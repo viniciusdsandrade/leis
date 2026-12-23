@@ -53,7 +53,7 @@ AÜ. 49. (...)
 
 $ 2Q Poderá ser instituído o regime de teletrabalho com requisitos e regras definidas por meio de Resolução.(AC)
 
-Art. 7g A Lei ne 1.297/2019, no seu CAPI'lULa Vll "DAS DISPOSIÇOES FINAIS E TRANSITÓRIAS",passa a vigorar, acrescida do artigo 60-A, com a seguinte
+Art. 7g A Lei ne 1.297/2019, no seu CAPI'lULa Vll "DAS DISPOSIÇOES FINAIS E TRANSITÓRIAS",passa a vigorar, acrescida do artigo 60-A, com a seguinte redação:
 
 f"'brf{ PAeÉt r~!vÍÊ /Í'l&l"} fi Ff=$©Ê .â"fÍvÍ3 Q'aHQ {=i=1 4 "aqÍ)4 f\ ÍI'$Ü(là"2,fn>ÍY'1"2 .4'? / n.«l '$
 
@@ -61,7 +61,7 @@ f"'brf{ PAeÉt r~!vÍÊ /Í'l&l"} fi Ff=$©Ê .â"fÍvÍ3 Q'aHQ {=i=1 4 "aqÍ)4 
 
 lll - l (um) cargo de Secretário de Controle Interno - TC/DAS-2. (AC)
 
-Art. 8a A Lei ne 1.297/2019 no seu CAPITULOVll "DAS DISPOSlçOES FINAIS E TRANSITÓRIAS",passa a vigorar acrescida do artigo 61-A, com a seguinte
+Art. 8a A Lei ne 1.297/2019 no seu CAPITULOVll "DAS DISPOSlçOES FINAIS E TRANSITÓRIAS",passa a vigorar acrescida do artigo 61-A, com a seguinte redação:
 
 **Art. 61** - A. Ficam criados no Quadro de Pessoaldo tribunal de Contas os seguintes cargos: 1- 4 (quatro) cargos comissionados de Assessor técnico - 'K/DAS-l, com vencimento, atribuições e requisitos de provimento constante dos Anexos F e H desta Lei; 11- 7 (sete) cargos comissionadosde Agente de Segurança 'lC/GAB-l, com vencimento. atribuições e requisitos de provimento constante dos Anexos F e H desta Lei;
 

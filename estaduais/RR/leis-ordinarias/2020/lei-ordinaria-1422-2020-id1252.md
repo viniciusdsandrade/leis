@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-SEI/GRR - 0414609 - Lei Ordinária
+SEI/GRR - 0414609 - Lei Ordinária 30/07/2020
 
 Estado de Roraima ".4tttazõnia:patrimõtlio dos brasileiros"
 
@@ -41,9 +41,7 @@ Documentoassinadoeletronicamentepor Antonio Denarium, Governador do Estado de Ro
 
 do documento pode ser conferida no endereço !!Ut29;Z/SÊj:nge)c:brZaillg111igZ informando o 04]4609 e o código CRC 0896] 6EB.
 
-0414609v4
-
-1/1
+0414609v4 16101.000383/2020.70 1/1
 
 https://sei.rr.gov.br/sei/controlador.php?acao:documento.imprimir.web&acao.origem=arvore.visualizar&id.documento=482980&infrasistema:
 
@@ -70,6 +68,8 @@ Art. 5', Xlll, "b", do Decreto N' 27.971-E/2019. ÊQ{.t'&niC3
 W informando o código veriülcador 0414629 e A autenticidade do documento pode ser conferida no endereço hUpêiZZõsi.ngez.bdalilsnli o códigoCRC AABDEE47
 
 0414629v3
+
+16101.000383/2020.70
 
 2/2
 

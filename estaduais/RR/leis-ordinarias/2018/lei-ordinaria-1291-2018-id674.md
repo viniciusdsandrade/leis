@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-ASS11\1131,FIA 1 NGISLATIVA 1)( ESTADO DE RORAIMA Ir) \111:1Z,..111:. 1':1111111Ó1114. tios 14.raslicaloN
+ASS11\1131,FIA 1 NGISLATIVA 1)( ESTADO DE RORAIMA Ir) \111:1Z,..111:. 1':1111111Ó1114. tios 14.raslicaloN ASSEMBLEIA LEGISLATIVA
 
 LEI N° 1.291 DE 29 DE NOVEMBRO DE 2018.
 
@@ -37,7 +37,7 @@ Parágrafo Único. Os assentos tratados no caput deste artigo deverão seguir as
 
 Parágrafo Único. Os estabelecimentos de ensino, no ato da inscrição do aluno verificarão a necessidade da providência constante desta lei, junto à família.
 
-taimed , .11'7 ASSEMBLEIA LEGISLATIVA IX) ESTADO DE RORAIMA "Amazónia: Patrimônio dos Brasileiros- Ir)
+taimed , .11'7 ASSEMBLEIA LEGISLATIVA IX) ESTADO DE RORAIMA "Amazónia: Patrimônio dos Brasileiros- Ir) ASSEMBLEIA LEGISLATIVA
 
 41.4
 

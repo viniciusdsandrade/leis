@@ -17,15 +17,13 @@ baixado_em: 2026-10-13
 
 LEIN.º 7.157 , DE 23 DE AGOSTO DE 2002
 
-recursos estaduais para os respectivos Municípios, e
+Dispõe sobre a obrigatoriedade das Câmaras Municipais serem notificadas da liberação de recursos estaduais para os respectivos Municípios, e dá outras providências.
 
-O GOVERNADOR DO ESTADO DA PARAÍBA:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
 
-**Art. 1º** - Os órgãos e entidades da administração estadual direta e as autarquias,
+**Art. 1º** - Os órgãos e entidades da administração estadual direta e as autarquias, fundações públicas, empresas públicas e sociedades de economia mista estaduais, notificarão as respectivas Câmaras Municipais da liberação de recursos financeiros que tenham efetuado, a qualquer título, para os Municípios, no prazo de 2 (dois) dias úteis, contado da data de recebimento dos recursos.
 
-Art.,2° - A Prefeitura do Município beneficiário da liberação de recursos, que trata o Artigo 1° deste, notificaci os Partidos Políticos, os Sindicatos de Trabalhadores e as
-
-dias úteis, contado da data de recebimento dos recursos.
+Art.,2° - A Prefeitura do Município beneficiário da liberação de recursos, que trata o Artigo 1° deste, notificaci os Partidos Políticos, os Sindicatos de Trabalhadores e as Entidades Empresariais, com sede no Município, da respectiva liberação, no prazo de 2 (dois) dias úteis, contado da data de recebimento dos recursos.
 
 **Art. 3º** - As Câmaras Municipais representarão ao Tribunal de Contas do Estado, o descumprimento do estabelecido nesta Lei.
 
@@ -39,15 +37,15 @@ Pessoa, 23
 
 LEIN.º 7.157 ,DE 23 DEAGOSTODE2002
 
-recmsos estaduais para os respectivos Municípios, e
+Dispõe sobre a obrigatoriedade das Câmaras Municipais serem notificadas da liberação de recmsos estaduais para os respectivos Municípios, e dá outras providências.
 
 O GOVEUNADOR DO ESTADO DA PARAÍBA:
 
-.Art. 1º ... Os órgãos e entidades ela administração estadual direta e as autarquias,
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
 
-Att. 'Z' - A Prefeituta do Município beneficiário da liberação de recursos, que trata o Artigo 1° deste, notificará os Partidos Políticos, os Sindicatos de Trabalhadores e as
+.Art. 1º ... Os órgãos e entidades ela administração estadual direta e as autarquias, fundações públicas, empresas públicas e sociedades de economia mista estaduais, notificarão as respectivas Câmaras Municipais da liberação de recursos financeiros que tenham efetuado, a qualquer título, para os Municípios, no prazo de 2 (dois) dias úteis, contado da data de recebimento dos recursos.
 
-dias úteis, contado ela data de recebimento dos recunos .
+Att. 'Z' - A Prefeituta do Município beneficiário da liberação de recursos, que trata o Artigo 1° deste, notificará os Partidos Políticos, os Sindicatos de Trabalhadores e as Entidades Empresariais, com sede no Município, da respectiva liberação, no prazo de 2 (dois) dias úteis, contado ela data de recebimento dos recunos .
 
 .Art. 3° As Câmaras Municipais representarão ao Tribunal de Contas do w
 

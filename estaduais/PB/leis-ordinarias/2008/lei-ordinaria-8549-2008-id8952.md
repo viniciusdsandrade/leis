@@ -39,29 +39,31 @@ Car20 Símbolo Quantidade Delegado de Polícia Civil GPC-601 600 Perito Criminal
 
 Anexom Categorias Funcionais integrantes do Grupo Polícia Civil
 
-Car20 Símbolo. Classe Nº deVa2as Delegado de Polícia Civil GPC-601 A 300
+Car20 Símbolo. Classe Nº deVa2as Delegado de Polícia Civil GPC-601 A 300 B 150
 
-Perito Criminal GPC-602 A 150
+Especial 60 Perito Criminal GPC-602 A 150
 
-Perito Médico Legal GPC-604 A 100
+Especial 30 Perito Médico Legal GPC-604 A 100
 
-Perito Odonto Legal GPC-605 A 100
+Especial 20 Perito Odonto Legal GPC-605 A 100
 
-Perito Químico Legal GPC-606 A 100
+Especial 20 Perito Químico Legal GPC-606 A 100
 
-Agente de Investigação GPC-608 A 2.050
+Especial 20 Agente de Investigação GPC-608 A 2.050
 
 ---· B 1.025 e 615 Especial 410
 
 apiloscopista Policial GPC-609 A 100
 
-scrivão de Polícia GPC-610 A 800 B 400 e. 240 Especial 160 uxiliar de Perito GPC-611 A 150
+Especial 20 scrivão de Polícia GPC-610 A 800 B 400 e. 240 Especial 160 uxiliar de Perito GPC-611 A 150
 
-~atorista Policial GPC-612 A 300
+Especial 30 ~atorista Policial GPC-612 A 300 B 150
 
-gente de Telecomunicações GPC-613 A 300 olicial
+Especial 60 gente de Telecomunicações GPC-613 A 300 olicial B 150
 
-ecrotomista Policial GPC-616 A 100
+Especial 60 ecrotomista Policial GPC-616 A 100
+
+Especial 20
 
 **Art. 2º** Esta Lei entra em vigor na data de sua ~blicação .
 

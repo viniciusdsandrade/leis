@@ -33,7 +33,7 @@ Lei Complementar n2 003, de 07 de janeiro de 1994.
 
 **Art. 32** - Revogam-se as disposições em contrário.
 
-Palácio Senador Hélio Campos-RR, 11 de abril de
+Palácio Senador Hélio Campos-RR, 11 de abril de 1994.
 
 O DE SOUSA NTO Governador do Estado e Roraima
 
@@ -63,8 +63,6 @@ OWSEAD/PORTARIA Ne 14/04
 
 A •ACRSTARIA Em \*sumo Ga AOMIWISTR.00.. ao• ORNEIO er 315-P IX 23/03/94 uso de suas •trIbuIçden itRielat avo' Ihs .-8 • ••nderld•• per leid. .. .; • ;C. ...u..
 
-O GOVERNADOR DO ESTADO DE RORAIMA, no uso das atribuições do R II 3 0.Z. R E ■ ' '-. ...,,Ka Im " . , ..... 4 meu Cargo, . . ‘• )1£79.21.11 1- orlem una CoOlo. /., enastre-dada de -lava • Weidner osservidores abaixo relacioandos para exercerem os mento • avaliado doa bens adveSs. Considerados 1 Sset Cargos ComiSSIOnido$ (CC) do Estado, de Secretaria de Meio Ambienta, Inte- tencentes ao Acervo patrimonial deliomerad dessietedea Ana poeta, rior e Justiça. flor ala,nerte. . 3ACQUELINE ABREU DE OLIVEIRA VIEIRA, Chefe da Seção de Pene 2- A retesada Conteste. •ia,mompeat• soai da Penitenciária Agricola, CC.S, Integral', a partir de Ia de março de s•rvidor.\* abaixo relarionedoa. coe a preeldénele de &&&&& ires
-
-. ROSA MARIA POS'ONSTOs ROSTAO, Auxiliar de Gabinete, CC- TUTU, MATOS SANTIAGO (ChoCe.de deole de Patrámaniefateal integral, e partir cie IR de abril de 1994. • waldeRR RAMOS DR SOUZA (Rodo. pelo Almomemigade 4104/ISOAD) ROSILENE MACIEL IfigiágfAuxiliar de Gabinete. CC-1 inte- • amiga LIMA DA BILRA (Chefe da MT. da enfarele de bana toada 4 grei, a partir de II de une de 1994. DOG/SNAD) Palácio Senador Hélio Campos, 23 de março de 1994. mozsia ARAOJO 'zum (Roso. pela dt &&&&&&lide de 333" 1•13/11841 MORAR DE SOUSA PINTO 3- Caberá • eaeleole a erseedonaelfs doa teses- Governador do Estado de Roraima leoa a teria daelmayOlvId0a no pita, e na de tild/leAD.
+O GOVERNADOR DO ESTADO DE RORAIMA, no uso das atribuições do R II 3 0.Z. R E ■ ' '-. ...,,Ka Im " . , ..... 4 meu Cargo, . . ‘• )1£79.21.11 1- orlem una CoOlo. /., enastre-dada de -lava • Weidner osservidores abaixo relacioandos para exercerem os mento • avaliado doa bens adveSs. Considerados 1 Sset Cargos ComiSSIOnido$ (CC) do Estado, de Secretaria de Meio Ambienta, Inte- tencentes ao Acervo patrimonial deliomerad dessietedea Ana poeta, rior e Justiça. flor ala,nerte. . 3ACQUELINE ABREU DE OLIVEIRA VIEIRA, Chefe da Seção de Pene 2- A retesada Conteste. •ia,mompeat• soai da Penitenciária Agricola, CC.S, Integral', a partir de Ia de março de s•rvidor.\* abaixo relarionedoa. coe a preeldénele de &&&&& ires 1994. . ROSA MARIA POS'ONSTOs ROSTAO, Auxiliar de Gabinete, CC- TUTU, MATOS SANTIAGO (ChoCe.de deole de Patrámaniefateal integral, e partir cie IR de abril de 1994. • waldeRR RAMOS DR SOUZA (Rodo. pelo Almomemigade 4104/ISOAD) ROSILENE MACIEL IfigiágfAuxiliar de Gabinete. CC-1 inte- • amiga LIMA DA BILRA (Chefe da MT. da enfarele de bana toada 4 grei, a partir de II de une de 1994. DOG/SNAD) Palácio Senador Hélio Campos, 23 de março de 1994. mozsia ARAOJO 'zum (Roso. pela dt &&&&&&lide de 333" 1•13/11841 MORAR DE SOUSA PINTO 3- Caberá • eaeleole a erseedonaelfs doa teses- Governador do Estado de Roraima leoa a teria daelmayOlvId0a no pita, e na de tild/leAD.
 
 i nu

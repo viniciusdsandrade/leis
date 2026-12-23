@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA "Amazónia Património dos Brasileiros'¡ 9)
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA "Amazónia Património dos Brasileiros'¡ 9) ASSEMBLEIA LEGISLATIVA
 
 LEI COMPLEMENTAR N° 266 DE 8 DE FEVEREIRO DE 2018
 
@@ -39,7 +39,7 @@ I — dez cargos de Defensor Público Substituto;
 
 CEP: 69.300-000 — Boa Vista — Roraima — Brasil — ALE-RR na internet: www.alsr.gov.br
 
-ASSEMBLEIA LEGISLATIVA IX) ESTADO I)E )r(AuviA "Amazónia: Património cios Brasileiros'. I►
+ASSEMBLEIA LEGISLATIVA IX) ESTADO I)E )r(AuviA "Amazónia: Património cios Brasileiros'. I► ASSEMBLEIA LEGISLATIVA
 
 II — vinte e cinco cargos de Defensor Público da Primeira Categoria; e
 
@@ -59,9 +59,7 @@ III — vinte e três cargos de Defensor Público da Categoria Especial."
 
 CEP: 69.300-000 — Boa Vista — Roraima — Brasil — ALE•RR na intemet: www.al.rr.gov.br
 
-Á ASSEMBLEIA LEGISLATIVA DO ESTADOpE RORAIMA — Arnazõnin: Patrimônio cios Brasi leiros
-
-DIE RORAIMA
+Á ASSEMBLEIA LEGISLATIVA DO ESTADOpE RORAIMA — Arnazõnin: Patrimônio cios Brasi leiros ASSEMBLEIA LEGISLATIVA DIE RORAIMA
 
 **§10** O índice de revisão geral anual aplicado aos servidores públicos do Poder Executivo do Estado de Roraima poderá, por Ato do Defensor Público-Geral, ser estendido à remuneração e subsídio dos servidores e membros da Defensoria Pública do Estado de Roraima, ouvido o Conselho Superior"
 
@@ -85,9 +83,7 @@ Parágrafo Único. É facultado ao membro da Defensoria Pública converter a lic
 
 XIII — ter o mesmo tratamento reservado aos magistrados e demais titulares dos cargos das funções essenciais à justiça, inclusive o porte-de armas\_de\_fago;r4N\_R) Praça do Centro Cívico N° 202 - Bairro - Centro - Fone (95) 623 - 1395 - Telefax: (95) 3623-3623 CEP: 69.300-000 - Boa Vista - Roraima - Brasil - ALE-RR na internet: www.al.rr.gov.br
 
-ASSEMBLEIA LEGISLATIVA D(.) ESTADO I)E RORAIMA -Amazónia: Património dos Brasilein.)s- r)
-
-LEGISLAWA
+ASSEMBLEIA LEGISLATIVA D(.) ESTADO I)E RORAIMA -Amazónia: Património dos Brasilein.)s- r) ASSEMBLEIA LEGISLAWA
 
 **Art. 2°** Esta Lei entra em vigor na data desta publicação.
 

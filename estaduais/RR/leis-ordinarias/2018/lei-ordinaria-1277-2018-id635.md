@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Ir) "Amazônia: Património doa Brasileiros" ASSEMBLEIA
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Ir) "Amazônia: Património doa Brasileiros" ASSEMBLEIA LEGISLATIVA
 
 LEI N° 1.277, DE 6 DE AGOSTO DE 2018
 
@@ -39,7 +39,7 @@ CEP: 69.300-000 — Boa Vista — Roraima — Brasil — ALE-RR na internet: www
 
 'Tb
 
-ASSEMBLEIA LEGISLATIVA DO ESTADO D RORAIMA "..kniaziinia: Património dos Brasileiros ASSEMBLEIA
+ASSEMBLEIA LEGISLATIVA DO ESTADO D RORAIMA "..kniaziinia: Património dos Brasileiros ASSEMBLEIA LEGISLATIVA
 
 c) capacitação e treinamento.
 

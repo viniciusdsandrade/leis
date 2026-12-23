@@ -27,13 +27,13 @@ LEI COMPLEMENTAR N° 112 DE 3 DE OUTUBRO DE 2006.
 
 Altera dispositivos da Lei Complemeiitar s n\*' 002, de 22 de setembro de 1993, que g institui o Código de Organização Judiciária S do Estado de Roraima, e dá outras ^ providências.\*\* g
 
-Complementar
+O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembléia Legislativa aprovou e eu sanciono a seguinte Lei Complementar
 
 Art 1° O parágrafo único do art 116 da Lei Complementar n° 002, de 22 de setembro de 1993, instítuidora do Código de Organização Judiciária do Estado de Roraima, passa a vigorar com a seguinte redação:
 
 A^rt. 116.......................................................................................................................
 
-**Parágrafo único.** A diária corresponderá a 1/30 (um trinta avos) dos subsídios dos Magistrados e será paga pela metade, se o afastamento ocorrer dentro do
+**Parágrafo único.** A diária corresponderá a 1/30 (um trinta avos) dos subsídios dos Magistrados e será paga pela metade, se o afastamento ocorrer dentro do Estado.(NR)
 
 Art. 2" Os efeitos financeiros desta Lei terão início em 15 de agosto de 2006.
 
@@ -57,13 +57,13 @@ CF{ \*\*Altera dispositivos da Lei Complementar 002, de 22 de setembro de 1993, 
 
 íè»
 
-Complementar:
+O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembléia Legislativa aprovou e eu sanciono a seguinte Lei Complementar:
 
 Art 1° O parágrafo único do art. 116 da Lei Complementar n° 002, de 22 de setembro de 1993, instituidora do Código de Organização Judiciária do Estado de Roraima, passa a vigorar com a seguinte redação;
 
 Art. 116
 
-**Parágrafo único.** A diária corresponderá a 1/60 (um sessenta avos) dos subsídios dos Magistrados e será paga pela metade, se o afastamento ocorrer dentro do
+**Parágrafo único.** A diária corresponderá a 1/60 (um sessenta avos) dos subsídios dos Magistrados e será paga pela metade, se o afastamento ocorrer dentro do Estado.(NR)
 
 Art. 2® Os efeitos financeiros desta Lei terão inicio em 15 de agosto de 2006.
 

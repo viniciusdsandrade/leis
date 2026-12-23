@@ -33,7 +33,7 @@ III – respeito às diversidades regionais e locais;
 
 IV – cooperação entre as diferentes esferas do poder público, o setor empresarial e demais segmentos da sociedade, com o fim específico de estimular as iniciativas do jovem empreendedor Rural.
 
-**Art. 3º** São objetivos da Política Estadual do Jovem Empreendedor Rural,
+**Art. 3º** São objetivos da Política Estadual do Jovem Empreendedor Rural, especialmente:
 
 I – fomentar a transformação de jovens em líderes empreendedores, com sensibilidade para identificar oportunidades de desenvolvimento profissional, familiar e do território onde estão inseridos;
 
@@ -49,7 +49,7 @@ VI – incentivar o uso de conhecimentos tradicionais associado às inovações 
 
 VII – despertar no jovem o interesse pelo negócio para a competitividade dos produtos;
 
-**Art. 4º** São diretrizes da Política Estadual do Jovem Empreendedor Rural,
+**Art. 4º** São diretrizes da Política Estadual do Jovem Empreendedor Rural, especialmente:
 
 I – estimular a difusão de tecnologias no meio rural;
 

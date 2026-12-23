@@ -39,9 +39,7 @@ LO -J
 
 1•-\_s
 
-Palúcio Senador Hélio Campos Praça do Centro Cívico s/n’ CEP: 69.301-380 -Boa Vista-RR
-
-E-mail.:gahinetc gabgov.rr.gov.br Fone/Fax: (95) 21217930) 21217932
+Palúcio Senador Hélio Campos Praça do Centro Cívico s/n’ CEP: 69.301-380 -Boa Vista-RR - — Brasil E-mail.:gahinetc gabgov.rr.gov.br Fone/Fax: (95) 21217930) 21217932
 
 uAmazõnia: Patrimônio dos Brasileiros”
 
@@ -49,7 +47,7 @@ uAmazõnia: Patrimônio dos Brasileiros”
 
 26 SECRETARIA DE ESTADO DA JL’STIÇA E CIDADANIA
 
-FONTE: 100- RECURSOS ORDINÁRIOS - 1W RS 1.01]
+26101 SECRETARIA DE ESTADO DA JUSTIÇA E CIDADANIA FONTE: 100- RECURSOS ORDINÁRIOS - 1W RS 1.01]
 
 CIÉIWFO SUPLEMENTAR PROGRAMA DETRABALIIO - (SUPLEMENTAÇÃO)
 
@@ -81,6 +79,8 @@ ANEXO!! r t—
 
 26 SECRETARIA DE ESTADO DA JUSTIÇA E CIDADANIA
 
+26101 SECRETARIA DE ESTADO DA JUSTIÇA E CIDADANIA
+
 QUADRO DE RECEITA
 
 FONTE: 100- RECURSO ORDINÁRIOS - RO
@@ -91,6 +91,4 @@ CÓDIGO ESPECIFICAÇÃO VALOR (RS 1,00)
 
 Total 13.468.374,00 —
 
-Pal6cio Senador Hélio Campos Praça do Centro Cívico s/n° CEI’: 69.301-380 -Boa Vista-RR
-
-E-mail.:gabinete gabgov.rr.gov.br FonefFax: (95) 21217930 /21217932
+Pal6cio Senador Hélio Campos Praça do Centro Cívico s/n° CEI’: 69.301-380 -Boa Vista-RR - — Brasil E-mail.:gabinete gabgov.rr.gov.br FonefFax: (95) 21217930 /21217932

@@ -25,19 +25,21 @@ Art. 1" Ficam instituídas, nos termos do § 3° do art. 25 da Constituição Fe
 
 **Art. 2°** As Regiões Metropolitanas ora criadas têm os seguintes objetivos:
 
+I - proporcionar aos moradores serviços comuns com os mesmos custos operacionais;
+
 n - ofertar serviços em igualdade de condições;
 
 m - destinar locais comuns para oferta dos serviços equivalentes; e
 
-IV - racionalizar investimentos comuns para oferta dos serviços sem duplicação de
+IV - racionalizar investimentos comuns para oferta dos serviços sem duplicação de investimentos ou locais de oferta.
 
 Art 3° A Região Metropolitana da capital é constituída pelos Municípios de Boa Vista e Cantá, buscando integrá-los em atividades e serviços públicos comuns, especialmente alcançando a localidade de Santa Cecília.
 
 **Art. 4°** A Região Metropolitana do sul do Estado é c^stituída pelos Municípios de São Luiz, Caroebe e São João da Baliza aos quais serão atribuídos serviços comuns.'
 
-**Art. 5°** A Região Metropolitana Central, constituída pelos Municípios de Caracaraí e Iracema,
+**Art. 5°** A Região Metropolitana Central, constituída pelos Municípios de Caracaraí e Iracema, aos quais serão atribuídos serviços comuns.
 
-Art 6° Os investimentos necessários à prestação de serviços, como oferta de água, esgoto,
+Art 6° Os investimentos necessários à prestação de serviços, como oferta de água, esgoto, segurança, aterro sanitário, serão realizados de forma a contemplar todas as localidades em um centro comum.
 
 **Art. 7°** As despesas decorrentes da aplicação da presente Lei decorrerão do orçamento do Estado e Municípios, bem como, dos convênios que sejam firmados com objetivos comuns aos envolvidos e interessados.
 
@@ -57,17 +59,19 @@ Art 1® Ficam instituídas, nos termos do § 3° do art 25 da Constituição Fed
 
 Art 2® As Regiões Metropolitanas ora criadas têm os seguintes objetivos:
 
+I - proporcionar aos moradores serviços comuns com os mesmos custos operacionais;
+
 II - ofertar serviços em igualdade de condições; in - destinar locais comuns para oferta dos serviços equiv^entes; e
 
-IV - racionalizar in\nestimentos comuns para oferta dos serviços sem duplicação de
+IV - racionalizar in\nestimentos comuns para oferta dos serviços sem duplicação de investimentos ou locais de oferta.
 
 Art 3® A Região Metropolitana da capital é constituída pelos Municípios de Boa Vista e Cantá, buscando integrá-los em atividades e serviços públicos comuns, especialmente alcançando a localidade de Santa Cecília.
 
 Art 4° A Região Metropolitana do sul do Estado é constituída pelos Municípios de São Luiz:, Caroebe e São João da Baliza aos quais ^rão atribuídos serviços comuns.
 
-Art 5° A Região Metropolitana Central, constituída pelos Municípios de Caracaraí e Iracema,
+Art 5° A Região Metropolitana Central, constituída pelos Municípios de Caracaraí e Iracema, aos quais serão atribuídos serviços comuns.
 
-Art 6® Os investimentos necessários à prestação de serviços, como oferta de água, esgoto,
+Art 6® Os investimentos necessários à prestação de serviços, como oferta de água, esgoto, segurança, aterro sanitário, serão realizados de forma a contemplar todas as localidades em um centro comum.
 
 Art T As despesas decorrentes da aplicação da presente Lei decorrerão do orçamento do Estado e Municípios, bem como, dos convênios que sejam firmados com objetivos comuns aos envolvidos e interessados.
 

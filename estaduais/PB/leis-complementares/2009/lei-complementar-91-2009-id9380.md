@@ -27,7 +27,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu SllilClono a seguinte Lei:
 
-**Art. 1°** O Ar!. 13 da Lei Complementar n° 18, de 13 julho de
+**Art. 1°** O Ar!. 13 da Lei Complementar n° 18, de 13 julho de 1993, passa a vigorar com a seguinte redação:
 
 " Art. 13. A decisão preliminar a que se refere o art. li desta Lei será publicada no Diário Oficial Eletrônico do Tribunal de Contas. "
 
@@ -35,7 +35,7 @@ Ar!.2° O § 1° do art. 21 da Lei Complementar nO 18, de 13 de julho de 1993, p
 
 "§1° Dentro do prazo de cinco anos contados da publicação da decisão terminativa no meio de publicação oficial, o Tribunal poderá, à vista de novos elementos que considere suficientes, autorizar o desarquivamento do processo e determinar que se ultime a respectiva tomada ou prestação de contas".
 
-Ar!. 3° O ar!. 22 da Lei Complementar n° 18, de 13 de julho de
+Ar!. 3° O ar!. 22 da Lei Complementar n° 18, de 13 de julho de 1993, passa a vigorar com a seguinte redação:
 
 "Ar!. 22. A comunicação dos atos e decisões do Tribunal presume-se perfeita com a publicação no Diário Oficial Eletrônico do Tribunal de Contas, nos termos do Reg imento luterno e respeitadas as prescrições legais.
 
@@ -57,11 +57,11 @@ Il - Intimação nos demais casos.
 
 "Art. 23. A decisão definitiva será formali zada nos tcrmos estabelecidos no Regimento Interno, por acórdão, cuja publicação no Diário Oficial Eletrônico do Tribunal de Contas constituirá":
 
-Art. 5" O art. 29 da Lei Complementar n° 18, de 13 de julho de
+Art. 5" O art. 29 da Lei Complementar n° 18, de 13 de julho de 1993, passa a vigorar com a seguinte redação:
 
 "Art. 29. A decisão terminativa, acompanhada de seus fundamentos, será publicada no Diário Oficial Eletrônico do Tribunal de Contas". ~I/
 
-Ar!. 6° O art. 30 da Lei Complementar nO 18, de 13 de julho de
+Ar!. 6° O art. 30 da Lei Complementar nO 18, de 13 de julho de 1993, passa a vigorar com a seguinte redação:
 
 "Art. 30. Salvo disposição em contrário, para efeito do disposto nesta Lei Complementar, os prazos serão contínuos, não se intelTompendo nem se suspendendo nos finai s de semana e feriados , e serão computados excluindo-se o dia do início e incluindo-se o dia do vencimento.
 
@@ -115,7 +115,7 @@ Seção 11 Processo Eletrônico
 
 "111 - expedir atos de nomeação. admissão, exoneração, remoção, dispensa, aposentadoria e outros atos relativos a servidores do Quadro de Pessoal, os quais serão publicados no Diário Oficial do Estado, e em caráter informativo, no Diário Oficial Eletrônico do Tribunal de Contas."
 
-Ar!.ll. o art. 93 da Lei Complementar n° 18, de 13 de julho de
+Ar!.ll. o art. 93 da Lei Complementar n° 18, de 13 de julho de 1993, passa a vigorar com a seguinte redação:
 
 "Art. 93. As atas das sessões do tribunal serão publicada, na integra, no Diário Oficial Eletrônico do Tribunal".
 

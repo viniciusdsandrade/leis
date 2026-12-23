@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-"Amazônia: Património dos Brasileiras" ASSEMBLEIA
+"Amazônia: Património dos Brasileiras" ASSEMBLEIA LEGISLATIVA
 
 „ . .
 
@@ -45,7 +45,7 @@ II - exoneração dos servidores não estáveis;
 
 CEP: 69.300-000 — Boa Vista — Roraima — Brasil — ALE-RR na internet: www.al.rr.gov.br
 
-"Amazônia: Patrimônio dos Brasileiros" ASSEMBLEL
+"Amazônia: Patrimônio dos Brasileiros" ASSEMBLEL LEGISLATIVA
 
 ou entidade administrativa objeto da redução de pessoal, obedecendo a seguinte ordem;
 

@@ -35,9 +35,7 @@ II - viabilização da comercialização de energia elétrica, de qualquer fonte
 
 § 4o É dispensável a licitação para aquisição e comercialização de energia para atender o disposto nos incisos leu.
 
-m\*
-
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP69.301-380 Te,s" í095)623-16«/ 623-1979/ 623-1410 - Fax: (095) 623-2410
+m\* GOVERNO Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP69.301-380 Te,s" í095)623-16«/ 623-1979/ 623-1410 - Fax: (095) 623-2410 DE RORAIMA ldrv
 
 /
 
@@ -55,6 +53,4 @@ Palácio Senador Hélio Campos- RR, 31 de Dezembro de 2001.
 
 NEUDO RIBEtRO CAMPOS Governador do Estado de Roraima
 
-nu
-
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301 -380 Teb" (095)623-1663/623-1979/623-1410 - Fax: (095)623-2410
+nu GOVERNO Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301 -380 Teb" (095)623-1663/623-1979/623-1410 - Fax: (095)623-2410 DE RORAIMA ldrv

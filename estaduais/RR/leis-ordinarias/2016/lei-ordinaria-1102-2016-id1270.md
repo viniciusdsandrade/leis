@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 •
 
-Amazónia: Património dos Brasileiroa" II
+Amazónia: Património dos Brasileiroa" II ASSEMBLEIA LEGISLATIVA
 
 LEI N° 1102, DE 16 DE SETEMBRO DE 2016
 
@@ -37,7 +37,7 @@ O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA, no uso de suas atribuições legais, faz
 
 Praça do Centro Cívico n0 202 — Centro — Fone (95) 4009-5500 — CEP 69.309-380 Boa Vista — Roraima — Brasil —ALE na Internet: www.al.rr.leg.br
 
-"Amazônia: Patrimônio dos Brasileiros" Ir)
+"Amazônia: Patrimônio dos Brasileiros" Ir) ASSEMBLEIA LEGISLATIVA
 
 **Art. 4°** Durante a Semana de Valorização da Cultura Roraimense, será realizada programação oficial que consistirá em eventos e ações sobre temáticas envolvendo o Estado de Roraima e sua cultura.
 

@@ -217,7 +217,7 @@ RESERVA DE CONTlNGeNClA aooo.ooo 0,14 2.000.000 0,06 ~33
 
 TOTAL 1.096.78U71 100,00 1.226.746.786 100,00 11,78 1.906.787.106 100.00 31,00 2.07a638.667 100,00 29,14 2.387.063.900 100,00 16,11
 
-Distribuição da Despesa por Órgão Consolidado R$ 1,00
+Distribuição da Despesa por Órgão Consolidado R$ 1,00 Recursos de Todas as Fontes e Transferências
 
 Código Especificação Total Recursos do Recursos de Tesouro Outras Fontes
 
@@ -261,7 +261,7 @@ Outros Encargos 752.928.550 752.928.550 30 Encargos Gerais do Estado 752.928.550
 
 Secretaria do Planejamento - Gerência de Programação Orçamentária Núcleo Central de Informática - Sistema de Elaboração Orçamentária
 
-Distribuição da Despesa por Órgão Consolidado R$ 1,00
+Distribuição da Despesa por Órgão Consolidado R$ 1,00 Recursos de Todas as Fontes e Transferências
 
 Código Especificação Total Recursos do Recursos de Tesouro Outras Fontes
 
@@ -273,7 +273,7 @@ Total: 2.899.756.000 2.387.063.900 512.692.100
 
 Secretaria do Planejamento - Gerência de Programação Orçamentária Núcleo Central de Informática - Sistema de Elaboração Orçamentária
 
-Distribuição da Despesa por Fonte de Recurso R$ 1,00
+Distribuição da Despesa por Fonte de Recurso R$ 1,00 Recursos de Todas as Fontes e Transferências
 
 Especificação Esfera Total Recursos do Recursos de Tesouro Outras Fontes
 
@@ -281,7 +281,7 @@ Especificação Esfera Total Recursos do Recursos de Tesouro Outras Fontes
 
 Secretaria do Plane1amento - Gerência de Programação Orçamentária Sistema de Elaboração Orçamentária - Nucleo Central de Informática
 
-Distribuição da Despesa por Fonte de Recurso R$ 1,00
+Distribuição da Despesa por Fonte de Recurso R$ 1,00 Recursos de Todas as Fontes e Transferências
 
 Especificação Esfera Total Recursos do Recursos de Tesouro Outras Fontes
 
@@ -293,7 +293,7 @@ Seguridade 892.076.300 611. 769.800 280.306.500 Total: 2.899. 756.000 2.387.063.
 
 Secretaria do Planeiamento - Gerência de Programação Orçamentária Sistema de Elaboração Orçamentária - Núcleo Central de lnformát1ca
 
-Distribuição da Despesa por Função R$ 1,00
+Distribuição da Despesa por Função R$ 1,00 Recursos de Todas as Fontes e Transferências
 
 Especificação Esfera Total Recursos do Recursos de Tesouro Outras Fontes
 
@@ -306,6 +306,8 @@ g
 Secretaria do Planejamento - Gerência de Programação Orçamenténa Sistema de Elaboração Orçamentária - Núcleo Central de Informática
 
 Distribuição da Despesa por Sub-Função R$ 1,00
+
+Recursos de Todas as Fontes e Transferências
 
 Especificação Esfera Total Recursos do Recursos de Tesouro Outras Fontes
 
@@ -341,6 +343,8 @@ Secretaria do Plane1amento - Gerência de Programação Orçamentária Sistema d
 
 Distribuição da Despesa por Sub-Função R$ 1,00
 
+Recursos de Todas as Fontes e Transferências
+
 Especificação Esfera Total Recursos do Recursos de Tesouro Outras Fontes
 
 392 Difusão Cultural Fiscal 2.358.000 2.056.000 302.000
@@ -363,7 +367,7 @@ Especificação Esfera Total Recursos do Recursos de Tesouro Outras Fontes
 
 Secretaria do Plane1amento - Gerência de Programação Orçamentária Sistema de Elaboraçao Orçamentária - Núcleo Central de Informática
 
-Distribuição da Despesa por Sub-Função R$ 1,00
+Distribuição da Despesa por Sub-Função R$ 1,00 Recursos de Todas as Fontes e Transferências
 
 Especificação Esfera Total Recursos do Recursos de Tesouro Outras Fontes
 
@@ -383,7 +387,7 @@ Fiscal 2.007.679.700 1.775.294.100 232.385.600 Seguridade 892.076.300 611. 769.8
 
 Secretaria do Planeiamento ~ Gerência de Programação Orçamentária Sistema de Elaboração Orçamentária - Núcleo Central de Informática
 
-Distribuição da Despesa por Programa R$ 1,00
+Distribuição da Despesa por Programa R$ 1,00 Recursos de Todas as Fontes e Transferências
 
 Especificação Esfera Total Recursos do Recursos de Tesouro Outras Fontes
 
@@ -393,7 +397,7 @@ Secretaria do Planejamento - Gerência de Programação Orçamentária Sistema d
 
 i~
 
-Distribuição da Despesa por Programa R$ 1,00
+Distribuição da Despesa por Programa R$ 1,00 Recursos de Todas as Fontes e Transferências
 
 Especificação Esfera Total Recursos do Recursos de Tesouro Outras Fontes
 
@@ -401,7 +405,7 @@ Especificação Esfera Total Recursos do Recursos de Tesouro Outras Fontes
 
 Secretaria do Planejamento - Gerência de Programação Orçamentária Sistema de Elaboração Orçamentária - Núcleo Central de Informática
 
-Distribuição da Despesa por Programa R$ 1,00
+Distribuição da Despesa por Programa R$ 1,00 Recursos de Todas as Fontes e Transferências
 
 Especificação Esfera Total Recursos do Recursos de Tesouro Outras Fontes
 
@@ -409,7 +413,7 @@ Especificação Esfera Total Recursos do Recursos de Tesouro Outras Fontes
 
 Secretaria do Planeiamento - Gerência de Programaçao Orçamentâna Sistema de Elaboração Orçamentária - Núcleo Central de lnformât1ca ik,,
 
-Distribuição da Despesa por Programa R$ 1,00
+Distribuição da Despesa por Programa R$ 1,00 Recursos de Todas as Fontes e Transferências
 
 Especificação Esfera Total Recursos do Recursos de Tesouro Outras Fontes
 
@@ -417,7 +421,7 @@ Especificação Esfera Total Recursos do Recursos de Tesouro Outras Fontes
 
 Secretaria do PlaneJamento - Gerência de Programaçao Orçamentária Sistema de Elaboração Orçamentária - Núcleo Central de Informática
 
-Distribuição da Despesa por Programa R$ 1,00
+Distribuição da Despesa por Programa R$ 1,00 Recursos de Todas as Fontes e Transferências
 
 Especificação Esfera Total Recursos do Recursos de Tesouro Outras Fontes
 
@@ -425,7 +429,7 @@ Especificação Esfera Total Recursos do Recursos de Tesouro Outras Fontes
 
 Secretaria do Plane1amento - Gerência de Programação Orçamentária Sistema de Elaboração Orçamentária - Núcleo Central de Informática
 
-Distribuição da Despesa por Programa R$ 1,00
+Distribuição da Despesa por Programa R$ 1,00 Recursos de Todas as Fontes e Transferências
 
 Especificação Esfera Total Recursos do Recursos de Tesouro Outras Fontes
 
@@ -434,6 +438,8 @@ Especificação Esfera Total Recursos do Recursos de Tesouro Outras Fontes
 Secretaria do Plane1amento - Gerência de Programação Orçamentária Sistema de Elaboração Orçamentária - Núcleo Central de Informática 1(1
 
 Distribuição da Despesa por Programa R$ 1,00
+
+Recursos de Todas as Fontes e Transferências
 
 Especificação Esfera Total Recursos do Recursos de Tesouro Outras Fontes
 
@@ -451,7 +457,7 @@ Secretaria do Plane1amento - Gerência de Programação Orçamentária Sistema d
 
 ~ fC1..
 
-Distribuição da Despesa por Programa R$1,00
+Distribuição da Despesa por Programa R$1,00 Recursos de Todas as Fontes e Transferências
 
 Especificação Esfera Total Recursos do Recursos de Tesouro Outras Fontes
 
@@ -459,7 +465,7 @@ Especificação Esfera Total Recursos do Recursos de Tesouro Outras Fontes
 
 Secretaria do Plane1amento - Gerência de Programação Orçamentária Sistema de Elaboração Orçamentária - Núcleo Central de Informática }0
 
-Distribuição da Despesa por Programa R$ 1,00
+Distribuição da Despesa por Programa R$ 1,00 Recursos de Todas as Fontes e Transferências
 
 Especificação Esfera Total Recursos do Recursos de Tesouro Outras Fontes
 
@@ -467,7 +473,7 @@ Especificação Esfera Total Recursos do Recursos de Tesouro Outras Fontes
 
 Secretaria do Plane1amento - Gerência de Programação Orçamentária Sistema de Elaboração Orçamentária - NUcleo Central de Informática
 
-Distribuição da Despesa por Programa R$ 1,00
+Distribuição da Despesa por Programa R$ 1,00 Recursos de Todas as Fontes e Transferências
 
 Especificação Esfera Total Recursos do Recursos de Tesouro Outras Fontes
 
@@ -477,9 +483,7 @@ Fiscal 2.007.679.700 1.775.294.100 232.385.600 Seguridade 892.076.300 611.769.80
 
 Secretaria do Planejamento - Gerência de Programação Orçamentária Sistema de Elaboração Orçamentária - Núcleo Central de Informática
 
-Distribuição da Despesa por Poder e Órgão
-
-Especificação Esf. Fonte Total Pessoal e Enc. Juros e Enc. da Outras Oesp. Investimentos Inversões Amortização Outras Desp. Sociais Dívida Correntes Financeiras da Dívida de capital
+Distribuição da Despesa por Poder e Órgão Recursos de Todas as Fontes e Transferências Especificação Esf. Fonte Total Pessoal e Enc. Juros e Enc. da Outras Oesp. Investimentos Inversões Amortização Outras Desp. Sociais Dívida Correntes Financeiras da Dívida de capital
 
 Poder Legislativo 69.679.000 51.232.200 16.269.000 2.177.800
 
@@ -509,9 +513,7 @@ Secretaria do Planeiamento - Gerência de Programação Orçamentária NUcieo Ce
 
 J3
 
-Distribuição da Despesa por Poder e Órgão
-
-Especificação Esf. Fonte Total Pessoal e Enc. Juros e Enc. da Outras Oesp. Investimentos Inversões Amortização Outras Desp. Sociais Dívida Correntes Financeiras da Dívida de capital
+Distribuição da Despesa por Poder e Órgão Recursos de Todas as Fontes e Transferências Especificação Esf. Fonte Total Pessoal e Enc. Juros e Enc. da Outras Oesp. Investimentos Inversões Amortização Outras Desp. Sociais Dívida Correntes Financeiras da Dívida de capital
 
 Gabinete Civil 5.903 500 280.200 5 553.800 69 500
 
@@ -539,9 +541,7 @@ Fis. 000 832.300 65.000 722.300 45.000
 
 Secretaria do Planejamento - Gerência de Programaçáo Orçamentána Núcleo Central de Informática - Sistema de Elaboração Orçamentaria
 
-Distribuição da Despesa por Poder e Órgão
-
-Especificação Esf. Fonte Total Pessoal e Enc. Juros e Enc. da Outras Desp. Investimentos Inversões Amortização Outras Desp. Sociais Divida Correntes Financeiras da Dívida de capital
+Distribuição da Despesa por Poder e Órgão Recursos de Todas as Fontes e Transferências Especificação Esf. Fonte Total Pessoal e Enc. Juros e Enc. da Outras Desp. Investimentos Inversões Amortização Outras Desp. Sociais Divida Correntes Financeiras da Dívida de capital
 
 Procuradoria Geral da Defensoria Pública 219.000 50.000 143 000 26.000
 
@@ -561,9 +561,7 @@ Escritório de Representação do Governo do Estado 293.000 3.000 260.000 30.000
 
 Secretaria do Plane1amento ~Gerência de Programação Orçamentária Núcleo Central de lnformáttca - Sistema de Elaboração Orçamentária
 
-Distribuição da Despesa por Poder e Órgão
-
-Especificação Esf. Fonte Total Pessoal e Enc. Juros e Enc. da Outras Desp. Investimentos Inversões Amortização Outras Oesp. Sociais Dívida Correntes Financeiras da Dívida de capital
+Distribuição da Despesa por Poder e Órgão Recursos de Todas as Fontes e Transferências Especificação Esf. Fonte Total Pessoal e Enc. Juros e Enc. da Outras Desp. Investimentos Inversões Amortização Outras Oesp. Sociais Dívida Correntes Financeiras da Dívida de capital
 
 Fis. 000 293.000 3.000 260.000 30.000
 
@@ -583,9 +581,7 @@ Secretaria do Planeiamento • Gerênaa de Programação Orçamentária Núcleo 
 
 )b
 
-Distribuição da Despesa por Poder e Órgão
-
-Especificação Esf. Fonte Total Pessoal e Enc. Juros e Enc. da Outras Desp. Investimentos Inversões Amortização Outras Desp. Sociais Dívida Correntes Financeiras da Dívida de capital
+Distribuição da Despesa por Poder e Órgão Recursos de Todas as Fontes e Transferências Especificação Esf. Fonte Total Pessoal e Enc. Juros e Enc. da Outras Desp. Investimentos Inversões Amortização Outras Desp. Sociais Dívida Correntes Financeiras da Dívida de capital
 
 DOO 43.967.250 30.198.950 12.057.800 1.710.500 001 32 707.800 32.707.800 003 105.179.000 96.027.400 6.960.400 2.191.200 013 8.286.000 415.000 6.970.800 900.200 056 90.111.500 25.700 53.092.600 36.993.200 057 175.000 25.700 149.300 058 3.076.900 53 300 2.026.600 997.000 062 390.600 390.600 070 3.878.300 1.039.300 2.183.700 652.700 2.600 082 2.720.000 35.200 1.593.200 1.091.600 083 44.500 28.700 15.800 090 10.400 10.400 Fis. 000 43.874.750 30.152.950 12.035.600 1.686.200 001 32.707.800 32.707.800 003 105.179.000 96.027.400 6.960.400 2.191.200 013 8.286.000 415.000 6.970.800 900.200 056 90.111.500 25.700 53.092.600 36.993.200 057 175.000 25.700 149.300 058 3.076.900 53.300 2.026.600 997.000 062 390.600 390.600 070 3.837.400 1 039.300 2.142.800 652.700 2.600 082 2.720.000 35.200 1.593.200 1.091.600 083 44.500 28.700 15.800 090 10.400 10.400 Seg DOO 92.500 46.000 22.200 24.300 070 40.900 40.900
 
@@ -595,9 +591,7 @@ Secretaria do Plane1amento - Gerência de Programação Orçamentária
 
 Núcleo Central de Informática - Sistema de Elaboração Orçamentária
 
-Distribuição da Despesa por Poder e Órgão
-
-Especificação Esf. Fonte Total Pessoal e Enc. Juros e Enc. da Outras Desp. Investimentos Inversões Amortização Outras Oesp. Sociais Dívida Correntes Financeiras da Dívida de capital
+Distribuição da Despesa por Poder e Órgão Recursos de Todas as Fontes e Transferências Especificação Esf. Fonte Total Pessoal e Enc. Juros e Enc. da Outras Desp. Investimentos Inversões Amortização Outras Oesp. Sociais Dívida Correntes Financeiras da Dívida de capital
 
 083 330.000 180.000 150.000 Fis. 66.694.500 2.124.400 12.926.500 3.830.600 47.270.000 543.000 ººº 046 37 950.000 950.000 37.000.000 058 994.800 566.600 395.600 32.600 070 46 972.000 3.771.900 21.701.200 13 187.400 8.311.500 082 345.600 255.600 90.000 083 330.000 180.000 150.000 Seg 000 40.000 40.000 070 360.000 360.000
 
@@ -611,9 +605,7 @@ Secretaria da Saúde 195.915.600 50.505.300 123.682.000 21.728.300
 
 Secretaria do Planejamento - Gerência de Programação Orçamentária Nücleo Central de 1nforrnáttca - Sistema de Elaboração Orçamentaria
 
-Distribuição da Despesa por Poder e Órgão
-
-Especificação Esf. Fonte Total Pessoal e Enc. Juros e Enc. da Outras Desp. Investimentos Inversões Amortização Outras Desp. Sociais Dívida Correntes Financeiras da Dívida de capital
+Distribuição da Despesa por Poder e Órgão Recursos de Todas as Fontes e Transferências Especificação Esf. Fonte Total Pessoal e Enc. Juros e Enc. da Outras Desp. Investimentos Inversões Amortização Outras Desp. Sociais Dívida Correntes Financeiras da Dívida de capital
 
 Secretaria da Segurança Pública 48.924.900 30.636.200 12.472.700 5 816 000
 
@@ -627,9 +619,7 @@ Secretaria Extraordinária do Meio Ambiente, dos 182.867.900 4.794.700 15.036.00
 
 Secretaria do Planejamento - Gerência de Programação Orçamentária Núcleo Central de Informática - Sistema de Elaboração Orçamentária
 
-Distribuição da Despesa por Poder e Órgão
-
-Especificação Esf. Fonte Total Pessoal e Enc. Juros e Enc. da Outras Desp. Investimentos Inversões Amortização Outras Desp. Sociais Dívida Correntes Financeiras da Dívida de capital
+Distribuição da Despesa por Poder e Órgão Recursos de Todas as Fontes e Transferências Especificação Esf. Fonte Total Pessoal e Enc. Juros e Enc. da Outras Desp. Investimentos Inversões Amortização Outras Desp. Sociais Dívida Correntes Financeiras da Dívida de capital
 
 17.801.600 ººº
 
@@ -649,9 +639,7 @@ Projeto Cooperar 27.610.900 685.000 1.733.200 25.192.700
 
 Secretaria do Planejamento ·Gerência de Programação Orçamentária NUcleo Central de lnformát1ca - Sistema de Elaboração Orçamentária
 
-Distribuição da Despesa por Poder e Órgão
-
-Especificação Esf. Fonte Total Pessoal e Enc. Juros e Enc. da Outras Oesp. Investimentos Inversões Amortização Outras Desp. Sociais Dívida Correntes Financeiras da Dívida de capital
+Distribuição da Despesa por Poder e Órgão Recursos de Todas as Fontes e Transferências Especificação Esf. Fonte Total Pessoal e Enc. Juros e Enc. da Outras Oesp. Investimentos Inversões Amortização Outras Desp. Sociais Dívida Correntes Financeiras da Dívida de capital
 
 Fis. 000 5 511.600 350.000 795.400 4.366.200 048 22.099 300 335.000 937.800 20.826.500
 
@@ -667,9 +655,7 @@ Encargos Gerais do Estado 752.928.550 246.867.000 80.670.900 370.097.950 3.236.0
 
 Secretaria do Plane1amento - Gerência de Programação Orçamentária Nucleo Central de Informática • Sistema de Elaboração Orçamentária
 
-Distribuição da Despesa por Poder e Órgão
-
-Especificação Esf. Fonte Total Pessoal e Enc. Juros e Enc. da Outras Desp. Investimentos Inversões Amortização Outras Oesp. Sociais Dívida Correntes Financeiras da Dívida de capital
+Distribuição da Despesa por Poder e Órgão Recursos de Todas as Fontes e Transferências Especificação Esf. Fonte Total Pessoal e Enc. Juros e Enc. da Outras Desp. Investimentos Inversões Amortização Outras Oesp. Sociais Dívida Correntes Financeiras da Dívida de capital
 
 001 388.495.500 144.071.200 80.670.900 108.672.900 3.026.000 1.000.000 51.054.500 003 100.000 100.000 Fis. 000 314.358 250 52.721.000 261.425.050 210 000 1.100 1.100 001 241.411.300 587.000 80.670.900 105.072.900 3.026.000 1.000.000 51.054.500 003 100.000 100.000 Seg 000 49.974.800 49.974.800 001 147.084.200 143.484.200 3.600.000
 
@@ -995,7 +981,7 @@ ANEXO II PROGRAMAÇÃO A CARGO DOS ÓRGÃOS
 
 PODER LEGISLATIVO
 
-01.000 Assembléia Legislativa 01.101 Assembléia Legislativa Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+01.000 Assembléia Legislativa 01.101 Assembléia Legislativa Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Legislativa 45.386.000 30.657.000 13.879.000 850.000 Ação Legislativa 1.000.000 1.000.000 Apoio Administrativo 1.000.000 1.000.000 Promover ações de apoio governamental. 01.031.5001-2.200 Fis 1.000.000 1.000.000 Divulgação das Atividades Legislativas 001 1.000.000 1.000.000
 
@@ -1009,7 +995,7 @@ Secretaria do Planejamento - Gerência de Programação Orçamentãna NUcleo Cen
 
 " ..- (' \
 
-01.000 Assembléia Legislativa 01.101 Assembléia Legislativa Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de
+01.000 Assembléia Legislativa 01.101 Assembléia Legislativa Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de Sociais Dívida Correntes Capital
 
 01.126.5001-2.023 Fis. 220.000 120.000 100.000 Serviços de Processamento de Dados e 000 60.000 60.000 1nformática 001 160.000 60.000 100.000 \* Adquirir computadores (un) = 20
 
@@ -1023,7 +1009,7 @@ TOTAL 52.679.000 37.100 000 14.729 000 650 000 Fiscal 46.236.000 30.657 000 14.7
 
 ~
 
-02.000 Tribunal de Contas 02.101 Tribunal de Contas Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+02.000 Tribunal de Contas 02.101 Tribunal de Contas Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Legislativa 13.100.000 10.232.200 1.540.000 1.327.800 Controle Externo 12.965.200 10.097 400 1.540.000 1.327.800 Apoio Administrativo 2.362.800 580.000 690.000 1.092.800 Promover ações de apoio governamental. 01.032.5001-1.245 Fis. 1.382.800 100.000 240.000 1.042.800 Modernização do Tribunal de Contas do 000 982.800 240.000 742.800 Estado - PROMETE 001 400.000 100.000 300.000
 
@@ -1041,7 +1027,7 @@ Secretaria do Planeiamento - Gerênaa de Programação Orçamentária Núcleo Ce
 
 (?, iJ J
 
-02.000 Tribunal de Contas 02.101 Tribunal de Contas Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de
+02.000 Tribunal de Contas 02.101 Tribunal de Contas Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de Sociais Dívida Correntes Capital
 
 Apoio Administrativo 134.800 134.800 Promover ações de apoio governamental. 01.122.5001-2. 135 Fis. 134.800 134.800 Encargos com a Previdência Social DOO 134.800 134.800
 
@@ -1055,7 +1041,7 @@ Secretaria do Planeiamento - Gerência de Programação Orçamentária Núcleo C
 
 PODER JUDICIÁRIO
 
-05.000 Justiça Comum 05.101 Justiça Comum Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+05.000 Justiça Comum 05.101 Justiça Comum Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Judiciária 79.044.000 56.260.000 12.900.000 9.884.000 Ação Judiciária 72.844.000 55.810.000 9.550.000 7.484.000 Apoio Administrativo 200.000 200.000 Promover ações de apoio governamental. 02.061.5001-1.521 Fis. 200.000 200.000 Construção do Parque de Estacionamento 000 200.000 200.000 • Construir o parque de estacionamento (un) = Processo Judiciário 72.644.000 55.810.000 9.550.000 7.284.000 Julgar os interesses da sociedade e do Poder Público no Fórum com base nas fontes do Direito. 02.061.5130-1.003 Fis. 200.000 200.000 Recuperação e Reforma do Tribunal de 000 200.000 200.000 Justiça • Recuperar e reformar o Tribunal (un) = 02.061.5130-1.418 Fis. 6.000.000 6.000.000 Construção e Ampliação de Unidades 000 6.000.000 6.000.000 Judiciárias \* Construir e ampliar Fóruns (un) = 13 \* Construir e ampliar depósitos judiciais (un) = 3 • Construir e ampliar casas de juizes (un) = 42 02.061.5130-2.006 Fis. 65.444.000 55.810.000 8.350.000 1.284.000 Processamento de Causas 000 65.444.000 55.810.000 8.350.000 1.284.000
 
@@ -1063,7 +1049,7 @@ Secretaria do P~nejamento ~ Gerência de Programação Orçamentaria Núcleo Cen
 
 ---, 1' ~
 
-05.000 Justiça Comum 05.101 Justiça Comum Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+05.000 Justiça Comum 05.101 Justiça Comum Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 02.061.5130-2.371 Fis. 1.000.000 1.000.000 Reforma e Recuperação de Unidades 000 1.000.000 1.000.000 Judiciárias • Reformar e recuperar Fóruns (un) = 7 • Reformar e recuperar casas de juízes (un) = 2
 
@@ -1079,7 +1065,9 @@ Secretaria do PlaneJamento - Gerência de Programação Orçamentãna Núcleo Ce
 
 Programa de Trabalho R$1,00
 
-05.000 Justiça Comum 05.101 Justiça Comum Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+Recursos de Todas as Fontes e Transferências
+
+05.000 Justiça Comum 05.101 Justiça Comum Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Assistência ao Menor 1.000.000 50.000 350.000 600.000 Amparar e proteger o menor, visando o desenvolvimento de sua personalidade e sua integração na vida comunitária. 02.421.5132-1.029 Fis. 500.000 500.000 Construção do Complexo Judiciário da 000 500.000 500.000 Infância e da Juventude \* Construir complexos (un) = 2 02.421.5132-2. 116 Fís. 500.000 50.000 350.000 100.000 Promoção e Defesa dos Direitos do Menor 000 500.000 50.000 350.000 100.000
 
@@ -1095,7 +1083,7 @@ TOTAL 94.444.000 71.260 000 13.300.000 9.884.000 79.444.000 56260.000 13.300.000
 
 ;- (' (
 
-05.000 Justiça Comum 05.102 Encargos Judiciários Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+05.000 Justiça Comum 05.102 Encargos Judiciários Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Encargos Especiais 26.699.500 26.699.500 Outros Encargos Especiais 26.699.500 26.699.500 28.846.0000-7.001 Fis. 26.699.500 26.699.500 Execução de Sentenças Judiciárias 000 24.676.300 24.676.300 \* Precatórios (un) = 34 001 2.023.200 2.023.200
 
@@ -1107,9 +1095,7 @@ Secretaria do Plane1amento - Gerénc1a de Programação Orçamentária Núcleo C
 
 MINISTÉRIO PÚBLICO
 
-16.000 Ministério Público 16.101 Ministério Público Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
-
-Sociais Divida Correntes Capital
+16.000 Ministério Público 16.101 Ministério Público Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Divida Correntes Capital
 
 Judiciária 30.795.000 24.656.600 4.500.400 1.638.000
 
@@ -1131,9 +1117,9 @@ Secretar~ do Planejamento - Gerência de Programação Orçament<ina Núcleo Cen
 
 Programa de Trabalho R$1,00
 
-16.000 Ministério Público 16.101 Ministério Público Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+Recursos de Todas as Fontes e Transferências
 
-Sociais Divida Correntes Capital
+16.000 Ministério Público 16.101 Ministério Público Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Divida Correntes Capital
 
 Defender em juízo os interesses da sociedade. 02.122.5103-1.341 Fis. 600.000 600.000 Ampliação de Promotorias 000 600.000 600.000 \* Ampliar promotorias (m 2 ) = 2.250 02.122.5103-1.489 Fis. 500.000 500.000 Recuperação de Promotorias 000 500.000 500.000 \* Recuperar promotorias (un) = 6 Tecnologia da Informação 897.000 444.000 453.000 Apoio Administrativo 897.000 444.000 453.000 Promover ações de apoio governamental. 02. 126.5001-2.023 Fis. 897.000 444.000 453.000 Serviços de Processamento de Dados e 000 897.000 444.000 453.000 1nformática
 
@@ -1147,7 +1133,7 @@ Secretaria do PlaneJamento - Gerência de Programação Orçamentária Núcleo C
 
 PODER EXECUTIVO
 
-08.000 Gabinete do Vice-Governador 08.101 Gabinete do Vice-Governador Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+08.000 Gabinete do Vice-Governador 08.101 Gabinete do Vice-Governador Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Administração 214.900 31.100 158.400 25.400 Administração Geral 160.500 25.100 120.000 15.400 Apoio Administrativo 160.500 25.100 120.000 15.400 Promover ações de apoio governamental. 04.122.5001-2.010 Fis. 150.500 25.100 110.000 15.400 Assessoramento Superior 000 150.500 25.100 110.000 15.400
 
@@ -1159,9 +1145,7 @@ Assistência Social 185.400 185.400 Assistência Comunitária 185.400 185.400
 
 Secretaria do Planejamento - Gerência de Programação Orçamentária NLicleo Central de Informática Sistema de Elaboração Orçamentária
 
-08.000 Gabinete do Vice-Governador 08.101 Gabinete do Vice-Governador Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
-
-Sociais Divida Correntes Capital
+08.000 Gabinete do Vice-Governador 08.101 Gabinete do Vice-Governador Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Divida Correntes Capital
 
 Ação Social 185.400 185.400 Assistir, amparar e apoiar pessoas carentes, individual ou coletivamente, visando reduzir os desequilíbrios sociais. 08.244,5021 ·2.413 Seg. 185.400 185.400 Assistência Social Geral 000 185.400 185.400
 
@@ -1173,7 +1157,7 @@ Secretaria do Planejamento - Gerência de Programação Orçamentária Núdeo Ce
 
 t 'e'
 
-09.000 Gabinete Civil 09.101 Gabinete Civil Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+09.000 Gabinete Civil 09.101 Gabinete Civil Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Administração 2.547.300 80.200 2.397.600 69.500 Administração Geral 2.437.500 80.200 2.317.800 39.500 Apoio Administrativo 2.437.500 80.200 2.317.800 39.500 Promover ações de apoio governamental. 04. 122.5001-2.01 o Fis. 1.799.400 80.200 1.704.200 15.000 Assessoramento Superior 000 215.200 80.200 120.000 15.000 001 1.584.200 1.584.200 04.122.5001-2. 133 Fis. 40.000 40.000 Reparos e Conservação de Veiculas 000 40000 40.000 \* Conservar veículos (un) = 12 04.122.5001-2.202 Fis. 598.100 573.600 24.500 Manutenção dos Palácios e Residência 000 598.100 573.600 24.500 Oficial
 
@@ -1181,7 +1165,7 @@ Tecnologia da Informação 109.800 79.800 30.000 Apoio Administrativo 109.800 79
 
 Secretaria do Plane1amento - Gerência de Programação Orçamentária NUcleo Central de Informática - Sistema de Elaboração Orçamentária
 
-09.000 Gabinete Civil 09. 101 Gabinete Civil Especificaçáo Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+09.000 Gabinete Civil 09. 101 Gabinete Civil Especificaçáo Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Assistir, amparar e apoiar pessoas carentes, individual ou coletivamente, visando reduzir os desequilíbrios sociais. 08.244.5021-2.413 Seg. 3.099.200 3.099.200 Assistência Social Geral DOO 3.099.200 3.099.200
 
@@ -1195,7 +1179,7 @@ Seguridade 3.099.200 3.099.200
 
 Secretaria do Plane1amento - Gerência de Programação Orçamentária NUcieo Central de Informática - Sistema de Elaboração Orçamentária
 
-10.000 Gabinete Militar 10.101 Gabinete Militar Especificaçáo Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+10.000 Gabinete Militar 10.101 Gabinete Militar Especificaçáo Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Administração 1.590.000 250.000 1.280.000 60.000 Administração Geral 1.590.000 250.000 1.280.000 60.000 Apoio Administrativo 1.590.000 250.000 1.280.000 60.000 Promover ações de apoio governamental. 04.122.5001-2.011 Fis. 490.000 250.000 230.000 10.000 Assessoramento Militar 000 260.000 250.000 10.000 001 230.000 230.000 04. 122.5001-2.133 Fis. 250.000 250.000 Reparos e Conservação de Veiculas 000 250.000 250.000 \* Conservar veículos (un) = 61
 
@@ -1205,7 +1189,7 @@ TOTAL 1.590.000 250.000 1.280.000 60.000 Fiscal 1.590.000 250.000 1.280.000 60.0
 
 Secretaria do Planejamento - Gerência de Programação Orçamentária NUcleo Central de Informática - Sistema de Elaboração Orçamentária
 
-11.000 Secretaria de Controle da Despesa Pública 11.101 Secretaria de Controle da Despesa Pública Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+11.000 Secretaria de Controle da Despesa Pública 11.101 Secretaria de Controle da Despesa Pública Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Administração 516.800 77.400 309.600 129.800 Administração Geral 43.000 10.000 28.000 5.000 Apoio Administrativo 43.000 10.000 28.000 5.000 Promover ações de apoio governamental. 04.122.5001-2.010 Fis. 43.000 10.000 28.000 5.000 Assessoramento Superior 000 43.000 10.000 28.000 5.000
 
@@ -1217,7 +1201,7 @@ Secretaria do Planejamento - Gerência de Programação Orçamentária Núc~ Cen
 
 r ''°': G '::,,
 
-11.000 Secretaria de Controle da Despesa Pública 11.101 Secretaria de Controle da Despesa Pública Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de
+11.000 Secretaria de Controle da Despesa Pública 11.101 Secretaria de Controle da Despesa Pública Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de Sociais Dívida Correntes Capital
 
 Apoio Administrativo 30.000 30.000 Promover ações de apoio governamental. 04.128.5001-2.030 Fis. 30.000 30.000 Capacitação de Recursos Humanos 000 30.000 30.000 \* Treinamentos (pessoa)= 100
 
@@ -1227,7 +1211,7 @@ TOTAL 516.800 77.400 309.600 129.800 Fiscal 516.800 77.400 309.600 129.800
 
 Secretaria do Planejamento - Gerência de Programação Orçamentária Núcleo Central de lnformát1ca - Sistema de Elaboração Orçamentária
 
-12.000 Secretaria Extraordinária de Articulação Governamental 12.101 Gabinete do Secretário Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de
+12.000 Secretaria Extraordinária de Articulação Governamental 12.101 Gabinete do Secretário Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de Sociais Dívida Correntes Capital
 
 Administração 300.000 21.000 253.000 26.000 Administração Geral 264.000 21.000 227.000 16.000 Apoio Administrativo 264.000 21.000 227.000 16.000 Promover ações de apoio governamental. 04.122.5001-1.331 Fis. 50.000 50.000 Reforma e Recuperação da Sede 000 50.000 50.000
 
@@ -1243,7 +1227,7 @@ TOTAL 300.000 21.000 253.000 26.000 Fiscal 300.000 21.000 253.000 26.000
 
 Secretaria do Plane1amento - Geréncia de Programação Orçamentária Núcleo Central de Informática Sistema de Elaboraçêo Orçamentána )\
 
-13.000 Procuradoria Geral do Estado 13.101 Procuradoria Geral do Estado Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de
+13.000 Procuradoria Geral do Estado 13.101 Procuradoria Geral do Estado Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de Sociais Dívida Correntes Capital
 
 Judiciária 608.300 65.000 498.300 45.000 Defesa do Interesse Público no Processo 385.000 50.000 315.000 20.000 Judiciário Defesa do Interesse do Poder Público no 385.000 50.000 315.000 20.000 Processo Judiciário Defender em juízo os interesses do Poder Público 02.062.5107-2.012 Fis. 385.000 50.000 315.000 20.000 Assessoramento Jurídico 000 385.000 50.000 315.000 20.000
 
@@ -1251,7 +1235,7 @@ Administração Geral 116.300 15.000 101.300 Apoio Administrativo 116.300 15.000
 
 02.122.5001-2.133 Fis. 16.500 16.500 Reparos e Conservação de Veiculas 000 16.500 16.500 • Conservar veículos (un) = 12 Tecnologia da Informação 77.000 62.000 15.000 Apoio Administrativo 77.000 62.000 15.000 Promover ações de apoio governamental. 02.126.5001-2.023 Fis. 77.000 62.000 15.000 Serviços de Processamento de Dados e 000 77.000 62.000 15.000 1nformática \* Adquirir estações de trabalho (un) = 25 Formação de Recursos Humanos 30.000 20.000 10.000 Apoio Administrativo 30.000 20.000 10.000 Secretaria do PlaneJamento • Gerência de Programação Orçamentária Núcleo Central de Informática - Sistema de Elaboração Orçamentária
 
-13.000 Procuradoria Geral do Estado 13.101 Procuradoria Geral do Estado Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+13.000 Procuradoria Geral do Estado 13.101 Procuradoria Geral do Estado Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Promover ações de apoio governamental. 02, 128.5001-2.030 Fis. 30.000 20.000 10.000 Capacitação de Recursos Humanos 000 30.000 20.000 10.000 \* Treinamentos (pessoa)= 100 Encargos Especiais 224.000 224.000 Outros Encargos Especiais 224.000 224.000 28.846,0000-7.001 Fis. 224.000 224.000 Execução de Sentenças Judiciãrias 000 224.000 224.000 \* Precatórios (un) = 19
 
@@ -1261,9 +1245,7 @@ Secretaria do Plane1amento - Gerência de Programação Orçamentária Núcleo C
 
 '>! , ~
 
-14.000 Procuradoria Geral da Defensoria Pública 14.101 Procuradoria Geral da Defensoria Pública Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
-
-Sociais Divida Correntes Capital
+14.000 Procuradoria Geral da Defensoria Pública 14.101 Procuradoria Geral da Defensoria Pública Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Divida Correntes Capital
 
 Essencial à Justiça 219.000 50.000 143.000 26.000
 
@@ -1275,13 +1257,13 @@ TOTAL 219.000 50.000 143.000 26.000 Fiscal 219.000 50.000 143.000 26.000
 
 Secretaria do Plane1amento - Gerência de Programação Orçamentária Núcleo Central de Informática Sistema de Elaboração Orçamentária
 
-15.000 Polícia Militar da Paraíba 15.101 Comando Geral da Polícia Militar Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+15.000 Polícia Militar da Paraíba 15.101 Comando Geral da Polícia Militar Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Segurança Pública 49.552.600 47.222.500 2.055.600 274.500 Planejamento e Orçamento 48.030.300 47.222.500 785.800 22.000 Apoio Administrativo 48.030 300 47.222.500 785.800 22.000 Promover ações de apoio governamental. 06.121.5001-2.098 Fis. 48 030 300 47.222.500 785.800 22.000 Supervisão e Coordenação do Serviço Militar 000 1.323.600 515.800 785.800 22.000 001 46.706.700 46.706.700 Administração Geral 819.500 809.000 10.500 Apoio Administrativo 819.500 809.000 10.500 Promover ações de apoio governamental. 06.122.5001-2.089 Fis. 59500 49.000 10.500 Manutenção de Creches 000 59.500 49.000 10.500 \* Manter creches (un) = 3 \* Beneficiar crianças (pessoa) = 300 06.122.5001-2.133 Fis. 760.000 760.000 Reparos e Conservação de Veículos 001 760.000 760.000 \* Conservar veículos (un) = 408 Tecnologia da Informação 362.000 240.000 122.000 Apoio Administrativo 362.000 240.000 122.000 Promover ações de apoio governamental. 06.126.5001-1.043 Fis. 165.000 65.000 100.000 Instalações de Redes Informatizadas 001 165.000 65.000 100.000 • Instalar redes informatizas (un) = 70
 
 Secretaria do Plane1amento - Gerência de Programação Orçamentãna Núcleo Central de Informática - Sistema de Elaboração Orçamentária
 
-15.000 Polícia Militar da Paraíba 15.101 Comando Geral da Polícia Militar Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+15.000 Polícia Militar da Paraíba 15.101 Comando Geral da Polícia Militar Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 06. 126.5001-2.023 Fis. 197.000 175.000 22.000 Serviços de Processamento de Dados e 000 197.000 175.000 22.000 Informática \* Adquirir programas (un) = 9
 
@@ -1291,7 +1273,7 @@ Informação e Inteligência 44.500 44.500 Apoio Administrativo 44.500 44.500 Pr
 
 Secretaria do Planejamento ~ Gerência de Programação Orçamentária Núcleo Central de Informática - Sistema de Elaboração Orçamentária
 
-15.000 Polícia Militar da Paraíba 15.101 Comando Geral da Polícia Militar Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+15.000 Polícia Militar da Paraíba 15.101 Comando Geral da Polícia Militar Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Educação 380.000 138.000 227.000 15.000 Ensino Fundamental 380.000 138.000 227.000 15.000 Apoio Administrativo 380.000 138.000 227.000 15.000 Promover ações de apoio governamental. 12.361.5001-2.349 Fis. 380.000 138.000 227.000 15.000 Administração e Manutenção do Colégio da 000 380.000 138.000 227.000 15.000 Policia Militar \* Ofertar vagas para o 1° grau (pessoa)= 800 \* Ofertar vagas para o 2° grau (pessoa) = 300
 
@@ -1299,7 +1281,7 @@ TOTAL 49.932.600 47.360.500 2.282.600 289.500 Fiscal 49.932.600 47.360.500 2.282
 
 Secretaria do Plane1amento - Gerência de Programação Orçamentária Núcleo Central de lnfomiática - Sistema de Elaboração Orçamentária
 
-15.000 Polícia Militar da Paraíba 15.102 Diretoria de Apoio Logístico Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+15.000 Polícia Militar da Paraíba 15.102 Diretoria de Apoio Logístico Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Segurança Pública 3.097.200 3.081.500 15.700 Policiamento 536.200 529.000 7.200 Apoio Administrativo 400.000 400.000 Promover ações de apoio governamental. 06.181.5001-2.340 Fis. 400.000 400.000 Aquisição de Fardamento para a Policia 000 400.000 400.000 Militar \* Adquirir fardamentos (un) = 9.000 Infra-Estrutura Básica da Policia Militar 136.200 129.000 7.200 Proporcionar melhores condições de trabalho e atendimento ao Público. 06.181.5087-2.102 Fis. 136.200 129.000 7.200 Manutenção e Suprimento de Material Bélico 000 136.200 129.000 7.200 \* Manter unidades militares (un) = 34
 
@@ -1309,9 +1291,7 @@ Atenção Básica 54.500 54.500 Apoio Administrativo 54.500 54.500 Promover aç�
 
 Secretaria do Plane1amento - Gerênaa de Programação Orçamentária Núcleo Central de Informática - Sistema de Elaboração Orçamentána
 
-15.000 Polícia Militar da Paraiba 15.102 Diretoria de Apoio Logistico Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortizaçáo Outras
-
-Sociais Divida Correntes Caprtal
+15.000 Polícia Militar da Paraiba 15.102 Diretoria de Apoio Logistico Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortizaçáo Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Divida Correntes Caprtal
 
 Alimentação e Nutrição 2.450.000 2.450.000 Apoio Administrativo 2.450.000 2.450.000 Promover ações de apoio governamental. 06.306.5001-2.339 Fis. 2.450.000 2.450.000 Manutenção dos Ranchos da Policia Militar 000 2.400.000 2.400.000 \* Beneficiar policiais militares (pessoa)= 7.000 001 50.000 50.000
 
@@ -1319,7 +1299,7 @@ TOTAL 3.097.200 3.081.500 15.700 Fiscal 3.097.200 3.081.500 15.700
 
 Secretaria do Planeiamento - Gerência de Programação Orçamentária Núcleo Central de Informática - Sistema de Elaboração Orçamentária
 
-15.000 Policia Militar da Paraíba 15.103 Comando de Policiamento Militar Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+15.000 Policia Militar da Paraíba 15.103 Comando de Policiamento Militar Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Segurança Pública 800.000 280.000 460.000 60.000 Policiamento 800.000 280.000 460.000 60.000 Preservação da Ordem Pública 755.000 280.000 460.000 15.000 Proporcionar segurança a comunidade. 06.181.5085-2.104 Fis. 755.000 280.000 460.000 15.000 Defesa Interna e Preservação da Ordem 000 300.000 300.000 Pública 001 455.000 280.000 160.000 15.000
 
@@ -1329,7 +1309,7 @@ TOTAL 800.000 280.000 460.000 60.000 Fiscal 800.000 280.000 460.000 60.000
 
 Secretaria do Planeiamento - Gerêncra de Programação Orçamentária Núcleo Central de Informática - Sistema de Elaboração Orçamentária
 
-15.000 Polícia Militar da Paraiba 15.104 Corpo de Bombeiros Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+15.000 Polícia Militar da Paraiba 15.104 Corpo de Bombeiros Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Segurança Pública 169.500 14.500 i 75.000 80.000 Policiamento 169.500 14.500 75.000 80.000 Preservação da Ordem Pública 89.500 14.500 75.000 Proporcionar segurança a comunidade. 06.181.5085-2.105 Fis 89.500 14.500 75.000 Combate e Prevenção Contra Incêndios 000 89.500 14.500 75.000
 
@@ -1339,7 +1319,7 @@ TOTAL 169.500 14.500 75.000 80.000 Fiscal 169.500 14.500 75.000 80.000
 
 Secretaria do Planeiamento - Gerência de Programação Orçamentária Núcleo Central de Informática - Sistema de Elaboração Orçamentária
 
-15.000 Polícia Militar da Paraíba 15.105 Comando de Polícia de Trânsito Especificação Esf. Fonte Total Pessoate Juros e Outras Investimentos Inversões Amortizaçáo Outras
+15.000 Polícia Militar da Paraíba 15.105 Comando de Polícia de Trânsito Especificação Esf. Fonte Total Pessoate Juros e Outras Investimentos Inversões Amortizaçáo Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Segurança Pública 46.300 38.300 8.000 Policiamento 46.300 38.300 8.000 Preservação da Ordem Pública 46.300 38.300 8.000 Proporcionar segurança a comunidade. 06.181.5085-2.090 Fis 46.300 38.300 8.000 Fiscalização e Controle do Trânsito Urbano e 001 46.300 38.300 8.000 Rural
 
@@ -1349,7 +1329,9 @@ Secretaria do Plane1arnento - Gerência de Programação Orçamentária Núcleo 
 
 Programa de Trabalho R$1,00
 
-15.200 Policia Militar da Paraiba - Entidades Supervisonadas 15.201 Instituto Hospitalar General Edson Ramalho Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+Recursos de Todas as Fontes e Transferências
+
+15.200 Policia Militar da Paraiba - Entidades Supervisonadas 15.201 Instituto Hospitalar General Edson Ramalho Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Segurança Pública 4.533.900 2.665.000 1.816.400 52.500 Assistência Hospitalar e Ambulatorial 4.533.900 2.665.000 1.816.400 52.500 Saúde do Cidadão 4.533.900 2.665.000 1.816.400 52.500 Proporcionar saúde de qualidade a população. 06.302.5088-2.847 Fis. 4.533.900 2.665.000 1.816.400 52.500 Atividades a Cargo do Instituto Hospitalar 000 150.000 150.000 General Edson Ramalho 057 4.383.900 2.665.000 1.666.400 52.500
 
@@ -1367,7 +1349,9 @@ TOTAL: 5.709.300
 
 Programa de Trabalho R$1,00
 
-15.000 Policia Militar da Paraiba 15.201 Instituto Hospitalar General Edson Ramalho Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de
+Recursos de Todas as Fontes e Transferências
+
+15.000 Policia Militar da Paraiba 15.201 Instituto Hospitalar General Edson Ramalho Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de Sociais Dívida Correntes Capital
 
 Segurança Pública 5.709.300 3.285.000 2.371.800 52.500 Assistência Hospitalar e Ambulatorial 5.709.300 3.285.000 2.371.800 52.500 Saúde do Cidadão 5. 709.300 3.285.000 2.371.800 52.500 Proporcionar saúde de qualidade a população. 06.302.5088-2.330 Fis. 5.709.300 3.285.000 2.371.800 52.500 Assistência Médico-Hospitalar e 000 150.000 150.000 Odontológica 057 4.383.900 2.665.000 1.666.400 52.500 \* Consultas odontológicas (un) = 36.047 070 1.175.400 620.000 555.400 \* Internamentos (un) = 2.749 "' Consultas médicas (un) = 226.925
 
@@ -1389,7 +1373,7 @@ Secretaria do Planejamento - Gerência de Programação Orçamentãria Núcleo C
 
 \, /-. ,! t\_\_,
 
-17.000 Secretaria do Planejamento 17.101 Gabinete do Secretário Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+17.000 Secretaria do Planejamento 17.101 Gabinete do Secretário Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Formação de Recursos Humanos 16.000 5.000 11.000 Apoio Administrativo 16.000 5.000 11.000' Promover ações de apoio governamental. 04.128.5001-2.030 Fis. 16.000 5.000' 11.000, Capacitação de Recursos Humanos 000 16.000 5.000 11.000 \* Treinamentos (pessoa) = 45 Encargos Especiais 350.000 350.000 Outros Encargos Especiais 350.000 350.000 28.846.0000-7.020 Fis. 350.000 350.000 Participação do Estado no Capital da 000 350.000 350.000 Companhia de Processamento de Dados da Paraiba ------ -- --- TOTAL 1.283.700 66.000 757.700' 110.000' 350.000 Fiscal 1.283.700 66.000 757.700' 110.000: 350.000
 
@@ -1397,7 +1381,7 @@ Formação de Recursos Humanos 16.000 5.000 11.000 Apoio Administrativo 16.000 5
 
 Secretaria do Planejamento - Gerência de Programação Orçamentária Núcleo Central de lnlormát1ca - Sistema de Elaboração Orçamentária
 
-17.000 Secretaria do Planejamento 17.104 Gerência do Núcleo Central de Informática Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de
+17.000 Secretaria do Planejamento 17.104 Gerência do Núcleo Central de Informática Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de Sociais Dívida Correntes Capital
 
 Administração 800.000 700.000 100.000 Tecnologia da Informação 800.000 700.000 100.000 Apoio Administrativo 800.000 700.000 100.000 Promover ações de apoio governamental. 04.126.5001-2.023 Fis 800.000 700.000 100.000 Serviçcs de Processamento de Dados e 000 800.000 700.000 100.000 Informática \* Adquirir equipamentos de informática (un) = 25 • Treinamentos (pessoa)= 50
 
@@ -1405,9 +1389,7 @@ TOTAL 800.000 700.000 100.000 Fiscal 800.000 700.000 100.000.
 
 <, \ Secretaria do PlaneJamento - Gerência de Programação Orçamentária Núcleo Central de Informática - Sistema de Elaboração Orçamentária
 
-17.200 Secretaria do Planejamento - Entidades Supervisionadas 17.201 Instituto de Desenvolvimento Municipal e Estadual da Paraíba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
-
-Sociais Divida Correntes Capital
+17.200 Secretaria do Planejamento - Entidades Supervisionadas 17.201 Instituto de Desenvolvimento Municipal e Estadual da Paraíba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Divida Correntes Capital
 
 Administração 279.200 74.600 188.200 16.400 Planejamento e Orçamento 165.600 68.200 86.000 11.400 Desenvolvimento Municipal e de 40.400 18.000 22.400 Comunidades Promover o desenvolvimento econômico-social dos municipios e comunidades. 04.121.5089-2.806 Fis. 40.400 18.000 22.400 Atividades a Cargo do Instituto de 000 40.400 18.000 22.400 Desenvolvimento Municipal e Estadual da Paraíba
 
@@ -1423,7 +1405,9 @@ Secretaria do Planejamento - Gerência de Programação Orçamentária Núcleo C
 
 Programa de Trabalho R$ 1.00
 
-17.200 Secretaria do Planejamento - Entidades Supervisionadas 17.201 Instituto de Desenvolvimento Municipal e Estadual da Paraíba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de
+Recursos de Todas as Fontes e Transferências
+
+17.200 Secretaria do Planejamento - Entidades Supervisionadas 17.201 Instituto de Desenvolvimento Municipal e Estadual da Paraíba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de Sociais Dívida Correntes Capital
 
 04.122.5001-2.806 Fis. 72.800 1.800 70.000 1.000 Atividades a Cargo do Instituto de 000 72.800 1.800 70.000 1.000 Desenvolvimento Municipal e Estadual da Paraíba
 
@@ -1489,9 +1473,7 @@ Xl.00.00 OUTRAS RECBTAS DE CAPITAL 8.700
 
 TOTAL: 991.400
 
-17.000 Secretaria do Planejamento 17.201 Instituto de Desenvolvimento Municipal e Estadual da Paraiba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
-
-Sociais Divida Correntes Capital
+17.000 Secretaria do Planejamento 17.201 Instituto de Desenvolvimento Municipal e Estadual da Paraiba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Divida Correntes Capital
 
 Administração 991.400 329.500 553.500 108.400 Planejamento e Orçamento 842 000 316.600 430.700 94.700 Desenvolvimento Municipal e de 302.800 117.000 160.600 25.200 Comunidades Promover o desenvolvimento econômico~social dos municípios e comunidades. 04. 121.5089-2.337 Fis. 302.800 117.000 160.600 25.200 Apoio ao Desenvolvimento Municipal e de 000 40.400 18.000 22.400 Comunidades 070 81.700 7.800 72.900 1.000 \* Elaborar projetos técnicos de engenharia e 082 123.700 71.200 45.000 7.500 arquitetura (un) = 25 083 57.000 20.000 20.300 16.700 \* Elaborar legislação municipal básica (un) = 30 \* Elaborar plano diretor municipal (un) = 27 \* Elaborar mapas básicos municipais (un) = 53 Estudos Técnicos. Cientificas e de Pesquisa 539.200 199.600 270.100 69.500 Realizar estudos e pesquisas que garantam a produção de indicadores sociais e econômicos necessários ao planejamento estadual e municipal.
 
@@ -1501,9 +1483,7 @@ Administração 991.400 329.500 553.500 108.400 Planejamento e Orçamento 842 00
 
 Secretaria do PlaneJamento - Gerência de Programação Orçamentária Núcleo Central de Informática - Sistema de Elaboração Orçamentária
 
-17.000 Secretaria do Planejamento 17.201 Instituto de Desenvolvimento Municipal e Estadual da Paraíba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
-
-Sociais Divida Correntes Capital
+17.000 Secretaria do Planejamento 17.201 Instituto de Desenvolvimento Municipal e Estadual da Paraíba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Divida Correntes Capital
 
 04. 121.5090-2.491 Fis. 21.500 4.000 14.500 3.000 Sistema de Informações Estatiticas do 000 7.000 2.000 5000 Estado da Paraíba 070 6.200 1.000 4.200 1.000. • Implantar banco de dados (un) = 1 082 8.300 1.000 5.300 2.000
 
@@ -1515,9 +1495,7 @@ Secretaria do Planejamento - Gerência de Programação Orçamentária Núcleo C
 
 ,-; ;;.
 
-17.000 Secretaria do Planejamento 17.201 Instituto de Desenvolvimento Municipal e Estadual da Paraíba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
-
-Sociais Divida Correntes Capital
+17.000 Secretaria do Planejamento 17.201 Instituto de Desenvolvimento Municipal e Estadual da Paraíba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Divida Correntes Capital
 
 Formação de Recursos Humanos 12.100 1.700 10.400 Apoio Administrativo 12100 1.700 10.400 Promover ações de apoio governamental. 04.128.5001-2.030 Fis. 12.100 1.700 10.400 Capacitação de Recursos Humanos 000 12.100 1.700 10.400 \* Treinamentos (pessoa) = 75
 
@@ -1525,7 +1503,7 @@ TOTAL 991.400 329.500 553.500 108.400 Fiscal 991.400 329.500 553.500 108.400
 
 Secretaria do Plane1amento - Gerência de Programação Orçamentária Núcleo Central de Informática - Sistema de E~boração Orçamentária
 
-17 .200 Secretaria do Planejamento - Entidades Supervisionadas 17.202 Companhia de Processamento de Dados da Paraíba Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+17 .200 Secretaria do Planejamento - Entidades Supervisionadas 17.202 Companhia de Processamento de Dados da Paraíba Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Administração 86.000 40.000 46.000 Tecnologia da Informação 86.000 40.000 46.000 Informatização dos Serviços da Administração 86.000 40.000 46.000 Pública Estadual Modernizar o serviço publico através da tecnologia da informação 04.126.5020-1.827 Fis. 86.000 40.000 46.000 Projetos a Cargo da Companhia de 000 86.000 40.000 46.000 Processamento de Dados da Paraíba
 
@@ -1547,7 +1525,7 @@ CÓIJGO ElSPS::IRCAÇÃO D13SDOBRAM ENTO FONTE CAT. S::ON.
 
 TOTAL: 10.183.000
 
-17.000 Secretaria do Planejamento 17.202 Companhia de Processamento de Dados da Paraíba Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de
+17.000 Secretaria do Planejamento 17.202 Companhia de Processamento de Dados da Paraíba Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de Sociais Dívida Correntes Capital
 
 Administração 10.171.000 4.559.000 4.995.000 617.000
 
@@ -1565,7 +1543,7 @@ Encargos Especiais 12.000 12.000 Outros Encargos Especiais 12.000 12.000 28.846.
 
 TOTAL 10.183.000 4.559.000 5.007.000 617.000 10.183.000 4.559.000 5.007.000 617000 Fiscal
 
-18.000 Escritório de Representação do Governo do Estado em Campina Grande 18.101 Gabinete do Secretário Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+18.000 Escritório de Representação do Governo do Estado em Campina Grande 18.101 Gabinete do Secretário Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Administração 293.000 3.000 260.000 30.000 Administração Geral 113.000 3.000 80.000 30.000 Apoio Administrativo 113.000 3.000 80.000 30.000 Promover ações de apoio governamental. 04.122.5001-2.41 o Fis. 113.000 3.000 80.000 30.000 Manutenção de Serviços Administrativos 000 113.000 3.000 80.000 30.000
 
@@ -1591,9 +1569,7 @@ TOTAL 1.435.000 57.000 1.232.000 136.000 10.000 1.435.000 57.000 1.232.000 136.0
 
 Secretaria do PlaneJamento - Gerência de Programação Orçamentária ºº Núcleo Central de lnformá!K:a - Sistema de Elaboração Orçamentária
 
-19.000 Secretaria da Administração 19.104 Núcleo Setorial de Informática Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
-
-Sociais Divida Correntes Capital
+19.000 Secretaria da Administração 19.104 Núcleo Setorial de Informática Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Divida Correntes Capital
 
 Administração 135.000 95.000 40.000 Tecnologia da Informação 135.000 95.000 40.000 Apoio Administrativo 135.000 95.000 40.000 Promover ações de apoio governamental. 04, 126.5001-2.023 Fis. 135.000 95.000 40.000 Serviços de Processamento de Dados e 001 135.000 95.000 40.000 lnfonmática \* Adquirir impressoras (un) = 70 \* Adquirir componentes periféricos (un) = 300 \* Adquirir computadores (un) = 70
 
@@ -1601,7 +1577,7 @@ TOTAL 135.000 95.000 40.000 Fiscal 135.000 95.000 40.000
 
 \' "\ ov Seaetami do Planeiamento Gerência de Programação Orçamentária Nücleo Central de lnf01TT1át1ca - Sistema de Elaboração Orçamentária
 
-19.200 Secretaria da Administração - Entidades Supervisionadas 19.201 Instituto de Previdência do Estado da Paraíba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de
+19.200 Secretaria da Administração - Entidades Supervisionadas 19.201 Instituto de Previdência do Estado da Paraíba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de Sociais Dívida Correntes Capital
 
 Administração 10.000 10.000 Administração Geral 10000 10.000 Apoio Administrativo 10.000 10.000 Promover ações de apoio governamental. 04.122.5001-2.826 Fis. 10.000 10.000 Atividades a Cargo do Instituto de Previdência 000 10.000 10.000 do Estado da Paraíba
 
@@ -1615,9 +1591,7 @@ Proteção e Beneficias ao Trabalhador 50.000 50.000 Apoio Administrativo 50.000
 
 Secretaria do Plane1amento - Gerência de Programação Orçamentána Núcleo Central de Informática - Sistema de Elaboração Orçamentária
 
-19.200 Secretaria da Administração - Entidades Supervisionadas 19.201 Instituto de Previdência do Estado da Paraíba Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
-
-Sociais Divida Correntes Capital
+19.200 Secretaria da Administração - Entidades Supervisionadas 19.201 Instituto de Previdência do Estado da Paraíba Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Divida Correntes Capital
 
 Promover ações de apoio governamental. 09.331.5001-2.826 Seg 50.000 50.000 Atividades a Cargo do Instituto de Previdência 000 50.000 50.000 do Estado da Paraiba Encargos Especiais 41.000 41.000 Outros Encargos Especiais 41.000 41.000 28.846.0000-7.826 Fis. 41.000 41.000 Operações Especiais a Cargo do Instituto de 000 41.000 41 000 Previdência do Estado da Paraiba
 
@@ -1647,7 +1621,7 @@ CÓIJGO EiSPB::IACAÇÃO DEiSDOBRAM ENTO FONTE CAT. B::ON.
 
 TOTAL: 129.291.500
 
-19.000 Secretaria da Administração 19.201 Instituto de Previdência do Estado da Paraíba Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+19.000 Secretaria da Administração 19.201 Instituto de Previdência do Estado da Paraíba Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Administração 510.000 510.000 Administração Geral 510.000 510 000 Apoio Administrativo 510.000 510.000 Promover ações de apoio governamental. 04.122.5001-2.142 Fis 510.000 510.000 Formação do Patrimônio do Servidor Público 000 10.000 10.000 070 500.000 500.000 Previdência Social 126.090.500 100.464.500 22.161.000 2.365.000 1.100.000 Administração Geral 16.278.000 9.085.000 4.828.000 2.365.000 Apoio Administrativo 16.278.000 9.085.000 4.828.000 2.365.000 Promover ações de apoio governamental. 09.122.5001-1.002 Seg. 150.000 150.000 Aquisição de Veiculas 070 150.000 150.000 \* Adquirir veículos (un) = 8 09.122.5001-2.41 o Seg 16.128.000 9.085.000 4.828.000 2.215.000 Manutenção de Serviços Administrativos 000 1.093.000 1.015.000 63.000 15.000 070 15.035.000 8.070.000 4.765.000 2.200.000 Previdência do Regime Estatutário 80.864.500 80.864.500 09.272.0000-7.002 Seg. 80.864.500 80.864.500 Encargos com Inativos e Pensionistas 000 100.000 100.000 070 80.764.500 80.764.500 Assistência Hospitalar e Ambulatorial 26.298.000 10.515.000 15.783.000 Apoio Administrativo 26.298.000 10.515.000 15.783.000 Promover ações de apoio governamental.
 
@@ -1655,9 +1629,7 @@ Secretaria do Planeiamento - Gerência de Programação Orçamentária Núcleo C
 
 j~I\
 
-19.000 Secretaria da Administração 19.201 Instituto de Previdência do Estado da Paraiba Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
-
-Sociais Divida Correntes Capital
+19.000 Secretaria da Administração 19.201 Instituto de Previdência do Estado da Paraiba Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Divida Correntes Capital
 
 09.302.5001-2.330 Seg. 26.298 000 10.515.000 15 783.000 553.000 Assistência Médico-Hospitalar e Odontológica ººº
 
@@ -1675,7 +1647,7 @@ TOTAL 129 291.500 100.464 500 25 362.000 2.365 000 1.100.000 Fiscal 3 201.000 3 
 
 lLJ5
 
-19.200 Secretaria da Administração - Entidades Supervisionadas 19.202 Escola de Serviço Público do Estado da Paraiba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de
+19.200 Secretaria da Administração - Entidades Supervisionadas 19.202 Escola de Serviço Público do Estado da Paraiba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de Sociais Dívida Correntes Capital
 
 Administração 20.300 10.300 10.000 Administração Geral 15.000 5.000 10.000 Apoio Administrativo 15.000 5.000 10.000 Promover ações de apoio governamental. 04.122.5001-1.804 Fis. 10.000 10.000 Projetos a Cargo da Escola de Serviço 000 10.000 10.000 Público do Estado da Paraiba 04.122.5001-2.804 Fis. 5.000 5.000 Atividades a Cargo da Escola de Serviço 000 5.000 5.000 Publico do Estado da Paraiba
 
@@ -1705,7 +1677,7 @@ CÓIJGO BSPS::IACAÇÃO DESDOBRAMENTO FONTE CAT. S::ON.
 
 TOTAL: 4.444.300
 
-19.000 Secretaria da Administração 19.202 Escola de Serviço Público do Estado da Paraiba Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+19.000 Secretaria da Administração 19.202 Escola de Serviço Público do Estado da Paraiba Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Administração 4.444.300 232.000 4.057.300 155.000 Administração Geral 15.000 5.000 10.000 Apoio Administrativo 15.000 5.000 10.000 Promover ações de apoio governamental. 04, 122.5001-1,334 Fis. 10.000 10.000 Ampliação dos Alojamentos da Escola de 000 10.000 10.000 Serviço Público do Estado da Paraíba "' Ampliar alojamento (un) = 2 04.122.5001-2.134 Fis. 5.000 5.000 Encargos com Agua, Energia e Telefone 000 5.000 5.000
 
@@ -1723,7 +1695,7 @@ CÓIJGO ESPECIACAÇÃO DESDOBRAMENTO FONTE CAT. ECON.
 
 1000.00.00 RECBTAS CORRENTES 240.000 1700.00.00 TRANSFERENCIA.S CORRENTES 240.000 1710.00.00 TRANSFERENCIA.S INTRAGOVERNAlllENTAIS 240.000 1712.00.00 TRANSFERENCIA.S DO ESTADO 240.000 1712.01.00 ORDINÁRIOS 240.000 2000.00.00 RECBTAS OE CAPITAL 10.000 2400.00.00 TRANSFERENCIA.S OE CAPITAL 10.000 2410.00.00 TRANSFERENCIA.S INTRAGOVERNAlllENTAIS 10.000 2412.00.00 TRANSFERENCIA.S DO ESTADO 10.000 2412.01.00 ORDINÁRIOS 10.000 TOTAL: 250.000
 
-19.000 Secretaria da Administração 19.901 Fundo Especial de Desenvolvimento de Recursos Humanos Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+19.000 Secretaria da Administração 19.901 Fundo Especial de Desenvolvimento de Recursos Humanos Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Administração 250.000 240 000 10.000 Formação de Recursos Humanos 250.000 240.000 10.000 Apoio Administrativo 250.000 240.000 10.000 Promover ações de apoio governamental. 04. 128.5001-2.120 Fis. 250.000 240.000 10.000 Gerenciamento do Fundo Especial de 000 250.000 240.000 10.000 Desenvolvimento de Recursos Humanos \* Treinamentos (pessoa) = 2.590
 
@@ -1731,7 +1703,7 @@ TOTAL 250.000 240.000 10.000 Fiscal 250.000 240.000 10.000
 
 .' Cl Secretaria do Plane1arnento - Gerência de Programação Orçamentária Núcieo Central de Informática - Sistema de Elaboração Orçamentária
 
-20.000 Secretaria das Finanças 20.101 Gabinete do Secretário Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+20.000 Secretaria das Finanças 20.101 Gabinete do Secretário Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Administração 118.726.100 98.568.000 14.708500 81.600 5.368.000 Administração Geral 99.399.000 98.568,000 801.000 30.000 Apoio Administrativo 99.399.000 98.568.000 801 000 30.000 Promover ações de apoio governamental. 04.122.5001-1.330 Fis 400.000 400 000 Encargos com Pessoal Cedido pelo Sistema 000 400 000 400.000 Financeiro Paraiban \* Pessoas cedidas (pessoa)= 14
 
@@ -1753,7 +1725,7 @@ TOTAL 118.731.100 98.568.000 14.713.500 81.600 5.368.000 118.731.100 98.568.000 
 
 ~.1'.;J. Secretaria do Planejamento - Gerência de Programação Orçamentária Núcleo Central de lnfonnát1ca - Sistema de Elaboração Orçamentária
 
-20.000 Secretaria das Finanças 20.102 Diretoria de Administração Financeira Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+20.000 Secretaria das Finanças 20.102 Diretoria de Administração Financeira Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Administração 3.335.000 38.000 3.293.000 4.000 Planejamento e Orçamento 3.335.000 38.000 3.293.000 4.000 Gestão da Política Financeira 3.335.000 38.000 3.293.000 4.000 Implementar a política financeira do Estado. 04.121.5169-2.110 Fis. 3.335.000 38.000 3.293.000 4.000 Supervisão e Coordenação da Política 000 3.335.000 38.000 3.293.000 4.000 Financeira
 
@@ -1761,7 +1733,7 @@ TOTAL ;.:s.;:s;:s::>.UUU 38.000 3.293.000 4.000 Fiscal 3.335.000 38.000 3.293.00
 
 Secretaria do Plane1amento - Gerência de Programação Orçamentária Núcleo Central de Informática - Sistema de Elaboração Orçamentaria -- p-;;: ~
 
-20.000 Secretaria das Finanças 20.103 Diretoria de Administração Tributária Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+20.000 Secretaria das Finanças 20.103 Diretoria de Administração Tributária Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Administração 2.182.000 460.000 1.720.000 2.000 Administração de Receitas 2.182.000 460.000 1.720.000 2.000 Apoio Administrativo 2.182.000 460.000 1.720.000 2.000 Promover ações de apoio governamental. 04.129.5001-2.024 Fis. 2.182.000 460.000 1.720.000 2.000 Administração Fiscal e Tributária 000 2.182.000 460.000 1.720.000 2.000
 
@@ -1785,7 +1757,7 @@ Recursos de Todas as Fontes CÓIJGO ESPECIACAÇÃO DESDOBRAMENTO FONTE CAT. ECON
 
 TOTAL: 14.587.900
 
-20.000 Secretaria das Finanças 20.901 Fundo de Apoio ao Desenvolvimento Fazendário Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+20.000 Secretaria das Finanças 20.901 Fundo de Apoio ao Desenvolvimento Fazendário Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Administração 14.587.900 9.219.900 5.368.000 Administração Geral 30.000 30 000 Apoio Administrativo 30.000 30.000 Promover ações de apoio governamental. 04.122.5001-1.002 Fis. 30.000 30.000 Aquisição de Veiculas 000 30.000 30.000 \* Adquirir veículos (un) = 1O Administração de Receitas 14.557.900 9.219.900 5.338.000 Apoio Administrativo 14.557.900 9.219.900 5.338.000 Promover ações de apoio governamental. 04.129.5001-1.005 Fis. 408.000 408.000 Reaparelhamento de Unidades Fiscais 000 408.000 408.000 \* Reaparelhamento de unidades fiscais (un) = 35 04.129.5001-1.006 Fis. 100.000 100.000 Construção e Ampliação de Unidades Fiscais 000 100.000 100.000 \* Construir coletoria (un) = 1 \* Construir acessos rodoviários (un) = 2 \* Ampliar unidades fiscais (un) = 2 \* Ampliar acesso rodoviário (un) = 1 \* Construir unidades fiscais (un) = 2 04.129.5001-1.030 Fis. 13.636.900 8.836.900 4.800.000 Reestruturação e Modernização da 046 13.636.900 8.836.900 4.800.000 Administração Tributária e Financeira - PROMOSAT/PROMAF \* Construir postos fiscais (un) = 3 \* Treinamentos (pessoa) = 1.500 \* Adquirir estações de trabalho (un) = 100
 
@@ -1793,9 +1765,7 @@ Secretaria do Plane1amento - Gerência de Programação Orçamentária Nucleo Ce
 
 J. ~ (J
 
-20.000 Secretaria das Finanças 20.901 Fundo de Apoio ao Desenvolvimento Fazendário Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
-
-Sociais Divida Correntes Capital
+20.000 Secretaria das Finanças 20.901 Fundo de Apoio ao Desenvolvimento Fazendário Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Divida Correntes Capital
 
 04.129.5001-1.180 Fis. 163.000 133.000 30.000 Aprimoramento dos Serviços de Fiscalização 000 163.000 133.000 30.000 Fazendária \* Treinamentos (pessoa)= 150 04.129.5001-2.025 Fis. 250.000 250.000 Reforma e Conservação de Unidades Fiscais 000 250.000 250.000 \* Conservar unidades fiscais (un) = 12
 
@@ -1815,7 +1785,7 @@ CÓDIGO ESPECIACAÇÃO De!IJOBRAM ENTO FONTE CAT. ECON.
 
 TOTAL: 5.000
 
-20.000 Secretaria das Finanças 20.902 Fundo de Risco de Operações de Fomento Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+20.000 Secretaria das Finanças 20.902 Fundo de Risco de Operações de Fomento Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Encargos Especiais 5.000 5.000 Outros Encargos Especiais 5.000 5.000 28.846.0000-7.018 Fis. 5.000 5.000 Cobertura de Risco de Operações de 000 5.000 5.000 Fomento
 
@@ -1825,7 +1795,7 @@ TOTAL 5.000 5.000 Fiscal 5.000 5.000
 
 Secretaria do Planeiamento - Gerência de Programação Orçamentária Ni.icleo Central de !nformát1ca - Sistema de Elaboração Orçamentária
 
-21.000 Secretaria da Agricultura, Irrigação e Abastecimento 21.101 Gabinete do Secretário Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+21.000 Secretaria da Agricultura, Irrigação e Abastecimento 21.101 Gabinete do Secretário Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Agricultura 12 186.200 437.600 2.845.200 20.000 8.883.400 Planejamento e Orçamento 80.000 25.000 55.000 Gestão da Política Agricola 80.000 25.000 55.000 Implementar a política agrícola do Estado. 20.121.5163-2.042 Fis. 80.000 25.000 55.000 Supervisão e Coordenação da Política 000 80.000 25.000 55.000 Agrícola
 
@@ -1837,7 +1807,7 @@ Defesa Agropecuária Estadual 1.425.400 135.000 266.000 1.024.400 Secretaria do 
 
 J
 
-21.101 Gabinete do Secretário 21.101 Gabinete do Secretário Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+21.101 Gabinete do Secretário 21.101 Gabinete do Secretário Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Maximizar o nivel de saúde da população paraibana. 20.125.5051-2.219 Fis. 1.425.400 135.000 266.000 1.024 400 Contribuição ao Fundo de Desenvolvimento 000 333.400 35.000 86.000 212.400 Agropecuário do Estado da Paraiba 058 1.092.000 100.000 180.000 812.000
 
@@ -1853,7 +1823,7 @@ Secretaria do Planeiamento - Gerência de Programação Orçamentária NUcleo Ce
 
 l-, 1 0~
 
-21.101 Gabinete do Secretário 21.101 Gabinete do Secretário Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+21.101 Gabinete do Secretário 21.101 Gabinete do Secretário Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Maximizar o nivel de saúde da população paraibana. 20.304.5051-2.219 Fis. 48.000 24.000 24.000 Contribuição ao Fundo de Desenvolvimento 000 8.000 4.000 4.000 Agropecuário do Estado da Paraiba 058 40.000 20.000 20.000 Promoção da Produção Vegetal 2.851.900 50.400 686.500 2.115.000 Melhoramento de Culturas Tradicionais e 2.851.900 50.400 686.500 2.115.000 Introdução de Culturas Alternativas Contribuir para o desenvolvimento da produção e produtividade das culturas tradicionais bem como a introdução de culturas alternativas. 20.601.5045-2.219 Fis. 2.851.900 50.400 686.500 2.115.000 Contribuição ao Fundo de Desenvolvimento 000 1.464.900 18.400 531.500 915.000 Agropecuário do Estado da Paraiba 058 1.387.000 32.000 155.000 1.200.000
 
@@ -1865,9 +1835,7 @@ Secretaria do Planeiamento - Gerência de Programação Orçamentária Núcleo C
 
 12L
 
-21.101 Gabinete do Secretário 21.101 Gabinete do Secretário Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
-
--- 20.603.5051-2.219 Fis. 207.000 15.000 96.000 96.000 Contribuição ao Fundo de Desenvolvimento 000 37.000 5.000 16.000 16.000 Agropecuário do Estado da Paraíba 058 170.000 10.000 80.000 80.000
+21.101 Gabinete do Secretário 21.101 Gabinete do Secretário Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital -- 20.603.5051-2.219 Fis. 207.000 15.000 96.000 96.000 Contribuição ao Fundo de Desenvolvimento 000 37.000 5.000 16.000 16.000 Agropecuário do Estado da Paraíba 058 170.000 10.000 80.000 80.000
 
 Defesa Sanitária Animal 280.000 30.000 175.000 75.000 Defesa Agropecuária Estadual 280.000 30.000 175.000 75.000 Maximizar o nível de saúde da população paraibana. 20.604.5051-2.219 Fis. 280.000 30.000 175.000 75.000 Contribuição ao Fundo de Desenvolvimento 000 100.000 10.000 65.000 25.000 Agropecuário do Estado da Paraíba 058 180.000 20.000 110.000 50.000
 
@@ -1881,9 +1849,7 @@ Irrigação 1.072.700 20.000 652.700 400.000 Expansão da Agricultura Irrigada 1
 
 ..\23
 
-21.101 Gabinete do Secretário 21.101 Gabinete do Secretário Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
-
-Sociais Divida Correntes Capital
+21.101 Gabinete do Secretário 21.101 Gabinete do Secretário Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Divida Correntes Capital
 
 Aumentar a produção anual de grãos, frutas e hortaliças do Estado. 20.607 .5050-2.219 Fis. 1.072.700 20.000 652.700 400.000 Contribuição ao Fundo de Desenvolvimento 000 1.072.700 20.000 652.700 400.000 Agropecuário do Estado da Paraíba Encargos Especiais 8.000 5.000 3.000 Outros Encargos Especiais 8.000 5.000 3.000 28.846.0000-2.219 Fis. 8.000 5.000 3.000 Contribuição ao Fundo de Desenvolvimento 000 8.000 5.000 3.000 Agropecuário do Estado da Paraíba
 
@@ -1891,7 +1857,7 @@ TOTAL 12.194.200 437.600 2.850.200 20.000 8.886.400 Fiscal 12.194.200 437.600 2.
 
 j\_\_'2~ Secretaria do Plane1amento - Gerência de Programação Orçamentária Núcleo Central de Informática - Sistema de Elaboração Orçamentária
 
-21.200 Secretaria da Agricultura, Irrigação e Abastecimento - Entidades Supervisionadas 21.203 Empresa de Assistência Ténica e Extensão Rural Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+21.200 Secretaria da Agricultura, Irrigação e Abastecimento - Entidades Supervisionadas 21.203 Empresa de Assistência Ténica e Extensão Rural Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Administração 300.000 ' 300.000 : Administração Geral 300.000 300.000 Apoio Administrativo 300.000 300.000 Promover ações de apoio governamental. 04.122.5001-2.828 Fis. 300.000 300.000 Atividades a Cargo da Empresa de 000 300.000 300.000 Assistência Técnica e Extensão Rural Agricultura 22.302.000 19.710.600 2.151.400 440.000 Administração Geral 6.526.200 5.151.200 1.025.000 350.000 Apoio Administrativo 6.526.200 5.151.200 1.025.000 350.000 Promover ações de apoio governamental. 20.122.5001-1.828 Fis. 350.000 350.000 Projetos a Cargo da Empresa de Assistência 000 350.000 350.000 Técnica e Extensão Rural 20.122.5001-2.828 Fis. 6.176.200 5.151.200 1.025.000 Atividades a Cargo da Empresa de 000 6.176.200 5.151.200 1.025.000 Assistência Técnica e Extensão Rural
 
@@ -1903,7 +1869,7 @@ Secretaria do Plane1amento - Gerência de Programação Orçamentária NUcleo Ce
 
 \_\,2 s:-
 
-21.200 Secretaria da Agricultura, Irrigação e Abastecimento - Entidades Supervisionadas 21.203 Empresa de Assistência Ténica e Extensão Rural Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+21.200 Secretaria da Agricultura, Irrigação e Abastecimento - Entidades Supervisionadas 21.203 Empresa de Assistência Ténica e Extensão Rural Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Contribuir para elevar a renda do setor agropecuario e a qualidade de vida da familia rural. 20.606.5007-1.828 Fis. 15.658.700 14.559.400 1.059.300 40.000 Projetos a Cargo da Empresa de Assistência 000 15.658.700 14.559.400 1.059.300 ' 40.000 Técnica e Extensão Rural Encargos Especiais 6.003.800 6.003.800 Outros Encargos Especiais 6.003.800 6.003.800 28.846.0000-7 .828 Fis. 6.003.800 6.003.800 Operações Especiais a Cargo da Empresa 000 6.003.800 6.003.800 de Assistência Técnica e Extensão Rural
 
@@ -1925,9 +1891,7 @@ TOTAL: 28.605.800
 
 Recursos de Todas as Fontes e Transferénc1as
 
-21.000 Secretaria da Agricultura, Irrigação e Abastecimento 21.203 Empresa de Assistência Ténica e Extensão Rural Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
-
-Sociais Divida Correntes Capital
+21.000 Secretaria da Agricultura, Irrigação e Abastecimento 21.203 Empresa de Assistência Ténica e Extensão Rural Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Divida Correntes Capital
 
 Administração 300.000 300.000 Administração Geral 300.000 300.000 Apoio Administrativo 300.000 300.000 Promover ações de apoio governamental. 04.122.5001-2.142 Fis. 300.000 : 300.000: Formação do Patrimônio do Servidor Público 000 300.000 300.000
 
@@ -1941,7 +1905,7 @@ Secretaria do Planejamento - Gerência de Programação Orçamentária NUdeo Cen
 
 .l "25s
 
-21.000 Secretaria da Agricultura, Irrigação e Abastecimento 21.203 Empresa de Assistência Ténica e Extensão Rural Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+21.000 Secretaria da Agricultura, Irrigação e Abastecimento 21.203 Empresa de Assistência Ténica e Extensão Rural Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Promover ações de apoio governamental. 20.126.5001-2.023 Fis. 117.100 67.100 50.000 Serviços de Processamento de Dados e 000 117.100 67.100. 50.000 1nformática \* Adquirir impressoras (un) = 30 \* Adquirir computadores (un) = 30 \* Adquirir componentes periféricos (un) = 30
 
@@ -1957,7 +1921,7 @@ TOTAL 28.605.800 19.710.600 8.455.200 440.000 Fiscal 28.605.800 19.710.600 8.455
 
 Je,g
 
-21.200 Secretaria da Agricultura, Irrigação e Abastecimento - Entidades Supervisionadas 21.206 Empresa Estadual de Pesquisa Agropecuária da Paraíba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+21.200 Secretaria da Agricultura, Irrigação e Abastecimento - Entidades Supervisionadas 21.206 Empresa Estadual de Pesquisa Agropecuária da Paraíba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 4.800 1 ' Administração 4.800' Administração Geral 4.800 4.800 Apoio Administrativo 4.800 4.800 Promover ações de apoio governamental. 04.122.5001-2.831 1 Fis. 4.800 ! 4.800 Atividades a Cargo da Empresa Estadual de 000 4.800 '! 4.800 Pesquisa Agropecuária da Paraíba Agricultura 6.313.200 4.304.400 981.200 527.600 500.000 Administração Geral 5.036.000 4.256.000 410.000' 370.000 Apoio Administrativo 4.736.000 4.256.000 ' 410.000' 70.000 ' Promover ações de apoio governamental. 1
 
@@ -1969,9 +1933,7 @@ Secretaria do Plane1amento - Gerência de Programação Orçamentária Núcleo C
 
 \_j3,()
 
-21.200 Secretaria da Agricultura, Irrigação e Abastecimento - Entidades Supervisionadas 21.206 Empresa Estadual de Pesquisa Agropecuária da Paraíba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
-
-j -··
+21.200 Secretaria da Agricultura, Irrigação e Abastecimento - Entidades Supervisionadas 21.206 Empresa Estadual de Pesquisa Agropecuária da Paraíba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital j -··
 
 20.126.5001-2,831 Fis. 41.600 1 1.000 ~ 21.600' 19.0001 Atividades a Cargo da Empresa Estadual de 000 41.600 i 1.000' 21.600' 19 OOO! Pesquisa Agropecuária da Paraiba i
 
@@ -1987,7 +1949,7 @@ Secretaria do Plane1amento - Gerência de Programação Orçamentária Núcleo C
 
 \ -:z, \ --~
 
-21.200 Secretaria da Agricultura, Irrigação e Abastecimento - Entidades Supervisionadas 21.206 Empresa Estadual de Pesquisa Agropecuária da Paraíba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+21.200 Secretaria da Agricultura, Irrigação e Abastecimento - Entidades Supervisionadas 21.206 Empresa Estadual de Pesquisa Agropecuária da Paraíba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Produção e Comercialização de Produtos 716.000 6.000 194.000 16.000 500.000 Agroindustriais Colocar à disposição dos agricultores e, ao público em geral, sementes, mudas, animais e seus derivados testados e aprovados pela pesquisa. 20.601.5019-1.831 Fis. 716.000 ' 6.000 194.000' 16.000 500.000 Projetos a Cargo da Empresa Estadual de 000 716.000 ; 6.000 194.000 16.000 500.000 Pesquisa Agropecuária da Paraíba Pesquisa e Experimentação Agropecuária 139.000 9.000 120.000 10.000 Gerar, desenvolver e adaptar tecnologias apropriadas de produtos agropecuários que permitam elevar a produção e a produtividade. 20.601.5022-1.831 Fis. i 99.000 i 4.000 1 95.000 Projetos a Cargo da Empresa Estadual de 000 1 99.000 1 4.000 1 95.000 Pesquisa Agropecuária da Paraíba 20.601.5022-2.831 Fis. 40.000 1 5.000 25.000 10.000 Atividades a Cargo da Empresa Estadual de 000 40.000 1 5.000 25.000 10.000 Pesquisa Agropecuária da Paraiba
 
@@ -1999,7 +1961,9 @@ Secretaria do Planejamento - Gerência de Programação Orçameotána Núcleo Ce
 
 Programa de Trabalho R$1,00
 
-21.200 Secretaria da Agricultura, Irrigação e Abastecimento - Entidades Supervisionadas 21.206 Empresa Estadual de Pesquisa Agropecuária da Paraíba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de
+Recursos de Todas as Fontes e Transferências
+
+21.200 Secretaria da Agricultura, Irrigação e Abastecimento - Entidades Supervisionadas 21.206 Empresa Estadual de Pesquisa Agropecuária da Paraíba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de Sociais Dívida Correntes Capital
 
 20.602.5022-2.831 Fis. 115.000. 5.000' 30.000 80.000 Atividades a Cargo da Empresa Estadual de 000 115.000 5.000 30.000 80.000 Pesquisa Agropecuária da Paraiba Encargos Especiais 35.600 35.600 Outros Encargos Especiais 35.600 . 35.600 28.846.0000-7.831 Fis. 35.600 . 35.600 Operações Especiais a Cargo da Empresa 000 35.600 . 35.600 Estadual de Pesquisa Agropecuária da Paraiba
 
@@ -2021,7 +1985,9 @@ TOTAL: 8.153.800
 
 Programa de Trabalho R$1,00
 
-21.000 Secretaria da Agricultura, Irrigação e Abastecimento 21.206 Empresa Estadual de Pesquisa Agropecuária da Paraíba Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+Recursos de Todas as Fontes e Transferências
+
+21.000 Secretaria da Agricultura, Irrigação e Abastecimento 21.206 Empresa Estadual de Pesquisa Agropecuária da Paraíba Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Administração 4.800 4.800 Administração Geral 4.800 4.800 Apoio Administrativo 4.800: 4.800 Promover ações de apoio governamental. 04.122.5001-2.142 Fis. 4.800 4.800' Formação do Patrimônio do Servidor Público 000 4.800' 4.800'
 
@@ -2053,7 +2019,7 @@ Secretaria do Planejamento - Gerência de Programação Orçamentária NUcleo Ce
 
 ,, ~ ";-\\:)
 
-21.000 Secretaria da Agricultura, Irrigação e Abastecimento 21.206 Empresa Estadual de Pesquisa Agropecuária da Paraíba Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+21.000 Secretaria da Agricultura, Irrigação e Abastecimento 21.206 Empresa Estadual de Pesquisa Agropecuária da Paraíba Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Monitorar, recuperar e preservar áreas de utilização com projetos hidroagrícolas. 20.541.5025-2.381 Fis. 219.000 17.900 158.700 42.400 Monitoramento, Recuperação e Planejamento 000 95.600 10.400 65.600 19.600 Ambiental 070 34.700 7.500 19.200 8.000 \* Monitoramento e avaliação da fertilidade e 083 88.700 73.900 14.800 salinidade do projeto gravatá (ensaio) = 1 \* Zoneamento dos recursos naturais e sócio-econõmicos da Paraiba (ensaio) = 4 \* Caracterização física e química de área degradada às margens do rio piranhas (ensaio) = 1 \* Monitoramento e planejamento ambiental da micro bacia dos rios Gramame/Mamoaba (ensaio)= 1
 
@@ -2063,7 +2029,7 @@ Secretaria do Planejamento - Gerêncra de Programação Orçamentaria Núcleo Ce
 
 l.;,, t
 
-21.000 Secretaria da Agricultura, Irrigação e Abastecimento 21.206 Empresa Estadual de Pesquisa Agropecuária da Paraíba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortizaçáo Outras
+21.000 Secretaria da Agricultura, Irrigação e Abastecimento 21.206 Empresa Estadual de Pesquisa Agropecuária da Paraíba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortizaçáo Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Colocará disposição dos agricultores e, ao público em geral, sementes, mudas, animais e seus derivados testados e aprovados pela pesquisa.
 
@@ -2079,7 +2045,9 @@ Secretaria do Planeiamento - Gerência de Programação Orçamentária Núcleo C
 
 Programa de Trabalho R$1,00
 
-21.000 Secretaria da Agricultura, Irrigação e Abastecimento 21.206 Empresa Estadual de Pesquisa Agropecuária da Paraíba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+Recursos de Todas as Fontes e Transferências
+
+21.000 Secretaria da Agricultura, Irrigação e Abastecimento 21.206 Empresa Estadual de Pesquisa Agropecuária da Paraíba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 20.602.5022-1.274 Fis. 82.000 4.000 68.000 10.000 Melhoramento Genético do Rebanho 000 82.000 4.000 68.000 10.000 • Produzir matrizes (caprinos) (cabeça)= 180 \* Produzir matrizes (bovinos) (cabeça) = 120 • Produzir matrizes (ovinos) (cabeça)= 50 20.602.5022-2.043 Fis. 639.900 76.200 378.700 185.000 Desenvolvimento da Pesquisa e 000 115.000 5.000 30.000 80.000 Experimentação da Produção Animal 070 50.000 40.000 10.000 • Instalar projetos de pesquisa com produtos 083 474.900 71.200 308.700 95.000 animais (ensaio) = 32
 
@@ -2093,7 +2061,7 @@ TOTAL 8.153.800 4.522.000 2.137.400 1 994.400 500.000 Fiscal 8.153.800 4.522.000
 
 Secretaria do Planejamento - Gerência de Programação Orçamentãna Núcleo Central de lnformãt1ca - Sistema de Elaboração Orçamentária
 
-21.200 Secretaria da Agricultura, Irrigação e Abastecimento - Entidades Supervisionadas 21.209 Instituto de Terras e Planejamento Agrícola do Estado da Paraíba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+21.200 Secretaria da Agricultura, Irrigação e Abastecimento - Entidades Supervisionadas 21.209 Instituto de Terras e Planejamento Agrícola do Estado da Paraíba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Administração 42.400 36.300 6.100 Administração Geral 23.400 23.400 Apoio Administrativo 23.400 23.400 Promover ações de apoio governamental. 04.122.5001-2.841 Fis. 23.400 23.400 Atividades a Cargo do Instituto de Terras e 000 23.400 23.400 Planejamento Agrícola do Estado da Paraíba
 
@@ -2105,7 +2073,7 @@ Secretaria do Plane1amento - Gerência de Programação Orçamentána NUcieo Cen
 
 j~o
 
-21.200 Secretaria da Agricultura, Irrigação e Abastecimento - Entidades Supervisionadas 21.209 Instituto de Terras e Planejamento Agrícola do Estado da Paraíba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+21.200 Secretaria da Agricultura, Irrigação e Abastecimento - Entidades Supervisionadas 21.209 Instituto de Terras e Planejamento Agrícola do Estado da Paraíba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 21.122.5001-1.841 Fis. 52.000 52.000 Projetos a Cargo do Instituto de Terras e 000 52.000 52.000 Planejamento Agricola do Estado da Paraiba 21.122.5001-2.841 Fis. 2.344.300 2.201.000 133.300 10.000 Atividades a Cargo do Instituto de Terras e 000 2.344.300 2.201.000 133.300 10.00C Planejamento Agricola do Estado da Paraiba
 
@@ -2119,9 +2087,7 @@ Secretaria do Planeiamento - Gerência de Programação Orçamentária Núcleo C
 
 ..:,L.l
 
-21.200 Secretaria da Agricultura, Irrigação e Abastecimento - Entidades Supervisionadas 21.209 Instituto de Terras e Planejamento Agrícola do Estado da Paraíba Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
-
-Sociais Divida Correntes Capital
+21.200 Secretaria da Agricultura, Irrigação e Abastecimento - Entidades Supervisionadas 21.209 Instituto de Terras e Planejamento Agrícola do Estado da Paraíba Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Divida Correntes Capital
 
 28.846.0000-7 .841 Fis. 161.200 161.200 Operações Especiais a Cargo do 1nstituto de 000 161.200 161.200 Terras e Planejamento Agricola do Estado da Paraiba
 
@@ -2141,7 +2107,7 @@ TOTAL: 3.201.200
 
 .l 11 3
 
-21.000 Secretaria da Agricultura, Irrigação e Abastecimento 21.209 Instituto de Terras e Planejamento Agrícola do Estado da Paraíba --- Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+21.000 Secretaria da Agricultura, Irrigação e Abastecimento 21.209 Instituto de Terras e Planejamento Agrícola do Estado da Paraíba --- Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Administração 42.400 36.300: 6.100 Administração Geral 23.400 23.400, Apoio Administrativo 23.400 23.400 Promover ações de apoio governamental. 04.122.5001-2.142 Fis. 23.400 23.400 Formação do Patrimônio do Servidor Público 000 23.400 23.400
 
@@ -2155,7 +2121,7 @@ Secretaria do Planeiamento - Gerência de Programação Orçamentana Núcleo Cen
 
 , \ \J1 !\
 
-21.000 Secretaria da Agricultura, Irrigação e Abastecimento 21.209 Instituto de Terras e Planejamento Agrícola do Estado da Paraíba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+21.000 Secretaria da Agricultura, Irrigação e Abastecimento 21.209 Instituto de Terras e Planejamento Agrícola do Estado da Paraíba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 21.122.5001-1.002 Fis. 52.000 52.000 Aquisição de Veiculas 000 52.000 52.000 \* Adquirir veículos (un) = 6 21. 122.5001-2.133 Fis. 53.900 53.900 Reparos e Conservação de Veiculas 000 42.900 42.900 \* Conservar veículos (un) = 9 070 11.000 11.000
 
@@ -2169,7 +2135,7 @@ Secretar~ do Planeiamento - Gerência de Programação Orçamentária NUcleo Cen
 
 Recursos de Todas as Fontes e Transferéncias
 
-21.000 Secretaria da Agricultura, Irrigação e Abastecimento 21.209 Instituto de Terras e Planejamento Agrícola do Estado da Paraíba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+21.000 Secretaria da Agricultura, Irrigação e Abastecimento 21.209 Instituto de Terras e Planejamento Agrícola do Estado da Paraíba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 21.631.5118-1.017 Fis. 36.500 8.700 27.800 Planejamento da Agricultura Familiar 000 26.500 8.700 17.800 • Implantar projetos em áreas de assentamento 070 10.000 10.000 (un) = 14
 
@@ -2185,7 +2151,7 @@ Secretaria do Planejamento - Gerência de Programação Orçamentária Núcleo C
 
 j11{'.;
 
-21.200 Secretaria da Agricultura, Irrigação e Abastecimento - Entidades Supervisionadas 21.210 Empresa Paraibana de Abastecimento e Serviços Agrícolas Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+21.200 Secretaria da Agricultura, Irrigação e Abastecimento - Entidades Supervisionadas 21.210 Empresa Paraibana de Abastecimento e Serviços Agrícolas Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Administração 6.500 6.500 Administração Geral 6.500 6.500 Apoio Administrativo 6.500 6.500 Promover ações de apoio governamental. 04.122.5001-2.842 Fis. 6.500 6.500 Atividades a Cargo da Empresa Paraibana de 000 6.500 6.500 Abastecimento e Serviços Agricolas Agricultura 7.481.900 3.656.800 1.081.100' 1.660.900 1.083.100 Administração Geral 4.476.800 3.590.300 488.400 398.100 Apoio Administrativo 4.476.800 3.590.300 488.400 398.100 Promover ações de apoio governamental. 20.122.5001-1.842 Fis. 383.400 383.400 Projetos a Cargo da Empresa Paraibana de 000 383.400 383.400 Abastecimento e Serviços Agricolas 20.122.5001-2.842 Fis. 4.093.400 3.590.300 488.400 14.700 Atividades a Cargo da Empresa Paraibana de 000 4.093.400 3.590.300 488.400 14.700 Abastecimento e Serviços Agrícolas Tecnologia da Informação 66.000 41.000 25.000 Apoio Administrativo 66.000 41.000 25.000 Promover ações de apoio governamental. 20.126.5001-2.842 Fis. 66.000 41.000 25.000 Atividades a Cargo da Empresa Paraibana de 000 66.000 41.000 25.000 Abastecimento e Serviços Agrícolas
 
@@ -2195,7 +2161,7 @@ Secretaria do Planeiamento - Gerência de Programação Orçamentária Núcleo C
 
 \ 1 -i. e---\ '1:
 
-21.200 Secretaria da Agricultura, Irrigação e Abastecimento - Entidades Supervisionadas 21.210 Empresa Paraibana de Abastecimento e Serviços Agricolas Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+21.200 Secretaria da Agricultura, Irrigação e Abastecimento - Entidades Supervisionadas 21.210 Empresa Paraibana de Abastecimento e Serviços Agricolas Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 20.128.5001-2.842 Fis. 61.000 6.900 54.100 Atividades a Cargo da Empresa Paraibana de 000 61.000 6.900 54.100 Abastecimento e Serviços Agricolas
 
@@ -2209,7 +2175,7 @@ Secretaria do Planeiamento - Gerência de Programação Orçamentaria Núcleo Ce
 
 J. ;, 6
 
-21.200 Secretaria da Agricultura, Irrigação e Abastecimento - Entidades Supervisionadas 21.210 Empresa Paraibana de Abastecimento e Serviços Agrícolas Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+21.200 Secretaria da Agricultura, Irrigação e Abastecimento - Entidades Supervisionadas 21.210 Empresa Paraibana de Abastecimento e Serviços Agrícolas Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 20.602.5105-1.842 Fis. 38.000 38.000 Projetos a Cargo da Empresa Paraibana de 000 38.000 38.000 Abastecimento e Serviços Agricolas 20.602.5105-2.842 Fis. 46.000 6.000 30.000. 10.000 Atividades a Cargo da Empresa Paraibana de 000 46.000 6.000 30.000 i 10.000 Abastecimento e Serviços Agricolas
 
@@ -2223,7 +2189,7 @@ Secretaria do Plane1amento - Gerêncra de Programação Orçamentária Núc~ Cen
 
 1~'3
 
-21.200 Secretaria da Agricultura, Irrigação e Abastecimento - Entidades Supervisionadas 21.21 O Empresa Paraibana de Abastecimento e Serviços Agrícolas Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+21.200 Secretaria da Agricultura, Irrigação e Abastecimento - Entidades Supervisionadas 21.21 O Empresa Paraibana de Abastecimento e Serviços Agrícolas Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 28.846.0000-7.842 Fis. 2.273.600 885.000 1.387.900 700 Operações Especiais a Cargo da Empresa 000 2.273.600 885.000 1.387.900 700 Paraibana de Abastecimento e Serviços Agrícolas
 
@@ -2243,7 +2209,7 @@ CÓIJGO EBPB:IACAÇÃO DEBDOBRAM ENTO FONTE CAT. B::ON.
 
 TOTAL: 10.766.700
 
-21.000 Secretaria da Agricultura, Irrigação e Abastecimento 21.21 O Empresa Paraibana de Abastecimento e Serviços Agricolas Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+21.000 Secretaria da Agricultura, Irrigação e Abastecimento 21.21 O Empresa Paraibana de Abastecimento e Serviços Agricolas Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Administração 6.500 6.500 Administração Geral 6.500 6.500 Apoio Administrativo 6.500 6.500 Promover ações de apoio governamental. 04.122.5001-2.142 Fis. 6.500 6.500 Formação do Patrimônio do Seividor Público 000 6.500 6.500
 
@@ -2259,7 +2225,7 @@ Seaetana do Plane1amento - Gerência de Programação Orçamentária Núcleo Cen
 
 ~ ~c6
 
-21.000 Secretaria da Agricultura, Irrigação e Abastecimento 21.210 Empresa Paraibana de Abastecimento e Serviços Agricolas Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de
+21.000 Secretaria da Agricultura, Irrigação e Abastecimento 21.210 Empresa Paraibana de Abastecimento e Serviços Agricolas Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de Sociais Dívida Correntes Capital
 
 20.122.5001-2.410 Fis. 2.783.400 2.650.800 117.900 14.700 Manutenção de Serviços Administrativos 000 2.783.400 . 2.650.800 117.900 14.700
 
@@ -2271,7 +2237,7 @@ Tecnologia da Informação 66.000 41.000 25.000 Apoio Administrativo 66.000 41.0
 
 1s ~
 
-21.000 Secretaria da Agricultura, Irrigação e Abastecimento 21.210 Empresa Paraibana de Abastecimento e Serviços Agrícolas Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+21.000 Secretaria da Agricultura, Irrigação e Abastecimento 21.210 Empresa Paraibana de Abastecimento e Serviços Agrícolas Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Fomento e Modernização Agrícola 676.200 14.300 160.500 501.400 Fomentar o uso de inovações tecnológicas nas diferentes atividades produtivas da agricultura e da engenharia rural. 20.601.5106-1.294 Fis. 8.200 1.000 7.200 Multiplicação de Mudas 000 8.200 1.000 7.200 \* Produzir mudas (un) = 50.000
 
@@ -2283,7 +2249,9 @@ Secretaria do Planeiamento - Gerência de Programação Orçamentária Núcleo C
 
 Programa de Trabalho R$1,00
 
-21.000 Secretaria da Agricultura, Irrigação e Abastecimento 21.210 Empresa Paraibana de Abastecimento e Serviços Agricolas Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de
+Recursos de Todas as Fontes e Transferências
+
+21.000 Secretaria da Agricultura, Irrigação e Abastecimento 21.210 Empresa Paraibana de Abastecimento e Serviços Agricolas Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de Sociais Dívida Correntes Capital
 
 20.602.5105-1.251 Fis. 18.000 18.000 Infra-Estrutura Piscícola 000 18.000 18.000 \* Beneficiar e conservar fábrica de ração (un) =
 
@@ -2295,7 +2263,7 @@ Secretaria do Plane1amento - Gerência de Programação Orçamentária Núcleo C
 
 ~ ~ ·' / '.':? -
 
-21.000 Secretaria da Agricultura, Irrigação e Abastecimento 21.21 O Empresa Paraibana de Abastecimento e Serviços Agricolas Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+21.000 Secretaria da Agricultura, Irrigação e Abastecimento 21.21 O Empresa Paraibana de Abastecimento e Serviços Agricolas Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 20.605.5108-1.423 Fis. 33.400 5.800 3.000 24.600 Produção Programada de Hortigranjeiros 000 33.400 5.800 3.000 24.600 \* Programar hortigranjeiros (t) = 15.000 20.605.5108-1.453 Fis. 712.700 8.600 84.100 620.000 Comercialização de Grãos 000 712.700 8.600 84.100 620.000 \* Adquirir grãos (kg)= 1100.030 20.605.5108-1.455 Fis. 60.900 6.700 33.700 20.500 Comercialização da Fibra do Sisai 000 60.900 6.700 33.700 20.500 \* Adquirir fibra de sisai (t) = 120 \* Produtores a atingir (pessoa) = 150 20.605.5108-2.048 Fis. 62.600 3.000 37.600 22.000 Operação de Mercados Atacadista e Varejista 000 62.600 3.000 37.600 22.000 \* Beneficiar usuários (pessoa) = 1.200 \* Comercializar hortigranjeiros (t) = 150.000 20.605.5108-2.209 Fis. 444.800 3.700 11.100 430.000 Insumos Básicos 000 444.800 3.700 11.100 430.000 \* Adquirir sementes (kg) = 682.000 20.605.5108-2.21 o Fis. 92.200 5.500 73.100 13.600 Armazenamento e Conservação de Produtos 000 92.200 5.500 73.100 13.600 Agrícolas \* Conservar armazéns (un) = 15
 
@@ -2305,7 +2273,7 @@ SecretarJa do Planejamento • Gerência de Programação Orçamentária Núcleo
 
 I ~, b
 
-21.000 Secretaria da Agricultura, Irrigação e Abastecimento 21.210 Empresa Paraibana de Abastecimento e Serviços Agrícolas Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+21.000 Secretaria da Agricultura, Irrigação e Abastecimento 21.210 Empresa Paraibana de Abastecimento e Serviços Agrícolas Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 20.605,5108-2.329 Fis. 25.900 1.800 11.500 12.600 Operacionalização do Cestão Popular 000 25.900 1.800 11.500 12.600 • Beneficiar famílias (pessoa) = 5.000 20.605.5108-2.390 Fis. 175.900 3.000 159.400 13.500 Produção de Ração Animal 000 40.900 3.000 24.400 13.500 • Produzir ração animal (kg)= 300.000 070 135.000 135.000
 
@@ -2331,7 +2299,7 @@ cóaoo ESPB'.:IACAÇÃO DESDOBRAMENTO FONTE CAT. B'.:ON.
 
 TOTAL: 12.006.200
 
-21.000 Secretaria da Agricultura, Irrigação e Abastecimento 21.901 Fundo de Desenvolvimento Agropecuário do Estado da Paraiba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+21.000 Secretaria da Agricultura, Irrigação e Abastecimento 21.901 Fundo de Desenvolvimento Agropecuário do Estado da Paraiba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Agricultura 11.998.200 412.600 2.682.200 6.573.400 2.330.000 Administração Geral 77.000 8.000 31.000 38.000 Apoio Administrativo 77.000 8.000 31.000 38.000 Promover ações de apoio governamental. 20.122.5001-1.002 Fis. 30.000 . 30.000 Aquisição de Veiculas 000 30.000 . 30.000 \* Adquirir veículos (un) = 6 20.122.5001-2.175 Fis. 35.000 6.000 25.000 4.000 Operacionalização de Núcieos Regionais 000 35.000 ; 6.000 25.000 4.000 \* Manter núcleos regionais (un) = 9 20.122.5001-2.226 Fis. 12.000 2.000 6.000 4.000 Apoio Técnico-Administrativo a 000 12.000 2.000 6.000 4.000 Operacionalização do Fundo de Desenvolvimento Agropecuário do Estado
 
@@ -2343,9 +2311,7 @@ Secretaria do Planejamento - Gerência de Programação Orçamentária Núcleo C
 
 1e::0- ....,,,,\_(\_•
 
-21.000 Secretaria da Agricultura, Irrigação e Abastecimento 21.901 Fundo de Desenvolvimento Agropecuário do Estado da Paraíba ---- Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
-
-Sociais Divida Correntes Capital
+21.000 Secretaria da Agricultura, Irrigação e Abastecimento 21.901 Fundo de Desenvolvimento Agropecuário do Estado da Paraíba ---- Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Divida Correntes Capital
 
 20.125.5051-1.125 Fis. 374.400 374.400. Construção de Postos de Fiscalização 000 62.400 62.400 Zoofitossanitária 058 312.000 312.000 • Construir postos (un) = 9 20.125.5051-2.146 Fis. 936.000 120.000 216.000 600.000 Vigilância Zoofitossanitária de Fronteiras 000 156.000 20.000 36.000 100.000 • Fiscalizar o trânsito de produtos vegetais e 058 780.000 100.000 180.000 500.000 animais (posto em operação) (un) = 15
 
@@ -2357,9 +2323,7 @@ Secretaria do Planejamento - Gerênaa de Programação Orçamentária Núcleo Ce
 
 .lbJ
 
-21.000 Secretaria da Agricultura, Irrigação e Abastecimento 21.901 Fundo de Desenvolvimento Agropecuário do Estado da Paraíba Especificaçáo Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
-
-Sociais Divida Correntes Capital
+21.000 Secretaria da Agricultura, Irrigação e Abastecimento 21.901 Fundo de Desenvolvimento Agropecuário do Estado da Paraíba Especificaçáo Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Divida Correntes Capital
 
 20. 128.5046-2.356 Fis. 29.000 3.000 6.000 20.000 Assistência Técnica às Cooperativas e 000 29.000 3.000 6.000 20.000 Associações Rurais • Assistir cooperativas/associações rurais (un) =
 
@@ -2373,7 +2337,9 @@ Secretaria do Planeiamento - Gerência de Programação Orçamentária Núcleo C
 
 Programa de Trabalho R$1,00
 
-21.000 Secretaria da Agricultura, Irrigação e Abastecimento 21.901 Fundo de Desenvolvimento Agropecuário do Estado da Paraíba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+Recursos de Todas as Fontes e Transferências
+
+21.000 Secretaria da Agricultura, Irrigação e Abastecimento 21.901 Fundo de Desenvolvimento Agropecuário do Estado da Paraíba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Contribuir para o desenvolvimento da produção e produtividade das culturas tradicionais bem como a introdução de culturas alternativas.
 
@@ -2393,9 +2359,7 @@ Secretaria do Planejamento - Gerência de Programação Orçamentária Núcleo C
 
 ...1 \.).\_\_\_, ' "
 
-21.000 Secretaria da Agricultura, Irrigação e Abastecimento 21.901 Fundo de Desenvolvimento Agropecuário do Estado da Paraíba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
-
-Sociais Divida Correntes Capital
+21.000 Secretaria da Agricultura, Irrigação e Abastecimento 21.901 Fundo de Desenvolvimento Agropecuário do Estado da Paraíba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Divida Correntes Capital
 
 Reestruturação da Pecuária 186.000 4.000 95.000; 87.000 Apoiar o desenvolvimento da pecuária no Estado através de um incremento tecnológico. 20.602.5044-1.274 Fis. 153.000 3.000 80.000 70.000 Melhoramento Genético do Rebanho 000 153.000 3.000 80.000 70.000 • Realizar exposição e feira agropecuária (un) =
 
@@ -2411,7 +2375,7 @@ Secretaria do Planejamento - Gerência de Programação Orçamentária Núcleo C
 
 - ~~ ',\_
 
-21.000 Secretaria da Agricultura, Irrigação e Abastecimento 21.901 Fundo de Desenvolvimento Agropecuário do Estado da Paraíba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+21.000 Secretaria da Agricultura, Irrigação e Abastecimento 21.901 Fundo de Desenvolvimento Agropecuário do Estado da Paraíba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 20.603.5051-2.242 Fis. 237.000 15.000 126.000 96.000 Vigilância e Sanidade Vegetal 000 37.000 5.000 16.000 16.000 \* Certificar e inspecionar as unidades produtoras 058 170.000 10.000 80.000 80.000 (exame laboratorial) 070 30.000 30.000 \* Realizar cadastramento das propriedades Defesa Sanitária Animal 280.000 30.000 175.000 75.000 Defesa Agropecuária Estadual 280.000 30.000 175.000 75.000 Maximizar o nível de saúde da população paraibana. 20.604.5051-2.261 Fis. 280.000 ' 30.000 175.000 75.000 Vigilância e Sanidade Animal 000 100.000 10.000 65.000 25.000 \* Cadastrar animais 058 180.000 20.000 110.000 50.000 \* Efetuar vacinação/exames laboratoriais Abastecimento 5.193.200 73.200 390.000 4.730.000 Infra-Estrutura de Abastecimento 3.961.200 7.200 204.000 3.750.000 Contribuir para a melhoria dos produtos agricolas ofertados a população, intervindo na comercialização junto ao produtor rural, evitando o atravessador e o aviltamento de preços.
 
@@ -2425,9 +2389,7 @@ Secretaria do Plane1amento - Gerência de Programação Orçamentária Núcleo C
 
 l r-·
 
-21.000 Secretaria da Agricultura, Irrigação e Abastecimento 21.901 Fundo de Desenvolvimento Agropecuário do Estado da Paraiba Especificação Esf. Fonte Total Pessoal e Juros e Outras 1nvestimentos 1nversões Amortização Outras
-
-Sociais Divida Correntes Capital
+21.000 Secretaria da Agricultura, Irrigação e Abastecimento 21.901 Fundo de Desenvolvimento Agropecuário do Estado da Paraiba Especificação Esf. Fonte Total Pessoal e Juros e Outras 1nvestimentos 1nversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Divida Correntes Capital
 
 Promover o desenvolvimento sustentável da pesca e da aquicultura. 20.605.5049-1.173 Fis 1.232.000 66.000 186.000 980.000 Pesca em Águas Oceânicas e Interiores DOO 97.000 11.000 56.000 30.000 \* Realizar pesca em águas interiores (t) = 2.100 058 1.135.000 55.000 130.000 950.000 \* Realizar pesca em águas oceânicas (t) = 9.000 Irrigação 1.072.700 20.000 652.700 200.000 200.000 Expansão da Agricultura Irrigada 1.072.700 20.000 652.700 200.000 200.000 Aumentar a produção anual de grãos, frutas e hortaliças do Estado. 20.607.5050-1.239 Fis. 200.000 200.000 Indenização de Terras em Projetos de 000 200.000 200.000 Irrigação \* Indenizar áreas para irrigação (ha) = 6.500 20.607.5050-1.449 Fis. 330.000 15.000 ' 315.000 Estudos de Viabilização e Monitoramento de 000 330.000 15.000 315.000 Projetos de Irrigação e Drenagem \* Atualizar cadastros de irrigantes (un) = 5.000 \* Realizar estudos de áreas irrigáveis e irrigadas, mapeadas e cadastradas (un) = 100 \* Elaborar plano estadual de irrigação e drenagem (un) = 1
 
@@ -2437,7 +2399,7 @@ Secretaria do Planeiamento - Gerência de Programação Orçamentána Núcleo Ce
 
 ~' çd ~1:,
 
-21.000 Secretaria da Agricultura, Irrigação e Abastecimento 21.901 Fundo de Desenvolvimento Agropecuário do Estado da Paraíba Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+21.000 Secretaria da Agricultura, Irrigação e Abastecimento 21.901 Fundo de Desenvolvimento Agropecuário do Estado da Paraíba Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Encargos Especiais 8.000 5.000 2.000 1.000 Outros Encargos Especiais 8.000 5.000 2.000 1.000 28.846.0000-7.003 Fis. 8.000 5.000 2.000 1.000 Despesas de Exercícios Anteriores 000 8.000 . 5.000 2.000 1.000
 
@@ -2445,7 +2407,7 @@ TOTAL 12.006.200 . 412.600 2.687.200 6.575.400 2.331.000 Fiscal 12.006.200 '1 41
 
 .!.b6 Secretaria do Planejamento - Gerência de Programação Orçamootána Núcleo Central de lnfonnát1ca - Srstema de Elaboração Orçamentária
 
-22.000 Secretaria da Educação e Cultura 22.101 Gabinete do Secretário Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de
+22.000 Secretaria da Educação e Cultura 22.101 Gabinete do Secretário Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de Sociais Dívida Correntes Capital
 
 Educação 35.200.800 32.479.800 2.504.500. 216.500: Planejamento e Orçamento 33.862.400 32.473.200 1.339.200 50.000 Gestão da Política de Educação e Cultura 33.862.400 32.473.200 1.339.200 50.000 Implementar a política de Educação e Cultura do Estado. 12.121.5167-2.050 Fis. 33.862.400 32.473.200 1.339.200 50.000 Supervisão e Coordenação da Política de 000 2.044.900 655.700 1.339.200 50.000; Educação e Cultura 001 31.817.500 31.817.500 Administração Geral 1.338.400 6.600 1.165.300 166.500 Apoio Administrativo 1.338.400 6.600 1.165.300 166.500 Promover ações de apoio governamental. 12.122.5001-2.023 Fis. 833.600 813.600 20.000 Serviços de Processamento de Dados e 000 166.000 146.000 20.000 Informática 056 667.600 667.600 \* Implantar sistemas (un) = 27 12.122.5001-2.133 Fis. 38.000 38.000 Reparos e Conservação de Veiculas 000 38.000 38.000 \* Conservar veículos (un) = 44 12.122.5001-2.201 Fis. 466.800 6.600 313.700 146.500 Informações Estatístico-Educacionais 000 33.800 6.600 27.200 \* Realizar censo escolar (un) = 1 056 433.000 286.500 . 146.500
 
@@ -2463,7 +2425,9 @@ TOTAL 1.802.400 14.400 1.412.000 376.000 Fiscal 1.802.400 14.400 1.412.000 376.0
 
 Programa de Trabalho R$1,00
 
-22.000 Secretaria da Educação e Cultura 22.103 Coordenadoria de Educação Básica Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de
+Recursos de Todas as Fontes e Transferências
+
+22.000 Secretaria da Educação e Cultura 22.103 Coordenadoria de Educação Básica Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de Sociais Dívida Correntes Capital
 
 Educação 163.973.200 96.515.300 36.238.600 31.219.300 Ensino Fundamental 162.490.000 96.498.600 35.154.000 30.837.400 Educação para Todos 162.490.000 96.498.600 35.154.000 30.837.400 Desenvolver ações que visem a melhoria da qualidade do Ensino Fundamental de forma a assegurar o acesso e a permanência produtiva do aluno na escola. 12.361.5139-1.265 Fis. 17.155.000 17.155.000 Construção e Ampliação de Unidades do 000 150.000 150.000 Ensino Fundamental 003 500.000 500.000 \* Construir escolas (un) = 256 013 250.000 250.000 056 16.255.000 16.255.000 12.361.5139-2.002 Fis. 68.367.400 68.367.400 Encargos com Pessoal Ativo do Ensino 003 68.367.400 68.367.400 Fundamental 12.361.5139-2.051 Fis. 189.900 25.200 144.700 20.000 Manutenção dos Centros de Treinamento do 003 189.900 25.200 144.700 20.000 Magistério do Ensino Fundamental • Manter centros (un) = 3 12.361.5139-2.058 Fis. 631.000 557.000 74.000 Centro Profissionalizante Antônio Cabral 003 631.000 557.000 74.000 • Beneficiar alunos (pessoa)= 3.163 12.361.5139-2.078 Fis. 1.466.200 73.500 1.367.400 25.300 Capacitação de Recursos Humanos do 000 339.700 15.500 298.900 25.300 Ensino Fundamental 003 635.000 58.000 577.000 \* Treinar profissionais da educação (pessoa) = 056 491.500 491.500 5.964
 
@@ -2471,9 +2435,7 @@ Secretaria do Plane1amento - Gerénaa de Programação Orçamentária Núcleo Ce
 
 lGS
 
-22.000 Secretaria da Educação e Cultura 22.103 Coordenadoria de Educação Básica Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
-
-Sociais Divida Correntes Capital
+22.000 Secretaria da Educação e Cultura 22.103 Coordenadoria de Educação Básica Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Divida Correntes Capital
 
 12.361.5139-2.275 Fis. 41.632.300 27.642.600 10.407.900 3.381.800 Coordenação, Supervisão e Desenvolvimento 000 875.900 40.000 775.900 60.000 do Ensino Fundamental 003 28.687.600 27.387.600 1.200.000 100.000 • Beneficiar alunos (pessoa) = 334.219 013 8.036.000 415.000 6.970.800 650.200 056 3.660.700 1.160.700 2.500.000 058 372.100 300.500 71.600 12.361.5139-2.320 Fis. 1.015.200 10.000 629.800 375.400 Administração e Manutenção dos Centros 000 192.300 10.000 162.300 20.000 Integrados de Apoio à Criança 056 822.900 467.500 355.400 • Manter centros (un) = 3 12.361.5139-2.492 Fis. 13.526.800 36.100 4.295.700 9.195.000 Fundescola 003 1.558.800 25.600 1.333.200 200.000 • Beneficiar alunos (pessoa)= 78.355 056 11.968.000 10.500 2.962.500 8.995.000
 
@@ -2485,7 +2447,7 @@ Secretaria do Planejamento - Gerência de Programação Orçamentária Núcleo C
 
 . .f-1-Cl
 
-22.000 Secretaria da Educação e Cultura 22.103 Coordenadoria de Educação Básica Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de
+22.000 Secretaria da Educação e Cultura 22.103 Coordenadoria de Educação Básica Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de Sociais Dívida Correntes Capital
 
 12.361.5139-2.497 Fis. 2.090.400 99.000 1.991.400 Manutenção Física de Escolas em Ensino 003 99.000 99.000 Fundamental 056 1.991.400 1.991.400 • Recuperar escolas (un) = 115 12.361.5139-2.498 Fis. 111.300 111.300 Educação Escolar Indígena 056 111.300 111.300 \* Beneficiar alunos (pessoa) = 2.546
 
@@ -2495,7 +2457,7 @@ TOTAL 163.973.200 96.515.300 36.238.600 31.219.300 Fiscal 163.973.200 96.515.300
 
 Secretaria do Planeiamento - Gerência de Programação Orçamentária ~ \ -:! -1 Núcleo Central de Informática Sistema de Elaboração Orçamentária
 
-22.000 Secretaria da Educação e Cultura 22.104 Coordenadoria de Educação de Jovens e Adultos Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+22.000 Secretaria da Educação e Cultura 22.104 Coordenadoria de Educação de Jovens e Adultos Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Educação 2.824.500 20.000 2.670.700 133.800. Educação de Jovens e Adultos 2.824.500 20.000 2.670.700. 133.800 Desenvolvimento da Educação de Jovens e 2.824.500 20.000 2.670.700: 133.800 i Adultos Expandir a capacidade de atendimento do Sistema Educacional através da oferta de projetos de alfabetização, cursos de suplência e suprimentos a nível de ensino Fundamental, Médio e Profissionalizante.
 
@@ -2507,7 +2469,7 @@ Educação 2.824.500 20.000 2.670.700 133.800. Educação de Jovens e Adultos 2.
 
 ! i 2i Secretaria do Plane1amento - Gerência de Programação Orçamentária Núcleo Central de lnf0ffl1ática - Sistema de Elabofação Orçamentária
 
-22.000 Secretaria da Educação e Cultura 22.105 Coordenadoria do Ensino Médio Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+22.000 Secretaria da Educação e Cultura 22.105 Coordenadoria do Ensino Médio Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Educação 11.015.500 78.500 2.097.700 8.839.300 Ensino Médio 11.015.500 : 78.500 2.097.700 8.839.300 Expansão e Melhoria do Ensino Médio 11.015.500 ' 78.500 2.097.700 8.839.300 Expandir e melhorar a qualidade do Ensino Médio através da modernização dos métodos de ensino, capacitação de professores e adequação da rede tisica.
 
@@ -2537,7 +2499,7 @@ TOTAL 25.913.400 66.400 ' 25.757.500 89.500 Fiscal 25.913.400 66.400 25.757.500'
 
 Secretaria do Plane1amento - Gerêrn:ia de Programação Orçamentária Núcleo Central de lnfonnát1ca - Sistema de Elaboração Orçamentária
 
-22.000 Secretaria da Educação e Cultura 22.107 Coordenadoria de Educação Especial Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+22.000 Secretaria da Educação e Cultura 22.107 Coordenadoria de Educação Especial Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Educação 489.400 409.000' 80.400 Ensino Fundamental 489.400 409.000 80.400 Educação Especial 489.400 409.000 80.400 Oferecer condições de atendimento à crianças Portadores de Necessidades Especiais de aprendizagem. 12.361,5148-2.501 Fis. 489.400 409.000 80.400 Coordenação, Supervisão e Desenvolvimento 000 63.700 50.300 13.400 da Educação Especial 056 425.700 358.700 67.000 \* Beneficiar alunos (pessoa)= 1.756
 
@@ -2545,7 +2507,7 @@ TOTAL 489.400 409.000 ! 80.400 Fiscal 489.400 409.000 80.400
 
 1., , - -, la Secretaria do Ptane1arnento - Gerência de Programação Orçamentária Núcleo Central de lnformát1ca - Sistema de Elaboração Orçamentár~
 
-22.000 Secretaria da Educação e Cultura 22.108 Coordenadoria de Educação Física e Desportos Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de
+22.000 Secretaria da Educação e Cultura 22.108 Coordenadoria de Educação Física e Desportos Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de Sociais Dívida Correntes Capital
 
 Educação 6.290.800 37.000 5.385.700 868.100 ,
 
@@ -2579,7 +2541,7 @@ Difusão Cultural 196.000 196.000 Arte e Cultura 196.000 196.000 Promover, prese
 
 Secretaria do Planeiamento ~ Gerência de Programação Orçamentária Núcleo Central de lnformãtica - Sistema de Elaboraçáo Orçamentãna
 
-22.200 Secretaria da Educação e Cultura - Entidades Supervisionadas 22.201 Fundação Espaço Cultural da Paraíba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+22.200 Secretaria da Educação e Cultura - Entidades Supervisionadas 22.201 Fundação Espaço Cultural da Paraíba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 13.392.5084-2.822 Fis. 196.000 196.000 Atividades a Cargo da Fundação Espaço 000 196.000 196.000 Cultural da Paraiba Encargos Especiais 28.000 28.000 Outros Encargos Especiais 28.000 28.000 28.846.0000-7.822 Fis. 28.000 28.000 Operações Especiais a Cargo da Fundação 000 28.000 28.000 Espaço Cultural da Paraiba
 
@@ -2599,6 +2561,8 @@ TOTAL: 1.736.000
 
 Programa de Trabalho R$1,00
 
+Recursos de Todas as Fontes e Transferências
+
 22.000 Secretaria da Educação e Cultura 22.201 Fundação Espaço Cultural da Paraíba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Oívtda Despesas de Sociais Divida Correntes Capital
 
 Administração 2.200 2.200 Administração Geral 2.200 2.200 Apoio Administrativo 2.200 2.200. Promover ações de apoio governamental. 04.122.5001-2.142 Fis. 2.200 2.200 Formação do Patrimônio do Servidor Público 070 2.200 2.200
@@ -2615,7 +2579,7 @@ Secretaria do Plane1amento - Gerência de Programação Orçamentária Núcleo C
 
 } ./'! n \ 'j '~
 
-22.000 Secretaria da Educação e Cultura 22.201 Fundação Espaço Cultural da Paraíba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos ln versões Amortizaçáo Outras
+22.000 Secretaria da Educação e Cultura 22.201 Fundação Espaço Cultural da Paraíba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos ln versões Amortizaçáo Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Apoio Administrativo 80.000 80.000 Promover ações de apoio governamental. 13.391.5001-1.440 Fis. 80.000 80.000 Infra-Estrutura Fisica do Espaço Cultural 000 80.000 80.000 • Construir sala de projeção (un) = Difusão Cultural 483.000 483.000 Arte e Cultura 483.000 483.000 Promover, preservar e difundir as diferentes formas de manifestações e expressões artisticas e culturais. 13.392.5084-2.040 Fis. 190.000 190.000 Incentivo às Artes, à Musica e à Literatura 000 95.000 95.000 • Realizar semanas culturais (un) = 2 070 95.000 95.000
 
@@ -2629,7 +2593,7 @@ TOTAL 1.736.000 676.400 885 700 173.900 1.736.000 676.400 885 700 173.900 Fiscal
 
 ,\~ 3
 
-22.200 Secretaria da Educação e Cultura - Entidades Supervisionadas 22.203 Fundação Casa de José Américo Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de
+22.200 Secretaria da Educação e Cultura - Entidades Supervisionadas 22.203 Fundação Casa de José Américo Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de Sociais Dívida Correntes Capital
 
 Cultura 400.800 135.400 189.800 75.600 Administração Geral 349.200 135.400 173.800 40.000 Apoio Administrativo 211.400 132.400 54.000 25.000 Promover ações de apoio governamental. 13.122.5001-2.823 Fis. 211 .400 132.400 54.000 25.000 Atividades a Cargo da Fundação Casa de DOO 211.400 132.400 54.000 25.000 José Américo Apoio as Atividades Educativo-Culturais e de 53.000 3.000 50.000 Pesquisas Contribuir para a formação educativo-cultural da comunidade. 13.122.5032-2.823 Fis. 53.000 3.000 50.000 Atividades a Cargo da Fundação Casa de DOO 53.000 3.000 50.000 José Américo
 
@@ -2641,7 +2605,7 @@ Secretaria do Plar.eiamento - Gerência de Programação Orçamentána Núcleo C
 
 1, ( .1 11 . '
 
-22.200 Secretaria da Educação e Cultura - Entidades Supervisionadas 22.203 Fundação Casa de José Américo Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+22.200 Secretaria da Educação e Cultura - Entidades Supervisionadas 22.203 Fundação Casa de José Américo Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Difusão Cultural 42.600 12.000 30.600 Preservação do Patrimônio Cultural e Resgate 42.600 12.000 30.600 da Cultura Regional Pesquisar e restaurar sitias históricos e arqueológicos. 13.392.5015-1.823 Fis, 42.600 12.000 30.600 Projetos a Cargo da Fundação Casa de José 000 42.600 12.000 30600 Américo
 
@@ -2659,9 +2623,7 @@ CÓIJGO EBPS::IRCAÇÃO DEISDOBRAM ENTO FONTE CAT. B:ON.
 
 TOTAL: 429.000
 
-22.000 Secretaria da Educação e Cultura 22.203 Fundação Casa de José Américo Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortizaçáo Outras
-
-Sociais Divida Correntes Capital
+22.000 Secretaria da Educação e Cultura 22.203 Fundação Casa de José Américo Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortizaçáo Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Divida Correntes Capital
 
 Cultura 425.800 140.400 209.800 75.600 Administração Geral 374.200 140.400 193.800 40.000 Apoio Administrativo 236.400 137.400 74.000 25.000 Promover ações de apoio governamental. 13.122.5001-2.134 Fis. 6.500 6.500 Encargos com Água, Energia e Telefone 000 6.500 6.500
 
@@ -2673,17 +2635,13 @@ Proteção e Conservação do Acervo Cultural da 84.800 69.800 15.000 Fundação
 
 Secretaria do Planejamento - Gerência de Programação Orçamentária Núcleo Central de Informática - Sistema de Elaboração Orçamentária 1<J
 
-22.000 Secretaria da Educação e Cultura 22.203 Fundação Casa de José Américo Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
-
-Sociais Divida Correntes Capital
+22.000 Secretaria da Educação e Cultura 22.203 Fundação Casa de José Américo Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Divida Correntes Capital
 
 13.122.5104-1.035 Fis. 54.800 39.800 15.000 Recuperação do Museu da Casa de José 000 54.800 39.800 15.000 Américo • Recuperar o museu da Casa de José Américo (m') = 20 • Complementar a instalação do museu de José Américo (un) = 1 13.122.5104-1.497 Fis. 30.000 30.000 Recuperação do Arquivo dos Governadores 000 30.000 30.000 • Recuperar o arquivo dos governadores (m 2) = 1.100
 
 Tecnologia da Informação 9.000 4.000 5.000 Apoio Administrativo 9.000 4.000 5.000 Promover ações de apoio governamental. 13.126.5001-2.023 Fis. 9.000 4.000 5.000 Serviços de Processamento de Dados e 000 9.000 4.000 5.000 Informática • Adquirir computadores (un) = 6 • Adquirir impressoras (un) = 6 • Adquirir componentes periféricos (un) = 10 Difusão Cultural 42.600 12.000 30.600 Preservação do Patrimônio Cultural e Resgate 42.600 12.000 30.600 da Cultura Regional Pesquisar e restaurar sítios históricos e arqueológicos. 13.392.5015-1.048 Fis. 42.600 12.000 30.600 Restauração do Sitio de Acauã 000 42.600 12.000 30.600 • Restaurar o sítio histórico de acauã (un) = Secretaria do Planeiamento - Gerência de Programação Orçamentária Núcleo Central de lnf0011ática - Sistema de Elaboração Orçamentária ,~ ~ ( ' '
 
-22.000 Secretaria da Educação e Cultura 22.203 Fundação Casa de José Américo Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
-
-Sociais Divida Correntes Capital
+22.000 Secretaria da Educação e Cultura 22.203 Fundação Casa de José Américo Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Divida Correntes Capital
 
 Encargos Especiais 3.200 3.200 Outros Encargos Especiais 3.200 3.200 28.846.0000-7.003 Fis. 3.200 3.200 Despesas de Exercícios Anteriores 000 3.200 3.200
 
@@ -2691,17 +2649,13 @@ TOTAL 429.000 140.400 213.000 75.600 Fiscal 429.000 140.400 213.000 75.600
 
 ~ '!D Secretaria do Planejamento - Gerência de Programação Orçamentária NUcleo Central de Informática Sistema de Elaboração Orçamentária
 
-22.200 Secretaria da Educação e Cultura - Entidades Supervisionadas 22.204 Universidade Estadual da Paraíba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
-
-Sociais Divida Correntes Capital
+22.200 Secretaria da Educação e Cultura - Entidades Supervisionadas 22.204 Universidade Estadual da Paraíba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Divida Correntes Capital
 
 Administração 210.000 210.000 Administração Geral 210.000 210.000 Apoio Administrativo 210.000 210.000 Promover ações de apoio governamental. 04.122.5001-2.811 Fis. 210.000 210.000 Atividades a Cargo da Universidade Estadual 000 210.000 210.000 da Paraiba Previdência Social 46.000 46.000 Previdência do Regime Estatutário 46.000 46.000 09.272.0000-7.811 Seg. 46.000 46.000 Operações Especiais a Cargo da 000 46.000 46.000 Universidade Estadual da Paraiba Saúde 46.500 22.200 24.300 Suporte Profilático e Terapêutico 46.500 22.200 24.300 Produção de Medicamentos Básicos 46.500 22.200 24.300 Suprir as necessidades básicas de medicamentos oficinais e fitoterápicos a partir de sua produção a baixo custo proporcionando melhoria na saúde da comunidade. 10.303.5175-2,811 Seg. 46.500 22.200 24.300 Atividades a Cargo da Universidade Estadual 000 46.500 22.200 24.300 da Paraiba Educação 31.607.150 28.271.650 2.935.400 400.100 Administração Geral 792.700 60.000 516.800 215.900 Apoio Administrativo 492.700 60.000 416.800 15.900 Promover ações de apoio governamental. Secretaria do Planejamento - Gerênaa de Programação Orçamentária NUcleo Central de Informática - Sistema de Elaboração Orçamentária
 
 ~e::: o
 
-22.200 Secretaria da Educação e Cultura - Entidades Supervisionadas 22.204 Universidade Estadual da Paraiba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
-
-Sociais Divida Correntes Capital
+22.200 Secretaria da Educação e Cultura - Entidades Supervisionadas 22.204 Universidade Estadual da Paraiba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Divida Correntes Capital
 
 12.122.5001-2.811 Fis. 492.700 60.000 416.800 15.900 Atividades a Cargo da Universidade Estadual 000 492.700 60.000 416.800 15.900 da Paraiba
 
@@ -2717,7 +2671,7 @@ Secretaria do Plane1amento - Gerência de Programação Orçamentária Núcleo C
 
 ! (\ 1
 
-22.200 Secretaria da Educação e Cultura - Entidades Supervisionadas 22.204 Universidade Estadual da Paraíba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de
+22.200 Secretaria da Educação e Cultura - Entidades Supervisionadas 22.204 Universidade Estadual da Paraíba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de Sociais Dívida Correntes Capital
 
 Promover a qualificação de professores em especialização, mestrado e doutorado. 12.128.5080-2.811 Fis. 50.000 50.000 Atividades a Cargo da Universidade Estadual 000 50.000 50.000 da Paraiba
 
@@ -2735,7 +2689,7 @@ Secretar~ do Planejamento - Gerência de Programação Orçamentária Núcleo Ce
 
 1oc ..:.. .\_'<'.\_.,.
 
-22.200 Secretaria da Educação e Cultura - Entidades Supervisionadas 22.204 Universidade Estadual da Paraíba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+22.200 Secretaria da Educação e Cultura - Entidades Supervisionadas 22.204 Universidade Estadual da Paraíba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Atualizar os projetos pedagógicos dos cursos de graduação bem como executar os projetos de mestrados interdisciplinares. 12.364.5070-2.811 Fis. 52.000 37.000 15.000 Atividades a Cargo da Universidade Estadual 000 52.000 37.000 15.000 da Paraiba Avaliação Institucional 40.700 5.300 32.900 2.500 Coletar, selecionar e disponibilizar dados para orientar o processo decisório na Universidade Estadual da Paraiba. 12.364.5076-2.811 Fis. 40.700 5.300 32.900 2.500 Atividades a Cargo da Universidade Estadual 000 40.700 5.300 32.900 2.500 da Paraiba Mestrados Interdisciplinares 43.700 29.500 14.200 Oferecer programas de mestrados em "Ciências da Sociedade" e "Saúde Coletiva". 12.364.5081-2.811 Fis. 43.700 29.500 14.200 Atividades a Cargo da Universidade Estadual 000 43.700 29.500 14.200 da Paraiba
 
@@ -2749,7 +2703,9 @@ Secretaria do Plane1amento - Gerência de Programação Orçamentária Núcleo C
 
 Programa de Trabalho R$ 1.00
 
-22.200 Secretaria da Educação e Cultura - Entidades Supervisionadas 22.204 Universidade Estadual da Paraíba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+Recursos de Todas as Fontes e Transferências
+
+22.200 Secretaria da Educação e Cultura - Entidades Supervisionadas 22.204 Universidade Estadual da Paraíba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Iniciar os alunos dos diversos cursos de graduação nas atividades de Pesquisa Cientifica. 12.364.5153-2.811 Fis. 28.600 28.600 Atividades a Cargo da Universidade Estadual 000 28.600 28.600 da Paraíba
 
@@ -2765,7 +2721,7 @@ Secretaria do Planejamento - Gerênoa de Programação Orçamentária NUcleo Cen
 
 .. - /\_,::-< .1
 
-22.200 Secretaria da Educação e Cultura - Entidades Supervisionadas 22.204 Universidade Estadual da Paraiba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+22.200 Secretaria da Educação e Cultura - Entidades Supervisionadas 22.204 Universidade Estadual da Paraiba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 28.846.0000-7 .811 Fis. 423.200 423.200 Operações Especiais a Cargo da 000 423.200 423.200 Universidade Estadual da Paraíba
 
@@ -2785,9 +2741,7 @@ CÓIJGO ESPB:IRCAÇÃO DEBDOBRAM ENTO FONTE CAT. B:ON.
 
 1712.03.00 CONVENIOS/OUTRAS FONTES 420.400 1720.00.00 TRANSFERENCIAS INTERGOVERNAMENTAIS 44.500 1721.00.00 TRANSFERENCIAS CIA. UNIAO 44.500 1721.09.00 OUTRAS TRANSFERENCIAS CIA. UNIAO 44.500 2000.00.00 RECSTAS DE CAATAL 424.400 2400.00.00 TRANSFERENCIAS CE CAATAL 424.400 2410.00.00 TRANSFERENCIAS MRAGOVERNAMENTAIS 424.400 2412.00.00 TRANSFERENCIAS DO ESTADO 424.400 2412.01.00 ORDINÁRIOS 424.400 TOTAL: 34.493.750
 
-22.000 Secretaria da Educação e Cultura 22.204 Universidade Estadual da Paraíba Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
-
-Sociais Divida Correntes Capital
+22.000 Secretaria da Educação e Cultura 22.204 Universidade Estadual da Paraíba Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Divida Correntes Capital
 
 Administração 210.000 210.000 Administração Geral 210.000 210.000 Apoio Administrativo 210.000 210.000 Promover ações de apoio governamental. 04.122.5001-2.142 Fis. 210.000 210.000 Formação do Patrimônio do Servidor Público 000 210.000 210.000
 
@@ -2805,9 +2759,9 @@ l e:,,
 
 Programa de Trabalho R$1,00
 
-22.000 Secretaria da Educação e Cultura 22.204 Universidade Estadual da Paraíba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+Recursos de Todas as Fontes e Transferências
 
-Sociais Divida Correntes Capital --- 12.122.5001-1.002 Fis. 22.400 22.400' Aquisição de Veiculas 070 22.400 22.400 \* Adquirir veículos (un) = 6 12.122.5001-2.023 Fis. 87.100 16.800 70.300. Serviços de Processamento de Dados e 000 32.700 16.800 15.900 Informática 070 20.100 20.100 \* Adquirir computadores (un) = 86 082 16.500 18.500 \* Adquirir componentes periféricos (un) = 159 063 15.600 15.800 \* Adquirir impressoras (un) = 86 12.122.5001-2.134 Fis. 400.000 400.000 Encargos com Agua, Energia e Telefone 000 400.000 400.000
+22.000 Secretaria da Educação e Cultura 22.204 Universidade Estadual da Paraíba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Divida Correntes Capital --- 12.122.5001-1.002 Fis. 22.400 22.400' Aquisição de Veiculas 070 22.400 22.400 \* Adquirir veículos (un) = 6 12.122.5001-2.023 Fis. 87.100 16.800 70.300. Serviços de Processamento de Dados e 000 32.700 16.800 15.900 Informática 070 20.100 20.100 \* Adquirir computadores (un) = 86 082 16.500 18.500 \* Adquirir componentes periféricos (un) = 159 063 15.600 15.800 \* Adquirir impressoras (un) = 86 12.122.5001-2.134 Fis. 400.000 400.000 Encargos com Agua, Energia e Telefone 000 400.000 400.000
 
 12.122.5001-2.135 Fis. 60.000 60.000 Encargos com a Previdência Social 000 60.000 60.000
 
@@ -2817,7 +2771,7 @@ Secretaria do Plane1amento - Gerência de Programação Orçamentária NUcleo Ce
 
 1 0 s·
 
-22.000 Secretaria da Educação e Cultura 22.204 Universidade Estadual da Paraíba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+22.000 Secretaria da Educação e Cultura 22.204 Universidade Estadual da Paraíba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Informatizando a Universidade Estadual da 320.100 185.100 135.000 Paraíba Implantar as redes LAN e VAN na UEPB bem como sediar o POP em Guarabira e integrar a REMAV lntermav na Paraíba.
 
@@ -2833,7 +2787,7 @@ Secretaria do Planejamento - Gerência de Programaçao Orçamentária Núcleo Ce
 
 \ 0, o
 
-22.000 Secretaria da Educação e Cultura 22.204 Universidade Estadual da Paraíba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+22.000 Secretaria da Educação e Cultura 22.204 Universidade Estadual da Paraíba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Promover educação continuada para profissionais em efetivo exercicio na rede pública de educação básica. 12.362.5077-2.468 Fis. 209.500 16.800 192.700 Formação Continuada para Professores da 000 117.500 16.800 100.700 Educação Básica 070 92.000 92.000 \* Realizar cursos de atualização para professores (un) = 20 \* Realizar cursos de atualização para dirigentes (un) = 5
 
@@ -2847,7 +2801,7 @@ Secretaria do Planejamento - Gerência de Programação Orçamentaria Núcleo Ce
 
 •) 1\ ' y. 'v' •/
 
-22.000 Secretaria da Educação e Cultura 22.204 Universidade Estadual da Paraíba Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+22.000 Secretaria da Educação e Cultura 22.204 Universidade Estadual da Paraíba Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 12.364.5001-2.054 Fis. 29.000.550 26.842.550 2.078.000 80.000 Administração e Manutenção do Ensino Superior ººº
 
@@ -2863,7 +2817,9 @@ J\_ ..' 1 1 '',' ~
 
 Programa de Trabalho R$1,00
 
-22.000 Secretaria da Educação e Cultura 22.204 Universidade Estadual da Paraíba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+Recursos de Todas as Fontes e Transferências
+
+22.000 Secretaria da Educação e Cultura 22.204 Universidade Estadual da Paraíba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Ampliação e Modernização do Acervo 302.100 69.600 232.500 Bibliográfico Ampliar e atualizar o acervo da Biblioteca Central. 12.364.5083-2.473 Fis. 302.100 69.600 232.500 Atualização do Acervo Bibliográfico 000 12.300 12.300 • Adquirir livros (un) = 200.000 070 169.300 57.300 112.000 082 120.500 120.500 Programa Institucional de Bolsas de Iniciação 68.300 ! 68.300 Cientifica Iniciar os alunos dos diversos cursos de graduação nas atividades de Pesquisa Cientifica. 12.364.5153-2.475 Fis. 68.300 68.300 Iniciação Cientifica 000 28.600 28.600 \* Capacitar alunos de graduação (pessoa) = 50 082 39.700 ' 39.700
 
@@ -2875,7 +2831,7 @@ Secretaria do Planeiamento - Gerência de Programação Orçamentária Núcleo C
 
 .1. -X.'~".
 
-22.000 Secretaria da Educação e Cultura 22.204 Universidade Estadual da Paraíba Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+22.000 Secretaria da Educação e Cultura 22.204 Universidade Estadual da Paraíba Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 12.366.5079-2.471 Fis. 135.000 13.800 29.500 91.700 Educação Complementar para Jovens e 000 43.300 13.800 29.500 Adultos 070 91.700 91.700 \* Reciclar jovens e adultos do ensino fundamental (pessoa) = 25.000
 
@@ -2899,7 +2855,7 @@ TOTAL 34.493.750 28.466.650 4.938.500 1.088.600 34.360.350 28.420 650 4.875.400 
 
 c203
 
-22.200 Secretaria da Educação e Cultura - Entidades Supervisionadas 22.205 Fundação Casa do Estudante da Paraiba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de
+22.200 Secretaria da Educação e Cultura - Entidades Supervisionadas 22.205 Fundação Casa do Estudante da Paraiba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de Sociais Dívida Correntes Capital
 
 Educação 242.600 69.600 138.000 35.000 Administração Geral 135.000 69.000 37.000 29.000 Apoio Administrativo 135.000 69.000 37.000 29.000 Promover ações de apoio governamental. 12.122.5001-1.810 Fis. 25.000 25.000 Projetos a Cargo da Fundação Casa do 000 25.000 25.000 Estudante da Paraíba 12.122.5001-2.81 o Fis. 110.000 69.000 37.000 4.000 Atividades a Cargo da Fundação Casa do 000 110.000 69.000 37.000 4.000 Estudante da Paraíba
 
@@ -2923,7 +2879,7 @@ CÓllGO ESPB:IACAÇÃO DESDOBRAMENTO FONTE CAT. B:ON.
 
 TOTAL: 243.000
 
-22.000 Secretaria da Educação e Cultura 22.205 Fundação Casa do Estudante da Paraíba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+22.000 Secretaria da Educação e Cultura 22.205 Fundação Casa do Estudante da Paraíba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Educação 242.60C 69.600 138.000 35.000 Administração Geral 135.000 69.000 37.000 29.000 Apoio Administrativo 135.000 69.000 37.000 29.000 Promover ações de apoio governamental. 12.122.5001-1.002 Fis. 25.000 25.000 Aquisição de Veículos 000 25.000 25.00C \* Adquirir veículos (un) = 12, 122.5001-2.133 Fis. 2.000 2.000 Reparos e Conservação de Veículos 000 2.000 2.000 \* Conservar veículos (un) = 1
 
@@ -2937,7 +2893,7 @@ Secretaria do Plane1amento - Gerência de Programação Orçamentária Núcleo C
 
 J06
 
-22.000 Secretaria da Educação e Cultura 22.205 Fundação Casa do Estudante da Paraíba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de
+22.000 Secretaria da Educação e Cultura 22.205 Fundação Casa do Estudante da Paraíba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de Sociais Dívida Correntes Capital
 
 Apoiar estudantes carentes oriundos do interior. 12.362,5182-2.182 Fis. 96.600 600 95.000 1.000 Assistência ao Estudante 000 96.600 600 95.000 1.000
 
@@ -2949,7 +2905,7 @@ TOTAL 243.600 69.600 139.000 35.000 Fiscal 243.600 69.600 139.000 35.000
 
 J,Di Secretaria do Plane1amento - Gerência de Programação Orçamentária Núcleo Central de lnformát1ca - Sistema de Elaboração Orçamentária
 
-22.200 Secretaria da Educação e Cultura - Entidades Supervisionadas 22.206 Fundação Ernani Sátyro Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+22.200 Secretaria da Educação e Cultura - Entidades Supervisionadas 22.206 Fundação Ernani Sátyro Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Cultura 148.600 74.600 42.500 31.500 Administração Geral 126.600 72.600 28.500 25.500 Apoio Administrativo 126.600 72.600 28.500 25.500 Promover ações de apoio governamental. 13. 122.5001-1.833 Fis. 25.000 25.000 Projetos a Cargo da Fundação Ernani Sátyro 000 25.000 25.000
 
@@ -2975,9 +2931,7 @@ CÓIJGO ESPS::IRCAÇÃO DESDOBRAMENTO FONTE CAT. S::ON.
 
 TOTAL: 223.500
 
-22.000 Secretaria da Educação e Cultura 22.206 Fundação Ernani Sátyro Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
-
-Sociais Divida Correntes Capital
+22.000 Secretaria da Educação e Cultura 22.206 Fundação Ernani Sátyro Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Divida Correntes Capital
 
 Cultura 221.500 84.300 92.000 45.200 Administração Geral 177.500 80.300 64.000 33.200 Apoio Administrativo 177.500 80.300 64.000 33.200 Promover ações de apoio governamental. 13.122.5001-1.002 Fis. 25.000 25.000 Aquisição de Veiculas 000 25.000 25.000 \* Adquirir veículos (un) = 13.122.5001-2.033 Fis. 138.500 80.300 50.000 8.200 Manutenção da Fundação Ernani Sátyro 000 95.600 72.600 22.500 500 070 42.900 7.700 27.500 7.700 13.122.5001-2.133 Fis. 6.000 6.000 Reparos e Conservação de Veículos 000 2.000 2.000 \* Conservar veículos (un) = 1 070 4.000 4.000
 
@@ -2989,7 +2943,9 @@ Secretaria do Planejamento - Gerência de Programação Orçamentária Núcleo C
 
 Programa de Trabalho R$1,00
 
-22.000 Secretaria da Educação e Cultura 22.206 Fundação Ernani Sátyro Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+Recursos de Todas as Fontes e Transferências
+
+22.000 Secretaria da Educação e Cultura 22.206 Fundação Ernani Sátyro Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Contribuir para a formação educativo-cultural da comunidade. 13.392.5032-2.436 Fis. 30.000 4.000 22.000 4.000 Divulgação de Obras Literárias 000 15.000 2.000 11.000 2.000 • Editar e reeditar obras do ex-governador Ernan 070 15.000 2.000 11.000 2.000 Sátyro (un) = 5 • Editar e reeditar obras de autores paraibanos (un) = 4 • Realizar eventos culturais (un) = 14 Encargos Especiais 2.000 2.000 Outros Encargos Especiais 2.000 2.000 28.846.0000-7.003 Fis. 2.000 2.000 Despesas de Exercicios Anteriores 000 1.000 1.000 070 1.000 1.000
 
@@ -2997,9 +2953,7 @@ TOTAL 223.500 84.300 94.000 45.200 Fiscal 223.500 84.300 94.000 45.200
 
 C1 1 ~ :rJ.- Secretaria do Planejamento - Gerência de Programação Orçamentária Núcleo Central de Informática - Sistema de Elaboração Orçamentária
 
-22.200 Secretaria da Educação e Cultura - Entidades Supervisionadas 22.208 Fundação Centro Integrado de Apoio ao Portador de Deficiência Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos i Inversões Amortização Outras
-
-Sociais Divida Correntes Capital
+22.200 Secretaria da Educação e Cultura - Entidades Supervisionadas 22.208 Fundação Centro Integrado de Apoio ao Portador de Deficiência Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos i Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Divida Correntes Capital
 
 Administração 8.900 8.900 Administração Geral 8.900 8.900 Apoio Administrativo 8.900 8.900 Promover ações de apoio governamental. 04.122.5001-2.840 Fis. 8.900 8.900 Atividades a Cargo da Fundação Centro 000 8.900 8.900 Integrado de Apoio ao Portador de Deficiência Educação 1.604.500 932.800 456.600 215.100 Administração Geral 1.074.700 919.600 125.100 30.000 Apoio Administrativo 1.074.700 919.600 125.100 30.000 Promover ações de apoio governamental. 12.122.5001-1.840 Fis. 25.000 25.000 Projetos a Cargo da Fundação Centro 000 25.000 25.000 Integrado de Apoio ao Portador de Deficiência 12.122.5001-2.840 Fis. 1.049.700 919.600 125.100 5.000 Atividades a Cargo da Fundação Centro 000 159.400 29.300 125.100 5.000 1ntegrado de Apoio ao Portador de Deficiência 001 890.300 890.300
 
@@ -3009,7 +2963,7 @@ Secretaria do Plane1amento - Gerêncra de Programação Orçamentária Núcleo C
 
 f" 1 (f" -,J
 
-22.200 Secretaria da Educação e Cultura - Entidades Supervisionadas 22.208 Fundação Centro Integrado de Apoio ao Portador de Deficiência Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+22.200 Secretaria da Educação e Cultura - Entidades Supervisionadas 22.208 Fundação Centro Integrado de Apoio ao Portador de Deficiência Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Melhorar a qualidade de vida do Portador de Necessidades Especiais nas áreas mental, física, auditiva e visual. 12. 128.5116-2.840 Fis. 15.200 15.200 Atividades a Cargo da Fundação Centro 000 15.200 15.200 Integrado de Apoio ao Portador de Deficiência
 
@@ -3019,7 +2973,7 @@ Secretaria do Plane1amento - Gerência de Programação Orçamentária Núc~o Ce
 
 11,;) , i ,\_/
 
-22.200 Secretaria da Educação e Cultura - Entidades Supervisionadas 22.208 Fundação Centro Integrado de Apoio ao Portador de Deficiência Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de
+22.200 Secretaria da Educação e Cultura - Entidades Supervisionadas 22.208 Fundação Centro Integrado de Apoio ao Portador de Deficiência Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de Sociais Dívida Correntes Capital
 
 12.367 .5117-2.840 Fis. 88.300 . 88.300 Atividades a Cargo da Fundação Centro 000 88.300 ; 88.300 1ntegrado de Apoio ao Portador de Deficiência Encargos Especiais 30.500 : 30.500' Outros Encargos Especiais 30.500 30.500 28.846.0000-7.840 Fis. 30.500 30.500; Operações Especiais a Cargo da Fundação 000 30.500 30.500: Centro Integrado de Apoio ao Portador de Deficiência
 
@@ -3039,9 +2993,7 @@ CÓllGO ESPS::I RCAÇÃO DESDOBRAMENTO FONTE CAT. S::ON.
 
 TOTAL: 5.457.100
 
-22.000 Secretaria da Educação e Cultura 22.208 Fundação Centro Integrado de Apoio ao Portador de Deficiência Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
-
-Sociais Divida Correntes Capital
+22.000 Secretaria da Educação e Cultura 22.208 Fundação Centro Integrado de Apoio ao Portador de Deficiência Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Divida Correntes Capital
 
 Administração 8.900 8.900 Administração Geral 8.900 8.900 Apoio Administrativo 8.900 8.900 Promover ações de apoio governamental. 04.122.5001-2.142 Fis. 8.900 ! 8.900 Formação do Patrimônio do Servidor Público 000 8.900 8.900 i i
 
@@ -3055,7 +3007,7 @@ Secretaria do Planeiamento • Gerência de Programação Orçamentária Núcleo
 
 J!0
 
-22.000 Secretaria da Educação e Cultura 22.208 Fundação Centro Integrado de Apoio ao Portador de Deficiência Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+22.000 Secretaria da Educação e Cultura 22.208 Fundação Centro Integrado de Apoio ao Portador de Deficiência Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Formação de Recursos Humanos 154.200 3.000 151.200 Apoio Administrativo 38.300 3.000 35.300 Promover ações de apoio governamental. 12.128.5001-2.030 Fis. 38.300 . 3.000 1 35.300 Capacitação de Recursos Humanos 000 38.300 3.000 ! 35.300 \* Treinamentos (pessoa)= 30 Apoio ao Portador de Necessidades 115.900 115.900 Especiais Melhorar a qualidade de vida do Portador de Necessidades Especiais nas áreas mental, tisica, auditiva e visual. Fis. 115.900
 
@@ -3067,7 +3019,7 @@ Educação Especial 2.882.500 10.200 • 1.771.000 1.101.300 Apoio Administrativ
 
 J· 11 -;/ 1 i
 
-22.000 Secretaria da Educação e Cultura 22.208 Fundação Centro Integrado de Apoio ao Portador de Deficiência Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+22.000 Secretaria da Educação e Cultura 22.208 Fundação Centro Integrado de Apoio ao Portador de Deficiência Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Melhorar a qualidade de vida do Portador de Necessidades Especiais nas áreas mental, física, auditiva e visual. 12.367.5116-1.302 Fis. 50.000 50000 Construção de Centros Regionais de 000 50.000 ' 50.000 Orientação \* Implantar centros regionais (un) = 2 12.367.5116-1.343 Fis. 96.200 i 10.200 86.000 Censo Estadual do Portador de Deficiência 000 96.200 ' 10.200 ! 86.000 \* Implantar banco de dados (un) = 1 12.367.5116-1.513 Fis. 490.000 490.000 Construção da Quadra Polivalente 000 4.900 4.90( \* Construir quadra polivalente (un) = 1 082 485.100 485.10(
 
@@ -3081,7 +3033,7 @@ Secretana do Planeiamento - Gerência de Programação Orçamentária Núcleo Ce
 
 "l / ' o'1h
 
-22.000 Secretaria da Educação e Cultura 22.208 Fundação Centro Integrado de Apoio ao Portador de Deficiência Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de
+22.000 Secretaria da Educação e Cultura 22.208 Fundação Centro Integrado de Apoio ao Portador de Deficiência Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de Sociais Dívida Correntes Capital
 
 12.367.5116-2.482 Fis. 116.500 40.400' 76.100' Implementação de Oficinas Pedagógicas de 21.500 ! 11.900'' 9.600 Artes Cênicas ººº
 
@@ -3104,6 +3056,8 @@ Secretaria do Planeiamento - Gerência de Programação Orçamentária Núcleo C
 P1 1 e;
 
 Programa de Trabalho R$1,00
+
+Recursos de Todas as Fontes e Transferências
 
 22.200 Secretaria da Educação e Cultura - Entidades Supervisionadas 22.209 Instituto do Patrimônio Histórico e Artistico do Estado da Paraiba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Ofvida Despesas de Sociais Dívida Correntes I Capital
 
@@ -3131,7 +3085,9 @@ TOTAL: 234.000
 
 Programa de Trabalho R$1.00
 
-22.000 Secretaria da Educação e Cultura 22.209 Instituto do Patrimônio Histórico e Artístico do Estado da Paraíba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+Recursos de Todas as Fontes e Transferências
+
+22.000 Secretaria da Educação e Cultura 22.209 Instituto do Patrimônio Histórico e Artístico do Estado da Paraíba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Cultura 234.000 30.600 111.400 92.000 Administração Geral 142.700 20.000 54.700 68.000 Apoio Administrativo 142.700 20.000 54.700 68.000 Promover ações de apoio governamental. 13.122.5001-1.002 Fis. 52.000 52.000 Aquisição de Veiculas 000 26.000 26.000; \* Adquirir veículos (un) = < 070 26.000 26.000
 
@@ -3149,7 +3105,7 @@ Secretaria do Plane1amento - Gerência de Programação Orçamentária NLicleo C
 
 / C/ '] '\_,;:"'-~
 
-22.000 Secretaria da Educação e Cultura 22.209 Instituto do Patrimônio Histórico e Artístico do Estado da Paraíba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+22.000 Secretaria da Educação e Cultura 22.209 Instituto do Patrimônio Histórico e Artístico do Estado da Paraíba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 13.126.5001-2.023 Fis. 47.000 24.000 23.000 Serviços de Processamento de Dados e 000 17.000 12.000 5.000 1nformática 070 30.000 12.000 18.000 \* Adquirir impressoras (un) = 2 \* Adquirir computadores (un) = 2 \* Adquirir componentes periféricos (un) = 12
 
@@ -3163,7 +3119,7 @@ Secretaria do Plane1amento - Gerência de Programação Orçamentária Núcleo C
 
 ?, x\_)::,; '" o
 
-23.000 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia 23.101 Gabinete do Secretário Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+23.000 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia 23.101 Gabinete do Secretário Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Administração 383.000 30.000 308.000 45.000 Administração Geral 328.000 30.000 268.000 30.000 Apoio Administrativo 328.000 30.000 268.000 30.000 Promover ações de apoio governamental. 04.122.5001-2.133 Fis. 28.000 28.000 Reparos e Conservação de Veículos 000 28.000 28.000 \* Conservar veiculas (un) = 3 04.122.5001-2.410 Fis. 300.000 30.000 240.000 30.000 Manutenção de Serviços Administrativos 000 300.000 30.000 240.000 30.000
 
@@ -3175,7 +3131,7 @@ Secretaria do Planejamento - Gerência de Programação Orçamentária Núcleo C
 
 ~ x\_-;i.l..·,,
 
-23.101 Gabinete do Secretário 23.101 Gabinete do Secretário Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+23.101 Gabinete do Secretário 23.101 Gabinete do Secretário Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Apoiar financiamento de programas e projetos de pesquisas voltados para o desenvolvimento cientifico e tecnológico do Estado.
 
@@ -3189,7 +3145,7 @@ Secretaria do Plane1amento - Gerência de Programação Orçamentária Núcleo C
 
 J- (
 
-23.000 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia 23.101 Gabinete do Secretário Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+23.000 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia 23.101 Gabinete do Secretário Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 19.572.5124-2.047 Fis. 36.000 3.000 18.000 15.000 Modernização do Setor Sucro-Alcooleiro 36.000 3.000 18.000 15.000 \* Modernizar engenhos (un) = 20 ººº Artesanato Paraibano 226.400 32.200 170.200 24.000 Estimular o crescimento e a divulgação do artesanato paraibano a nível nacional e internacional. 19.572.5128-2.430 Fis. 80.100 7.000 49.100 24000 Formação Tecnológica aos Artesões 80.100 7.000 49.100 24.000 \* Apoiar unidades de produções artesanais (un) = ººº
 
@@ -3205,9 +3161,7 @@ Secretaria 00 Planejamento - Gerência de Programação Orçamentária Núcleo C
 
 ! '" '~ '- v'
 
-23.000 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia 23.101 Gabinete do Secretário Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
-
-Sociais Divida Correntes Capital
+23.000 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia 23.101 Gabinete do Secretário Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Divida Correntes Capital
 
 Difusão do Conhecimento Cientifico e 1.662.300 297.800 507.000 516.000 341.500 Tecnológico Tecnologia a Serviço das Micro e Pequenas 497.100 51.300 221.000 224.800. Empresas Promover a difusão e inovação tecnológica entre às micro e pequenas empresas da Paraíba. 19.573.5124-2.056 Fis. 33.000 4.000 22.000 7.000 Modernização do Setor Coureiro-Calçadista 000 33.000 4.000 22.000 7.000 \* Inovar unidades de beneficiamento de couro e calçados (un) = 300
 
@@ -3221,7 +3175,9 @@ r '."'-- ~-
 
 Programa de Trabalho R$1,00
 
-23.000 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia 23.101 Gabinete do Secretário Especificação Esf Fonte Total Pessoal e Juros e Outras 1nvestimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de
+Recursos de Todas as Fontes e Transferências
+
+23.000 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia 23.101 Gabinete do Secretário Especificação Esf Fonte Total Pessoal e Juros e Outras 1nvestimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de Sociais Dívida Correntes Capital
 
 19.573.5124-2.420 Fis 84.100 9.100 45.000 30.000 Desenvolvimento do Pólo Rapadureiro 000 84.100 9.100 45.000 30.000 \* Instalar unidades modelo (un) = 30 \* Capacitar técnicos (pessoa) = 200 Programa Paraibano de Tecnologias 466.700 36.500 139.000 291.200 Apropriadas - PPTA Difundir tecnologias apropriadas às condições sócio-econômicas, culturais e ambientais das comunidades situadas nas periferias urbanas e no meio rural. 19.573.5127-2.425 Fis. 91.700 6.700 26.000 59.000 Revitalização e Implantação de Núcleos de 000 91.700 6.700 26.000 59.000 Tecnologias Apropriadas \* Revitalizar e assistir núcleos de tecnologias apropriadas (un) = 3 \* Construir, equipar e assistir núcleos de tecnologias apropriadas (un) = 6
 
@@ -3231,7 +3187,7 @@ Secretaria do Planeiamento - Gerência de Programação Orçamentária Núcleo C
 
 •) ·1 \_...:.......,'
 
-23.000 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia 23.101 Gabinete do Secretário Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+23.000 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia 23.101 Gabinete do Secretário Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 19.573.5127-2.427 Fis 141.700 6 700 25.000 110.000 Fomento às Micro e Pequenas Unidades de 000 141.700 6.700 25.000 110.000 Produção Agroindustriais • Construir, equipar e assistir micro e pequenas unidades de produção agroindustrial (un) = 14
 
@@ -3247,7 +3203,7 @@ Indústria 814.300 70.000 512.000 232.300 Planejamento e Orçamento 280.000 70.0
 
 ·i ''(' --... - -
 
-23.000 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia 23.101 Gabinete do Secretário Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+23.000 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia 23.101 Gabinete do Secretário Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 22.121.5165-2.062 Fis. 280.000 70.000 210.000 Supervisão e Coordenação do Setor 280.000 70.000 210.000 Industrial e Comercial ººº Promoção Industrial 534.300 302.000 232.300 Apoio à Indústria na Paraíba 534.300 302.000 232.300 Promover o desenvolvimento industrial no Estado. 22.661.5040-2.378 Fis. 482.300 250.000 232.300 Contribuição ao Fundo de Apoio ao 482.300 250.000 232.300 Desenvolvimento Industrial da Paraiba ººº 22.661.5040-2.392 Fis. 52.000 52.000 Contribuição ao Fundo de Industrialização do 52.000 52.000 Estado da Paraiba ººº Encargos Especiais 47.070.000 47.070.000 Outros Encargos Especiais 47.070.000 47.070.000 28.846.0000-2.378 Fis. 47.000.000 47.000.000 Contribuição ao Fundo de Apoio ao 47.000.000 47.000.000 Desenvolvimento Industrial da Paraíba ººº 28.846.0000-2.392 Fis. 70.000 70.000 Contribuição ao Fundo de Industrialização do 70.000 70.000 Estado da Paraíba ººº TOTAL 58.090.800 7.052.000 2.479.500 714.000 47.845.300 58.090.800 7.052.000 2.479.500 714.000 47.845.300 Fiscal
 
@@ -3255,7 +3211,7 @@ Secretaria do Planejamento ~ Gerência de Programação Orçamentária Núcleo C
 
 ' r r' ·"'- ~
 
-23.000 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia 23.102 Gerência de Desenvolvimento Industrial e Comercial Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+23.000 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia 23.102 Gerência de Desenvolvimento Industrial e Comercial Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Indústria 231.700 24.800 206.900 Promoção Industrial 198.100 17.000 181.100 Oportunidades de Trabalho no Setor Industrial 198.100 17.000 181.100 Criar mecanismos de atração para novos investimentos no Estado da Paraíba. 22.661.5126-2.355 Fis. 29.100 3.000 26.100 Apoio ao Centro Tecnológico de Couro e 000 29.100 3.000 26.100 Calçados \* Capacitar técnicos na área de beneficiamento do couro (pessoa) = 40
 
@@ -3265,9 +3221,7 @@ Produção Industrial 33.600 7.800 25.800 Oportunidades de Trabalho no Setor Ind
 
 Secretaria do Planejamento - Gerência de Programação Orçamentária Núcleo Central de lnformátJCa - Sistema de Elaboraçao Orçamentária .1? \
 
-23.000 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia 23.102 Gerência de Desenvolvimento Industrial e Comercial Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
-
-Sociais Divida Correntes Capital
+23.000 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia 23.102 Gerência de Desenvolvimento Industrial e Comercial Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Divida Correntes Capital
 
 22.662.5126-2.424 Fis. 33.600 7.800 25.800 Processos Produtivos em Unidades 000 33.600 7.800 25.800 Agroindustriais • Capacitar empresários no processamento de leite (pessoa) = 300 • Realizar cursos de processamento de vinho (un) = 10 \* Orientar técnicos no processamento de frutas (pessoa) = 150
 
@@ -3281,9 +3235,9 @@ Secretaria do Planejamento Gerência de Programação Orçamentána Núcleo Cent
 
 Programa de Trabalho R$1,00
 
-23.200 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia - Entidades Supervisionadas 23.201 Companhia de Desenvolvimento da Paraíba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+Recursos de Todas as Fontes e Transferências
 
-Sociais Divida Correntes Capital
+23.200 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia - Entidades Supervisionadas 23.201 Companhia de Desenvolvimento da Paraíba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Divida Correntes Capital
 
 Indústria 213.500 201.400 12.100 Tecnologia da Informação 5.300 5.300 Apoio Administrativo 5.300 5.300 Promover ações de apoio governamental. 22.126.5001-2.815 Fis. 5.300 5.300 Atividades a Cargo da Companhia de 000 5.300 5.300 Desenvolvimento da Paraíba
 
@@ -3299,7 +3253,7 @@ Secretaria do Planejamento - Gerêncm de Programação Orçamentária
 
 23.200 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia - Entidades Supervisionadas 23.201 Companhia de Desenvolvimento da Paraíba Investimentos Inversões Amortização Outras
 
-Especificação Esf. Fonte Total Pessoal e Juros e Outras Encargos Encargos da Despesas -=inanceiras da Dívida Despesas de
+Especificação Esf. Fonte Total Pessoal e Juros e Outras Encargos Encargos da Despesas -=inanceiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 22.573.5095-1.815 Fis. 5.600 5.600 Projetos a Cargo da Companhia de 000 5.600 5.600 Desenvolvimento da Paraíba
 
@@ -3315,7 +3269,7 @@ Secretaria do Planejamento - Gerência de Programação Orçamentária Núcleo C
 
 q l/, ~(.'i
 
-23.200 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia - Entidades Supervisionadas 23.201 Companhia de Desenvolvimento da Paraiba ---· Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+23.200 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia - Entidades Supervisionadas 23.201 Companhia de Desenvolvimento da Paraiba ---· Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 22.661.5093-1.815 Fis. 7.300 7.300 Projetos a Cargo da Companhia de 000 7.300 7.300 Desenvolvimento da Paraíba Comércio e Serviços 10.600 10.600 Promoção Comercial 10.600 10.600 Apoio ao Comércio e Serviços 10.600 10.600 Promover o desenvolvimento comercial e de serviços no Estado. 23.691.5092-1.815 Fis. 10.600 10.600 Projetos a Cargo da Companhia de 000 10.600 10.600 Desenvolvimento da Paraiba Encargos Especiais 200.000 200.000 Outros Encargos Especiais 200.000 200.000 28.846.0000-7.815 Fis. 200.000 200.000 Operações Esepciais a Cargo da Companhia 000 200.000 200.000 de Desenvolvimento da Paraiba
 
@@ -3335,7 +3289,7 @@ CÓDIGO ESPECIACAÇÃO DESDOBRAMENTO FONTE CAT. ECON.
 
 TOTAL: 6.157.700
 
-23.000 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia 23.201 Companhia de Desenvolvimento da Paraíba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+23.000 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia 23.201 Companhia de Desenvolvimento da Paraíba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Administração 39.000 39.000 Administração Geral 39.000 39.000 Apoio Administrativo 39.000 39.000 Promover ações de apoio governamental. 04.122.5001-2. 142 Fis. 39.000 39.000 Formação do Patrimônio do Servidor Público 070 39.000 39.000
 
@@ -3353,7 +3307,9 @@ Secretaria do Planejamento - Gerência de Programação Orçamentária Núcleo C
 
 Programa de Trabalho R$1,00
 
-23.000 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia 23.201 Companhia de Desenvolvimento da Paraiba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+Recursos de Todas as Fontes e Transferências
+
+23.000 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia 23.201 Companhia de Desenvolvimento da Paraiba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 22.122.5001-2.410 Fis. 3.201.300 2.261.700 903.800 35.800 Manutenção de Serviços Administrativos 070 3.201.300 2.261.700 903.800 35.800
 
@@ -3361,9 +3317,7 @@ Tecnologia da Informação 61.600 5.900 44.700 11.000 Apoio Administrativo 61.60
 
 Difusão do Conhecimento Cientifico e 64.800 5.600 43.600 15.600 Tecnológico Apoio a Pesquisa e Informação Industrial 64.800 5.600 43.600 15.600 Secretaria do Planejamento - Gerência de Programação Orçamentária Núcleo Central de lnfonnát1ca - Sistema de Elaboraçao Orçamentária ~ ~ /) ' I' "
 
-23.000 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia 23.201 Companhia de Desenvolvimento da Paraíba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
-
-Sociais Divida Correntes Capital
+23.000 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia 23.201 Companhia de Desenvolvimento da Paraíba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Divida Correntes Capital
 
 Fornecer a sociedade subsídios na área de pesquisa e informações sobre o setor industrial da Paraíba. 22.573.5095-1.486 Fis. 64.800 5.600 43.600 15.600 Informação Cientifica e Tecnológica 000 5.600 5.600 070 59.200 5.600 38.000 15.600
 
@@ -3375,7 +3329,7 @@ Apoio ao Comércio e Serviços 158.200 73.600 84.600 Promover o desenvolvimento 
 
 qo -/-..) ~
 
-23.000 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia 23.201 Companhia de Desenvolvimento da Paraiba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+23.000 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia 23.201 Companhia de Desenvolvimento da Paraiba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Melhoria de Distritos Industriais 217.700 15.300 40.100 162.300 Fornecer infra-estrutura de qualidade nos distritos industriais da Paraíba. 22.661.5093-1.483 Fis. 217.700 15.300 40.100 162.300 Implantação de Infra-Estrutura 000 7.300 7.300 070 210.400 15.300 32.800 162.300 Comércio e Serviços 60.100 46.500 13.600 Promoção Comercial 60.100 46.500 13.600 Apoio ao Comércio e Serviços 60.100 46.500 13.600 Promover o desenvolvimento comercial e de serviços no Estado. 23.691.5092-1.485 Fis. 60.100 46.500 13.600 Desenvolvimento do Setor Comercial 000 10.600 10.600 • Elaborar diagnósticos (un) = 5 070 49.500 35.900 13.600
 
@@ -3389,7 +3343,7 @@ Secretaria do Planejamento - Gerência de Programação Orçamentária Nucleo Ce
 
 l) 1, -;/ r- ·, ..)
 
-23.200 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia - Entidades Supervisionadas 23.202 Empresa Paraibana de Turismo S/A Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos ] Inversões Amortização Outras Encargos Encargos da Despesas , Financeiras da Dívida Despesas de
+23.200 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia - Entidades Supervisionadas 23.202 Empresa Paraibana de Turismo S/A Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos ] Inversões Amortização Outras Encargos Encargos da Despesas , Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Administração 18.000 18.000 Administração Geral 18.000 18.000 Apoio Administrativo 18.000 18.000' Promover ações de apoio governamental. 04.122.5001-2.835 Fis. 18.000 18.000 Atividades a Cargo da Empresa Paraibana de 000 18.000 18.000 Turismo S/A
 
@@ -3403,7 +3357,7 @@ Secretaria do Planejamento - Gerência de Programação Orçamentária Núcleo C
 
 j .,j, -
 
-23.200 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia - Entidades Supervisionadas 23.202 Empresa Paraibana de Turismo S/A Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de
+23.200 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia - Entidades Supervisionadas 23.202 Empresa Paraibana de Turismo S/A Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de Sociais Dívida Correntes Capital
 
 Formação de Recursos Humanos 40.200 40.200 Apoio Administrativo 40.200 40.200 Promover ações de apoio governamental. 23.128.5001-2.835 Fis. 40.200 40.200 Atividades a Cargo da Empresa Paraibana de 000 40.200 40.200 Turismo S/A Turismo 42.689.000 39.200 3.060.300 39.589.500 Programa de Ação para o Desenvolvimento 41.600.000 2.260.000 39.340.000 Turístico na Paraíba - PRODETUR Reforçar o potencial turístico da Paraíba pela melhoria das condições de infra-estrutura básica e serviços públicos nas áreas de expansão turística. 23. 695.5004-1.835 Fis. 41.600.000 2.260.000 39.340.000 Projetos a Cargo da Empresa Paraibana de 000 3.650.000 1.310.000 2.340.00C Turismo S/A 046 37.950.000 950.000 37.000.00C Fortalecimento de Estruturas Operativas para 362.900 13.400 100.000 249.500 o Turismo Ofertar bens e serviços aos turistas que demandam ao Estado. 23.695.5005-1.835 Fis. 362.900 13.400 100.000 249.500 Projetos a Cargo da Empresa Paraibana de 000 362.900 13.400 100.000 249.500 Turismo S/A Promoção e Execução das Atividades 726.100 25.800 700.300 Turisticas Fomentar o turismo no Estado.
 
@@ -3413,9 +3367,9 @@ Secretaria do Planejamento - Gerência de Programação Orçamentária NUcleo Ce
 
 Programa de Trabalho R$1,00
 
-23.200 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia - Entidades Supervisionadas 23.202 Empresa Paraibana de Turismo S/A Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+Recursos de Todas as Fontes e Transferências
 
-Sociais Dívida ) Correntes \_ I Capital ,---- 23.695.5006-1.835 Fis. 206.900 19.000 ' 187.900 i Projetos a Cargo da Empresa Paraibana de 000 206.900 19.000 187.900 . Turismo S/A
+23.200 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia - Entidades Supervisionadas 23.202 Empresa Paraibana de Turismo S/A Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida ) Correntes \_ I Capital ,---- 23.695.5006-1.835 Fis. 206.900 19.000 ' 187.900 i Projetos a Cargo da Empresa Paraibana de 000 206.900 19.000 187.900 . Turismo S/A
 
 23.695.5006-2.835 Fis. 519.200 6.800 512.400 Atividades a Cargo da Empresa Paraibana de 000 519.200 6.800 512.400 Turismo S/A
 
@@ -3435,7 +3389,7 @@ CÔCIGO El!IPB:IACAÇÃO Dl3SDOBRAM ENTO FONTE CAT. S::ON-
 
 TOTAL: 44.466.700
 
-23.000 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia 23.202 Empresa Paraibana de Turismo S/A Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de
+23.000 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia 23.202 Empresa Paraibana de Turismo S/A Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de Sociais Dívida Correntes Capital
 
 Administração 18.000 ! 18.000 Administração Geral 18.000 18.000 Apoio Administrativo 18.000 18.000 Promover ações de apoio governamental. 04.122.5001-2.142 Fis. 18.000 18.000 Formação do Patrimônio do Servidor Público 000 18.000 18.000
 
@@ -3449,7 +3403,7 @@ Comércio e Serviços 44.356.400 1.085.900 3.631.100 39.639.400 Planejamento e O
 
 Secretaria do PlaneJamento - Gerência de Programação Orçamentária Núcleo Central de Informática - Sistema de Elaboração Orçamentária
 
-23.000 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia 23.202 Empresa Paraibana de Turismo S/A Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de
+23.000 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia 23.202 Empresa Paraibana de Turismo S/A Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de Sociais Dívida Correntes Capital
 
 23. 122.5001-2.416 Fis. 54.400 52.900 1.500 Manutenção e Conservação de Bens e 000 54.400 52.900 1.500 Imóveis Tecnologia da Informação 34.000 24.000 10.000. Apoio Administrativo 34.000 24.000 10.000 ! Promover ações de apoio governamental. 23. 126.5001-2.023 Fis. 34.000 24.000 10.000' Serviços de Processamento de Dados e 000 34.000 24.000 10.000: Informática \* Treinamentos (pessoa)= 15 \* Adquirir equipamentos (un) = 6 Formação de Recursos Humanos 40.200 ' 40.200 Apoio Administrativo 40.200 40.200 Promover ações de apoio governamental. 23.128.5001-2.030 Fis. 40.200 : 40.200 Capacitação de Recursos Humanos 000 40.200 1 40.200 \* Realizar cursos (un) = 45 Turismo 42.689.000 39.200 3.060.300 39.589.500 Programa de Ação para o Desenvolvimento 41.600.000 ' 2.260.000 39.340.000 Turístico na Paraiba - PRODETUR Reforçar o potencia/ turistico da Paraíba pela melhoria das condições de infra-estrutura básica e serviços públicos nas áreas de expansão turística.
 
@@ -3457,9 +3411,9 @@ Secretaria do Planejamento - Gerênc.a de Programação Orçamentária Núcleo C
 
 Programa de Trabalho R$1,00
 
-23.000 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia 23.202 Empresa Paraibana de Turismo S/A Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+Recursos de Todas as Fontes e Transferências
 
-Sociais Divida Correntes Capital
+23.000 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia 23.202 Empresa Paraibana de Turismo S/A Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Divida Correntes Capital
 
 23.695.5004-1.412 Fis 41.600.000 2.260.000 39.340.000 Programa de Desenvolvimento ao Turismo - 000 3.650.000 1.310.000 2.340.000 PRODETUR 046 37.950.000 950.000 37.000.000 \* Recuperar patrimônio histórico e cultural (un) =
 
@@ -3477,15 +3431,13 @@ Fortalecimento de Estruturas Operativas para 362.900 13.400 100.000 249.500 o Tu
 
 );! 1
 
-23.000 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia 23.202 Empresa Paraibana de Turismo S/A Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
-
-Sociais Divida Correntes Capital
+23.000 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia 23.202 Empresa Paraibana de Turismo S/A Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Divida Correntes Capital
 
 23.695.5005-1.346 Fis. 80.000 80.000 Construção de Centros de Atendimento e 000 80.000 80.000 Apoio ao Turista • Construir centros de atendimentos (un) = 6 23.695.5005-1.463 Fis. 104.700 6.700 18.000 80.000 Implantação de Parques Temáticos 000 104.700 6.700 18.000 80.000 • Implantar parques turísticos (un) = 4 23.695.5005-1.465 Fis. 34.700 6.700 28.000 Elaboração dos Novos Roteiros Turísticos 000 34.700 6.700 28.000 \* Ecoturismo e visitas (un) = 110 • Elaborar roteiros turísticos (un) = 26 23.695.5005-1.475 Fis. 143.500 54.000 89.500 Implantação e Ampliação de Pólos Turísticos 000 143.500 54.000 89.500 \* Implementar pólos turísticos (un) = 7 Promoção e Execução das Atividades 726.100 25.800 700.300 Turisticas Fomentar o turismo no Estado. 23.695.5006-1.461 Fis. 114.300 9.500 104.800 Participação em Eventos 000 114.300 9.500 104.800 \* Participação em eventos (un) = 29 23.695.5006-1.476 Fis. 92.600 9.500 83.100 Ações Promocionais de Fomento ao Turismo 000 92.600 9.500 83.100 Paraibano • Realizar campanhas publicitárias (un) = 12 • Realizar workshops (un) = 12
 
 Secretaria do Plane1amento - Gerência de Programação Orçamentária Núcleo Central de Informática - Sistema de Elaboração Orçamentária
 
-23.000 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia 23.202 Empresa Paraibana de Turismo S/A Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+23.000 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia 23.202 Empresa Paraibana de Turismo S/A Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 23.695.5006-2.304 Fis. 519.200 6.800 512.400 Apoio a Eventos Turistico-Culturais do Estado 000 519.200 6.800 512.400 \* Divulgar eventos culturais (un) = 13 \* Promover projetos de férias (un) = 2 \* Divulgar eventos turísticos (un) = 90 Encargos Especiais 92.300 . 92.300 Outros Encargos Especiais 92.300 1 92.300 28.846.0000-7 .003 Fis. 92.300 i 92.300 Despesas de Exercícios Anteriores 000 92.300 92.300
 
@@ -3497,7 +3449,7 @@ Fiscal 44.466.700 ! 1.085.900 i 3.741.400 39.639.400 ' '
 
 Secretaria do PlaneJamento - Gerência de Programação Orçamentária Núcleo Central de Informática - Sistema de Elaboração Orçamentária
 
-23.200 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia - Entidades Supervisionadas 23.203 Instituto de Pesos e Medidas Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+23.200 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia - Entidades Supervisionadas 23.203 Instituto de Pesos e Medidas Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Administração 8.400 8.400 Administração Geral 8.400 8.400 Apoio Administrativo 8.400 8.400 Promover ações de apoio governamental. 04.122.5001-2.812 Fis. 8.400 8.400 Atividades a Cargo do Instituto de Pesos e 000 1.000 1.000 Medidas 058 7.400 7.400 Previdência Social 40.000 40.000 Previdência do Regime Estatutário 40.000 40.000 09.272.0000-7.812 Seg. 40.000 40.000 Operações Especiais a Cargo do Instituto de 000 40.000 40.000 Pesos e Medidas Indústria 1.052.100 811.800 214.900 25.400 Administração Geral 42.600 6.600 36.000 Apoio Administrativo 42.600 6.600 36.000 Promover ações de apoio governamental. 22.122.5001-2.812 Fis. 42.600 6.600 36.000 Atividades a Cargo do Instituto de Pesos e 000 2.500 2.500 Medidas 058 40.100 4.100 36.000
 
@@ -3507,7 +3459,9 @@ Secretaria do Plane1amento - Gerência de Programação Orçamentária NúcJeo C
 
 Programa de Trabalho R$1,00
 
-23.200 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia - Entidades Supervisionadas 23.203 Instituto de Pesos e Medidas ,- Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+Recursos de Todas as Fontes e Transferências
+
+23.200 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia - Entidades Supervisionadas 23.203 Instituto de Pesos e Medidas ,- Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 22.665.5018-2.812 Fis. 1.009 500 805.200 178.9001 25.400 Atividades a Cargo do 1nstituto de Pesos e 000 247.600 242.700 4.900: Medidas 058 761.900 562.500 178.900 20.500 Encargos Especiais 11.800 11.800 Outros Encargos Especiais 11.800 11.800 28.846.0000-7.812 Fis. 11.800 11.800 Operações Especiais a Cargo do Instituto de 000 6.800 6.800 Pesos e Medidas 058 5.000 5.000 --------
 
@@ -3527,9 +3481,7 @@ CÓDIGO ESPB::IACAÇÃO DESDOBRAMENTO FONTE CAT. B::ON.
 
 1000.00.00 RECEITAS CORRENTES 1.086.900 1700.00.00 TRANSFERENCIAS CORRENTES 1.086.900 1710.00.00 TRANSFERENCIAS INTRAGOVERNAllBITAIS 1.086.900 1712.00.00 TRANSFERENCIAS 00 ESTADO 1.086.900 1712.01.00 ORDINÁRIOS 293.000 1712.02.00 CON\/ENIOSfTESOURO 793.900 1712.02.02 CONVê-llOSfTESOURO/OUlHOS 793.900 2000.00.00 RECSTAS OECAATAL 25.400 2400.00.00 TRANSFERENCIAS OE CAATAL 25.400 2410.00.00 TRANSFERENCIAS MRAGOVERNAllBITAIS 25.400 2.00.00 TRANSFERENCIAS 00 ESTAOO 25.400 2412.01.00 OROINÁRJOS 4.900 2412.02.00 CONVENIOSfTESOURO 20.500 2412.02.02 CONVê-lloSfTESOURO/OUlHOS 20.500 TOTAL: 1.112.300
 
-23.000 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia 23.203 Instituto de Pesos e Medidas Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
-
-Sociais Divida Correntes Capital
+23.000 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia 23.203 Instituto de Pesos e Medidas Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Divida Correntes Capital
 
 Administração 8.400 8.400 Administração Geral 8.400 8.400 Apoio Administrativo 8.400 8.400 Promover ações de apoio governamental. 04. 122.5001-2. 142 Fis. 8.400 8.400 Formação do Patrimônio do Servidor Público 000 1.000 1.000 058 7.400 7.400 Previdência Social 40.000 40.000 Previdência do Regime Estatutário 40.000 40.000 09.272.0000-7.002 Seg. 40.000 40.000 Encargos com Inativos e Pensionistas 000 40.000 40.000
 
@@ -3553,7 +3505,9 @@ Secretana do Plane1amento - Gerência de Programação Orçamentária Núcleo Ce
 
 Programa de Trabalho R$1,00
 
-23.200 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia - Entidades Supervisionadas 23.204 Junta Comercial do Estado da Paraiba Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+Recursos de Todas as Fontes e Transferências
+
+23.200 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia - Entidades Supervisionadas 23.204 Junta Comercial do Estado da Paraiba Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Comércio e Serviços 40.000 30.000 10.000 Administração Geral 30.000 20.000 10.000 Apoio Administrativo 30.000 20.000 10.000 Promover ações de apoio governamental. 23.122.5001-1.813 Fis. 30.000 20.000 10.000 Projetos a Cargo da Junta Comercial do 000 10.000 10.000 Estado da Paraiba 058 20.000 20.000
 
@@ -3577,7 +3531,9 @@ TOTAL: 2.580.000
 
 Programa de Trabalho R$1,00
 
-23.000 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia 23.204 Junta Comercial do Estado da Paraíba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos i Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de
+Recursos de Todas as Fontes e Transferências
+
+23.000 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia 23.204 Junta Comercial do Estado da Paraíba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos i Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de Sociais Dívida Correntes Capital
 
 Administração 15.000 15.000 Administração Geral 15.000 15.000 Apoio Administrativo 15.000 15.000 Promover ações de apoio governamental. 04.122.5001-2.142 Fis. 15.000 15.000 Formação do Patrimônio do Servidor Público 070 15.000 15.000
 
@@ -3587,7 +3543,7 @@ Comércio e Serviços 2.185.000 1.128.000 787.000 260.000 10.000 Administração
 
 Secretaria do Plane1amento - Gerência de Programação Orçamentária NUcleo Central de Informática - Sistema de Elaboração Orçamentária
 
-23.000 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia 23.204 Junta Comercial do Estado da Paraíba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+23.000 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia 23.204 Junta Comercial do Estado da Paraíba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 23.122.5001-1.314 Fis. 125.000 . i 25.000 100.000
 
@@ -3602,6 +3558,8 @@ Normalização e Fiscalização 170.000 110.000 50.000 10.000 Registro Empresari
 Formação de Recursos Humanos 20.000 20.000 Secretaria do Planejamento - Gerência de Programação Orçamentária Núcleo Central de Informática - Sistema de Elaboração Orçamentária
 
 Programa de Trabalho R$1,00
+
+Recursos de Todas as Fontes e Transferências
 
 23.000 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia 23.204 Junta Comercial do Estado da Paraíba Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de Sociais Divida Correntes Capital
 
@@ -3619,7 +3577,7 @@ Seguridade - - - - . ·- \_J
 
 Secretaria do Planeiamento - Gerência de Programação Orçamentária Núcleo Central de Informática - Sistema de Elaboraçao Orçamentária
 
-23.200 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia - Entidades Supervisionadas 23.208 Fundação de Amparo à Pesquisa do Estado da Paraiba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+23.200 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia - Entidades Supervisionadas 23.208 Fundação de Amparo à Pesquisa do Estado da Paraiba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 -- Ciência e Tecnologia 512.700 ' 124.000 355.700' 33.000 Administração Geral 321.600 ' 97.000 216.600 8.000 Apoio Administrativo 321.600 97.000 216.600' 8.000 Promover ações de apoio governamental. 19.122.5001-2.843 Fis. 321.600 97.000 216.600; 8.000 Atividades a Cargo da Fundação de Amparo à 000 321.600 ' 97.000' 216.600 8.000 Pesquisa do Estado da Paraiba
 
@@ -3631,13 +3589,13 @@ Desenvolvimento Tecnológico e Engenharia 10.000 10.000 Difusão Tecnológica 10
 
 -J0é ../'
 
-23.200 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia - Entidades Supervisionadas 23.208 Fundação de Amparo à Pesquisa do Estado da Paraíba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+23.200 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia - Entidades Supervisionadas 23.208 Fundação de Amparo à Pesquisa do Estado da Paraíba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Difusão do Conhecimento Cientifico e 115.000 10.000 105.000 Tecnológico Difusão Tecnológica 115.000 10.000 105.000 Difundir e transferir tecnologias e conhecimentos técnico-científicos para os diversos setores do Estado da Paraiba. 19.573.5068-1,843 Fis. 15.000' 10.000 5.000 Projetos a Cargo da Fundação de Amparo à 000 15.000' 10.000 5.000 Pesquisa do Estado da Paraíba 19.573.5068-2.843 Fis. 100.000 ' 100.000 Atividades a Cargo da Fundação de Amparo à 000 100.000 100.000 Pesquisa do Estado da Paraíba Indústria 368.000 41.000 . 247.000 80.000 Promoção Industrial 368.000 41.000 ' 247.000 80.000 Apoio a Agroindústria da Paraíba 43.000 8.000. 35.000 Apoiar a agroindústria da Paraíba. 22,661.5065-1.843 Fis. 3.000 3.000 Projetos a Cargo da Fundação de Amparo à 000 3.000 3.000 Pesquisa do Estado da Paraíba 22.661.5065-2.843 Fis. 40.000 5.000 35.000 Atividades a Cargo da Fundação de Amparo à 000 40.000 5.000 35.000 Pesquisa do Estado da Paraiba Desenvolvimento da Cachaça da Paraíba 109.000 14.000 , 95.000 Promover o desenvolvimento da cachaça da Paraiba e o seu processo produtivo. 22.661.5066-1.843 Fis. 74.000 9.000 65.000 Projetos a Cargo da Fundação de Amparo à 000 74.000 9.000 65.000 Pesquisa do Estado da Paraíba
 
 Secretaria do Planejamento - Gerência de Programação Orçamentária Nucleo Central de lnfomiática - Sistema de Elaboração Orçamentária
 
-23.200 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia - Entidades Supervisionadas 23.208 Fundação de Amparo à Pesquisa do Estado da Paraíba Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+23.200 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia - Entidades Supervisionadas 23.208 Fundação de Amparo à Pesquisa do Estado da Paraíba Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 22.661.5066-2.843 Fis. 35.000 5.000' 30.000 30.000 Atividades a Cargo da Fundação de Amparo à Pesquisa do Estado da Paraíba ººº 35.000 5.000
 
@@ -3667,7 +3625,7 @@ TOTAL: 4.024.400
 
 J63
 
-23.000 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia 23.208 Fundação de Amparo à Pesquisa do Estado da Paraíba Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+23.000 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia 23.208 Fundação de Amparo à Pesquisa do Estado da Paraíba Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Ciência e Tecnologia 2.727.900 ' 156.200 1.978.700 593.000 Administração Geral 555.800 129.200 348.600 78.000 Apoio Administrativo 555.800 129.200 348.600 78.000 Promover ações de apoio governamental. 19. 122.5001-1.002 Fis. 20.000 20.000 Aquisição de Veiculas 070 20.000 20.000 \* Adquirir veículos (un) = 19.122.5001-2.133 Fis. 30.000 : 30.000 Reparos e Conservação de Veículos 000 10.000 ' 10.000 \* Conservar veiculas (un) = 2 070 20.000 20.000
 
@@ -3683,7 +3641,7 @@ Programa de Trabalho R$1,00
 
 Recursos de Todas as Fontes e Transferéncias
 
-23.000 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia 23.208 Fundação de Amparo à Pesquisa do Estado da Paraiba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortiza~o Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de
+23.000 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia 23.208 Fundação de Amparo à Pesquisa do Estado da Paraiba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortiza~o Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de Sociais Dívida Correntes Capital
 
 Desenvolvimento Tecnológico e Engenharia 720.000 10.000 710.000 Difusão Tecnológica 720.000 10.000 • 710.000 Difundir e transferir tecnologias e conhecimentos técnico-científicos para os diversos setores do Estado da Paraíba. 19.572.5068-2.129 Fis. 720.000 10.000 : 710.000 Formação de Recursos Humanos na Área 000 10.000 : 10.000 Tecnológica 070 710.000 710.000 \* Realizar cursos (un) = 140 \* Realizar eventos (un) = 10
 
@@ -3695,7 +3653,7 @@ Secretaria do Planejamento - Gerência de Programação Orçamentária Núcleo C
 
 cJ6{
 
-23.000 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia 23.208 Fundação de Amparo à Pesquisa do Estado da Paraiba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+23.000 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia 23.208 Fundação de Amparo à Pesquisa do Estado da Paraiba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Promoção Industrial 1.254.000 ' 102.000' 767.000 385.000 Apoio a Agroindústria da Paraiba 363.000 23.000' 170.000 170.000 1
 
@@ -3709,9 +3667,7 @@ q/ '
 
 X-00
 
-23.000 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia 23.208 Fundação de Amparo à Pesquisa do Estado da Paraíba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
-
-Sociais Divida Correntes Capital
+23.000 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia 23.208 Fundação de Amparo à Pesquisa do Estado da Paraíba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Divida Correntes Capital
 
 Proporcionar o acesso, pelo setor produtivo, a infra-estrutura tecnológica existente no Estado, especificamente as ligadas as funções das tecnologias básicas.
 
@@ -3725,7 +3681,7 @@ Secretaria do Planejamento - Gerência de Programação Orçamentária Núcleo C
 
 f' ~. Jo1
 
-23.000 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia 23.208 Fundação de Amparo à Pesquisa do Estado da Paraíba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de
+23.000 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia 23.208 Fundação de Amparo à Pesquisa do Estado da Paraíba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de Sociais Dívida Correntes Capital
 
 Encargos Especiais 42.500 42.500 Outros Encargos Especiais 42.500 42.500 28.846.0000-7.003 Fis. 42.500 ' 42.500 Despesas de Exercícios Anteriores 000 2.500 ' 2.500 070 40.000 40.000
 
@@ -3733,7 +3689,7 @@ TOTAL 4.024.400 . 258.200 j 2.788.200' 978.000 Fiscal 4.024.400 258.200 . 2.788.
 
 J615' Secretaria do Planejamento - Gerência de Programação Orçamentária Núcleo Central de Informática - Sistema de Elaboração Orçamentária
 
-23.200 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia - Entidades Supervisionadas 23.209 Pb/Tur Hotéis S/A Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos : Inversões Amortização Outras
+23.200 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia - Entidades Supervisionadas 23.209 Pb/Tur Hotéis S/A Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos : Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Administração 35.000 35.000. Administração Geral 35.000 35.000 Apoio Administrativo 35.000 35.000 Promover ações de apoio governamental. 04.122.5001-2.844 Fis. 35.000 35.000 Atividades a Cargo da PbfTur Hotéis 000 35.000 35.000
 
@@ -3753,7 +3709,7 @@ Recursos de Todas as Fontes CÓlllGO ESPS::IRCAÇÃO DESOOBRAMENTO FONTE CAT. S:
 
 TOTAL: 801.600
 
-23.000 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia 23.209 Pb/Tur Hotéis S/A Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+23.000 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia 23.209 Pb/Tur Hotéis S/A Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Administração 35.000 35.000 Administração Geral 35.000 35.000 Apoio Administrativo 35.000 35.000 Promover ações de apoio governamental. 04.122.5001-2.142 Fis. 35.000 35.000 Formação do Patrimônio do Servidor Público 000 35.000 35.000
 
@@ -3769,7 +3725,7 @@ TOTAL 801.600 66.200 . 427.400 308.000 Fiscal 801.600 . 66.200 427.400 308.000
 
 Secretaria do Plane1amento - Gerênaa de Programação Orçamentária Núcieo Central de Informática - Sistema de Elaboração Orçamentána
 
-23.200 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia - Entidades Supervisionadas 23.210 Fundação de Apoio à Pesquisa Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+23.200 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia - Entidades Supervisionadas 23.210 Fundação de Apoio à Pesquisa Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Ciência e Tecnologia 375.900 111.900 147.000 117.000 Administração Geral 195.400 111.900 48.500 35.0001 Apoio Administrativo 195.400 111.900 48.500 35.000 Promover ações de apoio governamental. 19.122.5001-1.848 Fis. 30.000 ! 30.000: Projetos a Cargo da Fundação de Apoio à 000 30.000 30.000 Pesquisa 19.122.5001-2.848 Fis. 165.400 ' 111.900 ! 48.500 5.000 Atividades a Cargo da Fundação de Apoio à 000 165.400 ' 111.900: 48.500 5.000 Pesquisa i ' Tecnologia da Informação 65.500 i 33.500 32.000' Apoio Administrativo 5.500 ' 3.500 2.000 Promover ações de apoio governamental. 19.126.5001-2.848 Fis. 5.500 i 3.50C 2.000 Atividades a Cargo da Fundação de Apoio à 000 5.500 ! 3.500 2.000' Pesquisa Rede Paraibana de Informação 60.000 30.00C 30.000 Implantar pontos de presença RPl-INTRANET do Governo do Estado. 19.126.5122-1.848 Fis. 60.000 30.000 30.000 Projetos a Cargo da Fundação de Apoio à 000 60.000 30.000 30.000 Pesquisa
 
@@ -3799,7 +3755,9 @@ TOTAL: 3.897.900
 
 Programa de Trabalho R$1,00
 
-23.000 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia 23.210 Fundação de Apoio à Pesquisa Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+Recursos de Todas as Fontes e Transferências
+
+23.000 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia 23.210 Fundação de Apoio à Pesquisa Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Ciência e Tecnologia 3.897.900 ; 112.300 2.326.000 1.459.600 Administração Geral 201.900 112.300 54.000 35.600 Apoio Administrativo 201.900 ' 112.300: 54.000 35.600 Promover ações de apoio governamental. 19.122.5001-1.002 ! Fis. 30.000 30.000 Aquisição de Veículos 000 30.000 30.000 \* Adquirir veículo (un) = 19.122.5001-2.134 Fis. 18.700 ! 18.700 Encargos com Água, Energia e Telefone 000 16.500 ! 16.500 070 2.200 ' 2.200 19.122.5001-2.350 Fis. 153.200 112.300· 35.300 5.600 Administração e Manutenção da Fundação de 000 148.900 111.900 32.000 5.000 Apoio a Pesquisa 070 4.300 400 3.300 600
 
@@ -3809,7 +3767,7 @@ Secretana do Planejamento - Gerência de Programação Orçamentária Núcleo Ce
 
 JlS
 
-23.000 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia 23.210 Fundação de Apoio à Pesquisa Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+23.000 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia 23.210 Fundação de Apoio à Pesquisa Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 19.126.5122-1.524 Fis. 730.000 420.000 310.000 Planejamento e Gestão Tecnológica da Rede 000 60.000 30.000 30.000 Paraibana de Informações 070 500.000 300.000 200.000 \* Treinamentos (pessoa)= 8 082 60.000 30.000 30.000 \* Implantar laboratórios (un) = 5 083 110.000 60.000 50.000 \* Interligar redes de informações nos municípios (un) = 11
 
@@ -3833,7 +3791,7 @@ CÓIJGO ESPB:I RCAÇÃO DESDOBRAMENTO FONTE CAT. B::ON.
 
 TOTAL: 84.635.100
 
-23.000 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia 23.901 Fundo de Apoio ao Desenvolvimento Industrial da Paraíba Especificação Esf. Fonte Total Pessoal e Juros e Outras :· Investimentos Inversões 1 Amortização Outras Encargos Encargos da Despesas Financeiras da Divkla Despesas de
+23.000 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia 23.901 Fundo de Apoio ao Desenvolvimento Industrial da Paraíba Especificação Esf. Fonte Total Pessoal e Juros e Outras :· Investimentos Inversões 1 Amortização Outras Encargos Encargos da Despesas Financeiras da Divkla Despesas de Sociais Dívida Correntes Capital
 
 \_\_ \_ J
 
@@ -3851,9 +3809,7 @@ Secretaria do Planejamento - Gerência de Programação Orçamentária Núcleo C
 
 ~ \ ' :f- T /,
 
-23.000 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia 23.901 Fundo de Apoio ao Desenvolvimento Industrial da Paraíba Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
-
-Sociais Divida Correntes Capital
+23.000 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia 23.901 Fundo de Apoio ao Desenvolvimento Industrial da Paraíba Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Divida Correntes Capital
 
 22.661.5040-1.531 Fis. 1.004.900 834.900 170.000' Apoio às Empresas de Base Tecnológica 070 1.004.900 834.900 170.000 \* Apoiar empresas (un) = 10 22.661.5040-2.490 Fis. 1.031.400 861.400! 170.000 ! Apoio ao Cooperativismo e ao Associativismo 070 1.031.400 861.400 170.000 \* Assistir cooperativas (un) = 3 \* Assistir associações (un) = 2 Mineração 877.800 622.600 255.200 Apoio à Indústria na Paraíba 877.800 622.600 255.200 Promover o desenvolvimento industrial no Estado. 22.663.5040-1.530 Fis. 877.800 622.600 i 255.200 Desenvolvimento do Setor Mineral 070 877.800 622.600 255.200 \* Apoiar empresas na área de mineração (un) =
 
@@ -3877,7 +3833,7 @@ CÓllGO ESPECIRCAÇÃO DESDOBRAMENTO FONTE CAT. ECON.
 
 1000.00.00 RECEITAS CORRENTES 1.204.000 1700.00.00 TRANSFERENCIAS CORRENTES 1.204.000 1710.00.00 TRANSFERENCIAS MRAGOVERNAlllENTAIS 1.204.000 1712.00.00 TRANSFERENCIAS 00 ESTAOO 1.204.000 1712.01.00 ORDINARIOS 1.204.000 2000.00.00 RECEITAS DE CAPITAL 543.000 2400.00.00 TRANSFERENCIAS DE CAPITAL 543.000 2410.00.00 TRANSFERENCIAS INTRAGOVERNAlllENTAIS 543.000 2412.00.00 TRANSFERSllCIAS 00 ESTAOO 543.000 2412.01.00 ORDINÁRIOS 543.000 TOTAL: 1.747.000
 
-23.000 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia 23.902 Fundo Estadual de Ciência e Tecnologia Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+23.000 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia 23.902 Fundo Estadual de Ciência e Tecnologia Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Ciência e Tecnologia 1.747.000 ' 210.000 ' 994.000 543.000
 
@@ -3893,7 +3849,7 @@ Secretaria do Planejamento - Gerência de Programação Orçamentãna Núcleo Ce
 
 J \! o .
 
-23.000 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia 23.902 Fundo Estadual de Ciência e Tecnologia Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+23.000 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia 23.902 Fundo Estadual de Ciência e Tecnologia Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 19.573.5129-2.362 Fis. 350.000 210.000 140.000 Apoio a Ciência e Tecnologia a Cargo da 000 350.000 210.000 140.000 Universidade Estadual da Paraíba 19.573.5129-2.364 Fis. 348.500 147.000 201.500 Apoio a Ciência e Tecnologia a Cargo da 000 348.500 147.000 201.500 Fundação de Amparo à Pesquisa do Estado da Paraíba
 
@@ -3911,7 +3867,7 @@ CÓCIGO E5PB;I ACAÇÃO DE5DOBRAM ENTO FONTE CAT. B;QN.
 
 TOTAL: 1.796.000
 
-23.000 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia 23.903 Fundo de Industrialização do Estado da Paraíba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de
+23.000 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia 23.903 Fundo de Industrialização do Estado da Paraíba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de Sociais Dívida Correntes Capital
 
 Indústria 562.000 202.000 260.000 100.000 Administração Geral 110.000 110.000 Apoio Administrativo 110.000 110.000 Promover ações de apoio governamental. 22.122.5001-2.316 Fis. 110.000 110.000 Operacionalização do Fundo de 070 110.000 110.000 Industrialização do Estado da Paraiba
 
@@ -3927,7 +3883,7 @@ TOTAL 1.798.000 202 000 276.000 1.320.000 Fiscal 1.798 000 202 000 276.000 1.320
 
 ~3 l/
 
-24.101 Gabinete do Secretário 24.101 Gabinete do Secretário Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+24.101 Gabinete do Secretário 24.101 Gabinete do Secretário Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Direitos da Cidadania 1.281. 700 152.200 936.500 189.200 3.800 Ação Judiciária 25.000 8.000 17.000 Assistência ao Apenado, ao Interno e ao 25.000 8.000: 17.000 Egresso Assistir o Apenado, o Interno e o Egresso nas ãreas jurídica, social e psicológica. 14.061.5033-2.255 Fis. 25.000 8.000 17.000 Contribuição ao Fundo de Recuperação dos 000 25.000 8.000; 17.000 Presidiários
 
@@ -3939,9 +3895,7 @@ Administração Geral 633.900 17.000 : 455.900 161.000 Apoio Administrativo 487.
 
 Modernização do Sistema Penitenciário 146.000 146.000 Seaetana do Planejamento - Gerência de Programação Orçamentaria NUcieo Central de lnformatica - Sistema de Elaboração Orçamentaria
 
-24.000 Secretaria da Cidadania e Justiça 24.101 Gabinete do Secretário Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
-
-Sociais Divida Correntes Capital
+24.000 Secretaria da Cidadania e Justiça 24.101 Gabinete do Secretário Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Divida Correntes Capital
 
 Proporcionar condições de atendimento aos presidias e cadeias públicas do Sistema Penitenciário. 14.122.5150-1.056 Fis. 96.000 96.000 Construção da Casa do Cidadão 000 96.000 96.000 \* Apoiar e proteger as vítimas, familiares e testemunhas de crimes (pessoa) = 700 \* Apoiar o contingente populacional viciado em drogas (pessoa) = 550
 
@@ -3953,13 +3907,13 @@ Secretaria do Plane1amento - Gerência de Programação Orçamentária Núcleo C
 
 I)" 1 c1 ub
 
-24.101 Gabinete do Secretário 24.101 Gabinete do Secretário Especificação Esf. Fonte Total Pessoal e Juros e Outras nvestimentos 1 Inversões Amortização Outras
+24.101 Gabinete do Secretário 24.101 Gabinete do Secretário Especificação Esf. Fonte Total Pessoal e Juros e Outras nvestimentos 1 Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 14.361.5155-2.255 Fis 11.100 5.600 5.500 Contribuição ao Fundo de Recuperação dos 000 11.100 5.600 5.500 Presidiários Custódia e Reintegração Social 50.200 7.000 33.200 10.000 Ressocialização dos Apenados 50.200 7.000 33.200 10.000 Reeducar e Ressocializar os Apenados. 14.421.5027-2.092 Fis. 50.200 7.000 33.200 10.000 Promoção Social 000 50.200 7.000 33.200 10.000 • Instrumentalizar oficinas de produção de bens e serviços (un) = 1.100 \* Promover eventos culturais e sociais (un) = 12 \* Adquirir livros e material didático (un) = 1.100 \* Qualificar e capacitar detentos (curso) (un) = 6 Direitos Individuais, Coletivos e Difusos 307.600 86.600 206.900 14.000 100 Apoio Administrativo 117.300 61.300 42.000 14.000 Promover ações de apoio governamental. 14.422.5001-2.205 Fis. 74.400 51.600 15.600 7.200 Manutenção dos Conselhos de 000 74.400 51.600 15.600 7.200 Entorpecentes e Politica Criminal 14.422.5001-2.331 Fis. 42.900 9.700 26.400 6.800 Manutenção do Conselho Estadual dos 000 42.900 9.700 26.400 6.800 Direitos da Mulher Cidadania para Todos 140.000 20.000 120.000 Promover os Direitos Humanos do Cidadão.
 
 Secretar~ do Plane1amento - Gerênaa de Programaçao Orçamentária Núcleo Central de Informática Sistema de Elaboração Orçamentária
 
-24.000 Secretaria da Cidadania e Justiça 24.101 Gabinete do Secretário Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+24.000 Secretaria da Cidadania e Justiça 24.101 Gabinete do Secretário Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 14.422.5031-2.306 Fis 140.000 20.000 120.000 Programa Cidadania 000 140.000 20.000 120.000 • Instituir balcões de direito (un) = 100 • Instituir cidadania intinerante (un) = 100 • Distribuir documentos a população (un) = 350.000
 
@@ -3975,7 +3929,7 @@ TOTAL 1.281.700 152 200 936.500 189.200 3.800 1.281.700 152 200 936.500 189.200 
 
 c)\_8 s
 
-24.000 Secretaria da Cidadania e Justiça 24.102 Coordenadoria do Sistema Penitenciário Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de
+24.000 Secretaria da Cidadania e Justiça 24.102 Coordenadoria do Sistema Penitenciário Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de Sociais Dívida Correntes Capital
 
 Direitos da Cidadania 3.275.000 102.000 1.988.800 1.184.200 Ação Judiciária 54.000 18.000 36.000 Apoio Administrativo 54.000 18.000 ' 36.000 Promover ações de apoio governamental. 14.061.5001-2.398 Fis 54.000 18.000 36.000 Recambiamento de Apenados 000 54.000 18.000 36.000 \* Recambiar apenados (pessoa) = 500 Administração Geral 1.353.000 24.000 224.800 1.104.200 Apoio Administrativo 205.000 24.000; 161.600 19.400 Promover ações de apoio governamental. 14.122.5001-1.165 Fis. 99.400 80.000 19.400 Conservação e Recuperação dos 000 99.400 80.000 19.400 Estabelecimentos Penais \* Recuperar estabelecimentos penais (un) = 22 \* Conservar estabelecimentos penais (un) = 60 14.122.5001-1.316 Fis. 48.000 48.000 Recuperação do Instituto de Psiquiatria 000 48.000 48.000 Forense \* Recuperar instituto (un) = 14.122.5001-2.005 Fis. 57.600 24.000 33.600 Fiscalização do Sistema Penitenciário 000 57.600 24.000 33.600 \* Fiscalizar unidades prisionais (un) = 40 Modernização do Sistema Penitenciário 1.148.000 63.200 1.084.800 Proporcionar condições de atendimento aos presídios e cadeias públicas do Sistema Penitenciário.
 
@@ -3983,7 +3937,7 @@ Secretaria do Planejamento - Gerênaa de Programação Orçamentária Núcfeo Ce
 
 c2~9
 
-24.000 Secretaria da Cidadania e Justiça 24.102 Coordenadoria do Sistema Penitenciário Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+24.000 Secretaria da Cidadania e Justiça 24.102 Coordenadoria do Sistema Penitenciário Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 14.122.5150-1.057 Fis. 140.000 140.000 Construção do Hospital Penitenciário 000 140.000 140.000 \* Construir hospital penitenciário {un) =
 
@@ -3997,7 +3951,7 @@ TOTAL 3.275.000 102.000 1.988.800 1.184.200 3.275.000 102.000 1.988.800 1.184.20
 
 J20
 
-24.000 Secretaria da Cidadania e Justiça 24.103 Programa Estadual de Orientação e Proteção do Consumidor Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+24.000 Secretaria da Cidadania e Justiça 24.103 Programa Estadual de Orientação e Proteção do Consumidor Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Direitos da Cidadania 46.400 11.600 34.800 Direitos Individuais, Coletivos e Difusos 46.400 11.600 34.800 Orientação, Proteção e Defesa do 46.400 11.600 34.800 1
 
@@ -4009,7 +3963,7 @@ TOTAL 46.400 . 11.600 34.800' Fiscal 46.400 11.600 34.8001 \_\_\_ J\_ \_ \_ \_ .
 
 cP'.1 Secretaria do Planejamento - Gerência de Programação Orçamentária Núcleo Central de lnfonnática - Sistema de Elaboração Orçamentária
 
-24.000 Secretaria da Cidadania e Justiça 24.105 Unidade Setorial de Planejamento Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de
+24.000 Secretaria da Cidadania e Justiça 24.105 Unidade Setorial de Planejamento Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de Sociais Dívida Correntes Capital
 
 Direitos da Cidadania Tecnologia da Informação 106 ººº 81.000 25.000 106.000 81.000 25.000 Apoio Administrativo 106.000 81.000 25.000 Promover ações de apoio governamental. 14.126.5001-2.023 Fis. 106.000 81.000 25.000' Serviços de Processamento de Dados e 000 106.000 81.000 25.000 Informática \* Adquirir computadores (un) = 20 \* Adquirir componentes periféricos (un) = 120 \* Adquirir impressoras (un) = 20 \* Manter computadores (un) = 30
 
@@ -4025,7 +3979,7 @@ CÓIJGO ESPB::IACAÇÃO DESDOBRAMENTO FONTE CAT. S::ON.
 
 1000.00.00 RECEITAS CORRENTES 2.578.500 1700.00.00 TRANSFERENCIAS CORRENTES 98.700 1710.00.00 TRANSFERB'ICIAS INTAAGOVERNAIVENTAIS 98.700 1712.00.00 TRANSFERENCIAS 00 ESTAOO 98.700 1712.01.00 ORDINÁRIOS 98.700 1900.00.00 OUTRAS RECEITAS CORRENTES 2.479.800 1990.00.00 RECEITAS DIVERSAS 2.479.800 1990.99.00 OUTRAS RECBTAS 2.479.800 2000.00.00 RECEITAS DE CAATAL 3.700 2400.00.00 TRANSFERB'ICIAS DE CAATAL 3.700 2410.00.00 TRANSFERENCIAS INTAAGOVERNAIVENTAIS 3.700 ~~412.00.00 TRANSFERENCIAS 00 ESTADO 3.700 2412.01.00 ORDINARIOS 3.700 TOTAL: 2.582.200
 
-24.000 Secretaria da Cidadania e Justiça 24.901 Fundo de Recuperação dos Presidiários Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+24.000 Secretaria da Cidadania e Justiça 24.901 Fundo de Recuperação dos Presidiários Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Direitos da Cidadania 2.582.200 102.600 1.369.200 1.110.400 Ação Judiciaria 61.000 8.000 53.000
 
@@ -4039,7 +3993,7 @@ Secretaria do Plane1amento - Gerência de Programação Orçamentária Núcleo C
 
 ~li
 
-24.000 Secretaria da Cidadania e Justiça 24.901 Fundo de Recuperação dos Presidiários Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+24.000 Secretaria da Cidadania e Justiça 24.901 Fundo de Recuperação dos Presidiários Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 14.122.5001-2.394 Fis. 29.200 16.200 13.000 Manutenção dos Estabelecimentos Penais 070 29.200 16.200 13.000 \* Manter estabelecimentos penais (un) = 4
 
@@ -4047,7 +4001,7 @@ Assistência Hospitalar e Ambulatorial 936.200 34.500 241.700 660.000 Assistênc
 
 f:; '.Í f:.:o
 
-24.000 Secretaria da Cidadania e Justiça 24.901 Fundo de Recuperação dos Presidiários Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+24.000 Secretaria da Cidadania e Justiça 24.901 Fundo de Recuperação dos Presidiários Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 14.421.5027-2.161 Fis. 480.000 372.000 108.000 Reintegração do Interno e do Apenado a 070 480.000 372.000 108.000 Sociedade • Remunerar apenados (pessoa)= 1.250 • Elaborar projetos de geração de emprego e renda (un) = 15
 
@@ -4069,7 +4023,7 @@ CÓDIGO ESPS::IRCAÇÃO DESDOBRAMENTO FONTE CAT. S::ON.
 
 TOTAL: 1.300
 
-24.000 Secretaria da Cidadania e Justiça 24.902 Fundo Estadual de Defesa dos Direitos do Consumidor Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+24.000 Secretaria da Cidadania e Justiça 24.902 Fundo Estadual de Defesa dos Direitos do Consumidor Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Direitos da Cidadania 1.300 300 900 100 Direitos Individuais, Coletivos e Difusos 1.300 300 900 100 Orientação, Proteção e Defesa do 1.300 300 900 100 Consumidor Fazer cumprir o Código Nacional de Defesa do Consumidor. 14.422.5152-2.454 Fis. 1.300 300 900 100 Desenvolvimento das Ações e Serviços de 000 1.300 • 300 900 100 Proteção dos Direitos do Consumidor
 
@@ -4077,7 +4031,7 @@ TOTAL 1.300 i 300 900 100 Fiscal 1.30-0 300 i 9001 100 -------
 
 ).' g Secretaria do PlaneJamenlo - Gerência de Programação Orçamentána Núcleo Central de Informática - Sistema de Elaboração Orçamentária
 
-25.000 Secretaria da Saúde 25.101 Gabinete do Secretário Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+25.000 Secretaria da Saúde 25.101 Gabinete do Secretário Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Saúde 187.550.900 49.761.400 116.966.200 140.000 20.683.300 Planejamento e Orçamento 440.000 200.000 240.000 Gestão da Política de Saúde 440.000 200.000 240.000 Implementar a política de saúde do Estado. 10.121.5166-2.073 Seg. 440.000 200.000 240.000 Supervisão e Coordenação da Política de 000 440.000 200.000 240.000 Saúde
 
@@ -4089,9 +4043,7 @@ Secretana do Plane1amento - Gerência de Programação Orçamentária Núcleo Ce
 
 ?C·t- o<\_, -
 
-25.000 Secretaria da Saúde 25.101 Gabinete do Secretário Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
-
-Sociais Divida Correntes Capital
+25.000 Secretaria da Saúde 25.101 Gabinete do Secretário Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Divida Correntes Capital
 
 10.122.5001-2.410 Seg. 25.825.000 , 25.110.000 685.000 30000 Manutenção de Serviços Administrativos 000 715.000 685.000 30.000 001 25.110.000 25.110.000 Serviços e Ações de Saúde 550.000 50.000 500.000 Promover a expansão e melhoria da rede e serviços de saúde no Estado. 1o.122 ,5060-2 .003 Seg. 550.000 50.000 500.000 Contribuição ao Fundo Estadual de Saúde 000 550.000 50.000 500.000
 
@@ -4101,9 +4053,7 @@ Saúde da Adolescente 32.500 10.000 17.500 5.000 Reduzir a gravidez na adolescê
 
 Secretaria do Plane1amento - Gerênoa de Programação Orçamentária NUcleo Central de Informática - Sistema de Elaboração Orçamentária
 
-25.101 Gabinete do Secretário 25.101 Gabinete do Secretário Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
-
-Sociais Divida Correntes Capital
+25.101 Gabinete do Secretário 25.101 Gabinete do Secretário Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Divida Correntes Capital
 
 10.301.5053-2.003 Seg. 32.500 10.000 17.500 5.000 Contribuição ao Fundo Estadual de Saúde 000 32.500 10.000 17.500. 5.000 i Controle de Doenças e Agravos 32.000 5.000 1 27.000 Controlar e prevenir as doenças inerentes a vigilância epidemiológica no Estado.
 
@@ -4117,7 +4067,7 @@ Secretana do Plane1amento - Gerência de Programação Orçamentária Núcieo Ce
 
 .J 0.1
 
-25.101 Gabinete do Secretário 25.101 Gabinete do Secretário Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+25.101 Gabinete do Secretário 25.101 Gabinete do Secretário Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 10.301.5120-2.003 Seg. 6.631.700 6.631.700 Contribuição ao Fundo Estadual de Saúde 000 300.000 300.000 057 6.331.700 6.331.700 Assistência Hospitalar e Ambulatorial 141.444.300 18.615.000 104.838.700 17.990.600 Promoção à Saúde 116.638.300 17.350.000 98.228.300 1.060.000 Promover a melhoria da qualidade de vida da população através da assistência preventiva e curativa. 10.302.5052-2.003 Seg. 116.638.300 17.350.000 98.228.300 1.060.000 Contribuição ao Fundo Estadual de Saúde 000 5.470.000 350.000 5.060.000 60.000 057 111.168.300 17.000.000 93.168.300 1.000.000 Controle de Doenças e Agravos 55.000 5.000 45.000 5.000 Controlar e prevenir as doenças inerentes a vigilância epidemiológica no Estado. 10.302.5054-2.003 Seg. 55.000 5.000 45.000 5.000 Contribuição ao Fundo Estadual de Saúde 000 55.000 5.000 45.000 5.000
 
@@ -4125,7 +4075,7 @@ Fortalecimento do Sistema Único de Saúde - 11.872.700 552.100 11.320.600 sus M
 
 Secretaria do Plane1amento Gerência de Programação Orçamentária Núcleo Central de Informática - Sistema de Elaboração Orçamentána
 
-25. 101 Gabinete do Secretário 25.101 Gabinete do Secretário Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+25. 101 Gabinete do Secretário 25.101 Gabinete do Secretário Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 10.302.5059-2.003 Seg. 3.256.300 . 1.253.000 1.698.300 305.000 Contribuição ao Fundo Estadual de Saúde 000 56.300 • 3.000 48.300 5.000 057 3.200.000 ' 1.250.000 1.650.000 300.000 Serviços e Ações de Saúde 7.750.000 . 4.250.000 3.500.000 Promover a expansão e melhoria da rede e serviços de saúde no Estado. 10.302.5060-2.003 Seg. 7.750.000 . 4.250.000 3.500.000 Contribuição ao Fundo Estadual de Saúde 000 750.000 • 250.000 500.000 057 7.000.000 4.000.000 3.000.000 Reorganização de Unidades Assistenciais 1.800.000 1.800.000 Dotar as unidades de referências regionais com equipamentos que permitam o desempenho de especialidades básicas e estratégicas. 10.302.5061-2.003 Seg. 1.800.000 1.800.000 Contribuição ao Fundo Estadual de Saúde 000 300.000 300.000 057 1.500.000 1.500.000 Saúde Mental 72.000 7.000 65.000 Propiciar a prevenção dos transtornos mentais e reabilitar os usuários com a participação ativa da sociedade. 10.302.5109-2.003 Seg. 72.000 7.000 65.000 Contribuição ao Fundo Estadual de Saúde 000 72.000 7.000 65.000
 
@@ -4135,7 +4085,7 @@ Secretaria do P~nejamento - Gerência de Programação Orçamentária Núcleo Ce
 
 3!J3
 
-25.101 Gabinete do Secretário 25.101 Gabinete do Secretário Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de
+25.101 Gabinete do Secretário 25.101 Gabinete do Secretário Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de Sociais Dívida Correntes Capital
 
 10.304.5064-2.003 Seg 270.000 210.000 60.000. Contribuição ao Fundo Estadual de Saúde 000 70.000 10.000 60.000 057 200.000 200.000 Vigilância Epidemiológica 699.700 94.800 383.500 221.400 Controle de Doenças e Agravos 417.000 71.300 273.500 72.200 Controlar e prevenir as doenças inerentes a vigilância epidemiológica no Estado. 10.305.5054-2.003 Seg. 417.000 ' 71.300 273.500 72.200 Contribuição ao Fundo Estadual de Saúde 000 65.000 • 8.000 52.000 5.000 058 286.000 17.300 211.500 57.200 062 66.000 46.000 10.000 10.000
 
@@ -4149,9 +4099,7 @@ Secretaria do Planeiamento - Gerência de Programação Orçamentária Núcleo C
 
 ,..,\_,ÂQI'1
 
-25.101 Gabinete do Secretário 25.101 Gabinete do Secretário Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
-
---- 10.363.5058-2.003 Seg. 73.000 10.000 61.000 2.000 Contribuição ao Fundo Estadual de Saúde 000 73.000 ' 10.000 61.000 ' 2 000
+25.101 Gabinete do Secretário 25.101 Gabinete do Secretário Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital --- 10.363.5058-2.003 Seg. 73.000 10.000 61.000 2.000 Contribuição ao Fundo Estadual de Saúde 000 73.000 ' 10.000 61.000 ' 2 000
 
 Controle Ambiental 1.877.600 ' 102.400 1.066.400 708.800 Vigilância Ambiental 1.242.600 • 68.700 865.500 308.400 Controlar os fatores de risco à saúde no meio ambiente. 10.542.5055-2.003 Seg. 1.242.600 68.700 865.500 308.400 Contribuição ao Fundo Estadual de Saúde 000 66.700 ' 66.700 058 1.175.900' 68.700 798.800 308.400
 
@@ -4161,9 +4109,7 @@ TOTAL 187.550.900 49.761.400 116.966.200 140.000 20.683.300 187.550.900 49.761.4
 
 2-J.:Ç Secretaria do Planeiamento - Gerência de Programação Orçamentária Núcieo Central de lnf0fmát1ca - Sistema de Elaboração Orçamentãria
 
-25.200 Secretaria da Saúde - Entidades Supervisionadas 25.201 Laboratório Industrial Farmacêutico da Paraíba S/A Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
-
-Sociais Divida Correntes Caprtal
+25.200 Secretaria da Saúde - Entidades Supervisionadas 25.201 Laboratório Industrial Farmacêutico da Paraíba S/A Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Divida Correntes Caprtal
 
 Saúde 162.900 57.900 65.000 40.000 Administração Geral 112.900 57.900 45.000 10.000 Apoio Administrativo 112.900 57.900 45.000 10.000 Promover ações de apoio governamental. 10.122.5001-1.816 Seg. 15.000 15.000 Projetos a Cargo do Laboratório Industrial 000 15.000 15.000 , Farmacêutico da Paraíba S/A 10.122.5001-2.816 Seg. 97.900 57.900 30.0001 10.000 Atividades a Cargo do Laboratório Industrial 000 97.900 57.900 30.000 10.000 Farmacêutico da Paraíba S/A
 
@@ -4185,7 +4131,7 @@ CÓIJGO ESPS:::IACAÇÃO DESDOBRAMENTO FONTE CAT. S:::ON.
 
 TOTAL: 2.348.900
 
-25.000 Secretaria da Saúde 25.201 Laboratório Industrial Farmacêutico da Paraíba S/A Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+25.000 Secretaria da Saúde 25.201 Laboratório Industrial Farmacêutico da Paraíba S/A Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Saúde 2.348.900 198.900 1.345.000 i 805.000: Administração Geral 1 688.900 ' 198.900 445.000 45.000 Apoio Administrativo 688.900 198.900 445.000 45.000 i ! Promover ações de apoio governamental. !
 
@@ -4237,9 +4183,7 @@ Tr12.02.02 CONV~IOSITESOURO/OUTROS 15.427.200
 
 TOTAL: 166.759.700
 
-25.000 Secretaria da Saúde 25.901 Fundo Estadual de Saúde Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
-
-Sociais Divida Correntes Capital
+25.000 Secretaria da Saúde 25.901 Fundo Estadual de Saúde Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Divida Correntes Capital
 
 Saúde 166.759.700 24.981.400 . 120.995.000, 20.783.300 Administração Geral 8.150.000 5.200.000 . 1.450.000 1.500.000 Apoio Administrativo 7.600.000 5.200.000 1.400.000 1.000.000 Promover ações de apoio governamental. 10.122.5001-2.438 Seg. 7.600.000 5.200.000 1.400.000 1.000.000' Gerenciamento do Fundo Estadual de Saúde 057 7.600.000 5.200.000 . 1.400.000 1.000.000
 
@@ -4249,7 +4193,7 @@ Secretaria do Planejamento - Gerência de Programação Orçamentária Núcleo C
 
 3(0
 
-25.000 Secretaria da Saúde 25.901 Fundo Estadual de Saúde Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+25.000 Secretaria da Saúde 25.901 Fundo Estadual de Saúde Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Reduzir a gravidez na adolescência no Estado. 10.301.5053-2.439 Seg. 32.500 ' 10.000 17.500 5.000 Assistência Integral à Saúde da Adolescente 000 32.500 ' 10.000 i 17.500 • 5.000, \* Atender a mulher adolescente (pessoa) = 15.347 Controle de Doenças e Agravos 32.000 5.000 27.000 Controlar e prevenir as doenças inerentes a vigilância epidemiológica no Estado. 10.301.5054-2.450 Seg. 32.000 5.000 27.000 Prevenção e Controle do Tabagismo 000 32.000 5.000 27.000 • Implantar ações do programa de tabagismo nos municípios (un) = 159
 
@@ -4261,7 +4205,7 @@ Secretaria do Planejamento - Gerência de Programação Orçamentária Núcleo C
 
 3Jl
 
-25.000 Secretaria da Saúde 25.901 Fundo Estadual de Saúde Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+25.000 Secretaria da Saúde 25.901 Fundo Estadual de Saúde Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 10.301.5062-2.447 Seg. 603.000 : 4.400 584.900 13.700' Prevenção do Câncer do Colo Uterino e de 000 54.700 400 53.100 1.200 Mama 058 548.300 4.000 531.800 12500 \* Atender mulheres (pessoa)= 338.976 Imunizações 530.300 ' 143.800 386.500 Controlar e/ou erradicar as doenças imunopreveníveis no Eatado. 10.301.5063-2.369 Seg. 530.300 ' 143.800 386.500 Campanhas de Multivacinação 000 48.200 ! 48.200 \* Vacinar adultos (pessoa) = 236.111 058 482.100 1 95.600 386.500 \* Vacinar crianças (pessoa)= 357.513 Assistência Farmacêutica Básica 10.297.500 10.297.500 Atender a população com medicamentos básicos. 10.301.5120-2.444 Seg. 10.297.500 10.297.500 Medicamentos Básicos 000 300.000 300.000 \* Atender municípios (un) = 223 057 6.331.700 6.331.700 090 3.665.800 ' 3.665.800
 
@@ -4273,6 +4217,8 @@ Secretaria do Planejamento - Gerência de Programação Orçamentária Núcleo C
 
 Programa de Trabalho R$1,00
 
+Recursos de Todas as Fontes e Transferências
+
 25.000 Secretaria da Saúde 25.901 Fundo Estadual de Saúde Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de Sociais Dívida i Correntes Capital ' - - - - - - - - .-- - ' Controle de Doenças e Agravos 55.000 ' 5.000 45.000 5.000 ' Controlar e prevenir as doenças inerentes a vigilância epidemiológica no Estado. 10.302.5054-2.449 Seg. 55.000 ! 5.000' 45.000 5.000 Controle da Tuberculose 000 55.000 . 5.000 45.000 5.000 \* Diagnosticar casos de tuberculose (pessoa) = 2.369
 
 Fortalecimento do Sistema Único de Saúde - 11.872.700 552.100 11.320.600 ! sus Melhorar a capacidade e eficiência do SUS bem como promover o desenvolvimento institucional do setor saúde no Estado. 10.302.5056-1.036 Seg. 11.872.700 552.100 11.320.600 Reforço a Reorganização do SUS - 000 92.000 • 12.000 80.000 REFORSUS 058 11.780.700' 540.100 11.240.600 \* Implantar rede estadual de informação (un) = \* Equipar unidades de saúde (un) = 13 Sangue com Qualidade 3.406.300 1.328.000 . 1.773.300 305.000 Fornecer sangue de boa qualidade a população. 10.302.5059-2.258 Seg. 3.406.300 1.328.000 1.773.300 305.000 Manutenção do Hemocentro 000 56.300 3.000 48.300 5.000 \* Atender pessoas (pessoa)= 44.183 057 3.200.000 1.250.000 1.650.000 300.000 082 150.000 75.000 75.000 . Serviços e Ações de Saúde 7.750.000 4.250.000 3.500.000 Promover a expansão e melhoria da rede e serviços de saúde no Estado.
@@ -4281,7 +4227,7 @@ Secretaria do Planeiamento - Gerência de Programação Orçamentária Núcleo C
 
 :::1?; ;:-- ' ,,\_\_.,i
 
-25.000 Secretaria da Saúde 25.901 Fundo Estadual de Saúde Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de
+25.000 Secretaria da Saúde 25.901 Fundo Estadual de Saúde Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de Sociais Dívida Correntes Capital
 
 10.302.5060-1.525 Seg. 4.250.000 4.250.000: Reforma e Conservação de Unidades de 000 250.000 ' 250.000 Saúde 057 4.000.000 : 4.000.000 : \* Reformar unidades de saúde (un) = 20 \* Conservar unidades de saúde (un) = 56 10.302.5060-1.526 Seg. 3.500.000 3.500.0001 Construção e Ampliação de Unidades de 000 500.000 500.000 Saúde 057 3.000.000 3.000.000 • Construir unidades de saúde (un) = 5 \* Ampliar unidades de saúde (un) = 25 Reorganização de Unidades Assistenciais 1.800.000 1.800.000: Dotar as unidades de referências regionais com equipamentos que permitam o desempenho de especialidades básicas e estratégicas.
 
@@ -4295,7 +4241,7 @@ Secretaria do Plane1amento - Gerência de Programação Orçamentária Núdeo Ce
 
 ' / 3/ 1i
 
-25.000 Secretaria da Saúde 25.901 Fundo Estadual de Saúde Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+25.000 Secretaria da Saúde 25.901 Fundo Estadual de Saúde Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Garantir a qualidade de produtos e serviços de saúde no Estado. 10.304.5064-2.488 Seg. 420.000 : 280.000 140.000 Serviços de Vigilância Sanitária 000 70.000 10.000 60.000. \* Realizar licenciamento de empresas (un) = 1.500 057 200.000 200.000 \* Realizar fiscalização sanitária (un) = 2.105 070 150.000 70.000 80.000 1
 
@@ -4337,7 +4283,7 @@ Secretaria do Planejamento - Gerência de Programação Orçamentária Núcleo C
 
 3/6
 
-25.000 Secretaria da Saúde 25.901 Fundo Estadual de Saúde Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+25.000 Secretaria da Saúde 25.901 Fundo Estadual de Saúde Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 10.542.5055-2.452 Seg. 378.000 . 51.700. 192.200' 134.100: Controle do Cólera 058 378.000 51.700 i 192.200 134.1001 \* Monitorar água para consumo humano nos municípios (un) = 76 i Vigilância à Saúde - VIGISUS 635.000 ' 33.700 ' 200.900' 400.400 Estruturar a vigilância à saúde e promover atenção integral à população indigena. i 10.542.5057-1.492 Seg. 635.000 33.700 200.900 400.400' Estruturação Sistêmica da Vigilância 000 21.300 i 4.500 16.800 Ambiental 058 613.700 29.200 184.100 400.400 \* Implantar ações de vigilância ambiental nos municípios (un) = 8
 
@@ -4347,7 +4293,7 @@ Secretaria do PlaneJamento - Gerênc;a de Programação Orçamentária Núcieo C
 
 26.000 Secretaria da Segurança Pública 26.101 Gabinete do Secretário Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos
 
-Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de
+Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de Sociais Dívida Correntes Capital
 
 Segurança Pública 20.212.700
 
@@ -4363,7 +4309,7 @@ Administração Geral 18.636.700 1 16.558.200 ' 1.822.500 ! 55.0001 201.000 Apoi
 
 Secretaria do Plane1amento - Gerência de Programação Orçamentária Núcleo Central de Informática - Sistema de Elaboração Orçamentária 31 'D
 
-26.101 Gabinete do Secretário 26.101 Gabinete do Secretário Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de
+26.101 Gabinete do Secretário 26.101 Gabinete do Secretário Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de Sociais Dívida Correntes Capital
 
 Proporcionar melhores condições de trabalho e de atendimento aos usuários dos serviços públicos. 06.181.5036-2.220 Fis. 720.000 720.000 Contribuição ao Fundo Especial de 000 720.000 720.000 Segurança Pública Informação e Inteligência 586.000 7.000 529.000 50.000 Apoio Administrativo 586.000 7.000 529.000 50.000 Promover ações de apoio governamental. 06.183.5001-2.029 Fis. 586.000 7.000' 529.000 50.000 Serviços de Telecomunicações Policiais 000 586.000 7.000 529.000 50.000 • Adquirir equipamentos de telecomunicações (un) = 207 Atenção Básica 20.000 20.000 Apoio Administrativo 20.000 20.000 Promover ações de apoio governamental. 06.301.5001-2.293 Fis. 20.000 20.000 Serviços Médicos e Odontológicos 000 20.000 20.000
 
@@ -4373,7 +4319,7 @@ TOTAL 20.218.900 16.615.200 2.577.700 105.000 921.000 Fiscal 20.218.900 16.615.2
 
 Secretar~ do Plane1amento - Gerência de Programação Orçamentária Núcleo Central de Informática - Sistema de Elaboraçao Orçamentária 31 C::'
 
-26.000 Secretaria da Segurança Pública 26.102 Superintendência Geral de Polícia Civil Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+26.000 Secretaria da Segurança Pública 26.102 Superintendência Geral de Polícia Civil Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Segurança Pública 1.900.000 95.000 1.370.000 435.000 Administração Geral 345.000 260.000 85.000 Apoio Administrativo 345.000 260.000 85.000 Promover ações de apoio governamental. 06.122.5001-2.095 Fis. 80.000 80.000' Conservação e Recuperação de Unidades 000 80.000 80.000 ! Policiais \* Conservar unidades policiais (un) = 15 \* Recuperar unidades policiais (un) = 25 06.122.5001-2.102 Fis. 180.000 130.000; 50.000 Manutenção e Suprimento de Material Bélico 000 180.000 ' 130.000 ! 50.000 \* Adquirir acessórios policiais (un) = 408 \* Adquirir armamentos (un) = 615 \* Adquirir munições (mil)= 82.047 06.122.5001-2.250 Fis. 85.000 50.000 35.000 Manutenção do Centro de Planejamento 000 85.000 50.000' 35.000 Integrado \* Manter centro (un) = Policiamento 1.555.000 95.000 1.110.000 350.000 Policiamento Civil 75.000 15.000 60.000 Assegurar os meios de preservação da ordem pública e de defesa da propriedade individual e coletiva. 06.181.5135-2.084 Fis. 75.000 15.000 60.000 Operacão dos Serviços de Segurança e 000 75.000 . 15.000 60.000 Policiamento Civil Infra-Estrutura Básica da Polícia Civil 300.000 300.000
 
@@ -4381,7 +4327,7 @@ Secretaria do Planejamento - Gerência de Programação Orçamentária Núcleo C
 
 d,20
 
-26.000 Secretaria da Segurança Pública 26.102 Superintendência Geral de Policia Civil Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+26.000 Secretaria da Segurança Pública 26.102 Superintendência Geral de Policia Civil Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Proporcionar condições favoráveis de trabalho e de atendimento ao público. 06.181.5141-1.236 Fis. 300.000 300.000 Construção de Unidades Policiais 000 300.000 300.000 • Construir unidades policiais (un) = 46 Policiamento em Rodovias 1.180.000 80.000 1.050.000 50.000 Bloquear pontos estratégicos, nas grandes cidades do Estado, bucando a prevenção e o combate de roubo de veiculas e o tráfico de drogas. 06.181.5142-2.249 Fis. 1.180.000 80.000 1.050.000 50.000 Operação Manzuá 000 1.180.000 80.000 1.050.000 50.000
 
@@ -4389,7 +4335,7 @@ TOTAL 1.900.000 95.000 ' 1.370.000 435.000 Fiscal 1.900.000 95.000: 1.370.000 43
 
 .3;2j Secretana do Planejamento - Gerência de Programação Orçamentária Núc~ Central <ie Informática - Sistema de Elaboração Orçamentána
 
-26.000 Secretaria da Segurança Pública 26.103 Academia de Polícia Civil Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+26.000 Secretaria da Segurança Pública 26.103 Academia de Polícia Civil Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Segurança Pública 70.000 i 20.000 50.000 Formação de Recursos Humanos 70.000 20.000 50.000 Apoio Administrativo 70.000 20.000 50.000 Promover ações de apoio governamental. 06.128.5001-2.085 Fis. 70.000 . 20.000 50.000. Formação e Aperfeiçoamento do Policial 000 70.000 20.000 i 50.000 \* Formar policiais civis (pessoa) = 1.426 \* Formar vigilantes (curso) (un) = 6
 
@@ -4399,7 +4345,9 @@ Secretané! do Plane1amento - Gerência de Programação Orçamentána Núcleo C
 
 Programa de Trabalho R$1,00
 
-26.000 Secretaria da Segurança Pública 26.104 Instituto de Polícia Civil Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+Recursos de Todas as Fontes e Transferências
+
+26.000 Secretaria da Segurança Pública 26.104 Instituto de Polícia Civil Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Segurança Pública 670.000 380.000 290.000' Administração Geral 430.000 380.000 50.000 Serviços Técnicos e Periciais 430.000 i 380.000 ! 50.000 ! Controlar as atividades relacionadas com os serviços técnico~policiais de criminalística, de identificação civil e criminal e de medicinal legal.
 
@@ -4409,7 +4357,7 @@ TOTAL 670.000 380.000 290.000 Fiscal 670.000 380.000 290.000
 
 Secretaria do Planejamento - Gerência de Programaçao Orçamentária Núcieo Central de lnfonnática - Sistema de Elaboraçao Orçamentária
 
-26.000 Secretaria da Segurança Pública 26.105 Núcleo Seccional de Informática Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos 1 Inversões Amortização Outras
+26.000 Secretaria da Segurança Pública 26.105 Núcleo Seccional de Informática Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos 1 Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Segurança Pública 205.000 185.000 20.0001
 
@@ -4419,7 +4367,7 @@ Tecnologia da Informação 205.000 185.000' 20.0001 Apoio Administrativo 205.000
 
 .32i~ Secretana do Planeiamento - Gerência de Programaçao Orçamentária Núcleo Central de Informática - Sistema de E~boraçao Orçamentária
 
-26.000 Secretaria da Segurança Pública 26.106 Conselho Estadual de Defesa dos Direitos do Homem e do Cidadão Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+26.000 Secretaria da Segurança Pública 26.106 Conselho Estadual de Defesa dos Direitos do Homem e do Cidadão Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Segurança Pública 88.000 ! 8.000 70.000 10.000 Administração Geral 88.000 8.000' 70.000 10.000 Apoio Administrativo 88.000 8.000' 70.000 10.000 Promover ações de apoio governamental. 06.122,5001-2.325 Fis. 88.000 8.000 70.000 ! 10.000 Manutenção do Conselho Estadual de 000 88.000 8.000 70.000 10.000 Defesa dos Direitos do Homem e do Cidadão \* Manter conselho (un) = 1
 
@@ -4481,7 +4429,7 @@ Secretaria do Planejamento - Gerência de Programação Orçamentária Núcleo C
 
 3Zt
 
-26.000 Secretaria da Segurança Pública 26.201 Departamento Estadual de Trânsito Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de
+26.000 Secretaria da Segurança Pública 26.201 Departamento Estadual de Trânsito Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de Sociais Dívida Correntes Capital
 
 06.122.5001-2.135 Fis. 850.000 850.000 Encargos com a Previdência Social 070 850.000 850.000
 
@@ -4495,9 +4443,7 @@ Secretaria do Planeiamento - Gerência de Programação Orçamentária Núcleo C
 
 3Zc
 
-26.000 Secretaria da Segurança Pública 26.201 Departamento Estadual de Trânsito Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
-
-Sociais Divida Correntes Capital
+26.000 Secretaria da Segurança Pública 26.201 Departamento Estadual de Trânsito Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Divida Correntes Capital
 
 Previdência do Regime Estatutario 853.000 853.000 09.272.0000-7.002 Seg. 853.000 853.000 Encargos com Inativos e Pensionistas 070 853.000 853.000
 
@@ -4527,9 +4473,7 @@ TOTAL: 1.280.900
 
 3 30
 
-26.000 Secretaria da Segurança Pública 26.901 Fundo Especial de Segurança Pública Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
-
-Sociais Divida Correntes Capital
+26.000 Secretaria da Segurança Pública 26.901 Fundo Especial de Segurança Pública Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Divida Correntes Capital
 
 Segurança Pública 1.274.700 36.200 ' 317.500 921.000 Administração Geral 554.700 36.200 317.500 201.000 Apoio Administrativo 554.700 36.200 317.500 201.000 Promover ações de apoio governamental. 06.122.5001-2.221 Fis. 488.400 31.100 276.800 180.500 Apoio aos Programas de Operações Policiais 000 488.400 31.100 276.800 180.500
 
@@ -4543,7 +4487,7 @@ TOTAL 1.280.900 36.200 323.700 921.000 Fiscal 1.280.900 36.200 323.700 921.000
 
 Secretaria do Planeiamento - Gerência de Programação Orçamentária Núcleo Central de Informática - Sistema de Elaboração Orçamentária 33J\_
 
-27 .000 Secretaria do Trabalho e Ação Social 27.101 Gabinete do Secretário Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortizaçáo Outras
+27 .000 Secretaria do Trabalho e Ação Social 27.101 Gabinete do Secretário Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortizaçáo Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 . Assistência Social 15.012.800 72.500 13.860.500 65.000 1.014.800 Planejamento e Orçamento 185.000 30.000 155.000 Gestão da Política do Trabalho e Bem Estar 185.000 30.000 155.000 Social Implementar a política do trabalho e bem estar social. 08.121.5172-2.088 Seg. 185.000 30.000 155.000 Supervisão e Coordenação da Política do 000 185.000 30.000 155.000 • Trabalho e Bem Estar Social
 
@@ -4555,9 +4499,7 @@ Tecnologia da Informação 28.000 . 13.000 15.000 Apoio Administrativo 28.000 13
 
 33 2...\_
 
-27.101 Gabinete do Secretário 27.101 Gabinete do Secretário Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
-
-Sociais Divida Correntes Capital
+27.101 Gabinete do Secretário 27.101 Gabinete do Secretário Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Divida Correntes Capital
 
 Ação Continuada 315.000 315.000 Oferecer serviços de proteção ao núcleo familiar, visando o desenvolvimento social da comunidade de baixa renda. 08.241.5188-2.107 Seg 315.000 . 315.000 Contribuição ao Fundo Estadual de 000 25.000 25.000 Assistência Social 058 290.000 290.000
 
@@ -4565,7 +4507,7 @@ Assistência ao Portador de Deficiência 814.800 814.800 Ação Continuada 814.8
 
 Assistência à Criança e ao Adolescente 13.403.000 7.500 12.380.700 1.014.800 Apoio Administrativo 50.000 2.500 43.700 3.800 Promover ações de apoio governamental. 08.243.5001-2.405 Seg. 50.000 2.500 43.700 3.800 Contribuição ao Fundo Estadual da Criança e 000 50.000 2.500 43.700 3.800 do Adolescente Brasil Criança Cidadã 2.430.000 2.430.000 Oferecer serviços sócio-educativos para crianças e adolescentes carentes. 08.243.5187-2.107 Seg 2.430.000 2.430.000 Contribuição ao Fundo Estadual de 000 130.000 130.000 Assistência Social 058 2.300.000 2.300.000 Ação Continuada 3.749.000 3.749.000 Secretaria do Planejamento - Gerência de Programação Orçamentána Núdeo Central de lnfonnática - Sistema de Elaboração Orçamentária
 
-27.101 Gabinete do Secretário 27.101 Gabinete do Secretário Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+27.101 Gabinete do Secretário 27.101 Gabinete do Secretário Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Oferecer serviços de proteção ao núcleo familiar, visando o desenvolvimento social da comunidade de baixa renda. 08.243.5188-2.107 Seg. 3.749.000 3.749.000 Contribuição ao Fundo Estadual de 000 159.000 159.000 Assistência Social 058 3.590.000 3.590.000 Enfrentamento à Pobreza 2.309.000 1.298.000 1.011.000 Atender as necessidades emergenciais dos segmentos em situação de risco pessoal, através da geração de emprego e renda e ações sociais comunitárias.
 
@@ -4577,7 +4519,7 @@ TOTAL 15.012.800 72.500 13.860.500 65.000 1.014.800 15.012.800 72.500 13.860.500
 
 33~ Secretaria do Plane1amento - Gerência de Programação Orçamentárfa Núcleo Central de lnfonnát~ Sistema de Elaboração Orçamentária
 
-27.000 Secretaria do Trabalho e Ação Social 27.102 Coordenadoria de Ação Social Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+27.000 Secretaria do Trabalho e Ação Social 27.102 Coordenadoria de Ação Social Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Assistência Social 27.499.800 129.900 21.809.900 5.560.000 Administração Geral 46.000 5.000 31.000 10.000 Apoio Administrativo 46.000 5.000 31.000 10.000 Promover ações de apoio governamental. 08.122.5001-2.044 Seg. 46.000 5.000. 31.000 10.000 Manutenção do Conselho Estadual de 000 46.000 5.000 31.000 10.000 Assistência Social \* Manter conselho (un) = Assistência ao Idoso 884.200 54.200 830.000 Apoio a Pessoa Idosa 884.200 54.200 830.000 Apoiar, manter e promover ações de associativismo a pessoa idosa. 08.241.5190-1.471 Seg. 825.000 825.000 Construção de Centro de Convivência para o 000 75.000 75.000 Idoso 058 750.000 . 750.000 \* Construir centros de vivência (un) = 1O 08.241.5190-2.235 Seg. 59.200 54.200 5.000 Associativismo e Promoção do Idoso 000 44.200 ' 39.200 5.000 • Beneficiar idosos (pessoa) = 5.000 058 15.000 15.000
 
@@ -4587,7 +4529,9 @@ Secretaria do Plane1amento - Gerência de Programação Orçamentária Núcleo C
 
 Programa de Trabalho R$1,00
 
-27.000 Secretaria do Trabalho e Ação Social 27.102 Coordenadoria de Ação Social Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+Recursos de Todas as Fontes e Transferências
+
+27.000 Secretaria do Trabalho e Ação Social 27.102 Coordenadoria de Ação Social Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 08.243.5181-1.208 Seg. 1.480.000 1.480.000 Construção de Galpões Semi-Industriais 000 80.000 80.000 • Manter sopão (un) = 1O 058 1.400.000 1.400.000 • Construir galpões (un) = 11 \* Adquirir padaria (un) = 11 \* Adquirir vacas mecânica (un) = 1O 08.243.5181-2.089 Seg. 1.013.300 862.500 150.800 Manutenção de Creches 000 232.100 182.100 50.000 \* Manter creches (un) = 67 058 781.200 ! 680.400 100.800 • Beneficiar crianças (pessoa) = 1.635 08.243.5181-2.308 Seg. 80.900 ' 2.200 60.300 18.400 Manutenção de Circo-Escola 000 29.800 2.200 25.100 2.500 • Manter circo-escola (un) = 1 058 51.100 35.200 15.900
 
@@ -4595,7 +4539,7 @@ Assistência Comunitária 23.995.400 122.700 20.801.900 3.070.800 Comunidade Sol
 
 33G
 
-27.000 Secretaria do Trabalho e Ação Social 27.102 Coordenadoria de Ação Social Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de
+27.000 Secretaria do Trabalho e Ação Social 27.102 Coordenadoria de Ação Social Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de Sociais Dívida Correntes Capital
 
 Implementar ações comunitárias, visando a melhoria da qualidade de vida da população de baixa renda. 08.244.5181-1.207 Seg. 2.400.000 2.400.000 Construção e Ampliação de Creches 000 600.000 600.000 \* Ampliar creches (un) = 1O 058 1.800.000 1.800.000 \* Construir creches (un) = 1O 08.244.5181-2.093 Seg. 219.700 25.000 143.500 51.200 Manutenção de Centros Sociais Urbanos 000 147.100 25.000 : 112.100 10.000 • Manter centros (un) = 17 058 72.600 . 31.400 41.200
 
@@ -4609,7 +4553,7 @@ Seaetaria do Planejamento - GerênC4a de Programação Orçamentária NUcieo Cen
 
 33:.;i-
 
-27.000 Secretaria do Trabalho e Ação Social 27.102 Coordenadoria de Ação Social Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+27.000 Secretaria do Trabalho e Ação Social 27.102 Coordenadoria de Ação Social Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Atender as necessidades emergenciais dos segmentos em situação de risco pessoal, através da geração de emprego e renda e ações sociais comunitárias. 08.244.5189-2.466 Seg. 1.179.000 726.000 453.000 Ações Sociais Comunitárias 000 139.000 66.000 73.000, \* Perfurar poços artesianos (un) = 44 058 1.040.000 660.000 380.000 \* Manter entidades com infra-estrutura de geração de renda para adolescentes (un) = 22
 
@@ -4617,7 +4561,7 @@ TOTAL 27.499.800 129.900 21.809.900 5.560.000 Seguridade 27.499.800 . 129.900 21
 
 3 3 'i{ Secretaria do Plane1amento - Gerência de Programação Orçamentária Núcleo Central de Informática - Sistema de Elaboração Orçamentária
 
-27.000 Secretaria do Trabalho e Ação Social 27.103 Coordenadoria do Trabalho Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de
+27.000 Secretaria do Trabalho e Ação Social 27.103 Coordenadoria do Trabalho Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de Sociais Dívida Correntes Capital
 
 Assistência Social 132.600 7.400 1 91.100 34.100 Assistência Comunitária 132.600 7.400
 
@@ -4629,7 +4573,7 @@ Proteção e Benefícios ao Trabalhador 627.200 35.900 512.000 79.300 Geração 
 
 Secretaria do Planeiamento - Gerência de Programação Orçamentária Núcleo Central de !nformátic.a Sistema de Elabofação Orçamentária
 
-27.000 Secretaria do Trabalho e Ação Social 27.103 Coordenadoria do Trabalho Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+27.000 Secretaria do Trabalho e Ação Social 27.103 Coordenadoria do Trabalho Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 11.331.5186-2.462 Fis. 627.200 35.900 i 512.000 79.300 Atendimento ao Seguro Desemprego • Beneficiar trabalhadores (pessoa) = 1.394 ººº
 
@@ -4655,7 +4599,9 @@ TOTAL 17 452 600 109.700 17 001.900 333.000 8.000 Fiscal 17 320 000 102.300 16 9
 
 Programa de Trabalho R$1,00
 
-27.200 Secretaria do Trabalho e Ação Social - Entidades Supervisionadas 27.201 Fundação Desenvolvimento da Criança e do Adolescente "Alice de Almeida" Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+Recursos de Todas as Fontes e Transferências
+
+27.200 Secretaria do Trabalho e Ação Social - Entidades Supervisionadas 27.201 Fundação Desenvolvimento da Criança e do Adolescente "Alice de Almeida" Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Administração 43.400 43.400 Administração Geral 43.400 43.400 Apoio Administrativo 43.400 43.400 Promover ações de apoio governamental. 04.122.5001-2.818 Fis. 43.400 43.400 Atividades a Cargo da Fundação 000 43.400 43.400 Desenvolvimento da Criança e do Adolescente "Alice de Almeida"
 
@@ -4671,9 +4617,9 @@ Secretaria do Plane1amento - Gerênaa de Programação Orçamentária Núcleo Ce
 
 Programa de Trabalho R$1,00
 
-27.200 Secretaria do Trabalho e Ação Social - Entidades Supervisionadas 27.201 Fundação Desenvolvimento da Criança e do Adolescente "Alice de Almeida" Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+Recursos de Todas as Fontes e Transferências
 
-Sociais Dívida Correntes Caprtal
+27.200 Secretaria do Trabalho e Ação Social - Entidades Supervisionadas 27.201 Fundação Desenvolvimento da Criança e do Adolescente "Alice de Almeida" Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Caprtal
 
 Assistência à Criança e ao Adolescente 1.433.000 1.383.000 50.000 Reintegração da Criança e do Adolescente à 1.433.000 1.383.000 50.000 Familia e à Sociedade Reintegrar à criança e o adolescente no seio da família e da sociedade, garantindo seus direitos de cidadania. 08.243.5160-2.818 Seg. 1.433.000 1.383.000 50.000 Atividades a Cargo da Fundação 000 1.433.000 1.383.000 . 50.000 Desenvolvimento da Criança e do Adolescente "Alice de Almeida"
 
@@ -4701,6 +4647,8 @@ TOTAL: 11.605.000
 
 Programa de Trabalho R$1,00
 
+Recursos de Todas as Fontes e Transferências
+
 27 .000 Secretaria do Trabalho e Ação Social 27.201 Fundação Desenvolvimento da Criança e do Adolescente "Alice de Almeida" Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos - !-Inversões li Amortização Outras Encargos Encargos da Despesas 1Financeiras da Divida Despesas de Sociais Dívida Correntes , Capital
 
 ' Administração 46.900 i 1 46.900 Administração Geral 46.900 . 46.900 Apoio Administrativo 46.900 ' 46.900 ' Promover ações de apoio governamental. 04.122.5001-2.142 Fis. 46.900 ' 46.900, Formação do Patrimônio do Servidor Público DOO 43.400 43.400 070 3.500 3.500 Assistência Social 11.210.800' 4.026.400 6.047.400 1.137.000, Administração Geral 7.475.600 · 3.896.400 ' 3.452.200 121.000 Apoio Administrativo 7.475.600 ' 3.896.400 3.452.200 127.000' Promover ações de apoio governamental. 08.122.5001-1.002 Seg. 107.000. 107.000 Aquisição de Veículos ooo 25.000 , 25.000 \* Adquirir veículos (un) = 6 082 82.000 82.000 08.122.5001-2.134 Seg. 234.000: 234.000 Encargos com Água, Energia e Telefone DOO 234.000 234.000
@@ -4725,6 +4673,8 @@ Promover ações de apoio governamental. 08.126.5001-2.023 Seg. 46.200 10.000. 3
 
 Programa de Trabalho R$1,00
 
+Recursos de Todas as Fontes e Transferências
+
 27.000 Secretaria do Trabalho e Ação Social 27.201 Fundação Desenvolvimento da Criança e do Adolescente "Alice de Almeida" Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de Sociais Dívida Coi:rentes Capital
 
 Previdência Social 100.500 ' 100.500 Previdência do Regime Estatutário 100.500 100.500 09.272.0000-7.002 Seg. 100.500 100.500 Encargos com Inativos e Pensionistas 000 100.500 100.500
@@ -4739,7 +4689,9 @@ TOTAL 11.605.000 4.126.900 6.341.1001 1.137.000 Fiscal 293.700 293 700 i Segurid
 
 Programa de Trabalho R$1,00
 
-27.200 Secretaria do Trabalho e Ação Social - Entidades Supervisionadas 27.202 Fundação de Ação Comunitária Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de
+Recursos de Todas as Fontes e Transferências
+
+27.200 Secretaria do Trabalho e Ação Social - Entidades Supervisionadas 27.202 Fundação de Ação Comunitária Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de Sociais Dívida Correntes Capital
 
 Assistência Social 5.886.800 319.000 5.537.800 30.000 Planejamento e Orçamento 304.700 284.700 20.000 Gestão da Política de Ação Comunitária 304.700 284.700 20.000 Implementar a política de ação comunitária. !
 
@@ -4751,7 +4703,9 @@ Secretaria do P~ne1amento - Gerência de Programação Orçamentária NUcleo Cen
 
 Programa de Trabalho R$1,00
 
-27.200 Secretaria do Trabalho e Ação Social - Entidades Supervisionadas 27.202 Fundação de Ação Comunitária Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de
+Recursos de Todas as Fontes e Transferências
+
+27.200 Secretaria do Trabalho e Ação Social - Entidades Supervisionadas 27.202 Fundação de Ação Comunitária Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de Sociais Dívida Correntes Capital
 
 Alimentação e Nutrição 5.396.800 . 10.000 5.386.800 Proalimento 5.396.800 ' 10.000 5.386.800' Promover a melhoria da qualidade de vida das familias de baixa renda, através da suplementação alimentar para crianças na faixa etária de 6 meses a 4 anos, gestantes e nutrizes.
 
@@ -4762,6 +4716,8 @@ Secretaria do Plane1amento - Gerência de Programação Orçamentária Núcleo C
 34g
 
 Programa de Trabalho R$1,00
+
+Recursos de Todas as Fontes e Transferências
 
 27.200 Secretaria do Trabalho e Ação Social - Entidades Supervisionadas 27.202 Fundação de Ação Comunitária Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de Sociais Dívida Correntes j Capital
 
@@ -4809,9 +4765,11 @@ TOTAL: 18.617.800
 
 Programa de Trabalho R$1,00
 
+Recursos de Todas as Fontes e Transferências
+
 27.000 Secretaria do Trabalho e Ação Social 27.202 Fundação de Ação Comunitária Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos
 
-Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de
+Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de Sociais Dívida Correntes Capital
 
 Assistência Social 12.701.800 : 1.489.000 6.742.8001 470.000 4.000.0001
 
@@ -4821,7 +4779,7 @@ Gestão da Política de Ação Comunitária 304.700 ' 284.700 20.000 Implementar
 
 Administração Geral 234.300 29.300 55.000 150.000 Apoio Administrativo 234.300 29.300 55.000 150.000 Promover ações de apoio governamental. 08.122.5001-1.002 Seg. 150.000 150.000 Aquisição de Veiculas 070 150.000 150.000 \* Adquirir veículos (un) = B 08.122.5001-2.134 Seg. 55.000 55.000 Encargos com Água, Energia e Telefone 000 5.000 . 5.000 070 50.000 50.000 08.122.5001-2.135 Seg. 29.300 . 29.300 Encargos com a Previdência Social 000 24.300 24.300 070 5.000 5.000 Formação de Recursos Humanos 69.000 69.000 Apoio Administrativo 69.000 69.000 Promover ações de apoio governamental. 08.128.5001-2.030 Seg. 69.000 69.000 Capacitação de Recursos Humanos 000 13.000 13.000 • Realizar cursos (un) = 60 058 15.000 15.000 070 41.000 41.000 Assistência Comunitãria 181.000 151.000 30.000 Secretaria cio Planejamento - Gerência de Programação Orçamentária Núcleo Central de lnformáhca - Sistema de Elaboração Orçamentária
 
-27.000 Secretaria do Trabalho e Ação Social 27.202 Fundação de Ação Comunitária Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de
+27.000 Secretaria do Trabalho e Ação Social 27.202 Fundação de Ação Comunitária Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de Sociais Dívida Correntes Capital
 
 Galpões de Oficio 181.000 ! 151.000: 30.000 Contribuir para o desenvolvimento comunitário. 08.244.5011-1.01 o Seg. 151.000 1 151.000 Recuperação de Galpões Semi-Industriais 000 21.000 i 21.000 • Recuperar galpões (un) = 5 058 30.000 : 30.000 070 100.000 100.000 08.244.5011-1.169 Seg. 30.000 i 30.000 Construção de Equipamentos Comunitários 000 30.000 1 30.000 \* Construir equipamentos comunitários (un) = 5 Alimentação e Nutrição 5.396.800 : 10.000 5.386.800 Proalimento 5.396.800 10.000 5.386.800 Promover a melhoria da qualidade de vida das famílias de baixa renda, através da suplementação alimentar para crianças na faixa etária de 6 meses a 4 anos, gestantes e nutrizes.
 
@@ -4831,7 +4789,7 @@ Secretaria do PlaneJamento • Gerênaa de Programação Orçamentária Núcleo 
 
 3S2,,
 
-27.000 Secretaria do Trabalho e Ação Social 27.202 Fundação de Ação Comunitária Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+27.000 Secretaria do Trabalho e Ação Social 27.202 Fundação de Ação Comunitária Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Apoio à Comunidades Indígenas e de 88.000 58.000 30.000 Pescadores da Paraíba Apoiar as populações das aldeias Indígenas e das Comunidades de Pescadores da Paraíba. 08.334.5012-1.009 Seg. 88.000 58.000 30.000 Atendimento as Comunidades Indígenas e 000 17.000 17.000 de Pescadores da Paraíba 058 15.000 15.000 \* Atender comunidades indígenas (un) = 4 070 56.000 • 26.000 30.000 \* Atender comunidades de pescadores (un) = 1O
 
@@ -4843,7 +4801,9 @@ TOTAL 18.617.800 1.489.000 6.754.800 6.374.000 4.000.000 Fiscal 5.916.000 12.000
 
 Programa de Trabalho R$1,00
 
-27 .200 Secretaria do Trabalho e Ação Social - Entidades Supervisionadas 27 .203 Loteria do Estado da Paraiba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+Recursos de Todas as Fontes e Transferências
+
+27 .200 Secretaria do Trabalho e Ação Social - Entidades Supervisionadas 27 .203 Loteria do Estado da Paraiba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Assistência Social 12.300 ~~1 L~~ Administração Geral 12.300 ' ~~ L~1· Apoio Administrativo 12.300 4.~. 8.~ 1 •
 
@@ -4865,9 +4825,7 @@ TOTAL: 4.239.600
 
 3SS-
 
-27 .000 Secretaria do Trabalho e Ação Social 27 .203 Loteria do Estado da Paraíba Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
-
-Sociais Divida Correntes Capital
+27 .000 Secretaria do Trabalho e Ação Social 27 .203 Loteria do Estado da Paraíba Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Divida Correntes Capital
 
 Administração 11.700 11.700 i Administração Geral 11.700 11.700 Apoio Administrativo 11.700 11.700 Promover ações de apoio governamental. 04.122.5001-2.142 Fis. 11.700 11.700 Formação do Patrimônio do Servidor Público 070 11.700 11.700
 
@@ -4881,7 +4839,7 @@ Assistência Social 4.153.600 251.800 3.799.100 102.700 Administração Geral 1.
 
 35G,
 
-27 .000 Secretaria do Trabalho e Ação Social 27.203 Loteria do Estado da Paraíba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões , Amortização Outras Encargos Encargos da Despesas Financeiras i da Dívida Despesas de
+27 .000 Secretaria do Trabalho e Ação Social 27.203 Loteria do Estado da Paraíba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões , Amortização Outras Encargos Encargos da Despesas Financeiras i da Dívida Despesas de Sociais Dívida Correntes Capital
 
 08.126.5001-2.023 Seg. 13.300 3.500' 9.8001 Serviços de Processamento de Dados e 070 13.300 3.500. 9.800' Informática \* Adquirir computadores (un) = 2 \* Adquirir componentes periféricos (un) = 1O \* Adquirir impressoras (un) = 2
 
@@ -4897,9 +4855,7 @@ Secretaria do Planejamento - Gerência de Programação Orçamentária Núcleo C
 
 35}
 
-27 .200 Secretaria do Trabalho e Ação Social - Entidades Supervisionadas 27 .204 Companhia Estadual de Habitação Popular Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
-
--.- Habitação 500.000 500.000' Habitação Urbana 500.000 500.000 Habitar Brasil/Projeto Mariz 500.000 500.000 Reduzir parcialmente o déficit habitacional da população de baixa renda. 16.482.5162-1.837 Fis. 500.000 ' 500.000 Projetos a Cargo da Companhia Estadual de 000 500.000 ! 500.000 Habitação Popular ------ -- -- - - - - - - - -
+27 .200 Secretaria do Trabalho e Ação Social - Entidades Supervisionadas 27 .204 Companhia Estadual de Habitação Popular Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital -.- Habitação 500.000 500.000' Habitação Urbana 500.000 500.000 Habitar Brasil/Projeto Mariz 500.000 500.000 Reduzir parcialmente o déficit habitacional da população de baixa renda. 16.482.5162-1.837 Fis. 500.000 ' 500.000 Projetos a Cargo da Companhia Estadual de 000 500.000 ! 500.000 Habitação Popular ------ -- -- - - - - - - - -
 
 TOTAL 500.000 500.000 Fiscal 500.000 • 500.000 -'-·
 
@@ -4919,7 +4875,9 @@ TOTAL: 19.825.000
 
 Programa de Trabalho R$1,00
 
-27.000 Secretaria do Trabalho e Ação Social 27.204 Companhia Estadual de Habitação Popular Especificação , Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+Recursos de Todas as Fontes e Transferências
+
+27.000 Secretaria do Trabalho e Ação Social 27.204 Companhia Estadual de Habitação Popular Especificação , Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Administração 60.000 60.000 Administração Geral 60.000 60.000 Apoio Administrativo 60.000 60.000 Promover ações de apoio governamental. 04.122.5001-2.142 Fis. 60.000 60.000 Formação do Patrimônio do Servidor Público 070 60.000 60.000
 
@@ -4935,7 +4893,7 @@ Secretaria do Planejamento - Gerência de Programação Orçamentária Núcleo C
 
 3('.;0
 
-27 .000 Secretaria do Trabalho e Ação Social 27.204 Companhia Estadual de Habitação Popular Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+27 .000 Secretaria do Trabalho e Ação Social 27.204 Companhia Estadual de Habitação Popular Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Habitar Brasil/Projeto Mariz 13.857.000 i 13.857.000 i
 
@@ -4961,7 +4919,7 @@ CÔ!JGO llSPB::IRCAÇÃO DllSDOBRAM ENTO FONTE CAT. B::ON.
 
 TOTAL: 50.000
 
-27 .000 Secretaria do Trabalho e Ação Social 27.901 Fundo Estadual da Cirança e do Adoelscente Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+27 .000 Secretaria do Trabalho e Ação Social 27.901 Fundo Estadual da Cirança e do Adoelscente Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Assistência Social 50.000 2.500' 43.700 3.800 Assistência à Criança e ao Adolescente 50.000 2.500. 43.700 3.800 Apoio Administrativo 50.000 2.500 43.700 3.800 Promover ações de apoio governamental. 08.243.5001-2.402 Seg. 50.000 2.500 43.700. 3.800 Apoio as Atividades do Fundo Estadual da 000 50.000 2.500 43.700 ' 3.800; Criança e do Adolescente
 
@@ -4981,7 +4939,7 @@ cóaoo ESPECIRCAÇÃO DESDOBRAMENTO FONTE CAT. ECON.
 
 TOTAL: 14.482.800
 
-27 .000 Secretaria do Trabalho e Ação Social 27.902 Fundo Estadual de Assistência Social Especificação Esf Fonte Total Pessoal e Juros e Outras Jnvestimentos Inversões Amortização Outras
+27 .000 Secretaria do Trabalho e Ação Social 27.902 Fundo Estadual de Assistência Social Especificação Esf Fonte Total Pessoal e Juros e Outras Jnvestimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Assistência Social 14.482.800 5.000 13.466.800 1.011.000 Assistência ao Idoso 315.000 315.000 Ação Continuada 315.000 315.000 Oferecer serviços de proteção ao núcleo familiar, visando o desenvolvimento social da comunidade de baixa renda. 08 .241.5188-2 .459 Seg. 315.000 315.000 Convivência Social do Idoso 000 25.000 25.000 \* Oferecer convívio social ao idoso (pessoa) = 058 290.000 290.000 5.000
 
@@ -4995,7 +4953,9 @@ Secretaria do Planejamento - Gerência de Programação Orçamentária Núcleo C
 
 Programa de Trabalho R$1,00
 
-27.000 Secretaria do Trabalho e Ação Social 27.902 Fundo Estadual de Assistência Social Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+Recursos de Todas as Fontes e Transferências
+
+27.000 Secretaria do Trabalho e Ação Social 27.902 Fundo Estadual de Assistência Social Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 08.243.5187-2.467 Seg. 2.430.000 2.430.000 Apoio Sócio-Educativo à Criança e ao 000 130.000 130.000 Adolescente 058 2.300.000 2.300.000 \* Atender crianças e adolescentes em regime de abrigo (pessoa) = 130 \* Assistir crianças e adolescentes em regime meio aberto (pessoa)= 3.91 o
 
@@ -5015,9 +4975,9 @@ Erradicação do Trabalho Infantil 4.865.000 5.000 4.860.000 Erradicar a explora
 
 Programa de Trabalho R$1,00
 
-28.000 Secretaria Extraordinária do Meio Ambiente, dos Recursos Hídricos e Minerais 28.101 Gabinete do Secretário Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+Recursos de Todas as Fontes e Transferências
 
-Sociais Divida Correntes Capital
+28.000 Secretaria Extraordinária do Meio Ambiente, dos Recursos Hídricos e Minerais 28.101 Gabinete do Secretário Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Divida Correntes Capital
 
 Administração 190.000 10.000 130.000 50.000 Administração Geral 30.000 30.000 Apoio Administrativo 30.000 ' 30.000 Promover ações de apoio governamental. 04.122.5001-2.133 Fis. 30.000 30.000 Reparos e Conservação de Veículos 001 30.000 30.000 • Conservar veiculas (un) = 5 Tecnologia da Informação 100.000 50.000' 50.000 Apoio Administrativo 100.000 50.000 50.000' Promover ações de apoio governamental. 04.126.5001-2.178 Fis. 100.000 50.000 50.000 Serviços de Informática e Geoprocessamento 001 100.000 50.000 50.000 • Implantar banco de dados básicos de irrigação (un) = 1 1
 
@@ -5029,7 +4989,7 @@ Secretaria do Plane1amento - Gerência de Programação Orçamentána Núcleo Ce
 
 361-
 
-28.000 Secretaria Extraordinária do Meio Ambiente, dos Recursos Hídricos e Minerais 28.101 Gabinete do Secretário Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de
+28.000 Secretaria Extraordinária do Meio Ambiente, dos Recursos Hídricos e Minerais 28.101 Gabinete do Secretário Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de Sociais Dívida Correntes Capital
 
 17 .511.5112-1.249 Seg. 600.000 • 300.000' 300.000 Instalação e Ampliação de Abastecimento 000 600.000 300.000 300.000, D' água • Beneficiar comunidades com obras hídricas (un) = 211
 
@@ -5041,9 +5001,9 @@ Secretaria do Planeiamento - Gerência de Programação Orçamentária Núcleo C
 
 Programa de Trabalho R$1,00
 
-28.000 Secretaria Extraordinária do Meio Ambiente, dos Recursos Hídricos e Minerais 28.101 Gabinete do Secretário Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+Recursos de Todas as Fontes e Transferências
 
-~
+28.000 Secretaria Extraordinária do Meio Ambiente, dos Recursos Hídricos e Minerais 28.101 Gabinete do Secretário Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital ~
 
 Ampliar e melhorar a oferta d'água no Estado da Paraíba. 18.544.5112-1.083 Fis. 35.000.000 35.000.000 Construção de Açudes 000 2.000.000 2.000.000.
 
@@ -5055,7 +5015,7 @@ Estudos e Projetos de Obras Hídricas 4.000.000 . 4.000.000 Desenvolver estudos 
 
 2{,g
 
-28.000 Secretaria Extraordinária do Meio Ambiente, dos Recursos Hidricos e Minerais 28.101 Gabinete do Secretário Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+28.000 Secretaria Extraordinária do Meio Ambiente, dos Recursos Hidricos e Minerais 28.101 Gabinete do Secretário Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Agricultura 25.140.000 40.000 1.050.000 24.050.000 Irrigação 25.140.000 40.000 1.050.000 24.050.000 Gestão de Recursos Hídricos 25.140.000 40.000 1.050.000 24.050.000 Ampliar e melhorar a oferta d'água no Estado da Paraíba. 20.607.5112-1.200 Fis. 1.100.000 400.000 700.000 Irrigação Pública 001 1.100.000 400.000 700.000 \* Irrigar áreas (ha) = 1.400 20.607.5112-1.304 Fis. 300.000 300.000 Conservação e Recuperação da 001 300.000 300.000 Infra-Estrutura de Áreas Irrigadas \* Irrigar áreas (ha) = 4.000 20.607.5112-2.389 Fis. 23.740.000 40.000 650.000 23.050.000 Apoio a Implantação, Operacionalização e 000 1.740.000 40.000 650.000 r 1.050.000 Manutenção de Projetos de Irrigação e 058 22.000.000 • 22.000.000 Drenagem de Uso Comum \* Beneficiar comunidades com obras hídricas (un) = 29
 
@@ -5067,7 +5027,7 @@ Secretaria do Planejamento ~ Gerência de Programação OrÇ<irnentãria Núcleo
 
 3'10
 
-28.200 Secretaria Extraordinária do Meio Ambiente, dos Recursos Hídricos e Minerais - Entidades Supervisionadas 28.201 Superintendência de Administração do Meio Ambiente --.- Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+28.200 Secretaria Extraordinária do Meio Ambiente, dos Recursos Hídricos e Minerais - Entidades Supervisionadas 28.201 Superintendência de Administração do Meio Ambiente --.- Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Administração 2.000 2.000 Administração Geral 2.000 2.000 Apoio Administrativo 2.000 2.000 Promover ações de apoio governamental. 04.122.5001-2.821 Fis. 2.000 2.000 Atividades a Cargo da Superintendência de 000 2.000 2.000 Administração do Meio Ambiente Previdência Social 15.000 15.000 . Previdência do Regime Estatutário 15.000 15.000 09.272.0000-7.821 Seg. 15.000 15.000 Operações Especiais a Cargo da 000 15.000 15.000 ' Superintendência de Administração do Meio Ambiente
 
@@ -5081,7 +5041,9 @@ Secretaria do Planejamento - GerênCJa de Programação Orçamentána Núcieo Ce
 
 Programa de Trabalho R$1,00
 
-28.200 Secretaria Extraordinária do Meio Ambiente, dos Recursos Hídricos e Minerais - Entidades Supervisionadas 28.201 Superintendência de Administração do Meio Ambiente Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+Recursos de Todas as Fontes e Transferências
+
+28.200 Secretaria Extraordinária do Meio Ambiente, dos Recursos Hídricos e Minerais - Entidades Supervisionadas 28.201 Superintendência de Administração do Meio Ambiente Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 18, 122.5001-2.821 Fis. 1.286.400 1.189.400 82.000 15.000 Atividades a Cargo da Superintendência de 000 1.286.400 1.189.400 82.000 , 15.000 Administração do Meio Ambiente
 
@@ -5097,7 +5059,7 @@ Secretaria do Plane1amento - Gerência de Programação Orçamentária Núcleo C
 
 31.2
 
-28.200 Secretaria Extraordinária do Meio Ambiente, dos Recursos Hídricos e Minerais - Entidades Supervisionadas 28.201 Superintendência de Administração do Meio Ambiente Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+28.200 Secretaria Extraordinária do Meio Ambiente, dos Recursos Hídricos e Minerais - Entidades Supervisionadas 28.201 Superintendência de Administração do Meio Ambiente Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 18.542.5097-1.821 Fis. 18.000 5.000 9.000 4.000 Projetos a Cargo da Superintendência de 000 18.000 5.000 9.000 4.000 Administração do Meio Ambiente
 
@@ -5115,7 +5077,7 @@ Seaetana do Plane1amento - Gerência de Programação Orçamentária Núcleo Cen
 
 3~3
 
-28.200 Secretaria Extraordinária do Meio Ambiente, dos Recursos Hídricos e Minerais - Entidades Supervisionadas 28.201 Superintendência de Administração do Meio Ambiente Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+28.200 Secretaria Extraordinária do Meio Ambiente, dos Recursos Hídricos e Minerais - Entidades Supervisionadas 28.201 Superintendência de Administração do Meio Ambiente Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 18.543.5100-1.821 Fis. 29.000 ! 25.000 i 4.000 Projetos a Cargo da Superintendência de 000 29.000 ; 25.000 4.000 Administração do Meio Ambiente
 
@@ -5135,9 +5097,9 @@ CÓIJGO ESPB:IACAÇÃO DESDOBRAMENTO FONTE CAT. S::O!l
 
 TOTAL: 3.025.400
 
-Programa de Trabalho R$1,00
+Programa de Trabalho R$1,00 Recursos de Todas as Fontes e Transferências
 
-28.000 Secretaria Extraordinária do Meio Ambiente, dos Recursos Hídricos e Minerais 28.201 Superintendência de Administração do Meio Ambiente Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos 1 Inversões Amortização Outras
+28.000 Secretaria Extraordinária do Meio Ambiente, dos Recursos Hídricos e Minerais 28.201 Superintendência de Administração do Meio Ambiente Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos 1 Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Administração 2.000 1 2.000 ' Administração Geral 2.000 2.000 Apoio Administrativo 2.000 2.000 Promover ações de apoio governamental. 04.122.5001-2.142 Fis. 2.000 2.000 Formação do Patrimônio do Servidor Público 000 2.000 2.000
 
@@ -5149,7 +5111,7 @@ Secretaria do PlaneJamento - Gerência de Programação Orçamentária Núcleo C
 
 3Jb
 
-28.000 Secretaria Extraordinária do Meio Ambiente, dos Recursos Hídricos e Minerais 28.201 Superintendência de Administração do Meio Ambiente Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+28.000 Secretaria Extraordinária do Meio Ambiente, dos Recursos Hídricos e Minerais 28.201 Superintendência de Administração do Meio Ambiente Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 18.122.5001-1.295 Fis. 45.000 45.000 Ampliação da Sede da Superintendência de 000 20.000 20.000 Administração do Meio Ambiente 058 20.000 20.000 \* Construir anexo (m 2) = 64 070 5.000 5.000 18.122.5001-2.134 Fis. 47.000 47.000 Encargos com Agua, Energia e Telefone 000 7.000 7.000 070 40.000 40.000 18.122.5001-2.135 Fis. 2.000 2.000 Encargos com a Previdência Social 000 1.000 1.000 070 1.000 1.000 18,122,5001-2.410 Fis. 1.483.400 1.219.400 224.000 40.000 Manutenção de Serviços Administrativos 000 1.278.400 1.188.400 75.000 15.000 070 205.000 31.000 149.000 . 25.000 Formação de Recursos Humanos 80.000 . 50.000 30.000 Apoio Administrativo 80.000 50.000 30.000 Promover ações de apoio governamental. 18.128.5001-2.030 Fis. 80.000 50.000 30.000 Capacitação de Recursos Humanos 082 80.000 50.000 30.000 • Realizar cursos (un) = 3 Preservação e Conservação Ambiental 201.000 30.000 92.000 79.000 Consciência Ecológica 46.000 17.000 23.000 6.000 Desenvolver a consciência ecológica e ambiental da coletividade.
 
@@ -5157,7 +5119,7 @@ Secretaria do Plane1amento - Gerência de Programação Orçamentária Núcieo C
 
 311-
 
-28.000 Secretaria Extraordinária do Meio Ambiente, dos Recursos Hidricos e Minerais 28.201 Superintendência de Administração do Meio Ambiente Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+28.000 Secretaria Extraordinária do Meio Ambiente, dos Recursos Hidricos e Minerais 28.201 Superintendência de Administração do Meio Ambiente Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 18.541.5098-2.155 Fis. 46.000 17.000 23.000 6.000 Educação Ambiental 000 10.000 2.000 5.000 3.000 • Promover cursos para capacitar professores 070 36.000 15.000 18.000 3.000 (un) = 25 • Realizar palestras em escolas (un) = 70 Desenvolvimento Florestal 155.000 13.000 69.000 73.000. Gerenciar os recursos florestais do Estado. 18.541.5100-1.383 Fis. 155.000 13.000 69.000 73.000 Unidades de Conservação Ambiental 000 36.000 2.000 13.000 21.000 \* Criar unidades de conservação ambiental (ha) = 058 99.000 3.000 46.000 50.000 1.056 070 20.000 8.000' 10.000 2.000 • Implantar viveiros florestais (un) = 1O • Implantar e administrar unidades de conservação ambien1al (ha) = 2.640
 
@@ -5167,7 +5129,7 @@ Controle Ambiental 278.000 73.000 ~ 142.000 63.000 Monitoramento Ambiental '
 
 3 7c
 
-28.000 Secretaria Extraordinária do Meio Ambiente, dos Recursos Hidricos e Minerais 28.201 Superintendência de Administração do Meio Ambiente Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+28.000 Secretaria Extraordinária do Meio Ambiente, dos Recursos Hidricos e Minerais 28.201 Superintendência de Administração do Meio Ambiente Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Levantar informações relativas ao meio ambiente. 1
 
@@ -5179,7 +5141,7 @@ Secretaria do Planejamento - Gerência de Programação Orçamentária Núcleo C
 
 37-9
 
-28.000 Secretaria Extraordinária do Meio Ambiente, dos Recursos Hídricos e Minerais 28.201 Superintendência de Administração do Meio Ambiente Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de
+28.000 Secretaria Extraordinária do Meio Ambiente, dos Recursos Hídricos e Minerais 28.201 Superintendência de Administração do Meio Ambiente Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de Sociais Dívida Correntes Capital
 
 18.542.5101-2. 154 Fis. 54.000 28.000 20.000 6.000 Controle da Poluição Ambiental 000 12000 3.000 6.000 3.000 • Cadastrar as empresas poluentes (un) = 5.000 070 42.000 25.000 14.000 3.000 • Fiscalizar as atividades industriais, comerciais, recreativas, agropecuárias, minerais e edificações (un) = 8.330 • Fiscalizar e controlar a poluição sonora (un) = 3.091
 
@@ -5195,7 +5157,9 @@ TOTAL 3.025400 1.416.400 1.227.000 382.000 Fiscal 3.010.400 1.401.400 1.227.000 
 
 Programa de Trabalho R$1,00
 
-28.200 Secretaria Extraordinária do Meio Ambiente, dos Recursos Hídricos e Minerais - Entidades Supervisionadas 28.202 Companhia de Desenvolvimento de Recursos Minerais da Paraíba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+Recursos de Todas as Fontes e Transferências
+
+28.200 Secretaria Extraordinária do Meio Ambiente, dos Recursos Hídricos e Minerais - Entidades Supervisionadas 28.202 Companhia de Desenvolvimento de Recursos Minerais da Paraíba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Administração 2.052.300 1.765.900 191.400 95.000 Administração Geral 2.001.100 1.759.500 161.600 80.000 Apoio Administrativo 2.001.100 1.759.500 161.600 80.000 Promover ações de apoio governamental. 04.122.5001-1.802 Fis. 30.000 30.000 Projetos a Cargo da Companhia de 000 30.000 30.000 Desenvolvimento de Recursos Minerais da Paraiba 04.122.5001-2.802 Fis. 1.971.100 1.759.500 161.600 50.000 Atividades a Cargo da Companhia de 000 1.971.100 1.759.500 161.600 50.000 Desenvolvimento de Recursos Minerais da Paraiba
 
@@ -5205,9 +5169,7 @@ Formação de Recursos Humanos 12.800 6.400 6.400 Apoio Administrativo 12.800 6.
 
 Secretamo do Planejamento - Gerência de Programação Orçamentária Núcleo Central de Informática - Sistema de Elaboração Orçamentária
 
-28.200 Secretaria Extraordinária do Meio Ambiente, dos Recursos Hídricos e Minerais - Entidades Supervisionadas 28.202 Companhia de Desenvolvimento de Recursos Minerais da Paraíba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
-
-Sociais Divida Correntes Capital
+28.200 Secretaria Extraordinária do Meio Ambiente, dos Recursos Hídricos e Minerais - Entidades Supervisionadas 28.202 Companhia de Desenvolvimento de Recursos Minerais da Paraíba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Divida Correntes Capital
 
 Recursos Hídricos 427.400 47.000 277.800 102.600 Utilização de Agua Subterrânea 427.400 47.000 277.800 102.600 Aumentar a capacidade de abastecimento d'água pelo aproveitamento dos aquíferos subterrâneos. 20.544.5198-1.802 Fis. 427.400 47.000 277.800 102.600 Projetos a Cargo da Companhia de 000 427.400 47.000 277.800 102.600 Desenvolvimento de Recursos Minerais da Paraíba
 
@@ -5221,9 +5183,7 @@ Secretaria do Planejamento • Gerência cie Programação Orçamentária Núcle
 
 3[0
 
-28.200 Secretaria Extraordinária do Meio Ambiente, dos Recursos Hídricos e Minerais - Entidades Supervisionadas 28.202 Companhia de Desenvolvimento de Recursos Minerais da Paraíba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
-
-Sociais Divida Correntes Capital
+28.200 Secretaria Extraordinária do Meio Ambiente, dos Recursos Hídricos e Minerais - Entidades Supervisionadas 28.202 Companhia de Desenvolvimento de Recursos Minerais da Paraíba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Divida Correntes Capital
 
 Balizar, apoiar e fomentar o aproveitamento econômico racional dos recursos gemológicos do Estado. 22.663.5195-1.802 Fis. 48.600 5.200 37.800 5.600 Projetos a Cargo da Companhia de 000 48.600 5.200 37.800 5.600 Desenvolvimento de Recursos Minerais da Paraíba
 
@@ -5237,7 +5197,7 @@ Secretaria do Plariejamento - Gerência de Programação Orçamentária Núcleo 
 
 3ç3
 
-28.200 Secretaria Extraordinária do Meio Ambiente, dos Recursos Hidricos e Minerais - Entidades Supervisionadas 28.202 Companhia de Desenvolvimento de Recursos Minerais da Paraiba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+28.200 Secretaria Extraordinária do Meio Ambiente, dos Recursos Hidricos e Minerais - Entidades Supervisionadas 28.202 Companhia de Desenvolvimento de Recursos Minerais da Paraiba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 22.663.5199-1.802 Fis. 55.000 11.000' 22.000 22.000 Projetos a Cargo da Companhia de 000 55.000 11.000 22.000 22.000 Desenvolvimento de Recursos Minerais da Paraiba
 
@@ -5259,7 +5219,9 @@ TOTAL: 11.012.500
 
 Programa de Trabalho R$1,00
 
-28.000 Secretaria Extraordinária do Meio Ambiente, dos Recursos Hídricos e Minerais 28.202 Companhia de Desenvolvimento de Recursos Minerais da Paraíba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+Recursos de Todas as Fontes e Transferências
+
+28.000 Secretaria Extraordinária do Meio Ambiente, dos Recursos Hídricos e Minerais 28.202 Companhia de Desenvolvimento de Recursos Minerais da Paraíba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Administração 2.591.200 2.184.100 212.100 195.000 Administração Geral 2.540.000 2.177.700 182.300 180.000 Apoio Administrativo 2.540.000 2.177.700 182.300 180.000 Promover ações de apoio governamental. 04. 122.5001-1.002 Fis. 130.000 130.000. Aquisição de Veiculas 000 30.000 30.000 \* Adquirir veículos (un) = 3 070 100.000 100.000
 
@@ -5275,7 +5237,9 @@ Secretaria do Plane1amento - Gerência de Programaçâo Orçamentária Núcleo C
 
 Programa de Trabalho R$1,00
 
-28.000 Secretaria Extraordinária do Meio Ambiente, dos Recursos Hídricos e Minerais 28.202 Companhia de Desenvolvimento de Recursos Minerais da Paraíba Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de
+Recursos de Todas as Fontes e Transferências
+
+28.000 Secretaria Extraordinária do Meio Ambiente, dos Recursos Hídricos e Minerais 28.202 Companhia de Desenvolvimento de Recursos Minerais da Paraíba Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de Sociais Dívida Correntes Capital
 
 Formação de Recursos Humanos 12.800 6.400 6.400 Apoio Administrativo 12.800 6.400 6.400 Promover ações de apoio governamental. 04.128.5001-2.030 Fis. 12.800 ' 6.400 6.400 Capacitação de Recursos Humanos 000 12.800 6.400 6.400 • Realizar cursos de aperfeiçamento (un} = 12 \* Treinamentos (pessoa)= 12 Agricultura 7.433.000 886.500 5.039.300 1.507.200 Recursos Hidricos 7.433.000 886.500 5.039.300 1.507.200 Utilização de Água Subterrânea 7.433.000 886.500 5.039.300 1.507.200 Aumentar a capacidade de abastecimento d'água pelo aproveitamento dos aquiferos subterrâneos. 20.544.5198-1.500 Fis. 7.433.000 886.500 5.039.300 1.507.200 Recuperação, Perfuração e Instalação de 000 427.400 47.000 277.800 102.600 Poços 082 4.958.300 543.100 3.425.800 989.400 • Perfurar, instalar e testar poços (un) = 250 083 2.047.300 296.400 1.335.700 415.200 Indústria 767.600 177.700 516.900 73.000 Planejamento e Orçamento 218.300 42.000 176.300 Gestão de Recursos Minerais 218.300 42.000 176.300 Aproveitar as riquezas minerais do Estado da Paraiba e suas potencialidades. 22.121.5111-2.287 Fis. 218.300 42.000 176.300 Supervisão e Coordenação da Gestão 000 218.300 42000 176.300 Mineral e Hidrica Subterrânea Mineração 549.300 135.700 340.600 73.000 Apoio à Pesquisa Mineral 209.500 62.700 138.400 8.400
 
@@ -5283,9 +5247,7 @@ Secretaria do Planejamento - Gerência de Programação Orçamentária Núcleo C
 
 3[7
 
-28.000 Secretaria Extraordinária do Meio Ambiente, dos Recursos Hidricos e Minerais 28.202 Companhia de Desenvolvimento de Recursos Minerais da Paraíba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
-
-Sociais Divida Correntes Capital
+28.000 Secretaria Extraordinária do Meio Ambiente, dos Recursos Hidricos e Minerais 28.202 Companhia de Desenvolvimento de Recursos Minerais da Paraíba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Divida Correntes Capital
 
 Contribuir para descoberta e viabilização do aproveitamento de jazidas minerais metálicas e não-metálicas. 22.663.5194-1.420 Fis. 209.500 62.700 138.400 8.400 Prospecção, Pesquisa e Aproveitamento de 000 106.400 22.500 75.500 8.400' Recursos Minerais 070 103.100 40.200 1 62.900
 
@@ -5299,9 +5261,7 @@ Secretaria do Plane1arnento - Gerência de Programação Orçamentána Núcleo C
 
 33?
 
-28.000 Secretaria Extraordinária do Meio Ambiente, dos Recursos Hídricos e Minerais 28.202 Companhia de Desenvolvimento de Recursos Minerais da Paraíba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
-
-Sociais Divida Correntes Capital
+28.000 Secretaria Extraordinária do Meio Ambiente, dos Recursos Hídricos e Minerais 28.202 Companhia de Desenvolvimento de Recursos Minerais da Paraíba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Divida Correntes Capital
 
 22.663.5197 -1.421 Fis. 54.300 27.200 19.900 7.200 Sistema Informatizado de Gestão do Setor 000 34.000 10.000 16.800 7.200 Mineral 070 20.300 17.200 3.100 • Implantar banco de dados (un) = 1 Rochas Ornamentais 55.000 11.000 22.000 22.000 Pesquisar e viabilizar o aproveitamento econômico de jazidas de granitos e rochas afins. 22.663.5199-1.501 Fis. 55.000 11.000 22.000 22.000 Avaliação dos Granitos Sucuru e Picuí 000 55.000 11.000 22.000 22.000 \* Avaliar jazidas minerais (un) = 3 • Produzir blocos de granito (m = 1.500 3 )
 
@@ -5313,7 +5273,7 @@ TOTAL 11.012.500 3.248.300 5.989.000 1.775.200 Fiscal ,\_\_\_ 11.012.500 3.248.3
 
 3s''3 Secretaria do Planejamento - Gerência de Programação Orçamentária Núcleo Central de lnformatlca - Sistema de Elaboração Orçamentária
 
-29.000 Secretaria Extraordinária de Comunicação Institucional 29. 101 Gabinete do Secretário Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+29.000 Secretaria Extraordinária de Comunicação Institucional 29. 101 Gabinete do Secretário Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Comunicações 5 368.000 60.000 5.243.000 65.000 Administração Geral 125.000 15.000 85.000 25.000 Apoio Administrativo 125.000 15.000 85.000 25.000 Promover ações de apoio governamental. 24.122.5001-2. 133 Fis. 25.000 25.000 Reparos e Conservação de Veículos 000 25.000 25.000 \* Conservar veículos (un) = 1
 
@@ -5327,7 +5287,7 @@ Secretana do Planejamento - Gerência de Programaçao Orçamentária Núcleo Cen
 
 ;;i":J
 
-29.000 Secretaria Extraordinária de Comunicação Institucional 29.101 Gabinete do Secretário Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+29.000 Secretaria Extraordinária de Comunicação Institucional 29.101 Gabinete do Secretário Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Divulgar através da imprensa falada, escrita e televisada as politicas e ações governamentais. 24.131.5184-2.151 Fis. 5.087.000 30.000 5.032.000 25.000 Divulgação das Ações do Governo 000 87.000 30.000 32.000 25.000 001 5.000.000 5.000.000
 
@@ -5337,7 +5297,7 @@ TOTAL 5.368.000 60.000 5.243.000 65.000 Fiscal 5.368.000 60.000 5.243.000 65.000
 
 Secretaria do Plarieiamento - Gerênaa de Programação Orçamentána Núcleo Central de Informática - Sistema de Elaboração Orçamentária
 
-29.200 Secretaria Extraordinária de Comunicação Institucional - Entidades Supervisionadas 29.202 A União Superintendência de Imprensa e Editora Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+29.200 Secretaria Extraordinária de Comunicação Institucional - Entidades Supervisionadas 29.202 A União Superintendência de Imprensa e Editora Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Comunicações 50000 50.000 Produção Industrial 50.000 50.000 Apoio Administrativo 50.000 50.000 Promover ações de apoio governamental. 24.662.5001-2.803 Fis. 50.000 50.000 Atividades a Cargo de A União 000 50.000 50.000 Superintendência de Imprensa e Editora
 
@@ -5357,7 +5317,7 @@ CÔIJGO e5PB:IRCAÇÃO Dl3SDOBRAM ENTO FONTE CAT. S::ON.
 
 TOTAL: 9.149.000
 
-29.000 Secretaria Extraordinária de Comunicação Institucional 29.202 A União Superintendência de Imprensa e Editora Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+29.000 Secretaria Extraordinária de Comunicação Institucional 29.202 A União Superintendência de Imprensa e Editora Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Comunicações 9.049.000 1.090.000 6.799.000 1.160.000 Administração Geral 200.000 200.000 Apoio Administrativo 200.000 200.000 Promover ações de apoio governamental. 24.122.5001-2.134 Fis. 200.000 200.00C Encargos com Água, Energia e Telefone 070 200.000 200.000
 
@@ -5367,7 +5327,7 @@ Secretaria do Planejamento • Gerêncta de Programação Orçamentária Núcleo
 
 3~~~~
 
-29.000 Secretaria Extraordinária de Comunicação Institucional 29.202 A União Superintendência de Imprensa e Editora Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões 1 Amortização Outras
+29.000 Secretaria Extraordinária de Comunicação Institucional 29.202 A União Superintendência de Imprensa e Editora Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões 1 Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Produção Industrial 2.140.000 90.000 1.500.000 550.000 Apoio Administrativo 2.140.000 90.000 1.500.000 550.000; Promover ações de apoio governamental. 24.662.5001-2. 179 Fis. 2.140.000 90.000 1.500.000 550.000 Operacao e Manutenção da Gráfica e Editora 000 50.000 50.000,
 
@@ -5379,7 +5339,9 @@ TOTAL 9.149.000 1.090.000 ' 6.899.000 1.160.000: Fiscal 9.149.000 1.090.000 6.89
 
 Programa de Trabalho R$1,00
 
-29.200 Secretaria Extraordinária de Comunicação Institucional - Entidades Supervisionadas 29.203 Rádio Tabajara - Superintendência de Radiodifusão Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de
+Recursos de Todas as Fontes e Transferências
+
+29.200 Secretaria Extraordinária de Comunicação Institucional - Entidades Supervisionadas 29.203 Rádio Tabajara - Superintendência de Radiodifusão Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de Sociais Dívida Correntes Capital
 
 Comunicações 239.900 122.200 77.000 40.700 Administração Geral 51.500 29.000 22.500 Apoio Administrativo 51.500 29.000 22.500 Promover ações de apoio governamental. 24.122.5001-1.825 Fis. 22.500 22.500 Projetos a Cargo da Rádio Tabajara - 000 22.500 22.500 Superintendência de Radiodifusão 24.122.5001-2.825 Fis. 29.000 29.000 Atividades a Cargo da Rádio Tabajara - 000 29.000 29.000 Superintendência de Radiodifusão Tecnologia da Informação 14.200 8.000 6.200 Apoio Administrativo 14.200 8.000 6.200 Promover ações de apoio governamental. 24.126.5001-2.825 Fis. 14.200 8.000 6.200 Atividades a Cargo da Rádio Tabajara - 000 14.200 8.000 6.200 Superintendência de Radiodifusão Promoção Comercial 174.200 122.200 40.000 12.000 Entretenimento, Cultura e Divulgação 174.200 122.200 40.000 12.000 Promover a cultura artística e divulgar assuntos de interesse da comunidade. 24.691.5143-2.825 Fis. 174.200 122.200 40.000 12.000 Atividades a Cargo da Rádio Tabajara - 000 174.200 122.200 40.000 12.000 Superintendência de Radiodifusão
 
@@ -5401,9 +5363,9 @@ TOTAL: 668.200
 
 Programa de Trabalho R$1,00
 
-29.000 Secretaria Extraordinária de Comunicação Institucional 29.203 Rádio Tabajara - Superintendência de Radiodifusão Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos ! Inversões Amortização Outras
+Recursos de Todas as Fontes e Transferências
 
-Sociais Divida Correntes Capital
+29.000 Secretaria Extraordinária de Comunicação Institucional 29.203 Rádio Tabajara - Superintendência de Radiodifusão Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos ! Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Divida Correntes Capital
 
 Administração 8.500 8.500 Administração Geral 8.500 8.500 Apoio Administrativo 8.500 8.500 Promover ações de apoio governamental. 04.122.5001-2.142 Fis. 8.500 8.500 Formação do Patrimônio do Servidor Público 070 8.500 8.500
 
@@ -5417,9 +5379,7 @@ Secretaria do PlaneJamento - Gerência de Programação Orçamentária Núcieo C
 
 lÇi ç cr- -
 
-29.000 Secretaria Extraordinária de Comunicação Institucional 29.203 Rádio Tabajara - Superintendência de Radiodifusão Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
-
-Sociais Divida Correntes Capital
+29.000 Secretaria Extraordinária de Comunicação Institucional 29.203 Rádio Tabajara - Superintendência de Radiodifusão Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Divida Correntes Capital
 
 24.126.5001-2.023 Fis. 44.000 18.000 26.000 Serviços de Processamento de Dados e 000 14.200 8.000 6.200 Informática 070 29.800 10.000 19.800 \* Adquirir computadores (un) = 8 \* Adquirir impressoras (un) = 3 Promoção Comercial 470.400 146.000 268.600 55.800 Entretenimento, Cultura e Divulgação 470.400 146.000 268.600 55.800 Promover a cultura artística e divulgar assuntos de interesse da comunidade. 24.691.5143-2.016 Fis. 470.400 146.000 268.600 55.800 Services de Radiodifusão 000 174.200 122.200 40.000 12.000 070 296.200 23.800 228.600 43.800 Encargos Especiais 44.000 44.000 Outros Encargos Especiais 44.000 44.000 28.846.0000-7.003 Fis. 44.000 44.000 Despesas de Exercicios Anteriores 070 44.000 44.000
 
@@ -5429,7 +5389,7 @@ Secretaria do Planeiarnento • Gerência de Programação Orçamentária Núcle
 
 ;:;:sic { \_, --
 
-30.000 Encargos Gerais do Estado 30. 101 Recursos Sob a Supervisão da Secretaria da Administração Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+30.000 Encargos Gerais do Estado 30. 101 Recursos Sob a Supervisão da Secretaria da Administração Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Administração 20.636.700 500.000 15.910.700 3.226.000 1.000.000 Administração Geral 20.636.700 500.000 15.910.700 3.226.000 1.000.000 Apoio Administrativo 20.636.700 500.000 15.910.700 3.226.000 1.000.000 Promover ações de apoio governamental. 04.122.5001-1.002 Fis. 3.000.000 3.000.000 Aquisição de Veiculas 001 3.000.000 3.000.000 \* Adquirir veiculas (un) = 115 04.122.5001-1.073 Fis. 1.000.000 1.000.000 Aquisição de Imóveis 001 1.000.000 1.000.000 \* Adquirir imóveis (un) = 1O 04. 122.5001-1.080 Fis. 18.000 18.000 Aquisição de Ferramentas e Acessórios 001 18.000 18.000
 
@@ -5439,7 +5399,7 @@ Secretaria do Planejamento - Gerêooa de Programação Orçamentária Núcleo Ce
 
 r-1 JO
 
-30.000 Encargos Gerais do Estado 30.101 Recursos Sob a Supervisão da Secretaria da Administração Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+30.000 Encargos Gerais do Estado 30.101 Recursos Sob a Supervisão da Secretaria da Administração Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 04.122.5001-2.134 Fis. 6.000.000 6.000.000 Encargos com Água. Energia e Telefone 000 2.000.000 2.000.000 001 4.000.000 4.000.000 04.122.5001-2.136 Fis. 34.000 26.000 8.000 Tombamento do Patrimônio 001 34.000 26.000 8.000 \* Tombar móveis (un) = 15.800 \* Tombar semoventes (un) = 1O \* Tombar imóveis (un) = 2.500 04.122.5001-2.137 Fis. 50.000 50.000 Seguros e Taxas de Imóveis e Veículos 000 50.000 50.000
 
@@ -5451,7 +5411,9 @@ Secretaria do Plane1amento - Gerência de Programação Orçamentária NUdeo Cen
 
 Programa de Trabalho R$1.00
 
-30.000 Encargos Gerais do Estado 30.101 Recursos Sob a Supervisão da Secretaria da Administração Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+Recursos de Todas as Fontes e Transferências
+
+30.000 Encargos Gerais do Estado 30.101 Recursos Sob a Supervisão da Secretaria da Administração Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 06.272.0000-7.005 Fis. 21.389.000 21.389.000 Encargos com Pessoal Reformado 000 21.389.000 21.389.000
 
@@ -5465,7 +5427,7 @@ Secretaria do Planejamento - Gerência de Programação Orçamentária NUcleo Ce
 
 /., O.b
 
-30.000 Encargos Gerais do Estado 30.101 Recursos Sob a Supervisão da Secretaria da Administração Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos · Inversões Amortização Outras
+30.000 Encargos Gerais do Estado 30.101 Recursos Sob a Supervisão da Secretaria da Administração Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos · Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 28.846.0000-7 .004 ! Fis. 500.000 500.000' Auxilio Funeral 001 500.000 500.000
 
@@ -5479,7 +5441,7 @@ TOTAL 271.199.700' 246.867.000 ' 20.106.700: 3.226.000 1.000.000 Fiscal 74.140.7
 
 Secretaria do Plane1arnento - Gerência de Programação Orçamentária Núcleo Central de lnforrnállCa - Sistema de Elaboração Orçamentária
 
-30.000 Encargos Gerais do Estado 30.102 Recursos Sob a Supervisão da Secretaria das Finanças Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de
+30.000 Encargos Gerais do Estado 30.102 Recursos Sob a Supervisão da Secretaria das Finanças Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de Sociais Dívida Correntes Capital
 
 Administração 2.400.000 2.400.000 Administração Geral 2.400.000 2.400.000 Apoio Administrativo 2.400.000 2.400.000 Promover ações de apoio governamental. 04.122.5001-2.142 Fis. 2.400.000 2.400.000 Formação do Patrimônio do Servidor Público 000 950.000 950.000 001 1.450.000 1.450.000 Educação 185.397.600 185.397.600 Ensino Fundamental 185.397.600 185.397.600 12.361.0000-7.012 Fis. 161.222.300 161.222.300 Transferências Financeiras ao FUNDEF - 000 65.926.100 65.926.100 Cota Estado 001 95.296.200 95.296.200 12.361.0000-7.023 Fis. 24.175.300 24.175.300 Transferências Financeiras ao FUNDEF - 000 24.175.300 24.175.300 Cota Municipios Encargos Especiais 293.931.250 60.670.900 162.193.650 10.000 1.100 51.054.500 1.100 Serviço da Divida Interna 130.542.600 60.366.300 50.154.500 28.843.0000-7.006 Fis. 130.542.600 60.366.300 50.154.500 Encargos e Amortização da Divida Interna 001 130.542.600 60.366.300 50.154.500
 
@@ -5493,9 +5455,11 @@ J.i ()/;
 
 Programa de Trabalho R$1,00
 
+Recursos de Todas as Fontes e Transferências
+
 30.000 Encargos Gerais do Estado 30.102 Recursos Sob a Supervisão da Secretaria das Finanças Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos :
 
-Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de
+Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de Sociais Dívida Correntes Capital
 
 1 1
 
@@ -5509,9 +5473,7 @@ TOTAL 481. 728.850 . 80.670.900 349.991.250 10.000 1.100 51.054.500 1.100 Fiscal
 
 Secretaria do Planeiamento - Gerência de Programação Orçamentãna Núcleo Central de Informática - Sistema de Elaboração Orçamentána
 
-31.000 Fundo de Desenvolvimento do Estado da Paraíba 31.101 Recursos Sob a Supervisão da Secretaria do Planejamento Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
-
-Sociais Divida Correntes Capital
+31.000 Fundo de Desenvolvimento do Estado da Paraíba 31.101 Recursos Sob a Supervisão da Secretaria do Planejamento Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Divida Correntes Capital
 
 Encargos Especiais 5.957.900 400.000 5.357.900 200.000 Outros Encargos Especiais 5.957.900 400.000 5.357.900 200.000 28.846.0000-7 .027 Fis. 5.957.900 400.000 5.357.900 200.000 Financiamentos de Projetos Especiais de 000 3.357.900 3.357.900 Desenvolvimento Econômico Social 001 2.600.000 400.000 2.000.000 200.000
 
@@ -5521,7 +5483,7 @@ fj Jb
 
 Secretaria do PlaneJamento - Gerência de Programação Orçamentária Núcleo Central de Informática - Sistema de Elaboração Orçamentária
 
-33.000 Projeto Cooperar 33.101 Projeto Cooperar Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+33.000 Projeto Cooperar 33.101 Projeto Cooperar Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Agricultura 27.591.500 685.000 1.713.800 25192.700 Administração Geral 2.663.200 685.000 1.713.800 264.400 Apoio Administrativo 2.663.200 685.000 1.713.800 264.400 Promover ações de apoio governamental. 20.122.5001-2.343 Fis. 2.663.200 685.000 1.713.800 264.400 Fortalecimento 1nstitucional 000 1.337.500 350.000 776.000 211.500 048 1.325.700 335.000 937.800 52.900 Assistência Comunitária 24.928.300 24.928.300 Combate à Pobreza Rural 24.928.300 24.928.300 Combater à pobreza rural no Estado. 20.244.5173-1.375 Fis. 7.695.000 7.695.000 Fundo Municipal de Apoio Comunitário 000 1.282.500 1.282.500 • Atender municípios (un) = 57 048 6.412.500 6.412.500 \* Beneficiar famílias (pessoa)= 7.600 \* Implantar projetos (un) = 190 20.244.5173-1.377 Fis. 17.233.300 17.233.300 Apoio Comunitário 000 2.872.200 2.872.200 \* Beneficiar familias (pessoa)= 17.040 048 14.361.100 14.361.100 \* Implantar projetos (un) = 426 \* Atender municípios (un) = 165 Encargos Especiais 19.400 19.400 Outros Encargos Especiais 19.400 19.400 28.846.0000-7.003 Fis. 19.400 19.400 Despesas de Exercícios Anteriores 000 19.400 19.400
 
@@ -5529,9 +5491,7 @@ TOTAL 27.610.900 685.000 1.733.200 25.192.700 Fiscal 27.610.900 685.000 1.733.20
 
 Secretaria do PlaneJamento - Gerência de Programação Orçamentária Nücleo Central de lnfomláltea - Sistema de Elaboração Orçamentária Í )1 ,J :+'
 
-34.000 Secretaria da Infra-Estrutura 34.101 Gabinete do Secretário Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
-
-Sociais Divida Correntes Capital
+34.000 Secretaria da Infra-Estrutura 34.101 Gabinete do Secretário Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Divida Correntes Capital
 
 Administração 302.300 . 45.000 237.300 20.000
 
@@ -5547,9 +5507,7 @@ Secretaria do Planejamento - Gerência de Programação Orçamentária Núcleo C
 
 34.000 Secretaria da Infra-Estrutura 34.101 Gabinete do Secretário 1 - - - ,
 
-Especificação Esf. ' Fonte Total ' Pessoal e Juros e Outras Investimentos Inversões 1 Amortização Outras
-
-Sociais Divida Correntes Capital
+Especificação Esf. ' Fonte Total ' Pessoal e Juros e Outras Investimentos Inversões 1 Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Divida Correntes Capital
 
 17.511.5038-1.290 Seg. 16.000.000 16.000.000 Infra-Estrutura de Obras Hídricas Rurais 000 1.000.000 ' 1.000.000 058 15.000.000 15.000.000
 
@@ -5577,9 +5535,7 @@ Secretaria do Planejamento - Gerência de Programação Orçamentária Núdeo Ce
 
 !, 10
 
-34.000 Secretaria da Infra-Estrutura 34.101 Gabinete do Secretário Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
-
-Sociais Dívida Correntes Caprtal
+34.000 Secretaria da Infra-Estrutura 34.101 Gabinete do Secretário Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Caprtal
 
 Infra-Estrutura de Transporte Hidroviário 660.000 660000' Aumentar a oferta de transporte em hidrovia. i
 
@@ -5593,9 +5549,9 @@ TOTAL 61.459.400 45.000 837.300 38.777.100 21.800.000 Fiscal 4.609.400 45.000 83
 
 Programa de Trabalho R$1,00
 
-34.000 Secretaria da Infra-Estrutura 34.102 Coordenadoria Estadual de Defesa Civil da Paraíba Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+Recursos de Todas as Fontes e Transferências
 
-Sociais Divida Correntes Capital
+34.000 Secretaria da Infra-Estrutura 34.102 Coordenadoria Estadual de Defesa Civil da Paraíba Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Divida Correntes Capital
 
 Assistência Social 43.919.000 84.000 i 43.835.000 Assistência Comunitária 43.919.000 84.000 1
 
@@ -5607,7 +5563,7 @@ l 1-;\_. ( V
 
 Secretaria do Planejamento - Gerência de Programação Orçamentár~ Núcleo Central de Informática - Sistema de Elaboração Orçamentária
 
-34.200 Secretaria da Infra-Estrutura - Entidades Supervisionadas 34.201 Departamento de Estradas de Rodagem Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+34.200 Secretaria da Infra-Estrutura - Entidades Supervisionadas 34.201 Departamento de Estradas de Rodagem Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Administração 718.100 718.100 Administração Geral 718.100 718.100 Apoio Administrativo 718.100 718.100 Promover ações de apoio governamental. 04.122.5001-2.819 Fis. 718.100 718.100 Atividades a Cargo do Departamento de 001 718.100 718.100 Estradas de Rodagem Previdência Social 3.980.000 3.980.000 Previdência do Regime Estatutário 3.980.000 3.980.000 09.272.0000-7.819 Seg. 3.980.000 3.980.000 Operações Especiais a Cargo do 001 3.980.000 3.980.000 Departamento de Estradas de Rodagem Transporte 52.783.500 8.517.000 1.674.500. 42.592.000 Administração Geral 10.241.000 8.488.000 1.593.000 160.000 Apoio Administrativo 10.241.000 8.488.000 1.593.000. 160.000
 
@@ -5617,7 +5573,7 @@ Secretaria do PlaneJamento - Gerência de Programação Orçamentária Núcleo C
 
 .1t 13
 
-34.200 Secretaria da Infra-Estrutura - Entidades Supervisionadas 34.201 Departamento de Estradas de Rodagem Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+34.200 Secretaria da Infra-Estrutura - Entidades Supervisionadas 34.201 Departamento de Estradas de Rodagem Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 26.126.5001-2.819 Fis. 32.000 10.00C 22.000 Atividades a Cargo do Departamento de 000 32.000 10.000 22.00C Estradas de Rodagem
 
@@ -5653,7 +5609,7 @@ CÓllGO ESPS::IRCAÇÃO DESDOBRAMENTO FONTE CAT. S::ON.
 
 TOTAL: 63.032.400
 
-34.000 Secretaria da Infra-Estrutura 34.201 Departamento de Estradas de Rodagem Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+34.000 Secretaria da Infra-Estrutura 34.201 Departamento de Estradas de Rodagem Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Administração 718.100 718100 Administração Geral 718.100 718100 Apoio Administrativo 718.100 718.100 Promover ações de apoio governamental. 04.122.5001-2.142 Fis. 718.100' 718.100 Formação do Patrimônio do Servidor Público 001 718.100 718100
 
@@ -5665,7 +5621,7 @@ Transporte 55.810.500 : 8.667.000 1 4.241.500 42.902.000 Administração Geral 1
 
 Secretaria do Planeiamento - Gerência de Programação Orçamentána Núcleo Central de lnfomiática - Sistema de Elaboração Orçamentária
 
-34.000 Secretaria da Infra-Estrutura 34.201 Departamento de Estradas de Rodagem Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+34.000 Secretaria da Infra-Estrutura 34.201 Departamento de Estradas de Rodagem Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 26.122.5001-2.134 Fis. 300.000 300.000 Encargos com Água, Energia e Telefone 001 200.000 200.000 070 100.000 100.000 26.122.5001-2.135 Fis. 46.000 . 46.000 Encargos com a Previdência Social 001 46.000 46.000 .
 
@@ -5679,7 +5635,7 @@ Secretaria do Plane1amento - Gerêncra de Programação Orçamentária Núcleo C
 
 ·'1 J ~
 
-34.000 Secretaria da Infra-Estrutura 34.201 Departamento de Estradas de Rodagem Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+34.000 Secretaria da Infra-Estrutura 34.201 Departamento de Estradas de Rodagem Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 26. 128.5001 ·2.409 Fis. 38.500 ' 12.000 26.500 Modernização Administrativa 000 38.500 12.000 26.500 \* Realizar seminários (un) = 5
 
@@ -5691,7 +5647,7 @@ Secretaria do Planejamento - Gerência de Programação Orçamentária Núcleo C
 
 li/~
 
-34.000 Secretaria da Infra-Estrutura 34.201 Departamento de Estradas de Rodagem Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+34.000 Secretaria da Infra-Estrutura 34.201 Departamento de Estradas de Rodagem Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 26.782.5072-1.130 Fis. 60.000 60.000 ! Construção e Ampliação de Residências 000 60.000 60.000 Rodoviárias \* Construir e ampliar residências (un) = 1
 
@@ -5705,7 +5661,7 @@ Secretaria do Plane1amento - Gerência de Programação Orçamentária Nüdeo Ce
 
 !-iJO
 
-34.000 Secretaria da Infra-Estrutura 34.201 Departamento de Estradas de Rodagem Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+34.000 Secretaria da Infra-Estrutura 34.201 Departamento de Estradas de Rodagem Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 26.782.5072-1.520 Fis. 50.000 i 1 50.000
 
@@ -5717,7 +5673,7 @@ TOTAL 63.032.400 12.647.000 5.733.400 44.452.000 200.000 Fiscal 59.052.400 8.667
 
 ~r ~ !. Secretana do Planejamento - Gerência de Programação Orçamentária Núcleo Central de Informática - Sistema de Elaboração Orçamentária
 
-34.200 Secretaria da Infra-Estrutura - Entidades Supervisionadas 34.202 Superintendência de Obras do Plano de Desenvolvimento do Estado Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+34.200 Secretaria da Infra-Estrutura - Entidades Supervisionadas 34.202 Superintendência de Obras do Plano de Desenvolvimento do Estado Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Administração 5.137.200 3.363.000 ' 1.109.200 665.000 Administração Geral 4.942.200 3 358.000 944.200 640.000 Apoio Administrativo 3.937.200 3.358.000 544.200' 35.000 Promover ações de apoio governamental. 04.122.5001-1.820 Fis. 45.000 20.000 25.000 Projetos a Cargo da Superintendência de 000 45.000 20.000 25.000 Obras do Plano de Desenvolvimento do Estado
 
@@ -5729,7 +5685,7 @@ Tecnologia da Informação 35.000 10.000 25.000 Apoio Administrativo 35.000 10.0
 
 Formação de Recursos Humanos 10.000 5.000 5.000 Secretaria do Planejamento - Gerência de Programação Orçamentária Núcieo Central de !nfonnática - Sistema de Elaboração Orçamentána
 
-34.200 Secretaria da Infra-Estrutura - Entidades Supervisionadas 34.202 Superintendência de Obras do Plano de Desenvolvimento do Estado Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+34.200 Secretaria da Infra-Estrutura - Entidades Supervisionadas 34.202 Superintendência de Obras do Plano de Desenvolvimento do Estado Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Apoio Administrativo 10.000 5.000' 5.000 Promover ações de apoio governamental. 04. 128.5001-2.820 Fis. 10.000 . 5.000 5.000 Atividades a Cargo da Superintendência de 000 10.000 5.000 5.000 Obras do Plano de Desenvolvimento do Estado
 
@@ -5745,7 +5701,9 @@ Secretaria do PlaneJamento - Gerência de Programação Orçamentária Núcleo C
 
 Programa de Trabalho R$1,00
 
-34.200 Secretaria da Infra-Estrutura - Entidades Supervisionadas 34.202 Superintendência de Obras do Plano de Desenvolvimento do Estado Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de
+Recursos de Todas as Fontes e Transferências
+
+34.200 Secretaria da Infra-Estrutura - Entidades Supervisionadas 34.202 Superintendência de Obras do Plano de Desenvolvimento do Estado Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de Sociais Dívida Correntes Capital
 
 10.302.5036-1.820 Seg. 50.000 50.000 Projetos a Cargo da Superintendência de 001 50.000 50.00C Obras do Plano de Desenvolvimento do Estado
 
@@ -5761,7 +5719,7 @@ Secretaria do Plane1amento - Gerência de Programação Orçamentária Núcleo C
 
 34.200 Secretaria da Infra-Estrutura - Entidades Supervisionadas 34.202 Superintendência de Obras do Plano de Desenvolvimento do Estado Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização
 
-Outras Encargos Encargos da Despesas Financeiras ' da Dívida Despesas de
+Outras Encargos Encargos da Despesas Financeiras ' da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Proporcionar melhores ccndições de trabalho e de atendimento aos usuários dos serviços públicos. 26. 782.5036-1.820 Fis. 200.000 200.000 Projetos a Cargo da Superintendência de 000 200.000 200.000' ' Obras do Plano de Desenvolvimento do ' Estado
 
@@ -5787,7 +5745,7 @@ CÓCIGO ESPS::IACAÇÃO DESDOBRAMENTO FONTE CAT. S::ON.
 
 TOTAL: 35.648.200
 
-34.000 Secretaria da Infra-Estrutura 34.202 Superintendência de Obras do Plano de Desenvolvimento do Estado Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+34.000 Secretaria da Infra-Estrutura 34.202 Superintendência de Obras do Plano de Desenvolvimento do Estado Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Administração 5.334.500 3.373.000 1.224.500 737.000 Administração Geral 5.087.200 3.358.000 1.017.200 712.000 Apoio Administrativo 4.082.200 ' 3.358.000 617.200 107.000 Promover ações de apoio governamental. 04.122.5001-1.002 Fis. 67.000 67.000 Aquisição de Veículos 000 25.000 25.000 \* Adquirir veículos (un) = 4 070 42.000 42.000
 
@@ -5803,7 +5761,7 @@ Administração 5.334.500 3.373.000 1.224.500 737.000 Administração Geral 5.08
 
 Secretaria do Planejamento - Gerência de Programação Orçamentária Núcleo Central de Informática - Sistema de Elaboração Orçamentária
 
-34.000 Secretaria da Infra-Estrutura 34.202 Superintendência de Obras do Plano de Desenvolvimento do Estado Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+34.000 Secretaria da Infra-Estrutura 34.202 Superintendência de Obras do Plano de Desenvolvimento do Estado Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Edificações Públicas 1.005.000 400.000, 605.000 Proporcionar melhores condições de trabalho e de atendimento aos usuários dos serviços públicos, 04.122.5036-1,040 Fis. 600,000 600,000 Construção e Ampliação de Imóveis 001 600.000 600.000 \* Construir imóveis (un) = 30 \* Ampliar imóveis (un) = 30 04.122.5036-1.079 Fis. 150,000 150.000 Recuperação do Centro Administrativo 001 150.000 150.000 \* Recuperar o centro administrativo (un) = 04.122.5036-1.158 Fis. 255,000 250.000 5,000 Recuperação dos Palácios e Residência 001 255.000 , 250.000 5.000 Oficial \* Recuperar palácios (un) = 2 \* Recuperar residência oficial (un) = Tecnologia da Informação 35,000 10.000 25,000 Apoio Administrativo 35.000 10.000 25.000 Promover ações de apolo governamental. 04.126.5001-2.023 Fis. 35.000 10.000 25.000 Serviços de Processamento de Dados e 001 35,000 10.000 25.000 Informática \* Adquirir computadores (un) = 30 \* Adquirir impressoras (un) = 30 \* Adquirir componentes periféricos (un) = 20 Formação de Recursos Humanos 30.000 15.000 15.000 Apoio Administrativo 30.000 15.000 15.000
 
@@ -5819,7 +5777,7 @@ Secretaria do PlaneJamento - Gerência de Programaçao Orçamentâria NUcieo Cen
 
 ' AJ'
 
-34.000 Secretaria da Infra-Estrutura 34.202 Superintendência de Obras do Plano de Desenvolvimento do Estado Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de
+34.000 Secretaria da Infra-Estrutura 34.202 Superintendência de Obras do Plano de Desenvolvimento do Estado Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de Sociais Dívida Correntes Capital
 
 Cultura 30.000 30.000 Patrimônio Histórico, Artistice e Arqueológico 30.000 30.000 Edificações Públicas 30.000 30.000 Proporcionar melhores condições de trabalho e de atendimento aos usuários dos serviços públicos. 13.391.5036-1.011 Fis. 30.000 30.000 Construção de Museu 000 30 000 30.000 \* Construir museus (un) = 3
 
@@ -5833,7 +5791,7 @@ Secretaria do Planejamento - Gerência de Programação Orçamentária NUcieo Ce
 
 .i1] J
 
-34.000 Secretaria da Infra-Estrutura 34.202 Superintendência de Obras do Plano de Desenvolvimento do Estado Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de
+34.000 Secretaria da Infra-Estrutura 34.202 Superintendência de Obras do Plano de Desenvolvimento do Estado Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de Sociais Dívida Correntes Capital
 
 Proporcionar melhores condições de trabalho e de atendimento aos usuários dos serviços públicos. 26.782.5036-1.495 Fis. 200.000 200.000 Implantação do Terminal Rodoviário 000 200.000 200.000 Intermunicipal de Passageiros de João Pessoa • Implantar terminal rodoviário (un) = Desporto e Lazer 50.000 50.000 Lazer 50.000 50.000 Edificações Públicas 50.000 50.000 Proporcionar melhores condições de trabalho e de atendimento aos usuários dos serviços públicos. 27.813.5036-2.387 Fis. 50.000 ' 50.000 Recuperação de Estádios 001 50.000 ' 50.000 • Recuperar estádios (un) = 7 Encargos Especiais 27.213.700 24.874.800 2.288.900 50.000 Outros Encargos Especiais 27.213.700 24.874.800 2.288.900 50.000 28.846.0000-7.001 Fis. 24.838.900 24.838.900 Execução de Sentenças Judiciárias 000 126.800 126.800 • Precatórios (un) = 4 001 24.712.100 24.712.100
 
@@ -5843,7 +5801,7 @@ Secretaria do Plane1amento - Gerência de Programação Orçamentária Núcleo C
 
 / 1 ,7/
 
-34.000 Secretaria da Infra-Estrutura 34.202 Superintendência de Obras do Plano de Desenvolvimento do Estado Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+34.000 Secretaria da Infra-Estrutura 34.202 Superintendência de Obras do Plano de Desenvolvimento do Estado Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 28.846.0000-7.015 Fis. 50.000 50.000 Desapropriação e Indenizações de Imóveis 000 50.000 50.000 \* Desapropriar imóveis (un) = 13 \* Desapropriar áreas (ha) = 87
 
@@ -5851,7 +5809,7 @@ TOTAL 35.648.200 . 4.073.000 26.149.300 5.375.900 50.000 Fiscal 34.898.200 3.373
 
 1-' 7 .--; \_, •:'.) Secretar~ do Planejamento - Gerência de Programação Orçamentária Núcleo Central de lnfonnática - Sistema de Elaboração Orçamentána
 
-34.200 Secretaria da Infra-Estrutura - Entidades Supervisionadas 34.203 Companhia Docas da Paraíba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de
+34.200 Secretaria da Infra-Estrutura - Entidades Supervisionadas 34.203 Companhia Docas da Paraíba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de Sociais Dívida Correntes Capital
 
 Transporte 22.620.000 22.620.000 Transporte Hidroviário 22.620.000 22.620.000 Recuperação, Ampliação e Modernização do 22.620 000 22.620.000 Porto de Cabedelo Melhorar a operacionalização de cargas e descargas de navios. 26.784.5115-1.845 Fis. 22.620.000 22.620.000 Projetos a Cargo da Companhia Docas da 000 800.000 800.000 Paraíba 046 2.520.000 2.520.000 058 19.300.000 19.300.000 ---~-------
 
@@ -5873,7 +5831,7 @@ CÓllGO ESPB:IACAÇÃO DESDOBRAMENTO FONTE CAT. B:ON.
 
 TOTAL: 28.420.000
 
-34.000 Secretaria da Infra-Estrutura 34.203 Companhia Docas da Paraíba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+34.000 Secretaria da Infra-Estrutura 34.203 Companhia Docas da Paraíba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Administração 33.000 33.000 Administração Geral 33.000 33.000 Apoio Administrativo 33.000 33.000 Promover ações de apoio governamental. 04.122.5001-2.142 Fis. 33.000 33000 Formação do Patrimônio do Servidor Público 070 33.000 33.000
 
@@ -5891,7 +5849,7 @@ Secretaria do Planeiamento - Gerência de Programação Orçamentária Núcleo C
 
 .,··~?::
 
-34.000 Secretaria da Infra-Estrutura 34.203 Companhia Docas da Paraíba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+34.000 Secretaria da Infra-Estrutura 34.203 Companhia Docas da Paraíba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 26. 126.5001-2.023 Fis. 215.000 165.000 50.000 Serviços de Processamento de Dados e 070 215.000 165.000 50.000 Informática \* Adquirir computadores (un) = 10 \* Adquirir impressoras (un) = 5
 
@@ -5902,6 +5860,8 @@ Secretaria do Plane1amento - Gerência de Programação Orçamentária Núcleo C
 çi• ?0
 
 Programa de Trabalho R$1,00
+
+Recursos de Todas as Fontes e Transferências
 
 34.000 Secretaria da Infra-Estrutura 34.203 Companhia Docas da Paraíba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de Sociais Divida Correntes Capital
 
@@ -5933,7 +5893,7 @@ CÓIJGO 13SPS::IRCAÇÃO DESDOBRAMENTO FONTE CAT. S::ON.
 
 TOTAL: 42.730.600
 
-34.000 Secretaria da Infra-Estrutura 34.204 Companhia Paraibana de Gás Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+34.000 Secretaria da Infra-Estrutura 34.204 Companhia Paraibana de Gás Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Energia 42.730.600 42.730.600 Petróleo 42.730.600 42.730.600 Gas Natural como Alternativa Energética 42.730 600 42.730.600 Aumentar a oferta energética para fins industrial, residencial e automotivo. 25.753.5014-1.015 Fis. 1.030.600 1.030.600 Estudos de Mercado e Elaboração de 070 930.600 930.600 Projetos para Ampliação e Construção de 075 100.000 100.000 Gasodutos \* Estudar mercado (un) = 2 \* Elaborar projetos (un) = 4 25.753.5014-1.024 Fis. 35.900.000 35.900.000 Implantação de Gasodutos 070 35.000.000 35.000.000 \* Implantar gasodutos (un) = 3 075 900.000 900.000
 
@@ -5945,9 +5905,7 @@ TOTAL 42 730.600 42.730.600 Fiscal 42 730.600 42.730.600
 
 I; 19
 
-34.200 Secretaria da Infra-Estrutura - Entidades Supervisionadas 34.206 Companhia de Água e Esgotos do Estado da Paraiba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
-
-Sociais Divida Correntes Capital
+34.200 Secretaria da Infra-Estrutura - Entidades Supervisionadas 34.206 Companhia de Água e Esgotos do Estado da Paraiba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Divida Correntes Capital
 
 Saneamento 23.228.400 23.228.400 Saneamento Básico Urbano 23.228.400 23.228.400 Abastecimento D"Água 14.977.700 14.977.700 Universalizar os serviços de abastecimento de água da população urbana do Estado da Paraiba, 17.512.5042-1.836 Seg. 14.977.700 14.977.700 Projetos a Cargo da Companhia de Água e 000 500.000 500.000 Esgotos da Paraíba 058 11.700.000 11 .700.000 059 2.777.700 2.777.700 Esgotamento Sanitário 8.250.700 8.250.700 Atender com serviços de esgotamento sanitário uma maior parcela da população do Estado da Paraíba. 17.512.5043-1.836 Seg. 8.250.700 8.250.700 Projetos a Cargo da Companhia de Água e 000 1 .500.000 1.500.000 Esgotos da Paraíba 058 2.320.000 2.320.000 059 4.430.700 4.430.700
 
@@ -5967,7 +5925,7 @@ CÓCIGO BSPECIACAÇÃO DBSDOBRAMENTO FONTE CAT. B:ON.
 
 TOTAL: 191.569.800
 
-34.000 Secretaria da Infra-Estrutura 34.206 Companhia de Água e Esgotos do Estado da Paraiba Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+34.000 Secretaria da Infra-Estrutura 34.206 Companhia de Água e Esgotos do Estado da Paraiba Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Administração 783.000 783.000 Administração Geral 783.000 783.000 Apoio Administrativo 783.000 783.000 Promover ações de apoio governamental. 04.122.5001-2.142 Fis. 783.000 783.000 Formação do Patrimônio do Servidor Público 070 783.000 783.000
 
@@ -5981,7 +5939,7 @@ Secretaria do Planejamento - Gerência de Programação Orçamentária Núcleo C
 
 J;b
 
-34.000 Secretaria da Infra-Estrutura 34.206 Companhia de Água e Esgotos do Estado da Paraíba Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+34.000 Secretaria da Infra-Estrutura 34.206 Companhia de Água e Esgotos do Estado da Paraíba Especificação Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Abastecimento D'Água 26.039.600 26.039.600 Universalizar os seiviços de abastecimento de água da população urbana do Estado da Paraíba, 17.512.5042-1.218 Seg. 20.731.400 20.731.400 Construção e Ampliação de Sistemas de 000 500.000 500.000 Abastecimento D'água 058 11.700.000 11.700.000 • Beneficiar famílias (pessoa)= 74.450 059 2.777.700 2.777.700 070 20.000 20.000 073 5.533.700 • 5.533.700 083 200.000 200.000 17.512.5042-1.219 Seg. 5.308.200 5.308.200 Melhoria de Sistemas de Abastecimento 070 5.308.200 5.308.200 D'água
 
@@ -5995,7 +5953,9 @@ lr ·3
 
 Programa de Trabalho R$ 1.00
 
-34.000 Secretaria da Infra-Estrutura 34.206 Companhia de Água e Esgotos do Estado da Paraíba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+Recursos de Todas as Fontes e Transferências
+
+34.000 Secretaria da Infra-Estrutura 34.206 Companhia de Água e Esgotos do Estado da Paraíba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Outros Encargos Especiais 33.534.500 4.281.600' 25.605.600 3.647.300 28.846.0000-7 .003 Fis. 25.605.600 25.605.600 Despesas de Exercícios Anteriores 070 5.605.600 5.605.600 075 20.000.000 20.000.000 ! 28.846.0000-7.006 Fis. 7.928.900 4.281.600 3.647.300 Encargos e Amortização da Dívida Interna 070 7.928.900 4.281 6001 3.647.300
 
@@ -6005,7 +5965,7 @@ TOTAL 191.569.800 54.961.100 ' 4.281.600 66.510.200 62.169.600 3.647.300 Fiscal 
 
 Secretaria do Plane1amento - Gerência de Programação Orçamentária Núcieo Central de lnfonnát1ca Sistema de Elaboração Orçamentána
 
-39.000 Reserva de Contingência 39.000 Reserva de Contingência Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
+39.000 Reserva de Contingência 39.000 Reserva de Contingência Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 Reserva de Contingência 2.000.000 Reserva de Contingência 2.000.000 Reserva de Contingência 2.000 000 Suplementar projetos, atividades e operações especiais com dotações insuficientes na medida da execução da despesa, durante o exercício financeiro. 99.999.9999-9.999 Fis. 2.000.000 ; Reserva de Contingência 001 2.000.000 :
 

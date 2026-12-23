@@ -39,13 +39,11 @@ CAE/nvs
 
 **Art. 5º** - Aplica-se ao reajuste concedido por esta Lei, a determinação do Art. 3º § 4º da Lei Complementar nº 11, de 11 de setembro de 1991.
 
-**Art. 6º** - As despesas decorrentes da aplicaçao desta Lei correrao à conta das dotações próprias, consigna-
+**Art. 6º** - As despesas decorrentes da aplicaçao desta Lei correrao à conta das dotações próprias, consigna- das no Orçamento do Tribunal de Contas, ficando o Poder Execu- tivo autorizado a abrir, no corrente exercício financeiro, créditos suplementares de até Cr$ 150.000.000,00 (cento e cinquenta milhões de cruzeiros reais).
 
-tivo autorizado a abrir, no corrente exercício financeiro, créditos suplementares de até Cr$ 150.000.000,00 (cento e cinquenta milhões de cruzeiros reais).
+**Art. 7º** - Esta Lei entra em vigor na data de sua publicação, retroagindo seus efeitos a lº de outubro de 1993.
 
-**Art. 7º** - Esta Lei entra em vigor na data de sua publicação, retroagindo seus efeitos a lº de outubro de
-
-**Art. 8º** - Revogam-se as disposições em con-
+**Art. 8º** - Revogam-se as disposições em con- trário.
 
 PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 26 de novembro de 1993; 1052 da Proclamação da República.
 
@@ -53,13 +51,11 @@ PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 26 de novembro de 19
 
 **Art. 50** - Aplica-se ao reajuste concedido por esta Lei, a determina ção do Art. 30 § 40 da Lei Complemen - tar no 11, de 11 de setembro de 1991.
 
-**Art. 60** - As despesas decorrent es da aplicação desta Lei correrão à conta das dotações próprias,consign~
+**Art. 60** - As despesas decorrent es da aplicação desta Lei correrão à conta das dotações próprias,consign~ das no Orçamento do Tribunal de Contas, ficando o Poder Execu- tivo autorizado a abrir, no corrente exercício financeiro , créditos suplement ares de até Cr$ 150.000.0 00,00 (cento e cinquenta milhões de cruzeiros reais) .
 
-tivo autorizado a abrir, no corrente exercício financeiro , créditos suplement ares de até Cr$ 150.000.0 00,00 (cento e cinquenta milhões de cruzeiros reais) .
+**Art. 70** - Esta Lei entra em vigor na data de sua publicaçã o, retroagind o seus efeitos a 10 de outubro de 1993.
 
-**Art. 70** - Esta Lei entra em vigor na data de sua publicaçã o, retroagind o seus efeitos a 10 de outubro de
-
-Art. ao - Revogam-s e as disposiçõ es em con-
+Art. ao - Revogam-s e as disposiçõ es em con- trário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, de de 1993; 1050 da Proclamaç ão da República .
 

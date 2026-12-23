@@ -27,7 +27,7 @@ Art. 5°[...J
 
 II - REDE PUBLICA ESTADUAL DE ENSINO: conjunto de instituições que realizam atividades de ensino sob a coordenação da Secretaria de Estado da Educação e Desportos - SEED; (NR)
 
-**Art. 2o** O artigo 6o da Lei n° 892, de 25 de janeiro de 2013, passa a vigorar com a
+**Art. 2o** O artigo 6o da Lei n° 892, de 25 de janeiro de 2013, passa a vigorar com a seguinte redação:
 
 **Art. 6o** O quadro de pessoal da Secretaria de Estado da Educação e Desportos - SEED é constituído de servidores efetivos e de cargos comissionados. (NR)
 
@@ -59,7 +59,7 @@ V j
 
 **§6°** VETADO
 
-**Art. 6o** O artigo 15 da Lei n° 892, de 25 de janeiro de 2013, passa a vigorar com a
+**Art. 6o** O artigo 15 da Lei n° 892, de 25 de janeiro de 2013, passa a vigorar com a seguinte redação:
 
 **Art. 15.** O servidor titular do cargo de Professor de Educação Básica, previsto no Quadro 2, ANEXO I, desta Lei, no exercício dasfunções de magistério, previstas no art. 5o, inciso XIV, desta Lei, deverá optar por cumprir uma das seguintes jornadas de trabalho: (NR)
 
@@ -131,7 +131,7 @@ i-[...]
 
 II-adicionalde interiorização;
 
-**Art. 10.** O artigo 28 da Lei n° 892, de 25 de janeiro de 2013, passa a vigorar com a
+**Art. 10.** O artigo 28 da Lei n° 892, de 25 de janeiro de 2013, passa a vigorar com a seguinte redação:
 
 **Art. 28.** A Gratificação de Incentivo à Docência pelo Atendimento Educacional Especializado (GIDAE) corresponde a 30% (trintapor cento) do vencimento básico do profissional. fNR)
 
@@ -145,7 +145,7 @@ Praça do Centro Cívico s/n? - CEP: 69.301-380 -Boa Vista-RR - Brasil G(ortVft 
 
 **Art. 13.** VETADO
 
-**Art. 14.** O artigo 36 da Lei n° 892, de 25 de janeiro de 2013, passa a vigorar com a
+**Art. 14.** O artigo 36 da Lei n° 892, de 25 de janeiro de 2013, passa a vigorar com a seguinte redação:
 
 **Art. 36.** Fica assegurada a remuneração pelo exercício de cargo comissionado de direção, chefia ou assessoramento.(NR)
 
@@ -155,7 +155,7 @@ Praça do Centro Cívico s/n? - CEP: 69.301-380 -Boa Vista-RR - Brasil G(ortVft 
 
 **Parágrafo único.** Asférias do titular do cargo de professor em exercício nas unidades escolares serão concedidas em 2 (dois) períodos: (NR) /- aofinal doprimeiro semestre letivo, pelo período de 15 (quinze) dias; e (NR) //- aofinal do segundo semestre letivo, pelo período de 30 (trinta) dias, de acordo com 0 calendário escolar anual, de forma a atender às necessidades pedagógicas e administrativas do estabelecimento de ensino. (NR)
 
-**Art. 16.** O artigo 41 da Lei n° 892, de 25 de janeiro de 2013, passa a vigorar com a
+**Art. 16.** O artigo 41 da Lei n° 892, de 25 de janeiro de 2013, passa a vigorar com a seguinte redação:
 
 **Art. 41.** O servidor titular do cargo de Professor de Educação Indígena, previsto no Quadro 2, Anexo II desta Lei, no exercício dafunção de docência, deverá optar por cumprir uma das seguintesjornadas de trabalho:(NR) 1 -jornada de trabalho de 25 (vinte e cinco) horas semanais, sendo: (NR)
 
@@ -235,11 +235,11 @@ Art.53[...] [...] §Io Farão jus à Gratificação de Incentivo à Docência (G
 
 // - adicional de interiorização
 
-**Art. 22.** O artigo 54 da Lei n° 892, de 25 de janeiro de 2013, passa a vigofãfcom a
+**Art. 22.** O artigo 54 da Lei n° 892, de 25 de janeiro de 2013, passa a vigofãfcom a seguinte redação:
 
 **Art. 54.** A Gratificação de Incentivo à Docência pelo Atendimento Educacional Especializado (GIDAE) corresponde a 30% (trinta por cento) do vencimento básico do profissional. (NR)
 
-**Art. 23.** O art 55 passa a vigorar acrescido de inciso VI e parágrafo único, com a
+**Art. 23.** O art 55 passa a vigorar acrescido de inciso VI e parágrafo único, com a seguinte redação:
 
 I-de 5% (cinco por cento), para acessopor estradas ao território etnoeducacional em que se encontram escolas nos municípios de Boa Vista Rural, Canta e Mucajaí;
 
@@ -257,7 +257,7 @@ VI- VETADO
 
 **Art. 60.** A Gratificação de Incentivo à Docência (GID) corresponde ao valor de RS 834,55 (oitocentos e trinta e quatro reais e cinqüenta e cinco centavos). (NR)
 
-**Art. 25.** O artigo 62 da Lei n° 892, de 25 de janeiro de 2013, passa a vigorar com a
+**Art. 25.** O artigo 62 da Lei n° 892, de 25 de janeiro de 2013, passa a vigorar com a seguinte redação:
 
 **Art. 62.** Fica assegurada a remuneração pelo exercício de cargo comissionado de direção, chefia ou assessoramento. (NR)
 
@@ -287,7 +287,7 @@ Praça do Centro Cívicos/n? - CEP: 69.301-380 -Boa Vista-RR- Brasil ®°^I5\*S 
 
 **Art. 30.** VETADO
 
-**Art. 31.** O artigo 102 da Lei n° 892, de 25 de janeiro de 2013, passa a vigorar com a
+**Art. 31.** O artigo 102 da Lei n° 892, de 25 de janeiro de 2013, passa a vigorar com a seguinte redação:
 
 **Art. 102.** O servidor da Educação Básica do Estado de Roraima poderáser cedido para terexercício em outro órgão ou entidade, nasseguintes hipóteses: (NR)
 
@@ -351,7 +351,7 @@ Magistério de Educação Indígena, constante do Quadro 3 do Anexo II desta Lei
 
 **Parágrafo único.** VETADO
 
-**Art. 38.** O artigo 114 da Lei n° 892, de 25 de janeiro de 2013, passa a vigorar com a
+**Art. 38.** O artigo 114 da Lei n° 892, de 25 de janeiro de 2013, passa a vigorar com a seguinte redação:
 
 **Art. 114.** Os atuais ocupantes dos cargos de Orientador Educacional e Supervisor Escolar, integrantes do grupo ocupacional Administração e Planejamento Escolar (APE) do Plano de Cargos e Salários dos Servidores Públicos Efetivos do Quadro Geral de Pessoal do Poder Executivo, da Lei n° 392, de 2003, passam a integrar os Quadros 3 e 4 do Anexo Vdesta Lei, ficando assegurados os seus direitos e vantagens.
 
@@ -359,7 +359,7 @@ Magistério de Educação Indígena, constante do Quadro 3 do Anexo II desta Lei
 
 **§2°** Aos servidores ocupantes dos cargos previstos no caput deste artigo serão asseguradas as progressões horizontais e verticais, conforme o Quadro 3 do Anexo I desta Lei. (AC)
 
-**Art. 39.** O artigo 124 da Lei n° 892, de 25 de janeiro de 2013, passa a vigorar com a
+**Art. 39.** O artigo 124 da Lei n° 892, de 25 de janeiro de 2013, passa a vigorar com a seguinte redação:
 
 **Art. 124.** [...]
 
@@ -379,7 +379,7 @@ II - Seção II:Do Afastamento para Exercício de Mandato Eletivo, compreendendo
 
 III - Seção III: Do Afastamento para Estudo ou Missão no Exterior, compreendendo o artigo 102-B.
 
-**Art. 41.** O artigo 118 da Lei n° 892, de 25 de janeiro de 2013, passa a vigorar com a
+**Art. 41.** O artigo 118 da Lei n° 892, de 25 de janeiro de 2013, passa a vigorar com a seguinte redação:
 
 **Art. 118.** [...]
 

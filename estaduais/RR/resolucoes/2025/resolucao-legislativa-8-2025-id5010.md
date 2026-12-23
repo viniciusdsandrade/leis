@@ -29,13 +29,13 @@ A ASSEMBLEIA LEGISLATIVA DE ROjiAIMA faz saber que o IPlenário aprovou e eu, pr
 
 Art. I' Acrescenta o incisa 111ao art. 27 do Regimento Interno da Assembleia Legislativa de Roraima, que passaa vigorar com a seguinte redação:
 
-"Art. 27. Os titulares de quaisquer dos cargos da Mesa Diretora poderão, mediante requerimento do interessado, solicitar licença da respectiva função, pelos seguintesmotivos: [ 111- para exercer liderança ou vice-liderança do governo.
+"Art. 27. Os titulares de quaisquer dos cargos da Mesa Diretora poderão, mediante requerimento do interessado, solicitar licença da respectiva função, pelos seguintesmotivos: [ 111- para exercer liderança ou vice-liderança do governo. [. . .]" (NR)
 
 Art. 2' O $ 5' do art. 127 do Regimento Interno da Assembleia Legislativa de Roraima passaa vigorar com a seguinte redução:
 
 "Art. 127.[...]
 
-$ 5' Os líderes e vice-líderes do goveJrnonão poderão integral a Mesa Diretora, salvo nos casos em que estiverem licenciados i:lc suas funções no órgão diretivo desta Casa.
+$ 5' Os líderes e vice-líderes do goveJrnonão poderão integral a Mesa Diretora, salvo nos casos em que estiverem licenciados i:lc suas funções no órgão diretivo desta Casa. [. . .]" (NR)
 
 Art. 3' Altera a alínea "l" do inciso l do parágrafoúnico do artigo 207 do Regimento Intemo da Assembleia Legislativa de Roraima, que passaa vigorar com a seguinteredação:
 
@@ -49,7 +49,7 @@ Praça do Centro Cívico N9 202 - Bairro - Centro - Fone (95) 3623 - 1395 - Tele
 
 @ ASSZMBI.EiA l.EGisi,ATAVA DO ESTADO DE RORAIMA M .:'Í$ Eoraima
 
-1) sustaçãode ato do Poder Executivo que exorbite do poder regulamentar ou do!; limites de delegaçãolegislativa, proposta por comissão ou parlamentar.
+1) sustaçãode ato do Poder Executivo que exorbite do poder regulamentar ou do!; limites de delegaçãolegislativa, proposta por comissão ou parlamentar. [. . .]" (NR)
 
 Art. 4' Altera a vedaçãodo $ 1' do artigo 291 do RegimentoInterno da Assembleia Legislativa do Estado de Roraima, que passa a vigorar com a :;eguinte redação:
 

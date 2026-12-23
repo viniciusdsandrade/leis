@@ -37,9 +37,7 @@ Art. lo - Ficam criados, na Estrutura Organizac ional da Fundação de Saúde do
 
 Jovani Paulo Neto Secretário da Administr ação
 
-ANEXO I (Artigo lQ)
-
-CARGOS EM COMISSÃO CÕDIGO: FUSEP-CC
+ANEXO I (Artigo lQ) FUNDAÇÃO DE SAÚDE DO ESTADO DA PARAÍBA - FUSEP CARGOS EM COMISSÃO CÕDIGO: FUSEP-CC
 
 HOSPITAL DE DOENÇAS INFECTO-CONTAGIOSAS "DR. CLEMENTINO FRAGA"
 
@@ -49,9 +47,7 @@ QUANTIDADE D E N OMI N A Ç Ã O SÍMBOLO
 
 ~
 
-## ANEXO II
-
-CARGOS EM COMISSÃO CÕDIGO: FUSEP-CC
+ANEXO II FUNDAÇÃO DE SAÚDE DO ESTADO DA PARAÍBA - FUSEP CARGOS EM COMISSÃO CÕDIGO: FUSEP-CC
 
 HOSPITAL INFANTIL "ARLINDA MARQUES"
 
@@ -63,9 +59,7 @@ QUANTIDADE D E N O MI N A Ç Ã O SÍMBOLO
 
 ~
 
-## ANEXO III
-
-FUNÇÃO GRATIFICADA CÕDIGO: FUSEP-FC
+ANEXO III FUNDAÇÃO DE SAÚDE DO ESTADO DA PARAÍBA - FUSEP FUNÇÃO GRATIFICADA CÕDIGO: FUSEP-FC
 
 HOSPITAL DE DOENÇAS INFECTO-CONTAGIOSAS "DR. CLEMENTINO FRAGA"
 
@@ -73,9 +67,7 @@ QUANTIDADE D E N O M I N A Ç Ã O SÍMBOLO
 
 01 Secretário FC-3 \. , \D
 
-## ANEXO IV
-
-FUNÇÃO GRATIFICADA CÕDIGO: FUSEP-FC
+ANEXO IV FUNDAÇÃO DE SAÚDE DO ESTADO DA PARAÍBA - FUSEP FUNÇÃO GRATIFICADA CÕDIGO: FUSEP-FC
 
 HOSPITAL INFANTIL "ARLINDA MARQUES"
 
@@ -85,9 +77,7 @@ QUANTIDADE D E N O M I N A Ç Ã O SÍMBOLO
 
 -r
 
-## ANEXO V
-
-CARGOS EM COMISSÃO CÓDIGO: FUSEP-CC
+ANEXO V FUNDAÇÃO DE SAÚDE DO ESTADO DA PARAÍBA - FUSEP CARGOS EM COMISSÃO CÓDIGO: FUSEP-CC
 
 HOSPITAIS TIPO "E" (UNIDADES MISTAS)
 
@@ -99,9 +89,7 @@ QUANTIDADE D E N O M I N A Ç Ã O SÍMBOLO
 
 Localização: 1. Agua Branca; 2. Aguiar; 3. Araruna; 4. Boa Ventura; 5. Hospital e Maternidade "Severino Viriato" de Bom Sucesso; 6. Cubati; 7. Curral Velho; 8. Cruz do Espírito Santo; 9. FAgundes; 10. Frei Martinho; 11. Pilar; 12. Riacho dos Cavalos; 13. Santa Cruz; 14. São Miguel de Taipú; 15. Serra Redonda.
 
-## ANEXO VI
-
-CARGOS EM COMISSÃO CÓDIGO: FUSEP-CC H E MO C E N T R O
+ANEXO VI FUNDAÇÃO DE SAÚDE DO ESTADO DA PARAÍBA - FUSEP CARGOS EM COMISSÃO CÓDIGO: FUSEP-CC H E MO C E N T R O
 
 QUANTIDADE D E N O M I N A Ç Ã O SÍMBOLO
 
@@ -113,9 +101,7 @@ Conclusão: ANEXO VI
 
 01 Diretor da Divisão Administrativa do Departamento de CC-4 Administração 01 Diretor da Divisão de Informática e Estatística do CC-4 Departamento Técnico 01 Diretor da Divisão de Serviço Social e Comunicação CC-4 do Departamento Técnico 01 Chefe do Orçamento/Tesouraria da Divisão de Finanças CC-5 01 Chefe da Contabilidade da Divisão de Finanças CC-5 01 Chefe do Serviço de Sorologia da Divisão de Hemoterapia CC-5 01 Chefe do Serviço de Controle e Qualidade/Transfusão da CC-5 Divisão de Hemoterapia
 
-## ANEXO VII
-
-FUNÇÃO GRATIFICADA CÕDIGO: FUSEP-FC
+ANEXO VII FUNDAÇÃO DE SAÚDE DO ESTADO DA PARAÍBA - FUSEP FUNÇÃO GRATIFICADA CÕDIGO: FUSEP-FC
 
 H E M O C E N T R O
 

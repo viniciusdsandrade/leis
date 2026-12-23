@@ -37,7 +37,7 @@ IV — Ter diploma de conclusão de cur superior, em nível de graduação em qu
 
 III — Ter diploma de conclusão de cur o superior em nível de graduação em qualquer área de conhecimen o, por instituição devidamente reconhecida pelo MEC, para os cargo de AFTE; (NR)
 
-**Art. 3°** O artigo 2°, da Lei Complementar n° 008. de 30 de dezembro de 1994, passa
+**Art. 3°** O artigo 2°, da Lei Complementar n° 008. de 30 de dezembro de 1994, passa a vigorar com a seguinte redação:
 
 **Art. 2°** O grupo Tributação, Arrec dação e Fiscalização — TAF é composto dos seguintes cargos: (NR)
 
@@ -47,7 +47,7 @@ CEP: 69.300-000 — Boa Vista — Roraima — Brasil — ALE-1 R na internet: ww
 
 ASSFMEll FIA LEGSLATIVA
 
-**Art. 4°** O artigo 7°, da Lei Complementar n° 008, de 30 de dezembro de 1994, passa
+**Art. 4°** O artigo 7°, da Lei Complementar n° 008, de 30 de dezembro de 1994, passa a vigorar com a seguinte redação:
 
 **Art. 7°** É privativo de servidores do Grupo Tributação, Arrecadação e Fiscalização - TAF, o exercício das seguintes atribuições e atividades, nas áreas de tributação, fiscalização, arrecadação, dívida ativa, cadastro, informações econômico-fiscais e contencioso administrativo fiscal no âmbito da Secretaria de Estado da Fazenda, observado o disposto nos artigos 4° e 5°: (NR) 1 - cargos de direção e assessorame,to do Departamento da Receita,. (NR) II ao VI [..]
 

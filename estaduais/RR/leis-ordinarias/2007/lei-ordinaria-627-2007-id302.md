@@ -45,7 +45,7 @@ III - as contribuições, subvenções, auxílios, doações e legados de pessoa
 
 IV - as provenientes de aluguéis ou permissões de uso de espaços livres para terceiros\\ onde funcionem quaisquer órgãos da Defensoria Púbüca; V\ fcdr
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • BoaVista-RR - Brasil PABX 0\*\*(95) 3623-1410 • Fax: 0\*\*(95) 3623-2344/3623-9945
+Praça do Centro Cívico s/n° • CEP: 69.301-380 • BoaVista-RR - Brasil PABX 0\*\*(95) 3623-1410 • Fax: 0\*\*(95) 3623-2344/3623-9945 - 26/12/2007 09:13:48
 
 Pubíícatío rto Oiárto Oficiai
 
@@ -81,7 +81,7 @@ XIV - outras receitas eventuais que lhe forem expressamente atribuídos.
 
 § 2o Os recursos do FUNDPE-RR serão depositados em estabelecimento bancário oficial, em conta especial própria, com a denominação de Fundo Especial da Defensoria Pública do Estado de Roraima, e somente serão movimentados em conjunto, pelo Defensor Público-Geral do Estado e peto
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vtsta-RR - Brasfl PABX 0\*\*(95) 3623-1410 • Fax 0\*\*(95) 3623-2344/3623-9945
+Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vtsta-RR - Brasfl PABX 0\*\*(95) 3623-1410 • Fax 0\*\*(95) 3623-2344/3623-9945 - 26/12/2007 09:13:48
 
 Subdefensor Público-Geral, nos impedimentos do titular, e pelo Diretor de Planejamento, Orçamento e Finanças da Defensoria Púbüca do Estado.
 

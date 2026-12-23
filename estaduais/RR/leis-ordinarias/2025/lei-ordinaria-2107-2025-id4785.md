@@ -305,15 +305,17 @@ AUTORIA: Dep. Ângela Águida
 
 Emenda Nº 01
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
+CANCELAMENTO SUPLEMENTAÇÃO
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
 
-Reserva de Contingência 9999 Assistência Especializada em Saúde 2174
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Assistência Especializada em Saúde 2174
 
-5.8.99.99 1.500 0000 650.000,00 3.3.50.41 1.500 0000 650.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 650.000,00 3.3.50.41 1.500 0000 650.000,00
 
 TOTAL 650.000,00 TOTAL 650.000,00
 
@@ -321,27 +323,25 @@ META: Para atender o projeto de apoio e promoção da saúde de pessoas com defi
 
 Justificativa: Destinar recursos objetivando apoiar e desenvolver ações de promoção à saúde que visem o bem-estar de pessoas com deficiência e seus familiares, através de .Emenda Parlamentar Individual Impositiva de acordo com o previsto no art. 113, § 5º da Constituição do Estado de Roraima
 
-DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM
+Assinado digitalmente por FRANCISCO
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 21
-
-71764200Data: 2025.01.16 16:44:34-04'00'
+Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 21 Razão: Eu sou o autor deste documento Localização: 71764200Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Dep. Ângela Águida
 
 Emenda Nº 02
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.301.078
 
-Reserva de Contingência 9999 Fortalecimento da Atenção Primária à Saúde 2179
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Fortalecimento da Atenção Primária à Saúde 2179
 
-5.8.99.99 1.500 0000 950.000,00 3.3.50.41 1.500 0000 950.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 950.000,00 3.3.50.41 1.500 0000 950.000,00
 
 TOTAL 950.000,00 TOTAL 950.000,00
 
@@ -349,27 +349,25 @@ META: Suplementar recursos para promoção do “Projeto Sorriso Bonito”, dire
 
 Justificativa: Destinar recursos objetivando garantir ações de promoção, prevenção e recuperação de saúde bucal fundamental para a saúde geral e a qualidade de vida, através de .Emenda Parlamentar Individual Impositiva de acordo com o previsto no art. 113, § 5º da Constituição do Estado de Roraima
 
-DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM
+Assinado digitalmente por FRANCISCO
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 22
-
-71764200Data: 2025.01.16 16:44:34-04'00'
+Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 22 Razão: Eu sou o autor deste documento Localização: 71764200Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Dep. Ângela Águida
 
 Emenda Nº 03
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.301.078
 
-Reserva de Contingência 9999 Fortalecimento da Atenção Primária à Saúde 2179
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Fortalecimento da Atenção Primária à Saúde 2179
 
-5.8.99.99 1.500 0000 1.000.000,00 3.3.50.41 1.500 0000 1.000.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 1.000.000,00 3.3.50.41 1.500 0000 1.000.000,00
 
 TOTAL 1.000.000,00 TOTAL 1.000.000,00
 
@@ -377,7 +375,9 @@ META: Destinação de recurso para atender as ações desenvolvidas através do 
 
 Justificativa: Disponibilizar recursos visando a melhoria da oferta dos serviços de saúde de atendimento voltado à saúde da mulher, através de Emenda Parlamentar Individual : .Impositiva de acordo com o previsto no art. 113, § 5º da Constituição do Estado de Roraima
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
+
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
 Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 23
 
@@ -385,15 +385,15 @@ AUTORIA: Dep. Ângela Águida
 
 Emenda Nº 04
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.301.078
 
-Reserva de Contingência 9999 Fortalecimento da Atenção Primária à Saúde 2179
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Fortalecimento da Atenção Primária à Saúde 2179
 
-5.8.99.99 1.500 0000 162.106,05 3.3.50.41 1.500 0000 162.106,05
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 162.106,05 3.3.50.41 1.500 0000 162.106,05
 
 TOTAL 162.106,05 TOTAL 162.106,05
 
@@ -401,27 +401,25 @@ META: Suplementar recursos para reforma da Associação de Pais, Amigos e Famili
 
 Justificativa: Disponibilizar recursos visando ampliar o atendimento prestado pela AMARDOWNRR, através de Emenda Parlamentar Individual Impositiva de acordo com o previsto no .art. 113, § 5º da Constituição do Estado de Roraima
 
-DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM
+Assinado digitalmente por FRANCISCO
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 24
-
-71764200Data: 2025.01.16 16:44:34-04'00'
+Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 24 Razão: Eu sou o autor deste documento Localização: 71764200Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Dep. Ângela Águida
 
 Emenda Nº 05
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
 
-Reserva de Contingência 9999 Assistência Farmacêutica e Insumos Estratégicos 2251
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Assistência Farmacêutica e Insumos Estratégicos 2251
 
-5.8.99.99 1.500 0000 100.000,00 3.3.90.39 1.500 0000 100.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 100.000,00 3.3.90.39 1.500 0000 100.000,00
 
 TOTAL 100.000,00 TOTAL 100.000,00
 
@@ -429,27 +427,27 @@ META: Para atender despesas de custeio da Unidade de Oncologia de Roraima - UNAC
 
 Justificativa: Disponibilizar recursos objetivando dotar Unidade de Oncologia de Roraima - UNACON de infra-estrutura adequada para atender a demanda dos serviços da área de .oncologia, através de Emenda Parlamentar Individual Impositiva de acordo com o previsto no art. 113, § 5º da Constituição do Estado de Roraima
 
-DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM
+Assinado digitalmente por FRANCISCO
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 25
-
-71764200Data: 2025.01.16 16:44:34-04'00'
+Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 25 Razão: Eu sou o autor deste documento Localização: 71764200Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Dep. Ângela Águida
 
 Emenda Nº 06
 
-Reserva de Contingência 39 Secretaria de Estado da Infra-estrutura 21
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Infra-estrutura 21 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA:
 
 Reserva de Contingência 39.901 Secretaria de Estado da Infra-estrutura 21.101
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 15.451.043
 
-Reserva de Contingência 9999 Obras de Infraestrutura Urbanística 3536
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Obras de Infraestrutura Urbanística 3536
 
-5.8.99.99 1.500 0000 1.537.893,95 3.3.90.39 1.500 0000 1.537.893,95
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 1.537.893,95 3.3.90.39 1.500 0000 1.537.893,95
 
 TOTAL 1.537.893,95 TOTAL 1.537.893,95
 
@@ -457,7 +455,9 @@ META: .Serviço de limpeza e conservação no Distrito Industrial Governador Aqu
 
 Justificativa: Disponibilizar recursos para contribuir com a melhoria da Infraestrutura do Distrito Industrial, através de Emenda Parlamentar Individual Impositiva de acordo com o ..previsto no art. 113, § 5º da Constituição do Estado de Roraima
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
+
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
 Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 26
 
@@ -465,15 +465,17 @@ AUTORIA: Dep. Ângela Águida
 
 Emenda Nº 07
 
-Reserva de Contingência 39 Secretaria de Estado da Segurança Pública 19
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Corpo de Bombeiros Militar do Estado de Roraima 19.102
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Segurança Pública 19 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Corpo de Bombeiros Militar do Estado de Roraima 19.102
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 06.182.012
 
+TÍTULO (AÇÃO): TÍTULO (AÇÃO):
+
 Reserva de Contingência 9999 Prevenção e Combate a Sinistros 2050
 
-5.8.99.99 1.500 0000 60.000,00 4.4.90.52 1.500 0000 60.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 60.000,00 4.4.90.52 1.500 0000 60.000,00
 
 TOTAL 60.000,00 TOTAL 60.000,00
 
@@ -481,7 +483,9 @@ META: .Aquisição de cães de resgate para atender as ações desenvolvidas pel
 
 Justificativa: Disponibilizar recursos para dar suporte ações desenvolvidas pelo canil do Corpo de Bombeiros Militar do Estado de Roraima, através de Emenda Parlamentar Individual .Impositiva de acordo com o previsto no art. 113, § 5º da Constituição do Estado de Roraima
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
+
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
 Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 27
 
@@ -489,15 +493,15 @@ AUTORIA: Dep. Ângela Águida
 
 Emenda Nº 08
 
-Reserva de Contingência 39 Secretaria de Estado da Segurança Pública 19
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Polícia Militar do Estado de Roraima 19.103
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Segurança Pública 19 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Polícia Militar do Estado de Roraima 19.103
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 06.181.037
 
-Reserva de Contingência 9999 Policiamento Preventivo 2049
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Policiamento Preventivo 2049
 
-5.8.99.99 1.500 0000 400.000,00 3.3.40.41 1.500 0000 400.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 400.000,00 3.3.40.41 1.500 0000 400.000,00
 
 TOTAL 400.000,00 TOTAL 400.000,00
 
@@ -505,27 +509,25 @@ META: .Custeio das despesas com o curso de formação da 4ª turma de candidatos
 
 Justificativa: Disponibilizar recursos objetivando dotar a Guarda Municipal de Pacaraima de pessoal necessários para garantir mais segurança aos guardas municipais, em suas ações diárias, objetivado a proteção à população, bens, serviços e as instalações do Município de Pacaraima, através de Emenda Parlamentar Individual Impositiva, com .execução na modalidade de transferência com finalidade definida, de acordo com o previsto no art. 113-A, § 4º, Inciso II, da Constituição do Estado de Roraima
 
-DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM
+Assinado digitalmente por FRANCISCO
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 28
-
-71764200Data: 2025.01.16 16:44:34-04'00'
+Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 28 Razão: Eu sou o autor deste documento Localização: 71764200Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Dep. Ângela Águida
 
 Emenda Nº 09
 
-Reserva de Contingência 39 Secretaria de Estado de Planejamento e Orçamento 16
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado de Planejamento e Orçamento 16.101
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado de Planejamento e Orçamento 16 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado de Planejamento e Orçamento 16.101
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 04.122.010
 
-Reserva de Contingência 9999 Manutenção de Serviços Administrativos Gerais da SEPLAN 4310
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Manutenção de Serviços Administrativos Gerais da SEPLAN 4310
 
-5.8.99.99 1.500 0000 200.000,00 3.3.90.39 1.500 0000 200.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 200.000,00 3.3.90.39 1.500 0000 200.000,00
 
 TOTAL 200.000,00 TOTAL 200.000,00
 
@@ -533,7 +535,9 @@ META: Capacitação funcional dos servidores da Secretaria de Estado de Planejam
 
 Justificativa: Disponibilizar recursos objetivando a capacitação aos servidores, o que ocasiona eficiente satisfação do interesse público, bem como a agilidade e qualidade na atividade estatal, através de Emenda Parlamentar Individual Impositiva, através de Emenda Parlamentar Individual Impositiva, acordo com o previsto no art. 113, § 5º da .Constituição do Estado de Roraima
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
+
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
 Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 29
 
@@ -541,15 +545,15 @@ AUTORIA: Dep. Ângela Águida
 
 Emenda Nº 10
 
-Reserva de Contingência 39 Secretaria de Estado de Planejamento e Orçamento 16
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado de Planejamento e Orçamento 16.101
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado de Planejamento e Orçamento 16 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado de Planejamento e Orçamento 16.101
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 04.122.010
 
-Reserva de Contingência 9999 Manutenção de Serviços Administrativos Gerais da SEPLAN 4310
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Manutenção de Serviços Administrativos Gerais da SEPLAN 4310
 
-5.8.99.99 1.500 0000 170.000,00 3.3.90.39 1.500 0000 170.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 170.000,00 3.3.90.39 1.500 0000 170.000,00
 
 TOTAL 170.000,00 TOTAL 170.000,00
 
@@ -557,7 +561,9 @@ META: Para adimplemento relacionado ao Conselho Nacional de Secretários Estadua
 
 Justificativa: Disponibilizar recursos objetivando desenvolver políticas públicas mais eficientes, de modo a fomentar o diálogo e a troca de experiências entre os gestores estaduais de .planejamento no CONSEPLAN, através de Emenda Parlamentar Individual Impositiva de acordo com o previsto no art. 113, § 5º da Constituição do Estado de Roraima
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
+
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
 Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 30
 
@@ -565,15 +571,15 @@ AUTORIA: Dep. Ângela Águida
 
 Emenda Nº 11
 
-Reserva de Contingência 39 Secretaria de Estado da Agricultura, Desenvolvimento e Inovação 18
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Agência de Defesa Agropecuária do Estado de Roraima 18.302
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Agricultura, Desenvolvimento e Inovação 18 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Agência de Defesa Agropecuária do Estado de Roraima 18.302
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 20.609.033
 
-Reserva de Contingência 9999 Defesa Sanitária Animal 2381
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Defesa Sanitária Animal 2381
 
-5.8.99.99 1.500 0000 344.212,10 3.3.90.48 1.500 0000 344.212,10
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 344.212,10 3.3.90.48 1.500 0000 344.212,10
 
 TOTAL 344.212,10 TOTAL 344.212,10
 
@@ -581,27 +587,25 @@ META:Suplementar recursos para atender o “Projeto Social Sanitarista Mirim".
 
 Justificativa: Possibilitar a abordagem de temas relacionados à sanidade animal, vegetal, ambiental e segurança alimentar, objetivo fazer com que adquiram novos comportamentos, agindo como multiplicadores em seu ambiente familiar, através de Emenda Parlamentar Individual Impositiva de acordo com o previsto no art. 113, § 5º da Constituição .do Estado de Roraima
 
-DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM
+Assinado digitalmente por FRANCISCO
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 31
-
-71764200Data: 2025.01.16 16:44:34-04'00'
+Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 31 Razão: Eu sou o autor deste documento Localização: 71764200Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Dep. Ângela Águida
 
 Emenda Nº 12
 
-Reserva de Contingência 39 Secretaria de Estado de Infra-estrutura 21
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado da Infraestrutura 21.101
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado de Infra-estrutura 21 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado da Infraestrutura 21.101
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 04.451.043
 
-Reserva de Contingência 9999 Reforma de Prédios Públicos 2414
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Reforma de Prédios Públicos 2414
 
-5.8.99.99 1.500 0000 150.000,00 3.3.40.41 1.500 0000 150.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 150.000,00 3.3.40.41 1.500 0000 150.000,00
 
 TOTAL 150.000,00 TOTAL 150.000,00
 
@@ -609,157 +613,155 @@ META: .Reforma do clube de mães da Comunidade da Raposa, no município de Norma
 
 Justificativa: Disponibilizar recursos para com o objetivo de promover a oportunidade de qualificação e qualidade de vida das mulheres com ações de inclusão produtiva e geração de renda no município de Normandia, através de Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência com finalidade definida, de .acordo com o previsto no art. 113-A, § 4º, Inciso II, da Constituição do Estado de Roraima
 
-DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM
+Assinado digitalmente por FRANCISCO
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 32
-
-71764200Data: 2025.01.16 16:44:34-04'00'
+Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 32 Razão: Eu sou o autor deste documento Localização: 71764200Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Dep. Armando Neto \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_013
 
-Reserva de Contingência 39 Secretaria de Estado da Cultura e Turismo 34
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado da Cultura e Turismo 34.101
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Cultura e Turismo 34 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado da Cultura e Turismo 34.101
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 13.392.031
 
-Reserva de Contingência 9999 Fomento à Difusão Cultural 2425
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Fomento à Difusão Cultural 2425
 
-5.8.99.99 1.500 0000 2.862.106,05 3.3.90.39 1.500 0000 2.862.106,05
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 2.862.106,05 3.3.90.39 1.500 0000 2.862.106,05
 
 TOTAL 2.862.106,05 TOTAL 2.862.106,05
 
 META: .Fomento da difusão cultural por meio de promoção de eventos no Estado de Roraima
 
-Justificativa: Disponibilizar recursos objetivando a difusão cultural no Estado de Roraima, através da promoção de eventos realizados pela Secretaria de Estado da Cultura e Turismo, .através de Emenda Parlamentar Individual Impositiva de acordo com o previsto no art. 113, § 5º da Constituição do Estado de Roraima
+Justificativa: Disponibilizar recursos objetivando a difusão cultural no Estado de Roraima, através da promoção de eventos realizados pela Secretaria de Estado da Cultura e Turismo, .através de Emenda Parlamentar Individual Impositiva de acordo com o previsto no art. 113, § 5º da Constituição do Estado de Roraima Assinado digitalmente por FRANCISCO
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
 Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 33
 
 AUTORIA: Dep. Armando Neto \_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_\_014
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.301.078
 
-Reserva de Contingência 9999 Fortalecimento da Atenção Primária à Saúde 2179
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Fortalecimento da Atenção Primária à Saúde 2179
 
-5.8.99.99 1.500 0000 500.000,00 3.3.40.41 1.500 0000 500.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 500.000,00 3.3.40.41 1.500 0000 500.000,00
 
 TOTAL 500.000,00 TOTAL 500.000,00
 
 META: .Realização de atividades direcionadas à capacitação de profissionais na área de saúde por execução pela Prefeitura de Normandia
 
-Justificativa: Disponibilizar recursos objetivando a melhoria dos serviços de saúde prestados à população do município de Normandia, através de Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência com finalidade definida, de acordo com o previsto no art. 113-A, § 4º, Inciso II, da Constituição do Estado de .Roraima
+Justificativa: Disponibilizar recursos objetivando a melhoria dos serviços de saúde prestados à população do município de Normandia, através de Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência com finalidade definida, de acordo com o previsto no art. 113-A, § 4º, Inciso II, da Constituição do Estado de .Roraima Assinado digitalmente por FRANCISCO
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
 Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 34
 
 AUTORIA: Dep. Armando Neto \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_015
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.301.078
 
-Reserva de Contingência 9999 Fortalecimento da Atenção Primária à Saúde 2179
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Fortalecimento da Atenção Primária à Saúde 2179
 
-5.8.99.99 1.500 0000 400.000,00 3.3.40.41 1.500 0000 400.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 400.000,00 3.3.40.41 1.500 0000 400.000,00
 
 TOTAL 400.000,00 TOTAL 400.000,00
 
 META: .Aquisição de material de expediente para atendimento das Unidades Básicas de Saúde no município de Mucajaí
 
-Justificativa: Disponibilizar recursos objetivando a melhoria dos serviços de saúde prestados à população do município de Mucajaí, através de Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência com finalidade definida de acordo com o previsto no art. 113-A, § 4º, Inciso II da Constituição do Estado de .Roraima
+Justificativa: Disponibilizar recursos objetivando a melhoria dos serviços de saúde prestados à população do município de Mucajaí, através de Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência com finalidade definida de acordo com o previsto no art. 113-A, § 4º, Inciso II da Constituição do Estado de .Roraima Assinado digitalmente por FRANCISCO
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
 Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 35
 
 AUTORIA: Dep. Armando Neto \_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_\_016
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
 
-Reserva de Contingência 9999 Reforma de Unidades de Saúde 2370
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Reforma de Unidades de Saúde 2370
 
-5.8.99.99 1.500 0000 250.000,00 3.3.40.41 1.500 0000 250.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 250.000,00 3.3.40.41 1.500 0000 250.000,00
 
 TOTAL 250.000,00 TOTAL 250.000,00
 
 META: .Reforma de Unidade Básica de Saúde na Vila Nova Mucajaí no município de Mucajaí
 
-Justificativa: Disponibilizar recursos objetivando a melhoria dos serviços de saúde prestados à população do município de Mucajaí, através de Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência com finalidade definida de acordo com o previsto no art. 113-A, § 4º, inciso II da Constituição do Estado de .Roraima
+Justificativa: Disponibilizar recursos objetivando a melhoria dos serviços de saúde prestados à população do município de Mucajaí, através de Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência com finalidade definida de acordo com o previsto no art. 113-A, § 4º, inciso II da Constituição do Estado de .Roraima Assinado digitalmente por FRANCISCO
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
 Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 36
 
 AUTORIA: Dep. Armando Neto \_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_\_017
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
 
-Reserva de Contingência 9999 Reforma de Unidades de Saúde 2370
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Reforma de Unidades de Saúde 2370
 
-5.8.99.99 1.500 0000 250.000,00 3.3.40.41 1.500 0000 250.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 250.000,00 3.3.40.41 1.500 0000 250.000,00
 
 TOTAL 250.000,00 TOTAL 250.000,00
 
 META: .Reforma de Unidade Básica de Saúde na Vila Samaúma no município de Mucajaí
 
-Justificativa: Disponibilizar recursos objetivando a melhoria dos serviços de saúde prestados à população do município de Mucajaí, através de Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência com finalidade definida de acordo com o previsto no art. 113-A, § 4º, inciso II da Constituição do Estado de .Roraima
+Justificativa: Disponibilizar recursos objetivando a melhoria dos serviços de saúde prestados à população do município de Mucajaí, através de Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência com finalidade definida de acordo com o previsto no art. 113-A, § 4º, inciso II da Constituição do Estado de .Roraima Assinado digitalmente por FRANCISCO
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
 Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 37
 
 AUTORIA: Dep. Armando Neto \_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_\_018
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
 
-Reserva de Contingência 9999 Aparelhamento de Unidades de Saúde 3298
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Aparelhamento de Unidades de Saúde 3298
 
-5.8.99.99 1.500 0000 1.462.106,05 4.4.40.41 1.500 0000 1.462.106,05
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 1.462.106,05 4.4.40.41 1.500 0000 1.462.106,05
 
 TOTAL 1.462.106,05 TOTAL 1.462.106,05
 
 META:.Aquisição de equipamento médico-hospitalar para atender as Unidades de Saúde do município de Rorainópolis
 
-Justificativa: Disponibilizar recursos objetivando a melhoria dos serviços de saúde prestados à população do município Rorainópolis, através de Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência com finalidade definida de acordo com o previsto no art. 113-A, § 4º, inciso II da Constituição do Estado de .Roraima
+Justificativa: Disponibilizar recursos objetivando a melhoria dos serviços de saúde prestados à população do município Rorainópolis, através de Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência com finalidade definida de acordo com o previsto no art. 113-A, § 4º, inciso II da Constituição do Estado de .Roraima Assinado digitalmente por FRANCISCO
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
 Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 38
 
 AUTORIA: Dep. Aurelina Medeiros \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_019
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
 
-Reserva de Contingência 9999 Regulação em Saúde Integrada aos Serviços do SUS 2435
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Regulação em Saúde Integrada aos Serviços do SUS 2435
 
-5.8.99.99 1.500 0000 3.324.212,10 3.3.90.39 1.500 0000 3.324.212,10
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 3.324.212,10 3.3.90.39 1.500 0000 3.324.212,10
 
 TOTAL 3.324.212,10 TOTAL 3.324.212,10
 
@@ -767,155 +769,139 @@ META: ..Atender despesas de custeio com serviços de exames complementares de sa
 
 Justificativa: . Disponibilizar recursos visando contribuir com a oferta dos serviços de saúde prestados à população do Estado de Roraima, através de Emenda Parlamentar Individual .Impositiva, de acordo com o previsto no § 5º do art. 113, da Constituição do Estado de Roraima
 
-DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM
+Assinado digitalmente por FRANCISCO
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 39
-
-71764200Data: 2025.01.16 16:44:34-04'00'
+Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 39 Razão: Eu sou o autor deste documento Localização: 71764200Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Dep. Aurelina Medeiros \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_020
 
-Reserva de Contingência 39 Secretaria de Estado da Educação e Desporto 17
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado da Educação e Desporto 17.101
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Educação e Desporto 17 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado da Educação e Desporto 17.101
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 12.361.080
 
-Ampliação e Reforma da Rede Física de Unidades Reserva de Contingência 9999 3481 Educacionais - Ensino Fundamental
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Ampliação e Reforma da Rede Física de Unidades Reserva de Contingência 9999 3481 Educacionais - Ensino Fundamental
 
-5.8.99.99 1.500 0000 400.000,00 3.3.40.41 1.500 0000 400.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 400.000,00 3.3.40.41 1.500 0000 400.000,00
 
 TOTAL 400.000,00 TOTAL 400.000,00
 
 META: . .Revitalização de escolas no município de Mucajaí
 
-Justificativa: .Alocação de recursos objetivando a melhoria da infraestrutura física das unidades educacionais do município de Mucajaí, através de Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência com finalidade definida de acordo com o previsto no art. 113-A, § 4º, inciso II da Constituição do Estado de
+Justificativa: .Alocação de recursos objetivando a melhoria da infraestrutura física das unidades educacionais do município de Mucajaí, através de Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência com finalidade definida de acordo com o previsto no art. 113-A, § 4º, inciso II da Constituição do Estado de Assinado digitalmente por FRANCISCO
 
-..Roraima FRANCISCO DOS SANTOS SAMPAIO:68371764200
-
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+..Roraima FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
 Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 40
 
 AUTORIA: Dep. Aurelina Medeiros \_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_\_021
 
-Reserva de Contingência 39 Secretaria de Estado de Infra-estrtura 21
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado da Infraestrutura 21.101
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado de Infra-estrtura 21 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado da Infraestrutura 21.101
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 15.541.043
 
 Reserva de Contingência 9999 Obras de Infraestrutura Urbanística 3536
 
-5.8.99.99 1.500 0000 400.000,00 3.3.40.41 1.500 0000 400.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 400.000,00 3.3.40.41 1.500 0000 400.000,00
 
 TOTAL 400.000,00 TOTAL 400.000,00
 
 META: . .Recuperação de praça publica na Vila Central, município de Cantá
 
-Justificativa: .Disponibilizar recursos objetivando melhores condições de lazer para os desportistas e público em geral, com a melhoria da infraestrutura física, através de Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência com finalidade definida, de acordo com o previsto no art. 113-A, § 4º, inciso II da
+Justificativa: .Disponibilizar recursos objetivando melhores condições de lazer para os desportistas e público em geral, com a melhoria da infraestrutura física, através de Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência com finalidade definida, de acordo com o previsto no art. 113-A, § 4º, inciso II da Assinado digitalmente por FRANCISCO
 
-.Constituição do Estado de Roraima FRANCISCO DOS SANTOS SAMPAIO:68371764200
-
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+.Constituição do Estado de Roraima FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
 Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 41
 
 AUTORIA: Dep. Aurelina Medeiros \_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_\_\_022
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
 
 Reserva de Contingência 9999 Reforma de Unidades de Saúde 2370
 
-5.8.99.99 1.500 0000 200.000,00 4.4.40.41 1.500 0000 200.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 200.000,00 4.4.40.41 1.500 0000 200.000,00
 
 TOTAL 200.000,00 TOTAL 200.000,00
 
 META:.Complementação . de recursos da Construção de 01(uma) Unidade de Pronto Atendimento - UPA, na Vila Félix Pinto no município de Cantá .
 
-Justificativa: .Disponibilizar recursos visando contribuir com a oferta dos serviços de saúde prestados à população do município de Cantá, através de Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência com finalidade definida, de acordo com FRANCISCO o previsto no art. 113-A, § 4º, inciso II da Constituição do Estado de
+Justificativa: .Disponibilizar recursos visando contribuir com a oferta dos serviços de saúde prestados à população do município de Cantá, através de Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência com finalidade definida, de acordo com FRANCISCO o previsto no art. 113-A, § 4º, inciso II da Constituição do Estado de Assinado digitalmente por FRANCISCO DOS SANTOS SAMPAIO:68371764200
 
-DOS SANTOS SAMPAIO:68371764200
-
-.Roraima
-
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+.Roraima ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
 Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 42
 
 AUTORIA: Dep. Aurelina Medeiros \_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_\_023
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601 FUNCIONAL / PROGRAMÁTICA: FUNCIONAL / PROGRAMÁTICA: 99.999.099 10.302.078
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601 FUNCIONAL / PROGRAMÁTICA: FUNCIONAL / PROGRAMÁTICA: 99.999.099 10.302.078
 
-Assistência Farmacêutica e Insumos Reserva de Contingência 9999 2251 Estratégicos
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Assistência Farmacêutica e Insumos Reserva de Contingência 9999 2251 Estratégicos
 
-5.8.99.99 1.500 0000 300.000,00 3.3.40.41 1.500 0000 300.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 300.000,00 3.3.40.41 1.500 0000 300.000,00
 
 TOTAL 300.000,00 TOTAL 300.000,00
 
 META: . .Aquisição de medicamentos para atender as Unidades de Saúde no município de São Luiz do Anauá
 
-Justificativa: .Disponibilizar recursos objetivando a melhoria dos serviços de saúde prestados à população do município São Luiz do anauá, através de Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência com finalidade definida de acordo com o previsto no art. 113-A, § 4º, inciso II da Constituição do Estado de
+Justificativa: .Disponibilizar recursos objetivando a melhoria dos serviços de saúde prestados à população do município São Luiz do anauá, através de Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência com finalidade definida de acordo com o previsto no art. 113-A, § 4º, inciso II da Constituição do Estado de Assinado digitalmente por FRANCISCO
 
-.Roraima FRANCISCO DOS SANTOS SAMPAIO:68371764200
-
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+.Roraima FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
 Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 43
 
 AUTORIA: Dep. Aurelina Medeiros \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_024
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601 FUNCIONAL / PROGRAMÁTICA: FUNCIONAL / PROGRAMÁTICA: 99.999.099 10.302.078
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601 FUNCIONAL / PROGRAMÁTICA: FUNCIONAL / PROGRAMÁTICA: 99.999.099 10.302.078
 
-Assistência Farmacêutica e Insumos Reserva de Contingência 9999 2251 Estratégicos
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Assistência Farmacêutica e Insumos Reserva de Contingência 9999 2251 Estratégicos
 
-5.8.99.99 1.500 0000 300.000,00 3.3.40.41 1.500 0000 300.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 300.000,00 3.3.40.41 1.500 0000 300.000,00
 
 TOTAL 300.000,00 TOTAL 300.000,00
 
 META: . .Aquisição de insumos farmacêuticos para atender as Unidades de Saúde do município de Normandia
 
-Justificativa: .Disponibilizar recursos objetivando a melhoria dos serviços de saúde prestados à população do município Normandia, através de Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência com finalidade definida de acordo com o previsto no art. 113-A, § 4º, inciso II da Constituição do Estado de
+Justificativa: .Disponibilizar recursos objetivando a melhoria dos serviços de saúde prestados à população do município Normandia, através de Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência com finalidade definida de acordo com o previsto no art. 113-A, § 4º, inciso II da Constituição do Estado de Assinado digitalmente por FRANCISCO
 
-.Roraima FRANCISCO DOS SANTOS SAMPAIO:68371764200
-
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+.Roraima FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
 Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 44
 
 AUTORIA: Dep. Aurelina Medeiros \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_025
 
-Reserva de Contingência 39 Secretaria de Estado da Educação e Desporto 17
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado da Educação e Desporto 17.101
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Educação e Desporto 17 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado da Educação e Desporto 17.101
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 27.812.030
 
 Reserva de Contingência 9999 Apoio a Eventos Desportivos e de Laser Comunitário 2275
 
-5.8.99.99 1.500 0000 500.000,00 3.3.50.41 1.500 0000 500.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 500.000,00 3.3.50.41 1.500 0000 500.000,00
 
 TOTAL 500.000,00 TOTAL 500.000,00
 
 META: .Produção e promoção de eventos esportivos, através do Instituto Roraimense de Desenvolvimento Educacional, Social e Cultural - IRDESC - CNPJ: 12.453.628/0001-21
 
-Justificativa: .Disponibilizar recursos objetivando oportunizar aos desportistas a participação de eventos esportivos realizados pelo Instituto Roraimense de Desenvolvimento
+Justificativa: .Disponibilizar recursos objetivando oportunizar aos desportistas a participação de eventos esportivos realizados pelo Instituto Roraimense de Desenvolvimento Assinado digitalmente por FRANCISCO
 
 FRANCISCODOS SANTOS SAMPAIO:68371764200
 
-Educacional, Social e Cultural- IRDESC, através de Emenda Parlamentar Individual Impositiva, deDOS acordo com o previsto no art. 113, § 5º da Constituição do Estado de SANTOS
-
-RFB, OU=RFB e-CPF A3, OU=EM
+Educacional, Social e Cultural- IRDESC, através de Emenda Parlamentar Individual Impositiva, deDOS acordo com o previsto no art. 113, § 5º da Constituição do Estado de SANTOS ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU=
 
 .Roraima PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
@@ -923,109 +909,101 @@ Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54
 
 AUTORIA: Dep. Aurelina Medeiros \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_026
 
-Reserva de Contingência 39 Secretaria de Estado da Educação e Desporto 17
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado da Educação e Desporto 17.101
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Educação e Desporto 17 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado da Educação e Desporto 17.101
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 12.361.080
 
-Reserva de Contingência 9999 Manutenção e Fortalecimento do Ensino Fundamental 2194
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Manutenção e Fortalecimento do Ensino Fundamental 2194
 
-5.8.99.99 1.500 0000 300.000,00 3.3.40.41 1.500 0000 300.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 300.000,00 3.3.40.41 1.500 0000 300.000,00
 
 TOTAL 300.000,00 TOTAL 300.000,00
 
 META: . .Apoio as atividades de ensino no município de Caroebe
 
-Justificativa: .Disponibilizar recursos objetivando o fortalecimento das atividades de ensino das unidades educacionais do município de Caroebe, através de Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência com finalidade definida, de acordo com o previsto no art. 113-A, § 4º, inciso II da Constituição do ..Estado de Roraima FRANCISCO
-
-DOS SANTOS SAMPAIO:68371764200
-
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+Justificativa: .Disponibilizar recursos objetivando o fortalecimento das atividades de ensino das unidades educacionais do município de Caroebe, através de Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência com finalidade definida, de acordo com o previsto no art. 113-A, § 4º, inciso II da Constituição do ..Estado de Roraima FRANCISCO Assinado digitalmente por FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
 Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 46
 
 AUTORIA: Dep. Catarina Guerra \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_027
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
 
-Reserva de Contingência 9999 Assistência Farmacêutica e Insumos Estratégicos 2251
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Assistência Farmacêutica e Insumos Estratégicos 2251
 
-5.8.99.99 1.500 0000 1.431.053,03 3.3.40.41 1.500 0000 1.431.053,03
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 1.431.053,03 3.3.40.41 1.500 0000 1.431.053,03
 
 TOTAL 1.431.053,03 TOTAL 1.431.053,03
 
 META: .Aquisição . de medicamentos para atender as Unidades de Saúde no município de Pacaraima
 
-Disponibilizar recursos objetivando a melhoria dos serviços de saúde prestados à população do município de Pacaraima, através de Emenda Parlamentar Individual Justificativa: . Impositiva, com execução na modalidade de transferência com finalidade definida, de acordo com o previsto no art. 113-A, § 4º, Inciso II, da Constituição do Estado de .Roraima
+Disponibilizar recursos objetivando a melhoria dos serviços de saúde prestados à população do município de Pacaraima, através de Emenda Parlamentar Individual Justificativa: . Impositiva, com execução na modalidade de transferência com finalidade definida, de acordo com o previsto no art. 113-A, § 4º, Inciso II, da Constituição do Estado de .Roraima Assinado digitalmente por FRANCISCO
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
 Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 47
 
 AUTORIA: Dep. Catarina Guerra \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_028
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
 
-Reserva de Contingência 9999 Assistência Farmacêutica e Insumos Estratégicos 2251
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Assistência Farmacêutica e Insumos Estratégicos 2251
 
-5.8.99.99 1.500 0000 1.431.053,02 3.3.40.41 1.500 0000 1.431.053,02
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 1.431.053,02 3.3.40.41 1.500 0000 1.431.053,02
 
 TOTAL 1.431.053,02 TOTAL 1.431.053,02
 
 META: .Aquisição . de medicamentos para atender as Unidades de Saúde no município de Bonfim
 
-Justificativa: . Disponibilizar recursos objetivando a melhoria dos serviços de saúde prestados à população do município de Bonfim., através de Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência com finalidade definida, de acordo com o previsto no art. 113-A, § 4º, Inciso II, da Constituição do Estado de .Roraima
+Justificativa: . Disponibilizar recursos objetivando a melhoria dos serviços de saúde prestados à população do município de Bonfim., através de Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência com finalidade definida, de acordo com o previsto no art. 113-A, § 4º, Inciso II, da Constituição do Estado de .Roraima Assinado digitalmente por FRANCISCO
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
 Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 48
 
 AUTORIA: Dep. Catarina Guerra \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_029
 
-Reserva de Contingência 39 Secretaria de Estado de Infra-estrutura 21
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado da Infraestrutura 21.101
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado de Infra-estrutura 21 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado da Infraestrutura 21.101
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 15.451.043
 
-Reserva de Contingência 9999 Obras de Infraestrutura Urbanística 3536
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Obras de Infraestrutura Urbanística 3536
 
-5.8.99.99 1.500 0000 2.862.106,05 3.3.40.41 1.500 0000 2.862.106,05
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 2.862.106,05 3.3.40.41 1.500 0000 2.862.106,05
 
 TOTAL 2.862.106,05 TOTAL 2.862.106,05
 
 META: ..Contratação de empresa para serviço de limpeza urbana no município de Pacaraima .
 
-Justificativa: . Disponibilizar recursos objetivando a melhor qualidade de vida dos moradores da sede do município de Pacaraima, através de Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência com finalidade definida de acordo com o previsto no § 4º art. 113-A, inciso II da Constituição Estadual do Estado de .Roraima
+Justificativa: . Disponibilizar recursos objetivando a melhor qualidade de vida dos moradores da sede do município de Pacaraima, através de Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência com finalidade definida de acordo com o previsto no § 4º art. 113-A, inciso II da Constituição Estadual do Estado de .Roraima Assinado digitalmente por FRANCISCO
 
-DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
-
-Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 49
-
-71764200Data: 2025.01.16 16:44:34-04'00'
+Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 49 Razão: Eu sou o autor deste documento Localização: 71764200Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Dep. Chico Mozart \_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_\_030
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
 
 Reserva de Contingência 9999 Construção de Unidades de Saúde 3299
 
-5.8.99.99 1.500 0000 862.106,05 4.4.40.41 1.500 0000 862.106,05
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 862.106,05 4.4.40.41 1.500 0000 862.106,05
 
 TOTAL 862.106,05 TOTAL 862.106,05
 
@@ -1033,21 +1011,23 @@ META: Construção de UBS na comunidade Olho D’Agua no município de Normandia
 
 Justificativa: Disponibilizar recursos visando a melhoria da oferta dos serviços de saúde prestados à população do município de Normandia, através de Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência com finalidade definida, de acordo com o previsto no art. 113-A, § 4º, Inciso II, da Constituição do Estado de Roraima.
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
+
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
 Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 50
 
 AUTORIA: Dep. Chico Mozart \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_031
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.301.078
 
 Reserva de Contingência 9999 Fortalecimento da Atenção Primária à Saúde 2179
 
-5.8.99.99 1.500 0000 2.000.000,00 3.3.40.41 1.500 0000 2.000.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 2.000.000,00 3.3.40.41 1.500 0000 2.000.000,00
 
 TOTAL 2.000.000,00 TOTAL 2.000.000,00
 
@@ -1055,21 +1035,23 @@ META:.Aquisição de combustível para atender ações de saúde itinerante da S
 
 Justificativa: Disponibilizar recursos visando a melhoria da oferta dos serviços de saúde prestados à população do município de Rorainópolis, através de Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência com finalidade definida, de acordo com o previsto no art. 113-A, § 4º, Inciso II, da Constituição do .Estado de Roraima
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
+
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
 Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 51
 
 AUTORIA: Dep. Chico Mozart \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_032
 
-Reserva de Contingência 39 Secretaria de Estado da Cultura e Turismo 34
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado da Cultura e Turismo - SECULT 34.101
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Cultura e Turismo 34 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado da Cultura e Turismo - SECULT 34.101
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 13.392.031
 
-Reserva de Contingência 9999 Fomento à Difusão Cultural 2425
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Fomento à Difusão Cultural 2425
 
-5.8.99.99 1.500 0000 1.000.000,00 3.3.40.41 1.500 0000 1.000.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 1.000.000,00 3.3.40.41 1.500 0000 1.000.000,00
 
 TOTAL 1.000.000,00 TOTAL 1.000.000,00
 
@@ -1077,21 +1059,23 @@ META: .Recursos para atender projetos realizados pela Fundação Municipal de Ed
 
 Justificativa: Disponibilizar recursos objetivando Aplicação em projetos realizados pela FETEC, através de Emenda Parlamentar Individual Impositiva, através de Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência com finalidade definida, de acordo com o previsto no art. 113, § 5º, da Constituição do Estado de .Roraima
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
+
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
 Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 52
 
 AUTORIA: Dep. Chico Mozart \_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_\_033
 
-Reserva de Contingência 39 Secretaria de Estado da Educação e Desporto 17
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado da Educação e Desporto 17.101
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Educação e Desporto 17 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado da Educação e Desporto 17.101
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 12.361.080
 
 Reserva de Contingência 9999 Manutenção e Fortalecimento do Ensino Fundamental 2194
 
-5.8.99.99 1.500 0000 1.862.106,05 4.4.40.41 1.500 0000 1.862.106,05
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 1.862.106,05 4.4.40.41 1.500 0000 1.862.106,05
 
 TOTAL 1.862.106,05 TOTAL 1.862.106,05
 
@@ -1099,21 +1083,23 @@ META: Aquisição de prédio para atender ações desenvolvidas pela Secretaria 
 
 Justificativa: Disponibilizar recursos objetivando a prestação de serviços educacionais e administrativos em sede própria da Secretaria Municipal de Educação do município de Pacaraima, através de Emenda Parlamentar Individual Impositiva, através de Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência .com finalidade definida, de acordo com o previsto no art. 113-A, § 4º, Inciso II, da Constituição do Estado de Roraima
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
+
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
 Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 53
 
 AUTORIA: Dep. Coronel Chagas \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_034
 
-Reserva de Contingência 39 Secretaria de Estado da Fazenda 22
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Operações Especiais 22.102
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Fazenda 22 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Operações Especiais 22.102
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 28.845.061
 
 Reserva de Contingência 9999 Recursos de Transferências Especiais por Emenda Parlamentar 2495
 
-5.8.99.99 1.500 0000 1.150.000,00 4.4.40.41 1.500 0000 1.150.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 1.150.000,00 4.4.40.41 1.500 0000 1.150.000,00
 
 TOTAL 1.150.000,00 TOTAL 1.150.000,00
 
@@ -1121,63 +1107,63 @@ META:.Construção de praça e de campo de grama sintética na comunidade do Mos
 
 Justificativa: Disponibilizar recursos objetivando melhores condições de lazer para os desportistas e público em geral, com a melhoria da infraestrutura com a construção de Praça e de Campo de grama sintética, oferecendo maior conforto e qualidade de vida aos moradores, através de recursos orçamentários de Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência especial de acordo com o previsto no art. 113-A, inciso I c/c § 6º da Constituição Estadual do Estado de .Roraima Assinado digitalmente por FRANCISCO
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
 Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 54
 
 AUTORIA: Dep. Coronel Chagas \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_035
 
-Reserva de Contingência 39 Secretaria de Estado da Fazenda 22
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Operações Especiais 22.102
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Fazenda 22 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Operações Especiais 22.102
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 28.845.061
 
 Reserva de Contingência 9999 Recursos de Transferências Especiais por Emenda Parlamentar 2495
 
-5.8.99.99 1.500 0000 1.150.000,00 4.4.40.41 1.500 0000 1.150.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 1.150.000,00 4.4.40.41 1.500 0000 1.150.000,00
 
 TOTAL 1.150.000,00 TOTAL 1.150.000,00
 
 META: .Construção de praça e de campo de grama sintética na comunidade do Monoa no município de Bonfim . Justificativa: Disponibilizar recursos objetivando melhores condições de lazer para os desportistas e público em geral, com a melhoria da infraestrutura com a construção de Praça e de Campo de grama sintética, oferecendo maior conforto e qualidade de vida aos moradores, através de recursos orçamentários de Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência especial de acordo com o previsto no art. 113-A, inciso I c/c § 6º da Constituição Estadual do Estado de .Roraima Assinado digitalmente por FRANCISCO
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
 Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 55
 
 AUTORIA: Dep. Coronel Chagas \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_036
 
-Reserva de Contingência 39 Secretaria de Estado da Fazenda 22
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Operações Especiais 22.102
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Fazenda 22 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Operações Especiais 22.102
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 28.845.061
 
 Reserva de Contingência 9999 Recursos de Transferências Especiais por Emenda Parlamentar 2495
 
-5.8.99.99 1.500 0000 562.106,05 4.4.40.41 1.500 0000 562.106,05
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 562.106,05 4.4.40.41 1.500 0000 562.106,05
 
 TOTAL 562.106,05 TOTAL 562.106,05
 
 META:.Construção de malocão na comunidade São Domingo, no município de Bonfim
 
-Justificativa: Suplementar recursos, objetivando disponibilizar espaços físicos adequados com vistas ao apoio à eventos diversos demandados pela comunidade Cumaru, através de recursos orçamentários de Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência especial de acordo com o previsto no art. 113-A, .inciso I c/c § 6º da Constituição Estadual do Estado de Roraima
+Justificativa: Suplementar recursos, objetivando disponibilizar espaços físicos adequados com vistas ao apoio à eventos diversos demandados pela comunidade Cumaru, através de recursos orçamentários de Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência especial de acordo com o previsto no art. 113-A, .inciso I c/c § 6º da Constituição Estadual do Estado de Roraima Assinado digitalmente por FRANCISCO
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
 Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 56
 
 AUTORIA: Dep. Coronel Chagas \_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_\_037
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.845.079
 
-Recursos de Emendas Parlamentares na Modalidade Reserva de Contingência 9999 2499 Transferências Especiais Destinadas a Ações de Saúde
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Recursos de Emendas Parlamentares na Modalidade Reserva de Contingência 9999 2499 Transferências Especiais Destinadas a Ações de Saúde
 
-5.8.99.99 1.500 0000 400.000,00 4.4.40.41 1.500 0000 400.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 400.000,00 4.4.40.41 1.500 0000 400.000,00
 
 TOTAL 400.000,00 TOTAL 400.000,00
 
@@ -1187,21 +1173,23 @@ Justificativa: Suplementar recursos, visando a melhoria da oferta dos serviços 
 
 Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência especial de acordo com o previsto no art. 113-A, inciso I c/c § 6º da .Constituição Estadual do Estado de Roraima
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
+
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
 Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 57
 
 AUTORIA: Dep. Coronel Chagas \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_038
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.845.079
 
-Recursos de Emendas Parlamentares na Modalidade Reserva de Contingência 9999 2499 Transferências Especiais Destinadas a Ações de Saúde
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Recursos de Emendas Parlamentares na Modalidade Reserva de Contingência 9999 2499 Transferências Especiais Destinadas a Ações de Saúde
 
-5.8.99.99 1.500 0000 162.106,05 4.4.40.41 1.500 0000 162.106,05
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 162.106,05 4.4.40.41 1.500 0000 162.106,05
 
 TOTAL 162.106,05 TOTAL 162.106,05
 
@@ -1209,21 +1197,23 @@ META: .Aquisição de uma ambulância para atender a atenção básica na comuni
 
 Justificativa: Disponibilizar recursos visando a melhoria da oferta dos serviços de saúde prestados à população do município de Bonfim, através de recursos orçamentários de Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência especial de acordo com o previsto no art. 113-A, inciso I c/c § 6º da Constituição .Estadual do Estado de Roraima
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
+
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
 Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 58
 
 AUTORIA: Dep. Coronel Chagas \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_039
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.845.079
 
-Recursos de Emendas Parlamentares na Modalidade Reserva de Contingência 9999 2499 Transferências Especiais Destinadas a Ações de Saúde
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Recursos de Emendas Parlamentares na Modalidade Reserva de Contingência 9999 2499 Transferências Especiais Destinadas a Ações de Saúde
 
-5.8.99.99 1.500 0000 1.000.000,00 4.4.40.41 1.500 0000 1.000.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 1.000.000,00 4.4.40.41 1.500 0000 1.000.000,00
 
 TOTAL 1.000.000,00 TOTAL 1.000.000,00
 
@@ -1231,21 +1221,23 @@ META: ,Construção de Unidade do Serviço de Atendimento Móvel de Urgência - 
 
 Justificativa: Disponibilizar recursos visando a melhoria da oferta dos serviços de saúde de caráter emergencial e urgente prestados à população do município de Mucajaí, através de recursos orçamentários de Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência especial de acordo com o previsto no art. 113-A, .inciso I c/c § 6º da Constituição do Estado de Roraima
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
+
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
 Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 59
 
 AUTORIA: Dep. Coronel Chagas \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_040
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.845.079
 
-Recursos de Emendas Parlamentares na Modalidade Reserva de Contingência 9999 2499 Transferências Especiais Destinadas a Ações de Saúde
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Recursos de Emendas Parlamentares na Modalidade Reserva de Contingência 9999 2499 Transferências Especiais Destinadas a Ações de Saúde
 
-5.8.99.99 1.500 0000 1.300.000,00 3.3.40.41 1.500 0000 1.300.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 1.300.000,00 3.3.40.41 1.500 0000 1.300.000,00
 
 TOTAL 1.300.000,00 TOTAL 1.300.000,00
 
@@ -1253,19 +1245,21 @@ META:.Aquisição de medicamentos para atender as Unidades de Saúde no municíp
 
 Justificativa: Disponibilizar recursos objetivando a melhoria dos serviços de saúde prestados à população do município e Bonfim, através de recursos orçamentários de Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência especial de acordo com o previsto no art. 113-A, inciso I c/c § 6º da Constituição .Estadual do Estado de Roraima
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
+
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
 Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 60
 
 AUTORIA: Dep. Dr. Cláudio Cirurgião \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_041
 
-Reserva de Contingência 39 Secretaria de Estado de Infraestrutura 21
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado da Infraestrutura 21.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 04.451.043
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado de Infraestrutura 21 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado da Infraestrutura 21.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 04.451.043
 
-Reserva de Contingência 9999 Reforma de Prédios Públicos 2414
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Reforma de Prédios Públicos 2414
 
-5.8.99.99 1.500 0000 1.000.000,00 3.3.40.41 1.500 0000 1.000.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 1.000.000,00 3.3.40.41 1.500 0000 1.000.000,00
 
 TOTAL 1.000.000,00 TOTAL 1.000.000,00
 
@@ -1273,21 +1267,23 @@ META: Serviço de pintura de paredes e afins, com fornecimento de tinta tecnoló
 
 Justificativa: Disponibilizar recursos objetivando a manutenção da estrutura física dos prédios públicos do município de Caroebe, com execução na modalidade de transferência com .finalidade definida, de acordo com o previsto no art. 113-A, § 4º, Inciso II, da Constituição do Estado de Roraima
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
+
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
 Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 61
 
 AUTORIA: Dep. Dr. Cláudio Cirurgião \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_042
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
 
-Reserva de Contingência 9999 Assistência Especializada em Saúde 2174
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Assistência Especializada em Saúde 2174
 
-5.8.99.99 1.500 0000 200.000,00 3.3.50.41 1.500 0000 200.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 200.000,00 3.3.50.41 1.500 0000 200.000,00
 
 TOTAL 200.000,00 TOTAL 200.000,00
 
@@ -1295,21 +1291,23 @@ META:Execução de Projeto Social para Detecção Precoce de Problemas de Refra�
 
 Justificativa: Disponibilizar recursos objetivando implementar ações de triagem, diagnóstico precoce e tratamento de problemas de visão nos alunos das escolas públicas de Roraima, com a realização de exames oftalmológicos e ações educativas, buscando garantir que todos os alunos atendidas recebam o tratamento necessário para melhorar sua saúde ocular, promovendo um ambiente escolar mais inclusivo, e assim, otimizar seu desempenho educacional e qualidade de vida, através de Emenda Parlamentar ..Individual Impositiva de acordo com o previsto no art. 113, § 5º da Constituição do Estado de Roraima
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
+
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
 Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 62
 
 AUTORIA: Dep. Dr. Cláudio Cirurgião \_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_\_043
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
 
-Reserva de Contingência 9999 Assistência Especializada em Saúde 2174
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Assistência Especializada em Saúde 2174
 
-5.8.99.99 1.500 0000 300.000,00 3.3.40.41 1.500 0000 300.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 300.000,00 3.3.40.41 1.500 0000 300.000,00
 
 TOTAL 300.000,00 TOTAL 300.000,00
 
@@ -1317,21 +1315,23 @@ META: .Contratação de serviços de Odontologia no município de Alto Alegre
 
 Justificativa: Disponibilizar recursos visando a melhoria da oferta dos serviços de saúde prestados à população do município de Alto Alegre, com execução na modalidade de .transferência com finalidade definida, de acordo com o previsto no art. 113-A, § 4º, Inciso II, da Constituição do Estado de Roraima
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
+
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
 Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 63
 
 AUTORIA: Dep. Dr. Cláudio Cirurgião \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_044
 
-Reserva de Contingência 39 Secretaria de Estado de Infra-estrutura 21
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado de Infra-estrutura 21.101
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado de Infra-estrutura 21 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado de Infra-estrutura 21.101
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 26.782.075
 
-Reserva de Contingência 9999 Manutenção de Estradas Vicinais 2226
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Manutenção de Estradas Vicinais 2226
 
-5.8.99.99 1.500 0000 1.362.000,00 3.3.90.39 1.500 0000 1.362.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 1.362.000,00 3.3.90.39 1.500 0000 1.362.000,00
 
 TOTAL 1.362.000,00 TOTAL 1.362.000,00
 
@@ -1339,21 +1339,23 @@ META: .Manutenção de estradas vicinais no Estado de Roraima
 
 Justificativa: Disponibilizar recursos objetivando a melhoria da trafegabilidade, bem como facilitar o escoamento da produção no Estado de Roraima, através de Emenda Parlamentar .Individual Impositiva de acordo com o previsto no art. 113, § 5º da Constituição do Estado de Roraima
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
+
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
 Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 64
 
 AUTORIA: Dep. Dr. Cláudio Cirurgião \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_045
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
 
-Reserva de Contingência 9999 Assistência Especializada em Saúde 2174
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Assistência Especializada em Saúde 2174
 
-5.8.99.99 1.500 0000 1.000.000,00 3.3.40.41 1.500 0000 1.000.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 1.000.000,00 3.3.40.41 1.500 0000 1.000.000,00
 
 TOTAL 1.000.000,00 TOTAL 1.000.000,00
 
@@ -1361,21 +1363,23 @@ META: Aluguel de unidade móvel de saúde para prestação de serviços de atend
 
 Justificativa: Disponibilizar recursos visando a melhoria da oferta dos serviços de saúde prestados à população do município Rorainópolis, com execução na modalidade de transferência com finalidade definida, de acordo com o previsto no art. 113-A, § 4º, Inciso II, da Constituição do Estado de Roraima.
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
+
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
 Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 65
 
 AUTORIA: Dep. Dr. Cláudio Cirurgião \_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_\_046
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
 
-Reserva de Contingência 9999 Assistência Especializada em Saúde 2174
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Assistência Especializada em Saúde 2174
 
-5.8.99.99 1.500 0000 1.000.000,00 3.3.40.41 1.500 0000 1.000.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 1.000.000,00 3.3.40.41 1.500 0000 1.000.000,00
 
 TOTAL 1.000.000,00 TOTAL 1.000.000,00
 
@@ -1383,21 +1387,23 @@ META: Aluguel de unidade móvel de saúde para prestação de serviços de atend
 
 Justificativa: Disponibilizar recursos visando a melhoria da oferta dos serviços de saúde prestados à população do município de Cantá, com execução na modalidade de transferência com finalidade definida, de acordo com o previsto no art. 113-A, § 4º, Inciso II, da Constituição do Estado de Roraima.
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
+
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
 Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 66
 
 AUTORIA: Dep. Dr. Cláudio Cirurgião \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_047
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
 
-Reserva de Contingência 9999 Assistência Especializada em Saúde 2174
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Assistência Especializada em Saúde 2174
 
-5.8.99.99 1.500 0000 500.000,00 3.3.40.41 1.500 0000 500.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 500.000,00 3.3.40.41 1.500 0000 500.000,00
 
 TOTAL 500.000,00 TOTAL 500.000,00
 
@@ -1405,21 +1411,23 @@ META: Aluguel de unidade móvel de saúde para prestação de serviços de atend
 
 Justificativa: Disponibilizar recursos visando a melhoria da oferta dos serviços de saúde prestados à população do município de Mucajaí, com execução na modalidade de transferência com finalidade definida, de acordo com o previsto no art. 113-A, § 4º, Inciso II, da Constituição do Estado de Roraima.
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
+
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
 Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 67
 
 AUTORIA: Dep. Dr. Cláudio Cirurgião \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_048
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
 
-Reserva de Contingência 9999 Assistência Especializada em Saúde 2174
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Assistência Especializada em Saúde 2174
 
-5.8.99.99 1.500 0000 362.212,10 3.3.40.41 1.500 0000 362.212,10
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 362.212,10 3.3.40.41 1.500 0000 362.212,10
 
 TOTAL 362.212,10 TOTAL 362.212,10
 
@@ -1427,65 +1435,67 @@ META: Aluguel de unidade móvel de saúde para prestação de serviços de atend
 
 Justificativa: Disponibilizar recursos visando a melhoria da oferta dos serviços de saúde prestados à população do município de São João da Baliza, com execução na modalidade de .transferência com finalidade definida, de acordo com o previsto no art. 113-A, § 4º, Inciso II, da Constituição do Estado de Roraima
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
+
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
 Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 68
 
 AUTORIA: Dep. Dr. Meton \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_049
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
 
 Reserva de Contingência 9999 Regulação em Saúde Integrada aos Serviços do SUS 2435
 
-5.8.99.99 1.500 0000 2.862.106,05 3.3.90.92 1.500 0000 2.862.106,05
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 2.862.106,05 3.3.90.92 1.500 0000 2.862.106,05
 
 TOTAL 2.862.106,05 TOTAL 2.862.106,05
 
 META:Atender despesas de reconhecimento de dívida de despesa de custeio de contratos contínuos, bem como de aquisição de materiais de consumo da Secretaria de Estado da .Saúde do Estado de Roraima
 
-Justificativa: . Disponibilizar recursos visando a melhoria da oferta dos serviços de saúde prestados à população do Estado de Roraima, através de Emenda Parlamentar Individual .Impositiva de acordo com o previsto no art. 113, § 5º da Constituição do Estado de Roraima
+Justificativa: . Disponibilizar recursos visando a melhoria da oferta dos serviços de saúde prestados à população do Estado de Roraima, através de Emenda Parlamentar Individual .Impositiva de acordo com o previsto no art. 113, § 5º da Constituição do Estado de Roraima Assinado digitalmente por FRANCISCO
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
 Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 69
 
 AUTORIA: Dep. Dr. Meton \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_050
 
-Reserva de Contingência 39 Secretaria de Estado do Trabalho e Bem-Estar Social 23
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado do Trabalho e Bem-Estar Social 23.101
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado do Trabalho e Bem-Estar Social 23 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado do Trabalho e Bem-Estar Social 23.101
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 11.333.054
 
-Fortalecimento da Qualificação Social e Profissional do Reserva de Contingência 9999 2348 Trabalhador Formal e Informal
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Fortalecimento da Qualificação Social e Profissional do Reserva de Contingência 9999 2348 Trabalhador Formal e Informal
 
-5.8.99.99 1.500 0000 2.862.106,05 3.3.90.39 1.500 0000 2.862.106,05
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 2.862.106,05 3.3.90.39 1.500 0000 2.862.106,05
 
 TOTAL 2.862.106,05 TOTAL
 
 META:Ofertar, disponibilizar cursos de capacitação, extensão, aperfeiçoamento na área da saúde, educação formal e não formal, empreendedorismo, gestão financeira e processos .educativos, informática e mídias digitais aplicadas à educação básica e agronegócios
 
-Justificativa: Disponibilizar recursos objetivando promover a capacitação do público beneficiado promovendo o desenvolvimento de habilidades e oportunizando o conhecimento e acesso a área de interesse, aumentando o número de pessoas qualificadas para o mercado de trabalho, através de Emenda Parlamentar Individual Impositiva de acordo .com o previsto no art. 113, § 5º da Constituição do Estado de Roraima
+Justificativa: Disponibilizar recursos objetivando promover a capacitação do público beneficiado promovendo o desenvolvimento de habilidades e oportunizando o conhecimento e acesso a área de interesse, aumentando o número de pessoas qualificadas para o mercado de trabalho, através de Emenda Parlamentar Individual Impositiva de acordo .com o previsto no art. 113, § 5º da Constituição do Estado de Roraima Assinado digitalmente por FRANCISCO
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
 Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 70
 
 AUTORIA: Dep. Eder Lourinho \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_051
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
 
-Reserva de Contingência 9999 Construção de Unidades de Saúde 3299
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Construção de Unidades de Saúde 3299
 
-5.8.99.99 1.500 0000 2.500.000,00 4.4.40.41 1.500 0000 2.500.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 2.500.000,00 4.4.40.41 1.500 0000 2.500.000,00
 
 TOTAL 2.500.000,00 TOTAL 2.500.000,00
 
@@ -1493,21 +1503,23 @@ META:.Construção de um Hospital Municipal para atendimento ambulatorial e hosp
 
 Justificativa: Disponibilizar recursos objetivando a melhoria dos serviços de saúde prestados à população do município de Rorainópolis, com execução através de Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência com finalidade definida de acordo com o previsto art. 113-A § 4º, inciso II, da Constituição do Estado .de Roraima
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
+
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
 Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 71
 
 AUTORIA: Dep. Eder Lourinho \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_052
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
 
-Reserva de Contingência 9999 Construção de Unidades de Saúde 3299
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Construção de Unidades de Saúde 3299
 
-5.8.99.99 1.500 0000 1.000.000,00 4.4.40.41 1.500 0000 1.000.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 1.000.000,00 4.4.40.41 1.500 0000 1.000.000,00
 
 TOTAL 1.000.000,00 TOTAL 1.000.000,00
 
@@ -1517,65 +1529,69 @@ Justificativa: Disponibilizar recursos objetivando oferecer melhor infra-estrutu
 
 Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência com finalidade definida, de acordo com o previsto no art. 113-A § 4º, inciso II, .da Constituição do Estado de Roraima
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
+
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
 Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 72
 
 AUTORIA: Dep. Eder Lourinho \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_053
 
-Secretaria de Estado da Agricultura, Desenvolvimento e Reserva de Contingência 39 18 Inovação
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Secretaria de Estado da Agricultura, Desenvolvimento e Reserva de Contingência 39 18 Inovação UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA:
 
 Reserva de Contingência 39.901 Agência de Defesa Agropecuária do Estado de Roraima 18.302
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 20.122.010
 
-Reserva de Contingência 9999 Ações de Informática da ADERR 4550
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Ações de Informática da ADERR 4550
 
-5.8.99.99 1.500 0000 200.000,00 4.4.90.52 1.500 0000 200.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 200.000,00 4.4.90.52 1.500 0000 200.000,00
 
 TOTAL 200.000,00 TOTAL 200.000,00
 
 META: .Aquisição de computadores para melhor atender as demandas da Agência de Defesa Agropecuária de Roraima
 
-Justificativa: Disponibilizar recursos para contribuir com funcionamento das atividades Agência de defesa Agropecuária de Roraima, através de Emenda Parlamentar Individual .Impositiva, com execução na modalidade de transferência com finalidade definida, de acordo com o previsto no art. 113, § 5º, da Constituição do Estado de Roraima
+Justificativa: Disponibilizar recursos para contribuir com funcionamento das atividades Agência de defesa Agropecuária de Roraima, através de Emenda Parlamentar Individual .Impositiva, com execução na modalidade de transferência com finalidade definida, de acordo com o previsto no art. 113, § 5º, da Constituição do Estado de Roraima Assinado digitalmente por FRANCISCO
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
 Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 73
 
 AUTORIA: Dep. Eder Lourinho \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_054
 
-Secretaria de Estado da Agricultura, Desenvolvimento e Reserva de Contingência 39 18 Inovação
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Secretaria de Estado da Agricultura, Desenvolvimento e Reserva de Contingência 39.901 18.101 Inovação - SEADI
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Secretaria de Estado da Agricultura, Desenvolvimento e Reserva de Contingência 39 18 Inovação UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da Agricultura, Desenvolvimento e Reserva de Contingência 39.901 18.101 Inovação - SEADI
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 20.608.073
 
-Reserva de Contingência 9999 Apoio ao Desenvolvimento da Produção Animal 2280
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Apoio ao Desenvolvimento da Produção Animal 2280
 
-5.8.99.99 1.500 0000 200.000,00 3.3.50.41 1.500 0000 200.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 200.000,00 3.3.50.41 1.500 0000 200.000,00
 
 TOTAL 200.000,00 TOTAL 200.000,00
 
 META: .Reforma da sede social que atende os associados da Associação de Pescadores Z-1 de Roraima, CNPJ nº 05.933.015/0001-26
 
-Justificativa: Disponibilizar recurso para apoio ao desenvolvimento da produção de pesca artesanal realizadas pela Federação das Colônias de Pescadores e Piscicultores do Estado de Roraima, através de Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência com finalidade definida, de acordo com o previsto no .art. 113, § 5º, da Constituição do Estado de Roraima
+Justificativa: Disponibilizar recurso para apoio ao desenvolvimento da produção de pesca artesanal realizadas pela Federação das Colônias de Pescadores e Piscicultores do Estado de Roraima, através de Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência com finalidade definida, de acordo com o previsto no .art. 113, § 5º, da Constituição do Estado de Roraima Assinado digitalmente por FRANCISCO
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
 Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 74
 
 AUTORIA: Dep. Eder Lourinho \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_055
 
-Reserva de Contingência 39 Secretaria de Estado do Trabalho e Bem-Estar Social 23
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Assistência Social 23.601
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado do Trabalho e Bem-Estar Social 23 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Assistência Social 23.601
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 08.244.083
 
-Reserva de Contingência 9999 Fortalecimento da Proteção Social Básica 2297
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Fortalecimento da Proteção Social Básica 2297
 
-5.8.99.99 1.500 0000 300.000,00 4.4.50.41 1.500 0000 300.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 300.000,00 4.4.50.41 1.500 0000 300.000,00
 
 TOTAL 300.000,00 TOTAL 300.000,00
 
@@ -1583,21 +1599,23 @@ META:Aquisição de um veículo tipo Van para atender as necessidades de locomo�
 
 Justificativa: Disponibilizar recursos visando a melhoria da oferta dos serviços de assistência social prestados pela Associação Programa Amor Incondicional - P. A. I, através de .Emenda Parlamentar Individual Impositiva, de acordo com o previsto no art. 113, § 5º, da Constituição do Estado de Roraima
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
+
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
 Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 75
 
 AUTORIA: Dep. Eder Lourinho \_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_\_056
 
-Reserva de Contingência 39 Secretaria de Estado do Trabalho e Bem-Estar Social 23
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Assistência Social 23.601
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado do Trabalho e Bem-Estar Social 23 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Assistência Social 23.601
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 08.244.083
 
-Reserva de Contingência 9999 Fortalecimento da Proteção Social Básica 2297
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Fortalecimento da Proteção Social Básica 2297
 
-5.8.99.99 1.500 0000 300.000,00 4.4.50.41 1.500 0000 300.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 300.000,00 4.4.50.41 1.500 0000 300.000,00
 
 TOTAL 300.000,00 TOTAL 300.000,00
 
@@ -1605,43 +1623,45 @@ META:Aquisição de imóvel destinado à sede da Associação de Inclusão Socia
 
 Justificativa: Disponibilizar recursos visando a melhoria da oferta dos serviços de assistência social prestados pela Associação de Inclusão Social Dente de Leite, com execução .através de Emenda Parlamentar Individual Impositiva, de acordo com o previsto no art. 113, § 5º, da Constituição do Estado de Roraima
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
+
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
 Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 76
 
 AUTORIA: Dep. Eder Lourinho \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_057
 
-Reserva de Contingência 39 Secretaria de Estado do Trabalho e Bem-Estar Social 23
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado do Trabalho e Bem-Estar Social 23.101
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado do Trabalho e Bem-Estar Social 23 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado do Trabalho e Bem-Estar Social 23.101
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 11.333.054
 
-Fortalecimento da Qualificação Social e Profissional do Reserva de Contingência 9999 2348 Trabalhador Formal e Informal
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Fortalecimento da Qualificação Social e Profissional do Reserva de Contingência 9999 2348 Trabalhador Formal e Informal
 
-5.8.99.99 1.500 0000 300.000,00 3.3.50.41 1.500 0000 300.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 300.000,00 3.3.50.41 1.500 0000 300.000,00
 
 TOTAL 300.000,00 TOTAL 300.000,00
 
 META:Executar cursos de formação profissional, capacitação em empreendedorismo e desenvolvimento de lideranças juvenis, além da realização de atividades culturais e de lazer, fortalecendo comunidades em situação de vulnerabilidade nos municípios do estado de Roraima pelo Instituto Conecta Gente, CNPJ nº 48.950.197/0001-56
 
-Justificativa: Disponibilizar recursos visando a melhoria da oferta dos serviços de assistência social prestados Instituto Conecta Gente, com execução através de Emenda Parlamentar .Individual Impositiva, de acordo com o previsto no § 5º do art. 113, da Constituição do Estado de Roraima
+Justificativa: Disponibilizar recursos visando a melhoria da oferta dos serviços de assistência social prestados Instituto Conecta Gente, com execução através de Emenda Parlamentar .Individual Impositiva, de acordo com o previsto no § 5º do art. 113, da Constituição do Estado de Roraima Assinado digitalmente por FRANCISCO
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
 Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 77
 
 AUTORIA: Dep. Eder Lourinho \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_058
 
-Reserva de Contingência 39 Secretaria de Estado do Trabalho e Bem-Estar Social 23
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado do Trabalho e Bem-Estar Social 23.101
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado do Trabalho e Bem-Estar Social 23 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado do Trabalho e Bem-Estar Social 23.101
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 11.333.054
 
-Fortalecimento da Qualificação Social e Profissional do Reserva de Contingência 9999 2348 Trabalhador Formal e Informal
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Fortalecimento da Qualificação Social e Profissional do Reserva de Contingência 9999 2348 Trabalhador Formal e Informal
 
-5.8.99.99 1.500 0000 424.212,10 3.3.50.41 1.500 0000 424.212,10
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 424.212,10 3.3.50.41 1.500 0000 424.212,10
 
 TOTAL 424.212,10 TOTAL 424.212,10
 
@@ -1649,21 +1669,23 @@ META:Realização de Formação e Treinamentos de desenvolvimento pessoal e prof
 
 Justificativa: Disponibilizar recursos visando a melhoria da oferta dos serviços Instituto Hildete Albuquerque de Desenvolvimento Humano - IHADH, com execução através de Emenda .Parlamentar Individual Impositiva, de acordo com o previsto nodo art. 113, § 5º, da Constituição do Estado de Roraima
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
+
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
 Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 78
 
 AUTORIA: Dep. Eder Lourinho \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_059
 
-Reserva de Contingência 39 Secretaria de Estado da Cultura e Turismo 34
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado da Cultura e Turismo - SECULT 34.101
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Cultura e Turismo 34 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado da Cultura e Turismo - SECULT 34.101
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 13.392.031
 
-Reserva de Contingência 9999 Apoio à Produção Cultural 2428
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Apoio à Produção Cultural 2428
 
-5.8.99.99 1.500 0000 150.000,00 3.3.50.41 1.500 0000 150.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 150.000,00 3.3.50.41 1.500 0000 150.000,00
 
 TOTAL 150.000,00 TOTAL 150.000,00
 
@@ -1671,21 +1693,23 @@ META:Realização da Festa de Campeonato Integrado de Esporte Equestre no Estado
 
 Justificativa: Disponibilizar recursos visando a realização da Festa de Campeonato Integrado de Esporte Equestre pelo Instituto Hildete Albuquerque de Desenvolvimento Humano, .com execução através de Emenda Parlamentar Individual Impositiva, de acordo com o previsto nodo art. 113, § 5º, da Constituição do Estado de Roraima
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
+
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
 Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 79
 
 AUTORIA: Dep. Eder Lourinho \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_060
 
-Reserva de Contingência 39 Secretaria de Estado da Cultura e Turismo 34
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado da Cultura e Turismo - SECULT 34.101
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Cultura e Turismo 34 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado da Cultura e Turismo - SECULT 34.101
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 13.392.031
 
-Reserva de Contingência 9999 Apoio à Produção Cultural 2428
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Apoio à Produção Cultural 2428
 
-5.8.99.99 1.500 0000 350.000,00 3.3.90.39 1.500 0000 350.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 350.000,00 3.3.90.39 1.500 0000 350.000,00
 
 TOTAL 350.000,00 TOTAL 350.000,00
 
@@ -1693,21 +1717,23 @@ META: .Fomento da difusão cultural por meio de promoção de eventos no Estado 
 
 Justificativa: Disponibilizar recursos objetivando a difusão cultural no Estado de Roraima, através de Emenda Parlamentar Individual Impositiva de acordo com o previsto no art. 113, § .5º da Constituição do Estado de Roraima
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
+
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
 Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 80
 
 AUTORIA: Dep. Gabriel Picanço \_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_\_\_\_061
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
 
-Reserva de Contingência 9999 Reforma de Unidades de Saúde 2370
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Reforma de Unidades de Saúde 2370
 
-5.8.99.99 1.500 0000 300.000,00 3.3.40.41 1.500 0000 300.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 300.000,00 3.3.40.41 1.500 0000 300.000,00
 
 TOTAL 300.000,00 TOTAL 300.000,00
 
@@ -1715,41 +1741,45 @@ META: .Reforma do Posto de Saúde da Vila Jundiá, no município de Rorainópoli
 
 Justificativa: Suplementar recursos, visando a melhoria da oferta dos serviços de saúde prestados à população do município de Rorainópolis, através de Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência com finalidade definida, de acordo com o previsto no art. 113-A, § 4º, Inciso II, da Constituição do .Estado de Roraima
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
+
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
 Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 81
 
 AUTORIA: Dep. Gabriel Picanço \_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_\_062
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
 
-Reserva de Contingência 9999 Assistência Farmacêutica e Insumos Estratégicos 2251
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Assistência Farmacêutica e Insumos Estratégicos 2251
 
-5.8.99.99 1.500 0000 2.562.106,05 3.3.40.41 1.500 0000 2.562.106,05
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 2.562.106,05 3.3.40.41 1.500 0000 2.562.106,05
 
 TOTAL 2.562.106,05 TOTAL 2.562.106,05
 
 META: .Aquisição de medicamentos e materiais médico-hospitalares para atender as Unidades de Saúde no município de Bonfim . Justificativa: Disponibilizar recursos objetivando a melhoria dos serviços de saúde prestados à população do município de Bonfim, através de Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência com finalidade definida, de acordo com o previsto no art. 113-A, § 4º, Inciso II, da Constituição do Estado de Roraima.
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
+
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
 Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 82
 
 AUTORIA: Dep. Gabriel Picanço \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_063
 
-Reserva de Contingência 39 Secretaria de Estado de Infra-estrutura 21
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado da Infraestrutura 21.101
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado de Infra-estrutura 21 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado da Infraestrutura 21.101
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 25.752.048
 
-Execução e Gestão de Projetos de Infraestrutura em Energia Reserva de Contingência 9999 3450 Elétrica
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Execução e Gestão de Projetos de Infraestrutura em Energia Reserva de Contingência 9999 3450 Elétrica
 
-5.8.99.99 1.500 0000 2.862.106,05 4.4.40.41 1.500 0000 2.862.106,05
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 2.862.106,05 4.4.40.41 1.500 0000 2.862.106,05
 
 TOTAL 2.862.106,05 TOTAL 2.862.106,05
 
@@ -1757,21 +1787,23 @@ META: .Implantação de 14 km de eletrificação na Vicinal I, Confiança I no M
 
 Justificativa: Disponibilizar recursos objetivando melhorar as condições do sistema de iluminação das vias públicas, beneficiando a população do município de Cantá, através de
 
-Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência com finalidade definida, de acordo com o previsto no art. 113-A, § 4º, Inciso II, .da Constituição do Estado de Roraima
+Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência com finalidade definida, de acordo com o previsto no art. 113-A, § 4º, Inciso II, .da Constituição do Estado de Roraima Assinado digitalmente por FRANCISCO
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
 Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 83
 
 AUTORIA: Dep. Idazio da Perfil \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_064
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.301.078
 
 Reserva de Contingência 9999 Fortalecimento da Atenção Primária à Saúde 2179
+
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP.
 
 5.8.99.99 1.500 0000 1.000.000,00 3.3.50.41 1.500 0000 1.000.000,00
 
@@ -1779,21 +1811,23 @@ TOTAL 1.000.000,00 TOTAL 1.000.000,00
 
 META: .Atendimentos odontológicos e oftalmológicos, ofertados pela Associação Parima e Amigos por Roraima - PARIMA/RR, CNPJ 42.029.437/0001-06
 
-Justificativa: Disponibilizar recursos objetivando a melhoria da oferta dos serviços de assistência social de atendimento odontológicos e oftalmológicos prestados pela Associação Parima e Amigos por Roraima - PARIMA/RR, através de Emenda Parlamentar Individual Impositiva, de acordo com o previsto no art. 113, § 5º da Constituição do Estado .de Roraima
+Justificativa: Disponibilizar recursos objetivando a melhoria da oferta dos serviços de assistência social de atendimento odontológicos e oftalmológicos prestados pela Associação Parima e Amigos por Roraima - PARIMA/RR, através de Emenda Parlamentar Individual Impositiva, de acordo com o previsto no art. 113, § 5º da Constituição do Estado .de Roraima Assinado digitalmente por FRANCISCO
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
 Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 84
 
 AUTORIA: Dep. Idazio da Perfil \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_065
 
-Reserva de Contingência 39 Secretaria de Estado da Educação e Desporto 17
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado da Educação e Desporto 17.101
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Educação e Desporto 17 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado da Educação e Desporto 17.101
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 12.361.080
 
 Reserva de Contingência 9999 Manutenção e Fortalecimento do Ensino Fundamental 2194
+
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP.
 
 5.8.99.99 1.500 0000 1.000.000,00 3.3.40.41 1.500 0000 1.000.000,00
 
@@ -1801,23 +1835,23 @@ TOTAL 1.000.000,00 TOTAL 1.000.000,00
 
 META: .Garantir recursos para atender despesa com aquisição de merenda escolar no município de São João da Baliza
 
-Justificativa: Disponibilizar recursos para garantir ao educando a oferta de merenda escolar objetivando contribuir para seu crescimento e desenvolvimento biopsicossocial, aprendizagem, rendimento escolar e formação de hábitos alimentares saudáveis com a oferta de refeições que cubram as suas necessidades nutricionais durante o período letivo, através de Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência com finalidade definida, de acordo com o previsto no .art. 113-A, § 4º, inciso II da Constituição do Estado de Roraima
+Justificativa: Disponibilizar recursos para garantir ao educando a oferta de merenda escolar objetivando contribuir para seu crescimento e desenvolvimento biopsicossocial, aprendizagem, rendimento escolar e formação de hábitos alimentares saudáveis com a oferta de refeições que cubram as suas necessidades nutricionais durante o período letivo, através de Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência com finalidade definida, de acordo com o previsto no .art. 113-A, § 4º, inciso II da Constituição do Estado de Roraima Assinado digitalmente por FRANCISCO
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
 Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 85
 
 AUTORIA: Dep. Idazio da Perfil \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_066
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
 
-Reserva de Contingência 9999 Aparelhamento de Unidades de Saúde 3298
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Aparelhamento de Unidades de Saúde 3298
 
-5.8.99.99 1.500 0000 600.000,00 4.4.40.41 1.500 0000 600.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 600.000,00 4.4.40.41 1.500 0000 600.000,00
 
 TOTAL 600.000,00 TOTAL 600.000,00
 
@@ -1825,21 +1859,23 @@ META: Aquisição de equipamento médico-hospitalar para atender as Unidades de 
 
 Justificativa: Disponibilizar recursos objetivando a melhoria dos serviços de saúde prestados à população do município de São João da Baliza, através de Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência com finalidade definida, de acordo com o previsto no art. 113-A, § 4º, inciso II da Constituição do .Estado de Roraima
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
+
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
 Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 86
 
 AUTORIA: Dep. Idazio da Perfil \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_067
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
 
-Reserva de Contingência 9999 Assistência Farmacêutica e Insumos Estratégicos 2251
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Assistência Farmacêutica e Insumos Estratégicos 2251
 
-5.8.99.99 1.500 0000 262.106,05 3.3.40.41 1.500 0000 262.106,05
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 262.106,05 3.3.40.41 1.500 0000 262.106,05
 
 TOTAL 262.106,05 TOTAL 262.106,05
 
@@ -1847,19 +1883,21 @@ META:Aquisição de medicamentos e insumos médico-hospitalares, para atender as
 
 Justificativa: Disponibilizar recursos objetivando a melhoria dos serviços de saúde prestados à população do município de São João da Baliza, através de Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência com finalidade definida, de acordo com o previsto no art. 113-A, § 4º, inciso II da Constituição do .Estado de Roraima
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
+
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
 Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 87
 
 AUTORIA: Dep. Idazio da Perfil \_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_\_068
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601 FUNCIONAL / PROGRAMÁTICA: FUNCIONAL / PROGRAMÁTICA: 99.999.099 10.302.078
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601 FUNCIONAL / PROGRAMÁTICA: FUNCIONAL / PROGRAMÁTICA: 99.999.099 10.302.078
 
-Reserva de Contingência 9999 Aparelhamento de Unidades de Saúde 3298
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Aparelhamento de Unidades de Saúde 3298
 
-5.8.99.99 1.500 0000 1.000.000,00 4.4.40.41 1.500 0000 1.000.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 1.000.000,00 4.4.40.41 1.500 0000 1.000.000,00
 
 TOTAL 1.000.000,00 TOTAL 1.000.000,00
 
@@ -1867,19 +1905,21 @@ META: Aquisição de equipamento médico-hospitalar para atender as Unidades de 
 
 Justificativa: Disponibilizar recursos objetivando a melhoria dos serviços de saúde prestados à população do município de São Luiz do Anauá, através de Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência com finalidade definida, de acordo com o previsto no art.113-A, § 4º,inciso II da Constituição do .Estado de Roraima
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
+
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
 Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 88
 
 AUTORIA: Dep. Idazio da Perfil \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_069
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601 FUNCIONAL / PROGRAMÁTICA: FUNCIONAL / PROGRAMÁTICA: 99.999.099 10.302.078
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601 FUNCIONAL / PROGRAMÁTICA: FUNCIONAL / PROGRAMÁTICA: 99.999.099 10.302.078
 
-Reserva de Contingência 9999 Aparelhamento de Unidades de Saúde 3298
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Aparelhamento de Unidades de Saúde 3298
 
-5.8.99.99 1.500 0000 1.100.000,00 4.4.40.41 1.500 0000 1.100.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 1.100.000,00 4.4.40.41 1.500 0000 1.100.000,00
 
 TOTAL 1.100.000,00 TOTAL 1.100.000,00
 
@@ -1887,21 +1927,23 @@ META: Aquisição de equipamento médico-hospitalar para atender as Unidades de 
 
 Justificativa: Disponibilizar recursos objetivando a melhoria dos serviços de saúde prestados à população do município de Mucajaí, através de Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência com finalidade definida, de acordo com o previsto no art. 113-A, § 4º, inciso II da Constituição do Estado de .Roraima
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
+
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
 Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 89
 
 AUTORIA: Dep. Idazio da Perfil \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_070
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
 
-Reserva de Contingência 9999 Assistência Farmacêutica e Insumos Estratégicos 2251
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Assistência Farmacêutica e Insumos Estratégicos 2251
 
-5.8.99.99 1.500 0000 512.106,05 3.3.40.41 1.500 0000 512.106,05
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 512.106,05 3.3.40.41 1.500 0000 512.106,05
 
 TOTAL 512.106,05 TOTAL 512.106,05
 
@@ -1909,21 +1951,23 @@ META: Aquisição de medicamentos e insumos médico-hospitalares, para atender a
 
 Justificativa: Disponibilizar recursos objetivando a melhoria dos serviços de saúde prestados à população do município de Mucajaí, através de Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência com finalidade definida, de acordo com o previsto no art. 113-A, § 4º, inciso II, da Constituição do Estado de .Roraima
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
+
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
 Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 90
 
 AUTORIA: Dep. Idazio da Perfil \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_071
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.301.078
 
-Reserva de Contingência 9999 Fortalecimento da Atenção Primária à Saúde 2179
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Fortalecimento da Atenção Primária à Saúde 2179
 
-5.8.99.99 1.500 0000 250.000,00 3.3.50.41 1.500 0000 250.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 250.000,00 3.3.50.41 1.500 0000 250.000,00
 
 TOTAL 250.000,00 TOTAL 250.000,00
 
@@ -1931,21 +1975,23 @@ META: Reforma da Associação de Pais e Amigos dos Excepcionais de Boa Vista - R
 
 Justificativa: Disponibilizar recursos objetivando melhorar a infraestrutura física das dependências da Associação de Pais e Amigos dos Excepcionais de Boa Vista, através de .Emenda Parlamentar Individual Impositiva, de acordo com o previsto no art. 113, § 5º da Constituição do Estado de Roraima
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
+
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
 Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 91
 
 PROJETO DE LEI Nº 288/2020 que “Estima a Receita e fixa a Despesa do Estado de Roraima para o exercício financeiro de 2025". AUTORIA: Dep. Isamar Júnior \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_072
 
-Reserva de Contingência 39 Secretaria de Estado da Fazenda 22
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Operações Especiais 22.102
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Fazenda 22 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Operações Especiais 22.102
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 28.845.061
 
-Reserva de Contingência 9999 Recursos de Transferências Especiais por Emenda Parlamentar 2495
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Recursos de Transferências Especiais por Emenda Parlamentar 2495
 
-5.8.99.99 1.500 0000 300.000,00 4.4.40.41 1.500 0000 300.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 300.000,00 4.4.40.41 1.500 0000 300.000,00
 
 TOTAL 300.000,00 TOTAL 300.000,00
 
@@ -1955,87 +2001,89 @@ Justificativa: Disponibilizar recursos para contribuir com as ações desenvolvi
 
 Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência especial de acordo com o previsto no art. 113-A, inciso I c/c § 6º, da .Constituição do Estado de Roraima
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
+
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
 Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 92
 
 PROJETO DE LEI Nº 288/2020 que “Estima a Receita e fixa a Despesa do Estado de Roraima para o exercício financeiro de 2025". AUTORIA: Dep. Isamar Júnior \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_073
 
-Reserva de Contingência 39 Secretaria de Estado da Fazenda 22
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Operações Especiais 22.102
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Fazenda 22 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Operações Especiais 22.102
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 28.845.061
 
-Reserva de Contingência 9999 Recursos de Transferências Especiais por Emenda Parlamentar 2495
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Recursos de Transferências Especiais por Emenda Parlamentar 2495
 
-5.8.99.99 1.500 0000 1.000.000,00 4.4.40.41 1.500 0000 1.000.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 1.000.000,00 4.4.40.41 1.500 0000 1.000.000,00
 
 TOTAL 1.000.000,00 TOTAL 1.000.000,00
 
 META:.Implantação de construção de poços freáticos, na vicinal 11, localizada na zona rural do município de Mucajaí
 
-Justificativa: Disponibilizar recursos visando atender a alta demanda dos produtores rurais em todas as comunidades rurais do município de Mucajaí, em virtude de que no período de estiagem vários produtores sofrem com a escassez de água e com a construção de poços artesianos será um grande incentivo principalmente aos pequenos produtores oriundos da agricultura familiar, servindo para irrigação de plantios e bebedouros, através de recursos orçamentários de Emenda Parlamentar Individual Impositiva, com .execução na modalidade de transferência especial de acordo com o previsto no art. 113-A, inciso I c/c § 6º, da Constituição do Estado de Roraima
+Justificativa: Disponibilizar recursos visando atender a alta demanda dos produtores rurais em todas as comunidades rurais do município de Mucajaí, em virtude de que no período de estiagem vários produtores sofrem com a escassez de água e com a construção de poços artesianos será um grande incentivo principalmente aos pequenos produtores oriundos da agricultura familiar, servindo para irrigação de plantios e bebedouros, através de recursos orçamentários de Emenda Parlamentar Individual Impositiva, com .execução na modalidade de transferência especial de acordo com o previsto no art. 113-A, inciso I c/c § 6º, da Constituição do Estado de Roraima Assinado digitalmente por FRANCISCO
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
 Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 93
 
 PROJETO DE LEI Nº 288/2020 que “Estima a Receita e fixa a Despesa do Estado de Roraima para o exercício financeiro de 2025". AUTORIA: Dep. Isamar Júnior \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_074
 
-Reserva de Contingência 39 Secretaria de Estado da Fazenda 22
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Operações Especiais 22.102
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Fazenda 22 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Operações Especiais 22.102
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 28.845.061
 
 Reserva de Contingência 9999 Recursos de Transferências Especiais por Emenda Parlamentar 2495
 
-5.8.99.99 1.500 0000 812.000,00 4.4.40.41 1.500 0000 812.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 812.000,00 4.4.40.41 1.500 0000 812.000,00
 
 TOTAL 812.000,00 TOTAL 812.000,00
 
 META: .Implantação de construção de poços freáticos, na vicinal 11, localizada na zona rural do município de Amajarí
 
-Justificativa: Disponibilizar recursos visando atender a alta demanda dos produtores rurais em todas as comunidades rurais do município de Amajarí, em virtude de que no período de estiagem vários produtores sofrem com a escassez de água e com a construção de poços artesianos será um grande incentivo principalmente aos pequenos produtores oriundos da agricultura familiar, servindo para irrigação de plantios e bebedouros, através de recursos orçamentários de Emenda Parlamentar Individual Impositiva, com .execução na modalidade de transferência especial de acordo com o previsto no art. 113-A, inciso I c/c § 6º, da Constituição do Estado de Roraima
+Justificativa: Disponibilizar recursos visando atender a alta demanda dos produtores rurais em todas as comunidades rurais do município de Amajarí, em virtude de que no período de estiagem vários produtores sofrem com a escassez de água e com a construção de poços artesianos será um grande incentivo principalmente aos pequenos produtores oriundos da agricultura familiar, servindo para irrigação de plantios e bebedouros, através de recursos orçamentários de Emenda Parlamentar Individual Impositiva, com .execução na modalidade de transferência especial de acordo com o previsto no art. 113-A, inciso I c/c § 6º, da Constituição do Estado de Roraima Assinado digitalmente por FRANCISCO
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
 Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 94
 
 PROJETO DE LEI Nº 288/2020 que “Estima a Receita e fixa a Despesa do Estado de Roraima para o exercício financeiro de 2025". AUTORIA: Dep. Isamar Júnior \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_075
 
-Reserva de Contingência 39 Secretaria de Estado da Fazenda 22
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Operações Especiais 22.102
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Fazenda 22 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Operações Especiais 22.102
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 28.845.061
 
 Reserva de Contingência 9999 Recursos de Transferências Especiais por Emenda Parlamentar 2495
 
-5.8.99.99 1.500 0000 750.106,05 3.3.40.41 1.500 0000 750.106,05
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 750.106,05 3.3.40.41 1.500 0000 750.106,05
 
 TOTAL 750.106,05 TOTAL 750.106,05
 
 META: .Serviço de limpeza e dedetização de prédios públicos da Secretaria Municipal de Saúde de Mucajaí
 
-Justificativa: Disponibilizar recursos visando atender a prestação de serviços de controle sanitário integrado no combate a pragas urbana com a realização de limpeza e dedetização de prédios públicos da Secretaria Municipal de Saúde de Mucajaí, através de recursos orçamentários de Emenda Parlamentar Individual Impositiva, através de Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência especial de acordo com o previsto no art. 113-A, inciso I c/c § 6º da Constituição do .Estado de Roraima
+Justificativa: Disponibilizar recursos visando atender a prestação de serviços de controle sanitário integrado no combate a pragas urbana com a realização de limpeza e dedetização de prédios públicos da Secretaria Municipal de Saúde de Mucajaí, através de recursos orçamentários de Emenda Parlamentar Individual Impositiva, através de Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência especial de acordo com o previsto no art. 113-A, inciso I c/c § 6º da Constituição do .Estado de Roraima Assinado digitalmente por FRANCISCO
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
 Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 95
 
 PROJETO DE LEI Nº 288/2020 que “Estima a Receita e fixa a Despesa do Estado de Roraima para o exercício financeiro de 2025". AUTORIA: Dep. Isamar Júnior \_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_\_\_076
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.845.079
 
-Recursos de Emendas Parlamentares na Modalidade Reserva de Contingência 9999 2499 Transferências Especiais Destinadas a Ações de Saúde
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Recursos de Emendas Parlamentares na Modalidade Reserva de Contingência 9999 2499 Transferências Especiais Destinadas a Ações de Saúde
 
-5.8.99.99 1.500 0000 820.000,00 4.4.40.41 1.500 0000 820.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 820.000,00 4.4.40.41 1.500 0000 820.000,00
 
 TOTAL 820.000,00 TOTAL 820.000,00
 
@@ -2043,23 +2091,23 @@ META:.Construção de Unidades Básicas de Saúde-UBS no município de Mucajaí
 
 Justificativa: Disponibilizar recursos visando a melhoria da oferta dos serviços de saúde prestados à população do município de Mucajaí, através de recursos orçamentários de
 
-Emenda Parlamentar Individual Impositiva, através de Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência especial, de acordo com .o previsto no art. 113-A, inciso I c/c § 6º da Constituição do Estado de Roraima
+Emenda Parlamentar Individual Impositiva, através de Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência especial, de acordo com .o previsto no art. 113-A, inciso I c/c § 6º da Constituição do Estado de Roraima Assinado digitalmente por FRANCISCO
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
 Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 96
 
 PROJETO DE LEI Nº 288/2020 que “Estima a Receita e fixa a Despesa do Estado de Roraima para o exercício financeiro de 2025". AUTORIA: Dep. Isamar Júnior \_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_\_077
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.845.079
 
-Recursos de Emendas Parlamentares na Modalidade Reserva de Contingência 9999 2499 Transferências Especiais Destinadas a Ações de Saúde
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Recursos de Emendas Parlamentares na Modalidade Reserva de Contingência 9999 2499 Transferências Especiais Destinadas a Ações de Saúde
 
-5.8.99.99 1.500 0000 820.000,00 3.3.40.41 1.500 0000 820.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 820.000,00 3.3.40.41 1.500 0000 820.000,00
 
 TOTAL 820.000,00 TOTAL 820.000,00
 
@@ -2067,21 +2115,23 @@ META: .Reforma de Unidades Básicas de Saúde-UBS no município de Alto Alegre
 
 Justificativa: Disponibilizar recursos visando a melhoria da oferta dos serviços de saúde prestados à população do município de Alto Alegre, através de Emenda Parlamentar Individual .Impositiva, com execução na modalidade de transferência especial, de acordo com o previsto no 113-A, inciso I, c/c § 6º da Constituição do Estado de Roraima
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
+
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
 Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 97
 
 PROJETO DE LEI Nº 288/2020 que “Estima a Receita e fixa a Despesa do Estado de Roraima para o exercício financeiro de 2025". AUTORIA: Dep. Isamar Júnior \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_078
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.845.079
 
-Recursos de Emendas Parlamentares na Modalidade Reserva de Contingência 9999 2499 Transferências Especiais Destinadas a Ações de Saúde
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Recursos de Emendas Parlamentares na Modalidade Reserva de Contingência 9999 2499 Transferências Especiais Destinadas a Ações de Saúde
 
-5.8.99.99 1.500 0000 402.000,00 4.4.40.41 1.500 0000 402.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 402.000,00 4.4.40.41 1.500 0000 402.000,00
 
 TOTAL 402.000,00 TOTAL 402.000,00
 
@@ -2089,21 +2139,23 @@ META:.Construção de 01 (uma) Academia de Saúde no município de Cantá
 
 Justificativa: Disponibilizar recursos visando a melhoria da oferta dos serviços de saúde prestados à população do município de Cantá, através de Emenda Parlamentar Individual .Impositiva, com execução na modalidade de transferência especial, de acordo com o previsto no art. 113-A, inciso I, c/c § 6º da Constituição do Estado de Roraima
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
+
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
 Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 98
 
 PROJETO DE LEI Nº 288/2020 que “Estima a Receita e fixa a Despesa do Estado de Roraima para o exercício financeiro de 2025". AUTORIA: Dep. Isamar Júnior \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_079
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.845.079
 
-Recursos de Emendas Parlamentares na Modalidade Reserva de Contingência 9999 2499 Transferências Especiais Destinadas a Ações de Saúde
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Recursos de Emendas Parlamentares na Modalidade Reserva de Contingência 9999 2499 Transferências Especiais Destinadas a Ações de Saúde
 
-5.8.99.99 1.500 0000 520.106,05 4.4.40.41 1.500 0000 520.106,05
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 520.106,05 4.4.40.41 1.500 0000 520.106,05
 
 TOTAL 520.106,05 TOTAL 520.106,05
 
@@ -2111,21 +2163,23 @@ META: .Conclusão da Construção de Unidades Básicas de Saúde-UBS na comunida
 
 Justificativa: Disponibilizar recursos visando a melhoria da oferta dos serviços de saúde prestados à população do município de Amajari, através de Emenda Parlamentar Individual .Impositiva, com execução na modalidade de transferência especial de acordo com o previsto no art. 113-A, inciso I, c/c § 6º da Constituição do Estado de Roraima
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
+
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
 Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 99
 
 PROJETO DE LEI Nº 288/2020 que “Estima a Receita e fixa a Despesa do Estado de Roraima para o exercício financeiro de 2025". AUTORIA: Dep. Isamar Júnior \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_080
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.845.079
 
-Recursos de Emendas Parlamentares na Modalidade Reserva de Contingência 9999 2499 Transferências Especiais Destinadas a Ações de Saúde
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Recursos de Emendas Parlamentares na Modalidade Reserva de Contingência 9999 2499 Transferências Especiais Destinadas a Ações de Saúde
 
-5.8.99.99 1.500 0000 300.000,00 4.4.40.41 1.500 0000 300.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 300.000,00 4.4.40.41 1.500 0000 300.000,00
 
 TOTAL 300.000,00 TOTAL 300.000,00
 
@@ -2133,21 +2187,23 @@ META:.Aquisição de equipamento médico-hospitalares para atender as Unidades B
 
 Justificativa: Disponibilizar recursos visando a melhoria da oferta dos serviços de saúde prestados à população do município de Amajarí, através de Emenda Parlamentar Individual .Impositiva, com execução na modalidade de transferência especial, de acordo com o previsto no art. 113-A, inciso I c/c § 6º da Constituição do Estado de Roraima
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
+
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
 Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 100
 
 AUTORIA: Dep. Joilma Teodora \_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_\_081
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
 
-Reserva de Contingência 9999 Reforma de Unidades de Saúde 2370
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Reforma de Unidades de Saúde 2370
 
-5.8.99.99 1.500 0000 500.000,00 3.3.40.41 1.500 0000 500.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 500.000,00 3.3.40.41 1.500 0000 500.000,00
 
 TOTAL 500.000,00 TOTAL 500.000,00
 
@@ -2155,21 +2211,23 @@ META:.Reforma da Unidades de Saúde do Município de São João da Baliza
 
 Justificativa: Disponibilizar recursos objetivando a melhoria dos serviços de saúde prestados à população do Município de São João da Baliza, através de Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência com finalidade definida, de acordo com o previsto no art. 113-A, § 4º , Inciso II, da Constituição do .Estado de Roraima
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
+
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
 Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 101
 
 AUTORIA: Dep. Joilma Teodora \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_082
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
 
-Reserva de Contingência 9999 Reforma de Unidades de Saúde 2370
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Reforma de Unidades de Saúde 2370
 
-5.8.99.99 1.500 0000 400.000,00 3.3.40.41 1.500 0000 400.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 400.000,00 3.3.40.41 1.500 0000 400.000,00
 
 TOTAL 400.000,00 TOTAL 400.000,00
 
@@ -2177,21 +2235,23 @@ META:.Reforma da Unidades de Saúde do Município de São Luiz do Anauá
 
 Justificativa: Disponibilizar recursos objetivando a melhoria dos serviços de saúde prestados à população do Município de São Luiz do Anauá, através de Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência com finalidade definida, de acordo com o previsto no art. 113-A, § 4º , Inciso II, da Constituição do .Estado de Roraima
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
+
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
 Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 102
 
 AUTORIA: Dep. Joilma Teodora \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_083
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
 
-Reserva de Contingência 9999 Reforma de Unidades de Saúde 2370
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Reforma de Unidades de Saúde 2370
 
-5.8.99.99 1.500 0000 1.962.106,05 3.3.40.41 1.500 0000 1.962.106,05
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 1.962.106,05 3.3.40.41 1.500 0000 1.962.106,05
 
 TOTAL 1.962.106,05 TOTAL 1.962.106,05
 
@@ -2199,19 +2259,23 @@ META:.Reforma da Unidades de Saúde do Município de Rorainópolis
 
 Justificativa: Disponibilizar recursos objetivando a melhoria dos serviços de saúde prestados à população do Município de Rorainópolis, através de Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência com finalidade definida, de acordo com o previsto no art. 113-A, § 4º , Inciso II, da Constituição do Estado de .Roraima
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
+
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
 Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 103
 
 AUTORIA: Dep. Joilma Teodora \_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_\_084
 
-Reserva de Contingência 39 Secretaria de Estado de Infra-estrutura 21
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado da Infraestrutura 21.101
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado de Infra-estrutura 21 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado da Infraestrutura 21.101
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 26.782.075
 
-Reserva de Contingência 9999 Manutenção de Estradas Vicinais 2226
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Manutenção de Estradas Vicinais 2226
+
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP.
 
 5.8.99.99 1.500 0000 2.862.106,05 3.3.90.39 1.500 0000 2.862.106,05
 
@@ -2221,21 +2285,23 @@ META: .Manutenção de estradas vicinais no Estado de Roraima
 
 Justificativa: Disponibilizar recursos objetivando a melhoria da trafegabilidade, bem como facilitar o escoamento da produção nos municípios do Estado de Roraima, através de .Emenda Parlamentar Individual Impositiva de acordo com o previsto no art. 113, § 5°, da Constituição do Estado de Roraima
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
+
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
 Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 104
 
 AUTORIA: Dep. Jorge Everton \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_085
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.845.079
 
-Recursos de Emendas Parlamentares na Modalidade Reserva de Contingência 9999 2499 Transferências Especiais Destinadas a Ações de Saúde
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Recursos de Emendas Parlamentares na Modalidade Reserva de Contingência 9999 2499 Transferências Especiais Destinadas a Ações de Saúde
 
-5.8.99.99 1.500 0000 1.862.106,05 4.4.40.41 1.500 0000 1.862.106,05
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 1.862.106,05 4.4.40.41 1.500 0000 1.862.106,05
 
 TOTAL 1.862.106,05 TOTAL 1.862.106,05
 
@@ -2245,21 +2311,23 @@ Justificativa: Disponibilizar recursos visando a melhoria da oferta dos serviço
 
 Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência especial, de acordo com o previsto art. 113-A , inciso I c/c § 6º, da Constituição .do Estado de Roraima
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
+
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
 Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 105
 
 AUTORIA: Dep. Jorge Everton \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_086
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.845.079
 
-Recursos de Emendas Parlamentares na Modalidade Reserva de Contingência 9999 2499 Transferências Especiais Destinadas a Ações de Saúde
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Recursos de Emendas Parlamentares na Modalidade Reserva de Contingência 9999 2499 Transferências Especiais Destinadas a Ações de Saúde
 
-5.8.99.99 1.500 0000 1.000.000,00 4.4.40.41 1.500 0000 1.000.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 1.000.000,00 4.4.40.41 1.500 0000 1.000.000,00
 
 TOTAL 1.000.000,00 TOTAL 1.000.000,00
 
@@ -2269,21 +2337,23 @@ Justificativa: Disponibilizar recursos visando a melhoria da oferta dos serviço
 
 Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência especial, de acordo com o previsto art. 113-A , inciso I c/c § 6º, da Constituição .do Estado de Roraima
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
+
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
 Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 106
 
 AUTORIA: Dep. Jorge Everton \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_087
 
-Reserva de Contingência 39 Secretaria de Estado da Fazenda 22
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Operações Especiais 22.102
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Fazenda 22 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Operações Especiais 22.102
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 28.845.061
 
 Reserva de Contingência 9999 Recursos de Transferências Especiais por Emenda Parlamentar 2495
 
-5.8.99.99 1.500 0000 1.452.106,05 4.4.40.41 1.500 0000 1.452.106,05
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 1.452.106,05 4.4.40.41 1.500 0000 1.452.106,05
 
 TOTAL 1.452.106,05 TOTAL 1.452.106,05
 
@@ -2291,21 +2361,23 @@ META: .Aquisição de mobiliário para atender as escolas da rede municipal do m
 
 Justificativa: Disponibilizar recursos visando a melhoria da oferta dos serviços de educação prestados à população do município de Rorainópolis, através de recursos orçamentários de Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência especial, de acordo com o previsto art. 113-A, inciso I c/c § 6º, da .Constituição do Estado de Roraima
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
+
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
 Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 107
 
 AUTORIA: Dep. Jorge Everton \_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_\_088
 
-Reserva de Contingência 39 Secretaria de Estado da Fazenda 22
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Operações Especiais 22.102
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Fazenda 22 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Operações Especiais 22.102
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 28.845.061
 
 Reserva de Contingência 9999 Recursos de Transferências Especiais por Emenda Parlamentar 2495
 
-5.8.99.99 1.500 0000 1.410.000,00 3.3.40.41 1.500 0000 1.410.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 1.410.000,00 3.3.40.41 1.500 0000 1.410.000,00
 
 TOTAL 1.410.000,00 TOTAL 1.410.000,00
 
@@ -2313,21 +2385,23 @@ META: .Aquisição de Kits para merenda escolar para atender a rede municipal do
 
 Justificativa: Disponibilizar recursos visando a melhoria da oferta dos serviços de educação prestados à população do município de Rorainópolis, através de recursos orçamentários de Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência especial, de acordo com o previsto no art. 113-A, inciso I c/c § 6º, da .Constituição do Estado de Roraima
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
+
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
 Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 108
 
 AUTORIA: Dep. Lucas Souza \_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_\_\_089
 
-Reserva de Contingência 39 Secretaria de Estado do Trabalho e Bem-Estar Social 23
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado do Trabalho e Bem-Estar Social 23.101
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado do Trabalho e Bem-Estar Social 23 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado do Trabalho e Bem-Estar Social 23.101
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 08.812.085
 
-Reserva de Contingência 9999 Mis esporte - Mais Cidadania 2470
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Mis esporte - Mais Cidadania 2470
 
-5.8.99.99 1.500 0000 2.862.106,05 3.3.90.39 1.500 0000 2.862.106,05
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 2.862.106,05 3.3.90.39 1.500 0000 2.862.106,05
 
 TOTAL 2.862.106,05 TOTAL 2.862.106,05
 
@@ -2335,21 +2409,23 @@ META: Contratação de empresa especializada na prestação de serviços de curs
 
 Justificativa: Garantir recursos para a Secretaria de Estado do Trabalho e Bem - Estar Social, visando fortalecer o projeto vida ativa - atividades esportivas destinadas às pessoas em situação de vulnerabilidade social, através de Emenda Parlamentar Individual Impositiva, de acordo com o previsto no art. 113, § 5º da Constituição do Estado de .Roraima
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
+
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
 Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 109
 
 AUTORIA: Dep. Lucas Souza \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_090
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
 
-Reserva de Contingência 9999 Assistência Especializada em Saúde 2174
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Assistência Especializada em Saúde 2174
 
-5.8.99.99 1.500 0000 1.500.000,00 3.3.40.41 1.500 0000 1.500.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 1.500.000,00 3.3.40.41 1.500 0000 1.500.000,00
 
 TOTAL 1.500.000,00 TOTAL 1.500.000,00
 
@@ -2357,27 +2433,23 @@ META:Contratação de empresa especializada em treinamento de profissionais de n
 
 Justificativa: Garantir a continuidade dos serviços, evitando desabastecimento que comprometam o atendimento, em virtude da crescente demanda de pacientes pediátricos do Estado de Roraima, através de Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência com finalidade definida, de acordo com o .previsto no art. 113-A, § 4º, Inciso II, da Constituição do Estado de Roraima
 
-FRANCISCODOS SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
 
-DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM
+FRANCISCODOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
-
-Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 110
-
-71764200Data: 2025.01.16 16:44:34-04'00'
+Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 110 Razão: Eu sou o autor deste documento Localização: 71764200Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Dep. Lucas Souza \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_091
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
 
-Reserva de Contingência 9999 Assistência Farmacêutica e Insumos Estratégicos 2251
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Assistência Farmacêutica e Insumos Estratégicos 2251
 
-5.8.99.99 1.500 0000 150.000,00 3.3.40.41 1.500 0000 150.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 150.000,00 3.3.40.41 1.500 0000 150.000,00
 
 TOTAL 150.000,00 TOTAL 150.000,00
 
@@ -2385,27 +2457,23 @@ META:.Contratação de empresa especializada para fornecimento de material médi
 
 Justificativa: Garantir a continuidade dos serviços, evitando desabastecimento que comprometam o atendimento, em virtude da crescente demanda de pacientes pediátricos do Estado de Roraima, através de Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência com finalidade definida, de acordo com o previsto no .art. 113-A, § 4º, Inciso II, da Constituição do Estado de Roraima .
 
-FRANCISCODOS SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
 
-DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM
+FRANCISCODOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
-
-Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 111
-
-71764200Data: 2025.01.16 16:44:34-04'00'
+Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 111 Razão: Eu sou o autor deste documento Localização: 71764200Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Dep. Lucas Souza \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_092
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
 
-Reserva de Contingência 9999 Aparelhamento de Unidades de Saúde 3298
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Aparelhamento de Unidades de Saúde 3298
 
-5.8.99.99 1.500 0000 112.106,05 4.4.40.41 1.500 0000 112.106,05
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 112.106,05 4.4.40.41 1.500 0000 112.106,05
 
 TOTAL 112.106,05 TOTAL 112.106,05
 
@@ -2415,21 +2483,23 @@ Justificativa: Garantir a segurança, eficácia e qualidade dos procedimentos m�
 
 Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência com finalidade definida, de acordo com o previsto no art. 113-A, § 4º, Inciso II, .da Constituição do Estado de Roraima
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
+
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
 Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 112
 
 AUTORIA: Dep. Lucas Souza \_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_\_093
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
 
-Reserva de Contingência 9999 Aparelhamento de Unidades de Saúde 3298
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Aparelhamento de Unidades de Saúde 3298
 
-5.8.99.99 1.500 0000 1.000.000,00 3.3.40.41 1.500 0000 1.000.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 1.000.000,00 3.3.40.41 1.500 0000 1.000.000,00
 
 TOTAL 1.000.000,00 TOTAL 1.000.000,00
 
@@ -2437,25 +2507,21 @@ META: Contratação de empresa especializada para locação com manutenção de 
 
 Justificativa: Garantir o fornecimento de equipamento médico - hospitalar para atender às demandas do Hospital da Criança Santo Antônio-HCSA e o SAMU, visando assegurar a qualidade e a continuidade dos serviços prestados à população infantil, através de Emenda Parlamentar Individual Impositiva, com execução na modalidade de .transferência com finalidade definida, de acordo com o previsto no art. 113-A, § 4º, Inciso II, da Constituição do Estado de Roraima
 
-FRANCISCODOS SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
 
-DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM
+FRANCISCODOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
-
-Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 113
-
-71764200Data: 2025.01.16 16:44:34-04'00'
+Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 113 Razão: Eu sou o autor deste documento Localização: 71764200Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Dep. Lucas Souza \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_094
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601 FUNCIONAL / PROGRAMÁTICA: FUNCIONAL / PROGRAMÁTICA: 99.999.099 10.302.078
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601 FUNCIONAL / PROGRAMÁTICA: FUNCIONAL / PROGRAMÁTICA: 99.999.099 10.302.078
 
-Reserva de Contingência 9999 Aparelhamento de Unidades de Saúde 3298
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Aparelhamento de Unidades de Saúde 3298
 
-5.8.99.99 1.500 0000 100.000,00 4.4.40.41 1.500 0000 100.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 100.000,00 4.4.40.41 1.500 0000 100.000,00
 
 TOTAL 100.000,00 TOTAL 100.000,00
 
@@ -2463,21 +2529,23 @@ META: Aquisição de material permanente terapêutico para atender a rede de ate
 
 Justificativa: Oferecer serviços de qualidade, garantindo o adequado funcionamento das atividades hospitalares com apoio de materiais /equipamentos para o atendimento da comunidade, através de Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência com finalidade definida, de acordo com o previsto no .art. 113-A, § 4º, Inciso II, da Constituição do Estado de Roraima
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
+
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
 Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 114
 
 AUTORIA: Dep. Marcelo Cabral \_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_\_095
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.845.079
 
-Recursos de Emendas Parlamentares na Modalidade Reserva de Contingência 9999 2499 Transferências Especiais Destinadas a Ações de Saúde
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Recursos de Emendas Parlamentares na Modalidade Reserva de Contingência 9999 2499 Transferências Especiais Destinadas a Ações de Saúde
 
-5.8.99.99 1.500 0000 2.000.000,00 4.4.40.41 1.500 0000 2.000.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 2.000.000,00 4.4.40.41 1.500 0000 2.000.000,00
 
 TOTAL 2.000.000,00 TOTAL 2.000.000,00
 
@@ -2487,21 +2555,23 @@ Justificativa: Disponibilizar recursos visando a melhoria da oferta dos serviço
 
 Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência especial, de acordo com o previsto no art. 113-A, inciso I c/c 6º, da .Constituição Estadual do Estado de Roraima
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
+
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
 Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 115
 
 AUTORIA: Dep. Marcelo Cabral \_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_\_096
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.845.079
 
-Recursos de Emendas Parlamentares na Modalidade Reserva de Contingência 9999 2499 Transferências Especiais Destinadas a Ações de Saúde
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Recursos de Emendas Parlamentares na Modalidade Reserva de Contingência 9999 2499 Transferências Especiais Destinadas a Ações de Saúde
 
-5.8.99.99 1.500 0000 862.106,05 4.4.40.41 1.500 0000 862.106,05
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 862.106,05 4.4.40.41 1.500 0000 862.106,05
 
 TOTAL 862.106,05 TOTAL 862.106,05
 
@@ -2509,25 +2579,21 @@ META:Aquisição de equipamentos médico-hospitalares para atender as unidades d
 
 Justificativa: Disponibilizar recursos visando a melhoria da oferta dos serviços de saúde prestados à população do município de Cantá, através de recursos orçamentários de Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência especial, de acordo com o previsto no art. 113-A, inciso I c/c 6º, da Constituição .Estadual do Estado de Roraima
 
-FRANCISCODOS SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
 
-DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM
+FRANCISCODOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
-
-Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 116
-
-71764200Data: 2025.01.16 16:44:34-04'00'
+Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 116 Razão: Eu sou o autor deste documento Localização: 71764200Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Dep. Marcelo Cabral \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_097
 
-Reserva de Contingência 39 Secretaria de Estado da Fazenda 22
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Operações Especiais 22.102 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 28.845.061
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Fazenda 22 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Operações Especiais 22.102 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 28.845.061
 
 Reserva de Contingência 9999 Recursos de Transferências Especiais por Emenda Parlamentar 2495
 
-5.8.99.99 1.500 0000 1.000.000,00 4.4.40.41 1.500 0000 1.000.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 1.000.000,00 4.4.40.41 1.500 0000 1.000.000,00
 
 TOTAL 1.000.000,00 TOTAL 1.000.000,00
 
@@ -2535,19 +2601,21 @@ META:.Atender despesa com construção de rede eletrificação rural no municíp
 
 Justificativa: Disponibilizar recursos para atender obra de eletrificação rural para ampliação de redes das vicinais no município de Cantá, com execução na modalidade de .transferência especial, de acordo com o previsto no art. 113-A, inciso I c/c § 6º, da Constituição Estadual do Estado de Roraima
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
+
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
 Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 117
 
 AUTORIA: Dep. Marcelo Cabral \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_098
 
-Reserva de Contingência 39 Secretaria de Estado da Fazenda 22
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Operações Especiais 22.102 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 28.845.061
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Fazenda 22 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Operações Especiais 22.102 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 28.845.061
 
 Reserva de Contingência 9999 Recursos de Transferências Especiais por Emenda Parlamentar 2495
 
-5.8.99.99 1.500 0000 862.106,05 3.3.40.41 1.500 0000 862.106,05
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 862.106,05 3.3.40.41 1.500 0000 862.106,05
 
 TOTAL 862.106,05 TOTAL 862.106,05
 
@@ -2555,19 +2623,21 @@ META:.Atender despesas administrativas da Secretaria Municipal de Infraestrutura
 
 Justificativa: Disponibilizar recursos para Atender despesas administrativas da Secretaria Municipal de Infraestrutura e Obras do município de Caroebe, com execução na modalidade .de transferência especial, de acordo com o previsto no art. 113-A, inciso I c/c § 6º, da Constituição Estadual do Estado de Roraima
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
+
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
 Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 118
 
 AUTORIA: Dep. Marcelo Cabral \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_099
 
-Reserva de Contingência 39 Secretaria de Estado da Fazenda 22
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Operações Especiais 22.102 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 28.845.061
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Fazenda 22 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Operações Especiais 22.102 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 28.845.061
 
 Reserva de Contingência 9999 Recursos de Transferências Especiais por Emenda Parlamentar 2495
 
-5.8.99.99 1.500 0000 1.000.000,00 4.4.40.41 1.500 0000 1.000.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 1.000.000,00 4.4.40.41 1.500 0000 1.000.000,00
 
 TOTAL 1.000.000,00 TOTAL 1.000.000,00
 
@@ -2575,161 +2645,155 @@ META:Atender despesa com reequilíbrio econômico-financeiro da contratação de
 
 Justificativa: Disponibilizar recursos objetivando a melhoria da trafegabilidade, bem como facilitar o escoamento da produção , com execução na modalidade de transferência especial, .de acordo com o previsto no art. 113-A, inciso I c/c § 6º, da Constituição Estadual do Estado de Roraima
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
+
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
 Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 119
 
 AUTORIA: Dep. Marcinho Belota \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_100
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.305.038
 
-Implementação de Ações das Vigilâncias Epidemiológica e Reserva de Contingência 9999 2176 Ambiental para a Prevenção e o Controle de Doenças
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Implementação de Ações das Vigilâncias Epidemiológica e Reserva de Contingência 9999 2176 Ambiental para a Prevenção e o Controle de Doenças
 
-5.8.99.99 1.500 0000 1.422.106,05 3.3.40.41 1.500 0000 1.422.106,05
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 1.422.106,05 3.3.40.41 1.500 0000 1.422.106,05
 
 TOTAL 1.422.106,05 TOTAL 1.422.106,05
 
 META: Desenvolvimento e execução de ações de vigilância e saúde, com foco na promoção e proteção da saúde humana, voltadas para o controle da .população e vacinação de :animais domésticos no município de Boa Vista
 
-Justificativa: Disponibilizar recursos objetivando o desenvolvimento e execução de ações de vigilância e saúde, com foco na promoção e proteção da saúde humana, voltadas para o controle da população e vacinação de animais domésticos no município de Boa Vista, através de Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência com finalidade definida, de acordo com o previsto no art. 113-A, § 4º, Inciso II, da Constituição do Estado de Roraima
+Justificativa: Disponibilizar recursos objetivando o desenvolvimento e execução de ações de vigilância e saúde, com foco na promoção e proteção da saúde humana, voltadas para o controle da população e vacinação de animais domésticos no município de Boa Vista, através de Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência com finalidade definida, de acordo com o previsto no art. 113-A, § 4º, Inciso II, da Constituição do Estado de Roraima Assinado digitalmente por FRANCISCO
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
 Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 120
 
 AUTORIA: Dep. Marcinho Belota \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_101
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.305.038
 
-Implementação de Ações das Vigilâncias Epidemiológica e Reserva de Contingência 9999 2176 Ambiental para a Prevenção e o Controle de Doenças
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Implementação de Ações das Vigilâncias Epidemiológica e Reserva de Contingência 9999 2176 Ambiental para a Prevenção e o Controle de Doenças
 
-5.8.99.99 1.500 0000 240.000,00 3.3.40.41 1.500 0000 240.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 240.000,00 3.3.40.41 1.500 0000 240.000,00
 
 TOTAL 240.000,00 TOTAL 240.000,00
 
 META: Desenvolvimento e execução de ações de vigilância e saúde, com foco na promoção e proteção da saúde humana, voltadas para o controle da .população e vacinação de .animais domésticos no município de Alto Alegre
 
-Justificativa: Disponibilizar recursos objetivando o desenvolvimento e execução de ações de vigilância e saúde, com foco na promoção e proteção da saúde humana, voltadas para o controle da população e vacinação de animais domésticos no município de Alto Alegre, através de Emenda Parlamentar Individual Impositiva, com execução na .modalidade de transferência com finalidade definida, de acordo com o previsto no art. 113-A, § 4º, Inciso II, da Constituição do Estado de Roraima
+Justificativa: Disponibilizar recursos objetivando o desenvolvimento e execução de ações de vigilância e saúde, com foco na promoção e proteção da saúde humana, voltadas para o controle da população e vacinação de animais domésticos no município de Alto Alegre, através de Emenda Parlamentar Individual Impositiva, com execução na .modalidade de transferência com finalidade definida, de acordo com o previsto no art. 113-A, § 4º, Inciso II, da Constituição do Estado de Roraima Assinado digitalmente por FRANCISCO
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
 Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 121
 
 AUTORIA: Dep. Marcinho Belota \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_102
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.305.038
 
-Implementação de Ações das Vigilâncias Epidemiológica e Reserva de Contingência 9999 2176 Ambiental para a Prevenção e o Controle de Doenças
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Implementação de Ações das Vigilâncias Epidemiológica e Reserva de Contingência 9999 2176 Ambiental para a Prevenção e o Controle de Doenças
 
-5.8.99.99 1.500 0000 240.000,00 3.3.40.41 1.500 0000 240.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 240.000,00 3.3.40.41 1.500 0000 240.000,00
 
 TOTAL 240.000,00 TOTAL 240.000,00
 
 META: Desenvolvimento e execução de ações de vigilância e saúde, com foco na promoção e proteção da saúde humana, voltadas para o controle da .população e vacinação de .animais domésticos no município de Rorainópolis
 
-Justificativa: Disponibilizar recursos objetivando o desenvolvimento e execução de ações de vigilância e saúde, com foco na promoção e proteção da saúde humana, voltadas para o controle da população s de animais domésticos no município de Rorainópolis, através de Emenda Parlamentar Individual Impositiva, com execução na modalidade de .transferência com finalidade definida de acordo com o previsto no art. 113-A, § 4º, Inciso II, da Constituição do Estado de Roraima
+Justificativa: Disponibilizar recursos objetivando o desenvolvimento e execução de ações de vigilância e saúde, com foco na promoção e proteção da saúde humana, voltadas para o controle da população s de animais domésticos no município de Rorainópolis, através de Emenda Parlamentar Individual Impositiva, com execução na modalidade de .transferência com finalidade definida de acordo com o previsto no art. 113-A, § 4º, Inciso II, da Constituição do Estado de Roraima Assinado digitalmente por FRANCISCO
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
 Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 122
 
 AUTORIA: Dep. Marcinho Belota \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_103
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.305.038
 
-Implementação de Ações das Vigilâncias Epidemiológica e Reserva de Contingência 9999 2176 Ambiental para a Prevenção e o Controle de Doenças
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Implementação de Ações das Vigilâncias Epidemiológica e Reserva de Contingência 9999 2176 Ambiental para a Prevenção e o Controle de Doenças
 
-5.8.99.99 1.500 0000 480.000,00 3.3.40.41 1.500 0000 480.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 480.000,00 3.3.40.41 1.500 0000 480.000,00
 
 TOTAL 480.000,00 TOTAL 480.000,00
 
 META: Desenvolvimento e execução de ações de vigilância e saúde, com foco na promoção e proteção da saúde humana, voltadas para o controle da .população e vacinação de .animais domésticos no município de Uiramutã
 
-Justificativa: Disponibilizar recursos objetivando o desenvolvimento e execução de ações de vigilância e saúde, com foco na promoção e proteção da saúde humana, voltadas para o controle da população s de animais domésticos no município de Uiramutã, através de Emenda Parlamentar Individual Impositiva, com execução na modalidade de .transferência com finalidade definida de acordo com o previsto no art. 113-A, § 4º, Inciso II, da Constituição do Estado de Roraima
+Justificativa: Disponibilizar recursos objetivando o desenvolvimento e execução de ações de vigilância e saúde, com foco na promoção e proteção da saúde humana, voltadas para o controle da população s de animais domésticos no município de Uiramutã, através de Emenda Parlamentar Individual Impositiva, com execução na modalidade de .transferência com finalidade definida de acordo com o previsto no art. 113-A, § 4º, Inciso II, da Constituição do Estado de Roraima Assinado digitalmente por FRANCISCO
 
-DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
-
-Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 123
-
-71764200Data: 2025.01.16 16:44:34-04'00'
+Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 123 Razão: Eu sou o autor deste documento Localização: 71764200Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Dep. Marcinho Belota \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_104
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.305.038
 
-Implementação de Ações das Vigilâncias Epidemiológica e Reserva de Contingência 9999 2176 Ambiental para a Prevenção e o Controle de Doenças
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Implementação de Ações das Vigilâncias Epidemiológica e Reserva de Contingência 9999 2176 Ambiental para a Prevenção e o Controle de Doenças
 
-5.8.99.99 1.500 0000 240.000,00 3.3.40.41 1.500 0000 240.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 240.000,00 3.3.40.41 1.500 0000 240.000,00
 
 TOTAL 240.000,00 TOTAL 240.000,00
 
 META: Desenvolvimento e execução de ações de vigilância e saúde, com foco na promoção e proteção da saúde humana, voltadas para o controle da .população e vacinação de .animais domésticos no município de Caracaraí
 
-Justificativa: Disponibilizar recursos objetivando o desenvolvimento e execução de ações de vigilância e saúde, com foco na promoção e proteção da saúde humana, voltadas para o controle da população s de animais domésticos no município de Caracaraí, através de Emenda Parlamentar Individual Impositiva, com execução na modalidade de .transferência com finalidade definida de acordo com o previsto no art. 113-A, § 4º, Inciso II, da Constituição do Estado de Roraima
+Justificativa: Disponibilizar recursos objetivando o desenvolvimento e execução de ações de vigilância e saúde, com foco na promoção e proteção da saúde humana, voltadas para o controle da população s de animais domésticos no município de Caracaraí, através de Emenda Parlamentar Individual Impositiva, com execução na modalidade de .transferência com finalidade definida de acordo com o previsto no art. 113-A, § 4º, Inciso II, da Constituição do Estado de Roraima Assinado digitalmente por FRANCISCO
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
 Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 124
 
 AUTORIA: Dep. Marcinho Belota \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_105
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.305.038
 
-Implementação de Ações das Vigilâncias Epidemiológica e Reserva de Contingência 9999 2176 Ambiental para a Prevenção e o Controle de Doenças
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Implementação de Ações das Vigilâncias Epidemiológica e Reserva de Contingência 9999 2176 Ambiental para a Prevenção e o Controle de Doenças
 
-5.8.99.99 1.500 0000 240.000,00 3.3.40.41 1.500 0000 240.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 240.000,00 3.3.40.41 1.500 0000 240.000,00
 
 TOTAL 240.000,00 TOTAL 240.000,00
 
 META: Desenvolvimento e execução de ações de vigilância e saúde, com foco na promoção e proteção da saúde humana, voltadas para o controle da .população e vacinação de .animais domésticos no município de Mucajaí
 
-Justificativa: Disponibilizar recursos objetivando o desenvolvimento e execução de ações de vigilância e saúde, com foco na promoção e proteção da saúde humana, voltadas para o controle da população s de animais domésticos no município de Mucajaí, através de Emenda Parlamentar Individual Impositiva, com execução na modalidade de .transferência com finalidade definida de acordo com o previsto no art. 113-A, § 4º, Inciso II, da Constituição do Estado de Roraima
+Justificativa: Disponibilizar recursos objetivando o desenvolvimento e execução de ações de vigilância e saúde, com foco na promoção e proteção da saúde humana, voltadas para o controle da população s de animais domésticos no município de Mucajaí, através de Emenda Parlamentar Individual Impositiva, com execução na modalidade de .transferência com finalidade definida de acordo com o previsto no art. 113-A, § 4º, Inciso II, da Constituição do Estado de Roraima Assinado digitalmente por FRANCISCO
 
-DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
-
-Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 125
-
-71764200Data: 2025.01.16 16:44:34-04'00'
+Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 125 Razão: Eu sou o autor deste documento Localização: 71764200Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Dep. Marcinho Belota \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_106
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
 
-Reserva de Contingência 9999 Assistência Especializada em Saúde 2174
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Assistência Especializada em Saúde 2174
 
-5.8.99.99 1.500 0000 700.000,00 3.3.50.41 1.500 0000 700.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 700.000,00 3.3.50.41 1.500 0000 700.000,00
 
 TOTAL 700.000,00 TOTAL 700.000,00
 
@@ -2737,21 +2801,23 @@ META:Ações para inclusão de pessoas com transtorno do espectro autista, com a
 
 Justificativa: Disponibilizar recursos objetivando inclusão de pessoas com transtorno do espectro autista, através de Emenda Parlamentar Individual Impositiva, com execução na .modalidade de transferência com finalidade definida de acordo com o previsto no art. 113, § 5º, da Constituição do Estado de Roraima
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
+
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
 Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 126
 
 AUTORIA: Dep. Marcinho Belota \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_107
 
-Reserva de Contingência 39 Secretaria de Estado da Educação e Desporto 17
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado da Educação e Desporto 17.101
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Educação e Desporto 17 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado da Educação e Desporto 17.101
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 12.128.029
 
-Reserva de Contingência 9999 Capacitação e Habilitação de Profissionais para a Educação 2196
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Capacitação e Habilitação de Profissionais para a Educação 2196
 
-5.8.99.99 1.500 0000 900.000,00 3.3.50.41 1.500 0000 900.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 900.000,00 3.3.50.41 1.500 0000 900.000,00
 
 TOTAL 900.000,00 TOTAL 900.000,00
 
@@ -2759,21 +2825,23 @@ META:Ações para cuidado de saúde mental dos professores e tutores de pessoas 
 
 Justificativa: Disponibilizar recursos objetivando inclusão de pessoas com transtorno do espectro autista, através de Emenda Parlamentar Individual Impositiva, com execução na .modalidade de transferência com finalidade definida de acordo com o previsto no art. 113, § 5º da Constituição do Estado de Roraima
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
+
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
 Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 127
 
 AUTORIA: Dep. Marcinho Belota \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_108
 
-Reserva de Contingência 39 Assembleia legislativa do Estado de Roraima 01
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Assembleia legislativa do Estado de Roraima 01.101
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Assembleia legislativa do Estado de Roraima 01 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Assembleia legislativa do Estado de Roraima 01.101
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 01.031.001
 
-Reserva de Contingência 9999 Implementação das Atividades Legislativas 2011
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Implementação das Atividades Legislativas 2011
 
-5.8.99.99 1.500 0000 1.262.106,05 3.3.90.39 1.500 0000 1.262.106,05
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 1.262.106,05 3.3.90.39 1.500 0000 1.262.106,05
 
 TOTAL 1.262.106,05 TOTAL 1.262.106,05
 
@@ -2781,21 +2849,23 @@ META: Reforço de dotação ao orçamento da Assembleia Legislativa do Estado de
 
 Justificativa: Recursos para atender despesas das atividades administrativas da Assembleia Legislativa do Estado de Roraima visando garantir o pleno funcionamento de suas .atividades finalísticas, através de Emenda Parlamentar Individual Impositiva, de acordo com o previsto no § 5º do art. 113 da Constituição do Estado de Roraima .
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
+
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
 Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 128
 
 AUTORIA: Dep. Marcos Jorge \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_109
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.845.079
 
-Recursos de Emendas Parlamentares na Modalidade Reserva de Contingência 9999 2499 Transferências Especiais Destinadas a Ações de Saúde
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Recursos de Emendas Parlamentares na Modalidade Reserva de Contingência 9999 2499 Transferências Especiais Destinadas a Ações de Saúde
 
-5.8.99.99 1.500 0000 300.000,00 4.4.40.41 1.500 0000 300.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 300.000,00 4.4.40.41 1.500 0000 300.000,00
 
 TOTAL 300.000,00 TOTAL 300.000,00
 
@@ -2805,21 +2875,23 @@ Justificativa: Disponibilizar recursos visando a melhoria da oferta dos serviço
 
 Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência especial, de acordo com o previsto no art. 113-A, inciso I c/c § 6º da Constituição do Estado de Roraima
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
+
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
 Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 129
 
 AUTORIA: Dep. Marcos Jorge \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_110
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.845.079
 
-Recursos de Emendas Parlamentares na Modalidade Reserva de Contingência 9999 2499 Transferências Especiais Destinadas a Ações de Saúde
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Recursos de Emendas Parlamentares na Modalidade Reserva de Contingência 9999 2499 Transferências Especiais Destinadas a Ações de Saúde
 
-5.8.99.99 1.500 0000 845.000,00 4.4.40.41 1.500 0000 845.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 845.000,00 4.4.40.41 1.500 0000 845.000,00
 
 TOTAL 845.000,00 TOTAL 845.000,00
 
@@ -2829,21 +2901,23 @@ Justificativa: Disponibilizar recursos visando a melhoria da oferta dos serviço
 
 Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência especial, de acordo com o previsto no art. 113-A, inciso I c/c § 6º da .Constituição Estadual do Estado de Roraima
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
+
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
 Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 130
 
 AUTORIA: Dep. Marcos Jorge \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_111
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.845.079
 
-Recursos de Emendas Parlamentares na Modalidade Reserva de Contingência 9999 2499 Transferências Especiais Destinadas a Ações de Saúde
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Recursos de Emendas Parlamentares na Modalidade Reserva de Contingência 9999 2499 Transferências Especiais Destinadas a Ações de Saúde
 
-5.8.99.99 1.500 0000 1.000.000,00 3.3.40.41 1.500 0000 1.000.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 1.000.000,00 3.3.40.41 1.500 0000 1.000.000,00
 
 TOTAL 1.000.000,00 TOTAL 1.000.000,00
 
@@ -2853,21 +2927,23 @@ Justificativa: Suplementar recursos, visando a melhoria da oferta dos serviços 
 
 Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência especial, de acordo com o previsto no art. 113-A, inciso I c/c § 6º da Constituição do Estado de Roraima
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
+
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
 Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 131
 
 AUTORIA: Dep. Marcos Jorge \_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_\_112
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.845.079
 
-Recursos de Emendas Parlamentares na Modalidade Reserva de Contingência 9999 2499 Transferências Especiais Destinadas a Ações de Saúde
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Recursos de Emendas Parlamentares na Modalidade Reserva de Contingência 9999 2499 Transferências Especiais Destinadas a Ações de Saúde
 
-5.8.99.99 1.500 0000 717.106,05 3.3.40.41 1.500 0000 717.106,05
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 717.106,05 3.3.40.41 1.500 0000 717.106,05
 
 TOTAL 717.106,05 TOTAL 717.106,05
 
@@ -2877,21 +2953,23 @@ Justificativa: Suplementar recursos, visando a melhoria da oferta dos serviços 
 
 Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência especial, de acordo com o previsto no art. 113-A, inciso I c/c § 6º da Constituição do Estado de Roraima
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
+
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
 Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 132
 
 AUTORIA: Dep. Marcos Jorge \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_113
 
-Reserva de Contingência 39 Secretaria de Estado da Fazenda 22
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Operações Especiais 22.102
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Fazenda 22 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Operações Especiais 22.102
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 28.845.061
 
 Reserva de Contingência 9999 Recursos de Transferências Especiais por Emenda Parlamentar 2495
 
-5.8.99.99 1.500 0000 2.862.106,05 4.4.40.41 1.500 0000 2.862.106,05
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 2.862.106,05 4.4.40.41 1.500 0000 2.862.106,05
 
 TOTAL 2.862.106,05 TOTAL 2.862.106,05
 
@@ -2899,41 +2977,43 @@ META:Construção de praça na Vila Equador no município de Rorainópolis.
 
 Justificativa: Disponibilizar recursos objetivando melhores condições de lazer para os desportistas e público em geral, com a melhoria da infraestrutura com a construção de praça, oferecendo maior conforto e qualidade de vida aos moradores, através de Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência .especial, de acordo com o previsto no art. 113-A, inciso I c/c § 6º da Constituição do Estado de Roraima
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
+
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
 Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 133
 
 AUTORIA: Dep. Neto Loureiro \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_114
 
-Reserva de Contingência 39 Secretaria de Estado da Fazenda 22
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Operações Especiais 22.102 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 28.845.061
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Fazenda 22 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Operações Especiais 22.102 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 28.845.061
 
-Reserva de Contingência 9999 Recursos de Transferências Especiais por Emenda Parlamentar 2495
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Recursos de Transferências Especiais por Emenda Parlamentar 2495
 
-5.8.99.99 1.500 0000 2.862.106,05 4.4.40.41 1.500 0000 2.862.106,05
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 2.862.106,05 4.4.40.41 1.500 0000 2.862.106,05
 
 TOTAL 2.862.106,05 TOTAL 2.862.106,05
 
 META: .Obra de ampliação da rede de iluminação pública da sede e vilas do município de Caracaraí
 
-Justificativa: Disponibilizar recursos objetivando oferecer melhor iluminação pública para sedes e vilas do município de Caracaraí, através de recursos orçamentários de Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência especial, de acordo com o previsto no art. 113-A, Inciso I c/c § 6º, da Constituição Estadual do Estado de Roraima.
+Justificativa: Disponibilizar recursos objetivando oferecer melhor iluminação pública para sedes e vilas do município de Caracaraí, através de recursos orçamentários de Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência especial, de acordo com o previsto no art. 113-A, Inciso I c/c § 6º, da Constituição Estadual do Estado de Roraima. Assinado digitalmente por FRANCISCO
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
 Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 134
 
 AUTORIA: Dep. Neto Loureiro \_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_\_115
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.845.079
 
-Recursos de Emendas Parlamentares na Modalidade Reserva de Contingência 9999 2499 Transferências Especiais Destinadas a Ações de Saúde
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Recursos de Emendas Parlamentares na Modalidade Reserva de Contingência 9999 2499 Transferências Especiais Destinadas a Ações de Saúde
 
-5.8.99.99 1.500 0000 350.000,00 3.3.40.41 1.500 0000 350.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 350.000,00 3.3.40.41 1.500 0000 350.000,00
 
 TOTAL 350.000,00 TOTAL 350.000,00
 
@@ -2941,23 +3021,23 @@ META:Compra de kits didáticos referentes a práticas saudáveis e cuidados com 
 
 Justificativa: Disponibilizar recursos visando a melhoria da oferta dos serviços de saúde prestados à população do município de Caracaraí, através de recursos orçamentários de
 
-Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência especial, de acordo com o previsto no art. 113-A, Inciso I c/c § 6º, da .Constituição Estadual do Estado de Roraima
+Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência especial, de acordo com o previsto no art. 113-A, Inciso I c/c § 6º, da .Constituição Estadual do Estado de Roraima Assinado digitalmente por FRANCISCO
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
 Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 135
 
 AUTORIA: Dep. Neto Loureiro \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_116
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.845.079
 
-Recursos de Emendas Parlamentares na Modalidade Reserva de Contingência 9999 2499 Transferências Especiais Destinadas a Ações de Saúde
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Recursos de Emendas Parlamentares na Modalidade Reserva de Contingência 9999 2499 Transferências Especiais Destinadas a Ações de Saúde
 
-5.8.99.99 1.500 0000 1.367.263,63 3.3.40.41 1.500 0000 1.367.263,63
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 1.367.263,63 3.3.40.41 1.500 0000 1.367.263,63
 
 TOTAL 1.367.263,63 TOTAL 1.367.263,63
 
@@ -2965,105 +3045,105 @@ META:Compra de kits didáticos referentes a práticas saudáveis e cuidados com 
 
 Justificativa: Disponibilizar recursos visando a melhoria da oferta dos serviços de saúde prestados à população do município de Pacaraima, através de recursos orçamentários de
 
-Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência especial, de acordo com o previsto no art. 113-A, Inciso I c/c § 6º, da .Constituição Estadual do Estado de Roraima
+Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência especial, de acordo com o previsto no art. 113-A, Inciso I c/c § 6º, da .Constituição Estadual do Estado de Roraima Assinado digitalmente por FRANCISCO
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
 Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 136
 
 AUTORIA: Dep. Neto Loureiro \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_117
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.845.079
 
-Recursos de Emendas Parlamentares na Modalidade Reserva de Contingência 9999 2499 Transferências Especiais Destinadas a Ações de Saúde
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Recursos de Emendas Parlamentares na Modalidade Reserva de Contingência 9999 2499 Transferências Especiais Destinadas a Ações de Saúde
 
-5.8.99.99 1.500 0000 385.692,30 4.4.40.41 1.500 0000 385.692,30
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 385.692,30 4.4.40.41 1.500 0000 385.692,30
 
 TOTAL 385.692,30 TOTAL 385.692,30
 
 META: Atender despesa com Reequilíbrio econômico-financeiro e reajuste de contrato para a Contratação de Empresa para a Construção de Unidade Básica de Saúde - Porte I - na .Comunidade Indígena Tabalascada, Município de Cantá/RR, PROPOSTA SISMOB 11856.9130001/22-020
 
-Justificativa: Disponibilizar recursos objetivando a Construção de unidade básica de saúde - Porte I, para atender as demandas e necessidades de saúde da Comunidade Indígena Tabalascada, Município de Cantá/RR, através de recursos orçamentários de Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência especial, de acordo com o previsto no art. 113-A, Inciso I c/c § 6º, da Constituição Estadual do Estado de Roraima.
+Justificativa: Disponibilizar recursos objetivando a Construção de unidade básica de saúde - Porte I, para atender as demandas e necessidades de saúde da Comunidade Indígena Tabalascada, Município de Cantá/RR, através de recursos orçamentários de Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência especial, de acordo com o previsto no art. 113-A, Inciso I c/c § 6º, da Constituição Estadual do Estado de Roraima. Assinado digitalmente por FRANCISCO
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
 Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 137
 
 AUTORIA: Dep. Neto Loureiro \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_118
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.845.079
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.845.079
 
-Recursos de Emendas Parlamentares na Modalidade Reserva de Contingência 9999 2499 Transferências Especiais Destinadas a Ações de Saúde
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Recursos de Emendas Parlamentares na Modalidade Reserva de Contingência 9999 2499 Transferências Especiais Destinadas a Ações de Saúde
 
-5.8.99.99 1.500 0000 246.336,74 4.4.40.41 1.500 0000 246.336,74
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 246.336,74 4.4.40.41 1.500 0000 246.336,74
 
 TOTAL 246.336,74 TOTAL 246.336,74
 
-META:Atender despesa com Reequilíbrio econômico-financeiro e reajuste de contrato para a Contratação de Empresa para a Construção de Unidade Básica de Saúde – Porte I, Na .Vila Serra Grande II, Município de Cantá/RR, PROPOSTA SISMOB Nº 11856.9130001/22-005 . Justificativa: Disponibilizar recursos objetivando a Construção de Unidade Básica de Saúde - Porte I, para atender as demandas e necessidades de saúde da Vila Serra Grande II, Município de Cantá/RR, através de recursos orçamentários de Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência especial, de acordo com o previsto no art. 113-A, Inciso I c/c § 6º, da Constituição Estadual do Estado de Roraima.
+META:Atender despesa com Reequilíbrio econômico-financeiro e reajuste de contrato para a Contratação de Empresa para a Construção de Unidade Básica de Saúde – Porte I, Na .Vila Serra Grande II, Município de Cantá/RR, PROPOSTA SISMOB Nº 11856.9130001/22-005 . Justificativa: Disponibilizar recursos objetivando a Construção de Unidade Básica de Saúde - Porte I, para atender as demandas e necessidades de saúde da Vila Serra Grande II, Município de Cantá/RR, através de recursos orçamentários de Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência especial, de acordo com o previsto no art. 113-A, Inciso I c/c § 6º, da Constituição Estadual do Estado de Roraima. Assinado digitalmente por FRANCISCO
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
 Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 138
 
 AUTORIA: Dep. Neto Loureiro \_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_\_119
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.845.079
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.845.079
 
-Recursos de Emendas Parlamentares na Modalidade Reserva de Contingência 9999 2499 Transferências Especiais Destinadas a Ações de Saúde
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Recursos de Emendas Parlamentares na Modalidade Reserva de Contingência 9999 2499 Transferências Especiais Destinadas a Ações de Saúde
 
-5.8.99.99 1.500 0000 477.059,04 4.4.40.41 1.500 0000 477.059,04
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 477.059,04 4.4.40.41 1.500 0000 477.059,04
 
 TOTAL 477.059,04 TOTAL 477.059,04
 
 META:Atender despesa com Reequilíbrio econômico-financeiro e reajuste de contrato para a Contratação de Empresa para a Construção de Pronto Atendimento – UPA, na Vila Felix .Pinto, Município de Cantá/RR, Convênio Nº 45/2021
 
-Justificativa: Disponibilizar recursos objetivando a Construção de Pronto Atendimento – UPA, para atender as demandas e necessidades de saúde da Vila Felix Pinto, Município de Cantá/RR, através de recursos orçamentários de Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência especial, de acordo com o previsto no art. 113-A, Inciso I c/c § 6º, da Constituição Estadual do Estado de Roraima.
+Justificativa: Disponibilizar recursos objetivando a Construção de Pronto Atendimento – UPA, para atender as demandas e necessidades de saúde da Vila Felix Pinto, Município de Cantá/RR, através de recursos orçamentários de Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência especial, de acordo com o previsto no art. 113-A, Inciso I c/c § 6º, da Constituição Estadual do Estado de Roraima. Assinado digitalmente por FRANCISCO
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
 Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 139
 
 AUTORIA: Dep. Neto Loureiro \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_120
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.845.079
 
-Recursos de Emendas Parlamentares na Modalidade Reserva de Contingência 9999 2499 Transferências Especiais Destinadas a Ações de Saúde
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Recursos de Emendas Parlamentares na Modalidade Reserva de Contingência 9999 2499 Transferências Especiais Destinadas a Ações de Saúde
 
-5.8.99.99 1.500 0000 35.754,34 4.4.40.41 1.500 0000 35.754,34
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 35.754,34 4.4.40.41 1.500 0000 35.754,34
 
 TOTAL 35.754,34 TOTAL 35.754,34
 
 META:.Aquisição de equipamentos médico-hospitalares para atender as unidades de saúde do município de Rorainópolis :
 
-Justificativa: Suplementar recursos visando a melhoria da oferta dos serviços de saúde prestados à população município de Rorainópolis, através de Emenda Parlamentar Individual Impositiva, através de recursos orçamentários de Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência especial, de acordo com o previsto no art. 113-A, Inciso I c/c § 6º, da Constituição Estadual do Estado de Roraima.
+Justificativa: Suplementar recursos visando a melhoria da oferta dos serviços de saúde prestados à população município de Rorainópolis, através de Emenda Parlamentar Individual Impositiva, através de recursos orçamentários de Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência especial, de acordo com o previsto no art. 113-A, Inciso I c/c § 6º, da Constituição Estadual do Estado de Roraima. Assinado digitalmente por FRANCISCO
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
 Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 140
 
 PROJETO DE LEI Nº 288/2-24 que “Estima a Receita e fixa a Despesa do Estado de Roraima para o exercício financeiro de 2025". AUTORIA: Dep. Odilon Filho \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_121
 
-Reserva de Contingência 39 Secretaria de Estado da Fazenda 22
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Operações Especiais 22.102
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Fazenda 22 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Operações Especiais 22.102
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 28.845.061
 
 Reserva de Contingência 9999 Recursos de Transferências Especiais por Emenda Parlamentar 2495
 
-5.8.99.99 1.500 0000 2.000.000,00 4.4.40.41 1.500 0000 2.000.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 2.000.000,00 4.4.40.41 1.500 0000 2.000.000,00
 
 TOTAL 2.000.000,00 TOTAL 2.000.000,00
 
@@ -3071,21 +3151,23 @@ META: Aquisição de tanques tipo anel em concreto com capacidade 20 mil litros 
 
 Justificativa: Disponibilizar recursos objetivando atender a grande demanda dos produtores rurais do município de Caracaraí, em virtude da alta escassez de água no período de estiagem, incentivando e melhorando a produção através de Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência especial, de .acordo com o previsto no art. 113-A, inciso I c/c § 6º, da Constituição do Estado de Roraima
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
+
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
 Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 141
 
 PROJETO DE LEI Nº 288/2-24 que “Estima a Receita e fixa a Despesa do Estado de Roraima para o exercício financeiro de 2025". AUTORIA: Dep. Odilon Filho \_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_\_\_122
 
-Reserva de Contingência 39 Secretaria de Estado da Fazenda 22
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Operações Especiais 22.102
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Fazenda 22 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Operações Especiais 22.102
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 28.845.061
 
 Reserva de Contingência 9999 Recursos de Transferências Especiais por Emenda Parlamentar 2495
 
-5.8.99.99 1.500 0000 862.106,05 3.3.40.41 1.500 0000 862.106,05
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 862.106,05 3.3.40.41 1.500 0000 862.106,05
 
 TOTAL 862.106,05 TOTAL 862.106,05
 
@@ -3093,21 +3175,23 @@ META: Para custeio dos serviços de reformas, reparos em instalações hidráuli
 
 Justificativa: Disponibilizar recursos objetivando a manutenção e conservação da estrutura física dos prédios da Prefeitura Municipal de Caracaraí, através de Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência especial, de acordo com o previsto no art. 113-A, inciso I c/c § 6º, da Constituição do Estado de .Roraima
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
+
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
 Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 142
 
 PROJETO DE LEI Nº 288/2-24 que “Estima a Receita e fixa a Despesa do Estado de Roraima para o exercício financeiro de 2025". AUTORIA: Dep. Odilon Filho \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_123
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.845.079
 
-Recursos de Emendas Parlamentares na Modalidade Reserva de Contingência 9999 2499 Transferências Especiais Destinadas a Ações de Saúde
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Recursos de Emendas Parlamentares na Modalidade Reserva de Contingência 9999 2499 Transferências Especiais Destinadas a Ações de Saúde
 
-5.8.99.99 1.500 0000 800.000,00 4.4.40.41 1.500 0000 800.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 800.000,00 4.4.40.41 1.500 0000 800.000,00
 
 TOTAL 800.000,00 TOTAL 800.000,00
 
@@ -3115,21 +3199,23 @@ META: .Construção de Unidade de Saúde na Vila Surumu no município de Pacarai
 
 Justificativa: Disponibilizar recursos Disponibilizar recursos objetivando oferecer melhor infra-estrutura física para atender os serviços de saúde prestados à comunidade do município de Pacaraima, através de recursos orçamentários de Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência especial, de .acordo com o previsto no art. 113-A, inciso I c/c § 6º, da Constituição do Estado de Roraima .
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
+
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
 Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 143
 
 PROJETO DE LEI Nº 288/2-24 que “Estima a Receita e fixa a Despesa do Estado de Roraima para o exercício financeiro de 2025". AUTORIA: Dep. Odilon Filho \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_124
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.845.079
 
-Recursos de Emendas Parlamentares na Modalidade Reserva de Contingência 9999 2499 Transferências Especiais Destinadas a Ações de Saúde
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Recursos de Emendas Parlamentares na Modalidade Reserva de Contingência 9999 2499 Transferências Especiais Destinadas a Ações de Saúde
 
-5.8.99.99 1.500 0000 1.206.950,00 4.4.40.41 1.500 0000 1.206.950,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 1.206.950,00 4.4.40.41 1.500 0000 1.206.950,00
 
 TOTAL 1.206.950,00 TOTAL 1.206.950,00
 
@@ -3139,43 +3225,45 @@ Justificativa: Disponibilizar recursos objetivando a melhoria dos serviços de s
 
 Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência especial, de acordo com o previsto no art. 113-A, inciso I c/c § 6º, da .Constituição do Estado de Roraima
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
+
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
 Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 144
 
 PROJETO DE LEI Nº 288/2-24 que “Estima a Receita e fixa a Despesa do Estado de Roraima para o exercício financeiro de 2025". AUTORIA: Dep. Odilon Filho \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_125
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.845.079
 
-Recursos de Emendas Parlamentares na Modalidade Reserva de Contingência 9999 2499 Transferências Especiais Destinadas a Ações de Saúde
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Recursos de Emendas Parlamentares na Modalidade Reserva de Contingência 9999 2499 Transferências Especiais Destinadas a Ações de Saúde
 
-5.8.99.99 1.500 0000 855.156,05 3.3.40.41 1.500 0000 855.156,05
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 855.156,05 3.3.40.41 1.500 0000 855.156,05
 
 TOTAL 855.156,05 TOTAL 855.156,05
 
 META: Custeio na área da saúde, serviços de dedetização, capina orgânica, reparos em instalações elétrica e hidráulica, telhado, pintura, reformas, combustível das Unidades de Saúde .do município de Caracaraí
 
-Justificativa: Disponibilizar recursos objetivando a melhoria dos serviços de saúde prestados à população do município de Caracaraí, através de recursos orçamentários de Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência especial, de acordo com o previsto no art. 113-A, inciso I c/c § 6º, da Constituição do .Estado de Roraima
+Justificativa: Disponibilizar recursos objetivando a melhoria dos serviços de saúde prestados à população do município de Caracaraí, através de recursos orçamentários de Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência especial, de acordo com o previsto no art. 113-A, inciso I c/c § 6º, da Constituição do .Estado de Roraima Assinado digitalmente por FRANCISCO
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
 Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 145
 
 AUTORIA: Dep. Rarison Barbosa \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_126
 
-Reserva de Contingência 39 Secretaria de Estado da Fazenda 22
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Operações Especiais 22.102
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Fazenda 22 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Operações Especiais 22.102
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 28.845.061
 
 Reserva de Contingência 9999 Recursos de Transferências Especiais por Emenda Parlamentar 2495
 
-5.8.99.99 1.500 0000 505.963,50 4.4.40.51 1.500 0000 505.963,50
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 505.963,50 4.4.40.51 1.500 0000 505.963,50
 
 TOTAL 505.963,50 TOTAL 505.963,50
 
@@ -3183,41 +3271,43 @@ META: .Construção de Barracão na Vila União no município do Cantá
 
 Justificativa: Disponibilizar recursos objetivando atender a população local e dar melhores condições para o lazer e eventos no município de Cantá, bem como a sociedade em geral, através de recursos orçamentários de Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência especial, de acordo com o previsto no .art. 113-A, inciso I c/c § 6º, da Constituição do Estado de Roraima
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
+
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
 Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 146
 
 AUTORIA: Dep. Rarison Barbosa \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_127
 
-Reserva de Contingência 39 Secretaria de Estado da Fazenda 22
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Operações Especiais 22.102
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Fazenda 22 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Operações Especiais 22.102
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 28.845.061
 
 Reserva de Contingência 9999 Recursos de Transferências Especiais por Emenda Parlamentar 2495
 
-5.8.99.99 1.500 0000 1.100.000,00 3.3.40.41 1.500 0000 1.100.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 1.100.000,00 3.3.40.41 1.500 0000 1.100.000,00
 
 TOTAL 1.100.000,00 TOTAL 1.100.000,00
 
 META:Contratação de empresa para prestação de serviço de mão de obra terceirizada, relativos a serviços administrativos desempenhados pela Administração do Município de São .João da Baliza
 
-Justificativa: Disponibilizar recursos objetivando manter o contínuo funcionamento das atividades do município de São João da Baliza, através de recursos orçamentários de Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência especial, de acordo com o previsto no art. 113-A, inciso I c/c § 6º, da Constituição do .Estado de Roraima
+Justificativa: Disponibilizar recursos objetivando manter o contínuo funcionamento das atividades do município de São João da Baliza, através de recursos orçamentários de Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência especial, de acordo com o previsto no art. 113-A, inciso I c/c § 6º, da Constituição do .Estado de Roraima Assinado digitalmente por FRANCISCO
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
 Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 147
 
 AUTORIA: Dep. Rarison Barbosa \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_128
 
-Reserva de Contingência 39 Secretaria de Estado da Segurança Pública 19
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Departamento Estadual de Trânsito 19.301 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 06.122.010
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Segurança Pública 19 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Departamento Estadual de Trânsito 19.301 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 06.122.010
 
-Reserva de Contingência 9999 Manutenção de Serviços Administrativos Gerais do DETRAN 4331
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Manutenção de Serviços Administrativos Gerais do DETRAN 4331
 
-5.8.99.99 1.500 0000 300.000,00 3.3.90.37 1.500 0000 300.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 300.000,00 3.3.90.37 1.500 0000 300.000,00
 
 TOTAL 300.000,00 TOTAL 300.000,00
 
@@ -3225,21 +3315,23 @@ META:Contratação de empresa para prestação de serviço de mão de obra terce
 
 Justificativa: Disponibilizar recursos objetivando manter o contínuo funcionamento das atividades do DETRAN-RR, através de Emenda Parlamentar Individual Impositiva, com .execução na modalidade de transferência com finalidade definida, de acordo com o previsto no art. 113, § 5º da Constituição do Estado de Roraima
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
+
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
 Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 148
 
 AUTORIA: Dep. Rarison Barbosa \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_129
 
-Reserva de Contingência 39 Secretaria de Estado da Fazenda 22
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Operações Especiais 22.102
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Fazenda 22 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Operações Especiais 22.102
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 28.845.061
 
 Reserva de Contingência 9999 Recursos de Transferências Especiais por Emenda Parlamentar 2495
 
-5.8.99.99 1.500 0000 315.000,00 3.3.40.41 1.500 0000 315.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 315.000,00 3.3.40.41 1.500 0000 315.000,00
 
 TOTAL 315.000,00 TOTAL 315.000,00
 
@@ -3247,21 +3339,23 @@ META:.Apoiar e promover eventos esportivos no município de Cantá
 
 Justificativa: Disponibilizar recursos objetivando o fomento à promoção de eventos na área do esporte e lazer, demostrando para sociedade local a importância da prática esportiva e incentivando que as pessoas valorizem o esporte local, através de Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência com .finalidade especial, de acordo com o previsto no art. 113-A, Inciso I c/c § 6º da Constituição do Estado de Roraima
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
+
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
 Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 149
 
 AUTORIA: Dep. Rarison Barbosa \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_130
 
-Reserva de Contingência 39 Secretaria de Estado da Fazenda 22
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Operações Especiais 22.102
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Fazenda 22 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Operações Especiais 22.102
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 28.845.061
 
 Reserva de Contingência 9999 Recursos de Transferências Especiais por Emenda Parlamentar 2495
 
-5.8.99.99 1.500 0000 641.142,55 4.4.40.41 1.500 0000 641.142,55
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 641.142,55 4.4.40.41 1.500 0000 641.142,55
 
 TOTAL 641.142,55 TOTAL 641.142,55
 
@@ -3269,21 +3363,23 @@ META:.Ampliação da Secretaria municipal de Saúde do município de São Luiz d
 
 Justificativa: Disponibilizar recursos objetivando a ampliação da secretaria de saúde do município de São Luiz do Anauá, para que possa dar melhor condições de atendimento a população e instalações mais adequados para o desempenho das atividades dos servidores, através de Emenda Parlamentar Individual Impositiva, com execução na .modalidade de transferência com finalidade especial, de acordo com o previsto art. 113-A, Inciso I c/c § 6º da Constituição do Estado de Roraima
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
+
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
 Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 150
 
 AUTORIA: Dep. Rarison Barbosa \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_131
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.845.079
 
-Recursos de emendas Parlamentares na Modalidade Reserva de Contingência 9999 2499 Transferências Especiais Destinadas a Ações de Saúde
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Recursos de emendas Parlamentares na Modalidade Reserva de Contingência 9999 2499 Transferências Especiais Destinadas a Ações de Saúde
 
-5.8.99.99 1.500 0000 572.421,21 4.4.40.41 1.500 0000 572.421,21
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 572.421,21 4.4.40.41 1.500 0000 572.421,21
 
 TOTAL 572.421,21 TOTAL 572.421,21
 
@@ -3291,21 +3387,23 @@ META: .Ampliação da Unidade Básica de Saúde na vicinal do Paredão no munic�
 
 Justificativa: . Disponibilizar recursos objetivando atender a população local e dar melhores condições para trabalhadores da área de saúde, bem como a sociedade em geral, através de recursos orçamentários de Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência especial, de acordo com o previsto no art. 113-A, .inciso I c/c § 6º, da Constituição do Estado de Roraima
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
+
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
 Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 151
 
 AUTORIA: Dep. Rarison Barbosa \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_132
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.845.079
 
-Recursos de emendas Parlamentares na Modalidade Reserva de Contingência 9999 2499 Transferências Especiais Destinadas a Ações de Saúde
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Recursos de emendas Parlamentares na Modalidade Reserva de Contingência 9999 2499 Transferências Especiais Destinadas a Ações de Saúde
 
-5.8.99.99 1.500 0000 572.421,21 4.4.40.41 1.500 0000 572.421,21
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 572.421,21 4.4.40.41 1.500 0000 572.421,21
 
 TOTAL 572.421,21 TOTAL 572.421,21
 
@@ -3313,21 +3411,23 @@ META:.Construção de Unidade do Serviço de Atendimento Móvel de Urgência - S
 
 Justificativa: Disponibilizar recursos visando a melhoria da oferta dos serviços de saúde de caráter emergencial e urgente prestados à população do município de Rorainópolis, através de recursos orçamentários de Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência especial, de acordo com o previsto no art. 113-A, .inciso I c/c § 6º, da Constituição do Estado de Roraima
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
+
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
 Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 152
 
 AUTORIA: Dep. Rarison Barbosa \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_133
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.845.079
 
-Recursos de emendas Parlamentares na Modalidade Reserva de Contingência 9999 2499 Transferências Especiais Destinadas a Ações de Saúde
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Recursos de emendas Parlamentares na Modalidade Reserva de Contingência 9999 2499 Transferências Especiais Destinadas a Ações de Saúde
 
-5.8.99.99 1.500 0000 572.421,21 4.4.40.41 1.500 0000 572.421,21
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 572.421,21 4.4.40.41 1.500 0000 572.421,21
 
 TOTAL 572.421,21 TOTAL 572.421,21
 
@@ -3335,21 +3435,23 @@ META:.Construção de Unidade Básica de Saúde no município de Mucajaí
 
 Justificativa: Disponibilizar recursos objetivando atender a população local e dar melhores condições para trabalhadores da área de saúde do município de Mucajaí, através de recursos orçamentários de Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência especial, de acordo com o previsto no art. 113-A, .inciso I c/c § 6º, da Constituição do Estado de Roraima
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
+
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
 Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 153
 
 AUTORIA: Dep. Rarison Barbosa \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_134
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.845.079
 
-Recursos de emendas Parlamentares na Modalidade Reserva de Contingência 9999 2499 Transferências Especiais Destinadas a Ações de Saúde
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Recursos de emendas Parlamentares na Modalidade Reserva de Contingência 9999 2499 Transferências Especiais Destinadas a Ações de Saúde
 
-5.8.99.99 1.500 0000 572.421,21 4.4.40.41 1.500 0000 572.421,21
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 572.421,21 4.4.40.41 1.500 0000 572.421,21
 
 TOTAL 572.421,21 TOTAL 572.421,21
 
@@ -3357,21 +3459,23 @@ META:.Construção de Posto de Saúde na comunidade Patativa no município de No
 
 Justificativa: . Disponibilizar recursos objetivando atender a população local e dar melhores condições para trabalhadores da área de saúde do município de Normandia, através de recursos orçamentários de Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência especial, de acordo com o previsto no art. 113-A, .inciso I c/c § 6º, da Constituição Estadual do Estado de Roraima
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
+
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
 Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 154
 
 AUTORIA: Dep. Rarison Barbosa \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_135
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.845.079
 
-Recursos de emendas Parlamentares na Modalidade Reserva de Contingência 9999 2499 Transferências Especiais Destinadas a Ações de Saúde
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Recursos de emendas Parlamentares na Modalidade Reserva de Contingência 9999 2499 Transferências Especiais Destinadas a Ações de Saúde
 
-5.8.99.99 1.500 0000 572.421,21 4.4.40.41 1.500 0000 572.421,21
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 572.421,21 4.4.40.41 1.500 0000 572.421,21
 
 TOTAL 572.421,21 TOTAL 572.421,21
 
@@ -3379,21 +3483,23 @@ META: .Construção de Posto de Saúde na vicinal 05 no município de Caroebe
 
 Justificativa: Disponibilizar recursos objetivando atender a população local e dar melhores condições para trabalhadores da área de saúde do município de Caroebe, através de recursos orçamentários de Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência especial, de acordo com o previsto art. 113-A, inciso .I c/c § 6º, da Constituição do Estado de Roraima
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
+
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
 Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 155
 
 AUTORIA: Dep. Renato Silva \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_136
 
-Reserva de Contingência 39 Secretaria de Estado da Fazenda 22
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Operações Especiais 22.102
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Fazenda 22 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Operações Especiais 22.102
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 28.845.061
 
 Reserva de Contingência 9999 Recursos de Transferências Especiais por Emenda Parlamentar 2495
 
-5.8.99.99 1.500 0000 2.862.106,05 4.4.40.41 1.500 0000 2.862.106,05
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 2.862.106,05 4.4.40.41 1.500 0000 2.862.106,05
 
 TOTAL 2.862.106,05 TOTAL 2.862.106,05
 
@@ -3401,21 +3507,23 @@ META: Construção de calçadas e meio-fio no município de Rorainópolis - RR
 
 Justificativa: Disponibilizar recursos objetivando a melhoria urbanística da localidade, oferecendo maior conforto, acessibilidade e qualidade de vida aos moradores do município Rorainópolis - RR, através de Emenda Parlamentar Individua Impositiva, com execução na modalidade de transferência especial, de acordo com o previsto no art. 113-A, .inciso I c/c § 6º da Constituição do Estado de Roraima
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
+
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
 Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 156
 
 AUTORIA: Dep. Renato Silva \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_137
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.845.079
 
-Recursos de Emendas Parlamentares na Modalidade Reserva de Contingência 9999 2499 Transferências Especiais Destinadas a Ações de Saúde
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Recursos de Emendas Parlamentares na Modalidade Reserva de Contingência 9999 2499 Transferências Especiais Destinadas a Ações de Saúde
 
-5.8.99.99 1.500 0000 2.862.106,05 4.4.40.41 1.500 0000 2.862.106,05
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 2.862.106,05 4.4.40.41 1.500 0000 2.862.106,05
 
 TOTAL 2.862.106,05 TOTAL 2.862.106,05
 
@@ -3423,21 +3531,23 @@ META: .Aquisição de equipamentos médico-hospitalares para atender as Unidades
 
 Justificativa: . Suplementar recursos visando a melhoria da oferta dos serviços de saúde prestados à população município de Rorainópolis - RR., através de Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência especial, de acordo com o previsto no art. 113-A, inciso I c/c § 6º da Constituição Estadual do Estado .de Roraima
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
+
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
 Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 157
 
 ROJETO DE LEI Nº 288/2024 que “Estima a Receita e fixa a Despesa do Estado de Roraima para o exercício financeiro de 2025". AUTORIA: Dep. Soldado Sampaio \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_138
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de saúde 20.601
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de saúde 20.601
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
 
-Reserva de Contingência 9999 Regulação em Saúde Integrada aos Serviços do SUS 2435
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Regulação em Saúde Integrada aos Serviços do SUS 2435
 
-5.8.99.99 1.500 0000 2.062.106,05 3.3.90.39 1.500 0000 2.062.106,05
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 2.062.106,05 3.3.90.39 1.500 0000 2.062.106,05
 
 TOTAL 2.062.106,05 TOTAL 2.062.106,05
 
@@ -3445,21 +3555,23 @@ META: .Para atender despesas de custeio com serviços de exames complementares d
 
 Justificativa: Disponibilizar recursos visando contribuir com a oferta dos serviços de saúde prestados à população do Estado de Roraima, através de Emenda Parlamentar Individual .Impositiva, de acordo com o previsto no art. 113, § 5º, da Constituição do Estado de Roraima
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
+
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
 Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 158
 
 ROJETO DE LEI Nº 288/2024 que “Estima a Receita e fixa a Despesa do Estado de Roraima para o exercício financeiro de 2025". AUTORIA: Dep. Soldado Sampaio \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_139
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.301.078
 
-Reserva de Contingência 9999 Fortalecimento da Atenção Primária à Saúde 2179
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Fortalecimento da Atenção Primária à Saúde 2179
 
-5.8.99.99 1.500 0000 300.000,00 4.4.40.41 1.500 0000 300.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 300.000,00 4.4.40.41 1.500 0000 300.000,00
 
 TOTAL 300.000,00 TOTAL 300.000,00
 
@@ -3467,21 +3579,23 @@ META: Aquisição de 2(dois) veículos do tipo VAN, para atender o transporte de
 
 Justificativa: Disponibilizar recursos visando contribuir com a oferta dos serviços de saúde prestados à população do município de Rorainópolis, através de Emenda Parlamentar .Individual Impositiva, de acordo com o previsto no art. 113-A § 4º, Inciso II da Constituição do Estado de Roraima
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
+
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
 Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 159
 
 ROJETO DE LEI Nº 288/2024 que “Estima a Receita e fixa a Despesa do Estado de Roraima para o exercício financeiro de 2025". AUTORIA: Dep. Soldado Sampaio \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_140
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de saúde 20.601
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de saúde 20.601
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.301.078
 
-Reserva de Contingência 9999 Fortalecimento da Atenção Primária à Saúde 2179
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Fortalecimento da Atenção Primária à Saúde 2179
 
-5.8.99.99 1.500 0000 500.000,00 3.3.40.41 1.500 0000 500.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 500.000,00 3.3.40.41 1.500 0000 500.000,00
 
 TOTAL 500.000,00 TOTAL 500.000,00
 
@@ -3489,21 +3603,23 @@ META: .Para atender despesas de custeio de contratos contínuos da secretaria mu
 
 Justificativa: Disponibilizar recursos visando contribuir com a oferta dos serviços de saúde prestados à população do município de Cantá, através de Emenda Parlamentar Individual .Impositiva, de acordo com o previsto no art. 113-A, § 4º, Inciso II da Constituição do Estado de Roraima
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
+
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
 Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 160
 
 ROJETO DE LEI Nº 288/2024 que “Estima a Receita e fixa a Despesa do Estado de Roraima para o exercício financeiro de 2025". AUTORIA: Dep. Soldado Sampaio \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_141
 
-Reserva de Contingência 39 Secretaria de Estado da Cultura e Turismo 34
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado da Cultura e Turismo 34.101
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Cultura e Turismo 34 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado da Cultura e Turismo 34.101
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 13.392.031
 
-Reserva de Contingência 9999 Fomento à Difusão Cultural 2425
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Fomento à Difusão Cultural 2425
 
-5.8.99.99 1.500 0000 250.000,00 3.3.90.39 1.500 0000 250.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 250.000,00 3.3.90.39 1.500 0000 250.000,00
 
 TOTAL 250.000,00 TOTAL 250.000,00
 
@@ -3511,21 +3627,23 @@ META: .Contratação de artista musical para atender ao "Projeto Recreio Musical
 
 Justificativa: Disponibilizar recursos objetivando atender os estudantes das escolas estaduais nos intervalos das aulas, visando o fortalecimento da auto estima, do respeito, da resiliência e de laços de amizades em prol da valorização da vida, através de Emenda Parlamentar Individual Impositiva de acordo com o previsto no art. 113, § 5º, da .Constituição do Estado de Roraima
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
+
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
 Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 161
 
 AUTORIA: Dep. Soldado Sampaio \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_142
 
-Reserva de Contingência 39 Secretaria de Estado do Trabalho e Bem-Estar Social 23
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Assistência Social 23.601
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado do Trabalho e Bem-Estar Social 23 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Assistência Social 23.601
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 08.244.083
 
-Reserva de Contingência 9999 Fortalecimento da Proteção Social Básica 2297
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Fortalecimento da Proteção Social Básica 2297
 
-5.8.99.99 1.500 0000 100.000,00 3.3.50.41 1.500 0000 100.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 100.000,00 3.3.50.41 1.500 0000 100.000,00
 
 TOTAL 100.000,00 TOTAL 100.000,00
 
@@ -3533,21 +3651,23 @@ META: Alocação de recursos para promover o Programa de Atendimento às Famíli
 
 Justificativa: Destinar recursos objetivando promover as atividades inerentes ao Programa de Atendimento às Famílias em Risco Social através da inclusão, resgate e transformação familiar, escolar, social e de saúde visando melhorar a qualidade de vida das famílias beneficiadas, através de Emenda Parlamentar Impositiva com no art. 113, § 5º, da .Constituição Federal
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
+
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
 Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 162
 
 AUTORIA: Dep. Soldado Sampaio \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_143
 
-Reserva de Contingência 39 Secretaria de Estado do Trabalho e Bem-Estar Social 23
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Assistência Social 23.601
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado do Trabalho e Bem-Estar Social 23 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Assistência Social 23.601
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 08.244.083
 
-Reserva de Contingência 9999 Fortalecimento da Proteção Social Básica 2297
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Fortalecimento da Proteção Social Básica 2297
 
-5.8.99.99 1.500 0000 150.000,00 3.3.50.41 1.500 0000 150.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 150.000,00 3.3.50.41 1.500 0000 150.000,00
 
 TOTAL 150.000,00 TOTAL 150.000,00
 
@@ -3555,21 +3675,23 @@ META: .Alocação de recursos para atender despesas com a manutenção da Comuni
 
 Justificativa: Destinar recursos objetivando atender serviços de atenção com pessoas com transtornos decorrentes do uso de substâncias psicoativas, através de Emenda .Parlamentar Individual Impositiva, de acordo com o previsto no art. 113, § 5º da Constituição do Estado de Roraima
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
+
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
 Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 163
 
 AUTORIA: Dep. Soldado Sampaio \_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_\_144
 
-Reserva de Contingência 39 Secretaria de Estado da Segurança Pública 19
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Polícia Militar do Estado de Roraima 19.103
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Segurança Pública 19 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Polícia Militar do Estado de Roraima 19.103
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 06.181.037
 
-Reserva de Contingência 9999 Policiamento Preventivo 2049
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Policiamento Preventivo 2049
 
-5.8.99.99 1.500 0000 300.000,00 3.3.40.41 1.500 0000 300.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 300.000,00 3.3.40.41 1.500 0000 300.000,00
 
 TOTAL 300.000,00 TOTAL 300.000,00
 
@@ -3577,21 +3699,23 @@ META: .Alocação de recursos para atender despesas de custeio de contratos cont
 
 Justificativa: Destinar recursos objetivado a proteção à população, bens, serviços e as instalações do Município de Mucajaí, através de Emenda Parlamentar Individual Impositiva, de .acordo com o previsto no art. 113-A, § 4º, Inciso II da Constituição do Estado de Roraima
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
+
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
 Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 164
 
 ROJETO DE LEI Nº 288/2024 que “Estima a Receita e fixa a Despesa do Estado de Roraima para o exercício financeiro de 2025". AUTORIA: Dep. Soldado Sampaio \_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_\_145
 
-Reserva de Contingência 39 Secretaria de Estado da Infra-estrutura 21
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado da Infra-estrutura 21.101
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Infra-estrutura 21 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado da Infra-estrutura 21.101
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 25.752.048
 
-Elaboração, Execução e Gestão de Projetos de Infraestrutura Reserva de Contingência 9999 3450 em Energia Elétrica
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Elaboração, Execução e Gestão de Projetos de Infraestrutura Reserva de Contingência 9999 3450 em Energia Elétrica
 
-5.8.99.99 1.500 0000 2.062.106,05 4.4.40.41 1.500 0000 2.062.106,05
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 2.062.106,05 4.4.40.41 1.500 0000 2.062.106,05
 
 TOTAL 2.062.106,05 TOTAL 2.062.106,05
 
@@ -3599,21 +3723,23 @@ META: .Atender despesa com construção de rede elétrifica e iluminação públ
 
 Justificativa: Disponibilizar recursos para atender rede elétrifica e iluminação pública no município de Cantá, através de Emenda Parlamentar Individual Impositiva, de .acordo com o previsto no art. 113-A, § 4º, Inciso II da Constituição do Estado de Roraima
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
+
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
 Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 165
 
 PROJETO DE LEI Nº 288/288 que “Estima a Receita e fixa a Despesa do Estado de Roraima para o exercício financeiro de 2025". AUTORIA: Dep. Tayla Peres \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_146
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.845.079
 
-Recursos de Emendas Parlamentares na Modalidade Reserva de Contingência 9999 2499 Transferências Especiais Destinadas a Ações de Saúde
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Recursos de Emendas Parlamentares na Modalidade Reserva de Contingência 9999 2499 Transferências Especiais Destinadas a Ações de Saúde
 
-5.8.99.99 1.500 0000 1.500.000,00 3.3.40.41 1.500 0000 1.500.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 1.500.000,00 3.3.40.41 1.500 0000 1.500.000,00
 
 TOTAL 1.500.000,00 TOTAL 1.500.000,00
 
@@ -3623,21 +3749,23 @@ Justificativa: . Disponibilizar recursos visando a melhoria da oferta dos servi�
 
 Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência especial, de acordo com o previsto no art. 113-A, Inciso I c/c § 6º, da Constituição Estadual do Estado de Roraima.
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
+
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
 Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 166
 
 PROJETO DE LEI Nº 288/288 que “Estima a Receita e fixa a Despesa do Estado de Roraima para o exercício financeiro de 2025". AUTORIA: Dep. Tayla Peres \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_147
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.845.079
 
-Recursos de Emendas Parlamentares na Modalidade Reserva de Contingência 9999 2499 Transferências Especiais Destinadas a Ações de Saúde
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Recursos de Emendas Parlamentares na Modalidade Reserva de Contingência 9999 2499 Transferências Especiais Destinadas a Ações de Saúde
 
-5.8.99.99 1.500 0000 1.362.106,05 4.4.40.41 1.500 0000 1.362.106,05
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 1.362.106,05 4.4.40.41 1.500 0000 1.362.106,05
 
 TOTAL 1.362.106,05 TOTAL 1.362.106,05
 
@@ -3645,21 +3773,23 @@ META: ..Para atender despesas com aquisição de mobiliário e equipamentos méd
 
 Justificativa: . Disponibilizar recursos visando a melhoria da oferta dos serviços de saúde prestados à população do município de Bonfim, através de recursos orçamentários de Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência especial, de acordo com o previsto no art. 113-A, Inciso I c/c § 6º, da Constituição Estadual do Estado de Roraima.
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
+
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
 Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 167
 
 PROJETO DE LEI Nº 288/288 que “Estima a Receita e fixa a Despesa do Estado de Roraima para o exercício financeiro de 2025". AUTORIA: Dep. Tayla Peres \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_148
 
-Reserva de Contingência 39 Secretaria de Estado da Fazenda 22
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Operações Especiais 22.102
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Fazenda 22 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Operações Especiais 22.102
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 28.845.061
 
 Reserva de Contingência 9999 Recursos de Transferências Especiais por Emenda Parlamentar 2495
 
-5.8.99.99 1.500 0000 310.817,42 4.4.40.41 1.500 0000 310.817,42
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 310.817,42 4.4.40.41 1.500 0000 310.817,42
 
 TOTAL 310.817,42 TOTAL 310.817,42
 
@@ -3669,43 +3799,45 @@ Justificativa: .Suplementar recursos visando a melhoria da infraestrutura de laz
 
 Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência especial, de acordo com o previsto no art. 113-A, Inciso I c/c § 6º, da Constituição Estadual do Estado de Roraima.
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
+
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
 Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 168
 
 PROJETO DE LEI Nº 288/288 que “Estima a Receita e fixa a Despesa do Estado de Roraima para o exercício financeiro de 2025". AUTORIA: Dep. Tayla Peres \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_149
 
-Reserva de Contingência 39 Secretaria de Estado da Fazenda 22
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Operações Especiais 22.102
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Fazenda 22 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Operações Especiais 22.102
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 28.845.061
 
-Reserva de Contingência 9999 Recursos de Transferências Especiais por Emenda Parlamentar 2495
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Recursos de Transferências Especiais por Emenda Parlamentar 2495
 
-5.8.99.99 1.500 0000 2.551.288,63 4.4.40.41 1.500 0000 2.551.288,63
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 2.551.288,63 4.4.40.41 1.500 0000 2.551.288,63
 
 TOTAL 2.551.288,63 TOTAL 2.551.288,63
 
 META:.Atender despesas com serviços de pavimentação em paralelepípedo no município de Caracaraí
 
-Justificativa: Disponibilizar recursos objetivando a melhoria urbanística da localidade, oferecendo maior conforto, acessibilidade e qualidade de vida aos moradores do município Caracaraí, com execução na modalidade de transferência especial, de acordo com o previsto no art. 113-A, Inciso I c/c § 6º, da Constituição Estadual do Estado de Roraima.
+Justificativa: Disponibilizar recursos objetivando a melhoria urbanística da localidade, oferecendo maior conforto, acessibilidade e qualidade de vida aos moradores do município Caracaraí, com execução na modalidade de transferência especial, de acordo com o previsto no art. 113-A, Inciso I c/c § 6º, da Constituição Estadual do Estado de Roraima. Assinado digitalmente por FRANCISCO
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
 Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 169
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_150
 
-Reserva de Contingência 39 Secretaria de Estado da Infraestrutura 21
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado da Infraestrutura 21.101
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Infraestrutura 21 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado da Infraestrutura 21.101
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 15.451.043
 
-Reserva de Contingência 9999 Obras de Infraestrutura Urbanística 3536
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Obras de Infraestrutura Urbanística 3536
 
-5.8.99.99 1.500 0000 1.462.106,05 3.3.90.39 1.500 0000 1.462.106,05
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 1.462.106,05 3.3.90.39 1.500 0000 1.462.106,05
 
 TOTAL 1.462.106,05 TOTAL 1.462.106,05
 
@@ -3713,51 +3845,51 @@ META:.Serviço de limpeza e conservação no Distrito Industrial Governador Aqui
 
 Justificativa: Disponibilizar recursos para contribuir com a melhoria da Infraestrutura do Distrito Industrial, através de Emenda Parlamentar Coletiva Impositiva de acordo com o previsto .no art. 113, § 6º da Constituição do Estado de Roraima Assinado digitalmente por FRANCISCO
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
 Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 170
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_\_151
 
-Reserva de Contingência 39 Secretaria de Estado do Trabalho e Bem-Estar Social 23
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado do Trabalho e Bem-Estar Social 23.101
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado do Trabalho e Bem-Estar Social 23 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado do Trabalho e Bem-Estar Social 23.101
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 08.812.085
 
-Reserva de Contingência 9999 Mais Esporte - Mais Cidadania 2470
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Mais Esporte - Mais Cidadania 2470
 
-5.8.99.99 1.500 0000 900.000,00 3.3.50.41 1.500 0000 900.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 900.000,00 3.3.50.41 1.500 0000 900.000,00
 
 TOTAL 900.000,00 TOTAL 900.000,00
 
 META: .Oferta de capoeira na escola e programa Movimente-se com esporte cultura e lazer nos bairros de Boa Vista pela Associação Instituto Vitória, CNPJ nº 10709114.0001-69
 
-Justificativa: Disponibilizar recursos visando a melhoria da oferta dos serviços de assistência social prestados pela Associação Instituto Vitória, através de Emenda Parlamentar .Coletiva Impositiva de acordo com o previsto no art. 113, § 6º da Constituição do Estado de Roraima
+Justificativa: Disponibilizar recursos visando a melhoria da oferta dos serviços de assistência social prestados pela Associação Instituto Vitória, através de Emenda Parlamentar .Coletiva Impositiva de acordo com o previsto no art. 113, § 6º da Constituição do Estado de Roraima Assinado digitalmente por FRANCISCO
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
 Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 171
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_152
 
-Reserva de Contingência 39 Secretaria de Estado do Trabalho e Bem-Estar Social 23
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado do Trabalho e Bem-Estar Social 23.101
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado do Trabalho e Bem-Estar Social 23 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado do Trabalho e Bem-Estar Social 23.101
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 11.333.054
 
-Fortalecimento da Qualificação Social e Profissional do Reserva de Contingência 9999 2348 Trabalhador Formal e Informal
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Fortalecimento da Qualificação Social e Profissional do Reserva de Contingência 9999 2348 Trabalhador Formal e Informal
 
-5.8.99.99 1.500 0000 500.000,00 3.3.50.41 1.500 0000 500.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 500.000,00 3.3.50.41 1.500 0000 500.000,00
 
 TOTAL 500.000,00 TOTAL 500.000,00
 
 META:.Oferta curso de capacitação para mulheres empreendedoras pela Associação Instituto Vitória, CNPJ nº 10709114.0001-69
 
-Justificativa: Disponibilizar recursos visando a melhoria da oferta dos serviços de assistência social prestados pela Associação Instituto Vitória, através de Emenda Parlamentar .Coletiva Impositiva de acordo com o previsto no art. 113, § 6º da Constituição do Estado de Roraima
+Justificativa: Disponibilizar recursos visando a melhoria da oferta dos serviços de assistência social prestados pela Associação Instituto Vitória, através de Emenda Parlamentar .Coletiva Impositiva de acordo com o previsto no art. 113, § 6º da Constituição do Estado de Roraima Assinado digitalmente por FRANCISCO
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
 Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 172
 
@@ -3765,13 +3897,13 @@ Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Control
 
 Emenda Emenda Nº\_\_\_\_\_\_\_\_153 Nº
 
-Reserva de Contingência 39 Secretaria de Estado do Trabalho e Bem-Estar Social 23
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado do Trabalho e Bem-Estar Social 23.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 08.812.085
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado do Trabalho e Bem-Estar Social 23 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado do Trabalho e Bem-Estar Social 23.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 08.812.085
 
-9999 Mais Esporte - Mais Cidadania 2470
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): 9999 Mais Esporte - Mais Cidadania 2470
 
-5.8.99.99 1.500 0000 700.000,00 3.3.50.41 1.500 0000 700.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 700.000,00 3.3.50.41 1.500 0000 700.000,00
 
 TOTAL 700.000,00 TOTAL 700.000,00
 
@@ -3779,7 +3911,9 @@ META:.Apoio para realização de campeonatos e torneios esportivos por meio da A
 
 Justificativa: Disponibilizar recursos para promover eventos esportivos, através de Emenda Parlamentar Coletiva Impositiva, de acordo com o previsto no art. 113, § 6º da .Constituição do Estado de Roraima
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
+
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
 Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 173
 
@@ -3787,25 +3921,23 @@ Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Control
 
 Emenda Nº\_\_\_\_\_\_\_\_\_154 Nº
 
-Secretaria de Estado da Agricultura, Desenvolvimento e Reserva de Contingência 39 18 Inovação
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Secretaria de Estado da Agricultura, Desenvolvimento e Reserva de Contingência 39.901 18.101 Inovação - SEADI
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Secretaria de Estado da Agricultura, Desenvolvimento e Reserva de Contingência 39 18 Inovação UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da Agricultura, Desenvolvimento e Reserva de Contingência 39.901 18.101 Inovação - SEADI
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 20.608.073
 
-9999 Apoio ao Desenvolvimento da Produção Vegetal 2208
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): 9999 Apoio ao Desenvolvimento da Produção Vegetal 2208
 
-5.8.99.99 1.500 0000 500.000,00 3.3.40.41 1.500 0000 500.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 500.000,00 3.3.40.41 1.500 0000 500.000,00
 
 TOTAL 500.000,00 TOTAL 500.000,00
 
 META:Aquisição de Superfosfato Simples, NPK, Cloreto de Potássio, Ureia, entre outros insumos agrícolas, para o desenvolvimento de atividades voltadas à agricultura familiar local, .com execução pela Prefeitura de Normandia
 
-Justificativa: Disponibilizar recursos para fortalecer agricultura familiar, através de Emenda Parlamentar Coletiva Impositiva, de acordo com o previsto no art. 113, § 6º da
+Justificativa: Disponibilizar recursos para fortalecer agricultura familiar, através de Emenda Parlamentar Coletiva Impositiva, de acordo com o previsto no art. 113, § 6º da Assinado digitalmente por FRANCISCO
 
-.Constituição do Estado de Roraima FRANCISCO DOS SANTOS SAMPAIO:68371764200
-
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+.Constituição do Estado de Roraima FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
 Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 174
 
@@ -3813,25 +3945,21 @@ Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Control
 
 Emenda Nº\_\_\_\_\_\_\_155 Nº
 
-Secretaria de Estado da Agricultura, Desenvolvimento e Reserva de Contingência 39 18 Inovação
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Secretaria de Estado da Agricultura, Desenvolvimento e Reserva de Contingência 39.901 18.101 Inovação - SEADI
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Secretaria de Estado da Agricultura, Desenvolvimento e Reserva de Contingência 39 18 Inovação UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da Agricultura, Desenvolvimento e Reserva de Contingência 39.901 18.101 Inovação - SEADI
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 20.608.073
 
-9999 Apoio ao Desenvolvimento da Produção Vegetal 2208
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): 9999 Apoio ao Desenvolvimento da Produção Vegetal 2208
 
-5.8.99.99 1.500 0000 500.000,00 3.3.40.41 1.500 0000 500.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 500.000,00 3.3.40.41 1.500 0000 500.000,00
 
 TOTAL 500.000,00 TOTAL 500.000,00
 
 META: Locação de serviços para mecanizar áreas de plantio voltadas para agricultura por execução pela Prefeitura de Normandia
 
-Justificativa: Disponibilizar recursos para auxiliar o desenvolvimento da produção agrícola da agricultura familiar , através de Emenda Parlamentar Coletiva Impositiva, de .acordo com o previsto no art. 113, § 6º da Constituição do Estado de Roraima FRANCISCO
-
-DOS SANTOS SAMPAIO:68371764200
-
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+Justificativa: Disponibilizar recursos para auxiliar o desenvolvimento da produção agrícola da agricultura familiar , através de Emenda Parlamentar Coletiva Impositiva, de .acordo com o previsto no art. 113, § 6º da Constituição do Estado de Roraima FRANCISCO Assinado digitalmente por FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
 Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 175
 
@@ -3839,13 +3967,13 @@ Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Control
 
 Emenda Nº\_\_\_\_\_\_\_\_156 Nº
 
-Reserva de Contingência 39 Secretaria de Estado da Segurança Pública 19
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Polícia Militar do Estado de Roraima 19.103 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 06.181.037
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Segurança Pública 19 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Polícia Militar do Estado de Roraima 19.103 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 06.181.037
 
-9999 Policiamento Preventivo 2049
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): 9999 Policiamento Preventivo 2049
 
-5.8.99.99 1.500 0000 250.000,00 3.3.90.30 1.500 0000 250.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 250.000,00 3.3.90.30 1.500 0000 250.000,00
 
 TOTAL 250.000,00 TOTAL 250.000,00
 
@@ -3853,7 +3981,9 @@ META: .Aquisição de material de encilhamento e equipamento de proteção indiv
 
 Justificativa: Disponibilizar recursos para dar suporte logístico às atuações da Cavalaria da Polícia Militar no âmbito do Estado de Roraima, através de Emenda Parlamentar Coletiva .Impositiva, de acordo com o previsto no art. 113, § 6º da Constituição do Estado de Roraima
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
+
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
 Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 176
 
@@ -3861,13 +3991,13 @@ Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Control
 
 Emenda Nº\_\_\_\_\_\_\_\_157 Nº
 
-Reserva de Contingência 39 Secretaria de Estado da Segurança Pública 19
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Polícia Militar do Estado de Roraima 19.103 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 06.181.037
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Segurança Pública 19 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Polícia Militar do Estado de Roraima 19.103 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 06.181.037
 
-9999 Policiamento Preventivo 2049
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): 9999 Policiamento Preventivo 2049
 
-5.8.99.99 1.500 0000 50.000,00 4.4.90.52 1.500 0000 50.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 50.000,00 4.4.90.52 1.500 0000 50.000,00
 
 TOTAL 50.000,00 TOTAL 50.000,00
 
@@ -3875,21 +4005,21 @@ META: .Aquisição de aparelho de ultrassom veterinário para atender as ações
 
 Justificativa: Disponibilizar recursos para dar suporte logístico às atuações da Cavalaria da Polícia Militar no âmbito do Estado de Roraima, através de Emenda Parlamentar Coletiva .Impositiva, de acordo com o previsto no art. 113, § 6º da Constituição do Estado de Roraima
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
+
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
 Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 177
 
 Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda
 
-Emenda Nº\_\_\_\_\_\_\_\_158 Nº ##
+Emenda Nº\_\_\_\_\_\_\_\_158 Nº ## TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39 Secretaria de Estado de Infra-estrutura 21
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado de Infra-estrutura 21 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado de Infra-estrutura 21.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 17.512.049
 
-Reserva de Contingência 39.901 Secretaria de Estado de Infra-estrutura 21.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 17.512.049
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Execução e Gestão de Projetos de Infraestrutura em 9999 3452 Saneamento Básico
 
-Execução e Gestão de Projetos de Infraestrutura em 9999 3452 Saneamento Básico
-
-5.8.99.99 1.500 0000 600.000,00 4.4.40.41 1.500 0000 600.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 600.000,00 4.4.40.41 1.500 0000 600.000,00
 
 TOTAL 600.000,00 TOTAL 600.000,00
 
@@ -3897,7 +4027,7 @@ META: .Construção de castelo de água, extensão de rede e poço artesiano na 
 
 Justificativa: Disponibilizar recursos objetivando atender a demanda de água tratada no municpio de Bonfim, através de Emenda Parlamentar Coletiva, Impositiva de acordo com o .previsto no art. 113, § 6º da Constituição do Estado de Roraima Assinado digitalmente por FRANCISCO
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
 Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 178
 
@@ -3905,13 +4035,13 @@ Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Control
 
 Emenda Nº\_\_\_\_\_\_\_\_\_159 Nº
 
-Reserva de Contingência 39 Secretaria de Estado da Cultura e Turismo 34
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado da Cultura e Turismo 34.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 13.392.031
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Cultura e Turismo 34 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado da Cultura e Turismo 34.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 13.392.031
 
-9999 Fomento à Difusão Cultural 2425
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): 9999 Fomento à Difusão Cultural 2425
 
-5.8.99.99 1.500 0000 112.106,05 3.3.90.39 1.500 0000 112.106,05
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 112.106,05 3.3.90.39 1.500 0000 112.106,05
 
 TOTAL 112.106,05 TOTAL 112.106,05
 
@@ -3919,7 +4049,9 @@ META: .Fomento da difusão cultural por meio de promoção de eventos no Estado 
 
 Justificativa: Disponibilizar recursos objetivando a difusão cultural no Estado de Roraima, através da promoção de eventos realizados pela Secretaria de Estado da Cultura e Turismo, .através de Emenda Parlamentar Coletiva Impositiva, de acordo com o previsto no art. 113, § 6º da Constituição do Estado de Roraima
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
+
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
 Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 179
 
@@ -3927,79 +4059,79 @@ Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Control
 
 Emenda Nº\_\_\_\_\_\_\_\_\_160 Nº
 
-Reserva de Contingência 39 Secretaria de Estado do Trabalho e Bem-Estar Social 23
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado do Trabalho e Bem-Estar Social 23.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 08.812.085
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado do Trabalho e Bem-Estar Social 23 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado do Trabalho e Bem-Estar Social 23.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 08.812.085
 
-9999 Mais Esporte - Mais Cidadania 2470
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): 9999 Mais Esporte - Mais Cidadania 2470
 
-5.8.99.99 1.500 0000 150.000,00 3.3.50.41 1.500 0000 150.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 150.000,00 3.3.50.41 1.500 0000 150.000,00
 
 TOTAL 150.000,00 TOTAL 150.000,00
 
 META: Realização da Festa de Campeonato Integrado de Esporte Equestre no Estado de Roraima por meio do Instituto Hildete Albuquerque de Desenvolvimento Humano - IHADH .CNPJ nº 49.062.406/0001-98
 
-Justificativa: Disponibilizar recursos visando a melhoria da oferta dos serviços de assistência social prestados pelo Instituto Hildete Albuquerque de Desenvolvimento Humano, .através de Emenda Parlamentar Coletiva Impositiva, de acordo com o previsto no art. 113, § 6º da Constituição do Estado de Roraima
+Justificativa: Disponibilizar recursos visando a melhoria da oferta dos serviços de assistência social prestados pelo Instituto Hildete Albuquerque de Desenvolvimento Humano, .através de Emenda Parlamentar Coletiva Impositiva, de acordo com o previsto no art. 113, § 6º da Constituição do Estado de Roraima Assinado digitalmente por FRANCISCO
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
 Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 180
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_161
 
-Reserva de Contingência 39 Secretaria de Estado da Infra-estrutura 17
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado da Educação e Desporto 17.101
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Infra-estrutura 17 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado da Educação e Desporto 17.101
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 27.812.030
 
-Reserva de Contingência 9999 Manutenção e Fortalecimento do Desporto 2277
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Manutenção e Fortalecimento do Desporto 2277
 
-5.8.99.99 1.500 0000 500.000,00 3.3.50.41 1.500 0000 500.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 500.000,00 3.3.50.41 1.500 0000 500.000,00
 
 TOTAL 500.000,00 TOTAL 500.000,00
 
 META: .Desenvolvimento do Projeto Esporte nas Escolas, através da Federação de Basquete do Estado de Roraima - FEBERR - CNPJ 13.597.804/0001-61
 
-Justificativa: Recursos para Disponibilizar recursos objetivando incentivar a prática do esporte do basquete nas Unidades Educacionais do Estado de Roraima, através de Emenda .Parlamentar Coletiva Impositiva de acordo com o previsto no art. 113, § 6º da Constituição do Estado de Roraima
+Justificativa: Recursos para Disponibilizar recursos objetivando incentivar a prática do esporte do basquete nas Unidades Educacionais do Estado de Roraima, através de Emenda .Parlamentar Coletiva Impositiva de acordo com o previsto no art. 113, § 6º da Constituição do Estado de Roraima Assinado digitalmente por FRANCISCO
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
 Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 181
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_\_162
 
-Reserva de Contingência 39 Secretaria de Estado da Infra-estrutura 21
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado da Infra-estrutura 21.101
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Infra-estrutura 21 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado da Infra-estrutura 21.101
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 15.451.043
 
-Reserva de Contingência 9999 Obras de Infraestrutura Urbanística 3536
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Obras de Infraestrutura Urbanística 3536
 
-5.8.99.99 1.500 0000 2.362.106,05 3.3.90.39 1.500 0000 2.362.106,05
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 2.362.106,05 3.3.90.39 1.500 0000 2.362.106,05
 
 TOTAL 2.362.106,05 TOTAL 2.362.106,05
 
 META: .Manutenção do Parque Anauá
 
-Justificativa: Disponibilizar recursos objetivando a manutenção física e a conservação do Parque Anauá, através de Emenda Parlamentar Coletiva Impositiva de acordo com o previsto .no art. 113, § 6º da Constituição do Estado de Roraima
+Justificativa: Disponibilizar recursos objetivando a manutenção física e a conservação do Parque Anauá, através de Emenda Parlamentar Coletiva Impositiva de acordo com o previsto .no art. 113, § 6º da Constituição do Estado de Roraima Assinado digitalmente por FRANCISCO
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
 Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 182
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_\_163
 
-Reserva de Contingência 39 Secretaria de Estado de Infra-estrutura 21
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado da Infraestrutura 21.101
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado de Infra-estrutura 21 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado da Infraestrutura 21.101
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 15.451.043
 
-Reserva de Contingência 9999 Obras de Infraestrutura Urbanística 3536
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Obras de Infraestrutura Urbanística 3536
 
-5.8.99.99 1.500 0000 1.431.053,03 ..0.1 1.00 0000 1.431.053,03
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 1.431.053,03 ..0.1 1.00 0000 1.431.053,03
 
 TOTAL 1.431.053,03 TOTAL 1.431.053,03
 
@@ -4007,43 +4139,45 @@ META:. .Construção de calçadas de meio-fio nas ruas do município de Caracara
 
 Justificativa: . Disponibilizar recursos objetivando a melhoria urbanística da localidade, oferecendo maior conforto, acessibilidade e qualidade de vida aos moradores do município de .Caracaraí, através de Emenda Parlamentar Coletiva Impositiva de acordo com o previsto no art. 113, § 6º da Constituição do Estado de Roraima
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
+
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
 Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 183
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_\_164
 
-Reserva de Contingência 39 Secretaria de Estado da Educação e Desporto 17
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado da Educação e Desporto 17.101
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Educação e Desporto 17 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado da Educação e Desporto 17.101
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 12.361.080
 
-Ampliação e Reforma da Rede Física de Unidades Educacionais Reserva de Contingência 9999 3481 - Ensino Fundamental
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Ampliação e Reforma da Rede Física de Unidades Educacionais Reserva de Contingência 9999 3481 - Ensino Fundamental
 
-5.8.99.99 1.500 0000 1.431.053,02 ..0.1 1.00 0000 1.431.053,02
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 1.431.053,02 ..0.1 1.00 0000 1.431.053,02
 
 TOTAL 1.431.053,02 TOTAL 1.431.053,02
 
 META:. .Construção de Escola Municipal em Martins Pereira, no município de Caracaraí
 
-Justificativa: . Suplementar recursos destinados a atender a demanda educacional da região, oferecendo oportunidade de ensino e melhoria na qualidade de vida dos alunos .contemplados, através de Emenda Parlamentar Coletiva Impositiva de acordo com o previsto no art. 113, § 6º da Constituição do Estado de Roraima
+Justificativa: . Suplementar recursos destinados a atender a demanda educacional da região, oferecendo oportunidade de ensino e melhoria na qualidade de vida dos alunos .contemplados, através de Emenda Parlamentar Coletiva Impositiva de acordo com o previsto no art. 113, § 6º da Constituição do Estado de Roraima Assinado digitalmente por FRANCISCO
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
 Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 184
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_165
 
-Reserva de Contingência 39 Secretaria de Estado de Infra-estrutura 21
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado da Infraestrutura 21.101
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado de Infra-estrutura 21 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado da Infraestrutura 21.101
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 04.451.043
 
-Reserva de Contingência 9999 Obras de Infraestrutura Urbanística 3536
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Obras de Infraestrutura Urbanística 3536
 
-5.8.99.99 1.500 0000 362.106,05 3.3.40.41 1.500 0000 362.106,05
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 362.106,05 3.3.40.41 1.500 0000 362.106,05
 
 TOTAL 362.106,05 TOTAL 362.106,05
 
@@ -4051,21 +4185,23 @@ META: .Reforma da quadra Aristeu Pereira dos Santos na Vila da Penha, no municí
 
 Justificativa: Disponibilizar recursos objetivando melhores condições de lazer para os desportistas e público em geral, com a melhoria da infraestrutura física, através de Emenda .Parlamentar Coletiva Impositiva, de acordo com o previsto no art. 113, § 6º da Constituição do Estado de Roraima
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
+
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
 Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 185
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_166
 
-Reserva de Contingência 39 Secretaria de Estado de Infra-estrutura 21
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado da Infraestrutura 21.101
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado de Infra-estrutura 21 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado da Infraestrutura 21.101
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 04.451.043
 
-Reserva de Contingência 9999 Obras de Infraestrutura Urbanística 3536
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Obras de Infraestrutura Urbanística 3536
 
-5.8.99.99 1.500 0000 500.000,00 3.3.40.41 1.500 0000 500.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 500.000,00 3.3.40.41 1.500 0000 500.000,00
 
 TOTAL 500.000,00 TOTAL 500.000,00
 
@@ -4073,21 +4209,23 @@ META: .Reforma da praça Antônio Viana na Vila do Apiaú no município de Mucaj
 
 Justificativa: Disponibilizar recursos objetivando melhores condições de lazer para os desportistas e público em geral, com a melhoria da infraestrutura física, através de Emenda .Parlamentar Coletiva Impositiva, de acordo com o previsto no art. 113, § 6º da Constituição do Estado de Roraima
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
+
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
 Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 186
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_167
 
-Reserva de Contingência 39 Secretaria de Estado da Cultura e Turismo 34
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado da Cultura e Turismo - SECULT 34.101
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Cultura e Turismo 34 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado da Cultura e Turismo - SECULT 34.101
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 13.392.031
 
-Reserva de Contingência 9999 Fomento à Difusão Cultural 2425
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Fomento à Difusão Cultural 2425
 
-5.8.99.99 1.500 0000 2.000.000,00 3.3.40.41 1.500 0000 2.000.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 2.000.000,00 3.3.40.41 1.500 0000 2.000.000,00
 
 TOTAL 2.000.000,00 TOTAL 2.000.000,00
 
@@ -4095,21 +4233,23 @@ META: .Recursos para atender projetos realizados pela Fundação Municipal de Ed
 
 Justificativa: Disponibilizar recursos objetivando Aplicação em projetos realizados pela FETEC, através de Emenda Parlamentar Coletiva Impositiva de acordo com o previsto no art. .113, § 6º da Constituição do Estado de Roraima
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
+
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
 Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 187
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_\_168
 
-Reserva de Contingência 39 Secretaria de Estado da Cultura e Turismo 34
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado da Cultura e Turismo - SECULT 34.101
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Cultura e Turismo 34 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado da Cultura e Turismo - SECULT 34.101
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 13.392.031
 
-Reserva de Contingência 9999 Fomento à Difusão Cultural 2425
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Fomento à Difusão Cultural 2425
 
-5.8.99.99 1.500 0000 2.502.106,05 3.3.40.41 1.500 0000 2.502.106,05
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 2.502.106,05 3.3.40.41 1.500 0000 2.502.106,05
 
 TOTAL 2.502.106,05 TOTAL 2.502.106,05
 
@@ -4117,21 +4257,23 @@ META: .Destinação de recursos para apoiar na realização do 33º Festejo do m
 
 Justificativa: Disponibilizar recursos objetivando apoio ao Evento do 33º Festejodo município de Bonfim, oferecendo opção de lazer e entretenimento dos moradores do município de .Bonfim, através de Emenda Parlamentar Coletiva Impositiva de acordo com o previsto no art. 113, § 6º da Constituição do Estado de Roraima
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
+
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
 Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 188
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Emenda Nº\_\_\_\_\_\_\_169
 
-Reserva de Contingência 39 Secretaria de Estado da Segurança Pública 19
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Polícia Militar do Estado de Roraima 19.103
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Segurança Pública 19 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Polícia Militar do Estado de Roraima 19.103
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 06.302.037
 
-Implementação dos Serviços de Saúde da Policlínica da Polícia Reserva de Contingência 9999 2533 Militar
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Implementação dos Serviços de Saúde da Policlínica da Polícia Reserva de Contingência 9999 2533 Militar
 
-5.8.99.99 1.500 0000 160.000,00 4.4.90.52 1.500 0000 160.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 160.000,00 4.4.90.52 1.500 0000 160.000,00
 
 TOTAL 160.000,00 TOTAL 160.000,00
 
@@ -4139,21 +4281,23 @@ META:.Aquisição de uma ambulância para complementar os serviços de saúde pr
 
 Justificativa: Disponibilizar recursos objetivando a melhoria dos serviços de saúde prestados prestados na Policlínica da Polícia Militar do Estado de Roriama, aos policiais militares, .seus dependentes e pensionistas, através de Emenda Parlamentar Coletiva Impositiva.de acordo com o previsto no art. 113, § 6º da Constituição do Estado de Roraima
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
+
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
 Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 189
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_170
 
-Reserva de Contingência 39 Secretaria de Estado da Segurança Pública 19
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Polícia Militar do Estado de Roraima 19.103
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Segurança Pública 19 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Polícia Militar do Estado de Roraima 19.103
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 06.302.037
 
-Implementação dos Serviços de Saúde da Policlínica da Polícia Reserva de Contingência 9999 2533 Militar
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Implementação dos Serviços de Saúde da Policlínica da Polícia Reserva de Contingência 9999 2533 Militar
 
-5.8.99.99 1.500 0000 200.000,00 4.4.90.52 1.500 0000 200.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 200.000,00 4.4.90.52 1.500 0000 200.000,00
 
 TOTAL 200.000,00 TOTAL 200.000,00
 
@@ -4161,21 +4305,23 @@ META:.Aquisição de equipamentos médicos para complementar os serviços de sa�
 
 Justificativa: Disponibilizar recursos objetivando a melhoria dos serviços de saúde prestados prestados na Policlínica da Polícia Militar do Estado de Roriama, aos policiais militares, .seus dependentes e pensionistas, através de Emenda Parlamentar Coletiva Impositiva.de acordo com o previsto no art. 113, § 6º da Constituição do Estado de Roraima
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
+
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
 Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 190
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_171
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
 
-Reserva de Contingência 9999 Assistência Farmacêutica e Insumos Estratégicos 2251
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Assistência Farmacêutica e Insumos Estratégicos 2251
 
-5.8.99.99 1.500 0000 200.106,05 3.3.40.41 1.500 0000 200.106,05
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 200.106,05 3.3.40.41 1.500 0000 200.106,05
 
 TOTAL 200.106,05 TOTAL 200.106,05
 
@@ -4183,21 +4329,23 @@ META: .Aquisição de medicamentos para atender às demandas da Rede Municipal d
 
 Justificativa: Disponibilizar recursos visando a melhoria da oferta dos serviços de saúde prestados à população do município de Mucajaí., através de Emenda Parlamentar Coletiva .Impositiva de acordo com o previsto no art. 113, § 6º da Constituição do Estado de Roraima
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
+
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
 Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 191
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_172
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
 
-Reserva de Contingência 9999 Aparelhamento de Unidades de Saúde 3298
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Aparelhamento de Unidades de Saúde 3298
 
-5.8.99.99 1.500 0000 300.000,00 4.4.40.41 1.500 0000 300.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 300.000,00 4.4.40.41 1.500 0000 300.000,00
 
 TOTAL 300.000,00 TOTAL 300.000,00
 
@@ -4205,21 +4353,23 @@ META: Aquisição de unidade móvel de saúde para transporte e aplicação de v
 
 Justificativa: Disponibilizar recursos visando a melhoria da oferta dos serviços de saúde prestados à população do município Rorainópolis, através de Emenda Parlamentar Coletiva .Impositiva de acordo com o previsto no art. 113, § 6º da Constituição do Estado de Roraima
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
+
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
 Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 192
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_173
 
-Reserva de Contingência 39 Secretaria de Estado de Infra-estrutura 21
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado de Infra-estrutura 21.101
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado de Infra-estrutura 21 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado de Infra-estrutura 21.101
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 26.782.075
 
-Reserva de Contingência 9999 Manutenção de Estradas Vicinais 2226
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Manutenção de Estradas Vicinais 2226
 
-5.8.99.99 1.500 0000 2.362.000,00 3.3.90.39 1.500 0000 2.362.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 2.362.000,00 3.3.90.39 1.500 0000 2.362.000,00
 
 TOTAL 2.362.000,00 TOTAL 2.362.000,00
 
@@ -4227,43 +4377,45 @@ META: .Manutenção de estradas vicinais no Estado de Roraima
 
 Justificativa: Disponibilizar recursos objetivando a melhoria da trafegabilidade, bem como facilitar o escoamento da produção no Estado de Roraima, através de Emenda Parlamentar .Coletiva Impositiva de acordo com o previsto no art. 113, § 6º da Constituição do Estado de Roraima
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
+
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
 Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 193
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_174
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
 
-Reserva de Contingência 9999 Construção de Unidades de Saúde 3299
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Construção de Unidades de Saúde 3299
 
-5.8.99.99 1.500 0000 1.000.000,00 4.4.40.41 1.500 0000 1.000.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 1.000.000,00 4.4.40.41 1.500 0000 1.000.000,00
 
 TOTAL 1.000.000,00 TOTAL 1.000.000,00
 
 META: .Construção do Centro de Recuperação e Fisioterapia, no município de Alto Alegre
 
-Justificativa: Disponibilizar recursos objetivando proporcionando um local adequado e com estrutura física adequada no município de Alto Alegre, para atender a população com dificuldade de locomoção, como idosos e cadeirantes, através de Emenda Parlamentar Coletiva Impositiva de acordo com o previsto no art. 113, § 6º da Constituição do .Estado de Roraima
+Justificativa: Disponibilizar recursos objetivando proporcionando um local adequado e com estrutura física adequada no município de Alto Alegre, para atender a população com dificuldade de locomoção, como idosos e cadeirantes, através de Emenda Parlamentar Coletiva Impositiva de acordo com o previsto no art. 113, § 6º da Constituição do .Estado de Roraima Assinado digitalmente por FRANCISCO
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
 Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 194
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_\_175
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
 
-Reserva de Contingência 9999 Aparelhamento de Unidades de Saúde 3298
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Aparelhamento de Unidades de Saúde 3298
 
-5.8.99.99 1.500 0000 300.000,00 4.4.40.41 1.500 0000 300.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 300.000,00 4.4.40.41 1.500 0000 300.000,00
 
 TOTAL 300.000,00 TOTAL 300.000,00
 
@@ -4271,63 +4423,67 @@ META: .Aquisição de mobiliário para instalação e funcionamento do Centro de
 
 Justificativa: .Disponibilizar recursos objetivando para a instalação e funcionamento do Centro de Recuperação e Fisioterapia no município de Alto Alegre, através de Emenda .Parlamentar Coletiva Impositiva, de acordo com o previsto no art. 113, § 6º da Constituição do Estado de Roraima
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
+
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
 Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 195
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_176
 
-Reserva de Contingência 39 Secretaria de Estado da Cultura e Turismo 34
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado da Cultura e Turismo - SECULT 34.101
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Cultura e Turismo 34 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado da Cultura e Turismo - SECULT 34.101
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 13.392.031
 
-Reserva de Contingência 9999 Fomento à Difusão Cultural 2425
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Fomento à Difusão Cultural 2425
 
-5.8.99.99 1.500 0000 1.562.106,05 3.3.90.39 1.500 0000 1.562.106,05
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 1.562.106,05 3.3.90.39 1.500 0000 1.562.106,05
 
 TOTAL 1.562.106,05 TOTAL 1.562.106,05
 
 META: .Fomento da difusão cultural por meio de promoção de eventos no Estado de Roraima
 
-Justificativa: Disponibilizar recursos objetivando dar suporte às atividades culturais no Estado de Roraima, com execução através de Emenda Parlamentar Coletiva Impositiva de .acordo com o previsto no art. 113, § 6º da Constituição do Estado de Roraima .
+Justificativa: Disponibilizar recursos objetivando dar suporte às atividades culturais no Estado de Roraima, com execução através de Emenda Parlamentar Coletiva Impositiva de .acordo com o previsto no art. 113, § 6º da Constituição do Estado de Roraima . Assinado digitalmente por FRANCISCO
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
 Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 196
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_177
 
-Reserva de Contingência 39 Secretaria de Estado da Educação e Desporto 17
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Instituto de Educação de Roraima 17.301 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 12.364.067
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Educação e Desporto 17 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Instituto de Educação de Roraima 17.301 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 12.364.067
 
-Reserva de Contingência 9999 Atividade de Extensão, Graduação e Pós-Graduação 2396
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Atividade de Extensão, Graduação e Pós-Graduação 2396
 
-5.8.99.99 1.500 0000 2.862.106,05 3.3.90.39 1.500 0000 2.862.106,05
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 2.862.106,05 3.3.90.39 1.500 0000 2.862.106,05
 
 TOTAL 2.862.106,05 TOTAL 2.862.106,05
 
 META: Oferta de cursos de capacitação na área de saúde do Projeto denominado "Capacita Saúde", realizados através do Instituto de Educação de Roraima-IERR
 
-Justificativa: Disponibilizar recursos objetivando promover a capacitação do público beneficiado promovendo o desenvolvimento de habilidades e oportunizando o conhecimento e acesso a área de interesse, aumentando o número de pessoas qualificadas para o mercado de trabalho, através de Emenda Parlamentar Coletiva Impositiva de acordo .com o previsto no art. 113, § 6º da Constituição do Estado de Roraima
+Justificativa: Disponibilizar recursos objetivando promover a capacitação do público beneficiado promovendo o desenvolvimento de habilidades e oportunizando o conhecimento e acesso a área de interesse, aumentando o número de pessoas qualificadas para o mercado de trabalho, através de Emenda Parlamentar Coletiva Impositiva de acordo .com o previsto no art. 113, § 6º da Constituição do Estado de Roraima Assinado digitalmente por FRANCISCO
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
 Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 197
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_\_178
 
-Reserva de Contingência 39 Secretaria de Estado de Infra-estrutura 21
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado de Infra-estrutura 21 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA:
 
 Reserva de Contingência 39.901 Secretaria da Estado da Infraestrutura 21.101
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 17.512.049
 
-Execução e Gestão de Projetos de Infraestrutura em Reserva de Contingência 9999 3452 Saneamento Básico
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Execução e Gestão de Projetos de Infraestrutura em Reserva de Contingência 9999 3452 Saneamento Básico
 
-5.8.99.99 1.500 0000 100.000,00 4.4.40.41 1.500 0000 100.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 100.000,00 4.4.40.41 1.500 0000 100.000,00
 
 TOTAL 100.000,00 TOTAL 100.000,00
 
@@ -4335,43 +4491,47 @@ META:.Construção de castelo d'água em Santa Maria do Boiaçu, no município d
 
 Justificativa: Disponibilizar recursos objetivando atender a demanda de água tratada aos moradores de Santa Maria do Boiaçú, através de Emenda Parlamentar Coletiva Impositiva, de acordo com o previsto no art. 113, § 6º da Constituição do Estado de Roraima.
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
+
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
 Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 198
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_179
 
-Reserva de Contingência 39 Secretaria de Estado da Educação e Desporto 17
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado da Educação e Desporto 17.101
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Educação e Desporto 17 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado da Educação e Desporto 17.101
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 12.361.080
 
-Ampliação e Reforma da Rede Física de Unidades Educacionais Reserva de Contingência 9999 3481 - Ensino Fundamental
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Ampliação e Reforma da Rede Física de Unidades Educacionais Reserva de Contingência 9999 3481 - Ensino Fundamental
 
-5.8.99.99 1.500 0000 300.000,00 3.3.40.41 1.500 0000 300.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 300.000,00 3.3.40.41 1.500 0000 300.000,00
 
 TOTAL 300.000,00 TOTAL 300.000,00
 
 META: Reforma da Escola Municipal João Francisco da Silva, Vicinal 28, Município de São João da Baliza.
 
-Justificativa: Disponibilizar recursos objetivando melhorar a infraestrutura física da unidade educacional, proporcionando condições adequadas à demanda do corpo docente e .discente, através de Emenda Parlamentar Coletiva Impositiva, de acordo com o previsto no art. 113, § 6º da Constituição do Estado de Roraima
+Justificativa: Disponibilizar recursos objetivando melhorar a infraestrutura física da unidade educacional, proporcionando condições adequadas à demanda do corpo docente e .discente, através de Emenda Parlamentar Coletiva Impositiva, de acordo com o previsto no art. 113, § 6º da Constituição do Estado de Roraima Assinado digitalmente por FRANCISCO
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
 Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 199
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_\_180
 
-Reserva de Contingência 39 Secretaria de Estado de Infra-estrutura 21
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado de Infra-estrutura 21 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA:
 
 Reserva de Contingência 39.901 Secretaria de Estado da Infraestrutura 21.101
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 25.752.048
 
-Execução e Gestão de Projetos de Infraestrutura em Energia Reserva de Contingência 9999 3450 Elétrica
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Execução e Gestão de Projetos de Infraestrutura em Energia Reserva de Contingência 9999 3450 Elétrica
 
-5.8.99.99 1.500 0000 200.000,00 4.4.90.51 1.500 0000 200.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 200.000,00 4.4.90.51 1.500 0000 200.000,00
 
 TOTAL 200.000,00 TOTAL 200.000,00
 
@@ -4379,23 +4539,23 @@ META: .Implantação de 1 km de eletrificação na Vicinal Tucano, Km 16, BOM-17
 
 Justificativa: Disponibilizar recursos objetivando melhorar as condições do sistema de iluminação das vias públicas, beneficiando a população do município de Cantá, através de
 
-Emenda Parlamentar Individual Impositiva, através de Emenda Parlamentar Coletiva Impositiva, de acordo com o previsto no art. 113, § 6º da Constituição do Estado de Roraima.
+Emenda Parlamentar Individual Impositiva, através de Emenda Parlamentar Coletiva Impositiva, de acordo com o previsto no art. 113, § 6º da Constituição do Estado de Roraima. Assinado digitalmente por FRANCISCO
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
 Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 200
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_181
 
-Reserva de Contingência 39 Secretaria de Estado de Infra-estrutura 21
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado da Infraestrutura 21.101
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado de Infra-estrutura 21 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado da Infraestrutura 21.101
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 26.782.075
 
-Reserva de Contingência 9999 Manutenção de Estradas Vicinais 2226
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Manutenção de Estradas Vicinais 2226
 
-5.8.99.99 1.500 0000 2.262.106,05 3.3.90.39 1.500 0000 2.262.106,05
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 2.262.106,05 3.3.90.39 1.500 0000 2.262.106,05
 
 TOTAL 2.262.106,05 TOTAL 2.262.106,05
 
@@ -4405,21 +4565,23 @@ Justificativa: Disponibilizar recursos objetivando a melhoria da trafegabilidade
 
 Emenda Parlamentar Coletiva Impositiva de acordo com o previsto no art. 113, § 6º da Constituição do Estado de Roraima.
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
+
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
 Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 201
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Emenda Nº\_\_\_\_\_\_\_182
 
-Reserva de Contingência 39 Secretaria de Estado do Trabalho e Bem-Estar Social 23
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado do Trabalho e Bem-Estar Social 23.101
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado do Trabalho e Bem-Estar Social 23 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado do Trabalho e Bem-Estar Social 23.101
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 08.812.085
 
-Reserva de Contingência 9999 Mais Esporte - Mais Cidadania 2470
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Mais Esporte - Mais Cidadania 2470
 
-5.8.99.99 1.500 0000 1.206.053,03 3.3.50.41 1.500 0000 1.206.053,03
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 1.206.053,03 3.3.50.41 1.500 0000 1.206.053,03
 
 TOTAL 1.206.053,03 TOTAL 1.206.053,03
 
@@ -4427,21 +4589,23 @@ META: Apoiar financeiramente para realização de campeonatos e torneios esporti
 
 Justificativa: Disponibilizar recursos objetivando promover as atividades da Associação de Lutas e Recreação para a realização em 2025 de campeonatos e torneios esportivos nos .municípios do Cantá e Boa Vista, através de Emenda Parlamentar Coletiva Impositiva de acordo com o previsto no art. 113, § 6º da Constituição do Estado de Roraima
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
+
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
 Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 202
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_\_\_183
 
-Reserva de Contingência 39 Secretaria de Estado da Cultura e Turismo 34
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado da Cultura e Turismo - SECULT 34.101
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Cultura e Turismo 34 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado da Cultura e Turismo - SECULT 34.101
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 13.392.031
 
-Reserva de Contingência 9999 Fomento à Difusão Cultural 2425
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Fomento à Difusão Cultural 2425
 
-5.8.99.99 1.500 0000 1.206.053,02 3.3.50 .41 1.500 0000 1.206.053,02
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 1.206.053,02 3.3.50 .41 1.500 0000 1.206.053,02
 
 TOTAL 1.206.053,02 TOTAL 1.206.053,02
 
@@ -4449,21 +4613,23 @@ META: Executar o projeto Roraima Musical, realizando ações gratuitas em áreas
 
 Justificativa: Disponibilizar recursos objetivando promover as atividades do Instituto Social + Vida para a realização em 2025 do projeto Roraima Musical nas cidades de Caracaraí e .Boa Vista, através de Emenda Parlamentar Coletiva Impositiva de acordo com o previsto no art. 113, § 6º da Constituição do Estado de Roraima
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
+
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
 Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 203
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_184
 
-Reserva de Contingência 39 Secretaria de Estado do Trabalho e Bem-Estar Social 23
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado do Trabalho e Bem-Estar Social 23.101
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado do Trabalho e Bem-Estar Social 23 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado do Trabalho e Bem-Estar Social 23.101
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 08.812.085
 
-Reserva de Contingência 9999 Mais Esporte - Mais Cidadania 2470
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Mais Esporte - Mais Cidadania 2470
 
-5.8.99.99 1.500 0000 150.000,00 3.3.50 .41 1.500 0000 150.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 150.000,00 3.3.50 .41 1.500 0000 150.000,00
 
 TOTAL 150.000,00 TOTAL 150.000,00
 
@@ -4471,21 +4637,23 @@ META: Desenvolvimento de atletas e paratletas de natação no alto rendimento: s
 
 Justificativa: Disponibilizar recursos objetivando promover as atividades da Associação de Natação Aquática Marinho-Assonam para fomentar atletas e paratletas de natação, através .de Emenda Parlamentar Coletiva Impositiva de acordo com o previsto no art. 113, § 6º da Constituição do Estado de Roraima
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
+
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
 Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 204
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_185
 
-Reserva de Contingência 39 Secretaria de Estado do Trabalho e Bem-Estar Social 23
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado do Trabalho e Bem-Estar Social 23.101
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado do Trabalho e Bem-Estar Social 23 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado do Trabalho e Bem-Estar Social 23.101
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 08.812.085
 
-Reserva de Contingência 9999 Mais Esporte - Mais Cidadania 2470
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Mais Esporte - Mais Cidadania 2470
 
-5.8.99.99 1.500 0000 150.000,00 3.3.50 .41 1.500 0000 150.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 150.000,00 3.3.50 .41 1.500 0000 150.000,00
 
 TOTAL 150.000,00 TOTAL 150.000,00
 
@@ -4493,41 +4661,43 @@ META: Desenvolvimento de atletas de futebol no alto rendimento: suporte para tre
 
 Justificativa: Disponibilizar recursos objetivando promover as atividades do Clube Atlético Independente - CAI para fomentar no suporte a atletas de futebol em 2025, através de .Emenda Parlamentar Coletiva Impositiva de acordo com o previsto no art. 113, § 6º da Constituição do Estado de Roraima
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
+
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
 Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 205
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_186
 
-Reserva de Contingência 39 Secretaria de Estado do Trabalho e Bem-Estar Social 23
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado do Trabalho e Bem-Estar Social 23.101
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado do Trabalho e Bem-Estar Social 23 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado do Trabalho e Bem-Estar Social 23.101
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 08.812.085
 
-Reserva de Contingência 9999 Mais Esporte - Mais Cidadania 2470
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Mais Esporte - Mais Cidadania 2470
 
-5.8.99.99 1.500 0000 150.000,00 3.3.50 .41 1.500 0000 150.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 150.000,00 3.3.50 .41 1.500 0000 150.000,00
 
 TOTAL 150.000,00 TOTAL 150.000,00
 
 META: Realização da Festa de Campeonato Integrado de Esporte Equestre no Estado de Roraima, ofertados pelo Instituto Hildete Albuquerque de Desenvolvimento Humano- IHADH, CNPJ 49.062.406/0001-98
 
-Justificativa: Disponibilizar recursos objetivando promover as atividades Instituto Hildete Albuquerque de Desenvolvimento Humano-IHADH para fomentar em 2025 a realização de Festa de Campeonato Integrado de Esporte Equestre no Estado de Roraima em 2025, através de Emenda Parlamentar Coletiva Impositiva de acordo com o previsto no .art. 113, § 6º da Constituição do Estado de Roraima
+Justificativa: Disponibilizar recursos objetivando promover as atividades Instituto Hildete Albuquerque de Desenvolvimento Humano-IHADH para fomentar em 2025 a realização de Festa de Campeonato Integrado de Esporte Equestre no Estado de Roraima em 2025, através de Emenda Parlamentar Coletiva Impositiva de acordo com o previsto no .art. 113, § 6º da Constituição do Estado de Roraima Assinado digitalmente por FRANCISCO
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
 Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 206
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_187
 
-Reserva de Contingência 39 Secretaria de Estado do Trabalho e Bem-Estar Social 23
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Assistência Social 23.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 08.244.083
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado do Trabalho e Bem-Estar Social 23 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Assistência Social 23.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 08.244.083
 
-Reserva de Contingência 9999 Fortalecimento da Proteção Social Básica 2297
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Fortalecimento da Proteção Social Básica 2297
 
-5.8.99.99 1.500 0000 200.000,00 3.3.50.41 1.500 0000 200.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 200.000,00 3.3.50.41 1.500 0000 200.000,00
 
 TOTAL 200.000,00 TOTAL 200.000,00
 
@@ -4535,19 +4705,21 @@ META: .Aquisição de materiais de consumos diversos para atender o Centro de Se
 
 Justificativa: Disponibilizar recursos visando a melhoria da oferta dos serviços de assistência social prestados pelo Centro de Serviço e Assistência Social Maria Fernandes- .CESASMAFI, através de Emenda Parlamentar Coletiva Impositiva de acordo com o previsto no art. 113, § 6º da Constituição do Estado de Roraima
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
+
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
 Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 207
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_188
 
-Reserva de Contingência 39 Secretaria de Estado do Trabalho e Bem-Estar Social 23
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Assistência Social 23.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 08.244.083
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado do Trabalho e Bem-Estar Social 23 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Assistência Social 23.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 08.244.083
 
-Reserva de Contingência 9999 Fortalecimento da Proteção Social Básica 2297
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Fortalecimento da Proteção Social Básica 2297
 
-5.8.99.99 1.500 0000 800.000,00 3.3.50.41 1.500 0000 800.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 800.000,00 3.3.50.41 1.500 0000 800.000,00
 
 TOTAL 800.000,00 TOTAL 800.000,00
 
@@ -4555,19 +4727,21 @@ META: .Oferta de cursos, capacitação e oficinas para pessoa atendida no Centro
 
 Justificativa: Disponibilizar recursos visando a melhoria da oferta dos serviços de assistência social prestados pelo Centro de Serviço e Assistência Social Maria Fernandes- .CESASMAFI, através de Emenda Parlamentar Coletiva Impositiva de acordo com o previsto no art. 113, § 6º da Constituição do Estado de Roraima
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
+
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
 Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 208
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_189
 
-Reserva de Contingência 39 Secretaria de Estado do Trabalho e Bem-Estar Social 23
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Assistência Social 23.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 08.244.083
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado do Trabalho e Bem-Estar Social 23 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Assistência Social 23.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 08.244.083
 
-Reserva de Contingência 9999 Fortalecimento da Proteção Social Básica 2297
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Fortalecimento da Proteção Social Básica 2297
 
-5.8.99.99 1.500 0000 200.000,00 4.4.50.41 1.500 0000 200.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 200.000,00 4.4.50.41 1.500 0000 200.000,00
 
 TOTAL 200.000,00 TOTAL 200.000,00
 
@@ -4575,19 +4749,21 @@ META: Aquisição de equipamento para implementar a oferta de cursos, capacitaç
 
 Justificativa: Disponibilizar recursos visando a melhoria da oferta dos serviços de assistência social prestados pelo Centro de Serviço e Assistência Social Maria Fernandes- .CESASMAFI, através de Emenda Parlamentar Coletiva Impositiva de acordo com o previsto no art. 113, § 6º da Constituição do Estado de Roraima
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
+
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
 Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 209
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_190
 
-Reserva de Contingência 39 Secretaria de Estado do Trabalho e Bem-Estar Social 23
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Assistência Social 23.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 08.244.083
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado do Trabalho e Bem-Estar Social 23 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Assistência Social 23.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 08.244.083
 
-Reserva de Contingência 9999 Fortalecimento da Proteção Social Básica 2297
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Fortalecimento da Proteção Social Básica 2297
 
-5.8.99.99 1.500 0000 430.000,00 4.4.50.41 1.500 0000 430.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 430.000,00 4.4.50.41 1.500 0000 430.000,00
 
 TOTAL 430.000,00 TOTAL 430.000,00
 
@@ -4595,19 +4771,21 @@ META: .Aquisição de uma Van de Passageiros para atender as demandas do Centro 
 
 Justificativa: Disponibilizar recursos visando a melhoria da oferta dos serviços de assistência social prestados pelo Centro de Serviço e Assistência Social Maria Fernandes- .CESASMAFI, através de Emenda Parlamentar Coletiva Impositiva de acordo com o previsto no art. 113, § 6º da Constituição do Estado de Roraima
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
+
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
 Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 210
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_\_191
 
-Reserva de Contingência 39 Secretaria de Estado do Trabalho e Bem-Estar Social 23
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Assistência Social 23.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 08.244.083
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado do Trabalho e Bem-Estar Social 23 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Assistência Social 23.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 08.244.083
 
-Reserva de Contingência 9999 Fortalecimento da Proteção Social Básica 2297
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Fortalecimento da Proteção Social Básica 2297
 
-5.8.99.99 1.500 0000 240.000,00 3.3.50.41 1.500 0000 240.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 240.000,00 3.3.50.41 1.500 0000 240.000,00
 
 TOTAL 240.000,00 TOTAL 240.000,00
 
@@ -4615,21 +4793,23 @@ META: Contratação de empresa que oferte exames laboratoriais para atender as d
 
 Justificativa: Disponibilizar recursos visando a melhoria da oferta dos serviços de assistência social prestados pelo Centro de Serviço e Assistência Social Maria Fernandes- .CESASMAFI, através de Emenda Parlamentar Coletiva Impositiva de acordo com o previsto no art. 113, § 6º da Constituição do Estado de Roraima
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
+
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
 Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 211
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_\_192
 
-Reserva de Contingência 39 Secretaria de Estado do Trabalho e Bem-Estar Social 23
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Assistência Social 23.601
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado do Trabalho e Bem-Estar Social 23 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Assistência Social 23.601
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 08.244.083
 
-Reserva de Contingência 9999 Fortalecimento da Proteção Social Básica 2297
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Fortalecimento da Proteção Social Básica 2297
 
-5.8.99.99 1.500 0000 320.000,00 4.4.50.41 1.500 0000 320.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 320.000,00 4.4.50.41 1.500 0000 320.000,00
 
 TOTAL 320.000,00 TOTAL 320.000,00
 
@@ -4637,21 +4817,23 @@ META: Aquisição de equipamento para montagem de sala de T.O., consultório de 
 
 Justificativa: Disponibilizar recursos visando a melhoria da oferta dos serviços de assistência social prestados pelo Centro de Serviço e Assistência Social Maria Fernandes- .CESASMAFI, através de Emenda Parlamentar Coletiva Impositiva de acordo com o previsto no art. 113, § 6º da Constituição do Estado de Roraima
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
+
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
 Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 212
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_193
 
-Reserva de Contingência 39 Secretaria de Estado do Trabalho e Bem-Estar Social 23
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Assistência Social 23.601
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado do Trabalho e Bem-Estar Social 23 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Assistência Social 23.601
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 08.244.083
 
-Reserva de Contingência 9999 Fortalecimento da Proteção Social Básica 2297
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Fortalecimento da Proteção Social Básica 2297
 
-5.8.99.99 1.500 0000 400.000,00 3.3.50.41 1.500 0000 400.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 400.000,00 3.3.50.41 1.500 0000 400.000,00
 
 TOTAL 400.000,00 TOTAL 400.000,00
 
@@ -4659,21 +4841,23 @@ META: .Urbanização da área externa da sede do Centro de Serviço e Assistênc
 
 Justificativa: Disponibilizar recursos visando a melhoria da oferta dos serviços de assistência social prestados pelo Centro de Serviço e Assistência Social Maria Fernandes- .CESASMAFI, através de Emenda Parlamentar Coletiva Impositiva de acordo com o previsto no art. 113, § 6º da Constituição do Estado de Roraima
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
+
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
 Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 213
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_\_194
 
-Reserva de Contingência 39 Secretaria de Estado do Trabalho e Bem-Estar Social 23
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Assistência Social 23.601
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado do Trabalho e Bem-Estar Social 23 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Assistência Social 23.601
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 08.244.083
 
-Reserva de Contingência 9999 Fortalecimento da Proteção Social Básica 2297
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Fortalecimento da Proteção Social Básica 2297
 
-5.8.99.99 1.500 0000 272.106,05 3.3.50.41 1.500 0000 272.106,05
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 272.106,05 3.3.50.41 1.500 0000 272.106,05
 
 TOTAL 272.106,05 TOTAL 272.106,05
 
@@ -4681,19 +4865,21 @@ META:Aquisição de gêneros alimentícios para montagem de cesta básica para a
 
 Justificativa: Disponibilizar recursos visando a melhoria da oferta dos serviços de assistência social prestados pelo Centro de Serviço e Assistência Social Maria Fernandes- .CESASMAFI, através de Emenda Parlamentar Coletiva Impositiva de acordo com o previsto no art. 113, § 6º da Constituição do Estado de Roraima
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
+
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
 Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 214
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_195
 
-Reserva de Contingência 39 Secretaria de Estado de Infra-estrutura 21
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado de Infra-estrutura 21.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 04.451.043
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado de Infra-estrutura 21 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado de Infra-estrutura 21.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 04.451.043
 
-Reserva de Contingência 9999 Construção de Prédios Públicos 3467
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Construção de Prédios Públicos 3467
 
-5.8.99.99 1.500 0000 200.000,00 4.4.40.41 1.500 0000 200.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 200.000,00 4.4.40.41 1.500 0000 200.000,00
 
 TOTAL 200.000,00 TOTAL 200.000,00
 
@@ -4701,19 +4887,21 @@ META: Construção de um malocão na sede do município de Normandia para atende
 
 Justificativa: Disponibilizar recursos objetivando oferecer espaço físico adequado para atender a comunidade do município de Normandia, através de Emenda Parlamentar Coletiva .Impositiva. de acordo com o previsto no art. 113, § 6º da Constituição do Estado de Roraima
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
+
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
 Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 215
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_196
 
-Reserva de Contingência 39 Secretaria de Estado de Infra-estrutura 21
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado de Infra-estrutura 21.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 04.451.043
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado de Infra-estrutura 21 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado de Infra-estrutura 21.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 04.451.043
 
-Reserva de Contingência 9999 Construção de Prédios Públicos 3467
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Construção de Prédios Públicos 3467
 
-5.8.99.99 1.500 0000 400.000,00 4.4.40.41 1.500 0000 400.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 400.000,00 4.4.40.41 1.500 0000 400.000,00
 
 TOTAL 400.000,00 TOTAL 400.000,00
 
@@ -4721,19 +4909,21 @@ META: .Construção de um Restaurante Popular no Município de Normandia
 
 Justificativa: Disponibilizar recursos objetivando contribuir com a redução do cenário de insegurança alimentar no município de Normandia, através de Emenda Parlamentar Coletiva .Impositiva.de acordo com o previsto no art. 113, § 6º da Constituição do Estado de Roraima
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
+
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
 Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 216
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_197
 
-Reserva de Contingência 39 Secretaria de Estado da Educação e Desporto 17
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado da Educação e Desporto 17.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 12.361.080
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Educação e Desporto 17 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado da Educação e Desporto 17.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 12.361.080
 
-Reserva de Contingência 9999 Manutenção e Fortalecimento do Ensino Fundamental 2194
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Manutenção e Fortalecimento do Ensino Fundamental 2194
 
-5.8.99.99 1.500 0000 500.000,00 3.3.40.41 1.500 0000 500.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 500.000,00 3.3.40.41 1.500 0000 500.000,00
 
 TOTAL 500.000,00 TOTAL 500.000,00
 
@@ -4741,19 +4931,21 @@ META: .Garantir recursos para contribuir com os serviços de transporte escolar 
 
 Justificativa: Disponibilizar recursos objetivando garantir ao educando da zona rural do Município de São João da Baliza, o acesso à escola por meio do transporte escolar, através de .Emenda Parlamentar Coletiva Impositiva.de acordo com o previsto no art. 113, § 6º da Constituição do Estado de Roraima
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
+
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
 Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 217
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_198
 
-Reserva de Contingência 39 Secretaria de Estado de Infra-estrutura 21
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado de Infra-estrutura 21.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 26.782.075
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado de Infra-estrutura 21 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado de Infra-estrutura 21.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 26.782.075
 
-Reserva de Contingência 9999 Manutenção de Estradas Vicinais 2226
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Manutenção de Estradas Vicinais 2226
 
-5.8.99.99 1.500 0000 1.762.106,05 3.3.90.39 1.500 0000 1.762.106,05
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 1.762.106,05 3.3.90.39 1.500 0000 1.762.106,05
 
 TOTAL 1.762.106,05 TOTAL 1.762.106,05
 
@@ -4761,21 +4953,23 @@ META: .Manutenção de estradas vicinais no Estado de Roraima
 
 Justificativa: Disponibilizar recursos objetivando a melhoria da trafegabilidade, bem como facilitar o escoamento da produção nos municípios do Estado de Roraima, através de .Emenda Parlamentar Coletiva Impositiva.de acordo com o previsto no art. 113, § 6º da Constituição do Estado de Roraima
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
+
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
 Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 218
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_\_199
 
-Reserva de Contingência 39 Secretaria de Estado da Educação e Desporto 17
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 17.101
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Educação e Desporto 17 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 17.101
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 12.361.080
 
-Ampliação e reforma da Rede Física de Unidades Educacionais - Reserva de Contingência 9999 3481 Ensino Fundamental
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Ampliação e reforma da Rede Física de Unidades Educacionais - Reserva de Contingência 9999 3481 Ensino Fundamental
 
-5.8.99.99 1.500 0000 1.862.106,05 3.3.40.41 1.500 0000 1.862.106,05
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 1.862.106,05 3.3.40.41 1.500 0000 1.862.106,05
 
 TOTAL 1.862.106,05 TOTAL 1.862.106,05
 
@@ -4783,63 +4977,63 @@ META: .Reforma de Escolas da Rede Municipal do município de Rorainópolis
 
 Justificativa: Disponibilizar recursos visando a melhoria da oferta dos serviços de educação prestados à população do município de Rorainópolis, através de Emenda Parlamentar . .Coletiva Impositiva, .de acordo com o previsto no art. 113, § 6º da Constituição do Estado de Roraima
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
+
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
 Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 219
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_\_200
 
-Reserva de Contingência 39 Secretaria de Estado do Trabalho e Bem-Estar Social 23
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Assistência Social 23.601
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado do Trabalho e Bem-Estar Social 23 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Assistência Social 23.601
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 08.244.083
 
-Reserva de Contingência 9999 Fortalecimento da Proteção Social Básica 2297
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Fortalecimento da Proteção Social Básica 2297
 
-5.8.99.99 1.500 0000 1.000.000,00 4.4.50.41 1.500 0000 1.000.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 1.000.000,00 4.4.50.41 1.500 0000 1.000.000,00
 
 TOTAL 1.000.000,00 TOTAL 1.000.000,00
 
 META: .Ampliação da Loja Maçônica 20 de agosto, CNPJ nº 05.949.276/0001-34
 
-Justificativa: Disponibilizar recursos visando a melhoria da oferta dos serviços de assistência social prestados pela Loja Maçônica 20 de agosto, através de Emenda Parlamentar .Coletiva Impositiva, de acordo com o previsto no art. 113, § 6º da Constituição do Estado de Roraima .
+Justificativa: Disponibilizar recursos visando a melhoria da oferta dos serviços de assistência social prestados pela Loja Maçônica 20 de agosto, através de Emenda Parlamentar .Coletiva Impositiva, de acordo com o previsto no art. 113, § 6º da Constituição do Estado de Roraima . Assinado digitalmente por FRANCISCO
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
 Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 220
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_201
 
-Reserva de Contingência 39 Secretaria de Estado do Trabalho e Bem-Estar Social 23
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado do Trabalho e Bem-Estar Social 23.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 08.812.085
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado do Trabalho e Bem-Estar Social 23 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado do Trabalho e Bem-Estar Social 23.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 08.812.085
 
 Reserva de Contingência 9999 Mais Esporte - Mais Cidadania 2470
 
-5.8.99.99 1.500 0000 2.862.106,05 3.3.90.39 1.500 0000 2.862.106,05
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 2.862.106,05 3.3.90.39 1.500 0000 2.862.106,05
 
 TOTAL 2.862.106,05 TOTAL 2.862.106,05
 
 META: Contratação de empresa especializada na prestação de serviços de cursos, treinamentos, capacitações, workshops, atividades extra curriculares e afins, para o desenvolvimento .intelectual, social e comunitário de crianças e jovens por meio de atividades esportivas
 
-Justificativa: . Garantir recursos para a Secretaria de Estado do Trabalho e Bem - Estar Social, visando fortalecer o projeto vida ativa - atividades esportivas destinadas às pessoas em situação de vulnerabilidade social, através de Emenda Parlamentar Coletiva Impositiva, de acordo com o previsto no art. 113, § 6º da Constituição do Estado de .Roraima
+Justificativa: . Garantir recursos para a Secretaria de Estado do Trabalho e Bem - Estar Social, visando fortalecer o projeto vida ativa - atividades esportivas destinadas às pessoas em situação de vulnerabilidade social, através de Emenda Parlamentar Coletiva Impositiva, de acordo com o previsto no art. 113, § 6º da Constituição do Estado de .Roraima Assinado digitalmente por FRANCISCO
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 221
-
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 221 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_202
 
-Reserva de Contingência 39 Secretaria de Estado da Infra-estrutura 21
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado da Infra-estrutura 21.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 15.451.043
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Infra-estrutura 21 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado da Infra-estrutura 21.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 15.451.043
 
-Reserva de Contingência 9999 Obras de Infraestrutura Urbanística 3536
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Obras de Infraestrutura Urbanística 3536
 
-5.8.99.99 1.500 0000 1.500.000,00 3.3.40.41 1.500 0000 1.500.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 1.500.000,00 3.3.40.41 1.500 0000 1.500.000,00
 
 TOTAL 1.500.000,00 TOTAL 1.500.000,00
 
@@ -4847,43 +5041,41 @@ META:.Contratação de empresa para serviço de limpeza urbana no município de 
 
 Justificativa: Garantir recursos objetivando melhor qualidade de vida aos moradores do município de Amajari, através de Emenda Parlamentar Coletiva Impositiva, de acordo com o .previsto no art. 113, § 6º da Constituição do Estado de Roraima
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 222
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 222 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_\_203
 
-Reserva de Contingência 39 Secretaria de Estado da Infra-estrutura 21
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado da Infra-estrutura 21.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 25.752.048
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Infra-estrutura 21 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado da Infra-estrutura 21.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 25.752.048
 
-Execução e Gestão de Projetos de Infraestrutura em Energia Reserva de Contingência 9999 3450 Elétrica
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Execução e Gestão de Projetos de Infraestrutura em Energia Reserva de Contingência 9999 3450 Elétrica
 
-5.8.99.99 1.500 0000 1.362.106,05 4.4.40.41 1.500 0000 1.362.106,05
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 1.362.106,05 4.4.40.41 1.500 0000 1.362.106,05
 
 TOTAL 1.362.106,05 TOTAL 1.362.106,05
 
 META: .Construção de Rede de Eletrificação rural no município de Amajari
 
-Justificativa: Disponibilizar recursos objetivando atender obra de eletrificação rural para ampliação de redes de vicinais no município de Amajari, através de Emenda Parlamentar .Coletiva Impositiva, de acordo com o previsto no art. 113, § 6º da Constituição do Estado de Roraima
+Justificativa: Disponibilizar recursos objetivando atender obra de eletrificação rural para ampliação de redes de vicinais no município de Amajari, através de Emenda Parlamentar .Coletiva Impositiva, de acordo com o previsto no art. 113, § 6º da Constituição do Estado de Roraima Assinado digitalmente por FRANCISCO
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 223
-
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 223 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_204
 
-Reserva de Contingência 39 Secretaria de Estado da Educação e Desporto 17
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Universidade Estadual de Roraima 17.201 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 12.364.067
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Educação e Desporto 17 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Universidade Estadual de Roraima 17.201 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 12.364.067
 
-Reserva de Contingência 9999 Realização de Cursos de Extensão Universitária 2241
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Realização de Cursos de Extensão Universitária 2241
 
-5.8.99.99 1.500 0000 1.000.000,00 3.3.90.18 1.500 0000 70.000,00 3.3.90.30 1.500 0000 14.000,00 3.3.90.33 1.500 0000 616.000,00 3.3.90.48 1.500 0000 300.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 1.000.000,00 3.3.90.18 1.500 0000 70.000,00 3.3.90.30 1.500 0000 14.000,00 3.3.90.33 1.500 0000 616.000,00 3.3.90.48 1.500 0000 300.000,00
 
 TOTAL 1.000.000,00 TOTAL 1.000.000,00
 
@@ -4891,25 +5083,23 @@ META: Disponibilizar recurso para o Centro de Referência Paralímpico de Roraim
 
 Justificativa: Disponibilizar recurso para apoiar ações voltada aos atletas Paralímpicos do Centro de Referência Paralímpico de Roraima, na Universidade Estadual de Roraima - UERR, com execução de Emenda Parlamentar Coletiva Impositiva, de acordo com o previsto no art. 113, § 6º da Constituição do Estado de Roraima
 
-DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM
+Assinado digitalmente por FRANCISCO
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 224
-
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 224 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_\_205
 
-Reserva de Contingência 39 Secretaria de Estado do Trabalho e Bem-Estar Social 23
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado do Trabalho e Bem-Estar Social 23.101
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado do Trabalho e Bem-Estar Social 23 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado do Trabalho e Bem-Estar Social 23.101
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 08.812.085
 
 Reserva de Contingência 9999 Mais Esporte - Mais Cidadania 2470
 
-5.8.99.99 1.500 0000 600.000,00 . 3.3.50.41 1.500 0000 600.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 600.000,00 . 3.3.50.41 1.500 0000 600.000,00
 
 TOTAL 600.000,00 TOTAL 600.000,00
 
@@ -4917,23 +5107,23 @@ META: Projeto de apoio a pratica esportiva do Jil jitsu por crianças e adolesce
 
 Justificativa: Incentivar a pratica desportiva da modalidade Jil jitsu por crianças e adolescentes de famílias de baixa renda, com execução de Emenda Parlamentar Coletiva Impositiva, de acordo com o previsto no art. 113, § 6º da Constituição do Estado de Roraima.
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 225
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 225 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_206
 
-Reserva de Contingência 39 Secretaria de Estado do Trabalho e Bem-Estar Social 23
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado do Trabalho e Bem-Estar Social 23.101
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado do Trabalho e Bem-Estar Social 23 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado do Trabalho e Bem-Estar Social 23.101
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 08.812.085
 
-Reserva de Contingência 9999 Mais Esporte - Mais Cidadania 2470
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Mais Esporte - Mais Cidadania 2470
 
-5.8.99.99 1.500 0000 250.000,00 3.3.50.41 1.500 0000 250.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 250.000,00 3.3.50.41 1.500 0000 250.000,00
 
 TOTAL 250.000,00 TOTAL 250.000,00
 
@@ -4941,23 +5131,23 @@ META: Projeto de apoio a pratica esportiva do boxe, no Estado de Roraima, para a
 
 Justificativa: Promover a difusão de programas para incentivo da prática desportiva do boxe, com execução de Emenda Parlamentar Coletiva Impositiva, de acordo com o previsto no .art. 113, § 6º da Constituição do Estado de Roraima
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 226
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 226 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_\_207
 
-Reserva de Contingência 39 Secretaria de Estado do Trabalho e Bem-Estar Social 23
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado do Trabalho e Bem-Estar Social 23.101
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado do Trabalho e Bem-Estar Social 23 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado do Trabalho e Bem-Estar Social 23.101
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 08.812.085
 
-Reserva de Contingência 9999 Mais Esporte - Mais Cidadania 2470
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Mais Esporte - Mais Cidadania 2470
 
-5.8.99.99 1.500 0000 512.106,05 3.3.50.41 1.500 0000 512.106,05
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 512.106,05 3.3.50.41 1.500 0000 512.106,05
 
 TOTAL 512.106,05 TOTAL 512.106,05
 
@@ -4965,23 +5155,21 @@ META: Projeto de apoio a prática do fisiculturismo, no Estado de Roraima, para 
 
 Justificativa: Promover a difusão do fisiculturismo no Estado de Roraima, com execução de Emenda Parlamentar Coletiva Impositiva, de acordo com o previsto no art. 113, § 6º da .Constituição do Estado de Roraima
 
-DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM
+Assinado digitalmente por FRANCISCO
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 227
-
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 227 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_208
 
-Reserva de Contingência 39 Secretaria de Estado da Segurança Pública 19
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Polícia Civil do Estado de Roraima 19.105 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 06.181.037
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Segurança Pública 19 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Polícia Civil do Estado de Roraima 19.105 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 06.181.037
 
-Reserva de Contingência 9999 Construção das Unidades de Polícia Civil e Técnica 3290
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Construção das Unidades de Polícia Civil e Técnica 3290
 
-5.8.99.99 1.500 0000 500.000,00 4.4.90.51 1.500 0000 500.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 500.000,00 4.4.90.51 1.500 0000 500.000,00
 
 TOTAL 500.000,00 TOTAL 500.000,00
 
@@ -4989,71 +5177,65 @@ META: .Construção da Delegacia de Policia de Meio Ambiente - DPMA
 
 Justificativa: Disponibilizar prédio próprio e adequado para funcionamento da Delegacia de Policia de Meio Ambiente - DPMA na cidade de Boa Vista RR, com execução de Emenda .Parlamentar Coletiva Impositiva, de acordo com o previsto no art. 113, § 6º da Constituição do Estado de Roraima
 
-DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM
+Assinado digitalmente por FRANCISCO
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 228
-
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 228 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_209
 
-Reserva de Contingência 39 Secretaria de Estado de Infra-estrutura 21
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado da Infraestrutura 21.101
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado de Infra-estrutura 21 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado da Infraestrutura 21.101
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 17.511.049
 
-Execução e Gestão de Projetos de Infraestrutura em Reserva de Contingência 9999 3575 Saneamento Básico em Áreas Rurais
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Execução e Gestão de Projetos de Infraestrutura em Reserva de Contingência 9999 3575 Saneamento Básico em Áreas Rurais
 
-5.8.99.99 1.500 0000 1.200.000,00 4.4.40.41 1.500 0000 1.200.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 1.200.000,00 4.4.40.41 1.500 0000 1.200.000,00
 
 TOTAL 1.200.000,00 TOTAL 1.200.000,00
 
 META: Aquisição de 01 (um) caminhão com perfuratriz (conjunto perfuratriz pneumática para perfuração de poços artesianos com profundidade de até 200 metros) para atender as .demandas da prefeitura de Alto Alegre
 
-Justificativa: Disponibilizar recursos objetivando atender a alta demanda dos produtores rurais em todas as comunidades rurais do município de Alto Alegre que infelizmente no período de estiagem vários produtores sofrem com a escassez de água. Com a aquisição da perfuratriz será realizado um grande incentivo principalmente aos pequenos produtores oriundos da agricultura familiar, servindo para irrigação de plantios e bebedouros, através de recursos orçamentários de Emenda Parlamentar Coletiva .Impositiva, de acordo com o previsto no art. 113, § 6º da Constituição do Estado de Roraima
+Justificativa: Disponibilizar recursos objetivando atender a alta demanda dos produtores rurais em todas as comunidades rurais do município de Alto Alegre que infelizmente no período de estiagem vários produtores sofrem com a escassez de água. Com a aquisição da perfuratriz será realizado um grande incentivo principalmente aos pequenos produtores oriundos da agricultura familiar, servindo para irrigação de plantios e bebedouros, através de recursos orçamentários de Emenda Parlamentar Coletiva .Impositiva, de acordo com o previsto no art. 113, § 6º da Constituição do Estado de Roraima Assinado digitalmente por FRANCISCO
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 229
-
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 229 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_210
 
-Reserva de Contingência 39 Secretaria de Estado de Infra-estrutura 21
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado da Infraestrutura 21.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 17.511.049
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado de Infra-estrutura 21 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado da Infraestrutura 21.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 17.511.049
 
-Execução e Gestão de Projetos de Infraestrutura em Reserva de Contingência 9999 3575 Saneamento Básico em Áreas Rurais
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Execução e Gestão de Projetos de Infraestrutura em Reserva de Contingência 9999 3575 Saneamento Básico em Áreas Rurais
 
-5.8.99.99 1.500 0000 1.200.000,00 4.4.40.41 1.500 0000 1.200.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 1.200.000,00 4.4.40.41 1.500 0000 1.200.000,00
 
 TOTAL 1.200.000,00 TOTAL 1.200.000,00
 
 META:Aquisição de 01 (um) caminhão com perfuratriz (conjunto perfuratriz pneumática para perfuração de poços artesianos com profundidade de até 200 metros) para atender as .demandas da prefeitura de Mucajai
 
-Justificativa: Disponibilizar recursos objetivando atender a alta demanda dos produtores rurais em todas as comunidades rurais do municpio de Mucajaí que infelizmente no período de estiagem vários produtores sofrem com a escassez de água. Com a aquisição da perfuratriz será realizado um grande incentivo principalmente aos pequenos produtores oriundos da agricultura familiar, servindo para irrigação de plantios e bebedouros, através de recursos orçamentários de Emenda Parlamentar Coletiva .Impositiva, de acordo com o previsto no art. 113, § 6º da Constituição do Estado de Roraima
+Justificativa: Disponibilizar recursos objetivando atender a alta demanda dos produtores rurais em todas as comunidades rurais do municpio de Mucajaí que infelizmente no período de estiagem vários produtores sofrem com a escassez de água. Com a aquisição da perfuratriz será realizado um grande incentivo principalmente aos pequenos produtores oriundos da agricultura familiar, servindo para irrigação de plantios e bebedouros, através de recursos orçamentários de Emenda Parlamentar Coletiva .Impositiva, de acordo com o previsto no art. 113, § 6º da Constituição do Estado de Roraima Assinado digitalmente por FRANCISCO
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 230
-
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 230 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_211
 
-Reserva de Contingência 39 Secretaria de Estado da Cultura e Turismo 34
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado da Cultura e Turismo - SECULT 34.101
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Cultura e Turismo 34 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado da Cultura e Turismo - SECULT 34.101
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 13.392.031
 
 Reserva de Contingência 9999 Fomento à Difusão Cultural 2425
 
-5.8.99.99 1.500 0000 62.106,05 3.3.50.41 1.500 0000 32.600,00 4.4.50.41 1.500 0000 29.506,05
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 62.106,05 3.3.50.41 1.500 0000 32.600,00 4.4.50.41 1.500 0000 29.506,05
 
 TOTAL 62.106,05 TOTAL 62.106,05
 
@@ -5061,25 +5243,23 @@ META: Aquisição de mobiliários, equipamentos de informática para secretaria,
 
 Justificativa: Disponibilizar recursos para atender despesas de atividades administrativas da Academia Roraimense de Letras, através de Emenda Parlamentar Coletiva Impositiva, de acordo com o previsto no art. 113, § 6º da Constituição do Estado de Roraima
 
-DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM
+Assinado digitalmente por FRANCISCO
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 231
-
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 231 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_212
 
-Reserva de Contingência 39 Secretaria de Estado de Infra-estrutura 21
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado da Infraestrutura 21.101
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado de Infra-estrutura 21 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado da Infraestrutura 21.101
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 15.451.043
 
 Reserva de Contingência 9999 Obras de Infraestrutura Urbanística 3536
 
-5.8.99.99 1.500 0000 200.000,00 4.4.40.41 1.500 0000 200.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 200.000,00 4.4.40.41 1.500 0000 200.000,00
 
 TOTAL 200.000,00 TOTAL 200.000,00
 
@@ -5087,25 +5267,23 @@ META: .Construção de academia aberta com urbanização do bosque na Vila Uniã
 
 Justificativa: Disponibilizar recursos objetivando oferecer melhores condições de lazer para os moradores e público em geral, com a construção de academia aberta, com urbanização do bosque, através de Emenda Parlamentar Coletiva Impositiva, de acordo com o previsto no art. 113, § 6º da Constituição do Estado de Roraima
 
-DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM
+Assinado digitalmente por FRANCISCO
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 232
-
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 232 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_\_213
 
-Reserva de Contingência 39 Secretaria de Estado dos Povos Indígenas 27
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado dos Povos Indígenas 27.101
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado dos Povos Indígenas 27 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado dos Povos Indígenas 27.101
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 14.423.087
 
-Articulação de Programas Sociais e Ambientais aos Povos Reserva de Contingência 9999 2237 Indígenas
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Articulação de Programas Sociais e Ambientais aos Povos Reserva de Contingência 9999 2237 Indígenas
 
-5.8.99.99 1.500 0000 200.000,00 4.4.40.41 1.500 0000 200.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 200.000,00 4.4.40.41 1.500 0000 200.000,00
 
 TOTAL 200.000,00 TOTAL 200.000,00
 
@@ -5113,23 +5291,21 @@ META: .Construção do Centro Social de Apoio às Mulheres Indígenas no campinh
 
 Justificativa: Disponibilizar recursos objetivando disponibilizar espaço físico adequado com vistas ao apoio aos diversos eventos demandados pela Comunidade Indígena Canauanim, .através de Emenda Parlamentar Coletiva Impositiva, de acordo com o previsto no art. 113, § 6º da constituição do Estado de Roraima
 
-DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM
+Assinado digitalmente por FRANCISCO
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 233
-
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 233 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_214
 
-Reserva de Contingência 39 Secretaria de Estado dos Povos Indígenas 27
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado dos Povos Indígenas 27.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 20.423.087
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado dos Povos Indígenas 27 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado dos Povos Indígenas 27.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 20.423.087
 
-Fomento as Atividades Produtivas Auto Sustentáveis em Terras Reserva de Contingência 9999 2235 Indígenas
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Fomento as Atividades Produtivas Auto Sustentáveis em Terras Reserva de Contingência 9999 2235 Indígenas
 
-5.8.99.99 1.500 0000 400.000,00 3.3.40.41 1.500 0000 400.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 400.000,00 3.3.40.41 1.500 0000 400.000,00
 
 TOTAL 400.000,00 TOTAL 400.000,00
 
@@ -5137,23 +5313,23 @@ META: Projetos para agricultura familiar nas comunidades indígenas do Municípi
 
 Justificativa: Disponibilizar recursos objetivando o fortalecimento da agricultura familiar em terras indígenas, e incentivando o fomento da produção, através de Emenda Parlamentar .Coletiva Impositiva de acordo com o previsto no art. 113, § 6º da Constituição do Estado de Roraima
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 234
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 234 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_215
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.301.078
 
-Reserva de Contingência 9999 Fortalecimento da Atenção Primária à Saúde 2179
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Fortalecimento da Atenção Primária à Saúde 2179
 
-5.8.99.99 1.500 0000 500.000,00 3.3.40.41 1.500 0000 500.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 500.000,00 3.3.40.41 1.500 0000 500.000,00
 
 TOTAL 500.000,00 TOTAL 500.000,00
 
@@ -5161,111 +5337,103 @@ META: Aquisição de material de consumo (material de limpeza) para a Secretaria
 
 Justificativa: Disponibilizar recursos objetivando dotar a Secretaria Municipal de Saúde do município Rorainópolis com material necessário para a limpeza e conservação, através de .Emenda Parlamentar Coletiva Impositiva de acordo com o previsto no art. 113, § 6º da Constituição do Estado de Roraima
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 235
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 235 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_216
 
-Reserva de Contingência 39 Secretaria de Estado de Infra-estrutura 21
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado de Infra-estrutura 21.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 15.451.043
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado de Infra-estrutura 21 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado de Infra-estrutura 21.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 15.451.043
 
-Reserva de Contingência 9999 Obras de Infraestrutura Urbanística 3536
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Obras de Infraestrutura Urbanística 3536
 
-5.8.99.99 1.500 0000 1.062.106,05 3.3.40.41 1.500 0000 1.062.106,05
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 1.062.106,05 3.3.40.41 1.500 0000 1.062.106,05
 
 TOTAL 1.062.106,05 TOTAL 1.062.106,05
 
 META: Contratação de serviços de confecção e instalação de sinalização urbana, através de placas indicativas para pedestres e condutores de veículos do Município de Normandia.
 
-Justificativa: Garantir recursos objetivando fornecer informações que permitam aos usuários das vias adotarem comportamentos adequados, de modo a aumentar a segurança e fluidez do trânsito, ordenar o fluxo de tráfego, canalizar e orientar os usuários das vias públicas.urbana do município do Normandia, através de Emenda Parlamentar .Coletiva Impositiva de acordo com o previsto no art. 113, § 6º da Constituição do Estado de Roraima
+Justificativa: Garantir recursos objetivando fornecer informações que permitam aos usuários das vias adotarem comportamentos adequados, de modo a aumentar a segurança e fluidez do trânsito, ordenar o fluxo de tráfego, canalizar e orientar os usuários das vias públicas.urbana do município do Normandia, através de Emenda Parlamentar .Coletiva Impositiva de acordo com o previsto no art. 113, § 6º da Constituição do Estado de Roraima Assinado digitalmente por FRANCISCO
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 236
-
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 236 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_217
 
-Reserva de Contingência 39 Secretaria de Estado de Infra-estrutura 21
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado de Infra-estrutura 21.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 15.451.043
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado de Infra-estrutura 21 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado de Infra-estrutura 21.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 15.451.043
 
 Reserva de Contingência 9999 Obras de Infraestrutura Urbanística 3536
 
-5.8.99.99 1.500 0000 300.000,00 4.4.40.41 1.500 0000 300.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 300.000,00 4.4.40.41 1.500 0000 300.000,00
 
 TOTAL 300.000,00 TOTAL 300.000,00
 
 META: Construção de muro na Creche Professor Francisco das Chagas da Silva Oliveira localizada no Município de Caroebe.
 
-Justificativa: Disponibilizar recursos objetivando melhorar a estrutura física da creche municipal, bem como aumentar a segurança do prédio, através de Emenda Parlamentar Coletiva .Impositiva de acordo com o previsto no art. 113, § 6º da Constituição do Estado de Roraima
+Justificativa: Disponibilizar recursos objetivando melhorar a estrutura física da creche municipal, bem como aumentar a segurança do prédio, através de Emenda Parlamentar Coletiva .Impositiva de acordo com o previsto no art. 113, § 6º da Constituição do Estado de Roraima Assinado digitalmente por FRANCISCO
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 237
-
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 237 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_218
 
-Reserva de Contingência 39 Secretaria de Estado do Trabalho e Bem Estar Social 23
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado do Trabalho e Bem Estar Social 23.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 11.333.054
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado do Trabalho e Bem Estar Social 23 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado do Trabalho e Bem Estar Social 23.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 11.333.054
 
-Fortalecimento da Qualificação Social e Profissional do Reserva de Contingência 9999 2348 Trabalhador Formal e Informal
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Fortalecimento da Qualificação Social e Profissional do Reserva de Contingência 9999 2348 Trabalhador Formal e Informal
 
-5.8.99.99 1.500 0000 400.000,00 3.3.40.41 1.500 0000 400.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 400.000,00 3.3.40.41 1.500 0000 400.000,00
 
 TOTAL 400.000,00 TOTAL 400.000,00
 
 META: Implementação no Município de São Luiz do Anauá do Programa "Primeiro Passo".
 
-Justificativa: Garantir recursos para implementar e fortalecer o Programa “Primeiro Passo”, o Programa visa a inclusão social e a preparação dos jovens para o mercado de trabalho .no Município de São Luiz, através de Emenda Parlamentar Coletiva Impositiva de acordo com o previsto no art. 113, § 6º da Constituição do Estado de Roraima
+Justificativa: Garantir recursos para implementar e fortalecer o Programa “Primeiro Passo”, o Programa visa a inclusão social e a preparação dos jovens para o mercado de trabalho .no Município de São Luiz, através de Emenda Parlamentar Coletiva Impositiva de acordo com o previsto no art. 113, § 6º da Constituição do Estado de Roraima Assinado digitalmente por FRANCISCO
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 238
-
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 238 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_219
 
-Reserva de Contingência 39 Secretaria de Estado dos Povos Indígenas 27
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado dos Povos Indígenas 27.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 13.423.087
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado dos Povos Indígenas 27 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado dos Povos Indígenas 27.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 13.423.087
 
-Promoção da Identidade Étnica e Patrimônio Sociocultural dos Reserva de Contingência 9999 2299 Povos Indígenas
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Promoção da Identidade Étnica e Patrimônio Sociocultural dos Reserva de Contingência 9999 2299 Povos Indígenas
 
-5.8.99.99 1.500 0000 200.000,00 3.3.40.41 1.500 0000 200.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 200.000,00 3.3.40.41 1.500 0000 200.000,00
 
 TOTAL 200.000,00 TOTAL 200.000,00
 
 META: Contratação de serviços de confecção e instalação de placas para identificação das comunidades indígenas do Município de Normandia.
 
-Justificativa: Garantir recursos objetivando a identificação e a localização das comunidades indígenas, através de Emenda Parlamentar Coletiva Impositiva de acordo com o previsto .no art. 113, § 6º da Constituição do Estado de Roraima
+Justificativa: Garantir recursos objetivando a identificação e a localização das comunidades indígenas, através de Emenda Parlamentar Coletiva Impositiva de acordo com o previsto .no art. 113, § 6º da Constituição do Estado de Roraima Assinado digitalmente por FRANCISCO
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 239
-
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 239 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_220
 
-Reserva de Contingência 39 Secretaria de Estado da Cultura e Turismo 34
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado da Cultura e Turismo 34.101
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Cultura e Turismo 34 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado da Cultura e Turismo 34.101
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 13.392.031
 
-Reserva de Contingência 9999 Fomento à Difusão Cultural 2425
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Fomento à Difusão Cultural 2425
 
-5.8.99.99 1.500 0000 1.200.000,00 3.3.40.41 1.500 0000 1.200.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 1.200.000,00 3.3.40.41 1.500 0000 1.200.000,00
 
 TOTAL 1.200.000,00 TOTAL 1.200.000,00
 
@@ -5273,23 +5441,21 @@ META:.Destinar recursos para a atender o Evento de Carnaval de Caracaraí
 
 Justificativa: Disponibilizar recursos objetivando promover a cultura, geração de fluxo turístico e a geração de emprego e renda no município de Caracaraí, através de Emenda .Parlamentar Coletiva Impositiva de acordo com o previsto no art. 113, § 6º da Constituição do Estado de Roraima
 
-DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM
+Assinado digitalmente por FRANCISCO
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 240
-
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 240 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_221
 
-Reserva de Contingência 39 Secretaria de Estado de Infra-estrutura 21
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado de Infra-estrutura 21.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 26.782.075
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado de Infra-estrutura 21 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado de Infra-estrutura 21.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 26.782.075
 
-Reserva de Contingência 9999 Manutenção de Estradas Vicinais 2226
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Manutenção de Estradas Vicinais 2226
 
-5.8.99.99 1.500 0000 1.662.106,05 3.3.40.41 1.500 0000 1.662.106,05
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 1.662.106,05 3.3.40.41 1.500 0000 1.662.106,05
 
 TOTAL 1.662.106,05 TOTAL 1.662.106,05
 
@@ -5297,49 +5463,43 @@ META:.Serviços de recuperação de estradas vicinais do município de Caracara�
 
 Justificativa: Disponibilizar recursos objetivando a melhoria da trafegabilidade, bem como facilitar o escoamento da produção município de Caracaraí, através de Emenda Parlamentar .Coletiva Impositiva de acordo com o previsto no art. 113, § 6º da Constituição do Estado de Roraima
 
-DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM
+Assinado digitalmente por FRANCISCO
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 241
-
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 241 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_\_222
 
-Reserva de Contingência 39 Secretaria de Estado da Cultura e Turismo 34
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado da Cultura 34.101
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Cultura e Turismo 34 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado da Cultura 34.101
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 13.122.010
 
-Reserva de Contingência 9999 Manutenção e Conservação de Bens Imóveis da SECULT 4159
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Manutenção e Conservação de Bens Imóveis da SECULT 4159
 
-5.8.99.99 1.500 0000 1.000.000,00 3.3.90.37 1.500 0000 1.000.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 1.000.000,00 3.3.90.37 1.500 0000 1.000.000,00
 
 TOTAL 1.000.000,00 TOTAL 1.000.000,00
 
 META: .Contratação de empresa para prestação de serviços de auxiliar de limpeza e auxiliar administrativo para a Secretaria de Estado da Cultura e Turismo - SECULT
 
-Justificativa: Disponibilizar recursos objetivando manter o contínuo funcionamento das atividades da Secretaria de Estado da Cultura e Turismo - SECULT, através de Emenda .Parlamentar Coletiva Impositiva, de acordo com o previsto no art. 113, § 6º, da Constituição do Estado de Roraima .
+Justificativa: Disponibilizar recursos objetivando manter o contínuo funcionamento das atividades da Secretaria de Estado da Cultura e Turismo - SECULT, através de Emenda .Parlamentar Coletiva Impositiva, de acordo com o previsto no art. 113, § 6º, da Constituição do Estado de Roraima . Assinado digitalmente por FRANCISCO
 
-DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
-
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 242
-
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 242 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_\_223
 
-Reserva de Contingência 39 Secretaria de Estado da Segurança Pública 19
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Departamento Estadual de Trânsito 19.301 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 06.122.010
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Segurança Pública 19 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Departamento Estadual de Trânsito 19.301 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 06.122.010
 
-Reserva de Contingência 9999 Manutenção de Serviços Administrativos Gerais do DETRAN 4331
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Manutenção de Serviços Administrativos Gerais do DETRAN 4331
 
-5.8.99.99 1.500 0000 1.000.000,00 3.3.90.37 1.500 0000 1.000.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 1.000.000,00 3.3.90.37 1.500 0000 1.000.000,00
 
 TOTAL 1.000.000,00 TOTAL 1.000.000,00
 
@@ -5347,53 +5507,45 @@ META: Contratação de empresa para prestação de serviço de mão de obra terc
 
 Justificativa: Disponibilizar recursos objetivando manter o contínuo funcionamento das atividades do DETRAN-RR, através de Emenda Parlamentar Coletiva Impositiva, de acordo com .o previsto no art. 113, § 6º, da Constituição do Estado de Roraima
 
-DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM
+Assinado digitalmente por FRANCISCO
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 243
-
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 243 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_224
 
-Reserva de Contingência 39 Secretaria de Estado de Infra-estrutura 21
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado de Infra-estrutura 21.101
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado de Infra-estrutura 21 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado de Infra-estrutura 21.101
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 04.451.043
 
-Reserva de Contingência 9999 Construção de Prédios Públicos 3467
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Construção de Prédios Públicos 3467
 
-5.8.99.99 1.500 0000 862.106,05 4.4.90.51 1.500 0000 862.106,05
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 862.106,05 4.4.90.51 1.500 0000 862.106,05
 
 TOTAL 862.106,05 TOTAL 862.106,05
 
 META: Construção de prédio para instalação de uma Fábrica de Gelo no município de Cantá
 
-Justificativa: Realização dessa obra trará benefícios para os munícipes, que necessitam desse produto com frequência e hoje não tem suporte do poder público, como é o caso dos pescadores da região, assim será de grande relevância para a população do município do Cantá, através de Emenda Parlamentar Coletiva Impositiva, de acordo com o .previsto no art. 113, § 6º, da Constituição do Estado de Roraima
+Justificativa: Realização dessa obra trará benefícios para os munícipes, que necessitam desse produto com frequência e hoje não tem suporte do poder público, como é o caso dos pescadores da região, assim será de grande relevância para a população do município do Cantá, através de Emenda Parlamentar Coletiva Impositiva, de acordo com o .previsto no art. 113, § 6º, da Constituição do Estado de Roraima Assinado digitalmente por FRANCISCO
 
-DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
-
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 244
-
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 244 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_225
 
-Reserva de Contingência 39 Secretaria de Estado de Infra-estrutura 21
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado da Infra-Estrutura 21.101
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado de Infra-estrutura 21 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado da Infra-Estrutura 21.101
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 15.451.043
 
-Reserva de Contingência 9999 Obras de Infraestrutura Urbanística 3536
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Obras de Infraestrutura Urbanística 3536
 
-NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE 2837106,05
-
-5.8.99.99 1.500 0000 2.837.106,05 4.4.40.41 1.500 0000 2.837.106,05
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE 2837106,05 ACOMP. ACOMP. 5.8.99.99 1.500 0000 2.837.106,05 4.4.40.41 1.500 0000 2.837.106,05
 
 TOTAL 2.837.106,05 TOTAL 2.837.106,05
 
@@ -5401,25 +5553,25 @@ META: Construção de calçadas e meio-fio no município de Rorainópolis - RR
 
 Justificativa: Disponibilizar recursos objetivando a melhoria urbanística da localidade, oferecendo maior conforto, acessibilidade e qualidade de vida aos moradores do município .Rorainópolis - RR, através de Emenda Parlamentar Coletiva Impositiva, de acordo com o previsto no Art. 113, § 6º da Constituição do Estado de Roraima
 
-. DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM
+Assinado digitalmente por FRANCISCO
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil -
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 245
+. DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 245 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_\_226
 
-Reserva de Contingência 39 Secretaria de Estado do Trabalho e Bem-Estar Social 23
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado do Trabalho e Bem-Estar Social 23.101
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado do Trabalho e Bem-Estar Social 23 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado do Trabalho e Bem-Estar Social 23.101
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 08.812.085
 
-Reserva de Contingência 9999 Mais Esporte - Mais Cidadania 2470
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Mais Esporte - Mais Cidadania 2470
 
-5.8.99.99 1.500 0000 25.000,00 3.3.50.41 1.500 0000 25.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 25.000,00 3.3.50.41 1.500 0000 25.000,00
 
 TOTAL 25.000,00 TOTAL 25.000,00
 
@@ -5427,49 +5579,47 @@ META: Fomentar o esporte universitário do Estado de Roraima, com ações desenv
 
 Justificativa: Promover a prática objetivo de promover a prática esportiva e a integração no cenário universitário do Estado de Roraima, através de Emenda Parlamentar Coletiva .Impositiva, de acordo com o previsto no Art. 113, § 6º da Constituição do Estado de Roraima
 
-. DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM
+Assinado digitalmente por FRANCISCO
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil -
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 246
+. DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 246 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_227
 
-Reserva de Contingência 39 Secretaria de Estado de Infra-estrutura 21
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado da Infra-estrutura 21.101
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado de Infra-estrutura 21 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado da Infra-estrutura 21.101
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 15.451.043
 
-Reserva de Contingência 9999 Obras de Infraestrutura Urbanística 3536
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Obras de Infraestrutura Urbanística 3536
 
-5.8.99.99 1.500 0000 2.862.106,05 3.3.90.39 1.500 0000 2.862.106,05
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 2.862.106,05 3.3.90.39 1.500 0000 2.862.106,05
 
 TOTAL 2.862.106,05 TOTAL 2.862.106,05
 
 META: Atender despesa com serviço de limpeza, remoção de entulhos e galhadas, demolições, melhorias de acesso e estacionamentos de terrenos de órgãos públicos. do Governo, arruamento de sedes e vilas dos municípios, serviços de caminhão guindauto, plataforma e guincho e demais demandas da SEINF, com utilização de equipamentos leves e pesados, incluindo: mão de obra, combustível, manutenção preventiva e corretiva e demais demandas necessárias para o completo e .bom desempenho dos trabalho
 
-Justificativa: Garantir recursos objetivando melhor qualidade de vida aos moradores dos municípios, com serviços de infraestrutura urbana adequada, através de .Emenda Parlamentar Coletiva Impositiva, de acordo com o previsto no art. 113, § 6º da Constituição do Estado de Roraima
+Justificativa: Garantir recursos objetivando melhor qualidade de vida aos moradores dos municípios, com serviços de infraestrutura urbana adequada, através de .Emenda Parlamentar Coletiva Impositiva, de acordo com o previsto no art. 113, § 6º da Constituição do Estado de Roraima Assinado digitalmente por FRANCISCO
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 247
-
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 247 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_\_228
 
-Reserva de Contingência 39 Secretaria de Estado de Infra-estrutura 21
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado de Infra-estrutura 21.101
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado de Infra-estrutura 21 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado de Infra-estrutura 21.101
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 04.451.043
 
-Reserva de Contingência 9999 Reforma de Prédios Públicos 2414
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Reforma de Prédios Públicos 2414
 
-5.8.99.99 1.500 0000 800.000,00 3.3.90.39 1.500 0000 800.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 800.000,00 3.3.90.39 1.500 0000 800.000,00
 
 TOTAL 800.000,00 TOTAL 800.000,00
 
@@ -5477,25 +5627,23 @@ META: Reforma de prédio público destinado a atender o "Programa Colo de Mãe",
 
 Justificativa: Disponibilizar recursos para reforma de prédio, visando o conforto e a melhoria no atendimento das famílias beneficiárias do "Programa Colo de Mãe", do Governo do .Estado de Roraima, através de Emenda Parlamentar Coletiva Impositiva, de acordo com o previsto no Art. 113, § 6º da Constituição do Estado de Roraima
 
-DOS SANTOS . RFB, OU=RFB e-CPF A3, OU=EM
+Assinado digitalmente por FRANCISCO
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS . RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 248
-
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 248 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_229
 
-Reserva de Contingência 39 Secretaria de Estado da Gestão Estratégica e Administração 15
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado da Gestão Estratégica e Administração 15.101
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Gestão Estratégica e Administração 15 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado da Gestão Estratégica e Administração 15.101
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 04.122.010
 
-Reserva de Contingência 9999 Ações de Informática da SEGAD 4508
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Ações de Informática da SEGAD 4508
 
-5.8.99.99 1.500 0000 812.106,05 3.3.90.40 1.500 0000 812.106,05
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 812.106,05 3.3.90.40 1.500 0000 812.106,05
 
 TOTAL 812.106,05 TOTAL 812.106,05
 
@@ -5503,25 +5651,23 @@ META:.Atendimento das necessidades de digitalização de acervos documentais da 
 
 Justificativa: Disponibilizar recursos objetivando a continuidade dos serviços de digitalização do acervo documental da SEGAD, através de Emenda Parlamentar Coletiva Impositiva, .de acordo com o previsto no Art. 113, § 6º da Constituição do Estado de Roraima
 
-DOS SANTOS . RFB, OU=RFB e-CPF A3, OU=EM
+Assinado digitalmente por FRANCISCO
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS . RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 249
-
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 249 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_230
 
-Reserva de Contingência 39 Secretaria de Estado da Cultura e Turismo 34
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado da Cultura e Turismo 34.101
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Cultura e Turismo 34 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado da Cultura e Turismo 34.101
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 13.392.031
 
-Reserva de Contingência 9999 Fomento à Difusão Cultural 2425
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Fomento à Difusão Cultural 2425
 
-5.8.99.99 1.500 0000 150.000,00 3.3.40.41 1.500 0000 150.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 150.000,00 3.3.40.41 1.500 0000 150.000,00
 
 TOTAL 150.000,00 TOTAL 150.000,00
 
@@ -5529,25 +5675,23 @@ META:.Para atender a organização e realização de eventos culturais no perío
 
 Justificativa: Suplementar recursos para fomentar evento cultural no município de Caracaraí, através de Emenda Parlamentar Coletiva Impositiva, de acordo com o previsto no Art. .113, § 6º da Constituição do Estado de Roraima
 
-.
+. Assinado digitalmente por FRANCISCO
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 250
-
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 250 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_231
 
-Reserva de Contingência 39 Secretaria de Estado da Infra-Estrutura 21
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado da Infra-Estrutura 21.101
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Infra-Estrutura 21 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado da Infra-Estrutura 21.101
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 15.451.043
 
-Reserva de Contingência 9999 Obras de Infraestrutura Urbanística 3536
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Obras de Infraestrutura Urbanística 3536
 
-5.8.99.99 1.500 0000 789.182,58 4.4.40.41 1.500 0000 789.182,58
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 789.182,58 4.4.40.41 1.500 0000 789.182,58
 
 TOTAL 789.182,58 TOTAL 789.182,58
 
@@ -5557,25 +5701,21 @@ Justificativa: Suplementar recursos visando a melhoria da infraestrutura de laze
 
 . Assinado digitalmente por FRANCISCO
 
-DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
-
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 251
-
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 251 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_\_232
 
-Reserva de Contingência 39 Secretaria de Estado de Infra-estrutura 21
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado da Infra-Estrutura 21.101
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado de Infra-estrutura 21 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado da Infra-Estrutura 21.101
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 26.782.075
 
-Reserva de Contingência 9999 Manutenção de Estradas Vicinais 2226
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Manutenção de Estradas Vicinais 2226
 
-5.8.99.99 1.500 0000 310.817,42 3.3.90.39 1.500 0000 310.817,42
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.8.99.99 1.500 0000 310.817,42 3.3.90.39 1.500 0000 310.817,42
 
 TOTAL 310.817,42 TOTAL 310.817,42
 
@@ -5583,25 +5723,23 @@ META: .Manutenção de estradas vicinais nos municípios do Estado de Roraima
 
 Justificativa: Suplementação de recursos para garantir a melhoria da trafegabilidade, bem como facilitar o escoamento da produção, através de Emenda Parlamentar Coletiva .Impositiva, de acordo com o previsto no Art. 113, § 6º da Constituição do Estado de Roraima
 
-DOS SANTOS . RFB, OU=RFB e-CPF A3, OU=EM
+Assinado digitalmente por FRANCISCO
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS . RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 252
-
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 252 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 233
 
-Reserva de Contingência 39 Assembleia Legislativa do Estado de Roraima 01
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Assembleia Legislativa do Estado de Roraima 01.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 01.031.001
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Assembleia Legislativa do Estado de Roraima 01 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Assembleia Legislativa do Estado de Roraima 01.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 01.031.001
 
-Reserva de Contingência 9999 Implementação das Atividades Legislativas 2011
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Implementação das Atividades Legislativas 2011
 
-5.9.99.99 1.500 0000 40.000.000,00 3.3.90.39 1.500 0000 40.000.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.9.99.99 1.500 0000 40.000.000,00 3.3.90.39 1.500 0000 40.000.000,00
 
 TOTAL 40.000.000,00 TOTAL 40.000.000,00
 
@@ -5609,23 +5747,23 @@ META:.Reforço de dotação ao orçamento da Assembleia Legislativa do Estado de
 
 Justificativa: Recursos para atender despesas das atividades administrativas da Assembleia Legislativa do Estado de Roraima visando garantir o pleno funcionamento de suas .atividades finalísticas, através de Emenda Parlamentar Coletiva
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 253
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 253 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 234
 
-Reserva de Contingência 39 Assembleia Legislativa do Estado de Roraima 01
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Assembleia Legislativa do Estado de Roraima 01.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 01.031.001
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Assembleia Legislativa do Estado de Roraima 01 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Assembleia Legislativa do Estado de Roraima 01.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 01.031.001
 
-Reserva de Contingência 9999 Implementação das Atividades Legislativas 2011
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Implementação das Atividades Legislativas 2011
 
-5.9.99.99 1.500 0000 3.000.000,00 3.3.90.39 1.500 0000 3.000.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.9.99.99 1.500 0000 3.000.000,00 3.3.90.39 1.500 0000 3.000.000,00
 
 TOTAL 3.000.000,00 TOTAL 3.000.000,00
 
@@ -5633,49 +5771,41 @@ META:.Reforço de dotação ao orçamento da Assembleia Legislativa do Estado de
 
 Justificativa: Recursos para atender despesas das atividades administrativas da Assembleia Legislativa do Estado de Roraima visando garantir o pleno funcionamento de suas .atividades finalísticas, através de Emenda Parlamentar Coletiva
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 254
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 254 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 235
 
-TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( ) S( M A u o d g CANCELAMENTO SUPLEMENTAÇÃO p b dil X usrti e)tfi
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( ) S( M A u o d g CANCELAMENTO SUPLEMENTAÇÃO p b dil X usrti e)tfi ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO s vi ÓRGÃO: ÓRGÃO: nc at s Reserva de Contingência 39 Tribunal de Contas do Estado de Roraima 11 uai vt UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: ai Reserva de Contingência 39.901 Tribunal de Contas do Estado de Roraima 11.101 v a FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 01.032.002.
 
-s vi ÓRGÃO: ÓRGÃO: nc at s Reserva de Contingência 39 Tribunal de Contas do Estado de Roraima 11 uai vt
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Realização de Fiscalização Orçamentária, Financeira e Contábil 2012
 
-ai Reserva de Contingência 39.901 Tribunal de Contas do Estado de Roraima 11.101 v a FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 01.032.002.
-
-Reserva de Contingência 9999 Realização de Fiscalização Orçamentária, Financeira e Contábil 2012
-
-5.9.99.99 1.500 0000 7.000.000,00 3.3.90.39 1.500 0000 7.000.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.9.99.99 1.500 0000 7.000.000,00 3.3.90.39 1.500 0000 7.000.000,00
 
 TOTAL 7.000.000,00 TOTAL 7.000.000,00
 
 META:.Reforço de dotação ao orçamento da Tribunal de Contas do Estado de Roraima
 
-Justificativa: Recursos para atender despesas das atividades administrativas do Tribunal de Contas do Estado de Roraima, visando garantir o pleno funcionamento de suas atividades .finalísticas, através de Emenda Parlamentar Coletiva
+Justificativa: Recursos para atender despesas das atividades administrativas do Tribunal de Contas do Estado de Roraima, visando garantir o pleno funcionamento de suas atividades .finalísticas, através de Emenda Parlamentar Coletiva Assinado digitalmente por FRANCISCO
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 255
-
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 255 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 236
 
-TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( ) S( M A u o d g CANCELAMENTO SUPLEMENTAÇÃO p b dil X usrti ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO e)tfi vi s ÓRGÃO: ÓRGÃO: nat c s Reserva de Contingência 39 Tribunal de Justiça do Estado de Roraima 12 uai vt
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( ) S( M A u o d g CANCELAMENTO SUPLEMENTAÇÃO p b dil X usrti ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO e)tfi vi s ÓRGÃO: ÓRGÃO: nat c s Reserva de Contingência 39 Tribunal de Justiça do Estado de Roraima 12 uai vt UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: ai Reserva de Contingência 39.901 Tribunal de Justiça do Estado de Roraima 12.101 v a FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 02.061.003
 
-ai Reserva de Contingência 39.901 Tribunal de Justiça do Estado de Roraima 12.101 v a FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 02.061.003
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Prestação Jurisdicional 2337
 
-Reserva de Contingência 9999 Prestação Jurisdicional 2337
-
-5.9.99.99 1.500 0000 15.965.143,00 3.1.90.92 1.500 0000 15.965.143,00 5.9.99.99 1.501 0000 24.034.857,00 3.1.90.92 1.501 0000 24.034.857,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.9.99.99 1.500 0000 15.965.143,00 3.1.90.92 1.500 0000 15.965.143,00 5.9.99.99 1.501 0000 24.034.857,00 3.1.90.92 1.501 0000 24.034.857,00
 
 TOTAL 40.000.000,00 TOTAL 40.000.000,00
 
@@ -5683,11 +5813,11 @@ META: .Reforço da dotação do Orçamento do Tribunal de Justiça para viabiliz
 
 Justificativa: .Cumprimento da decisão objeto do Pedido de Providências CNJ - 0006561-30.2024.2.00.0000, através de Emenda Parlamentar Coletiva
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 256
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 256 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 PROJETO DE LEI Nº 241/2024 que “Estima a Receita e fixa a Despesa do Estado de Roraima para o exercício financeiro de 2025". AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
@@ -5695,19 +5825,17 @@ Emenda Nº 237
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( ) S( M A u o d g CANCELAMENTO SUPLEMENTAÇÃO p b dil X u srti e)tfi ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO vi s ÓRGÃO: ÓRGÃO: n s c at u ai Reserva de Contingência 39 Ministério Público do Estado de Roraima 25 vt UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: ai Reserva de Contingência 39.901 Ministério Público do Estado de Roraima 25.101 v a FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 03.091.004
 
-Reserva de Contingência 9999 Garantia dos Direitos Difusos e Coletivos 2182
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Garantia dos Direitos Difusos e Coletivos 2182
 
-5.9.99.99 1.500 0000 10.000.000,00 3.1.90.11 1.500 0000 2.000.000,00 3.1.90.92 1.500 0000 2.000.000,00 3.3.90.37 1.500 0000 1.000.000,00 3.3.90.39 1.500 0000 5.000.000,00 TOTAL 10.000.000,00 TOTAL 10.000.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.9.99.99 1.500 0000 10.000.000,00 3.1.90.11 1.500 0000 2.000.000,00 3.1.90.92 1.500 0000 2.000.000,00 3.3.90.37 1.500 0000 1.000.000,00 3.3.90.39 1.500 0000 5.000.000,00 TOTAL 10.000.000,00 TOTAL 10.000.000,00
 
 META: Reforço de dotação ao orçamento do Ministério Público do Estado de Roraima
 
-Justificativa: Recursos para atender despesas das atividades administrativas do Ministério Público do Estado de Roraima visando garantir o pleno .funcionamento de suas atividades finalísticas, através de Emenda Parlamentar Coletiva
+Justificativa: Recursos para atender despesas das atividades administrativas do Ministério Público do Estado de Roraima visando garantir o pleno .funcionamento de suas atividades finalísticas, através de Emenda Parlamentar Coletiva Assinado digitalmente por FRANCISCO
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 257
-
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 257 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
@@ -5715,9 +5843,9 @@ Emenda Nº 238
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( ) S( M A u o d g CANCELAMENTO SUPLEMENTAÇÃO p b dil X usrti e)tfi ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO vi s ÓRGÃO: ÓRGÃO: ns at c Reserva de Contingência 39 Ministério Público de Contas do Estado de Roraima 33 uai vt UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: ai Reserva de Contingência 39.901 Ministério Público de Contas 33.101 v a FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 01.032.002
 
-Reserva de Contingência 9999 Fiscalização e Controle Externo 2422
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Fiscalização e Controle Externo 2422
 
-5.9.99.99 1.500 0000 3.000.000,00 3.1.90.11 1.500 0000 3.000.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.9.99.99 1.500 0000 3.000.000,00 3.1.90.11 1.500 0000 3.000.000,00
 
 TOTAL 3.000.000,00 TOTAL 3.000.000,00
 
@@ -5725,11 +5853,11 @@ META: Atender despesas de Folha de Pagamento de Membros e Servidores do Ministé
 
 Justificativa: Recursos para atender despesas das atividades administrativas do Ministério Público de Contas do Estado de Roraima visando garantir o pleno funcionamento de suas .atividades finalísticas, através de Emenda Parlamentar Coletiva
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 258
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 258 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
@@ -5737,9 +5865,9 @@ Emenda Nº 239
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( ) S( M A u o d g CANCELAMENTO SUPLEMENTAÇÃO p b dil X usrti ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO e)tfi ÓRGÃO: ÓRGÃO: vi s nat c s Reserva de Contingência 39 Defensoria Pública do Estado de Roraima 32 uai UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: vt Reserva de Contingência 39.901 Defensoria Pública do Estado de Roraima 32.101 ai v FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 14.422.096 a
 
-Reserva de Contingência 9999 Assistência Jurídica Gratuita ao Cidadão 2259
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Assistência Jurídica Gratuita ao Cidadão 2259
 
-5.9.99.99 1.500 0000 10.000.000,00 3.1.90.11 1.500 0000 3.500.000,00 3.3.90.46 1.500 0000 2.500.000,00 3.3.90.39 1.500 0000 4.000.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.9.99.99 1.500 0000 10.000.000,00 3.1.90.11 1.500 0000 3.500.000,00 3.3.90.46 1.500 0000 2.500.000,00 3.3.90.39 1.500 0000 4.000.000,00
 
 TOTAL 10.000.000,00 TOTAL 10.000.000,00
 
@@ -5747,13 +5875,11 @@ META: .Reforço de dotação ao orçamento da Defensoria Pública do Estado de R
 
 Justificativa: Recursos para atender despesas das atividades administrativas Defensoria Pública do Estado de Roraima, visando garantir o pleno funcionamento de suas atividades .finalísticas, através de Emenda Parlamentar Coletiva
 
-DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM
+Assinado digitalmente por FRANCISCO
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 259
-
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 259 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
@@ -5763,9 +5889,9 @@ TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) A
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 15.451.043
 
-Reserva de Contingência 9999 Obras de Infraestrutura Urbanística 3536
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Obras de Infraestrutura Urbanística 3536
 
-5.9.99.99 1.500 0000 10.000.000,00 3.3.90.39 1.500 0000 10.000.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.9.99.99 1.500 0000 10.000.000,00 3.3.90.39 1.500 0000 10.000.000,00
 
 TOTAL 10.000.000,00 TOTAL 10.000.000,00
 
@@ -5773,23 +5899,21 @@ META: Atender parcialmente despesa com serviço de limpeza, remoção de entulho
 
 Justificativa: Garantir recursos objetivando melhor qualidade de vida aos moradores dos municípios, com serviços de infraestrutura urbana adequada , através de Emenda Parlamentar .Coletiva, através de Emenda Parlamentar Coletiva
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 260
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 260 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 241
 
-TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( ) S( M A g d o u CANCELAMENTO SUPLEMENTAÇÃO dil b p X usrti e)tfi ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO vi s ÓRGÃO: ÓRGÃO: nc s at Reserva de Contingência 39 Secretaria de Estado da Educação e Desporto 17 uai vt
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( ) S( M A g d o u CANCELAMENTO SUPLEMENTAÇÃO dil b p X usrti e)tfi ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO vi s ÓRGÃO: ÓRGÃO: nc s at Reserva de Contingência 39 Secretaria de Estado da Educação e Desporto 17 uai vt UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: ai Reserva de Contingência 39.901 Secretaria de Estado da Educação e Desporto 17.101 v a FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 12.361.080
 
-ai Reserva de Contingência 39.901 Secretaria de Estado da Educação e Desporto 17.101 v a FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 12.361.080
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Manutenção e Fortalecimento do Ensino Fundamental 2194
 
-Reserva de Contingência 9999 Manutenção e Fortalecimento do Ensino Fundamental 2194
-
-5.9.99.99 1.500 0000 5.000.000,00 3.3.90.32 1.500 0000 5.000.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.9.99.99 1.500 0000 5.000.000,00 3.3.90.32 1.500 0000 5.000.000,00
 
 TOTAL 5.000.000,00 TOTAL 5.000.000,00
 
@@ -5797,27 +5921,21 @@ META: Aquisição de livros didáticos para atender às unidades educacionais de
 
 Justificativa: Contribuir para o desenvolvimento do ensino e da aprendizagem de forma contextualizada aos alunos do ensino fundamental da rede estadual, através de Emenda .Parlamentar Coletiva
 
-FRANCISCODOS SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
 
-DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM
+FRANCISCODOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
-
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 261
-
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 261 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 242
 
-TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( ) S( M A g d o u CANCELAMENTO SUPLEMENTAÇÃO dil b p X usrti e)tfi ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO vi s ÓRGÃO: ÓRGÃO: nat c s Reserva de Contingência 39 Secretaria de Estado da Cultura e Turismo 34 uai vt
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( ) S( M A g d o u CANCELAMENTO SUPLEMENTAÇÃO dil b p X usrti e)tfi ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO vi s ÓRGÃO: ÓRGÃO: nat c s Reserva de Contingência 39 Secretaria de Estado da Cultura e Turismo 34 uai vt UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: ai Reserva de Contingência 39.901 Secretaria de Estado da Cultura e Turismo - SECULT 34.101 v a FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 13.392.031
 
-ai Reserva de Contingência 39.901 Secretaria de Estado da Cultura e Turismo - SECULT 34.101 v a FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 13.392.031
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Fomento à Difusão Cultural 2425
 
-Reserva de Contingência 9999 Fomento à Difusão Cultural 2425
-
-5.9.99.99 1.500 0000 5.000.000,00 3.3.90.39 1.500 0000 5.000.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.9.99.99 1.500 0000 5.000.000,00 3.3.90.39 1.500 0000 5.000.000,00
 
 TOTAL 5.000.000,00 TOTAL 5.000.000,00
 
@@ -5825,23 +5943,21 @@ META: Fomento à difusão cultural por meio de promoção de eventos no Estado d
 
 Justificativa: .Disponibilizar recursos objetivando para suporte às atividades culturais no Estado de Roraima, através de Emenda Parlamentar Coletiva
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 262
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 262 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda N º 243
 
-TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( ) S( M A g d o u CANCELAMENTO SUPLEMENTAÇÃO VETADA dil b p X usrti e)tfi ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO s vi ÓRGÃO: ÓRGÃO: nat c s Secretaria de Estado da Infraestrutura 21 Secretaria de Estado da Cultura e Turismo 34 uai vt
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( ) S( M A g d o u CANCELAMENTO SUPLEMENTAÇÃO VETADA dil b p X usrti e)tfi ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO s vi ÓRGÃO: ÓRGÃO: nat c s Secretaria de Estado da Infraestrutura 21 Secretaria de Estado da Cultura e Turismo 34 uai vt UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: ai Secretaria de Estado da Infraestrutura 21.101 Secretaria de Estado da Cultura e Turismo - SECULT 34.101 v a FUNCIONAL / PROGRAMÁTICA: 26.782.075 FUNCIONAL / PROGRAMÁTICA: 13.392.031
 
-ai Secretaria de Estado da Infraestrutura 21.101 Secretaria de Estado da Cultura e Turismo - SECULT 34.101 v a FUNCIONAL / PROGRAMÁTICA: 26.782.075 FUNCIONAL / PROGRAMÁTICA: 13.392.031
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Pavimentação de Rodovias Federais 2222 Fomento à Difusão Cultural 2425
 
-Pavimentação de Rodovias Federais 2222 Fomento à Difusão Cultural 2425
-
-4.4.90.51 1.500 0000 2.000.000,00 3.3.90.39 1.500 0000 2.000.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 4.4.90.51 1.500 0000 2.000.000,00 3.3.90.39 1.500 0000 2.000.000,00
 
 TOTAL 2.000.000,00 TOTAL 2.000.000,00
 
@@ -5849,19 +5965,19 @@ META: Fomento à difusão cultural por meio de promoção de eventos no Estado d
 
 Justificativa: .Disponibilizar recursos objetivando para suporte às atividades culturais no Estado de Roraima, através de Emenda Parlamentar Coletiva
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 263
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 263 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 244 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( ) S( M A u o d g CANCELAMENTO SUPLEMENTAÇÃO p b dil X usrti ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO e)tfi ÓRGÃO: ÓRGÃO: vi s ns c at Reserva de Contingência 39 Secretaria de Estado da Infra-estrutura 21 uai UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: vt Reserva de Contingência 39.901 Secretaria de Estado da Infra-estrutura 21.101 ai v FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 26.782.075 a
 
-Reserva de Contingência 9999 Manutenção de Estradas Vicinais 2226
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Manutenção de Estradas Vicinais 2226
 
-5.9.99.99 1.500 0000 10.000.000,00 3.3.90.39 1.500 0000 10.000.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.9.99.99 1.500 0000 10.000.000,00 3.3.90.39 1.500 0000 10.000.000,00
 
 TOTAL 10.000.000,00 TOTAL 10.000.000,00
 
@@ -5869,13 +5985,11 @@ META: .Manutenção de estradas vicinais no município de Cantá
 
 Justificativa: .Suplementação de recursos para garantir a melhoria da trafegabilidade, bem como facilitar o escoamento da produção, através de Emenda Parlamentar Coletiva
 
-DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM
+Assinado digitalmente por FRANCISCO
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 264
-
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 264 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
@@ -5883,9 +5997,9 @@ Emenda Nº 245
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( ) S( M A u o d g CANCELAMENTO SUPLEMENTAÇÃO p b dil X usrti ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO e)tfi ÓRGÃO: ÓRGÃO: vi s ns c at Reserva de Contingência 39 Secretaria de Estado de Infra-estrutura 21 uai UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: vt Reserva de Contingência 39.901 Secretaria de Estado da Infraestrutura 21.101 ai v FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 15.451.043 a
 
-Reserva de Contingência 9999 Obras de Infraestrutura Urbanística 3536
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Obras de Infraestrutura Urbanística 3536
 
-5.9.99.99 1.500 0000 10.000.000,00 3.3.90.39 1.500 0000 10.000.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.9.99.99 1.500 0000 10.000.000,00 3.3.90.39 1.500 0000 10.000.000,00
 
 TOTAL 10.000.000,00 TOTAL 10.000.000,00
 
@@ -5893,13 +6007,11 @@ META: Atender parcialmente despesa com serviço de limpeza, remoção de entulho
 
 Justificativa: Garantir recursos objetivando melhor qualidade de vida aos moradores dos municípios, com serviços de infraestrutura urbana adequada , através de Emenda Parlamentar .Coletiva
 
-DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM
+Assinado digitalmente por FRANCISCO
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 265
-
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 265 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
@@ -5909,9 +6021,9 @@ TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) A
 
 CANCELAMENTO SUPLEMENTAÇÃO VETADA g d o u dil b p X usrti ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO e)tfi ÓRGÃO: ÓRGÃO: vi s nat c s Secretaria de Estado de Infra-estrutura 21 Secretaria de Estado de Infra-estrutura 21 uai UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: vt Secretaria de Estado da Infraestrutura 21.101 Secretaria de Estado da Infraestrutura 21.101 ai v FUNCIONAL / PROGRAMÁTICA: 26.782.075 FUNCIONAL / PROGRAMÁTICA: 26.782.075 a
 
-Manutenção de Rodovias Federais 2223 Manutenção de Estradas Vicinais 2226
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Manutenção de Rodovias Federais 2223 Manutenção de Estradas Vicinais 2226
 
-3.3.90.39 1.500 0000 5.000.000,00 3.3.90.39 1.500 0000 5.000.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 3.3.90.39 1.500 0000 5.000.000,00 3.3.90.39 1.500 0000 5.000.000,00
 
 TOTAL 5.000.000,00 TOTAL 5.000.000,00
 
@@ -5919,13 +6031,11 @@ META: .Manutenção de estradas vicinais no município de Bonfim
 
 Justificativa: .Suplementação de recursos para garantir a melhoria da trafegabilidade, bem como facilitar o escoamento da produção, através de Emenda Parlamentar Coletiva
 
-DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM
+Assinado digitalmente por FRANCISCO
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 266
-
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 266 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
@@ -5933,9 +6043,9 @@ Emenda Nº 247
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( ) S( M A g d o u CANCELAMENTO SUPLEMENTAÇÃO VETADA dil b p X usrti ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO e)tfi ÓRGÃO: ÓRGÃO: vi s nat c s Secretaria de Estado de Infra-estrutura 21 Secretaria de Estado de Infra-estrutura 21 uai UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: vt Secretaria de Estado de Infra-estrutura 21.101 Secretaria de Estado da Infraestrutura 21.101 ai v FUNCIONAL / PROGRAMÁTICA: 26.782.075 FUNCIONAL / PROGRAMÁTICA: 26.782.075 a
 
-Manutenção de Rodovias Estaduais 2228 Manutenção de Estradas Vicinais 2226
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Manutenção de Rodovias Estaduais 2228 Manutenção de Estradas Vicinais 2226
 
-3.3.90.39 1.500 0000 5.000.000,00 3.3.90.39 1.500 0000 5.000.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 3.3.90.39 1.500 0000 5.000.000,00 3.3.90.39 1.500 0000 5.000.000,00
 
 TOTAL 5.000.000,00 TOTAL 5.000.000,00
 
@@ -5943,13 +6053,11 @@ META: .Manutenção de estradas vicinais no município de Bonfim
 
 Justificativa: .Suplementação de recursos para garantir a melhoria da trafegabilidade, bem como facilitar o escoamento da produção, através de Emenda Parlamentar Coletiva
 
-DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM
+Assinado digitalmente por FRANCISCO
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 267
-
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 267 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
@@ -5959,31 +6067,25 @@ TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) A
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 26.782.075
 
-Reserva de Contingência 9999 Manutenção de Estradas Vicinais 2226
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Manutenção de Estradas Vicinais 2226
 
-5.9.99.99 1.500 0000 20.000.000,00 3.3.90.39 1.500 0000 20.000.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.9.99.99 1.500 0000 20.000.000,00 3.3.90.39 1.500 0000 20.000.000,00
 
 TOTAL 20.000.000,00 TOTAL 20.000.000,00
 
 META: .Recuperação de estradas vicinais no Estado de Roraima
 
-Justificativa: Disponibilizar recursos objetivando a melhoria da trafegabilidade, bem como facilitar o escoamento da produção nos municípios do Estado de Roraima, .através de Emenda Parlamentar Coletiva
+Justificativa: Disponibilizar recursos objetivando a melhoria da trafegabilidade, bem como facilitar o escoamento da produção nos municípios do Estado de Roraima, .através de Emenda Parlamentar Coletiva Assinado digitalmente por FRANCISCO
 
-DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
-
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 268
-
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 268 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 249
 
-TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( ) S( M A u o d g CANCELAMENTO SUPLEMENTAÇÃO p b dil X usrti e)tfi ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO s vi ÓRGÃO: ÓRGÃO: ns at c uai Reserva de Contingência 39 Secretaria de Estado da Segurança Pública 19 vt ai
-
-v Reserva de Contingência 39.901 Departamento Estadual de Trânsito de Roraima 19.301 a
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( ) S( M A u o d g CANCELAMENTO SUPLEMENTAÇÃO p b dil X usrti e)tfi ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO s vi ÓRGÃO: ÓRGÃO: ns at c uai Reserva de Contingência 39 Secretaria de Estado da Segurança Pública 19 vt ai UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: v Reserva de Contingência 39.901 Departamento Estadual de Trânsito de Roraima 19.301 a
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 06.122.10
 
@@ -5997,23 +6099,23 @@ META: Atender a despesa com a prestação de serviços que facilita atendimento 
 
 Justificativa: Disponibilizar recursos para implantar QR Code de identificação no atendimento à ciclista e motociclista em caso de acidentes de trânsito emitido pelo Departamento .Estadual de Trânsito do Estado de Roraima — DETRAN/RR, através de Emenda Parlamentar Coletiva
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 269
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 269 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 250
 
-TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( ) S( M A o d g u CANCELAMENTO SUPLEMENTAÇÃO p b dil X u srti e)tfi ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO vi s ÓRGÃO: ÓRGÃO: n at c s u ai Reserva de Contingência 39 Secretaria de Estado da Educação e Desporto 17 vt ai
-
-v Reserva de Contingência 39.901 Secretaria de Estado da Educação e Desporto 17.101 a
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( ) S( M A o d g u CANCELAMENTO SUPLEMENTAÇÃO p b dil X u srti e)tfi ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO vi s ÓRGÃO: ÓRGÃO: n at c s u ai Reserva de Contingência 39 Secretaria de Estado da Educação e Desporto 17 vt ai UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: v Reserva de Contingência 39.901 Secretaria de Estado da Educação e Desporto 17.101 a
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 12.361.080
 
 Reserva de Contingência 9999 Manutenção e Fortalecimento do Ensino Fundamental 2194
+
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP.
 
 5.9.99.99 1.500 0000 4.000.000,00 3.3.90.92 1.500 0000 4.000.000,00
 
@@ -6023,11 +6125,11 @@ META: Atender despesas de reconhecimento de dívida de contratos contínuos da S
 
 Justificativa: Suplementar recursos visando atender despesa de reconhecimento de dívida da Secretaria de Estado da Educação e Desporto, através de Emenda Parlamentar Coletiva.
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 270
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 270 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
@@ -6035,9 +6137,9 @@ Emenda Nº 251
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( ) S( M A u o d g CANCELAMENTO SUPLEMENTAÇÃO p b dil X usrti ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO e)tfi ÓRGÃO: ÓRGÃO: s vi nc at s Reserva de Contingência 39 Secretaria de Estado da Infra-estrutura 21 uai UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: vt Reserva de Contingência 39.901 Secretaria de Estado da Infra-estrutura 21.101 ai v FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 26.782.075 a
 
-Reserva de Contingência 9999 Manutenção de Estradas Vicinais 2226
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Manutenção de Estradas Vicinais 2226
 
-5.9.99.99 1.500 0000 9.300.000,00 3.3.90.39 1.500 0000 9.300.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.9.99.99 1.500 0000 9.300.000,00 3.3.90.39 1.500 0000 9.300.000,00
 
 TOTAL 9.300.000,00 TOTAL 9.300.000,00
 
@@ -6045,11 +6147,11 @@ META: .Recuperação de estradas vicinais no Estado de Roraima
 
 Justificativa: Disponibilizar recursos objetivando a melhoria da trafegabilidade, bem como facilitar o escoamento da produção nos municípios do Estado de Roraima, através de .Emenda Parlamentar Coletiva
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 271
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 271 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
@@ -6059,9 +6161,9 @@ TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) A
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 06.183.037.
 
-Reserva de Contingência 9999 Emissão e Renovação da Carteira Nacional de Habilitação 2046
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Emissão e Renovação da Carteira Nacional de Habilitação 2046
 
-5.9.99.99 1.500 0000 200.000,00 3.3.90.39 1.500 0000 200.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.9.99.99 1.500 0000 200.000,00 3.3.90.39 1.500 0000 200.000,00
 
 TOTAL 200.000,00 TOTAL 200.000,00
 
@@ -6069,11 +6171,11 @@ META: Atender os beneficiários do Projeto Social "Carteira de Habilitação Cid
 
 Justificativa: Disponibilizar recursos para os serviços das Clínicas Médicas, Psicológicas e Centro de Formação de Condutores, para atender a Lei Estadual Nº. 1.011/15, de 08 de .Setembro De 2015, que trata do Projeto Social "Carteira de Habilitação Cidadã", através de Emenda Parlamentar Coletiva
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 272
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 272 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
@@ -6081,9 +6183,9 @@ Emenda Nº 253
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( ) S( M A u o d g CANCELAMENTO SUPLEMENTAÇÃO p b dil X usrti ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO e)tfi ÓRGÃO: ÓRGÃO: s vi ns c at Reserva de Contingência 39 Secretaria de Estado de Governo Digital 36 uai UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: vt Reserva de Contingência 39.901 Secretaria de Estado de Governo Digital 36.101 ai v FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 04.126.018 a
 
-Reserva de Contingência 9999 Governo Digital 2527
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Governo Digital 2527
 
-5.9.99.99 1.500 0000 500.000,00 3.3.90.40 1.500 0000 500.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.9.99.99 1.500 0000 500.000,00 3.3.90.40 1.500 0000 500.000,00
 
 TOTAL 500.000,00 TOTAL 500.000,00
 
@@ -6091,23 +6193,21 @@ META: .Implantação de sistema para atender as unidades orçamentárias do Gove
 
 Justificativa: Disponibilizar recursos objetivando a contratação de empresa especializada em desenvolvimento de sistema a fim de atender as necessidades das unidades orçamentárias do Governo do .Estado de Roraima, através de Emenda Parlamentar Coletiva
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 273
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 273 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 254
 
-TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( ) S( M A u o d g CANCELAMENTO SUPLEMENTAÇÃO p b dil X usrti e)tfi ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO s vi ÓRGÃO: ÓRGÃO: ns c at Reserva de Contingência 39 Secretaria de Estado da Cultura e Turismo 34 uai vt
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( ) S( M A u o d g CANCELAMENTO SUPLEMENTAÇÃO p b dil X usrti e)tfi ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO s vi ÓRGÃO: ÓRGÃO: ns c at Reserva de Contingência 39 Secretaria de Estado da Cultura e Turismo 34 uai vt UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: ai Reserva de Contingência 39.901 Secretaria de Estado da Cultura e Turismo - SECULT 34.101 v a FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 13.392.031
 
-ai Reserva de Contingência 39.901 Secretaria de Estado da Cultura e Turismo - SECULT 34.101 v a FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 13.392.031
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Fomento à Difusão Cultural 2425
 
-Reserva de Contingência 9999 Fomento à Difusão Cultural 2425
-
-5.9.99.99 1.500 0000 10.000.000,00 3.3.90.39 1.500 0000 10.000.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.9.99.99 1.500 0000 10.000.000,00 3.3.90.39 1.500 0000 10.000.000,00
 
 TOTAL 10.000.000,00 TOTAL 10.000.000,00
 
@@ -6115,25 +6215,21 @@ META: Fomento à difusão cultural por meio de promoção de eventos no Estado d
 
 Justificativa: .Disponibilizar recursos objetivando dar suporte às atividades culturais no Estado de Roraima, através de Emenda Parlamentar Coletiva
 
-DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM
+Assinado digitalmente por FRANCISCO
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 274
-
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 274 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 255
 
-TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( ) S( M A u o d g CANCELAMENTO SUPLEMENTAÇÃO p b dil X usrti e)tfi ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO vi s ÓRGÃO: ÓRGÃO: ns c at Reserva de Contingência 39 Secretaria de Estado da Infra-estrutura 21 uai vt
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( ) S( M A u o d g CANCELAMENTO SUPLEMENTAÇÃO p b dil X usrti e)tfi ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO vi s ÓRGÃO: ÓRGÃO: ns c at Reserva de Contingência 39 Secretaria de Estado da Infra-estrutura 21 uai vt UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: ai Reserva de Contingência 39.901 Secretaria de Estado da Infra-estrutura 21.101 v a FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 26.782.075
 
-ai Reserva de Contingência 39.901 Secretaria de Estado da Infra-estrutura 21.101 v a FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 26.782.075
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Manutenção de Estradas Vicinais 2226
 
-Reserva de Contingência 9999 Manutenção de Estradas Vicinais 2226
-
-5.9.99.99 1.500 0000 10.000.000,00 3.3.90.39 1.500 0000 10.000.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.9.99.99 1.500 0000 10.000.000,00 3.3.90.39 1.500 0000 10.000.000,00
 
 TOTAL 10.000.000,00 TOTAL 10.000.000,00
 
@@ -6141,25 +6237,21 @@ META: Manutenção de estradas vicinais nos municípios do Estado de Roraima.
 
 Justificativa: .Suplementação de recursos para garantir a melhoria da trafegabilidade, bem como facilitar o escoamento da produção, através de Emenda Parlamentar Coletiva
 
-DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM
+Assinado digitalmente por FRANCISCO
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 275
-
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 275 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 256
 
-TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( ) S( M A g d o u CANCELAMENTO SUPLEMENTAÇÃO dil b p X usrti e)tfi ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO vi s ÓRGÃO: ÓRGÃO: nat s c Reserva de Contingência 39 Secretaria de Estado da Infra-estrutura 21 uai vt
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( ) S( M A g d o u CANCELAMENTO SUPLEMENTAÇÃO dil b p X usrti e)tfi ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO vi s ÓRGÃO: ÓRGÃO: nat s c Reserva de Contingência 39 Secretaria de Estado da Infra-estrutura 21 uai vt UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: ai Reserva de Contingência 39.901 Secretaria de Estado da Infra-estrutura 21.101 v a FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 26.782.075
 
-ai Reserva de Contingência 39.901 Secretaria de Estado da Infra-estrutura 21.101 v a FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 26.782.075
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Manutenção de Estradas Vicinais 2226
 
-Reserva de Contingência 9999 Manutenção de Estradas Vicinais 2226
-
-5.9.99.99 1.500 0000 5.000.000,00 3.3.90.39 1.500 0000 5.000.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.9.99.99 1.500 0000 5.000.000,00 3.3.90.39 1.500 0000 5.000.000,00
 
 TOTAL 5.000.000,00 TOTAL 5.000.000,00
 
@@ -6167,25 +6259,21 @@ META: Manutenção de estradas vicinais no município dos Estados de Roraima.
 
 Justificativa: Suplementação de recursos para garantir a melhoria da trafegabilidade, bem como facilitar o escoamento da produção, através de Emenda Parlamentar Coletiva
 
-DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM
+Assinado digitalmente por FRANCISCO
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 276
-
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 276 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 257
 
-TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( ) S( M A g d o u CANCELAMENTO SUPLEMENTAÇÃO dil b p X usrti e)tfi ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO vi s ÓRGÃO: ÓRGÃO: nc s at Reserva de Contingência 39 Secretaria de Estado da Infra-estrutura 21 uai vt
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( ) S( M A g d o u CANCELAMENTO SUPLEMENTAÇÃO dil b p X usrti e)tfi ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO vi s ÓRGÃO: ÓRGÃO: nc s at Reserva de Contingência 39 Secretaria de Estado da Infra-estrutura 21 uai vt UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: ai Reserva de Contingência 39.901 Secretaria de Estado da Infra-estrutura 21.101 v a FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 26.782.075
 
-ai Reserva de Contingência 39.901 Secretaria de Estado da Infra-estrutura 21.101 v a FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 26.782.075
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Manutenção de Obras de Artes Especiais 2227
 
-Reserva de Contingência 9999 Manutenção de Obras de Artes Especiais 2227
-
-5.9.99.99 1.500 0000 1.700.000,00 3.3.90.39 1.500 0000 1.700.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.9.99.99 1.500 0000 1.700.000,00 3.3.90.39 1.500 0000 1.700.000,00
 
 TOTAL 1.700.000,00 TOTAL 1.700.000,00
 
@@ -6193,25 +6281,21 @@ META: Manutenção de pontes nas vicinais no município dos Estados de Roraima.
 
 Justificativa: Suplementação de recursos para garantir a melhoria da trafegabilidade, bem como facilitar o escoamento da produção, através de Emenda Parlamentar Coletiva
 
-DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM
+Assinado digitalmente por FRANCISCO
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 277
-
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 277 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 258
 
-TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( ) S( M A g d o u CANCELAMENTO SUPLEMENTAÇÃO dil b p X usrti e)tfi ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO vi s ÓRGÃO: ÓRGÃO: nc s at Reserva de Contingência 39 Secretaria de Estado da Infra-estrutura 21 uai vt
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( ) S( M A g d o u CANCELAMENTO SUPLEMENTAÇÃO dil b p X usrti e)tfi ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO vi s ÓRGÃO: ÓRGÃO: nc s at Reserva de Contingência 39 Secretaria de Estado da Infra-estrutura 21 uai vt UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: ai Reserva de Contingência 39.901 Secretaria de Estado da Infra-estrutura 21.101 v a FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 26.782.075
 
-ai Reserva de Contingência 39.901 Secretaria de Estado da Infra-estrutura 21.101 v a FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 26.782.075
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Construção de Obras de Artes Especiais 3341
 
-Reserva de Contingência 9999 Construção de Obras de Artes Especiais 3341
-
-5.9.99.99 1.500 0000 1.300.000,00 4.4.90.51 1.500 0000 1.300.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.9.99.99 1.500 0000 1.300.000,00 4.4.90.51 1.500 0000 1.300.000,00
 
 TOTAL 1.300.000,00 TOTAL 1.300.000,00
 
@@ -6219,27 +6303,23 @@ META: Construção de pontes nas vicinais no município dos Estados de Roraima.
 
 Justificativa: Suplementação de recursos para garantir a melhoria da trafegabilidade, bem como facilitar o escoamento da produção, através de Emenda Parlamentar Coletiva
 
-DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM
+Assinado digitalmente por FRANCISCO
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 278
-
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 278 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 259
 
-TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( ) S( M A u o d g CANCELAMENTO SUPLEMENTAÇÃO dil b p X u srti e)tfi ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO vi s ÓRGÃO: ÓRGÃO: n at c s u ai Reserva de Contingência 39 Secretaria de Estado da Cultura e Turismo 34 vt ai
-
-v Reserva de Contingência 39.901 Secretaria de Estado da Cultura e Turismo - SECULT 34.101 a
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( ) S( M A u o d g CANCELAMENTO SUPLEMENTAÇÃO dil b p X u srti e)tfi ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO vi s ÓRGÃO: ÓRGÃO: n at c s u ai Reserva de Contingência 39 Secretaria de Estado da Cultura e Turismo 34 vt ai UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: v Reserva de Contingência 39.901 Secretaria de Estado da Cultura e Turismo - SECULT 34.101 a
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 13.392.031
 
 Reserva de Contingência 9999 Fomento à Difusão Cultural 2425
 
-5.9.99.99 1.500 0000 2.000.000,00 3.3.90.39 1.500 0000 2.000.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.9.99.99 1.500 0000 2.000.000,00 3.3.90.39 1.500 0000 2.000.000,00
 
 TOTAL 2.000.000,00 TOTAL 2.000.000,00
 
@@ -6247,25 +6327,23 @@ META: Fomento à difusão cultural por meio de promoção de eventos no Estado d
 
 Justificativa: .Disponibilizar recursos objetivando dar suporte às atividades culturais no Estado de Roraima, através de Emenda Parlamentar Coletiva
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 279
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 279 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 260
 
-TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( ) S( M A u o d g CANCELAMENTO SUPLEMENTAÇÃO dil b p X usrti e)tfi ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO vi s ÓRGÃO: ÓRGÃO: nat c s uai Reserva de Contingência 39 Secretaria de Estado da Infra-estrutura 21 vt ai
-
-v Reserva de Contingência 39.901 Secretaria de Estado da Infra-estrutura 21.101 a
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( ) S( M A u o d g CANCELAMENTO SUPLEMENTAÇÃO dil b p X usrti e)tfi ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO vi s ÓRGÃO: ÓRGÃO: nat c s uai Reserva de Contingência 39 Secretaria de Estado da Infra-estrutura 21 vt ai UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: v Reserva de Contingência 39.901 Secretaria de Estado da Infra-estrutura 21.101 a
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 26.782.075.
 
 Reserva de Contingência 9999 Construção de Estradas Vicinais 3340
 
-5.9.99.99 1.500 0000 2.500.000,00 4.4.90.51 1.500 0000 2.500.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.9.99.99 1.500 0000 2.500.000,00 4.4.90.51 1.500 0000 2.500.000,00
 
 TOTAL 2.500.000,00 TOTAL 2.500.000,00
 
@@ -6273,25 +6351,23 @@ META: Implantação de estradas vicinais no município de Rorainópolis.
 
 Justificativa: .Suplementação de recursos para garantir a melhoria da trafegabilidade, bem como facilitar o escoamento da produção, através de Emenda Parlamentar Coletiva
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 280
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 280 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 261
 
-TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( ) S( M A u o d g CANCELAMENTO SUPLEMENTAÇÃO dil b p X usrti e)tfi ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO vi s ÓRGÃO: ÓRGÃO: nat c s uai Reserva de Contingência 39 Secretaria de Estado da Infra-estrutura 21 vt ai
-
-v Reserva de Contingência 39.901 Secretaria de Estado da Infra-estrutura 21.101 a
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( ) S( M A u o d g CANCELAMENTO SUPLEMENTAÇÃO dil b p X usrti e)tfi ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO vi s ÓRGÃO: ÓRGÃO: nat c s uai Reserva de Contingência 39 Secretaria de Estado da Infra-estrutura 21 vt ai UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: v Reserva de Contingência 39.901 Secretaria de Estado da Infra-estrutura 21.101 a
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 26.782.075
 
 Reserva de Contingência 9999 Manutenção de Estradas Vicinais 2226
 
-5.9.99.99 1.500 0000 2.500.000,00 3.3.90.39 1.500 0000 2.500.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.9.99.99 1.500 0000 2.500.000,00 3.3.90.39 1.500 0000 2.500.000,00
 
 TOTAL 2.500.000,00 TOTAL 2.500.000,00
 
@@ -6299,25 +6375,23 @@ META: Manutenção de estradas vicinais no município de Caroebe.
 
 Justificativa: .Suplementação de recursos para garantir a melhoria da trafegabilidade, bem como facilitar o escoamento da produção, através de Emenda Parlamentar Coletiva
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 281
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 281 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 262
 
-TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( ) S( M A u o d g CANCELAMENTO SUPLEMENTAÇÃO dil b p X usrti e)tfi ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO vi s ÓRGÃO: ÓRGÃO: nat c s uai Reserva de Contingência 39 Secretaria de Estado da Infra-estrutura 21 vt ai
-
-v Reserva de Contingência 39.901 Secretaria de Estado da Infra-estrutura 21.101 a
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( ) S( M A u o d g CANCELAMENTO SUPLEMENTAÇÃO dil b p X usrti e)tfi ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO vi s ÓRGÃO: ÓRGÃO: nat c s uai Reserva de Contingência 39 Secretaria de Estado da Infra-estrutura 21 vt ai UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: v Reserva de Contingência 39.901 Secretaria de Estado da Infra-estrutura 21.101 a
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 26.782.075
 
 Reserva de Contingência 9999 Manutenção de Estradas Vicinais 2226
 
-5.9.99.99 1.500 0000 5.000.000,00 3.3.90.39 1.500 0000 5.000.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.9.99.99 1.500 0000 5.000.000,00 3.3.90.39 1.500 0000 5.000.000,00
 
 TOTAL 5.000.000,00 TOTAL 5.000.000,00
 
@@ -6325,23 +6399,21 @@ META: Manutenção de estradas vicinais no município de São Luiz do Anauá.
 
 Justificativa: .Suplementação de recursos para garantir a melhoria da trafegabilidade, bem como facilitar o escoamento da produção, através de Emenda Parlamentar Coletiva
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 282
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 282 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 263
 
-TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( ) S( M A g d o u CANCELAMENTO SUPLEMENTAÇÃO dil b p X usrti e)tfi ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO vi s ÓRGÃO: ÓRGÃO: nat s c Reserva de Contingência 39 Secretaria de Estado da Infra-estrutura 21 uai vt
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( ) S( M A g d o u CANCELAMENTO SUPLEMENTAÇÃO dil b p X usrti e)tfi ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO vi s ÓRGÃO: ÓRGÃO: nat s c Reserva de Contingência 39 Secretaria de Estado da Infra-estrutura 21 uai vt UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: ai Reserva de Contingência 39.901 Secretaria de Estado da Infra-estrutura 21.101 v a FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 26.782.075
 
-ai Reserva de Contingência 39.901 Secretaria de Estado da Infra-estrutura 21.101 v a FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 26.782.075
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Manutenção de Estradas Vicinais 2226
 
-Reserva de Contingência 9999 Manutenção de Estradas Vicinais 2226
-
-5.9.99.99 1.500 0000 4.000.000,00 3.3.90.39 1.500 0000 4.000.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.9.99.99 1.500 0000 4.000.000,00 3.3.90.39 1.500 0000 4.000.000,00
 
 TOTAL 4.000.000,00 TOTAL 4.000.000,00
 
@@ -6349,27 +6421,21 @@ META: Manutenção de estradas vicinais nos municípios do Estado de Roraima. .
 
 Justificativa: .Suplementação de recursos para garantir a melhoria da trafegabilidade, bem como facilitar o escoamento da produção, através de Emenda Parlamentar Coletiva
 
-FRANCISCODOS SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
 
-DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM
+FRANCISCODOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
-
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 283
-
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 283 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 264
 
-TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( ) S( M A g d o u CANCELAMENTO SUPLEMENTAÇÃO dil b p X usrti e)tfi ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO vi s ÓRGÃO: ÓRGÃO: nc s at Reserva de Contingência 39 Secretaria de Estado da Infra-estrutura 21 uai vt
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( ) S( M A g d o u CANCELAMENTO SUPLEMENTAÇÃO dil b p X usrti e)tfi ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO vi s ÓRGÃO: ÓRGÃO: nc s at Reserva de Contingência 39 Secretaria de Estado da Infra-estrutura 21 uai vt UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: ai Reserva de Contingência 39.901 Secretaria de Estado da Infra-estrutura 21.101 v a FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 26.782.075
 
-ai Reserva de Contingência 39.901 Secretaria de Estado da Infra-estrutura 21.101 v a FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 26.782.075
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Manutenção de Obras de Artes Especiais 2227
 
-Reserva de Contingência 9999 Manutenção de Obras de Artes Especiais 2227
-
-5.9.99.99 1.500 0000 4.000.000,00 3.3.90.39 1.500 0000 4.000.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.9.99.99 1.500 0000 4.000.000,00 3.3.90.39 1.500 0000 4.000.000,00
 
 TOTAL 4.000.000,00 TOTAL 4.000.000,00
 
@@ -6377,25 +6443,21 @@ META: Contratação de empresa especializada para execução de serviços de rec
 
 Justificativa: Suplementação de recursos para garantir a melhoria da trafegabilidade, bem como facilitar o escoamento da produção, através de Emenda Parlamentar Coletiva
 
-DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM
+Assinado digitalmente por FRANCISCO
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 284
-
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 284 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 265
 
-TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( ) S( M A g d o u CANCELAMENTO SUPLEMENTAÇÃO dil b p X usrti e)tfi ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO vi s ÓRGÃO: ÓRGÃO: nc s at Reserva de Contingência 39 Secretaria de Estado de Infra-estrutura 21 uai vt
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( ) S( M A g d o u CANCELAMENTO SUPLEMENTAÇÃO dil b p X usrti e)tfi ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO vi s ÓRGÃO: ÓRGÃO: nc s at Reserva de Contingência 39 Secretaria de Estado de Infra-estrutura 21 uai vt UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: ai Reserva de Contingência 39.901 Secretaria de Estado da Infraestrutura 21.101 v a FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 15.451.043
 
-ai Reserva de Contingência 39.901 Secretaria de Estado da Infraestrutura 21.101 v a FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 15.451.043
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Obras de Infraestrutura Urbanística 3536
 
-Reserva de Contingência 9999 Obras de Infraestrutura Urbanística 3536
-
-5.9.99.99 1.500 0000 2.000.000,00 3.3.90.39 1.500 0000 2.000.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.9.99.99 1.500 0000 2.000.000,00 3.3.90.39 1.500 0000 2.000.000,00
 
 TOTAL 2.000.000,00 TOTAL 2.000.000,00
 
@@ -6403,11 +6465,11 @@ META: Contratação de empresa especializada para execução de serviços de rec
 
 Justificativa: Disponibilizar recursos objetivando a melhoria urbanística da localidade, oferecendo maior conforto, acessibilidade e qualidade de vida aos moradores dos municípios do .Estado de Roraima, através de Emenda Parlamentar Coletiva
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 285
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 285 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
@@ -6417,9 +6479,9 @@ TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) A
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 26.782.075
 
-Reserva de Contingência 9999 Manutenção de Estradas Vicinais 2226
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Manutenção de Estradas Vicinais 2226
 
-5.9.99.99 1.500 0000 10.000.000,00 3.3.90.39 1.500 0000 10.000.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.9.99.99 1.500 0000 10.000.000,00 3.3.90.39 1.500 0000 10.000.000,00
 
 TOTAL 10.000.000,00 TOTAL 10.000.000,00
 
@@ -6427,11 +6489,11 @@ META: .Recuperação de estradas vicinais no Estado de Roraima
 
 Justificativa: Disponibilizar recursos objetivando a melhoria da trafegabilidade, bem como facilitar o escoamento da produção nos municípios do Estado de Roraima, através de .Emenda Parlamentar Coletiva
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 286
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 286 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 PROJETO DE LEI Nº 241/2024 que “Estima a Receita e fixa a Despesa do Estado de Roraima para o exercício financeiro de 2025". AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
@@ -6439,9 +6501,9 @@ Emenda Nº 267
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( ) S( M A u o d g CANCELAMENTO SUPLEMENTAÇÃO p b dil X usrti ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO e)tfi ÓRGÃO: ÓRGÃO: s vi nc at s Reserva de Contingência 39 Secretaria de Estado da Educação e Desporto 17 uai UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: vt Reserva de Contingência 39.901 Secretaria de Estado da Educação e Desporto 17.101 ai v FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 12.361.080 a
 
-Reserva de Contingência 9999 Fortalecimento da Alimentação Escolar - Ensino Fundamental 2534
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Fortalecimento da Alimentação Escolar - Ensino Fundamental 2534
 
-5.9.99.99 1.500 0000 15.000.000,00 3.3.90.30 1.500 0000 15.000.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.9.99.99 1.500 0000 15.000.000,00 3.3.90.30 1.500 0000 15.000.000,00
 
 TOTAL 15.000.000,00 TOTAL 15.000.000,00
 
@@ -6449,13 +6511,11 @@ META: .Aquisição de Kits para merenda escolar objetivando atender a rede estad
 
 Justificativa: Disponibilizar recursos visando a melhoria da oferta dos serviços de educação prestados à população do Governo do Estado de Roraima, através de Emenda .Parlamentar Coletiva
 
-DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM
+Assinado digitalmente por FRANCISCO
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 287
-
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 287 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
@@ -6465,9 +6525,9 @@ TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) A
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 08.812.085
 
-Reserva de Contingência 9999 Mais Esporte - Mais Cidadania 2470
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Mais Esporte - Mais Cidadania 2470
 
-5.9.99.99 1.500 0000 10.000.000,00 3.3.90.39 1.500 0000 10.000.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.9.99.99 1.500 0000 10.000.000,00 3.3.90.39 1.500 0000 10.000.000,00
 
 TOTAL 10.000.000,00 TOTAL 10.000.000,00
 
@@ -6475,23 +6535,21 @@ META: Contratação de empresa especializada na prestação de serviços de curs
 
 Justificativa: Garantir recursos para a Secretaria de Estado do Trabalho e Bem - Estar Social, visando fortalecer o projeto vida ativa - atividades esportivas destinadas às pessoas em .situação de vulnerabilidade social,, através de Emenda Parlamentar Coletiva
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 288
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 288 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 269
 
-TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( ) S( M A g d o u CANCELAMENTO SUPLEMENTAÇÃO dil b p X usrti e)tfi ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO s vi ÓRGÃO: ÓRGÃO: ns c at Reserva de Contingência 39 Secretaria de Estado da Gestão Estratégica e Administração 15 uai vt
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( ) S( M A g d o u CANCELAMENTO SUPLEMENTAÇÃO dil b p X usrti e)tfi ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO s vi ÓRGÃO: ÓRGÃO: ns c at Reserva de Contingência 39 Secretaria de Estado da Gestão Estratégica e Administração 15 uai vt UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: ai Reserva de Contingência 39.901 Secretaria de Estado da Gestão Estratégica e Administração 15.101 v a FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 04.122.010
 
-ai Reserva de Contingência 39.901 Secretaria de Estado da Gestão Estratégica e Administração 15.101 v a FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 04.122.010
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Ações de Informática da SEGAD 4508
 
-Reserva de Contingência 9999 Ações de Informática da SEGAD 4508
-
-5.9.99.99 1.500 0000 1.000.000,00 3.3.90.40 1.500 0000 1.000.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.9.99.99 1.500 0000 1.000.000,00 3.3.90.40 1.500 0000 1.000.000,00
 
 TOTAL 1.000.000,00 TOTAL 1.000.000,00
 
@@ -6499,25 +6557,21 @@ META: Atendimento das necessidades de digitalização de acervos documentais da 
 
 Justificativa: .Disponibilizar recursos objetivando a continuidade dos serviços de digitalização do acervo documental da SEGAD, através de Emenda Parlamentar Coletiva
 
-DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM
+Assinado digitalmente por FRANCISCO
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 289
-
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 289 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 270
 
-TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( ) S( M A g d o u CANCELAMENTO SUPLEMENTAÇÃO dil b p X usrti e)tfi ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO vi s ÓRGÃO: ÓRGÃO: nc s at Reserva de Contingência 39 Secretaria de Estado da Educação e Desporto 17 uai vt
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( ) S( M A g d o u CANCELAMENTO SUPLEMENTAÇÃO dil b p X usrti e)tfi ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO vi s ÓRGÃO: ÓRGÃO: nc s at Reserva de Contingência 39 Secretaria de Estado da Educação e Desporto 17 uai vt UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: ai Reserva de Contingência 39.901 Secretaria de Estado da Educação e Desporto 17.101 v a FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 12.361.080
 
-ai Reserva de Contingência 39.901 Secretaria de Estado da Educação e Desporto 17.101 v a FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 12.361.080
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Manutenção e Fortalecimento do Ensino Fundamental 2194
 
-Reserva de Contingência 9999 Manutenção e Fortalecimento do Ensino Fundamental 2194
-
-5.9.99.99 1.500 0000 1.000.000,00 3.3.90.39 1.500 0000 1.000.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.9.99.99 1.500 0000 1.000.000,00 3.3.90.39 1.500 0000 1.000.000,00
 
 TOTAL 1.000.000,00 TOTAL 1.000.000,00
 
@@ -6525,23 +6579,21 @@ META: .Garantir recursos para contribuir com os serviços de transporte escolar 
 
 Justificativa: Disponibilizar recursos objetivando garantir ao educando da zona rural do Município de Rorainópolis, o acesso à escola por meio do transporte escolar através de .Emenda Parlamentar Coletiva
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 290
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 290 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 271
 
-TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( ) S( M A u o d g CANCELAMENTO SUPLEMENTAÇÃO p b dil X usrti e)tfi ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO s vi ÓRGÃO: ÓRGÃO: ns c at Reserva de Contingência 39 Secretaria de Estado da Segurança Pública 19 uai vt
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( ) S( M A u o d g CANCELAMENTO SUPLEMENTAÇÃO p b dil X usrti e)tfi ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO s vi ÓRGÃO: ÓRGÃO: ns c at Reserva de Contingência 39 Secretaria de Estado da Segurança Pública 19 uai vt UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: ai Reserva de Contingência 39.901 Departamento Estadual de Trânsito 19.301 v a FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 06.122.010
 
-ai Reserva de Contingência 39.901 Departamento Estadual de Trânsito 19.301 v a FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 06.122.010
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Ações de Informática do DETRAN 4531
 
-Reserva de Contingência 9999 Ações de Informática do DETRAN 4531
-
-5.9.99.99 1.500 0000 2.000.000,00 3.3.90.40 1.500 0000 2.000.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.9.99.99 1.500 0000 2.000.000,00 3.3.90.40 1.500 0000 2.000.000,00
 
 TOTAL 2.000.000,00 TOTAL 2.000.000,00
 
@@ -6549,25 +6601,23 @@ META: Atender a despesa com a prestação de serviços de digitalização de doc
 
 Justificativa: Disponibilizar recursos para manter a disponibilização de acervo físico e digital dos documentos oficiais do Departamento Estadual de Trânsito do Estado de Roraima - .DETRAN/RR., através de Emenda Parlamentar Coletiva
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 291
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 291 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 272
 
-TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( ) S( M A d g u o CANCELAMENTO SUPLEMENTAÇÃO p b dil X usrti e)tfi ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO vi s ÓRGÃO: ÓRGÃO: nat c s uai Reserva de Contingência 39 Secretaria de Estado da Segurança Pública 19 vt ai
-
-v a Reserva de Contingência 39.901 Departamento Estadual de Trânsito 19.301
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( ) S( M A d g u o CANCELAMENTO SUPLEMENTAÇÃO p b dil X usrti e)tfi ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO vi s ÓRGÃO: ÓRGÃO: nat c s uai Reserva de Contingência 39 Secretaria de Estado da Segurança Pública 19 vt ai UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: v a Reserva de Contingência 39.901 Departamento Estadual de Trânsito 19.301
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 06.131.037
 
-Reserva de Contingência 9999 Educação Para o Trânsito 2288
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Educação Para o Trânsito 2288
 
-5.9.99.99 1.500 0000 1.000.000,00 3.3.90.40 1.500 0000 1.000.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.9.99.99 1.500 0000 1.000.000,00 3.3.90.40 1.500 0000 1.000.000,00
 
 TOTAL 1.000.000,00 TOTAL 1.000.000,00
 
@@ -6575,27 +6625,23 @@ META: Contratação de empresa para desenvolver aplicativo da CHN WEB para forma
 
 Justificativa: disponibilizar recursos para o desenvolvimento do aplicativo da CHN WEB para formação do Jovem Condutor, para atender as ações de Educação Para o Trânsito do .Departamento Estadual de Trânsito de Roraima – DETRAN/RR., através de Emenda Parlamentar Coletiva
 
-DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM
+Assinado digitalmente por FRANCISCO
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 292
-
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 292 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 273
 
-TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( ) S( M A u o d g CANCELAMENTO SUPLEMENTAÇÃO p b dil X usrti e)tfi ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO s vi ÓRGÃO: ÓRGÃO: nat s c uai Reserva de Contingência 39 Secretaria de Estado da Infra-estrutura 21 vt ai
-
-v Reserva de Contingência 39.901 Secretaria de Estado da Infra-estrutura 21.101 a
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( ) S( M A u o d g CANCELAMENTO SUPLEMENTAÇÃO p b dil X usrti e)tfi ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO s vi ÓRGÃO: ÓRGÃO: nat s c uai Reserva de Contingência 39 Secretaria de Estado da Infra-estrutura 21 vt ai UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: v Reserva de Contingência 39.901 Secretaria de Estado da Infra-estrutura 21.101 a
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 25.752.048
 
-Elaboração, Execução e Gestão de Projetos de Infraestrutura Reserva de Contingência 9999 3450 em Energia Elétrica
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Elaboração, Execução e Gestão de Projetos de Infraestrutura Reserva de Contingência 9999 3450 em Energia Elétrica
 
-5.9.99.99 1.500 0000 1.500.000,00 4.4.90.51 1.500 0000 1.500.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.9.99.99 1.500 0000 1.500.000,00 4.4.90.51 1.500 0000 1.500.000,00
 
 TOTAL 1.500.000,00 TOTAL 1.500.000,00
 
@@ -6603,11 +6649,11 @@ META: .Atender despesa com construção de rede elétrifica rural no município 
 
 Justificativa: .Disponibilizar recursos para atender obra de eletrificação rural para ampliação de redes das vicinais no município de Amajari, através de Emenda Parlamentar Coletiva
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 293
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 293 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
@@ -6619,7 +6665,7 @@ FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 26.782.075
 
 Reserva de Contingência 9999 Manutenção de Estradas Vicinais 2226
 
-5.9.99.99 1.500 0000 7.900.000,00 3.3.90.39 1.500 0000 7.900.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.9.99.99 1.500 0000 7.900.000,00 3.3.90.39 1.500 0000 7.900.000,00
 
 TOTAL 7.900.000,00 TOTAL 7.900.000,00
 
@@ -6627,13 +6673,11 @@ META: .Manutenção de estradas vicinais no Estado de Roraima
 
 Justificativa: Disponibilizar recursos objetivando a melhoria da trafegabilidade, bem como facilitar o escoamento da produção nos municípios do Estado de Roraima, através de .Emenda Parlamentar Coletiva
 
-DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM
+Assinado digitalmente por FRANCISCO
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 294
-
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 294 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
@@ -6641,9 +6685,9 @@ Emenda Nº 275
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( ) S( M A u o d g CANCELAMENTO SUPLEMENTAÇÃO p b dil X usrti ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO e)tfi s vi ÓRGÃO: ÓRGÃO: nc s at Reserva de Contingência 39 Secretaria de Estado da Agricultura, Desenvolvimento e Inovação 18 uai UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: vt Reserva de Contingência 39.901 Fundação Estadual do Meio Ambiente e Recursos Hídricos-FEMARH 18.201 ai v FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 18.541.082 a
 
-Reserva de Contingência 9999 Promoção da Educação Ambiental 2305
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Promoção da Educação Ambiental 2305
 
-5.9.99.99 1.500 0000 1.000.000,00 4.4.90.52 1.500 0000 1.000.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.9.99.99 1.500 0000 1.000.000,00 4.4.90.52 1.500 0000 1.000.000,00
 
 TOTAL 1.000.000,00 TOTAL 1.000.000,00
 
@@ -6651,11 +6695,11 @@ META: Aquisição de filtro de membrana oco robusto village, absoluto de 0,1 mí
 
 Justificativa: . Disponibilizar recursos objetivando atender as comunidades ribeirinhas e órgão de apoio da FEMARH-RR, através de Emenda Parlamentar Coletiva
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 295
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 295 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
@@ -6663,9 +6707,9 @@ Emenda Nº 276
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( ) S( M A g d o u CANCELAMENTO SUPLEMENTAÇÃO dil p b X usrti ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO e)tfi vi s ÓRGÃO: ÓRGÃO: nat c s Reserva de Contingência 39 Secretaria de Estado da Saúde 20 uai UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: vt Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601 ai v FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078 a
 
-Reserva de Contingência 9999 Assistência Especializada em Saúde 2174
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Assistência Especializada em Saúde 2174
 
-5.9.99.99 1.500 0000 1.800.000,00 3.3.50.41 1.500 0000 1.800.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.9.99.99 1.500 0000 1.800.000,00 3.3.50.41 1.500 0000 1.800.000,00
 
 TOTAL 1.800.000,00 TOTAL 1.800.000,00
 
@@ -6673,11 +6717,11 @@ META: Oferta de Cursos de capacitação e qualificação para os municípios na 
 
 Justificativa: Disponibilizar recursos objetivando qualificar mão de obra e fomentar a geração de emprego nas áreas da saúde no municípios do Estado de Roraima, através de .Emenda Parlamentar Coletiva
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 296
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 296 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
@@ -6685,9 +6729,9 @@ Emenda Nº 277
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( ) S( M A g d o u CANCELAMENTO SUPLEMENTAÇÃO dil b p X usrti ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO e)tfi vi s ÓRGÃO: ÓRGÃO: ns c at Reserva de Contingência 39 Secretaria de Estado da Cultura e Turismo 34 uai UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: vt Reserva de Contingência 39.901 Secretaria de Estado da Cultura e Turismo - SECULT 34.101 ai v FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 13.392.031 a
 
-Reserva de Contingência 9999 Fomento à Difusão Cultural 2425
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Fomento à Difusão Cultural 2425
 
-5.9.99.99 1.500 0000 1.000.000,00 3.3.90.39 1.500 0000 1.000.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.9.99.99 1.500 0000 1.000.000,00 3.3.90.39 1.500 0000 1.000.000,00
 
 TOTAL 1.000.000,00 TOTAL 1.000.000,00
 
@@ -6695,15 +6739,11 @@ META: Fomento à difusão cultural por meio de promoção de eventos no Estado d
 
 Justificativa: .Disponibilizar recursos objetivando dar suporte às atividades culturais no Estado de Roraima, através de Emenda Parlamentar Coletiva
 
-FRANCISCODOS SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
 
-DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM
+FRANCISCODOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
-
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 297
-
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 297 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
@@ -6711,9 +6751,9 @@ Emenda Nº 278
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( ) S( M A g d o u CANCELAMENTO SUPLEMENTAÇÃO dil b p X usrti ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO e)tfi vi s ÓRGÃO: ÓRGÃO: nat c s Reserva de Contingência 39 Secretaria de Estado do Trabalho e Bem Estar Social 23 uai UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: vt Reserva de Contingência 39.901 Fundo Estadual de Assistência Social 23.601 ai v FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 08.244.083 a
 
-Reserva de Contingência 9999 Fortalecimento da Proteção Social Básica 2297
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Fortalecimento da Proteção Social Básica 2297
 
-5.9.99.99 1.500 0000 500.000,00 3.3.50.41 1.500 0000 500.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.9.99.99 1.500 0000 500.000,00 3.3.50.41 1.500 0000 500.000,00
 
 TOTAL 500.000,00 TOTAL 500.000,00
 
@@ -6721,11 +6761,11 @@ META: .Atender despesas de custeio destinados à Associação Grupo de Visitas e
 
 Justificativa: Atender a Associação Grupo de Visitas e Ações Voluntárias de Roraima - Pirilampos, para a melhoria de seu funcionamento concernente à realização de suas atividades .finalísticas, através de Emenda Parlamentar Coletiva
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 298
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 298 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
@@ -6733,9 +6773,9 @@ Emenda Nº 279
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( ) S( M A g d o u CANCELAMENTO SUPLEMENTAÇÃO b p dil X usrti ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO e)tfi s vi ÓRGÃO: ÓRGÃO: nc s at Reserva de Contingência 39 Secretaria de Estado do Trabalho e Bem-Estar Social 23 uai UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: vt Reserva de Contingência 39.901 Secretaria de Estado do Trabalho e Bem-Estar Social 23.101 ai v FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 08.812.085 a
 
-Reserva de Contingência 9999 Mais Esporte - Mais Cidadania 2470
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Mais Esporte - Mais Cidadania 2470
 
-5.9.99.99 1.500 0000 1.000.000,00 3.3.50.41 1.500 0000 1.000.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.9.99.99 1.500 0000 1.000.000,00 3.3.50.41 1.500 0000 1.000.000,00
 
 TOTAL 1.000.000,00 TOTAL 1.000.000,00
 
@@ -6743,11 +6783,11 @@ META: Destinados recursos para a realização da Copa Kids de Jiu-Jitsu 2025 rea
 
 Justificativa: .Disponibilizar recursos objetivando a promover a difusão de programas para incentivo da prática de esporte , através de Emenda Parlamentar Coletiva
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 299
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 299 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
@@ -6755,9 +6795,9 @@ Emenda Nº 280
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( ) S( M A g d o u CANCELAMENTO SUPLEMENTAÇÃO p b dil X usrti ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO e)tfi s vi ÓRGÃO: ÓRGÃO: ns c at Reserva de Contingência 39 Secretaria de Estado do Trabalho e Bem-Estar Social 23 uai UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: vt Reserva de Contingência 39.901 Fundo Estadual de Assistência Social 23.601 ai v FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 08.244.083 a
 
-Reserva de Contingência 9999 Fortalecimento da Proteção Social Básica 2297
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Fortalecimento da Proteção Social Básica 2297
 
-5.9.99.99 1.500 0000 300.000,00 4.4.50.41 1.500 0000 300.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.9.99.99 1.500 0000 300.000,00 4.4.50.41 1.500 0000 300.000,00
 
 TOTAL 300.000,00 TOTAL 300.000,00
 
@@ -6765,13 +6805,11 @@ META: Aquisição de 01(um) micro-ônibus para o Centro Terapêutico de Recupera
 
 Justificativa: Disponibilizar recursos objetivando para atender a demanda de locomoção para a realização das atividades do Centro Terapêutico de Recuperação e Inserção Social da .Pessoa com Dependência Química - Recanto de Davi, através de Emenda Parlamentar Coletiva
 
-DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM
+Assinado digitalmente por FRANCISCO
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 300
-
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 300 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
@@ -6779,9 +6817,9 @@ Emenda Nº 281
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( ) S( M A u g d o CANCELAMENTO SUPLEMENTAÇÃO VETADA dil b p X usrti ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO e)tfi vi s ÓRGÃO: ÓRGÃO: ns c at Secretaria de Estado da Fazenda 22 Secretaria de Estado da Infra-estrutura 21 uai UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: vt Operações Especiais 22.102 Secretaria de Estado da Infra-estrutura 21.101 ai v FUNCIONAL / PROGRAMÁTICA: 28.843.061 FUNCIONAL / PROGRAMÁTICA: 26.782.075 a
 
-Amortização de Encargos de Financiamento da Dívida 2073 Construção de Obras de Artes Especiais 3341 Interna
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Amortização de Encargos de Financiamento da Dívida 2073 Construção de Obras de Artes Especiais 3341 Interna
 
-3.2.90.21 1.500 0000 1.500.000,00 4.4.90.51 1.500 0000 1.500.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 3.2.90.21 1.500 0000 1.500.000,00 4.4.90.51 1.500 0000 1.500.000,00
 
 TOTAL 1.500.000,00 TOTAL 1.500.000,00
 
@@ -6789,23 +6827,21 @@ META: .Construção de ponte de madeira no Rio Acari no município de Amajarí
 
 Justificativa: .Suplementação de recursos para garantir a melhoria da trafegabilidade, bem como facilitar o escoamento da produção, através de Emenda Parlamentar Coletiva
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 301
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 301 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 282
 
-TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( ) S( M A u o d g CANCELAMENTO SUPLEMENTAÇÃO p b dil X usrti e)tfi
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( ) S( M A u o d g CANCELAMENTO SUPLEMENTAÇÃO p b dil X usrti e)tfi ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO vi s ÓRGÃO: ÓRGÃO: nat c s Reserva de Contingência 39 Secretaria de Estado da Cultura e Turismo 34 uai vt UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: ai Reserva de Contingência 39.901 Secretaria de Estado da Cultura e Turismo - SECULT 34.101 v a FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 13.392.031
 
-vi s ÓRGÃO: ÓRGÃO: nat c s Reserva de Contingência 39 Secretaria de Estado da Cultura e Turismo 34 uai vt UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: ai Reserva de Contingência 39.901 Secretaria de Estado da Cultura e Turismo - SECULT 34.101 v a FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 13.392.031
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Fomento à Difusão Cultural 2425
 
-Reserva de Contingência 9999 Fomento à Difusão Cultural 2425
-
-5.9.99.99 1.500 0000 7.000.000,00 3.3.90.39 1.500 0000 7.000.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.9.99.99 1.500 0000 7.000.000,00 3.3.90.39 1.500 0000 7.000.000,00
 
 TOTAL 7.000.000,00 TOTAL 7.000.000,00
 
@@ -6813,23 +6849,21 @@ META: Fomento à difusão cultural por meio de promoção de eventos no Estado d
 
 Justificativa: .Disponibilizar recursos objetivando dar suporte às atividades culturais no Estado de Roraima, através de Emenda Parlamentar Coletiva
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 302
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 302 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 283
 
-TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( ) S( M A g d o u CANCELAMENTO SUPLEMENTAÇÃO dil b p X usrti e)tfi
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( ) S( M A g d o u CANCELAMENTO SUPLEMENTAÇÃO dil b p X usrti e)tfi ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO s vi ÓRGÃO: ÓRGÃO: nat c s Reserva de Contingência 39 Secretaria de Estado da Infra-estrutura 21 uai vt UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: ai Reserva de Contingência 39.901 Secretaria de Estado da Infra-estrutura 21.101 v a FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 26.782.075
 
-s vi ÓRGÃO: ÓRGÃO: nat c s Reserva de Contingência 39 Secretaria de Estado da Infra-estrutura 21 uai vt UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: ai Reserva de Contingência 39.901 Secretaria de Estado da Infra-estrutura 21.101 v a FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 26.782.075
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Manutenção de Obras de Artes Especiais 2227
 
-Reserva de Contingência 9999 Manutenção de Obras de Artes Especiais 2227
-
-5.9.99.99 1.500 0000 3.000.000,00 3.3.90.39 1.500 0000 3.000.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.9.99.99 1.500 0000 3.000.000,00 3.3.90.39 1.500 0000 3.000.000,00
 
 TOTAL 3.000.000,00 TOTAL 3.000.000,00
 
@@ -6837,25 +6871,21 @@ META: Manutenção de pontes no Estado de Roraima.
 
 Justificativa: .Suplementação de recursos para garantir a melhoria da trafegabilidade, bem como facilitar o escoamento da produção, através de Emenda Parlamentar Coletiva
 
-DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM
+Assinado digitalmente por FRANCISCO
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 303
-
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 303 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 284
 
-TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( ) S( M A g d o u
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( ) S( M A g d o u CANCELAMENTO SUPLEMENTAÇÃO VETADA dil b p X usrti e)tfi ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO vi s ÓRGÃO: ÓRGÃO: nat c s Secretaria de Estado da Infra-estrutura 21 Secretaria de Estado da Infra-estrutura 21 uai vt UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: ai Secretaria de Estado da Infra-estrutura 21.101 Secretaria de Estado da Infra-estrutura 21.101 v a FUNCIONAL / PROGRAMÁTICA: 26.782.075 FUNCIONAL / PROGRAMÁTICA: 25.752.048
 
-VETADA dil b p X usrti e)tfi ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO vi s ÓRGÃO: ÓRGÃO: nat c s Secretaria de Estado da Infra-estrutura 21 Secretaria de Estado da Infra-estrutura 21 uai vt UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: ai Secretaria de Estado da Infra-estrutura 21.101 Secretaria de Estado da Infra-estrutura 21.101 v a FUNCIONAL / PROGRAMÁTICA: 26.782.075 FUNCIONAL / PROGRAMÁTICA: 25.752.048
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Elaboração, Execução e Gestão de Projetos de Infraestrutura Pavimentação de Rodovias Federais 2222 3450 em Energia Elétrica
 
-Elaboração, Execução e Gestão de Projetos de Infraestrutura Pavimentação de Rodovias Federais 2222 3450 em Energia Elétrica
-
-4.4.90.51 1.500 0000 897.450,00 4.4.90.51 1.500 0000 897.450,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 4.4.90.51 1.500 0000 897.450,00 4.4.90.51 1.500 0000 897.450,00
 
 TOTAL 897.450,00 TOTAL 897.450,00
 
@@ -6863,11 +6893,11 @@ META: Atender despesa de reequilíbrio financeiro, reajuste financeiro e aditivo
 
 Justificativa: Disponibilizar recursos para atender obra de eletrificação rural para ampliação de redes das vicinais no município de São Luiz do Anauá-RR , através de .Emenda Parlamentar Coletiva
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 304
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 304 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
@@ -6875,9 +6905,9 @@ Emenda Nº 285
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( ) S( M A g d o u CANCELAMENTO SUPLEMENTAÇÃO VETADA dil b p X usrti e)tfi ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO vi s ÓRGÃO: ÓRGÃO: nat c s Secretaria de Estado da Infra-estrutura 21 Secretaria de Estado da Infra-estrutura 21 uai vt UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: ai Secretaria de Estado da Infra-estrutura 21.101 Secretaria de Estado da Infra-estrutura 21.101 v a FUNCIONAL / PROGRAMÁTICA: 26.782.075 FUNCIONAL / PROGRAMÁTICA: 25.752.048
 
-Elaboração, Execução e Gestão de Projetos de Infraestrutura Pavimentação de Rodovias Federais 2222 3450 em Energia Elétrica
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Elaboração, Execução e Gestão de Projetos de Infraestrutura Pavimentação de Rodovias Federais 2222 3450 em Energia Elétrica
 
-4.4.90.51 1.500 0000 2.102.550,00 4.4.90.51 1.500 0000 2.102.550,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 4.4.90.51 1.500 0000 2.102.550,00 4.4.90.51 1.500 0000 2.102.550,00
 
 TOTAL 2.102.550,00 TOTAL 2.102.550,00
 
@@ -6885,11 +6915,11 @@ META: Atender despesa de reequilíbrio financeiro e reajuste financeiro Eletrifi
 
 Justificativa: .Disponibilizar recursos para atender obra de eletrificação rural para ampliação de redes das vicinais no município de Iracema, através de Emenda Parlamentar Coletiva
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 305
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 305 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
@@ -6899,7 +6929,7 @@ TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) A
 
 Pavimentação de Rodovias Federais 2222 Construção de Obras de Artes Especiais 3341
 
-4.4.90.51 1.500 0000 2.000.000,00 4.4.90.51 1.500 0000 2.000.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 4.4.90.51 1.500 0000 2.000.000,00 4.4.90.51 1.500 0000 2.000.000,00
 
 TOTAL 2.000.000,00 TOTAL 2.000.000,00
 
@@ -6907,11 +6937,11 @@ META: Atender despesa com reequilíbrio financeiro referente aos serviços de El
 
 Justificativa: Disponibilizar recursos para atender obra de eletrificação rural para ampliação de redes das vicinais nos municípios de Alto Alegre e Bonfim, através de Emenda .Parlamentar Coletiva
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 306
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 306 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
@@ -6921,7 +6951,7 @@ TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) A
 
 Reserva de Contingência 9999 Construção de Obras de Artes Especiais 3341
 
-5.9.99.99 1.500 0000 500.000,00 4.4.90.51 1.500 0000 500.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.9.99.99 1.500 0000 500.000,00 4.4.90.51 1.500 0000 500.000,00
 
 TOTAL 500.000,00 TOTAL 500.000,00
 
@@ -6929,11 +6959,11 @@ META: Atender despesa com reequilíbrio financeiro referente aos serviços de El
 
 Justificativa: Disponibilizar recursos para atender obra de eletrificação rural para ampliação de redes das vicinais nos municípios de Alto Alegre e Bonfim, através de Emenda .Parlamentar Coletiva
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 307
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 307 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
@@ -6943,7 +6973,7 @@ TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) A
 
 Reserva de Contingência 9999 Manutenção de Obras de Artes Especiais 2227
 
-5.9.99.99 1.500 0000 2.881.500,00 3.3.90.39 1.500 0000 2.881.500,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.9.99.99 1.500 0000 2.881.500,00 3.3.90.39 1.500 0000 2.881.500,00
 
 TOTAL 2.881.500,00 TOTAL 2.881.500,00
 
@@ -6951,11 +6981,11 @@ META: Reajuste financeiro de serviços de Manutenção de Pontes de madeira em r
 
 Justificativa: .Suplementação de recursos para garantir a melhoria da trafegabilidade, bem como facilitar o escoamento da produção, através de Emenda Parlamentar Coletiva
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 308
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 308 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
@@ -6965,7 +6995,7 @@ TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) A
 
 Reserva de Contingência 9999 Manutenção de Obras de Artes Especiais 2227
 
-5.9.99.99 1.500 0000 660.000,00 3.3.90.39 1.500 0000 660.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.9.99.99 1.500 0000 660.000,00 3.3.90.39 1.500 0000 660.000,00
 
 TOTAL 660.000,00 TOTAL 660.000,00
 
@@ -6973,11 +7003,11 @@ META: Reajuste financeiro referente aos serviços de Manutenção de Pontes de m
 
 Justificativa: .Suplementação de recursos para garantir a melhoria da trafegabilidade, bem como facilitar o escoamento da produção, através de Emenda Parlamentar Coletiva
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 309
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 309 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
@@ -6987,7 +7017,7 @@ TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) A
 
 Reserva de Contingência 9999 Manutenção de Obras de Artes Especiais 2227
 
-5.9.99.99 1.500 0000 958.500,00 3.3.90.39 1.500 0000 958.500,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.9.99.99 1.500 0000 958.500,00 3.3.90.39 1.500 0000 958.500,00
 
 TOTAL 958.500,00 TOTAL 958.500,00
 
@@ -6995,11 +7025,11 @@ META: Manutenção de Pontes de madeira em rodovias vicinais no Estado de Roraim
 
 Justificativa: .Suplementação de recursos para garantir a melhoria da trafegabilidade, bem como facilitar o escoamento da produção, através de Emenda Parlamentar Coletiva
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 310
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 310 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
@@ -7007,9 +7037,9 @@ Emenda Nº 291
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( ) S( M A g d o u CANCELAMENTO SUPLEMENTAÇÃO dil b p X usrti e)tfi ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO vi s ÓRGÃO: ÓRGÃO: nat c s Reserva de Contingência 39 Secretaria de Estado da Infra-estrutura 21 uai vt UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: ai Reserva de Contingência 39.901 Secretaria de Estado da Infra-estrutura 21.101 v a FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 17.512.049
 
-Execução e Gestão de Projetos de Infraestrutura em Reserva de Contingência 9999 3452 Saneamento Básico
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Execução e Gestão de Projetos de Infraestrutura em Reserva de Contingência 9999 3452 Saneamento Básico
 
-5.9.99.99 1.500 0000 5.000.000,00 4.4.90.51 1.500 0000 5.000.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.9.99.99 1.500 0000 5.000.000,00 4.4.90.51 1.500 0000 5.000.000,00
 
 TOTAL 5.000.000,00 TOTAL 5.000.000,00
 
@@ -7017,11 +7047,11 @@ META: .Contratação de empresa para a Elaboração de Projetos de Engenharia pa
 
 Justificativa: Disponibilizar recursos objetivando contribuir para o correto direcionamento dos resíduos sólidos gerados pelos municípios do Pacaraima e Amajari, através de Emenda .Parlamentar Coletiva
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 311
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 311 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
@@ -7029,9 +7059,9 @@ Emenda Nº 292
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( ) S( M A u o d g CANCELAMENTO SUPLEMENTAÇÃO dil b p X usrti e)tfi ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO vi s ÓRGÃO: ÓRGÃO: nat c s Reserva de Contingência 39 Secretaria de Estado da Infra-estrutura 21 uai vt UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: ai Reserva de Contingência 39.901 Secretaria de Estado da Infra-estrutura 21.101 v a FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 15.451.043
 
-Reserva de Contingência 9999 Obras de Infraestrutura Urbanística 3536
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Obras de Infraestrutura Urbanística 3536
 
-5.9.99.99 1.500 0000 5.000.000,00 3.3.90.39 1.500 0000 5.000.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.9.99.99 1.500 0000 5.000.000,00 3.3.90.39 1.500 0000 5.000.000,00
 
 TOTAL 5.000.000,00 TOTAL 5.000.000,00
 
@@ -7039,27 +7069,25 @@ META: .Contratação de empresa especializada para executar os serviços de reca
 
 Justificativa: Disponibilizar recursos objetivando garantir recursos para pavimentação asfáltica de vias pública, melhorando a qualidade de vida, promovendo o desenvolvimento .econômico, beneficiando diretamente a mobilidade nos municípios do Estado., através de Emenda Parlamentar Coletiva
 
-DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM
+Assinado digitalmente por FRANCISCO
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 312
-
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 312 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 293
 
-Reserva de Contingência 39 Secretaria de Estado da Educação e Desporto 17
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado da Educação e Desporto 17.101
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Educação e Desporto 17 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado da Educação e Desporto 17.101
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 12.361.080
 
-Reserva de Contingência 9999 Manutenção e Fortalecimento do Ensino Fundamental 2194
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Manutenção e Fortalecimento do Ensino Fundamental 2194
 
-5.9.99.99 1.500 0000 5.000.000,00 3.3.90.32 1.500 0000 5.000.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.9.99.99 1.500 0000 5.000.000,00 3.3.90.32 1.500 0000 5.000.000,00
 
 TOTAL 5.000.000,00 TOTAL 5.000.000,00
 
@@ -7067,27 +7095,25 @@ META: Aquisição de livros didáticos para atender às unidades educacionais de
 
 Justificativa: Contribuir para o desenvolvimento do ensino e da aprendizagem de forma contextualizada aos alunos do ensino fundamental da rede estadual, através de Emenda .Parlamentar Coletiva
 
-DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM
+Assinado digitalmente por FRANCISCO
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 313
-
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 313 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 294
 
-Reserva de Contingência 39 Secretaria de Estado da Segurança Pública 19
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Departamento Estadual de Trânsito de Roraima 19.301
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Segurança Pública 19 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Departamento Estadual de Trânsito de Roraima 19.301
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 06.122.10
 
-Reserva de Contingência 9999 Manutenção de Serviços Administrativos Gerais do DETRAN 4331
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Manutenção de Serviços Administrativos Gerais do DETRAN 4331
 
-5.9.99.99 1.500 0000 3.000.000,00 3.3.90.39 1.500 0000 3.000.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.9.99.99 1.500 0000 3.000.000,00 3.3.90.39 1.500 0000 3.000.000,00
 
 TOTAL 3.000.000,00 TOTAL 3.000.000,00
 
@@ -7095,27 +7121,25 @@ META: Disponibilizar recursos objetivando a contratação de empresa especializa
 
 Justificativa: .Contratação de Empresa especializada para prestação de serviços atender as necessidades do DETRAN/RR, através de Emenda Parlamentar Coletiva
 
-DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM
+Assinado digitalmente por FRANCISCO
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 314
-
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 314 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 295
 
-Reserva de Contingência 39 Secretaria de Estado da Cultura e Turismo 34
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado da Cultura e Turismo - SECULT 34.101
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Cultura e Turismo 34 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado da Cultura e Turismo - SECULT 34.101
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 13.392.031
 
-Reserva de Contingência 9999 Fomento à Difusão Cultural 2425
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Fomento à Difusão Cultural 2425
 
-5.9.99.99 1.500 0000 2.000.000,00 3.3.90.39 1.500 0000 2.000.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.9.99.99 1.500 0000 2.000.000,00 3.3.90.39 1.500 0000 2.000.000,00
 
 TOTAL 2.000.000,00 TOTAL 2.000.000,00
 
@@ -7123,27 +7147,25 @@ META: Fomento à difusão cultural por meio de promoção de eventos no Estado d
 
 Justificativa: .Disponibilizar recursos objetivando dar suporte às atividades culturais no Estado de Roraima, através de Emenda Parlamentar Coletiva
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 315
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 315 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 296
 
-CANCELAMENTO SUPLEMENTAÇÃO VETADA
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Secretaria de Estado da Infraestrutura 21 Secretaria de Estado da Cultura e Turismo 34
-
-Secretaria de Estado da Infraestrutura 21.101 Secretaria de Estado da Cultura e Turismo - SECULT 34.101
+CANCELAMENTO SUPLEMENTAÇÃO VETADA ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Secretaria de Estado da Infraestrutura 21 Secretaria de Estado da Cultura e Turismo 34 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da Infraestrutura 21.101 Secretaria de Estado da Cultura e Turismo - SECULT 34.101
 
 FUNCIONAL / PROGRAMÁTICA: 26.782.075 FUNCIONAL / PROGRAMÁTICA: 13.392.031
 
-Pavimentação de Rodovias Federais 2222 Fomento à Difusão Cultural 2425
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Pavimentação de Rodovias Federais 2222 Fomento à Difusão Cultural 2425
 
-4.4.90.51 1.500 0000 2.000.000,00 3.3.90.39 1.500 0000 2.000.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 4.4.90.51 1.500 0000 2.000.000,00 3.3.90.39 1.500 0000 2.000.000,00
 
 TOTAL 2.000.000,00 TOTAL 2.000.000,00
 
@@ -7151,25 +7173,25 @@ META: Fomento à difusão cultural por meio de promoção de eventos no Estado d
 
 Justificativa: .Disponibilizar recursos objetivando dar suporte às atividades culturais no Estado de Roraima, através de Emenda Parlamentar Coletiva
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 316
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 316 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 297
 
-Reserva de Contingência 39 Secretaria de Estado da Infra-estrutura 21
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado da Infra-estrutura 21.101
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Infra-estrutura 21 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado da Infra-estrutura 21.101
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 26.782.075
 
-Reserva de Contingência 9999 Manutenção de Estradas Vicinais 2226
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Manutenção de Estradas Vicinais 2226
 
-5.9.99.99 1.500 0000 7.000.000,00 3.3.90.39 1.500 0000 7.000.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.9.99.99 1.500 0000 7.000.000,00 3.3.90.39 1.500 0000 7.000.000,00
 
 TOTAL 7.000.000,00 TOTAL 7.000.000,00
 
@@ -7177,25 +7199,25 @@ META: .Recuperação de estradas vicinais no Estado de Roraima
 
 Justificativa: Disponibilizar recursos objetivando a melhoria da trafegabilidade, bem como facilitar o escoamento da produção nos municípios do Estado de Roraima, através de .Emenda Parlamentar Coletiva
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 317
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 317 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 298
 
-Reserva de Contingência 39 Secretaria de Estado de Infra-estrutura 21
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado de Infra-estrutura 21.101
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado de Infra-estrutura 21 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado de Infra-estrutura 21.101
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 26.782.075
 
-Reserva de Contingência 9999 Obras de Infraestrutura Urbanística 3536
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Obras de Infraestrutura Urbanística 3536
 
-5.9.99.99 1.500 0000 3.000.000,00 3.3.90.39 1.500 0000 3.000.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.9.99.99 1.500 0000 3.000.000,00 3.3.90.39 1.500 0000 3.000.000,00
 
 TOTAL 3.000.000,00 TOTAL 3.000.000,00
 
@@ -7203,27 +7225,25 @@ META: .Contratação de empresa para serviço de limpeza urbana no município de
 
 Justificativa: .Disponibilizar recursos objetivando a melhor qualidade de vida dos moradores da sede do município de C a r a c a r a í , através de Emenda Parlamentar Coletiva
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 318
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 318 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 299
 
-CANCELAMENTO SUPLEMENTAÇÃO VETADA
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Secretaria de Estado da Justiça e Cidadania 26 Secretaria de Estado da Justiça e Cidadania 26
-
-Secretaria de Estado da Justiça e Cidadania 26.101 Secretaria de Estado da Justiça e Cidadania 26.101
+CANCELAMENTO SUPLEMENTAÇÃO VETADA ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Secretaria de Estado da Justiça e Cidadania 26 Secretaria de Estado da Justiça e Cidadania 26 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da Justiça e Cidadania 26.101 Secretaria de Estado da Justiça e Cidadania 26.101
 
 FUNCIONAL / PROGRAMÁTICA: 14.421.036 FUNCIONAL / PROGRAMÁTICA: 14.122.010
 
-Manutenção do Sistema de Prisional 2123 Manutenção de Serviços Administrativos Gerais da SEJUC 4329
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Manutenção do Sistema de Prisional 2123 Manutenção de Serviços Administrativos Gerais da SEJUC 4329
 
-3.3.90.39 1.500 0000 3.695.000,00 3.3.90.19 1.500 0000 3.695.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 3.3.90.39 1.500 0000 3.695.000,00 3.3.90.19 1.500 0000 3.695.000,00
 
 TOTAL 3.695.000,00 TOTAL 3.695.000,00
 
@@ -7231,25 +7251,25 @@ META: .Reforço de dotação ao orçamento da Secretaria de Estado da Justiça e
 
 Justificativa: Disponibilizar recursos para atender despesas de atividades administrativas da Secretaria de Estado da Justiça e Cidadania, visando contribuir com o pleno .funcionamento de suas atividades finalísticas, através de Emenda Parlamentar Coletiva
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 319
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 319 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 300
 
-Reserva de Contingência 39 Secretaria de Estado da Infra-estrutura 21
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado da Infra-estrutura 21.101
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Infra-estrutura 21 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado da Infra-estrutura 21.101
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 26.782.075
 
-Reserva de Contingência 9999 Construção de Estradas Vicinais 3340
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Construção de Estradas Vicinais 3340
 
-5.9.99.99 1.500 0000 4.000.000,00 4.4.90.51 1.500 0000 4.000.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.9.99.99 1.500 0000 4.000.000,00 4.4.90.51 1.500 0000 4.000.000,00
 
 TOTAL 4.000.000,00 TOTAL 4.000.000,00
 
@@ -7257,27 +7277,25 @@ META: .Abertura de estrada vicinal Itã no município de Caracaraí
 
 Justificativa: .Suplementação de recursos para garantir a melhoria da trafegabilidade, bem como facilitar o escoamento da produção, através de Emenda Parlamentar Coletiva
 
-DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM
+Assinado digitalmente por FRANCISCO
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 320
-
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 320 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 301
 
-Reserva de Contingência 39 Secretaria de Estado de Infra-estrutura 21
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado da Infra-Estrutura 21.101
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado de Infra-estrutura 21 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado da Infra-Estrutura 21.101
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 04.451.043
 
-Reserva de Contingência 9999 Construção de Prédios Públicos 3467
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Construção de Prédios Públicos 3467
 
-5.9.99.99 1.500 0000 4.000.000,00 4.4.90.51 1.500 0000 4.000.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.9.99.99 1.500 0000 4.000.000,00 4.4.90.51 1.500 0000 4.000.000,00
 
 TOTAL 4.000.000,00 TOTAL 4.000.000,00
 
@@ -7285,25 +7303,25 @@ META: .Construção de prédio no Estado de Roraima
 
 Justificativa: .Disponibilizar recursos com a finalidade de construção de prédio no Estado de Roraima, através de Emenda Parlamentar Coletiva
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 321
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 321 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 302
 
-Reserva de Contingência 39 Secretaria de Estado da Cultura e Turismo 34
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado da Cultura 34.101
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Cultura e Turismo 34 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado da Cultura 34.101
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 13.122.010
 
-Reserva de Contingência 9999 Manutenção de Serviços Administrativos Gerais da SECULT 4359
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Manutenção de Serviços Administrativos Gerais da SECULT 4359
 
-5.9.99.99 1.500 0000 1.000.000,00 3.3.90.37 1.500 0000 1.000.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.9.99.99 1.500 0000 1.000.000,00 3.3.90.37 1.500 0000 1.000.000,00
 
 TOTAL 1.000.000,00 TOTAL 1.000.000,00
 
@@ -7311,23 +7329,23 @@ META: .Contratação de empresa para prestação de serviços de auxiliar de lim
 
 Justificativa: Disponibilizar recursos objetivando manter o contínuo funcionamento das atividades da Secretaria de Estado da Cultura e Turismo - SECULT, através de Emenda .Parlamentar Coletiva
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 322
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 322 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 303
 
-Reserva de Contingência 39 Secretaria de Estado da Agricultura, Desenvolvimento 18
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Secretaria de Estado da Agricultura, Desenvolvimento e Reserva de Contingência 39.901 18.101 Inovação - SEADI FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 20.122.010
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Agricultura, Desenvolvimento 18 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da Agricultura, Desenvolvimento e Reserva de Contingência 39.901 18.101 Inovação - SEADI FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 20.122.010
 
-Reserva de Contingência 9999 Manutenção de Serviços Administrativos Gerais da SEADI 4312
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Manutenção de Serviços Administrativos Gerais da SEADI 4312
 
-5.9.99.99 1.500 0000 1.000.000,00 3.3.90.37 1.500 0000 1.000.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.9.99.99 1.500 0000 1.000.000,00 3.3.90.37 1.500 0000 1.000.000,00
 
 TOTAL 1.000.000,00 TOTAL 1.000.000,00
 
@@ -7335,25 +7353,25 @@ META: Contratação de empresa para prestação de serviços de auxiliar de limp
 
 Justificativa: Disponibilizar recursos objetivando manter o contínuo funcionamento das atividades da Secretaria de Estado da Agricultura, Desenvolvimento e Inovação - SEADI/RR, .através de Emenda Parlamentar Coletiva
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 323
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 323 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 304
 
-Reserva de Contingência 39 Secretaria de Estado da Segurança Pública 19
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Departamento Estadual de Trânsito de Roraima 19.301
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Segurança Pública 19 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Departamento Estadual de Trânsito de Roraima 19.301
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 06.131.037
 
-Reserva de Contingência 9999 Educação Para o Trânsito 2288
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Educação Para o Trânsito 2288
 
-5.9.99.99 1.500 0000 1.400.000,00 3.3.90.39 1.500 0000 1.400.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.9.99.99 1.500 0000 1.400.000,00 3.3.90.39 1.500 0000 1.400.000,00
 
 TOTAL 1.400.000,00 TOTAL 1.400.000,00
 
@@ -7361,51 +7379,49 @@ META: Contratação de empresa para a prestação de serviços no fornecimento d
 
 Justificativa: Disponibilizar recursos objetivando para atender as ações desenvolvidas pelo Departamento Estadual de Trânsito de Roraima- DETRAN/RR, através de Emenda , Parlamentar Coletiva
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 324
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 324 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 305
 
-Reserva de Contingência 39 Secretaria de Estado da Segurança Pública 19
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Departamento Estadual de Trânsito 19.301
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Segurança Pública 19 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Departamento Estadual de Trânsito 19.301
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 06.122.010
 
-Reserva de Contingência 9999 Manutenção de Serviços Administrativos Gerais do DETRAN 4331
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Manutenção de Serviços Administrativos Gerais do DETRAN 4331
 
-5.9.99.99 1.500 0000 2.400.000,00 3.3.90.39 1.500 0000 2.400.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.9.99.99 1.500 0000 2.400.000,00 3.3.90.39 1.500 0000 2.400.000,00
 
 TOTAL 2.400.000,00 TOTAL 2.400.000,00
 
 META:Contratação de serviço de tele atendimento receptivo para operação e gestão de Call Center para atender ao DETRAN-RR
 
-Justificativa: Disponibilizar recursos objetivando para atender as ações desenvolvidas pelo Departamento Estadual de Trânsito de Roraima- DETRAN/RR, através de Emenda .Parlamentar Coletiva
+Justificativa: Disponibilizar recursos objetivando para atender as ações desenvolvidas pelo Departamento Estadual de Trânsito de Roraima- DETRAN/RR, através de Emenda .Parlamentar Coletiva Assinado digitalmente por FRANCISCO
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 325
-
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 325 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 306
 
-Reserva de Contingência 39 Secretaria de Estado da Segurança Pública 19
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Departamento Estadual de Trânsito de Roraima 19.301
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Segurança Pública 19 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Departamento Estadual de Trânsito de Roraima 19.301
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 06.122.010
 
-Reserva de Contingência 9999 Ações de Informática do DETRAN 4531
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Ações de Informática do DETRAN 4531
 
-5.9.99.99 1.500 0000 1.406.233,08 3.3.90.40 1.500 0000 1.406.233,08
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.9.99.99 1.500 0000 1.406.233,08 3.3.90.40 1.500 0000 1.406.233,08
 
 TOTAL 1.406.233,08 TOTAL 1.406.233,08
 
@@ -7415,25 +7431,25 @@ Lei Geral de Proteção de Dados (Lei nº 13.709/2018), de necessidade contínua
 
 Justificativa: Disponibilizar recursos objetivando dar mais segurança, integridade e confidencialidade nos dados informatizados do DETRAN/RR com o fornecimento de Solução para .Gestão, Monitoramento e Segurança do Órgão e demais Unidades que compõe a sua estrutura organizacional, através de Emenda Parlamentar Coletiva
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 326
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 326 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 307
 
-Reserva de Contingência 39 Secretaria de Estado da Cultura e Turismo 34
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado da Cultura e Turismo - SECULT 34.101
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Cultura e Turismo 34 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado da Cultura e Turismo - SECULT 34.101
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 13.392.031
 
-Reserva de Contingência 9999 Fomento à Difusão Cultural 2425
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Fomento à Difusão Cultural 2425
 
-5.9.99.99 1.500 0000 2.000.000,00 3.3.90.39 1.500 0000 2.000.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.9.99.99 1.500 0000 2.000.000,00 3.3.90.39 1.500 0000 2.000.000,00
 
 TOTAL 2.000.000,00 TOTAL 2.000.000,00
 
@@ -7441,25 +7457,25 @@ META: Fomento à difusão cultural por meio de promoção de eventos no estado d
 
 Justificativa: .Disponibilizar recursos objetivando dar suporte às atividades culturais no Estado de Roraima, através de Emenda Parlamentar Coletiva
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 327
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 327 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 308
 
-Reserva de Contingência 39 Secretaria de Estado da Educação e Desporto 17
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado da Educação e Desporto 17.101
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Educação e Desporto 17 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado da Educação e Desporto 17.101
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 12.361.080
 
-Reserva de Contingência 9999 Manutenção e Fortalecimento do Ensino Fundamental 2194
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Manutenção e Fortalecimento do Ensino Fundamental 2194
 
-5.9.99.99 1.500 0000 2.793.766,92 3.3.90.32 1.500 0000 2.793.766,92
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.9.99.99 1.500 0000 2.793.766,92 3.3.90.32 1.500 0000 2.793.766,92
 
 TOTAL 2.793.766,92 TOTAL 2.793.766,92
 
@@ -7467,51 +7483,47 @@ META: Aquisição de livros didáticos para atender às unidades educacionais de
 
 Justificativa: Contribuir para o desenvolvimento do ensino e da aprendizagem de forma contextualizada aos alunos do ensino fundamental da rede estadual, através de Emenda . .Parlamentar Coletiva
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 328
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 328 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 309
 
-CANCELAMENTO SUPLEMENTAÇÃO VETADA
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Secretaria de estado da Educação e Desporto 17 Secretaria de Estado da Educação e Desporto 17
+CANCELAMENTO SUPLEMENTAÇÃO VETADA ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Secretaria de estado da Educação e Desporto 17 Secretaria de Estado da Educação e Desporto 17 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Secretaria de estado da Educação e Desporto 17.101 Secretaria de Estado da Educação e Desporto 17.101 FUNCIONAL / PROGRAMÁTICA: 12.361.080 FUNCIONAL / PROGRAMÁTICA: 12.361.080
 
-Secretaria de estado da Educação e Desporto 17.101 Secretaria de Estado da Educação e Desporto 17.101 FUNCIONAL / PROGRAMÁTICA: 12.361.080 FUNCIONAL / PROGRAMÁTICA: 12.361.080
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Manutenção de Serviços de Transporte Escolar - Ensino 2536 Manutenção e Fortalecimento do Ensino Fundamental 2194 Fundamental
 
-Manutenção de Serviços de Transporte Escolar - Ensino 2536 Manutenção e Fortalecimento do Ensino Fundamental 2194 Fundamental
-
-3.3.90.39 1.500 0000 2.206.233,08 3.3.90.32 1.500 0000 2.206.233,08
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 3.3.90.39 1.500 0000 2.206.233,08 3.3.90.32 1.500 0000 2.206.233,08
 
 TOTAL 2.206.233,08 TOTAL 2.206.233,08
 
 META: Aquisição de livros didáticos para atender às unidades educacionais de ensino fundamental da Secretaria de Estado da Educação e Desporto do Estado de Roraima.
 
-Justificativa: Contribuir para o desenvolvimento do ensino e da aprendizagem de forma contextualizada aos alunos do ensino fundamental da rede estadual, através de Emenda .Parlamentar Coletiva
+Justificativa: Contribuir para o desenvolvimento do ensino e da aprendizagem de forma contextualizada aos alunos do ensino fundamental da rede estadual, através de Emenda .Parlamentar Coletiva Assinado digitalmente por FRANCISCO
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 329
-
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 329 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 310
 
-Reserva de Contingência 39 Secretaria de Estado da Infra-estrutura 21
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado da Infra-estrutura 21.101
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Infra-estrutura 21 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado da Infra-estrutura 21.101
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 17.512.049
 
-Execução e Gestão de Projetos de Infraestrutura em Saneamento Reserva de Contingência 9999 3452 Básico
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Execução e Gestão de Projetos de Infraestrutura em Saneamento Reserva de Contingência 9999 3452 Básico
 
-5.9.99.99 1.500 0000 5.000.000,00 4.4.90.51 1.500 0000 5.000.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.9.99.99 1.500 0000 5.000.000,00 4.4.90.51 1.500 0000 5.000.000,00
 
 TOTAL 5.000.000,00 TOTAL 5.000.000,00
 
@@ -7519,25 +7531,25 @@ META: .Contratação de empresa para a Elaboração de Projetos de Engenharia pa
 
 Justificativa: Disponibilizar recursos objetivando contribuir para o correto direcionamento dos resíduos sólidos gerados pelos nos municípios de Roraima, através de Emenda .Parlamentar Coletiva
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 330
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 330 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 311
 
-Reserva de Contingência 39 Secretaria de Estado da Agricultura, Desenvolvimento e Inovação 18
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Fundação Estadual do Meio Ambiente e Recursos Hídricos - Reserva de Contingência 39.901 18.201 FEMARH
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Agricultura, Desenvolvimento e Inovação 18 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Fundação Estadual do Meio Ambiente e Recursos Hídricos - Reserva de Contingência 39.901 18.201 FEMARH
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 18.542.082
 
-Reserva de Contingência 9999 Gestão do Cadastro Ambiental Rural 2504
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Gestão do Cadastro Ambiental Rural 2504
 
-5.9.99.99 1.500 0000 5.000.000,00 3.3.90.39 1.500 0000 5.000.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.9.99.99 1.500 0000 5.000.000,00 3.3.90.39 1.500 0000 5.000.000,00
 
 TOTAL 5.000.000,00 TOTAL 5.000.000,00
 
@@ -7545,25 +7557,25 @@ META: .Destinação de recursos para contratação de serviços de análise e ap
 
 Justificativa: Disponibilizar recursos objetivando integrar as informações ambientais das propriedades e posses rurais, compõe uma base de dados destinada ao controle, .monitoramento, planejamento ambiental e combate ao desmatamento, através de Emenda Parlamentar Coletiva
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 331
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 331 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 312
 
-Secretaria de Estado da Agricultura, Desenvolvimento e Reserva de Contingência 39 18 Inovação
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Fundação Estadual do Meio Ambiente e Recursos Hídricos - Reserva de Contingência 39.901 18.201 FEMARH
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Secretaria de Estado da Agricultura, Desenvolvimento e Reserva de Contingência 39 18 Inovação UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Fundação Estadual do Meio Ambiente e Recursos Hídricos - Reserva de Contingência 39.901 18.201 FEMARH
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 18.541.082
 
-Reserva de Contingência 9999 Promoção da Educação Ambiental 2305
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Promoção da Educação Ambiental 2305
 
-5.9.99.99 1.500 0000 5.000.000,00 3.3.90.39 1.500 0000 5.000.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.9.99.99 1.500 0000 5.000.000,00 3.3.90.39 1.500 0000 5.000.000,00
 
 TOTAL 5.000.000,00 TOTAL 5.000.000,00
 
@@ -7571,25 +7583,25 @@ META: .Destinação de recursos para restauração de ecossistemas, por meio de 
 
 Justificativa: Disponibilizar recursos objetivando criar política pública ambiental na implementação de modelos de recuperação de áreas degradadas por meio da implantação de Sistemas Agroflorestais (SAFs), com foco na recuperação ambiental, para famílias de agricultores familiares no Estado de Roraima , através de Emenda Parlamentar .Coletiva
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 332
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 332 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 313
 
-Reserva de Contingência 39 Secretaria de Estado da Infra-estrutura 21
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado da Infra-estrutura 21.101
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Infra-estrutura 21 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado da Infra-estrutura 21.101
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 26.782.075
 
-Reserva de Contingência 9999 Manutenção de Estradas Vicinais 2226
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Manutenção de Estradas Vicinais 2226
 
-5.9.99.99 1.500 0000 5.000.000,00 3.3.90.39 1.500 0000 5.000.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.9.99.99 1.500 0000 5.000.000,00 3.3.90.39 1.500 0000 5.000.000,00
 
 TOTAL 5.000.000,00 TOTAL 5.000.000,00
 
@@ -7597,25 +7609,23 @@ META: .Manutenção de estradas vicinais nos municípios de Cantá e Bonfim
 
 Justificativa: .Suplementação de recursos para garantir a melhoria da trafegabilidade, bem como facilitar o escoamento da produção, através de Emenda Parlamentar Coletiva
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 333
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 333 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 314
 
-VETADA
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Secretaria de estado da Educação e Desporto 17 Secretaria de Estado da Agricultura, Desenvolvimento e Inovação 18
+CANCELAMENTO SUPLEMENTAÇÃO VETADA ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Secretaria de estado da Educação e Desporto 17 Secretaria de Estado da Agricultura, Desenvolvimento e Inovação 18 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Secretaria de estado da Educação e Desporto 17.101 Fundação de Amparo a Pesquisa do Estado de Roraima 18.202 FUNCIONAL / PROGRAMÁTICA: 12.361.080 FUNCIONAL / PROGRAMÁTICA: 19.573.084
 
-Secretaria de estado da Educação e Desporto 17.101 Fundação de Amparo a Pesquisa do Estado de Roraima 18.202 FUNCIONAL / PROGRAMÁTICA: 12.361.080 FUNCIONAL / PROGRAMÁTICA: 19.573.084
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Manutenção de Serviços de Transporte Escolar - Ensino Promoção da Pesquisa do Conhecimento Científico, Tecnológico e 2536 2502 Fundamental Inovador
 
-Manutenção de Serviços de Transporte Escolar - Ensino Promoção da Pesquisa do Conhecimento Científico, Tecnológico e 2536 2502 Fundamental Inovador
-
-3.3.90.39 1.500 0000 2.000.000,00 3.3.50.41 1.500 0000 2.000.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 3.3.90.39 1.500 0000 2.000.000,00 3.3.50.41 1.500 0000 2.000.000,00
 
 TOTAL 2.000.000,00 TOTAL 2.000.000,00
 
@@ -7623,25 +7633,25 @@ META: Para realizar pesquisa geológica no Estado de Roraima mediante a celebra�
 
 Justificativa: .Disponibilizar recursos para contribuir o desenvolvimento do setor mineral, através de Emenda Parlamentar Coletiva
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 334
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 334 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 315
 
-Reserva de Contingência 39 Secretaria de Estado da Infra-estrutura 21
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado da Infra-estrutura 21.101
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Infra-estrutura 21 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado da Infra-estrutura 21.101
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 26.782.075
 
-Reserva de Contingência 9999 Manutenção de Estradas Vicinais 2226
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Manutenção de Estradas Vicinais 2226
 
-5.9.99.99 1.500 0000 10.000.000,00 3.3.90.39 1.500 0000 10.000.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.9.99.99 1.500 0000 10.000.000,00 3.3.90.39 1.500 0000 10.000.000,00
 
 TOTAL 10.000.000,00 TOTAL 10.000.000,00
 
@@ -7649,29 +7659,25 @@ META: Manutenção de estradas vicinais no município do Estado de Roraima.
 
 Justificativa: .Suplementação de recursos para garantir a melhoria da trafegabilidade, bem como facilitar o escoamento da produção, através de Emenda Parlamentar Coletiva
 
-DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM
+Assinado digitalmente por FRANCISCO
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 335
-
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 335 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 316
 
-CANCELAMENTO SUPLEMENTAÇÃO VETADA
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Secretaria de Estado da Agricultura, Desenvolvimento e Inovação 18 Secretaria de Estado da Infra-estrutura 21
-
-Secretaria de Estado da Agricultura, Desenvolvimento e Inovação - 18.101 Secretaria de Estado da Infra-estrutura 21.101 SEADI
+CANCELAMENTO SUPLEMENTAÇÃO VETADA ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Secretaria de Estado da Agricultura, Desenvolvimento e Inovação 18 Secretaria de Estado da Infra-estrutura 21 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da Agricultura, Desenvolvimento e Inovação - 18.101 Secretaria de Estado da Infra-estrutura 21.101 SEADI
 
 FUNCIONAL / PROGRAMÁTICA: 20.608.073 FUNCIONAL / PROGRAMÁTICA: 15.451.043
 
-Apoio ao Desenvolvimento da Produção Animal 2280 Obras de Infraestrutura Urbanística 3536
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Apoio ao Desenvolvimento da Produção Animal 2280 Obras de Infraestrutura Urbanística 3536
 
-4.4.90.52 1.500 0000 3.878.190,53 3.3.90.39 1.500 0000 3.878.190,53
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 4.4.90.52 1.500 0000 3.878.190,53 3.3.90.39 1.500 0000 3.878.190,53
 
 TOTAL 3.878.190,53 TOTAL 3.878.190,53
 
@@ -7679,29 +7685,25 @@ META: .Contratação de empresa especializada em serviços de manutenção e con
 
 Justificativa: Disponibilizar recursos objetivando a manutenção e conservação preventivas das instalações físicas do Parque de Exposições Dandaenzinho, aravés de Emenda .Parlamentar Coletiva, através de Emenda Parlamentar Coletiva
 
-FRANCISCO DOS SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
 
-DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
-
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 336
-
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 336 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 317
 
-Reserva de Contingência 39 Secretaria de Estado da Infra-estrutura 21
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado da Infra-estrutura 21.101
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Infra-estrutura 21 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado da Infra-estrutura 21.101
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 26.782.075
 
-Reserva de Contingência 9999 Construção de Estradas Vicinais 3340
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Construção de Estradas Vicinais 3340
 
-5.9.99.99 1.500 0000 1.200.000,00 4.4.90.51 1.500 0000 1.200.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.9.99.99 1.500 0000 1.200.000,00 4.4.90.51 1.500 0000 1.200.000,00
 
 TOTAL 1.200.000,00 TOTAL 1.200.000,00
 
@@ -7709,27 +7711,25 @@ META:;Implantação de 6km de vicinal entre as vicinais 20 e 18 do Município de
 
 Justificativa: Disponibilizar recursos objetivando a melhoria da trafegabilidade, bem como facilitar o escoamento da produção no São Luiz do Anauá, através de Emenda Parlamentar .Coletiva
 
-DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM
+Assinado digitalmente por FRANCISCO
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 337
-
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 337 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 318
 
-Reserva de Contingência 39 Secretaria de Estado da Infra-estrutura 21
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado da Infra-estrutura 21.101
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Infra-estrutura 21 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado da Infra-estrutura 21.101
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 26.782.075
 
-Reserva de Contingência 9999 Manutenção de Estradas Vicinais 2226
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Manutenção de Estradas Vicinais 2226
 
-5.9.99.99 1.500 0000 4.400.000,00 3.3.90.39 1.500 0000 4.400.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.9.99.99 1.500 0000 4.400.000,00 3.3.90.39 1.500 0000 4.400.000,00
 
 TOTAL 4.400.000,00 TOTAL 4.400.000,00
 
@@ -7737,27 +7737,25 @@ META: .Manutenção de estradas vicinais no Estado de Roraima
 
 Justificativa: Disponibilizar recursos objetivando a melhoria da trafegabilidade, bem como facilitar o escoamento da produção nos municípios do Estado de Roraima, através de .Emenda Parlamentar Coletiva
 
-DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM
+Assinado digitalmente por FRANCISCO
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 338
-
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 338 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 319
 
-Reserva de Contingência 39 Secretaria de Estado da Infra-estrutura 21
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado da Infra-estrutura 21.101
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Infra-estrutura 21 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado da Infra-estrutura 21.101
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 26.782.075
 
-Reserva de Contingência 9999 Manutenção de Obras de Artes Especiais 2227
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Manutenção de Obras de Artes Especiais 2227
 
-5.9.99.99 1.500 0000 3.500.000,00 3.3.90.39 1.500 0000 3.500.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.9.99.99 1.500 0000 3.500.000,00 3.3.90.39 1.500 0000 3.500.000,00
 
 TOTAL 3.500.000,00 TOTAL 3.500.000,00
 
@@ -7765,27 +7763,25 @@ META: .Manutenção de pontes no Estado de Roraima
 
 Justificativa: .Suplementação de recursos para garantir a melhoria da trafegabilidade, bem como facilitar o escoamento da produção, através de Emenda Parlamentar Coletiva
 
-DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM
+Assinado digitalmente por FRANCISCO
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 339
-
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 339 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 320
 
-Reserva de Contingência 39 Secretaria de Estado da Agricultura, Desenvolvimento e Inovação 18
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Secretaria de Estado da Agricultura, Desenvolvimento e Inovação - Reserva de Contingência 39.901 18.101 SEADI
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Agricultura, Desenvolvimento e Inovação 18 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da Agricultura, Desenvolvimento e Inovação - Reserva de Contingência 39.901 18.101 SEADI
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 20.608.073
 
-Reserva de Contingência 9999 Apoio ao Desenvolvimento da Produção Vegetal 2208
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Apoio ao Desenvolvimento da Produção Vegetal 2208
 
-5.9.99.99 1.500 0000 900.000,00 4.4.90.51 1.500 0000 900.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.9.99.99 1.500 0000 900.000,00 4.4.90.51 1.500 0000 900.000,00
 
 TOTAL 900.000,00 TOTAL 900.000,00
 
@@ -7793,29 +7789,25 @@ META: .Construção de 1 (uma) feira na Vila São José, Município de Cantá, a
 
 Justificativa: Suplementação de recursos para dotar a Vila São José, município de Cantá de infraestrutura física adequada para a comercialização de produtos agroagropecuários, .beneficiando os produtores rurais e consumidores da região. , através de Emenda Parlamentar Coletiva
 
-DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM
+Assinado digitalmente por FRANCISCO
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 340
-
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 340 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 321
 
-CANCELAMENTO SUPLEMENTAÇÃO VETADA
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Secretaria de Estado da Fazenda 22 Secretaria de Estado da Infra-estrutura 21
-
-Operações Especiais 22.102 Secretaria de Estado da Infra-estrutura 21.101
+CANCELAMENTO SUPLEMENTAÇÃO VETADA ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Secretaria de Estado da Fazenda 22 Secretaria de Estado da Infra-estrutura 21 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Operações Especiais 22.102 Secretaria de Estado da Infra-estrutura 21.101
 
 FUNCIONAL / PROGRAMÁTICA: 28.843.061 FUNCIONAL / PROGRAMÁTICA: 04.451.043
 
-Amortização de Encargos de Financiamento da Dívida 2073 Construção de Prédios Públicos 3467 Interna
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Amortização de Encargos de Financiamento da Dívida 2073 Construção de Prédios Públicos 3467 Interna
 
-3.2.90.21 1.500 0000 5.000.000,00 4.4.90.51 1.500 0000 5.000.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 3.2.90.21 1.500 0000 5.000.000,00 4.4.90.51 1.500 0000 5.000.000,00
 
 TOTAL 5.000.000,00 TOTAL 5.000.000,00
 
@@ -7823,27 +7815,25 @@ META:.Construção de creche, objetivando atender crianças de 0 até 06 anos, n
 
 Justificativa: Suplementar recursos, objetivando disponibilizar espaços físicos adequados destinada à promoção, à prevenção, à proteção e à defesa dos direitos da criança na .primeira infância, conforme as diretrizes do Plano Nacional pela Primeira Infância, através de recursos orçamentários de Emenda Parlamentar Coletiva
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 341
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 341 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 322
 
-VETADA
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Secretaria de Estado da Fazenda 22 Governadoria do Estado de Roraima 13
-
-Operações Especiais 22.102 Procuradoria-Geral do Estado de Roraima 13.107
+CANCELAMENTO SUPLEMENTAÇÃO VETADA ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Secretaria de Estado da Fazenda 22 Governadoria do Estado de Roraima 13 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Operações Especiais 22.102 Procuradoria-Geral do Estado de Roraima 13.107
 
 FUNCIONAL / PROGRAMÁTICA: 28.843.061 FUNCIONAL / PROGRAMÁTICA: 03.122.010
 
-Amortização de Encargos de Financiamento da Dívida Interna 2073 Ações de Informática da PROGE 4507
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Amortização de Encargos de Financiamento da Dívida Interna 2073 Ações de Informática da PROGE 4507
 
-3.2.90.21 1.500 0000 2.500.000,00 3.3.90.40 1.500 0000 2.500.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 3.2.90.21 1.500 0000 2.500.000,00 3.3.90.40 1.500 0000 2.500.000,00
 
 TOTAL 2.500.000,00 TOTAL 2.500.000,00
 
@@ -7851,27 +7841,25 @@ META:.Sistema de controle processual e de dívida ativa
 
 Justificativa: Recursos para atender despesas das atividades administrativas da Procuradoria-Geral do Estado de Roraima visando garantir o pleno funcionamento de suas atividades .finalísticas, através de Emenda Parlamentar Coletiva
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 342
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 342 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 323
 
-CANCELAMENTO SUPLEMENTAÇÃO VETADA
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Secretaria de Estado da Fazenda 22 Secretaria de Estado da Fazenda 22
-
-Operações Especiais 22.102 Instituto de Pesos e Medidas do Estado de Roraima 22.302
+CANCELAMENTO SUPLEMENTAÇÃO VETADA ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Secretaria de Estado da Fazenda 22 Secretaria de Estado da Fazenda 22 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Operações Especiais 22.102 Instituto de Pesos e Medidas do Estado de Roraima 22.302
 
 FUNCIONAL / PROGRAMÁTICA: 28.843.061 FUNCIONAL / PROGRAMÁTICA: 04.122.010
 
-Amortização de Encargos de Financiamento da Dívida Interna 2073 Manutenção de Serviços Administrativos Gerais do IPEM 4335
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Amortização de Encargos de Financiamento da Dívida Interna 2073 Manutenção de Serviços Administrativos Gerais do IPEM 4335
 
-3.2.90.21 1.500 0000 230.000,00 3.3.90.33 1.500 0000 150.000,00 3.3.90.39 1.500 0000 80.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 3.2.90.21 1.500 0000 230.000,00 3.3.90.33 1.500 0000 150.000,00 3.3.90.39 1.500 0000 80.000,00
 
 TOTAL 230.000,00 TOTAL 230.000,00
 
@@ -7879,27 +7867,25 @@ META:.Reforço de dotação para passagens aéreas, contratação de vigilância
 
 Justificativa: Recursos para atender despesas das atividades administrativas do Instituto de Pesos e Medidas do Estado de Roraima, visando garantir o pleno funcionamento de suas .atividades finalísticas, através de Emenda Parlamentar Coletiva
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 343
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 343 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 324
 
-VETADA
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Secretaria de Estado da Fazenda 22 Secretaria de Estado da Fazenda 22
-
-Operações Especiais 22.102 Instituto de Pesos e Medidas do Estado de Roraima 22.302
+CANCELAMENTO SUPLEMENTAÇÃO VETADA ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Secretaria de Estado da Fazenda 22 Secretaria de Estado da Fazenda 22 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Operações Especiais 22.102 Instituto de Pesos e Medidas do Estado de Roraima 22.302
 
 FUNCIONAL / PROGRAMÁTICA: 28.843.061 FUNCIONAL / PROGRAMÁTICA: 04.122.010
 
-Amortização de Encargos de Financiamento da Dívida Interna 2073 Manutenção e Conservação de Bens Imóveis do IPEM 4135
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Amortização de Encargos de Financiamento da Dívida Interna 2073 Manutenção e Conservação de Bens Imóveis do IPEM 4135
 
-3.2.90.21 1.500 0000 536.000,00 3.3.90.37 1.500 0000 336.000,00 3.3.90.39 1.500 0000 200.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 3.2.90.21 1.500 0000 536.000,00 3.3.90.37 1.500 0000 336.000,00 3.3.90.39 1.500 0000 200.000,00
 
 TOTAL 536.000,00 TOTAL 536.000,00
 
@@ -7907,39 +7893,33 @@ META: Reforço de dotação para manutenção predial do Instituto de Pesos e Me
 
 Justificativa: Recursos para atender despesas das atividades administrativas do Instituto de Pesos e Medidas do Estado de Roraima visando garantir o pleno funcionamento de suas .atividades finalísticas, através de Emenda Parlamentar Coletiva
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 344
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 344 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 VETADA
 
-FRANCISCO DOS SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
 
-DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
-
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 345
-
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 345 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 326
 
-CANCELAMENTO SUPLEMENTAÇÃO VETADA
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Secretaria de Estado da Agricultura, Desenvolvimento e Secretaria de Estado da Fazenda 22 18 Inovação
-
-Fundação Estadual do Meio Ambiente e Recursos Hídricos - Operações Especiais 22.102 18.201 FEMARH
+CANCELAMENTO SUPLEMENTAÇÃO VETADA ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Secretaria de Estado da Agricultura, Desenvolvimento e Secretaria de Estado da Fazenda 22 18 Inovação UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Fundação Estadual do Meio Ambiente e Recursos Hídricos - Operações Especiais 22.102 18.201 FEMARH
 
 FUNCIONAL / PROGRAMÁTICA: 28.843.061 FUNCIONAL / PROGRAMÁTICA: 18.541.082
 
-Amortização de Encargos de Financiamento da Dívida Interna 2073 Gestão de Monitoramento e Fiscalização Ambiental 2334
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Amortização de Encargos de Financiamento da Dívida Interna 2073 Gestão de Monitoramento e Fiscalização Ambiental 2334
 
-3.2.90.21 1.500 0000 5.000.000,00 3.3.90.39 1.500 0000 5.000.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 3.2.90.21 1.500 0000 5.000.000,00 3.3.90.39 1.500 0000 5.000.000,00
 
 TOTAL 5.000.000,00 TOTAL 5.000.000,00
 
@@ -7947,55 +7927,49 @@ META:.Implantação de base de fiscalização fixa e móvel fluviais no Baixo Ri
 
 Justificativa: .Disponibilizar recursos para a melhoria dos serviços de fiscalização no Baixo Rio Branco, através de Emenda Parlamentar Coletiva
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 346
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 346 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 327
 
-CANCELAMENTO SUPLEMENTAÇÃO VETADA
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Secretaria de Estado da Agricultura, Desenvolvimento e Secretaria de Estado de Infra-estrutura 21 18 Inovação
-
-Instituto de Assistência Técnica e Extensão Rural do Estado de Companhia Energética de Roraima 21.501 18.303 Roraima - IATER
+CANCELAMENTO SUPLEMENTAÇÃO VETADA ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Secretaria de Estado da Agricultura, Desenvolvimento e Secretaria de Estado de Infra-estrutura 21 18 Inovação UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Instituto de Assistência Técnica e Extensão Rural do Estado de Companhia Energética de Roraima 21.501 18.303 Roraima - IATER
 
 FUNCIONAL / PROGRAMÁTICA: 25.122.010 FUNCIONAL / PROGRAMÁTICA: 20.122.010.
 
-Administração de Recursos Humanos da CERR 4458 Manutenção de Serviços Administrativos Gerais do IATER 4372
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Administração de Recursos Humanos da CERR 4458 Manutenção de Serviços Administrativos Gerais do IATER 4372
 
-3.1.90.11 1.500 0000 10.000.000,00 3.3.90.37 1.500 0000 10.000.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 3.1.90.11 1.500 0000 10.000.000,00 3.3.90.37 1.500 0000 10.000.000,00
 
 TOTAL 10.000.000,00 TOTAL 10.000.000,00
 
 META: Contratação de empresa para a prestação de serviços de contratação de pessoal terceirizado para atender as unidades do Instituto de Assistência Técnica e Extensão Rural de .Roraima - IATER
 
-Justificativa: Disponibilizar recursos para contribuir com o funcionamento das atividades nas unidades do Instituto de Assistência Técnica e Extensão Rural de Roraima - IATER. , .através de Emenda Parlamentar Coletiva
+Justificativa: Disponibilizar recursos para contribuir com o funcionamento das atividades nas unidades do Instituto de Assistência Técnica e Extensão Rural de Roraima - IATER. , .através de Emenda Parlamentar Coletiva Assinado digitalmente por FRANCISCO
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 347
-
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 347 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 328
 
-CANCELAMENTO SUPLEMENTAÇÃO VETADA
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Secretaria de Estado da Agricultura, Desenvolvimento e Secretaria de Estado de Infra-estrutura 21 18 Inovação
-
-Instituto de Assistência Técnica e Extensão Rural do Estado de Companhia Energética de Roraima 21.501 18.303 Roraima - IATER
+CANCELAMENTO SUPLEMENTAÇÃO VETADA ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Secretaria de Estado da Agricultura, Desenvolvimento e Secretaria de Estado de Infra-estrutura 21 18 Inovação UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Instituto de Assistência Técnica e Extensão Rural do Estado de Companhia Energética de Roraima 21.501 18.303 Roraima - IATER
 
 FUNCIONAL / PROGRAMÁTICA: 25.122.010 FUNCIONAL / PROGRAMÁTICA: 20.661.072
 
-Administração de Recursos Humanos da CERR 4458 Desenvolvimento da Agroindústria Familiar 2510
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Administração de Recursos Humanos da CERR 4458 Desenvolvimento da Agroindústria Familiar 2510
 
-3.1.90.13 1.500 0000 3.000.000,00 4.4.90.52 1.500 0000 3.000.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 3.1.90.13 1.500 0000 3.000.000,00 4.4.90.52 1.500 0000 3.000.000,00
 
 TOTAL 3.000.000,00 TOTAL 3.000.000,00
 
@@ -8003,27 +7977,25 @@ META: Aquisição de máquinas agrícolas e material de irrigação para apoiar 
 
 Justificativa: Disponibilizar recursos para contribuir com o desenvolvimento da produção agropecuária, em especial, a agricultura familiar, por meio do Instituto de Assistência Técnica .e Extensão Rural de Roraima - IATER, através de Emenda Parlamentar Coletiva
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 348
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 348 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 329
 
-CANCELAMENTO SUPLEMENTAÇÃO VETADA
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Secretaria de Estado da Agricultura, Desenvolvimento e Secretaria de Estado de Infra-estrutura 21 18 Inovação
-
-Instituto de Assistência Técnica e Extensão Rural do Estado de Companhia Energética de Roraima 21.501 18.303 Roraima - IATER
+CANCELAMENTO SUPLEMENTAÇÃO VETADA ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Secretaria de Estado da Agricultura, Desenvolvimento e Secretaria de Estado de Infra-estrutura 21 18 Inovação UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Instituto de Assistência Técnica e Extensão Rural do Estado de Companhia Energética de Roraima 21.501 18.303 Roraima - IATER
 
 FUNCIONAL / PROGRAMÁTICA: 25.122.010 FUNCIONAL / PROGRAMÁTICA: 20.661.072
 
-Administração de Recursos Humanos da CERR 4458 Desenvolvimento da Agroindústria Familiar 2510
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Administração de Recursos Humanos da CERR 4458 Desenvolvimento da Agroindústria Familiar 2510
 
-3.1.90.11 1.500 0000 2.000.000,00 4.4.90.52 1.500 0000 2.000.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 3.1.90.11 1.500 0000 2.000.000,00 4.4.90.52 1.500 0000 2.000.000,00
 
 TOTAL 2.000.000,00 TOTAL 2.000.000,00
 
@@ -8031,109 +8003,99 @@ META: .Aquisição de casas de farinha para atender a agricultura familiar por m
 
 Justificativa: Disponibilizar recursos que se destinem a potencializar a mandiocultura e seus derivados no estado de Roraima, gerando renda e segurança alimentar para o produtor .familiar, por meio do Instituto de Assistência Técnica e Extensão Rural de Roraima – IATER, através de Emenda Parlamentar Coletiva
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 349
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 349 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 330
 
-VETADA
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
+
+CANCELAMENTO SUPLEMENTAÇÃO VETADA ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO:
 
 Secretaria de Estado de Infra-estrutura 21 Secretaria de Estado da Agricultura, Desenvolvimento e Inovação 18
 
-Instituto de Assistência Técnica e Extensão Rural do Estado de Companhia Energética de Roraima 21.501 18.303 Roraima - IATER
+UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Instituto de Assistência Técnica e Extensão Rural do Estado de Companhia Energética de Roraima 21.501 18.303 Roraima - IATER
 
 FUNCIONAL / PROGRAMÁTICA: 25.122.010 FUNCIONAL / PROGRAMÁTICA: 20.661.072
 
-Administração de Recursos Humanos da CERR 4458 Desenvolvimento da Agroindústria Familiar 2510
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Administração de Recursos Humanos da CERR 4458 Desenvolvimento da Agroindústria Familiar 2510
 
-3.1.90.13 1.500 0000 2.000.000,00 3.3.90.32 1.500 0000 2.000.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 3.1.90.13 1.500 0000 2.000.000,00 3.3.90.32 1.500 0000 2.000.000,00
 
 TOTAL 2.000.000,00 TOTAL 2.000.000,00
 
 META: Aquisição de insumos agrícolas destinados aos agricultores e agricultoras familiares do estado de Roraima, com execução pelo Instituto de Assistência Técnica e Extensão Rural .do Estado de Roraima – IATER
 
-Justificativa: Disponibilizar recursos que se destinem às ações de incentivo e estimulo ao produtor, especialmente, o trabalhador da agricultura familiar a desenvolver suas capacidades voltadas à melhoria da qualidade e aumento da produção agropecuária, por meio do Instituto de Assistência Técnica e Extensão Rural de Roraima - IATER. , através de .Emenda Parlamentar Coletiva
+Justificativa: Disponibilizar recursos que se destinem às ações de incentivo e estimulo ao produtor, especialmente, o trabalhador da agricultura familiar a desenvolver suas capacidades voltadas à melhoria da qualidade e aumento da produção agropecuária, por meio do Instituto de Assistência Técnica e Extensão Rural de Roraima - IATER. , através de .Emenda Parlamentar Coletiva Assinado digitalmente por FRANCISCO
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 350
-
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 350 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 331
 
-CANCELAMENTO SUPLEMENTAÇÃO VETADA
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Secretaria de Estado de Infra-estrutura 21 Secretaria de Estado da Agricultura, Desenvolvimento e Inovação 18
-
-Instituto de Assistência Técnica e Extensão Rural do Estado de Companhia Energética de Roraima 21.501 18.303 Roraima - IATER
+CANCELAMENTO SUPLEMENTAÇÃO VETADA ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Secretaria de Estado de Infra-estrutura 21 Secretaria de Estado da Agricultura, Desenvolvimento e Inovação 18 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Instituto de Assistência Técnica e Extensão Rural do Estado de Companhia Energética de Roraima 21.501 18.303 Roraima - IATER
 
 FUNCIONAL / PROGRAMÁTICA: 25.122.010 FUNCIONAL / PROGRAMÁTICA: 20.661.072
 
-Administração de Recursos Humanos da CERR 4458 Desenvolvimento da Agroindústria Familiar 2510
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Administração de Recursos Humanos da CERR 4458 Desenvolvimento da Agroindústria Familiar 2510
 
-3.1.90.11 1.500 0000 500.000,00 3.3.50.41 1.500 0000 2.000.000,00 3.1.90.13 1.500 0000 1.500.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 3.1.90.11 1.500 0000 500.000,00 3.3.50.41 1.500 0000 2.000.000,00 3.1.90.13 1.500 0000 1.500.000,00
 
 TOTAL 2.000.000,00 TOTAL 2.000.000,00
 
 META: Para realizar o diagnóstico da cadeia produtiva de açaí e cacau nos Municípios de Cantá, Caracaraí, Rorainópolis, São João da Baliza, São Luiz e Caroebe, mediante a celebração de convênio entre o Instituto de Assistência Técnica e Extensão Rural do Estado de Roraima – IATER e o Instituto Amazônia do Brasil – IABRA, CNPJ nº .15.098.370/0001-80
 
-Justificativa: Disponibilizar recursos para contribuir com o desenvolvimento de ações coordenadas ao longo de toda a cadeia produtiva e com a efetiva adoção de práticas de produção .sustentáveis de açaí e cacau, através de Emenda Parlamentar Coletiva
+Justificativa: Disponibilizar recursos para contribuir com o desenvolvimento de ações coordenadas ao longo de toda a cadeia produtiva e com a efetiva adoção de práticas de produção .sustentáveis de açaí e cacau, através de Emenda Parlamentar Coletiva Assinado digitalmente por FRANCISCO
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 351
-
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 351 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 332
 
-CANCELAMENTO SUPLEMENTAÇÃO VETADA
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Secretaria de Estado da Fazenda 22 Secretaria de Estado da Agricultura, Desenvolvimento e Inovação 18
-
-Instituto de Assistência Técnica e Extensão Rural do Estado de Operações Especiais 22.102 18.303 Roraima - IATER
+CANCELAMENTO SUPLEMENTAÇÃO VETADA ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Secretaria de Estado da Fazenda 22 Secretaria de Estado da Agricultura, Desenvolvimento e Inovação 18 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Instituto de Assistência Técnica e Extensão Rural do Estado de Operações Especiais 22.102 18.303 Roraima - IATER
 
 FUNCIONAL / PROGRAMÁTICA: 28.843.061 FUNCIONAL / PROGRAMÁTICA: 20.661.072
 
-Amortização de Encargos de Financiamento da Dívida Interna 2073 Desenvolvimento da Agroindústria Familiar 2510
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Amortização de Encargos de Financiamento da Dívida Interna 2073 Desenvolvimento da Agroindústria Familiar 2510
 
-3.2.90.21 1.500 0000 1.000.000,00 3.3.50.41 1.500 0000 1.000.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 3.2.90.21 1.500 0000 1.000.000,00 3.3.50.41 1.500 0000 1.000.000,00
 
 TOTAL 1.000.000,00 TOTAL 1.000.000,00
 
-META:Para realizar o diagnóstico da cadeia produtiva de açaí e cacau nos Municípios de Cantá, Caracaraí, Rorainópolis, São João da Baliza, São Luiz e Caroebe, mediante a celebração de convênio entre o Instituto de Assistência Técnica e Extensão Rural do Estado de Roraima – IATER e o Instituto Amazônia do Brasil – IABRA, CNPJ nº .15.098.370/0001-80 Justificativa: Disponibilizar recursos para contribuir com o desenvolvimento de ações coordenadas ao longo de toda a cadeia produtiva e com a efetiva adoção de práticas de produção .sustentáveis de açaí e cacau, através de Emenda Parlamentar Coletiva
+META:Para realizar o diagnóstico da cadeia produtiva de açaí e cacau nos Municípios de Cantá, Caracaraí, Rorainópolis, São João da Baliza, São Luiz e Caroebe, mediante a celebração de convênio entre o Instituto de Assistência Técnica e Extensão Rural do Estado de Roraima – IATER e o Instituto Amazônia do Brasil – IABRA, CNPJ nº .15.098.370/0001-80 Justificativa: Disponibilizar recursos para contribuir com o desenvolvimento de ações coordenadas ao longo de toda a cadeia produtiva e com a efetiva adoção de práticas de produção .sustentáveis de açaí e cacau, através de Emenda Parlamentar Coletiva Assinado digitalmente por FRANCISCO
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 352
-
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 352 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 333
 
-CANCELAMENTO SUPLEMENTAÇÃO VETADA
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Secretaria de Estado do Trabalho e Bem-Estar Social 23 Secretaria de Estado da Educação e Desporto 17
-
-Secretaria de Estado do Trabalho e Bem-Estar Social 23.101 Universidade Estadual de Roraima 17201
+CANCELAMENTO SUPLEMENTAÇÃO VETADA ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Secretaria de Estado do Trabalho e Bem-Estar Social 23 Secretaria de Estado da Educação e Desporto 17 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Secretaria de Estado do Trabalho e Bem-Estar Social 23.101 Universidade Estadual de Roraima 17201
 
 FUNCIONAL / PROGRAMÁTICA: 08.244.085 FUNCIONAL / PROGRAMÁTICA: 12.122.010
 
 Fortalecimento da Política de Segurança Alimentar e Nutricional 2341 Administração de Recursos Humanos da UERR 4439
 
-3.3.90.48 1.500 0000 2.700.000,00 3.1.90.04 1.500 0000 2.231.404,96 3.1.90.13 1.500 0000 468.595,04
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 3.3.90.48 1.500 0000 2.700.000,00 3.1.90.04 1.500 0000 2.231.404,96 3.1.90.13 1.500 0000 468.595,04
 
 TOTAL 2.700.000,00 TOTAL 2.700.000,00
 
@@ -8141,27 +8103,25 @@ META: .Implantação do Curso de Medicina Veterinária na Universidade Estadual 
 
 Justificativa: Disponibilizar recursos destinados ao suporte técnico e administrativo para a implantação Curso de Medicina Veterinária da UERR, através de Emenda Parlamentar .Coletiva
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 353
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 353 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 334
 
-CANCELAMENTO SUPLEMENTAÇÃO VETADA
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Secretaria de Estado do Trabalho e Bem-Estar Social 23 Secretaria de Estado da Educação e Desporto 17
-
-Secretaria de Estado do Trabalho e Bem-Estar Social 23.101 Universidade Estadual de Roraima 17.201
+CANCELAMENTO SUPLEMENTAÇÃO VETADA ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Secretaria de Estado do Trabalho e Bem-Estar Social 23 Secretaria de Estado da Educação e Desporto 17 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Secretaria de Estado do Trabalho e Bem-Estar Social 23.101 Universidade Estadual de Roraima 17.201
 
 FUNCIONAL / PROGRAMÁTICA: 08.244.085 FUNCIONAL / PROGRAMÁTICA: 12.364.067
 
 Fortalecimento da Política de Segurança Alimentar e Nutricional 2341 Desenvolvimento do Ensino Superior 2314
 
-3.3.90.48 1.500 0000 48.666,66 3.3.90.30 1.500 0000 48.666,66
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 3.3.90.48 1.500 0000 48.666,66 3.3.90.30 1.500 0000 48.666,66
 
 TOTAL 48.666,66 TOTAL 48.666,66
 
@@ -8169,27 +8129,25 @@ META: .Implantação do Curso de Medicina Veterinária na Universidade Estadual 
 
 Justificativa: Disponibilizar recursos destinados ao suporte técnico e administrativo para a implantação Curso de Medicina Veterinária da UERR, através de Emenda Parlamentar .Coletiva
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 354
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 354 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 335
 
-VETADA
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Secretaria de Estado do Trabalho e Bem-Estar Social 23 Secretaria de Estado da Educação e Desporto 17
-
-Secretaria de Estado do Trabalho e Bem-Estar Social 23.101 Universidade Estadual de Roraima 17.201
+CANCELAMENTO SUPLEMENTAÇÃO VETADA ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Secretaria de Estado do Trabalho e Bem-Estar Social 23 Secretaria de Estado da Educação e Desporto 17 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Secretaria de Estado do Trabalho e Bem-Estar Social 23.101 Universidade Estadual de Roraima 17.201
 
 FUNCIONAL / PROGRAMÁTICA: 08.244.085 FUNCIONAL / PROGRAMÁTICA: 12.122.010
 
 Fortalecimento da Política de Segurança Alimentar e Nutricional 2341 Manutenção e Conservação de Bens Imóveis da UERR 4139
 
-3.3.90.48 1.500 0000 540.000,00 3.3.90.37 1.500 0000 540.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 3.3.90.48 1.500 0000 540.000,00 3.3.90.37 1.500 0000 540.000,00
 
 TOTAL 540.000,00 TOTAL 540.000,00
 
@@ -8197,27 +8155,25 @@ META: .Implantação do Curso de Medicina Veterinária na Universidade Estadual 
 
 Justificativa: Disponibilizar recursos destinados ao suporte técnico e administrativo para a implantação Curso de Medicina Veterinária da UERR, através de Emenda Parlamentar .Coletiva
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 355
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 355 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 336
 
-VETADA
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Secretaria de Estado do Trabalho e Bem-Estar Social 23 Secretaria de Estado da Educação e Desporto 17
-
-Secretaria de Estado do Trabalho e Bem-Estar Social 23.101 Universidade Estadual de Roraima 17.201
+CANCELAMENTO SUPLEMENTAÇÃO VETADA ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Secretaria de Estado do Trabalho e Bem-Estar Social 23 Secretaria de Estado da Educação e Desporto 17 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Secretaria de Estado do Trabalho e Bem-Estar Social 23.101 Universidade Estadual de Roraima 17.201
 
 FUNCIONAL / PROGRAMÁTICA: 08.244.085 FUNCIONAL / PROGRAMÁTICA: 12.364.067
 
-Fortalecimento da Política de Segurança Alimentar e Nutricional 2341 Construção de Unidades Educacionais da Educação Superior 3394
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Fortalecimento da Política de Segurança Alimentar e Nutricional 2341 Construção de Unidades Educacionais da Educação Superior 3394
 
-3.3.90.48 1.500 0000 1.305.000,00 4.4.90.51 1.500 0000 1.305.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 3.3.90.48 1.500 0000 1.305.000,00 4.4.90.51 1.500 0000 1.305.000,00
 
 TOTAL 1.305.000,00 TOTAL 1.305.000,00
 
@@ -8225,27 +8181,25 @@ META: .Implantação do Curso de Medicina Veterinária na Universidade Estadual 
 
 Justificativa: Disponibilizar recursos destinados ao suporte técnico e administrativo para a implantação Curso de Medicina Veterinária da UERR, através de Emenda Parlamentar .Coletiva
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 356
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 356 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 337
 
-VETADA
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Secretaria de Estado do Trabalho e Bem-Estar Social 23 Secretaria de Estado da Educação e Desporto 17
-
-Secretaria de Estado do Trabalho e Bem-Estar Social 23.101 Universidade Estadual de Roraima 17.201
+CANCELAMENTO SUPLEMENTAÇÃO VETADA ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Secretaria de Estado do Trabalho e Bem-Estar Social 23 Secretaria de Estado da Educação e Desporto 17 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Secretaria de Estado do Trabalho e Bem-Estar Social 23.101 Universidade Estadual de Roraima 17.201
 
 FUNCIONAL / PROGRAMÁTICA: 08.244.085 FUNCIONAL / PROGRAMÁTICA: 12.364.067
 
-Fortalecimento da Política de Segurança Alimentar e Nutricional 2341 Aparelhamento das Unidades Educacionais da Educação Superior 3396
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Fortalecimento da Política de Segurança Alimentar e Nutricional 2341 Aparelhamento das Unidades Educacionais da Educação Superior 3396
 
-3.3.90.48 1.500 0000 406.333,34 4.4.90.52 1.500 0000 406.333,34
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 3.3.90.48 1.500 0000 406.333,34 4.4.90.52 1.500 0000 406.333,34
 
 TOTAL 406.333,34 TOTAL 406.333,34
 
@@ -8253,27 +8207,25 @@ META: .Implantação do Curso de Medicina Veterinária na Universidade Estadual 
 
 Justificativa: Disponibilizar recursos destinados ao suporte técnico e administrativo para a implantação Curso de Medicina Veterinária da UERR, através de Emenda Parlamentar .Coletiva
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 357
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 357 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 338
 
-CANCELAMENTO SUPLEMENTAÇÃO VETADA
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Secretaria de Estado do Trabalho e Bem-Estar Social 23 Secretaria de Estado da Infra-estrutura 21
-
-Secretaria de Estado do Trabalho e Bem-Estar Social 23.101 Secretaria de Estado da Infra-estrutura 21.101
+CANCELAMENTO SUPLEMENTAÇÃO VETADA ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Secretaria de Estado do Trabalho e Bem-Estar Social 23 Secretaria de Estado da Infra-estrutura 21 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Secretaria de Estado do Trabalho e Bem-Estar Social 23.101 Secretaria de Estado da Infra-estrutura 21.101
 
 FUNCIONAL / PROGRAMÁTICA: 08.244.085 FUNCIONAL / PROGRAMÁTICA: 26.782.075
 
-Fortalecimento da Política de Segurança Alimentar e Nutricional 2341 Construção de Estradas Vicinais 3340
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Fortalecimento da Política de Segurança Alimentar e Nutricional 2341 Construção de Estradas Vicinais 3340
 
-3.3.90.48 1.500 0000 3.000.000,00 4.4.90.51 1.500 0000 3.000.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 3.3.90.48 1.500 0000 3.000.000,00 4.4.90.51 1.500 0000 3.000.000,00
 
 TOTAL 3.000.000,00 TOTAL 3.000.000,00
 
@@ -8281,27 +8233,25 @@ META: .Implantação de estrada vicinal - 15 Km no Km 75 da BR-432, no municípi
 
 Justificativa: .Suplementação de recursos para garantir a melhoria da trafegabilidade, bem como facilitar o escoamento da produção, através de Emenda Parlamentar Coletiva
 
-DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM
+Assinado digitalmente por FRANCISCO
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 358
-
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 358 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 339
 
-Reserva de Contingência 39 Secretaria de Estado de Planejamento e Orçamento 16
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado de Planejamento e Orçamento 16.101
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado de Planejamento e Orçamento 16 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado de Planejamento e Orçamento 16.101
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 04.122.010
 
-Reserva de Contingência 9999 Açoes de Informática da SEPLAN 4510
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Açoes de Informática da SEPLAN 4510
 
-5.9.99.99 1.500 0000 600.000,00 4.4.90.52 1.500 0000 600.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.9.99.99 1.500 0000 600.000,00 4.4.90.52 1.500 0000 600.000,00
 
 TOTAL 600.000,00 TOTAL 600.000,00
 
@@ -8309,25 +8259,23 @@ META: .Aquisição de data center e outros equipamentos de informática para ate
 
 Justificativa: .Necessidade de manter um grande volume de informações por diversos exercícios financeiros, através de Emenda Parlamentar Coletiva
 
-DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM
+Assinado digitalmente por FRANCISCO
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 359
-
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 359 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 340
 
-Reserva de Contingência 39 Secretaria de Estado de Planejamento e Orçamento 16
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado de Planejamento e Orçamento 16.101 FUNCIONAL / PROGRAMÁTICA: FUNCIONAL / PROGRAMÁTICA: 99.999.099 04.121.018
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado de Planejamento e Orçamento 16 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado de Planejamento e Orçamento 16.101 FUNCIONAL / PROGRAMÁTICA: FUNCIONAL / PROGRAMÁTICA: 99.999.099 04.121.018
 
 Reserva de Contingência 9999 Gestão de Instrumentos de Planejamento do Estado 2246
 
-5.9.99.99 1.500 0000 800.000,00 3.3.90.92 1.500 0000 800.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.9.99.99 1.500 0000 800.000,00 3.3.90.92 1.500 0000 800.000,00
 
 TOTAL 800.000,00 TOTAL 800.000,00
 
@@ -8335,25 +8283,23 @@ META: .Pagamento de despesas de exercícios anteriores, relacionada ao Sistema F
 
 Justificativa: .Suplementação de recursos para quitação de dívida com o Estado do Mato Grosso relacionada ao sistema FFPLANRR, através de Emenda Parlamentar Coletiva
 
-DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM
+Assinado digitalmente por FRANCISCO
 
-SAMPAIO:683 SANTOS SAMPAIO:68371764200
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 360
-
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 360 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 341
 
-Reserva de Contingência 39 Secretaria de Estado de Planejamento e Orçamento 16
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado de Planejamento e Orçamento 16.101 FUNCIONAL / PROGRAMÁTICA: FUNCIONAL / PROGRAMÁTICA: 99.999.099 04.121.018
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado de Planejamento e Orçamento 16 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado de Planejamento e Orçamento 16.101 FUNCIONAL / PROGRAMÁTICA: FUNCIONAL / PROGRAMÁTICA: 99.999.099 04.121.018
 
-Reserva de Contingência 9999 Gestão de Instrumentos de Planejamento do Estado 2246
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Gestão de Instrumentos de Planejamento do Estado 2246
 
-5.9.99.99 1.500 0000 600.000,00 3.3.90.35 1.500 0000 600.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR ACOMP. ACOMP. 5.9.99.99 1.500 0000 600.000,00 3.3.90.35 1.500 0000 600.000,00
 
 TOTAL 600.000,00 TOTAL 600.000,00
 
@@ -8361,8 +8307,8 @@ META: Contratação de consultoria especializada para integração de sistemas i
 
 Justificativa: Suplementação de recursos para Necessidade de ampliar a oferta de produtos e serviços para melhoria da transparência orçamentária, através de Emenda Parlamentar .Coletiva
 
-SAMPAIO:683SANTOS SAMPAIO:68371764200
+Assinado digitalmente por FRANCISCO
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 361
+FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Data: 2025.01.16 16:44:34-04'00'
+Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 361 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'

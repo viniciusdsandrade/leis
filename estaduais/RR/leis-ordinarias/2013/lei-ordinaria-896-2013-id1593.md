@@ -43,9 +43,7 @@ III - o litígio envolva matéria aprovada em Súmula Administrativa deliberada 
 
 § 3o Os acordos judiciais ou extrajudiciais conterão obrigatoriamente cláifsula de renúncia a eventuais direitos decorrentes do(s) mesmo(s) fato(s) ou fundamento(s) jurídico(s\
 
-Fone/Fax: 0\*\*(95) 21217926/ 21217930
-
-DATlACasa Civil- datl.casacivil.rr@bol.com.br
+Fone/Fax: 0\*\*(95) 21217926/ 21217930 01/02/2013 14:53:11 DATlACasa Civil- datl.casacivil.rr@bol.com.br
 
 'Amazônia: Patrimônio dos Brasileiros"
 
@@ -73,6 +71,4 @@ Palácio Senador Hélio Campos/RR, Io de fevereiro de 2013.
 
 >e (ANCHifi :ta Júnior Governadc r do Estado de Roraima
 
-Fone/Fax: 0\*\*(95) 21217926/21217930
-
-DATL\C'asa Civil - datl.casacivil.rr@bol.com.br
+Fone/Fax: 0\*\*(95) 21217926/21217930 01/02/2013 14:53:11 DATL\C'asa Civil - datl.casacivil.rr@bol.com.br

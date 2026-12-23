@@ -101,9 +101,7 @@ XI - seminários e cursos de caráter cultural ou artístico destinados à forma
 
 **Parágrafo único.** A vedação de que trata o "caput" deste artigo não se aplica a:
 
-m\*
-
-Palácio Senador Hélio Campos - Pinça do Centro Cívico - Centro - Boo Visto - Roraima - Brasil- CEP 69.301 -380 Teh" (095)623-1663/623-1979/623-1410 - Fax: (095)623-2410 DE RORAIMA mds O /utâter 6 aqui.
+m\* GOVERNO Palácio Senador Hélio Campos - Pinça do Centro Cívico - Centro - Boo Visto - Roraima - Brasil- CEP 69.301 -380 Teh" (095)623-1663/623-1979/623-1410 - Fax: (095)623-2410 DE RORAIMA mds O /utâter 6 aqui.
 
 I - entidade da administração pública indireta que desenvolva atividade relacionada com área cultural ou artística;
 
@@ -133,9 +131,7 @@ III - perda de benefício de parcelamento, na hipótese de que trata o § 2° do
 
 **Art. 17.** Será consignada na Lei Orçamentária Anual de cada exercício dotação orçamentária correspondente a 25% (vinte e cinco por cento) do montante a que se refere o artigo 4o, para atender ao que determina o inciso IV do artigo 158 da Constituição Federal.
 
-tm
-
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro • Boa Vista • Roraima - Brasil - CEP 69.301-380 Tcb: í095)623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 DE RORAIMA "^
+tm GOVERNO Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro • Boa Vista • Roraima - Brasil - CEP 69.301-380 Tcb: í095)623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 DE RORAIMA "^
 
 4 .' -
 
@@ -149,6 +145,4 @@ Palácio Senador Hélio Campos-RR, 31 de Dezembro de 2001.
 
 Governador do
 
-\*M\*
-
-Palácio Senador Hélio Compôs - Praça do Centro Cívico - Centro - Boa Visto - Roraima - Brasil- CEP 69.301 -380 Tds" (095)623-1663/623-1979/623-1410 - Fax: (095)623-2410 DE RORAIMA fMs
+\*M\* GOVERNO Palácio Senador Hélio Compôs - Praça do Centro Cívico - Centro - Boa Visto - Roraima - Brasil- CEP 69.301 -380 Tds" (095)623-1663/623-1979/623-1410 - Fax: (095)623-2410 DE RORAIMA fMs

@@ -15,9 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-ASSEMBLEIA LEGISLATIVA IX) ESTADO DE RORAIMA Amazônia: Património dos Brasileiros I)
-
-LEGISLAIIVA DE ROA"
+ASSEMBLEIA LEGISLATIVA IX) ESTADO DE RORAIMA Amazônia: Património dos Brasileiros I) ASSEMBLEIA LEGISLAIIVA DE ROA"
 
 EMENDA À CONSTITUIÇÃO N° 055/2017.
 
@@ -33,7 +31,7 @@ parágrafo único e adita o § 5° ao art. 101 do Texto Constitucional, passa a 
 
 Ementa: "Adita-se art. 27-B e parágrafo único e § 5° ao art. 101 ao Texto Constitucional vigente."
 
-Art. 1" O Texto Constitucional vigente passa a vigorar acrescido dos
+Art. 1" O Texto Constitucional vigente passa a vigorar acrescido dos dispositivos normativos, a seguir elencados, com a seguinte redação:
 
 Art. 27-11. Os servidores públicos estaduais cumprirão jornada de trabalho fixada por Lei e exercerão as atividades laborais nas sedes dos Poderes, Órgãos, Secretarias e Departamentos para os quais foram designados e lotados, vedado o cumprimento das atribuições em locais diversos dos órgãos, ressalvadas as designações para deslocamento a serviço da Administração Pública. (AC)
 
@@ -41,7 +39,7 @@ Art. 27-11. Os servidores públicos estaduais cumprirão jornada de trabalho fix
 
 CEP: 69.300-000 — Boa Vista — Roraima — Brasil — ALE-RR na intemet: www.alsr.gov.br
 
-"Amazónia: Património dos Brasileiros" ♦ rASSIMBLEW
+"Amazónia: Património dos Brasileiros" ♦ rASSIMBLEW LEGISLATIVA
 
 **Art. 2°** É mantido o art. 2° que adita o § 5° ao art. 101, ao texto constitucional vigente com sua redação.
 
@@ -57,7 +55,7 @@ parágrafo único ao Texto Constitucional, passa a vigorar com nova numeração 
 
 Ementa: "Adita-se art. 27-C e parágrafo único ao Texto Constitucional vigente."
 
-**Art. 1°** O Texto Constitucional vigente passa a vigorar acrescido dos
+**Art. 1°** O Texto Constitucional vigente passa a vigorar acrescido dos dispositivos normativos, a seguir elencados, com a seguinte redação:
 
 **Art. 27-C.** O servidor público estadual com deficiência que necessite de horário especial ou responsável legal que cuide diretamente de um dependente (pessoa com deficiência), que comprovadamente necessite de assistência permanente, poderá ter a redução de até 50% (cinquenta por cento) da sua carga horária de trabalho, independentemente de compensação de horário, sem prejuízo de sua integral remuneração, nos termos de sua regulamentação. (AC)
 
@@ -65,7 +63,7 @@ Ementa: "Adita-se art. 27-C e parágrafo único ao Texto Constitucional vigente.
 
 CEP: 69.300-000 — Boa Vista — Roraima — Brasil — ALE-RR na internet: www.aI.rr.gov.br
 
-"Amazônia: Património dos Brasileiro::' fr
+"Amazônia: Património dos Brasileiro::' fr ASSEMBLEIA LEGISLATIVA
 
 **Art. 4°** Esta Emenda Constitucional entra em vigor na data de sua publicação.
 

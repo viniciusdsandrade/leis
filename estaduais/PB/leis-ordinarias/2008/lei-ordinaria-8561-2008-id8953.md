@@ -53,15 +53,9 @@ Paço \_da Assembléia Legislativa do Estado da Paraíba, "Casa de Epitácio Pes
 
 \
 
-ANEXO I Tabela de Vencimento do Grupo Ocupacional de Apoio Judiciário . no exerc1c1o com Vif!encla , . de 2008
+ANEXO I Tabela de Vencimento do Grupo Ocupacional de Apoio Judiciário . no exerc1c1o com Vif!encla , . de 2008 Valores Categoria C lasse Maio/2008 Dezembro/ 2008 A 504,58 578,84 .Agente de Segurança B ..555,90 636,72 Penitenciária c 61 0,60 700,59 A 1.009,22 1.009,22 Técnico Penitenciário B 1.11 o, 19 1.110,19 c 1.221,26 1.221,26
 
-Categoria C lasse Maio/2008 Dezembro/ 2008 A 504,58 578,84 .Agente de Segurança B ..555,90 636,72
-
-c 61 0,60 700,59 A 1.009,22 1.009,22 Técnico Penitenciário B 1.11 o, 19 1.110,19 c 1.221,26 1.221,26
-
-## ANEXO li
-
-com vigência a partir de maio de 2008
+ANEXO li Tabela de Risco de Vida do Grupo Ocupacional de Apoio Judiciário com vigência a partir de maio de 2008
 
 Cate2oria Classe Valores A 449,85 Agente de Segurança Peni~enci ária B 477,38 c 517,72 A 810,00 Técnico Penitenciário B 891,03 c 980,19/
 
@@ -69,28 +63,12 @@ Cate2oria Classe Valores A 449,85 Agente de Segurança Peni~enci ária B 477,38 
 
 ANEXO IH Tabela de Vencimento do Gru po Ocupacional de Apoio Judiciário com vigência no exercício de 2009
 
-Categoria Classe Abril/2009 Setembro 2009 A 712,01 855,11 Agente de Segurança 938,69 B 782,29
+Valores Categoria Classe Abril/2009 Setembro 2009 A 712,01 855,11 Agente de Segurança 938,69 B 782,29 Penitenciária c '861 ,61 1.034,63 A 1.059,68 1.110,14 Técnico Penitenciário B 1.165,69 1.221,20 c 1.282,33 1.343,39
 
-c '861 ,61 1.034,63 A 1.059,68 1.110,14 Técnico Penitenciário B 1.165,69 1.221,20 c 1.282,33 1.343,39
+ANEXO IV Tabela de Risco de Vida do Grupo Ocupacional de Apoio Judiciário com vigência no exercício de 2009
 
-## ANEXO IV
+Valores Categoria Classe Abril/2009 Setembro 2009 A 472,34 494,84 Agente de Segurança B 501,25 525,12 Penitenciária c 543,60 569,49 ' A 850,50 891,00 Técnico Penitenciário B 935,58 980,13 i ·. c 1.029,19 1.078,20
 
-com vigência no exercício de 2009
+ANEXO V Tabela de Vencimento do Grupo Ocupacional de Apoio Judiciário com . " . no exerCICIO VI2CRCJa . . d e 2010 Valores Categoria Classe Abril/2010 Setembro 2010 A 1.012,51 1.180,83 Agente de Segurança B 1.110,73 1.294,68 Penitenciária c 1.224,95 1.428,47 A 1.1.65,65 1.221,16 Técnico Penitenciário B 1.282,26 1.343,32 c 1.410,56 1.477,73
 
-Categoria Classe Abril/2009 Setembro 2009 A 472,34 494,84 Agente de Segurança B 501,25 525,12
-
-c 543,60 569,49 ' A 850,50 891,00 Técnico Penitenciário B 935,58 980,13 i ·. c 1.029,19 1.078,20
-
-ANEXO V Tabela de Vencimento do Grupo Ocupacional de Apoio Judiciário com . " . no exerCICIO VI2CRCJa . . d e 2010
-
-Categoria Classe Abril/2010 Setembro 2010 A 1.012,51 1.180,83 Agente de Segurança B 1.110,73 1.294,68
-
-c 1.224,95 1.428,47 A 1.1.65,65 1.221,16 Técnico Penitenciário B 1.282,26 1.343,32 c 1.410,56 1.477,73
-
-## ANEXO VI
-
-, . d e 2010 . " . no exerciCIO com v1genc1a
-
-Categoria Classe Ab ril/2010 Setembro 201(1 A 519,58 544,32 Agente de Segurança B 551,38 577,63
-
-c 597,96 626,44 A 935,55 980,10 ~ ,Técnico Penitenciário B 1.029,14 1.078,15 ~ c 1.132,11 1.186,02 {.
+ANEXO VI Tabela de Risco de Vida do Grupo Ocupacional de Apoio Judiciário , . d e 2010 . " . no exerciCIO com v1genc1a Valores Categoria Classe Ab ril/2010 Setembro 201(1 A 519,58 544,32 Agente de Segurança B 551,38 577,63 Penitenciária c 597,96 626,44 A 935,55 980,10 ~ ,Técnico Penitenciário B 1.029,14 1.078,15 ~ c 1.132,11 1.186,02 {.

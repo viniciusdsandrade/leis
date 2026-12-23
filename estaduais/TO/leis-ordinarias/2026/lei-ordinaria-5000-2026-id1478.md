@@ -57,6 +57,10 @@ VIII – técnico regional de educação;
 
 IX – técnicos da Secretaria da Educação;
 
+X – Coordenador de Programas e Projetos;
+
+XI – Professor Inspetor; e
+
 XII – Psicólogos, assistentes sociais e psicopedagogos
 
 **§2º** Os critérios para a concessão da Gratificação de Incentivo serão regulamentados por ato do Chefe do Poder Executivo.
@@ -102,6 +106,10 @@ VII – Coordenador Administrativo e Financeiro;
 VIII – Técnico Regional de Educação;
 
 IX – Técnico da Secretaria de Estado da Educação;
+
+X – Coordenador de Programas e Projetos;
+
+XI – Professor Inspetor; e
 
 XII - Psicólogos, assistentes sociais e psicopedagogos.
 

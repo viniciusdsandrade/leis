@@ -29,7 +29,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** O art. 6° do Capítulo I do Título I do Livro I da Lei
+**Art. 1º** O art. 6° do Capítulo I do Título I do Livro I da Lei Complementar nº 96, de 03 de dezembro de 201 O, passa a viger com a seguinte redação:
 
 "Art. 6º São órgãos do Tribunal de Justiça:
 
@@ -69,7 +69,7 @@ art. 7°-A, que passa a viger com a seguinte redação:
 
 **§ 3°** Resolução do Tribunal de Justiça da Paraíba disporá sobre a instalação do órgão especial. "
 
-**Art. 3º** O art. 8º do Capítulo 1 do Título 1 do Livro 1 da Lei
+**Art. 3º** O art. 8º do Capítulo 1 do Título 1 do Livro 1 da Lei Complementar nº 96, de 03 de dezembro de 201 O, passa a viger com a seguinte redação:
 
 "Art. 8º Há, no Tribunal de Justiça, uma seção especializada cível, composta por oito desembargadores, recaindo a escolha nos dois mais antigos de cada câmara cível.
 
@@ -99,7 +99,7 @@ art. 7°-A, que passa a viger com a seguinte redação:
 
 **§ 4º** As regras dispostas neste artigo se aplicam às ausências dos juízes substitutos em segundo grau superiores a trinta dias. "
 
-**Art. 7°** O caput do art. 331 do Título IV do Livro II da Lei
+**Art. 7°** O caput do art. 331 do Título IV do Livro II da Lei Complementar nº 96, de 03 de dezembro de 201 O, passa a viger com a seguinte redação:
 
 "Art. 331 . A cessão de servidor do Poder Judiciário do Estado para outro Poder ou órgão da federação dependerá de aprovação da maioria dos membros votantes do Tribunal d Justiça presentes à sessão. "
 

@@ -469,17 +469,15 @@ RECEITAS CORRENTES 10.284.336,00 DEPESAS CORRENTES 0,00 RECEITAS DE CAPITAL 0,00
 
 PROJETO DE LEI N° 061/15 que "Estima a receita e fixa a despesa do Estado de Roraima para o exercício financeiro de 2016' AUTORIA: Comissão Mista de Orçamento, Fiscalização, Financeira, Tributação e Con
 
-TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa í X) Aditiva ( ) Aglutinativa ( )
+Emenda N°\_ TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa í X) Aditiva ( ) Aglutinativa ( )
 
-Secretaria de Estado de Infra-estrutura 21 Secretaria de Estado de Segurança Pública 19
-
-Secretaria de Estado da Infra-Estrutura 21.101 Corpo de Bombeiros Militar do Estado de Roraima 19.102
+CANCELAMENTO SUPLEMENTAÇÃO ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Secretaria de Estado de Infra-estrutura 21 Secretaria de Estado de Segurança Pública 19 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da Infra-Estrutura 21.101 Corpo de Bombeiros Militar do Estado de Roraima 19.102
 
 FUNCIONAL / PROGRAMÁTICA: 26.782.075 FUNCIONAL / PROGRAMÁTICA: 06.182.012
 
-Manutenção de Rodovias Estaduais 2228 Execução das Atividades de Defesa Civil 2016
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Manutenção de Rodovias Estaduais 2228 Execução das Atividades de Defesa Civil 2016
 
-3.3.90.39 101 3.000.000,00 3.3.90.39 101 3.000.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 3.3.90.39 101 3.000.000,00 3.3.90.39 101 3.000.000,00
 
 TOTAL 3.000.000,00 TOTAL 3.000.000,00
 
@@ -489,15 +487,19 @@ Justificativa: Prover recursos para atender as necessidades de Defesa Civil no E
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização, Financeira, Tributação e Con
 
+Emenda N°\_
+
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa í X) Aditiva ( ) Aglutinativa ( )
 
-Secretaria de Estado de Infra-estrutura 21 Secretaria de Estado de Segurança Pública 19
-
-Secretaria de Estado da Infra-Estrutura 21.101 Corpo de Bombeiros Militar do Estado de Roraima 19.102
+CANCELAMENTO SUPLEMENTAÇÃO ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Secretaria de Estado de Infra-estrutura 21 Secretaria de Estado de Segurança Pública 19 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da Infra-Estrutura 21.101 Corpo de Bombeiros Militar do Estado de Roraima 19.102
 
 FUNCIONAL / PROGRAMÁTICA: 26.782.075 FUNCIONAL / PROGRAMÁTICA: 06.182.012
 
+TÍTULO (AÇÃO): TÍTULO (AÇÃO):
+
 Manutenção de Estradas Vicinais 2226 Execução das Atividades de Defesa Civil 2016
+
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR
 
 3.3.90.39 101 3.000.000,00 3.3.90.39 101 3.000.000,00
 
@@ -509,15 +511,17 @@ Justificativa: Prover recursos para atender as necessidades de Defesa Civil no E
 
 AUTORIA: Comissão de Orçamento, Fiscalização, Financeira, Tributação e Controle
 
+Emenda N°\_
+
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa í X) Aditiva ( ) Aglutinativa ( )
 
-Secretaria de Estado da Gestão Estratégica e Administração 15 Secretaria de Estado do Planejamento e Desenvolvimento 16
-
-15101 Secretaria de Estado do Planejamento e Desenvolvimento 16.101
+CANCELAMENTO SUPLEMENTAÇÃO ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Secretaria de Estado da Gestão Estratégica e Administração 15 Secretaria de Estado do Planejamento e Desenvolvimento 16 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: 15101 Secretaria de Estado do Planejamento e Desenvolvimento 16.101
 
 FUNCIONAL / PROGRAMÁTICA: 04.122.010 FUNCIONAL / PROGRAMÁTICA: 04.121.090
 
-Manutenção e Conservação de Bens Imóveis da SEGAD 4108 Estudos e Pesquisas Sócios-Economica 2265
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Manutenção e Conservação de Bens Imóveis da SEGAD 4108 Estudos e Pesquisas Sócios-Economica 2265
+
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR
 
 3.3.90.39 101 600.000,00 3.3.50.39 101 600.000,00
 
@@ -531,19 +535,19 @@ Justificativa: .Ampliara oferta de vagas para a formação de capital intelectua
 
 X3sp2^^TJ-C " Amazônia Patrimônio dos Brasileiros "
 
-AUTORIA- Comissão Mista de Orçamento, Fiscalização, Financeira, Tributação e Controle
+PROJETO DE LEI N° 061/15 que "Estima a receita e fixa a despesa do Estado de Roraima para o exercício financeiro de 2016" AUTORIA- Comissão Mista de Orçamento, Fiscalização, Financeira, Tributação e Controle
 
 Emenda Nc
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa í X) Aditiva ( ) Aglutinativa ( )
 
-CA/VCEL4ME/vTO SUPLEMENTAÇÃO
-
-Secretaria de Estado da Saúde 20 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTARIA: UNIDADE ORÇAMENTÁRIA: Fundo Estadual de Saúde 20.601 Fundo Estadual de Saúde 20.601
+CA/VCEL4ME/vTO SUPLEMENTAÇÃO ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Secretaria de Estado da Saúde 20 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTARIA: UNIDADE ORÇAMENTÁRIA: Fundo Estadual de Saúde 20.601 Fundo Estadual de Saúde 20.601
 
 FUNCIONAL / PROGRAMÁTICA: 10.302.078 FUNCIONAL / PROGRAMÁTICA: 10.305.038
 
-Implementação de Ações de Vigilância Epidemiológica e Assistência Especializada em Saúde 2174 2176 Ambiental, Prevenção e Controle de Doenças
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Implementação de Ações de Vigilância Epidemiológica e Assistência Especializada em Saúde 2174 2176 Ambiental, Prevenção e Controle de Doenças
+
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR
 
 3.3.90.34 101 400.000,00 3.3.50.39 101 400.000,00
 
@@ -555,15 +559,17 @@ Justificativa: atender a Liga de Combateao Câncer para melhoria de seu funciona
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização, Financeira, Tributação e Con
 
+Emenda N°\_
+
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa í X) Aditiva ( ) Aglutinativa ( )
 
-Secretaria de Estado da Infra-Estrutura 21 Secretaria de Estado de Segurança Pública 19
-
-Secretaria de Estado da Infra-Estrutura 21.101 Polícia Civil do Estado de Roraima 19.105
+CANCELAMENTO SUPLEMENTAÇÃO ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Secretaria de Estado da Infra-Estrutura 21 Secretaria de Estado de Segurança Pública 19 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da Infra-Estrutura 21.101 Polícia Civil do Estado de Roraima 19.105
 
 FUNCIONAL / PROGRAMÁTICA: 26.782.075 FUNCIONAL / PROGRAMÁTICA: 06.183.037
 
 Construção de Obras de Artes Especiais 3341 Construção das Unidades de Polícia Civil e Técnica 3290
+
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR
 
 4.4.90.51 102 2.200.000,00 4.4.90.51 102 2.200.000,00
 
@@ -577,15 +583,15 @@ Justificativa: Prover recursos para atender as demandas da sociedade, prestadas 
 
 PROJETO DE LEI N° 061/15 que "Estimaa receita e fixa a despesa do Estado de Roraima para o exercíciofinanceiro de 2016" Comissão Mista de Orçamento, Fiscalização, Financeira, Tributação e AUTORIA: Controle
 
-TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa í X) Aditiva ( ) Agluti nativa ( )
+Emenda N°\_ TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa í X) Aditiva ( ) Agluti nativa ( )
 
-Secretaria de Estado da Educação e Desporto 17 Secretaria de Estado da Educação e Desporto 17
-
-Secretaria de Estado da Educação e Desporto 17.101 Secretaria de Estado da Educação e Desporto 17.101
+CANCELAMENTO SUPLEMENTAÇÃO ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Secretaria de Estado da Educação e Desporto 17 Secretaria de Estado da Educação e Desporto 17 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da Educação e Desporto 17.101 Secretaria de Estado da Educação e Desporto 17.101
 
 FUNCIONAL / PROGRAMÁTICA: 12.122.010 FUNCIONAL / PROGRAMÁTICA: 27.812.030
 
-Manutenção e Conservação de Bens Imóveis da SEED 4111 Apoio a Eventos Desportivo e de Lazer Comunitário 2275
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Manutenção e Conservação de Bens Imóveis da SEED 4111 Apoio a Eventos Desportivo e de Lazer Comunitário 2275
+
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR
 
 3.3.90.39 101 100.000,00 3.3.50.39 101 100.000,00
 
@@ -597,15 +603,19 @@ Justificativa: Suplementar recursos visando a melhoria das condições de açõe
 
 AUTORIA Com'ssão Mista de Orçamento, Fiscalização, Financeira, Tributação e Controle
 
+Emenda N°\_
+
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa (X) Aditiva ( ) Aglutinativa ( )
 
-Secretaria de Estado da Saúde 20 Secretaria de Estado da Saúde 20
+CANCELAMENTO SUPLEMENTAÇÃO
 
-Fundo Estadual de Saúde 20.601 Fundo Estadual de Saúde 20.601
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Secretaria de Estado da Saúde 20 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Fundo Estadual de Saúde 20.601 Fundo Estadual de Saúde 20.601
 
 FUNCIONAL / PROGRAMÁTICA: 10.302.078 FUNCIONAL / PROGRAMÁTICA: 10.305.038
 
-Implementação de Ações de Vigilância Epidemiológica e Assistência Especializada em Saúde 2174 2176 Ambiental, Prevenção e Controle de Doenças
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Implementação de Ações de Vigilância Epidemiológica e Assistência Especializada em Saúde 2174 2176 Ambiental, Prevenção e Controle de Doenças
+
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR
 
 3.3.90.34 101 100.000,00 3.3.50.39 101 100.000,00
 
@@ -617,15 +627,21 @@ Justificativa: Suplementar recursos visando atender serviços de atenção a pes
 
 PROJETO DE LEI N° 061/15 que "Estima a receitae fixa a despesa do Estado de Roraima para o exercício financeiro de 2016" Comissão Mista de Orçamento, Fiscalização, Financeira, Tributação e AUTORIA: Controle
 
+Emenda N°\_
+
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa í X) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO:
 
 Secretaria de Estado da Agricultura, Pecuária e Abastecimento 18 Secretaria de Estado da Agricultura, Pecuária e Abastecimento 18
 
-18.101 18.101
+UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: 18.101 18.101
 
 FUNCIONAL / PROGRAMÁTICA: 20.605.034 FUNCIONAL / PROGRAMÁTICA: 20.605.034
 
-Apoio a comercialização da produção Agropecuária 2284 Apoio a comercialização da produção Agropecuária 2284
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Apoio a comercialização da produção Agropecuária 2284 Apoio a comercialização da produção Agropecuária 2284
+
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR
 
 3.3.90.39 101 300.000,00 4.4.40.51 101 300.000,00
 
@@ -639,15 +655,17 @@ Justificativa: Suplementar recursos visando contribuir com a promoção do agron
 
 PROJETO DE LEI N° 061/15 que "Estima a receita e fixa a despesa do Estado de Roraima para o exercício financeiro de 2016' AUTORIA: Comissão de Orçamento, Fiscalização Financeira, Tributação e Controle
 
+Emenda N°\_
+
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa í X) Aditiva ( ) Aglutinativa ( )
 
-Secretaria de Estado da Educação e Desporto 17 Secretaria de Estado da Educação e Desporto 17
-
-Secretaria de Estado da Educação e Desporto 17.101 Secretaria de Estado da Educação e Desporto 17.101
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Secretaria de Estado da Educação e Desporto 17 Secretaria de Estado da Educação e Desporto 17 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da Educação e Desporto 17.101 Secretaria de Estado da Educação e Desporto 17.101
 
 FUNCIONAL / PROGRAMÁTICA: 12.122.010 FUNCIONAL / PROGRAMÁTICA: 12.362.080
 
-Manutenção e Conservação de bens Imóveis da SEED 4111 Construção de Unidade Educacionais e de Apoio Pedagógico 3318
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Manutenção e Conservação de bens Imóveis da SEED 4111 Construção de Unidade Educacionais e de Apoio Pedagógico 3318
+
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR
 
 3.3.90.39 145 10.053.060,00 4.4.90.51 145 10.053.060,00
 
@@ -659,15 +677,17 @@ Justificativa: Suplementar recursos visando a construção da sede do CME-RR, ga
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização, Financeira, Tributação e Con
 
+Emenda N°\_
+
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa í X) Aditiva ( ) Aglutinativa ( )
 
-Secretaria de Estado da Infra-Estrutura 21 Secretaria de Estado da Agricultura, Pecuária e Abastecimento 18
-
-Instituto de Terras e Colonização do Estado de Roraima- Secretaria de Estado da Infra-Estrutura 21.101 18.301 ITERAIMA
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Secretaria de Estado da Infra-Estrutura 21 Secretaria de Estado da Agricultura, Pecuária e Abastecimento 18 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Instituto de Terras e Colonização do Estado de Roraima- Secretaria de Estado da Infra-Estrutura 21.101 18.301 ITERAIMA
 
 FUNCIONAL / PROGRAMÁTICA: 17.512.049 FUNCIONAL / PROGRAMÁTICA: 21.631.035
 
-Elaboração, Execução e Gestão de Projetos de Infra-Estrutura 3452 Demarcação e Titulação de Lotes em áreas Rurais 3120 em Saneamento Básico em Áreas urbanas e Rurais
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Elaboração, Execução e Gestão de Projetos de Infra-Estrutura 3452 Demarcação e Titulação de Lotes em áreas Rurais 3120 em Saneamento Básico em Áreas urbanas e Rurais
+
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR
 
 3.3.90.39 101 700.000,00 3.3.90.39 101 2.250.000,00 4.4.90.51 101 1.000.000,00 4.4.90.51 101 550.000,00
 
@@ -679,15 +699,17 @@ Justificativa: Propocionar condições para atender ações de Demarcação e Ti
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização, Financeira, Tributação e Con
 
+Emenda N°\_
+
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa (X) Aditiva ( ) Aglutinativa ( )
 
-Secretaria de Estado da Infra-Estrutura 21 Secretaria de Estado da Agricultura, Pecuária e Abastecimento 18
-
-Instituto de Terras e Colonização do Estado de Roraima- Secretaria de Estado da Infra-Estrutura 21.101 18.301 ITERAIMA
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Secretaria de Estado da Infra-Estrutura 21 Secretaria de Estado da Agricultura, Pecuária e Abastecimento 18 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Instituto de Terras e Colonização do Estado de Roraima- Secretaria de Estado da Infra-Estrutura 21.101 18.301 ITERAIMA
 
 FUNCIONAL / PROGRAMÁTICA: 26.7/82.075 FUNCIONAL / PROGRAMÁTICA: 21.631.035
 
 Construção de Obras de Artes Especiais 3341 Demarcação e Titulação de Lotes em áreas Rurais 3120
+
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR
 
 4.4.90.51 102 2.400.000,00 3.3.90.39 102 2.400.000,00
 
@@ -699,13 +721,17 @@ Justificativa: Propocionar condições para atender ações de Demarcação e Ti
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização, Financeira, Tributação e Con
 
+Emenda N°\_
+
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa (X) Aditiva ( ) Aglutinativa ( )
 
-ÓRGÃO: ORGAO: Secretaria de Estado da Infra-Estrutura 21 Secretaria de Estado da Agricultura, Pecuária e Abastecimento 18 UNIDADE ORÇAMENTARIA: UNIDADE ORÇAMENTARIA: Instituto de Terras e Colonização do Estado de Roraima- Secretaria de Estado da Infra-Estrutura 21.101 18.301 ITERAIMA
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ORGAO: Secretaria de Estado da Infra-Estrutura 21 Secretaria de Estado da Agricultura, Pecuária e Abastecimento 18 UNIDADE ORÇAMENTARIA: UNIDADE ORÇAMENTARIA: Instituto de Terras e Colonização do Estado de Roraima- Secretaria de Estado da Infra-Estrutura 21.101 18.301 ITERAIMA
 
 FUNCIONAL / PROGRAMÁTICA: 26.7/82.075 FUNCIONAL / PROGRAMÁTICA: 21.631.035
 
 Construção de Obras de Artes Especiais 3341 Demarcação e Titulação de Lotes em áreas Rurais 3120
+
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR
 
 4.4.90.51 102 400.000,00 3.3.90.39 102 400.000,00
 
@@ -717,17 +743,17 @@ Justificativa: Propocionar condições para atender ações de Demarcação e Ti
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização, Financeira, Tributação e Con
 
+Emenda N°\_
+
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa l X) Aditiva ( ) Aglutinativa ( )
 
-Secretaria de Estado da Infra-Estrutura 21 Secretaria de Estado da Agricultura, Pecuária e Abastecimento 18
-
-Secretaria de Estado da Infra-Estrutura Instituto de Terras e Colonização do Estado de Roraima- 21.101 18.301 ITERAIMA
+CANCELAMENTO SUPLEMENTAÇÃO ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Secretaria de Estado da Infra-Estrutura 21 Secretaria de Estado da Agricultura, Pecuária e Abastecimento 18 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da Infra-Estrutura Instituto de Terras e Colonização do Estado de Roraima- 21.101 18.301 ITERAIMA
 
 FUNCIONAL / PROGRAMÁTICA: 26.782.075 FUNCIONAL / PROGRAMÁTICA: 21.631.035
 
 Manutenção de Obras de Arte Especiais 2227 Demarcação e Titulação de Lotes em áreas Rurais 3120
 
-3.3.90.39 101 1.080.000,00 3.3.90.39 101 1.080.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 3.3.90.39 101 1.080.000,00 3.3.90.39 101 1.080.000,00
 
 TOTAL 1.080.000,00 TOTAL 1.080.000,00
 
@@ -737,17 +763,17 @@ Justificativa: Propocionar condições para atender ações de Demarcação e Ti
 
 PROJETO DE LEI N° 061/15 que "Estima a receita e fixa a despesa do Estado de Roraima para o exercício financeiro de 2016' AUTORIA: Comissão Mista de Orçamento, Fiscalização, Financeira, Tributação e Con
 
+Emenda N°\_
+
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa (X) Aditiva ( ) Aglutinativa ( )
 
-Secretaria de Estado da Infra-Estrutura 21 Secretaria de Estado da Agricultura, Pecuária e Abastecimento 18
-
-Secretaria de Estado da Infra-Estrutura Instituto de Terras e Colonização do Estado de Roraima- 21.101 18.301 ITERAIMA
+CANCELAMENTO SUPLEMENTAÇÃO ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Secretaria de Estado da Infra-Estrutura 21 Secretaria de Estado da Agricultura, Pecuária e Abastecimento 18 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da Infra-Estrutura Instituto de Terras e Colonização do Estado de Roraima- 21.101 18.301 ITERAIMA
 
 FUNCIONAL / PROGRAMÁTICA: 26.782.075 FUNCIONAL / PROGRAMÁTICA: 21.631.035
 
 Construção de Obras de Arte Especiais 3340 Demarcação e Titulação de Lotes em áreas Rurais 3120
 
-4.4.90.51 101 1.000.000,00 3.3.90.39 101 1.000.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 4.4.90.51 101 1.000.000,00 3.3.90.39 101 1.000.000,00
 
 TOTAL 1.000.000,00 TOTAL 1.000.000,00
 
@@ -757,13 +783,17 @@ Justificativa: Propocionar condições para atender ações de Demarcação e Ti
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização, Financeira, Tributação e Con
 
+Emenda N°\_
+
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( Modificativa (X) Aditiva ( ) Aglutinativa ( )
 
-Governadoria 13 Secretaria de Estado da Agricultura, Pecuária e Abastecimento 18 UNIDADE ORÇAMENTARIA: UNIDADE ORÇAMENTÁRIA: Instituto de Terras e Colonização do Estado de Roraima- Casa Civil 13.101. 18.301 ITERAIMA
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Governadoria 13 Secretaria de Estado da Agricultura, Pecuária e Abastecimento 18 UNIDADE ORÇAMENTARIA: UNIDADE ORÇAMENTÁRIA: Instituto de Terras e Colonização do Estado de Roraima- Casa Civil 13.101. 18.301 ITERAIMA
 
 FUNCIONAL / PROGRAMÁTICA: 04,122.060 FUNCIONAL / PROGRAMÁTICA: 21.631.035
 
 Organização do Cerimonial Público 2072 Demarcação e Titulação de Lotes em áreas Rurais 3120
+
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR
 
 3.3.90.39 101 270.000,00 3.3.90.39 101 270.000,00
 
@@ -775,15 +805,17 @@ Justificativa: propocionar condições para atender ações de Demarcação e Ti
 
 PROJETO DE LEI N° 061/15 que "Estimaa receita e fixa a despesa do Estado de Roraima para o exercício financeiro de 2016" AUTORIA: Dep. Ângela àguida Portella
 
+Emenda N°\_
+
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ÍX) Aditiva ( ) Aglutinativa ( )
 
-Secretaria de Estado da Infra-estrutura 21
-
-Secretaria de Estado da Infra-estrutura 21.101
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Secretaria de Estado da Infra-estrutura 21 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da Infra-estrutura 21.101
 
 FUNCIONAL / PROGRAMÁTICA: FUNCIONAL / PROGRAMÁTICA: 26.782.075
 
-Manutenção de Estradas Vicinais 2226
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Manutenção de Estradas Vicinais 2226
+
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR
 
 3.3.90.39 101 2.400.000,00
 
@@ -797,15 +829,17 @@ ASecretaria de Estado do Planejamento e Desenvolvimento informará ao Secretári
 
 AUTORIA: Dep. Aurelina Medeiros
 
+Emenda N°\_
+
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ÍX) Aditiva ( ) Aglutinativa ( )
 
-Secretaria de Estado da Infra-estrutura 21
-
-Secretaria de Estado da Infra-estrutura 21.101
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Secretaria de Estado da Infra-estrutura 21 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da Infra-estrutura 21.101
 
 FUNCIONAL / PROGRAMÁTICA: FUNCIONAL / PROGRAMÁTICA: 26.782.075
 
-Manutenção de Estradas Vicinais 2226
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Manutenção de Estradas Vicinais 2226
+
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR
 
 3.3.90.39 101 2.400.000,00
 
@@ -823,9 +857,11 @@ Emenda N°
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X) Aditiva ( ) Aglutinativa ( )
 
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO:
+
 Secretaria de Estado da Fazenda 22 Governadoria 13
 
-Fundo de Modernização e Desenvolvimento Fazendário - Empresa Rádio e Televisão Difusora de Roraima - 22.102 13.401 FUNSEFAZ RADIORAIMA
+UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Fundo de Modernização e Desenvolvimento Fazendário - Empresa Rádio e Televisão Difusora de Roraima - 22.102 13.401 FUNSEFAZ RADIORAIMA
 
 FUNCIONAL / PROGRAMÁTICA: 04.123.051 FUNCIONAL / PROGRAMÁTICA: 24.722.013
 
@@ -851,11 +887,11 @@ Emenda N°
 
 TIPO DE EMENDA: Supressiva ( Substitutiva ( ) Modificativa ( X) Aditiva ( ) Aglutinativa ( )
 
-Secretaria de Estado da Fazenda 22 Secretaria de Estado da Cultura 34 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTARIA: Operações Especiais 22601 Secretaria de Estado da Cultura 34.101
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Secretaria de Estado da Fazenda 22 Secretaria de Estado da Cultura 34 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTARIA: Operações Especiais 22601 Secretaria de Estado da Cultura 34.101
 
 FUNCIONAL / PROGRAMÁTICA: 04.123.051 FUNCIONAL / PROGRAMÁTICA: 13.392.031
 
-Operacionalização do Fundo de Modernização e 2252 Fomento à Difusão Cultural 2425 Desenvolvimento Fazendário - FUNSEFAZ
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Operacionalização do Fundo de Modernização e 2252 Fomento à Difusão Cultural 2425 Desenvolvimento Fazendário - FUNSEFAZ
 
 NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR (R$)
 
@@ -873,15 +909,17 @@ Justificativa: Suplemetaçâo de dotações orçamentárias destinada ao fomento
 
 AUTORIA: Dep. Coronel Chagas
 
+Emenda N°\_
+
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa í X1 Aditiva ( ) Aglutinativa ( )
 
-Secretaria de Estado da Educação e Desporto - SEED 17 Secretaria de Estado da Educação e Desporto - SEED 17
-
-Secretaria de Estado da Educação e Desporto - SEED 17.101 Secretaria de Estado da Educação e Desporto - SEED 17.101
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Secretaria de Estado da Educação e Desporto - SEED 17 Secretaria de Estado da Educação e Desporto - SEED 17 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da Educação e Desporto - SEED 17.101 Secretaria de Estado da Educação e Desporto - SEED 17.101
 
 FUNCIONAL / PROGRAMÁTICA: 12.361.080 FUNCIONAL / PROGRAMÁTICA: 27.812.030
 
-Manutenção e Fortalecimento da Educação Básica e Reforma de Unidades Desportivas 2194 2363 Assistência ao Educando
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Manutenção e Fortalecimento da Educação Básica e Reforma de Unidades Desportivas 2194 2363 Assistência ao Educando
+
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR
 
 3.3.90.32 101 600.000,00 3.3.40.39 101 600.000,00
 
@@ -891,17 +929,19 @@ META: prover recursos para realização de obras de iluminação dos campos de f
 
 AUTORIA: Dep. Chico Guerra
 
+Emenda N°\_
+
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa í X) Aditiva ( ) Aglutinativa ( )
 
-ÓRGÃO: ORGAO:
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ORGAO:
 
-Secretaria de Estado da Infra-estrutura 21 Secretaria de Estado da Infra-estrutura 21
-
-Secretaria de Estado da Infra-estrutura 21.101 Secretaria de Estado da Infra-estrutura 21.101
+Secretaria de Estado da Infra-estrutura 21 Secretaria de Estado da Infra-estrutura 21 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da Infra-estrutura 21.101 Secretaria de Estado da Infra-estrutura 21.101
 
 FUNCIONAL / PROGRAMÁTICA: 26.782.075 FUNCIONAL / PROGRAMÁTICA: 26.782.075
 
-Manutenção de Rodovias Federais 2223 Manutenção de Estradas Vicinais 2226
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Manutenção de Rodovias Federais 2223 Manutenção de Estradas Vicinais 2226
+
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR
 
 3.3.90.39 101 2.100.000,00 3.3.40.39 101 2.100.000,00
 
@@ -917,13 +957,15 @@ Emenda Nc
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ÍX) Aditiva ( ) Aglutinativa ( )
 
-ÓRGÃO: ORGAO:
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ORGAO:
 
 Secretaria de Estado do índio 27.000 Secretaria de Estado do índio 27.000 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTARIA: Secretaria de Estado do índio 27.101 Secretaria de Estado do índio 27.101
 
 FUNCIONAL / PROGRAMÁTICA: 14.423.087 FUNCIONAL / PROGRAMÁTICA: 14.423.087
 
-Fomento as Atividades Produtivas Auto Sustentáveis em Fomento as Atividades Produtivas Auto Sustentáveis em 2235 2235 Terras Indígenas Terras Indígenas
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Fomento as Atividades Produtivas Auto Sustentáveis em Fomento as Atividades Produtivas Auto Sustentáveis em 2235 2235 Terras Indígenas Terras Indígenas
+
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR
 
 3.3.90.32 101 300.000 3.3.50.39 101 300.000
 
@@ -935,13 +977,17 @@ Justificativa: Mobilização social e educativa dos povos indígenas.
 
 AUTORIA: Dep. Chico Mozart
 
+Emenda N°\_
+
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ÍX) Aditiva ( ) Aglutinativa ( )
 
-Secretaria de Estado de Infra-estrutura 21 Secretaria de Estado de Infra-estrutura 21 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTARIA: Secretaria de Estado da Infra-Estrutura 21.101 Secretaria de Estado da Infra-Estrutura 21.101
+CANCELAMENTO SUPLEMENTAÇÃO ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Secretaria de Estado de Infra-estrutura 21 Secretaria de Estado de Infra-estrutura 21 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTARIA: Secretaria de Estado da Infra-Estrutura 21.101 Secretaria de Estado da Infra-Estrutura 21.101
 
 FUNCIONAL / PROGRAMÁTICA: 26.782.075 FUNCIONAL / PROGRAMÁTICA: 26.782.075
 
-Manutenção de Estradas Vicinais 2226 Manutenção de Estradas Vicinais 2226
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Manutenção de Estradas Vicinais 2226 Manutenção de Estradas Vicinais 2226
+
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR
 
 3.3.90.39 101 300.000,00 3.3.40.39 101 300.000,00
 
@@ -953,15 +999,19 @@ Justificativa: Suplementar recursos viando a melhoria dascondições da infra-es
 
 AUTORIA: Dep. Dhiego Coelho
 
+Emenda N°\_
+
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa (X) Aditiva ( ) Aglutinativa ( )
 
-Governadoria 13 Secretaria de Estado da Cultura - SECULT 34
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
 
-Casa Civil 13.101 Secretaria de Estado da Cultura - SECULT 34.101
+ÓRGÃO: ÓRGÃO: Governadoria 13 Secretaria de Estado da Cultura - SECULT 34 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Casa Civil 13.101 Secretaria de Estado da Cultura - SECULT 34.101
 
 FUNCIONAL / PROGRAMÁTICA: 04.122.010 FUNCIONAL / PROGRAMÁTICA: 13.392.031
 
-Manutenção de Serviços de Transportes da CASA CIVIL 4203 Fomento à Difusão Cultural 2425
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Manutenção de Serviços de Transportes da CASA CIVIL 4203 Fomento à Difusão Cultural 2425
+
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR
 
 3.3.90.30 101 100.000,00 3.3.50.39 101 150.000,00 3.3.90.39 101 50.000,00
 
@@ -973,13 +1023,17 @@ Justificativa: Reforçode dotação orçamentária objetivando apoiar a realiza�
 
 AUTORIA: Dep. Dhiego Coelho
 
+Emenda N°\_
+
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ÍX) Aditiva ( ) Aglutinativa ( )
 
-Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTARIA: Fundo Estadual de Saúde 20.601
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTARIA: Fundo Estadual de Saúde 20.601
 
 FUNCIONAL / PROGRAMÁTICA: FUNCIONAL / PROGRAMÁTICA: 10.302.078
 
-Aparelhamento de Unidades de Saúde 3298
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Aparelhamento de Unidades de Saúde 3298
+
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR
 
 4.4.90.52 109 150.000,00
 
@@ -993,15 +1047,17 @@ Obs.: ASecretaria de Estado do Planejamento e Desenvolvimento informará ao Secr
 
 AUTORIA: Dep. Dhiego Coelho
 
+Emenda N°\_
+
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa l X) Aditiva ( ) Aglutinativa ( )
 
-Govemadoria 13 Secretaria de Estado da Segurança Pública 19
-
-Casa Civil 13.101 Polícia Militar do Estado de Roraima 19103
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Govemadoria 13 Secretaria de Estado da Segurança Pública 19 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Casa Civil 13.101 Polícia Militar do Estado de Roraima 19103
 
 FUNCIONAL / PROGRAMÁTICA: 04.122.060 FUNCIONAL / PROGRAMÁTICA: 06.181.037
 
-Organização do Cerimonial Público 2072 Policiamento Preventivo 2049
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Organização do Cerimonial Público 2072 Policiamento Preventivo 2049
+
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR
 
 3.3.90.39 101 320.000,00 3.3.90.39 101 320.000,00
 
@@ -1011,13 +1067,17 @@ META: Aquisiçãode uma viatura, quatro motocicletase cinco fuzis. SC Justificat
 
 AUTORIA: Dep. Dhiego Coelho
 
+Emenda N°\_
+
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( Modificativa (X) Aditiva ( ) Aglutinativa ( )
 
-ÓRGÃO: ORGAO: Governadoria 13 Secretaria de Estado de Planejamento e Desenvolvimento 16 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTARIA: Instituto de Amparo à Ciência, Tecnologia e Inovação do Casa Civil 13.101 16.301 Estado de Roraima - IACTI-RR
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ORGAO: Governadoria 13 Secretaria de Estado de Planejamento e Desenvolvimento 16 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTARIA: Instituto de Amparo à Ciência, Tecnologia e Inovação do Casa Civil 13.101 16.301 Estado de Roraima - IACTI-RR
 
 FUNCIONAL / PROGRAMÁTICA: 04.244.060 FUNCIONAL / PROGRAMÁTICA: 19.571.084
 
-Promoção de Eventos Sócio-Políticos 2153 Infraestrutura para Pesquisa e Desenvolvimento 3542
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Promoção de Eventos Sócio-Políticos 2153 Infraestrutura para Pesquisa e Desenvolvimento 3542
+
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR
 
 3.3.90.35 101 160.000,00 3.3.90.39 101 260.000,00 3.3.90.39 101 100.000,00
 
@@ -1029,15 +1089,17 @@ y^ Justificativa: Reforçode dotação na Ação Infraestruturapara Pesquisa e D
 
 AUTORIA: Dep. Dhiego Coelho
 
+Emenda N°\_
+
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa l X ) Aditiva Aglutinativa ( )
 
-Governadoria 13 Secretaria de Estado de Planejamento e Desenvolvimento 16
-
-Instituto de Amparo à Ciência, Tecnologia e Inovação do Casa Civil 13.101 16.301 Estado de Roraima - IACTI-RR
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Governadoria 13 Secretaria de Estado de Planejamento e Desenvolvimento 16 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Instituto de Amparo à Ciência, Tecnologia e Inovação do Casa Civil 13.101 16.301 Estado de Roraima - IACTI-RR
 
 FUNCIONAL / PROGRAMÁTICA: 14.422.037 FUNCIONAL / PROGRAMÁTICA: 19.571.084
 
-Promoção da Cidadania 2260 Infraestrutura para Pesquisa e Desenvolvimento 3542
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Promoção da Cidadania 2260 Infraestrutura para Pesquisa e Desenvolvimento 3542
+
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR
 
 3.3.90.39 101 100.000,00 3.3.90.39 101 100.000,00
 
@@ -1049,15 +1111,17 @@ Justificativa: Reforço de dotação na Ação Infraestrutura para Pesquisa e De
 
 AUTORIA: Dep. Dhiego Coelho
 
+Emenda N°\_
+
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa (XI Aditiva ( ) Aglutinativa ( )
 
-Governadoria 13 Secretaria de Estado de Planejamento e Desenvolvimento 16
-
-Instituto de Amparo à Ciência, Tecnologia e Inovação do Casa Civil 13.101 16.301 Estado de Roraima - IACTI-RR
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Governadoria 13 Secretaria de Estado de Planejamento e Desenvolvimento 16 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Instituto de Amparo à Ciência, Tecnologia e Inovação do Casa Civil 13.101 16.301 Estado de Roraima - IACTI-RR
 
 FUNCIONAL / PROGRAMÁTICA: 04.122.010 FUNCIONAL / PROGRAMÁTICA: 19.571.084
 
-Manutenção e Conservação de Bens Imóveis da CASA CIVIL 4103 Infraestrutura para Pesquisa e Desenvolvimento 3542
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Manutenção e Conservação de Bens Imóveis da CASA CIVIL 4103 Infraestrutura para Pesquisa e Desenvolvimento 3542
+
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR
 
 3.3.90.30 101 100.000,00 3.3.90.39 101 340.000,00 4.4.90.52 101 240.000,00
 
@@ -1069,15 +1133,17 @@ Justificativa: Reforço de dotação na Ação Infraestrutura para Pesquisa e De
 
 AUTORIA: Dep. Dhiego Coelho
 
+Emenda N°\_
+
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa (X) Aditiva ( ) Aglutinativa ( )
 
-Governadoria 13 Secretaria de Estado da Educação e Desporto 17
-
-Casa Civil 13.101 Universidade Estadual de Roraima - UERR 17.201
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Governadoria 13 Secretaria de Estado da Educação e Desporto 17 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Casa Civil 13.101 Universidade Estadual de Roraima - UERR 17.201
 
 FUNCIONAL / PROGRAMÁTICA: 04.122.010 FUNCIONAL / PROGRAMÁTICA: 12.364.067
 
-Aparelhamento das Unidades Educacionais da Educação Manutenção de Serviços Administrativos Gerais da CASA CIVIL 4303 Superior 3396
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Aparelhamento das Unidades Educacionais da Educação Manutenção de Serviços Administrativos Gerais da CASA CIVIL 4303 Superior 3396
+
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR
 
 3.3.90.30 101 585.000,00 4.4.90.52 101 800.000,00 3.3.90.39 101 215.000,00
 
@@ -1089,15 +1155,17 @@ Justificativa: Reforço de dotação na Ação Aparelhamento das Unidades Educac
 
 !=«^E£ PROJETO DE LEI N° 061/15 que "Estima a receita e fixa a despesa do Estado de Roraima oara o exercício financeiro de 2016" AUTORIA: Dep. Dhiego Coelho
 
+Emenda N°\_
+
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa (X) Aditiva ( ) Aglutinativa ( )
 
-Secretaria de Estado de Infra-estrutura 21 Secretaria de Estado de Infra-estrutura 21
-
-Secretaria de Estado de Infra-estrutura 21.101 Secretaria de Estado de Infra-estrutura 21.101
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Secretaria de Estado de Infra-estrutura 21 Secretaria de Estado de Infra-estrutura 21 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Secretaria de Estado de Infra-estrutura 21.101 Secretaria de Estado de Infra-estrutura 21.101
 
 FUNCIONAL / PROGRAMÁTICA: 26.782.075 FUNCIONAL / PROGRAMÁTICA: 25.752.047
 
-Elaboração, Execução e Gestão de Projetos de Infra-Estrutura Manutenção de Rodovias Federais 2223 3523 de Geração em Energia Elétrica
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Elaboração, Execução e Gestão de Projetos de Infra-Estrutura Manutenção de Rodovias Federais 2223 3523 de Geração em Energia Elétrica
+
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR
 
 3.3.90.39 101 80.000,00 4.4.90.51 101 80.000,00
 
@@ -1109,13 +1177,17 @@ Justificativa: Melhorar as condições de Infra-estrutura em enégia elétrica v
 
 AUTORIA: Dep. Dhiego Coelho
 
+Emenda N°\_
+
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ÍX) Aditiva ( ) Aglutinativa ( )
 
-Secretaria de Estado de Infra-estrutura 21 Secretaria de Estado de Infra-estrutura 21 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTARIA: Secretaria de Estado de Infra-estrutura 21.101 Secretaria de Estado de Infra-estrutura 21.101
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Secretaria de Estado de Infra-estrutura 21 Secretaria de Estado de Infra-estrutura 21 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTARIA: Secretaria de Estado de Infra-estrutura 21.101 Secretaria de Estado de Infra-estrutura 21.101
 
 FUNCIONAL / PROGRAMÁTICA: 15.451.075 FUNCIONAL / PROGRAMÁTICA: 15.451.043
 
-Elaboração e Gestão de Projetos de Infraestrutura 2224 Obras de Infraestrutura Urbanística 3536
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Elaboração e Gestão de Projetos de Infraestrutura 2224 Obras de Infraestrutura Urbanística 3536
+
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR
 
 3.3.90.39 101 200.000,00 4.4.90.51 101 200.000,00
 
@@ -1127,19 +1199,21 @@ Justificativa: Proverrecursos para aplicação em infraestrutura urbanística be
 
 ã& m, ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RORAIMA & " Amazônia Patrimônio dos Brasileiros "
 
-AUTORIA: DEPUTADO EVANGELISTA SIQUEIRA
+PROJETO DE LEI N° 061/15 que "Estima a receita e fixa a despesa do Estado de Roraima para o exercício financeiro de 2016" AUTORIA: DEPUTADO EVANGELISTA SIQUEIRA
+
+Emenda N°\_
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa (X) Aditiva ( ) Aglutinativa ( )
 
-Secretaria de Estado da Infra-Estrutura 21
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
 
-Secretaria de Estado da Infra-Estrutura 21.101
+ÓRGÃO: ÓRGÃO: Secretaria de Estado da Infra-Estrutura 21 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da Infra-Estrutura 21.101
 
 FUNCIONAL / PROGRAMÁTICA: FUNCIONAL / PROGRAMÁTICA: 26.782.075
 
-Manutenção de Estradas e Vicinais 2226
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Manutenção de Estradas e Vicinais 2226
 
-339039 101 500.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 339039 101 500.000,00
 
 TOTAL TOTAL 500.000,00
 
@@ -1149,17 +1223,19 @@ Justificativa: Suplementar recursos visando a melhoria da infra-estrutura aos pr
 
 AUTORIA: DEPUTADO EVANGELISTA SIQUEIRA
 
+Emenda N°\_
+
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa (X) Aditiva ( ) Aglutinativa ( )
 
-Secretaria de Estado de Infra-estrutura 21 Secretaria de Estado de Infra-estrutura 21
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
 
-Secretaria de Estado de Infra-estrutura 21.101 Secretaria de Estado de Infra-estrutura 21.101
+ÓRGÃO: ÓRGÃO: Secretaria de Estado de Infra-estrutura 21 Secretaria de Estado de Infra-estrutura 21 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Secretaria de Estado de Infra-estrutura 21.101 Secretaria de Estado de Infra-estrutura 21.101
 
 FUNCIONAL / PROGRAMÁTICA: 26.782.075 FUNCIONAL / PROGRAMÁTICA: 26.782.075
 
 TITULO (AÇÃO): TÍTULO (AÇÃO): Manutenção de Rodovias Federais 2223 Construção de Obras de Artes Especiais 3341
 
-3.3.90.39 101 400.000,00 4.4.90.51 101 400.000,00 - -
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 3.3.90.39 101 400.000,00 4.4.90.51 101 400.000,00 - -
 
 - -
 
@@ -1175,17 +1251,17 @@ Justificativa: fc suplementar recursos para melhoria das condições de infraest
 
 AUTORIA: DEPUTADO EVANGELISTA SIQUEIRA
 
+Emenda N°\_
+
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa í X) Aditiva ( ) Aglutinativa ( )
 
-Secretaria de Estado de Infra-estrutura 21 Secretaria de Estado de Infra-estrutura 21
-
-Secretaria de Estado de Infra-estrutura 21.101 Secretaria de Estado de Infra-estrutura 21.101
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Secretaria de Estado de Infra-estrutura 21 Secretaria de Estado de Infra-estrutura 21 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Secretaria de Estado de Infra-estrutura 21.101 Secretaria de Estado de Infra-estrutura 21.101
 
 FUNCIONAL / PROGRAMÁTICA 26.782.075 FUNCIONAL / PROGRAMÁTICA: 25.752.048
 
-Elaboração, Execução e Gestão de Projetos de Infraestrutura Manutenção de Rodovias Federais 2223 3450 em Energia.
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Elaboração, Execução e Gestão de Projetos de Infraestrutura Manutenção de Rodovias Federais 2223 3450 em Energia.
 
-3.3.90.39 101 600.000,00 4.4.90.51 101 600.000,00 - -
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 3.3.90.39 101 600.000,00 4.4.90.51 101 600.000,00 - -
 
 - -
 
@@ -1201,17 +1277,17 @@ Justificativa: Suplementar recurso para melhoria das condições de infraestrutu
 
 PROJETO DE LEI N° 061/15 que "Estima a receita e fixa a despesa do Estado de Roraima para o exercício financeiro de 2016' AUTORIA: DEPUTADO EVANGELISTA SIQUEIRA
 
+Emenda N°\_
+
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa l X) Aditiva ( ) Aglutinativa ( )
 
-Secretaria de Estado de Infra-estrutura 21 Secretaria de Estado de Infra-estrutura 21
-
-Secretaria de Estado de Infra-estrutura 21.101 Secretaria de Estado de Infra-estrutura 21.101
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Secretaria de Estado de Infra-estrutura 21 Secretaria de Estado de Infra-estrutura 21 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Secretaria de Estado de Infra-estrutura 21.101 Secretaria de Estado de Infra-estrutura 21.101
 
 FUNCIONAL / PROGRAMÁTICA: 26.782.075 FUNCIONAL / PROGRAMÁTICA: 26.782.075
 
-Manutenção de Rodovias Federais 2223 Construção de Obras de Artes Especiais 3341
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Manutenção de Rodovias Federais 2223 Construção de Obras de Artes Especiais 3341
 
-3.3.90.39 101 500.000,00 4.4.90.51 101 500.000,00 - -
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 3.3.90.39 101 500.000,00 4.4.90.51 101 500.000,00 - -
 
 - -
 
@@ -1227,15 +1303,17 @@ ITT Justificativa: Suplementar recursos para melhoria das condições de infraes
 
 AUTORIA: Dep. Gabriel Picanço
 
+Emenda N°\_
+
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa (X) Aditiva ( ) Aglutinativa ( )
 
-Secretaria de Estado da Infra-estrutura 21
-
-Secretaria de Estado da Infra-estrutura 21.101
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Secretaria de Estado da Infra-estrutura 21 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da Infra-estrutura 21.101
 
 FUNCIONAL / PROGRAMÁTICA: FUNCIONAL / PROGRAMÁTICA: 25.752.048
 
-Elaboração, Execução e Gestão de Projeto de Infra-estrutura 3450 em Enerqia Elétrica
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Elaboração, Execução e Gestão de Projeto de Infra-estrutura 3450 em Enerqia Elétrica
+
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR
 
 - 4.4.90.51 101 2.000.000,00 - -
 
@@ -1255,15 +1333,17 @@ Obs.: ASecretaria de Estado do Planejamento e Desenvolvimento informará ao Secr
 
 AUTORIA: Dep. Gabriel Picanço
 
+Emenda N°\_
+
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ÍX) Aditiva ( ) Aglutinativa ( )
 
-Secretaria de Estado da Infra-estrutura 21
-
-Secretaria de Estado da Infra-estrutura 21.101
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Secretaria de Estado da Infra-estrutura 21 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da Infra-estrutura 21.101
 
 FUNCIONAL / PROGRAMÁTICA: FUNCIONAL / PROGRAMÁTICA: 25.752.048
 
-Elaboração, Execução e Gestão de Projeto de Infra-estrutura 3450 em Energia Elétrica
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Elaboração, Execução e Gestão de Projeto de Infra-estrutura 3450 em Energia Elétrica
+
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR
 
 - 4.4.90.51 101 300.000,00 - -
 
@@ -1283,15 +1363,17 @@ Obs.: ASecretaria de Estado do Planejamento e Desenvolvimento informará ao Secr
 
 PROJETO DE LEI N° 061/15 que "Estima a receita e fixa a despesa do Estado de Roraima para o exercício financeiro de 2016' AUTORIA: Dep. Gabriel Picanço
 
+Emenda N°\_
+
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa í X) Aditiva ( ) Aglutinativa ( )
 
-Secretaria de Estado da Educação e Desporto 17 Secretaria de Estado da Educação e Desporto 17
-
-Secretaria de Estado da Educação e Desporto 17.101 Secretaria de Estado da Educação e Desporto 17.101
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Secretaria de Estado da Educação e Desporto 17 Secretaria de Estado da Educação e Desporto 17 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da Educação e Desporto 17.101 Secretaria de Estado da Educação e Desporto 17.101
 
 FUNCIONAL / PROGRAMÁTICA: 27.812.030 FUNCIONAL / PROGRAMÁTICA: 27.812.030
 
-Manutenção e Implementação das Unidades Desportivas 2277 Apoio a Eventos Desportivo de Lazer Comunitário 2275
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Manutenção e Implementação das Unidades Desportivas 2277 Apoio a Eventos Desportivo de Lazer Comunitário 2275
+
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR
 
 3.3.90.39 100 80.000,00 3.3.50.39 100 80.000,00
 
@@ -1303,15 +1385,17 @@ Justificativa: Garantir recursos para atender despesas necessária ao funcioname
 
 AUTORIA: Dep. Gabriel Picanço
 
+Emenda N°\_
+
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ÍX) Aditiva ( ) Aglutinativa ( )
 
-Secretaria de Estado da Educação e Desporto 17 Secretaria de Estado da Educação e Desporto 17
-
-Secretaria de Estado da Educação e Desporto 17.101 Secretaria de Estado da Educação e Desporto 17.101
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Secretaria de Estado da Educação e Desporto 17 Secretaria de Estado da Educação e Desporto 17 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da Educação e Desporto 17.101 Secretaria de Estado da Educação e Desporto 17.101
 
 FUNCIONAL / PROGRAMÁTICA: 27.812.030.2277 FUNCIONAL / PROGRAMÁTICA: 27.812.030
 
-Manutenção e Implementação das Unidades Desportivas 2277 Apoio a Eventos Desportivo de Lazer Comunitário 2275
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Manutenção e Implementação das Unidades Desportivas 2277 Apoio a Eventos Desportivo de Lazer Comunitário 2275
+
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR
 
 3.3.90.39 100 28.765,00 3.3.50.39 100 28.765,00 - -
 
@@ -1329,15 +1413,17 @@ Justificativa: Garantir recursos para atender despesas necessária ao funcioname
 
 AUTORIA: Dep. Izaias Maia
 
+Emenda N°\_
+
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa (X) Aditiva ( ) Aglutinativa ( )
 
-Secretaria de Estado da Infra-estrutura 21
-
-Secretaria de Estado da Infra-estrutura 21.101
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Secretaria de Estado da Infra-estrutura 21 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da Infra-estrutura 21.101
 
 FUNCIONAL / PROGRAMÁTICA: FUNCIONAL / PROGRAMÁTICA: 26.782.075
 
-Manutenção de Estradas Vicinais 2226
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Manutenção de Estradas Vicinais 2226
+
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR
 
 3.3.90.39 101 2.400.000,00
 
@@ -1351,13 +1437,17 @@ Justificativa: Garantir recursos para infra-estrutura nas vicinais do Município
 
 AUTORIA: Dep. Jalser Renier
 
+Emenda N°\_
+
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modifícativa (X) Aditiva ( ) Aglutinativa ( )
 
-Secretaria de Estado do Trabalho e Bem-Estar Social 23 Secretaria de Estado do Trabalho e Bem-Estar Social 23 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: 23.101 Secretaria de Estado do Trabalho e Bem-Estar Social 23.101 Secretaria de Estado do Trabalo e Bem-Estar Social
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Secretaria de Estado do Trabalho e Bem-Estar Social 23 Secretaria de Estado do Trabalho e Bem-Estar Social 23 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: 23.101 Secretaria de Estado do Trabalho e Bem-Estar Social 23.101 Secretaria de Estado do Trabalo e Bem-Estar Social
 
 FUNCIONAL / PROGRAMÁTICA: 08.244.085 FUNCIONAL / PROGRAMÁTICA: 08.244.085
 
-Construção de Unidades de Atendimento Comunitário 3339 Construção de Unidades de Atendimento Comunitário 3339
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Construção de Unidades de Atendimento Comunitário 3339 Construção de Unidades de Atendimento Comunitário 3339
+
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR
 
 4.4.90.51 101 250.000,00 4.4.40.51 101 250.000,00
 
@@ -1369,15 +1459,17 @@ Justificativa: Proporcionar melhorias necessária para atender ao Clube de Mães
 
 AUTORIA: Dep. Marcelo Cabral
 
+Emenda N°\_
+
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa (X) Aditiva ( ) Aglutinativa ( )
 
-Secretaria de Estado da Educação e Desporto 17 Secretaria de Estado da Educação e Desporto 17
-
-Secretaria de Estado da Educação e Desporto 17101 Secretaria de Estado da Educação e Desporto 17.101
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Secretaria de Estado da Educação e Desporto 17 Secretaria de Estado da Educação e Desporto 17 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da Educação e Desporto 17101 Secretaria de Estado da Educação e Desporto 17.101
 
 FUNCIONAL / PROGRAMÁTICA: 12.362.080 FUNCIONAL / PROGRAMÁTICA: 12.362.080
 
 Reforma de Unidades Educacionais e de Apoio Pedagógico 2359 Reforma de Unidades Educacionais e de Apoio Pedagógico 2359
+
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR
 
 3.3.90.30 145 100.000,00 3.3.90.39 145 100.000,00
 
@@ -1389,13 +1481,17 @@ Justificativa: Garantir recursos para melhor atendimento ao corpo docente e disc
 
 AUTORIA: Dep. Marcelo Cabral
 
+Emenda N°\_
+
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ÍX) Aditiva ( ) Aglutinativa ( )
 
-Secretaria de Estado da Educação e Desporto 17 Secretaria de Estado da Educação e Desporto 17 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTARIA: Secretaria de Estado da Educação e Desporto 17101 Secretaria de Estado da Educação e Desporto 17.101
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Secretaria de Estado da Educação e Desporto 17 Secretaria de Estado da Educação e Desporto 17 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTARIA: Secretaria de Estado da Educação e Desporto 17101 Secretaria de Estado da Educação e Desporto 17.101
 
 FUNCIONAL / PROGRAMÁTICA: 12.362.080 FUNCIONAL / PROGRAMÁTICA: 12.362.080
 
 Reforma de Unidades Educacionais e de Apoio Pedagógico 2359 Reforma de Unidades Educacionais e de Apoio Pedagógico 2359
+
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR
 
 3.3.90.30 145 100.000,00 3.3.90.39 145 100.000,00
 
@@ -1407,15 +1503,17 @@ Justificativa: Garantirrecursos para melhoratendimento ao corpo docente e discen
 
 AUTORIA: Dep. Marcelo Cabral
 
+Emenda N°\_
+
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa í X) Aditiva ( ) Aglutinativa ( )
 
-Secretaria de Estado da Educação e Desporto 17 Secretaria de Estado da Educação e Desporto 17
-
-Secretaria de Estado da Educação e Desporto 17101 Secretaria de Estado da Educação e Desporto 17.101
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Secretaria de Estado da Educação e Desporto 17 Secretaria de Estado da Educação e Desporto 17 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da Educação e Desporto 17101 Secretaria de Estado da Educação e Desporto 17.101
 
 FUNCIONAL / PROGRAMÁTICA: 12.362.080 FUNCIONAL / PROGRAMÁTICA: 12.362.080
 
 Reforma de Unidades Educacionais e de Apoio Pedagógico 2359 Reforma de Unidades Educacionais e de Apoio Pedagógico 2359
+
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR
 
 3.3.90.30 145 100.000,00 3.3.90.39 145 100.000,00
 
@@ -1427,15 +1525,19 @@ Justificativa: Garantir recursos para melhor atendimento ao corpo docente e disc
 
 PROJETO DE LEI N° 061/15 que "Estima a receita e fixa a despesa do Estado de Roraima para o exercício financeiro de 2016' AUTORIA: Dep. Marcelo Cabral
 
+Emenda N°\_
+
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ÍX) Aditiva ( ) Aglutinativa ( )
 
-Secretaria de Estado da Educação e Desporto 17 Secretaria de Estado da Educação e Desporto 17
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Secretaria de Estado da Educação e Desporto 17 Secretaria de Estado da Educação e Desporto 17
 
-Secretaria de Estado da Educação e Desporto 17101 Secretaria de Estado da Educação e Desporto 17.101
+UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da Educação e Desporto 17101 Secretaria de Estado da Educação e Desporto 17.101
 
 FUNCIONAL / PROGRAMÁTICA: 12.362.080 FUNCIONAL / PROGRAMÁTICA: 12.362.080
 
 Reforma de Unidades Educacionais e de Apoio Pedagógico 2359 Reforma de Unidades Educacionais e de Apoio Pedagógico 2359
+
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR
 
 3.3.90.30 145 100.000,00 3.3.90.39 145 100.000,00
 
@@ -1451,13 +1553,13 @@ Emenda Nc
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa í X) Aditiva ( ) Aglutinativa ( )
 
-Secretaria de Estado da Educação e Desporto 17 Secretaria de Estado da Educação e Desporto 17
-
-Secretaria de Estado da Educação e Desporto 17101 Secretaria de Estado da Educação e Desporto 17.101
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Secretaria de Estado da Educação e Desporto 17 Secretaria de Estado da Educação e Desporto 17 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da Educação e Desporto 17101 Secretaria de Estado da Educação e Desporto 17.101
 
 FUNCIONAL / PROGRAMÁTICA: 12.362.080 FUNCIONAL / PROGRAMÁTICA: 12.362.080
 
-Reforma de Unidades Educacionais e de Apoio Pedagógico 2359 Reforma de Unidades Educacionais e de Apoio Pedagógico 2359
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reforma de Unidades Educacionais e de Apoio Pedagógico 2359 Reforma de Unidades Educacionais e de Apoio Pedagógico 2359
+
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR
 
 3.3.90.30 145 100.000,00 3.3.90.39 145 100.000,00
 
@@ -1469,11 +1571,11 @@ Justificativa: Garantir recursos para melhor atendimento ao corpo docente e disc
 
 AUTORIA: Dep. Marcelo Cabral
 
+Emenda N°\_
+
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ÍX) Aditiva ( ) Aglutinativa ( )
 
-ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
-
-Secretaria de Estado de Infra-estrutura 21 UNIDADE ORÇAMENTÁRIA: Secretaria de Estado de Infra-estrutura 21.101
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Secretaria de Estado de Infra-estrutura 21 UNIDADE ORÇAMENTÁRIA: Secretaria de Estado de Infra-estrutura 21.101
 
 FUNCIONAL / PROGRAMÁTICA: 26.782.075
 
@@ -1495,15 +1597,13 @@ Emenda Nc
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ÍX) Aditiva ( ) Ag lutinativa ( )
 
-Secretaria de Estado da Educação e Desporto 17 Secretaria de Estado da Educação e Desporto 17
-
-Secretaria de Estado da Educação e Desporto 17101 Secretaria de Estado da Educação e Desporto 17.101
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Secretaria de Estado da Educação e Desporto 17 Secretaria de Estado da Educação e Desporto 17 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da Educação e Desporto 17101 Secretaria de Estado da Educação e Desporto 17.101
 
 FUNCIONAL / PROGRAMÁTICA: 12.362.080 FUNCIONAL / PROGRAMÁTICA: 12.362.080
 
-Reforma de Unidades Educacionais e de Apoio Pedagógico 2359 Reforma de Unidades Educacionais e de Apoio Pedagógico 2359
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reforma de Unidades Educacionais e de Apoio Pedagógico 2359 Reforma de Unidades Educacionais e de Apoio Pedagógico 2359
 
-3.3.90.30 145 150.000,00 3.3.90.39 145 150.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 3.3.90.30 145 150.000,00 3.3.90.39 145 150.000,00
 
 TOTAL 150.000,00 TOTAL 150.000,00
 
@@ -1513,17 +1613,17 @@ ustificativa: Garantir recursos para melhor atendimento ao corpo docente e disce
 
 PROJETO DE LEI N 061/15 que "Estima a receita e fixa a despesa do Estado de Roraima para o exercício financeiro de 2016' AUTORIA: Dep. Marcelo Cabral
 
+Emenda N°\_
+
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa í X) Aditiva ( ) Aglutinativa ( )
 
-Secretaria de Estado de Infra-estrutura 21
-
-Secretaria de Estado de Infra-estrutura 21.101
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Secretaria de Estado de Infra-estrutura 21 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Secretaria de Estado de Infra-estrutura 21.101
 
 FUNCIONAL / PROGRAMÁTICA: FUNCIONAL / PROGRAMÁTICA: 25.752.047
 
-Elaboração, Execução e Gestão de Projetos de Infra-Estrutura 3523 de Geração em Energia Elétrica
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Elaboração, Execução e Gestão de Projetos de Infra-Estrutura 3523 de Geração em Energia Elétrica
 
-4.4.90.51 101 300.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 4.4.90.51 101 300.000,00
 
 TOTAL - TOTAL 300.000,00
 
@@ -1535,15 +1635,19 @@ Justificativa: Melhorar as condições de infra-estrutura em e nergia elétrica,
 
 AUTORIA: Dep.Mecias de Jesus
 
+Emenda N°\_
+
 TIPO DE EMENDA. Supressiva ( ) Substitutiva ( ) Modificativa (X > Aditiva ( ) Aglutinativa ( )
 
-Secretaria de Estado da Infra-estrutura 21
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Secretaria de Estado da Infra-estrutura 21
 
-Secretaria de Estado da Infra-estrutura 21.101
+UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da Infra-estrutura 21.101
 
 FUNCIONAL / PROGRAMÁTICA: FUNCIONAL / PROGRAMÁTICA: 26.782.075
 
-Manutenção de Estradas Vicinais 2226
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Manutenção de Estradas Vicinais 2226
+
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR
 
 3.3.90.39 101 600.000,00
 
@@ -1561,15 +1665,13 @@ Emenda N°
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa (X) Aditiva ( ) Aglutinativa ( )
 
-Secretaria de Estado da Infra-Estrutura 21
-
-Secretaria de Estado da Infra-Estrutura 21.101
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Secretaria de Estado da Infra-Estrutura 21 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da Infra-Estrutura 21.101
 
 FUNCIONAL / PROGRAMÁTICA: FUNCIONAL / PROGRAMÁTICA: 26.782.075
 
 Manutenção de Estradas e Vicinais 2226
 
-3.3.90.39 101 1.650.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 3.3.90.39 101 1.650.000,00
 
 TOTAL - TOTAL 1.650.000,00
 
@@ -1581,17 +1683,17 @@ ASecretaria de Estado do Planejamento e Desenvolvimento informará ao Secretári
 
 AUTORIA: Dep. Marcelo Cabral
 
+Emenda N°\_
+
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ÍX) Aditiva ( ) Aglutinativa ( )
 
-Secretaria de Estado da Educação e Desporto 17 Secretaria de Estado da Educação e Desporto 17
-
-Secretaria de Estado da Educação e Desporto 17101 Secretaria de Estado da Educação e Desporto 17.101
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Secretaria de Estado da Educação e Desporto 17 Secretaria de Estado da Educação e Desporto 17 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da Educação e Desporto 17101 Secretaria de Estado da Educação e Desporto 17.101
 
 FUNCIONAL / PROGRAMÁTICA: 12.362.080 FUNCIONAL / PROGRAMÁTICA: 12.362.080
 
-Reforma de Unidades Educacionais e de Apoio Pedagógico 2359 Reforma de Unidades Educacionais e de Apoio Pedagógico 2359
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reforma de Unidades Educacionais e de Apoio Pedagógico 2359 Reforma de Unidades Educacionais e de Apoio Pedagógico 2359
 
-33.3.90.30 145 100.000,00 3.3.90.39 145 100.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 33.3.90.30 145 100.000,00 3.3.90.39 145 100.000,00
 
 TOTAL 100.000,00 TOTAL 100.000,00
 
@@ -1603,17 +1705,19 @@ ob . ASecretaria de Estado do Planejamento e Desenvolvimento informará ao Secre
 
 AUTORIA: Dep. Marcelo Cabral
 
+Emenda N°\_
+
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa í X) Aditiva ( ) Aglutinativa ( )
 
-Secretaria de Estado de Infra-estrutura 21
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
 
-Secretaria de Estado da Infra-Estrutura 21.101
+ÓRGÃO: ÓRGÃO: Secretaria de Estado de Infra-estrutura 21 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da Infra-Estrutura 21.101
 
 FUNCIONAL / PROGRAMÁTICA: FUNCIONAL / PROGRAMÁTICA: 26.782.075
 
-Manutenção de Estradas Vicinais 2226
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Manutenção de Estradas Vicinais 2226
 
-3.3.90.39 101 100.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 3.3.90.39 101 100.000,00
 
 TOTAL - TOTAL 100.000,00
 
@@ -1625,17 +1729,19 @@ Obs.: . ASecretaria de Estadodo Planejamento e Desenvolvimento informará ao Sec
 
 AUTORIA: Dep. Marcelo Cabral
 
+Emenda N°\_
+
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa (X) Aditiva ( ) Aglutinativa ( )
 
-Secretaria de Estado de Infra-estrutura 21
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
 
-Secretaria de Estado da Infra-Estrutura 21.101
+ÓRGÃO: ÓRGÃO: Secretaria de Estado de Infra-estrutura 21 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da Infra-Estrutura 21.101
 
 FUNCIONAL / PROGRAMÁTICA: FUNCIONAL / PROGRAMÁTICA: 26.782.075
 
 TÍTULO (AÇÃO): TlTULO (AÇÃO): Manutenção de Estradas Vicinais 2226
 
-3.3.90.39 101 100.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 3.3.90.39 101 100.000,00
 
 TOTAL - TOTAL 100.000,00
 
@@ -1647,17 +1753,17 @@ Obs.: . ASecretaria de Estado do Planejamento e Desenvolvimento informará ao Se
 
 PROJETO DE LEI N° 061/15 aue "Estima a receita e fixa a despesa do Estado de Roraima para o exercício financeiro de 2016" AUTORIA: Dep. Marcelo Cabral
 
+Emenda N°\_
+
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa (X) Aditiva ( ) Aglutinativa ( )
 
-Secretaria de Estado de Infra-estrutura 21
-
-Secretaria de Estado da Infra-Estrutura 21.101
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Secretaria de Estado de Infra-estrutura 21 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da Infra-Estrutura 21.101
 
 FUNCIONAL / PROGRAMÁTICA: FUNCIONAL / PROGRAMÁTICA: 26.782.075
 
-Construção de Estradas Vicinais 3340
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Construção de Estradas Vicinais 3340
 
-4.4.90.51 101 300.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 4.4.90.51 101 300.000,00
 
 TOTAL - TOTAL 300.000,00
 
@@ -1669,17 +1775,19 @@ qu . ASecretaria de Estado do Planejamento e Desenvolvimento informará ao Secre
 
 AUTORIA: Dep. Marcelo Cabral
 
+Emenda N°\_
+
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ÍX) Aditiva ( ) Aglutinativa ( )
 
-Secretaria de Estado de Infra-estrutura 21
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
 
-Secretaria de Estado da Infra-Estrutura 21.101
+ÓRGÃO: ÓRGÃO: Secretaria de Estado de Infra-estrutura 21 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da Infra-Estrutura 21.101
 
 FUNCIONAL / PROGRAMÁTICA: FUNCIONAL / PROGRAMÁTICA: 26.782.075
 
-Manutenção de Estradas Vicinais 2226
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Manutenção de Estradas Vicinais 2226
 
-3.3.90.39 101 225.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 3.3.90.39 101 225.000,00
 
 TOTAL - TOTAL 225.000,00
 
@@ -1691,17 +1799,17 @@ Obs • ASecretaria de Estado do Planejamento e Desenvolvimento informará ao Se
 
 l ROJETO DE LEI N 061/15 que "Estima a receita e fixa a despesa do Estado de Roraima para o exercício financeiro de 2016' AUTORIA: Dep. Marcelo Cabral
 
+Emenda N°\_
+
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ÍX) Aditiva ( ) Aglutinativa ( )
 
-Secretaria de Estado de Infra-estrutura 21
-
-Secretaria de Estado da Infra-Estrutura 21.101
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Secretaria de Estado de Infra-estrutura 21 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da Infra-Estrutura 21.101
 
 FUNCIONAL / PROGRAMÁTICA: FUNCIONAL / PROGRAMÁTICA: 26.782.075
 
-Execução de Sentenças Judiciais Manutenção de Estradas Vicinais 2226
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Execução de Sentenças Judiciais Manutenção de Estradas Vicinais 2226
 
-3.3.90.39 101 225.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 3.3.90.39 101 225.000,00
 
 TOTAL - TOTAL 225.000,00
 
@@ -1713,17 +1821,17 @@ Qks . ASecretaria de Estado do Planejamento e Desenvolvimento informará ao Secr
 
 PROJETO DE LEI N 061/15 que "Estima a receita e fixa a despesa do Estado de Roraima para o exercício financeiro de 2016' AUTORIA: Dep. Marcelo Cabral
 
+Emenda N°\_
+
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa í X) Aditiva ( ) Aglutinativa ( )
 
-Secretaria de Estado de Infra-estrutura 21
-
-Secretaria de Estado da Infra-Estrutura 21.101
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Secretaria de Estado de Infra-estrutura 21 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da Infra-Estrutura 21.101
 
 FUNCIONAL / PROGRAMÁTICA: FUNCIONAL / PROGRAMÁTICA: 26.782.075
 
-Manutenção de Obras de Artes Especiais 2227
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Manutenção de Obras de Artes Especiais 2227
 
-3.3.90.39 101 100.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 3.3.90.39 101 100.000,00
 
 TOTAL - TOTAL 100.000,00
 
@@ -1735,17 +1843,17 @@ Qks . ASecretaria de Estado do Planejamento e Desenvolvimento informará ao Secr
 
 AUTORIA: Dep. Valdenir Ferreira
 
+Emenda N°\_
+
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa (X) Aditiva ( ) Aglutinativa ( )
 
-Secretaria de Estado da Infra-estrutura 21
-
-Secretaria de Estado da Infra-estrutura 21.101
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Secretaria de Estado da Infra-estrutura 21 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da Infra-estrutura 21.101
 
 FUNCIONAL / PROGRAMÁTICA: FUNCIONAL / PROGRAMÁTICA: 26.782.075
 
-Manutenção de Estradas Vicinais 2226
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Manutenção de Estradas Vicinais 2226
 
-- 3.3.90.39 101 1.000.000,00 - -
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR - 3.3.90.39 101 1.000.000,00 - -
 
 - -
 
@@ -1759,19 +1867,19 @@ Justificativa: Supiementação de Recursos visando a melhoria de infra-estrutura
 
 AUTORIA: Dep. Valdenir Ferreira
 
+Emenda N°\_
+
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa í X) Aditiva ( ) Aglutinativa ( )
 
-\_
+CANCELAMENTO SUPLEMENTAÇÃO \_
 
-Secretaria de Estado da Infra-estrutura 21
-
-Secretaria de Estado da Infra-estrutura 21.101
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Secretaria de Estado da Infra-estrutura 21 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da Infra-estrutura 21.101
 
 FUNCIONAL / PROGRAMÁTICA: FUNCIONAL / PROGRAMÁTICA: 26.782.075
 
-Manutenção de Estradas Vicinais 2226
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Manutenção de Estradas Vicinais 2226
 
-- 3.3.90.39 101 700.000,00 - -
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR - 3.3.90.39 101 700.000,00 - -
 
 - -
 
@@ -1785,15 +1893,17 @@ Justificativa: Supiementação de Recursos visandoa melhoria de infra-estrutura 
 
 AUTORIA: Dep. Valdenir Ferreira
 
+Emenda N°\_
+
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa IX) Aditiva ( ) Aglutinativa ( )
 
-Secretaria de Estado da Infra-estrutura 21
-
-Secretaria de Estado da Infra-estrutura 21.101
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Secretaria de Estado da Infra-estrutura 21 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da Infra-estrutura 21.101
 
 FUNCIONAL/ PROGRAMÁTICA: FUNCIONAL / PROGRAMÁTICA: 26.782.075
 
-Manutenção de Estradas Vicinais 2226
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Manutenção de Estradas Vicinais 2226
+
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR
 
 - 3.3.90.39 101 700.000,00 - -
 

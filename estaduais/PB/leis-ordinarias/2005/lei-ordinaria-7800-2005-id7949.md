@@ -25,13 +25,13 @@ Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 1º** Fica o Poder Executivo autoriz.ado a abrir ao Orçamento do Estado - Lei nº 7.717, de 06 de janeiro de 2005 , crédito suplementar no valor de RS 2.100.000,00 (dois milhões e cem mil reais), em favor da Justiça Comm:n, na forma abaixo discriminada:
 
-05.101- JUSTIÇA COMUM - - . - Especificação Natunza Fonte Valor • 28.846.0000-7003- DESPESAS DE EXERCÍCIOS 3190.92 01 2.100.000,00 ANfERIORES
+05.000- JUSTIÇA COMUM 05.101- JUSTIÇA COMUM - - . - Especificação Natunza Fonte Valor • 28.846.0000-7003- DESPESAS DE EXERCÍCIOS 3190.92 01 2.100.000,00 ANfERIORES
 
 TOTAL r."tt. 2.100.000,00
 
 **Art. 2°** Os recursos necessários à execução do disposto no artigo anterior decorrerão do remanejamento de dotação orçamentária, conforme discriminação a seguir:
 
-05.1O1- JUSTIÇA COMUM
+05.000- JUSTIÇA COMUM 05.1O1- JUSTIÇA COMUM
 
 Especificação Natureu Fonte Valor
 

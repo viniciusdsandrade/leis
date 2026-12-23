@@ -43,7 +43,7 @@ XXXV - apreciar, mediante parecer prévio, as contas de gestão dos chefes dos p
 
 https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17312392&infra\_sistem… 1/8
 
-**Art. 4º** O caput do art. 5º, da Lei Complementar Estadual n. 006/1994 passa a vigorar com a
+**Art. 4º** O caput do art. 5º, da Lei Complementar Estadual n. 006/1994 passa a vigorar com a seguinte redação:
 
 “Art. 5º Estão sujeitas à Prestação de Contas, Tomada de Contas e Tomada de Contas Especial, as pessoas indicadas no art. 4º desta Lei, ressalvado o disposto no inciso XXXV do art. 5º da Constituição Federal.” (NR)
 
@@ -75,7 +75,7 @@ https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_or
 
 causado ao erário for de valor igual ou superior ao valor de alçada fixado pelo Tribunal.” (NR)
 
-**Art. 9º** A Lei Complementar nº 006/1994, passa a vigorar acrescida do art. 8º-A, com a
+**Art. 9º** A Lei Complementar nº 006/1994, passa a vigorar acrescida do art. 8º-A, com a seguinte redação:
 
 “Art. 8º-A. Na hipótese de omissão no dever de prestar contas de gestão, a unidade administrativa competente, realizará a instauração e autuação do processo de Tomada de Contas, conforme ato normativo próprio do Tribunal.” (NR)
 
@@ -85,7 +85,7 @@ causado ao erário for de valor igual ou superior ao valor de alçada fixado pel
 
 **Parágrafo único.** Caso a Mesa Diretora não adote as providências previstas no caput deste artigo no prazo de sessenta dias, contados da ciência da comunicação do Tribunal, este autuará o processo de Tomada de Contas e representará ao órgão competente para a adoção das medidas legais pertinentes.” (NR)
 
-**Art. 11.** O artigo 9º, da Lei Complementar nº 006/1994, passa a vigorar com a seguinte
+**Art. 11.** O artigo 9º, da Lei Complementar nº 006/1994, passa a vigorar com a seguinte redação:
 
 “Art. 9º Integram a Prestação de Contas e a Tomada de Contas Especial, os documentos exigidos no Regimento Interno ou em ato normativo expedido pelo Tribunal.” (NR)
 
@@ -111,11 +111,11 @@ https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_or
 
 X - o arquivamento de denúncia e representação em razão do não atendimento de critérios de admissibilidade e/ou seletividade.” (NR)
 
-**Art. 15.** O caput do art. 14, da Lei Complementar nº 006/1994, passa a vigorar com a
+**Art. 15.** O caput do art. 14, da Lei Complementar nº 006/1994, passa a vigorar com a seguinte redação:
 
 “Art. 14. Poderão ser consideradas não prestadas as contas que, embora encaminhadas, não reúnam as informações e os documentos exigidos na legislação em vigor e em atos normativos próprios do Tribunal.” (NR)
 
-**Art. 16.** O art. 22, § 1º, da Lei Complementar nº 006/1994, passa a vigorar com a seguinte
+**Art. 16.** O art. 22, § 1º, da Lei Complementar nº 006/1994, passa a vigorar com a seguinte redação:
 
 “Art. 22. [...]
 
@@ -151,13 +151,13 @@ VI - por hora certa.
 
 https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17312392&infra\_sistem… 4/8
 
-**Art. 20.** O § 6º do art. 32, da Lei Complementar nº 006/1994, passa a vigorar com a
+**Art. 20.** O § 6º do art. 32, da Lei Complementar nº 006/1994, passa a vigorar com a seguinte redação:
 
 “Art.32. [...]
 
 **§ 6º** Havendo mais de um responsável pelas contas e todos com responsabilidade solidária ou corresponsabilidade devidamente identificada e, ainda, com procuradores diferentes, ser-lhe-ão contados em dobro os prazos para apresentação de recurso.” (NR)
 
-**Art. 21.** O art. 31, § 1º, da Lei Complementar nº 006/1994, passa a vigorar com a seguinte
+**Art. 21.** O art. 31, § 1º, da Lei Complementar nº 006/1994, passa a vigorar com a seguinte redação:
 
 “Art. 31. [...]
 
@@ -171,17 +171,17 @@ https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_or
 
 **§ 2º** As inspeções, cumpridos os requisitos de admissibilidade e seletividade, e as fiscalizações de iniciativa do Poder Legislativo, atendidos os critérios de admissibilidade, serão realizadas independentemente de programação.” (NR)
 
-**Art. 23.** O § 4º do art. 38-A, da Lei Complementar nº 006/1994, passa a vigorar com a
+**Art. 23.** O § 4º do art. 38-A, da Lei Complementar nº 006/1994, passa a vigorar com a seguinte redação:
 
 “Art. 38 - A. [...]
 
 **§ 4º** Integram a Prestação de Contas de Governo os documentos exigidos em ato normativo expedido pelo Tribunal.” (NR)
 
-**Art. 24.** O art 38-C, da Lei Complementar nº 006/1994, passa a vigorar com a seguinte
+**Art. 24.** O art 38-C, da Lei Complementar nº 006/1994, passa a vigorar com a seguinte redação:
 
 “Art. 38-C. As contas anuais do Prefeito e da Gestão Fiscal referentes ao Poder Executivo serão examinadas pelo Tribunal, que emitirá Parecer Prévio, para julgamento pelo Poder Legislativo.” (NR)
 
-**Art. 25.** O art. 39-A, da Lei Complementar nº 006/1994, passa a vigorar com a seguinte
+**Art. 25.** O art. 39-A, da Lei Complementar nº 006/1994, passa a vigorar com a seguinte redação:
 
 “Art. 39-A. As contas dos responsáveis, a que se refere o art. 3º desta lei, obedecerão ao disposto na Seção I - Prestação de Contas, Tomada de Contas e Tomada de Contas Especial, do Capítulo I - Julgamento das Contas, do Título
 
@@ -211,7 +211,7 @@ II - adotar providências previstas no art. 46 desta Lei.” (NR)
 
 **§ 4°** O arquivamento da denúncia pelo não cumprimento dos critérios de admissibilidade ou seletividade, não impede que a documentação seja encaminhada ao controle externo para eventual inclusão no planejamento de futuras ações de controle externo.” (NR)
 
-**Art. 28.** O caput art. 59 da Lei Complementar nº 006/1994, passa a vigorar com a seguinte
+**Art. 28.** O caput art. 59 da Lei Complementar nº 006/1994, passa a vigorar com a seguinte redação:
 
 “Art. 59. No resguardo dos direitos e garantias individuais, o Tribunal dará tratamento sigiloso aos dados pessoais do denunciante.” (NR)
 
@@ -221,13 +221,11 @@ II - adotar providências previstas no art. 46 desta Lei.” (NR)
 
 **Parágrafo único.** Os termos iniciais, as causas interruptivas, impeditivas ou suspensivas e demais disposições sobre prescrição no âmbito deste Tribunal serão regulamentados em ato próprio.” (NR)
 
-**Art. 30.** A Lei Complementar nº 006/1994, passa a vigorar acrescida do art. 61-C, com a
+**Art. 30.** A Lei Complementar nº 006/1994, passa a vigorar acrescida do art. 61-C, com a seguinte redação:
 
 “Art. 61-C. A decisão do Tribunal de Contas que aprecia a legalidade de ato, para fins de registro de concessão de aposentadoria, reforma ou pensão, bem como das admissões de pessoal, deverá ser proferida no prazo decadencial de cinco anos, contados da data de entrada do processo no Tribunal de Contas. (NR)
 
-**Art. 31.** O art. 62, da Lei Complementar nº 006/1994, passa a vigorar com a seguinte
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17312392&infra\_sistem… 6/8
+**Art. 31.** O art. 62, da Lei Complementar nº 006/1994, passa a vigorar com a seguinte redação: https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17312392&infra\_sistem… 6/8
 
 “Art. 62. Quando o responsável for julgado em débito, poderá ainda o Tribunal aplicar-lhe multa em até 100% (cem por cento) do valor atualizado do dano causado ao Erário, a ser revertido aos cofres do ente prejudicado.” (NR)
 
@@ -241,11 +239,11 @@ XI - descumprimento de obrigação decorrente de solução consensual.
 
 **§ 5º** A classificação da gravidade da infração, bem como a gradação da multa, serão disciplinados em ato normativo próprio do Tribunal.” (NR)
 
-**Art. 33.** O art. 64, da Lei Complementar nº 006/1994 passa a vigorar com a seguinte
+**Art. 33.** O art. 64, da Lei Complementar nº 006/1994 passa a vigorar com a seguinte redação:
 
 “Art. 64. O débito decorrente de multas procedimentais aplicadas pelo Tribunal nos termos do art. 63 desta Lei, quando pago após o vencimento, será atualizado monetariamente, na data do efetivo pagamento, cujos valores serão recolhidos ao Fundo de Modernização do Tribunal de Contas.” (NR)
 
-**Art. 34.** O inciso IV, do art. 79, da Lei Complementar nº 006/1994, passa a vigorar com a
+**Art. 34.** O inciso IV, do art. 79, da Lei Complementar nº 006/1994, passa a vigorar com a seguinte redação:
 
 “Art. 79. [...]
 
@@ -263,7 +261,7 @@ IV - expedir atos de nomeação, admissão, exoneração, remoção, dispensa e 
 
 **Parágrafo único.** Os membros do Ministério Público de Contas poderão requerer sustentação oral ou vistas dos autos, conforme o caso, após o apregoamento do processo e antes da fase de discussão, seguindo os prazos e procedimentos definidos no Regimento Interno.” (NR)
 
-**Art. 37.** O caput do art. 95-A, da Lei Complementar nº 006/1994, passa a vigorar com a
+**Art. 37.** O caput do art. 95-A, da Lei Complementar nº 006/1994, passa a vigorar com a seguinte redação:
 
 https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17312392&infra\_sistem… 7/8
 

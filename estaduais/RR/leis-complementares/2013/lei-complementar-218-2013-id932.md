@@ -33,7 +33,7 @@ OGOVERNADOR DO ESTADO DE RORAIMA: | Faço saber que a Assembléia Legislativa ap
 
 **§1°** Observado o disposto no caputdeste artigo, o subsídio das demais categorias será fixado com diferença de 5% (cinco por cento) de uma categoriapara a outra. " (NR)
 
-**Art. 3o** Fica acrescentado o art. 31-B à Lei Complementar n° 071/2003, com a seguinte
+**Art. 3o** Fica acrescentado o art. 31-B à Lei Complementar n° 071/2003, com a seguinte redação:
 
 "Art. 31-B. Além do subsídio, os Procuradores do Estado fazem jus ao adicional, em razão de substituição decorrente de férias, licenças e afastamentos, cabendo ao substituto, sem prejuízo de suas atribuições, desempenhar todas as atividades do substituído, recebendo o equivalente a 1/6 (um sexto) do subsídio do substituíâfp, na proporção do período exercido. (A.Q)
 
@@ -41,7 +41,7 @@ Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR-Brasil
 
 **Parágrafo único.** Na hipótese de o substituído exercer função, o substituto poderá optar entre 1/6 (um sexto) do subsídio do substituído ou pelo valor correspondente à função do substituído, naproporção doperíodo exercido. " (AC)
 
-**Art. 4o** Fica acrescentado o art. 31-C à Lei Complementar n° 071/2003, com a seguinte
+**Art. 4o** Fica acrescentado o art. 31-C à Lei Complementar n° 071/2003, com a seguinte redação:
 
 "Art. 31-C. Após cada qüinqüênio ininterrupto de exercício, o membro da Procuradoria-Geral do Estado fará jus a 3 (três) meses de licença a título de prêmio por assiduidade, sem prejuízo de sua remuneração, observadas as seguintes condições: (AC)
 
@@ -53,11 +53,11 @@ III- Poderáser gozada no todo ou em parcelas não inferiores a 1 (um) mês. (AC
 
 **Parágrafo único.** A licença prevista neste artigo será convertida em pecúnia, de caráter indenizatório, quando, por ato do Procurador-Geral do Estado, for indeferida ou interrompida, total ou parcialmente, por necessidade do serviço, correspondente ao período não gozado. "(AC)
 
-**Art. 5o** Fica acrescentado o art. 31-D à Lei Complementar n° 071/2003, com a seguinte
+**Art. 5o** Fica acrescentado o art. 31-D à Lei Complementar n° 071/2003, com a seguinte redação:
 
 "Art. 31-D. Os membros da Procuradoria-Geral do Estado que permanecerem trabalhando durante o recesso forense de final de ano terão direito a compensar o período no ano seguinte. " (AC) [...]
 
-**Art. 6o** Fica acrescentado o art. 31-E à Lei Complementar n° 071/2003, com a seguinte
+**Art. 6o** Fica acrescentado o art. 31-E à Lei Complementar n° 071/2003, com a seguinte redação:
 
 "Art. 31-E. As férias serão remuneradas com o acréscimo de, no mínimo, 1/3 (um terço) da remuneração global do membro da Procuradoria-Geral do Estado, fixado por ato do Procurador-Geral do Estado e o seu pagamento se efetuará até um dia antes do início do respectivo período. " (AC)
 

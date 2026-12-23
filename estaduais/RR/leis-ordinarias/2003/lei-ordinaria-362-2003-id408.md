@@ -417,6 +417,8 @@ DESCRIÇÃO DAS TAREFAS
 
 1. Coordenar a execução das atividades de auditoria nas unidades de administração direta e indireta, entidades supervisionadas, outras entidades e beneficiários de transferências orçamentárias; 2. Substituir os Conselheiros nas suas ausências e impedimentos, quando convocados pelo Plenário; 3. Presidira instrução dos processosque lhe forem distribuídos, relatando-oscom propostade decisão a ser votada pelos integrantes do Plenário ou da Câmara para a qual estiver designado; 4. Executar outras atividades correlatas, quando designado pelo Plenário.
 
+REQUISITOS PARA PROVIMENTO
+
 ESCOLARIDADE: Nível Superior em Ciências Jurídicas, ou Contábeis, ou Econômicas ou Ciência da Administração.
 
 Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil • CEP69.301-380 OOVBiMODEJÇOBAJMA Tels.: (095) 623-1663/623-1979/623-1410- Fax: (095) 623-2410

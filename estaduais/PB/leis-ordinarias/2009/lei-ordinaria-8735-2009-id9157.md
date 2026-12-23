@@ -29,13 +29,13 @@ Emenda Constitucional n° 06/1994, combinado com o § 2° do art. 6° da Resolu�
 
 Art. I o Os proventos de pensão e aposentadoria mantidos pela Paraíba Previdência - PBprev, concernentes ao Grupo Ocupacional Magistério do Estado da Paraíba, concedidos em confonnidade com a Emenda Constitucional n° 41/2003 e que possuem cálculos consoante previsão da Lei Federal no 10.887/04, a partir de 1o de janeiro de 2009, não poderão ser inferiores a R$ 776,60 (setecentos e setenta e seis reais e sessenta centavos).
 
-§ lo Aos beneficios de aposentadoria concedidos de fonna proporcional, será respeitado o reajuste em confonnidadc com o seu
+§ lo Aos beneficios de aposentadoria concedidos de fonna proporcional, será respeitado o reajuste em confonnidadc com o seu respectivo tempo de contribuição.
 
 **§ 2°** O acréscimo pecuniário advindo com a previsão contida no caput deste artigo comportará os reajustes gerais anuais a que têm direito tais benefícios, até que superem ou igualem o citado valor.
 
 **Art. 2°** A remuneração das aposentadorias mantidas pela Paraíba Previdência - PBprev, concernentes ao Grupo Ocupacional Magistério do Estado da Paraíba, concedidas com base na última remuneração do respectivo servidor, a partir de 1° de janeiro de 2009, não poderá ser inferior a R$ 776,60 (setecentos e setenta e seis reais e sessenta centavos).
 
-§ 1o Aos beneficios de aposentadoria concedidos de fonna proporcional, será respeitado o reajuste em confonnidade com o seu
+§ 1o Aos beneficios de aposentadoria concedidos de fonna proporcional, será respeitado o reajuste em confonnidade com o seu respectivo tempo de contribuição.
 
 **§ 2°** Para efeito de atendimento à previsão contida no caput deste artigo, fica criada a parcela "Complemento Remuneração Magistério", que persistirá até que os reajustes ocorridos na remuneração dos servidores beneficiados superem ou igualem o citado valor.
 

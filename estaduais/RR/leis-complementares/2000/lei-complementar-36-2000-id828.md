@@ -39,9 +39,7 @@ V — planejamento da ação fiscal; e
 
 VI — consultoria e orientação tributaria.
 
-Palácio Senador Mio Campos - Praça do Centro Cívico - Centro Boa isto - Roraima - - CEP GOVERNO
-
-O .Curo e ewege. Tela: (095) 623-1663/ 623-1979/ 623-1410— Fax: (095) 623-2410
+Palácio Senador Mio Campos - Praça do Centro Cívico - Centro Boa isto - Roraima - - CEP GOVERNO DE RORAIMA 69.301-380 O .Curo e ewege. Tela: (095) 623-1663/ 623-1979/ 623-1410— Fax: (095) 623-2410
 
 GOVERNO DE RORAIMA "AMAZÔNIA: PATRIMÓNIO DOS BRASILEIROS"
 
@@ -65,6 +63,4 @@ Palácio Senador Hélio Campos - RR, 30 março de 2000.
 
 FRANCISCO FLAM. ORTELA Governador do Estado d em exercício
 
-GOVERNO Palácio Senador Helio Campos o Centro Cívico - Centro - Boa Visto - Roraima Brasil CEP
-
-o Fr..., e me, Tais.: (095) 623-1663/ 623-1979 1410 — Fax: (095) 623-2410
+GOVERNO Palácio Senador Helio Campos o Centro Cívico - Centro - Boa Visto - Roraima Brasil CEP DE RORAIMA 69.301-380 o Fr..., e me, Tais.: (095) 623-1663/ 623-1979 1410 — Fax: (095) 623-2410

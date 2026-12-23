@@ -1227,11 +1227,9 @@ ANTONIO Assinado de forma OLIVERIO digital por ANTONIO OLIVERIO GARCIA DE GARCIA
 
 ALMEIDA:30 Dados: 2024.08.19 682614149 18:12:10 -04'00'
 
-Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05
+Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05 SEI 15301.000180/2024.98 / pg. 56 / pg. 1
 
-/ pg. 56 / pg. 1
-
-Relatório Avaliação Atuarial Anual Março/2024.
+IPER Relatório Avaliação Atuarial Anual Março/2024.
 
 SUMÁRIO
 
@@ -1271,11 +1269,9 @@ ANEXO IV – DEMONSTRAÇÃO DE VIABILIDADE DO PLANO DE CUSTEIO .......... 50
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 i
 
-Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05
+Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05 SEI 15301.000180/2024.98 / pg. 57 / pg. 2
 
-/ pg. 57 / pg. 2
-
-Relatório Avaliação Atuarial Anual Março/2024.
+IPER Relatório Avaliação Atuarial Anual Março/2024.
 
 1 Sumário Executivo
 
@@ -1299,11 +1295,9 @@ A alíquota de contribuição mensal dos segurados ativos, inativos e pensionist
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 2
 
-Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05
+Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05 SEI 15301.000180/2024.98 / pg. 58 / pg. 3
 
-/ pg. 58 / pg. 3
-
-Relatório Avaliação Atuarial Anual Março/2024.
+IPER Relatório Avaliação Atuarial Anual Março/2024.
 
 1. até R$ 5.000,00 (cinco mil reais), 11% (onze por cento);
 
@@ -1321,11 +1315,9 @@ Relatório Avaliação Atuarial Anual Março/2024.
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 3
 
-Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05
+Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05 SEI 15301.000180/2024.98 / pg. 59 / pg. 4
 
-/ pg. 59 / pg. 4
-
-Relatório Avaliação Atuarial Anual Março/2024.
+IPER Relatório Avaliação Atuarial Anual Março/2024.
 
 Principais resultados:
 
@@ -1341,11 +1333,9 @@ O valor presente dos aportes do Ente é de R$ 882.457.592,56 para Benefícios a 
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 4
 
-Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05
+Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05 SEI 15301.000180/2024.98 / pg. 60 / pg. 5
 
-/ pg. 60 / pg. 5
-
-Relatório Avaliação Atuarial Anual Março/2024.
+IPER Relatório Avaliação Atuarial Anual Março/2024.
 
 O valor presente dos aportes do Ente é de R$ 2.031.376.268,79 para Benefícios a Conceder e o valor presente dos aportes dos servidores é de R$ 1.961.328.811,25 para Benefícios a Conceder, resultando em déficit atuarial de R$ 595.885.478,57.
 
@@ -1361,11 +1351,9 @@ São Paulo, 25 de março de 2024.
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 5
 
-Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05
+Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05 SEI 15301.000180/2024.98 / pg. 61 / pg. 6
 
-/ pg. 61 / pg. 6
-
-Relatório Avaliação Atuarial Anual Março/2024.
+IPER Relatório Avaliação Atuarial Anual Março/2024.
 
 2 Introdução e Objetivo
 
@@ -1383,11 +1371,9 @@ O objetivo desta Avaliação é averiguar se o cenário ao qual está inserida a
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 6
 
-Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05
+Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05 SEI 15301.000180/2024.98 / pg. 62 / pg. 7
 
-/ pg. 62 / pg. 7
-
-Relatório Avaliação Atuarial Anual Março/2024.
+IPER Relatório Avaliação Atuarial Anual Março/2024.
 
 e relatar a situação técnico-atuarial do Regime Próprio de Previdência Social dos Servidores do Estado de Roraima, legalmente designado pela sigla IPER, cuja gestão única é de responsabilidade Instituto de Previdência do Estado de Roraima - IPER. Através da experiência verificada, ano a ano, e das consequentes constatações tomar-se- ão as devidas providências para acertar quaisquer desvios de percurso ocorridos neste Plano.
 
@@ -1399,11 +1385,9 @@ A presente avaliação atuarial está posicionada com data base de 31 de dezembr
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 7
 
-Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05
+Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05 SEI 15301.000180/2024.98 / pg. 63 / pg. 8
 
-/ pg. 63 / pg. 8
-
-Relatório Avaliação Atuarial Anual Março/2024.
+IPER Relatório Avaliação Atuarial Anual Março/2024.
 
 3 Base de Dados
 
@@ -1435,11 +1419,9 @@ Fundo Previdenciário:
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 8
 
-Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05
+Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05 SEI 15301.000180/2024.98 / pg. 64 / pg. 9
 
-/ pg. 64 / pg. 9
-
-Relatório Avaliação Atuarial Anual Março/2024.
+IPER Relatório Avaliação Atuarial Anual Março/2024.
 
 Dados Cadastrais
 
@@ -1449,11 +1431,9 @@ A data-base dos dados para a Avaliação Atuarial de 2024 está posicionada em 3
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 9
 
-Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05
+Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05 SEI 15301.000180/2024.98 / pg. 65 / pg. 10
 
-/ pg. 65 / pg. 10
-
-Relatório Avaliação Atuarial Anual Março/2024.
+IPER Relatório Avaliação Atuarial Anual Março/2024.
 
 4 Plano de Benefícios
 
@@ -1477,11 +1457,9 @@ Este estudo considerou a Emenda Constitucional n.º 103/2019, a Emenda Constituc
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 10
 
-Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05
+Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05 SEI 15301.000180/2024.98 / pg. 66 / pg. 11
 
-/ pg. 66 / pg. 11
-
-Relatório Avaliação Atuarial Anual Março/2024.
+IPER Relatório Avaliação Atuarial Anual Março/2024.
 
 5 Plano de Custeio
 
@@ -1509,11 +1487,9 @@ A contribuição dos ativos, inativos e pensionistas seguem com alíquotas progr
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 11
 
-Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05
+Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05 SEI 15301.000180/2024.98 / pg. 67 / pg. 12
 
-/ pg. 67 / pg. 12
-
-Relatório Avaliação Atuarial Anual Março/2024.
+IPER Relatório Avaliação Atuarial Anual Março/2024.
 
 6 Premissas, Hipóteses Atuariais e Financeiras
 
@@ -1533,11 +1509,9 @@ Hipóteses Valores Taxa de Juros Real (a.a.) 5,03% Taxa Real de Crescimento do S
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 12
 
-Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05
+Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05 SEI 15301.000180/2024.98 / pg. 68 / pg. 13
 
-/ pg. 68 / pg. 13
-
-Relatório Avaliação Atuarial Anual Março/2024.
+IPER Relatório Avaliação Atuarial Anual Março/2024.
 
 - Considerações sobre Hipóteses Financeiras:
 
@@ -1563,11 +1537,9 @@ O Fator (taxa) de Determinação do Valor Real do Longo do Tempo dos Salários n
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 13
 
-Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05
+Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05 SEI 15301.000180/2024.98 / pg. 69 / pg. 14
 
-/ pg. 69 / pg. 14
-
-Relatório Avaliação Atuarial Anual Março/2024.
+IPER Relatório Avaliação Atuarial Anual Março/2024.
 
 Fator de Determinação do Valor Real ao Longo do Tempo dos Benefícios (aa)
 
@@ -1587,11 +1559,9 @@ Não há reposição de novos entrados, uma vez que o plano foi criado a partir 
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 14
 
-Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05
+Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05 SEI 15301.000180/2024.98 / pg. 70 / pg. 15
 
-/ pg. 70 / pg. 15
-
-Relatório Avaliação Atuarial Anual Março/2024.
+IPER Relatório Avaliação Atuarial Anual Março/2024.
 
 Tábua de Mortalidade de Válido (evento gerador de morte)
 
@@ -1619,11 +1589,9 @@ Não foram utilizadas outras tábuas no estudo de Avaliação Atuarial do Instit
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 15
 
-Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05
+Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05 SEI 15301.000180/2024.98 / pg. 71 / pg. 16
 
-/ pg. 71 / pg. 16
-
-Relatório Avaliação Atuarial Anual Março/2024.
+IPER Relatório Avaliação Atuarial Anual Março/2024.
 
 Composição Familiar
 
@@ -1647,11 +1615,9 @@ Salientamos que o déficit apresentado no Fundo Financeiro será totalmente cobe
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 16
 
-Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05
+Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05 SEI 15301.000180/2024.98 / pg. 72 / pg. 17
 
-/ pg. 72 / pg. 17
-
-Relatório Avaliação Atuarial Anual Março/2024.
+IPER Relatório Avaliação Atuarial Anual Março/2024.
 
 6.2 Fundo Previdenciário:
 
@@ -1673,11 +1639,9 @@ Essa taxa impacta nos resultados do Valor Atual dos Salários Futuros e Valor At
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 17
 
-Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05
+Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05 SEI 15301.000180/2024.98 / pg. 73 / pg. 18
 
-/ pg. 73 / pg. 18
-
-Relatório Avaliação Atuarial Anual Março/2024.
+IPER Relatório Avaliação Atuarial Anual Março/2024.
 
 Projeção de Crescimento Real do Salário por Produtividade (a.a) = 0,00%
 
@@ -1697,11 +1661,9 @@ O Fator (taxa) de Determinação do Valor Real ao Longo do Tempo dos Benefícios
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 18
 
-Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05
+Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05 SEI 15301.000180/2024.98 / pg. 74 / pg. 19
 
-/ pg. 74 / pg. 19
-
-Relatório Avaliação Atuarial Anual Março/2024.
+IPER Relatório Avaliação Atuarial Anual Março/2024.
 
 6.2.2 Hipóteses Biométricas
 
@@ -1721,11 +1683,9 @@ Para a presente Avaliação Atuarial, a IBGE 2022 é a que está sendo utilizada
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 19
 
-Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05
+Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05 SEI 15301.000180/2024.98 / pg. 75 / pg. 20
 
-/ pg. 75 / pg. 20
-
-Relatório Avaliação Atuarial Anual Março/2024.
+IPER Relatório Avaliação Atuarial Anual Março/2024.
 
 Tábua de Mortalidade de Inválido
 
@@ -1749,11 +1709,9 @@ Conforme Base de Dados Informada
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 20
 
-Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05
+Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05 SEI 15301.000180/2024.98 / pg. 76 / pg. 21
 
-/ pg. 76 / pg. 21
-
-Relatório Avaliação Atuarial Anual Março/2024.
+IPER Relatório Avaliação Atuarial Anual Março/2024.
 
 6.2.3 Regime Financeiro:
 
@@ -1771,11 +1729,9 @@ Regime Financeiro: Critério de financiamento do plano de benefícios.
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 21
 
-Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05
+Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05 SEI 15301.000180/2024.98 / pg. 77 / pg. 22
 
-/ pg. 77 / pg. 22
-
-Relatório Avaliação Atuarial Anual Março/2024.
+IPER Relatório Avaliação Atuarial Anual Março/2024.
 
 • Regime Financeiro de Repartição Simples: Regime que objetiva que o custeio anual seja suficiente para garantir o pagamento dos benefícios, ocorridos no ano, e avaliados sob esse regime.
 
@@ -1789,11 +1745,9 @@ Despesas Administrativas: A taxa de administração calculada nesta avaliação 
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 22
 
-Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05
+Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05 SEI 15301.000180/2024.98 / pg. 78 / pg. 23
 
-/ pg. 78 / pg. 23
-
-Relatório Avaliação Atuarial Anual Março/2024.
+IPER Relatório Avaliação Atuarial Anual Março/2024.
 
 7 Compensação Previdenciária (COMPREV)
 
@@ -1815,11 +1769,9 @@ Este custo, quando requerido junto ao Regime ao qual o servidor estava vinculado
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 23
 
-Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05
+Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05 SEI 15301.000180/2024.98 / pg. 79 / pg. 24
 
-/ pg. 79 / pg. 24
-
-Relatório Avaliação Atuarial Anual Março/2024.
+IPER Relatório Avaliação Atuarial Anual Março/2024.
 
 8 Balanço Atuarial
 
@@ -1847,11 +1799,9 @@ O déficit atuarial calculado no valor de R$ 6.348.330.713,93 será equacionado 
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 24
 
-Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05
+Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05 SEI 15301.000180/2024.98 / pg. 80 / pg. 25
 
-/ pg. 80 / pg. 25
-
-Relatório Avaliação Atuarial Anual Março/2024.
+IPER Relatório Avaliação Atuarial Anual Março/2024.
 
 Fundo Previdenciário
 
@@ -1879,11 +1829,9 @@ Os cálculos demonstram que o plano apresenta um déficit atuarial no montante d
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 25
 
-Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05
+Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05 SEI 15301.000180/2024.98 / pg. 81 / pg. 26
 
-/ pg. 81 / pg. 26
-
-Relatório Avaliação Atuarial Anual Março/2024.
+IPER Relatório Avaliação Atuarial Anual Março/2024.
 
 Saldo Inicial (-) Pagamento Ano Aportes (R$) Juros (R$) Saldo Final (R$) (R$) (R$) 2024 12.176.539,81 595.885.478,57 (12.176.539,81) 29.973.039,57 613.681.978,33 2025 12.176.539,81 613.681.978,33 (12.176.539,81) 30.868.203,51 632.373.642,02 2026 24.353.079,63 632.373.642,02 (24.353.079,63) 31.808.394,19 639.828.956,59 2027 40.633.365,12 639.828.956,59 (40.633.365,12) 32.183.396,52 631.378.987,99 2028 40.633.365,12 631.378.987,99 (40.633.365,12) 31.758.363,10 622.503.985,96 2029 40.633.365,12 622.503.985,96 (40.633.365,12) 31.311.950,49 613.182.571,34 2030 40.633.365,12 613.182.571,34 (40.633.365,12) 30.843.083,34 603.392.289,55 2031 40.633.365,12 603.392.289,55 (40.633.365,12) 30.350.632,16 593.109.556,60 2032 40.633.365,12 593.109.556,60 (40.633.365,12) 29.833.410,70 582.309.602,18 2033 40.633.365,12 582.309.602,18 (40.633.365,12) 29.290.172,99 570.966.410,05 2034 40.633.365,12 570.966.410,05 (40.633.365,12) 28.719.610,43 559.052.655,35 2035 40.633.365,12 559.052.655,35 (40.633.365,12) 28.120.348,56 546.539.638,79 2036 40.633.365,12 546.539.638,79 (40.633.365,12) 27.490.943,83 533.397.217,51 2037 40.633.365,12 533.397.217,51 (40.633.365,12) 26.829.880,04 519.593.732,43 2038 40.633.365,12 519.593.732,43 (40.633.365,12) 26.135.564,74 505.095.932,05 2039 40.633.365,12 505.095.932,05 (40.633.365,12) 25.406.325,38 489.868.892,31 2040 40.633.365,12 489.868.892,31 (40.633.365,12) 24.640.405,28 473.875.932,47 2041 40.633.365,12 473.875.932,47 (40.633.365,12) 23.835.959,40 457.078.526,76 2042 40.633.365,12 457.078.526,76 (40.633.365,12) 22.991.049,90 439.436.211,53 2043 40.633.365,12 439.436.211,53 (40.633.365,12) 22.103.641,44 420.906.487,85 2044 40.633.365,12 420.906.487,85 (40.633.365,12) 21.171.596,34 401.444.719,07 2045 40.633.365,12 401.444.719,07 (40.633.365,12) 20.192.669,37 381.004.023,32 2046 40.633.365,12 381.004.023,32 (40.633.365,12) 19.164.502,37 359.535.160,57 2047 40.633.365,12 359.535.160,57 (40.633.365,12) 18.084.618,58 336.986.414,03 2048 40.633.365,12 336.986.414,03 (40.633.365,12) 16.950.416,63 313.303.465,54 2049 40.633.365,12 313.303.465,54 (40.633.365,12) 15.759.164,32 288.429.264,73 2050 40.633.365,12 288.429.264,73 (40.633.365,12) 14.507.992,02 262.303.891,63 2051 40.633.365,12 262.303.891,63 (40.633.365,12) 13.193.885,75 234.864.412,26 2052 40.633.365,12 234.864.412,26 (40.633.365,12) 11.813.679,94 206.044.727,07 2053 40.633.365,12 206.044.727,07 (40.633.365,12) 10.364.049,77 175.775.411,73 2054 40.633.365,12 175.775.411,73 (40.633.365,12) 8.841.503,21 143.983.549,82 2055 40.633.365,12 143.983.549,82 (40.633.365,12) 7.242.372,56 110.592.557,25 2056 40.633.365,12 110.592.557,25 (40.633.365,12) 5.562.805,63 75.521.997,76 2057 40.633.365,12 75.521.997,76 (40.633.365,12) 3.798.756,49 38.687.389,13 2058 40.633.365,12 38.687.389,13 (40.633.365,12) 1.945.975,67 (0,32)
 
@@ -1891,11 +1839,9 @@ O novo plano de equacionamento foi calculado considerando a aderência e os efei
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 26
 
-Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05
+Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05 SEI 15301.000180/2024.98 / pg. 82 / pg. 27
 
-/ pg. 82 / pg. 27
-
-Relatório Avaliação Atuarial Anual Março/2024.
+IPER Relatório Avaliação Atuarial Anual Março/2024.
 
 9 Análise de Sensibilidade
 
@@ -1923,11 +1869,9 @@ CÓDIGO TÍTULO VALORES
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 27
 
-Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05
+Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05 SEI 15301.000180/2024.98 / pg. 83 / pg. 28
 
-/ pg. 83 / pg. 28
-
-Relatório Avaliação Atuarial Anual Março/2024.
+IPER Relatório Avaliação Atuarial Anual Março/2024.
 
 10 Previsão Orçamentária
 
@@ -1951,11 +1895,9 @@ Os principais parâmetros e hipóteses, adotados para esse estudo, foram definid
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 28
 
-Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05
+Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05 SEI 15301.000180/2024.98 / pg. 84 / pg. 29
 
-/ pg. 84 / pg. 29
-
-Relatório Avaliação Atuarial Anual Março/2024.
+IPER Relatório Avaliação Atuarial Anual Março/2024.
 
 Para definição dos custos com Administração, considerou-se que o valor arrecadado será gasto com o pagamento das despesas em cada exercício, o Fluxo Financeiro reflete a entrada e saída de valores, apenas para demonstração.
 
@@ -1969,11 +1911,9 @@ Os resultados aqui apresentados somente se verificarão e serão válidos se efe
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 29
 
-Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05
+Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05 SEI 15301.000180/2024.98 / pg. 85 / pg. 30
 
-/ pg. 85 / pg. 30
-
-Relatório Avaliação Atuarial Anual Março/2024.
+IPER Relatório Avaliação Atuarial Anual Março/2024.
 
 11 Considerações Finais
 
@@ -1993,11 +1933,9 @@ O plano de custeio mostrou-se adequado nesta Avaliação Atuarial.
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 30
 
-Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05
+Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05 SEI 15301.000180/2024.98 / pg. 86 / pg. 31
 
-/ pg. 86 / pg. 31
-
-Relatório Avaliação Atuarial Anual Março/2024.
+IPER Relatório Avaliação Atuarial Anual Março/2024.
 
 12 Limitações
 
@@ -2005,21 +1943,17 @@ Este relatório foi preparado para uso exclusivo do IPER, seus respectivos dirig
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 31
 
-Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05
+Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05 SEI 15301.000180/2024.98 / pg. 87 / pg. 32
 
-/ pg. 87 / pg. 32
-
-Relatório Avaliação Atuarial Anual Março/2024.
+IPER Relatório Avaliação Atuarial Anual Março/2024.
 
 ## Anexos
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 32
 
-Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05
+Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05 SEI 15301.000180/2024.98 / pg. 88 / pg. 33
 
-/ pg. 88 / pg. 33
-
-Relatório Avaliação Atuarial Anual Março/2024.
+IPER Relatório Avaliação Atuarial Anual Março/2024.
 
 ANEXO I – PARECER ATUARIAL DRAA 2024
 
@@ -2043,11 +1977,9 @@ Massa DRAA 2022 DRAA 2023 Var. % DRAA 2024 Var. % ATIVOS 8.111 8.671 6,90% 9.687
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 33
 
-Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05
+Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05 SEI 15301.000180/2024.98 / pg. 89 / pg. 34
 
-/ pg. 89 / pg. 34
-
-Relatório Avaliação Atuarial Anual Março/2024.
+IPER Relatório Avaliação Atuarial Anual Março/2024.
 
 Efetuamos testes de consistências e, consoantes com informações do IPER os dados foram considerados os mínimos suficientes para fins de cálculo atuarial, inclusive comparado com os dados do DRAA de anos imediatamente anteriores.
 
@@ -2071,11 +2003,9 @@ Calculamos também o Valor Atual dos Benefícios Futuros Concedidos, que compara
 
 DRAA 2024 = R$ 2.509.475.653,65 DRAA 2023 = R$ 2.026.054.493,47 DRAA 2022 = R$ 1.424.226.856,82 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 34
 
-Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05
+Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05 SEI 15301.000180/2024.98 / pg. 90 / pg. 35
 
-/ pg. 90 / pg. 35
-
-Relatório Avaliação Atuarial Anual Março/2024.
+IPER Relatório Avaliação Atuarial Anual Março/2024.
 
 ALÍQUOTAS DE CUSTEIO O plano de custeio ora calculado das aposentadorias e pensões dos servidores estaduais, prevê uma contribuição constante das remunerações dos ativos, tendo o Estado participação de 14,43% da contribuição e os ativos, inativos e pensionistas contribuindo com alíquotas progressivas conforme Lei Complementar n.º 301 de 23 de julho de 2021.
 
@@ -2095,11 +2025,9 @@ Com base nos fatos apresentados, concluímos que o Fundo Financeiro do Estado de
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 35
 
-Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05
+Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05 SEI 15301.000180/2024.98 / pg. 91 / pg. 36
 
-/ pg. 91 / pg. 36
-
-Relatório Avaliação Atuarial Anual Março/2024.
+IPER Relatório Avaliação Atuarial Anual Março/2024.
 
 FUNDO PREVIDENCIÁRIO
 
@@ -2123,11 +2051,9 @@ O plano apresentou déficit de R$ 595.885.478,57. Informamos que o déficit atua
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 36
 
-Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05
+Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05 SEI 15301.000180/2024.98 / pg. 92 / pg. 37
 
-/ pg. 92 / pg. 37
-
-Relatório Avaliação Atuarial Anual Março/2024.
+IPER Relatório Avaliação Atuarial Anual Março/2024.
 
 de 5,03% ao ano, considerando pagamentos postecipados (ao final de cada período), conforme plano de amortização demonstrado no Relatório de Avaliação Atuarial 2024.
 
@@ -2149,11 +2075,9 @@ São Paulo, 25 de março de 2024.
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 37
 
-Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05
+Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05 SEI 15301.000180/2024.98 / pg. 93 / pg. 38
 
-/ pg. 93 / pg. 38
-
-Relatório Avaliação Atuarial Anual Março/2024.
+IPER Relatório Avaliação Atuarial Anual Março/2024.
 
 ANEXO II – PREVISÃO ORÇAMENTÁRIA
 
@@ -2165,21 +2089,17 @@ Fundo Previdenciário
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 38
 
-Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05
+Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05 SEI 15301.000180/2024.98 / pg. 94 / pg. 39
 
-/ pg. 94 / pg. 39
-
-Relatório Avaliação Atuarial Anual Março/2024.
+IPER Relatório Avaliação Atuarial Anual Março/2024.
 
 Fundo Financeiro
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 39
 
-Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05
+Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05 SEI 15301.000180/2024.98 / pg. 95 / pg. 40
 
-/ pg. 95 / pg. 40
-
-Relatório Avaliação Atuarial Anual Março/2024.
+IPER Relatório Avaliação Atuarial Anual Março/2024.
 
 ESTADO DE RORAIMA / RR RELATÓRIO RESUMIDO DA EXECUÇÃO ORÇAMENTÁRIA
 
@@ -2193,11 +2113,9 @@ PERÍODO DE REFERÊNCIA: 2024 A 2099 R$ 1,00 RECEITAS DESPESAS RESULTADO SALDO F
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 40
 
-Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05
+Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05 SEI 15301.000180/2024.98 / pg. 96 / pg. 41
 
-/ pg. 96 / pg. 41
-
-Relatório Avaliação Atuarial Anual Março/2024.
+IPER Relatório Avaliação Atuarial Anual Março/2024.
 
 ESTADO DE RORAIMA / RR RELATÓRIO RESUMIDO DA EXECUÇÃO ORÇAMENTÁRIA
 
@@ -2211,11 +2129,9 @@ PERÍODO DE REFERÊNCIA: 2024 A 2099 R$ 1,00 RECEITAS DESPESAS RESULTADO SALDO F
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 41
 
-Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05
+Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05 SEI 15301.000180/2024.98 / pg. 97 / pg. 42
 
-/ pg. 97 / pg. 42
-
-Relatório Avaliação Atuarial Anual Março/2024.
+IPER Relatório Avaliação Atuarial Anual Março/2024.
 
 Notas: 1) Projeção atuarial elaborada em 25/03/2024 e oficialmente enviada para o Ministério da Previdência 2) Este demonstrativo utiliza as seguintes hipóteses: 2.a. Hipóteses Financeiras: Hipóteses Valores Taxa de Juros Real (a.a.) 5,03% Taxa Real de Crescimento do Salário por Mérito (a.a.) 9,14% Projeção de Crescimento Real do Salário por Produtividade (a.a.) 0,00% Projeção de Crescimento Real dos Benefícios do Plano (a.a.) 0,00% Fator de Determinação do Valor Real ao Longo do Tempo dos Salários (a.a.) 100,00% Fator de Determinação do Valor Real ao Longo do Tempo dos Benefícios (a.a.) 100,00%
 
@@ -2227,21 +2143,17 @@ Hipóteses Valores Novos Entrados Não Utilizada Tábua de Mortalidade de Válid
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 42
 
-Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05
+Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05 SEI 15301.000180/2024.98 / pg. / pg. 43
 
-/ pg. / pg. 43
-
-Relatório Avaliação Atuarial Anual Março/2024.
+IPER Relatório Avaliação Atuarial Anual Março/2024.
 
 Fundo Previdenciário
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 43
 
-Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05
+Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05 SEI 15301.000180/2024.98 / pg. 99 / pg. 44
 
-/ pg. 99 / pg. 44
-
-Relatório Avaliação Atuarial Anual Março/2024.
+IPER Relatório Avaliação Atuarial Anual Março/2024.
 
 ESTADO DE RORAIMA / RR RELATÓRIO RESUMIDO DA EXECUÇÃO ORÇAMENTÁRIA
 
@@ -2255,11 +2167,9 @@ PERÍODO DE REFERÊNCIA: 2024 A 2099 R$ 1,00 RECEITAS DESPESAS RESULTADO SALDO F
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 44
 
-Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05
+Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05 SEI 15301.000180/2024.98 / pg. 100/ pg. 45
 
-/ pg. 100/ pg. 45
-
-Relatório Avaliação Atuarial Anual Março/2024.
+IPER Relatório Avaliação Atuarial Anual Março/2024.
 
 ESTADO DE RORAIMA / RR RELATÓRIO RESUMIDO DA EXECUÇÃO ORÇAMENTÁRIA
 
@@ -2273,11 +2183,9 @@ PERÍODO DE REFERÊNCIA: 2024 A 2099 R$ 1,00 RECEITAS DESPESAS RESULTADO SALDO F
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 45
 
-Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05
+Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05 SEI 15301.000180/2024.98 / pg. 101/ pg. 46
 
-/ pg. 101/ pg. 46
-
-Relatório Avaliação Atuarial Anual Março/2024.
+IPER Relatório Avaliação Atuarial Anual Março/2024.
 
 Notas: 1) Projeção atuarial elaborada em 25/03/2024 e oficialmente enviada para o Ministério da Previdência
 
@@ -2295,11 +2203,9 @@ Hipóteses Valores Novos Entrados Não Utilizada Tábua de Mortalidade de Válid
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 46
 
-Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05
+Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05 SEI 15301.000180/2024.98 / pg. 102/ pg. 47
 
-/ pg. 102/ pg. 47
-
-Relatório Avaliação Atuarial Anual Março/2024.
+IPER Relatório Avaliação Atuarial Anual Março/2024.
 
 ANEXO III – GANHOS E PERDAS ATUARIAIS
 
@@ -2317,11 +2223,9 @@ O resultado positivo indica ganho; o negativo, perda.
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 47
 
-Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05
+Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05 SEI 15301.000180/2024.98 / pg. 103/ pg. 48
 
-/ pg. 103/ pg. 48
-
-Relatório Avaliação Atuarial Anual Março/2024.
+IPER Relatório Avaliação Atuarial Anual Março/2024.
 
 Fundo Financeiro
 
@@ -2345,11 +2249,9 @@ Considerando a contribuição projetada para o ano de 2023, a rentabilidade dos 
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 48
 
-Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05
+Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05 SEI 15301.000180/2024.98 / pg. 104/ pg. 49
 
-/ pg. 104/ pg. 49
-
-Relatório Avaliação Atuarial Anual Março/2024.
+IPER Relatório Avaliação Atuarial Anual Março/2024.
 
 Fundo Previdenciário
 
@@ -2373,11 +2275,9 @@ Considerando a contribuição projetada para o ano de 2023, a rentabilidade dos 
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 49
 
-Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05
+Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05 SEI 15301.000180/2024.98 / pg. 105/ pg. 50
 
-/ pg. 105/ pg. 50
-
-Relatório Avaliação Atuarial Anual Março/2024.
+IPER Relatório Avaliação Atuarial Anual Março/2024.
 
 ANEXO IV – DEMONSTRAÇÃO DE VIABILIDADE DO PLANO DE CUSTEIO
 
@@ -2391,11 +2291,9 @@ Será demonstrado os indicadores e seus resultados da análise do impacto do pla
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 50
 
-Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05
+Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05 SEI 15301.000180/2024.98 / pg. 106/ pg. 51
 
-/ pg. 106/ pg. 51
-
-Relatório Avaliação Atuarial Anual Março/2024.
+IPER Relatório Avaliação Atuarial Anual Março/2024.
 
 1- Do percentual acima do limite prudencial estabelecido na Lei Complementar nº 101/2000
 
@@ -2407,11 +2305,9 @@ APURAÇÃO DO CUMPRIMENTO DO LIMITE LEGAL VALOR RECEITA CORRENTE LÍQUIDA - RCL 
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 51
 
-Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05
+Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05 SEI 15301.000180/2024.98 / pg. 107/ pg. 52
 
-/ pg. 107/ pg. 52
-
-Relatório Avaliação Atuarial Anual Março/2024.
+IPER Relatório Avaliação Atuarial Anual Março/2024.
 
 2 – Da inclusão do valor do déficit atuarial na análise do limite de endividamento
 
@@ -2437,9 +2333,7 @@ Impacto do déficit atuarial após a inclusão no quociente do limite de endivid
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 52
 
-Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05
-
-/ pg. 108/ pg. 53
+Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05 SEI 15301.000180/2024.98 / pg. 108/ pg. 53
 
 INSTITUTO DE PREVIDÊNCIA DO ESTADO DE RORAIMA - IPER
 
@@ -2453,11 +2347,9 @@ Exacttus Consultoria Atuarial Março, 2024
 
 Anexo RORAIMA\_RELAT\_ESTATISTICO\_31\_12\_2023
 
-Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05
+Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 SEI 15301.000180/2024.98 / pg. 109 / pg. 1
 
-/ pg. 109 / pg. 1
-
-Relatório Estatístico da Base de Dados Março, 2024
+IPER Relatório Estatístico da Base de Dados Março, 2024
 
 Sumário
 
@@ -2479,11 +2371,9 @@ EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Thirso Martin
 
 Anexo RORAIMA\_RELAT\_ESTATISTICO\_31\_12\_2023
 
-Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05
+Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 SEI 15301.000180/2024.98 / pg. 110 / pg. 2
 
-/ pg. 110 / pg. 2
-
-Relatório Estatístico da Base de Dados Março, 2024
+IPER Relatório Estatístico da Base de Dados Março, 2024
 
 1 Sumário Executivo
 
@@ -2507,11 +2397,9 @@ EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Thirso Martin
 
 Anexo RORAIMA\_RELAT\_ESTATISTICO\_31\_12\_2023
 
-Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05
+Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 SEI 15301.000180/2024.98 / pg. 111 / pg. 3
 
-/ pg. 111 / pg. 3
-
-Relatório Estatístico da Base de Dados Março, 2024
+IPER Relatório Estatístico da Base de Dados Março, 2024
 
 Demonstramos a seguir a evolução da massa e folha de ativos, inativos e pensionistas:
 
@@ -2531,11 +2419,9 @@ EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Thirso Martin
 
 Anexo RORAIMA\_RELAT\_ESTATISTICO\_31\_12\_2023
 
-Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05
+Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 SEI 15301.000180/2024.98 / pg. 112 / pg. 4
 
-/ pg. 112 / pg. 4
-
-Relatório Estatístico da Base de Dados Março, 2024
+IPER Relatório Estatístico da Base de Dados Março, 2024
 
 O presente relatório apresenta as estatísticas relativas à Base de Dados dos Civis enviada pelo Instituto de Previdência Do Estado de Roraima – IPER, para a realização da Avaliação Atuarial do IPER.
 
@@ -2547,11 +2433,9 @@ EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Thirso Martin
 
 Anexo RORAIMA\_RELAT\_ESTATISTICO\_31\_12\_2023
 
-Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05
+Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 SEI 15301.000180/2024.98 / pg. 113 / pg. 5
 
-/ pg. 113 / pg. 5
-
-Relatório Estatístico da Base de Dados Março, 2024
+IPER Relatório Estatístico da Base de Dados Março, 2024
 
 2 Introdução e Objetivo
 
@@ -2563,11 +2447,9 @@ EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Thirso Martin
 
 Anexo RORAIMA\_RELAT\_ESTATISTICO\_31\_12\_2023
 
-Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05
+Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 SEI 15301.000180/2024.98 / pg. 114 / pg. 6
 
-/ pg. 114 / pg. 6
-
-Relatório Estatístico da Base de Dados Março, 2024
+IPER Relatório Estatístico da Base de Dados Março, 2024
 
 3 Crítica de Dados
 
@@ -2581,11 +2463,9 @@ EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Thirso Martin
 
 Anexo RORAIMA\_RELAT\_ESTATISTICO\_31\_12\_2023
 
-Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05
+Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 SEI 15301.000180/2024.98 / pg. 115 / pg. 7
 
-/ pg. 115 / pg. 7
-
-Relatório Estatístico da Base de Dados Março, 2024
+IPER Relatório Estatístico da Base de Dados Março, 2024
 
 Servidores Ativos – Previdenciário Civil
 
@@ -2595,11 +2475,9 @@ EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Thirso Martin
 
 Anexo RORAIMA\_RELAT\_ESTATISTICO\_31\_12\_2023
 
-Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05
+Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 SEI 15301.000180/2024.98 / pg. 116 / pg. 8
 
-/ pg. 116 / pg. 8
-
-Relatório Estatístico da Base de Dados Março, 2024
+IPER Relatório Estatístico da Base de Dados Março, 2024
 
 Inativos - Financeiro Civil
 
@@ -2609,11 +2487,9 @@ EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Thirso Martin
 
 Anexo RORAIMA\_RELAT\_ESTATISTICO\_31\_12\_2023
 
-Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05
+Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 SEI 15301.000180/2024.98 / pg. 117 / pg. 9
 
-/ pg. 117 / pg. 9
-
-Relatório Estatístico da Base de Dados Março, 2024
+IPER Relatório Estatístico da Base de Dados Março, 2024
 
 Inativos - Previdenciário Civil
 
@@ -2623,11 +2499,9 @@ EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Thirso Martin
 
 Anexo RORAIMA\_RELAT\_ESTATISTICO\_31\_12\_2023
 
-Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 /
+Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 / SEI 15301.000180/2024.98 pg. 118 / pg. 10
 
-pg. 118 / pg. 10
-
-Relatório Estatístico da Base de Dados Março, 2024
+IPER Relatório Estatístico da Base de Dados Março, 2024
 
 Pensionistas – Financeiro Civil
 
@@ -2637,11 +2511,9 @@ EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Thirso Martin
 
 Anexo RORAIMA\_RELAT\_ESTATISTICO\_31\_12\_2023
 
-Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 /
+Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 / SEI 15301.000180/2024.98 pg. 119 / pg. 11
 
-pg. 119 / pg. 11
-
-Relatório Estatístico da Base de Dados Março, 2024
+IPER Relatório Estatístico da Base de Dados Março, 2024
 
 Pensionistas – Previdenciário Civil
 
@@ -2651,11 +2523,9 @@ EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Thirso Martin
 
 Anexo RORAIMA\_RELAT\_ESTATISTICO\_31\_12\_2023
 
-Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 /
+Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 / SEI 15301.000180/2024.98 pg. 120 / pg. 12
 
-pg. 120 / pg. 12
-
-Relatório Estatístico da Base de Dados Março, 2024
+IPER Relatório Estatístico da Base de Dados Março, 2024
 
 4 Características da Massa
 
@@ -2675,11 +2545,9 @@ EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Thirso Martin
 
 Anexo RORAIMA\_RELAT\_ESTATISTICO\_31\_12\_2023
 
-Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 /
+Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 / SEI 15301.000180/2024.98 pg. 121 / pg. 13
 
-pg. 121 / pg. 13
-
-Relatório Estatístico da Base de Dados Março, 2024
+IPER Relatório Estatístico da Base de Dados Março, 2024
 
 4.1. Distribuição Servidores Ativos
 
@@ -2697,11 +2565,9 @@ EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Thirso Martin
 
 Anexo RORAIMA\_RELAT\_ESTATISTICO\_31\_12\_2023
 
-Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 /
+Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 / SEI 15301.000180/2024.98 pg. 122 / pg. 14
 
-pg. 122 / pg. 14
-
-Relatório Estatístico da Base de Dados Março, 2024
+IPER Relatório Estatístico da Base de Dados Março, 2024
 
 Por Sexo e por Tipo de Atividade
 
@@ -2713,11 +2579,9 @@ EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Thirso Martin
 
 Anexo RORAIMA\_RELAT\_ESTATISTICO\_31\_12\_2023
 
-Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 /
+Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 / SEI 15301.000180/2024.98 pg. 123 / pg. 15
 
-pg. 123 / pg. 15
-
-Relatório Estatístico da Base de Dados Março, 2024
+IPER Relatório Estatístico da Base de Dados Março, 2024
 
 Por Faixa Etária
 
@@ -2731,11 +2595,9 @@ EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Thirso Martin
 
 Anexo RORAIMA\_RELAT\_ESTATISTICO\_31\_12\_2023
 
-Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 /
+Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 / SEI 15301.000180/2024.98 pg. 124 / pg. 16
 
-pg. 124 / pg. 16
-
-Relatório Estatístico da Base de Dados Março, 2024
+IPER Relatório Estatístico da Base de Dados Março, 2024
 
 Para esta avaliação, optamos observar também a distribuição por sexo:
 
@@ -2753,11 +2615,9 @@ EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Thirso Martin
 
 Anexo RORAIMA\_RELAT\_ESTATISTICO\_31\_12\_2023
 
-Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 /
+Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 / SEI 15301.000180/2024.98 pg. 125 / pg. 17
 
-pg. 125 / pg. 17
-
-Relatório Estatístico da Base de Dados Março, 2024
+IPER Relatório Estatístico da Base de Dados Março, 2024
 
 Por Faixa Salarial Quantidade Faixa Salarial Quantidade Quantidade Quantidade Quantidade Percentual Salário Médio Folha Salarial (R$) Percentual Acumulada (salários mínimos) Acumulada Acumulada (%) Acumulada (%) 0À2 496 7,39% 496 7,39% R$ 1.984,05 R$ 984.087,79 1,68% R$ 984.087,79 1,68% 2À3 1.150 17,13% 1.646 24,52% R$ 3.414,45 R$ 3.926.615,73 6,70% R$ 4.910.703,52 8,38% 3À4 639 9,52% 2.285 34,04% R$ 4.601,22 R$ 2.940.179,66 5,02% R$ 7.850.883,18 13,39% 4À5 522 7,78% 2.807 41,81% R$ 5.838,20 R$ 3.047.538,19 5,20% R$ 10.898.421,37 18,59% 5 À 10 3.301 49,17% 6.108 90,99% R$ 9.834,01 R$ 32.462.066,39 55,38% R$ 43.360.487,76 73,97% 10 À 15 258 3,84% 6.366 94,83% R$ 15.590,49 R$ 4.022.345,54 6,86% R$ 47.382.833,30 80,83% 15 À 20 92 1,37% 6.458 96,20% R$ 22.604,15 R$ 2.079.582,17 3,55% R$ 49.462.415,47 84,38% Acima de 20 255 3,80% 6.713 100,00% R$ 35.907,33 R$ 9.156.369,68 15,62% R$ 58.618.785,15 100,00% Total 6.713 100,00% R$ 8.732,13 R$ 58.618.785,15 100,00%
 
@@ -2771,11 +2631,9 @@ EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Thirso Martin
 
 Anexo RORAIMA\_RELAT\_ESTATISTICO\_31\_12\_2023
 
-Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 /
+Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 / SEI 15301.000180/2024.98 pg. 126 / pg. 18
 
-pg. 126 / pg. 18
-
-Relatório Estatístico da Base de Dados Março, 2024
+IPER Relatório Estatístico da Base de Dados Março, 2024
 
 Por Tempo de Serviço
 
@@ -2795,11 +2653,9 @@ EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Thirso Martin
 
 Anexo RORAIMA\_RELAT\_ESTATISTICO\_31\_12\_2023
 
-Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 /
+Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 / SEI 15301.000180/2024.98 pg. 127 / pg. 19
 
-pg. 127 / pg. 19
-
-Relatório Estatístico da Base de Dados Março, 2024
+IPER Relatório Estatístico da Base de Dados Março, 2024
 
 Por Ano de Admissão Idade Média de Ano de admissão Quantidade Percentual Admissão Anteriores a 2000 598 8,91% 27 2001 47 0,70% 29 2002 918 13,67% 31 2003 1.674 24,94% 29 2004 3.471 51,71% 31 2005 3 0,04% 28 2006 0 0,00% 0 2007 0 0,00% 0 2008 0 0,00% 0 2009 0 0,00% 0 2010 0 0,00% 0 2011 0 0,00% 0 2012 0 0,00% 0 2013 1 0,01% 35 2014 0 0,00% 0 2015 0 0,00% 0 2016 0 0,00% 0 2017 0 0,00% 0 2018 0 0,00% 0 2019 1 0,01% 48 2020 0 0,00% 0 2021 0 0,00% 0 2022 0 0,00% 0 2023 0 0,00% 0 TOTAL 6.713 100,00% 30
 
@@ -2809,11 +2665,9 @@ EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Thirso Martin
 
 Anexo RORAIMA\_RELAT\_ESTATISTICO\_31\_12\_2023
 
-Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 /
+Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 / SEI 15301.000180/2024.98 pg. 128 / pg. 20
 
-pg. 128 / pg. 20
-
-Relatório Estatístico da Base de Dados Março, 2024
+IPER Relatório Estatístico da Base de Dados Março, 2024
 
 ✓ Plano Previdenciário – Civil
 
@@ -2827,11 +2681,9 @@ EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Thirso Martin
 
 Anexo RORAIMA\_RELAT\_ESTATISTICO\_31\_12\_2023
 
-Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 /
+Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 / SEI 15301.000180/2024.98 pg. 129 / pg. 21
 
-pg. 129 / pg. 21
-
-Relatório Estatístico da Base de Dados Março, 2024
+IPER Relatório Estatístico da Base de Dados Março, 2024
 
 Por Sexo e por Tipo de Atividade
 
@@ -2843,11 +2695,9 @@ EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Thirso Martin
 
 Anexo RORAIMA\_RELAT\_ESTATISTICO\_31\_12\_2023
 
-Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 /
+Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 / SEI 15301.000180/2024.98 pg. 130 / pg. 22
 
-pg. 130 / pg. 22
-
-Relatório Estatístico da Base de Dados Março, 2024
+IPER Relatório Estatístico da Base de Dados Março, 2024
 
 Por Faixa Etária
 
@@ -2859,11 +2709,9 @@ EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Thirso Martin
 
 Anexo RORAIMA\_RELAT\_ESTATISTICO\_31\_12\_2023
 
-Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 /
+Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 / SEI 15301.000180/2024.98 pg. 131 / pg. 23
 
-pg. 131 / pg. 23
-
-Relatório Estatístico da Base de Dados Março, 2024
+IPER Relatório Estatístico da Base de Dados Março, 2024
 
 Masculino Quantidade Quantidade Folha Salarial Folha Salarial Faixa Etária Quantidade Quant. (%) Salário Médio (R$) Folha Salarial (R$) Folha Sal (%) Acumulada Acumulada (%) Acumulada Acumulada (%) Até 20 0 0,00% 0 0,00% R$ 0,00 R$ 0,00 0,00% R$ 0,00 0,00% 21 - 25 45 1,07% 45 1,07% R$ 5.571,53 R$ 250.718,77 0,68% R$ 250.718,77 0,68% 26 - 30 235 5,60% 280 6,68% R$ 6.164,89 R$ 1.448.750,07 3,94% R$ 1.699.468,84 4,62% 31 - 35 561 13,38% 841 20,06% R$ 6.594,28 R$ 3.699.393,75 10,06% R$ 5.398.862,59 14,68% 36 - 40 847 20,20% 1.688 40,26% R$ 7.404,21 R$ 6.271.367,15 17,05% R$ 11.670.229,74 31,73% 41 - 45 951 22,68% 2.639 62,94% R$ 8.064,60 R$ 7.669.435,10 20,85% R$ 19.339.664,84 52,58% 46 - 50 719 17,15% 3.358 80,09% R$ 10.503,16 R$ 7.551.774,37 20,53% R$ 26.891.439,21 73,11% 51 - 55 418 9,97% 3.776 90,05% R$ 10.443,20 R$ 4.365.257,06 11,87% R$ 31.256.696,27 84,98% 56 - 60 199 4,75% 3.975 94,80% R$ 12.042,40 R$ 2.396.437,14 6,52% R$ 33.653.133,41 91,50% 61 - 65 137 3,27% 4.112 98,07% R$ 14.337,59 R$ 1.964.249,44 5,34% R$ 35.617.382,85 96,84% Acima de 65 81 1,93% 4.193 100,00% R$ 14.349,48 R$ 1.162.307,53 3,16% R$ 36.779.690,38 100,00% Total 4.193 100,00% R$ 8.771,69 R$ 36.779.690,38 100,00%
 
@@ -2875,11 +2723,9 @@ EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Thirso Martin
 
 Anexo RORAIMA\_RELAT\_ESTATISTICO\_31\_12\_2023
 
-Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 /
+Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 / SEI 15301.000180/2024.98 pg. 132 / pg. 24
 
-pg. 132 / pg. 24
-
-Relatório Estatístico da Base de Dados Março, 2024
+IPER Relatório Estatístico da Base de Dados Março, 2024
 
 Por Faixa Salarial Quantidade Faixa Salarial Quantidade Quantidade Quantidade Quantidade Percentual Salário Médio Folha Salarial (R$) Percentual Acumulada (salários mínimos) Acumulada Acumulada (%) Acumulada (%) 0À2 671 6,93% 671 6,93% R$ 1.697,42 R$ 1.138.969,75 1,55% R$ 1.138.969,75 1,55% 2À3 2.162 22,32% 2.833 29,25% R$ 3.574,80 R$ 7.728.712,18 10,50% R$ 8.867.681,93 12,05% 3À4 962 9,93% 3.795 39,18% R$ 4.643,03 R$ 4.466.599,62 6,07% R$ 13.334.281,55 18,12% 4À5 2.517 25,98% 6.312 65,16% R$ 5.760,47 R$ 14.499.092,98 19,70% R$ 27.833.374,53 37,82% 5 À 10 2.309 23,84% 8.621 89,00% R$ 8.975,98 R$ 20.725.548,25 28,16% R$ 48.558.922,78 65,98% 10 À 15 549 5,67% 9.170 94,66% R$ 15.550,07 R$ 8.536.988,84 11,60% R$ 57.095.911,62 77,58% 15 À 20 113 1,17% 9.283 95,83% R$ 22.725,86 R$ 2.568.021,77 3,49% R$ 59.663.933,39 81,07% Acima de 20 404 4,17% 9.687 100,00% R$ 34.489,30 R$ 13.933.678,93 18,93% R$ 73.597.612,32 100,00% Total 9.687 100,00% R$ 7.597,57 R$ 73.597.612,32 100,00%
 
@@ -2891,11 +2737,9 @@ EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Thirso Martin
 
 Anexo RORAIMA\_RELAT\_ESTATISTICO\_31\_12\_2023
 
-Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 /
+Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 / SEI 15301.000180/2024.98 pg. 133 / pg. 25
 
-pg. 133 / pg. 25
-
-Relatório Estatístico da Base de Dados Março, 2024
+IPER Relatório Estatístico da Base de Dados Março, 2024
 
 Por Tempo de Serviço
 
@@ -2915,11 +2759,9 @@ EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Thirso Martin
 
 Anexo RORAIMA\_RELAT\_ESTATISTICO\_31\_12\_2023
 
-Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 /
+Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 / SEI 15301.000180/2024.98 pg. 134 / pg. 26
 
-pg. 134 / pg. 26
-
-Relatório Estatístico da Base de Dados Março, 2024
+IPER Relatório Estatístico da Base de Dados Março, 2024
 
 Por Ano de Admissão Idade Média de Ano de admissão Quantidade Percentual Admissão Anteriores a 2000 3 0,03% 30 2001 0 0,00% 0 2002 0 0,00% 0 2003 4 0,04% 35 2004 13 0,13% 27 2005 945 9,76% 31 2006 251 2,59% 37 2007 128 1,32% 31 2008 1.180 12,18% 31 2009 467 4,82% 32 2010 192 1,98% 34 2011 376 3,88% 33 2012 168 1,73% 31 2013 1.785 18,43% 32 2014 282 2,91% 32 2015 756 7,80% 33 2016 165 1,70% 32 2017 879 9,07% 36 2018 113 1,17% 34 2019 42 0,43% 35 2020 7 0,07% 33 2021 421 4,35% 30 2022 1.182 12,20% 36 2023 328 3,39% 35 TOTAL 9.687 100,00% 33
 
@@ -2929,11 +2771,9 @@ EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Thirso Martin
 
 Anexo RORAIMA\_RELAT\_ESTATISTICO\_31\_12\_2023
 
-Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 /
+Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 / SEI 15301.000180/2024.98 pg. 135 / pg. 27
 
-pg. 135 / pg. 27
-
-Relatório Estatístico da Base de Dados Março, 2024
+IPER Relatório Estatístico da Base de Dados Março, 2024
 
 4.2. Distribuição Servidores Inativos
 
@@ -2951,11 +2791,9 @@ EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Thirso Martin
 
 Anexo RORAIMA\_RELAT\_ESTATISTICO\_31\_12\_2023
 
-Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 /
+Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 / SEI 15301.000180/2024.98 pg. 136 / pg. 28
 
-pg. 136 / pg. 28
-
-Relatório Estatístico da Base de Dados Março, 2024
+IPER Relatório Estatístico da Base de Dados Março, 2024
 
 Análise por faixa etária
 
@@ -2967,11 +2805,9 @@ EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Thirso Martin
 
 Anexo RORAIMA\_RELAT\_ESTATISTICO\_31\_12\_2023
 
-Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 /
+Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 / SEI 15301.000180/2024.98 pg. 137 / pg. 29
 
-pg. 137 / pg. 29
-
-Relatório Estatístico da Base de Dados Março, 2024
+IPER Relatório Estatístico da Base de Dados Março, 2024
 
 Análise por faixa etária e sexo
 
@@ -2985,11 +2821,9 @@ EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Thirso Martin
 
 Anexo RORAIMA\_RELAT\_ESTATISTICO\_31\_12\_2023
 
-Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 /
+Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 / SEI 15301.000180/2024.98 pg. 138 / pg. 30
 
-pg. 138 / pg. 30
-
-Relatório Estatístico da Base de Dados Março, 2024
+IPER Relatório Estatístico da Base de Dados Março, 2024
 
 Análise Por Faixa etária e tipo de benefício
 
@@ -3007,11 +2841,9 @@ EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Thirso Martin
 
 Anexo RORAIMA\_RELAT\_ESTATISTICO\_31\_12\_2023
 
-Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 /
+Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 / SEI 15301.000180/2024.98 pg. 139 / pg. 31
 
-pg. 139 / pg. 31
-
-Relatório Estatístico da Base de Dados Março, 2024
+IPER Relatório Estatístico da Base de Dados Março, 2024
 
 Análise por ano de início de benefício Ano de Início do Quantidade Percentual Benefício Anteriores a 2000 0 0,00% 2001 0 0,00% 2002 0 0,00% 2003 2 0,16% 2004 0 0,00% 2005 0 0,00% 2006 1 0,08% 2007 1 0,08% 2008 2 0,16% 2009 7 0,55% 2010 5 0,39% 2011 8 0,63% 2012 12 0,95% 2013 14 1,10% 2014 40 3,16% 2015 70 5,52% 2016 36 2,84% 2017 30 2,37% 2018 36 2,84% 2019 90 7,10% 2020 307 24,23% 2021 298 23,52% 2022 166 13,10% 2023 142 11,21% TOTAL 1.267 100,00%
 
@@ -3021,11 +2853,9 @@ EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Thirso Martin
 
 Anexo RORAIMA\_RELAT\_ESTATISTICO\_31\_12\_2023
 
-Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 /
+Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 / SEI 15301.000180/2024.98 pg. 140 / pg. 32
 
-pg. 140 / pg. 32
-
-Relatório Estatístico da Base de Dados Março, 2024
+IPER Relatório Estatístico da Base de Dados Março, 2024
 
 ✓ Plano Previdenciário - Civil
 
@@ -3039,11 +2869,9 @@ EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Thirso Martin
 
 Anexo RORAIMA\_RELAT\_ESTATISTICO\_31\_12\_2023
 
-Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 /
+Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 / SEI 15301.000180/2024.98 pg. 141 / pg. 33
 
-pg. 141 / pg. 33
-
-Relatório Estatístico da Base de Dados Março, 2024
+IPER Relatório Estatístico da Base de Dados Março, 2024
 
 Análise por faixa etária
 
@@ -3055,11 +2883,9 @@ EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Thirso Martin
 
 Anexo RORAIMA\_RELAT\_ESTATISTICO\_31\_12\_2023
 
-Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 /
+Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 / SEI 15301.000180/2024.98 pg. 142 / pg. 34
 
-pg. 142 / pg. 34
-
-Relatório Estatístico da Base de Dados Março, 2024
+IPER Relatório Estatístico da Base de Dados Março, 2024
 
 Análise por faixa etária e sexo
 
@@ -3073,11 +2899,9 @@ EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Thirso Martin
 
 Anexo RORAIMA\_RELAT\_ESTATISTICO\_31\_12\_2023
 
-Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 /
+Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 / SEI 15301.000180/2024.98 pg. 143 / pg. 35
 
-pg. 143 / pg. 35
-
-Relatório Estatístico da Base de Dados Março, 2024
+IPER Relatório Estatístico da Base de Dados Março, 2024
 
 Análise Por Faixa etária e tipo de benefício
 
@@ -3093,11 +2917,9 @@ EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Thirso Martin
 
 Anexo RORAIMA\_RELAT\_ESTATISTICO\_31\_12\_2023
 
-Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 /
+Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 / SEI 15301.000180/2024.98 pg. 144 / pg. 36
 
-pg. 144 / pg. 36
-
-Relatório Estatístico da Base de Dados Março, 2024
+IPER Relatório Estatístico da Base de Dados Março, 2024
 
 Análise por ano de início de benefício Ano de Início do Quantidade Percentual Benefício Anteriores a 2000 0 0,00% 2001 0 0,00% 2002 0 0,00% 2003 0 0,00% 2004 0 0,00% 2005 0 0,00% 2006 0 0,00% 2007 0 0,00% 2008 0 0,00% 2009 0 0,00% 2010 1 0,56% 2011 1 0,56% 2012 1 0,56% 2013 6 3,39% 2014 7 3,95% 2015 15 8,47% 2016 5 2,82% 2017 7 3,95% 2018 13 7,34% 2019 21 11,86% 2020 23 12,99% 2021 24 13,56% 2022 17 9,60% 2023 36 20,34% TOTAL 177 100,00%
 
@@ -3107,11 +2929,9 @@ EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Thirso Martin
 
 Anexo RORAIMA\_RELAT\_ESTATISTICO\_31\_12\_2023
 
-Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 /
+Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 / SEI 15301.000180/2024.98 pg. 145 / pg. 37
 
-pg. 145 / pg. 37
-
-Relatório Estatístico da Base de Dados Março, 2024
+IPER Relatório Estatístico da Base de Dados Março, 2024
 
 4.2. Distribuição dos pensionistas
 
@@ -3129,11 +2949,9 @@ EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Thirso Martin
 
 Anexo RORAIMA\_RELAT\_ESTATISTICO\_31\_12\_2023
 
-Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 /
+Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 / SEI 15301.000180/2024.98 pg. 146 / pg. 38
 
-pg. 146 / pg. 38
-
-Relatório Estatístico da Base de Dados Março, 2024
+IPER Relatório Estatístico da Base de Dados Março, 2024
 
 Análise por faixa etária
 
@@ -3145,11 +2963,9 @@ EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Thirso Martin
 
 Anexo RORAIMA\_RELAT\_ESTATISTICO\_31\_12\_2023
 
-Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 /
+Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 / SEI 15301.000180/2024.98 pg. 147 / pg. 39
 
-pg. 147 / pg. 39
-
-Relatório Estatístico da Base de Dados Março, 2024
+IPER Relatório Estatístico da Base de Dados Março, 2024
 
 Análise por faixa etária e sexo
 
@@ -3163,11 +2979,9 @@ EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Thirso Martin
 
 Anexo RORAIMA\_RELAT\_ESTATISTICO\_31\_12\_2023
 
-Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 /
+Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 / SEI 15301.000180/2024.98 pg. 148 / pg. 40
 
-pg. 148 / pg. 40
-
-Relatório Estatístico da Base de Dados Março, 2024
+IPER Relatório Estatístico da Base de Dados Março, 2024
 
 Feminino
 
@@ -3179,11 +2993,9 @@ EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Thirso Martin
 
 Anexo RORAIMA\_RELAT\_ESTATISTICO\_31\_12\_2023
 
-Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 /
+Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 / SEI 15301.000180/2024.98 pg. 149 / pg. 41
 
-pg. 149 / pg. 41
-
-Relatório Estatístico da Base de Dados Março, 2024
+IPER Relatório Estatístico da Base de Dados Março, 2024
 
 Análise por Faixa salarial de benefícios
 
@@ -3199,11 +3011,9 @@ EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Thirso Martin
 
 Anexo RORAIMA\_RELAT\_ESTATISTICO\_31\_12\_2023
 
-Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 /
+Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 / SEI 15301.000180/2024.98 pg. 150 / pg. 42
 
-pg. 150 / pg. 42
-
-Relatório Estatístico da Base de Dados Março, 2024
+IPER Relatório Estatístico da Base de Dados Março, 2024
 
 Distribuição de pensões por ano de início de benefício Abaixo está considerada a distribuição do início do benefício dos pensionistas. Ano de Início do Quantidade Percentual Benefício Anteriores a 2000 0 0,00% 2001 0 0,00% 2002 0 0,00% 2003 0 0,00% 2004 0 0,00% 2005 0 0,00% 2006 0 0,00% 2007 1 0,20% 2008 52 10,34% 2009 12 2,39% 2010 10 1,99% 2011 16 3,18% 2012 18 3,58% 2013 23 4,57% 2014 17 3,38% 2015 14 2,78% 2016 25 4,97% 2017 29 5,77% 2018 31 6,16% 2019 43 8,55% 2020 57 11,33% 2021 93 18,49% 2022 40 7,95% 2023 22 4,37% TOTAL 503 100,00%
 
@@ -3213,11 +3023,9 @@ EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Thirso Martin
 
 Anexo RORAIMA\_RELAT\_ESTATISTICO\_31\_12\_2023
 
-Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 /
+Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 / SEI 15301.000180/2024.98 pg. 151 / pg. 43
 
-pg. 151 / pg. 43
-
-Relatório Estatístico da Base de Dados Março, 2024
+IPER Relatório Estatístico da Base de Dados Março, 2024
 
 ✓ Plano Previdenciário - Civil
 
@@ -3231,11 +3039,9 @@ EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Thirso Martin
 
 Anexo RORAIMA\_RELAT\_ESTATISTICO\_31\_12\_2023
 
-Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 /
+Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 / SEI 15301.000180/2024.98 pg. 152 / pg. 44
 
-pg. 152 / pg. 44
-
-Relatório Estatístico da Base de Dados Março, 2024
+IPER Relatório Estatístico da Base de Dados Março, 2024
 
 Análise por faixa etária
 
@@ -3247,11 +3053,9 @@ EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Thirso Martin
 
 Anexo RORAIMA\_RELAT\_ESTATISTICO\_31\_12\_2023
 
-Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 /
+Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 / SEI 15301.000180/2024.98 pg. 153 / pg. 45
 
-pg. 153 / pg. 45
-
-Relatório Estatístico da Base de Dados Março, 2024
+IPER Relatório Estatístico da Base de Dados Março, 2024
 
 Análise por faixa etária e sexo
 
@@ -3265,11 +3069,9 @@ EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Thirso Martin
 
 Anexo RORAIMA\_RELAT\_ESTATISTICO\_31\_12\_2023
 
-Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 /
+Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 / SEI 15301.000180/2024.98 pg. 154 / pg. 46
 
-pg. 154 / pg. 46
-
-Relatório Estatístico da Base de Dados Março, 2024
+IPER Relatório Estatístico da Base de Dados Março, 2024
 
 Feminino
 
@@ -3281,11 +3083,9 @@ EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Thirso Martin
 
 Anexo RORAIMA\_RELAT\_ESTATISTICO\_31\_12\_2023
 
-Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 /
+Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 / SEI 15301.000180/2024.98 pg. 155 / pg. 47
 
-pg. 155 / pg. 47
-
-Relatório Estatístico da Base de Dados Março, 2024
+IPER Relatório Estatístico da Base de Dados Março, 2024
 
 Análise por Faixa salarial de benefícios
 
@@ -3301,11 +3101,9 @@ EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Thirso Martin
 
 Anexo RORAIMA\_RELAT\_ESTATISTICO\_31\_12\_2023
 
-Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 /
+Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 / SEI 15301.000180/2024.98 pg. 156 / pg. 48
 
-pg. 156 / pg. 48
-
-Relatório Estatístico da Base de Dados Março, 2024
+IPER Relatório Estatístico da Base de Dados Março, 2024
 
 Distribuição de pensões por ano de início de benefício
 
@@ -3317,11 +3115,9 @@ EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Thirso Martin
 
 Anexo RORAIMA\_RELAT\_ESTATISTICO\_31\_12\_2023
 
-Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 /
+Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 / SEI 15301.000180/2024.98 pg. 157 / pg. 49
 
-pg. 157 / pg. 49
-
-Relatório Estatístico da Base de Dados Março, 2024
+IPER Relatório Estatístico da Base de Dados Março, 2024
 
 5 Comparativo por amostragem das Bases de Dados
 
@@ -3341,11 +3137,9 @@ EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Thirso Martin
 
 Anexo RORAIMA\_RELAT\_ESTATISTICO\_31\_12\_2023
 
-Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 /
+Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 / SEI 15301.000180/2024.98 pg. 158 / pg. 50
 
-pg. 158 / pg. 50
-
-Relatório Estatístico da Base de Dados Março, 2024
+IPER Relatório Estatístico da Base de Dados Março, 2024
 
 Ativos Previdenciário: BASE DE DADOS - 2024
 
@@ -3361,11 +3155,9 @@ EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Thirso Martin
 
 Anexo RORAIMA\_RELAT\_ESTATISTICO\_31\_12\_2023
 
-Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 /
+Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 / SEI 15301.000180/2024.98 pg. 159 / pg. 51
 
-pg. 159 / pg. 51
-
-Relatório Estatístico da Base de Dados Março, 2024
+IPER Relatório Estatístico da Base de Dados Março, 2024
 
 Inativos Financeiro:
 
@@ -3379,11 +3171,9 @@ EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Thirso Martin
 
 Anexo RORAIMA\_RELAT\_ESTATISTICO\_31\_12\_2023
 
-Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 /
+Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 / SEI 15301.000180/2024.98 pg. 160 / pg. 52
 
-pg. 160 / pg. 52
-
-Relatório Estatístico da Base de Dados Março, 2024
+IPER Relatório Estatístico da Base de Dados Março, 2024
 
 Inativos Previdenciário:
 
@@ -3397,11 +3187,9 @@ EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Thirso Martin
 
 Anexo RORAIMA\_RELAT\_ESTATISTICO\_31\_12\_2023
 
-Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 /
+Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 / SEI 15301.000180/2024.98 pg. 161 / pg. 53
 
-pg. 161 / pg. 53
-
-Relatório Estatístico da Base de Dados Março, 2024
+IPER Relatório Estatístico da Base de Dados Março, 2024
 
 Pensionista Financeiro:
 
@@ -3415,11 +3203,9 @@ EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Thirso Martin
 
 Anexo RORAIMA\_RELAT\_ESTATISTICO\_31\_12\_2023
 
-Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 /
+Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 / SEI 15301.000180/2024.98 pg. 162 / pg. 54
 
-pg. 162 / pg. 54
-
-Relatório Estatístico da Base de Dados Março, 2024
+IPER Relatório Estatístico da Base de Dados Março, 2024
 
 Pensionista Previdenciário:
 
@@ -3433,11 +3219,9 @@ EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Thirso Martin
 
 Anexo RORAIMA\_RELAT\_ESTATISTICO\_31\_12\_2023
 
-Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 /
+Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 / SEI 15301.000180/2024.98 pg. 163 / pg. 55
 
-pg. 163 / pg. 55
-
-Relatório Estatístico da Base de Dados Março, 2024
+IPER Relatório Estatístico da Base de Dados Março, 2024
 
 6 Considerações Finais
 
@@ -3457,11 +3241,9 @@ EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Thirso Martin
 
 Anexo RORAIMA\_RELAT\_ESTATISTICO\_31\_12\_2023
 
-Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 /
+Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 / SEI 15301.000180/2024.98 pg. 164 / pg. 56
 
-pg. 164 / pg. 56
-
-Relatório Estatístico da Base de Dados Março, 2024
+IPER Relatório Estatístico da Base de Dados Março, 2024
 
 7 Limitações
 
@@ -3471,11 +3253,9 @@ EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Thirso Martin
 
 Anexo RORAIMA\_RELAT\_ESTATISTICO\_31\_12\_2023
 
-Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 /
+Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 / SEI 15301.000180/2024.98 pg. 165 / pg. 57
 
-pg. 165 / pg. 57
-
-Projeção de Contribuições Instituto de Previdência do Estado de Roraima -
+Projeção de Contribuições Instituto de Previdência do Estado de Roraima - IPER
 
 Projeção das Contribuições Aliquotas Progressivas versus Alíquota Uniforme
 
@@ -3489,7 +3269,7 @@ IPER-RR Projeção de Contribuições Novembro/2023
 
 PROJEÇÃO DE CONTRIBUIÇÕES
 
-INSTITUTO DE PREVIDÊNCIA DO ESTADO DE RORAIMA -
+INSTITUTO DE PREVIDÊNCIA DO ESTADO DE RORAIMA - IPER
 
 1. Introdução
 

@@ -21,7 +21,7 @@ LEI N. 0 6.780 , DE 30 DE AGOSTO DE 1999
 
 Concede o Título de Cidadão Paraibano ao Médico José Marcos de Lima e dá outras providências.
 
-O GOVERNADOR DO ESTADO DA PARAÍBA:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
 
 **Art. 1** o - Fica concedido o Título de Cidadão Paraibano, ao Médico José Marcos de Lima.
 
@@ -29,7 +29,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 **Art. 3°** - Revogam-se as disposições em contrário.
 
-João Pessoa, 10 de agosto de 1999; 110º da Proclamação da República.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 10 de agosto de 1999; 110º da Proclamação da República.
 
 ·Aicial ifi\_:•\_...: ;· \. ~J.-.'i'A
 
@@ -53,10 +53,12 @@ Denomina o Centro de Ensino da Polícia Militar deste Estado, de Centro de Ensin
 
 O GOVERNADOR DO ESTADO DA PARAIBA:
 
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
+
 **Art. 1** o - Fica denominado de "Centro de Ensino Governador ANTÔNIO MARIZ", o Centro de Ensino da Polícia Militar deste Estado, localizado no bairro de Mangabeira, no muniápio de João Pessoa, neste Estado.
 
 **Art. 20** - Esta Lei entra em vigor na data de sua publicação.
 
 **Art. 3º** - Revogam-se as disposições em contrário.
 
-João Pessoa, 04 de novembro de 1999; 1090 da Proclamação da República.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 04 de novembro de 1999; 1090 da Proclamação da República.

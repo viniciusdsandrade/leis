@@ -47,47 +47,27 @@ TABELA DE SUBSTITUIÇÃO DOS JUÍZES DO PRIMEIRO GRAU DE JURISDIÇÃO
 
 TABELA DE SUBSTITUIÇAO LEGAL AUTOMATICA 3" ENTRÃNCIA CABEDELO UNIDADE l° SUBSTITUTO 2° SUBSTITUTO 3° SUBSTITUTO JUDICIÁRIA l ' Vara Mista 2' Vara Mista 3' Vara Mista 4' Vara Mista
 
-2' Vara Mista Lucena 3' Vara Mista Juizado Especial
-
-3a Vara Mista 4' Vara Mista 5' Vara Mista Juizado Especial
-
-4a Vara Mista 5" Vara Mista Lucena Juizado Especial
-
-sa Vara Mista Juizado Especial la Vara Mista 2' Vara Mista
-
-Juizado Especial l ' Vara Mista 2' Vara Mista 3a Vara Mista
+2' Vara Mista Lucena 3' Vara Mista Juizado Especial Misto 3a Vara Mista 4' Vara Mista 5' Vara Mista Juizado Especial Misto 4a Vara Mista 5" Vara Mista Lucena Juizado Especial Misto sa Vara Mista Juizado Especial la Vara Mista 2' Vara Mista Misto Juizado Especial l ' Vara Mista 2' Vara Mista 3a Vara Mista Misto
 
 TABELA DE SUBSTITUIÇAO LEGAL AUTOMATICA 3" ENTRÃNCIA BAYEUX UNIDADE )0 SUBSTITUTO 2° SUBSTITUTO 3° SUBSTITUTO JUDICIÁRIA 1a Vara Mista Lucena 2' Vara Mista 3' Vara Mista
 
-2a Vara Mista 3' Vara Mista Juizado Especial Lucena
+2a Vara Mista 3' Vara Mista Juizado Especial Lucena Misto 3' Vara Mista Lucena 4' Vara Mista sa Vara Mista 4' Vara Mista 5' Vara Mista Lucena J li izado Especial Misto
 
-3' Vara Mista Lucena 4' Vara Mista sa Vara Mista 4' Vara Mista 5' Vara Mista Lucena J li izado Especial
-
-5' Vara Mista Lucena 4' Vara Mista Ju izado Especial
-
-Juizado Especial Lucena I' Vara Mista 2' Vara Mista
+5' Vara Mista Lucena 4' Vara Mista Ju izado Especial Misto Juizado Especial Lucena I' Vara Mista 2' Vara Mista Misto
 
 TABELA DE SUBSTITUIÇAO LEGAL AUTOMA TICA 3' ENTRÂNCIA SANTA RITA UNIDADE l° SUBSTITUTO 2° SUBSTITUTO 3° SUBSTITUTO JUDICIÁRIA I" Vara Mista 2' Vara Mista 3' Vara Mista Lucena
 
-2' Vara Mista 3' Vara Mista 4' Vara Mista 5' Vara Mista 3" Vara Mista 4" Vara Mista 5" Vara Mista Juizado Especial
+2' Vara Mista 3' Vara Mista 4' Vara Mista 5' Vara Mista 3" Vara Mista 4" Vara Mista 5" Vara Mista Juizado Especial Misto 4" Vara Mista Lucena 5" Vara Mista I' Vara Mista
 
-4" Vara Mista Lucena 5" Vara Mista I' Vara Mista
-
-5' Vara Mista Juizado Especial I' Vara Mista 2' Vara Mista
-
-Juizado Especial I' Vara Mista 2" Vara Mista Lucena
+5' Vara Mista Juizado Especial I' Vara Mista 2' Vara Mista Misto Juizado Especial I' Vara Mista 2" Vara Mista Lucena Misto
 
 TABELA DE SUBSTITUIÇAO LEGAL AUTOMATICA 2' ENTRÂNCIA
 
 UNIDADE 1° SUBSTITUTO 2° SUBSTITUTO 3° SUBSTITUTO JUDICIÁRIA Guarabira I" Vara 2' Vara Mista 3' Vara Mista Araçagi Mista 2' Vara Mista 3' Vara Mista Araçagi 4' Vara Mista 3' Vara Mista Araçagi 4' Vara Mista 5' Vara Mista
 
-4' Vara Mista 5' Vara Mista Juizado Especial I' Vara Mista
+4' Vara Mista 5' Vara Mista Juizado Especial I' Vara Mista Misto 5" Vara Mista Juizado Especial I' Vara Mista Ju izado Especial
 
-5" Vara Mista Juizado Especial I' Vara Mista Ju izado Especial
-
-Misto Misto Juizado Especial I ' Vara Mista 2' Vara Mis ta 3' Vara Mista
-
-Alagoa Grande Alagoinha Areia Juizado Especial Misto de Guarabira Alagoinha Alagoa Grande Juizado Especial I' Vara Mista de Misto de Guarabira Guarabira Areia Remígio Alagoa Grande I' Vara Mista de Esperança Juazeirinho Soledade I' Vara Mista de Taperoá Santa Luzia
+Misto Misto Juizado Especial I ' Vara Mista 2' Vara Mis ta 3' Vara Mista Misto Alagoa Grande Alagoinha Areia Juizado Especial Misto de Guarabira Alagoinha Alagoa Grande Juizado Especial I' Vara Mista de Misto de Guarabira Guarabira Areia Remígio Alagoa Grande I' Vara Mista de Esperança Juazeirinho Soledade I' Vara Mista de Taperoá Santa Luzia
 
 6' Vara Mista da 7' Vara Mista da 10 Juizado Especial I' Vara Mista
 

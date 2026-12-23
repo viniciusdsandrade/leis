@@ -17,6 +17,8 @@ baixado_em: 2026-10-13
 
 "Aronzõma: Patrimônio das Brasileiros ASSEMUCIAIte
 
+LEI N° 987, DE 22 DE JANEIRO DE 2015.
+
 Altera a Lei nü 837, de 17 de janeiro de 2012, que dispõe sobre o Plano Plurianual - PPA para o quadriênio 2012-2015.
 
 OPRESIDENTE DA ASSEMBLÉIA LEGISLATIVA, no uso de suas atribuições legais, faz saber que oPlenário aprovou eele, Deputado Jalser Renier Padilha, nos termos do
@@ -41,6 +43,8 @@ Praça doCentro Cívico. 202 - Centro - PABX: (95) 4009-5500 CEP: 69.301-380 -Bo
 
 ASSEjMBLLIA LEGISLATIVA DO ESTADO DE RORAIMA "Amazônia: Patrimônio <1<>n Brasileiros lAlEGlSiATÍVl
 
+LEI N° 987, DE 22 DE JANEIRO DE 2015.
+
 ## ANEXO I
 
 AÇÃO INCLUÍDA
@@ -58,6 +62,8 @@ Fonte: 150 - Recursos Próprios Natureza da Despesa 2015 TOTAL Despesa Corrente 
 Praça do CentroCívico. 202- Centro - PABX: (95)4009-5500 CEP: 69.301-380 - Boa Vista - Roraima - Brasil - Site: www.al.rr.gov.br
 
 "Amuzô»i:i; Paírinifinio dos Brasileiros ífS •
+
+LEI N° 987, DE 22 DE JANEIRO DE 2015.
 
 ## ANEXO II
 

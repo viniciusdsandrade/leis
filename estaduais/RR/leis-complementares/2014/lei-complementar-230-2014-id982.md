@@ -19,6 +19,8 @@ ITIUfl / RDRMNR 18-02-2814 16:52 092378 1/2
 
 "Amazônia: Patrimônio dos Brasileiros"
 
+LEI COMPLEMENTAR N° 230 DE 18 DE DEZEMBRO DE 2014
+
 "Altera dispositivos da Lei Complementar n° 227, de 4 de agosto de 2014, que dispõe sobre a Organização do Quadro de Pessoal e o Plano de Carreira dos Servidores do Poder Judiciário do Estado de Roraima e dá outras providências".
 
 O GOVERNADOR DO ESTADO DE RORAIMA, Faço saber que a Assembléia Legislativa aprovou e eu sanciono a seguinte Lei Complementar:
@@ -46,6 +48,8 @@ Fone/Fax: 0\*\*(95) 2121-7926/2121-7930
 Palácio Senador Hélio Campos/RR, 18 de dezembro de 2014.
 
 FRANCISCO DE ASSIS \*RODRIGUES Governador do Estado de Roraima
+
+LEI COMPLEMENTAR N° 230 DE 18 DE DEZEMBRO DE 2014
 
 ANEXO E
 

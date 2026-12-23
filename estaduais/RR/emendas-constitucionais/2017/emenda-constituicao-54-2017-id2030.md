@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-ASSEMBLEIA LEGISLATIVA IX / ESTADO DE RORAIMA "Amazônia. Patriolómo dos Brasileiros f)
+ASSEMBLEIA LEGISLATIVA IX / ESTADO DE RORAIMA "Amazônia. Patriolómo dos Brasileiros f) ASSEMBLEIA LEGISLATIVA
 
 EMENDA À CONSTITUIÇÃO N° 054 DE 2017
 
@@ -45,7 +45,7 @@ II — aprovar, por maioria absoluta, na forma de Lei Complementar, a destituiç
 
 XVIII — antes da nomeação, arguir e aprovar por maioria absoluta os nomes dos Titulares da Defensoria Pública, da Procuradoria-Geral do Estado, do Ministério Público de Contas, das Fundações Públicas e das Autarquias e dos Presidentes das Empresas de Economia Mista, órgãos equivalentes ou assemelhados, além de escolher 2/3 (dois terços) dos membros do Tribunal de Contas do Estado, após arguição pública; quanto a esses últimos, observado o disposto no art. 235, III, da Constituição Federal e no parágrafo único donart. 62 desta Carta. (NR) XIX a XXXI — [...]
 
-ASSEMBLEIA LEGISLATIVA Do ESTADO DE RORAIMA "Amazônia. Pa lnmimio (LOS Brasil tiros' e)
+ASSEMBLEIA LEGISLATIVA Do ESTADO DE RORAIMA "Amazônia. Pa lnmimio (LOS Brasil tiros' e) ASSEMBLEIA LEGISLATIVA
 
 XXXII - os titulares da Universidade Estadual de Roraima – UERR; da Companhia de Águas e Esgotos de Roraima – CAER; da Companhia Energética de Roraima – CERR; da Companhia de Desenvolvimento de Roraima – CODESAIMA; do Instituto de Previdência do Estado de Roraima – IPER; do Instituto de Pesos e Medidas do Estado de Roraima – IPEM; da Fundação do Meio Ambiente e Recursos Hídricos – FEMARH; do Instituto de Amparo à Ciência, Tecnologia e Inovação do Estado de Roraima – IACTI-RR; da Agência de Defesa Agropecuária do Estado de Roraima – ADER; do Instituto de Terras e Colonização do Estado de Roraima – ITERAIMA; da Procuradoria-Geral do Estado – PROGE; da Junta Comercial de Roraima – JUCERR; da Defensoria Pública do Estado de Roraima; da Fundação Universidade Virtual de Roraima - UNIVIRR; do Departamento de Trânsito de Roraima – DETRAN; e titulares de órgãos equivalentes ou assemelhados comparecerão anualmente ao Poder Legislativo, em data fixada por este, para apresentação de relatório de atividades anual desenvolvidas e plano de metas para o ano seguinte, as quais serão referendadas por maioria absoluta dos membros desta Casa Legislativa, em turno único, cuja rejeição implicará o afastamento imediato do titular do cargo;. (NR)
 

@@ -43,7 +43,7 @@ j
 
 Palacio Senador Helio Campos - Pn3ca do Centro Civico - Centro - Boa Vista - Roraima - B - EP 69.301-380 Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fcnc (095) 623-2410
 
-Cuidando
+Ldrv - 2- 7/7/03 12:40:23 PM Cuidando
 
 "AMAZONIA: PATRIMONIO DOS BRASILEIROS"
 
@@ -67,7 +67,7 @@ Paragrafo unico. A concessao da Bolsa de Estudo sera renovada automaticamente, d
 
 c, .„ :" GOVERNO DE RORAINLA Palacio Senador Helio Campos - Proca do Centro Civico - Centro - Boa Vista - Roroima - Brosil - CEP .301-380
 
-Cuidaruio de tw.lt
+Ldrv - 2- 7/7/03 12:40:23 PM Cuidaruio de tw.lt
 
 "AMAZCSNIA: PATRIMeN10 DOS BRASILEIROS"
 
@@ -133,7 +133,7 @@ III — conclus'ao do curso.
 
 Palacio Senador Helio Campos - Praca do Centro Civico - Centro - Boa Vista - Roraima - Brosil - CEP 69.301-380
 
-Cuid.ndo
+Ldrv - 2- 7/7/03 12:40:23 PM Cuid.ndo
 
 "AMADSNIA: PATRIMoN10 DOS BRASILEIROS"
 

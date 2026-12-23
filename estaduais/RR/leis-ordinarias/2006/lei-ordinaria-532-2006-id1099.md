@@ -77,6 +77,8 @@ TABELA DE CARGOS COMISSIONADOS
 
 CARGOS DE NATUREZA ESPECIAL SUPERIOR
 
+Código/Padrão Especificação
+
 Consultor Técnico I CNETS-I Diretor do Centro de Tecnologia da Informação CNETS - ü Consultor Técnico II
 
 Gestor de Atividade Meio I Gerente de Projeto I CNES-I Diretor da Escola de Governo Coordenador do Tesouro Estadual Coordenador de Pessoal do Governo
@@ -95,13 +97,15 @@ ANEXO n
 
 CARGOS DEDIREÇÃO SUPERIOR
 
+Código/Padrão Especificação
+
 Diretor de Hospital do Interior Diretor de Escola Especializada CDS-I Gerente de Núcleo Chefe de Divisão Gerente de Projetos de Informática I Membro da CSL cds-h Gerente de Projetos de Informática II
 
 anexo ra
 
 CARGOS DE DIREÇÃO INTERMEDIÁRIA
 
-Assessor de Gabinete Administrador de Unidade de Saúde Administrador de Vila Assessor Técnico Chefe da Casa do Produtor Rural Chefe da Feira do Produtor Rural Chefe de Agência de Renda Chefe de Auditoria de Sistema de Ensino Chefe de Biblioteca Chefe de Cartório de Central de Operação de Policia CDI-I Diretordo Centro Regional de Educação Chefe de Delegacia Regional Chefe de Hemocentro Chefe de Serviço Chefe de Teatro Chefe do Parque de Exposição Diretor de Escola Zona Urbana acima de 1.000 alunos Diretor de Centro Profissionalizante Vice-Diretor de Escola Especializada Assistente de Projeto de Informática I CDi-n Assistente de Auditoria Chefe de Seção Chefe de Núcleo Chefe de Posto Gerente de Área Assistente de Projeto de Informática n Chefe de Farmácia Chefe do SAME ^=V- Chefe de Pronto-Sòcor o Chefe de Uni Miitas Chefe de Uni orrinolaringologia Chefe de U71 Assistente de Diretor de Escol na Urbana, até 1.000 alunos
+Código/Padrão Especificação Assessor de Gabinete Administrador de Unidade de Saúde Administrador de Vila Assessor Técnico Chefe da Casa do Produtor Rural Chefe da Feira do Produtor Rural Chefe de Agência de Renda Chefe de Auditoria de Sistema de Ensino Chefe de Biblioteca Chefe de Cartório de Central de Operação de Policia CDI-I Diretordo Centro Regional de Educação Chefe de Delegacia Regional Chefe de Hemocentro Chefe de Serviço Chefe de Teatro Chefe do Parque de Exposição Diretor de Escola Zona Urbana acima de 1.000 alunos Diretor de Centro Profissionalizante Vice-Diretor de Escola Especializada Assistente de Projeto de Informática I CDi-n Assistente de Auditoria Chefe de Seção Chefe de Núcleo Chefe de Posto Gerente de Área Assistente de Projeto de Informática n Chefe de Farmácia Chefe do SAME ^=V- Chefe de Pronto-Sòcor o Chefe de Uni Miitas Chefe de Uni orrinolaringologia Chefe de U71 Assistente de Diretor de Escol na Urbana, até 1.000 alunos
 
 y Palácio Senador Hélio Campos •icSt\* Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil
 
@@ -109,9 +113,7 @@ QQXl\*hO SOtl»4\*!0
 
 Chefe de Centro de Unidade de Saúde Administrador de Unidades Culturais/Esportivas Diretor de Escola Zona Rural acima de 150 alunos Vice-Diretor de Escola acima de 150 alunos Vice-Diretor de Escola Zona Urbana, até 1000 alunos InspetorChefede Creche Chefe de Casa Lar Chefe de Oficina Chefe de Centro Chefe de Cartório de Delegacia Chefe de Cartório de Departamento CDI-IH Chefe da Casa do Migrante Chefe da Creche do Maternal Chefe do Almoxarifado Chefe de Laboratório Vice-Diretor Zona Rural acima de 150 alunos Diretor de Escola de Zona Rural de 60 a 150 alunos Assistente de Projetos de Informática IH Instrutor de Curso Chefe de Setor
 
-ANEXO IV- FUNÇÃO DE ASSISTÊNCIA INTERMEDIÁRIA
-
-Secretária de Gabinete do Governador Secretária de Gabinete do Vice-Govemador Secretária de Gabinete de Secretário de Estado e Conselhos Secretária de Gabinete do Chefe de Gabinete Civil Secretária de Gabinete do Chefe do Gabinete Militar Secretária de Gabinete do Procurador Secretária de Gabinete do Governador Secretária de Gabinete do Vice-Governador Secretária de Gabinete de Secretário de Estado e Conselhos Secretária de Gabinete do Chefe de Gabinete Civil Secretária de Gabinete do Chefe do Gabinete Militar FAI-I Secretária de Gabinete do Procurador Secretária de Gabinete de Secretário Adjunto Secretária de Gabinete do Chefe Adjunto do Gabinete Civil Secretária de Gabinete do Chefe Adjunto do Gabinete Militar Secretária de Gabinete do Procurador Adjunto Secretária de Diretor de Departamento Secretária de Coordenador Secretária de Auditor Geral Secretária de Corregedor Monitor de Curso Secretária do Delegado-Geral Secretária do Procurador-Chefe Secretária de Cartório msao
+ANEXO IV- FUNÇÃO DE ASSISTÊNCIA INTERMEDIÁRIA Código/Padrão Especificação Secretária de Gabinete do Governador Secretária de Gabinete do Vice-Govemador Secretária de Gabinete de Secretário de Estado e Conselhos Secretária de Gabinete do Chefe de Gabinete Civil Secretária de Gabinete do Chefe do Gabinete Militar Secretária de Gabinete do Procurador Secretária de Gabinete do Governador Secretária de Gabinete do Vice-Governador Secretária de Gabinete de Secretário de Estado e Conselhos Secretária de Gabinete do Chefe de Gabinete Civil Secretária de Gabinete do Chefe do Gabinete Militar FAI-I Secretária de Gabinete do Procurador Secretária de Gabinete de Secretário Adjunto Secretária de Gabinete do Chefe Adjunto do Gabinete Civil Secretária de Gabinete do Chefe Adjunto do Gabinete Militar Secretária de Gabinete do Procurador Adjunto Secretária de Diretor de Departamento Secretária de Coordenador Secretária de Auditor Geral Secretária de Corregedor Monitor de Curso Secretária do Delegado-Geral Secretária do Procurador-Chefe Secretária de Cartório msao
 
 Auxiliar de Gattinete tório FAI-II Auxilia ^le Investigação Gabinete
 
@@ -123,7 +125,7 @@ Palácio Senador Hélio Car &\*%&•• Praça do Centro Cívico s/n°•'tíEP:
 
 CARGOS DENATUREZA ESPECIAL DOTRANSPORTE AÉREO
 
-CNETA-I Comandante Coordenador Operacional de TransporteAéreo CNETA-H Comandante de Avião a Jato CNETA-ffl Comandante de Avião Turbo Hélice CNETA-IV Comandante de Helicóptero CNETA-V Comandante de Avião Convencional CNETA-VI Mecânico de Aeronave CNETA-VH Controlador Técnico de Aeronave CNETA-Vm Motorista CNETA-DC Serviços Gerais
+Código/Padrão Especificação CNETA-I Comandante Coordenador Operacional de TransporteAéreo CNETA-H Comandante de Avião a Jato CNETA-ffl Comandante de Avião Turbo Hélice CNETA-IV Comandante de Helicóptero CNETA-V Comandante de Avião Convencional CNETA-VI Mecânico de Aeronave CNETA-VH Controlador Técnico de Aeronave CNETA-Vm Motorista CNETA-DC Serviços Gerais
 
 ## ANEXO VI
 

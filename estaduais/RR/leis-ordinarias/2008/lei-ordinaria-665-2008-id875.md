@@ -35,9 +35,7 @@ Art. Io O art. 20 da Lei n° 508, de 02 de dezembro de 2005, passa a vigorar com
 
 **Art. 3o** Os anexos I, II, III, IV, V e VI da Lei n° 508, de 02 de dezembro de 2005, passam a vigorar com a seguinte redação:
 
-ANEXO I CARGOS DE NÍVEL SUPERIOR DE PROVIMENTO EFETIVO
-
-DPE/NS-1 Analista Jurídico 4 2.500,00 10.000,00 DPE/NS-2 Administrador 2 2.250,00 4.500,00 DPE/NS-2 Analista de Sistema 2 2.250,00 4.500,00 \ DPE/NS-2 Assistente Social 2 2.250,00 4.500,00 M
+ANEXO I CARGOS DE NÍVEL SUPERIOR DE PROVIMENTO EFETIVO CÓDIGO CARGO QUANT. VENCIMENTO SUB-TOTAL DPE/NS-1 Analista Jurídico 4 2.500,00 10.000,00 DPE/NS-2 Administrador 2 2.250,00 4.500,00 DPE/NS-2 Analista de Sistema 2 2.250,00 4.500,00 \ DPE/NS-2 Assistente Social 2 2.250,00 4.500,00 M
 
 Palácio Antônio Martins - Praça do Centro Cívico, 202 - PABX (95) 36214000 - Telefex: (95) 3623 -0033 / 3623 -9409 CEP: 69.301-380 - Boa Vista - Roraima - Brasil - ALE-RRnaintemefcwww.al.rr.gov.br
 
@@ -45,11 +43,9 @@ DPE/NS-2 Biblioteconomista 1 2.250,00 2.250,00 DPE/NS-2 Contador 2 2.250,00 4.50
 
 ANEXOU CARGOS DE NÍVEL MÉDIO DE PROVIMENTO EFETIVO
 
-DPE/NM-1 Programador de Computador 2 1.500,00 3.000,00 DPE/NM-1 Técnico em Contabilidade 2 1.500,00 3.000,00 DPE/NM-1 Técnico em Secretariado 4 1.500,00 6.000,00 DPE/NM-1 Técnico em Informática 2 1.500,00 3.000,00 DPE/NM-1 Oficial de Diligência 5 1.500,00 7.500,00 DPE/NM-2 Assistente Administrativo 45 1.300,00 58.500,00 TOTAL 60 81.000,00
+CÓDIGO CARGO QUANT. VENCIMENTO SUB-TOTAL DPE/NM-1 Programador de Computador 2 1.500,00 3.000,00 DPE/NM-1 Técnico em Contabilidade 2 1.500,00 3.000,00 DPE/NM-1 Técnico em Secretariado 4 1.500,00 6.000,00 DPE/NM-1 Técnico em Informática 2 1.500,00 3.000,00 DPE/NM-1 Oficial de Diligência 5 1.500,00 7.500,00 DPE/NM-2 Assistente Administrativo 45 1.300,00 58.500,00 TOTAL 60 81.000,00
 
-ANEXO III CARGOS DE NÍVEL BÁSICO (AUXILIAR) DE PROVIMENTO EFETIVO
-
-DPE/NB-1 Artífice 3 800,00 2.400,00 DPE/NB-1 Auxiliar Administrativo 20 800,00 16.000,00 DPE/NB-2 Auxiliar de Serviços Gerais 12 700,00 8.400,00 DPE/NB-2 Motorista 10 700,00 7.000,00 TOTAL 45 33.800,00
+ANEXO III CARGOS DE NÍVEL BÁSICO (AUXILIAR) DE PROVIMENTO EFETIVO CÓDIGO CARGO QUANT. VENCIMENTO SUB-TOTAL DPE/NB-1 Artífice 3 800,00 2.400,00 DPE/NB-1 Auxiliar Administrativo 20 800,00 16.000,00 DPE/NB-2 Auxiliar de Serviços Gerais 12 700,00 8.400,00 DPE/NB-2 Motorista 10 700,00 7.000,00 TOTAL 45 33.800,00
 
 ## ANEXO IV
 
@@ -59,7 +55,7 @@ Palácio Antônio Martins - Praça do Centro Cívico, 202 - PABX (95) 3621-4000 
 
 ANEXO V CARGOS COMISSIONADOS DE DIREÇÃO, CHEFIA E ASSESSORAMENTO
 
-DPE/DAS-1 Diretor Geral 1 3.000,00 3.000,00 DPE/DAS-2 Diretor de Departamento 4 2.500,00 10.000,00 DPE/DAS-2 Consultor Jurídico 2 2.500,00 5.000,00 DPE/DAS-2 Chefe do Controle Interno 1 2.500,00 2.500,00 DPE/DAS-2 Presidente da CPL 1 2.500,00 2.500,00 DPE/DAS-3 Assessor de Comunicação Social 1 2.500,00 2.500,00 DPE/CCA-1 Chefe de Gabinete 1 2.500,00 2.500,00 DPE/CCA-2 Chefe de Divisão 8 2.000,00 16.000,00 DPE/CCA-2 Coordenador de Núcleo 1 2.000,00 2.000,00 DPE/CCA-3 Chefe de Seção 9 1.500,00 13.500,00 DPE/CCA-4 Agente de Segurança/Transporte 2 1.200,00 2.400,00 DPE/CCA-5 Secretário de Gabinete 6 1.000,00 6.000,00 DPE/CCA-6 Secretária de Núcleo 7 800,00 5.600,00 TOTAL 44 73.500,00
+CÓDIGO CARGO QUANT. VENCIMENTO SUB-TOTAL DPE/DAS-1 Diretor Geral 1 3.000,00 3.000,00 DPE/DAS-2 Diretor de Departamento 4 2.500,00 10.000,00 DPE/DAS-2 Consultor Jurídico 2 2.500,00 5.000,00 DPE/DAS-2 Chefe do Controle Interno 1 2.500,00 2.500,00 DPE/DAS-2 Presidente da CPL 1 2.500,00 2.500,00 DPE/DAS-3 Assessor de Comunicação Social 1 2.500,00 2.500,00 DPE/CCA-1 Chefe de Gabinete 1 2.500,00 2.500,00 DPE/CCA-2 Chefe de Divisão 8 2.000,00 16.000,00 DPE/CCA-2 Coordenador de Núcleo 1 2.000,00 2.000,00 DPE/CCA-3 Chefe de Seção 9 1.500,00 13.500,00 DPE/CCA-4 Agente de Segurança/Transporte 2 1.200,00 2.400,00 DPE/CCA-5 Secretário de Gabinete 6 1.000,00 6.000,00 DPE/CCA-6 Secretária de Núcleo 7 800,00 5.600,00 TOTAL 44 73.500,00
 
 ANEXO VI TABELA DE VENCIMENTO INICIAL DOS CARGOS DE PROVIMENTO EFETIVO
 

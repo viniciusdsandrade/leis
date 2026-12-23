@@ -31,9 +31,7 @@ Art. Io O art. 11 da Lei Estadual n° 490, de 28 de março de 2005, que estabele
 
 FUNDER, passa a vigorar com a seguinte redação:
 
-**Art. 11.** Os mutuários interessados na negociação, prorrogação,
-
-manifestar formalmente seu interesse junto à Agência de Fomento do Estado de Roraima S.A. - AFERR. (NR)
+**Art. 11.** Os mutuários interessados na negociação, prorrogação, composição e assunção de dívidas, de que trata esta Lei, deverão manifestar formalmente seu interesse junto à Agência de Fomento do Estado de Roraima S.A. - AFERR. (NR)
 
 **Art. 2o** Esta Lei entra em vigor na data de sua publicação.
 
@@ -59,9 +57,7 @@ A GOVERNADORA DO ESTADO DE RORAIMA, no uso de suas atribuições legais, faço s
 
 Art. Io O art. 11 da Lei Estadual 490 de 28 de março de 2005, que estabelece parâmetros para negociação de dívidas relativas a financiamentos, concedidos com recursos do Fundo de Desenvolvimento Econômico e Social do Estado de Roraima - FUNDER. passa a vigorar com a seguinte redação:
 
-**Art. 11.** Os mutuários interessados na negociação, prorrogação,
-
-manifestar formalmente seu interesse junto à Agência de Fomento do Estado de Roraima S.A. - AFERR. (NR).
+**Art. 11.** Os mutuários interessados na negociação, prorrogação, composição e assunção de dívidas, de que trata esta Lei, deverão manifestar formalmente seu interesse junto à Agência de Fomento do Estado de Roraima S.A. - AFERR. (NR).
 
 **Art. 2o.** Esta Lei entra em vigor na data de sua publicação.
 

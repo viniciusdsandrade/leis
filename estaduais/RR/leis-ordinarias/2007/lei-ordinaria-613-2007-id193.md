@@ -15,11 +15,15 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-nos termos do § 4odo art. 43 da Constituição Estadual, promulga a seguinte Lei:
+LEI N° 613, DE 09 DE OUTUBRO DE 2007.
 
-Art. Io Fica instituído, no âmbito do Estado de Roraima, o Dia do Mestiço, a ser
+Institui, no âmbito Estadual, o Dia do Mestiço, reconhecido como grupo racial-étnico- cultural, na forma que especifica.
 
-**Art. 2o** O Estado de Roraima reconhece os Mestiços como grupo racial-étnico-
+O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA, no uso de suas atribuições legais, faz saber que o Plenário aprovou e ele, Deputado Mecias de Jesus, nos termos do § 4odo art. 43 da Constituição Estadual, promulga a seguinte Lei:
+
+Art. Io Fica instituído, no âmbito do Estado de Roraima, o Dia do Mestiço, a ser comemorado anualmente no dia 27 de junho.
+
+**Art. 2o** O Estado de Roraima reconhece os Mestiços como grupo racial-étnico- cultural.
 
 Art. 3oEsta Lei entra em vigor na data de sua publicação.
 
@@ -27,15 +31,17 @@ Art. 3oEsta Lei entra em vigor na data de sua publicação.
 
 Palácio Antônio Martins, 09 de outubro de 2007.
 
-Presidente
+Deputado MECIAS DE JESUS Presidente
 
 Palácio Antônio Martins - Praça do Centro Cívico, 202 - PABX (95) 3621-4000 - Telefax: (95) 3623 -0033 / 3623 -9409 CEP: 69.301-380 - Boa Vista - Roraima - Brasil - ALE-RR na internet: www.al.rr.gov.br
 
-nos termos do § 4o do art. 43 da Constituição Estadual, promulga a seguinte Lei:
+Institui, no âmbito Estadual, o Dia do Mestiço, reconhecido como grupo racial-étnico- cultural, na forma que especifica.
 
-Art. Io Fica instituído, no âmbito do Estado de Roraima, o Dia do Mestiço, a ser
+O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA, no uso de suas atribuições legais, faz saber que o Plenário aprovou e ele, Deputado Mecias de Jesus, nos termos do § 4o do art. 43 da Constituição Estadual, promulga a seguinte Lei:
 
-Art 2o O Estado de Roraima reconhece os Mestiços como grupo racial-étnico-
+Art. Io Fica instituído, no âmbito do Estado de Roraima, o Dia do Mestiço, a ser comemorado anualmente no dia 27 de junho.
+
+Art 2o O Estado de Roraima reconhece os Mestiços como grupo racial-étnico- cultural.
 
 **Art. 3o** Esta Lei entra em vigorna data de sua publicação.
 
@@ -43,6 +49,6 @@ Art 2o O Estado de Roraima reconhece os Mestiços como grupo racial-étnico-
 
 Palácio Antômo Martins, 09 de outubro de 2007.
 
-Presidenta
+Deputado MECIAS DE JESUS Presidenta
 
 PalácioAntônio Martins - Praça do Centro Cívico, 202 - PABX (95) 3621-4000 - Telefax: (95) 3623 -0033 / 3623 -9409 CEP: 69.301-380 - Boa Vista - Roraima - Brasil - ALE-RR na internet www.al.rr.gov.br

@@ -29,7 +29,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lO O art. 8° da Lei n. 9.427/2011 passa a vigorar
+Art. lO O art. 8° da Lei n. 9.427/2011 passa a vigorar com a seguinte redação:
 
 "Art. 8°, O armazenamento de qualquer quantidade de GLP superior aquela prevista no artigo anterior necessitará de instalação compatível com a quantidade de GLP e será limitado pela capacidade nominal total dos recipientes transportáveis, cheios, parcialmente utilizados ou vazios, com as seguintes denominações e características:
 
@@ -77,11 +77,11 @@ possuir acesso através de uma ou mais aberturas de no mínimo 1,20 m de largura
 
 **§ 3°** As áreas de armazenamento de qualquer classe, quando n~o delimitadas na forma definida no parágrafo anterior, deverão estar situadas em imóveis cercados de muros ou qualquer outro tipo de cercamento e possuir abertura com dimensões mínimas de 1,20 m de largura e 2, 10m de altura, abrindo de dentro para fora".
 
-**Art. 2°** O art. 9° da Lei nO 9.427/2011 passa a vigorar
+**Art. 2°** O art. 9° da Lei nO 9.427/2011 passa a vigorar com a seguinte redação:
 
 "Art. 9° As áreas de armazenamento deverão observar os limites e distàncias mínimas previstas nos regulamentos administrativos e normas técnicas sobre a matéria."
 
-**Art. 3°** O art. 12 da Lei nO 9.427/2011 passa a vigorar
+**Art. 3°** O art. 12 da Lei nO 9.427/2011 passa a vigorar com a seguinte redação:
 
 "Art. 12. O armazenamento e revenda de recipientes contendo GLP são vedados em imóveis residenciais, supermercados, tinturarias, bares, garagens e estabelecimentos comerciais semelhantes ou assemelhados.
 
@@ -93,7 +93,7 @@ ESTADO DA PARAiBA
 
 "Art. 21. O revendedor de GLP poderá comercializar somente recipientes transportáveis, cheios, de procedência comprovável, da(s) marca(s) comercial(is) does) distribuidor(es) que houver discriminado na Ficha Cadastral e no Quadro de Aviso."
 
-**Art. 5°** O art. 27 da Lei n° 9.427/2011 passa a vigorar
+**Art. 5°** O art. 27 da Lei n° 9.427/2011 passa a vigorar com a seguinte redação:
 
 "Art. 27. Os revendedores e distribuidores de gás GLP, assim como os veículos de grande porte por estes utilizados, deverão dispor de balança decimal em perfeito estado de conservação e funcionamento, aferida pelo INMETRO, para pesagem do gás comercializado.
 

@@ -23,6 +23,16 @@ A MESA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DA PARAÍBA, nos termos do § 3° do 
 
 Artigo único. O art. 61 da Constituição Estadual passa a vigorar com a redação dada nesta Emenda Constitucional, sendo acrescentado ao art. 63 os seguintes§§ 3º e 4 º:
 
+"Art. 61. O processo legislativo compreende a elaboração de:
+
+1 - emendas à Constituição;
+
+li - leis complementares;
+
+Ili - leis ordinárias;
+
+IV - leis delegadas;
+
 V - medidas provisórias;
 
 VI - decretos legislativos;
@@ -46,6 +56,16 @@ Deputado José Lacerda Neto, 1° Secretário - Deputado Múcio Wanderley Sátyro
 REDAÇÃO ORIGINAL
 
 Art. 61
+
+"Art. 61. O processo legislativo compreende a elaboração de:
+
+1 - emendas à Constituição;
+
+li - leis complementares;
+
+Ili - leis ordinárias;
+
+IV - leis delegadas;
 
 V - decretos legislativos;
 

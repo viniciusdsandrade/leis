@@ -33,9 +33,7 @@ Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 I - receber denúncias, reclamações e representações sobre atos considerados ilegais, arbitrários, desonestos, indecorosos, contrários ao interesse público ou violadores dos direitos humanos individuais ou coletivos, praticados por servidores civis e militares vinculados aos órgãos integrantes do Sistema Organizacional da Segurança e da Defesa Social (art. 43, I a VI, da Constituição do Estado da Paraíba, com redação dada pela Emenda n° 25/2007);
 
-li - receber sugestões para um melhor funcionamento
-
-Defesa Social;
+li - receber sugestões para um melhor funcionamento dos órgãos integrantes do Sistema Organizacional da Segurança e da Defesa Social;
 
 III - ouvir de qualquer pessoa, diretamente ou por intermédio dos órgãos de apoio e defesa dos direitos do cidadão, reclamação contra irregularidade ou abuso de autoridade praticado por policiais militares, policiais civis, bombeiros· militares, servidores do
 
@@ -57,9 +55,7 @@ X - estimular a realização de estudos e projetos, em colaboração com os dema
 
 XI - propor a realização de seminários, pesquisas e cursos versando sobre assuntos de interesse da Segurança Pública e sobre temas ligados aos Direitos Humanos, divulgando os resultados desses eventos;
 
-XII - manter ações articuladas com as Corregedorias
-
-Defesa Social, estabelecendo um fluxo de informações;
+XII - manter ações articuladas com as Corregedorias dos órgãos integrantes do Sistema Organizacional da Segurança e da Defesa Social, estabelecendo um fluxo de informações;
 
 XIII - interagir com a comunidade, objetivando implementar ações de caráter preventivo;
 

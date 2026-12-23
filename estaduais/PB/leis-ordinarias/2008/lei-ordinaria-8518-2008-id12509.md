@@ -47,13 +47,17 @@ EST ADO DA PARAÍBA
 
 ANEXO I SUPLEMENTAÇÃO
 
-27.204- Companhia Estadual de Habitação Popular
+27.000- Secretaria de Estado do Desenvolvimento Humano 27.204- Companhia Estadual de Habitação Popular
 
-16.482.5137-1570- Construção de Unidades Habitacionais para a 4490.5 1 00 1.249.000,00
+Natureza Fonte Valor Especificação
+
+16.121.5137-4271- Planejamento, Acompanhamento e 3390.39 00 469.000,00 Avaliação de Projetos Habitacionais
+
+16.482.5137-1570- Construção de Unidades Habitacionais para a 4490.5 1 00 1.249.000,00 Segurança Pública
 
 16.482.5137- 1670- Recuperação de Casas 3390.39 00 499.000,00 Populare~
 
-4490.51 83 1.000,00
+16.482.5137-4269- Construção de Casas 4490.51 00 7.216.000,00 Populares 4490.51 83 1.000,00
 
 Total do Órgão A"'\ 9.434.000,00
 
@@ -61,12 +65,16 @@ til ESTADO DA PARAÍBA
 
 ANEXO 11 ANULAÇÃO
 
-27.903- Fundo Estadual de Habitação e Regularização Fundiá ria de Jnteresse Social
+27.000- Secretaria de Estado do Desenvolvimento Humano 27.903- Fundo Estadual de Habitação e Regularização Fundiá ria de Jnteresse Social
 
-16.482.5137-1570- Construção de Unidades 4490.51 00 1.249.000,00 Habitaci onais para a
+Natureza Fonte Valor Especificação
 
-16.482.5137-1670- Recuperação de Casas 3390.39 00 499.000,00
+16.121.5137-4271- Planejamento, Acompanhamento e 3390.39 00 469.000,00 Avaliação de Projetos Habitacionais
 
-4490.5 1 83 1.000,00
+16.482.5137-1570- Construção de Unidades 4490.51 00 1.249.000,00 Habitaci onais para a Segurança Pública
+
+16.482.5137-1670- Recuperação de Casas 3390.39 00 499.000,00 Populares
+
+16.482.5137-4269- Construção de Casas 4490.51 00 7.216.000,00 Populares 4490.5 1 83 1.000,00
 
 Total do Orgão r--.. 9.434.000,00

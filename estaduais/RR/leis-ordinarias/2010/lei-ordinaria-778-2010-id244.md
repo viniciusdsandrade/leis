@@ -47,29 +47,13 @@ LEIN° 778DE 17 DE JUNHO DE 2010.
 
 AÇÕES INCLUÍDAS
 
-Programo,: 29 - Qualificação de Profissionais para a Educação Ação: Habilitação e Capacitação de Profissionais da UNIVIRR Cód/Função: 12- Educação Cód/Subfunção: 364 - Ensino Superior Tipo: Atividade Unid. Executora: UNIVIRR Mod. Implementação: Direta Produto:Profissionais Capacitados Unid. Medida: Unidade Região:Estado
+Programo,: 29 - Qualificação de Profissionais para a Educação Ação: Habilitação e Capacitação de Profissionais da UNIVIRR Cód/Função: 12- Educação Cód/Subfunção: 364 - Ensino Superior Tipo: Atividade Unid. Executora: UNIVIRR Mod. Implementação: Direta Produto:Profissionais Capacitados Unid. Medida: Unidade Região:Estado Metas Físicas 2010 2011 TOTAL Quantidade 50 60 110 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2010 2011 TOTAL Despesa Corrente: 110.000,00 121.000,00 131.000,00 Despesa de Capital: 0,00 0,00 0,00 Subtotal: 110.000,00 121.000,00 131.000,00
 
-Quantidade 50 60 110
+Programa.: 67- Desenvolvimento da Educação Superior Ação: Atividade de Extensão e Pós-Graduaç.ão Cód/Função: 12 - Educação Cód/Subfunção: 364 - Ensino Superior Tipo: Atividade Unid. Executora: UNIVIRR Mod. implementação: Direta Produto:Pessoas Atendidas Unid. Medida: Pessoa Região:Estado Metas Físicas 2010 2011 TOTAL Quantidade 2.300 2.500 4.800 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2010 2011 TOTAL Despesa Corrente: 141.550,00 157.705,00 299.255,00 Despesa de Capital: 20.000,00 20.000,00 40.000,00 Subtotal: 161.550,00 177.705,00 339.255,00
 
-Despesa Corrente: 110.000,00 121.000,00 131.000,00 Despesa de Capital: 0,00 0,00 0,00 Subtotal: 110.000,00 121.000,00 131.000,00
+Ação: Ampliação de Centros Multimídia - CM Cód/Função: 12 - Educação Cód/Subfunção: 364 - Ensino Superior Tipo: Atividade Unid. Executora: UNIVIRR Mod. implementação: Direta Produto:CMAmpliados Unid. Medida: Unidade Região:Estado Metas Físicas 2010 2011 TOTAL Quantidade 09 05 14 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2010 2011 TOTAL Despesa Corrente: 0,00 0,00 0,00 Despesa de Capital: 140.000,00 110.845,00 250.845,00 Subtotal: 140.000,00 110.845,00 250.845,00 Fonte: Convênios a Contratar Natureza da Despesa. Despesa Corrente: 0,00 0,00 0,00 Despesa de Capital: 2.283.217,00 1.060.607,00 3.343.824,00 Subtotal: 2.283.217,00 1.060.607,00 3.343.824.0&
 
-Programa.: 67- Desenvolvimento da Educação Superior Ação: Atividade de Extensão e Pós-Graduaç.ão Cód/Função: 12 - Educação Cód/Subfunção: 364 - Ensino Superior Tipo: Atividade Unid. Executora: UNIVIRR Mod. implementação: Direta Produto:Pessoas Atendidas Unid. Medida: Pessoa Região:Estado
-
-Quantidade 2.300 2.500 4.800
-
-Despesa Corrente: 141.550,00 157.705,00 299.255,00 Despesa de Capital: 20.000,00 20.000,00 40.000,00 Subtotal: 161.550,00 177.705,00 339.255,00
-
-Ação: Ampliação de Centros Multimídia - CM Cód/Função: 12 - Educação Cód/Subfunção: 364 - Ensino Superior Tipo: Atividade Unid. Executora: UNIVIRR Mod. implementação: Direta Produto:CMAmpliados Unid. Medida: Unidade Região:Estado
-
-Quantidade 09 05 14
-
-Despesa Corrente: 0,00 0,00 0,00 Despesa de Capital: 140.000,00 110.845,00 250.845,00 Subtotal: 140.000,00 110.845,00 250.845,00 Fonte: Convênios a Contratar Natureza da Despesa. Despesa Corrente: 0,00 0,00 0,00 Despesa de Capital: 2.283.217,00 1.060.607,00 3.343.824,00 Subtotal: 2.283.217,00 1.060.607,00 3.343.824.0&
-
-Ação: Atividadede Pesquisa e Produção Científica Cód/Função: 12 - Educação Cód/Subfunção: 364 - Ensino Superior Tipo: Atividade Unid. Executora: UNIVIRR Mod. Implementação: Direta Produto:Pesquisa Produzida Unid. Medida: Unidade Região:Estado
-
-Quantidade 02 02 04
-
-Despesa Corrente : 12.000,00 15.200,00 27.200,00 Despesa de Capital: 20.000,00 20.000,00 40.000,00 Subtotal: 32.000,00 35.200,00 67.200,00
+Ação: Atividadede Pesquisa e Produção Científica Cód/Função: 12 - Educação Cód/Subfunção: 364 - Ensino Superior Tipo: Atividade Unid. Executora: UNIVIRR Mod. Implementação: Direta Produto:Pesquisa Produzida Unid. Medida: Unidade Região:Estado Metas Físicas 2010 2011 TOTAL Quantidade 02 02 04 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2010 2011 TOTAL Despesa Corrente : 12.000,00 15.200,00 27.200,00 Despesa de Capital: 20.000,00 20.000,00 40.000,00 Subtotal: 32.000,00 35.200,00 67.200,00
 
 LEIN° 778 DE 17 DE JUNHO DE 2010.
 
@@ -77,11 +61,7 @@ LEIN° 778 DE 17 DE JUNHO DE 2010.
 
 ATRIBUTOS ALTERADOS
 
-Do Programa 80 - Desenvolvimento da Educação Básica Para o Programa.: 67 —Desenvolvimento da Educação Superior Ação: Manutenção e Fortalecimento da Educação a Distância Unid. Executora: UNIVIRR Produto:Aluno Atendido
-
-Quantidade 2.404 2.644 5.048
-
-Despesa Corrente: 983.000,00 1.291.300,00 2.274.300,00 Despesa de Capital: 163.153,00 179.468,00 352.621,00 Subtotal: 1.146.153,00 1.470.768,00 2.616.921,00
+Do Programa 80 - Desenvolvimento da Educação Básica Para o Programa.: 67 —Desenvolvimento da Educação Superior Ação: Manutenção e Fortalecimento da Educação a Distância Unid. Executora: UNIVIRR Produto:Aluno Atendido Metas Físicas 2010 2011 TOTAL Quantidade 2.404 2.644 5.048 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2010 2011 TOTAL Despesa Corrente: 983.000,00 1.291.300,00 2.274.300,00 Despesa de Capital: 163.153,00 179.468,00 352.621,00 Subtotal: 1.146.153,00 1.470.768,00 2.616.921,00
 
 LEI N" 778 DE 17 DE JUNHO DE 2010.
 
@@ -91,7 +71,7 @@ PROGRAMA INCLUÍDO
 
 Denominação: PROGRAMA DE APOIO ADMINISTRATIVO Objetivo: PROMOVER AÇÕES DE SUPORTE ADMINISTRATIVO ÀS AÇÕES FINALISTICAS DO SETOR PÚBLICO Unidade Orçamentária: 17007 - FUNDAÇÃO UNIVERSIDADE VIRTUAL DE RORAIMA
 
-VALOR (R$ 1,00)
+Dados Financeiros VALOR (R$ 1,00)
 
 Título/ 2010 2011 TOTAL Grupo de Despesa 1. Manut. e Conserv. Bens Imóveis
 

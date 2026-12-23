@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 •
 
-ASSENTI31 FIA LEGISLATIVA I ) Am.i/orad l'airini;m10 dos Itlasile110,. IR()RAIMA f) ASSLMBLEIA
+ASSENTI31 FIA LEGISLATIVA I ) Am.i/orad l'airini;m10 dos Itlasile110,. IR()RAIMA f) ASSLMBLEIA LEGISLATIVA
 
 EMENDA À CONSTITUIÇÃO 058/2017.
 
@@ -39,7 +39,7 @@ Art. 20-11 IS...]
 
 Praça do Centro Cívico n2 202 — Centro — Fone (95) 4009-5500 — CEP 69.309-380 Boa Vista — Roraima — Brasil — ALE na Internet: www.al.rr.leg.br
 
-ASSEMBLEIA LEGISLATIVA DO ESTADO DE. RORAIMA - Amazônia. Patrimônio dos ♦ rASSEMBLEIA
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE. RORAIMA - Amazônia. Patrimônio dos ♦ rASSEMBLEIA LEGISLATIVA
 
 **§ 3°** As operações que forem efetuadas sem atender aos preceitos aqui definidos, que venham gerar qualquer prejuízo para o IPERR, serão de responsabilidade do gestor do Instituto, que por elas responderá civil,
 

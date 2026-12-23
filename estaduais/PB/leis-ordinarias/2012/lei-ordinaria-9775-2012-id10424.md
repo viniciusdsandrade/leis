@@ -31,9 +31,9 @@ Faço saber que .. Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 2°** Os estabelecimentos comerciais instalados no Estado da Paraíba que venderem produtos derivados do tabaco a menores de 18 anos estarão sujeitos as seguintes sanções, sem prejuízo das demais penas aplicáveis segundo norma vigente:
 
-aplicada em dobro em CasO de reincidência, cujo valor deverá ser
+I - notificação de advertência;
 
-Preços ao Consumidor.
+II - multa no valor de R$ 5.000,00 (cinco mil reais), aplicada em dobro em CasO de reincidência, cujo valor deverá ser reajustado anualmente pelo índice de variação do INPC - Índice Geral de Preços ao Consumidor.
 
 **§ 1°** Aplica-se o disposto no caput do art. 2° a todos os bares, restaurantes, bancas de jornais e revistas, mercados,
 
@@ -55,9 +55,9 @@ supermercados, hipermercados, padarias, lojas de conveniência, casas noturnas, 
 
 **§ 2°** O descumprimento da proibição contida no caput do art. 4° sujeitará o infrator às seguintes penalidades:
 
-aplicada em dobro em caso de reincidência, cujo valor deverá ser
+I - notificação de advertência;
 
-Preços ao Consumidor,
+II - multa no valor de R$ 5.000,00 (cinco mil reais), aplicada em dobro em caso de reincidência, cujo valor deverá ser reajustado anualmente pelo índice de variação do INPC - Índice Geral de Preços ao Consumidor,
 
 III - fechamento do estabelecimento por vinte e quatro horas;
 

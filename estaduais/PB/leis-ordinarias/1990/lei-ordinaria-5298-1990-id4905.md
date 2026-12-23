@@ -33,7 +33,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 17 de julho de 1990; 1020 da Proclamação da República.
 
-r; rL' c\_\_\_ TARC!SIO DE MIRANDA BURITY
+r; rL' c\_\_\_ TARC!SIO DE MIRANDA BURITY GOVERNADOR
 
 Artur Gonçalves Ribeiro Secretário da Justiça
 
@@ -41,6 +41,4 @@ Artur Gonçalves Ribeiro Secretário da Justiça
 
 -------, "', :' ., \_) /ú . :1
 
-k i. \_ L $ .1. . !?\_-{\_ \_\_\_ / 19\_\_~ .
-
-&\ llN ET E UV íL DO
+k i. \_ L $ .1. . !?\_-{\_ \_\_\_ / 19\_\_~ . GOVERNADOR &\ llN ET E UV íL DO

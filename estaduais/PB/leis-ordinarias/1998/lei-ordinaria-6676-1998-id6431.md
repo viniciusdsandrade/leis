@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-\*
+\* ESTADO DA PARAÚIA
 
 LEI N.º 6.676 , DE 13 DE NOVEMBRO DE 1998
 
@@ -70,6 +70,8 @@ XV - realização de atividades-meio necessárias ao funcionamento dos sistemas 
 li - subvenção a instituições assistenciais, desportivas e culturais, sejam elas públicas ou privadas;
 
 Ili - formação de quadros especiais para administração pública;
+
+ESTADO DA PARAÚIA
 
 IV - programas suplementares de alimentação, assistência médico--0dontológ1ca, farmacêutica, psicológica e outras formas de Assistência Social, e;
 

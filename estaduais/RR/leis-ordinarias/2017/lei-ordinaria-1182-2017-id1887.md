@@ -15,9 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-ASSEMBLEIA LEGISLATIVA DO ESTADO DE ROH.AIMA Amazônia' Patrimônio dos Brasileiros"' V
-
-DE DORAJMA
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE ROH.AIMA Amazônia' Patrimônio dos Brasileiros"' V ASSEMBLEIA LEGISLATIVA DE DORAJMA
 
 LEI N° 1.182, DE 19 DE MAIO DE 2017.
 
@@ -37,9 +35,7 @@ O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA, no uso de suas atribuições legais, faz
 
 Praça do Centro Cívico ng 202 — Centro — Fone (95) 3623-1395 — Telefax (95) 3224-7777 — CEP 69.309-380 Boa Vista — Roraima — Brasil — ALE na Internet: www.al.mleg.br
 
-ASSEMBLEIA LEGISLATIVA Do ESTADO DE RORAIMA -.Vmazõnia: Patrimônio dor, Brasileirns VI
-
-FGISLATIVA
+ASSEMBLEIA LEGISLATIVA Do ESTADO DE RORAIMA -.Vmazõnia: Patrimônio dor, Brasileirns VI ASSEMBLEIA FGISLATIVA
 
 **Art. 6°** Para instituições públicas ou privadas de atendimento coletivo será fixada a tarifa de 80% (oitenta por cento) sobre o valor do consumo para:,
 
@@ -71,7 +67,7 @@ Deputado Estadual J RENIER Presidente da Assembleia Leg a v- do Estado de Roraim
 
 Praça do Centro Cívico ng 202 — Centro — Fone (95) 3623-1395 —lielefax (95) 3224-7777 — CEP 69.309-380
 
-ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA mazónia: Património dos Arasileii-tis V IP
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA mazónia: Património dos Arasileii-tis V IP ASSEMBLEIA LEGISLATIVA
 
 LEI N° 1.182, DE 19 DE MAIO DE 2017.
 
@@ -91,7 +87,7 @@ Art. 3" A tarifa de esgoto sanitário tem como origem o consumo de água pelo us
 
 Praça do Centro Cívico n2 202 — Centro — Fone (95) 3623-1395 — Telefax (95) 3224-7777 — CEP 69.309-380
 
-ASSEMELHA LEGISLATIVA DO ESTADO I RORAIMA \ !nazi- ua Patrimônio dos Bras iletros V
+ASSEMELHA LEGISLATIVA DO ESTADO I RORAIMA \ !nazi- ua Patrimônio dos Bras iletros V ASSEMBLEIA LEGISLATIVA
 
 **Art. 6°** Para instituições públicas ou privadas de atendimento coletivo será fixada a tarifa de 80% (oitenta por cento) sobre o valor do consumo para:
 

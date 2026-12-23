@@ -21,7 +21,7 @@ Estado de Roraima 'Atltazõnia: patritnõnio dos brasileiros"
 
 LEI N' 2081,DE 16DE DEZEMBRO DE 2024
 
-Vincula o ranaal predial ou o serviço de água e esgotos à titularidade do CPF ou CNPJ, considerandousuário o destinatárioanal do serviço e
+Vincula o ranaal predial ou o serviço de água e esgotos à titularidade do CPF ou CNPJ, considerandousuário o destinatárioanal do serviço e responsabilizando-o por contas e tarifas.
 
 O GOVERNADORDO ESTADODE RORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciona a se;guiJlteLei
 
@@ -55,7 +55,7 @@ lglãhu ASSEMBI.nA LEGISI.ATAVA DO ESIAOO DU RORAiMA lil:il==!=:lm= CONSIDERANDO
 
 LEI N. 2.081,DE 16 DE DEZEMBRO DE 2024
 
-Partes vetadas da Lei n. 2.081, de 16 de dezembro de 2024, que vincula o ramal predialou o serviçode áiguae esgotos à titularidade do CPF ou CNPJ, considerando usuário o destinatário üula] do serviço e
+Partes vetadas da Lei n. 2.081, de 16 de dezembro de 2024, que vincula o ramal predialou o serviçode áiguae esgotos à titularidade do CPF ou CNPJ, considerando usuário o destinatário üula] do serviço e responsabilizando-o por contas e tarifas.
 
 O PRESIDENTEDA ASSEMBLEIALEGISLATIVA DO ESTADODE RORAIMA, nos termos do $ 8' do art. 43 da Constituição Estadual, promulga:
 

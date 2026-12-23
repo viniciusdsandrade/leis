@@ -39,9 +39,7 @@ I - o limite máximo de R$ 18.000,00 (dezoito mil reais) por estabelecimento com
 
 II - somente serão concedidos se referentes à aquisição de equipamentos que preencham os requisitos exigidos pela legislação aplicável ao seu uso para fins fiscais;
 
-III - em relação aos avais, somente serão concedidos nas operações contratadas a partir da vigência desta Lei e até 30 de junho de 2000, e; oono V AAÃÂ
-
-GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Chico - Centro - Boa Vista - Roraima - Brasil - CEP:69.301-970 DE RORAIMA Teb-: t095) 623-1663/ 623-1979/ 623-1410- Fax: (095) 623-2440
+III - em relação aos avais, somente serão concedidos nas operações contratadas a partir da vigência desta Lei e até 30 de junho de 2000, e; oono V AAÃÂ GOVERNO GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Chico - Centro - Boa Vista - Roraima - Brasil - CEP:69.301-970 DE RORAIMA Teb-: t095) 623-1663/ 623-1979/ 623-1410- Fax: (095) 623-2440
 
 GOVERNO DE RORAIMA
 
@@ -67,9 +65,7 @@ Palácio Senador Hélio Capapos- RR, lÍNde março de 2000.
 
 NFiirtn RrnrmO CATklTOI Governador do estado de Roraima
 
-ÀÃÂÃ
-
-gabinete do governador Palácio Senador Hélio Campos - Praça do Centro Cívico • Centro - Boa Vista - Roraima • Brasil - CEP: 69.301-970 DE RORAIMA Teb.: (095) 623-1663/623-1979/623-1410-Fax: (095) 623-2440
+ÀÃÂÃ GOVERNO gabinete do governador Palácio Senador Hélio Campos - Praça do Centro Cívico • Centro - Boa Vista - Roraima • Brasil - CEP: 69.301-970 DE RORAIMA Teb.: (095) 623-1663/623-1979/623-1410-Fax: (095) 623-2440
 
 Ko--. \*
 

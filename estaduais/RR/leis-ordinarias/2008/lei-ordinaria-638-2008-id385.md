@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 rV--^l \_ v\*
 
-ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RORAIMA ^^^'^wm^^m ASSEMBLÉIA LEGISLATIVA 00
+ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RORAIMA ^^^'^wm^^m ASSEMBLÉIA LEGISLATIVA 00 "Amazônia: Patrimônio dosBrasileiros ESTADO DE RORAIMA
 
 LEI N° 638, DE 20 DE FEVEREIRO DE 2008.
 
@@ -41,7 +41,7 @@ II - caberá aos órgãos competentes definir os mecanismos eos critérios de co
 
 Art 3o Observada a legislação aplicável, o idoso goza de todos os direitos fundamentais inerentes àpessoa humana, sem prejuízo da proteção integra/de qu^trata esta Lei, assegurando-se-lhe, PalácioAntônio Martins - Praça do Centro Cívico. 202 - PABX (95) 362M000 /- Tetefax: (95) 3623-0033 / 3823-9409 CEP: 69.301-380 - Boa Vista - Roraima - Brasil - ALE-ftR na internet: www.al.rr.gov.br
 
-ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RORAIMA JJg^\*m™^m^ ASSEMBLÉIA UGISUTWA DO
+ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RORAIMA JJg^\*m™^m^ ASSEMBLÉIA UGISUTWA DO "Amazônia: Patrimônio dosBrasileiros ESTADO DE RORAIMA
 
 por lei ou por outros meios, todas as oportunidades e facilidades para preservação de sua saúde física e mental e seu aperfeiçoamento moral, intelectual, espiritual e social, em condições de liberdade e dignidade.
 

@@ -251,17 +251,19 @@ Contribuições do Servidor Civil, Militar e Patrimonial ao IPER 301.309.768 301
 
 Deduções da Receita para Formação do FUNDEB 935.865.178 935.865.178 III. RECEITA CORRENTE LIQUIDA (I-II) 4.871.771.004 4.898.121.924 Fonte: Estimativas da SEFAZ-RR.
 
-AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
+LEI Nº 1.625/2022 que “Estima a Receita e fixa a Despesa do Estado para o exercício financeiro de 2022". AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 001
 
-Secretaria de Estado de Infra-estrutura 21 Assembleia Legislativa do Estado de Roraima 01
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Secretaria de Estado de Infra-estrutura 21.101 Assembleia Legislativa do Estado de Roraima 01.101 FUNCIONAL / PROGRAMÁTICA: 26.782.075 FUNCIONAL / PROGRAMÁTICA: 01.031.001
+CANCELAMENTO SUPLEMENTAÇÃO
 
-Construção de Obras de Artes Especiais 3341 Implementação das Atividades Legislativas 2011
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Secretaria de Estado de Infra-estrutura 21 Assembleia Legislativa do Estado de Roraima 01 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Secretaria de Estado de Infra-estrutura 21.101 Assembleia Legislativa do Estado de Roraima 01.101 FUNCIONAL / PROGRAMÁTICA: 26.782.075 FUNCIONAL / PROGRAMÁTICA: 01.031.001
 
-4.4.90.51 100 7.000.000,00 4.4.90.61 100 7.000.000,00
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Construção de Obras de Artes Especiais 3341 Implementação das Atividades Legislativas 2011
+
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 4.4.90.51 100 7.000.000,00 4.4.90.61 100 7.000.000,00
 
 TOTAL 7.000.000,00 TOTAL 7.000.000,00
 
@@ -269,17 +271,17 @@ META: Aquisição de 2 (dois) terrenos para construção do Centro Humanitário 
 
 Justificativa: Suplementar recursos para atender as despesas com a aquisição de 2 (dois) terrenos para a Assembleia Legislativa do Estado de Roraima, visando garantir o pleno funcionamento de suas atividades.
 
-AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
+LEI Nº 1.625/2022 que “Estima a Receita e fixa a Despesa do Estado para o exercício financeiro de 2022". AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 002
 
-Secretaria de Estado de Infra-estrutura 21 Assembleia Legislativa do Estado de Roraima 01
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Secretaria de Estado de Infra-estrutura 21.101 Assembleia Legislativa do Estado de Roraima 01.101 FUNCIONAL / PROGRAMÁTICA: 26.782.075 FUNCIONAL / PROGRAMÁTICA: 01.031.001
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Secretaria de Estado de Infra-estrutura 21 Assembleia Legislativa do Estado de Roraima 01 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Secretaria de Estado de Infra-estrutura 21.101 Assembleia Legislativa do Estado de Roraima 01.101 FUNCIONAL / PROGRAMÁTICA: 26.782.075 FUNCIONAL / PROGRAMÁTICA: 01.031.001
 
-Construção de Obras de Artes Especiais 3341 Implementação das Atividades Legislativas 2011
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Construção de Obras de Artes Especiais 3341 Implementação das Atividades Legislativas 2011
 
-4.4.90.51 100 6.000.000,00 4.4.90.51 100 6.000.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 4.4.90.51 100 6.000.000,00 4.4.90.51 100 6.000.000,00
 
 TOTAL 6.000.000,00 TOTAL 6.000.000,00
 
@@ -289,17 +291,17 @@ Justificativa: Suplementar recursos objetivando a otimização do atendimento do
 
 Edição N°: 4121 Boa Vista-RR, 14 de janeiro de 2022 Página 142
 
-AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
+LEI Nº 1.625/2022 que “Estima a Receita e fixa a Despesa do Estado para o exercício financeiro de 2022". AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 003
 
-Secretaria de Estado de Infra-estrutura 21 Assembleia Legislativa do Estado de Roraima 01
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Secretaria de Estado de Infra-estrutura 21.101 Assembleia Legislativa do Estado de Roraima 01.101 FUNCIONAL / PROGRAMÁTICA: 26.782.075 FUNCIONAL / PROGRAMÁTICA: 01.031.001
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Secretaria de Estado de Infra-estrutura 21 Assembleia Legislativa do Estado de Roraima 01 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Secretaria de Estado de Infra-estrutura 21.101 Assembleia Legislativa do Estado de Roraima 01.101 FUNCIONAL / PROGRAMÁTICA: 26.782.075 FUNCIONAL / PROGRAMÁTICA: 01.031.001
 
-Construção de Obras de Artes Especiais 3341 Implementação das Atividades Legislativas 2011
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Construção de Obras de Artes Especiais 3341 Implementação das Atividades Legislativas 2011
 
-4.4.90.51 100 4.000.000,00 3.3.90.39 100 4.000.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 4.4.90.51 100 4.000.000,00 3.3.90.39 100 4.000.000,00
 
 TOTAL 4.000.000,00 TOTAL 4.000.000,00
 
@@ -307,17 +309,17 @@ META: Estruturação do sistema de votação das Câmaras Municipais, através d
 
 Justificativa: Suplementar recursos objetivando a geração imediata dos resultados das sessões legislativas realizadas nas Câmaras Municipais do Estado de Roraima, a otimização dos expedientes, organizando assim o processo de votação de forma transparente.
 
-AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
+LEI Nº 1.625/2022 que “Estima a Receita e fixa a Despesa do Estado para o exercício financeiro de 2022". AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 004
 
-Secretaria de Estado de Infra-estrutura 21 Assembleia Legislativa do Estado de Roraima 01
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Secretaria de Estado de Infra-estrutura 21.101 Assembleia Legislativa do Estado de Roraima 01.101 FUNCIONAL / PROGRAMÁTICA: 26.782.075 FUNCIONAL / PROGRAMÁTICA: 01.031.001
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Secretaria de Estado de Infra-estrutura 21 Assembleia Legislativa do Estado de Roraima 01 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Secretaria de Estado de Infra-estrutura 21.101 Assembleia Legislativa do Estado de Roraima 01.101 FUNCIONAL / PROGRAMÁTICA: 26.782.075 FUNCIONAL / PROGRAMÁTICA: 01.031.001
 
-Construção de Obras de Artes Especiais 3341 Implementação das Atividades Legislativas 2011
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Construção de Obras de Artes Especiais 3341 Implementação das Atividades Legislativas 2011
 
-4.4.90.51 100 3.000.000,00 3.3.90.39 100 3.000.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 4.4.90.51 100 3.000.000,00 3.3.90.39 100 3.000.000,00
 
 TOTAL 3.000.000,00 TOTAL 3.000.000,00
 
@@ -331,13 +333,13 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 Emenda Nº 005
 
-Secretaria de Estado das Cidades, Desenvolvimento Secretaria de Estado da Infra-Estrutura 21 30 Urbano e Gestão de Convênios - SECIDADES
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Secretaria de Estado das Cidades, Desenvolvimento Secretaria de Estado da Infra-Estrutura 21.101 30.101 Urbano e Gestão de Convênios - SECIDADES FUNCIONAL / PROGRAMÁTICA: 6.782.075 FUNCIONAL / PROGRAMÁTICA: 04.451.018
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Secretaria de Estado das Cidades, Desenvolvimento Secretaria de Estado da Infra-Estrutura 21 30 Urbano e Gestão de Convênios - SECIDADES UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Secretaria de Estado das Cidades, Desenvolvimento Secretaria de Estado da Infra-Estrutura 21.101 30.101 Urbano e Gestão de Convênios - SECIDADES FUNCIONAL / PROGRAMÁTICA: 6.782.075 FUNCIONAL / PROGRAMÁTICA: 04.451.018
 
-Cooperação Técnica e Fomento às Ações de Manutenção de Rodovias Estaduais 2228 2450 Desenvolvimento Municipal
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Cooperação Técnica e Fomento às Ações de Manutenção de Rodovias Estaduais 2228 2450 Desenvolvimento Municipal
 
-3.3.90.39 101 3.000.000,00 3.3.90.39 101 3.000.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 3.3.90.39 101 3.000.000,00 3.3.90.39 101 3.000.000,00
 
 TOTAL 3.000.000,00 TOTAL 3.000.000,00
 
@@ -345,17 +347,17 @@ META: Suplementar recursos para a revisão, atualização, confecção de planos
 
 Justificativa: Garantir recursos visando modernizar e revitalizar os processo de gestão bem como adequar os Planos Diretores das cidades do interior do Estado de Roraima às novas diretrizes do Estatuto das Cidades.
 
-AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
+LEI Nº 1.625/2022 que “Estima a Receita e fixa a Despesa do Estado para o exercício financeiro de 2022". AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 006
 
-Secretaria de Estado de Infra-estrutura 21 Secretaria de Estado da Educação e Desporto 17
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Secretaria de Estado de Infra-estrutura 21.101 Universidade Estadual de Roraima 17.201 FUNCIONAL / PROGRAMÁTICA: 26.782.075 FUNCIONAL / PROGRAMÁTICA: 12.364.067
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Secretaria de Estado de Infra-estrutura 21 Secretaria de Estado da Educação e Desporto 17 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Secretaria de Estado de Infra-estrutura 21.101 Universidade Estadual de Roraima 17.201 FUNCIONAL / PROGRAMÁTICA: 26.782.075 FUNCIONAL / PROGRAMÁTICA: 12.364.067
 
-Construção de Obras de Artes Especiais 3341 Desenvolvimento do Ensino Superior 2314
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Construção de Obras de Artes Especiais 3341 Desenvolvimento do Ensino Superior 2314
 
-4.4.90.51 100 1.307.450,00 3.3.90.30 100 117.500,00 3.3.90.36 100 1.069.950,00 3.3.90.39 100 120.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 4.4.90.51 100 1.307.450,00 3.3.90.30 100 117.500,00 3.3.90.36 100 1.069.950,00 3.3.90.39 100 120.000,00
 
 TOTAL 1.307.450,00 TOTAL 1.307.450,00
 
@@ -369,13 +371,13 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 Emenda Nº 007
 
-Secretaria de Estado da Infra-Estrutura 21 Secretaria de Estado de Planejamento e Desenvolvimento 16
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Secretaria de Estado da Infra-Estrutura 21.101 Agência de Fomento do Estado de Roraima 16.401 FUNCIONAL / PROGRAMÁTICA: 26.782.075 FUNCIONAL / PROGRAMÁTICA: 23.694.072
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Secretaria de Estado da Infra-Estrutura 21 Secretaria de Estado de Planejamento e Desenvolvimento 16 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da Infra-Estrutura 21.101 Agência de Fomento do Estado de Roraima 16.401 FUNCIONAL / PROGRAMÁTICA: 26.782.075 FUNCIONAL / PROGRAMÁTICA: 23.694.072
 
-Fomento ao Desenvolvimento Sustentável dos Setores Construção de Obras de Artes Especiais 3341 2300 Produtivos
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Fomento ao Desenvolvimento Sustentável dos Setores Construção de Obras de Artes Especiais 3341 2300 Produtivos
 
-4.4.90.51 100 600.000,00 3.1.90.11 100 600.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 4.4.90.51 100 600.000,00 3.1.90.11 100 600.000,00
 
 TOTAL 600.000,00 TOTAL 600.000,00
 
@@ -383,17 +385,17 @@ META: Suplementação para pagamento de reajuste salarial no exercícios de 2022
 
 Justificativa: Garantir recursos para pagamento reajuste salaria no exercícios de 2022 aos servidores efetivos e cargos comissionados da Agência de Fomento do Estado de Roraima.
 
-AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
+LEI Nº 1.625/2022 que “Estima a Receita e fixa a Despesa do Estado para o exercício financeiro de 2022". AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº\_008\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-Secretaria de Estado da Infra-Estrutura 21 Secretaria de Estado da Infra-Estrutura 21
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Secretaria de Estado da Infra-Estrutura 21.101 Secretaria de Estado da Infra-Estrutura 21.101 FUNCIONAL / PROGRAMÁTICA: 26.782.075 FUNCIONAL / PROGRAMÁTICA: 15.451.043
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Secretaria de Estado da Infra-Estrutura 21 Secretaria de Estado da Infra-Estrutura 21 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da Infra-Estrutura 21.101 Secretaria de Estado da Infra-Estrutura 21.101 FUNCIONAL / PROGRAMÁTICA: 26.782.075 FUNCIONAL / PROGRAMÁTICA: 15.451.043
 
-Manutenção de Estradas Vicinais 2226 Obras de Infraestrutura Urbanística 3536
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Manutenção de Estradas Vicinais 2226 Obras de Infraestrutura Urbanística 3536
 
-3.3.90.39 101 5.000.000,00 3.3.90.39 101 5.000.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 3.3.90.39 101 5.000.000,00 3.3.90.39 101 5.000.000,00
 
 TOTAL 5.000.000,00 TOTAL 5.000.000,00
 
@@ -407,13 +409,13 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 Emenda Nº 009
 
-Secretaria de Estado da Infra-Estrutura 21 Secretaria de Estado da Segurança Pública 19
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Secretaria de Estado da Infra-Estrutura 21.101 Departamento Estadual de Trânsito 19.301 FUNCIONAL / PROGRAMÁTICA: 26.782.075 FUNCIONAL / PROGRAMÁTICA: 06.131.037
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Secretaria de Estado da Infra-Estrutura 21 Secretaria de Estado da Segurança Pública 19 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da Infra-Estrutura 21.101 Departamento Estadual de Trânsito 19.301 FUNCIONAL / PROGRAMÁTICA: 26.782.075 FUNCIONAL / PROGRAMÁTICA: 06.131.037
 
-Manutenção de Rodovias Estaduais 2228 Educação para o Trânsito 2288
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Manutenção de Rodovias Estaduais 2228 Educação para o Trânsito 2288
 
-3.3.90.39 101 2.000.000,00 3.3.90.39 101 2.000.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 3.3.90.39 101 2.000.000,00 3.3.90.39 101 2.000.000,00
 
 TOTAL 2.000.000,00 TOTAL 2.000.000,00
 
@@ -421,17 +423,17 @@ META: Despesa com realização de Campanhas de Educação no Trânsito.
 
 Justificativa: Disponibilizar recursos para o DETRANRR, objetivando a realização de campanhas educativas no trânsito.
 
-AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
+LEI Nº 1.625/2022 que “Estima a Receita e fixa a Despesa do Estado para o exercício financeiro de 2022". AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 010
 
-Secretaria de Estado da Infra-Estrutura 21 Secretaria de Estado de Planejamento e Desenvolvimento 16
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Instituto de Amparo á Ciência, Tecnologia e Inovação do Secretaria de Estado da Infra-Estrutura 21.101 16.301 Estado de Roraima FUNCIONAL / PROGRAMÁTICA: 26.782.075 FUNCIONAL / PROGRAMÁTICA: 19.572.084
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Secretaria de Estado da Infra-Estrutura 21 Secretaria de Estado de Planejamento e Desenvolvimento 16 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Instituto de Amparo á Ciência, Tecnologia e Inovação do Secretaria de Estado da Infra-Estrutura 21.101 16.301 Estado de Roraima FUNCIONAL / PROGRAMÁTICA: 26.782.075 FUNCIONAL / PROGRAMÁTICA: 19.572.084
 
-Manutenção de Rodovias Estaduais 2228 Implementação e Gestão das Plataformas Tecnológicas 3541
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Manutenção de Rodovias Estaduais 2228 Implementação e Gestão das Plataformas Tecnológicas 3541
 
-3.3.90.39 101 2.000.000,00 3.3.90.39 101 2.000.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 3.3.90.39 101 2.000.000,00 3.3.90.39 101 2.000.000,00
 
 TOTAL 2.000.000,00 TOTAL 2.000.000,00
 
@@ -445,13 +447,13 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 Emenda Nº 011
 
-Secretaria de Estado da Infra-Estrutura 21 Secretaria de Estado da Educação e Desporto 17
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Secretaria de Estado da Infra-Estrutura 21.101 Universidade Estadual de Roraima 17.201 FUNCIONAL / PROGRAMÁTICA: 26.782.075 FUNCIONAL / PROGRAMÁTICA: 12.122,010
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Secretaria de Estado da Infra-Estrutura 21 Secretaria de Estado da Educação e Desporto 17 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da Infra-Estrutura 21.101 Universidade Estadual de Roraima 17.201 FUNCIONAL / PROGRAMÁTICA: 26.782.075 FUNCIONAL / PROGRAMÁTICA: 12.122,010
 
-Manutenção de Rodovias Estaduais 2228 Ações de Informática da UERR 4539
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Manutenção de Rodovias Estaduais 2228 Ações de Informática da UERR 4539
 
-3.3.90.39 101 2.000.000,00 3.3.90.40 101 2.000.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 3.3.90.39 101 2.000.000,00 3.3.90.40 101 2.000.000,00
 
 TOTAL 2.000.000,00 TOTAL 2.000.000,00
 
@@ -459,19 +461,21 @@ META: Destinar recursos para serviços de tecnologia da informação (rede lógi
 
 Justificativa: Disponibilizar recursos objetivando dotar a Universidade de equipamentos necessários ao melhor funcionamento de suas atividades educacionais da Educação Superior.
 
-AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
+LEI Nº 1.625/2022 que “Estima a Receita e fixa a Despesa do Estado para o exercício financeiro de 2022". AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 012
 
-Secretaria de Estado de Infra-estrutura 21 Secretaria de Estado da Educação e Desporto 17
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Secretaria de Estado de Infra-estrutura 21 Secretaria de Estado da Educação e Desporto 17 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA:
 
 Secretaria de Estado de Infra-estrutura 21.101 Fundação Universidade Virtual de Roraima 17.202
 
 FUNCIONAL / PROGRAMÁTICA: 26.782.075 FUNCIONAL / PROGRAMÁTICA: 12.364.067
 
-Construção de Obras de Artes Especiais 3341 Atividade de Extensão, Graduação e Pós-Graduação 2396
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Construção de Obras de Artes Especiais 3341 Atividade de Extensão, Graduação e Pós-Graduação 2396
 
-4.4.90.51 100 1.000.000,00 3.3.90.39 100 1.000.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 4.4.90.51 100 1.000.000,00 3.3.90.39 100 1.000.000,00
 
 TOTAL 1.000.000,00 TOTAL 1.000.000,00
 
@@ -485,13 +489,13 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 Emenda Nº 013
 
-Secretaria de Estado da Infra-Estrutura 21 Secretaria de Estado da Fazenda 22
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Secretaria de Estado da Infra-Estrutura 21.101 Instituto de Pesos e Medidas do Estado de Roraima 22.302 FUNCIONAL / PROGRAMÁTICA: 26.782.075 FUNCIONAL / PROGRAMÁTICA: 04.122.010
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Secretaria de Estado da Infra-Estrutura 21 Secretaria de Estado da Fazenda 22 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da Infra-Estrutura 21.101 Instituto de Pesos e Medidas do Estado de Roraima 22.302 FUNCIONAL / PROGRAMÁTICA: 26.782.075 FUNCIONAL / PROGRAMÁTICA: 04.122.010
 
-Construção de Obras de Artes Especiais 3341 Manutenção de Serviços Administrativos Gerais do IPEM 4335
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Construção de Obras de Artes Especiais 3341 Manutenção de Serviços Administrativos Gerais do IPEM 4335
 
-4.4.90.51 100 1.000.000,00 3.3.90.39 100 1.000.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 4.4.90.51 100 1.000.000,00 3.3.90.39 100 1.000.000,00
 
 TOTAL 1.000.000,00 TOTAL 1.000.000,00
 
@@ -499,17 +503,17 @@ META: Reforço de dotação ao orçamento do Instituto de Pesos e Medidas do Est
 
 Justificativa: Recursos para atender despesas das atividades administrativas do Instituto de Pesos e Medidas do Estado de Roraima visando garantir o pleno funcionamento de suas atividades finalísticas.
 
-AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
+LEI Nº 1.625/2022 que “Estima a Receita e fixa a Despesa do Estado para o exercício financeiro de 2022". AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 014
 
-Secretaria de Estado da Infra-Estrutura 21 Secretaria de Estado da Infra-Estrutura 21
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Secretaria de Estado da Infra-Estrutura 21.101 Secretaria de Estado da Infra-Estrutura 21.101 FUNCIONAL / PROGRAMÁTICA: 26.782.075 FUNCIONAL / PROGRAMÁTICA: 26.782.075
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Secretaria de Estado da Infra-Estrutura 21 Secretaria de Estado da Infra-Estrutura 21 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da Infra-Estrutura 21.101 Secretaria de Estado da Infra-Estrutura 21.101 FUNCIONAL / PROGRAMÁTICA: 26.782.075 FUNCIONAL / PROGRAMÁTICA: 26.782.075
 
-Manutenção de Estradas Vicinais 2226 Manutenção de Estradas Vicinais 2226
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Manutenção de Estradas Vicinais 2226 Manutenção de Estradas Vicinais 2226
 
-3.3.90.39 101 1.000.000,00 3.3.40.41 101 1.000.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 3.3.90.39 101 1.000.000,00 3.3.40.41 101 1.000.000,00
 
 TOTAL 1.000.000,00 TOTAL 1.000.000,00
 
@@ -523,15 +527,17 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 Emenda Nº 015
 
-Secretaria de Estado de Infra-estrutura 21 Secretaria de Estado do Trabalho e Bem-Estar Social 23
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Secretaria de Estado de Infra-estrutura 21 Secretaria de Estado do Trabalho e Bem-Estar Social 23 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA:
 
 Secretaria de Estado de Infra-estrutura 21.101 Fundo Estadual de Assistência Social 23.601
 
 FUNCIONAL / PROGRAMÁTICA: 26.782.075 FUNCIONAL / PROGRAMÁTICA: 08.244.055
 
-Construção de Obras de Artes Especiais 3341 Fortalecimento dos Serviços de Proteção Social Especial 2244
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Construção de Obras de Artes Especiais 3341 Fortalecimento dos Serviços de Proteção Social Especial 2244
 
-4.4.90.51 100 500.000,00 3.3.90.39 100 500.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 4.4.90.51 100 500.000,00 3.3.90.39 100 500.000,00
 
 TOTAL 500.000,00 TOTAL 500.000,00
 
@@ -539,17 +545,17 @@ META: Suplementar recursos para credenciamento de clinicas especializadas para a
 
 Justificativa: Disponibilizar recursos objetivando a melhoria da qualidade de vida das pessoas com deficiência e transtorno do Espectro Autista.
 
-AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
+LEI Nº 1.625/2022 que “Estima a Receita e fixa a Despesa do Estado para o exercício financeiro de 2022". AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 016
 
-Secretaria de Estado da Infra-Estrutura 21 Secretaria de Estado da Infra-Estrutura 21
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Secretaria de Estado da Infra-Estrutura 21.101 Secretaria de Estado da Infra-Estrutura 21.101 FUNCIONAL / PROGRAMÁTICA: 26.782.075 FUNCIONAL / PROGRAMÁTICA: 17.512.049
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Secretaria de Estado da Infra-Estrutura 21 Secretaria de Estado da Infra-Estrutura 21 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da Infra-Estrutura 21.101 Secretaria de Estado da Infra-Estrutura 21.101 FUNCIONAL / PROGRAMÁTICA: 26.782.075 FUNCIONAL / PROGRAMÁTICA: 17.512.049
 
-Elaboração, Execução e Gestão de Projetos de Infra-Estrutura Manutenção de Estradas Vicinais 2226 3452 em Saneamento Básico em Áreas Urbanas e Rurais.
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Elaboração, Execução e Gestão de Projetos de Infra-Estrutura Manutenção de Estradas Vicinais 2226 3452 em Saneamento Básico em Áreas Urbanas e Rurais.
 
-3.3.90.39 101 500.000,00 3.3.40.41 101 500.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 3.3.90.39 101 500.000,00 3.3.40.41 101 500.000,00
 
 TOTAL 500.000,00 TOTAL 500.000,00
 
@@ -563,13 +569,13 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 Emenda Nº 017
 
-Secretaria de Estado de Infra-estrutura 21 Secretaria de Estado da Segurança Pública 19
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-.Secretaria de Estado de Infra-estrutura 21.101 Polícia Militar do Estado de Roraima 19.103 FUNCIONAL / PROGRAMÁTICA: 26.782.075 FUNCIONAL / PROGRAMÁTICA: 06.122.010
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Secretaria de Estado de Infra-estrutura 21 Secretaria de Estado da Segurança Pública 19 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: .Secretaria de Estado de Infra-estrutura 21.101 Polícia Militar do Estado de Roraima 19.103 FUNCIONAL / PROGRAMÁTICA: 26.782.075 FUNCIONAL / PROGRAMÁTICA: 06.122.010
 
-Construção de Obras de Artes Especiais 3341 Administração de Recursos Humanos da PMRR 4416
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Construção de Obras de Artes Especiais 3341 Administração de Recursos Humanos da PMRR 4416
 
-4.4.90.51 100 1.500.000,00 3.1.90.12 100 1.500.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 4.4.90.51 100 1.500.000,00 3.1.90.12 100 1.500.000,00
 
 TOTAL 1.500.000,00 TOTAL 1.500.000,00
 
@@ -577,17 +583,17 @@ META: Alocação de recursos para atender a Segunda Turma, com a execução da e
 
 Justificativa: Implementação do Concurso Público para provimento de vagas ao Cargo de Soldado PM 2ª Classe do Quadro de Praças Combatentes da Policial Militar de Roraima - QPCPM de Roraima (Edital n° 001/2018, Concurso Público n° 001/2018), mediante execução da etapa do Curso de Formação Profissional.
 
-AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
+LEI Nº 1.625/2022 que “Estima a Receita e fixa a Despesa do Estado para o exercício financeiro de 2022". AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 018
 
-Secretaria de Estado de Infra-estrutura 21 Secretaria de Estado da Justiça e Cidadania 26
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Secretaria de Estado de Infra-estrutura 21.101 Secretaria de Estado da Justiça e Cidadania 26.101 FUNCIONAL / PROGRAMÁTICA: 26.782.075 FUNCIONAL / PROGRAMÁTICA: 14.122.010
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Secretaria de Estado de Infra-estrutura 21 Secretaria de Estado da Justiça e Cidadania 26 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Secretaria de Estado de Infra-estrutura 21.101 Secretaria de Estado da Justiça e Cidadania 26.101 FUNCIONAL / PROGRAMÁTICA: 26.782.075 FUNCIONAL / PROGRAMÁTICA: 14.122.010
 
-Construção de Obras de Artes Especiais 3341 Administração de Recursos Humanos da SEJUC 4429
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Construção de Obras de Artes Especiais 3341 Administração de Recursos Humanos da SEJUC 4429
 
-4.4.90.51 100 4.000.000,00 3.1.90.11 100 4.000.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 4.4.90.51 100 4.000.000,00 3.1.90.11 100 4.000.000,00
 
 TOTAL 4.000.000,00 TOTAL 4.000.000,00
 
@@ -601,13 +607,13 @@ LEI Nº 1.625/2021 que “Estima a Receita e fixa a Despesa do Estado para o exe
 
 Emenda Nº 019
 
-Secretaria de Estado de Infra-estrutura 21 Secretaria de Estado da Justiça e Cidadania 26
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Secretaria de Estado de Infra-estrutura 21.101 Secretaria de Estado da Justiça e Cidadania 26.101 FUNCIONAL / PROGRAMÁTICA: 26.782.075 FUNCIONAL / PROGRAMÁTICA: 14.122.010
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Secretaria de Estado de Infra-estrutura 21 Secretaria de Estado da Justiça e Cidadania 26 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Secretaria de Estado de Infra-estrutura 21.101 Secretaria de Estado da Justiça e Cidadania 26.101 FUNCIONAL / PROGRAMÁTICA: 26.782.075 FUNCIONAL / PROGRAMÁTICA: 14.122.010
 
-Construção de Obras de Artes Especiais 3341 Administração de Recursos Humanos da SEJUC 4429
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Construção de Obras de Artes Especiais 3341 Administração de Recursos Humanos da SEJUC 4429
 
-4.4.90.51 100 2.000.000,00 3.1.90.11 100 2.000.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 4.4.90.51 100 2.000.000,00 3.1.90.11 100 2.000.000,00
 
 TOTAL 2.000.000,00 TOTAL 2.000.000,00
 
@@ -615,17 +621,17 @@ META: Alocação de recurso complementar para convocação de matricula da 2º t
 
 Justificativa: Implementação do Concurso Público para provimento de vagas ao Cargo de Agente Penitenciário do Estado de Roraima (Edital de Concurso Público n° 001/2020 ), mediante execução da etapa do Curso de Formação Profissional .
 
-AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
+LEI Nº 1.625/2022 que “Estima a Receita e fixa a Despesa do Estado para o exercício financeiro de 2022". AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 020
 
-Secretaria de Estado de Infra-estrutura 21 Secretaria de Estado da Justiça e Cidadania 26
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Secretaria de Estado de Infra-estrutura 21.101 Secretaria de Estado da Justiça e Cidadania 26.101 FUNCIONAL / PROGRAMÁTICA: 26.782.075 FUNCIONAL / PROGRAMÁTICA: 14.122.010
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Secretaria de Estado de Infra-estrutura 21 Secretaria de Estado da Justiça e Cidadania 26 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Secretaria de Estado de Infra-estrutura 21.101 Secretaria de Estado da Justiça e Cidadania 26.101 FUNCIONAL / PROGRAMÁTICA: 26.782.075 FUNCIONAL / PROGRAMÁTICA: 14.122.010
 
-Construção de Obras de Artes Especiais 3341 Administração de Recursos Humanos da SEJUC 4429
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Construção de Obras de Artes Especiais 3341 Administração de Recursos Humanos da SEJUC 4429
 
-4.4.90.51 100 1.000.000,00 3.1.91.13 100 1.000.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 4.4.90.51 100 1.000.000,00 3.1.91.13 100 1.000.000,00
 
 TOTAL 1.000.000,00 TOTAL 1.000.000,00
 
@@ -639,15 +645,19 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 Emenda Nº 021
 
-Secretaria de Estado de Infra-estrutura 21 Secretaria de Estado da Agricultura, Pecuária e Abastecimento 18
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO:
+
+Secretaria de Estado de Infra-estrutura 21 Secretaria de Estado da Agricultura, Pecuária e Abastecimento 18 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA:
 
 Secretaria de Estado de Infra-estrutura 21.101 Agência de Defesa Agropecuária do Estado de Roraima 18.302
 
 FUNCIONAL / PROGRAMÁTICA: 236.782.075 FUNCIONAL / PROGRAMÁTICA: 20.122.010
 
-Manutenção de Obras de Artes Especiais 2227 Administração de Recursos Humanos da ADERR 4450
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Manutenção de Obras de Artes Especiais 2227 Administração de Recursos Humanos da ADERR 4450
 
-3.3.90.39 101 5.000.000,00 3.1.90.11 101 4.000.000,00 3.1.90.13 101 1.000.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 3.3.90.39 101 5.000.000,00 3.1.90.11 101 4.000.000,00 3.1.90.13 101 1.000.000,00
 
 TOTAL 5.000.000,00 TOTAL 5.000.000,00
 
@@ -659,13 +669,13 @@ LEI Nº 1.625/2021 que “Estima a Receita e fixa a Despesa do Estado para o exe
 
 Emenda Nº 022
 
-Secretaria de Estado de Infra-estrutura 21 Secretaria de Estado da Infra-Estrutura 21
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Secretaria de Estado de Infra-estrutura 21.101 Secretaria de Estado da Infra-Estrutura 21.101 FUNCIONAL / PROGRAMÁTICA: 26.782.075 FUNCIONAL / PROGRAMÁTICA: 15.451.043
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Secretaria de Estado de Infra-estrutura 21 Secretaria de Estado da Infra-Estrutura 21 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Secretaria de Estado de Infra-estrutura 21.101 Secretaria de Estado da Infra-Estrutura 21.101 FUNCIONAL / PROGRAMÁTICA: 26.782.075 FUNCIONAL / PROGRAMÁTICA: 15.451.043
 
-Manutenção de Obras de Artes Especiais 2227 Obras de Infraestrutura Urbanística 3536
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Manutenção de Obras de Artes Especiais 2227 Obras de Infraestrutura Urbanística 3536
 
-3.3.90.39 101 1.000.000,00 4.4.40.41 101 1.000.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 3.3.90.39 101 1.000.000,00 4.4.40.41 101 1.000.000,00
 
 TOTAL 1.000.000,00 TOTAL 1.000.000,00
 
@@ -679,13 +689,13 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 Emenda Nº 023
 
-Reserva de Contingência 39 Secretaria de Estado do Trabalho e Bem-Estar Social 23
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Assistência Social 23.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 08.244.055
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado do Trabalho e Bem-Estar Social 23 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Assistência Social 23.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 08.244.055
 
-Reserva de Contingência 9999 Fortalecimento dos Serviços de Proteção Social Especial 2244
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Fortalecimento dos Serviços de Proteção Social Especial 2244
 
-5.8.99.99 101 200.000,00 3.3.40.41 101 200.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 200.000,00 3.3.40.41 101 200.000,00
 
 TOTAL 200.000,00 TOTAL 200.000,00
 
@@ -693,17 +703,17 @@ META: Suplementar recursos para promoção do “Projeto Fortalecendo Laços”,
 
 Justificativa: Destinar recursos objetivando promover, acolher, apoiar e capacitar a mulher gestante, oferecendo conhecimentos mais aprofundados para garantir a assistência efetiva à gestante e à criança em situação de vulnerabilidade social no município de Cantá.
 
-AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
+LEI Nº 1.625/2022 que “Estima a Receita e fixa a Despesa do Estado para o exercício financeiro de 2022". AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 024
 
-Reserva de Contingência 39 Secretaria de Estado do Trabalho e Bem-Estar Social 23
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Assistência Social 23.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 08.244.055
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado do Trabalho e Bem-Estar Social 23 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Assistência Social 23.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 08.244.055
 
-Reserva de Contingência 9999 Fortalecimento dos Serviços de Proteção Social Especial 2244
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Fortalecimento dos Serviços de Proteção Social Especial 2244
 
-5.8.99.99 101 200.000,00 3.3.40.41 101 200.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 200.000,00 3.3.40.41 101 200.000,00
 
 TOTAL 200.000,00 TOTAL 200.000,00
 
@@ -717,13 +727,13 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 Emenda Nº 025
 
-Reserva de Contingência 39 Secretaria de Estado do Trabalho e Bem-Estar Social 23
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Assistência Social 23.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 08.244.055
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado do Trabalho e Bem-Estar Social 23 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Assistência Social 23.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 08.244.055
 
-Reserva de Contingência 9999 Fortalecimento dos Serviços de Proteção Social Especial 2244
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Fortalecimento dos Serviços de Proteção Social Especial 2244
 
-5.8.99.99 101 200.000,00 3.3.40.41 101 200.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 200.000,00 3.3.40.41 101 200.000,00
 
 TOTAL 200.000,00 TOTAL 200.000,00
 
@@ -731,17 +741,17 @@ META: Suplementar recursos para promoção do “Projeto Fortalecendo Laços”,
 
 Justificativa: Destinar recursos objetivando promover, acolher, apoiar e capacitar a mulher gestante, oferecendo conhecimentos mais aprofundados para garantir a assistência efetiva à gestante e à criança em situação de vulnerabilidade social no município de Rorainópolis.
 
-AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
+LEI Nº 1.625/2022 que “Estima a Receita e fixa a Despesa do Estado para o exercício financeiro de 2022". AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 026
 
-Reserva de Contingência 39 Secretaria de Estado do Trabalho e Bem-Estar Social 23
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Assistência Social 23.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 08.244.055
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado do Trabalho e Bem-Estar Social 23 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Assistência Social 23.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 08.244.055
 
-Reserva de Contingência 9999 Fortalecimento dos Serviços de Proteção Social Especial 2244
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Fortalecimento dos Serviços de Proteção Social Especial 2244
 
-5.8.99.99 101 200.000,00 3.3.40.41 101 200.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 200.000,00 3.3.40.41 101 200.000,00
 
 TOTAL 200.000,00 TOTAL 200.000,00
 
@@ -755,13 +765,13 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 Emenda Nº 027
 
-Reserva de Contingência 39 Secretaria de Estado do Trabalho e Bem-Estar Social 23
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Assistência Social 23.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 08.244.055
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado do Trabalho e Bem-Estar Social 23 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Assistência Social 23.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 08.244.055
 
-Reserva de Contingência 9999 Fortalecimento dos Serviços de Proteção Social Especial 2244
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Fortalecimento dos Serviços de Proteção Social Especial 2244
 
-5.8.99.99 101 200.000,00 3.3.40.41 101 200.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 200.000,00 3.3.40.41 101 200.000,00
 
 TOTAL 200.000,00 TOTAL 200.000,00
 
@@ -769,17 +779,17 @@ META: Recursos para promoção do projeto "Esporte e Cidadania" com modalidades 
 
 Justificativa: Destinar recursos objetivando garantir o desenvolvimento de Projeto destinado a crianças e adolescentes em situação de vulnerabilidade social.
 
-AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
+LEI Nº 1.625/2022 que “Estima a Receita e fixa a Despesa do Estado para o exercício financeiro de 2022". AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 028
 
-Reserva de Contingência 39 Secretaria de Estado do Trabalho e Bem-Estar Social 23
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Assistência Social 23.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 08.244.055
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado do Trabalho e Bem-Estar Social 23 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Assistência Social 23.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 08.244.055
 
-Reserva de Contingência 9999 Fortalecimento dos Serviços de Proteção Social Especial 2244
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Fortalecimento dos Serviços de Proteção Social Especial 2244
 
-5.8.99.99 101 200.000,00 3.3.40.41 101 200.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 200.000,00 3.3.40.41 101 200.000,00
 
 TOTAL 200.000,00 TOTAL 200.000,00
 
@@ -793,13 +803,13 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 Emenda Nº 029
 
-Reserva de Contingência 39 Secretaria de Estado do Trabalho e Bem-Estar Social 23
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Assistência Social 23.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 08.244.055
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado do Trabalho e Bem-Estar Social 23 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Assistência Social 23.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 08.244.055
 
-Reserva de Contingência 9999 Fortalecimento dos Serviços de Proteção Social Especial 2244
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Fortalecimento dos Serviços de Proteção Social Especial 2244
 
-5.8.99.99 101 200.000,00 3.3.40.41 101 200.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 200.000,00 3.3.40.41 101 200.000,00
 
 TOTAL 200.000,00 TOTAL 200.000,00
 
@@ -807,17 +817,17 @@ META: Recursos para promoção do projeto "Esporte e Cidadania" com modalidades 
 
 Justificativa: Destinar recursos objetivando garantir o desenvolvimento de Projeto destinado a crianças e adolescentes em situação de vulnerabilidade social.
 
-AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
+LEI Nº 1.625/2022 que “Estima a Receita e fixa a Despesa do Estado para o exercício financeiro de 2022". AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 030
 
-Reserva de Contingência 39 Secretaria de Estado do Trabalho e Bem-Estar Social 23
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Assistência Social 23.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 08.244.055
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado do Trabalho e Bem-Estar Social 23 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Assistência Social 23.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 08.244.055
 
-Reserva de Contingência 9999 Fortalecimento dos Serviços de Proteção Social Especial 2244
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Fortalecimento dos Serviços de Proteção Social Especial 2244
 
-5.8.99.99 101 200.000,00 3.3.40.41 101 200.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 200.000,00 3.3.40.41 101 200.000,00
 
 TOTAL 200.000,00 TOTAL 200.000,00
 
@@ -831,13 +841,13 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 Emenda Nº 031
 
-Reserva de Contingência 39 Secretaria de Estado do Trabalho e Bem-Estar Social 23
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Assistência Social 23.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 08.244.055
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado do Trabalho e Bem-Estar Social 23 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Assistência Social 23.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 08.244.055
 
-Reserva de Contingência 9999 Fortalecimento dos Serviços de Proteção Social Especial 2244
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Fortalecimento dos Serviços de Proteção Social Especial 2244
 
-5.8.99.99 101 200.000,00 3.3.40.41 101 200.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 200.000,00 3.3.40.41 101 200.000,00
 
 TOTAL 200.000,00 TOTAL 200.000,00
 
@@ -845,17 +855,17 @@ META: Recursos para promoção do projeto "Esporte e Cidadania" com modalidades 
 
 Justificativa: Destinar recursos objetivando garantir o desenvolvimento de Projeto destinado a crianças e adolescentes em situação de vulnerabilidade social.
 
-AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
+LEI Nº 1.625/2022 que “Estima a Receita e fixa a Despesa do Estado para o exercício financeiro de 2022". AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 032
 
-Reserva de Contingência 39 Secretaria de Estado do Trabalho e Bem-Estar Social 23
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Assistência Social 23.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 08.244.055
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado do Trabalho e Bem-Estar Social 23 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Assistência Social 23.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 08.244.055
 
-Reserva de Contingência 9999 Fortalecimento dos Serviços de Proteção Social Especial 2244
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Fortalecimento dos Serviços de Proteção Social Especial 2244
 
-5.8.99.99 101 229.904,50 3.3.40.41 101 229.904,50
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 229.904,50 3.3.40.41 101 229.904,50
 
 TOTAL 229.904,50 TOTAL 229.904,50
 
@@ -869,13 +879,13 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 Emenda Nº 033
 
-Reserva de Contingência 39 Secretaria de Estado da Infra-Estrutura 21
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado da Infra-Estrutura 21.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 15.451.043
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Infra-Estrutura 21 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado da Infra-Estrutura 21.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 15.451.043
 
-Reserva de Contingência 9999 Obras de Infraestrutura Urbanística 3536
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Obras de Infraestrutura Urbanística 3536
 
-5.8.99.99 101 2.029.904,50 3.3.90.39 101 2.029.904,50
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 2.029.904,50 3.3.90.39 101 2.029.904,50
 
 TOTAL 2.029.904,50 TOTAL 2.029.904,50
 
@@ -887,13 +897,13 @@ LEI Nº 1.625 /2022 que “Estima a Receita e fixa a Despesa do Estado para o ex
 
 Emenda Nº 034
 
-Reserva de Contingência 39 Secretaria de Estado da Infra-Estrutura 21
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado da Infra-Estrutura 21.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 26.782.075
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Infra-Estrutura 21 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado da Infra-Estrutura 21.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 26.782.075
 
-Reserva de Contingência 9999 Manutenção de Estradas Vicinais 2226
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Manutenção de Estradas Vicinais 2226
 
-5.8.99.99 101 2.029.904,50 3.3.90.39 101 2.029.904,50
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 2.029.904,50 3.3.90.39 101 2.029.904,50
 
 TOTAL 2.029.904,50 TOTAL 2.029.904,50
 
@@ -907,13 +917,13 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 Emenda Nº 035
 
-Reserva de Contingência 39 Secretaria de Estado da Infra-Estrutura 21
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado da Infra-Estrutura 21.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 25.752.048
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Infra-Estrutura 21 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado da Infra-Estrutura 21.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 25.752.048
 
-Elaboração, Execução e Gestão de Projetos de Infra- Reserva de Contingência 9999 3450 Estrutura em Energia Elétrica
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Elaboração, Execução e Gestão de Projetos de Infra- Reserva de Contingência 9999 3450 Estrutura em Energia Elétrica
 
-5.8.99.99 101 2.029.904,50 3.3.90.39 101 2.029.904,50
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 2.029.904,50 3.3.90.39 101 2.029.904,50
 
 TOTAL 2.029.904,50 TOTAL 2.029.904,50
 
@@ -921,17 +931,17 @@ META: Suplementação de dotação destinada a contratação de serviços de eng
 
 Justificativa: Melhorar as condições do sistema de iluminação das via públicas, beneficiando a população dos municípios de Roraima.
 
-AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
+LEI Nº 1.625/2022 que “Estima a Receita e fixa a Despesa do Estado para o exercício financeiro de 2022". AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 036
 
-Reserva de Contingência 39 Secretaria de Estado da Educação e Desporto 17
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Universidade Estadual de Roraima 17.201 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 12.364.067
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Educação e Desporto 17 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Universidade Estadual de Roraima 17.201 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 12.364.067
 
-Aparelhamento das Unidades Educacionais da Educação Reserva de Contingência 9999 3396 Superior
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Aparelhamento das Unidades Educacionais da Educação Reserva de Contingência 9999 3396 Superior
 
-5.8.99.99 101 2.029.904,50 4.4.90.52 101 2.029.904,50
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 2.029.904,50 4.4.90.52 101 2.029.904,50
 
 TOTAL 2.029.904,50 TOTAL 2.029.904,50
 
@@ -945,13 +955,13 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 Emenda Nº 037
 
-Reserva de Contingência 39 Secretaria de Estado da Infra-estrutura 21
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado da Infra-estrutura 20.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 26.782.075
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Infra-estrutura 21 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado da Infra-estrutura 20.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 26.782.075
 
-Reserva de Contingência 9999 Manutenção de Estradas Vicinais 2226
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Manutenção de Estradas Vicinais 2226
 
-5.8.99.99 101 2.029.904,50 3.3.40.41 101 2.029.904,50
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 2.029.904,50 3.3.40.41 101 2.029.904,50
 
 TOTAL 2.029.904,50 TOTAL 2.029.904,50
 
@@ -959,17 +969,17 @@ META: Recuperação e Manutenção de estradas vicinais no município de Bonfim.
 
 Justificativa: Suplementar recursos para recuperação de estradas vicinais no município de Bonfim, objetivando oferecer condições mais favoráveis ao deslocamento das pessoas que necessitem se locomover diariamente por essas vicinais, bem como facilitar o escoamento da produção.
 
-AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
+LEI Nº 1.625/2022 que “Estima a Receita e fixa a Despesa do Estado para o exercício financeiro de 2022". AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 038
 
-Reserva de Contingência 39 Secretaria de Estado de Planejamento e Desenvolvimento 16
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Fundação Estadual do Meio Ambiente e Recursos Hidricos de Reserva de Contingência 39.901 16.201 Roraima FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 18.541.082
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado de Planejamento e Desenvolvimento 16 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Fundação Estadual do Meio Ambiente e Recursos Hidricos de Reserva de Contingência 39.901 16.201 Roraima FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 18.541.082
 
-Reserva de Contingência 9999 Promoção da Educação Ambiental 2305
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Promoção da Educação Ambiental 2305
 
-5.8.99.99 101 300.000,00 3.3.90.39 101 300.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 300.000,00 3.3.90.39 101 300.000,00
 
 TOTAL 300.000,00 TOTAL 300.000,00
 
@@ -983,13 +993,13 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 Emenda Nº 039
 
-Reserva de Contingência 39 Secretaria de Estado da Infra-Estrutura 21
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado da Infra-Estrutura 21.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 25.752.048
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Infra-Estrutura 21 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado da Infra-Estrutura 21.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 25.752.048
 
-Elaboração, Execução e Gestão de Projetos de Infra- Reserva de Contingência 9999 3450 Estrutura em Energia Elétrica
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Elaboração, Execução e Gestão de Projetos de Infra- Reserva de Contingência 9999 3450 Estrutura em Energia Elétrica
 
-5.8.99.99 101 600.000,00 3.3.40.41 101 600.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 600.000,00 3.3.40.41 101 600.000,00
 
 TOTAL 600.000,00 TOTAL 600.000,00
 
@@ -997,17 +1007,17 @@ META: Suplementação de dotação destinada a contratação de serviços de eng
 
 Justificativa: Disponibilizar recursos objetivando melhorar as condições do sistema de iluminação das vias públicas, beneficiando a população do município de Pacaraima.
 
-AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
+LEI Nº 1.625/2022 que “Estima a Receita e fixa a Despesa do Estado para o exercício financeiro de 2022". AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 040
 
-Reserva de Contingência 39 Secretaria de Estado da Infra-Estrutura 21
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado da Infra-Estrutura 21.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 15.451.043
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Infra-Estrutura 21 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado da Infra-Estrutura 21.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 15.451.043
 
-Reserva de Contingência 9999 Obras de Infraestrutura Urbanística 3536
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Obras de Infraestrutura Urbanística 3536
 
-5.8.99.99 101 1.029.904,50 3.3.40.41 101 1.029.904,50
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 1.029.904,50 3.3.40.41 101 1.029.904,50
 
 TOTAL 1.029.904,50 TOTAL 1.029.904,50
 
@@ -1021,13 +1031,13 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 Emenda Nº 041
 
-Reserva de Contingência 39 Secretaria de Estado da Agricultura, Pecuária e Abastecimento 18
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado da Agricultura, Pecuária e Abastecimento 18.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 20.608.073
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Agricultura, Pecuária e Abastecimento 18 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado da Agricultura, Pecuária e Abastecimento 18.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 20.608.073
 
-Reserva de Contingência 9999 Apoio ao Desenvolvimento da Produção Animal 2280
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Apoio ao Desenvolvimento da Produção Animal 2280
 
-5.8.99.99 101 100.000,00 4.4.40.41 101 100.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 100.000,00 4.4.40.41 101 100.000,00
 
 TOTAL 100.000,00 TOTAL 100.000,00
 
@@ -1035,17 +1045,17 @@ META: Aquisição de barco para pesca, motor e caixa com equipamentos destinados
 
 Justificativa: Garantir recursos para apoio ao desenvolvimento da produção de pesca artesanal desenvolvida pelo setor Pesqueiro no município de Rorainópolis.
 
-AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
+LEI Nº 1.625/2022 que “Estima a Receita e fixa a Despesa do Estado para o exercício financeiro de 2022". AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 042
 
-Reserva de Contingência 39 Secretaria de Estado da Infra-Estrutura 21
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado da Infra-Estrutura 21.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 26.782.075
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Infra-Estrutura 21 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado da Infra-Estrutura 21.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 26.782.075
 
-Reserva de Contingência 9999 Manutenção de Estradas Vicinais 2226
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Manutenção de Estradas Vicinais 2226
 
-5.8.99.99 101 2.029.904,50 3.3.90.39 101 2.029.904,50
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 2.029.904,50 3.3.90.39 101 2.029.904,50
 
 TOTAL 2.029.904,50 TOTAL 2.029.904,50
 
@@ -1059,13 +1069,13 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 Emenda 043
 
-Reserva de Contingência 39 Secretaria de Estado da Educação e Desporto 17
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Universidade Estadual de Roraima 17.201 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 12.122.010
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Educação e Desporto 17 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Universidade Estadual de Roraima 17.201 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 12.122.010
 
-Reserva de Contingência 9999 Ações de Informática da UERR 4539
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Ações de Informática da UERR 4539
 
-5.8.99.99 101 1.500.000,00 3.3.90.40 101 1.500.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 1.500.000,00 3.3.90.40 101 1.500.000,00
 
 TOTAL 1.500.000,00 TOTAL 1.500.000,00
 
@@ -1073,15 +1083,17 @@ META: Suplementar recursos para execução de serviços de tecnologia da informa
 
 Justificativa: Disponibilizar recursos objetivando dotar a Universidade Estadual de serviços de tecnologia da informação necessários ao melhor funcionamento de suas atividades educacionais da Educação Superior.
 
-AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
+LEI Nº 1.625/2022 que “Estima a Receita e fixa a Despesa do Estado para o exercício financeiro de 2022". AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 044
 
-Secretaria de Estado das Cidades, Desenvolvimento Reserva de Contingência 39 30 Urbano e Gestão de Convênios - SECIDADES UNIDADE ORÇAMENTÁRIA: Secretaria de Estado das Cidades, Desenvolvimento Reserva de Contingência 39.901 30.101 Urbano e Gestão de Convênios - SECIDADES FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 04.451.018
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Cooperação Técnica e Fomento às Ações de Reserva de Contingência 9999 2450 Desenvolvimento Municipal
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Secretaria de Estado das Cidades, Desenvolvimento Reserva de Contingência 39 30 Urbano e Gestão de Convênios - SECIDADES UNIDADE ORÇAMENTÁRIA: Secretaria de Estado das Cidades, Desenvolvimento Reserva de Contingência 39.901 30.101 Urbano e Gestão de Convênios - SECIDADES FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 04.451.018
 
-5.8.99.99 101 349.904,50 4.4.40.41 101 349.904,50
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Cooperação Técnica e Fomento às Ações de Reserva de Contingência 9999 2450 Desenvolvimento Municipal
+
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 349.904,50 4.4.40.41 101 349.904,50
 
 TOTAL 349.904,50 TOTAL 349.904,50
 
@@ -1095,13 +1107,13 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 Emenda Nº 045
 
-Reserva de Contingência 39 Secretaria de Estado do Trabalho e Bem Estar Social 23
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual Para Pessoa com Deficiência 23.603 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 08.242.085
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado do Trabalho e Bem Estar Social 23 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual Para Pessoa com Deficiência 23.603 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 08.242.085
 
-Fortalecimento da Política de Inclusão e Atenção Integral Reserva de Contingência 9999 2479 à Pessoa com Deficiência
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Fortalecimento da Política de Inclusão e Atenção Integral Reserva de Contingência 9999 2479 à Pessoa com Deficiência
 
-5.8.99.99 101 80.000,00 4.4.50.41 101 80.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 80.000,00 4.4.50.41 101 80.000,00
 
 TOTAL 80.000,00 TOTAL 80.000,00
 
@@ -1109,17 +1121,17 @@ META: Aquisição de um veículo para atender a Associação Roraimense de Pesso
 
 Justificativa: Disponibilizar recursos para a aquisição de um veículo, objetivando a melhoria da qualidade de vida das pessoas com deficiência e transtorno do Espectro Autista.
 
-AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
+LEI Nº 1.625/2022 que “Estima a Receita e fixa a Despesa do Estado para o exercício financeiro de 2022". AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 046
 
-Reserva de Contingência 39 Secretaria de Estado da Cultura 34
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado da Cultura 34.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 13.392.031
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Cultura 34 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado da Cultura 34.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 13.392.031
 
-Reserva de Contingência 9999 Fomento à Difusão Cultural 2425
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Fomento à Difusão Cultural 2425
 
-5.8.99.99 101 100.000,00 3.3.90.31 101 100.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 100.000,00 3.3.90.31 101 100.000,00
 
 TOTAL 100.000,00 TOTAL 100.000,00
 
@@ -1133,13 +1145,13 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 Emenda Nº 047
 
-Reserva de Contingência 39 Secretaria de Estado da Infra-Estrutura 21
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado da Infra-Estrutura 21.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 26.782.075
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Infra-Estrutura 21 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado da Infra-Estrutura 21.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 26.782.075
 
-Reserva de Contingência 9999 Construção de Estradas Vicinais 3340
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Construção de Estradas Vicinais 3340
 
-5.8.99.99 101 2.029.904,50 4.4.90.51 101 2.029.904,50
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 2.029.904,50 4.4.90.51 101 2.029.904,50
 
 TOTAL 2.029.904,50 TOTAL 2.029.904,50
 
@@ -1147,17 +1159,17 @@ META: Atender despesa com a implantação da Vicinal 6, no município do Cantá 
 
 Justificativa: Disponibilizar recursos objetivando a melhoria da trafegabilidade dos moradores da região, bem como facilitar o escoamento da produção.
 
-AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
+LEI Nº 1.625/2022 que “Estima a Receita e fixa a Despesa do Estado para o exercício financeiro de 2022". AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 048
 
-Reserva de Contingência 39 Secretaria de Estado da Infra-estrutura 21
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado da Infra-estrutura 21.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 26.782.075
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Infra-estrutura 21 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado da Infra-estrutura 21.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 26.782.075
 
-Reserva de Contingência 9999 Construção de Estradas Vicinais 3340
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Construção de Estradas Vicinais 3340
 
-5.8.99.99 101 2.029.904,50 4.4.90.51 101 2.029.904,50
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 2.029.904,50 4.4.90.51 101 2.029.904,50
 
 TOTAL 2.029.904,50 TOTAL 2.029.904,50
 
@@ -1171,13 +1183,13 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 Emenda Nº 049
 
-Reserva de Contingência 39 Secretaria de Estado da Infra-Estrutura 21
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado da Infra-Estrutura 21.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 15.451.043
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Infra-Estrutura 21 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado da Infra-Estrutura 21.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 15.451.043
 
-Reserva de Contingência 9999 Obras de Infraestrutura Urbanística 3536
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Obras de Infraestrutura Urbanística 3536
 
-5.8.99.99 101 2.029.904,50 4.4.40.41 101 2.029.904,50
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 2.029.904,50 4.4.40.41 101 2.029.904,50
 
 TOTAL 2.029.904,50 TOTAL 2.029.904,50
 
@@ -1185,17 +1197,17 @@ META: Revitalização e urbanização da Avenida Hélio Campos no município de 
 
 Justificativa: Garantir recursos objetivando melhor qualidade de vida aos moradores do município de Rorainópolis, com serviços de infraestrutura urbana adequada.
 
-AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
+LEI Nº 1.625/2022 que “Estima a Receita e fixa a Despesa do Estado para o exercício financeiro de 2022". AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 050
 
-Reserva de Contingência 39 Secretaria de Estado da Cultura 34
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado da Cultura 34.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 13.392.031
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Cultura 34 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado da Cultura 34.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 13.392.031
 
-Reserva de Contingência 9999 Fomento à Difusão Cultural 2425
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Fomento à Difusão Cultural 2425
 
-5.8.99.99 101 300.000,00 3.3.50.41 101 300.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 300.000,00 3.3.50.41 101 300.000,00
 
 TOTAL 300.000,00 TOTAL 300.000,00
 
@@ -1209,13 +1221,13 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 Emenda Nº 051
 
-Reserva de Contingência 39 Secretaria de Estado do Trabalho e Bem-Estar Social 23
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado do Trabalho e Bem-Estar Social 23.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 08.244.085
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado do Trabalho e Bem-Estar Social 23 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado do Trabalho e Bem-Estar Social 23.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 08.244.085
 
-Reserva de Contingência 9999 Fortalecimento da Política para a Juventude 2469
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Fortalecimento da Política para a Juventude 2469
 
-5.8.99.99 101 300.000,00 3.3.40.41 101 300.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 300.000,00 3.3.40.41 101 300.000,00
 
 TOTAL 300.000,00 TOTAL 300.000,00
 
@@ -1223,17 +1235,17 @@ META: Suplementação de recursos para a realização de cursos de informática,
 
 Justificativa: Disponibilizar recursos objetivando a capacitação de jovens em vulnerabilidade social na faixa etária de 10 à 35 anos, oferecendo tecnologia social e metodológica para ações voltadas para a juventude.
 
-AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
+LEI Nº 1.625/2022 que “Estima a Receita e fixa a Despesa do Estado para o exercício financeiro de 2022". AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 052
 
-Reserva de Contingência 39 Secretaria de Estado da Agricultura, Pecuária e Abastecimento 18
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado da Agricultura, Pecuária e Abastecimento 18.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 20.608.073
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Agricultura, Pecuária e Abastecimento 18 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado da Agricultura, Pecuária e Abastecimento 18.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 20.608.073
 
-Reserva de Contingência 9999 Apoio ao Desenvolvimento da Produção Vegetal. 2208
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Apoio ao Desenvolvimento da Produção Vegetal. 2208
 
-5.8.99.99 101 1.429.904,50 3.3.40.41 101 1.429.904,50
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 1.429.904,50 3.3.40.41 101 1.429.904,50
 
 TOTAL 1.429.904,50 TOTAL 1.429.904,50
 
@@ -1247,13 +1259,13 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 Emenda Nº 053
 
-Reserva de Contingência 39 Secretaria de Estado de Infra-estrutura 21
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado de Infra-estrutura 21.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 25.752.048
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado de Infra-estrutura 21 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado de Infra-estrutura 21.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 25.752.048
 
-Elaboração, Execução e Gestão de Projetos de Infra- Reserva de Contingência 9999 3450 estrutura em Energia
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Elaboração, Execução e Gestão de Projetos de Infra- Reserva de Contingência 9999 3450 estrutura em Energia
 
-5.8.99.99 101 2.029.904,50 4.4.40.41 101 2.029.904,50
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 2.029.904,50 4.4.40.41 101 2.029.904,50
 
 TOTAL 2.029.904,50 TOTAL 2.029.904,50
 
@@ -1261,17 +1273,17 @@ META: Suplementação para atender a construção de Eletrificação Rural nas v
 
 Justificativa: Disponibilizar recursos para atender a construção de eletrificação rural nas vicinais do município de Iracema.
 
-AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
+LEI Nº 1.625/2022 que “Estima a Receita e fixa a Despesa do Estado para o exercício financeiro de 2022". AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 054
 
-Reserva de Contingência 39 Defensoria Pública do Estado de Roraima 32
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Defensoria Pública do Estado de Roraima 32.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 14.422.096
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Defensoria Pública do Estado de Roraima 32 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Defensoria Pública do Estado de Roraima 32.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 14.422.096
 
-Reserva de Contingência 9999 Assistência Jurídica Gratuita ao Cidadão 2259
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Assistência Jurídica Gratuita ao Cidadão 2259
 
-5.8.99.99 101 500.000,00 3.3.90.39 101 500.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 500.000,00 3.3.90.39 101 500.000,00
 
 TOTAL 500.000,00 TOTAL 500.000,00
 
@@ -1285,13 +1297,13 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 Emenda Nº 055
 
-Reserva de Contingência 39 Defensoria Pública do Estado de Roraima 32
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Defensoria Pública do Estado de Roraima 32.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 14.422.096
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Defensoria Pública do Estado de Roraima 32 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Defensoria Pública do Estado de Roraima 32.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 14.422.096
 
-Reserva de Contingência 9999 Assistência Jurídica Gratuita ao Cidadão 2259
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Assistência Jurídica Gratuita ao Cidadão 2259
 
-5.8.99.99 101 500.000,00 3.3.90.39 101 500.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 500.000,00 3.3.90.39 101 500.000,00
 
 TOTAL 500.000,00 TOTAL 500.000,00
 
@@ -1299,17 +1311,17 @@ META: Suplementação para a execução de serviços de pequenos reparos na sede
 
 Justificativa: Disponibilizar recursos objetivando a melhoria das condições físicas do prédio da Defensoria Pública proporcionando maior conforto aos servidores e a população em geral que buscam atendimento no Órgão.
 
-AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
+LEI Nº 1.625/2022 que “Estima a Receita e fixa a Despesa do Estado para o exercício financeiro de 2022". AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 056
 
-Reserva de Contingência 39 Secretaria de Estado da Educação e Desporto 17
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado da Educação e Desporto 17.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 12.361.080
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Educação e Desporto 17 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado da Educação e Desporto 17.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 12.361.080
 
-Manutenção e Fortalecimento da Educação Básica e Reserva de Contingência 9999 2194 Assistência ao Educando
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Manutenção e Fortalecimento da Educação Básica e Reserva de Contingência 9999 2194 Assistência ao Educando
 
-5.8.99.99 101 300.000,00 4.4.40.41 101 300.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 300.000,00 4.4.40.41 101 300.000,00
 
 TOTAL 300.000,00 TOTAL 300.000,00
 
@@ -1323,13 +1335,13 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 Emenda Nº 057
 
-Reserva de Contingência 39 Secretaria de Estado do Trabalho e Bem Estar Social 23
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado do Trabalho e Bem Estar Social 23.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 08.244.085
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado do Trabalho e Bem Estar Social 23 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado do Trabalho e Bem Estar Social 23.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 08.244.085
 
-Reserva de Contingência 9999 Fortalecimento da Política para a Juventude 2469
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Fortalecimento da Política para a Juventude 2469
 
-5.8.99.99 101 29.904,50 4.4.40.41 101 29.904,50
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 29.904,50 4.4.40.41 101 29.904,50
 
 TOTAL 29.904,50 TOTAL 29.904,50
 
@@ -1337,17 +1349,17 @@ META: Suplementação para a aquisição de equipamentos para atender ao "Projet
 
 Justificativa: Disponibilizar recursos objetivando fortalecer o "Projeto Jovens Conectados" com estrutura adequada para o desenvolvimento de suas atividades.
 
-AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
+LEI Nº 1.625/2022 que “Estima a Receita e fixa a Despesa do Estado para o exercício financeiro de 2022". AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 058
 
-Reserva de Contingência 39 Secretaria de Estado da Segurança Pública 19
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Polícia Militar do Estado de Roraima 19.103 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 06.244.037
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Segurança Pública 19 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Polícia Militar do Estado de Roraima 19.103 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 06.244.037
 
-Reserva de Contingência 9999 Ações Sociais da PMRR 2173
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Ações Sociais da PMRR 2173
 
-5.8.99.99 101 100.000,00 4.4.90.52 101 100.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 100.000,00 4.4.90.52 101 100.000,00
 
 TOTAL 100.000,00 TOTAL 100.000,00
 
@@ -1361,13 +1373,13 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 Emenda Nº 059
 
-Reserva de Contingência 39 Secretaria de Estado do Índio 27
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado do Índio 27.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 04.122.010
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado do Índio 27 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado do Índio 27.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 04.122.010
 
-Reserva de Contingência 9999 Manutenção de Serviços Administrativos Gerais da SEI 4330
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Manutenção de Serviços Administrativos Gerais da SEI 4330
 
-5.8.99.99 101 100.000,00 3.3.40.41 101 100.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 100.000,00 3.3.40.41 101 100.000,00
 
 TOTAL 100.000,00 TOTAL 100.000,00
 
@@ -1375,17 +1387,17 @@ META: Suplementação para aquisição de material de consumo, de expediente e c
 
 Justificativa: Disponibilizar recursos objetivando fortalecer as atividades administrativas da Secretaria Municipal de Assuntos Indígenas (SEMAI).
 
-AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
+LEI Nº 1.625/2022 que “Estima a Receita e fixa a Despesa do Estado para o exercício financeiro de 2022". AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 060
 
-Reserva de Contingência 39 Secretaria de Estado do Índio 27
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado do Índio 27.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 04.122.010
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado do Índio 27 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado do Índio 27.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 04.122.010
 
-Reserva de Contingência 9999 Manutenção de Serviços Administrativos Gerais da SEI 4330
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Manutenção de Serviços Administrativos Gerais da SEI 4330
 
-5.8.99.99 101 100.000,00 3.3.40.41 101 100.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 100.000,00 3.3.40.41 101 100.000,00
 
 TOTAL 100.000,00 TOTAL 100.000,00
 
@@ -1399,13 +1411,13 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 Emenda Nº 061
 
-Reserva de Contingência 39 Secretaria de Estado do Índio 27
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado do Índio 27.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 04.122.010
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado do Índio 27 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado do Índio 27.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 04.122.010
 
-Reserva de Contingência 9999 Manutenção de Serviços Administrativos Gerais da SEI 4330
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Manutenção de Serviços Administrativos Gerais da SEI 4330
 
-5.8.99.99 101 100.000,00 3.3.40.41 101 100.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 100.000,00 3.3.40.41 101 100.000,00
 
 TOTAL 100.000,00 TOTAL 100.000,00
 
@@ -1413,17 +1425,17 @@ META: Suplementação para a aquisição de material de consumo, de expediente e
 
 Justificativa: Disponibilizar recursos objetivando fortalecer as atividades administrativas da Secretaria Municipal de Assuntos Indígenas(SEMAI).
 
-AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
+LEI Nº 1.625/2022 que “Estima a Receita e fixa a Despesa do Estado para o exercício financeiro de 2022". AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 062
 
-Reserva de Contingência 39 Secretaria de Estado do Índio 27
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado do Índio 27.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 04.122.010
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado do Índio 27 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado do Índio 27.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 04.122.010
 
-Reserva de Contingência 9999 Manutenção de Serviços Administrativos Gerais da SEI 4330
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Manutenção de Serviços Administrativos Gerais da SEI 4330
 
-5.8.99.99 101 100.000,00 3.3.40.41 101 100.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 100.000,00 3.3.40.41 101 100.000,00
 
 TOTAL 100.000,00 TOTAL 100.000,00
 
@@ -1437,13 +1449,13 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 Emenda Nº 063
 
-Reserva de Contingência 39 Secretaria de Estado da Cultura 34
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado da Cultura 34.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 13.392.031
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Cultura 34 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado da Cultura 34.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 13.392.031
 
-Reserva de Contingência 9999 Fomento à Difusão Cultural 2425
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Fomento à Difusão Cultural 2425
 
-5.8.99.99 101 100.000,00 3.3.90.31 101 100.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 100.000,00 3.3.90.31 101 100.000,00
 
 TOTAL 100.000,00 TOTAL 100.000,00
 
@@ -1451,17 +1463,17 @@ META: Suplementar recursos para atender editais de seleção e premiação de pr
 
 Justificativa: Disponibilizar recursos objetivando fortalecer a promoção e a difusão cultural no Estado de Roraima.
 
-AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
+LEI Nº 1.625/2022 que “Estima a Receita e fixa a Despesa do Estado para o exercício financeiro de 2022". AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 064
 
-Reserva de Contingência 39 Secretaria de Estado do Cultura 23
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado do Cultura 34.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 13.392.031
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado do Cultura 23 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado do Cultura 34.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 13.392.031
 
-Reserva de Contingência 9999 Fomento à Difusão Cultural 2425
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Fomento à Difusão Cultural 2425
 
-5.8.99.99 101 100.000,00 3.3.50.41 101 100.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 100.000,00 3.3.50.41 101 100.000,00
 
 TOTAL 100.000,00 TOTAL 100.000,00
 
@@ -1475,13 +1487,13 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 Emenda Nº 065
 
-Reserva de Contingência 39 Secretaria de Estado da Infra-Estrutura 21
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado da Infra-Estrutura 21.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 25.752.048
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Infra-Estrutura 21 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado da Infra-Estrutura 21.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 25.752.048
 
-Elaboração, Execução e Gestão de Projetos de Infra- Reserva de Contingência 9999 3450 Estrutura em Energia Elétrica
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Elaboração, Execução e Gestão de Projetos de Infra- Reserva de Contingência 9999 3450 Estrutura em Energia Elétrica
 
-5.8.99.99 101 500.000,00 3.3.90.39 101 500.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 500.000,00 3.3.90.39 101 500.000,00
 
 TOTAL 500.000,00 TOTAL 500.000,00
 
@@ -1489,17 +1501,17 @@ META: Suplementação de dotação orçamentária destinada a contratação de s
 
 Justificativa: Disponibilizar recursos objetivando melhorar as condições do sistema de iluminação das vias públicas, beneficiando a população do município de alto alegre.
 
-AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
+LEI Nº 1.625/2022 que “Estima a Receita e fixa a Despesa do Estado para o exercício financeiro de 2022". AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 066
 
-Reserva de Contingência 39 Secretaria de Estado da Cultura 34
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado da Cultura 34.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 13.392.031
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Cultura 34 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado da Cultura 34.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 13.392.031
 
-Reserva de Contingência 9999 Fomento à Difusão Cultural 2425
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Fomento à Difusão Cultural 2425
 
-5.8.99.99 101 300.000,00 3.3.40.41 101 300.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 300.000,00 3.3.40.41 101 300.000,00
 
 TOTAL 300.000,00 TOTAL 300.000,00
 
@@ -1513,13 +1525,13 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 Emenda Nº 067
 
-Reserva de Contingência 39 Secretaria de Estado do Índio 27
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado do Índio 27.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 20.423.087
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado do Índio 27 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado do Índio 27.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 20.423.087
 
-Fomento as Atividades Produtivas Auto Sustentáveis em Reserva de Contingência 9999 2235 Terras Indígenas
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Fomento as Atividades Produtivas Auto Sustentáveis em Reserva de Contingência 9999 2235 Terras Indígenas
 
-5.8.99.99 101 429.904,50 3.3.90.32 101 429.904,50
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 429.904,50 3.3.90.32 101 429.904,50
 
 TOTAL 429.904,50 TOTAL 429.904,50
 
@@ -1527,17 +1539,17 @@ META: Aquisição de equipamentos e material ( ferramentas, casa de farinha, ara
 
 Justificativa: Disponibilizar recursos objetivando disponibilizar materiais necessários às atividades produtivas das comunidades indígenas.
 
-AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
+LEI Nº 1.625/2022 que “Estima a Receita e fixa a Despesa do Estado para o exercício financeiro de 2022". AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 068
 
-Reserva de Contingência 39 Secretaria de Estado da Infra-Estrutura 21
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado da Infra-Estrutura 21.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 26.782.075
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Infra-Estrutura 21 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado da Infra-Estrutura 21.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 26.782.075
 
-Reserva de Contingência 9999 Manutenção de Estradas Vicinais 2226
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Manutenção de Estradas Vicinais 2226
 
-5.8.99.99 101 400.000,00 3.3.40.41 101 400.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 400.000,00 3.3.40.41 101 400.000,00
 
 TOTAL 400.000,00 TOTAL 400.000,00
 
@@ -1551,13 +1563,13 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 Emenda Nº 069
 
-Reserva de Contingência 39 Secretaria de Estado da Infra-Estrutura 21
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado da Infra-Estrutura 21.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 26.782.075
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Infra-Estrutura 21 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado da Infra-Estrutura 21.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 26.782.075
 
-Reserva de Contingência 9999 Manutenção de Estradas Vicinais 2226
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Manutenção de Estradas Vicinais 2226
 
-5.8.99.99 101 400.000,00 3.3.40.41 101 400.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 400.000,00 3.3.40.41 101 400.000,00
 
 TOTAL 400.000,00 TOTAL 400.000,00
 
@@ -1565,17 +1577,17 @@ META: Manutenção e recuperação de estradas vicinais no município de Rorain�
 
 Justificativa: Disponibilizar recursos objetivando melhorar a trafegabilidade dos moradores da região, bem como facilitar o escoamento da produção.
 
-AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
+LEI Nº 1.625/2022 que “Estima a Receita e fixa a Despesa do Estado para o exercício financeiro de 2022". AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 070
 
-Reserva de Contingência 39 Secretaria de Estado da Infra-Estrutura 21
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado da Infra-Estrutura 21.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 15.451.043
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Infra-Estrutura 21 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado da Infra-Estrutura 21.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 15.451.043
 
-Reserva de Contingência 9999 Obras de Infraestrutura Urbanística 3536
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Obras de Infraestrutura Urbanística 3536
 
-5.8.99.99 101 1.500.000,00 4.4.40.41 101 1.500.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 1.500.000,00 4.4.40.41 101 1.500.000,00
 
 TOTAL 1.500.000,00 TOTAL 1.500.000,00
 
@@ -1589,13 +1601,13 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 Emenda Nº 071
 
-Reserva de Contingência 39 Secretaria de Estado da Infra-Estrutura 21
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado da Infra-Estrutura 21.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 15.451.043
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Infra-Estrutura 21 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado da Infra-Estrutura 21.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 15.451.043
 
-Reserva de Contingência 9999 Obras de Infraestrutura Urbanística 3536
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Obras de Infraestrutura Urbanística 3536
 
-5.8.99.99 101 300.000,00 3.3.40.41 101 300.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 300.000,00 3.3.40.41 101 300.000,00
 
 TOTAL 300.000,00 TOTAL 300.000,00
 
@@ -1603,17 +1615,17 @@ META: Reforma da praça Romisson Costa no município de Normandia/Secretaria Mun
 
 Justificativa: Disponibilizar recursos objetivando a melhoria da infraestrutura urbanística da localidade para maior conforto, acessibilidade e qualidade de vida da população.
 
-AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
+LEI Nº 1.625/2022 que “Estima a Receita e fixa a Despesa do Estado para o exercício financeiro de 2022". AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 072
 
-Reserva de Contingência 39 Secretaria de Estado da Infra-Estrutura 21
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado da Infra-Estrutura 21.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 15.451.043
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Infra-Estrutura 21 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado da Infra-Estrutura 21.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 15.451.043
 
-Reserva de Contingência 9999 Obras de Infraestrutura Urbanística 3536
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Obras de Infraestrutura Urbanística 3536
 
-5.8.99.99 101 229.904,50 3.3.40.41 101 229.904,50
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 229.904,50 3.3.40.41 101 229.904,50
 
 TOTAL 229.904,50 TOTAL 229.904,50
 
@@ -1627,13 +1639,13 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 Emenda Nº 073
 
-Reserva de Contingência 39 Secretaria de Estado da Infra-Estrutura 21
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado da Infra-Estrutura 21.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 15.451.043
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Infra-Estrutura 21 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado da Infra-Estrutura 21.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 15.451.043
 
-Reserva de Contingência 9999 Obras de Infraestrutura Urbanística 3536
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Obras de Infraestrutura Urbanística 3536
 
-5.8.99.99 101 2.029.904,50 3.3.90.39 101 2.029.904,50
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 2.029.904,50 3.3.90.39 101 2.029.904,50
 
 TOTAL 2.029.904,50 TOTAL 2.029.904,50
 
@@ -1641,17 +1653,17 @@ META: Contratação de empresa especializada em serviços de limpeza, remoção 
 
 Justificativa: Garantir recursos objetivando melhor qualidade de vida aos moradores dos município, com serviços de infraestrutura urbana adequada.
 
-AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
+LEI Nº 1.625/2022 que “Estima a Receita e fixa a Despesa do Estado para o exercício financeiro de 2022". AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 074
 
-Reserva de Contingência 39 Secretaria de Estado da Infra-estrutura 21
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado da Infra-estrutura 21.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 26.782.075
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Infra-estrutura 21 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado da Infra-estrutura 21.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 26.782.075
 
-Reserva de Contingência 9999 Construção de Estradas Vicinais 3340
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Construção de Estradas Vicinais 3340
 
-5.8.99.99 101 1.000.000,00 4.4.90.51 101 1.000.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 1.000.000,00 4.4.90.51 101 1.000.000,00
 
 TOTAL 1.000.000,00 TOTAL 1.000.000,00
 
@@ -1665,13 +1677,13 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 Emenda Nº 075
 
-Reserva de Contingência 39 Secretaria de Estado da Educação e Desporto 17
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado da Educação e Desporto 17.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 12.362.080
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Educação e Desporto 17 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado da Educação e Desporto 17.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 12.362.080
 
-Construção de Unidades Educacionais e de Apoio Reserva de Contingência 9999 3318 Pedagógico
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Construção de Unidades Educacionais e de Apoio Reserva de Contingência 9999 3318 Pedagógico
 
-5.8.99.99 101 1.029.904,50 4.4.40.41 101 1.029.904,50
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 1.029.904,50 4.4.40.41 101 1.029.904,50
 
 TOTAL 1.029.904,50 TOTAL 1.029.904,50
 
@@ -1679,17 +1691,17 @@ META: Construção de Escola na Vila Sacai, região do Baixo Rio Branco, municí
 
 Justificativa: Disponibilizar recursos com o objetivo de ampliar a infraestrutura escolar, oferecer atendimento em melhores condições aos alunos e ampliar a oferta de vagas no ensino público municipal de Caracaraí.
 
-AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
+LEI Nº 1.625/2022 que “Estima a Receita e fixa a Despesa do Estado para o exercício financeiro de 2022". AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 076
 
-Reserva de Contingência 39 Secretaria de Estado da Infra-Estrutura 21
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado da Infra-Estrutura 21.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 26.782.075
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Infra-Estrutura 21 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado da Infra-Estrutura 21.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 26.782.075
 
-Reserva de Contingência 9999 Construção de Obras de Arte Especiais 3341
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Construção de Obras de Arte Especiais 3341
 
-5.8.99.99 101 2.029.904,50 4.4.90.51 101 2.029.904,50
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 2.029.904,50 4.4.90.51 101 2.029.904,50
 
 TOTAL 2.029.904,50 TOTAL 2.029.904,50
 
@@ -1703,13 +1715,15 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 Emenda Nº 077
 
-Reserva de Contingência 39 Secretaria de Estado do Trabalho e Bem Estar Social 23
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Assistência Social 23.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 08.244.055
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado do Trabalho e Bem Estar Social 23 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Assistência Social 23.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 08.244.055
+
+TÍTULO (AÇÃO): TÍTULO (AÇÃO):
 
 Reserva de Contingência 9999 Fortalecimento dos Serviços de Proteção Social Especial 2244
 
-5.8.99.99 101 120.000,00 3.3.50.41 101 60.000,00 4.4.50.41 101 60.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 120.000,00 3.3.50.41 101 60.000,00 4.4.50.41 101 60.000,00
 
 TOTAL 120.000,00 TOTAL 120.000,00
 
@@ -1717,17 +1731,17 @@ META: Aquisição de despesas de custeio e de material permanente destinados a A
 
 Justificativa: Atender a Associação Grupo de Visitas e Ações Voluntárias de Roraima - Pirilampospara melhoria de seu funcionamento concernente à realização de suas atividades finalísticas.
 
-AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
+LEI Nº 1.625/2022 que “Estima a Receita e fixa a Despesa do Estado para o exercício financeiro de 2022". AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 078
 
-Reserva de Contingência 39 Secretaria de Estado do Trabalho e Bem Estar Social 23
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado do Trabalho e Bem Estar Social 23.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 11.333.054
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado do Trabalho e Bem Estar Social 23 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado do Trabalho e Bem Estar Social 23.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 11.333.054
 
-Implementação da Qualificação Social e Profissional para Reserva de Contingência 9999 2348 o Trabalhador Formal e Informal
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Implementação da Qualificação Social e Profissional para Reserva de Contingência 9999 2348 o Trabalhador Formal e Informal
 
-5.8.99.99 101 200.000,00 3.3.40.41 101 200.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 200.000,00 3.3.40.41 101 200.000,00
 
 TOTAL 200.000,00 TOTAL 200.000,00
 
@@ -1741,13 +1755,13 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 Emenda Nº 079
 
-Reserva de Contingência 39 Secretaria de Estado da Cultura e Desporto 17
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundação Universidade Virtual de Roraima 17.202 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 12.122.010
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Cultura e Desporto 17 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundação Universidade Virtual de Roraima 17.202 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 12.122.010
 
-Reserva de Contingência 9999 Manutenção e Conservação de Bens Imóveis da UNIVIRR 4154
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Manutenção e Conservação de Bens Imóveis da UNIVIRR 4154
 
-5.8.99.99 101 200.000,00 3.3.90.39 101 200.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 200.000,00 3.3.90.39 101 200.000,00
 
 TOTAL 200.000,00 TOTAL 200.000,00
 
@@ -1755,17 +1769,17 @@ META: Reforma e manutenção de Unidade Acadêmica Levindo Inacio de Oliveira da
 
 Justificativa: Disponibilizar recursos objetivando a melhoria da infraestrutura física do prédio, e oferecer um tratamento adequado ao corpo discente, docente e demais servidores da Instituição de Ensino.
 
-AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
+LEI Nº 1.625/2022 que “Estima a Receita e fixa a Despesa do Estado para o exercício financeiro de 2022". AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 080
 
-Reserva de Contingência 39 Secretaria de Estado da Infra-Estrutura 21
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado da Infra-Estrutura 21.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 15.451.043
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Infra-Estrutura 21 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado da Infra-Estrutura 21.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 15.451.043
 
-Reserva de Contingência 9999 Obras de Infraestrutura Urbanística 3536
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Obras de Infraestrutura Urbanística 3536
 
-5.8.99.99 101 1.509.904,50 4.4.40.41 101 1.509.904,50
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 1.509.904,50 4.4.40.41 101 1.509.904,50
 
 TOTAL 1.509.904,50 TOTAL 1.509.904,50
 
@@ -1779,13 +1793,13 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 Emenda Nº 081
 
-Reserva de Contingência 39 Secretaria de Estado da Infra-Estrutura 21
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado da Infra-Estrutura 21.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 26.782.075
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Infra-Estrutura 21 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado da Infra-Estrutura 21.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 26.782.075
 
-Reserva de Contingência 9999 Manutenção de Obras de Artes Especiais 2227
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Manutenção de Obras de Artes Especiais 2227
 
-5.8.99.99 101 2.029.904,50 3.3.90.39 101 2.029.904,50
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 2.029.904,50 3.3.90.39 101 2.029.904,50
 
 TOTAL 2.029.904,50 TOTAL 2.029.904,50
 
@@ -1793,17 +1807,17 @@ META: Recuperação e manutenção de pontes em vicinais dos municípios de Rora
 
 Justificativa: Disponibilizar recursos objetivando a melhoria da trafegabilidade , bem como facilitar o escoamento da produção nos municípios do Estado de Roraima.
 
-AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
+LEI Nº 1.625/2022 que “Estima a Receita e fixa a Despesa do Estado para o exercício financeiro de 2022". AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 082
 
-Reserva de Contingência 39 Secretaria de Estado da Infra-Estrutura 21
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado da Infra-Estrutura 21.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 26.782.075
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Infra-Estrutura 21 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado da Infra-Estrutura 21.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 26.782.075
 
-Reserva de Contingência 9999 Manutenção de Rodovias Estaduais 2228
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Manutenção de Rodovias Estaduais 2228
 
-5.8.99.99 101 1.929.904,50 3.3.90.39 101 1.929.904,50
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 1.929.904,50 3.3.90.39 101 1.929.904,50
 
 TOTAL 1.929.904,50 TOTAL 1.929.904,50
 
@@ -1817,13 +1831,13 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 Emenda Nº 083
 
-Reserva de Contingência 39 Secretaria de Estado da Cultura 34
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado da Cultura 34.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 13.392.031
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Cultura 34 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado da Cultura 34.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 13.392.031
 
-Reserva de Contingência 9999 Fomento à Difusão Cultural 2425
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Fomento à Difusão Cultural 2425
 
-5.8.99.99 101 100.000,00 3.3.90.31 101 100.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 100.000,00 3.3.90.31 101 100.000,00
 
 TOTAL 100.000,00 TOTAL 100.000,00
 
@@ -1831,17 +1845,17 @@ META: Suplementar recursos para atender editais de seleção e premiação de pr
 
 Justificativa: Disponibilizar recursos objetivando fortalecer a promoção e a difusão cultural no Estado de Roraima.
 
-AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
+LEI Nº 1.625/2022 que “Estima a Receita e fixa a Despesa do Estado para o exercício financeiro de 2022". AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 084 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-Reserva de Contingência 39 Secretaria de Estado da Infra-Estrutura 21
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado da Infra-Estrutura 21.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 26.782.075
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Infra-Estrutura 21 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado da Infra-Estrutura 21.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 26.782.075
 
-Reserva de Contingência 9999 Manutenção de Estradas Vicinais 2226
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Manutenção de Estradas Vicinais 2226
 
-5.8.99.99 101 2.029.904,50 3.3.40.41 101 2.029.904,50
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 2.029.904,50 3.3.40.41 101 2.029.904,50
 
 TOTAL 2.029.904,50 TOTAL 2.029.904,50
 
@@ -1855,13 +1869,13 @@ AUTORIA: Dep. Ângela Águida
 
 Emenda Nº 085
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
 
-Reserva de Contingência 9999 Assistência Farmacêutica e Insumos Estratégicos 2251
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Assistência Farmacêutica e Insumos Estratégicos 2251
 
-5.8.99.99 101 450.000,00 3.3.40.41 101 450.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 450.000,00 3.3.40.41 101 450.000,00
 
 TOTAL 450.000,00 TOTAL 450.000,00
 
@@ -1869,17 +1883,17 @@ META: Aquisição de material de consumo médico-hospitalar para utilização na
 
 Justificativa: Suplementar recursos visando a melhoria da oferta dos serviços de saúde prestados à população do município de Pacaraima.
 
-AUTORIA: Dep. Ângela Águida
+LEI Nº 1.625/2022 que “Estima a Receita e fixa a Despesa do Estado para o exercício financeiro de 2022". AUTORIA: Dep. Ângela Águida
 
 Emenda Nº 086
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
 
-Reserva de Contingência 9999 Assistência Farmacêutica e Insumos Estratégicos 2251
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Assistência Farmacêutica e Insumos Estratégicos 2251
 
-5.8.99.99 101 450.000,00 3.3.40.41 101 450.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 450.000,00 3.3.40.41 101 450.000,00
 
 TOTAL 450.000,00 TOTAL 450.000,00
 
@@ -1893,13 +1907,13 @@ AUTORIA: Dep. Ângela Águida
 
 Emenda Nº 087
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
 
-Reserva de Contingência 9999 Assistência Farmacêutica e Insumos Estratégicos 2251
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Assistência Farmacêutica e Insumos Estratégicos 2251
 
-5.8.99.99 101 317.942,75 3.3.40.41 101 317.942,75
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 317.942,75 3.3.40.41 101 317.942,75
 
 TOTAL 317.942,75 TOTAL 317.942,75
 
@@ -1907,17 +1921,17 @@ META: Aquisição de material de consumo médico-hospitalar para utilização na
 
 Justificativa: Suplementar recursos visando a melhoria da oferta dos serviços de saúde prestados à população do município de Normandia
 
-AUTORIA: Dep. Ângela Águida
+LEI Nº 1.625/2022 que “Estima a Receita e fixa a Despesa do Estado para o exercício financeiro de 2022". AUTORIA: Dep. Ângela Águida
 
 Emenda Nº 088
 
-Reserva de Contingência 39 Secretaria de Estado do Trabalho e Bem-Estar Social 23
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Assistência Social 23.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 08.244.055
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado do Trabalho e Bem-Estar Social 23 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Assistência Social 23.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 08.244.055
 
-Reserva de Contingência 9999 Fortalecimento dos Serviços de Proteção Social Especial 2244
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Fortalecimento dos Serviços de Proteção Social Especial 2244
 
-5.8.99.99 101 200.000,00 3.3.40.41 101 200.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 200.000,00 3.3.40.41 101 200.000,00
 
 TOTAL 200.000,00 TOTAL 200.000,00
 
@@ -1931,13 +1945,13 @@ AUTORIA: Dep. Ângela Águida
 
 Emenda Nº 089
 
-Reserva de Contingência 39 Secretaria de Estado do Trabalho e Bem-Estar Social 23
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Assistência Social 23.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 08.244.055
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado do Trabalho e Bem-Estar Social 23 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Assistência Social 23.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 08.244.055
 
-Reserva de Contingência 9999 Fortalecimento dos Serviços de Proteção Social Especial 2244
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Fortalecimento dos Serviços de Proteção Social Especial 2244
 
-5.8.99.99 101 200.000,00 3.3.40.41 101 200.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 200.000,00 3.3.40.41 101 200.000,00
 
 TOTAL 200.000,00 TOTAL 200.000,00
 
@@ -1945,17 +1959,17 @@ META: Suplementar recursos para o "Programa Jovem Aprendiz" para atender joivens
 
 Justificativa: Destinar recursos objetivando garantir o desenvolvimento de Projeto destinado a atender jovens em situação de vulnerabilidade social.
 
-AUTORIA: Dep. Ângela Aguida
+LEI Nº 1.625/2022 que “Estima a Receita e fixa a Despesa do Estado para o exercício financeiro de 2022". AUTORIA: Dep. Ângela Aguida
 
 Emenda Nº 090
 
-Reserva de Contingência 39 Secretaria de Estado do Trabalho e Bem-Estar Social 23
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Assistência Social 23.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 08.244.055
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado do Trabalho e Bem-Estar Social 23 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Assistência Social 23.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 08.244.055
 
-Reserva de Contingência 9999 Fortalecimento dos Serviços de Proteção Social Especial 2244
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Fortalecimento dos Serviços de Proteção Social Especial 2244
 
-5.8.99.99 101 150.000,00 3.3.40.41 101 150.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 150.000,00 3.3.40.41 101 150.000,00
 
 TOTAL 150.000,00 TOTAL 150.000,00
 
@@ -1969,13 +1983,13 @@ AUTORIA: Dep. Ângela Águida
 
 Emenda Nº 091
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
 
-Reserva de Contingência 9999 Assistência Especializada em Saúde 2174
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Assistência Especializada em Saúde 2174
 
-5.8.99.99 101 200.000,00 3.3.90.39 101 200.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 200.000,00 3.3.90.39 101 200.000,00
 
 TOTAL 200.000,00 TOTAL 200.000,00
 
@@ -1983,17 +1997,17 @@ META: Contratação de profissional para atuar no Centro de Referência do Hospi
 
 Justificativa: Disponibilizar recursos visando contribuir com a oferta dos serviços de saúde prestados à população do Municipio de Rorainópolis.
 
-AUTORIA: Dep. Ângela Águida
+LEI Nº 1.625/2022 que “Estima a Receita e fixa a Despesa do Estado para o exercício financeiro de 2022". AUTORIA: Dep. Ângela Águida
 
 Emenda Nº 092
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601 FUNCIONAL / PROGRAMÁTICA: FUNCIONAL / PROGRAMÁTICA: 99.999.099 10.302.078
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601 FUNCIONAL / PROGRAMÁTICA: FUNCIONAL / PROGRAMÁTICA: 99.999.099 10.302.078
 
-Reserva de Contingência 9999 Assistência Farmacêutica e Insumos Estratégicos 2251
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Assistência Farmacêutica e Insumos Estratégicos 2251
 
-5.8.99.99 101 150.000,00 3.3.90.39 101 150.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 150.000,00 3.3.90.39 101 150.000,00
 
 TOTAL 150.000,00 TOTAL 150.000,00
 
@@ -2007,13 +2021,13 @@ AUTORIA: Dep. Ângela Aguida
 
 Emenda Nº 093
 
-Reserva de Contingência 39 Secretaria de Estado do Índio 27
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado do Índio 27.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 14.423.087
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado do Índio 27 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado do Índio 27.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 14.423.087
 
-Articulação de Programas Sociais e Ambientais aos Povos Reserva de Contingência 9999 2237 Indígenas
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Articulação de Programas Sociais e Ambientais aos Povos Reserva de Contingência 9999 2237 Indígenas
 
-5.8.99.99 101 117.942,75 3.3.40.41 101 117.942,75
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 117.942,75 3.3.40.41 101 117.942,75
 
 TOTAL 117.942,75 TOTAL 117.942,75
 
@@ -2025,13 +2039,13 @@ LEI Nº 1.625/2021 que “Estima a Receita e fixa a Despesa do Estado para o exe
 
 Emenda Nº 094
 
-Reserva de Contingência 39 Secretaria de Estado do Trabalho e Bem-Estar Social 23
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Assistência Social 23.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 08.244.055
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado do Trabalho e Bem-Estar Social 23 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Assistência Social 23.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 08.244.055
 
-Reserva de Contingência 9999 Fortalecimento dos Serviços de Proteção Social Especial 2244
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Fortalecimento dos Serviços de Proteção Social Especial 2244
 
-5.8.99.99 101 200.000,00 3.3.40.41 101 200.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 200.000,00 3.3.40.41 101 200.000,00
 
 TOTAL 200.000,00 TOTAL 200.000,00
 
@@ -2045,13 +2059,13 @@ AUTORIA: Dep. Aurelina Medeiros
 
 Emenda Nº 095
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
 
-Reserva de Contingência 9999 Serviços Complementares Credenciados pelo SUS 2435
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Serviços Complementares Credenciados pelo SUS 2435
 
-5.8.99.99 101 1.000.000,00 3.3.90.39 101 1.000.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 1.000.000,00 3.3.90.39 101 1.000.000,00
 
 TOTAL 1.000.000,00 TOTAL 1.000.000,00
 
@@ -2059,17 +2073,17 @@ META: Contratação de empresa para realização de serviço de exames especiali
 
 Justificativa: Disponibilizar recursos visando contribuir com a oferta dos serviços de saúde prestados à população do Estado de Roraima.
 
-AUTORIA: Dep. Aurelina Medeiros
+LEI Nº 1.625/2022 que “Estima a Receita e fixa a Despesa do Estado para o exercício financeiro de 2022". AUTORIA: Dep. Aurelina Medeiros
 
 Emenda Nº 096
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
 
-Reserva de Contingência 9999 Aparelhamento de Unidades de Saúde 3298
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Aparelhamento de Unidades de Saúde 3298
 
-5.8.99.99 101 217.942,75 4.4.90.52 101 217.942,75
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 217.942,75 4.4.90.52 101 217.942,75
 
 TOTAL 217.942,75 TOTAL 217.942,75
 
@@ -2083,13 +2097,13 @@ AUTORIA: Dep. Aurelina Medeiros
 
 Emenda Nº 097
 
-Reserva de Contingência 39 Secretaria de Estado da Agricultura, Pecuária e Abastecimento 18
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado da Agricultura, Pecuária e Abastecimento 18.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 20.606.058
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Agricultura, Pecuária e Abastecimento 18 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado da Agricultura, Pecuária e Abastecimento 18.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 20.606.058
 
-Fortalecimento das Unidades de Assistência Técnica e Reserva de Contingência 9999 3387 Extensão Rural
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Fortalecimento das Unidades de Assistência Técnica e Reserva de Contingência 9999 3387 Extensão Rural
 
-5.8.99.99 101 217.942,75 4.4.90.52 101 217.942,75
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 217.942,75 4.4.90.52 101 217.942,75
 
 TOTAL 217.942,75 TOTAL 217.942,75
 
@@ -2097,17 +2111,17 @@ META: Aquisição de equipamentos para o fortalecimento da Assistência Técnica
 
 Justificativa: Disponibilizar recursos objetivando dotar as atividades voltadas à assistência técnica aos produtores, de adequada para o contribui para a elevação da produção, produtividade, e qualidade de produtos e serviços rurais nos municipios do Estado de Roraima.
 
-AUTORIA: Dep. Aurelina Medeiros
+LEI Nº 1.625/2022 que “Estima a Receita e fixa a Despesa do Estado para o exercício financeiro de 2022". AUTORIA: Dep. Aurelina Medeiros
 
 Emenda Nº 098
 
-Reserva de Contingência 39 Secretaria de Estado do índio 27
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado do índio 27.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 20.423.087
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado do índio 27 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado do índio 27.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 20.423.087
 
-Fomento as Atividades Produtivas Auto Sustentáveis em Reserva de Contingência 9999 2235 Terras Indígenas
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Fomento as Atividades Produtivas Auto Sustentáveis em Reserva de Contingência 9999 2235 Terras Indígenas
 
-5.8.99.99 101 200.000,00 4.4.90.51 101 200.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 200.000,00 4.4.90.51 101 200.000,00
 
 TOTAL 200.000,00 TOTAL 200.000,00
 
@@ -2121,13 +2135,13 @@ AUTORIA: Dep. Aurelina Medeiros
 
 Emenda Nº 099
 
-Reserva de Contingência 39 Secretaria de Estado da Infra-Estrutura 21
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado da Infra-Estrutura 21.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 15.451.043
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Infra-Estrutura 21 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado da Infra-Estrutura 21.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 15.451.043
 
-Reserva de Contingência 9999 Obras de Infraestrutura Urbanística 3536
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Obras de Infraestrutura Urbanística 3536
 
-5.8.99.99 101 800.000,00 3.3.90.39 101 800.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 800.000,00 3.3.90.39 101 800.000,00
 
 TOTAL 800.000,00 TOTAL 800.000,00
 
@@ -2135,17 +2149,17 @@ META: Contratação de empresa especializada em serviços de limpeza, remoção 
 
 Justificativa: Garantir recursos objetivando melhor qualidade de vida aos moradores dos município, com serviços de infraestrutura urbana adequada.
 
-AUTORIA: Dep. Betânia Almeida
+LEI Nº 1.625/2022 que “Estima a Receita e fixa a Despesa do Estado para o exercício financeiro de 2022". AUTORIA: Dep. Betânia Almeida
 
 Emenda Nº 100
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.122.010
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.122.010
 
-Reserva de Contingência 9999 Ações de Informática da SESAU 4517
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Ações de Informática da SESAU 4517
 
-5.8.99.99 101 1.217.942,75 3.3.90.40 101 1.217.942,75
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 1.217.942,75 3.3.90.40 101 1.217.942,75
 
 TOTAL 1.217.942,75 TOTAL 1.217.942,75
 
@@ -2159,13 +2173,13 @@ AUTORIA: Dep. Betânia Almeida
 
 Emenda Nº 101
 
-Reserva de Contingência 39 Secretaria de Estado da Infra-estrutura 21
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado da Infra-estrutura 20.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 26.782.075
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Infra-estrutura 21 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado da Infra-estrutura 20.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 26.782.075
 
-Reserva de Contingência 9999 Manutenção de Estradas Vicinais 2226
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Manutenção de Estradas Vicinais 2226
 
-5.8.99.99 101 1.217.942,75 3.3.90.39 101 1.217.942,75
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 1.217.942,75 3.3.90.39 101 1.217.942,75
 
 TOTAL 1.217.942,75 TOTAL 1.217.942,75
 
@@ -2173,17 +2187,17 @@ META: Recuperação e Manutenção de estradas vicinais no município de Bonfim.
 
 Justificativa: Disponibilizar recursos objetivando a melhoria da trafegabilidade, bem como facilitar o escoamento da produção nos municípios do Estado de Roraima.
 
-AUTORIA: Dep. Catarina Guerra
+LEI Nº 1.625/2022 que “Estima a Receita e fixa a Despesa do Estado para o exercício financeiro de 2022". AUTORIA: Dep. Catarina Guerra
 
 Emenda Nº 102
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
 
-Reserva de Contingência 9999 Aparelhamento de Unidades de Saúde 3298
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Aparelhamento de Unidades de Saúde 3298
 
-5.8.99.99 101 1.217.942,75 4.4.90.52 101 1.217.942,75
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 1.217.942,75 4.4.90.52 101 1.217.942,75
 
 TOTAL 1.217.942,75 TOTAL 1.217.942,75
 
@@ -2197,13 +2211,13 @@ AUTORIA: Dep. Catarina Guerra
 
 Emenda Nº 103
 
-Reserva de Contingência 39 Secretaria de Estado da Infra-Estrutura 21
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado da Infra-Estrutura 21.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 25.752.048
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Infra-Estrutura 21 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado da Infra-Estrutura 21.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 25.752.048
 
-Elaboração, Execução e Gestão de Projetos de Infra- Reserva de Contingência 9999 3450 Estrutura em Energia Elétrica
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Elaboração, Execução e Gestão de Projetos de Infra- Reserva de Contingência 9999 3450 Estrutura em Energia Elétrica
 
-5.8.99.99 101 1.217.942,75 3.3.90.39 101 1.217.942,75
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 1.217.942,75 3.3.90.39 101 1.217.942,75
 
 TOTAL 1.217.942,75 TOTAL 1.217.942,75
 
@@ -2211,17 +2225,17 @@ META: Suplementação de dotação destinada a contratação de serviços de eng
 
 Justificativa: Melhorar as condições do sistema de iluminação das via públicas, beneficiando a população dos municípios de Roraima.
 
-AUTORIA: Dep. Chico Mozart
+LEI Nº 1.625/2022 que “Estima a Receita e fixa a Despesa do Estado para o exercício financeiro de 2022". AUTORIA: Dep. Chico Mozart
 
 Emenda Nº 104
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
 
-Reserva de Contingência 9999 Reforma de Unidades de Saúde 2370
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Reforma de Unidades de Saúde 2370
 
-5.8.99.99 101 405.000,00 3.3.40.41 101 405.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 405.000,00 3.3.40.41 101 405.000,00
 
 TOTAL 405.000,00 TOTAL 405.000,00
 
@@ -2235,13 +2249,13 @@ AUTORIA: Dep. Chico Mozart
 
 Emenda Nº 105
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
 
-Reserva de Contingência 9999 Reforma de Unidades de Saúde 2370
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Reforma de Unidades de Saúde 2370
 
-5.8.99.99 101 405.000,00 3.3.40.41 101 405.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 405.000,00 3.3.40.41 101 405.000,00
 
 TOTAL 405.000,00 TOTAL 405.000,00
 
@@ -2249,17 +2263,17 @@ META: Reforma da Unidade Básica de Saúde do município do Cantá.
 
 Justificativa: Disponibilizar recursos objetivando a melhoria das condições físicas da Unidade de Saúde, visando contribuir com a oferta dos serviços de saúde prestados à população do município do Cantá.
 
-AUTORIA: Dep. Chico Mozart
+LEI Nº 1.625/2022 que “Estima a Receita e fixa a Despesa do Estado para o exercício financeiro de 2022". AUTORIA: Dep. Chico Mozart
 
 Emenda Nº 106
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
 
-Reserva de Contingência 9999 Reforma de Unidades de Saúde 2370
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Reforma de Unidades de Saúde 2370
 
-5.8.99.99 101 407.942,75 3.3.40.41 101 407.942,75
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 407.942,75 3.3.40.41 101 407.942,75
 
 TOTAL 407.942,75 TOTAL 407.942,75
 
@@ -2273,13 +2287,13 @@ AUTORIA: Dep. Chico Mozart
 
 Emenda Nº 107
 
-Reserva de Contingência 39 Secretaria de Estado da Educação e Desporto 17
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Universidade Estadual de Roraima 17.201 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 12.364.067
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Educação e Desporto 17 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Universidade Estadual de Roraima 17.201 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 12.364.067
 
-Reserva de Contingência 9999 Desenvolvimento do Ensino Superior 2314
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Desenvolvimento do Ensino Superior 2314
 
-5.8.99.99 101 400.000,00 3.3.90.39 101 400.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 400.000,00 3.3.90.39 101 400.000,00
 
 TOTAL 400.000,00 TOTAL 400.000,00
 
@@ -2287,17 +2301,17 @@ META: Despesas com locação de imóveis para atender as necessidades da Univers
 
 Justificativa: Disponibilizar recursos objetivando melhorar o atendimento da Unidade Educacional e oferecer maior conforto ao corpo docente, discente e demais servidores da Universidade.
 
-AUTORIA: Dep. Chico Mozart
+LEI Nº 1.625/2022 que “Estima a Receita e fixa a Despesa do Estado para o exercício financeiro de 2022". AUTORIA: Dep. Chico Mozart
 
 Emenda Nº 108
 
-Reserva de Contingência 39 Secretaria de Estado da Educação e Desporto 17
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Universidade Estadual de Roraima 17.201 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 12.364.067
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Educação e Desporto 17 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Universidade Estadual de Roraima 17.201 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 12.364.067
 
-Aparelhamento das Unidades Educacionais da Educação Reserva de Contingência 9999 3396 Superior
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Aparelhamento das Unidades Educacionais da Educação Reserva de Contingência 9999 3396 Superior
 
-5.8.99.99 101 600.000,00 4.4.90.52 101 600.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 600.000,00 4.4.90.52 101 600.000,00
 
 TOTAL 600.000,00 TOTAL 600.000,00
 
@@ -2311,13 +2325,13 @@ AUTORIA: Dep. Chico Mozart
 
 Emenda Nº 109
 
-Reserva de Contingência 39 Secretaria de Estado do Índio 27
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado do Índio 27.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 20.423.087
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado do Índio 27 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado do Índio 27.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 20.423.087
 
-Fomento as Atividades Produtivas Auto Sustentáveis em Reserva de Contingência 9999 2235 Terras Indígenas
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Fomento as Atividades Produtivas Auto Sustentáveis em Reserva de Contingência 9999 2235 Terras Indígenas
 
-5.8.99.99 101 100.000,00 4.4.90.51 101 100.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 100.000,00 4.4.90.51 101 100.000,00
 
 TOTAL 100.000,00 TOTAL 100.000,00
 
@@ -2325,17 +2339,17 @@ META: Suplementação de recursos para a construção de salão de eventos, uma 
 
 Justificativa: Disponibilizar recursos objetivando oferecer infraestrutura física adequada para a recepção às famílias indígenas para utilização de armazenamento e logística de produtos, com espaço para acomodações das famílias e a comercialização de produtos da comunidade, tais como: artesanato, farinha, feijão, milho, macaxeira e outros.
 
-AUTORIA: Dep. Chico Mozart
+LEI Nº 1.625/2022 que “Estima a Receita e fixa a Despesa do Estado para o exercício financeiro de 2022". AUTORIA: Dep. Chico Mozart
 
 Emenda Nº 110
 
-Reserva de Contingência 39 Secretaria de Estado do Índio 27
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado do Índio 27.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 20.423.087
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado do Índio 27 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado do Índio 27.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 20.423.087
 
-Fomento as Atividades Produtivas Auto Sustentáveis em Reserva de Contingência 9999 2235 Terras Indígenas
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Fomento as Atividades Produtivas Auto Sustentáveis em Reserva de Contingência 9999 2235 Terras Indígenas
 
-5.8.99.99 101 117.942,75 3.3.90.39 101 117.942,75
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 117.942,75 3.3.90.39 101 117.942,75
 
 TOTAL 117.942,75 TOTAL 117.942,75
 
@@ -2349,13 +2363,13 @@ AUTORIA: Dep. Coronel Chagas
 
 Emenda Nº 111
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.845.079
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.845.079
 
-Reserva de Contingência 9999 Aparelhamento de Unidades de Saúde 2499
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Aparelhamento de Unidades de Saúde 2499
 
-5.8.99.99 101 1.217.942,75 4.4.40.41 101 1.217.942,75
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 1.217.942,75 4.4.40.41 101 1.217.942,75
 
 TOTAL 1.217.942,75 TOTAL 1.217.942,75
 
@@ -2363,17 +2377,17 @@ META: Suplementação de dotação destinada a aquisição de equipamentos médi
 
 Justificativa: Disponibilizar recursos objetivando dotar as Unidades de Saúde do município de Bonfim de melhores condições de atender a demanda dos moradores que necessitem de atendimento na área de saúde, Emenda Parlamentar Impositiva Individual com execução na modalidade de transferência especial de acordo com o previsto no art. 113-A, I da Constituição Estadual (Emenda Constitucional nº 071/2020).
 
-AUTORIA: Dep. Coronel Chagas
+LEI Nº 1.625/2022 que “Estima a Receita e fixa a Despesa do Estado para o exercício financeiro de 2022". AUTORIA: Dep. Coronel Chagas
 
 Emenda Nº 112
 
-Reserva de Contingência 39 Secretaria de Estado da Justiça e Cidadania 26
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado da Justiça e Cidadania 26.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 14.422.062
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Justiça e Cidadania 26 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado da Justiça e Cidadania 26.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 14.422.062
 
-Reserva de Contingência 9999 Defesa dos Interesses do Consumidor 2243
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Defesa dos Interesses do Consumidor 2243
 
-5.8.99.99 101 150.000,00 4.4.90.52 101 150.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 150.000,00 4.4.90.52 101 150.000,00
 
 TOTAL 150.000,00 TOTAL 150.000,00
 
@@ -2387,13 +2401,13 @@ AUTORIA: Dep. Coronel Chagas
 
 Emenda Nº 113
 
-Reserva de Contingência 39 Secretaria de Estado da Fazenda 22
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Operações Especiais 22.102 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 28.845.061
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Fazenda 22 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Operações Especiais 22.102 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 28.845.061
 
-Recursos de Transferências Especiais por Emenda Reserva de Contingência 9999 2495 Parlamentar
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Recursos de Transferências Especiais por Emenda Reserva de Contingência 9999 2495 Parlamentar
 
-5.8.99.99 101 400.000,00 4.4.40.41 101 400.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 400.000,00 4.4.40.41 101 400.000,00
 
 TOTAL 400.000,00 TOTAL 400.000,00
 
@@ -2401,17 +2415,17 @@ META: Construção de Casa de Apoio na Comunidade do Flexal no município de Uir
 
 Justificativa: Disponibilizar recursos objetivando oferecer espaço físico adequado para atender as famílias indígena do município de Uiramutã, Emenda Parlamentar Impositiva Individual com execução na modalidade de transferência especial de acordo com o previsto no art. 113-A, I da Constituição Estadual (Emenda Constitucional nº 071/2020).
 
-AUTORIA: Dep. Coronel Chagas
+LEI Nº 1.625/2022 que “Estima a Receita e fixa a Despesa do Estado para o exercício financeiro de 2022". AUTORIA: Dep. Coronel Chagas
 
 Emenda Nº 114
 
-Reserva de Contingência 39 Secretaria de Estado da Fazenda 22
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Operações Especiais 22.102 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 28.845.061
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Fazenda 22 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Operações Especiais 22.102 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 28.845.061
 
-Recursos de Transferências Especiais por Emenda Reserva de Contingência 9999 2495 Parlamentar
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Recursos de Transferências Especiais por Emenda Reserva de Contingência 9999 2495 Parlamentar
 
-5.8.99.99 101 400.000,00 4.4.40.41 101 400.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 400.000,00 4.4.40.41 101 400.000,00
 
 TOTAL 400.000,00 TOTAL 400.000,00
 
@@ -2425,13 +2439,13 @@ AUTORIA: Dep. Coronel Chagas
 
 Emenda Nº 115
 
-Reserva de Contingência 39 Secretaria de Estado da Fazenda 22
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Operações Especiais 22.102 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 28.845.061
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Fazenda 22 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Operações Especiais 22.102 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 28.845.061
 
-Recursos de Transferências Especiais por Emenda Reserva de Contingência 9999 2495 Parlamentar
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Recursos de Transferências Especiais por Emenda Reserva de Contingência 9999 2495 Parlamentar
 
-5.8.99.99 101 267.942,75 4.4.40.41 101 267.942,75
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 267.942,75 4.4.40.41 101 267.942,75
 
 TOTAL 267.942,75 TOTAL 267.942,75
 
@@ -2439,17 +2453,17 @@ META: Construção de pontes no Município de Bonfim.
 
 Justificativa: Disponibilizar recursos objetivando melhorar a trafegabilidade dos moradores da região, bem como facilitar o escoamento da produção, Emenda Parlamentar Impositiva Individual com execução na modalidade de transferência especial de acordo com o previsto no art. 113-A, I da Constituição Estadual (Emenda Constitucional nº 071/2020).
 
-AUTORIA: Dep. Dhiego Coelho
+LEI Nº 1.625/2022 que “Estima a Receita e fixa a Despesa do Estado para o exercício financeiro de 2022". AUTORIA: Dep. Dhiego Coelho
 
 Emenda Nº 116
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
 
-Reserva de Contingência 9999 Reforma de Unidades de Saúde 2370
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Reforma de Unidades de Saúde 2370
 
-5.8.99.99 101 1.217.942,75 3.3.40.41 101 1.217.942,75
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 1.217.942,75 3.3.40.41 101 1.217.942,75
 
 TOTAL 1.217.942,75 TOTAL 1.217.942,75
 
@@ -2463,13 +2477,13 @@ AUTORIA: Dep. Dhiego Coelho
 
 Emenda Nº 117
 
-Reserva de Contingência 39 Secretaria de Estado da Fazenda 22
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Operações Especiais 22.102 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 28.845.061
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Fazenda 22 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Operações Especiais 22.102 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 28.845.061
 
-Recursos de Transferências Especiais por Emenda Reserva de Contingência 9999 2495 Parlamentar
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Recursos de Transferências Especiais por Emenda Reserva de Contingência 9999 2495 Parlamentar
 
-5.8.99.99 101 1.217.942,75 4.4.40.41 101 1.217.942,75
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 1.217.942,75 4.4.40.41 101 1.217.942,75
 
 TOTAL 1.217.942,75 TOTAL 1.217.942,75
 
@@ -2479,17 +2493,17 @@ Justificativa: Disponibilizar recursos objetivando a melhoria da infraestrutura 
 
 Emenda Parlamentar Impositiva Individual com execução na modalidade de transferência especial de acordo com o previsto no art. 113-A,I da Constituição Estadual (Emenda Constitucional nº 071/2020).
 
-AUTORIA: Dep. Eder Lourinho
+LEI Nº 1.625/2022 que “Estima a Receita e fixa a Despesa do Estado para o exercício financeiro de 2022". AUTORIA: Dep. Eder Lourinho
 
 Emenda Nº 118
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
 
-Reserva de Contingência 9999 Reforma de Unidades de Saúde 2370
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Reforma de Unidades de Saúde 2370
 
-5.8.99.99 101 300.000,00 3.3.40.41 101 300.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 300.000,00 3.3.40.41 101 300.000,00
 
 TOTAL 300.000,00 TOTAL 300.000,00
 
@@ -2503,13 +2517,13 @@ AUTORIA: Dep. Eder Lourinho
 
 Emenda Nº 119
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
 
-Reserva de Contingência 9999 Reforma de Unidades de Saúde 2370
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Reforma de Unidades de Saúde 2370
 
-5.8.99.99 101 300.000,00 3.3.40.41 101 300.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 300.000,00 3.3.40.41 101 300.000,00
 
 TOTAL 300.000,00 TOTAL 300.000,00
 
@@ -2517,17 +2531,17 @@ META: Reforma de Unidade de Saúde Básica do município de São Luiz do Anauá.
 
 Justificativa: Disponibilizar recursos objetivando a melhoria dos serviços de saúde do município de São Luiz do Anauá..
 
-AUTORIA: Dep. Eder Lourinho
+LEI Nº 1.625/2022 que “Estima a Receita e fixa a Despesa do Estado para o exercício financeiro de 2022". AUTORIA: Dep. Eder Lourinho
 
 Emenda Nº 120
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
 
-Reserva de Contingência 9999 Aparelhamento de Unidades de Saúde 3298
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Aparelhamento de Unidades de Saúde 3298
 
-5.8.99.99 101 200.000,00 4.4.40.41 101 200.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 200.000,00 4.4.40.41 101 200.000,00
 
 TOTAL 200.000,00 TOTAL 200.000,00
 
@@ -2541,13 +2555,13 @@ AUTORIA: Dep. Eder Lourinho
 
 Emenda Nº 121
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
 
-Reserva de Contingência 9999 Reforma de Unidades de Saúde 2370
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Reforma de Unidades de Saúde 2370
 
-5.8.99.99 101 300.000,00 3.3.40.41 101 300.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 300.000,00 3.3.40.41 101 300.000,00
 
 TOTAL 300.000,00 TOTAL 300.000,00
 
@@ -2555,17 +2569,17 @@ META: Reforma de Unidade de Saúde Básica da Vila do Equador, município de Ror
 
 Justificativa: Disponibilizar recursos objetivando a melhoria dos serviços de saúde do município de Rorainópolis.
 
-AUTORIA: Dep. Eder Lourinho
+LEI Nº 1.625/2022 que “Estima a Receita e fixa a Despesa do Estado para o exercício financeiro de 2022". AUTORIA: Dep. Eder Lourinho
 
 Emenda Nº 122
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
 
-Reserva de Contingência 9999 Aparelhamento de Unidades de Saúde 3298
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Aparelhamento de Unidades de Saúde 3298
 
-5.8.99.99 101 117.942,75 4.4.40.41 101 117.942,75
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 117.942,75 4.4.40.41 101 117.942,75
 
 TOTAL 117.942,75 TOTAL 117.942,75
 
@@ -2579,13 +2593,13 @@ AUTORIA: Dep. Eder Lourinho
 
 Emenda Nº 123
 
-Reserva de Contingência 39 Secretaria de Estado da Educação e Desporto 17
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado da Educação e Desporto 17.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 27.812.030
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Educação e Desporto 17 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado da Educação e Desporto 17.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 27.812.030
 
-Reserva de Contingência 9999 Reforma de Unidades Desportivas 2363
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Reforma de Unidades Desportivas 2363
 
-5.8.99.99 101 600.000,00 3.3.40.41 101 600.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 600.000,00 3.3.40.41 101 600.000,00
 
 TOTAL 600.000,00 TOTAL 600.000,00
 
@@ -2593,17 +2607,17 @@ META: Revitalização da Quadra Poliesportiva do município do Cantá.
 
 Justificativa: Disponibilizar recursos objetivando oferecer infraestrutura física adequada para as atividades de esporte, lazer e cultura para a comunidade do município de Cantá.
 
-AUTORIA: Dep. Eder Lourinho
+LEI Nº 1.625/2022 que “Estima a Receita e fixa a Despesa do Estado para o exercício financeiro de 2022". AUTORIA: Dep. Eder Lourinho
 
 Emenda Nº 124
 
-Reserva de Contingência 39 Secretaria de Estado da Cultura 34
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado da Cultura 34.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 13.392.031
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Cultura 34 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado da Cultura 34.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 13.392.031
 
-Reserva de Contingência 9999 Fomento à Difusão Cultural 2425
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Fomento à Difusão Cultural 2425
 
-5.8.99.99 101 307.942,75 4.4.50.41 101 307.942,75
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 307.942,75 4.4.50.41 101 307.942,75
 
 TOTAL 307.942,75 TOTAL 307.942,75
 
@@ -2617,13 +2631,13 @@ AUTORIA: Dep. Eder Lourinho
 
 Emenda Nº 125 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-Reserva de Contingência 39 Secretaria de Estado da Cultura 34
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado da Cultura 34.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 13.392.031
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Cultura 34 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado da Cultura 34.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 13.392.031
 
-Reserva de Contingência 9999 Fomento à Difusão Cultural 2425
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Fomento à Difusão Cultural 2425
 
-5.8.99.99 101 310.000,00 4.4.50.41 101 310.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 310.000,00 4.4.50.41 101 310.000,00
 
 TOTAL 310.000,00 TOTAL 310.000,00
 
@@ -2631,17 +2645,17 @@ META: Aquisição de Kit para Banda de Música ( som com caixas ativas line ou t
 
 Justificativa: Disponibilizar recursos objetivando dar suporte às atividades culturais do Lions Clube de Boa Vista-RR.
 
-AUTORIA: Dep. Evangelista Siqueira
+LEI Nº 1.625/2022 que “Estima a Receita e fixa a Despesa do Estado para o exercício financeiro de 2022". AUTORIA: Dep. Evangelista Siqueira
 
 Emenda Nº 126
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
 
-Reserva de Contingência 9999 Assistência Farmacêutica e Insumos Estratégicos 2251
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Assistência Farmacêutica e Insumos Estratégicos 2251
 
-5.8.99.99 101 1.217.942,75 3.3.40.41 101 1.217.942,75
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 1.217.942,75 3.3.40.41 101 1.217.942,75
 
 TOTAL 1.217.942,75 TOTAL 1.217.942,75
 
@@ -2655,13 +2669,13 @@ AUTORIA: Dep. Evangelista Siqueira
 
 Emenda Nº 127
 
-Reserva de Contingência 39 Secretaria de Estado da Fazenda 22
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Operações Especiais 22.102 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 28.845.061
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Fazenda 22 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Operações Especiais 22.102 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 28.845.061
 
-Reserva de Contingência 9999 Recursos de Transferências Especiais por Emenda Parlamentar 2495
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Recursos de Transferências Especiais por Emenda Parlamentar 2495
 
-5.8.99.99 101 1.217.942,75 4.4.40.41 101 1.217.942,75
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 1.217.942,75 4.4.40.41 101 1.217.942,75
 
 TOTAL 1.217.942,75 TOTAL 1.217.942,75
 
@@ -2671,17 +2685,17 @@ Justificativa: Disponibilizar recursos objetivando a melhoria da infraestrutura 
 
 Emenda Parlamentar Impositiva Individual com execução na modalidade de transferência especial de acordo com o previsto no art. 113-A, I da Constituição Estadual (Emenda Constitucional nº 071/2020).
 
-AUTORIA: Dep. Gabriel Picanço
+LEI Nº 1.625/2022 que “Estima a Receita e fixa a Despesa do Estado para o exercício financeiro de 2022". AUTORIA: Dep. Gabriel Picanço
 
 Emenda Nº 128
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
 
-Reserva de Contingência 9999 Construção de Unidades de Saúde 3299
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Construção de Unidades de Saúde 3299
 
-5.8.99.99 101 1.000.000,00 4.4.90.51 101 1.000.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 1.000.000,00 4.4.90.51 101 1.000.000,00
 
 TOTAL 1.000.000,00 TOTAL 1.000.000,00
 
@@ -2695,13 +2709,13 @@ AUTORIA: Dep. Gabriel Picanço
 
 Emenda Nº 129
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
 
-Reserva de Contingência 9999 Reforma de Unidades de Saúde 2370
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Reforma de Unidades de Saúde 2370
 
-5.8.99.99 101 217.942,75 3.3.40.41 101 217.942,75
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 217.942,75 3.3.40.41 101 217.942,75
 
 TOTAL 217.942,75 TOTAL 217.942,75
 
@@ -2709,17 +2723,17 @@ META: Reforma de Unidades de Saúde Municipal no município de Cantá.
 
 Justificativa: Disponibilizar recursos objetivando a melhoria da infraestrutura física das Unidades de Saúde do município de Cantá.
 
-AUTORIA: Dep. Gabriel Picanço
+LEI Nº 1.625/2022 que “Estima a Receita e fixa a Despesa do Estado para o exercício financeiro de 2022". AUTORIA: Dep. Gabriel Picanço
 
 Emenda Nº 130
 
-Reserva de Contingência 39 Secretaria de Estado da Fazenda 22
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Operações Especiais 22.102 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 28.845.061
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Fazenda 22 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Operações Especiais 22.102 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 28.845.061
 
-Recursos de Transferências Especiais por Emenda Reserva de Contingência 9999 2495 Parlamentar
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Recursos de Transferências Especiais por Emenda Reserva de Contingência 9999 2495 Parlamentar
 
-5.8.99.99 101 1.000.000,00 4.4.40.41 101 1.000.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 1.000.000,00 4.4.40.41 101 1.000.000,00
 
 TOTAL 1.000.000,00 TOTAL 1.000.000,00
 
@@ -2733,13 +2747,13 @@ AUTORIA: Dep. Gabriel Picanço
 
 Emenda Nº 131
 
-Reserva de Contingência 39 Secretaria de Estado de Infra-Estrutura 21
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado de Infra-Estrutura 21.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 26.782.075
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado de Infra-Estrutura 21 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado de Infra-Estrutura 21.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 26.782.075
 
-Reserva de Contingência 9999 Manutenção de Obras de Artes Especiais 2227
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Manutenção de Obras de Artes Especiais 2227
 
-5.8.99.99 101 217.942,75 3.3.90.39 101 217.942,75
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 217.942,75 3.3.90.39 101 217.942,75
 
 TOTAL 217.942,75 TOTAL 217.942,75
 
@@ -2747,17 +2761,17 @@ META: Recuperação e manutenção de pontes nas vicinais dos municípios do Est
 
 Justificativa: Disponibilizar recursos objetivando melhorar a trafegabilidade dos moradores da região, bem como facilitar o escoamento da produção.
 
-AUTORIA: Dep. Jalser Renier
+LEI Nº 1.625/2022 que “Estima a Receita e fixa a Despesa do Estado para o exercício financeiro de 2022". AUTORIA: Dep. Jalser Renier
 
 Emenda Nº 132
 
-Reserva de Contingência 39 Secretaria de Estado da Fazenda 22
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Operações Especiais 22.102 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 28.845.061
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Fazenda 22 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Operações Especiais 22.102 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 28.845.061
 
-Recursos de Transferências Especiais por Emenda Reserva de Contingência 9999 2495 Parlamentar
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Recursos de Transferências Especiais por Emenda Reserva de Contingência 9999 2495 Parlamentar
 
-5.8.99.99 101 1.217.942,75 4.4.40.41 101 1.217.942,75
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 1.217.942,75 4.4.40.41 101 1.217.942,75
 
 TOTAL 1.217.942,75 TOTAL 1.217.942,75
 
@@ -2771,13 +2785,13 @@ AUTORIA: Dep. Jalser Renier
 
 Emenda Nº 133
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
 
-Reserva de Contingência 9999 Assistência Farmacêutica e Insumos Estratégicos 2251
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Assistência Farmacêutica e Insumos Estratégicos 2251
 
-5.8.99.99 101 1.217.942,75 3.3.40.41 101 1.217.942,75
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 1.217.942,75 3.3.40.41 101 1.217.942,75
 
 TOTAL 1.217.942,75 TOTAL 1.217.942,75
 
@@ -2785,17 +2799,17 @@ META: Suplementação de dotação destinada a aquisição de insumos hospitalar
 
 Justificativa: Suplementar recursos visando a melhoria da oferta dos serviços de saúde prestados à população do município de Iracema .
 
-AUTORIA: Dep. Jânio Xingu
+LEI Nº 1.625/2022 que “Estima a Receita e fixa a Despesa do Estado para o exercício financeiro de 2022". AUTORIA: Dep. Jânio Xingu
 
 Emenda Nº 134
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
 
-Reserva de Contingência 9999 Construção de Unidades de Saúde 3299
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Construção de Unidades de Saúde 3299
 
-5.8.99.99 101 250.000,00 4.4.40.41 101 250.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 250.000,00 4.4.40.41 101 250.000,00
 
 TOTAL 250.000,00 TOTAL 250.000,00
 
@@ -2809,13 +2823,13 @@ AUTORIA: Dep. Jânio Xingu
 
 Emenda Nº 135
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
 
-Reserva de Contingência 9999 Reforma de Unidades de Saúde 2370
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Reforma de Unidades de Saúde 2370
 
-5.8.99.99 101 400.000,00 3.3.40.41 101 400.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 400.000,00 3.3.40.41 101 400.000,00
 
 TOTAL 400.000,00 TOTAL 400.000,00
 
@@ -2823,17 +2837,17 @@ META: Reforma de Posto de Saúde Municipal na sede do município de Uiramutã.
 
 Justificativa: Disponibilizar recursos objetivando a melhoria dos serviços de saúde prestados à população do município de Uiramutã.
 
-AUTORIA: Dep. Jânio Xingu
+LEI Nº 1.625/2022 que “Estima a Receita e fixa a Despesa do Estado para o exercício financeiro de 2022". AUTORIA: Dep. Jânio Xingu
 
 Emenda Nº 136
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
 
-Reserva de Contingência 9999 Reforma de Unidades de Saúde 2370
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Reforma de Unidades de Saúde 2370
 
-5.8.99.99 101 567.942,75 3.3.90.39 101 567.942,75
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 567.942,75 3.3.90.39 101 567.942,75
 
 TOTAL 567.942,75 TOTAL 567.942,75
 
@@ -2847,13 +2861,13 @@ AUTORIA: Dep. Jânio Xingu
 
 Emenda Nº 137
 
-Reserva de Contingência 39 Secretaria de Estado da Infra-Estrutura 22
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado da Infra-Estrutura 22.102 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 28.845.061
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Infra-Estrutura 22 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado da Infra-Estrutura 22.102 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 28.845.061
 
-Reserva de Contingência 9999 Obras de Infraestrutura Urbanística 2495
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Obras de Infraestrutura Urbanística 2495
 
-5.8.99.99 101 1.000.000,00 4.4.40.41 101 1.000.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 1.000.000,00 4.4.40.41 101 1.000.000,00
 
 TOTAL 1.000.000,00 TOTAL 1.000.000,00
 
@@ -2863,19 +2877,23 @@ Justificativa: Disponibilizar recursos objetivando a melhoria da infraestrutura 
 
 Emenda Individual Impositiva, com execução na modalidade Transferência Especial, consoante o art. 166-A, I da Constituição Fderal e, por simetria, o art. 113-A, I da Constituição Estadual.
 
-AUTORIA: Dep. Jânio Xingu
+LEI Nº 1.625/2022 que “Estima a Receita e fixa a Despesa do Estado para o exercício financeiro de 2022". AUTORIA: Dep. Jânio Xingu
 
 Emenda Nº 138
 
-Reserva de Contingência 39 Secretaria de Estado da Agricultura, Pecuária e Abastecimento 22
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO:
+
+Reserva de Contingência 39 Secretaria de Estado da Agricultura, Pecuária e Abastecimento 22 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA:
 
 Reserva de Contingência 39 Secretaria de Estado da Agricultura, Pecuária e Abastecimento 22.102
 
 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 28.845.061
 
-Reserva de Contingência 9999 Apoio ao Desenvolvimento da Produção Vegetal 2495
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Apoio ao Desenvolvimento da Produção Vegetal 2495
 
-5.8.99.99 101 217.942,75 4.4.40.41 101 217.942,75
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 217.942,75 4.4.40.41 101 217.942,75
 
 TOTAL 217.942,75 TOTAL 217.942,75
 
@@ -2889,13 +2907,13 @@ AUTORIA: Dep. Jeferson Alves
 
 Emenda Nº 139
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
 
-Reserva de Contingência 9999 Assistência Especializada em Saúde 2174
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Assistência Especializada em Saúde 2174
 
-5.8.99.99 101 1.217.942,75 3.3.40.41 101 1.217.942,75
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 1.217.942,75 3.3.40.41 101 1.217.942,75
 
 TOTAL 1.217.942,75 TOTAL 1.217.942,75
 
@@ -2903,17 +2921,17 @@ META: Suplementação de recursos para a contratação de empresa especializada 
 
 Justificativa: Disponibilizar recursos objetivando dar mais celeridade, controle e transparência na execução das atividades voltadas à área de saúde do município de Alto Alegre.
 
-AUTORIA: Dep. Jeferson Alves
+LEI Nº 1.625/2022 que “Estima a Receita e fixa a Despesa do Estado para o exercício financeiro de 2022". AUTORIA: Dep. Jeferson Alves
 
 Emenda Nº 140
 
-Reserva de Contingência 39 Defensoria Pública do Estado de Roraima 32
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Defensoria Pública do Estado de Roraima 32.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 14.422.096
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Defensoria Pública do Estado de Roraima 32 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Defensoria Pública do Estado de Roraima 32.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 14.422.096
 
-Reserva de Contingência 9999 Assistência Jurídica Gratuita ao Cidadão 2259
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Assistência Jurídica Gratuita ao Cidadão 2259
 
-5.8.99.99 101 1.217.942,75 3.3.90.39 101 1.217.942,75
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 1.217.942,75 3.3.90.39 101 1.217.942,75
 
 TOTAL 1.217.942,75 TOTAL 1.217.942,75
 
@@ -2927,13 +2945,13 @@ AUTORIA: Dep. Jorge Everton
 
 Emenda Nº 141
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.845.079
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.845.079
 
-Reserva de Contingência 9999 Construção de Unidades de Saúde 2499
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Construção de Unidades de Saúde 2499
 
-5.8.99.99 101 1.217.942,75 4.4.40.41 101 1.217.942,75
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 1.217.942,75 4.4.40.41 101 1.217.942,75
 
 TOTAL 1.217.942,75 TOTAL 1.217.942,75
 
@@ -2941,17 +2959,17 @@ META: Construção de Unidade Básica de Saúde - UBS na Vila da Paz, município
 
 Justificativa: Disponibilizar recursos visando a melhoria da oferta dos serviços de saúde prestados à população do município de Iracema por meio de Emenda Individual Impositiva, com execução na modalidade Transferência Especial, consoante o art. 166-A, I da Constituição Federal e, por simetria, o art. 113-A, I da Constituição Estadual.
 
-AUTORIA: Dep. Jorge Everton
+LEI Nº 1.625/2022 que “Estima a Receita e fixa a Despesa do Estado para o exercício financeiro de 2022". AUTORIA: Dep. Jorge Everton
 
 Emenda Nº 142
 
-Reserva de Contingência 39 Secretaria de Estado da Fazenda 22
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Operações Especiais 22.102 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 28.845.061
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Fazenda 22 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Operações Especiais 22.102 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 28.845.061
 
-Recursos de Transferências Especiais por Emenda Reserva de Contingência 9999 2495 Parlamentar
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Recursos de Transferências Especiais por Emenda Reserva de Contingência 9999 2495 Parlamentar
 
-5.8.99.99 101 1.217.942,75 4.4.40.41 101 1.217.942,75
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 1.217.942,75 4.4.40.41 101 1.217.942,75
 
 TOTAL 1.217.942,75 TOTAL 1.217.942,75
 
@@ -2965,13 +2983,13 @@ AUTORIA: Dep. Lenir Rodrigues
 
 Emenda Nº 143
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundação Estadual de Saúde 20.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundação Estadual de Saúde 20.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
 
-Reserva de Contingência 9999 Aparelhamento das Unidades de Saúde 3298
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Aparelhamento das Unidades de Saúde 3298
 
-5.8.99.99 101 500.000,00 4.4.90.52 101 500.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 500.000,00 4.4.90.52 101 500.000,00
 
 TOTAL 500.000,00 TOTAL 500.000,00
 
@@ -2979,17 +2997,17 @@ META: Aquisição de 03 (três) ambulâncias simples para atender as unidades de
 
 Justificativa: Disponibilizar recursos para a aquisição de ambulâncias para a melhoria do atendimento de saúde e conforto aos moradores que necessitem de deslocamento adequado.
 
-AUTORIA: Dep. Lenir Rodrigues
+LEI Nº 1.625/2022 que “Estima a Receita e fixa a Despesa do Estado para o exercício financeiro de 2022". AUTORIA: Dep. Lenir Rodrigues
 
 Emenda Nº 144
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundação Estadual de Saúde 20.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundação Estadual de Saúde 20.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
 
-Reserva de Contingência 9999 Assistência Especializada em Saúde 2174
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Assistência Especializada em Saúde 2174
 
-5.8.99.99 101 717.942,75 3.3.50.41 101 717.942,75
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 717.942,75 3.3.50.41 101 717.942,75
 
 TOTAL 717.942,75 TOTAL 717.942,75
 
@@ -3003,13 +3021,13 @@ AUTORIA: Dep. Lenir Rodrigues
 
 Emenda Nº 145
 
-Reserva de Contingência 39 Defensoria Pública do Estado de Roraima 32
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Defensoria Pública do Estado de Roraima 32.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 14.422.096
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Defensoria Pública do Estado de Roraima 32 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Defensoria Pública do Estado de Roraima 32.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 14.422.096
 
-Reserva de Contingência 9999 Assistência Jurídica Gratuita ao Cidadão 2259
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Assistência Jurídica Gratuita ao Cidadão 2259
 
-5.8.99.99 101 1.117.942,75 3.3.90.39 101 1.117.942,75
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 1.117.942,75 3.3.90.39 101 1.117.942,75
 
 TOTAL 1.117.942,75 TOTAL 1.117.942,75
 
@@ -3017,17 +3035,17 @@ META: Contratação de empresa especializada para os serviços de teleatendiment
 
 Justificativa: Disponibilizar recursos objetivando melhorar o desenvolvimento das atividades realizadas pela Defensoria Pública do Estado de Roraima.
 
-AUTORIA: Dep. Lenir Rodrigues
+LEI Nº 1.625/2022 que “Estima a Receita e fixa a Despesa do Estado para o exercício financeiro de 2022". AUTORIA: Dep. Lenir Rodrigues
 
 Emenda Nº 146
 
-Reserva de Contingência 39 Secretaria de Estado da Segurança Pública 19
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Polícia Civil do Estado de Roraima 19.105 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 06.183.037
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Segurança Pública 19 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Polícia Civil do Estado de Roraima 19.105 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 06.183.037
 
-Reserva de Contingência 9999 Perícia Criminal 2412
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Perícia Criminal 2412
 
-5.8.99.99 101 100.000,00 3.3.90.30 101 100.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 100.000,00 3.3.90.30 101 100.000,00
 
 TOTAL 100.000,00 TOTAL 100.000,00
 
@@ -3041,13 +3059,13 @@ AUTORIA: Dep. Marcelo Cabral
 
 Emenda Nº 147
 
-Reserva de Contingência 39 Secretaria de Estado da Infra-estrutura 21
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado da Infra-estrutura 21.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 25.752.048
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Infra-estrutura 21 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado da Infra-estrutura 21.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 25.752.048
 
-Elaboração, Execução e Gestão de Projetos de Infra- Reserva de Contingência 9999 3450 estrutura em Energia Elétrica
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Elaboração, Execução e Gestão de Projetos de Infra- Reserva de Contingência 9999 3450 estrutura em Energia Elétrica
 
-5.8.99.99 101 717.942,75 4.4.40.41 101 717.942,75
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 717.942,75 4.4.40.41 101 717.942,75
 
 TOTAL 717.942,75 TOTAL 717.942,75
 
@@ -3055,17 +3073,17 @@ META: Implantação de rede de energia elétrica no município de Amajari.
 
 Justificativa: Disponibilizar recursos objetivando melhorar as condições do sistema de iluminação pública , beneficiciando a população.
 
-AUTORIA: Dep. Marcelo Cabral
+LEI Nº 1.625/2022 que “Estima a Receita e fixa a Despesa do Estado para o exercício financeiro de 2022". AUTORIA: Dep. Marcelo Cabral
 
 Emenda Nº 148
 
-Reserva de Contingência 39 Secretaria de Estado da Educação e Desporto 17
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado da Educação e Desporto 17.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 27.812.030
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Educação e Desporto 17 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado da Educação e Desporto 17.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 27.812.030
 
-Reserva de Contingência 9999 Reforma de Unidades Desportivas 2363
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Reforma de Unidades Desportivas 2363
 
-5.8.99.99 101 500.000,00 3.3.40.41 101 500.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 500.000,00 3.3.40.41 101 500.000,00
 
 TOTAL 500.000,00 TOTAL 500.000,00
 
@@ -3079,13 +3097,13 @@ AUTORIA: Dep. Marcelo Cabral
 
 Emenda Nº 149
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
 
-Reserva de Contingência 9999 Reforma de Unidades de Saúde 2370
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Reforma de Unidades de Saúde 2370
 
-5.8.99.99 101 800.000,00 3.3.40.41 101 800.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 800.000,00 3.3.40.41 101 800.000,00
 
 TOTAL 800.000,00 TOTAL 800.000,00
 
@@ -3093,17 +3111,17 @@ META: Reforma de Unidade Básica de Saúde do município de Caroebe.
 
 Justificativa: Disponibilizar recursos objetivando a melhoria dos serviços de saúde do município de Caroebe.
 
-AUTORIA: Dep. Marcelo Cabral
+LEI Nº 1.625/2022 que “Estima a Receita e fixa a Despesa do Estado para o exercício financeiro de 2022". AUTORIA: Dep. Marcelo Cabral
 
 Emenda Nº 150
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
 
-Reserva de Contingência 9999 Reforma de Unidades de Saúde 2370
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Reforma de Unidades de Saúde 2370
 
-5.8.99.99 101 417.942,75 3.3.40.41 101 417.942,75
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 417.942,75 3.3.40.41 101 417.942,75
 
 TOTAL 417.942,75 TOTAL 417.942,75
 
@@ -3117,13 +3135,13 @@ AUTORIA: Dep. Neto Loureiro
 
 Emenda Nº 151
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
 
-Reserva de Contingência 9999 Assistência Farmacêutica e Insumos Estratégicos 2251
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Assistência Farmacêutica e Insumos Estratégicos 2251
 
-5.8.99.99 101 1.000.000,00 3.3.40.41 101 1.000.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 1.000.000,00 3.3.40.41 101 1.000.000,00
 
 TOTAL 1.000.000,00 TOTAL 1.000.000,00
 
@@ -3131,17 +3149,17 @@ META: Aquisição de material de consumo médico-hospitalar para utilização na
 
 Justificativa: Disponibilizar recursos visando a melhoria da oferta dos serviços de saúde prestados à população do município de Iracema.
 
-AUTORIA: Dep. Neto Loureiro
+LEI Nº 1.625/2022 que “Estima a Receita e fixa a Despesa do Estado para o exercício financeiro de 2022". AUTORIA: Dep. Neto Loureiro
 
 Emenda Nº 152
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
 
-Reserva de Contingência 9999 Assistência Farmacêutica e Insumos Estratégicos 2251
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Assistência Farmacêutica e Insumos Estratégicos 2251
 
-5.8.99.99 101 217.942,75 3.3.40.41 101 217.942,75
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 217.942,75 3.3.40.41 101 217.942,75
 
 TOTAL 217.942,75 TOTAL 217.942,75
 
@@ -3155,13 +3173,13 @@ AUTORIA: Dep. Neto Loureiro
 
 Emenda Nº 153
 
-Reserva de Contingência 39 Secretaria de Estado da Fazenda 22
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Operações Especiais 22.102 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 28.845.061
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Fazenda 22 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Operações Especiais 22.102 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 28.845.061
 
-Recursos de Transferências Especiais por Emenda Reserva de Contingência 9999 2495 Parlamentar
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Recursos de Transferências Especiais por Emenda Reserva de Contingência 9999 2495 Parlamentar
 
-5.8.99.99 101 1.217.942,75 4.4.40.41 101 1.217.942,75
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 1.217.942,75 4.4.40.41 101 1.217.942,75
 
 TOTAL 1.217.942,75 TOTAL 1.217.942,75
 
@@ -3171,17 +3189,17 @@ Justificativa: Disponibilizar recursos objetivando a melhoria da infraestrutura 
 
 Emenda Parlamentar Impositiva Individual com execução na modalidade de transferência especial de acordo com o previsto no art. 113-A, I da Constituição Estadual (Emenda Constitucional nº 071/2020).
 
-AUTORIA: Dep. Nilton Sindpol
+LEI Nº 1.625/2022 que “Estima a Receita e fixa a Despesa do Estado para o exercício financeiro de 2022". AUTORIA: Dep. Nilton Sindpol
 
 Emenda Nº 154
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
 
-Reserva de Contingência 9999 Serviços Complementares Credenciados pelo SUS 2435
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Serviços Complementares Credenciados pelo SUS 2435
 
-5.8.99.99 101 1.217.942,75 3.3.90.39 101 1.217.942,75
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 1.217.942,75 3.3.90.39 101 1.217.942,75
 
 TOTAL 1.217.942,75 TOTAL 1.217.942,75
 
@@ -3195,13 +3213,13 @@ AUTORIA: Dep. Nilton Sindpol
 
 Emenda Nº 155
 
-Reserva de Contingência 39 Secretaria de Estado da Infra-Estrutura 21
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado da Infra-Estrutura 21.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 15.451.043
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Infra-Estrutura 21 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado da Infra-Estrutura 21.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 15.451.043
 
-Reserva de Contingência 9999 Obra de Infraestrutura Urbanística 3536
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Obra de Infraestrutura Urbanística 3536
 
-5.8.99.99 101 1.217.942,75 3.3.90.39 101 1.217.942,75
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 1.217.942,75 3.3.90.39 101 1.217.942,75
 
 TOTAL 1.217.942,75 TOTAL 1.217.942,75
 
@@ -3209,17 +3227,17 @@ META: Contratação de empresa especializada em serviços de limpeza, remoção 
 
 Justificativa: Garantir recursos objetivando melhor qualidade de vida aos moradores dos município, com serviços de infraestrutura urbana adequada.
 
-AUTORIA: Dep. Odilon Filho
+LEI Nº 1.625/2022 que “Estima a Receita e fixa a Despesa do Estado para o exercício financeiro de 2022". AUTORIA: Dep. Odilon Filho
 
 Emenda Nº 156
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
 
-Reserva de Contingência 9999 Reforma de Unidades de Saúde 2370
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Reforma de Unidades de Saúde 2370
 
-5.8.99.99 101 400.000,00 3.3.40.41 101 400.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 400.000,00 3.3.40.41 101 400.000,00
 
 TOTAL 400.000,00 TOTAL 400.000,00
 
@@ -3233,13 +3251,13 @@ AUTORIA: Dep. Odilon Filho
 
 Emenda Nº 157
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
 
-Reserva de Contingência 9999 Reforma de Unidades de Saúde 2370
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Reforma de Unidades de Saúde 2370
 
-5.8.99.99 101 417.942,75 3.3.40.41 101 417.942,75
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 417.942,75 3.3.40.41 101 417.942,75
 
 TOTAL 417.942,75 TOTAL 417.942,75
 
@@ -3247,17 +3265,17 @@ META: Reforma de Unidade Básica de Saúde localizada no município de Alto Aleg
 
 Justificativa: Disponibilizar recursos objetivando a melhoria dos serviços de saúde prestados à população do município de Alto Alegre .
 
-AUTORIA: Dep. Odilon Filho
+LEI Nº 1.625/2022 que “Estima a Receita e fixa a Despesa do Estado para o exercício financeiro de 2022". AUTORIA: Dep. Odilon Filho
 
 Emenda Nº 158
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
 
-Reserva de Contingência 9999 Assistência Farmacêutica e Insumos Estratégicos 2251
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Assistência Farmacêutica e Insumos Estratégicos 2251
 
-5.8.99.99 101 400.000,00 3.3.40.41 101 400.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 400.000,00 3.3.40.41 101 400.000,00
 
 TOTAL 400.000,00 TOTAL 400.000,00
 
@@ -3271,13 +3289,13 @@ AUTORIA: Dep. Odilon Filho
 
 Emenda Nº 159
 
-Reserva de Contingência 39 Secretaria de Estado da Fazenda 22
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Operações Especiais 22.102 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 28.845.061
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Fazenda 22 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Operações Especiais 22.102 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 28.845.061
 
-Recursos de Transferências Especiais por Emenda Reserva de Contingência 9999 2495 Parlamentar
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Recursos de Transferências Especiais por Emenda Reserva de Contingência 9999 2495 Parlamentar
 
-5.8.99.99 101 1.000.000,00 4.4.40.41 101 1.000.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 1.000.000,00 4.4.40.41 101 1.000.000,00
 
 TOTAL 1.000.000,00 TOTAL 1.000.000,00
 
@@ -3285,17 +3303,17 @@ META: Construção de rampa em concreto armado, para embarque e desembarque de p
 
 Justificativa: Disponibilizar recursos objetivando oferecer uma melhor infraestrutura física para o acesso dos pescadores e proprietários de lanchas e voadeiras, Emenda Parlamentar Impositiva Individual com execução na modalidade de transferência especial de acordo com o previsto no art. 113-A, I da Constituição Estadual (Emenda Constitucional nº 071/2020).
 
-AUTORIA: Dep. Odilon Filho
+LEI Nº 1.625/2022 que “Estima a Receita e fixa a Despesa do Estado para o exercício financeiro de 2022". AUTORIA: Dep. Odilon Filho
 
 Emenda Nº 160
 
-Reserva de Contingência 39 Secretaria de Estado da Fazenda 22
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Operações Especiais 22.102 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 28.845.061
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Fazenda 22 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Operações Especiais 22.102 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 28.845.061
 
-Recursos de Transferências Especiais por Emenda Reserva de Contingência 9999 2495 Parlamentar
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Recursos de Transferências Especiais por Emenda Reserva de Contingência 9999 2495 Parlamentar
 
-5.8.99.99 101 117.942,75 4.4.40.41 101 117.942,75
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 117.942,75 4.4.40.41 101 117.942,75
 
 TOTAL 117.942,75 TOTAL 117.942,75
 
@@ -3309,13 +3327,13 @@ AUTORIA: Dep. Odilon Filho
 
 Emenda Nº 161
 
-Reserva de Contingência 39 Secretaria de Estado da Fazenda 22
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Operações Especiais 22.102 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 28.845.061
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Fazenda 22 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Operações Especiais 22.102 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 28.845.061
 
-Recursos de Transferências Especiais por Emenda Reserva de Contingência 9999 2495 Parlamentar
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Recursos de Transferências Especiais por Emenda Reserva de Contingência 9999 2495 Parlamentar
 
-5.8.99.99 101 100.000,00 4.4.40.41 101 100.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 100.000,00 4.4.40.41 101 100.000,00
 
 TOTAL 100.000,00 TOTAL 100.000,00
 
@@ -3323,17 +3341,17 @@ META: Aquisição de caçambas lixeiras em aço, para o município de Caracaraí
 
 Justificativa: Disponibilizar recursos objetivando a melhoria do atendimento na coleta de lixo e na limpeza urbana do município, Emenda Parlamentar Impositiva Individual com execução na modalidade de transferência especial de acordo com o previsto no art. 113-A, I da Constituição Estadual (Emenda Constitucional nº 071/2020).
 
-AUTORIA: Dep. Renan Filho
+LEI Nº 1.625/2022 que “Estima a Receita e fixa a Despesa do Estado para o exercício financeiro de 2022". AUTORIA: Dep. Renan Filho
 
 Emenda Nº 162
 
-Reserva de Contingência 39 Secretaria de estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
 
-Reserva de Contingência 9999 Assistência Farmacêutica e Insumos Estratégicos 2251
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Assistência Farmacêutica e Insumos Estratégicos 2251
 
-5.8.99.99 101 1.217.942,75 3.3.40.41 101 1.217.942,75
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 1.217.942,75 3.3.40.41 101 1.217.942,75
 
 TOTAL 1.217.942,75 TOTAL 1.217.942,75
 
@@ -3347,13 +3365,13 @@ AUTORIA: Dep. Renan Filho
 
 Emenda Nº 163
 
-Reserva de Contingência 39 Secretaria de Estado da Infra-Estrutura 21
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado da Infra-Estrutura 21.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 26.782.075
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Infra-Estrutura 21 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado da Infra-Estrutura 21.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 26.782.075
 
-Reserva de Contingência 9999 Construção de Obras de Artes Especiais 3341
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Construção de Obras de Artes Especiais 3341
 
-5.8.99.99 101 1.217.942,75 4.4.90.51 101 1.217.942,75
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 1.217.942,75 4.4.90.51 101 1.217.942,75
 
 TOTAL 1.217.942,75 TOTAL 1.217.942,75
 
@@ -3361,17 +3379,17 @@ META: Construção de pontes em estrutura mista (aço e concreto armado) no Esta
 
 Justificativa: Disponibilizar recursos objetivando a melhoria da trafegabilidade dos moradores da região, bem como facilitar o escoamento da produção.
 
-AUTORIA: Dep. Renato Silva
+LEI Nº 1.625/2022 que “Estima a Receita e fixa a Despesa do Estado para o exercício financeiro de 2022". AUTORIA: Dep. Renato Silva
 
 Emenda Nº 164
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
 
-Reserva de Contingência 9999 Assistência Farmacêutica e Insumos Estratégicos 2251
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Assistência Farmacêutica e Insumos Estratégicos 2251
 
-5.8.99.99 101 969.942,75 3.3.40.41 101 969.942,75
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 969.942,75 3.3.40.41 101 969.942,75
 
 TOTAL 969.942,75 TOTAL 969.942,75
 
@@ -3385,13 +3403,13 @@ AUTORIA: Dep. Renato Silva
 
 Emenda Nº 165 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
 
-Reserva de Contingência 9999 Assistência Farmacêutica e Insumos Estratégicos 2251
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Assistência Farmacêutica e Insumos Estratégicos 2251
 
-5.8.99.99 101 248.000,00 3.3.40.41 101 248.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 248.000,00 3.3.40.41 101 248.000,00
 
 TOTAL 248.000,00 TOTAL 248.000,00
 
@@ -3399,17 +3417,17 @@ META: Suplementação de dotação destinada a Aquisição de Equipamentos de Pr
 
 Justificativa: Suplementar recursos visando a melhoria da oferta dos serviços de saúde prestados à população do município de Rorainópolis .
 
-AUTORIA: Dep. Renato Silva
+LEI Nº 1.625/2022 que “Estima a Receita e fixa a Despesa do Estado para o exercício financeiro de 2022". AUTORIA: Dep. Renato Silva
 
 Emenda Nº 166
 
-Reserva de Contingência 39 Secretaria de Estado da Fazenda 22
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Operações Especiais 22.102 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 28.845.061
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Fazenda 22 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Operações Especiais 22.102 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 28.845.061
 
-Recursos de Transferências Especiais por Emenda Reserva de Contingência 9999 2495 Parlamentar
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Recursos de Transferências Especiais por Emenda Reserva de Contingência 9999 2495 Parlamentar
 
-5.8.99.99 101 1.217.942,75 4.4.40.41 101 1.217.942,75
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 1.217.942,75 4.4.40.41 101 1.217.942,75
 
 TOTAL 1.217.942,75 TOTAL 1.217.942,75
 
@@ -3425,13 +3443,13 @@ AUTORIA: Dep. Soldado Sampaio
 
 Emenda Nº 167
 
-Reserva de Contingência 39 Secretaria de Estado da Infra-Estrutura 21
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado da Infra-Estrutura 21.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 26.782.075
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Infra-Estrutura 21 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado da Infra-Estrutura 21.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 26.782.075
 
-Reserva de Contingência 9999 Manutenção de Obras de Artes Especiais 2227
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Manutenção de Obras de Artes Especiais 2227
 
-5.8.99.99 101 967.942,75 3.3.90.39 101 967.942,75
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 967.942,75 3.3.90.39 101 967.942,75
 
 TOTAL 967.942,75 TOTAL 967.942,75
 
@@ -3439,17 +3457,17 @@ META: Recuperação e manutenção de pontes em vicinais dos municípios de Rora
 
 Justificativa: Disponibilizar recursos objetivando a melhoria da trafegabilidade, bem como facilitar o escoamento da produção nos municípios do Estado de Roraima.
 
-AUTORIA: Dep. Soldado Sampaio
+LEI Nº 1.625/2022 que “Estima a Receita e fixa a Despesa do Estado para o exercício financeiro de 2022". AUTORIA: Dep. Soldado Sampaio
 
 Emenda Nº 168
 
-Reserva de Contingência 39 Secretaria de Estado do Trabalho e Bem Estar Social 23
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual para a Criança e o Adolescente 23.602 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 08.243.085
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado do Trabalho e Bem Estar Social 23 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual para a Criança e o Adolescente 23.602 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 08.243.085
 
-Reserva de Contingência 9999 Fortalecimento do Sistema Sócio-Educativo 2339
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Fortalecimento do Sistema Sócio-Educativo 2339
 
-5.8.99.99 101 250.000,00 4.4.40.41 101 250.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 250.000,00 4.4.40.41 101 250.000,00
 
 TOTAL 250.000,00 TOTAL 250.000,00
 
@@ -3463,13 +3481,13 @@ AUTORIA: Dep. Soldado Sampaio
 
 Emenda Nº 169
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.122.010
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.122.010
 
-Reserva de Contingência 9999 Ações de Informática da SESAU 4517
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Ações de Informática da SESAU 4517
 
-5.8.99.99 101 1.217.942,75 3.3.90.40 101 1.217.942,75
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 1.217.942,75 3.3.90.40 101 1.217.942,75
 
 TOTAL 1.217.942,75 TOTAL 1.217.942,75
 
@@ -3477,17 +3495,17 @@ META: Serviço de suporte técnico e monitoramento de serviços críticos.
 
 Justificativa: Garantir recursos objetivando o desenvolvimento dos serviços de rede lógica na área de saúde, a ser realizada no Estado de Roraima.
 
-AUTORIA: Dep. Tayla Peres
+LEI Nº 1.625/2022 que “Estima a Receita e fixa a Despesa do Estado para o exercício financeiro de 2022". AUTORIA: Dep. Tayla Peres
 
 Emenda Nº 170
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.845.079
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.845.079
 
-Reserva de Contingência 9999 Aparelhamento de Unidades de Saúde 2499
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Aparelhamento de Unidades de Saúde 2499
 
-5.8.99.99 101 1.217.942,75 4.4.40.41 101 1.217.942,75
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 1.217.942,75 4.4.40.41 101 1.217.942,75
 
 TOTAL 1.217.942,75 TOTAL 1.217.942,75
 
@@ -3501,13 +3519,13 @@ AUTORIA: Dep. Tayla Peres
 
 Emenda Nº 171
 
-Reserva de Contingência 39 Secretaria de Estado da Infra-Estrutura 21
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado da Infra-Estrutura 21.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 15.451.043
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Infra-Estrutura 21 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado da Infra-Estrutura 21.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 15.451.043
 
-Reserva de Contingência 9999 Obras de Infraestrutura Urbanística 3536
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Obras de Infraestrutura Urbanística 3536
 
-5.8.99.99 101 1.217.942,75 4.4.90.51 101 1.217.942,75
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 1.217.942,75 4.4.90.51 101 1.217.942,75
 
 TOTAL 1.217.942,75 TOTAL 1.217.942,75
 
@@ -3515,17 +3533,17 @@ META: Contratação de empresa especializada para a execução da implantação 
 
 Justificativa: Garantir recursos objetivando melhorar a qualidade de vida dos moradores do município de Caracaraí., com serviços de infraestrutura urbana adequada.
 
-AUTORIA: Dep. Yonny Pedroso
+LEI Nº 1.625/2022 que “Estima a Receita e fixa a Despesa do Estado para o exercício financeiro de 2022". AUTORIA: Dep. Yonny Pedroso
 
 Emenda Nº 172 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
 
-Reserva de Contingência 9999 Aparelhamento de Unidades de Saúde 3298
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Aparelhamento de Unidades de Saúde 3298
 
-5.8.99.99 101 86.000,00 4.4.90.52 101 86.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 86.000,00 4.4.90.52 101 86.000,00
 
 TOTAL 86.000,00 TOTAL 86.000,00
 
@@ -3539,13 +3557,13 @@ AUTORIA: Dep. Yonny Pedroso
 
 Emenda Nº 173 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-Reserva de Contingência 39 Secretaria de Estado da Saúde 20
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Fundo Estadual de Saúde 20.601 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
 
-Reserva de Contingência 9999 Assistência Farmacêutica e Insumos Estratégicos 2251
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Assistência Farmacêutica e Insumos Estratégicos 2251
 
-5.8.99.99 101 1.131.942,75 3.3.40.41 101 1.131.942,75
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 1.131.942,75 3.3.40.41 101 1.131.942,75
 
 TOTAL 1.131.942,75 TOTAL 1.131.942,75
 
@@ -3553,17 +3571,17 @@ META: Suplementar recursos para a aquisição de material médico hospitalar, od
 
 Justificativa: Disponiblizar recursos visando a melhoria da oferta dos serviços de saúde prestados à população do município de Iracema.
 
-AUTORIA: Dep. Yonny Pedroso
+LEI Nº 1.625/2022 que “Estima a Receita e fixa a Despesa do Estado para o exercício financeiro de 2022". AUTORIA: Dep. Yonny Pedroso
 
 Emenda Nº 174 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-Reserva de Contingência 39 Secretaria de Estado da Fazenda 22
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Operações Especiais 22.102 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 28.845.061
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Fazenda 22 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Operações Especiais 22.102 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 28.845.061
 
-Recursos de Transferências Especiais por Emenda Reserva de Contingência 9999 2495 Parlamentar
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Recursos de Transferências Especiais por Emenda Reserva de Contingência 9999 2495 Parlamentar
 
-5.8.99.99 101 400.000,00 4.4.40.41 101 400.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 400.000,00 4.4.40.41 101 400.000,00
 
 TOTAL 400.000,00 TOTAL 400.000,00
 
@@ -3577,13 +3595,13 @@ AUTORIA: Dep. Yonny Pedroso
 
 Emenda Nº 175 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-Reserva de Contingência 39 Secretaria de Estado da Segurança Pública 19
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Corpo de Bombeiros Militar do Estado de Roraima 19.102 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 06.182.012
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Segurança Pública 19 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Corpo de Bombeiros Militar do Estado de Roraima 19.102 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 06.182.012
 
-Reserva de Contingência 9999 Prevenção e Combate a Sinistros 2050
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Prevenção e Combate a Sinistros 2050
 
-5.8.99.99 101 30.000,00 3.3.90.36 101 30.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 30.000,00 3.3.90.36 101 30.000,00
 
 TOTAL 30.000,00 TOTAL 30.000,00
 
@@ -3591,17 +3609,17 @@ META: Suplementar recursos para o aperfeiçoamento dos Bombeiros Militares do Es
 
 Justificativa: Disponibilizar recursos objetivando o treinamento e aperfeiçoamento dos Bombeiros Militares do Estado de Roraima no atendimento e ajuda às pessoas tentantes ao suicídio.
 
-AUTORIA: Dep. Yonny Pedroso
+LEI Nº 1.625/2022 que “Estima a Receita e fixa a Despesa do Estado para o exercício financeiro de 2022". AUTORIA: Dep. Yonny Pedroso
 
 Emenda Nº 176 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-Reserva de Contingência 39 Secretaria de Estado da Fazenda 22
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Operações Especiais 22.102 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 28.845.061
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Fazenda 22 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Operações Especiais 22.102 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 28.845.061
 
-Recursos de Transferências Especiais por Emenda Reserva de Contingência 9999 2495 Parlamentar
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Recursos de Transferências Especiais por Emenda Reserva de Contingência 9999 2495 Parlamentar
 
-5.8.99.99 101 487.942,75 4.4.40.41 101 487.942,75
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 487.942,75 4.4.40.41 101 487.942,75
 
 TOTAL 487.942,75 TOTAL 487.942,75
 
@@ -3615,13 +3633,13 @@ AUTORIA: Dep. Yonny Pedroso
 
 Emenda Nº 177 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-Reserva de Contingência 39 Secretaria de Estado da Educação e Desporto 17
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado da Educação e Desporto 17.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 27.812.030
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Educação e Desporto 17 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado da Educação e Desporto 17.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 27.812.030
 
-Reserva de Contingência 9999 Reforma de Unidades Desportivas 2363
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Reforma de Unidades Desportivas 2363
 
-5.8.99.99 101 200.000,00 3.3.40.41 101 200.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 200.000,00 3.3.40.41 101 200.000,00
 
 TOTAL 200.000,00 TOTAL 200.000,00
 
@@ -3629,17 +3647,17 @@ META: Suplementar recursos para a Reforma do Centro Poliesportivo Municipal do m
 
 Justificativa: Disponibilizar recursos objetivando oferecer infraestrutura física adequada para as atividades de esporte, lazer e cultura para os munícipes do município de Cantá.
 
-AUTORIA: Dep. Yonny Pedroso
+LEI Nº 1.625/2022 que “Estima a Receita e fixa a Despesa do Estado para o exercício financeiro de 2022". AUTORIA: Dep. Yonny Pedroso
 
 Emenda Nº 178 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-Reserva de Contingência 39 Secretaria de Estado da Cultura 34
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Reserva de Contingência 39.901 Secretaria de Estado da Cultura 34.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 13.392.031
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Reserva de Contingência 39 Secretaria de Estado da Cultura 34 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Reserva de Contingência 39.901 Secretaria de Estado da Cultura 34.101 FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 13.392.031
 
-Reserva de Contingência 9999 Fomento à Difusão Cultural 2425
+TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reserva de Contingência 9999 Fomento à Difusão Cultural 2425
 
-5.8.99.99 101 100.000,00 3.3.90.31 101 100.000,00
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 5.8.99.99 101 100.000,00 3.3.90.31 101 100.000,00
 
 TOTAL 100.000,00 TOTAL 100.000,00
 

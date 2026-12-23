@@ -47,11 +47,17 @@ Palácio Antônio Martins - Praça do Centro Cívico, 202 - PABX (95) 3621-4000 
 
 \ià:MM:niyiiisi AilMúútíiTUiWiít teiiii«A
 
-MP/IMS-1 Médico 1 3.000,00 3.000,00 MP/NS-2 Administrador 3 3.GGG,0u 9.000,00 MP/NS-2 1 3 000 00 3.Q0Q 00 MP/NS-2 AQ^i^t00^0 ^nçia' 2 3.000,00 6.000,00
+## ANEXO I
 
-MP/NM-1 I Programador de Computador 1 1.500,00 1.500,00 MP/NM-1 | Técnico em ContaDilidade 2 1.500,00 3.000,00 MP/NM-1 1 GfiCiâl uè Diligência 1U 1.5uG,UU 15.000,00 MP/MM-2 1 1^(JUI ÜWVJl U^. I.U!I!|,UIUUU! ~3 i 70/1 r\n
+CARGOS DE NÍVEL SUPERIOR DE PROVIMENTO EFETIVO
 
-MP/MM-2 I Diqitador 6 1.300,00 7.800,00 MP/NM-2 Assistente Administrativo 30 1.300,00 39.000,00
+CÓDIGO CARGO QUANT. VENCIMENTO INICIAL SUBTOTAL MP/NS-1 Assessor Jurídico 10 3.000,00 30.000,00 MP/IMS-1 Médico 1 3.000,00 3.000,00 MP/NS-2 Administrador 3 3.GGG,0u 9.000,00 MP/NS-2 1 3 000 00 3.Q0Q 00 MP/NS-2 AQ^i^t00^0 ^nçia' 2 3.000,00 6.000,00 MP/NS-2 Biblioteconomista 1 3.000,00 3.000.00 MP/NS-2 Contador 2 3.000,00 6.000,00 MP/NS-2 Economista 1 3.000,00 3.000,00 MP/NS-2 Psicólogo 2 3.000,00 6.000,00 TOTAL 23 69.000,00
+
+## ANEXO II
+
+CARGOS DE NÍVEL MÉDIO, TÉCNICO E ADMINISTRATIVO DE PROVIMENTO EFETIVO
+
+CÓDIGO CARGO QUANT. VENCIMENTO INICIAL SUBTOTAL MP/NM-1 I Programador de Computador 1 1.500,00 1.500,00 MP/NM-1 | Técnico em ContaDilidade 2 1.500,00 3.000,00 MP/NM-1 1 GfiCiâl uè Diligência 1U 1.5uG,UU 15.000,00 MP/MM-2 1 1^(JUI ÜWVJl U^. I.U!I!|,UIUUU! ~3 i 70/1 r\n 2.600,00 MP/MM-2 I Diqitador 6 1.300,00 7.800,00 MP/NM-2 Assistente Administrativo 30 1.300,00 39.000,00 MP/NM-3 Atendente (Telefonista/Recepcionista) 6 1.300,00 7.800,00 TOTAL 57 76.700,00
 
 t?=
 
@@ -59,10 +65,14 @@ BoaVista - Roraima - Brasil - ALE-RR na internet: www.al.rr.aov.br
 
 âttttilittMãbfcíu r'S-i\:rlV'lfl ítrtãÜHÀ
 
-MP/NS-1 Médico 1 3.000,00 3.000,00 MP/NS-2 Administrador 3 3.0GG,G0 9.000,00 MP/NS-2 Analista de Sistemas j 3.000,00 3.000,00 MP/NS-2 .Assistente Social 2 3.000,00 6.000,00
+## ANEXO I
 
-MP/NM-1 Programador de Computador 1 1.500,00 1.500,00 MP/NM-1 Técnico em Contabilidade 2 1.500,00 3.000,00 MP/NM-1 Oficiai de Diligencia 1U 1.500,00 15.000,00 wp/rm-2 3
+CARGOS DE NÍVEL SUPERIOR DE PROVIMENTO EFETIVO
 
-MP/N.M-2 Digitador 6 1.300,00 7.800,00 MP/NM-2 Assistente Administrativo 30 1.300,00 39.000.00
+CÓDIGO CARGO QUANT. VENCIMENTO INICIAL SUBTOTAL MP/NS-1 Assessor Jurídico 10 3.000,00 30.000,00 MP/NS-1 Médico 1 3.000,00 3.000,00 MP/NS-2 Administrador 3 3.0GG,G0 9.000,00 MP/NS-2 Analista de Sistemas j 3.000,00 3.000,00 MP/NS-2 .Assistente Social 2 3.000,00 6.000,00 MP/NS-2 Biblioteconomista 1 3.000,00 3.000.00 MP/NS-2 Contador 2 3.000,00 6.000,00 MP/NS-2 Economista 1 3.000,00 3.000,00 MP/NS-2 Psicólogo 2 3.000,00 6.000,00 TOTAL 23 69.000,00
+
+## ANEXO II
+
+CARGOS DE NÍVEL MÉDIO, TÉCNICO E ADMINISTRATIVO DE PROVIMENTO EFETIVO CÓDIGO CARGO QUANT. VENCIMENTO INICIAL SUBTOTAL MP/NM-1 Programador de Computador 1 1.500,00 1.500,00 MP/NM-1 Técnico em Contabilidade 2 1.500,00 3.000,00 MP/NM-1 Oficiai de Diligencia 1U 1.500,00 15.000,00 wp/rm-2 3 2.600,00 MP/N.M-2 Digitador 6 1.300,00 7.800,00 MP/NM-2 Assistente Administrativo 30 1.300,00 39.000.00 MP/NM-3 Atendente (Telefonista/Recepcionista) 6 1.300,00 7.800,00 TOTAL 57 76.700,00
 
 BoaV.sta - Roraima - Brasil - ALE-RR na internet: www,a|.rr.onv.hr

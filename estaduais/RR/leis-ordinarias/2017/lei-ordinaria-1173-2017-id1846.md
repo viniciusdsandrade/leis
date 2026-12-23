@@ -21,7 +21,7 @@ LEI N° 1.173, DE 22 DE MAIO DE 2017.
 
 Institui, no Calendário Oficial de Eventos do Estado de Roraima, os Jogos Universitários de Roraima — JURR e dá outras providências.
 
-legais, faz saber que o Plenário aprovou e, nos termos do §8° do art. 43 da Constituição Estadual, promulga a seguinte Lei:
+O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA, no uso de suas atribuições legais, faz saber que o Plenário aprovou e, nos termos do §8° do art. 43 da Constituição Estadual, promulga a seguinte Lei:
 
 Art. 1". Ficam instituídos, no Calendário Oficial de Eventos do Estado de Roraima, os
 
@@ -63,7 +63,7 @@ LEI N° 1.173, DE 10 DE ABRIL IDE 2017.
 
 Institui, no Calendário Oficial de Eventos do Estado de Roraima, os Jogos Universitários de Roraima — JURR e dá outras providências.
 
-legais, faz saber que o Plenário aprovou e ele, Deputado Jalser Renier Padilha, nos termos do §8° do art. 43 da Constituição Estadual, promulga a parte vetada pela Governadora do Estado e rejeitada pela Assembleia Legislativa à presente Lei:
+O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA, no uso de suas atribuições legais, faz saber que o Plenário aprovou e ele, Deputado Jalser Renier Padilha, nos termos do §8° do art. 43 da Constituição Estadual, promulga a parte vetada pela Governadora do Estado e rejeitada pela Assembleia Legislativa à presente Lei:
 
 **Art. 1°** 0 art. 4° da Lei n° 1.173, de 10 de abril de 2017, passa a vigorar com a seguinte redação:
 
@@ -87,7 +87,7 @@ LEI N° 1.173, DE 10 DE ABRIL DE 2017.
 
 Institui, no Calendário Oficial de Eventos do Estado de Roraima, os Jogos Universitários de Roraima — JURR e dá outras providências.
 
-legais, faz saber que o Plenário aprovou e ele, Deputado Jalser Renier Padilha, nos termos do §8° do art. 43 da Constituição Estadual, promulga a parte vetada pela Governadora do Estado e rejeitada pela Assembleia Legislativa à presente Lei:
+O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA, no uso de suas atribuições legais, faz saber que o Plenário aprovou e ele, Deputado Jalser Renier Padilha, nos termos do §8° do art. 43 da Constituição Estadual, promulga a parte vetada pela Governadora do Estado e rejeitada pela Assembleia Legislativa à presente Lei:
 
 • Art. 1° 0 art. 4° da Lei n° 1.173, de 10 de abril de 2017, passa a vigorar com a seguinte redação:
 
@@ -113,7 +113,7 @@ LEI N° 1.173, DE 22 DE MAIO DE 2017.
 
 Institui, no Calendário Oficial de Eventos do Estado de Roraima, os Jogos Universitários de Roraima — JURR e dá outras providências.
 
-legais, faz saber que o Plenário aprovou e, nos termos do §8° do art. 43 da Constituição Estadual, promulga a seguinte Lei:
+O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA, no uso de suas atribuições legais, faz saber que o Plenário aprovou e, nos termos do §8° do art. 43 da Constituição Estadual, promulga a seguinte Lei:
 
 **Art. 1°.** Ficam instituídos, no Calendário Oficial de Eventos do Estado de Roraima, os
 
@@ -164,6 +164,8 @@ ASSEN1E311-1A EGISI ATEVA IX ) ESTADO DE R( diAIMA \ mazômisa l'ali1111C.11110 
 LEI N° 1.173, DE 22 DE MAIO DE 2017.
 
 Institui, no Calendário Oficial de Eventos do Estado de Roraima, os Jogos Universitários de Roraima — JURR e dá outras providências.
+
+O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA, no uso de suas atribuições
 
 legais, faz saber que o Plenário aprovou e, nos termos do §8° do art. 43 da Constituição Estadual,
 

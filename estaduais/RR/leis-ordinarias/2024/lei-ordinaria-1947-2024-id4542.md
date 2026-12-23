@@ -23,11 +23,9 @@ Altera, acresce e revoga dispositivos da Lei n' 1.011,de 08 de setembro de 2015 
 
 Faço saber que a ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA aprovou, o Governador do Estado de Roraima, nos termos do $ 4' do art. 43 da Constituição Estadual sancionou, e eu, Soldado Sampaio, Presidente da Assembleia Legislativa, promulgo a seguinte lei
 
-Art. I' O artigo I', da Lei n' 1.01 1, de 08 de setembro de 2015, passa a vigorar com a seguinte
+Art. I' O artigo I', da Lei n' 1.01 1, de 08 de setembro de 2015, passa a vigorar com a seguinte redação: Art. I' Fica instituído, no âmbito do Poder Executivo do Estado de Roraima vinculado e coordenadopelo Departamento Estadual de Trânsito de Roraima DETRAN/RR, o Projeto Social de Formação, Qualiâlcação e Habilitação de Condutores de veículos, denominado Carteira de Habilitação Cidadã. (NR)
 
-Art. I' Fica instituído, no âmbito do Poder Executivo do Estado de Roraima vinculado e coordenadopelo Departamento Estadual de Trânsito de Roraima DETRAN/RR, o Projeto Social de Formação, Qualiâlcação e Habilitação de Condutores de veículos, denominado Carteira de Habilitação Cidadã. (NR)
-
-Art. 2' O artigo 2', da Lei n' l OI 1, de 08 de setembro de 2015, passa a vigorar com a seguinte
+Art. 2' O artigo 2', da Lei n' l OI 1, de 08 de setembro de 2015, passa a vigorar com a seguinte redução:
 
 Art. 2' A Hlnalidade do Projeto Social de Formação, QualiHlcaçãoe Habilitação Profissional de Condutores de Veículos Automotoras é possibilitar gratuitamente o acesso das pessoasde baixo poder aquisitivo à obtenção da I' (primeira) Carteira Nacional de Habilitação -- CNH, nas categorias A, B e AB, assegurando aos beneficiários: (NR) 1 - dispensa do pagamento dos custos relativos aos exames de aptidão física, mental e psicológica; 11- dispensa de pagamento dos custos para obtenção da I' (primeira) habilitação, nas categorias A, B e AB; (NR)
 
@@ -37,7 +35,7 @@ IV - dispensa do pagamento dos valores relativos a realização dos cursos técn
 
 V - dispensa do pagamento dos custos inerentes à realização de provas teóricas e práticas.
 
-Art. 3' O artigo 3', da Lei n' 1.011, de 08 de setembro de 2015, passaa vigorar com a seguinte
+Art. 3' O artigo 3', da Lei n' 1.011, de 08 de setembro de 2015, passaa vigorar com a seguinte redação:
 
 Art. 3' Para os efeitos desta Lei, serão consideradas pessoas de baixo poder aquisitivo aquelas que estejam inscritas no cadastro único do Governo Federal CadUnico ou no programa Cesta da Família mantido pelo Governo do Estado de Roraima. (NR)
 
@@ -51,7 +49,7 @@ lll - Os alunos da rede estadual de educação que participarem do Programa Jove
 
 IV -- As mulheres vítimas de violência doméstica. (NR)
 
-Art. 4' O artigo 4', da Lei n' 1 .01 1, de 08 de setembro de 2015, passa a vigorar com a sega.lente
+Art. 4' O artigo 4', da Lei n' 1 .01 1, de 08 de setembro de 2015, passa a vigorar com a sega.lente redução:
 
 Art. 4' O candidato à obtenção do benefício da gratuidade da primeira CNH, previsto nesta Lei, deverá preencher os seguintes requisitos: 1- ser penalmente imputável; 11- saber ler e escrever; 111- possuir CPF, Carteira de Identidade ou equivalente;
 
@@ -70,6 +68,8 @@ Palácio Antõnio Martins - Praça do Centro Cívico, 202 - CEP: 69.301-380 - Bo
 a ASSEn'lBLEIA LEGISLATIVA DO ESTADO 0E RORAIMA
 
 Art. 6' O artigo 6', da Lei n' 1.011, de 08 de setembro de 2015, passa a vigorar com a seguinte IÍI.:lÊI E:l:llyEwml%=
+
+redação:
 
 Art. 6' A quantidade de vagas anuais para o prometode que trata esta Lei, serão definidas por portaria do DETRAN/RR, conforme a disponibilidade orçamentária. (NR)
 

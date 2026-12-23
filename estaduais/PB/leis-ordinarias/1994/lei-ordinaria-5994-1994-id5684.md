@@ -21,11 +21,9 @@ baixado_em: 2026-10-13
 
 LEI N. 0 5.994 , de 06 de dezembro de 1994
 
-Imaculada Conceição da Cidade de Bayeux -Paraíba, e dá outras providências.
+Reconhece de Utilidade Pública a Asso- ciação Comunitária dos Moradores da Imaculada Conceição da Cidade de Bayeux -Paraíba, e dá outras providências.
 
-O GOVERNADOR DO ESTADO DA PARAÍBA:
-
-sanc10no a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
 Art. lQ - Fica reconhecida de Utilidade Pública a ASSOCIAÇÃO COMUNITÃRIA DOS MORADORES DA IMACULADA CONCEIÇÃO, da cidade de Bayeux, Estado da Paraíba,
 
@@ -45,11 +43,9 @@ li GOVERNO DA PARAÍBA
 
 LEI N. 0 5. 994 , de 06 de dezembro de 19 94
 
-Imaculada Conceição, e dá outras providências.
+Reconhece de Utilidade Pública a Asso- ciação Comunitária dos Moradores da Imaculada Conceição, e dá outras providências.
 
-O GOVERNADO R DO ESTADO DA PARAÍBA:
-
-sanciono a seguinte Lei:
+O GOVERNADO R DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 Art. lQ - Fica reconhecida de Utilidade Pública, a Associação Comunitária dos Moradores da Imaculada Conceição, com sede e foro à rua Francisco Marques da Fonseca, 701 - Bayeux-PB.
 

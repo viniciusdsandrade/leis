@@ -21,9 +21,7 @@ Altera dispositivos do art. 118 e acrescenta incisos ao art. 127 da Lei Compleme
 
 O PRESIDENTE DO TRIBUNAL DE JUSTIÇA DA PARAÍBA, no exercício do cargo de GOVERNADOR DO ESTADO DA PARAÍBA Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 1º** Dá nova redação à alínea "b" do inciso I do art. 118
-
-seguinte redação :
+**Art. 1º** Dá nova redação à alínea "b" do inciso I do art. 118 da Lei Complementar nº 96, de 03 de dezembro de 201 O, que passa a vigorar com a seguinte redação :
 
 "Art. 118 . ............ .. ....... .... ................ ...... ...
 
@@ -31,7 +29,7 @@ I - .......... .... ......... ..................... ......... .
 
 b) pelo exercício de função de diretor da ESMA, valor correspondente a dez por cento do subsídio do respectivo titular, e pela função de diretor adjunto da ESMA, no valor correspondente a cinco por cento do subsídio do respectivo titular;" (NR)
 
-**Art. 2º** Dá nova redação à alínea "g" do inciso I do art. 118 da Lei Complementar nº 96, de 03 de dezembro de 2010, que passa a vigorar com a
+**Art. 2º** Dá nova redação à alínea "g" do inciso I do art. 118 da Lei Complementar nº 96, de 03 de dezembro de 2010, que passa a vigorar com a seguinte redação:
 
 "Art. 118 . ....... ....... .... ... ... ........... ... ........... .
 
@@ -39,7 +37,7 @@ I - ..... ............ .. ............ .... .......... ........ .
 
 g) pelo exercício da Coordenadoria Estadual dos Juizados Especiais, da Coordenadoria Estadual da Infância e da Juventude, da Coordenadoria Estadual da Mulher em Situação de Violência Doméstica e Familiar e do Coordenador e os três adjuntos do Núcleo Permanente de Métodos Consensuais e Soluçã,,9- de Conflitos, no valor correspondente a cinco por cento do subsídio do respectivo i(ular;" (NR)
 
-**Art. 3º** Dá nova redação à alínea "d" do inciso I do art. 118
+**Art. 3º** Dá nova redação à alínea "d" do inciso I do art. 118 da Lei Complementar nº 96, de 03 de dezembro de 201 O, que passa a vigorar com a seguinte redação:
 
 "Art. 118 ........ ............... .......................... ..
 
@@ -47,7 +45,7 @@ I - ..................................................... .
 
 d) por cumulação de acervo processual, na mesma ou em outra comarca, no valor de até 1/3 (um terço) do respectivo subsídio, a ser fixado em resolução do Tribunal de Justiça, limitado a uma acumulação, na proporção dos dias trabalhados, e a disponibilidade financeiro-orçamentária;" (NR)
 
-**Art. 4°** Acrescentam os incisos IV e V ao art. 127 da Lei Complementar nº 96, de 03 de dezembro de 201 O, que passam a vigorar com a
+**Art. 4°** Acrescentam os incisos IV e V ao art. 127 da Lei Complementar nº 96, de 03 de dezembro de 201 O, que passam a vigorar com a seguinte redação:
 
 "Art. 127 . ......... ...... ....................................... .
 

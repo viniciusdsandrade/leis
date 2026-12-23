@@ -51,30 +51,22 @@ Programa.: 48 - Transmissão e Distribuição de Energia Elétrica
 
 teGesfâbofePh^efosd^
 
-Cód/Função: 25 - Energia Cód/Subfunção: 752 - Energia Elétrica
+Cód/Função: 25 - Energia Cód/Subfunção: 752 - Energia Elétrica Tipo: Projeto Unid. Executora: SEINF Mod. Implementação: Direta Produto: Rede Distribuída Unid. Medida: km Região: Estado
 
-Produto: Rede Distribuída Unid. Medida: km Região: Estado
-
-Quantidade 34,5 0 0 0 34,5
-
-Natureza da Despesa 2004 2005 2006 2007 TOTAL Despesa Corrente : 0,00 0,00 0,00 0,00 0,00 Despesa de Capital: 392.574,00 0,00 0,00 0,00 392.574,00 Subtotal: 0,00 0,00 0,00 0,00 0,00 Demais Fontes: 2.127.043,00 0,00 0,00 0,00 2.127.043,00 Total: 2.519.617,00 0,00 0,00 0,00 2.519.617,00
+Metas Físicas 2004 2005 2006 2007 TOTAL Quantidade 34,5 0 0 0 34,5 DADOS FINANCEIROS Fonte: Tesouro Natureza da Despesa 2004 2005 2006 2007 TOTAL Despesa Corrente : 0,00 0,00 0,00 0,00 0,00 Despesa de Capital: 392.574,00 0,00 0,00 0,00 392.574,00 Subtotal: 0,00 0,00 0,00 0,00 0,00 Demais Fontes: 2.127.043,00 0,00 0,00 0,00 2.127.043,00 Total: 2.519.617,00 0,00 0,00 0,00 2.519.617,00
 
 Programa.: 49 - Infra-Estrutura de Saneamento Básico
 
-Ação;; Elaboração, Execuçãoe Gestão de Projetos delnfí^a^sW^umWiS '•'. • ÁleasRurais Cód/Função: 17- Saneamento Cód/Subfunção: 511- Saneamento Básico Rural
+Ação;; Elaboração, Execuçãoe Gestão de Projetos delnfí^a^sW^umWiS '•'. • ÁleasRurais Cód/Função: 17- Saneamento Cód/Subfunção: 511- Saneamento Básico Rural Tipo: Projeto Unid. Executora: SEINF Mod. Implementação: Direta Produto: Rede de distribuição expandida Unid. Medida: m Região: Estado
 
-Quantidade 6.812 0 0 0 6.812 Dados Financeiros
-
-Natureza da Despesa 2004 2005 2006 2007 j TOTAL Despesa Corrente 0,00 0,00 0,00 ojpo / 0,00 Despesa de Capital 0,00 0,00 0,00 oloo / 0,00 Subtotal 0,00 0,00 0,00 obo/ 0,00 Demais Fontes 1.072.046,00 0,00 0,00 f\*fr^ 1.072.046,00 Total 1.072.046,00 0,00 0,00 topo 1.072.046,00
+Metas Físicas 2004 2005 2006 2007 TOTAL Quantidade 6.812 0 0 0 6.812 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2004 2005 2006 2007 j TOTAL Despesa Corrente 0,00 0,00 0,00 ojpo / 0,00 Despesa de Capital 0,00 0,00 0,00 oloo / 0,00 Subtotal 0,00 0,00 0,00 obo/ 0,00 Demais Fontes 1.072.046,00 0,00 0,00 f\*fr^ 1.072.046,00 Total 1.072.046,00 0,00 0,00 topo 1.072.046,00
 
 PABX: 0\*\*Í95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945
 
 AçlioT&abàmçãõ^ Urbanas
 
-Cód/Função: 17- Saneamento Cód/Subfunção: 512- Saneamento Básico Urbano
+Cód/Função: 17- Saneamento Cód/Subfunção: 512- Saneamento Básico Urbano Tipo: Projeto Unid. Executora: SEINF Mod. Implementação: Direta Produto: Rede de distribuição expandida Unid. Medida: m Região: Estado
 
-Quantidade 13.557 13.557 0 0 27.114
-
-Natureza da Despesa 2004 2005 2006 ) 2007 TOTAL Despesa Corrente 0,00 0,00 koo If 0,00 0,00 Despesa de Capital : 484.000,00 36.710,86 0.00 / 0,00 520.710,86 Subtotal 0,00 0,00 oyooJ 0,00 0,00 : 3.118.000,00 2.156.155,30 0,00 5.274.155,30 Demais Fontes Total : 3.602.000,00 2.192.866,16 °'W 0,00 5.794.866,16
+Metas Físicas 2004 2005 2006 2007 TOTAL Quantidade 13.557 13.557 0 0 27.114 DADOS FINANCEIROS Fonte: Tesouro Natureza da Despesa 2004 2005 2006 ) 2007 TOTAL Despesa Corrente 0,00 0,00 koo If 0,00 0,00 Despesa de Capital : 484.000,00 36.710,86 0.00 / 0,00 520.710,86 Subtotal 0,00 0,00 oyooJ 0,00 0,00 : 3.118.000,00 2.156.155,30 0,00 5.274.155,30 Demais Fontes Total : 3.602.000,00 2.192.866,16 °'W 0,00 5.794.866,16
 
 PARX- Ci\*\*(0,S\ 693-1410 • Fax- Cí\*\*(QX\ fi?3-?344/6?3-9945

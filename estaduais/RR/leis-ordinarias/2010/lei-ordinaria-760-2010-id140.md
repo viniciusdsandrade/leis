@@ -445,7 +445,7 @@ Emenda N°G01
 
 TPO DE EMENDA: SUPRESSIVA ( ) SUBSTITUTIVA ( ) MODIFICATIVA ( X J ADITIVA( ) AGLUTINATIVA < )
 
-ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Secretaria da Estado da Fazenda 22000 Tribunal de Contas do Estado de Roraima IlOOO UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Operações Especiais 22005 Tribunal de Contas do Estado da Roraima 11Ò01 FUNCIONAL /PROGRAMATICA: 09.272.0061 FUNqONAL/ PROGRAMATICA: 01.032.0002 TITULO (AÇÃO): TÍTULO (AÇÃO): Contribuição da Formação do Patrimônio do Servidor 2114 Realização de Fiscalização, Financeira e Contábil 20 12 Público-PASEP
+CANCELAMENTO SUPLEMENTAÇÁO ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Secretaria da Estado da Fazenda 22000 Tribunal de Contas do Estado de Roraima IlOOO UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Operações Especiais 22005 Tribunal de Contas do Estado da Roraima 11Ò01 FUNCIONAL /PROGRAMATICA: 09.272.0061 FUNqONAL/ PROGRAMATICA: 01.032.0002 TITULO (AÇÃO): TÍTULO (AÇÃO): Contribuição da Formação do Patrimônio do Servidor 2114 Realização de Fiscalização, Financeira e Contábil 20 12 Público-PASEP
 
 NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VAi-OR
 
@@ -461,7 +461,7 @@ LEI N° 760 DE 15 DE JANEIRO DE 2010. -ESTIMA A RECEITA E FIXA A DESPESA DOESTAD
 
 EmendaN° 002 TPO DE EMENDA: SUPRESSIVA ( ) SUBSTITUTIVA ( ) MODIFICATrVA ( X) ADITIVA { ) AGLUTiNATIVA { )
 
-ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓD «O C\*RGAO: ÔRGÁO: Secretaria de Estado da Fazenda 22000 Ministério Público do Estado de Roraima 250 «0 UNtOADEORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Operações Especiais 22005 Ministério Público do Estado de Roraima 25f>01 FUNCIONAL /PROGRAMATICA: 09272.0061 FUNCIONAL/ PROGRAMATICA: 03.122: -0010
+CANCELAMENTO SUPLEMENTAÇÁO ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓD «O C\*RGAO: ÔRGÁO: Secretaria de Estado da Fazenda 22000 Ministério Público do Estado de Roraima 250 «0 UNtOADEORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Operações Especiais 22005 Ministério Público do Estado de Roraima 25f>01 FUNCIONAL /PROGRAMATICA: 09272.0061 FUNCIONAL/ PROGRAMATICA: 03.122: -0010
 
 "tcQbbbbees
 
@@ -489,7 +489,7 @@ Emenda N° 00 3
 
 TiPO DE EMENDA: SUPRESSIVA { ) SUBSTITUTIVA j ) MODIFICATIVA{ X) ADITIVA ( ) AGLUTINATIVA ( )
 
-ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Secretaria de Estado aa Fazenda 22C00 Tribunal de Justiça do Estado de Roraima 12000 ! UNIDACE ORÇAMENTARIA: UNIDADE ORÇAMENTARIA: Operações Especiais" ' " 22005 Tribunal de Justiça do Estado de Roraima 12001 .. FUNCIONAL /PROGRAMATICA: 09272.0061 "" FUNCIONAL/ PROGRAMATICA: 02.122.0003 TinjLÓ (AÇÃtÓ)i ' ~7 ~: r TÍTULO (AÇÃO): Contribuição da Formação do Patrimônio do Servidor Público 'PÁSÉP 2114, Construção das Instalações Predbis 3509
+CANCELAMENTO SUPLEMENTAÇÁO ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Secretaria de Estado aa Fazenda 22C00 Tribunal de Justiça do Estado de Roraima 12000 ! UNIDACE ORÇAMENTARIA: UNIDADE ORÇAMENTARIA: Operações Especiais" ' " 22005 Tribunal de Justiça do Estado de Roraima 12001 .. FUNCIONAL /PROGRAMATICA: 09272.0061 "" FUNCIONAL/ PROGRAMATICA: 02.122.0003 TinjLÓ (AÇÃtÓ)i ' ~7 ~: r TÍTULO (AÇÃO): Contribuição da Formação do Patrimônio do Servidor Público 'PÁSÉP 2114, Construção das Instalações Predbis 3509
 
 NATUREZA DA DESPESA \_ PONTE VALOR NATUREZA DA DESPESA FONTE VALOR
 
@@ -513,7 +513,7 @@ LEI N° 760 DE 15 DE JANEIRO DE 2010. "ESTIMA A RECEITA EFIXA A DESPESA DO ESTAD
 
 Emenda N°0O^\* TB?0 DEEMENDA: SUPRESSIVA ( ) SUBSTITUTIVA{ ) MODIFICATIVA ( X) ADITIVA ( ) AGLUTINATIVA ( )
 
-^\_^^^^ ESPECIFICAÇÃO CÓDIGO .ESPECIFICAÇÃO CÓDIGC? ORGAõ: :—" ÓRGÃO: .- : --v^. t . 7 Secretaria de Estado da Fazenda 22000 Tribunal de Justiçado Estado de Roraima 1200O WIOAOEORÇAMENTÁRIA: UNIPADE.ORÇAMENTÁRIA: Operações Especiais 22005 Tribunal de Justiçado Estado de Roraima- 12001 FUNCIONAL /PROGRAMATICA- 28.846.0061 FUNQONAL/ PROGRAMATICA\* 0ZO61J)Cr03
+CANCELAMENTO SUPLEMENTAÇÁO ^\_^^^^ ESPECIFICAÇÃO CÓDIGO .ESPECIFICAÇÃO CÓDIGC? ORGAõ: :—" ÓRGÃO: .- : --v^. t . 7 Secretaria de Estado da Fazenda 22000 Tribunal de Justiçado Estado de Roraima 1200O WIOAOEORÇAMENTÁRIA: UNIPADE.ORÇAMENTÁRIA: Operações Especiais 22005 Tribunal de Justiçado Estado de Roraima- 12001 FUNCIONAL /PROGRAMATICA- 28.846.0061 FUNQONAL/ PROGRAMATICA\* 0ZO61J)Cr03
 
 TÍTULO (AÇÃO): ~ TÍTULO (AÇÃO): Execução de Sentenças Judiciais 2037 Apreciação e Julgamento defeitos 2337
 
@@ -597,9 +597,7 @@ Obs.: ASecretaria deEstado do Planejamento e Desenvolvimemo Informará ao Secret
 
 LEI Nc 760 DE 15 DE JANEIRO DE 2010. "ESTIMA A RECEITA EFOCA A DESPESA OOESTADO DE RORAIMA PARA O EXERCÍCIO FINANCEIRO DE 2010." AUÍORIA: Comissão de Orçamento,FiscaBzaçIo Financeira, Tributação e Controle
 
-Emenda 0\*0 08 TIPO OE EMENDA: SUPRESSIVA ( ) SUBSTITUTIVA <) MODIFICATIVA {X) AOITIVA ( ) AGLUTINATIVA ( )
-
-ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CO0K3O ÔRÕÃÕI ~- • O ROAO: Secretaria'de Estado da Infra-Estrutura 21000 Secretariado Estado daInfra-Estrutura - 2100- O UNIDADE ORÇAMENTARIA: UNCDADE ORÇAMENTARIA: 21001 Secretaria de Estado da Infra-Estrutura 2100M fUNClQNAL /PROORAMÁTICA: 26782.0075 FUNCIONAL / PROGRAMATICA: \ 26.7I2.O075 dTULO ÍAçAo): • • TITULO |AÇ AO $ Manutenção de Rodovias Estaduais 222B ' 'Manutenção do Estradas Vicinais 222©
+Emenda 0\*0 08 TIPO OE EMENDA: SUPRESSIVA ( ) SUBSTITUTIVA <) MODIFICATIVA {X) AOITIVA ( ) AGLUTINATIVA ( ) CANCELAMENTO SUPLEMENTAÇÁO ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CO0K3O ÔRÕÃÕI ~- • O ROAO: Secretaria'de Estado da Infra-Estrutura 21000 Secretariado Estado daInfra-Estrutura - 2100- O UNIDADE ORÇAMENTARIA: UNCDADE ORÇAMENTARIA: 21001 Secretaria de Estado da Infra-Estrutura 2100M fUNClQNAL /PROORAMÁTICA: 26782.0075 FUNCIONAL / PROGRAMATICA: \ 26.7I2.O075 dTULO ÍAçAo): • • TITULO |AÇ AO $ Manutenção de Rodovias Estaduais 222B ' 'Manutenção do Estradas Vicinais 222©
 
 NATUREZA OA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALO R 3J.90.30 0101 4.000.000 3.3.90.39. - 6.4300.000 0101 - 3J.90.39 0101 2.000.000 -
 
@@ -623,7 +621,7 @@ AUTORIA: Mecias de Jesus, Célio Wanderiey, Chicão da Silveira, Sargento Dampsi
 
 Emenda N"009 TIPO DE EMENDA: SUPRESSIVA ( ) SUBSTITUTIVA() MODIFICATIVA (X) ADITIVA( ) AGLUTINATIVA ( )
 
-ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: . ÓRGÃO: Secretaria de Estado da Fazenda . 22000- . Assembléia Legislativa do Estado de Roraima Ó10O0 . UNIDADEORÇAMENTARIA: UNIDAQEORÇAMENTARIA: Operações Especiais 22005 Assembléia Legislativa do Estado de Roraima 010O1 FUNCIONAL/PROGRAMATICA' •' 28343.0061 FUNCIONAL/ PROGRAMATICA: 01.031.0001
+CANCELAMENTO SUPLEMENTAÇÁO ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: . ÓRGÃO: Secretaria de Estado da Fazenda . 22000- . Assembléia Legislativa do Estado de Roraima Ó10O0 . UNIDADEORÇAMENTARIA: UNIDAQEORÇAMENTARIA: Operações Especiais 22005 Assembléia Legislativa do Estado de Roraima 010O1 FUNCIONAL/PROGRAMATICA' •' 28343.0061 FUNCIONAL/ PROGRAMATICA: 01.031.0001
 
 TÍTULO (AÇÃO): TÍTULO (AÇÃO): Amortização de Encargos de Financiamento da Divida In tema 2073 Implementação das Atividades Legislativas 2011
 
@@ -637,9 +635,7 @@ META: suplementar recurso s naação Implamentação das Atividades Legislativas
 
 LEI N° 760 DE 15 DE JANEIRO DE 2010. "ESTIMA A RECEITA EFIXA A DESPESA DOESTADO DE RORAIMA PARAO EXERCÍCIO FINANCEIRO DE 2010." AUTORIA-Dep. Aureüna Medeiros Emenda N« 010
 
-T»0 DE EMENDA: SUPRESSIVA ( » SUBSTITUTIVA^ ) MODFICATiVA ( X) ADITIVA { ) AGLUTINATIVA ( )
-
-•ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDK30 ÓRGÃO: ÓRGÃO: Secretaria de Estado da Infra-Estrutura 2100\*3 UNIDADE ORÇAMENTARIA: UNIDADE ORÇAMENTARIA: . ^" Secretariada Estado da Infra-Estrutura 210O-1 FUNCIONAL I PROGRAMATICA:' FUNCIONAL/ PROGRAMATICA: 04122X7043
+T»0 DE EMENDA: SUPRESSIVA ( » SUBSTITUTIVA^ ) MODFICATiVA ( X) ADITIVA { ) AGLUTINATIVA ( ) CANCELAMENTO SUPLEMENTAÇÁO •ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDK30 ÓRGÃO: ÓRGÃO: Secretaria de Estado da Infra-Estrutura 2100\*3 UNIDADE ORÇAMENTARIA: UNIDADE ORÇAMENTARIA: . ^" Secretariada Estado da Infra-Estrutura 210O-1 FUNCIONAL I PROGRAMATICA:' FUNCIONAL/ PROGRAMATICA: 04122X7043
 
 TÍTULO (AÇÃO): TITULO (AÇAÒ1 ' ~"; "—T" Manutenção o Recuperação de Prédios PúbBcos 2299
 
@@ -711,7 +707,7 @@ LEI N° 760 DE 15 DE JANEIRO DE 2010'
 
 EmendaN\*013 »IPO DE EMENDA: SUPRESSIVA ( ) SUBSTITUTIVA ( ) MODIFICATIVA { X) ADITIVA ( ) AGLUTINATIVA (..)
 
-ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ORGAO: ÓRGÃO:. . . - Secertária dê Estado da agricultura, Pecuária e 18000 .Abastecimento^.. UNIOADE ORÇAMENTÁRIA: UNIOADE ORÇAMENTARIA: • Secertária de Estado da agricultura, Pecuáríae 18001 •\*. . Abastecimento . '"'..• . FUNCIONAL/PROGRAMATICA: - "FUNCIONAL/ PROGRAMATICA: 20.605.0034 TITULO (AÇÃO): TrrULO(AÇAO): Ampliação e Manutenção da Capacidade de 2043 Processamento de Irtsurhos è Produtos
+CANCELAMENTO SUPLEMENTAÇÁO ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ORGAO: ÓRGÃO:. . . - Secertária dê Estado da agricultura, Pecuária e 18000 .Abastecimento^.. UNIOADE ORÇAMENTÁRIA: UNIOADE ORÇAMENTARIA: • Secertária de Estado da agricultura, Pecuáríae 18001 •\*. . Abastecimento . '"'..• . FUNCIONAL/PROGRAMATICA: - "FUNCIONAL/ PROGRAMATICA: 20.605.0034 TITULO (AÇÃO): TrrULO(AÇAO): Ampliação e Manutenção da Capacidade de 2043 Processamento de Irtsurhos è Produtos
 
 NATUREZA DA DESPESA FONTE VALOR NATUREZA CÁ DESPESA FONTE VALOR
 
@@ -735,9 +731,7 @@ LEI N° 760 DE 15 DE JANEIRO DE 2010
 
 "ESTIMA ÂRECEITA EFKA ADESPESA pO ESTADO DE RORAIMA PARAO EXERClCK) FINANCEIRO DE 2010," AUTORIA:- Dep. Chicão da Silveira «
 
-Emenda IfOW-A TIPO DE EMENDA: SUPRESSIVA ( ) SUBSTITUTIVA{ ) MODIFICATIVA (X) ADITIVA ( ) AGLUTINATtVA ( )
-
-ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: ~\* ~—i Secertáriadé Estado da agricultura,Pecuária o Secertária dé Estado da agricultura. Pecuária e Abastecimento .'••'' 18000 10000 Abastecimento ' • IUNIDADE ORÇAMENTARIA: .' " '- . UNDADE-ORÇAMENTARM: '. . • Secertária de Estado dá agricultura, Pecuária e Secertária de Estadoda agricultura, Pecuária e Abastecimento 18001 18001 Abastecimento' FUNCIONAL /PttQORAMÀTrCA: 20.605.0034 FUNqONAL / PROGRAMATICA: 20.6O5JJO3-\*\* dWLO(AÇAO): . • \* ' ! TtTULO(AçAp): ' ' ;• '; '\_. .•'•.- Ampltaçãoe Manutenção dá Capacidadede Ampliação e Manutenção da Capacidade dé Prccesaámertto do Iraurnos e Produtos, 2043 2043 Proces,sa.merTto deJrgumos.&Produtps'" ..
+Emenda IfOW-A TIPO DE EMENDA: SUPRESSIVA ( ) SUBSTITUTIVA{ ) MODIFICATIVA (X) ADITIVA ( ) AGLUTINATtVA ( ) CANCELAMENTO SUPLEMENTAÇÁO ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: ~\* ~—i Secertáriadé Estado da agricultura,Pecuária o Secertária dé Estado da agricultura. Pecuária e Abastecimento .'••'' 18000 10000 Abastecimento ' • IUNIDADE ORÇAMENTARIA: .' " '- . UNDADE-ORÇAMENTARM: '. . • Secertária de Estado dá agricultura, Pecuária e Secertária de Estadoda agricultura, Pecuária e Abastecimento 18001 18001 Abastecimento' FUNCIONAL /PttQORAMÀTrCA: 20.605.0034 FUNqONAL / PROGRAMATICA: 20.6O5JJO3-\*\* dWLO(AÇAO): . • \* ' ! TtTULO(AçAp): ' ' ;• '; '\_. .•'•.- Ampltaçãoe Manutenção dá Capacidadede Ampliação e Manutenção da Capacidade dé Prccesaámertto do Iraurnos e Produtos, 2043 2043 Proces,sa.merTto deJrgumos.&Produtps'" ..
 
 NATUREZA DA DESPESA >• FONTE VALOR NATUREZA DA DESPESA ; FONTE VÀLORÍ 4.430.51 \*- 01 Oi . ~- 3^3.9Ò".39 "~"'" •" " 50.000 bibi "mjüxi'. • ' • ' •
 
@@ -775,6 +769,8 @@ LEI N° 760 DE 15 DE JANEIRO DE 2010 "ESTIMA ARECEITA EFKA ADESPESA DO ESTADO DE
 
 TIPO DE EMENDA SUPRESSIVA () SUBSTITUTIVA{ ) MODIFiCATiVA (X) ADITIVA ( ) AGLUTINATIVA ( ) EmendaN°015
 
+CANCELAMENTO SUPLEMENTAÇÁO
+
 ESPEdFICAÇA?" CÓDIGO ESPECFICAÇÂO CÓDIGO ÕRGAor ÓRGÃO:
 
 Secretaria de Estado da Educação, Cultura e Desportos 17000 UNDAC6 ORÇAMENTARIA: UNIDADE ORÇAMENTARIA: FUNDEB 17006 FUNCIONAL /PROGRAMATICA FUNCIONAL/ PROGRAMATICA: 12.361.0080 •BTÜLO (AÇAOJS •'• TlTULOtAÇÃO): Reforma de Unidades Educacionais do'Ensino Fundamental ' 2364
@@ -795,9 +791,7 @@ META: Recuperação dá Escola deEnsino Fundamental Sadoc Pereira nomuniciplo de
 
 LEI N° 760 DE 15 DE JANEIRO DE 2010. "ESTIMA A RECEITA E FIXA A DESPESA DO ESTADO DE RORAIMA PARA O EXERCÍCIO RNANCEIRO DE 2010." AUTORIA Dep. Chico Guerra
 
-Emenda Na 016 TIPO DE EMENDA: SUPRESSIVA ( ) SUBSTITUTIVA( } MODIFICATIVA ( X) ADITIVA { ) AGLUTINATIVA { )
-
-ESPECIFICAÇÃO CÓDIGO • . ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Secretaria de Estado do Trabalho e Bem Estar Social 230O0 • UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTARIA: Fundo Estadual de Assistência Social 230O2 \* FUNCIONAL (PROGRAMATICA FUNCIONAL/PROGRAMATICA: 08.2444)05\*
+Emenda Na 016 TIPO DE EMENDA: SUPRESSIVA ( ) SUBSTITUTIVA( } MODIFICATIVA ( X) ADITIVA { ) AGLUTINATIVA { ) CANCELAMENTO SUPLEMENTAÇÁO ESPECIFICAÇÃO CÓDIGO • . ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Secretaria de Estado do Trabalho e Bem Estar Social 230O0 • UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTARIA: Fundo Estadual de Assistência Social 230O2 \* FUNCIONAL (PROGRAMATICA FUNCIONAL/PROGRAMATICA: 08.2444)05\*
 
 TÍTULO (AÇÃO): • TÍTULO (AÇÃO): \* Cofinanciamento de Ações da Proteção Social Especial em Parceria om Outros órgãos ,\_.,'• 't 2352 .
 
@@ -879,7 +873,7 @@ NATUREZA DA DESPESA l FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 44.90.51 I OiO
 
 LEI NB 760 DE 15 DE JANEIRO DE 2010. "ESTIMA ARECEITA EFOCA ADESPESA DO ESTADO DE RORAIMA PARAQ.EXERJÇfclÓ FINANCEIRO DE 2010." AUTORIA Dep..Ercl de Moraes ••.-••- 'EmírídáfrMMO T8»0 DE EMENDA: SUPRESSIVA ( ) SUBSTITUTIVA( ) MODIFICATiVA {X) ADITIVA.( ) AGLUTINATIVA ( )
 
-ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CODãGO ÓRGÃO: ÓRGÃO: - . Secretaria de Estado da Infra-Estrutura 210O0 UNIDADE ORÇAMENTARIA: UNIDADE ORÇAMENTARIA: ~~ Secretaria de Estado da, Infra-Esliutdra FUNCIONAL/PROGRAMATICA • .-' '• "-" • " •> • . FUNCIONAL /PROGRAMATICA Z5.r52Í0!í48 UTULOtAÇÃO): • TÍTULO (AÇÃO):, T^T" •. - •• . . -..;.. •• Etaboraelo,.Execução e Gestão de Projetos dé Infra. IBstrutura em Energia Elétrica ": •••345x0;
+CANCELAMENTO SUPLEMENTAÇÁO ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CODãGO ÓRGÃO: ÓRGÃO: - . Secretaria de Estado da Infra-Estrutura 210O0 UNIDADE ORÇAMENTARIA: UNIDADE ORÇAMENTARIA: ~~ Secretaria de Estado da, Infra-Esliutdra FUNCIONAL/PROGRAMATICA • .-' '• "-" • " •> • . FUNCIONAL /PROGRAMATICA Z5.r52Í0!í48 UTULOtAÇÃO): • TÍTULO (AÇÃO):, T^T" •. - •• . . -..;.. •• Etaboraelo,.Execução e Gestão de Projetos dé Infra. IBstrutura em Energia Elétrica ": •••345x0;
 
 . NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE . tái»\*v': .- . . » •• • . •' . • -.': 4450.51 \ 01Q1 :... . -.-'..<â8OJDO0- ... .v . . • •\* . ••'•'"• . • ." ' \_. . . .
 
@@ -969,7 +963,7 @@ GOVERNO DO ESTADO OE RORAIMA . . " Amazônia Patrimônio dos Brasileiros "
 
 LEI N° 760 DE 15 DE JANEIRO DE 2010. "ESTIMA A RECEITA EFOCA A DESPESA DO ESTADO DE RORAIMA PARAO EXERCÍCIO FINANCEIRO DE 2010." AUTORIA Dep. Erci de Moraes Emend)aNo024 TIPO DE EMENDA SUPRESSIVA <) SUBSTITUTIVA ( ) MODIFICATIVA ( X) ADITIVA ( ) AGLUTINATIVA ( )
 
-ESPECIFICAÇÃO CÓDIGO ESPEaFICAÇAO CÓDIGO ÓRGÃO: ' • ".. ÓRGÃO: . '•";•'•' Secretaria de Estadoda Educação,Culturae Desportos. 1700O UNIDADE ORÇAMENTÁRIA: - UNIDADEORÇAMENTARIA: •V Secretariade Estadoda Educação,Cultura e Desportos. ...>1ÍBO\*'.V.^- FUNCIONAL / PROGRAMATICA:. . FUNCIONAL /PRÓGRAMATtCA \* >;-" \*.\X}\ ?$74í^í#> TITULO (AÇÃO): . • - TITULO (AÇÃO): .. "• •' •••••> • • • • '' \* • Reforma de Unidades Desportivas '. . ..-".. . • :'"'.'.'' .•£•£•:"\*••.;. NATUREZA DA DESPESA FQNTE\* . VALOR . NATUREZA DÀDESPÉSA .CFONTE. .Jv t^M&\*'-:'^ !-. "1 3.3.90.39 0101 :;;v.-V-'V^O^Oz^. i ; •••- •\* • •• • • T"^^ . " '.\*.\* '•• •.' • •• • - ••- : •' •• '••' •. V ••'-!• -
+CANCELAMENTO SUPLEMENTAÇÁO ESPECIFICAÇÃO CÓDIGO ESPEaFICAÇAO CÓDIGO ÓRGÃO: ' • ".. ÓRGÃO: . '•";•'•' Secretaria de Estadoda Educação,Culturae Desportos. 1700O UNIDADE ORÇAMENTÁRIA: - UNIDADEORÇAMENTARIA: •V Secretariade Estadoda Educação,Cultura e Desportos. ...>1ÍBO\*'.V.^- FUNCIONAL / PROGRAMATICA:. . FUNCIONAL /PRÓGRAMATtCA \* >;-" \*.\X}\ ?$74í^í#> TITULO (AÇÃO): . • - TITULO (AÇÃO): .. "• •' •••••> • • • • '' \* • Reforma de Unidades Desportivas '. . ..-".. . • :'"'.'.'' .•£•£•:"\*••.;. NATUREZA DA DESPESA FQNTE\* . VALOR . NATUREZA DÀDESPÉSA .CFONTE. .Jv t^M&\*'-:'^ !-. "1 3.3.90.39 0101 :;;v.-V-'V^O^Oz^. i ; •••- •\* • •• • • T"^^ . " '.\*.\* '•• •.' • •• • - ••- : •' •• '••' •. V ••'-!• -
 
 • • -. • ; -—. -J . .'' .. TOTAL - . TOTAL . • • -. . -10.025 (
 
@@ -987,7 +981,7 @@ LEI N° 760 DE 15 DE JANEIRO DE 2010. "ESTIMA A RECEITA EFIXA A DESPESA DO ESTAD
 
 Emenda N"025 TIPO DE EMENDA SUPRESSIVA ( ) SUBSTITUTIVA ( ) MODIFICATIVA'( X) ADITIVA ( ) AGLUTINATIVA ( )
 
-ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: -
+CANCELAMENTO SUPLEMENTAÇÁO ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: -
 
 ÓRGÃO: ÓRGÃO: •Secretaria de' Estado da Educação, Cultura e Desportos 170O0 Secretaria de Estadoda Educação, Culturao Desportos- - 17000 UNIDADE ORÇAMENTARIA:, • UNIDADE ORÇAMENTÁRIA: . Secretariada Estado da Educação, Cultura e Desportes ' ": '.17Ó0l Secretária de Estado da Educação. Cultura e Desportos • 17001V"'\* FUNCIONAI. /.PROGRAMATICA • . 27.812.0030 TUNCÍÒNAL/ PROGRAMATICA. 27Í1Í0030 TÍTULO (AÇÃO):
 
@@ -1005,7 +999,7 @@ NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 3390.39 0101 139
 
 LEI N° 760 DE 15 DE JANEIRO DE 2010. "ESTIMAA RECEITA E FOCA A DESPESA DOESTADO OERORAIMA PARAO EXERCÍCIO FINANCEIRO DE 2010." AUTORIA Dep. Flávio Chaves Em.«rida N° 026 TfPO OE EMENDA SUPRESSIVA ( ) SUBSTITUTIVA ( ) MODIFICATiVA (X) ADITIVA () AGLUTINATIVA ( )
 
-ESPECIFICAÇÃO CÓDIGO ESPECFICAÇÂO. CÓDIGO ORGAO-. : ORGAO: Secretaria de Estado da Agricultura, Pecuária e 13O00 Abastecimento UNIDADE ORÇAMENTARIA: UNIOADEORÇAMENTARIA: Secretaria de Estado da Agricultura, Pecuáríae Abastecimento 18C0Í
+CANCELAMENTO SUPLEMENTAÇÁO ESPECIFICAÇÃO CÓDIGO ESPECFICAÇÂO. CÓDIGO ORGAO-. : ORGAO: Secretaria de Estado da Agricultura, Pecuária e 13O00 Abastecimento UNIDADE ORÇAMENTARIA: UNIOADEORÇAMENTARIA: Secretaria de Estado da Agricultura, Pecuáríae Abastecimento 18C0Í
 
 FUNCIONAL /PROGRAMÃTrCA FUNCIONAL/ PROGRAMATICA 20.6O-U0073. TITULO (AÇÃO): > "IrnÍLoJÃçÃo^""""\* ~ '" -. '/ ' A polo ao Desenvótvlmentoda Produção Vegetal . 2208 ...'•.... • • •• NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VAaLOR . 3.3.90.32 . 0101 1.000.000 '•-.•:. :• • ••••:.. V ... \*
 
@@ -1049,7 +1043,7 @@ LEI N° 760 DE 15 DE JANEIRO DE 2010. "ESTIMA A RECEITA E FIXA A DESPESA DO ESTA
 
 Emenda N"028 TPO 0E EMENDA: SUPRESSIVA ( ) SUBSTITUTIVA ( ) MODFICATIVA ( X) ADITIVA ( ) AGLUTINATIVA ( )
 
-ESPECFICAÇÂO CÓDIGO ESPECFICAÇÂO CÓDIGO ÓRGÃO: \ ÓrtÒAÓ: - • • '. '.- • Secretaria de Estado da Infra-Eatrutura \* 21000. UNIOA^ ORÇAMENTARIA' . ... .^ UNJDADEORÇAMENTARIA:. •"'•'.".•• ' Secretaria d» Estado da Infra-estrutura 21001
+CANCELAMENTO SUPLEMENTAÇÁO ESPECFICAÇÂO CÓDIGO ESPECFICAÇÂO CÓDIGO ÓRGÃO: \ ÓrtÒAÓ: - • • '. '.- • Secretaria de Estado da Infra-Eatrutura \* 21000. UNIOA^ ORÇAMENTARIA' . ... .^ UNJDADEORÇAMENTARIA:. •"'•'.".•• ' Secretaria d» Estado da Infra-estrutura 21001
 
 FUNCIONAL / PROGRAMATICA' f FUNCIONAL/PROGRAMÂTiCA Y . ' •-. ''•'"' 2&yè2^irjò>75 ': . TITULO (AÇÃO):. TfrULa(AÇÃO): . • • .' ', . • - • •• . - •.-,•.'. .'.-. ' ^ •"• Manutenção de Estradas Vtcinars •. 'i.--/.. v. ,••.•; "íBít •;>• '•
 
@@ -1129,9 +1123,7 @@ Obs.: A Secretária de.Estado do Planejamento e Desenvolvimento infonnará aoSec
 
 LEI N° 760 DE 15 DE JANEIRO DE 2010 "ESTIMA A RECEITA EFKA ADESPESA DO ESTADO DE RORAIMA PARAO EXERCÍCIO FINANCEIRO DE 2010." AUTORIA Dep. Ivo Som
 
-Emenda N° 032 TFO DE EMENDA SUPRESSIVA ( ) SUBSTITUTIVA( ) MODIFICATiVA (X) ADITIVA ( ) AGLUTINATIVA { )
-
-ESPEaFICAÇAO T CÓDIGO ESPECFICAÇÂO CONGO ÓRGÃO: ÓRGÃO: • • - ' • " V'' .. "" Secretaria de Estado daEducação, Cultura • Desportos 17000 Secretaria de Estado da Educação, Cultura e Desportos '17Í0Í\* UNIDADE ORÇAMENTARIA: . ' !"^—"" UNrDADEORÇAMENTÁRIA . . ". \" ^Çtv-v Secretaria deEstado daEducação,"Cultura e Desportos 17001 Secretariade Estado da Educação,Cultura e Desportos #\*«»\* FWOONALVPROGRAMATICA . 13.392.0031 FUNqONAL/PROGRAMATICA: . ^í^âS9W« TiufLO.^ÇAO): • ~" r~" TmíLOíAÇAÒV"^ \*. • • " ~ Fottaleclmentoda Atividades Culturais Fortalecimento da"Atividades ÇujtorálsV 2110 tf^ffifrS NATUREZA DA DESPESA \_,. • -FONTE .. VALOR . NATUREZADADESPEJA : , VFJçáff^:: \_ \_ 3.3.90.37 0101 75.000 3.3.90.39. oidi • -jrsjooo '.— • • •l ,' • . — — .
+Emenda N° 032 TFO DE EMENDA SUPRESSIVA ( ) SUBSTITUTIVA( ) MODIFICATiVA (X) ADITIVA ( ) AGLUTINATIVA { ) CANCELAMENTO SUPLEMENTAÇÁO ESPEaFICAÇAO T CÓDIGO ESPECFICAÇÂO CONGO ÓRGÃO: ÓRGÃO: • • - ' • " V'' .. "" Secretaria de Estado daEducação, Cultura • Desportos 17000 Secretaria de Estado da Educação, Cultura e Desportos '17Í0Í\* UNIDADE ORÇAMENTARIA: . ' !"^—"" UNrDADEORÇAMENTÁRIA . . ". \" ^Çtv-v Secretaria deEstado daEducação,"Cultura e Desportos 17001 Secretariade Estado da Educação,Cultura e Desportos #\*«»\* FWOONALVPROGRAMATICA . 13.392.0031 FUNqONAL/PROGRAMATICA: . ^í^âS9W« TiufLO.^ÇAO): • ~" r~" TmíLOíAÇAÒV"^ \*. • • " ~ Fottaleclmentoda Atividades Culturais Fortalecimento da"Atividades ÇujtorálsV 2110 tf^ffifrS NATUREZA DA DESPESA \_,. • -FONTE .. VALOR . NATUREZADADESPEJA : , VFJçáff^:: \_ \_ 3.3.90.37 0101 75.000 3.3.90.39. oidi • -jrsjooo '.— • • •l ,' • . — — .
 
 '' ' . ' . .- -. . ' ,-.\*".\* \*\* TOTAL ..TOTAL . .75.000 .-• ....:'? V ' .. r"$jopa. META: Promover o intercâmbio cultural entre Brasil/VonezuelaiGuiana. Obs: ASecretaria de Estado do Planejamento eDesenvolvimento Infonnará ao Secretário de Estado da Educação, Cultura« Desportos avinculação dos reair»\*». desta Emenda Parlamentar, priorizando suaexecução noexercício de 2010. . .v:^. •\*.-..
 
@@ -1145,9 +1137,7 @@ LEI N° 760 DÉ 15 DE JANEIRO DE 2010 "ESTIMA ARECEÍTA EFOCA AOESPESA DO ESTADO
 
 TPÓTJE EMENDA SUPRESSIVA ( ) SUBSTITUTIVA ( ) MODIFICATIVA ( X) ADITIVA ( ) AGLUTINATIVA ( )
 
-Emenda N° 033
-
-ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO. CÓDIGO ORGAp: -••: • • r7~T ' ' '••" ' ÓRGÃO: '. — ~ ' I '• Secretária de JEstadO da Educação, Cultura e Desportos 17000 Secretaria de Estado da Educação, Cultura e Desportos 17000 UNfDADEORÇAMENTARIA::•\_. .' UNIDADE ORÇAMENTÁRIA " " ~- ' 8ecretarfa de Estadoda Educação,Culturao Desportos 17001 Secretaria de Estado da Educação, Cultura e Desportos 17001
+Emenda N° 033 CANCELAMENTO SUPLEMENTAÇÁO ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO. CÓDIGO ORGAp: -••: • • r7~T ' ' '••" ' ÓRGÃO: '. — ~ ' I '• Secretária de JEstadO da Educação, Cultura e Desportos 17000 Secretaria de Estado da Educação, Cultura e Desportos 17000 UNfDADEORÇAMENTARIA::•\_. .' UNIDADE ORÇAMENTÁRIA " " ~- ' 8ecretarfa de Estadoda Educação,Culturao Desportos 17001 Secretaria de Estado da Educação, Cultura e Desportos 17001
 
 ÇFUNCICiNAL /PROORAMÁTICA 13392.0031 FUNCTOHAL/PROGRAMATICA: 13.392.0031 TtTUCO.fAÇAO): ••' .• - ~\* TÍTULO (AÇAÕT " : ~ Fortalecimento da Atividades Culturais 2110 Fortalecimento da Atividades Culturais 2110
 
@@ -1182,6 +1172,8 @@ BOAVISTA, 15 DE JANEIRO DE 2010 DÍáfÍÔ Oficial PÂG;23:
 "Amazônia Patrimônio dos Brasileiros "
 
 LEI N° 760 DE 15 DE JANEIRO DE 2010 "ESTIMA A RECEITA E FOCA A DESPESA DO ESTADO DE RORAÍMA PARAO EXERCÍCIO RNANCEIRO DE.2010." AUTORIA: Dep. IvoSom Eme nda N° 035 TIPO DE EMENDA SUPRESSIVA { ) SUBSTITUTIVA ( ) MODIFICATiVA ( X) ADITIVA{ ) AGLUTINATIVA ( )
+
+CANCELAMENTO SUPLEMENTAÇÁO
 
 ESPECIFICAÇÃO ~ CÓDIGO ESPECFICAÇÂO CÓDIGO ÓRGÃO: — ÓRGÃO: Secretaria de Estado da Segurança Pública 19OÓ0 UNIDADE ORÇAMENTARIA: ' ' " '. " . - UNIDADE ORÇAMENTARIA' Corpo de Bombeiros Militar do Estado de Roraima . 190Ò2 FUNCIONAL /PROGRAMATCA -..- - : •• . FUNCIONAL/ PROGRAMATICA: . '.'..%/, --06--.18Z0037- :. TITULO(AÇÃO): . TITULO (AÇÃO): '.•••••." Amptiação das Unidades de Bombeiros Militares 3495 .• . • ; • - v ' ' '; '• ' '': ' NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR • -..-....
 
@@ -1229,6 +1221,8 @@ EmendaN" C37
 
 TIPO DE EMENOA: SUPRESSIVA ( ) SUBSTITUTIVA ( ) MODIFICATIVA { X) ADITIVA ( ) AGLUTINATIVA ( )
 
+CANCELAMENTO SUPLEMENTAÇÁO
+
 ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: / ÓRGÃO: • Secretaria de Estado da Infra-estrutura 21000 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA ' Secretaria de Estado dá Infra-estrutura 210O1
 
 FUNCIONAL /PROGRAMATICA FUNqONAL/ PROGRAMATICA ••-• 25.752X)048. TJTULO (AÇÃO): • s . TÍTULO{AÇÃO): : Elaboração, Execução e Gestão de Projetos de Infra- 34SO Estrutdra em Energia Elétrica
@@ -1250,6 +1244,8 @@ LEI N° 7è0 DE 15 DE JANEIRO DE 2010 -ESTIMA A RECEITA EFOCA A DESPESA DOESTADO
 Emenda N° 038
 
 TIPO DE EMENDA SUPRESSIVA ( ) SUBSTITUTIVA( ) MODIFICATIVA (X) ADITIVA ( ) AGLUTINATIVA { )
+
+CANCELAMENTO SUPLEMENTAÇÁO
 
 ESPECFICAÇÂO CÓOK30 ESPEaFICAÇAO CÓDIGO . ÓRGÃO: ÓRGÃO: • Secretariado Estado da Infra-estrutura 2I00O
 
@@ -1299,7 +1295,7 @@ LEI N° 780 DE 15 DE JANEIRO-DE 2010
 
 Emendai N°Ó40 TIPO DE EMENDA SUPRESSIVA ( ) SUBSTITUTIVA( ) MODIFICATiVA <X) ADITIVA ( ) AGLUTINATIVA ( )
 
-ESPECFICAÇÂO CÓDIGO ESPECFICAÇÂO CÓDIGO oRGAõi ; ~~~~ ORGÀO: ! . .\_.••' """" - Secretaria de Estado da Educação, Cultura e Desportos . ' ' '. 17000 •Secretaria de Estado daEducação, Ciifturae Desporto» Í7O05: UNIDADEORÇAMENTÁRIA: ] ~ . •/ UNÇADE ORÇAMENTARIA ' " ; ;. v • Secretaria de Estado dá Educação, Cultura a Desportos '• '. \*'•"'.' 17Ò0i: Secretaria dé Estado daEducáçio,.^ FUNCIONAL /PROGRAMATICA- '•• .• . 27312.0030 roNaOWAL/PRO^MAirCAf.. :".-•[ \*yf? "v•.''>.:•':'i',''\*'• &ÊÊÊÊÊÊÊ0/- lÉiS
+CANCELAMENTO SUPLEMENTAÇÁO ESPECFICAÇÂO CÓDIGO ESPECFICAÇÂO CÓDIGO oRGAõi ; ~~~~ ORGÀO: ! . .\_.••' """" - Secretaria de Estado da Educação, Cultura e Desportos . ' ' '. 17000 •Secretaria de Estado daEducação, Ciifturae Desporto» Í7O05: UNIDADEORÇAMENTÁRIA: ] ~ . •/ UNÇADE ORÇAMENTARIA ' " ; ;. v • Secretaria de Estado dá Educação, Cultura a Desportos '• '. \*'•"'.' 17Ò0i: Secretaria dé Estado daEducáçio,.^ FUNCIONAL /PROGRAMATICA- '•• .• . 27312.0030 roNaOWAL/PRO^MAirCAf.. :".-•[ \*yf? "v•.''>.:•':'i',''\*'• &ÊÊÊÊÊÊÊ0/- lÉiS
 
 TÍTULO (AÇÃO): P"~~! • . •..,.-•-'. -• v 'TITULOiAÇAbKV: •" • •.';•' '-Í''J\:•:• V;'•;"•? Mtnutançáo e Implementação das Unidades Desportivas 2277 Construção deUrJo^des e^fo^Despórtlvo\*-^ -Ãifca•:-• '^^m.
 
@@ -1317,7 +1313,7 @@ Diário Oficial boavista, is de janeiro dè zojo
 
 LEI N° 760 PE 1Ç DE JANEIRQ DE 201.0 "ESTIMA A RECEITA EFIXA ADESPESA DO ESTADO DE RORAIMA PARAO EXERCfciO FINANCEIRO DÊ 2010." " AUTORIA Dep. Marcelo Cabral • EmertdaN<>04t TIRO pE EMENDA: SUPRESSIVA <) SUBSTITUTIVA!. ) MODIFICATIVA (X) ADITIVA ( ) AGLUTINATIVA 1 )
 
-ESPECIFICAÇÃO 'CÓDIGO ESPECIFICAÇÃO CÓDIGO 0ROA0: V ORSAO: -- -••- •••••';;•• '•";•'•-• \ . Secretaria de Estado d»Educação; Çyrtoraepejpprtos 170OO '.^W\_\_.Ui ..,..,!.. \)N.rDAr\* ORÇAMENTÁRIA; UNIpêpE ORÇAMENTARIA -^ v- ....... . i •'-...|~'j\|..'.?i'r''í"i':' FUNDEB .. '-70O6 HMÇtONAL /PROGRAMATICA: FUNCIONAL/ pgQQRAMATIgA ' . ' 12561JO080 WWWifAP\* ..." '."V. V '." Reforma do Unidades Educacionais, dp Ensino Fundamental . . 2364 ..'.! •...•• ,-'J.
+CANCELAMENTO SUPLEMENTAÇÁO ESPECIFICAÇÃO 'CÓDIGO ESPECIFICAÇÃO CÓDIGO 0ROA0: V ORSAO: -- -••- •••••';;•• '•";•'•-• \ . Secretaria de Estado d»Educação; Çyrtoraepejpprtos 170OO '.^W\_\_.Ui ..,..,!.. \)N.rDAr\* ORÇAMENTÁRIA; UNIpêpE ORÇAMENTARIA -^ v- ....... . i •'-...|~'j\|..'.?i'r''í"i':' FUNDEB .. '-70O6 HMÇtONAL /PROGRAMATICA: FUNCIONAL/ pgQQRAMATIgA ' . ' 12561JO080 WWWifAP\* ..." '."V. V '." Reforma do Unidades Educacionais, dp Ensino Fundamental . . 2364 ..'.! •...•• ,-'J.
 
 NATUREZA DA DESPESA 'FONTE VALOR NATUREZA DA DESPESA FONTE V-alOR
 
@@ -1333,9 +1329,7 @@ META: Reforma daescoias do Ensino Fundamental na comunidade §t XMmina no munic�
 
 LEI N° 7$0 DE 15 DE JANEIRO DE 2010
 
-"ESTIMA ARECEITA EFKA ADESPESA DO ESTADO p£ RORAIMA PARA OEXERCÍCIO RNANCEIRO DE 2010." AUTORÍA Dep. Marcelo Cabral • Em«nda N°042 TJPOPE EIPNPA: §U>RgSS|VÁf ) SUBSTITUTIVA( ) MODIFICATIVA(X) ADITIVA! ) AGLUTINATIVA( )
-
-ESPECFICAÇÂO CÓDIGO ESPECFICAÇÂO CÓOIGO • ORqAO: ÓRGÃO:
+"ESTIMA ARECEITA EFKA ADESPESA DO ESTADO p£ RORAIMA PARA OEXERCÍCIO RNANCEIRO DE 2010." AUTORÍA Dep. Marcelo Cabral • Em«nda N°042 TJPOPE EIPNPA: §U>RgSS|VÁf ) SUBSTITUTIVA( ) MODIFICATIVA(X) ADITIVA! ) AGLUTINATIVA( ) CANCELAMENTO SUPLEMENTAÇÁO ESPECFICAÇÂO CÓDIGO ESPECFICAÇÂO CÓOIGO • ORqAO: ÓRGÃO:
 
 Secretaria de Estadoda Educação, Cufuira e Desportos , 17C0O UNH)AT«pRÇAMPÍTÃaíA: UNIDADE ORÇAMENTARIA:
 
@@ -1359,7 +1353,7 @@ LEI N° 760 DE 15 DE JANEIRO DE 2010 "ESTIMA A RECEITA E FIXA A DESPESA DO ESTAD
 
 Emenda N° 043 TIPO DE EMENDA SUPRESSIVA ( ) SUBSTITUTIVA{ ) MODIFICATIVA ( X) ADITIVA ( ) AGLUTINATIVA { )
 
-ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO .ÓRGÃO: • ÓRGÃO: ,. Seçretaria'de Estado da Infra-Estrutura .21000.. • UNIDADE ORÇAMENTARIA: UNIDADE ORÇAMENTARIA Secretaria deEstado da Infra-Estrutura 21001 . . FUNCIONAL /PROGRAMATICA FUNCIONAL/ PROGRAMÃTJCA : 2&782Í075 ' TITULO (AÇÃO): TÍTULO (AÇÃO): Manutenção de Estradas Vicinais .2226
+CANCELAMENTO SUPLEMENTAÇÁO ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO .ÓRGÃO: • ÓRGÃO: ,. Seçretaria'de Estado da Infra-Estrutura .21000.. • UNIDADE ORÇAMENTARIA: UNIDADE ORÇAMENTARIA Secretaria deEstado da Infra-Estrutura 21001 . . FUNCIONAL /PROGRAMATICA FUNCIONAL/ PROGRAMÃTJCA : 2&782Í075 ' TITULO (AÇÃO): TÍTULO (AÇÃO): Manutenção de Estradas Vicinais .2226
 
 .. •
 
@@ -1381,7 +1375,7 @@ LEI N° 760 DE 15 DE JANEIRO DE 2010
 
 Emenda N° 044 TIPO DE EMENDA SUPRESSIVA ( ) SUBSTITUTIVA ( ) MODIFICATIVA (X) ADITIVA { ) AGLUTINATIVA ( )
 
-ESPECIFICAÇÃO CÓOtGO ESPECFICAÇÂO CÓDIGO ÓRGÃO: ÓRGÃO: Secretaria dé Estado da Infra-Estrutura 2190o;.' UNIDADE ORÇAMENTARIA: UNIDADE ORÇAMENTARIA • . Secretaria de Estado da Infra-Estrutura •'••' ? • ' . . . . :• FUNCIONAL /PROGRAMATICA FUNCIONAL/ fttÓÓOUlÃTJÇA TITULO(AÇÃO); TtTULO(AÇÃO): . i1."y.r-j. í!..»•':<:'
+CANCELAMENTO SUPLEMENTAÇÁO ESPECIFICAÇÃO CÓOtGO ESPECFICAÇÂO CÓDIGO ÓRGÃO: ÓRGÃO: Secretaria dé Estado da Infra-Estrutura 2190o;.' UNIDADE ORÇAMENTARIA: UNIDADE ORÇAMENTARIA • . Secretaria de Estado da Infra-Estrutura •'••' ? • ' . . . . :• FUNCIONAL /PROGRAMATICA FUNCIONAL/ fttÓÓOUlÃTJÇA TITULO(AÇÃO); TtTULO(AÇÃO): . i1."y.r-j. í!..»•':<:'
 
 Manutenção de Estrades.VrcEnátt •'.&&
 
@@ -1403,7 +1397,7 @@ LEI N° 760 DÉ 15 DE JANEIRO DE 2010 "ESTIMA A RECEITA E FOCA A DESPESA DOESTAD
 
 Emenda N° 045 TIPO DE EMENDA SUPRESSIVA ( ) SUBSTITUTIVA{ ) MODIFICATIVA (X) ADITIVA ( ) AGLUTINATIVA ( )
 
-ESPECIFICAÇÃO . CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: \ ! ~ Secretaria de Estado da Infra-Estrutura 210O0 UNIDADE ORÇAMENTARIA: UNIOADE ORÇAMENTARIA T Secretaria dé Estado da Infra-Estrutura 210 01 ITJNCIWÀL/PROGRAMATtCA. EUNÜÓNAL/ PROGRAMATICA 26.782.0075
+CANCELAMENTO SUPLEMENTAÇÁO ESPECIFICAÇÃO . CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: \ ! ~ Secretaria de Estado da Infra-Estrutura 210O0 UNIDADE ORÇAMENTARIA: UNIOADE ORÇAMENTARIA T Secretaria dé Estado da Infra-Estrutura 210 01 ITJNCIWÀL/PROGRAMATtCA. EUNÜÓNAL/ PROGRAMATICA 26.782.0075
 
 TÍTULO (AÇÃO); . TITULO JAÇAO): : .
 
@@ -1434,6 +1428,8 @@ LEI N° 760 DE 15 DE JANEIRO DE 2010. "ESTIMA A RECEITA EFKA A DESPESA DO ESTADO
 Emenda.N° 046
 
 TPO DE EMENDA SUPRESSIVA { ) SUBSTITUTIVAl ) MOOIF!CATiyA(X) ADITIVA ( ) AGLUTINATIVA ( )
+
+CANCELAMENTO SUPLEMENTAÇÁO
 
 Emenda N» 046 ESPECIRCAÇAO CÓDIGO ESPECIFICAÇÃO CÓÓK50 ÓRGÃO: ÓRGÃO: . Secretariada Estado d a Segurança Pública 1S00O wnOACE ORÇAMENTARIA: UNIDADE ORÇAMENTARIA: Polfcla CM! do Estado dé-Roralma 190O-1 HHC1C4<>L / WOGRAMÃT1ÇA fíJHÓÒm. /PROGRAMATICA 06.181 .G»03 7 TITULO (AÇÃO): CortstnJção-dePródlõPúbBcos . 3290> '••':-'--. .-•'•'.••' ' ' '\*• '"-.:' NATUREZADA DESPESA FONTE VALOR NATUREZA DÁ DESPESA FONTE . VALOaH ; 4.4.90.51 0101 1.(700.000 • •• • • . -'
 
@@ -1479,7 +1475,7 @@ EmendaN°047
 
 TIPO DE EMENDA: SUPRESSIVA ( ) SUBSTITUTIVA ( ) MODIFICATIVA ( X) ADITIVA {) AGLUTINATIVA ( )
 
-ESPEaFICAÇAO CÓDIGO' . ESPECIFICAÇÃO . . CÓDIGO ORGAO: ORGAO: SecreUriade Estado da Infra-Estrutura . •:^';'^'2twt.:.\*- '••'< UNIDADE ORÇAMENTARIA: UN1PA0E ORÇAMENTARIA: • ' . ' Secretaria do Estado daInfra-Eatrutura -.." " '•- .21001. ':.;; FUNCIONAL/PROGRAMATICA: FUNaONAL/ PROGRAMATICA: ' iwgÀps.v TITULO(AÇÃO): TITULO(AÇÃO):' , • Manutenção de Estradas Vicinais ' Í222S '
+CANCELAMENTO SUPLEMENTAÇÁO ESPEaFICAÇAO CÓDIGO' . ESPECIFICAÇÃO . . CÓDIGO ORGAO: ORGAO: SecreUriade Estado da Infra-Estrutura . •:^';'^'2twt.:.\*- '••'< UNIDADE ORÇAMENTARIA: UN1PA0E ORÇAMENTARIA: • ' . ' Secretaria do Estado daInfra-Eatrutura -.." " '•- .21001. ':.;; FUNCIONAL/PROGRAMATICA: FUNaONAL/ PROGRAMATICA: ' iwgÀps.v TITULO(AÇÃO): TITULO(AÇÃO):' , • Manutenção de Estradas Vicinais ' Í222S '
 
 | NATUREZA DA DESPESA - FONTE VALOR 1 NATUREZA DA DESPESA { FONTE VALOR j 3.3.90.» j 0101 1.OOQJ00O 1 1 1 - —j •
 
@@ -1493,9 +1489,7 @@ I j . TOTAL TOTAL • i 1.0O0.OCO I •META: Recuperação eimplantação devici
 
 . LEI N\* 760 DE 15 DE JANEIRO DE 2010 \*ESTIMA A RECEITA EFKAA DESPESA DO ESTADO DE RORAIMA PARAO EXERClCIO RNANCEIRO DE 2010." AUTORIA: Dep. RáU Lima •
 
-Emenda N\* 048 TIPO DE EMENDA: SUPRESSIVA <) SUBSTITUTIVA { ) MODIFICATIVA ( X) ADITIVA () AGLUTINAfíVA { )
-
-ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓ0I6O ORGAO: ORQAO: Secretaria de Estado da Educação, Cultura e Desportos , 1760O UMIDADE ORÇAMENTARIA: UNIOADE ORÇAMENTARIA: rs-»\*"
+Emenda N\* 048 TIPO DE EMENDA: SUPRESSIVA <) SUBSTITUTIVA { ) MODIFICATIVA ( X) ADITIVA () AGLUTINAfíVA { ) CANCELAMENTO SUPLEMENTAÇÁO ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓ0I6O ORGAO: ORQAO: Secretaria de Estado da Educação, Cultura e Desportos , 1760O UMIDADE ORÇAMENTARIA: UNIOADE ORÇAMENTARIA: rs-»\*"
 
 FUNDEB FUNCIONAL/PROGRAMATICA: /UMaONAL/ tyOgRAWATICA:
 
@@ -1521,7 +1515,7 @@ LEI N° 760 DE 15 DE JANEIRO DÊ 2010 "ESTIMA A RECEITA EFKAA DESPESA DO ESTADO 
 
 Emenda N° 049 TIPO DE EMENDA: SUPRESSIVA ( ) SU8ST1TUTIVA( ) MODIFICATiVA {X) ADITIVA ( ) AGLUTINATIVA ( }
 
-ESPEÇIFJCAÇAO CÓDIGO ESPECIFICAÇÃO . I CÓDIGO ÓRGÃO: ÓRGÃO: ~~~~ Secretaria de Estado da Educação, Cultura e ' Desportos 17OO0 UNIDAQfc ORÇAMENTARIA: ONÍDADÉ ORÇAMENTARIA: FUNDEB 170OS FUNCIONAL /PROGRAMÁTICAf FUNCIONAL / PROGRAMATICA: 12.3614080 TÍ1ULO (AçXoj:; .. TfTULO(AÇÃO): Reforma de Unidades Educacionais do Ensino fundamental 2J)<54
+CANCELAMENTO SUPLEMENTAÇÁO ESPEÇIFJCAÇAO CÓDIGO ESPECIFICAÇÃO . I CÓDIGO ÓRGÃO: ÓRGÃO: ~~~~ Secretaria de Estado da Educação, Cultura e ' Desportos 17OO0 UNIDAQfc ORÇAMENTARIA: ONÍDADÉ ORÇAMENTARIA: FUNDEB 170OS FUNCIONAL /PROGRAMÁTICAf FUNCIONAL / PROGRAMATICA: 12.3614080 TÍ1ULO (AçXoj:; .. TfTULO(AÇÃO): Reforma de Unidades Educacionais do Ensino fundamental 2J)<54
 
 NATUREZA OA DESPESA FONTE VALOR j NATUREZA DA DESPESA FONTE : VALOR ~ j 3.3.90.38 0134 500.000 —•-—— •—1 J J ; j j : : . ' . . ~""T -' 1 I ...... TOTAL 1 TOTAL j SCO.C0O META: Reforma de escolasestaduais no município de Ceroeòe.
 
@@ -1529,9 +1523,7 @@ NATUREZA OA DESPESA FONTE VALOR j NATUREZA DA DESPESA FONTE : VALOR ~ j 3.3.90.3
 
 " Amazônia Patrimônio dos Brasileiros "
 
-LEI N° 760 DE 15 DE JANEIRO DE 2010 "ESTIMA ARECEITA ÈFKA A DESPESA DO ESTADO DE RORAIMA PARAO EXERCÍCIO FINANCEIRO DE 2010 " AUTORIA: Dep, Remídio«Onaí ".'... Em«ndaN°050 TIPO DE EMENDA: SUPRESSIVA ( ) SUBSTITUTIVA ( ) MODIFICATiVA (X) ADITIVA ( ) AGLUTINATIVA ( )
-
-ESPECIFICAÇÃO CÓDIGO ESPECFICAÇÂO •CÓOGO ÓRGÃO: ÓRGÃO: ! : ' Secretariada Estado da Infra-estrutura 21 «00 UNIDADE ORÇAMENTARIA: UNIOADEORÇAMENTARIA: Secretaria do Estado da Infra-estrutura 21\*01 FUNaONAL/PROGRAMATICA: . ; 25.7524048 ' TITULO (ACAÕ7~~ "T : '~~~. [ ~~ •Elaporaçso,Execução e Gestão de Projetos de bifra- Estruttira em Energia Elétrica 34»S0 '•>• /•!!.? '."J!,:
+LEI N° 760 DE 15 DE JANEIRO DE 2010 "ESTIMA ARECEITA ÈFKA A DESPESA DO ESTADO DE RORAIMA PARAO EXERCÍCIO FINANCEIRO DE 2010 " AUTORIA: Dep, Remídio«Onaí ".'... Em«ndaN°050 TIPO DE EMENDA: SUPRESSIVA ( ) SUBSTITUTIVA ( ) MODIFICATiVA (X) ADITIVA ( ) AGLUTINATIVA ( ) CANCELAMENTO SUPLEMENTAÇÁO ESPECIFICAÇÃO CÓDIGO ESPECFICAÇÂO •CÓOGO ÓRGÃO: ÓRGÃO: ! : ' Secretariada Estado da Infra-estrutura 21 «00 UNIDADE ORÇAMENTARIA: UNIOADEORÇAMENTARIA: Secretaria do Estado da Infra-estrutura 21\*01 FUNaONAL/PROGRAMATICA: . ; 25.7524048 ' TITULO (ACAÕ7~~ "T : '~~~. [ ~~ •Elaporaçso,Execução e Gestão de Projetos de bifra- Estruttira em Energia Elétrica 34»S0 '•>• /•!!.? '."J!,:
 
 '•."•':•\*• jM^^mt^p^k; \- '; ./;P0NTÉ...'. '•'•'. Valor NATUREZA DADESPESA ' FONTE VA\*OR J7. y">tfV'«:\~... \W\:<-. ••:,,<'• •':•." •-'. • • 4.4.90.51 150J300 . 0101 . -L .••• ''.-W:'--; "\^'.\;. ••'.-'; ••'• •. • ' • • • . • ., ' - • • -•, •' >. •.• ' ••'.•••.•"•. • .. • .
 
@@ -1552,6 +1544,8 @@ boavista, 15 de janeiro de 2010 Diário Oficial PÁG31
 LEI N° 760 DE 15 DE JANEIRO DE 2010 "ESTIMA A RECEITA E FOCA A DESPESA DO ESTADO DE RORAIMA PARAO EXERCÍCIO RNANCEIRO DE 2010." AUTORIA: Dep. Remídio Monai
 
 Emenda N'051 TIPO OE EMENDA: SUPRESSIVA ( } SUBSTITUTIVA ( ) MODIFICATIVA ( X) ADITIVA ( ) AGLUTINATIVA ( )
+
+CANCELAMENTO SUPLEMENTAÇÁO
 
 ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO, CÓDIGO ÓRGÃO: ÓRGÃO: Secretaria de Estado da Infra-estrutura 21000 UNIOADE ORÇAMENTARIA: UNIDADE ORÇAMENTARIA: , •»>
 
@@ -1579,7 +1573,7 @@ LÉ! N° 760 DÉ 15 DE JANEIRO DE 2010 "ESTIMA A RECEITA E FiXAA DESPESA DO ESTA
 
 Emenda iN'052 TIPO DEEMENDA: SUPRESSIVA ( ) SUBSTITUTIVA ( ). MODIFICATIVA ( X) ADITIVA ( ) AGLUTINATIVA ( )
 
-ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ORGAO: ORGAO: ! Secretaria de Estado da Infra-estrutura 21O00 UNIDADE ORÇAMENTARIA: UNIOADE ORÇAMENTARIA: . ~~~ ~~ Secretaria de Estado daInfra-estrutura í21Ó« FUNCIONAL /PROGRAMATICA: FUNaONAL/PROGRAMATICA: 2s.7szpo±4;,: ,Vi> f|i i Bf ' TilULO (AÇÃO): titulo(açaõÍ •... •. • .•• :•; ;;-.-;^;;/=•-: Elaborarão. Execução eGestão de Projetos ààkífá/ Estrutura em Energia Elétrica ;' ::/.-,• : -j.t. \*' :$W. >. '
+CANCELAMENTO SUPLEMENTAÇÁO ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ORGAO: ORGAO: ! Secretaria de Estado da Infra-estrutura 21O00 UNIDADE ORÇAMENTARIA: UNIOADE ORÇAMENTARIA: . ~~~ ~~ Secretaria de Estado daInfra-estrutura í21Ó« FUNCIONAL /PROGRAMATICA: FUNaONAL/PROGRAMATICA: 2s.7szpo±4;,: ,Vi> f|i i Bf ' TilULO (AÇÃO): titulo(açaõÍ •... •. • .•• :•; ;;-.-;^;;/=•-: Elaborarão. Execução eGestão de Projetos ààkífá/ Estrutura em Energia Elétrica ;' ::/.-,• : -j.t. \*' :$W. >. '
 
 NATUREZADADESPESA ' FONTE ' VALOR NATUREZA DA DESPESA FONTE •••"•... 'c.yktm '
 
@@ -1627,7 +1621,7 @@ LEI N° 760 DE 15 DE JANEIRO DE 2010 "ESTIMA A RECEITA E FOCA A DESPESA DO ESTAD
 
 Emenda N° 054 TiPÓ DE EMENDA: SUPRESSIVA ( ) SUBSTITUTIVA( ) MODIFICATIVA (X) ADITIVA { ) AGLUTINATIVA ( )
 
-ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ORGAO: ÓRGÃO: Secretaria de Estado da Infra-Estrutura 21 «CO .UNIDADE ORÇAMENTARIA: UNIDADE ORÇAMENTARIA: Secretaria de Estado da Infra-Estrutura 21O01 .FUNCIONAL/PROGRAMATICA: . • FUNCIONAL/PROGRAMATICA: 28.782.0075 TiTULOrACAp): .". " TiTULOlAÇAO): • .-.•••• / , ' •' Manutenção de Estradas Vlcliiafs 2Z26
+CANCELAMENTO SUPLEMENTAÇÁO ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ORGAO: ÓRGÃO: Secretaria de Estado da Infra-Estrutura 21 «CO .UNIDADE ORÇAMENTARIA: UNIDADE ORÇAMENTARIA: Secretaria de Estado da Infra-Estrutura 21O01 .FUNCIONAL/PROGRAMATICA: . • FUNCIONAL/PROGRAMATICA: 28.782.0075 TiTULOrACAp): .". " TiTULOlAÇAO): • .-.•••• / , ' •' Manutenção de Estradas Vlcliiafs 2Z26
 
 . . NATUREZA OA DESPESA FONTE VALOR - NATUREZA DÁ DESPESA 'FONTE .... VA UOR . . • ' '•••' \* • • -..- • ' . 3.3.90.39 . 1.000000 0101. .••'•• • -' . ' - ,. .' . . • . ••• . . . ' .
 
@@ -1650,6 +1644,8 @@ LEINC DE 15 DE JANEIRO DE 2010
 "ESTIMA A RECEITA E FIXAA DESPESA 00 ESTADO DE RORAIMA PARAO EXERCÍCIO RNANCEIRO DÉ 2010." AUTORIA Dep. Ronaldo Trajano
 
 Emenda N° 055 TIPO DE EMENDA: SUPRESSIVA ( ) SUBSTITUTIVA( ) MODIFICATIVA ( X) ADITIVA ( ) AGLUTINATIVA ( )
+
+CANCELAMENTO SUPLEMENTAÇÁO
 
 ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO . CÓDIGO ÓRGÃO: ÓRGÃO! . Secretaria de Estado da Agricultura, Pecuária e. . . . 18'OW-.. Abastecimento .\_,' \* UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTARIA: . . Secretaria deEstado da Agricultura, Pecuária e " Abastecimento •-.;•18001--'.X^; FUNCIONAL/PROGRAMATICA: FUNCIONAL/PROGRAMATICA: \*•"'• . ^.2\*6033673 '
 
@@ -1675,7 +1671,7 @@ GOVERNO DO ESTADO OE RORAIMA " Amazônia Patrimônio dos Brasileiros "
 
 LEI N° 760 DE 15 DE JANEIRO DE 2010. "ESTIMA A RECEITA EPDCA A DESPESA DO ESTADOOE RORAIMA PARAO EXERCÍCIO RNANCEIRO DE2010." AUTORIA: Dep. Sargento Damosiel EmendVaN°a56 TIPO DE EMENDA: SUPRESSIVA ( ) SUBSTITUTIVA ( ) MODIFICATIVA (X) ADITIVA { ) AGLUTINATIVA ( )
 
-ESPECIFICAÇÃO CÓDIGO ESPEaRCAÇÃO CÓDIGO ÓRGÃO: ÓJÍGÃO:. Secretaria de Estado dàGestão Estratégica e Administração. . 15000 Secretaria de Estado da Segurança Publica. •'.. . '• • 1W0O).-' - •IMDÃDE ORÇAMENTARIA: UNIDADE ORÇAMENTARIA: Secnstarta de Estado daGestãoEsfratégtea e Administração .."'.. 15001 Corpo deBombeiros MJjttàr do Estado deRoraima ~\" RWCIQNAC /PROGRAMATICA- • 04.126.0089 troctONAL/PROGRAMAttCÀ: 'A; '•"\*•"' •- '•'':. •'•?tâ\*$tjo4àj :---: HTULO'(AÇÃOK ' •OTULOÍftÇAO): \ .'•.•..-..•.':: . j-:-:.:••:'-. " R«a«truturaçãodo Governo Eletrônico 3499 . Construção dasUnldad>sde ^mbeíròSMÁftares , •:•' \.- ..'^:^usm^':.': . f .•••.• • ' '• { ts'-v,í lyy.rr:»r; NATUREZA DA DESPESA FONTE VALOR.. NATUREZA DA DESPESA ^Nlf J-Á . 44.9052 01OI 700.000 4:4.90.51 0101 ^ •••' •••$ ?.->.TagojQoo.: •| |i vi i . .;' ' ' ' ' .•
+CANCELAMENTO SUPLEMENTAÇÁO ESPECIFICAÇÃO CÓDIGO ESPEaRCAÇÃO CÓDIGO ÓRGÃO: ÓJÍGÃO:. Secretaria de Estado dàGestão Estratégica e Administração. . 15000 Secretaria de Estado da Segurança Publica. •'.. . '• • 1W0O).-' - •IMDÃDE ORÇAMENTARIA: UNIDADE ORÇAMENTARIA: Secnstarta de Estado daGestãoEsfratégtea e Administração .."'.. 15001 Corpo deBombeiros MJjttàr do Estado deRoraima ~\" RWCIQNAC /PROGRAMATICA- • 04.126.0089 troctONAL/PROGRAMAttCÀ: 'A; '•"\*•"' •- '•'':. •'•?tâ\*$tjo4àj :---: HTULO'(AÇÃOK ' •OTULOÍftÇAO): \ .'•.•..-..•.':: . j-:-:.:••:'-. " R«a«truturaçãodo Governo Eletrônico 3499 . Construção dasUnldad>sde ^mbeíròSMÁftares , •:•' \.- ..'^:^usm^':.': . f .•••.• • ' '• { ts'-v,í lyy.rr:»r; NATUREZA DA DESPESA FONTE VALOR.. NATUREZA DA DESPESA ^Nlf J-Á . 44.9052 01OI 700.000 4:4.90.51 0101 ^ •••' •••$ ?.->.TagojQoo.: •| |i vi i . .;' ' ' ' ' .•
 
 \_ .
 
@@ -1698,6 +1694,8 @@ LEI N° 760 DÊ 15 DEJANEIRO DE 2Ò10. "ESTIMA A.RECEITA EFKAA DESPESA DO ESTADO
 Emenda N" 057
 
 TtPO DE EMENDA: SUPRESSIVA ( ) SUBSTITUTIVA( ) MODIFICATIVA ( X) ADITIVA ( ) AGLUTINATIVA { )
+
+CANCELAMENTO SUPLEMENTAÇÁO
 
 CÓDIGO ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO .ÓRGÃO: . . ÓRGÃO: « , Secretaria de Estado da Segurança Pública •,. 19000
 
@@ -1732,6 +1730,8 @@ LEI N° 780 DE 15 DE JANEIRO DE 2010.
 "ESTIMA À RECEITA E FKA A DESPESA DOESTADO DE RORAIMA PARAOEXERCrClO FINANCEIRO DE 2010." AUTÓfUA: Dep. Sargento Damoslel
 
 Emenda N° 058 TlParJEÊIÇENDA: SUPRESSIVA ( ) SUBSTITUTIVA ( ) MODFICATIVA ( X) ADITIVA ( ) AGLUTINATIVA ( )
+
+CANCELAMENTO SUPLEMENTAÇÁO
 
 ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRCÃQ: ÓRGÃO: Secretaria de Estado da Educação, Cultura.© Desportos 17000
 
@@ -1823,6 +1823,8 @@ LEI N° 760DE 15 DE JANEIRO DE 2010.
 
 Emenda N° 063 TIPO 0& EMENDA: SUPRESSIVA! ) SUBSTITUTIVA! ) MODIFICATIVA ( X) ADITIVA ( ) AGLUTINATIVA! )
 
+CANCELAMENTO SUPLEMENTAÇÁO
+
 ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: l Secretaria de Estado da Educação, Cultura e Desportos ; 17001 r UNIDADE ORÇAMENTARIA: UNIDADE ORÇAMENTARIA: . ' Universidade Virtuai de Roraimai-UNIVIRR "." 17O05 ' . FUNCIONAL '< PROGRAMATICA FUNCIONAL/ PROGRAMATICA: - 12.366.0080 1ÍTULO(AÇAO): ' • - . . TÍTULO (AÇÃO): ManutençSo è Fortalecimento da Educação a Distância• 2198
 
 NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA | FONTE VALOR
@@ -1847,7 +1849,7 @@ LEI N° 760 DE 15 DE JANEIRO DE 2010.
 
 Emenda N\*064 TIPO OEEMENDA: SUPRESSIVA ( ) SUBSTITUTIVA!) MODIFICATIVA {X) ADITIVA! ) AGLUTINATIVA í )
 
-ESPECIFICAÇÃO CÓDIGO ESPECIRCAÇÃO CÓDIGO ORGAO: ÓRGÃO: ! '" " Secretaria de Estado da Infra-Estrutura 2100O UUTglDE ORÇAMENTARIA: UNIDADEORÇAMENTARIA: Secretaria de Estado da Infra-Estrutura v 21001 FUNCIONAL /PROGRAMATICA: FUNaONAL/ PROGRAMATICA: 15.4510043
+CANCELAMENTO SUPLEMENTAÇÁO ESPECIFICAÇÃO CÓDIGO ESPECIRCAÇÃO CÓDIGO ORGAO: ÓRGÃO: ! '" " Secretaria de Estado da Infra-Estrutura 2100O UUTglDE ORÇAMENTARIA: UNIDADEORÇAMENTARIA: Secretaria de Estado da Infra-Estrutura v 21001 FUNCIONAL /PROGRAMATICA: FUNaONAL/ PROGRAMATICA: 15.4510043
 
 TÍTULO (AÇÃO): fc"—-~ TtTULO(AÇÀO): . . ; • ' ... .•'-,.. :; Desenvotvlmentoda Infra-Estrutura Urbana 3&2 "^
 
@@ -1869,7 +1871,7 @@ LEI N° 760DE 15 DE JANEIRO DE 2010.
 
 Emenda t f 063 TIPO DE.EMENDA: SUPRESSIVA! ) SUBSTITUTIVA! ) MODIFICATIVA! X) ADITIVA ( ) AGLUTINATIVA! )
 
-ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: l . ,
+CANCELAMENTO SUPLEMENTAÇÁO ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: l . ,
 
 Secretaria de Estado da Educação, Cultura e Desportos ; 17001 :•'. UNIOADE ORÇAMENTARIA: UNIDADE ORÇAMENTARIA: ..' UniversidadeWrtualde Roraima-UNIVIRR . • 17O0S ' . FUNCIONAL'/PROGRAMATICA FUNCIONAL/ PROGRAMATICA: .- 12.366.0080
 
@@ -1895,7 +1897,7 @@ LEI N° 760 DE 15 DE JANEIRO DE 2010.
 
 Emenda N\*064 TIPO OEEMENDA: SUPRESSIVA ( ) SUBSTITUTIVA!) MODIFICATIVA (X) ADITIVA! ) AGLUTINATIVA ( )
 
-ESPECIFICAÇÃO CÓDIGO ESPECIRCAÇÃO CÓDIGO ORGAO: ÓRGÃO: \ : Secretariade Estado da Irtfra-Èstrutura 2100O unit^vdeorçamentariaT UNSADE ORÇAMENTARIA: Secretariade Estado da Infra-Estrutura v 21001 FtNCrONAL /PROGRAMÃTfcfe FUNQONAL/ TOOGRAmAtICA: 15.451.Ó043 TITULO (AÇÃO): TiTULO(AçAO): . . • •••••. •••.-. :; DesenvotvlmentO;da Infra-EstruturaUrbana .3332
+CANCELAMENTO SUPLEMENTAÇÁO ESPECIFICAÇÃO CÓDIGO ESPECIRCAÇÃO CÓDIGO ORGAO: ÓRGÃO: \ : Secretariade Estado da Irtfra-Èstrutura 2100O unit^vdeorçamentariaT UNSADE ORÇAMENTARIA: Secretariade Estado da Infra-Estrutura v 21001 FtNCrONAL /PROGRAMÃTfcfe FUNQONAL/ TOOGRAmAtICA: 15.451.Ó043 TITULO (AÇÃO): TiTULO(AçAO): . . • •••••. •••.-. :; DesenvotvlmentO;da Infra-EstruturaUrbana .3332
 
 --. NATUREZA DA DESPESA FONTE VALOR FQNTE. ; . ..;•'/VALOR' •:';" • • • • 4.4.S0;51 0101. "'• • :; áo>o.ooo • • -....\_..-.• • .' : • -•.•' ..'.••. • - .
 
@@ -1979,9 +1981,7 @@ LEI N° 760 DE 15 DE JANEIRO DE 2010.
 
 "ESTIMA A RECEITA EKDCA A DESPESA DO ESTADO DE RORAIMA PARAOEXERCrCIO FINANCEIRO DE 2010."- AUTORIA Dep. Zé Reinaldo
 
-Em«nda N° 067 TIPO OE EMENDA: SUPRESSIVA! ) SUBSTITUTIVA! ) MODIFICATIVA (X) ADITIVA! ) AGLUTINATIVA! >
-
-ESPECIFICAÇÃO. CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ORGAO: ' Secretaria de Estado do Índio 2700O UNIDADE ORÇAMENTARIA: UNIDADE ORÇAMENTARIA: . Secretária de Estádo.do índio 27001 FUNCIONAL /PROGRAMATrCA FUNCIONAL/ PROGRAMATICA: .14.42.30X187 TITULO (AÇÃO): ~^" ^~" iÍTULO(AÇÃÕj: ~ . ••.,." •'..••" . •; Fomento ás Atividades Produtivas AutoSustentáveis em • Terras Indígenas 223$
+Em«nda N° 067 TIPO OE EMENDA: SUPRESSIVA! ) SUBSTITUTIVA! ) MODIFICATIVA (X) ADITIVA! ) AGLUTINATIVA! > CANCELAMENTO SUPLEMENTAÇÁO ESPECIFICAÇÃO. CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ORGAO: ' Secretaria de Estado do Índio 2700O UNIDADE ORÇAMENTARIA: UNIDADE ORÇAMENTARIA: . Secretária de Estádo.do índio 27001 FUNCIONAL /PROGRAMATrCA FUNCIONAL/ PROGRAMATICA: .14.42.30X187 TITULO (AÇÃO): ~^" ^~" iÍTULO(AÇÃÕj: ~ . ••.,." •'..••" . •; Fomento ás Atividades Produtivas AutoSustentáveis em • Terras Indígenas 223$
 
 NATUREZA OA DESPESA \" FONTE VALOR NATUREZA DA DESPESA . FONTE VALOR t . • • 3.3.80.32 • •\_ 0101 200.000 .
 

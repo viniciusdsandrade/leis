@@ -21,7 +21,7 @@ Altera dispositivos da Lei n" 664, de 17 de abril de 2008, que dispõe sobre o S
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA, no uso de suas atribuições legais, faz saber que o Plenário aprovou e ele, Deputado Jalser Itenier Padilha, nos termos do §4° do art. 43 da Constituição Estadual, promulga a seguinte Lei:
 
-Art. I° O art. I° da Lei Estadual n° 644, de 17 de abril de 2008, passa a vigorar com a
+Art. I° O art. I° da Lei Estadual n° 644, de 17 de abril de 2008, passa a vigorar com a seguinte redação:
 
 **Art. 1°** Esta Lei dispõe sobre o Sistema de Transporte Coletivo Intermunicipal de Passageiros no território do Estado, serviço de caráter essencial, a ser fiscalizado pelo órgão estadual competente, podendo ser prestado diretamente ou mediante permissão e concessão, devendo estas modalidades se darem mediante licitação pública, podendo, também, ser prestado através de autorização a empresas de transporte coletivo de passageiros devidamente cadastradas no Conselho Rodoviário Estadual".
 
@@ -35,7 +35,7 @@ Praça do Centro Cívico n 202 — Centro — Fone (95) 3623-1395 - Telefax (95)
 
 V — prestação regular de serviços de transporte terrestre coletivo interestadual e internacional de passageiros, desvinculados da exploração da infraestrutura.
 
-**Art. 3°** O art. I 8 da Lei Estadual n° 664, de 17 de abril de 2008, passa vigorar com a
+**Art. 3°** O art. I 8 da Lei Estadual n° 664, de 17 de abril de 2008, passa vigorar com a seguinte redação:
 
 **Art. 18** — Na autorização de que trata o inciso IV e V do art. 2°, só será apreciada pelo CREMR, a proposta acompanhada de prova de:
 

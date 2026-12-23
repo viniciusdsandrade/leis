@@ -49,9 +49,7 @@ a) Segundo as seguintes verbas: 1 - Despesas Correntes
 
 2.12 - Equipamentos e Instalações 10.960.000,00 2.13 – Material Permanente 146.409.953,00 1.302.574.953,00 1.302.574.953,00 3. Despesas Diversas 133.100.000,00 Total Geral da Despesa 3.351.257.000,00
 
-b) Segundo os seguintes órgãos:
-
-1.2 - Auditoria Geral de Contas 4.030.000,00 92.194.300,00
+b) Segundo os seguintes órgãos: 1 - PODER LEGISLATIVO 1.1 - Assembléia Legislativa do Estado 88.164.300,00 1.2 - Auditoria Geral de Contas 4.030.000,00 92.194.300,00
 
 2 - PODER JUDICIÁRIO 2.1 - Justiça do Estado 119.096.520,00
 
@@ -59,7 +57,7 @@ b) Segundo os seguintes órgãos:
 
 3.1 – Governador 4.800.000,00 3.2 - Gabinete do Governador 32.825.000,00 3.3 - Ministério Público 21.020.000,00 3.4 - Secretários sem Pasta 6.000.000,00 3.5 - Assessoria de Planejamento 11.706.000,00 3.6 - Secretaria de Administração 129.989.540,00 3.7 – Representação do Governo do Acre na Guanabara 6.212.000,00 3.8 – Repres. do Governo do Acre em Manaus 3.201.000,00 3.9 – Repres. do Governo do Acre em Belém 2.730.000,00 3.10 - Secretaria de Finanças 104.515.480,00
 
-3.11 – Secretaria da Agricultura, Indústria e Comércio 473.220.370,00 3.12 – Secretaria de Educação e Cultura 167.045.127,00 3.13 - Secretaria de Justiça, Interior e Segurança 171.349.550,00 3.14 - Secretaria de Saúde e Serviço Social 486.498.113,00 3.15 - Secretaria de Obras e Serviços Públicos 1.517.854,000,00 3.062.966.180,00 Total da Despesa por Sub-Anexo 3.351.257.000,00
+1 - PODER LEGISLATIVO 1.1 - Assembléia Legislativa do Estado 88.164.300,00 3.11 – Secretaria da Agricultura, Indústria e Comércio 473.220.370,00 3.12 – Secretaria de Educação e Cultura 167.045.127,00 3.13 - Secretaria de Justiça, Interior e Segurança 171.349.550,00 3.14 - Secretaria de Saúde e Serviço Social 486.498.113,00 3.15 - Secretaria de Obras e Serviços Públicos 1.517.854,000,00 3.062.966.180,00 Total da Despesa por Sub-Anexo 3.351.257.000,00
 
 **Art. 4º** Fica o Poder Executivo autorizado a abrir créditos adicionais até o montante de Cr$ 37.100.000,00 (trinta e sete milhões e cem mil cruzeiros) para atender a reforços de verbas que se tornarem insuficientes.
 

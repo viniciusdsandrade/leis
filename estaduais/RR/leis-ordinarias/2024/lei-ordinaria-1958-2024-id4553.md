@@ -39,7 +39,7 @@ Art. 3e A Política Estadual ora instituída atenderá às seguintes diretrizes 
 
 1- incentivar a publicidadecomo norma geral;
 
-11 - estimular o desenvolvimento da cultura da transparência na
+11 - estimular o desenvolvimento da cultura da transparência na Administração Pública Estadual;
 
 111- estimular o desenvolvimento do controle social da Administração
 
@@ -53,7 +53,7 @@ Vll - estimular, quando possível, a utilização de tecnologias da informação
 
 Vlll - estimular a disponibilização de informações de forma inteligível e sistematizada, utilizando linguagem simples, acessível e que possibilite ao cidadão comum o claro entendimento do que está sendo informado;
 
-IX - estimular a integração e a complementação entre os dados e informações públicas disponibilizadaspor todas as instâncias e órgãos da
+IX - estimular a integração e a complementação entre os dados e informações públicas disponibilizadaspor todas as instâncias e órgãos da Administração Pública Estadual;
 
 X - estimular o apoio às iniciativas da sociedade civil e de instituições de pesquisano desenvolvimento de aplicações que facilitemo acesso,análisee interpretação dos dados;
 

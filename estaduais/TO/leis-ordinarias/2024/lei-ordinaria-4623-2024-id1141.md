@@ -49,9 +49,7 @@ ANEXO ÚNICO À LEI Nº 4.623, DE 18 DE DEZEMBRO DE 2024.
 
 TABELA I – DAS UNIDADES DO SISTEMA PENITENCIÁRIO E PRISIONAL PORTE UNIDADES PENAIS Unidade Penal Feminina de Ananás Unidade Penal de Colméia I Unidade Penal de Natividade Unidade Penal Feminina de Miranorte Fazenda Agropecuária Penal de Cariri
 
-Unidade Penal Regional de Araguatins Unidade PenalRegional de Arraias Unidade Penal de Colinas do Tocantins Unidade Penal de Formoso do Araguaia II Unidade Penal de Palmeirópolis Unidade Penal de Taguatinga Unidade Penal Feminina de Talismã Unidade Penal de Tocantinópolis Unidade Penal de Augustinópolis Unidade Penal de Araguaína III Unidade Penal Regional de Dianópolis Unidade Penal Regional de Guaraí Unidade Penal deGurupi Unidade Penal de Miracema do Tocantins Unidade Penal Feminina de Palmas Unidade Penal de Porto Nacional Unidade de Tratamento Penal Regional Barra da Grota –
-
-IV Unidade Penal Regional de Palmas Unidade Penal Regional de Paraíso Unidade de Tratamento Penalde Cariri ................................................................................................................................ TABELA II – DAS UNIDADES DO SISTEMA SOCIOEDUCATIVO
+Unidade Penal Regional de Araguatins Unidade PenalRegional de Arraias Unidade Penal de Colinas do Tocantins Unidade Penal de Formoso do Araguaia II Unidade Penal de Palmeirópolis Unidade Penal de Taguatinga Unidade Penal Feminina de Talismã Unidade Penal de Tocantinópolis Unidade Penal de Augustinópolis Unidade Penal de Araguaína III Unidade Penal Regional de Dianópolis Unidade Penal Regional de Guaraí Unidade Penal deGurupi Unidade Penal de Miracema do Tocantins Unidade Penal Feminina de Palmas Unidade Penal de Porto Nacional Unidade de Tratamento Penal Regional Barra da Grota – Araguaína IV Unidade Penal Regional de Palmas Unidade Penal Regional de Paraíso Unidade de Tratamento Penalde Cariri ................................................................................................................................ TABELA II – DAS UNIDADES DO SISTEMA SOCIOEDUCATIVO
 
 PORTE UNIDADES DE ATENDIMENTO SOCIOEDUCATIVO Unidade de Semiliberdade Feminina de Palmas Unidade de Semiliberdade Masculina de Palmas Unidade de I Semiliberdade de Gurupi Unidade deSemiliberdade de Araguaína
 
@@ -59,4 +57,4 @@ Centro de Internação Provisória Feminino de Palmas Centro de Internação Pro
 
 TABELA III – DAS UNIDADES ESPECIALIZADAS
 
-Grupo de Operações Penitenciária Especiais – GOPENúcleo de Operações com Cães – NOC Grupo Tático de Escolta – GTE UNIDADES ESPECIALIZADAS Gerência dos Serviços de Inteligência dos SistemasPrisional e Socioeducativo Centrais de Monitoramento Eletrônico de Palmas –Gurupi –
+Grupo de Operações Penitenciária Especiais – GOPENúcleo de Operações com Cães – NOC Grupo Tático de Escolta – GTE UNIDADES ESPECIALIZADAS Gerência dos Serviços de Inteligência dos SistemasPrisional e Socioeducativo Centrais de Monitoramento Eletrônico de Palmas –Gurupi – Araguaína

@@ -19,7 +19,7 @@ Institui a Política Estadual de Incentivo às Agroindústrias e dá outras prov
 
 O GOVERNADOR DO ESTADO DO TOCANTINS: Faço saber que a ASSEMBLEIA LEGISLATIVA DO ESTADO DO TOCANTINS decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** Fica instituída a Política Estadual de Incentivo às Agroindústrias, com objetivo de
+**Art. 1º** Fica instituída a Política Estadual de Incentivo às Agroindústrias, com objetivo de promover:
 
 I - A criação de novos empreendimentos agroindustriais;
 
@@ -103,7 +103,7 @@ VIII - De turismo rural; e
 
 IX - Outras agroindústrias de produtos alimentícios ou não.
 
-**§1º** Como diretriz geral, os planos e programas deverão conter medidas e ações para
+**§1º** Como diretriz geral, os planos e programas deverão conter medidas e ações para promover:
 
 I - A competitividade agroindustrial;
 

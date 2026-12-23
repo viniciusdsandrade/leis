@@ -101,23 +101,25 @@ Coordenador da Assessoria Jurídica da Secretaria de Estado do Meio Ambiente, CA
 
 !Assessor de Imprensa da Secretaria de Estado do Meio Ambiente, dos Recursos CAD-7 1 Hídricos e da Ciência e Tecnologia
 
-Assessor para Assuntos Parlamentares da Secretaria de Estado do Meio CAD-7 1
+Assessor para Assuntos Parlamentares da Secretaria de Estado do Meio CAD-7 1 Ambiente, dos Recursos Hídricos e da Ciência e Tecnologia
 
-Assistente Jurídico da Assessoria Jurídica da Secretaria de Estado do Meio CAD-6 1
+Assistente Jurídico da Assessoria Jurídica da Secretaria de Estado do Meio CAD-6 1 Ambiente, dos Recursos Hídricos e da Ciência e Tecnologia
 
-Gerente de Planejamento, Orçamento e Finanças da Secretaria de Estado do CGl-1 1
+Gerente de Planejamento, Orçamento e Finanças da Secretaria de Estado do CGl-1 1 Meio Ambiente, dos Recursos Hídricos e da Ciência e Tecnologia
 
 Gerente de Administração e Tecnologia da Informação da Secretaria de Estado do CGl-1 1 -
 
 ~
 
-Subgerente de Planejamento e Orçamento da Secretaria de Estado do Meio CGl-2 1
+Meio Ambiente, dos Recursos Hídricos e da Ciência e Tecnologia
+
+Subgerente de Planejamento e Orçamento da Secretaria de Estado do Meio CGl-2 1 Ambiente, dos Recursos Hídricos e da Ciência e Tecnologia
 
 Subgerente de Finanças da Secretaria de Estado do Meio Ambiente, dos CGl-2 1 Recursos Hidricos e da Ciência e Tecnologia
 
 Subgerente de Apoio Administrativo da Secretaria de Estado do Meio Ambiente, CGl-2 1 dos Recursos Hídricos e da Ciência e Tecnologia
 
-Subgerente de Tecnologia da Informação da Secretaria de Estado do Meio CGl-2 1
+Subgerente de Tecnologia da Informação da Secretaria de Estado do Meio CGl-2 1 Ambiente, dos Recursos Hídricos e da Ciência e Tecnologia
 
 Secretário da Gerência de Planejamento, Orçamento e Finanças da Secretaria de FGT-2 1 Estado do Meio Ambiente, dos Recursos Hldricos e da Ciência e Tecnologia
 
@@ -125,7 +127,7 @@ Secretário da Gerência de Administração e de Tecnologia da Informação da ~
 
 Gerente Executivo de Inovação e Competitividade da Secretaria de Estado do CGF-1 1 Meio Ambiente, dos Recursos Hldricos e da Ciência e Tecnologia
 
-Gerente Executivo de Recursos Hídricos (Gestão) da Secretaria de Estado do CGF-1 1
+Gerente Executivo de Recursos Hídricos (Gestão) da Secretaria de Estado do CGF-1 1 Meio Ambiente, dos Recursos Hídricos e da Ciência e Tecnologia
 
 !Gerente Executivo de Infra-estrutura Hídrica da Secretaria de Estado do Meio CGF-1 1 ~mbiente , dos Recursos Hidricos e da Ciência e Tecnologia
 
@@ -145,13 +147,15 @@ Gerente Operacional de Planejamento de Obras da Secretaria de Estado do Meio CGF
 
 41//
 
+Ambiente, dos Recursos Hídricos e da Ciência e Tecnologia
+
 Gerente Operacional do Plano Estadual de Recursos Hídricos da Secretaria de CGF-2 1 Estado do Meio Ambiente, dos Recursos Hídricos e da Ciência e Tecnologia
 
 Gerente Operacional de Articulação e acompanhamento de obras da Secretaria CGF-2 1 kie Estado do Meio Ambiente, dos Recursos Hídricos e da Ciência e Tecnologia
 
 Gerente Operacional de Informática e Geoprocessamento da Secretaria de Estado CGF-2 1 k:io Meio Ambiente, dos Recursos Hídricos e da Ciência e Tecnologia
 
-Gerente Operacional de Programação Computacional da Secretaria de Estado do CGF-2 1
+Gerente Operacional de Programação Computacional da Secretaria de Estado do CGF-2 1 Meio Ambiente, dos Recursos Hídricos e da Ciência e Tecnologia
 
 Gerente Operacional de Edição e Processamento Gráfico da Secretaria de Estado CGF-2 1 do Meio Ambiente, dos Recursos Hídricos e da Ciência e Tecnologia
 

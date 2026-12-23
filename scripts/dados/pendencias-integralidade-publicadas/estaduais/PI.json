@@ -40,7 +40,7 @@
     },
     {
       "path": "estaduais/PI/leis-complementares/2022/lei-complementar-265-2022-id5324.md",
-      "sha256_md": "1c5d4d8161e898097d36dff38486353cd3b205ab255a4279760b3cabe77d3777",
+      "sha256_md": "9e3f3ba326011d80e46db061a3b9e0ac2a3249306fc2baeec456cd2d8aed865c",
       "estado": "texto_ilegivel_na_transcricao",
       "motivo": "A camada de texto do PDF da fonte usa letra sem mapa de caracteres: 3 dos 19 parágrafos do arquivo trazem trecho ilegível (número do glifo no lugar da letra).",
       "evidencia": {

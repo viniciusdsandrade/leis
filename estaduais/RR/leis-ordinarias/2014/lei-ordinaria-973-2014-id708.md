@@ -21,7 +21,7 @@ ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
 
 LEI N° 973 DE 9 DE JUNHO DE 2014.
 
-"Institui a Semana de Promoção e Prevenção em Saúde do trabalhador e o Dia Estadual em Memória às Vítimas de Acidentes e Agravos Relacionados ao
+"Institui a Semana de Promoção e Prevenção em Saúde do trabalhador e o Dia Estadual em Memória às Vítimas de Acidentes e Agravos Relacionados ao Trabalho".
 
 O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembléia Legislativa aprovou e eu sanciono a seguinte Lei:
 
@@ -49,7 +49,7 @@ A Força do Povo
 
 LEI N° 973, DE 09 DE JUNHO DE 2014
 
-Partes vetadas pelo Governador do Estado e derrubadas pela Assembléia Legislativa do Estado no Projeto de Lei n° 017/14 que "Institui a Semana de Promoção e Prevenção em Saúde do Trabalhador e o Dia Estadual em Memória às Vítimas de Acidentes e Agravos Relacionados ao
+Partes vetadas pelo Governador do Estado e derrubadas pela Assembléia Legislativa do Estado no Projeto de Lei n° 017/14 que "Institui a Semana de Promoção e Prevenção em Saúde do Trabalhador e o Dia Estadual em Memória às Vítimas de Acidentes e Agravos Relacionados ao Trabalho".
 
 O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RORAIMA,
 

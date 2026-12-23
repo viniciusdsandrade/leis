@@ -25,7 +25,7 @@ Faço saber que o Poder Legislativo decreta e eu sanciono a seguiií~.:: Lei:
 
 **Art. 1º** A Lei Complementar Estadual nº 97/201 O (Lei Orgânica do Ministério Público da Paraíba) passa a vigorar com as seguintes alterações:
 
-"Art. 15. Omissis
+"Art. 15. Omissis Omissis
 
 X - decidir, quando lhe couber, sobre processo administrativo disciplinar contra membro e servidor do Ministério Público, aplicando as sanções disciplinares cabíveis; Omissis" (NR)
 
@@ -35,15 +35,15 @@ VII - recomendar ao Corregedor-Geral do Ministério Público a instauração de 
 
 VIII - julgar recurso, com efeito suspensivo, contra decisão: Omissis b) proferida em procedimento de natureza disciplinar contra membro e servidor do Ministério Público; On1issis" (J\J:R..)
 
-"Art. 23. Omisss
+"Art. 23. Omisss Omissis
 
 XVIII -determinar a instauração de procedimento de natureza ~ disciplinar contra membro e servidor do Ministério Público, sem prejuízo das . atribuições dos demais órgãos; Omissis." (]\J:R..)
 
-"Art. 24. A Corregedoria-Geral do Ministério Público é órgão orientador e fiscalizador das atividades funcionais e da conduta do membro e servidor do Ministério Público, incumbindo-lhe, dentre outras atribuições:
+"Art. 24. A Corregedoria-Geral do Ministério Público é órgão orientador e fiscalizador das atividades funcionais e da conduta do membro e servidor do Ministério Público, incumbindo-lhe, dentre outras atribuições: Omissis
 
 IV - fazer recomendações , sem caráter vinculativo, e determinações vinculativas, quando constatada inobservância da legislação ou de atos normativos cogentes da CGMP, de outros órgãos da Administração Superior do MPPB ou do CNMP ;
 
-V - determinar, de ofício ou por provocação de órgão da Adm!~'. ~traç '.!~ Superior do Ministério Público, a instauração de reclamação disciplinar, sindicância ou processo administrativo disciplinar contra membro e servidor da Instituição, podendo aplicar a pena de advertência, na forma desta Lei;
+V - determinar, de ofício ou por provocação de órgão da Adm!~'. ~traç '.!~ Superior do Ministério Público, a instauração de reclamação disciplinar, sindicância ou processo administrativo disciplinar contra membro e servidor da Instituição, podendo aplicar a pena de advertência, na forma desta Lei; Omissis
 
 IX - remeter relatório circunstanciado sobre o desempenho funcional e pessoal dos Promotores de Justiça e dos servidores em estágio probatório, respectivamente, ao Conselho Superior do Ministério Público e ao Procurador-Geral de Justiça;
 
@@ -65,7 +65,7 @@ XII - desempenhar outras atribuições que lhe forem conferidas por lei." (NR)
 
 2 .•
 
-Procurador-Geral de Justiça ou do Conselho Superior do Ministério Público, por recomendação do Co légio de Procuradores de Justiça ou ainda em face de representação formulada por qualquer autoridade ou pessoa interessada, assegurada ampla defesa.
+Procurador-Geral de Justiça ou do Conselho Superior do Ministério Público, por recomendação do Co légio de Procuradores de Justiça ou ainda em face de representação formulada por qualquer autoridade ou pessoa interessada, assegurada ampla defesa. Omissis
 
 **§ 2°** A representação incluirá todas as informações e docu111~iltos L1uc possam servir à apuração do fato e de sua autoria, sendo limi11ani1ente arquivada pelo Corregedor-Geral se o fato narrado não constituir infração administrativa disciplinar ou penal. Omissis" (NR)
 
@@ -79,7 +79,7 @@ Procurador-Geral de Justiça ou do Conselho Superior do Ministério Público, po
 
 " Art. 210. O processo administrativo disciplinar, instruído com os autos da sindicância ou com peças informativas, será iniciado dentro de doi s dias da publicação da Portaria de instauração e deverá estar concluído no prazo de sessenta dias, prorrogável por igual período. " (NR) ~
 
-" Art. 211. Omissi s
+" Art. 211. Omissi s Omissis
 
 III - deliberar, juntamente com os demais membros , sobre a realização das provas e diligências necessárias à comprovação dos fatos e de sua autoria, mandando lavrar ata circunstanciada.
 
@@ -97,7 +97,7 @@ III - deliberar, juntamente com os demais membros , sobre a realização das pro
 
 I - o Corregedor-Geral do Ministério Público, quando o acusado for Promotor de Justiça e a portaria de instauração imputar falta funcional punida com advertência ou o relatório concluir pe la aplicação da referida pena;
 
-II - o Procurador-Geral de Justiça, quando o acusado for Pro111ntnr de Tustiça e a portaria de instauração imputar falta funcional punida com censura ou o relatório concluir pela aplicação da referida pena;
+II - o Procurador-Geral de Justiça, quando o acusado for Pro111ntnr de Tustiça e a portaria de instauração imputar falta funcional punida com censura ou o relatório concluir pela aplicação da referida pena; Omissis
 
 **§ 1º** Na hipótese do inciso I deste artigo, se o Corregedor- ~ Geral do Ministério Público entender cabível ao acusado pena mais grave, fará remessa do processo administrativo disciplinar ao Procurador-Geral de Justiça, que
 
@@ -107,7 +107,7 @@ não poderá fazer retornar os autos, cabendo, neste caso, decidir sobre a aplic
 
 **Art. 2º** O Capítulo II do Título V da Lei Complementar Estadual nº 97/201 O (Lei Orgânica do Ministério Público da Paraíba) passa a vigorar com a seguinte redação:
 
-"TÍTULO V
+"TÍTULO V Omissis
 
 #### CAPÍTULO II DA APURAÇÃO DAS INFRAÇÕES DE MEMBROS" (NR)
 

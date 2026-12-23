@@ -25,6 +25,8 @@ Faço saber que a ASSEMBLEIA LEGISLATIVA DO ESTADO DO TOCANTINS decreta e eu san
 
 “Art. 4º Fica instituída, no valor de R$ 1.500,00 (um mil e quinhentos reais), a Indenização por Sujeição ao Trabalho de Fiscalização de Trânsito – ISTFT, devida aos titulares dos cargos de Agentes de Trânsito, em exercício das atribuições dispostas no Anexo I da Lei nº 4.589, de 29 de novembro de 2024.
 
+...................................................................................................................................”(NR)
+
 “Art. 5º Fica instituída, no valor de R$ 1.500,00 (um mil e quinhentos reais), a Indenização por Sujeição ao Trabalho de Fiscalização do PROCON - ISTFP, devida aos titulares de cargos efetivos, lotados na Superintendência de Proteção aos Direitos do Consumidor, no exercício das atividades referentes às relações de consumo e de fiscalização.
 
 ................................................................................................…..............................”(NR)
@@ -41,11 +43,15 @@ II – administrativa ou operacional: R$ 1.200,00 (um mil e duzentos reais); e
 
 III – serviços gerais: R$ 1.050,00 (um mil e cinquenta reais).
 
+...................................................................................................................................”(NR)
+
 **Art. 3º** A Lei nº 4.402, de 10 de maio de 2024, passa a vigorar com as seguintes alterações:
 
 “Art. 4º Fica instituída, no valor de R$ 1.500,00 (um mil e quinhentos reais), a Indenização por Sujeição ao Trabalho de Assistência Técnica e Extensão Rural – Istater, devida aos
 
 titulares dos cargos de Extensionista Rural e Técnico em Extensão Rural, em exercício das atribuições dispostas no Anexo I da Lei nº 2.806, de 12 de dezembro de 2013.
+
+...................................................................................................................................”(NR)
 
 **Art. 4º** Fica instituída, no valor de R$ 1.500,00 (um mil e quinhentos reais), a Indenização por Sujeição ao Trabalho de Análise, Inspeção e Fiscalização Ambiental – Istaifia, devida aos titulares dos cargos de Inspetor de Recursos Naturais, Fiscal Ambiental e Guarda Parque, em exercício das atribuições previstas no Anexo I da Lei nº 2.807, de 12 de dezembro de 2013.
 

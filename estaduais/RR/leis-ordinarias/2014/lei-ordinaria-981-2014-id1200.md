@@ -15,6 +15,8 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
+LEIN° 981 DE 10 DE NOVEMBRO DE 2014
+
 "Reajusta em 4,5% (quatro vírgula cinco por cento) os valores constantes dos anexos I a VII da Lei n° 153, de 01 de outubro de 1996, e suas alterações, que dispõe sobre os vencimentos dos servidores do Ministério Público do Estado de Roraima."
 
 O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembléia Legislativa aprovou e eu sanciono a seguinte Lei: S
@@ -32,6 +34,8 @@ Palácio Senador IJéíjo Campos,10 de novembro de 2014.
 k FRANCISCO DE ASSIS RODRIGUES Governador do Estado de/Roraima
 
 "Amazônia: Patrimônio dos Brasileiros'
+
+LEIN° 981 DE 10 DE NOVEMBRO DE 2014
 
 ANEXO I CARGOS DE NÍVEL SUPERIOR DE PROVIMENTO EFETIVO CÓDIGO CARGO QUANT. VENCIMENTO INICIAL TOTAL MP/NS-1 ADMINISTRADOR 1 5.832,73 5.832,73 MP/NS-1 ANALISTA AMBIENTAL 2 5.832,73 11.665,46 MP/NS-1 ANALISTA DE BANCO DE DADOS 2 5.832,73 11.665,46 MP/NS-1 ANALISTA DE REDES 1 5.832,73 5.832,73 MP/NS-1 ANALISTA DE SISTEMAS 1 5.832,73 5.832,73 MP/NS-1 ANALISTA EM SAÚDE 1 5.832,73 5.832,73 MP/NS-1 ANALISTA JURÍDICO 2 5.832,73 11.665,46 MP/NS-1 ARQUITETO 1 5.832,73 5.832,73 MP/NS-1 ASSISTENTE SOCIAL 3 5.832,73 17.498,19 MP/NS-1 BIBLIOTECONOMISTA 1 5.832,73 5.832,73 MP/NS-1 CONTADOR 5 5.832,73 29.163,65 MP/NS-1 ENGENHEIRO CIVIL 1 5.832,73 5.832,73 MP/NS-1 ESTATÍSTICO 1 5.832,73 5.832,73 MP/NS-1 MEDICO 1 5.832,73 5.832,73 MP/NS-1 PEDAGOGO 2 5.832,73 11.665,46 MP/NS-1 PSICÓLOGO 2 5.832,73 11.665,46 TOTAL 27 157.483,71
 
@@ -62,6 +66,8 @@ CÓDIGO CARGO QUANT. VENCIMENTO -T. AL MP/DAS-1 DIRETOR GERAL 1 15.188,01 15.188
 Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR — Brasil
 
 "Amazônia: Patrimônio dos Brasileiros'
+
+LEIN° 981 DE 10 DE NOVEMBRO DE 2014
 
 ANEXO VI TABELA DE VENCIMENTO INICIAL DOS CARGOS DE PROVIMENTO EFETIVO
 

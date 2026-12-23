@@ -19,6 +19,8 @@ O'
 
 Ê
 
+LEIN°632 DE 28 DE DEZEMBRO DE 2007.
+
 Crf "Autoriza o Poder Executivo a contratar operação de crédito interna, com a Caixa Econômica Federal, para financiamento do empreendimento "Otimização e Ampliação do Sistema de feS Abastecimento de Água de Boa Vista", no valor que especifica."
 
 O GOVERNADOR DO ESTADO DE RORAIMA: :£ Faço saber que a Assembléia Legislativa aprovou e eu sanciono a seguinte Lei: s-
@@ -58,6 +60,8 @@ SANEAMENTO 60.000.000 60.000.000 SANEAMENTOBÁSICO URBANO 60.000.000 60.000.000 
 ELABORAÇÃO, EXECUÇÃO E GESTÃO DE PROJETOS DE INFRA-ESTRUTURA 60.000.000 60.000.000 E SANEAMENTO BÁSICOEM ÁREAS URBANAS 60.000.000 60.000.000 INVESTIMENTO 017
 
 TOTAL 60.000.000 60.000.000
+
+LEIN°632 DE 28 DE DEZEMBRO DE 2007.
 
 ANEXOn
 

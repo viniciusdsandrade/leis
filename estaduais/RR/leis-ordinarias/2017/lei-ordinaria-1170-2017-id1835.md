@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA ":Amazônia: PatomônI0 dos Brasileiros.' ASSEMBI FIA
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA ":Amazônia: PatomônI0 dos Brasileiros.' ASSEMBI FIA LEGISLATIVA
 
 LEI N° 1.170 DE 04 DE ABRIL DE 2017.
 
@@ -39,7 +39,7 @@ III — proibição de contratar com a Administração Pública Estadual por 5 (
 
 Boa Vista — Roraima — Brasil — ALE na Internet: www.alsr.leu.br
 
-ASSEMBLEIA LEGISI ATIVA DO ESTADO DE RORAIMA " ‘Inazõnut: Património dos Brasileiros. ASSFmRE FIA
+ASSEMBLEIA LEGISI ATIVA DO ESTADO DE RORAIMA " ‘Inazõnut: Património dos Brasileiros. ASSFmRE FIA LEGISLATIVA
 
 **Art. 5°** Esta Lei entra em vigor na data de sua publicação.
 

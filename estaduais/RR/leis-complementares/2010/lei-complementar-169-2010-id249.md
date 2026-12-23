@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DE RORAIMA, Faço saber que a Assembleia Legislativa apro
 
 12:2415'18'281881E17Man complementando ou suplementando as lacunas da. Lei Federal n° 9.985, de 18 de julho de 2000, no exercício da competência concorrente outorgada aos Estados-membros da Federação Brasileira, na forma dos artigos 24, inciso VI e 225, ambos da Constituição Federal de 1988, bem como, do inc. IX do art. 32, da Constituição do Estado de Roraima.
 
-Art. 2" Além dos critérios e normas gerais previstas na. Lei Federal n° 9.985/2000, para a criação, implantação e gestão das unidades de conservação, a criação e ampliação de unidades de conservação federais, estaduais e/ou municipais deverão sempre ser precedidas da anuência do Poder Público Estadual, Executivo e Legislativo, este mediante aprovação pela manifestação favorável de 2/3 de seus membros, além da. apresentação dos estudos técnicos devidamente justificados, elaborados pela Fundação Estadual do Meio Ambiente, Ciência e Tecnologia de Roraima - FEMACT/RR em conjunto com a Secretaria de Estado de Planejamento e Desenvolvimento — SEPLAN; Secretaria de Estado da
+Art. 2" Além dos critérios e normas gerais previstas na. Lei Federal n° 9.985/2000, para a criação, implantação e gestão das unidades de conservação, a criação e ampliação de unidades de conservação federais, estaduais e/ou municipais deverão sempre ser precedidas da anuência do Poder Público Estadual, Executivo e Legislativo, este mediante aprovação pela manifestação favorável de 2/3 de seus membros, além da. apresentação dos estudos técnicos devidamente justificados, elaborados pela Fundação Estadual do Meio Ambiente, Ciência e Tecnologia de Roraima - FEMACT/RR em conjunto com a Secretaria de Estado de Planejamento e Desenvolvimento — SEPLAN; Secretaria de Estado da Agricultura, Pecuária e Abastecimento — SEAPA; e o Instituto de Desenvolvimento Florestal do Estado de Roraima - IDEFERR.
 
 **§1°** A consu lta prévia, prevista no caput deste artigo abrange também as populações das áreas compreendidas pela unidade de conservação, pela zona de amortecimento e pelos eventuais corredores ecológicos.
 
@@ -77,7 +77,7 @@ V - medidas destinadas a promover, dc forma ordenada e integrada, o desenvolvime
 
 VI - medidas de controle e de ajustamento de planos de zoneamento de atividades econômicas e sociais, visando compatibilizar, no interesse da. proteção ambiental, usos conflitantes em espaços municipais contíguos e integrar iniciativas regionais amplas e não restritas às cidades.
 
-Art. 9" Os diagnósticos dos recursos naturais, de estudos socioeconômico e ambiental e diretrizes gerais e específicas previstos nesta Lei Complementar devem ser elaborados pela Fundação Estadual do Meio Ambiente, Ciência e Tecnologia de Roraima — FEMACT/RR em conjunto com a Secretaria de Estado de Planejamento e Desenvolvimento — SEPLAN; Secretaria de Estado da
+Art. 9" Os diagnósticos dos recursos naturais, de estudos socioeconômico e ambiental e diretrizes gerais e específicas previstos nesta Lei Complementar devem ser elaborados pela Fundação Estadual do Meio Ambiente, Ciência e Tecnologia de Roraima — FEMACT/RR em conjunto com a Secretaria de Estado de Planejamento e Desenvolvimento — SEPLAN; Secretaria de Estado da Agricultura, Pecuária e Abastecimento — SEAPA; e o Instituto de Desenvolvimento Florestal do Estado de Roraima - IDEFERR.
 
 Art. .10. As propriedades que dispõem dc licença de operação não poderão ser transformadas em unidades de conservação, tendo em vista já estarem antropizadas.
 

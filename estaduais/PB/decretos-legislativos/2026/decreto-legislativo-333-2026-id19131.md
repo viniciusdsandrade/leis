@@ -49,6 +49,12 @@ AUTOR Dep. MANOEL LUDGÉRIO PARTIDO
 
 EMENDA Nº 18 TIPO DE EMENDA DATA
 
+APROPRIAÇÃO/IMPOSITIVA
+
+DESTINAÇÃO ATUAL
+
+NOVA DESTINAÇÃO
+
 Órgão: 25000 - Secretaria de Estado da Saúde Unidade Orçamentária: 25101 - Secretaria de Estado da Saúde Programa/Ação: 5007 2950 Implementação da Estruturação Organizacional da Rede Estadual de Saúde Localização: 0287 Estadual Funcional: 10 302 GND: 03 Mod.40 Fte:1.500 CO: 1002 Dotação Orçamentária - Valor para Inclusão: R$ 300.000,00 (Trezentos mil reais)
 
 [Meta Específica]: Transferir para o município de Massaranduba/PB, mediante convênio ou instrumento congênere, os recursos acima indicados para reforma de Unidade Básica de Saúde (UBS)
@@ -127,7 +133,7 @@ AUTOR Dep. Silvia Benjamin PARTIDO
 
 EMENDA Nº 132 TIPO DE EMENDA DATA
 
-Órgão: 33000 - Secretaria de Estado da Cultura Unidade Orçamentária: 33902 - Fundo de Incentivo à Cultura Augusto dos Anjos Programa/Ação: 5009 4243 Incentivo à Produção Artística e Cultural Localização: 0287 Estadual Funcional: 08 845 GND: 03 Mod. 50 Fte:1.500 CO: 0000 Dotação Orçamentária - Valor para Inclusão: R$ 120.000,00 (cento e vinte mil reais)
+NOVA DESTINAÇÃO Órgão: 33000 - Secretaria de Estado da Cultura Unidade Orçamentária: 33902 - Fundo de Incentivo à Cultura Augusto dos Anjos Programa/Ação: 5009 4243 Incentivo à Produção Artística e Cultural Localização: 0287 Estadual Funcional: 08 845 GND: 03 Mod. 50 Fte:1.500 CO: 0000 Dotação Orçamentária - Valor para Inclusão: R$ 120.000,00 (cento e vinte mil reais)
 
 Meta Específica] Transferir, mediante convênio ou instrumento congênere, para a AMERIFA-PB - ASSOCIACAO PARAIBANA DE BANDAS E FANFARRAS, REGENTES E INSTRUTORES, entidade sem fins lucrativos, inscrita no CNPJ Nº 03.143.839/0001-77, localizada no município de JOÃO PESSOA, os recursos acima citados, para ações de incentivo e suporte de atividades culturais e pedagógicas de música, como a realização de oficinas, apresentações, encontros e eventos de dança e música voltados para bandas, fanfarras, coreógrafos, regentes, instrutores e convidados. E-mail: amerifapb2019@gmail.com. TEL.: (83) 988694240.
 
@@ -157,7 +163,7 @@ EMENDA Nº 249 TIPO DE EMENDA DATA
 
 EMENDA Nº 269
 
-AUTOR Dep. Caio Roberto
+AUTOR Dep. Caio Roberto PARTIDO
 
 EMENDA Nº 269 TIPO DE EMENDA DATA
 
@@ -169,7 +175,7 @@ Transferir, mediante convênio ou instrumento congênere, para a ASSOCIAÇÃO PA
 
 EMENDA Nº 277
 
-AUTOR Dep. Cida Ramos
+AUTOR Dep. Cida Ramos PARTIDO
 
 EMENDA Nº 277 TIPO DE EMENDA DATA
 
@@ -177,7 +183,7 @@ EMENDA Nº 277 TIPO DE EMENDA DATA
 
 EMENDA Nº 290
 
-AUTOR Dep. Cida Ramos
+AUTOR Dep. Cida Ramos PARTIDO
 
 EMENDA Nº 290 TIPO DE EMENDA DATA
 
@@ -185,25 +191,25 @@ EMENDA Nº 290 TIPO DE EMENDA DATA
 
 EMENDA Nº 295
 
-AUTOR Dep. Cida Ramos
+AUTOR Dep. Cida Ramos PARTIDO
 
 EMENDA Nº 295 TIPO DE EMENDA DATA
 
 EMENDA Nº 324
 
-AUTOR Dep. Camila Toscano
+AUTOR Dep. Camila Toscano PARTIDO
 
 EMENDA Nº 324 TIPO DE EMENDA DATA
 
 EMENDA Nº 326
 
-AUTOR Dep. Camila Toscano
+AUTOR Dep. Camila Toscano PARTIDO
 
 EMENDA Nº 326 TIPO DE EMENDA DATA
 
 EMENDA Nº 328
 
-AUTOR Dep. Camila Toscano
+AUTOR Dep. Camila Toscano PARTIDO
 
 EMENDA Nº 328 TIPO DE EMENDA DATA
 
@@ -211,13 +217,13 @@ EMENDA Nº 328 TIPO DE EMENDA DATA
 
 EMENDA Nº 329
 
-AUTOR Dep. Cida Ramos
+AUTOR Dep. Cida Ramos PARTIDO
 
 EMENDA Nº 329 TIPO DE EMENDA DATA
 
 EMENDA Nº 340
 
-AUTOR Dep. Camila Toscano
+AUTOR Dep. Camila Toscano PARTIDO
 
 EMENDA Nº 340 TIPO DE EMENDA DATA
 
@@ -225,7 +231,7 @@ EMENDA Nº 340 TIPO DE EMENDA DATA
 
 EMENDA Nº 343
 
-AUTOR Dep. Camila Toscano
+AUTOR Dep. Camila Toscano PARTIDO
 
 EMENDA Nº 343 TIPO DE EMENDA DATA
 
@@ -233,7 +239,7 @@ EMENDA Nº 343 TIPO DE EMENDA DATA
 
 EMENDA Nº 350
 
-AUTOR Dep. Galego Souza
+AUTOR Dep. Galego Souza PARTIDO
 
 EMENDA Nº 350 TIPO DE EMENDA DATA
 
@@ -241,11 +247,11 @@ EMENDA Nº 350 TIPO DE EMENDA DATA
 
 EMENDA Nº 357
 
-AUTOR Dep. Galego Souza
+AUTOR Dep. Galego Souza PARTIDO
 
 EMENDA Nº 357 TIPO DE EMENDA DATA
 
-Órgão:31000 – Secretaria de Estado da Infraestrutura, dos Recursos Hídricos e do Meio Ambiente Unidade Orçamentária: 31201 – Departamento de Estradas e Rodagens Programa/Ação: 5004/4410 -Restauração, Pavimentação, Manutenção e Implantação de Rodovias Localização:0287 Funcional:26.782 GND:4 Mod. 50 Fte. 1.500 CO: 0000
+NOVA DESTINAÇÃO Órgão:31000 – Secretaria de Estado da Infraestrutura, dos Recursos Hídricos e do Meio Ambiente Unidade Orçamentária: 31201 – Departamento de Estradas e Rodagens Programa/Ação: 5004/4410 -Restauração, Pavimentação, Manutenção e Implantação de Rodovias Localização:0287 Funcional:26.782 GND:4 Mod. 50 Fte. 1.500 CO: 0000
 
 Dotação Orçamentária - Valor para Inclusão: R$ 100.000,00 (Cem mil reais)
 
@@ -253,7 +259,7 @@ Dotação Orçamentária - Valor para Inclusão: R$ 100.000,00 (Cem mil reais)
 
 EMENDA Nº 374
 
-AUTOR Dep. Cida Ramos
+AUTOR Dep. Cida Ramos PARTIDO
 
 EMENDA Nº 374 TIPO DE EMENDA DATA
 
@@ -261,7 +267,7 @@ EMENDA Nº 374 TIPO DE EMENDA DATA
 
 EMENDA Nº 380
 
-AUTOR Dep. Cida Ramos
+AUTOR Dep. Cida Ramos PARTIDO
 
 EMENDA Nº 380 TIPO DE EMENDA DATA
 
@@ -269,7 +275,7 @@ EMENDA Nº 380 TIPO DE EMENDA DATA
 
 EMENDA Nº 414
 
-AUTOR Dep. Caio Roberto
+AUTOR Dep. Caio Roberto PARTIDO
 
 EMENDA Nº 414 TIPO DE EMENDA DATA
 
@@ -291,7 +297,7 @@ Dotação Orçamentária - Valor para Inclusão: R$ 73.350,00 (SETENTA E TRÊS M
 
 EMENDA Nº 466
 
-AUTOR Dep. Caio Roberto
+AUTOR Dep. Caio Roberto PARTIDO
 
 EMENDA Nº 466 TIPO DE EMENDA DATA
 
@@ -301,31 +307,31 @@ EMENDA Nº 466 TIPO DE EMENDA DATA
 
 EMENDA Nº 513
 
-AUTOR Dep. Chico Mendes
+AUTOR Dep. Chico Mendes PARTIDO
 
 EMENDA Nº 513 TIPO DE EMENDA DATA
 
 EMENDA Nº 514
 
-AUTOR Dep. Chico Mendes
+AUTOR Dep. Chico Mendes PARTIDO
 
 EMENDA Nº 514 TIPO DE EMENDA DATA
 
 EMENDA Nº 515
 
-AUTOR Dep. Chico Mendes
+AUTOR Dep. Chico Mendes PARTIDO
 
 EMENDA Nº 515 TIPO DE EMENDA DATA
 
 EMENDA Nº 546
 
-AUTOR Dep. Dr. Romualdo
+AUTOR Dep. Dr. Romualdo PARTIDO
 
 EMENDA Nº 546 TIPO DE EMENDA DATA
 
 EMENDA Nº 548
 
-AUTOR Dep. João Paulo Segundo
+AUTOR Dep. João Paulo Segundo PARTIDO
 
 EMENDA Nº 548 TIPO DE EMENDA DATA
 
@@ -333,17 +339,17 @@ EMENDA Nº 548 TIPO DE EMENDA DATA
 
 EMENDA Nº 563
 
-AUTOR Dep. Sargento Neto
+AUTOR Dep. Sargento Neto PARTIDO
 
 EMENDA Nº 563 TIPO DE EMENDA DATA
 
-Órgão:12000 - Secretaria de Estado do Desenvolvimento e da Articulação Municipal Unidade Orçamentária: 12101 - Secretaria de Estado do Desenvolvimento e da Articulação Municipal Programa/Ação: 5001 4781 Gestão de Pactos Sociais e de Iniciativas de Interesse Coletivo Localização: 0287 Funcional: 04 121 GND:04 Mod. 40 Fte:1.500 CO: 0000 Dotação Orçamentária - Valor para Inclusão: R$ 120.000,00 (Cento e Vinte Mil Reais)
+NOVA DESTINAÇÃO Órgão:12000 - Secretaria de Estado do Desenvolvimento e da Articulação Municipal Unidade Orçamentária: 12101 - Secretaria de Estado do Desenvolvimento e da Articulação Municipal Programa/Ação: 5001 4781 Gestão de Pactos Sociais e de Iniciativas de Interesse Coletivo Localização: 0287 Funcional: 04 121 GND:04 Mod. 40 Fte:1.500 CO: 0000 Dotação Orçamentária - Valor para Inclusão: R$ 120.000,00 (Cento e Vinte Mil Reais)
 
 [Meta Específica] Transferir os recursos acima discriminados para o Município de Campina Grande -PB objetivando a compra de armamentos para a Guarda Civil Municipal.
 
 EMENDA Nº 623
 
-AUTOR Dep. Tovar Correia Lima
+AUTOR Dep. Tovar Correia Lima PARTIDO
 
 EMENDA Nº 623 TIPO DE EMENDA DATA
 
@@ -353,7 +359,7 @@ EMENDA Nº 623 TIPO DE EMENDA DATA
 
 EMENDA Nº 642
 
-AUTOR Dep. Chió
+AUTOR Dep. Chió PARTIDO
 
 EMENDA Nº 642 TIPO DE EMENDA DATA
 
@@ -363,13 +369,13 @@ Dotação Orçamentária - Valor para Inclusão: R$ 100.000,00
 
 EMENDA Nº 667
 
-AUTOR Dep. Gilbertinho
+AUTOR Dep. Gilbertinho PARTIDO
 
 EMENDA Nº 667 TIPO DE EMENDA DATA
 
 EMENDA Nº 683
 
-AUTOR Dep. Jutay Meneses
+AUTOR Dep. Jutay Meneses PARTIDO
 
 EMENDA Nº 683 TIPO DE EMENDA DATA
 
@@ -379,7 +385,7 @@ EMENDA Nº 683 TIPO DE EMENDA DATA
 
 EMENDA Nº 684
 
-AUTOR Dep. Jutay Meneses
+AUTOR Dep. Jutay Meneses PARTIDO
 
 EMENDA Nº 684 TIPO DE EMENDA DATA
 
@@ -389,7 +395,7 @@ Transferir, mediante convênio ou instrumento congênere, os recursos acima elen
 
 EMENDA Nº 686
 
-AUTOR Dep. Jutay Meneses
+AUTOR Dep. Jutay Meneses PARTIDO
 
 EMENDA Nº 686 TIPO DE EMENDA DATA
 
@@ -399,7 +405,7 @@ Dotação Orçamentária - Valor para Inclusão: R$ 100.000,00 (cem mil reais)
 
 EMENDA Nº 687
 
-AUTOR Dep. Jutay Meneses
+AUTOR Dep. Jutay Meneses PARTIDO
 
 EMENDA Nº 687 TIPO DE EMENDA DATA
 
@@ -409,7 +415,7 @@ Transferir, mediante convênio ou instrumento congênere, para a CINDEAS - COOPE
 
 EMENDA Nº 690
 
-AUTOR Dep. Jutay Meneses
+AUTOR Dep. Jutay Meneses PARTIDO
 
 EMENDA Nº 690 TIPO DE EMENDA DATA
 
@@ -419,7 +425,7 @@ Dotação Orçamentária - Valor para Inclusão: R$ 120.000,00 (cem e vinte mil 
 
 EMENDA Nº 691
 
-AUTOR Dep. Jutay Meneses
+AUTOR Dep. Jutay Meneses PARTIDO
 
 EMENDA Nº 691 TIPO DE EMENDA DATA
 
@@ -429,7 +435,7 @@ Transferir, mediante convênio ou instrumento congênere, para a CINDEAS - COOPE
 
 EMENDA Nº 692
 
-AUTOR Dep. Jutay Meneses
+AUTOR Dep. Jutay Meneses PARTIDO
 
 EMENDA Nº 692 TIPO DE EMENDA DATA
 
@@ -439,7 +445,7 @@ Dotação Orçamentária - Valor para Inclusão: R$ 100.000,00 (cem mil reais)
 
 EMENDA Nº 694
 
-AUTOR Dep. Jutay Meneses
+AUTOR Dep. Jutay Meneses PARTIDO
 
 EMENDA Nº 694 TIPO DE EMENDA DATA
 
@@ -449,7 +455,7 @@ Transferir, mediante convênio ou instrumento congênere, os recursos acima elen
 
 EMENDA Nº 695
 
-AUTOR Dep. Jutay Meneses
+AUTOR Dep. Jutay Meneses PARTIDO
 
 EMENDA Nº 695 TIPO DE EMENDA DATA
 
@@ -459,7 +465,7 @@ EMENDA Nº 695 TIPO DE EMENDA DATA
 
 EMENDA Nº 697
 
-AUTOR Dep. Jutay Meneses
+AUTOR Dep. Jutay Meneses PARTIDO
 
 EMENDA Nº 697 TIPO DE EMENDA DATA
 
@@ -469,7 +475,7 @@ EMENDA Nº 697 TIPO DE EMENDA DATA
 
 EMENDA Nº 701
 
-AUTOR Dep. Jutay Meneses
+AUTOR Dep. Jutay Meneses PARTIDO
 
 EMENDA Nº 701 TIPO DE EMENDA DATA
 
@@ -479,7 +485,7 @@ Transferir, mediante convênio ou instrumento congênere, para a CINDEAS - COOPE
 
 EMENDA Nº 703
 
-AUTOR Dep. Jutay Meneses
+AUTOR Dep. Jutay Meneses PARTIDO
 
 EMENDA Nº 703 TIPO DE EMENDA DATA
 
@@ -487,7 +493,7 @@ Dotação Orçamentária - Valor para Inclusão: R$ 100.000,00 (cem mil reais) [
 
 EMENDA Nº 704
 
-AUTOR Dep. Jutay Meneses
+AUTOR Dep. Jutay Meneses PARTIDO
 
 EMENDA Nº 704 TIPO DE EMENDA DATA
 
@@ -497,7 +503,7 @@ Transferir, mediante convênio ou instrumento congênere, para a CINDEAS - COOPE
 
 EMENDA Nº 705
 
-AUTOR Dep. Jutay Meneses
+AUTOR Dep. Jutay Meneses PARTIDO
 
 EMENDA Nº 705 TIPO DE EMENDA DATA
 
@@ -507,7 +513,7 @@ Transferir, mediante convênio ou instrumento congênere, os recursos acima elen
 
 EMENDA Nº 720
 
-AUTOR Dep. Jutay Meneses
+AUTOR Dep. Jutay Meneses PARTIDO
 
 EMENDA Nº 720 TIPO DE EMENDA DATA
 
@@ -517,7 +523,7 @@ EMENDA Nº 720 TIPO DE EMENDA DATA
 
 EMENDA Nº 721
 
-AUTOR Dep. Jutay Meneses
+AUTOR Dep. Jutay Meneses PARTIDO
 
 EMENDA Nº 721 TIPO DE EMENDA DATA
 
@@ -527,7 +533,7 @@ Dotação Orçamentária - Valor para Inclusão: R$ 80.000,00 (oitenta mil reais
 
 EMENDA Nº 722
 
-AUTOR Dep. Jutay Meneses
+AUTOR Dep. Jutay Meneses PARTIDO
 
 EMENDA Nº 722 TIPO DE EMENDA DATA
 
@@ -537,7 +543,7 @@ EMENDA Nº 722 TIPO DE EMENDA DATA
 
 EMENDA Nº 775
 
-AUTOR Dep. Chió
+AUTOR Dep. Chió PARTIDO
 
 EMENDA Nº 775 TIPO DE EMENDA DATA
 
@@ -547,7 +553,7 @@ Transferir, mediante convênio ou instrumento congênere, para a ASSOCIAÇÃO AG
 
 EMENDA Nº 809
 
-AUTOR Dep. Chió
+AUTOR Dep. Chió PARTIDO
 
 EMENDA Nº 809 TIPO DE EMENDA DATA
 
@@ -557,7 +563,7 @@ Dotação Orçamentária - Valor para Inclusão: R$ 80.000,00
 
 EMENDA Nº 813
 
-AUTOR Dep. Felipe Leitão
+AUTOR Dep. Felipe Leitão PARTIDO
 
 EMENDA Nº 813 TIPO DE EMENDA DATA
 
@@ -567,7 +573,7 @@ AUTOR Dep. Eduardo Carneiro PARTIDO
 
 EMENDA Nº 842 TIPO DE EMENDA DATA
 
-Órgão: 27.000 Secretaria de Estado do Desenvolvimento Humano Unidade Orçamentária: 27. 902 Fundo Estadual de Assistência Social Programa/Ação: 5008 2847 Implementação e Estruturação dos Serviços de Proteção Especial - Alta Complexidade Localização: 0287 Estadual Funcional: 08 243 GND:04 Mod. 50 Fte:1.500 CO: 0000
+NOVA DESTINAÇÃO Órgão: 27.000 Secretaria de Estado do Desenvolvimento Humano Unidade Orçamentária: 27. 902 Fundo Estadual de Assistência Social Programa/Ação: 5008 2847 Implementação e Estruturação dos Serviços de Proteção Especial - Alta Complexidade Localização: 0287 Estadual Funcional: 08 243 GND:04 Mod. 50 Fte:1.500 CO: 0000
 
 Dotação Orçamentária - Valor para Inclusão: R$ 533.350,00 (Quinhentos e trinta e três mil, trezentos e cinquenta reais)
 
@@ -579,13 +585,13 @@ AUTOR Dep. Eduardo Carneiro PARTIDO
 
 EMENDA Nº 845 TIPO DE EMENDA DATA
 
-Órgão: 21000 - Secretaria de Estado do Turismo e do Desenvolvimento Econômico Unidade Orçamentária: 21101 - Secretaria de Estado do Turismo e do Desenvolvimento Econômico Programa/Ação: 5002 4334 Ações Promocionais de Fomento ao Turismo - SETDE Localização: 0287 Estadual Funcional: 23 695 GND:03 Mod. 40 Fte:1.500 CO: 0000 Dotação Orçamentária - Valor para Inclusão: R$ 500.000,00 (Quinhentos mil reais)
+NOVA DESTINAÇÃO Órgão: 21000 - Secretaria de Estado do Turismo e do Desenvolvimento Econômico Unidade Orçamentária: 21101 - Secretaria de Estado do Turismo e do Desenvolvimento Econômico Programa/Ação: 5002 4334 Ações Promocionais de Fomento ao Turismo - SETDE Localização: 0287 Estadual Funcional: 23 695 GND:03 Mod. 40 Fte:1.500 CO: 0000 Dotação Orçamentária - Valor para Inclusão: R$ 500.000,00 (Quinhentos mil reais)
 
 [Meta Específica]: Transferir para a Prefeitura Municipal de Pitimbu - PB (CNPJ nº 08.916.785/0001-00), mediante convênio ou Instrumento congênere, a quantia de R$ 500.000,00 (quinhentos mil reais) para custeio de eventos e atividades na área do turismo.
 
 EMENDA Nº 864
 
-AUTOR Dep. Anderson Monteiro
+AUTOR Dep. Anderson Monteiro PARTIDO
 
 EMENDA Nº 864 TIPO DE EMENDA DATA
 
@@ -595,7 +601,7 @@ EMENDA Nº 864 TIPO DE EMENDA DATA
 
 EMENDA Nº 865
 
-AUTOR Dep. Anderson Monteiro
+AUTOR Dep. Anderson Monteiro PARTIDO
 
 EMENDA Nº 865 TIPO DE EMENDA DATA
 
@@ -605,7 +611,7 @@ EMENDA Nº 865 TIPO DE EMENDA DATA
 
 EMENDA Nº 870
 
-AUTOR Dep. Anderson Monteiro
+AUTOR Dep. Anderson Monteiro PARTIDO
 
 EMENDA Nº 870 TIPO DE EMENDA DATA
 
@@ -615,13 +621,13 @@ Dotação Orçamentária - Valor para Inclusão: R$ 50.000,00 (cinquenta mil rea
 
 EMENDA Nº 884
 
-AUTOR Dep. Anderson Monteiro
+AUTOR Dep. Anderson Monteiro PARTIDO
 
 EMENDA Nº 884 TIPO DE EMENDA DATA
 
 EMENDA Nº 927
 
-AUTOR Dep. Jane Panta
+AUTOR Dep. Jane Panta PARTIDO
 
 EMENDA Nº 927 TIPO DE EMENDA DATA
 
@@ -629,7 +635,7 @@ Dotação Orçamentária - Valor para Inclusão: R$ 100.000,00 (cem mil reais).
 
 EMENDA Nº 930
 
-AUTOR Dep. Jane Panta
+AUTOR Dep. Jane Panta PARTIDO
 
 EMENDA Nº 930 TIPO DE EMENDA DATA
 
@@ -637,7 +643,7 @@ Dotação Orçamentária - Valor para Inclusão: R$ 150.000,00 (cento e cinquent
 
 EMENDA Nº 935
 
-AUTOR Dep. Jane Panta
+AUTOR Dep. Jane Panta PARTIDO
 
 EMENDA Nº 935 TIPO DE EMENDA DATA
 
@@ -645,7 +651,7 @@ Dotação Orçamentária - Valor para Inclusão: R$ 120.000,00 (cento e vinte mi
 
 EMENDA Nº 956
 
-AUTOR Dep. Branco Mendes
+AUTOR Dep. Branco Mendes PARTIDO
 
 EMENDA Nº 956 TIPO DE EMENDA DATA
 
@@ -655,7 +661,7 @@ EMENDA Nº 956 TIPO DE EMENDA DATA
 
 EMENDA Nº 1.006
 
-AUTOR Dep. Branco Mendes
+AUTOR Dep. Branco Mendes PARTIDO
 
 EMENDA Nº 1.006 TIPO DE EMENDA DATA
 
@@ -665,7 +671,7 @@ EMENDA Nº 1.006 TIPO DE EMENDA DATA
 
 EMENDA Nº 1.015
 
-AUTOR Dep. Branco Mendes
+AUTOR Dep. Branco Mendes PARTIDO
 
 EMENDA Nº 1.015 TIPO DE EMENDA DATA
 
@@ -675,7 +681,7 @@ EMENDA Nº 1.015 TIPO DE EMENDA DATA
 
 EMENDA Nº 1.059
 
-AUTOR Dep. Júnior Araújo
+AUTOR Dep. Júnior Araújo PARTIDO
 
 EMENDA Nº 1.059 TIPO DE EMENDA DATA
 
@@ -685,7 +691,7 @@ Meta Específica] Transferir, mediante convênio ou instrumento congênere, para
 
 EMENDA Nº 1.063
 
-AUTOR Dep. Júnior Araújo
+AUTOR Dep. Júnior Araújo PARTIDO
 
 EMENDA Nº 1.063 TIPO DE EMENDA DATA
 
@@ -693,7 +699,7 @@ EMENDA Nº 1.063 TIPO DE EMENDA DATA
 
 EMENDA Nº 1.089
 
-AUTOR Dep. Hervázio
+AUTOR Dep. Hervázio PARTIDO
 
 EMENDA Nº 1.089 TIPO DE EMENDA DATA
 
@@ -705,7 +711,7 @@ Transferir, mediante convênio ou instrumento congênere, para a Confederação 
 
 EMENDA Nº 1.101
 
-AUTOR Dep. Hervázio
+AUTOR Dep. Hervázio PARTIDO
 
 EMENDA Nº 1.101 TIPO DE EMENDA DATA
 

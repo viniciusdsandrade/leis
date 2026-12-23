@@ -35,13 +35,9 @@ II - às adequações do RPPS à Emenda Constitucional nº 103, de 12 de novembr
 
 **Parágrafo único.** Em caso de inclusão, nos parcelamentos de que trata esta Lei, de débitos já parcelados anteriormente, para apuração dos novos saldos devedores, aplicam-se os critérios previstos no caput aos valores dos montantes consolidados dos parcelamentos ou reparcelamentos anteriores deduzidos das respectivas prestações pagas, acumulados desde a data da consolidação dos parcelamentos ou reparcelamentos anteriores até a data da nova consolidação dos termos de reparcelamento.
 
-**Art. 3º** As prestações vincendas serão atualizadas mensalmente pelo Índice Nacional de
+**Art. 3º** As prestações vincendas serão atualizadas mensalmente pelo Índice Nacional de Preços ao Consumidor Amplo - IPCA/IBGE, acrescido de juros simples de 0,48% (zero vírgula quarenta e oito por cento) ao mês, acumulados desde a data de consolidação dos montantes devidos nos termos de acordo de parcelamento ou reparcelamento até o mês do pagamento. https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25290504&infra\_sistem… 1/3
 
-oito por cento) ao mês, acumulados desde a data de consolidação dos montantes devidos nos termos de acordo de parcelamento ou reparcelamento até o mês do pagamento. https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25290504&infra\_sistem… 1/3
-
-**Art. 4º** As prestações vencidas serão atualizadas mensalmente pelo Índice Nacional de
-
-oito por cento) ao mês e multa de 1% (um inteiro por cento), acumulados desde a data do seu vencimento, até o mês do efetivo pagamento.
+**Art. 4º** As prestações vencidas serão atualizadas mensalmente pelo Índice Nacional de Preços ao Consumidor Amplo - IPCA/IBGE, acrescido de juros simples de 0,48% (zero vírgula quarenta e oito por cento) ao mês e multa de 1% (um inteiro por cento), acumulados desde a data do seu vencimento, até o mês do efetivo pagamento.
 
 **Art. 5º** Fica autorizada a vinculação do Fundo de Participação dos Estados - FPE como garantia das prestações acordadas no termo de parcelamento ou reparcelamento não pagas no seu vencimento.
 

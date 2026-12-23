@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica instituído o Fundo de Combate e Erradicação da Pobreza no Estado da Paraíba - FUNCEP/PB, com o objetivo de viabilizar a todos os paraibanos o acesso a níveis dignos de subsistênci~ cujos recursos serão aplicados, exclusivamente, em ações suplementares de nutrição, habitação, educação, saúde, saneamento básico, reforço de renda familiar e outros programas de relevante interesse social, voltados para a melhoria da qualidade de vid~ conforme disposto no art. 82 do Ato das Disposições Constitucionais Transitórias - ADCT da
+**Art. 1º** - Fica instituído o Fundo de Combate e Erradicação da Pobreza no Estado da Paraíba - FUNCEP/PB, com o objetivo de viabilizar a todos os paraibanos o acesso a níveis dignos de subsistênci~ cujos recursos serão aplicados, exclusivamente, em ações suplementares de nutrição, habitação, educação, saúde, saneamento básico, reforço de renda familiar e outros programas de relevante interesse social, voltados para a melhoria da qualidade de vid~ conforme disposto no art. 82 do Ato das Disposições Constitucionais Transitórias - ADCT da Constituição Federal.
 
 **Parágrafo único** - O Fundo será vinculado à Secretaria do Planejamento ou, se for o caso, a que vier a sucedê-la.
 
@@ -57,7 +57,7 @@ V - outras receitas que vierem a ser destinadas ao Fundo.
 
 **§ 1º** - Os recursos do Fundo serão recolhidos em conta especifica, na forma disciplinada em Decreto do Poder Executivo.
 
-**§ 2º** - Não se aplica sobre o adicional do ICMS, de que trata este artigo, o disposto no art. 158, inciso IV, e no art.167, inciso IV, da Constituição Federal, bem como desvinculação orçamentária, conforme previsto no art. 82, § 1º, combinado com o art. 80, § 1º, ambos do ADCT da
+**§ 2º** - Não se aplica sobre o adicional do ICMS, de que trata este artigo, o disposto no art. 158, inciso IV, e no art.167, inciso IV, da Constituição Federal, bem como desvinculação orçamentária, conforme previsto no art. 82, § 1º, combinado com o art. 80, § 1º, ambos do ADCT da Constituição Federal.
 
 **§ 3º** - O recolhimento do imposto a que se refere o inciso 1, deste artigo, será efetuado por meio de documento de arrecadação especifico e será calculado com base nos procedimentos definidos em Regulamento.
 

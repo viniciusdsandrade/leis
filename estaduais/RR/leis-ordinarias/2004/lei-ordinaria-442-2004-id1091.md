@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 LEI N" 442 DE 07 DE JUNHO DE 2004
 
-Cria a política estadual de incentivo à pesquisa e à fabricação de produtos
+Cria a política estadual de incentivo à pesquisa e à fabricação de produtos fítoterápicos.
 
 O PRESD3ENTE DA ASSEMBLÉIA LEGISLATIVA, no uso de suasatribuições legais, faz saber que o Plenário aprovou e eu, Deputado Mecias de Jesus, nos termos do § 4o do Art. 43 da Constituição Estadual promulgo a seguinte Lei:
 
@@ -53,9 +53,7 @@ VIII - implantar programa de divulgação dos produtos fítoterápicos com vista
 
 ^ -•\*
 
-Art 5o O Estado implantará programa de parceriacom os municípios e consórcios intermunicipais de saúdeque desejarem desenvolver sistema próprio de fabricação de produtos
-
-§ Io Os municípios c consórcios intermunicipais de saúde, quando participantes de parceria, serão responsáveis pela obtenção de matéria-prima e pelafabricação, total ou parcial, dos produtos fítoterápicos.
+Art 5o O Estado implantará programa de parceriacom os municípios e consórcios intermunicipais de saúdeque desejarem desenvolver sistema próprio de fabricação de produtos fítoterápicos. § Io Os municípios c consórcios intermunicipais de saúde, quando participantes de parceria, serão responsáveis pela obtenção de matéria-prima e pelafabricação, total ou parcial, dos produtos fítoterápicos.
 
 § 2o O Estado participará do programa de parceria por meio de:
 

@@ -51,9 +51,11 @@ AUTOR Dep. Manoel Ludgério PARTIDO
 
 EMENDA Nº 21 TIPO DE EMENDA DATA
 
-Órgão: 27.000 Secretaria de Estado do Desenvolvimento Humano Unidade Orçamentária: 27. 902 Fundo Estadual de Assistência Social Programa/Ação: 5008 2847 Implementação e Estruturação dos Serviços de Proteção Especial – Alta Complexidade Localização: 0287 Estadual Funcional: 08 243 GND: 03
+APROPRIAÇÃO/IMPOSITIVA
 
-CO: 0000 Dotação Orçamentária - Valor para Inclusão: R$ 50.000,00 (cinquenta mil reais)
+DESTINAÇÃO ATUAL
+
+NOVA DESTINAÇÃO Órgão: 27.000 Secretaria de Estado do Desenvolvimento Humano Unidade Orçamentária: 27. 902 Fundo Estadual de Assistência Social Programa/Ação: 5008 2847 Implementação e Estruturação dos Serviços de Proteção Especial – Alta Complexidade Localização: 0287 Estadual Funcional: 08 243 GND: 03 Mod. 50 Fte:1.500 CO: 0000 Dotação Orçamentária - Valor para Inclusão: R$ 50.000,00 (cinquenta mil reais)
 
 EMENDA Nº 64
 
@@ -61,15 +63,15 @@ AUTOR Dep. Del. Wallber Virgolino PARTIDO
 
 EMENDA Nº 64 TIPO DE EMENDA DATA
 
+NOVA DESTINAÇÃO
+
 EMENDA Nº 128
 
 AUTOR Dep. Tião Gomes PARTIDO
 
 EMENDA Nº 128 TIPO DE EMENDA DATA
 
-Órgão: 25000 - Secretaria de Estado da Saúde Unidade Orçamentária: 25101 - Secretaria de Estado da Saúde Programa/Ação: 5007 2950 Implementação da Estruturação Organizacional da Rede Estadual de Saúde Localização: 0287 Estadual Funcional: 10 302 GND: 3 (ODC)
-
-CO: 1002 Dotação Orçamentária - Valor para Inclusão: R$ 250.000,00 (Duzentos e cinquenta mil reais) Meta Específica: Transferir, mediante convênio ou instrumento congênere os recursos acima elencados para o INSTITUTO RUBENS DUTRA SEGUNDO, entidade sem fins lucrativos, CNPJ 54.339.513/0001-50, localizado em Campina Grande - PB, com o objetivo de manter o atendimento médico hospitalar prestadas a população.
+NOVA DESTINAÇÃO Órgão: 25000 - Secretaria de Estado da Saúde Unidade Orçamentária: 25101 - Secretaria de Estado da Saúde Programa/Ação: 5007 2950 Implementação da Estruturação Organizacional da Rede Estadual de Saúde Localização: 0287 Estadual Funcional: 10 302 GND: 3 (ODC) Mod. 50 Fte:1.500 CO: 1002 Dotação Orçamentária - Valor para Inclusão: R$ 250.000,00 (Duzentos e cinquenta mil reais) Meta Específica: Transferir, mediante convênio ou instrumento congênere os recursos acima elencados para o INSTITUTO RUBENS DUTRA SEGUNDO, entidade sem fins lucrativos, CNPJ 54.339.513/0001-50, localizado em Campina Grande - PB, com o objetivo de manter o atendimento médico hospitalar prestadas a população.
 
 EMENDA Nº 129
 
@@ -77,9 +79,7 @@ AUTOR Dep. Tião Gomes PARTIDO
 
 EMENDA Nº 129 TIPO DE EMENDA DATA
 
-Órgão: 25000 - Secretaria de Estado da Saúde Unidade Orçamentária: 25101 - Secretaria de Estado da Saúde Programa/Ação: 5007 2950 Implementação da Estruturação Organizacional da Rede Estadual de Saúde Localização: 0287 Estadual Funcional: 10 302 GND: 3 (ODC)
-
-CO: 1002 Dotação Orçamentária - Valor para Inclusão: R$ 50.000,00 (Cinquenta mil reais) Meta Específica: Transferir, mediante convênio ou instrumento congênere os recursos acima elencados para o INSTITUTO RUBENS DUTRA SEGUNDO, entidade sem fins lucrativos, CNPJ 54.339.513/0001-50, localizado em Campina Grande - PB, com o objetivo de manter o atendimento médico hospitalar prestadas a população.
+NOVA DESTINAÇÃO Órgão: 25000 - Secretaria de Estado da Saúde Unidade Orçamentária: 25101 - Secretaria de Estado da Saúde Programa/Ação: 5007 2950 Implementação da Estruturação Organizacional da Rede Estadual de Saúde Localização: 0287 Estadual Funcional: 10 302 GND: 3 (ODC) Mod. 50 Fte:1.500 CO: 1002 Dotação Orçamentária - Valor para Inclusão: R$ 50.000,00 (Cinquenta mil reais) Meta Específica: Transferir, mediante convênio ou instrumento congênere os recursos acima elencados para o INSTITUTO RUBENS DUTRA SEGUNDO, entidade sem fins lucrativos, CNPJ 54.339.513/0001-50, localizado em Campina Grande - PB, com o objetivo de manter o atendimento médico hospitalar prestadas a população.
 
 EMENDA Nº 572
 
@@ -87,9 +87,7 @@ AUTOR Dep. Sargento Neto PARTIDO
 
 EMENDA Nº 572 TIPO DE EMENDA DATA
 
-Órgão: 25000 - Secretaria de Estado da Saúde Unidade Orçamentária: 25101 - Secretaria de Estado da Saúde Programa/Ação: 5007 2950 Implementação da Estruturação Organizacional da Rede Estadual de Saúde Localização: 0287 Estadual Funcional: 10 302 GND: 3 (ODC)
-
-CO: 1002 Dotação Orçamentária - Valor para Inclusão: R$ 150.000,00 (Cento e cinquenta mil reais) Meta Específica: Transferir, mediante convênio ou instrumento congênere os recursos acima elencados para o INSTITUTO RUBENS DUTRA SEGUNDO, entidade sem fins lucrativos, CNPJ 54.339.513/0001-50, localizado em Campina Grande - PB, com o objetivo de manter o atendimento médico hospitalar prestadas a população.
+NOVA DESTINAÇÃO Órgão: 25000 - Secretaria de Estado da Saúde Unidade Orçamentária: 25101 - Secretaria de Estado da Saúde Programa/Ação: 5007 2950 Implementação da Estruturação Organizacional da Rede Estadual de Saúde Localização: 0287 Estadual Funcional: 10 302 GND: 3 (ODC) Mod. 50 Fte:1.500 CO: 1002 Dotação Orçamentária - Valor para Inclusão: R$ 150.000,00 (Cento e cinquenta mil reais) Meta Específica: Transferir, mediante convênio ou instrumento congênere os recursos acima elencados para o INSTITUTO RUBENS DUTRA SEGUNDO, entidade sem fins lucrativos, CNPJ 54.339.513/0001-50, localizado em Campina Grande - PB, com o objetivo de manter o atendimento médico hospitalar prestadas a população.
 
 EMENDA Nº 907
 
@@ -97,9 +95,7 @@ AUTOR Dep. Francisca Motta PARTIDO
 
 EMENDA Nº 907 TIPO DE EMENDA DATA
 
-Órgão: 37.000 – Secretaria de Estado de Planejamento e Gestão Unidade Orçamentária: 37902 – Fundo de Desenvolvimento do Estado Programa/Ação: 5001 1889 – Transferência a Instituições Privadas sem Fins Lucrativos Localização: 0287 Estadual Funcional: 08 845 GND: 04
-
-CO: 0000 Dotação Orçamentária - Valor para Inclusão: R$ 86.700,00 (Oitenta e seis mil e setecentos reais) Meta Específica: Transferir recursos financeiros, por meio de convênio ou instrumento congênere, para a Diocese de Guarabira, entidade religiosa sem fins lucrativos, inscrita no CNPJ nº 08.298.416/0041-37, situada na Rua Epifanio Plácido Silva, s/n centro, no Município de Solânea/PB, destinados à restauração/reforma e conservação da Igreja Sagrada Família, situada também em Solânea/PB, a fim de garantir a integridade estrutural do patrimônio histórico e religioso e assegurar a integridade desse atrativo turístico da região fomentando assim o turismo cultural e religioso na cidade.
+NOVA DESTINAÇÃO Órgão: 37.000 – Secretaria de Estado de Planejamento e Gestão Unidade Orçamentária: 37902 – Fundo de Desenvolvimento do Estado Programa/Ação: 5001 1889 – Transferência a Instituições Privadas sem Fins Lucrativos Localização: 0287 Estadual Funcional: 08 845 GND: 04 Mod. 50 Fte:1.500 CO: 0000 Dotação Orçamentária - Valor para Inclusão: R$ 86.700,00 (Oitenta e seis mil e setecentos reais) Meta Específica: Transferir recursos financeiros, por meio de convênio ou instrumento congênere, para a Diocese de Guarabira, entidade religiosa sem fins lucrativos, inscrita no CNPJ nº 08.298.416/0041-37, situada na Rua Epifanio Plácido Silva, s/n centro, no Município de Solânea/PB, destinados à restauração/reforma e conservação da Igreja Sagrada Família, situada também em Solânea/PB, a fim de garantir a integridade estrutural do patrimônio histórico e religioso e assegurar a integridade desse atrativo turístico da região fomentando assim o turismo cultural e religioso na cidade.
 
 EMENDA Nº 927
 
@@ -109,9 +105,7 @@ EMENDA Nº 927 TIPO DE EMENDA DATA
 
 Dotação Orçamentária - Valor para Inclusão: R$ 100.000,00 (cem mil reais).
 
-Órgão: 27.000 Secretaria de Estado do Desenvolvimento Humano Unidade Orçamentária: 27. 902 Fundo Estadual de Assistência Social Programa/Ação: 5008 2847 Implementação e Estruturação dos Serviços de Proteção Especial - Alta Complexidade Localização: 0287 Estadual Funcional: 08 243 GND:03
-
-CO: 0000 Dotação Orçamentária - Valor para Inclusão: R$ 100.000,00 (cem mil reais). Meta Específica: Transferir, mediante convênio ou instrumento congênere, para a FUNDAÇÃO CARMINE D´ALOIA (FUNDAÇÃO CASA DO MENOR DANIEL COMBONI), entidade sem fins lucrativos, inscrita no CNPJ Nº 08.608.572/0001-60, localizada a Rua Patos, 200 – Tibiri II – Santa Rita – 58.302-290, os recursos acima citados, para desenvolvimento de suas atividades fins.
+NOVA DESTINAÇÃO Órgão: 27.000 Secretaria de Estado do Desenvolvimento Humano Unidade Orçamentária: 27. 902 Fundo Estadual de Assistência Social Programa/Ação: 5008 2847 Implementação e Estruturação dos Serviços de Proteção Especial - Alta Complexidade Localização: 0287 Estadual Funcional: 08 243 GND:03 Mod. 50 Fte:1.500 CO: 0000 Dotação Orçamentária - Valor para Inclusão: R$ 100.000,00 (cem mil reais). Meta Específica: Transferir, mediante convênio ou instrumento congênere, para a FUNDAÇÃO CARMINE D´ALOIA (FUNDAÇÃO CASA DO MENOR DANIEL COMBONI), entidade sem fins lucrativos, inscrita no CNPJ Nº 08.608.572/0001-60, localizada a Rua Patos, 200 – Tibiri II – Santa Rita – 58.302-290, os recursos acima citados, para desenvolvimento de suas atividades fins.
 
 EMENDA Nº 930
 
@@ -121,9 +115,7 @@ EMENDA Nº 930 TIPO DE EMENDA DATA
 
 Dotação Orçamentária - Valor para Inclusão: R$ 150.000,00 (cento e cinquenta mil reais).
 
-Órgão: 27.000 Secretaria de Estado do Desenvolvimento Humano Unidade Orçamentária: 27. 902 Fundo Estadual de Assistência Social Programa/Ação: 5008 2847 Implementação e Estruturação dos Serviços de Proteção Especial - Alta Complexidade Localização: 0287 Estadual Funcional: 08 243 GND:03
-
-CO: 0000 Dotação Orçamentária - Valor para Inclusão: R$ 150.000,00 (Cento e cinquenta mil reais). Meta Específica: Transferir, mediante convênio ou instrumento congênere, para a FUNDAÇÃO CARMINE D´ALOIA (FUNDAÇÃO CASA DO MENOR DANIEL COMBONI), entidade sem fins lucrativos, inscrita no CNPJ Nº 08.608.572/0001-60, localizada a Rua Patos, 200 – Tibiri II – Santa Rita – 58.302-290, os recursos acima citados, para desenvolvimento de suas atividades fins.
+NOVA DESTINAÇÃO Órgão: 27.000 Secretaria de Estado do Desenvolvimento Humano Unidade Orçamentária: 27. 902 Fundo Estadual de Assistência Social Programa/Ação: 5008 2847 Implementação e Estruturação dos Serviços de Proteção Especial - Alta Complexidade Localização: 0287 Estadual Funcional: 08 243 GND:03 Mod. 50 Fte:1.500 CO: 0000 Dotação Orçamentária - Valor para Inclusão: R$ 150.000,00 (Cento e cinquenta mil reais). Meta Específica: Transferir, mediante convênio ou instrumento congênere, para a FUNDAÇÃO CARMINE D´ALOIA (FUNDAÇÃO CASA DO MENOR DANIEL COMBONI), entidade sem fins lucrativos, inscrita no CNPJ Nº 08.608.572/0001-60, localizada a Rua Patos, 200 – Tibiri II – Santa Rita – 58.302-290, os recursos acima citados, para desenvolvimento de suas atividades fins.
 
 EMENDA Nº 997
 
@@ -131,9 +123,7 @@ AUTOR Dep. Marcio Roberto PARTIDO
 
 EMENDA Nº 997 TIPO DE EMENDA DATA
 
-Órgão: 25000 - Secretaria de Estado da Saúde Unidade Orçamentária: 25101 - Secretaria de Estado da Saúde Programa/Ação: 5007 2950 Implementação da Estruturação Organizacional da Rede Estadual de Saúde Localização: 0287 Estadual Funcional: 10 302 GND: 3 (ODC)
-
-CO: 1002 Dotação Orçamentária - Valor para Inclusão: R$ 206.000,00 (Duzentos e seis mil reais) Meta Específica: Transferir, mediante convênio ou instrumento congênere os recursos acima elencados para o INSTITUTO RUBENS DUTRA SEGUNDO, entidade sem fins lucrativos, CNPJ 54.339.513/0001-50, localizado em Campina Grande - PB, com o objetivo de manter o atendimento médico hospitalar prestado a população.
+NOVA DESTINAÇÃO Órgão: 25000 - Secretaria de Estado da Saúde Unidade Orçamentária: 25101 - Secretaria de Estado da Saúde Programa/Ação: 5007 2950 Implementação da Estruturação Organizacional da Rede Estadual de Saúde Localização: 0287 Estadual Funcional: 10 302 GND: 3 (ODC) Mod. 50 Fte:1.500 CO: 1002 Dotação Orçamentária - Valor para Inclusão: R$ 206.000,00 (Duzentos e seis mil reais) Meta Específica: Transferir, mediante convênio ou instrumento congênere os recursos acima elencados para o INSTITUTO RUBENS DUTRA SEGUNDO, entidade sem fins lucrativos, CNPJ 54.339.513/0001-50, localizado em Campina Grande - PB, com o objetivo de manter o atendimento médico hospitalar prestado a população.
 
 EMENDA Nº 1.053
 
@@ -147,9 +137,7 @@ AUTOR Dep. HERVÁZIO BEZERRA PARTIDO
 
 EMENDA Nº 1.081 TIPO DE EMENDA DATA
 
-Órgão: 31000 – Secretaria de Estado da Infraestrutura e dos Recursos Hídricos Unidade Orçamentária: 31101 - Secretaria de Estado da Infraestrutura e dos Recursos Hídricos Programa/Ação: 5003 2460 – Perfuração, Instalação e Recuperação de Poços Tubulares Localização: 0287 - Estadual Funcional: 18 544 GND: 04
-
-CO: 0000 Dotação Orçamentária - Valor para Inclusão: R$ 200.000,00 (Duzentos mil reais) Meta específica: Transferir, mediante convênio ou instrumento congênere, para Associação Comunitária de Tanques, CNPJ nº 05.899.958/0001-80, ,localizada no município de Belém – PB, para perfuração e instalação de poços artesianos.
+NOVA DESTINAÇÃO Órgão: 31000 – Secretaria de Estado da Infraestrutura e dos Recursos Hídricos Unidade Orçamentária: 31101 - Secretaria de Estado da Infraestrutura e dos Recursos Hídricos Programa/Ação: 5003 2460 – Perfuração, Instalação e Recuperação de Poços Tubulares Localização: 0287 - Estadual Funcional: 18 544 GND: 04 Mod. 50 Fte:1.500 CO: 0000 Dotação Orçamentária - Valor para Inclusão: R$ 200.000,00 (Duzentos mil reais) Meta específica: Transferir, mediante convênio ou instrumento congênere, para Associação Comunitária de Tanques, CNPJ nº 05.899.958/0001-80, ,localizada no município de Belém – PB, para perfuração e instalação de poços artesianos.
 
 EMENDA Nº 1.089
 
@@ -157,17 +145,13 @@ AUTOR Dep. Hervázio PARTIDO
 
 EMENDA Nº 1.089 TIPO DE EMENDA DATA
 
-Órgão: 07000 - Secretaria de Estado da Juventude, Esporte e Lazer. Unidade Orçamentária: 07101 - Secretaria de Estado da Juventude, Esporte e Lazer Programa/Ação: 5009 6030 Paraíba Esporte Total Localização: 0287 - Estadual Funcional: 27 811 GND: 04
-
-CO: 0000
+DESTINAÇÃO ATUAL Órgão: 07000 - Secretaria de Estado da Juventude, Esporte e Lazer. Unidade Orçamentária: 07101 - Secretaria de Estado da Juventude, Esporte e Lazer Programa/Ação: 5009 6030 Paraíba Esporte Total Localização: 0287 - Estadual Funcional: 27 811 GND: 04 Mod. 50 Fte:1.500 CO: 0000
 
 Dotação Orçamentária - Valor para Inclusão: R$ 80.000,00 (Oitenta mil reais)
 
 Transferir, mediante convênio ou instrumento congênere, para a Confederação Brasileira de Futebol de Travinha - CBFT, entidade sem fins lucrativos, inscrita no CNPJ No 25.213.461/0001-73, localizada no Município de João Pessoa - PB, os recursos acima citados, para a reforma e ampliação da sede da referida entidade, aumentando o atendimento da população e fomentando o apoio ao esporte.
 
-Órgão: 07000 - Secretaria de Estado da Juventude, Esporte e Lazer. Unidade Orçamentária: 07101 - Secretaria de Estado da Juventude, Esporte e Lazer Programa/Ação: 5009 6030 Paraíba Esporte Total Localização: 0287 - Estadual Funcional: 27 811 GND: 04
-
-CO: 0000
+Órgão: 07000 - Secretaria de Estado da Juventude, Esporte e Lazer. Unidade Orçamentária: 07101 - Secretaria de Estado da Juventude, Esporte e Lazer Programa/Ação: 5009 6030 Paraíba Esporte Total Localização: 0287 - Estadual Funcional: 27 811 GND: 04 Mod. 50 Fte:1.500 CO: 0000
 
 Dotação Orçamentária - Valor para Inclusão: R$ 80.000,00 (Oitenta mil reais)
 
@@ -179,17 +163,13 @@ AUTOR Dep. Hervázio PARTIDO
 
 EMENDA Nº 1.101 TIPO DE EMENDA DATA
 
-Órgão: 21000 – Secretaria de Estado de Turismo e Desenvolvimento Econômico Unidade Orçamentária: 21101 – Secretaria de Estado de Turismo e Desenvolvimento Econômico Programa/Ação: 5002 4334 Ações Promocionais de Fomento ao Turismo - SETDE Localização: 0287 - Estadual Funcional: 23 695 GND: 03
-
-CO: 0000
+Órgão: 21000 – Secretaria de Estado de Turismo e Desenvolvimento Econômico Unidade Orçamentária: 21101 – Secretaria de Estado de Turismo e Desenvolvimento Econômico Programa/Ação: 5002 4334 Ações Promocionais de Fomento ao Turismo - SETDE Localização: 0287 - Estadual Funcional: 23 695 GND: 03 Mod. 50 Fte:1.500 CO: 0000
 
 Dotação Orçamentária - Valor para Inclusão: R$ 150.000,00 (CENTO E CINQUENTA MIL REAIS)
 
 Transferir, mediante convênio ou instrumento congênere, para a Diocese de Guarabira, organização religiosa e sem fins lucrativos, CNPJ: 08.298.416/0001-40, os recursos acima indicados, para custeio das ações e serviços prestados pelo Santuário de Padre Ibiapina, com o objetivo de trazer melhorias para a população local, valorizando assim o turismo religioso da região.
 
-Órgão: 21000 – Secretaria de Estado de Turismo e Desenvolvimento Econômico Unidade Orçamentária: 21101 – Secretaria de Estado de Turismo e Desenvolvimento Econômico Programa/Ação: 5002 4334 Ações Promocionais de Fomento ao Turismo - SETDE Localização: 0287 - Estadual Funcional: 23 695 GND: 04
-
-CO: 0000 Dotação Orçamentária - Valor para Inclusão: R$ 150.000,00 (CENTO E CINQUENTA MIL REAIS) Meta Específica: Transferir, mediante convênio ou instrumento congênere, para a Diocese de Guarabira, organização religiosa e sem fins lucrativos, CNPJ: 08.298.416/0002-20, os recursos acima indicados para a aquisição de equipamentos para a Catedral da Luz, em Guarabira.
+Órgão: 21000 – Secretaria de Estado de Turismo e Desenvolvimento Econômico Unidade Orçamentária: 21101 – Secretaria de Estado de Turismo e Desenvolvimento Econômico Programa/Ação: 5002 4334 Ações Promocionais de Fomento ao Turismo - SETDE Localização: 0287 - Estadual Funcional: 23 695 GND: 04 Mod. 50 Fte:1.500 CO: 0000 Dotação Orçamentária - Valor para Inclusão: R$ 150.000,00 (CENTO E CINQUENTA MIL REAIS) Meta Específica: Transferir, mediante convênio ou instrumento congênere, para a Diocese de Guarabira, organização religiosa e sem fins lucrativos, CNPJ: 08.298.416/0002-20, os recursos acima indicados para a aquisição de equipamentos para a Catedral da Luz, em Guarabira.
 
 EMENDA Nº 1.119
 
@@ -197,14 +177,10 @@ AUTOR Dep. Adriano Galdino PARTIDO
 
 EMENDA Nº 1.119 TIPO DE EMENDA DATA
 
-Órgão: 12000 - Secretaria de Estado do Desenvolvimento e da Articulação Municipal Unidade Orçamentária: 12101 - Secretaria de Estado do Desenvolvimento e da Articulação Municipal Programa/Ação: 5001 4781- Gestão de Pactos Sociais e de Iniciativas de Interesse Coletivo Localização: 0287 - Estadual Funcional: 04 121 GND: 4 - INV Mod. 40
-
-CO: 0000
+Órgão: 12000 - Secretaria de Estado do Desenvolvimento e da Articulação Municipal Unidade Orçamentária: 12101 - Secretaria de Estado do Desenvolvimento e da Articulação Municipal Programa/Ação: 5001 4781- Gestão de Pactos Sociais e de Iniciativas de Interesse Coletivo Localização: 0287 - Estadual Funcional: 04 121 GND: 4 - INV Mod. 40 Fte:1.500 CO: 0000
 
 Dotação Orçamentária - Valor para Inclusão: R$ 250.000,00 (Duzentos e cinquenta mil reais)
 
 Meta Específica: Transferir os recursos acima discriminados para o Município de Nova Floresta - PB para aquisição de mudas e insumos para fortalecer o Programa de Arborização Urbana do referido Município.
 
-Órgão: 12000 - Secretaria de Estado do Desenvolvimento e da Articulação Municipal Unidade Orçamentária: 12101 - Secretaria de Estado do Desenvolvimento e da Articulação Municipal Programa/Ação: 5001 4781- Gestão de Pactos Sociais e de Iniciativas de Interesse Coletivo Localização: 0287 - Estadual Funcional: 04 121 GND: 03 Mod. 40
-
-CO: 0000 Dotação Orçamentária - Valor para Inclusão: R$ 250.000,00 (Duzentos e cinquenta mil reais) Meta Específica: Transferir os recursos acima discriminados para o Município de Nova Floresta - PB para aquisição de mudas e insumos para fortalecer o Programa de Arborização Urbana do referido Município.
+Órgão: 12000 - Secretaria de Estado do Desenvolvimento e da Articulação Municipal Unidade Orçamentária: 12101 - Secretaria de Estado do Desenvolvimento e da Articulação Municipal Programa/Ação: 5001 4781- Gestão de Pactos Sociais e de Iniciativas de Interesse Coletivo Localização: 0287 - Estadual Funcional: 04 121 GND: 03 Mod. 40 Fte:1.500 CO: 0000 Dotação Orçamentária - Valor para Inclusão: R$ 250.000,00 (Duzentos e cinquenta mil reais) Meta Específica: Transferir os recursos acima discriminados para o Município de Nova Floresta - PB para aquisição de mudas e insumos para fortalecer o Programa de Arborização Urbana do referido Município.

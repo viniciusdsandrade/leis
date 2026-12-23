@@ -39,9 +39,7 @@ completado de acordo com as necessidades do PoderLegislativo.
 
 **Art. 5o.** O Gabinete Militar terá as competências e atribuições definidas na Resolução n2 007/97, editada pela Assembléia Legislativa do Estado de Roraima.
 
-IIIII71III Palácio Antônio Martins - Praçydo<seenWJ3i1cóT 202 - PABX (095) 623-1516 - Telefax (095) 623-1420
-
-CEP: 69.301-380 - CftwrVJsta - Roraima - Brasil
+IIIII71III Palácio Antônio Martins - Praçydo<seenWJ3i1cóT 202 - PABX (095) 623-1516 - Telefax (095) 623-1420 llllllllll CEP: 69.301-380 - CftwrVJsta - Roraima - Brasil
 
 . VA \* \* «
 
@@ -53,6 +51,4 @@ Palácio Antônio Martins, 12 de abril de 1999.
 
 Deputado EDTO VIEIRA LOPEj Presidei
 
-IIIII7IIII Palácio Antônio Martins - Praça do Centro Cívico, 202 - PABX (095) 623-1516 - Telefax (095) 623-1420
-
-CEP: 69.301-380 - Boa Vista - Roraima - Brasii
+IIIII7IIII Palácio Antônio Martins - Praça do Centro Cívico, 202 - PABX (095) 623-1516 - Telefax (095) 623-1420 llllllllll CEP: 69.301-380 - Boa Vista - Roraima - Brasii

@@ -45,9 +45,7 @@ II - realizar servicos de busca e resgate de pessoas, corpos, animais e bens;
 
 tht GOVERNO
 
-Pal6cio Senador Helio Campos - Pn:Ica do Centro Civico - Centro - Boa Vista Roraima - Brasil - CEP 69.301-380 Tels.: (095)623-1663/ 623-1979/ 623-1410 Fax: (095)623-2410
-
-e
+Pal6cio Senador Helio Campos - Pn:Ica do Centro Civico - Centro - Boa Vista Roraima - Brasil - CEP 69.301-380 Tels.: (095)623-1663/ 623-1979/ 623-1410 Fax: (095)623-2410 DE RORAIMA fhds e
 
 III - realizar servicos de salvamentos de pessoas e animais;
 
@@ -81,9 +79,7 @@ VIII - agir em cooperacao com instituicOes similares em todo o territorio nacion
 
 IX - prestar assessoramento tecnico, na area de sua competencia, aos demais orgaos dos Poderes Executivo, Legislativo e Judiciario do Estado de Roraima;
 
-o 00o GABINETE DO GOVERNADOR A4A4 GOVERNO Pal6cio Senador Helio Campos - Prcrca do Centro Civico - Centro Boa Vista - Roraima - Brasil - CEP 69.301-380 Tels.: (095) 623-1663/ 623-1979/ 623-1410 — Fax: (095) 623-2410
-
-o aqui.
+o 00o GABINETE DO GOVERNADOR A4A4 GOVERNO Pal6cio Senador Helio Campos - Prcrca do Centro Civico - Centro Boa Vista - Roraima - Brasil - CEP 69.301-380 Tels.: (095) 623-1663/ 623-1979/ 623-1410 — Fax: (095) 623-2410 DE RORAIMA fhds o aqui.
 
 "AisAAZONIA: PATRIMONIO DOS BRASILEIROS"
 
@@ -147,9 +143,7 @@ CAPiTULO II DA CONSTITUIck0 E ATRIBUICA« 0 DOS ORGA.OS DO NIVEL DE DIRECAO SUPE
 
 **Art. 10.** O nivel de administracao superior compreende os seguintes orgaos:
 
-Pal6cio Senador Helio Campos - Praca do Centro Civico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-38 GOVERNO Tels.: (095) 623-1663/ 623-1979/ 623-1410 — Fax: (095) 623-2410
-
-O aspa.
+Pal6cio Senador Helio Campos - Praca do Centro Civico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-38 GOVERNO Tels.: (095) 623-1663/ 623-1979/ 623-1410 — Fax: (095) 623-2410 DE RORAIMA fhds O aspa.
 
 "Alv1AZONIA: PATRIMONIO DOS BRASILEIROS"
 
@@ -191,9 +185,7 @@ X - as ComissOes.
 
 Palacio Senador Helio Campos - Proca do Centro Civico - Centro - Boa Visto - Roraima - Brasil - CEP 69.301-380
 
-GOVERNO Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410
-
-o furww- aqui.
+GOVERNO Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 DE RORAIMA fhds o furww- aqui.
 
 **§ 3°** O cargo de Comandante Geral nao ocupara vaga no quadro de distribuicao de efetivo da instituicao.
 
@@ -227,9 +219,7 @@ V — Ajudancia de Ordens.
 
 **§ 1°** Na constituicao da Comissao de Justica deve ser previsto, obrigatoriamente, um advogado
 
-Pal6cio Senador Helio Campos - Praca do Centro Civico - Centro Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO Tels.: (095) 623-1663/ 623-1979/ 623-1410 Fax: (095) 623-2410
-
-O furivar aluc
+Pal6cio Senador Helio Campos - Praca do Centro Civico - Centro Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO Tels.: (095) 623-1663/ 623-1979/ 623-1410 Fax: (095) 623-2410 DE RORAIMA fhds O furivar aluc
 
 civil.
 
@@ -303,9 +293,7 @@ IV — a Divisao de Minimizacao de Desastres.
 
 **Art. 25.** As ComissOes constituem orgaos de assessoramento superior do Comandante Geral, para dirimir assuntos especificos, tendo carater permanente ou temporario.
 
-O o c) GABINETE DO GOVERNADOR A4A4 GOVERNO Pal6cio Senador Helio Campos - Praca do Centro Civico - Centro Boa Vista - Roraima - Brasil - CEP 69.301-380 Tels.: (095) 623-1663/ 623-1979/ 623-1410 — Fax: (095) 623-2410
-
-o are4r4f~ agut
+O o c) GABINETE DO GOVERNADOR A4A4 GOVERNO Pal6cio Senador Helio Campos - Praca do Centro Civico - Centro Boa Vista - Roraima - Brasil - CEP 69.301-380 Tels.: (095) 623-1663/ 623-1979/ 623-1410 — Fax: (095) 623-2410 DE RORAIMA fhds o are4r4f~ agut
 
 SEc.A0 II
 
@@ -465,9 +453,7 @@ III - a Secao de ComunicacOes.
 
 (2 000
 
-A4A4 GOVERNO Pal6cio Senador Helio Campos - Praco do Centro avico - Centro - Boa Vista Roraima - Brasil - CEP 69.301-380 Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410
-
-o aqu.4
+A4A4 GOVERNO Pal6cio Senador Helio Campos - Praco do Centro avico - Centro - Boa Vista Roraima - Brasil - CEP 69.301-380 Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 DE RORAIMA fhds o aqu.4
 
 SECAO III Do Centro de Ensino e Instrucao de Bombeiros
 
@@ -539,9 +525,7 @@ IV — Secao de Vistorias e Pareceres - CIPI-IV; e
 
 V — Secao de Analise de Projetos — CIP-V.
 
-i o o op. 0 GABINETE DO GOVERNADOR il4A4 GOVERNO Pal6clo Senador Helio Campos - Praca do ntro Civico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410
-
-o aqut
+i o o op. 0 GABINETE DO GOVERNADOR il4A4 GOVERNO Pal6clo Senador Helio Campos - Praca do ntro Civico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 DE RORAIMA fhds o aqut
 
 SECAO VIII Do Centro de SaUde
 
@@ -575,9 +559,7 @@ III - os Orgaos de Execuca.-o Estrategica,
 
 IV - os Orgaos de Execucao Logistica.
 
-Palacio Senador Helio Campos - Praca do Centro Civico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410
-
-aq«..
+Palacio Senador Helio Campos - Praca do Centro Civico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 DE RORAIMA fhds aq«..
 
 SEcA0 I Dos orgAos de Execucao Operacional
 
@@ -677,9 +659,7 @@ SECAO IV Dos orgaos de Execucao Logistica
 
 **Art. 55.** Os orgaos de execucao logistica, subordinados na conformidade do estabelecido nesta Lei, compreendem as seguintes OBMs de Suporte:
 
-Pal6cio Senador Helio Campos - Praca do Centro Civico - Centro Boa Vista - Rorai sil - CEP 69.301-380 GOVERNO Tels.: (095) 623-1663/ 623-1979/ 623-1410 — Fax: (095) 623-2410
-
-o e. aqui.
+Pal6cio Senador Helio Campos - Praca do Centro Civico - Centro Boa Vista - Rorai sil - CEP 69.301-380 GOVERNO Tels.: (095) 623-1663/ 623-1979/ 623-1410 — Fax: (095) 623-2410 DE RORAIMA fhds o e. aqui.
 
 "AMAZON1A: PATRIMONIO DOS BRASILEIROS"
 
@@ -719,9 +699,7 @@ b) Pracas, constituidos dos seguintes quadros:
 
 2 - Quadro de Pracas Especialistas BM — QPEB;
 
-GAB1NETE DO GOVERNADOR PalOcio Senador Helio Campos - Praca do Centroo - ntro - Boa Vista - Roroima - Brosil - CEP 69.301-380 GOVERNO Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095 623-2410
-
-0 furairo- e ourw
+GAB1NETE DO GOVERNADOR PalOcio Senador Helio Campos - Praca do Centroo - ntro - Boa Vista - Roroima - Brosil - CEP 69.301-380 GOVERNO Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095 623-2410 DE RORAIMA fhds 0 furairo- e ourw
 
 II — Pessoal Inativo:
 
@@ -751,9 +729,7 @@ III — Pessoal Civil Assemelhado.
 
 I — Superior — integrado por civis possuidores de curso superior de interesse da corporacao, admitidos mediante concurso publico de provas ou de provas e titulos;
 
-PaiPcio Senador Helio Campos - Proca do Centro Civico - Centro Boa Vista - Ro - Brasil - CEP 69.301-380 GOVERNO Tels.: (095) 623-1663/ 623-1979/ 623-1410 Fax: (095) 623-2410
-
-0 e aque.
+PaiPcio Senador Helio Campos - Proca do Centro Civico - Centro Boa Vista - Ro - Brasil - CEP 69.301-380 GOVERNO Tels.: (095) 623-1663/ 623-1979/ 623-1410 Fax: (095) 623-2410 DE RORAIMA fhds 0 e aque.
 
 II — Medio — Integrado por civis de nivel medio possuidores de cursos tecnicos de interesse da corporacao, admitidos mediante concurso publico de provas ou de provas e titulos.
 
@@ -779,9 +755,7 @@ CAPITULO I DAS DISPOSICOES GERAIS, TRANSITORIAS E FINAIS
 
 I— se Oficial QOPM ou Aspirante a Oficial QOPM possuir o Curso de Formacao de Oficiais Bombeiros Militares — CFOBM, Curso de Bombeiro para Oficial — CBO ou Curso de Especializacao em
 
-Pakicio Senador Helio Campos - Praca do Centro Civico - Centro - Boa Vista - - Brasil - CEP 69.301-380 GOVERNO Tels.: (095) 623-1663/ 623-1979/ 623-1410 -- Fax: (095) 623-2410
-
-0 ii,rwa, aqat
+Pakicio Senador Helio Campos - Praca do Centro Civico - Centro - Boa Vista - - Brasil - CEP 69.301-380 GOVERNO Tels.: (095) 623-1663/ 623-1979/ 623-1410 -- Fax: (095) 623-2410 DE RORAIMA fhds 0 ii,rwa, aqat
 
 "AMAZON1A: PATRIMONIO DOS BRASILEIROS"
 
@@ -813,9 +787,7 @@ e) for possuidor do Curso ou Estagio de Mergulho Autonomo, realizado no Corpo de
 
 **Art. 62.** As pracas que pertencerem ao Quadro de Organizacao do Corpo de Bombeiros Militar, por ocasiao da promulgacao desta Lei Complementar, terao o direito assegurado de ingressar no seu quadro inicial, independentemente dos requisitos elencados no § 1°, inciso I e 11, do artigo 59.
 
-Pal6cio Senador Helio Campos - Praca do Centro Civico - Centro Boa Vista - Roraim sil - CEP 69.301-380 GOVERNO Tels.: (095) 623-1663/ 623-1979/ 623-1410 Fax: (095) 623-2410
-
-o e aqw,
+Pal6cio Senador Helio Campos - Praca do Centro Civico - Centro Boa Vista - Roraim sil - CEP 69.301-380 GOVERNO Tels.: (095) 623-1663/ 623-1979/ 623-1410 Fax: (095) 623-2410 DE RORAIMA fhds o e aqw,
 
 **Art. 63.** Os Policiais Militares que passarem a compor o Quadro de Bombeiros Militares e que atenderem aos requisitos exigidos serao automaticamente lotados no Corpo de Bombeiros Militar, nos mesmos postos e graduacoes que possuirem no momento da inclusao, mantidos o vinculo funcional e respectiva remuneracao.
 
@@ -845,9 +817,7 @@ IX - considerado desertor.
 
 **Art. 67.** Enquanto o Corpo de Bombeiros Militar nao dispuser de legislacao propria, aplicar-se- ao, subsidiariamente, aos seus integrantes todos os dispositivos legais da Policia Militar do Estado de Roraima, referentes aos direitos, deveres, vantagens, prerrogativas e obrigacOes.
 
-Palacio Senador Helio Campos - Praca do Centro Civico - Centro - Boa Vista - Roraima - Bnasil - CEP 69.301-380 GOVERNO Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410
-
-o carax., e aq
+Palacio Senador Helio Campos - Praca do Centro Civico - Centro - Boa Vista - Roraima - Bnasil - CEP 69.301-380 GOVERNO Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 DE RORAIMA fhds o carax., e aq
 
 **Art. 68.** Fica garantido aos Oficiais e Pracas do Corpo de Bombeiro Militar, bem como aos seus dependentes, os direitos a assistencia medico-hospitalar e odontologica, atraves do sistema de saude da PMRR, e aos beneficios do Servico de Assistencia Social da Policia Militar, mediante celebracao de convenios, ate que o Corpo de Bombeiros adquira autonomia nesses setores.
 
@@ -881,9 +851,7 @@ IX - Regulamento de Movimentacao de Pessoal do Corpo de Bombeiros Militar — RP
 
 X - Demais legislacOes especificas ou peculiares.
 
-Pal6cio Senador Helio Campos - Praca do Centro Civico - Centro - i oraima Brasil CEP 69.301-380 GOVERNO Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410
-
-o rar~. e aqui,
+Pal6cio Senador Helio Campos - Praca do Centro Civico - Centro - i oraima Brasil CEP 69.301-380 GOVERNO Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 DE RORAIMA fhds o rar~. e aqui,
 
 **Art. 74.** O primeiro Comandante-Geral do Corpo de Bombeiros Militar sera da livre escolha e exoneracao do Governador do Estado, excepcionalmente dentre os Oficiais Superiores da Policia Militar, independente do preenchimento dos requisitos dispostos no art. 59, § 1°, inciso I desta Lei Complementar.
 
@@ -909,9 +877,7 @@ Palacio Senador Helio Campo De z embro de 2001.
 
 Governador do stado de Roraima
 
-Pal6cio Senador Helio Campos - Praca do Centro Civico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO Tels.: (095) 623-1663/ 623-1979/ 623-1410 Fax: (095) 623-2410
-
-o 44raioy afte
+Pal6cio Senador Helio Campos - Praca do Centro Civico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO Tels.: (095) 623-1663/ 623-1979/ 623-1410 Fax: (095) 623-2410 DE RORAIMA fhds o 44raioy afte
 
 SEcA0 DE INVESTIGAcA0 Ca
 
@@ -943,9 +909,7 @@ SECAODE COM. O t
 
 z O O z SECAODEOPERACOES
 
-r:4 O ,000 GABINETE DO GOVERNADOR A4A4 Palacio Senador Helio Campos - Praca do Centro Civico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 Tels.: (095)623-1663/ 623-1979/ 623-1410 Fax: (095) 623-2410 GOVERNO
-
-o furcaw- 6 aqta,
+r:4 O ,000 GABINETE DO GOVERNADOR A4A4 Palacio Senador Helio Campos - Praca do Centro Civico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 Tels.: (095)623-1663/ 623-1979/ 623-1410 Fax: (095) 623-2410 GOVERNO DE RORAIMA fhds o furcaw- 6 aqta,
 
 (c?) t:o O SE0.0 DE ENSINO
 
@@ -957,13 +921,11 @@ O
 
 o o o o xwxr GOVERNO
 
-GAI3INETE DO GOVERNADOR Palcicio Senador Helio Campos - Praca do Centro Cvico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 Tels.: (095) 623-1663/ 623-1979/ 623-1410 — Fax: (095) 623-2410
+GAI3INETE DO GOVERNADOR Palcicio Senador Helio Campos - Praca do Centro Cvico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 Tels.: (095) 623-1663/ 623-1979/ 623-1410 — Fax: (095) 623-2410 DE RORAIMA fhds
 
 APROVI SIONAMENTO O LL1 o 0000 GABINETE DO GOVERNADOR Palacio Senador Helio Campos - Praca do Centro Civico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 DE RORAIMA fluis O aqu.
 
-O sQ z Oz ww ci) z O o o A GABINETE DO GOVERNADOR Palacio Senador Helio Campos - Praca do Centro Civico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO Tels.: (0)5) 623-1663: 623-1979/ 623-1410 Fax: (095) 623-2410
-
-0 icarww- aqw-
+O sQ z Oz ww ci) z O o o A GABINETE DO GOVERNADOR Palacio Senador Helio Campos - Praca do Centro Civico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO Tels.: (0)5) 623-1663: 623-1979/ 623-1410 Fax: (095) 623-2410 DE RORAIMA fhds 0 icarww- aqw-
 
 i . .,....., ............. f.
 
@@ -973,9 +935,7 @@ Pal6cio Senador Helio Campos - Praca do Centro Civico - Centro - Boa Vista - Ror
 
 o Q o a. Ct (,) O oio O L : zz O GG Ga.7 o v)z —
 
-z O GABINETF DO GOVERNADOR Palacio Senador Helio Campos - Praca do Centro Civico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO Tels.: (095) 623-1663/ 623-1979! 623-1410 Fax: (095) 623-2410
-
-0 agai.
+z O GABINETF DO GOVERNADOR Palacio Senador Helio Campos - Praca do Centro Civico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO Tels.: (095) 623-1663/ 623-1979! 623-1410 Fax: (095) 623-2410 DE RORAIMA fhds 0 agai.
 
 (<') .
 
@@ -991,15 +951,11 @@ O c.) O ›c o 0 ›,c z •w a PELOTA0 DE SERVIcOS
 
 O O O PELOTA0 DE CMDO.
 
-Palacio Senador Helio Campos - Praca do Centro Civico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO Tels.: (095) 623-1663/ 623-1979/ 623-1410 - - Fax: (095) 623-2410
-
-o aquA.
+Palacio Senador Helio Campos - Praca do Centro Civico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO Tels.: (095) 623-1663/ 623-1979/ 623-1410 - - Fax: (095) 623-2410 DE RORAIMA fhds o aquA.
 
 O < ou oz L.,.] O `6' O GRUPODECMDO jcwrx.
 
-Pal6cio Senador Helio Campos - Praca do Centro Civico - Centro Boa Vista - Roraima - Brasil CEP 69.301-380 GOVERNO Tels.: (095) 623- 1663.7 623-1979/ 623-1410 Fax: (095) 623-2410
-
-- aqui,
+Pal6cio Senador Helio Campos - Praca do Centro Civico - Centro Boa Vista - Roraima - Brasil CEP 69.301-380 GOVERNO Tels.: (095) 623- 1663.7 623-1979/ 623-1410 Fax: (095) 623-2410 DE RORAIMA fhds - aqui,
 
 CORREGED ORIA GABINET E LIQ O (/) AINDEPEND
 

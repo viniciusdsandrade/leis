@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** Ficam isentos do pagamento de Taxas de Serviços do Departamento Estadual de Trânsito - DETRAN/PB, definidas no Anexo nº 1 da Lei Estadual nº 6.946, de 27 de dezembro de 2000, discriminadas sob os códigos "1020''· "1030''· "1070"· "1150"· "1160'': ' ' ' ' ' "1200" e "1220", quando do primeiro emplacamento, da renovação, da transferência e da alteração de característica para mudança de combustível, os veículos rodoviários, na categoria de táxi, com capacidade para até cinco passageiros, de propriedade de motoristas profissionais autônomos ou cooperativadosJ limitada a 1 (um) veiculo por
+**Art. 1º** Ficam isentos do pagamento de Taxas de Serviços do Departamento Estadual de Trânsito - DETRAN/PB, definidas no Anexo nº 1 da Lei Estadual nº 6.946, de 27 de dezembro de 2000, discriminadas sob os códigos "1020''· "1030''· "1070"· "1150"· "1160'': ' ' ' ' ' "1200" e "1220", quando do primeiro emplacamento, da renovação, da transferência e da alteração de característica para mudança de combustível, os veículos rodoviários, na categoria de táxi, com capacidade para até cinco passageiros, de propriedade de motoristas profissionais autônomos ou cooperativadosJ limitada a 1 (um) veiculo por beneficiário.
 
 **§ 1º** Em relação à taxa Código "1200", a isenção só é permitida, quando a transferência de propriedade se processar entre dois proprietários que atendam aos requisitos previstos no § 2º deste artigo.
 
@@ -39,7 +39,7 @@ rn - a prestação de serviço de táxi ocorre dentro do território do Estado d
 
 **§ 3°** Portaria do Superintendente do DETRAN/PB disciplinará a comprovação dos requisitos previstos nos incisos 1, II e rn do § 2° deste artigo.
 
-**Art. 2º** A isenção prevista no Art. 1º desta Lei estende-se ao veiculo automotor pertencente a motorista profissional autônomo, que utilize exclusivamente no transporte escolar, devidamente registrado no órgão competente, limitando a 01 (um) veiculo por
+**Art. 2º** A isenção prevista no Art. 1º desta Lei estende-se ao veiculo automotor pertencente a motorista profissional autônomo, que utilize exclusivamente no transporte escolar, devidamente registrado no órgão competente, limitando a 01 (um) veiculo por beneficiário.
 
 **Art. 3º** O Departamento Estadual de Trânsito - DETRAN/PB adotará as medidas necessárias ao cumprimento do disposto nesta Lei.
 

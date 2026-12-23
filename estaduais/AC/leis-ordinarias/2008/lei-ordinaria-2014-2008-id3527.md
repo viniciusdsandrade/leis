@@ -295,6 +295,10 @@ Rio Branco, 25 de julho de 2008, 120º da República, 106º do Tratado de Petró
 
 ARNÓBIO MARQUES DE ALMEIDA JÚNIOR Governador do Estado do Acre
 
+ANEXO DE METAS E PRIORIDADES 2009
+
+QUADRO DEMONSTRATIVO DE METAS E PRIORIDADES
+
 PROGRAMA AÇÕES BÁSICAS DE SAÚDE PARA TODOS
 
 Ação Tipo da Ação Produto Meta Valor Previsto
@@ -302,6 +306,12 @@ Ação Tipo da Ação Produto Meta Valor Previsto
 Desenvolvimento de ações e serviços de vigilância em saúde Projeto Insumos adquiridos 90% 1.468.879,98
 
 TOTAL DO PROGRAMA 1.468.879,98
+
+OBS: Os projetos oriundos dos programas que compõem o PPA 2008-2011 tem abrangência plurianual. As previsões de metas informadas referem-se ao acumulado para o ano de 2009.
+
+ANEXO DE METAS E PRIORIDADES 2009
+
+QUADRO DEMONSTRATIVO DE METAS E PRIORIDADES
 
 PROGRAMA EDUCAÇÃO COM QUALIDADE PARA TODOS
 
@@ -317,6 +327,14 @@ Desenvolvimento e fortalecimento das secretarias municipais de educação e esco
 
 Desenvolvimento e fortalecimento na oferta da educação infantil, fundamental, médio e Projeto Vagas 88.600 69.149.486,83 EJA, na zona urbana e na zona rural TOTAL DO PROGRAMA 106.797.889,13
 
+OBS: Os projetos oriundos dos programas que compõem o PPA 2008-2011 tem abrangência plurianual. As previsões de metas informadas referem-se ao acumulado para o ano de 2009.
+
+ANEXO DE METAS E PRIORIDADES
+
+2009
+
+QUADRO DEMONSTRATIVO DE METAS E PRIORIDADES
+
 PROGRAMA ESPORTE E LAZER COM OPORTUNIDADE PARA TODOS
 
 Ação Tipo da Ação Produto Meta Valor
@@ -326,6 +344,12 @@ Programa Segundo Tempo no Acre – Esporte e Lazer nas ZAP’s Projeto Atividade
 Esporte participação Projeto Atividades desenvolvidas 80% 1.627.349,64
 
 TOTAL DO PROGRAMA 1.827.349,64
+
+OBS: Os projetos oriundos dos programas que compõem o PPA 2008-2011 tem abrangência plurianual. As previsões de metas informadas referem-se ao acumulado para o ano de 2009.
+
+ANEXO DE METAS E PRIORIDADES 2009
+
+QUADRO DEMONSTRATIVO DE METAS E PRIORIDADES
 
 PROGRAMA ESTRUTURAÇÃO E FORTALECIMENTO DO SISTEMA ESTADUAL DE ASSISTÊNCIA SOCIAL
 
@@ -337,6 +361,12 @@ Fortalecimento do Programa Bolsa Família Projeto Programa fortalecido 70% 10.73
 
 TOTAL DO PROGRAMA 15.539.165,00
 
+OBS: Os projetos oriundos dos programas que compõem o PPA 2008-2011 tem abrangência plurianual. As previsões de metas informadas referem-se ao acumulado para o ano de 2009.
+
+ANEXO DE METAS E PRIORIDADES 2009
+
+QUADRO DEMONSTRATIVO DE METAS E PRIORIDADES
+
 PROGRAMA FORTALECIMENTO DA REDE DE CUIDADOS DO SUS
 
 Ação Tipo da Ação Produto Meta Valor Previsto
@@ -345,7 +375,11 @@ Ação Tipo da Ação Produto Meta Valor Previsto
 
 TOTAL DO PROGRAMA 34.534.811,97
 
-As previsões de metas informadas referem-se ao acumulado para o ano de 2009
+OBS: Os projetos oriundos dos programas que compõem o PPA 2008-2011 tem abrangência plurianual. As previsões de metas informadas referem-se ao acumulado para o ano de 2009
+
+ANEXO DE METAS E PRIORIDADES 2009
+
+QUADRO DEMONSTRATIVO DE METAS E PRIORIDADES
 
 PROGRAMA MODERNIZAÇÃO E FORTALECIMENTO INSTITUCIONAL DO SISTEMA DE INCLUSÃO SOCIAL
 
@@ -354,6 +388,12 @@ Ação Tipo da Ação Produto Meta Valor Previsto
 Projeto Dinheiro Direto no Hospital – PDDH Projeto Unidades beneficiadas 30 unidades 40.801.792,84
 
 TOTAL DO PROGRAMA 40.801.792,84
+
+OBS: Os projetos oriundos dos programas que compõem o PPA 2008-2011 tem abrangência plurianual. As previsões de metas informadas referem-se ao acumulado para o ano de 2009.
+
+ANEXO DE METAS E PRIORIDADES 2009
+
+QUADRO DEMONSTRATIVO DE METAS E PRIORIDADES
 
 PROGRAMA MODERNIZAÇÃO E REAPARELHAMENTO DA POLÍCIA E CORPO DE BOMBEIRO
 
@@ -367,6 +407,12 @@ Formação continuada dos profissionais de segurança pública Projeto Profissio
 
 TOTAL DO PROGRAMA 25.352.110,94
 
+OBS: Os projetos oriundos dos programas que compõem o PPA 2008-2011 tem abrangência plurianual. As previsões de metas informadas referem-se ao acumulado para o ano de 2009.
+
+ANEXO DE METAS E PRIORIDADES 2009
+
+QUADRO DEMONSTRATIVO DE METAS E PRIORIDADES
+
 PROGRAMA OUTROS PROJETOS – INCLUSÃO SOCIAL
 
 Ação Tipo da Ação Produto Meta Valor Previsto
@@ -375,6 +421,12 @@ Implantação de sistema de monitoramento da SEE e das escolas Projeto Infra-est
 
 Lei de Incentivo Projeto Programa implementado 70% 1.168.140,00 Fortalecimento da Gestão Institucional – SETUL Projeto Infra-estrutura modernizada 90% 50.000,00 Estruturação e fortalecimento organizacional do Instituto de Administração Penitenciária Projeto Estrutura organizacional fortalecida 80% 220.003,000 Modernização e reaparelhamento das unidades do Programa de Polícia da Família Projeto Programa desenvolvido 80% 100.000,00 Modernização e fortalecimento da Defensoria Pública Projeto Estrutura modernizada e fortalecida 90% 2.494.799,67 Estruturação e fortalecimento organizacional do Serviço de Atendimento Sócio-Educativo Projeto Sistema organizado e fortalecido 70% 726.001,50 Modernização da Gestão do PROCON Projeto Estrutura modernizada 75% 831.443,68 Concretização, fomento e modernização do Sistema Nacional de Cultura e de Gestão Interna Projeto Programa implementado 65% 3.112.206,67 e Comunitária Esporte de alto rendimento Projeto Programa Implementado 70% 2.888.722,33 TOTAL DO PROGRAMA 25.365.526,77
 
+OBS: Os projetos oriundos dos programas que compõem o PPA 2008-2011 tem abrangência plurianual. As previsões de metas informadas referem-se ao acumulado para o ano de 2009.
+
+ANEXO DE METAS E PRIORIDADES 2009
+
+QUADRO DEMONSTRATIVO DE METAS E PRIORIDADES
+
 PROGRAMA PREVENÇÃO E REPRESSÃO À CRIMINALIDADE
 
 Ação Tipo da Ação Produto Meta Valor Previsto
@@ -382,6 +434,12 @@ Ação Tipo da Ação Produto Meta Valor Previsto
 Ações integradas de prevenção à violência intra-familiar no Estado do Acre Projeto Programa desenvolvido 70% 306.932,64
 
 TOTAL DO PROGRAMA 306.932,64
+
+OBS: Os projetos oriundos dos programas que compõem o PPA 2008-2011 tem abrangência plurianual. As previsões de metas informadas referem-se ao acumulado para o ano de 2009.
+
+ANEXO DE METAS E PRIORIDADES 2009
+
+QUADRO DEMONSTRATIVO DE METAS E PRIORIDADES
 
 PROGRAMA PROGRAMA ESTADUAL DE DIREITOS HUMANOS
 
@@ -395,6 +453,12 @@ Promover ações de cidadania e direitos humanos Projeto Programa implementado 7
 
 Melhoria da qualidade do serviço de atendimento sócio-educativo Projeto - Centros Sócio-Educativos e Núcleos de Atendimento Inicial 90% construídos e aparelhados 2.794.935,54 - Adolescentes qualificados 110 adolescentes - Adolescentes atendidos 90% TOTAL DO PROGRAMA 26.636.196,12
 
+OBS: Os projetos oriundos dos programas que compõem o PPA 2008-2011 tem abrangência plurianual. As previsões de metas informadas referem-se ao acumulado para o ano de 2009.
+
+ANEXO DE METAS E PRIORIDADES 2009
+
+QUADRO DEMONSTRATIVO DE METAS E PRIORIDADES
+
 PROGRAMA UNIVERSALIZAÇÃO DO ACESSO A BENS CULTURAIS E DINAMIZAÇÃO DA CULTURA
 
 Ação Tipo da Ação Produto Meta Valor Previsto
@@ -406,6 +470,12 @@ Implantação, difusão e dinamização de políticas e equipamentos culturais P
 Identificação, melhoria e promoção das cadeias produtivas da economia da cultura e da Projeto Programa desenvolvido 70% 463.509,50 integração latino-americana
 
 TOTAL DO PROGRAMA 17.928.863,65
+
+OBS: Os projetos oriundos dos programas que compõem o PPA 2008-2011 tem abrangência plurianual. As previsões de metas informadas referem-se ao acumulado para o ano de 2009.
+
+ANEXO DE METAS E PRIORIDADES 2009
+
+QUADRO DEMONSTRATIVO DE METAS E PRIORIDADES
 
 PROGRAMA AÇÕES TRANSVERSAIS – QUALIFICAÇÃO PROFISSIONAL E SISTEMA DE DEFESA ANIMAL E VEGETAL
 
@@ -425,6 +495,12 @@ Implantação e manutenção do Sistema de Defesa Vegetal Projeto Sistema implan
 
 Certificação Sanitária de Propriedade, Produtos e Subprodutos de Projeto Sistema de certificação implantado 70% 134.000,00 origem Agropecuária e Florestal TOTAL DO PROGRAMA 25.732.475,00
 
+OBS: Os projetos oriundos dos programas que compõem o PPA 2008-2011 tem abrangência plurianual. As previsões de metas informadas referem-se ao acumulado para o ano de 2009.
+
+ANEXO DE METAS E PRIORIDADES 2009
+
+QUADRO DEMONSTRATIVO DE METAS E PRIORIDADES
+
 PROGRAMA ASSISTÊNCIA TÉCNICA E EXTENSÃO RURAL
 
 Ação Tipo da Ação Produto Meta Valor
@@ -432,6 +508,12 @@ Ação Tipo da Ação Produto Meta Valor
 Fortalecimento do Programa Estadual de ATER Projeto Programa Fortalecido 75% 3.476.491,72
 
 TOTAL DO PROGRAMA 3.476.491,72
+
+OBS: Os projetos oriundos dos programas que compõem o PPA 2008-2011 tem abrangência plurianual. As previsões de metas informadas referem-se ao acumulado para o ano de 2009.
+
+ANEXO DE METAS E PRIORIDADES 2009
+
+QUADRO DEMONSTRATIVO DE METAS E PRIORIDADES
 
 PROGRAMA CIÊNCIA E TECNOLOGIA COMO FATORES DO DESENVOLVIMENTO SUSTENTÁVEL
 
@@ -445,6 +527,12 @@ Fortalecimento do Programa de Formação de Pesquisas Locais Projeto Programa fo
 
 TOTAL DO PROGRAMA 4.302.950,00
 
+OBS: Os projetos oriundos dos programas que compõem o PPA 2008-2011 tem abrangência plurianual. As previsões de metas informadas referem-se ao acumulado para o ano de 2009.
+
+ANEXO DE METAS E PRIORIDADES 2009
+
+QUADRO DEMONSTRATIVO DE METAS E PRIORIDADES
+
 PROGRAMA COMPRAS E SERVIÇOS GOVERNAMENTAIS DINAMIZANDO A ECONOMIA
 
 Ação Tipo da Ação Produto Meta Valor Previsto
@@ -457,6 +545,12 @@ Microcrédito Projeto Créditos individuais e 400 créditos 225.000,00 comunitá
 
 TOTAL DO PROGRAMA 21.191.901,70
 
+OBS: Os projetos oriundos dos programas que compõem o PPA 2008-2011 tem abrangência plurianual. As previsões de metas informadas referem-se ao acumulado para o ano de 2009.
+
+ANEXO DE METAS E PRIORIDADES 2009
+
+QUADRO DEMONSTRATIVO DE METAS E PRIORIDADES
+
 PROGRAMA DESENVOLVIMENTO DE ENERGIAS ALTERNATIVAS E RENOVÁVEIS
 
 Ação Tipo da Ação Produto Meta Valor Previsto
@@ -464,6 +558,12 @@ Ação Tipo da Ação Produto Meta Valor Previsto
 Programa de Desenvolvimento de Energias Alternativas e Renováveis Projeto Pesquisas desenvolvidas 60% 50.000,00
 
 TOTAL DO PROGRAMA 50.000,00
+
+OBS: Os projetos oriundos dos programas que compõem o PPA 2008-2011 tem abrangência plurianual. As previsões de metas informadas referem-se ao acumulado para o ano de 2009.
+
+ANEXO DE METAS E PRIORIDADES 2009
+
+QUADRO DEMONSTRATIVO DE METAS E PRIORIDADES
 
 PROGRAMA FOMENTO À PRODUÇÃO INDUSTRIAL
 
@@ -477,6 +577,12 @@ Desenvolvimento de pesquisas em micro-propagação e sementes Projeto Pesquisas 
 
 TOTAL DO PROGRAMA 5.836.194,34
 
+OBS: Os projetos oriundos dos programas que compõem o PPA 2008-2011 tem abrangência plurianual. As previsões de metas informadas referem-se ao acumulado para o ano de 2009.
+
+ANEXO DE METAS E PRIORIDADES 2009
+
+QUADRO DEMONSTRATIVO DE METAS E PRIORIDADES
+
 PROGRAMA FOMENTO E MODERNIZAÇÃO DA PRODUÇÃO AGROINDUSTRIAL
 
 Ação Tipo da Ação Produto Meta Valor Previsto
@@ -485,11 +591,23 @@ Ação Tipo da Ação Produto Meta Valor Previsto
 
 Fomento e modernização da piscicultura Projeto Sistema ampliado e modernizado 80% 1.527.402,87 Programa de Segurança Alimentar e Abastecimento Projeto Programa implantado 70% 4.456.059,63 Local Fomento à recuperação de áreas alteradas Projeto Áreas recuperadas 65% 2.700.000,00 Promoção e incentivo à criação de animais silvestres Projeto Programa implementado 60% 360.000,00 através da difusão e melhoramento genético Consolidação do complexo agroindustrial de aves de Projeto Complexo consolidado 80% 2.199.863,88 Brasiléia Fomento à criação de galinha caipira Projeto Programa implementado 80% 515.000,00 TOTAL DO PROGRAMA 14.285.326,38
 
+OBS: Os projetos oriundos dos programas que compõem o PPA 2008-2011 tem abrangência plurianual. As previsões de metas informadas referem-se ao acumulado para o ano de 2009.
+
+ANEXO DE METAS E PRIORIDADES 2009
+
+QUADRO DEMONSTRATIVO DE METAS E PRIORIDADES
+
 PROGRAMA IMPLANTAÇÃO E CONSOLIDAÇÃO DE PARQUES INDUSTRIAIS
 
 Ação Tipo da Ação Produto Meta Valor Previsto
 
 Reestruturação e modernização do Parque e Distrito Industrial do município de Rio Projeto Infra-estrutura básica em nova área do uma Infra-estrutura 1.200.000,00 Branco parque industrial implantada Implantação de pólos moveleiros nos municípios Pólos implantados 90% 600.000,00 Projeto Remuneração de serviços ambientais (subsídio da borracha) Programa desenvolvido 80% 2.101.233,40 Projeto Implantação do Parque Industrial Florestal do município de Cruzeiro do Sul Parque implantado 95% 100.000,00 Projeto Implantação e descentralização de viveiros e fomento ao reflorestamento Viveiros implementados 75% 551.575,46 Projeto Implantação do Porto Seco em Rio Branco Porto Seco implantado 80% 1.582.588,70 Projeto Atração, diversificação, modernização e interiorização de Indústrias florestais Indústrias Implantadas 70% 36.898.500,00 Projeto Modernização e fortalecimento da cadeia produtiva da castanha Cadeia modernizada e fortalecida 90% 1.234.156,73 Projeto Ampliação, modernização e gestão da fábrica de preservativo masculino do Fábrica ampliada e modernizada 80% 15.920.622,00 Projeto município de Xapuri TOTAL DO PROGRAMA 60.188.646,29
+
+OBS: Os projetos oriundos dos programas que compõem o PPA 2008-2011 tem abrangência plurianual. As previsões de metas informadas referem-se ao acumulado para o ano de 2009.
+
+ANEXO DE METAS E PRIORIDADES 2009
+
+QUADRO DEMONSTRATIVO DE METAS E PRIORIDADES
 
 PROGRAMA OUTROS PROJETOS – DESENVOLVIMENTO ECONÔMICO
 
@@ -500,6 +618,12 @@ Consolidação de pólos e quintais agroflorestais Projeto Pólos e quintais agr
 - Intercâmbios realizados 8 intercâmbios Extensão Indígena - Assistência e extensão rural prestadas 60 aldeias 1.401.975,74 - Capacitação realizada 2 cursos - Ações de fomento executadas 2 ações
 
 Apoio ao desenvolvimento dos produtos florestais não madeireiros Projeto - Famílias assistidas 300 famílias 15 técnicos 694.036,80 - Infra-estrutura fomentada - Entidades organizadas 6 cooperativas Manejo participativo da pesca artesanal Projeto Fortalecimento da cadeia produtiva de hortaliças Projeto Programa desenvolvido 70% 418.167,84 Fortalecimento da cadeia produtiva de pescados Projeto Cadeia produtiva fortalecida 80% 1.290.337,84 Cadeia produtiva fortalecida 70% 1.963.816,04 TOTAL DO PROGRAMA 8.054.581,39
+
+OBS: Os projetos oriundos dos programas que compõem o PPA 2008-2011 tem abrangência plurianual. As previsões de metas informadas referem-se ao acumulado para o ano de 2009.
+
+ANEXO DE METAS E PRIORIDADES 2009
+
+QUADRO DEMONSTRATIVO DE METAS E PRIORIDADES
 
 PROGRAMA PRESERVAÇÃO E CONSERVAÇÃO DO ATIVO AMBIENTAL COM IMPLEMENTAÇÃO DO ZEE
 
@@ -519,6 +643,12 @@ cont.
 
 Projeto - Áreas regularizadas 60% do território Promoção da regularização fundiária estadual - Florestas áreas públicas demarcadas 2.804.900,00 - Áreas dos antigos núcleos coloniais regularizados 90% Gestão integrada de ações sócio-ambientais e - Gestão integrada 440.547,00 econômicas na área de influência das BR’s 364 e 317 TOTAL DO PROGRAMA 12.739.401,75
 
+OBS: Os projetos oriundos dos programas que compõem o PPA 2008-2011 tem abrangência plurianual. As previsões de metas informadas referem-se ao acumulado para o ano de 2009.
+
+ANEXO DE METAS E PRIORIDADES 2009
+
+QUADRO DEMONSTRATIVO DE METAS E PRIORIDADES
+
 PROGRAMA PROGRAMA INTEGRADO DE MANEJO FLORESTAL DE USO MÚLTIPLO
 
 Ação Tipo da Ação Produto Meta Valor Previsto
@@ -533,6 +663,12 @@ Implantação dos planos de manejo e certificação de florestas públicas, Proj
 
 TOTAL DO PROGRAMA 24.363.000,00
 
+OBS: Os projetos oriundos dos programas que compõem o PPA 2008-2011 tem abrangência plurianual. As previsões de metas informadas referem-se ao acumulado para o ano de 2009.
+
+ANEXO DE METAS E PRIORIDADES 2009
+
+QUADRO DEMONSTRATIVO DE METAS E PRIORIDADES
+
 PROGRAMA QUALIFICAÇÃO E REQUALIFICAÇÃO PROFISSIONAL
 
 Ação Tipo da Ação Produto Meta Valor Previsto
@@ -540,6 +676,12 @@ Ação Tipo da Ação Produto Meta Valor Previsto
 Plano Territorial de Qualificação – PLANTEQ Projeto Trabalhadores qualificados 3.000 546.196,65
 
 TOTAL DO PROGRAMA 546.196,65
+
+OBS: Os projetos oriundos dos programas que compõem o PPA 2008-2011 tem abrangência plurianual. As previsões de metas informadas referem-se ao acumulado para o ano de 2009.
+
+ANEXO DE METAS E PRIORIDADES 2009
+
+QUADRO DEMONSTRATIVO DE METAS E PRIORIDADES
 
 PROGRAMA TURISMO GERADOR DE RIQUEZAS E TRABALHO COM VALORIZAÇÃO CULTURAL E INCLUSÃO SOCIAL
 
@@ -554,6 +696,12 @@ Promoção do turismo sustentável com as rotas internas e a rota Projeto Progra
 Fortalecimento do artesanato acreano Projeto Programa consolidado 70% 771.690,18
 
 consolidação das rotas turísticas do Vale do Juruá Projeto Programa consolidado 80% 1.550.000,00 TOTAL DO PROGRAMA 10.800.143,35
+
+OBS: Os projetos oriundos dos programas que compõem o PPA 2008-2011 tem abrangência plurianual. As previsões de metas informadas referem-se ao acumulado para o ano de 2009.
+
+ANEXO DE METAS E PRIORIDADES 2009
+
+QUADRO DEMONSTRATIVO DE METAS E PRIORIDADES
 
 PROGRAMA EFICÁCIA DA GESTÃO DO ESTADO
 
@@ -575,6 +723,12 @@ Ampliação, modernização e integração da infra-estrutura de tecnologia Proj
 
 Revisão das premissas e dos dados atuariais Projeto Cadastros atualizados 90% 900.000,00 TOTAL DO PROGRAMA 18.132.253,00
 
+OBS: Os projetos oriundos dos programas que compõem o PPA 2008-2011 tem abrangência plurianual. As previsões de metas informadas referem-se ao acumulado para o ano de 2009.
+
+ANEXO DE METAS E PRIORIDADES 2009
+
+QUADRO DEMONSTRATIVO DE METAS E PRIORIDADES
+
 PROGRAMA EXCELÊNCIA NO ATENDIMENTO AO CIDADÃO
 
 Ação Tipo da Ação Produto Meta Valor
@@ -585,6 +739,12 @@ Governo Eletrônico Projeto Disponibilização por meio eletrônico de 70% 3.648
 
 TOTAL DO PROGRAMA 20.274.849,24
 
+OBS: Os projetos oriundos dos programas que compõem o PPA 2008-2011 tem abrangência plurianual. As previsões de metas informadas referem-se ao acumulado para o ano de 2009.
+
+ANEXO DE METAS E PRIORIDADES 2009
+
+QUADRO DEMONSTRATIVO DE METAS E PRIORIDADES
+
 PROGRAMA CONSERVAÇÃO E MANUTENÇÃO DE RODOVIAS
 
 Ação Tipo da Ação Produto Meta Valor Previsto
@@ -592,6 +752,12 @@ Ação Tipo da Ação Produto Meta Valor Previsto
 Conservação e manutenção de rodovias federais, estaduais e Trechos Rodovias Federais 2 Trechos vicinais asfaltadas Projeto Trechos Rodovias Estaduais 5 Trechos 15.567.129,65 Trechos estradas Vicinais 50 Trechos
 
 TOTAL DO PROGRAMA 15.567.129,65
+
+OBS: Os projetos oriundos dos programas que compõem o PPA 2008-2011 tem abrangência plurianual. As previsões de metas informadas referem-se ao acumulado para o ano de 2009.
+
+ANEXO DE METAS E PRIORIDADES 2009
+
+QUADRO DEMONSTRATIVO DE METAS E PRIORIDADES
 
 PROGRAMA GESTÃO E MANUTENÇÃO DE ESPAÇOS PÚBLICOS E VIAS URBANAS
 
@@ -603,6 +769,12 @@ Conservação e manutenção rotineira dos espaços públicos Projeto Espaços c
 
 TOTAL DO PROGRAMA 11.491.231,96
 
+OBS: Os projetos oriundos dos programas que compõem o PPA 2008-2011 tem abrangência plurianual. As previsões de metas informadas referem-se ao acumulado para o ano de 2009.
+
+ANEXO DE METAS E PRIORIDADES 2009
+
+QUADRO DEMONSTRATIVO DE METAS E PRIORIDADES
+
 PROGRAMA GESTÃO SUSTENTÁVEL DO SISTEMA DE ABASTECIMENTO DE ÁGUA E ESGOTAMENTO SANITÁRIO
 
 Ação Tipo da Ação Produto Meta Valor Previsto
@@ -610,6 +782,12 @@ Ação Tipo da Ação Produto Meta Valor Previsto
 Gestão da carteira de ativos, passivos e monitoramento da receita Projeto Sistema comercial Arrecadação em, no mínimo, 765.585,00 ampliado e modernizado 95% do faturamento 100% de usuários cadastrados Conservação, manutenção e controle de perdas dos sistemas de abastecimento de água nos municípios do interior e manutenção dos Projeto Sistema implantado 70% 4.283.488,17 sistemas de coleta e tratamento de esgotos implantados
 
 TOTAL DO PROGRAMA 5.046.073,17
+
+OBS: Os projetos oriundos dos programas que compõem o PPA 2008-2011 tem abrangência plurianual. As previsões de metas informadas referem-se ao acumulado para o ano de 2009.
+
+ANEXO DE METAS E PRIORIDADES 2009
+
+QUADRO DEMONSTRATIVO DE METAS E PRIORIDADES
 
 PROGRAMA HABITAÇÃO DE INTERESSE SOCIAL
 
@@ -627,6 +805,12 @@ Apoio à urbanização, regularização e integração de assentamentos Projeto 
 
 TOTAL DO PROGRAMA 156.493.581,25
 
+OBS: Os projetos oriundos dos programas que compõem o PPA 2008-2011 tem abrangência plurianual. As previsões de metas informadas referem-se ao acumulado para o ano de 2009.
+
+ANEXO DE METAS E PRIORIDADES 2009
+
+QUADRO DEMONSTRATIVO DE METAS E PRIORIDADES
+
 PROGRAMA IMPLANTAÇÃO DE MARCOS REGULATÓRIOS ESTADUAIS
 
 Ação Tipo da Ação Produto Meta Valor Previsto
@@ -641,6 +825,12 @@ Delegação federal da ANATEL e regulamentação estadual para a área Projeto D
 
 TOTAL DO PROGRAMA 301.500,00
 
+OBS: Os projetos oriundos dos programas que compõem o PPA 2008-2011 tem abrangência plurianual. As previsões de metas informadas referem-se ao acumulado para o ano de 2009.
+
+ANEXO DE METAS E PRIORIDADES 2009
+
+QUADRO DEMONSTRATIVO DE METAS E PRIORIDADES
+
 PROGRAMA INFRA-ESTRUTURA DE COMUNICAÇÃO
 
 Ação Tipo da Ação Produto Meta Valor
@@ -648,6 +838,12 @@ Ação Tipo da Ação Produto Meta Valor
 Ampliação dos serviços de telefonia rural Projeto Programa implementado 70% 227.510,00
 
 TOTAL DO PROGRAMA 227.510,00
+
+OBS: Os projetos oriundos dos programas que compõem o PPA 2008-2011 tem abrangência plurianual. As previsões de metas informadas referem-se ao acumulado para o ano de 2009.
+
+ANEXO DE METAS E PRIORIDADES 2009
+
+QUADRO DEMONSTRATIVO DE METAS E PRIORIDADES
 
 PROGRAMA INFRA-ESTRUTURA DE LOGISTICA DE TRANSPORTE
 
@@ -683,6 +879,12 @@ Integração aérea com municípios – Programa Rotas Aéreas Acreanas Projeto 
 
 TOTAL DO PROGRAMA 525.549.795,54
 
+OBS: Os projetos oriundos dos programas que compõem o PPA 2008-2011 tem abrangência plurianual. As previsões de metas informadas referem-se ao acumulado para o ano de 2009.
+
+ANEXO DE METAS E PRIORIDADES 2009
+
+QUADRO DEMONSTRATIVO DE METAS E PRIORIDADES
+
 PROGRAMA INFRA-ESTRUTURA DE LOGÍSTICA ENERGÉTICA
 
 Ação Tipo da Ação Produto Meta Valor Previsto
@@ -693,6 +895,12 @@ Programa Luz para Todos – rede convencional Projeto Redes de energia convencio
 
 TOTAL DO PROGRAMA 56.756.956,66
 
+OBS: Os projetos oriundos dos programas que compõem o PPA 2008-2011 tem abrangência plurianual. As previsões de metas informadas referem-se ao acumulado para o ano de 2009.
+
+ANEXO DE METAS E PRIORIDADES 2009
+
+QUADRO DEMONSTRATIVO DE METAS E PRIORIDADES
+
 PROGRAMA OUTROS PROJETOS–INFRA-ESTRUTURA
 
 Ação Tipo da Ação Produto Meta Valor
@@ -700,6 +908,12 @@ Ação Tipo da Ação Produto Meta Valor
 Aquisição de máquinas e equipamentos Projeto Máquinas e equipamentos 5 unidades 1.000.000,00 adquiridos Construção, ampliação e manutenção de prédios próprios e Projeto Prédios e instalações executadas 6 unidades 400.000,00 instalações do departamento Campanhas Educativas Campanhas realizadas 3 unidades 400.000,00 Monitoramento e licenciamento ambiental de obras a cargo do Projeto Monitoramento e licenciamentos 20 unidades 400.000,00 DERACRE efetuados Gestão e modernização técnico-administrativa do DERACRE Projeto Modernização efetuada 20 Unidades 500.000,00
 
 TOTAL DO PROGRAMA 2.700.000,00
+
+OBS: Os projetos oriundos dos programas que compõem o PPA 2008-2011 tem abrangência plurianual. As previsões de metas informadas referem-se ao acumulado para o ano de 2009.
+
+ANEXO DE METAS E PRIORIDADES 2009
+
+QUADRO DEMONSTRATIVO DE METAS E PRIORIDADES
 
 PROGRAMA PROGRAMA DE INVESTIMENTO EM OBRAS PÚBLICAS
 
@@ -710,6 +924,12 @@ Construção, reforma e ampliação de prédios para administração Projeto Inf
 Construção, ampliação e reforma do Distrito e Parque Industrial Projeto Infra-estrutura implantada 95% 100.000,00 de Rio Branco e Cruzeiro do Sul e Porto Seco de Rio Branco
 
 Implantação de estruturas de apoio ao esporte e turismo: parques, Projeto Infra-estrutura implantada 70% 17.791.922,25 mercados, cidade cenográfica, etc. TOTAL DO PROGRAMA 26.170.801,39
+
+OBS: Os projetos oriundos dos programas que compõem o PPA 2008-2011 tem abrangência plurianual. As previsões de metas informadas referem-se ao acumulado para o ano de 2009.
+
+ANEXO DE METAS E PRIORIDADES 2009
+
+QUADRO DEMONSTRATIVO DE METAS E PRIORIDADES
 
 PROGRAMA PROGRAMA INTEGRADO DE SANEAMENTO AMBIENTAL
 
@@ -729,9 +949,11 @@ Sistema de coleta e tratamento de esgoto Projeto Programa implementado 65% 49.49
 
 Modernização, implantação e ampliação dos sistemas de Projeto Programa implementado 70% 27.462.584,00 abastecimento de água em Rio Branco TOTAL DO PROGRAMA 99.451.287,42
 
+OBS: Os projetos oriundos dos programas que compõem o PPA 2008-2011 tem abrangência plurianual. As previsões de metas informadas referem-se ao acumulado para o ano de 2009.
+
 ANEXO DE METAS FISCAIS
 
-METAS ANUAIS
+METAS ANUAIS 2009
 
 AMF – (LRF, art. 4º, § 1º) R$ milhares 2009 2010 2011 Valor Valor % PIB\* Valor Valor % PIB\* Valor Valor % PIB\* ESPECIFICAÇÃO Corrente Constante (a/PIB) Corrente Constante (a/PIB) Corrente Constante (a/PIB) (a) x100 (b) x100 (c) x100
 
@@ -741,7 +963,7 @@ FONTE: Secretaria de Estado de Fazenda \*Projeto do PIB – Departamento de Estu
 
 ANEXO DE METAS FISCAIS
 
-AVALIAÇÃO DO CUMPRIMENTO DAS METAS FISCAIS DO EXERCÍCIO ANTERIOR
+AVALIAÇÃO DO CUMPRIMENTO DAS METAS FISCAIS DO EXERCÍCIO ANTERIOR 2009
 
 AMF – (LRF, art. 4º, § 2º, inciso I) R$ milhares
 
@@ -749,7 +971,7 @@ I – Metas Previstas II – Metas Realizadas Variação (II – I) ESPECIFICAÇ
 
 FONTE: Balanço Geral de 2007 Obs: 1 – Dados do Balanço – valores empenhados
 
-ANEXO DE METAS FISCAIS METAS FISCAIS ATUAIS COMPARADAS COM AS FIXADAS NOS TRÊS EXERCÍCIOS ANTERIORES
+ANEXO DE METAS FISCAIS METAS FISCAIS ATUAIS COMPARADAS COM AS FIXADAS NOS TRÊS EXERCÍCIOS ANTERIORES 2009
 
 AMF – (LRF, art. 4º, § 2º, inciso II) R$ milhares
 
@@ -757,7 +979,7 @@ VALORES A PREÇOS CORRENTES ESPECIFICAÇÃO 2006 2007 % 2008 % 2009 % 2010 % 201
 
 VALORES A PREÇOS CONSTANTES ESPECIFICAÇÃO 2006 2007 % 2008 % 2009 % 2010 % 2011 % Receita Total 1.907.498 1.935.338 1,5% 2.384.073 23,2% 2.585.061 8,4% 3.127.571 21,0% 3.952.588 26,4% Receitas Primárias (I) 1.793.686 1.845.679 2,9% 2.148.015 16,4% 2.264.502 5,4% 2.878.142 27,1% 3.811.588 32,4% Despesa Total 2.011.408 1.935.338 -3,8% 2.384.073 23,2% 2.585.061 8,4% 3.127.571 21,0% 3.952.588 26,4% Despesas Primárias (II) 1.908.887 1.827.311 -4,3% 2.248.673 23,1% 2.448.761 8,9% 2.972.471 21,4% 3.761.768 26,6% Resultado Primário (III) = (I – II) (115.202) 18.368 0,0% (100.659) -648,0% (184.259) 83,1% (94.329) -48,8% 49.820 -152,8% Resultado Nominal (73.134) 51.127 0,0% (44.259) -186,6% (135.379) 205,9% (20.069) -85,2% 136.300 -779,2% Dívida Pública Consolidada 874.105 868.661 -0,6% 1.045.320 20,3% 1.278.065 22,3% 1.424.968 11,5% 1.428.730 0,3% Dívida Consolidada Líquida 785.668 883.838 12,5% 1.063.355 20,3% 1.297.182 22,0% 1.445.167 11,4% 1.450.011 0,3%
 
-ANEXO DE METAS FISCAIS EVOLUÇÃO DO PATRIMÔNIO LÍQUIDO
+ANEXO DE METAS FISCAIS EVOLUÇÃO DO PATRIMÔNIO LÍQUIDO 2009
 
 AMF – (LRF, art. 4º, § 2º, inciso III) R$ milhares PATRIMÔNIO LÍQUIDO 2007 % 2006 % 2005 %
 
@@ -765,7 +987,7 @@ Patrimônio/Capital 101.324 100% (206) 100% 11.416 100% Reservas - - - - - - Res
 
 REGIME PREVIDENCIÁRIO PATRIMÔNIO LÍQUIDO 2007 % 2006 % 2005 % Patrimônio 71.913 100% 33.578% 100% 0 0 Reservas - - - - 0 0 Lucros ou Prejuízos Acumulados - - - - 0 0 Total 71.913 100% 33.578% 100% 0 0
 
-ANEXO DE METAS FISCAIS ORIGEM E APLICAÇÃO DOS RECURSOS OBTIDOS COM ALIENAÇÃO DE ATIVOS
+ANEXO DE METAS FISCAIS ORIGEM E APLICAÇÃO DOS RECURSOS OBTIDOS COM ALIENAÇÃO DE ATIVOS 2009
 
 AMF – (LRF, art. 4º, § 2º, inciso III) R$ milhares 2007 2006 RECEITAS REALIZADAS 2005 (a) (d)
 
@@ -773,7 +995,7 @@ RECEITAS DE CAPITAL 0 24 0 ALIENAÇÃO DE ATIVOS 0 24 0 - Alienação de Bens M�
 
 2007 2006 2005 DESPESAS LÍQUIDADAS (b) (e) APLICAÇÃO DOS RECURSOS DA ALIENAÇÃO DE ATIVOS 0 24 0 DESPESAS DE CAPITAL 0 24 0 Investimentos 0 24 0 Inversões Financeiras 0 0 0 Amortização da Dívida 0 0 0 DESPESAS CORRENTES DO REGIME DE PREVIDÊNCIA 0 0 0 Regime Geral de Previdência Social 0 0 0 Regime Próprio dos Servidores Públicos 0 0 0 Total 0 24 0 (c) = (a-b)+(f) (f)=(d-e)+(g) (g) SALDO FINANCEIRO O 0 0 FONTE: Balanço Geral de 2005, 2006 e 2007
 
-ANEXO DE METAS FISCAIS RECEITAS E DESPESAS PREVIDENCIÁRIAS DO RPPS
+ANEXO DE METAS FISCAIS RECEITAS E DESPESAS PREVIDENCIÁRIAS DO RPPS 2009
 
 AMF – (LRF, art. 4º, § 2º, inciso IV, alínea “a”) R$ milhares RECEITAS PREVIDÊNCIÁRIAS 2005 2006 2007 RECEITAS CORRENTES
 
@@ -787,7 +1009,7 @@ Outras Despesas Correntes Compensação Previd. de Aposen. RPPS e RGPS Compensa�
 
 FONTE: Balanço Geral de 2005, 2006 e 2007
 
-ANEXO DE METAS FISCAIS ESTIMATIVA E COMPENSAÇÃO DE RENÚNCIA DE RECEITA
+ANEXO DE METAS FISCAIS ESTIMATIVA E COMPENSAÇÃO DE RENÚNCIA DE RECEITA 2009
 
 AMF – (LRF, art. 4º, § 2º, Inciso V) R$ milhares RENUNCIA DE RECEITA PREVISTA Tributo Modalidade Setores/Programas/Beneficiários 2009 2010 2011 Compensação ICMS Redução de Base de Cálculo Cesta Básica 840 882 926 LRF, art 14, I ICMS Isenção Programa Incentivo Produtor Rural 400 420 441 LRF, art 14, I ICMS Redução de Base de Cálculo Programa Incentivo Produtor Rural 5.000 5.250 5.513 LRF, art 14, I
 

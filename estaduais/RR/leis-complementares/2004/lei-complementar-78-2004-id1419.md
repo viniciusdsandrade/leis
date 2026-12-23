@@ -45,7 +45,7 @@ Art. 6°
 
 Art. O candidato selecionado para a concessdo de Bolsas de Estudo devera procurar o orgdo competente da Secretaria de Educacao, Cultura e Desportos — SECD, imediatamente apos a divulgacdo da Listagem dos Selecionados, para formalizacdo da concessdo do beneficio. (NR) GARINETE DO GOVERNADOR Palacio Senador lIelio Campos - Praca do Centro Civico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380
 
-vo,t,
+Mcp - 28/9/2004 11:01:01 vo,t,
 
 Art 8°
 
@@ -83,7 +83,7 @@ Ie-
 
 Palacio Senador Helio Campos - Praca do Centro Civico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 OOVERNO DE RORAIMA
 
-Cudando ro.ce
+Mcp - 28/9/2004 11:01:01 Cudando ro.ce
 
 #
 
@@ -113,4 +113,4 @@ Palacio Senador Helio Campos/RR, 6 de Outubro de 2004.
 
 FRANCISC FLA N PORTELA Governa or do E ado de Roraima
 
-Palacio Senador IIelio Campos - Praca do Centro Civico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-241()
+Palacio Senador IIelio Campos - Praca do Centro Civico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-241() Mcp - 28/9/2004 11:01:01

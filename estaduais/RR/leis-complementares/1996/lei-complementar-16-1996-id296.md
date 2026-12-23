@@ -15,9 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-o MELHORANDO
-
-GOVERNO DE RORAIMA 0O45 • ■9• 3 9 35
+o MELHORANDO E CRESCENDO GOVERNO DE RORAIMA 0O45 • ■9• 3 9 35
 
 LEI COMPLEMENTAR N° 016/96 Boa Vista - RR, 19 de abril de 1996.
 
@@ -63,9 +61,7 @@ II - nos casos dos incisos I, III, V e VII do Art. 265, em importância não sup
 
 Gosemo do Estado de Romana Palácio Senador I télio Campos Praça do Centro CiGeo - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-970 Tels.- 095-623-1663. 623-1979. 623-1410 - FAX: 095-623-2440
 
-MELHORANDO
-
-GOVERNO. DE RORAIMA
+MELHORANDO E CRESCENDO GOVERNO. DE RORAIMA
 
 **Art. 271** - 1-
 

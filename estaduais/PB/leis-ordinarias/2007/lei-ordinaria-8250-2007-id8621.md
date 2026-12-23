@@ -29,9 +29,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. 1• Fica criado o Conselho Estadual de
-
-da Educação - FUNDEB.
+Art. 1• Fica criado o Conselho Estadual de Acompanhamento e Controle Social do Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação - FUNDEB.
 
 Art. 2• O Conselho será constituído por I\ (onze) membros, sendo:
 
@@ -57,13 +55,9 @@ VII - 02 (dois) representantes dos Estudantes da Educação Básica Pública.
 
 § 4• O Conselho não terá estrutura administrativa própria, e seus membros não receberão qualquer espécie de remuneração pela participação no colegiado, seja em reunião ordinária ou extraordinária.
 
-Art. 3• Compete ao Conselho Estadual de
+Art. 3• Compete ao Conselho Estadual de Acompanhamento e Controle Social do Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação- FUNDEB:
 
-da Educação- FUNDEB:
-
-I - acompanhar, fiscalizar e controlar a repartição, a transferência e a aplicação dos recursos do Fundo de Manutenção e
-
-da Educação - FUNDEB;
+I - acompanhar, fiscalizar e controlar a repartição, a transferência e a aplicação dos recursos do Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação - FUNDEB;
 
 II - supervisionar a realização do Censo Educacional Anual e a elaboração da proposta orçamentária anual, no âmbito de suas respectivas esferas de atuação;
 
