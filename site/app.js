@@ -1690,7 +1690,7 @@
     var pPasta = no && no.q ? obterJSON(arquivoPasta(pasta)).catch(function (e) { talvezVersaoNova(e); return null; }) : Promise.resolve(null);
     var pRelacoes = no && no.x ? obterJSON(arquivoRelacoes(pasta)).catch(function (e) { talvezVersaoNova(e); return null; }) : Promise.resolve(null);
     Promise.all([obterTexto(caminho), pPasta, pRelacoes]).then(function (r) {
-      if (minha === rota) montarDocumento(ctx, r[0], r[1], lerRelacoes(r[2], stem));
+      if (minha === rota) montarDocumento(ctx, r[0], r[1], lerRelacoes(r[2], stem, pasta.split('/')[0]));
     }).catch(function (e) {
       if (minha !== rota) return;
       var sumiu = e && e.status === 404;
@@ -1797,6 +1797,10 @@
       avisos.push(aviso('perigo', [el('strong', null, 'Sem vigor, segundo a fonte. '),
         fim ? ['Revogada ' + pelaNorma(fim.titulo) + ' ', linkDaNorma(fim), '. '] : revogadaPor(c),
         c.situacao ? 'Situação informada: ' + semMarcas(c.situacao) + '. ' : '', 'Confira a vigência na fonte oficial antes de usar.']));
+    } else if (partes[0] === 'estaduais' && relacoes && quemRevogou(relacoes)) {
+      var quem = quemRevogou(relacoes);
+      avisos.push(aviso('', [el('strong', null, 'Outra norma diz que revogou esta. '), 'A revogação está escrita ' + naNorma(quem.titulo) + ' ', linkDaNorma(quem),
+        ', mas a fonte deste texto não a mostra. ', c.situacao ? 'Situação informada: ' + semMarcas(c.situacao) + '. ' : '', 'Confira a vigência na fonte oficial antes de usar.']));
     }
     if (c.revogada === false && semVigorNaBaseDoSenado(c) && c.observacao_fonte) {
       avisos.push(aviso('info', [el('strong', null, 'A revogação foi desfeita. '), semMarcas(c.observacao_fonte)]));
@@ -2158,7 +2162,7 @@
 
   // ---------------------------------------------------------------- relações
 
-  // O que liga a norma às outras, segundo a base do Senado. r/<pasta>.json.gz vem de relacoes_da_pasta(), em scripts/catalogo_site.py:
+  // O que liga a norma às outras, segundo a base do Senado (federais) ou o texto das próprias normas (estaduais). r/<pasta>.json.gz vem de relacoes_da_pasta(), em scripts/catalogo_site.py:
   // {n: [[caminho, título, data]], r: {arquivo: [o que a norma sofre, o que ela faz, [quantas são]]}}, e cada relação é
   // [posição em n, {letra: dispositivos}], da mais recente para a mais antiga.
   // "" nos dispositivos é a norma inteira; "?" é a revogação que a base dá sem dispositivo a uma norma que ela mesma mantém em vigor
@@ -2166,13 +2170,19 @@
   var FEITO = { a: 'alterad', c: 'acrescentad', r: 'revogad', t: 'retificad', o: 'consolidad', s: 'sucedid', g: 'regulamentad' };
   var MAX_RELACOES = 8;  // as outras saem por um botão
 
-  function lerRelacoes(dados, stem) {
+  var SEGUNDO = {
+    federal: 'Segundo a base de normas do Senado (normas.leg.br), que pode não ter todas as relações.',
+    estaduais: 'Tiradas por programa do que as próprias normas do estado dizem na ementa, no artigo que altera outra e na cláusula que revoga. Pode faltar alguma.'
+  };
+
+  // `area` é a primeira pasta do caminho, que as relações não repetem: uma norma só se liga às da mesma área
+  function lerRelacoes(dados, stem, area) {
     var r = dados && dados.r[stem];
     if (!r) return null;
     var ler = function (lado) {
-      return lado.map(function (x) { var n = dados.n[x[0]]; return { caminho: n[0], titulo: n[1], data: n[2], atos: x[1] }; });
+      return lado.map(function (x) { var n = dados.n[x[0]]; return { caminho: area + '/' + n[0], titulo: n[1], data: n[2], atos: x[1] }; });
     };
-    return { sofre: ler(r[0]), faz: ler(r[1]), total: r[2] };
+    return { area: area, sofre: ler(r[0]), faz: ler(r[1]), total: r[2] };
   }
 
   function comAto(lista, letras) { return lista.filter(function (x) { return Object.keys(x.atos).some(function (l) { return letras.indexOf(l) >= 0; }); }); }
@@ -2201,10 +2211,11 @@
 
   var MEDIDA_PROVISORIA = /^\s*medida provis/i;
 
-  function linkDaNorma(x) { return el('a', { href: '#/d/federal/' + codificar(x.caminho) + '.md' }, semMarcas(x.titulo)); }
+  function linkDaNorma(x) { return el('a', { href: '#/d/' + codificar(x.caminho) + '.md' }, semMarcas(x.titulo)); }
 
   // "Lei nº 9.876 …" -> "pela"; "Decreto nº …" -> "pelo"
-  function pelaNorma(titulo) { return /^\s*(?:lei|medida|emenda|resolu|constitui|consolida)/i.test(titulo) ? 'pela' : 'pelo'; }
+  function pelaNorma(titulo) { return /^\s*(?:lei|medida|emenda|resolu|constitui|consolida|portaria|instru|delibera)/i.test(titulo) ? 'pela' : 'pelo'; }
+  function naNorma(titulo) { return pelaNorma(titulo) === 'pela' ? 'na' : 'no'; }
 
   // "art. 29, § 5º; art. 29, § 6º; art. 55" -> [{artigo: "29", partes: ["§ 5º", "§ 6º"]}, {artigo: "55", partes: []}]; o que não é artigo
   // (ementa, anexo) vem em `outro`. O artigo citado inteiro dispensa as partes, e a parte citada inteira, o que há dentro dela; no que é
@@ -2329,7 +2340,7 @@
         grupoDeRelacoes('Esta norma mudou', muda, 'passiva', cortadas),
         grupoDeRelacoes('Esta norma regulamenta', regulamenta),
         grupoDeRelacoes('Ver também', ver),
-        el('p', { class: 'nota-local' }, 'Segundo a base de normas do Senado (normas.leg.br), que pode não ter todas as relações.')));
+        el('p', { class: 'nota-local' }, SEGUNDO[relacoes.area])));
   }
 
   // {id do artigo: [{norma, letra, partes}]}, da mudança mais recente para a mais antiga

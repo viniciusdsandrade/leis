@@ -135,6 +135,7 @@ Contribuições de outras pessoas, revisadas, ajustadas ao padrão do acervo e i
 constituicao.md                      Constituição Federal de 1988 (texto compilado do Planalto)
 federal/<tipo>/AAAA/*.md             legislação federal, de 1808 a hoje
 federal/_relacoes/<tipo>/AAAA.jsonl  quem mudou, revogou ou regulamentou quem, por década, segundo a base do Senado
+estaduais/_relacoes/<UF>.jsonl       quem mudou, revogou ou regulamentou quem, tirado do texto das próprias normas do estado
 estaduais/UF/<tipo>/AAAA/*.md        legislação estadual e distrital
 estaduais/PR/cadastros-repetidos.json  números do Paraná com mais de um registro na fonte (só os agrupa)
 reguladores/<orgao>/<tipo>/          atos infralegais federais (CONTRAN, ANVISA, RFB, CMN...)
@@ -433,6 +434,7 @@ python3 -I scripts/baixar_federal.py
 python3 -I scripts/coletar_relacoes_federais.py --saida /tmp/relacoes   # quem mudou quem, na base do Senado (~240 mil pedidos)
 python3 -I scripts/relacoes_federais.py --brutos /tmp/relacoes          # grava federal/_relacoes
 python3 -I scripts/situacao_federal.py --brutos /tmp/relacoes --gravar  # leva a situação da base ao cabeçalho
+python3 -I scripts/relacoes_estaduais.py --gravar                       # grava estaduais/_relacoes, a partir do texto do acervo
 python3 -I scripts/atualizar_compiladas.py                              # troca pelo compilado o texto das normas mudadas depois dele
 python3 -I scripts/estados/sp.py                  # um estado por script
 python3 -I scripts/estados/sapl.py baixar PB      # estados com SAPL

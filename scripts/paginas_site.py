@@ -99,6 +99,9 @@ DE_TODO_MUNDO = re.compile(r"""\b(?:dia\ (?:nacional|mundial|internacional|d[oa]
 
 Norma = collections.namedtuple("Norma", "caminho pasta arquivo blob titulo resumo data numero tipo marcas municipio grupo")
 Relacao = collections.namedtuple("Relacao", "caminho titulo data atos")
+# de onde vêm as relações de cada área, como em app.js
+SEGUNDO = {"federal": "Segundo a base de normas do Senado (normas.leg.br), que pode não ter todas as relações.",
+           "estaduais": "Tiradas por programa do que as próprias normas do estado dizem na ementa, no artigo que altera outra e na cláusula que revoga. Pode faltar alguma."}
 
 
 def da_cidade(nome):
@@ -196,7 +199,11 @@ def enumerar(lista):
 
 
 def pela(titulo):
-    return "pela" if re.match(r"\s*(?:lei|medida|emenda|resolu|constitui|consolida)", titulo, re.I) else "pelo"
+    return "pela" if re.match(r"\s*(?:lei|medida|emenda|resolu|constitui|consolida|portaria|instru|delibera)", titulo, re.I) else "pelo"
+
+
+def na(titulo):
+    return "na" if pela(titulo) == "pela" else "no"
 
 
 def _numero_do_artigo(g):
@@ -375,9 +382,10 @@ class Site:
             pasta, _, arquivo = sem_md.rpartition("/")
             self.candidatas[sem_md] = Norma(sem_md, pasta, arquivo, blob, titulo, resumo, data, numero, tipo, marcas, municipio, grupo)
 
-    def escolher(self, sofre, faz, federais, docs_federais):
-        """Fecha a fila: tira as federais antigas pouco citadas e põe as mais novas de cada grupo na frente."""
-        self.sofre, self.faz, self.federais, self.docs_federais = sofre, faz, federais, docs_federais
+    def escolher(self, sofre, faz, ligaveis, docs_federais):
+        """Fecha a fila: tira as federais antigas pouco citadas e põe as mais novas de cada grupo na frente. As relações entre normas estaduais
+        não decidem quem ganha página."""
+        self.sofre, self.faz, self.ligaveis, self.docs_federais = sofre, faz, ligaveis, docs_federais
 
         def minimo(n):
             return RELACOES_DE_DECRETO_REVOGADO if n.marcas & self.c.SEM_VIGOR and n.pasta.startswith("federal/decretos/") else RELACOES_MINIMAS
@@ -623,14 +631,14 @@ class Site:
         return achar
 
     def relacoes_de(self, n):
-        if not n.caminho.startswith("federal/"):
+        area, _, eu = n.caminho.partition("/")
+        if area not in SEGUNDO:
             return [], []
-        eu = n.caminho[len("federal/"):]
-        return tuple([Relacao(c, self.federais[c][0], self.federais[c][1], atos) for c, atos in
-                      sorted(lado.get(eu, {}).items(), key=lambda x: (self.federais[x[0]][1] or "", x[0]), reverse=True)] for lado in (self.sofre, self.faz))
+        return tuple([Relacao(f"{area}/{c}", self.ligaveis[c][0], self.ligaveis[c][1], atos) for c, atos in
+                      sorted(lado.get(eu, {}).items(), key=lambda x: (self.ligaveis[x[0]][1] or "", x[0]), reverse=True)] for lado in (self.sofre, self.faz))
 
     def link_da_norma(self, raiz, x):
-        return f'<a href="{a_(self.link(raiz, "federal/" + x.caminho))}">{e_(sem_marcas(x.titulo))}</a>'
+        return f'<a href="{a_(self.link(raiz, x.caminho))}">{e_(sem_marcas(x.titulo))}</a>'
 
     def grupo_de_relacoes(self, raiz, titulo, itens, modo=None):
         if not itens:
@@ -674,7 +682,7 @@ class Site:
                 + g(raiz, "Convertida em lei", virou) + g(raiz, "Medida provisória de que esta lei veio", veio) + g(raiz, "Mudaram esta norma", mudaram, "ativa")
                 + g(raiz, "Regulamentam esta norma", regulamentam) + g(raiz, "Esta norma mudou", muda, "passiva") + g(raiz, "Esta norma regulamenta", regulamenta)
                 + g(raiz, "Ver também", ver)
-                + '<p class="nota-local">Segundo a base de normas do Senado (normas.leg.br), que pode não ter todas as relações.</p></div></details>\n')
+                + f'<p class="nota-local">{SEGUNDO[(sofre + faz)[0].caminho.partition("/")[0]]}</p></div></details>\n')
 
     def notas_de_mudanca(self, raiz, mudancas):
         """{id do artigo: aviso "Mudou depois"} para o texto que não traz as mudanças posteriores. Ver marcarMudancas() em app.js."""
@@ -693,7 +701,7 @@ class Site:
         for id_, normas in por_artigo.items():
             normas = list(normas.values())
             maximo = 3 if len(normas) > 4 else 4
-            linhas = [No("span", [No("a", [sem_marcas(x.titulo)], {"href": self.link(raiz, "federal/" + x.caminho)}), " " + " · ".join(atos)]) for x, atos in normas[:maximo]]
+            linhas = [No("span", [No("a", [sem_marcas(x.titulo)], {"href": self.link(raiz, x.caminho)}), " " + " · ".join(atos)]) for x, atos in normas[:maximo]]
             if len(normas) > maximo:
                 linhas.append(No("span", [f"e mais {len(normas) - maximo}"]))
             saida[id_] = No("p", [No("strong", ["Mudou depois: "])] + linhas, {"class": "mudanca" + (" varias" if len(normas) > 1 else "")})
@@ -707,6 +715,10 @@ class Site:
             por = "" if fim or campos.get("revogada") is not True else REVOGADA_POR.match(sem_marcas(campos.get("observacao_fonte")))
             saida.append(aviso(raiz, "perigo", "<strong>Sem vigor, segundo a fonte.</strong> "
                                + (f"Revogada {pela(fim.titulo)} {self.link_da_norma(raiz, fim)}. " if fim else e_(por[0]) + ". " if por else "")
+                               + (f"Situação informada: {e_(sem_marcas(campos['situacao']))}. " if campos.get("situacao") else "") + "Confira a vigência na fonte oficial antes de usar."))
+        elif n.caminho.startswith("estaduais/") and quem_revogou(sofre):
+            fim = quem_revogou(sofre)
+            saida.append(aviso(raiz, "", f"<strong>Outra norma diz que revogou esta.</strong> A revogação está escrita {na(fim.titulo)} {self.link_da_norma(raiz, fim)}, mas a fonte deste texto não a mostra. "
                                + (f"Situação informada: {e_(sem_marcas(campos['situacao']))}. " if campos.get("situacao") else "") + "Confira a vigência na fonte oficial antes de usar."))
         if campos.get("revogada") is False and "NotInForce" in str(campos.get("forca_legal_fonte") or "") and campos.get("observacao_fonte"):
             saida.append(aviso(raiz, "info", f"<strong>A revogação foi desfeita.</strong> {e_(sem_marcas(campos['observacao_fonte']))}"))

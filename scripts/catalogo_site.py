@@ -70,11 +70,12 @@ AREAS = {  # as pastas do acervo, na ordem em que o site as mostra, e o que há 
 }
 SOLTOS = ("constituicao.md",)
 PENDENCIAS = "scripts/dados/pendencias-integralidade-publicadas/"
-RELACOES = "federal/_relacoes/"  # relacoes_federais.py
+RELACOES = ("federal/_relacoes/", "estaduais/_relacoes/")  # relacoes_federais.py e relacoes_estaduais.py
+COM_RELACOES = tuple(r.partition("_")[0] for r in RELACOES)
 # as pastas federais das normas recentes, na ordem em que saem as do mesmo dia. Os decretos legislativos, quase todos de concessão de rádio, encheriam a lista
 RECENTES = ("emendas-constitucionais", "leis-complementares", "leis-ordinarias", "medidas-provisorias", "decretos")
 RECENTES_NA_CAPA, RECENTES_NO_FEED = 6, 60
-LIMITE_RELACOES = 500  # relações listadas por norma: um decreto de 1991 revoga, sozinho, 49 mil
+LIMITE_RELACOES = 500  # normas listadas em que uma norma mexeu: um decreto de 1991 revoga, sozinho, 49 mil. As que mexeram nela são poucas (até 1.154) e vão todas
 LETRA_DA_RELACAO = {"revoga": "r", "altera": "a", "acrescenta": "c", "regulamenta": "g", "retifica": "t", "consolida": "o", "sucede": "s", "menciona": "m",
                     "converte": "v"}
 ROMANOS = ((100, "C"), (90, "XC"), (50, "L"), (40, "XL"), (10, "X"), (9, "IX"), (5, "V"), (4, "IV"), (1, "I"))
@@ -1098,10 +1099,14 @@ def ler_dispositivo(texto):
     return artigo, ", ".join([f"art. {ordinal(m[1], m[2] or '')}"] + partes)
 
 
+ESTADUAL = re.compile(r"[A-Z]{2}/")
+
+
 def ler_relacoes(repo, itens, normas):
     """(o que cada norma sofre, o que cada norma faz): {caminho: {outro caminho: {letra da relação: dispositivos}}}, só entre as `normas` do
-    catálogo, {caminho: (título, data, sem vigor?)}. Os caminhos vão sem "federal/" e ".md". Os dispositivos vão por extenso; "" é a norma
-    inteira, e "?" é a revogação que a base dá sem dispositivo a uma norma em vigor: não se sabe de que parte."""
+    catálogo, {caminho: (título, data, sem vigor?)}. Os caminhos vão sem "federal/" ou "estaduais/" e sem ".md": o estadual começa pela UF. Os
+    dispositivos vão por extenso; "" é a norma inteira, e "?" é a revogação que a base do Senado dá sem dispositivo a uma norma em vigor: não se
+    sabe de que parte. Nas estaduais, a revogação da norma inteira está escrita na que revoga, mesmo quando a fonte não a registrou."""
     registros = [json.loads(linha) for _blob, bruto in ler_blobs(repo, [b for _c, b in itens], limite=1 << 40)
                  for linha in bruto.decode("utf-8").splitlines()]
     sem_vigor = {c for c, n in normas.items() if n[2]} | {reg["norma"] for reg in registros if reg.get("sem_vigor")}
@@ -1116,7 +1121,7 @@ def ler_relacoes(repo, itens, normas):
                     continue
                 onde = "; ".join(dict.fromkeys(ler_dispositivo(d)[1] for d in dispositivos if d))
                 if letra == "r" and (not dispositivos or "" in dispositivos):
-                    onde = "" if alvo in sem_vigor else onde or "?"
+                    onde = "" if alvo in sem_vigor or ESTADUAL.match(alvo) else onde or "?"
                 faz[quem].setdefault(alvo, {})[letra] = sofre[alvo].setdefault(quem, {})[letra] = onde
     return sofre, faz
 
@@ -1126,8 +1131,8 @@ def relacoes_da_pasta(pasta, stems, sofre, faz, normas):
     cada relação é [posição em "n", {letra: dispositivos}], da mais recente para a mais antiga. None sem relação nenhuma."""
     outras, lugar, r = [], {}, {}
 
-    def listar_lado(lado):
-        ordem = sorted(lado, key=lambda c: (normas[c][1] or "", c), reverse=True)[:LIMITE_RELACOES]
+    def listar_lado(lado, limite=None):
+        ordem = sorted(lado, key=lambda c: (normas[c][1] or "", c), reverse=True)[:limite]
         for c in ordem:
             if c not in lugar:
                 lugar[c] = len(outras)
@@ -1135,10 +1140,10 @@ def relacoes_da_pasta(pasta, stems, sofre, faz, normas):
         return [[lugar[c], lado[c]] for c in ordem]
 
     for stem in stems:
-        eu = f"{pasta}/{stem}"[len("federal/"):]
+        eu = f"{pasta}/{stem}".partition("/")[2]
         s, f = sofre.get(eu, {}), faz.get(eu, {})
         if s or f:
-            r[stem] = [listar_lado(s), listar_lado(f), [len(s), len(f)]]
+            r[stem] = [listar_lado(s), listar_lado(f, LIMITE_RELACOES), [len(s), len(f)]]
     return {"n": outras, "r": r} if r else None
 
 
@@ -1389,7 +1394,7 @@ def gerar(args):
     municipios = collections.defaultdict(collections.Counter)
     inicio_pasta = {}
     docs_federais = {}  # {pasta: docs}, para as normas recentes
-    federais = {}  # {caminho: (título, data, sem vigor?)}, para as relações
+    ligaveis = {}  # {caminho sem a área: (título, data, sem vigor?)}, para as relações
     contagem = collections.Counter()
     anos, sem_vigor = array("H"), array("B")  # por id
 
@@ -1422,8 +1427,8 @@ def gerar(args):
                     inteiras[len(docs)] = resumo   # para o leitor, que no arquivo da norma só acha a ementa em maiúsculas
                 resumo = resumo[:LIMITE_RESUMO - 1].rstrip() + "…"
             docs.append([nome[:-3], titulo, resumo, data, numero, tipos.index(tipo), marcas])
-            if itens_relacoes and pasta.startswith("federal/"):
-                federais[caminho[len("federal/"):-3]] = titulo, data, bool(marcas & SEM_VIGOR)
+            if itens_relacoes and pasta.startswith(COM_RELACOES):
+                ligaveis[caminho.partition("/")[2][:-3]] = titulo, data, bool(marcas & SEM_VIGOR)
             for t, identifica in termos_da_norma(caminho, reg).items():
                 postings[t].append(2 * i + identifica)
             if municipio and pasta.startswith("municipais/"):
@@ -1452,9 +1457,9 @@ def gerar(args):
     com_relacoes = set()
     sofre, faz = {}, {}
     if itens_relacoes:
-        sofre, faz = ler_relacoes(repo, itens_relacoes, federais)
+        sofre, faz = ler_relacoes(repo, itens_relacoes, ligaveis)
         for pasta in pastas:
-            dados = relacoes_da_pasta(pasta, [n[:-3] for n, _b in por_pasta[pasta]], sofre, faz, federais) if pasta.startswith("federal/") else None
+            dados = relacoes_da_pasta(pasta, [n[:-3] for n, _b in por_pasta[pasta]], sofre, faz, ligaveis) if pasta.startswith(COM_RELACOES) else None
             if dados:
                 gravar_json(os.path.join(base, arquivo_pasta(pasta, "r")), dados)
                 com_relacoes.add(pasta)
@@ -1540,7 +1545,7 @@ def gerar(args):
         open(os.path.join(saida, ".nojekyll"), "w").close()
 
     if site:
-        blobs = site.escolher(sofre, faz, federais, docs_federais)
+        blobs = site.escolher(sofre, faz, ligaveis, docs_federais)
         if args.buscar_ausentes:
             buscar_ausentes(repo, blobs, args.lote)
         cortadas = site.caber(ler_blobs(repo, blobs, inteiros=set(blobs)), tamanho_da_pasta(saida))

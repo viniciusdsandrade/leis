@@ -120,6 +120,14 @@ class MesmaRegraDoLeitor(unittest.TestCase):
         self.assertEqual([[paginas_site.descrever_atos(a, passiva, t) for passiva in (False, True)] for a, t in atos],
                          no_site(["relações"], "process.stdout.write(JSON.stringify(entrada.map(function (x) { return [descreverAtos(x[0], false, x[1]), descreverAtos(x[0], true, x[1])]; })));", atos))
 
+    def test_de_onde_vem_a_relacao_e_como_se_cita_a_norma(self):
+        titulos = ["Lei nº 1", "LEI Nº 1", "Lei Complementar nº 1", "Portaria nº 1", "Instrução Normativa nº 1", "Deliberação nº 1", "Resolução nº 1", "Emenda Constitucional nº 1", "Decreto nº 1", "DECRETO N° 1",
+                   "Decreto-Lei nº 1", "Ato nº 1", ""]
+        self.assertEqual([[paginas_site.pela(t), paginas_site.na(t)] for t in titulos],
+                         no_site(["relações"], "process.stdout.write(JSON.stringify(entrada.map(function (t) { return [pelaNorma(t), naNorma(t)]; })));", titulos))
+        self.assertEqual(paginas_site.SEGUNDO, no_site(["relações"], "process.stdout.write(JSON.stringify(SEGUNDO));", None))
+        self.assertEqual(set(paginas_site.SEGUNDO), {r.partition("/")[0] for r in catalogo_site.RELACOES})
+
     def test_o_cpf(self):
         textos = ["Pensão a Fulana, CPF 111.444.777-35.", "111.444.777-35 111.444.777-35", "1.111.444.777-35", "CPF nº 111.444.777-00 e processo 111.444.777-00", "processo nº 222.444.777-00", "cpf: 11144477735",
                   "CPF/MF sob o nº 111.444.777 – 35;111.444.777/35", "CNPJ 11.144.477/0001-35", "R$ 111.444.777,35", "111.444.777-350", "CPF nº " + "x" * 40 + " 111.444.777-00", "000.000.000-00", "C.P.F. nº 111444777-35", "CPF 111 444 777 - 35", "CPF nº 111.444.77735", "NIT 11144477735", "CPF: 123, de 1990"]
@@ -287,6 +295,7 @@ class TrechoDaLei(unittest.TestCase):
 
 
 CDC, CLT, CARAMELO = "federal/leis-ordinarias/1990/lei-8078-1990-09-11", "federal/decretos-lei/1943/del-5452-1943-05-01", "estaduais/SP/leis-ordinarias/2026/lei-18389-2026-01-22"
+MUDADA = "estaduais/SP/leis-ordinarias/2026/lei-18390-2026-01-23"
 SOGRA, ORGANICA = "municipais/RJ/rio-de-janeiro/leis-ordinarias/2026/lei-9000-2026", "municipais/RJ/rio-de-janeiro/lei-organica/"
 DIARIO = "municipais/PE/belem/leis-ordinarias/2026/lei-7-2026-00f1597e"
 FONTE = "https://exemplo.invalid/norma"
@@ -322,6 +331,16 @@ ACERVO = {
     DIARIO + ".md": cabecalho(titulo="LEI Nº 7, DE 02 DE JANEIRO DE 2026", tipo="Lei Ordinária", numero="7", data="2026-01-02", municipio="BELÉM", uf="PE", codigo_identificador="00F1597E") + "Art. 1º Algo." + RESTO,
     "reguladores/anvisa/resolucoes/2020/rdc-1-2020.md":
         cabecalho(titulo="RDC nº 1", tipo="Resolução", numero="1", data="2020-01-01", ementa="Boas práticas.") + "Art. 1º Boas." + RESTO,
+    MUDADA + ".md": cabecalho(titulo="Lei nº 18.390 de 23/01/2026", tipo="Lei Ordinária", numero="18390", data="2026-01-23", ementa="Cria o Dia do Pastel.", fonte=FONTE, situacao="Sem revogação expressa",
+                              revogada=False, versao_texto="original") + "Artigo 1º - Fica criado.\n\nArtigo 2º - É em maio." + RESTO,
+    MUDADA.replace("18390-2026-01-23", "18391-2026-01-26") + ".md":
+        cabecalho(titulo="Lei nº 18.391 de 26/01/2026", tipo="Lei Ordinária", numero="18391", data="2026-01-26", ementa="Altera a Lei nº 18.390, de 23 de janeiro de 2026.", fonte=FONTE)
+        + "Artigo 1º - Passa a ser em junho." + RESTO,
+    MUDADA.replace("18390-2026-01-23", "18392-2026-01-27") + ".md":
+        cabecalho(titulo="Lei nº 18.392 de 27/01/2026", tipo="Lei Ordinária", numero="18392", data="2026-01-27", ementa="Revoga a Lei nº 18.390, de 23 de janeiro de 2026.", fonte=FONTE)
+        + "Artigo 1º - Fica revogada." + RESTO,
+    "estaduais/_relacoes/SP.jsonl": "".join(json.dumps({"norma": f"SP/leis-ordinarias/2026/lei-{quem}", ato: {MUDADA[len("estaduais/"):]: onde}}) + "\n"
+                                            for quem, ato, onde in (("18391-2026-01-26", "altera", ["Art. 2"]), ("18392-2026-01-27", "revoga", [""]))),
     "federal/_relacoes/leis-ordinarias/2020.jsonl":
         json.dumps({"norma": "leis-ordinarias/2020/lei-14000-2020-05-19", "altera": {"leis-ordinarias/1999/lei-9870-1999-11-23": ["Art. 1"]}}) + "\n",
 }
@@ -511,6 +530,17 @@ class SitePronto(unittest.TestCase):
         self.assertIn('<div class="acoes"><a class="botao primario"', self.paginas[CDC + ".html"])
         self.assertNotIn("<button", self.paginas[CDC + ".html"].split('<div class="acoes">', 1)[1])  # os outros botões precisam do pagina.js
 
+    def test_a_norma_estadual_mudada_por_outra(self):
+        html, quem = self.paginas[MUDADA + ".html"], Pagina(self.paginas[MUDADA + ".html"])
+        self.assertIn("Texto original, sem as mudanças posteriores.", html)
+        self.assertRegex(html, r'Mudou depois: </strong><span><a href="[^"]*lei-18391-2026-01-26[^"]*">Lei nº 18\.391 de 26/01/2026</a> alterou')
+        # a fonte não mostra a revogação, que está escrita na lei que revoga
+        self.assertNotIn("Sem vigor, segundo a fonte.", html)
+        self.assertRegex(html, r'Outra norma diz que revogou esta\.</strong> A revogação está escrita na <a href="[^"]*lei-18392-2026-01-27[^"]*">Lei nº 18\.392 de 27/01/2026</a>, mas a fonte')
+        self.assertIn(paginas_site.SEGUNDO["estaduais"], html)
+        self.assertNotIn(paginas_site.SEGUNDO["federal"], html)
+        self.assertTrue(any("lei-18392-2026-01-27" in x for x in quem.links))
+
     def test_a_norma_sem_vigor_avisa(self):
         html = self.paginas["federal/leis-ordinarias/2020/lei-14000-2020-05-19.html"]
         self.assertIn("<title>Lei nº 14.000/2020 (sem vigor): Revogada.</title>", html)
@@ -596,7 +626,7 @@ class SitePronto(unittest.TestCase):
         capa = self.paginas["index.html"]
         self.assertNotRegex(capa, r"<!--\w+-->")
         visivel = sem_etiquetas(capa)
-        for trecho in ("15 normas, cada uma com o link", "O vira-lata caramelo está na lei", "Posso devolver?", "Código de Defesa do Consumidor", "Atos de agências", "De 1943 a 2026"):
+        for trecho in ("18 normas, cada uma com o link", "O vira-lata caramelo está na lei", "Posso devolver?", "Código de Defesa do Consumidor", "Atos de agências", "De 1943 a 2026"):
             self.assertIn(trecho, visivel)
         self.assertNotIn("Código que não está neste acervo", visivel)
         self.assertIn(f'href="{CDC}#art-49"', capa)
