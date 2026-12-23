@@ -4,321 +4,182 @@ uf: "PE"
 municipio: "SANTA FILOMENA"
 tipo: "Lei Ordinária"
 numero: "583"
-data: 
+data: 2026-07-01
+data_obtida_de: "fecho"
+ementa: "Altera requisitos e carga horária de cargos públicos que especifica, e dá outras providências."
 ano: "2026"
-revogada: false
+revogada: null
 versao_texto: "publicação original"
+extrator: "geometria-colunas-v3"
+sha256_pdf: "4f6124e7d936a78b35cbdd6174aa13c89acab042e7849ead0e8cf913f0ecd736"
 publicacao: "Diário Oficial de 02/07/2026"
 data_publicacao: 2026-07-02
 codigo_identificador: "2EAF5CD4"
 fonte: "https://www-storage.voxtecnologia.com.br/?m=sigpub.publicacao&f=365&i=publicado_115845_2026-07-01_b5d703a029bdb195542c5ea047e384dc.pdf"
-baixado_em: 2026-10-15
+baixado_em: 2026-12-23
 ---
 # LEI MUNICIPAL N° 583/2026
 
 LEI MUNICIPAL N° 583/2026
+
 EMENTA: Altera requisitos e carga horária de cargos públicos que especifica, e dá outras providências.
-O PREFEITO DO MUNICÍPIO DE SANTA FILOMENA, ESTADO DE PERNAMBUCO, no uso de suas atribuições legais, faço saber que a
-Câmara Municipal aprovou e eu sanciono a seguinte Lei:
-Art. 1º. Ficam alterados os requisitos mínimos para ingresso nos seguintes cargos públicos da estrutura administrativa da Prefeitura Municipal de
-Santa Filomena/PE, bem como a carga horária, a ser providos mediante investidura em Concurso Público, nos termos do art. 37, II, da Constituição
-da República, distribuídos às seguintes secretarias:
+
+O PREFEITO DO MUNICÍPIO DE SANTA FILOMENA, ESTADO DE PERNAMBUCO, no uso de suas atribuições legais, faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:
+
+Art. 1º. Ficam alterados os requisitos mínimos para ingresso nos seguintes cargos públicos da estrutura administrativa da Prefeitura Municipal de Santa Filomena/PE, bem como a carga horária, a ser providos mediante investidura em Concurso Público, nos termos do art. 37, II, da Constituição da República, distribuídos às seguintes secretarias:
+
 I – Secretaria Municipal de Assistência Social:
-Nome do cargo
-Motorista
 
-Quant. Vagas
-01
+Nome do cargo   Quant. Vagas   Requisitos mínimos   Carga horária   Salário Base
 
-Requisitos mínimos
-Ensino Fundamental I + Habilitação Cat. B
-
-Carga horária
-40 Hs/S
-
-Salário Base
-R$ 1.621,00
-
-Requisitos
-Ensino Fundamental I + Habilitação Cat. B
-Ensino Fundamental I
-
-Carga horária
-40 Hs/S
-40 Hs/S
-
-Salário Base
-R$ 1.621,00
-R$ 1.621,00
-
-Requisitos
-Ensino Fundamental I + Habilitação Cat. B
-Ensino Fundamental I
-
-Carga horária
-40 Hs/S
-40 Hs/S
-
-Salário Base
-R$ 1.621,00
-R$ 1.621,00
-
-Requisitos
-Carga horária
-Ensino Fundamental I + habilitação Cat. D
-40 Hs/S
-Ensino Fundamental I
-40 Hs/S
-Ensino Fundamental I
-40 Hs/S
-Ensino Fundamental I + habilitação Cat. D + Curso
-40 Hs/S
-Profissionalizante
-
-Salário Base
-R$ 1.900,00
-R$ 1.621,00
-R$ 1.621,00
-
-Carga horária
-40 Hs
-]/S
-
-Salário Base
-
-40 Hs/S
-
-R$ 2.000,00
-
-40 Hs/S
-40 Hs/S
-40 Hs/S
-
-R$ 1.621,00
-R$ 1.621,00
-R$ 1.621,00
+Motorista   01   Ensino Fundamental I + Habilitação Cat. B   40 Hs/S   R$ 1.621,00
 
 II – Secretaria Municipal de Administração e Finanças:
-Nome do cargo
-Motorista
-Vigia
 
-Quant. Vagas
-01
-01
+Nome do cargo   Quant. Vagas   Requisitos   Carga horária   Salário Base
+
+Motorista   01   Ensino Fundamental I + Habilitação Cat. B   40 Hs/S   R$ 1.621,00
+
+Vigia   01   Ensino Fundamental I   40 Hs/S R$ 1.621,00
 
 III – Secretaria Municipal de Agricultura e Meio Ambiente:
-Nome do cargo
-Motorista
-Auxiliar de Serviços Gerais
 
-Quant. Vagas
-01
-01
+Nome do cargo   Quant. Vagas   Requisitos   Carga horária   Salário Base
+
+Motorista   01   Ensino Fundamental I + Habilitação Cat. B   40 Hs/S   R$ 1.621,00
+
+Auxiliar de Serviços Gerais   01   Ensino Fundamental I   40 Hs/S   R$ 1.621,00
 
 IV – Secretaria Municipal de Desenvolvimento e Infraestrutura:5
-Nome do cargo
-Motorista
-Auxiliar de Serviços Gerais
-Vigia
 
-Quant. Vagas
-01
-01
-03
+Nome do cargo   Quant. Vagas   Requisitos   Carga horária   Salário Base
 
-Operador de Máquinas Pesadas
+Motorista   01   Ensino Fundamental I + habilitação Cat. D   40 Hs/S   R$ 1.900,00
 
-05
+Auxiliar de Serviços Gerais   01   Ensino Fundamental I   40 Hs/S   R$ 1.621,00
 
-R$ 2.300,00
+Vigia   03   Ensino Fundamental I   40 Hs/S R$ 1.621,00
+
+Ensino Fundamental I + habilitação Cat. D + Curso
+
+Operador de Máquinas Pesadas   05   40 Hs/S   R$ 2.300,00
+
+Profissionalizante
 
 V – Secretaria Municipal de Educação:
-Nome do cargo
 
-Quant. Vagas
+Nome do cargo   Quant. Vagas   Requisitos   Carga horária   Salário Base
 
-Requisitos
+40 Hs
 
-Motorista
+Motorista   01   Ensino Fundamental I + Habilitação Cat. B   R$ 1.621,00
 
-01
-
-Ensino Fundamental I + Habilitação Cat. B
-
-Condutor do Transporte Escolar
-
-14
-
-Merendeira
-Auxiliar de Serviços Gerais
-Vigia
-
-10
-05
-05
+]/S
 
 Ensino Fundamental I +
-CNH Categoria ―D‖ +
-Curso de Transporte Escolar
-Ensino Fundamental I
-Ensino Fundamental I
-Ensino Fundamental I
 
-R$ 1.621,00
+Condutor do Transporte Escolar   14   CNH Categoria “D” +   40 Hs/S   R$ 2.000,00
+
+Curso de Transporte Escolar
+
+Merendeira   10   Ensino Fundamental I   40 Hs/S R$ 1.621,00
+
+Auxiliar de Serviços Gerais   05   Ensino Fundamental I   40 Hs/S   R$ 1.621,00
+
+Vigia   05   Ensino Fundamental I   40 Hs/S R$ 1.621,00
 
 VI – Secretaria Municipal de Saúde:
-Nome do cargo
-Auxiliar de Serviços Gerais
-Cozinheira Hospitalar
-Vigia
-Motorista
 
-Quant. Vagas
-09
-06
-06
-09
+Nome do cargo   Quant. Vagas   Requisitos   Carga horária   Salário Base
 
-Fisioterapeuta
+Auxiliar de Serviços Gerais   09   Ensino Fundamental I   40 Hs/S   R$ 1.621,00
 
-03
+Cozinheira Hospitalar   06   Ensino Fundamental I   40 Hs/S   R$ 1.621,00
 
-Terapeuta Ocupacional
+Vigia   06   Ensino Fundamental I   40 Hs/S R$ 1.621,00
 
-01
+Motorista   09   Ensino Fundamental I + CNH Cat. “B”   40 Hs/S   R$ 1.621,00
 
-Condutor de Ambulância
-
-08
-
-Requisitos
-Carga horária
-Ensino Fundamental I
-40 Hs/S
-Ensino Fundamental I
-40 Hs/S
-Ensino Fundamental I
-40 Hs/S
-Ensino Fundamental I + CNH Cat. ―B‖
-40 Hs/S
 Ensino Superior em Fisioterapia + Inscrição no
-30 Hs/S
+
+Fisioterapeuta   03   30 Hs/S R$ 3.000,00
+
 Conselho de Classe
+
 Ensino Superior (Terapia Ocupacional) + Inscrição no
-30 Hs/S
+
+Terapeuta Ocupacional   01   30 Hs/S R$ 4.000,00
+
 Conselho de Classe
+
 Ensino Fundamental I +
-40 Hs/S
-CNH Categoria ―D‖ +
 
-www.diariomunicipal.com.br/amupe
+Condutor de Ambulância   08   40 Hs/S   R$ 2.000,00
 
-Salário Base
-R$ 1.621,00
-R$ 1.621,00
-R$ 1.621,00
-R$ 1.621,00
-R$ 3.000,00
-R$ 4.000,00
-R$ 2.000,00
+CNH Categoria “D” +
 
-189
-
-Pernambuco , 02 de Julho de 2026 • Diário Oficial dos Municípios do Estado de Pernambuco • ANO XVII | Nº 4130
 Curso de Condutor de Veículo de Emergência (CVE)
+
 Ensino Superior (Enfermagem) + Inscrição no Plantão de 24 Hs
-Conselho de Classe
-(máximo 8/mês)
-Ensino Superior (Enfermagem) + Inscrição no
-40 Hs/S
-Conselho de Classe
-Ensino Superior (Enfermagem) + Inscrição no
-40 Hs/S
-Conselho de Classe
+
+Enfermeiro (Plantonista)   04   R$ 400,00
+
+Conselho de Classe   (máximo 8/mês)
+
+Ensino Superior (Enfermagem) + Inscrição no   R$ 4.318,18 (remuneração mensal
+
+Enfermeiro UBS   05   40 Hs/S
+
+Conselho de Classe   – Lei n.º 578/2026)
+
+Ensino Superior (Enfermagem) + Inscrição no   R$ 4.318,18 (remuneração mensal
+
+Enfermeiro   01   40 Hs/S
+
+Conselho de Classe   – Lei n.º 578/2026)
+
 Ensino Técnico em Enfermagem + Inscrição no Plantão de 24 Hs
-Conselho de Classe
-(máximo 8/mês)
 
-Enfermeiro (Plantonista)
+Técnicos em Enfermagem (Plantonista)   10   R$ 200,00
 
-04
-
-R$ 400,00
-
-Enfermeiro UBS
-
-05
-
-Enfermeiro
-
-01
-
-Técnicos em Enfermagem (Plantonista)
-
-10
-
-Técnico em Enfermagem UBS
-
-10
-
-Ensino Técnico em Enfermagem + Inscrição no
-40 Hs/S
-Conselho de Classe
+Conselho de Classe   (máximo 8/mês)
 
 R$ 3.022,72
-(remuneração mensal – Lei n.º
+
+Ensino Técnico em Enfermagem + Inscrição no
+
+Técnico em Enfermagem UBS   10   40 Hs/S   (remuneração mensal – Lei n.º
+
+Conselho de Classe
+
 578/2026)
 
-Médico Plantonista
-
-04
-
 Ensino Superior em Medicina + Inscrição no Plantão de 24 Hs
-Conselho de Classe
-(máximo 8/mês)
 
-R$ 2.400,00
+Médico Plantonista   04   R$ 2.400,00
 
-R$ 4.318,18 (remuneração mensal
-– Lei n.º 578/2026)
-R$ 4.318,18 (remuneração mensal
-– Lei n.º 578/2026)
-R$ 200,00
+Conselho de Classe   (máximo 8/mês)
 
 Art. 2°. Ficam criados os seguintes cargos efetivos junto a estrutura da Secretaria de Assistência Social:
-Psicólogo
-
-02
-
-Assistente Social
-
-02
 
 Ensino Superior (Psicologia) + Inscrição no Conselho
-40 Hs/S
+
+Psicólogo   02   40 Hs/S R$ 3.000,00
+
 de Classe
+
 Ensino Superior (Serviço Social) + Inscrição no
-30 Hs/S
+
+Assistente Social   02   30 Hs/S R$ 2.500,00
+
 Conselho de Classe
 
-R$ 3.000,00
-R$ 2.500,00
-
 Art. 3° - Ficam criados os seguintes cargos efetivos junto a estrutura da Secretaria de Saúde:
-Técnico em Radiologia (Plantonista)
 
-06
-
-Ensino Técnico em Radiologia
-
-Plantão de 24 Hs
-
-R$ 200,00
+Técnico em Radiologia (Plantonista)   06   Ensino Técnico em Radiologia   Plantão de 24 Hs R$ 200,00
 
 Art. 4º. Esta Lei entrará em vigor na data da sua publicação, revogando-se as disposições em contrário.
-Gabinete do Prefeito, em 01 de julho de 2026.
-PEDRO GILDEVAN COELHO MELO
-Prefeito do Município
-Publicado por:
-Josimara Melo Alves Macedo
+
+Gabinete do Prefeito, em 01 de julho de 2026. PEDRO GILDEVAN COELHO MELO Prefeito do Município
+
+Publicado por: Josimara Melo Alves Macedo

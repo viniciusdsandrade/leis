@@ -4,651 +4,314 @@ uf: "RS"
 municipio: "GUAÍBA"
 tipo: "Decreto"
 numero: "45"
-data: 
+data: 2026-02-25
+data_obtida_de: "fecho"
+ementa: "Autoriza Transferência de Dotações Orçamentárias no valor de R$ 802.418,08 (OITOCENTOS E DOIS MIL, QUATROCENTOS E DEZOITO REAIS E OITO CENTAVOS), para créditos orçamentários de um mesmo programa de governo, e dá outras providências."
 ano: "2026"
-revogada: false
+revogada: null
 versao_texto: "publicação original"
+extrator: "geometria-colunas-v3"
+sha256_pdf: "c1a5f77cbb60595a39c21b3a323ebd76fd2c1baa73844b49863d7514480405f6"
 publicacao: "Diário Oficial de 25/02/2026"
 data_publicacao: 2026-02-25
 codigo_identificador: "266FA5DB"
 fonte: "https://www-storage.voxtecnologia.com.br/?m=sigpub.publicacao&f=159&i=publicado_117788_2026-02-24_c5cb718dad2738e0a1a9a9433e7cd495.pdf"
-baixado_em: 2026-10-15
+baixado_em: 2026-12-23
 ---
 # DECRETO Nº 45/2026
 
 DECRETO Nº 45/2026
-DECRETO Nº 45/2026
-Autoriza Transferência de Dotações Orçamentárias no valor de R$ 802.418,08 (OITOCENTOS E DOIS MIL, QUATROCENTOS
-E DEZOITO REAIS E OITO CENTAVOS), para créditos orçamentários de um mesmo programa de governo, e dá outras
-providências.
-O Prefeito Municipal de GUAÍBA, RIO GRANDE DO SUL, no uso de suas atribuições legais e de acordo com a Lei nº 4843, art. 27, §2°, inciso III,
-de 07 de novembro de 2025,
+
+DECRETO Nº 45/2026 Autoriza Transferência de Dotações Orçamentárias no valor de R$ 802.418,08 (OITOCENTOS E DOIS MIL, QUATROCENTOS E DEZOITO REAIS E OITO CENTAVOS), para créditos orçamentários de um mesmo programa de governo, e dá outras providências. O Prefeito Municipal de GUAÍBA, RIO GRANDE DO SUL, no uso de suas atribuições legais e de acordo com a Lei nº 4843, art. 27, §2°, inciso III, de 07 de novembro de 2025,
+
 DECRETA:
-Art. 1º - Fica autorizado no orçamento vigente a transferência de dotações orçamentárias no valor global de R$ 4.000,00 (QUATRO MIL REAIS),
-para créditos orçamentários de um mesmo programa de governo, sob a seguinte classificação econômica e programática:
-CLASSIFICAÇÃO INSTITUCIONAL
 
-CLASSIFICAÇÃO FUNCIONAL PROGRAMÁTICA
+Art. 1º - Fica autorizado no orçamento vigente a transferência de dotações orçamentárias no valor global de R$ 4.000,00 (QUATRO MIL REAIS), para créditos orçamentários de um mesmo programa de governo, sob a seguinte classificação econômica e programática:
 
-Órgão
+CLASSIFICAÇÃO INSTITUCIONAL   CLASSIFICAÇÃO FUNCIONAL PROGRAMÁTICA
 
-Código
+Fonte de Código
 
-Unidade
+Órgão   Unidade Código   Projeto/Atividade Elemento de Despesa   Valor Suplementado
 
-002
-FUNDO
+Recurso Reduzido
+
+002 - FUNDO
+
 09 - SEC MUNIC DA
-MUNICIPAL
-DE
+
+MUNICIPAL   DE   Unidade Básica de Saúde
+
+SAÚDE   0010.0301.0259.2255   33390360000000000000 16004504 2617 4.000,00
+
 SAÚDE
-0010.0301.0259.2255
-SAÚDE
-TOTAL DOS CRÉDITOS SUPLEMENTARES
 
-Projeto/Atividade
-Unidade Básica de Saúde
+TOTAL DOS CRÉDITOS SUPLEMENTARES   R$ 4.000,00
 
-Elemento de Despesa
+Art. 2º - O crédito aberto de acordo com o art 1º, será compensado através do produto da transferência de dotações orçamentárias, sob a seguinte classificação econômica e programática:
 
-Fonte
-Recurso
+CLASSIFICAÇÃO INSTITUCIONAL   CLASSIFICAÇÃO FUNCIONAL PROGRAMÁTICA
 
-de Código
-Reduzido
+Elemento de Despesa   Fonte   de Código   Valor Suplementado
 
-33390360000000000000
+Órgão   Unidade Código   Projeto/Atividade
 
-16004504
+Recurso Reduzido
 
-2617
+002 - FUNDO
 
-Valor Suplementado
-
-4.000,00
-R$ 4.000,00
-
-Art. 2º - O crédito aberto de acordo com o art 1º, será compensado através do produto da transferência de dotações orçamentárias, sob a seguinte
-classificação econômica e programática:
-CLASSIFICAÇÃO INSTITUCIONAL
-
-CLASSIFICAÇÃO FUNCIONAL PROGRAMÁTICA
-
-www.diariomunicipal.com.br/famurs
-
-265
-
-Rio Grande do Sul , 25 de Fevereiro de 2026 • Diário Oficial dos Municípios do Estado do Rio Grande do Sul •
-Órgão
-
-Unidade
-
-002
 09 - SEC MUNIC DA
-MUNICIPAL
+
+MUNICIPAL   DE   Unidade Básica de Saúde
+
+SAÚDE   0010.0301.0259.2255   33390390000000000000 16004504 1179 2.000,00
+
 SAÚDE
-SAÚDE
-002
+
+002 - FUNDO
+
 09 - SEC MUNIC DA
-MUNICIPAL
+
+MUNICIPAL   DE   Unidade Básica de Saúde
+
+SAÚDE   0010.0301.0259.2255   33390320000000000000 16004504 1169 1.000,00
+
 SAÚDE
-SAÚDE
-002
+
+002 - FUNDO
+
 09 - SEC MUNIC DA
-MUNICIPAL
+
+MUNICIPAL   DE   Unidade Básica de Saúde
+
+SAÚDE   0010.0301.0259.2255   33390300000000000000 16004504 1160 1.000,00
+
 SAÚDE
-SAÚDE
-TOTAL DOS CRÉDITOS
 
-Código
-FUNDO
-DE
-FUNDO
-DE
-FUNDO
-DE
+TOTAL DOS CRÉDITOS   R$ 4.000,00
 
-0010.0301.0259.2255
+Art. 3º - Fica autorizado no orçamento vigente a transferência de dotações orçamentárias no valor global de R$ 35.742,88 (TRINTA E CINCO MIL, SETECENTOS E QUARENTA E DOIS REAIS E OITENTA E OITO CENTAVOS), para créditos orçamentários de um mesmo programa de governo, sob a seguinte classificação econômica e programática:
 
-0010.0301.0259.2255
+CLASSIFICAÇÃO INSTITUCIONAL   CLASSIFICAÇÃO FUNCIONAL PROGRAMÁTICA
 
-0010.0301.0259.2255
+Fonte de Código
 
-Projeto/Atividade
-Unidade Básica de Saúde
+Órgão   Unidade Código   Projeto/Atividade Elemento de Despesa   Valor Suplementado
 
-Unidade Básica de Saúde
+Recurso Reduzido
 
-Unidade Básica de Saúde
+15 - SEC MUNIC DE 002 - FUNDO   Manutenção da Casa de
 
-ANO XVIII | Nº 4275
+ASSISTÊNCIA SOCIAL MUNICIPAL DE   Acolhimento Institucional
 
-Elemento de Despesa
+0008.0245.0250.2217   33390370000000000000 15000001 2012 35.742,88
 
-Fonte
-Recurso
+E TRABALHO   ASSISTÊNCIA SOCIAL   Crianças e Adolescentes
 
-de Código
-Reduzido
+TOTAL DOS CRÉDITOS SUPLEMENTARES   R$ 35.742,88
 
-Valor Suplementado
+Art. 4º - O crédito aberto de acordo com o art 3º, será compensado através do produto da transferência de dotações orçamentárias, sob a seguinte classificação econômica e programática:
 
-33390390000000000000
+CLASSIFICAÇÃO INSTITUCIONAL   CLASSIFICAÇÃO FUNCIONAL PROGRAMÁTICA
 
-16004504
+Fonte de Código
 
-1179
+Órgão   Unidade Código   Projeto/Atividade Elemento de Despesa   Valor Suplementado
 
-2.000,00
+Recurso Reduzido
 
-33390320000000000000
+15 - SEC MUNIC DE 002 - FUNDO   Manutenção da Casa de
 
-16004504
+ASSISTÊNCIA SOCIAL MUNICIPAL DE   Acolhimento Institucional
 
-1169
+0008.0245.0250.2217   33390390000000000000 15000001 2013 35.742,88
 
-1.000,00
+E TRABALHO   ASSISTÊNCIA SOCIAL   Crianças e Adolescentes
 
-33390300000000000000
+TOTAL DOS CRÉDITOS   R$ 35.742,88
 
-16004504
+Art. 5º - Fica autorizado no orçamento vigente a transferência de dotações orçamentárias no valor global de R$ 20.000,00 (VINTE MIL REAIS), para créditos orçamentários de um mesmo programa de governo, sob a seguinte classificação econômica e programática:
 
-1160
+CLASSIFICAÇÃO INSTITUCIONAL   CLASSIFICAÇÃO FUNCIONAL PROGRAMÁTICA
 
-1.000,00
-R$ 4.000,00
+Fonte de Código
 
-Art. 3º - Fica autorizado no orçamento vigente a transferência de dotações orçamentárias no valor global de R$ 35.742,88 (TRINTA E CINCO MIL,
-SETECENTOS E QUARENTA E DOIS REAIS E OITENTA E OITO CENTAVOS), para créditos orçamentários de um mesmo programa de
-governo, sob a seguinte classificação econômica e programática:
-CLASSIFICAÇÃO INSTITUCIONAL
+Órgão   Unidade Código   Projeto/Atividade Elemento de Despesa   Valor Suplementado
 
-CLASSIFICAÇÃO FUNCIONAL PROGRAMÁTICA
-
-Órgão
-
-Código
-
-Unidade
-
-15 - SEC MUNIC DE 002
-FUNDO
-ASSISTÊNCIA SOCIAL MUNICIPAL
-DE
-0008.0245.0250.2217
-E TRABALHO
-ASSISTÊNCIA SOCIAL
-TOTAL DOS CRÉDITOS SUPLEMENTARES
-
-Elemento de Despesa
-
-Projeto/Atividade
-
-Manutenção da Casa de
-Acolhimento
-Institucional
-33390370000000000000
-Crianças e Adolescentes
-
-Fonte
-Recurso
-
-de Código
-Reduzido
-
-15000001
-
-2012
-
-Valor Suplementado
-
-35.742,88
-R$ 35.742,88
-
-Art. 4º - O crédito aberto de acordo com o art 3º, será compensado através do produto da transferência de dotações orçamentárias, sob a seguinte
-classificação econômica e programática:
-CLASSIFICAÇÃO INSTITUCIONAL
-
-CLASSIFICAÇÃO FUNCIONAL PROGRAMÁTICA
-
-Órgão
-
-Código
-
-Unidade
-
-15 - SEC MUNIC DE 002
-FUNDO
-ASSISTÊNCIA SOCIAL MUNICIPAL
-DE
-0008.0245.0250.2217
-E TRABALHO
-ASSISTÊNCIA SOCIAL
-TOTAL DOS CRÉDITOS
-
-Elemento de Despesa
-
-Projeto/Atividade
-
-Manutenção da Casa de
-Acolhimento
-Institucional
-33390390000000000000
-Crianças e Adolescentes
-
-Fonte
-Recurso
-
-de Código
-Reduzido
-
-15000001
-
-2013
-
-Valor Suplementado
-
-35.742,88
-R$ 35.742,88
-
-Art. 5º - Fica autorizado no orçamento vigente a transferência de dotações orçamentárias no valor global de R$ 20.000,00 (VINTE MIL REAIS),
-para créditos orçamentários de um mesmo programa de governo, sob a seguinte classificação econômica e programática:
-CLASSIFICAÇÃO INSTITUCIONAL
-
-CLASSIFICAÇÃO FUNCIONAL PROGRAMÁTICA
-
-Órgão
-
-Código
-
-Unidade
+Recurso Reduzido
 
 003 - PROCURADORIA
-02 - GABINETE DO
-GERAL DO MUNICIPIO 0004.0122.0103.2020
-PREFEITO
-TOTAL DOS CRÉDITOS
 
-Projeto/Atividade
-Funcionamento
-Procuradoria
+02 - GABINETE DO   Funcionamento   da
 
-da
+GERAL DO MUNICIPIO 0004.0122.0103.2020   33390350000000000000 15000001 2558 20.000,00
 
-Elemento de Despesa
+PREFEITO   Procuradoria
 
-Fonte
-Recurso
+TOTAL DOS CRÉDITOS   R$ 20.000,00
 
-de Código
-Reduzido
+Art. 6º - O crédito aberto de acordo com o art 5º, será compensado através do produto da transferência de dotações orçamentárias, sob a seguinte classificação econômica e programática:
 
-33390350000000000000
+CLASSIFICAÇÃO INSTITUCIONAL   CLASSIFICAÇÃO FUNCIONAL PROGRAMÁTICA
 
-15000001
+Fonte de Código
 
-2558
+Órgão   Unidade Código   Projeto/Atividade Elemento de Despesa   Valor Suplementado
 
-Valor Suplementado
-
-20.000,00
-R$ 20.000,00
-
-Art. 6º - O crédito aberto de acordo com o art 5º, será compensado através do produto da transferência de dotações orçamentárias, sob a seguinte
-classificação econômica e programática:
-CLASSIFICAÇÃO INSTITUCIONAL
-
-CLASSIFICAÇÃO FUNCIONAL PROGRAMÁTICA
-
-Órgão
-
-Código
-
-Unidade
+Recurso Reduzido
 
 010 - CONTROLADORI
+
 02 - GABINETE DO
-GERAL DO MUNICÍPIO 0004.0122.0103.2031
+
+GERAL DO MUNICÍPIO 0004.0122.0103.2031 Ouvidoria Geral 33390390000000000000 15000001 177 10.000,00
+
 PREFEITO
-010 - CONTROLADORI
-02 - GABINETE DO
-GERAL DO MUNICÍPIO 0004.0122.0103.2035
-PREFEITO
-TOTAL DOS CRÉDITOS
-
-Projeto/Atividade
-
-Elemento de Despesa
-
-Fonte
-Recurso
-
-de Código
-Reduzido
-
-Ouvidoria Geral
-
-33390390000000000000
-
-15000001
-
-177
-
-10.000,00
-
-15000001
-
-184
-
-10.000,00
 
 Coordenadoria de Captação
-de Recursos e Acervos de
-33390390000000000000
-Projetos Elegíveis
 
-Valor Suplementado
+010 - CONTROLADORI
 
-R$ 20.000,00
+02 - GABINETE DO   de Recursos e Acervos de
 
-Art. 7º - Fica autorizado no orçamento vigente a transferência de dotações orçamentárias no valor global de R$ 600.000,00 (SEISCENTOS MIL
-REAIS), para créditos orçamentários de um mesmo programa de governo, sob a seguinte classificação econômica e programática:
-CLASSIFICAÇÃO INSTITUCIONAL
+GERAL DO MUNICÍPIO 0004.0122.0103.2035   33390390000000000000 15000001 184 10.000,00
 
-CLASSIFICAÇÃO FUNCIONAL PROGRAMÁTICA
+PREFEITO   Projetos Elegíveis
 
-Órgão
+TOTAL DOS CRÉDITOS   R$ 20.000,00
 
-Código
+Art. 7º - Fica autorizado no orçamento vigente a transferência de dotações orçamentárias no valor global de R$ 600.000,00 (SEISCENTOS MIL REAIS), para créditos orçamentários de um mesmo programa de governo, sob a seguinte classificação econômica e programática:
 
-Unidade
+CLASSIFICAÇÃO INSTITUCIONAL   CLASSIFICAÇÃO FUNCIONAL PROGRAMÁTICA
+
+Fonte de Código
+
+Órgão   Unidade Código   Projeto/Atividade Elemento de Despesa   Valor Suplementado
+
+Recurso Reduzido
 
 10 - SEC MUNIC DE
-INFRAESTRUTUR
-E 004
-SERVIÇOS
-0015.0451.0233.2147
+
+INFRAESTRUTUR E 004 - SERVIÇOS 0015.0451.0233.2147 Manutenção Viária 33390390000000000000 15000001 1526 600.000,00
+
 SERVIÇOS PÚBLICOS PÚBLICOS
-TOTAL DOS CRÉDITOS SUPLEMENTARES
 
-Projeto/Atividade
+TOTAL DOS CRÉDITOS SUPLEMENTARES   R$ 600.000,00
 
-Elemento de Despesa
+Art. 8º - O crédito aberto de acordo com o art 7º, será compensado através do produto da transferência de dotações orçamentárias, sob a seguinte classificação econômica e programática:
 
-Fonte
-Recurso
+CLASSIFICAÇÃO INSTITUCIONAL   CLASSIFICAÇÃO FUNCIONAL PROGRAMÁTICA
 
-de Código
-Reduzido
+Fonte de Código
 
-Manutenção Viária
+Órgão   Unidade Código   Projeto/Atividade Elemento de Despesa   Valor Suplementado
 
-33390390000000000000
-
-15000001
-
-1526
-
-Valor Suplementado
-
-600.000,00
-R$ 600.000,00
-
-Art. 8º - O crédito aberto de acordo com o art 7º, será compensado através do produto da transferência de dotações orçamentárias, sob a seguinte
-classificação econômica e programática:
-CLASSIFICAÇÃO INSTITUCIONAL
-
-CLASSIFICAÇÃO FUNCIONAL PROGRAMÁTICA
-
-Órgão
-
-Código
-
-Unidade
+Recurso Reduzido
 
 10 - SEC MUNIC DE
-INFRAESTRUTUR
-E 004 - SERVIÇOS
-0015.0451.0233.2147
-SERVIÇOS PÚBLICOS
-PÚBLICOS
+
+INFRAESTRUTUR E 004 - SERVIÇOS 0015.0451.0233.2147 Manutenção Viária 33390360000000000000 15000001 1525 100.000,00
+
+SERVIÇOS PÚBLICOS PÚBLICOS
+
 10 - SEC MUNIC DE
-INFRAESTRUTUR
-E 004 - SERVIÇOS
-0015.0451.0233.2147
-SERVIÇOS PÚBLICOS
-PÚBLICOS
-TOTAL DOS CRÉDITOS
 
-Projeto/Atividade
+INFRAESTRUTUR E 004 - SERVIÇOS 0015.0451.0233.2147 Manutenção Viária 33393390000000000000 15000001 1529 500.000,00
 
-Elemento de Despesa
+SERVIÇOS PÚBLICOS PÚBLICOS
 
-Fonte
-Recurso
+TOTAL DOS CRÉDITOS   R$ 600.000,00
 
-de Código
-Reduzido
+Art. 9º - Fica autorizado no orçamento vigente a transferência de dotações orçamentárias no valor global de R$ 4.125,00 (QUATRO MIL E CENTO E VINTE E CINCO REAIS), para créditos orçamentários de um mesmo programa de governo, sob a seguinte classificação econômica e programática:
 
-Manutenção Viária
+CLASSIFICAÇÃO INSTITUCIONAL   CLASSIFICAÇÃO FUNCIONAL PROGRAMÁTICA
 
-33390360000000000000
+Fonte de Código
 
-15000001
+Órgão   Unidade Código   Projeto/Atividade Elemento de Despesa   Valor Suplementado
 
-1525
+Recurso Reduzido
 
-100.000,00
+007 - FUNDO
 
-Manutenção Viária
+02 - GABINETE DO   Fundo Municipal da Defesa
 
-33393390000000000000
+MUNICIPAL DA
 
-15000001
+PREFEITO   0004.0122.0103.2040 Civil   33390390000000000000 15000001 86 4.125,00
 
-1529
-
-500.000,00
-
-Valor Suplementado
-
-R$ 600.000,00
-
-Art. 9º - Fica autorizado no orçamento vigente a transferência de dotações orçamentárias no valor global de R$ 4.125,00 (QUATRO MIL E CENTO
-E VINTE E CINCO REAIS), para créditos orçamentários de um mesmo programa de governo, sob a seguinte classificação econômica e
-programática:
-
-www.diariomunicipal.com.br/famurs
-
-266
-
-Rio Grande do Sul , 25 de Fevereiro de 2026 • Diário Oficial dos Municípios do Estado do Rio Grande do Sul •
-CLASSIFICAÇÃO INSTITUCIONAL
-
-CLASSIFICAÇÃO FUNCIONAL PROGRAMÁTICA
-
-Órgão
-
-Código
-
-Unidade
-
-007
-FUNDO
-02 - GABINETE DO
-MUNICIPAL
-DA
-PREFEITO
-0004.0122.0103.2040
 DEFESA CIVIL
-TOTAL DOS CRÉDITOS SUPLEMENTARES
 
-Projeto/Atividade
+TOTAL DOS CRÉDITOS SUPLEMENTARES   R$ 4.125,00
 
-Elemento de Despesa
+Art. 10º - O crédito aberto de acordo com o art 9º, será compensado através do produto da transferência de dotações orçamentárias, sob a seguinte classificação econômica e programática:
 
-Fundo Municipal da Defesa
-Civil
-33390390000000000000
+CLASSIFICAÇÃO INSTITUCIONAL   CLASSIFICAÇÃO FUNCIONAL PROGRAMÁTICA
 
-Fonte
-Recurso
+Fonte de Código
 
-ANO XVIII | Nº 4275
+Órgão   Unidade Código   Projeto/Atividade Elemento de Despesa   Valor Suplementado
 
-de Código
-Reduzido
+Recurso Reduzido
 
-15000001
+007 - FUNDO
 
-86
+02 - GABINETE DO   Fundo Municipal da Defesa
 
-Valor Suplementado
+MUNICIPAL DA
 
-4.125,00
-R$ 4.125,00
+PREFEITO   0004.0122.0103.2040 Civil   33393390000000000000 15000001 87 4.125,00
 
-Art. 10º - O crédito aberto de acordo com o art 9º, será compensado através do produto da transferência de dotações orçamentárias, sob a seguinte
-classificação econômica e programática:
-CLASSIFICAÇÃO INSTITUCIONAL
-
-CLASSIFICAÇÃO FUNCIONAL PROGRAMÁTICA
-
-Órgão
-
-Código
-
-Unidade
-
-007
-FUNDO
-02 - GABINETE DO
-MUNICIPAL
-DA
-PREFEITO
-0004.0122.0103.2040
 DEFESA CIVIL
-TOTAL DOS CRÉDITOS
 
-Projeto/Atividade
+TOTAL DOS CRÉDITOS   R$ 4.125,00
 
-Elemento de Despesa
+Art. 11º - Fica autorizado no orçamento vigente a transferência de dotações orçamentárias no valor global de R$ 138.550,2 (CENTO E TRINTA E OITO MIL, QUINHENTOS E CINQUENTA REAIS E VINTE CENTAVOS), para créditos orçamentários de um mesmo programa de governo, sob a seguinte classificação econômica e programática:
 
-Fundo Municipal da Defesa
-Civil
-33393390000000000000
+CLASSIFICAÇÃO INSTITUCIONAL   CLASSIFICAÇÃO FUNCIONAL PROGRAMÁTICA
 
-Fonte
-Recurso
+Fonte de Código
 
-de Código
-Reduzido
+Órgão   Unidade Código   Projeto/Atividade Elemento de Despesa   Valor Suplementado
 
-15000001
+Recurso Reduzido
 
-87
+007 - FUNDO
 
-Valor Suplementado
+02 - GABINETE DO   Fundo Municipal da Defesa
 
-4.125,00
-R$ 4.125,00
+MUNICIPAL DA
 
-Art. 11º - Fica autorizado no orçamento vigente a transferência de dotações orçamentárias no valor global de R$ 138.550,2 (CENTO E TRINTA E
-OITO MIL, QUINHENTOS E CINQUENTA REAIS E VINTE
-CENTAVOS), para créditos orçamentários de um mesmo programa de governo, sob a seguinte classificação econômica e programática:
-CLASSIFICAÇÃO INSTITUCIONAL
+PREFEITO   0004.0122.0103.2040 Civil   33390370000000000000 15000001 85 138.550,20
 
-CLASSIFICAÇÃO FUNCIONAL PROGRAMÁTICA
-
-Órgão
-
-Código
-
-Unidade
-
-007
-FUNDO
-02 - GABINETE DO
-MUNICIPAL
-DA
-PREFEITO
-0004.0122.0103.2040
 DEFESA CIVIL
-TOTAL DOS CRÉDITOS
 
-Projeto/Atividade
+TOTAL DOS CRÉDITOS   R$ 138.550,20
 
-Elemento de Despesa
+Art. 12º - O crédito aberto de acordo com o art 11º, será compensado através do produto da transferência de dotações orçamentárias, sob a seguinte classificação econômica e programática:
 
-Fundo Municipal da Defesa
-Civil
-33390370000000000000
+CLASSIFICAÇÃO INSTITUCIONAL   CLASSIFICAÇÃO FUNCIONAL PROGRAMÁTICA
 
-Fonte
-Recurso
+Fonte de Código
 
-de Código
-Reduzido
+Órgão   Unidade Código   Projeto/Atividade Elemento de Despesa   Valor Suplementado
 
-15000001
+Recurso Reduzido
 
-85
+007 - FUNDO
 
-Valor Suplementado
+02 - GABINETE DO   Fundo Municipal da Defesa
 
-138.550,20
-R$ 138.550,20
+MUNICIPAL DA
 
-Art. 12º - O crédito aberto de acordo com o art 11º, será compensado através do produto da transferência de dotações orçamentárias, sob a seguinte
-classificação econômica e programática:
-CLASSIFICAÇÃO INSTITUCIONAL
+PREFEITO   0004.0122.0103.2040 Civil   33393390000000000000 15000001 87 138.550,20
 
-CLASSIFICAÇÃO FUNCIONAL PROGRAMÁTICA
-
-Órgão
-
-Código
-
-Unidade
-
-007
-FUNDO
-02 - GABINETE DO
-MUNICIPAL
-DA
-PREFEITO
-0004.0122.0103.2040
 DEFESA CIVIL
-TOTAL DOS CRÉDITOS
 
-Projeto/Atividade
+TOTAL DOS CRÉDITOS   R$ 138.550,20
 
-Elemento de Despesa
+Art. 13º - Este Decreto entra em vigor na data de sua publicação. Gabinete do Prefeito Municipal de Guaíba, 25 de Fevereiro de 2026. MARCELO MARANATA SOARES REINALDO Prefeito Municipal
 
-Fundo Municipal da Defesa
-Civil
-33393390000000000000
+RAFAEL DE AVILA TEIXEIRA Secretário de Administração CPF: 018.065.400-45
 
-Fonte
-Recurso
-
-de Código
-Reduzido
-
-15000001
-
-87
-
-Valor Suplementado
-
-138.550,20
-R$ 138.550,20
-
-Art. 13º - Este Decreto entra em vigor na data de sua publicação.
-Gabinete do Prefeito Municipal de Guaíba, 25 de Fevereiro de 2026.
-MARCELO MARANATA SOARES REINALDO
-Prefeito Municipal
-RAFAEL DE AVILA TEIXEIRA
-Secretário de Administração CPF: 018.065.400-45
-Publicado por:
-Lauren Oliveira Bastos
+Publicado por: Lauren Oliveira Bastos

@@ -5,2742 +5,1836 @@ municipio: "FLORESTA"
 tipo: "Decreto"
 numero: "05"
 data: 2026-01-23
+ementa: "Homologa o resultado da seleção e enquadramento dos grupos familiares aptos à regularização fundiária e contempladas com as obras de melhoria habitacional no âmbito do Programa de Regularização Fundiária e Melhoria Habitacional do Ministério das Cidades."
 ano: "2026"
-revogada: false
+revogada: null
 versao_texto: "publicação original"
+extrator: "geometria-colunas-v3"
+sha256_pdf: "ed1112274d00214b2e6fbad812310a0ab17c6b4d45744ad3d88f3ed0d358b0a3"
 publicacao: "Diário Oficial de 04/02/2026"
 data_publicacao: 2026-02-04
 codigo_identificador: "FEB77D28"
 fonte: "https://www-storage.voxtecnologia.com.br/?m=sigpub.publicacao&f=365&i=publicado_115741_2026-02-03_12756cc945b2550732f037a4116c4e43.pdf"
-baixado_em: 2026-10-15
+baixado_em: 2026-12-23
 ---
 # DECRETO Nº 05, DE 23 DE JANEIRO DE 2026
 
 DECRETO Nº 05, DE 23 DE JANEIRO DE 2026
-DECRETO Nº 05, DE 23 DE JANEIRO DE 2026
-Homologa o resultado da seleção e enquadramento dos grupos familiares aptos à regularização fundiária e contempladas com as
-obras de melhoria habitacional no âmbito do Programa de Regularização Fundiária e Melhoria Habitacional do Ministério das
-Cidades.
-A Prefeita do Município de Floresta, Estado de Pernambuco, no uso das atribuições que lhe são conferidas pela Lei Orgânica do Município de
-Floresta/PE, e com fundamento nos Artigos 6º e 182 da Constituição Federal;
-CONSIDERANDO os termos da legislação do PMCMV, que dispõe sobre os parâmetros e o processo de seleção dos beneficiários do Programa de
-Regularização Fundiária e Melhoria Habitacional, integrante do Programa Minha Casa Minha Vida, na forma disposta na Lei nº 14.620, de 13 de
-julho de 2023 e da Instrução Normativa nº 2, de 21/01/21, Instrução Normativa Nº 32 de 08/08/2023 e Instrução Normativa Nº 23 de 25/10/2024 e
-suas alterações;
-CONSIDERANDO que o ANEXO VI da Instrução Normativa Nº 02 de 21/01/2021 estabelece os procedimentos e disposições que regulamentam a
-seleção de famílias e domicílios a serem contempladas com obras de melhoria habitacional;
+
+DECRETO Nº 05, DE 23 DE JANEIRO DE 2026 Homologa o resultado da seleção e enquadramento dos grupos familiares aptos à regularização fundiária e contempladas com as obras de melhoria habitacional no âmbito do Programa de Regularização Fundiária e Melhoria Habitacional do Ministério das Cidades.
+
+A Prefeita do Município de Floresta, Estado de Pernambuco, no uso das atribuições que lhe são conferidas pela Lei Orgânica do Município de Floresta/PE, e com fundamento nos Artigos 6º e 182 da Constituição Federal;
+
+CONSIDERANDO os termos da legislação do PMCMV, que dispõe sobre os parâmetros e o processo de seleção dos beneficiários do Programa de Regularização Fundiária e Melhoria Habitacional, integrante do Programa Minha Casa Minha Vida, na forma disposta na Lei nº 14.620, de 13 de julho de 2023 e da Instrução Normativa nº 2, de 21/01/21, Instrução Normativa Nº 32 de 08/08/2023 e Instrução Normativa Nº 23 de 25/10/2024 e suas alterações;
+
+CONSIDERANDO que o ANEXO VI da Instrução Normativa Nº 02 de 21/01/2021 estabelece os procedimentos e disposições que regulamentam a seleção de famílias e domicílios a serem contempladas com obras de melhoria habitacional;
+
 CONSIDERANDO que:
-A seleção das famílias e domicílios a serem contempladas com obras de melhoria habitacional será realizada pelo município ou Distrito Federal, com
-base no Cadastro Físico e Social apresentado pelo Agente Promotor, incluindo a priorização do tipo de obras e serviços a serem executados.
-Deverão ser selecionados 20% (vinte por cento) do total de domicílios existentes na área objeto de intervenção, para realização de obras de melhoria
-habitacional, acrescidos de mais 30% (trinta por cento) a título de suplência.
-Os percentuais exigidos poderão ser reduzidos caso, a partir do cadastro, não se identifiquem na área famílias e domicílios que se enquadrem nos
-critérios de elegibilidade para benefício com melhoria habitacional.
-Será contemplado com melhoria habitacional somente 1 (um) domicílio por família.
+
+A seleção das famílias e domicílios a serem contempladas com obras de melhoria habitacional será realizada pelo município ou Distrito Federal, com base no Cadastro Físico e Social apresentado pelo Agente Promotor, incluindo a priorização do tipo de obras e serviços a serem executados.
+
+Deverão ser selecionados 20% (vinte por cento) do total de domicílios existentes na área objeto de intervenção, para realização de obras de melhoria habitacional, acrescidos de mais 30% (trinta por cento) a título de suplência.
+
+Os percentuais exigidos poderão ser reduzidos caso, a partir do cadastro, não se identifiquem na área famílias e domicílios que se enquadrem nos critérios de elegibilidade para benefício com melhoria habitacional. Será contemplado com melhoria habitacional somente 1 (um) domicílio por família.
+
 CONSIDERANDO que são critérios de Elegibilidade:
+
 a) possuir renda familiar bruta mensal de até R$ 2.000,00 (dois mil reais);
+
 b) possuir titular maior de 18 (dezoito) anos ou emancipado(a);
+
 c) ser possuidora ou detentora do imóvel residencial na área objeto da proposta de contratação;
+
 d) não ser possuidora de outro imóvel;
+
 e) ter aderido ao contrato de regularização fundiária com assunção do financiamento.
-f) não ser titular de contrato de financiamento obtido com recursos do FGTS ou em condições equivalentes as do SFH, em qualquer parte do País; e
-(Incluído pela IN nº 47, de 2022)
-g) não ter recebido, nos últimos 10 (dez) anos, benefícios similares oriundos de subvenções econômicas concedidas com recursos orçamentários da
-União, do FAR, do FDS ou de descontos habitacionais concedidos com recursos do FGTS, excetuadas as subvenções ou os descontos destinados à
-aquisição de material de construção ou o Crédito Instalação, disponibilizados pelo Instituto Nacional de Colonização e Reforma Agrária (INCRA),
-na forma prevista em regulamento. (Incluído pela IN nº 47, de 2022)
+
+f) não ser titular de contrato de financiamento obtido com recursos do FGTS ou em condições equivalentes as do SFH, em qualquer parte do País; e (Incluído pela IN nº 47, de 2022)
+
+g) não ter recebido, nos últimos 10 (dez) anos, benefícios similares oriundos de subvenções econômicas concedidas com recursos orçamentários da União, do FAR, do FDS ou de descontos habitacionais concedidos com recursos do FGTS, excetuadas as subvenções ou os descontos destinados à aquisição de material de construção ou o Crédito Instalação, disponibilizados pelo Instituto Nacional de Colonização e Reforma Agrária (INCRA), na forma prevista em regulamento. (Incluído pela IN nº 47, de 2022)
+
 CONSIDERANDO o domicílio a ser beneficiado com obras de melhoria habitacional deverá:
+
 a) possuir estrutura estável;
+
 b) possuir paredes em alvenaria, com ou sem revestimento, madeira aparelhada ou
+
 taipa revestida;
+
 c) não necessitar de reconstrução ou total substituição, como aqueles em situação de risco ou extrema precariedade; e
+
 d) atender a pelo menos um dos critérios de inadequação habitacional previstos nos critérios de priorização.
-CONSIDERANDO que atendidos os critérios de elegibilidade, as famílias e correspondentes domicílios que serão contempladas com obras de
-melhoria habitacional serão selecionados pelo município, com base nos seguintes critérios de priorização:
+
+CONSIDERANDO que atendidos os critérios de elegibilidade, as famílias e correspondentes domicílios que serão contempladas com obras de melhoria habitacional serão selecionados pelo município, com base nos seguintes critérios de priorização:
+
 a) tenham a mulher como responsável pela unidade familiar;
-b) façam parte pessoas com deficiência, conforme a Lei nº 13.146, de 6 de julho de 2015, que habitem de forma permanente a unidade objeto da
-proposta de financiamento;
-c) façam parte idosos, conforme a Lei nº 10.741, de 1º de outubro de 2003, que habitem de forma permanente a unidade objeto da proposta de
-financiamento;
-d) façam parte crianças (até 12 anos) conforme a Lei nº 8.069, de 13 de julho de 1990, que habitem de forma permanente a unidade objeto da
-proposta de financiamento;
-e) façam parte adolescentes (entre 12 e 18 anos), conforme a Lei nº 8.069, de 13 de julho de 1990, que habitem de forma permanente a unidade
-objeto da proposta de financiamento;
-f) sejam beneficiárias do Programa Bolsa Família (PBF) ou de programa de transferência de renda que o venha a substituir, comprovado por meio de
-verificação da folha de pagamento do Programa;
+
+b) façam parte pessoas com deficiência, conforme a Lei nº 13.146, de 6 de julho de 2015, que habitem de forma permanente a unidade objeto da proposta de financiamento;
+
+c) façam parte idosos, conforme a Lei nº 10.741, de 1º de outubro de 2003, que habitem de forma permanente a unidade objeto da proposta de financiamento;
+
+d) façam parte crianças (até 12 anos) conforme a Lei nº 8.069, de 13 de julho de 1990, que habitem de forma permanente a unidade objeto da proposta de financiamento;
+
+e) façam parte adolescentes (entre 12 e 18 anos), conforme a Lei nº 8.069, de 13 de julho de 1990, que habitem de forma permanente a unidade objeto da proposta de financiamento;
+
+f) sejam beneficiárias do Programa Bolsa Família (PBF) ou de programa de transferência de renda que o venha a substituir, comprovado por meio de verificação da folha de pagamento do Programa;
+
 g) sejam beneficiárias do Benefício de Prestação Continuada (BPC), comprovado por meio de verificação da folha de pagamento do BPC.
-CONSIDERANDO que serão considerados como critérios de desempate domicílio com maior número de residentes e domicílios que se enquadrem
-nas situações descritas nas alíneas
+
+CONSIDERANDO que serão considerados como critérios de desempate domicílio com maior número de residentes e domicílios que se enquadrem nas situações descritas nas alíneas
+
 a) apresentem mais de 3 (três) integrantes do grupo familiar por dormitório;
-www.diariomunicipal.com.br/amupe
-
-207
-
-Pernambuco , 04 de Fevereiro de 2026 • Diário Oficial dos Municípios do Estado de Pernambuco •
-
-ANO XVII | Nº 4027
 
 b) não possuam banheiro ou sanitário de uso exclusivo do grupo familiar;
-c) apresentem inadequação da cobertura, assim consideradas as coberturas de zinco, palha, sapê, madeira aproveitada ou outro material que não seja
-telha, laje de concreto ou madeira aparelhada;
+
+c) apresentem inadequação da cobertura, assim consideradas as coberturas de zinco, palha, sapê, madeira aproveitada ou outro material que não seja telha, laje de concreto ou madeira aparelhada;
+
 d) não possuam solução adequada de esgotamento sanitário;
+
 e) apresentem piso inadequado;
+
 f) apresentem instalações elétricas precárias ou incompletas;
+
 g) apresentem instalações hidrossanitárias precárias ou incompletas.
-Art. 1º Fica homologado o resultado da seleção das famílias e domicílios a serem contemplados com as obras de melhoria habitacional, incluindo a
-definição dos tipos de obras e serviços a serem realizados, nos termos do ANEXO I.
+
+Art. 1º Fica homologado o resultado da seleção das famílias e domicílios a serem contemplados com as obras de melhoria habitacional, incluindo a definição dos tipos de obras e serviços a serem realizados, nos termos do ANEXO I.
+
 Art. 2º Este Decreto entra em vigor na data de sua publicação.
+
 Registra-se. Publica-se. Cumpra-se.
+
 Floresta/PE, em 23 de janeiro de 2026.
+
 ROSANGELA DE MOURA MANIÇOBA NOVAES FERRAZ
+
 Prefeita
+
 ANEXO I
+
 RELAÇÃO DAS FAMÍLIAS CONTEMPLADAS COM MELHORIAS HABITACIONAIS
-Núcleo
-Nome
-Centro 2, Caetano e Pedras de
-LUZIDALVA DO NASCIMENTO SILVA
-Josina
-Centro 2, Caetano e Pedras de
-LUZIDALVA DO NASCIMENTO SILVA
-Josina
-Centro 2, Caetano e Pedras de
-HENRIQUE DE SOUZA SILVA
-Josina
-Centro 2, Caetano e Pedras de
-HENRIQUE DE SOUZA SILVA
-Josina
-Centro 2, Caetano e Pedras de
-HENRIQUE DE SOUZA SILVA
-Josina
-Centro 2, Caetano e Pedras de
-IARA LILA MARTINS AMARAL
-Josina
-Centro 2, Caetano e Pedras de
-MARIA DE LOURDES DOS SANTOS E SILVA
-Josina
-Centro 2, Caetano e Pedras de
-MARIA DE LOURDES DOS SANTOS E SILVA
-Josina
-Centro 2, Caetano e Pedras de
-MARIA DOS ANJOS DA SILVA SOUZA ALVES DINIZ
-Josina
-Centro 2, Caetano e Pedras de
-MARIA DOS ANJOS DA SILVA SOUZA ALVES DINIZ
-Josina
-Centro 2, Caetano e Pedras de
-MARIA DOS ANJOS DA SILVA SOUZA ALVES DINIZ
-Josina
-Centro 2, Caetano e Pedras de
-MARIA ANGELICA DE SOUZA
-Josina
-Centro 2, Caetano e Pedras de
-MARIA ANGELICA DE SOUZA
-Josina
-Centro 2, Caetano e Pedras de
-MARIA ANGELICA DE SOUZA
-Josina
-Centro 2, Caetano e Pedras de
-GESSICA LOPES DA SILVA
-Josina
-Centro 2, Caetano e Pedras de
-GESSICA LOPES DA SILVA
-Josina
-Centro 2, Caetano e Pedras de
-ALFREDA GALDINA DE SA
-Josina
-Centro 2, Caetano e Pedras de
-MARIA BERNADETE CRUZ DE SOUZA
-Josina
-Centro 2, Caetano e Pedras de
-MARIA BERNADETE CRUZ DE SOUZA
-Josina
-Centro 2, Caetano e Pedras de
-MARLEIDE MARIA NUNES
-Josina
-Centro 2, Caetano e Pedras de
-MARIA DO CARMO MENEZES NUNES
-Josina
-Centro 2, Caetano e Pedras de
-MARIA DO CARMO MENEZES NUNES
-Josina
-Centro 2, Caetano e Pedras de
-MARIA ROSANGELA SANTOS
-Josina
-Centro 2, Caetano e Pedras de
-MARIA ROSANGELA SANTOS
-Josina
-Centro 2, Caetano e Pedras de
-NILTON JORGE DOS SANTOS
-Josina
-Centro 2, Caetano e Pedras de
-NILTON JORGE DOS SANTOS
-Josina
-Centro 2, Caetano e Pedras de
-WELLINGTON CORREA DOS SANTOS
-Josina
-Centro 2, Caetano e Pedras de
-WELLINGTON CORREA DOS SANTOS
-Josina
-Centro 2, Caetano e Pedras de
-WELLINGTON CORREA DOS SANTOS
-Josina
-Centro 2, Caetano e Pedras de
-RITA DE CASSIA SILVA LEITE
-Josina
-Centro 2, Caetano e Pedras de
-RITA DE CASSIA SILVA LEITE
-Josina
-Centro 2, Caetano e Pedras de
-RITA DE CASSIA SILVA LEITE
-Josina
-Centro 2, Caetano e Pedras de
-MARIA APARECIDA DA SILVA
-Josina
-Centro 2, Caetano e Pedras de
-MARIA APARECIDA DA SILVA
-Josina
-
-TIPO
-
-SERVIÇO
-
-QUANT.
-
-TP 04
-
-KIT RETIRADA/COLOCAÇÃO DE PORTA
-
-2
-
-TC 10
-
-KIT REFORMA DE BANHEIRO
-
-2
-
-TP 08
-
-KIT PINTURA INTERNA CÔMODO
-
-10
-
-TP 04
-
-KIT RETIRADA/COLOCAÇÃO DE PORTA
-
-1
-
-TC 10
-
-KIT REFORMA DE BANHEIRO
-
-2
-
-TC 06
-
-KIT NOVO CÔMODO ISOLADO ADAPTÁVEL
-
-1
-
-TP 04
-
-KIT RETIRADA/COLOCAÇÃO DE PORTA
-
-3
-
-TC 12
-
-KIT REVESTIMENTO E PINTURA EXTERNA CASA
-
-1
-
-TP 04
-
-KIT RETIRADA/COLOCAÇÃO DE PORTA
-
-1
-
-TP 07
-
-KIT REVESTIMENTO E PINTURA INTERNA CÔMODO
-
-5
-
-TC 10
-
-KIT REFORMA DE BANHEIRO
-
-1
-
-TC 10
-
-KIT REFORMA DE BANHEIRO
-
-1
-
-TP 04
-
-KIT RETIRADA/COLOCAÇÃO DE PORTA
-
-3
-
-TP 08
-
-KIT PINTURA INTERNA CÔMODO
-
-7
-
-TC 09
-
-KIT NOVO BANHEIRO CONTIGUO ADAPTÁVEL
-
-1
-
-TP 07
-
-KIT REVESTIMENTO E PINTURA INTERNA CÔMODO
-
-1
-
-TC 07
-
-KIT NOVO CÔMODO CONTIGUO ADAPTÁVEL
-
-1
-
-TC 09
-
-KIT NOVO BANHEIRO CONTIGUO ADAPTÁVEL
-
-1
-
-TC 13
-
-KIT PINTURA EXTERNA CASA
-
-1
-
-TC 07
-
-KIT NOVO CÔMODO CONTIGUO ADAPTÁVEL
-
-1
-
-TP 08
-
-KIT PINTURA INTERNA CÔMODO
-
-5
-
-TC 09
-
-KIT NOVO BANHEIRO CONTIGUO ADAPTÁVEL
-
-1
-
-TP 04
-
-KIT RETIRADA/COLOCAÇÃO DE PORTA
-
-2
-
-TC 09
-
-KIT NOVO BANHEIRO CONTIGUO ADAPTÁVEL
-
-1
-
-TP 08
-
-KIT PINTURA INTERNA CÔMODO
-
-3
-
-TC 08
-
-KIT NOVO BANHEIRO ISOLADO ADAPTÁVEL
-
-1
-
-TP 06
-
-KIT CONTRAPISO E REVESTIMENTO CERÂMICO PISO CÔMODO
-
-5
-
-TP 04
-
-KIT RETIRADA/COLOCAÇÃO DE PORTA
-
-2
-
-TC 12
-
-KIT REVESTIMENTO E PINTURA EXTERNA CASA
-
-1
-
-TP 08
-
-KIT PINTURA INTERNA CÔMODO
-
-6
-
-TC 12
-
-KIT REVESTIMENTO E PINTURA EXTERNA CASA
-
-1
-
-TP 06
-
-KIT CONTRAPISO E REVESTIMENTO CERÂMICO PISO CÔMODO
-
-6
-
-TP 08
-
-KIT PINTURA INTERNA CÔMODO
-
-5
-
-TC 09
-
-KIT NOVO BANHEIRO CONTIGUO ADAPTÁVEL
-
-1
-
-www.diariomunicipal.com.br/amupe
-
-208
-
-Pernambuco , 04 de Fevereiro de 2026 • Diário Oficial dos Municípios do Estado de Pernambuco •
-Centro 2, Caetano e Pedras de
-ANETE HELENA DA SILVA LIMA
-Josina
-Centro 2, Caetano e Pedras de
-ANETE HELENA DA SILVA LIMA
-Josina
-Centro 2, Caetano e Pedras de
-IRLA JAMILE DE LIMA SOUZA
-Josina
-Centro 2, Caetano e Pedras de
-ILANE MANGERITA DE LIMA
-Josina
-Centro 2, Caetano e Pedras de
-JOANA DARC DA SILVA
-Josina
-Centro 2, Caetano e Pedras de
-JOELMA DA SILVA
-Josina
-Centro 2, Caetano e Pedras de
-JOSE BENIGNO DINIZ
-Josina
-Centro 2, Caetano e Pedras de
-JOSE BENIGNO DINIZ
-Josina
-Centro 2, Caetano e Pedras de
-LUCIA DE FATIMA GOMES BARROS
-Josina
-Centro 2, Caetano e Pedras de
-LUCIA DE FATIMA GOMES BARROS
-Josina
-Centro 2, Caetano e Pedras de
-LUCIA DE FATIMA GOMES BARROS
-Josina
-Centro 2, Caetano e Pedras de
-LUCIA DE FATIMA GOMES BARROS
-Josina
-Centro 2, Caetano e Pedras de
-LUIZ ADEOSIO GOMES
-Josina
-Centro 2, Caetano e Pedras de
-THAIANE MIRELLE DE SA SILVA
-Josina
-Centro 2, Caetano e Pedras de
-MARIA JOSE DA CONCEICAO SILVA SOUZA
-Josina
-Centro 2, Caetano e Pedras de
-MARIA JOSE DA CONCEICAO SILVA SOUZA
-Josina
-Centro 2, Caetano e Pedras de
-MARIA BEATRIZ NUNES DE SOUZA
-Josina
-Centro 2, Caetano e Pedras de
-MARIA BEATRIZ NUNES DE SOUZA
-Josina
-Centro 2, Caetano e Pedras de
-MARIA BEATRIZ NUNES DE SOUZA
-Josina
-Centro 2, Caetano e Pedras de
-LUCIENE EMILIA GONZAGA SANTOS
-Josina
-Centro 2, Caetano e Pedras de
-LUCIENE EMILIA GONZAGA SANTOS
-Josina
-Centro 2, Caetano e Pedras de
-ANA UMBELINA DE SA SOUZA
-Josina
-Centro 2, Caetano e Pedras de
-DALVACI DA SILVA
-Josina
-Centro 2, Caetano e Pedras de
-DALVACI DA SILVA
-Josina
-Centro 2, Caetano e Pedras de
-DANILA MARIA DA SILVA
-Josina
-Centro 2, Caetano e Pedras de
-EDITE ADELIA CLEMENTINO
-Josina
-Centro 2, Caetano e Pedras de
-EDITE ADELIA CLEMENTINO
-Josina
-Centro 2, Caetano e Pedras de
-EDITE ADELIA CLEMENTINO
-Josina
-Centro 2, Caetano e Pedras de
-OZIANE NOGUEIRA DE SOUZA
-Josina
-Centro 2, Caetano e Pedras de
-OZIANE NOGUEIRA DE SOUZA
-Josina
-Centro 2, Caetano e Pedras de
-GILSONIA RODRIGUES DA SILVA
-Josina
-Centro 2, Caetano e Pedras de
-GILSONIA RODRIGUES DA SILVA
-Josina
-Centro 2, Caetano e Pedras de
-GILSONIA RODRIGUES DA SILVA
-Josina
-Centro 2, Caetano e Pedras de
-ADAUBERIO ALVES CABRAL
-Josina
-Centro 2, Caetano e Pedras de
-ADAUBERIO ALVES CABRAL
-Josina
-Centro 2, Caetano e Pedras de
-LUCIENE MARIA DO NASCIMENTO BARROS
-Josina
-Centro 2, Caetano e Pedras de
-LUCIENE MARIA DO NASCIMENTO BARROS
-Josina
-Centro 2, Caetano e Pedras de
-GILVANI MARIA PEREIRA DE SOUZA SILVA
-Josina
-Centro 2, Caetano e Pedras de
-GILVANI MARIA PEREIRA DE SOUZA SILVA
-Josina
-Centro 2, Caetano e Pedras de
-MARIA ALIPIA DA CONCEICAO NASCIMENTO
-Josina
-Centro 2, Caetano e Pedras de
-ADENILDO MARQUES NOGUEIRA
-Josina
-Centro 2, Caetano e Pedras de
-ADENILDO MARQUES NOGUEIRA
-Josina
-Centro 2, Caetano e Pedras de
-AVANI ALVES FEITOSA SILVA
-Josina
-Centro 2, Caetano e Pedras de
-AVANI ALVES FEITOSA SILVA
-Josina
-Centro 2, Caetano e Pedras de
-EDNA MARIA SOBRAL ALVES DE LEMOS
-Josina
-Centro 2, Caetano e Pedras de
-EDNA MARIA SOBRAL ALVES DE LEMOS
-Josina
-Centro 2, Caetano e Pedras de
-EDNEIDE DA SILVA OLIVEIRA
-Josina
-Centro 2, Caetano e Pedras de
-EDNEIDE DA SILVA OLIVEIRA
-Josina
-Centro 2, Caetano e Pedras de
-EDNEIDE DA SILVA OLIVEIRA
-Josina
-Centro 2, Caetano e Pedras de CICERA INDIARA DE LIMA SILVA
-
-ANO XVII | Nº 4027
-
-TC 09
-
-KIT NOVO BANHEIRO CONTIGUO ADAPTÁVEL
-
-1
-
-TC 13
-
-KIT PINTURA EXTERNA CASA
-
-1
-
-TC 07
-
-KIT NOVO CÔMODO CONTIGUO ADAPTÁVEL
-
-1
-
-TC 07
-
-KIT NOVO CÔMODO CONTIGUO ADAPTÁVEL
-
-1
-
-TC 07
-
-KIT NOVO CÔMODO CONTIGUO ADAPTÁVEL
-
-1
-
-TC 07
-
-KIT NOVO CÔMODO CONTIGUO ADAPTÁVEL
-
-1
-
-TC 10
-
-KIT REFORMA DE BANHEIRO
-
-2
-
-TP 07
-
-KIT REVESTIMENTO E PINTURA INTERNA CÔMODO
-
-3
-
-TC 05
-
-KIT INSTALAÇÃO DE CAIXA D´ÁGUA
-
-1
-
-TC 10
-
-KIT REFORMA DE BANHEIRO
-
-2
-
-TP 08
-
-KIT PINTURA INTERNA CÔMODO
-
-1
-
-TP 07
-
-KIT REVESTIMENTO E PINTURA INTERNA CÔMODO
-
-1
-
-TC 06
-
-KIT NOVO CÔMODO ISOLADO ADAPTÁVEL
-
-1
-
-TC 09
-
-KIT NOVO BANHEIRO CONTIGUO ADAPTÁVEL
-
-1
-
-TP 07
-
-KIT REVESTIMENTO E PINTURA INTERNA CÔMODO
-
-5
-
-TP 06
-
-KIT CONTRAPISO E REVESTIMENTO CERÂMICO PISO CÔMODO
-
-7
-
-TP 04
-
-KIT RETIRADA/COLOCAÇÃO DE PORTA
-
-4
-
-TC 13
-
-KIT PINTURA EXTERNA CASA
-
-1
-
-TP 08
-
-KIT PINTURA INTERNA CÔMODO
-
-5
-
-TC 09
-
-KIT NOVO BANHEIRO CONTIGUO ADAPTÁVEL
-
-1
-
-TC 13
-
-KIT PINTURA EXTERNA CASA
-
-1
-
-TC 07
-
-KIT NOVO CÔMODO CONTIGUO ADAPTÁVEL
-
-1
-
-TC 09
-
-KIT NOVO BANHEIRO CONTIGUO ADAPTÁVEL
-
-1
-
-TP 08
-
-KIT PINTURA INTERNA CÔMODO
-
-6
-
-TC 07
-
-KIT NOVO CÔMODO CONTIGUO ADAPTÁVEL
-
-1
-
-TC 12
-
-KIT REVESTIMENTO E PINTURA EXTERNA CASA
-
-1
-
-TP 06
-
-KIT CONTRAPISO E REVESTIMENTO CERÂMICO PISO CÔMODO
-
-1
-
-TP 08
-
-KIT PINTURA INTERNA CÔMODO
-
-6
-
-TP 08
-
-KIT PINTURA INTERNA CÔMODO
-
-6
-
-TC 09
-
-KIT NOVO BANHEIRO CONTIGUO ADAPTÁVEL
-
-1
-
-TC 10
-
-KIT REFORMA DE BANHEIRO
-
-2
-
-TP 04
-
-KIT RETIRADA/COLOCAÇÃO DE PORTA
-
-2
-
-TP 08
-
-KIT PINTURA INTERNA CÔMODO
-
-7
-
-TC 13
-
-KIT PINTURA EXTERNA CASA
-
-1
-
-TC 09
-
-KIT NOVO BANHEIRO CONTIGUO ADAPTÁVEL
-
-1
-
-TC 09
-
-KIT NOVO BANHEIRO CONTIGUO ADAPTÁVEL
-
-1
-
-TP 04
-
-KIT RETIRADA/COLOCAÇÃO DE PORTA
-
-1
-
-TC 07
-
-KIT NOVO CÔMODO CONTIGUO ADAPTÁVEL
-
-1
-
-TP 08
-
-KIT PINTURA INTERNA CÔMODO
-
-1
-
-TC 07
-
-KIT NOVO CÔMODO CONTIGUO ADAPTÁVEL
-
-1
-
-TC 09
-
-KIT NOVO BANHEIRO CONTIGUO ADAPTÁVEL
-
-1
-
-TC 13
-
-KIT PINTURA EXTERNA CASA
-
-1
-
-TC 09
-
-KIT NOVO BANHEIRO CONTIGUO ADAPTÁVEL
-
-1
-
-TC 13
-
-KIT PINTURA EXTERNA CASA
-
-1
-
-TC 13
-
-KIT PINTURA EXTERNA CASA
-
-1
-
-TC 09
-
-KIT NOVO BANHEIRO CONTIGUO ADAPTÁVEL
-
-1
-
-TC 10
-
-KIT REFORMA DE BANHEIRO
-
-1
-
-TC 12
-
-KIT REVESTIMENTO E PINTURA EXTERNA CASA
-
-1
-
-TP 06
-
-KIT CONTRAPISO E REVESTIMENTO CERÂMICO PISO CÔMODO
-
-5
-
-TC 09
-
-KIT NOVO BANHEIRO CONTIGUO ADAPTÁVEL
-
-1
-
-www.diariomunicipal.com.br/amupe
-
-209
-
-Pernambuco , 04 de Fevereiro de 2026 • Diário Oficial dos Municípios do Estado de Pernambuco •
-Josina
-Centro 2, Caetano e Pedras de
-CICERA INDIARA DE LIMA SILVA
-Josina
-Centro 2, Caetano e Pedras de
-CLEIDE CREUSA DA SILVA
-Josina
-Centro 2, Caetano e Pedras de
-CLEIDE CREUSA DA SILVA
-Josina
-Centro 2, Caetano e Pedras de
-MANOEL PEDRO DO NASCIMENTO
-Josina
-Centro 2, Caetano e Pedras de
-MANOEL PEDRO DO NASCIMENTO
-Josina
-Centro 2, Caetano e Pedras de
-LUIZ SALVIO GOMES CARVALHO
-Josina
-Centro 2, Caetano e Pedras de
-LUIZ SALVIO GOMES CARVALHO
-Josina
-Centro 2, Caetano e Pedras de
-MARIA APARECIDA DA SILVA
-Josina
-Centro 2, Caetano e Pedras de
-MARIA APARECIDA DA SILVA
-Josina
-Centro 2, Caetano e Pedras de
-EDJANE DA SILVA OLIVEIRA ALVES
-Josina
-Centro 2, Caetano e Pedras de
-EDJANE DA SILVA OLIVEIRA ALVES
-Josina
-Centro 2, Caetano e Pedras de
-EDJANE DA SILVA OLIVEIRA ALVES
-Josina
-Centro 2, Caetano e Pedras de
-EDJANE DA SILVA OLIVEIRA ALVES
-Josina
-Centro 2, Caetano e Pedras de
-GABRIELA DE SOUZA SILVA
-Josina
-Centro 2, Caetano e Pedras de
-ADENILZA BARROS DO NASCIMENTO
-Josina
-Centro 2, Caetano e Pedras de
-ADENILZA BARROS DO NASCIMENTO
-Josina
-Centro 2, Caetano e Pedras de
-ANA MARIA DE SA SILVA
-Josina
-Centro 2, Caetano e Pedras de
-ANA MARIA DE SA SILVA
-Josina
-Centro 2, Caetano e Pedras de
-DENICE DE SA LIMA
-Josina
-Centro 2, Caetano e Pedras de
-EUNICE ALEXANDRINA DA SILVA
-Josina
-Centro 2, Caetano e Pedras de
-EUNICE ALEXANDRINA DA SILVA
-Josina
-Centro 2, Caetano e Pedras de
-EDNARA RAIANNY DA SILVA
-Josina
-Centro 2, Caetano e Pedras de
-EDNARA RAIANNY DA SILVA
-Josina
-Centro 2, Caetano e Pedras de
-ANTONIA GOMES PEREIRA
-Josina
-Centro 2, Caetano e Pedras de
-ANTONIA GOMES PEREIRA
-Josina
-Centro 2, Caetano e Pedras de
-ANTONIA GOMES PEREIRA
-Josina
-Centro 2, Caetano e Pedras de
-FRANCISCO SOARES DOS SANTOS
-Josina
-Centro 2, Caetano e Pedras de
-DIEGO BARROS NASCIMENTO SOUZA
-Josina
-Centro 2, Caetano e Pedras de
-DIEGO BARROS NASCIMENTO SOUZA
-Josina
-Centro 2, Caetano e Pedras de
-DIEGO BARROS NASCIMENTO SOUZA
-Josina
-Centro 2, Caetano e Pedras de
-DIEGO BARROS NASCIMENTO SOUZA
-Josina
-Centro 2, Caetano e Pedras de
-ELOISA DA SILVA
-Josina
-Centro 2, Caetano e Pedras de
-ELOISA DA SILVA
-Josina
-Centro 2, Caetano e Pedras de
-ALUISIO JOAQUIM DA SILVA
-Josina
-Centro 2, Caetano e Pedras de
-ALUISIO JOAQUIM DA SILVA
-Josina
-Centro 2, Caetano e Pedras de
-ODAIR JOSE DA SILVA NASCIMENTO
-Josina
-Centro 2, Caetano e Pedras de
-ODAIR JOSE DA SILVA NASCIMENTO
-Josina
-Centro 2, Caetano e Pedras de
-EVELINE DE SOUZA MENEZES LIMA
-Josina
-Centro 2, Caetano e Pedras de
-EVELINE DE SOUZA MENEZES LIMA
-Josina
-Centro 2, Caetano e Pedras de
-JANIO JOSE DOS SANTOS
-Josina
-Centro 2, Caetano e Pedras de
-JANIO JOSE DOS SANTOS
-Josina
-Centro 2, Caetano e Pedras de
-MARIA AUXILIADORA DA SILVA SOBRAL ALVES
-Josina
-Centro 2, Caetano e Pedras de
-MARIA AUXILIADORA DA SILVA SOBRAL ALVES
-Josina
-Centro 2, Caetano e Pedras de
-MARIA AUXILIADORA DA SILVA
-Josina
-Centro 2, Caetano e Pedras de
-MARIA AUXILIADORA DA SILVA
-Josina
-Centro 2, Caetano e Pedras de
-JOSE CARLOS RODRIGUES PEREIRA
-Josina
-Centro 2, Caetano e Pedras de
-JOSE CARLOS RODRIGUES PEREIRA
-Josina
-Centro 2, Caetano e Pedras de
-JAQUELINE MARIA DE CARVALHO
-Josina
-Centro 2, Caetano e Pedras de
-JAQUELINE MARIA DE CARVALHO
-Josina
-
-ANO XVII | Nº 4027
-
-TC 13
-
-KIT PINTURA EXTERNA CASA
-
-1
-
-TP 08
-
-KIT PINTURA INTERNA CÔMODO
-
-4
-
-TC 09
-
-KIT NOVO BANHEIRO CONTIGUO ADAPTÁVEL
-
-1
-
-TC 09
-
-KIT NOVO BANHEIRO CONTIGUO ADAPTÁVEL
-
-1
-
-TP 08
-
-KIT PINTURA INTERNA CÔMODO
-
-1
-
-TP 04
-
-KIT RETIRADA/COLOCAÇÃO DE PORTA
-
-2
-
-TC 10
-
-KIT REFORMA DE BANHEIRO
-
-2
-
-TC 10
-
-KIT REFORMA DE BANHEIRO
-
-1
-
-TP 07
-
-KIT REVESTIMENTO E PINTURA INTERNA CÔMODO
-
-4
-
-TP 08
-
-KIT PINTURA INTERNA CÔMODO
-
-6
-
-TP 04
-
-KIT RETIRADA/COLOCAÇÃO DE PORTA
-
-1
-
-TC 12
-
-KIT REVESTIMENTO E PINTURA EXTERNA CASA
-
-1
-
-TC 10
-
-KIT REFORMA DE BANHEIRO
-
-1
-
-TC 07
-
-KIT NOVO CÔMODO CONTIGUO ADAPTÁVEL
-
-1
-
-TC 09
-
-KIT NOVO BANHEIRO CONTIGUO ADAPTÁVEL
-
-1
-
-TP 07
-
-KIT REVESTIMENTO E PINTURA INTERNA CÔMODO
-
-2
-
-TC 09
-
-KIT NOVO BANHEIRO CONTIGUO ADAPTÁVEL
-
-1
-
-TP 07
-
-KIT REVESTIMENTO E PINTURA INTERNA CÔMODO
-
-1
-
-TP 07
-
-KIT REVESTIMENTO E PINTURA INTERNA CÔMODO
-
-7
-
-TC 09
-
-KIT NOVO BANHEIRO CONTIGUO ADAPTÁVEL
-
-1
-
-TP 08
-
-KIT PINTURA INTERNA CÔMODO
-
-1
-
-TP 07
-
-KIT REVESTIMENTO E PINTURA INTERNA CÔMODO
-
-1
-
-TC 09
-
-KIT NOVO BANHEIRO CONTIGUO ADAPTÁVEL
-
-1
-
-TC 10
-
-KIT REFORMA DE BANHEIRO
-
-1
-
-TC 11
-
-KIT ADAPTAÇÃO DE BANHEIRO
-
-1
-
-TP 07
-
-KIT REVESTIMENTO E PINTURA INTERNA CÔMODO
 
-4
+Núcleo   Nome   TIPO SERVIÇO   QUANT.
 
-TC 07
+Centro 2, Caetano e Pedras de
 
-KIT NOVO CÔMODO CONTIGUO ADAPTÁVEL
+LUZIDALVA DO NASCIMENTO SILVA   TP 04   KIT RETIRADA/COLOCAÇÃO DE PORTA   2
 
-1
+Josina
 
-TP 06
+Centro 2, Caetano e Pedras de
 
-KIT CONTRAPISO E REVESTIMENTO CERÂMICO PISO CÔMODO
+LUZIDALVA DO NASCIMENTO SILVA   TC 10   KIT REFORMA DE BANHEIRO   2
 
-7
+Josina
 
-TP 05
+Centro 2, Caetano e Pedras de
 
-KIT RETIRADA/COLOCAÇÃO DE JANELA
+HENRIQUE DE SOUZA SILVA   TP 08   KIT PINTURA INTERNA CÔMODO   10
 
-2
+Josina
 
-TP 03
+Centro 2, Caetano e Pedras de
 
-KIT INSTALAÇÕES HIDROSANITÁRIAS
+HENRIQUE DE SOUZA SILVA   TP 04   KIT RETIRADA/COLOCAÇÃO DE PORTA   1
 
-1
+Josina
 
-TP 04
+Centro 2, Caetano e Pedras de
 
-KIT RETIRADA/COLOCAÇÃO DE PORTA
+HENRIQUE DE SOUZA SILVA   TC 10   KIT REFORMA DE BANHEIRO   2
 
-1
+Josina
 
-TP 07
+Centro 2, Caetano e Pedras de
 
-KIT REVESTIMENTO E PINTURA INTERNA CÔMODO
+IARA LILA MARTINS AMARAL   TC 06   KIT NOVO CÔMODO ISOLADO ADAPTÁVEL   1
 
-5
+Josina
 
-TC 10
+Centro 2, Caetano e Pedras de
 
-KIT REFORMA DE BANHEIRO
+MARIA DE LOURDES DOS SANTOS E SILVA   TP 04   KIT RETIRADA/COLOCAÇÃO DE PORTA   3
 
-1
+Josina
 
-TP 08
+Centro 2, Caetano e Pedras de
 
-KIT PINTURA INTERNA CÔMODO
+MARIA DE LOURDES DOS SANTOS E SILVA   TC 12   KIT REVESTIMENTO E PINTURA EXTERNA CASA   1
 
-1
+Josina
 
-TC 09
+Centro 2, Caetano e Pedras de
 
-KIT NOVO BANHEIRO CONTIGUO ADAPTÁVEL
+MARIA DOS ANJOS DA SILVA SOUZA ALVES DINIZ   TP 04   KIT RETIRADA/COLOCAÇÃO DE PORTA   1
 
-1
+Josina
 
-TP 08
+Centro 2, Caetano e Pedras de
 
-KIT PINTURA INTERNA CÔMODO
+MARIA DOS ANJOS DA SILVA SOUZA ALVES DINIZ   TP 07   KIT REVESTIMENTO E PINTURA INTERNA CÔMODO   5
 
-3
+Josina
 
-TC 08
+Centro 2, Caetano e Pedras de
 
-KIT NOVO BANHEIRO ISOLADO ADAPTÁVEL
+MARIA DOS ANJOS DA SILVA SOUZA ALVES DINIZ   TC 10   KIT REFORMA DE BANHEIRO   1
 
-1
+Josina
 
-TP 08
+Centro 2, Caetano e Pedras de
 
-KIT PINTURA INTERNA CÔMODO
+MARIA ANGELICA DE SOUZA   TC 10   KIT REFORMA DE BANHEIRO   1
 
-3
+Josina
 
-TC 09
+Centro 2, Caetano e Pedras de
 
-KIT NOVO BANHEIRO CONTIGUO ADAPTÁVEL
+MARIA ANGELICA DE SOUZA   TP 04   KIT RETIRADA/COLOCAÇÃO DE PORTA   3
 
-1
+Josina
 
-TC 09
+Centro 2, Caetano e Pedras de
 
-KIT NOVO BANHEIRO CONTIGUO ADAPTÁVEL
+MARIA ANGELICA DE SOUZA   TP 08   KIT PINTURA INTERNA CÔMODO   7
 
-1
+Josina
 
-TC 13
+Centro 2, Caetano e Pedras de
 
-KIT PINTURA EXTERNA CASA
+GESSICA LOPES DA SILVA   TC 09   KIT NOVO BANHEIRO CONTIGUO ADAPTÁVEL   1
 
-1
+Josina
 
-TP 08
+Centro 2, Caetano e Pedras de
 
-KIT PINTURA INTERNA CÔMODO
+GESSICA LOPES DA SILVA   TP 07   KIT REVESTIMENTO E PINTURA INTERNA CÔMODO   1
 
-4
+Josina
 
-TC 07
+Centro 2, Caetano e Pedras de
 
-KIT NOVO CÔMODO CONTIGUO ADAPTÁVEL
+ALFREDA GALDINA DE SA   TC 07   KIT NOVO CÔMODO CONTIGUO ADAPTÁVEL   1
 
-1
+Josina
 
-TP 07
+Centro 2, Caetano e Pedras de
 
-KIT REVESTIMENTO E PINTURA INTERNA CÔMODO
+MARIA BERNADETE CRUZ DE SOUZA   TC 09   KIT NOVO BANHEIRO CONTIGUO ADAPTÁVEL   1
 
-1
+Josina
 
-TC 09
+Centro 2, Caetano e Pedras de
 
-KIT NOVO BANHEIRO CONTIGUO ADAPTÁVEL
+MARIA BERNADETE CRUZ DE SOUZA   TC 13   KIT PINTURA EXTERNA CASA   1
 
-1
+Josina
 
-TP 08
+Centro 2, Caetano e Pedras de
 
-KIT PINTURA INTERNA CÔMODO
+MARLEIDE MARIA NUNES   TC 07   KIT NOVO CÔMODO CONTIGUO ADAPTÁVEL   1
 
-3
+Josina
 
-TC 09
+Centro 2, Caetano e Pedras de
 
-KIT NOVO BANHEIRO CONTIGUO ADAPTÁVEL
+MARIA DO CARMO MENEZES NUNES   TP 08   KIT PINTURA INTERNA CÔMODO   5
 
-1
+Josina
 
-TC 09
+Centro 2, Caetano e Pedras de
 
-KIT NOVO BANHEIRO CONTIGUO ADAPTÁVEL
+MARIA DO CARMO MENEZES NUNES   TC 09   KIT NOVO BANHEIRO CONTIGUO ADAPTÁVEL   1
 
-1
+Josina
 
-TP 06
+Centro 2, Caetano e Pedras de
 
-KIT CONTRAPISO E REVESTIMENTO CERÂMICO PISO CÔMODO
+MARIA ROSANGELA SANTOS   TP 04   KIT RETIRADA/COLOCAÇÃO DE PORTA   2
 
-1
+Josina
 
-www.diariomunicipal.com.br/amupe
+Centro 2, Caetano e Pedras de
 
-210
+MARIA ROSANGELA SANTOS   TC 09   KIT NOVO BANHEIRO CONTIGUO ADAPTÁVEL   1
 
-Pernambuco , 04 de Fevereiro de 2026 • Diário Oficial dos Municípios do Estado de Pernambuco •
-Centro 2, Caetano e Pedras de
-IVANILDA IZABEL DE BARROS SANTOS
-Josina
-Centro 2, Caetano e Pedras de
-IVANILDA IZABEL DE BARROS SANTOS
-Josina
-Centro 2, Caetano e Pedras de
-JOAO ARISTIDES DA SILVA
-Josina
-Centro 2, Caetano e Pedras de
-JOAO ARISTIDES DA SILVA
-Josina
-Centro 2, Caetano e Pedras de
-JOAO ARISTIDES DA SILVA
-Josina
-Centro 2, Caetano e Pedras de
-LAURITA BELIZA BREJO
-Josina
-Centro 2, Caetano e Pedras de
-LEONISIA GOMES DE MENEZES
-Josina
-Centro 2, Caetano e Pedras de
-MARIA DA GLORIA DOS SANTOS
-Josina
-Centro 2, Caetano e Pedras de
-MARIA DA GLORIA DOS SANTOS
-Josina
-Centro 2, Caetano e Pedras de
-LUIZA MARIA DE CARVALHO
-Josina
-Centro 2, Caetano e Pedras de
-LUIZA MARIA DE CARVALHO
-Josina
-Centro 2, Caetano e Pedras de
-MAJORY GABRIELLA DOS SANTOS
-Josina
-Centro 2, Caetano e Pedras de
-MAJORY GABRIELLA DOS SANTOS
-Josina
-Centro 2, Caetano e Pedras de
-MARIA DAS DORES MACIEL DA SILVA
-Josina
-Centro 2, Caetano e Pedras de
-MARIA DAS DORES MACIEL DA SILVA
-Josina
-Centro 2, Caetano e Pedras de
-MARIA DE LOURDES DE SOUZA
-Josina
-Centro 2, Caetano e Pedras de
-MARIA DE LOURDES DE SOUZA
-Josina
-Centro 2, Caetano e Pedras de
-MARIA DO ROSARIO DA SILVA SANTOS
-Josina
-Centro 2, Caetano e Pedras de
-MARIA DO ROSARIO DA SILVA SANTOS
-Josina
-Centro 2, Caetano e Pedras de
-MARIA SALETE DO NASCIMENTO SANTOS
-Josina
-Centro 2, Caetano e Pedras de
-MARIA SALETE DO NASCIMENTO SANTOS
-Josina
-Centro 2, Caetano e Pedras de
-MARIA DE LOURDES DA SILVA TENORIO
-Josina
-Centro 2, Caetano e Pedras de
-MARIA DE LOURDES DA SILVA TENORIO
-Josina
-Centro 2, Caetano e Pedras de
-CLISTENIA MACKJANE CLEONICE DE SOUZA
-Josina
-Centro 2, Caetano e Pedras de
-CLISTENIA MACKJANE CLEONICE DE SOUZA
-Josina
-Centro 2, Caetano e Pedras de
-CLISTENIA MACKJANE CLEONICE DE SOUZA
-Josina
-Centro 2, Caetano e Pedras de
-JOSELITA DO NASCIMENTO
-Josina
-Centro 2, Caetano e Pedras de
-JOSELITA DO NASCIMENTO
-Josina
-Centro 2, Caetano e Pedras de
-MARIA FERNANDA DOS SANTOS NASCIMENTO
-Josina
-Centro 2, Caetano e Pedras de
-MARIA FERNANDA DOS SANTOS NASCIMENTO
-Josina
-Centro 2, Caetano e Pedras de
-LENITA TENORIO DOS SANTOS SOUZA
-Josina
-Centro 2, Caetano e Pedras de
-LENITA TENORIO DOS SANTOS SOUZA
-Josina
-Centro 2, Caetano e Pedras de
-MERCES GOMES MENEZES
-Josina
-Centro 2, Caetano e Pedras de
-MERCES GOMES MENEZES
-Josina
-Centro 2, Caetano e Pedras de
-RIKACIA MARIA DA SILVA
-Josina
-Centro 2, Caetano e Pedras de
-RIKACIA MARIA DA SILVA
-Josina
-Centro 2, Caetano e Pedras de
-ROSA ANGELITA PEREIRA LOPES
-Josina
-Centro 2, Caetano e Pedras de
-ROSA ANGELITA PEREIRA LOPES
-Josina
-Centro 2, Caetano e Pedras de
-JOSIENE MARIA DE SA SILVA NASCIMENTO
-Josina
-Centro 2, Caetano e Pedras de
-JOSIENE MARIA DE SA SILVA NASCIMENTO
-Josina
-Centro 2, Caetano e Pedras de
-JOSEVANIA MARIA DE SA SILVA
 Josina
-Centro 2, Caetano e Pedras de
-JOSEVANIA MARIA DE SA SILVA
-Josina
-Centro 2, Caetano e Pedras de
-JOSEVANIA MARIA DE SA SILVA
-Josina
-Centro 2, Caetano e Pedras de
-VITAL MANOEL DOS SANTOS
-Josina
-Centro 2, Caetano e Pedras de
-VITAL MANOEL DOS SANTOS
-Josina
-Centro 2, Caetano e Pedras de
-VITAL MANOEL DOS SANTOS
-Josina
-Centro 2, Caetano e Pedras de
-VICTOR RAYLANDER DE SOUZA SANTOS
-Josina
-Centro 2, Caetano e Pedras de
-VICTOR RAYLANDER DE SOUZA SANTOS
-Josina
+
 Centro 2, Caetano e Pedras de
-VICTOR RAYLANDER DE SOUZA SANTOS
+
+NILTON JORGE DOS SANTOS   TP 08   KIT PINTURA INTERNA CÔMODO   3
+
 Josina
-Centro 2, Caetano e Pedras de CLAUDIA MARIA DINIZ
 
-ANO XVII | Nº 4027
+Centro 2, Caetano e Pedras de
 
-TC 09
+NILTON JORGE DOS SANTOS   TC 08   KIT NOVO BANHEIRO ISOLADO ADAPTÁVEL   1
 
-KIT NOVO BANHEIRO CONTIGUO ADAPTÁVEL
+Josina
 
-1
+Centro 2, Caetano e Pedras de
 
-TP 08
+WELLINGTON CORREA DOS SANTOS   TP 06   KIT CONTRAPISO E REVESTIMENTO CERÂMICO PISO CÔMODO   5
 
-KIT PINTURA INTERNA CÔMODO
+Josina
 
-6
+Centro 2, Caetano e Pedras de
 
-TC 02
+WELLINGTON CORREA DOS SANTOS   TP 04   KIT RETIRADA/COLOCAÇÃO DE PORTA   2
 
-KIT COBERTURA - SUBSTITUIÇÃO DE TELHA, TRAMA DE MADEIRA E
-1
-CINTA DE AMARRAÇÃO
+Josina
 
-TP 05
+Centro 2, Caetano e Pedras de
 
-KIT RETIRADA/COLOCAÇÃO DE JANELA
+WELLINGTON CORREA DOS SANTOS   TC 12   KIT REVESTIMENTO E PINTURA EXTERNA CASA   1
 
-3
+Josina
 
-TP 06
+Centro 2, Caetano e Pedras de
 
-KIT CONTRAPISO E REVESTIMENTO CERÂMICO PISO CÔMODO
+RITA DE CASSIA SILVA LEITE   TP 08   KIT PINTURA INTERNA CÔMODO   6
 
-5
+Josina
 
-TC 06
+Centro 2, Caetano e Pedras de
 
-KIT NOVO CÔMODO ISOLADO ADAPTÁVEL
+RITA DE CASSIA SILVA LEITE   TC 12   KIT REVESTIMENTO E PINTURA EXTERNA CASA   1
 
-1
+Josina
 
-TC 07
+Centro 2, Caetano e Pedras de
 
-KIT NOVO CÔMODO CONTIGUO ADAPTÁVEL
+RITA DE CASSIA SILVA LEITE   TP 06   KIT CONTRAPISO E REVESTIMENTO CERÂMICO PISO CÔMODO   6
 
-1
+Josina
 
-TP 08
+Centro 2, Caetano e Pedras de
 
-KIT PINTURA INTERNA CÔMODO
+MARIA APARECIDA DA SILVA   TP 08   KIT PINTURA INTERNA CÔMODO   5
 
-3
+Josina
 
-TC 09
+Centro 2, Caetano e Pedras de
 
-KIT NOVO BANHEIRO CONTIGUO ADAPTÁVEL
+MARIA APARECIDA DA SILVA   TC 09   KIT NOVO BANHEIRO CONTIGUO ADAPTÁVEL   1
 
-1
+Josina
 
-TC 09
+Centro 2, Caetano e Pedras de
 
-KIT NOVO BANHEIRO CONTIGUO ADAPTÁVEL
+ANETE HELENA DA SILVA LIMA   TC 09   KIT NOVO BANHEIRO CONTIGUO ADAPTÁVEL   1
 
-1
+Josina
 
-TP 08
+Centro 2, Caetano e Pedras de
 
-KIT PINTURA INTERNA CÔMODO
+ANETE HELENA DA SILVA LIMA   TC 13   KIT PINTURA EXTERNA CASA   1
 
-1
+Josina
 
-TP 08
+Centro 2, Caetano e Pedras de
 
-KIT PINTURA INTERNA CÔMODO
+IRLA JAMILE DE LIMA SOUZA   TC 07   KIT NOVO CÔMODO CONTIGUO ADAPTÁVEL   1
 
-2
+Josina
 
-TC 09
+Centro 2, Caetano e Pedras de
 
-KIT NOVO BANHEIRO CONTIGUO ADAPTÁVEL
+ILANE MANGERITA DE LIMA   TC 07   KIT NOVO CÔMODO CONTIGUO ADAPTÁVEL   1
 
-1
+Josina
 
-TP 08
+Centro 2, Caetano e Pedras de
 
-KIT PINTURA INTERNA CÔMODO
+JOANA DARC DA SILVA   TC 07   KIT NOVO CÔMODO CONTIGUO ADAPTÁVEL   1
 
-4
+Josina
 
-TC 09
+Centro 2, Caetano e Pedras de
 
-KIT NOVO BANHEIRO CONTIGUO ADAPTÁVEL
+JOELMA DA SILVA   TC 07   KIT NOVO CÔMODO CONTIGUO ADAPTÁVEL   1
 
-1
+Josina
 
-TC 13
+Centro 2, Caetano e Pedras de
 
-KIT PINTURA EXTERNA CASA
+JOSE BENIGNO DINIZ   TC 10   KIT REFORMA DE BANHEIRO   2
 
-1
+Josina
 
-TC 09
+Centro 2, Caetano e Pedras de
 
-KIT NOVO BANHEIRO CONTIGUO ADAPTÁVEL
+JOSE BENIGNO DINIZ   TP 07   KIT REVESTIMENTO E PINTURA INTERNA CÔMODO   3
 
-1
+Josina
 
-TC 09
+Centro 2, Caetano e Pedras de
 
-KIT NOVO BANHEIRO CONTIGUO ADAPTÁVEL
+LUCIA DE FATIMA GOMES BARROS   TC 05   KIT INSTALAÇÃO DE CAIXA D´ÁGUA   1
 
-1
+Josina
 
-TC 13
+Centro 2, Caetano e Pedras de
 
-KIT PINTURA EXTERNA CASA
+LUCIA DE FATIMA GOMES BARROS   TC 10   KIT REFORMA DE BANHEIRO   2
 
-1
+Josina
 
-TC 08
+Centro 2, Caetano e Pedras de
 
-KIT NOVO BANHEIRO ISOLADO ADAPTÁVEL
+LUCIA DE FATIMA GOMES BARROS   TP 08   KIT PINTURA INTERNA CÔMODO   1
 
-1
+Josina
 
-TP 07
+Centro 2, Caetano e Pedras de
 
-KIT REVESTIMENTO E PINTURA INTERNA CÔMODO
+LUCIA DE FATIMA GOMES BARROS   TP 07   KIT REVESTIMENTO E PINTURA INTERNA CÔMODO   1
 
-1
+Josina
 
-TC 09
+Centro 2, Caetano e Pedras de
 
-KIT NOVO BANHEIRO CONTIGUO ADAPTÁVEL
+LUIZ ADEOSIO GOMES   TC 06   KIT NOVO CÔMODO ISOLADO ADAPTÁVEL   1
 
-1
+Josina
 
-TP 08
+Centro 2, Caetano e Pedras de
 
-KIT PINTURA INTERNA CÔMODO
+THAIANE MIRELLE DE SA SILVA   TC 09   KIT NOVO BANHEIRO CONTIGUO ADAPTÁVEL   1
 
-5
+Josina
 
-TP 05
+Centro 2, Caetano e Pedras de
 
-KIT RETIRADA/COLOCAÇÃO DE JANELA
+MARIA JOSE DA CONCEICAO SILVA SOUZA   TP 07   KIT REVESTIMENTO E PINTURA INTERNA CÔMODO   5
 
-1
+Josina
 
-TP 07
+Centro 2, Caetano e Pedras de
 
-KIT REVESTIMENTO E PINTURA INTERNA CÔMODO
+MARIA JOSE DA CONCEICAO SILVA SOUZA   TP 06   KIT CONTRAPISO E REVESTIMENTO CERÂMICO PISO CÔMODO   7
 
-4
+Josina
 
-TC 10
+Centro 2, Caetano e Pedras de
 
-KIT REFORMA DE BANHEIRO
+MARIA BEATRIZ NUNES DE SOUZA   TP 04   KIT RETIRADA/COLOCAÇÃO DE PORTA   4
 
-1
+Josina
 
-TC 09
+Centro 2, Caetano e Pedras de
 
-KIT NOVO BANHEIRO CONTIGUO ADAPTÁVEL
+MARIA BEATRIZ NUNES DE SOUZA   TC 13   KIT PINTURA EXTERNA CASA   1
 
-1
+Josina
 
-TP 04
+Centro 2, Caetano e Pedras de
 
-KIT RETIRADA/COLOCAÇÃO DE PORTA
+MARIA BEATRIZ NUNES DE SOUZA   TP 08   KIT PINTURA INTERNA CÔMODO   5
 
-1
+Josina
 
-TC 13
+Centro 2, Caetano e Pedras de
 
-KIT PINTURA EXTERNA CASA
+LUCIENE EMILIA GONZAGA SANTOS   TC 09   KIT NOVO BANHEIRO CONTIGUO ADAPTÁVEL   1
 
-1
+Josina
 
-TC 09
+Centro 2, Caetano e Pedras de
 
-KIT NOVO BANHEIRO CONTIGUO ADAPTÁVEL
+LUCIENE EMILIA GONZAGA SANTOS   TC 13   KIT PINTURA EXTERNA CASA   1
 
-1
+Josina
 
-TC 09
+Centro 2, Caetano e Pedras de
 
-KIT NOVO BANHEIRO CONTIGUO ADAPTÁVEL
+ANA UMBELINA DE SA SOUZA   TC 07   KIT NOVO CÔMODO CONTIGUO ADAPTÁVEL   1
 
-1
+Josina
 
-TP 08
+Centro 2, Caetano e Pedras de
 
-KIT PINTURA INTERNA CÔMODO
+DALVACI DA SILVA   TC 09   KIT NOVO BANHEIRO CONTIGUO ADAPTÁVEL   1
 
-2
+Josina
 
-TP 05
+Centro 2, Caetano e Pedras de
 
-KIT RETIRADA/COLOCAÇÃO DE JANELA
+DALVACI DA SILVA   TP 08   KIT PINTURA INTERNA CÔMODO   6
 
-2
+Josina
 
-TC 09
+Centro 2, Caetano e Pedras de
 
-KIT NOVO BANHEIRO CONTIGUO ADAPTÁVEL
+DANILA MARIA DA SILVA   TC 07   KIT NOVO CÔMODO CONTIGUO ADAPTÁVEL   1
 
-1
+Josina
 
-TP 04
+Centro 2, Caetano e Pedras de
 
-KIT RETIRADA/COLOCAÇÃO DE PORTA
+EDITE ADELIA CLEMENTINO   TC 12   KIT REVESTIMENTO E PINTURA EXTERNA CASA   1
 
-1
+Josina
 
-TC 09
+Centro 2, Caetano e Pedras de
 
-KIT NOVO BANHEIRO CONTIGUO ADAPTÁVEL
+EDITE ADELIA CLEMENTINO   TP 06   KIT CONTRAPISO E REVESTIMENTO CERÂMICO PISO CÔMODO   1
 
-1
+Josina
 
-TP 06
+Centro 2, Caetano e Pedras de
 
-KIT CONTRAPISO E REVESTIMENTO CERÂMICO PISO CÔMODO
+EDITE ADELIA CLEMENTINO   TP 08   KIT PINTURA INTERNA CÔMODO   6
 
-2
+Josina
 
-TC 08
+Centro 2, Caetano e Pedras de
 
-KIT NOVO BANHEIRO ISOLADO ADAPTÁVEL
+OZIANE NOGUEIRA DE SOUZA   TP 08   KIT PINTURA INTERNA CÔMODO   6
 
-1
+Josina
 
-TC 08
+Centro 2, Caetano e Pedras de
 
-KIT NOVO BANHEIRO ISOLADO ADAPTÁVEL
+OZIANE NOGUEIRA DE SOUZA   TC 09   KIT NOVO BANHEIRO CONTIGUO ADAPTÁVEL   1
 
-1
+Josina
 
-TP 08
+Centro 2, Caetano e Pedras de
 
-KIT PINTURA INTERNA CÔMODO
+GILSONIA RODRIGUES DA SILVA   TC 10   KIT REFORMA DE BANHEIRO   2
 
-4
+Josina
 
-TP 08
+Centro 2, Caetano e Pedras de
 
-KIT PINTURA INTERNA CÔMODO
+GILSONIA RODRIGUES DA SILVA   TP 04   KIT RETIRADA/COLOCAÇÃO DE PORTA   2
 
-3
+Josina
 
-TP 07
+Centro 2, Caetano e Pedras de
 
-KIT REVESTIMENTO E PINTURA INTERNA CÔMODO
+GILSONIA RODRIGUES DA SILVA   TP 08   KIT PINTURA INTERNA CÔMODO   7
 
-1
+Josina
 
-TC 09
+Centro 2, Caetano e Pedras de
 
-KIT NOVO BANHEIRO CONTIGUO ADAPTÁVEL
+ADAUBERIO ALVES CABRAL   TC 13   KIT PINTURA EXTERNA CASA   1
 
-1
+Josina
 
-TP 07
+Centro 2, Caetano e Pedras de
 
-KIT REVESTIMENTO E PINTURA INTERNA CÔMODO
+ADAUBERIO ALVES CABRAL   TC 09   KIT NOVO BANHEIRO CONTIGUO ADAPTÁVEL   1
 
-2
+Josina
 
-TC 12
+Centro 2, Caetano e Pedras de
 
-KIT REVESTIMENTO E PINTURA EXTERNA CASA
+LUCIENE MARIA DO NASCIMENTO BARROS   TC 09   KIT NOVO BANHEIRO CONTIGUO ADAPTÁVEL   1
 
-1
+Josina
 
-TP 06
+Centro 2, Caetano e Pedras de
 
-KIT CONTRAPISO E REVESTIMENTO CERÂMICO PISO CÔMODO
+LUCIENE MARIA DO NASCIMENTO BARROS   TP 04   KIT RETIRADA/COLOCAÇÃO DE PORTA   1
 
-2
+Josina
 
-TC 12
+Centro 2, Caetano e Pedras de
 
-KIT REVESTIMENTO E PINTURA EXTERNA CASA
+GILVANI MARIA PEREIRA DE SOUZA SILVA   TC 07   KIT NOVO CÔMODO CONTIGUO ADAPTÁVEL   1
 
-1
+Josina
 
-TP 08
+Centro 2, Caetano e Pedras de
 
-KIT PINTURA INTERNA CÔMODO
+GILVANI MARIA PEREIRA DE SOUZA SILVA   TP 08   KIT PINTURA INTERNA CÔMODO   1
 
-6
+Josina
 
-TP 09
+Centro 2, Caetano e Pedras de
 
-KIT FORRO DE PVC CÔMODO
+MARIA ALIPIA DA CONCEICAO NASCIMENTO   TC 07   KIT NOVO CÔMODO CONTIGUO ADAPTÁVEL   1
 
-3
+Josina
 
-TP 04
+Centro 2, Caetano e Pedras de
 
-KIT RETIRADA/COLOCAÇÃO DE PORTA
+ADENILDO MARQUES NOGUEIRA   TC 09   KIT NOVO BANHEIRO CONTIGUO ADAPTÁVEL   1
 
-2
+Josina
 
-www.diariomunicipal.com.br/amupe
+Centro 2, Caetano e Pedras de
 
-211
+ADENILDO MARQUES NOGUEIRA   TC 13   KIT PINTURA EXTERNA CASA   1
 
-Pernambuco , 04 de Fevereiro de 2026 • Diário Oficial dos Municípios do Estado de Pernambuco •
 Josina
+
 Centro 2, Caetano e Pedras de
-CLAUDIA MARIA DINIZ
+
+AVANI ALVES FEITOSA SILVA   TC 09   KIT NOVO BANHEIRO CONTIGUO ADAPTÁVEL   1
+
 Josina
+
 Centro 2, Caetano e Pedras de
-CLAUDIA MARIA DINIZ
+
+AVANI ALVES FEITOSA SILVA   TC 13   KIT PINTURA EXTERNA CASA   1
+
 Josina
+
 Centro 2, Caetano e Pedras de
-ARICELIA BARBOSA DE MENEZES MELO
+
+EDNA MARIA SOBRAL ALVES DE LEMOS   TC 13   KIT PINTURA EXTERNA CASA   1
+
 Josina
+
 Centro 2, Caetano e Pedras de
-ARICELIA BARBOSA DE MENEZES MELO
+
+EDNA MARIA SOBRAL ALVES DE LEMOS   TC 09   KIT NOVO BANHEIRO CONTIGUO ADAPTÁVEL   1
+
 Josina
+
 Centro 2, Caetano e Pedras de
-ARICELIA BARBOSA DE MENEZES MELO
+
+EDNEIDE DA SILVA OLIVEIRA   TC 10   KIT REFORMA DE BANHEIRO   1
+
 Josina
+
 Centro 2, Caetano e Pedras de
-PERCIVAL DA SILVA
+
+EDNEIDE DA SILVA OLIVEIRA   TC 12   KIT REVESTIMENTO E PINTURA EXTERNA CASA   1
+
 Josina
+
 Centro 2, Caetano e Pedras de
-APARECIDA BARBOSA DE MENEZES BERNARDO
+
+EDNEIDE DA SILVA OLIVEIRA   TP 06   KIT CONTRAPISO E REVESTIMENTO CERÂMICO PISO CÔMODO   5
+
 Josina
-Centro 2, Caetano e Pedras de
-APARECIDA BARBOSA DE MENEZES BERNARDO
+
+Centro 2, Caetano e Pedras de CICERA INDIARA DE LIMA SILVA   TC 09   KIT NOVO BANHEIRO CONTIGUO ADAPTÁVEL   1
+
 Josina
+
 Centro 2, Caetano e Pedras de
-APARECIDA BARBOSA DE MENEZES BERNARDO
+
+CICERA INDIARA DE LIMA SILVA   TC 13   KIT PINTURA EXTERNA CASA   1
+
 Josina
+
 Centro 2, Caetano e Pedras de
-APARECIDA BARBOSA DE MENEZES BERNARDO
+
+CLEIDE CREUSA DA SILVA   TP 08   KIT PINTURA INTERNA CÔMODO   4
+
 Josina
+
 Centro 2, Caetano e Pedras de
-DALVA LUCIA MENEZES FERRAZ
+
+CLEIDE CREUSA DA SILVA   TC 09   KIT NOVO BANHEIRO CONTIGUO ADAPTÁVEL   1
+
 Josina
+
 Centro 2, Caetano e Pedras de
-FERDINANDO PEREIRA GOMES NASCIMENTO
+
+MANOEL PEDRO DO NASCIMENTO   TC 09   KIT NOVO BANHEIRO CONTIGUO ADAPTÁVEL   1
+
 Josina
+
 Centro 2, Caetano e Pedras de
-FERDINANDO PEREIRA GOMES NASCIMENTO
+
+MANOEL PEDRO DO NASCIMENTO   TP 08   KIT PINTURA INTERNA CÔMODO   1
+
 Josina
+
 Centro 2, Caetano e Pedras de
-EMIDIO PAULINO DE BARROS
+
+LUIZ SALVIO GOMES CARVALHO   TP 04   KIT RETIRADA/COLOCAÇÃO DE PORTA   2
+
 Josina
+
 Centro 2, Caetano e Pedras de
-EMIDIO PAULINO DE BARROS
+
+LUIZ SALVIO GOMES CARVALHO   TC 10   KIT REFORMA DE BANHEIRO   2
+
 Josina
+
 Centro 2, Caetano e Pedras de
-EMIDIO PAULINO DE BARROS
+
+MARIA APARECIDA DA SILVA   TC 10   KIT REFORMA DE BANHEIRO   1
+
 Josina
+
 Centro 2, Caetano e Pedras de
-EMIDIO PAULINO DE BARROS
+
+MARIA APARECIDA DA SILVA   TP 07   KIT REVESTIMENTO E PINTURA INTERNA CÔMODO   4
+
 Josina
+
 Centro 2, Caetano e Pedras de
-ANA CRISTINA PEREIRA DA SILVA
+
+EDJANE DA SILVA OLIVEIRA ALVES   TP 08   KIT PINTURA INTERNA CÔMODO   6
+
 Josina
+
 Centro 2, Caetano e Pedras de
-ANA CRISTINA PEREIRA DA SILVA
+
+EDJANE DA SILVA OLIVEIRA ALVES   TP 04   KIT RETIRADA/COLOCAÇÃO DE PORTA   1
+
 Josina
+
 Centro 2, Caetano e Pedras de
-ANA CRISTINA PEREIRA DA SILVA
+
+EDJANE DA SILVA OLIVEIRA ALVES   TC 12   KIT REVESTIMENTO E PINTURA EXTERNA CASA   1
+
 Josina
+
 Centro 2, Caetano e Pedras de
-TAISA RAFAELA DO NASCIMENTO SILVA
+
+EDJANE DA SILVA OLIVEIRA ALVES   TC 10   KIT REFORMA DE BANHEIRO   1
+
 Josina
+
 Centro 2, Caetano e Pedras de
-AUZENILDA MARIA DA SILVA
+
+GABRIELA DE SOUZA SILVA   TC 07   KIT NOVO CÔMODO CONTIGUO ADAPTÁVEL   1
+
 Josina
+
 Centro 2, Caetano e Pedras de
-AUZENILDA MARIA DA SILVA
+
+ADENILZA BARROS DO NASCIMENTO   TC 09   KIT NOVO BANHEIRO CONTIGUO ADAPTÁVEL   1
+
 Josina
+
 Centro 2, Caetano e Pedras de
-AUZENILDA MARIA DA SILVA
+
+ADENILZA BARROS DO NASCIMENTO   TP 07   KIT REVESTIMENTO E PINTURA INTERNA CÔMODO   2
+
 Josina
+
 Centro 2, Caetano e Pedras de
-CELIA MARIA SOARES DE BARROS NUNES
+
+ANA MARIA DE SA SILVA   TC 09   KIT NOVO BANHEIRO CONTIGUO ADAPTÁVEL   1
+
 Josina
+
 Centro 2, Caetano e Pedras de
-CICERO MANOEL DA SILVA
+
+ANA MARIA DE SA SILVA   TP 07   KIT REVESTIMENTO E PINTURA INTERNA CÔMODO   1
+
 Josina
+
 Centro 2, Caetano e Pedras de
-CICERO MANOEL DA SILVA
+
+DENICE DE SA LIMA   TP 07   KIT REVESTIMENTO E PINTURA INTERNA CÔMODO   7
+
 Josina
+
 Centro 2, Caetano e Pedras de
-CAMILA TAYANE DE SA FERREIRA
+
+EUNICE ALEXANDRINA DA SILVA   TC 09   KIT NOVO BANHEIRO CONTIGUO ADAPTÁVEL   1
+
 Josina
+
 Centro 2, Caetano e Pedras de
-CAMILA TAYANE DE SA FERREIRA
+
+EUNICE ALEXANDRINA DA SILVA   TP 08   KIT PINTURA INTERNA CÔMODO   1
+
 Josina
+
 Centro 2, Caetano e Pedras de
-JOZILDA MARIA DA CONCEICAO
+
+EDNARA RAIANNY DA SILVA   TP 07   KIT REVESTIMENTO E PINTURA INTERNA CÔMODO   1
+
 Josina
+
 Centro 2, Caetano e Pedras de
-JUCYANY GOIS DE SOUZA
+
+EDNARA RAIANNY DA SILVA   TC 09   KIT NOVO BANHEIRO CONTIGUO ADAPTÁVEL   1
+
 Josina
+
 Centro 2, Caetano e Pedras de
-JUCYANY GOIS DE SOUZA
+
+ANTONIA GOMES PEREIRA   TC 10   KIT REFORMA DE BANHEIRO   1
+
 Josina
+
 Centro 2, Caetano e Pedras de
-ANGELA MENEZES DE SA
+
+ANTONIA GOMES PEREIRA   TC 11   KIT ADAPTAÇÃO DE BANHEIRO   1
+
 Josina
+
 Centro 2, Caetano e Pedras de
-ANDREIA PATRICIA DE SOUZA
+
+ANTONIA GOMES PEREIRA   TP 07   KIT REVESTIMENTO E PINTURA INTERNA CÔMODO   4
+
 Josina
+
 Centro 2, Caetano e Pedras de
-ANDREIA PATRICIA DE SOUZA
+
+FRANCISCO SOARES DOS SANTOS   TC 07   KIT NOVO CÔMODO CONTIGUO ADAPTÁVEL   1
+
 Josina
+
 Centro 2, Caetano e Pedras de
-ANDREIA PATRICIA DE SOUZA
+
+DIEGO BARROS NASCIMENTO SOUZA   TP 06   KIT CONTRAPISO E REVESTIMENTO CERÂMICO PISO CÔMODO   7
+
 Josina
+
 Centro 2, Caetano e Pedras de
-ANNA CAROLINA DE MENEZES CARVALHO
+
+DIEGO BARROS NASCIMENTO SOUZA   TP 05   KIT RETIRADA/COLOCAÇÃO DE JANELA   2
+
 Josina
+
 Centro 2, Caetano e Pedras de
-ANNA CAROLINA DE MENEZES CARVALHO
+
+DIEGO BARROS NASCIMENTO SOUZA   TP 03   KIT INSTALAÇÕES HIDROSANITÁRIAS   1
+
 Josina
+
 Centro 2, Caetano e Pedras de
-ANNA CAROLINA DE MENEZES CARVALHO
+
+DIEGO BARROS NASCIMENTO SOUZA   TP 04   KIT RETIRADA/COLOCAÇÃO DE PORTA   1
+
 Josina
+
 Centro 2, Caetano e Pedras de
-ANNA CAROLINA DE MENEZES CARVALHO
+
+ELOISA DA SILVA   TP 07   KIT REVESTIMENTO E PINTURA INTERNA CÔMODO   5
+
 Josina
+
 Centro 2, Caetano e Pedras de
-ANNA CAROLINA DE MENEZES CARVALHO
+
+ELOISA DA SILVA   TC 10   KIT REFORMA DE BANHEIRO   1
+
 Josina
+
 Centro 2, Caetano e Pedras de
-ELISENE AUXILIADORA DA SILVA
+
+ALUISIO JOAQUIM DA SILVA   TP 08   KIT PINTURA INTERNA CÔMODO   1
+
 Josina
+
 Centro 2, Caetano e Pedras de
-ELISENE AUXILIADORA DA SILVA
+
+ALUISIO JOAQUIM DA SILVA   TC 09   KIT NOVO BANHEIRO CONTIGUO ADAPTÁVEL   1
+
 Josina
+
 Centro 2, Caetano e Pedras de
-RITA DE CASSIA DE SOUZA
+
+ODAIR JOSE DA SILVA NASCIMENTO   TP 08   KIT PINTURA INTERNA CÔMODO   3
+
 Josina
+
 Centro 2, Caetano e Pedras de
-RITA DE CASSIA DE SOUZA
+
+ODAIR JOSE DA SILVA NASCIMENTO   TC 08   KIT NOVO BANHEIRO ISOLADO ADAPTÁVEL   1
+
 Josina
+
 Centro 2, Caetano e Pedras de
-NAIANE LOPES DO NASCIMENTO SOUZA
+
+EVELINE DE SOUZA MENEZES LIMA   TP 08   KIT PINTURA INTERNA CÔMODO   3
+
 Josina
+
 Centro 2, Caetano e Pedras de
-NAIANE LOPES DO NASCIMENTO SOUZA
+
+EVELINE DE SOUZA MENEZES LIMA   TC 09   KIT NOVO BANHEIRO CONTIGUO ADAPTÁVEL   1
+
 Josina
+
 Centro 2, Caetano e Pedras de
-NAIANE LOPES DO NASCIMENTO SOUZA
+
+JANIO JOSE DOS SANTOS   TC 09   KIT NOVO BANHEIRO CONTIGUO ADAPTÁVEL   1
+
 Josina
+
 Centro 2, Caetano e Pedras de
-EDVANIA DA SILVA SANTOS
+
+JANIO JOSE DOS SANTOS   TC 13   KIT PINTURA EXTERNA CASA   1
+
 Josina
 
-ANO XVII | Nº 4027
+Centro 2, Caetano e Pedras de
 
-TC 10
+MARIA AUXILIADORA DA SILVA SOBRAL ALVES   TP 08   KIT PINTURA INTERNA CÔMODO   4
 
-KIT REFORMA DE BANHEIRO
+Josina
 
-1
+Centro 2, Caetano e Pedras de
 
-TP 07
+MARIA AUXILIADORA DA SILVA SOBRAL ALVES   TC 07   KIT NOVO CÔMODO CONTIGUO ADAPTÁVEL   1
 
-KIT REVESTIMENTO E PINTURA INTERNA CÔMODO
+Josina
 
-4
+Centro 2, Caetano e Pedras de
 
-TP 04
+MARIA AUXILIADORA DA SILVA   TP 07   KIT REVESTIMENTO E PINTURA INTERNA CÔMODO   1
 
-KIT RETIRADA/COLOCAÇÃO DE PORTA
+Josina
 
-3
+Centro 2, Caetano e Pedras de
 
-TC 12
+MARIA AUXILIADORA DA SILVA   TC 09   KIT NOVO BANHEIRO CONTIGUO ADAPTÁVEL   1
 
-KIT REVESTIMENTO E PINTURA EXTERNA CASA
+Josina
 
-1
+Centro 2, Caetano e Pedras de
 
-TP 08
+JOSE CARLOS RODRIGUES PEREIRA   TP 08   KIT PINTURA INTERNA CÔMODO   3
 
-KIT PINTURA INTERNA CÔMODO
+Josina
 
-3
+Centro 2, Caetano e Pedras de
 
-TC 07
+JOSE CARLOS RODRIGUES PEREIRA   TC 09   KIT NOVO BANHEIRO CONTIGUO ADAPTÁVEL   1
 
-KIT NOVO CÔMODO CONTIGUO ADAPTÁVEL
+Josina
 
-1
+Centro 2, Caetano e Pedras de
 
-TC 05
+JAQUELINE MARIA DE CARVALHO   TC 09   KIT NOVO BANHEIRO CONTIGUO ADAPTÁVEL   1
 
-KIT INSTALAÇÃO DE CAIXA D´ÁGUA
+Josina
 
-1
+Centro 2, Caetano e Pedras de
 
-TC 10
+JAQUELINE MARIA DE CARVALHO   TP 06   KIT CONTRAPISO E REVESTIMENTO CERÂMICO PISO CÔMODO   1
 
-KIT REFORMA DE BANHEIRO
+Josina
 
-1
+Centro 2, Caetano e Pedras de
 
-TP 06
+IVANILDA IZABEL DE BARROS SANTOS   TC 09   KIT NOVO BANHEIRO CONTIGUO ADAPTÁVEL   1
 
-KIT CONTRAPISO E REVESTIMENTO CERÂMICO PISO CÔMODO
+Josina
 
-7
+Centro 2, Caetano e Pedras de
 
-TP 08
+IVANILDA IZABEL DE BARROS SANTOS   TP 08   KIT PINTURA INTERNA CÔMODO   6
 
-KIT PINTURA INTERNA CÔMODO
+Josina
 
-7
+Centro 2, Caetano e Pedras de   KIT COBERTURA - SUBSTITUIÇÃO DE TELHA, TRAMA DE MADEIRA E
 
-TC 07
+JOAO ARISTIDES DA SILVA   TC 02   1
 
-KIT NOVO CÔMODO CONTIGUO ADAPTÁVEL
+Josina   CINTA DE AMARRAÇÃO
 
-1
+Centro 2, Caetano e Pedras de
 
-TC 09
+JOAO ARISTIDES DA SILVA   TP 05   KIT RETIRADA/COLOCAÇÃO DE JANELA   3
 
-KIT NOVO BANHEIRO CONTIGUO ADAPTÁVEL
+Josina
 
-1
+Centro 2, Caetano e Pedras de
 
-TP 08
+JOAO ARISTIDES DA SILVA   TP 06   KIT CONTRAPISO E REVESTIMENTO CERÂMICO PISO CÔMODO   5
 
-KIT PINTURA INTERNA CÔMODO
+Josina
 
-4
+Centro 2, Caetano e Pedras de
 
-TC 12
+LAURITA BELIZA BREJO   TC 06   KIT NOVO CÔMODO ISOLADO ADAPTÁVEL   1
 
-KIT REVESTIMENTO E PINTURA EXTERNA CASA
+Josina
 
-1
+Centro 2, Caetano e Pedras de
 
-TP 08
+LEONISIA GOMES DE MENEZES   TC 07   KIT NOVO CÔMODO CONTIGUO ADAPTÁVEL   1
 
-KIT PINTURA INTERNA CÔMODO
+Josina
 
-3
+Centro 2, Caetano e Pedras de
 
-TC 10
+MARIA DA GLORIA DOS SANTOS   TP 08   KIT PINTURA INTERNA CÔMODO   3
 
-KIT REFORMA DE BANHEIRO
+Josina
 
-1
+Centro 2, Caetano e Pedras de
 
-TP 04
+MARIA DA GLORIA DOS SANTOS   TC 09   KIT NOVO BANHEIRO CONTIGUO ADAPTÁVEL   1
 
-KIT RETIRADA/COLOCAÇÃO DE PORTA
+Josina
 
-1
+Centro 2, Caetano e Pedras de
 
-TP 04
+LUIZA MARIA DE CARVALHO   TC 09   KIT NOVO BANHEIRO CONTIGUO ADAPTÁVEL   1
 
-KIT RETIRADA/COLOCAÇÃO DE PORTA
+Josina
 
-3
+Centro 2, Caetano e Pedras de
 
-TC 10
+LUIZA MARIA DE CARVALHO   TP 08   KIT PINTURA INTERNA CÔMODO   1
 
-KIT REFORMA DE BANHEIRO
+Josina
 
-1
+Centro 2, Caetano e Pedras de
 
-TP 05
+MAJORY GABRIELLA DOS SANTOS   TP 08   KIT PINTURA INTERNA CÔMODO   2
 
-KIT RETIRADA/COLOCAÇÃO DE JANELA
+Josina
 
-1
+Centro 2, Caetano e Pedras de
 
-TC 07
+MAJORY GABRIELLA DOS SANTOS   TC 09   KIT NOVO BANHEIRO CONTIGUO ADAPTÁVEL   1
 
-KIT NOVO CÔMODO CONTIGUO ADAPTÁVEL
+Josina
 
-1
+Centro 2, Caetano e Pedras de
 
-TP 06
+MARIA DAS DORES MACIEL DA SILVA   TP 08   KIT PINTURA INTERNA CÔMODO   4
 
-KIT CONTRAPISO E REVESTIMENTO CERÂMICO PISO CÔMODO
+Josina
 
-7
+Centro 2, Caetano e Pedras de
 
-TC 10
+MARIA DAS DORES MACIEL DA SILVA   TC 09   KIT NOVO BANHEIRO CONTIGUO ADAPTÁVEL   1
 
-KIT REFORMA DE BANHEIRO
+Josina
 
-1
+Centro 2, Caetano e Pedras de
 
-TP 02
+MARIA DE LOURDES DE SOUZA   TC 13   KIT PINTURA EXTERNA CASA   1
 
-KIT INSTALAÇÕES ELÉTRICAS - CÔMODO
+Josina
 
-7
+Centro 2, Caetano e Pedras de
 
-TC 07
+MARIA DE LOURDES DE SOUZA   TC 09   KIT NOVO BANHEIRO CONTIGUO ADAPTÁVEL   1
 
-KIT NOVO CÔMODO CONTIGUO ADAPTÁVEL
+Josina
 
-1
+Centro 2, Caetano e Pedras de
 
-TC 10
+MARIA DO ROSARIO DA SILVA SANTOS   TC 09   KIT NOVO BANHEIRO CONTIGUO ADAPTÁVEL   1
 
-KIT REFORMA DE BANHEIRO
+Josina
 
-2
+Centro 2, Caetano e Pedras de
 
-TP 07
+MARIA DO ROSARIO DA SILVA SANTOS   TC 13   KIT PINTURA EXTERNA CASA   1
 
-KIT REVESTIMENTO E PINTURA INTERNA CÔMODO
+Josina
 
-4
+Centro 2, Caetano e Pedras de
 
-TC 09
+MARIA SALETE DO NASCIMENTO SANTOS   TC 08   KIT NOVO BANHEIRO ISOLADO ADAPTÁVEL   1
 
-KIT NOVO BANHEIRO CONTIGUO ADAPTÁVEL
+Josina
 
-1
+Centro 2, Caetano e Pedras de
 
-TP 07
+MARIA SALETE DO NASCIMENTO SANTOS   TP 07   KIT REVESTIMENTO E PINTURA INTERNA CÔMODO   1
 
-KIT REVESTIMENTO E PINTURA INTERNA CÔMODO
+Josina
 
-1
+Centro 2, Caetano e Pedras de
 
-TC 06
+MARIA DE LOURDES DA SILVA TENORIO   TC 09   KIT NOVO BANHEIRO CONTIGUO ADAPTÁVEL   1
 
-KIT NOVO CÔMODO ISOLADO ADAPTÁVEL
+Josina
 
-1
+Centro 2, Caetano e Pedras de
 
-TC 09
+MARIA DE LOURDES DA SILVA TENORIO   TP 08   KIT PINTURA INTERNA CÔMODO   5
 
-KIT NOVO BANHEIRO CONTIGUO ADAPTÁVEL
+Josina
 
-1
+Centro 2, Caetano e Pedras de
 
-TP 08
+CLISTENIA MACKJANE CLEONICE DE SOUZA   TP 05   KIT RETIRADA/COLOCAÇÃO DE JANELA   1
 
-KIT PINTURA INTERNA CÔMODO
+Josina
 
-5
+Centro 2, Caetano e Pedras de
 
-TC 07
+CLISTENIA MACKJANE CLEONICE DE SOUZA   TP 07   KIT REVESTIMENTO E PINTURA INTERNA CÔMODO   4
 
-KIT NOVO CÔMODO CONTIGUO ADAPTÁVEL
+Josina
 
-1
+Centro 2, Caetano e Pedras de
 
-TP 07
+CLISTENIA MACKJANE CLEONICE DE SOUZA   TC 10   KIT REFORMA DE BANHEIRO   1
 
-KIT REVESTIMENTO E PINTURA INTERNA CÔMODO
+Josina
 
-4
+Centro 2, Caetano e Pedras de
 
-TP 06
+JOSELITA DO NASCIMENTO   TC 09   KIT NOVO BANHEIRO CONTIGUO ADAPTÁVEL   1
 
-KIT CONTRAPISO E REVESTIMENTO CERÂMICO PISO CÔMODO
+Josina
 
-4
+Centro 2, Caetano e Pedras de
 
-TC 10
+JOSELITA DO NASCIMENTO   TP 04   KIT RETIRADA/COLOCAÇÃO DE PORTA   1
 
-KIT REFORMA DE BANHEIRO
+Josina
 
-1
+Centro 2, Caetano e Pedras de
 
-TP 04
+MARIA FERNANDA DOS SANTOS NASCIMENTO   TC 13   KIT PINTURA EXTERNA CASA   1
 
-KIT RETIRADA/COLOCAÇÃO DE PORTA
+Josina
 
-1
+Centro 2, Caetano e Pedras de
 
-TC 12
+MARIA FERNANDA DOS SANTOS NASCIMENTO   TC 09   KIT NOVO BANHEIRO CONTIGUO ADAPTÁVEL   1
 
-KIT REVESTIMENTO E PINTURA EXTERNA CASA
+Josina
 
-1
+Centro 2, Caetano e Pedras de
 
-TP 06
+LENITA TENORIO DOS SANTOS SOUZA   TC 09   KIT NOVO BANHEIRO CONTIGUO ADAPTÁVEL   1
 
-KIT CONTRAPISO E REVESTIMENTO CERÂMICO PISO CÔMODO
+Josina
 
-4
+Centro 2, Caetano e Pedras de
 
-TP 08
+LENITA TENORIO DOS SANTOS SOUZA   TP 08   KIT PINTURA INTERNA CÔMODO   2
 
-KIT PINTURA INTERNA CÔMODO
+Josina
 
-6
+Centro 2, Caetano e Pedras de
 
-TC 05
+MERCES GOMES MENEZES   TP 05   KIT RETIRADA/COLOCAÇÃO DE JANELA   2
 
-KIT INSTALAÇÃO DE CAIXA D´ÁGUA
+Josina
 
-2
+Centro 2, Caetano e Pedras de
 
-TC 10
+MERCES GOMES MENEZES   TC 09   KIT NOVO BANHEIRO CONTIGUO ADAPTÁVEL   1
 
-KIT REFORMA DE BANHEIRO
+Josina
 
-1
+Centro 2, Caetano e Pedras de
 
-TP 07
+RIKACIA MARIA DA SILVA   TP 04   KIT RETIRADA/COLOCAÇÃO DE PORTA   1
 
-KIT REVESTIMENTO E PINTURA INTERNA CÔMODO
+Josina
 
-5
+Centro 2, Caetano e Pedras de
 
-TC 09
+RIKACIA MARIA DA SILVA   TC 09   KIT NOVO BANHEIRO CONTIGUO ADAPTÁVEL   1
 
-KIT NOVO BANHEIRO CONTIGUO ADAPTÁVEL
+Josina
 
-1
+Centro 2, Caetano e Pedras de
 
-TP 08
+ROSA ANGELITA PEREIRA LOPES   TP 06   KIT CONTRAPISO E REVESTIMENTO CERÂMICO PISO CÔMODO   2
 
-KIT PINTURA INTERNA CÔMODO
+Josina
 
-3
+Centro 2, Caetano e Pedras de
 
-TP 04
+ROSA ANGELITA PEREIRA LOPES   TC 08   KIT NOVO BANHEIRO ISOLADO ADAPTÁVEL   1
 
-KIT RETIRADA/COLOCAÇÃO DE PORTA
+Josina
 
-3
+Centro 2, Caetano e Pedras de
 
-TP 06
+JOSIENE MARIA DE SA SILVA NASCIMENTO   TC 08   KIT NOVO BANHEIRO ISOLADO ADAPTÁVEL   1
 
-KIT CONTRAPISO E REVESTIMENTO CERÂMICO PISO CÔMODO
+Josina
 
-6
+Centro 2, Caetano e Pedras de
 
-TP 08
+JOSIENE MARIA DE SA SILVA NASCIMENTO   TP 08   KIT PINTURA INTERNA CÔMODO   4
 
-KIT PINTURA INTERNA CÔMODO
+Josina
 
-3
+Centro 2, Caetano e Pedras de
 
-TC 07
+JOSEVANIA MARIA DE SA SILVA   TP 08   KIT PINTURA INTERNA CÔMODO   3
 
-KIT NOVO CÔMODO CONTIGUO ADAPTÁVEL
+Josina
 
-1
+Centro 2, Caetano e Pedras de
 
-www.diariomunicipal.com.br/amupe
+JOSEVANIA MARIA DE SA SILVA   TP 07   KIT REVESTIMENTO E PINTURA INTERNA CÔMODO   1
 
-212
+Josina
 
-Pernambuco , 04 de Fevereiro de 2026 • Diário Oficial dos Municípios do Estado de Pernambuco •
 Centro 2, Caetano e Pedras de
-IVONE MARIA DA SILVA
+
+JOSEVANIA MARIA DE SA SILVA   TC 09   KIT NOVO BANHEIRO CONTIGUO ADAPTÁVEL   1
+
 Josina
+
 Centro 2, Caetano e Pedras de
-IVONE MARIA DA SILVA
+
+VITAL MANOEL DOS SANTOS   TP 07   KIT REVESTIMENTO E PINTURA INTERNA CÔMODO   2
+
 Josina
+
 Centro 2, Caetano e Pedras de
-IVONE MARIA DA SILVA
+
+VITAL MANOEL DOS SANTOS   TC 12   KIT REVESTIMENTO E PINTURA EXTERNA CASA   1
+
 Josina
+
 Centro 2, Caetano e Pedras de
-MONICA MARIA DA SILVA
+
+VITAL MANOEL DOS SANTOS   TP 06   KIT CONTRAPISO E REVESTIMENTO CERÂMICO PISO CÔMODO   2
+
 Josina
+
 Centro 2, Caetano e Pedras de
-MONICA MARIA DA SILVA
+
+VICTOR RAYLANDER DE SOUZA SANTOS   TC 12   KIT REVESTIMENTO E PINTURA EXTERNA CASA   1
+
 Josina
+
 Centro 2, Caetano e Pedras de
-MONICA MARIA DA SILVA
+
+VICTOR RAYLANDER DE SOUZA SANTOS   TP 08   KIT PINTURA INTERNA CÔMODO   6
+
 Josina
+
 Centro 2, Caetano e Pedras de
-MONICA MARIA DA SILVA
+
+VICTOR RAYLANDER DE SOUZA SANTOS   TP 09   KIT FORRO DE PVC CÔMODO   3
+
 Josina
-Centro 2, Caetano e Pedras de
-MONICA MARIA DA SILVA
+
+Centro 2, Caetano e Pedras de CLAUDIA MARIA DINIZ   TP 04   KIT RETIRADA/COLOCAÇÃO DE PORTA   2
+
 Josina
+
 Centro 2, Caetano e Pedras de
-DENISE DA SILVA LEAL
+
+CLAUDIA MARIA DINIZ   TC 10   KIT REFORMA DE BANHEIRO   1
+
 Josina
+
 Centro 2, Caetano e Pedras de
-DANIELA DA SILVA LEAL
+
+CLAUDIA MARIA DINIZ   TP 07   KIT REVESTIMENTO E PINTURA INTERNA CÔMODO   4
+
 Josina
+
 Centro 2, Caetano e Pedras de
-DANIELA DA SILVA LEAL
+
+ARICELIA BARBOSA DE MENEZES MELO   TP 04   KIT RETIRADA/COLOCAÇÃO DE PORTA   3
+
 Josina
+
 Centro 2, Caetano e Pedras de
-MARIA MIRIAM DA SILVA CAETANO
+
+ARICELIA BARBOSA DE MENEZES MELO   TC 12   KIT REVESTIMENTO E PINTURA EXTERNA CASA   1
+
 Josina
+
 Centro 2, Caetano e Pedras de
-MARIA MIRIAM DA SILVA CAETANO
+
+ARICELIA BARBOSA DE MENEZES MELO   TP 08   KIT PINTURA INTERNA CÔMODO   3
+
 Josina
+
 Centro 2, Caetano e Pedras de
-CICERO MANOEL DE SOUZA FILHO
+
+PERCIVAL DA SILVA   TC 07   KIT NOVO CÔMODO CONTIGUO ADAPTÁVEL   1
+
 Josina
+
 Centro 2, Caetano e Pedras de
-CICERO MANOEL DE SOUZA FILHO
+
+APARECIDA BARBOSA DE MENEZES BERNARDO   TC 05   KIT INSTALAÇÃO DE CAIXA D´ÁGUA   1
+
 Josina
+
 Centro 2, Caetano e Pedras de
-MARIA DO SOCORRO DA SILVA
+
+APARECIDA BARBOSA DE MENEZES BERNARDO   TC 10   KIT REFORMA DE BANHEIRO   1
+
 Josina
+
 Centro 2, Caetano e Pedras de
-MARIA DO SOCORRO DA SILVA
+
+APARECIDA BARBOSA DE MENEZES BERNARDO   TP 06   KIT CONTRAPISO E REVESTIMENTO CERÂMICO PISO CÔMODO   7
+
 Josina
+
 Centro 2, Caetano e Pedras de
-DENISE MENEZES LOPES DE SOUZA
+
+APARECIDA BARBOSA DE MENEZES BERNARDO   TP 08   KIT PINTURA INTERNA CÔMODO   7
+
 Josina
+
 Centro 2, Caetano e Pedras de
-DENISE MENEZES LOPES DE SOUZA
+
+DALVA LUCIA MENEZES FERRAZ   TC 07   KIT NOVO CÔMODO CONTIGUO ADAPTÁVEL   1
+
 Josina
+
 Centro 2, Caetano e Pedras de
-DENISE MENEZES LOPES DE SOUZA
+
+FERDINANDO PEREIRA GOMES NASCIMENTO   TC 09   KIT NOVO BANHEIRO CONTIGUO ADAPTÁVEL   1
+
 Josina
+
 Centro 2, Caetano e Pedras de
-VILANI ENEDINA DA SILVA PAULINO
+
+FERDINANDO PEREIRA GOMES NASCIMENTO   TP 08   KIT PINTURA INTERNA CÔMODO   4
+
 Josina
+
 Centro 2, Caetano e Pedras de
-VILANI ENEDINA DA SILVA PAULINO
+
+EMIDIO PAULINO DE BARROS   TC 12   KIT REVESTIMENTO E PINTURA EXTERNA CASA   1
+
 Josina
+
 Centro 2, Caetano e Pedras de
-THAINARA DOS SANTOS MONTEIRO
+
+EMIDIO PAULINO DE BARROS   TP 08   KIT PINTURA INTERNA CÔMODO   3
+
 Josina
+
 Centro 2, Caetano e Pedras de
-THAINARA DOS SANTOS MONTEIRO
+
+EMIDIO PAULINO DE BARROS   TC 10   KIT REFORMA DE BANHEIRO   1
+
 Josina
+
 Centro 2, Caetano e Pedras de
-ROSEMERY BARROS DA SILVA
+
+EMIDIO PAULINO DE BARROS   TP 04   KIT RETIRADA/COLOCAÇÃO DE PORTA   1
+
 Josina
+
 Centro 2, Caetano e Pedras de
-ROGELANE ALVES DE SOUZA ARAUJO
+
+ANA CRISTINA PEREIRA DA SILVA   TP 04   KIT RETIRADA/COLOCAÇÃO DE PORTA   3
+
 Josina
+
 Centro 2, Caetano e Pedras de
-IRAIDES DE BARROS SANTOS
+
+ANA CRISTINA PEREIRA DA SILVA   TC 10   KIT REFORMA DE BANHEIRO   1
+
 Josina
+
 Centro 2, Caetano e Pedras de
-IRAIDES DE BARROS SANTOS
+
+ANA CRISTINA PEREIRA DA SILVA   TP 05   KIT RETIRADA/COLOCAÇÃO DE JANELA   1
+
 Josina
+
 Centro 2, Caetano e Pedras de
-LAIANE MIRELA DA SLVA
+
+TAISA RAFAELA DO NASCIMENTO SILVA   TC 07   KIT NOVO CÔMODO CONTIGUO ADAPTÁVEL   1
+
 Josina
+
 Centro 2, Caetano e Pedras de
-LAIANE MIRELA DA SLVA
+
+AUZENILDA MARIA DA SILVA   TP 06   KIT CONTRAPISO E REVESTIMENTO CERÂMICO PISO CÔMODO   7
+
 Josina
+
 Centro 2, Caetano e Pedras de
-LINDOMAR FREIRE DE BARROS
+
+AUZENILDA MARIA DA SILVA   TC 10   KIT REFORMA DE BANHEIRO   1
+
 Josina
+
 Centro 2, Caetano e Pedras de
-LINDOMAR FREIRE DE BARROS
+
+AUZENILDA MARIA DA SILVA   TP 02   KIT INSTALAÇÕES ELÉTRICAS - CÔMODO   7
+
 Josina
+
 Centro 2, Caetano e Pedras de
-LINDOMAR FREIRE DE BARROS
+
+CELIA MARIA SOARES DE BARROS NUNES   TC 07   KIT NOVO CÔMODO CONTIGUO ADAPTÁVEL   1
+
 Josina
+
 Centro 2, Caetano e Pedras de
-JOCEANE DE SOUZA BARROS
+
+CICERO MANOEL DA SILVA   TC 10   KIT REFORMA DE BANHEIRO   2
+
 Josina
+
 Centro 2, Caetano e Pedras de
-JOCEANE DE SOUZA BARROS
+
+CICERO MANOEL DA SILVA   TP 07   KIT REVESTIMENTO E PINTURA INTERNA CÔMODO   4
+
 Josina
+
 Centro 2, Caetano e Pedras de
-JOCEANE DE SOUZA BARROS
+
+CAMILA TAYANE DE SA FERREIRA   TC 09   KIT NOVO BANHEIRO CONTIGUO ADAPTÁVEL   1
+
 Josina
+
 Centro 2, Caetano e Pedras de
-QUITERIA DA CONCEICAO MENEZES SILVA
+
+CAMILA TAYANE DE SA FERREIRA   TP 07   KIT REVESTIMENTO E PINTURA INTERNA CÔMODO   1
+
 Josina
+
 Centro 2, Caetano e Pedras de
-QUITERIA DA CONCEICAO MENEZES SILVA
+
+JOZILDA MARIA DA CONCEICAO   TC 06   KIT NOVO CÔMODO ISOLADO ADAPTÁVEL   1
+
 Josina
+
 Centro 2, Caetano e Pedras de
-LUCICLEIDE MARIA DA SILVA
+
+JUCYANY GOIS DE SOUZA   TC 09   KIT NOVO BANHEIRO CONTIGUO ADAPTÁVEL   1
+
 Josina
+
 Centro 2, Caetano e Pedras de
-LUCICLEIDE MARIA DA SILVA
+
+JUCYANY GOIS DE SOUZA   TP 08   KIT PINTURA INTERNA CÔMODO   5
+
 Josina
+
 Centro 2, Caetano e Pedras de
-LUCICLEIDE MARIA DA SILVA
+
+ANGELA MENEZES DE SA   TC 07   KIT NOVO CÔMODO CONTIGUO ADAPTÁVEL   1
+
 Josina
+
 Centro 2, Caetano e Pedras de
-LUCIA HELENA DE SOUZA
+
+ANDREIA PATRICIA DE SOUZA   TP 07   KIT REVESTIMENTO E PINTURA INTERNA CÔMODO   4
+
 Josina
+
 Centro 2, Caetano e Pedras de
-LUCIA HELENA DE SOUZA
+
+ANDREIA PATRICIA DE SOUZA   TP 06   KIT CONTRAPISO E REVESTIMENTO CERÂMICO PISO CÔMODO   4
+
 Josina
+
 Centro 2, Caetano e Pedras de
-LUCIA HELENA DE SOUZA
+
+ANDREIA PATRICIA DE SOUZA   TC 10   KIT REFORMA DE BANHEIRO   1
+
 Josina
+
 Centro 2, Caetano e Pedras de
-LUCIA HELENA DE SOUZA
+
+ANNA CAROLINA DE MENEZES CARVALHO   TP 04   KIT RETIRADA/COLOCAÇÃO DE PORTA   1
+
 Josina
+
 Centro 2, Caetano e Pedras de
-TAMIRES TATIANE DO NASCIMENTO SILVA
+
+ANNA CAROLINA DE MENEZES CARVALHO   TC 12   KIT REVESTIMENTO E PINTURA EXTERNA CASA   1
+
 Josina
+
 Centro 2, Caetano e Pedras de
-TAMIRES TATIANE DO NASCIMENTO SILVA
+
+ANNA CAROLINA DE MENEZES CARVALHO   TP 06   KIT CONTRAPISO E REVESTIMENTO CERÂMICO PISO CÔMODO   4
+
 Josina
+
 Centro 2, Caetano e Pedras de
-ROSIANE MARGARIDA DA CONCEICAO BATISTA
+
+ANNA CAROLINA DE MENEZES CARVALHO   TP 08   KIT PINTURA INTERNA CÔMODO   6
+
 Josina
+
 Centro 2, Caetano e Pedras de
-ROSIANE MARGARIDA DA CONCEICAO BATISTA
-Josina
-Centro 2, Caetano e Pedras de MARIA LUCINEIA DA SILVA MARQUES
 
-ANO XVII | Nº 4027
+ANNA CAROLINA DE MENEZES CARVALHO   TC 05   KIT INSTALAÇÃO DE CAIXA D´ÁGUA   2
+
+Josina
 
-TC 12
+Centro 2, Caetano e Pedras de
 
-KIT REVESTIMENTO E PINTURA EXTERNA CASA
+ELISENE AUXILIADORA DA SILVA   TC 10   KIT REFORMA DE BANHEIRO   1
 
-1
+Josina
 
-TP 09
+Centro 2, Caetano e Pedras de
 
-KIT FORRO DE PVC CÔMODO
+ELISENE AUXILIADORA DA SILVA   TP 07   KIT REVESTIMENTO E PINTURA INTERNA CÔMODO   5
 
-4
+Josina
 
-TP 08
+Centro 2, Caetano e Pedras de
 
-KIT PINTURA INTERNA CÔMODO
+RITA DE CASSIA DE SOUZA   TC 09   KIT NOVO BANHEIRO CONTIGUO ADAPTÁVEL   1
 
-5
+Josina
 
-TP 08
+Centro 2, Caetano e Pedras de
 
-KIT PINTURA INTERNA CÔMODO
+RITA DE CASSIA DE SOUZA   TP 08   KIT PINTURA INTERNA CÔMODO   3
 
-4
+Josina
 
-TP 04
+Centro 2, Caetano e Pedras de
 
-KIT RETIRADA/COLOCAÇÃO DE PORTA
+NAIANE LOPES DO NASCIMENTO SOUZA   TP 04   KIT RETIRADA/COLOCAÇÃO DE PORTA   3
 
-1
+Josina
 
-TP 07
+Centro 2, Caetano e Pedras de
 
-KIT REVESTIMENTO E PINTURA INTERNA CÔMODO
+NAIANE LOPES DO NASCIMENTO SOUZA   TP 06   KIT CONTRAPISO E REVESTIMENTO CERÂMICO PISO CÔMODO   6
 
-2
+Josina
 
-TP 05
+Centro 2, Caetano e Pedras de
 
-KIT RETIRADA/COLOCAÇÃO DE JANELA
+NAIANE LOPES DO NASCIMENTO SOUZA   TP 08   KIT PINTURA INTERNA CÔMODO   3
 
-1
+Josina
 
-TC 12
+Centro 2, Caetano e Pedras de
 
-KIT REVESTIMENTO E PINTURA EXTERNA CASA
+EDVANIA DA SILVA SANTOS   TC 07   KIT NOVO CÔMODO CONTIGUO ADAPTÁVEL   1
 
-1
+Josina
 
-TP 08
+Centro 2, Caetano e Pedras de
 
-KIT PINTURA INTERNA CÔMODO
+IVONE MARIA DA SILVA   TC 12   KIT REVESTIMENTO E PINTURA EXTERNA CASA   1
 
-4
+Josina
 
-TC 09
+Centro 2, Caetano e Pedras de
 
-KIT NOVO BANHEIRO CONTIGUO ADAPTÁVEL
+IVONE MARIA DA SILVA   TP 09   KIT FORRO DE PVC CÔMODO   4
 
-1
+Josina
 
-TP 09
+Centro 2, Caetano e Pedras de
 
-KIT FORRO DE PVC CÔMODO
+IVONE MARIA DA SILVA   TP 08   KIT PINTURA INTERNA CÔMODO   5
 
-5
+Josina
 
-TP 06
+Centro 2, Caetano e Pedras de
 
-KIT CONTRAPISO E REVESTIMENTO CERÂMICO PISO CÔMODO
+MONICA MARIA DA SILVA   TP 08   KIT PINTURA INTERNA CÔMODO   4
 
-6
+Josina
 
-TP 04
+Centro 2, Caetano e Pedras de
 
-KIT RETIRADA/COLOCAÇÃO DE PORTA
+MONICA MARIA DA SILVA   TP 04   KIT RETIRADA/COLOCAÇÃO DE PORTA   1
 
-3
+Josina
 
-TP 08
+Centro 2, Caetano e Pedras de
 
-KIT PINTURA INTERNA CÔMODO
+MONICA MARIA DA SILVA   TP 07   KIT REVESTIMENTO E PINTURA INTERNA CÔMODO   2
 
-5
+Josina
 
-TC 09
+Centro 2, Caetano e Pedras de
 
-KIT NOVO BANHEIRO CONTIGUO ADAPTÁVEL
+MONICA MARIA DA SILVA   TP 05   KIT RETIRADA/COLOCAÇÃO DE JANELA   1
 
-1
+Josina
 
-TP 07
+Centro 2, Caetano e Pedras de
 
-KIT REVESTIMENTO E PINTURA INTERNA CÔMODO
+MONICA MARIA DA SILVA   TC 12   KIT REVESTIMENTO E PINTURA EXTERNA CASA   1
 
-5
+Josina
 
-TC 12
+Centro 2, Caetano e Pedras de
 
-KIT REVESTIMENTO E PINTURA EXTERNA CASA
+DENISE DA SILVA LEAL   TP 08   KIT PINTURA INTERNA CÔMODO   4
 
-1
+Josina
 
-TP 08
+Centro 2, Caetano e Pedras de
 
-KIT PINTURA INTERNA CÔMODO
+DANIELA DA SILVA LEAL   TC 09   KIT NOVO BANHEIRO CONTIGUO ADAPTÁVEL   1
 
-6
+Josina
 
-TC 09
+Centro 2, Caetano e Pedras de
 
-KIT NOVO BANHEIRO CONTIGUO ADAPTÁVEL
+DANIELA DA SILVA LEAL   TP 09   KIT FORRO DE PVC CÔMODO   5
 
-1
+Josina
 
-TC 13
+Centro 2, Caetano e Pedras de
 
-KIT PINTURA EXTERNA CASA
+MARIA MIRIAM DA SILVA CAETANO   TP 06   KIT CONTRAPISO E REVESTIMENTO CERÂMICO PISO CÔMODO   6
 
-1
+Josina
 
-TP 06
+Centro 2, Caetano e Pedras de
 
-KIT CONTRAPISO E REVESTIMENTO CERÂMICO PISO CÔMODO
+MARIA MIRIAM DA SILVA CAETANO   TP 04   KIT RETIRADA/COLOCAÇÃO DE PORTA   3
 
-1
+Josina
 
-TC 09
+Centro 2, Caetano e Pedras de
 
-KIT NOVO BANHEIRO CONTIGUO ADAPTÁVEL
+CICERO MANOEL DE SOUZA FILHO   TP 08   KIT PINTURA INTERNA CÔMODO   5
 
-1
+Josina
 
-TC 09
+Centro 2, Caetano e Pedras de
 
-KIT NOVO BANHEIRO CONTIGUO ADAPTÁVEL
+CICERO MANOEL DE SOUZA FILHO   TC 09   KIT NOVO BANHEIRO CONTIGUO ADAPTÁVEL   1
 
-1
+Josina
 
-TC 10
+Centro 2, Caetano e Pedras de
 
-KIT REFORMA DE BANHEIRO
+MARIA DO SOCORRO DA SILVA   TP 07   KIT REVESTIMENTO E PINTURA INTERNA CÔMODO   5
 
-1
+Josina
 
-TC 07
+Centro 2, Caetano e Pedras de
 
-KIT NOVO CÔMODO CONTIGUO ADAPTÁVEL
+MARIA DO SOCORRO DA SILVA   TC 12   KIT REVESTIMENTO E PINTURA EXTERNA CASA   1
 
-1
+Josina
 
-TC 07
+Centro 2, Caetano e Pedras de
 
-KIT NOVO CÔMODO CONTIGUO ADAPTÁVEL
+DENISE MENEZES LOPES DE SOUZA   TP 08   KIT PINTURA INTERNA CÔMODO   6
 
-1
+Josina
 
-TC 07
+Centro 2, Caetano e Pedras de
 
-KIT NOVO CÔMODO CONTIGUO ADAPTÁVEL
+DENISE MENEZES LOPES DE SOUZA   TC 09   KIT NOVO BANHEIRO CONTIGUO ADAPTÁVEL   1
 
-1
+Josina
 
-TP 08
+Centro 2, Caetano e Pedras de
 
-KIT PINTURA INTERNA CÔMODO
+DENISE MENEZES LOPES DE SOUZA   TC 13   KIT PINTURA EXTERNA CASA   1
 
-4
+Josina
 
-TC 09
+Centro 2, Caetano e Pedras de
 
-KIT NOVO BANHEIRO CONTIGUO ADAPTÁVEL
+VILANI ENEDINA DA SILVA PAULINO   TP 06   KIT CONTRAPISO E REVESTIMENTO CERÂMICO PISO CÔMODO   1
 
-1
+Josina
 
-TP 08
+Centro 2, Caetano e Pedras de
 
-KIT PINTURA INTERNA CÔMODO
+VILANI ENEDINA DA SILVA PAULINO   TC 09   KIT NOVO BANHEIRO CONTIGUO ADAPTÁVEL   1
 
-5
+Josina
 
-TP 04
+Centro 2, Caetano e Pedras de
 
-KIT RETIRADA/COLOCAÇÃO DE PORTA
+THAINARA DOS SANTOS MONTEIRO   TC 09   KIT NOVO BANHEIRO CONTIGUO ADAPTÁVEL   1
 
-1
+Josina
 
-TP 05
+Centro 2, Caetano e Pedras de
 
-KIT RETIRADA/COLOCAÇÃO DE JANELA
+THAINARA DOS SANTOS MONTEIRO   TC 10   KIT REFORMA DE BANHEIRO   1
 
-1
+Josina
 
-TC 09
+Centro 2, Caetano e Pedras de
 
-KIT NOVO BANHEIRO CONTIGUO ADAPTÁVEL
+ROSEMERY BARROS DA SILVA   TC 07   KIT NOVO CÔMODO CONTIGUO ADAPTÁVEL   1
 
-1
+Josina
 
-TP 05
+Centro 2, Caetano e Pedras de
 
-KIT RETIRADA/COLOCAÇÃO DE JANELA
+ROGELANE ALVES DE SOUZA ARAUJO   TC 07   KIT NOVO CÔMODO CONTIGUO ADAPTÁVEL   1
 
-1
+Josina
 
-TC 09
+Centro 2, Caetano e Pedras de
 
-KIT NOVO BANHEIRO CONTIGUO ADAPTÁVEL
+IRAIDES DE BARROS SANTOS   TC 07   KIT NOVO CÔMODO CONTIGUO ADAPTÁVEL   1
 
-1
+Josina
 
-TP 08
+Centro 2, Caetano e Pedras de
 
-KIT PINTURA INTERNA CÔMODO
+IRAIDES DE BARROS SANTOS   TP 08   KIT PINTURA INTERNA CÔMODO   4
 
-5
+Josina
 
-TC 09
+Centro 2, Caetano e Pedras de
 
-KIT NOVO BANHEIRO CONTIGUO ADAPTÁVEL
+LAIANE MIRELA DA SLVA   TC 09   KIT NOVO BANHEIRO CONTIGUO ADAPTÁVEL   1
 
-1
+Josina
 
-TP 08
+Centro 2, Caetano e Pedras de
 
-KIT PINTURA INTERNA CÔMODO
+LAIANE MIRELA DA SLVA   TP 08   KIT PINTURA INTERNA CÔMODO   5
 
-6
+Josina
 
-TP 08
+Centro 2, Caetano e Pedras de
 
-KIT PINTURA INTERNA CÔMODO
+LINDOMAR FREIRE DE BARROS   TP 04   KIT RETIRADA/COLOCAÇÃO DE PORTA   1
 
-6
+Josina
 
-TP 02
+Centro 2, Caetano e Pedras de
 
-KIT INSTALAÇÕES ELÉTRICAS - CÔMODO
+LINDOMAR FREIRE DE BARROS   TP 05   KIT RETIRADA/COLOCAÇÃO DE JANELA   1
 
-2
+Josina
 
-TC 09
+Centro 2, Caetano e Pedras de
 
-KIT NOVO BANHEIRO CONTIGUO ADAPTÁVEL
+LINDOMAR FREIRE DE BARROS   TC 09   KIT NOVO BANHEIRO CONTIGUO ADAPTÁVEL   1
 
-1
+Josina
 
-TP 04
+Centro 2, Caetano e Pedras de
 
-KIT RETIRADA/COLOCAÇÃO DE PORTA
+JOCEANE DE SOUZA BARROS   TP 05   KIT RETIRADA/COLOCAÇÃO DE JANELA   1
 
-1
+Josina
 
-TC 10
+Centro 2, Caetano e Pedras de
 
-KIT REFORMA DE BANHEIRO
+JOCEANE DE SOUZA BARROS   TC 09   KIT NOVO BANHEIRO CONTIGUO ADAPTÁVEL   1
 
-1
+Josina
 
-TP 06
+Centro 2, Caetano e Pedras de
 
-KIT CONTRAPISO E REVESTIMENTO CERÂMICO PISO CÔMODO
+JOCEANE DE SOUZA BARROS   TP 08   KIT PINTURA INTERNA CÔMODO   5
 
-6
+Josina
 
-TP 08
+Centro 2, Caetano e Pedras de
 
-KIT PINTURA INTERNA CÔMODO
+QUITERIA DA CONCEICAO MENEZES SILVA   TC 09   KIT NOVO BANHEIRO CONTIGUO ADAPTÁVEL   1
 
-4
+Josina
 
-TC 09
+Centro 2, Caetano e Pedras de
 
-KIT NOVO BANHEIRO CONTIGUO ADAPTÁVEL
+QUITERIA DA CONCEICAO MENEZES SILVA   TP 08   KIT PINTURA INTERNA CÔMODO   6
 
-1
+Josina
 
-TP 08
+Centro 2, Caetano e Pedras de
 
-KIT PINTURA INTERNA CÔMODO
+LUCICLEIDE MARIA DA SILVA   TP 08   KIT PINTURA INTERNA CÔMODO   6
 
-3
+Josina
 
-TC 09
+Centro 2, Caetano e Pedras de
 
-KIT NOVO BANHEIRO CONTIGUO ADAPTÁVEL
+LUCICLEIDE MARIA DA SILVA   TP 02   KIT INSTALAÇÕES ELÉTRICAS - CÔMODO   2
 
-1
+Josina
 
-TP 08
+Centro 2, Caetano e Pedras de
 
-KIT PINTURA INTERNA CÔMODO
+LUCICLEIDE MARIA DA SILVA   TC 09   KIT NOVO BANHEIRO CONTIGUO ADAPTÁVEL   1
 
-5
+Josina
 
-TC 07
+Centro 2, Caetano e Pedras de
 
-KIT NOVO CÔMODO CONTIGUO ADAPTÁVEL
+LUCIA HELENA DE SOUZA   TP 04   KIT RETIRADA/COLOCAÇÃO DE PORTA   1
 
-1
+Josina
 
-www.diariomunicipal.com.br/amupe
+Centro 2, Caetano e Pedras de
 
-213
+LUCIA HELENA DE SOUZA   TC 10   KIT REFORMA DE BANHEIRO   1
 
-Pernambuco , 04 de Fevereiro de 2026 • Diário Oficial dos Municípios do Estado de Pernambuco •
 Josina
+
 Centro 2, Caetano e Pedras de
-IARA DE SOUZA SILVA
+
+LUCIA HELENA DE SOUZA   TP 06   KIT CONTRAPISO E REVESTIMENTO CERÂMICO PISO CÔMODO   6
+
 Josina
+
 Centro 2, Caetano e Pedras de
-IARA DE SOUZA SILVA
+
+LUCIA HELENA DE SOUZA   TP 08   KIT PINTURA INTERNA CÔMODO   4
+
 Josina
+
 Centro 2, Caetano e Pedras de
-ADELMO MARQUES DE SA
+
+TAMIRES TATIANE DO NASCIMENTO SILVA   TC 09   KIT NOVO BANHEIRO CONTIGUO ADAPTÁVEL   1
+
 Josina
+
 Centro 2, Caetano e Pedras de
-ADELMO MARQUES DE SA
+
+TAMIRES TATIANE DO NASCIMENTO SILVA   TP 08   KIT PINTURA INTERNA CÔMODO   3
+
 Josina
+
 Centro 2, Caetano e Pedras de
-ELISANGELA NOVAES LEAL
+
+ROSIANE MARGARIDA DA CONCEICAO BATISTA   TC 09   KIT NOVO BANHEIRO CONTIGUO ADAPTÁVEL   1
+
 Josina
+
 Centro 2, Caetano e Pedras de
-ELISANGELA NOVAES LEAL
+
+ROSIANE MARGARIDA DA CONCEICAO BATISTA   TP 08   KIT PINTURA INTERNA CÔMODO   5
+
 Josina
+
+Centro 2, Caetano e Pedras de MARIA LUCINEIA DA SILVA MARQUES   TC 07   KIT NOVO CÔMODO CONTIGUO ADAPTÁVEL   1
 
-ANO XVII | Nº 4027
+Josina
 
-TC 09
+Centro 2, Caetano e Pedras de
 
-KIT NOVO BANHEIRO CONTIGUO ADAPTÁVEL
+IARA DE SOUZA SILVA   TC 09   KIT NOVO BANHEIRO CONTIGUO ADAPTÁVEL   1
 
-1
+Josina
 
-TP 04
+Centro 2, Caetano e Pedras de
 
-KIT RETIRADA/COLOCAÇÃO DE PORTA
+IARA DE SOUZA SILVA   TP 04   KIT RETIRADA/COLOCAÇÃO DE PORTA   1
 
-1
+Josina
 
-TC 08
+Centro 2, Caetano e Pedras de
 
-KIT NOVO BANHEIRO ISOLADO ADAPTÁVEL
+ADELMO MARQUES DE SA   TC 08   KIT NOVO BANHEIRO ISOLADO ADAPTÁVEL   1
 
-1
+Josina
 
-TP 04
+Centro 2, Caetano e Pedras de
 
-KIT RETIRADA/COLOCAÇÃO DE PORTA
+ADELMO MARQUES DE SA   TP 04   KIT RETIRADA/COLOCAÇÃO DE PORTA   1
 
-1
+Josina
 
-TP 06
+Centro 2, Caetano e Pedras de
 
-KIT CONTRAPISO E REVESTIMENTO CERÂMICO PISO CÔMODO
+ELISANGELA NOVAES LEAL   TP 06   KIT CONTRAPISO E REVESTIMENTO CERÂMICO PISO CÔMODO   2
 
-2
+Josina
 
-TC 12
+Centro 2, Caetano e Pedras de
 
-KIT REVESTIMENTO E PINTURA EXTERNA CASA
+ELISANGELA NOVAES LEAL   TC 12   KIT REVESTIMENTO E PINTURA EXTERNA CASA   1
 
-1
+Josina
 
-Publicado por:
-Cíntia Alencar de Souza
+Publicado por: Cíntia Alencar de Souza

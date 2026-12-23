@@ -5,875 +5,456 @@ municipio: "CABO DE SANTO AGOSTINHO"
 tipo: "Decreto"
 numero: "2889"
 data: 2026-09-09
+ementa: "HOMOLOGA O RESULTADO DO ENQUADRAMENTO DOS GRUPOS FAMILIARES NO ÂMBITO DO PROGRAMA DE REGULARIZAÇÃO FUNDIÁRIA E MELHORIA HABITACIONAL – REGMEL/FDS, REFERENTE AO NÚCLEO URBANO INFORMAL CONSOLIDADO ARMINDO DA PAZ, E DÁ OUTRAS PROVIDÊNCIAS"
 ano: "2026"
-revogada: false
+revogada: null
 versao_texto: "publicação original"
+extrator: "geometria-colunas-v3"
+sha256_pdf: "70f35dcdfe368aaa5b535bf353b5507643b51f92f588a59ed431e23a78550994"
 publicacao: "Diário Oficial de 17/09/2026"
 data_publicacao: 2026-09-17
 codigo_identificador: "FE6D7E9A"
 fonte: "https://www-storage.voxtecnologia.com.br/?m=sigpub.publicacao&f=365&i=publicado_115899_2026-09-16_3c11baf53eca27a3eac27626111a7860.pdf"
-baixado_em: 2026-10-15
+baixado_em: 2026-12-23
 ---
 # DECRETO Nº 2.889 DE 09 DE SETEMBRO DE 2026
 
 DECRETO Nº 2.889 DE 09 DE SETEMBRO DE 2026
-HOMOLOGA O RESULTADO DO ENQUADRAMENTO DOS GRUPOS FAMILIARES NO ÂMBITO DO PROGRAMA DE
-REGULARIZAÇÃO FUNDIÁRIA E MELHORIA HABITACIONAL – REGMEL/FDS, REFERENTE AO NÚCLEO URBANO
-INFORMAL CONSOLIDADO ARMINDO DA PAZ, E DÁ OUTRAS PROVIDÊNCIAS
-O PREFEITO DO MUNICÍPIO DO CABO DE SANTO AGOSTINHO, no uso das atribuições legais que lhe são conferidas pela Lei Orgânica
-Municipal,
-CONSIDERANDO a Lei Federal nº 13.465, de 11 de julho de 2017, que dispõe, dentre outras matérias, sobre a Regularização Fundiária Urbana –
-REURB, e o Decreto Federal nº 9.310, de 15 de março de 2018, que a regulamenta;
+
+HOMOLOGA O RESULTADO DO ENQUADRAMENTO DOS GRUPOS FAMILIARES NO ÂMBITO DO PROGRAMA DE REGULARIZAÇÃO FUNDIÁRIA E MELHORIA HABITACIONAL – REGMEL/FDS, REFERENTE AO NÚCLEO URBANO INFORMAL CONSOLIDADO ARMINDO DA PAZ, E DÁ OUTRAS PROVIDÊNCIAS
+
+O PREFEITO DO MUNICÍPIO DO CABO DE SANTO AGOSTINHO, no uso das atribuições legais que lhe são conferidas pela Lei Orgânica Municipal,
+
+CONSIDERANDO a Lei Federal nº 13.465, de 11 de julho de 2017, que dispõe, dentre outras matérias, sobre a Regularização Fundiária Urbana – REURB, e o Decreto Federal nº 9.310, de 15 de março de 2018, que a regulamenta;
+
 CONSIDERANDO a Lei Federal nº 14.620, de 13 de julho de 2023, que dispõe sobre o Programa Minha Casa, Minha Vida – PMCMV;
-CONSIDERANDO o Decreto Federal nº 12.260, de 28 de novembro de 2024, que instituiu o Programa Periferia Viva, coordenado pelo Ministério
-das Cidades;
-CONSIDERANDO a Resolução CCFDS nº 245, de 27 de novembro de 2024, que instituiu o Programa Periferia Viva – Regularização e Melhorias,
-destinado à promoção da regularização fundiária urbana e melhoria habitacional em áreas ocupadas por população de baixa renda;
-CONSIDERANDO a Instrução Normativa nº 2, de 21 de janeiro de 2021, e suas alterações, que estabelece procedimentos aplicáveis às ações de
-regularização fundiária e melhoria habitacional no âmbito do Programa;
-CONSIDERANDO o Decreto Municipal nº 2.840, de 11 de junho de 2026, que instaurou o Procedimento Administrativo de Regularização
-Fundiária Urbana de Interesse Social – REURB-S do Núcleo Urbano Informal Consolidado Armindo da Paz e reconheceu o interesse social da área
-objeto da regularização;
-CONSIDERANDO a Portaria SMRI nº 003/2026, em sua versão retificada, que designou a Equipe Técnica responsável pela instrução
-complementar, condução, saneamento e análise do Procedimento Administrativo de Regularização Fundiária Urbana de Interesse Social – REURB-S
-do Núcleo Urbano Informal Consolidado Armindo da Paz;
-CONSIDERANDO que o Núcleo Urbano Informal Consolidado Armindo da Paz integra território contemplado por ações de regularização
-fundiária e melhoria habitacional no âmbito do Programa Periferia Viva – Regularização e Melhorias;
-CONSIDERANDO que, no âmbito do Programa de Regularização Fundiária e Melhoria Habitacional – REGMEL/FDS, os levantamentos e
-cadastros das famílias são realizados pelo Agente Executor, responsável pela coleta e apresentação das informações necessárias ao processamento
-dos beneficiários;
-CONSIDERANDO que os cadastros realizados pelo Agente Executor são submetidos à Caixa Econômica Federal – CAIXA para análise das
-informações cadastrais e financeiras e verificação do enquadramento dos grupos familiares, segundo os critérios estabelecidos pelo Programa;
-CONSIDERANDO que a verificação das informações cadastrais e financeiras para fins de enquadramento considera as bases e sistemas aplicáveis
-no âmbito do Programa, incluindo o Cadastro Único para Programas Sociais do Governo Federal – CadÚnico, o Cadastro de Participantes do Fundo
-de Garantia do Tempo de Serviço – FGTS, a Relação Anual de Informações Sociais – RAIS, o Cadastro Nacional de Mutuários – CADMUT, o
-www.diariomunicipal.com.br/amupe
 
-171
+CONSIDERANDO o Decreto Federal nº 12.260, de 28 de novembro de 2024, que instituiu o Programa Periferia Viva, coordenado pelo Ministério das Cidades;
 
-Pernambuco , 17 de Setembro de 2026 • Diário Oficial dos Municípios do Estado de Pernambuco •
+CONSIDERANDO a Resolução CCFDS nº 245, de 27 de novembro de 2024, que instituiu o Programa Periferia Viva – Regularização e Melhorias, destinado à promoção da regularização fundiária urbana e melhoria habitacional em áreas ocupadas por população de baixa renda;
 
-ANO XVII | Nº 4184
+CONSIDERANDO a Instrução Normativa nº 2, de 21 de janeiro de 2021, e suas alterações, que estabelece procedimentos aplicáveis às ações de regularização fundiária e melhoria habitacional no âmbito do Programa;
 
-Cadastro Informativo de Créditos não Quitados do Setor Público Federal – CADIN, o Sistema Integrado de Administração de Carteiras Imobiliárias
-– SIACI e o Sistema de Cadastramento de Pessoa Física – SICPF;
-CONSIDERANDO que, após a aprovação dos cadastros e do respectivo enquadramento pela CAIXA, compete ao Agente Executor promover a
-formalização e a assinatura dos contratos com os beneficiários, observadas as regras do Programa;
-CONSIDERANDO a necessidade de formalizar, no âmbito do procedimento administrativo de REURB-S já instaurado, o resultado do
-enquadramento dos grupos familiares processado no âmbito do REGMEL/FDS, para fins de continuidade das ações de regularização fundiária;
+CONSIDERANDO o Decreto Municipal nº 2.840, de 11 de junho de 2026, que instaurou o Procedimento Administrativo de Regularização Fundiária Urbana de Interesse Social – REURB-S do Núcleo Urbano Informal Consolidado Armindo da Paz e reconheceu o interesse social da área objeto da regularização;
+
+CONSIDERANDO a Portaria SMRI nº 003/2026, em sua versão retificada, que designou a Equipe Técnica responsável pela instrução complementar, condução, saneamento e análise do Procedimento Administrativo de Regularização Fundiária Urbana de Interesse Social – REURB-S do Núcleo Urbano Informal Consolidado Armindo da Paz;
+
+CONSIDERANDO que o Núcleo Urbano Informal Consolidado Armindo da Paz integra território contemplado por ações de regularização fundiária e melhoria habitacional no âmbito do Programa Periferia Viva – Regularização e Melhorias;
+
+CONSIDERANDO que, no âmbito do Programa de Regularização Fundiária e Melhoria Habitacional – REGMEL/FDS, os levantamentos e cadastros das famílias são realizados pelo Agente Executor, responsável pela coleta e apresentação das informações necessárias ao processamento dos beneficiários;
+
+CONSIDERANDO que os cadastros realizados pelo Agente Executor são submetidos à Caixa Econômica Federal – CAIXA para análise das informações cadastrais e financeiras e verificação do enquadramento dos grupos familiares, segundo os critérios estabelecidos pelo Programa;
+
+CONSIDERANDO que a verificação das informações cadastrais e financeiras para fins de enquadramento considera as bases e sistemas aplicáveis no âmbito do Programa, incluindo o Cadastro Único para Programas Sociais do Governo Federal – CadÚnico, o Cadastro de Participantes do Fundo de Garantia do Tempo de Serviço – FGTS, a Relação Anual de Informações Sociais – RAIS, o Cadastro Nacional de Mutuários – CADMUT, o Cadastro Informativo de Créditos não Quitados do Setor Público Federal – CADIN, o Sistema Integrado de Administração de Carteiras Imobiliárias – SIACI e o Sistema de Cadastramento de Pessoa Física – SICPF;
+
+CONSIDERANDO que, após a aprovação dos cadastros e do respectivo enquadramento pela CAIXA, compete ao Agente Executor promover a formalização e a assinatura dos contratos com os beneficiários, observadas as regras do Programa;
+
+CONSIDERANDO a necessidade de formalizar, no âmbito do procedimento administrativo de REURB-S já instaurado, o resultado do enquadramento dos grupos familiares processado no âmbito do REGMEL/FDS, para fins de continuidade das ações de regularização fundiária;
+
 DECRETA
-Art. 1º Fica homologado, para fins de prosseguimento do Procedimento Administrativo de Regularização Fundiária Urbana de Interesse Social –
-REURB-S, instaurado pelo Decreto Municipal nº 2.840, de 11 de junho de 2026, o resultado do enquadramento dos grupos familiares processado no
-âmbito do Programa de Regularização Fundiária e Melhoria Habitacional – REGMEL/FDS, conforme relação constante do Anexo Único deste
-Decreto.
+
+Art. 1º Fica homologado, para fins de prosseguimento do Procedimento Administrativo de Regularização Fundiária Urbana de Interesse Social – REURB-S, instaurado pelo Decreto Municipal nº 2.840, de 11 de junho de 2026, o resultado do enquadramento dos grupos familiares processado no âmbito do Programa de Regularização Fundiária e Melhoria Habitacional – REGMEL/FDS, conforme relação constante do Anexo Único deste Decreto.
+
 Art. 2º O Anexo Único apresenta, de forma individualizada, o resultado do enquadramento dos grupos familiares para:
+
 I – melhoria habitacional; e
+
 II – regularização fundiária.
-Art. 3º O resultado homologado por este Decreto decorre dos cadastros e levantamentos realizados no âmbito do Programa pelo Agente Executor e
-do respectivo processamento e enquadramento cadastral e financeiro, não se confundindo com a seleção municipal específica das famílias a serem
-contempladas com obras de melhoria habitacional.
-Art. 4º A homologação do enquadramento de que trata este Decreto não altera a classificação da regularização fundiária como REURB-S, já
-estabelecida pelo Decreto Municipal nº 2.840, de 11 de junho de 2026.
-Art. 5º A situação individual dos beneficiários observará o resultado constante do Anexo Único, sem prejuízo da manutenção e verificação das
-demais condições e requisitos exigidos pela legislação e regulamentação aplicáveis ao Programa.
-Art. 6º Este Decreto entra em vigor na data de sua publicação.
-Gabinete do Prefeito, 09 de setembro de 2026.
-LUIZ CABRAL DE OLIVEIRA FILHO
-Prefeito
+
+Art. 3º O resultado homologado por este Decreto decorre dos cadastros e levantamentos realizados no âmbito do Programa pelo Agente Executor e do respectivo processamento e enquadramento cadastral e financeiro, não se confundindo com a seleção municipal específica das famílias a serem contempladas com obras de melhoria habitacional.
+
+Art. 4º A homologação do enquadramento de que trata este Decreto não altera a classificação da regularização fundiária como REURB-S, já estabelecida pelo Decreto Municipal nº 2.840, de 11 de junho de 2026.
+
+Art. 5º A situação individual dos beneficiários observará o resultado constante do Anexo Único, sem prejuízo da manutenção e verificação das demais condições e requisitos exigidos pela legislação e regulamentação aplicáveis ao Programa.
+
+Art. 6º Este Decreto entra em vigor na data de sua publicação. Gabinete do Prefeito, 09 de setembro de 2026. LUIZ CABRAL DE OLIVEIRA FILHO Prefeito
+
 Chancelas:
-JOÃO BATISTA DE MOURA
-Secretário Municipal de Relações Institucionais
-FLAVIO BRUNO DE ALMEIDA SILVA
-Secretário Municipal de Assuntos Jurídicos (SMAJ)
-ANEXO ÚNICO
-ENQUADRAMENTO DOS GRUPOS FAMILIARES
-PROGRAMA DE REGULARIZAÇÃO FUNDIÁRIA E MELHORIA HABITACIONAL – REGMEL/FDS
-NUIC ARMINDO DA PAZ
-NIS MASCARADO
 
-NOME BENEFICIÁRIO
+JOÃO BATISTA DE MOURA Secretário Municipal de Relações Institucionais FLAVIO BRUNO DE ALMEIDA SILVA Secretário Municipal de Assuntos Jurídicos (SMAJ)
 
-APTO HABITACIONAL
+ANEXO ÚNICO ENQUADRAMENTO DOS GRUPOS FAMILIARES PROGRAMA DE REGULARIZAÇÃO FUNDIÁRIA E MELHORIA HABITACIONAL – REGMEL/FDS
 
-*******9871
-*******2232
-*******5370
-*******8483
-*******9556
-*******3844
-*******9250
-*******5456
-*******1858
-*******4549
-*******7124
-*******9639
-*******0736
-*******3147
-*******4902
-*******4776
-*******7959
-*******3999
-*******7415
-*******0047
-*******8050
-*******8974
-*******7638
-*******4114
-*******3541
-*******2499
-*******8488
+NUIC ARMINDO DA PAZ APTO REGULARIZAÇÃO
 
-ADRIANA MARIA FRANCISCO DE CASTRO
-ALEXANDRA CAMPELO DE FRANCA
-ALEXSANDRA SILVA MONTEIRO
-ALINE MARIA DA SILVA SOUZA
-AMARO JOSE DA SILVA
-ANA LUCIA MARIA DOS SANTOS
-ANA MARIA BARRETO
-ANA PAULA MARIA DOS SANTOS
-ANDREIA JOSE DE SOUZA
-ANDREZA ANDRIL DANTAS DE ASSIS
-ANGELINA MARIA SANTOS DOS ANJOS
-ANTONIA JUDITE DA SILVA OLIVEIRA
-BETANIA MARIA DA SILVA
-BRENDA CIOMARA DA SILVA
-CARLA CRISTINA NOGUEIRA
-CIRLANIA BARBOSA DA SILVA
-DANIELA BIEL DA SILVA
-DEIS MARIA COELHO COUTINHO
-ELANE BATISTA DA SILVA
-ELIANE FRANCISCA DOS SANTOS
-ELIENE SEVERINA COSTA
-ELINELMA FERREIRA DOS SANTOS
-ELIZANGELA ARLINDA DA CONCEICAO
-ELIZANGELA GERONIMO DA SILVA GOMES
-ELIZANGELA PETRUCIO DA SILVA
-EURIDES LIRA DE SOUZA
-FERNANDA GUEDES DE HOLANDA CAVALCANTI
+NIS MASCARADO   NOME BENEFICIÁRIO   APTO HABITACIONAL
 
-002 - Apto
-002 - Apto
-001 - Não apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-001 - Não apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-001 - Não apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-
-www.diariomunicipal.com.br/amupe
-
-APTO
 FUNDIÁRIA
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
 
-REGULARIZAÇÃO
+*******9871   ADRIANA MARIA FRANCISCO DE CASTRO   002 - Apto   002 - Apto
 
-172
+*******2232   ALEXANDRA CAMPELO DE FRANCA   002 - Apto   002 - Apto
 
-Pernambuco , 17 de Setembro de 2026 • Diário Oficial dos Municípios do Estado de Pernambuco •
-*******9043
-*******7670
-*******2098
-*******6424
-*******0188
-*******4843
-*******0414
-*******4037
-*******8156
-*******6191
-*******4399
-*******4058
-*******6483
-*******2946
-*******4796
-*******3389
-*******8453
-*******3890
-*******4852
-*******6117
-*******6922
-*******3073
-*******1163
-*******3417
-*******6401
-*******1695
-*******0340
-*******4002
-*******2610
-*******0071
-*******3461
-*******2643
-*******3556
-*******4959
-*******0835
-*******5911
-*******3167
-*******3334
-*******0127
-*******6458
-*******4334
-*******3145
-*******4441
-*******6682
-*******4372
-*******0908
-*******0252
-*******2385
-*******0336
-*******2129
-*******5177
-*******3796
-*******9449
-*******1830
-*******2266
-*******8326
-*******9080
-*******3855
-*******5694
-*******9807
-*******1969
-*******9675
-*******1954
-*******8673
-*******7899
-*******5988
-*******8075
-*******3867
-*******5091
-*******9935
-*******9970
-*******9730
-*******1935
-*******3930
-*******8549
-*******6782
-*******1945
-*******0882
-*******9933
-*******2374
-*******3419
-*******3165
-*******0050
-*******9960
-*******5551
-*******4275
-*******1123
-*******2361
-*******1783
+*******5370   ALEXSANDRA SILVA MONTEIRO   001 - Não apto   002 - Apto
 
-GABRIELE KAROLINE DA SILVA
-GENACI ROQUE CAVALCANTE
-GILDA MARIA DA SILVA
-GISELE GONCALVES DOS SANTOS SILVA
-GLEIBISON HENRIQUE DA SILVA
-JAILDE KARLA DE FIGUEIREDO SILVA
-JOELMA BEZERRA OLIVEIRA DOS SANTOS
-JOSEFA MARIA DE BARROS
-JOSELIA MARIA DA SILVA
-JOSILENE MARIA DE SOUZA
-JOSIVALDO PEREIRA DA SILVA
-JUCIELE FERREIRA DE MOURA
-JULIANA GOMES DE SOUZA SILVA
-LADIJANE MARIA DA SILVA
-LEONARDO MARQUES RAMOS
-LUCICLEIDE MARIA DA SILVA
-LUCIENE MARIA DA SILVA
-LUIZ FERREIRA DOS SANTOS
-MACIA SOARES DE FREITAS
-MARCILENE JUDITE DA SILVA
-MARIA DE FATIMA DO NASCIMENTO DA SILVA
-MARIA IZABEL DA SILVA
-MARIA JOSE ARCHANJO
-MARIA JOSE DA SILVA
-MARIA JOSE DA SILVA
-MARIA JOSE DE MESQUITA SENA
-MARIA JOSE MONTEIRO DA SILVA
-MARIA LUCIA MARQUES RAMOS
-MARIA PEREIRA DA SILVA
-MARIA PEREIRA DO NASCIMENTO
-MARIA ROSILDA DA CONCEICAO
-MARIA SEVERINA DA SILVA
-MARINALDA NASCIMENTO DE LIMA
-MARLENE CRISTINA NOGUEIRA
-MARLI JUDITE DA SILVA
-MARLUCE JUDITE DA SILVA NASCIMENTO
-MARTA MARIA DA ROCHA LIMA
-MAYRA KALINA DE MELO
-MICHELE GOMES DE SOUSA MELO
-MIDIAN DE ALMEIDA
-MIRANDI DE ALMEIDA BARRETO
-MIRIAN SILVA DE OLIVEIRA
-MIRIANE DA CONCEICAO SILVA
-MONICA MARIA DA SILVA
-NADJA MARIA DA SILVA
-NUBIA CARLA DA SILVA DANTAS
-PAULO MARIANO DA SILVA
-RAILDA MARIA DA SILVA
-RAQUEL VILMA DOS SANTOS
-ROSICLEIDE MARIA DOS ANJOS
-ROSILENE MARIA DA SILVA
-ROSILENE MARIA DA SILVA
-SAMARA MONIQUE NEVES DA SILVA
-SANDRA ARLINDA DA SILVA
-SANDRA PEREIRA DA SILVA
-SANDRA REGINA DANTAS
-SEVERINA MARIA DA SILVA
-SILVANIA MARIA DA SILVA SOUZA
-SOLANGE BEZERRA DOS SANTOS
-SOLANGE MARIA DE SOUZA
-SUELI MARIA DA SILVA
-SUZANA MARTINS DE OLIVEIRA
-TADEU JOSE CAVALCANTI DE OLIVEIRA FILHO
-TATIANA DE PAULA DOS SANTOS
-VALDILENE MARIA BARRETO
-VANESSA PAULINO LINS
-VILMA MERI DA ROCHA SILVA
-WALDEREI CIOMARA DA SILVA
-WEDJA TARCILA DA SILVA
-ZELIA MARIA DA SILVA
-ADILANE INACIO DOS SANTOS
-ADILEUZA MARIA DA CUNHA
-ADRIANA FRANCISCA SILVA DE LIMA
-ADRIANA TOMAZ DA SILVA
-ADRIELE MARIA DE SOUZA
-AILTON FRANCISCO DA SILVA
-ANDERSON PETRONILO DA SILVA
-ANDREA MARIA DOS SANTOS
-ANDREA SILVA CASSIANO
-ANDREZA MARIA DOS SANTOS
-ANDRIELLY DA SILVA BERNARDO
-ANGELA MARIA DA CONCEICAO DE SOUZA
-AURICEA ALVES DA SILVA
-CICERA MARIA DA SILVA
-CICERA PAULINO FERREIRA
-CONCEICAO MARIA DO NASCIMENTO
-CRISLAYNE MARIA DE CASTRO
-CRISTIANE MARIA DA SILVA
-CRISTIANE MARIA DE FRANCA
+*******8483   ALINE MARIA DA SILVA SOUZA   002 - Apto   002 - Apto
 
-002 - Apto
-001 - Não apto
-002 - Apto
-001 - Não apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-001 - Não apto
-002 - Apto
-002 - Apto
-002 - Apto
-001 - Não apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-001 - Não apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-001 - Não apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-001 - Não apto
-001 - Não apto
-001 - Não apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-001 - Não apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-001 - Não apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-001 - Não apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-001 - Não apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-001 - Não apto
-001 - Não apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
+*******9556   AMARO JOSE DA SILVA   002 - Apto   002 - Apto
 
-www.diariomunicipal.com.br/amupe
+*******3844   ANA LUCIA MARIA DOS SANTOS   002 - Apto   002 - Apto
 
-ANO XVII | Nº 4184
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
+*******9250   ANA MARIA BARRETO   002 - Apto   002 - Apto
 
-173
+*******5456   ANA PAULA MARIA DOS SANTOS   002 - Apto   002 - Apto
 
-Pernambuco , 17 de Setembro de 2026 • Diário Oficial dos Municípios do Estado de Pernambuco •
-*******3710
-*******7169
-*******0185
-*******3399
-*******7981
-*******5282
-*******4893
-*******1307
-*******4746
-*******3455
-*******3629
-*******5826
-*******4024
-*******2015
-*******0132
-*******5104
-*******1093
-*******2608
-*******5451
-*******2445
-*******1470
-*******8464
-*******7802
-*******3358
-*******0753
-*******4915
-*******1473
-*******5005
-*******6580
-*******1193
-*******8023
-*******2754
-*******2568
-*******1610
-*******1051
-*******0154
-*******4998
-*******0170
-*******8203
-*******4365
-*******7579
-*******6911
-*******5012
-*******5971
-*******9284
-*******0454
-*******2714
-*******8598
-*******4112
-*******9981
-*******5770
-*******6924
-*******3847
-*******2543
-*******5066
-*******4486
-*******7818
-*******0998
-*******7454
-*******8170
-*******7551
-*******9127
-*******0042
-*******6043
-*******6882
-*******0208
-*******4542
-*******5918
-*******5077
-*******1930
-*******5186
-*******2777
+*******1858   ANDREIA JOSE DE SOUZA   002 - Apto   002 - Apto
 
-DAIANE MARIA DO NASCIMENTO
-DANIEL DE OLIVEIRA COSTA
-DEISE MARIA DA SILVA
-DENISE MARIA DA SILVA
-DOUGLAS QUEIROZ DE FARIAS
-DULCINEA BRAZ NASCIMENTO DA SILVA
-EDIJANE MARINHO DA SILVA
-EDILEIDE PEREIRA DA SILVA
-EDILENE MARIA PESSOA
-EDILMA CARLA SILVA DE OLIVEIRA
-EDILSON SEBASTIAO DE SANTANA
-EDJAILDES MARIA DA SILVA TAVARES
-ELIETE PAULINA FERREIRA
-ELILDE LIRA DOS ANJOS
-ELISA DIAS DA SILVA
-ELISSANDRA SILVIA BARRETO
-ELIZABETE DA SILVA CALHEIROS
-ERICA MARIA DOS SANTOS
-EVA MONTEIRO DA SILVA
-GILVANISA MARIA DE OLIVEIRA
-HELENA MARIA DA CONCEICAO
-HELENA MARIA DA CONCEICAO
-HEXILLY THAYS MARIA DA SILVA
-IRIS LIRA DOS ANJOS PEREIRA
-IVONETE EMANUELI DOS SANTOS FIGUEIREDO
-JANAINA MACIEL DA CRUZ
-JESSICA MARIA CAMPELO
-JESSICA MISSILENE MOUSINHO DA SILVA
-JORGE LEOCADIO DOS SANTOS
-JOSE ADRIANO PETRONILO DA SILVA
-JOSE FELIPE DA SILVA
-JOSE GUILHERME ALVES
-JOSENEIDE BARBOSA DE SOUZA
-KEVELLY EMMANUELY DE MOURA SOARES
-LENIRA MARIA DA SILVA
-LETICIA MARIA DOS SANTOS
-LINDALVA MARIA DA SILVA
-LINDINALVA MARIA DA SILVA
-LUANA DO NASCIMENTO SILVA
-LUANA MARIA PETRUCIO DA SILVA
-LUCIETE CONCEICAO DA SILVA
-LUIZ CARLOS DA SILVA
-LUZIA ARLINDA DA SILVA
-MAGNUM JOSE MESQUITA BORBA
-MARCIA CRISTINA FERREIRA
-MARCO ROSA DE FARIAS
-MARIA DO CARMO SANTOS DOS ANJOS
-MARIA JOSE CONCEICAO DA SILVA
-MARIA JOSE DO NASCIMENTO
-MARIA JOSE SILVA CASSIANO
-MARIA PETRONILA DA SILVA
-MICHELE ALVES NASCIMENTO BANDEIRA
-NILZA TENORIO DOS SANTOS
-PATRICIA MARIA DOS SANTOS
-PEDRO MARQUES RAMOS
-REZENILDO FERREIRA DE MELO
-ROBERTA BARBOSA DE OLIVEIRA
-SEVERINA JOSEFA DA CONCEICAO
-SHIRLEIDE PEREIRA VALENCA
-SILVANA MARIA DE LIMA SILVA
-SOLANGE MARIA DE SOUZA
-SUELI BATISTA DOS SANTOS
-SUELY BENTO DOS SANTOS
-TATIANE MARIA DA SILVA
-THAIS FERNANDA VALENCA DE ALMEIDA
-THAIS FRANCISCA SILVA DE LIMA
-VALDENICE MARIA DE FREITAS
-VANESSA MARIA DA SILVA
-VINICIUS CARLOS NASCIMENTO SILVA
-YSABELLE BEATRIZ DA SILVA
-JACIELE BIEL DA SILVA
-MIRIAN DA CONCEICAO SILVA
+*******4549   ANDREZA ANDRIL DANTAS DE ASSIS   002 - Apto   002 - Apto
 
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-001 - Não apto
-001 - Não apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-001 - Não apto
-001 - Não apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-001 - Não apto
-002 - Apto
-001 - Não apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-001 - Não apto
-002 - Apto
-002 - Apto
-001 - Não apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-001 - Não apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-001 - Não apto
-001 - Não apto
+*******7124   ANGELINA MARIA SANTOS DOS ANJOS   002 - Apto   002 - Apto
 
-ANO XVII | Nº 4184
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-002 - Apto
-001 - Não apto
-001 - Não apto
+*******9639   ANTONIA JUDITE DA SILVA OLIVEIRA   002 - Apto   002 - Apto
 
-Publicado por:
-Ester Martins da Silva
+*******0736   BETANIA MARIA DA SILVA   001 - Não apto   002 - Apto
+
+*******3147   BRENDA CIOMARA DA SILVA   002 - Apto   002 - Apto
+
+*******4902   CARLA CRISTINA NOGUEIRA   002 - Apto   002 - Apto
+
+*******4776   CIRLANIA BARBOSA DA SILVA   002 - Apto   002 - Apto
+
+*******7959   DANIELA BIEL DA SILVA   002 - Apto   002 - Apto
+
+*******3999   DEIS MARIA COELHO COUTINHO   002 - Apto   002 - Apto
+
+*******7415   ELANE BATISTA DA SILVA   002 - Apto   002 - Apto
+
+*******0047   ELIANE FRANCISCA DOS SANTOS   001 - Não apto   002 - Apto
+
+*******8050   ELIENE SEVERINA COSTA   002 - Apto   002 - Apto
+
+*******8974   ELINELMA FERREIRA DOS SANTOS   002 - Apto   002 - Apto
+
+*******7638   ELIZANGELA ARLINDA DA CONCEICAO   002 - Apto   002 - Apto
+
+*******4114   ELIZANGELA GERONIMO DA SILVA GOMES   002 - Apto   002 - Apto
+
+*******3541   ELIZANGELA PETRUCIO DA SILVA   002 - Apto   002 - Apto
+
+*******2499   EURIDES LIRA DE SOUZA   002 - Apto   002 - Apto
+
+*******8488   FERNANDA GUEDES DE HOLANDA CAVALCANTI   002 - Apto   002 - Apto
+
+*******9043   GABRIELE KAROLINE DA SILVA   002 - Apto   002 - Apto
+
+*******7670   GENACI ROQUE CAVALCANTE   001 - Não apto   002 - Apto
+
+*******2098   GILDA MARIA DA SILVA   002 - Apto   002 - Apto
+
+*******6424   GISELE GONCALVES DOS SANTOS SILVA   001 - Não apto   002 - Apto
+
+*******0188   GLEIBISON HENRIQUE DA SILVA   002 - Apto   002 - Apto
+
+*******4843   JAILDE KARLA DE FIGUEIREDO SILVA   002 - Apto   002 - Apto
+
+*******0414   JOELMA BEZERRA OLIVEIRA DOS SANTOS   002 - Apto   002 - Apto
+
+*******4037   JOSEFA MARIA DE BARROS   002 - Apto   002 - Apto
+
+*******8156   JOSELIA MARIA DA SILVA   002 - Apto   002 - Apto
+
+*******6191   JOSILENE MARIA DE SOUZA   001 - Não apto   002 - Apto
+
+*******4399   JOSIVALDO PEREIRA DA SILVA   002 - Apto   002 - Apto
+
+*******4058   JUCIELE FERREIRA DE MOURA   002 - Apto   002 - Apto
+
+*******6483   JULIANA GOMES DE SOUZA SILVA   002 - Apto   002 - Apto
+
+*******2946   LADIJANE MARIA DA SILVA   001 - Não apto   002 - Apto
+
+*******4796   LEONARDO MARQUES RAMOS   002 - Apto   002 - Apto
+
+*******3389   LUCICLEIDE MARIA DA SILVA   002 - Apto   002 - Apto
+
+*******8453   LUCIENE MARIA DA SILVA   002 - Apto   002 - Apto
+
+*******3890   LUIZ FERREIRA DOS SANTOS   002 - Apto   002 - Apto
+
+*******4852   MACIA SOARES DE FREITAS   002 - Apto   002 - Apto
+
+*******6117   MARCILENE JUDITE DA SILVA   001 - Não apto   002 - Apto
+
+*******6922   MARIA DE FATIMA DO NASCIMENTO DA SILVA   002 - Apto   002 - Apto
+
+*******3073   MARIA IZABEL DA SILVA   002 - Apto   002 - Apto
+
+*******1163   MARIA JOSE ARCHANJO   002 - Apto   002 - Apto
+
+*******3417   MARIA JOSE DA SILVA   002 - Apto   002 - Apto
+
+*******6401   MARIA JOSE DA SILVA   002 - Apto   002 - Apto
+
+*******1695   MARIA JOSE DE MESQUITA SENA   002 - Apto   002 - Apto
+
+*******0340   MARIA JOSE MONTEIRO DA SILVA   002 - Apto   002 - Apto
+
+*******4002   MARIA LUCIA MARQUES RAMOS   002 - Apto   002 - Apto
+
+*******2610   MARIA PEREIRA DA SILVA   002 - Apto   002 - Apto
+
+*******0071   MARIA PEREIRA DO NASCIMENTO   002 - Apto   002 - Apto
+
+*******3461   MARIA ROSILDA DA CONCEICAO   001 - Não apto   002 - Apto
+
+*******2643   MARIA SEVERINA DA SILVA   002 - Apto   002 - Apto
+
+*******3556   MARINALDA NASCIMENTO DE LIMA   002 - Apto   002 - Apto
+
+*******4959   MARLENE CRISTINA NOGUEIRA   002 - Apto   002 - Apto
+
+*******0835   MARLI JUDITE DA SILVA   002 - Apto   002 - Apto
+
+*******5911   MARLUCE JUDITE DA SILVA NASCIMENTO   002 - Apto   002 - Apto
+
+*******3167   MARTA MARIA DA ROCHA LIMA   002 - Apto   002 - Apto
+
+*******3334   MAYRA KALINA DE MELO   002 - Apto   002 - Apto
+
+*******0127   MICHELE GOMES DE SOUSA MELO   001 - Não apto   002 - Apto
+
+*******6458   MIDIAN DE ALMEIDA   001 - Não apto   002 - Apto
+
+*******4334   MIRANDI DE ALMEIDA BARRETO   001 - Não apto   002 - Apto
+
+*******3145   MIRIAN SILVA DE OLIVEIRA   002 - Apto   002 - Apto
+
+*******4441   MIRIANE DA CONCEICAO SILVA   002 - Apto   002 - Apto
+
+*******6682   MONICA MARIA DA SILVA   002 - Apto   002 - Apto
+
+*******4372   NADJA MARIA DA SILVA   002 - Apto   002 - Apto
+
+*******0908   NUBIA CARLA DA SILVA DANTAS   002 - Apto   002 - Apto
+
+*******0252   PAULO MARIANO DA SILVA   002 - Apto   002 - Apto
+
+*******2385   RAILDA MARIA DA SILVA   002 - Apto   002 - Apto
+
+*******0336   RAQUEL VILMA DOS SANTOS   001 - Não apto   002 - Apto
+
+*******2129   ROSICLEIDE MARIA DOS ANJOS   002 - Apto   002 - Apto
+
+*******5177   ROSILENE MARIA DA SILVA   002 - Apto   002 - Apto
+
+*******3796   ROSILENE MARIA DA SILVA   002 - Apto   002 - Apto
+
+*******9449   SAMARA MONIQUE NEVES DA SILVA   002 - Apto   002 - Apto
+
+*******1830   SANDRA ARLINDA DA SILVA   002 - Apto   002 - Apto
+
+*******2266   SANDRA PEREIRA DA SILVA   001 - Não apto   002 - Apto
+
+*******8326   SANDRA REGINA DANTAS   002 - Apto   002 - Apto
+
+*******9080   SEVERINA MARIA DA SILVA   002 - Apto   002 - Apto
+
+*******3855   SILVANIA MARIA DA SILVA SOUZA   002 - Apto   002 - Apto
+
+*******5694   SOLANGE BEZERRA DOS SANTOS   002 - Apto   002 - Apto
+
+*******9807   SOLANGE MARIA DE SOUZA   002 - Apto   002 - Apto
+
+*******1969   SUELI MARIA DA SILVA   002 - Apto   002 - Apto
+
+*******9675   SUZANA MARTINS DE OLIVEIRA   001 - Não apto   002 - Apto
+
+*******1954   TADEU JOSE CAVALCANTI DE OLIVEIRA FILHO   002 - Apto   002 - Apto
+
+*******8673   TATIANA DE PAULA DOS SANTOS   002 - Apto   002 - Apto
+
+*******7899   VALDILENE MARIA BARRETO   002 - Apto   002 - Apto
+
+*******5988   VANESSA PAULINO LINS   002 - Apto   002 - Apto
+
+*******8075   VILMA MERI DA ROCHA SILVA   001 - Não apto   002 - Apto
+
+*******3867   WALDEREI CIOMARA DA SILVA   002 - Apto   002 - Apto
+
+*******5091   WEDJA TARCILA DA SILVA   002 - Apto   002 - Apto
+
+*******9935   ZELIA MARIA DA SILVA   002 - Apto   002 - Apto
+
+*******9970   ADILANE INACIO DOS SANTOS   002 - Apto   002 - Apto
+
+*******9730   ADILEUZA MARIA DA CUNHA   002 - Apto   002 - Apto
+
+*******1935   ADRIANA FRANCISCA SILVA DE LIMA   002 - Apto   002 - Apto
+
+*******3930   ADRIANA TOMAZ DA SILVA   002 - Apto   002 - Apto
+
+*******8549   ADRIELE MARIA DE SOUZA   002 - Apto   002 - Apto
+
+*******6782   AILTON FRANCISCO DA SILVA   002 - Apto   002 - Apto
+
+*******1945   ANDERSON PETRONILO DA SILVA   002 - Apto   002 - Apto
+
+*******0882   ANDREA MARIA DOS SANTOS   002 - Apto   002 - Apto
+
+*******9933   ANDREA SILVA CASSIANO   002 - Apto   002 - Apto
+
+*******2374   ANDREZA MARIA DOS SANTOS   002 - Apto   002 - Apto
+
+*******3419   ANDRIELLY DA SILVA BERNARDO   001 - Não apto   002 - Apto
+
+*******3165   ANGELA MARIA DA CONCEICAO DE SOUZA   001 - Não apto   002 - Apto
+
+*******0050   AURICEA ALVES DA SILVA   002 - Apto   002 - Apto
+
+*******9960   CICERA MARIA DA SILVA   002 - Apto   002 - Apto
+
+*******5551   CICERA PAULINO FERREIRA   002 - Apto   002 - Apto
+
+*******4275   CONCEICAO MARIA DO NASCIMENTO   002 - Apto   002 - Apto
+
+*******1123   CRISLAYNE MARIA DE CASTRO   002 - Apto   002 - Apto
+
+*******2361   CRISTIANE MARIA DA SILVA   002 - Apto   002 - Apto
+
+*******1783   CRISTIANE MARIA DE FRANCA   002 - Apto   002 - Apto
+
+*******3710   DAIANE MARIA DO NASCIMENTO   002 - Apto   002 - Apto
+
+*******7169   DANIEL DE OLIVEIRA COSTA   002 - Apto   002 - Apto
+
+*******0185   DEISE MARIA DA SILVA   002 - Apto   002 - Apto
+
+*******3399   DENISE MARIA DA SILVA   002 - Apto   002 - Apto
+
+*******7981   DOUGLAS QUEIROZ DE FARIAS   002 - Apto   002 - Apto
+
+*******5282   DULCINEA BRAZ NASCIMENTO DA SILVA   002 - Apto   002 - Apto
+
+*******4893   EDIJANE MARINHO DA SILVA   001 - Não apto   002 - Apto
+
+*******1307   EDILEIDE PEREIRA DA SILVA   001 - Não apto   002 - Apto
+
+*******4746   EDILENE MARIA PESSOA   002 - Apto   002 - Apto
+
+*******3455   EDILMA CARLA SILVA DE OLIVEIRA   002 - Apto   002 - Apto
+
+*******3629   EDILSON SEBASTIAO DE SANTANA   002 - Apto   002 - Apto
+
+*******5826   EDJAILDES MARIA DA SILVA TAVARES   002 - Apto   002 - Apto
+
+*******4024   ELIETE PAULINA FERREIRA   002 - Apto   002 - Apto
+
+*******2015   ELILDE LIRA DOS ANJOS   002 - Apto   002 - Apto
+
+*******0132   ELISA DIAS DA SILVA   002 - Apto   002 - Apto
+
+*******5104   ELISSANDRA SILVIA BARRETO   002 - Apto   002 - Apto
+
+*******1093   ELIZABETE DA SILVA CALHEIROS   002 - Apto   002 - Apto
+
+*******2608   ERICA MARIA DOS SANTOS   002 - Apto   002 - Apto
+
+*******5451   EVA MONTEIRO DA SILVA   002 - Apto   002 - Apto
+
+*******2445   GILVANISA MARIA DE OLIVEIRA   002 - Apto   002 - Apto
+
+*******1470   HELENA MARIA DA CONCEICAO   002 - Apto   002 - Apto
+
+*******8464   HELENA MARIA DA CONCEICAO   002 - Apto   002 - Apto
+
+*******7802   HEXILLY THAYS MARIA DA SILVA   002 - Apto   002 - Apto
+
+*******3358   IRIS LIRA DOS ANJOS PEREIRA   002 - Apto   002 - Apto
+
+*******0753   IVONETE EMANUELI DOS SANTOS FIGUEIREDO   001 - Não apto   002 - Apto
+
+*******4915   JANAINA MACIEL DA CRUZ   001 - Não apto   002 - Apto
+
+*******1473   JESSICA MARIA CAMPELO   002 - Apto   002 - Apto
+
+*******5005   JESSICA MISSILENE MOUSINHO DA SILVA   002 - Apto   002 - Apto
+
+*******6580   JORGE LEOCADIO DOS SANTOS   002 - Apto   002 - Apto
+
+*******1193   JOSE ADRIANO PETRONILO DA SILVA   002 - Apto   002 - Apto
+
+*******8023   JOSE FELIPE DA SILVA   002 - Apto   002 - Apto
+
+*******2754   JOSE GUILHERME ALVES   001 - Não apto   002 - Apto
+
+*******2568   JOSENEIDE BARBOSA DE SOUZA   002 - Apto   002 - Apto
+
+*******1610   KEVELLY EMMANUELY DE MOURA SOARES   001 - Não apto   002 - Apto
+
+*******1051   LENIRA MARIA DA SILVA   002 - Apto   002 - Apto
+
+*******0154   LETICIA MARIA DOS SANTOS   002 - Apto   002 - Apto
+
+*******4998   LINDALVA MARIA DA SILVA   002 - Apto   002 - Apto
+
+*******0170   LINDINALVA MARIA DA SILVA   002 - Apto   002 - Apto
+
+*******8203   LUANA DO NASCIMENTO SILVA   002 - Apto   002 - Apto
+
+*******4365   LUANA MARIA PETRUCIO DA SILVA   002 - Apto   002 - Apto
+
+*******7579   LUCIETE CONCEICAO DA SILVA   001 - Não apto   002 - Apto
+
+*******6911   LUIZ CARLOS DA SILVA   002 - Apto   002 - Apto
+
+*******5012   LUZIA ARLINDA DA SILVA   002 - Apto   002 - Apto
+
+*******5971   MAGNUM JOSE MESQUITA BORBA   001 - Não apto   002 - Apto
+
+*******9284   MARCIA CRISTINA FERREIRA   002 - Apto   002 - Apto
+
+*******0454   MARCO ROSA DE FARIAS   002 - Apto   002 - Apto
+
+*******2714   MARIA DO CARMO SANTOS DOS ANJOS   002 - Apto   002 - Apto
+
+*******8598   MARIA JOSE CONCEICAO DA SILVA   002 - Apto   002 - Apto
+
+*******4112   MARIA JOSE DO NASCIMENTO   002 - Apto   002 - Apto
+
+*******9981   MARIA JOSE SILVA CASSIANO   002 - Apto   002 - Apto
+
+*******5770   MARIA PETRONILA DA SILVA   002 - Apto   002 - Apto
+
+*******6924   MICHELE ALVES NASCIMENTO BANDEIRA   002 - Apto   002 - Apto
+
+*******3847   NILZA TENORIO DOS SANTOS   002 - Apto   002 - Apto
+
+*******2543   PATRICIA MARIA DOS SANTOS   002 - Apto   002 - Apto
+
+*******5066   PEDRO MARQUES RAMOS   002 - Apto   002 - Apto
+
+*******4486   REZENILDO FERREIRA DE MELO   001 - Não apto   002 - Apto
+
+*******7818   ROBERTA BARBOSA DE OLIVEIRA   002 - Apto   002 - Apto
+
+*******0998   SEVERINA JOSEFA DA CONCEICAO   002 - Apto   002 - Apto
+
+*******7454   SHIRLEIDE PEREIRA VALENCA   002 - Apto   002 - Apto
+
+*******8170   SILVANA MARIA DE LIMA SILVA   002 - Apto   002 - Apto
+
+*******7551   SOLANGE MARIA DE SOUZA   002 - Apto   002 - Apto
+
+*******9127   SUELI BATISTA DOS SANTOS   002 - Apto   002 - Apto
+
+*******0042   SUELY BENTO DOS SANTOS   002 - Apto   002 - Apto
+
+*******6043   TATIANE MARIA DA SILVA   002 - Apto   002 - Apto
+
+*******6882   THAIS FERNANDA VALENCA DE ALMEIDA   002 - Apto   002 - Apto
+
+*******0208   THAIS FRANCISCA SILVA DE LIMA   002 - Apto   002 - Apto
+
+*******4542   VALDENICE MARIA DE FREITAS   002 - Apto   002 - Apto
+
+*******5918   VANESSA MARIA DA SILVA   002 - Apto   002 - Apto
+
+*******5077   VINICIUS CARLOS NASCIMENTO SILVA   002 - Apto   002 - Apto
+
+*******1930   YSABELLE BEATRIZ DA SILVA   002 - Apto   002 - Apto
+
+*******5186   JACIELE BIEL DA SILVA   001 - Não apto   001 - Não apto
+
+*******2777   MIRIAN DA CONCEICAO SILVA   001 - Não apto   001 - Não apto
+
+Publicado por: Ester Martins da Silva

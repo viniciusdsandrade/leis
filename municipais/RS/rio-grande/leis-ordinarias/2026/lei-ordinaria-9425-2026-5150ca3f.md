@@ -5,36 +5,29 @@ municipio: "RIO GRANDE"
 tipo: "Lei Ordinária"
 numero: "9425"
 data: 2026-04-30
+observacao_fonte: "O diário traz só a epígrafe e a ementa; diz que a íntegra está afixada na prefeitura."
+ementa: "acresce ELEMENTOS DE DESPESA NO ANEXO DE Metas e Prioridades da Lei 9.297, de 05 de JUNHO DE 2025, que dispõe sobre o Plano Plurianual do Município do Rio Grande para o quadriênio 2026/2029 e no Anexo de Metas da Lei 9.330 de 1º de SETEMBRO de 2025, que dispõe sobre as Diretrizes Orçamentárias do Município do Rio Grande para o exercício de 2026, e na Lei Orçamentária Anual, Lei 9.374 de 15 de DEZEMBRO de 2025, E AUTORIZA O EXECUTIVO MUNICIPAL A ABRIR CRÉDITOS ADICIONAIS ESPECIAIS, NA SECRETARIA DE MUNICÍPIO DE SERVIÇOS URBANOS, NO VALOR DE R$ 481.104,00."
 ano: "2026"
-revogada: false
+revogada: null
 versao_texto: "publicação original"
+extrator: "geometria-colunas-v3"
+sha256_pdf: "7b6f28b9f21f1cba5921d9129226bfb3899a8a8c0703a0c2fbc9e203699541c0"
 publicacao: "Diário Oficial de 04/05/2026"
 data_publicacao: 2026-05-04
 codigo_identificador: "5150CA3F"
 fonte: "https://www-storage.voxtecnologia.com.br/?m=sigpub.publicacao&f=159&i=publicado_117834_2026-04-30_6ef3d88b9d68a6f8aeb20f2ca1c9369c.pdf"
-baixado_em: 2026-10-15
+baixado_em: 2026-12-23
 ---
 # LEI Nº 9.425 DE 30 DE ABRIL DE 2026
 
 LEI Nº 9.425 DE 30 DE ABRIL DE 2026
-acresce ELEMENTOS DE DESPESA NO ANEXO DE Metas e
-Prioridades da Lei 9.297, de 05 de JUNHO DE 2025, que dispõe sobre
-o Plano Plurianual do Município do Rio Grande para o quadriênio
-2026/2029 e no Anexo de Metas da Lei 9.330 de 1º de SETEMBRO
-de 2025, que dispõe sobre as Diretrizes Orçamentárias do Município
-do Rio Grande para o exercício de 2026, e na Lei Orçamentária
-Anual, Lei 9.374 de 15 de DEZEMBRO de 2025, E AUTORIZA O
-EXECUTIVO MUNICIPAL A ABRIR CRÉDITOS ADICIONAIS
-ESPECIAIS, NA SECRETARIA DE MUNICÍPIO DE SERVIÇOS
-URBANOS, NO VALOR DE R$ 481.104,00.
-A Lei acima está afixada na íntegra no saguão do prédio da Prefeitura
-Municipal.
+
+acresce ELEMENTOS DE DESPESA NO ANEXO DE Metas e Prioridades da Lei 9.297, de 05 de JUNHO DE 2025, que dispõe sobre o Plano Plurianual do Município do Rio Grande para o quadriênio 2026/2029 e no Anexo de Metas da Lei 9.330 de 1º de SETEMBRO de 2025, que dispõe sobre as Diretrizes Orçamentárias do Município do Rio Grande para o exercício de 2026, e na Lei Orçamentária Anual, Lei 9.374 de 15 de DEZEMBRO de 2025, E AUTORIZA O EXECUTIVO MUNICIPAL A ABRIR CRÉDITOS ADICIONAIS ESPECIAIS, NA SECRETARIA DE MUNICÍPIO DE SERVIÇOS URBANOS, NO VALOR DE R$ 481.104,00.
+
+A Lei acima está afixada na íntegra no saguão do prédio da Prefeitura Municipal.
+
 DARLENE TORRADA PEREIRA
+
 Prefeita Municipal
 
-TERMOS ADITIVOS AOS TERMOS DE CONVÊNIO
-
-www.diariomunicipal.com.br/famurs
-
-Publicado por:
-Maria Cristina Matos Amorim
+Publicado por: Maria Cristina Matos Amorim

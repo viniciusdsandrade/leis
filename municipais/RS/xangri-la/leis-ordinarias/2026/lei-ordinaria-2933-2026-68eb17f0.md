@@ -1,0 +1,44 @@
+---
+titulo: "LEI Nº 2933, DE 16 DE ABRIL DE 2026"
+uf: "RS"
+municipio: "XANGRI-LÁ"
+tipo: "Lei Ordinária"
+numero: "2933"
+data: 2026-04-16
+ementa: "Fica garantido o exame de mamografia a todas as mulheres a partir dos 40 anos de idade no âmbito do Município de Xangri-Lá."
+ano: "2026"
+revogada: null
+versao_texto: "publicação original"
+extrator: "geometria-colunas-v3"
+sha256_pdf: "3aeb21d267c0e5e3d474b63b5e29f37045114d41cb07eda63ef2d102ad00803b"
+publicacao: "Diário Oficial de 24/04/2026"
+data_publicacao: 2026-04-24
+codigo_identificador: "68EB17F0"
+fonte: "https://www-storage.voxtecnologia.com.br/?m=sigpub.publicacao&f=159&i=publicado_117829_2026-04-23_9d2782e506995d5c771be2024427c58d.pdf"
+baixado_em: 2026-12-23
+---
+# LEI Nº 2933, DE 16 DE ABRIL DE 2026
+
+LEI Nº 2933, DE 16 DE ABRIL DE 2026
+
+Fica garantido o exame de mamografia a todas as mulheres a partir dos 40 anos de idade no âmbito do Município de Xangri-Lá.
+
+O PREFEITO MUNICIPAL DE XANGRI-LÁ em exercício, faz saber que a Câmara de Vereadores aprovou e eu, em cumprimento ao art. 61, IV da Lei Orgânica do Município, sanciono a seguinte Lei:
+
+Art. 1º. Fica garantido o exame de mamografia a todas as mulheres a partir dos 40 (quarenta) anos de idade no âmbito do Município de Xangri-Lá, conforme diretrizes do Ministério da Saúde, e, nos termos da Lei Federal nº 11.664/2008, alterada pela Lei Federal nº 15.284/2025.
+
+Art. 2º. A previsão existente no art. 1º poderá se estender a outras faixas etárias, a critério do Poder Executivo.
+
+Art. 3º Esta lei entra em vigor na data de sua publicação.
+
+GABINETE DO PREFEITO MUNICIPAL, em 16 de abril de 2026.
+
+FREDERICO FREIRE FIGUEIRÓ
+
+Prefeito Municipal em Exercício
+
+ERALDO VIEIRA BREHM
+
+Secretário de Gestão e Administração
+
+Publicado por: Fernanda Barbosa Jardim

@@ -1,0 +1,320 @@
+---
+titulo: "DECRETO Nº 8 , DE 17 DE ABRIL DE 2025 - LEI N.2.782"
+uf: "PE"
+municipio: "GOIANA"
+tipo: "Decreto"
+numero: "8"
+data: 2025-04-17
+ementa: "Abre no orçamento vigente crédito adicional suplementar e da outras providências"
+ano: "2025"
+revogada: null
+versao_texto: "publicação original"
+extrator: "geometria-colunas-v3"
+sha256_pdf: "d44094eaa375f27584889f806cabcaa9449995feb24166cbd5e7f61bb1be6325"
+publicacao: "Diário Oficial de 30/04/2026"
+data_publicacao: 2026-04-30
+codigo_identificador: "54AD2CF0"
+fonte: "https://www-storage.voxtecnologia.com.br/?m=sigpub.publicacao&f=365&i=publicado_115801_2026-04-29_92dfbe649a43c346bdc0f3ba10e7e194.pdf"
+baixado_em: 2026-12-23
+---
+# DECRETO Nº 8 , DE 17 DE ABRIL DE 2025 - LEI N.2.782
+
+DECRETO Nº 8 , DE 17 DE ABRIL DE 2025 - LEI N.2.782
+
+Abre no orçamento vigente crédito adicional suplementar e da outras providências
+
+DECRETA:
+
+Artigo 1º.- Fica aberto no orçamento vigente, um crédito adicional na importância de R$ 22.355.000,00 distribuídos as seguintes dotações:
+
+Suplementação ( + ) 22.355.000,00
+
+02 07 00 SECRETARIA DA FAZENDA MUNICIPAL
+
+04.1 23.0020.2001 GESTÃO EFICIENTE, INOVADORA E
+
+51   700.000,00
+
+.0000 SUSTENTÁVEL
+
+3.3.90.00.00 APLICAÇÕES DIRETAS   F.R.: 0 01 00
+
+01   TESOURO
+
+001 001   Recursos Próprios do Município
+
+02 1 1 00 SECRETARIA GERAL, ABASTECIMENTO E SERVIÇOS PÚBLICOS
+
+1 5.1 22.001 3.2001 QUALIDADE NA GESTÃO DOS
+
+60   1 .950.000,00
+
+.0000   SERVIÇOS URBANOS E ILUM
+
+3.3.90.00.00 APLICAÇÕES DIRETAS   F.R.: 0 01   00
+
+01   TESOURO
+
+001 001   Recursos Próprios do Município
+
+02 1 6 00 SECRETARIA DE SEGURANÇA CIDADÃ, TRANSITO, E TRANSPORTE URB
+
+06.1 22.001 2.2001 MOBILIDADE,   INFRAESTRUTURA
+
+1 1 4   5.130.000,00
+
+.0000   VIARIA E SEGURANÇA PÚ
+
+3.3.90.00.00 APLICAÇÕES DIRETAS   F.R.: 0 01   00
+
+01   TESOURO
+
+001 001   Recursos Próprios do Município
+
+02 17 00 SECRETARIA DE ESPORTES
+
+27.1 22.001 9.2001
+
+1 25   ESPORTE E BEM ESTAR   275.000,00
+
+.0000
+
+3.3.90.00.00 APLICAÇÕES DIRETAS   F.R.: 0 01 00
+
+01   TESOURO
+
+001 001   Recursos Próprios do Município
+
+03 03 00 FUNDO MUNICIPAL DE SAUDE – FMS
+
+1 0.1 22.0007.2001
+
+1 67   SUS INTEGRAL E UNIVERSAL   3.000.000,00
+
+.0000
+
+3.3.90.00.00 APLICAÇÕES DIRETAS   F.R.: 0 01   00
+
+01   TESOURO
+
+001 001   Recursos Próprios do Município
+
+03 05 01 FUNDO MUNICIPAL DE ASSISTÊNCIA SOCIAL DE GOIANA – FMAS
+
+08.1 22.001 4.2001
+
+31 8   PROTEÇÃO E ASSISTÊNCIA SOCIAL 700.000,00
+
+.0000
+
+3.3.90.00.00 APLICAÇÕES DIRETAS   F.R.: 0 09 00
+
+RECURSOS TRANSFERIDOS PELO
+
+09
+
+FNAS
+
+001 001   Recursos Próprios do Município
+
+02 1 2 02 FUNDO DE DESENVOLVIMENTO DA EDUCAÇÃO BÁSICA - FUNDEB
+
+1 2.361 .0008.1 EDUCAÇÃO INCLUSIVA E EM
+
+286   3.600.000,00
+
+002.0000 TEMPO INTEGRAL
+
+4.4.90.00.00 APLICAÇÕES DIRETAS   F.R.: 0 01   00
+
+01   TESOURO
+
+001 001   Recursos Próprios do Município
+
+1 2.361 .0008.1 EDUCAÇÃO INCLUSIVA E EM
+
+287   7.000.000,00
+
+002.0000 TEMPO INTEGRAL
+
+4.4.90.00.00 APLICAÇÕES DIRETAS   F.R.: 0 01   00
+
+01   TESOURO
+
+001 001   Recursos Próprios do Município
+
+Artigo 2º. - O crédito aberto na forma do artigo anterior será coberto com recursos provenientes de:Anulação:
+
+02 05 00 SECRETARIA DE ADMINISTRAÇÃO E GESTÃO DE QUALIDADE
+
+GESTÃO EFICIENTE, INOVADORA
+
+33 04.122.0020.1008.0000   -700.000,00
+
+E SUSTENTAVEL
+
+4.4.90.00.00   APLICAÇÕES DIRETAS   F.R. Grupo: 0 01 00
+
+01   TESOURO
+
+001 001   Recursos Próprios do Município
+
+02 11 00 SECRETARIA GERAL, ABASTECIMENTO E SERVIÇOS PÚBLICOS
+
+QUALIDADE NA GESTÃO DOS
+
+66 15.122.0013.2021.0000   -1.950.000,00
+
+SERVIÇOS URBANOS E ILUMI
+
+3.3.90.00.00   APLICAÇÕES DIRETAS   F.R. Grupo: 0 01   00
+
+01   TESOURO
+
+001 001   Recursos Próprios do Município
+
+02 16 00 SECRETARIA DE SEGURANÇA CIDADA, TRANSITO, E TRANSPORT
+
+MOBILIDADE, INFRAESTRUTURA
+
+112 06.122.0012.2001.0000   -2.630.000,00
+
+VIARIA E SEGURANCA PÚB
+
+3.1.90.00.00   APLICAÇÕES DIRETAS   F.R. Grupo: 0 01 00
+
+01   TESOURO
+
+001 001   Recursos Próprios do Município
+
+MOBILIDADE, INFRAESTRUTURA
+
+117 06.122.0012.2007.0000   -2.500.000,00
+
+VIARIA E SEGURANCA PÚB
+
+3.3.90.00.00   APLICAÇÕES DIRETAS   F.R. Grupo: 0 01 00
+
+01   TESOURO
+
+001 001   Recursos Próprios do Município
+
+02 17 00 SECRETARIA DE ESPORTES
+
+120   27.122.0019.1007.0000 ESPORTE E BEM ESTAR   -275.000,00
+
+4.4.90.00.00   APLICAÇÕES DIRETAS   F.R. Grupo:0 01 00
+
+01   TESOURO
+
+001 001   Recursos Próprios do Município
+
+03 03 00 FUNDO MUNICIPAL DE SAÚDE – FMS
+
+178   10.301.00007.2028.0000 SUS INTEGRAL E UNIVERSAL -3.000.000,00
+
+3.3.90.00.00   APLICAÇÕES DIRETAS   F.R. Grupo:0 08 00
+
+RECURSOS TRANSFERIDOS PELO
+
+08
+
+SUS
+
+001 001   Recursos Próprios do Município
+
+03 05 00 FUNDO MUNICIPAL DE ASSISTÊNCIA SOCIAL DE GOIANA – FMAS
+
+PROTEÇÃO E ASSISTÊNCIA
+
+230 08.244.0014.2048.0000   -200.000,00
+
+SOCIAL
+
+3.3.90.00.00   APLICAÇÕES DIRETAS   F.R. Grupo:0 09 00
+
+RECURSOS TRANSFERIDOS PELO
+
+09
+
+FNAS
+
+001 001   Recursos Próprios do Município
+
+03 05 01 SECRETARIA DE POLITICAS SOCIAIS
+
+PROTEÇÃO E ASSISTÊNCIA
+
+208 08.244.0014.2038.0000   -200.000,00
+
+SOCIAL
+
+3.3.90.00.00   APLICAÇÕES DIRETAS   F.R. Grupo:0 01 00
+
+01   TESOURO
+
+001 001   Recursos Próprios do Município
+
+PROTEÇÃO E ASSISTÊNCIA
+
+316 08.122.0014.2001.0000   -300.000,00
+
+SOCIAL
+
+3.1.90.00.00   APLICAÇÕES DIRETAS   F.R. Grupo:0 09 00
+
+RECURSOS TRANSFERIDOS PELO
+
+09
+
+FNAS
+
+001 001   Recursos Próprios do Município
+
+03 12 00 FUNDO DE DESENVOLVIMENTO DA EDUCAÇÃO BÁSICA – FUNDEB
+
+EDUCAÇÃO INCLUSA E EM
+
+301 12.365.0008.1002.0000   -7.000.000,00
+
+TEMPO INTEGRAL
+
+4.4.90.00.00   APLICAÇÕES DIRETAS   F.R. Grupo:0 01 00
+
+01   TESOURO
+
+001 001   Recursos Próprios do Município
+
+EDUCAÇÃO INCLUSA E EM
+
+303 12.365.0008.2062.0000   -3.000.000,00
+
+TEMPO INTEGRAL
+
+3.1.90.00.00   APLICAÇÕES DIRETAS   F.R. Grupo:0 01 00
+
+01   TESOURO
+
+001 001   Recursos Próprios do Município
+
+EDUCAÇÃO INCLUSA E EM
+
+308 12.365.0008.2072.0000   -600.000,00
+
+TEMPO INTEGRAL
+
+3.3.90.00.00   APLICAÇÕES DIRETAS   F.R. Grupo:0 01 00
+
+01   TESOURO
+
+001 001   Recursos Próprios do Município
+
+-22.355.000,00
+
+Art.3º – Este decreto entra em vigor na data de sua publicação.
+
+MARCILIO RÉGIO SILVEIRA DA COSTA
+
+Prefeito
+
+Publicado por: Jéssica Ferreira Guedes da Silva

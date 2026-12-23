@@ -1,0 +1,65 @@
+---
+titulo: "DECRETO MUNICIPAL Nº 8.943/2026"
+uf: "RS"
+municipio: "GLORINHA"
+tipo: "Decreto"
+numero: "8943"
+data: 2026-04-30
+data_obtida_de: "fecho"
+ementa: "Abre crédito suplementar no valor de R$ 8.841,87 (oito mil oitocentos e quarenta e um reais e oitenta e sete centavos) 2621 Transferências Fundo a Fundo de Recursos do SUS provenientes do Governo Estadual com Superávit Financeiro."
+ano: "2026"
+revogada: null
+versao_texto: "publicação original"
+extrator: "geometria-colunas-v3"
+sha256_pdf: "178a85908a270b4973217ea6f1841da85e66c160a851f98f7353c161c8d35024"
+publicacao: "Diário Oficial de 06/05/2026"
+data_publicacao: 2026-05-06
+codigo_identificador: "6BADFC75"
+fonte: "https://www-storage.voxtecnologia.com.br/?m=sigpub.publicacao&f=159&i=publicado_117836_2026-05-05_c32db3f9fd32ba73352f22a53465578e.pdf"
+baixado_em: 2026-12-23
+---
+# DECRETO MUNICIPAL Nº 8.943/2026
+
+DECRETO MUNICIPAL Nº 8.943/2026
+
+Abre crédito suplementar no valor de R$ 8.841,87 (oito mil oitocentos e quarenta e um reais e oitenta e sete centavos)
+
+2621 Transferências Fundo a Fundo de Recursos do SUS provenientes do Governo Estadual com Superávit Financeiro.
+
+Carlos Leonardo Vargas Carvalho, Prefeito Municipal de Glorinha, Estado do Rio Grande do Sul, no uso das atribuições que lhe são conferidas pelo Artigo 6º, Inciso II da Lei Orgânica Municipal e nos termos do Artigo 7º, Inciso I, alínea B da Lei Nº 2.363 de 16 de Dezembro de 2024.
+
+DECRETA:
+
+Art. 1º Fica aberto um crédito suplementar no montante de R$ 8.841,87 (oito mil oitocentos e quarenta e um reais e oitenta e sete centavos), no orçamento vigente, nas seguintes classificações:
+
+Descrição   Fonte de
+
+Programa de Trabalho   Categoria Econômica   Valor
+
+Categoria   Recurso
+
+MATERIAL DE
+
+06.01.10.301.0034.2.109 3.3.90.30.00.00.00   R$ 8.841,87 2621
+
+CONSUMO
+
+Art. 2º Servirá de recurso para cobertura do Crédito Suplementar solicitado, superávit financeiro verificado no recurso:
+
+Fonte de Recurso:
+
+Art. 3º Este decreto entra em vigor na data de sua publicação.
+
+Art. 4º Revogam-se as disposições em contrário.
+
+PREFEITURA MUNICIPAL DE GLORINHA, 30 de Abril de 2026. CARLOS LEONARDO VARGAS CARVALHO
+
+Prefeito Municipal
+
+REGISTRE-SE E PUBLIQUE-SE.
+
+ROBINSON BARTH LIMA
+
+Secretário Municipal de Administração
+
+Publicado por: Caroline Soares Collares

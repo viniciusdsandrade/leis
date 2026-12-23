@@ -4,98 +4,103 @@ uf: "RS"
 municipio: "ALVORADA"
 tipo: "Lei Ordinária"
 numero: "4238"
-data: "2026-02-02"
+data: 2026-02-02
+data_obtida_de: "epígrafe"
 ano: "2026"
 revogada: null
 versao_texto: "publicação original"
+extrator: "geometria-colunas-v3"
+sha256_pdf: "64bd928b860f125d4b92d332397fd7d61e72088e8f86c01d9a0ced55825f04fc"
 publicacao: "Diário Oficial de 03/02/2026"
 data_publicacao: 2026-02-03
 codigo_identificador: "6D5C2FBB"
 fonte: "https://www-storage.voxtecnologia.com.br/?m=sigpub.publicacao&f=159&i=publicado_117772_2026-02-02_f67b0e07b95dbad3377e4fec8d918f86.pdf"
-baixado_em: 2026-10-15
-codigo_ibge: "4300604"
-sha256_texto: "54577205b7404c9087bb2c6f45c5877fa7b56d798c98d593c2aec2407be4bd1e"
-sha256_pdf: "64bd928b860f125d4b92d332397fd7d61e72088e8f86c01d9a0ced55825f04fc"
-edicao_fonte: "4260"
-pagina_fonte: "29"
-observacao_vigencia: "Publicação original; situação de revogação posterior não verificada nesta edição."
+baixado_em: 2026-12-23
 ---
 # LEI MUNICIPAL Nº 4.238, DE DOIS DE FEVEREIRO DE 2026.
 
-<pre>  <strong>SECRETARIA MUNICIPAL DE GOVERNO E GABINETE</strong>
-<strong>LEI MUNICIPAL Nº 4.238, DE DOIS DE FEVEREIRO DE 2026.</strong>
+LEI MUNICIPAL Nº 4.238, DE DOIS DE FEVEREIRO DE 2026. “ALTERA DISPOSITIVOS DA LEI MUNICIPAL Nº 3.667/2022 E DÁ OUTRAS PROVIDÊNCIAS.” DOUGLAS MARTELLO DE SOUZA SILVEIRA, Prefeito Municipal de Alvorada, no uso de suas atribuições legais, faz saber em cumprimento ao art. 49, inciso IV da Lei Orgânica Municipal que a Câmara Municipal aprovou e é sancionada a seguinte Lei:
 
-                “ALTERA DISPOSITIVOS DA LEI MUNICIPAL
-                Nº 3.667/2022 E DÁ OUTRAS PROVIDÊNCIAS.”
+Art. 1º. Ficam alterados os incisos do art. 2º-A da Lei Municipal nº 3.667/2022, modificando a nomenclatura e as atribuições do cargo de Assessor Parlamentar II passando para a denominação de Assessor Parlamentar de Comunicação, conforme nova redação abaixo:
 
-<strong>DOUGLAS MARTELLO DE SOUZA SILVEIRA</strong>, Prefeito
-Municipal de Alvorada, no uso de suas atribuições legais, faz saber
-em cumprimento ao art. 49, inciso IV da Lei Orgânica Municipal que
-a Câmara Municipal aprovou e é sancionada a seguinte Lei:
+“Art. 2-Aº ...
 
-<strong>Art. 1º.</strong> Ficam alterados os incisos do art. 2º-A da Lei Municipal nº
-3.667/2022, modificando a nomenclatura e as atribuições do cargo de
-Assessor Parlamentar II passando para a denominação de Assessor
-Parlamentar de Comunicação, conforme nova redação abaixo:
-<em>“Art. 2-Aº ...</em>
-<em>I -01 (um) Chefe de Gabinete;</em>
-<em>II -03 (três) Assessores Parlamentares;</em>
-<em>III -01 (um) Assessor Parlamentar de Comunicação;</em>
-<em>IV -02 (dois) Assessores Parlamentares Comunitários.”</em>
-<strong>Art. 2º.</strong> Ficam alteradas as atribuições e requisitos do cargo de
-Assessor Parlamentar de Comunicação, nos termos do Anexo I.
-<strong>Art. 3º.</strong> Fica alterada a nomenclatura do cargo em comissão de
-Assessor Parlamentar I para Assessor Parlamentar.
+I -01 (um) Chefe de Gabinete;
 
-<strong>Art. 4º.</strong> Esta lei entra em vigor na data da sua publicação.
+II -03 (três) Assessores Parlamentares;
 
-GABINETE DO PREFEITO MUNICIPAL DE ALVORADA, aos
-dois dias do mês de fevereiro do ano de dois mil e vinte e seis.
+III -01 (um) Assessor Parlamentar de Comunicação;
 
-<strong><em>DOUGLAS MARTELLO DE SOUZA SILVEIRA</em></strong>
+IV -02 (dois) Assessores Parlamentares Comunitários.”
+
+Art. 2º. Ficam alteradas as atribuições e requisitos do cargo de Assessor Parlamentar de Comunicação, nos termos do Anexo I.
+
+Art. 3º. Fica alterada a nomenclatura do cargo em comissão de Assessor Parlamentar I para Assessor Parlamentar.
+
+Art. 4º. Esta lei entra em vigor na data da sua publicação.
+
+GABINETE DO PREFEITO MUNICIPAL DE ALVORADA, aos dois dias do mês de fevereiro do ano de dois mil e vinte e seis.
+
+DOUGLAS MARTELLO DE SOUZA SILVEIRA
+
 Prefeito Municipal
 
 Publique-se.
 
-<strong><em>TAISON RIBAS NEVES</em></strong>
+TAISON RIBAS NEVES
+
 Secretário Municipal de Administração
 
-<strong>ANEXO I</strong>
-<strong>Cargo:</strong>ASSESSOR PARLAMENTAR DE COMUNICAÇÃO
-<strong>Forma de Provimento:</strong>Cargo em comissão.
-<strong>Vencimento:</strong> R$ 3.990,00
-<strong>Requisitos:</strong>
-<strong>I</strong> -Ser brasileiro (a);
-<strong>II</strong> -Ter 18 anos completos;
-<strong>III</strong> -Estar em gozo dos direitos políticos;
-<strong>IV</strong> -Estar quite com as obrigações militares, se do gênero masculino;
-<strong>V</strong> -Ter boa conduta, gozar de boa saúde física e mental, comprovada
-em exame médico.
-<strong>VI</strong> – Escolaridade: Ensino Médio Completo
-<strong>Atribuições:</strong>
-<strong>I</strong> -Prestar assessoramento na área de comunicação ao Vereador para a
-qual presta serviços;
-<strong>II</strong> -Assessorar o Vereador na comunicação das redes sociais,
-realizando postagens e respostas aos eleitores;
-<strong>III</strong> –Encaminhar os requerimentos recebidos através das redes sociais
-ao parlamentar ou à Chefia de Gabinete para as devidas providências;
-<strong>IV</strong> –Propor e Confeccionar material digital para melhor divulgação
-das atividades do mandato;
-<strong>V</strong> –Acompanhar o Vereador nas atividades do mandato para a
-produção de conteúdo digital;
-<strong>VI</strong> –Acompanhar as sessões da Câmara e demais atos oficiais do
-Legislativo para a produção de conteúdo digital para o vereador;
-<strong>VII</strong> –Submeter à aprovação de todo o material produzido ao vereador
-antes da devida publicação;
-<strong>VIII</strong> -Executar outras tarefas correlatas.
-<strong>Condições de trabalho:</strong>
-<strong>I</strong> -30 horas semanais;
-<strong>II</strong> -O exercício do cargo poderá exigir a prestação de serviços à noite,
-aos finais de semana e feriados.
-<strong>III</strong> – Controle de Frequência: folha ponto
-<strong>Forma de Recrutamento:</strong>Livre escolha do vereador.
-<strong>Lotação:</strong>Gabinete parlamentar.
-                                                       <strong>Publicado por:</strong>
-                                        Luana Angelica da Rosa Nunes
-                                    <strong>Código Identificador:</strong>6D5C2FBB
-</pre>
+ANEXO I
+
+Cargo:ASSESSOR PARLAMENTAR DE COMUNICAÇÃO
+
+Forma de Provimento:Cargo em comissão.
+
+Vencimento: R$ 3.990,00
+
+Requisitos:
+
+I -Ser brasileiro (a);
+
+II -Ter 18 anos completos;
+
+III -Estar em gozo dos direitos políticos;
+
+IV -Estar quite com as obrigações militares, se do gênero masculino;
+
+V -Ter boa conduta, gozar de boa saúde física e mental, comprovada em exame médico.
+
+VI – Escolaridade: Ensino Médio Completo
+
+Atribuições:
+
+I -Prestar assessoramento na área de comunicação ao Vereador para a qual presta serviços;
+
+II -Assessorar o Vereador na comunicação das redes sociais, realizando postagens e respostas aos eleitores;
+
+III –Encaminhar os requerimentos recebidos através das redes sociais ao parlamentar ou à Chefia de Gabinete para as devidas providências;
+
+IV –Propor e Confeccionar material digital para melhor divulgação das atividades do mandato;
+
+V –Acompanhar o Vereador nas atividades do mandato para a produção de conteúdo digital;
+
+VI –Acompanhar as sessões da Câmara e demais atos oficiais do Legislativo para a produção de conteúdo digital para o vereador;
+
+VII –Submeter à aprovação de todo o material produzido ao vereador antes da devida publicação;
+
+VIII -Executar outras tarefas correlatas.
+
+Condições de trabalho:
+
+I -30 horas semanais;
+
+II -O exercício do cargo poderá exigir a prestação de serviços à noite, aos finais de semana e feriados.
+
+III – Controle de Frequência: folha ponto
+
+Forma de Recrutamento:Livre escolha do vereador.
+
+Lotação:Gabinete parlamentar.
+
+Publicado por: Luana Angelica da Rosa Nunes

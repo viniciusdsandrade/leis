@@ -33,7 +33,7 @@ estado, município e órgão, e os anos sem nenhuma norma.
 
 ## O acervo
 
-Em 23/12/2026 eram **1.624.359 documentos**. As contagens por série, com meta, fonte e pasta,
+Em 23/12/2026 eram **1.626.633 documentos**. As contagens por série, com meta, fonte e pasta,
 são regeneradas a cada commit em **[PROGRESSO.md](PROGRESSO.md)**, a partir do escopo definido em
 [`scripts/plano.py`](scripts/plano.py).
 
@@ -41,8 +41,8 @@ são regeneradas a cada commit em **[PROGRESSO.md](PROGRESSO.md)**, a partir do 
 | --- | --- | ---: | ---: |
 | 1 | Legislação federal e leis estaduais | 532.530 | 92,2% |
 | 2 | Infralegal e jurisprudência | 899.410 | 38,3% |
-| 3 | Direito municipal | 192.419 | 1,7% |
-| | **Total** | **1.624.359** | |
+| 3 | Direito municipal | 194.693 | 1,8% |
+| | **Total** | **1.626.633** | |
 
 [COBERTURA.md](COBERTURA.md) traz os números por esfera e tipo, com as lacunas.
 [estatisticas.html](estatisticas.html) reúne gráficos sobre o acervo num arquivo único, que abre
@@ -431,6 +431,13 @@ python3 -I scripts/estados/sapl.py baixar PB      # estados com SAPL
 python3 -I scripts/baixar_organicas_sapl.py --modo legislacao --host sapl.campinas.sp.leg.br --siglas LEI --ano 1995 --rps 1
 python3 -I scripts/baixar_bibjuri_campinas.py --tipo decreto --de 1970 --ate 1979
 python3 -I scripts/baixar_dou.py --de 2026-10-01 --ate 2026-10-31 --orgaos contran
+
+# diários municipais da SIGPUB: duas colunas por página; lê pela geometria e remonta todas as normas de cada edição
+export SIGPUB_DIR=/tmp/sigpub                     # PDFs, páginas lidas e o plano da troca
+python3 scripts/sigpub_baixar.py                  # a lista das edições e os PDFs
+python3 scripts/sigpub_extrair.py                 # o texto de cada página (requer pypdf)
+python3 scripts/sigpub_montar.py                  # as normas de cada edição, com cidade, número e ementa
+python3 scripts/sigpub_trocar.py --gravar         # troca no acervo; sem --gravar, só relata
 
 # conferir antes do commit
 git add <arquivos do lote>

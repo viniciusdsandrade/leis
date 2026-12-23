@@ -138,7 +138,9 @@ def main():
         fonte = str(meta.get("fonte", ""))
         codigo = meta.get("codigo_identificador")
         if codigo:
-            identidades[("diario", fonte, codigo)].append(rel)
+            # um aviso do diário anuncia várias normas sob um só código, com a epígrafe e a ementa de cada uma: aí o número também identifica
+            aviso = str(meta.get("observacao_fonte", "")).startswith("O diário traz só a epígrafe e a ementa")
+            identidades[("diario", fonte, codigo, *((meta.get("tipo"), meta.get("numero")) if aviso else ()))].append(rel)
             codigos[codigo].append(rel)
         elif "/norma/" in fonte:
             sapl += 1

@@ -1,0 +1,54 @@
+---
+titulo: "LEI MUNICIPAL N° 6.265, DE 31 DE MARÇO DE 2026."
+uf: "RS"
+municipio: "ELDORADO DO SUL"
+tipo: "Lei Ordinária"
+numero: "6265"
+data: 2026-03-31
+ementa: "Altera o art. 9º da Lei Municipal nº 2.595, de 16 de fevereiro de 2007, e dá outras providências."
+ano: "2026"
+revogada: null
+versao_texto: "publicação original"
+extrator: "geometria-colunas-v3"
+sha256_pdf: "579a1345cc1ff7400b7779fb7e94dfc42d3f700a66a60d11bfe14cf06c4b37e8"
+publicacao: "Diário Oficial de 09/04/2026"
+data_publicacao: 2026-04-09
+codigo_identificador: "5FA6ACAA"
+fonte: "https://www-storage.voxtecnologia.com.br/?m=sigpub.publicacao&f=159&i=publicado_117819_2026-04-08_5f65acea128bc89320a11ce8c0b43cc4.pdf"
+baixado_em: 2026-12-23
+---
+# LEI MUNICIPAL N° 6.265, DE 31 DE MARÇO DE 2026.
+
+LEI MUNICIPAL N° 6.265, DE 31 DE MARÇO DE 2026.
+
+LEI MUNICIPAL N° 6.265, DE 31 DE MARÇO DE 2026.
+
+Altera o art. 9º da Lei Municipal nº 2.595, de 16 de fevereiro de 2007, e dá outras providências.
+
+A PREFEITA MUNICIPAL DE ELDORADO DO SUL, Estado do Rio Grande do Sul, JULIANA DIAS FAGUNDES CARVALHO, faz saber, que a Câmara Municipal aprovou e que, no uso das atribuições legais que lhe confere a Lei Orgânica do Município, sanciona e promulga a seguinte:
+
+LEI
+
+Art. 1º Fica extinto, na tabela do art. 9º da Lei Municipal nº 2.595, de 16 de fevereiro de 2007, 01 (um) cargo em comissão de Gerente de Comunicação, padrão CCE6/FG6.
+
+Art. 2º Fica criado, na tabela do art. 9º da Lei Municipal nº 2.595, de 16 de fevereiro de 2007, 01 (um) cargo em comissão de Gerente de Gestão de Pessoas, padrão CCE6/FG6.
+
+Art. 3º O Anexo II – M da Lei Municipal nº 2.595, de 16 de fevereiro de 2007, fica substituído pelo Anexo desta Lei.
+
+Art. 4º Revogam-se as disposições em contrário.
+
+Art. 5º Esta Lei entra em vigor na data de sua publicação.
+
+Eldorado do Sul, 07 de abril de 2026.
+
+JULIANA DIAS FAGUNDES CARVALHO
+
+Prefeita Municipal
+
+REGISTRE-SE E PUBLIQUE-SE
+
+DAIANA ELZA STRAPAZZON CURCI
+
+Secretária da Administração
+
+Publicado por: Glauco Luciano Soares

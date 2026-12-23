@@ -5,96 +5,100 @@ municipio: "NOVO CABRAIS"
 tipo: "Decreto"
 numero: "5254"
 data: 2026-03-20
+ementa: "Dispõe sobre a transposição de dotações orçamentárias, na forma que especifica."
 ano: "2026"
-revogada: false
+revogada: null
 versao_texto: "publicação original"
+extrator: "geometria-colunas-v3"
+sha256_pdf: "d96b51f981e65e5761b3c71ab910225bb5f4fc6b3b978733b4b4a31dca455154"
 publicacao: "Diário Oficial de 23/03/2026"
 data_publicacao: 2026-03-23
 codigo_identificador: "CA2CAACA"
 fonte: "https://www-storage.voxtecnologia.com.br/?m=sigpub.publicacao&f=159&i=publicado_117806_2026-03-20_a9dfd2ac33fd593044346b9775b8a08a.pdf"
-baixado_em: 2026-10-15
+baixado_em: 2026-12-23
 ---
 # DECRETO Nº 5254/2026, DE 20 DE MARÇO DE 2026
 
 DECRETO Nº 5254/2026, DE 20 DE MARÇO DE 2026
-Dispõe sobre a transposição de
-orçamentárias, na forma que especifica.
 
-dotações
+Dispõe sobre a transposição de dotações orçamentárias, na forma que especifica.
 
-LEODEGAR RODRIGUES, Prefeito Municipal de Novo Cabrais,
-Estado do Rio Grande do Sul, no uso de suas atribuições legais,
-considerando o disposto no art. 167, VI, da Constituição Federal e o
-disposto no art. 29, da Lei Municipal nº 2817/2025, que dispõe sobre
-as Diretrizes Orçamentárias para o exercício financeiro de 2026:
+LEODEGAR RODRIGUES, Prefeito Municipal de Novo Cabrais, Estado do Rio Grande do Sul, no uso de suas atribuições legais,
+
+considerando o disposto no art. 167, VI, da Constituição Federal e o disposto no art. 29, da Lei Municipal nº 2817/2025, que dispõe sobre as Diretrizes Orçamentárias para o exercício financeiro de 2026:
+
 D E C R E T A:
-Art. 1º Ficam transpostos dentro do orçamento, mediante acréscimo e
-redução entre os programas identificados abaixo, recursos
-orçamentários no montante total de R$ 24.209,62 (vinte e quatro mil
-duzentos e nove reais e sessenta e dois centavos), conforme os
-seguintes detalhamentos:
+
+Art. 1º Ficam transpostos dentro do orçamento, mediante acréscimo e redução entre os programas identificados abaixo, recursos orçamentários no montante total de R$ 24.209,62 (vinte e quatro mil duzentos e nove reais e sessenta e dois centavos), conforme os seguintes detalhamentos:
+
 Órgão: 06 - SECRETARIA MUNICIPAL DE EDUCAÇÃO
-Unidade Orçamentária: 01 – SMEC – MANUTENÇÃO DA
-EDUCAÇÃO BÁSICA
+
+Unidade Orçamentária: 01 – SMEC – MANUTENÇÃO DA EDUCAÇÃO BÁSICA
+
 Classif: 12.365.0410 Readequação de Espaços e Prédios Públicos
-Acréscimo
-Ação
-Natureza da Despesa
-Despesa
-Valor
-Fonte de Recursos
-Detalhamento
 
-2.050
-4.4.90.51
-2042
-R$ 24.209,62
-1540
-0000
+Acréscimo
+
+Ação   2.050
+
+Natureza da Despesa   4.4.90.51
+
+Despesa   2042
+
+Valor   R$ 24.209,62
+
+Fonte de Recursos   1540
+
+Detalhamento   0000
 
 Órgão: 06 - SECRETARIA MUNICIPAL DE EDUCAÇÃO
-Unidade Orçamentária: 01 – SMEC – MANUTENÇÃO DA
-EDUCAÇÃO BÁSICA
-Classif: 12.365.0210 Manutenção e Desenvolvimento da Educação
-Básica
-REDUÇÃO
-Ação
-Natureza da Despesa
-Despesa
 
-2.088
-3.3.90.30
-392
+Unidade Orçamentária: 01 – SMEC – MANUTENÇÃO DA EDUCAÇÃO BÁSICA
+
+Classif: 12.365.0210 Manutenção e Desenvolvimento da Educação Básica
+
+REDUÇÃO
+
+Ação   2.088
+
+Natureza da Despesa   3.3.90.30
+
+Despesa   392
 
 Valor
-Fonte de Recursos
-Detalhamento
 
 R$ 17.912,10
-1540
-0000
+
+Fonte de Recursos   1540
+
+Detalhamento   0000
 
 REDUÇÃO
-Ação
-Natureza da Despesa
-Despesa
-Valor
-Fonte de Recursos
-Detalhamento
 
-2.088
-3.3.90.39
-398
-R$ 6.297,52
-1540
-0000
+Ação   2.088
+
+Natureza da Despesa   3.3.90.39
+
+Despesa   398
+
+Valor   R$ 6.297,52
+
+Fonte de Recursos   1540
+
+Detalhamento   0000
 
 Art. 2º Este Decreto entrará em vigor na data de sua publicação.
+
 Novo Cabrais, 20 de março de 2026.
+
 LEODEGAR RODRIGUES
+
 Prefeito Municipal
+
 Registre-se e Publique-se
+
 EDSON JOEL LAWALL
+
 Secretário de Administração
-Publicado por:
-Jarbas Ivanês Deicke
+
+Publicado por: Jarbas Ivanês Deicke
