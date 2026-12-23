@@ -1,16 +1,17 @@
 ---
-titulo: "Lei Ordinária nº 2750, de 30/11/1969"
+titulo: "Lei Ordinária nº 2750-A, de 30/11/1969"
 uf: "BA"
 tipo: "Lei Ordinária"
-numero: "2750"
+numero: "2750-A"
 data: 1969-11-30
 ementa: "Estima a Receita e fixa a Despesa pública do Estado da Bahia para o exercício de 1970 e dá outras providências."
 versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
+observacao_fonte: "A fonte dá o número 2750; a epígrafe do texto dá 2750-A."
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-2750-a-de-30-de-novembro-de-1969"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 2750, de 30/11/1969
+# Lei Ordinária nº 2750-A, de 30/11/1969
 
 LEI Nº 2.750-A DE 30 DE NOVEMBRO DE 1969
 

@@ -1,16 +1,17 @@
 ---
-titulo: "Lei Ordinária nº 2744, de 17/11/1969"
+titulo: "Lei Ordinária nº 2744-A, de 17/11/1969"
 uf: "BA"
 tipo: "Lei Ordinária"
-numero: "2744"
+numero: "2744-A"
 data: 1969-11-17
 ementa: "Declara de utilidade pública a Associação Zeladoras de Nossa Senhora das Graças (Zenosgra) com sede e foro na cidade e município de Santana."
 versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
+observacao_fonte: "A fonte dá o número 2744; a epígrafe do texto dá 2744-A."
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-2744-a-de-17-de-novembro-de-1969"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 2744, de 17/11/1969
+# Lei Ordinária nº 2744-A, de 17/11/1969
 
 LEI Nº 2.744-A DE 17 DE NOVEMBRO DE 1969
 

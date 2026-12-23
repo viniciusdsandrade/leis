@@ -1,16 +1,17 @@
 ---
-titulo: "Lei Ordinária nº 2513, de 15/02/1968"
+titulo: "Lei Ordinária nº 2513-A, de 15/02/1968"
 uf: "BA"
 tipo: "Lei Ordinária"
-numero: "2513"
+numero: "2513-A"
 data: 1968-02-15
 ementa: "Instituiu financiamento de veículos para funcionários da Secretaria da Agricultura e dá outras providências."
 versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
+observacao_fonte: "A fonte dá o número 2513; a epígrafe do texto dá 2513-A."
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-2513-a-de-15-de-fevereiro-de-1968"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 2513, de 15/02/1968
+# Lei Ordinária nº 2513-A, de 15/02/1968
 
 LEI Nº 2.513-A DE 15 DE FEVEREIRO DE 1968
 

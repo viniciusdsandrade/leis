@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Complementar nº 898, de 23 de agosto de 2016"
+titulo: "Lei Complementar nº 898-A, de 23 de agosto de 2016"
 uf: "RO"
 tipo: "Lei Complementar"
-numero: "898"
+numero: "898-A"
 data: 2016-08-23
 ementa: "ESTABELECE REGULAMENTO PRÓPRIO PARA CONCESSÃO E CONTROLE DE FÉRIAS DE SERVIDORES DO PODER JUDICIÁRIO DO ESTADO DE RONDÔNIA, OBSERVADAS AS DISPOSIÇÕES DO ARTIGO 98, C/C OS ARTIGOS 1101 E 115, TODOS DA LEI COMPLEMENTAR Nº 68/1992."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
+observacao_fonte: "A fonte dá o número 898; a epígrafe do texto dá 898-A."
 fonte: "https://sapl.al.ro.leg.br/norma/7651"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2015/7651/7651_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Complementar nº 898, de 23 de agosto de 2016
+# Lei Complementar nº 898-A, de 23 de agosto de 2016
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 

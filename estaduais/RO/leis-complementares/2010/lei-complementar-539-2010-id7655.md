@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Complementar nº 539, de 21 de dezembro de 2009"
+titulo: "Lei Complementar nº 539-A, de 21 de dezembro de 2009"
 uf: "RO"
 tipo: "Lei Complementar"
-numero: "539"
+numero: "539-A"
 data: 2009-12-21
 ementa: "DISPÕE SOBRE A CRIAÇÃO DO CARGO DE INSTRUTOR ESPECIAL PARA A POLÍCIA MILITAR."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E nº 1422"
+observacao_fonte: "A fonte dá o número 539; a epígrafe do texto dá 539-A."
 fonte: "https://sapl.al.ro.leg.br/norma/7655"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2010/7655/7655_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Complementar nº 539, de 21 de dezembro de 2009
+# Lei Complementar nº 539-A, de 21 de dezembro de 2009
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 

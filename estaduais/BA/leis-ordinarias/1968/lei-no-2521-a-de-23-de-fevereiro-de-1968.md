@@ -1,18 +1,19 @@
 ---
-titulo: "Lei Ordinária nº 2521, de 23/02/1968"
+titulo: "Lei Ordinária nº 2521-A, de 23/02/1968"
 uf: "BA"
 tipo: "Lei Ordinária"
-numero: "2521"
+numero: "2521-A"
 data: 1968-02-23
 ementa: "Dispõe sobre o Estado do Magistério Público do Estado da Bahia."
 versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
+observacao_fonte: "A fonte dá o número 2521; a epígrafe do texto dá 2521-A."
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-2521-a-de-23-de-fevereiro-de-1968"
 baixado_em: 2026-10-13
 situacao: "Revogada pelo art. 64 da Lei nº 3.375, de 31 de janeiro de 1975"
 revogada: true
 ---
-# Lei Ordinária nº 2521, de 23/02/1968
+# Lei Ordinária nº 2521-A, de 23/02/1968
 
 LEI Nº 2.521-A DE 23 DE FEVEREIRO DE 1968
 

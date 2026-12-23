@@ -1,17 +1,18 @@
 ---
-titulo: "Decreto Legislativo nº 564, de 18 de dezembro de 2019"
+titulo: "Decreto Legislativo nº 562, de 18 de dezembro de 2019"
 uf: "PI"
 tipo: "Decreto Legislativo"
-numero: "564"
+numero: "562"
 data: 2019-12-18
 ementa: "DISPÕE SOBRE A CONCESSÃO DE TÍTULO DE CIDADÃO PIAUIENSE AO SR. PAULO DE BARROS LYRA FILHO, E DÁ OUTRAS PROVIDÊNCIAS."
 publicacao: ""
 versao_texto: "original (arquivo anexado ao SAPL)"
+observacao_fonte: "A fonte dá o número 564; a epígrafe do texto dá 562."
 fonte: "https://sapl.al.pi.leg.br/norma/4655"
 arquivo: "https://sapl.al.pi.leg.br/media/sapl/public/normajuridica/2019/4655/estado_do_piaui_49.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 564, de 18 de dezembro de 2019
+# Decreto Legislativo nº 562, de 18 de dezembro de 2019
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 

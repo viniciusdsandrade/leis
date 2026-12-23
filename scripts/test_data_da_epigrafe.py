@@ -79,6 +79,13 @@ class DataDaEpigrafe(unittest.TestCase):
             ficha = arquivo.replace("---\n# LEI", f'ementa: "LEI Nº 2.813, DE {dia} DE MARÇO DE 2026. Dispõe sobre estágios."\n---\n# LEI')
             self.assertEqual(bool(d.arquivo_datado(ficha)), vale)
 
+    def test_a_data_ja_conferida_vence_a_epigrafe(self):
+        nota = 'observacao_fonte: "A fonte dá a data 1963-09-16; o fecho do texto dá 1963-09-20, e a epígrafe, outra data."\n'
+        arquivo = ('---\ntitulo: "Lei Ordinária nº 1962-A, de 20/09/1963"\nnumero: "1962-A"\ndata: 1963-09-20\n{}---\n# Lei Ordinária nº 1962-A, de 20/09/1963\n\n'
+                   'LEI Nº 1.962-A DE 16 DE SETEMBRO DE 1963\n\n**Art. 1º** O ensino.\n')
+        self.assertIn("data: 1963-09-16\ndata_da_ficha: 1963-09-20\n", d.arquivo_corrigido(arquivo.format("")))
+        self.assertIsNone(d.arquivo_corrigido(arquivo.format(nota)))
+
     def test_a_data_nova_cabe_entre_as_vizinhas(self):
         serie = {111: [{"1998-01-12"}], 112: [{"1998-01-12", "1998-04-12"}], 126: [{"1998-07-30"}], 127: [{"1998-08-03", "1998-01-03"}], 128: [{"1998-09-25"}]}
         self.assertFalse(d.cabe_na_sequencia(127, "1998-08-03", "1998-01-03", serie))

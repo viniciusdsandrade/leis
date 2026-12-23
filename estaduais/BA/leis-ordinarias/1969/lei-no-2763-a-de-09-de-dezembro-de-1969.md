@@ -1,16 +1,17 @@
 ---
-titulo: "Lei Ordinária nº 2763, de 09/12/1969"
+titulo: "Lei Ordinária nº 2763-A, de 09/12/1969"
 uf: "BA"
 tipo: "Lei Ordinária"
-numero: "2763"
+numero: "2763-A"
 data: 1969-12-09
 ementa: "Dispõe sobre taxas pelo exercício do Poder de Polícia e pela prestação de serviços e dá outras providências."
 versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
+observacao_fonte: "A fonte dá o número 2763; a epígrafe do texto dá 2763-A."
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-2763-a-de-09-de-dezembro-de-1969"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 2763, de 09/12/1969
+# Lei Ordinária nº 2763-A, de 09/12/1969
 
 LEI Nº 2.763-A DE 09 DE DEZEMBRO DE 1969
 

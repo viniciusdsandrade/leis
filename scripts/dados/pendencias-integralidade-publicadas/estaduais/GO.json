@@ -65310,7 +65310,7 @@
     },
     {
       "path": "estaduais/GO/decretos/1934/dec-5160-1934-id71332.md",
-      "sha256_md": "4446d71c63dee0eb5e5aa275d358a053be28928f272f6f4c186e909c938d1663",
+      "sha256_md": "54e2a7439c8fddac171bb3cfa4b3ab54ff916219321b6b6112f43a58dfac3e64",
       "estado": "texto_por_ocr_sem_revisao",
       "motivo": "O texto do ato veio por OCR do arquivo digitalizado ligado à página da fonte, sem revisão: pode ter erro de reconhecimento, inclusive no número e na data.",
       "evidencia": {
@@ -68060,7 +68060,7 @@
     },
     {
       "path": "estaduais/GO/decretos/1935/dec-0608-1935-id68380.md",
-      "sha256_md": "f5ea5928670947984ceced25826c15ffda760ad84d9da9856cd21aa1dd25f70d",
+      "sha256_md": "4cc883273596d5adc9a59e9ef67a07c86d87becb9c51c89d0ddfb2d654a9a355",
       "estado": "pagina_em_imagem_sem_transcricao",
       "motivo": "A página da fonte traz só a epígrafe e a ementa: o texto do ato está no arquivo digitalizado ligado a ela, sem transcrição.",
       "evidencia": {
@@ -164464,7 +164464,7 @@
     },
     {
       "path": "estaduais/GO/leis-ordinarias/1910/lei-374-1910-id99431.md",
-      "sha256_md": "aa1a4adbcedfd83ea84184e2a9c0347c3e84dd85132f65adf3d5fa43ce635c99",
+      "sha256_md": "41289721beb62e070926176608c0b2f394970ee30913be99fdbc2d2489b49471",
       "estado": "texto_por_ocr_sem_revisao",
       "motivo": "O texto do ato veio por OCR do arquivo digitalizado ligado à página da fonte, sem revisão: pode ter erro de reconhecimento, inclusive no número e na data.",
       "evidencia": {

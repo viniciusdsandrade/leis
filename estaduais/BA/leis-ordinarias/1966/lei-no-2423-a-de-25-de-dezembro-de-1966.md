@@ -1,16 +1,17 @@
 ---
-titulo: "Lei Ordinária nº 2423, de 25/12/1966"
+titulo: "Lei Ordinária nº 2423-A, de 25/12/1966"
 uf: "BA"
 tipo: "Lei Ordinária"
-numero: "2423"
+numero: "2423-A"
 data: 1966-12-25
 ementa: "Considera de utilidade pública a Legião Brasileira de Assistência L.B.A. Comissão Estadual da Bahia."
 versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
+observacao_fonte: "A fonte dá o número 2423; a epígrafe do texto dá 2423-A."
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-2423-a-de-25-de-dezembro-de-1966"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 2423, de 25/12/1966
+# Lei Ordinária nº 2423-A, de 25/12/1966
 
 LEI Nº 2.423-A DE 25 DE DEZEMBRO DE 1966
 

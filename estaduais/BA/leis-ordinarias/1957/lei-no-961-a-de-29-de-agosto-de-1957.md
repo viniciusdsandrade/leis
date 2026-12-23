@@ -1,16 +1,17 @@
 ---
-titulo: "Lei Ordinária nº 961, de 29/08/1957"
+titulo: "Lei Ordinária nº 961-A, de 29/08/1957"
 uf: "BA"
 tipo: "Lei Ordinária"
-numero: "961"
+numero: "961-A"
 data: 1957-08-29
 ementa: "Autoriza a abertura de crédito especial de Cr$1.296.542,60."
 versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
+observacao_fonte: "A fonte dá o número 961; a epígrafe do texto dá 961-A."
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-961-a-de-29-de-agosto-de-1957"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 961, de 29/08/1957
+# Lei Ordinária nº 961-A, de 29/08/1957
 
 LEI Nº 961-A DE 29 DE AGOSTO DE 1957
 

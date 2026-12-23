@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Complementar nº 293, de 20 de dezembro de 2023"
+titulo: "Lei Complementar nº 290, de 20 de dezembro de 2023"
 uf: "PI"
 tipo: "Lei Complementar"
-numero: "293"
+numero: "290"
 data: 2023-12-20
 ementa: "Altera os arts. 6º, 8º,9º,11, 12, 13, 16, 24, 25, 39, 41, 63, 83, 86-B, 88, 88-A, 89, 97, 107, 112 e 116 da Lei Complementar nº12, de 18 de dezembro de 1993, que institui a Lei Orgânica do Ministério Público do Estado do Piauí, e dá outras providências."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
+observacao_fonte: "A fonte dá o número 293; a epígrafe do texto dá 290."
 fonte: "https://sapl.al.pi.leg.br/norma/5987"
 arquivo: "https://sapl.al.pi.leg.br/media/sapl/public/normajuridica/2023/5987/sei_00010.011938_2023_31.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Complementar nº 293, de 20 de dezembro de 2023
+# Lei Complementar nº 290, de 20 de dezembro de 2023
 
 LEI COMPLEMENTAR Nº 290, DE 20 DE DEZEMBRO DE 2023
 

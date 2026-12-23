@@ -1,16 +1,17 @@
 ---
-titulo: "Lei Ordinária nº 2752, de 04/12/1969"
+titulo: "Lei Ordinária nº 2752-A, de 04/12/1969"
 uf: "BA"
 tipo: "Lei Ordinária"
-numero: "2752"
+numero: "2752-A"
 data: 1969-12-04
 ementa: "Cria o Instituto de Radiodifusão Educativa da Bahia (IRDEB) e dá outras providências."
 versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
+observacao_fonte: "A fonte dá o número 2752; a epígrafe do texto dá 2752-A."
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-2752-a-de-04-de-dezembro-de-1969"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 2752, de 04/12/1969
+# Lei Ordinária nº 2752-A, de 04/12/1969
 
 LEI Nº 2.752-A DE 04 DE DEZEMBRO DE 1969
 
