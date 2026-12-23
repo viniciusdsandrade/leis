@@ -5,7 +5,7 @@ tipo: "Lei Ordinária"
 numero: "8667"
 data: 2022-05-18
 ementa: "ALTERA A LEI ESTADUAL Nº 8.590, DE 27 DE JANEIRO DE 2022, QUE ESTIMA A RECEITA E FIXA A DESPESA DO ESTADO DE ALAGOAS PARA O EXERCÍCIO FINANCEIRO DE 2022, E DÁ OUTRAS PROVIDÊNCIAS."
-versao_texto: "original (arquivo anexado ao SAPL)"
+versao_texto: "original (arquivo anexado ao SAPL); a lei recortada do texto da fonte, que traz também o anexo de outra"
 publicacao: "DIÁRIO OFICIAL DO ESTADO"
 fonte: "https://sapl.al.al.leg.br/norma/2272"
 arquivo: "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2022/2272/lei_no_8.667_de_18_de_maio_de_2022_.pdf"
@@ -32,13 +32,3 @@ PALÁCIO REPÚBLICA DOS PALMARES, em Maceió, 18 de maio de 2022, 206º da Emanc
 PAULO SURUAGY DO AMARAL DANTAS Governador
 
 Este texto não substitui o publicado no DOE do dia 19.05.2022.
-
-LEI Nº 8.666, DE 29 DE ABRIL DE 2022.
-
-ANEXO ÚNICO
-
-Imóvel situado à Rua Barão de Alagoas, nº 141, Centro, Maceió/AL.
-
-Descrição do Terreno: Frente - Medindo 120,00m, limitando-se com a Rua Barão de Alagoas; Lateral Direita - Medindo 50,00m, limitando-se com a Av. Moreira Lima; Lateral Esquerda - Medindo 54,00m, limitando-se com a Rua Augusta; Fundos - Medindo 110,00m, limitando-se com a Rua Dias Cabral.
-
-Descrição da Edificação: edificação medindo 6.618,19m² de área construída, constituída por paredes de alvenaria de tijolos cerâmicos rebocados e pintados com tinta látex; esquadrias de madeira, ferro, ferro com vidro, alumínio com vidro e vidro; cobertura com estrutura de madeira, lajes impermeabilizadas pré-moldada plana e inclinada; telhas cerâmica e de fibrocimento e instalações elétricas e hidro-sanitárias funcionando, o qual se encontra registrado e matriculado no Registro Geral Livro nº 2, sob a Matrícula nº 20.516, no 2º Cartório de Registro de Imóveis de Maceió/AL.
