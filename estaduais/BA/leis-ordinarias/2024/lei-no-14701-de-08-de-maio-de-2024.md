@@ -1,16 +1,17 @@
 ---
-titulo: "Lei Ordinária nº 14071, de 08/05/2024"
+titulo: "Lei Ordinária nº 14701, de 08/05/2024"
 uf: "BA"
 tipo: "Lei Ordinária"
-numero: "14071"
+numero: "14701"
 data: 2024-05-08
 ementa: "Declara de utilidade pública a Associação Esportiva Fenômenos (AEFEN), com sede e foro no município de Salvador."
 versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: "DOE quinta-feira, 9 de Maio de 2024"
+observacao_fonte: "A fonte dá o número 14071; a epígrafe do texto dá 14.701."
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-14701-de-08-de-maio-de-2024"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 14071, de 08/05/2024
+# Lei Ordinária nº 14701, de 08/05/2024
 
 LEI Nº 14.701, DE 08 DE MAIO DE 2024
 

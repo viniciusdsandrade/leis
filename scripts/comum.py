@@ -316,9 +316,10 @@ def cabecalho(meta):
 
 
 def com_data_conferida(meta, corpo_md, correcao):
-    """O cabeçalho e o corpo do ato com a data conferida. A fonte que já não dá a data errada vale como está."""
+    """O cabeçalho e o corpo do ato com a data, o número e o tipo conferidos. A fonte que já não dá o erro (`data_anterior`, e
+    o número e o tipo de `anterior`) vale como está."""
     campos = dict(meta)
-    if (campos.get("data") or "") != correcao["data_anterior"]:
+    if (campos.get("data") or "") != correcao["data_anterior"] or any((campos.get(k) or "") != v for k, v in correcao.get("anterior", {}).items()):
         return meta, corpo_md
     novos = {"titulo": correcao["titulo"], "data": correcao["data"], **correcao["campos"]}
     meta = [(k, novos.pop(k, v)) for k, v in meta]

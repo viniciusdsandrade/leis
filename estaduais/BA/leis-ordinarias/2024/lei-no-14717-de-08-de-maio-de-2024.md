@@ -1,16 +1,17 @@
 ---
-titulo: "Lei Ordinária nº 17717, de 08/05/2024"
+titulo: "Lei Ordinária nº 14717, de 08/05/2024"
 uf: "BA"
 tipo: "Lei Ordinária"
-numero: "17717"
+numero: "14717"
 data: 2024-05-08
 ementa: "Declara de utilidade pública o Lar Santa Maria, com sede e foro na cidade de Itiúba, no Estado da Bahia."
 versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: "DOE quinta-feira, 9 de Maio de 2024"
+observacao_fonte: "A fonte dá o número 17717; a epígrafe do texto dá 14.717."
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-14717-de-08-de-maio-de-2024"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 17717, de 08/05/2024
+# Lei Ordinária nº 14717, de 08/05/2024
 
 LEI Nº 14.717, DE 08 DE MAIO DE 2024
 

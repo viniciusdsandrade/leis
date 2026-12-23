@@ -7,15 +7,14 @@ data: "1985-11-08"
 municipio: "Barra Mansa"
 uf: "RJ"
 codigo_ibge: "3300407"
-origem_data: "número e data confirmados na epígrafe literal do HTML oficial e nas APIs de norma e texto articulado"
-versao_texto: "versão padrão pública do texto articulado oficial, capturada em 27/10/2026; corte de atualização não declarado; dispositivos desativados excluídos, marcadores de revogação e notas preservados; HTML integral com histórico mantido; sem certificação de vigência integral"
+origem_data: "número e data confirmados na epígrafe do PDF anexado à ficha"
+observacao_fonte: "O texto articulado da fonte, nesta ficha, é o da Lei 1.966/1985; o texto daqui é o do PDF anexado."
+versao_texto: "texto integral anexado no SAPL municipal; PDF digitalizado, transcrito à vista da imagem"
 fonte: "https://sapl.barramansa.rj.leg.br/norma/1074"
-fonte_texto: "https://sapl.barramansa.rj.leg.br/ta/3376/text"
-sha256_fonte: "4b32236c2e7eaf14582e2a38ed545b068ca859288f1a7cf2261d1067250e10aa"
-sha256_texto: "5fc51e86e97ad6849d0dda4c4e42bfd9430c73012bd6cbf17bdc4b577e2eef57"
-capturado_em_fonte: "2026-10-27T19:02:58.707404-03:00"
-fuso_dia_captura: "America/Recife"
-baixado_em: "2026-10-27"
+fonte_texto: "https://sapl.barramansa.rj.leg.br/media/sapl/public/normajuridica/1985/1074/lei-1967-1985.pdf"
+sha256_fonte: "ec66e29b6fd95db2750a96d96015679a91932b8899dfe05be0f8ac058a8c2fe5"
+sha256_texto: "dd1c855433b95119bd4fb0fb3ff9e410e99c182ef5e04eb828a1d28ab4c4b283"
+baixado_em: "2026-12-23"
 revogada: null
 ---
 
@@ -23,26 +22,16 @@ revogada: null
 
 A CÂMARA MUNICIPAL DE BARRA MANSA APROVA E EU SANCIONO A SEGUINTE
 
+**LEI Nº 1967 DE 08 DE novembro DE 1985**
 
-LEI Nº1966, DE 08 DE NOVEMBRO DE 1985.
+DÁ DENOMINAÇÃO A LOGRADOURO PÚBLICO MUNICIPAL. (Alameda Aimberé Marcondes Carvalho).
 
+**Art. 1º** - Passa a denominar-se "ALAMEDA AIMBERÉ MARCONDES CARVALHO", o logradouro público municipal, hoje conhecido como - Alameda "A", localizada no Loteamento Jardim Santo Antonio, no bairro Colônia Santo Antonio, nesta cidade.
 
-Dá denominação a logradouro público municipal. "RUA MARCOLINO ROSA DA SILVA".
+**Art. 2º** - Revogadas as disposições em contrário, esta Lei entrará em vigor na data de sua publicação.
 
+PREFEITURA MUNICIPAL DE BARRA MANSA, 08 de novembro de 1985
 
-Art. 1º.
+Dr. LUIZ CARLOS SUCKOW F. DO AMARAL
 
-Passa a denominar-se " RUA MARCOLINO ROSA DA SILVA ", o logradouro público municipal, conhecido como Rua "A", localizado no Bairro Apóstolo Paulo, próximo ao Bairro Estamparia, neste município.
-
-
-Art. 2º.
-
-Revogadas as disposições em contrário, esta lei entrará em vigor na data de sua publicação.
-
-
-PREFEITURA MUNICIPAL DE BARRA MANSA, 08 DE NOVEMBRO DE 1985.
-
-
-DR. LUIZ CARLOS SUCKOW F. DO AMARAL  
 PREFEITO
-

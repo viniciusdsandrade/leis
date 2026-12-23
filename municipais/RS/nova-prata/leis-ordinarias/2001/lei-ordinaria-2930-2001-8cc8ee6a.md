@@ -1,20 +1,22 @@
 ---
-titulo: "Lei Municipal N.º 2930 de 25 de agosto de 2001."
+titulo: "Lei Municipal N.º 2930 de 25 de agosto de 1993."
 uf: "RS"
 municipio: "NOVA PRATA"
 tipo: "Lei Ordinária"
 numero: "2930"
-data: 2001-08-25
+data: 1993-08-25
+data_da_ficha: 2001-08-25
 ano: "2001"
 ementa: "AUTORIZA O PODER EXECUTIVO A CONCEDER UM ABONO AOS SERVIDORES PÚBLICOS MUNICIPAIS QUE RECEBEM MENOS QUE O SALÁRIO MÍNIMO"
 revogada: null
+observacao_fonte: "A fonte dá a data 2001-08-25; a numeração (as leis de número vizinho são de agosto de 1993; a epígrafe da fonte repete o ano da ficha) dá 1993-08-25."
 versao_texto: "texto disponibilizado no Portal Legislativo da Câmara"
 sha256_pdf: "8cc8ee6ae7523b99f060d04d8f41b9914341d54ee9fa393ee81b0f96b35a5d45"
 documento_ged: "01a01b5c-d093-72a5-8dfd-10f1e2ba5767"
 fonte: "https://cmnovaprata.cittatec.com.br/portal-legislativo/proposicoes/texto-original/5979"
 baixado_em: 2026-10-29
 ---
-# Lei Municipal N.º 2930 de 25 de agosto de 2001.
+# Lei Municipal N.º 2930 de 25 de agosto de 1993.
 
 Lei Municipal N.º 2930 de 25 de agosto de 2001.
 

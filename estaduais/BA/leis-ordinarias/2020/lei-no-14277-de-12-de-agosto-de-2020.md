@@ -1,16 +1,17 @@
 ---
-titulo: "Lei Ordinária nº 14577, de 12/08/2020"
+titulo: "Lei Ordinária nº 14277, de 12/08/2020"
 uf: "BA"
 tipo: "Lei Ordinária"
-numero: "14577"
+numero: "14277"
 data: 2020-08-12
 ementa: "Dispõe sobre compras emergenciais de produtos oriundos da agricultura familiar, da produção agroecológica e da produção de orgânicos, no Estado da Bahia, em virtude da Covid-19."
 versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: "DOE quinta-feira, 13 de Agosto de 2020"
+observacao_fonte: "A fonte dá o número 14577; a epígrafe do texto dá 14.277."
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-14277-de-12-de-agosto-de-2020"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 14577, de 12/08/2020
+# Lei Ordinária nº 14277, de 12/08/2020
 
 **LEI Nº 14.277 DE 12 DE AGOSTO DE 2020**
 

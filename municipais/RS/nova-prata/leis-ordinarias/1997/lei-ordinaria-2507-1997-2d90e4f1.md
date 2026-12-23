@@ -1,20 +1,22 @@
 ---
-titulo: "Lei Municipal N.º 2507de 18 de março de 1997."
+titulo: "Lei Municipal N.º 2507de 18 de março de 1992."
 uf: "RS"
 municipio: "NOVA PRATA"
 tipo: "Lei Ordinária"
 numero: "2507"
-data: 1997-03-18
+data: 1992-03-18
+data_da_ficha: 1997-03-18
 ano: "1997"
 ementa: "ABONA O PAGAMENTO SOBRE CONCESSÃO DE USO DE BEM PÚBLICO A UNAP"
 revogada: null
+observacao_fonte: "A fonte dá a data 1997-03-18; a numeração (as leis de número vizinho são de março de 1992; a epígrafe da fonte repete o ano da ficha) dá 1992-03-18."
 versao_texto: "texto disponibilizado no Portal Legislativo da Câmara"
 sha256_pdf: "2d90e4f1fad441e581f241c4cd9d7bd8110ec450defb3a589e79cc3b2fad1fe6"
 documento_ged: "01a01b5c-d082-7f5c-882c-9bb90c6db1a7"
 fonte: "https://cmnovaprata.cittatec.com.br/portal-legislativo/proposicoes/texto-original/5556"
 baixado_em: 2026-10-29
 ---
-# Lei Municipal N.º 2507de 18 de março de 1997.
+# Lei Municipal N.º 2507de 18 de março de 1992.
 
 Lei Municipal N.º 2507de 18 de março de 1997.
 

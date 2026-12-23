@@ -1,17 +1,18 @@
 ---
-titulo: "Resolução Legislativa nº 644, de 11 de fevereiro de 17"
+titulo: "Resolução Legislativa nº 644, de 18 de outubro de 2017"
 uf: "AM"
 tipo: "Resolução"
 numero: "644"
-data: 0017-02-11
+data: 2017-10-18
 ementa: "DISPÕE SOBRE A INCLUSÃO DO GRUPO SANGUÍNEO E DO FATOR RH NOS DOCUMENTOS FUNCIONAIS, ADMISSIONAIS E NOS CRACHÁS DOS SERVIDORES DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM n. 1014"
+observacao_fonte: "A fonte dá a data 0017-02-11; a epígrafe do texto dá 2017-10-18."
 fonte: "https://sapl.al.am.leg.br/norma/9954"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2017/9954/9954_texto_integral.pdf"
 baixado_em: 2026-10-15
 ---
-# Resolução Legislativa nº 644, de 11 de fevereiro de 17
+# Resolução Legislativa nº 644, de 18 de outubro de 2017
 
 Poder Legislativo Assembleia Legislativa do Estado do Amazonas
 

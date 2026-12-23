@@ -1,17 +1,18 @@
 ---
-titulo: "Lei ordinária nº 990, de 19 de julho de 2007"
+titulo: "Lei ordinária nº 990, de 19 de julho de 2001"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "990"
-data: 2007-07-19
+data: 2001-07-19
 ementa: "DECLARA DE UTILIDADE PÚBLICA O CENTRO DE ASSISTÊNCIA E RECUPERAÇÃO DE VIDAS \"MORADA DE DEUS\" - CARVI, EM JÍ-PARANÁ"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O. nº 4783, 20/0701Errata D."
+observacao_fonte: "A fonte dá a data 2007-07-19; a epígrafe e o fecho do texto dão 2001-07-19."
 fonte: "https://sapl.al.ro.leg.br/norma/1513"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2001/1513/1513_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 990, de 19 de julho de 2007
+# Lei ordinária nº 990, de 19 de julho de 2001
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 

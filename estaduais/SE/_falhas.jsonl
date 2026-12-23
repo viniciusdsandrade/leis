@@ -9935,3 +9935,5 @@
 {"numero": "6678", "data": "21/11/0984", "motivo": "data do ato inválida no índice: 21/11/0984", "status": "sem_texto"}
 {"numero": "2048", "data": "1971-03-12", "id": 34055, "motivo": "sobrou parte do carimbo do LegisOn no texto", "status": "sem_texto"}
 {"numero": "5897", "data": "1893-09-30", "id": 36248, "motivo": "sobrou parte do carimbo do LegisOn no texto", "status": "sem_texto"}
+{"norma": "Emenda Constitucional nº 2/1990", "fonte": "https://aleselegis.al.se.leg.br/legislacao/norma.aspx?id=6134", "motivo": "o arquivo da fonte é o de outra norma: Lei Complementar nº 2/1990", "status": "sem_texto"}
+{"norma": "Emenda Constitucional nº 3/1990", "fonte": "https://aleselegis.al.se.leg.br/legislacao/norma.aspx?id=6135", "motivo": "o arquivo da fonte é o de outra norma: Lei Complementar nº 3/1990", "status": "sem_texto"}
