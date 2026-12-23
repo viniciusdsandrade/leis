@@ -5,7 +5,7 @@ tipo: "Lei Ordinária"
 numero: "724"
 data: 1952-01-04
 ementa: "AUTORIZA O GOVERNO DO ESTADO A CONSTRUIR AÇUDES NO MUNICÍPIO DE UMBUZEIRO."
-versao_texto: "original (arquivo anexado ao SAPL)"
+versao_texto: "original (arquivo anexado ao SAPL); o ato recortado do arquivo, que traz também outros atos"
 publicacao: "DIARIO OFICIAL"
 fonte: "https://sapl.al.pb.leg.br/norma/7048"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/1952/7048/7048_texto_integral.pdf"
@@ -15,30 +15,26 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-- 24 -
+LEI Nº 724, de 4 de janeiro de 1952.
 
-O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+Autoriza o Governo do Estado a cons truir açudes no município de Umbuzeiro.
 
-**Art. 1º** - Fica aumentada para G$ 241,50 (duzentos e quarenta e um cruzeiros e cirquenta centavos) a pensão de D. A- mazile Brandão de Lima, viúva do Capitão José Vicente de Lima.
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Art. 2ª - A presente Lei entrará em vigor na da te de sua publicação, revogadas as disposições em contrário. Palácio do Govérro do Estado da Paraiba, em Jogo Pessoa, 4 de janeiro de 1952; 64ª da Proclamação da República.
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Joao Jurema
+**Art. 1º** - Fica autorizado o Govêrno do Estado a construir os agudes de "Gado Bravo" e "Riacho de Cruz" no Município de
 
-LEI Nº 724, de 4 de janeiro de 1952. Autoriza o Govêrro do Estado a cons truir açudes no Município de Umbuzeiro. O GOVERRADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguirte Lei:
+Umbuzeiro.
 
-**Art. 1º** - Fica autorizado o Govêrto do Estado a construir os açudes de "Gado Bravo" e "Riacho de Cruz", no Municípiode Umbuzeiro.
+**Art. 2º** - Para ocorrer às despesas criados nesta Lei, fica o Govêrno do Estado autorizado a abrir o crédito especial de Cris 300.000,00 (trezentos mil cruzeiros).
 
-- 25 -
+**Art. 3º** - Revogam-se as disposições em contrário.
 
-**Art. 29** - Para ocorrer às despesas criadas nesta Lei, fica o Governo do Estado autorizado a abrir o crédito especial de C$ 300.000,00 (trezentos mil cruzeiros).
+Palácio do Govêrno do Estado da Paraíba, em JO-
 
-**Art. 3º** - Revogam-se as disposições em contrá - rio. Palácio do Govêrro do Estado da Paraíba, em Jo- Fo Pesson, 4 de janeiro de 1952; 642 da Proclamação de República.
+ão Pesson, 4 de janeiro de 1952; 64º da Proclamação da República.
 
-José Ferrandes de Lima
+JOSÉ AMÉRICO José Fernandes de Lima
 
-LEI Nº 725, de 4 de janeiro de 1952. Autoriza o Govêrro do Estado contratar, com emprêsas privadas, o serviço de transporte aéreo entre as principais cidades do Estado. O GOVERIADOR DE ESTADO DA PARAIRA: Faço saber que c Poder Legislativo decreta e eu sancioro a seguinte hei:
-
-**Art. 1º** - Fica o Govêrno do Estado autorizado a contratar com corêsas privadas, mediante concorrência pálica, o ser viço de transporte aéreo para passageiros e carga entre as principais cidades do Dotado.
-
-**Art. 2º** - Ao concorrente vercedor será concedi-
+(Publicado no "Diário Oficial" de 12.1.52).

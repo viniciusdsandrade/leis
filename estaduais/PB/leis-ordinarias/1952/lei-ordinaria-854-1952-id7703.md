@@ -5,7 +5,7 @@ tipo: "Lei Ordinária"
 numero: "854"
 data: 1952-12-15
 ementa: "CONCEDE PENSÃO."
-versao_texto: "original (arquivo anexado ao SAPL)"
+versao_texto: "original (arquivo anexado ao SAPL); o ato recortado do arquivo, que traz também outros atos"
 publicacao: "DIARIO OFICIAL"
 fonte: "https://sapl.al.pb.leg.br/norma/7703"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/1952/7703/7703_texto_integral.pdf"
@@ -15,26 +15,30 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-- 230 - Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+LEI Nº 854, de 15 de dezembro de 1952.
 
-**Art. 1º** - É o Executivo autorizado a abrir o crédito especial de Cê 15.000,00 (quinze mil cruzeiros), destinado a auxiliar o Segundo Congresso dos Círculos Operários Católicos da Paraíba , que se realizará em dezembro do corrente ano, nesta Capital.
+Concede pensão.
 
-**Art. 2º** - Revogam-se as disposiçoes em contrário. Palácio do Govêrno do Estado da Paraíba, em Jogo Peg soa, 11 de dezembro de 1952; 64º da Proclamaçao da República. JOSÉ AMÉRICO Joao Jurema (Publicada no "Diário Oficial" de 13.12.52).
+O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
-LEI N$ 854, de 15 de dezembro de 1952. Concede pensão.
+**Art. 1º** - Fica concedida a Boaventura Ferreira Mendes, antigo servidor público estadual, uma pensão no valor de ...... Cr$ 300,00 (trezentos cruzeiros) mensais.
 
-O Presidente da Assembléis faz saber que o Poder Legislativo do Istodo decreta e promulga a seguinte Lei: Art. lº - Fica corcedida a Boaventura Ferreira Nen - des, antigo servidor público estadual, uma pensão no valor de ...... Cr$ 300,00 (trezentos cruzeiros) mensais. er vigor a partir de sua AnE. publicaçao, ficando o Governador do Estado autorizado a abrir o cré dito especial até a importância de C$ 600,00 (seiscentos cruzeirca) para ocorrer às despesas con a sua execuçao, no presente exercício.
+**Art. 2º** - Esta Lei entrará em vigor a partir da sua publicação, ficando o Governador do Estado autorizado a abrir o crédito especial até a importância de Cr$ 600,00 (seiscentos cruzeiros) para ocorrer às despesas com a sua execução, no presente exercício.
 
-- 231 -
+**Art. 3º** - Revogam-se as disposições em contrário.
 
-**Art. 3º** - Revogam-se as disposições em contrário. Paço da Assembléia Legislativa do Estedo da Paraíba, 15 de Dezembro de 1952. Ivan Bichara Sobreira PRESIDENTE Tertuliano Corrêa da Costa Brito 14 SECRETÁRIO Humberto Lucena pelo 2° SECRETARIO (Publicada ro "Diário Oficial" de 18.12.52). 11 19 21 01 11 18 11 01
+Paço da Assembléia Legislativa do Estado da Paraíba, 15 de Dezembro de 1952.
 
-LEI Nº 855, de 15 de dezembro de 1952. Autoriza o Govêrro do Estado a corce der pensao.
+Ivan Bichara Sobreira
 
-O Presidente da Assembléia faz saber que o Poder Le cinlativo do Istado decreta e promulga a seguinte Lei:
+PRESIDENTE
 
-**Art. 1º** - Pica autorizado o Govêrno do Estado a con ceder ao menor marcel Paustino da Silva, filho do servidor público fa lecido José Faustino da Silva, uma pensão mencal de C$ 550,00 (qui - nhenton e cinquenta cruzeiros).
+Tertuliano Corrêa da Costa Brito
 
-**Art. 2º** - Para ocorrer às despen: com a execução da presente Lei, no exercício em curso, o Govêrno do Estado abrirá crédito especial até a importância de GE 4.000,00 (quatro mil cruzeiros).
+1º SECRETÁRIO
 
-**Art. 3º** - Revogan-se as disposições em contrário. Paço da Ass mbléia Legislativa do Estado da Paraí-
+Humberto Lucena
+
+pelo 2º SECRETÁRIO
+
+(Publicada no "Diário Oficial" de 18.12.52).

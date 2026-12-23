@@ -6,7 +6,7 @@ numero: "1819"
 data: 2022-06-09
 ementa: "Concede Medalha do Mérito Legislativo ao CABO/PMRO Wellington Vieira Moraes, em reconhecimento pelos relevantes serviços prestados no Estado de Rondônia."
 publicacao: "D.O ALE n° 105"
-versao_texto: "original (arquivo anexado ao SAPL)"
+versao_texto: "original (arquivo anexado ao SAPL); o ato recortado do arquivo, que traz também outros atos"
 fonte: "https://sapl.al.ro.leg.br/norma/10769"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2022/10769/dl_1819-22.pdf"
 baixado_em: 2026-10-15
@@ -15,9 +15,9 @@ baixado_em: 2026-10-15
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-Autor Dep. Adelino Fallador DO ALEN° 105 de / / 06/22 Assembleia Legislativa do Estado de Rondônia.
+DECRETO LEGISLATIVO N° 1.819, DE 9 DE JUNHO DE 2022.
 
-DECRETO LEGISLATIVO Nº 1.819, DE 9 DE JUNHO DE 2022. Concede a Medalha do Mérito Legislativo ao CB PM Wellington Vieira Moraes.
+Concede a Medalha do Mérito Legislativo ao CB PM Wellington Vieira Moraes.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do inciso IX do § 1º do artigo 14, do Regimento Interno e do Decreto Legislativo n° 591, de 20 de maio de 2015, alterado pelos Decretos Legislativos n° 627, de 30 de março de 2016, n° 647, de 24 de agosto de 2016, n° 1.124, de 23 de outubro de 2019 e n° 1.503, de 23 de novembro de 2021, promulga o seguinte Decreto Legislativo:
 
@@ -25,46 +25,8 @@ O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do inc
 
 **Art. 2º** Este Decreto Legislativo entra em vigor na data de sua publicação.
 
-Av. Faquar n° 2562, Bairro: Olaria - Porto Velho/RO CEP: 76.801-189 - Fone: (69) 3218-5605 - 5645 | www.al.ro.leg.br
+ASSEMBLEIA LEGISLATIVA, 9 de junho de 2022.
 
-DO-e-ALE/RO ANO XI - N° 105 JUNHO DE 2022. Concede a Medalha do Mérito Cultural Professor Amizael Gomes da Silva ao Senhor Marcelo Cardoso.
+Deputado ALEX REDANO
 
-O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do inciso IX do § 1° do artigo 14, do Regimento Interno e do
-
-Decreto Legislativo n° 733, de 24 de outubro de 2017, promulga o seguinte Decreto Legislativo:
-
-**Art. 1°** Fica concedida a Medalha do Mérito Cultural Professor Amizael Gomes da Silva ao Senhor MARCELO CARDOSO, pela contribução cultural na autoria dos Hinos Oficiais dos municípios de São Miguel do Guaporé, São Francisco do Guaporé e Seringueiras.
-
-**Art. 2°** Este Decreto Legislativo entra em vigor na data de sua publicação.
-
-DECRETO LEGISLATIVO N° 1.817, DE 9 DE JUNHO DE 2022. Concede a Medalha do Mérito Legislativo ao CB PM Julio Cezar Pereira de Carvalho.
-
-O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do inciso IX do § 1º do artigo 14, do Regimento Interno e do Decreto Legislativo n° 591, de 20 de maio de 2015, alterado pelos Decretos Legislativos n° 627, de 30 de março de 2016, n° 647, de 24 de agosto de 2016, n° 1.124, de 23 de outubro de 2019 e n° 1.503, de 23 de novembro de 2021, promulga o seguinte Decreto Legislativo:
-
-**Art. 1°** Fica concedida a Medalha do Mérito Legislativo ao CB PM JULIO CEZAR PEREIRA DE CARVALHO, pelos relevantes serviços prestados ao Estado de Rondônia.
-
-**Art. 2°** Este Decreto Legislativo entra em vigor na data de sua publicação.
-
-2092 Autenticidade, integridade e interoperalidade - ICP BRASIL 14/06/2022
-
-DECRETO LEGISLATIVO N° 1.818, DE 9 DE JUNHO DE 2022. Concede a Medalha do Mérito Legislativo ao PM Isaque Gonçalves dos Reis Junior.
-
-O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do inciso IX do § 1° do artigo 14, do Regimento Interno e do
-
-Decreto Legislativo n° 591, de 20 de maio de 2015, alterado pelos Decretos Legislativos n° 627, de 30 de março de 2016, n° 647, de 24 de agosto de 2016, n° 1.124, de 23 de outubro de 2019 e n° 1.503, de 23 de novembro de 2021, promulga o seguinte Decreto Legislativo:
-
-**Art. 1°** Fica concedida a Medalha do Mérito Legislativo ao PM ISAQUE GONÇALVES DOS REIS JUNIOR, pelos relevantes serviços prestados ao Estado de Rondônia.
-
-**Art. 2°** Este Decreto Legislativo entra em vigor na data de sua publicação.
-
-DECRETO LEGISLATIVO N° 1.819, DE 9 DE JUNHO DE 2022. Concede a Medalha do Mérito Legislativo ao CB PM Wellington Vieira Moraes.
-
-O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do inciso IX do § 1° do artigo 14, do Regimento Interno e do
-
-Decreto Legislativo n° 591, de 20 de maio de 2015, alterado pelos Decretos Legislativos n° 627, de 30 de março de 2016, n° 647, de 24 de agosto de 2016, n° 1.124, de 23 de outubro de 2019 e n° 1.503, de 23 de novembro de 2021, promulga o seguinte Decreto Legislativo:
-
-**Art. 1°** Fica concedida a Medalha do Mérito Legislativo ao CB PM WELLINGTON VIEIRA MORAES, pelos relevantes serviços prestados ao Estado de Rondônia.
-
-**Art. 2°** Este Decreto Legislativo entra em vigor na data de sua publicação.
-
-VIDE ORIGINAL https://transparencia.al.ro.leg.br/Diario/
+Presidente - ALE/RO

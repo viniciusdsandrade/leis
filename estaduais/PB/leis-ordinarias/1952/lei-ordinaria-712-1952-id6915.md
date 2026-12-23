@@ -5,7 +5,7 @@ tipo: "Lei Ordinária"
 numero: "712"
 data: 1952-01-03
 ementa: "AUTORIZA ABERTURA DE CRÉDITO ESPECIAL."
-versao_texto: "original (arquivo anexado ao SAPL)"
+versao_texto: "original (arquivo anexado ao SAPL); o ato recortado do arquivo, que traz também outros atos"
 publicacao: "DIARIO OFICIAL"
 fonte: "https://sapl.al.pb.leg.br/norma/6915"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/1952/6915/6915_texto_integral.pdf"
@@ -15,28 +15,18 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-- 9 -
+LEI Nº 712, de 3 de janeiro de 1952.
 
-**Art. 2º** - O favor estabelecido na presente lei depende do emprego, ra indústria, de matéria prima do Estado.
+Autoriza abertura de crédito espe cial.
 
-**Art. 3º** - Revogam-se as disposições em contrá - rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 3 de janeiro de 1952; 642 da Proclamação de República. JOSÉ AMÉRICO João Jurema
+O GOVERNADOR DO ESTADO DA PARAÍBA Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-91 80 89
+**Art. 1º** - Fica o Poder Executivo autorizado a abrir, pela Secretaria de Educação e Saúde, o crédito especial de Cr$ 90.000,00 (noventa mil cruzeiros) para aquisição de uma ambulância destinada ao Hospital Regional da I. B. A., da cidade de Patos.
 
-LEI N° 712, de 3 de janeiro de 1952. Autoriza abertura de crédito espe cial.
+**Art. 2º** - A presente Lei terá a qua vigência pror rogada até o próximo exercício de 1952, revogadas as disposições em contrário.
 
-O GOVERNADOR DO ESTADO DA FARAIBA Faço gaber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+Palácio do Govêrno do Estado de Paraíba, em João Pessoa, 3 de janeiro de 1952; 64º da Proclamação da República.
 
-**Art. 1º** - Fica o Poder Executivo autorizado a abrir, pela Secretaria de Educação e Saúde, o crédito especial de Cr$ 90.000,00 (roventa mil cruzeiros) para equisição de uma ambu - lância destinada ao Hospital Regiorel da I. B. A., da cidade de Patos.
+JOSE AMERICO João Jurema
 
-**Art. 28** - A presente Lei terá a qUA vigência pror rogada até o próximo exercício de 1952, revoradas as disposições em contrário.
-
-- 10 - Palácio do Govêrro do Estado de Paraíba, em João Pessoa, 3 de janeiro de 1952; 64º da Proclamação da República. JOSE AMERICO Jato Jureme
-
-LEI Nº 713, de 7 de jareiro de 1952. Dá rovo padrão de vencimento ao cargo de Diretor Geral do Departamento do Serviço Social. O GOVERLADOR DO ESTADO DA PARAIBA, Faço saber que o Poder Legislativo decreta e eu garciono a seguinte Lei:
-
-**Art. 19** - Fica classificado no padrão "Q" o cargo de Diretor Geral do Departamento do Serviço Social, criado pe la Lei nº 595, de 27 de Outubro de 1951.
-
-**Art. 2º** - É o Govêrro do Estado autorizado a abrir o crédito que se fizer necessário à execução desta lei, no corrente exercício.
-
-**Art. 3º** - Revogam-se as disposiçoes em contrário. Palacio do Govêrno do Estado da Paraíba, em João Pessoa, 3 de janeiro de 1952; 64º da Proclamação da República. JOSE AMERICO Osias Nacre Gomes
+(Publicado no "Diário Oficial" de 10.1.52).

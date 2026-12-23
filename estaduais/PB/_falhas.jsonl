@@ -49,7 +49,6 @@
 {"id": 4212, "norma": "Lei Ordinária nº 468, de 13 de abril de 1950", "motivo": "sem arquivo", "status": "sem_texto"}
 {"id": 8252, "norma": "Lei Ordinária nº 358, de 10 de outubro de 1949", "motivo": "sem arquivo", "status": "sem_texto"}
 {"item": "{'id': 7799, '__str__': 'Lei Ordinária nº 929, de 23 de setembro de 1953', 'metadata': {}, 'texto_integral': 'http://sapl.al.pb.leg.br/media/sapl/public/normajuridica/1953/7799/7799_texto_integral.pdf', 'numero': '929', 'ano': 1953, 'esfera_federacao': 'E', 'data': '1953-09-23', 'data_publicacao': '", "erro": "Command '['/Volumes/ExternalSSD/GitHub/constituicao/scripts/bin/ocr', '/var/folders/53/fh2kkl7d0qg99fzkyh0ygd3m0000gn/T/tmpez9kyesa/a.pdf']' timed out after 1800 seconds", "status": "erro"}
-{"id": 693, "norma": "Lei Ordinária nº 154, de 19 de outubro de 1948", "motivo": "sem arquivo", "status": "sem_texto"}
 {"id": 1419, "norma": "Lei Complementar nº 212, de 10 de dezembro de 1941", "motivo": "sem arquivo", "status": "sem_texto"}
 {"id": 6346, "url": "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/1936/6346/6346_texto_integral.pdf", "motivo": "PDF sem texto legível (nem por OCR)", "status": "sem_texto"}
 {"item": "{'id': 1805, '__str__': 'Lei Ordinária nº 245, de 03 de dezembro de 1948', 'metadata': {}, 'texto_integral': 'http://sapl.al.pb.leg.br/media/sapl/public/normajuridica/1948/1805/1805_texto_integral.pdf', 'numero': '245', 'ano': 1948, 'esfera_federacao': 'E', 'data': '1948-12-03', 'data_publicacao': '", "erro": "Command '['/Volumes/ExternalSSD/GitHub/constituicao/scripts/bin/ocr', '/var/folders/53/fh2kkl7d0qg99fzkyh0ygd3m0000gn/T/tmp311fp0iq/a.pdf']' timed out after 1800 seconds", "status": "erro"}
@@ -99,7 +98,6 @@
 {"id": 7390, "norma": "Lei Ordinária nº 755, de 04 de agosto de 1952", "motivo": "sem arquivo", "status": "sem_texto"}
 {"id": 4212, "norma": "Lei Ordinária nº 468, de 13 de abril de 1950", "motivo": "sem arquivo", "status": "sem_texto"}
 {"id": 8252, "norma": "Lei Ordinária nº 358, de 10 de outubro de 1949", "motivo": "sem arquivo", "status": "sem_texto"}
-{"id": 693, "norma": "Lei Ordinária nº 154, de 19 de outubro de 1948", "motivo": "sem arquivo", "status": "sem_texto"}
 {"id": 1419, "norma": "Lei Complementar nº 212, de 10 de dezembro de 1941", "motivo": "sem arquivo", "status": "sem_texto"}
 {"id": 6346, "url": "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/1936/6346/6346_texto_integral.pdf", "motivo": "PDF sem texto legível (nem por OCR)", "status": "sem_texto"}
 {"norma": "Resolução nº 838, de 10 de dezembro de 2003", "fonte": "https://sapl.al.pb.leg.br/norma/15518", "motivo": "o arquivo da fonte é o de outra norma: Resolução nº 845, de 10 de dezembro de 2003", "status": "sem_texto"}
