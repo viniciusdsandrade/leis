@@ -32,6 +32,7 @@ test_cmrj.py
 test_colisoes_lote_municipal.py
 test_coletar_relacoes_federais.py
 test_juntar_letras.py
+test_relacoes_estaduais.py
 test_relacoes_federais.py
 test_colunas_sapl.py
 test_comum_decodificar.py

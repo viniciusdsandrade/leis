@@ -103,8 +103,10 @@ ACERVO = {
     "federal/_relacoes/decretos/2020.jsonl": json.dumps(
         {"norma": "decretos/2026/dec-13135-2026-10-09", "regulamenta": {"leis-ordinarias/1990/lei-8078-1990-09-11": []},
          "revoga": {"leis-ordinarias/1990/lei-8079-1990-09-13": ["", "Art. 2"]}, "assuntos": ["Consumidor"]}) + "\n",
+    "estaduais/_relacoes/MG.jsonl": json.dumps(
+        {"norma": "MG/leis-ordinarias/1950/lei-2-1950", "altera": {"MG/leis-ordinarias/1949/lei-9-1949": ["Art. 5, § 2"]}, "revoga": {"MG/leis-ordinarias/1949/lei-1-1949": [""]}}) + "\n",
 }
-INCLUIDAS = [c for c in ACERVO if c.endswith(".md") and not c.startswith(("federal/_", "README")) and "/." not in c]
+INCLUIDAS = [c for c in ACERVO if c.endswith(".md") and not c.startswith(("federal/_", "estaduais/_", "README")) and "/." not in c]
 
 
 def criar_repo(raiz, arquivos):
@@ -563,6 +565,14 @@ class Geracao(unittest.TestCase):
         self.assertEqual((self.no("federal/leis-ordinarias/1990").get("x"), self.no("federal/decretos/2026").get("x"), self.no("federal/leis").get("x")), (1, 1, None))
         self.assertFalse(os.path.exists(os.path.join(self.base, "r", "federal", "leis.json.gz")))
 
+    def test_relacoes_estaduais(self):
+        normas = {"MG/leis/a": ("Lei A", "1949-01-01", False), "MG/leis/b": ("Lei B", "1950-01-01", False)}
+        with patch.object(catalogo_site, "ler_blobs", return_value=[("", json.dumps({"norma": "MG/leis/b", "revoga": {"MG/leis/a": [""], "MG/leis/fora": [""]}}).encode())]):
+            sofre, faz = catalogo_site.ler_relacoes(None, [("estaduais/_relacoes/MG.jsonl", "blob")], normas)
+        # a revogação está escrita na Lei B: vale para a norma inteira, ainda que a fonte da Lei A não a mostre
+        self.assertEqual((dict(sofre), dict(faz)), ({"MG/leis/a": {"MG/leis/b": {"r": ""}}}, {"MG/leis/b": {"MG/leis/a": {"r": ""}}}))
+        self.assertEqual(catalogo_site.relacoes_da_pasta("estaduais/MG/leis", ["a"], sofre, faz, normas), {"n": [["MG/leis/b", "Lei B", "1950-01-01"]], "r": {"a": [[[0, {"r": ""}]], [], [1, 0]]}})
+
     def test_lista_de_relacoes_tem_limite_e_diz_quantas_sao(self):
         normas = {"d/r": ("Decreto R", "1991-02-15", False), **{"d/%d" % i: ("Decreto %d" % i, "19%02d-01-01" % i, True) for i in range(10, 50)}}
         faz = {"d/r": {"d/%d" % i: {"r": ""} for i in range(10, 50)}}
@@ -571,6 +581,8 @@ class Geracao(unittest.TestCase):
         self.assertEqual(dados, {"n": [["d/%d" % i, "Decreto %d" % i, "19%d-01-01" % i] for i in (49, 48, 47)],
                                  "r": {"r": [[], [[0, {"r": ""}], [1, {"r": ""}], [2, {"r": ""}]], [0, 40]]}})
         self.assertIsNone(catalogo_site.relacoes_da_pasta("federal/d", ["x"], {}, faz, normas))
+        with patch.object(catalogo_site, "LIMITE_RELACOES", 3):  # as que mudaram a norma vão todas: é por elas que se sabe o que falta no texto
+            self.assertEqual(len(catalogo_site.relacoes_da_pasta("federal/d", ["r"], faz, {}, normas)["r"]["r"][0]), 40)
 
     def test_indice_marca_quem_identifica_a_norma(self):
         cdc = self.id_de("federal/leis-ordinarias/1990/lei-8078-1990-09-11.md")
@@ -815,16 +827,17 @@ class RelacoesNaPagina(unittest.TestCase):
     def test_medida_provisoria_convertida_em_lei(self):
         lei = {"titulo": "Lei nº 14.042", "data": "2020-08-19"}
         dados = {"n": [["l/lei", lei["titulo"], lei["data"]]], "r": {"mp": [[[0, {"v": ""}]], [], [1, 0]], "x": [[[0, {"a": ""}]], [], [1, 0]]}}
-        programa = "return ['mp', 'x'].map(function (s) { var r = lerRelacoes(entrada, s); return [mudancasDaNorma(r).length, comAto(r.sofre, 'v').map(function (n) { return n.titulo; })]; });"
+        programa = "return ['mp', 'x'].map(function (s) { var r = lerRelacoes(entrada, s, 'federal'); return [mudancasDaNorma(r).length, comAto(r.sofre, 'v').map(function (n) { return n.titulo; })]; });"
         self.assertEqual(self.rodar(programa, dados), [[0, ["Lei nº 14.042"]], [1, []]])  # a conversão não é uma mudança que falte no texto
 
     def test_mudancas_que_o_texto_nao_traz(self):
         dados = {"n": [["l/c", "Lei C", "2026-12-15"], ["l/b", "Lei B", "2020-01-01"], ["l/d", "Decreto D", "2019-01-01"], ["l/e", "Lei E", "2018-01-01"]],
                  "r": {"x": [[[0, {"r": "art. 2º, § 1º", "c": "art. 2º-A; art. 3º, IV"}], [1, {"a": "art. 2º"}], [2, {"g": ""}], [3, {"r": ""}]], [], [4, 0]]}}
-        saida = self.rodar("var r = lerRelacoes(entrada, 'x'), nomes = function (l) { return l.map(function (x) { return x.titulo; }); };"
+        saida = self.rodar("var r = lerRelacoes(entrada, 'x', 'estaduais'), nomes = function (l) { return l.map(function (x) { return x.titulo; }); };"
                            " var porArtigo = {}; mudancasPorArtigo(mudancasDaNorma(r)).forEach(function (l, id) { porArtigo[id] = l.map(function (m) { return [m.norma.titulo, m.letra, m.partes]; }); });"
                            " return [nomes(mudancasDaNorma(r)), nomes(mudancasDaNorma(r, '2026-10-13')), porArtigo, lerRelacoes(entrada, 'y'),"
                            " ['original', 'publicação original', 'republicação/retificação', 'compilada (texto vigente)', null].map(semAsMudancas)];", dados)
+        self.assertEqual(self.rodar("var r = lerRelacoes(entrada, 'x', 'estaduais'); return [r.area, r.sofre[0].caminho, !!SEGUNDO[r.area]];", dados), ["estaduais", "estaduais/l/c", True])
         # regulamentar não muda o texto, nem revogar a norma inteira; o artigo novo não ganha nota, porque não está no texto
         self.assertEqual(saida, [["Lei C", "Lei B"], ["Lei C"], {"3": [["Lei C", "c", ["IV"]]], "2": [["Lei C", "r", ["§ 1º"]], ["Lei B", "a", []]]}, None,
                                  [True, True, True, False, False]])
