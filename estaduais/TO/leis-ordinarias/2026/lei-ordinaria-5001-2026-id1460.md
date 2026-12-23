@@ -25,6 +25,8 @@ ANEXO II DA LEI Nº 1.527, DE 17 DE DEZEMBRO DE 2004.
 
 DENOMINAÇÃO, SÍMBOLOS, NÍVEIS E QUANTITATIVOS DOS CARGOS DE PROVIMENTO EM COMISSÃO DO TRIBUNAL DE CONTAS DO ESTADO DO TOCANTINS
 
+Denominação do Cargo Símbolo/Nível Quantidade
+
 Chefe de Gabinete da Presidência DAC-15 01
 
 Chefe de Gabinete de Conselheiro DAC-15 07
@@ -45,13 +47,9 @@ Assessor Especial da Vice-Presidência DAC-15 01
 
 Assessor Especial de Gabinete da Ouvidoria DAC-15 01
 
-Assessor Especial de Gabinete do Corpo Especial de
+Assessor Especial de Gabinete do Corpo Especial de DAC-15 01 Auditores
 
-Auditores
-
-Assessor Especial de Planejamento e Desenvolvimento
-
-Organizacional
+Assessor Especial de Planejamento e Desenvolvimento DAC-15 01 Organizacional
 
 Assessor Especial de Comunicação DAC-15 01
 

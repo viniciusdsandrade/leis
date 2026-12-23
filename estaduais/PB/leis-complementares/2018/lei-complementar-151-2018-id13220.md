@@ -31,37 +31,41 @@ Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 1º** A Lei Complementar Estadual nO 97/20 I O (Lei Orgânica do Ministério Público da Paraíba) passa a vigorar com as seguintes alterações:
 
-"Art. 5° (omissis)
+"Art. 5° (omissis) (omissis)
 
 rr - (omissis)
 
-a) a Procuradoria de Justiça.
+a) a Procuradoria de Justiça. (omissis)." (NR)
 
-"Art. 15. (omissis)
+"Art. 15. (omissis) (omissis)
 
 VIII - (omissis)
 
+(omissis)
+
 e) assegurar a continuidade dos serviços em caso de vacância, afastamento temporário, ausência, impedimento ou suspeição de titular de cargo ou com o consentimento deste, na forma da Lei, e também quando da criação e transformação de unidade judiciária.
+
+(omissis)
 
 i) atuar na condição de auxiliar, no caso de extinção de Vara perante a qual oficiava, enquanto não modificadas as suas atribuições." (NR)
 
 "Art. 22. O Conselho Superior do Ministério Público reunir-se-á na forma prevista no seu Regimento Interno e, extraordinariamente, por convocação do Procurador-Geral de Justiça ou de dois terços dos seus membros.
 
-"Art. 24. (omissis)
+(omissis)." (NR)
+
+"Art. 24. (omissis) (omissis)
 
 11- realizar inspeções e correições na Procuradoria de Justiça;
 
 ( omissis)
 
-VIII- apresentar ao Procurador-Geral de Justiça e ao Conselho Superior do Ministério Público, na primeira quinzena de fevereiro, relatório com dados estatísticos sobre as atividades da Procuradoria e Promotorias de Justiça relativas ao ano anterior.
-
-, "CAPITULO m
+VIII- apresentar ao Procurador-Geral de Justiça e ao Conselho Superior do Ministério Público, na primeira quinzena de fevereiro, relatório com dados estatísticos sobre as atividades da Procuradoria e Promotorias de Justiça relativas ao ano anterior. (omissis)." (NR) , "CAPITULO m (omissis)
 
 ##### Seção I Da Procuradoria de Justiça
 
 **Art. 28.** A Procuradoria de Justiça é o órgão de Administração do Ministério Público, com cargos de Procurador de Justiça e serviços auxiliares necessários ao desempenho das funções que lhe forem cometidas.
 
-,
+(omissis) ,
 
 **§2°** E obrigatória a presença do Procurador de Justiça nas sessões de julgamento dos processos da Procuradoria de Justiça,
 
@@ -77,7 +81,7 @@ sendo-lhe assegurado intervir para sustentação oral e, como fiscal de lei, usa
 
 "Art. 31. Na Procuradoria de Justiça, haverá distribuição equitativa dos processos, sempre por sorteio entre os Procuradores de Justiça que a integram, observadas, para esse fim, as regras de proporcionalidade, especialmente, a alternância fixada em função da natureza, volume e espécie dos feitos." (NR)
 
-" Art. 32. A Procuradoria de Justiça realizará reuniões mensais para tratar de assuntos de seu peculiar interesse e, especialmente, para fixar teses jurídicas sem caráter vinculativo.
+" Art. 32. A Procuradoria de Justiça realizará reuniões mensais para tratar de assuntos de seu peculiar interesse e, especialmente, para fixar teses jurídicas sem caráter vinculativo. (omissis)." (NR)
 
 "Art. 33. As Promotorias de Justiça são órgãos de Administração do Ministério Público com, pelo menos, um cargo de Promotor de Justiça e serviços auxiliares necessários ao desempenho das funções que lhes forem cometidas, e podem abranger mais de a Comarca.
 
@@ -97,6 +101,8 @@ ESTADO DA PARAíBA
 
 "Art. 34. (omissis)
 
+(omissis)
+
 § I ° Nas Promotorias de Justiça de que trata este artigo, a denominação de cada cargo será precedida de numeração ordinal crescente.
 
 **§ 2°** Nas Promotorias de Justiça de João Pessoa e Campina Grande, poderá haver mais de um coordenador e seu substituto, na proporção de um para os cargos com atuação, respectivamente, em matéria criminal, de direito di fusos e de família e cível." (NR)
@@ -105,9 +111,13 @@ ESTADO DA PARAíBA
 
 "Art. 89. (omissis)
 
+(omissis)
+
 **§ 7°** Devem ser observadas as disposições legais relacionadas às pessoas negras, em normas vigentes." (NR)
 
 "Art. 96. (omissis)
+
+(omissis)
 
 **§9°** A Corregedoria-Geral do Ministério Público participará do curso de formação, ministrando módulo específico." (NR)
 
@@ -123,17 +133,27 @@ ESTADO DA PARAíBA
 
 "Art. I I!. (omissis)
 
+(omissis)
+
 **§4°** No processo da movimentação da carreira, o Conselho Superior do Ministério Público, por decisão de dois terços dos seus membros, poderá não autorizar o seu desenvolvimento quando deste resultar o total esvaziamento da entrância inicial." (NR)
 
 "Art. 115. (omissis)
 
+(omissis)
+
 **§3°** (omissis)
+
+(omissis)
 
 d) quando houver previsão legal de extinção com a vacância do cargo de que é titular um dos interessados." (NR)
 
 "Art. 127. (omissis)
 
+(omissis)
+
 **§2°** Extinto o cargo, será o reintegrado posto em disponibilidade remunerada ou aproveitado em outra vaga na mesma entrância ou instância, sendo-lhe facultada a escolha do cargo e da Promotoria de Justiça, dentre os disponíveis.
+
+(omissis)." (NR)
 
 "Art. 148. (omissis)
 

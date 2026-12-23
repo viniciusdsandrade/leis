@@ -147,11 +147,7 @@ REQUISITOS DE INVESTIDURA E ATRIBUIÇÕES DOS CARGOS DO QUADRO GERAL DE PESSOAL
 
 TABELA I (NR) CARGOS DE NÍVEL MÉDIO
 
-cargo IJiMtiiiBEMM^Miroí padrâq/ref 1E
-
-ESCOLARIDADE Ensino Médio Completo CURSO ESPECIFICO Curso Técnico Profissionalizante em Informática
-
-Prestar suporte técnico aos usuários de microcomputadores, no tocante ao uso de software básico, aplicativos, serviços de informática e de redes em geral. Diagnosticar problemas de hardware e software, a partirde solicitações recebidas dos usuários, buscando solução para os mesmos ousolicitando apoio superior. Participar daimplantação e manutenção de sistemas, bem como desenvolver trabalhos de montagem, simulação e testes de programas. Realizar o acompanhamento do funcionamento dos sistemas em processamento, solucionando irregularidades ocorridas durante a operação. Contribuir em treinamentos de usuários, no uso de recursos de informática, incluindo a preparação de ambiente, equipamento e material didático. Auxiliar na organização de arquivos, envio e recebimento de documentos, pertinentes à sua área de atuação para assegurar a pronta localização de dados. Zelar pela guarda, conservação, manutenção e limpeza dos equipamentos, instrumentos e materiais utilizados, bem como' do local de trabalho. Manter-se atualizado em relação às tendências e inovações tecnológicas de sua área de atuação e das necessidades do setor/departamento. Executar outras tarefas correlatas conforme necessidade ou a critério de seu superior.
+cargo IJiMtiiiBEMM^Miroí padrâq/ref 1E REQUISITOS PARA INGRESSO ESCOLARIDADE Ensino Médio Completo CURSO ESPECIFICO Curso Técnico Profissionalizante em Informática ATRIBUIÇÕES GENÉRICAS Prestar suporte técnico aos usuários de microcomputadores, no tocante ao uso de software básico, aplicativos, serviços de informática e de redes em geral. Diagnosticar problemas de hardware e software, a partirde solicitações recebidas dos usuários, buscando solução para os mesmos ousolicitando apoio superior. Participar daimplantação e manutenção de sistemas, bem como desenvolver trabalhos de montagem, simulação e testes de programas. Realizar o acompanhamento do funcionamento dos sistemas em processamento, solucionando irregularidades ocorridas durante a operação. Contribuir em treinamentos de usuários, no uso de recursos de informática, incluindo a preparação de ambiente, equipamento e material didático. Auxiliar na organização de arquivos, envio e recebimento de documentos, pertinentes à sua área de atuação para assegurar a pronta localização de dados. Zelar pela guarda, conservação, manutenção e limpeza dos equipamentos, instrumentos e materiais utilizados, bem como' do local de trabalho. Manter-se atualizado em relação às tendências e inovações tecnológicas de sua área de atuação e das necessidades do setor/departamento. Executar outras tarefas correlatas conforme necessidade ou a critério de seu superior.
 
 Praça doCentro Cívico s/n° • CEP: 69.301-380 • BoaVista-RR - Brasil Fone/Fax:0\*\*(95) 21217926 / 21217930 jose.lessa -12/09/2013 17:14:18 DATLVCasa Civil - datl.casacivil.rr@bol.com.br
 
@@ -161,33 +157,17 @@ TABELA II (NR)
 
 CARGOS DE NÍVEL SUPERIOR
 
-CARGO Ü Ü MM» sEgfaJM CODIGO/PADRAO 7E
-
-ESCOLARIDADE Bacharelado com registro profissional CURSO ESPECIFICO Direito
-
-Prestar assistência técnico-jurídica às atividades administrativas, respeitada a formação profissional e os regulamentos do serviço, propondo a elaboração de normas e regulamentos e emitindo pareceres em matérias jurídicas; Representar, por delegação do Procurador-Geral, a fundação em qualquer juízo ou instância de caráter civil, fiscal, tributário, trabalhista, de acidente de trabalho, falimentar ou especial, nas ações em que a mesma for parte, autor, réu, assistente ou oponente, na ausência, impedimento ou a pedido do Procurador-Geral.
+CARGO Ü Ü MM» sEgfaJM CODIGO/PADRAO 7E REQUISITOS PARA INGRESSO ESCOLARIDADE Bacharelado com registro profissional CURSO ESPECIFICO Direito ATRIBUIÇÕES GENÉRICAS Prestar assistência técnico-jurídica às atividades administrativas, respeitada a formação profissional e os regulamentos do serviço, propondo a elaboração de normas e regulamentos e emitindo pareceres em matérias jurídicas; Representar, por delegação do Procurador-Geral, a fundação em qualquer juízo ou instância de caráter civil, fiscal, tributário, trabalhista, de acidente de trabalho, falimentar ou especial, nas ações em que a mesma for parte, autor, réu, assistente ou oponente, na ausência, impedimento ou a pedido do Procurador-Geral.
 
 TABELA IV (AC)
 
 REQUISITOS, ESCOLARIDADE E ATRIBUIÇÕES DOS CARGOS COMISSIONADOS
 
-CARGO IWMBÊ CODIGO/PADRAO Subsídio
+CARGO IWMBÊ CODIGO/PADRAO Subsídio REQUISITOS PARA INGRESSO ESCOLARIDADE Doutor ATRIBUIÇÕES GENÉRICAS Representar a UERR em juízo ou fora dele, além de todas as atribuições contidas no artigo 22 do Estatuto da Universidade, aprovado pelo Decreto n° 14.444-E de 15 de agosto de 2012.
 
-ESCOLARIDADE Doutor
+CARGO ^ÜEErREEE®R CODIGO/PADRAO Subsídio REQUISITOS PARA INGRESSO ESCOLARIDADE Mestre ATRIBUIÇÕES GENÉRICAS Substituir o Reitor em suas faltas e impedimentos, além de todas as atribuições contidas no artigo 24 do Estatuto da Universidade, aprovado pelo Decreto n° 14.444-Ede 15 de agosto de 2012.
 
-Representar a UERR em juízo ou fora dele, além de todas as atribuições contidas no artigo 22 do Estatuto da Universidade, aprovado pelo Decreto n° 14.444-E de 15 de agosto de 2012.
-
-CARGO ^ÜEErREEE®R CODIGO/PADRAO Subsídio
-
-ESCOLARIDADE Mestre
-
-Substituir o Reitor em suas faltas e impedimentos, além de todas as atribuições contidas no artigo 24 do Estatuto da Universidade, aprovado pelo Decreto n° 14.444-Ede 15 de agosto de 2012.
-
-CARGO ^^^H CÓDIGO/PADRÃO CNETSI
-
-ESCOLARIDADE | Nível Superior
-
-Substituir o Reitor em suas faltas e impedimentos, quando da falta ou impedimento do VIÇE-
+CARGO ^^^H CÓDIGO/PADRÃO CNETSI REQUISITOS PARA INGRESSO ESCOLARIDADE | Nível Superior ATRIBUIÇÕES GENÉRICAS Substituir o Reitor em suas faltas e impedimentos, quando da falta ou impedimento do VIÇE-
 
 Praça doCentro Cívico s/n° • CEP: 69.301-380 • BoaVista-RR - Brasil
 
@@ -197,23 +177,11 @@ jose.lessa -12/09/2013 17:14:18 DATLACasa Civil - datl.casacivil.rr@bol.com.br
 
 REITOR. Coordenar e supervisionar as respectivas áreas de atuação, respeitando as políticas e diretrizes emanadas do Conselho Universitário, sob a coordenação geral do Reitor e Diretores de Campus, conforme disposto no artigo 26 do Estatuto da Universidade, aprovado pelo Decreto n° 14.444-E de 15 de agosto de 2012.
 
-CARGO PROCURADOR-GERAL CODIGO/PADRAO CNES II
+CARGO PROCURADOR-GERAL CODIGO/PADRAO CNES II REQUISITOS PARA INGRESSO ESCOLARIDADE Bacharelado com registro profissional CURSO Direito ESPECÍFICO ATRIBUIÇÕES GENÉRICAS Coordenar os serviços administrativos da assessoria e jurídicos da UERR, representando a fundação emqualquer juízo ou instância de caráter civil, fiscal, tributário, trabalhista, de acidente de trabalho, falimentar ou especial, nas ações em que a mesma for parte, autor, réu, assistente ou oponente, além de outras atribuições, a serem definidas no Regimento Interno.
 
-ESCOLARIDADE Bacharelado com registro profissional CURSO Direito ESPECÍFICO
+CARGO 3WBJSKP£g|^M^Sgg8 CÓDIGO/PADRÃO 1CNES III REQUISITOS PARA INGRESSO ESCOLARIDADE | Nível Superior ATRIBUIÇÕES GENÉRICAS Gerir as atividades acadêmicas e administrativas do Campus; coordenar a elaboração da proposta orçamentária e do plano de aplicação do orçamento no âmbito do Campus; executar e fazer executar as deliberações; representar o Campus junto aos Órgãos Superiores da Universidade e à comunidade; cumprir e fazer cumprir a legislação relativa à disciplina, no âmbito do Campus; tomar as providências necessárias para garantir a representação docente, técnico-administrativo e discente nos órgãos colegiados; apresentar à Reitoria Relatório Anual das Atividades do Campus; exercer as demais atribuições inerentes ao cargo; tomar decisões, em caso de urgência, "ad referendum" da Reitoria;
 
-Coordenar os serviços administrativos da assessoria e jurídicos da UERR, representando a fundação emqualquer juízo ou instância de caráter civil, fiscal, tributário, trabalhista, de acidente de trabalho, falimentar ou especial, nas ações em que a mesma for parte, autor, réu, assistente ou oponente, além de outras atribuições, a serem definidas no Regimento Interno.
-
-CARGO 3WBJSKP£g|^M^Sgg8 CÓDIGO/PADRÃO 1CNES III
-
-ESCOLARIDADE | Nível Superior
-
-Gerir as atividades acadêmicas e administrativas do Campus; coordenar a elaboração da proposta orçamentária e do plano de aplicação do orçamento no âmbito do Campus; executar e fazer executar as deliberações; representar o Campus junto aos Órgãos Superiores da Universidade e à comunidade; cumprir e fazer cumprir a legislação relativa à disciplina, no âmbito do Campus; tomar as providências necessárias para garantir a representação docente, técnico-administrativo e discente nos órgãos colegiados; apresentar à Reitoria Relatório Anual das Atividades do Campus; exercer as demais atribuições inerentes ao cargo; tomar decisões, em caso de urgência, "ad referendum" da Reitoria;
-
-CARGO ;OttSFl&W il^B^^MM CODIGO/PADRÃO CNES IV liinpEÊfc
-
-ESCOLARIDADE Nível Superior
-
-Planejar, organizar e supervisionar a execução dos trabalhos a cargo do setor; propor as medidas necessárias e relacionadas a recursos humanos e materiais indispensáveis ao funcionamento da Chefia; assessorar o reitor em assuntos de sua competência; autorizar despesas, de acordo com o orçamento destinado ao setor, segundo a conveniência dos serviços e devidamente autorizado pelo reitor; promover e controlar a distribuição do material requisitado pelo setor; colaborar na preparação de relatórios de responsabilidade da Administração Superior da Universidade; fazer cumprir as ordens emanadas do reitor.
+CARGO ;OttSFl&W il^B^^MM CODIGO/PADRÃO CNES IV liinpEÊfc REQUISITOS PARA INGRESSO ESCOLARIDADE Nível Superior ATRIBUIÇÕES GENÉRICAS Planejar, organizar e supervisionar a execução dos trabalhos a cargo do setor; propor as medidas necessárias e relacionadas a recursos humanos e materiais indispensáveis ao funcionamento da Chefia; assessorar o reitor em assuntos de sua competência; autorizar despesas, de acordo com o orçamento destinado ao setor, segundo a conveniência dos serviços e devidamente autorizado pelo reitor; promover e controlar a distribuição do material requisitado pelo setor; colaborar na preparação de relatórios de responsabilidade da Administração Superior da Universidade; fazer cumprir as ordens emanadas do reitor.
 
 Praça do Centro Cívico s/n°• CEP:69.301-380 • BoaVista-RR - Brasil
 
@@ -221,21 +189,11 @@ josclessa -12/09/2013 17:14:18 DATLVCasa Civil - datl.casacivil.rr@bol.com.br
 
 CARGO m S1HE! CÓDIGO/PADRÃO CNES III UvSsMfVsfr't i
 
-ESCOLARIDADE | Nível Superior
+REQUISITOS PARA INGRESSO ESCOLARIDADE | Nível Superior ATRIBUIÇÕES GENÉRICAS Planejar, organizar e supervisionar a execução dos trabalhos a cargo do setor; Propor as medidas necessárias e relacionadas a recursos humanos e materiais indispensáveis ao funcionamento da Diretoria; Assessorar o Pró-Reitor, ao qual está vinculado em assuntos de sua competência; promover e controlar a distribuição do material requisitado pelo setor; Colaborar na preparação de relatórios de responsabilidade da Pró-Reitoria a qual está vinculado.
 
-Planejar, organizar e supervisionar a execução dos trabalhos a cargo do setor; Propor as medidas necessárias e relacionadas a recursos humanos e materiais indispensáveis ao funcionamento da Diretoria; Assessorar o Pró-Reitor, ao qual está vinculado em assuntos de sua competência; promover e controlar a distribuição do material requisitado pelo setor; Colaborar na preparação de relatórios de responsabilidade da Pró-Reitoria a qual está vinculado.
+CARGO im&Uãímn^^ÊSl:ãÍ CÓDIGO/PADRÃO | CNES III REQUISITOS PARA INGRESSO ESCOLARIDADE Nível Superior ATRIBUIÇÕES GENÉRICAS Dirigir e coordenar os trabalhos e tarefas confiados à sua chefia; Distribuir os serviços ao pessoal lotado na divisão, providenciando sua rápida execução e verificando o seu andamento. Dentre os serviços a serem coordenados estão a execução das atividades de seleção, aquisição, registro, catalogação, classificação, indexação, manutenção e conservação de acervos bibliográficos e multimeios, conforme a normalização pertinente, além de orientar na alimentação de banco de dados, promovendo e disseminando as informações da área de biblioteconomia, respeitados a formação e legislação profissional e os regulamentos do Serviço.
 
-CARGO im&Uãímn^^ÊSl:ãÍ CÓDIGO/PADRÃO | CNES III
-
-ESCOLARIDADE Nível Superior
-
-Dirigir e coordenar os trabalhos e tarefas confiados à sua chefia; Distribuir os serviços ao pessoal lotado na divisão, providenciando sua rápida execução e verificando o seu andamento. Dentre os serviços a serem coordenados estão a execução das atividades de seleção, aquisição, registro, catalogação, classificação, indexação, manutenção e conservação de acervos bibliográficos e multimeios, conforme a normalização pertinente, além de orientar na alimentação de banco de dados, promovendo e disseminando as informações da área de biblioteconomia, respeitados a formação e legislação profissional e os regulamentos do Serviço.
-
-CARGO ":B^SJffilNlE;; CÓDIGO CNES III I PADRÃO
-
-ESCOLARIDADE Nível Superior
-
-Planejar, organizar e supervisionar a realização dos processos seletivos, vestibulares e concursos públicos para provimento de cargos da UERR, além de acompanhar todas as etapas do certame; Promover a articulação entre os campi com vistas à execução de estratégias que serão utilizadas na realização do certame; Auxiliar na elaboração e aprovar o edital de abertura do certame, com devida revisão e apreciação jurídica; Fixar o cronograma com as datas de cada etapa; Receber e examinar os requerimentos de inscrição preliminar e definitiva, deliberando sobre eles, observando, em especial, se existe motivo de suspeição ou impedimento dos candidatos; Encaminhar ao Reitor a relação dos servidores e ou colaboradores com as respectivas funções que irão desempenhar, para emissão de Portaria (em caso de Bancas Examinadoras, Comissões de Análise, Juntas e correlatos); Selecionar e designar os fiscais e demais colaboradores para aplicação das provas; Emitir documentos necessários a organização do certame; Prestar informações acerca do vestibular e concursos públicos para provimento de cargos da UERR; Validar os requerimentos de inscrição; Planejar e organizar a logística dos locais de prova; Coordenar a operação de execução do certame; Executar o certame; Julgar e/ou encaminhar para julgamento os recursos interpostos nos casos de indeferimento de inscrição preliminar; Ordenar a convocação do candidato a fim de comparecer em dia, hora e local indicados para a realização da prova; Homologar as inscrições preliminar e definitivamente (após interposição de recursos); Encaminhar Resultado Final para homologação no Diário Oficial; Acompanhar toda e qualquer
+CARGO ":B^SJffilNlE;; CÓDIGO CNES III I PADRÃO REQUISITOS PARA INGRESSO ESCOLARIDADE Nível Superior ATRIBUIÇÕES GENÉRICAS Planejar, organizar e supervisionar a realização dos processos seletivos, vestibulares e concursos públicos para provimento de cargos da UERR, além de acompanhar todas as etapas do certame; Promover a articulação entre os campi com vistas à execução de estratégias que serão utilizadas na realização do certame; Auxiliar na elaboração e aprovar o edital de abertura do certame, com devida revisão e apreciação jurídica; Fixar o cronograma com as datas de cada etapa; Receber e examinar os requerimentos de inscrição preliminar e definitiva, deliberando sobre eles, observando, em especial, se existe motivo de suspeição ou impedimento dos candidatos; Encaminhar ao Reitor a relação dos servidores e ou colaboradores com as respectivas funções que irão desempenhar, para emissão de Portaria (em caso de Bancas Examinadoras, Comissões de Análise, Juntas e correlatos); Selecionar e designar os fiscais e demais colaboradores para aplicação das provas; Emitir documentos necessários a organização do certame; Prestar informações acerca do vestibular e concursos públicos para provimento de cargos da UERR; Validar os requerimentos de inscrição; Planejar e organizar a logística dos locais de prova; Coordenar a operação de execução do certame; Executar o certame; Julgar e/ou encaminhar para julgamento os recursos interpostos nos casos de indeferimento de inscrição preliminar; Ordenar a convocação do candidato a fim de comparecer em dia, hora e local indicados para a realização da prova; Homologar as inscrições preliminar e definitivamente (após interposição de recursos); Encaminhar Resultado Final para homologação no Diário Oficial; Acompanhar toda e qualquer
 
 U Praçado Centro Cívicos/n° • CEP:69.301-380 • BoaVista-RR - Brasil
 
@@ -247,9 +205,7 @@ etapa/atividade do certame, mesmo aqueles que sejam executados por subcomissões
 
 CARGO ÍSQSSÊSSSSS^-^ü 'fe:\4B&; CODIGO/PADRAO CNES III
 
-ESCOLARIDADE Nível Superior CURSO Administração, Contabilidade, Direito ou Economia ESPECÍFICO
-
-Analisar Termo de Referência ou Projeto Básico e elaborar editais das licitações nas modalidades Concorrência, Tomada de Preço e Convite; Presidir os processos licitatórios e assinar os instrumentos convocatórios nas modalidades Concorrência, Tomada de Preços e Convite; planejar, organizar, dirigir e controlar as atividades administrativas da Comissão Permanente de Licitação (CPL) e dos Membros; Convocar os demais membros para reuniões ordinárias e extraordinárias de assuntos afetos às atribuições do colegiado, assim como os especialistas das áreas técnicas, se necessário for; Aceitar ou indeferir as justificativas de ausências às reuniões apresentadas por membros da Comissão Permanente de Licitação (CPL); receber recursos administrativos contra sua decisão e, se for o caso, antes de encaminhá-la à autoridade superior, exercer o juízo de retratação, comunicando tal circunstância por escrito ao recorrente e à autoridade julgadora do recurso; Exercer o poder de polícia nos locais de reunião desse colegiado, requisitando, via autoridade competente, a necessária força policial para a manutenção da ordem dos atos proferidos; Exercer as atribuições de pregoeiro nas licitações da modalidade Pregão Presencial e Eletrônico, de acordo com o disposto no artigo 6o; executar outras atividades que se fizerem necessárias, dentro de sua área de atribuição.
+REQUISITOS PARA INGRESSO ESCOLARIDADE Nível Superior CURSO Administração, Contabilidade, Direito ou Economia ESPECÍFICO ATRIBUIÇÕES GENÉRICAS Analisar Termo de Referência ou Projeto Básico e elaborar editais das licitações nas modalidades Concorrência, Tomada de Preço e Convite; Presidir os processos licitatórios e assinar os instrumentos convocatórios nas modalidades Concorrência, Tomada de Preços e Convite; planejar, organizar, dirigir e controlar as atividades administrativas da Comissão Permanente de Licitação (CPL) e dos Membros; Convocar os demais membros para reuniões ordinárias e extraordinárias de assuntos afetos às atribuições do colegiado, assim como os especialistas das áreas técnicas, se necessário for; Aceitar ou indeferir as justificativas de ausências às reuniões apresentadas por membros da Comissão Permanente de Licitação (CPL); receber recursos administrativos contra sua decisão e, se for o caso, antes de encaminhá-la à autoridade superior, exercer o juízo de retratação, comunicando tal circunstância por escrito ao recorrente e à autoridade julgadora do recurso; Exercer o poder de polícia nos locais de reunião desse colegiado, requisitando, via autoridade competente, a necessária força policial para a manutenção da ordem dos atos proferidos; Exercer as atribuições de pregoeiro nas licitações da modalidade Pregão Presencial e Eletrônico, de acordo com o disposto no artigo 6o; executar outras atividades que se fizerem necessárias, dentro de sua área de atribuição.
 
 Praça doCentro Cívico s/n° •CEP: 69.301-380 • Boa Vista-RR - Brasil
 
@@ -259,21 +215,11 @@ josclessa- 12/09/2013 17:14:18 DATLACasa Civil - datl.casacivil.rr@bol.com.br
 
 CARGO CÓDIGO/PADRÃO CNES III
 
-ESCOLARIDADE Nível Superior CURSO Direito ESPECÍFICO
+REQUISITOS PARA INGRESSO ESCOLARIDADE Nível Superior CURSO Direito ESPECÍFICO ATRIBUIÇÕES GENÉRICAS Colocar para apreciação todas as comunicações recebidas para deliberação da Comissão; dirigir os trabalhos da Comissão; Monitorar os resultados das comunicações recebidas; Manter os registros sobre a conduta ética dos servidores públicos; Instaurar de ofício a Comissão de Ética para apurar denúncia fundamentada formulada por autoridade, servidor público, qualquer cidadão que se identifique ou quaisquer entidades associativas regularmente constituídas; Julgar, em conjunto com os demais membros, a sanção a ser aplicada ao servidor em conduta antiética que desrespeite o determinado na Lei Complementar n. 053/2001; Planejar e estabelecer metas anuais para o desenvolvimento dos trabalhos; Convocar o suplente em caso de vacância, mesmo que temporária; representar a Comissão; Praticar todos os atos de gestão necessários ao funcionamento da Comissão de Ética; Votar decidindo em caso de empate navotação.
 
-Colocar para apreciação todas as comunicações recebidas para deliberação da Comissão; dirigir os trabalhos da Comissão; Monitorar os resultados das comunicações recebidas; Manter os registros sobre a conduta ética dos servidores públicos; Instaurar de ofício a Comissão de Ética para apurar denúncia fundamentada formulada por autoridade, servidor público, qualquer cidadão que se identifique ou quaisquer entidades associativas regularmente constituídas; Julgar, em conjunto com os demais membros, a sanção a ser aplicada ao servidor em conduta antiética que desrespeite o determinado na Lei Complementar n. 053/2001; Planejar e estabelecer metas anuais para o desenvolvimento dos trabalhos; Convocar o suplente em caso de vacância, mesmo que temporária; representar a Comissão; Praticar todos os atos de gestão necessários ao funcionamento da Comissão de Ética; Votar decidindo em caso de empate navotação.
+CARGO CÓDIGO/PADRÃO CNESIV jj^MMMiMKJKBgRE^j REQUISITOS PARA INGRESSO ESCOLARIDADE Nível Superior ATRIBUIÇÕES GENÉRICAS Verificar a existência do número legal de membros para início da sessão, anotando em ata os presentes e ausentes; redigir e assinar atas das sessões; contar os votos nas deliberações do Conselho Superior e fazer a listadas votações nominais, anotando as declarações de voto.
 
-CARGO CÓDIGO/PADRÃO CNESIV jj^MMMiMKJKBgRE^j
-
-ESCOLARIDADE Nível Superior
-
-Verificar a existência do número legal de membros para início da sessão, anotando em ata os presentes e ausentes; redigir e assinar atas das sessões; contar os votos nas deliberações do Conselho Superior e fazer a listadas votações nominais, anotando as declarações de voto.
-
-CARGO fgÊBjÊJPJil^ CÓDIGO/PADRÃO | CNES IV
-
-ESCOLARIDADE Nível Superior
-
-Coordenar, acompanhar e avaliar as atividades acadêmicas do curso; Participar das atividades de capacitação e de atualização desenvolvidas na instituição de ensino; Participar de grupos de trabalho para o desenvolvimento de metodologia, elaboração de materiais didáticos para a modalidade a distância e sistema de avaliação do aluno; Verificar "in loco" o andamento dos cursos; Presidir o Colegiado do curso, sem direito ao voto de qualidade.
+CARGO fgÊBjÊJPJil^ CÓDIGO/PADRÃO | CNES IV REQUISITOS PARA INGRESSO ESCOLARIDADE Nível Superior ATRIBUIÇÕES GENÉRICAS Coordenar, acompanhar e avaliar as atividades acadêmicas do curso; Participar das atividades de capacitação e de atualização desenvolvidas na instituição de ensino; Participar de grupos de trabalho para o desenvolvimento de metodologia, elaboração de materiais didáticos para a modalidade a distância e sistema de avaliação do aluno; Verificar "in loco" o andamento dos cursos; Presidir o Colegiado do curso, sem direito ao voto de qualidade.
 
 Praça do Centro Cívico s/n°• CEP:69.301-380 • BoaVista-RR - Brasil
 
@@ -281,21 +227,15 @@ jose.lessa -12/09/2013 17:14:18 DATLACasa Civil - datl.casacivil.rr@bol.com.br
 
 CÓDIGO/PADRÃO CNES IV
 
-ESCOLARIDADE [ Nível Superior
+REQUISITOS PARA INGRESSO ESCOLARIDADE [ Nível Superior ATRIBUIÇÕES GENÉRICAS Participar da elaboração e acompanhar o processo seletivo de projetos, através de editais promovidos pela UERR; Analisar e dar parecer técnico nos pedidos de registros de projetos e relatórios de projetos apoiados pelas Pró-Reitorias; Apoiar e acompanhar os programas e projetos institucionais, em conjunto com as demais coordenações/setores, sempre que solicitado pelas Pró- Reitorias; Articular e acompanhar propostas e procedimentos referentes aos Projetos; Atender e orientar professores, técnicos e alunos em informações e solicitações pertinentes aos Projetos sob sua responsabilidade e encaminhá-los a seu Superior, quando necessário; Realizar pesquisa a fim de identificar e promover a aplicação de ferramentas de melhoria em gerenciamento de projetos; Participar de reuniões com gestores de projetos e demais partes interessadas no trabalho.
 
-Participar da elaboração e acompanhar o processo seletivo de projetos, através de editais promovidos pela UERR; Analisar e dar parecer técnico nos pedidos de registros de projetos e relatórios de projetos apoiados pelas Pró-Reitorias; Apoiar e acompanhar os programas e projetos institucionais, em conjunto com as demais coordenações/setores, sempre que solicitado pelas Pró- Reitorias; Articular e acompanhar propostas e procedimentos referentes aos Projetos; Atender e orientar professores, técnicos e alunos em informações e solicitações pertinentes aos Projetos sob sua responsabilidade e encaminhá-los a seu Superior, quando necessário; Realizar pesquisa a fim de identificar e promover a aplicação de ferramentas de melhoria em gerenciamento de projetos; Participar de reuniões com gestores de projetos e demais partes interessadas no trabalho.
-
-:\*sn CODIGO/PADRAO CNES IV CARGO
-
-ESCOLARIDADE | Nível Superior
-
-Colaborar com o Reitor no cumprimento de suas atribuições, executando as tarefas que lhe forem por ele determinadas; Supervisionar, de acordo com a orientação fixada pelo Reitor, as atividades dos órgãos de execução intermediária; Coordenar e supervisionar as atividades destinadas a elaborar; acompanhar, avaliar e reformular os planos de desenvolvimento da Universidade, de acordo com a orientação firmada pelo Reitor, além dos estudos e análise sobre dados e informações de interesse da Universidade, divulgando-os para os setores interessados; Colaborar com os Departamentos na reformulação dos currículos de seus cursos e na proposta de novos cursos ou projetos, emitindo parecer sobre os mesmos para deliberação dos órgãos competentes.
+:\*sn CODIGO/PADRAO CNES IV CARGO REQUISITOS PARA INGRESSO ESCOLARIDADE | Nível Superior ATRIBUIÇÕES GENÉRICAS Colaborar com o Reitor no cumprimento de suas atribuições, executando as tarefas que lhe forem por ele determinadas; Supervisionar, de acordo com a orientação fixada pelo Reitor, as atividades dos órgãos de execução intermediária; Coordenar e supervisionar as atividades destinadas a elaborar; acompanhar, avaliar e reformular os planos de desenvolvimento da Universidade, de acordo com a orientação firmada pelo Reitor, além dos estudos e análise sobre dados e informações de interesse da Universidade, divulgando-os para os setores interessados; Colaborar com os Departamentos na reformulação dos currículos de seus cursos e na proposta de novos cursos ou projetos, emitindo parecer sobre os mesmos para deliberação dos órgãos competentes.
 
 CARGO CÓDIGO/PADRÃO CNES IV
 
 FÉ \*•••"•
 
-ESCOLARIDADE Pós Graduação Strictu Sensii
+REQUISITOS PARA INGRESSO ESCOLARIDADE Pós Graduação Strictu Sensii ATRIBUIÇÕES GENÉRICAS
 
 I- Dirigir e administrar a Pós-Graduação e representá-la em assuntos de suacompetência;
 
@@ -317,15 +257,9 @@ jose.lessa-12/09/2013 17:14:18 DATLACasa Civil - datl.casacivil.rr@bol.com.br
 
 "Amazônia: Patrimônio dos Brasileiros'
 
-ESCOLARIDADE Nível Superior CURSO Administração, Contabilidade, Direito ou Economia ESPECÍFICO
+REQUISITOS PARA INGRESSO ESCOLARIDADE Nível Superior CURSO Administração, Contabilidade, Direito ou Economia ESPECÍFICO ATRIBUIÇÕES GENÉRICAS Exercer o controle interno, com a colaboração da Reitoria, Pró-Reitorias, PROJUR e os demais setores; Orientar, coordenar e articular as atividades de controle interno nos diversos setores da UERR; Verificar a legalidade, eficiência, eficácia e efetividade dos atos da gestão contábil, orçamentária, patrimonial, administrativa e financeira, avaliando controles, registros, demonstrações, apurações e relatórios, além de outras atividades de controle interno previstas em legislação vigente, em todos os níveis da UERR; Realizar inspeções junto aos setores, visando à salvaguarda dos bens, à execução do orçamento, à verificação, exatidão e regularidade das contas; Averiguar a regularidade da receita e despesa; Avaliar os resultados alcançados pelos administradores e verificar a execução dos contratos; Examinar a regularidade dos atos que resultem em criação ou extinção de direitos e obrigações, na esfera da Universidade; Criar condições propícias ao desenvolvimento das atividades de auditagens e inspeções; Baixar normas internas sobre a execução das atividades de auditagem e inspeções. Auxiliar a autoridade administrativa para aplicação das medidas cabíveis sobre irregularidades que verificar, no exercício da fiscalização das atividades de administração .financeira, patrimonial, execução orçamentária e contabilidade; Prestar assessoramento, quando necessário, aos setores auditados, visando à eficiência dos atos, de modo a assegurar progressiva racionalização de seus programas, projetos e atividades; Verificar, na execução direta das atividades de auditoria: a) a exatidão dos balanços, balancetes e outras demonstrações contábeis, em face dos documentos que lhes derem origem; b) o exame das prestações e das tomadas de contas dos agentes, exatores, ordenadores de despesas, administradores e responsáveis, de direito e de fato, por bens, numerários e valores da UERR ou a este confiados; c) a exatidão dos controles financeiros, patrimoniais, orçamentários e contábeis, examinando se o registro da execução dos programas obedece às disposições legais e às normas de contabilidade estabelecidas para o Serviço Público Estadual; Exercer outras atividades correlatas. Parágrafo único. Os exames, fiscalizações e avaliações realizadas por meio de auditorias, de que trata este artigo, obedecerão aos princípios da legalidade, legitimidade, economicidade, moralidade, impessoalidade, razoabilidade, eficiência, eficácia na aplicação de subvenções e renúncias de receita. . \_
 
-Exercer o controle interno, com a colaboração da Reitoria, Pró-Reitorias, PROJUR e os demais setores; Orientar, coordenar e articular as atividades de controle interno nos diversos setores da UERR; Verificar a legalidade, eficiência, eficácia e efetividade dos atos da gestão contábil, orçamentária, patrimonial, administrativa e financeira, avaliando controles, registros, demonstrações, apurações e relatórios, além de outras atividades de controle interno previstas em legislação vigente, em todos os níveis da UERR; Realizar inspeções junto aos setores, visando à salvaguarda dos bens, à execução do orçamento, à verificação, exatidão e regularidade das contas; Averiguar a regularidade da receita e despesa; Avaliar os resultados alcançados pelos administradores e verificar a execução dos contratos; Examinar a regularidade dos atos que resultem em criação ou extinção de direitos e obrigações, na esfera da Universidade; Criar condições propícias ao desenvolvimento das atividades de auditagens e inspeções; Baixar normas internas sobre a execução das atividades de auditagem e inspeções. Auxiliar a autoridade administrativa para aplicação das medidas cabíveis sobre irregularidades que verificar, no exercício da fiscalização das atividades de administração .financeira, patrimonial, execução orçamentária e contabilidade; Prestar assessoramento, quando necessário, aos setores auditados, visando à eficiência dos atos, de modo a assegurar progressiva racionalização de seus programas, projetos e atividades; Verificar, na execução direta das atividades de auditoria: a) a exatidão dos balanços, balancetes e outras demonstrações contábeis, em face dos documentos que lhes derem origem; b) o exame das prestações e das tomadas de contas dos agentes, exatores, ordenadores de despesas, administradores e responsáveis, de direito e de fato, por bens, numerários e valores da UERR ou a este confiados; c) a exatidão dos controles financeiros, patrimoniais, orçamentários e contábeis, examinando se o registro da execução dos programas obedece às disposições legais e às normas de contabilidade estabelecidas para o Serviço Público Estadual; Exercer outras atividades correlatas. Parágrafo único. Os exames, fiscalizações e avaliações realizadas por meio de auditorias, de que trata este artigo, obedecerão aos princípios da legalidade, legitimidade, economicidade, moralidade, impessoalidade, razoabilidade, eficiência, eficácia na aplicação de subvenções e renúncias de receita. . \_
-
-CARGO CODIGO/PADRÃO CNES IV §§MlI
-
-ESCOLARIDADE | Nível Superior
-
-Supervisionar as atividades de ensino, pesquisa e extensão do Campus, em parceria com as direções das unidades acadêmicas, da PROPES E PROEX; Desenvolver, em conjunto com a PROPLAD, estudos de racionalização acadêmico-administrativa, elaborando, quando necessário, os manuais de procedimentos dos vários sistemas; Proceder à análise e acompanhamento dos planos acadêmicos das unidades acadêmicas propondo as medidas que se fizerem necessárias; Desenvolver atividades de acompanhamento à elaboração de projetos pedagógicos.
+CARGO CODIGO/PADRÃO CNES IV §§MlI REQUISITOS PARA INGRESSO ESCOLARIDADE | Nível Superior ATRIBUIÇÕES GENÉRICAS Supervisionar as atividades de ensino, pesquisa e extensão do Campus, em parceria com as direções das unidades acadêmicas, da PROPES E PROEX; Desenvolver, em conjunto com a PROPLAD, estudos de racionalização acadêmico-administrativa, elaborando, quando necessário, os manuais de procedimentos dos vários sistemas; Proceder à análise e acompanhamento dos planos acadêmicos das unidades acadêmicas propondo as medidas que se fizerem necessárias; Desenvolver atividades de acompanhamento à elaboração de projetos pedagógicos.
 
 Praça doCentro Cívico s/n° •CEP: 69.301-380 • Boa Vista-RR - Brasil
 
@@ -333,43 +267,21 @@ josclessa -12/09/2013 17:14:18 DATLACasa Civil - datl.casacivil.rr@bol.com.br
 
 "Amazônia: Patrimônio dos Brasileiros'
 
-CARGO m m: CÓDIGO/PADRÃO CDSI
+CARGO m m: CÓDIGO/PADRÃO CDSI REQUISITOS PARA INGRESSO ESCOLARIDADE | Nível Superior ATRIBUIÇÕES GENÉRICAS Dirigir e coordenar os trabalhos e tarefas confiados à sua chefia; Distribuir os serviços ao pessoal lotado na divisão, providenciando sua rápida execução e verificando o seu andamento; Apresentar e discutir com o chefe imediato, na época própria, o programa de trabalho da divisão sob sua chefia; Encaminhar ao seu superior imediato, nos períodos determinados, relatórios das atividades da divisão que dirige; Promover, por todos os meios ao seu alcance, o aperfeiçoamento dos serviços e tarefas do pessoal sob sua chefia; Manter a disciplina do pessoal; Executar outras atribuições afins.
 
-ESCOLARIDADE | Nível Superior
+CARGO MEMBRO PA CPL CÓDIGO/PADRÃO I CDS I REQUISITOS PARA INGRESSO ESCOLARIDADE | Nível Superior ATRIBUIÇÕES GENÉRICAS Auxiliar o Presidente da CPL na elaboração de editais das licitações, bem como na condução dos procedimentos licitatórios realizados pela UERR; executar outras atividades que se fizerem necessárias, dentro de sua área de atribuição.
 
-Dirigir e coordenar os trabalhos e tarefas confiados à sua chefia; Distribuir os serviços ao pessoal lotado na divisão, providenciando sua rápida execução e verificando o seu andamento; Apresentar e discutir com o chefe imediato, na época própria, o programa de trabalho da divisão sob sua chefia; Encaminhar ao seu superior imediato, nos períodos determinados, relatórios das atividades da divisão que dirige; Promover, por todos os meios ao seu alcance, o aperfeiçoamento dos serviços e tarefas do pessoal sob sua chefia; Manter a disciplina do pessoal; Executar outras atribuições afins.
-
-CARGO MEMBRO PA CPL CÓDIGO/PADRÃO I CDS I
-
-ESCOLARIDADE | Nível Superior
-
-Auxiliar o Presidente da CPL na elaboração de editais das licitações, bem como na condução dos procedimentos licitatórios realizados pela UERR; executar outras atividades que se fizerem necessárias, dentro de sua área de atribuição.
-
-CARGO H^ffiKWiÈEi^ CÓDIGO/PADRÃO I CDS I
-
-ESCOLARIDADE Nível Superior
-
-Auxiliar o Presidente da CPCV na realização dos processos seletivos, vestibulares e concursos, bem como acompanhar todas as etapas do certame; Auxiliar o Presidente da CPCV no recebimento dos requerimentos de inscrição preliminar e definitiva, deliberando sobre eles, observando, em especial, se existe motivo de suspeição ou impedimento dos candidatos; Acompanhar a realização de todas as etapas dos vestibulares e concursos; Auxiliar o Presidente da CPV na organização dos locais de prova; Auxiliar na execução do certame; Acompanhar toda e qualquer etapa/atividade do certame, mesmo aquelas que sejam executadas por subcomissões (comissões específicas para cada etapa); Encaminhar e/ou ordenar as publicações devidas, bem como a manutenção dos dados no sistema de informação dos concursos e vestibulares; Auxiliar na contratação dos colaboradores de apoio e cooperação que atuarão em cada certame, enviando, posteriormente, a folha de pagamento à Reitoria para autorização do pagamento desses profissionais de acordo com a legislação vigente; Auxiliar na logística e providenciar aquisição de materiais necessários à realização do certame; Auxiliar no treinamento dos colaboradores que atuarão na execução do certame; Executar outras funções que, por sua natureza, lhe estejam afetas ou lhe tenham sido atribuídas.
+CARGO H^ffiKWiÈEi^ CÓDIGO/PADRÃO I CDS I REQUISITOS PARA INGRESSO ESCOLARIDADE Nível Superior ATRIBUIÇÕES GENÉRICAS Auxiliar o Presidente da CPCV na realização dos processos seletivos, vestibulares e concursos, bem como acompanhar todas as etapas do certame; Auxiliar o Presidente da CPCV no recebimento dos requerimentos de inscrição preliminar e definitiva, deliberando sobre eles, observando, em especial, se existe motivo de suspeição ou impedimento dos candidatos; Acompanhar a realização de todas as etapas dos vestibulares e concursos; Auxiliar o Presidente da CPV na organização dos locais de prova; Auxiliar na execução do certame; Acompanhar toda e qualquer etapa/atividade do certame, mesmo aquelas que sejam executadas por subcomissões (comissões específicas para cada etapa); Encaminhar e/ou ordenar as publicações devidas, bem como a manutenção dos dados no sistema de informação dos concursos e vestibulares; Auxiliar na contratação dos colaboradores de apoio e cooperação que atuarão em cada certame, enviando, posteriormente, a folha de pagamento à Reitoria para autorização do pagamento desses profissionais de acordo com a legislação vigente; Auxiliar na logística e providenciar aquisição de materiais necessários à realização do certame; Auxiliar no treinamento dos colaboradores que atuarão na execução do certame; Executar outras funções que, por sua natureza, lhe estejam afetas ou lhe tenham sido atribuídas.
 
 CARGO ÍSHÍteMffla^ CODIGO/PADRAO CDS I 3
 
 Praça doCentro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/Fax:0\*\*(95) 21217926 / 21217930 josclessa -12/09/2013 17:14:18 DATLACasa Civil - datl.casacivil.rr@bol.com.br
 
-ESCOLARIDADE | Nível Superior
+REQUISITOS PARA INGRESSO ESCOLARIDADE | Nível Superior ATRIBUIÇÕES GENÉRICAS Auxiliar o Presidente da CPDE na apuração de denúncia formulada por autoridade, servidor público, qualquer cidadão que se identifique ou quaisquer entidades associativas regularmente constituídas; Auxiliar o Presidente no julgamento e na aplicação da sanção ao servidor em conduta antiética que desrespeite o determinado na Lei Complementar n. 053/2001; Executar outras atividades que se fizerem necessárias, dentro de sua área de atribuição.
 
-Auxiliar o Presidente da CPDE na apuração de denúncia formulada por autoridade, servidor público, qualquer cidadão que se identifique ou quaisquer entidades associativas regularmente constituídas; Auxiliar o Presidente no julgamento e na aplicação da sanção ao servidor em conduta antiética que desrespeite o determinado na Lei Complementar n. 053/2001; Executar outras atividades que se fizerem necessárias, dentro de sua área de atribuição.
+CARGO ^HEffilBli CÓDIGO/PADRÃO I CDI I REQUISITOS PARA INGRESSO ESCOLARIDADE Nível Médio ATRIBUIÇÕES GENÉRICAS Auxiliar o Chefe de Divisão na coordenação dos trabalhos e tarefas confiados à sua chefia; Auxiliar o Chefe de Divisão na distribuição dos serviços ao pessoal lotado na divisão, providenciando sua rápida execução e verificando o seu andamento; Apresentar e discutir com o chefe imediato, na época própria, o programa de trabalho da seção sob suachefia; Encaminhar ao seu superior imediato, nos períodos determinados, relatórios das atividades da seção que dirige; Promover, por todos os meios ao seu alcance, o aperfeiçoamento dos serviços e tarefas do pessoal sob suachefia; Manter a disciplina do pessoal; Executar outras atribuições afins.
 
-CARGO ^HEffilBli CÓDIGO/PADRÃO I CDI I
-
-ESCOLARIDADE Nível Médio
-
-Auxiliar o Chefe de Divisão na coordenação dos trabalhos e tarefas confiados à sua chefia; Auxiliar o Chefe de Divisão na distribuição dos serviços ao pessoal lotado na divisão, providenciando sua rápida execução e verificando o seu andamento; Apresentar e discutir com o chefe imediato, na época própria, o programa de trabalho da seção sob suachefia; Encaminhar ao seu superior imediato, nos períodos determinados, relatórios das atividades da seção que dirige; Promover, por todos os meios ao seu alcance, o aperfeiçoamento dos serviços e tarefas do pessoal sob suachefia; Manter a disciplina do pessoal; Executar outras atribuições afins.
-
-CARGO WÊÊ^!BÈM$gÈIÊ& CÓDIGO/PADRÃO | CDIII
-
-ESCOLARIDADE Nível Médio
-
-Assessorar a Reitoria em relação aos projetos estratégicos existentes e em desenvolvimento
+CARGO WÊÊ^!BÈM$gÈIÊ& CÓDIGO/PADRÃO | CDIII REQUISITOS PARA INGRESSO ESCOLARIDADE Nível Médio ATRIBUIÇÕES GENÉRICAS Assessorar a Reitoria em relação aos projetos estratégicos existentes e em desenvolvimento
 
 "ANEXO III RETRIBUIÇÕES DOS CARGOS DO QUADRO GERAL DE PESSOAL
 

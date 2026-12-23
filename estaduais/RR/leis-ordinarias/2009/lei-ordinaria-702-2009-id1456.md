@@ -45,6 +45,8 @@ PABX: 0\*\*(95) 3623-1410 • Fax: 0\*\*(95) 2121-7926/2121-7930
 
 "Amazônia: Patrimônio dos Brasileiros''
 
+LEI N° 702 DE 15 DE JANEIRO DE 2009.
+
 ## ANEXO I
 
 CARGOS DE NÍVEL SUPERIOR DE PROVIMENTO EFETIVO
@@ -60,6 +62,8 @@ ild^íD^^riMHHfel^UÉHÉtflHIlItÉÉ UwfKnjifgjí^^^B ALE/NM-1 Assistente Legisl
 PABX: 0\*\*(95) 3623-1410 • Fax: 0\*\*(95) 2121-7926/2121-7930
 
 "Amazônia: Patrimônio dos Brasileiros''
+
+LEI N° 702 DE 15 DE JANEIRO DE 2009.
 
 anexora
 
@@ -78,6 +82,8 @@ PABX 0\*\*(95) 3623-1410 • Fax: 0"(95) 2121-7926/2121-7930
 . \*' '
 
 "Amazônia: Patrimônio dos Brasileiros"
+
+LEI N° 702 DE 15 DE JANEIRO DE 2009.
 
 ## ANEXO V
 

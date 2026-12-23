@@ -109,6 +109,8 @@ Fone / Fax: 0\*\*(95) 2121 -7926 / 2121 -7930 DATUCasa Civil
 
 "Amazônia: Patrimônio dos Brasileiros'
 
+LEI COMPLEMENTARN° 195 DE 22 DE MARÇO DE 2012.
+
 ## ANEXO C
 
 ANEXO m
@@ -139,11 +141,15 @@ TJ/NF - 1 1.521,45
 
 'Amazônia: Patrimônio dós Brasileiros'
 
+LEI COMPLEMENTARN° 195 DE 22 DE MARÇO DE 2012.
+
 ANEXO E
 
 ANEXO V Progressão Funcional Níveis de Vencimento(R$) CÓDIGO CARGO 1 II III IV V VI VII VIU IX X XI XII XIII XIV XV Administrador, Analista de Sistemas, Analista Processual, Arquiteto, Assistente Social, Bibtioteconomtsta, Contador, TJ/NS-1 5.313,01 5.711,49 6.139,85 6.600,34 7.095,37 7.627,52 8.199,58 8.814,55 9.475,64 10.186,31 10.950,28 11.771,55 12.654,42 13.603,50 14.623,76 Engenheiro Civil, Engenheiro Elétrico, Escrivão, Médico, Oficial de Justiça, Pedagogo, Psicólogo. Oficial de Justiça - Em extinção, Técnico TJ/NM-1 em Informática, Técnico Judiciário, Agente 2.656,54 2.855,78 3.069,96 3.300,21 3.547,73 3.813,81 4.099,85 4.407,34 4.737,89 5.093,23 5.475,22 5.885,86 6.327,30 6.801,85 7.311,99 de Proteção, Aqentede Acompanhamento. Auxiliar Administrativo, Motorista - Em TJ/NF-1 1.521,45 1.635,56 1.758,23 1.890,10 2.031,86 2.184,25 2.348,07 2.524,18 2.713,49 2.917,00 3.135,78 3.370,96 3.623,78 3.895,56 4.187,73 extinção
 
 'Amazônia: Patrimônio dos Brasileiros"
+
+LEI COMPLEMENTARN° 195 DE 22 DE MARÇO DE 2012.
 
 ANEXO F
 

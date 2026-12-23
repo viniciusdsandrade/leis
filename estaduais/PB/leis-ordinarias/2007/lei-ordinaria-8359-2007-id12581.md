@@ -51,7 +51,7 @@ QUANTITATIVO DE CARGOS DE PROVIMENTO EFETIVO
 
 Profissional de Nível Superior
 
-Assistente Social 570 Biólogo 30 BioQuímico 335 Cirurgião Dentista 730 Enfermeiro 1235 Farmacêutico 235 Fisioterapeuta 265 Fonoaudi610go 40 Médico 3100 "Nlédico Veterinário 100 Nutricionista 170 Psicólogo 355 Terapeuta Ocupacional 15
+CARGO QUANTIDADE Assistente Social 570 Biólogo 30 BioQuímico 335 Cirurgião Dentista 730 Enfermeiro 1235 Farmacêutico 235 Fisioterapeuta 265 Fonoaudi610go 40 Médico 3100 "Nlédico Veterinário 100 Nutricionista 170 Psicólogo 355 Terapeuta Ocupacional 15
 
 P roÍlSsional de Nível Médio
 
@@ -59,7 +59,7 @@ P roÍlSsional de Nível Médio
 
 Profissional de Nível Básico
 
-Auxiliar de Consultório Dentário 30 Auxi liar de Enfermagem 475 Auxiliar de Laboratório 30 Auxiliar de Radiologia 30 Agente de Saúde 490 Atendente 595"
+CARGO QUANTIDADE Auxiliar de Consultório Dentário 30 Auxi liar de Enfermagem 475 Auxiliar de Laboratório 30 Auxiliar de Radiologia 30 Agente de Saúde 490 Atendente 595"
 
 A rt. 4° Esta Lei entra em vigor na data de sua,p ublicação.
 

@@ -31,7 +31,7 @@ Onico - As mulheres e crianças vítimas de violência § física ou sexual ser�
 
 **Art. 3º** - Fica criada uma comissão especial da Secretaria referida no artigo lo, com a função de coordenar a implantação e funcionamento destes abrigos, composta por:
 
-I - 01 (um) representante da Secretaria de Segurança
+I - 01 (um) representante da Secretaria de Segurança Pública;
 
 ;: \_\_ . ' .
 
@@ -39,7 +39,7 @@ II - 01 (um) representante da Procuradoria Geral da Justiça;
 
 III - 02 (dois) representantes dos Movimentos Organizados de Mulheres;
 
-IV - 01 (um) representante da Defensoria
+IV - 01 (um) representante da Defensoria Pública;
 
 V - 01 (um) representante da Secretaria de Interior e Justiça;
 

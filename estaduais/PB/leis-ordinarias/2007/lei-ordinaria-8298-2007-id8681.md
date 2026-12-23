@@ -45,6 +45,8 @@ A Presidente
 
 1- Empregos Públicos com Lotação no Hospital Regional de Cajazeiras
 
+a) Categorias de Nivel Superior
+
 Código Emprego Público Quantidade SSA-1.501 Médico 93 SSA-l .504 Enfermeiro 46 SSA-1. 505 Fisioterapeuta .<
 
 SSA-1. 506 Farmacêutico -
@@ -66,6 +68,8 @@ Código Emprego Público Quantidade SSA-I .501 Médico ,....~ 07 ~. ,
 ## ANEXO I
 
 - Empregos Públicos criados na Secretaria de Estado da Saúde:
+
+a) Categorias de Nivel Superior
 
 r- CódilfO Em ~rego Público Quantidade Salário SSA-1.501 Médico 100 R$ 3.202,00 SSA-l.504 Enfermeiro 46 R$ 980,00 SSA-l.505 Fisioterapeuta 13 R$ 980,00 SSA-I.506 Farmacêutico 06 R$ 980,00 SSA-1.S07 Bioqulmico 04 R$ 980,00 SSA-1.508 Nutricionista 07 R$ 980,00 SSA-1.510 Assistente Social 07 RS-980,00 '-- SSA-l.511 Psi<iÓlogo 07 R$ 980,00
 

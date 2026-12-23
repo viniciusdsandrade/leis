@@ -6,7 +6,7 @@ numero: "1859"
 data: 2022-06-09
 ementa: "Concede Medalha de Mérito Cultural ao Pescador Esportista Senhor Anderson Carvalho Guedes, em reconhecimento pelos relevantes serviços prestados no Estado de Rondônia."
 publicacao: "D.O ALE n° 105"
-versao_texto: "original (arquivo anexado ao SAPL)"
+versao_texto: "original (arquivo anexado ao SAPL); o ato recortado do arquivo, que traz também outros atos"
 fonte: "https://sapl.al.ro.leg.br/norma/10809"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2022/10809/dl_1859-22.pdf"
 baixado_em: 2026-10-15
@@ -15,56 +15,18 @@ baixado_em: 2026-10-15
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-Autor Dep. Dr Meiohor DO--ALEN° 105 de 14/06/22 Assembleia Legislativa do Estado de Rondônia.
+DECRETO LEGISLATIVO N° 1.859, DE 9 DE JUNHO DE 2022.
 
-DECRETO LEGISLATIVO N° 1.859, DE 9 DE JUNHO DE 2022. Concede a Medalha do Mérito Cultural Professor Amizael Gomes da Silva ao Senhor Anderson
+Concede a Medalha do Mérito Cultural Professor Amizael Gomes da Silva ao Senhor Anderson Carvalho Guedes.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do inciso IX do § 1º do artigo 14, do Regimento Interno e do Decreto Legislativo n° 733, de 24 de outubro de 2017, promulga o seguinte Decreto Legislativo:
 
 **Art. 1º** Fica concedida a Medalha do Mérito Cultural Professor Amizael Gomes da Silva ao Senhor ANDERSON CARVALHO GUEDES, pela contribuição cultural para a pesca esportiva no Estado de Rondônia.
 
-**Art. 2°** Este Decreto Legislativo entra em vigor na data de sua publicação.
+**Art. 2º** Este Decreto Legislativo entra em vigor na data de sua publicação.
 
-Av. Faquar n° 2562, Bairro: Olaria - Porto Velho/RO CEP: 76.801-189 - Fone: (69) 3218-5605 - 5645 | www.al.ro.leg.br
+ASSEMBLEIA LEGISLATIVA, 9 de junho de 2022.
 
-DO-e-ALE/RO ANO XI - N° 105
+Deputado ALEX REDANO
 
-DECRETO LEGISLATIVO N° 1.856, DE 9 DE JUNHO DE 2022. Concede a Medalha do Mérito Legislativo ao 2° SGT BM José Valdeci Costa.
-
-O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do inciso IX do § 1° do artigo 14, do Regimento Interno e do Decreto Legislativo n° 591, de 20 de maio de 2015, alterado pelos Decretos Legislativos n° 627, de 30 de março de 2016, n° 647, de 24 de agosto de 2016, n° 1.124, de 23 de outubro de 2019 e n° 1.503, de 23 de novembro de 2021, promulga o seguinte Decreto Legislativo:
-
-**Art. 1°** Fica concedida a Medalha do Mérito Legislativo ao 2° SGT BM JOSÉ VALDECI COSTA, pelos relevantes serviços prestados ao Estado de Rondônia.
-
-**Art. 2°** Este Decreto Legislativo entra em vigor na data de sua publicação.
-
-DECRETO LEGISLATIVO N° 1.857, DE 9 DE JUNHO DE 2022. Concede a Medalha do Mérito Cultural Professor Amizael Gomes da Silva ao CAP BM Josimar Ribeiro Bragado. \* O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do inciso IX do § 1° do artigo 14, do Regimento Interno e do
-
-Decreto Legislativo n° 733, de 24 de outubro de 2017, promulga o seguinte Decreto Legislativo:
-
-**Art. 1°** Fica concedida a Medalha do Mérito Cultural Professor Amizael Gomes da Silva ao CAP BM JOSIMAR RIBEIRO BRAGADO.
-
-**Art. 2°** Este Decreto Legislativo entra em vigor na data de sua publicação.
-
-Autenticidade, integridade e interoperalidade - ICP BRASIL 14/06/2022
-
-DECRETO LEGISLATIVO N° 1.858, DE 9 DE JUNHO DE 2022. Concede a Medalha do Mérito Cultural Professor Amizael Gomes da Silva ao 1° TEN BM Raimundo Pinto dos Santos.
-
-O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do inciso IX do § 1° do artigo 14, do Regimento Interno e do Decreto Legislativo n° 733, de 24 de outubro de 2017, promulga o seguinte
-
-Decreto Legislativo:
-
-**Art. 1°** Fica concedida a Medalha do Mérito Cultural Professor Amizael Gomes da Silva ao 1° TEN BM RAIMUNDO PINTO DOS SANTOS.
-
-**Art. 2°** Este Decreto Legislativo entra em vigor na data de sua publicação.
-
-DECRETO LEGISLATIVO N° 1.859, DE 9 DE JUNHO DE 2022. Concede a Medalha do Mérito Cultural Professor Amizael Gomes da Silva ao Senhor Anderson
-
-O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do inciso IX do § 1° do artigo 14, do Regimento Interno e do
-
-Decreto Legislativo n° 733, de 24 de outubro de 2017, promulga o seguinte Decreto Legislativo:
-
-**Art. 1°** Fica concedida a Medalha do Mérito Cultural Professor Amizael Gomes da Silva ao Senhor ANDERSON CARVALHO GUEDES, pela contribuição cultural para a pesca esportiva no Estado de Rondônia.
-
-**Art. 2°** Este Decreto Legislativo entra em vigor na data de sua publicação.
-
-VIDE ORIGINAL https://transparencia.al.ro.leg.br/Diario/
+Presidente - ALE/RO

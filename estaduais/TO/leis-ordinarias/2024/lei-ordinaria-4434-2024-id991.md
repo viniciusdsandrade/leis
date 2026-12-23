@@ -19,9 +19,7 @@ Altera a Lei nº 2.578, de 20 de abril de 2012, a Lei nº 2.575, de 20 de abril 
 
 Faço saber que o Governador do Estado do Tocantins adotou a Medida Provisória n° 9, de 17 de ABRIL de 2024, a Assembleia Legislativa do Estado do Tocantins aprovou e eu, Amélio Cayres, Presidente desta Casa de Leis, consoante o disposto no §3º, do art. 27 da Constituição Estadual, promulgo a seguinte Lei:
 
-**Art. 1º** A Lei nº 2.578, de 20 de abril de 2012, passa a vigorar com as seguintes
-
-“Art. 68. ............................................................................................................................ ...........................................................................................................................................
+**Art. 1º** A Lei nº 2.578, de 20 de abril de 2012, passa a vigorar com as seguintes alterações: “Art. 68. ............................................................................................................................ ...........................................................................................................................................
 
 **Parágrafo único.** Fica o Chefe do Poder Executivo autorizado a abrir créditos suplementares necessários ao custeio do auxílio de que trata a alínea “v” do inciso III do caput deste artigo.” (NR) “Art. 90. ............................................................................................................................ ...........................................................................................................................................
 
@@ -37,15 +35,11 @@ parágrafo único do art. 90 desta Lei, é concedida ao militar que requerer afa
 
 XVI - for Oficial do último posto, matriculado pela Corporação Militar para realizar curso em outra unidade da federação ou em outro país;
 
-XVII - afastado para frequentar curso de formação em virtude de aprovação em outro concurso público.
-
-“Art. 123. ..........................................................................................................................
+XVII - afastado para frequentar curso de formação em virtude de aprovação em outro concurso público. ...................................................................................................................................”(NR) “Art. 123. ..........................................................................................................................
 
 **§5º** A regra de que trata o inciso IX do caput deste artigo, não se aplica aos oficiais ocupantes do cargo de Chefe da Casa Militar, o Comandante-Geral e Chefe do Estado-Maior da Corporação.” (NR)
 
-**Art. 2º** A Lei no 2.575, de 20 de abril de 2012, passa a vigorar com as seguintes
-
-“Art. 3º-A ..........................................................................................................................
+**Art. 2º** A Lei no 2.575, de 20 de abril de 2012, passa a vigorar com as seguintes alterações: “Art. 3º-A ..........................................................................................................................
 
 **§1º** Preenchidos os requisitos, independem de data as seguintes promoções:
 
@@ -53,17 +47,15 @@ I – pelos critérios:
 
 a) de bravura, post mortem, ressarcimento de preterição, invalidez permanente e tempo de serviço;
 
-II – do Aspirante a Oficial ao primeiro posto.
+II – do Aspirante a Oficial ao primeiro posto. ...................................................................................................................................”(NR)
 
-**Art. 3º** A Lei nº 2.665, de 18 de dezembro de 2012, passa a vigorar com as seguintes
-
-“Art. 3º-A .................................................................................................
+**Art. 3º** A Lei nº 2.665, de 18 de dezembro de 2012, passa a vigorar com as seguintes alterações: “Art. 3º-A .................................................................................................
 
 **§1º** Preenchidos os requisitos, independe de data a promoção:
 
 I – pelos critérios de bravura, post mortem, de ressarcimento de preterição, de invalidez permanente e de tempo de serviço;
 
-II – do Aspirante a Oficial ao primeiro posto.
+II – do Aspirante a Oficial ao primeiro posto. ...................................................................................................................................”(NR)
 
 **Art. 4º** Ficam revogados:
 

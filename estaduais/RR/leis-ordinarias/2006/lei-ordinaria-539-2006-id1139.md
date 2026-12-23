@@ -19,6 +19,8 @@ t.0 5°6
 
 "Amazônia: Patrimônio dos Brasileiros"
 
+LEI N° 539 DE 30 DE MARÇO DE 2006.
+
 "Autoriza o Executivo a abrir ao Orçamento g Fiscal do Estado, em favor do Fundo £ Estadual para a Infância e Adolescência do S Estado de Roraima vinculado à Secretaria de s Estado do Trabalho e Bem-Estar Social, ~ crédito especial no valor global de gg R$ 574.820,00 (quinhentos e setenta e quatro ^ mil, oitocentos e vinte e dois reais), para os g: fins que especifica." g;
 
 GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembléia Legislativa aprovou e eu sanciono a seguinte Lei:
@@ -69,6 +71,8 @@ TOTAL 355.000 206.419 \%>\Ap
 
 "Amazônia: Patrimônio dos Brasileiros "
 
+LEI N° 539 DE 30 DE MARÇO DE 2006.
+
 ## ANEXO I
 
 13000 GOVERNADORIA 13004 FUNDO ESTADUAL PARA INFÂNCIA E ADOLESCÊNCIA DO ESTADO DE RORAIMA
@@ -100,6 +104,8 @@ PABX 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945
 >\^^^Jm
 
 "Amazônia: Patrimônio dos Brasileiros"
+
+LEI N° 539 DE 30 DE MARÇO DE 2006.
 
 ## ANEXO II
 

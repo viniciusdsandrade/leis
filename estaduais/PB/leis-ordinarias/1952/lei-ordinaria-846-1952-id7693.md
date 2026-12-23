@@ -5,7 +5,7 @@ tipo: "Lei Ordinária"
 numero: "846"
 data: 1952-11-29
 ementa: "AUTORIZA A CONCESSÃO DE AUMENTO DE PENSÃO A ELIZA XAVIER DE OLIVEIRA."
-versao_texto: "original (arquivo anexado ao SAPL)"
+versao_texto: "original (arquivo anexado ao SAPL); o ato recortado do arquivo, que traz também outros atos"
 publicacao: "DIARIO OFICIAL"
 fonte: "https://sapl.al.pb.leg.br/norma/7693"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/1952/7693/7693_texto_integral.pdf"
@@ -15,34 +15,22 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-- 181 - conceder pensão.
+LEI Nº 846, de 29 de novembro de 1952.
 
-O Presidente da Assembléia faz saber que o Poder
+Autoriza a concessao de aumento de aumento de pensao a Eliza Xavier de 01i. veira.
 
-**Art. 1º** - Fica o Govêrno do Estado autorizado a conceder a Ana da Costa Lins, viúva do funcionário público falecido, Júlio Lins Pessoa de Mélo, uma pensão mensal de Cr$ 242,50 (duzentos e quarenta e dois cruzeiros e cinquenta centavos).
+O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 2º** - Para atender às despesas decorrentes de presente lei, o Govêrno do Estado abrirá un crédito especial até a importância de Cr$ 3.000,00 (três mil cruzeiros).
+**Art. 1º** - Fica o Govêrno do Estado autorizado a elevar para Cr$ 400,00 (quatrocentos cruzeiros) mensais, a pensão concedida a Eliza Xavier de Oliveira, Viúva do soldado Severino ta vier de Lima.
 
-**Art. 32** - Revogam-se as disposições em contrário.
+**Art. 2º** - 0 Poder Executivo abrirá o crédito necessário ao pagamento da diferença estabelecida na presente Iei revogadas as disposições em contrário.
 
-raíba, 29 de novembro de 1952.
+Paço da Assembléia Legislativa do Estado da Paraíba, 29 de Novembro de 1952.
 
-"""""" " "
+Ivan Bichara Sobreira PRESIDENTE Tertuliano Corrêa da Costa Brito 1º SECRETÁRIO
 
-LEI Nº 846, de 29 de novembro de 1952. Autoriza a concessao de aumento de aumento de pensao a Eliza Xavier de Oliveira.
+Fernando Paulo Carrilho Milanês 2º SECRETÁRIO
 
-O Presidente da Assembléia faz saber que o Poder
+(Publicado no "Diário Oficial" de 5.12.52).
 
-- 182 -
-
-**Art. 12** - Fica o Govêrno do Estado autorizado a elevar para 0$ 400,00 (quatrocentos cruzeiros) mensais, a pensão concedida a Eliza Xavier de Oliveira, viúva do soldado Severino Ia vier de Lima.
-
-**Art. 22** - O Poder Executivo abrirá o crédito necessário ao pagamento da diferença estabelecida na presente Lei , revogadas as disposições em contrário.
-
-raíba, 29 de Novembro de 1952.
-
-LEI Nº 847, de 29 de novembro de 1952. Autoriza a concessao de pensao a Francisco Hermínio Filho.
-
-O Presidente da Assembleia faz saber que o Poder
-
-**Art. 1º** - Fica o Govêrno do Estado autorizado a conceder ao menor Francisco Herminio Filho, filho do ex-soldado , Francisco Hermínio de Lima, tombado no cumprimento do dever, a pen
+'IIII 1111 \* // //

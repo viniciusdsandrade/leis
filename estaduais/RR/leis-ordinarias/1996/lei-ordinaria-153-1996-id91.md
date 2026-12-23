@@ -309,6 +309,8 @@ DESCRIÇÃO DOS CARGOS DE PROVIMENTO EFETIVO
 
 TÍTULO DO CARGO: ADMINISTRADOR GRUPO OCUPACIONAL: NS-1 DESCRIÇÃO SUMÁRIA: Planejar, organizar, dirigir e controlar os serviços administrativos, a utilização de recursos humanos, materiais e financeiros.
 
+DESCRIÇÃO DAS TAREFAS:
+
 1. Levantar e analisar as rotinas de trabalho, propondo e implantando novos métodos, visando a racionalização dos serviços;
 
 2. Estudar formulários, propor modificações e implantar;

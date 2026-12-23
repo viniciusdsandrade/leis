@@ -31,7 +31,7 @@ parágrafo único, e os artigos 12, 14 e 15 passam a ter a seguinte redação:
 
 Art. 6o
 
-II - concessão de empréstimos a médio e longo prazos às empresas industriais e
+II - concessão de empréstimos a médio e longo prazos às empresas industriais e agroindustriais, cooperativas industriais e agroindustriais, incluindo as associações de produtores e seus associados, quando na produção de matérias-primas e insumos que
 
 KhKn GABINETE DO GOVERNADOR GOVERNO Palácio SenadorHélio Campei • Praça do Centro Cívico - Centro - BoaVista - Roraima - Brasil - CEP ó°.301 -380 DE RORAIMA Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fox: (095) 623-2410 O /í3u\*o- é aqui-
 
@@ -41,9 +41,7 @@ podem ser processados e industrializados em Roraima, com sede, foro e domicílio
 
 III - a prestação de garantias e subsídios do principal e encargos financeiros, através de seu órgão gestor, às empresas industriais e agroindustriais, cooperativas industriais e agroindustriais, incluindo as associações de produtores e seus associados, quando na produção de matérias-primas e insumos que podem ser processados e industrializados emRoraima, com sede, foro e domicílio fiscal no Estado de Roraima;
 
-IV - a concessão de subsídios de tarifas de água e esgoto às empresas industriais e
-
-podem ser processados e industrializados em Roraima, com sede, foro e domicilio fiscal no Estado de Roraima;
+IV - a concessão de subsídios de tarifas de água e esgoto às empresas industriais e agroindustriais, cooperativas industriais e agroindustriais, incluindo as associações de produtores e seus associados, quando na produção de matérias-primas e insumos que podem ser processados e industrializados em Roraima, com sede, foro e domicilio fiscal no Estado de Roraima;
 
 V - alienação de terrenos, livre de ônus, de propriedade do Estado de Roraima e a construção e o repasse, em regime de comodato, com opção de compra de infra-estrutura de armazenagem e de produção às empresas industriais e agroindustriais, cooperativas industriais e agroindustriais, incluindo as associações de produtores e seus associados, quando na produção de matérias-primas e insumos que podem ser processados e industrializados em Roraima, com sede, foro e domicílio fiscal no Estado de Roraima; e
 

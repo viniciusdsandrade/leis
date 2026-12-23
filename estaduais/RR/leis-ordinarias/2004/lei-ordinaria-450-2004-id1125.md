@@ -39,7 +39,7 @@ III - diária de veículo de duas rodas R$ 2,00
 
 **Art. 4o** O Diretor Presidente do Departamento Estadual de Trânsito, no prazo de 60 (sessenta) dias a contar da publicação desta Lei, baixará ato estabelecendo as condições para credenciamento das empresas, em número não inferior a duas, cujos titulares sejam diferentes.
 
-Palócio Senador Hélio Campos - Praça do Centro Cívico - Centro • Boa Vista • Roraima - Brasil - CEP 69.301-380 oovcrno DE RORAIMA Tels-: f095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 J J Lebb - 4 - 08/07/2004 17:22:1 7
+Palócio Senador Hélio Campos - Praça do Centro Cívico - Centro • Boa Vista • Roraima - Brasil - CEP 69.301-380 oovcrno DE RORAIMA Tels-: f095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 J J Lebb - 4 - 08/07/2004 17:22:1 7 Coragem de mudar
 
 s» « \*
 
@@ -55,6 +55,4 @@ Palácio Senador Hélio Campos-RR, 12 de Julho de 2004.
 
 FRANCISCO ELAJW RION PORTELA Governador do Est ido de Roraima
 
-Palócio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 oovirnoderoraima Tels.: (095) 623-1663/623-1979/623-1410 - Fax: (095) 623-2410 J -
-
-Lebb - 4 - 08/07/2004 17:22:17
+Palócio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 oovirnoderoraima Tels.: (095) 623-1663/623-1979/623-1410 - Fax: (095) 623-2410 J - Coragem de mudar Lebb - 4 - 08/07/2004 17:22:17

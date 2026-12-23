@@ -23,9 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAíBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** O cargo de Técnico de Promotoria, Símbolo MP·SAAF-IOI, do quadro de servidores auxiliares do Ministério Público, passa do atual auantitativo de 113 (cento e treze), previsto no Anexo Único
-
-Estado de 26 de maio de 2011, para o quantitativo de 125 (cento e vinte e cinco).
+**Art. 1º** O cargo de Técnico de Promotoria, Símbolo MP·SAAF-IOI, do quadro de servidores auxiliares do Ministério Público, passa do atual auantitativo de 113 (cento e treze), previsto no Anexo Único da Lei nO 9.359, de 25 de maio de 2011, publicada no Diário Oficial do Estado de 26 de maio de 2011, para o quantitativo de 125 (cento e vinte e cinco).
 
 **Parágrafo único.** As 12 (doze) vagas ora acrescidas, constantes do caput deste artigo, são destinados à cidade de João Pessoa e se prestarão às seguintes especialidades:
 
@@ -35,9 +33,7 @@ III - Análise de Sistemas (Administrador de Banco de Dados), 02 (duas) vagas.
 
 ESTADO DA PARAIBA
 
-**Art. 2°** O cargo de Auxiliar Técnico de Promotoria, Símbolo MP-SAAF-l02, do quadro de servidores auxiliares do Ministério Público passa do atual quantitativo de 08 (oito), previsto no Anexo Único
-
-Estado de 26 de maio de 2011, para o quantitativo de 13 (treze).
+**Art. 2°** O cargo de Auxiliar Técnico de Promotoria, Símbolo MP-SAAF-l02, do quadro de servidores auxiliares do Ministério Público passa do atual quantitativo de 08 (oito), previsto no Anexo Único da Lei nO 9.359, de 25 de maio de 2011, publicada no Diário Oficial do Estado de 26 de maio de 2011, para o quantitativo de 13 (treze).
 
 **Parágrafo único.** As 05 (cinco) vagas acrescidas, constantes do caput deste artigo, são destinadas às cidades e especialidades seguintes:
 

@@ -39,7 +39,7 @@ V-
 
 a) ovalor da mercadoria ou bem constante dos documentos de importação, observado odisposto no artigo 15 desta Lei;
 
-m t Policio SenadorHélioCampos - Praçado CentroCívico - Centro• BoaVuta - Roraima - Brasil - CEP 69.301-380
+m t Policio SenadorHélioCampos - Praçado CentroCívico - Centro• BoaVuta - Roraima - Brasil - CEP 69.301-380 GOVERNO
 
 DERORAIMA Teb.: (095) 623-1663/ 623-1979/ 623-1410- Fax: (095)623-2410 O /uSâJia- ó eufttf-
 
@@ -57,7 +57,7 @@ I - a apropriação será feita à razão de um quarenta e oito avós por mês, 
 
 II - em cada período de apuração do imposto, não será admitido o creditamento de que trata o inciso I, em relação à proporção das operações desaídas ou prestações isentas ou não tributadas sobre o total das operações de saídas ou prestações efetuadas no mesmo período;
 
-m\*
+m\* GOVERNO
 
 PalácioSenador Hélio Campos - Praçado Centro Cívico - Centro - BoaVista • Roraima - Brasil - CEP69.301 -380 DE RORAIMA Tets.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095)623-2410 O AítUMur 6 a<ftU
 
@@ -71,7 +71,7 @@ VI - serão objeto de outro lançamento, além do lançamento em conjunto com os
 
 VII - ao final do quadragésimo oitavo mês contado da data da entrada do bem no estabelecimento, o saldo remanescente do crédito será cancelado".
 
-\*\*\*\*•
+\*\*\*\*• GOVERNO
 
 Palácio Senador Hélio Campos - Praça doCentro Cívico - Centro - Boa Vista - Roraima - Brasil • CEP 69.301 -380 DE RORAIMA Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax:(095) 623-2410 O &&\*&• 6 aqui.
 
@@ -101,7 +101,7 @@ Art. 30
 
 III - vier a ser utilizada em fins alheios à atividade do estabelecimento;
 
-m±
+m± GOVERNO
 
 PalácioSenador HélioCampos - Praçado CentroQvico - Centro - BoaVista - Roraima • Brasil - CEP 69.301 -380 DE RORAIMA Tels.: (095) 623-1663/ 623-19 79/ 623-1410 - Fax: (095)623-2410 O nituter 6 aqui
 
@@ -149,7 +149,7 @@ d) o do estabelecimento ou domicílio do tomador do serviço, quando prestado po
 
 e) onde seja cobrado o serviço, nos demais casos"
 
-m t Polácio SenadorHélio Campos- Praçado CentroCívico - Centro - BoaVista - Roraima - Brasil - CEP 69.301-380
+m t Polácio SenadorHélio Campos- Praçado CentroCívico - Centro - BoaVista - Roraima - Brasil - CEP 69.301-380 GOVERNO
 
 DE RORAIMA Tais.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095)623-2410 O AâÚtto\* 6 aqui.
 
@@ -167,7 +167,7 @@ DE RORAIMA Tais.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095)623-2410 O Aâ�
 
 "Art. 52 O imposto será recolhido na forma e nos prazos estabelecidos pelo
 
-\*\*\*\*
+\*\*\*\* GOVERNO
 
 PalácioSenador HélioCampos - Praçado Centro Cívico - Centro - BoaVista - Roraima - Brasil - CEP69.301 -380 DERORAIMA Tet».: (095)623-1663/623-1979/623-1410 - Fax: (095)623-2410 O AOãur 6 aqui.
 
@@ -189,7 +189,7 @@ a)
 
 III - para veículo de procedência estrangeira, novo ou usado, nadata
 
-\*m
+\*m GOVERNO
 
 Palácio SenadorHélio Campos- Praçado Centro Cívico - Centro - BoaVota- Roraimo - Brasil - CEP 69.301-380 DERORAIMA Tels.: (095) 623-1663/ 623-1979/ 623-1410- Fax: (095) 623-2410 O /atâxo' é aqui-
 
@@ -203,7 +203,7 @@ Art. 97.
 
 §4o Nenhum órgão da Administração Pública Estadual, ou suas autarquias celebrará contrato, aceitará proposta em concorrência pública ou efetuará pagamento sem que o contratante, proponente ou credor faça prova de quitação de todos os tributos devidos àFazenda Pública Estadual, conforme dispõe o artigo 193, do Código Tributário Nacional. "Art. 168
 
-\*\*\*\*•
+\*\*\*\*• GOVERNO
 
 Palácio SenadorHélio Campos- Praçado Centro Cívico - Centro - BoaVisto - Roraima - Brasil - CEP 69.301-380 DERORAIMA Tels.: (095) 623-1663/623-1979/623-1410-Fax: (095) 623-2410
 
@@ -219,7 +219,7 @@ I - inscreva-se como Micro Empresa no Cadastro Geral da Fazenda do Estado de Ror
 
 «Art. 4o
 
-\*m
+\*m GOVERNO
 
 Palácio SenadorHélio Campos- Praçado CentroCívico • Centro - BoaVisto - Roraima - Brasil - CEP 69.301-380 DERORAIMA Tels.: (095)623-1663/ 623-1979/ 623-1410- Fax: (095) 623-2410 & ftãâtxt\* 6 aqui
 
@@ -235,7 +235,7 @@ VII - que tenha por objeto aprestação de serviço de transporte interestadual 
 
 § 3o Ocorrendo a hipótese prevista no parágrafo anterior, a Micro Empresa passará a recolher o imposto relativo às operações efetuadas a partir do
 
-mx
+mx GOVERNO
 
 Palácio Senador Hélio Campos • Praça do Centro Cívico • Centro - Boa Vista - Roraimo - Brasil - CEP 69.301-380 DE RORAIMA Tels.: (095)623-1663/ 623-19 79/ 623-1410 - Fax: (095) 623-2410 O niXU&r- ó aqui
 
@@ -253,7 +253,7 @@ II - declaração de que preenche os requisitos mencionados no inciso II do arti
 
 "Art.70
 
-m\*
+m\* GOVERNO
 
 Polácio SenadorHélio Campos- Praça do CentroCívico - Centro- BoaVista - Roraima - Brasil - CEP 69.301-380 DERORAIMA Tels.: (095)623-1663/623-1979/623-1410-Fax: (095)623-2410 O Aãht=ré aftu
 
@@ -265,7 +265,7 @@ IV - aapresentação semestral da Declaração de Movimento Econômico da Micro 
 
 §TAMicro Empresa que, nos termos desta Lei, perder aisenção prevista no artigo T, cumprirá, a partir da data da perda dos benefícios, todas as obrigações acessórias previstas na legislação tributária Estadual, como se isenção nenhuma houvesse existido".
 
-m\*
+m\* GOVERNO
 
 Palácio SenadorHélio Campos- Praçado CentroCívico - Centro- BoaVista - Roraima - Brasil - CEP 69.301-380 DERORAIMA Tels.: (095)623-1663/ 623-1979/ 623-1410-Fax: (095)623-2410 O AitüíUr & aqui
 
@@ -289,7 +289,7 @@ e) deixar de manter em arquivo, por ordem de entrada, os documentos fiscais de a
 
 f) usar nota fiscal impressa sem autorização da Secretaria de Estado^da Fazenda;
 
-\*\*\*\*
+\*\*\*\* GOVERNO
 
 Palácio SenadorHélio Campos- Praça do CentroCívico - Centro - BoaVista - Roraima - Brasil - CEP 69.301-380 DERORAIMA Tels.: (095) 623-1663/ 623-1979/623-1410 - Fax: (095) 623-2410 O /utu\*& é aqui.
 

@@ -361,19 +361,25 @@ JOSÉ DE ÁNCHÍETA JÚNIOR Governado! do Esiado de Roraima
 
 Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/Fax: 0"(95) 2121-7926/2121-7930
 
+PODER LEGISLATIVO
+
 AUTORIA: Comissão de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda N° 001
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-ÓRGÃO: ORGAO:
+CANCELAMENTO SUPLEMENTAÇÃO
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ORGAO:
 
 Secretaria de Estado da Agricultura, Pecuária e 18.000 Tribunal de Justiça do Estado de Roraima 12.000 Abastecimento UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da Agricultura, Pecuária e 18.101 Tribunal de Justiça do Estado de Roraima 12.101 Abastecimento
 
 FUNCIONAL / PROGRAMÁTICA: 20.601.077 FUNCIONAL / PROGRAMÁTICA: 02.122.003 TITULO (AÇÃO): TITULO (AÇÃO):
 
 Incentivo a Agropecuária Familiar 2279 Construção das Instalações Prediais 3509
+
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR
 
 3.3.90.32 101 7.000.000 4.4.90.51 101 7.000.000
 
@@ -387,6 +393,8 @@ Emenda N° 002
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa (X ) Aditiva ( ) Aglutinativa ( )
 
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO:
+
 Secretaria de Estado do Trabalho e Bem Estar Social 23.000 Tribunal de Justiça do Estado de Roraima 12.000
 
 UNIDADE ORÇAMENTARIA: UNIDADE ORÇAMENTÁRIA: Secretaria de Estado do Trabalho e Bem Estar Social 23.101 Tribunal de Justiça do Estado de Roraima 12.101
@@ -394,6 +402,8 @@ UNIDADE ORÇAMENTARIA: UNIDADE ORÇAMENTÁRIA: Secretaria de Estado do Trabalho 
 FUNCIONAL / PROGRAMÁTICA: 08.244.070 FUNCIONAL / PROGRAMÁTICA: 02.122.003
 
 TÍTULO (AÇÃO): TÍTULO (AÇÃO): Vale Alimentação e Transferência de Renda 2351 Construção das Instalações Prediais 3509
+
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR
 
 3.3.90.32 101 7.000.000 4.4.90.51 101 7.000.000
 
@@ -409,7 +419,7 @@ Emenda N° 003
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa (X ) Aditiva ( ) Aglutinativa ( )
 
-ORGAO: ORGAO:
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ORGAO: ORGAO:
 
 Secretaria de Estado do Trabalho e Bem Estar Social 23.000 Tribunal de Justiça do Estado de Roraima 12.000
 
@@ -420,6 +430,8 @@ FUNCIONAL / PROGRAMÁTICA: 08.244.070 FUNCIONAL / PROGRAMÁTICA: 02.061.003
 TITULO (AÇÃO): TITULO (AÇÃO):
 
 Vale Alimentação e Transferência de Renda 2351 Apreciação de Julgamento de Feitos 2337
+
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR
 
 3.3.90.32 101 2.500.000 3.1.90.92 101 2.500.000
 
@@ -433,9 +445,11 @@ Emenda N° 004
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-ÓRGÃO: ORGAO:
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ORGAO:
 
 Secretaria de Estado da Infra-Estrutura 21.000 UNIDADE ORÇAMENTARIA: UNIDADE ORÇAMENTARIA: Secretaria de Estado da Infra-Estrutura 21.101 FUNCIONAL / PROGRAMÁTICA: FUNCIONAL / PROGRAMÁTICA: 26.782.075 TITULO (AÇÃO): TITULO (AÇÃO): Manutenção de estradas Vicinais 2226
+
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR
 
 3.3.90.39 101 1.500.000
 
@@ -453,13 +467,15 @@ Emenda N° 005
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-ORGAO: ORGAO:
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ORGAO: ORGAO:
 
 Secretaria de Estado da Infra-Estrutura 21.000 Secretaria de Estado da Infra-Estrutura 21.000 UNIDADE ORÇAMENTARIA: UNIDADE ORÇAMENTARIA: Secretaria de Estado da Infra-Estrutura 21.101 Secretaria de Estado da Infra-Estrutura 21.101
 
 FUNCIONAL / PROGRAMÁTICA: 26.782.075 FUNCIONAL / PROGRAMÁTICA: 25.752.047
 
 TITULO (AÇÃO): TITULO (AÇÃO): Elaboração, Execução e Gestão de Projetos de Infra- Manutenção de Rodovias Estaduais 2228 3523 Estrutura de Geração em Energia Elétrica
+
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR
 
 3.3.90.30 101 1.000.000 4.4.90.51 101 1.000.000
 
@@ -471,19 +487,21 @@ Obs.: /\ Secretaria de Estado do Planejamentoe Desenvolvimento informará ao Sec
 
 • «•iiiifiiiii^i»ititttf$»\*f»ttttimiiiu>nii\*fi
 
-AUTORIA: Dep. Célio Wanderley
+LEI N° 801 DE 12 DE JANEIRO DE 2011. AUTORIA: Dep. Célio Wanderley
 
 Emenda N° 006
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa (X) Aditiva ( ) Aglutinativa ( )
 
-Secretaria de Estado da Infra-Estrutura 21.000 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da Infra-Estrutura 21.101
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
+ÓRGÃO: ÓRGÃO: Secretaria de Estado da Infra-Estrutura 21.000 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da Infra-Estrutura 21.101
 
 FUNCIONAL / PROGRAMÁTICA: FUNCIONAL / PROGRAMÁTICA: 15.451.043
 
 TÍTULO (AÇÃO): TÍTULO (AÇÃO): Desenvolvimento da Infra-Estrutura Urbana 3332
 
-4.4.90.51 101 150.000
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 4.4.90.51 101 150.000
 
 3.3.90.39 101 350.000
 
@@ -503,7 +521,7 @@ Emenda N° 007
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa (X) Aditiva ( ) Aglutinativa ( )
 
-ÓRGÃO: ORGAO:
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ORGAO:
 
 Secretaria de Estado da Infra-Estrutura 21.000 Secretaria de Estado da Infra-estrutura 21.000
 
@@ -512,6 +530,8 @@ UNIDADE ORÇAMENTARIA: UNIDADE ORÇAMENTARIA: Secretaria de Estado da Infra-Estr
 FUNCIONAL / PROGRAMÁTICA: 26.782.075 FUNCIONAL / PROGRAMÁTICA: 25.752.047
 
 TÍTULO (AÇÃO): TÍTULO (AÇÃO): Elaboração.Execução e Gestão de Projetos de Manutenção de Rodovias Federais 2223 3523 Infraestrutura de Geração em Energia Elétrica
+
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR
 
 3.3.90.39 101 500.000 4.4.90.51 101 500.000 - -
 
@@ -531,11 +551,13 @@ Emenda N° 008
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa (X Aditiva ( ) Aglutinativa ( )
 
-Secretaria de Estado da Infra-estrutura 21.000 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da Infra-estrutura 21.101
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Secretaria de Estado da Infra-estrutura 21.000 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da Infra-estrutura 21.101
 
 FUNCIONAL / PROGRAMÁTICA: FUNCIONAL / PROGRAMÁTICA: 26.782.075
 
 TITULO (AÇÃO): TITULO (AÇÃO): Manutenção de Estradas Vicinais 2226
+
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR
 
 3.3.90.39 101 1.000.000
 
@@ -547,17 +569,19 @@ Obs.: a Secretaria de Estado do Planejamento e Desenvolvimento informará ao Sec
 
 1111111111111111111111111111111111111111111111111
 
-AUTORIA: Dep. Chico Guerra
+LEI N° 801 DE 12 DE JANEIRO DE 2011. AUTORIA: Dep. Chico Guerra
 
 Emenda N° 009
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa (X) Aditiva ( ) Aglutinativa ( )
 
-Secretaria de Estado da Agricultura, Pecuária e Secretaria de Estado do índio 27.000 18.000 Abastecimento UNIDADE ORÇAMENTARIA: UNIDADE ORÇAMENTARIA: Secretaria de Estado da Agricultura, Pecuária e Secretaria de Estado do índio 18.101 27.101 Abastecimento
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Secretaria de Estado da Agricultura, Pecuária e Secretaria de Estado do índio 27.000 18.000 Abastecimento UNIDADE ORÇAMENTARIA: UNIDADE ORÇAMENTARIA: Secretaria de Estado da Agricultura, Pecuária e Secretaria de Estado do índio 18.101 27.101 Abastecimento
 
 FUNCIONAL / PROGRAMÁTICA: 20.601.077 FUNCIONAL / PROGRAMÁTICA: 14.423.087
 
 TITULO (AÇÃO): TÍTULO (AÇÃO): Fomento as Atividades Produtivas Auto Sustentáveis em Incentivo a Agropecuária Familiar 2279 2235 Terras Indíginas
+
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR
 
 3.3.90.32 101 250.000 3.3.90.32 101 250.000
 
@@ -571,11 +595,13 @@ Emenda N°010
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa (X) Aditiva ( ) Aglutinativa ( )
 
-Secretaria de Estado da Agricultura, Pecuária e Secretaria de Estado do índio 27.000 18.000 Abastecimento UNIDADE ORÇAMENTARIA: UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da Agricultura, Pecuária e Secretaria de Estado do índio 18.101 27.101 Abastecimento
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Secretaria de Estado da Agricultura, Pecuária e Secretaria de Estado do índio 27.000 18.000 Abastecimento UNIDADE ORÇAMENTARIA: UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da Agricultura, Pecuária e Secretaria de Estado do índio 18.101 27.101 Abastecimento
 
 FUNCIONAL / PROGRAMÁTICA: 20.601.077 FUNCIONAL / PROGRAMÁTICA: 14.423.087
 
 TÍTULO (AÇÃO): TÍTULO (AÇÃO): Recuperação de Áreas de Cobertura Secundária Fomento as Atividades Produtivas Auto Sustentáveis em 2235 2231 (CAPOEIRAS) Terras Indígenas
+
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR
 
 3.3.90.39 101 120.000 3.3.50.39 101 120.000
 
@@ -589,11 +615,13 @@ Emenda N° 011
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( Modificativa (X) Aditiva ( ) Aglutinativa ( )
 
-Secretaria de Estado da Agricultura, Pecuária e Secretaria de Estado do índio 27.000 18.000 Abastecimento UNIDADE ORÇAMENTARIA: UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da Agricultura, Pecuária e Secretaria de Estado do índio 27.101 18.101 Abastecimento
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Secretaria de Estado da Agricultura, Pecuária e Secretaria de Estado do índio 27.000 18.000 Abastecimento UNIDADE ORÇAMENTARIA: UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da Agricultura, Pecuária e Secretaria de Estado do índio 27.101 18.101 Abastecimento
 
 FUNCIONAL / PROGRAMÁTICA: 20.601.077 FUNCIONAL / PROGRAMÁTICA: 14.423.087
 
 TITULO (AÇÃO): TÍTULO (AÇÃO): Recuperação de Áreas de Cobertura Secundária Fomento as Atividades Produtivas Auto Sustentáveis em 2235 2231 (CAPOEIRAS) Terras Indígenas
+
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR
 
 3.3.90.39 101 120.000 3.3.50.39 101 120.000
 
@@ -611,7 +639,7 @@ Emenda N° 012
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa (X) Aditiva ( ) Aglutinativa ( )
 
-ORGAO: ORGAO:
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ORGAO: ORGAO:
 
 Secretaria de Estado do Trabalho e Bem-Estar Social 23.000 Secretaria de Estado do Trabalho e Bem-Estar Social 23.000
 
@@ -622,6 +650,8 @@ Fundo Estadual de Assistência Social 23.601 Fundo Estadual de Assistência Soci
 FUNCIONAL / PROGRAMÁTICA: 08.244.055 FUNCIONAL / PROGRAMÁTICA: 08.244.055
 
 TÍTULO (AÇÃO): TITULO (AÇÃO): Co Financiamento de Ações da Proteção Social Especial Proteção Social Especial Comunitária 2244 2352 em Parceria com Outros Órgãos
+
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR
 
 3.3.90.30 101 170.000 3.3.50.39 101 170.000
 
@@ -635,6 +665,8 @@ Emenda N° 013
 
 TIPO DE EMENDA: Supressiva ( Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa
 
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ORGAO: ÓRGÃO:
 
 Secretaria de Estado da Educação, Cultura e Desportos 17.000 Secretaria de Estado da Educação, Cultura e Desportos 17.000
@@ -646,6 +678,8 @@ Secretaria de Estado da Educação, Cultu -a e Desportos 17.101 Secretaria de Es
 FUNCIONAL / PROGRAMÁTICA: 13.392.031 FUNCIONAL / PROGRAMÁTICA: 13.392.031
 
 TITULO (AÇÃO): TITULO (AÇÃO): Fortalecimento das Atividades Culturais 2110 Apoio a Difusão Cultural 2354
+
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR
 
 3.3.90.39 101 500.000 3.3.40.39 101 500.000
 
@@ -661,6 +695,8 @@ Emenda N°014
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa (X) Aditiva ( ) Aglutinativa ( )
 
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO:
+
 Secretaria de Estado de Infra-estrutura 21.000 Secretaria de Estado de Infra-estrutura 21.000
 
 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Secretaria de Estado de Infra-estrutura 21.101 Secretaria de Estado de Infra-estrutura 21.101
@@ -668,6 +704,8 @@ UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Secretaria de Estado de Infra-es
 FUNCIONAL / PROGRAMÁTICA: 25.752.048 FUNCIONAL / PROGRAMÁTICA: 04.122.043
 
 TITULO (AÇÃO): TITULO (AÇÃO): Elaboração, Execução e Gestão de Projetos de Infra- 3450 Manutenção e Recuperação de Prédios Públicos 2290 estrutura em Energia Elétrica
+
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR
 
 4.4.90.51 101 350.000 3.3.40.39 101 200.000
 
@@ -689,6 +727,8 @@ Emenda N° 015
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Ag lutinativa ( )
 
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO:
+
 Governadoria 13.000 Governadoria 13.000
 
 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTARIA: Secretaria de Estado da Comunicação Social 13.104 Empresa Rádio e Televisão de Roraima 13.501
@@ -696,6 +736,8 @@ UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTARIA: Secretaria de Estado da Comunica�
 FUNCIONAL / PROGRAMÁTICA: 04.122.010 FUNCIONAL / PROGRAMÁTICA: 24.722.013
 
 TITULO (AÇÃO): TÍTULO (AÇÃO): Desenvolvimento das Ações de Radiodifusão da Administração de Recursos Humanos da SECOM 4405 2018 RADIORAÍMA
+
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR
 
 3.1.90.11 100 296.606 3.1.90.11 100 296.606
 
@@ -713,13 +755,15 @@ Emenda N° 016
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X) Aditiva ( ) Aglutinativa ( )
 
-Governadoria 13.000 Governadoria 13.000
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Governadoria 13.000 Governadoria 13.000
 
 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTARIA: Secretaria de Estado da Comunicação Social 13.104 Empresa Rádio e Televisão de Roraima-RADIORAIMA 13.501
 
 FUNCIONAL / PROGRAMÁTICA: 04.131.013 FUNCIONAL / PROGRAMÁTICA: 24.722.013
 
 TITULO (AÇÃO): TITULO (AÇÃO): Operacionalização das Ações de Radiodifusão 2018 Operacionalização das Ações de Radiodifusão 2018
+
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR
 
 3.3.90.30 100 30.000 3.3.90.30 100 30.000
 
@@ -741,7 +785,7 @@ Emenda N° 017
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa (X) Aditiva ( ) Aglutinativa ( )
 
-ÓRGÃO: ORGAO:
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ORGAO:
 
 Secretaria de Estado da Infra-Estrutura 21.000 Secretaria de Estado de Segurança Pública 19.000
 
@@ -752,6 +796,8 @@ Secretaria de Estado da Infra-Estrutura 21.101 Polícia Civil do Estado de Rorai
 FUNCIONAL / PROGRAMÁTICA: 26.782.075 FUNCIONAL / PROGRAMÁTICA: 06.181.037
 
 TITULO (AÇÃO): TÍTULO (AÇÃO): Pavimentação de Rodovias Estaduais 2229 Reforma de Unidades da Polícia Civil 2367
+
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR
 
 4.4.90.51 101 800.000 3.3.90.39 101 800.000
 
@@ -765,11 +811,13 @@ Emenda N° 018
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-ORGAO: ÓRGÃO: Secretaria de Estado da Agricultura, Pecuária e 18.000 Secretaria de Estado da Educação, Cultura e Desportos 17.000 Abastecimento UNIDADE ORÇAMENTARIA: UNIDADE ORÇAMENTARIA: Secretaria de Estado da Agricultura, Pecuária e 18.101 Universidade Estadual de Roraima - UERR 17.201 Abastecimento
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ORGAO: ÓRGÃO: Secretaria de Estado da Agricultura, Pecuária e 18.000 Secretaria de Estado da Educação, Cultura e Desportos 17.000 Abastecimento UNIDADE ORÇAMENTARIA: UNIDADE ORÇAMENTARIA: Secretaria de Estado da Agricultura, Pecuária e 18.101 Universidade Estadual de Roraima - UERR 17.201 Abastecimento
 
 FUNCIONAL / PROGRAMÁTICA: 20.601.077 FUNCIONAL / PROGRAMÁTICA: 12.364.029
 
 TITULO (AÇÃO): TITULO (AÇÃO): Recuperação de Áreas de Cobertura Secundária Habilitação e Capacitação de Profissionais da UERR 2238 2231 (CAPOEIRAS)
+
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR
 
 3.3.90.39 101 250.000 3.3.50.39 101 250.000
 
@@ -777,13 +825,15 @@ TOTAL 250.000 TOTAL 250.00<í\
 
 META: Destinar recursos suplementares à Universidade Estadual de Roraima para financiar cursosde pós graduação para professores do interior do Estado.
 
-AUTORIA: Dep. Erci de Moraes
+LEI N° 801 DE 12 DE JANEIRO DE 2011. AUTORIA: Dep. Erci de Moraes
 
 Emenda N° 019
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa (X) Aditiva ( ) Aglutinativa ( )
 
-Secretaria de Estado da Educação, Cultura e Desportos 17.000
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
+ÓRGÃO: ÓRGÃO: Secretaria de Estado da Educação, Cultura e Desportos 17.000
 
 UNIDADE ORÇAMENTARIA: UNIDADE ORÇAMENTARIA: Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação - 17.601 FUNDEB
 
@@ -792,6 +842,8 @@ FUNCIONAL / PROGRAMÁTICA: FUNCIONAL / PROGRAMÁTICA: 12.362.080
 TÍTULO (AÇÃO): TÍTULO (AÇÃO):
 
 Reforma de Unidades Educacionais de Ensino Médio 2365
+
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR
 
 3.3.90.39 134 400.000
 
@@ -807,11 +859,13 @@ Emenda N° 020
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Secretaria de Estado da Educação, Cultura e Desportos 17.000 Secretaria de Estado da Educação, Cultura e Desportos 17.000 UNIDADE ORÇAMENTARIA: UNIDADE ORÇAMENTARIA: 17.101 Secretaria de Estado da Educação, Cultura e Desportos 17.101 Secretaria de Estado da Educação, Cultura e Desportos
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Secretaria de Estado da Educação, Cultura e Desportos 17.000 Secretaria de Estado da Educação, Cultura e Desportos 17.000 UNIDADE ORÇAMENTARIA: UNIDADE ORÇAMENTARIA: 17.101 Secretaria de Estado da Educação, Cultura e Desportos 17.101 Secretaria de Estado da Educação, Cultura e Desportos
 
 FUNCIONAL / PROGRAMÁTICA: 12.362.080 FUNCIONAL / PROGRAMÁTICA: 12.362.080
 
 TITULO (AÇÃO): TÍTULO (AÇÃO): Reforma de Unidades Educacionais e de Apoio Construção de Unidades Educacionais e de Apoio 2359 3318 Pedagógico Pedagógico
+
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR
 
 3.3.90.39 145 200.000 4.4.90.51 145 200.000
 
@@ -825,11 +879,13 @@ Emenda N° 021
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( Modificativa ( X ) Aditiva ( ) Aglutinativa (
 
-ÓRGÃO: ORGAO: Secretaria de Estado da Saúde 20.000 UNIDADE ORÇAMENTARIA: UNIDADE ORÇAMENTARIA: Fundo Estadual de Saúde 20.601
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ORGAO: Secretaria de Estado da Saúde 20.000 UNIDADE ORÇAMENTARIA: UNIDADE ORÇAMENTARIA: Fundo Estadual de Saúde 20.601
 
 FUNCIONAL / PROGRAMÁTICA: FUNCIONAL / PROGRAMÁTICA: 10.302.078
 
 TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reforma de Unidades de Saúde 2370
+
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR
 
 4.4.90.51 109 400.000
 
@@ -847,11 +903,13 @@ Emenda N° 022
 
 TIPO DE EMENDA: Supressiva Substitutiva ( ) Modificativa (X) Aditiva ( ) Aglutinativa ( )
 
-Secretaria de Estado da Saúde 20.000 UNIDADE ORÇAMENTARIA: UNIDADE ORÇAMENTÁRIA: Fundo Estadual de Saúde 20.601
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Secretaria de Estado da Saúde 20.000 UNIDADE ORÇAMENTARIA: UNIDADE ORÇAMENTÁRIA: Fundo Estadual de Saúde 20.601
 
 FUNCIONAL / PROGRAMÁTICA: FUNCIONAL / PROGRAMÁTICA: 10.302.078
 
 TITULO (AÇÃO): TÍTULO (AÇÃO): Construção de Unidades de Saúde 3299
+
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR
 
 4.4.90.51 109 200.000
 
@@ -869,11 +927,13 @@ Emenda N° 023
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa (X) Aditiva ( ) Aglutinativa ( )
 
-Secretaria de Estado da Agricultura, Pecuária e Secretaria de Estado da Agricultura, Pecuária e 18.000 18.000 Abastecimento Abastecimento UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da Agricultura, Pecuária e Secretaria de Estado da Agricultura, Pecuária e 18.101 18.101 Abastecimento Abastecimento
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Secretaria de Estado da Agricultura, Pecuária e Secretaria de Estado da Agricultura, Pecuária e 18.000 18.000 Abastecimento Abastecimento UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da Agricultura, Pecuária e Secretaria de Estado da Agricultura, Pecuária e 18.101 18.101 Abastecimento Abastecimento
 
 FUNCIONAL / PROGRAMÁTICA: 20.605.034 FUNCIONAL / PROGRAMÁTICA: 20.606.058
 
 TÍTULO (AÇÃO): TITULO (AÇÃO): Apoio a Produção e Difusão de Tecnologias Agropecuárias Apoio a Comercialização da Produção Agrícola 2284 2283
+
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR
 
 3.3.90.39 101 300.000 3.3.90.39 101 300.000
 
@@ -887,11 +947,15 @@ Emenda N° 024
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa (X) Aditiva ( ) Aglutinativa ( )
 
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ORGAO: ÓRGÃO: Secretaria de Estado do Trabalho e Bem Estar Social - Secretaria de Estado do Trabalho e Bem Estar Social - 23.000 23.000 SETRABES SETRABES UNIDADE ORÇAMENTARIA: UNIDADE ORÇAMENTARIA: Secretaria de Estado do Trabalho e Bem Estar Social - Secretaria de Estado do Trabalho e Bem Estar Social - 23.101 23.101 SETRABES SETRABES
 
 FUNCIONAL / PROGRAMÁTICA: 08.244.085 FUNCIONAL / PROGRAMÁTICA: 08.244.070
 
 TÍTULO (AÇÃO): Aparelhamento de Unidades de Atendimento Comunitário. 3469 Vale Alimentação e Transferência de Renda 2351
+
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR
 
 4.4.90.52 101 1.500.000 3.3.90.32 101 1.500.000
 
@@ -909,6 +973,10 @@ TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa (X) Aditiva ( ) Agl
 
 CAA/CELAMEA/70 SUPLEMENTAÇÃO
 
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
+ÓRGÃO: ÓRGÃO:
+
 Secretaria de Estado da Infra-Estrutura 21.000 Secretaria de Estado da Infra-Estrutura 21.000
 
 UNIDADE ORÇAMENTARIA: UNIDADE ORÇAMENTARIA:
@@ -919,6 +987,8 @@ FUNCIONAL / PROGRAMÁTICA: 26.782.075 FUNCIONAL/ PROGRAMÁTICA: 26.782.075
 
 TÍTULO (AÇÃO): TÍTULO (AÇÃO): Manutenção de Rodovias Estaduais 2228 Manutenção de Estradas Vicinais 2226
 
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR
+
 3.3.90.30 101 1.500.000 3.3.90.39 101 1.500.000
 
 TOTAL 1.500.000 TOTAL 1.500.000
@@ -927,11 +997,13 @@ META: Recuperação de estradas vicinais no Município de Alto Alegre e Mucajai.
 
 1111111111111111111111••11111111111111111111111••
 
-AUTORIA: Dep. lonilson Sampaio
+LEI N° 801 DE 12 DE JANEIRO DE 2011. AUTORIA: Dep. lonilson Sampaio
 
 Emenda N° 026
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
 
 ORGAO: ÓRGÃO: Secretaria de Estado da Infra-Estrutura 21.000
 
@@ -941,6 +1013,8 @@ FUNCIONAL / PROGRAMÁTICA: FUNCIONAL / PROGRAMÁTICA: 26.782.075
 
 TÍTULO (AÇÃO): TÍTULO (AÇÃO): Manutenção de Estradas Vicinais 2226
 
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR
+
 3.3.90.39 101 400.000
 
 TOTAL TOTAL 400.000
@@ -949,19 +1023,23 @@ META: Recuperação da ponte e vicinal do Ouro Fino I no Município de Amajarí.
 
 111111 »II1111111111111••111111111111••1111 • 1111••
 
-AUTORIA: Dep. lonilson Sampaio
+LEI N° 801 DE 12 DE JANEIRO DE 2011. AUTORIA: Dep. lonilson Sampaio
 
 Emenda N° 027
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa (X) Aditiva ( ) Aglutinativa ( )
 
-Secretaria de Estado da Infra-Estrutura 21.000 Secretaria de Estado da Infra-Estrutura 21.000
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
+ÓRGÃO: ÓRGÃO: Secretaria de Estado da Infra-Estrutura 21.000 Secretaria de Estado da Infra-Estrutura 21.000
 
 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTARIA: Secretaria de Estado da Infra-Estrutura 21.101 Secretaria de Estado da Infra-Estrutura 21.101
 
 FUNCIONAL/ PROGRAMÁTICA: 26.782.075 FUNCIONAL / PROGRAMÁTICA: 25.752.047
 
 TÍTULO (AÇÃO): TÍTULO (AÇÃO): Elaboração, Execução e Gestão de Projetos de Infraestrutura Manutenção de Rodovias Estaduais 2228 3523 de Geração em Energia Elétrica
+
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR
 
 3.3.90.39 101 800.000 4.4.90.51 101 800.000
 
@@ -977,7 +1055,7 @@ Emenda N° 028
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa (x Aditiva ( ) Aglutinativa ( )
 
-Secretaria de Estado da Infra-Estrutura 21.000
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Secretaria de Estado da Infra-Estrutura 21.000
 
 UNIDADE ORÇAMENTARIA: UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da Infra-Estrutura 21.101
 
@@ -985,7 +1063,7 @@ FUNCIONAL / PROGRAMÁTICA: FUNCIONAL / PROGRAMÁTICA: 04.122.043
 
 TÍTULO (AÇÃO): TÍTULO (AÇÃO): Manutenção e Recuperação de Prédios Públicos 2290
 
-3.3.40.39 100 300.000
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 3.3.40.39 100 300.000
 
 TOTAL TOTAL 300.000 fXA
 
@@ -1001,6 +1079,8 @@ Emenda N° 029
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO:
+
 Secretaria de Estado da Infra-Estrutura 21.000
 
 UNIDADE ORÇAMENTARIA: UNIDADE ORÇAMENTARIA:
@@ -1010,6 +1090,8 @@ Secretaria de Estado da Infra-Estrutura 21.101
 FUNCIONAL / PROGRAMÁTICA: FUNCIONAL / PROGRAMÁTICA: 26.782.075
 
 TÍTULO (AÇÃO): TÍTULO (AÇÃO): Manutenção de Estradas Vicinais 2226
+
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR
 
 3.3.90.39 101 1.000.000
 
@@ -1029,6 +1111,8 @@ Emenda N° 030
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa (X ) Aditiva ( ) Aglutinativa ( )
 
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO:
+
 Secretaria de Estado do trabalho e Bem-Estar Social 23.000
 
 UNIDADE ORÇAMENTARIA: UNIDADE ORÇAMENTÁRIA:
@@ -1038,6 +1122,8 @@ Secretaria de Estado do trabalho e Bem-Estar Social 23.101
 FUNCIONAL / PROGRAMÁTICA: FUNCIONAL / PROGRAMÁTICA: 16.482.053
 
 TÍTULO (AÇÃO): TÍTULO (AÇÃO): Construção de Casas Populares 3172
+
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR
 
 3.3.90.32 100 500.000
 
@@ -1053,13 +1139,15 @@ Emenda N° 031
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-ÓRGÃO: ORGAO:
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ORGAO:
 
 Secretaria de Estado da Educação, Cultura e Desportos 17.000 Secretaria de Estado da Educação, Cultura e Desportos 17.000 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTARIA: Secretaria de Estado da Educação, Cultura e Desportos 17.101 Secretaria de Estado da Educação, Cultura e Desportos 17.101
 
 FUNCIONAL / PROGRAMÁTICA: 12.361.080 FUNCIONAL / PROGRAMÁTICA: 13.392.031
 
 TITULO (AÇÃO): TÍTULO (AÇÃO): Manutenção e Fortalecimento do Programa de Fortalecimento do Sistema Estadual de Bibliotecas 2194 2362 Assistência ao Educando Públicas
+
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR
 
 3.3.90.39 101 1.000.000 4.4.90.51 101 1.000.000
 
@@ -1069,17 +1157,21 @@ META: Destinar recursosà construção, adequação e aquisição de equipamento
 
 11111111111111111111111111111111111^«111111111111
 
-AUTORIA: Dep. Jalser Renier
+LEI N° 801 DE 12 DE JANEIRO DE 2011. AUTORIA: Dep. Jalser Renier
 
 Emenda N° 032
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa (X) Aditiva ( ) Aglutinativa ( )
 
-Secretaria de Estado da Educação, Cultura e Desportos 17.000 Secretaria de Estado da Educação, Cultura e Desportos 17.000 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da Educação, Cultura e Desportos 17.101 Secretaria de Estado da Educação, Cultura e Desportos 17.101
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
+ÓRGÃO: ÓRGÃO: Secretaria de Estado da Educação, Cultura e Desportos 17.000 Secretaria de Estado da Educação, Cultura e Desportos 17.000 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da Educação, Cultura e Desportos 17.101 Secretaria de Estado da Educação, Cultura e Desportos 17.101
 
 FUNCIONAL / PROGRAMÁTICA: 12.362.080 FUNCIONAL / PROGRAMÁTICA: 12.362.080
 
 TITULO (AÇÃO): TÍTULO (AÇÃO): Construção de Unidades Educacionais e de Apoio Manutenção e Fortalecimento do Ensino Médio 2202 3318 Pedagógico
+
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR
 
 4.4.90.52 145 500.000 4.4.90.51 145 500.000
 
@@ -1095,13 +1187,15 @@ Emenda N° 033
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa (X) Aditiva ( ) Aglutinativa ( )
 
-ÓRGÃO: ORGAO:
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ORGAO:
 
 Secretaria de Estado da Infra-Estrutura 21.000 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTARIA: Secretaria de Estado da Infra-Estrutura 21.101
 
 FUNCIONAL / PROGRAMÁTICA: FUNCIONAL / PROGRAMÁTICA: 26.782.075
 
 TÍTULO (AÇÃO): TÍTULO (AÇÃO): Manutenção de Estradas Vicinais 2226
+
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR
 
 3.3.90.39 101 1.200.000
 
@@ -1117,11 +1211,13 @@ Emenda N° 034
 
 TIPO DE EMENDA: Supressiva ( Substitutiva ( ) Modificativa (X) Aditiva ( ) Aglutinativa ( )
 
-Secretaria de Estado da Infra-Estrutura 21.000 Secretaria de Estado da Infra-Estrutura 21.000 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da Infra-Estrutura 21.101 Secretaria de Estado da Infra-Estrutura 21.101
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Secretaria de Estado da Infra-Estrutura 21.000 Secretaria de Estado da Infra-Estrutura 21.000 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da Infra-Estrutura 21.101 Secretaria de Estado da Infra-Estrutura 21.101
 
 FUNCIONAL / PROGRAMÁTICA: 26.782.075 FUNCIONAL / PROGRAMÁTICA: 17.512.049
 
 TITULO (AÇÃO): TÍTULO (AÇÃO): Elaboração, Execução e Gestão de Projetos de Infra- Mantenção de Rodovias Estaduais 2228 3452 Estrutura em Saneamento Básico em Áreas Urbanas
+
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR
 
 3.3.90.39 101 300.000 4.4.40.51 101 300.000
 
@@ -1139,13 +1235,17 @@ Emenda N° 035
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa (X Aditiva ( ) Aglutinativa ( )
 
-Secretaria de Estado da Educação, Cultura e Desportos 17.000
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
+ÓRGÃO: ÓRGÃO: Secretaria de Estado da Educação, Cultura e Desportos 17.000
 
 UNIDADE ORÇAMENTARIA: UNIDADE ORÇAMENTARIA: Secretaria de Estado da Educação, Cultura e Desportos 17.101
 
 FUNCIONAL / PROGRAMÁTICA: FUNCIONAL / PROGRAMÁTICA: 12.362.080
 
 TÍTULO (AÇÃO): TITULO (AÇÃO): Reforma de Unidades Educacionais e de Ensino 2359 Pedagógico
+
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR
 
 3.3.90.39 145 1.500.000
 
@@ -1161,6 +1261,8 @@ Emenda N° 036
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa (x) Aditiva ( ) Aglutinativa ( )
 
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 Secretaria de Estado da Educação, Cultura e Desportos 17.000
 
 UNIDADE ORÇAMENTARIA: UNIDADE ORÇAMENTARIA: Fundo de Manutenção e Desen. da Educ. Básica e 17.601 Valorização dos Profissionais da Educação - FUNDEB FUNCIONAL / PROGRAMÁTICA: FUNCIONAL / PROGRAMÁTICA: 12.361.080
@@ -1168,6 +1270,8 @@ UNIDADE ORÇAMENTARIA: UNIDADE ORÇAMENTARIA: Fundo de Manutenção e Desen. da 
 TITULO (AÇÃO): TITULO (AÇÃO):
 
 Reforma de Unidades Educacionais do Ensino Fundamental 2364
+
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR
 
 3.3.90.39 134 125.000
 
@@ -1185,6 +1289,8 @@ Emenda N° 037
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa (x) Aditiva ( ) Aglutinativa ( )
 
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 Secretaria de Estado da Educação, Cultura e Desportos 17.000
 
 UNIDADE ORÇAMENTARIA: UNIDADE ORÇAMENTARIA: Fundo de Manutenção e Desen. da Educ. Básico e 17.601 Valorização dos Profissionais da Educação - FUNDEB FUNCIONAL / PROGRAMÁTICA: FUNCIONAL / PROGRAMÁTICA: 12.361.080
@@ -1192,6 +1298,8 @@ UNIDADE ORÇAMENTARIA: UNIDADE ORÇAMENTARIA: Fundo de Manutenção e Desen. da 
 TÍTULO (AÇÃO): TÍTULO (AÇÃO):
 
 Reforma de Unidades Educacionais do Ensino Fundamental 2364
+
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR
 
 3.3.90.39 134 125.000
 
@@ -1209,7 +1317,7 @@ Emenda N° 038
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa (x) Aditiva ( ) Aglutinativa ( )
 
-ÓRGÃO: ORGAO:
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ORGAO:
 
 Secretaria de Estado da Educação, Cultura e Desportos 17.000
 
@@ -1220,6 +1328,8 @@ FUNCIONAL / PROGRAMÁTICA: FUNCIONAL / PROGRAMÁTICA: 12.361.080
 TITULO (AÇÃO): TITULO (AÇÃO):
 
 Reforma de Unidades Educacionais do Ensino Fundamental 2364
+
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR
 
 3.3.90.39 134 125.000
 
@@ -1235,6 +1345,8 @@ Emenda N° 039
 
 TIPO DE EMENDA: Supressiva ( Substitutiva ( ) Modificativa (x ) Aditiva ( ) Aglutinativa ( )
 
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO:
+
 Secretaria de Estado da Educação, Cultura e Desportos 17.000
 
 UNIDADE ORÇAMENTARIA: UNIDADE ORÇAMENTARIA: Fundo de Manutenção e Desen. da Educ. Bás. e Valorização 17.601 dos Profissionais da Educação - FUNDEB FUNCIONAL / PROGRAMÁTICA: FUNCIONAL / PROGRAMÁTICA: 12.361.080
@@ -1242,6 +1354,8 @@ UNIDADE ORÇAMENTARIA: UNIDADE ORÇAMENTARIA: Fundo de Manutenção e Desen. da 
 TÍTULO (AÇÃO): TÍTULO (AÇÃO):
 
 Reforma de Unidades Educacionais do Ensino Fundamental 2364
+
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR
 
 3.3.90.39 134 125.000
 
@@ -1259,13 +1373,15 @@ Emenda N° 040
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
 
-Secretaria de Estado da Infra-Estrutura 21.000 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTARIA: Secretaria de Estado da Infra-Estrutura 21.101
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Secretaria de Estado da Infra-Estrutura 21.000 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTARIA: Secretaria de Estado da Infra-Estrutura 21.101
 
 FUNCIONAL / PROGRAMÁTICA: FUNCIONAL / PROGRAMÁTICA: 26.782.075
 
 TÍTULO (AÇÃO): TITULO (AÇÃO):
 
 Manutenção de Estradas Vicinais 2226
+
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR
 
 3.3.90.39 101 250.000
 
@@ -1283,6 +1399,8 @@ Emenda N° 041
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa (x) Aditiva ( ) Aglutinativa (
 
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: ORGAO:
 
 Secretaria de Estado da Infra-Estrutura 21.000
@@ -1294,6 +1412,8 @@ FUNCIONAL / PROGRAMÁTICA: FUNCIONAL / PROGRAMÁTICA: 26.782.075
 TITULO (AÇÃO): TÍTULO (AÇÃO):
 
 Manutenção de Estradas Vicinais 2226
+
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR
 
 3.3.90.39 101 250.000
 
@@ -1313,13 +1433,15 @@ Emenda N° 042
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa (x) Aditiva ( ) Aglutinativa ( )
 
-Secretaria de Estado da Infra-Estrutura 21.000 UNIDADE ORÇAMENTARIA: UNIDADE ORÇAMENTARIA: Secretaria de Estado da Infra-Estrutura 21.101
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Secretaria de Estado da Infra-Estrutura 21.000 UNIDADE ORÇAMENTARIA: UNIDADE ORÇAMENTARIA: Secretaria de Estado da Infra-Estrutura 21.101
 
 FUNCIONAL / PROGRAMÁTICA: FUNCIONAL / PROGRAMÁTICA: 26.782.075
 
 TÍTULO (AÇÃO): TITULO (AÇÃO):
 
 Manutenção de Estradas Vicinais 2226
+
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR
 
 3.3.90.39 101 300.000
 
@@ -1329,19 +1451,19 @@ META: Recuperação das vicinais do Aningal e Araçá no Município de Amajari. 
 
 11>1111t«t««111t«VI I 11••111111111 t11111111• I
 
-AUTORIA: Dep. Marcelo Cabral
+LEI N° 801 DE 12 DE JANEIRO DE 2011. AUTORIA: Dep. Marcelo Cabral
 
 Emenda N° 043
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( Modificativa (x) Aditiva ( ) Aglutinativa (
 
-ÓRGÃO: ORGAO: Secretaria de Estado da Infra-Estrutura 21.000 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTARIA: Secretaria de Estado da Infra-Estrutura 21.101
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ORGAO: Secretaria de Estado da Infra-Estrutura 21.000 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTARIA: Secretaria de Estado da Infra-Estrutura 21.101
 
 FUNCIONAL / PROGRAMÁTICA: FUNCIONAL / PROGRAMÁTICA: 26.782.075
 
 TÍTULO (AÇÃO): TÍTULO (AÇÃO): Manutenção de Estradas Vicinais 2226
 
-3.3.90.39 101 200.000
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 3.3.90.39 101 200.000
 
 TOTAL TOTAL 200.000
 
@@ -1357,7 +1479,7 @@ Emenda N° 044
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa (X Aditiva ( ) Agluti nativa ( )
 
-ÓRGÃO: ORGAO:
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ORGAO:
 
 Secretaria de Estado da Justiça e Cidadã nia 26.000 Secretaria de Estado da Saúde 20.000
 
@@ -1368,6 +1490,8 @@ FUNCIONAL / PROGRAMÁTICA: 14.421.036 FUNCIONAL / PROGRAMÁTICA: 10.302.078
 TÍTULO (AÇÃO): TITULO (AÇÃO):
 
 Manutenção do Sistema de Custódia 2123 Assistência Farmacêutica e Insumos Estratégicos 2251
+
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR
 
 3.3.90.39 101 1.500.000 3.3.90.30 101 1.500.000
 
@@ -1383,13 +1507,15 @@ Emenda N° 045
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa (x) Aditiva ( ) Aglutinativa ( )
 
-Secretaria de Estado da Infra-Estrutura 21.000 Secretaria de Estado da Infra-Estrutura 21.000
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Secretaria de Estado da Infra-Estrutura 21.000 Secretaria de Estado da Infra-Estrutura 21.000
 
 UNIDADE ORÇAMENTARIA: UNIDADE ORÇAMENTARIA: Secretaria de Estado da Infra-Estrutura 21.101 Secretaria de Estado da Infra-Estrutura 21.101
 
 FUNCIONAL / PROGRAMÁTICA: 25.752.048 FUNCIONAL / PROGRAMÁTICA: 04.451.043
 
 TÍTULO (AÇÃO): TÍTULO (AÇÃO): Elaboração, Execução e Gestão de Projetos de Infra- 3450 Construção de Prédios Públicos 3467 estrutura em Energia Elétrica
+
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR
 
 4.4.90.51 101 1.500.000 4.4.90.51 101 1.500.000
 
@@ -1405,11 +1531,15 @@ Emenda N° 046
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Secretaria de Estado da Infra-Estrutura 21.000 Secretaria de Estado da Infra-Estrutura 21.000 UNIDADE ORÇAMENTARIA: UNIDADE ORÇAMENTARIA: Secertaria de Estado da Infra-Estrutura 21.101 Secertaria de Estado da Infra-Estrutura 21.101
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
+ÓRGÃO: ÓRGÃO: Secretaria de Estado da Infra-Estrutura 21.000 Secretaria de Estado da Infra-Estrutura 21.000 UNIDADE ORÇAMENTARIA: UNIDADE ORÇAMENTARIA: Secertaria de Estado da Infra-Estrutura 21.101 Secertaria de Estado da Infra-Estrutura 21.101
 
 FUNCIONAL / PROGRAMÁTICA: 26.782.075 FUNCIONAL / PROGRAMÁTICA: 25.752.047
 
 TITULO (AÇÃO): TÍTULO (AÇÃO): Manutenção de Rodovias Estaduais Elaboração,Execução e Gestão de Projetos de 2228 3523 Infraestrutura de Geração em Energia Elétrica
+
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR
 
 3.3.90.39 101 1.500.000 4.4.90.51 101 1.500.000
 
@@ -1425,7 +1555,7 @@ Emenda N° 047
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa (X ) Aditiva ( ) Aglutinativa ( )
 
-ORGAO: ÓRGÃO:
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ORGAO: ÓRGÃO:
 
 Secretaria de Estado da Infra-Estrutura 21.000 Secretaria de Estado da Infra-Estrutura 21.000
 
@@ -1449,7 +1579,7 @@ META: Destinar recursos para manutenção e recuperação de estradas vicinais d
 
 iiiiivmiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii»«
 
-AUTORIA: Dep. Remídio Monai
+LEI N° 801 DE 12 DE JANEIRO DE 2011. AUTORIA: Dep. Remídio Monai
 
 Emenda N° 048
 
@@ -1467,13 +1597,13 @@ META: Manutenção de estradas vicinais no Município de Rorainopólis. Obs, ASe
 
 iiiiiiiviiiiiiiiiiiiiiiiiiiiiiiimiiiiiiiiiiiiii
 
-AUTORIA: Dep. Remídio Monai
+LEI N° 801 DE 12 DE JANEIRO DE 2011. AUTORIA: Dep. Remídio Monai
 
 Emenda N° 049
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
 
-ÓRGÃO: ORGAO: Secretaria de Estado da Infra-estrutura 21.000
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ORGAO: Secretaria de Estado da Infra-estrutura 21.000
 
 UNIDADE ORÇAMENTARIA: UNIDADE ORÇAMENTARIA: Secretaria de Estado da Infra-estrutura 21.101
 
@@ -1495,13 +1625,17 @@ Emenda N° 050
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa (x) Aditiva ( ) Aglutinativa ( )
 
-Secretaria de Estado da Infra-Estrutura 21000 Secretaria de Estado da Infra-Estrutura 21000
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
+ÓRGÃO: ÓRGÃO: Secretaria de Estado da Infra-Estrutura 21000 Secretaria de Estado da Infra-Estrutura 21000
 
 UNIDADE ORÇAMENTARIA: UNIDADE ORÇAMENTARIA: Secretaria de Estado da Infra-Estrutura 21001 Secretaria de Estado da Infra-Estrutura 21001
 
 FUNCIONAL / PROGRAMÁTICA: 26.782.075 FUNCIONAL / PROGRAMÁTICA: 26.782.075
 
 TÍTULO (AÇÃO): TÍTULO (AÇÃO): Pavimentação de Rodovias Estaduais 2229 Manutenção de Estradas Vicinais 2226
+
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR
 
 4.4.90.51 101 1.500.000 3.3.90.39 101 1.500.000
 
@@ -1517,11 +1651,13 @@ Emenda N° 051
 
 TIPO DE EMENDA: Supressiva Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
 
-Secretaria de Estado da Infra-Estrutura 21.000 Secretaria de Estado da Infra-Estrutura 21.000 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTARIA: Secretaria de Estado da Infra-Estrutura 21.101 Secretaria de Estado da Infra-Estrutura 21.101
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Secretaria de Estado da Infra-Estrutura 21.000 Secretaria de Estado da Infra-Estrutura 21.000 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTARIA: Secretaria de Estado da Infra-Estrutura 21.101 Secretaria de Estado da Infra-Estrutura 21.101
 
 FUNCIONAL / PROGRAMÁTICA: 26.782.075 FUNCIONAL / PROGRAMÁTICA: 04.122.043
 
 TITULO (AÇÃO): TITULO (AÇÃO): Construção de Obras de Artes Especiais 3341 Manutenção e Recuperação de Prédios Públicos 2290
+
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR
 
 4.4.90.51 100 1.000.000 3.3.90.39 100 1.000.000
 
@@ -1541,11 +1677,13 @@ Emenda N° 052
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa (x) Aditiva ( ) Aglutinativa ( )
 
-Secretaria de Estado do Trabalho e Bem-Estar Social 23.000 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTARIA: Secretaria de Estado do Trabalho e Bem-Estar Social 23.101
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Secretaria de Estado do Trabalho e Bem-Estar Social 23.000 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTARIA: Secretaria de Estado do Trabalho e Bem-Estar Social 23.101
 
 FUNCIONAL / PROGRAMÁTICA: FUNCIONAL / PROGRAMÁTICA: 16.482.053
 
 TÍTULO (AÇÃO): TITULO (AÇÃO): Construção de Casas Populares 3172
+
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR
 
 3.3.90.32 100 500.000
 
@@ -1563,13 +1701,15 @@ Emenda N° 053
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-ÓRGÃO: ORGAO: Secretaria de Estado da Infra-Estrutura 21.000
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ORGAO: Secretaria de Estado da Infra-Estrutura 21.000
 
 UNIDADE ORÇAMENTARIA: UNIDADE ORÇAMENTARIA: Secretaria de Estado da Infra-Estrutura 21.101
 
 FUNCIONAL / PROGRAMÁTICA: FUNCIONAL / PROGRAMÁTICA: 26.782.075
 
 TÍTULO (AÇÃO): TITULO (AÇÃO): Manutenção de Estradas Vicinais 2226
+
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR
 
 3.3.90.39 101 1.350.000
 
@@ -1589,11 +1729,15 @@ Emenda N° 054
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa (X) Aditiva ( ) Aglutinativa ( )
 
-Secretaria de Estado da Educação, Cultura e Desportos 17.000 Secretaria de Estado da Educação, Cultura e Desportos 17.000 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da Educação, Cultu •a e Desportos 17.101 Secretaria de Estado da Educação, Cultura e Desportos 17.101
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
+ÓRGÃO: ÓRGÃO: Secretaria de Estado da Educação, Cultura e Desportos 17.000 Secretaria de Estado da Educação, Cultura e Desportos 17.000 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da Educação, Cultu •a e Desportos 17.101 Secretaria de Estado da Educação, Cultura e Desportos 17.101
 
 FUNCIONAL / PROGRAMÁTICA: 13.392.031 FUNCIONAL / PROGRAMÁTICA: 27.812.030
 
 TITULO (AÇÃO): TITULO (AÇÃO): Fortalecimento das Atividades Culturais 2110 Apoio a Eventos Desportivos e de Lazer Comunitário 2275
+
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR
 
 3.3.90.39 101 150.000,00 3.3.90.30 101 75.000
 
@@ -1611,11 +1755,13 @@ Emenda N° 055
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Secretaria de Estado da Infra-Estrutura 21.000 UNIDADE ORÇAMENTARIA: UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da Infra-Estrutura 21.101
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Secretaria de Estado da Infra-Estrutura 21.000 UNIDADE ORÇAMENTARIA: UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da Infra-Estrutura 21.101
 
 FUNCIONAL / PROGRAMÁTICA: FUNCIONAL / PROGRAMÁTICA: 26.782.075
 
 TITULO (AÇÃO): TÍTULO (AÇÃO): Manutenção de Estradas Vicinais 2226
+
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR
 
 3.3.90.39 101 1.500.000
 
@@ -1627,19 +1773,19 @@ Obs.: a Secretaria de Estado do Planejamento e Desenvolvimento informará ao Sec
 
 11V)))111111111111111111111111111111 » 111111111111
 
-AUTORIA: Dep. Tião Portela
+LEI N° 801 DE 12 DE JANEIRO DE 2011. AUTORIA: Dep. Tião Portela
 
 Emenda N° 056
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
 
-Secretaria de Estado da Educação, Cultura e Desportos 17.000 UNIDADE ORÇAMENTARIA: UNIDADE ORÇAMENTÁRIA: Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação - 17.601 FUNDEB
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Secretaria de Estado da Educação, Cultura e Desportos 17.000 UNIDADE ORÇAMENTARIA: UNIDADE ORÇAMENTÁRIA: Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação - 17.601 FUNDEB
 
 FUNCIONAL / PROGRAMÁTICA: FUNCIONAL / PROGRAMÁTICA: 12.362.080
 
 TÍTULO (AÇÃO): TÍTULO (AÇÃO): Reforma de Unidades Educacionais do Ensino Médio 2365
 
-3.3.90.39 134 300.000
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 3.3.90.39 134 300.000
 
 TOTAL - TOTAL 300.000
 
@@ -1649,17 +1795,17 @@ Obs.: a Secretaria de Estadodo Planejamento e Desenvolvimento informará ao Secr
 
 • 1 • • 1111111111111111111111111111 1 11 • • ^» ^ • 1 ^ • • • 11 • •
 
-AUTORIA: Dep. Tião Portela
+LEI N° 801 DE 12 DE JANEIRO DE 2011. AUTORIA: Dep. Tião Portela
 
 Emenda N° 057 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa (x) Aditiva ( ) Aglutinativa ( )
 
-Secretaria de Estado da Infra-Estrutura 21.000 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da Infra-Estrutura 21.101
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Secretaria de Estado da Infra-Estrutura 21.000 UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da Infra-Estrutura 21.101
 
 FUNCIONAL / PROGRAMÁTICA: FUNCIONAL / PROGRAMÁTICA: 26.782.075
 
 TÍTULO (AÇÃO): TÍTULO (AÇÃO): Manutenção de Estradas Vicinais 2226
 
-3.3.90.39 101 1.200.000
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 3.3.90.39 101 1.200.000
 
 TOTAL TOTAL 1.200.0GQ
 
@@ -1669,17 +1815,19 @@ Obs.: a Secretaria de Estado do Planejamento e Desenvolvimento informará ao Sec
 
 ••••111111••••••••••••••••••1111V11••11111111111\*
 
-AUTORIA: Dep. Zé Reinaldo
+LEI N° 801 DE 12 DE JANEIRO DE 2011. AUTORIA: Dep. Zé Reinaldo
 
 Emenda N° 058
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa (x) Aditiva ( ) Aglutinativa ( )
 
-ÓRGÃO: ORGAO: Secretaria de Estado da Infra-Estrutura 21.000 Secretaria de Estado da Infra-Estrutura 21.000 UNIDADE ORÇAMENTARIA: UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da Infra-Estrutura 21.101 Secretaria de Estado da Infra-Estrutura 21.101
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ORGAO: Secretaria de Estado da Infra-Estrutura 21.000 Secretaria de Estado da Infra-Estrutura 21.000 UNIDADE ORÇAMENTARIA: UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da Infra-Estrutura 21.101 Secretaria de Estado da Infra-Estrutura 21.101
 
 FUNCIONAL / PROGRAMÁTICA: 26.782.075 FUNCIONAL / PROGRAMÁTICA: 04.122.043
 
 TÍTULO (AÇÃO): TITULO (AÇÃO): Construção de Obras de Artes Especiais 3341 Manutenção e Recuperação de Prédios Públicos 2290
+
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR
 
 4.4.90.51 106 1.000.000 3.3.90.39 106 1.000.000
 
@@ -1697,11 +1845,13 @@ Emenda N° 059
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
 
-ORGAO: ÓRGÃO: Secretaria de Estado do Trabalho e Bem-Estar Social 23.000 UNIDADE ORÇAMENTARIA: UNIDADE ORÇAMENTARIA: Secretaria de Estado do Trabalho e Bem-Estar Social 23.101
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ORGAO: ÓRGÃO: Secretaria de Estado do Trabalho e Bem-Estar Social 23.000 UNIDADE ORÇAMENTARIA: UNIDADE ORÇAMENTARIA: Secretaria de Estado do Trabalho e Bem-Estar Social 23.101
 
 FUNCIONAL / PROGRAMÁTICA: FUNCIONAL / PROGRAMÁTICA: 16.482.053
 
 TITULO (AÇÃO): TÍTULO (AÇÃO): Construção de Casas Populares 3172
+
+NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR
 
 3.3.90.32 100 500.000
 

@@ -25,7 +25,7 @@ Em,\_~\_1.fi.~
 
 LEI Nº 7.152, de 17 de julho de 2002.
 
-Altera a Resolução n• 601, de 18 de fevereiro de 1998 a dá outras
+Altera a Resolução n• 601, de 18 de fevereiro de 1998 a dá outras providências.
 
 O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARAÍBA, faz saber que a Assembléia Legislativa aprovou e eu, fulcrado nos Parágrafos 3° e 7°, da Constituição Estadual, Promulgo a seguinte Lei:
 
@@ -41,13 +41,11 @@ Art 3° Esta lei entra em vigor em 1° de janeiro de 2003, revogando-se as dispo
 
 Paço da Assembléia Legislativa do Estado da Paraiba "Casa de Epitácio Pessoa", João Pessoa, 17 de julho de 2002 .
 
-.VASIOMAIA . .U:.-: '-
-
-PUBLICADO NO D.O. DE 28.08.2002 REPUBLICADO POR INCORREÇÃO
+.VASIOMAIA . .U:.-: '- Presidente PUBLICADO NO D.O. DE 28.08.2002 REPUBLICADO POR INCORREÇÃO
 
 LEI Nº 7.152 DE 17 DE JULHO DE 2002
 
-Altera a Resolução nº 601 de 18 de fevereiro de 1998 e dá outras
+Altera a Resolução nº 601 de 18 de fevereiro de 1998 e dá outras providências.
 
 **Art. 1º** - O § 1º do Art. 1º da Resolução n• 524194, de 20 de dezembro de 1994, passa a vigorar com a seguinte redação:
 
@@ -61,4 +59,4 @@ Altera a Resolução nº 601 de 18 de fevereiro de 1998 e dá outras
 
 Paço da Assembléia Legislativa do Estado da Paraíba, "Casa de Epitácio Pessoa", João Pessoa, 17 de Julho de 2002.
 
--""U-,:, '- VASIO MAIA
+-""U-,:, '- VASIO MAIA Presidente

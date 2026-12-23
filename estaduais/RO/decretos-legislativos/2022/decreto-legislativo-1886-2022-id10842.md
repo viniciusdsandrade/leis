@@ -6,7 +6,7 @@ numero: "1886"
 data: 2022-06-29
 ementa: "Concede Medalha do Mérito Legislativo ao Cabo da PM Fábio Oliveira Monteiro, em reconhecimento aos relevantes serviços prestados ao Estado de Rondônia."
 publicacao: "DO-e-ALE nº 114"
-versao_texto: "original (arquivo anexado ao SAPL)"
+versao_texto: "original (arquivo anexado ao SAPL); o ato recortado do arquivo, que traz também outros atos"
 fonte: "https://sapl.al.ro.leg.br/norma/10842"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2022/10842/dl_1886-22.pdf"
 baixado_em: 2026-10-15
@@ -15,56 +15,18 @@ baixado_em: 2026-10-15
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-"Alex/Rodano DO 4AEr. 114 00 29/06/82 Assembleia Legislativa do Estado de Rondônia.
+DECRETO LEGISLATIVO N° 1.886, DE 29 DE JUNHO DE 2022.
 
-DECRETO LEGISLATIVO N° 1.886, DE 29 DE JUNHO DE 2022. Concede a Medalha do Mérito Legislativo ao CB PM Fábio Oliveira Monteiro.
+Concede a Medalha do Mérito Legislativo ao CB PM Fábio Oliveira Monteiro.
 
-O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do inciso IX do § 1º do artigo 14, do Regimento Interno e do Decreto Legislativo n° 591, de 20 de maio de 2015, alterado pelos Decretos Legislativos n° 627, de 30 de março de 2016, n° 647, de 24 de agosto de 2016, n° 1.124, de 23 de outubro de 2019 e n° 1.503, de 23 de novembro de
+O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do inciso IX do § 1º do artigo 14, do Regimento Interno e do Decreto Legislativo n° 591, de 20 de maio de 2015, alterado pelos Decretos Legislativos nº 627, de 30 de março de 2016, n° 647, de 24 de agosto de 2016, n° 1.124, de 23 de outubro de 2019 e n° 1.503, de 23 de novembro de 2021, promulga o seguinte Decreto Legislativo:
 
-**Art. 1º** Fica concedida a Medalha do Mérito Legislativo ao CB PM FABIO OLIVEIRA MONTEIRO, pelos relevantes serviços prestados ao Estado de Rondônia.
+**Art. 1º** Fica concedida a Medalha do Mérito Legislativo ao CB PM FÁBIO OLIVEIRA MONTEIRO, pelos relevantes serviços prestados ao Estado de Rondônia.
 
 **Art. 2º** Este Decreto Legislativo entra em vigor na data de sua publicação.
 
-DO-e-ALE/RO ANO XI - N° 114
+ASSEMBLEIA LEGISLATIVA, 29 de junho de 2022.
 
-DECRETO LEGISLATIVO N° 1.886, DE 29 DE JUNHO DE 2022. Concede a Medalha do Mérito Legislativo ao CB PM Fábio Oliveira Monteiro.
+Deputado ALEX REDANO
 
-O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do inciso IX do § 1° do artigo 14, do Regimento Interno e do Decreto Legislativo n° 591, de 20 de maio de 2015, alterado pelos Decretos Legislativos n° 627, de 30 de março de 2016, n° 647, de 24 de agosto de 2016, n° 1.124, de 23 de outubro de 2019 e n° 1.503, de 23 de novembro de 2021, promulga o seguinte Decreto Legislativo:
-
-**Art. 1°** Fica concedida a Medalha do Mérito Legislativo ao CB PM FÁBIO OLIVEIRA MONTEIRO, pelos relevantes serviços prestados ao Estado de Rondônia.
-
-**Art. 2°** Este Decreto Legislativo entra em vigor na data de sua publicação.
-
-DECRETO LEGISLATIVO N° 1.887, DE 29 DE JUNHO DE 2022. Concede a Medalha do Mérito Legislativo ao 2° SGT PM Dione Marciano Klassen.
-
-O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do in- iso IX do § 1° do artigo 14, do Regimento Interno e do
-
-Decreto Legislativo n° 591, de 20 de maio de 2015, alterado pelos Decretos Legislativos n° 627, de 30 de março de 2016, n° 647, de 24 de agosto de 2016, n° 1.124, de 23 de outubro de 2019 e n° 1.503, de 23 de novembro de 2021, promulga o seguinte Decreto Legislativo:
-
-**Art. 1°** Fica concedida a Medalha do Mérito Legislativo ao 2° SGT PM DIONE MARCIANO KLASSEN, pelos relevantes serviços prestados ao Estado de Rondônia.
-
-**Art. 2°** Este Decreto Legislativo entra em vigor na data de sua publicação.
-
-Autenticidade, integridade e interoperalidade - ICP BRASIL 29/06/2022
-
-DECRETO LEGISLATIVO N° 1.888, DE 29 DE JUNHO DE 2022. Concede a Medalha do Mérito Legislativo ao CB PM Diógenes Carvalho de Castro.
-
-O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do inciso IX do § 1° do artigo 14, do Regimento Interno e do
-
-Decreto Legislativo n° 591, de 20 de maio de 2015, alterado pelos Decretos Legislativos n° 627, de 30 de março de 2016, n° 647, de 24 de agosto de 2016, n° 1.124, de 23 de outubro de 2019 e n° 1.503, de 23 de novembro de
-
-**Art. 1°** Fica concedida a Medalha do Mérito Legislativo ao CB PM DIÓGENES CARVALHO DE CASTRO, pelos relevantes serviços prestados ao Estado de Rondônia.
-
-**Art. 2°** Este Decreto Legislativo entra em vigor na data de sua publicação.
-
-DECRETO LEGISLATIVO N° 1.889, DE 29 DE JUNHO DE 2022. Concede a Medalha do Mérito Legislativo ao MAJ BM Odoni Savegnago Lopes.
-
-O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do inciso IX do § 1º do artigo 14, do Regimento Interno e do
-
-Decreto Legislativo n° 591, de 20 de maio de 2015, alterado pelos Decretos Legislativos n° 627, de 30 de março de 2016, n° 647, de 24 de agosto de 2016, n° 1.124, de 23 de outubro de 2019 e n° 1.503, de 23 de novembro de
-
-**Art. 1°** Fica concedida a Medalha do Mérito Legislativo ao MAJ BM ODONI SAVEGNAGO LOPES, pelos relevantes serviços prestados ao Estado de Rondônia.
-
-**Art. 2°** Este Decreto Legislativo entra em vigor na data de sua publicação.
-
-VIDE ORIGINAL https://transparencia.al.ro.leg.br/Diario/
+Presidente - ALE/RO

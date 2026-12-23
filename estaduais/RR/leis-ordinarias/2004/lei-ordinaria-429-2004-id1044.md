@@ -41,9 +41,7 @@ Art. Io Fica instituído o Regime de Colaboração entre o Estado de Roraima e s
 
 GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista • Roraima - Brasil - CEP 69.301-380
 
-Tels.: (095) 623-1663/ 623-1979/ 623-1410- Fax: (095) 623-2410
-
-Cvtagctu ileMudar
+Tels.: (095) 623-1663/ 623-1979/ 623-1410- Fax: (095) 623-2410 Ldrv 2 - 13/04/04 15:36:30 Cvtagctu ileMudar
 
 ,v.-^
 
@@ -79,6 +77,4 @@ Palácio Senador Hélio Campos - RR, 16 de Abril de 2004.
 
 FRANCISCO FLAMARION/PORTELA Governador Uo Estado de Roraima
 
-CW GABINETE DO GOVERNADOR V|írfr Palócio Senador Hélio Campos - Praça do Contro Cívico - Cantro - Boo Vista - Roraima - Brasil - CEP 69.301-380 «J^mmiih ™s,i095»,\*23-' «6?' "3->979/ 623-1410 -Fax: (095) 623-2410
-
-(.oragemacMudar
+CW GABINETE DO GOVERNADOR V|írfr Palócio Senador Hélio Campos - Praça do Contro Cívico - Cantro - Boo Vista - Roraima - Brasil - CEP 69.301-380 «J^mmiih ™s,i095»,\*23-' «6?' "3->979/ 623-1410 -Fax: (095) 623-2410 Ldrv 2 - 13/04/04 15:36:30 (.oragemacMudar

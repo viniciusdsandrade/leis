@@ -17,6 +17,8 @@ baixado_em: 2026-10-13
 
 AS
 
+00 ESTADO DE RORAIMA
+
 LEI N° 745, DE 04 DE NOVEMBRO DE 2009.
 
 Proíbe o consumo de cigarros, cigarrilhas, charutos, cachimbos ou de qualquer outro produto fumígeno, derivado ou não do tabaco, na forma que especifica, e cria ambientes de uso coletivo livres de tabaco.
@@ -72,6 +74,8 @@ IV - às residências; pH7
 Palácio Antônio Martins - Praça do Centro Cívico, 202 - PABX (95) 3621-4000 - Telefax: (95) 3623- 0033 / 3623- 9409
 
 (j£
+
+00 ESTADO DE RORAIMA
 
 V - aos estabelecimentos específica e exclusivamente destinados ao consumo de cigarros, cigarrilhas, charutos, cachimbos ou de qualquer outro produto fumígeno, derivado ou não do tabaco, desde que essa condição esteja anunciada, de forma clara, na respectiva entrada.
 

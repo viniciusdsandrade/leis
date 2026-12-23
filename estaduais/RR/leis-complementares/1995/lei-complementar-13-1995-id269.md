@@ -21,7 +21,7 @@ LEI COMPLEMENTAR N° 013 /95 Boa Vista - RR,14 de dezembro de 1995.
 
 "Altera a Lei Complementar n° 002, de 22 de setembro de 1993, Instituidora do Código de Organizado Judiciária do Estado de Roraima".
 
-Assembléia Legislativa, aprovou e eu sanciono a seguinte Lei:
+O GOVERNADOR DO ESTADO DE RORAIMA, faço saber que a Assembléia Legislativa, aprovou e eu sanciono a seguinte Lei:
 
 **Art. 1°** - Os Artigos 123, § 7° e 217, § 1°, da Lei Complementar n° 002, de 22 de setembro de 1993, passam a vigorar com a seguinte redação:
 
@@ -43,7 +43,7 @@ LEI COMPLEMENTAR N° 015/95
 
 "Altera a Lei Complementar n° 002, de 22.09.93, que instituiu o Código de Organização Judiciária do Estado de Roraima e dá outras providências".
 
-Assembléia Legislativa aprovou e eu sanciono a seguinte Lei:
+O GOVERNADOR DO ESTADO DE RORAIMA, faço saber que a Assembléia Legislativa aprovou e eu sanciono a seguinte Lei:
 
 Art. 1" - O s dispositivos a seguir elencados da Lei Complementar Estadual tf 002, de 22 de setembro de 1993, instituidora do Código de Organização Judiciária do Estado de Roraima, passam a vigorar com a seguinte redação:
 

@@ -147,11 +147,19 @@ SEÇÃO DE DE DE ALNIOX ARTE. TRANSE. DESENV. Biblioteca [SEÇ AO DE ZELAR E POR
 
 TÍTULO DO CARGO: Chefe de Seção de Administração de Pessoal
 
+DESCRIÇÃO SUMÁRIA:
+
 Coordenar as atividades de controle de pessoal, colaborando com a D.R.H., no concernente a direitos e deveres e seus efeitos em assentamentos financeiros, promocionais e de aposentadoria.
+
+DESCRIÇÃO DAS TAREFAS:
 
 1. Recrutamento, seleção, admissão, contratação, posse, lotação e movimentação de pessoal; 2. Coordenação da avaliação de desempenho, para fins de promoção, progressão, treinamento, remoção, readaptação e dispensa; 3. Administração e controle dos quadros, cargos, funções e salário dos órgãos do Poder Judiciário; 4. Administração e controle da folha de pagamento dos servidores do Poder Judiciário.
 
+REQUISITOS PARA PROVIMENTO:
+
 Escolaridade: Nível Superior em Direito, Administração ou Contabilidade Conhecimento Específico: Legislação pertinente a pessoal
+
+INDICAÇÃO DE LOTAÇÃO:
 
 Divisão de Recursos Humanos
 
@@ -187,7 +195,7 @@ Coordenar as atividades concernentes à manutenção de bens móveis e imóveis 
 
 Escolaridade: 2° grau Conhecimento Específico: Legislação pertinente e gestão de materiais
 
-Divisão de Material e Serviços Gerais
+INDICAÇÃO DE LOTAÇÃO: Divisão de Material e Serviços Gerais
 
 Tels.: (095) 623 1663 / 623 1979 / 623 1410 - Fax: (095)623 2440
 
@@ -323,13 +331,13 @@ Divisão de Recursos Humanos
 
 TÍTULO DO CARGO: Médico
 
-Prestar atendimento ambulatorial, emergencial e pericial.
+DESCRIÇÃO SUMÁRIA: Prestar atendimento ambulatorial, emergencial e pericial.
 
 1. Organizar o atendimento ambulatorial; 2. Controlar o estoque de medicamentos; 3. Fazer triagem da gravidade dos casos e dar o encaminhamento necessário aos mais complexos; 4. Prestar o atendimento emergencial; 5. Expedir e homologar atestados e laudos médicos previstos em lei; 6. Realizar visitas de inspeção domiciliar e juntas médicas, nos casos previstos em lei; 7. Manter o cadastro biomédico dos servidores; 8. Encaminhar atestados, laudos médicos e pareceres de juntas médicas 'a Divisão de Recursos Humanos; 9. Realizar exames de capacidade fisica e mental nos candidatos a servidor do Poder Judiciário; 10. Executar outras atividades correlatas.
 
 Escolaridade: Nível Superior em Medicina Conhecimento Específico: Clínica Médica
 
-Departamento de Administração
+INDICAÇÃO DE LOTAÇÃO: Departamento de Administração
 
 TITULO DO CARGO: Arquiteto
 
@@ -339,6 +347,6 @@ Elaborar e executar projetos arquitetônicos, e dar acompanhamento às reformas 
 
 Escolaridade: Nível Superior em Arquitetura
 
-Departamento de Administração
+INDICAÇÃO DE LOTAÇÃO: Departamento de Administração
 
 TeLs.: (095) 623 1663 / 623 1979 / 623 1410 - Fax: (095) 623 2440

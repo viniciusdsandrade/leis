@@ -43,15 +43,15 @@ Cód/ünid. Resp.: 29009 - Instituto de Pesos eMedidas do Estado de Roraima Prog
 
 Indicador Fiscalizações Efetuadas Fonte: IPEM/RR Unid. de Medida: % Apurado em: índice mais Recente: índice ao Final do PPA: Periodicidade: Anual Base Geográfica: Estadual Fórmula: Relação entre Estabelecimentos Fiscalizados/Total de Estabelecimentos Cadastrados. Ação: Serviço deMetrologia Legal CóuVFunção: 04 -Administração Cód/Subfuncão: 125 -Normalização eFiscalização Tipo: Atividade Unid Executora: IPEM-RR Mod. Implementação: Direta Produto:InstnimentoAferido Unid. Medida: Unidade Região: Estado
 
-2002 2003 TOTAL Metas Físicas 2000 2001 Quantidade
-
-2000 2001 2002 2003 TOTAL Natureza da Despesa 0,00 0,00 0,00 60.000,00 60.000,00 Despesa Corrente: 0,00 0,00 15.000,00 15.000,00 Despesa de Capital: 0,00 0,00 0,00 0,00 75.000,00 7S.000.00 Subtotal 0,00 0,00 0,00 0,00 0,00 Demais Fontes: 0,00 0,00 0,00 75.000,00 75.000,00 Total
+2002 2003 TOTAL Metas Físicas 2000 2001 Quantidade Dados Financeiros Fonte: Tesouro 2000 2001 2002 2003 TOTAL Natureza da Despesa 0,00 0,00 0,00 60.000,00 60.000,00 Despesa Corrente: 0,00 0,00 15.000,00 15.000,00 Despesa de Capital: 0,00 0,00 0,00 0,00 75.000,00 7S.000.00 Subtotal 0,00 0,00 0,00 0,00 0,00 Demais Fontes: 0,00 0,00 0,00 75.000,00 75.000,00 Total
 
 Ação: Fiscalização da Qualidade e Produtos Pré-Medidos CóuVFunção: 04 -Administração Cód/Subfuncão: 125 - Normalização eFiscalização Tipo- Atividade Unid. Executora: IPEM-RR Mod. Implementação: Direta Produto:Estabelecimento Fiscalizado Unid. Medida: Unidade Região: Estado Metas Físicas 2000 2001 2002 2003 TOTAL Quantidade - - -
 
 GABINETE DO GOVERNADOR n , „B zo „, ,„ Palácio Sonador Hélio Campos - Praça doCentro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301 -380 Tels.: (095) 623-1663/623-1979/ 623-1410- Fax: (095) 623-2410
 
 Ldrv-2- 04/07/03 10:37:32
+
+Dados Financeiros Fonte: Tesouro
 
 Natureza da Despesa 2000 2001 2002 2003 TOTAL
 
@@ -97,7 +97,7 @@ Indicador FiscalizaçõesEfetuadas Unid. de Medida: % Apurado em: Fonte: IPEM/RR
 
 Ação: Serviço de Metrologia Legal Còd/Função: 04 - Administração Cód/Subfunção: 12S - Normalização e Fiscalização Tipo: Atividade Unid. Executora: IPEM-RR Mod. Implementação: Direta Produto: Instrumento Aferído Unid. Medida: Unidade Região: Estado
 
-Metas Físicas 2000 2001 2002 2003 TOTAL Quantidade
+Metas Físicas 2000 2001 2002 2003 TOTAL Quantidade Dados Financeiros Fonte: Tesouro
 
 Natureza da Despesa 2000 2001 2002 2003 TOTAL
 
@@ -108,6 +108,8 @@ Ação: Fiscalização da Qualidade e Produtos Pré-Medidos CóuVFunção: 04 - 
 Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301 -380 Tels.: (095) 623-1663/ 623-1979/623-1410- Fax: (095) 623-2410
 
 ldrv-2- 04/07/03 10:37:40 ChíJ.uuI. A.- „„•.'
+
+Dados Financeiros Fonte: Tesouro
 
 Natureza da Despesa 2000 2001 2002 2003 TOTAL
 

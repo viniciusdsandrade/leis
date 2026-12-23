@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembléia Legislativa apr
 
 Art Io Os débitos junto ao Instituto de Previdência do Estado de Roraima - IPER, oriundos de contribuições patronais, devidos por Órgãos Públicos do Estado, com vencimento até a publicação desta Lei, poderão, após verificadas e confessadas de forma irretratável e irrevogável, ser objeto de acordo para pagamento em moeda corrente em até 240 (duzentos e quarenta) parcelas mensais e sucessivas, na forma estabelecida nesta Lei.
 
-§ Io O disposto neste artigo aplica-se aos débitos constituídos ou não, inscritos ou não como Dívida Ativa, mesmo em fase de execução fiscal já ajuizada, ou que tenham sido objeto de parcelamento anterior, não integralmente quitado, ainda que cancelados por falta de
+§ Io O disposto neste artigo aplica-se aos débitos constituídos ou não, inscritos ou não como Dívida Ativa, mesmo em fase de execução fiscal já ajuizada, ou que tenham sido objeto de parcelamento anterior, não integralmente quitado, ainda que cancelados por falta de pagamento.
 
 § 2o Os débitos ainda não constituídos deverão ser confessados, de forma irretratável e irrevogável.
 
@@ -51,7 +51,7 @@ Art 2o Os pagamentos referentes ao parcelamento a que se refere esta Lei serão 
 
 Art 3o Na hipótese de inadimplemento do pagamento de três parcelas ou de novas contribuições correntes parao regime, sejam patronais ou descontadas dos servidores, o sujeito passivo será excluído do parcelamento a que se refere esta Lei, passando a divida a ser consideradavencida antecipadamente, na sua totalidade e, ainda, sujeitando-se à aplicação do disposto no artigo 5o.
 
-Art 4o O sujeito passivo deverá informar a liquidação das parcelas ao Instituto de Previdência do Estado de Roraima - IPER, até o último^día útil do) mês subseqüente ao do
+Art 4o O sujeito passivo deverá informar a liquidação das parcelas ao Instituto de Previdência do Estado de Roraima - IPER, até o último^día útil do) mês subseqüente ao do pagamento.
 
 Art 5o Ao sujeito passivo optante pelo parcefamerrtò a que se refere o art. Io que vier aser excluído será vedada aconcessão de qualqueAóutrainodalidade de parcelamento.
 

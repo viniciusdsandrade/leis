@@ -21,6 +21,8 @@ LEIN° 1016 DE 16 DE SETEMBRO DE 2015.
 
 Institui o dia Estadual do Administrador, no Estado de Roraima.
 
+A GOVERNADORA DO ESTADO DE RORAIMA:
+
 Faço saber que a Assembléia Legislativa aprovou e eu sanciono a seguinte Lei:
 
 Art. Io Fica instituído o Dia Estadual do Administrador, no âmbito estadual de Roraima, a ser comemorado, anualmente, no dia 09 de setembro.
@@ -47,7 +49,7 @@ PROJETO DE LEI Nu 048/15
 
 Institui o dia Estadual do Administrador, no Estado de Roraima.
 
-Faço saber que a Assembléia Legislativa aprovou e eu sanciono a seguinte lei:
+A GOVERNADORA DO ESTADO DE RORAIMA: Faço saber que a Assembléia Legislativa aprovou e eu sanciono a seguinte lei:
 
 Art. Io Fica instituído o dia Estadual do Administrador, no âmbito estadual de Roraima,
 

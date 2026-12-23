@@ -49,7 +49,7 @@ XII - futebol de 5 (paralímpico) para cegos, praticado em quadras abertas e gin
 
 XIII - futebol de 7 (paralímpico) para paralisados cerebrais, praticado em quadras abertas e ginásios de esportes;
 
-XIV - basquete em cadeira de rodas (paralímpico), praticado em quadras abertas e
+XIV - basquete em cadeira de rodas (paralímpico), praticado em quadras abertas e ginásios de esportes;
 
 XV - goalball (paralímpico), praticado em quadras abertas e ginásios de esportes;
 
@@ -59,7 +59,7 @@ XVII - futebol para surdo (paralímpico), praticado em quadras abertas e ginási
 
 XVIII - futsal para surdo (paralímpico), praticado em quadras abertas e ginásios de esportes;
 
-XIX - futsal para deficiente intelectual (paralímpico), praticado em quadras abertas e
+XIX - futsal para deficiente intelectual (paralímpico), praticado em quadras abertas e ginásios de esportes;
 
 XX - beach tênis, praticado em quadras de areia;
 

@@ -29,7 +29,7 @@ O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembléia Legislativa apr
 
 "Parágrafo único. O Corregedor-Geral do Ministério Público poderá ser auxiliado por Promotor de Justiça da mais elevada entrância, pOdendo este, neste caso, ficar desobrigado de suas funções originárias." (AC)
 
-**Art. 3°** O § 3°, do art. 46, da Lei Complementar Estadual n° 003, de 7 de janeiro de 1994,
+**Art. 3°** O § 3°, do art. 46, da Lei Complementar Estadual n° 003, de 7 de janeiro de 1994, passa a vigorar com a seguinte redação:
 
 "§ 3° Pelo exercício da função, o estagiário receb rá uma bolsa em valor a ser fixado pelo Colégio de Procuradores, não podendo exceder a (dois) salários mínimos." (NR)
 
@@ -55,7 +55,7 @@ III - o requerimento de licença será instruído por atestado médico e outros 
 
 "Art. 77. A licença prevista no inciso III, do art. 74 será homologada por junta médica oficial, considerando-se pessoas da família o cônjuge ou companheiro, o ascendente, o descendente e o afim em 1° grau civil e respeitará, ainda, as seguintes condições:" (NR)
 
-**Art. 7°** 0 § 1°, do art. 103 da Lei Complementar Estadual n° 003, de 7 de janeiro de 1994,
+**Art. 7°** 0 § 1°, do art. 103 da Lei Complementar Estadual n° 003, de 7 de janeiro de 1994, passa a vigorar com a seguinte redação:
 
 "§ 1° É obrigatória a abertura de concurso para ingresso quando o número de vagas atingir metade da totalidade dos cargos previstos na priMeira instância e, facultativamente, a juízo do Conselho Superior do Ministério Público." (NR)
 

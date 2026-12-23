@@ -5,7 +5,7 @@ tipo: "Lei Ordinária"
 numero: "741"
 data: 1952-01-07
 ementa: "AUTORIZA O GOVERNO DO ESTADO A AUXILIAR O INSTITUTO ERASMO BRAGA."
-versao_texto: "original (arquivo anexado ao SAPL)"
+versao_texto: "original (arquivo anexado ao SAPL); o ato recortado do arquivo, que traz também outros atos"
 publicacao: "DIARIO OFICIAL"
 fonte: "https://sapl.al.pb.leg.br/norma/7236"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/1952/7236/7236_texto_integral.pdf"
@@ -15,28 +15,24 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-- 45 -
+LEI Nº 741, de 7 de janeiro de 1952.
 
-LEI Nº 740, de 7 de jareiro de 1952. Autoriza o Govêrro do Estado a cong truir grupos escolares. O GOVERIADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legioletivo decreta e eu serciono a seguinte Lei:
+Autoriza o Govêrno do Estado a auxiliar o Instituto Erasmo Braga.
 
-**Art. 1º** - Fica o Poder Executivo autorizadoa construir grupos escolares ras vilas de São José da Lagoa Tapada, Na zarezirho, Santa Cruz e na povoação de São Francisco, no municípiode Sousa.
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-**Art. 2º** - Para atender às despesas decorrentes da presente Lei fica o Governador do Estado autorizado a abrir o crédito de (r$ 1.200.000,00 (um milhão e duzentos mil cruzeiros).
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 3º** - Revogam-se as disposições em con - trário. Palácio do Govêrno do Estado da Paraíba, em Joao Pessoa, 7 de janeiro de 1952; 64º da Proclamação de Repúblico. JOSÉ AMÉRICO José Fernandes de Lima
+**Art. 1º** - Fica o Poder Executivo autorizado a abrir o crédito especial de Cr$ 80.000,00 (oitenta mil cruzeiros) para auxiliar a conclusão do edifício próprio do Instituto Erasmo Braga, instalado na cidade de Campina Grande.
 
-(Publicada no "Diário Oficial" de 12.1.52). 91 99 19 89 99 98 91 29 05 99 99 99 23 99
+**Art. 2º** - Este auxílio será executado em duas prestações trimestrais, de Cr$ 40.000,00 (quarenta mil cruzeiros), cada uma, entrando esta Lei em vigor na data de sua publicação.
 
-LEI N° 741 de 7 de janeiro de 1952. Autoriza o Govêrro do Estado a
+**Art. 3º** - Revogam-se as disposições em contrário.
 
-= 46 - auxiliar o Instituto Erasmo Braga.
+Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 7 de janeiro de 1952; 64º da Proclamação da República.
 
-O GOVERNADOR DO ESTADO DA FARAIBA: Faço saber que o Poder Leginlativo decreta e eu sanciono a seguinte Lei:
+JOSÉ AMÉRICO
 
-**Art. 1º** - Fica o Poder Executivo autorizado a abrir o crédito especial de 0$ 80.000,00 (oitenta mil cruzeiros) para auxiliar a conclusão do edifício próprio do Instituto Erasmo Braga, instalado na cidade de Compina Grande.
+João Jurema
 
-**Art. 2º** - Este auxílio será executado en duas presta gões trimentrais, de 0$ 40.000,00 (quarenta mil cruzeiros), cada uma, entrando esta lei en vigor na data de sua publicaçao.
-
-**Art. 39** - Revogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes soa, 7 de jereiro de 1952; 64º da Proclamação da República. JOSE AMERICO
-
-(Publicado ro "Diário Oficial" de 12.1.52). IEI N° 742 de 7 de janeiro de 1052. Autoriza o Govêrro do Estado a ele var a subvençao da "Escola Técrica de 0g de uma subvencao ao ra dos ûrogas".
+(Publicado no "Diário Oficial" de 12.1.52).

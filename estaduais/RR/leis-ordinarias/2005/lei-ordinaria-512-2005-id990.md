@@ -17,46 +17,60 @@ baixado_em: 2026-10-13
 
 \isrMmi.i \ i >'tá si AitVAúnòi-Atiú irefina uma
 
-quando inutilizados, dando-lhes destinação sem causar
+LEI N° 512, DE 27 DE DEZEMBRO DE 2005
 
-Art. Io As empresas produtoras de disquetes ou similares para uso em computador instaladas ou que vierem a se
+Obriga as empresas produtoras, distribuidoras e que comercializam disquetes ou similares a recolhê-los quando inutilizados, dando-lhes destinação sem causar poluição ambiental.
 
-**Art. 2o** As empresas produtoras, distribuidoras ou que comercializam o produto deverão em estabelecimentos, à
+O VICE-PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA, no uso de suas atribuições legais, faz saber que o Plenário aprovou e ele, Deputado Francisco de Sales Guerra Neto, nos termos do § 8o do art. 43 da Constituição Estadual promulga a seguinte Lei:
 
-§ Io Ao receber o produto, a empresa deverá expedir nota de entrada, e uma das vias deverá ser encaminhada à
+Art. Io As empresas produtoras de disquetes ou similares para uso em computador instaladas ou que vierem a se instalar no Estado ficam obrigadas a criar e manter programa de recolhimento, reciclagem ou destruição do produto, sem causar poluição ambiental.
 
-§ 2o O material recolhido deverá ser repassado à distribuidora ou ao fabricante, que deverá emitir nota de
+**Art. 2o** As empresas produtoras, distribuidoras ou que comercializam o produto deverão em estabelecimentos, à disposição do público, serviço de coleta de disquetes usados ou danificados destinados à destruição. § Io Ao receber o produto, a empresa deverá expedir nota de entrada, e uma das vias deverá ser encaminhada à Fundação Estadual de Meio Ambiente, Ciências e Tecnologia, para efeito de controle e fiscalização.
 
-**Art. 3o** As empresas produtoras deverão promover campanhas, fazendo veicular propaganda esclarecendo os
+§ 2o O material recolhido deverá ser repassado à distribuidora ou ao fabricante, que deverá emitir nota de recolhimento do produto.
 
-**Art. 4o** Fica a cargo da Fundação Estadual de Meio Ambiente, Ciências e Tecnologia, a regulamentação das
+**Art. 3o** As empresas produtoras deverão promover campanhas, fazendo veicular propaganda esclarecendo os usuários sobre os riscos para o meio ambiente de se jogarem disquetes em locais não apropriados e os benefícios de se recolhê-los para posterior destruição.
+
+**Parágrafo único.** Entende-se por locais apropriados as urnas que armazenarão os disquetes inválidos.
+
+**Art. 4o** Fica a cargo da Fundação Estadual de Meio Ambiente, Ciências e Tecnologia, a regulamentação das dimensões das referidas urnas, bem como a fiscalização, para o cumprimento desta Lei.
 
 **Art. 5o** Esta Lei entra em vigor na data de sua publicação.
 
 **Art. 6o** Revogam-se as disposições em contrário.
 
-<0=^-
+Palácio Antônio Martins, 27 de dezembro de 2005.
+
+<0=^- Deputado FRANCISCO DE SALES GUERRA NETO Vice-Presidente
 
 £« CL«yV??nJ=.TlartÍnS " PraÇa d° Centr° Cívico' 202 - PABX (Q5> 3621-4000 - Telefax: (95) 3623-0033 / 3623-9409 CEP: 69.301-380 - Boa Vista - Roraima - Brasil - ALE-RR na internet: www.al.rr.oov.hr
 
 \is>i-\wnií.ivi.iM:iM Mlv.\í>»m,uit)irt:'«ciit;viMA
 
-quando inutilizados, dando-lhes destinaçâo sem causar
+LEI N° 512, DE 27 DE DEZEMBRO DE 2005
 
-Art. Io As empresas produtoras de disquetes ou similares para uso em computador instaladas ou que vierem a se
+Obriga as empresas produtoras, distribuidoras e que comercializam disquetes ou similares a recolhê-los quando inutilizados, dando-lhes destinaçâo sem causar poluição ambiental.
 
-**Art. 2o** As empresas produtoras, distribuidoras ou que comercializam o produto deverão em estabelecimentos, à
+O VICE-PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA, no uso de suas atribuições legais, faz saber que o Plenário aprovou e ele, Deputado Francisco de Sales Guerra Neto, nos termos do § 8o do art. 43 da Constituição Estadual promulga a seguinte Lei:
 
-§ Io Ao receber o produto, a empresa deverá expedir nota de entrada, e uma das vias deverá ser encaminhada à
+Art. Io As empresas produtoras de disquetes ou similares para uso em computador instaladas ou que vierem a se instalar no Estado ficam obrigadas a criar e manter programa de recolhimento, reciclagem ou destruição do produto, sem causar poluição ambiental.
 
-**§ 2°** O material recolhido deverá ser repassado à distribuidora ou ao fabricante, que deverá emitir nota de
+**Art. 2o** As empresas produtoras, distribuidoras ou que comercializam o produto deverão em estabelecimentos, à disposição do público, serviço de coleta de disquetes usados ou danificados destinados à destruição. § Io Ao receber o produto, a empresa deverá expedir nota de entrada, e uma das vias deverá ser encaminhada à Fundação Estadual de Meio Ambiente, Ciências e Tecnologia, para efeito de controle e fiscalização.
 
-**Art. 3o** As empresas produtoras deverão promover campanhas, fazendo veicular propaganda esclarecendo os
+**§ 2°** O material recolhido deverá ser repassado à distribuidora ou ao fabricante, que deverá emitir nota de recolhimento do produto.
 
-**Art. 4o** Fica a cargo da Fundação Estadual de Meio Ambiente, Ciências e Tecnologia, a regulamentação das
+**Art. 3o** As empresas produtoras deverão promover campanhas, fazendo veicular propaganda esclarecendo os usuários sobre os riscos para o meio ambiente de se jogarem disquetes em locais não apropriados e os benefícios de se recolhê-los para posterior destruição.
+
+**Parágrafo único.** Entende-se por locais apropriados as urnas que armazenarão os disquetes inválidos.
+
+**Art. 4o** Fica a cargo da Fundação Estadual de Meio Ambiente, Ciências e Tecnologia, a regulamentação das dimensões das referidas urnas, bem como a fiscalização, para o cumprimento desta Lei.
 
 **Art. 5o** Esta Lei entra em vigor na data de sua publicação.
 
 **Art. 6o** Revogam-se as disposições em contrário.
+
+Palácio Antônio Martins, 27 de dezembro de 2005.
+
+Deputado FRANCISCO DE SALES GUERRA NETO Vice-Presidente
 
 ^LáCL°0/Ví,t,Ô1Ío„MartÍnS " Praça d° Centro Cívico' 202 - PABX f95> 3621-4000 - Telefax: (95) 3623-0033 / 3623-9409 CEP: 69.301-380 - Boa Vista - Roraima - Brasil - AlE-RR na internet: www,a,,rl,oou„hr

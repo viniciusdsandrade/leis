@@ -23,7 +23,7 @@ EMENDA CONSTITUCIONAL N° 045/2016.
 
 • Altera o inciso XVII, do art. 11, da Constituição Estadual.
 
-• RORAIMA faz saber que o Plenário aprovou e ela, nos termos do art. 39, § 3° da Constituição • Estadual, combinado com o art. 186, do Regimento Interno, promulga a seguinte Emenda ao • texto constitucional:
+• A MESA DIRETORA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE • RORAIMA faz saber que o Plenário aprovou e ela, nos termos do art. 39, § 3° da Constituição • Estadual, combinado com o art. 186, do Regimento Interno, promulga a seguinte Emenda ao • texto constitucional:
 
 **Art. 1°** Altera-se o inciso XVII, do art. 11, da Constituição Estadual, que passa a vigorar com a seguinte redação:
 
@@ -36,6 +36,8 @@ os serviços de transporte intermunicipal diretamente, por concessão, permissã
 e autorização, à empresas de transporte coletivo de passageiros devidamente
 
 cadastradas junto ao Conselho Rodoviário Estadual, vedado o monopólio.(NR)
+
+• Art. 2° Esta Emenda Constitucional entra em vigor na data de sua publicação.
 
 • P ácio Antinio Martins, 13 de maio de 2016. •• • Deputado JA
 
@@ -55,7 +57,7 @@ EMENDA CONSTITUCIONAL N° 046/2016.
 
 • Altera o parágrafo único do art. 4° da Constituição do Estado de Roraima.
 
-• RORAIMA faz saber que o Plenário aprovou e ela, nos termos do art. 39, § 3°, da Constituição
+• A MESA DIRETORA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE • RORAIMA faz saber que o Plenário aprovou e ela, nos termos do art. 39, § 3°, da Constituição
 
 Estadual, promulga a seguinte Emenda ao texto constitucional:
 
@@ -73,7 +75,7 @@ Art. 4°..(...j.
 
 • de necessidades especiais, que necessite de cuidados especializados, e ao • servidor licença paternidade de 120(cento e vinte) dias, nas mesmas • cond ições.(NR)
 
-•gai • w
+• Art. 2° Esta Emenda Constitucional entra em vigor na data de sua publicação. •gai • w
 
 • tônio Martins, 18 de maio de 2016.
 

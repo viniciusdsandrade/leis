@@ -35,7 +35,7 @@ Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 1 - 75% (setenta e cinco por cento), na proporção do valor acjicionado, nas operações relativas à circulação de mercadorias realizadas em seus respectivos territórios, sendo aplicado da seguinte forma:
 
-82,5% (oitenta e dois vírgula cinco por cento);
+a) a partir de 1° de janeiro de 1999, no valor percentual de 82,5% (oitenta e dois vírgula cinco por cento);
 
 b) a partir de 1º de janeiro de 2000, no valor percentual de 75% (setenta e cinco por cento), conforme previsto do "caput" do inciso.
 
@@ -51,7 +51,7 @@ Em,\_il::r:2\_..1 \_\_\_ J!t.;\_ 'JL GABINl'TE CIVIL DO GOVERNADOR
 
 t= - ESTADO DA PAllA.ÚIA
 
-12,5% (doze vírgula cinco por cento);
+a) a partir de 1° de janeiro de 1999, no valor percentual de 12,5% (doze vírgula cinco por cento);
 
 b) a partir de 1° de janeiro de 2000, no valor percentual de 20% (vinte por cento), conforme previsto do "caput" do inciso.
 
@@ -83,7 +83,7 @@ Art. 2" - Os Incisos 1 e Ili, do Art 2º, da Lei n.º 4.295, de 06 de novembro d
 
 1 - 75% (setenta e cinco por cento), na produção do valor adicionado, nas operações relativas à circulação de mercadorias realizadas em seus respectivos territórios, sendo aplicado da seguinte forma:
 
-82,5% (oitenta e dois vírgula cinco por cento);
+a) a partir de 1° de janeiro de 1999, no valor percentual de 82,5% (oitenta e dois vírgula cinco por cento);
 
 b) a partir de 1° de janeiro de 2000, no valor percentual de 75% (setenta e cinco por cento), conforme previsto do "caput" do inciso.
 
@@ -101,7 +101,7 @@ L ••. ,'.iieado Diár'.o Oficial ;:::.:>TA DATA Em, 3o / ~.<... I ~'K Gcbine
 
 •- ESTADO DA PARAÍBA
 
-12,5% (doze vírgula cinco por cento);
+a) a partir de 1° de janeiro de 1999, no valor percentual de 12,5% (doze vírgula cinco por cento);
 
 b) a partir de 1° de janeiro de 2000, no valor percentual de 20% (vinte por cento), conforme previsto do "caput• do inciso.
 

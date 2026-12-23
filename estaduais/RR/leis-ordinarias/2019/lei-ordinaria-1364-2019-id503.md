@@ -15,9 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-ASSEMBLEIA LEGTSLATTVA D(:) ESTAR)o r)E RoRA:rMA '\iniizõnia : Patrhnânio (los Brasileiros'
-
-LEGISLATIVA
+ASSEMBLEIA LEGTSLATTVA D(:) ESTAR)o r)E RoRA:rMA '\iniizõnia : Patrhnânio (los Brasileiros' ASSEMBLEIA LEGISLATIVA
 
 ihi.-'übnuf r lpw fv la f lw
 
@@ -53,9 +51,7 @@ Art. 3' Para os efeitos desta Lei, a notificação deve ser processada em formul
 
 Praça do Centro Cívico, 202 -- Centro -- Fine(95) 3623-1395 Telefax:(95) 3623-3623 CEP: 69.301-380 Boa Vista -- Roraima Brasil ALE-RR na internet: lõílâ:lõL:alar:gçlv::br
 
-ASSENw3t,ETAT,E(}TST,ATTVA D(') ESTAR)o r)E R(')RATMA .Mnazõnia : Pittiinlânio (los 13rasileiros
-
-LE(31SLA]'tVA
+ASSENw3t,ETAT,E(}TST,ATTVA D(') ESTAR)o r)E R(')RATMA .Mnazõnia : Pittiinlânio (los 13rasileiros ASSEMBLEIA LE(31SLA]'tVA
 
 WFnam
 
@@ -101,9 +97,7 @@ Art. 6' Os dados constantesem arquivo de casos de tentativade suicídio ou de au
 
 Praçado Centro Cívico, 202 Centro Fone (95) 3623-1395-- Telefax: (95) 3623-3623 CEP: 69.301 -380 Boa Vista Roraima -- Brasil -- ALE-RR na intemet: www.al.rr.uov,br
 
-ASSEMBLEIA T.EC}TSLATTVADo ESTAR)o r)E RoRATMA .'hnnzõnia : Patrhn6nio elos Brasileiros'
-
-LEGISLATl\pK DE ROGAI MA
+ASSEMBLEIA T.EC}TSLATTVADo ESTAR)o r)E RoRATMA .'hnnzõnia : Patrhn6nio elos Brasileiros' ASSEMBLEIA LEGISLATl\pK DE ROGAI MA
 
 Art. 7' O estabelecimentode serviço de saúde que incidir no descumprimento do disposto nesta
 

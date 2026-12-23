@@ -43,7 +43,7 @@ I-
 
 e) Coordenadoria de Relações Públicas e Cerimonial do Governo do Estado de Roraima."
 
-PalácioSenador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP69.301 -380 Tcls" í095)623-1663/ 623-1979/623-1410 - Fax: (095)623-2410 DE RORAIMA ^
+GOVERNO PalácioSenador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP69.301 -380 Tcls" í095)623-1663/ 623-1979/623-1410 - Fax: (095)623-2410 DE RORAIMA ^
 
 'Art. 11. I 1 - 1.8 - Coordenadoria de Relações Públicas e Cerimonial do Governo do Estado de Roraima."
 
@@ -57,9 +57,7 @@ Palácio Senador Hélio Campos - RR, 31 de Dezembro de 2001.
 
 Governador do Eííado de Roraima
 
-nu
-
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima • Brasil - CEP 69.301-380 Teb': t095)623-1663/ 623-1979/ 623-1410 - Fax: (095)623-2410 DE RORAIMA ÍMa /O r.\*:.-. \*
+nu GOVERNO Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima • Brasil - CEP 69.301-380 Teb': t095)623-1663/ 623-1979/ 623-1410 - Fax: (095)623-2410 DE RORAIMA ÍMa /O r.\*:.-. \*
 
 ## ANEXO I
 
@@ -87,4 +85,4 @@ TOTAL GERAL 12.942,38
 
 A
 
-Palácio Senador Hélio Campos - Praça do Centro Cívico- Centro - Boa Vista - Roraima - Brasil - CEP 69.301 -380 Teb-: í095) «23-1663/623-1979/623-1410 - Fax: (095)623-2410 DE RORAIMA ads Cf fàGvur é aqui
+GOVERNO Palácio Senador Hélio Campos - Praça do Centro Cívico- Centro - Boa Vista - Roraima - Brasil - CEP 69.301 -380 Teb-: í095) «23-1663/623-1979/623-1410 - Fax: (095)623-2410 DE RORAIMA ads Cf fàGvur é aqui

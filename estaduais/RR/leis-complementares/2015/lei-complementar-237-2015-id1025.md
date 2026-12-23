@@ -17,6 +17,8 @@ baixado_em: 2026-10-13
 
 "Amazônia: Patrimônio dos Brasileiros"
 
+LEI COMPLEMENTAR N° 237 DE 13 DE FEVEREIRO DE 2015.
+
 "Dispõe sobre a revisão dos vencimentos e proventos dos servidores públicos, ativos e inativos, do Poder Judiciário do Estado de Roraima, e dá outras providências."
 
 A GOVERNADORA DO ESTADO DE RORAIMA:
@@ -36,6 +38,8 @@ Palácio Senador Hélio Campos/RR, 13 de fevereiro de 2015. § s
 SUELY CAMPlOS g Governadora do Estado(de Roraima 5
 
 Fone/Fax: 0\*\*(95) 21217926/ 21217930 Ronilson.Sousa - 19/02/2015 18:04:59 DATLACasa Civil - datl.casacivil.rri@bol.com.br
+
+LEI COMPLEMENTAR N° 237 DE 13 DE FEVEREIRO DE 2015.
 
 ANEXO A- Cargos efetivos de Nível Superior
 

@@ -19,6 +19,8 @@ Certifico, para 0& devidos fins, que esta
 
 lEI COMPlEMEtlTAR foi publicada no DOE,
 
+ESTADO DA PARAisA
+
 LEI COMPLEMENTAR N° 103 ,DE 27 DE DEZEMBRO DE 2011 AUTORIA: DEPUTADA FRANCISCA MOTTA
 
 Institui a Região Metropolitana de Patos e dá outras providências.
@@ -53,6 +55,8 @@ II - coordenar a execução de programas e projetos de interesse da Região Metr
 
 I - opinar, por solicitação do Conselho Deliberativo, sobre questões de interesse da Região Metropolitana;
 
+ESTADO DA PARAisA
+
 II - sugerir ao Conselho Deliberativo a elaboração de planos regIOnaIs e a adoção de providências relativas à execução dos servIços comuns.
 
 **Art. 5°** Reputam-se de interesse metropolitano os seguintes serviços comuns aos Municípios que integram a região:
@@ -74,6 +78,8 @@ VII - planejamento dos serviços de saúde, educação, segurança pública metr
 **Art. 6°** Os Municípios da Região Metropolitana, que participarem da execução do planejamento integrado e dos serviços comuns, terão preferência na obtenção de recursos federais e estaduais, inclusive sob a forma de financiamentos, bem como de garantias para empréstimos.
 
 **Parágrafo único.** É facultado ao Poder Executivo Estadual, incluir, entre as diretrizes e prioridades, a participação dos Municípios na execução do planejamento integrado e d~ ,rviços comuns da região metropolitana. ! J(
+
+ESTADO DA PARAisA
 
 **Art. 7°** Esta Lei Complementar entra em vigor na data de sua publicação.
 

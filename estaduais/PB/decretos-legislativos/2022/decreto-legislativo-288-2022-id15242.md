@@ -17,7 +17,7 @@ baixado_em: 2026-10-15
 
 Certifico, para os C!evtoos nns que e~ I') e e R E T o foi republicado no 0 ,0
 
-N r;;;?;qt~ Gerência Executiva de Registro de Atos LEGISLATIVA '-l \\_eqislacão da Cas;i Civil do Govem~d,,, DO ESTADO DA PARAIBA
+ASSEMBLEIA N r;;;?;qt~ Gerência Executiva de Registro de Atos LEGISLATIVA '-l \\_eqislacão da Cas;i Civil do Govem~d,,, DO ESTADO DA PARAIBA
 
 CASA DE EPITÁCIO PESSOA
 
@@ -35,6 +35,8 @@ Faz saber que o Plenário aprovou, na Sessão Ordinária do dia 06 de abril de 2
 
 I - dados da Emenda de Apropriação/lmpositiva nº 207 na forma aprovada:
 
+a) Nome do autor: Dep. Taciano Luís Barbosa Diniz;
+
 b) Órgão: 24000 - Secretaria de Estado da Administração Penitenciária;
 
 c) Unidade Orçamentária: 24101 - Secretaria de Estado da Administração Penitenciária;
@@ -45,13 +47,21 @@ e) Localização: 0287;
 
 f) Funcional: 14 422 ;
 
+g) GND: 04- INV ;
+
 h) Mod: 90;
 
-k) Esf. F;
+k) Esf. F; 1) Fte: 1500;
+
+m) CO: 0000;
+
+n) Dotação orçamentária - Valor para Inclusão: R$ 500.000,00 (quinhentos mil reais);
 
 o) Meta Específica: Recursos para construção de uma nova unidade prisional no município de Itaporanga.
 
 II - dados da Emenda de Apropriação/Impositiva nº 207 na forma alterada:
+
+a) Nome do autor: Dep. Taciano Luís Barbosa Diniz;
 
 b) Órgão: 37000 - Secretaria de Estado do Planejamento, Orçamento e Gestão ;
 
@@ -63,9 +73,15 @@ e) Localização: 0287 - Estadual;
 
 f) Funcional: 08 845 ;
 
+g) GND: 04- INV ;
+
 h) Mod: 40;
 
-k) Esf. S;
+k) Esf. S; 1) Fte: 1500;
+
+m) CO: 0000;
+
+n) Dotação orçamentária - Valor para Inclusão: R$ 500.000,00 (quinhentos mil reais);
 
 o) Meta Específica: Transferir para o município de Itaporanga, mediante convênio ou instrumento congênere, os recursos acima indicados, para obras de pavimentação na comunidade São João.
 
@@ -75,7 +91,7 @@ Paço da Assembleia Legislativa do Estado da Paraíba, "Casa de Epitácio Pessoa
 
 Publicado no Diário Oficial no dia 14/04/2022, republicado por incorreçao
 
-LEGISLATIVA DO ESTADO DA PARAfBA
+ASSEMBLEIA LEGISLATIVA DO ESTADO DA PARAfBA
 
 CASA DE EPTTÁCTO PESSOA
 

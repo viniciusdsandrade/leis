@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 448, de 23 de junho de 2004
 
+LEI Nº 448 DE 23 DE JUNHO DE 2004
+
 Dispõe sobre a inclusão de uma nova ação e unidade executora, alterações de metas físicas e dados financeiros de ações constantes no Plano Plurianual – PPA, para o quadriênio 2004 – 2007.
 
 O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembléia Legislativa aprovou e eu sanciono a seguinte Lei:
@@ -39,13 +41,15 @@ Ação: Desenvolvimento da Infra-estrutura de Transportes
 
 Cód/Função: 26 – Transporte Cód/Subfunção: 782 – Transporte Rodoviário Tipo: Projeto Unid. Executora: FEIT Mod. Implementação:Direta Produto: Projetos Executados Unid. Medida: Unidade Região:Estado
 
-Quantidade 23
+Metas Físicas 2004 2005 2006 2007 TOTAL Quantidade 23
+
+Dados Financeiros
+
+Fonte: Tesouro Natureza da Despesa 2004 2005 2006 2007 TOTAL
 
 Despesa Corrente : 3.043.727,00 0,00 0,00 0,00 3.043.727,00 Despesa de Capital : 6.220.000,00 0,00 0,00 0,00 6.220.000,00
 
-Subtotal : 9.263.727,00 0,00 0,00 0,00 9.263.727,00
-
-Total : 9.263.727,00 0,00 0,00 0,00 9.263.727,00
+Subtotal : 9.263.727,00 0,00 0,00 0,00 9.263.727,00 Demais Fontes : 0,00 0,00 0,00 0,00 0,00 Total : 9.263.727,00 0,00 0,00 0,00 9.263.727,00
 
 ## ANEXO II
 
@@ -53,16 +57,16 @@ Programa: 61 - Operações Especiais
 
 Ação: Contribuição para a Formação do Patrimônio do Servidor Público - PASEP
 
-Quantidade 0 0 0 0 0
+Metas Físicas 2004 2005 2006 2007 TOTAL Quantidade 0 0 0 0 0
 
-Despesa Corrente : 124.767,00 0,00 0,00 0,00 124.767,00 Despesa de Capital : 0,00 0,00 0,00 0,00 0,00 Subtotal : 124.767,00 0,00 0,00 0,00 124.767,00
+Dados Financeiros
 
-Total : 124.767,00 0,00 0,00 0,00 124.767,00
+Fonte: Tesouro Natureza da Despesa 2004 2005 2006 2007 TOTAL Despesa Corrente : 124.767,00 0,00 0,00 0,00 124.767,00 Despesa de Capital : 0,00 0,00 0,00 0,00 0,00 Subtotal : 124.767,00 0,00 0,00 0,00 124.767,00 Demais Fontes : 0,00 0,00 0,00 0,00 0,00 Total : 124.767,00 0,00 0,00 0,00 124.767,00
 
 Ação: Transferência de Recursos a Municípios
 
-Quantidade 0 0 0 0 0
+Metas Físicas 2004 2005 2006 2007 TOTAL Quantidade 0 0 0 0 0
 
-Despesa Corrente : 3.087.909,00 0,00 0,00 0,00 3.087.909,00 Despesa de Capital : 0,00 0,00 0,00 0,00 0,00 Subtotal: 3.087.909,00 0,00 0,00 0,00 3.087.909,00
+Dados Financeiros
 
-Total : 3.087.909,00 0,00 0,00 0,00 3.087.909,00
+Fonte: Tesouro Natureza da Despesa 2004 2005 2006 2007 TOTAL Despesa Corrente : 3.087.909,00 0,00 0,00 0,00 3.087.909,00 Despesa de Capital : 0,00 0,00 0,00 0,00 0,00 Subtotal: 3.087.909,00 0,00 0,00 0,00 3.087.909,00 Demais Fontes : 0,00 0,00 0,00 0,00 0,00 Total : 3.087.909,00 0,00 0,00 0,00 3.087.909,00

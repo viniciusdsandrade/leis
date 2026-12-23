@@ -207,11 +207,17 @@ EMENDAS PARLAMENTARES
 
 AUTORIA: Ângela Águida Emenda Nº 01 .
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+CANCELAMENTO SUPLEMENTAÇÃO
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Fundo Estadual de 39.901 20.601 Contingência Saúde FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.301.078
 
 TÍTULO (AÇÃO): Reserva de contingência TÍTULO (AÇÃO): Fortalecimento da Atenção Primária 9999 2179 à Saúde
 
-5.8.99.99 1500 0000 800.000,00 3.3.50.41 1500 0000 800.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 800.000,00 3.3.50.41 1500 0000 800.000,00
 
 TOTAL 800.000,00 TOTAL 800.000,00
 
@@ -221,11 +227,15 @@ Justificativa: Destinar recursos objetivando garantir ações de promoção, pre
 
 AUTORIA: Ângela Águida Emenda Nº 02 .
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Fundo Estadual de 39.901 20.601 Contingência Saúde FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.301.078
 
 TÍTULO (AÇÃO): Reserva de contingência TÍTULO (AÇÃO): Fortalecimento da Atenção Primária 9999 2179 à Saúde
 
-5.8.99.99 1500 0000 2.000.000,00 3.3.50.41 1500 0000 2.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 2.000.000,00 3.3.50.41 1500 0000 2.000.000,00
 
 TOTAL 2.000.000,00 TOTAL 2.000.000,00
 
@@ -235,11 +245,15 @@ Justificativa: Disponibilizar recursos visando a melhoria da oferta dos serviço
 
 AUTORIA: Ângela Águida Emenda Nº 03 .
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Fundo Estadual de 39.901 20.601 Contingência Saúde FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
 
 TÍTULO (AÇÃO): Reserva de contingência TÍTULO (AÇÃO): Assistência Especializada em 9999 2174 Saúde
 
-5.8.99.99 1500 0000 437.335,00 3.3.50.41 1500 0000 437.335,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 437.335,00 3.3.50.41 1500 0000 437.335,00
 
 TOTAL 437.335,00 TOTAL 437.335,00
 
@@ -249,11 +263,15 @@ Justificativa: Disponibilizar recursos visando a manutenção das atividades da 
 
 AUTORIA: Ângela Águida Emenda Nº 04 .
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado de Infra-estrutura 21 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da 39.901 21.101 Contingência Infraestrutura FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 04.451.043
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Construção de Prédios Públicos 3467
 
-5.8.99.99 1500 0000 200.000,00 4.4.90.51 1500 0000 200.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 200.000,00 4.4.90.51 1500 0000 200.000,00
 
 TOTAL 200.000,00 TOTAL 200.000,00
 
@@ -265,11 +283,15 @@ Emenda Parlamentar Individual Impositiva, de acordo com o previsto no § 5º do 
 
 AUTORIA: Ângela Águida Emenda Nº 05 .
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado de Infra-estrutura 21 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da 39.901 21.101 Contingência Infraestrutura FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 15.451.043
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Obras de Infraestrutura Urbanística 3536
 
-5.8.99.99 1500 0000 3.037.335,00 3.3.90.39 1500 0000 3.037.335,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 3.037.335,00 3.3.90.39 1500 0000 3.037.335,00
 
 TOTAL 3.037.335,00 TOTAL 3.037.335,00
 
@@ -279,11 +301,15 @@ Justificativa: Disponibilizar recursos para contribuir com a melhoria da Infraes
 
 AUTORIA: Armando Neto Emenda Nº 06 .
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Fundo Estadual de 39.901 20.601 Contingência Saúde FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
 
 TÍTULO (AÇÃO): Reserva de contingência TÍTULO (AÇÃO): Assistência Farmacêutica e 9999 2251 Insumos Estratégicos
 
-5.8.99.99 1500 0000 1.837.335,00 3.3.40.41 1500 0000 1.837.335,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 1.837.335,00 3.3.40.41 1500 0000 1.837.335,00
 
 TOTAL 1.837.335,00 TOTAL 1.837.335,00
 
@@ -293,11 +319,15 @@ Justificativa: Disponibilizar recursos objetivando a melhoria dos serviços de s
 
 AUTORIA: Armando Neto Emenda Nº 07 .
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Fundo Estadual de 39.901 20.601 Contingência Saúde FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.301.078
 
 TÍTULO (AÇÃO): Reserva de contingência TÍTULO (AÇÃO): Fortalecimento da Atenção Primária 9999 2179 à Saúde
 
-5.8.99.99 1500 0000 400.000,00 3.3.40.41 1500 0000 400.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 400.000,00 3.3.40.41 1500 0000 400.000,00
 
 TOTAL 400.000,00 TOTAL 400.000,00
 
@@ -307,11 +337,15 @@ Justificativa: Disponibilizar recursos objetivando a melhoria dos serviços de s
 
 AUTORIA: Armando Neto Emenda Nº 08 .
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Fundo Estadual de 39.901 20.601 Contingência Saúde FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.305.038
 
 TÍTULO (AÇÃO): Reserva de contingência TÍTULO (AÇÃO): Implementação de Ações das 9999 Vigilâncias Epidemiológica e Ambiental para a 2176 Prevenção e o Controle de Doenças
 
-5.8.99.99 1500 0000 1.000.000,00 3.3.50.41 1500 0000 1.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 1.000.000,00 3.3.50.41 1500 0000 1.000.000,00
 
 TOTAL 1.000.000,00 TOTAL 1.000.000,00
 
@@ -321,11 +355,15 @@ Justificativa: Disponibilizar recursos, objetivando a criação de base epidemio
 
 AUTORIA: Armando Neto Emenda Nº 09 .
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado da Cultura e Turismo 34 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da 39.901 34.101 Contingência Cultura e Turismo - SECULT FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 13.392.031
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Apoio à Produção Cultural 2428
 
-5.8.99.99 1500 0000 2.562.335,00 3.3.40.41 1500 0000 2.562.335,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 2.562.335,00 3.3.40.41 1500 0000 2.562.335,00
 
 TOTAL 2.562.335,00 TOTAL 2.562.335,00
 
@@ -335,11 +373,15 @@ Justificativa: Disponibilizar recursos objetivando a difusão cultural no munic�
 
 PROJETO DE LEI Nº 282/25-25 que “Estima a Receita e fixa a Despesa do Estado de Roraima para o exercício financeiro de 2026”. AUTORIA: Armando Neto Emenda Nº 10 .
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado da Cultura e Turismo 34 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da 39.901 34.101 Contingência Cultura e Turismo - SECULT FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 13.392.031
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Apoio à Produção Cultural 2428
 
-5.8.99.99 1500 0000 675.000,00 3.3.40.41 1500 0000 675.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 675.000,00 3.3.40.41 1500 0000 675.000,00
 
 TOTAL 675.000,00 TOTAL 675.000,00
 
@@ -349,11 +391,15 @@ Justificativa: Disponibilizar recursos objetivando a difusão cultural no munic�
 
 AUTORIA: Aurelina Medeiros Emenda Nº 11 .
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado dos Povos Indígenas 27 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Secretaria de Estado 39.901 27.101 Contingência dos Povos Indígenas FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 20.423.087
 
 TÍTULO (AÇÃO): Reserva de contingência TÍTULO (AÇÃO): Fomento as Atividades Produtivas 9999 2235 Auto Sustentáveis em Terras Indígenas
 
-5.8.99.99 1500 0000 1.362.670,00 3.3.50.41 1500 0000 1.362.670,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 1.362.670,00 3.3.50.41 1500 0000 1.362.670,00
 
 TOTAL 1.362.670,00 TOTAL 1.362.670,00
 
@@ -363,11 +409,15 @@ Justificativa: Disponibilizar recursos buscando contribuir com a sustentabilidad
 
 AUTORIA: Aurelina Medeiros Emenda Nº 12 .
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Fundo Estadual de 39.901 20.601 Contingência Saúde FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
 
 TÍTULO (AÇÃO): Reserva de contingência TÍTULO (AÇÃO): Regulação em Saúde Integrada aos 9999 2435 Serviços do SUS
 
-5.8.99.99 1500 0000 4.362.000,00 3.3.90.39 1500 0000 4.362.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 4.362.000,00 3.3.90.39 1500 0000 4.362.000,00
 
 TOTAL 4.362.000,00 TOTAL 4.362.000,00
 
@@ -377,13 +427,17 @@ Justificativa: Disponibilizar recursos visando contribuir com a oferta dos servi
 
 AUTORIA: Aurelina Medeiros Emenda Nº 13 .
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado da Educação e
 
 Desporto UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Instituto de Desporto, 39.901 17.302 Contingência Juventude e Lazer do Estado de Roraima FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 08.244.030
 
 TÍTULO (AÇÃO): Reserva de contingência TÍTULO (AÇÃO): Gestão da Política para a Juventude 9999 2544 e Desporto
 
-5.8.99.99 1500 0000 750.000,00 3.3.50.41 1500 0000 750.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 750.000,00 3.3.50.41 1500 0000 750.000,00
 
 TOTAL 750.000,00 TOTAL 750.000,00
 
@@ -393,11 +447,15 @@ Justificativa: Disponibilizar recursos objetivando incentivar a prática do espo
 
 AUTORIA: Catarina Guerra Emenda Nº 14 .
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Fundo Estadual de 39.901 20.601 Contingência Saúde FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
 
 TÍTULO (AÇÃO): Reserva de contingência TÍTULO (AÇÃO): Assistência Farmacêutica e 9999 2251 Insumos Estratégicos
 
-5.8.99.99 1500 0000 3.237.335,00 3.3.40.41 1500 0000 3.237.335,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 3.237.335,00 3.3.40.41 1500 0000 3.237.335,00
 
 TOTAL 3.237.335,00 TOTAL 3.237.335,00
 
@@ -407,11 +465,15 @@ Justificativa: Disponibilizar recursos objetivando a melhoria dos serviços de s
 
 AUTORIA: Catarina Guerra Emenda Nº 15 .
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado de Infra-estrutura 21 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da 39.901 21.101 Contingência Infraestrutura FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 15.451.043
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Obras de Infraestrutura Urbanística 3536
 
-5.8.99.99 1500 0000 2.200.000,00 3.3.40.41 1500 0000 2.200.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 2.200.000,00 3.3.40.41 1500 0000 2.200.000,00
 
 TOTAL 2.200.000,00 TOTAL 2.200.000,00
 
@@ -421,11 +483,15 @@ Justificativa: Disponibilizar recursos objetivando a melhor qualidade de vida do
 
 AUTORIA: Catarina Guerra Emenda Nº 16 .
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado da Cultura e Turismo 34 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da 39.901 34.101 Contingência Cultura e Turismo - SECULT FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 13.392.031
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Fomento à Difusão Cultural 2425
 
-5.8.99.99 1500 0000 1.037.335,00 3.3.40.41 1500 0000 1.037.335,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 1.037.335,00 3.3.40.41 1500 0000 1.037.335,00
 
 TOTAL 1.037.335,00 TOTAL 1.037.335,00
 
@@ -435,11 +501,15 @@ Justificativa: Disponibilizar recursos objetivando dar suporte às atividades cu
 
 AUTORIA: Chico Mozart Emenda Nº 17 .
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Fundo Estadual de 39.901 20.601 Contingência Saúde FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.301.078
 
 TÍTULO (AÇÃO): Reserva de contingência TÍTULO (AÇÃO): Fortalecimento da Atenção Primária 9999 2179 à Saúde
 
-5.8.99.99 1500 0000 3.237.335,00 3.3.50.41 1500 0000 3.237.335,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 3.237.335,00 3.3.50.41 1500 0000 3.237.335,00
 
 TOTAL 3.237.335,00 TOTAL 3.237.335,00
 
@@ -448,6 +518,10 @@ META: Destinação de recursos para atender as ações desenvolvidas através do
 Justificativa: Disponibilizar recursos visando oferecer atendimentos integrados por meio de palestras nas áreas de nutrição, musicoterapia e psicologia, voltadas tanto para profissionais da saúde quanto para a comunidade em geral. A iniciativa busca promover o bem-estar físico, emocional e mental, incentivando hábitos saudáveis e o cuidado integral com a saúde, através de Emenda Parlamentar Individual Impositiva de acordo com o previsto no art. 113, § 5º da Constituição do Estado de Roraima.
 
 AUTORIA: Chico Mozart Emenda Nº 18
+
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
 
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado da Educação e
 
@@ -463,11 +537,15 @@ Justificativa: Disponibilizar recursos visando o atendimento de 36 adolescentes 
 
 AUTORIA: Chico Mozart Emenda Nº 19 .
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado de Infra-estrutura 21 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da 39.901 21.101 Contingência Infraestrutura FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 26.782.075
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Manutenção de Estradas Vicinais 2226
 
-5.8.99.99 1500 0000 1.000.000,00 3.3.90.39 1500 0000 1.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 1.000.000,00 3.3.90.39 1500 0000 1.000.000,00
 
 TOTAL 1.000.000,00 TOTAL 1.000.000,00
 
@@ -479,11 +557,15 @@ Emenda Parlamentar Individual Impositiva de acordo com o previsto no art. 113, �
 
 AUTORIA: Chico Mozart Emenda Nº 20 .
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado de Infra-estrutura 21 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da 39.901 21.101 Contingência Infraestrutura FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 26.782.075
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Manutenção de Estradas Vicinais 2226
 
-5.8.99.99 1500 0000 1.017.335,00 3.3.40.41 1500 0000 1.017.335,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 1.017.335,00 3.3.40.41 1500 0000 1.017.335,00
 
 TOTAL 1.017.335,00 TOTAL 1.017.335,00
 
@@ -493,11 +575,15 @@ Justificativa: Disponibilizar recursos objetivando a melhoria da trafegabilidade
 
 AUTORIA: Chico Mozart Emenda Nº 21 .
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado de Infra-estrutura 21 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da 39.901 21.101 Contingência Infraestrutura FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 15.451.043
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Obras de Infraestrutura Urbanística 3536
 
-5.8.99.99 1500 0000 500.000,00 4.4.40.41 1500 0000 500.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 500.000,00 4.4.40.41 1500 0000 500.000,00
 
 TOTAL 500.000,00 TOTAL 500.000,00
 
@@ -506,6 +592,10 @@ META: Construção de uma pista de motocross em São Luís do Anauá
 Justificativa: Disponibilizar recursos visando suprir a carência de infraestrutura esportiva para modalidades sobre rodas no município. Atualmente, a prática ocorre de forma improvisada em vias públicas, gerando riscos de acidentes e poluição sonora em áreas residenciais, através de Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência com finalidade definida de acordo com o previsto no art. 113-A, § 4º, Inciso II da Constituição do Estado de Roraima.
 
 AUTORIA: Coronel Chagas Emenda Nº 22 .
+
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
 
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Fundo Estadual de 39.901 20.601 Contingência Saúde FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.845.079
 
@@ -519,11 +609,15 @@ Justificativa: Disponibilizar recursos visando a melhoria da oferta dos serviço
 
 AUTORIA: Coronel Chagas Emenda Nº 23 .
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Fundo Estadual de 39.901 20.601 Contingência Saúde FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.845.079
 
 TÍTULO (AÇÃO): Reserva de contingência TÍTULO (AÇÃO): Recursos de Emendas 9999 Parlamentares na Modalidade Transferências 2499 Especiais Destinadas a Ações de Saúde
 
-5.8.99.99 1500 0000 1.300.000,00 4.4.40.41 1500 0000 1.300.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 1.300.000,00 4.4.40.41 1500 0000 1.300.000,00
 
 TOTAL 1.300.000,00 TOTAL 1.300.000,00
 
@@ -533,13 +627,17 @@ Justificativa: Disponibilizar recursos visando a melhoria da oferta dos serviço
 
 AUTORIA: Coronel Chagas Emenda Nº 24 .
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado da Fazenda 22 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Operações Especiais 22.102 39.901 Contingência FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 28.845.061
 
 TÍTULO (AÇÃO): Recursos de Transferência
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 2495 Especiais por Emenda Parlamentar
 
-5.8.99.99 1500 0000 1.400.000,00 4.4.40.41 1500 0000 1.400.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 1.400.000,00 4.4.40.41 1500 0000 1.400.000,00
 
 TOTAL 1.400.000,00 TOTAL 1.400.000,00
 
@@ -551,13 +649,17 @@ Emenda Parlamentar Individual Impositiva, com execução na modalidade de transf
 
 AUTORIA: Coronel Chagas Emenda Nº 25 .
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado da Fazenda 22 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Operações Especiais 22.102 39.901 Contingência FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 28.845.061
 
 TÍTULO (AÇÃO): Recursos de Transferência
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 2495 Especiais por Emenda Parlamentar
 
-5.8.99.99 1500 0000 1.400.000,00 4.4.40.41 1500 0000 1.400.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 1.400.000,00 4.4.40.41 1500 0000 1.400.000,00
 
 TOTAL 1.400.000,00 TOTAL 1.400.000,00
 
@@ -569,13 +671,17 @@ Emenda Parlamentar Individual Impositiva, com execução na modalidade de transf
 
 AUTORIA: Coronel Chagas Emenda Nº 26 .
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado da Fazenda 22 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Operações Especiais 22.102 39.901 Contingência FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 28.845.061
 
 TÍTULO (AÇÃO): Recursos de Transferência
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 2495 Especiais por Emenda Parlamentar
 
-5.8.99.99 1500 0000 437.335,00 4.4.40.41 1500 0000 437.335,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 437.335,00 4.4.40.41 1500 0000 437.335,00
 
 TOTAL 437.335,00 TOTAL 437.335,00
 
@@ -587,11 +693,15 @@ Emenda Parlamentar Individual Impositiva, com execução na modalidade de transf
 
 AUTORIA: Dr. Cláudio Cirurgião Emenda Nº 27 .
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado de Infra-estrutura 21 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da 39.901 21.101 Contingência Infraestrutura FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 15.451.043
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Obras de Infraestrutura Urbanística 3536
 
-5.8.99.99 1500 0000 1.000.000,00 4.4.40.41 1500 0000 1.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 1.000.000,00 4.4.40.41 1500 0000 1.000.000,00
 
 TOTAL 1.000.000,00 TOTAL 1.000.000,00
 
@@ -601,11 +711,15 @@ Justificativa: Disponibilizar recursos objetivando criar um espaço público ade
 
 AUTORIA: Dr. Cláudio Cirurgião Emenda Nº 28 .
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado de Infra-estrutura 21 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da 39.901 21.101 Contingência Infraestrutura FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 15.451.043
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Obras de Infraestrutura Urbanística 3536
 
-5.8.99.99 1500 0000 1.000.000,00 4.4.40.41 1500 0000 1.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 1.000.000,00 4.4.40.41 1500 0000 1.000.000,00
 
 TOTAL 1.000.000,00 TOTAL 1.000.000,00
 
@@ -615,11 +729,15 @@ Justificativa: Disponibilizar recursos objetivando melhores condições de lazer
 
 AUTORIA: Dr. Cláudio Cirurgião Emenda Nº 29 .
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado da Cultura e Turismo 34 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da 39.901 34.101 Contingência Cultura e Turismo - SECULT FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 13.392.031
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Apoio à Produção Cultural 2428
 
-5.8.99.99 1500 0000 1.237.335,00 3.3.50.41 1500 0000 1.237.335,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 1.237.335,00 3.3.50.41 1500 0000 1.237.335,00
 
 TOTAL 1.237.335,00 TOTAL 1.237.335,00
 
@@ -629,11 +747,15 @@ Justificativa: Disponibilizar recursos objetivando incentivar e estimular a expr
 
 AUTORIA: Dr. Cláudio Cirurgião Emenda Nº 30 .
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Fundo Estadual de 39.901 20.601 Contingência Saúde FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Construção de Unidades de Saúde 3299
 
-5.8.99.99 1500 0000 500.000,00 4.4.40.41 1500 0000 500.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 500.000,00 4.4.40.41 1500 0000 500.000,00
 
 TOTAL 500.000,00 TOTAL 500.000,00
 
@@ -643,11 +765,15 @@ Justificativa: Disponibilizar recursos objetivando a melhoria da oferta dos serv
 
 AUTORIA: Dr. Cláudio Cirurgião Emenda Nº 31
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Fundo Estadual de 39.901 20.601 Contingência Saúde FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Aparelhamento de Unidades de 3298 Saúde
 
-5.8.99.99 1500 0000 332.000,00 4.4.90.52 1500 0000 332.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 332.000,00 4.4.90.52 1500 0000 332.000,00
 
 TOTAL 332.000,00 TOTAL 332.000,00
 
@@ -657,11 +783,15 @@ Justificativa: Assegurar a qualidade das informações registradas e garantir a 
 
 AUTORIA: Dr. Cláudio Cirurgião Emenda Nº 32
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Fundo Estadual de 39.901 20.601 Contingência Saúde FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Construção de Unidades de Saúde 3299
 
-5.8.99.99 1500 0000 500.000,00 4.4.40.41 1500 0000 500.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 500.000,00 4.4.40.41 1500 0000 500.000,00
 
 TOTAL 500.000,00 TOTAL 500.000,00
 
@@ -671,11 +801,15 @@ Justificativa: Disponibilizar recursos objetivando assegurar atendimento especia
 
 AUTORIA: Dr. Cláudio Cirurgião Emenda Nº 33 .
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Fundo Estadual de 39.901 20.601 Contingência Saúde FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Reforma de Unidades de Saúde 2370
 
-5.8.99.99 1500 0000 550.000,00 3.3.90.39 1500 0000 550.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 550.000,00 3.3.90.39 1500 0000 550.000,00
 
 TOTAL 550.000,00 TOTAL 550.000,00
 
@@ -685,11 +819,15 @@ Justificativa: Disponibilizar recursos buscando melhorar a infraestrutura hospit
 
 AUTORIA: Dr. Cláudio Cirurgião Emenda Nº 34 .
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Fundo Estadual de 39.901 20.601 Contingência Saúde FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.301.078
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Fortalecimento da Atenção Primária 2179 à Saúde
 
-5.8.99.99 1500 0000 700.000,00 3.3.40.41 1500 0000 700.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 700.000,00 3.3.40.41 1500 0000 700.000,00
 
 TOTAL 700.000,00 TOTAL 700.000,00
 
@@ -699,11 +837,15 @@ Justificativa: Disponibilizar recursos buscando fortalecer ações de informaç�
 
 AUTORIA: Dr. Cláudio Cirurgião Emenda Nº 35 .
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Fundo Estadual de 39.901 20.601 Contingência Saúde FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Assistência Farmacêutica e 2251 Insumos Estratégicos
 
-5.8.99.99 1500 0000 655.335,00 3.3.40.41 1500 0000 655.335,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 655.335,00 3.3.40.41 1500 0000 655.335,00
 
 TOTAL 655.335,00 TOTAL 655.335,00
 
@@ -713,11 +855,15 @@ Justificativa: Disponibilizar recursos buscando promover saúde, prevenção de 
 
 AUTORIA: Dr. Meton Emenda Nº 36 .
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Fundo Estadual de 39.901 20.601 Contingência Saúde FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Assistência Especializada em 2174 Saúde
 
-5.8.99.99 1500 0000 3.237.335,00 3.3.50.41 1500 0000 3.237.335,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 3.237.335,00 3.3.50.41 1500 0000 3.237.335,00
 
 TOTAL 3.237.335,00 TOTAL 3.237.335,00
 
@@ -727,11 +873,15 @@ Justificativa: Destinar recursos objetivando apoiar e desenvolver ações de pro
 
 AUTORIA: Dr. Meton Emenda Nº 37 .
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado de Infra-estrutura 21 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da 39.901 21.101 Contingência Infraestrutura FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 17.512.049
 
 TÍTULO (AÇÃO): Reserva de contingência TÍTULO (AÇÃO): Execução e Gestão de Projetos de 9999 3452 Infraestrutura em Saneamento Básico
 
-5.8.99.99 1500 0000 3.237.335,00 4.4.90.51 1500 0000 3.237.335,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 3.237.335,00 4.4.90.51 1500 0000 3.237.335,00
 
 TOTAL 3.237.335,00 TOTAL 3.237.335,00
 
@@ -741,11 +891,15 @@ Justificativa: Disponibilizar recursos objetivando contribuir para o correto dir
 
 AUTORIA: Eder Lourinho Emenda Nº 38 .
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Fundo Estadual de 39.901 20.601 Contingência Saúde FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Construção de Unidades de Saúde 3299
 
-5.8.99.99 1500 0000 1.200.000,00 4.4.40.41 1500 0000 1.200.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 1.200.000,00 4.4.40.41 1500 0000 1.200.000,00
 
 TOTAL 1.200.000,00 TOTAL 1.200.000,00
 
@@ -755,11 +909,15 @@ Justificativa: Disponibilizar recursos objetivando oferecer melhor infraestrutur
 
 AUTORIA: Eder Lourinho Emenda Nº 39 .
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Fundo Estadual de 39.901 20.601 Contingência Saúde FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
 
 TÍTULO (AÇÃO): Reserva de contingência TÍTULO (AÇÃO): Assistência Especializada em 9999 2174 Saúde
 
-5.8.99.99 1500 0000 700.000,00 3.3.90.39 1500 0000 700.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 700.000,00 3.3.90.39 1500 0000 700.000,00
 
 TOTAL 700.000,00 TOTAL 700.000,00
 
@@ -769,11 +927,15 @@ Justificativa: Destina recursos para o custeio de serviços ambulatoriais especi
 
 AUTORIA: Eder Lourinho Emenda Nº 40 .
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Fundo Estadual de 39.901 20.601 Contingência Saúde FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.301.078
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Fortalecimento da Atenção Primária 2179 à Saúde
 
-5.8.99.99 1500 0000 1.337.335,00 3.3.90.39 1500 0000 1.337.335,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 1.337.335,00 3.3.90.39 1500 0000 1.337.335,00
 
 TOTAL 1.337.335,00 TOTAL 1.337.335,00
 
@@ -783,11 +945,15 @@ Justificativa: Destinar recursos objetivando garantir ações de ampliação e q
 
 AUTORIA: Eder Lourinho Emenda Nº 41 .
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado de Infra-estrutura 21 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da 39.901 21.101 Contingência Infraestrutura FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 15.451.043
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Obras de Infraestrutura Urbanística 3536
 
-5.8.99.99 1500 0000 1.000.000,00 4.4.40.41 1500 0000 1.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 1.000.000,00 4.4.40.41 1500 0000 1.000.000,00
 
 TOTAL 1.000.000,00 TOTAL 1.000.000,00
 
@@ -797,11 +963,15 @@ Justificativa: Destinar recursos objetivando viabilizar a construção de uma qu
 
 AUTORIA: Eder Lourinho Emenda Nº 42 .
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado da Cultura e Turismo 34 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da 39.901 34.101 Contingência Cultura e Turismo - SECULT FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 13.392.031
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Apoio à Produção Cultural 2428
 
-5.8.99.99 1500 0000 2.237.335,00 3.3.90.39 1500 0000 2.237.335,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 2.237.335,00 3.3.90.39 1500 0000 2.237.335,00
 
 TOTAL 2.237.335,00 TOTAL 2.237.335,00
 
@@ -811,11 +981,15 @@ Justificativa: Disponibilizar recursos objetivando a difusão cultural no Estado
 
 AUTORIA: Gabriel Picanço Emenda Nº 43 .
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Fundo Estadual de 39.901 20.601 Contingência Saúde FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.122.010
 
 TÍTULO (AÇÃO): Reserva de contingência TÍTULO (AÇÃO): Manutenção de Serviços 9999 4317 Administrativos Gerais da SESAU
 
-5.8.99.99 1500 0000 3.237.335,00 3.3.90.92 1500 0000 3.237.335,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 3.237.335,00 3.3.90.92 1500 0000 3.237.335,00
 
 TOTAL 3.237.335,00 TOTAL 3.237.335,00
 
@@ -825,11 +999,15 @@ Justificativa: Suplementar recursos visando atender despesa de reconhecimento de
 
 AUTORIA: Gabriel Picanço Emenda Nº 44 .
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado de Infra-estrutura 21 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da 39.901 21.101 Contingência Infraestrutura FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 15.451.043
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Obras de Infraestrutura Urbanística 3536
 
-5.8.99.99 1500 0000 867.000,00 3.3.40.41 1500 0000 867.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 867.000,00 3.3.40.41 1500 0000 867.000,00
 
 TOTAL 867.000,00 TOTAL 867.000,00
 
@@ -839,11 +1017,15 @@ Justificativa: Disponibilizar recursos objetivando a melhoria da trafegabilidade
 
 AUTORIA: Gabriel Picanço Emenda Nº 45 .
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado de Infra-estrutura 21 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da 39.901 21.101 Contingência Infraestrutura FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 26.782.075
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Manutenção de Estradas Vicinais 2226
 
-5.8.99.99 1500 0000 2.070.335,00 3.3.90.39 1500 0000 2.070.335,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 2.070.335,00 3.3.90.39 1500 0000 2.070.335,00
 
 TOTAL 2.070.335,00 TOTAL 2.070.335,00
 
@@ -853,11 +1035,15 @@ Justificativa: Disponibilizar recursos objetivando a melhoria da trafegabilidade
 
 AUTORIA: Gabriel Picanço Emenda Nº 46 .
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado de Infra-estrutura 21 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da 39.901 21.101 Contingência Infraestrutura FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 26.782.075
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Manutenção de Estradas Vicinais 2226
 
-5.8.99.99 1500 0000 300.000,00 3.3.40.41 1500 0000 300.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 300.000,00 3.3.40.41 1500 0000 300.000,00
 
 TOTAL 300.000,00 TOTAL 300.000,00
 
@@ -869,11 +1055,15 @@ Emenda Parlamentar Individual Impositiva, com execução na modalidade de transf
 
 AUTORIA: Idazio da Perfil Emenda Nº 47
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Fundo Estadual de 39.901 20.601 Contingência Saúde FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.301.078
 
 TÍTULO (AÇÃO): Reserva de contingência TÍTULO (AÇÃO): Fortalecimento da Atenção Primária 9999 2179 à Saúde
 
-5.8.99.99 1500 0000 957.602,00 3.3.50.41 1500 0000 957.602,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 957.602,00 3.3.50.41 1500 0000 957.602,00
 
 TOTAL 957.602,00 TOTAL 957.602,00
 
@@ -883,11 +1073,15 @@ Justificativa: Disponibilizar recursos objetivando a melhoria da oferta dos serv
 
 AUTORIA: Idazio da Perfil Emenda Nº 48
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Fundo Estadual de 39.901 20.601 Contingência Saúde FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.301.078
 
 TÍTULO (AÇÃO): Reserva de contingência TÍTULO (AÇÃO): Fortalecimento da Atenção Primária 9999 2179 à Saúde
 
-5.8.99.99 1500 0000 487.000,00 3.3.50.41 1500 0000 487.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 487.000,00 3.3.50.41 1500 0000 487.000,00
 
 TOTAL 487.000,00 TOTAL 487.000,00
 
@@ -897,11 +1091,15 @@ Justificativa: Disponibilizar recursos visando contribuir com a oferta dos servi
 
 AUTORIA: Idazio da Perfil Emenda Nº 49
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Fundo Estadual de 39.901 20.601 Contingência Saúde FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
 
 TÍTULO (AÇÃO): Reserva de contingência TÍTULO (AÇÃO): Assistência Especializada em 9999 2174 Saúde
 
-5.8.99.99 1500 0000 439.656,00 3.3.90.92 1500 0000 439.656,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 439.656,00 3.3.90.92 1500 0000 439.656,00
 
 TOTAL 439.656,00 TOTAL 439.656,00
 
@@ -911,11 +1109,15 @@ Justificativa: Disponibilizar recursos visando contribuir com a oferta dos servi
 
 AUTORIA: Idazio da Perfil Emenda Nº 50
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Fundo Estadual de 39.901 20.601 Contingência Saúde FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Assistência Especializada em 2174 Saúde
 
-5.8.99.99 1500 0000 1.353.077,00 3.3.90.92 1500 0000 1.353.077,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 1.353.077,00 3.3.90.92 1500 0000 1.353.077,00
 
 TOTAL 1.353.077,00 TOTAL 1.353.077,00
 
@@ -925,11 +1127,13 @@ Justificativa: Disponibilizar recursos visando contribuir com a oferta dos servi
 
 AUTORIA: Idazio da Perfil Emenda Nº 51
 
-ÓRGÃO: Reserva de Contingência ÓRGÃO: Secretaria de Estado da Educação e 39 17 Desporto UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da 39.901 17.101 Contingência Educação e Desporto FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 12.368.080
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: Reserva de Contingência ÓRGÃO: Secretaria de Estado da Educação e 39 17 Desporto UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da 39.901 17.101 Contingência Educação e Desporto FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 12.368.080
 
 TÍTULO (AÇÃO): Reserva de contingência TÍTULO (AÇÃO): Fortalecimento da Alimentação 9999 2534 Escolar da Educação Básica
 
-5.8.99.99 1500 0000 970.000,00 3.3.40.41 1500 0000 970.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 970.000,00 3.3.40.41 1500 0000 970.000,00
 
 TOTAL 970.000,00 TOTAL 970.000,00
 
@@ -939,11 +1143,13 @@ Justificativa: Disponibilizar recurso para garantir ao educando a oferta de mere
 
 AUTORIA: Idazio da Perfil Emenda Nº 52
 
-ÓRGÃO: Reserva de Contingência ÓRGÃO: Secretaria de Estado da Educação e 39 17 Desporto UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da 39.901 17.101 Contingência Educação e Desporto FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 12.368.080
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: Reserva de Contingência ÓRGÃO: Secretaria de Estado da Educação e 39 17 Desporto UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da 39.901 17.101 Contingência Educação e Desporto FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 12.368.080
 
 TÍTULO (AÇÃO): Reserva de contingência TÍTULO (AÇÃO): Fortalecimento da Alimentação 9999 2534 Escolar da Educação Básica
 
-5.8.99.99 1500 0000 1.300.000,00 3.3.40.41 1500 0000 1.300.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 1.300.000,00 3.3.40.41 1500 0000 1.300.000,00
 
 TOTAL 1.300.000,00 TOTAL 1.300.000,00
 
@@ -953,11 +1159,13 @@ Justificativa: Disponibilizar recurso para garantir ao educando a oferta de mere
 
 AUTORIA: Idazio da Perfil Emenda Nº 53
 
-ÓRGÃO: Reserva de Contingência ÓRGÃO: Secretaria de Estado da Educação e 39 17 Desporto UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Instituto de Desporto, 39.901 17.302 Contingência Juventude e Lazer do Estado de Roraima FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 08.244.030
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: Reserva de Contingência ÓRGÃO: Secretaria de Estado da Educação e 39 17 Desporto UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Instituto de Desporto, 39.901 17.302 Contingência Juventude e Lazer do Estado de Roraima FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 08.244.030
 
 TÍTULO (AÇÃO): Reserva de contingência TÍTULO (AÇÃO): Gestão da Política para a Juventude 9999 2544 e Desporto
 
-5.8.99.99 1500 0000 967.335,00 3.3.50.41 1500 0000 967.335,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 967.335,00 3.3.50.41 1500 0000 967.335,00
 
 TOTAL 967.335,00 TOTAL 967.335,00
 
@@ -967,13 +1175,17 @@ Justificativa: Disponibilizar recursos objetivando promover as atividades da Ass
 
 AUTORIA: Isamar Júnior Emenda Nº 54 .
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado da Fazenda 22 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Operações Especiais 22.102 39.901 Contingência FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 28.845.061
 
 TÍTULO (AÇÃO): Recursos de Transferência
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 2495 Especiais por Emenda Parlamentar
 
-5.8.99.99 1500 0000 350.000,00 4.4.40.41 1500 0000 350.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 350.000,00 4.4.40.41 1500 0000 350.000,00
 
 TOTAL 350.000,00 TOTAL 350.000,00
 
@@ -983,13 +1195,17 @@ Justificativa: Aquisição de um veículo para atender a logística de transport
 
 AUTORIA: Isamar Júnior Emenda Nº 55 .
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado da Fazenda 22 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Operações Especiais 22.102 39.901 Contingência FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 28.845.061
 
 TÍTULO (AÇÃO): Recursos de Transferência
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 2495 Especiais por Emenda Parlamentar
 
-5.8.99.99 1500 0000 537.335,00 4.4.40.41 1500 0000 537.335,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 537.335,00 4.4.40.41 1500 0000 537.335,00
 
 TOTAL 537.335,00 TOTAL 537.335,00
 
@@ -999,13 +1215,17 @@ Justificativa: Disponibilizar recursos visando contribuir com a Gestão da Polí
 
 AUTORIA: Isamar Júnior Emenda Nº 56 .
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado da Fazenda 22 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Operações Especiais 22.102 39.901 Contingência FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 28.845.061
 
 TÍTULO (AÇÃO): Recursos de Transferência
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 2495 Especiais por Emenda Parlamentar
 
-5.8.99.99 1500 0000 650.000,00 4.4.40.41 1500 0000 650.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 650.000,00 4.4.40.41 1500 0000 650.000,00
 
 TOTAL 650.000,00 TOTAL 650.000,00
 
@@ -1015,13 +1235,17 @@ Justificativa: Disponibilizar recursos visando atender a alta demanda dos produt
 
 AUTORIA: Isamar Júnior Emenda Nº 57 .
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado da Fazenda 22 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Operações Especiais 22.102 39.901 Contingência FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 28.845.061
 
 TÍTULO (AÇÃO): Recursos de Transferência
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 2495 Especiais por Emenda Parlamentar
 
-5.8.99.99 1500 0000 700.000,00 4.4.40.41 1500 0000 700.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 700.000,00 4.4.40.41 1500 0000 700.000,00
 
 TOTAL 700.000,00 TOTAL 700.000,00
 
@@ -1031,13 +1255,17 @@ Justificativa: Disponibilizar recursos visando atender a alta demanda dos produt
 
 AUTORIA: Isamar Júnior Emenda Nº 58 .
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado da Fazenda 22 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Operações Especiais 22.102 39.901 Contingência FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 28.845.061
 
 TÍTULO (AÇÃO): Recursos de Transferência
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 2495 Especiais por Emenda Parlamentar
 
-5.8.99.99 1500 0000 650.000,00 4.4.40.41 1500 0000 650.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 650.000,00 4.4.40.41 1500 0000 650.000,00
 
 TOTAL 650.000,00 TOTAL 650.000,00
 
@@ -1047,11 +1275,15 @@ Justificativa: Disponibilizar recursos visando atender a alta demanda dos produt
 
 AUTORIA: Isamar Júnior Emenda Nº 59 .
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado da Segurança Pública 19 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Polícia Militar do Estado 39.901 19.103 Contingência de Roraima FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 06.122.010
 
 TÍTULO (AÇÃO): Reserva de contingência TÍTULO (AÇÃO): Manutenção e Conservação de Bens 9999 4116 Imóveis da PMRR
 
-5.8.99.99 1500 0000 350.000,00 3.3.90.39 1500 0000 350.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 350.000,00 3.3.90.39 1500 0000 350.000,00
 
 TOTAL 350.000,00 TOTAL 350.000,00
 
@@ -1061,11 +1293,15 @@ Justificativa: Suplementação de recursos destinada à manutenção do destacam
 
 AUTORIA: Isamar Júnior Emenda Nº 60 .
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Fundo Estadual de 39.901 20.601 Contingência Saúde FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.845.079
 
 TÍTULO (AÇÃO): Reserva de contingência TÍTULO (AÇÃO): Recursos de Emendas 9999 Parlamentares na Modalidade Transferências 2499 Especiais Destinadas a Ações de Saúde
 
-5.8.99.99 1500 0000 2.737.335,00 4.4.40.41 1500 0000 2.737.335,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 2.737.335,00 4.4.40.41 1500 0000 2.737.335,00
 
 TOTAL 2.737.335,00 TOTAL 2.737.335,00
 
@@ -1077,11 +1313,15 @@ Emenda Parlamentar Individual Impositiva, com execução na modalidade de transf
 
 AUTORIA: Isamar Júnior Emenda Nº 61 .
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Fundo Estadual de 39.901 20.601 Contingência Saúde FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.845.079
 
 TÍTULO (AÇÃO): Reserva de contingência TÍTULO (AÇÃO): Recursos de Emendas 9999 Parlamentares na Modalidade Transferências 2499 Especiais Destinadas a Ações de Saúde
 
-5.8.99.99 1500 0000 500.000,00 4.4.40.41 1500 0000 500.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 500.000,00 4.4.40.41 1500 0000 500.000,00
 
 TOTAL 500.000,00 TOTAL 500.000,00
 
@@ -1091,11 +1331,15 @@ Justificativa: Disponibilizar recursos visando a melhoria da oferta dos serviço
 
 AUTORIA: Joilma Teodora Emenda Nº 62 .
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Fundo Estadual de 39.901 20.601 Contingência Saúde FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
 
 TÍTULO (AÇÃO): Reserva de contingência TÍTULO (AÇÃO): Assistência Farmacêutica e 9999 2251 Insumos Estratégicos
 
-5.8.99.99 1500 0000 1.000.000,00 3.3.40.41 1500 0000 1.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 1.000.000,00 3.3.40.41 1500 0000 1.000.000,00
 
 TOTAL 1.000.000,00 TOTAL 1.000.000,00
 
@@ -1105,11 +1349,15 @@ Justificativa: Disponibilizar recursos objetivando a melhoria dos serviços de s
 
 AUTORIA: Joilma Teodora Emenda Nº 63 .
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Fundo Estadual de 39.901 20.601 Contingência Saúde FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
 
 TÍTULO (AÇÃO): Reserva de contingência TÍTULO (AÇÃO): Assistência Farmacêutica e 9999 2251 Insumos Estratégicos
 
-5.8.99.99 1500 0000 737.335,00 3.3.40.41 1500 0000 737.335,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 737.335,00 3.3.40.41 1500 0000 737.335,00
 
 TOTAL 737.335,00 TOTAL 737.335,00
 
@@ -1119,11 +1367,15 @@ Justificativa: Disponibilizar recursos objetivando a melhoria dos serviços de s
 
 AUTORIA: Joilma Teodora Emenda Nº 64 .
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Fundo Estadual de 39.901 20.601 Contingência Saúde FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
 
 TÍTULO (AÇÃO): Reserva de contingência TÍTULO (AÇÃO): Assistência Farmacêutica e 9999 2251 Insumos Estratégicos
 
-5.8.99.99 1500 0000 1.100.000,00 3.3.40.41 1500 0000 1.100.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 1.100.000,00 3.3.40.41 1500 0000 1.100.000,00
 
 TOTAL 1.100.000,00 TOTAL 1.100.000,00
 
@@ -1133,11 +1385,15 @@ Justificativa: Disponibilizar recursos objetivando a melhoria dos serviços de s
 
 AUTORIA: Joilma Teodora Emenda Nº 65 .
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Fundo Estadual de 39.901 20.601 Contingência Saúde FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Construção de Unidades de Saúde 3299
 
-5.8.99.99 1500 0000 400.000,00 4.4.40.41 1500 0000 400.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 400.000,00 4.4.40.41 1500 0000 400.000,00
 
 TOTAL 400.000,00 TOTAL 400.000,00
 
@@ -1147,11 +1403,15 @@ Justificativa: Disponibilizar recursos objetivando a melhoria dos serviços de s
 
 AUTORIA: Joilma Teodora Emenda Nº 66
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado de Infra-estrutura 21 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da 39.901 21.101 Contingência Infraestrutura FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 04.451.043
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Construção de Prédios Públicos 3467
 
-5.8.99.99 1500 0000 400.000,00 4.4.40.41 1500 0000 400.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 400.000,00 4.4.40.41 1500 0000 400.000,00
 
 TOTAL 400.000,00 TOTAL 400.000,00
 
@@ -1161,11 +1421,15 @@ Justificativa: Suplementar recursos, objetivando disponibilizar espaços físico
 
 AUTORIA: Joilma Teodora Emenda Nº 67 .
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado de Infra-estrutura 21 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da 39.901 21.101 Contingência Infraestrutura FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 26.782.075
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Manutenção de Estradas Vicinais 2226
 
-5.8.99.99 1500 0000 1.000.000,00 3.3.40.41 1500 0000 1.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 1.000.000,00 3.3.40.41 1500 0000 1.000.000,00
 
 TOTAL 1.000.000,00 TOTAL 1.000.000,00
 
@@ -1175,11 +1439,15 @@ Justificativa: Disponibilizar recursos objetivando a melhoria da trafegabilidade
 
 AUTORIA: Joilma Teodora Emenda Nº 68 .
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado de Infra-estrutura 21 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da 39.901 21.101 Contingência Infraestrutura FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 26.782.075
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Manutenção de Estradas Vicinais 2226
 
-5.8.99.99 1500 0000 1.837.335,00 3.3.90.39 1500 0000 1.837.335,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 1.837.335,00 3.3.90.39 1500 0000 1.837.335,00
 
 TOTAL 1.837.335,00 TOTAL 1.837.335,00
 
@@ -1191,11 +1459,15 @@ Emenda Parlamentar Individual Impositiva de acordo com o previsto no art. 113, �
 
 AUTORIA: Jorge Everton Emenda Nº 69 .
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Fundo Estadual de 39.901 20.601 Contingência Saúde FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
 
 TÍTULO (AÇÃO): Reserva de contingência TÍTULO (AÇÃO): Assistência Especializada em 9999 2174 Saúde
 
-5.8.99.99 1500 0000 3.237.335,00 3.3.50.41 1500 0000 3.237.335,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 3.237.335,00 3.3.50.41 1500 0000 3.237.335,00
 
 TOTAL 3.237.335,00 TOTAL 3.237.335,00
 
@@ -1205,11 +1477,15 @@ Justificativa: Disponibilizar recursos visando contribuir com a oferta dos servi
 
 AUTORIA: Jorge Everton Emenda Nº 70 .
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado de Infra-estrutura 21 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da 39.901 21.101 Contingência Infraestrutura FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 26.782.075
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Manutenção de Estradas Vicinais 2226
 
-5.8.99.99 1500 0000 3.237.335,00 3.3.40.41 1500 0000 3.237.335,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 3.237.335,00 3.3.40.41 1500 0000 3.237.335,00
 
 TOTAL 3.237.335,00 TOTAL 3.237.335,00
 
@@ -1219,11 +1495,15 @@ Justificativa: Disponibilizar recursos objetivando a melhoria da trafegabilidade
 
 AUTORIA: Lucas Souza Emenda Nº 71 .
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Fundo Estadual de 39.901 20.601 Contingência Saúde FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
 
 TÍTULO (AÇÃO): Reserva de contingência TÍTULO (AÇÃO): Assistência Especializada em 9999 2174 Saúde
 
-5.8.99.99 1500 0000 1.618.667,50 3.3.90.39 1500 0000 1.618.667,50
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 1.618.667,50 3.3.90.39 1500 0000 1.618.667,50
 
 TOTAL 1.618.667,50 TOTAL 1.618.667,50
 
@@ -1233,11 +1513,15 @@ Justificativa: Disponibilizar recursos visando contribuir com a oferta dos servi
 
 AUTORIA: Lucas Souza Emenda Nº 72 .
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Fundo Estadual de 39.901 20.601 Contingência Saúde FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
 
 TÍTULO (AÇÃO): Reserva de contingência TÍTULO (AÇÃO): Assistência Especializada em 9999 2174 Saúde
 
-5.8.99.99 1500 0000 1.618.667,50 3.3.90.39 1500 0000 1.618.667,50
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 1.618.667,50 3.3.90.39 1500 0000 1.618.667,50
 
 TOTAL 1.618.667,50 TOTAL 1.618.667,50
 
@@ -1247,13 +1531,17 @@ Justificativa: Disponibilizar recursos visando contribuir com a oferta dos servi
 
 AUTORIA: Lucas Souza Emenda Nº 73 .
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado da Educação e
 
 Desporto UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da 39.901 17.101 Contingência Educação e Desporto FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 12.368.080
 
 TÍTULO (AÇÃO): Reserva de contingência TÍTULO (AÇÃO): Manutenção de Serviços de 9999 2536 Transporte Escolar da Educação Básica
 
-5.8.99.99 1500 0000 3.237.335,00 3.3.90.92 1500 0000 3.237.335,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 3.237.335,00 3.3.90.92 1500 0000 3.237.335,00
 
 TOTAL 3.237.335,00 TOTAL 3.237.335,00
 
@@ -1262,6 +1550,10 @@ META: Atender despesa de reconhecimento de dívidas de contratação de pessoa j
 Justificativa: Disponibilizar recursos visando contribuir com a oferta dos serviços de educação prestados à população do Estado de Roraima, com execução através de Emenda Parlamentar Individual Impositiva, de acordo com o previsto no art. 113, § 5º da Constituição do Estado de Roraima.
 
 AUTORIA: Marcelo Cabral Emenda Nº 74
+
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
 
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Fundo Estadual de 39.901 20.601 Contingência Saúde FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.845.079
 
@@ -1275,6 +1567,10 @@ Justificativa: Disponibilizar recursos visando a melhoria da oferta dos serviço
 
 AUTORIA: Marcelo Cabral Emenda Nº 75
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Fundo Estadual de 39.901 20.601 Contingência Saúde FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.845.079
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Recursos de Emendas Parlamentares na Modalidade Transferências 2499 Especiais Destinadas a Ações de Saúde NATUREZA DA FONTE CD. ACOMP. VALOR (R$) DESPESA NATUREZA DA 5.8.99.99 1500 0000 533.000,00 FONTE CD. ACOMP. VALOR (R$) DESPESA 4.4.40.41 1500 0000 533.000,00
@@ -1286,6 +1582,10 @@ META: Aquisição de equipamentos médico-hospitalares para atender as unidades 
 Justificativa: Disponibilizar recursos visando a melhoria da oferta dos serviços de saúde prestados à população do município de Caroebe, através de recursos orçamentários de Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência especial, de acordo com o previsto no art. 113-A, inciso I c/c §6º, da Constituição Estadual do Estado de Roraima.
 
 AUTORIA: Marcelo Cabral Emenda Nº 76
+
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
 
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Fundo Estadual de 39.901 20.601 Contingência Saúde FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.845.079
 
@@ -1299,6 +1599,10 @@ Justificativa: Disponibilizar recursos visando a melhoria da oferta dos serviço
 
 AUTORIA: Marcelo Cabral Emenda Nº 77
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Fundo Estadual de 39.901 20.601 Contingência Saúde FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.845.079
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Recursos de Emendas Parlamentares na Modalidade Transferências 2499 Especiais Destinadas a Ações de Saúde NATUREZA DA FONTE CD. ACOMP. VALOR (R$) DESPESA NATUREZA DA 5.8.99.99 1500 0000 2.000.000,00 FONTE CD. ACOMP. VALOR (R$) DESPESA 4.4.40.41 1500 0000 2.000.000,00
@@ -1311,13 +1615,17 @@ Justificativa: Disponibilizar recursos visando a melhoria da oferta dos serviço
 
 AUTORIA: Marcelo Cabral Emenda Nº 78
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado da Fazenda 22 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Operações Especiais 22.102 39.901 Contingência FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 28.845.061
 
 TÍTULO (AÇÃO): Recursos de Transferência
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 2495 Especiais por Emenda Parlamentar
 
-5.8.99.99 1500 0000 150.000,00 3.3.40.41 1500 0000 150.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 150.000,00 3.3.40.41 1500 0000 150.000,00
 
 TOTAL 150.000,00 TOTAL 150.000,00
 
@@ -1327,13 +1635,17 @@ Justificativa: Disponibilizar recursos visando a promoção do bem-estar de gest
 
 AUTORIA: Marcelo Cabral Emenda Nº 79
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado da Fazenda 22 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Operações Especiais 22.102 39.901 Contingência FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 28.845.061
 
 TÍTULO (AÇÃO): Recursos de Transferência
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 2495 Especiais por Emenda Parlamentar
 
-5.8.99.99 1500 0000 700.000,00 3.3.40.41 1500 0000 700.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 700.000,00 3.3.40.41 1500 0000 700.000,00
 
 TOTAL 700.000,00 TOTAL 700.000,00
 
@@ -1343,13 +1655,17 @@ Justificativa: Disponibilizar recursos objetivando fomentar o evento de Rodeio, 
 
 AUTORIA: Marcelo Cabral Emenda Nº 80
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado da Fazenda 22 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Operações Especiais 22.102 39.901 Contingência FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 28.845.061
 
 TÍTULO (AÇÃO): Recursos de Transferência
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 2495 Especiais por Emenda Parlamentar
 
-5.8.99.99 1500 0000 300.000,00 3.3.40.41 1500 0000 300.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 300.000,00 3.3.40.41 1500 0000 300.000,00
 
 TOTAL 300.000,00 TOTAL 300.000,00
 
@@ -1359,13 +1675,17 @@ Justificativa: Disponibilizar recursos objetivando a melhor qualidade de vida do
 
 AUTORIA: Marcelo Cabral Emenda Nº 81
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado da Fazenda 22 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Operações Especiais 22.102 39.901 Contingência FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 28.845.061
 
 TÍTULO (AÇÃO): Recursos de Transferência
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 2495 Especiais por Emenda Parlamentar
 
-5.8.99.99 1500 0000 200.000,00 3.3.40.41 1500 0000 200.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 200.000,00 3.3.40.41 1500 0000 200.000,00
 
 TOTAL 200.000,00 TOTAL 200.000,00
 
@@ -1375,13 +1695,17 @@ Justificativa: Disponibilizar recursos para atender despesas administrativas da 
 
 AUTORIA: Marcelo Cabral Emenda Nº 82
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado da Fazenda 22 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Operações Especiais 22.102 39.901 Contingência FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 28.845.061
 
 TÍTULO (AÇÃO): Recursos de Transferência
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 2495 Especiais por Emenda Parlamentar
 
-5.8.99.99 1500 0000 191.670,00 3.3.40.41 1500 0000 191.670,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 191.670,00 3.3.40.41 1500 0000 191.670,00
 
 TOTAL 191.670,00 TOTAL 191.670,00
 
@@ -1391,13 +1715,17 @@ Justificativa: Disponibilizar recursos visando a melhoria da oferta dos serviço
 
 AUTORIA: Marcelo Cabral Emenda Nº 83
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado da Fazenda 22 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Operações Especiais 22.102 39.901 Contingência FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 28.845.061
 
 TÍTULO (AÇÃO): Recursos de Transferência
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 2495 Especiais por Emenda Parlamentar
 
-5.8.99.99 1500 0000 400.000,00 4.4.40.41 1500 0000 400.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 400.000,00 4.4.40.41 1500 0000 400.000,00
 
 TOTAL 400.000,00 TOTAL 400.000,00
 
@@ -1407,11 +1735,15 @@ Justificativa: Disponibilizar recursos objetivando a melhoria da trafegabilidade
 
 AUTORIA: Marcinho Belota Emenda Nº 84 .
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Fundo Estadual de 39.901 20.601 Contingência Saúde FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.845.079
 
 TÍTULO (AÇÃO): Reserva de contingência TÍTULO (AÇÃO): Recursos de Emendas 9999 Parlamentares na Modalidade Transferências 2499 Especiais Destinadas a Ações de Saúde
 
-5.8.99.99 1500 0000 4.800.000,00 4.4.40.41 1500 0000 4.800.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 4.800.000,00 4.4.40.41 1500 0000 4.800.000,00
 
 TOTAL 4.800.000,00 TOTAL 4.800.000,00
 
@@ -1421,11 +1753,15 @@ Justificativa: Suplementar recursos, visando a melhoria da oferta dos serviços 
 
 AUTORIA: Marcinho Belota Emenda Nº 85 .
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Fundo Estadual de 39.901 20.601 Contingência Saúde FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.845.079
 
 TÍTULO (AÇÃO): Reserva de contingência TÍTULO (AÇÃO): Recursos de Emendas 9999 Parlamentares na Modalidade Transferências 2499 Especiais Destinadas a Ações de Saúde
 
-5.8.99.99 1500 0000 1.674.670,00 3.3.40.41 1500 0000 1.674.670,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 1.674.670,00 3.3.40.41 1500 0000 1.674.670,00
 
 TOTAL 1.674.670,00 TOTAL 1.674.670,00
 
@@ -1435,11 +1771,15 @@ Justificativa: Suplementar recursos, visando a melhoria da oferta dos serviços 
 
 AUTORIA: Marcos Jorge Emenda Nº 86 .
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Fundo Estadual de 39.901 20.601 Contingência Saúde FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.845.079
 
 TÍTULO (AÇÃO): Reserva de contingência TÍTULO (AÇÃO): Recursos de Emendas 9999 Parlamentares na Modalidade Transferências 2499 Especiais Destinadas a Ações de Saúde
 
-5.8.99.99 1500 0000 942.401,00 3.3.40.41 1500 0000 942.401,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 942.401,00 3.3.40.41 1500 0000 942.401,00
 
 TOTAL 942.401,00 TOTAL 942.401,00
 
@@ -1449,11 +1789,15 @@ Justificativa: Suplementar recursos, visando a melhoria da oferta dos serviços 
 
 AUTORIA: Marcos Jorge Emenda Nº 87 .
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Fundo Estadual de 39.901 20.601 Contingência Saúde FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.845.079
 
 TÍTULO (AÇÃO): Reserva de contingência TÍTULO (AÇÃO): Recursos de Emendas 9999 Parlamentares na Modalidade Transferências 2499 Especiais Destinadas a Ações de Saúde
 
-5.8.99.99 1500 0000 1.000.000,00 3.3.40.41 1500 0000 1.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 1.000.000,00 3.3.40.41 1500 0000 1.000.000,00
 
 TOTAL 1.000.000,00 TOTAL 1.000.000,00
 
@@ -1463,11 +1807,15 @@ Justificativa: Suplementar recursos, visando a melhoria da oferta dos serviços 
 
 AUTORIA: Marcos Jorge Emenda Nº 88 .
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Fundo Estadual de 39.901 20.601 Contingência Saúde FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.845.079
 
 TÍTULO (AÇÃO): Reserva de contingência TÍTULO (AÇÃO): Recursos de Emendas 9999 Parlamentares na Modalidade Transferências 2499 Especiais Destinadas a Ações de Saúde
 
-5.8.99.99 1500 0000 1.294.934,00 4.4.40.41 1500 0000 1.294.934,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 1.294.934,00 4.4.40.41 1500 0000 1.294.934,00
 
 TOTAL 1.294.934,00 TOTAL 1.294.934,00
 
@@ -1477,13 +1825,17 @@ Justificativa: Disponibilizar recursos visando contribuir com a oferta dos servi
 
 AUTORIA: Marcos Jorge Emenda Nº 89 .
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado da Fazenda 22 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Operações Especiais 22.102 39.901 Contingência FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 28.845.061
 
 TÍTULO (AÇÃO): Recursos de Transferência
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 2495 Especiais por Emenda Parlamentar
 
-5.8.99.99 1500 0000 2.000.000,00 4.4.40.41 1500 0000 2.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 2.000.000,00 4.4.40.41 1500 0000 2.000.000,00
 
 TOTAL 2.000.000,00 TOTAL 2.000.000,00
 
@@ -1493,13 +1845,17 @@ Justificativa: Disponibilizar recursos objetivando melhores condições de lazer
 
 AUTORIA: Marcos Jorge Emenda Nº 90 .
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado da Fazenda 22 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Operações Especiais 22.102 39.901 Contingência FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 28.845.061
 
 TÍTULO (AÇÃO): Recursos de Transferência
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 2495 Especiais por Emenda Parlamentar
 
-5.8.99.99 1500 0000 1.237.335,00 4.4.40.41 1500 0000 1.237.335,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 1.237.335,00 4.4.40.41 1500 0000 1.237.335,00
 
 TOTAL 1.237.335,00 TOTAL 1.237.335,00
 
@@ -1509,11 +1865,15 @@ Justificativa: Disponibilizar recursos objetivando melhores condições de lazer
 
 AUTORIA: Neto Loureiro Emenda Nº 91 .
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado de Infra-estrutura 21 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da 39.901 21.101 Contingência Infraestrutura FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 26.782.075
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Manutenção de Estradas Vicinais 2226
 
-5.8.99.99 1500 0000 2.000.000,00 3.3.40.41 1500 0000 2.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 2.000.000,00 3.3.40.41 1500 0000 2.000.000,00
 
 TOTAL 2.000.000,00 TOTAL 2.000.000,00
 
@@ -1523,11 +1883,15 @@ Justificativa: Disponibilizar recursos para atender a recuperação de estradas 
 
 AUTORIA: Neto Loureiro Emenda Nº 92
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado de Infra-estrutura 21 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da 39.901 21.101 Contingência Infraestrutura FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 15.451.043
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Obras de Infraestrutura Urbanística 3536
 
-5.8.99.99 1500 0000 250.000,00 4.4.40.41 1500 0000 250.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 250.000,00 4.4.40.41 1500 0000 250.000,00
 
 TOTAL 250.000,00 TOTAL 250.000,00
 
@@ -1537,11 +1901,15 @@ Justificativa: Disponibilizar recursos objetivando melhorar a estrutura física 
 
 AUTORIA: Neto Loureiro Emenda Nº 93 .
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado de Infra-estrutura 21 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da 39.901 21.101 Contingência Infraestrutura FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 15.451.043
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Obras de Infraestrutura Urbanística 3536
 
-5.8.99.99 1500 0000 487.335,00 4.4.40.41 1500 0000 487.335,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 487.335,00 4.4.40.41 1500 0000 487.335,00
 
 TOTAL 487.335,00 TOTAL 487.335,00
 
@@ -1551,13 +1919,17 @@ Justificativa: Disponibilizar recursos objetivando oferecer melhores condições
 
 AUTORIA: Neto Loureiro Emenda Nº 94 .
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado do Trabalho e Bem-
 
 Estar Social UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Fundo Estadual para 39.901 23.603 Contingência Pessoa com Deficiência FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 08.242.085
 
 TÍTULO (AÇÃO): Reserva de contingência TÍTULO (AÇÃO): Fortalecimento da Política de 9999 Inclusão e Atenção Integral à Pessoa com 2479 Deficiência
 
-5.8.99.99 1500 0000 100.000,00 3.3.50.41 1500 0000 100.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 100.000,00 3.3.50.41 1500 0000 100.000,00
 
 TOTAL 100.000,00 TOTAL 100.000,00
 
@@ -1567,13 +1939,17 @@ Justificativa: Destinar recursos objetivando fortalecer e ampliar os atendimento
 
 AUTORIA: Neto Loureiro Emenda Nº 95 .
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Assembleia Legislativa do Estado de
 
 Roraima UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Assembleia Legislativa 39.901 01.101 Contingência do Estado de Roraima FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 01.031.001
 
 TÍTULO (AÇÃO): Reserva de contingência TÍTULO (AÇÃO): Implementação das Atividades 9999 2011 Legislativas
 
-5.8.99.99 1500 0000 400.000,00 3.3.90.39 1500 0000 400.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 400.000,00 3.3.90.39 1500 0000 400.000,00
 
 TOTAL 400.000,00 TOTAL 400.000,00
 
@@ -1583,11 +1959,15 @@ Justificativa: Recursos para atender despesas das atividades administrativas da 
 
 AUTORIA: Neto Loureiro Emenda Nº 96 .
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Fundo Estadual de 39.901 20.601 Contingência Saúde FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
 
 TÍTULO (AÇÃO): Reserva de contingência TÍTULO (AÇÃO): Assistência Especializada em 9999 2174 Saúde
 
-5.8.99.99 1500 0000 3.237.335,00 3.3.90.39 1500 0000 3.237.335,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 3.237.335,00 3.3.90.39 1500 0000 3.237.335,00
 
 TOTAL 3.237.335,00 TOTAL 3.237.335,00
 
@@ -1597,13 +1977,17 @@ Justificativa: Disponibilizar recursos objetivando a melhoria dos serviços de s
 
 AUTORIA: Odilon Filho Emenda Nº 97 .
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado da Fazenda 22 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Operações Especiais 22.102 39.901 Contingência FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 28.845.061
 
 TÍTULO (AÇÃO): Recursos de Transferência
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 2495 Especiais por Emenda Parlamentar
 
-5.8.99.99 1500 0000 500.000,00 4.4.40.41 1500 0000 500.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 500.000,00 4.4.40.41 1500 0000 500.000,00
 
 TOTAL 500.000,00 TOTAL 500.000,00
 
@@ -1613,13 +1997,17 @@ Justificativa: Disponibilizar recursos objetivando melhores condições de trafe
 
 AUTORIA: Odilon Filho Emenda Nº 98 .
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado da Fazenda 22 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Operações Especiais 22.102 39.901 Contingência FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 28.845.061
 
 TÍTULO (AÇÃO): Recursos de Transferência
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 2495 Especiais por Emenda Parlamentar
 
-5.8.99.99 1500 0000 1.000.000,00 4.4.40.41 1500 0000 1.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 1.000.000,00 4.4.40.41 1500 0000 1.000.000,00
 
 TOTAL 1.000.000,00 TOTAL 1.000.000,00
 
@@ -1629,13 +2017,17 @@ Justificativa: Disponibilizar recursos objetivando melhores condições de lazer
 
 AUTORIA: Odilon Filho Emenda Nº 99 .
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado da Fazenda 22 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Operações Especiais 22.102 39.901 Contingência FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 28.845.061
 
 TÍTULO (AÇÃO): Recursos de Transferência
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 2495 Especiais por Emenda Parlamentar
 
-5.8.99.99 1500 0000 637.335,00 3.3.40.41 1500 0000 637.335,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 637.335,00 3.3.40.41 1500 0000 637.335,00
 
 TOTAL 637.335,00 TOTAL 637.335,00
 
@@ -1645,13 +2037,17 @@ Justificativa: Disponibilizar recursos para o fornecimento de merenda escolar pa
 
 AUTORIA: Odilon Filho Emenda Nº 100
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado da Fazenda 22 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Operações Especiais 22.102 39.901 Contingência FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 28.845.061
 
 TÍTULO (AÇÃO): Recursos de Transferência
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 2495 Especiais por Emenda Parlamentar
 
-5.8.99.99 1500 0000 500.000,00 4.4.40.41 1500 0000 500.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 500.000,00 4.4.40.41 1500 0000 500.000,00
 
 TOTAL 500.000,00 TOTAL 500.000,00
 
@@ -1662,6 +2058,10 @@ Justificativa: Disponibilizar recursos objetivando melhores condições de lazer
 §6º, da Constituição Estadual do Estado de Roraima.
 
 AUTORIA: Odilon Filho Emenda Nº 101
+
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
 
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado da Agricultura,
 
@@ -1677,11 +2077,15 @@ Justificativa: Disponibilizar recurso para apoio ao desenvolvimento da produçã
 
 AUTORIA: Odilon Filho Emenda Nº 102
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado da Cultura e Turismo 34 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da 39.901 34.101 Contingência Cultura e Turismo - SECULT FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 13.392.031
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Fomento à Difusão Cultural 2425
 
-5.8.99.99 1500 0000 150.000,00 3.3.50.41 1500 0000 150.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 150.000,00 3.3.50.41 1500 0000 150.000,00
 
 TOTAL 150.000,00 TOTAL 150.000,00
 
@@ -1691,13 +2095,17 @@ Justificativa: Disponibilizar recursos objetivando o incentivo da cultura local,
 
 AUTORIA: Odilon Filho Emenda Nº 103
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado do Trabalho e Bem-
 
 Estar Social UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Secretaria de Estado do 39.901 23.101 Contingência Trabalho e Bem-Estar Social FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 08.244.085
 
 TÍTULO (AÇÃO): Reserva de contingência TÍTULO (AÇÃO): Fortalecimento da Política de 9999 2517 Enfrentamento às Drogas no Estado de Roraima
 
-5.8.99.99 1500 0000 150.000,00 4.4.50.41 1500 0000 150.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 150.000,00 4.4.50.41 1500 0000 150.000,00
 
 TOTAL 150.000,00 TOTAL 150.000,00
 
@@ -1707,11 +2115,15 @@ Justificativa: Disponibilizar recursos objetivando possibilitar a panificação 
 
 AUTORIA: Odilon Filho Emenda Nº 104
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Fundo Estadual de 39.901 20.601 Contingência Saúde FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.845.079
 
 TÍTULO (AÇÃO): Reserva de contingência TÍTULO (AÇÃO): Recursos de Emendas 9999 Parlamentares na Modalidade Transferências 2499 Especiais Destinadas a Ações de Saúde
 
-5.8.99.99 1500 0000 837.000,00 4.4.40.41 1500 0000 837.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 837.000,00 4.4.40.41 1500 0000 837.000,00
 
 TOTAL 837.000,00 TOTAL 837.000,00
 
@@ -1721,11 +2133,15 @@ Justificativa: Disponibilizar recursos objetivando oferecer os serviços de fisi
 
 AUTORIA: Odilon Filho Emenda Nº 105
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Fundo Estadual de 39.901 20.601 Contingência Saúde FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.845.079
 
 TÍTULO (AÇÃO): Reserva de contingência TÍTULO (AÇÃO): Recursos de Emendas 9999 Parlamentares na Modalidade Transferências 2499 Especiais Destinadas a Ações de Saúde
 
-5.8.99.99 1500 0000 1.000.000,00 4.4.40.41 1500 0000 1.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 1.000.000,00 4.4.40.41 1500 0000 1.000.000,00
 
 TOTAL 1.000.000,00 TOTAL 1.000.000,00
 
@@ -1734,6 +2150,10 @@ META: Construção de Unidade de Saúde na Comunidade Tarauparu, no município d
 Justificativa: Disponibilizar recursos objetivando oferecer serviços de saúde adequado para as demandas da comunidade, através de Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência especial, de acordo com o previsto no art. 113-A, inciso I c/c §6º, da Constituição Estadual do Estado de Roraima.
 
 AUTORIA: Odilon Filho Emenda Nº 106
+
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
 
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Fundo Estadual de 39.901 20.601 Contingência Saúde FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.845.079
 
@@ -1747,6 +2167,10 @@ Justificativa: Disponibilizar recursos objetivando oferecer uma melhor estrutura
 
 AUTORIA: Odilon Filho Emenda Nº 107
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Fundo Estadual de 39.901 20.601 Contingência Saúde FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.845.079
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Recursos de Emendas Parlamentares na Modalidade Transferências 2499 Especiais Destinadas a Ações de Saúde NATUREZA DA FONTE CD. ACOMP. VALOR (R$) DESPESA NATUREZA DA 5.8.99.99 1500 0000 400.335,00 FONTE CD. ACOMP. VALOR (R$) DESPESA 3.3.40.41 1500 0000 400.335,00
@@ -1759,11 +2183,15 @@ Justificativa: Disponibilizar recursos objetivando executar os serviços de manu
 
 AUTORIA: Odilon Filho Emenda Nº 108
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Fundo Estadual de 39.901 20.601 Contingência Saúde FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.845.079
 
 TÍTULO (AÇÃO): Reserva de contingência TÍTULO (AÇÃO): Recursos de Emendas 9999 Parlamentares na Modalidade Transferências 2499 Especiais Destinadas a Ações de Saúde
 
-5.8.99.99 1500 0000 300.000,00 3.3.40.41 1500 0000 300.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 300.000,00 3.3.40.41 1500 0000 300.000,00
 
 TOTAL 300.000,00 TOTAL 300.000,00
 
@@ -1773,11 +2201,15 @@ Justificativa: Disponibilizar recursos objetivando melhorar as condições sanit
 
 AUTORIA: Rarison Barbosa Emenda Nº 109
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado da Cultura e Turismo 34 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da 39.901 34.101 Contingência Cultura e Turismo - SECULT FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 13.392.031
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Fomento à Difusão Cultural 2425
 
-5.8.99.99 1500 0000 500.000,00 3.3.50.41 1500 0000 500.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 500.000,00 3.3.50.41 1500 0000 500.000,00
 
 TOTAL 500.000,00 TOTAL 500.000,00
 
@@ -1787,11 +2219,15 @@ Justificativa: Disponibilizar recursos objetivando o fortalecimento das atividad
 
 AUTORIA: Rarison Barbosa Emenda Nº 110
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado da Justiça e Cidadania 26 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da 39.901 26.101 Contingência Justiça e Cidadania FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 14.122.010
 
 TÍTULO (AÇÃO): Reserva de contingência TÍTULO (AÇÃO): Manutenção de Serviços 9999 4329 Administrativos Gerais da SEJUC
 
-5.8.99.99 1500 0000 60.000,00 3.3.90.39 1500 0000 60.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 60.000,00 3.3.90.39 1500 0000 60.000,00
 
 TOTAL 60.000,00 TOTAL 60.000,00
 
@@ -1801,13 +2237,17 @@ Justificativa: Disponibilizar recursos para aquisição de nova carteira de iden
 
 AUTORIA: Rarison Barbosa Emenda Nº 111
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado da Agricultura,
 
 Desenvolvimento e Inovação UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da 39.901 18.101 Contingência Agricultura, Desenvolvimento e Inovação - SEADI FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 20.122.010
 
 TÍTULO (AÇÃO): Reserva de contingência TÍTULO (AÇÃO): Manutenção e Conservação de Bens 9999 4112 Imóveis da SEADI
 
-5.8.99.99 1500 0000 1.000.000,00 3.3.90.37 1500 0000 1.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 1.000.000,00 3.3.90.37 1500 0000 1.000.000,00
 
 TOTAL 1.000.000,00 TOTAL 1.000.000,00
 
@@ -1817,11 +2257,13 @@ Justificativa: Disponibilizar recursos objetivando manter o contínuo funcioname
 
 AUTORIA: Rarison Barbosa Emenda Nº 112
 
-ÓRGÃO: Reserva de Contingência ÓRGÃO: Secretaria de Estado da Agricultura, 39 18 Desenvolvimento e Inovação UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da 39.901 18.101 Contingência Agricultura, Desenvolvimento e Inovação - SEADI FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 20.608.073
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: Reserva de Contingência ÓRGÃO: Secretaria de Estado da Agricultura, 39 18 Desenvolvimento e Inovação UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da 39.901 18.101 Contingência Agricultura, Desenvolvimento e Inovação - SEADI FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 20.608.073
 
 TÍTULO (AÇÃO): Reserva de contingência TÍTULO (AÇÃO): Apoio ao Desenvolvimento da 9999 2280 Produção Animal
 
-5.8.99.99 1500 0000 300.000,00 4.4.50.41 1500 0000 300.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 300.000,00 4.4.50.41 1500 0000 300.000,00
 
 TOTAL 300.000,00 TOTAL 300.000,00
 
@@ -1833,11 +2275,13 @@ Emenda Parlamentar Individual Impositiva, de acordo com o previsto no art. 113, 
 
 AUTORIA: Rarison Barbosa Emenda Nº 113
 
-ÓRGÃO: Reserva de Contingência ÓRGÃO: Secretaria de Estado da Educação e 39 17 Desporto UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da 39.901 17.101 Contingência Educação e Desporto FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 12.368.080
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: Reserva de Contingência ÓRGÃO: Secretaria de Estado da Educação e 39 17 Desporto UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da 39.901 17.101 Contingência Educação e Desporto FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 12.368.080
 
 TÍTULO (AÇÃO): Reserva de contingência TÍTULO (AÇÃO): Fortalecimento da Alimentação 9999 2534 Escolar da Educação Básica
 
-5.8.99.99 1500 0000 300.000,00 3.3.40.41 1500 0000 300.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 300.000,00 3.3.40.41 1500 0000 300.000,00
 
 TOTAL 300.000,00 TOTAL 300.000,00
 
@@ -1847,11 +2291,15 @@ Justificativa: Disponibilizar recursos objetivando o fortalecimento das atividad
 
 AUTORIA: Rarison Barbosa Emenda Nº 114
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado de Infra-estrutura 21 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da 39.901 21.101 Contingência Infraestrutura FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 15.451.043
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Obras de Infraestrutura Urbanística 3536
 
-5.8.99.99 1500 0000 87.335,00 4.4.40.41 1500 0000 87.335,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 87.335,00 4.4.40.41 1500 0000 87.335,00
 
 TOTAL 87.335,00 TOTAL 87.335,00
 
@@ -1861,11 +2309,15 @@ Justificativa: Disponibilizar recursos com objetivo de construir pontos de apoio
 
 AUTORIA: Rarison Barbosa Emenda Nº 115
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado de Infra-estrutura 21 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da 39.901 21.101 Contingência Infraestrutura FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 15.451.043
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Obras de Infraestrutura Urbanística 3536
 
-5.8.99.99 1500 0000 250.000,00 4.4.40.41 1500 0000 250.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 250.000,00 4.4.40.41 1500 0000 250.000,00
 
 TOTAL 250.000,00 TOTAL 250.000,00
 
@@ -1875,11 +2327,13 @@ Justificativa: Disponibilizar recursos com objetivo de construir pontos de apoio
 
 AUTORIA: Rarison Barbosa Emenda Nº 116
 
-ÓRGÃO: Reserva de Contingência ÓRGÃO: Secretaria de Estado da Agricultura, 39 18 Desenvolvimento e Inovação UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da 39.901 18.101 Contingência Agricultura, Desenvolvimento e Inovação - SEADI FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 20.608.073
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: Reserva de Contingência ÓRGÃO: Secretaria de Estado da Agricultura, 39 18 Desenvolvimento e Inovação UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da 39.901 18.101 Contingência Agricultura, Desenvolvimento e Inovação - SEADI FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 20.608.073
 
 TÍTULO (AÇÃO): Reserva de contingência TÍTULO (AÇÃO): Desenvolvimento de Projetos de 9999 2278 Irrigação e Drenagem
 
-5.8.99.99 1500 0000 50.000,00 4.4.50.41 1500 0000 50.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 50.000,00 4.4.50.41 1500 0000 50.000,00
 
 TOTAL 50.000,00 TOTAL 50.000,00
 
@@ -1889,11 +2343,13 @@ Justificativa: Disponibilizar recursos objetivando a aquisição de kits de irri
 
 AUTORIA: Rarison Barbosa Emenda Nº 117
 
-ÓRGÃO: Reserva de Contingência ÓRGÃO: Secretaria de Estado da Agricultura, 39 18 Desenvolvimento e Inovação UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da 39.901 18.101 Contingência Agricultura, Desenvolvimento e Inovação - SEADI FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 20.608.073
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: Reserva de Contingência ÓRGÃO: Secretaria de Estado da Agricultura, 39 18 Desenvolvimento e Inovação UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da 39.901 18.101 Contingência Agricultura, Desenvolvimento e Inovação - SEADI FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 20.608.073
 
 TÍTULO (AÇÃO): Reserva de contingência TÍTULO (AÇÃO): Desenvolvimento de Projetos de 9999 2278 Irrigação e Drenagem
 
-5.8.99.99 1500 0000 500.000,00 3.3.90.32 1500 0000 500.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 500.000,00 3.3.90.32 1500 0000 500.000,00
 
 TOTAL 500.000,00 TOTAL 500.000,00
 
@@ -1903,11 +2359,13 @@ Justificativa: Disponibilizar recursos objetivando a aquisição de kits de irri
 
 AUTORIA: Rarison Barbosa Emenda Nº 118
 
-ÓRGÃO: Reserva de Contingência ÓRGÃO: Secretaria de Estado da Educação e 39 17 Desporto UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Instituto de Desporto, 39.901 17.302 Contingência Juventude e Lazer do Estado de Roraima FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 08.244.030
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: Reserva de Contingência ÓRGÃO: Secretaria de Estado da Educação e 39 17 Desporto UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Instituto de Desporto, 39.901 17.302 Contingência Juventude e Lazer do Estado de Roraima FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 08.244.030
 
 TÍTULO (AÇÃO): Reserva de contingência TÍTULO (AÇÃO): Gestão da Política para a Juventude 9999 2544 e Desporto
 
-5.8.99.99 1500 0000 190.000,00 3.3.50.41 1500 0000 190.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 190.000,00 3.3.50.41 1500 0000 190.000,00
 
 TOTAL 190.000,00 TOTAL 190.000,00
 
@@ -1917,11 +2375,15 @@ Justificativa: Disponibilizar recursos com o intuito de apoiar e incentivar o es
 
 AUTORIA: Rarison Barbosa Emenda Nº 119
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Fundo Estadual de 39.901 20.601 Contingência Saúde FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.301.078
 
 TÍTULO (AÇÃO): Reserva de contingência TÍTULO (AÇÃO): Fortalecimento da Atenção Primária 9999 2179 à Saúde
 
-5.8.99.99 1500 0000 3.237.335,00 3.3.50.41 1500 0000 3.237.335,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 3.237.335,00 3.3.50.41 1500 0000 3.237.335,00
 
 TOTAL 3.237.335,00 TOTAL 3.237.335,00
 
@@ -1931,11 +2393,15 @@ Justificativa: Destinar recursos públicos para o fortalecimento do "Projeto Sa�
 
 AUTORIA: Renato Silva Emenda Nº 120
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Fundo Estadual de 39.901 20.601 Contingência Saúde FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.845.079
 
 TÍTULO (AÇÃO): Reserva de contingência TÍTULO (AÇÃO): Recursos de Emendas 9999 Parlamentares na Modalidade Transferências 2499 Especiais Destinadas a Ações de Saúde
 
-5.8.99.99 1500 0000 1.618.667,50 4.4.40.41 1500 0000 1.618.667,50
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 1.618.667,50 4.4.40.41 1500 0000 1.618.667,50
 
 TOTAL 1.618.667,50 TOTAL 1.618.667,50
 
@@ -1945,11 +2411,15 @@ Justificativa: Disponibilizar recursos objetivando a melhoria dos serviços de s
 
 AUTORIA: Renato Silva Emenda Nº 121
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Fundo Estadual de 39.901 20.601 Contingência Saúde FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.845.079
 
 TÍTULO (AÇÃO): Reserva de contingência TÍTULO (AÇÃO): Recursos de Emendas 9999 Parlamentares na Modalidade Transferências 2499 Especiais Destinadas a Ações de Saúde
 
-5.8.99.99 1500 0000 1.618.667,50 4.4.40.41 1500 0000 1.618.667,50
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 1.618.667,50 4.4.40.41 1500 0000 1.618.667,50
 
 TOTAL 1.618.667,50 TOTAL 1.618.667,50
 
@@ -1959,13 +2429,17 @@ Justificativa: Disponibilizar recursos objetivando a melhoria dos serviços de s
 
 AUTORIA: Renato Silva Emenda Nº 122
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado da Fazenda 22 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Operações Especiais 22.102 39.901 Contingência FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 28.845.061
 
 TÍTULO (AÇÃO): Recursos de Transferência
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 2495 Especiais por Emenda Parlamentar
 
-5.8.99.99 1500 0000 3.080.335,00 4.4.40.41 1500 0000 3.080.335,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 3.080.335,00 4.4.40.41 1500 0000 3.080.335,00
 
 TOTAL 3.080.335,00 TOTAL 3.080.335,00
 
@@ -1974,6 +2448,10 @@ META: Construção de calçadas e meio-fio no município de Rorainópolis - RR.
 Justificativa: Disponibilizar recursos objetivando a melhoria urbanística da localidade, oferecendo maior conforto, acessibilidade e qualidade de vida aos moradores do município Rorainópolis - RR, através de Emenda Parlamentar Individua Impositiva, com execução na modalidade de transferência especial, de acordo com o previsto no art. 113-A, inciso I c/c §6º da Constituição do Estado de Roraima.
 
 AUTORIA: Renato Silva Emenda Nº 123
+
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
 
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado da Educação e
 
@@ -1989,11 +2467,15 @@ Justificativa: Busca-se a partir da pesquisa, a identificação para tomada de d
 
 AUTORIA: Soldado Sampaio Emenda Nº 124
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado da Cultura e Turismo 34 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da 39.901 34.101 Contingência Cultura e Turismo - SECULT FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 13.392.031
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Fomento à Difusão Cultural 2425
 
-5.8.99.99 1500 0000 225.000,00 3.3.90.39 1500 0000 225.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 225.000,00 3.3.90.39 1500 0000 225.000,00
 
 TOTAL 225.000,00 TOTAL 225.000,00
 
@@ -2002,6 +2484,10 @@ META: Contratação de artista musical para atender ao “Projeto Recreio Musica
 Justificativa: Destinação de recursos para a promoção de atividades culturais nos intervalos das aulas nas escolas estaduais. Tais atividades objetivam: valorizar a cultura e difundir a música regional de Roraima; fortalecer a saúde mental e o desenvolvimento intelectual dos estudantes; estimular o senso crítico e o respeito mútuo; promover a reconexão cultural e, consequentemente, contribuir para a valorização da convivência no ambiente escolar, por meio de Emenda Parlamentar Individual Impositiva, nos termos do art. 113, § 5º, da Constituição do Estado de Roraima.
 
 AUTORIA: Soldado Sampaio Emenda Nº 125
+
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
 
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado da Agricultura,
 
@@ -2017,6 +2503,10 @@ Justificativa: Disponibilizar recurso para apoio ao desenvolvimento da produçã
 
 AUTORIA: Soldado Sampaio Emenda Nº 126
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado do Trabalho e Bem-
 
 Estar Social UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Fundo Estadual de 39.901 23.601 Contingência Assistência Social FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 08.244.083
@@ -2031,11 +2521,15 @@ Justificativa: Destinar recursos objetivando promover as atividades inerentes ao
 
 AUTORIA: Soldado Sampaio Emenda Nº 127
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado da Cultura e Turismo 34 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da 39.901 34.101 Contingência Cultura e Turismo - SECULT FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 13.392.031
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Fomento à Difusão Cultural 2425
 
-5.8.99.99 1500 0000 150.000,00 3.3.50.41 1500 0000 150.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 150.000,00 3.3.50.41 1500 0000 150.000,00
 
 TOTAL 150.000,00 TOTAL 150.000,00
 
@@ -2045,11 +2539,15 @@ Justificativa: Destinar recursos buscando a realização de um Festival de Econo
 
 AUTORIA: Soldado Sampaio Emenda Nº 128
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado da Cultura e Turismo 34 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da 39.901 34.101 Contingência Cultura e Turismo - SECULT FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 13.392.031
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Fomento à Difusão Cultural 2425
 
-5.8.99.99 1500 0000 75.000,00 3.3.50.41 1500 0000 75.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 75.000,00 3.3.50.41 1500 0000 75.000,00
 
 TOTAL 75.000,00 TOTAL 75.000,00
 
@@ -2059,11 +2557,15 @@ Justificativa: Destinar recursos para preservar a memória histórica e cultural
 
 AUTORIA: Soldado Sampaio Emenda Nº 129
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado da Segurança Pública 19 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Polícia Militar do Estado 39.901 19.103 Contingência de Roraima FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 06.181.037
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Policiamento Preventivo 2049
 
-5.8.99.99 1500 0000 800.000,00 3.3.90.36 1500 0000 600.000,00 3.3.90.39 1500 0000 200.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 800.000,00 3.3.90.36 1500 0000 600.000,00 3.3.90.39 1500 0000 200.000,00
 
 TOTAL 800.000,00 TOTAL 800.000,00
 
@@ -2073,11 +2575,15 @@ Justificativa: Destinar recursos buscando contribuir com a ascensão na carreira
 
 AUTORIA: Soldado Sampaio Emenda Nº 130
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado da Segurança Pública 19 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Corpo de Bombeiros 39.901 19.102 Contingência Militar do Estado de Roraima FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 06.182.012
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Prevenção e Combate a Sinistros 2050
 
-5.8.99.99 1500 0000 279.857,00 3.3.90.15 1500 0000 99.105,00 3.3.90.36 1500 0000 180.752,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 279.857,00 3.3.90.15 1500 0000 99.105,00 3.3.90.36 1500 0000 180.752,00
 
 TOTAL 279.857,00 TOTAL 279.857,00
 
@@ -2087,11 +2593,15 @@ Justificativa: Destinar recursos buscando contribuir com a ascensão na carreira
 
 AUTORIA: Soldado Sampaio Emenda Nº 131
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado da Segurança Pública 19 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Corpo de Bombeiros 39.901 19.102 Contingência Militar do Estado de Roraima FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 06.122.010
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Administração de Recursos 4415 Humanos do Corpo de CBMRR
 
-5.8.99.99 1500 0000 120.143,00 3.1.90.12 1500 0000 120.143,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 120.143,00 3.1.90.12 1500 0000 120.143,00
 
 TOTAL 120.143,00 TOTAL 120.143,00
 
@@ -2101,11 +2611,13 @@ Justificativa: Destinar recursos buscando contribuir com a ascensão na carreira
 
 AUTORIA: Soldado Sampaio Emenda Nº 132
 
-ÓRGÃO: Reserva de Contingência ÓRGÃO: Secretaria de Estado do Trabalho e Bem- 39 23 Estar Social UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Secretaria de Estado do 39.901 23.101 Contingência Trabalho e Bem-Estar Social FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 08.244.085
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: Reserva de Contingência ÓRGÃO: Secretaria de Estado do Trabalho e Bem- 39 23 Estar Social UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Secretaria de Estado do 39.901 23.101 Contingência Trabalho e Bem-Estar Social FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 08.244.085
 
 TÍTULO (AÇÃO): Reserva de contingência TÍTULO (AÇÃO): Fortalecimento da Política de 9999 2517 Enfrentamento às Drogas no Estado de Roraima
 
-5.8.99.99 1500 0000 200.000,00 3.3.50.41 1500 0000 200.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 200.000,00 3.3.50.41 1500 0000 200.000,00
 
 TOTAL 200.000,00 TOTAL 200.000,00
 
@@ -2117,11 +2629,13 @@ Emenda Parlamentar Individual Impositiva, de acordo com o previsto no art. 113, 
 
 AUTORIA: Soldado Sampaio Emenda Nº 133
 
-ÓRGÃO: Reserva de Contingência ÓRGÃO: Secretaria de Estado da Educação e 39 17 Desporto UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Instituto de Desporto, 39.901 17.302 Contingência Juventude e Lazer do Estado de Roraima FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 08.244.030
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: Reserva de Contingência ÓRGÃO: Secretaria de Estado da Educação e 39 17 Desporto UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Instituto de Desporto, 39.901 17.302 Contingência Juventude e Lazer do Estado de Roraima FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 08.244.030
 
 TÍTULO (AÇÃO): Reserva de contingência TÍTULO (AÇÃO): Gestão da Política para a Juventude 9999 2544 e Desporto
 
-5.8.99.99 1500 0000 812.335,00 3.3.90.39 1500 0000 812.335,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 812.335,00 3.3.90.39 1500 0000 812.335,00
 
 TOTAL 812.335,00 TOTAL 812.335,00
 
@@ -2131,11 +2645,15 @@ Justificativa: Destinar recursos para contribuir para viabilizar a democratizaç
 
 AUTORIA: Soldado Sampaio Emenda Nº 134
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Fundo Estadual de 39.901 20.601 Contingência Saúde FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
 
 TÍTULO (AÇÃO): Reserva de contingência TÍTULO (AÇÃO): Assistência Especializada em 9999 2174 Saúde
 
-5.8.99.99 1500 0000 3.237.335,00 3.3.90.39 1500 0000 3.237.335,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 3.237.335,00 3.3.90.39 1500 0000 3.237.335,00
 
 TOTAL 3.237.335,00 TOTAL 3.237.335,00
 
@@ -2145,11 +2663,15 @@ Justificativa: Destinar recursos para contribuir com a saúde da mulher, permiti
 
 AUTORIA: Soldado Sampaio Emenda Nº 135
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado da Cultura e Turismo 34 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da 39.901 34.101 Contingência Cultura e Turismo - SECULT FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 13.392.031
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Fomento à Difusão Cultural 2425
 
-5.8.99.99 1500 0000 75.000,00 4.4.50.41 1500 0000 75.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 75.000,00 4.4.50.41 1500 0000 75.000,00
 
 TOTAL 75.000,00 TOTAL 75.000,00
 
@@ -2157,11 +2679,15 @@ META: Destinar recursos para a aquisição de equipamentos como computador port�
 
 AUTORIA: Tayla Peres Emenda Nº 136
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado da Cultura e Turismo 34 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da 39.901 34.101 Contingência Cultura e Turismo - SECULT FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 13.392.031
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Apoio à Produção Cultural 2428
 
-5.8.99.99 1500 0000 3.237.335,00 3.3.90.39 1500 0000 3.237.335,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 3.237.335,00 3.3.90.39 1500 0000 3.237.335,00
 
 TOTAL 3.237.335,00 TOTAL 3.237.335,00
 
@@ -2171,11 +2697,15 @@ Justificativa: Suplementar recursos para fomentar eventos culturais no Estado de
 
 AUTORIA: Tayla Peres Emenda Nº 137
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Fundo Estadual de 39.901 20.601 Contingência Saúde FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
 
 TÍTULO (AÇÃO): Reserva de contingência TÍTULO (AÇÃO): Assistência Farmacêutica e 9999 2251 Insumos Estratégicos
 
-5.8.99.99 1500 0000 1.737.335,00 3.3.90.30 1500 0000 1.737.335,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 1.737.335,00 3.3.90.30 1500 0000 1.737.335,00
 
 TOTAL 1.737.335,00 TOTAL 1.737.335,00
 
@@ -2185,11 +2715,15 @@ Justificativa: Disponibilizar recursos objetivando a melhoria dos serviços de s
 
 AUTORIA: Tayla Peres Emenda Nº 138
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Fundo Estadual de 39.901 20.601 Contingência Saúde FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 10.302.078
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Ampliação de Unidades de Saúde 3297
 
-5.8.99.99 1500 0000 1.500.000,00 4.4.40.41 1500 0000 1.500.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 1.500.000,00 4.4.40.41 1500 0000 1.500.000,00
 
 TOTAL 1.500.000,00 TOTAL 1.500.000,00
 
@@ -2203,7 +2737,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Manutenção de Estradas Vicinais 2226
 
-5.8.99.99 1500 0000 3.237.335,00 3.3.90.39 1500 0000 3.237.335,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 3.237.335,00 3.3.90.39 1500 0000 3.237.335,00
 
 TOTAL 3.237.335,00 TOTAL 3.237.335,00
 
@@ -2217,7 +2751,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Apoio à Produção Cultural 2428
 
-5.8.99.99 1500 0000 887.335,00 3.3.40.41 1500 0000 887.335,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 887.335,00 3.3.40.41 1500 0000 887.335,00
 
 TOTAL 887.335,00 TOTAL 887.335,00
 
@@ -2245,7 +2779,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência TÍTULO (AÇÃO): Execução e Gestão de Projetos de 9999 3452 Infraestrutura em Saneamento Básico
 
-5.8.99.99 1500 0000 600.000,00 4.4.90.51 1500 0000 600.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 600.000,00 4.4.90.51 1500 0000 600.000,00
 
 TOTAL 600.000,00 TOTAL 600.000,00
 
@@ -2259,7 +2793,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Reforma de Prédios Públicos 2414
 
-5.8.99.99 1500 0000 600.000,00 3.3.40.41 1500 0000 600.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 600.000,00 3.3.40.41 1500 0000 600.000,00
 
 TOTAL 600.000,00 TOTAL 600.000,00
 
@@ -2273,7 +2807,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência TÍTULO (AÇÃO): Execução e Gestão de Projetos de 9999 3452 Infraestrutura em Saneamento Básico
 
-5.8.99.99 1500 0000 1.000.000,00 4.4.40.41 1500 0000 1.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 1.000.000,00 4.4.40.41 1500 0000 1.000.000,00
 
 TOTAL 1.000.000,00 TOTAL 1.000.000,00
 
@@ -2287,7 +2821,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência TÍTULO (AÇÃO): Implementação dos Serviços de 9999 2209 Assistência Técnica e Extensão Rural
 
-5.8.99.99 1500 0000 2.300.000,00 3.3.50.41 1500 0000 2.300.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 2.300.000,00 3.3.50.41 1500 0000 2.300.000,00
 
 TOTAL 2.300.000,00 TOTAL 2.300.000,00
 
@@ -2301,7 +2835,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência TÍTULO (AÇÃO): Fomento as Atividades Produtivas 9999 2235 Auto Sustentáveis em Terras Indígenas
 
-5.8.99.99 1500 0000 937.335,00 3.3.50.41 1500 0000 937.335,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 937.335,00 3.3.50.41 1500 0000 937.335,00
 
 TOTAL 937.335,00 TOTAL 937.335,00
 
@@ -2317,7 +2851,7 @@ Estar Social UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Secretar
 
 TÍTULO (AÇÃO): Reserva de contingência TÍTULO (AÇÃO): Fortalecimento da Política Pública 9999 2436 para as Mulheres
 
-5.8.99.99 1500 0000 517.335,00 3.3.40.41 1500 0000 517.335,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 517.335,00 3.3.40.41 1500 0000 517.335,00
 
 TOTAL 517.335,00 TOTAL 517.335,00
 
@@ -2331,7 +2865,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Manutenção de Estradas Vicinais 2226
 
-5.8.99.99 1500 0000 1.000.000,00 3.3.40.41 1500 0000 1.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 1.000.000,00 3.3.40.41 1500 0000 1.000.000,00
 
 TOTAL 1.000.000,00 TOTAL 1.000.000,00
 
@@ -2345,7 +2879,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Obras de Infraestrutura Urbanística 3536
 
-5.8.99.99 1500 0000 1.720.000,00 3.3.90.39 1500 0000 1.720.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 1.720.000,00 3.3.90.39 1500 0000 1.720.000,00
 
 TOTAL 1.720.000,00 TOTAL 1.720.000,00
 
@@ -2359,7 +2893,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Fomento à Difusão Cultural 2425
 
-5.8.99.99 1500 0000 3.237.335,00 3.3.90.39 1500 0000 3.237.335,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 3.237.335,00 3.3.90.39 1500 0000 3.237.335,00
 
 TOTAL 3.237.335,00 TOTAL 3.237.335,00
 
@@ -2373,7 +2907,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Fomento à Difusão Cultural 2425
 
-5.8.99.99 1500 0000 2.800.000,00 3.3.40.41 1500 0000 2.800.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 2.800.000,00 3.3.40.41 1500 0000 2.800.000,00
 
 TOTAL 2.800.000,00 TOTAL 2.800.000,00
 
@@ -2387,7 +2921,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Obras de Infraestrutura Urbanística 3536
 
-5.8.99.99 1500 0000 437.335,00 4.4.40.41 1500 0000 437.335,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 437.335,00 4.4.40.41 1500 0000 437.335,00
 
 TOTAL 437.335,00 TOTAL 437.335,00
 
@@ -2401,7 +2935,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Apoio à Produção Cultural 2428
 
-5.8.99.99 1500 0000 3.237.335,00 3.3.50.41 1500 0000 3.237.335,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 3.237.335,00 3.3.50.41 1500 0000 3.237.335,00
 
 TOTAL 3.237.335,00 TOTAL 3.237.335,00
 
@@ -2415,7 +2949,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência TÍTULO (AÇÃO): Execução e Gestão de Projetos de 9999 3452 Infraestrutura em Saneamento Básico
 
-5.8.99.99 1500 0000 2.987.335,00 4.4.90.51 1500 0000 2.987.335,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 2.987.335,00 4.4.90.51 1500 0000 2.987.335,00
 
 TOTAL 2.987.335,00 TOTAL 2.987.335,00
 
@@ -2425,11 +2959,15 @@ Justificativa: Disponibilizar recursos objetivando contribuir para o correto dir
 
 PROJETO DE LEI Nº 282-25 que “Estima a Receita e fixa a Despesa do Estado de Roraima para o exercício financeiro de 2026”. AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle Emenda Nº 155
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado de Infra-estrutura 21 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da 39.901 21.101 Contingência Infraestrutura FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 15.451.043
 
 TÍTULO (AÇÃO): Reserva de Contingência 9999 TÍTULO (AÇÃO): Obras de Infraestrutura Urbanística 3536
 
-5.8.99.99 1500 0000 150.000,00 4.4.40.41 1500 0000 150.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 150.000,00 4.4.40.41 1500 0000 150.000,00
 
 TOTAL 150.000,00 TOTAL 150.000,00
 
@@ -2439,11 +2977,15 @@ Justificativa: Disponibilizar recursos objetivando melhores condições de lazer
 
 PROJETO DE LEI Nº 282-25 que “Estima a Receita e fixa a Despesa do Estado de Roraima para o exercício financeiro de 2026”. AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle Emenda Nº 156
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado de Infra-estrutura 21 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da 39.901 21.101 Contingência Infraestrutura FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 15.451.043
 
 TÍTULO (AÇÃO): Reserva de Contingência 9999 TÍTULO (AÇÃO): Obras de Infraestrutura Urbanística 3536
 
-5.8.99.99 1500 0000 100.000,00 3.3.40.41 1500 0000 100.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 100.000,00 3.3.40.41 1500 0000 100.000,00
 
 TOTAL 100.000,00 TOTAL 100.000,00
 
@@ -2457,7 +2999,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência TÍTULO (AÇÃO): Manutenção de Obras de Artes 9999 2227 Especiais
 
-5.8.99.99 1500 0000 3.237.335,00 3.3.90.39 1500 0000 3.237.335,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 3.237.335,00 3.3.90.39 1500 0000 3.237.335,00
 
 TOTAL 3.237.335,00 TOTAL 3.237.335,00
 
@@ -2471,7 +3013,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência TÍTULO (AÇÃO): Manutenção de Serviços de 9999 4272 Transportes do IATER
 
-5.8.99.99 1500 0000 1.000.000,00 4.4.90.52 1500 0000 1.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 1.000.000,00 4.4.90.52 1500 0000 1.000.000,00
 
 TOTAL 1.000.000,00 TOTAL 1.000.000,00
 
@@ -2485,7 +3027,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência TÍTULO (AÇÃO): Execução e Gestão de Projetos de 9999 3452 Infraestrutura em Saneamento Básico
 
-5.8.99.99 1500 0000 150.000,00 4.4.90.51 1500 0000 150.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 150.000,00 4.4.90.51 1500 0000 150.000,00
 
 TOTAL 150.000,00 TOTAL 150.000,00
 
@@ -2501,7 +3043,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Construção de Estradas Vicinais 3340
 
-5.8.99.99 1500 0000 2.087.335,00 4.4.90.51 1500 0000 2.087.335,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 2.087.335,00 4.4.90.51 1500 0000 2.087.335,00
 
 TOTAL 2.087.335,00 TOTAL 2.087.335,00
 
@@ -2515,7 +3057,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência TÍTULO (AÇÃO): Gestão da Política para a Juventude 9999 2544 e Desporto
 
-5.8.99.99 1500 0000 387.335,00 3.3.50.41 1500 0000 387.335,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 387.335,00 3.3.50.41 1500 0000 387.335,00
 
 TOTAL 387.335,00 TOTAL 387.335,00
 
@@ -2529,7 +3071,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência TÍTULO (AÇÃO): Implementação das Atividades 9999 2011 Legislativas
 
-5.8.99.99 1500 0000 1.350.000,00 3.3.50.41 1500 0000 1.350.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 1.350.000,00 3.3.50.41 1500 0000 1.350.000,00
 
 TOTAL 1.350.000,00 TOTAL 1.350.000,00
 
@@ -2557,7 +3099,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência TÍTULO (AÇÃO): Gestão da Política para a Juventude 9999 2544 e Desporto
 
-5.8.99.99 1500 0000 150.000,00 3.3.50.41 1500 0000 150.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 150.000,00 3.3.50.41 1500 0000 150.000,00
 
 TOTAL 150.000,00 TOTAL 150.000,00
 
@@ -2567,11 +3109,13 @@ Justificativa: Disponibilizar recursos objetivando promover as atividades do Clu
 
 PROJETO DE LEI Nº 282-25 que “Estima a Receita e fixa a Despesa do Estado de Roraima para o exercício financeiro de 2026”. AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle Emenda Nº 165
 
-ÓRGÃO: Reserva de Contingência ÓRGÃO: Secretaria de Estado da Educação e 39 17 Desporto UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Instituto de Desporto, 39.901 17.302 Contingência Juventude e Lazer do Estado de Roraima FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 08.244.030
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: Reserva de Contingência ÓRGÃO: Secretaria de Estado da Educação e 39 17 Desporto UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Instituto de Desporto, 39.901 17.302 Contingência Juventude e Lazer do Estado de Roraima FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 08.244.030
 
 TÍTULO (AÇÃO): Reserva de Contingência TÍTULO (AÇÃO): Gestão da Política para a Juventude 9999 2544 e Desporto
 
-5.8.99.99 1500 0000 1.200.000,00 3.3.50.41 1500 0000 1.200.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 1.200.000,00 3.3.50.41 1500 0000 1.200.000,00
 
 TOTAL 1.200.000,00 TOTAL 1.200.000,00
 
@@ -2585,7 +3129,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência TÍTULO (AÇÃO): Fortalecimento da Proteção Social 9999 2297 Básica
 
-5.8.99.99 1500 0000 200.000,00 3.3.50.41 1500 0000 200.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 200.000,00 3.3.50.41 1500 0000 200.000,00
 
 TOTAL 200.000,00 TOTAL 200.000,00
 
@@ -2599,7 +3143,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência TÍTULO (AÇÃO): Fortalecimento da Proteção Social 9999 2297 Básica
 
-5.8.99.99 1500 0000 400.000,00 3.3.50.41 1500 0000 400.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 400.000,00 3.3.50.41 1500 0000 400.000,00
 
 TOTAL 400.000,00 TOTAL 400.000,00
 
@@ -2613,7 +3157,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência 2297 Básica
 
-5.8.99.99 1500 0000 2.100.000,00 4.4.50.41 1500 0000 2.100.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 2.100.000,00 4.4.50.41 1500 0000 2.100.000,00
 
 TOTAL 2.100.000,00 TOTAL 2.100.000,00
 
@@ -2627,7 +3171,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência TÍTULO (AÇÃO): Fortalecimento da Proteção Social 9999 2297 Básica
 
-5.8.99.99 1500 0000 237.335,00 3.3.50.41 1500 0000 237.335,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 237.335,00 3.3.50.41 1500 0000 237.335,00
 
 TOTAL 237.335,00 TOTAL 237.335,00
 
@@ -2641,7 +3185,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência TÍTULO (AÇÃO): Fortalecimento da Proteção Social 9999 2297 Básica
 
-5.8.99.99 1500 0000 300.000,00 4.4.50.41 1500 0000 300.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 300.000,00 4.4.50.41 1500 0000 300.000,00
 
 TOTAL 300.000,00 TOTAL 300.000,00
 
@@ -2655,7 +3199,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Manutenção de Estradas Vicinais 2226
 
-5.8.99.99 1500 0000 3.237.335,00 3.3.90.39 1500 0000 3.237.335,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 3.237.335,00 3.3.90.39 1500 0000 3.237.335,00
 
 TOTAL 3.237.335,00 TOTAL 3.237.335,00
 
@@ -2671,7 +3215,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência TÍTULO (AÇÃO): Fortalecimento da Proteção Social 9999 2297 Básica
 
-5.8.99.99 1500 0000 1.000.000,00 4.4.50.41 1500 0000 1.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 1.000.000,00 4.4.50.41 1500 0000 1.000.000,00
 
 TOTAL 1.000.000,00 TOTAL 1.000.000,00
 
@@ -2685,7 +3229,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Manutenção de Estradas Vicinais 2226
 
-5.8.99.99 1500 0000 2.237.335,00 3.3.40.41 1500 0000 2.237.335,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 2.237.335,00 3.3.40.41 1500 0000 2.237.335,00
 
 TOTAL 2.237.335,00 TOTAL 2.237.335,00
 
@@ -2701,7 +3245,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência TÍTULO (AÇÃO): Manutenção de Serviços de 9999 2536 Transporte Escolar da Educação Básica
 
-5.8.99.99 1500 0000 3.237.335,00 3.3.90.92 1500 0000 3.237.335,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 3.237.335,00 3.3.90.92 1500 0000 3.237.335,00
 
 TOTAL 3.237.335,00 TOTAL 3.237.335,00
 
@@ -2715,7 +3259,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Fortalecimento da Atenção Primária 2179 à Saúde
 
-5.8.99.99 1500 0000 3.237.335,00 3.3.50.41 1500 0000 3.237.335,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 3.237.335,00 3.3.50.41 1500 0000 3.237.335,00
 
 TOTAL 3.237.335,00 TOTAL 3.237.335,00
 
@@ -2729,7 +3273,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência TÍTULO (AÇÃO): Realização de Cursos de Extensão 9999 2241 Universitária
 
-5.8.99.99 1500 0000 1.000.000,00 3.3.90.18 1500 0000 96.000,00 3.3.90.30 1500 0000 19.000,00 3.3.90.33 1500 0000 489.000,00 3.3.90.48 1500 0000 396.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 1.000.000,00 3.3.90.18 1500 0000 96.000,00 3.3.90.30 1500 0000 19.000,00 3.3.90.33 1500 0000 489.000,00 3.3.90.48 1500 0000 396.000,00
 
 TOTAL 1.000.000,00 TOTAL 1.000.000,00
 
@@ -2743,7 +3287,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência TÍTULO (AÇÃO): Desenvolvimento do Ensino 9999 2314 Superior
 
-5.8.99.99 1500 0000 500.000,00 3.3.90.30 1500 0000 100.000,00 3.3.90.39 1500 0000 100.000,00 4.4.90.52 1500 0000 300.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 500.000,00 3.3.90.30 1500 0000 100.000,00 3.3.90.39 1500 0000 100.000,00 4.4.90.52 1500 0000 300.000,00
 
 TOTAL 500.000,00 TOTAL 500.000,00
 
@@ -2757,7 +3301,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência TÍTULO (AÇÃO): Capacitação e Habilitação de 9999 2196 Profissionais para a Educação
 
-5.8.99.99 1500 0000 800.000,00 3.3.50.41 1500 0000 800.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 800.000,00 3.3.50.41 1500 0000 800.000,00
 
 TOTAL 800.000,00 TOTAL 800.000,00
 
@@ -2771,7 +3315,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência TÍTULO (AÇÃO): Gestão da Política para a Juventude 9999 2544 e Desporto
 
-5.8.99.99 1500 0000 637.335,00 3.3.50.41 1500 0000 637.335,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 637.335,00 3.3.50.41 1500 0000 637.335,00
 
 TOTAL 637.335,00 TOTAL 637.335,00
 
@@ -2785,7 +3329,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência TÍTULO (AÇÃO): Implementação de Ações das 9999 Vigilâncias Epidemiológica e Ambiental para a 2176 Prevenção e o Controle de Doenças
 
-5.8.99.99 1500 0000 300.000,00 3.3.50.41 1500 0000 300.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 300.000,00 3.3.50.41 1500 0000 300.000,00
 
 TOTAL 300.000,00 TOTAL 300.000,00
 
@@ -2799,7 +3343,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Fomento à Difusão Cultural 2425
 
-5.8.99.99 1500 0000 1.000.000,00 3.3.40.41 1500 0000 1.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 1.000.000,00 3.3.40.41 1500 0000 1.000.000,00
 
 TOTAL 1.000.000,00 TOTAL 1.000.000,00
 
@@ -2827,7 +3371,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Promoção da Identidade Étnica e 2299 Patrimônio Sócio-Cultural dos Povos Indígenas
 
-5.8.99.99 1500 0000 50.000,00 3.3.40.41 1500 0000 50.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 50.000,00 3.3.40.41 1500 0000 50.000,00
 
 TOTAL 50.000,00 TOTAL 50.000,00
 
@@ -2841,7 +3385,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Obras de Infraestrutura Urbanística 3536
 
-5.8.99.99 1500 0000 1.387.335,00 3.3.40.41 1500 0000 1.387.335,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 1.387.335,00 3.3.40.41 1500 0000 1.387.335,00
 
 TOTAL 1.387.335,00 TOTAL 1.387.335,00
 
@@ -2855,7 +3399,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Manutenção de Estradas Vicinais 2226
 
-5.8.99.99 1500 0000 500.000,00 3.3.40.41 1500 0000 500.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 500.000,00 3.3.40.41 1500 0000 500.000,00
 
 TOTAL 500.000,00 TOTAL 500.000,00
 
@@ -2869,7 +3413,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Assistência Especializada em 2174 Saúde
 
-5.8.99.99 1500 0000 2.537.335,00 3.3.90.39 1500 0000 2.537.335,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 2.537.335,00 3.3.90.39 1500 0000 2.537.335,00
 
 TOTAL 2.537.335,00 TOTAL 2.537.335,00
 
@@ -2885,7 +3429,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência TÍTULO (AÇÃO): Gestão da Política para a Juventude 9999 2544 e Desporto
 
-5.8.99.99 1500 0000 700.000,00 3.3.50.41 1500 0000 700.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 700.000,00 3.3.50.41 1500 0000 700.000,00
 
 TOTAL 700.000,00 TOTAL 700.000,00
 
@@ -2901,7 +3445,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Fomento à Difusão Cultural 2425
 
-5.8.99.99 1500 0000 2.037.000,00 3.3.40.41 1500 0000 2.037.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 2.037.000,00 3.3.40.41 1500 0000 2.037.000,00
 
 TOTAL 2.037.000,00 TOTAL 2.037.000,00
 
@@ -2911,11 +3455,15 @@ Justificativa: Disponibilizar recursos objetivando a cultura local através da r
 
 PROJETO DE LEI Nº 282-25 que “Estima a Receita e fixa a Despesa do Estado de Roraima para o exercício financeiro de 2026”. AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle Emenda Nº 189
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado de Infra-estrutura 21 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da 39.901 21.101 Contingência Infraestrutura FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 17.512.049
 
 TÍTULO (AÇÃO): Reserva de Contingência TÍTULO (AÇÃO): Execução e Gestão de Projetos de 9999 3452 Infraestrutura em Saneamento Básico
 
-5.8.99.99 1500 0000 1.200.335,00 3.3.40.41 1500 0000 1.200.335,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 1.200.335,00 3.3.40.41 1500 0000 1.200.335,00
 
 TOTAL 1.200.335,00 TOTAL 1.200.335,00
 
@@ -2929,7 +3477,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência TÍTULO (AÇÃO): Manutenção e Conservação de Bens 9999 4159 Imóveis da SECULT
 
-5.8.99.99 1500 0000 1.000.000,00 3.3.90.37 1500 0000 1.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 1.000.000,00 3.3.90.37 1500 0000 1.000.000,00
 
 TOTAL 1.000.000,00 TOTAL 1.000.000,00
 
@@ -2943,7 +3491,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência TÍTULO (AÇÃO): Manutenção de Serviços 9999 4331 Administrativos Gerais do DETRAN
 
-5.8.99.99 1500 0000 1.300.000,00 3.3.90.37 1500 0000 1.300.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 1.300.000,00 3.3.90.37 1500 0000 1.300.000,00
 
 TOTAL 1.300.000,00 TOTAL 1.300.000,00
 
@@ -2957,7 +3505,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Policiamento Preventivo 2049
 
-5.8.99.99 1500 0000 300.000,00 4.4.40.41 1500 0000 300.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 300.000,00 4.4.40.41 1500 0000 300.000,00
 
 TOTAL 300.000,00 TOTAL 300.000,00
 
@@ -2971,7 +3519,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Obras de Infraestrutura Urbanística 3536
 
-5.8.99.99 1500 0000 137.335,00 4.4.40.41 1500 0000 137.335,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 137.335,00 4.4.40.41 1500 0000 137.335,00
 
 TOTAL 137.335,00 TOTAL 137.335,00
 
@@ -2985,7 +3533,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência TÍTULO (AÇÃO): Gestão da Política para a Juventude 9999 2544 e Desporto
 
-5.8.99.99 1500 0000 500.000,00 3.3.50.41 1500 0000 500.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 500.000,00 3.3.50.41 1500 0000 500.000,00
 
 TOTAL 500.000,00 TOTAL 500.000,00
 
@@ -2999,7 +3547,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência TÍTULO (AÇÃO): Assistência Especializada em 9999 2174 Saúde
 
-5.8.99.99 1500 0000 3.237.335,00 3.3.90.39 1500 0000 3.237.335,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 3.237.335,00 3.3.90.39 1500 0000 3.237.335,00
 
 TOTAL 3.237.335,00 TOTAL 3.237.335,00
 
@@ -3013,7 +3561,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência TÍTULO (AÇÃO): Gestão da Política para a Juventude 9999 2544 e Desporto
 
-5.8.99.99 1500 0000 1.827.335,00 3.3.90.39 1500 0000 1.827.335,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 1.827.335,00 3.3.90.39 1500 0000 1.827.335,00
 
 TOTAL 1.827.335,00 TOTAL 1.827.335,00
 
@@ -3027,7 +3575,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência TÍTULO (AÇÃO): Fomento as Atividades Produtivas 9999 2235 Auto Sustentáveis em Terras Indígenas
 
-5.8.99.99 1500 0000 400.000,00 4.4.90.52 1500 0000 400.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 400.000,00 4.4.90.52 1500 0000 400.000,00
 
 TOTAL 400.000,00 TOTAL 400.000,00
 
@@ -3041,7 +3589,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência TÍTULO (AÇÃO): Desenvolvimento e Capacitação de 9999 2464 Servidores e Magistrados
 
-5.8.99.99 1500 0000 360.000,00 3.3.90.39 1500 0000 360.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 360.000,00 3.3.90.39 1500 0000 360.000,00
 
 TOTAL 360.000,00 TOTAL 360.000,00
 
@@ -3055,7 +3603,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência TÍTULO (AÇÃO): Implementação das Atividades 9999 2011 Legislativas
 
-5.8.99.99 1500 0000 650.000,00 3.3.90.39 1500 0000 650.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 650.000,00 3.3.90.39 1500 0000 650.000,00
 
 TOTAL 650.000,00 TOTAL 650.000,00
 
@@ -3069,7 +3617,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Reforma de Prédios Públicos 2414
 
-5.8.99.99 1500 0000 797.504,00 3.3.90.39 1500 0000 797.504,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 797.504,00 3.3.90.39 1500 0000 797.504,00
 
 TOTAL 797.504,00 TOTAL 797.504,00
 
@@ -3083,7 +3631,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Manutenção de Estradas Vicinais 2226
 
-5.8.99.99 1500 0000 1.939.831,00 3.3.90.39 1500 0000 1.939.831,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 1.939.831,00 3.3.90.39 1500 0000 1.939.831,00
 
 TOTAL 1.939.831,00 TOTAL 1.939.831,00
 
@@ -3097,7 +3645,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Apoio à Produção Cultural 2428
 
-5.8.99.99 1500 0000 500.000,00 3.3.50.41 1500 0000 500.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.8.99.99 1500 0000 500.000,00 3.3.50.41 1500 0000 500.000,00
 
 TOTAL 500.000,00 TOTAL 500.000,00
 
@@ -3111,7 +3659,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Regulação em Saúde Integrada TÍTULO (AÇÃO): Implementação das Políticas de 2435 2177 aos Serviços do SUS Vigilância Sanitária
 
-3.3.90.30 1500 1002 200.000,00 4.4.90.52 1500 1002 200.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 3.3.90.30 1500 1002 200.000,00 4.4.90.52 1500 1002 200.000,00
 
 TOTAL 200.000,00 TOTAL 200.000,00
 
@@ -3125,7 +3673,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Regulação em Saúde Integrada TÍTULO (AÇÃO): Assistência Especializada em 2435 2174 aos Serviços do SUS Saúde
 
-3.3.90.30 1500 1002 300.000,00 4.4.50.41 1500 1002 300.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 3.3.90.30 1500 1002 300.000,00 4.4.50.41 1500 1002 300.000,00
 
 TOTAL 300.000,00 TOTAL 300.000,00
 
@@ -3139,7 +3687,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Regulação em Saúde Integrada TÍTULO (AÇÃO): Fortalecimento da Atenção Primária 2435 2179 aos Serviços do SUS à Saúde
 
-3.3.90.30 1500 1002 1.950.000,00 3.3.50.41 1500 1002 1.950.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 3.3.90.30 1500 1002 1.950.000,00 3.3.50.41 1500 1002 1.950.000,00
 
 TOTAL 1.950.000,00 TOTAL 1.950.000,00
 
@@ -3153,7 +3701,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Regulação em Saúde Integrada TÍTULO (AÇÃO): Assistência Farmacêutica e 2435 2251 aos Serviços do SUS Insumos Estratégicos
 
-3.3.90.30 1500 1002 200.000,00 3.3.90.39 1500 1002 200.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 3.3.90.30 1500 1002 200.000,00 3.3.90.39 1500 1002 200.000,00
 
 TOTAL 200.000,00 TOTAL 200.000,00
 
@@ -3167,7 +3715,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Regulação em Saúde Integrada TÍTULO (AÇÃO): Fortalecimento da Atenção Primária 2435 2179 aos Serviços do SUS à Saúde
 
-3.3.90.30 1500 1002 100.000,00 3.3.50.41 1500 1002 100.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 3.3.90.30 1500 1002 100.000,00 3.3.50.41 1500 1002 100.000,00
 
 TOTAL 100.000,00 TOTAL 100.000,00
 
@@ -3177,11 +3725,15 @@ Justificativa: Disponibilizar recursos objetivando fortalecer as ações de apoi
 
 PROJETO DE LEI Nº 282-25 que “Estima a Receita e fixa a Despesa do Estado de Roraima para o exercício financeiro de 2026”. AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle Emenda Nº 208
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Secretaria de Estado da Saúde 20 ÓRGÃO: Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: Fundo Estadual de UNIDADE ORÇAMENTÁRIA: Fundo Estadual de 20.601 20.601 Saúde Saúde FUNCIONAL / PROGRAMÁTICA: 10.302.078 FUNCIONAL / PROGRAMÁTICA: 10.301.078
 
 TÍTULO (AÇÃO): Regulação em Saúde Integrada TÍTULO (AÇÃO): Fortalecimento da Atenção Primária 2435 2179 aos Serviços do SUS à Saúde
 
-3.3.90.30 1500 1002 150.000,00 3.3.50.41 1500 1002 150.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 3.3.90.30 1500 1002 150.000,00 3.3.50.41 1500 1002 150.000,00
 
 TOTAL 150.000,00 TOTAL 150.000,00
 
@@ -3251,7 +3803,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Manutenção e Fortalecimento da TÍTULO (AÇÃO): Ampliação da Rede Física de 2194 3481 Educação Básica Unidades Educacionais da Educação Básica
 
-3.3.90.37 1500 1001 500.000,00 3.3.90.39 1500 1001 500.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 3.3.90.37 1500 1001 500.000,00 3.3.90.39 1500 1001 500.000,00
 
 TOTAL 500.000,00 TOTAL 500.000,00
 
@@ -3265,7 +3817,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Execução das Atividades de Defesa 2016 Civil
 
-5.9.99.99 1500 0000 550.000,00 4.5.90.61 1500 0000 550.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.9.99.99 1500 0000 550.000,00 4.5.90.61 1500 0000 550.000,00
 
 TOTAL 550.000,00 TOTAL 550.000,00
 
@@ -3279,7 +3831,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Execução das Atividades de Defesa 2016 Civil
 
-5.9.99.99 1500 0000 300.000,00 4.4.90.52 1500 0000 300.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.9.99.99 1500 0000 300.000,00 4.4.90.52 1500 0000 300.000,00
 
 TOTAL 300.000,00 TOTAL 300.000,00
 
@@ -3305,7 +3857,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Fomento à Difusão Cultural 2425
 
-5.9.99.99 1500 0000 150.000,00 3.3.50.41 1500 0000 150.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.9.99.99 1500 0000 150.000,00 3.3.50.41 1500 0000 150.000,00
 
 TOTAL 150.000,00 TOTAL 150.000,00
 
@@ -3319,7 +3871,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Fomento à Difusão Cultural 2425
 
-5.9.99.99 1500 0000 150.000,00 3.3.40.41 1500 0000 150.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.9.99.99 1500 0000 150.000,00 3.3.40.41 1500 0000 150.000,00
 
 TOTAL 150.000,00 TOTAL 150.000,00
 
@@ -3351,7 +3903,7 @@ Desenvolvimento e Inovação UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMEN
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Defesa Sanitária Animal 2381
 
-5.9.99.99 1500 0000 500.000,00 3.3.90.48 1500 0000 500.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.9.99.99 1500 0000 500.000,00 3.3.90.48 1500 0000 500.000,00
 
 TOTAL 500.000,00 TOTAL 500.000,00
 
@@ -3367,7 +3919,7 @@ Desenvolvimento e Inovação UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMEN
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Defesa Sanitária Animal 2381
 
-5.9.99.99 1500 0000 300.000,00 3.3.90.39 1500 0000 300.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.9.99.99 1500 0000 300.000,00 3.3.90.39 1500 0000 300.000,00
 
 TOTAL 300.000,00 TOTAL 300.000,00
 
@@ -3383,7 +3935,7 @@ Desenvolvimento e Inovação UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMEN
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Defesa Sanitária Animal 2381
 
-5.9.99.99 1500 0000 200.000,00 4.4.90.52 1500 0000 200.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.9.99.99 1500 0000 200.000,00 4.4.90.52 1500 0000 200.000,00
 
 TOTAL 200.000,00 TOTAL 200.000,00
 
@@ -3397,7 +3949,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Manutenção e Fortalecimento da TÍTULO (AÇÃO): Capacitação e Habilitação de 2194 2196 Educação Básica Profissionais para a Educação
 
-3.3.90.37 1500 1001 1.000.000,00 3.3.50.41 1500 1001 1.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 3.3.90.37 1500 1001 1.000.000,00 3.3.50.41 1500 1001 1.000.000,00
 
 TOTAL 1.000.000,00 TOTAL 1.000.000,00
 
@@ -3447,11 +3999,13 @@ Justificativa: Destinar recursos objetivando garantir o desenvolvimento de Proje
 
 PROJETO DE LEI Nº 282-25 que “Estima a Receita e fixa a Despesa do Estado de Roraima para o exercício financeiro de 2026”. AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle Emenda Nº 227
 
-ÓRGÃO: Reserva de Contingência ÓRGÃO: Secretaria de Estado do Trabalho e Bem- 39 23 Estar Social UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Fundo Estadual de 39.901 23.601 Contingência Assistência Social FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 08.244.055
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: Reserva de Contingência ÓRGÃO: Secretaria de Estado do Trabalho e Bem- 39 23 Estar Social UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Fundo Estadual de 39.901 23.601 Contingência Assistência Social FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 08.244.055
 
 TÍTULO (AÇÃO): Reserva de CONTINGÊNCIA TÍTULO (AÇÃO): Fortalecimento da Proteção Social 9999 2244 Especial
 
-5.9.99.99 1500 0000 500.000,00 3.3.90.39 1500 0000 500.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.9.99.99 1500 0000 500.000,00 3.3.90.39 1500 0000 500.000,00
 
 TOTAL 500.000,00 TOTAL 500.000,00
 
@@ -3479,7 +4033,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Pavimentação de Rodovias TÍTULO (AÇÃO): Manutenção de Estradas Vicinais 2226 2229 Estaduais
 
-4.4.90.51 1500 0000 6.600.000,00 3.3.90.39 1500 0000 6.600.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 4.4.90.51 1500 0000 6.600.000,00 3.3.90.39 1500 0000 6.600.000,00
 
 TOTAL 6.600.000,00 TOTAL 6.600.000,00
 
@@ -3493,7 +4047,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Fomento à Difusão Cultural 2425
 
-5.9.99.99 1500 0000 3.000.000,00 3.3.90.39 1500 0000 3.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.9.99.99 1500 0000 3.000.000,00 3.3.90.39 1500 0000 3.000.000,00
 
 TOTAL 3.000.000,00 TOTAL 3.000.000,00
 
@@ -3503,11 +4057,15 @@ Justificativa: Disponibilizar recursos objetivando a difusão cultural no Estado
 
 PROJETO DE LEI Nº 282-25 que “Estima a Receita e fixa a Despesa do Estado de Roraima para o exercício financeiro de 2026”. AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle Emenda Nº 231
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado da Cultura e Turismo 34 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da 39.901 34.101 Contingência Cultura e Turismo - SECULT FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 13.392.031
 
 TÍTULO (AÇÃO): Reserva de Contingência 9999 TÍTULO (AÇÃO): Apoio à Produção Cultural 2428
 
-5.9.99.99 1500 0000 5.000.000,00 3.3.50.41 1500 0000 5.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.9.99.99 1500 0000 5.000.000,00 3.3.50.41 1500 0000 5.000.000,00
 
 TOTAL 5.000.000,00 TOTAL 5.000.000,00
 
@@ -3521,7 +4079,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Manutenção e Fortalecimento da TÍTULO (AÇÃO): Manutenção e Fortalecimento da 2194 2194 Educação Básica Educação Básica
 
-3.3.90.37 1500 1001 5.000.000,00 3.3.50.41 1500 1001 5.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 3.3.90.37 1500 1001 5.000.000,00 3.3.50.41 1500 1001 5.000.000,00
 
 TOTAL 5.000.000,00 TOTAL 5.000.000,00
 
@@ -3537,7 +4095,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Fomento à Difusão Cultural 2425
 
-5.9.99.99 1500 0000 5.000.000,00 3.3.90.39 1500 0000 5.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.9.99.99 1500 0000 5.000.000,00 3.3.90.39 1500 0000 5.000.000,00
 
 TOTAL 5.000.000,00 TOTAL 5.000.000,00
 
@@ -3551,7 +4109,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Apoio ao Desenvolvimento da TÍTULO (AÇÃO): Manutenção de Serviços 2280 4372 Produção Animal Administrativos Gerais do IATER
 
-4.4.90.52 1500 0000 3.000.000,00 3.3.90.37 1500 0000 3.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 4.4.90.52 1500 0000 3.000.000,00 3.3.90.37 1500 0000 3.000.000,00
 
 TOTAL 3.000.000,00 TOTAL 3.000.000,00
 
@@ -3565,7 +4123,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Fortalecimento da Política de TÍTULO (AÇÃO): Manutenção de Serviços 2341 4372 Segurança Alimentar e Nutricional Administrativos Gerais do IATER
 
-3.3.90.32 1500 0000 5.000.000,00 3.3.90.37 1500 0000 5.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 3.3.90.32 1500 0000 5.000.000,00 3.3.90.37 1500 0000 5.000.000,00
 
 TOTAL 5.000.000,00 TOTAL 5.000.000,00
 
@@ -3575,11 +4133,15 @@ Justificativa: Disponibilizar recursos para contribuir com o funcionamento das a
 
 PROJETO DE LEI Nº 282-25 que “Estima a Receita e fixa a Despesa do Estado de Roraima para o exercício financeiro de 2026”. AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle Emenda Nº 236
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Secretaria de Estado de Infra-estrutura 21 ÓRGÃO: Secretaria de Estado de Infra-estrutura 21 UNIDADE ORÇAMENTÁRIA: Secretaria de Estado UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da 21.101 21.101 da Infraestrutura Infraestrutura FUNCIONAL / PROGRAMÁTICA: 26.782.075 FUNCIONAL / PROGRAMÁTICA: 15.451.043
 
 TÍTULO (AÇÃO): Pavimentação de Rodovias TÍTULO (AÇÃO): Obras de Infraestrutura Urbanística 2222 3536 Federais
 
-4.4.90.51 1500 0000 2.000.000,00 4.4.90.51 1500 0000 2.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 4.4.90.51 1500 0000 2.000.000,00 4.4.90.51 1500 0000 2.000.000,00
 
 TOTAL 2.000.000,00 TOTAL 2.000.000,00
 
@@ -3589,11 +4151,15 @@ Justificativa: Disponibilizar recursos objetivando oferecer melhores condições
 
 PROJETO DE LEI Nº 282-25 que “Estima a Receita e fixa a Despesa do Estado de Roraima para o exercício financeiro de 2026”. AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle Emenda Nº 237
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Secretaria de Estado de Infra-estrutura 21 ÓRGÃO: Secretaria de Estado de Infra-estrutura 21 UNIDADE ORÇAMENTÁRIA: Secretaria de Estado UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da 21.101 21.101 da Infraestrutura Infraestrutura FUNCIONAL / PROGRAMÁTICA: 26.782.075 FUNCIONAL / PROGRAMÁTICA: 26.782.075
 
 TÍTULO (AÇÃO): Pavimentação de Rodovias TÍTULO (AÇÃO): Construção de Estradas Vicinais 2222 3340 Federais
 
-4.4.90.51 1500 0000 3.000.000,00 4.4.90.51 1500 0000 3.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 4.4.90.51 1500 0000 3.000.000,00 4.4.90.51 1500 0000 3.000.000,00
 
 TOTAL 3.000.000,00 TOTAL 3.000.000,00
 
@@ -3609,7 +4175,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Apoio ao Desenvolvimento da TÍTULO (AÇÃO): Apoio à Produção Cultural 2280 2428 Produção Animal
 
-4.4.90.52 1500 0000 500.000,00 3.3.40.41 1500 0000 500.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 4.4.90.52 1500 0000 500.000,00 3.3.40.41 1500 0000 500.000,00
 
 TOTAL 500.000,00 TOTAL 500.000,00
 
@@ -3623,7 +4189,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Manutenção de Estradas Vicinais 2226
 
-5.9.99.99 1500 0000 10.000.000,00 3.3.90.39 1500 0000 10.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.9.99.99 1500 0000 10.000.000,00 3.3.90.39 1500 0000 10.000.000,00
 
 TOTAL 10.000.000,00 TOTAL 10.000.000,00
 
@@ -3639,7 +4205,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Obras de Infraestrutura Urbanística 3536
 
-5.9.99.99 1500 0000 15.000.000,00 3.3.90.39 1500 0000 15.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.9.99.99 1500 0000 15.000.000,00 3.3.90.39 1500 0000 15.000.000,00
 
 TOTAL 15.000.000,00 TOTAL 15.000.000,00
 
@@ -3655,7 +4221,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Manutenção e Fortalecimento da TÍTULO (AÇÃO): Manutenção e Fortalecimento da 2194 2194 Educação Básica Educação Básica
 
-3.3.90.37 1500 1001 1.200.000,00 3.3.90.39 1500 1001 1.200.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 3.3.90.37 1500 1001 1.200.000,00 3.3.90.39 1500 1001 1.200.000,00
 
 TOTAL 1.200.000,00 TOTAL 1.200.000,00
 
@@ -3669,7 +4235,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Regulação em Saúde Integrada TÍTULO (AÇÃO): Reforma de Unidades de Saúde 2370 2435 aos Serviços do SUS
 
-3.3.90.30 1500 1002 1.000.000,00 4.4.40.41 1500 1002 1.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 3.3.90.30 1500 1002 1.000.000,00 4.4.40.41 1500 1002 1.000.000,00
 
 TOTAL 1.000.000,00 TOTAL 1.000.000,00
 
@@ -3721,11 +4287,13 @@ Justificativa: Disponibilizar recursos para garantir o acesso e permanência de 
 
 PROJETO DE LEI Nº 233-25 que “Estima a Receita e fixa a Despesa do Estado de Roraima para o exercício financeiro de 2026”. AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle Emenda Nº 246
 
-ÓRGÃO: Secretaria de Estado da Educação e ÓRGÃO: Secretaria de Estado da Educação e 17 17 Desporto Desporto UNIDADE ORÇAMENTÁRIA: Secretaria de Estado UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da 17.101 17.101 da Educação e Desporto Educação e Desporto FUNCIONAL / PROGRAMÁTICA: 12.368.080 FUNCIONAL / PROGRAMÁTICA: 12.368.080
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: Secretaria de Estado da Educação e ÓRGÃO: Secretaria de Estado da Educação e 17 17 Desporto Desporto UNIDADE ORÇAMENTÁRIA: Secretaria de Estado UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da 17.101 17.101 da Educação e Desporto Educação e Desporto FUNCIONAL / PROGRAMÁTICA: 12.368.080 FUNCIONAL / PROGRAMÁTICA: 12.368.080
 
 TÍTULO (AÇÃO): Manutenção e Fortalecimento da TÍTULO (AÇÃO): Manutenção e Fortalecimento da 2194 2194 Educação Básica Educação Básica
 
-3.3.90.37 1500 1001 5.000.000,00 3.3.50.41 1500 1001 5.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 3.3.90.37 1500 1001 5.000.000,00 3.3.50.41 1500 1001 5.000.000,00
 
 TOTAL 5.000.000,00 TOTAL 5.000.000,00
 
@@ -3737,7 +4305,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Obras de Infraestrutura Urbanística 3536
 
-5.9.99.99 1500 0000 3.200.000,00 3.3.40.41 1500 0000 3.200.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.9.99.99 1500 0000 3.200.000,00 3.3.40.41 1500 0000 3.200.000,00
 
 TOTAL 3.200.000,00 TOTAL 3.200.000,00
 
@@ -3747,11 +4315,15 @@ Justificativa: Disponibilizar recursos objetivando a melhor qualidade de vida do
 
 PROJETO DE LEI Nº 233-25 que “Estima a Receita e fixa a Despesa do Estado de Roraima para o exercício financeiro de 2026”. AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle Emenda Nº 248
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado de Infra-estrutura 21 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da 39.901 21.101 Contingência Infraestrutura FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 15.451.043
 
 TÍTULO (AÇÃO): Reserva de Contingência 9999 TÍTULO (AÇÃO): Obras de Infraestrutura Urbanística 3536
 
-5.9.99.99 1500 0000 13.800.000,00 3.3.90.39 1500 0000 13.800.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.9.99.99 1500 0000 13.800.000,00 3.3.90.39 1500 0000 13.800.000,00
 
 TOTAL 13.800.000,00 TOTAL 13.800.000,00
 
@@ -3765,7 +4337,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Apoio a Produção e Difusão de TÍTULO (AÇÃO): Fomento ao Desenvolvimento 2283 2300 Tecnologias Agropecuárias Sustentável dos Setores Produtivos
 
-3.3.90.32 1500 0000 1.000.000,00 4.5.60.66 1500 0000 1.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 3.3.90.32 1500 0000 1.000.000,00 4.5.60.66 1500 0000 1.000.000,00
 
 TOTAL 1.000.000,00 TOTAL 1.000.000,00
 
@@ -3779,7 +4351,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Obras de Infraestrutura Urbanística 3536
 
-5.9.99.99 1500 0000 10.000.000,00 3.3.90.39 1500 0000 10.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.9.99.99 1500 0000 10.000.000,00 3.3.90.39 1500 0000 10.000.000,00
 
 TOTAL 10.000.000,00 TOTAL 10.000.000,00
 
@@ -3793,7 +4365,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Manutenção de Estradas Vicinais 2226
 
-5.9.99.99 1500 0000 5.000.000,00 3.3.90.39 1500 0000 5.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.9.99.99 1500 0000 5.000.000,00 3.3.90.39 1500 0000 5.000.000,00
 
 TOTAL 5.000.000,00 TOTAL 5.000.000,00
 
@@ -3809,7 +4381,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Regulação em Saúde Integrada TÍTULO (AÇÃO): Atenção em Urgência e Emergência 2435 2434 aos Serviços do SUS
 
-3.3.90.30 1500 1002 3.000.000,00 3.3.90.92 1500 1002 3.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 3.3.90.30 1500 1002 3.000.000,00 3.3.90.92 1500 1002 3.000.000,00
 
 TOTAL 3.000.000,00 TOTAL 3.000.000,00
 
@@ -3823,7 +4395,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência TÍTULO (AÇÃO): Implementação das Atividades 9999 2011 Legislativas
 
-5.9.99.99 1500 0000 25.000.000,00 3.3.90.39 1500 0000 20.000.000,00 3.3.90.92 1500 0000 5.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.9.99.99 1500 0000 25.000.000,00 3.3.90.39 1500 0000 20.000.000,00 3.3.90.92 1500 0000 5.000.000,00
 
 TOTAL 25.000.000,00 TOTAL 25.000.000,00
 
@@ -3837,7 +4409,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência TÍTULO (AÇÃO): Assistência Jurídica Gratuita ao 9999 2259 Cidadão
 
-5.9.99.99 1500 0000 12.000.000,00 3.1.90.11 1500 0000 7.000.000,00 3.3.90.39 1500 0000 5.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.9.99.99 1500 0000 12.000.000,00 3.1.90.11 1500 0000 7.000.000,00 3.3.90.39 1500 0000 5.000.000,00
 
 TOTAL 12.000.000,00 TOTAL 12.000.000,00
 
@@ -3847,13 +4419,17 @@ Justificativa: Recursos para atender despesas das atividades administrativas da 
 
 PROJETO DE LEI Nº 282-25 que “Estima a Receita e fixa a Despesa do Estado de Roraima para o exercício financeiro de 2026”. AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle Emenda Nº 255
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Ministério Público de Contas do Estado de
 
 Roraima UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Ministério Público de 39.901 33.101 Contingência Contas FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 01.032.002
 
 TÍTULO (AÇÃO): Reserva de Contingência 9999 TÍTULO (AÇÃO): Fiscalização e Controle Externo 2422
 
-5.9.99.99 1500 0000 8.000.000,00 3.1.90.11 1500 0000 6.000.000,00 3.3.90.39 1500 0000 2.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.9.99.99 1500 0000 8.000.000,00 3.1.90.11 1500 0000 6.000.000,00 3.3.90.39 1500 0000 2.000.000,00
 
 TOTAL 8.000.000,00 TOTAL 8.000.000,00
 
@@ -3867,7 +4443,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Implementação das Atividades TÍTULO (AÇÃO): Implementação das Atividades 2011 2011 Legislativas Legislativas
 
-3.1.90.11 1500 0000 5.000.000,00 3.1.90.16 1500 0000 5.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 3.1.90.11 1500 0000 5.000.000,00 3.1.90.16 1500 0000 5.000.000,00
 
 TOTAL 5.000.000,00 TOTAL 5.000.000,00
 
@@ -3881,7 +4457,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência TÍTULO (AÇÃO): Realização de Fiscalização 9999 2012 Orçamentária, Financeira e Contábil
 
-5.9.99.99 1500 0000 10.000.000,00 3.1.90.11 1500 0000 10.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.9.99.99 1500 0000 10.000.000,00 3.1.90.11 1500 0000 10.000.000,00
 
 TOTAL 10.000.000,00 TOTAL 10.000.000,00
 
@@ -3891,11 +4467,15 @@ Justificativa: Recursos para atender despesas das atividades administrativas do 
 
 PROJETO DE LEI Nº 282-25 que “Estima a Receita e fixa a Despesa do Estado de Roraima para o exercício financeiro de 2026”. AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle Emenda Nº 258
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Tribunal de Justiça do Estado de Roraima 12 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Tribunal de Justiça do 39.901 12.101 Contingência Estado de Roraima FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 02.061.003
 
 TÍTULO (AÇÃO): Reserva de Contingência 9999 TÍTULO (AÇÃO): Prestação Jurisdicional 2337
 
-5.9.99.99 1500 0000 25.000.000,00 3.1.90.92 1500 0000 25.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.9.99.99 1500 0000 25.000.000,00 3.1.90.92 1500 0000 25.000.000,00
 
 TOTAL 25.000.000,00 TOTAL 25.000.000,00
 
@@ -3905,11 +4485,15 @@ Justificativa: Cumprimento da decisão objeto do Pedido de Providências CNJ nº
 
 PROJETO DE LEI Nº 282-25 que “Estima a Receita e fixa a Despesa do Estado de Roraima para o exercício financeiro de 2026”. AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle Emenda Nº 259
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Ministério Público do Estado de Roraima 25 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Ministério Público do 39.901 25.101 Contingência Estado de Roraima FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 03.091.004
 
 TÍTULO (AÇÃO): Reserva de Contingência 9999 TÍTULO (AÇÃO): Garantia dos Direitos Difusos e 2182 Coletivos
 
-5.9.99.99 1500 0000 20.000.000,00 3.1.90.92 1500 0000 20.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.9.99.99 1500 0000 20.000.000,00 3.1.90.92 1500 0000 20.000.000,00
 
 TOTAL 20.000.000,00 TOTAL 20.000.000,00
 
@@ -3923,7 +4507,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Obras de Infraestrutura Urbanística 3536
 
-5.9.99.99 1500 0000 1.400.000,00 4.4.40.41 1500 0000 1.400.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.9.99.99 1500 0000 1.400.000,00 4.4.40.41 1500 0000 1.400.000,00
 
 TOTAL 1.400.000,00 TOTAL 1.400.000,00
 
@@ -3937,7 +4521,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Obras de Infraestrutura Urbanística 3536
 
-5.9.99.99 1500 0000 1.400.000,00 4.4.40.41 1500 0000 1.400.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.9.99.99 1500 0000 1.400.000,00 4.4.40.41 1500 0000 1.400.000,00
 
 TOTAL 1.400.000,00 TOTAL 1.400.000,00
 
@@ -3951,7 +4535,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Manutenção de Rodovias Estaduais 2228
 
-5.9.99.99 1500 0000 500.000,00 3.3.90.39 1500 0000 500.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.9.99.99 1500 0000 500.000,00 3.3.90.39 1500 0000 500.000,00
 
 TOTAL 500.000,00 TOTAL 500.000,00
 
@@ -3965,7 +4549,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Manutenção de Estradas Vicinais 2226
 
-5.9.99.99 1500 0000 3.200.000,00 3.3.90.39 1500 0000 3.200.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.9.99.99 1500 0000 3.200.000,00 3.3.90.39 1500 0000 3.200.000,00
 
 TOTAL 3.200.000,00 TOTAL 3.200.000,00
 
@@ -3975,11 +4559,13 @@ Justificativa: Disponibilizar recursos objetivando a melhoria da trafegabilidade
 
 PROJETO DE LEI Nº 282-25 que “Estima a Receita e fixa a Despesa do Estado de Roraima para o exercício financeiro de 2026”. AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle Emenda Nº 264
 
-ÓRGÃO: Reserva de Contingência ÓRGÃO: Secretaria de Estado da Educação e 39 17 Desporto UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Instituto de Desporto, 39.901 17.302 Contingência Juventude e Lazer do Estado de Roraima FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 08.244.030
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: Reserva de Contingência ÓRGÃO: Secretaria de Estado da Educação e 39 17 Desporto UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Instituto de Desporto, 39.901 17.302 Contingência Juventude e Lazer do Estado de Roraima FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 08.244.030
 
 TÍTULO (AÇÃO): Reserva de Contingência TÍTULO (AÇÃO): Gestão da Política para a Juventude 9999 2544 e Desporto
 
-5.9.99.99 1500 0000 500.000,00 3.3.50.41 1500 0000 500.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.9.99.99 1500 0000 500.000,00 3.3.50.41 1500 0000 500.000,00
 
 TOTAL 500.000,00 TOTAL 500.000,00
 
@@ -3993,7 +4579,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Regulação em Saúde Integrada TÍTULO (AÇÃO): Atenção em Urgência e Emergência 2435 2434 aos Serviços do SUS
 
-3.3.90.30 1500 1002 3.000.000,00 3.3.90.92 1500 1002 3.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 3.3.90.30 1500 1002 3.000.000,00 3.3.90.92 1500 1002 3.000.000,00
 
 TOTAL 3.000.000,00 TOTAL 3.000.000,00
 
@@ -4007,7 +4593,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Manutenção de Estradas Vicinais 2226
 
-5.9.99.99 1500 0000 9.700.000,00 3.3.90.39 1500 0000 9.700.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.9.99.99 1500 0000 9.700.000,00 3.3.90.39 1500 0000 9.700.000,00
 
 TOTAL 9.700.000,00 TOTAL 9.700.000,00
 
@@ -4021,7 +4607,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Reforma de Prédios Públicos 2414
 
-5.9.99.99 1500 0000 300.000,00 3.3.90.39 1500 0000 300.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.9.99.99 1500 0000 300.000,00 3.3.90.39 1500 0000 300.000,00
 
 TOTAL 300.000,00 TOTAL 300.000,00
 
@@ -4035,7 +4621,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Manutenção e Fortalecimento da TÍTULO (AÇÃO): Manutenção e Fortalecimento da 2194 2194 Educação Básica Educação Básica
 
-3.3.90.37 1500 1001 1.000.000,00 3.3.50.41 1500 1001 1.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 3.3.90.37 1500 1001 1.000.000,00 3.3.50.41 1500 1001 1.000.000,00
 
 TOTAL 1.000.000,00 TOTAL 1.000.000,00
 
@@ -4047,7 +4633,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Manutenção e Fortalecimento da TÍTULO (AÇÃO): Manutenção e Fortalecimento da 2194 2194 Educação Básica Educação Básica
 
-3.3.90.37 1500 1001 4.000.000,00 3.3.50.41 1500 1001 4.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 3.3.90.37 1500 1001 4.000.000,00 3.3.50.41 1500 1001 4.000.000,00
 
 TOTAL 4.000.000,00 TOTAL 4.000.000,00
 
@@ -4061,7 +4647,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Manutenção e Fortalecimento da TÍTULO (AÇÃO): Ações de Informática da SEED 4511 2194 Educação Básica
 
-3.3.90.37 1500 1001 3.000.000,00 3.3.90.40 1500 1001 3.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 3.3.90.37 1500 1001 3.000.000,00 3.3.90.40 1500 1001 3.000.000,00
 
 TOTAL 3.000.000,00 TOTAL 3.000.000,00
 
@@ -4075,7 +4661,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Manutenção e Fortalecimento da TÍTULO (AÇÃO): Manutenção e Fortalecimento da 2194 2194 Educação Básica Educação Básica
 
-3.3.90.37 1500 1001 3.000.000,00 3.3.50.41 1500 1001 3.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 3.3.90.37 1500 1001 3.000.000,00 3.3.50.41 1500 1001 3.000.000,00
 
 TOTAL 3.000.000,00 TOTAL 3.000.000,00
 
@@ -4087,7 +4673,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência TÍTULO (AÇÃO): Apoio ao Desenvolvimento da 9999 2208 Produção Vegetal
 
-5.9.99.99 1500 0000 150.000,00 4.4.90.52 1500 0000 150.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.9.99.99 1500 0000 150.000,00 4.4.90.52 1500 0000 150.000,00
 
 TOTAL 150.000,00 TOTAL 150.000,00
 
@@ -4101,7 +4687,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência TÍTULO (AÇÃO): Aparelhamento de Unidades de 9999 3298 Saúde
 
-5.9.99.99 1500 0000 300.000,00 4.4.40.41 1500 0000 300.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.9.99.99 1500 0000 300.000,00 4.4.40.41 1500 0000 300.000,00
 
 TOTAL 300.000,00 TOTAL 300.000,00
 
@@ -4115,7 +4701,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Construção de Unidades de Saúde 3299
 
-5.9.99.99 1500 0000 1.000.000,00 4.4.40.41 1500 0000 1.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.9.99.99 1500 0000 1.000.000,00 4.4.40.41 1500 0000 1.000.000,00
 
 TOTAL 1.000.000,00 TOTAL 1.000.000,00
 
@@ -4131,7 +4717,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência TÍTULO (AÇÃO): Fortalecimento da Qualificação 9999 Social e Profissional do Trabalhador Formal e 2348 Informal
 
-5.9.99.99 1500 0000 20.000,00 3.3.50.41 1500 0000 20.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.9.99.99 1500 0000 20.000,00 3.3.50.41 1500 0000 20.000,00
 
 TOTAL 20.000,00 TOTAL 20.000,00
 
@@ -4147,7 +4733,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Apoio à Produção Cultural 2428
 
-5.9.99.99 1500 0000 5.530.000,00 3.3.90.39 1500 0000 5.530.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.9.99.99 1500 0000 5.530.000,00 3.3.90.39 1500 0000 5.530.000,00
 
 TOTAL 5.530.000,00 TOTAL 5.530.000,00
 
@@ -4161,7 +4747,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência TÍTULO (AÇÃO): Manutenção de Obras de Artes 9999 2227 Especiais
 
-5.9.99.99 1500 0000 5.000.000,00 3.3.90.39 1500 0000 5.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.9.99.99 1500 0000 5.000.000,00 3.3.90.39 1500 0000 5.000.000,00
 
 TOTAL 5.000.000,00 TOTAL 5.000.000,00
 
@@ -4175,7 +4761,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Manutenção e Fortalecimento da TÍTULO (AÇÃO): Manutenção e Fortalecimento da 2194 2199 Educação Básica Educação Profissional
 
-3.3.90.37 1500 1001 5.000.000,00 3.3.90.39 1500 1001 5.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 3.3.90.37 1500 1001 5.000.000,00 3.3.90.39 1500 1001 5.000.000,00
 
 TOTAL 5.000.000,00 TOTAL 5.000.000,00
 
@@ -4189,7 +4775,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Manutenção de Estradas Vicinais 2226
 
-5.9.99.99 1500 0000 5.000.000,00 3.3.90.39 1500 0000 5.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.9.99.99 1500 0000 5.000.000,00 3.3.90.39 1500 0000 5.000.000,00
 
 TOTAL 5.000.000,00 TOTAL 5.000.000,00
 
@@ -4203,7 +4789,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência TÍTULO (AÇÃO): Construção de Obras de Artes 9999 3341 Especiais
 
-5.9.99.99 1500 0000 5.000.000,00 4.4.90.51 1500 0000 5.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.9.99.99 1500 0000 5.000.000,00 4.4.90.51 1500 0000 5.000.000,00
 
 TOTAL 5.000.000,00 TOTAL 5.000.000,00
 
@@ -4217,7 +4803,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Fortalecimento da Política de TÍTULO (AÇÃO): Manutenção de Serviços de 2341 2536 Segurança Alimentar e Nutricional Transporte Escolar da Educação Básica
 
-3.3.90.32 1500 0000 5.000.000,00 3.3.90.92 1500 0000 5.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 3.3.90.32 1500 0000 5.000.000,00 3.3.90.92 1500 0000 5.000.000,00
 
 TOTAL 5.000.000,00 TOTAL 5.000.000,00
 
@@ -4227,11 +4813,15 @@ Justificativa: Disponibilizar recursos visando contribuir com a oferta dos servi
 
 PROJETO DE LEI Nº 282-25 que “Estima a Receita e fixa a Despesa do Estado de Roraima para o exercício financeiro de 2026”. AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle Emenda Nº 282
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Secretaria de Estado da Saúde 20 ÓRGÃO: Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: Fundo Estadual de UNIDADE ORÇAMENTÁRIA: Fundo Estadual de 20.601 20.601 Saúde Saúde FUNCIONAL / PROGRAMÁTICA: 10.302.078 FUNCIONAL / PROGRAMÁTICA: 10.301.078
 
 TÍTULO (AÇÃO): Regulação em Saúde Integrada TÍTULO (AÇÃO): Fortalecimento da Atenção Primária 2435 2179 aos Serviços do SUS à Saúde
 
-3.3.90.39 1500 1002 500.000,00 3.3.90.30 1500 1002 200.000,00 3.3.90.39 1500 1002 300.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 3.3.90.39 1500 1002 500.000,00 3.3.90.30 1500 1002 200.000,00 3.3.90.39 1500 1002 300.000,00
 
 TOTAL 500.000,00 TOTAL 500.000,00
 
@@ -4245,7 +4835,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Apoio a Produção e Difusão de TÍTULO (AÇÃO): Apoio a Produção e Difusão de 2283 2283 Tecnologias Agropecuárias Tecnologias Agropecuárias
 
-3.3.90.39 1500 0000 500.000,00 3.3.90.30 1500 0000 500.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 3.3.90.39 1500 0000 500.000,00 3.3.90.30 1500 0000 500.000,00
 
 TOTAL 500.000,00 TOTAL 500.000,00
 
@@ -4259,7 +4849,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Manutenção e Fortalecimento da TÍTULO (AÇÃO): Manutenção de Serviços de 2194 2536 Educação Básica Transporte Escolar da Educação Básica
 
-3.3.90.37 1500 1001 3.000.000,00 3.3.90.39 1500 1001 3.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 3.3.90.37 1500 1001 3.000.000,00 3.3.90.39 1500 1001 3.000.000,00
 
 TOTAL 3.000.000,00 TOTAL 3.000.000,00
 
@@ -4273,7 +4863,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência TÍTULO (AÇÃO): Implementação das Atividades 9999 2011 Legislativas
 
-5.9.99.99 1500 0000 1.817.000,00 3.3.50.41 1500 0000 1.817.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.9.99.99 1500 0000 1.817.000,00 3.3.50.41 1500 0000 1.817.000,00
 
 TOTAL 1.817.000,00 TOTAL 1.817.000,00
 
@@ -4287,7 +4877,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência TÍTULO (AÇÃO): Fortalecimento da Alimentação 9999 2534 Escolar da Educação Básica
 
-5.9.99.99 1500 0000 683.000,00 3.3.40.41 1500 0000 683.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.9.99.99 1500 0000 683.000,00 3.3.40.41 1500 0000 683.000,00
 
 TOTAL 683.000,00 TOTAL 683.000,00
 
@@ -4301,7 +4891,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Obras de Infraestrutura Urbanística 3536
 
-5.9.99.99 1500 0000 2.500.000,00 3.3.40.41 1500 0000 2.500.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.9.99.99 1500 0000 2.500.000,00 3.3.40.41 1500 0000 2.500.000,00
 
 TOTAL 2.500.000,00 TOTAL 2.500.000,00
 
@@ -4311,11 +4901,13 @@ Justificativa: Disponibilizar recursos objetivando a melhor qualidade de vida do
 
 PROJETO DE LEI Nº 233-25 que “Estima a Receita e fixa a Despesa do Estado de Roraima para o exercício financeiro de 2026”. AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle Emenda Nº 288
 
-ÓRGÃO: Secretaria de Estado da Educação e ÓRGÃO: Secretaria de Estado da Educação e 17 17 Desporto Desporto UNIDADE ORÇAMENTÁRIA: Secretaria de Estado UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da 17.101 17.101 da Educação e Desporto Educação e Desporto FUNCIONAL / PROGRAMÁTICA: 12.368.080 FUNCIONAL / PROGRAMÁTICA: 12.368.080
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: Secretaria de Estado da Educação e ÓRGÃO: Secretaria de Estado da Educação e 17 17 Desporto Desporto UNIDADE ORÇAMENTÁRIA: Secretaria de Estado UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da 17.101 17.101 da Educação e Desporto Educação e Desporto FUNCIONAL / PROGRAMÁTICA: 12.368.080 FUNCIONAL / PROGRAMÁTICA: 12.368.080
 
 TÍTULO (AÇÃO): Manutenção e Fortalecimento da TÍTULO (AÇÃO): Manutenção e Fortalecimento da 2194 2194 Educação Básica Educação Básica
 
-3.3.90.37 1500 1001 2.000.000,00 3.3.50.41 1500 1001 2.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 3.3.90.37 1500 1001 2.000.000,00 3.3.50.41 1500 1001 2.000.000,00
 
 TOTAL 2.000.000,00 TOTAL 2.000.000,00
 
@@ -4327,7 +4919,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Obras de Infraestrutura Urbanística 3536
 
-5.9.99.99 1500 0000 7.000.000,00 3.3.90.39 1500 0000 7.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.9.99.99 1500 0000 7.000.000,00 3.3.90.39 1500 0000 7.000.000,00
 
 TOTAL 7.000.000,00 TOTAL 7.000.000,00
 
@@ -4341,7 +4933,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Fortalecimento da Política de TÍTULO (AÇÃO): Manutenção de Serviços de 2341 2536 Segurança Alimentar e Nutricional Transporte Escolar da Educação Básica
 
-3.3.90.32 1500 0000 3.000.000,00 3.3.90.92 1500 0000 3.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 3.3.90.32 1500 0000 3.000.000,00 3.3.90.92 1500 0000 3.000.000,00
 
 TOTAL 3.000.000,00 TOTAL 3.000.000,00
 
@@ -4355,7 +4947,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Manutenção de Estradas Vicinais 2226
 
-5.9.99.99 1500 0000 4.500.000,00 3.3.90.39 1500 0000 4.500.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.9.99.99 1500 0000 4.500.000,00 3.3.90.39 1500 0000 4.500.000,00
 
 TOTAL 4.500.000,00 TOTAL 4.500.000,00
 
@@ -4369,7 +4961,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Construção de Estradas Vicinais 3340
 
-5.9.99.99 1500 0000 2.500.000,00 4.4.90.51 1500 0000 2.500.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.9.99.99 1500 0000 2.500.000,00 4.4.90.51 1500 0000 2.500.000,00
 
 TOTAL 2.500.000,00 TOTAL 2.500.000,00
 
@@ -4379,11 +4971,13 @@ Justificativa: Disponibilizar recursos objetivando a melhoria da trafegabilidade
 
 PROJETO DE LEI Nº 233-25 que “Estima a Receita e fixa a Despesa do Estado de Roraima para o exercício financeiro de 2026”. AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle Emenda Nº 293
 
-ÓRGÃO: Secretaria de Estado da Educação e ÓRGÃO: Secretaria de Estado da Educação e 17 17 Desporto Desporto UNIDADE ORÇAMENTÁRIA: Secretaria de Estado UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da 17.101 17.101 da Educação e Desporto Educação e Desporto FUNCIONAL / PROGRAMÁTICA: 12.368.080 FUNCIONAL / PROGRAMÁTICA: 12.368.080
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: Secretaria de Estado da Educação e ÓRGÃO: Secretaria de Estado da Educação e 17 17 Desporto Desporto UNIDADE ORÇAMENTÁRIA: Secretaria de Estado UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da 17.101 17.101 da Educação e Desporto Educação e Desporto FUNCIONAL / PROGRAMÁTICA: 12.368.080 FUNCIONAL / PROGRAMÁTICA: 12.368.080
 
 TÍTULO (AÇÃO): Manutenção e Fortalecimento da TÍTULO (AÇÃO): Manutenção e Fortalecimento da 2194 2194 Educação Básica Educação Básica
 
-3.3.90.37 1500 1001 3.000.000,00 3.3.90.39 1500 1001 3.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 3.3.90.37 1500 1001 3.000.000,00 3.3.90.39 1500 1001 3.000.000,00
 
 TOTAL 3.000.000,00 TOTAL 3.000.000,00
 
@@ -4395,7 +4989,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência TÍTULO (AÇÃO): Manutenção de Serviços 9999 4331 Administrativos Gerais do DETRAN
 
-5.9.99.99 1500 0000 7.300.000,00 3.3.90.39 1500 0000 7.300.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.9.99.99 1500 0000 7.300.000,00 3.3.90.39 1500 0000 7.300.000,00
 
 TOTAL 7.300.000,00 TOTAL 7.300.000,00
 
@@ -4409,7 +5003,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Educação Para o Trânsito 2288
 
-5.9.99.99 1500 0000 6.000.000,00 3.3.90.40 1500 0000 6.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.9.99.99 1500 0000 6.000.000,00 3.3.90.40 1500 0000 6.000.000,00
 
 TOTAL 6.000.000,00 TOTAL 6.000.000,00
 
@@ -4423,7 +5017,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência TÍTULO (AÇÃO): Manutenção de Serviços 9999 4331 Administrativos Gerais do DETRAN
 
-5.9.99.99 1500 0000 2.400.000,00 3.3.90.37 1500 0000 2.400.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.9.99.99 1500 0000 2.400.000,00 3.3.90.37 1500 0000 2.400.000,00
 
 TOTAL 2.400.000,00 TOTAL 2.400.000,00
 
@@ -4437,7 +5031,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Ações de Informática do DETRAN 4531
 
-5.9.99.99 1500 0000 4.300.000,00 3.3.90.40 1500 0000 4.300.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.9.99.99 1500 0000 4.300.000,00 3.3.90.40 1500 0000 4.300.000,00
 
 TOTAL 4.300.000,00 TOTAL 4.300.000,00
 
@@ -4451,7 +5045,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência TÍTULO (AÇÃO): Gestão e Regularização de Áreas de 9999 3512 Propriedade do Estado
 
-5.9.99.99 1500 0000 3.000.000,00 3.3.40.41 1500 0000 3.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.9.99.99 1500 0000 3.000.000,00 3.3.40.41 1500 0000 3.000.000,00
 
 TOTAL 3.000.000,00 TOTAL 3.000.000,00
 
@@ -4465,7 +5059,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência TÍTULO (AÇÃO): Fortalecimento da Política de 9999 Inclusão e Atenção Integral à Pessoa com 2479 Deficiência
 
-5.9.99.99 1500 0000 2.000.000,00 3.3.50.41 1500 0000 2.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.9.99.99 1500 0000 2.000.000,00 3.3.50.41 1500 0000 2.000.000,00
 
 TOTAL 2.000.000,00 TOTAL 2.000.000,00
 
@@ -4479,7 +5073,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência TÍTULO (AÇÃO): Fortalecimento da Política Pública 9999 2436 para as Mulheres
 
-5.9.99.99 1500 0000 1.000.000,00 3.3.40.41 1500 0000 1.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.9.99.99 1500 0000 1.000.000,00 3.3.40.41 1500 0000 1.000.000,00
 
 TOTAL 1.000.000,00 TOTAL 1.000.000,00
 
@@ -4493,7 +5087,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Obras de Infraestrutura Urbanística 3536
 
-5.9.99.99 1500 0000 3.000.000,00 4.4.90.51 1500 0000 3.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.9.99.99 1500 0000 3.000.000,00 4.4.90.51 1500 0000 3.000.000,00
 
 TOTAL 3.000.000,00 TOTAL 3.000.000,00
 
@@ -4507,7 +5101,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Manutenção e Fortalecimento da TÍTULO (AÇÃO): Fortalecimento da Alimentação 2194 2534 Educação Básica Escolar da Educação Básica
 
-3.3.90.30 1500 1001 2.000.000,00 3.3.90.30 1500 1001 2.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 3.3.90.30 1500 1001 2.000.000,00 3.3.90.30 1500 1001 2.000.000,00
 
 TOTAL 2.000.000,00 TOTAL 2.000.000,00
 
@@ -4523,7 +5117,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Manutenção e Fortalecimento da TÍTULO (AÇÃO): Manutenção e Fortalecimento da 2194 2194 Educação Básica Educação Básica
 
-3.3.90.30 1500 1001 5.000.000,00 3.3.50.41 1500 1001 5.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 3.3.90.30 1500 1001 5.000.000,00 3.3.50.41 1500 1001 5.000.000,00
 
 TOTAL 5.000.000,00 TOTAL 5.000.000,00
 
@@ -4539,7 +5133,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Manutenção e Fortalecimento da TÍTULO (AÇÃO): Fortalecimento da Alimentação 2194 2534 Educação Básica Escolar da Educação Básica
 
-3.3.90.30 1500 1001 2.000.000,00 3.3.90.30 1500 1001 2.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 3.3.90.30 1500 1001 2.000.000,00 3.3.90.30 1500 1001 2.000.000,00
 
 TOTAL 2.000.000,00 TOTAL 2.000.000,00
 
@@ -4555,7 +5149,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Manutenção e Fortalecimento da TÍTULO (AÇÃO): Fortalecimento da Alimentação 2194 2534 Educação Básica Escolar da Educação Básica
 
-3.3.90.30 1500 1001 1.000.000,00 3.3.90.30 1500 1001 1.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 3.3.90.30 1500 1001 1.000.000,00 3.3.90.30 1500 1001 1.000.000,00
 
 TOTAL 1.000.000,00 TOTAL 1.000.000,00
 
@@ -4571,7 +5165,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Fortalecimento da Política de TÍTULO (AÇÃO): Manutenção de Serviços de 2341 2536 Segurança Alimentar e Nutricional Transporte Escolar da Educação Básica
 
-3.3.90.32 1500 0000 1.000.000,00 3.3.90.92 1500 0000 1.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 3.3.90.32 1500 0000 1.000.000,00 3.3.90.92 1500 0000 1.000.000,00
 
 TOTAL 1.000.000,00 TOTAL 1.000.000,00
 
@@ -4585,7 +5179,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Manutenção e Fortalecimento da TÍTULO (AÇÃO): Fortalecimento da Alimentação 2194 2534 Educação Básica Escolar da Educação Básica
 
-3.3.90.30 1500 1001 14.000.000,00 3.3.90.30 1500 1001 14.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 3.3.90.30 1500 1001 14.000.000,00 3.3.90.30 1500 1001 14.000.000,00
 
 TOTAL 14.000.000,00 TOTAL 14.000.000,00
 
@@ -4601,7 +5195,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência TÍTULO (AÇÃO): Gestão da Política para a Juventude 9999 2544 e Desporto
 
-5.9.99.99 1500 0000 1.000.000,00 3.3.90.39 1500 0000 1.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.9.99.99 1500 0000 1.000.000,00 3.3.90.39 1500 0000 1.000.000,00
 
 TOTAL 1.000.000,00 TOTAL 1.000.000,00
 
@@ -4611,11 +5205,13 @@ Justificativa: Destinar recursos para contribuir com a democratização do acess
 
 PROJETO DE LEI Nº 282-25 que “Estima a Receita e fixa a Despesa do Estado de Roraima para o exercício financeiro de 2026”. AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle Emenda Nº 309
 
-ÓRGÃO: Secretaria de Estado da Agricultura, ÓRGÃO: Secretaria de Estado da Agricultura, 18 18 Desenvolvimento e Inovação Desenvolvimento e Inovação UNIDADE ORÇAMENTÁRIA: Instituto de UNIDADE ORÇAMENTÁRIA: Fundação Estadual do Assistência Técnica e Extensão Rural do Estado 18.303 Meio Ambiente e Recursos Hídricos – FEMARH 18.201 de Roraima - IATER FUNCIONAL / PROGRAMÁTICA: 20.606.058 FUNCIONAL / PROGRAMÁTICA: 18.541.082
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: Secretaria de Estado da Agricultura, ÓRGÃO: Secretaria de Estado da Agricultura, 18 18 Desenvolvimento e Inovação Desenvolvimento e Inovação UNIDADE ORÇAMENTÁRIA: Instituto de UNIDADE ORÇAMENTÁRIA: Fundação Estadual do Assistência Técnica e Extensão Rural do Estado 18.303 Meio Ambiente e Recursos Hídricos – FEMARH 18.201 de Roraima - IATER FUNCIONAL / PROGRAMÁTICA: 20.606.058 FUNCIONAL / PROGRAMÁTICA: 18.541.082
 
 TÍTULO (AÇÃO): Apoio a Produção e Difusão de TÍTULO (AÇÃO): Gestão do Monitoramento e 2283 2334 Tecnologias Agropecuárias Fiscalização Ambiental
 
-3.3.90.32 1500 0000 1.000.000,00 4.4.90.51 1500 0000 1.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 3.3.90.32 1500 0000 1.000.000,00 4.4.90.51 1500 0000 1.000.000,00
 
 TOTAL 1.000.000,00 TOTAL 1.000.000,00
 
@@ -4629,7 +5225,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Apoio a Produção e Difusão de TÍTULO (AÇÃO): Gestão do Monitoramento e 2283 2334 Tecnologias Agropecuárias Fiscalização Ambiental
 
-3.3.90.32 1500 0000 1.185.200,00 4.4.90.52 1500 0000 1.185.200,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 3.3.90.32 1500 0000 1.185.200,00 4.4.90.52 1500 0000 1.185.200,00
 
 TOTAL 1.185.200,00 TOTAL 1.185.200,00
 
@@ -4639,11 +5235,13 @@ Justificativa: Disponibilizar recursos buscando fortalecer a infraestrutura oper
 
 PROJETO DE LEI Nº 282-25 que “Estima a Receita e fixa a Despesa do Estado de Roraima para o exercício financeiro de 2026”. AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle Emenda Nº 311
 
-ÓRGÃO: Secretaria de Estado da Agricultura, ÓRGÃO: Secretaria de Estado da Agricultura, 18 18 Desenvolvimento e Inovação Desenvolvimento e Inovação UNIDADE ORÇAMENTÁRIA: Instituto de UNIDADE ORÇAMENTÁRIA: Fundação Estadual do Assistência Técnica e Extensão Rural do Estado 18.303 Meio Ambiente e Recursos Hídricos – FEMARH 18.201 de Roraima - IATER FUNCIONAL / PROGRAMÁTICA: 20.606.058 FUNCIONAL / PROGRAMÁTICA: 18.122.010
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: Secretaria de Estado da Agricultura, ÓRGÃO: Secretaria de Estado da Agricultura, 18 18 Desenvolvimento e Inovação Desenvolvimento e Inovação UNIDADE ORÇAMENTÁRIA: Instituto de UNIDADE ORÇAMENTÁRIA: Fundação Estadual do Assistência Técnica e Extensão Rural do Estado 18.303 Meio Ambiente e Recursos Hídricos – FEMARH 18.201 de Roraima - IATER FUNCIONAL / PROGRAMÁTICA: 20.606.058 FUNCIONAL / PROGRAMÁTICA: 18.122.010
 
 TÍTULO (AÇÃO): Apoio a Produção e Difusão de TÍTULO (AÇÃO): Manutenção de Serviços 2283 4333 Tecnologias Agropecuárias Administrativos Gerais da FEMARH-RR
 
-3.3.90.32 1500 0000 1.450.200,00 3.3.90.39 1500 0000 1.450.200,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 3.3.90.32 1500 0000 1.450.200,00 3.3.90.39 1500 0000 1.450.200,00
 
 TOTAL 1.450.200,00 TOTAL 1.450.200,00
 
@@ -4657,7 +5255,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Apoio a Produção e Difusão de TÍTULO (AÇÃO): Gestão do Monitoramento e 2283 2334 Tecnologias Agropecuárias Fiscalização Ambiental
 
-3.3.90.32 1500 0000 500.000,00 3.3.90.39 1500 0000 500.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 3.3.90.32 1500 0000 500.000,00 3.3.90.39 1500 0000 500.000,00
 
 TOTAL 500.000,00 TOTAL 500.000,00
 
@@ -4671,7 +5269,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Apoio a Produção e Difusão de TÍTULO (AÇÃO): Gestão do Monitoramento e 2283 2334 Tecnologias Agropecuárias Fiscalização Ambiental
 
-3.3.90.32 1500 0000 1.200.000,00 4.4.90.52 1500 0000 1.200.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 3.3.90.32 1500 0000 1.200.000,00 4.4.90.52 1500 0000 1.200.000,00
 
 TOTAL 1.200.000,00 TOTAL 1.200.000,00
 
@@ -4685,7 +5283,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Apoio a Produção e Difusão de TÍTULO (AÇÃO): Gestão do Monitoramento e 2283 2334 Tecnologias Agropecuárias Fiscalização Ambiental
 
-3.3.90.32 1500 0000 2.000.000,00 4.4.90.51 1500 0000 2.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 3.3.90.32 1500 0000 2.000.000,00 4.4.90.51 1500 0000 2.000.000,00
 
 TOTAL 2.000.000,00 TOTAL 2.000.000,00
 
@@ -4699,7 +5297,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência TÍTULO (AÇÃO): Manutenção de Serviços de 9999 2536 Transporte Escolar da Educação Básica
 
-5.9.99.99 1500 0000 5.000.000,00 3.3.90.92 1500 0000 5.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.9.99.99 1500 0000 5.000.000,00 3.3.90.92 1500 0000 5.000.000,00
 
 TOTAL 5.000.000,00 TOTAL 5.000.000,00
 
@@ -4709,11 +5307,13 @@ Justificativa: Disponibilizar recursos visando contribuir com a oferta dos servi
 
 1PROJETO DE LEI Nº 282/25 que “Estima a Receita e fixa a Despesa do Estado de Roraima para o exercício financeiro de 2026”. AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle Emenda Nº 316
 
-ÓRGÃO: Secretaria de Estado do Trabalho e Bem- ÓRGÃO: Secretaria de Estado da Educação e 23 17 Estar Social Desporto UNIDADE ORÇAMENTÁRIA: Secretaria de Estado UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da 23.101 17.101 do Trabalho e Bem-Estar Social Educação e Desporto FUNCIONAL / PROGRAMÁTICA: 08.244.085 FUNCIONAL / PROGRAMÁTICA: 12.368.080
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: Secretaria de Estado do Trabalho e Bem- ÓRGÃO: Secretaria de Estado da Educação e 23 17 Estar Social Desporto UNIDADE ORÇAMENTÁRIA: Secretaria de Estado UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da 23.101 17.101 do Trabalho e Bem-Estar Social Educação e Desporto FUNCIONAL / PROGRAMÁTICA: 08.244.085 FUNCIONAL / PROGRAMÁTICA: 12.368.080
 
 TÍTULO (AÇÃO): Fortalecimento da Política de TÍTULO (AÇÃO): Manutenção de Serviços de 2341 2536 Segurança Alimentar e Nutricional Transporte Escolar da Educação Básica
 
-3.3.90.32 1500 0000 5.000.000,00 3.3.90.92 1500 0000 5.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 3.3.90.32 1500 0000 5.000.000,00 3.3.90.92 1500 0000 5.000.000,00
 
 TOTAL 5.000.000,00 TOTAL 5.000.000,00
 
@@ -4723,11 +5323,15 @@ Justificativa: Disponibilizar recursos visando contribuir com a oferta dos servi
 
 PROJETO DE LEI Nº 282-25 que “Estima a Receita e fixa a Despesa do Estado de Roraima para o exercício financeiro de 2026”. AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle Emenda Nº 317
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Secretaria de Estado da Saúde 20 ÓRGÃO: Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: Fundo Estadual de UNIDADE ORÇAMENTÁRIA: Fundo Estadual de 20.601 20.601 Saúde Saúde FUNCIONAL / PROGRAMÁTICA: 10.302.078 FUNCIONAL / PROGRAMÁTICA: 10.302.078
 
 TÍTULO (AÇÃO): Regulação em Saúde Integrada TÍTULO (AÇÃO): Assistência Especializada em 2435 2174 aos Serviços do SUS Saúde
 
-3.3.90.30 1500 1002 5.000.000,00 3.3.90.39 1500 1002 5.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 3.3.90.30 1500 1002 5.000.000,00 3.3.90.39 1500 1002 5.000.000,00
 
 TOTAL 5.000.000,00 TOTAL 5.000.000,00
 
@@ -4743,7 +5347,7 @@ Desenvolvimento e Inovação UNIDADE ORÇAMENTÁRIA: Instituto de UNIDADE ORÇAM
 
 TÍTULO (AÇÃO): Apoio a Produção e Difusão de TÍTULO (AÇÃO): Fomento as Atividades Produtivas 2235 2283 Tecnologias Agropecuárias Auto Sustentáveis em Terras Indígenas
 
-3.3.90.39 1500 0000 700.000,00 3.3.90.30 1500 0000 700.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 3.3.90.39 1500 0000 700.000,00 3.3.90.30 1500 0000 700.000,00
 
 TOTAL 700.000,00 TOTAL 700.000,00
 
@@ -4759,7 +5363,7 @@ Desenvolvimento e Inovação UNIDADE ORÇAMENTÁRIA: Instituto de UNIDADE ORÇAM
 
 TÍTULO (AÇÃO): Apoio a Produção e Difusão de TÍTULO (AÇÃO): Fomento as Atividades Produtivas 2235 2283 Tecnologias Agropecuárias Auto Sustentáveis em Terras Indígenas
 
-3.3.90.39 1500 0000 1.000.000,00 3.3.90.30 1500 0000 1.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 3.3.90.39 1500 0000 1.000.000,00 3.3.90.30 1500 0000 1.000.000,00
 
 TOTAL 1.000.000,00 TOTAL 1.000.000,00
 
@@ -4773,7 +5377,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Apoio à Produção Cultural 2428
 
-5.9.99.99 1500 0000 3.000.000,00 3.3.90.39 1500 0000 3.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.9.99.99 1500 0000 3.000.000,00 3.3.90.39 1500 0000 3.000.000,00
 
 TOTAL 3.000.000,00 TOTAL 3.000.000,00
 
@@ -4787,7 +5391,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Apoio à Produção Cultural 2428
 
-5.9.99.99 1500 0000 2.500.000,00 3.3.50.41 1500 0000 2.500.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.9.99.99 1500 0000 2.500.000,00 3.3.50.41 1500 0000 2.500.000,00
 
 TOTAL 2.500.000,00 TOTAL 2.500.000,00
 
@@ -4801,7 +5405,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Manutenção de Estradas Vicinais 2226
 
-5.9.99.99 1500 0000 3.500.000,00 3.3.90.39 1500 0000 3.500.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.9.99.99 1500 0000 3.500.000,00 3.3.90.39 1500 0000 3.500.000,00
 
 TOTAL 3.500.000,00 TOTAL 3.500.000,00
 
@@ -4817,7 +5421,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Obras de Infraestrutura Urbanística 3536
 
-5.9.99.99 1500 0000 500.000,00 3.3.40.41 1500 0000 500.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.9.99.99 1500 0000 500.000,00 3.3.40.41 1500 0000 500.000,00
 
 TOTAL 500.000,00 TOTAL 500.000,00
 
@@ -4833,7 +5437,7 @@ e Administração UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Sec
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Ações de Informática da SEGAD 4508
 
-5.9.99.99 1500 0000 1.000.000,00 3.3.90.40 1500 0000 1.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.9.99.99 1500 0000 1.000.000,00 3.3.90.40 1500 0000 1.000.000,00
 
 TOTAL 1.000.000,00 TOTAL 1.000.000,00
 
@@ -4847,7 +5451,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Obras de Infraestrutura Urbanística 3536
 
-5.9.99.99 1500 0000 1.000.000,00 3.3.40.41 1500 0000 1.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.9.99.99 1500 0000 1.000.000,00 3.3.40.41 1500 0000 1.000.000,00
 
 TOTAL 1.000.000,00 TOTAL 1.000.000,00
 
@@ -4861,7 +5465,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Construção de Obras de Artes 3341 Especiais
 
-5.9.99.99 1500 0000 2.000.000,00 4.4.90.51 1500 0000 2.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.9.99.99 1500 0000 2.000.000,00 4.4.90.51 1500 0000 2.000.000,00
 
 TOTAL 2.000.000,00 TOTAL 2.000.000,00
 
@@ -4875,7 +5479,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Manutenção de Estradas Vicinais 2226
 
-5.9.99.99 1500 0000 2.700.000,00 3.3.90.39 1500 0000 2.700.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.9.99.99 1500 0000 2.700.000,00 3.3.90.39 1500 0000 2.700.000,00
 
 TOTAL 2.700.000,00 TOTAL 2.700.000,00
 
@@ -4889,7 +5493,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Implementação dos Serviços de 2209 Assistência Técnica e Extensão Rural
 
-5.9.99.99 1500 0000 500.000,00 3.3.50.41 1500 0000 500.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.9.99.99 1500 0000 500.000,00 3.3.50.41 1500 0000 500.000,00
 
 TOTAL 500.000,00 TOTAL 500.000,00
 
@@ -4903,7 +5507,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência TÍTULO (AÇÃO): Manutenção de Serviços 9999 4350 Administrativos Gerais da ADERR
 
-5.9.99.99 1500 0000 300.000,00 3.3.90.30 1500 0000 300.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.9.99.99 1500 0000 300.000,00 3.3.90.30 1500 0000 300.000,00
 
 TOTAL 300.000,00 TOTAL 300.000,00
 
@@ -4913,11 +5517,13 @@ Justificativa: Contribuir para que os servidores estejam devidamente equipados e
 
 PROJETO DE LEI Nº 233-25 que “Estima a Receita e fixa a Despesa do Estado de Roraima para o exercício financeiro de 2026”. AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle Emenda Nº 330
 
-ÓRGÃO: Secretaria de Estado da Educação e ÓRGÃO: Secretaria de Estado da Educação e 17 17 Desporto Desporto UNIDADE ORÇAMENTÁRIA: Secretaria de Estado UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da 17.101 17.101 da Educação e Desporto Educação e Desporto FUNCIONAL / PROGRAMÁTICA: 12.368.080 FUNCIONAL / PROGRAMÁTICA: 12.368.080
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: Secretaria de Estado da Educação e ÓRGÃO: Secretaria de Estado da Educação e 17 17 Desporto Desporto UNIDADE ORÇAMENTÁRIA: Secretaria de Estado UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da 17.101 17.101 da Educação e Desporto Educação e Desporto FUNCIONAL / PROGRAMÁTICA: 12.368.080 FUNCIONAL / PROGRAMÁTICA: 12.368.080
 
 TÍTULO (AÇÃO): Manutenção e Fortalecimento da TÍTULO (AÇÃO): Manutenção e Fortalecimento da 2194 2194 Educação Básica Educação Básica
 
-3.3.90.37 1500 1001 2.000.000,00 3.3.50.41 1500 1001 2.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 3.3.90.37 1500 1001 2.000.000,00 3.3.50.41 1500 1001 2.000.000,00
 
 TOTAL 2.000.000,00 TOTAL 2.000.000,00
 
@@ -4925,11 +5531,13 @@ Meta: Promover atividades pedagógicas complementares integradas ao currículo d
 
 PROJETO DE LEI Nº 282-25 que “Estima a Receita e fixa a Despesa do Estado de Roraima para o exercício financeiro de 2026”. AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle Emenda Nº 331
 
-ÓRGÃO: Secretaria de Estado da Educação e ÓRGÃO: Secretaria de Estado da Educação e 17 17 Desporto Desporto UNIDADE ORÇAMENTÁRIA: Secretaria de Estado UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da 17.101 17.101 da Educação e Desporto Educação e Desporto FUNCIONAL / PROGRAMÁTICA: 12.368.080 FUNCIONAL / PROGRAMÁTICA: 12.368.080
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: Secretaria de Estado da Educação e ÓRGÃO: Secretaria de Estado da Educação e 17 17 Desporto Desporto UNIDADE ORÇAMENTÁRIA: Secretaria de Estado UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da 17.101 17.101 da Educação e Desporto Educação e Desporto FUNCIONAL / PROGRAMÁTICA: 12.368.080 FUNCIONAL / PROGRAMÁTICA: 12.368.080
 
 TÍTULO (AÇÃO): Manutenção e Fortalecimento da TÍTULO (AÇÃO): Ampliação da Rede Física de 2194 3481 Educação Básica Unidades Educacionais da Educação Básica
 
-3.3.90.37 1500 1001 1.000.000,00 3.3.90.39 1500 1001 1.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 3.3.90.37 1500 1001 1.000.000,00 3.3.90.39 1500 1001 1.000.000,00
 
 TOTAL 1.000.000,00 TOTAL 1.000.000,00
 
@@ -4943,7 +5551,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Apoio à Produção Cultural 2428
 
-5.9.99.99 1500 0000 2.000.000,00 3.3.40.41 1500 0000 2.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.9.99.99 1500 0000 2.000.000,00 3.3.40.41 1500 0000 2.000.000,00
 
 TOTAL 2.000.000,00 TOTAL 2.000.000,00
 
@@ -4957,7 +5565,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Apoio à Produção Cultural 2428
 
-5.9.99.99 1500 0000 3.000.000,00 3.3.40.41 1500 0000 3.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.9.99.99 1500 0000 3.000.000,00 3.3.40.41 1500 0000 3.000.000,00
 
 TOTAL 3.000.000,00 TOTAL 3.000.000,00
 
@@ -4971,7 +5579,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Apoio à Produção Cultural 2428
 
-5.9.99.99 1500 0000 2.000.000,00 3.3.40.41 1500 0000 2.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.9.99.99 1500 0000 2.000.000,00 3.3.40.41 1500 0000 2.000.000,00
 
 TOTAL 2.000.000,00 TOTAL 2.000.000,00
 
@@ -4985,7 +5593,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Apoio à Produção Cultural 2428
 
-5.9.99.99 1500 0000 2.000.000,00 3.3.40.41 1500 0000 2.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.9.99.99 1500 0000 2.000.000,00 3.3.40.41 1500 0000 2.000.000,00
 
 TOTAL 2.000.000,00 TOTAL 2.000.000,00
 
@@ -4999,7 +5607,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Apoio à Produção Cultural 2428
 
-5.9.99.99 1500 0000 1.000.000,00 3.3.40.41 1500 0000 1.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.9.99.99 1500 0000 1.000.000,00 3.3.40.41 1500 0000 1.000.000,00
 
 TOTAL 1.000.000,00 TOTAL 1.000.000,00
 
@@ -5013,7 +5621,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Manutenção de Estradas Vicinais 2226
 
-5.9.99.99 1500 0000 2.000.000,00 3.3.90.39 1500 0000 2.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.9.99.99 1500 0000 2.000.000,00 3.3.90.39 1500 0000 2.000.000,00
 
 TOTAL 2.000.000,00 TOTAL 2.000.000,00
 
@@ -5027,7 +5635,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Manutenção de Rodovias Estaduais 2228
 
-5.9.99.99 1500 0000 3.000.000,00 3.3.90.39 1500 0000 3.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.9.99.99 1500 0000 3.000.000,00 3.3.90.39 1500 0000 3.000.000,00
 
 TOTAL 3.000.000,00 TOTAL 3.000.000,00
 
@@ -5037,11 +5645,15 @@ Justificativa: Suplementação de recursos para garantir a melhoria da sinaliza�
 
 PROJETO DE LEI Nº 282-25 que “Estima a Receita e fixa a Despesa do Estado de Roraima para o exercício financeiro de 2026”. AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle Emenda Nº 339
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Secretaria de Estado da Saúde 20 ÓRGÃO: Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: Fundo Estadual de UNIDADE ORÇAMENTÁRIA: Fundo Estadual de 20.601 20.601 Saúde Saúde FUNCIONAL / PROGRAMÁTICA: 10.302.078 FUNCIONAL / PROGRAMÁTICA: 10.302.078
 
 TÍTULO (AÇÃO): Regulação em Saúde Integrada TÍTULO (AÇÃO): Assistência Especializada em 2435 2174 aos Serviços do SUS Saúde
 
-3.3.90.30 1500 1002 3.000.000,00 3.3.90.39 1500 1002 3.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 3.3.90.30 1500 1002 3.000.000,00 3.3.90.39 1500 1002 3.000.000,00
 
 TOTAL 3.000.000,00 TOTAL 3.000.000,00
 
@@ -5055,7 +5667,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Manutenção de Rodovias Estaduais 2228
 
-5.9.99.99 1500 0000 3.500.000,00 3.3.90.39 1500 0000 3.500.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.9.99.99 1500 0000 3.500.000,00 3.3.90.39 1500 0000 3.500.000,00
 
 TOTAL 3.500.000,00 TOTAL 3.500.000,00
 
@@ -5069,7 +5681,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência TÍTULO (AÇÃO): Execução e Gestão de Projetos de 9999 3452 Infraestrutura em Saneamento Básico
 
-5.9.99.99 1500 0000 1.800.000,00 4.4.90.51 1500 0000 1.800.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.9.99.99 1500 0000 1.800.000,00 4.4.90.51 1500 0000 1.800.000,00
 
 TOTAL 1.800.000,00 TOTAL 1.800.000,00
 
@@ -5083,7 +5695,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Obras de Infraestrutura Urbanística 3536
 
-5.9.99.99 1500 0000 9.700.000,00 3.3.90.39 1500 0000 9.700.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.9.99.99 1500 0000 9.700.000,00 3.3.90.39 1500 0000 9.700.000,00
 
 TOTAL 9.700.000,00 TOTAL 9.700.000,00
 
@@ -5097,7 +5709,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Manutenção e Fortalecimento da TÍTULO (AÇÃO): Manutenção de Serviços de 2194 2536 Educação Básica Transporte Escolar da Educação Básica
 
-3.3.90.37 1500 1001 4.000.000,00 3.3.40.41 1500 1001 4.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 3.3.90.37 1500 1001 4.000.000,00 3.3.40.41 1500 1001 4.000.000,00
 
 TOTAL 4.000.000,00 TOTAL 4.000.000,00
 
@@ -5107,11 +5719,13 @@ Justificativa: Disponibilizar recursos visando contribuir com a oferta dos servi
 
 PROJETO DE LEI Nº 282-25 que “Estima a Receita e fixa a Despesa do Estado de Roraima para o exercício financeiro de 2026”. AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle Emenda Nº 344
 
-ÓRGÃO: Secretaria de Estado da Educação e ÓRGÃO: Secretaria de Estado da Educação e 17 17 Desporto Desporto UNIDADE ORÇAMENTÁRIA: Secretaria de Estado UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da 17.101 17.101 da Educação e Desporto Educação e Desporto FUNCIONAL / PROGRAMÁTICA: 12.368.080 FUNCIONAL / PROGRAMÁTICA: 12.368.080
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: Secretaria de Estado da Educação e ÓRGÃO: Secretaria de Estado da Educação e 17 17 Desporto Desporto UNIDADE ORÇAMENTÁRIA: Secretaria de Estado UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da 17.101 17.101 da Educação e Desporto Educação e Desporto FUNCIONAL / PROGRAMÁTICA: 12.368.080 FUNCIONAL / PROGRAMÁTICA: 12.368.080
 
 TÍTULO (AÇÃO): Manutenção e Fortalecimento da TÍTULO (AÇÃO): Ampliação da Rede Física de 2194 3318 Educação Básica Centros e Unidades Administrativas da Educação
 
-3.3.90.37 1500 1001 1.000.000,00 3.3.40.41 1500 1001 1.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 3.3.90.37 1500 1001 1.000.000,00 3.3.40.41 1500 1001 1.000.000,00
 
 TOTAL 1.000.000,00 TOTAL 1.000.000,00
 
@@ -5125,7 +5739,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Manutenção de Estradas Vicinais 2226
 
-5.9.99.99 1500 0000 5.000.000,00 3.3.40.41 1500 0000 5.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.9.99.99 1500 0000 5.000.000,00 3.3.40.41 1500 0000 5.000.000,00
 
 TOTAL 5.000.000,00 TOTAL 5.000.000,00
 
@@ -5139,7 +5753,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Fomento à Difusão Cultural 2425
 
-5.9.99.99 1500 0000 2.000.000,00 3.3.90.39 1500 0000 2.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.9.99.99 1500 0000 2.000.000,00 3.3.90.39 1500 0000 2.000.000,00
 
 TOTAL 2.000.000,00 TOTAL 2.000.000,00
 
@@ -5153,7 +5767,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Fomento à Difusão Cultural 2425
 
-5.9.99.99 1500 0000 5.000.000,00 3.3.90.39 1500 0000 5.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.9.99.99 1500 0000 5.000.000,00 3.3.90.39 1500 0000 5.000.000,00
 
 TOTAL 5.000.000,00 TOTAL 5.000.000,00
 
@@ -5167,7 +5781,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Apoio à Produção Cultural 2428
 
-5.9.99.99 1500 0000 2.000.000,00 3.3.90.39 1500 0000 2.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.9.99.99 1500 0000 2.000.000,00 3.3.90.39 1500 0000 2.000.000,00
 
 TOTAL 2.000.000,00 TOTAL 2.000.000,00
 
@@ -5177,11 +5791,13 @@ Justificativa: Disponibilizar recursos objetivando dar suporte a Secretaria de C
 
 PROJETO DE LEI Nº 233-25 que “Estima a Receita e fixa a Despesa do Estado de Roraima para o exercício financeiro de 2026”. AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle Emenda Nº 349
 
-ÓRGÃO: Secretaria de Estado da Educação e ÓRGÃO: Secretaria de Estado da Educação e 17 17 Desporto Desporto UNIDADE ORÇAMENTÁRIA: Secretaria de Estado UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da 17.101 17.101 da Educação e Desporto Educação e Desporto FUNCIONAL / PROGRAMÁTICA: 12.368.080 FUNCIONAL / PROGRAMÁTICA: 12.368.080
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: Secretaria de Estado da Educação e ÓRGÃO: Secretaria de Estado da Educação e 17 17 Desporto Desporto UNIDADE ORÇAMENTÁRIA: Secretaria de Estado UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da 17.101 17.101 da Educação e Desporto Educação e Desporto FUNCIONAL / PROGRAMÁTICA: 12.368.080 FUNCIONAL / PROGRAMÁTICA: 12.368.080
 
 TÍTULO (AÇÃO): Manutenção e Fortalecimento da TÍTULO (AÇÃO): Manutenção e Fortalecimento da 2194 2194 Educação Básica Educação Básica
 
-3.3.90.37 1500 1001 4.000.000,00 3.3.50.41 1500 1001 4.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 3.3.90.37 1500 1001 4.000.000,00 3.3.50.41 1500 1001 4.000.000,00
 
 TOTAL 4.000.000,00 TOTAL 4.000.000,00
 
@@ -5189,11 +5805,13 @@ META: Desenvolver ações voltadas à redução da evasão escolar e ao fortalec
 
 PROJETO DE LEI Nº 233-25 que “Estima a Receita e fixa a Despesa do Estado de Roraima para o exercício financeiro de 2026”. AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle Emenda Nº 350
 
-ÓRGÃO: Secretaria de Estado da Educação e ÓRGÃO: Secretaria de Estado da Educação e 17 17 Desporto Desporto UNIDADE ORÇAMENTÁRIA: Secretaria de Estado UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da 17.101 17.101 da Educação e Desporto Educação e Desporto FUNCIONAL / PROGRAMÁTICA: 12.368.080 FUNCIONAL / PROGRAMÁTICA: 12.368.080
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: Secretaria de Estado da Educação e ÓRGÃO: Secretaria de Estado da Educação e 17 17 Desporto Desporto UNIDADE ORÇAMENTÁRIA: Secretaria de Estado UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da 17.101 17.101 da Educação e Desporto Educação e Desporto FUNCIONAL / PROGRAMÁTICA: 12.368.080 FUNCIONAL / PROGRAMÁTICA: 12.368.080
 
 TÍTULO (AÇÃO): Manutenção e Fortalecimento da TÍTULO (AÇÃO): Fortalecimento da Alimentação 2194 2534 Educação Básica Escolar da Educação Básica
 
-3.3.90.37 1500 1001 1.000.000,00 3.3.90.30 1500 1001 1.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 3.3.90.37 1500 1001 1.000.000,00 3.3.90.30 1500 1001 1.000.000,00
 
 TOTAL 1.000.000,00 TOTAL 1.000.000,00
 
@@ -5209,7 +5827,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Manutenção e Fortalecimento da TÍTULO (AÇÃO): Manutenção de Serviços de 2194 2536 Educação Básica Transporte Escolar da Educação Básica
 
-3.3.90.37 1500 1001 1.000.000,00 3.3.40.41 1500 1001 1.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 3.3.90.37 1500 1001 1.000.000,00 3.3.40.41 1500 1001 1.000.000,00
 
 TOTAL 1.000.000,00 TOTAL 1.000.000,00
 
@@ -5223,7 +5841,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Manutenção e Conservação de Bens 4130 Imóveis da SEPI
 
-5.9.99.99 1500 0000 1.500.000,00 3.3.90.37 1500 0000 1.500.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.9.99.99 1500 0000 1.500.000,00 3.3.90.37 1500 0000 1.500.000,00
 
 TOTAL 1.500.000,00 TOTAL 1.500.000,00
 
@@ -5239,7 +5857,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Fomento à Difusão Cultural 2425
 
-5.9.99.99 1500 0000 300.000,00 3.3.40.41 1500 0000 300.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.9.99.99 1500 0000 300.000,00 3.3.40.41 1500 0000 300.000,00
 
 TOTAL 300.000,00 TOTAL 300.000,00
 
@@ -5253,7 +5871,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Obras de Infraestrutura Urbanística 3536
 
-5.9.99.99 1500 0000 2.000.000,00 3.3.40.41 1500 0000 2.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.9.99.99 1500 0000 2.000.000,00 3.3.40.41 1500 0000 2.000.000,00
 
 TOTAL 2.000.000,00 TOTAL 2.000.000,00
 
@@ -5267,7 +5885,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Manutenção de Estradas Vicinais 2226
 
-5.9.99.99 1500 0000 1.200.000,00 3.3.90.39 1500 0000 1.200.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.9.99.99 1500 0000 1.200.000,00 3.3.90.39 1500 0000 1.200.000,00
 
 TOTAL 1.200.000,00 TOTAL 1.200.000,00
 
@@ -5281,7 +5899,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Regulação em Saúde Integrada TÍTULO (AÇÃO): Assistência Especializada em 2435 2174 aos Serviços do SUS Saúde
 
-3.3.90.30 1500 1002 5.000.000,00 3.3.90.39 1500 1002 5.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 3.3.90.30 1500 1002 5.000.000,00 3.3.90.39 1500 1002 5.000.000,00
 
 TOTAL 5.000.000,00 TOTAL 5.000.000,00
 
@@ -5295,7 +5913,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Administração de Recursos 4429 Humanos da SEJUC
 
-5.9.99.99 1500 0000 4.500.000,00 3.1.90.11 1500 0000 4.500.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.9.99.99 1500 0000 4.500.000,00 3.1.90.11 1500 0000 4.500.000,00
 
 TOTAL 4.500.000,00 TOTAL 4.500.000,00
 
@@ -5309,7 +5927,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Construção de Obras de Artes 3341 Especiais
 
-5.9.99.99 1500 0000 1.000.000,00 4.4.90.51 1500 0000 1.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.9.99.99 1500 0000 1.000.000,00 4.4.90.51 1500 0000 1.000.000,00
 
 TOTAL 1.000.000,00 TOTAL 1.000.000,00
 
@@ -5325,7 +5943,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Construção de Prédios Públicos 3467
 
-5.9.99.99 1500 0000 500.000,00 4.4.90.51 1500 0000 500.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.9.99.99 1500 0000 500.000,00 4.4.90.51 1500 0000 500.000,00
 
 TOTAL 500.000,00 TOTAL 500.000,00
 
@@ -5339,7 +5957,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Fortalecimento da Política de TÍTULO (AÇÃO): Manutenção de Serviços de 2341 2536 Segurança Alimentar e Nutricional Transporte Escolar da Educação Básica
 
-3.3.90.32 1500 0000 4.000.000,00 3.3.90.92 1500 0000 4.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 3.3.90.32 1500 0000 4.000.000,00 3.3.90.92 1500 0000 4.000.000,00
 
 TOTAL 4.000.000,00 TOTAL 4.000.000,00
 
@@ -5353,7 +5971,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Apoio a Produção e Difusão de TÍTULO (AÇÃO): Apoio Financeiro ao Setor Produtivo 2283 2356 Tecnologias Agropecuárias - FUNDER
 
-3.3.90.32 1500 0000 5.000.000,00 4.5.60.66 1500 0000 5.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 3.3.90.32 1500 0000 5.000.000,00 4.5.60.66 1500 0000 5.000.000,00
 
 TOTAL 5.000.000,00 TOTAL 5.000.000,00
 
@@ -5367,7 +5985,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Fomento à Difusão Cultural 2425
 
-5.9.99.99 1500 0000 4.000.000,00 3.3.90.39 1500 0000 4.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.9.99.99 1500 0000 4.000.000,00 3.3.90.39 1500 0000 4.000.000,00
 
 TOTAL 4.000.000,00 TOTAL 4.000.000,00
 
@@ -5377,11 +5995,15 @@ Justificativa: Disponibilizar recursos objetivando dar suporte às atividades cu
 
 PROJETO DE LEI Nº 282-25 que “Estima a Receita e fixa a Despesa do Estado de Roraima para o exercício financeiro de 2026”. AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle Emenda Nº 363
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado da Cultura e Turismo 34 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da 39.901 34.101 Contingência Cultura e Turismo - SECULT FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 13.392.031
 
 TÍTULO (AÇÃO): Reserva de Contingência 9999 TÍTULO (AÇÃO): Apoio à Produção Cultural 2428
 
-5.9.99.99 1500 0000 1.000.000,00 3.3.40.41 1500 0000 1.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.9.99.99 1500 0000 1.000.000,00 3.3.40.41 1500 0000 1.000.000,00
 
 TOTAL 1.000.000,00 TOTAL 1.000.000,00
 
@@ -5395,7 +6017,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Apoio à Produção Cultural 2428
 
-5.9.99.99 1500 0000 1.000.000,00 3.3.40.41 1500 0000 1.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.9.99.99 1500 0000 1.000.000,00 3.3.40.41 1500 0000 1.000.000,00
 
 TOTAL 1.000.000,00 TOTAL 1.000.000,00
 
@@ -5409,7 +6031,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Apoio à Produção Cultural 2428
 
-5.9.99.99 1500 0000 2.000.000,00 3.3.40.41 1500 0000 2.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.9.99.99 1500 0000 2.000.000,00 3.3.40.41 1500 0000 2.000.000,00
 
 TOTAL 2.000.000,00 TOTAL 2.000.000,00
 
@@ -5423,7 +6045,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Apoio à Produção Cultural 2428
 
-5.9.99.99 1500 0000 1.000.000,00 3.3.40.41 1500 0000 1.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.9.99.99 1500 0000 1.000.000,00 3.3.40.41 1500 0000 1.000.000,00
 
 TOTAL 1.000.000,00 TOTAL 1.000.000,00
 
@@ -5437,7 +6059,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Apoio à Produção Cultural 2428
 
-5.9.99.99 1500 0000 1.000.000,00 3.3.40.41 1500 0000 1.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.9.99.99 1500 0000 1.000.000,00 3.3.40.41 1500 0000 1.000.000,00
 
 TOTAL 1.000.000,00 TOTAL 1.000.000,00
 
@@ -5447,11 +6069,15 @@ Justificativa: Disponibilizar recursos objetivando dar suporte às atividades cu
 
 PROJETO DE LEI Nº 282-25 que “Estima a Receita e fixa a Despesa do Estado de Roraima para o exercício financeiro de 2026”. AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle Emenda Nº 368
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado da Cultura e Turismo 34 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da 39.901 34.101 Contingência Cultura e Turismo - SECULT FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 13.392.031
 
 TÍTULO (AÇÃO): Reserva de Contingência 9999 TÍTULO (AÇÃO): Apoio à Produção Cultural 2428
 
-5.9.99.99 1500 0000 5.000.000,00 3.3.50.41 1500 0000 5.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.9.99.99 1500 0000 5.000.000,00 3.3.50.41 1500 0000 5.000.000,00
 
 TOTAL 5.000.000,00 TOTAL 5.000.000,00
 
@@ -5465,7 +6091,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Manutenção de Rodovias Estaduais 2228
 
-5.9.99.99 1500 0000 1.500.000,00 3.3.90.39 1500 0000 1.500.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.9.99.99 1500 0000 1.500.000,00 3.3.90.39 1500 0000 1.500.000,00
 
 TOTAL 1.500.000,00 TOTAL 1.500.000,00
 
@@ -5474,6 +6100,10 @@ META: Serviços de conservação, manutenção e recuperação de vias públicas
 Justificativa: Disponibilizar recursos objetivando a melhoria da trafegabilidade, bem como facilitar o escoamento da produção no município de Mucajai, com execução através de Emenda Parlamentar Coletiva.
 
 PROJETO DE LEI Nº 282-25 que “Estima a Receita e fixa a Despesa do Estado de Roraima para o exercício financeiro de 2026”. AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle Emenda Nº 370
+
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
 
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado da Educação e
 
@@ -5503,6 +6133,10 @@ Justificativa: Recursos para atender despesas das atividades administrativas da 
 
 PROJETO DE LEI Nº 282-25 que “Estima a Receita e fixa a Despesa do Estado de Roraima para o exercício financeiro de 2026”. AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle Emenda Nº 372
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Assembleia Legislativa do Estado de
 
 Roraima UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Assembleia Legislativa 39.901 01.101 Contingência do Estado de Roraima FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 01.031.001
@@ -5521,7 +6155,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Manutenção de Serviços 4331 Administrativos Gerais do DETRAN
 
-5.9.99.99 1500 0000 2.592.000,00 3.3.90.39 1500 0000 2.592.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.9.99.99 1500 0000 2.592.000,00 3.3.90.39 1500 0000 2.592.000,00
 
 TOTAL 2.592.000,00 TOTAL 2.592.000,00
 
@@ -5531,11 +6165,15 @@ Justificativa: Disponibilizar recursos objetivando para atender as ações desen
 
 PROJETO DE LEI Nº 282-25 que “Estima a Receita e fixa a Despesa do Estado de Roraima para o exercício financeiro de 2026”. AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle Emenda Nº 374
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado da Segurança Pública 19 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Departamento Estadual 39.901 19.301 Contingência de Trânsito de Roraima FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 06.122.010
 
 TÍTULO (AÇÃO): Reserva de Contingência 9999 TÍTULO (AÇÃO): Ações de Informática do DETRAN 4531
 
-5.9.99.99 1500 0000 1.415.000,00 3.3.90.40 1500 0000 1.415.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.9.99.99 1500 0000 1.415.000,00 3.3.90.40 1500 0000 1.415.000,00
 
 TOTAL 1.415.000,00 TOTAL 1.415.000,00
 
@@ -5549,7 +6187,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Educação Para o Trânsito 2288
 
-5.9.99.99 1500 0000 1.584.800,00 3.3.90.39 1500 0000 1.584.800,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.9.99.99 1500 0000 1.584.800,00 3.3.90.39 1500 0000 1.584.800,00
 
 TOTAL 1.584.800,00 TOTAL 1.584.800,00
 
@@ -5563,7 +6201,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Emissão e Renovação da Carteira 2046 Nacional de Habilitação
 
-5.9.99.99 1500 0000 400.000,00 3.3.90.39 1500 0000 400.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.9.99.99 1500 0000 400.000,00 3.3.90.39 1500 0000 400.000,00
 
 TOTAL 400.000,00 TOTAL 400.000,00
 
@@ -5577,7 +6215,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Apoio à Produção Cultural 2428
 
-5.9.99.99 1500 0000 150.000,00 3.3.50.41 1500 0000 150.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.9.99.99 1500 0000 150.000,00 3.3.50.41 1500 0000 150.000,00
 
 TOTAL 150.000,00 TOTAL 150.000,00
 
@@ -5601,6 +6239,10 @@ Justificativa: Promover a prática esportiva e a integração no cenário univer
 
 PROJETO DE LEI Nº 282-25 que “Estima a Receita e fixa a Despesa do Estado de Roraima para o exercício financeiro de 2026”. AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle Emenda Nº 379
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado da Educação e
 
 Desporto UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Instituto de Desporto, 39.901 17.302 Contingência Juventude e Lazer do Estado de Roraima FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 08.244.030
@@ -5619,7 +6261,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Fortalecimento da Política de TÍTULO (AÇÃO): Manutenção e Fortalecimento da 2341 2194 Segurança Alimentar e Nutricional Educação Básica
 
-3.3.90.32 1500 0000 1.000.000,00 3.3.50.41 1500 0000 1.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 3.3.90.32 1500 0000 1.000.000,00 3.3.50.41 1500 0000 1.000.000,00
 
 TOTAL 1.000.000,00 TOTAL 1.000.000,00
 
@@ -5631,7 +6273,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Fortalecimento da Política de TÍTULO (AÇÃO): Manutenção e Fortalecimento da 2341 2194 Segurança Alimentar e Nutricional Educação Básica
 
-3.3.90.32 1500 0000 1.000.000,00 3.3.50.41 1500 0000 1.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 3.3.90.32 1500 0000 1.000.000,00 3.3.50.41 1500 0000 1.000.000,00
 
 TOTAL 1.000.000,00 TOTAL 1.000.000,00
 
@@ -5639,11 +6281,13 @@ META: Destinação de recursos para a execução de ações de apoio psicopedag�
 
 PROJETO DE LEI Nº 282-25 que “Estima a Receita e fixa a Despesa do Estado de Roraima para o exercício financeiro de 2026”. AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle Emenda Nº 382
 
-ÓRGÃO: Secretaria de Estado da Educação e ÓRGÃO: Secretaria de Estado da Educação e 17 17 Desporto Desporto UNIDADE ORÇAMENTÁRIA: Secretaria de Estado UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da 17.101 17.101 da Educação e Desporto Educação e Desporto FUNCIONAL / PROGRAMÁTICA: 12.368.080 FUNCIONAL / PROGRAMÁTICA: 04.122.010
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: Secretaria de Estado da Educação e ÓRGÃO: Secretaria de Estado da Educação e 17 17 Desporto Desporto UNIDADE ORÇAMENTÁRIA: Secretaria de Estado UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da 17.101 17.101 da Educação e Desporto Educação e Desporto FUNCIONAL / PROGRAMÁTICA: 12.368.080 FUNCIONAL / PROGRAMÁTICA: 04.122.010
 
 TÍTULO (AÇÃO): Manutenção e Fortalecimento da TÍTULO (AÇÃO): Ações de Informática da SEED 2194 4511 Educação Básica
 
-3.3.90.30 1500 1001 10.000.000,00 3.3.90.39 1500 1001 10.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 3.3.90.30 1500 1001 10.000.000,00 3.3.90.39 1500 1001 10.000.000,00
 
 TOTAL 10.000.000,00 TOTAL 10.000.000,00
 
@@ -5657,7 +6301,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Regulação em Saúde Integrada TÍTULO (AÇÃO): Assistência Especializada em 2435 2174 aos Serviços do SUS Saúde
 
-3.3.90.30 1500 1002 5.000.000,00 3.3.90.92 1500 1002 5.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 3.3.90.30 1500 1002 5.000.000,00 3.3.90.92 1500 1002 5.000.000,00
 
 TOTAL 5.000.000,00 TOTAL 5.000.000,00
 
@@ -5667,11 +6311,15 @@ Justificativa: Disponibilizar recursos visando contribuir com a oferta dos servi
 
 PROJETO DE LEI Nº 282-25 que “Estima a Receita e fixa a Despesa do Estado de Roraima para o exercício financeiro de 2026”. AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle Emenda Nº 384
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Secretaria de Estado da Saúde 20 ÓRGÃO: Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: Fundo Estadual de UNIDADE ORÇAMENTÁRIA: Fundo Estadual de 20.601 20.601 Saúde Saúde FUNCIONAL / PROGRAMÁTICA: 10.302.078 FUNCIONAL / PROGRAMÁTICA: 10.302.078
 
 TÍTULO (AÇÃO): Regulação em Saúde Integrada TÍTULO (AÇÃO): Assistência Especializada em 2435 2174 aos Serviços do SUS Saúde
 
-3.3.90.30 1500 1002 3.500.000,00 3.3.50.41 1500 1002 3.500.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 3.3.90.30 1500 1002 3.500.000,00 3.3.50.41 1500 1002 3.500.000,00
 
 TOTAL 3.500.000,00 TOTAL 3.500.000,00
 
@@ -5681,11 +6329,15 @@ Justificativa: Disponibilizar recursos visando contribuir com a oferta dos servi
 
 PROJETO DE LEI Nº 282-25 que “Estima a Receita e fixa a Despesa do Estado de Roraima para o exercício financeiro de 2026”. AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle Emenda Nº 385
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado da Cultura e Turismo 34 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da 39.901 34.101 Contingência Cultura e Turismo - SECULT FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 13.392.031
 
 TÍTULO (AÇÃO): Reserva de Contingência 9999 TÍTULO (AÇÃO): Apoio à Produção Cultural 2428
 
-5.9.99.99 1500 0000 5.000.000,00 3.3.90.39 1500 0000 5.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.9.99.99 1500 0000 5.000.000,00 3.3.90.39 1500 0000 5.000.000,00
 
 TOTAL 5.000.000,00 TOTAL 5.000.000,00
 
@@ -5699,7 +6351,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Apoio à Produção Cultural 2428
 
-5.9.99.99 1500 0000 2.000.000,00 3.3.90.39 1500 0000 2.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.9.99.99 1500 0000 2.000.000,00 3.3.90.39 1500 0000 2.000.000,00
 
 TOTAL 2.000.000,00 TOTAL 2.000.000,00
 
@@ -5713,7 +6365,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Apoio à Produção Cultural 2428
 
-5.9.99.99 1500 0000 3.000.000,00 3.3.90.39 1500 0000 3.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.9.99.99 1500 0000 3.000.000,00 3.3.90.39 1500 0000 3.000.000,00
 
 TOTAL 3.000.000,00 TOTAL 3.000.000,00
 
@@ -5729,7 +6381,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência TÍTULO (AÇÃO): Administração de Recursos 9999 4416 Humanos da PMRR
 
-5.9.99.99 1500 0000 3.000.000,00 3.1.90.12 1500 0000 3.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.9.99.99 1500 0000 3.000.000,00 3.1.90.12 1500 0000 3.000.000,00
 
 TOTAL 3.000.000,00 TOTAL 3.000.000,00
 
@@ -5743,7 +6395,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Assistência Especializada em 2174 Saúde
 
-5.9.99.99 1500 0000 2.253.595,00 3.3.90.39 1500 0000 2.253.595,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.9.99.99 1500 0000 2.253.595,00 3.3.90.39 1500 0000 2.253.595,00
 
 TOTAL 2.253.595,00 TOTAL 2.253.595,00
 
@@ -5757,7 +6409,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Regulação em Saúde Integrada TÍTULO (AÇÃO): Assistência Especializada em 2435 2174 aos Serviços do SUS Saúde
 
-3.3.90.30 1500 1002 11.600.000,00 3.3.90.39 1500 1002 11.600.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 3.3.90.30 1500 1002 11.600.000,00 3.3.90.39 1500 1002 11.600.000,00
 
 TOTAL 11.600.000,00 TOTAL 11.600.000,00
 
@@ -5767,11 +6419,15 @@ Justificativa: Disponibilizar recursos visando facilitar o acesso a exames e con
 
 PROJETO DE LEI Nº 282-25 que “Estima a Receita e fixa a Despesa do Estado de Roraima para o exercício financeiro de 2026”. AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle Emenda Nº 391
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Secretaria de Estado da Saúde 20 ÓRGÃO: Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: Fundo Estadual de UNIDADE ORÇAMENTÁRIA: Fundo Estadual de 20.601 20.601 Saúde Saúde FUNCIONAL / PROGRAMÁTICA: 10.302.078 FUNCIONAL / PROGRAMÁTICA: 10.302.078
 
 TÍTULO (AÇÃO): Regulação em Saúde Integrada TÍTULO (AÇÃO): Assistência Especializada em 2435 2174 aos Serviços do SUS Saúde
 
-3.3.90.30 1500 1002 5.000.000,00 3.3.90.92 1500 1002 5.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 3.3.90.30 1500 1002 5.000.000,00 3.3.90.92 1500 1002 5.000.000,00
 
 TOTAL 5.000.000,00 TOTAL 5.000.000,00
 
@@ -5781,11 +6437,15 @@ Justificativa: Disponibilizar recursos visando contribuir com a oferta dos servi
 
 PROJETO DE LEI Nº 282-25 que “Estima a Receita e fixa a Despesa do Estado de Roraima para o exercício financeiro de 2026”. AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle Emenda Nº 392
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Secretaria de Estado da Saúde 20 ÓRGÃO: Secretaria de Estado da Saúde 20 UNIDADE ORÇAMENTÁRIA: Fundo Estadual de UNIDADE ORÇAMENTÁRIA: Fundo Estadual de 20.601 20.601 Saúde Saúde FUNCIONAL / PROGRAMÁTICA: 10.302.078 FUNCIONAL / PROGRAMÁTICA: 10.302.078
 
 TÍTULO (AÇÃO): Regulação em Saúde Integrada TÍTULO (AÇÃO): Assistência Especializada em 2435 2174 aos Serviços do SUS Saúde
 
-3.3.90.30 1500 1002 5.000.000,00 3.3.50.41 1500 1002 5.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 3.3.90.30 1500 1002 5.000.000,00 3.3.50.41 1500 1002 5.000.000,00
 
 TOTAL 5.000.000,00 TOTAL 5.000.000,00
 
@@ -5799,7 +6459,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Manutenção de Estradas Vicinais 2226
 
-5.9.99.99 1500 0000 15.000.000,00 3.3.90.39 1500 0000 15.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.9.99.99 1500 0000 15.000.000,00 3.3.90.39 1500 0000 15.000.000,00
 
 TOTAL 15.000.000,00 TOTAL 15.000.000,00
 
@@ -5811,11 +6471,13 @@ Emenda Parlamentar Coletiva.
 
 PROJETO DE LEI Nº 233-25 que “Estima a Receita e fixa a Despesa do Estado de Roraima para o exercício financeiro de 2026”. AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle Emenda Nº 394
 
-ÓRGÃO: Secretaria de Estado do Trabalho e Bem- ÓRGÃO: Secretaria de Estado da Educação e 23 17 Estar Social Desporto UNIDADE ORÇAMENTÁRIA: Secretaria de Estado UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da 23.101 17.101 do Trabalho e Bem-Estar Social Educação e Desporto FUNCIONAL / PROGRAMÁTICA: 08.244.085 FUNCIONAL / PROGRAMÁTICA: 12.368.080
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO ÓRGÃO: Secretaria de Estado do Trabalho e Bem- ÓRGÃO: Secretaria de Estado da Educação e 23 17 Estar Social Desporto UNIDADE ORÇAMENTÁRIA: Secretaria de Estado UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da 23.101 17.101 do Trabalho e Bem-Estar Social Educação e Desporto FUNCIONAL / PROGRAMÁTICA: 08.244.085 FUNCIONAL / PROGRAMÁTICA: 12.368.080
 
 TÍTULO (AÇÃO): Fortalecimento da Política de TÍTULO (AÇÃO): Manutenção de Serviços de 2341 2536 Segurança Alimentar e Nutricional Transporte Escolar da Educação Básica
 
-3.3.90.32 1500 0000 3.000.000,00 3.3.90.92 1500 0000 3.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 3.3.90.32 1500 0000 3.000.000,00 3.3.90.92 1500 0000 3.000.000,00
 
 TOTAL 3.000.000,00 TOTAL 3.000.000,00
 
@@ -5829,7 +6491,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Atenção em Urgência e TÍTULO (AÇÃO): Assistência Especializada em 2434 2174 Emergência Saúde
 
-3.3.90.39 1500 1002 2.400.000,00 3.3.90.39 1500 1002 2.400.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 3.3.90.39 1500 1002 2.400.000,00 3.3.90.39 1500 1002 2.400.000,00
 
 TOTAL 2.400.000,00 TOTAL 2.400.000,00
 
@@ -5843,7 +6505,7 @@ AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação 
 
 TÍTULO (AÇÃO): Reserva de contingência 9999 TÍTULO (AÇÃO): Obras de Infraestrutura Urbanística 3536
 
-5.9.99.99 1500 0000 3.000.000,00 3.3.90.39 1500 0000 3.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.9.99.99 1500 0000 3.000.000,00 3.3.90.39 1500 0000 3.000.000,00
 
 TOTAL 3.000.000,00 TOTAL 3.000.000,00
 
@@ -5853,11 +6515,15 @@ Justificativa: Disponibilizar recursos objetivando a manutenção e conservaçã
 
 PROJETO DE LEI Nº 282-25 que “Estima a Receita e fixa a Despesa do Estado de Roraima para o exercício financeiro de 2026”. AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle Emenda Nº 397
 
+TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( x ) Aditiva ( ) Aglutinativa ( )
+
+ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO
+
 ÓRGÃO: Reserva de Contingência 39 ÓRGÃO: Secretaria de Estado de Infra-estrutura 21 UNIDADE ORÇAMENTÁRIA: Reserva de UNIDADE ORÇAMENTÁRIA: Secretaria de Estado da 39.901 21.101 Contingência Infraestrutura FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 26.782.075
 
 TÍTULO (AÇÃO): Reserva de Contingência 9999 TÍTULO (AÇÃO): Manutenção de Estradas Vicinais 2226
 
-5.9.99.99 1500 0000 7.000.000,00 3.3.90.39 1500 0000 7.000.000,00
+NATUREZA DA NATUREZA DA FONTE CD. ACOMP. VALOR (R$) FONTE CD. ACOMP. VALOR (R$) DESPESA DESPESA 5.9.99.99 1500 0000 7.000.000,00 3.3.90.39 1500 0000 7.000.000,00
 
 TOTAL 7.000.000,00 TOTAL 7.000.000,00
 

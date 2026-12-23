@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-\ 1 .\ /1 ASSEMBLEIA LEGISLATIVA DO ESTADO DE R( )RAfMA ,W •' 1, .\lnazIiia Patrimônio dos Bi'asileiiis A,SFMRI FIA
+\ 1 .\ /1 ASSEMBLEIA LEGISLATIVA DO ESTADO DE R( )RAfMA ,W •' 1, .\lnazIiia Patrimônio dos Bi'asileiiis A,SFMRI FIA LEGISLATIVA
 
 EMENDA CONSTITUCIONAL N° 049/17.
 
@@ -35,7 +35,7 @@ V - proteger a fauna e a flora, vedadas, na forma da lei, as práticas que coloq
 
 **§2°.** Para fins do disposto na parte final do inciso V do §J0 deste artigo, não se consideram cruéis as manifestações culturais previstas no art. 159 e registradas como bem de natureza imaterial integrante do patrimônio cultural brasileiro, desde que regulamentadas em lei específica que assegure o bem-estar dos animais envolvidos". (NR)
 
-Ç ASSEMBLEIA LEOISLATIVA 11)0 ESTAI)( )DE RORAIMA \inazonia Patrtiuoiuo dos Biasi leiros fo ASSFMFI FIA
+Ç ASSEMBLEIA LEOISLATIVA 11)0 ESTAI)( )DE RORAIMA \inazonia Patrtiuoiuo dos Biasi leiros fo ASSFMFI FIA LEGISLATIVA
 
 **Art. 2°.** Esta Emenda Constitucional entra em vigor na data de sua publicação.
 

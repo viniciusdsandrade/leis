@@ -41,15 +41,19 @@ mm
 
 Ação: Operacionalização do Fundo de Desenvolvimento Florestal do Estado de Roraima.
 
-Cód/Função: 18 -Gestão Ambiental Cód/Subfunção: 541 - Preservação e Conservação
+Cód/Função: 18 -Gestão Ambiental Cód/Subfunção: 541 - Preservação e Conservação Ambiental
 
 Tipo: Atividade Unid. Executora: FUNDEFER Mod. Implementação: Direta
 
 Produto: Fundo Operacionalizado Unid. Medida: Unidade Região: Estado
 
-Quantidade 01 01 01 01
+Metas Físicas 2009 2010 2011 TOTAL Quantidade 01 01 01 01
 
-Despesa Corrente: 0,00 0,00 0,00 0,00 Despesa de Capital: 0,00 0,00 0,00 0,00
+Dados Financeiros
+
+Fonte: Recursos Próprios - FUNDPE/RR
+
+Natureza da Despesa 2009 2010 2011 TOTAL Despesa Corrente: 0,00 0,00 0,00 0,00 Despesa de Capital: 0,00 0,00 0,00 0,00
 
 Subtotal: 0,00 0,00 0,00 0,00
 
@@ -67,15 +71,19 @@ ATRIBUTOS DE PROGRAMAS
 
 Ação: Desenvolvimento Florestal Sustentável.
 
-Cód/Função: 18 - Gestão Ambiental Cód/Subfunção: 541 Preservação e Conservação
+Cód/Função: 18 - Gestão Ambiental Cód/Subfunção: 541 Preservação e Conservação Ambiental
 
 Tipo: Atividade Unid. Executora: IDEFER Mod. Implementação: Direta
 
 Produto: Projeto Implantado Unid. Medida: Unidade Região: Estado
 
-Quantidade 02 02 03 07
+Metas Físicas 2009 2010 2011 TOTAL Quantidade 02 02 03 07
 
-Despesa Corrente: 850.000,00 935.000,00 1.028.500,00 2.813.500,00 Despesa de Capital: 150.000,00 165.000,00 181.500,00 496.500,00
+Dados Financeiros
+
+Fonte: Recursos Próprios - FUNDPE/RR
+
+Natureza da Despesa 2009 2010 2011 TOTAL Despesa Corrente: 850.000,00 935.000,00 1.028.500,00 2.813.500,00 Despesa de Capital: 150.000,00 165.000,00 181.500,00 496.500,00
 
 Subtotal: 0,00 0,00 0,00
 

@@ -45,7 +45,7 @@ II - promover a mobilização e a integração dos recursos institucionais, tecn
 
 III - promover o desenvolvimento equilibrado da economia do Estado da Paraíba; e
 
-IV - promover a organização de todos os setores da sociedade, de maneira articulada, tanto em nível de planejamento, como execução no combate, prevenção e administração das consequências
+IV - promover a organização de todos os setores da sociedade, de maneira articulada, tanto em nível de planejamento, como execução no combate, prevenção e administração das consequências ocasionadas pela seca e estiagem no Estado da Paraíba.
 
 **Art. 4°** As ações decorrentes da Política Estadual serão executadas através dos seguintes instrumentos:
 
@@ -69,7 +69,7 @@ III - representantes do Poder Executivo nos municípios atingidos, no que se ref
 
 IV - representantes de consórcios intermunicipais cujas atividades se relacionem com o combate, prevenção e administração das consequências ocasionadas pela seca e estiagem no Estado; e
 
-V - representantes da sociedade civil, sediados no Estado, provenientes de Universidades, Institutos de pesquisas, agricultores, produtores rurais, trabalhadores rurais, sindicatos, empresas agroindustriais e entidades afins no combate, prevenção e administração das consequências
+V - representantes da sociedade civil, sediados no Estado, provenientes de Universidades, Institutos de pesquisas, agricultores, produtores rurais, trabalhadores rurais, sindicatos, empresas agroindustriais e entidades afins no combate, prevenção e administração das consequências ocasionadas pela seca e estiagem no Estado da Paraíba.
 
 **Art. 7°** Esta Lei entra em vigor na data de sua publicação.
 

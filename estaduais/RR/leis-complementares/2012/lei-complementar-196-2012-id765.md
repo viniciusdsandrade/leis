@@ -35,7 +35,7 @@ II - encaminhar ao Poder Legislativo, após aprovação do Colégio de Procurado
 
 [-]
 
-**Art. 2o** O inciso IV, do art. 14, da Lei Complementar n° 003/94, passa a vigorar com a
+**Art. 2o** O inciso IV, do art. 14, da Lei Complementar n° 003/94, passa a vigorar com a seguinte redação:
 
 **Art. 14.** [...]
 
@@ -45,7 +45,7 @@ IV - aprovar a proposta orçamentária anual do Ministério Público, elaborada 
 
 Ministério Público. (NR)
 
-**Art. 3o** Ficam criados os §§5° e 6o, ao art. 103, da Lei Complementar n° 003/94, corn^a
+**Art. 3o** Ficam criados os §§5° e 6o, ao art. 103, da Lei Complementar n° 003/94, corn^a seguinte redação:
 
 **Art. 103.** [...] Assembléia Legislativo do Estado d^Roraima '
 
@@ -79,7 +79,7 @@ VII - avaliação de títulos.
 
 **§2°** São condições indispensáveis para a posse, comprovação pelo nomeado de cumprimento dos requisitos do artigo 129, §3°, da Constituição Federali ter aptidão física e psíquica, comprovada por inspeção do serviço médico, indicado pelo Procurador-Geral de Justiça.
 
-**Art. 5o** O inciso II do art. 207 da Lei Complementar n° 003/94 passa a vigorar com a
+**Art. 5o** O inciso II do art. 207 da Lei Complementar n° 003/94 passa a vigorar com a seguinte redação:
 
 **Art. 207.** [...]
 

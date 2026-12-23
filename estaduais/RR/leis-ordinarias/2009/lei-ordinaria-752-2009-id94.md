@@ -171,7 +171,9 @@ Fone / Fax: (95) 2121-7926 / 2121-7930
 
 ANEXO IDA LEI N°7 5 2 DE 23 DE DEZEMBRO DE 2009.
 
-TABELA A Encargos Judiciais do primeiro grau Ações de valor inestimável R$ 67,50 B Ações de valor estimável Até 5.000,00 R$ 67,50 De 5.001,00 até 20.000,00 R$ 202,50 De 20.001,00 até 50.000,00 R$ 675,00 Acima de 50.001,00 R$ 1.350,00 Incidente processual R$ 67,50 Observações: 1") Salvo as disposições concernentes à Justiça Gratuita, cabe às partes prover as despesas dos atos que realizam ou requerem no processo, antecipando-lhes o pagamento desde o início até sentença final; e bem ainda na execução até plena satisfação do direito. Porocasião do ajuizamento, as partes deverão antecipar as custas em 50% (cinqüenta por cento). 2") O preparo final seráfeito antes dojulgamento, salvo se, emcontrário, determinar o Juiz. Teiminando o feito poracordo entre as partes, antes dasentença, as custas finais serão pagas por metade. 3a) Das modificações de valores: somente haverá complementação de custas quando o valor atribuído à inicial, por erro ou impossibilidade de correta determinação, sofrero necessário reajuste, caso em que se compensaráo valorjá pago, da seguinte forma:
+TABELAS DE EMOLUMENTOS EXTRAJUDICIAIS DE ACORDO COM A
+
+LEI FEDERAL 10.169/2000 TABELA A Encargos Judiciais do primeiro grau Ações de valor inestimável R$ 67,50 B Ações de valor estimável Até 5.000,00 R$ 67,50 De 5.001,00 até 20.000,00 R$ 202,50 De 20.001,00 até 50.000,00 R$ 675,00 Acima de 50.001,00 R$ 1.350,00 Incidente processual R$ 67,50 Observações: 1") Salvo as disposições concernentes à Justiça Gratuita, cabe às partes prover as despesas dos atos que realizam ou requerem no processo, antecipando-lhes o pagamento desde o início até sentença final; e bem ainda na execução até plena satisfação do direito. Porocasião do ajuizamento, as partes deverão antecipar as custas em 50% (cinqüenta por cento). 2") O preparo final seráfeito antes dojulgamento, salvo se, emcontrário, determinar o Juiz. Teiminando o feito poracordo entre as partes, antes dasentença, as custas finais serão pagas por metade. 3a) Das modificações de valores: somente haverá complementação de custas quando o valor atribuído à inicial, por erro ou impossibilidade de correta determinação, sofrero necessário reajuste, caso em que se compensaráo valorjá pago, da seguinte forma:
 
 a) calcular-se-ão as custas sobre o valor definitivo da ação;
 
@@ -179,13 +181,13 @@ b) tomar-se-á o valorjá pagoexpresso em Real da época do pagamento feito, sub
 
 c) complementação, se houver, corresponderá à diferençaapurada;
 
-TABELA B Encargos Sociais do segundo grau Apelação, agravo de instrumento e embargos infringentes R$ 16,50 B Ações de competência originária do Tribunal: R$ 20,50 Recursos oriundos do 2o grau R$ 34,00 Observações: Acrescido o porte de remessa e retorno ao STJe STF.
+LEI FEDERAL 10.169/2000 TABELA B Encargos Sociais do segundo grau Apelação, agravo de instrumento e embargos infringentes R$ 16,50 B Ações de competência originária do Tribunal: R$ 20,50 Recursos oriundos do 2o grau R$ 34,00 Observações: Acrescido o porte de remessa e retorno ao STJe STF.
 
 Fone / Fax: (95) 2121-7926 / 2121-7930
 
 ANEXO n DA LEI N° 7 5 2 DE 2 3 DE DEZEMBRO DE 2009.
 
-TABELAC TABELIONATO DE NOTAS
+LEI FEDERAL 10.169/2000 TABELAC TABELIONATO DE NOTAS ATO
 
 ITEM DISCRIMINAÇÃO TABELIÃO ÍR$) 1 Escritura Pública, com valor declarado Valores básicos em reais A Até 5.000,00 50,00 B Acima 5.000,00 até 10.000,00 67,50 C Acima 10.000,00 até 15.000,00 91,00 D Acima 15.000,00 até 20.000,00 123,00 E Acima 20.000,00 até 25.000,00 166,00 F Acima 25.000,00 até 30.000,00 224,00 G Acima 30.000,00 até 35.000,00 302,00 H Acima 35.000,00 até 50.000,00 408,00 I Acima 50.000,00 até 100.000,00 551,00 J Acima 100.000,00 até 200.000,00 744,00 L Acima 200.000,00 até 300.000,00 1.004,00 M Acima de 300.000,00 1.355,00
 
@@ -195,7 +197,7 @@ Fone/Fax: (95) 2121-7926 / 2121-7930
 
 ANEXO III DA LEI N°752 DE23 DE DEZEMBRO DE 2009.
 
-TABELAC TABELIONATO DE NOTAS
+LEI FEDERAL 10.169/2000 TABELAC TABELIONATO DE NOTAS ATO
 
 ITEM DISCRIMINAÇÃO TABELIÃO ÍR$) 3 Escritura Pública de Testamento A Testamento público 95,00 B Aprovação de testamento cerrado 76,00
 
@@ -205,7 +207,7 @@ Fone /Fax: (95) 2121-7926 / 2121-7930
 
 ANEXO IV DA LEI N°752 DE 23 DE DEZEMBRO DE 2009.
 
-TABELAC TABELIONATO DE NOTAS
+LEI FEDERAL 10.169/2000 TABELAC TABELIONATO DE NOTAS ATO
 
 ITEM DISCRIMINAÇÃO TABELIÃO (R$) 6 Averbação 20,00
 
@@ -223,7 +225,7 @@ Fone / Fax: (95) 2121-7926 / 2121-7930
 
 ANEXO V DA LEI N°7 5 2 DE 23 DE DEZEMBRO DE 2009.
 
-TABELAC TABELIONATO DE NOTAS
+LEI FEDERAL 10.169/2000 TABELAC TABELIONATO DE NOTAS ATO
 
 ITEM DISCRIMINAÇÃO TABELIÃO (R$) 12 Escritura Pública de Separação Judicial com Partilha, Divórcio com partilha, Inventário e Partilha, com valor declarado Valores básicos em reais (R$) Até 5.000,00 90,00 B Acima 5.000,00 até 10.000,00 121,50 Acima 10.000,00 até 15.000,00 164,00 D Acima 15.000,00 até 20.000,00 221,00 Acima 20.000,00 até 25.000,00 298,00 Acima 25.000,00 até 30.000,00 402,00 Acima 30.000,00 até 35.000,00 543,00 H Acima 35.000,00 até 50.000,00 733,00 Acima 50.000,00 até 100.000,00 989,00 Acima 100.000,00 até 200.000,00 1.335,00 Acima 200.000,00 até 300.000,00 1.802,00 M Acima de 300.000,00 2.433,00
 
@@ -235,7 +237,7 @@ Fone / Fax: (95) 2121-7926 / 2121-7930
 
 ANEXO VI DA LEI N°7 5 2 DE 23 DE DEZEMBRO DE 2009.
 
-TABELA D DOS OFÍCIOS DE REGISTRO DE TÍTULOS E DOCUMENTOS E CIVIL DAS PESSOAS JURÍDICAS
+LEI FEDERAL 10.169/2000 TABELA D DOS OFÍCIOS DE REGISTRO DE TÍTULOS E DOCUMENTOS E CIVIL DAS PESSOAS JURÍDICAS ATO
 
 ITEM DISCRIMINAÇÃO OFICIAL (R$) I REGISTRO DE TÍTULOS E DOCUMENTOS 1 Registro Integral de Tftulos e Documentos ou papel com valor declarado, qualquer que seja o número de páginas: Valores básicos em reais A Até 5.000,00 52,00 B Acima 5.000,00 até 10.000,00 69,00 C Acima 10.000,00 até 15.000,0 92,00 D Acima 15.000,00 até 20.000,00 122,00 E Acima 20.000,00 até 25.000,00 163,00 F Acima 25.000,00 até 30.000,00 216,00 G Acima 30.000,00 até 35.000,00 288,00 H Acima 35.000,00 até 50.000,00 383,00 I Acima 50.000,00 até 100.000,00 509,00 J Acima 100.000,00 até 200.000,00 677,00 L Acima 200.000,00 até 300.000,00 900,00
 
@@ -245,7 +247,7 @@ Fone/Fax: (95) 2121-7926 / 2121-7930
 
 ANEXO VII DA LEIN° 752 DE 23 DE DEZEMBRO DE 2009.
 
-LEI FEDERAL 10.169/2000 \_\_\_ TABELA D dos ofícios de registro de títulos e documentos e civn. DAS PESSOAS JURÍDICAS
+LEI FEDERAL 10.169/2000 \_\_\_ TABELA D dos ofícios de registro de títulos e documentos e civn. DAS PESSOAS JURÍDICAS ATO
 
 ITEM DISCRIMINAÇÃO OFICIAL
 
@@ -263,7 +265,7 @@ Fone/Fax: (96) 2121-7926 / 2121-7930
 
 ANEXOVfflDALEIN°752 DE 23 DE DEZEMBRO DE 2009.
 
-TABELA D DOS OFÍCIOS DE REGISTRO DE TÍTULOS E DOCUMENTOS E CML DAS PESSOAS JURÍDICAS
+LEI FEDERAL 10.169/2000 TABELA D DOS OFÍCIOS DE REGISTRO DE TÍTULOS E DOCUMENTOS E CML DAS PESSOAS JURÍDICAS ATO
 
 ITEM DISCRIMINAÇÃO OFICIAL (RS) II Dos Registros das Pessoas Jurídicas Emolumentos aos Serviços de Registros de Pessoas Jurídicas: Sociedades civis sem fins econômicos e das fundações 21,00 B De sociedades civis com fins econômicos 67,00 Matrícula dejornal, periódico, oficina, impressora, empresa de rádio difusão e empresa de agenciamento de noticias 38,00
 
@@ -279,7 +281,7 @@ Fone/Fax: (95) 2121-7926 / 2121-7930
 
 ANEXO LX DA LEI N°752 DE 23 DE DEZEMBRO DE 2009.
 
-TABELAE DOS TABELIONATOS DE PROTESTOS DE TÍTULOS E OUTROS DOCUMENTOS DE DÍVIDAS
+LEI FEDERAL 10.169/2000 TABELAE DOS TABELIONATOS DE PROTESTOS DE TÍTULOS E OUTROS DOCUMENTOS DE DÍVIDAS ATO
 
 ITEM DISCRIMINAÇÃO TABELIÃO (RS)
 
@@ -291,7 +293,7 @@ Fone / Fax: (95) 2121-7926 / 2121-7930
 
 ANEXO X DA LEI N° 752 DE 23 DE DEZEMBRO DE 2009.
 
-TABELA E DOS TABEUONATOS DE PROTESTOS DE TÍTULOS E OUTROS DOCUMENTOS DE DÍVIDAS
+LEI FEDERAL 10.169/2000 TABELA E DOS TABEUONATOS DE PROTESTOS DE TÍTULOS E OUTROS DOCUMENTOS DE DÍVIDAS ATO
 
 ITEM DISCRIMINAÇÃO TABELIÃO (R$) Apontamento de Tftulos, pagos ou sustados dentro do tríduo legal além dos custos de intimação por título, condução, diligência e edital: até 250,00 3,00 B Acima de 250,00 até 500,00 4,00 Acima de 500,00 até 1.000,00 5,50 D Acima de 1.000,00 até 2.000,00 7,50 Acima de 2.000,00 até 3.000,00 10,00 Acima de 3.000,00 até 4.000,00 13,50 Acima de 4.000,00 até 5.000,00 18,00 H Acima de 5.000,00 até 6.000,00 24,00 Acima de 6.000,00 até 10.000,00 32,50 Acima de 10.000,00 até 15.000,00 44,00 K Acima de 15.000,00 até 20.000,00 59,50 Acima de 20.000,00 até 25.000,00 80,00 M Acima de 25.000,00 até 30.000,00 108,00 N Acima de 30.000,00 até 35.000,00 146,00 O Acima de 35.000,00 até 50.000,00 197,00 Acima de 50.000,00 até 100.000,00 266,00 Acima de 100.000,00 até 200.000,00 360,00 R Acima de 200.000,00 486,00
 
@@ -303,7 +305,7 @@ Fone / Fax: (95) 2121-7926 / 2121-7930
 
 ANEXO XI DA LEI N° 7 5 2 DE 2 3 DE DEZEMBRO DE 2009.
 
-TABELAE DOS TABEUONATOS DE PROTESTOS DE TÍTULOS E OUTROS DOCUMENTOS DE DÍVIDAS
+LEI FEDERAL 10.169/2000 TABELAE DOS TABEUONATOS DE PROTESTOS DE TÍTULOS E OUTROS DOCUMENTOS DE DÍVIDAS ATO
 
 ITEM DISCRIMINAÇÃO TABELIÃO (R$) 4 Expedição de guia para pagamento de titulo e prestação de contas ao apresentante, de qualquer título, independente de valor. 23
 
@@ -319,7 +321,7 @@ Praça do Centro Civico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR - Brasi
 
 ANEXO XII DA LEI N° 7 5 2 DE 2 3 DE DEZEMBRO DE 2009.
 
-TABELA F DOS OFÍCIOS DE REGISTRO CIVIL DAS PESSOAS NATURAIS
+LEI FEDERAL 10.169/2000 TABELA F DOS OFÍCIOS DE REGISTRO CIVIL DAS PESSOAS NATURAIS ATO
 
 ITEM DISCRIMINAÇÃO OFICIAL (R$) 1 Lavratura de Processo de Habilitação e Assento de Casamento realizada na sede, bem como, casamento religioso com efeitos chis e conversão de União estável em casamento, excluídas custos com Edital. 80,00
 
@@ -339,7 +341,7 @@ Fone/Fax: (95) 2121-7926 / 2121-7930
 
 ANEXO XIII DA LEI N° 7 5 2 DE 2 3 DE DEZEMBRO DE 2009.
 
-TABELAF DOS OFÍCIOS DE REGISTRO CIVIL DAS PESSOAS NATURAIS
+LEI FEDERAL 10.169/2000 TABELAF DOS OFÍCIOS DE REGISTRO CIVIL DAS PESSOAS NATURAIS ATO
 
 ITEM DISCRIMINAÇÃO OFICIAL (R$) 7 Diligências. A Na zona urbana 50,00 B Na zona rural, cobrar o especificado na letra "A" mais rateio das despesas com transportes pagos pelo interessado.
 
@@ -353,7 +355,7 @@ Fone / Fax: (95) 2121-7926 / 2121-7930
 
 ANEXOXTVDALEIN°752 DE 23 DE DEZEMBRO DE 2009.
 
-LEI FEDERAL 10.169/2000 \_\_ TABELA G r DOS OFÍCIOS DE REGISTRO DE IMÓVEIS
+LEI FEDERAL 10.169/2000 \_\_ TABELA G r DOS OFÍCIOS DE REGISTRO DE IMÓVEIS ATO
 
 ITEM DISCRIMINAÇÃO OFICIAL (RS) Por registro, compreendidas as referências e o arquivamento. Até 5.000,00 52,00 B Acima 5.000,00 até 10.000,00 70,00 Acima 10.000,00 até 15.000,00 94,50 D Acima 15.000,00 até 20.000,00 127,50 Acima 20.000,00 até 25.000,00 172,00 Acima 25.000,00 até 30.000,00 232,00 Acima 30.000,00 até 35.000,00 313,00 H Acima 35.000,00 até 50.000,00 422,50 Acima 50.000,00 até 100.000,00 570,00 Acima 100.000,00 até 200.000,00 769,50 Acima 200.000,00 até 300.000,00 1.039,00 M Acima de 300.000,00 1.403,00
 
@@ -365,7 +367,7 @@ Fone / Fax: (95) 2121-7926 / 2121-7930
 
 ANEXO XV DA LEI N° 7 5 2 DE 2 3 DE DEZEMBRO DE 2009.
 
-TABELA G DOS OFÍCIOS DE REGISTRO DE IMÓVEIS
+LEI FEDERAL 10.169/2000 TABELA G DOS OFÍCIOS DE REGISTRO DE IMÓVEIS ATO
 
 ITEM DISCRIMINAÇÃO OFICIAL (R$) 3 Buscas em livros e arquivos. A Livro 4-Indicador real 3,00 B Livro 5-Indicador real 3,00
 
@@ -385,7 +387,7 @@ Fone/Fax: (95) 2121-7926 / 2121-7930
 
 ANEXO XVI DA LEI N°752 DE 23 DE DEZEMBRO DE 2009.
 
-TABELA H ATOS DOS OFICIAIS DE JUSTIÇA Citação por pessoa Zona urbana R$30,00 Zona rural R$ 37,50 Intimação por pessoa Zona urbana R$ 30,00 Zona rural R$ 37,50 Notificação ou verificação Zona urbana R$ 30,00 Zona rural R$ 37,50 Penhora inclusive registro Zona urbana R$ 75,00 Zona rural R$90,00 Seqüestro Zona urbana R$75,00 Zona rural R$90,00 Arresto Zona urbana R$ 75,00 Zona rural R$90,00 Remoção Zona urbana R$75,00 Zona rural R$90,00 Despejo Zona urbana R$75,00 Zona rural R$90,00 Reintegração, imissão ou manutenção de posse Zona urbana R$ 150.00 Zona rural R$ 180,00 Busca e apreensão Zona urbana R$ 150,00 Zona rural R$ 180,00 Avaliação 5% ad valorem Limite Máximo R$ 3.000,00 Praça ou leilão 5% ad valorem Sem limite
+LEI FEDERAL 10.169/2000 TABELA H ATOS DOS OFICIAIS DE JUSTIÇA Citação por pessoa Zona urbana R$30,00 Zona rural R$ 37,50 Intimação por pessoa Zona urbana R$ 30,00 Zona rural R$ 37,50 Notificação ou verificação Zona urbana R$ 30,00 Zona rural R$ 37,50 Penhora inclusive registro Zona urbana R$ 75,00 Zona rural R$90,00 Seqüestro Zona urbana R$75,00 Zona rural R$90,00 Arresto Zona urbana R$ 75,00 Zona rural R$90,00 Remoção Zona urbana R$75,00 Zona rural R$90,00 Despejo Zona urbana R$75,00 Zona rural R$90,00 Reintegração, imissão ou manutenção de posse Zona urbana R$ 150.00 Zona rural R$ 180,00 Busca e apreensão Zona urbana R$ 150,00 Zona rural R$ 180,00 Avaliação 5% ad valorem Limite Máximo R$ 3.000,00 Praça ou leilão 5% ad valorem Sem limite
 
 NOTA: 1)Compreende-se porzonarural, todaa extensão territorial fora dos limitesdo perímetro urbano da sededa comarca, ainda que, na área urbana dos municípios sob sua jurisdição;
 

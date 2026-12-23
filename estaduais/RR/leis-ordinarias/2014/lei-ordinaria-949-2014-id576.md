@@ -163,9 +163,7 @@ IV - conhecimento pelo servidor do resultado da avaliação, sendo-lhe oportuniz
 
 **Parágrafo único.** A avaliação terá periodicidade semestral para servidores em estágio probatório e periodicidade anual para servidores estáveis e seus procedimentos terão orientação técnica^e acompanhamento da Gerência de Recursos Humanos da ADERR.
 
-Fone/Fax: (95)2121-7926 / 2121-7930
-
-DATL/Casa Civil -datl.casacivil.rr(5)bol.com.br
+Fone/Fax: (95)2121-7926 / 2121-7930 Leandro.Bastos - 09/01/2014 11:30 DATL/Casa Civil -datl.casacivil.rr(5)bol.com.br
 
 #### CAPÍTULO IV DOS DIREITOS E VANTAGENS
 
@@ -229,9 +227,7 @@ TABELA I CARGOS DE NÍVEL SUPERIOR
 
 PADRÃO DE CARGO REFERENCIA QUANT VALOR UNITÁRIO VALOR TOTAL INICIAL Administrador I-A 02 3.042,67 6.085,34 Analista de Comunicação Social I-A 01 3.042,67 3.042,67 Analista de Recursos Humanos I-A 02 3.042,67 6.085,34 Analista de Sistemas I-A 02 3.042,67 6.085,34 Contador I-A 02 3.042,67 6.085,34 Economista I-A 01 3.042.67 3.042.67 Engenheiro Agrônomo I-A 17 3.847,04 65.399,65 Engenheiro Florestal I-A 02 3.847,04 7.694,08 Farmacêutico Bioquímico I-A 01 3.847,04 3.847,04 Médico Veterinário I-A 12 3.847,04 46.164,48 Fiscal Médico veterinário I-A 33 3.847,04 126.952,32 Zootecnista I-A 04 3.847,04 15.388,16 Pedagogo I-A 01 3.042,67 3.042,67 Secretário Executivo Bilingüe I-A 01 3.042,67 3.042,67 Fiscal Agropecuário Engenheiro Agrônomo I-A 29 3.847,04 111.564,16 TOTAL - 110 - 413.521,93
 
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 Boa Vista-RR - Brasil Fone / Fax: (95) 2121-7926 / 2121-7930
-
-DATL/Casa Civil - datl.casacivil.rr(õ)bol.com.br
+Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 Boa Vista-RR - Brasil Fone / Fax: (95) 2121-7926 / 2121-7930 Leandro.Bastos - 09/01/2014 11:30 DATL/Casa Civil - datl.casacivil.rr(õ)bol.com.br
 
 "Amazônia: Patrimônio dos Brasileiros'
 
@@ -267,19 +263,21 @@ CARGO ADMINISTRADOR PADRÃO/REF
 
 NÍVEL SUPERIOR
 
-Curso Superior, com registro profissional. ESCOLARIDADE
+REQUISITOS PARA INGRESSO Curso Superior, com registro profissional. ESCOLARIDADE
 
 CURSO ESPECIFICO Graduado em Administração.
 
-Desenvolveras atividades de planejamento, supervisão, programação, coordenação de estudos, pesquisas, análise e projetos inerentes ao campo da administração de pessoal, material, orçamento, finanças, organização e métodos.
+ATRIBUIÇÃO GENÉRICA DO CARGO Desenvolveras atividades de planejamento, supervisão, programação, coordenação de estudos, pesquisas, análise e projetos inerentes ao campo da administração de pessoal, material, orçamento, finanças, organização e métodos.
 
 ANALISTA DE I-A CARGO PADRÃO/REF COMUNICAÇÃO SOCIAL NÍVEL SUPERIOR
+
+REQUISITOS PARA INGRESSO
 
 Curso Superior, com registro profissional. ESCOLARIDADE
 
 Graduado em Comunicação Social. CURSO ESPECÍFICO
 
-Acompanhamento e análise das matérias divulgadas pelos veículos de comunicação social relacionadas às atividades da ADERR; edição e distribuição de informativos de divulgação interna e externa; redação de matérias de interesse da ADERR e sua distribuição aos veículos de comunicação para divulgação; gerenciamento e atualização das bases de informações de interesse da política de comunicação social da ADERR; promoção do relacionamento entre a ADERR e a imprensa, zelando pela imagem institucional da ADERR; assessoramento aos dirigentes da ADERR nos assuntos relacionados a comunicação social, inclusive nas entrevistas individuais e coletivas; coordenar os trabalhos da imprensa nos órgãos e entidades da ADERR; agendar e acompanhar as entrevistas individuais e coletivas dos agentes governamentais aos veículos de comunicação; formular e empreender campanhas educativas e de informação sobre as ações de governo voltadas para a informação e educação da opinião pública; desempenho de outras atividades correlatas. \ )
+ATRIBUIÇÃO GENÉRICA DO CARGO Acompanhamento e análise das matérias divulgadas pelos veículos de comunicação social relacionadas às atividades da ADERR; edição e distribuição de informativos de divulgação interna e externa; redação de matérias de interesse da ADERR e sua distribuição aos veículos de comunicação para divulgação; gerenciamento e atualização das bases de informações de interesse da política de comunicação social da ADERR; promoção do relacionamento entre a ADERR e a imprensa, zelando pela imagem institucional da ADERR; assessoramento aos dirigentes da ADERR nos assuntos relacionados a comunicação social, inclusive nas entrevistas individuais e coletivas; coordenar os trabalhos da imprensa nos órgãos e entidades da ADERR; agendar e acompanhar as entrevistas individuais e coletivas dos agentes governamentais aos veículos de comunicação; formular e empreender campanhas educativas e de informação sobre as ações de governo voltadas para a informação e educação da opinião pública; desempenho de outras atividades correlatas. \ )
 
 Fone/Fax: (95)2121-7926 / 2121-7930
 
@@ -289,11 +287,11 @@ ANALISTA DE RECURSOS I-A CARGO PADRÃO/REF HUMANOS
 
 NÍVEL SUPERIOR
 
-Curso em nível Superior, com registro profissional. ESCOLARIDADE
+REQUISITOS PARA INGRESSO Curso em nível Superior, com registro profissional. ESCOLARIDADE
 
 Graduado em Administração, Gestão de Recursos Humanos, Tecnólogo em Gestão CURSO ESPECÍFICO Pública ou Psicologia.
 
-Executar tarefas ligadas à área de Recursos Humanos de empresa; participardo levantamento e análise de necessidade, executar atividades pré-estabelecidas pelos seus superiores para implantação e/ou desenvolvimento de plano de carreira, programas de treinamento e desenvolvimento, avaliação de desempenho, plano de benefícios, segurança do trabalho.
+ATRIBUIÇÃO GENÉRICA DO CARGO Executar tarefas ligadas à área de Recursos Humanos de empresa; participardo levantamento e análise de necessidade, executar atividades pré-estabelecidas pelos seus superiores para implantação e/ou desenvolvimento de plano de carreira, programas de treinamento e desenvolvimento, avaliação de desempenho, plano de benefícios, segurança do trabalho.
 
 CARGO ANALISTA DE SISTEMAS PADRÃO/REF
 
@@ -303,11 +301,11 @@ Curso em nível Superior, com registro profissional. ESCOLARIDADE
 
 Graduado em Sistemas de Informação, Analista de Sistemas ou Ciência da CURSO ESPECÍFICO Computação.
 
-Administrar, projetar e analisar redes de computadores, programas de computadores; definir rotinas de acesso, segurança, integridade e recuperação de dados; implantar sistemas, disponibilizando-os para utilização; prestar assessoramento técnico a usuários dos sistemas; prestar assessoramento técnico relativo à aquisição, à implantação e ao uso adequado de software.
+ATRIBUIÇÃO GENÉRICA DO CARGO Administrar, projetar e analisar redes de computadores, programas de computadores; definir rotinas de acesso, segurança, integridade e recuperação de dados; implantar sistemas, disponibilizando-os para utilização; prestar assessoramento técnico a usuários dos sistemas; prestar assessoramento técnico relativo à aquisição, à implantação e ao uso adequado de software.
 
 DJ p
 
-DATL/Casa Civil -datI.casacivil.rr@bol.com.br
+Leandro.Bastos - 09/01/2014 11:30 DATL/Casa Civil -datI.casacivil.rr@bol.com.br
 
 CARGO CONTADOR PADRÃO/REF
 
@@ -317,7 +315,7 @@ ESCOLARIDADE Curso em nível Superior, com registro profissional.
 
 CURSO ESPECÍFICO Graduado em Ciências Contábeis ou Contabilidade.
 
-Desenvolver as atividades de planejamento, supervisão, coordenação e execução relativas à administração orçamentária, financeira, patrimonial, contabilidade e auditoria, compreendendo análise, registro, perícia, laudos contábeis, conciliações bancárias, controles e anulações de empenhos, emissões de ordens bancárias, relatórios específicos contábeis, escriturações contábeis, emissões de pareceres e assinatura dos demonstrativos tais como: balancetes, balanços e todos os demonstrativos contábeis vigentes em lei.
+ATRIBUIÇÃO GENÉRICA DO CARGO Desenvolver as atividades de planejamento, supervisão, coordenação e execução relativas à administração orçamentária, financeira, patrimonial, contabilidade e auditoria, compreendendo análise, registro, perícia, laudos contábeis, conciliações bancárias, controles e anulações de empenhos, emissões de ordens bancárias, relatórios específicos contábeis, escriturações contábeis, emissões de pareceres e assinatura dos demonstrativos tais como: balancetes, balanços e todos os demonstrativos contábeis vigentes em lei.
 
 CARGO ECONOMISTA PADRÃO/REF
 
@@ -327,7 +325,7 @@ ESCOLARIDADE Curso em nível Superior, com registro profissional.
 
 CURSO ESPECIFICO Graduado em Ciências Econômicas ou Economia.
 
-Analisar o ambiente econômico; elaborar e executar projetos de pesquisa econômica, de mercado e de viabilidade econômica, dentre outros; participar do planejamento estratégico e de curto prazo; gerir programação econômico-financeira; atuar na mediação e arbitragem; realizar perícias. Assessorar nas atividades de ensino, pesquisa e extensão.
+ATRIBUIÇÃO GENÉRICA DO CARGO Analisar o ambiente econômico; elaborar e executar projetos de pesquisa econômica, de mercado e de viabilidade econômica, dentre outros; participar do planejamento estratégico e de curto prazo; gerir programação econômico-financeira; atuar na mediação e arbitragem; realizar perícias. Assessorar nas atividades de ensino, pesquisa e extensão.
 
 CARGO ENGENHEIRO AGRÔNOMO PADRÃO/REF
 
@@ -337,7 +335,7 @@ ESCOLARIDADE Curso em nível Superior, com registro profissional.
 
 CURSO ESPECÍFICO Graduado em Engenharia Agronômica ou Agronomia.
 
-Supervisionar, fiscalizar, planejar, coordenar, executar, controlar e avaliar ações sanitárias para promoção, prevenção e manutenção da sanidade vegetal nas pragas de importância para a agricultura; fiscalização e inspeção no comércio de vegetais, de produtos e de subprodutos de origem vegetal destinados ao comércio estadual, com aplicação de medidas para prevenção e manutenção da sanidade vegetal e da saúde humana; identificação e classificação de vegetais e seus produtos.
+ATRIBUIÇÃO GENÉRICA DO CARGO Supervisionar, fiscalizar, planejar, coordenar, executar, controlar e avaliar ações sanitárias para promoção, prevenção e manutenção da sanidade vegetal nas pragas de importância para a agricultura; fiscalização e inspeção no comércio de vegetais, de produtos e de subprodutos de origem vegetal destinados ao comércio estadual, com aplicação de medidas para prevenção e manutenção da sanidade vegetal e da saúde humana; identificação e classificação de vegetais e seus produtos.
 
 CARGO ENGENHEIRO FLORESTAL PADRÃO/REF
 
@@ -347,7 +345,7 @@ ESCOLARIDADE Curso em nível Superior, com registro profissional.
 
 CURSO ESPECÍFICO Graduado em Engenharia Florestal.
 
-Supervisionar, fiscalizar, planejar, coordenar, orientar e executar projetos em geral sobre a preservação e exploração de recursos naturais, a economia rural, a defesa, a inspeção, a fiscalização e a classificação de produtos e subprodutos florestais; classificação de grãos; classificação e cubagem de madeira, controle e avaliação especializada; identificação de espécies vegetais; levantamento de inventários florestais e padronização qualificada de produtos e subprodutos de origem vegetal. [\
+ATRIBUIÇÃO GENÉRICA DO CARGO Supervisionar, fiscalizar, planejar, coordenar, orientar e executar projetos em geral sobre a preservação e exploração de recursos naturais, a economia rural, a defesa, a inspeção, a fiscalização e a classificação de produtos e subprodutos florestais; classificação de grãos; classificação e cubagem de madeira, controle e avaliação especializada; identificação de espécies vegetais; levantamento de inventários florestais e padronização qualificada de produtos e subprodutos de origem vegetal. [\
 
 Leandro.Bastos -09/01/2014 11:30
 
@@ -361,7 +359,7 @@ ESCOLARIDADE Curso em nível Superior, com registro profissional.
 
 CURSO ESPECÍFICO Graduado em Farmácia com especialidade em Análises Clínicas.
 
-Direção, responsabilidade técnica e o desempenho de funções em órgãos ou laboratórios de análises clínicas ou de saúde ou seus departamentos especializados; estabelecimento ou laboratório de fabricação e controle de produtos bromatológicos; órgãos, laboratórios ou estabelecimentos em que se pratiquem exames de caráter biológico, microbiológico e sanitário.
+ATRIBUIÇÃO GENÉRICA DO CARGO Direção, responsabilidade técnica e o desempenho de funções em órgãos ou laboratórios de análises clínicas ou de saúde ou seus departamentos especializados; estabelecimento ou laboratório de fabricação e controle de produtos bromatológicos; órgãos, laboratórios ou estabelecimentos em que se pratiquem exames de caráter biológico, microbiológico e sanitário.
 
 FISCAL AGROPECUÁRIO I-A CARGO PADRÃO/REF ENGENHEIRO AGRÔNOMO NÍVEL SUPERIOR
 
@@ -369,11 +367,11 @@ ESCOLARIDADE Curso em nível Superior, com registro profissional.
 
 CURSO ESPECÍFICO Graduado em Engenharia Agronômica ou Agronomia.
 
-Fiscalizar em todo o território estadual, a inocuidade e a qualidade dos produtos de origem vegetal, sanidade e a saúde das populações vegetais e a segurança dos alimentos destinados aos consumidores, em consonância às regras Estadual, Nacional e Internacional. Contribuindo assim para a promoção da saúde pública e a preservação do meio
+ATRIBUIÇÃO GENÉRICA DO CARGO Fiscalizar em todo o território estadual, a inocuidade e a qualidade dos produtos de origem vegetal, sanidade e a saúde das populações vegetais e a segurança dos alimentos destinados aos consumidores, em consonância às regras Estadual, Nacional e Internacional. Contribuindo assim para a promoção da saúde pública e a preservação do meio
 
 ambiente e outras atividades correlatas. r-r '
 
-DATL/Casa Civil - datl.casaciviI.rr@bol.com.br
+Leandro.Bastos - 09/01/2014 11:30 DATL/Casa Civil - datl.casaciviI.rr@bol.com.br
 
 "Amazônia: Patrimônio dos Brasileiros'
 
@@ -383,7 +381,7 @@ ESCOLARIDADE Curso em nível Superior, com registro profissional.
 
 CURSO ESPECÍFICO Graduado em Medicina Veterinária.
 
-Fiscalizar em todo o território estadual, a inocuidade e a quantidade dos produtos de origem animal, sanidade e a saúde das populações de animais e a segurança dos alimentos destinados aos consumidores, em consonância às regras Estadual, Nacional e Internacional. Contribuindo assim paraa promoção da saúde pública e outras atividades correlatas.
+ATRIBUIÇÃO GENÉRICA DO CARGO Fiscalizar em todo o território estadual, a inocuidade e a quantidade dos produtos de origem animal, sanidade e a saúde das populações de animais e a segurança dos alimentos destinados aos consumidores, em consonância às regras Estadual, Nacional e Internacional. Contribuindo assim paraa promoção da saúde pública e outras atividades correlatas.
 
 CARGO MÉDICO VETERINÁRIO PADRÃO/REF
 
@@ -393,7 +391,7 @@ ESCOLARIDADE Curso em nível Superior, com registro profissional.
 
 CURSO ESPECÍFICO Graduado em Medicina Veterinária.
 
-Supervisionar, fiscalizar, planejar, coordenar, executar, controlar e avaliar ações sanitárias para promoção, preservação e manutenção da saúde animal nas principais doenças transmissíveis; fiscalização da comercialização de produtos de uso veterinário e insumos pecuários; inspeção e fiscalização industrial e sanitária de produtos de origem animal e seus derivados destinados ao comércio intraestadual, com aplicação de medidas para prevenção e manutençãoda saúde animal e humana. r^
+ATRIBUIÇÃO GENÉRICA DO CARGO Supervisionar, fiscalizar, planejar, coordenar, executar, controlar e avaliar ações sanitárias para promoção, preservação e manutenção da saúde animal nas principais doenças transmissíveis; fiscalização da comercialização de produtos de uso veterinário e insumos pecuários; inspeção e fiscalização industrial e sanitária de produtos de origem animal e seus derivados destinados ao comércio intraestadual, com aplicação de medidas para prevenção e manutençãoda saúde animal e humana. r^
 
 "Amazônia: Patrimônio dos Brasileiros'
 
@@ -405,7 +403,7 @@ ESCOLARIDADE Curso em nível Superior, com registro profissional.
 
 CURSO ESPECÍFICO Graduado em Pedagogia.
 
-Executar atividades de supervisão, coordenação e programação referentes a trabalhos de pesquisae (ístudos pedagógicos e treinamento.
+ATRIBUIÇÃO GENÉRICA DO CARGO Executar atividades de supervisão, coordenação e programação referentes a trabalhos de pesquisae (ístudos pedagógicos e treinamento.
 
 SECRETARIO EXECUTIVO- I-A CARGO PADRÃO/REF BILINGUE
 
@@ -417,7 +415,7 @@ CURSO ESPECIFICO Secretariado Bilingüe.
 
 ATRIBUIÇÃO GENÉRICA DOCARGO Planejamento, organização e direção de serviços de secretaria; assistência e assessoramento direto a executivos; coleta de informações para a consecução de objetivos e metas de empresas; redação de textos profissionais especializados, inclusive em idioma estrangeiro; interpretação e sintetização de textos e documentos; taquigrafia de ditados, discursos, conferências, palestras de explanações, inclusive em idioma estrangeiro; versão e tradução em idioma estrangeiro, para atender às necessidades de comunicação da empresa; registro e distribuição de expediente e outras tarefas correlatas; orientação da avaliação e seleção da correspondência para fins de encaminhamento a chefia; conhecimentos protocolares.
 
-DATL/Casa Civil - datI.casacivil.rr@bol.com.br
+Leandro.Bastos - 09/01/2014 11:30 DATL/Casa Civil - datI.casacivil.rr@bol.com.br
 
 CARGO ZOOTECNISTA PADRÃO/REF I-A
 
@@ -425,7 +423,7 @@ NÍVEL SUPERIOR
 
 ESCOLARIDADE Nível superior com registro profissional CURSO ESPECÍFICO Graduado em zootecnia
 
-Planejar, executar, acompanhar e controlaras atividades da administração voltadas a ciência, a saúde, ao bem estar social e aprodução na área de zootecnia, respeitada a formação, a Legislação profissional.
+ATRIBUIÇÃO GENÉRICA DO CARGO Planejar, executar, acompanhar e controlaras atividades da administração voltadas a ciência, a saúde, ao bem estar social e aprodução na área de zootecnia, respeitada a formação, a Legislação profissional.
 
 "Amazônia: Patrimônio dos Brasileiros'
 
@@ -439,7 +437,7 @@ ESCOLARIDADE Ensino Técnico.
 
 CURSO ESPECÍFICO Técnico de Laboratório ou equivalência legal.
 
-Preparar soluções, meios de cultura, isolamento e repicagens de fungos em placas de Petri e tubos de ensaio; multiplicar, preservar, monitorar, preparar e manter coleções de fungos, bactéria e insetos; preparar substratos para criação e multiplicação de insetos; criar e manter criações de insetos; anestesiar/matar e montar insetos em lâminas e secos; conservar coleções; realizar a recepção de material e registro de amostras; organizar os resultados das análises de laboratório para emissão de relatórios, como também organizar aulas práticas de pragas ministradas em cursos de treinamentos; preparar material para testes de patogenicidade e efetuar inoculação de fitopatógenos, além de executar plaqueamento em gerbox; apoiar e realizar coletas de material em campo, separar e preparar amostras para análise; criar e manter arquivos digitais das pragas em estudo; manter limpo o ambiente de trabalho e desinfectá-lo periodicamente, garantindo a integridade dos materiais e equipamentos.
+ATRIBUIÇÃO GENÉRICA DO CARGO Preparar soluções, meios de cultura, isolamento e repicagens de fungos em placas de Petri e tubos de ensaio; multiplicar, preservar, monitorar, preparar e manter coleções de fungos, bactéria e insetos; preparar substratos para criação e multiplicação de insetos; criar e manter criações de insetos; anestesiar/matar e montar insetos em lâminas e secos; conservar coleções; realizar a recepção de material e registro de amostras; organizar os resultados das análises de laboratório para emissão de relatórios, como também organizar aulas práticas de pragas ministradas em cursos de treinamentos; preparar material para testes de patogenicidade e efetuar inoculação de fitopatógenos, além de executar plaqueamento em gerbox; apoiar e realizar coletas de material em campo, separar e preparar amostras para análise; criar e manter arquivos digitais das pragas em estudo; manter limpo o ambiente de trabalho e desinfectá-lo periodicamente, garantindo a integridade dos materiais e equipamentos.
 
 CARGO TÉCNICO EM AGROPECUÁRIA PADRAO/REF
 
@@ -449,7 +447,7 @@ ESCOLARIDADE Ensino Técnico.
 
 CURSO ESPECIFICO Técnico em Agropecuária ou Técnico Agrícola.
 
-Conduzir a execução técnica dos trabalhos de sua especialidade; detalhamento de programas de trabalho observando normas técnicas de segurança; conduzir, executar e fiscalizar serviços técnicos, compatíveis com a respectiva formação profissional; desempenhar outras atividades compatíveis com a sua formação profissional. \
+ATRIBUIÇÃO GENÉRICA DO CARGO Conduzir a execução técnica dos trabalhos de sua especialidade; detalhamento de programas de trabalho observando normas técnicas de segurança; conduzir, executar e fiscalizar serviços técnicos, compatíveis com a respectiva formação profissional; desempenhar outras atividades compatíveis com a sua formação profissional. \
 
 CARGO TÉCNICO DE MECÂNICA PADRÃO/REF
 
@@ -459,7 +457,7 @@ ESCOLARIDADE Ensino Técnico.
 
 CURSO ESPECÍFICO Técnico em Mecânica.
 
-Auxiliar na elaboração, fabricação, adaptação e execução técnica de projetos de equipamentos e instalações de máquinas e equipamentos mecânicos; registrar o desempenho dos equipamentos mecânicos paraavaliação de eficiência dos mesmos; adotar normas técnicas de qualidade, saúde e segurança no desempenho de suas funções.
+ATRIBUIÇÃO GENÉRICA DO CARGO Auxiliar na elaboração, fabricação, adaptação e execução técnica de projetos de equipamentos e instalações de máquinas e equipamentos mecânicos; registrar o desempenho dos equipamentos mecânicos paraavaliação de eficiência dos mesmos; adotar normas técnicas de qualidade, saúde e segurança no desempenho de suas funções.
 
 CARGO TÉCNICO EM CONTABILIDADE PADRÃO/REF
 
@@ -469,7 +467,7 @@ ESCOLARIDADE Ensino Técnico.
 
 CURSO ESPECÍFICO Técnico em Contabilidade.
 
-Executar e auxiliar a execução de tarefas e trabalhos relacionados com as atividades administrativas voltadas às finanças, contabilidade pública, planejamento e controle interno, respeitados formação, legislação profissional e regulamentos do serviço, assinatura de demonstrativos contábeis, conciliações bancárias, controle e na anulação de empenhos e escrituração contábeis. ..
+ATRIBUIÇÃO GENÉRICA DO CARGO Executar e auxiliar a execução de tarefas e trabalhos relacionados com as atividades administrativas voltadas às finanças, contabilidade pública, planejamento e controle interno, respeitados formação, legislação profissional e regulamentos do serviço, assinatura de demonstrativos contábeis, conciliações bancárias, controle e na anulação de empenhos e escrituração contábeis. ..
 
 "Amazônia: Patrimônio dos Brasileiros'
 
@@ -483,7 +481,7 @@ ESCOLARIDADE Ensino Médio Completo.
 
 CURSO ESPECÍFICO Qualquer área de formação de nível médio ou equivalente.
 
-Receber para guarda e proteção os materiais adquiridos pela empresa; entregar os materiais mediante requisições autorizadas aos usuários da empresa; manter atualizados os registros necessários; as atividades de recebimento abrangem desde a recepção do material na entrega pelo fornecedor até a entrada nos estoques e os materiais com política de ressuprimento e os de aplicação imediata, sofrendo critérios de conferência quantitativa e qualitativa.
+ATRIBUIÇÃO GENÉRICA DO CARGO Receber para guarda e proteção os materiais adquiridos pela empresa; entregar os materiais mediante requisições autorizadas aos usuários da empresa; manter atualizados os registros necessários; as atividades de recebimento abrangem desde a recepção do material na entrega pelo fornecedor até a entrada nos estoques e os materiais com política de ressuprimento e os de aplicação imediata, sofrendo critérios de conferência quantitativa e qualitativa.
 
 CARGO ASSISTENTE ADMINISTRATIVO PADRÃO/REF
 
@@ -493,7 +491,7 @@ ESCOLARIDADE Ensino Médio Completo.
 
 CURSO ESPECÍFICO Nível Médio.
 
-Realizar atividades de nível médio que envolvam a aplicação das técnicas de pessoal, orçamento, finanças, organização e métodos, material, classificação, codificação, catalogação e arquivamento de papéis e documentos; prestaratendimento ao público em questões ligadas às unidades administrativas. f\*
+ATRIBUIÇÃO GENÉRICA DO CARGO Realizar atividades de nível médio que envolvam a aplicação das técnicas de pessoal, orçamento, finanças, organização e métodos, material, classificação, codificação, catalogação e arquivamento de papéis e documentos; prestaratendimento ao público em questões ligadas às unidades administrativas. f\*
 
 Fone/Fax: (95)2121-7926 / 2121-7930
 
@@ -509,7 +507,7 @@ ESCOLARIDADE Ensino Médio Completo.
 
 CURSO ESPECÍFICO Nível Médio.
 
-Auxiliar na identificação e levantamento das necessidades de insumos/materiais de uso no laboratório; usar EPFs conforme as tarefas a serem realizadas e cobrar de colegas o uso desses equipamentos, quando observaratitudes inadequadas quanto à segurança pessoal e das instalações; zelar pela higiene e limpeza das instalações do laboratório, da área de manipulação, dos equipamentos usados nas amostragens e testes, bem como pela aparência pessoal, usando sempre o uniforme e o crachá; organizar e ordenar documentos da ISO, pertinentes ao Laboratório, ao processo produtivo; cumprir/seguir as orientações e diretrizes dos POP's pertinentes às atividades do Auxiliar de Laboratório.
+ATRIBUIÇÃO GENÉRICA DO CARGO Auxiliar na identificação e levantamento das necessidades de insumos/materiais de uso no laboratório; usar EPFs conforme as tarefas a serem realizadas e cobrar de colegas o uso desses equipamentos, quando observaratitudes inadequadas quanto à segurança pessoal e das instalações; zelar pela higiene e limpeza das instalações do laboratório, da área de manipulação, dos equipamentos usados nas amostragens e testes, bem como pela aparência pessoal, usando sempre o uniforme e o crachá; organizar e ordenar documentos da ISO, pertinentes ao Laboratório, ao processo produtivo; cumprir/seguir as orientações e diretrizes dos POP's pertinentes às atividades do Auxiliar de Laboratório.
 
 J>
 

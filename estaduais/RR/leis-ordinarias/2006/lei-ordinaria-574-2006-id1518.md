@@ -133,17 +133,17 @@ No Programa 65: Gestão da Previdência Social do Estado de Roraima
 
 Ação: Pagamento d Cód/Funçâo: 09 - Previdência Social Cód/Subfunção: 272 - Previdência do Regime Estatutário Tipo: Atividade Unid. Executora: TCE Mod. Implementação: Direta Produto: Pessoa Beneficiada Unid. Medida: Pessoa Região: Estado
 
-Quantidade 1
+Metas Físicas 2007 Quantidade 1
 
-Despesa Corrente: 302.400,00 Despesa de Capital: 0,00 Subtotal: 302.400,00 Demais Fontes: 0,00 Total: 302.400,00
+Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente: 302.400,00 Despesa de Capital: 0,00 Subtotal: 302.400,00 Demais Fontes: 0,00 Total: 302.400,00
 
 No Programa 61: Operações Especiais
 
 %ào: Rarcéíamento de Débitos Relativos ao IPER Cód/Função: 09 - Encargos Especiais Cód/Subfunção: 272 - Outros Encargos Especiais Tipo: Operações Especiais Unid. Executora: TJ Mod. Implementação: Direta Produto: Parcelas Pagas Unid. Medida: Unidade Região: Estado
 
-Quantidade 12
+Metas Físicas 2007 Quantidade 12
 
-Despesa Corrente: 612.000,00 Despesa de Capital: /0,00/ Subtotal: 612.0Ò0JK) Demais Fontes: Total: 6i2.oqKoo
+Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente: 612.000,00 Despesa de Capital: /0,00/ Subtotal: 612.0Ò0JK) Demais Fontes: Total: 6i2.oqKoo
 
 PABX: 0"(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945
 
@@ -155,17 +155,17 @@ Cód/Função: 04 - Administração Cód/Subfunção: 127 - Ordenamento Territor
 
 Tipo: Atividade Unid. Executora: SEPLAN Mod. Implementação: Direta Produto: Detalhamento das Bacias Hidrográficas Unid. Medida: Unidade Região: Estado
 
-Quantidade 2
+Metas Físicas 2007 Quantidade 2
 
-Despesa Corrente: 800.00 0,00 Despesa de Capital: 0,00 Subtotal: 800.000,00 Demais Fontes: 0,00 Total: 800.000,00
+Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente: 800.00 0,00 Despesa de Capital: 0,00 Subtotal: 800.000,00 Demais Fontes: 0,00 Total: 800.000,00
 
 No Programa 72: Desenvolvimento dos Setores Produtivos
 
 Ação: Fortalecimento dos Arranjos Produtivos Locais Cód/Função: 04 - Administração Cód/Subfunção: 692 - Comercialização Tipo: Atividade Unid. Executora: SEPLAN Mod. Implementação: Direta Produto: Projeto Financiado Unid. Medida: Unidade Região: Estado
 
-Quantidade 08
+Metas Físicas 2007 Quantidade 08
 
-Despesa Corrente: 470.000,00 Despesa de Capital: 0,00 Subtotal: 470.000,00 Demais Fontes: 0,00 Total: 470.000,00
+Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente: 470.000,00 Despesa de Capital: 0,00 Subtotal: 470.000,00 Demais Fontes: 0,00 Total: 470.000,00
 
 No Programa 80: Desenvolvimento da Educação Básica
 
@@ -173,7 +173,7 @@ Açfp: Opnstrução da Sede da Secretaria de Educação, Cultura e Desporto - SE
 
 Metas Fisicas Quantidade
 
-Natureza da Despesa
+Dados Financeiros Fonte: Tesouro Natureza da Despesa
 
 PABX: 0\*\*(95) 623-1410 • Fax: 0"(95) 623-2344/623-9945
 
@@ -183,17 +183,15 @@ No Programa 67: Desenvolvimento da Educação Superior
 
 Ação: Desenvolvimento do Ensino Superior Cód/Função: 12 - Educação Cód/Subfunção: 364 - Educação Superior Tipo: Atividade Unid. Executora: UERR Mod. Implementação: Direta Produto: Profissional Formado Unid. Medida: Pessoa Região: Estado
 
-Quantidade 5.605
+Metas Físicas 2007 Quantidade 5.605
 
-Despesa Corrente: 479.310,00 Despesa de Capital: 0,00 Subtotal: 479.310,00 Demais Fontes: 0,00 Total: 479.310,00
+Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente: 479.310,00 Despesa de Capital: 0,00 Subtotal: 479.310,00 Demais Fontes: 0,00 Total: 479.310,00
 
 No Programa 37: Segurança e Defesa do Cidadão
 
-Ê^^n^lUgloM^ÍÉili^iis de Bombeiros Militares Cód/Função: 06 - Segurança Cód/Subfunção: 182 - Defesa Civil Tipo: Projeto Unid. Executora: CBM Mod. Implementação: Direta Produto: Unidades Construídas Unid. Medida: m2 Região: Estado
+Ê^^n^lUgloM^ÍÉili^iis de Bombeiros Militares Cód/Função: 06 - Segurança Cód/Subfunção: 182 - Defesa Civil Tipo: Projeto Unid. Executora: CBM Mod. Implementação: Direta Produto: Unidades Construídas Unid. Medida: m2 Região: Estado Metas Físicas 2007 Quantidade 03
 
-Quantidade 03
-
-Despesa Corrente: 0,00 Despesa de Capital: 50.000,00 Subtotal: 50.000,00 Demais Fontes: 0,00 Total: 50.000,00
+Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente: 0,00 Despesa de Capital: 50.000,00 Subtotal: 50.000,00 Demais Fontes: 0,00 Total: 50.000,00
 
 ^çfQ:Ro^^^ dos Profissionais em Segurança
 
@@ -203,9 +201,9 @@ Cód/Função: 06 - Segurança Cód/Subfunçâ - Formação de Recursos Humanos 
 
 Produto: Servidor Habilitado Unid. Medida: Pessoa Região: Estado
 
-Quantidade 2.280
+Metas Físicas 2007 Quantidade 2.280
 
-Despesa Corrente: 450.000,00 Despesa de Capital: 50.000,00 Subtotal: 500.000,00 Demais Fontes: 0,00 Total: 500.000,00
+Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente: 450.000,00 Despesa de Capital: 50.000,00 Subtotal: 500.000,00 Demais Fontes: 0,00 Total: 500.000,00
 
 No Programa 85: Estratégia Institucional Integrada para o Desenvolvimento Social
 
@@ -213,15 +211,15 @@ Acâb: Réfõnrià de Unidades de Atendimento Comunitário
 
 Cód/Função: 11 -Trabalho Cód/Subfunção: 122 - Administração Geral Tipo: Projeto Unid. Executora: SETRABES Mod. Implementação: Direta Produto: Unidade Reformada Unid. Medida: Unidade Região: Estado
 
-Quantidade 01
+Metas Físicas 2007 Quantidade 01
 
-Despesa Corrente: 32.000,00 Despesa de Capital: 0,00 Subtotal: 32.000,00 Demais Fontes: 0,00 Total: 32.000,00
+Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente: 32.000,00 Despesa de Capital: 0,00 Subtotal: 32.000,00 Demais Fontes: 0,00 Total: 32.000,00
 
 ÃçãÒ: Proteção Social Comunitária Cód/Função: 08-Assistência Social Cód/Subfunção: 244 -Assistência Comunitária Tipo: Atividade Unid. Executora: SETRABES Mod. Implementação: Direta Produto: Pessoa Beneficiada Unid. Medida: Pessoa Região: Estado
 
-Quantidade 60.000
+Metas Físicas 2007 Quantidade 60.000
 
-Natureza da Despesa /2007 Despesa Corrente: 1.048.000,00 Despesa de Capital: 0,00. Subtotal: 1.048.ÜOO;0<y Demais Fontes: Y/6,00 Total: 1.048.000,00
+Dados Financeiros Fonte: Tesouro Natureza da Despesa /2007 Despesa Corrente: 1.048.000,00 Despesa de Capital: 0,00. Subtotal: 1.048.ÜOO;0<y Demais Fontes: Y/6,00 Total: 1.048.000,00
 
 ;<PV Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95)623-1410 • Fax: 0\*\*(95) 623-2344/623-9945
 
@@ -229,19 +227,17 @@ Natureza da Despesa /2007 Despesa Corrente: 1.048.000,00 Despesa de Capital: 0,0
 
 Ação: Construção de Unidades de Atendimento Comunitário Cód/Função: 08 - Assistência Social Cód/Subfunção: 244- Assistência Comunitária Tipo: Projeto Unid. Executora: SETRABES Mod. Implementação: Direta Produto: Unidade Construída Unid. Medida: Unidade Região: Estado
 
-Quantidade 01
+Metas Físicas 2007 Quantidade 01
 
-Despesa Corrente: 0,00 Despesa de Capital: 50.000,00 Subtotal: 50.000,00 Demais Fontes: 0,00 Total: 50.000,00
+Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente: 0,00 Despesa de Capital: 50.000,00 Subtotal: 50.000,00 Demais Fontes: 0,00 Total: 50.000,00
 
-Fonte: Convênio - União
-
-Despesa Corrente: 0,00 Despesa de Capital: 0,00 Subtotal: 0,00 Demais Fontes: 739.901,00 Total: 739.901,00
+Fonte: Convênio - União Natureza da Despesa 2007 Despesa Corrente: 0,00 Despesa de Capital: 0,00 Subtotal: 0,00 Demais Fontes: 739.901,00 Total: 739.901,00
 
 Ação: Aparélhamento e Reaparelhamen^ de Unidade de Atendimento Comunitário Cód/Função: 11 - Trabalho Cód/Subfunção: 122 - Administração Geral Tipo: Projeto Unid. Executora: SETRABES Mod. Implementação: Direta Produto: Unidade Aparelhada Unid. Medida: Unidade Região: Estado
 
-Quantidade 12
+Metas Fisicas 2007 Quantidade 12
 
-Despesa Corrente: 0,00 Despesa de Capital: 48.300,00 Subtotal: 48.300,00 Demais Fontes: 0,00 Total: 48.300,00
+Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente: 0,00 Despesa de Capital: 48.300,00 Subtotal: 48.300,00 Demais Fontes: 0,00 Total: 48.300,00
 
 No Programa 87: Gestão de Políticas Etnodesenvolvimento
 
@@ -253,7 +249,7 @@ Metas Fisicas Quantidade
 
 A\_--^-;
 
-Despesa Corrente: 0,00 Despesa de Capital: 579.891,00 Subtotal: 579.891,00 Demais Fontes: 0,00 Total: 579.891,00
+Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente: 0,00 Despesa de Capital: 579.891,00 Subtotal: 579.891,00 Demais Fontes: 0,00 Total: 579.891,00
 
 No Programa 15: Segurança e Defesa do Estado
 
@@ -527,31 +523,9 @@ METAS FÍSICAS E DADOS FINANCEIROS
 
 Programa.: 01 - Atuação do Poder Legislativo
 
-Ação: Ampliação e Equipamentos das Instalações Fisicas Unid. Executora:ALE
+Ação: Ampliação e Equipamentos das Instalações Fisicas Unid. Executora:ALE Metas Físicas 2007 Quantidade 45 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 3.059.653.00 Despesa de Capitai 7.153.389,00 Subtotal 10.213.042.00 Demais Fontes 0,00 Total 10.213.042,00
 
-Quantidade 45
-
-Despesa Corrente 3.059.653.00 Despesa de Capitai 7.153.389,00 Subtotal 10.213.042.00
-
-Total 10.213.042,00
-
-Ação: Implementação das Atividades>Legislativas Unid. Executora:ALE
-
-Quantidade 46
-
-Despesa Corrente 10.612.245,00 Despesa de Capital 0,00 Subtotal 10.612.245.00
-
-Total : 10.612.245,00 Ação: Implementação do Canal de C omunicação Unid. Executora:ALE
-
-Quantidade 1
-
-Despesa Corrente 4.320.056,00 Despesa de Capital 612.783,00 Subtotal 4.932.839.00
-
-Total 4.932.839,00 Ação: Revisão da Constituição EstacJual Unid. ExecutorarALE
-
-Quantidade 4
-
-Despesa Corrente 4.165.370,00 Despesa de Capital 40.001X00 Subtotal 4.205Ó70,p0 Demais Fontes / 0/D0 Total 4.2Ò5.370Í00
+Ação: Implementação das Atividades>Legislativas Unid. Executora:ALE Metas Físicas 2007 Quantidade 46 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 10.612.245,00 Despesa de Capital 0,00 Subtotal 10.612.245.00 Demais Fontes 0,00 Total : 10.612.245,00 Ação: Implementação do Canal de C omunicação Unid. Executora:ALE Metas Físicas 2007 Quantidade 1 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 4.320.056,00 Despesa de Capital 612.783,00 Subtotal 4.932.839.00 Demais Fontes 0,00 Total 4.932.839,00 Ação: Revisão da Constituição EstacJual Unid. ExecutorarALE Metas Fisicas 2007 Quantidade 4 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 4.165.370,00 Despesa de Capital 40.001X00 Subtotal 4.205Ó70,p0 Demais Fontes / 0/D0 Total 4.2Ò5.370Í00
 
 Programa.: 02 - Execução do Corrtrole\h^terno
 
@@ -559,135 +533,41 @@ Ação: Operacionalização do Fundo de Mode/^ação
 
 Praça do Centro Cívico s/Á° •CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 623-1410 /Fax: 0\*\*(95) 623-2344/623-9945
 
-Unid. Executora:FUMTCE
+Unid. Executora:FUMTCE Metas Fisicas 2007 Quantidade 1 Dados Financeiros Fonte: Recursos Próprios-FUNTCE Natureza da Despesa 2007 Despesa Corrente : 0,00 Despesa de Capital : 0,00 Subtotal 0,00 Demais Fontes : 466.359,00
 
-Quantidade 1
+Total 466.359,00 Ação: Operacionatização do Programa de Modernização do Controle Externo PROMOEX Unid. Executora.TCE Metas Físicas 2007 Quantidade 1 Dados Financeiros Fonte: Convênio - União Natureza da Despesa 2007 Despesa Corrente 0.00 Despesa de Capital 0,00 Subtotal 0,00 Demais Fontes 732.000,00 Total 732.000,00 Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 431.400.00 Despesa de Capital 45.500,00 Subtotal 476.900.00 Demais Fontes 0,00 Total 476.900,00 Ação: Realização de Fiscalização Oirçamentária. Finar Unid. Executora:TCE Metas Fisicas 2007 Quantidade 121 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente ' 19.608.637.00 Despesa de Capital 405.325,00 Subtotal 20.013.962,00 Demais Fontes : 0,00 Total : 20.013.962,00
 
-Fonte: Recursos Próprios-FUNTCE
-
-Despesa Corrente : 0,00 Despesa de Capital : 0,00 Subtotal 0,00 Demais Fontes : 466.359,00
-
-Total 466.359,00 Ação: Operacionatização do Programa de Modernização do Controle Externo PROMOEX Unid. Executora.TCE
-
-Quantidade 1
-
-Fonte: Convênio - União
-
-Despesa Corrente 0.00 Despesa de Capital 0,00 Subtotal 0,00 Demais Fontes 732.000,00 Total 732.000,00
-
-Despesa Corrente 431.400.00 Despesa de Capital 45.500,00 Subtotal 476.900.00
-
-Total 476.900,00 Ação: Realização de Fiscalização Oirçamentária. Finar Unid. Executora:TCE
-
-Quantidade 121
-
-Despesa Corrente ' 19.608.637.00 Despesa de Capital 405.325,00 Subtotal 20.013.962,00 Demais Fontes : 0,00 Total : 20.013.962,00
-
-Programa.: 03 - Atuação do Poder Judiciário Ação: Construções Prediais do Judiciário Unid. Executora:TJE
-
-Quantidade 5
-
-Natureza da Despesa Despesa Corrente Despesa de Capital Subtotal Demais Fontes Total Ação: Execução das Atividades do FUND Unid. Executora:FUNDEJURR
+Programa.: 03 - Atuação do Poder Judiciário Ação: Construções Prediais do Judiciário Unid. Executora:TJE Metas Físicas 2007 Quantidade 5 Dados Financeiros Fonte: Tesouro Natureza da Despesa Despesa Corrente Despesa de Capital Subtotal Demais Fontes Total Ação: Execução das Atividades do FUND Unid. Executora:FUNDEJURR
 
 Palácio Senador Héli 'Campos Praça do Centro Cí s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 623-1 Fax: 0\*\*(95) 623-2344/623-9945
 
 A-,^
 
-Quantidade 12
-
-Fonte: Recursos Próprios-FUNDEJURR
-
-Despesa Corrente : 0,00 Despesa de Capital : 0,00 Subtotal 0,00 Demais Fontes 1.299.100,00 Total 1.299.100,00 Ação: Implementação das Atividades Judiciárias Unid. Executora:TJE
-
-Quantidade 70.000
-
-Despesa Corrente 665.000,00 Despesa de Capital 100.000,00 Subtotal 765.000.00
-
-Total 765.000,00 Ação: Reformas Prediais do Judiciar io Unid. ExecutorarTJE
-
-Quantidade 3
-
-Despesa Corrente : 0.00 Despesa de Capital 100.000.00 Subtotal : 100.000,00 Demais Fontes : 0.00 Total 100.000,00
+Metas Fisicas 2007 Quantidade 12 Dados Financeiros Fonte: Recursos Próprios-FUNDEJURR Natureza da Despesa 2007 Despesa Corrente : 0,00 Despesa de Capital : 0,00 Subtotal 0,00 Demais Fontes 1.299.100,00 Total 1.299.100,00 Ação: Implementação das Atividades Judiciárias Unid. Executora:TJE Metas Físicas 2007 Quantidade 70.000 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 665.000,00 Despesa de Capital 100.000,00 Subtotal 765.000.00 Demais Fontes 0,00 Total 765.000,00 Ação: Reformas Prediais do Judiciar io Unid. ExecutorarTJE Metas Fisicas 2007 Quantidade 3 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente : 0.00 Despesa de Capital 100.000.00 Subtotal : 100.000,00 Demais Fontes : 0.00 Total 100.000,00
 
 Programa.: 60 - Operacionalização da Representação Civil e Politica do Governo Estadual
 
-Ação: Articulação Político Institucional Unid. Executora:RG
-
-Quantidade 6.000
-
-Despesa Corrente 429.787.00 Despesa de Capital 22.800,00 Subtotal 452.587,00
-
-Total 452.587,00 Ação: Assessoramento em Assuntos Técnicos e Sócio-Políticos Unid. Executora:CC
-
-Quantidade 17Í
-
-Natureza da Despesa Despesa Corrente Despesa de Capital Subtotal Demais Fontes
+Ação: Articulação Político Institucional Unid. Executora:RG Metas Fisicas 2007 Quantidade 6.000 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 429.787.00 Despesa de Capital 22.800,00 Subtotal 452.587,00 Demais Fontes 0,00 Total 452.587,00 Ação: Assessoramento em Assuntos Técnicos e Sócio-Políticos Unid. Executora:CC Metas Físicas 2007 Quantidade 17Í Dados Financeiros Fonte: Tesouro Natureza da Despesa Despesa Corrente Despesa de Capital Subtotal Demais Fontes
 
 Palácio Senador Hélio Cam|
 
 \.-<^M\*
 
-Total 0,00 Ação: Organização das Relações Politicas do Poder Executivo Unid. Executora:CC
-
-Quantidade 170
-
-Despesa de Capital 0,00 Subtotal 0,00
-
-Total 0,00 Ação: Organização do Cerimonial Pi iblico Unid. Executora:RPC
-
-Quantidade 160
-
-Despesa Corrente 199.874.00 Despesa de Capital 30.000,00 Subtotal 229.874,00
-
-Total 229.874,00 Ação: Promoção de Eventos Sócio-Politicos Unid. Executora:CC
-
-Quantidade 1.000
-
-Despesa Corrente 10.000,00 Despesa de Capital 0.00 Subtotal 10.000,00
-
-Total 10.000,00
+Total 0,00 Ação: Organização das Relações Politicas do Poder Executivo Unid. Executora:CC Metas Fisicas 2007 Quantidade 170 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 0,00 Despesa de Capital 0,00 Subtotal 0,00 Demais Fontes 0.00 Total 0,00 Ação: Organização do Cerimonial Pi iblico Unid. Executora:RPC Metas Fisicas 2007 Quantidade 160 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 199.874.00 Despesa de Capital 30.000,00 Subtotal 229.874,00 Demais Fontes 0,00 Total 229.874,00 Ação: Promoção de Eventos Sócio-Politicos Unid. Executora:CC Metas Físicas 2007 Quantidade 1.000 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 10.000,00 Despesa de Capital 0.00 Subtotal 10.000,00 Demais Fontes 0,00 Total 10.000,00
 
 Programa.: 13 - Divulgação e Difusão de Informações
 
-Ação: Operacionalização das Ações de Radiodifusão Unid. Executora:AIC
-
-Quantidade 8.640
-
-Despesa Corrente 20.000,00 Despesa de Capital 0,00 Subtotal 20.000,00
-
-Total 20.000,0( Ação: Produção e Divulgação de Matérias Instituo Unid. Executora:AIC Metas Físicas Quantidade
-
-Natureza da Despesa Despesa Corrente : 1.168.295/00 Despesa de Capital : f\é,00
+Ação: Operacionalização das Ações de Radiodifusão Unid. Executora:AIC Metas Físicas 2007 Quantidade 8.640 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 20.000,00 Despesa de Capital 0,00 Subtotal 20.000,00 Demais Fontes 0.00 Total 20.000,0( Ação: Produção e Divulgação de Matérias Instituo Unid. Executora:AIC Metas Físicas Quantidade Dados Financeiros Fonte: Tesouro Natureza da Despesa Despesa Corrente : 1.168.295/00 Despesa de Capital : f\é,00
 
 Palácio Senador Hélio Cam Praça do Centro Cívico s/n° 69.301-380 • Boa Vista-RR - Brasil PABX- 0\*\*(95) 623-1410 • Fáx: 0 (95) 623-2344/623-9945
 
 \^^J-
 
-Subtotal 1.168.295,00
-
-Total 1.168.295,00
+Subtotal 1.168.295,00 Demais Fontes 0,00 Total 1.168.295,00
 
 Programa. 15 - Segurança e Defesa do Estado
 
-Ação: Acompanhamento de Processos Unid. Executora-.PROGE
-
-Quantidade 26.000
-
-Despesa Corrente : 247.340.00 Despesa de Capital 109.500,00 Subtotal 356.840.00 Demais Fontes : 0,00 Total 356.840,00 Ação: Assessoramento Jurídico Unid. Executora:PROGE
-
-Quantidade 1.000
-
-Despesa Corrente 1.368.500,00 Despesa de Capital 100.000.00 Subtotal 1.468.500,00
-
-Total 1.468.500,00 Ação: Operacionalização do Fundo IEspecial da Procuradora Unid. Executora:FUNDEPRO
-
-Quantidade 1
-
-Fonte: Rucursos Próprios-FUND EPRO
-
-Despesa de Capital 0.00 Subtotal 0,00 Demais Fontes 300.000.00 Total 300.000,00 Ação: Reforma e Ampliação da Sedí»da Procuradorta-Geral Unid. Executora:PROGE
-
-Quantidade 1
+Ação: Acompanhamento de Processos Unid. Executora-.PROGE Metas Fisicas 2007 Quantidade 26.000 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente : 247.340.00 Despesa de Capital 109.500,00 Subtotal 356.840.00 Demais Fontes : 0,00 Total 356.840,00 Ação: Assessoramento Jurídico Unid. Executora:PROGE Metas Fisicas 2007 Quantidade 1.000 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 1.368.500,00 Despesa de Capital 100.000.00 Subtotal 1.468.500,00 Demais Fontes 0,00 Total 1.468.500,00 Ação: Operacionalização do Fundo IEspecial da Procuradora Unid. Executora:FUNDEPRO Metas Fisicas 2007 Quantidade 1 Dados Financeiros Fonte: Rucursos Próprios-FUND EPRO Natureza da Despesa 2007 Despesa Corrente 0,00 Despesa de Capital 0.00 Subtotal 0,00 Demais Fontes 300.000.00 Total 300.000,00 Ação: Reforma e Ampliação da Sedí»da Procuradorta-Geral Unid. Executora:PROGE Metas Fisicas 2007 Quantidade 1 Dados Financeiros Fonte: Tesouro
 
 Natureza da Despesa 20J07 Despesa Corrente : /O.Offl Despesa de Capital : 20\000,007 Subtotal : 20.000.00 Demais Fontes : 0,00 Total 20.000JÓ0 Ação: Segurança de Autoridades Unid. Executora:CM Metas Fisicas VjOO7 Quantidade ri 20
 
@@ -695,35 +575,11 @@ Palácio Senador Hélio Cartipos Praçado Centro Cívico s/rf • CEP:69.301-380
 
 \\_..-^A
 
-Despesa Corrente 65.000,00 Despesa de Capital 30.000,00 Subtotal 95.000.00
-
-Total 95.000,00 Ação: Serviço de Inteligência Unid. Executora:CM
-
-Quantidade 20
-
-Despesa Corrente 45.000,00 Despesa de Capital 15.000,00 Subtotal 60.000,00
-
-Total 60.000,00
+Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 65.000,00 Despesa de Capital 30.000,00 Subtotal 95.000.00 Demais Fontes 0,00 Total 95.000,00 Ação: Serviço de Inteligência Unid. Executora:CM Metas Físicas 2007 Quantidade 20 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 45.000,00 Despesa de Capital 15.000,00 Subtotal 60.000,00 Demais Fontes 0,00 Total 60.000,00
 
 Programa.: 64 - Gestão da Logística de Transporte
 
-Ação: Implantação e Implementação do Sistema de Gerenciamento da Logística de Trasporte Unid. Executora:SEGAD
-
-Quantidade 25
-
-Despesa Corrente 60.000,00 Despesa de Capital 40.000,00 Subtotal 100.000.00
-
-Total 100.000,00 Ação: Administração e Manutenção da Logística de Transporte Unid. Executora:SEGAD
-
-Quantidade 1
-
-Despesa Corrente 105.000,00 Despesa de Capital 145.000,00 Subtotal 250.000,00
-
-Total 250.000,00 Ação: Manutenção do Serviço de Transporte Aéreo Unid. Executora:CM
-
-Quantidade 1.578.
-
-Natureza da Despesa Despesa Corrente 810 Despesa de Capital Subtotal 810 Demais Fontes Total 810.0
+Ação: Implantação e Implementação do Sistema de Gerenciamento da Logística de Trasporte Unid. Executora:SEGAD Metas Físicas 2007 Quantidade 25 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 60.000,00 Despesa de Capital 40.000,00 Subtotal 100.000.00 Demais Fontes 0,00 Total 100.000,00 Ação: Administração e Manutenção da Logística de Transporte Unid. Executora:SEGAD Metas Físicas 2007 Quantidade 1 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 105.000,00 Despesa de Capital 145.000,00 Subtotal 250.000,00 Demais Fontes 0.00 Total 250.000,00 Ação: Manutenção do Serviço de Transporte Aéreo Unid. Executora:CM Metas Fisicas 2007 Quantidade 1.578. Dados Financeiros Fonte: Tesouro Natureza da Despesa Despesa Corrente 810 Despesa de Capital Subtotal 810 Demais Fontes Total 810.0
 
 Praça do Centro Cívico s/n^ •CEP: 69.301-380 • Boa Vista-RR - Brasil
 
@@ -731,67 +587,23 @@ Praça do Centro Cívico s/n^ •CEP: 69.301-380 • Boa Vista-RR - Brasil
 
 Programa.: 68 - Gestão de Recursos Humanos
 
-Ação: Administração de Pessoal e Recursos Humanos Unid. Executora:SEGAD
-
-Quantidade 1
-
-Despesa Corrente 2.800.000,00 Despesa de Capital 0,00 Subtotal 2.800.000,00
-
-Total 2.800.000,00 Ação: Formulação e Implementação do Programa de Saúde e Segurança no Trabalho Unid. Executora:SEGAD
-
-Quantidade 1
-
-Despesa Corrente : 130.000,00 Despesa de Capital 50.000,00 Subtotal 180.000.00
-
-Total 180.000,00 Ação: Implementação de Políticas d<3 Qualificação do Servidor Unid. Executora:SEGAD
-
-Quantidade 5.000
-
-Despesa Corrente 1.035.000,00 Despesa de Capital 50.000,00 Subtotal 1.085.000,00 Demais Fontes : 0,00 Total 1.085.000,00
+Ação: Administração de Pessoal e Recursos Humanos Unid. Executora:SEGAD Metas Físicas 2007 Quantidade 1 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 2.800.000,00 Despesa de Capital 0,00 Subtotal 2.800.000,00 Demais Fontes 0.00 Total 2.800.000,00 Ação: Formulação e Implementação do Programa de Saúde e Segurança no Trabalho Unid. Executora:SEGAD Metas Fisicas 2007 Quantidade 1 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente : 130.000,00 Despesa de Capital 50.000,00 Subtotal 180.000.00 Demais Fontes 0,00 Total 180.000,00 Ação: Implementação de Políticas d<3 Qualificação do Servidor Unid. Executora:SEGAD Metas Fisicas 2007 Quantidade 5.000 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 1.035.000,00 Despesa de Capital 50.000,00 Subtotal 1.085.000,00 Demais Fontes : 0,00 Total 1.085.000,00
 
 Programa.: 69 - Gestão de Patrimônio
 
-Ação: Administração e Gerenciamento dos Bens Patrimoniais Unid. ExecutoraiSEGAD
-
-Quantidade 1
-
-Despesa Corrente 30.000,00 Despesa de Capital 80.000,00 Subtotal 110.000,00 Demais Fontes Total 110Jf00,00 Ação: Ampliação de Edificações das Unidades/da SEC Unid. Executora:SEGAD Metas Fisicas \2007 i Quantidade \ 400/
-
-Natureza da Despesa mp7
+Ação: Administração e Gerenciamento dos Bens Patrimoniais Unid. ExecutoraiSEGAD Metas Físicas 2007 Quantidade 1 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 30.000,00 Despesa de Capital 80.000,00 Subtotal 110.000,00 Demais Fontes Total 110Jf00,00 Ação: Ampliação de Edificações das Unidades/da SEC Unid. Executora:SEGAD Metas Fisicas \2007 i Quantidade \ 400/ Dados Financeiros Fonte: Tesouro Natureza da Despesa mp7
 
 Palácio Senador Hélio Cam Praça do Centro Cívico s/n° /CEP 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 623-1410 • Fáx: 0 (95) 623-2344/623-9945
 
 \^J,
 
-Despesa Corrente : 0,00 Despesa de Capital : 250.000,00 Subtotal : 250.000,00 Demais Fontes : 0,00 Total 250.000,00 Ação: Aparelhamento e Reaparelhamento das Unidades da SEGAD Unid. Executora:SEGAD
+Despesa Corrente : 0,00 Despesa de Capital : 250.000,00 Subtotal : 250.000,00 Demais Fontes : 0,00 Total 250.000,00 Ação: Aparelhamento e Reaparelhamento das Unidades da SEGAD Unid. Executora:SEGAD Metas Físicas 2007 Quantidade 25 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente : 20.000,00
 
-Quantidade 25
-
-Despesa Corrente : 20.000,00
-
-Despesa de Capital 330.000,00 Subtotal 350.000,00
-
-Total 350.000,00 Ação: Implantação e Implementação do Sistema de Gerenciamento Patrimonial Unid. Executora:SEGAD
-
-Quantidade 25
-
-Despesa Corrente 70.000,00 Despesa de Capital 30.000.00 Subtotal 100.000,00
-
-Total 100.000,00 Ação: Reforma de Edificações das LIInidades da SEGAD Unid. Executora:SEGAD
-
-Quantidade 400
-
-Despesa Corrente 420.000.00 Despesa de Capital 0.00 Subtotal 420.000.00
-
-Total 420.000,00
+Despesa de Capital 330.000,00 Subtotal 350.000,00 Demais Fontes 0,00 Total 350.000,00 Ação: Implantação e Implementação do Sistema de Gerenciamento Patrimonial Unid. Executora:SEGAD Metas Físicas 2007 Quantidade 25 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 70.000,00 Despesa de Capital 30.000.00 Subtotal 100.000,00 Demais Fontes 0,00 Total 100.000,00 Ação: Reforma de Edificações das LIInidades da SEGAD Unid. Executora:SEGAD Metas Físicas 2007 Quantidade 400 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 420.000.00 Despesa de Capital 0.00 Subtotal 420.000.00 Demais Fontes 0,00 Total 420.000,00
 
 Programa.: 71 - Gestão de Compras e Suprimento
 
-Ação: Administração e Gerenciamento de Supronento Unid. Executora:SEGAD
-
-Quantidade 1
-
-Despesa Corrente 60.000,00 Despesa de Capital 40. Subtotal Demais Fontes Total Ação: Gestão do Sistema de Licitação Estad Unid. Executora:CPL Metas Fisicas Quantidade
+Ação: Administração e Gerenciamento de Supronento Unid. Executora:SEGAD Metas Fisicas 2007 Quantidade 1 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 60.000,00 Despesa de Capital 40. Subtotal Demais Fontes Total Ação: Gestão do Sistema de Licitação Estad Unid. Executora:CPL Metas Fisicas Quantidade
 
 Palácio Senador Hélio impôs Praça do Centro Cívico m° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 623-14 Fax: 0\*\*(95) 623-2344/623-9945
 
@@ -799,31 +611,9 @@ Palácio Senador Hélio impôs Praça do Centro Cívico m° • CEP: 69.301-380 
 
 'Amazônia: Patrimônio dos Brasileiros "
 
-Despesa Corrente 203.000,00 Despesa de Capital 30.000.00 Subtotal 233.000.00 Demais Fontes : 0,00 Total 233.000,00 Ação: Implantação e Implementação do Sistema Informatizado de Gerenciamento de Suprimento Unid. Executora:SEGAD
+Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 203.000,00 Despesa de Capital 30.000.00 Subtotal 233.000.00 Demais Fontes : 0,00 Total 233.000,00 Ação: Implantação e Implementação do Sistema Informatizado de Gerenciamento de Suprimento Unid. Executora:SEGAD Metas Físicas 2007 Quantidade 25 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 40.000,00 Despesa de Capital 60.000,00 Subtotal 100.000.00 Demais Fontes 0,00 Total 100.000,00
 
-Quantidade 25
-
-Despesa Corrente 40.000,00 Despesa de Capital 60.000,00 Subtotal 100.000.00
-
-Total 100.000,00
-
-Programa.: 89 - Governo Eletrônico Ação: Aquisição, Desenvolvimento e Implantação de Sistemas Públicos Informatizados Unid. ExecutoratSEGAD
-
-Quantidade 1
-
-Despesa Corrente 130.000,00 Despesa de Capital 45.000,00 Subtotal 175.000,00
-
-Total 175.000,00 Ação: Capacitação Especializada ení Tecnologia da In Unid. Executora:SEGAD
-
-Quantidade 40
-
-Despesa Corrente 100.000.00 Despesa de Capitei 25.000,00 Subtotal 125.000.00
-
-Total 125.000,00 Ação: Estruturação e Implantação de>E.Gov. Unid. Executora:SEGAD
-
-Quantidade 25
-
-Despesa Corrente 120.00090, Despesa de Capital /tííoo Subtotal 120/500,00 Demais Fontes Total I °'°tf 12OLOOO,0O Ação: Implantação do Data Cerrter Unid. Executora:SEGAD Metas Fisicas >8tío7
+Programa.: 89 - Governo Eletrônico Ação: Aquisição, Desenvolvimento e Implantação de Sistemas Públicos Informatizados Unid. ExecutoratSEGAD Metas Fisicas 2007 Quantidade 1 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 130.000,00 Despesa de Capital 45.000,00 Subtotal 175.000,00 Demais Fontes 0,00 Total 175.000,00 Ação: Capacitação Especializada ení Tecnologia da In Unid. Executora:SEGAD Metas Físicas 2007 Quantidade 40 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 100.000.00 Despesa de Capitei 25.000,00 Subtotal 125.000.00 Demais Fontes 0.00 Total 125.000,00 Ação: Estruturação e Implantação de>E.Gov. Unid. Executora:SEGAD Metas Fisicas 2007 Quantidade 25 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 120.00090, Despesa de Capital /tííoo Subtotal 120/500,00 Demais Fontes Total I °'°tf 12OLOOO,0O Ação: Implantação do Data Cerrter Unid. Executora:SEGAD Metas Fisicas >8tío7
 
 Palácio Senador Hélio/Campos
 
@@ -831,39 +621,11 @@ Palácio Senador Hélio/Campos
 
 "Amazônia: Patrimônio dos Brasileiros "
 
-Quantidade 25
-
-Fonte: Convênio - União
-
-Despesa de Capital 0,00 Subtotal 0.00
-
-Total 0,00
-
-Despesa de Capital 180.000,00 Subtotal 180.000,00
-
-Total 180.000,00 Ação: Modernização e Ampliação da Infra-estrutura em Tecnologia da Informação Unid. Executora:SEGAD
-
-Quantidade 20
-
-Fonte: Convênio - União
-
-Despesa Corrente 0.00 Despesa de Capital 0,00 Subtotal 0.00
-
-Total 0,00
-
-Despesa Corrente 77.000.00 Despesa de Capital 75.000.00 Subtotal 152.000,00
-
-Total 152.000,00
+Quantidade 25 Dados Financeiros Fonte: Convênio - União Natureza da Despesa 2007 Despesa Corrente 0,00 Despesa de Capital 0,00 Subtotal 0.00 Demais Fontes 0.00 Total 0,00 Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 0,00 Despesa de Capital 180.000,00 Subtotal 180.000,00 Demais Fontes 0,00 Total 180.000,00 Ação: Modernização e Ampliação da Infra-estrutura em Tecnologia da Informação Unid. Executora:SEGAD Metas Físicas 2007 Quantidade 20 Dados Financeiros Fonte: Convênio - União Natureza da Despesa 2007 Despesa Corrente 0.00 Despesa de Capital 0,00 Subtotal 0.00 Demais Fontes 0,00 Total 0,00 Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 77.000.00 Despesa de Capital 75.000.00 Subtotal 152.000,00 Demais Fontes 0.00 Total 152.000,00
 
 Programa.: 65 - Gestão da Previdência Social do Estado de Roraima
 
-Ação: Implementação da Previdência Social ao Servidor PúbBco Estadual Unid. Executora:IPER
-
-Quantidade 1
-
-Despesa Corrente 0.00 Despesa de Capital 0,00 Subtotal 0.00
-
-Total 0,00 Fonte: Recursos Próprios-IPER Natureza da Despesa Despesa Corrente Despesa de Capital Subtotal Demais Fontes 1.432 Total 1.432.
+Ação: Implementação da Previdência Social ao Servidor PúbBco Estadual Unid. Executora:IPER Metas Fisicas 2007 Quantidade 1 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 0.00 Despesa de Capital 0,00 Subtotal 0.00 Demais Fontes 0.00 Total 0,00 Fonte: Recursos Próprios-IPER Natureza da Despesa Despesa Corrente Despesa de Capital Subtotal Demais Fontes 1.432 Total 1.432.
 
 Programa.: 18 - Gestão do Planejamento Governamental
 
@@ -871,197 +633,39 @@ Ação: Gestão de Convênios e Captação de Rec PúbBcos
 
 -~M>
 
-Unid. Executora:SEPLAN
-
-Quantidade 350
-
-Despesa Corrente 680.000,00 Despesa de Capital 220.000,00 Subtotal 900.000.00
-
-Total 900.000,00 Ação: Gestão dos Sistemas de Ciência, Tecnologia e Meio Amb Unid. Executora:SEP LAN
-
-Quantidade 1
-
-Despesa Corrente : 40.000,00 Despesa de Capital 0,00 Subtotal 40.000.00
-
-Total 40.000,00 Ação: Implementação do Sistema de Planejamento e Orçament Unid. Executora.-SEPLAN
-
-Quantidade 53
-
-Despesa Corrente 954.927,00 Despesa de Capital 84.999,00 Subtotal 1.039.926.00
-
-Total 1.039.926,00 Ação: Operacionalização do PNAGE Unid. Executora:SEGAD
-
-Quantidade 1
-
-Fonte: Convênio - União
-
-Despesa Corrente 670.988,00 Despesa de Capital 250.000,00 Subtotal 920.988,00
-
-Total 920.988,00
-
-Despesa Corrente 439.624,00 Despesa de Capital 50.000,00 Subtotal 489.624,00
-
-Total 489.624^0 Programa.: 72 - Desenvofvime nto dos Setores Produtivos
+Unid. Executora:SEPLAN Metas Fisicas 2007 Quantidade 350 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 680.000,00 Despesa de Capital 220.000,00 Subtotal 900.000.00 Demais Fontes 0,00 Total 900.000,00 Ação: Gestão dos Sistemas de Ciência, Tecnologia e Meio Amb Unid. Executora:SEP LAN Metas Fisicas 2007 Quantidade 1 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente : 40.000,00 Despesa de Capital 0,00 Subtotal 40.000.00 Demais Fontes 0,00 Total 40.000,00 Ação: Implementação do Sistema de Planejamento e Orçament Unid. Executora.-SEPLAN Metas Fisicas 2007 Quantidade 53 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 954.927,00 Despesa de Capital 84.999,00 Subtotal 1.039.926.00 Demais Fontes 0,00 Total 1.039.926,00 Ação: Operacionalização do PNAGE Unid. Executora:SEGAD Metas Fisicas 2007 Quantidade 1 Dados Financeiros Fonte: Convênio - União Natureza da Despesa 2007 Despesa Corrente 670.988,00 Despesa de Capital 250.000,00 Subtotal 920.988,00 Demais Fontes 0,00 Total 920.988,00 Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 439.624,00 Despesa de Capital 50.000,00 Subtotal 489.624,00 Demais Fontes 0.00 Total 489.624^0 Programa.: 72 - Desenvofvime nto dos Setores Produtivos
 
 Ação: Apoio Financeiro ao Setor Pro dutivo - FDy Unid. Executora:FDI \ / Metas Fisicas 72007 Quantidade Aí 13
 
-Despesa de Capital . 2.139.275,00 Subtotal 2.139.275,00
-
-Total 2.139.275,00 Ação: Apoio Financeiro ao Setor Produtivo - FUNDER Unid. Executora:FUNDER
-
-Quantidade 420
-
-Despesa Corrente 0.00 Despesa de Capital 3.522.063.00 Subtotal . 3.522.063.00
-
-Total 3.522.063,00 Ação: Apoio Financen-o ao Setor Produtivo - Fundo de Aval Unid. Executora:FEA
-
-Quantidade 196
-
-Despesa de Capitei : 1.641.956,00 Subtotal 1.641.956,00
-
-Total 1.641.956,00 Ação: Fomento ao Desenvolvimento Sustentável dos Seton Unid. Executora:AFERR
-
-Quantidade 536
-
-Despesa Corrente 1.561.403,00 Despesa de Capital 80.553,00 Subtotal 1.641.956.00
-
-Total 1.641.956,00 Ação: Gestão da Política de tncentivios Unid. Executora:SEPLAN
-
-Quantidade 1
-
-Despesa Corrente 35.000.00 Despesa de Capital 7.00\*00 Subtotal 4ZOO0,00 Demais Fontes Total / °-9° 42.000JB0 Ação: Programa de Regionalização <io Turismo / Unid. Executora-.SEPLAN Metas Fisicas \ /007 Quantidade Yá 5
+Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 0,00 Despesa de Capital . 2.139.275,00 Subtotal 2.139.275,00 Demais Fontes 0,00 Total 2.139.275,00 Ação: Apoio Financeiro ao Setor Produtivo - FUNDER Unid. Executora:FUNDER Metas Físicas 2007 Quantidade 420 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 0.00 Despesa de Capital 3.522.063.00 Subtotal . 3.522.063.00 Demais Fontes 0,00 Total 3.522.063,00 Ação: Apoio Financen-o ao Setor Produtivo - Fundo de Aval Unid. Executora:FEA Metas Fisicas 2007 Quantidade 196 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 0,00 Despesa de Capitei : 1.641.956,00 Subtotal 1.641.956,00 Demais Fontes 0.00 Total 1.641.956,00 Ação: Fomento ao Desenvolvimento Sustentável dos Seton Unid. Executora:AFERR Metas Fisicas 2007 Quantidade 536 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 1.561.403,00 Despesa de Capital 80.553,00 Subtotal 1.641.956.00 Demais Fontes 0.00 Total 1.641.956,00 Ação: Gestão da Política de tncentivios Unid. Executora:SEPLAN Metas Fisicas 2007 Quantidade 1 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 35.000.00 Despesa de Capital 7.00\*00 Subtotal 4ZOO0,00 Demais Fontes Total / °-9° 42.000JB0 Ação: Programa de Regionalização <io Turismo / Unid. Executora-.SEPLAN Metas Fisicas \ /007 Quantidade Yá 5 Dados Financeiros
 
 Palácio Senador HéKoCampos Praça do Centro Cívreo s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX- 0\*\*(95)623-1410 • Fax: 0\*\*(95)623-2344/623-9945
 
-Fonte: Convênio - União
+Fonte: Convênio - União Natureza da Despesa 2007 Despesa Corrente 0,00 Despesa de Capital 0,00 Subtotal 0,00 Demais Fontes 0,00 Total 0,00 Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 154.050,00 Despesa de Capital 14.150,00 Subtotal 168.200,00 Demais Fontes 0.00 Total 168.200,00 Ação: Promoção e Desenvolvimento dos Setores de Comércio e Serviço Unid. Executora:SEPLAN Metas Fisicas 2007 Quantidade 1.424 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 110.000.00 Despesa de Capital 30.000,00 Subtotal 140.000,00 Demais Fontes 0.00 Total 140.000,00 Ação: Promoção e Desenvolvimento Industrial e Agro-lndustrial Unid. Executora: SEP LAN Metas Fisicas 2007 Quantidade 40 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 365.850,00 Despesa de Capital : 230.000,00 Subtotal 595.850.00 Demais Fontes 0,00 Total 595.850,00
 
-Despesa de Capital 0,00 Subtotal 0,00
+Ação: Promoção e Desenvolvimento Sustentável do Turismo Unid. Executora:SEPLAN Metas Físicas 2007 Quantidade 5 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente : 621.400,00 Despesa de Capital : 55.300,00 Subtotal : 676.700,00 Demais Fontes : 0.00 Total 676.700,00
 
-Total 0,00
-
-Despesa Corrente 154.050,00 Despesa de Capital 14.150,00 Subtotal 168.200,00
-
-Total 168.200,00 Ação: Promoção e Desenvolvimento dos Setores de Comércio e Serviço Unid. Executora:SEPLAN
-
-Quantidade 1.424
-
-Despesa Corrente 110.000.00 Despesa de Capital 30.000,00 Subtotal 140.000,00
-
-Total 140.000,00 Ação: Promoção e Desenvolvimento Industrial e Agro-lndustrial Unid. Executora: SEP LAN
-
-Quantidade 40
-
-Despesa Corrente 365.850,00 Despesa de Capital : 230.000,00 Subtotal 595.850.00
-
-Total 595.850,00
-
-Ação: Promoção e Desenvolvimento Sustentável do Turismo Unid. Executora:SEPLAN
-
-Quantidade 5
-
-Despesa Corrente : 621.400,00 Despesa de Capital : 55.300,00 Subtotal : 676.700,00 Demais Fontes : 0.00 Total 676.700,00
-
-Programa.: 90 - Gestão de Informação, Estudo e Pesquisa para o Desenvolvimento Sócio-econômico Ação: Estudos e Pesquisas Sócio-econômicas Unid. Executora:SEPLAN Metas Físicas Quantidade
-
-Natureza da Despesa Despesa Corrente : 14ÍXKKX00
+Programa.: 90 - Gestão de Informação, Estudo e Pesquisa para o Desenvolvimento Sócio-econômico Ação: Estudos e Pesquisas Sócio-econômicas Unid. Executora:SEPLAN Metas Físicas Quantidade Dados Financeiros Fonte: Tesouro Natureza da Despesa Despesa Corrente : 14ÍXKKX00
 
 Palácio Senador Hélio Cai IDOS Praça do Centro Cívico s/n' CEP: 69.301-380 - Boa Vista-RR - Brasil PABX: 0\*\*(95) 623-1410 0\*\*(95) 623-2344/623-9945
 
-Despesa de Capital 10.000,00 Subtotal 155.000.00
-
-Total 155.000,00 Ação: Gestão das Contas Regionais-RORAIMA Unid. Executora:SEPLAN
-
-Quantidade 4
-
-Despesa Corrente 127.100,00 Despesa de Capital 25.000,00 Subtotal 152.100,00
-
-Total 152.100,00 Ação: Gestão do Sistema de Informeições Sódo-econc Unid. Executora:SEP LAN
-
-Quantidade 4
-
-Despesa Corrente : 142.000,00 Despesa de Capital : 15.000,00 Subtotal 157.000,00
-
-Total 157.000,00
+Despesa de Capital 10.000,00 Subtotal 155.000.00 Demais Fontes 0.00 Total 155.000,00 Ação: Gestão das Contas Regionais-RORAIMA Unid. Executora:SEPLAN Metas Físicas 2007 Quantidade 4 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 127.100,00 Despesa de Capital 25.000,00 Subtotal 152.100,00 Demais Fontes 0.00 Total 152.100,00 Ação: Gestão do Sistema de Informeições Sódo-econc Unid. Executora:SEP LAN Metas Fisicas 2007 Quantidade 4 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente : 142.000,00 Despesa de Capital : 15.000,00 Subtotal 157.000,00 Demais Fontes 0,00 Total 157.000,00
 
 Programa.: 92 - Integração Regional e Relações Fronteiriças
 
-Ação: Elaboração de Estudos e Projetos de Integração Fronteiriça Unid. Executora:SEPLAN
-
-Quantidade 1
-
-Despesa Corrente 50.000,00 Despesa de Capital 0,00 Subtotal 50.000.00
-
-Total 50.000,00 Ação: Integração de Políticas Regbnais e Estreitamento das Relações Fronteiriças Unid. Executora:SEPLAN
-
-Quantidade 1
-
-Despesa Corrente 50.500.00 Despesa de Capital 0,00 Subtotal 50.. Demais Fontes 0,00) Total 50.5OO,O(
+Ação: Elaboração de Estudos e Projetos de Integração Fronteiriça Unid. Executora:SEPLAN Metas Fisicas 2007 Quantidade 1 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 50.000,00 Despesa de Capital 0,00 Subtotal 50.000.00 Demais Fontes 0,00 Total 50.000,00 Ação: Integração de Políticas Regbnais e Estreitamento das Relações Fronteiriças Unid. Executora:SEPLAN Metas Fisicas 2007 Quantidade 1 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 50.500.00 Despesa de Capital 0,00 Subtotal 50.. Demais Fontes 0,00) Total 50.5OO,O(
 
 Programa.: 82 - Meio Ambiente e Desenv ento Sustentável Ação: Educação e Capacitação Ambiental Unid. Executora:FEMACT
 
-Quantidade 3
-
-Fonte: Convênio - União
-
-Despesa de Capital 0,00 Subtotal 0.00 Demais Fontes 6.000.00 Total 6.000,00
-
-Despesa Corrente 303.000,00 Despesa de Capital 22.000,00 Subtotal 325.000.00
-
-Total 325.000,00 Ação: Gestão do Fundo Estadual do Meto-Ambiente Unid. Executora:FEMA
-
-Quantidade 2
-
-Fonte: Recursos Próprios-FEMA
-
-Despesa Corrente : 0,00 Despesa de Capital 0,00 Subtotal 0,00 Demais Fontes 547.319.00 Total 547.319,00 Ação: Monitoramento e Controle Am biental Unid. Executora:FEMACT
-
-Quantidade 1.200
-
-Fonte: Convênio - União
-
-Despesa de Capital 0,00 Subtotal 0,00 Demais Fontes 12.000,00 Total 12.000,00
-
-Despesa Corrente 430.000,00 Despesa de Capital 160.000,00 Subtotal 590.000,00
-
-Total 590.000,00 Ação: Planejamento e Ordenamento Territorial Unid. Executora:FEMACT
-
-Quantidade 2
-
-Fonte: Convênio - União Natureza da Despesa 2007- Despesa Corrente 0:00 Despesa de Capital /o.oo Subtotal 0.00/ Demais Fontes 116.000,00 Total 116.0ÒJKÓ0
+Metas Fisicas 2007 Quantidade 3 Dados Financeiros Fonte: Convênio - União Natureza da Despesa 2007 Despesa Corrente 0,00 Despesa de Capital 0,00 Subtotal 0.00 Demais Fontes 6.000.00 Total 6.000,00 Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 303.000,00 Despesa de Capital 22.000,00 Subtotal 325.000.00 Demais Fontes 0,00 Total 325.000,00 Ação: Gestão do Fundo Estadual do Meto-Ambiente Unid. Executora:FEMA Metas Fisicas 2007 Quantidade 2 Dados Financeiros Fonte: Recursos Próprios-FEMA Natureza da Despesa 2007 Despesa Corrente : 0,00 Despesa de Capital 0,00 Subtotal 0,00 Demais Fontes 547.319.00 Total 547.319,00 Ação: Monitoramento e Controle Am biental Unid. Executora:FEMACT Metas Físicas 2007 Quantidade 1.200 Dados Financeiros Fonte: Convênio - União Natureza da Despesa 2007 Despesa Corrente 0,00 Despesa de Capital 0,00 Subtotal 0,00 Demais Fontes 12.000,00 Total 12.000,00 Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 430.000,00 Despesa de Capital 160.000,00 Subtotal 590.000,00 Demais Fontes 0.00 Total 590.000,00 Ação: Planejamento e Ordenamento Territorial Unid. Executora:FEMACT Metas Físicas 2007 Quantidade 2 Dados Financeiros Fonte: Convênio - União Natureza da Despesa 2007- Despesa Corrente 0:00 Despesa de Capital /o.oo Subtotal 0.00/ Demais Fontes 116.000,00 Total 116.0ÒJKÓ0 Fonte: Tesouro
 
 Palácio Senador Hélio Carnpos Praça do Centro Cívico sW • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 623-1410/Fax: 0\*\*(95) 623-2344/623-9945
 
 h\\_...-^
 
-Despesa Corrente 242.000,00 Despesa de Capital 160.000,00 Subtotal 402.000.00
+Natureza da Despesa 2007 Despesa Corrente 242.000,00 Despesa de Capital 160.000,00 Subtotal 402.000.00 Demais Fontes 0.00 Total 402.000,00
 
-Total 402.000,00
-
-Programa.: 84 - Ciência, Tecnologia. Pesquisa e Desenvolvimento Ação: Aparelhamento do Museu Integrado de Roraima Unid. Executora:FEMACT
-
-Quantidade 1
-
-Despesa Corrente 15.000.00 Despesa de Capital 90.000,00 Subtotal 105.000,00
-
-Total 105.000,00 Ação: Apoio a Capacitação Cientificíi e Tecnológica Unid. Executora:FEMACT
-
-Quantidade 100
-
-Fonte: Convênio - União
-
-Despesa de Capital 0,00 Subtotal 0,00 Demais Fontes 675.000,00 Total 675.000,00
-
-Despesa Corrente 240.000,00 Despesa de Capital 0,00 Subtotal 240.000,00
-
-Total 240.000,00 Ação: Desenvolvmnento das Platafbrmas Tecnológicas para o Desenvolvimento Sustentável Unid. Executora:FEMACT
-
-Quantidade 5
-
-Fonte: Convênio - União
-
-Despesa de Capital 0.00 Subtotal 0,00 Demais Fontes 200.000,00 Total 200.000,00
-
-Despesa Corrente 96.00C Despesa de Capital Subtotal Demais Fontes Total Ação: Infra-estrutura do Museu Integrado Unid. Executora:FEMACT Metas Fisicas
+Programa.: 84 - Ciência, Tecnologia. Pesquisa e Desenvolvimento Ação: Aparelhamento do Museu Integrado de Roraima Unid. Executora:FEMACT Metas Físicas 2007 Quantidade 1 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 15.000.00 Despesa de Capital 90.000,00 Subtotal 105.000,00 Demais Fontes 0.00 Total 105.000,00 Ação: Apoio a Capacitação Cientificíi e Tecnológica Unid. Executora:FEMACT Metas Fisicas 2007 Quantidade 100 Dados Financeiros Fonte: Convênio - União Natureza da Despesa 2007 Despesa Corrente 0,00 Despesa de Capital 0,00 Subtotal 0,00 Demais Fontes 675.000,00 Total 675.000,00 Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 240.000,00 Despesa de Capital 0,00 Subtotal 240.000,00 Demais Fontes 0,00 Total 240.000,00 Ação: Desenvolvmnento das Platafbrmas Tecnológicas para o Desenvolvimento Sustentável Unid. Executora:FEMACT Metas Fisicas 2007 Quantidade 5 Dados Financeiros Fonte: Convênio - União Natureza da Despesa 2007 Despesa Corrente 0,00 Despesa de Capital 0.00 Subtotal 0,00 Demais Fontes 200.000,00 Total 200.000,00 Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 96.00C Despesa de Capital Subtotal Demais Fontes Total Ação: Infra-estrutura do Museu Integrado Unid. Executora:FEMACT Metas Fisicas
 
 Palácio Senador Hélio/Campos
 
@@ -1069,73 +673,17 @@ PABX- 0\*\*(95)623-1410 • Fax: 0\*\*(95) 623-2344/623-9945
 
 r\--^£
 
-Quantidade 1
+Quantidade 1 Dados Financeiros Fonte: Convênio - União Natureza da Despesa 2007 Despesa Corrente 0,00 Despesa de Capital 0.00 Subtotal 0,00 Demais Fontes 33.000,00 Total 33.000,00 Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 43.000,00 Despesa de Capital 60.000,00 Subtotal 103.000,00 Demais Fontes 0,00 Total 103.000,00 Ação: Produção e Divulgação de Infc>rmação Cientifica Unid. Executora-.FEMACT Metas Físicas 2007 Quantidade 40 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 217.000,00 Despesa de Capital 55.000,00 Subtotal 272.000.00 Demais Fontes 0,00 Total 272.000,00
 
-Fonte: Convênio - União
-
-Despesa de Capital 0.00 Subtotal 0,00 Demais Fontes 33.000,00 Total 33.000,00
-
-Despesa Corrente 43.000,00 Despesa de Capital 60.000,00 Subtotal 103.000,00
-
-Total 103.000,00 Ação: Produção e Divulgação de Infc>rmação Cientifica Unid. Executora-.FEMACT
-
-Quantidade 40
-
-Despesa Corrente 217.000,00 Despesa de Capital 55.000,00 Subtotal 272.000.00
-
-Total 272.000,00
-
-Programa.: 24 - Desenvolvimento da Educação Profissional Ação: Manutenção e Fortalecimento da Educação Profissional Unid. Executora:SECD
-
-Quantidade 2
-
-Fonte: Convênio - União
-
-Despesa Corrente : 0.00 Despesa de Capital : 0,00 Subtotal 0.00 Demais Fontes : 0,00 Total 0,00
-
-Despesa Corrente 48.448,00 Despesa de Capital 160.134,00 Subtotal 208.582,00
-
-Total 208.582,00 Ação: Melhoria da Rede Física da E<Jucação Profissional Unid. Executora:SECD
-
-Quantidade 2 Dados Financeiros ^->v Fonte: Convênio - União f ) Natureza da Despesa ( 2007 Despesa Corrente \ 0,(30 Despesa de Capital \ o/oo Subtotal \o.oo Demais Fontes NaÇoo
+Programa.: 24 - Desenvolvimento da Educação Profissional Ação: Manutenção e Fortalecimento da Educação Profissional Unid. Executora:SECD Metas Fisicas 2007 Quantidade 2 Dados Financeiros Fonte: Convênio - União Natureza da Despesa 2007 Despesa Corrente : 0.00 Despesa de Capital : 0,00 Subtotal 0.00 Demais Fontes : 0,00 Total 0,00 Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 48.448,00 Despesa de Capital 160.134,00 Subtotal 208.582,00 Demais Fontes 0,00 Total 208.582,00 Ação: Melhoria da Rede Física da E<Jucação Profissional Unid. Executora:SECD Metas Fisicas 2007 Quantidade 2 Dados Financeiros ^->v Fonte: Convênio - União f ) Natureza da Despesa ( 2007 Despesa Corrente \ 0,(30 Despesa de Capital \ o/oo Subtotal \o.oo Demais Fontes NaÇoo
 
 PABX 0-(95) 623-1410 • Fax: 0\*\*(95)623-2344/623-9945
 
-Total 0,00
-
-Despesa Corrente 426.275,00 Despesa de Capital 0,00 Subtotal 426.275,00
-
-Total 426.275,00
+Total 0,00 Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 426.275,00 Despesa de Capital 0,00 Subtotal 426.275,00 Demais Fontes 0,00 Total 426.275,00
 
 Programa. 29 - Qualificação de Profissionais para a Educação
 
-Ação: Capacitação e Habilitação de Profissionais para a Educação Unid. Executora:SECD
-
-Quantidade 3.140
-
-Fonte: Convênio - União
-
-Despesa de Capital 0,00 Subtotal 0,00
-
-Total 0,00
-
-Despesa Corrente 671.221,00 Despesa de Capital 0,00 Subtotal 671.221,00
-
-Total 671.221,00 Ação: Habilitação e Capacitação de Profissionais da Universidade Estadual de Roraima UERR Unid. ExecutorarUERR
-
-Quantidade 185
-
-Despesa Corrente 30.000,00 Despesa de Capital 0,00 Subtotal 30.000,00
-
-Total 30.000,00 Ação: Habilitação e Capacitação de Profissnnais do Ensino Fundamental para a Educação Unid. Executora.FUNDEF
-
-Quantidade 761
-
-Fonte: FUNDEF
-
-Despesa Corrente 780.447,00 Despesa de Capital 0,00 Subtotal 780.447,00
-
-Total 780.447,00
+Ação: Capacitação e Habilitação de Profissionais para a Educação Unid. Executora:SECD Metas Fisicas 2007 Quantidade 3.140 Dados Financeiros Fonte: Convênio - União Natureza da Despesa 2007 Despesa Corrente 0,00 Despesa de Capital 0,00 Subtotal 0,00 Demais Fontes 0,00 Total 0,00 Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 671.221,00 Despesa de Capital 0,00 Subtotal 671.221,00 Demais Fontes 0.00 Total 671.221,00 Ação: Habilitação e Capacitação de Profissionais da Universidade Estadual de Roraima UERR Unid. ExecutorarUERR Metas Fisicas 2007 Quantidade 185 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 30.000,00 Despesa de Capital 0,00 Subtotal 30.000,00 Demais Fontes 0,00 Total 30.000,00 Ação: Habilitação e Capacitação de Profissnnais do Ensino Fundamental para a Educação Unid. Executora.FUNDEF Metas Físicas 2007 Quantidade 761 Dados Financeiros Fonte: FUNDEF Natureza da Despesa 2007 Despesa Corrente 780.447,00 Despesa de Capital 0,00 Subtotal 780.447,00 Demais Fontes 0,00 Total 780.447,00
 
 Programa.: 30 - Desenvorvime nto d i Educação Física, Desporto e do Lazer
 
@@ -1145,33 +693,7 @@ Palácio Senador HéHoCampos Praça do Centro Ciyico s/n° •CEP: 69.301-380 �
 
 "Amazônia: Patrimônio dos Brasileiros "
 
-Quantidade 4
-
-Despesa Corrente : 0.00 Despesa de Capital 1.529.000.00 Subtotal 1.529.000,00
-
-Total 1.529.000,00 Ação: Manutenção e Implementação das Unidades Esportivas Escolares e Complexos Esportivos Unid. Executora:SECD
-
-Quantidade 21
-
-Despesa Corrente : 387.000,00 Despesa de Capital : 50.000.00 Subtotal : 437.000.00 Demais Fontes : 0.00 Total 437.000,00 Ação: Realização, Divulgação e Apoto a Eventos Esportivos e Culturais Unid. Executora:SECD
-
-Quantidade 8
-
-Fonte: Convênio - União
-
-Despesa de Capitei : 0,00 Subtotal : 0,00
-
-Total 0,00
-
-Despesa Corrente 355.000,00 Despesa de Capital 0,00 Subtotal 355.000,00
-
-Total 355.000,00 Ação: Reforma de Unidades e Setor as Esportivos Unid. ExecutorarSECD
-
-Quantidade 12
-
-Despesa Corrente 1.241.000,00 Despesa de Capitei 0,00 Subtotal 1.241.000,00
-
-Total 1.241.000,00
+Metas Físicas 2007 Quantidade 4 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente : 0.00 Despesa de Capital 1.529.000.00 Subtotal 1.529.000,00 Demais Fontes 0,00 Total 1.529.000,00 Ação: Manutenção e Implementação das Unidades Esportivas Escolares e Complexos Esportivos Unid. Executora:SECD Metas Físicas 2007 Quantidade 21 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente : 387.000,00 Despesa de Capital : 50.000.00 Subtotal : 437.000.00 Demais Fontes : 0.00 Total 437.000,00 Ação: Realização, Divulgação e Apoto a Eventos Esportivos e Culturais Unid. Executora:SECD Metas Fisicas 2007 Quantidade 8 Dados Financeiros Fonte: Convênio - União Natureza da Despesa 2007 Despesa Corrente 0,00 Despesa de Capitei : 0,00 Subtotal : 0,00 Demais Fontes 0.00 Total 0,00 Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 355.000,00 Despesa de Capital 0,00 Subtotal 355.000,00 Demais Fontes 0,00 Total 355.000,00 Ação: Reforma de Unidades e Setor as Esportivos Unid. ExecutorarSECD Metas Físicas 2007 Quantidade 12 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 1.241.000,00 Despesa de Capitei 0,00 Subtotal 1.241.000,00 Demais Fontes 0,00 Total 1.241.000,00
 
 Programa.: 31 - Produção e Difusão Cultura
 
@@ -1181,181 +703,31 @@ PABX 0\*\*(95)623-1410 - Fax: 0\*\*(95)623-2344/623-8945
 
 "Amazônia: Patrimônio dos Brasileiros "
 
-Despesa Corrente 309.000,00 Despesa de Capital 0.00 Subtotal 309.000,00
+Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 309.000,00 Despesa de Capital 0.00 Subtotal 309.000,00 Demais Fontes 0,00 Total 309.000,00 Ação: Construção de Unidades e Áreas de Lazer Componentes do Patrimônio Cultural Unid. Executora:SECD Metas Fisicas 2007 Quantidade 2 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 0.00 Despesa de Capitei 375.000,00 Subtotal : 375.000,00 Demais Fontes 0.00 Total 375.000,00 Ação: Formação de Agentes para o Desenvolvimento Cultural dos Municípios Unid. Executora:SECD Metas Físicas 2007 Quantidade 23 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 289.000.00 Despesa de Capitei 0,00 Subtotal 289.000,00 Demais Fontes 0.00 Total 289.000,00 Ação: Implantação de BMoteca-PóIi0 Unid. Executora:SECD Metas Fisicas 2007 Quantidade 2 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 89.000.00 Despesa de Capital 0,00 Subtotal 89.000,00 Demais Fontes 0,00 Total 89.000,00 Ação: Manutenção e Fortalecimento do Setor Cultural Unid. Executora: SECD Metas Fisicas 2007 Quantidade 47 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 2.234.000.00 Despesa de Capital 25.000,00 Subtotal 2.259.000.0C Demais Fontes Total 2.259.0 Ação: Reforma de Unidades e Áreas de Lazer Componentes Patrimônio Cultural Unid. Executora: SECD Metas Físicas 2407 Quantidade \ 6> Dados Financeiros Fonte: Tesouro Natureza da Despesa /2007
 
-Total 309.000,00 Ação: Construção de Unidades e Áreas de Lazer Componentes do Patrimônio Cultural Unid. Executora:SECD
-
-Quantidade 2
-
-Despesa Corrente 0.00 Despesa de Capitei 375.000,00 Subtotal : 375.000,00
-
-Total 375.000,00 Ação: Formação de Agentes para o Desenvolvimento Cultural dos Municípios Unid. Executora:SECD
-
-Quantidade 23
-
-Despesa Corrente 289.000.00 Despesa de Capitei 0,00 Subtotal 289.000,00
-
-Total 289.000,00 Ação: Implantação de BMoteca-PóIi0 Unid. Executora:SECD
-
-Quantidade 2
-
-Despesa Corrente 89.000.00 Despesa de Capital 0,00 Subtotal 89.000,00
-
-Total 89.000,00 Ação: Manutenção e Fortalecimento do Setor Cultural Unid. Executora: SECD
-
-Quantidade 47
-
-Despesa Corrente 2.234.000.00 Despesa de Capital 25.000,00 Subtotal 2.259.000.0C Demais Fontes Total 2.259.0 Ação: Reforma de Unidades e Áreas de Lazer Componentes Patrimônio Cultural Unid. Executora: SECD Metas Físicas 2407 Quantidade \ 6>
-
-Natureza da Despesa /2007
-
-Despesa Corrente 876.000,00 Despesa de Capital 0,00 Subtotal 876.000,00
-
-Total 876.000,00
+Despesa Corrente 876.000,00 Despesa de Capital 0,00 Subtotal 876.000,00 Demais Fontes 0,00 Total 876.000,00
 
 Programa. 67 - Desenvolvimento da Educação Superior
 
-Ação: Ampliação de Unidades Educacionais da Educação Superior Unid. Executora:UERR
-
-Quantidade 2
-
-Despesa de Capital 50.000.00 Subtotal 50.000.00
-
-Total 50.000,00 Ação: Aparelhamento e Reaparelhamento das Unidades Educacionais da Educação Superior Unid. Executora:UERR
-
-Quantidade 6
-
-Despesa Corrente : 0.00 Despesa de Capital : 50.000,00 Subtotal : 50.000,00 Demais Fontes : 0,00 Total 50.000,00 Ação: Apoio a Pesquisa e Produção Científica Docente e Discente Unid. Executora-.UERR
-
-Quantidade 14
-
-Despesa Corrente : 25.000,00 Despesa de Capital : 0,00 Subtotal 25.000.00
-
-Total 25.000,00 Ação: Construção de Unidades Eduínacionais da Educação Superior Unid. Executora:UERR
-
-Quantidade 6
-
-Despesa Corrente 0<86s. Despesa de Capital 50.000,00 ) Subtotal 50.000,00/ Demais Fontes 0,00/ Total 50.0Q0,(M) Ação: Formulação e Implementação da Politica de Educação Superic Unid. Executora:SECD w Metas Fisicas 2M7 Quantidade //ao
+Ação: Ampliação de Unidades Educacionais da Educação Superior Unid. Executora:UERR Metas Fisicas 2007 Quantidade 2 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 0,00 Despesa de Capital 50.000.00 Subtotal 50.000.00 Demais Fontes 0,00 Total 50.000,00 Ação: Aparelhamento e Reaparelhamento das Unidades Educacionais da Educação Superior Unid. Executora:UERR Metas Físicas 2007 Quantidade 6 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente : 0.00 Despesa de Capital : 50.000,00 Subtotal : 50.000,00 Demais Fontes : 0,00 Total 50.000,00 Ação: Apoio a Pesquisa e Produção Científica Docente e Discente Unid. Executora-.UERR Metas Fisicas 2007 Quantidade 14 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente : 25.000,00 Despesa de Capital : 0,00 Subtotal 25.000.00 Demais Fontes 0.00 Total 25.000,00 Ação: Construção de Unidades Eduínacionais da Educação Superior Unid. Executora:UERR Metas Fisicas 2007 Quantidade 6 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 0<86s. Despesa de Capital 50.000,00 ) Subtotal 50.000,00/ Demais Fontes 0,00/ Total 50.0Q0,(M) Ação: Formulação e Implementação da Politica de Educação Superic Unid. Executora:SECD w Metas Fisicas 2M7 Quantidade //ao
 
 r\---'--~^£-!.
 
-Despesa Corrente : 5.887.484,00 Despesa de Capital : 122.482,00 Subtotal : 6.009.966.00 Demais Fontes : 0,00 Total 6.009.966,00 Ação: Realização de Cursos de Extensão e Pós-Graduação Unid. Executora:UERR
+Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente : 5.887.484,00 Despesa de Capital : 122.482,00 Subtotal : 6.009.966.00 Demais Fontes : 0,00 Total 6.009.966,00 Ação: Realização de Cursos de Extensão e Pós-Graduação Unid. Executora:UERR Metas Físicas 2007 Quantidade 1.666 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente : 23.000,00 Despesa de Capital : 0.00 Subtotal : 23.000.00 Demais Fontes : 0,00 Total 23.000,00 Ação: Reforma das Unidades Educacionais da Educação Superior Unid. Executora:UERR Metas Físicas 2007 Quantidade 2 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 25.000.00 Despesa de Capital 0,00 Subtotal 25.000,00 Demais Fontes 0.00 Total 25.000,00
 
-Quantidade 1.666
-
-Despesa Corrente : 23.000,00 Despesa de Capital : 0.00 Subtotal : 23.000.00 Demais Fontes : 0,00 Total 23.000,00 Ação: Reforma das Unidades Educacionais da Educação Superior Unid. Executora:UERR
-
-Quantidade 2
-
-Despesa Corrente 25.000.00 Despesa de Capital 0,00 Subtotal 25.000,00
-
-Total 25.000,00
-
-Programa.: 80 - Desenvolvimento da Educação Básica Ação: Ampliação de Unidades Educacionais Uníd. Executora.SECD
-
-Quantidade 47
-
-Despesa de Capital 955.984,00 Subtotal 955.984,00
-
-Total 955.984,00 Ação: Ampliação de Unidades Educacionais do Ensino Fundamentei Unid. Executora:FUNDEF
-
-Quantidade 3
-
-Fonte: FUNDEF
-
-Despesa Corrente Despesa de Capitei 156. Subtotal 156. Demais Fontes Total Ação: Construção de Unidades Educacionais Unid. Executora:SECD Metas Físicas
+Programa.: 80 - Desenvolvimento da Educação Básica Ação: Ampliação de Unidades Educacionais Uníd. Executora.SECD Metas Físicas 2007 Quantidade 47 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 0,00 Despesa de Capital 955.984,00 Subtotal 955.984,00 Demais Fontes 0,00 Total 955.984,00 Ação: Ampliação de Unidades Educacionais do Ensino Fundamentei Unid. Executora:FUNDEF Metas Fisicas 2007 Quantidade 3 Dados Financeiros Fonte: FUNDEF Natureza da Despesa 2007 Despesa Corrente Despesa de Capitei 156. Subtotal 156. Demais Fontes Total Ação: Construção de Unidades Educacionais Unid. Executora:SECD Metas Físicas
 
 Palácio Senador Hélio campos
 
 PABX: 0\*\*<95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945
 
-Quantidade 3
+Quantidade 3 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente : 00,00 Despesa de Capital 1.318.052,00 Subtotal 1.318.052.00 Demais Fontes 0.00 Total 1.318.052,00 Ação: Construção de Unidades Educacionais do Ensino Fundamental Unid. Executora:FUNDEF Metas Físicas 2007 Quantidade 2 Dados Financeiros Fonte: FUNDEF Natureza da Despesa 2007 Despesa Corrente 0,00 Despesa de Capital 692.852,00 Subtotal : 692.852.00 Demais Fontes : 0,00 Total 692.852,00 Ação: Formulação e Gestão da Polfò ca Educacional Unid. Executora:SECD Metas Físicas 2007 Quantidade 100 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente : 212.945,00 Despesa de Capital : 0,00 Subtotal : 212.945.00 Demais Fontes : 0,00 Total 212.945,00 Ação: Implantação e Implementação do Programa de Informatização das Unidades Escolares do Sistema Estadual de Ensino Unid. Executora:SECD Metas Físicas 2007 Quantidade 103.682 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente : 286.215.00 Despesa de Capital : 260.230.00 Subtotal : 546.445,00 Demais Fontes : 0,00 Total 546.445,00 Ação: Manutenção e Fortalecimento da Educação à Distância Unid. Executora: SECD Metas Físicas 2007 Quantidade 19.100 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 106.754,00-^ Despesa de Captai 53.37õT00 j Subtotal 160.jf32.00 / Demais Fontes 0,00/ Total 160.132,00 Ação: Manutenção e Fortalecimento da EducaçãbvdVJovens e Adultos Unid. Executora:SECD A/ Metas Fisicas 20Ò7 Quantidade jÃsr
 
-Despesa Corrente : 00,00 Despesa de Capital 1.318.052,00 Subtotal 1.318.052.00
-
-Total 1.318.052,00 Ação: Construção de Unidades Educacionais do Ensino Fundamental Unid. Executora:FUNDEF
-
-Quantidade 2
-
-Fonte: FUNDEF
-
-Despesa de Capital 692.852,00 Subtotal : 692.852.00 Demais Fontes : 0,00 Total 692.852,00 Ação: Formulação e Gestão da Polfò ca Educacional Unid. Executora:SECD
-
-Quantidade 100
-
-Despesa Corrente : 212.945,00 Despesa de Capital : 0,00 Subtotal : 212.945.00 Demais Fontes : 0,00 Total 212.945,00 Ação: Implantação e Implementação do Programa de Informatização das Unidades Escolares do Sistema Estadual de Ensino Unid. Executora:SECD
-
-Quantidade 103.682
-
-Despesa Corrente : 286.215.00 Despesa de Capital : 260.230.00 Subtotal : 546.445,00 Demais Fontes : 0,00 Total 546.445,00 Ação: Manutenção e Fortalecimento da Educação à Distância Unid. Executora: SECD
-
-Quantidade 19.100
-
-Despesa Corrente 106.754,00-^ Despesa de Captai 53.37õT00 j Subtotal 160.jf32.00 / Demais Fontes 0,00/ Total 160.132,00 Ação: Manutenção e Fortalecimento da EducaçãbvdVJovens e Adultos Unid. Executora:SECD A/ Metas Fisicas 20Ò7 Quantidade jÃsr
-
-Fonte: Convênio - União
-
-Despesa Corrente : 0,00 Despesa de Capital : 0,00 Subtotal 0,00 Demais Fontes : 72.000,00 Total 72.000,00
-
-Despesa Corrente : 522.736,00 Despesa de Capital : 84.910,00 Subtotal 607.646.00 Demais Fontes : 0,00 Total 607.646,00 Ação: Manutenção e Fortalecimento da Educação Especial Unid. Executora:SECD
-
-Quantidade 13
-
-Despesa Corrente 294.913,00 Despesa de Capitei : 476.211,00 Subtotal 771.124,00
-
-Total 771.124,00 Ação: Manutenção e Fortalecimento da Educação Indígena Unid. Executora:SECD
-
-Quantidade 211
-
-Despesa Corrente 275.533,00 Despesa de Capital 206.703,00 Subtotal 482.236,00
-
-Total 482.236,00 Ação: Manutenção e Fortalecimento da Educação Infantil Unid. Executora:SECD
-
-Quantidade 16
-
-Fonte: Convênio - União
-
-Despesa Corrente : 0,00 Despesa de Capital : 0.00 Subtotal : 0,00 Demais Fontes : 0.00 Total 0,00
-
-Despesa Corrente : 3.202.00 Despesa de Capital : 178,358/30 Subtotal 181.560.00 Demais Fontes / /0.00 Total /l81£60,00 Ação: Manutenção e Fortalecimento da Educação/o Campo Unid. Executora:SECD Y Metas Físicas /\/!b07 Quantidade / )í 144
+Dados Financeiros Fonte: Convênio - União Natureza da Despesa 2007 Despesa Corrente : 0,00 Despesa de Capital : 0,00 Subtotal 0,00 Demais Fontes : 72.000,00 Total 72.000,00 Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente : 522.736,00 Despesa de Capital : 84.910,00 Subtotal 607.646.00 Demais Fontes : 0,00 Total 607.646,00 Ação: Manutenção e Fortalecimento da Educação Especial Unid. Executora:SECD Metas Físicas 2007 Quantidade 13 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 294.913,00 Despesa de Capitei : 476.211,00 Subtotal 771.124,00 Demais Fontes 0.00 Total 771.124,00 Ação: Manutenção e Fortalecimento da Educação Indígena Unid. Executora:SECD Metas Fisicas 2007 Quantidade 211 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 275.533,00 Despesa de Capital 206.703,00 Subtotal 482.236,00 Demais Fontes 0,00 Total 482.236,00 Ação: Manutenção e Fortalecimento da Educação Infantil Unid. Executora:SECD Metas Fisicas 2007 Quantidade 16 Dados Financeiros Fonte: Convênio - União Natureza da Despesa 2007 Despesa Corrente : 0,00 Despesa de Capital : 0.00 Subtotal : 0,00 Demais Fontes : 0.00 Total 0,00 Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente : 3.202.00 Despesa de Capital : 178,358/30 Subtotal 181.560.00 Demais Fontes / /0.00 Total /l81£60,00 Ação: Manutenção e Fortalecimento da Educação/o Campo Unid. Executora:SECD Y Metas Físicas /\/!b07 Quantidade / )í 144
 
 "Amazônia: Patrimônio dos Brasileiros "
 
-Despesa Corrente : 91.851,00 Despesa de Capital : 53.507,00 Subtotal : 145.358.00 Demais Fontes : 0,00 Total 145.358,00 Ação: Manutenção e Fortalecimento do Ensaio Fundamental Unid. Executora:FUNDEF
-
-Quantidade 376
-
-Fonte: FUNDEF
-
-Despesa Corrente 33.646.626,00 Despesa de Capitei 2.865.646.00 Subtotal 36.512.272.00
-
-Total 36.512.272,00 Ação: Manutenção e Fortelecimento do Ensino Fundamental para a Educação Especial Unid. Executora:FUNDEF
-
-Quantidade 13
-
-Fonte: FUNDEF
-
-Despesa Corrente 341.091,00 Despesa de Capital 414.535,00 Subtotal 755.626,00
-
-Total 755.626,00 Ação: Manutenção e Fortalecimento do Ensino Fundamental para a Educação Indígena Unid. Executora: FUNDEF
-
-Quantidade 211
-
-Fonte: FUNDEF
-
-Despesa Corrente 352.470,00 Despesa de Capital 0.00 Subtotal 352.470.00
-
-Total 352.470,00 Ação: Manutenção e Fortalecimento do IEnsino Médio Unid. Executora: SECD
-
-Quantidade 94
-
-Fonte: Convênio - União
-
-Despesa de Capital 0,00 Subtotal 0,00
-
-Total 0,00
-
-Natureza da Despesa 2007y Despesa Corrente 1.638.475,00 Despesa de Capitei : 1.335.057,(30 Subtotal 2.973.53200 Demais Fontes 16,00 Total 2.973.5^3,00
+Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente : 91.851,00 Despesa de Capital : 53.507,00 Subtotal : 145.358.00 Demais Fontes : 0,00 Total 145.358,00 Ação: Manutenção e Fortalecimento do Ensaio Fundamental Unid. Executora:FUNDEF Metas Fisicas 2007 Quantidade 376 Dados Financeiros Fonte: FUNDEF Natureza da Despesa 2007 Despesa Corrente 33.646.626,00 Despesa de Capitei 2.865.646.00 Subtotal 36.512.272.00 Demais Fontes 0,00 Total 36.512.272,00 Ação: Manutenção e Fortelecimento do Ensino Fundamental para a Educação Especial Unid. Executora:FUNDEF Metas Fisicas 2007 Quantidade 13 Dados Financeiros Fonte: FUNDEF Natureza da Despesa 2007 Despesa Corrente 341.091,00 Despesa de Capital 414.535,00 Subtotal 755.626,00 Demais Fontes 0,00 Total 755.626,00 Ação: Manutenção e Fortalecimento do Ensino Fundamental para a Educação Indígena Unid. Executora: FUNDEF Metas Físicas 2007 Quantidade 211 Dados Financeiros Fonte: FUNDEF Natureza da Despesa 2007 Despesa Corrente 352.470,00 Despesa de Capital 0.00 Subtotal 352.470.00 Demais Fontes 0.00 Total 352.470,00 Ação: Manutenção e Fortalecimento do IEnsino Médio Unid. Executora: SECD Metas Físicas 2007 Quantidade 94 Dados Financeiros Fonte: Convênio - União Natureza da Despesa 2007 Despesa Corrente 0,00 Despesa de Capital 0,00 Subtotal 0,00 Demais Fontes 0,00 Total 0,00 Fonte: Tesouro Natureza da Despesa 2007y Despesa Corrente 1.638.475,00 Despesa de Capitei : 1.335.057,(30 Subtotal 2.973.53200 Demais Fontes 16,00 Total 2.973.5^3,00
 
 PABX- 0\*\*(95) 623-1410 • Fax: 0"(95) 623-2344/623-9945
 
@@ -1363,337 +735,65 @@ PABX- 0\*\*(95) 623-1410 • Fax: 0"(95) 623-2344/623-9945
 
 "Amazônia: Patrimônio dos Brasileiros "
 
-Ação: Manutenção e Fortalecimento do Programa de Assistência ao Educando Unid. Executora-.SECD
-
-Quantidade 103.682
-
-Fonte: Convênio - União
-
-Despesa Corrente : 0,00 Despesa de Capitei : 0,00 Subtotal 0,00 Demais Fontes : 2.468.005,00 Total 2.468.005,00
-
-Despesa Corrente : 15.161.904.00 Despesa de Capital 437.327,00 Subtotal 15.599.231.00
-
-Total 15.599.231,00 Ação: Reforma de Unidades Educac ionais Unid. Executora-.SECD
-
-Quantidade 35
-
-Fonte: FUNSEFAZ
-
-Despesa de Capitei 0,00 Subtotal 0,00 Demais Fontes : 0.00 Total 0,00
-
-Despesa Corrente 4.054.833.00 Despesa de Capital : 0.00 Subtotal : 4.054.833,00 Demais Fontes : 0,00 Total 4.054.833,00 Ação: Reforma de Unidades Educacionais do Ensino Fundamental Unid. Executora: FUNDEF
-
-Quantidade 16
-
-Fonte: FUNDEF
-
-Despesa Corrente 2.210.957.00 Despesa de Capital 0.00 Subtotal 2.210.957,00
-
-Total 2.210.957,00 Ação: Remuneração dos Profissiona is do Magistério à Conte do FUNDEF 60% Unid. Executora:FUNDEF
-
-Quantidade 4.588
-
-Fonte: FUNDEF Natureza da Despesa 2ptff) Despesa Corrente : 104.127.734,0/ Despesa de Capitei : / 0,00 Subtotal : 104.127 734/) Demais Fontes : V6fi0 Total : 104.12^734,0
+Ação: Manutenção e Fortalecimento do Programa de Assistência ao Educando Unid. Executora-.SECD Metas Físicas 2007 Quantidade 103.682 Dados Financeiros Fonte: Convênio - União Natureza da Despesa 2007 Despesa Corrente : 0,00 Despesa de Capitei : 0,00 Subtotal 0,00 Demais Fontes : 2.468.005,00 Total 2.468.005,00 Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente : 15.161.904.00 Despesa de Capital 437.327,00 Subtotal 15.599.231.00 Demais Fontes 0,00 Total 15.599.231,00 Ação: Reforma de Unidades Educac ionais Unid. Executora-.SECD Metas Físicas 2007 Quantidade 35 Dados Financeiros Fonte: FUNSEFAZ Natureza da Despesa 2007 Despesa Corrente 0,00 Despesa de Capitei 0,00 Subtotal 0,00 Demais Fontes : 0.00 Total 0,00 Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 4.054.833.00 Despesa de Capital : 0.00 Subtotal : 4.054.833,00 Demais Fontes : 0,00 Total 4.054.833,00 Ação: Reforma de Unidades Educacionais do Ensino Fundamental Unid. Executora: FUNDEF Metas Fisicas 2007 Quantidade 16 Dados Financeiros Fonte: FUNDEF Natureza da Despesa 2007 Despesa Corrente 2.210.957.00 Despesa de Capital 0.00 Subtotal 2.210.957,00 Demais Fontes 0.00 Total 2.210.957,00 Ação: Remuneração dos Profissiona is do Magistério à Conte do FUNDEF 60% Unid. Executora:FUNDEF Metas Fisicas 2007 Quantidade 4.588 Dados Financeiros Fonte: FUNDEF Natureza da Despesa 2ptff) Despesa Corrente : 104.127.734,0/ Despesa de Capitei : / 0,00 Subtotal : 104.127 734/) Demais Fontes : V6fi0 Total : 104.12^734,0
 
 "Amazônia: Patrimônio dos Brasileiros "
 
-Ação: Remuneração do Pessoal Técnico Administrativo à Conta do FUNDEF 40% Unid. Executora:FUNDEF
-
-Quantidade 978
-
-Fonte: FUNDEF
-
-Despesa Corrente : 27.794.570,00 Despesa de Capital : 0,00 Subtotal : 27.794.570,00 Demais Fontes : 0.00 Total : 27.794.570,00
+Ação: Remuneração do Pessoal Técnico Administrativo à Conta do FUNDEF 40% Unid. Executora:FUNDEF Metas Físicas 2007 Quantidade 978 Dados Financeiros Fonte: FUNDEF Natureza da Despesa 2007 Despesa Corrente : 27.794.570,00 Despesa de Capital : 0,00 Subtotal : 27.794.570,00 Demais Fontes : 0.00 Total : 27.794.570,00
 
 Programa. 33 - Defesa Sanitária
 
-Ação: Prevenção e Controle de Doenças Unid. Executora:SEAPA
+Ação: Prevenção e Controle de Doenças Unid. Executora:SEAPA Metas Fisicas 2007 Quantidade 483.850 Dados Financeiros Fonte: Convênio - União Natureza da Despesa 2007 Despesa Corrente 0.00 Despesa de Capital : 0.00 Subtotal : 0.00 Demais Fontes 0,00 Total 0,00 Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 900.144,00 Despesa de Capitei 186.150,00 Subtotal 1.086.294,00 Demais Fontes 0.00 Total 1.086.294,00 Ação: Prevenção e Controle de Prag a s Unid. Executora: SEAPA Metas Físicas 2007 Quantidade 2.000 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 417.560.00 Despesa de Capital 812.000.00 Subtotal 1.229.560.00 Demais Fontes 0.00 Total 1.229.560,00 Ação: Serviço de Inspeção e Fiscatbação Vegetei Unid. Executora:SEAPA Metas Fisicas 2007 Quantidade 16.500 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 45.400.00 Despesa de Capital 122.0Q(£Õ]) Subtotal 167/400.00 Demais Fontes / 0/00 Total 167.40^,00 Ação: Serviço de Inspeção e Fiscalização Animai Unid. Executora:SEAPA A/ Metas Fisicas l/t007
 
-Quantidade 483.850
-
-Fonte: Convênio - União
-
-Despesa Corrente 0.00 Despesa de Capital : 0.00 Subtotal : 0.00
-
-Total 0,00
-
-Despesa Corrente 900.144,00 Despesa de Capitei 186.150,00 Subtotal 1.086.294,00
-
-Total 1.086.294,00 Ação: Prevenção e Controle de Prag a s Unid. Executora: SEAPA
-
-Quantidade 2.000
-
-Despesa Corrente 417.560.00 Despesa de Capital 812.000.00 Subtotal 1.229.560.00
-
-Total 1.229.560,00 Ação: Serviço de Inspeção e Fiscatbação Vegetei Unid. Executora:SEAPA
-
-Quantidade 16.500
-
-Despesa Corrente 45.400.00 Despesa de Capital 122.0Q(£Õ]) Subtotal 167/400.00 Demais Fontes / 0/00 Total 167.40^,00 Ação: Serviço de Inspeção e Fiscalização Animai Unid. Executora:SEAPA A/ Metas Fisicas l/t007
-
-Quantidade 2.836
-
-Despesa Corrente 71.240,00 Despesa de Capital 120.560.00 Subtotal 191.800.00
-
-Total 191.800,00
+Quantidade 2.836 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 71.240,00 Despesa de Capital 120.560.00 Subtotal 191.800.00 Demais Fontes 0.00 Total 191.800,00
 
 Programa.: 34 - Abastecimento Agroatimentar
 
-Ação: Ampliação da Capacidade de Armazenagem Unid. Executora:SEAPA
-
-Quantidade 9.649
-
-Fonte: Convênio - União
-
-Despesa Corrente : 0,00 Despesa de Capital 0.00 Subtotal 0,00
-
-Total 0,00
-
-Despesa Corrente : 0,00 Despesa de Capital 1.075.000,00 Subtotal 1.075.000,00
-
-Total 1.075.000,00 Ação: Ampliaçãoe Manutenção da Capacidade de Processamento de Insumos e Produtos Unid. Executora: SEAPA
-
-Quantidade 1.460
-
-Despesa Corrente : 128.500.00 Despesa de Capital 211.500.00 Subtotal 340.000,00
-
-Total 340.000,00 Ação: Apoio a Comercialização da Predução Agrícola Unid. Executora:SEAPA
-
-Quantidade 25.000
-
-Fonte: Convênio - União
-
-Despesa de Capital 0.00 Subtotal 0,00 Demais Fontes 1.00000 Total i.O0ô\bo Fonte: Tesouro / I Natureza da Despesa / 20Í7 Despesa Corrente : 854.80000 Despesa de Capitei : 1.562ffiO0.OO Subtotal : 2.417.WÒ.00 Demais Fontes : / A 0,00
+Ação: Ampliação da Capacidade de Armazenagem Unid. Executora:SEAPA Metas Fisicas 2007 Quantidade 9.649 Dados Financeiros Fonte: Convênio - União Natureza da Despesa 2007 Despesa Corrente : 0,00 Despesa de Capital 0.00 Subtotal 0,00 Demais Fontes 0.00 Total 0,00 Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente : 0,00 Despesa de Capital 1.075.000,00 Subtotal 1.075.000,00 Demais Fontes 0,00 Total 1.075.000,00 Ação: Ampliaçãoe Manutenção da Capacidade de Processamento de Insumos e Produtos Unid. Executora: SEAPA Metas Fisicas 2007 Quantidade 1.460 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente : 128.500.00 Despesa de Capital 211.500.00 Subtotal 340.000,00 Demais Fontes 0,00 Total 340.000,00 Ação: Apoio a Comercialização da Predução Agrícola Unid. Executora:SEAPA Metas Fisicas 2007 Quantidade 25.000 Dados Financeiros Fonte: Convênio - União Natureza da Despesa 2007 Despesa Corrente 0,00 Despesa de Capital 0.00 Subtotal 0,00 Demais Fontes 1.00000 Total i.O0ô\bo Fonte: Tesouro / I Natureza da Despesa / 20Í7 Despesa Corrente : 854.80000 Despesa de Capitei : 1.562ffiO0.OO Subtotal : 2.417.WÒ.00 Demais Fontes : / A 0,00
 
 PABX: 0-C95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945
 
-Total 2.417.600,00 Ação: Construção da Central de Abastecimento Unid. Executora: SEAPA
-
-Quantidade 3.600
-
-Fonte: Convênio - União
-
-Despesa de Capital 0,00 Subtotal 0,00 Demais Fontes 1.000,00 Total 1.000,00
-
-Despesa Corrente : 0,00 Despesa de Capital : 219.000,00 Subtotal : 219.000.00 Demais Fontes : 0,00 Total 219.000,00 Ação: Operacionarização do Sistema de Informação de Mercado Agrícola Unid. Executora:SEAPA
-
-Quantidade 1
-
-Despesa Corrente 55.000.00 Despesa de Capitei 25.000,00 Subtotal 80.000,00
-
-Total 80.000,00
+Total 2.417.600,00 Ação: Construção da Central de Abastecimento Unid. Executora: SEAPA Metas Físicas 2007 Quantidade 3.600 Dados Financeiros Fonte: Convênio - União Natureza da Despesa 2007 Despesa Corrente 0,00 Despesa de Capital 0,00 Subtotal 0,00 Demais Fontes 1.000,00 Total 1.000,00 Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente : 0,00 Despesa de Capital : 219.000,00 Subtotal : 219.000.00 Demais Fontes : 0,00 Total 219.000,00 Ação: Operacionarização do Sistema de Informação de Mercado Agrícola Unid. Executora:SEAPA Metas Físicas 2007 Quantidade 1 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 55.000.00 Despesa de Capitei 25.000,00 Subtotal 80.000,00 Demais Fontes 0,00 Total 80.000,00
 
 Programa.: 58 - Assistência Técnica e Extensão Rural
 
-Ação: Adequação e Melhoria dos Escritórios de Assistência Técnica e Extensão Rural Unid. Executora-.SEAPA
+Ação: Adequação e Melhoria dos Escritórios de Assistência Técnica e Extensão Rural Unid. Executora-.SEAPA Metas Fisicas 2007 Quantidade 28 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 502.250,00 Despesa de Capital 504.500,00 Subtotal 1.006.750,00 Demais Fontes 0.00 Total 1.006.750,00 Ação: Apoio a Produção e Difusão de Tecnologias Agropecuárias Unid. Executora:SEAPA Metas Físicas 2007 Quantidade 13 Dados Financeiros Fonte: Tesouro Natureza da Despesa Despesa Corrente Despesa de Capital Subtotal Demais Fontes Total Ação: Capacitação em Tecnologia Agropecuá Unid. Executora-.SEAPA
 
-Quantidade 28
-
-Despesa Corrente 502.250,00 Despesa de Capital 504.500,00 Subtotal 1.006.750,00
-
-Total 1.006.750,00 Ação: Apoio a Produção e Difusão de Tecnologias Agropecuárias Unid. Executora:SEAPA
-
-Quantidade 13
-
-Natureza da Despesa Despesa Corrente Despesa de Capital Subtotal Demais Fontes Total Ação: Capacitação em Tecnologia Agropecuá Unid. Executora-.SEAPA
-
-Quantidade 1.800
-
-Despesa Corrente : 475.100,00 Despesa de Capitei : 54.750,00 Subtotal 529.850.00
-
-Total 529.850,00 Ação: Implantação do Centro de Treinamento Agropecuário Unid. Executora:SEAPA
-
-Quantidade 160
-
-Despesa de Capitei 985.500,00 Subtotal 985.500,00
-
-Total 985.500,00 Ação: Implementação dos Serviços <ie Assistência Técnica Unid. Executora:SEAPA
-
-Quantidade 12.000
-
-Fonte: Convênio - União
-
-Despesa Corrente : 0,00 Despesa de Capitei 0.00 Subtotal 0,00 Demais Fontes 85.250,00 Total 85.250,00
-
-Despesa Corrente : 909.000,00 Despesa de Capital 168.750,00 Subtotal : 1.077.750.00 Demais Fontes : 0,00 Total 1.077.750,00 Ação: Promoção e Apoio a Eventos Agropecuários Unid. Executora-.SEAPA
-
-Quantidade 12
-
-Despesa Corrente : 207.000,00 Despesa de Capitei : 0,00 Subtotal : 207.000,00 Demais Fontes : 0,00 Total 207.000,00
+Metas Fisicas 2007 Quantidade 1.800 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente : 475.100,00 Despesa de Capitei : 54.750,00 Subtotal 529.850.00 Demais Fontes 0,00 Total 529.850,00 Ação: Implantação do Centro de Treinamento Agropecuário Unid. Executora:SEAPA Metas Físicas 2007 Quantidade 160 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 0,00 Despesa de Capitei 985.500,00 Subtotal 985.500,00 Demais Fontes 0.00 Total 985.500,00 Ação: Implementação dos Serviços <ie Assistência Técnica Unid. Executora:SEAPA Metas Fisicas 2007 Quantidade 12.000 Dados Financeiros Fonte: Convênio - União Natureza da Despesa 2007 Despesa Corrente : 0,00 Despesa de Capitei 0.00 Subtotal 0,00 Demais Fontes 85.250,00 Total 85.250,00 Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente : 909.000,00 Despesa de Capital 168.750,00 Subtotal : 1.077.750.00 Demais Fontes : 0,00 Total 1.077.750,00 Ação: Promoção e Apoio a Eventos Agropecuários Unid. Executora-.SEAPA Metas Físicas 2007 Quantidade 12 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente : 207.000,00 Despesa de Capitei : 0,00 Subtotal : 207.000,00 Demais Fontes : 0,00 Total 207.000,00
 
 Programa. 73 - Desenvolvimento do Agronegócio
 
-Ação: Apoio ao Desenvolvimento da Produção Unid. Executora:SEAPA Metas Fisicas 20 Quantidade 19
+Ação: Apoio ao Desenvolvimento da Produção Unid. Executora:SEAPA Metas Fisicas 20 Quantidade 19 Dados Financeiros
 
-Fonte: Convênio - União
+Fonte: Convênio - União Natureza da Despesa 2007 Despesa Corrente : 0,00 Despesa de Capital : 0,00 Subtotal 0.00 Demais Fontes : 400.000,00 Total 400.000,00 Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente : 400.000,00 Despesa de Capitei : 200.000.00 Subtotal : 600.000,00 Demais Fontes : 0.00 Total 600.000,00 Ação: Apoio ao Desenvolvimento da Produção Vegetal Unid. Executora:SEAPA Metas Fisicas 2007 Quantidade 12.650 Dados Financeiros Fonte: Convênio - União Natureza da Despesa 2007 Despesa Corrente : 0.00 Despesa de Capital : 0,00 Subtotal 0,00 Demais Fontes : 0,00 Total 0,00 Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente : 5.000.000.00 Despesa de Capital : 1.000.000.00 Subtotal 6.000.000.00 Demais Fontes 0.00 Total 6.000.000,00 Ação: Desenvolvimento de Projetos de Irrigação e Drenagem Unid. Executora:SEAPA Metas Fisicas 2007 Quantidade 1.600 Dados Financeiros Fonte: Convênio - União Natureza da Despesa 2007 Despesa Corrente 0,00 Despesa de Capital 0,00 Subtotal 0,00 Demais Fontes 0,00 Total 0,00 Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 850.000,00 Despesa de Capital 1.700.000,00 Subtotal 2.550.000.00 Demais Fontes 0,00 Total 2.550.000,00 Ação: Manutenção Administrativa da CODESAIMA Unid. Executora-.CODESAIMA Metas Físicas 2007 Quantidade Dados Financeiros Fonte: Tesouro Natureza da Despesa Despesa Corrente : Despesa de Capital : 7.568. Subtotal : 7.568.
 
-Despesa Corrente : 0,00 Despesa de Capital : 0,00 Subtotal 0.00 Demais Fontes : 400.000,00 Total 400.000,00
-
-Despesa Corrente : 400.000,00 Despesa de Capitei : 200.000.00 Subtotal : 600.000,00 Demais Fontes : 0.00 Total 600.000,00 Ação: Apoio ao Desenvolvimento da Produção Vegetal Unid. Executora:SEAPA
-
-Quantidade 12.650
-
-Fonte: Convênio - União
-
-Despesa Corrente : 0.00 Despesa de Capital : 0,00 Subtotal 0,00 Demais Fontes : 0,00 Total 0,00
-
-Despesa Corrente : 5.000.000.00 Despesa de Capital : 1.000.000.00 Subtotal 6.000.000.00
-
-Total 6.000.000,00 Ação: Desenvolvimento de Projetos de Irrigação e Drenagem Unid. Executora:SEAPA
-
-Quantidade 1.600
-
-Fonte: Convênio - União
-
-Despesa de Capital 0,00 Subtotal 0,00
-
-Total 0,00
-
-Despesa Corrente 850.000,00 Despesa de Capital 1.700.000,00 Subtotal 2.550.000.00
-
-Total 2.550.000,00 Ação: Manutenção Administrativa da CODESAIMA Unid. Executora-.CODESAIMA
-
-Quantidade
-
-Natureza da Despesa Despesa Corrente : Despesa de Capital : 7.568. Subtotal : 7.568.
-
-Demais Fontes : 0,00 Total : 7.568.719,00 Fonte: Recursos Próprios - CODESAIMA
-
-Despesa Corrente : 0,00 Despesa de Capital : 0,00 Subtotal : 0.00 Demais Fontes : 210.000,00 Total 210.000,00 Ação: Manutenção das Unidades de Produção e Industrialização Unid. Executora:CODESAIMA
-
-Quantidade 5
-
-Fonte: Recursos Próprios CODESAIMA
-
-Despesa de Capitei 0,00 Subtotal 0,00 Demais Fontes 223.930,00 Total 223.930,00 Fonte: Investimento Estatais CODESAIMA
-
-Despesa de Capital 713.664.00 Subtotal 713.664.00
-
-Total 713.664,00
+Demais Fontes : 0,00 Total : 7.568.719,00 Fonte: Recursos Próprios - CODESAIMA Natureza da Despesa 2007 Despesa Corrente : 0,00 Despesa de Capital : 0,00 Subtotal : 0.00 Demais Fontes : 210.000,00 Total 210.000,00 Ação: Manutenção das Unidades de Produção e Industrialização Unid. Executora:CODESAIMA Metas Fisicas 2007 Quantidade 5 Dados Financeiros Fonte: Recursos Próprios CODESAIMA Natureza da Despesa 2007 Despesa Corrente 0,00 Despesa de Capitei 0,00 Subtotal 0,00 Demais Fontes 223.930,00 Total 223.930,00 Fonte: Investimento Estatais CODESAIMA Natureza da Despesa 2007 Despesa Corrente 0,00 Despesa de Capital 713.664.00 Subtotal 713.664.00 Demais Fontes 0,00 Total 713.664,00
 
 Programa.: 77 - Fortelecimento da Agropecuária Familiar
 
-Ação: Formulação e Implantação de Projetos de Fortalecimento do Extrativismo Unid. Executora:SEAPA
-
-Quantidade 400
-
-Despesa Corrente 200.000,00 Despesa de Capitei 347.500.00 Subtotal 547.500,00
-
-Total 547.500,00 Ação: Gestão do Programa Fortalecimento da Agropecuária Famiiar Unid. Executora:SEAPA
-
-Quantidade 690
-
-Fonte: Convênio - União Natureza da Despesa Despesa Corrente Despesa de Capital Subtotal Demais Fontes Total
-
-Natureza da Despesa Despesa Corrente Despesa de Capitei Subtotal Demais Fontes
+Ação: Formulação e Implantação de Projetos de Fortalecimento do Extrativismo Unid. Executora:SEAPA Metas Físicas 2007 Quantidade 400 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 200.000,00 Despesa de Capitei 347.500.00 Subtotal 547.500,00 Demais Fontes 0,00 Total 547.500,00 Ação: Gestão do Programa Fortalecimento da Agropecuária Famiiar Unid. Executora:SEAPA Metas Fisicas 2007 Quantidade 690 Dados Financeiros Fonte: Convênio - União Natureza da Despesa Despesa Corrente Despesa de Capital Subtotal Demais Fontes Total Fonte: Tesouro Natureza da Despesa Despesa Corrente Despesa de Capitei Subtotal Demais Fontes
 
 -^,.
 
-Total 22.500,00 Ação: Incentivo a Agropecuária Familiar Unid. Executora-.SEAPA
-
-Quantidade 5.510
-
-Despesa Corrente 4.150.145,00 Despesa de Capitei 1.500.000,00 Subtotal 5.650.145,00
-
-Total 5.650.145,00
+Total 22.500,00 Ação: Incentivo a Agropecuária Familiar Unid. Executora-.SEAPA Metas Físicas 2007 Quantidade 5.510 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 4.150.145,00 Despesa de Capitei 1.500.000,00 Subtotal 5.650.145,00 Demais Fontes 0,00 Total 5.650.145,00
 
 Programa.: 35 - Regularização Fundiária
 
-Ação: Assentamento e Reassentamertto de Colonos Unid. Executora:ITERAIMA
+Ação: Assentamento e Reassentamertto de Colonos Unid. Executora:ITERAIMA Metas Físicas 2007 Quantidade 9.900 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 598.724,00 Despesa de Capitei 66.524,00 Subtotal 665.248.00 Demais Fontes 0,00 Total 665.248,00 Ação: Demarcação e Titulação de Terras Unid. Executora:ITERAIMA Metas Fisicas 2007 Quantidade 4.015 Dados Financeiros Fonte: Convênio - União Natureza da Despesa 2007 Despesa Corrente 0,00 Despesa de Capitei 0.00 Subtotal 0.00 Demais Fontes 0,00 Total 0,00 Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 1.788.663,00 Despesa de Capital 211.450,00 Subtotal 2.000.113.00 Demais Fontes 0,00 Total 2.000.113,00 Ação: Reestruturação Admòiistrativa e Funcbnal do Instituto de Terras de Roraima Unid. Executora-.iTERAIMA Metas Físicas 2007 Quantidade 1 Dados Financeiros Fonte: Tesouro Natureza da Despesa 200,7 Despesa Corrente 0,00 Despesa de Capitei 257jO0O,Ó0 Subtotal 257/000/00 Demais Fontes .00 Total 2571000,00 Programa.: 12 - Defesa Civil Ação: Execução das Atividades de Defesa C
 
-Quantidade 9.900
+Unid. Executora:CBMRR Metas Físicas 2007 Quantidade 6.000 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 300.000,00 Despesa de Capital 0,00 Subtotal 300.000,00 Demais Fontes 0,00 Total 300.000,00
 
-Despesa Corrente 598.724,00 Despesa de Capitei 66.524,00 Subtotal 665.248.00
+Programa.: 38-Vgilância. Prevenção e Controle de Doenças Ação: Implementação das Políticas de Vigilância Sanitária Unid. Executora:FES Metas Fisicas 2007 Quantidade 15 Dados Financeiros Fonte: Convênio - União Natureza da Despesa 2007 Despesa Corrente 0.00 Despesa de Capital 0,00 Subtotal 0.00 Demais Fontes 0.00 Total 0,00 Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 150.015.00 Despesa de Capital 126.000,00 Subtotal 276.015,00 Demais Fontes 0.00 Total 276.015,00 Fonte: SUS Natureza da Despesa 2007 Despesa Corrente 721.302.00 Despesa de Capital 180.000.00 Subtotal 901.302,00 Demais Fontes 0.00 Total Total 901.302,00 Ação: Implementação de Ações de Vigilância Epidemiológica eAmbiental, Prevenção eControle de Doenças Unid. Executora:FES Metas Físicas 2007 Quantidade 15
 
-Total 665.248,00 Ação: Demarcação e Titulação de Terras Unid. Executora:ITERAIMA
-
-Quantidade 4.015
-
-Fonte: Convênio - União
-
-Despesa de Capitei 0.00 Subtotal 0.00
-
-Total 0,00
-
-Despesa Corrente 1.788.663,00 Despesa de Capital 211.450,00 Subtotal 2.000.113.00
-
-Total 2.000.113,00 Ação: Reestruturação Admòiistrativa e Funcbnal do Instituto de Terras de Roraima Unid. Executora-.iTERAIMA
-
-Quantidade 1
-
-Natureza da Despesa 200,7
-
-Despesa de Capitei 257jO0O,Ó0 Subtotal 257/000/00 Demais Fontes .00 Total 2571000,00 Programa.: 12 - Defesa Civil Ação: Execução das Atividades de Defesa C
-
-Unid. Executora:CBMRR
-
-Quantidade 6.000
-
-Despesa Corrente 300.000,00 Despesa de Capital 0,00 Subtotal 300.000,00
-
-Total 300.000,00
-
-Programa.: 38-Vgilância. Prevenção e Controle de Doenças Ação: Implementação das Políticas de Vigilância Sanitária Unid. Executora:FES
-
-Quantidade 15
-
-Fonte: Convênio - União
-
-Despesa Corrente 0.00 Despesa de Capital 0,00 Subtotal 0.00
-
-Total 0,00
-
-Despesa Corrente 150.015.00 Despesa de Capital 126.000,00 Subtotal 276.015,00
-
-Total 276.015,00 Fonte: SUS
-
-Despesa Corrente 721.302.00 Despesa de Capital 180.000.00 Subtotal 901.302,00
-
-Total Total 901.302,00 Ação: Implementação de Ações de Vigilância Epidemiológica eAmbiental, Prevenção eControle de Doenças Unid. Executora:FES
-
-Quantidade 15
-
-Fonte: Convênio - União
-
-Despesa Corrente 0.00 Despesa de Capital 0,00 Subtotal 0.00 Demais Fontes 103.020.00 Total 103.020,00
-
-Natureza da Despesa Despesa Corrente 681.804.00 Despesa de Capitei 0JÒ0 Subtotal 681.8fp#00 Demais Fontes .00 Total 681J&H00 Fonte: SUS
+Dados Financeiros Fonte: Convênio - União Natureza da Despesa 2007 Despesa Corrente 0.00 Despesa de Capital 0,00 Subtotal 0.00 Demais Fontes 103.020.00 Total 103.020,00 Fonte: Tesouro Natureza da Despesa Despesa Corrente 681.804.00 Despesa de Capitei 0JÒ0 Subtotal 681.8fp#00 Demais Fontes .00 Total 681J&H00 Fonte: SUS
 
 Praça do Centro Cívico s/n° •CEP: 69.301-380 •Boa Vista-RR - Brasil
 
 "Amazônia: Patrimônio dos Brasileiros "
 
-Despesa Corrente 1.052.447,00 Despesa de Capital 161.631.00 Subtotal 1.214.078.00
+Natureza da Despesa 2007 Despesa Corrente 1.052.447,00 Despesa de Capital 161.631.00 Subtotal 1.214.078.00 Demais Fontes 0.00 ,0«, Total 1.214.078,00 Ação: Implementação do Atendimento Continuo e Integral a Família e a Comunidade Unid. Executora:FES Metas Fisicas 2007 Quantidade 15 Dados Financeiros Fonte: Convênio - União Natureza da Despesa 2007 Despesa Corrente 0,00 Despesa de Capitei 0,00 Subtotal 0.00 Demais Fontes 714.445.00 Total 714.445,00 Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 941.528.00 Despesa de Capitei 0,00 Subtotal 941.528,00 Demais Fontes 0.00 Total 941.528,00 Fonte: SUS Natureza da Despesa 2007 Despesa Corrente 995.808.00 Despesa de Capital 274.239,00 Subtotal 1.270.047.00 Demais Fontes 0.00 Total 1.270.047,00
 
-,0«, Total 1.214.078,00 Ação: Implementação do Atendimento Continuo e Integral a Família e a Comunidade Unid. Executora:FES
-
-Quantidade 15
-
-Fonte: Convênio - União
-
-Despesa de Capitei 0,00 Subtotal 0.00 Demais Fontes 714.445.00 Total 714.445,00
-
-Despesa Corrente 941.528.00 Despesa de Capitei 0,00 Subtotal 941.528,00
-
-Total 941.528,00 Fonte: SUS
-
-Despesa Corrente 995.808.00 Despesa de Capital 274.239,00 Subtotal 1.270.047.00
-
-Total 1.270.047,00
-
-Programa.: 78- Atenção Integral a Saúde Ação: Ampliação de Unidades de Saúde Unid. Executora:FES
-
-Quantidade 5.434
-
-Fonte: Convênio - União
-
-Despesa Corrente 0.00 Despesa de Capital 0,00 Subtotal 0,00 Demais Fontes 368.443.00 Total 368.443,00
-
-Despesa de Capitei 3.700.000,00 Subtotal 3.700.000,00
-
-Total 3.700.000,00 Ação: Aparelhamento e Reaparelhamento de Unidadesde Saúde Unid. Executora:FES ""^ Metas Físicas 200\* Quantidade
-
-Fonte: Convênio - União Natureza da Despesa Despesa Corrente : fOÂiO
+Programa.: 78- Atenção Integral a Saúde Ação: Ampliação de Unidades de Saúde Unid. Executora:FES Metas Fisicas 2007 Quantidade 5.434 Dados Financeiros Fonte: Convênio - União Natureza da Despesa 2007 Despesa Corrente 0.00 Despesa de Capital 0,00 Subtotal 0,00 Demais Fontes 368.443.00 Total 368.443,00 Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 0,00 Despesa de Capitei 3.700.000,00 Subtotal 3.700.000,00 Demais Fontes 0,00 Total 3.700.000,00 Ação: Aparelhamento e Reaparelhamento de Unidadesde Saúde Unid. Executora:FES ""^ Metas Físicas 200\* Quantidade Dados Financeiros Fonte: Convênio - União Natureza da Despesa Despesa Corrente : fOÂiO
 
 Praça do Centro Cívico s/n° •CEP: 69.301-380 •Boa Vista-RR - Brasil PABX: 0"(95)623-1410 • Fax: 0\*\*(95) 623-2344/623-9945
 
@@ -1701,215 +801,47 @@ Praça do Centro Cívico s/n° •CEP: 69.301-380 •Boa Vista-RR - Brasil PABX:
 
 "Amazônia: Patrimônio dos Brasileiros
 
-Despesa de Capital : 0,00 Subtotal : 0.00 Demais Fontes : 326.938,00 Total 326.938,00
+Despesa de Capital : 0,00 Subtotal : 0.00 Demais Fontes : 326.938,00 Total 326.938,00 Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 0.00 Despesa de Capital 2.117.304.00 Subtotal 2.117.304,00 Demais Fontes 0,00 Total 2.117.304,00 Ação: Apoio as RelaçõesComunitárias Unid. Executora:RG Metas Fisicas 2007 Quantidade 1.600 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 40.000.00 Despesa de Capital 0.00 Subtotal 40.000,00 Demais Fontes 0,00 Total 40.000,00 Ação: Atendimento Especializado em Saúde Unid. Executora:FES Metas Físicas 2007 Quantidade 7 Dados Financeiros Fonte: Convênio - União Natureza da Despesa 2007 Despesa Corrente 0,00 Despesa de Capital 0,00 Subtotal 0.00 Demais Fontes 0.00 Total 0,00 Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 2.936.175.00 Despesa de Capital 0,00 Subtotal 2.936.175.00 Demais Fontes 0.00 Total 2.936.175,00 Fonte: SUS Natureza da Despesa 2007 Despesa Corrente 6.892.607,00 Despesa de Capital 0.00 Subtotal 6.892.607.00 Demais Fontes 0.00 Total 6.892.607,00
 
-Despesa Corrente 0.00 Despesa de Capital 2.117.304.00 Subtotal 2.117.304,00
-
-Total 2.117.304,00 Ação: Apoio as RelaçõesComunitárias Unid. Executora:RG
-
-Quantidade 1.600
-
-Despesa Corrente 40.000.00 Despesa de Capital 0.00 Subtotal 40.000,00
-
-Total 40.000,00 Ação: Atendimento Especializado em Saúde Unid. Executora:FES
-
-Quantidade 7
-
-Fonte: Convênio - União
-
-Despesa de Capital 0,00 Subtotal 0.00
-
-Total 0,00
-
-Despesa Corrente 2.936.175.00 Despesa de Capital 0,00 Subtotal 2.936.175.00
-
-Total 2.936.175,00 Fonte: SUS
-
-Despesa Corrente 6.892.607,00 Despesa de Capital 0.00 Subtotal 6.892.607.00
-
-Total 6.892.607,00
-
-Ação: Central de Medicamentos Unid. Executora:FES
-
-Quantidade 2.037
-
-Natureza da Despesa Despesa Corrente Despesa de Capitei Subtotal Demais Fontes Total Ação: Construção de Unidades de Saúde
+Ação: Central de Medicamentos Unid. Executora:FES Metas Físicas 2007 Quantidade 2.037 Dados Financeiros Fonte: Tesouro Natureza da Despesa Despesa Corrente Despesa de Capitei Subtotal Demais Fontes Total Ação: Construção de Unidades de Saúde
 
 Praça do Centro Cívico s/n° •CEP: 69.301-380 • Boa Vista-RR - Brasil
 
 "Amazônia: Patrimônio dos Brasileiros"
 
-Unid. Executora:FES
+Unid. Executora:FES Metas Fisicas 2007 Quantidade 5.705 Dados Financeiros Fonte: Convênio - União Natureza da Despesa 2007 Despesa Corrente 0,00 Despesa de Capitei 0,00 Subtotal 0.00 Demais Fontes 478.879.00 Total 478.879,00 Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 0.00 Despesa de Capitei 1.657.651,00 Subtotal 1.657.651.00 Demais Fontes 0,00 Total 1.657.651,00 Ação: Implementação dosServiços Laboratoriais e Hemoderivados Unid. Executora:FES Metas Fisicas 2°07 Quantidade 12 Dados Financeiros Fonte: Convênio - União Natureza da Despesa 2007 Despesa Corrente 0.00 Despesa de Capital 0,00 Subtotal 0.00 Demais Fontes 42.863.00 Total 42.863,00 Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 965.448,00 Despesa de Capital 400.000,00 Subtotal 1.365.448.00 Demais Fontes 0,00 Total 1.365.448,00 Fonte: SUS Natureza da Despesa 2007 Despesa Corrente 1.328.100,00 Despesa de Capitei 391.600,00 Subtotal 1.719.700.00 Demais Fontes 0.00 Total 1.719.700,00 Ação: Implementação e Melhoria dos Serviços de Atenção Médico-Hospitelares Unid. Executora: FES 2007 Metas Físicas Quantidade 15
 
-Quantidade 5.705
-
-Fonte: Convênio - União
-
-Despesa de Capitei 0,00 Subtotal 0.00 Demais Fontes 478.879.00 Total 478.879,00
-
-Despesa Corrente 0.00 Despesa de Capitei 1.657.651,00 Subtotal 1.657.651.00
-
-Total 1.657.651,00 Ação: Implementação dosServiços Laboratoriais e Hemoderivados Unid. Executora:FES Metas Fisicas 2°07 Quantidade 12
-
-Fonte: Convênio - União
-
-Despesa Corrente 0.00 Despesa de Capital 0,00 Subtotal 0.00 Demais Fontes 42.863.00 Total 42.863,00
-
-Despesa Corrente 965.448,00 Despesa de Capital 400.000,00 Subtotal 1.365.448.00
-
-Total 1.365.448,00 Fonte: SUS
-
-Despesa Corrente 1.328.100,00 Despesa de Capitei 391.600,00 Subtotal 1.719.700.00
-
-Total 1.719.700,00 Ação: Implementação e Melhoria dos Serviços de Atenção Médico-Hospitelares Unid. Executora: FES 2007 Metas Físicas Quantidade 15
-
-Fonte: Convênio - União Natureza da Despesa Despesa Corrente Despesa de Capitei Subtotal Demais Fontes Total
-
-Natureza da Despesa Despesa Corrente 52.200 Despesa de Capitei Subtotal 52.200 Demais Fontes
+Dados Financeiros Fonte: Convênio - União Natureza da Despesa Despesa Corrente Despesa de Capitei Subtotal Demais Fontes Total Fonte: Tesouro Natureza da Despesa Despesa Corrente 52.200 Despesa de Capitei Subtotal 52.200 Demais Fontes
 
 Praça do Centro Cívico s/n° •CEP: 69.301-380 •Boa Vista-RR - Brasil
 
-Total 52.200.563,00 Fonte: SUS
+Total 52.200.563,00 Fonte: SUS Natureza da Despesa 2007 Despesa Corrente 2.000.000,00 Despesa de Capitei 0.00 Subtotal 2.000.000.00 Demais Fontes 0,00 Total 2.000.000,00 Ação: Reforma de Unidades de Saúde Unid. Executora:FES Metas Físicas 2007 Quantidade 8.533 Dados Financeiros Fonte: Convênio - União Natureza da Despesa 2007 Despesa Corrente 0,00 Despesa de Capital 0,00 Subtotal 0,00 Demais Fontes 0.00 Total 0,00 Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 4.488.013,00
 
-Despesa Corrente 2.000.000,00 Despesa de Capitei 0.00 Subtotal 2.000.000.00
-
-Total 2.000.000,00 Ação: Reforma de Unidades de Saúde Unid. Executora:FES
-
-Quantidade 8.533
-
-Fonte: Convênio - União
-
-Despesa de Capital 0,00 Subtotal 0,00
-
-Total 0,00
-
-Despesa Corrente 4.488.013,00
-
-Despesa de Capital 0.00 Subtotal 4.488.013,00
-
-Total 4.488.013,00 Fonte: SUS
-
-Despesa de Capital 0,00 Subtotal 0,00
-
-Total 0,00
+Despesa de Capital 0.00 Subtotal 4.488.013,00 Demais Fontes 0,00 Total 4.488.013,00 Fonte: SUS Natureza da Despesa 2007 Despesa Corrente 0,00 Despesa de Capital 0,00 Subtotal 0,00 Demais Fontes 0,00 Total 0,00
 
 Programa.: 79 - Gestão da Politica de Saúde
 
-Ação: Formulação e Implementação da Política de Saúde Unid. Executora:FES
-
-Quantidade 15
-
-Fonte: Convênio - União
-
-Despesa de Capital 0,00 Subtotal 0,00 Demais Fontes 1.014 312.00 Total 1.014 312,00
-
-Natureza da Despesa Despesa Corrente Despesa de Capital Subtotal Demais Fontes Total Fonte: SUS Natureza da Despesa Despesa Corrente Despesa de Capital
+Ação: Formulação e Implementação da Política de Saúde Unid. Executora:FES Metas Físicas 2007 Quantidade 15 Dados Financeiros Fonte: Convênio - União Natureza da Despesa 2007 Despesa Corrente 0,00 Despesa de Capital 0,00 Subtotal 0,00 Demais Fontes 1.014 312.00 Total 1.014 312,00 Fonte: Tesouro Natureza da Despesa Despesa Corrente Despesa de Capital Subtotal Demais Fontes Total Fonte: SUS Natureza da Despesa Despesa Corrente Despesa de Capital
 
 Praça doCentro Cívico s/n° •CEP: 69.301-380 • Boa Vista-RR - Brasil PABX- 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945
 
 v\^^^JL
 
-Subtotal 122.438,00
+Subtotal 122.438,00 Demais Fontes 0.00 .»«.. Total 122.438,00 Ação: Gestão do Processo de Descentralização e Municipalização de Saúde Unid. Executora:FES Metas Físicas 2007 Quantidade 15 Dados Financeiros Fonte: Convênio - União Natureza da Despesa 2007 Despesa Corrente 0.00 Despesa de Capitei 0,00 Subtotal 0.00 Demais Fontes 0,00 Total 0,00 Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 143.000,00 Despesa de Capital 59.239,00 Subtotal 202.239.00 Demais Fontes 0.00 Total 202.239,00
 
-.»«.. Total 122.438,00 Ação: Gestão do Processo de Descentralização e Municipalização de Saúde Unid. Executora:FES
-
-Quantidade 15
-
-Fonte: Convênio - União
-
-Despesa Corrente 0.00 Despesa de Capitei 0,00 Subtotal 0.00
-
-Total 0,00
-
-Despesa Corrente 143.000,00 Despesa de Capital 59.239,00 Subtotal 202.239.00
-
-Total 202.239,00
-
-Programa.: 49 - Infra-estrutura de Saneamento Básico M,u«Me Ação: Elaboração, Execução eGestão de Projetos de Infra-estrutura em Saneamento Básico em Áreas Urbanas Unid. Executora:SEINF
-
-Quantidade 12.211
-
-Fonte: Convênio - União
-
-Despesa de Capital 0,00 Subtotal 0,00 Demais Fontes 100.000,00 Total 100.000,00
-
-Despesa de Capital 3.099.400.00 Subtotal 3.099.400,00
-
-.„„. Total 3.099.400,00 Ação: Elaboração, Execução e Gestão de Projetos de Infra-estrutura em Saneamento Básico em Áreas Rurais Unid. Executora:SEINF
-
-Quantidade 50
-
-Fonte: Convênio - União
-
-Despesa de Capital 0.00 Subtotal 0,00 Demais Fontes 100.000,00 Total 100.00(
-
-Natureza da Despesa Despesa Corrente Despesa de Capitei Subtotal Demais Fontes
+Programa.: 49 - Infra-estrutura de Saneamento Básico M,u«Me Ação: Elaboração, Execução eGestão de Projetos de Infra-estrutura em Saneamento Básico em Áreas Urbanas Unid. Executora:SEINF Metas Fisicas 2007 Quantidade 12.211 Dados Financeiros Fonte: Convênio - União Natureza da Despesa 2007 Despesa Corrente 0,00 Despesa de Capital 0,00 Subtotal 0,00 Demais Fontes 100.000,00 Total 100.000,00 Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 0,00 Despesa de Capital 3.099.400.00 Subtotal 3.099.400,00 Demais Fontes 0.00 .„„. Total 3.099.400,00 Ação: Elaboração, Execução e Gestão de Projetos de Infra-estrutura em Saneamento Básico em Áreas Rurais Unid. Executora:SEINF Metas Fisicas 2007 Quantidade 50 Dados Financeiros Fonte: Convênio - União Natureza da Despesa 2007 Despesa Corrente 0,00 Despesa de Capital 0.00 Subtotal 0,00 Demais Fontes 100.000,00 Total 100.00( Fonte: Tesouro Natureza da Despesa Despesa Corrente Despesa de Capitei Subtotal Demais Fontes
 
 Praça do Centro Cívico s/n° •CEP: 69.301-380 • Boa Vista-RR - Brasil
 
 r\\_-^
 
-"Amazônia: Patrimônio dos Brasileiros " Total 100.000,00 Ação: Fortelecimento e Desenvolvimento Institucional do Saneamento Básico Unid. Executora:CAER
-
-Quantidade 7
-
-Fonte: Recursos Próprios CAER
-
-Despesa Corrente 0.00 Despesa de Capitei 0.00 Subtotal 0.00 Demais Fontes 415.822,00 Total 415.822,00 Fonte: Investimento Estatais CAER
-
-Despesa Corrente 0.00 Despesa de Capitei 407.830.00 Subtotal 407.830,00
-
-Total 407.830,00 Ação: Implantação, Ampliação e Melhoria do Sistema de Abastecimento de Água Unid. Executora:CAER
-
-Quantidade 3.845
-
-Fonte: Recursos Próprios - CAER
-
-Despesa de Capital 0.00 Subtotal 0,00 Demais Fontes 565.631.00 Total 565.631,00 Fonte: Investimento Estatais - CAER
-
-Despesa Corrente 0.00 Despesa de Capitei 2.190.193.00 Subtotal 2.190.193.00
-
-Total 2.190.193,00 Ação: Implantação. Ampliação e Melhoria do Sistema deEsgoto Sanitário Unid. Executora: CAER
-
-Quantidade 60
-
-Fonte: Recursos Próprios - CAER Naturezada Despesa 2007 Despesa Corrente 0.00 Despesa de Capital 0.00 Subtotal 0.00 Demais Fontes 485.125.00 Total 485.125,00 Fonte: Investimento Estatais - CAER
-
-Despesa de Capital 626.621,00 Subtotal 626.621.00
-
-Total 626.621\*00 Ação: Racionalização do Consumo deÁgua Unid. Executora:CAER Metas Fisicas Quantidade
+"Amazônia: Patrimônio dos Brasileiros " Total 100.000,00 Ação: Fortelecimento e Desenvolvimento Institucional do Saneamento Básico Unid. Executora:CAER Metas Fisicas 2007 Quantidade 7 Dados Financeiros Fonte: Recursos Próprios CAER Natureza da Despesa 2007 Despesa Corrente 0.00 Despesa de Capitei 0.00 Subtotal 0.00 Demais Fontes 415.822,00 Total 415.822,00 Fonte: Investimento Estatais CAER Natureza da Despesa 2007 Despesa Corrente 0.00 Despesa de Capitei 407.830.00 Subtotal 407.830,00 Demais Fontes 0.00 Total 407.830,00 Ação: Implantação, Ampliação e Melhoria do Sistema de Abastecimento de Água Unid. Executora:CAER Metas Físicas 2007 Quantidade 3.845 Dados Financeiros Fonte: Recursos Próprios - CAER Natureza da Despesa 2007 Despesa Corrente 0,00 Despesa de Capital 0.00 Subtotal 0,00 Demais Fontes 565.631.00 Total 565.631,00 Fonte: Investimento Estatais - CAER Natureza da Despesa 2007 Despesa Corrente 0.00 Despesa de Capitei 2.190.193.00 Subtotal 2.190.193.00 Demais Fontes 0.00 Total 2.190.193,00 Ação: Implantação. Ampliação e Melhoria do Sistema deEsgoto Sanitário Unid. Executora: CAER Metas Fisicas 2007 Quantidade 60 Dados Financeiros Fonte: Recursos Próprios - CAER Naturezada Despesa 2007 Despesa Corrente 0.00 Despesa de Capital 0.00 Subtotal 0.00 Demais Fontes 485.125.00 Total 485.125,00 Fonte: Investimento Estatais - CAER Natureza da Despesa 2007 Despesa Corrente 0,00 Despesa de Capital 626.621,00 Subtotal 626.621.00 Demais Fontes 0.00 Total 626.621\*00 Ação: Racionalização do Consumo deÁgua Unid. Executora:CAER Metas Fisicas Quantidade
 
 l-\^^^^jí-
 
-Fonte: Recursos Próprios - CAER
+Dados Financeiros Fonte: Recursos Próprios - CAER Natureza da Despesa 2007 Despesa Corrente 0,00 Despesa de Capitei 0,00 Subtotal 0,00 Demais Fontes 53.885,00 Total 53.885,00 Fonte: Investimento Estatais - CAER Natureza da Despesa 2007 Despesa Corrente 0,00 Despesa de Capital 275.815,00 Subtotal 275.815,00 Demais Fontes 0,00 Total 275.815,00
 
-Despesa de Capitei 0,00 Subtotal 0,00 Demais Fontes 53.885,00 Total 53.885,00 Fonte: Investimento Estatais - CAER
-
-Despesa de Capital 275.815,00 Subtotal 275.815,00
-
-Total 275.815,00
-
-Programa.: 42- Telecomunicações para o Interior Ação: Aparelhamento de Laboratório de Radiocomunicação Unid. Executora:SEINF
-
-Quantidade 8
-
-Despesa Corrente 50.000,00 Despesa de Capitei 90.000,00 Subtotal 140.000,00
-
-Total 140.000,00 Ação: Instalação e Ampliação de Estação de RTV Unid. Executora: SEINF
-
-Quantidade 10
-
-Despesa Corrente 50.000.00 Despesa de Capitei 50.000.00 Subtotal 100.000,00
-
-Total 100.000,00 Ação: Manutenção, Ampliação e Operação das Redes de Comunicação Unid. Executora:SEINF
-
-Quantidade 13
-
-Despesa Corrente 150.000,00 Despesa de Capitei 50.000,00 Subtotal 200.000,00
-
-Total 200.000,00 Ação: Reforma dos Abrigosde TVs Unid. Executora:SEINF Metas Fisicas Quantidade
-
-Natureza da Despesa
+Programa.: 42- Telecomunicações para o Interior Ação: Aparelhamento de Laboratório de Radiocomunicação Unid. Executora:SEINF Metas Físicas 2007 Quantidade 8 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 50.000,00 Despesa de Capitei 90.000,00 Subtotal 140.000,00 Demais Fontes 0,00 Total 140.000,00 Ação: Instalação e Ampliação de Estação de RTV Unid. Executora: SEINF Metas Fisicas 2007 Quantidade 10 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 50.000.00 Despesa de Capitei 50.000.00 Subtotal 100.000,00 Demais Fontes 0,00 Total 100.000,00 Ação: Manutenção, Ampliação e Operação das Redes de Comunicação Unid. Executora:SEINF Metas Físicas 2007 Quantidade 13 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 150.000,00 Despesa de Capitei 50.000,00 Subtotal 200.000,00 Demais Fontes 0.00 Total 200.000,00 Ação: Reforma dos Abrigosde TVs Unid. Executora:SEINF Metas Fisicas Quantidade Dados Financeiros Fonte: Tesouro Natureza da Despesa
 
 Praça do Centro CívicO/é/ri0 •CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 623-1410 • Fax:0\*\*(95) 623-2344/623-9945
 
@@ -1917,143 +849,33 @@ Praça do Centro CívicO/é/ri0 •CEP: 69.301-380 • Boa Vista-RR - Brasil PAB
 
 'Amazônia: Patrimônio dos Brasileiros'
 
-Despesa Corrente 30.000,00 Despesa de Capitei 0,00 Subtotal 30.000,00
+Despesa Corrente 30.000,00 Despesa de Capitei 0,00 Subtotal 30.000,00 Demais Fontes 0,00 Total 30.000,00
 
-Total 30.000,00
-
-Programa.: 43 - Elaboração e Execução de Obras Públicas Ação: Construção de Prédio Públicos Unid. Executora:SEINF
-
-Quantidade 3
-
-Despesa de Capital 2.055.000.00 Subtotal 2.055.000.00
-
-Total 2.055.000,00 Ação: Desenvolvimento da Infra-estrutura Urbana Unid. Executora:SElNF
-
-Quantidade 10
-
-Despesa Corrente 1.950.000,00 Despesa de Capitei 1.500.000,00 Subtotal 3.450.000.00
-
-Total 3.450.000,00 Ação: Elaboração e Gestão de Projetos de Obras Públicas Unid. Executora:SEINF
-
-Quantidade 5
-
-Despesa Corrente 210.000,00 Despesa de Capital 0,00 Subtotal 210.000.00
-
-Total 210.000,00 Ação: Manutenção e Recuperação de Prédios Públicos Unid. Executora:SEINF
-
-Quantidade 4
-
-Despesa Corrente 900.000,00 Despesa de Capital 0 Subtotal 900.000 Demais Fontes Total 900.00 Ação: Reforma e Ampliação da Sede e Estaciona ío da Secretaria de Infra-estrutura Unid. Executora:SEINF Metas Fisicas 2 Quantidade 2
+Programa.: 43 - Elaboração e Execução de Obras Públicas Ação: Construção de Prédio Públicos Unid. Executora:SEINF Metas Fisicas 2007 Quantidade 3 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 0,00 Despesa de Capital 2.055.000.00 Subtotal 2.055.000.00 Demais Fontes 0.00 Total 2.055.000,00 Ação: Desenvolvimento da Infra-estrutura Urbana Unid. Executora:SElNF Metas Físicas 2007 Quantidade 10 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 1.950.000,00 Despesa de Capitei 1.500.000,00 Subtotal 3.450.000.00 Demais Fontes 0.00 Total 3.450.000,00 Ação: Elaboração e Gestão de Projetos de Obras Públicas Unid. Executora:SEINF Metas Físicas 2007 Quantidade 5 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 210.000,00 Despesa de Capital 0,00 Subtotal 210.000.00 Demais Fontes 0.00 Total 210.000,00 Ação: Manutenção e Recuperação de Prédios Públicos Unid. Executora:SEINF Metas Fisicas 2007 Quantidade 4 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 900.000,00 Despesa de Capital 0 Subtotal 900.000 Demais Fontes Total 900.00 Ação: Reforma e Ampliação da Sede e Estaciona ío da Secretaria de Infra-estrutura Unid. Executora:SEINF Metas Fisicas 2 Quantidade 2 Dados Financeiros
 
 Praça do Centro Civico s/n° •CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 623-1410• Fax: 0\*\*(95) 623-2344/623-9945
 
-2007 Natureza da Despesa Despesa Corrente 50.000,00 Despesa de Capital 0.00 Subtotal 50.000.00
+Fonte: Tesouro 2007 Natureza da Despesa Despesa Corrente 50.000,00 Despesa de Capital 0.00 Subtotal 50.000.00 Demais Fontes 0,00 Total 50.000,00
 
-Total 50.000,00
+Programa.: 66 -Extinção e Liquidação de Entidades Públicas Estaduais Ação: Departamento de Estradas e Rodagens em Extinção Unid. Executora:DER-EX Metas Fisicas 2007 Quantidade 5
 
-Programa.: 66 -Extinção e Liquidação de Entidades Públicas Estaduais Ação: Departamento de Estradas e Rodagens em Extinção Unid. Executora:DER-EX
+Dados Financeiros Fonte: Tesouro 2007 Natureza da Despesa Despesa Corrente 148.993,00 Despesa de Capitei 586.000.00 Subtotal 734.993.00 Demais Fontes 0.00 Total 734.993,00
 
-Quantidade 5
-
-2007 Natureza da Despesa Despesa Corrente 148.993,00 Despesa de Capitei 586.000.00 Subtotal 734.993.00
-
-Total 734.993,00
-
-Programa.: 75 - Infra-estrutura do Sistema Viário Ação: Construção de Aeroportos Unid. Executora:SEINF
-
-Quantidade 3
-
-Despesa de Capital 800.000,00 Subtotal 800.000,00
-
-Total 800.000,00 Ação: Construção de Estradas Vicinais Unid. Executora:SEAPA
-
-Quantidade 282
-
-Despesa Corrente 0.00 Despesa de Capital 5.500.000,00 Subtotal 5.500.000,00
-
-Total 5.500.000,00 Ação: Construção de Obras de Artes Especiais Unid. Executora:SEINF
-
-Quantidade 25
-
-Fonte: Convênio - União Natureza da Despesa 2 Despesa Corrente Despesa de Capital Subtotal
+Programa.: 75 - Infra-estrutura do Sistema Viário Ação: Construção de Aeroportos Unid. Executora:SEINF Metas Fisicas 2007 Quantidade 3 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 0,00 Despesa de Capital 800.000,00 Subtotal 800.000,00 Demais Fontes 0.00 Total 800.000,00 Ação: Construção de Estradas Vicinais Unid. Executora:SEAPA Metas Fisicas 2007 Quantidade 282 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 0.00 Despesa de Capital 5.500.000,00 Subtotal 5.500.000,00 Demais Fontes 0.00 Total 5.500.000,00 Ação: Construção de Obras de Artes Especiais Unid. Executora:SEINF Metas Físicas 2007 Quantidade 25 Dados Financeiros Fonte: Convênio - União Natureza da Despesa 2 Despesa Corrente Despesa de Capital Subtotal
 
 Praça do Centro Cívico s/n° •CEP: 69.301-380 •Boa Vista-RR - Brasil
 
 A\_ ,JL
 
-Demais Fontes : 0.00 Total 0,00
-
-Despesa Corrente : 0.00 Despesa de Capitei : 500.000,00 Subtotal 500.000.00 Demais Fontes : 0,00 Total 500.000,00 Ação: Construção de Portos Fluviais Unid. Executora:SEINF
-
-Quantidade 1
-
-Despesa Corrente 0.00 Despesa de Capitei 300.000.00 Subtotal 300.000.00 Demais Fontes : 0,00 Total 300.000,00 Ação: Desenvolvimento da Infra-estr utura de Transportes Unid. Executora:FEIT
-
-Quantidade 21
-
-Fonte: CIDE
-
-Despesa Corrente 8.827.768,00 Despesa de Capital 4.034.508.00 Subtotal : 12.862.276,00 Demais Fontes : 0.00 Total : 12.862.276,00 Ação: Elaboração e Gestão de Projetos de Infra-estrutura Unid. Executora:SEINF
-
-Quantidade 5
-
-Despesa Corrente : 500.000.00 Despesa de Capital : 0.00 Subtotal : 500.000.00 Demais Fontes : 0.00 Total 500.000,00 Ação: Manutenção de Aeroportos Unid. Executora:SEINF
-
-Quantidade 10
-
-Despesa Corrente 400.000,00 Despesa de Capital : 0.00 Subtotal : 400.000,00 Demais Fontes : ÇWQv Total 4(H>.0GU00\ Ação: Manutenção de Estradas Viciiiais \ \ Unid. Executora:SEAPA \ ^y Metas Fisicas iwyr Quantidade ^asp
+Demais Fontes : 0.00 Total 0,00 Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente : 0.00 Despesa de Capitei : 500.000,00 Subtotal 500.000.00 Demais Fontes : 0,00 Total 500.000,00 Ação: Construção de Portos Fluviais Unid. Executora:SEINF Metas Físicas 2007 Quantidade 1 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 0.00 Despesa de Capitei 300.000.00 Subtotal 300.000.00 Demais Fontes : 0,00 Total 300.000,00 Ação: Desenvolvimento da Infra-estr utura de Transportes Unid. Executora:FEIT Metas Fisicas 2007 Quantidade 21 Dados Financeiros Fonte: CIDE Natureza da Despesa 2007 Despesa Corrente 8.827.768,00 Despesa de Capital 4.034.508.00 Subtotal : 12.862.276,00 Demais Fontes : 0.00 Total : 12.862.276,00 Ação: Elaboração e Gestão de Projetos de Infra-estrutura Unid. Executora:SEINF Metas Fisicas 2007 Quantidade 5 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente : 500.000.00 Despesa de Capital : 0.00 Subtotal : 500.000.00 Demais Fontes : 0.00 Total 500.000,00 Ação: Manutenção de Aeroportos Unid. Executora:SEINF Metas Físicas 2007 Quantidade 10 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 400.000,00 Despesa de Capital : 0.00 Subtotal : 400.000,00 Demais Fontes : ÇWQv Total 4(H>.0GU00\ Ação: Manutenção de Estradas Viciiiais \ \ Unid. Executora:SEAPA \ ^y Metas Fisicas iwyr Quantidade ^asp
 
 í\-..-^A
 
-Fonte: Convênio - União
-
-Despesa Corrente : 0,00 Despesa de Capitei : 0.00 Subtotal 0,00 Demais Fontes : 0.00 Total 0,00
-
-Despesa Corrente : 23.750.000,00 Despesa de Capital : 0.00 Subtotal 23.750.000.00 Demais Fontes : 0,00 Total 23.750.000,00 Ação: Manutenção de Obras de Arte s Especiais Unid. Executora:SEINF
-
-Quantidade 142
-
-Despesa Corrente 300.000,00 Despesa de Capitei 0.00 Subtotal 300.000,00
-
-Total 300.000,00 Ação: Manutenção de Portos Fluviais Unid. Executora: SEINF
-
-Quantidade 1
-
-Despesa Corrente : 300.000,00 Despesa de Capital : 0,00 Subtotal 300.000,00 Demais Fontes : 0,00 Total 300.000,00 Ação: Manutenção de Rodovias Esfaiduais Unid. Executora: SEINF
-
-Quantidade 8
-
-Despesa Corrente 1.000.000,00 Despesa de Capital : 0.00 Subtotal 1.000.000.00 Demais Fontes : 0.00 Total 1.000.000,00 Ação: Manutenção de Rodovias Fed erais Unid. Executora:SEINF
-
-Quantidade 9
-
-Fonte: Convênio - União Natureza da Despesa / 2007 Despesa Corrente : [ 0/)0 Despesa de Capitei i.odp.ooo.oo Subtotal : i.oob.opo,oo Demais Fontes : W 0,00 Total 1.009)000,00
+Dados Financeiros Fonte: Convênio - União Natureza da Despesa 2007 Despesa Corrente : 0,00 Despesa de Capitei : 0.00 Subtotal 0,00 Demais Fontes : 0.00 Total 0,00 Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente : 23.750.000,00 Despesa de Capital : 0.00 Subtotal 23.750.000.00 Demais Fontes : 0,00 Total 23.750.000,00 Ação: Manutenção de Obras de Arte s Especiais Unid. Executora:SEINF Metas Fisicas 2007 Quantidade 142 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 300.000,00 Despesa de Capitei 0.00 Subtotal 300.000,00 Demais Fontes 0,00 Total 300.000,00 Ação: Manutenção de Portos Fluviais Unid. Executora: SEINF Metas Físicas 2007 Quantidade 1 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente : 300.000,00 Despesa de Capital : 0,00 Subtotal 300.000,00 Demais Fontes : 0,00 Total 300.000,00 Ação: Manutenção de Rodovias Esfaiduais Unid. Executora: SEINF Metas Fisicas 2007 Quantidade 8 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 1.000.000,00 Despesa de Capital : 0.00 Subtotal 1.000.000.00 Demais Fontes : 0.00 Total 1.000.000,00 Ação: Manutenção de Rodovias Fed erais Unid. Executora:SEINF Metas Fisicas 2007 Quantidade 9 Dados Financeiros Fonte: Convênio - União Natureza da Despesa / 2007 Despesa Corrente : [ 0/)0 Despesa de Capitei i.odp.ooo.oo Subtotal : i.oob.opo,oo Demais Fontes : W 0,00 Total 1.009)000,00
 
 \\_~^
 
-Despesa Corrente : 0,00 Despesa de Capital : 130.600,00 Subtotal 130.600.00 Demais Fontes : 0,00 Total 130.600,00 Ação: Manutenção de Terrmnais Rodoviários Unid. Executora:SEINF
-
-Quantidade 1
-
-Despesa Corrente : 50.000,00 Despesa de Capitei : 0,00 Subtotal 50.000,00 Demais Fontes : 0,00 Total 50.000,00 Ação: Pavimentação de Rodovias Esstaduais Unid. Executora:SEINF
-
-Quantidade 2
-
-Despesa Corrente 300.078.00 Despesa de Capital 570.000,00 Subtotal 870.078,00
-
-Total 870.078,00 Ação: Pavimentação de Rodovias Federais Unid. Executora: SEINF
-
-Quantidade 6
-
-Fonte: Convênio - União
-
-Despesa Corrente 0.00 Despesa de Capital 0,00 Subtotal 0.00 Demais Fontes 1.000.000,00 Total 1.000.000,00
-
-Despesa Corrente : 0.00 Despesa de Capitei : 800.000.00 Subtotal : 800.000,00 Demais Fontes : 0,00 Total 800.000,00 Ação: Reforma de Terminais Rodovi ários Unid. Executora:SEINF
-
-Quantidade 1
-
-Natureza da Despesa /ÍÍ07 Despesa Corrente : 200/000,00 Despesa de Capitei : 0.00, Subtotal 2ooVwp$o Demais Fontes \/9<6o Total 200JOPÓ,00
+Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente : 0,00 Despesa de Capital : 130.600,00 Subtotal 130.600.00 Demais Fontes : 0,00 Total 130.600,00 Ação: Manutenção de Terrmnais Rodoviários Unid. Executora:SEINF Metas Fisicas 2007 Quantidade 1 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente : 50.000,00 Despesa de Capitei : 0,00 Subtotal 50.000,00 Demais Fontes : 0,00 Total 50.000,00 Ação: Pavimentação de Rodovias Esstaduais Unid. Executora:SEINF Metas Físicas 2007 Quantidade 2 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 300.078.00 Despesa de Capital 570.000,00 Subtotal 870.078,00 Demais Fontes 0.00 Total 870.078,00 Ação: Pavimentação de Rodovias Federais Unid. Executora: SEINF Metas Físicas 2007 Quantidade 6 Dados Financeiros Fonte: Convênio - União Natureza da Despesa 2007 Despesa Corrente 0.00 Despesa de Capital 0,00 Subtotal 0.00 Demais Fontes 1.000.000,00 Total 1.000.000,00 Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente : 0.00 Despesa de Capitei : 800.000.00 Subtotal : 800.000,00 Demais Fontes : 0,00 Total 800.000,00 Ação: Reforma de Terminais Rodovi ários Unid. Executora:SEINF Metas Físicas 2007 Quantidade 1 Dados Financeiros Fonte: Tesouro Natureza da Despesa /ÍÍ07 Despesa Corrente : 200/000,00 Despesa de Capitei : 0.00, Subtotal 2ooVwp$o Demais Fontes \/9<6o Total 200JOPÓ,00
 
 Palácio Senador Hélio campos
 
@@ -2065,377 +887,73 @@ PABX: 0\*\*(95) 623-1410 - Fax: 0\*\*(95) 623-2344/623-9945
 
 Programa.: 47 - Geração de Energia Elétrica
 
-Ação: Desenvolvimento da Política Energética no Estado Unid. Executora:CER
-
-Quantidade 4
-
-Fonte: Recursos Próprios - CER
-
-Despesa de Capitei : 0.00 Subtotal 0,00 Demais Fontes : 0,00 Total 0,00 Fonte: Investimento Estatais - CE:R
-
-Despesa Corrente : 0.00 Despesa de Capital 400.000.00 Subtotal 400.000.00
-
-Total 400.000,00 Ação: Manutenção Administrativa da Companhia Energeti Unid. Executora:CER
-
-Quantidade 1
-
-Fonte: Recursos Próprios - CER
-
-Despesa Corrente 0.00 Despesa de Capital 0,00 Subtotal 0,00 Demais Fontes 850.364,00 Total 850.364,00 Fonte: Investimento Estatais-CE:R
-
-Despesa de Capital 10.000.000.00 Subtotal . 10.000.000,00
-
-Total : 10.000.000,00 Ação: Manutenção da UHE Alto Jata pu Unid. Executora:CER
-
-Quantidade 10
-
-Fonte: Recursos Próprios - CER
-
-Despesa Corrente : 0,00 Despesa de Capital : 0,00 Subtotal : 0,00 Demais Fontes : 710.000.00 Total 710.000,00 Fonte: Investimento Estatais - CE ER
-
-Despesa Corrente : 0,00 Despesa de Capitei : 300.000/50) Subtotal : 300.000J00 / Demais Fontes : °A0// Total 300.000,0)£/ Ação: Manutenção das Unidades de Geração de por Fontes Alternativas
+Ação: Desenvolvimento da Política Energética no Estado Unid. Executora:CER Metas Fisicas 2007 Quantidade 4 Dados Financeiros Fonte: Recursos Próprios - CER Natureza da Despesa 2007 Despesa Corrente 0,00 Despesa de Capitei : 0.00 Subtotal 0,00 Demais Fontes : 0,00 Total 0,00 Fonte: Investimento Estatais - CE:R Natureza da Despesa 2007 Despesa Corrente : 0.00 Despesa de Capital 400.000.00 Subtotal 400.000.00 Demais Fontes 0,00 Total 400.000,00 Ação: Manutenção Administrativa da Companhia Energeti Unid. Executora:CER Metas Físicas 2007 Quantidade 1 Dados Financeiros Fonte: Recursos Próprios - CER Natureza da Despesa 2007 Despesa Corrente 0.00 Despesa de Capital 0,00 Subtotal 0,00 Demais Fontes 850.364,00 Total 850.364,00 Fonte: Investimento Estatais-CE:R Natureza da Despesa 2007 Despesa Corrente 0,00 Despesa de Capital 10.000.000.00 Subtotal . 10.000.000,00 Demais Fontes 0,00 Total : 10.000.000,00 Ação: Manutenção da UHE Alto Jata pu Unid. Executora:CER Metas Fisicas 2007 Quantidade 10 Dados Financeiros Fonte: Recursos Próprios - CER Natureza da Despesa 2007 Despesa Corrente : 0,00 Despesa de Capital : 0,00 Subtotal : 0,00 Demais Fontes : 710.000.00 Total 710.000,00 Fonte: Investimento Estatais - CE ER Natureza da Despesa 2007 Despesa Corrente : 0,00 Despesa de Capitei : 300.000/50) Subtotal : 300.000J00 / Demais Fontes : °A0// Total 300.000,0)£/ Ação: Manutenção das Unidades de Geração de por Fontes Alternativas
 
 PABX: 0\*\*(95) 623-1410 • Fax: 0"(95) 623-2344/623-9945
 
 \\_.-^1.
 
-Unid. ExecutorarCER
-
-Quantidade 112
-
-Fonte: Recursos Próprios - CER
-
-Despesa Corrente : 0.00 Despesa de Capital : 0,00 Subtotal 0.00 Demais Fontes : 189.800,00 Total 189.800,00 Fonte: Investimento Estatais - CER
-
-Despesa de Capital 0,00 Subtotal 0.00 Demais Fontes : 0.00 Total 0,00 Ação: Manutenção do Parque Térmico Unid. Executora: CER
-
-Quantidade 27.566
-
-Fonte: Recursos Próprios - CER
-
-Despesa de Capitei 0.00 Subtotal 0,00 Demais Fontes 1.020.000,00 Total 1.020.000,00 Fonte: Investimento Estatais - CER
-
-Despesa Corrente 0.00 Despesa de Capital 6.000.000,00 Subtotal 6.000.000.00
-
-Total 6.000.000,00 Ação: Programa de Produção Independente de Energia Elétrica Unid. Executora:CER
-
-Quantidade 19.300
-
-Fonte: Recursos Próprios - CER
-
-Despesa de Capital 0.00 Subtotal 0.00
-
-Total 0,00 Fonte: Investimento Estatais - CER
-
-Despesa de Capital 1.500.000.00 Subtotal 1.500.000,00
-
-Total 1.500.000,00 Ação: Revitalização e Expansão da UHE Alto Jatepú Unid. Executora:CER Metas Físicas 200 Quantidade /3
-
-Fonte: Investimento Estatais - CER
+Unid. ExecutorarCER Metas Fisicas 2007 Quantidade 112 Dados Financeiros Fonte: Recursos Próprios - CER Natureza da Despesa 2007 Despesa Corrente : 0.00 Despesa de Capital : 0,00 Subtotal 0.00 Demais Fontes : 189.800,00 Total 189.800,00 Fonte: Investimento Estatais - CER Natureza da Despesa 2007 Despesa Corrente 0,00 Despesa de Capital 0,00 Subtotal 0.00 Demais Fontes : 0.00 Total 0,00 Ação: Manutenção do Parque Térmico Unid. Executora: CER Metas Fisicas 2007 Quantidade 27.566 Dados Financeiros Fonte: Recursos Próprios - CER Natureza da Despesa 2007 Despesa Corrente 0,00 Despesa de Capitei 0.00 Subtotal 0,00 Demais Fontes 1.020.000,00 Total 1.020.000,00 Fonte: Investimento Estatais - CER Natureza da Despesa 2007 Despesa Corrente 0.00 Despesa de Capital 6.000.000,00 Subtotal 6.000.000.00 Demais Fontes 0,00 Total 6.000.000,00 Ação: Programa de Produção Independente de Energia Elétrica Unid. Executora:CER Metas Físicas 2007 Quantidade 19.300 Dados Financeiros Fonte: Recursos Próprios - CER Natureza da Despesa 2007 Despesa Corrente 0,00 Despesa de Capital 0.00 Subtotal 0.00 Demais Fontes 0,00 Total 0,00 Fonte: Investimento Estatais - CER Natureza da Despesa 2007 Despesa Corrente 0,00 Despesa de Capital 1.500.000.00 Subtotal 1.500.000,00 Demais Fontes 0.00 Total 1.500.000,00 Ação: Revitalização e Expansão da UHE Alto Jatepú Unid. Executora:CER Metas Físicas 200 Quantidade /3 Dados Financeiros Fonte: Investimento Estatais - CER
 
 PABX: 0\*"(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945
 
-Despesa Corrente : 0,00 Despesa de Capitei : 100.000,00 Subtotal 100.000,00 Demais Fontes : 0.00 Total 100.000,00 Ação: Revitalização e Expansão do Parque Térmico Unid. Executora:CER
-
-Quantidade 2.950
-
-Fonte: Recursos Próprios - CER
-
-Despesa Corrente 0.00 Despesa de Capitei 0,00 Subtotal : 0,00 Demais Fontes : 750.000,00 Total 750.000,00 Fonte: Investimento Estatais - CE :R
-
-Despesa Corrente : 0.00 Despesa de Capital : 800.000,00 Subtotal : 800.000.00 Demais Fontes : 0,00 Total 800.000,00
+Natureza da Despesa 2007 Despesa Corrente : 0,00 Despesa de Capitei : 100.000,00 Subtotal 100.000,00 Demais Fontes : 0.00 Total 100.000,00 Ação: Revitalização e Expansão do Parque Térmico Unid. Executora:CER Metas Físicas 2007 Quantidade 2.950 Dados Financeiros Fonte: Recursos Próprios - CER Natureza da Despesa 2007 Despesa Corrente 0.00 Despesa de Capitei 0,00 Subtotal : 0,00 Demais Fontes : 750.000,00 Total 750.000,00 Fonte: Investimento Estatais - CE :R Natureza da Despesa 2007 Despesa Corrente : 0.00 Despesa de Capital : 800.000,00 Subtotal : 800.000.00 Demais Fontes : 0,00 Total 800.000,00
 
 Programa. 48 - Transmissão e Distribuição de Energia Elétrica
 
-Ação: Conservação de Energia Elétrica Unid. Executora:CER
-
-Quantidade 400
-
-Fonte: Recursos Próprios - CER
-
-Despesa Corrente : 0.00 Despesa de Capital 0,00 Subtotal 0.00 Demais Fontes 500.000,00 Total 500.000,00 Fonte: Investimento Estatais - CE:R
-
-Despesa de Capital 1.086.729.00 Subtotal 1.086.729.00
-
-Total 1.086.729,00 Ação: Elaboração. Execução e Gestão de Projetos de Infra-estrutura em Energia Elétrica Unid. Executora.SEINF
-
-Quantidade 83
-
-Fonte: Convênio - União
-
-Despesa de Capital ow Subtotal : jeuxfc Demais Fontes 100.000,00/ Total 100.0<M)ttÓ
-
-Natureza da Despesa /Íô07
+Ação: Conservação de Energia Elétrica Unid. Executora:CER Metas Físicas 2007 Quantidade 400 Dados Financeiros Fonte: Recursos Próprios - CER Natureza da Despesa 2007 Despesa Corrente : 0.00 Despesa de Capital 0,00 Subtotal 0.00 Demais Fontes 500.000,00 Total 500.000,00 Fonte: Investimento Estatais - CE:R Natureza da Despesa 2007 Despesa Corrente 0,00 Despesa de Capital 1.086.729.00 Subtotal 1.086.729.00 Demais Fontes 0,00 Total 1.086.729,00 Ação: Elaboração. Execução e Gestão de Projetos de Infra-estrutura em Energia Elétrica Unid. Executora.SEINF Metas Fisicas 2007 Quantidade 83 Dados Financeiros Fonte: Convênio - União Natureza da Despesa 2007 Despesa Corrente 0,00 Despesa de Capital ow Subtotal : jeuxfc Demais Fontes 100.000,00/ Total 100.0<M)ttÓ Fonte: Tesouro Natureza da Despesa /Íô07
 
 Palácio Senador Hélio' IDOS Praça do Centro Cívico: CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 623-141 ( Fax: 0\*\*(95) 623-2344/623-9945
 
-Despesa Corrente : 0.00 Despesa de Capitei : 900.000.00 Subtotal : 900.000,00 Demais Fontes : 0.00 Total 900.000,00 Ação: Expansão das Linhas de Sub-Transmissão Unid. Executora:CER
-
-Quantidade 62
-
-Fonte: Investimento Estatais - CER
-
-Despesa Corrente : 0,00 Despesa de Capital : 500.000,00 Subtotal 500.000,00 Demais Fontes : 0,00 Total 500.000,00 Ação: Expansão das Redes de Distribuição Rural Unid. Executora:CER
-
-Quantidade 100
-
-Fonte: Recursos Próprios - CER
-
-Despesa Corrente 0.00 Despesa de Capitei 0,00 Subtotal 0,00 Demais Fontes 881.681.00 Total 881.681,00 Fonte: Investimento Estatais - CER
-
-Despesa Corrente 0.00 Despesa de Capital 1.118.319.00 Subtotal 1.118.319.00
-
-Total 1.118.319,00 Ação: Expansão das Redes de Distribuição Urbana Unid. Executora: CER
-
-Quantidade 100
-
-Fonte: Recursos Próprios - CER
-
-Despesa de Capital 0,00 Subtotal 0,00 Demais Fontes 220.500.00 Total 220.500,00 Fonte: Investimento Estatais - CER
-
-Despesa de Capitei 1.300.000.00 Subtotal 1.300.000.00
-
-Total 1.300.000,00 Ação: Manutenção das Linhas de Sub-Transmissão Unid. Executora:CER
-
-Quantidade 400
-
-Fonte: Recursos Próprios - CER Natureza da Despesa
+Despesa Corrente : 0.00 Despesa de Capitei : 900.000.00 Subtotal : 900.000,00 Demais Fontes : 0.00 Total 900.000,00 Ação: Expansão das Linhas de Sub-Transmissão Unid. Executora:CER Metas Físicas 2007 Quantidade 62 Dados Financeiros Fonte: Investimento Estatais - CER Natureza da Despesa 2007 Despesa Corrente : 0,00 Despesa de Capital : 500.000,00 Subtotal 500.000,00 Demais Fontes : 0,00 Total 500.000,00 Ação: Expansão das Redes de Distribuição Rural Unid. Executora:CER Metas Fisicas 2007 Quantidade 100 Dados Financeiros Fonte: Recursos Próprios - CER Natureza da Despesa 2007 Despesa Corrente 0.00 Despesa de Capitei 0,00 Subtotal 0,00 Demais Fontes 881.681.00 Total 881.681,00 Fonte: Investimento Estatais - CER Natureza da Despesa 2007 Despesa Corrente 0.00 Despesa de Capital 1.118.319.00 Subtotal 1.118.319.00 Demais Fontes 0,00 Total 1.118.319,00 Ação: Expansão das Redes de Distribuição Urbana Unid. Executora: CER Metas Fisicas 2007 Quantidade 100 Dados Financeiros Fonte: Recursos Próprios - CER Natureza da Despesa 2007 Despesa Corrente 0,00 Despesa de Capital 0,00 Subtotal 0,00 Demais Fontes 220.500.00 Total 220.500,00 Fonte: Investimento Estatais - CER Natureza da Despesa 2007 Despesa Corrente 0,00 Despesa de Capitei 1.300.000.00 Subtotal 1.300.000.00 Demais Fontes 0.00 Total 1.300.000,00 Ação: Manutenção das Linhas de Sub-Transmissão Unid. Executora:CER Metas Físicas 2007 Quantidade 400 Dados Financeiros Fonte: Recursos Próprios - CER Natureza da Despesa
 
 Palácio Senador Hélio Cami Praça do CentroCívico s/n°/CEP: 69.301-380• BoaVista-RR - Brasil
 
-Despesa Corrente : 0,00 Despesa de Capitei : 0,00 Subtotal 0,00 Demais Fontes : 0,00 Total 0,00 Fonte: Investimento Estatais - CER
+Despesa Corrente : 0,00 Despesa de Capitei : 0,00 Subtotal 0,00 Demais Fontes : 0,00 Total 0,00 Fonte: Investimento Estatais - CER Natureza da Despesa 2007 Despesa Corrente : 0.00 Despesa de Capital : 100.000.00 Subtotal 100.000.00 Demais Fontes 0,00 Total 100.000,00 Ação: Manutenção das Redes de Distribuição Unid. Executora:CER Metas Fisicas 2007 Quantidade 1.345 Dados Financeiros Fonte: Recursos Próprios - CER Natureza da Despesa 2007 Despesa Corrente 0,00 Despesa de Capitei 0,00 Subtotal 0.00 Demais Fontes 660.000.00 Total 660.000,00 Fonte: Investimento Estatais - CER Natureza da Despesa 2007 Despesa Corrente 0,00 Despesa de Capitei 500.000,00 Subtotal 500.000,00 Demais Fontes 0.00 Total 500.000,00
 
-Despesa Corrente : 0.00 Despesa de Capital : 100.000.00 Subtotal 100.000.00
-
-Total 100.000,00 Ação: Manutenção das Redes de Distribuição Unid. Executora:CER
-
-Quantidade 1.345
-
-Fonte: Recursos Próprios - CER
-
-Despesa de Capitei 0,00 Subtotal 0.00 Demais Fontes 660.000.00 Total 660.000,00 Fonte: Investimento Estatais - CER
-
-Despesa de Capitei 500.000,00 Subtotal 500.000,00
-
-Total 500.000,00
-
-Programa.: 50 - Gestão da Execução Financeira. Contábil e de Controle Interno Ação: Controladoría Preventiva e Corretiva Unid. Executora:COGER
-
-Quantidade 4.643
-
-Despesa Corrente 264.000,00 Despesa de Capitei 40.000.00 Subtotal 304.000.00
-
-Total 304.000,00 Ação: Implementação e Aperfeiçoamento do Processo de Execução Financeira e Contábil Unid. Executora:SEFAZ
-
-Quantidade 442
-
-Natureza da Despesa Despesa Corrente 200 Despesa de Capitei Subtotal 200 Demais Fontes Total 200 Ação: Normalização do Controle Interno Unid. Executora:COGER Metas Físicas
+Programa.: 50 - Gestão da Execução Financeira. Contábil e de Controle Interno Ação: Controladoría Preventiva e Corretiva Unid. Executora:COGER Metas Fisicas 2007 Quantidade 4.643 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 264.000,00 Despesa de Capitei 40.000.00 Subtotal 304.000.00 Demais Fontes 0,00 Total 304.000,00 Ação: Implementação e Aperfeiçoamento do Processo de Execução Financeira e Contábil Unid. Executora:SEFAZ Metas Físicas 2007 Quantidade 442 Dados Financeiros Fonte: Tesouro Natureza da Despesa Despesa Corrente 200 Despesa de Capitei Subtotal 200 Demais Fontes Total 200 Ação: Normalização do Controle Interno Unid. Executora:COGER Metas Físicas
 
 Praça do Centro Cívico s/rí° • CEP: 69.301-380 - Boa Vista-RR - Brasil
 
 "Amazônia: Patrimônio dos Brasileiros "
 
-Quantidade 5
+Quantidade 5 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 63.000,00 Despesa de Capitei 0.00 Subtotal 63.000,00 Demais Fontes 0,00 Total 63.000,00 Ação: Operacionalização do Fundo de Modernização e Desenvolvimento Fazendário-FUNSEFAZ Unid. Executora:FUNSEFAZ Metas Fisicas 2007 Quantidade 1 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente : 267.319.00 Despesa de Capital : 280.000,00 Subtotal 547.319,00 Demais Fontes 0.00 Total 547.319,00
 
-Despesa Corrente 63.000,00 Despesa de Capitei 0.00 Subtotal 63.000,00
+Programa.: 51 - Fortalecimento e Modernização da Administração Tributária Ação: Ampliação de Unidades do Aparelho Arrecadador Unid. Executora-.SEFAZ Metas Fisicas 2007 Quantidade 3 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 0.00 Despesa de Capitei 150.000,00 Subtotal 150.000.00 Demais Fontes 0,00 Total 150.000,00 Ação: Aparelhamento e Reaparelharnento de Unidades d< Unid. Executora:SEFAZ Metas Físicas 2007 Quantidade 9 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 0,00 Despesa de Capitei 300.000,00 Subtotal 300.000.00 Demais Fontes 0,00 Total 300.000,00 Ação: Construção de Unidades do A Daretho Arrecadador Unid. Executora:SEFAZ Metas Fisicas 2007 Quantidade 15 Dados Financeiros Fonte: Tesouro ^-^\ Natureza da Despesa /2007J Despesa Corrente / 0,00/ Despesa de Capital 500.000,0/ Subtotal 50d0O0yÔ0 Demais Fontes yj?oo Total 5ooAáo,oo Ação: Formulação e Implementação da PotiticaTfributária
 
-Total 63.000,00 Ação: Operacionalização do Fundo de Modernização e Desenvolvimento Fazendário-FUNSEFAZ Unid. Executora:FUNSEFAZ
-
-Quantidade 1
-
-Despesa Corrente : 267.319.00 Despesa de Capital : 280.000,00 Subtotal 547.319,00
-
-Total 547.319,00
-
-Programa.: 51 - Fortalecimento e Modernização da Administração Tributária Ação: Ampliação de Unidades do Aparelho Arrecadador Unid. Executora-.SEFAZ
-
-Quantidade 3
-
-Despesa Corrente 0.00 Despesa de Capitei 150.000,00 Subtotal 150.000.00
-
-Total 150.000,00 Ação: Aparelhamento e Reaparelharnento de Unidades d< Unid. Executora:SEFAZ
-
-Quantidade 9
-
-Despesa de Capitei 300.000,00 Subtotal 300.000.00
-
-Total 300.000,00 Ação: Construção de Unidades do A Daretho Arrecadador Unid. Executora:SEFAZ
-
-Quantidade 15
-
-Fonte: Tesouro ^-^\ Natureza da Despesa /2007J Despesa Corrente / 0,00/ Despesa de Capital 500.000,0/ Subtotal 50d0O0yÔ0 Demais Fontes yj?oo Total 5ooAáo,oo Ação: Formulação e Implementação da PotiticaTfributária
-
-Unid. Executora:SEFAZ
-
-Quantidade 333
-
-Despesa Corrente : 360.000,00 Despesa de Capital : 50.000,00 Subtotal 410.000,00 Demais Fontes : 0,00 Total 410.000,00 Ação: Implementação de Sistema Informatizado de Admini Unid. Executora-.SEFAZ
-
-Quantidade 10
-
-Despesa Corrente 300.000,00 Despesa de Capital 0,00 Subtotal 300.000.00 Demais Fontes : 0.00 Total 300.000,00 Ação: Instalação de Rede de Comur icação de Dados Unid. Executora:SEFAZ
-
-Quantidade 2
-
-Despesa Corrente 100.000,00 Despesa de Capital 65.000,00 Subtotal 165.000.00
-
-Total 165.000,00 Ação: Manutenção de Unidades do /\pareBvj Arrecadador Unid. Executora:SEFAZ
-
-Quantidade 9
-
-Despesa Corrente : 135.000.00 Despesa de Capitei : 0,00 Subtotal : 135.000.00 Demais Fontes : 0,00 Total 135.000,00 Ação: Reforma de Unidades do Apa relho Arrecadador Unid. Executora:SEFAZ
-
-Quantidade 8
-
-Natureza da Despesa 201J7~~>) Despesa Corrente : 300.08)0,00 / Despesa de Capitei : 10.00 / Subtotal : 300.00000/ Demais Fontes : wífoo Total 3(H>.04tt00
+Unid. Executora:SEFAZ Metas Físicas 2007 Quantidade 333 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente : 360.000,00 Despesa de Capital : 50.000,00 Subtotal 410.000,00 Demais Fontes : 0,00 Total 410.000,00 Ação: Implementação de Sistema Informatizado de Admini Unid. Executora-.SEFAZ Metas Fisicas 2007 Quantidade 10 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 300.000,00 Despesa de Capital 0,00 Subtotal 300.000.00 Demais Fontes : 0.00 Total 300.000,00 Ação: Instalação de Rede de Comur icação de Dados Unid. Executora:SEFAZ Metas Físicas 2007 Quantidade 2 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 100.000,00 Despesa de Capital 65.000,00 Subtotal 165.000.00 Demais Fontes 0,00 Total 165.000,00 Ação: Manutenção de Unidades do /\pareBvj Arrecadador Unid. Executora:SEFAZ Metas Físicas 2007 Quantidade 9 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente : 135.000.00 Despesa de Capitei : 0,00 Subtotal : 135.000.00 Demais Fontes : 0,00 Total 135.000,00 Ação: Reforma de Unidades do Apa relho Arrecadador Unid. Executora:SEFAZ Metas Fisicas 2007 Quantidade 8 Dados Financeiros Fonte: Tesouro Natureza da Despesa 201J7~~>) Despesa Corrente : 300.08)0,00 / Despesa de Capitei : 10.00 / Subtotal : 300.00000/ Demais Fontes : wífoo Total 3(H>.04tt00
 
 Programa. 61 - Operações Especiais
 
 "Amazônia: Patrimônio dos Brasileiros "
 
-Ação: Amortização de Encargos de Financiamento da Divida Externa Unid. Executora:SEFAZ
-
-Quantidade 1
-
-Despesa Corrente : 4.000.000,00 Despesa de Capital : 6.132.884,00 Subtotal 10.132.884.00 Demais Fontes : 0.00 Total 10.132.884,00 Ação: Amortização de Encargos de Financiamento da I Unid. Executora:SEFAZ
-
-Quantidade 1
-
-Despesa Corrente : 6.391.284.00 Despesa de Capital : 16.181.354.00 Subtotal 22.572.638.00 Demais Fontes : 0.00 Total 22.572.638,00 Ação: Contribuição para a Formação do Patrimônio do PASEP Unid. Executora:SEFAZ
-
-Quantidade 1
-
-Despesa Corrente 8.764.600.00 Despesa de Capitei 0,00 Subtotal 8.764.600,00
-
-Total 8.764.600,00 Fonte: CIDE
-
-Despesa Corrente 142.081,00 Despesa de Capitei 0,00 Subtotal : 142.081.00 Demais Fontes : 0.00 Total 142.081,00 Ação: Execução de Sentenças Judie iais Unid. Executora:SEFAZ
-
-Quantidade 50
-
-Despesa Corrente : 15.124.665,00 Despesa de Capital 0,00 Subtotal : 15.124.665,00 Demais Fontes : OíOS Total : 15.124.665,00 Ação: Precatórios Judiciais Unid. Executora:TJE
-
-Quantidade /J22
+Ação: Amortização de Encargos de Financiamento da Divida Externa Unid. Executora:SEFAZ Metas Físicas 2007 Quantidade 1 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente : 4.000.000,00 Despesa de Capital : 6.132.884,00 Subtotal 10.132.884.00 Demais Fontes : 0.00 Total 10.132.884,00 Ação: Amortização de Encargos de Financiamento da I Unid. Executora:SEFAZ Metas Físicas 2007 Quantidade 1 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente : 6.391.284.00 Despesa de Capital : 16.181.354.00 Subtotal 22.572.638.00 Demais Fontes : 0.00 Total 22.572.638,00 Ação: Contribuição para a Formação do Patrimônio do PASEP Unid. Executora:SEFAZ Metas Físicas 2007 Quantidade 1 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 8.764.600.00 Despesa de Capitei 0,00 Subtotal 8.764.600,00 Demais Fontes 0.00 Total 8.764.600,00 Fonte: CIDE Natureza da Despesa 2007 Despesa Corrente 142.081,00 Despesa de Capitei 0,00 Subtotal : 142.081.00 Demais Fontes : 0.00 Total 142.081,00 Ação: Execução de Sentenças Judie iais Unid. Executora:SEFAZ Metas Fisicas 2007 Quantidade 50 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente : 15.124.665,00 Despesa de Capital 0,00 Subtotal : 15.124.665,00 Demais Fontes : OíOS Total : 15.124.665,00 Ação: Precatórios Judiciais Unid. Executora:TJE Metas Físicas 2007 Quantidade /J22 Dados Financeiros Fonte: Tesouro
 
 .-^
 
 "Amazônia: Patrimônio dos Brasileiros "
 
-Despesa Corrente 13.422.978,00 Despesa de Capital 0.00 Subtotal 13.422.978.00
-
-Total 13.422.978,00 Ação: Transferência de Recursos a 1Municípios Unid. Executora.-SEFAZ
-
-Quantidade 1
-
-Despesa Corrente 35.985.755,00 Despesa de Capital 0,00 Subtotal . 35.985.755.00
-
-Total : 35.985.755,00 Fonte: CIDE
-
-Despesa Corrente 3.552.023,00 Despesa de Capitei 0,00 Subtotal • 3.552.023.00
-
-Total 3.552.023,00 Ação: Transferência de Recursos ao Fundo Nacional de Segurança e Educação de Trânsito- FUNSET Unid. Executora:DETRAN
-
-Quantidade 12
-
-Fonte: Recursos Próprios-DETRiHN
-
-Despesa de Capitei 0,00 Subtotal 0,00 Demais Fontes 83.844.00 Total 83.844,00
+Natureza da Despesa 2007 Despesa Corrente 13.422.978,00 Despesa de Capital 0.00 Subtotal 13.422.978.00 Demais Fontes 0,00 Total 13.422.978,00 Ação: Transferência de Recursos a 1Municípios Unid. Executora.-SEFAZ Metas Fisicas 2007 Quantidade 1 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 35.985.755,00 Despesa de Capital 0,00 Subtotal . 35.985.755.00 Demais Fontes 0,00 Total : 35.985.755,00 Fonte: CIDE Natureza da Despesa 2007 Despesa Corrente 3.552.023,00 Despesa de Capitei 0,00 Subtotal • 3.552.023.00 Demais Fontes 0.00 Total 3.552.023,00 Ação: Transferência de Recursos ao Fundo Nacional de Segurança e Educação de Trânsito- FUNSET Unid. Executora:DETRAN Metas Físicas 2007 Quantidade 12 Dados Financeiros Fonte: Recursos Próprios-DETRiHN Natureza da Despesa 2007 Despesa Corrente 0,00 Despesa de Capitei 0,00 Subtotal 0,00 Demais Fontes 83.844.00 Total 83.844,00
 
 Programa.: 63 - Registro Mercantil
 
-Ação: Aparelhamento do Prédio da Junta Comercial do Estado de Roraima Unid. Executora:JUCERR
-
-Quantidade 22
-
-Despesa de Capitei 0.00 Subtotal 0,00
-
-Total 0,00 Fonte: Recursos Próprlos-JUCEIRR
-
-Despesa Corrente 0,00^\_ Despesa de Capitei o.op ) Subtotal 0,00 / Demais Fontes 16.600.0b/ Total 16.600,0Of Ação: Automatização dos Serviços da Junta Comer/ ido Estedo de Roraima Unid. Executora-.JUCERR
+Ação: Aparelhamento do Prédio da Junta Comercial do Estado de Roraima Unid. Executora:JUCERR Metas Físicas 2007 Quantidade 22 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 0,00 Despesa de Capitei 0.00 Subtotal 0,00 Demais Fontes 0.00 Total 0,00 Fonte: Recursos Próprlos-JUCEIRR Natureza da Despesa 2007 Despesa Corrente 0,00^\_ Despesa de Capitei o.op ) Subtotal 0,00 / Demais Fontes 16.600.0b/ Total 16.600,0Of Ação: Automatização dos Serviços da Junta Comer/ ido Estedo de Roraima Unid. Executora-.JUCERR
 
 ;^ã
 
-Quantidade 15
+Metas Fisicas 2007 Quantidade 15 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 50.000,00 Despesa de Capital 0,00 Subtotal 50.000,00 Demais Fontes 0,00 Total 50.000,00 Fonte: Recursos Próprios-JUCERR Natureza da Despesa 2007 Despesa Corrente 0,00 Despesa de Capital 0,00 Subtotal 0.00 Demais Fontes 0,00 Total 0,00 Ação: Implantação de Escritórios da Junta Comercial d Unid. Executora:JUCERR Metas Físicas 2007 Quantidade 1 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 0.00 Despesa de Capitei 0,00 Subtotal 0.00 Demais Fontes : 0,00 Total 0,00 Fonte: Recursos Próprios-JUCEI\*R Natureza da Despesa 2007 Despesa Corrente : 0,00 Despesa de Capitei 0.00 Subtotal 0.00 Demais Fontes 10.000.00 Total 10.000,00 Ação: Modernização dos Serviços d<3 Arquivo Unid. Executora:JUCERR Metas Físicas 2007 Quantidade 35 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente : 70.000.00 Despesa de Capital : 0,00 Subtotal : 70.000.00 Demais Fontes : 0,00 Total 70.000,00 Fonte: Recursos Próprios-JUCEIRR Natureza da Despesa 2007 Despesa Corrente : 0.00 Despesa de Capitei 0.00 Subtotal 0.00 Demais Fontes 0.00 Total 0,00 Ação: Serviços de Registros Mercantis Unid. Executora:JUCERR Metas Fisicas 2Ô07 Quantidade 10.000/ Dados Financeiros Fonte: Tesouro Natureza da Despesa /2&07
 
-Despesa Corrente 50.000,00 Despesa de Capital 0,00 Subtotal 50.000,00
-
-Total 50.000,00 Fonte: Recursos Próprios-JUCERR
-
-Despesa de Capital 0,00 Subtotal 0.00
-
-Total 0,00 Ação: Implantação de Escritórios da Junta Comercial d Unid. Executora:JUCERR
-
-Quantidade 1
-
-Despesa Corrente 0.00 Despesa de Capitei 0,00 Subtotal 0.00 Demais Fontes : 0,00 Total 0,00 Fonte: Recursos Próprios-JUCEI\*R
-
-Despesa Corrente : 0,00 Despesa de Capitei 0.00 Subtotal 0.00 Demais Fontes 10.000.00 Total 10.000,00 Ação: Modernização dos Serviços d<3 Arquivo Unid. Executora:JUCERR
-
-Quantidade 35
-
-Despesa Corrente : 70.000.00 Despesa de Capital : 0,00 Subtotal : 70.000.00 Demais Fontes : 0,00 Total 70.000,00 Fonte: Recursos Próprios-JUCEIRR
-
-Despesa Corrente : 0.00 Despesa de Capitei 0.00 Subtotal 0.00
-
-Total 0,00 Ação: Serviços de Registros Mercantis Unid. Executora:JUCERR Metas Fisicas 2Ô07 Quantidade 10.000/
-
-Natureza da Despesa /2&07
-
-Despesa de Capitei 0,00 Subtotal 0,00
-
-Total 0,00 Fonte: Recursos Próprios-JUCERR
-
-Despesa Corrente 0.00 Despesa de Capitei : 0,00 Subtotal : 0,00 Demais Fontes 232.200,00 Total 232.200,00
+Despesa Corrente 0,00 Despesa de Capitei 0,00 Subtotal 0,00 Demais Fontes 0,00 Total 0,00 Fonte: Recursos Próprios-JUCERR Natureza da Despesa 2007 Despesa Corrente 0.00 Despesa de Capitei : 0,00 Subtotal : 0,00 Demais Fontes 232.200,00 Total 232.200,00
 
 Programa. 53 - Habitações de Interesse Social
 
-Ação: Apoio Técnico Social Unid. Executora:SETRABES
+Ação: Apoio Técnico Social Unid. Executora:SETRABES Metas Fisicas 2007 Quantidade 2.900 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente : 77.000,00 Despesa de Capitei 0,00 Subtotal 77.000,00 Demais Fontes 0,00 Total 77.000,00 Ação: Construção de Casas Popular e s Unid. Executora:SETRABES Metas Fisicas 2007 Quantidade 1.000 Dados Financeiros Fonte: Convênio - União Natureza da Despesa 2007 Despesa Corrente 0,00 Despesa de Capitei 0,00 Subtotal 0,00 Demais Fontes 200.000,00 Total 200.000,00 Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 0.00 Despesa de Capitei : 2.000.000,00 Subtotal : 2.000.000.00
 
-Quantidade 2.900
-
-Despesa Corrente : 77.000,00 Despesa de Capitei 0,00 Subtotal 77.000,00
-
-Total 77.000,00 Ação: Construção de Casas Popular e s Unid. Executora:SETRABES
-
-Quantidade 1.000
-
-Fonte: Convênio - União
-
-Despesa de Capitei 0,00 Subtotal 0,00 Demais Fontes 200.000,00 Total 200.000,00
-
-Despesa Corrente 0.00 Despesa de Capitei : 2.000.000,00 Subtotal : 2.000.000.00
-
-Demais Fontes : 0.00 Total 2.000.000,00 Ação: Distribuição de Kitspara Construção e Acabamento de Casas Populares Unid. Executora: SETRABES
-
-Quantidade 1.000
-
-Despesa Corrente 400.000.00 Despesa de Capital 0,00 Subtotal 400.J Demais Fontes Total 400 Ação: Manutenção das Atividades do Setor Ha ional Unid. Executora-.CODESAIMA Metas Fisicas
+Demais Fontes : 0.00 Total 2.000.000,00 Ação: Distribuição de Kitspara Construção e Acabamento de Casas Populares Unid. Executora: SETRABES Metas Físicas 2007 Quantidade 1.000 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 400.000.00 Despesa de Capital 0,00 Subtotal 400.J Demais Fontes Total 400 Ação: Manutenção das Atividades do Setor Ha ional Unid. Executora-.CODESAIMA Metas Fisicas
 
 "Amazônia: Patrimônio dos Brasileiros "
 
-Quantidade 2
-
-Despesa Corrente : 0.00 Despesa de Capitei 58.000,00 Subtotal 58.000.00
-
-Total 58.000,00 Fonte: Recursos Próprios - CODESAIMA
-
-Despesa de Capitei 0,00 Subtotal 0,00 Demais Fontes 50.000,00 Total 50.000,00 Programa.: 54 - Integração das Políticas de Geração de Trabalho, Emprego e Renda Ação: Aparelhamento e Reaparelhamento das Unidades de Atendimento para a Geração de Trabafoo, Emprego e Renda. Unid. Executora:SETRABES
-
-Quantidade 2
-
-Despesa Corrente 0.00 Despesa de Capitei 110.000,00 Subtotal 110.000,00
-
-Total 110.000,00 Ação: Apoio a Geração de Trabalho, Emprego e Renda Unid. Executora:SETRABES
-
-Quantidade 5.002
-
-Fonte: Convênio - MPAS
-
-Despesa de Capitei 0,00 Subtotal 0,00 Demais Fontes : 0,00 Total 0,00
-
-Despesa Corrente 6.510.000,00 Despesa de Capitei : 0,00 Subtotal : 6.510.000.00 Demais Fontes : 0,00 Total 6.510.000,00 Ação: Gestão do Programa Integração das Políticas de Geração de Trabalho, Emprego e Renda Unid. Executora:SETRABES
-
-Quantidade 1
+Quantidade 2 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente : 0.00 Despesa de Capitei 58.000,00 Subtotal 58.000.00 Demais Fontes 0,00 Total 58.000,00 Fonte: Recursos Próprios - CODESAIMA Natureza da Despesa 2007 Despesa Corrente 0,00 Despesa de Capitei 0,00 Subtotal 0,00 Demais Fontes 50.000,00 Total 50.000,00 Programa.: 54 - Integração das Políticas de Geração de Trabalho, Emprego e Renda Ação: Aparelhamento e Reaparelhamento das Unidades de Atendimento para a Geração de Trabafoo, Emprego e Renda. Unid. Executora:SETRABES Metas Fisicas 2007 Quantidade 2 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 0.00 Despesa de Capitei 110.000,00 Subtotal 110.000,00 Demais Fontes 0,00 Total 110.000,00 Ação: Apoio a Geração de Trabalho, Emprego e Renda Unid. Executora:SETRABES Metas Físicas 2007 Quantidade 5.002 Dados Financeiros Fonte: Convênio - MPAS Natureza da Despesa 2007 Despesa Corrente 0,00 Despesa de Capitei 0,00 Subtotal 0,00 Demais Fontes : 0,00 Total 0,00 Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 6.510.000,00 Despesa de Capitei : 0,00 Subtotal : 6.510.000.00 Demais Fontes : 0,00 Total 6.510.000,00 Ação: Gestão do Programa Integração das Políticas de Geração de Trabalho, Emprego e Renda Unid. Executora:SETRABES Metas Físicas 2007 Quantidade 1 Dados Financeiros Fonte: Tesouro
 
 Natureza da Despesa 2Ò07 Despesa Corrente 17.104,00/ Despesa de Capitei 20.00(100 Subtotal 37.104)po Demais Fontes MVO
 
@@ -2443,291 +961,63 @@ Natureza da Despesa 2Ò07 Despesa Corrente 17.104,00/ Despesa de Capitei 20.00(1
 
 "Amazônia: Patrimônio dos Brasileiros "
 
-Total 37.104,00 Ação: Implementação do Meu Primeiro Emprego Unid. Executora.-SETRABES
-
-Quantidade 300
-
-Despesa Corrente : 12.211,00 Despesa de Capital : 0,00 Subtotal : 12.211,00 Demais Fontes : 0,00 Total 12.211,00 Ação: Implementação do Programa Qualificação Unid. Executora:SETRABES
-
-Quantidade 150
-
-Despesa Corrente : 67.500,00 Despesa de Capitei : 0,00 Subtotal 67.500,00 Demais Fontes : 0,00 Total 67.500,00 Ação: Implementação do Programa IEstadual de Qualificação e Requatiftcação Profissional Unid. Executora:SETRABES
-
-Quantidade 1.100
-
-Fonte: Convênio - União
-
-Despesa Corrente : 0,00 Despesa de Capitei : 0,00 Subtotal 0.00
-
-Total 0,00
-
-Despesa Corrente 134.309.00 Despesa de Capital 0.00 Subtotal 134.309.00
-
-Total 134.309,00 Ação: Intermediação de Mão-de-Obra e Seguro Desemprego Unid. Executora:SETRABES
-
-Quantidade 6.000
-
-Fonte: Convênio - SPES
-
-Despesa Corrente : 0.00 Despesa de Capitei : 0.00 Subtotal : 0,00 Demais Fontes : 0,00 Total 0,00 Fonte: Convênio - União
-
-Despesa Corrente 0ÍO Despesa de Capital : /o.qó Subtotal ^OjOO Demais Fontes p(oo
+Total 37.104,00 Ação: Implementação do Meu Primeiro Emprego Unid. Executora.-SETRABES Metas Físicas 2007 Quantidade 300 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente : 12.211,00 Despesa de Capital : 0,00 Subtotal : 12.211,00 Demais Fontes : 0,00 Total 12.211,00 Ação: Implementação do Programa Qualificação Unid. Executora:SETRABES Metas Fisicas 2007 Quantidade 150 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente : 67.500,00 Despesa de Capitei : 0,00 Subtotal 67.500,00 Demais Fontes : 0,00 Total 67.500,00 Ação: Implementação do Programa IEstadual de Qualificação e Requatiftcação Profissional Unid. Executora:SETRABES Metas Físicas 2007 Quantidade 1.100 Dados Financeiros Fonte: Convênio - União Natureza da Despesa 2007 Despesa Corrente : 0,00 Despesa de Capitei : 0,00 Subtotal 0.00 Demais Fontes 0,00 Total 0,00 Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 134.309.00 Despesa de Capital 0.00 Subtotal 134.309.00 Demais Fontes 0.00 Total 134.309,00 Ação: Intermediação de Mão-de-Obra e Seguro Desemprego Unid. Executora:SETRABES Metas Físicas 2007 Quantidade 6.000 Dados Financeiros Fonte: Convênio - SPES Natureza da Despesa 2007 Despesa Corrente : 0.00 Despesa de Capitei : 0.00 Subtotal : 0,00 Demais Fontes : 0,00 Total 0,00 Fonte: Convênio - União Natureza da Despesa 2007 Despesa Corrente 0ÍO Despesa de Capital : /o.qó Subtotal ^OjOO Demais Fontes p(oo
 
 "Amazônia: Patrimônio dos Brasileiros "
 
-Total 0,00
+Total 0,00 Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 20.200,00 Despesa de Capitei 0,00 Subtotal 20.200,00 Demais Fontes 0.00 Total 20.200,00 Ação: Reforma das Unidades de Atendimento para Geração de Trabalho, Emprego e Renda Unid. Executora:SETRABES Metas Físicas 2007 Quantidade 2 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 60.000,00 Despesa de Capitei 0.00 Subtotal 60.000,00 Demais Fontes 0,00 Total 60.000,00
 
-Despesa Corrente 20.200,00 Despesa de Capitei 0,00 Subtotal 20.200,00
+Programa.: 55 - Proteção Social Especial Ação:Aparelhamento e Reaparelhamento das Unidades de Atendimento de Proteção Social Especial Unid. Executora:FEAS Metas Físicas 2007 Quantidade 11 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 0,00 Despesa de Capital 90.000,00 Subtotal 90.000.00 Demais Fontes : 0,00 Total 90.000,00 Ação: Apoio Técnico e Financeiro ao s Municípios e Organizações Não Governamentais para Execução de Ações de Proteção e Prevenção à Criança e ao Adolescente Unid. Executora:FEAC Metas Fisicas 2007 Quantidade 8.200 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente : 345.893,00 Despesa de Capitei : 30.000,00 Subtotal : 375.893,00 Demais Fontes : 0,00 Total 375.893,00 Ação: Atendimento de Proteção Social Especial em Parcerias com Outros Órgãos Unid. Executora:FEAS Metas Físicas 2007 Quantidade 1 Dados Financeiros Fonte: Convênio - União Natureza da Despesa Despesa Corrente Despesa de Capitei Subtotal Demais Fontes Total Fonte: Tesouro
 
-Total 20.200,00 Ação: Reforma das Unidades de Atendimento para Geração de Trabalho, Emprego e Renda Unid. Executora:SETRABES
+Natureza da Despesa 2007 Despesa Corrente : 25.000,00 Despesa de Capital : 0,00 Subtotal 25.000,00 Demais Fontes 0,00 Total 25.000,00 Ação: Construção das Unidades de Atendimento de Proteção Social Especial Unid. Executora-.FEAS Metas Fisicas 2007 Quantidade 4 Dados Financeiros Fonte: Convênio - União Natureza da Despesa 2007 Despesa Corrente 0,00 Despesa de Capital 0,00 Subtotal 0,00 Demais Fontes 10.000,00 Total 10.000,00 Fonte: Tesouro Natureza da Despesa 2007
 
-Quantidade 2
+Despesa Corrente 0,00 Despesa de Capitei 350.000.00 Subtotal 350.000,00 Demais Fontes 0,00 Total 350.000,00 Ação: Gestão do Programa de Prote cão Social Especial Unid. Executora:FEAS Metas Físicas 2007 Quantidade 637 Dados Financeiros Fonte: Convênio - União Natureza da Despesa 2007 Despesa Corrente : 0,00 Despesa de Capital : 0,00 Subtotal : 0,00 Demais Fontes : 10.000,00 Total 10.000,00 Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 127.000.00 Despesa de Capitei 0.00 Subtotal 127.000,00 Demais Fontes 0.00 Total 127.000,00 Ação: Implantação de Conselhos Municipais dos Direitos da Criança e do Adolescente e Conselhos Tutelares Unid. Executora: FEAC Metas Fisicas 2007 Quantidade 2 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 277.000,00 Despesa de Capital 15.000,00 Subtotal 292.000.00 Demais Fontes 0.00 Total 292.00C Ação: Implementação de Medidas Sódo-Educativ^s ara Adolescente Autor de Ato Infracíonário Unid. Executora:FEAS Metas Fisicas 2007/ Quantidade Dados Financeiros
 
-Despesa Corrente 60.000,00 Despesa de Capitei 0.00 Subtotal 60.000,00
-
-Total 60.000,00
-
-Programa.: 55 - Proteção Social Especial Ação:Aparelhamento e Reaparelhamento das Unidades de Atendimento de Proteção Social Especial Unid. Executora:FEAS
-
-Quantidade 11
-
-Despesa de Capital 90.000,00 Subtotal 90.000.00 Demais Fontes : 0,00 Total 90.000,00 Ação: Apoio Técnico e Financeiro ao s Municípios e Organizações Não Governamentais para Execução de Ações de Proteção e Prevenção à Criança e ao Adolescente Unid. Executora:FEAC
-
-Quantidade 8.200
-
-Despesa Corrente : 345.893,00 Despesa de Capitei : 30.000,00 Subtotal : 375.893,00 Demais Fontes : 0,00 Total 375.893,00 Ação: Atendimento de Proteção Social Especial em Parcerias com Outros Órgãos Unid. Executora:FEAS
-
-Quantidade 1
-
-Fonte: Convênio - União Natureza da Despesa Despesa Corrente Despesa de Capitei Subtotal Demais Fontes Total
-
-Despesa Corrente : 25.000,00 Despesa de Capital : 0,00 Subtotal 25.000,00
-
-Total 25.000,00 Ação: Construção das Unidades de Atendimento de Proteção Social Especial Unid. Executora-.FEAS
-
-Quantidade 4
-
-Fonte: Convênio - União
-
-Despesa de Capital 0,00 Subtotal 0,00 Demais Fontes 10.000,00 Total 10.000,00
-
-Despesa de Capitei 350.000.00 Subtotal 350.000,00
-
-Total 350.000,00 Ação: Gestão do Programa de Prote cão Social Especial Unid. Executora:FEAS
-
-Quantidade 637
-
-Fonte: Convênio - União
-
-Despesa Corrente : 0,00 Despesa de Capital : 0,00 Subtotal : 0,00 Demais Fontes : 10.000,00 Total 10.000,00
-
-Despesa Corrente 127.000.00 Despesa de Capitei 0.00 Subtotal 127.000,00
-
-Total 127.000,00 Ação: Implantação de Conselhos Municipais dos Direitos da Criança e do Adolescente e Conselhos Tutelares Unid. Executora: FEAC
-
-Quantidade 2
-
-Despesa Corrente 277.000,00 Despesa de Capital 15.000,00 Subtotal 292.000.00
-
-Total 292.00C Ação: Implementação de Medidas Sódo-Educativ^s ara Adolescente Autor de Ato Infracíonário Unid. Executora:FEAS Metas Fisicas 2007/ Quantidade
-
-Despesa Corrente : 106.200.00 Despesa de Capitei : 0.00 Subtotal 106.200.00 Demais Fontes : 0,00 Total 106.200,00 Ação: Proteção Social Especial Comunitária Unid. Executora:FEAS
-
-Quantidade 994
-
-Fonte: Convênio - União
-
-Despesa de Capitei 0.00 Subtotal 0.00
-
-Total 0,00
-
-Despesa Corrente 312.000.00 Despesa de Capital 0.00 Subtotal 312.000.00
-
-Total 312.000,00 Ação: Reforma das Unidades de Ate ndimento de Prote Unid. Executora.FEAS
-
-Quantidade 6
-
-Fonte: Convênio - União
-
-'"Despesa Corrente 0,00 Despesa de Capitei 0,00 Subtotal : 0,00 Demais Fontes 10.000.00 Total 10.000,00
-
-Despesa Corrente 65.047,00 Despesa de Capitei : 0.00 Subtotal : 65.047,00 Demais Fontes : 0.00 Total 65.047,00
+Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente : 106.200.00 Despesa de Capitei : 0.00 Subtotal 106.200.00 Demais Fontes : 0,00 Total 106.200,00 Ação: Proteção Social Especial Comunitária Unid. Executora:FEAS Metas Fisicas 2007 Quantidade 994 Dados Financeiros Fonte: Convênio - União Natureza da Despesa 2007 Despesa Corrente 0,00 Despesa de Capitei 0.00 Subtotal 0.00 Demais Fontes 0,00 Total 0,00 Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 312.000.00 Despesa de Capital 0.00 Subtotal 312.000.00 Demais Fontes 0,00 Total 312.000,00 Ação: Reforma das Unidades de Ate ndimento de Prote Unid. Executora.FEAS Metas Físicas 2007 Quantidade 6 Dados Financeiros Fonte: Convênio - União Natureza da Despesa 2007 '"Despesa Corrente 0,00 Despesa de Capitei 0,00 Subtotal : 0,00 Demais Fontes 10.000.00 Total 10.000,00 Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 65.047,00 Despesa de Capitei : 0.00 Subtotal : 65.047,00 Demais Fontes : 0.00 Total 65.047,00
 
 Programa. 70 - Segurança Alimentar
 
-Ação: Gestão do Programa Segurança Alimentar Unid. Executora:SETRABES
+Ação: Gestão do Programa Segurança Alimentar Unid. Executora:SETRABES Metas Físicas 2007 Quantidade 918.344 Dados Financeiros Fonte: Tesouro Natureza da Despesa Despesa Corrente Despesa de Capital Subtotal Demais Fontes Total Ação: Restaurante Popular
 
-Quantidade 918.344
-
-Natureza da Despesa Despesa Corrente Despesa de Capital Subtotal Demais Fontes Total Ação: Restaurante Popular
-
-Unid. Executora:SETRABES
-
-Quantidade 660.000
-
-Despesa Corrente : 1.848.000,00 Despesa de Capital 0,00 Subtotal 1.848.000,00
-
-Total 1.848.000,00 Ação: Vale Alimentação e Transferência de Renda Unid. Executora-.SETRABES
-
-Quantidade 258.344
-
-Despesa Corrente : 29.825.714,00 Despesa de Capitei : 0,00 Subtotal 29.825.714.00
-
-Total . 29.825.714,00
+Unid. Executora:SETRABES Metas Físicas 2007 Quantidade 660.000 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente : 1.848.000,00 Despesa de Capital 0,00 Subtotal 1.848.000,00 Demais Fontes 0.00 Total 1.848.000,00 Ação: Vale Alimentação e Transferência de Renda Unid. Executora-.SETRABES Metas Fisicas 2007 Quantidade 258.344 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente : 29.825.714,00 Despesa de Capitei : 0,00 Subtotal 29.825.714.00 Demais Fontes 0,00 Total . 29.825.714,00
 
 Programa.: 83 - Proteção Social Básica
 
-Ação: Apoio Financeiro para Ações Sociais Descentralizadas da Assistência Social Básica Unid. Executora:FEAS
-
-Quantidade 15
-
-Despesa Corrente 159.106,00 Despesa de Capitei 70.000,00 Subtotal 229.106.00
-
-Total 229.106,00 Ação: Gestão do Programa de Prote ção Social Básica Unid. Executora:FEAS
-
-Quantidade 1
-
-Despesa Corrente 98.000,00 Despesa de Capital : 0,00 Subtotal : 98.000,00 Demais Fontes : 0,00 Total 98.000,00
+Ação: Apoio Financeiro para Ações Sociais Descentralizadas da Assistência Social Básica Unid. Executora:FEAS Metas Fisicas 2007 Quantidade 15 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 159.106,00 Despesa de Capitei 70.000,00 Subtotal 229.106.00 Demais Fontes 0.00 Total 229.106,00 Ação: Gestão do Programa de Prote ção Social Básica Unid. Executora:FEAS Metas Físicas 2007 Quantidade 1 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 98.000,00 Despesa de Capital : 0,00 Subtotal : 98.000,00 Demais Fontes : 0,00 Total 98.000,00
 
 Programa.: 85 - Estratégia tnslitucional Ifttegradj
 
-Ação: Desenvolvimento Social Unid. Executora:SETRABES Metas Fisicas Í07 Quantidade 16
+Ação: Desenvolvimento Social Unid. Executora:SETRABES Metas Fisicas Í07 Quantidade 16 Dados Financeiros Fonte: Tesouro
 
 X^-^-J-,
 
 'Amazônia: Patrimônio dos Brasileiros'
 
-Despesa Corrente 97.736.00 Despesa de Capital 0,00 Subtotal 97.736,00
+Natureza da Despesa 2007 Despesa Corrente 97.736.00 Despesa de Capital 0,00 Subtotal 97.736,00 Demais Fontes 0,00 Total 97.736,00
 
-Total 97.736,00
-
-Programa.: 93 - Gestão da Política de Assistência Social Ação: Gestão Solidária Unid. Executora:SETRABES
-
-Quantidade 87
-
-Despesa Corrente 188.600.00 Despesa de Capital 0.00 Subtotal 188.600,00
-
-Total 188.600,00 Ação: Implanteção e Implementação do Sistema Único de Assistência Social SUAS nos municípios Unid. Executora:SETRABES
-
-Quantidade 15
-
-Despesa Corrente 52.000,00 Despesa de Capitei 0,00 Subtotal 52.000,00
-
-Total 52.000,00
+Programa.: 93 - Gestão da Política de Assistência Social Ação: Gestão Solidária Unid. Executora:SETRABES Metas Físicas 2007 Quantidade 87 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 188.600.00 Despesa de Capital 0.00 Subtotal 188.600,00 Demais Fontes 0,00 Total 188.600,00 Ação: Implanteção e Implementação do Sistema Único de Assistência Social SUAS nos municípios Unid. Executora:SETRABES Metas Físicas 2007 Quantidade 15 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 52.000,00 Despesa de Capitei 0,00 Subtotal 52.000,00 Demais Fontes 0,00 Total 52.000,00
 
 Programa.: 04 - Defesa da Ordem Jurídica e dos Interesses Sociais e Individuais Indisponíveis
 
-Ação: Execução das Atividades do Fundo Especial do Ministério Público FUEMP Unid. Executora:FUEMPRR
+Ação: Execução das Atividades do Fundo Especial do Ministério Público FUEMP Unid. Executora:FUEMPRR Metas Físicas 2007 Quantidade 5 Dados Financeiros Fonte: Recursos Próprios - FUEMP Natureza da Despesa 2007 Despesa Corrente 0,00 Despesa de Capital 0,00 Subtotal 0.00 Demais Fontes 164.196.00 Total 164.196,00 Ação: Garantia dos Direitos Difusos e Coletivos Unid. Executora:MPE Metas Fisicas 2007 Quantidade 4.500^ Dados Financeiros Fonte: Tesouro Natureza da Despesa /2007 Despesa Corrente 60.0DOJOO, Despesa de Capitei 8o.opao0 Subtotal 140.000,00 Demais Fontes / koo
 
-Quantidade 5
-
-Fonte: Recursos Próprios - FUEMP
-
-Despesa de Capital 0,00 Subtotal 0.00 Demais Fontes 164.196.00 Total 164.196,00 Ação: Garantia dos Direitos Difusos e Coletivos Unid. Executora:MPE
-
-Quantidade 4.500^
-
-Natureza da Despesa /2007 Despesa Corrente 60.0DOJOO, Despesa de Capitei 8o.opao0 Subtotal 140.000,00 Demais Fontes / koo
-
-Total 140.000,00 Ação: Informatização do Sistema de Controle de Processos Unid. Executora:MPE
-
-Quantidade 30
-
-Despesa Corrente 54.730.00 Despesa de Capitei 98.514,00 Subtotal 153.244,00
-
-Total 153.244,00 Ação: Prestação de Serviços e Atendimento à Sociedade Unid. Executora:MPE
-
-Quantidade 5.000
-
-Despesa Corrente : 76.622,00 Despesa de Capitei : 0,00 Subtotal : 76.622,00 Demais Fontes : 0,00 Total 76.622,00
+Total 140.000,00 Ação: Informatização do Sistema de Controle de Processos Unid. Executora:MPE Metas Físicas 2007 Quantidade 30 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 54.730.00 Despesa de Capitei 98.514,00 Subtotal 153.244,00 Demais Fontes 0,00 Total 153.244,00 Ação: Prestação de Serviços e Atendimento à Sociedade Unid. Executora:MPE Metas Físicas 2007 Quantidade 5.000 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente : 76.622,00 Despesa de Capitei : 0,00 Subtotal : 76.622,00 Demais Fontes : 0,00 Total 76.622,00
 
 Programa.: 36 - Gestão do Sistema Penitenciário
 
-Ação: Ampliação de Unidades Prisionais Unid. Executora-.SEJUC
+Ação: Ampliação de Unidades Prisionais Unid. Executora-.SEJUC Metas Fisicas 2007 Quantidade 48 Dados Financeiros Fonte: Convênio - União Natureza da Despesa 2007 Despesa Corrente 0,00 Despesa de Capitei 0,00 Subtotal 0,00 Demais Fontes 0,00 Total 0,00 Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 0.00 Despesa de Capital 200.000,00 Subtotal 200.000,00 Demais Fontes 0,00 Total 200.000,00 Ação: Aparelhamento e Reaparelhamento de Unidades Prisionais Unid. Executora.SEJUC Metas Físicas 2007 Quantidade 1 Dados Financeiros Fonte: Convênio - União Natureza da Despesa Despesa Corrente Despesa de Capitei Subtotal Demais Fontes Total Fonte: Tesouro Natureza da Despesa l/tfàl
 
-Quantidade 48
-
-Fonte: Convênio - União
-
-Despesa de Capitei 0,00 Subtotal 0,00
-
-Total 0,00
-
-Despesa Corrente 0.00 Despesa de Capital 200.000,00 Subtotal 200.000,00
-
-Total 200.000,00 Ação: Aparelhamento e Reaparelhamento de Unidades Prisionais Unid. Executora.SEJUC
-
-Quantidade 1
-
-Fonte: Convênio - União Natureza da Despesa Despesa Corrente Despesa de Capitei Subtotal Demais Fontes Total
-
-Natureza da Despesa l/tfàl
-
-Despesa Corrente 0.00 Despesa de Capitei 250.000,00 Subtotal 250.000.00 Demais Fontes : 0.00 Total 250.000,00 Ação: Construção de Unidades Prisionais Unid. Executora:SEJUC
-
-Quantidade 100
-
-Fonte: Convênio - União
-
-Despesa Corrente 0.00 Despesa de Capital 0,00 Subtotal 0,00 Demais Fontes 50.000,00 Total 50.000,00
-
-Despesa Corrente 0.00 Despesa de Capitei 200.000.00 Subtotal 200.000.00
-
-Total 200.000,00 Ação: Manutenção do Sistema de Cijstódia Unid. Executora:SEJUC
-
-Quantidade 1.632
-
-Despesa Corrente 3.589.710.00 Despesa de Capitei 0,00 Subtotal 3.589.710,00
-
-Total 3.589.710,00 Ação: Reforma de Unidades Prisionais Unid. Executora: SEJUC
-
-Quantidade 51
-
-Fonte: Convênio - União
-
-Despesa Corrente : 0,00 Despesa de Capitei : 0,00 Subtotal : 0,00 Demais Fontes : 0,00 Total 0,00
-
-Despesa Corrente : 400.000.00 Despesa de Capitei : 0,00 Subtotal : 400.000,00 Demais Fontes : 0,00 Total 400.00048' Ação: Reintegração Social Unid. Executora:SEJUC Metas Fisicas 2007/ Quantidade
-
-\7/
-
-Natureza da Despesa /f2tt67
+Despesa Corrente 0.00 Despesa de Capitei 250.000,00 Subtotal 250.000.00 Demais Fontes : 0.00 Total 250.000,00 Ação: Construção de Unidades Prisionais Unid. Executora:SEJUC Metas Físicas 2007 Quantidade 100 Dados Financeiros Fonte: Convênio - União Natureza da Despesa 2007 Despesa Corrente 0.00 Despesa de Capital 0,00 Subtotal 0,00 Demais Fontes 50.000,00 Total 50.000,00 Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 0.00 Despesa de Capitei 200.000.00 Subtotal 200.000.00 Demais Fontes 0,00 Total 200.000,00 Ação: Manutenção do Sistema de Cijstódia Unid. Executora:SEJUC Metas Fisicas 2007 Quantidade 1.632 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 3.589.710.00 Despesa de Capitei 0,00 Subtotal 3.589.710,00 Demais Fontes 0,00 Total 3.589.710,00 Ação: Reforma de Unidades Prisionais Unid. Executora: SEJUC Metas Físicas 2007 Quantidade 51 Dados Financeiros Fonte: Convênio - União Natureza da Despesa 2007 Despesa Corrente : 0,00 Despesa de Capitei : 0,00 Subtotal : 0,00 Demais Fontes : 0,00 Total 0,00 Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente : 400.000.00 Despesa de Capitei : 0,00 Subtotal : 400.000,00 Demais Fontes : 0,00 Total 400.00048' Ação: Reintegração Social Unid. Executora:SEJUC Metas Fisicas 2007/ Quantidade Dados Financeiros \7/ Fonte: Tesouro Natureza da Despesa /f2tt67
 
 PABX: 0\*\*(95) 623-1410 - Fax: 0\*\*(95) 623-2344/623-9945
 
 'Amazônia: Patrimônio dos Brasileiros'
 
-Despesa Corrente 52.200,00 Despesa de Capitei 0,00 Subtotal 52.200,00
-
-Total 52.200,00
+Despesa Corrente 52.200,00 Despesa de Capitei 0,00 Subtotal 52.200,00 Demais Fontes 0.00 Total 52.200,00
 
 Programa.: 37 - Segurança e Defesa do Cidadão
 
-Ação: Ações Sociais da Policia Militar de Roraima Unid. Executora:PMRR
-
-Quantidade 300
-
-Despesa Corrente 140.000,00 Despesa de Capital 0,00 Subtotal 140.000.00
-
-Total 140.000,00 Ação: Assistência Jurídica Gratuita ao Cidadão Unid. Executora:DPE
-
-Quantidade 54.634
-
-Despesa Corrente 807.000,00 Despesa de Capital 250.000.00 Subtotal 1.057.000.00
-
-Total 1.057.000,00 Ação: Campanhas Educativas Unid. Executora-.DETRAN
-
-Quantidade 400
-
-Fonte: Recursos Próprios-DETRAN
-
-Despesa de Capitei 0,00 Subtotal 0.00 Demais Fontes 199.600.00 Total 199.600,00 Ação: Construção das Unidades de Polícia CivB e Técnica Unid. Executora: PCRR
-
-Quantidade 3
-
-Fonte: Convênio • União Natureza da Despesa Despesa Corrente Despesa de Capital Subtotal Demais Fontes Total
-
-Despesa de Capital 835.00 Subtotal 835,00
+Ação: Ações Sociais da Policia Militar de Roraima Unid. Executora:PMRR Metas Físicas 2007 Quantidade 300 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 140.000,00 Despesa de Capital 0,00 Subtotal 140.000.00 Demais Fontes 0.00 Total 140.000,00 Ação: Assistência Jurídica Gratuita ao Cidadão Unid. Executora:DPE Metas Físicas 2007 Quantidade 54.634 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 807.000,00 Despesa de Capital 250.000.00 Subtotal 1.057.000.00 Demais Fontes 0,00 Total 1.057.000,00 Ação: Campanhas Educativas Unid. Executora-.DETRAN Metas Fisicas 2007 Quantidade 400 Dados Financeiros Fonte: Recursos Próprios-DETRAN Natureza da Despesa 2007 Despesa Corrente 0,00 Despesa de Capitei 0,00 Subtotal 0.00 Demais Fontes 199.600.00 Total 199.600,00 Ação: Construção das Unidades de Polícia CivB e Técnica Unid. Executora: PCRR Metas Físicas 2007 Quantidade 3 Dados Financeiros Fonte: Convênio • União Natureza da Despesa Despesa Corrente Despesa de Capital Subtotal Demais Fontes Total Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 0,00 Despesa de Capital 835.00 Subtotal 835,00
 
 PABX 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945
 
@@ -2735,153 +1025,31 @@ PABX 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945
 
 'Amazônia: Patrimônio dos Brasileiros"
 
-Demais Fontes : 0,00 Total 1.085.835,00 Ação: Criminalística e Medicina Legal Unid. Executora:PCRR
+Demais Fontes : 0,00 Total 1.085.835,00 Ação: Criminalística e Medicina Legal Unid. Executora:PCRR Metas Fisicas 2007 Quantidade 10.865 Dados Financeiros Fonte: Convênio - União Natureza da Despesa 2007 Despesa Corrente : 0,00 Despesa de Capitei : 0,00 Subtotal 0,00 Demais Fontes : 207.500.00 Total 207.500,00 Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente : 234.291,00 Despesa de Capital 343.875,00 Subtotal 578.166.00 Demais Fontes 0,00 Total 578.166,00 Ação: Emissão e Renovação da Carteira Nacional de Habilitação Unid. Executora-.DETRAN Metas Fisicas 2007 Quantidade 30.000 Dados Financeiros Fonte: Recursos Próprios-DETR/\N Natureza da Despesa 2007 Despesa Corrente 0.00 Despesa de Capital 0,00 Subtotal 0.00 Demais Fontes 290.000,00 Total 290.000,00 Ação: Formulação e Implementação de Politica de Garantia dos Direitos do Cidadão Unid. Executora:SEJUC Metas Físicas 2007 Quantidade 10.000 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente : 485.000.00 Despesa de Capitei : 0.00 Subtotal : 485.000.00 Demais Fontes : 0,00 Total 485.000,00 Ação: Gestão de Projetos de Fortalecimento da Cidadania Unid. Executora:SEJUC Metas Fisicas 2007 Quantidade 10.000 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente : 25.000,00 Despesa de Capitei Subtotal Demais Fontes Total Ação: Gestão Estadual da Politica Antidroga Unid. Executora:SEJUC ai Metas Fisicas //r007 Quantidade /lòfooo
 
-Quantidade 10.865
-
-Fonte: Convênio - União
-
-Despesa Corrente : 0,00 Despesa de Capitei : 0,00 Subtotal 0,00 Demais Fontes : 207.500.00 Total 207.500,00
-
-Despesa Corrente : 234.291,00 Despesa de Capital 343.875,00 Subtotal 578.166.00
-
-Total 578.166,00 Ação: Emissão e Renovação da Carteira Nacional de Habilitação Unid. Executora-.DETRAN
-
-Quantidade 30.000
-
-Fonte: Recursos Próprios-DETR/\N
-
-Despesa Corrente 0.00 Despesa de Capital 0,00 Subtotal 0.00 Demais Fontes 290.000,00 Total 290.000,00 Ação: Formulação e Implementação de Politica de Garantia dos Direitos do Cidadão Unid. Executora:SEJUC
-
-Quantidade 10.000
-
-Despesa Corrente : 485.000.00 Despesa de Capitei : 0.00 Subtotal : 485.000.00 Demais Fontes : 0,00 Total 485.000,00 Ação: Gestão de Projetos de Fortalecimento da Cidadania Unid. Executora:SEJUC
-
-Quantidade 10.000
-
-Despesa Corrente : 25.000,00 Despesa de Capitei Subtotal Demais Fontes Total Ação: Gestão Estadual da Politica Antidroga Unid. Executora:SEJUC ai Metas Fisicas //r007 Quantidade /lòfooo
-
-Despesa Corrente : 25.000,00 Despesa de Capital : 0,00 Subtotal 25.000,00 Demais Fontes : 0,00 Total 25.000,00 Ação: Identificação Civfl Unid. Executora: PCRR
-
-Quantidade 50.424
-
-Fonte: Convênio - União
-
-Despesa de Capitei : 0.00 Subtotal 0.00 Demais Fontes 182.643,00 Total 182.643,00
-
-Despesa Corrente 690.000.00 Despesa de Capital 205.903,00 Subtotal 895.903,00
-
-Total 895.903,00 Ação: Implantação de Quartéis de P<Dlícia Unid. Executora-.PMRR
-
-Quantidade 3
-
-Despesa Corrente : 690.000,00 Despesa de Capital 1.400.000.00 Subtotal 2.090.000,00
-
-Total 2.090.000,00 Ação: Implantação do Sistema de Iriformações Unid. Executora:PMRR
-
-Quantidade 3
-
-Despesa Corrente : 40.000,00 Despesa de Capitei : 100.000,00 Subtotal : 140.000,00 Demais Fontes : 0,00 Total 140.000,00 Ação: Licenciamento de Veículos Unid. Executora:DETRAN
-
-Quantidade 54.000
-
-Fonte: Recursos Próprios-DETRi\*N / Natureza da Despesa 2W Despesa Corrente Despesa de Capital ' Jpo Subtotal : /&00 Demais Fontes 596.00000
+Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente : 25.000,00 Despesa de Capital : 0,00 Subtotal 25.000,00 Demais Fontes : 0,00 Total 25.000,00 Ação: Identificação Civfl Unid. Executora: PCRR Metas Físicas 2007 Quantidade 50.424 Dados Financeiros Fonte: Convênio - União Natureza da Despesa 2007 Despesa Corrente 0,00 Despesa de Capitei : 0.00 Subtotal 0.00 Demais Fontes 182.643,00 Total 182.643,00 Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 690.000.00 Despesa de Capital 205.903,00 Subtotal 895.903,00 Demais Fontes 0.00 Total 895.903,00 Ação: Implantação de Quartéis de P<Dlícia Unid. Executora-.PMRR Metas Fisicas 2007 Quantidade 3 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente : 690.000,00 Despesa de Capital 1.400.000.00 Subtotal 2.090.000,00 Demais Fontes 0,00 Total 2.090.000,00 Ação: Implantação do Sistema de Iriformações Unid. Executora:PMRR Metas Físicas 2007 Quantidade 3 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente : 40.000,00 Despesa de Capitei : 100.000,00 Subtotal : 140.000,00 Demais Fontes : 0,00 Total 140.000,00 Ação: Licenciamento de Veículos Unid. Executora:DETRAN Metas Fisicas 2007 Quantidade 54.000 Dados Financeiros Fonte: Recursos Próprios-DETRi\*N / Natureza da Despesa 2W Despesa Corrente Despesa de Capital ' Jpo Subtotal : /&00 Demais Fontes 596.00000
 
 x.,^..
 
-Total 596.000,00 Ação: Policiamento Civil Unid. Executora-.PCRR
-
-Quantidade 13.643
-
-Fonte: Convênio - União
-
-Despesa de Capital 0.00 Subtotal 0,00 Demais Fontes 1.259.362.00 Total 1.259.362,00
-
-Despesa Corrente 3.222.254,00 Despesa de Capitei 1.840.000.00 Subtotal 5.062.254,00
-
-Total 5.062.254,00 Ação: Policiamento Preventivo Unid. Executora:PMRR
-
-Quantidade 23.900
-
-Despesa Corrente 2.365.000,00 Despesa de Capitei 1.245.000,00 Subtotal 3.610.000.00
-
-Total 3.610.000,00 Ação: Prevenção e Combate a Sinislíros Unid. Executora:CBMRR
-
-Quantidade 13.000
-
-Despesa Corrente 461.000.00 Despesa de Capital 596.333,00 Subtotal 1.057.333.00
-
-Total 1.057.333,00 Ação: Promoção da Cidadania Unid. Executora:OGERR
-
-Quantidade 2.000
-
-Despesa Corrente : 60.500.00, Despesa de Capital : 11.509,00 Subtotal : 72.009,(p Demais Fontes : Q/Qp Total 72.009,0»
+Total 596.000,00 Ação: Policiamento Civil Unid. Executora-.PCRR Metas Físicas 2007 Quantidade 13.643 Dados Financeiros Fonte: Convênio - União Natureza da Despesa 2007 Despesa Corrente 0,00 Despesa de Capital 0.00 Subtotal 0,00 Demais Fontes 1.259.362.00 Total 1.259.362,00 Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 3.222.254,00 Despesa de Capitei 1.840.000.00 Subtotal 5.062.254,00 Demais Fontes 0,00 Total 5.062.254,00 Ação: Policiamento Preventivo Unid. Executora:PMRR Metas Fisicas 2007 Quantidade 23.900 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 2.365.000,00 Despesa de Capitei 1.245.000,00 Subtotal 3.610.000.00 Demais Fontes 0.00 Total 3.610.000,00 Ação: Prevenção e Combate a Sinislíros Unid. Executora:CBMRR Metas Fisicas 2007 Quantidade 13.000 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 461.000.00 Despesa de Capital 596.333,00 Subtotal 1.057.333.00 Demais Fontes 0.00 Total 1.057.333,00 Ação: Promoção da Cidadania Unid. Executora:OGERR Metas Fisicas 2007 Quantidade 2.000 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente : 60.500.00, Despesa de Capital : 11.509,00 Subtotal : 72.009,(p Demais Fontes : Q/Qp Total 72.009,0»
 
 Praça do Centro Cívico s/h° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 623-1410 • Fax: 0"(95) 623-2344/623-9945
 
 À----^1
 
-Ação: Reforma de Unidades da Polícia Civil Unid. Executora:PCRR
-
-Quantidade 6
-
-Fonte: Convênio - União
-
-Despesa de Capital 0,00 Subtotal 0.00 Demais Fontes 6.465.00 Total 6.465,00
-
-Despesa Corrente 330.000.00 Despesa de Capitei 0,00 Subtotal 330.000.00
-
-Total 330.000,00
+Ação: Reforma de Unidades da Polícia Civil Unid. Executora:PCRR Metas Físicas 2007 Quantidade 6 Dados Financeiros Fonte: Convênio - União Natureza da Despesa 2007 Despesa Corrente 0,00 Despesa de Capital 0,00 Subtotal 0.00 Demais Fontes 6.465.00 Total 6.465,00 Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 330.000.00 Despesa de Capitei 0,00 Subtotal 330.000.00 Demais Fontes 0.00 Total 330.000,00
 
 Programa.: 62 - Proteção e Segurança ao Consumidor
 
-Ação: Defesa dos interesses do Consumidor Unid. Executora:SEJUC
+Ação: Defesa dos interesses do Consumidor Unid. Executora:SEJUC Metas Físicas 2007 Quantidade 9.443 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 25.000,00 Despesa de Capital 0,00 Subtotal 25.000.00 Demais Fontes 0,00 Total 25.000,00 Ação: Fiscalização da Qualidade e P rodutos Pré-Medidos Unid. Executora:IPEM Metas Físicas 2007 Quantidade 5.571 Dados Financeiros Fonte: Convênio - União Natureza da Despesa 2007 Despesa Corrente 0,00 Despesa de Capital 0,00 Subtotal 0.00 Demais Fontes 19.000,00 Total 19.000,00 Fonte: Tesouro Natureza da Despesa 2007 A Despesa Corrente 55.000.00// Despesa de Capitei o.oé/' Subtotal 55.000JM Demais Fontes QfàQ Total 55.000,00
 
-Quantidade 9.443
+Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 400.000,00 Despesa de Capitei 155.000,00 Subtotal 555.000,00 Demais Fontes 0,00 Total 555.000,00
 
-Despesa Corrente 25.000,00 Despesa de Capital 0,00 Subtotal 25.000.00
+Ação: Promoção da Identidade Étnica e Patrimônio Sócio-Cuttural dos Povos Indígenas Unid. Executora:SEI Metas Físicas 2007 Quantidade 32 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 31.000,00 Despesa de Capitei 8.000,00 Subtotal 39.000,00 Demais Fontes 0,00 Total 39.000,00
 
-Total 25.000,00 Ação: Fiscalização da Qualidade e P rodutos Pré-Medidos Unid. Executora:IPEM
+Programa.: 14 - Promoção do Desenvolvimento Municipal Ação: Cooperação Técnica aos Municípios Unid. Executora:SEAM Metas Físicas 2007 Quantidade 15 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 61.600,00 Despesa de Capitei : 17.500.00 Subtotal 79.100.00 Demais Fontes : 0.00 Total 79.100,00 Ação: Fomento as Ações de Desenvolvimento Municipal Unid. Executora:SEAM Metas Físicas 2007 Quantidade 15 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 491.087.00 Despesa de Capital 0,00 Subtotal 491.087.00 Demais Fontes 0,00 Total 491.087,00 Ação: Formulação e Implementação de Projetos de Indução ao Desenvolvimento Local e Sustentável e de Fortalecimento a Cidadania Unid. Executora:SEAM Metas Físicas 2007^) Quantidade /15 J Dados Financeiros / / Fonte: Tesouro f / Natureza da Despesa [ 2007 Despesa Corrente : 73.000,00 Despesa de Capital \0JZK)0,00 Subtotal 8/000,00 Demais Fontes A, 0.00 Total /g&OOO.OO
 
-Quantidade 5.571
-
-Fonte: Convênio - União
-
-Despesa de Capital 0,00 Subtotal 0.00 Demais Fontes 19.000,00 Total 19.000,00
-
-Natureza da Despesa 2007 A Despesa Corrente 55.000.00// Despesa de Capitei o.oé/' Subtotal 55.000JM Demais Fontes QfàQ Total 55.000,00
-
-Despesa Corrente 400.000,00 Despesa de Capitei 155.000,00 Subtotal 555.000,00
-
-Total 555.000,00
-
-Ação: Promoção da Identidade Étnica e Patrimônio Sócio-Cuttural dos Povos Indígenas Unid. Executora:SEI
-
-Quantidade 32
-
-Despesa Corrente 31.000,00 Despesa de Capitei 8.000,00 Subtotal 39.000,00
-
-Total 39.000,00
-
-Programa.: 14 - Promoção do Desenvolvimento Municipal Ação: Cooperação Técnica aos Municípios Unid. Executora:SEAM
-
-Quantidade 15
-
-Despesa Corrente 61.600,00 Despesa de Capitei : 17.500.00 Subtotal 79.100.00 Demais Fontes : 0.00 Total 79.100,00 Ação: Fomento as Ações de Desenvolvimento Municipal Unid. Executora:SEAM
-
-Quantidade 15
-
-Despesa Corrente 491.087.00 Despesa de Capital 0,00 Subtotal 491.087.00
-
-Total 491.087,00 Ação: Formulação e Implementação de Projetos de Indução ao Desenvolvimento Local e Sustentável e de Fortalecimento a Cidadania Unid. Executora:SEAM Metas Físicas 2007^) Quantidade /15 J Dados Financeiros / / Fonte: Tesouro f / Natureza da Despesa [ 2007 Despesa Corrente : 73.000,00 Despesa de Capital \0JZK)0,00 Subtotal 8/000,00 Demais Fontes A, 0.00 Total /g&OOO.OO
-
-"Amazônia: Patrimônio dos Brasileiros" Ação: Formulação eImplementação do Sistema de Informações Munteipais eMonitoramento das Ações Municipais e dos Investimentos Estaduais nos Municípios Unid. Executora:SEAM
-
-Quantidade 27
-
-Despesa Corrente 86.500,00 Despesa de Capital 4.500,00 Subtotal 91.000,00
-
-Total 91.000,00
+"Amazônia: Patrimônio dos Brasileiros" Ação: Formulação eImplementação do Sistema de Informações Munteipais eMonitoramento das Ações Municipais e dos Investimentos Estaduais nos Municípios Unid. Executora:SEAM Metas Fisicas 2007 Quantidade 27 Dados Financeiros Fonte: Tesouro Natureza da Despesa 2007 Despesa Corrente 86.500,00 Despesa de Capital 4.500,00 Subtotal 91.000,00 Demais Fontes 0.00 Total 91.000,00
 
 ## Anexo VII
 

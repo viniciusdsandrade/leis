@@ -43,7 +43,7 @@ Art. 2- È obrigatório constar dos anúncios referidos no artigo o número de v
 
 Palácio Senador Hélio Campos - RRJ28 de maio de 2003.
 
-GABINETE DO GOVERNADC Palácio SenadorHélio Campos- Praça do jfcentro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 S&; Tets.: (095) 623-1663/ 623-1979/SS33>W10 - Fax: (095) 623-2410 OOVBNODEROMIMA Mcp 28/05/03 11 =32:43
+FRANCISCO FLAMARION PORTELA Governador do Estado de Roraima GABINETE DO GOVERNADC Palácio SenadorHélio Campos- Praça do jfcentro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 S&; Tets.: (095) 623-1663/ 623-1979/SS33>W10 - Fax: (095) 623-2410 OOVBNODEROMIMA Mcp 28/05/03 11 =32:43
 
 ss
 
@@ -66,5 +66,7 @@ Art. 2- Os trâmites para apuração do fato serão idênticos aos das outras oc
 **Art. 4o** Revogam-se as disposições em contrário.
 
 Palácio Senador Hélio Campos - RR, 28 de maio de 2003.
+
+FRANCISCO FLAMARION PORTELA Governador do Estado de Roraima
 
 GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico- Centro - Boa Vista- Roraima - Brasil • CEP 69.301 -380 TeJs.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 oavBMODEBOUiMA Mcp 28/05/03 11:35:44

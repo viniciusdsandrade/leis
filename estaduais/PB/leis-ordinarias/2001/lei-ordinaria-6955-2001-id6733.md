@@ -183,7 +183,7 @@ TOTAL 1.226.748.768 100,00 1.606.767.108 100,00 31,00 1.n1.110.212 100,00 7,21 2
 
 ru
 
-Distribuição da Despesa por Órgão Consolidado R$ 1,00
+Distribuição da Despesa por Órgão Consolidado R$ 1,00 Recursos de Todas as Fontes e Transferências
 
 ' Côdigo Especificação Total Recursos do Recursos de Tesouro Outras Fontes i 1
 
@@ -247,7 +247,7 @@ Outros Encargos 886.619.635 886.619.635 30 Encargos Gerais do Estado 886.619.635
 
 Secretaria do Planejamento - Gerência de Programação Orçamentária Núcleo Central de Informática - Sistema de Elaboração Orçamentária
 
-Distribuição da Despesa por Órgão Consolidado R$ 1,00
+Distribuição da Despesa por Órgão Consolidado R$ 1,00 Recursos de Todas as Fontes e Transferências
 
 Código 1 Especificação 1 Total Recursos do i Recursos de Tesouro Outras Fontes
 
@@ -261,7 +261,7 @@ Tot~\_\_2.495.654.~2~167.336.000 l\_ 328.318.000
 
 Secretaria do Planejamento - Gerência de Programação Orçamenlária Núcleo Central de Informática - Sistema de Elaboração Orçamentária
 
-Distribuição da Despesa por Fonte de Recurso R$ 1,00
+Distribuição da Despesa por Fonte de Recurso R$ 1,00 Recursos de Todas as Fontes e Transferências
 
 Especificação Esfera Total Recursos do Recursos de Tesouro utras Fonte
 
@@ -270,6 +270,8 @@ Especificação Esfera Total Recursos do Recursos de Tesouro utras Fonte
 Secretaria do Planejamento. Gerência de Programação Orçamentária Sistema de Elaboração Orçamet"ltária - Núcleo Central de lnformilt1ca
 
 Distribuição da Despesa por Fonte de Recurso R$ 1,00
+
+Recursos de Todas as Fontes e Transferências
 
 Especificação Esfera 1 Total Recursos do Recursos de Tesouro 1 Outras Fontes
 
@@ -281,7 +283,7 @@ Seguridade 646.242.1271 487 .187 .377 159.054,750 Total: 2.495.654.ooo\_\_\_ 2, 
 
 Secretaria do Planejamento - Gerencia de Programação Orçamentária Sistema de Elaboração Orçamet'ltána - Núcleo Central de lnformát1ca
 
-Distribuição da Despesa por Função R$ 1,00
+Distribuição da Despesa por Função R$ 1,00 Recursos de Todas as Fontes e Transferências
 
 Especificação Esfera Total Recursos do Recursos de
 
@@ -298,6 +300,8 @@ Secretaria do Planejamento. Gerencia de Programação Orçamentária Sistema de 
 R
 
 Distribuição da Despesa por Sub-Função R$ 1,00
+
+Recursos de Todas as Fontes e Transferências
 
 Especificação Esfera Total Recursos do Recursos de Tesouro utras Fonte
 
@@ -362,6 +366,8 @@ Especificação Esfera Total Recursos do Recursos de Tesouro utras Fonte
 Secretaria do Planejamento. Gerência de Programação Orçamentária Sistema de Elaboração Orçamentária - Núcleo Central de Informática
 
 Distribuição da Despesa por Sub-Função R$ 1,00
+
+Recursos de Todas as Fontes e Transferências
 
 Especificação l Esfera 1 Total 1 Recursos do Recursos de ! Tesouro Outras Fontes
 
@@ -435,6 +441,8 @@ io
 
 Distribuição da Despesa por Sub-Função R$ 1,00
 
+Recursos de Todas as Fontes e Transferências
+
 Especificação f Esfera Total Recursos do Recursos de Tesouro Outras Fontes
 
 843 Serviço da Dívida Interna Fiscal 174.400.000 174.400.000
@@ -453,7 +461,7 @@ Secretaria do Planejamento. Gerência de Programação Orçamentária Sistema de
 
 il
 
-Distribuição da Despesa por Programa R$ 1,00
+Distribuição da Despesa por Programa R$ 1,00 Recursos de Todas as Fontes e Transferências
 
 Especificação Esfera Total Recursos do Recursos de Tesouro Outras Fontes
 
@@ -463,7 +471,7 @@ Secretaria do Planejamento - Gerência de Programação Orçamentária Sistema d
 
 i:.G
 
-Distribuição da Despesa por Programa R$ 1,00
+Distribuição da Despesa por Programa R$ 1,00 Recursos de Todas as Fontes e Transferências
 
 Especificação Esfera Total Recursos do Recursos de Tesouro Outras Fontes
 
@@ -475,7 +483,7 @@ Secretaria do Planeiamento - Gerência de Programação Orçamentária Sistema d
 
 i3
 
-Distribuição da Despesa por Programa R$ 1,00
+Distribuição da Despesa por Programa R$ 1,00 Recursos de Todas as Fontes e Transferências
 
 Especificação Esfera Total Recursos do Recursos de Tesouro Outras Fontes
 
@@ -489,7 +497,7 @@ Secretaria do Plane1amento - Gerência de Programação Orçamenténa Sistema de
 
 l~
 
-Distribuição da Despesa por Programa R$ 1,00
+Distribuição da Despesa por Programa R$ 1,00 Recursos de Todas as Fontes e Transferências
 
 Especificação Esfera Total Recursos do Recursos de Tesouro Outras Fontes
 
@@ -501,7 +509,7 @@ Especificação Esfera Total Recursos do Recursos de Tesouro Outras Fontes
 
 Secretaria do Planeiamento - Gerência de Programação Orçamentária Sistema de Elaboração Orçamentária - Núcleo Central de Informática
 
-Distribuição da Despesa por Programa R$ 1,00
+Distribuição da Despesa por Programa R$ 1,00 Recursos de Todas as Fontes e Transferências
 
 Especificação Esfera Total Recursos do Recursos de Tesouro Outras Fontes
 
@@ -513,7 +521,7 @@ Especificação Esfera Total Recursos do Recursos de Tesouro Outras Fontes
 
 Secretaria do Planeiamento - Gerência de Programação Orçamentária Sistema de Elaboração Orçamentária - Núcleo Central de Informática
 
-Distribuição da Despesa por Programa R$ 1,00
+Distribuição da Despesa por Programa R$ 1,00 Recursos de Todas as Fontes e Transferências
 
 Especificação Esfera Total Recursos do Recursos de Tesouro Outras Fontes
 
@@ -526,6 +534,8 @@ Secretaria do Plane1amento - Gerência de Programação Orçamentária Sistema d
 i 't
 
 Distribuição da Despesa por Programa R$ 1,00
+
+Recursos de Todas as Fontes e Transferências
 
 Especificação Esfera Total Recursos do Recursos de Tesouro Outras Fontes
 
@@ -559,7 +569,7 @@ Especificação Esfera Total Recursos do Recursos de Tesouro Outras Fontes
 
 Secretaria do Planeiamento - Gerência de Programação Orçamentária Sistema de Elaboração Orçamentária - Núcleo Central de Informática
 
-Distribuição da Despesa por Programa R$ 1,00
+Distribuição da Despesa por Programa R$ 1,00 Recursos de Todas as Fontes e Transferências
 
 Especificação Esfera Total Recursos do Recursos de Tesouro Outras Fontes
 
@@ -581,7 +591,7 @@ Secretaria do Planejamento - Gerência de Programação Orçamentária Sistema d
 
 i9
 
-Distribuição da Despesa por Programa R$ 1,00
+Distribuição da Despesa por Programa R$ 1,00 Recursos de Todas as Fontes e Transferências
 
 Especificação Esfera Total Recursos do Recursos de Tesouro Outras Fontes
 
@@ -613,7 +623,7 @@ Secretaria do Planejamento - Gerência de Programação Orçamentária Sistema d
 
 2.0
 
-Distribuição da Despesa por Programa R$ 1,00
+Distribuição da Despesa por Programa R$ 1,00 Recursos de Todas as Fontes e Transferências
 
 Especificação Esfera Total Recursos do Recursos de Tesouro Outras Fontes
 
@@ -1063,6 +1073,8 @@ Códiqo Esoecificacão Desdobramento Fonte Cat. Econ. 1600.05.99 /OUTROS SERVICO
 
 Programa de Trabalho R$ 1,00
 
+Recursos de Todas as Fontes e Transferências
+
 01.000 Assembléia Legislativa 01.101 Assembléia Legislativa Especificação Esf. Fonte Total Pessoal e Juros e Outras lnvestimentos-~rsões Amortização Outras Encargos ! Encargos da Despesas j Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 IEI Legislativa 42.840.974 ' 29.526.237 11.494.737 1.820.000' l!I Ação Legislativa 1.400.000 1.000.000 400.000 li!l Apoio Administrativo 1.400.000 ! 1.000.000 400.000 l!!I Promover ações de apoio governamental. 01.031.5001-2.200 Fis. 1.400.000 li 1.000.000 400.000 Divulgação das Atividades Legislativas 001 1.400.000 1.000.000 400.000 \* Implantar rádio (un) = 1 \* Implantar centro de informação e informática (un) = 1 •Implantar TV (un) = 1 l!I Administração Geral 34.886.918 29.526.237 4.360.681 1.000.000 lfl Apoio Administrativo 34.886.9181 29.526.237 4.360.681 1.000.000 IQI Promover ações de apoio governamental. 01.122.5001-1.002 Fis. ! 100.000 100.000 Aquisição de Veiculas 000 100.000 100.000'
@@ -1083,6 +1095,8 @@ i--- CD
 
 Programa de Trabalho R$ 1,00
 
+Recursos de Todas as Fontes e Transferências
+
 01.000 Assembléia Legislativa 01.101 Assembléia Legislativa 1 1
 
 Especificação Esf. Fonte Total r Pessoal e Juros e Outras Investimentos Inversões 1 Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de
@@ -1099,6 +1113,8 @@ Secretaria do Planejamento - Gerência de Programação Orçamentária Agrupamen
 
 Programa de Trabalho R$1,00
 
+Recursos de Todas as Fontes e Transferências
+
 01.000 Assembléia Legislativa 01.101 Assembléia Legislativa Especificação Esf. [ Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras 1 Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Divida Correntes Capijaf L ---- 1 28.846.0000-7.003 Fis. 1.200.000 1.200.000 ' I
 
 Despesas de Exercícios Anteriores \_\_\_J\_ 000 1.200.000 \_\_\_\_\_ j L2~00J\_\_\_\_\_\_\_ '
@@ -1108,6 +1124,8 @@ To TAL 57.011.974 42497.i:l?T -- 1269473~Lli2oooo Fiscal 44.040.974 29.526.237 !
 Secretaria do Planejamento - Gerência de Programação Orçamentária Agrupamentos I!'.) Função 1!!J Programa Núcleo Central de lnfomiática - Sistema de Elaboraçêo Orçamentária 00 SubFunção IQI Objetivo do Program; g
 
 Programa de Trabalho R$1,00
+
+Recursos de Todas as Fontes e Transferências
 
 02.000 Tribunal de Contas 02.101 Tribunal de Contas Especificação Esf. Fonte 1 Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Caprtal
 
@@ -1126,6 +1144,8 @@ lfl Apoio ao Gestor Público 470.000 1 120.000 250.000: 100.000: l!il Treinar ag
 Fiscalização e Controle Externo 000 15.831.427 14.701.427 1.130.000 •Julgar processos (un) = 8.500 00 Administração Geral 154.469 ' 154.469 lfl Apoio Administrativo 154.469 154.469 Seaetaria do Planejamento - Gerência de P~açlo Orçamentãria Agrupamentos [EJ Função (fJ Programa Núcleo Central de lnformética - Sistema de Elaboraçlo Orçamentária 00 SubFunção l!il Objetivo do Program; U1 r-
 
 Programa de Trabalho R$1,00
+
+Recursos de Todas as Fontes e Transferências
 
 02.000 Tribunal de Contas 02.101 Tribunal de Contas Especificação 1 Esf. Fonte Total Pessoal e Juros e i Outras Investimentos Inversões Amortização Outras Encargos Encargos da 1 Despesas Financeiras da Divida Despesas de Sociais Divida Correntes Capital
 
@@ -1146,6 +1166,8 @@ TOTAL 23.494.996 20.054.996 Fiscal 18.598.396 15.158.396 Sequridade 4.896.600 4.
 Seaetaria do Planejamento - Gerência de Programação OrçmnenbWia Agrupamentos 1f.1 Função ~ Programa Núcleo Central de Informática - Sistema de Elaboração Orçana 1tá ia l!I SubFunção l!il Objetivo do Program; l'l (\J
 
 Programa de Trabalho R$ 1,00
+
+Recursos de Todas as Fontes e Transferências
 
 05.000 Justiça Comum 05.101 Justiça Comum Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de Sociais Divida Correntes Capital
 
@@ -1171,6 +1193,8 @@ Seaetaria do Planejamento • Gerência de Programação Otça11E111diia Agrupam
 
 Programa de Trabalho R$1,00
 
+Recursos de Todas as Fontes e Transferências
+
 05.000 Justiça Comum 05.101 Justiça Comum Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos 1 Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Divida Correntes i Capttal 1 1
 
 02.061.5130-1.418 Fis. +
@@ -1195,6 +1219,8 @@ Seaetaia do Planejamento • Gerência de Progranaçlo Orçamenléria Agrupament
 
 Programa de Trabalho R$1,00
 
+Recursos de Todas as Fontes e Transferências
+
 05.000 Justiça Comum 05.101 Justiça Comum Especificação 1 Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 lfl Apoio Administrativo 2.770.000 400.000 1.750.000 620.000 IQI Promover ações de apoio governamental. 02.122.5001-1.002 Fis. 620.000 620.000 Aquisição de Veículos \*Adquirir veículos (un) = 7 ººº 620.000. 620.000
@@ -1213,6 +1239,8 @@ Seaetaria do PmejamertQ - Gerência de ProgranaçloO.ça1•11éiia Agrupamentos
 
 Programa de Trabalho R$1,00
 
+Recursos de Todas as Fontes e Transferências
+
 05.000 Justiça Comum 05.101 Justiça Comum Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 l!I Administração Geral 600.000 600.000 lfl Apoio Administrativo 600.000 600.000 Ili! Promover ações de apoio governamental. 04.122.5001-2.142 Fis. 600.000 600.000 Formação do Patrimônio do Servidor Público 000 600.000 600.000 lEl Previdência Social 29.841.700 ; 29.841.700 l!I Previdência do Regime Estatutário 29.841.700 29.841.700 09.272.0000-7.002 Seg. 29.841.700 29.841.700 Encargos com Inativos e Pensionistas 000 26.383.300 ' 26.383.300 j
@@ -1226,6 +1254,8 @@ Secretaria do PIMejamento - Gerência de~ Orçamerüria Agrupamentos [EJ Funçã
 00 SubFunção liil Objetivo do Program; ll C'.
 
 Programa de Trabalho R$1,00
+
+Recursos de Todas as Fontes e Transferências
 
 05.000 Justiça Comum 05.102 Encargos Judiciários Especificação Esf. ! Fonte Total Pessoal e Juros e --1 Outras Investimentos Inversões Amortização Outras Encargos Encargos da 1 Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
@@ -1246,6 +1276,8 @@ Secretaria do Plalejamento - Gerência de Pmgramação Orçanent\*ia Agrupamento
 C-i
 
 Programa de Trabalho R$ 1,00
+
+Recursos de Todas as Fontes e Transferências
 
 05.000 Justiça Comum 05.901 Fundo Especial do Poder Judiciário 1 -Fonte Total Pessoal e Investimentos Inversões Outras Especificação Esf. Juros e Outras 1 Amortização Encargos Encargos da Despesas Financeiras da Divida Despesas de Sociais Dívida Correntes Caprtal
 
@@ -1275,6 +1307,8 @@ Prcvamação Oiça1181 llá ia Agrupamentos !E Função [f] ·og NUcleo Central 
 
 Programa de Trabalho R$1,00
 
+Recursos de Todas as Fontes e Transferências
+
 05.000 Justiça Comum 05.901 Fundo Especial do Poder Judiciário Especificação Esf. Fonte Total Pessoal e Juros e ! Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capnal
 
 02.061.5130-1.418 Fis. 400.000 ' 400.000
@@ -1299,6 +1333,8 @@ lil SubFunção liil Objetivo do Programo (' ( Cl
 
 Programa de Trabalho R$ 1,00
 
+Recursos de Todas as Fontes e Transferências
+
 05.000 Justiça Comum 05.901 Fundo Especial do Poder Judiciário Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões 1 Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais 1 Dívida Correntes Capital
 
 lêl Apoio Administrativo 530.000 : 550001 125.000 1 350.000 Ili! Promover ações de apoio governamental. 02.126.5001-2.023 Fis. 530.000 i 55.000 1 125.0001 350.000. Serviços de Processamento de Dados e 070 530.000 i 55.0001 125.000 350.000 J~~?&M\i'irar comarcas (un) = 7 i \_\_l 1- . ;-;;;;;:;i-- TOTAL Fiscal 3.475.000 L \_ 3~75.000 305.000 305.000 •=-r. 845.000 845.000 2.225.0001 2.225.000 100.~ 1 100.~
@@ -1306,6 +1342,8 @@ lêl Apoio Administrativo 530.000 : 550001 125.000 1 350.000 Ili! Promover açõ
 Seaetaria do Planejamento - Gerência de Programação Orçamentkia Agrupamentos r;i Função 1êJ Programa NUcleo Central de Informática - Sistema de Elaboração Orçamentkia lil SubF unção l!il Objetivo do Program• 7) D
 
 Programa de Trabalho R$1,00
+
+Recursos de Todas as Fontes e Transferências
 
 08.000 Gabinete do Vice-Governador 08.101 Gabinete do Vice-Governador Especificação Esf Fonte Total Pessoal e Juros e 1 Outras Investimentos 1 Inversões Amortização Outras Encargos Encargos da 1 Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capttal
 
@@ -1337,6 +1375,8 @@ Seaetaria do Planejanento - Gerência de Pn:vwnaçlo 0rçama llãi ia Agrupament
 
 Programa de Trabalho R$ 1,00
 
+Recursos de Todas as Fontes e Transferências
+
 TOTAL 360-ººº 125.000 . 30.000 30.000 320.000 i 85.000 10.000 10.000 Fiscal 1
 
 SeQuridade 235.000 235.0001
@@ -1344,6 +1384,8 @@ SeQuridade 235.000 235.0001
 Seaetaia do Planejamento - Gerência de Prognmação Orçamertáia Agrupamentos ~ Função ~ Programa NUcleo Central de Informática - Sistema de Elaboração O.ça11e11táia lil SubFunção IQI Objetivo do Programo 6' N
 
 Programa de Trabalho R$ 1,00
+
+Recursos de Todas as Fontes e Transferências
 
 09.000 Gabinete Civil 09.101 Gabinete Civil Especificação Est. Fonte i ----- -T~t;i Pessoal e Juros e Outras Investimentos ' Inversões
 
@@ -1373,6 +1415,8 @@ Programaçlo 0rÇ&ll6i ... ia Agrupamentos l!!l 1çã li!l •g NUcleo Central d
 
 Programa de Trabalho R$ 1,00
 
+Recursos de Todas as Fontes e Transferências
+
 09.000 Gabinete Civil 09.101 Gabinete Civil Especificação Esf. Fonte 1 Total 1 Pessoal e Juros e Outras Investimentos Inversões Amortização Outras ' Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capttal
 
 08.244.5021-2.413 Seg. 1.785.000 1.785.000 Assistência Social Geral ! 000 j 1.785.000 1 1.785.000
@@ -1401,6 +1445,8 @@ Secretaria do Planejamento - Gerência de Pf'O!P'8l'l\aÇI O.ça1•1táia Agrup
 
 Programa de Trabalho R$ 1,00
 
+Recursos de Todas as Fontes e Transferências
+
 10.000 Gabinete Militar 10.101 Gabinete Militar Especificação Esf. 1 Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização 1 Outras Encargos Encargos da Despesas Financeiras 1 da Dívida ! Despesas de Sociais Dívida Correntes Capital
 
 IEI Administração 900.000 200.0001 660.000 40.000 l!I Administração Geral 900.000 200.000' 660.000 40.000 i lfl Apoio Administrativo 900.000 200.0001 660.000 40.000 liil Promover ações de apoio governamental. 04.122.5001-2.011 Fis. 320.000 200.000 110.000 10.000' Assessoramento Militar 000 210.000 200.000 10.000'1 1 001 110.000 110.0001 04.122.5001-2.133 Fis. 210.000 210.000 1
@@ -1414,6 +1460,8 @@ Reparos e Conservação de Veículos 000 210.000 210.000
 Secretaria do Planejamento - Gerência de Programação Orç;mentária Agrupamentos l!!I Função l!!I Programa Nücleo Central de Informática • Sistema de Elaboração Orçamenária l!l SubFunção l!il Objetivo do Program: (j) G[
 
 Programa de Trabalho R$1,00
+
+Recursos de Todas as Fontes e Transferências
 
 11.000 Secretaria de Controle da Despesa Pública 11.101 Secretaria de Controle da Despesa Pública Especificação ; Esf. i Fonte Total Pessoal e Juros e Outras Investimentos ! Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Divida Correntes Capijal
 
@@ -1437,6 +1485,8 @@ lil Tecnologia da Informação 43.000 23.000 20.000 lfl Apoio Administrativo 43.
 
 Programa de Trabalho R$1,00
 
+Recursos de Todas as Fontes e Transferências
+
 11.000 Secretaria de Controle da Despesa Pública 11.101 Secretaria de Controle da Despesa Pública 1 Pessoal e
 
 Inversões i Amortização Outras Especificação 1 Esf. 1 Fonte Total Juros e Outras 1 Investimentos Encargos Encargos da Despesas Financeiras 1 da Dívida Despesas de Sociais Dívida Correntes Caprtal 1 1
@@ -1459,6 +1509,8 @@ Seaetaria do Pla'lejameoto - Gerência de Pn;vamaçlo Orçanentária Agrupamento
 
 Programa de Trabalho R$1,00
 
+Recursos de Todas as Fontes e Transferências
+
 12.000 Secretaria Extraordinária de Articulação Governamental 12.101 Gabinete do Secretário Especificação Esf. Fonte 1 Total Pessoal e 1 Juros e Outras Investimentos ; Inversões 1 Amortização Outras 1 Encargos Encargos da Despesas Financeiras da Dívida Despesas de ! Sociais 1 Dívida Correntes Capital
 
 IEI Administração ,--- ---1- 270.000 1 20.000 - - 234.000 i 16.000 l!I Administração Geral 1 248.000 : 20.000 217.000 ' 11.000 ll!l Apoio Administrativo 248.0001 20.000 217.0001 11.000 IQl Promover ações de apoio governamental. 04.122.5001-2.133 Fis. 16.000 1 16.000 Reparos e Conservação de Veículos 000 16.000 . 16.000
@@ -1474,6 +1526,8 @@ Seaetaria do Planejamento • Gerência de Progranação Orçmnentãria Agrupame
 Ili SubFunção 1§1 Objetivo do Programo ,., CD
 
 Programa de Trabalho R$ 1,00
+
+Recursos de Todas as Fontes e Transferências
 
 13.000 Procuradoria Geral do Estado 13.101 Procuradoria Geral do Estado Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de Sociais Divida Correntes Capital
 
@@ -1495,6 +1549,8 @@ Seaetaria do Planejamento - Gerência de Pnvarnação Orçanentária Agrupamento
 
 Programa de Trabalho R$ 1,00
 
+Recursos de Todas as Fontes e Transferências
+
 13.000 Procuradoria Geral do Estado 13.101 Procuradoria Geral do Estado Especificação ! Esf. 1 Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras ! Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Divida Correntes Capnal
 
 02.128.5001-2.030 Fis. 25.000 1 1 15.000 10.000 Capacitação de Recursos Humanos 000 25.000 1 15.000 10.000 \*Treinamentos (pessoa)= 100 i IEI Encargos Especiais 228.000 i 228.000 l!J Outros Encargos Especiais 228.000 ' ; 228.000 28.846.0000-7.001 Fis. j 228.000 i 1 228.000 j' Execução de Sentenças Judiciárias 1 000 228.000 i ; 1 228.000 \*Precatórios (un) = 34 \_l\_ .~ ==::=====~ T ºTAL ~:ollllT ·- 325.ooo 1 -,- u .499 ooo 38 ºº~
@@ -1506,6 +1562,8 @@ Seaetaria do Planeiamento - Gerência de Programação Orçanerüria Agrupamento
 o
 
 Programa de Trabalho R$ 1,00
+
+Recursos de Todas as Fontes e Transferências
 
 14.000 Procuradoria Geral da Defensoria Pública 14.101 Procuradoria Geral da Defensoria Pública Especificação Esf. Fonte Total Pessoal e Juros e Outras ! Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
@@ -1529,6 +1587,8 @@ Seaetaria do Planejamento - Gerência de Programação Orçar.a llá ia Agrupame
 
 Programa de Trabalho R$ 1,00
 
+Recursos de Todas as Fontes e Transferências
+
 15.000 Polícia Militar da Paraíba 15.101 Comando Geral da Polícia Militar Especificação Esf. Fonte Total Pessoal e Juros e Outras ! Investimentos Inversões j Amortização Outras Encargos Encargos da Despesas ! Financeiras da Dívida Despesas de Sociais Dívida Correntes Caprtal
 
 IEI Segurança Pública 67.159.612 64.845.8121 2.039.300 274.500 l!l Planejamento e Orçamento 65.677.812 64.845.812 810.000 22.000 [f] Apoio Administrativo 65.677.812 64.845.812 810.000 22.000 /iil Promover ações de apoio governamental. 06.121.5001-2.098 Fis. 65.677.812 64.845.812 810.000 22.000 Supervisão e Coordenação do Serviço Militar 000 1.347.200 515.200 810.000 220001 001 64.330.612 64.330.612 l!l Administração Geral 819.500 809.000 10.5001 [f] Apoio Administrativo 819.500 809.000 10.5001 IQJ Promover ações de apoio governamental. 06.122.5001-2.089 Fis. 59.500 49.000 10.5001 Manutenção de Creches 000 59.500 49.0001 10.5001 \* Manter creches (un) = 450 • Beneficiar criancas (pessoa) = 450 i ' Fis. 1 760.000 760.000 1
@@ -1549,7 +1609,7 @@ i Secretaria do Planejamento • Gerência de Programação Orçamentária Agrup
 
 "" (\J
 
-Programa de Trabalho R$1,00
+Programa de Trabalho R$1,00 Recursos de Todas as Fontes e Transferências
 
 15.000 Policia Militar da Paraiba 15.101 Comando Geral da Polícia Militar Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos , Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes 1 Caprtal
 
@@ -1571,6 +1631,8 @@ Secretaria do Planejamento - Gerência de Prognwnaçlo OtçaNwitáiia Agrupament
 
 Programa de Trabalho R$ 1,00
 
+Recursos de Todas as Fontes e Transferências
+
 15.ooo Polícia Militar da Paraíba 15.101 Comando Geral da Policia Militar Especificação Esf. 1 Fonte Total Pessoa/e Juros e Outras Investimentos Inversões j Amortização Outras Encargos Encargos da Despesas Financeiras 1 da Divida Despesas de Sociais Dívida Correntes Capttal
 
 12.361.5001-2.349 Fis. 267.000 48.000 204.000 150001 Administração e Manutenção do Colégio da Policia 000 1 267.000 48.000 204.000 15.000
@@ -1580,6 +1642,8 @@ Programa de Trabalho R$ 1,00
 Secretaria do Planejamento - Gerência de Programação~ Agrupamentos ml Função ll!l Programa NUcleo Central de Informática - Sistema de Elaboração Orçamentãria lil Subfunção liil Objetivo do Programo """ -"--
 
 Programa de Trabalho R$1,00
+
+Recursos de Todas as Fontes e Transferências
 
 15.000 Polícia Militar da Paraíba 15.102 Diretoria de Apoio Logístico Especificação Esf. 1 Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas 1 Financeiras da Dívida Despesas de Sociais Dívida Correntes i Capoal
 
@@ -1599,6 +1663,8 @@ Seaetaria do PlanejM!ento - Gerência de PJowwnaçlo Orçamertáia Agrupamentos 
 
 Programa de Trabalho R$1,00
 
+Recursos de Todas as Fontes e Transferências
+
 15.000 Polícia Militar da Paraíba 15.102 Diretoria de Apoio Logístico Especificação Esf. Fonte 1
 
 Total Pessoal e Encargos Sociais
@@ -1610,6 +1676,8 @@ ll!l Apoio Administrativo 24.500 fQJ Promover ações de apoio governamental. 10
 Seaatalia do Pltftliamerto • Gerência de Prognimaçio ~ Agrupamentos 11!1 Função ll!l Programa NUcleo Central de lnformética • Sistema de Elaboração~ lil SubFunção liil Objetivo do Program• -<-! O\
 
 Programa de Trabalho R$ 1,00
+
+Recursos de Todas as Fontes e Transferências
 
 15.000 Policia Militar da Paraíba 15.103 Comando de Policiamento Militar Especificação Esf. , Fonte j- Total ----,- Pessoal e 1· Juros e Outras 11nvestimentos Inversões 1 Amortização Outras Encargos Encargos da Despesas . , Financeiras da Dívida Despesas de 1 1 Sociais 1 Divida Correntes 1 Capijaf 1 '
 
@@ -1639,6 +1707,8 @@ Secretaria do Plane;amento • Gen1ncia de Pnl(Jwnaçlo On;amentáia Agrupamento
 
 Programa de Trabalho R$1,00
 
+Recursos de Todas as Fontes e Transferências
+
 15.000 Polícia Militar da Paraíba 15.104 Corpo de Bombeiros Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos ·1 Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de Sociais Dívida Correntes 1
 
 CapijaJ '
@@ -1654,6 +1724,8 @@ lfl Infra-Estrutura Básica da Polícia Militar 80.000 1 ' 80.000 llil Proporcio
 Secretaria do Planejamento - Gerêocia de Programação Orçamentária Agrupamentos IBJ Função ~ Programa Núcleo Central de Informática - Sistema de Elaboração Orçanentáia l!I SubFunção lili Objetivo do Program; -'-; CD
 
 Programa de Trabalho R$ 1,00
+
+Recursos de Todas as Fontes e Transferências
 
 15.000 Polícia Militar da Paraíba 15.105 Comando de Polícia de Trânsito Especificação Esf. Fonte Total Pessoal e Juros e Outras [ Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras 1 da Dívida Despesas de
 
@@ -1679,6 +1751,8 @@ TOTAL: 5.739.500
 
 Programa de Trabalho R$1,00
 
+Recursos de Todas as Fontes e Transferências
+
 15.200 Polícia Militar da Paraíba - Entidades Supervisonadas 15.201 Instituto Hospitalar General Edson Ramalho Especificação Esf. Fonte ! Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Divida Correntes Capijal
 
 IEl Saúde 4.564.100 2.400.000 ' 2.111.600 ' 52.500 00 Assistência Hospitalar e Ambulatorial 4.564.100 2.400.000 2.111.600 52.500 lfl Saúde do Cidadão 4.564.1001 2.400.000 2.111.600 ' 52.500 fQ Proporcionar saúde de qualidade a população. 10.302.5088-2.847 ! Seg. 4.564.100 2.400.000 1 2.111.600' 52.500 Atividades a Cargo do Instituto Hospitalar General 000 180.000 180.000 i
@@ -1694,6 +1768,8 @@ Sequridade . 4.564.100 1 . - 2.400~00\_o\_I\_\_ - ~6~ 52.500
 Seaetaria do Planejamento - Gefência de Programação Orçamentária Agrupamentos [EJ Função [fJ Programa NUcleo Central de lnformãtica • Sistema de Elaboração Orçamentária l!l Subfunção fQ Objetivo do Program; co 1-
 
 Programa de Trabalho R$ 1,00
+
+Recursos de Todas as Fontes e Transferências
 
 15.000 Polícia Militar da Paraíba 15.201 Instituto Hos~italar General Edson Ramalho Especificação ! Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capttal
 
@@ -1712,6 +1788,8 @@ Secretaria do Planejamento - Gerência de Programação Orçamentária Núcleo C
 l!l SubFunção l!il Objetivo do Program; J' ..
 
 Programa de Trabalho R$1,00
+
+Recursos de Todas as Fontes e Transferências
 
 16.000 Ministério Público 16.101 Ministério Público Especificação Esf. Fonte Total Pessoa/e Juros e Outras Investimentos Inversões 1 Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de Sociais Divida Correntes Capital
 
@@ -1732,6 +1810,8 @@ liil Defender em juizo os interesses da 1
 sociedade. 1 Seaetaria do Planejamento - Gerência de Programação Orçamentária Agrupamentos 1f1 Função 1i!J Programa Núcleo Central de lnformátiea - Sistema de Elaboração Orçamentária li! SubFunção fêl Objetivo do Program; O~· l~
 
 Programa de Trabalho R$1,00
+
+Recursos de Todas as Fontes e Transferências
 
 16.000 Ministério Público 16.101 Ministério Público Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
 
@@ -1759,6 +1839,8 @@ TOTAL: 200.000
 
 Programa de Trabalho R$1,00
 
+Recursos de Todas as Fontes e Transferências
+
 16.000 Ministério Público 16.901 Fundo Especial do Ministério Público Especificação Esf. Fonte ! Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de Sociais Dívida Correntes Caprtal
 
 IEI Judiciária ;~:1 200.000 i' 190.000 00 Ação Judiciária 200.000 190.000 lfl Defesa dos Interesses Sociais 200.0001 10.0001 190.000 IQI Defender em juízo os interesses da sociedade. 02.061.5103-2.013 Fis. 200.000 1 1 10.0001 190.0001 Fiscalizações das Leis Constitucionais 1 070 \_\_l\_\_ 200.000 1 . J\_ 100001 19000~ L\_ ' TOTAL Fiscal ! 200.000 ! 200.000 [ \_\_\_\_\_\_\_ I 1 10.000 ! 10000[ 190.oool 190000L\_
@@ -1766,6 +1848,8 @@ IEI Judiciária ;~:1 200.000 i' 190.000 00 Ação Judiciária 200.000 190.000 lf
 Secretaria do Planejamento - Gerência de Programaçio 0rçanentW Agrupamentos 1EJ Função (f] Programa Núcleo Central de lnformátiea - Sistema de Elaboração Orçarnenáia Ili SubFunção l!ll Objetivo do Program• m C'
 
 Programa de Trabalho R$1,00
+
+Recursos de Todas as Fontes e Transferências
 
 17.000 Secretaria do Planejamento 17.101 Gabinete do Secretário Especificação Esf. 1 Fonte Total Pessoal e Juros e Outras ! Investimentos j Inversões Amortização Outras Encargos Encargos da Despesas ' Financeiras da Divida Despesas de Sociais Dívida Correntes Capltal
 
@@ -1793,6 +1877,8 @@ Seaetaria do Planejamento - Gerência de Progranaçlo Orçamentãria Agrupamento
 
 Programa de Trabalho R$1,00
 
+Recursos de Todas as Fontes e Transferências
+
 17.000 Secretaria do Planejamento 17.101 Gabinete do Secretário Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capttal
 
 li!l Apoio Administrativo 260.000 ! 12.000 IQi Promover ações de apoio governamental. 04.128.5001-2.030 Fis. 260.000 12.000 Capacitação de Recursos Humanos 000 30.000 10.000 \*Treinamentos (pessoa) = 250 058 230.000 2.000
@@ -1806,6 +1892,8 @@ Fiscal 1\_ \_731.000 i 60:00!l\_L
 Seaetaria do Planejamento • Gerência de Programação Orçanentéria Agrupamentos f!I Função lfl Programa Núcleo Central de Informática - Sistema de Elaboração Orçamentária 00 SubFunção 8ll Objetivo do Program Cü ·~ C1.
 
 Programa de Trabalho R$1,00
+
+Recursos de Todas as Fontes e Transferências
 
 17.000 Secretaria do Planejamento 17.104 Gerência do Núcleo Central de lnformãtica Especificação Esf. Fonte ! Total Pessoal e Juros e Outras Investimentos lnversÕ~ Amortização Outras i Encargos Encargos da Despesas Financeiras 1 da Dívida Despesas de Sociais Dívida Correntes ' Capita!
 
@@ -1823,7 +1911,7 @@ RESUMO GERAL DA RECEITA R$ 1,00 Recursos de todas as Fontes 17-200 Secretaria do
 
 TOTAL: 1.729.903
 
-Programa de Trabalho R$1,00
+Programa de Trabalho R$1,00 Recursos de Todas as Fontes e Transferências
 
 17.200 Secretaria do Planejamento - Entidades Supervisionadas 17.201 Instituto de Desenvolvimento Municipal e Estadual da Paraíba Especificação Esf. 1 Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas . Financeiras da Dívida Despesas de
 
@@ -1850,6 +1938,8 @@ lfl Apoio Administrativo 75.500 1.500 68.000 6.000 --, fQI Promover ações de a
 - - O.ça••dáia Agrupamentos mi Funçã 1!!J Prog Núcleo Central de Informática - Sistema de Elaboração Orçanertéria lil SubFunção liiJ Objetivo do Program; o f-
 
 Programa de Trabalho R$ 1,00
+
+Recursos de Todas as Fontes e Transferências
 
 17.200 Secretaria do Planejamento - Entidades Supervisionadas 17.201 Instituto de Desenvolvimento Municipal e Estadual da Paraíba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos i Inversões Amortização 1 Outras Encargos . Encargos da Despesas 1 Financeiras da Divida Despesas de Sociais Dívida Correntes 1
 
@@ -1881,6 +1971,8 @@ Secretaria do Planejamento - Gerência de Programação Orçamentàia Agrupament
 
 Programa de Trabalho R$1,00
 
+Recursos de Todas as Fontes e Transferências
+
 17.000 Secretaria do Planejamento 17.201 Instituto de Desenvolvimento Municipal e Estadual da Paraiba Especificação 1 Esf. Fonte Total Pessoal e Juros e Outras Investimentos 1 Inversões Amortização ! Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida ' Correntes Capltal
 
 IEI Administração 1.668.600 611.950 889.650' 167.0001 l!l Planejamento e Orçamento 1.527.700 602.500: 1 774.600 150.6001 Ci!l Desenvolvimento Municipal e de 979.000 407.800 1 499.200 ! 72.000 Comunidades IQJ Promover o desenvolvimento econômico-social dos municípios e comunidades. 04.121.5089-2.337 Fis. 979.000 407.800 ' 499.2001 72.000 Apoio ao Desenvolvimento Municipal e de 000 28.000 12.800 1 15.200 -'E1!1ll'Jlillrfê~fslação municipal básica (un) = 33 070 680.000 250.000 ! 385.000 45.000 \*Elaborar mapas básicos municipais (un) = 44 082 202.000 120.000 ' 70.000 12.000 083 1 69.000 \* Elaborar tabuas itinerárias (doetnto) = 580 25.0001 29.000 15.000 \*Seminário para novos prefeitos (un) = 1 \* Elaborar projetos técnicos de engenharia e arquitetura (un) = 25 \*Qualificação e requalificacao profissional dos municípios (curso)= 30 \*Elaborar plano diretor municipal (un) = 7
@@ -1897,6 +1989,8 @@ l!I SubF unção 191 Objetivo do Program; Ll (\_\
 
 Programa de Trabalho R$ 1,00
 
+Recursos de Todas as Fontes e Transferências
+
 17.000 Secretaria do Planejamento 17.201 Instituto de Desenvolvimento Municipal e Estadual da Paraíba Especificação Esf. 1 Fonte Total Pessoal e Juros e Outras 1 !;;vestimentas ! Inversões Amortização 1 Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Divida Correntes Capital i ' 04.121.5090-2.368 Fis. 446.300 ' 164.000 1 221.9001 60.4001
 
 Elaboração de Estudos, Pesquisas e Projetos 000 40.000 15.200 24.800 ~i&õ'f.li"é'â'Jii'/gse projetos (un) = 21 058 46.400 ' 15.000 20.0001 11.4001 \*Elaborar pesquisas e diagnósticos (un) = 12 070 62.700 28.800 28.900. 5.0001 082 297.200 105.000 148.200 44.000, 04.121.5090-2.491 Fis. 21.700 3.700 14.800 3.2001
@@ -1912,6 +2006,8 @@ garantam a produção de indicadores sociais e econômicos necessários ao plane
 Secretalia do Planejamento • Gerência da Progranação Orçmnentária Agrupamentos l!'J Função !! Programa Nücleo Central de Informática • Sistema de Elaboração Orçamentá1a l!l Subfunção l!il Objetivo do Program; lD ...t--.\_
 
 Programa de Trabalho R$ 1,00
+
+Recursos de Todas as Fontes e Transferências
 
 17.000 Secretaria do Planejamento 17 .201 Instituto de Desenvolvimento Municipal e Estadual da Paraíba Especificação Esf. Fonte 1 Total Pessoal e Juros e 1 Outras j Investimentos : Inversões ! Amortização Outras Encargos i Encargos da Despesas Financeiras da Dívida Despesas de
 
@@ -1947,6 +2043,8 @@ TOTAL: 9.833.000
 
 Programa de Trabalho R$1,00
 
+Recursos de Todas as Fontes e Transferências
+
 17.200 Secretaria do Planejamento - Entidades Supervisionadas 17.202 Companhia de Processamento de Dados da Paraíba Especificação Esf. Fonte 1 Total [ Pessoal e Juros e j Outras 1 Investimentos 1 Inversões 1 Amortização Outras ! Encargos Encargos da Despesas 1 Financeiras , da Dívida Despesas de Sociais Dívida Correntes ! 1
 
 Capital
@@ -1961,7 +2059,7 @@ lfl Informatização dos Serviços da Administração 1 90.000 1 50.000 · 40.00
 
 Secretaria do Plalejamento - Gerência de f>roi1'wnação Orçsnertáia Agrupamentos mi Função lfl Programa NUdeo Central de lnforrnãtiea • Sistema de Elaboração Orçam«üia lil SubFunção liil Objetivo do Program; (.JJ -N
 
-Programa de Trabalho R$1,00
+Programa de Trabalho R$1,00 Recursos de Todas as Fontes e Transferências
 
 17.000 Secretaria do Planejamento 17.202 Companhia de Processamento de Dados da Paraiba Especificação 1 Esf. j Fonte Total Pessoal e Juros e Outras 1 Investimentos Inversões 1 Amortização Outras Encargos [ Encargos da Despesas Financeiras da Dívida Despesas de 1 1 Sociais Dívida Correntes 1 Caprtal
 
@@ -1979,6 +2077,8 @@ Seaetaria do Planejamento - Gerência de Progranação Orçarr1et itá ia Agrupa
 
 Programa de Trabalho R$ 1,00
 
+Recursos de Todas as Fontes e Transferências
+
 17.000 Secretaria do Planejamento 17.202 Companhia de Processamento de Dados da Paraíba Especificação Esf. Fonte 1 Total Pessoal e Juros e Outras Investimentos j Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida 1 Despesas de Sociais Dívida Correntes 1 Caprtal
 
 28.846.0000-7.003 Fis. 100.000 100.000
@@ -1988,6 +2088,8 @@ Despesas de Exercícios Anteriores 070 100.000 1 100.000 : ------ - \_\_\_ L - \
 Seaetaria do Planejamento - Gerência de Pro(Jwnaçlo ~ Agrupamentos IEI Função I!) Programa NUcleo Central de Informática - Sistema de Elaboração Olça11&ilâia Ili SubFunção liil Objetivo do Programo l': LO
 
 Programa de Trabalho R$1,00
+
+Recursos de Todas as Fontes e Transferências
 
 18.000 Escritório de Representação do Governo do Estado em Campina Grande 18.101 Gabinete do Secretário Especificação Esf. ' Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida i Despesas de Sociais Dívida Correntes ' Capttal
 
@@ -2015,6 +2117,8 @@ Secretaria do Pliwlejarnento - Gerência de Programação Orçamerdria Agrupamen
 
 Programa de Trabalho R$1,00
 
+Recursos de Todas as Fontes e Transferências
+
 19.000 Secretaria da Administração 19.101 Diretoria de Administração Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos i Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 lfl Administração 1 -i- 932.000 1
@@ -2034,6 +2138,8 @@ T ºTAL 1932.0oo · 63.ooo T ! 759.ooo 1 110.000 i-- - Fiscal ~ooº 1 63000 j 1 
 Secretaria do Planejamento • Gerência de Programação Orçamentária Agrupamentos 1EJ Função lfl Programa Núcleo Central de Informática • Sistema de Elaboração Orçamentária p.. li! SubFunção l!il Objetivo do Program; o f-
 
 Programa de Trabalho R$1,00
+
+Recursos de Todas as Fontes e Transferências
 
 19.000 Secretaria da Administração 19.104 Núcleo Setorial de lnfonnática Especificação Esf. Fonte Total Pessoal e Encargos Juros e Encargos da
 
@@ -2065,6 +2171,8 @@ RESUMO GERAL DA RECEITA R$ 1,00 Recursos de todas as Fontes 19-200 Secretaria da
 
 Programa de Trabalho R$1,00
 
+Recursos de Todas as Fontes e Transferências
+
 19.200 Secretaria da Administração - Entidades Supervisionadas 19.201 Instituto de Previdência do Estado da Paraíba Especificação IEst. Fonte Total Pessoal e Juros e Outras Investimentos ! Inversões Amortização 1
 
 Outras Enca~~s Encargos da Despesas Financeiras da Divida Despesas de 1 Sociais Dívida Correntes Capital '
@@ -2093,6 +2201,8 @@ G \_,\_\_\_\_
 
 Programa de Trabalho R$1,00
 
+Recursos de Todas as Fontes e Transferências
+
 19.200 Secretaria da Administração - Entidades Supervisionadas 19.201 Instituto de Previdência do Estado da Paraiba Especificação Esf. , - - - - - 1 Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização j Outras Encargos Encargos da Despesas Financeiras da Dívida !IDespesas de 1 Sociais Dívida Correntes . Capital - - , · - - 1 1 ··~
 
 00 Assistência Hospitalar e Ambulatorial ·1 1 5.180.000. ! 5.180.000 li!l Apoio Administrativo ' 5.180.000 '
@@ -2107,6 +2217,8 @@ Secratar1a do Planejamento - Gerência dePmgrwnaçio Olça11&11àia Agrupamentos
 
 Programa de Trabalho R$1,00
 
+Recursos de Todas as Fontes e Transferências
+
 19.000 Secretaria da Administração 19.201 Instituto de Previdência do Estado da Paraíba Especificação 1 Esf. Fonte Total Pessoal e [ Juros e Outras Investimentos I, Inversões Amortização Outras
 
 Encargos Encargos da j Despesas Financeiras da Divida Despesas de Sociais 1 Dívida Correntes Capijal
@@ -2118,6 +2230,8 @@ l!l Proteção e Beneficios ao Trabalhador 377.000 377.000 lfl Apoio Administrat
 Seaetaria do Planejamento - Gerência de Progranação Orçamentéria Agrupamentos IEI Função lfl Programa NUcleo Central de lnfonnática - Sistema de Elaboração Orçmnentéria li! SubFunção l!il Objetivo do Program; L- o G1
 
 Programa de Trabalho R$ 1,00
+
+Recursos de Todas as Fontes e Transferências
 
 19.000 Secretaria da Administração 19.201 Instituto de Previdência do Estado da Paraiba Especificação Esf. Fonte Total Pessoal e Juros e Outras i Investimentos 1 Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Caprtal
 
@@ -2155,6 +2269,8 @@ TOTAL: 762.000
 
 Programa de Trabalho R$ 1,00
 
+Recursos de Todas as Fontes e Transferências
+
 19.200 Secretaria da Administração - Entidades Supervisionadas Escola de Serviço Público do Estado da Paraíba 19.202 Especificação - Esf. Fonte 1 Total Pessoal e . Juros e Outras i Investimentos Inversões \ Amortização Outras Encargos ! Encargos da Despesas Financeiras , da Divida Despesas de 1 1 Sociais Dívida Correntes Capital i 1 : 1
 
 '
@@ -2183,6 +2299,8 @@ Secretaria do Planejamento - Gerência de Progranação Orçanerüria Agrupament
 
 Programa de Trabalho R$ 1,00
 
+Recursos de Todas as Fontes e Transferências
+
 19.000 Secretaria da Administração 19.202 Escola de Serviço Público do Estado da Paraíba Especificação i Esf. Fonte 'I Total Pessoal e Juros e Outras i Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de Sociais Dívida Correntes Capltal
 
 IB Administração 00 Administração Geral 762.000 1 105.000 -1- 622.0001 35.0001 10.600 ' ' . 5.600 5.000 lfl Apoio Administrativo 10.600 1 : 5.600 5.000 l!il Promover ações de apoio governamental. 04.122.5001-1.334 Fis. 5.000 5.000 Ampliação dos Alojamentos da Escola de Serviço 000 5.0001 5.000 Público do Estado da Paraíba
@@ -2203,6 +2321,8 @@ TOTAL: 480.000
 
 Programa de Trabalho R$1,00
 
+Recursos de Todas as Fontes e Transferências
+
 19.000 Secretaria da Administração 19.901 Fundo Especial de Desenvolvimento de Recursos Humanos Especificação Esf. 1 Fonte ! Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 IEI Administração 1 480.000 450.000 30.000. !!I Fonnação de Recursos Humanos 480.000 450.000 30.0001
@@ -2216,6 +2336,8 @@ Seaetaria do Planejamento • Gerência de Programação Orçama dã ia Agrupame
 lv
 
 Programa de Trabalho R$ 1,00
+
+Recursos de Todas as Fontes e Transferências
 
 20.000 Secretaria das Finanças 20.101 Gabinete do Secretário Especificação Esf. Fonte Total Pessoal e Juros e Outras ! Investimentos 1 Inversões Amortização Outras Encargos Encargos da Despesas ; Financeiras da Divida Despesas de Sociais Dívida Correntes Capttal
 
@@ -2239,13 +2361,15 @@ Progranaçkl 0.Ç&il& . . ia Agrupamentos llll çã mi ·og NUcleo Central de In
 
 Programa de Trabalho R$1,00
 
-----, TOTAL 129.619.2001124.869.000 ' 4.678.600: 71.600 Fiscal l 129.619.200 ' 124.869.000 1
+Recursos de Todas as Fontes e Transferências ----, TOTAL 129.619.2001124.869.000 ' 4.678.600: 71.600 Fiscal l 129.619.200 ' 124.869.000 1
 
 - - - '- 4.678.600 ! - ----- \_J\_ 71600
 
 Seaetaria do Planejanento - Ger6nc:ia de~ Orçmnenl6ria Agrupamentos !Ili Função ll!I Programa Núcleo Central de lnformétiea - Sistema de Elaboração Orçamentaia lil SubFunção liil Objetivo do Program ·~ ~ \_,.\_\_\_\_
 
 Programa de Trabalho R$ 1,00
+
+Recursos de Todas as Fontes e Transferências
 
 20.000 Secretaria das Finanças 20.102 Diretoria de Administração Financeira Especificação Esf. Fonte 1 Total Pessoal e Juros e Outras 1 Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
@@ -2257,7 +2381,7 @@ IEI Administração r- 3.335.ooo ! - 338.ooo\_j\_ --2.993.ooo 1 4.ooo j 00 Plane
 
 Secretaria do Planejamento - Gerência de Progranação Ofça'nen&\*ia Agrupamentos (f!l Função 1!!J Programa Núcleo Central de Informática - Sistema de ElabOração Orçamentãria Ili l!il Objetivo do Program; SubF unção ,.... \.> (JI.
 
-Programa de Trabalho R$1,00
+Programa de Trabalho R$1,00 Recursos de Todas as Fontes e Transferências
 
 20.000 Secretaria das Finanças 20.103 Diretoria de Administração Tributária Especificação 1 Esf. i Fonte Total Pessoal e Juros e Outras Investimentos 1 Inversões Amortização
 
@@ -2281,6 +2405,8 @@ TOTAL: 8.469.967
 
 Programa de Trabalho R$1,00
 
+Recursos de Todas as Fontes e Transferências
+
 20.000 Secretaria das Finanças 20.901 Fundo de Apoio ao Desenvolvimento Fazendário Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos 1 Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Divida Correntes Capital
 
 IEl Administração 8.459.967
@@ -2294,6 +2420,8 @@ IEl Administração 8.459.967
 Seaetaria do Planejamento - Gerência de PRvamaçio Orçamentáia Agrupamentos l!ll Função (fl Programa Núcleo Central de Informática - Sistema de Elaboração Orçamentáia Ili Subfunção l!il Objetivo do Program; ""- µ... y.
 
 Programa de Trabalho R$1,00
+
+Recursos de Todas as Fontes e Transferências
 
 20.000 Secretaria das Finanças 20.901 Fundo de Apoio ao Desenvolvimento Fazendário Especificação j Esf. Fonte Total Pessoal e Juros e Outras Investimentos 1 Inversões 1 Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
@@ -2323,6 +2451,8 @@ TOTAL: 5.000
 
 Programa de Trabalho R$1,00
 
+Recursos de Todas as Fontes e Transferências
+
 20.000 Secretaria das Finanças 20.902 Fundo de Risco de Operações de Fomento Especificação Esf. Fonte 1 Total Pessoal e ! Juros e Outras / Investimentos Inversões Amortização Outras 1, Encargos 1 Encargos da Despesas Financeiras da Dívida Despesas de Sociais Divida ! Correntes Caprtal 1 1
 
 IEI Encargos Especiais 5.000 1 1 50001 l!I Outros Encargos Especiais 1 '
@@ -2344,6 +2474,8 @@ Secretaria do Planejamento - Genlncia de Pl'O(J1ll1'l8Çi ~ Agrupamentos 1EJ Fun
 ~
 
 Programa de Trabalho R$1,00
+
+Recursos de Todas as Fontes e Transferências
 
 21.000 Secretaria da Agricultura, Irrigação e Abastecimento 21.101 Gabinete do Secretário Especificação Esf. Fonte 1
 
@@ -2373,6 +2505,8 @@ TOTAL: 28.995.146
 
 Programa de Trabalho R$ 1,00
 
+Recursos de Todas as Fontes e Transferências
+
 21.200 Secretaria da Agricultura, Irrigação e Abastecimento - Entidades Supervisionadas 21.203 Empresa de Assistência Técnica e Extensão Rural Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos i Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Divida Correntes Caprtal
 
 lfl Agricultura 23.370.748 21 .438.5151 1.722.233' 210.000 00 Administração Geral 6.552.542 ' 6.052.542 350.000 150.000 !êl Apoio Administrativo 6.552.542 ' 6.052.542 350.000 150.000 lQl Promover ações de apoio governamental. 20.122.5001-1.828 Fis. 150.000 150.000 000- -- 150.000 150.000 ' 1
@@ -2395,6 +2529,8 @@ Fiscal Secretaria do Planejamento - Gerência de Pnvanaçlo Orçamentéria Agrup
 
 Programa de Trabalho R$ 1,00
 
+Recursos de Todas as Fontes e Transferências
+
 21.000 Secretaria da Agricultura, Irrigação e Abastecimento 21.203 Empresa de Assistência Técnica e Extensão Rural Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Divida Correntes Capltal
 
 lfl Agricultura 23.590.748 i 21.438.5151 1.722.233 430.000 i 00 Administração Geral 6.552.5421 6.052.542 1 350.000 150.000'
@@ -2414,6 +2550,8 @@ Seaetaia do Pla'lejamento - Gerência de Prognimaçlo ~ Agrupamentos 1f1 Funçã
 l'
 
 Programa de Trabalho R$1,00
+
+Recursos de Todas as Fontes e Transferências
 
 21.000 Secretaria da Agricultura, Irrigação e Abastecimento 21.203 Empresa de Assistência Técnica e Extensão Rural Especificação Esf. 1 Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos 1 Encargos da Despesas Financeiras da Dfvida Despesas de Sociais ! Divida Correntes Capital
 
@@ -2443,6 +2581,8 @@ TOTAL: 7.620.987
 
 Programa de Trabalho R$1,00
 
+Recursos de Todas as Fontes e Transferências
+
 21.200 Secretaria da Agricultura, Irrigação e Abastecimento - Entidades Supervisionadas 21.206 Empresa Estadual de Pesquisa Agropecuária da Paraíba Especificação Esf. !. Fonte Total Pessoal e Juros e Outras Investimentos Inversões !
 
 Amortização 1. Outras Encargos Encargos da Despesas Financeiras i da Divida · Despesas de Sociais Dívida Correntes Capital 1 1 i
@@ -2461,6 +2601,8 @@ a:
 
 Programa de Trabalho R$ 1,00
 
+Recursos de Todas as Fontes e Transferências
+
 21.200 Secretaria da Agricultura, Irrigação e Abastecimento - Entidades Supervisionadas 21.206 Empresa Estadual de Pesquisa Agropecuária da Paraíba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos j Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida 1 Correntes Capital
 
 IQl Promover ações de apoio governamental. 1 ! 20.128.5001-2.831 Fis. 8.000 3.000 5.000 Atividades a Cargo da Empresa Estadual de 000 8.000 3.000 5.000 Pesquisa Agro~uária da Paraíba !li Preservação e onservação Ambiental 19.000 4.000 15.000 ~ Pesquisa e Controle Ambiental 19.000 4.000 15.000 IQl Monitorar, recuperar e preservar áreas de utilização com projetos hidroagrícolas. 20.541.5025-2.831 Fis. 19.000 4.0001 15.000 ! Atividades a Cargo da Empresa Estadual de 000 19.000 4.000 15.0001 Pesquisa A~o~cuária da Paraíba !li Difusao do onhecimento Cientifico e 46.000 5.0001 41.000 Tecnológico ~ Difusão e Transferência de Tecnologia para o 46.000 5.0001 41.000 Agronegócio IQI Promover a difusão e transferência de tecnologias resultantes da pesquisa agropecuária. 20.573.5023-2.831 Fis. 46.000 5.000 41.0001 Atividades a Cargo da Empresa Estadual de 000 46.000 5.000 41.000 Pesquis\_a AJlro~ria da Paralbf 00 Promoçao a ução Vegeta 97.574 14.000 83.5741 ~ Produção e Comercialização de Produtos 56.574 9.000 47.5741 Agroindustriais IQI Colocar à disposição dos agricultores e, ao público em geral, sementes, mudas, animais e seus derivados testados e aprovados pela pesquisa.
@@ -2470,6 +2612,8 @@ IQl Promover ações de apoio governamental. 1 ! 20.128.5001-2.831 Fis. 8.000 3.
 47.574 Projetos a Cargo da Empresa Estadual de Pesquisa 000 56.574 9.000 47.574 Agropecuária da Paralba 1 1 i 1 Seaetaria do Pla'lejamento • Ger\*1cia de Proc'8rnação Oi ça1• llál ia Núcleo Ceotral de Informática - Sistema de Elaboraçlo Orçanerüria Agrupamentos mi Função l!!l Programa Lo... lil SubFunção liil Objetivo do Program [\.) La
 
 Programa de Trabalho R$ 1,00
+
+Recursos de Todas as Fontes e Transferências
 
 21.200 Secretaria da Agricultura, Irrigação e Abastecimento - Entidades Supervisionadas 21.206 Empresa Estadual de Pesquisa Agropecuária da Paraíba Especificação Esf. Fonte Total Pessoal e 1 Juros e Outras Investimentos Inversões Amortização Outras Encargos 1 Encargos da Despesas Financeiras 1 da Dívida Despesas de 1 Sociais I Dívida Correntes Capna1
 
@@ -2491,6 +2635,8 @@ Secretaria do Planejamento - Gerência de Programação Orçamenlária Agrupamen
 
 Programa de Trabalho R$1,00
 
+Recursos de Todas as Fontes e Transferências
+
 21.000 Secretaria da Agricultura, Irrigação e Abastecimento 21.206 Empresa Estadual de Pesquisa Agropecuária da Paraíba
 
 Especificação Esf. 1 Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capoal ~·---- lfl Administração 4.800 i 1 48001 ) L!J Administração Geral 4.800 1 ' 4.800
@@ -2511,6 +2657,8 @@ Seaetaria do Planeianeoto . Ger\*K:ia de Prognmaçlo Orçan&ltáia Agrupamentos 
 
 Programa de Trabalho R$1,00
 
+Recursos de Todas as Fontes e Transferências
+
 21.000 Secretaria da Agricultura, Irrigação e Abastecimento 21.206 Empresa Estadual de Pesquisa Agropecuária da Paraíba Especificação Esf. Total Pessoal e Juros e Outras Investimentos Inversões Amortização i Outras 1 Fonte i Encargos Encargos da Despesas Financeiras da Divida ' Despesas de Sociais Dívida Correntes '
 
 Capital ' 121 Dotar a empresa de uma infra-<>strutura 1
@@ -2523,7 +2671,7 @@ fisica adequada para atender o avanço 1 ' tecnológico em pleno desenvolvimento
 
 Secretaria do Planejiwnento - Gerência de Progranaçlo OrçMlenléria Agrupamentos l!lJ Função 1i!J Programa Núcleo Central de lnformétic:a - Sistema de Elaboração OrçMlenléria lil SubFunção liil Objetivo do Program: L>- 1.J< l\J
 
-Programa de Trabalho R$1,00
+Programa de Trabalho R$1,00 Recursos de Todas as Fontes e Transferências
 
 21.000 Secretaria da Agricultura, Irrigação e Abastecimento 21.206 Empresa Estadual de Pesquisa Agropecuária da Paraiba 1 1 Especificação Est. Fonte Total Pessoal e Juros e Outras ~vestimentOs 1 Inversões Amortização Outras Encargos Encargos da i Despesas 1 Financeiras da Dívida Despesas de Sociais Divida Correntes Caprtal
 
@@ -2547,6 +2695,8 @@ l' l'
 
 Programa de Trabalho R$ 1,00
 
+Recursos de Todas as Fontes e Transferências
+
 21.000 Secretaria da Agricultura, Irrigação e Abastecimento 21.206 Empresa\_ Estadual de Pesquisa Agropecuária da Paraíba Especificação Esf. j Fonte 1 Total Pessoal e Juros e Outras [ Investimentos 'i Inversões ,~ Amortização Outras Encargos Encargos da Despesas Financeiras 1 da Dívida i Despesas de Sociais Divida Correntes Capital 1 !
 
 l!il Colocar à disposição dos agricultores e, . i '
@@ -2562,6 +2712,8 @@ produtividade.
 CN -!'--.,
 
 Programa de Trabalho R$1,00
+
+Recursos de Todas as Fontes e Transferências
 
 21.000 Secretaria da Agricultura, Irrigação e Abastecimento 21.206 - --- Empresa Estadual de Pesquisa Agropecuária da Paraíba Especificação Esf. Fonte Total Pessoal e Juros e i Outras Investimentos Inversões Amortização Outras i Encargos Encargos da Despesas Financeiras da Dívida Despesas de ' i Sociais Divida ' Correntes Caprtal ' '
 
@@ -2585,6 +2737,8 @@ TOTAL: 9.519.000
 
 Programa de Trabalho R$ 1,00
 
+Recursos de Todas as Fontes e Transferências
+
 21.200 Secretaria da Agricultura, Irrigação e Abastecimento - Entidades Supervisionadas 21.209 Instituto de Terras e Planejamento Agricola do Estado da Paraíba Especificação i Esf. Fonte 1 Total Pessoal e 1 Juros e Outras Investimentos Inversões Amortização 1 Outras Encargos Encargos da Despesas Financeiras j da Dívida Despesas de Sociais Divida Correntes Caprtal 1 1 ! (fl Administração 47.200 1 41.200 6.000 1
 
 00 Administração Geral 25.300 1 25.300 lfl Apoio Administrativo 25.300 ! 25.300 l!il Promover ações de apoio governamental. 04.122.5001-2.841 1 Fis. 25.300 1 25.300 Atividades a Cargo do Instituto de Terras e 000 25.300 25.300 m Planejamento .OOricola do Estado da Paraíba w Ordenamento 1erritorial 21.900 15.900 6.000 lfl Redefinição das Divisas Limitrofes Municipais 21.900 15.900 6.0001 IQI Criar um arquivo gráfico a partir do reordenamento das divisas dos municípios compativel com a dimensão de suas áreas. 04.127.5119-1.841 Fis. 21.900 15.900 6.ooo] Projetos a Cargo do Instituto de Terras e 000 21.900 15.900 6.000 .,., Planeiameoto A~rtc:oill do Estado da Paraíba "-' 0 rgamzaçao Agrana 4.675.600 2.574.600 575.600 325.400 1.200.000 l!I Planejamento e Orçamento 32.000 8.200 23.800 lfl Apoio Administrativo 32.000. 8.200 23.800 IQI Promover ações de apoio governamental. 21.121.5001-2.841 Fis. 32.0001 8.200 23.800 Atividades a Cargo do Instituto de Terras e 000 32.000 8.200 23.800 .., PlaQejamento A\_g- do Estado da Paraíba "" Adm1mstraçao Geral 2.879.100 2.446.400 250.200 182.500 lfl Apoio Administrativo 2.879.100 2.446.400 250.200 182.500 ! IQI Promover ações de apoio governamental. 21.122.5001-1.1141 Fis. 160.000 160.0001 Projetos a Cargo do Instituto de Tenras e 000 160.000 160.0001 Planejamento\_Agrtcola do Estado da Paraíba 21.122.5001-2.841 Fis. 2.719.100 2.446.400 250.200 22.5001 Atividades a Cargo do Instituto de Terras e 000 2.719.100 2.446.400 250.200 22.500 Planejamento Agrtcola do Estado da Paraíba 1 1
@@ -2592,6 +2746,8 @@ Programa de Trabalho R$ 1,00
 Secretaria do Planejamento - Gerência de PrognmaçAo Oit;a1oa . . ia Agrupamentos ifj Função lf) Programa Núcleo Central de Informática - Sistema de Elaboraçlo0iça116iltáia li! SubFunção l!il Objetivo do Program; µ.. (>; i<
 
 Programa de Trabalho R$1,00
+
+Recursos de Todas as Fontes e Transferências
 
 21.200 Secretaria da Agricultura, Irrigação e Abastecimento - Entidades Supervisionadas 21.209 Instituto de Terras e Planejamento Agricola do Estado da Paraíba
 
@@ -2619,7 +2775,7 @@ e Planejamento Agrícola do Estado da Paralba , i Programação a. ......... ia 
 
 Programa de Trabalho R$1,00
 
-- TOTAL 19.214.000 ' 9.214.000 ~ ---------------- 2.574.600 • ' 2 574 s\_oo\_\_1\_\_ \_\_\_\_\_L
+Recursos de Todas as Fontes e Transferências - TOTAL 19.214.000 ' 9.214.000 ~ ---------------- 2.574.600 • ' 2 574 s\_oo\_\_1\_\_ \_\_\_\_\_L
 
 -'-- - -----
 
@@ -2630,6 +2786,8 @@ i-- Fiscal L\_\_\_\_ \_ \_ \_ L\_ \_ \_
 Seaetaria do Planejamento • Gerência de Programação~ Agrupamentos Ili Função Ili Programa Núcleo Central de Informática • Sislema de Elabofação Orçamerdria lil SubFunção liil Objefivo do Programo t- e~ l0
 
 Programa de Trabalho R$1.00
+
+Recursos de Todas as Fontes e Transferências
 
 21.200 Secretaria da Agricultura, Irrigação e Abastecimento • Entidades Supervisionadas 21.209 Instituto de Terras e Planejamento Agricola do Estado da Paraiba ----- Especificação Esf. Fonte Total Pessoal e Juros e · 1 Outras Investimentos ;I Inversões Amortização Outras Encargos Encargos da 1 Despesas Financeiras da Dívida Despesas de Sociais Divida i Correntes , Capttal
 
@@ -2646,6 +2804,8 @@ li!! Apoio Administrativo 32.000 8.200 23.800 l!iJ Promover ações de apoio gov
 21.121.5001-2.841 Fis. 32.000 8.200 23.800 Atividades a Cargo do Instituto de Terras e 000 32.000 8.200 23.800 ,., Planejamento A.11rfcola do Estado da Paraíba 121 Administração Geral 2.879.100 2.446.400 250.200 1825001 li!l Apoio Administrativo 2.879.100 2.446.400 I 250.200 182.5001 l!il Promover ações de apoio governamental. 21.122.5001-1.841 Fis. 160.000 160.0001 Projetos a Cargo do Instituto de Terras e 000 160.000 160.0001 Plan~amento\_A\_grfcola do Estado da Parafba 21.122.5001-2.841 Fis. 2.719.100 2.446.400 250.200 22.500' Atividades a Cargo do Instituto de Terras e Planejamento Agrlcola do Estado da Paralba 000 2.719.100 2.446.400 250.200 22.5001 Secretaria do Planejamento • Gerência de Programação Oiça1161diia Agrupamentos 11!1 Função ~ Programa Núcleo Central de Informática • Sistema de Elaboração Clrçaneni\*ia li! SubFunção l!il Objetivo do Programa 1-... -'--.. e:>
 
 Programa de Trabalho R$1,00
+
+Recursos de Todas as Fontes e Transferências
 
 21.200 Secretaria da Agricultura, Irrigação e Abastecimento - Entidades Supervisionadas 21.209 Instituto de Terras e Planejamento Agrícola do Estado da Paraíba Especificação Esf. Fonte Total Pessoal e i Juros e Outras Investimentos : Inversões Amortização Outras Encargos 1 Encargos da Despesas Financeiras da Divida Despesas de Sociais Dívida Correntes Caprtal
 
@@ -2679,11 +2839,13 @@ e Planejamento Agrfcola do Estado da Paralba ' ' Seaetafia do Planejamento - Ger
 
 Programa de Trabalho R$ 1,00
 
-l TOTAL 9.214.000 ' 2.574.600 908.000 331.400! 5.400.000 Fiscal 9.214.000 1 2.574.600 908.000 331.400 - ! 5.400.000 \_\_ L\_ \_\_\_\_ \_ - - - --' --
+Recursos de Todas as Fontes e Transferências l TOTAL 9.214.000 ' 2.574.600 908.000 331.400! 5.400.000 Fiscal 9.214.000 1 2.574.600 908.000 331.400 - ! 5.400.000 \_\_ L\_ \_\_\_\_ \_ - - - --' --
 
 Sec:retalia do Planejamento - Gerência de Progranaçlo Orç.-nenl\*ia Agrupamentos 1J!1 Função 1!!J Programa NUcieo Central de Informática - Sislema de ElaboraçloO.ça1•táia L>- 111 SubFunção lill Objetivo do Programa \_....\_ [\)
 
 Programa de Trabalho R$ 1,00
+
+Recursos de Todas as Fontes e Transferências
 
 21.000 Secretaria da Agricultura, Irrigação e Abastecimento 21.209 Instituto de Terras e Planejamento Agricola do Estado da Paraiba Especificação Esf. 1 Fonte Total Pessoal e Juros e Outras , Investimentos Inversões Amortização Outras Encargos Encargos da Despesas 1 Financeiras da Dívida Despesas de Sociais Dívida Correntes Capttal
 
@@ -2696,6 +2858,8 @@ IEl Apoio Administrativo ' 32.000 8.200 23.800' l!il Promover ações de apoio g
 Seaetaria do p~ - Gertncia de Pn>!jJanaçlo Orçamentni Agrupamentos !Ili Função mi Programa Núdeo Central de Informática - Sistema de Elaboraçkl Orçan'1& üi ia Ili SubFunção a Objetivo do Programa 1~ \_....\_\_ (J,j
 
 Programa de Trabalho R$1,00
+
+Recursos de Todas as Fontes e Transferências
 
 21.000 Secretaria da Agricultura, Irrigação e Abastecimento 21.209 Instituto de Terras e Planejamento Agricola do Estado da Paraíba Especificação Esf. 1 Fonte Total
 
@@ -2725,6 +2889,8 @@ Secretaia do PlanejanElrll:o - Gertncill de Programaçlo Orçmnenllria Agrupamen
 
 Programa de Trabalho R$1,00
 
+Recursos de Todas as Fontes e Transferências
+
 21.000 Secretaria da Agricultura, Irrigação e Abastecimento 21.209 Instituto de Terras e Planejamento Agrícola do Estado da Paraíba Especificação Esf. Fonte j Total Pessoal e Juros e :' Outras Investimentos : Inversões Amortização Outras Encargos Encargos da 1 Despesas Financeiras da Dívida Despesas de Sociais Divida Correntes Capital 1 1
 
 21.631.5118-1.017 Fis ! 46.200 15.900 30.300 Planejamento da Agricultura Familiar 000 34.700 15.900 18.800
@@ -2753,6 +2919,8 @@ Reestruturação Agrária 000 278.500 55.000 168.200 55.300: 1
 
 Programa de Trabalho R$1,00
 
+Recursos de Todas as Fontes e Transferências
+
 21.000 Secretaria da Agricultura, Irrigação e Abastecimento 21.209 Instituto de Terras e Planejamento Agricola do Estado da Paralba Especificação Esf. i Fonte Total Pessoal e Juros e Outras ' Investimentos Inversões 1 Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais ' Dívida Correntes Capital '
 
 28.846.0000-7.003 Fis. 107.500 107.500 Despesas de Exercícios Anteriores 000 107.500 107.500 '
@@ -2779,6 +2947,8 @@ TOTAL: 19.694.715
 
 Programa de Trabalho R$1,00
 
+Recursos de Todas as Fontes e Transferências
+
 21.200 Secretaria da Agricultura, Irrigação e Abastecimento - Entidades Supervisionadas 21.210 Empresa Paraibana de Abastecimento e Serviços Agricolas
 
 Especificação 1 Esf. 1 Fonte Total Pessoal e Juros e Outras Investimentos 1 Inversões 1 Amortização Outras Encargos Encargos da Despesas 1 Financeiras 1 da Dívida Despesas de Sociais Divida Correntes Caprtal '
@@ -2801,6 +2971,8 @@ Seaetaria do Planejamento - GstnciadeProgrwnaçlo O.ça1•dália Agrupamentos l
 
 Programa de Trabalho R$ 1,00
 
+Recursos de Todas as Fontes e Transferências
+
 21.200 Secretaria da Agricultura, Irrigação e Abastecimento - Entidades Supervisionadas 21.210 Empresa Paraibana de Abastecimento e Serviços Agricolas Especificação 1 Esf. ' Font;l Total Pessoale Juros e Outras Investimentos Inversões Amortização Outras 1 Encargos Encargos da Despesas Financeiras da Dívida Despesas de 1 Sociais Divida Correntes Capital
 
 20.601.5106-1.842 Fis. 28.000 28.000 Projetos a Cargo da Empresa Paraibana de 000 28.000 28.000 !' Abastecimento e Serviços Agricolas 20.601.5106-2.842 Fis. 355.n1 309.501 46.270 Atividades a Cargo da Empresa Paraibana de 000 355.n1 309.501 ! 46.270 m Abastecimento e Serviços Agrícolas w Promoção da Produçao Animal 228.411 1 7.411 85.000 136.000 li!l Difusão e Desenvolvimento da Pesca e 228.411 7.411 85.000' 136.000 Piscicultura liil Aproveitar o potencial agricola disponibilizado em todo território paraibano. 20.602.5105-1.842 Fis. 86.000 86.0001 Projetos a Cargo da Empresa Paraibana de Abastecimento e Serviços Agrícolas 1 Fis. ººº 86.000
@@ -2821,6 +2993,8 @@ Fis. 347.789 2.6n 123.184 66.260 155.668 000 347.789 2.6n 123.184 66.260 155.668
 
 Programa de Trabalho R$ 1,00
 
+Recursos de Todas as Fontes e Transferências
+
 21.200 Secretaria da Agricultura, Irrigação e Abastecimento - Entidades Supervisionadas 21.210 Empresa Paraibana de Abastecimento e Serviços Agricolas Especificação Esf. Fonte Total Pessoal e 1 Juros e Outras Investimentos Inversões Amortização Outras Encargos Despesas Financeiras da Dívida Despesas de Sociais 1 Encargos da Divida 1 Correntes Caprtal i '
 
 Fls. 500.0001 ~ 28.846.0000-7.842 9.837.169 9.237.169 i Operações Especiais a Cargo da Empresa 000 9.837.169 500.000 i 9.237.169 i 100.000 Earaibanade Abastecimento e Serviços Agrico\as -- l . l ' - - ----- --- ------'----- .--------- ,-- ------ --- - - -- ----
@@ -2830,6 +3004,8 @@ Fls. 500.0001 ~ 28.846.0000-7.842 9.837.169 9.237.169 i Operações Especiais a 
 SeaetariadoP- · Gettnáade........\_Orçamentária Agrupamentos IS Função ll!l Programa Núcleo Central de Informática - SiSl8rna de Elaboraçlo Orçamentária lil SubFunção IQI Objetivo do Programa p- U\ o
 
 Programa de Trabalho R$ 1,00
+
+Recursos de Todas as Fontes e Transferências
 
 21.000 Secretaria da Agricultura, Irrigação e Abastecimento 21.210 Empresa Paraibana de Abastecimento e Serviços Agrícolas Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos l Inversões Amortização Outras Encargos Encargos da Despesas 1 Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
@@ -2846,6 +3022,8 @@ IEI Administração 9.900 9.900' !!I Administração Geral 9.900 9.900 ,, IÊl A
 Seaetaria do Planejamento - Gar6ncia de Programação Oiça11&dàia Agrupamentos 1EJ Função ~ Programa NUcleo Central de lnforrnãtica - &stema de Elaboração Orçamentáia [!) SubFunção IQI Objetivo do Programa ;..... e~ p-
 
 Programa de Trabalho R$ 1,00
+
+Recursos de Todas as Fontes e Transferências
 
 21.000 Secretaria da Agricultura, Irrigação e Abastecimento 21.210 Empresa Paraibana de Abastecimento e Serviços Agricolas Especificação Esf. Fonte Total Pessoal e Juros e ' Outras Investimentos Inversões Amortização 1 Outras 1 Encargos Encargos da Despesas Financeiras da Dívida Despesas de ' Sociais Divida Correntes Capoal
 
@@ -2877,6 +3055,8 @@ Secretaia do Planeia'nento · Gertncia da Pmgranaçlo Orçanenláia Agrupamentos
 
 Programa de Trabalho R$ 1,00
 
+Recursos de Todas as Fontes e Transferências
+
 21.000 Secretaria da Agricultura, Irrigação e Abastecimento 21.210 Empresa Paraibana de Abastecimento e Serviços Agricolas Especificação Esf. Fonte ! Total Pessoal e Juros e i Outras Investimentos Inversões 1 Amortização Outras 1 Encargos Encargos da Despesas Financeiras , da Divida Despesas de Sociais Divida Correntes Capltal
 
 '
@@ -2905,6 +3085,8 @@ Seaetaria do Planeianento - Gerência de Prognmaçlo Orçamentá1a Agrupamentos 
 
 Programa de Trabalho R$1,00
 
+Recursos de Todas as Fontes e Transferências
+
 21.000 Secretaria da Agricultura, Irrigação e Abastecimento 21.210 Empresa Paraibana de Abastecimento e Serviços Agricolas Especificação Esf. \ Fonte i Total Pessoal e Juros e Outras ! Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Caprtal
 
 20.601.5106-2.391 Fis. 551.435 6.165 499.000 46.270 i Motomecanização 000 355.771 309.501 46.270 • Desmatamento/Deslocamento (hmáq) = 1.500 070
@@ -2930,6 +3112,8 @@ Infra-Estrutura Piscfcola 000 86.000 1 1 86.000
 Secretaria do Planeiameno - GerAncia de Piogia1\*'Wà>Clrçm1&11áia Agrupamentos l!l Função lll Programa Núcleo Central de Informática - Sistema de Elaboraçlo Orçmnentáia li! SubFunção liil Objetivo do Programa p.. []'. -"-
 
 Programa de Trabalho R$ 1,00
+
+Recursos de Todas as Fontes e Transferências
 
 21.000 Secretaria da Agricultura, Irrigação e Abastecimento 21.210 Empresa Paraibana de Abastecimento e Serviços Agrícolas Especificação ' Esf. Fonte ' Total Pessoal e Encargos 1 Juros e Encargos da Outras Despesas Investimentos ! Inversões Financeiras Amortização da Divida Outras Despesas de Sociais ' Divida 1 Correntes i Caprtal •
 
@@ -2967,6 +3151,8 @@ Infra-Estrutura da Rede de Abastecimento 000 962.000 962.000 \* Reformar mercado
 
 Programa de Trabalho R$1,00
 
+Recursos de Todas as Fontes e Transferências
+
 21.000 Secretaria da Agricultura, Irrigação e Abastecimento 21.21 o Empresa Paraibana de Abastecimento e Serviços Agrícolas Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões l Amortização Outras Encargos Encargos da Despesas Financeiras ' da Dívida Despesas de Sociais Dívida Correntes Capital - ' 1 20.605.5108-1.455 Fis. 60.238 2.148' 7.5501 50.540 Comercialização da Fibra do Sisai 000 60.238 2.148 i 7.550' 50.5401 1
 
 • Produtores a atingir (pessoa) = 150 1
@@ -2989,6 +3175,8 @@ i Agrupamentos li Função 11!1 Programa Ili SubFunção liil Objetivo do Progra
 
 Programa de Trabalho R$1,00
 
+Recursos de Todas as Fontes e Transferências
+
 21.000 Secretaria da Agricultura, Irrigação e Abastecimento 21.210 Empresa Paraibana de Abastecimento e Serviços Agrícolas Especificação ~f Fonte Total 1 Pessoal e 1 Juros e i Outras J 1nvestimentos : Inversões ! Amortização Outras Encargos Encargos da 1 Despesas 1 Financeiras j da Divida Despesas de Sociais I Divida
 
 Correntes [ Capita!
@@ -3004,6 +3192,8 @@ Correntes [ Capita!
 Osçaoailáia Agrupamentos mi çã mi og NUcleo Central de lnfonnática - Sistema de Elaboraçlo OrçanenlSia lil SubFunção l!il Objetivo do Programa ·~ G" -;.:
 
 Programa de Trabalho R$ 1,00
+
+Recursos de Todas as Fontes e Transferências
 
 21.000 Secretaria da Agricultura, Irrigação e Abastecimento 21.210 Empresa Paraibana de Abastecimento e Serviços Agrícolas Especificação j Esf. 1
 
@@ -3027,6 +3217,8 @@ TOTAL: 7.313.000
 
 Programa de Trabalho R$1,00
 
+Recursos de Todas as Fontes e Transferências
+
 21.000 Secretaria da Agricultura, Irrigação e Abastecimento 21.901 Fundo de Desenvolvimento Agropecuário do Estado da Paraíba Especificação 1 Esf. Fonte Total Pessoal e Juros e Outras : Investimentos j Inversões Amortização Outras Encargos Encargos da Despesas 1 Financeiras da Dívida Despesas de Sociais Dívida Correntes Cap~al i i 1
 
 lfl Agricultura ! 7.309.000 .
@@ -3040,6 +3232,8 @@ li!! Defesa Agropecuária Estadual 1.097.000 210.000 307.000 580.000 l!!I Maximi
 ·iane;amento - Gerência de Progranaçlo Otça11&11áia Agrupamentos 11!1 çã l!!I ·og Núcleo Central d& Informática - Sistema de E~ OrçaTMll"lláia li SubFunção l!!I Objetivo do Programa >"- 0) o
 
 Programa de Trabalho R$ 1,00
+
+Recursos de Todas as Fontes e Transferências
 
 21.000 Secretaria da Agricultura, Irrigação e Abastecimento 21.901 Fundo de Desenvolvimento Agropecuário do Estado da Paraiba Especificação Esf. i Fonte Total Pessoal e Juros e Outras Investimentos Inversões 1 Amortização Outras Encargos Encargos da Despesas Financeiras 1 da Dívida Despesas de Sociais Dívida Correntes Caprtal
 
@@ -3061,6 +3255,8 @@ Ili Assistência Comunitária 125.000 22.000 77.000 26.000
 
 Programa de Trabalho R$1,00
 
+Recursos de Todas as Fontes e Transferências
+
 21.000 Secretaria da Agricultura, Irrigação e Abastecimento 21.901 Fundo de Desenvolvimento Agropecuário do Estado da Paraíba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões i Amortização Outras Encargos Encargos da Despesas Financeiras 1 da Divida Despesas de Sociais Dívida Correntes Capttal
 
 ll!I Programa Cidadão Rural 125.000 22.000 n.ooo 26.000 liíl Melhorar a qualidade de vida da população rural de baixa renda. 20.244.5046-2.176 Fis. 125.000 1 22.000 77.000 26.000 ! Desenvolvimento de Comunidades 000 125.000 ' 22.000 77.000 260001 \*Distribuir alevinos (un) = 300.000 \* Beneficiar comunidades com obras hídricas (un) = 1
@@ -3072,6 +3268,8 @@ l!I Vigilância Sanitária 70.000 32.000 38.000 ll!I Defesa Agropecuária Estadu
 Secretaia do Planajamento - Gerência de ProsJwnaçlo Orçanentéria Agrupamentos 11!1 Função 11!1 Programa N(deo Central de Informática - Sistema de Elaboraçlo0iça118iiláiia Ili SubFunção liil Objetivo do Programa \.- ()) \\)
 
 Programa de Trabalho R$ 1,00
+
+Recursos de Todas as Fontes e Transferências
 
 21.000 Secretaria da Agricultura, Irrigação e Abastecimento 21.901 Fundo de Desenvolvimento Agropecuário do Estado da Paraíba Especificação ' Esf. Fonte Total ' Pessoal e Juros e 1 Outras Investimentos Inversões Amortização 1 Outras ! Encargos Encargos da Despesas Financeiras : da Divida 1 Despesas de Sociais Dívida 1 Correntes . Capoal
 
@@ -3100,6 +3298,8 @@ l!I Promoção da Produção Animal 600.000 27.500 462.500 110.000 lfl Reestrutu
 Seaetalia do Plalejamento - Gerência de Progranação OrçM'lentéria Agrupamentos (! Função lfl Programa NUc:leo Centrar de lnformética - Sistema de Elaboração Orçanentkia µ. lil SubFunção liil Objetivo do Programa O\
 
 Programa de Trabalho R$1,00
+
+Recursos de Todas as Fontes e Transferências
 
 21.000 Secretaria da Agricultura, Irrigação e Abastecimento 21.901 Fundo de Desenvolvimento Agropecuário do Estado da Paraiba Especificação Esf. 1 Fonte Total Pessoal e Juros e 1 Outras Investimentos Inversões Amortização Outras Encargos Encargos da 1 Despesas Financeiras da Dívida Despesas de
 
@@ -3139,6 +3339,8 @@ Planejamento - Gerência da ProipwnaçãoOlça1161 .. ia Agrupamentos li Funçã
 
 Programa de Trabalho R$1,00
 
+Recursos de Todas as Fontes e Transferências
+
 21.000 Secretaria da Agricultura, Irrigação e Abastecimento 21.901 Fundo de Desenvolvimento Agropecuário do Estado da Paraíba Especificação Esf. . Fonte Total Pessoa/e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Divida Correntes Capital
 
 20.604.5051-2.261 Fis. 360.000 70.000 200.000 90.000 i Vigilância e Sanidade Animal 000 ' 180.000 50.000 90.000 40.000! \* Efetuar vacinação/exames laboratoriais 058 1 180.000 20.000 110.000 so.0001 \* Cadastrar animais ' 1
@@ -3154,6 +3356,8 @@ evitando o atravessador e o aviltamento de i i preços. ' i
 ll!I Desenvolvimento da Pesca e Aquicultura 1.150.000 70.000 215.000 865.000 IQJ Promover o desenvolvimento sustentável da pesca e da aquicuttura. 20.605.5049-1.173 Fis. 1.150.000 70.000 215.000 865.000 Pesca em Aguas Oceanicas e Interiores 000 150.000 15.000 85.000 50.000 • Realizar pesca em águas oceãnicas (t) = 10.000 058 1.000.000 55.000 130.000 815.000 • Realizar pesca em águas interiores (t) = 2.200 00 Irrigação 862.500 81.500 171.000 600.000 10.000 ~ Expansão da Agricultura Irrigada 862.500 81.500 171.000 600.000 10.000 l!!I Aumentar a produção anual de grãos, frutas e hortaliças do Estado. 'lanejamento - Gertnc:iadeProgranaçlo01ça11& . . ia Agrupamentos Ili ça ~ ·og NUcleo Central de Informática - Sistema de Elaboração Orçama ltéi ia Ili SubFunção li!! Objetivo do Programa \.-.>. ú) lJ1
 
 Programa de Trabalho R$ 1,00
+
+Recursos de Todas as Fontes e Transferências
 
 21.000 Secretaria da Agricultura, Irrigação e Abastecimento 21.901 Fundo de Desenvolvimento Agropecuário do Estado da Paraíba Especificação 1 Esf. Fonte Total Pessoal e Juros e Outras Investimentos 1 Inversões Amortização Outras
 
@@ -3185,6 +3389,8 @@ Seaetaria do Planejanento - Gerência de Programação O.ça11alláiia Agrupamen
 
 Programa de Trabalho R$ 1,00
 
+Recursos de Todas as Fontes e Transferências
+
 22.000 Secretaria da Educação e Cultura 22.101 Gabinete do Secretãrio Especificação Esf. Fonte j Total Pessoal e 1 Juros e Outras Investimentos Inversões Amortização Outras i Encargos Encargos da Despesas Financeiras da Divida Despesas de Sociais Dívida Correntes i Capital ! ' ' 18 Educação 37.413.697 36.235.197 1.121.500 57.000 li! Planejamento e Orçamento i 37.294.597 1: 36.231.597 1.043.000 20.000 ~ Gestão da Política de Educação e Cultura 37.294.597 1 36.231.597 1.043.000 20.000
 
 lill Implementar a política de Educação e Cultura do Estado. Fis. i 12.121.5167-2.050 37.294.597 ; 36.231.597 i 1.043.0001 20.000 Supervisão e Coordenação da Política de Educação 000 1.807.000 : 744.000. ! 1.043.000 i 20.000 e Cultura 001 35.487.597 35.487.597 1 ' 1
@@ -3204,6 +3410,8 @@ li! Administração Geral 88100 i 3.600 52.500 32.000 ~ Apoio Administrativo 88.
 Secretaria do Planejamento - Gerência de Pragranaç1o O.ça1• . . ia Agrupamentos 11!1 Função Ili Programa NUcleo Central de lnfonnática - Sistema da ElabaraçloO.ca11& . . ia ,\_ Ili SubFunção lill Objetivo do Programa Ô\ -1-<
 
 Programa de Trabalho R$1,00
+
+Recursos de Todas as Fontes e Transferências
 
 22.000 Secretaria da Educaç~o e Cultura 22.102 Subsecretaria de Cultura Especificação Esf. Fonte ; Total Pessoal e 1 Juros e Outras Investimentos ' Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Caprtal 1 i
 
@@ -3245,6 +3453,8 @@ lil SubFunção !ili Objetivo do Programa ,\_ O"\ CD
 
 Programa de Trabalho R$1,00
 
+Recursos de Todas as Fontes e Transferências
+
 22.000 Secretaria da Educação e Cultura 22.103 Coordenadoria de Educação Básica Especificação Esf. 1 Fonte Total Pessoal e Juros e Outras Investimentos ! Inversões 1 Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de Sociais Divida Correntes Capttal
 
 rEl Educação 127.138.062 106.472.162. 14.708.700 5.957.200 l!I Ensino Fundamental 127.103.062 106.469.162 14.681.700 5.952.200. ll!l Educação para Todos 127.103.062 106.469.162 14.681.700 5.952.200
@@ -3266,6 +3476,8 @@ Fis. 902.500 13.500 863.700 25.300 000 89.700 5.500 58.900 25.300 003 385.000 8.
 laneiamento - GertnciadeProgramaçãoOiçarr•diia Agrupamentos mi Função ll!J Programa Núcleo Central de lnformétiea - SiSlema de Elaboração O.ça11alléiia Ili SubFunção liil Objetivo do Programa ,\_ O' ( ::
 
 Programa de Trabalho R$1,00
+
+Recursos de Todas as Fontes e Transferências
 
 22.000 Secretaria da Educação e Cultura 22.103 Coordenadoria de Educação Básica Especificação Esf. Fonte 1 Total Pessoal e Juros e Outras Investimentos : Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
@@ -3291,6 +3503,8 @@ Secretaria do Planejamento - Gerência da~ Orçsneriül Agrupamentos 11!1 Funç�
 
 Programa de Trabalho R$1,00
 
+Recursos de Todas as Fontes e Transferências
+
 22.000 Secretaria da Educação e Cultura 22.103 . Básica Coordenadoria de Educação Especificação Esf. ! Fonte Total Pessoal e Juros e Outras Investimentos ! Inversões Amortização Outras i Encargos Encargos da Despesas Financeiras 1 da Dívida Despesas de
 
 Sociais Divida Correntes 1 Capttal
@@ -3313,6 +3527,8 @@ Secretaria do Planejamento • Gerência de PnvamaçãoO.ça11allàie Agrupament
 
 Programa de Trabalho R$1,00
 
+Recursos de Todas as Fontes e Transferências
+
 22.000 Secretaria da Educação e Cultura 22.104 Coordenadoria de Educação de Jovens e Adultos Especificação Esf. ' Fonte Total Pessoal e Juros e Outras Investimentos 1 Inversões Amortização 1 Outras Encargos Encargos da Despesas ; Financeiras da Dívida ! Despesas de Sociais Divida Correntes Capoal
 
 IEI Educação 1.569.430 3.000 ! 1.542.930 23.500 li! Educação de Jovens e Adultos 1.569.430 : 3.000 1.542.930 23.500 l!!I Desenvolvimento da Educação de Jovens e 1.569.430 . 3.000 1.542.9301 23.500 Adultos IQI Expandir a capacidade de atendimento do Sistema Educacional através da oferta de projetos suplência Funda me
@@ -3322,6 +3538,8 @@ IEI Educação 1.569.430 3.000 ! 1.542.930 23.500 li! Educação de Jovens e Adu
 Seaetaria do Planeja'nento - Ger6nci8 de~ Orçmnenl\*ia Agrupamentos 11!11 Função l!!I Programa Núcleo Central de lnformáüca - Sistema de Elaboraçlo Oicanalláia Ili SubFunção liil Objetivo do Programa 1-:..- -4 ,,
 
 Programa de Trabalho R$ 1,00
+
+Recursos de Todas as Fontes e Transferências
 
 22.000 Secretaria da Educação e Cultura 22.105 Coordenadoria do Ensino Médio Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos 1 Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de Sociais Dívida Correntes Capttal
 
@@ -3341,6 +3559,8 @@ Seaetaria do Plalejamento - Gerência de~ Orçamerdria Agrupamentos 1f1 Função
 
 Programa de Trabalho R$1,00
 
+Recursos de Todas as Fontes e Transferências
+
 22.000 Secretaria da Educação e Cultura 22.106 Coordenadoria de Assistência ao Educando Especificação Esf. Fonte 1 Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Divida Correntes Capital
 
 l!'I Educação 6.916.426 26.900 6.889.526 i 00 Ensino Fundamental 5.660.976 26.900 5.634.076 li!l Assistência ao Educando 5.660.976 26.900 5.634.076 l!íl Garantir aos estudantes do Ensino Fundamental condições necessárias para sua manutenção, rendimento e melhoria da aprendizagem escolar. ' 1 i
@@ -3359,6 +3579,8 @@ Seaetaria do Planejanento - Ger6rx:ia de Pro(p'amaÇão Orçamentéria Agrupamen
 
 Programa de Trabalho R$1,00
 
+Recursos de Todas as Fontes e Transferências
+
 22.000 Secretaria da Educação e Cultura 22.106 Coordenadoria de Assistência ao Educando Especificação Esf. Fonte ! Total Pessoal e Juros e Outras Investimentos · Inversões i Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de Sociais Dívida Conentes Capital
 
 [!il Garantir aos estudantes do Ensino Fundamental condições necessárias para i sua manutenção. rendimento e melhoria da aprendizagem escolar. 12.362.5147-2.052 Fis. 1.213.450 1.213.450 Concessão de Bolsas de Estudo para o Ensino 000 1.213.450 1 1.213.450 Médio i 12.362.5147-2.060 Fis. 42.000 42.000 Assistência Financeira à Casa de Estudante 000 42.000 42.000 '1 \*Manter casa (un) = 1 i L .. ! ... l 1 ~ --- ·~ -- 6.916.426 26.900: 6.889.5261 6.916.426 26.9001 6.889.526: i 1 1 1
@@ -3366,6 +3588,8 @@ Programa de Trabalho R$1,00
 Seaetaria do Pla'lajamento - Gerência de PrtllJamaçlo Orçanantária Agrupamentos lí'J Função ~ Programa Núcleo Central de Informática - Sistema de Elabcraçlo Orçanenlâia lil SubFunção l!il Objetivo do Programa ,\_,. ~
 
 Programa de Trabalho R$ 1,00
+
+Recursos de Todas as Fontes e Transferências
 
 22.000 Secretaria da Educação e Cultura 22.107 Coordenadoria de Educação Especial Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Divida Correntes Caprtal IEI Educação 228.618 169.618 59.000 00 Ensino Fundamental 228.618 169.618 59.000 lfl Educaçao Especial 228.618 ; 169.618 59.000. IQI Oferecer condições de atendimento à crianças Portadores de Necessidades Especiais de aprendizagem. i
 
@@ -3378,6 +3602,8 @@ TOTAL Fiscal 228.618. 228.618 1 . : 169.618 169.6181 59.000 59.0001 ·-1 -- ----
 Seaetaria do Planejamento - Gerência de f>ro!7amaçio Orçanentária Agrupamentos lfl Função (fl Programa Núcleo Central de Informática - Sistema da Elaboração Ofçamentália lil SubFunção l!il Objetivo do Programa 1" .~ ~·
 
 Programa de Trabalho R$1,00
+
+Recursos de Todas as Fontes e Transferências
 
 22.000 Secretaria da Educação e Cultura 22.108 Coordenadoria de Educação Fisica e Desportos Especificação Esf. Fonte 1 Total 1 Pessoal e Juros e Outras Investimentos 1 Inversões Amortização Outras · Encargos Encargos da Despesas Financeiras j da Dívida Despesas de i [ Sociais Dívida Correntes 1 Capttal
 
@@ -3396,6 +3622,8 @@ Ili Desporto e Lazer 100.000 100.000 l!J Desporto de Rendimento 100.000 100.000 
 Secretaria do Planejamento - Gerência de Progranaçlo()rça'r16iltáW Agrupamentos mi Função lfl Programa NUcteo Central de Informática - Sistema de Elaboração Orçana ltã ia Ili SubFunção liil Objetivo do Programa µ.. -< --\.\
 
 Programa de Trabalho R$ 1,00
+
+Recursos de Todas as Fontes e Transferências
 
 22.000 Secretaria da Educação e Cultura 22.108 Coordenadoria de Educação Física e Desportos Especificação Esf. Fonte Total Pessoal e ! Juros e Outras Investimentos · Inversões Amortização Outras Encargos : Encargos da Despesas Financeiras da Dívida Despesas de Sociais Divida Correntes Capnal 1 '
 
@@ -3422,6 +3650,8 @@ Seaetariado Planejanento - Gertnc:iada F'foWanaçlo Oiça11&ilili& Agrupamentos 
 TOTAL: 2.026.000
 
 Programa de Trabalho R$1,00
+
+Recursos de Todas as Fontes e Transferências
 
 22.200 Secretaria da Educação e Cultura - Entidades Supervisionadas 22.201 Fundação Espaço Cultural da Paraiba Especificação Esf. 1 Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Divida 1 Correntes Capital
 
@@ -3453,6 +3683,8 @@ Fis. ' 150.000 10.000 'undação Espaço Cultural 000 150.000 10.000
 
 Programa de Trabalho R$1,00
 
+Recursos de Todas as Fontes e Transferências
+
 22.200 Secretaria da Educação e Cultura - Entidades Supervisionadas 22.201 Fundação Espaço Cultural da Paraíba Especificação 1 Est. Fonte Total Pessoal e Juros e Outras : Investimentos Inversões i Amortização Outras i Encargos ' Encargos da Despesas 1 Financeiras da Divida Despesas de Sociais Dívida Correntes 1
 
 Caprtal ;
@@ -3476,6 +3708,8 @@ Fiscal
 Seaetaria do Piane;amento - Gerlncia de Pnvamação Orçamentãria Agrupamentos 11!1 Função 1!J Programa Núc:leO Central de Informática - Sistema de ElaboraçloO.ca1•1táiia lil SubFunção li!I Objetivo do Programa ..... Q) 1-
 
 Programa de Trabalho R$1,00
+
+Recursos de Todas as Fontes e Transferências
 
 22.000 Secretaria da Educação e Cultura 22.201 Fundação Espaço Cultural da Paraíba Especificação Esf. Fonte Total ' Pessoal e Juros e Outras Investimentos Inversões Amortização Outras ! Encargos Encargos da Despesas Financeiras da Divida Despesas de Sociais Dívtda Correntes Capna1 ' 1
 
@@ -3502,6 +3736,8 @@ Manutenção de Serviços Administrativos 1 000 886.000 726.000 150.000 10.000 1
 Agrupamentos li 1çã• IP] og lnformética - Sistema de Elaboração Orçanentária Núcleo Central de . Ili SubFunção l!il Objetivo do Programa L.-. Cü \J
 
 Programa de Trabalho R$1,00
+
+Recursos de Todas as Fontes e Transferências
 
 22.000 Secretaria da Educação e Cultura 22.201 Fundação Espaço Cultural da Paraíba Especificação j Esf. Fonte Totaf Pessoal e Juros e Outras Investimentos Inversões Amortização 1 Outras Encargos i Encargos da Despesas Financeiras da Dívida Despesas de 1 Sociais j Dívida Correntes i Capttal
 
@@ -3531,7 +3767,7 @@ RESUMO GERAL DA RECEITA R$ 1,00 Recursos de todas as Fontes 22-200 Secretaria da
 
 TOTAL: 275.800
 
-Programa de Trabalho R$1,00
+Programa de Trabalho R$1,00 Recursos de Todas as Fontes e Transferências
 
 22.200 Secretaria da Educação e Cultura - Entidades Supervisionadas 22.203 Fundação Casa de José Américo Especificação Esf. 1 Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
 
@@ -3553,6 +3789,8 @@ Seaetaria do p~ - Gerh:ia de f'rc9anaçlo Orçanenléria Agrupamentos 1EJ Funç�
 
 Programa de Trabalho R$1,00
 
+Recursos de Todas as Fontes e Transferências
+
 22.200 Secretaria da Educação e Cultura - Entidades Supervisionadas 22.203 Fundação Casa de José Américo Especificação Esf. Fonte Total Pessoal e 1 Juros e Outras ! Investimentos Inversões 1 Amortização Outras Encargos ' Encargos da Despesas Financeiras 1da Divida Despesas de Sociais i Divida Correntes Capnal 1 1 ' 28.846.0000-7.823 Operações Especiais a Cargo da Fundação Casa é Américo
 
 Fis. i
@@ -3564,6 +3802,8 @@ i TOTAL Fiscal L 268.8001 268.800 ---- - 179.2001 179.200 - -- - 84.600, 84.600 
 Seaetaria do Planejamento • Gerência de Pnvamaçao Orçanentàia Agrupamentos (EI Função ll!J Programa Núcleo Central de Informática • Sistema de Elaboraçlo Orçanerüria l!I SubFunção liil Objetivo do Programa '.>. J'J ]'
 
 Programa de Trabalho R$ 1,00
+
+Recursos de Todas as Fontes e Transferências
 
 22.000 Secretaria da Educação e Cultura 22.203 Fundação Casa de José Américo Especificação Esf. ! Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Divida Correntes Capital
 
@@ -3593,6 +3833,8 @@ Secretaria do Planejamento • Gertnciade Progranaç1o Orçan.alláia Agrupament
 
 Programa de Trabalho R$1,00
 
+Recursos de Todas as Fontes e Transferências
+
 22.000 Secretaria da Educação e Cultura 22.203 Fundação - Casa de José Américo Especificação Esf. Fonte Total 1 Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de
 
 Sociais Dívida Correntes Capital i '
@@ -3616,6 +3858,8 @@ RESUMO GERAL DA RECEITA R$ 1,00 Recursos de todas as Fontes 22-200 Secretaria da
 TOTAL: 35.245.119
 
 Programa de Trabalho R$ 1,00
+
+Recursos de Todas as Fontes e Transferências
 
 22.200 Secretaria da Educação e Cultura - Entidades Supervisionadas 22.204 Universidade Estadual da Paraíba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de Sociais Divida Correntes Capita!
 
@@ -3643,6 +3887,8 @@ Secretaria do Planejamento • Gerência da Progranação 0rçmtentni Agrupament
 
 Programa de Trabalho R$ 1,00
 
+Recursos de Todas as Fontes e Transferências
+
 22.200 Secretaria da Educação e Cultura - Entidades Supervisionadas 22.204 Universidade - - - Estadual da- Paraíba Especificação Esf. 1 Fonte 1 Total 1 Pessoal e Juros e Outras Investimentos Inversões Amortização Outras ! Encargos Encargos da Despesas Financeiras da Dívida Despesas de i 1 1 Sociais Dívida Correntes Capital 1 ! '
 
 IEI Informatizando a Universidade Estadual da 27.840 27.840: '
@@ -3663,6 +3909,8 @@ Seaetaria do Planejamento - Gerência de~ Orçamentãria Agrupamentos 1f1 Funç�
 
 Programa de Trabalho R$1,00
 
+Recursos de Todas as Fontes e Transferências
+
 22.200 Secretaria da Educação e Cultura - Entidades Supervisionadas 22.204 Universidade Estadual da Paraíba Especificação Esf. Fonte Total Pessoa/e Juros e Outras Investimentos : Inversões Amortização ! Outras 1 Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes ' Capital i ' 1
 
 ' : l!!l Ampliar e atualizar o acervo da Biblioteca ' i Central. !
@@ -3676,6 +3924,8 @@ Secretaria do Planejamento - Gerência da ~ Orçamentária Agrupamentos l!lJ Fun
 (-: \V
 
 Programa de Trabalho R$1,00
+
+Recursos de Todas as Fontes e Transferências
 
 22.200 Secretaria da Educação e Cultura • Entidades Supervisionadas 22.204 --- -- - Universidade ----- - Estadual ------ - - ------- da Paraíba -- - ----- Especificação Esf. i Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da , Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capttal
 
@@ -3698,6 +3948,8 @@ i \_ \_ \_ \_ \_ \_ \_ \_L\_ ---
 Secretaria do Planejanento - Getência de Prognnação Orçanentária Agrupamentos (EI Função l!l Programa NUcleo Central de Informática - Sistema de Elaboração Orçamentéria l!I SubFunção 121 Objetivo do Programa L.. UJ lN
 
 Programa de Trabalho R$1,00
+
+Recursos de Todas as Fontes e Transferências
 
 22.000 Secretaria da Educação e Cultura 22.204 Universidade Estadual da Paraíba - -
 
@@ -3725,6 +3977,8 @@ l!il Recuperar e ampliar a rede tisica da Instituição para adequá-la ao novo 
 
 Programa de Trabalho R$1,00
 
+Recursos de Todas as Fontes e Transferências
+
 22.000 Secretaria da Educação e Cultura 22.204 Universidade Estadual da Paraíba j Esf. t Especificação Fonte Total Pessoal e 1 Juros e Outras ! Investimentos 1 Inversões Amortização 1 Outras 1 Encargos Encargos da Despesas 1 Financeiras da Dívida Despesas de Sociais Divida Correntes 1
 
 Capital
@@ -3751,6 +4005,8 @@ lil SubFunção llil Objetivo do Programa '- L· e·
 
 Programa de Trabalho R$1,00
 
+Recursos de Todas as Fontes e Transferências
+
 22.000 Secretaria da Educação e Cultura 22.204 Universidade Estadual da Paraiba Especificação j Est.l Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras 1 1 Encargos Encargos da Despesas Financeiras da Dívida Despesas de ' Sociais Dívida Correntes Capital
 
 121 Promover educação continuada para profissionais em efetivo exercício na rede pública de educação básica. 12.362.5077-2.468 Fis. 95.745 1 14.545 81.200 Formação Continuada para Professores da 082 95.745 i 14.545 . 81.200 --- ~
@@ -3773,6 +4029,8 @@ Sea'etaria do p~ • Gen\ncia de Pn:va'nação OrçmnanllWI Agrupamentos !) Fun�
 
 Programa de Trabalho R$1,00
 
+Recursos de Todas as Fontes e Transferências
+
 22.000 Secretaria da Educação e Cultura 22.204 Universidade Estadual da Paraíba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos i Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de Sociais Dívida Correntes Capital
 
 l!il Coletar, selecionar e disponibilizar dados 1 1 ' para orientar o processo decisório na Universidade Estadual da Paraíba. 12.364.5076-2.068 Fis. 10.304 5.244 5.060: Avaliação Interna e Externa 000 i 10.304 5.244 5.060 \*Avaliar cursos de graduação (un) = 24
@@ -3791,6 +4049,8 @@ l:l ..,;
 
 Programa de Trabalho R$1,00
 
+Recursos de Todas as Fontes e Transferências
+
 22.000 Secretaria da Educação e Cultura 22.204 Universidade Estadual da Paraíba ! Especificação Esf. : Fonte Total ! Pessoal e Juros e Outras Investimentos 1 Inversões Amortização Outras Encargos Encargos da Despesas 1 Financeiras da Divida Despesas de Sociais Dívida Correntes Capttal ' . ~ Extensão Universttária ' 60.106 i 17.771 1 ' 22.177 20.158 '
 
 Ili! Desenvolver e aperfeiçoar o ensino, i i ! visando a adaptação do profissional às : necessidades e probelmas das regiões '' 1 bem como a integração das Universidades i 1 ' na comunidade.
@@ -3806,6 +4066,8 @@ l!iJ Contribuir para a erradicação do analfabetismo na Paraiba. 12.366.5078-2.
 liil Erradicar o analfabetismo na Paraiba. i Secretaia do Planejamento - Gerência de Propmaçlo Orçarnen#ia Agrupamentos mi Função ~ Programa Nü::leo Central de lnformét;ca - Sistema d& Elaboração Orçsnentéria Ili SubFunção 1§1 Objetivo do Programa ...... \D CP
 
 Programa de Trabalho R$ 1,00
+
+Recursos de Todas as Fontes e Transferências
 
 22.000 Secretaria da Educação e Cultura 22.204 Universidade Estadual da Paraíba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos 1 Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
@@ -3823,7 +4085,7 @@ TOTAL 35.245.119 31.611.668' 3.119.734 513.717 1 r·------ Fiscal 35.237.119 31.
 
 TOTAL: 157.500
 
-Programa de Trabalho R$ 1,00
+Programa de Trabalho R$ 1,00 Recursos de Todas as Fontes e Transferências
 
 22.200 Secretaria da Educação e Cultura - Entidades Supervisionadas 22.205 Fundação Casa do Estudante da Paraíba >
 
@@ -3847,6 +4109,8 @@ Secretaria do Planejamento - Gerência de Progrwnação Orçamentéria Agrupamen
 
 Programa de Trabalho R$1,00
 
+Recursos de Todas as Fontes e Transferências
+
 22.000 Secretaria da Educação e Cultura 22.205 Fundação Casa do Estudante da Paraíba Especificação Esf. Fonte 1 Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de
 
 Sociais Divida Correntes Capoal
@@ -3860,6 +4124,8 @@ lfl Educação 156.500 i 64.600 70.900 21.0001 Ili Administração Geral 96.900.
 Seaetalia do Pianeiamento - Gerência de P~ Orçamentária Núcleo Central de Informática - Sistema de Etaboração Orçamentária Agrupamentos L lfl Função ~ Programa 1,\) l!I SubFunção !!li Objetivo do Programa o N
 
 Programa de Trabalho R$1,00
+
+Recursos de Todas as Fontes e Transferências
 
 22.000 Secretaria da Educação e Cultura 22.205 Fundação Casa do Estudante da Paraíba Especificação Esf. 1 Fonte Total Pessoal e Juros e Outras Investimentos Inversões 1 Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
@@ -3878,6 +4144,8 @@ RESUMO GERAL DA RECEITA ~~ oli R$ 1,00 Recursos de todas as Fontes 22-200 Secret
 TOTAL: 170.000
 
 Programa de Trabalho R$1,00
+
+Recursos de Todas as Fontes e Transferências
 
 22.200 Secretaria da Educação e Cultura - Entidades Supervisionadas 22.206 Fundação Emani Sátyro Especificação Esf. Fonte Total Pessoal e Juros e 1 Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de
 
@@ -3900,6 +4168,8 @@ Fis. 12.500 500 11.000 1.000 000 12.500 500 11.000 1.000
 TOTAL Fiscal Secretaria do Planejamento • Gerência de Prtvwnaçio Orçamentária Núcleo Central de lnfonnéüc:a - Sistema de Elaboraçlo Orçamentária Agrupamentos mJ Função ll!l Programa :~ Ili SubFunção liil Objetivo do Programa '::.) ln
 
 Programa de Trabalho R$1,00
+
+Recursos de Todas as Fontes e Transferências
 
 22.000 Secretaria da Educação e Cultura 22.206 Fundação Emani Sátyro Especificação Esf. Fonte Total Pessoal e Juros e Outras 1 Investimentos Inversões Amortização Outras
 
@@ -3926,6 +4196,8 @@ Reparos e Conservação de Veiculas 000 2.000 1
 lanejamento • Gerência de Programaçlo Oiçatwwilãia Agrupamentos l!!I Função 1!!1 Prog NUdeo Centrar de lofonnática • Sistema de Elaboração Orçmnenlá"ia 'i\) lil SubFunção liil Objetivo do Programa o º"
 
 Programa de Trabalho R$ 1,00
+
+Recursos de Todas as Fontes e Transferências
 
 22.000 Secretaria da Educação e Cultura 22.206 Fundação Emani Sãtyro Especificação Esf. Fonte j Total Pessoal e Juros e 1
 
@@ -3963,6 +4235,8 @@ TOTAL: 3.671.100
 
 Programa de Trabalho R$ 1,00
 
+Recursos de Todas as Fontes e Transferências
+
 22.200 Secretaria da Educação e Cultura - Entidades Supervisionadas 22.208 Fundação Centro Integrado de Apoio ao Portador de Deficiência Especificação Esf. 1 Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de Sociais Dívida Correntes Capital
 
 l!'.l Administração 2.500 2.500 l1l Administração Geral 2.500 2.500 l!!I Apoio Administrativo 2.500 i 2.500 l!il Promover ações de apoio governamental. 04.122.5001-2.840 Fis. 2.500: 2.5001 Atividades a Cargo da Fundação Centro Integrado 000 2.500 1 2.500 l!'.l E'1f'u~§~RJº Portador de Deficiência 1.036.500 921.700 91.400 23.4001
@@ -3977,6 +4251,8 @@ Seaetaria do Planejamento • Gerência de Pn;vanação Oiça1161dália Núcleo 
 
 Programa de Trabalho R$1,00
 
+Recursos de Todas as Fontes e Transferências
+
 22.200 Secretaria da Educação e Cultura - Entidades Supervisionadas 22.208 Fundação Centro Integrado de Apoio ao Portador de Deficiência Especificação 1 Esf. 1 Fonte Total Pessoal e Juros e Outras ' Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capltal
 
 li!I Apoio ao Portador de Necessidades 27.100 i 1.500 16.300 9.300 Especiais ' !
@@ -3990,6 +4266,8 @@ Operações Especiais a Cargo da Fundação Centro 000 42.000 42.000 ..L ---- T.
 Seaetaria do Planejamento - Gerência de Programação Olça11& . . ia Agrupamentos 1f1 Função ~ Programa Núcleo Central de Informática - Sistema de Elaboração ôrçmi61 ltéi ia I\\_:· µ.. lil SubFunção l!i Objetivo do Programa o
 
 Programa de Trabalho R$ 1,00
+
+Recursos de Todas as Fontes e Transferências
 
 22.000 Secretaria da Educação e Cultura 22.208 Fundação Centro Integrado de Apoio ao Portador de Deficiência
 
@@ -4012,6 +4290,8 @@ lfl Apoio Administrativo 2.500 2.5001
 Programação Oiça•• .. ia NUcleo Central de Informática - Sistema de Elaboraçlo Orçarna dá ia Agrupamentos 1!11 Função 1!J Prog ~ lil SubFunção !ili Objetivo do Programa ·~ f-"-
 
 Programa de Trabalho R$ 1,00
+
+Recursos de Todas as Fontes e Transferências
 
 22.000 Secretaria da Educação e Cultura 22.208 Fundação Centro Integrado de Apoio ao Portador de Deficiência Especificação - Esf Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras 1' Encargos Encargos da Despesas Financeiras da Dívida Despesas de ! Sociais Oivtda Correntes Capttal .
 
@@ -4041,6 +4321,8 @@ Secretaria do PIEriejamento - Qrincia da fln:vamaçloO.ça11&11ãiia Agrupamento
 
 Programa de Trabalho R$ 1,00
 
+Recursos de Todas as Fontes e Transferências
+
 22.000 Secretaria da Educação e Cultura 22.208 Fundação Centro Integrado de Apoio ao Portador de Deficiência Especificação Esf. Fonte Total Pessoal e Juros e ' Outras Investimentos Inversões Amortização1 Outras 1 da Dívida 1 Despesas de Encargos Encargos da Despesas Financeiras Sociais i Divtda Correntes Capital
 
 12.367.5116-2.007 Fis. 35.700 i' 30.700 5.000 Reabilitação da Pessoa Portadora de Deficiência i 000 2.000 2.000 • Assistir ao portador de deficiência (pessoa) = 070 33.700 28.700 5.000 35.700 ' i 12.367.5116-2.481 Fis. 85.000 48.000. 37.000 Manutenção das Escolas Especializadas e 000 2.400 2.400 J~H~~~ .li8.l'~?/íl.i\'iia> = 638 082 82.600 45.600 37.000
@@ -4063,6 +4345,8 @@ f'laneiamenlo - Ger6ncia da Programaçlo 0.Ç&il& . . i& Agrupamentos Ili 1çã 
 
 Programa de Trabalho R$1,00
 
+Recursos de Todas as Fontes e Transferências
+
 22.000 Secretaria da Educação e Cultura 22.208 Fundação Centro Integrado de Apoio ao Portador de Deficiência Especificação ! Esf. Fonte 1 Total Pessoal e Juros e Outras Investimentos : Inversões Amortização Outras Encargos Encargos da ! Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital 1 ! i i !
 
 6.8001
@@ -4077,7 +4361,7 @@ Secretaria do Planejamento - GerlnCia de Programação ()rçanen\*ia Agrupamento
 
 TOTAL: 236.700
 
-Programa de Trabalho R$ 1,00
+Programa de Trabalho R$ 1,00 Recursos de Todas as Fontes e Transferências
 
 22.200 Secretaria da Educação e Cultura - Entidades Supervisionadas 22.209 Instituto do Patrimônio Histórico e Artistico do Estado da Paraíba Especificação Esf. ~ Fonte 1 Total Pessoal e 1 Juros e Outras Investimentos Inversões Amortização j Outras ! Encargos Encargos da Despesas Financeiras da Dívida ! Despesas de Sociais ' Divida Correntes Capltal
 
@@ -4087,15 +4371,15 @@ Programa de Trabalho R$ 1,00
 
 Seaetaria dO Planejamento - Gerência de Progranaçlo O.ça1M11üia Agrupamentos mJ Função li!I Programa Nücleo Central de Informática • Sistema de Elaboração Oiça1M11dãia ' ·- ''\ lil SubFunção fQI Objetivo do Programa Úí
 
-Programa de Trabalho R$1,00
-
-.~--- \_, ---------- =----...:=-----~
+Programa de Trabalho R$1,00 Recursos de Todas as Fontes e Transferências .~--- \_, ---------- =----...:=-----~
 
 TOTAL 159.800 1 43.900 1 - --9820~ 1 17.700 Fiscal 159.~.900 ~8.200\_L\_. 17.700
 
 Seaetariado Planejamento - Getênciade Pl'tlgnm8Çlo O.ça11&dái& Agrupamentos mJ Função l!!l Programa NUcleo Central de lnformátK:a - Sistema de Elaboração Orçanerdria iJ Ili SubFunção liil Objetivo do Programa '- i{
 
 Programa de Trabalho R$ 1,00
+
+Recursos de Todas as Fontes e Transferências
 
 22.000 Secretaria da Educação e Cultura 22.209 Instituto do Patrimônio Histórico e Artistico do Estado da Paraiba Especificação Esf. 1 Fonte Total Pessoal e 1 Juros e Outras Investimentos Inversões Amortização Outras Encargos 1 Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Caprtal
 
@@ -4106,6 +4390,8 @@ IB Cultura 236.700 43.900 1 111.900 80.9001 lil Administração Geral 147.600 29
 Seaetaria do Planejanento - Gertncia de Programação OrçmnerUri8 Agrupamentos 11!1 Função im Programa Núdeo Central de Informática • Sistema de Elaboração Oiça•• ~ia li! SubFunção liii Objetivo do Programa ': \) ..... •J)
 
 Programa de Trabalho R$ 1,00
+
+Recursos de Todas as Fontes e Transferências
 
 22.000 Secretaria da Educação e Cultura 22.209 Instituto do Patrimônio Histórico e Artístico do Estado da Paraíba
 
@@ -4131,6 +4417,8 @@ Seaetaria do Planejamento - Gerência de Progranaçlo Orçanerdria Agrupamentos 
 
 Programa de Trabalho R$1,00
 
+Recursos de Todas as Fontes e Transferências
+
 22.000 Secretaria da Educação e Cultura 22.901 Fundo de Desenvolvimento da Cultura Especificação Esf. ! Fonte i Total Pessoal e Juros e Outras l Investimentos ! Inversões Amortização 1 Outras 1 i Encargos Encargos da Despesas Financeiras 1 da Divida 1 Despesas de Sociais Dívida i Correntes i Capital i 1 1 ! ' ll1I Cultura 1 364.800 1.700 360.000 3.100
 
 111 Difusão Cultural 364.800 1.700 1 360.000 1 3.100 li!! Progrma Estadual de Incentivo à Cultura 364.800 1.700 360.000 3.100 1§1 Incentivar a produção artística e cultural bem como preservar e difundir o patrimônio histórico, artístico e cultural paraibano. 1 1
@@ -4146,6 +4434,8 @@ TOTAL ---364 800 : 1. 700 1 1 360.000 1 3.100 1 i Fiscal [ 364.800 1.700 360.000
 Seaetaria do Ptane;amento - Gerência de Programação~ Agrupamentos ll1J Função 1i!J Programa ' Núcleo Central de Informática - Sistema de Elaboração Orçanei dá ia Ili SubFunção l!il Objetivo do Programa 1--
 
 Programa de Trabalho R$ 1,00
+
+Recursos de Todas as Fontes e Transferências
 
 23.000 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia 23.101 Gabinete do Secretário
 
@@ -4168,6 +4458,8 @@ lfl Apoio Administrativo 64.000 39.000 25.000 IQI Promover ações de apoio gove
 'lanejamento - GerênciadeProgramaçlo0iça11altáiia NUcleo Central de Informática - Sistema de Elaboraçlo Orçamentária Agrupamentos lrl Funçã· lf] Prog . 'V li! SubFunção 1§1 Objetivo do Programa
 
 Programa de Trabalho R$1,00
+
+Recursos de Todas as Fontes e Transferências
 
 23.000 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia 23.101 . Gabinete --- --- do - - - - Secretário ~-
 
@@ -4209,6 +4501,8 @@ i i 19.572.5128-2.431 Fis. 6.000 6.000 ' i Prospecção Mercadológica 000 6.000
 
 Programa de Trabalho R$1,00
 
+Recursos de Todas as Fontes e Transferências
+
 23.000 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia 23.101 Gabinete do Secretário Especificação Esf. 1 Fonte Total Pessoal\_eT\_\_\_J~-ros e--- Out~~--; lnvesti~~tos - - lnve;~~ Amortização Outras Encargos Encargos da Despesas Financeiras ' da Dívida Despesas de Sociais Dívida Correntes Capital
 
 l!I Difusão do Conhecimento Cientifico e 1.143.300 19.000 1 148.500 975.800 Tecnológico [f] Tecnologia a Serviço das Micro e Pequenas 747.000 ' 9.000. 104.000. 634.000 Empresas lº1 Promover a difusão e inovação tecnológica entre às micro e pequenas empresas da Paraíba.
@@ -4231,6 +4525,8 @@ Ili SubFunção liil Objetivo do Programa \_!, \_\_
 
 Programa de Trabalho R$ 1,00
 
+Recursos de Todas as Fontes e Transferências
+
 23.000 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia 23.101 Gabinete do Secretãrio Especificação Esf. Fonte j Total 1 Pessoale Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de 1 Sociais Dívida Correntes Capital
 
 ! 19.573.5124-2.420 Fis. 105.000 3.000 42.000 60.000 li
@@ -4248,6 +4544,8 @@ lfl Programa Paraibano de Tecnologias 396.300 ! 10.000 44.500 341.800 Apropriada
 Sec:retaia do Planejamento - Gerência de Pragramaçlo Orçanenlá1ll Agrupamentos 11!1 Função l!!I Programa NUcleo Central de lnfonnética - Sistema de Elabonlçlo Oiça1• lt6i i& Ili SubFunção l!il Objetivo do Programa ..J . ~ r;,
 
 Programa de Trabalho R$1,00
+
+Recursos de Todas as Fontes e Transferências
 
 23.000 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia 23.101 Gabinete do Secretário Especificação Esf. 1
 
@@ -4275,6 +4573,8 @@ Secretaria do Planeianento - Gerência de ~ação Oiça11&11át6 Agrupamentos mi
 
 Programa de Trabalho R$1,00
 
+Recursos de Todas as Fontes e Transferências
+
 23.000 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia 23.102 Gerência de Desenvolvimento Industrial e Comercial Especificação Esf. : Fonte Total Pessoal e Juros e Outras 1 Investimentos j Inversões Amortização Outras Encargos Encargos da Despesas 1 Financeiras da Dívida Despesas de Sociais Divida Correntes ! Capital i
 
 IÊI Indústria 415.000 115.000 300.000 l!l Promoção Industrial 415.000 115.000. 300.000 1 li lfl Oportunidades de Trabalho no Setor Industrial 415.000 115.000 300.000 l!il Criar mecanismos de atração para novos investimentos no Estado da Paraíba. 22.661.5126-2.032 Fis. 110.000 110.000 Capacitação de Recursos Humanos no Setor 000 110.000 110.000 •'WJn\Wf>profissionais do turismo (pessoa)= 50.000 22.661.5126-2.355 Fis. i 305.000 5.000 300.000 Apoio ao Centro Tecnológico de Couro e Calçados 000 305.000 5.000 300.000 •Concluir incubadora de couros e calçados (eqpto) = 1
@@ -4290,6 +4590,8 @@ RESUMO GERAL DA RECEITA R$ 1,00 Recursos de todas as Fontes 23-200 Secretaria da
 TOTAL: 7.550.000
 
 Programa de Trabalho R$ 1,00
+
+Recursos de Todas as Fontes e Transferências
 
 23.200 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia - Entidades Supervisionadas 23.201 Companhia de Desenvolvimento da Paraíba Especificação Esf. Fonte Total Pessoal e 1 Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas 1 Financeiras da Divida Despesas de Sociais Dívida Correntes Capijal
 
@@ -4311,6 +4613,8 @@ lc•
 
 Programa de Trabalho R$1,00
 
+Recursos de Todas as Fontes e Transferências
+
 23.200 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia - Entidades Supervisionadas 23.201 Companhia de Desenvolvimento da Paraiba Especificação 1 Esf. Fonte Total ] Pessoal e Juros e 1 Outras ; Investimentos Inversões ! Amortização Outras 1 Encargos Encargos da Despesas , Financeiras da Divida Despesas de Sociais Dívida Correntes 1 Capnal
 
 '
@@ -4322,6 +4626,8 @@ Seaelaria cio Planejamento - Gerência de Progranação Orçanentâia Agrupament
 e~. C!
 
 Programa de Trabalho R$ 1,00
+
+Recursos de Todas as Fontes e Transferências
 
 23.200 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia ·Entidades Supervisionadas 23.201 Companhia de Desenvolvimento da Paraíba Especificação Esf. Fonte 1 Total Pessoal e Juros e ! Outras Investimentos Inversões 1 Amortização Outras ! Encargos Encargos da Despesas Financeiras da Dívida Despesas de i i ' Sociais Dívida Correntes ' Capital
 
@@ -4338,6 +4644,8 @@ TOTAL Fiscal [ 205.000 1 205~ .~\_\_\_l\_. 75.000 1 75.0001 40-:ooor . . 40.o~\_
 Seaetaria do Planejamento • Gerência de Progranação Orçanentáia Agrupamentos ll!il Função [!I Programa NUcleo Central de Informática • SiStana de Elaboração Orçam.una lil SubFunção lill Objetivo do Program; (!, )-"-
 
 Programa de Trabalho R$ 1,00
+
+Recursos de Todas as Fontes e Transferências
 
 23.000 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia 23.201 Companhia de Desenvolvimento da Paraíba Especificação 1 Esf. Fonte i Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Divida Correntes Capital
 
@@ -4361,6 +4669,8 @@ Secretaia do Planejamento - Gerência de f'rowamaçio Orçamentâria Agrupamento
 
 Programa de Trabalho R$1,00
 
+Recursos de Todas as Fontes e Transferências
+
 23.000 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia 23.201 Companhia de Desenvolvimento da Paraíba Especificação Esf. j Fonte 1 Total Pessoal e Juros e Outras l Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Divida Correntes Caprtal . ' ' ! 22.126.5001-2.023 Fis. 1 1 310.000 110.000 200.000: 1
 
 Serviços de Processamento de Dados e 070 ! 310.000 110.000 200.000 : i i' ! J9'f8-'ií!iuipamentos (un) = 40 i' lil Formação de Recursos Humanos 470.000 460.000 10.000 i 1' lfl Apoio Administrativo i ! 470.000 460.000 10.000 '
@@ -4381,6 +4691,8 @@ lfl Apoio à Produção Animal 90.000 65.000 25.000 l!il Contribuir para o desen
 
 Programa de Trabalho R$1,00
 
+Recursos de Todas as Fontes e Transferências
+
 23.000 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia 23.201 Companhia de Desenvolvimento da Paraíba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos ! Inversões 1 Amortização Outras Encargos Encargos da Despesas Financeiras . da Divida Despesas de Sociais Divida Correntes Capital
 
 lfl Apoio à Indústria na Paraíba 120.000 20.0001 100.0001 121 Promover o desenvolvimento industrial no Estado. 22.661.5040-1.529 Fis. 120.000 20.000 100.000 Desenvolvimento do Setor Industrial 000 5.000 5.000 • Elaborar diagnósticos (un) = 1O 070 115.000 20.000 95.000
@@ -4400,6 +4712,8 @@ Implantação de Infra-Estrutura 000 40.000 40.000 070 150.000 15.000 25.000 110
 Secretaria do Pla'lejamento • Gerência de Programação Orçarnenh!ria Núcleo Cantral de Informática - SiStemade Elaboração Olca11611táii& Agrupamentos IB Função lfl Programa l!I SubFunção liil Objetivo do Program; '1\) 0: -t-...\_
 
 Programa de Trabalho R$ 1,00
+
+Recursos de Todas as Fontes e Transferências
 
 23.000 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia 23.201 Companhia de Desenvolvimento da Paraíba Especificação Esf. Fonte ! Total 1 Pessoal e Juros e i Outras 1 Investimentos 1 Inversões Amortização Outras Encargos 1 Encargos da 1 Despesas ' 1 Financeiras da Divida Despesas de Sociais Dívida Correntes ! ' Capnal
 
@@ -4422,6 +4736,8 @@ RESUMO GERAL DA RECEITA R$ 1,00 Recursos de todas as Fontes 23-200 Secretaria da
 TOTAL: 42.471.000
 
 Programa de Trabalho R$ 1,00
+
+Recursos de Todas as Fontes e Transferências
 
 23.200 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia - Entidades Supervisionadas 23.202 Empresa Paraibana de Turismo S/A Especificação Esf. 1 Fonte Total Pessoal e Juros e Outras ! Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de
 
@@ -4449,6 +4765,8 @@ i Secretaria dO Planejamento - Gerência de Prcvanação Ofçanentãia Agrupamen
 
 Programa de Trabalho R$1,00
 
+Recursos de Todas as Fontes e Transferências
+
 23.200 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia - Entidades Supervisionadas 23.202 Empresa Paraibana de Turismo S/A Especificação Esf. i Fonte Total Pessoal e Juros e Outras Investimentos [ lnve~ Amortização Outras Encargos Encargos da Despesas 1 Financeiras ! da Dívida Despesas de Sociais Dívida Correntes Capttal
 
 23.128.5001-2.835 Fis. 30.000 1 30.000 i Atividades a Cargo da Empresa Paraibana de 000 30.000 i 30.000 .., Turismo S/A w Turismo 40.566.000 50.000 2.948.000 1 37.568.000 liil Programa de Ação para o Desenvolvimento 39.576.000 2.068.000 37.508.000 Turistico na Paraiba - PRODETUR liil Reforçar o potencial turístico da Paraíba pela melhoria das condições de infra-estrutura básica e serviços públicos
@@ -4475,7 +4793,7 @@ Fis. 510.000 40.000 470.000 no 000 480.000 40.000 440.000 1
 
 Seaetaria do Planejamento - Gerência de Programação Orçmnettáia Agrupamentos li!i Função liil Programa Núcleo Central de lnfonnática - Sistema de Elaboração Ol'ÇllTI& ltá ia Ili SubFunção l!il Objetivo do Program: \\;· 0< :J:>
 
-Programa de Trabalho R$1,00
+Programa de Trabalho R$1,00 Recursos de Todas as Fontes e Transferências
 
 23.200 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia - Entidades Supervisionadas 23.202 Empresa Paraibana de Turismo S/A Especificação 1 Esf. ! Fonte ; Total ! Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Divida 1 Correntes Capttal
 
@@ -4493,6 +4811,8 @@ Secretaria do Planejamento - Gertncia de PnvamaçAo Orçamerdria Agrupamentos ~ 
 
 Programa de Trabalho R$1,00
 
+Recursos de Todas as Fontes e Transferências
+
 23.000 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia 23.202 Empresa Paraibana de Turismo S/A Especificação Esf. 1 Fonte 1 Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de Sociais Dívida Correntes Capital
 
 lfl Administração 10.000 ' 10.000 00 Administração Geral 10.000 10.000 li!l Apoio Administrativo 10.000 • 10.000 IQI Promover ações de apoio governamental. 04.122.5001-2.142 Fis. 10.000 10.000 Formação do Patrimônio do Seividor Público 000 10.000 10.000 lfl Comércio e Serviços 42.357.000 1.086.000 3.658.0001 37.613.000 00 Planejamento e Orçamento 120.000 30.000 90.000 li!l Gestão da Política de Turismo 120.000 1 30.000 90.000 IQI Implementar a politica de turismo do Estado. 23.121.5164-2.230 Fis. 120.000 30.000 90.000 Supervisão e Coordenação da Polltica do Turismo 000 110.000 20.000 90.000 070 10.000 10.000 00 Administração Geral 1.601.000 1.006.000 560.000 35.000 li!l Apoio Administrativo 1.601.000 1.006.000 560.000 35.000 IQI Promover ações de apoio governamental. 23.122.5001-2.066 Fis. 55.000 45.000 10.000 Manutenção de Serviços de Transporte 000 55.000 45.000 10.000
@@ -4506,6 +4826,8 @@ lfl Administração 10.000 ' 10.000 00 Administração Geral 10.000 10.000 li!l 
 Seaetaria do Planejamento - Gerência de ProgramaçloOlça11E111táiia Agrupamentos IEI Função ~ Programa Núcleo Central de Informática - Sistema de Elaboração Orçamerdfia l!I SubFunção IQI Objetivo do Program• i \) -l'-. \j
 
 Programa de Trabalho R$ 1,00
+
+Recursos de Todas as Fontes e Transferências
 
 23.000 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia 23.202 Empresa Paraibana de Turismo S/A Especificação Esf. 1 Fonte Total Pessoal e Juros e Outras Investimentos Inversões ! Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de Sociais Divida 1 Correntes Cap~al
 
@@ -4522,6 +4844,8 @@ Ili Formação de Recursos Humanos 30.000 30.000 li!l Apoio Administrativo 30.00
 1 i Secretarla do Planejamento • Ger6nda de Progwnação Orçsnentélia Agrupamentos lfl Função li!l Programa Nôcleo Central de Informática • Sistema de Elaboração Orçamentáia Ili Subfunção !!li Objetivo do Program; ~'-- !-'"-
 
 Programa de Trabalho R$1,00
+
+Recursos de Todas as Fontes e Transferências
 
 23.000 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia 23.202 Empresa Paraibana de Turismo S/A Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões 1 Amortização Outras Encargos Encargos da Despesas Financeiras 1 da Dívida Despesas de Sociais Divida Correntes Capltal
 
@@ -4544,6 +4868,8 @@ o Turismo Ili! Ofertar bens e serviços aos turistas que demandam ao Estado. i
 Seaetaria do Planejamento • Gerência de Programação Orçamenária Agrupamentos 1f1 Função li!) Programa Núcleo Central de Informática • Sistema de Elaboração Orçamentária Ili SubFunção 191 Objetivo do Programo -'-· \,.\_\_:-
 
 Programa de Trabalho R$1,00
+
+Recursos de Todas as Fontes e Transferências
 
 23.000 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia 23.202 Empresa Paraibana de Turismo S/A Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
@@ -4573,6 +4899,8 @@ TOTAL: 1.276.752
 
 Programa de Trabalho R$1,00
 
+Recursos de Todas as Fontes e Transferências
+
 23.200 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia - Entidades Supervisionadas 23.203 Instituto de Pesos e Medidas Especificação Esf. Fonte ! Total Pessoal e Juros e i Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 IEI Administração 12.880 : 12.880 j l!I Administração Geral 12.880 ' 12.880' lfl Apoio Administrativo 12.880 12.880: IQI Promover ações de apoio governamental. 04.122.5001-2.812 Fis. 12.880 1 12.880 Atividades a Cargo do Instituto de Pesos e Medidas 000 2.080 2.080 058 10.800 10.800
@@ -4586,6 +4914,8 @@ Secretaria do Plllne}amento - Gerência de Programação Orçamentária Agrupame
 C:t
 
 Programa de Trabalho R$1,00
+
+Recursos de Todas as Fontes e Transferências
 
 23.200 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia - Entidades Supervisionadas 23.203 Instituto de Pesos e Medidas Esf. Fonte Investimentos Inversões Amortização Outras Especificação 1
 
@@ -4611,6 +4941,8 @@ Secretaria do Planejamento • Gerência de Programação Orçam81'1tlWia Agrupa
 
 Programa de Trabalho R$1,00
 
+Recursos de Todas as Fontes e Transferências
+
 23.000 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia 23.203 Instituto de Pesos e Medidas Especificação Esf. Fonte Total Pessoal e Juros e 1 Outras Investimentos 1 Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de
 
 Sociais Dívida Correntes Capital
@@ -4626,6 +4958,8 @@ l!l Subfunção 191 Objetivo do Program• IJ ~......\_
 ...,;
 
 Programa de Trabalho R$ 1,00
+
+Recursos de Todas as Fontes e Transferências
 
 23.000 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia 23.203 Instituto de Pesos e Medidas Especificação Esf. Fonte 1 Total Pessoal e Juros e Outras 1 Investimentos Inversões í Amortização 1 Outras
 
@@ -4657,6 +4991,8 @@ TOTAL: 3.063.000
 
 Programa de Trabalho R$1,00
 
+Recursos de Todas as Fontes e Transferências
+
 23.200 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia - Entidades Supervisionadas 23.204 Junta Comercial do Estado da Paraiba Especificação Esf. Fonte 1 Total Pessoal e 1 Juros e Outras Investimentos Inversões 1 Amortização Outras
 
 Encargos ! Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capnal ' i 1 '
@@ -4678,6 +5014,8 @@ I- 8.000 8.000 L 1 35.000 ~ 35.000 -·- · ·1· 5.000 5.ººº 1 -- ..' · · -
 Secretaria do Planejamento • Gerência de~ Orçamentéria Agrupamentos lfl Função ~ Programa NUcleo Central de lnfoonática • Sistema de Elaboração Orçamentaria 1. 00 SubFunção Ili! Objetivo do Program; '\. cY. o
 
 Programa de Trabalho R$ 1,00
+
+Recursos de Todas as Fontes e Transferências
 
 23.000 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia 23.204- ----- Junta - -- - - Comercial do Estado- da - - -- - --- - Paraíba -·-·
 
@@ -4717,6 +5055,8 @@ IEl Comércio e Serviços 2.623.000 1.188.000 1.245.000 170.0001 20.000 l!I Admi
 
 Programa de Trabalho R$1,00
 
+Recursos de Todas as Fontes e Transferências
+
 23.000 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia 23.204 Junta Comercial do Estado da Paraíba Especificação Esf. 1 Fonte Total Pessoal e Juros e Outras Investimentos 1 Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capttal
 
 23.122.5001-2.134 ! Fis. 80.000 1 80.000 Encargos com Agua, Energia e Telefone 070 80.000' 80.000
@@ -4739,6 +5079,8 @@ Seaetaria do Planejamento • Gerência de Prognmação Orçamentáia Agrupament
 
 Programa de Trabalho R$1,00
 
+Recursos de Todas as Fontes e Transferências
+
 23.000 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia 23.204 Junta Comercial do Estado da Paraíba Especificação Esf. i Fonte j Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da 1 Despesas Financeiras da Dívida Despesas de Sociais Dívida i Correntes Cap~al ' l!l Outros Encargos Especiais 1 60.000 1 60.000
 
 i l ·-\_\_---- 28.846.0000-7.003 Fis. 60.000 60.0001 1 Despesas de Exercidos Anteriores 070 60.000 \_ \_l\_ 60.000 l \_\_ -
@@ -4759,6 +5101,8 @@ TOTAL: 1.393.000
 
 Programa de Trabalho R$1,00
 
+Recursos de Todas as Fontes e Transferências
+
 23.200 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia - Entidades Supervisionadas 23.208 Fundação de Amparo à Pesquisa do Estado da Paraíba Especificação 1 Esf. 1 Fonte 1 Total Pessoal e Juros e Outras Investimentos 1 Inversões 1 Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 IEl Ciência e Tecnologia 203.500 104.500 84.000 15.000 l!l Administração Geral 159.000 95.000 61.000 3.000 l!!l Apoio Administrativo 159.000 95.000 61.000 3.000 IQI Promover ações de apoio governamental. 19.122.5001-2.843 Fis. 159.000 95.000 61.000 3.000 Atividades a Cargo da Fundação de Amparo à 000 159.000 95.000 61.000 3.000 Pesquisa do Es~o da Paraíba 00 Tecnologia da 1 armação 15.000 4.000 11.000 l!!l Apoio Administrativo 15.000 . 4.000 11.0001 llil Promover ações de apoio governamental. 19.126.5001-2.843 Fis. 4.000 11.000 i
@@ -4773,6 +5117,8 @@ Secretaria do Planejamento - Gerência de Programação Olça118iltái& Agrupame
 
 Programa de Trabalho R$1,00
 
+Recursos de Todas as Fontes e Transferências
+
 23.200 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia • Entidades Supervisionadas 23.208 Fundação de Amparo à Pesquisa do Estado da Paraíba Especificação Esf. Fonte 1 Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida 1 Despesas de Sociais Dívida Correntes ' Capttal
 
 ' liil Difundir e transferir tecnologias e conhecimentos técnico-científicos para os diversos setores do Estado da Paraiba.
@@ -4786,6 +5132,8 @@ da Paraiba e o seu processo produtivo. 22.661.5066-1.843 Fis. 5.000 1.500 3.500 
 1E1 ff] Programa Secretaria do Planejamento • Gerência de Programação Oiça11&11àia NUcleo Central de Informática • Sistema de Elaboração Orçanerdria Agrupamentos líl Função SubFunção liil Objetivo do Program1 .. v e- 7,i
 
 Programa de Trabalho R$1,00
+
+Recursos de Todas as Fontes e Transferências
 
 23.200 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia - Entidades Supervisionadas 23.208 Fundação de Amparo à Pesquisa do Estado da Paraíba Especificação Esf. 1 Fonte Total Pessoal e Juros e Outras · Investimentos Inversões Amortização - Outras ' Encargos Encargos da Despesas 1 Financeiras da Divida i Despesas de Sociais Dívida Correntes 1 Capital i '
 
@@ -4811,6 +5159,8 @@ Secretariado Planejamento - Gerência de Progranaç1o O.ça116illãia Agrupament
 
 Programa de Trabalho R$ 1,00
 
+Recursos de Todas as Fontes e Transferências
+
 23.000 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia 23.208 Fundação de Amparo à Pesquisa do Estado da Paraíba Especificação 1 Esf. Fonte Total 1 Pessoal e ! Jurose 1 Outras Investimentos 1 Inversões Amortização 1 Outras
 
 Encargos 1 Encargos da 1 Despesas Financeiras da Dívida Despesas de Dívida i Capital
@@ -4832,6 +5182,8 @@ li!l Apoio Administrativo 55.000 1 19.000 36.000 IQJ Promover ações de apoio g
 Seaetana do Planejamento - Gerência de Pro(J'amaçlo ~ Agrupamentos !!!! Função ll!J Programa Núcleo Central de Informática - Sistema de Elaboração Orçanentéria l!I SubFunção l!il Objetivo do Program; Li r:J::
 
 Programa de Trabalho R$1,00
+
+Recursos de Todas as Fontes e Transferências
 
 23.000 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia 23.208 Fundação de Amparo à Pesquisa do Estado da Paraíba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de Sociais Dívida Correntes Capttal
 
@@ -4860,6 +5212,8 @@ Seaetaia do Planejamento - Gerência de ProgramÇio Orçamentária Agrupamentos 
 l'
 
 Programa de Trabalho R$ 1,00
+
+Recursos de Todas as Fontes e Transferências
 
 23.000 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia 23.208 Fundação de Amparo à Pesquisa do Estado da Paraíba Especificação 1 Esf. Fonte Total Pessoal e Juros e Outras Investimentos 1 Inversões Amortização : Outras Encargos Encargos da 1 Despesas
 
@@ -4891,6 +5245,8 @@ liiJ Promover o desenvolvimento da cachaça da Paraíba e o seu processo produti
 
 Programa de Trabalho R$ 1,00
 
+Recursos de Todas as Fontes e Transferências
+
 23.000 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia 23.208 Fundação de Amparo à Pesquisa do Estado da Paraíba Especificação Esf. ] Fonte Total Pessoal e Juros e Outras Investimentos ! Inversões ] Amortização Outras 1 Encargos Encargos da Despesas Financeiras ' da Divida Despesas de Sociais Dívida Correntes Capital
 
 121 Proporcionar o acesso, pelo setor produtivo. a infra-estrutura tecnológica existente no Estado, especificamente as ! ligadas as funções das tecnologias básicas. i 22.661.5067-1.458 Fis. 45.000 3.000 38.000 i 4.000 Design Industrial 000 5.000 1.000 4.000 \*Realizar consultorias (un) = 10 070 40.000 2.000 34.000 4.000 \*Realizar pesquisas (un) = 6 1 \*Realizar cursos (un) = 10 1 ! ' 22.661.5067-2.477 Fis. 57.000 4.000 1 53.000
@@ -4905,7 +5261,7 @@ Apoio a Implantação das Tecnologias Básicas nas 000 5.000 1.500 3.500 '' ."fi
 
 lil !ili SubFunção Objetivo do Program: -, ,\_\_\_
 
-Programa de Trabalho R$1,00
+Programa de Trabalho R$1,00 Recursos de Todas as Fontes e Transferências
 
 23.000 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia 23.208 Fundação de Amparo à Pesquisa do Estado da Paraíba Especificação 1 Esf. 1 Fonte 1 Total Pessoal e Juros e 1 Outras Investimentos 1 Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de Sociais Dívida 1 Correntes Capital 1 1
 
@@ -4931,6 +5287,8 @@ TOTAL: 772.000
 
 Programa de Trabalho R$1,00
 
+Recursos de Todas as Fontes e Transferências
+
 23.200 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia - Entidades Supervisionadas 23.209 Pb/Tur Hotéis S/A Especificação Esf. Fonte Total j Pessoal e 1 Juros e Outras Investimentos 1 Inversões 1 Amortização Outras 1 Encargos Encargos da Despesas Financeiras i da Divida Despesas de Sociais Dívk:la Correntes Caprtal
 
 IEJ Administração 1 80001 8.000 00 Administração Geral 8.000 8.000 li!I Apoio Administrativo 8.000 8.000 IQJ Promover ações de apoio governamental. 04.122.5001-2.844 Fis. 8.000 8.000 Atividades a Cargo da Pbffur Hotéis 000 8.000 1 8.000 IEJ Comércio e Serviços 53.000 53.000 00 Administração Geral 53.000 53.000
@@ -4945,7 +5303,7 @@ L
 
 I...\_: Secretaria do PlanefEmento - Gerência de Programação Orçamentáia Agrupamentos 1EJ Função (i!] Programa Núcleo Central de lnfonnática - Sistema de Elabcraçlo Orçamentáia C\ l!I SubFunção liil Objetivo do Program• ..t'
 
-Programa de Trabalho R$1,00
+Programa de Trabalho R$1,00 Recursos de Todas as Fontes e Transferências
 
 23.000 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia 23.209 Pb/Tur Hotéis S/A Especificação Esf. Fonte 1 Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de Sociais Dívida Correntes Capita!
 
@@ -4973,6 +5331,8 @@ TOTAL: 964.926
 
 Programa de Trabalho R$ 1,00
 
+Recursos de Todas as Fontes e Transferências
+
 23.200 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia - Entidades Supervisionadas 23.210 Fundação de Apoio à Pesquisa Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos ! Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capttal
 
 ! ! III Ciência e Tecnologia 259.226 115.226 96.500: 47.500' 1
@@ -4991,6 +5351,8 @@ Fis. 45.500 1 30.000 15.500
 
 Programa de Trabalho R$ 1,00
 
+Recursos de Todas as Fontes e Transferências
+
 23.200 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia - Entidades Supervisionadas 23.210 Fundação de Apoio à Pesquisa Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos . Inversões Amortização 1 Outras Encargos Encargos da Despesas 1 Financeiras da Divida Despesas de Sociais Dívida Correntes 1 Capoal
 
 li!l Formação Cientifica e Tecnológica 12.000 7.000 1 5.000 IQI Avaliar a política de formação de ciência e 1 tecnologia do Estado. 19.573.5134-1.848 ! Fis. 12.000 7.000 5.000 i Projetos a Cargo da Fundação de Apoio à Pesquisa 000 12.000 7.000 50001
@@ -5000,6 +5362,8 @@ TOTAL 259.226 115.226 1 96.500 47.500 i Fiscal 259.226 115.226 ! \_\_\_\_ \_\_\_
 Secretaria do Planejamento - Gerência de Programação Orçamarüria Agrupamentos 1EJ Função ~ Programa Núcleo Central de Informática - Sistema de Elaboração Orçanentãria lil SubFunção IQi Objetivo do Programo ',· ~\ (Jj
 
 Programa de Trabalho R$ 1,00
+
+Recursos de Todas as Fontes e Transferências
 
 23.000 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia 23.210 Fundação de Apoio à Pesquisa Especificação Esf. Fonte Total Pessoal e 1 Juros e Outras Investimentos Inversões Amortização Outras Encargos , Encargos da Despesas Financeiras da Dívida Despesas de Sociais 1 Dívida Correntes Capital
 
@@ -5020,6 +5384,8 @@ Secretaria do Planejamento - Gerência de Programação Orça'l'16111áiia Agrup
 l:.;
 
 Programa de Trabalho R$1,00
+
+Recursos de Todas as Fontes e Transferências
 
 23.000 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia 23.210 Fundação de Apoio à Pesquisa Especificação ' Esf. Fonte i Total 1 Pessoale Juros e Outras 1 Investimentos Inversões 1 Amortização Outras Encargos Encargos da Despesas i Financeiras da Divida i Despesas de i Sociais Dívida Correntes ' 1 Capital 1 1
 
@@ -5051,7 +5417,7 @@ lil SubFunção l!ll Objetivo do Program; '\' -', D
 
 TOTAL: 59.390.000
 
-Programa de Trabalho R$ 1,00
+Programa de Trabalho R$ 1,00 Recursos de Todas as Fontes e Transferências
 
 23.000 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia 23.901 Fundo de Apoio ao Desenvolvimento Industrial da Paraíba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos 1 Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de Sociais Dívida Correntes 1 Capttal
 
@@ -5068,6 +5434,8 @@ l!I Ensino Fundamental 5.800.000 5.800.000 12.361.0000-7.012 Fis. 5.800.000 5.80
 Secretaria do Planejamento - Gerência d& Programação Orç.-nenláia Agrupamentos l!!J Função l!!J Programa Núcleo Central de lnformética - Sistema de Elaboração Orçamerüria lil SubFunção l!ll Objetivo do Program; ' -+..
 
 Programa de Trabalho R$1,00
+
+Recursos de Todas as Fontes e Transferências
 
 23.000 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia 23.901 Fundo de Apoio ao Desenvolvimento Industrial da Paraíba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívfda Despesas de Sociais Dívida Correntes Capoal
 
@@ -5095,6 +5463,8 @@ TOTAL: 900.000
 
 Programa de Trabalho R$1,00
 
+Recursos de Todas as Fontes e Transferências
+
 23.000 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia 23.902 Fundo Estadual de Ciência e Tecnolo ia Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos , Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capttal
 
 IEI Ciência e Tecnologia 900.000 108.000 504.000' 288.000 l!I Desenvolvimento Científico 180.000 72.0001
@@ -5115,6 +5485,8 @@ Seaetaria do P'-1ejanento - Gerência de Pros;n.nação OrçamentS1a Agrupamento
 
 Programa de Trabalho R$1,00
 
+Recursos de Todas as Fontes e Transferências
+
 TOTAL 900.000 108.000 : Hso4.ooo 1 -1 288.000 Fiscal 900.000 108.000 ! H504000 i 288.000
 
 Secretaria dO Plaf'le:iamento - Gerência de Programação O. ça1ia ltá ia Agrupamentos ll!I Função I!!] Programa Núcleo Central de Informática - Sistema de Elaboraçlo Orçamentária v líl SubFunção l!il Objetivo do Program• ... ~ !}\
@@ -5132,6 +5504,8 @@ Secretaria dO Plaf'le:iamento - Gerência de Programação O. ça1ia ltá ia Agr
 TOTAL: 1.5§0.000
 
 Programa de Trabalho R$ 1,00
+
+Recursos de Todas as Fontes e Transferências
 
 23.000 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia 23.903 Fundo de Industrialização do Estado da Paraíba Especificação j Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
 
@@ -5153,11 +5527,13 @@ i Secretaria do Planejamento • Gerência de Progranaçto O.ça11&itãia Agrupa
 
 Programa de Trabalho R$1,00
 
-·1 TOTAL 1.560.000 ' 150.000 !' 210 000 120ooool Fiscal 1.560.000 . 150~()0-ºl\_\_ -- 21 o.coo 1.200:ººº 1
+Recursos de Todas as Fontes e Transferências ·1 TOTAL 1.560.000 ' 150.000 !' 210 000 120ooool Fiscal 1.560.000 . 150~()0-ºl\_\_ -- 21 o.coo 1.200:ººº 1
 
 Seaetaria do Planejamento - Gerência de Programação Orçamentâria Agrupamentos 1EJ Função I!] Programa Núcleo Central de lnfonnática - Sistema de Elaboração Orçamentária i' \ l!I SubFunção li!1 Objetivo do Programo " -<( ((l
 
 Programa de Trabalho R$ 1,00
+
+Recursos de Todas as Fontes e Transferências
 
 24.000 Secretaria da Cidadania e Justiça 24.101 Gabinete do Secretário Investimentos ! Inversões
 
@@ -5191,6 +5567,8 @@ Seaetaria do Planejamerto - Gerência da Pf'Ol1\*TlaçloO.ça116iiláia Agrupame
 
 Programa de Trabalho R$1,00
 
+Recursos de Todas as Fontes e Transferências
+
 24.000 Secretaria da Cidadania e Justiça- 24.101 Gabinete do Secretário Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capltal 1 ·- l!I Formação de Recursos Humanos 1 11.3001· 4.100 5.100 i 2.100 lfl Apoio Administrativo 11.300 4.100 5.100 2.100' IQI Promover ações de apoio governamental. 14.128.5001-2.030 Fis. 11.300 i 4.100 5.100 2.100 ! Capacitação de Recursos Humanos 000 11.300 ' 4.100 5.100 2.100 1
 
 \*Treinamentos (pessoa)= 600 • Realizar cursos (un) = 9 • Realizar seminários (un) = 9 l!I Custódia e Reintegração Social 16.600 i 5.000 ~: :~~ 3.500 lfl Ressocialização dos Apenados 1 3.500 16.600 5.000 1!iJ Reeducar e Ressocializar os Apenados. 14.421.5027-2.092 Fis. 1 i 1 25.100 1 3.5001 16.600 5.000 i Promoção Social 000 1 25.100 3.500 16.600 5.000 ' •Promover eventos culturais e sociais (un) = 19 •Adquirir livros e material didático (un) = 1.360 •Qualificar e capacitar detentos (curso) (un) = 8 • Instrumentalizar oficinas de produção de bens e serviços (un) = 1.340 l!I Direitos Individuais, Coletivos e Difusos 149.000 1 69.000 ! 73.000 7.0001 ' lfl Apoio Administrativo 74.500 46.500' 21.000 7.0001 IQI Promover ações de apoio governamental.
@@ -5204,6 +5582,8 @@ Programa de Trabalho R$1,00
 Secretaria do P!aneiamentO - Gerência de Pro(1wnação Orçamentária Agrupamentos mi Função lfl Programa NUdeo Central de lnfonnática - SiStema de Elaboração Orçamentária \; l!J SubFunção IQI Objetivo do Program• •J:, 1-
 
 Programa de Trabalho R$1,00
+
+Recursos de Todas as Fontes e Transferências
 
 24.000 Secretaria da Cidadania e Justiça 24.101 Gabinete do Secretário Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais 1 Dívida Correntes Capital ..., ..., 14.422.5031-2.306 Fis. 50.000 : 20.0001 30.000 Programa Cidadania 000 50.000 20.000 30.000 i •Distribuir documentos à população (un) = 420.000 \*Instituir cidadania itinerante (un) = 120 ·instituir balcões de direito (un) = 120
 
@@ -5223,6 +5603,8 @@ Secret8lia do Planeiamento - Gerência de Pmgnmaçlo Orçanent\*ia Agrupamentos 
 
 Programa de Trabalho R$ 1,00
 
+Recursos de Todas as Fontes e Transferências
+
 24.000 Secretaria da Cidadania e Justiça 24.102 Coordenadoria do Sistema Penitenciário Especificação Esf. 1 Fonte 1 Total Pessoal e Juros e Outras Investimentos 1 Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de Sociais Dívida Correntes Cap~al
 
 ll.I Direitos da Cidadania 2.466.900 84.000 1.912.200 470.700 l!I Ação Judiciária 27.000 9.000 18.000 lfl Apoio Administrativo 27.000 9.000 18.000 Ili! Promover ações de apoio governamental. 14.061.5001-2.398 Fis. 27.000 9.000 18.000 Recambiamento de Apenados 000 27.000 9.000 18.000 • R· bi idos ( 600 !
@@ -5241,6 +5623,8 @@ Fis. 30.000 23.000 7.000 000 30.000 23.000 7.000 "' SeaetaJia do Planejamento �
 
 Programa de Trabalho R$1,00
 
+Recursos de Todas as Fontes e Transferências
+
 24.000 Secretaria da Cidadania e Justiça 24.102 Coordenadoria do Sistema Penitenciário Especificação Esf. Fonte ; Total Pessoal e Juros e Outras Investimentos 1 Inversões Amortização Outras Encargos 1 Encargos da Despesas Financeiras
 
 da Dívida Despesas de Sociais Dívida Correntes 1 Cap~al
@@ -5257,13 +5641,11 @@ Programa de Trabalho R$1,00
 
 --- . ~
 
----T
-
-------i TOTAL Fiscal l 2.466.900 --- 2.466.900 : 84.000' 84.oo\_º~I\_ \_ l 1.912.200 1.912.200' L 470.700 470.700
+---T Recursos de Todas as Fontes e Transferências ------i TOTAL Fiscal l 2.466.900 --- 2.466.900 : 84.000' 84.oo\_º~I\_ \_ l 1.912.200 1.912.200' L 470.700 470.700
 
 Sea'etalia do PIEw'leiamento - Gerência deProgranaçãoOIÇ&1raitáiia Agrupamentos llil Função I!!] Programa Núcleo Central de Informática • Sistema de Elaboraçao On;amantária Ili SubFunção liil Objetivo do Program; 'J.: l•1
 
-Programa de Trabalho R$1,00
+Programa de Trabalho R$1,00 Recursos de Todas as Fontes e Transferências
 
 24.000 Secretaria da Cidadania e Justiça 24.103 Programa Estadual de Orientação e Proteção do Consumidor Especificação 1 Esf. Fonte Total 1 Pessoal e Juros e i Outras Investimentos Inversões Amortização Outras 1 Encargos Encargos da 1· Despesas Financeiras da Divida Despesas de Sociais Dívida Correntes Capital
 
@@ -5278,6 +5660,8 @@ i \_J -----t=
 Seaetaria do Planeiamento • Gerência de Programação Olça11& . . ia Agrupamentos Ili Função l!!l Programa Núcleo Central de Informática - Sistema de Elaboração Orçamei ;lá ia hJ lil SubFunção l!il Objetivo do Programo Q: (}
 
 Programa de Trabalho R$1,00
+
+Recursos de Todas as Fontes e Transferências
 
 24.000 Secretaria da Cidadania e Justiça 24.105 Unidade Setorial de Planejamento Especificação Esf. ] Fonte T atai Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
@@ -5296,6 +5680,8 @@ Seaetaia do Planejamento - Gerência de Progranaçlo Orçmnentãria Agrupamentos
 TOTAL: 3.622.600
 
 Programa de Trabalho R$1,00
+
+Recursos de Todas as Fontes e Transferências
 
 24.000 Secretaria da Cidadania e Justiça 24.901 Fundo de Recuperação dos Presidiãrios Especificação ' Esf. 1 Fonte Total Pessoal e Juros e Outras Investimentos 1 Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Caprtal
 
@@ -5333,6 +5719,8 @@ Secretaria do Planejamento · Gerência de Pmgranaçlo Orçanenl\*ia Agrupamento
 
 Programa de Trabalho R$1,00
 
+Recursos de Todas as Fontes e Transferências
+
 24.000 Secretaria da Cidadania e Justiça 24.901 . . Fundo de Recuperação dos Presidiãrios Especificação Esf. 1 Fonte ' ' Total Pessoal e 1 Juros e 1 Outras 1 Investimentos 1 Inversões Amortização 1 Outras i Encargos : Encargos da Despesas 1 , Financeiras da Dívida Despesas de Sociais Divida i Correntes ' Capnal 1 1 '
 
 14.122.5001-2.394 Fis. 85.000 50.000 i' 35.000 ! Manutenção das Estabelecimentos Penais 070 1 85.000 ! 50.000: 35.000 '
@@ -5357,6 +5745,8 @@ Egressos lii! Proporcionar ao apenado e ao egresso o ensino fundamental e a qual
 
 Programa de Trabalho R$ 1,00
 
+Recursos de Todas as Fontes e Transferências
+
 24.000 Secretaria da Cidadania e Justiça 24.901 Fundo de Recuperação dos Presidiários Especificação Esf. Fonte Total Pessoal e 1 Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 14.361.5155-2.071 Fis. 701.600 34.5001 187.100 480.0001 Educação Básica e Profissional para Sentenciados 070 701.600 34.500 187.100 1 480.000 \*Construir oficinas profissionalizantes (un) = 9 \*Treinamento técnico-profissionalizante (un) = 6 •Construir unidades escolares (un) = 10 \* Realizar cursos (un) = 8 l!I Custódia e Reintegração Social 559.000 1 451.000 108.000 li!! Ressocialização dos Apenados 480.000 ! 1 ' ' ' 372.000 108.000 l!il Reeducar e Ressocializar os Apenados. 1
@@ -5375,7 +5765,7 @@ Programa de Trabalho R$ 1,00
 
 Seaetaria do Planejamento • Gerência de Prc9anaçlo Orçmnertária Agrupamentos 1EJ Função (!l Programa NUcleo Central de Informática - Sistema de 8aboraç1o Orçamentéria Ili SubFunção l!il Objetivo do Program• h.\_i w Jo0 1-
 
-Programa de Trabalho R$1,00
+Programa de Trabalho R$1,00 Recursos de Todas as Fontes e Transferências
 
 24.000 Secretaria da Cidadania e Justiça 24.901 Fundo de Recuperação dos Presidiários Especificação Esf. Total Pessoal e Juros e Outras ! Investimentos 1 Inversões Amortização Outras Fonte
 
@@ -5400,6 +5790,8 @@ Secretaria do PIWlejamento - Gerência de Programação Orçanentá1a Agrupament
 RESUMO GERAL DA RECEITA R$1,00 Recursos de todas as Fontes 24-900 Secretaria da Cidadania e Justiça - Fundos 24-902 Fundo Estadual de Defesa dos Direitos do Consumidor Código Especificação Desdobramento Fonte Cat.Econ. 1000.00.00 RECEITAS CORRENTES 1.300 1900.00.00 OUTRAS RECEITAS CORRENTES 1.300 1990.00.00 RECEITAS DIVERSAS 1.300 1990.99.00 OUTRAS RECEITAS 1.300
 
 Programa de Trabalho R$ 1,00
+
+Recursos de Todas as Fontes e Transferências
 
 24.000 Secretaria da Cidadania e Justiça 24.902 Fundo Estadual de Defesa dos Direitos do Consumidor
 
@@ -5429,6 +5821,8 @@ Secretaria do Piane;anento - Ger\*1da de Programação Orçama;làia Agrupamento
 
 Programa de Trabalho R$ 1,00
 
+Recursos de Todas as Fontes e Transferências
+
 25.000 Secretaria da Saúde 25.101 Gabinete do Secretário Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Divida Correntes Cap~al
 
 IEl Saúde 35.333.000 ' 30.473.000 3.240.000 1.620.000 l!l Planejamento e Orçamento 680.000 150.000 530.000 li!l Gestão da Política de Saúde 680.000 150.000 530.000 IQI Implementar a política de saúde do Estado. 10.121.5166-2.073 ' Seg. 680.000 150.000 530.000 Supervisão e Coordenação da Polftica de Saúde 000 680.000 150.000 530.000
@@ -5446,6 +5840,8 @@ l!l Tecnologia da Informação 180.000 160.000 20.000 lfl Apoio Administrativo 1
 Secretaria do Planejamento - Gerência de ProgramaçloOlça1161dáia Agrupamentos llll Função lfl Programa NUcleo Central de lnformétiea · Sistema de Elaboração ()rçarnerüria ,1\) lil SubF unção liil Objetivo do Program• L Cr,
 
 Programa de Trabalho R$1,00
+
+Recursos de Todas as Fontes e Transferências
 
 25.000 Secretaria da Saúde 25.101 - ··--- Gabinete do Secretário Especificação i Esf. 1 Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras
 
@@ -5471,6 +5867,8 @@ TOTAL: 1.741.000
 
 Programa de Trabalho R$1,00
 
+Recursos de Todas as Fontes e Transferências
+
 25.200 Secretaria da Saúde - Entidades Supervisionadas 25.201 Laboratório Industrial Fannacêutico da Paraíba S/A Especificação Esf. 1 Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Conentes Capital
 
 lfl Saúde 143.000 55.000 74.800 13.200 l!l Administração Geral 97.200 55.000 39.000 3.200 lfl Apoio Administrativo 97.200 55.000 39.000 3.200 IQI Promover ações de apoio governamental. 10.122.5001-1.816 Seg. 5.000 5.000 Projetos a Cargo do Laboratório Industrial 000 5.000 5.000 Farmacêutico da Paraíba $/A 10.122.5001-2.816 Seg. 92.200 55.000' 34.000 3.2001 Atividades a Cargo do Laboratório Industrial 000 92.200 55.000 ; 34.000 3.200i Farmacêutico da Paraíba S/A l!l Suporte Profilático e Terapêutico 45.800 35.800 10.000 lfl Medicamentos ao Alcance de Todos . 45.800 35.800 10.000 IQI Abastecer a rede pública de saúde com li
@@ -5484,6 +5882,8 @@ SeQuridade 143.000 55.000 1 - - - · .. \_ 74.8001 \_:\_\_\_\_\_ 1
 Secretaria do Planejamento - Gerência de Programação OrçlWnerüria Agrupamentos l!ll Função (fl Programa Núcleo Central de lnformétiea - Sistema de Elaboração Ofça1''61llãiia \.:] lil SubFunção llll Objetivo do Program1 ")·,
 
 Programa de Trabalho R$1,00
+
+Recursos de Todas as Fontes e Transferências
 
 25.000 Secretaria da Saúde 25.201 Laboratório Industrial Farmacêutico da Paraíba S/A Especificação Esf. 1 Fonte 1 Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras 1 1 Encargos Encargos da Despesas Financeiras da Dívida Despesas de 1 Sociais Dívida Correntes Capital
 
@@ -5509,6 +5909,8 @@ f\ \J 1
 
 Programa de Trabalho R$1,00
 
+Recursos de Todas as Fontes e Transferências
+
 25.000 Secretaria da Saúde 25.901 Fundo Estadual de Saúde Especificação Esf. i Fonte Total Pessoal e Juros e Outras i Investimentos 1 Inversões 1 Amortização Outras Encargos Encargos da Despesas 1 Financeiras da Divida Despesas de Sociais Dívida Correntes Capijal
 
 IEl Saúde 77.335.000 8.443.700 44.690.700 24.200.600 lil Administração Geral 4.850.000 2.600.000 550.000 1.700.000 li!I Apoio Administrativo 3.300.000 2.600.000 500.000 200.000 l!iJ Promover ações de apoio governamental. 10.122.5001-2.438 Seg. 3.300.000 2.600.000 ! 500.000 200.000 Gerenciamento do Fundo Estadual de Saúde 057 3.300.000 2.600.000 500.000 200.000 i li!I Serviços e Ações de Saúde 1.550.000 50.000 1.500.0001 IQI Promover a expansão e melhoria da rede 1 e serviços de saúde no Estado. i i 10.122.5060-1.527 Seg. 50.000 50.000 ' Reforma de Núcleos Regionais de Saúde 000 50.000 50.000 \* Reformar núcleos regionais de saúde (un) = 4
@@ -5525,7 +5927,7 @@ comunitários e equipes de saúde da família. 10.301.5039-2.440 Seg. 25.000 6.0
 
 Seaetaria do Planeiamento - Gerência de Progranaçlo Orçamentária NUcleoCentralde Informática - SistemadeElaboraçãoChça116iltéii& Agrupamentos 1!J Função (!l Programa 0- lil SubFunção l!il Objetivo do Program; 0 e-
 
-Programa de Trabalho R$1,00
+Programa de Trabalho R$1,00 Recursos de Todas as Fontes e Transferências
 
 25.000 Secretaria da Saúde 25.901 Fundo Estadual de Saúde Especificação Esf. Fonte Total 1 Pessoal e Juros e Outras Investimentos Inversões Amortização Outras 1 Encargos Encargos da Despesas Financeiras da Divida Despesas de Sociais Dívida Correntes Capital
 
@@ -5549,6 +5951,8 @@ Secretaria do Planejamento - Getência de Propmaçlo Orçanenléria Agrupamentos
 
 Programa de Trabalho R$1,00
 
+Recursos de Todas as Fontes e Transferências
+
 25.000 Secretaria da Saúde 25.901 Fundo Estadual de Saúde Especificação Esf. 1 Fonte i Total Pessoal e Juros e Outras I Investimentos : Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capijal
 
 10.301.5120-2.444 Seg. 1 5.697.000 5.697.000 Medicamentos Básicos 000 600.000 600.000 \*Atender municípios (un) = 211 057 3.398.000 3.398.000 090 1.699.000 . 1.699.000 l!l Assistência Hospitalar e Ambulatorial 1
@@ -5570,6 +5974,8 @@ lfl Sangue com Qualidade 3.989.000 1.786.000 1.983.000 220.000 IQJ Fornecer sang
 Seaetaria do Planejamento - Gdncia da Programação Orçwnentáia Agrupamentos 1EJ Função lfl Programa Núcleo Central de Informática - Sistema de Elaboração Orçamentaria lil SubFunção liil Objetivo do Program; "., ·~ (1\
 
 Programa de Trabalho R$1,00
+
+Recursos de Todas as Fontes e Transferências
 
 25.000 Secretaria da Saúde 25.901 Fundo Estadual de Saúde Especificação 1 Esf. Fonte Total Pessoal e Juros e Outras Investimentos i Inversões Amortização Outras Encargos Encargos da Despesas ' Financeiras da Dívida Despesas de Sociais Divida Correntes Capital
 
@@ -5593,6 +5999,8 @@ lll SubFunção 1§1 Objetivo do Program• :,
 
 Programa de Trabalho R$1,00
 
+Recursos de Todas as Fontes e Transferências
+
 25.000 Secretaria da Saúde 25.901 Fundo Estadual de Saúde Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas 1 Financeiras da Dívida Despesas de Sociais Dívida Correntes Cap~al
 
 10.304.5064-2.488 1 Seg. 780.000 ' 180.400 424.600 175.000 Seiviços de Vigilância Sanitária 000 180.000 5.000 170.000 5.000 • Realizar fiscalização sanitária (un) = 2.105 057 450.000 105.400 174.600 170.000
@@ -5614,6 +6022,8 @@ i 355.000 1 100.000 1 250.0001 5.0001
 Secretaria do Planejamento - Gerência de Pmgramação Orçanerüia Agrupamentos IÊI Função li!) Programa Núcleo Central de lnfonnãtica - Sistema de Elaboração Orçanerüria Ili Subfunção liil Objetivo do Program; t\. e (.!(
 
 Programa de Trabalho R$ 1,00
+
+Recursos de Todas as Fontes e Transferências
 
 25.000 Secretaria da Saúde 25.901 Fundo Estadual de Saúde Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos--] Inversões Amortização Outras Encargos Encargos da Despesas i Financeiras da Dívida Despesas de Sociais Dívida Correntes ! Capital
 
@@ -5641,6 +6051,8 @@ Secretaria do Planejamento - Gerência de Programação Orçamentária Agrupamen
 
 Programa de Trabalho R$1,00
 
+Recursos de Todas as Fontes e Transferências
+
 26.000 Secretaria da Segurança Pública 26.101 Gabinete do Secretário Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais i Dívida Correntes Capnal
 
 lfl Segurança Pública 18.906.000 17.376.000 1.485.000 45.000 l!l Planejamento e Orçamento 275.000 25.000 250.000 lã Gestão da Política de Segurança Pública 275.000 25.000 250.000 IQ Implementar a política de segurança do Estado. 06.121.5193-2.082 1 Fís. 275.000 25.000 250.000 Supervisão e Coordenação da Polltica de 000 275.000 25.000 250.000 .., Seg\_u(ança ~úb!lca dp Estado ..., Adm1rnstraçao Geral 18.146.000 17.346.000 775.000 25.000 lã Apoio Administrativo 18.146.000 17.346.000 ! 775.000 25.000 líiJ Promover ações de apoio governamental. 06.122.5001-2.089 Fis. 1 20.000 1 15.000 5.000 Manutenção de Creches 20.000 15.000 5.000 000 1 • Manter creche (un) = 1 06.122.5001-2.133 1 Fis. 1 300.000 300.000 Reparos e Conservação de Veículos 000 !1 300.000 300.000 \*Conservar veículos (un) = 398 i 06.122.5001-2.410 1 Fis. 17.826.000 17.346.000 1 460.000 20.000 Manutenção de Serviços Administrativos 000 705.000 225.000 460.000 20.000 001 17.121.000 17.121.000 l!l Informação e Inteligência 485.000 5.000 460.000 20.000 00 Apoio Administrativo 485.000 5.000 460.000 20.000 IQ Promover ações de apoio governamental. 06.183.5001-2.029 1 Fis. 485.000 5.000 460.000 20.000 Serviços de Telecomunicações Policiais 000 485.000 5.000 460.000 20.000 •Adquirir equipamentos de telecomunicações (un) =
@@ -5650,6 +6062,8 @@ lfl Saúde 15.000 15.000
 Secretaria do PIMejamento - Gerência de Programação Orçanertária Agrupamentos 1EJ Função lã Programa NúdeO Central de Informática - Sistema de Elaboração Orçamentãria lil SubFunção l!il Objetivo do Program;
 
 Programa de Trabalho R$1,00
+
+Recursos de Todas as Fontes e Transferências
 
 26.000 Secretaria da Segurança Pública 26.101 Gabinete do Secretário Especificação Esf. Fonte Total i Pessoal e Juros e Outras 1 Investimentos 1 Inversões Amortização Outras
 
@@ -5674,6 +6088,8 @@ TOTAL Seg. '
 Sec:ret-1a do Planejamento - Gerência de f'n:vamação ~ Agrupamentos 1i!J Função l!I Programa NUcleo Central de Informática - Sistema de Elaboração Orçamentáia lil SubFunção l!il Objetivo do Program:
 
 Programa de Trabalho R$1,00
+
+Recursos de Todas as Fontes e Transferências
 
 26.000 Secretaria da Segurança Pública 26.102 Superintendência Geral de Polícia Civil Especificação Esf. 1 Fonte Total i Pessoal e i Juros e Outras Investimentos i Inversões Amortização ' Outras Encargos : Encargos da Despesas ' ' Financeiras da Dívida Despesas de ' Sociais 1 Dívida
 
@@ -5701,6 +6117,8 @@ Secretaria do Planejamento - Gertncia de ProsJwnaçlo Orçanenária Agrupamentos
 
 Programa de Trabalho R$1,00
 
+Recursos de Todas as Fontes e Transferências
+
 26.000 Secretaria da Segurança Pública 26.102 Superintendência Geral de Polícia Civil Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras !
 
 Encargos Encargos da i Despesas Financeiras da Dívida Despesas de ! Sociais Dívida
@@ -5716,6 +6134,8 @@ TOTAL 1.140.0001 :lo.0001 880.0001 230.0001 r--n- - .. Fiscal 1. 1.140.000 30.00
 Agrupamentos 11!1 Função ll!I Programa lil SubFunção liil Objetivo do Program;
 
 Programa de Trabalho R$1,00
+
+Recursos de Todas as Fontes e Transferências
 
 26.000 Secretaria da Segurança Pública 26.103 Academia de Policia Civil Especificação ! Esf. 1 Fonte Total Pessoal e Juros e Outras Investimentos i Inversões Amortização Outras
 
@@ -5741,6 +6161,8 @@ Secretaria do Planejamento · Gertncia de Programação Orçanent:Sia Agrupament
 
 Programa de Trabalho R$1,00
 
+Recursos de Todas as Fontes e Transferências
+
 26.000 Secretaria da Segurança Pública 26.104 Instituto de Polícia Cientifica Especificação Esf. 1 Fonte ' Total Pessoal e Juros e Outras Investimentos 1 Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 III Segurança Pública ' 580.000' 350.000 230.000
@@ -5756,6 +6178,8 @@ L 350.0001 350.000. Úooool 230.000\_~.\_ \_\_ r=\_ '- -
 Seaetaia do Planejamento - Gerência de Programação Orçmnertéria Agrupamentos III Função li!] Programa Núcleo Central de lnfonnátic:a - Sistema de Elabôração Orçmnentária li! SubFunção l!!i Objetivo do Program1
 
 Programa de Trabalho R$1,00
+
+Recursos de Todas as Fontes e Transferências
 
 26.000 Secretaria da Segurança Pública 26.105 Núcleo Seccional de Informática Especificação '
 
@@ -5783,6 +6207,8 @@ Seaetaria do PIW!ejamento - Gerência de Pl'OglWn8Ção Clrçsnentária Agrupame
 
 Programa de Trabalho R$ 1,00
 
+Recursos de Todas as Fontes e Transferências
+
 26.000 Secretaria da Segurança Pública 26.106 Conselho Estadual de Defesa dos Direitos do Homem e do Cidadão Especificação Esf. 1 Fante 1 Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 IB Segurança Pública 55.000 1 5.000 35.000 15.000 l!l Administração Geral 55.000 i 5.000 35.000 15.000 li!l Apoio Administrativo 55.000 5.000 35.000 15.000 l!il Promover ações de apoio governamental. 06.122.5001-2.325 Fis. 55.000 5.000 35.000 15.000 Manutenção do Conselho Estadual de Defesa dos i 000 55.000 5.000 35.000 !' 15.000 •l:/J!ãAPê"r ~8.\tilm't'u~)dg Cipadão
@@ -5800,6 +6226,8 @@ RESUMO GERAL DA RECEITA R$ 1,00 Recursos de todas as Fontes 26-200 Secretaria da
 TOTAL: 25.150.000
 
 Programa de Trabalho R$ 1,00
+
+Recursos de Todas as Fontes e Transferências
 
 26.000 Secretaria da Segurança Pública 26.201 Departamento Estadual de Trânsito Especificação Esf. 1 Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de Sociais Dívida Correntes Caprtal
 
@@ -5833,6 +6261,8 @@ Secreta1a do p~ - Gerência de Prognmaçà> O.ça1•1lái& Agrupamentos lllll F
 
 Programa de Trabalho R$ 1,00
 
+Recursos de Todas as Fontes e Transferências
+
 26.000 Secretaria da Segurança Pública 26.201 Departamento Estadual de Trânsito Especificação i Esf.
 
 Fonte Total Pessoal e Encargos Juros e Encargos da Outras Despesas Investimentos 1 Inversões Financeiras Amortização da Divida Outras Despesas de
@@ -5859,6 +6289,8 @@ i Secretaria do Planejamento - Gerência de PTogranaçio ()rçlmenlSia Agrupamen
 
 Programa de Trabalho R$ 1,00
 
+Recursos de Todas as Fontes e Transferências
+
 26.000 Secretaria da Segurança Pública 26.201 Departamento Estadual de Trânsito Especificação Esf. Fonte Total Pessoal e Juros e Outras ; Investimentos 1 Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 06.131.5041-2.417 Fis. 1.000.000 1.000.000 Educação para o Trânsito 070 1.000.000 1.000.000 \* Promover campanhas educativas (un) = 15 fEl Previdência Social 1.000.000 ' 1.000.000 00 Previdência do Regime Estatutário 1.000.000 1.000.000 09.272.0000-7.002 Seg. 1.000.000 1.000.000 Encargos com Inativos e Pensionistas 070 1.000.000 1.000.000 fEl Encargos Especiais 1 ! 70.000 1 70.0001 00 Outros Encargos Especiais i 70.000 1 70.000 28.846.0000-7.001 Fis. 20.000 20.000 Execução de Sentenças Judiciárias 070 20.000 20.000 '1 28.846.0000-7.003 Fis. 50.000 50.000 1 Despesas de Exercicios Anteriores 070 50.000 50.000 \_\_\_l\_·==:= TOTAL Fiscal 25.150.000 24.150.000 13.175.000 12.175.000 9.020.000 9.020.000 2.905.000 2.905.000 ~g:g~gl Sei:iuridade 1.000.000 1.000.000
@@ -5874,6 +6306,8 @@ RESUMO GERAL DA RECEITA R$ 1,00 Recursos de todas as Fontes
 TOTAL: 900.000
 
 Programa de Trabalho R$ 1,00
+
+Recursos de Todas as Fontes e Transferências
 
 26.000 Secretaria da Segurança Pública 26.901 Fundo Especial de Segurança Pública ~ 1 Especificação Esf. Fonte Total 1 Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
@@ -5897,6 +6331,8 @@ lil SubFunção 121 Objetivo do Programa
 
 Programa de Trabalho R$1,00
 
+Recursos de Todas as Fontes e Transferências
+
 27.000 Secretaria do Trabalho e Ação Social 27.101 Gabinete do Secretãrio Especificação Esf. 1 Fonte Total Pessoal e Juros e Outras ] Investimentos Inversões i Amortização Outras ! Encargos i Encargos da Despesas 1 Sociais 1 Dívida Correntes
 
 lfl Assistência Social 361.300 12.000 1 ! 315.300 34.000 00 Planejamento e Orçamento 97.300 5.000 92.300 li!l Gestão da Politica do Trabalho e Bem Estar 97.300 5.000 92.300 Social 1 1
@@ -5912,6 +6348,8 @@ Seg. 188.000 7.000 171.000 10.000 ! Manutenção de Serviços Administrativos 00
 TOTAL Ses1uridade 1 :::: 1 :~:: 1 1 ~:~:: 1 ~:: L ~1----~-- Seaei.;a do Planejamento - GerMcia de Progrwnaçlo Olça••ttãiia Agrupamentos li Função I! Programa Nüdeo Central de lnfonnática • Sistema de Elaboração OrçaTnwltália li SubFunção f!il Objetivo do Program;
 
 Programa de Trabalho R$1,00
+
+Recursos de Todas as Fontes e Transferências
 
 27.000 Secretaria do Trabalho e Ação Social 27.102 Coordenadoria de Ação Social Especificação Esf. 1 Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Divida Correntes Capttal
 
@@ -5932,6 +6370,8 @@ IQJ Apoiar, manter e promover ações de i associativismo a pessoa idosa. 08.241
 Seaetaria do Planejamento - Gerincia de Programação Olça11&11áia Agrupamentos IEI Função l!I Programa Núcleo Central de Informática - Sistema de Elaboraç:lo ()rçsr1& llá ia l!l SubFunção l!il Objetivo do Program1
 
 Programa de Trabalho R$ 1,00
+
+Recursos de Todas as Fontes e Transferências
 
 27.000 Secretaria do Trabalho e Ação Social 27.102 Coordenadoria de Ação Social Especificação Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras 1 Esf 1 Despesas de Encargos Encargos da Despesas Financeiras da Divida Sociais Dívida Correntes Caprtal
 
@@ -5956,6 +6396,8 @@ ações voltadas para a ondições de vida da >aixa renda. Seg. a Comunidades de
 -doP--~del'mg<amaçAo- Agrupamentos l!!l Função mJ Programa Nüdeo Central de Informática - Sistema de Etaboração Olça118illàia Ili SubFunção liil Objetivo do Program;
 
 Programa de Trabalho R$ 1,00
+
+Recursos de Todas as Fontes e Transferências
 
 27.000 Secretaria do Trabalho e Ação Social 27.102 Coordenadoria de Ação Social Especificação Esf. Fonte Total Pessoal e Juros e Outras ! Investimentos ' Inversões Amortização TI Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes 1 Capttal
 
@@ -5983,6 +6425,8 @@ Secreta;a do Planejamento ~ Gerência de Programaç1o Olça11&11ãiia Agrupament
 
 Programa de Trabalho R$1,00
 
+Recursos de Todas as Fontes e Transferências
+
 27 .000 Secretaria do Trabalho e Ação Social 27 .102 Coordenadoria de Ação Social Especificação Esl. Fonte Total 1 Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capltal
 
 121 Atender as necessidades emergenciais dos segmentos em situação de risco pessoal, através da geração de emprego e renda e ações sociais comunitárias.
@@ -6009,6 +6453,8 @@ Seaetaria do Planejarnento - Gertncia de Prn(J'amação Orçanent.áia Agrupamen
 
 Programa de Trabalho R$1,00
 
+Recursos de Todas as Fontes e Transferências
+
 27.000 Secretaria do Trabalho e Ação Social 27.103 Coordenadoria do Trabalho Especificação 1 Esf. 1 Fonte Total Pessoal e Juros e Outras ! Investimentos 1 Inversões Amortização ! Outras ' Encargos Encargos da Despesas Financeiras da Dívida Despesas de ' Sociais Divida Conentes Capttal i
 
 IB Assistência Social 132.600 7.400 91.100 34.100 lil Assistência Comunitária 132.600 7.400 91.100 34.100 li!I Ações Sociais Comunitárias 132.600 7.400 91.100 34.100 l!il Implementar ações comunitárias visando a melhoria da qualidade de vida da população i
@@ -6018,6 +6464,8 @@ de baixa renda. 08.244.5181-2.203 Seg. 132.600 7.400 91.100 34.100 Manutenção 
 Programaçlo Oi çana ilá i& Agrupamentos mi çã Ili 'g NUdeo Central de lnformética - Sistema de Elaboração Otça11ailái& 1iJ SubFunção l!il Objetivo do Program
 
 Programa de Trabalho R$1,00
+
+Recursos de Todas as Fontes e Transferências
 
 27.000 Secretaria do Trabalho e Ação Social 27.103 Coordenadoria do Trabalho Especificação Esf. Fonte 1 Total Pessoal e i Juros e Outras Investimentos Inversões Amortização Outras 1 Encargos Encargos da Despesas Financeiras da Dívida Despesas de 1 Sociais Dívida Correntes Capital
 
@@ -6053,6 +6501,8 @@ TOTAL: 9.582.040
 
 Programa de Trabalho R$1,00
 
+Recursos de Todas as Fontes e Transferências
+
 27.200 Secretaria do Trabalho e Ação Social - Entidades Supervisionadas 27.201 Fundação Desenvolvimento da Criança e do Adolescente "Alice de Almeida" Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 IEI Administração 43.400 43.400 00 Administração Geral 43.400 43.400 lêl Apoio Administrativo 43.400 i 43.400 IQI Promover ações de apoio governamental. 04.122.5001-2.818 Fis. 43.400 43.400 Atividades a Cargo da Fundação Desenvolvimento 000 43.400 43.400 ,., Ada cnanca e do Ailalescente "Alice de Almeida" Lr.J ss1sterrc1a Social 8.553.600 4.203.600' 4.235.000 115.000 ! 00 Administração Geral 6.973.600 4.203.600; 2.720.000. 50.000
@@ -6077,6 +6527,8 @@ Seaetaria do Planejanento - Gern:ia da~ OrçaTler\*ia Agrupamentos li!] Função
 
 Programa de Trabalho R$1,00
 
+Recursos de Todas as Fontes e Transferências
+
 27.200 Secretaria do Trabalho e Ação Social • Entidades Supervisionadas 27.201 Fundação Desenvolvimento da Criança e do Adolescente "Alice de Almeida" Especificação Esf. 1 Fonte Total Pessoal e Juros e ! Outras Investimentos ' Inversões Amortização Outras ! Encargos Encargos da Despesas Financeiras da Dívida Despesas de
 
 Sociais Dívida Correntes Capital ! ' ! 08.243.5160-2.818 1 Seg. 1 1.550.000 1.500.0001 50.000
@@ -6096,6 +6548,8 @@ g~:~::::=d~ C d;:~ºe~ 0~:i:~~nte nAlj
 Secretaia do Planejanento - Gerência de ~ Orçanentá'ia Agrupamentos 1EJ Função ~ Programa NUcleo Central de lnformética - Sistema de Elaboração Orçanentá'ia lil SubFunção liil Objetivo do Program;
 
 Programa de Trabalho R$ 1,00
+
+Recursos de Todas as Fontes e Transferências
 
 27.000 Secretaria do Trabalho e Ação Social 27.201 Fundação Desenvolvimento da Criança e do Adolescente "Alice de Almeida" Especificação Esf. Fonte i Total ! Pessoal e 1 Juros e Outras , Investimentos 1 Inversões ! Amortização ! Outras Encargos 1 Encargos da Despesas 1 Financeiras ! da Dívida 1 Despesas de Sociais Dívida Correntes Capltal ! ' i IEI Administração 46.400 ' 46.400 1
 
@@ -6121,6 +6575,8 @@ Secretaia do Planejamento - Gerência de~ Orçanentéria Agrupamentos 11!1 Funç
 
 Programa de Trabalho R$1,00
 
+Recursos de Todas as Fontes e Transferências
+
 27 .000 Secretaria do Trabalho e Ação Social 27.201 Fundação Desenvolvimento da Criança e do Adolescente "Alice de Almeida" Especificação Esf. j Fonte Total Pessoal e Juros e 1 Outras Investimentos Inversões Amortização Outras Encargos : Encargos da Despesas ! Financeiras da Dívida Despesas de Capttal Sociais j Dívida Correntes
 
 08.126.5001-2.023 Seg. 34.000 15.0001 19.000 Serviços de Processamento de Dados e 000 30.000 ' 15.000 15.000 J'7{8-'l!bmputadores (un) = 6 ' 083 4.000 4.000 •Adquirir componentes periféricos (un) = 12 ' \*Adquirir impressoras (un) = 6 i
@@ -6144,6 +6600,8 @@ IÊI Previdência Social 111.000 111.000 l!I Previdência do Regime Estatutãrio
 Seaetaria dO P!ane;arnento - Gerência de Progl'8maçlo Orçmnentéria Agrupamentos IEI Função mi Programa NUcleo Central de Informática - Sistema de Elaboração Orçanentáia Ili SubFunção li:il Objetivo do Program'
 
 Programa de Trabalho R$1,00
+
+Recursos de Todas as Fontes e Transferências
 
 27 .000 Secretaria do Trabalho e Ação Social 27 .201 Fundação Desenvolvimento da Criança e do Adolescente "Alice de Almeida" Especificação Esf. Fonte i T atai Pessoal e Juros e Outras Investimentos Inversões Amortização Outras ' Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Cap~al
 
@@ -6169,6 +6627,8 @@ TOTAL: 13.224.275
 
 Programa de Trabalho R$1,00
 
+Recursos de Todas as Fontes e Transferências
+
 27 .200 Secretaria do Trabalho e Ação Social • Entidades Supervisionadas 27.202 Fundação de Ação Comunítãria Especificação Esf. Fonte Total Pessoal e Juros e Outras , Investimentos Inversões 1 Amortização Outras Encargos Encargos da Despesas Financeiras t da Dívida Despesas de Sociais Dívida Correntes ! Capttal !
 
 lfl Assistência Social 5.816.275 349.275 5.437.000 30.000 Ili Planejamento e Orçamento ! 310.133 294.133 16.0001 lfl Gestão da Politica de Ação Comunitária 1 310.133 294.133 16.000 i !!!! Implementar a politica de ação comunitária. 08.121.5156-2.801 Seg. 310.133 294.133 16.000 Atividades a Cargo da Fundação de Ação 000 310.133 294.133 16.000 '
@@ -6189,6 +6649,8 @@ lfl Apoio Administrativo 24.000 24.000 l!!I Promover ações de apoio governamen
 
 Programa de Trabalho R$1,00
 
+Recursos de Todas as Fontes e Transferências
+
 27.200 Secretaria do Trabalho e Ação Social - Entidades Supervisionadas 27.202 Fundação de Ação Comunitária Especificação Esf. Fonte Total Pessoal e . Juros e Outras 1 Investimentos Inversões Amortização Outras Encargos 1 Encargos da Despesas Financeiras da Dívida Despesas de
 
 Sociais Dívida Correntes Cap~al
@@ -6207,6 +6669,8 @@ Seaetaria do Planejamento • Gedtncia de Progrwnação Orçamerdria Agrupamento
 
 Programa de Trabalho R$1,00
 
+Recursos de Todas as Fontes e Transferências
+
 27.200 Secretaria do Trabalho e Ação Social - Entidades Supervisionadas 27.202 Fundação de Ação Comunitária Especificação Esf. ! Fonte Total Pessoal e Juros e Outras Investimentos 1 Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Divida Correntes Capital
 
 IQI Construir, recuperar e melhorar unidades habitacionais, para populações que ocupam áreas em situações de risco. 16.482.5016-1.801 Fis. 550.000 550.000 Projetos a Cargo da Fundação de Ação Comunitária 001 450.000 450.000 058 100.000 i r 100.000 l:EI Encargos Especiais 8.000 4.000' 4.000 l!I Outros Encargos Especiais 8.000 4.000 : 4.000 28.846.0000-7.801 Fis. 8.000 ; 4.000 '. 4.000 i 8.C 00 i \_\_\_L\_ .......t. Operações Especiais a Cargo da Fundação de 4.000 4.000' i ·-·30.~ · -r-··-···1·
@@ -6216,6 +6680,8 @@ IQI Construir, recuperar e melhorar unidades habitacionais, para populações qu
 Seaetaria do Planejamento - Gerência de Programação Orçamentãia Agrupamentos [E) Função ~ Programa NUcleo Central de lnformátiea - Sistema de Elaboração Orçamentária lil SubFunção l!il Objetivo do Programo
 
 Programa de Trabalho R$1,00
+
+Recursos de Todas as Fontes e Transferências
 
 27.000 Secretaria do Trabalho e Ação Social 27.202 Fundação de Ação Comunitária Especificação 1 Esf. 1 Fonte i Total Pessoal e Juros e Outras Investimentos 1
 
@@ -6234,6 +6700,8 @@ lfl Gestão da Polltica de Ação Comunitária 310.133 294.133 16.000 IQI Implem
 00 Assistência Comunitãria 1 1 i 251.000 221.0001 30.000: 1 1 Secretaria do Planejamento - Gerência da ~ação Orçamentãia Agrupamentos lEI Função (fl Programa Núcleo Central de lnformãüca - Sistema de Elaboração Orçamentãia lil SubFunção IQI Objetivo do Program1
 
 Programa de Trabalho R$1,00
+
+Recursos de Todas as Fontes e Transferências
 
 27.000 Secretaria do Trabalho e Ação Social 27.202 Fundação de Ação Comunitária Especificação ! Esf. ! Fonte Total Pessoal e Juros e Outras i Investimentos 1 Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de Sociais Divida 1 Correntes Cap~al
 
@@ -6256,6 +6724,8 @@ i
 Secretaria do Planejamento - Gerência de Programação Orçanentkia Agrupamentos ~ Função lfl Programa NUcleo Central de Informática - Sistema de Elaboração Orçanentária Ili SubFunção liil Objetivo do Program;
 
 Programa de Trabalho R$1,00
+
+Recursos de Todas as Fontes e Transferências
 
 27.000 Secretaria do Trabalho e Ação Social 27.202 Fundação - de Ação - Comunitária Especificação Esf. Fonte j Total Pessoal e Juros e 1 Outras Investimentos i Inversões 1 Amortização 1 Outras i Encargos Encargos da Despesas Financeiras da Dívida Despesas de 1 Sociais Dívida , Correntes ! i Capital 1 1
 
@@ -6281,6 +6751,8 @@ Secretaria do Planejamento • Gerência de f>roS1anaçlo Orçanentmia Agrupamen
 
 Programa de Trabalho R$1,00
 
+Recursos de Todas as Fontes e Transferências
+
 TOTAL 6.886.000 1.209.oo[º-35oooaT Fiscal 12.000 654.000 ' Sei:iuridade 12.558.275 ' 1.629.275 ; 6.874.000 555.000 3.500.000 -- - --- - - --- -- ------ --
 
 Seaetaria do Planejamento • Gerência de Programação Orçamentãia Agrupamentos (!] Função li!] Programa Núcleo Central de Informática - Sistema de Elaboração Orçamentária lil SubFunção IQJ Objetivo do Programo
@@ -6290,6 +6762,8 @@ RESUMO GERAL DA RECEITA R$ 1,00 Recursos de todas as Fontes 27-200 Secretaria do
 TOTAL: 1 214.300
 
 Programa de Trabalho R$1,00
+
+Recursos de Todas as Fontes e Transferências
 
 27.200 Secretaria do Trabalho e Ação Social - Entidades Supervisionadas 27.203 Loteria do Estado da Paraiba Especificação Total Juros e Outras Investimentos : Inversões Amortização i Esf. 1 Fonte 1
 
@@ -6317,6 +6791,8 @@ Seaetaria do Planejamento • Gerência de Pn:9amação Orçanentéria Agrupamen
 
 Programa de Trabalho R$1,00
 
+Recursos de Todas as Fontes e Transferências
+
 27 .000 Secretaria do Trabalho e Ação Social 27.203 Loteria do Estado da Paraíba Especificação Esf. 1 Fo~te Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capttal
 
 IEI Administração 10.000 1 10.000' l!I Administração Geral 'i 10.000 10.000 ll!I Apoio Administrativo ! 10.000 10.000 IQI Promover ações de apoio governamental. 04.122.5001-2.142 Fis. 10.000 10.000 ! Formação do Património do Servidor Público 1 070 10.000 10.000 IEI Assistência Social 1 1.201.0001 258.500' 890.6001 51.900 l!I Administração Geral 1 803.500 1 258.5001 495.000 50.000 ll!I Apoio Administrativo 1. 762.000 258.500 ! 1 453.500 50.000 IQI Promover ações de apoio governamental. 1 ' 08.122.5001-1.002 1 Seg. 20.000 20.000 Aquisição de Veículos 070 20.000 20.000
@@ -6339,6 +6815,8 @@ ll!I Apoio as Atividades Educativo-Culturais e de 41.500 i 41.500 ! Pesquisas
 
 Programa de Trabalho R$1,00
 
+Recursos de Todas as Fontes e Transferências
+
 27.000 Secretaria do Trabalho e Ação Social 27.203 Loteria do Estado da Paraíba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos 1 Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Divida Correntes Caprtal
 
 liil Contribuir para a formação educativo-cultural da comunidade. 08.122.5032-2.079 Seg. i 41.500 41.500. Incentivo a Cultura Paraibana 070 1 41.500 ! 41.500 l!I Tecnologia da 1nformação 7.500 5.600' 1.900 lfl Apoio Administrativo 7.500 5.600: 1.900 liil Promover ações de apoio governamental ! 1 i Seg. ' 7.500 i ' ' 5.6001 1.900 ' 070 7.500 5.6001 1.900
@@ -6359,6 +6837,8 @@ Seaetaria do Planejamento - Getência de Pmgranação Orçamenlária Agrupamento
 
 Programa de Trabalho R$ 1,00
 
+Recursos de Todas as Fontes e Transferências
+
 27.000 Secretaria do Trabalho e Ação Social 27 .203 Loteria do Estado da Paraíba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos 1 Inversões i Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capltal
 
 l!l Outros Encargos Especiais 3.3001 3.300 28.846.0000-7.003 Fis. 3.300 3.300 Despesas de Exercicios Anteriores --~-~- i . ººº\_L\_ 3.3001 3.300 1 -- - - - - - - - - - \_L 1 TOTAL ,·--1.214.300 ·1· 258.500 903.900: - 51.901 Fiscal l 13.300 13.300 i Seiiuridade 1 1.201.000 258.500 890.600 1 51 900 --~-----l. - -- ----~-·
@@ -6375,6 +6855,8 @@ TOTAL: 47.700.000
 
 Programa de Trabalho R$1,00
 
+Recursos de Todas as Fontes e Transferências
+
 27.200 Secretaria do Trabalho e Ação Social - Entidades Supervisionadas 27.204 Companhia Estadual de Habitação Popular Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos i Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 fEI Habitação 500.000 500.000 00 Habitação Urbana lfl Habitar Brasil/Projeto Mariz IQI Reduzir parcialmente o déficit habitacional da população de baixa renda. 16.482.5162-1.837 F1s. l 1 500.000 500.000
@@ -6386,6 +6868,8 @@ fEI Habitação 500.000 500.000 00 Habitação Urbana lfl Habitar Brasil/Projeto
 Secretaria do Planejamento - Gerência de Programação Orçamentaria Agrupamentos (El Função (f] Programa Núcleo Central de Informática • Sistema de Elaboração Orçamentária l!l Subfunção liil Objetivo do Program•
 
 Programa de Trabalho R$ 1,00
+
+Recursos de Todas as Fontes e Transferências
 
 27.000 Secretaria do Trabalho e Ação Social 27.204 Companhia Estadual de Habitação Popular Especificação Esf. 1 Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de 1 Sociais Dívida Correntes Capital
 
@@ -6400,6 +6884,8 @@ IEI Administração 65.000 65.000 00 Administração Geral 65.000 65.000 lfl Apo
 Seaetaia do Planejamento - Gerência de Prognlmaçlo Orçmnanária Agrupamentos ln Função lfl Programa Nücleo Central de Informática - Sistema de EJaboração Orçamentária l!I SubFunção liil Objetivo do Program;
 
 Programa de Trabalho R$1,00
+
+Recursos de Todas as Fontes e Transferências
 
 27 .000 Secretaria do Trabalho e Ação Social 27.204 Companhia Estadual de Habitação Popular Especificação Esf. i Fonte 1 Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
@@ -6429,6 +6915,8 @@ TOTAL: 82.500
 
 Programa de Trabalho R$1,00
 
+Recursos de Todas as Fontes e Transferências
+
 27.000 Secretaria do Trabalho e Ação Social 27 .901 Fundo Estadual da Criança- e do Adolescente Especificação Esf. Fonte Total Pessoal e 1 Juros e Outras Investimentos ! Inversões Amortização Outras 1 Encargos 1 Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 IEl Assistência Social i 82.500 8.000 67.500 7.000 l!l Assistência à Criança e ao Adolescente 82.500 8.000 67.500 7.000
@@ -6451,6 +6939,8 @@ TOTAL: 8.089.500
 
 Programa de Trabalho R$1,00
 
+Recursos de Todas as Fontes e Transferências
+
 27.000 Secretaria do Trabalho e Ação Social 27.902 Fundo Estadual de Assistência Social Especificação Esf. 1 Fonte ; Total Pessoal e Juros e Outras Investimentos Inversões Amortização I Outras 1 Encargos i Encargos da Despesas Financeiras da Dívida Despesas de ' Sociais Dívida Correntes Capnat i 1 1
 
 ' ! '
@@ -6471,6 +6961,8 @@ Agrupamentos 11:1 Função IID Programa Ili SubFunção l!ll Objetivo do Program
 
 Programa de Trabalho R$1,00
 
+Recursos de Todas as Fontes e Transferências
+
 27.000 Secretaria do Trabalho e Ação Social 27.902 Fundo Estadual de Assistência Social Especificação Esf. Fonte 1 Total Pessoal e Juros e Outras Investimentos Inversões i Amortização Outras Encargos i Encargos da Despesas Financeiras da Dívida Despesas de Sociais · Dívida Correntes Capoal
 
 ll!I Ação Continuada 975.000 10.000 965.000 IQI Oferecer serviços de proteção ao núcleo familiar, visando o desenvolvimento social da comunidade de baixa renda. 08.243.5188-2.089 Seg. 975.000 10.000 i 965.000 Manutenção de Creches 000 75.000
@@ -6488,6 +6980,8 @@ ho Infantil 3.105.000 5.000 3.100.000 1
 Secretaria do PlanejamentO - Gerência de~ Orçamerdria Agrupamentos ll!I Função ll!I Programa Núcleo Central de Informática - Sistema de Elaboração Orçamerdria Ili SubFunção IQI Objetivo do Program1
 
 Programa de Trabalho R$1,00
+
+Recursos de Todas as Fontes e Transferências
 
 27.000 Secretaria do Trabalho e Ação Social 27.902 Fundo Estadual de Assistência Social .
 
@@ -6511,6 +7005,8 @@ Secretaria do Planejamento - Gerência de Progranação Orçanantária Agrupamen
 
 Programa de Trabalho R$1,00
 
+Recursos de Todas as Fontes e Transferências
+
 28.000 Secretaria Extraordinãria do Meio Ambiente, dos Recursos Hídricos e Minerais 28.101 Gabinete do Secretário Especificação Esf. Fonte 1 Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras ' Encargos Encargos da Despesas Financeiras da Divida Despesas de Sociais Dívida Correntes Capttal i
 
 IEI Administração 140.000 10.000 110.000 20.000 i
@@ -6532,6 +7028,8 @@ li!l Gestão de Recursos Hidricos 1 34.500.000 34.500.000 ! liil Ampliar e melho
 Seaetaria do Planejamemo - GertnCia da Programação OrçmneriSia Agrupamentos 11!1 Função ll!J Programa NUcleo Central de Informática - Sistema de Elaboração 0rçamenni lil SubFunção liil Objetivo do Program;
 
 Programa de Trabalho R$1,00
+
+Recursos de Todas as Fontes e Transferências
 
 28.000 Secretaria Extraordinária do Meio Ambiente, dos Recursos Hídricos e Minerais 28.101 Gabinete do Secretário Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões 1 Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Divida Correntes Capttal
 
@@ -6569,7 +7067,7 @@ lei Canal da Redenção 6.325.000 10.000 115.000 6.200.0001
 
 Secretaria do P!aneiamento - Gerência de Programação OrçanerilDI Agrupamentos li Função lei Programa Núcleo Central de Informática - Sistema de Elaboração Orçanenlária Ili SubFunção liil Objetivo do Program1
 
-Programa de Trabalho R$1,00
+Programa de Trabalho R$1,00 Recursos de Todas as Fontes e Transferências
 
 28.000 Secretaria Extraordinãria do Meio Ambiente, dos Recursos Hídricos e Minerais 28.101 Gabinete do Secretãrio Especificação Esf. ! Fonte Total Pessoal e Juros e Outras ' Investimentos Inversões Amortização Outras i 1 Encargos Encargos da Despesas Financeiras i da Dívida Despesas de
 
@@ -6609,6 +7107,8 @@ Seaetaria do Planejamento - Gerência de Programação Orçanentária Agrupament
 
 Programa de Trabalho R$1,00
 
+Recursos de Todas as Fontes e Transferências
+
 28.000 Secretaria Extraordinária do Meio Ambiente, dos Recursos Hídricos e Minerais 28.101 Gabinete do Secretário Especificação ! Esf. 1 Fonte 1 Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capttal
 
 18.545.5112-1.519 Fis. 245.000 1 225.000 20.0001 Desenvolvimento do Laboratório de Meteorologia de 001 245.000 225.000 200001 ~g~~ga~s(un)= 1.100 IEl Agricultura 3.810.000 100.000 150.000 3.560.000 lil Irrigação i 3.810.000 100.000 150.000 3.560.000 lfl Gestão de Recursos Hídricos i 3.810.000 100.000 150.000 3.560.0001
@@ -6637,6 +7137,8 @@ TOTAL: 1 928.000
 
 Programa de Trabalho R$ 1,00
 
+Recursos de Todas as Fontes e Transferências
+
 28.200 Secretaria Extraordinãria do Meio Ambiente, dos Recursos Hidricos e Minerais - Entidades Supervisionadas 28.201 Superintendência de Administração do Meio Ambiente Especificação 1 Esf. Fonte Total Pessoal e Juros e Outras Investimentos j Inversões Amortização Outras 1 Encargos Encargos da Despesas Financeiras da Dívida Despesas de · Sociais Dívida Correntes i Capital !
 
 IEI Administração 1
@@ -6655,6 +7157,8 @@ liil Promover ações de apoio governamental. 20.000 '' 18.122.5001-1.821 ' Fis.
 
 Programa de Trabalho R$1,00
 
+Recursos de Todas as Fontes e Transferências
+
 28.200 Secretaria Extraordinária do Meio Ambiente, dos Recursos Hídricos e Minerais - Entidades Supervisionadas 28.201 Superintendência de Administração do Meio Ambiente Especificação Esf. Fonte j Total Pessoal e j Juros e 1 Outras Investimentos 1 Inversões 1 Amortização , Outras
 
 Encargos 1 Encargos da Despesas Financeiras 1 da Divida i Despesas de Sociais Divida 1 Correntes 1 1 I Capital r
@@ -6672,6 +7176,8 @@ Administra\_ção do Meio Ambiente 00 Preservaçao e Conservação Ambiental 11.
 18.542.5096-1.821 Fis. 26.000 4.000 12.000 10.000 Projetos a Cargo da Superintendência de 000 26.000 4.000 12.000 10.000 lf) Administração do Meio Ambiente lnfomnação Geográfica 1.000 1.0001 Secretaria do Planejamento • Gerência de Programação Orçanentãria Agrupamentos !!'l Função li!] Programa Núcleo Central de Informática • Sistema de Elaboração OrçamerUm lil SubFunção liil Objetivo do Program;
 
 Programa de Trabalho R$1,00
+
+Recursos de Todas as Fontes e Transferências
 
 28.200 Secretaria Extraordinária do Meio Ambiente, dos Recursos Hídricos e Minerais - Entidades Supervisionadas 28.201 Superintendência de Administração do Meio Ambiente Especificação Esf. j Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida ! Despesas de Sociais Dívida Correntes ! Capijal i i
 
@@ -6695,7 +7201,7 @@ Programa de Trabalho R$1,00
 
 TOTAL Fiscal - 1.41-2.000 1.396.000
 
----,-- 1.134.0001 1.118.000 235.ººLº-.13\_ººº 235.000 43.000 -[
+---,-- 1.134.0001 1.118.000 235.ººLº-.13\_ººº 235.000 43.000 -[ Recursos de Todas as Fontes e Transferências
 
 -- -
 
@@ -6704,6 +7210,8 @@ SeQuridade 16.000 160001 ·- ---· ----
 Seaetaria do Plana;atnento - Gertnda de PmgranaçAo Orçamelllélia Agrupamentos 1!!J Função li!l Programa Núcleo Central de lllformética - Sistema de Elaboração Orçanentária lil SubFunção l!il Objetivo do Program:
 
 Programa de Trabalho R$1,00
+
+Recursos de Todas as Fontes e Transferências
 
 28.000 Secretaria Extraordinária do Meio Ambiente, dos Recursos Hídricos e Minerais 28.201 Superintendência de Administração do Meio Ambiente Especificação Esf. 1 Fonte Total Pessoal e ' Juros e Outras ! Investimentos · Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de 1 Sociais Divida Correntes Cap~al
 
@@ -6722,6 +7230,8 @@ li! Administração Geral 1.466.000 1.108.000 283.000 75.0001 ll!I Apoio Adminis
 Secretaria do Planejamento - Gerência de Programaçlo Olça1•11áia Agrupamentos ll'JI Função ll!I Programa Núcleo Central de lnfonnática - Sistema de Elaboração Orçanentãria li! SubFunção l!il Objetivo do Program•
 
 Programa de Trabalho R$1,00
+
+Recursos de Todas as Fontes e Transferências
 
 28.000 Secretaria Extraordinária do Meio Ambiente, dos Recursos Hídricos e Minerais 28.201 Superintendência de Administração do Meio Ambiente Especificação 1 Esf. Fonte 1 Total Pessoal e Juros e j Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Cap<al
 
@@ -6751,6 +7261,8 @@ Seaetaria do Planeiamento - Gerência de Proaramacão Olca11&11áiia Agrupamento
 
 Programa de Trabalho R$ 1,00
 
+Recursos de Todas as Fontes e Transferências
+
 28.000 Secretaria Extraordinária do Meio Ambiente, dos Recursos Hídricos e Minerais 28.201 Superintendência de Administração do Meio Ambiente Especificação 1 Esf. 1 Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida 1 Despesas de ' Sociais Dívida Correntes Capnal ;
 
 18.541.5100-1.383 1 Fis. 19.000 1 2.000 17.000: 1 Unidades de Conservação Ambiental
@@ -6769,6 +7281,8 @@ Seaetaria do Planejamento - Gerência de Progl'amaçAo Orçamerüria Agrupamento
 
 Programa de Trabalho R$1,00
 
+Recursos de Todas as Fontes e Transferências
+
 28.000 Secretaria Extraordinária do Meio Ambiente, dos Recursos Hídricos e Minerais 28.201 Superintendência de Administração do Meio Ambiente Especificação Esf. Fonte Total Pessoal e Juros e ! Outras Investimentos Inversões Amortização Outras 1 Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívkta Correntes Capital
 
 '
@@ -6786,6 +7300,8 @@ Fis. 34.000 7.000 i 12.000 15.000' !
 Agrupamentos 1!J Função lfl Programa Ili SubFunção liil Objetivo do Program1
 
 Programa de Trabalho R$1,00
+
+Recursos de Todas as Fontes e Transferências
 
 28.000 Secretaria Extraordinária do Meio Ambiente, dos Recursos Hidricos e Minerais 28.201 Superintendência de Administração do Meio Ambiente Especificação Esf. 1 Fonte Total Pessoal e Juros e Outras Investimentos 1 Inversões 1 Amortização j Outras Encargos Encargos da Despesas Financeiras da Dívida : Despesas de Sociais Dívida Correntes Capfal
 
@@ -6819,6 +7335,8 @@ TOTAL: 9.967.133
 
 Programa de Trabalho R$ 1,00
 
+Recursos de Todas as Fontes e Transferências
+
 28.200 Secretaria Extraordinãria do Meio Ambiente, dos Recursos Hidricos e Minerais - Entidades Supervisionadas 28.202 Companhia de Desenvolvimento de Recursos Minerais da Paraiba Especificação 1 Esf. Fonte Total ! Pessoal e Juros e Outras Investimentos : Inversões ! Amortização Outras ' Encargos Encargos da Despesas i Financeiras da Divida Despesas de i 1 Sociais Dívida Correntes Capital i IEI Administração 1.661.122 I 1.501.022 139.400 20.700 ' 111 Administração Geral 1.651.922 ' ' 1.499.022 134.900 18.000 ' liil Apoio Administrativo 1.651.922 1.499.022 134.900 18.000 l!il Promover ações de apoio governamental. 04.122.5001-1.802 1 Fis. 16.000 16.000 Projetos a Cargo da Companhia de 000 16.000 16.000 Desenvolvimento de Recursos Minerais da Paraíba 04.122.5001-2.802 Fis. 1.635.922 1.499.022 134.900 2.000 Atividades a Cargo da Companhia de 000 1.635.922 1.499.022 ' 134.900 2.000 Desenvolvimento de Recursos Minerais da Paraíba 00 Tecnologia da Informação 5.200 2.500 2.700 ' i 1 l!!l Apoio Administrativo 5.200' 2.500 2.700 l!il Promover ações de apoio governamental. 04.126.5001-2.802 Fis. 5.200 2.500 2.700 Atividades a Cargo da Companhia de 000 5.200 2.500 2.700 [!] Desenvolvimento de Recursos Minerais da Parafba Formação de Recursos Humanos 4.000 2.000 2.000 l!!l Apoio Administrativo 4.000 2.000 2.000 l!il Promover ações de apoio governamental. 04.128.5001-2.802 Fis. 4.000 2.000 2.000 Atividades a Cargo da Companhia de lfJ ADesenytolvimento de Recursos Minerais da Parafba 000 4.000 2.000 2.000 i gncu ura 85.600 14.300 48.200 23.100 1
 
 111 Recursos Hídricos 85.600 14.300 48.200 23.100 l!!l Utilização de Agua Subterrânea 85.600 14.300 48.200 23.100 l!il Aumentar a capacidade de abastecimento d'água pelo aproveitamento dos aquiferos subterrâneos. 20.544.5198-1.802 Fis. 85.600 14.300 48.200 23.100 Projetos a Cargo da Companhia de 000 85.600 14.300 48.200 23.100 Desenvolvimento de Recursos Minerais da Parafba Programação ÔIÇ&il& . . ia Núcleo Central de Informática • Sistema de ElaboraçioO.ça11&11àia Agrupamentos IB Função mi og
@@ -6826,6 +7344,8 @@ Programa de Trabalho R$ 1,00
 lil Subfunção l!il Objetivo do Program:
 
 Programa de Trabalho R$1,00
+
+Recursos de Todas as Fontes e Transferências
 
 28.200 Secretaria Extraordinária do Meio Ambiente, dos Recursos Hidricos e Minerais - Entidades Supervisionadas 28.202 Companhia de Desenvolvimento de Recursos Minerais da Paraiba Especificação Esf. Fonte Total Pessoal e Juros e Outras 1 Investimentos ! Inversões 1 Amortização Outras Encargos Encargos da Despesas 1 Financeiras da Dívida Despesas de Sociais Divida Correntes Capital
 
@@ -6846,6 +7366,8 @@ l!il Balizar, apoiar e fomentar o aprovettamento 1 econômico racional dos recur
 Seaetaria do Planeiamento · Gerência de Progranaçlo Orçamentmia Agrupamentos l!ll Função ll!l Programa Núcleo Central de lnformátiea · Sistema de Elaboração Orçamentmia Ili SubFunção l!il Objetivo do Program:
 
 Programa de Trabalho R$1,00
+
+Recursos de Todas as Fontes e Transferências
 
 28.200 Secretaria Extraordinária do Meio Ambiente, dos Recursos Hídricos e Minerais - Entidades Supervisionadas 28.202 Companhia de Desenvolvimento de Recursos Minerais da Paraíba Especificação Esf. Pessoal e Juros e Outras Investimentos Inversões
 
@@ -6877,7 +7399,7 @@ Projetos a Cargo da Companhia de 1
 
 Seaetaria do Planejaneoto - Gerência de Programaçlo Orçanenlária Agrupamentos 1111 Função mi Programa Núcleo Central de lnforméfica - Sistema da Elaboração~ 00 SubFunção llil Objetivo do Program;
 
-Programa de Trabalho R$ 1,00
+Programa de Trabalho R$ 1,00 Recursos de Todas as Fontes e Transferências
 
 28.000 Secretaria Extraordinária do Meio Ambiente, dos Recursos Hídricos e Minerais 28.202 Companhia de Desenvolvimento de Recursos Minerais da Paraiba Especificação Esf. Fonte Total Pessoal e Juros e Outras ! Investimentos Inversões ' Amortização Outras Encargos : Encargos da Despesas 1 Financeiras da Dívida Despesas de Sociais 1 Dívida Correntes 1 1 Capital
 
@@ -6895,6 +7417,8 @@ li! SubFunção l!ll Objetivo do Program;
 
 Programa de Trabalho R$1,00
 
+Recursos de Todas as Fontes e Transferências
+
 28.000 Secretaria Extraordinãria do Meio Ambiente, dos Recursos Hídricos e Minerais 28.202 Companhia de Desenvolvimento de Recursos Minerais da Paraíba Especificação Esf. Fonte Total Pessoal e Juros e . Outras Investimentos Inversões Amortização Outras i Encargos Encargos da 'I Despesas Financeiras da Dívida Despesas de i Sociais Divida Correntes Capital i '
 
 l!iJ Promover ações de apoio governamental. 1
@@ -6904,6 +7428,8 @@ l!iJ Promover ações de apoio governamental. 1
 Seaetaria do Planejamento - Gerência de Proganaçlo Orçamentáia Agrupamentos IEI Função ll!l Programa Núcleo Central de Informática - Sistema de Elaboração Orçanerüria lil SubFunção l!il Objetivo do Program;
 
 Programa de Trabalho R$1,00
+
+Recursos de Todas as Fontes e Transferências
 
 28.000 Secretaria Extraordinária do Meio Ambiente, dos Recursos Hídricos e Minerais 28.202 Companhia de Desenvolvimento de Recursos Minerais da Paralba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos i Inversões 1
 
@@ -6939,6 +7465,8 @@ Seaetalia do Planejamento - Get\*1cia de Prog'8rnaçlo Clfçarnerüria Agrupamen
 
 Programa de Trabalho R$ 1,00
 
+Recursos de Todas as Fontes e Transferências
+
 28.000 Secretaria Extraordinária do Meio Ambiente, dos Recursos Hídricos e Minerais 28.202 Companhia de Desenvolvimento de Recursos Minerais da Paraíba Especificação Esf. Fonte Total . Pessoal e Juros e 1 Outras Investimentos Inversões Amortização ! Outras Encargos Encargos da Despesas Financeiras da Divida 1 Despesas de Sociais Divida Correntes Capital
 
 li!I Rochas Ornamentais l!il Pesquisar e viabilizar o aproveitamento i econômico de jazidas de granitos e rochas 1 1 afins.
@@ -6954,6 +7482,8 @@ IEl Encargos Especiais 311.511 311.511 lil Outros Encargos Especiais 311.511 311
 Seaetaria do Planejamento - Gerência de Pn:vwnaç1o Orçwnenlária Agrupamentos l!ll Função li!I Programa Núcleo Central de Informática - Sistema de Elaboração Oo;aneutáia lil SubFunção liil Objetivo do Program;
 
 Programa de Trabalho R$ 1,00
+
+Recursos de Todas as Fontes e Transferências
 
 29.000 Secretaria Extraordinária de Comunicação Institucional 29.101 Gabinete do Secretário Especificação Esf. Fonte 1 Total Pessoal e Juros e 1 Outras Investimentos : Inversões j Amortização Outras Encargos Encargos da 1 Despesas Financeiras i da Divida Despesas de Sociais Dívida Correntes Cap~al
 
@@ -6973,6 +7503,8 @@ Secretaria do Planejmnanto - Gertncia de Progranaçlo O.ça11&11âii& Agrupament
 
 Programa de Trabalho R$1,00
 
+Recursos de Todas as Fontes e Transferências
+
 29.000 Secretaria Extraordinária de Comunicação Institucional 29.101 Gabinete do Secretário Especificação Esf. Fonte Total Pessoal e Juros e 1 Outras Investimentos Inversões 1 Amortização Outras Encargos Encargos da 1 Despesas Financeiras da Divida Despesas de Sociais Dívida Correntes
 
 Caprtal 1 ! i l!!I Divulgar através da imprensa falada, escrita e televisada as políticas e ações governamentais. 24.131.5184-2.151 Fis. 9.634.000 40.000 9.569.000 25.000 1
@@ -6989,6 +7521,8 @@ TOTAL: 4 200.000
 
 Programa de Trabalho R$ 1,00
 
+Recursos de Todas as Fontes e Transferências
+
 29.000 Secretaria Extraordinária de Comunicação Institucional 29.202 A União Superintendência de Imprensa e Editora Especificação Esf. Fonte Total 1 Pessoal e Juros e Outras Investimentos Inversões 1 Amortização 1 Outras ' Encargos Encargos da Despesas Financeiras da Divida ! Despesas de Sociais Dívida i Correntes 1 · Caprtal i i ' . i lfl Comunicações 4.150.000 i 1.020.0001 2.720.000 410.0001 i 1
 
 l!J Administração Geral 150.000 150.000 lfl Apoio Administrativo 150.000 150.000 l!il Promover ações de apoio governamental. ' 24.122.5001-2.134 Fis. 150.000 150.000 Encargos com Água, Energia e Telefone 070 150.000 ' 150.000 l!I Tecnologia da Informação 180.000 120.000 60.000 lfl Apoio Administrativo 180.000 1 120.000 60.000 1
@@ -6999,7 +7533,7 @@ l!J Administração Geral 150.000 150.000 lfl Apoio Administrativo 150.000 150.0
 
 Secretaria do Planejamento - Gerência de Prtvamação Orçamentária Agrupamentos (fl Função lfl Programa Núcleo Central de lnformátie:a - Sistema de Elaboração Orçamentária lil SubFunção l!il Objetivo do Program:
 
-Programa de Trabalho R$1,00
+Programa de Trabalho R$1,00 Recursos de Todas as Fontes e Transferências
 
 29.000 Secretaria Extraordinária de Comunicação Institucional 29.202 A União Superintendência de Imprensa e Editora Especificação j Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização i Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de i Sociais Dívida Correntes Capltal
 
@@ -7023,6 +7557,8 @@ TOTAL: 844.000
 
 Programa de Trabalho R$1,00
 
+Recursos de Todas as Fontes e Transferências
+
 29.200 Secretaria Extraordinária de Comunicação Institucional - Entidades Supervisionadas 29.203 Rádio Tabajara - Superintendência de Radiodifusão Especificação 1 Esf. 1 Fonte 1 Total Pessoal e Juros e Outras Investimentos Inversões ! Amortização 1 Outras Encargos Encargos da Despesas Financeiras 1 da Divida Despesas de Sociais Dívida Correntes Caprtal
 
 lfl Comunicações 144.000 117.000 4.000 23.000 l!I Promoção Comercial 144.000 117.000 4.000 23.000 li!I Entretenimento, Cultura e Divulgação 144.000 117.000 4.000 23.000 IQI Promover a cultura artistica e divulgar assuntos de interesse da comunidade. 24.691.5143-2.825 Fis. 144.000 1 117.000 4.000 23.000 Atividades a Cargo da Rádio Tabajara - 000 144.000 117.000 4.000 23.0001 Superintendência de Radiodifusão
@@ -7032,6 +7568,8 @@ TOTAL ,-144.000 1 117.0001 4.0001 23.0001·· Fiscal 1 144.000 117.000 4.000. 23
 Seaetalia do Planeiamento - Gerência de Prognwnação Orçamentéria Agrupamentos 11!1 Função li!) Programa Núcleo Central de Informática - Sistema de Elaboração Orçamentéria Ili SubFunção liil Objetivo do Program;
 
 Programa de Trabalho R$1,00
+
+Recursos de Todas as Fontes e Transferências
 
 29.000 Secretaria Extraordinária de Comunicação Institucional 29.203 Rádio Tabajara - Superintendência de Radiodifusão Especificação Esf. 1 Fonte Total Pessoal e Juros e Outras Investimentos 1 Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de Sociais Dívida Correntes Capttal
 
@@ -7057,6 +7595,8 @@ Encargos com Agua, Energia e Telefone 1 070 72.000 72.000 !
 
 Programa de Trabalho R$1,00
 
+Recursos de Todas as Fontes e Transferências
+
 29.000 Secretaria Extraordinária de Comunicação Institucional 29.203 Rádio Tabajara - Superintendência de Radiodifusão Especificação Esf. Fonte Total Pessoal e i Juros e Outras Investimentos Inversões Amortização 1 Outras Encargos Encargos da ' Despesas Financeiras da Divida ~ Despesas de ! Sociais Divida Correntes Capital
 
 li!I Entretenimento, Cultura e Divulgação 684.600 208.600 394.000 82.000 liil Promover a cultura artística e divulgar i assuntos de interesse da comunidade. ' 24.691.5143-2.016 Fis. 684.600 208.600 394.000 82.000 Serviços de Radiodifusão 000 144.000 117.000 4.000 23.000 070 540.600 91.600 1 390.000 59.000 i lfl Encargos Especiais 20.000 20.000
@@ -7075,6 +7615,8 @@ Secretaria do Planejamento - Gerência de Programaçlo Orçama dá ia Agrupament
 
 Programa de Trabalho R$1,00
 
+Recursos de Todas as Fontes e Transferências
+
 30.000 Encargos Gerais do Estado 30.101 Recursos Sob a Supervisão da Secretaria da Administração Especificação i Esf. Fonte Total Pessoal e Juros e 1 Outras Investimentos Inversões Amortização Outras Encargos Encargos da 1 Despesas Financeiras da Divida Despesas de Sociais Dívida Correntes Capltal
 
 IEI Administração 21.242.700 500.000 16.616.700 3.126.000 1.000.000 Ili Administração Geral 21.242.700 500.000 16.616.700 3.126.000 1.000.000 li!l Apoio Administrativo 21.242.700 500.000 16.616.700 3.126.000 1.000.000 l!i! Promover ações de apoio govemamental. 04.122.5001-1.002 Fis. 3.000.000 3.000.000 Aquisição de Veículos 001 3.000.000 3.000.000 •Adquirir veículos (un) = 115 04.122.5001-1.073 Fis. 1.000.000 1.000.000 i Aquisição de Imóveis 001 1.000.000 1.000.000' •Adquirir imóveis (un) = 10 04.122.5001-1.080 Fis. 18.000 18.000 Aquisição de Ferramentas e Acessórios 001 18.000 18.000
@@ -7088,6 +7630,8 @@ IEI Administração 21.242.700 500.000 16.616.700 3.126.000 1.000.000 Ili Admini
 Secretaria do Planejamento - Gerlncia de Programação Orçamei . . ia Agrupamentos 11!1 Função 11!1 Programa Núcleo Central de lnfomiática - Sistema de Elaboração Orçamei .. i& Ili SubFunção lill Objetivo do Program;
 
 Programa de Trabalho R$1,00
+
+Recursos de Todas as Fontes e Transferências
 
 30.000 Encargos Gerais do Estado 30.101 Recursos Sob a Supervisão da Secretaria da Administração Especificação i Esf. f Fonte 1 Total Pessoal e Juros e Encargos da Outras Despesas Investimentos Inversões Financeiras 1 Amortização da Divida Outras Despesas de Encargos 1
 
@@ -7113,6 +7657,8 @@ Seaataria dO Planejamento - Gerência de Programação Orçmnentária Agrupament
 
 Programa de Trabalho R$ 1,00
 
+Recursos de Todas as Fontes e Transferências
+
 30.000 Encargos Gerais do Estado 30.101 Recursos Sob a Supervisão da Secretaria da Administração Especificação Esf. Fonte j Total ! Pessoal e Juros e j Outras Investimentos 1 Inversões Amortização j Outras
 
 Encargos Encargos da 1 Despesas 1 Financeiras da Dívida Despesas de ' i Sociais Divida 1 Correntes i: ! Capital
@@ -7129,7 +7675,7 @@ lf'.I Saúde 6.936.000 4.896.000 2.040.0001 lil Administração Geral 2.240.000 
 
 Secretaria do Plalejanenlo - Gerência de ~ C>rçan«1tária Agrupamentos l!ll Função Ili Programa Núcleo Central de lnformãtica - Sistema de Elaboração OrçamertSia lil SubFunção lii Objetivo do Program;
 
-Programa de Trabalho R$1,00
+Programa de Trabalho R$1,00 Recursos de Todas as Fontes e Transferências
 
 30.000 Encargos Gerais do Estado 30.101 Recursos Sob a Supervisão da Secretaria da Administração - Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de Sociais Divida Correntes Capital '
 
@@ -7153,6 +7699,8 @@ i lalejamento - Gerência de Progamação Orçanei ilãi ia Agrupamentos ll!il F
 
 Programa de Trabalho R$ 1,00
 
+Recursos de Todas as Fontes e Transferências
+
 30.000 Encargos Gerais do Estado 30.101 Recursos Sob a Supervisão da Secretaria da Administração Especificação . Esf. Fonte ' Total Pessoal e Juros e Outras Investimentos Inversões ' Amortização Outras ' Encargos Encargos da Despesas Financeiras da Dívida Despesas de
 
 Sociais Dívida ' Correntes ! Capoal
@@ -7168,6 +7716,8 @@ TOTAL 279.719.000 1 247.022.000 28.571.000 1.000.0001 Fiscal 86.231.000 59.474.0
 SeO'etaria do Planejamento • Gerência da~ Orçmnentéria Agrupamentos !J Função l!!I Programa Núcleo Central de Informática • Sistema da Elaboração Orçamenlãia lil Subfunção IQI Objetivo do Program•
 
 Programa de Trabalho R$1,00
+
+Recursos de Todas as Fontes e Transferências
 
 30.000 Encargos Gerais do Estado 30.102 Recursos Sob a Supervisão da Secretaria das Finanças Especificação ' Esf. Fonte Total Pessoal e Juros e Outras · Investimentos 1 Inversões Amortização Outras Encargos Encargos da i Despesas Financeiras da Dívida Despesas de i Sociais Dívida ! Correntes Capltal 1 1
 
@@ -7191,7 +7741,7 @@ l!l Transferências 160.521.600 160.521.600
 
 Seaetaia do Plalejamento - Gerência de Prognmação Oi ça1 • llà ia Agrupamentos 1rJ Função lfl Programa Núcleo Central de Informática - Sistema de Elaboração~ l!l SubFunção l!il Objetivo do Programo
 
-Programa de Trabalho R$1,00
+Programa de Trabalho R$1,00 Recursos de Todas as Fontes e Transferências
 
 30.000 Encargos Gerais do Estado 30.102 Recursos Sob a Supeivisão da Secretaria das Finanças Especificação Esf. i Fonte j Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Divida Correntes Capital
 
@@ -7207,6 +7757,8 @@ Secretaria do Pla"lejamento • Gen1ncia da~ OIÇ811•11áia Agrupamentos ll!l 
 
 Programa de Trabalho R$1,00
 
+Recursos de Todas as Fontes e Transferências
+
 31.000 Fundo de Desenvolvimento do Estado da Paraíba 31.101 Recursos Sob a Supervisão da Secretaria do Planejamento Especificação Esf. Fonte Total Pessoal e Juros e 1 Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de
 
 Sociais Dívida Correntes Capital i
@@ -7218,6 +7770,8 @@ J\_ 67.400 67.400
 Sea"etwia do Planejamenlo • Ger\*1cia de Progranaçlo Oiça1• . . i& Agrupamentos li Função Ili Programa Nücleo Central de lnfonnética · Sistema de ElaboraçãO Orçanerdria lil SubFunção liil Objetivo do Program;
 
 Programa de Trabalho R$1,00
+
+Recursos de Todas as Fontes e Transferências
 
 33.000 Projeto Cooperar 33.101 Projeto Cooperar Especificação Esf. Fonte Total 1 Pessoal e Juros e 1 Outras Investimentos J Inversões Amortização Outras Encargos Encargos da Despesas i Financeiras da Divida 1 Despesas de Sociais Dívida Correntes Capnal
 
@@ -7245,6 +7799,8 @@ Secretaria do Planejamento - Gerência de f>n9anaçlo Orçanentária Agrupamento
 
 Programa de Trabalho R$1,00
 
+Recursos de Todas as Fontes e Transferências
+
 34.000 Secretaria da Infra-Estrutura 34.101 Gabinete do Secretário Especificação ! Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida 1 Despesas de Sociais Divida Correntes iCapital ! ' lfl Administração 275.300 32.000 192.300 51.000 l!l Administração Geral 211.300 32.000 178.300 ! 1.000 lfl Apoio Administrativo '' 211.300 32.000 178.300 1.000 liil Promover ações de apoio governamental. 04.122.5001-2.133 Fis. 9.300 1 9.300 Reparos e Conservação de Veículos 000 9.300 ! 9.300 1
 
 ' i i 1
@@ -7257,7 +7813,7 @@ Jl\l\'prnAlifi'rede local (un) = 1 IEI Saúde 2.442.000 2.442.000 l!l Saneamento
 
 li! SubFunção liiJ Objetivo do Programo
 
-Programa de Trabalho R$ 1,00
+Programa de Trabalho R$ 1,00 Recursos de Todas as Fontes e Transferências
 
 34.000 Secretaria da Infra-Estrutura 34.101 Gabinete do Secretário Especificação 1 Esf. i Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Divida Correntes Capital
 
@@ -7287,6 +7843,8 @@ l!I SubFunção l!il Objetivo do Program
 
 Programa de Trabalho R$ 1,00
 
+Recursos de Todas as Fontes e Transferências
+
 34.000 Secretaria da Infra-Estrutura 34. 101 Gabinete do Secretário Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos ! Inversões 1
 
 Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de Sociais Dívida Correntes Capttal
@@ -7309,6 +7867,8 @@ Secretaria do Pla'lejamento - Gerência de Pl'O(J'8mllÇlo Orçmnentéria Agrupa
 
 Programa de Trabalho R$1,00
 
+Recursos de Todas as Fontes e Transferências
+
 34.000 Secretaria da Infra-Estrutura 34.101 Gabinete do Secretário ' Especificação Esf. ! Fonte Total Pessoal e Juros e Outras Investimentos 1 Inversões Amortização 1 j Outras i Encargos Despesas Financeiras 1 da Divida Despesas de 1 Encargos da i 1
 
 Sociais 1 Dívida Correntes 1 Capltal i '
@@ -7328,6 +7888,8 @@ i 1 11.000 Melhoria da Infra-Estrutura de Transporte 001 10.000 1 10.000 Hidrovi
 Secretaria do Planejamento - Gerência de Propmaçlo 0rçmnentMa Agrupamentos ll!l Função ll!l Programa NUcleo Central de Informática - Sistema de Elaboração O.çau01iáia Ili SubFunção liil Objetivo do Program;
 
 Programa de Trabalho R$1,00
+
+Recursos de Todas as Fontes e Transferências
 
 34.000 Secretaria da Infra-Estrutura 34.102 Coordenadoria Estadual de Defesa Civil da Paraíba Especificação Esf. Fonte i Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capita!
 
@@ -7361,6 +7923,8 @@ TOTAL: 36.040.000
 
 Programa de Trabalho R$1,00
 
+Recursos de Todas as Fontes e Transferências
+
 34.200 Secretaria da Infra-Estrutura - Entidades Supervisionadas 34.201 De~artamento de Estradas de Rodagem Especificação Esf. Fonte 1 Total Pessoal e Juros e Outras j Investimentos Inversões Amortização Outras Encargos 1 Encargos da Despesas Financeiras da Dívida Despesas de Sociais Divida Correntes 1 Cap~al : ! IEI Administração 615.000 615.000 111 Administração Geral 1 615.000 615.000 li!l Apoio Administrativo 615.000 615.000 IQI Promover ações de apoio governamental. 1
 
 04.122.5001-2.819 Fis. 615.000 615.000 Atividades a Cargo do Departamento de Estradas 001 615.000 615.000 de R~'ffiein IEI Previ . e eia Social 4.237.000 4.237.000' 1
@@ -7377,11 +7941,15 @@ Secretaria do Planejamento - Gerência de Prog"am~ Orçamantáia Agrupamentos (E
 
 Programa de Trabalho R$1,00
 
+Recursos de Todas as Fontes e Transferências
+
 34.200 Secretaria da Infra-Estrutura - Entidades Supervisionadas 34.201 Departamento de Estradas de Rodagem Especificação Esf. Fonte Total 1 Pessoal e Juros e Outras Investimentos j Inversões Amortização Outras 1 Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes ' Capijal
 
 l!I Fonnação de Recursos Humanos 50.000 1 20.000 30.000 li!! Apoio Administrativo 50.000 20.000 30.000 i l!!l Promover ações de apoio governamental. 26.128.5001-2.819 Fls. 50.000 1 20.000 30.000 Atividades a Cargo do Departamento de Estradas 000 50.000 20.000 30.000 de Rodagem lil Transporte Aéreo 140.000 1 30.000 60.000 50.000 ' 1 li!I Infra-Estrutura Viária 140.000 1 30.000 60.000' 50.000 IQI Melhorar a eficiência e segurança das estradas e rodovias do Estado. 26.781.5072-2.819 Fis. 140.000 30.000 60.000 50.000 Atividades a Cargo do Departamento de Estradas 000 140.000 30.000 60.000 50.000 de Rodagem III Transporte Rodoviário 15.750.000 10.000 10.000 15.730.000 li!! Apoio Administrativo 20.000 10.000 10.000 1!iJ Promover ações de apoio governamental. 26.782.5001-1.819 Fis. 20.000 10.000 10.000 Projetos a Cargo do Departamento de Estradas de 000 20.000 10.000 10.000 Rodagem 1 li!I Infra-Estrutura Viária 15.730.000' 15.730.000 l!!l Melhorar a eficiência e segurança das estradas e rodovias do Estado. 26.782.5072-1.819 : Fis. 13.330.000 13.330.000 Projetos a Cargo do Departamento de Estradas de ' 1 000 220.000 220.000 Rodagem ' 001 6.580.000 6.580.000 058 6.530.000 6.530.000 26.782.5072-2.819 Fis. 2.400.000 2.400.000 Atividades a Cargo do Departamento de Estradas 001 2.400.000 2.400.000 de Rodagem • • li!I Encargos Espec1a1s 754.000 694.000 10.000 50.000 Ili Outros Encargos Especiais 754.000 694.000 10.000 50.000 Seaetaria do Planejamento • Gerência de Prugnmação Orç:ama dãi ia Agrupamentos 11!J1 Função 1i!J Programa Núcleo Central de Informática - SiStema de Elaboração ()rçlmerüria lil SubFunção l!!l Objetivo do Program;
 
 Programa de Trabalho R$1,00
+
+Recursos de Todas as Fontes e Transferências
 
 34.200 Secretaria da Infra-Estrutura - Entidades Supervisionadas 34.201 Departamento de Estradas de Rodagem Especificação Esf. Fonte 1 Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos 1 Encargos da Despesas Financeiras da Divida Despesas de Sociais Dívida Correntes Capital
 
@@ -7395,6 +7963,8 @@ Secretaria do Planejamento - GertnCia de Progamação Orçmnentária Agrupamento
 
 Programa de Trabalho R$ 1,00
 
+Recursos de Todas as Fontes e Transferências
+
 34.000 Secretaria da Infra-Estrutura 34.201 Dep~rtamento de Estradas de Rodagem Especificação Esf. Fonte 1 Total Pessoal e Juros e Outras Investimentos j Inversões Amortização Outras ' Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Divida Correntes Capital
 
 IEI Administração 615.000 1 615.000 1
@@ -7404,6 +7974,8 @@ IEI Administração 615.000 1 615.000 1
 Seaetaria do Planejameolo - Gerência de ProsJamaçio Orçamentária Agrupamentos 11!1 Função lf) Programa Núcleo Central de Informática - Sistema de Elaboração Orçamentária lil SubFunção liil Objetivo do Program1
 
 Programa de Trabalho R$1,00
+
+Recursos de Todas as Fontes e Transferências
 
 34.000 Secretaria da Infra-Estrutura 34.201 Departamento de Estradas de Rodagem Especificação 1 Esf. Fonte Total Pessoal e Juros e Outras i Investimentos Inversões j Amortização i Outras Encargos Encargos da Despesas Financeiras da Dívida i Despesas de Sociais Divida Correntes Capijal
 
@@ -7429,6 +8001,8 @@ lll Fonnação de Recursos Humanos 50.000 20.000 30.000 Seaetaria do Planejament
 
 Programa de Trabalho R$1,00
 
+Recursos de Todas as Fontes e Transferências
+
 34.000 Secretaria da Infra-Estrutura 34.201 Departamento de Estradas de Rodagem Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos 1 Inversões 1 Amortização Outras 1 1 Encargos Encargos da Despesas Financeiras da Divida Despesas de Sociais Divida Correntes Capnal
 
 lfl Apoio Administrativo 50.000 1 20.000 30.000 ' lill Promover ações de apoio governamental. 26.128.5001-2.409 Fis. 50.0001. 20.000 30.000 1 ' Modernização Administrativa 000 50.000 i 20.000 30.000 i i • Realizar seminários (un) = 5 l!I Transporte Aéreo 140.000 30.000 60.000 50.000 lfl Infra-Estrutura Viária 140.000 ' 30.000 60.000 50.000 1 ' 121 Melhorar a eficiência e segurança das !
@@ -7442,6 +8016,8 @@ Plano Diretor de Transporte CoJetivo Rodoviário 000 20.000 10.000 i 10.000 J~Wc
 lfl Infra-Estrutura Viária 15.830.000 1 15.830.000 lill Melhorar a eficiência e segurança das estradas e rodovias do Estado. 26. 782.5072-1.130 Fis. 20.000 20.000 Construção e Ampliação de Residências 000 20.000 20.000 ~R.l"iRJií'~ ampliar residências (un) = 1 26.782.5072-1.132 Fis. 30.000 30.000 Construção de Postos de Policiamento Rodoviário 070 30.000 30.000 • Construir postos de policiamento (m') = 150 i Seaetaria do Pla"lejamento - Gerência de Propmaçlo Orçamenlâria Agrupamentos 11!1 Função 1f1 Programa NUcleo Central de iofomiática - SiStema de Elaboração Orçamenlâria liJ SubFunção lill Objetivo do Program;
 
 Programa de Trabalho R$1,00
+
+Recursos de Todas as Fontes e Transferências
 
 34.000 Secretaria da Infra-Estrutura 34.201 Departamento de Estradas de Rodagem Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de Sociais Dívida Correntes Cap<al
 
@@ -7460,6 +8036,8 @@ Implantação e Melhoramento de Estradas Vicinais 001 20.000 20.000 • Implanta
 Seaetaria dO Pla'lajarnento - Gerência de Programação OrçanerUna Agrupamentos 11!1 Função ll!l Programa NUdeo Central de lnformética - Sistema de Elaboraçlo Orça1reitléiia Ili SubFunção liil Objetivo do Programo
 
 Programa de Trabalho R$1,00
+
+Recursos de Todas as Fontes e Transferências
 
 34.000 Secretaria da Infra-Estrutura 34.201 Departamento de Estradas de Rodagem Especificação 1 Esf. Fonte Total Pessoal e Juros e ' Outras Investimentos Inversões Amortização Outras
 
@@ -7489,6 +8067,8 @@ TOTAL: 7.386.977
 
 Programa de Trabalho R$1,00
 
+Recursos de Todas as Fontes e Transferências
+
 34.200 Secretaria da Infra-Estrutura - Entidades Supervisionadas 34.202 Superintendência de Obras do Plano de Desenvolvimento do Estado Especificação Esf. ! Fonte Total Pessoal e 1 Juros e 1 Outras ! Investimentos Inversões Amortização Outras
 
 Encargos 1
@@ -7504,6 +8084,8 @@ do Plano de Desenvolvimento do Estado 1 1 001 5.041.200 i 3.456.000 505.200 1.08
 IEI - ,ça, - f>nVamaçloOlça••Üii& Agrupamentos ~ 'g Núcleo Central de lnformátial - Sillemada Elaboraçlo()Jçar.aüii& lil SubFunção li Objetivo do Program;
 
 Programa de Trabalho R$1,00
+
+Recursos de Todas as Fontes e Transferências
 
 34.200 Secretaria da Infra-Estrutura - Entidades Supervisionadas 34.202 Superintendência de Obras do Plano de Desenvolvimento do Estado Especificação 1 Esf. Fonte Total Pessoal e Juros e Outras 1 Investimentos Inversões Amortização Outras
 
@@ -7524,6 +8106,8 @@ Ili Patrimônio Histórico, Artístico e Arqueológico ll!J Edificações Públi
 l!!I Proporcionar melhores condições de trabalho e de atendimento aos usuários dos serviços públicos. 13.391.5036-1.820 Fis. Projetos a Cargo da Superintendência de Obras do IEl d'lang de ~nvolvimento do Estado om reio e erv1ços lil Turismo ll!J Edificações Públicas Secretaria do Plalejamento • Gel'ência de Programação Orçanerüria Agrupamentos 11!1 Função l!I Programa Núcleo Central de 1ntormática · Sislema de Elaboração Orçanerüria l!I Subfunção l!il Objetivo do Program;
 
 Programa de Trabalho R$1,00
+
+Recursos de Todas as Fontes e Transferências
 
 34.200 Secretaria da Infra-Estrutura - Entidades Supervisionadas 34.202 Superintendência de Obras do Plano de Desenvolvimento do Estado Especificação Esf. Fonte Total Pessoal e Juros e i Outras Investimentos Inversões Amortização Outras Encargos Encargos da ! Despesas Financeiras da Divida Despesas de Capital
 
@@ -7549,13 +8133,15 @@ trabalho e de atendimento aos usuários dos : serviços públicos.
 
 Programa de Trabalho R$1,00
 
-r-- ::-\_L
+Recursos de Todas as Fontes e Transferências r-- ::-\_L
 
 TOTAL 1- 7.130:917-' - 6.140.977 4.251.0001 3.461.000 -- 1.369.977 T 1.169.9771' 1.410.0001 1.410.000: -T 100.0001 100.000 Fiscal Seçiuridade - 990.000 ! 790.000 -~----~ 200.000 ----~- L \_\_ \_J\_\_\_
 
 Secretaria do PlanejErnento - Gerência de Pr<v'amaçlo ~ Núcleo Central de Informática - Sistema de Elaboração~ Agrupamentos (!!I Função m Programa Ili SubFunção !ili Objetivo do Programo
 
 Programa de Trabalho R$1,00
+
+Recursos de Todas as Fontes e Transferências
 
 34.000 Secretaria da Infra-Estrutura 34.202 Superintendência de Obras do Plano de Desenvolvimento do Estado Especificação Esf. Fonte 1 Total Pessoal e Juros e Outras j Investimentos 1 Inversões 1 Amortização Outras Encargos Encargos da Despesas ; i Financeiras da Dívida Despesas de Sociais Dívida Correntes ! Capna1
 
@@ -7574,6 +8160,8 @@ lfl Apoio Administrativo 5.447.200 3.456.000 n9.200 1.212.000 l!il Promover aç�
 Formação do Patrimônio do Servidor Público 001 60.000 60.000 í 04.122.5001-2.187 Fis. 3.985.500 3.436.000 339.500 210.000 Execução do Plano de Obras 001 3.911.500 3.436.000 295.500 180.000 070 74.000 44.000 30.000 i Pro(J'amação 0.ç&il& . . ia Agrupamentos IEI ,çã, im ·og Núcleo Central de lnformética - SiStema de Elaboração Cllça11&iléiia Ili SubFunção IQI Objetivo do Program;
 
 Programa de Trabalho R$ 1,00
+
+Recursos de Todas as Fontes e Transferências
 
 34.000 Secretaria da Infra-Estrutura 34.202 Superintendência de Obras do Plano de Desenvolvimento do Estado Especificação 1 Esf. 1 Fonte Total Pessoal e Juros e Outras Investimentos 1 Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de Sociais Dívida Correntes Capital
 
@@ -7594,6 +8182,8 @@ Fis. 30.000 15.000 15.000 000 10.000 5.000 5.000 070 20.000 10.000 10.000
 Secretaria do Planaiamento - Ger"1cia de PromwnacãoO.ca1•11âiia Agrupamentos 1111 Funçã' li Prog1 Núcleo Central de lnfcnnática - Sistema de Elaboração Orçmnerüria Ili SubFunção l!ll Objetivo do Program;
 
 Programa de Trabalho R$1,00
+
+Recursos de Todas as Fontes e Transferências
 
 34.000 Secretaria da Infra-Estrutura 34.202 Superintendência de Obras do Plano de Desenvolvimento do Estado Especificação Esf. 1 Fonte ! Total ' Pessoal e Juros e Outras 1 Investimentos ' Inversões Amortização \ Outras
 
@@ -7623,6 +8213,8 @@ Agrupamentos 11!1 Função ll!l Programa Núcleo Central de lnformética - Siste
 
 Programa de Trabalho R$ 1,00
 
+Recursos de Todas as Fontes e Transferências
+
 34.000 Secretaria da Infra-Estrutura 34.202 Superintendência de Obras do Plano de Desenvolvimento do Estado Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos 1 Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívkja Despesas de Sociais Divida Correntes Capital
 
 13.391.5036-1.011 Fis. Construção de Museu \* Construir museus (un) = 3 fEI Comércio e Serviços Eil Turismo lfl Edificações Públicas Ili! Proporcionar melhores condições de trabalho e de atendimento aos usuários dos serviços públicos. 23.695.5036-1.255 Fis. i Conclusão do Hotel de Campina Grande
@@ -7632,6 +8224,8 @@ fEI Transporte Ili Transporte Rodoviário lfl Edificações Públicas IQI Propor
 Seavtaia do Planeiamento - Ger6rx:ia de ~Olça1•1léiirl Agrupamentos 11!1 Função 11!1 Programa Núcleo Central de Informática - Sistema de Elaboraçlo Olça1161léiia li! SubFunção liil Objetivo do Program;
 
 Programa de Trabalho R$1,00
+
+Recursos de Todas as Fontes e Transferências
 
 34.000 Secretaria da Infra-Estrutura 34.202 Superintendência de Obras do Plano de Desenvolvimento do Estado Especificação Esf. . Fonte Total Pessoal e Juros e Outras Investimentos-, Inversões 1 Amortização Outras Encargos Encargos da Despesas '' Financeiras 1 da Divida Despesas de ' Sociais i Dívida Correntes i Capltal
 
@@ -7661,6 +8255,8 @@ TOTAL: 28.877.500
 
 Programa de Trabalho R$ 1,00
 
+Recursos de Todas as Fontes e Transferências
+
 34.200 Secretaria da Infra-Estrutura - Entidades Supervisionadas 34.203 Companhia Docas da Paraíba Especificação Esl. 1 Fonte Total Pessoal e Juros e Outras Investimentos 1 Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capttal
 
 lfl Transporte 23.790.000 23.790.000 l!I Transporte Hidroviário 23.790.000 23.790.000 lfl Recuperação, Ampliação e Modernização do 23.790.000 23.790.000 Porto de Cabedelo IQI Melhorar a operacionalização de cargas e descargas de navios. 1
@@ -7681,6 +8277,8 @@ Seaetaria do Planejamento - Gerência da Programação Olça11&11téiia Agrupame
 
 Programa de Trabalho R$1,00
 
+Recursos de Todas as Fontes e Transferências
+
 34.000 Secretaria da Infra-Estrutura 34.203 Companhia Docas da Paraiba Especificação 1 Esf. 1 Fonte i Total 1 Pessoal e Juros e Outras Investimentos 1 Inversões ; Amortização Outras Encargos Encargos da Despesas 1 Financeiras da Divida Despesas de Sociais Dívida Correntes Capnal
 
 IEJ Administração 1 29.500 29.500 l!l Administração Geral ! 29.500 29.500 lfl Apoio Administrativo i 29.500 29.500 l!il Promover ações de apoio govemamental. 04.122.5001-2.142 Fis. 29.5001 29.500 Formação do Patrimônio do Servidor Público 1 070 1 29.500 1 29.500 IEJ Previdência Social 60.000 60.000 l!l Previdência Bãsica 60.000 60.000 09.271.0000-7 .002 Seg. 60.000 60.000 Encargos com Inativos e Pensionistas 070 60.000 60.000 IEI Transporte 28.758.000 2.616.500 1.351.500 24.790.000 lil Administração Geral 3.872.500 2.616.500 1.106.000 150.000 ~ Apoio Administrativo 3.872.500 2.616.500 1.106.000 150.000 l!il Promover ações de apoio govemamental. 26.122.5001-2.134 Fis. 141.000 141.000 Encargos com Agua, Energia e Telefone 070 141.000 1 1 141.000
@@ -7695,7 +8293,7 @@ l!il Promover ações de apoio governamental. 1 i ' i1 i
 
 Secretaria do Planejanento - Gerência de~ C>rçEmentkia Agrupamentos ml Função ~ Programa Núcleo Central de lnforrnátic:a . Sistema de Elaboração Orçanei tá ia lil SubFunção liil Objetivo do Programo
 
-Programa de Trabalho R$1,00
+Programa de Trabalho R$1,00 Recursos de Todas as Fontes e Transferências
 
 34.000 Secretaria da Infra-Estrutura 34.203 Companhia Docas da Paraíba Especificação 1 Esf. Fonte 1 Total Pessoal e Juros e Outras Investimentos Inversões ! Amortização Outras ! Encargos Encargos da Despesas Financeiras da Dívida Despesas de ' Sociais Divida Correntes Capoal ' '
 
@@ -7706,6 +8304,8 @@ Programa de Trabalho R$1,00
 Programação Olçaii81 .. ia Agrupamentos l!I ·çã· lm ·g NUcleo Central de lnformátiea • Sistema de ElaboraçloOIÇ&il6i . . ia lil SubFunção 111 Objetivo do Program;
 
 Programa de Trabalho R$1,00
+
+Recursos de Todas as Fontes e Transferências
 
 34.000 Secretaria da Infra-Estrutura 34.203 Companhia Docas da Paraíba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos ; Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de Sociais Divida Correntes Capijal
 
@@ -7733,6 +8333,8 @@ TOTAL: 6.447.299
 
 Programa de Trabalho R$ 1,00
 
+Recursos de Todas as Fontes e Transferências
+
 34.000 Secretaria da Infra-Estrutura 34.204 Companhia Paraibana de Gás Especificação ) Esf. Fonte Total i Pessoal e Juros e Outras Investimentos Inversões Amortização Outras ' 1 Encargos Encargos da Despesas Financeiras da Dívida Despesas de 1 Sociais Dívida Correntes Capital 1 .
 
 IEI Energia 6.447.299 1 6.447.299 Ili Petróleo 6.447.299 6.447.299 lfl Gás Natural como Alternativa Energética 6.447.299 6.447.299 IQI Aumentar a oferta energética para fins industrial, residencial e automotivo. 25.753.5014-1.015 Fis. 776.447 776.447 Estudos de Mercado e Elaboração de Projetos para 070 771.447 i 771.447 -"ifillll~~'J,folé?Be'(Mlf!1 d; Gasodutos 075 5.000 ! 5.000
@@ -7755,6 +8357,8 @@ TOTAL: 180.376.950
 
 Programa de Trabalho R$1,00
 
+Recursos de Todas as Fontes e Transferências
+
 34.200 Secretaria da Infra-Estrutura - Entidades Supervisionadas 34.206 Companhia de Água e Esgotos da Paraíba Especificação Esf. ! Fonte i Total . Pessoal e 1 Juros e 1 Outras Investimentos Inversões ! Amortização Outras ' 1 Encargos Encargos da Despesas Financeiras da Dívida Despesas de ' Sociais Dívida 1 Correntes Capital .
 
 IEI Saúde 26.210.000 : ! 1 26.210.000 l!l Saneamento Básico Urbano 26.210.000 26.210.000 [i!l Abastecimento D'Agua 16.760.000 16.760.000' IQI Universalizar os serviços de abastecimento de água da população urbana do Estado da Paraíba, 1
@@ -7773,6 +8377,8 @@ Secreta1a do Planejm'nenlo - Gerência de Progrwnaçlo C>rçam.-üia Agrupamento
 
 Programa de Trabalho R$1,00
 
+Recursos de Todas as Fontes e Transferências
+
 34.000 Secretaria da Infra-Estrutura 34.206 Companhia de Água e Esgotos da Paraíba Especificação Esf. 1 Fonte Total Pessoal e Juros e Outras Investimentos 1 Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Dívida Despesas de Sociais Dívida Correntes Capital
 
 IEI Administração 750.000 750.000 l!l Administração Geral 750.000 750.000 l!!l Apoio Administrativo 750.000 750.000 IQI Promover ações de apoio governamental. 04.122.5001-2.142 Fis. 750.000 750.000 Formação do Patrimônio do Servidor Público 070 750.000 750.000 IEI Saúde 57.189.800 57.189.800 l!l Saneamento Básico Urbano 57.189.800 1 57.189.800 l!!l Abastecimento D'Água 32.653.000 . 32.653.000 IQI Universalizar os serviços de abastecimento de água da população urbana do Estado da Paraiba, 10.512.5042-1.218 Seg. 25.760.000 25.760.000 Construção e Ampliação de Sistemas de 000 7.630.000 7.630.000 .l\l'éWJ!ISi':!'FlliW.lil;a,<l$mJ = 59.300 058 6.300.000 6.300.000 059 2.830.000 2.830.000 070 1.120.000 1.120.000 073 5.680.000 5.680.0001 083 2.200.000 2.200.0001 10.512.5042-1.219 Seg. 6.893.000 6.893.0001 Melhoria de Sistemas de Abastecimento D'água 070 6.893.000 6.893.ooo'
@@ -7788,6 +8394,8 @@ do Estado da Paraíba. ! '1 ! ' ' 1
 Secretaria do PIEl'letamento - Gertncia da Progranação C>rçamenária Agrupamentos IEI Função l!!l Programa Núcleo Central da lnformética - Sistema de Elaboraçêo Orçamenlà-ia Ili SubFunção liil Objetivo do Program1
 
 Programa de Trabalho R$1,00
+
+Recursos de Todas as Fontes e Transferências
 
 34.000 Secretaria da Infra-Estrutura 34.206 Companhia de Água e Esgotos da Paraíba Especificação Esf. Fonte Total Pessoal e Juros e Outras Investimentos Inversões Amortização Outras Encargos Encargos da Despesas Financeiras da Divida Despesas de Sociais Divida Correntes Capital
 
@@ -7813,6 +8421,8 @@ Serviços de Processamento de Dados e 070 713.600 528.600 185.000' J~-'iíbmputa
 
 Programa de Trabalho R$1,00
 
+Recursos de Todas as Fontes e Transferências
+
 34.000 Secretaria da Infra-Estrutura 34.206 Companhia de Água e Esgotos da Paraíba Especificação Esf. Fonte Total Pessoal e Juros e ! Outras Investimentos Inversões Amortização Outras Encargos Encargos da 1 Despesas Financeiras da Divida Despesas de Sociais Divida . Correntes Capltal
 
 l Ili Outros Encargos Especiais 13.826.800 4.425.500 6.221.100 ' 3.180.200 28.846.0000-7.003 Fis. 6.221.100 1 6.221.100 1
@@ -7830,6 +8440,8 @@ Se!'.luridade 65.800.150 60.622.200 47.102.600 58.075.350 1 - ---
 Seaetaria do Planejanento - Gerência de Programação Orçamentãria Agrupamentos 11!1 Função li!I Programa Núcleo Central de lnformética - Sistema de Elabcraçlo Oiça••dlia Ili SubFunção lili Objetivo do Program;
 
 Programa de Trabalho R$ 1,00
+
+Recursos de Todas as Fontes e Transferências
 
 39.000 Reserva de Contingência 39.000 Reserva de Contingência Especificação - Esf. ! Fonte Total Pessoal e Juros e Outras 1 Investimentos ! Inversões Amortização Outras Encargos Encargos da Despesas Financeiras 1 da Dívida Despesas de 'i Sociais Dívida Correntes Capital ' IEI Reserva de Contingência 29.254.000 l!I Reserva de Contingência ! 29.254.000 lfl Reserva de Contingência 29.254.000 liil Suplementar projetos, atividades e operações especiais com dotações ! 1 insuficientes na medida da execução da despesa, durante o exercicio financeiro. '
 

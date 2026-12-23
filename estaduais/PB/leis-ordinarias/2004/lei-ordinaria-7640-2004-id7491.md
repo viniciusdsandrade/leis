@@ -21,19 +21,19 @@ ESTADO DA PARAISA
 
 Casa de Epitácío Pessoa
 
-Camarà, e dá outras providências.
+LEI Nº 7.640 DE 28 DE JULHO DE 2004
 
-Faço saber que o Governador do Estado da Paraiba adotou
+Dispõe sobre a indenização às vítimas, em razão da ruptura de parte da estrutura da Barragem de Camarà, e dá outras providências.
 
-Legislativa aprovou, e eu, Rômulo José de Gouveia, Presidente da
+O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO
 
-§ ~· da Constituição Estadual, com a redação dada pela Emenda
+Faço saber que o Governador do Estado da Paraiba adotou a Medida Provisória nº 02, de 23 de junho de 2004; que a Assembléia Legislativa aprovou, e eu, Rômulo José de Gouveia, Presidente da Mesa da Assembléia Legislativa, para os efeitos do disposto no art. 63, § ~· da Constituição Estadual, com a redação dada pela Emenda Constitucional nº 06/1994, combinado com o § 2º do art. 4º do Ato da Mesa nº 728/2003, PROMULGO, a seguinte Lei:
 
 **Art. 1º** Fica o Poder Executivo, em face do disposto no art. 37, § 6°, da Constituição Federal, autorizado a indenizar as vitimas da ruptura de parte da estrutura da Barragem de Camará, localizada no Municipio de Alagoa Nova.
 
-**Art. 2°** A Secretaria das Finanças deverá formalizar os
+**Art. 2°** A Secretaria das Finanças deverá formalizar os procedimentos administrativos relativos às indenizações.
 
-Art. 3" Fica o Poder Executivo autorizado a conceder pensão especial, mensal, vitalicia e intransferivel, no valor de R$ 520,00 (quinhentos e vinte reais), a cada uma das familias das vitimas fatais da
+Art. 3" Fica o Poder Executivo autorizado a conceder pensão especial, mensal, vitalicia e intransferivel, no valor de R$ 520,00 (quinhentos e vinte reais), a cada uma das familias das vitimas fatais da ruptura de parte da estrutura da Barragem de Gamará.
 
 f 1,,.,.l.ofo. rf"'°ç11,...... '"" 1{; o 1-- fl/JMd °'/ll---
 
@@ -53,16 +53,18 @@ Em-~.J ()} , (/.q \_ \_ ESTADO DA PARAISA 64811EIE CIVIi. 110 GDVEHlDUI
 
 Casa de Epitácio Pessoa
 
-Camará, e dá outras providências.
+LEI Nº 7.640 DE 28 DE JULHO DE 2004
 
-Faço saber que o Governador do Estado da Paraíba adotou
+Dispõe sobre a indenização às vítimas, em razão da ruptura de parte da estrutura da Barragem de Camará, e dá outras providências.
 
-Legislativa aprovou, e eu, Rómulo José de Gouveia, Presidente da
+O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO
 
-**§ 3º** da Constituição Estadual, com a redação dada pela Emenda
+Faço saber que o Governador do Estado da Paraíba adotou a Medida Provisória nº 02, de 23 de junho de 2004; que a Assembléia Legislativa aprovou, e eu, Rómulo José de Gouveia, Presidente da Mesa da Assembléia Legislativa, para os efeitos do disposto no art. 63,
+
+**§ 3º** da Constituição Estadual, com a redação dada pela Emenda Constitucional nº 06/1994, combinado com o § 2º do art. 4º do Ato da Mesa nº 728/2003, PROMULGO, a seguinte Lei:
 
 **Art. 1°** Fica o Poder Executivo, em face do disposto no art. 37, § 6°, da Constituição Federal, autorizado a indenizar as vítimas da ruptura de parte da estrutura da Barragem de Gamará, localizada no Município de Alagoa Nova.
 
-**Art. 2°** A Secretaria das Finanças deverá formalizar os
+**Art. 2°** A Secretaria das Finanças deverá formalizar os procedimentos administrativos relativos às indenizações.
 
-**Art. 3°** Fica o Poder Executivo autorizado a conceder pensão especial, mensal, vitalícia e intransferível, no valor de R$ 520,00 (quinhentos e vinte reais), a cada uma das famílias das vítimas fatais da
+**Art. 3°** Fica o Poder Executivo autorizado a conceder pensão especial, mensal, vitalícia e intransferível, no valor de R$ 520,00 (quinhentos e vinte reais), a cada uma das famílias das vítimas fatais da ruptura de parte da estrutura da Barragem de Gamará.

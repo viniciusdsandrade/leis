@@ -17,6 +17,8 @@ baixado_em: 2026-10-13
 
 "Amazônia: Patrimônio dos Brasileiros'
 
+LEIN° 980 DE 10 DE NOVEMBRO DE 2014.
+
 Altera dispositivo da Lei n° 153, de 01 de outubro de 1996, e suas alterações, que dispõe sobre os vencimentos dos servidores efetivos do Ministério Público do Estado de Roraima e dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembléia Legislativa aprovou e eu sanciono a seguinte Lei:
@@ -48,6 +50,8 @@ Palácio Senador Hélio Campos,10 de novembro de 2014.
 FRANCISCCTDE ASSIS RÇDRIGUES Governador do Estado de/Roraima
 
 "Amazônia: Patrimônio dos Brasileiros''
+
+LEIN° 980 DE 10 DE NOVEMBRO DE 2014.
 
 ANEXO IV PROGRESSÃO FUNCIONAL
 

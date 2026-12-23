@@ -37,27 +37,29 @@ Art 3o o Anexo I, Tabela I e II; o Anexo II, Tabela I e II; bem como, o Anexo IV
 
 ANEXO I QUADRO GERAL DE PESSOAL DO PODER EXECUTIVO DE RORAIMA
 
-CARGOS DE NÍVEL SUPERIOR - CLASSE - PADRÃO - REFERÊNCIA GRUPO OCUPACIONAL - QUANTITATIVOS
+TABELA I CARGOS DE NÍVEL SUPERIOR - CLASSE - PADRÃO - REFERÊNCIA GRUPO OCUPACIONAL - QUANTITATIVOS
 
 PADRÃO/ CARGO CLASSE ; ®m . "W&Êk> : REF. INICIAL (....) {-.) (-.) I 15-E Médico Veterinário 11 III (...) (...) (...) Zootecnista I 15-E II in (....) (....) (....)
 
 ANEXO I QUADRO GERAL DE PESSOAL DO PODER EXECUTIVO DE RORAIMA
 
-CARGOS DE NÍVEL MÉDIO - CLASSE - PADRÃO - REFERÊNCIA GRUPO OCUPACIONAL - QUANTITATIVOS
+TABELA II CARGOS DE NÍVEL MÉDIO - CLASSE - PADRÃO - REFERÊNCIA GRUPO OCUPACIONAL - QUANTITATIVOS
 
 PADRÃO/ CARGO CLASSE G.O. QUANT. REF. INICIAL Técnico em Agropecuária (....) (....) (....) I 9-A PAV (...) II (..-.)
 
 ANEXOU REQUISITOS DEINVESTDDURA E ATRIBUIÇÕES GENÉRICAS DOS CARGOS DOQUADRO GERAL DE PESSOAL
 
-CARGOS DE NÍVEL SUPERIOR CARGO MÉDICO VETERINÁRIO PADRÃO/REF 15-E NÍVEL CNS REQUISITOS PARA INGRESSO ESCOLARIDADE Educação Superior, com registro profissional. CURSO ESPECÍFICO Medicina Veterinária. ATRIBUIÇÕESGENÉRICAS Planejamento, execução, acompanhamento e controle das atividades da Administração voltadas à ciência, à extensão, à saúde, ao bem-estar social e à produção na área de medicina veterinária, respeitada a formação, a legislação profissional e os regulamentos do Serviço. CARGO ZOOTECNISTA PADRÃO/REF 15-E NTVEL CNS REQUISITOS PARA INGRESSO ESCOLARIDADE Educação Superior, com registro profissional. CURSO ESPECÍFICO Zootecnia. ATRIBUIÇÕESGENÉRICAS Planejamento, execução, acompanhamento e controle das atividades da Administração voltadas à ciência, à extensão, à saúde, ao bem-estar social e produção na área de Zootecnia, respeitada a formação, a legislação profissional e os regulamentos do Serviço.
+TABELA I CARGOS DE NÍVEL SUPERIOR CARGO MÉDICO VETERINÁRIO PADRÃO/REF 15-E NÍVEL CNS REQUISITOS PARA INGRESSO ESCOLARIDADE Educação Superior, com registro profissional. CURSO ESPECÍFICO Medicina Veterinária. ATRIBUIÇÕESGENÉRICAS Planejamento, execução, acompanhamento e controle das atividades da Administração voltadas à ciência, à extensão, à saúde, ao bem-estar social e à produção na área de medicina veterinária, respeitada a formação, a legislação profissional e os regulamentos do Serviço. CARGO ZOOTECNISTA PADRÃO/REF 15-E NTVEL CNS REQUISITOS PARA INGRESSO ESCOLARIDADE Educação Superior, com registro profissional. CURSO ESPECÍFICO Zootecnia. ATRIBUIÇÕESGENÉRICAS Planejamento, execução, acompanhamento e controle das atividades da Administração voltadas à ciência, à extensão, à saúde, ao bem-estar social e produção na área de Zootecnia, respeitada a formação, a legislação profissional e os regulamentos do Serviço.
 
 ANEXOU REQUISITOS DE INVESTIDURA E ATRIBUIÇÕES GENÉRICAS DOS CARGOS DO QUADRO GERAL DE PESSOAL
 
-NÍVEL MÉDIO CARGO TÉCNICO EM AGROPECUÁRIA PADRAO/REF 9-A NÍVEL CNM REQUISITOS PARA INGRESSO ESCOLARIDADE Ensino Médio completo CURSO ESPECÍFICO Técnico Agrícola ou Técnico em Agropecuária. ATRIBUIÇÕESGENÉRICAS Executar ou auxiliar a execução de tarefas e trabalhos relacionados com as atividades-meio e as atividades-fim do órgão de lotação, respeitada a formação, a legislação profissional e osregulamentos doServiço.
+TABELA II NÍVEL MÉDIO CARGO TÉCNICO EM AGROPECUÁRIA PADRAO/REF 9-A NÍVEL CNM REQUISITOS PARA INGRESSO ESCOLARIDADE Ensino Médio completo CURSO ESPECÍFICO Técnico Agrícola ou Técnico em Agropecuária. ATRIBUIÇÕESGENÉRICAS Executar ou auxiliar a execução de tarefas e trabalhos relacionados com as atividades-meio e as atividades-fim do órgão de lotação, respeitada a formação, a legislação profissional e osregulamentos doServiço.
 
-CARGOS DE EDUCAÇÃO SUPERIOR AMPLITUDE CARGO (....) INICIAL FINAL (....) C.) (....) (....) (....) Médico Veterinário 15-E 18-D (...) (....) (....) (....) (....) Zootecnista 15-E 18-D (..-) (.-) C.) (....) (....)
+ANEXO IV QUADRO DE AMPLITUDE COMPOSTO PELO PADRÃO E REFERÊNCIAS INICIAIS E FINAIS
 
-TABELAH CARGOS DE NÍVEL MÉDIO AMPLITUDE (.-..) CARGO (...) INICIAL FINAL {-) (....) (....) (....) (....) (....) (....) (....) Técnico em Agropecuária 9-A 11-G (....) (.-.) (....) (....) (....) (••••) (....) (....) (....)
+TABELA I CARGOS DE EDUCAÇÃO SUPERIOR AMPLITUDE CARGO (....) INICIAL FINAL (....) C.) (....) (....) (....) Médico Veterinário 15-E 18-D (...) (....) (....) (....) (....) Zootecnista 15-E 18-D (..-) (.-) C.) (....) (....)
+
+ANEXO IV QUADRO DE AMPLITUDE COMPOSTO PELO PADRÃO E REFERÊNCIAS INICIAIS E FINAIS TABELAH CARGOS DE NÍVEL MÉDIO AMPLITUDE (.-..) CARGO (...) INICIAL FINAL {-) (....) (....) (....) (....) (....) (....) (....) Técnico em Agropecuária 9-A 11-G (....) (.-.) (....) (....) (....) (••••) (....) (....) (....)
 
 Art 4o Os servidores atuais ocupantes dos cargos de nível superior de Zootecnista e Médico Veterinário da Classe I, Padrão de Referencia Inicial 11-E, passam a ser reposicionados na Classe I, padrão de referência inicial 15-E, mantidas as demais alterações funcionais.
 

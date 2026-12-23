@@ -21,6 +21,8 @@ j^\*\*4
 
 n•') n "? 7 U .!'•'.' ^ °'i \* ^'50" J-AL
 
+LEIN2 223 de 30 de junho de 1999.
+
 "Altera o Anexo da Procuradoria Geral do Estado, constante da Lei n° 068 de 18.04.94, alterada pela Lei n° 127 de 22.05.96 e pela Lei n° 154 de 06.11.96, e dá outras providências."
 
 O GOVERNADOR DO ESTADO DE RORAIMA, faço saber que a Assembléia Legislativa aprovou e eu sanciono a seguinte Lei:
@@ -40,6 +42,8 @@ Palácio Senador Hélio Campos - RR, 30 de junho de 1999.
 NEUDO RJBEJ tO CAMPOS Svêrnãdor do Estado fle Roraima
 
 Governo do Estado de Roraima - Palácio Senador Hélio Campos Praça do Centro Chico - Centro - Boa Vista - Roraima - Brasil CEP: 69.301-970
+
+LEIN2 223 de 30 de junho de 1999.
 
 ANEXO ÚNICO
 

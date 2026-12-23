@@ -121,19 +121,19 @@ ANEXO - BANCO DE RECURSOS HUMANOS
 
 Banco de Recursos Humanos Cargos Criados Comarcas
 
-01 de Analista Judiciário, símbolo PJ-SFJ-OOl Alhandra 01 de Técnico Judiciário/Área Judiciária, símbolo PJ-SFJ-002
+01 de Analista Judiciário, símbolo PJ-SFJ-OOl Alhandra 01 de Técnico Judiciário/Área Judiciária, símbolo PJ-SFJ-002 01 de Técnico Judiciário/Área Administrativa, símbolo PJ-SFJ-002
 
-01 de Analista JudiciârÍo, símbolo PJ-SFJ-OOI Aroeiras 01 de Técnico Judiciário/Área Judiciária, símbolo PJ-SFJ-002
+01 de Analista JudiciârÍo, símbolo PJ-SFJ-OOI Aroeiras 01 de Técnico Judiciário/Área Judiciária, símbolo PJ-SFJ-002 01 de Técnico Judiciário/Área Administrativa, símbolo PJ-SFJ-002
 
-01 de Analista Judiciário, símbolo PJ-SFJ-OOl Alagoa Grande 01 de Técnico Judiciário/Área Judiciária, símbolo PJ-SFJ-002
+01 de Analista Judiciário, símbolo PJ-SFJ-OOl Alagoa Grande 01 de Técnico Judiciário/Área Judiciária, símbolo PJ-SFJ-002 01 de Técnico Judiciário/Área Administrativa, símbolo PJ-SFJ-002
 
-01 de Analista Judiciário, símbolo PJ-SfJ-GOI AlagoaNova 01 de Técnico Judiciário/Área Judiciária, símbolo PJ-SFJ-002
+01 de Analista Judiciário, símbolo PJ-SfJ-GOI AlagoaNova 01 de Técnico Judiciário/Área Judiciária, símbolo PJ-SFJ-002 01 de Técnico Judiciário/Área Administrativa, símbolo PJ-SFJ-002
 
-01 de Analista Judiciário, símbolo PJ-SFJ-OOI Areia 01 de Técnico Judiciário/Área Judiciária, símbolo PJ-SFJ-002
+01 de Analista Judiciário, símbolo PJ-SFJ-OOI Areia 01 de Técnico Judiciário/Área Judiciária, símbolo PJ-SFJ-002 01 de Técnico Judiciário/Área Administrativa, símbolo PJ-SFJ-002
 
-, OI de Analista Judiciário, símbolo PJ-SFJ-OOl Água Branca 01 de Técnico Judiciário/Área Judiciária, símbolo PJ-SFJ-002
+, OI de Analista Judiciário, símbolo PJ-SFJ-OOl Água Branca 01 de Técnico Judiciário/Área Judiciária, símbolo PJ-SFJ-002 01 de Técnico Judiciário/Área Administrativa, símbolo PJ-SFJ-002
 
-01 de Analista Judiciário, símbolo PJ-SFJ-OOl Alagoinha 01 de Técnico Judiciário/Área JudiciárIa, símbolo PJ-SFJ-002
+01 de Analista Judiciário, símbolo PJ-SFJ-OOl Alagoinha 01 de Técnico Judiciário/Área JudiciárIa, símbolo PJ-SFJ-002 01 de Técnico Judiciário/Área Administrativa, símbolo PJ-SFJ-002
 
 01 de Analista Judiciário, símbolo PJ.-SFJ-OOl Arara 01 de Técnico Judiciário/Área Judiciária, símbolo PJ-SFJ-002 (H de Técnico Judiciário/Área Administrativa, símbolo PJ-SFJ-002
 
@@ -145,17 +145,15 @@ Araruna 01 de Analista Judiciário~ símbolo PJ-SFJ-OO I 01 de Técnico )udiciá
 
 01 de Analista Judiciário, símbolo PJ-SFJ-OO 1 Bayeux 02 de Técnico Judiciário/Área Judiciária, símbolo iJJ-SFJ-OO?' 02 de Técnico Judiciário/ Área Administrativa, SÍmbolo PJ-SFJ-002
 
-01 de Analista Judiciário, símbolo PJ-SFJ-OO 1 Brejo do Cruz 01 de Técnico Judiciário/Área Judiciária, símbolo PJ-SFJ-002
+01 de Analista Judiciário, símbolo PJ-SFJ-OO 1 Brejo do Cruz 01 de Técnico Judiciário/Área Judiciária, símbolo PJ-SFJ-002 01 de Técnico Judiciário/Área Administrativa, símbolo PJ-SFJ-002
 
-01 de Analista Judiciário, símbolo PJ-SFJ-OO 1 Boqueirão 01 de Técnico Judiciário/Área Júdiciária, símbolo PJ-SFJ-002
+01 de Analista Judiciário, símbolo PJ-SFJ-OO 1 Boqueirão 01 de Técnico Judiciário/Área Júdiciária, símbolo PJ-SFJ-002 01 de Técnico Judiciário/Área Administrativa, símbolo PJ-SFJ-002
 
 01 de Analista Judiciário, símbolo PJ-SFJ-001 Bonito de Santa Fé 01 de Técnico Judiciário/Área Judiciária, símbolo PJ-SFJ-002 O1 de Técnico Judiciário/Área Administrativa, símbolo PJ-SFJ-002
 
 01 de Analista Judiciário, símbolo Pl-SFJ-OOI Bananeiras 01 de Técnico Judiciário/Área Judiciária, símbolo PJ-SFI-002 01 de Técnico Judiciário/Área Administrativa, símbolo PJ-SFI-002
 
-01 de Analista Judiciário, símbolo PJ-SFJ-OO 1 Belém 01 de Técnico Judiciário/Área Judiciária, símbolo PJ-SFJ-002
-
---
+01 de Analista Judiciário, símbolo PJ-SFJ-OO 1 Belém 01 de Técnico Judiciário/Área Judiciária, símbolo PJ-SFJ-002 01 de Técnico Judiciário/Área Administrativa, símbolo PJ-SFJ-002 --
 
 03 de Analista Judiciário, símbolo PJ-SFJ-OO I Campina Grande 06 de Técnico Judiciário/Área Judiciária, símbolo PJ-SFJ-002 05 de Técnico Judiciário/Área Administrativa, símbol() PJ-SFJ-002
 
@@ -167,13 +165,13 @@ Cabedelo OI de Analista Judiciário, símbolo PJ-SFJ-OOI 02 de Técnico Judiciá
 
 01 de Analista Judiciário, sínibolo PJ-SPJ-QO 1 Cabaceiras 01 de Técnico Judiciário/Área Judiciária, símbolo PJ-SFJ-002 01 de Técnico Judiciário/Área Admil1ist;ativa, símbolo PJ-SFJ-002
 
-01 de Analista Judiciário, símbolo pJ-SFJ-OOl Cuité 01 de Técnico Judiciário/ Área Judiciária, símbolo' PJ-SFJ-002
+01 de Analista Judiciário, símbolo pJ-SFJ-OOl Cuité 01 de Técnico Judiciário/ Área Judiciária, símbolo' PJ-SFJ-002 01 de Técnico Judiciário/Área Administrativa, símbolo PJ-SFJ-002
 
 01 de Analista Judiciário, símbolo PJ-SFJ-OOI :::onceição 01 de Técnico Judiciário/Área Judiciária, símbolo PJ-SFJ-002 01 de Técnico Judiciário/ Área Administrativa, símbolo PJ-SFJ-002
 
-01 de Analista Judiciário, símbolo PJ-SFJ-OOI Coremas 01 de Técnico Judiciário/Área judiciária, símbolo PJ-SFJ-002
+01 de Analista Judiciário, símbolo PJ-SFJ-OOI Coremas 01 de Técnico Judiciário/Área judiciária, símbolo PJ-SFJ-002 01 de Técnico Judiciário/Área Administrativa, símbolo PJ-SFJ-002
 
-01 de Analista Judiciário, súnbolo PJ-SFJ-OOI Catolé do Rocha 01 de Técnico Judiciário/Área Judiciária, símbolo PJ-SFJ-002
+01 de Analista Judiciário, súnbolo PJ-SFJ-OOI Catolé do Rocha 01 de Técnico Judiciário/Área Judiciária, símbolo PJ-SFJ-002 01 de Técnico Judiciário/Área Administrativa, símbolo PJ-SFJ-002
 
 01 de Analista Judiciário, símbolo PJ-SFJ-OO 1 Caiçara 01 de Técnico Judiciário/Área Judiciária, símbolo PJ-SFJ-002 01 de Técnico Judiciário/Área Administrativa, sünbolo' PJ-SFJ-002
 
@@ -189,7 +187,7 @@ Gurinhém 01 de Analista Judiciário, símbolo PJ-SFJ-001 01 de Técnico Judici�
 
 01 de Analista Judiciário, símbolo·PJ-SFJ-OO 1 Ingá 01 de Técnico Judiciário/Área Judiciária, símbolo PJ-SFJ-002 01 de Técnico JIldiciário/ Área Administrativa, símbolo PJ-SFJ-002
 
-01 de Analista Judiciário, símbolo PJ-SFJ-OO I Itaporanga 01 de.Técnicn Judiciário/Área Judiciária; símbolo PJ-SFJ-002
+01 de Analista Judiciário, símbolo PJ-SFJ-OO I Itaporanga 01 de.Técnicn Judiciário/Área Judiciária; símbolo PJ-SFJ-002 01 de Técnico Judiciário/Área Administrativa, símbolo PJ-SFJ-002
 
 01 de Analista Judiciário, símbolo PJ-SFJ-OOI Itabaiana 01 de Técnico Judiciário/Área Judiciária, símbolo PJ-SFJ-002 01 de Técnico Juciiciário/Área Administrativa, sím):mlo PJ-SFJ-002
 
@@ -199,17 +197,17 @@ Gurinhém 01 de Analista Judiciário, símbolo PJ-SFJ-001 01 de Técnico Judici�
 
 01 de Analista Judiciário" símbolo PJ-SFJ-OOl I Piauí 01 de Técnico Judiciário/Área Judiciária, símbolo PJ-SFJ-002 01 de Técnico Judiciário/Área Administrativa, síjnbolo PJ-SFJ-002 -
 
-01 de Analista Judiciário, símbolo PJ-SFJ-OO I Pocinhos 01 de Técnico Judiciário/ Área Judiciária, símbolo PJ-SFJ-002
+01 de Analista Judiciário, símbolo PJ-SFJ-OO I Pocinhos 01 de Técnico Judiciário/ Área Judiciária, símbolo PJ-SFJ-002 01 de Técnico Judiciário/Área Administrativa, símbolo PJ-SFJ-002
 
-OI de Analista Judiciário, símboloPJ-SFJ-001 Prata 01 de Técnico Judiciário/ Área Judiciária, símbolo PJ-SFJ-002
+OI de Analista Judiciário, símboloPJ-SFJ-001 Prata 01 de Técnico Judiciário/ Área Judiciária, símbolo PJ-SFJ-002 01 de Técnico Judiciário/Área Administrativa, símbolo PJ-SFJ-002
 
-01 de Analista Judiciário, símbolo PJ~SFJ-OOl Piancó 01 de Técnico Judiciário/Área Judiciária, símbolo PJ-SFJ-002
+01 de Analista Judiciário, símbolo PJ~SFJ-OOl Piancó 01 de Técnico Judiciário/Área Judiciária, símbolo PJ-SFJ-002 01 de Técnico Judiciário/Área Administrativa, símbolo PJ-SFJ-002
 
 01 de Analista Judiciário, símbolo PJ-SFJ-001 Princesa Isabel 01 de Técnico Judiciário/Área Judiciária, símbolo PJ-SFJ-002 OI de Técnico Judiciário/Área Administrativa, símbolo PJ-SFJ-002
 
-01 de Analista Judiciário, símbolo PJ-SFJ-OOI Paulisla 01 de Técnico Judiciário/Área Judiciária, símbolo J;'J-SFJ-002
+01 de Analista Judiciário, símbolo PJ-SFJ-OOI Paulisla 01 de Técnico Judiciário/Área Judiciária, símbolo J;'J-SFJ-002 01 de Técnico Judiciário/Área Administrativa, símbolo PJ-SFJ-002
 
-01 de Analista Judiciário, símbolo PJ-SFJ-OO 1 Pombal 01 de Técnico Judiciário/ Área Judiciária, símbolo PJ-SFJ-002
+01 de Analista Judiciário, símbolo PJ-SFJ-OO 1 Pombal 01 de Técnico Judiciário/ Área Judiciária, símbolo PJ-SFJ-002 01 de Técnico Judiciário/Área Administrativa, símbolo PJ-SFJ-002
 
 OI de Analista Judiciário, símbolo PJ-SFJ-OOI Pilões 01 de Técnico Judiciário/ÁFea Judiciária, símbolo fJ-SFJ-002 OI de Técnico Judiciário/Área Administrativa, símbolo PJ-SFJ-002
 
@@ -217,7 +215,7 @@ OI de Analista Judiciário, símbolo PJ-SFJ-OOI Pilões 01 de Técnico Judiciár
 
 Queimadas 01 de Analista Judiciário, símbolo PJ-SFJ-OOI 01 de Técnico Judiciáriu/Área"Judiciária, símbolo PJ~SFJ-002 OI de Técnico Judiciário/Área Administrativa, símbolo PJ-SFJ-002
 
-, 01 de Analista Judiciário, símbolo PJ-SFJ-OO 1 ' . Remígio 01 de Técnico Judiciário/Arca Judiciária, símbolo PJ-SFJ-002
+, 01 de Analista Judiciário, símbolo PJ-SFJ-OO 1 ' . Remígio 01 de Técnico Judiciário/Arca Judiciária, símbolo PJ-SFJ-002 01 de Técnico Judiciário/Área Administrativa, símbolo PJ-SFJ-002
 
 Rio Tinto 01 de Analista Judiciário, símbolo PJ~SFJ-OO 1 01 de Técnico Judiciário/Área Judiciária, símbolo PJ-SFJ-002 01 de Técnico Judiciário/Área Administrativa, s"ímbolo PJ-SF.T-002
 
@@ -233,7 +231,7 @@ Santa Rita 01 de Analista Judiciário, símbolo PJ-SFJ-QOl 02 de Técnico Judici
 
 Serraria 01 de Analista Judiciário, símbolo PJ-SFJ-OOl O1 de Técnico Judiciário/Área Judiciária, símbolo PJ-SFJ-002 01 de Técnico Judiciário/Área Admillistrativa, símbolo PJ-SFJ-002
 
-01 de Analista Judiciário, símbolo PJ-SFJ-OOl Sumé 01 de Técnico Judiciát'iol Área Judiciária, símbolo P-T-SPJ-002
+01 de Analista Judiciário, símbolo PJ-SFJ-OOl Sumé 01 de Técnico Judiciát'iol Área Judiciária, símbolo P-T-SPJ-002 01 de Técnico Judiciário/Área Administrativa, símbolo PJ-SFJ-002
 
 , O1 de Analista Judiciário, símbolo PJ-SFJ-OO 1 Santana dos Garroles 01 de Técnico Judiciário/Área Judiciária, símbolo PJ-SFJ-002 OI de Técnico Judiciário/Área Administrativa, símbolo PJ-SFJ-002 ~~
 
@@ -245,16 +243,16 @@ Serraria 01 de Analista Judiciário, símbolo PJ-SFJ-OOl O1 de Técnico Judiciá
 
 01 de Analista Judiciário, símbolo PJ-SFJ-OO I São Bento 01 de Técnico Judiciário/Área Judiciária, símbolo PJ-SFJ-002 01 de Técníco Judiciário/Área Administrativa, símbolo PJ-SFJ-002
 
-São José de Piranhas 01 'de Analista Judiciário, símbolo PJ-SFI-OO 1 01 de Técnico Judiciário/Área Judiciária, símbolo PJ-SFJ-002
+São José de Piranhas 01 'de Analista Judiciário, símbolo PJ-SFI-OO 1 01 de Técnico Judiciário/Área Judiciária, símbolo PJ-SFJ-002 01 de Técnico Judiciário/Área Administrativa, símbolo PJ-SFJ-002
 
 01 de Analista Judiciário, símbolo PJ-SFJ-OO 1 São João do Rio do Peixe 01 de Técnico Judiciário/Área Judiciária, símbolo PJ-SFJ-002 01 de Técnico Judiciário/ Área Administrativa, símbolo PJ-SFJ OO2 L
 
-01 de Analista Judiciário, símbolo PJ-SFJ-OOl Solânca 01 de Técnico Judiciário/Área Judiciária, símbolo PJ-SFJ-002
+01 de Analista Judiciário, símbolo PJ-SFJ-OOl Solânca 01 de Técnico Judiciário/Área Judiciária, símbolo PJ-SFJ-002 01 de Técnico Judiciário/Área Administrativa, símbolo PJ-SFJ-002
 
 01 de Analista Judiciário, símbolo PJ-SFJ -00 r Tapcroá 01 de Técnico Judiciário/Área Ju·diciária, símbolo PJ..,sFJ-002 O1 de Técnico Judiciário/ Área Administrativa, símbolo PJ-SFJ-002
 
 , 01 de Analista Judiciário, símbolo PJ-SFJ-001 Teixeira 01 de Técnico Judiciário/ Área Judiciária, símbolo PJ-SFJ-002 O1 de Técnico Judiciário/ Área Administrativa, símbolo PJ-SFJ-002
 
-Umbuzeiro 01 de Analista Judiciário, símbolo PJ-SFJ-OOl 01 de Técnico Judiciárivl Área Judiciária, símbolo PJ-SFJ-002
+Umbuzeiro 01 de Analista Judiciário, símbolo PJ-SFJ-OOl 01 de Técnico Judiciárivl Área Judiciária, símbolo PJ-SFJ-002 01 de Técnico Judiciário/Área Administrativa, símbolo PJ-SFJ-002
 
 01 de Analista Judiciário, símbolo PJ-SFJ-OO 1 Uiraúna O1 de Técnico Judiciário/Área Judiciária, símbolo PJ-SFJ-002 01 de Técnico Judiciário/Área Administrativa, símbolo PJ-SfJ-002

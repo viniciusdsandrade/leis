@@ -43,7 +43,7 @@ ES
 
 &• Palácio Senador Hélio Campos <5> Praça do Centro Cívico s/n? - CEP: 69.301-380 - Boa Vista-RR - Brasil •'-• W
 
-do POVO Fone/Fax: (95) 21217930/21217932 3 — ROMVM — jose.lessa - 20/08/2015 17:00:24
+GOVERNO do POVO Fone/Fax: (95) 21217930/21217932 3 — ROMVM — jose.lessa - 20/08/2015 17:00:24
 
 ANEXO ÚNICO
 
@@ -53,6 +53,6 @@ CARGO REITOR CODIGO/PADRAO Subsídio REQUISITOS PARA Ser professor do quadro efe
 
 CARGO VICE-REITOR CODIGO/PADRAO Subsídio REQUISITOS PARA INGRESSO Ser professor do quadro efetivo da UERR e gozar de estabilidade. ESCOLARIDADE MÍNIMA ATRIBUIÇÕES GENÉRICAS Substituir o Reitor em suas faltas e impedimentos, além de todas as atribuições contidas no artigo 24, do Estatuto da Universidade, aprovado pelo Decreto n° 14.444-E de 15 de agosto de 2012.
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n^ - CEP: 69.301-380 - Boa Vista-RR - Brasil
+Palácio Senador Hélio Campos Praça do Centro Cívico s/n^ - CEP: 69.301-380 - Boa Vista-RR - Brasil GOVERNO
 
 do POVO Fone/Fax: (95) 21217930 / 21217932 — RORAIMA — jose.lessa - 20/08/2015 17:00:24

@@ -5,7 +5,7 @@ tipo: "Lei Ordinária"
 numero: "847"
 data: 1952-11-29
 ementa: "AUTORIZA A CONCESSÃO DE PENSÃO A FRANCISCO HERMÍNIO FILHO."
-versao_texto: "original (arquivo anexado ao SAPL)"
+versao_texto: "original (arquivo anexado ao SAPL); o ato recortado do arquivo, que traz também outros atos"
 publicacao: "DIARIO OFICIAL"
 fonte: "https://sapl.al.pb.leg.br/norma/7694"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/1952/7694/7694_texto_integral.pdf"
@@ -15,38 +15,28 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-- 182 - Legislativo do Estado decreta e promulga a seguinte lei:
+LEI Nº 847, de 29 de novembro de 1952.
 
-**Art. 1º** - Fica o Govêrno do Estado autorizado a elevar para G$ 400,00 (quatrocentos cruzeiros) mensais, a pensão concedida a Eliza Xavier de Oliveira, viúva do soldado Severino Ia vier de Lima.
+Autoriza a concessao de pensão a Francisco Hermínio Filho.
 
-**Art. 2º** - O Poder Executivo abrirá o crédito necessário ao pagamento da diferença estabelecida na presente Lei , revogadas as disposições em contrário. Paço da Assembléia Legislativa do Estado da Pa - raíba, 29 de Novembro de 1952.
+O Presidente da Assembléia faz saber que o Poder
 
-PRESIDENTE
+Legislativo do Estado decreta e promulga a seguinte lei:
 
-1° SECRETÁRIO
+**Art. 1º** - Fica o Govêrno do Estado autorizado a conceder ao menor Francisco Hermínio Filho, filho do ex-soldado , Francisco Hermínio de Lima, tombado no cumprimento do dever, a pen são mensal de Cr$ 550,00 (quinhentos e cinquenta cruzeiros).
 
-2° SECRETARIO (Publicado no "Diário Oficial" de 5.12.52). """ " " " " " " .
+**Art. 2º** - A referida pensão deverá ser paga a
 
-LEI Nº 847, de 29 de novembro de 1952. Autoriza a concessão de pensão a Francisco Hermínio Filho.
+Maria de lourdes Joca, mae do menor beneficiado, enquanto manti ver o pátrio poder.
 
-O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
+**Art. 3º** - Fica o Poder Executivo autorizado a abrir, no corrente exercício, o crédito necessário ao cumprimento desta lei, revogadas as disposiçoes em contrário.
 
-**Art. 1º** - Fica o Govêrno do Estado autorizado a conceder ao menor Francisco Hermínio Filho, filho do ex-soldado , Francisco Hermínio de Lima, tombado no cumprimento do dever, a pen
+Paço da Assembléia Legislativa do Estado da
 
-- 183 - são mensal de Cr$ 550,00 (quinhentos e cinquenta cruzeiros).
+Paraíba, 29 de novembro de 1952.
 
-**Art. 2º** - A referida pensão deverá ser paga a Maria de Lourdes Joca, mae do menor beneficiado, enquanto manti ver o pátrio poder.
+Ivan Bichara Sobreira "PRESIDENTE Tertuliano Corrêa da Costa Brito 1º SECRETÁRIO
 
-**Art. 3º** - Fica o Poder Executivo autorizado a abrir, no corrente exercício, o crédito necessário ao cumprimen to desta lei, revogadas as disposiçoes em contrário. Paço da Assembléia Legislativa do Estado da Paraíba, 29 de novembro de 1952.
+Fernando Paulo Carrilho Milanês 2º SECRETÁRIO
 
-ẠỊPRESIDENTE
-
-10 SECRETÁRIO
-
-2% SECRETARIO (Publicada no "Diário Oficial" de 5.12.52).
-
-LEI Nº 848, de 2 de dezembro de 1952. os limites dos distritos de Boa Fixa Vista e Catolé, do município de Campina Grande.
-
-O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
-
-**Art. 1º** - Os limites dos distritos de Boa Vista e Catolé, do município de Campina Grande, ficam assim estabeleci-
+no "Diário Oficial" de 5.12.52).

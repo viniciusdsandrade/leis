@@ -365,45 +365,21 @@ LEI N° 764 DE 28 DE JANEIRO DE 2010.
 
 REQUISITOS DE INVESTIDURA E ATRIBUIÇÕES DOS CARGOS DO QUADRO GERAL DE PESSOAL TABELA I CARGOS DE NÍVEL FUNDAMENTAL
 
-ESCOLARIDADE Ensino Fundamental completo. CURSO ESPECIFICO Atendimento ao Público e Relações Interpessoais
+REQUISITOS PARA INGRESSO ESCOLARIDADE Ensino Fundamental completo. CURSO ESPECIFICO Atendimento ao Público e Relações Interpessoais ATRIBUIÇÕES GENÉRICAS Executar, sob supervisão, trabalhos de limpeza e conservação de prédios, bem como, remoção, arrumação, acondicionamento, distribuição e armazenamento de materiais, máquinas e cargas em geral, atuando nas tarefas de higienização de ambientes prediais e móveis, observadas as normas e instruções para a prevenção de acidentes e incêndios; Preparar e servir alimentação e congêneres para pessoal administrativo e de campo, quando necessário VpUe-\*. PADRAO/REF 4D CARGO REQUISITOS PARA INGRESSO ESCOLARIDADE Ensino Fundamental completo CURSO ESPECIFICO Habilitação de Veículos Automotores e Direção Defensiva ATRIBUIÇÕES GENÉRICAS Dirigir veículos para transporte de pessoas e entregas de cargas e documentos, de acordo com instruções e orientações específicas, obedecendo ao Código Nacional de Trânsito; Manter o veículo em perfeito estado de funcionamento, providenciando sua manutenção preventiva e corretiva; Solicitar as revisões periódicas; Executar as ordens de serviço, verificando o itinerário a ser percorrido na capital, na região metropolitana e no interior do Estado de Roraima, inclusive fora dessasjurisdições, e a programação estabelecida; Preencher o boletim diário de transportes; Abastecer e manter o controle de combustíveis; Desenvolver outras atividades correlatas. CARGO L^jjuL^ mil PADRÃO/REF REQUISITOS PARA INGRESSO ESCOLARIDADE Ensino Fundamental completo
 
-Executar, sob supervisão, trabalhos de limpeza e conservação de prédios, bem como, remoção, arrumação, acondicionamento, distribuição e armazenamento de materiais, máquinas e cargas em geral, atuando nas tarefas de higienização de ambientes prediais e móveis, observadas as normas e instruções para a prevenção de acidentes e incêndios; Preparar e servir alimentação e congêneres para pessoal administrativo e de campo, quando necessário VpUe-\*. PADRAO/REF 4D CARGO
-
-ESCOLARIDADE Ensino Fundamental completo CURSO ESPECIFICO Habilitação de Veículos Automotores e Direção Defensiva
-
-Dirigir veículos para transporte de pessoas e entregas de cargas e documentos, de acordo com instruções e orientações específicas, obedecendo ao Código Nacional de Trânsito; Manter o veículo em perfeito estado de funcionamento, providenciando sua manutenção preventiva e corretiva; Solicitar as revisões periódicas; Executar as ordens de serviço, verificando o itinerário a ser percorrido na capital, na região metropolitana e no interior do Estado de Roraima, inclusive fora dessasjurisdições, e a programação estabelecida; Preencher o boletim diário de transportes; Abastecer e manter o controle de combustíveis; Desenvolver outras atividades correlatas. CARGO L^jjuL^ mil PADRÃO/REF
-
-ESCOLARIDADE Ensino Fundamental completo
-
-CURSO ESPECIFICO | Curso de Vigilância (Segurança Armada)
-
-Promover a vigilância, percorrendo e inspecionando as dependências prediais, atuando na prevenção de incêndios, roubos, furtos, bem como, no registro de pessoas estranhas e visitantes ao ambiente do trabalho, principalmente fora do horário normal de funcionamento; Providenciar o fechamento de portas, portões, janelas e outras vias de acesso, após o encerramento do expediente, além de zelar e proteger aintegridade física dos funcionários e população atendida. (NR)
+CURSO ESPECIFICO | Curso de Vigilância (Segurança Armada) ATRIBUIÇÕES GENÉRICAS Promover a vigilância, percorrendo e inspecionando as dependências prediais, atuando na prevenção de incêndios, roubos, furtos, bem como, no registro de pessoas estranhas e visitantes ao ambiente do trabalho, principalmente fora do horário normal de funcionamento; Providenciar o fechamento de portas, portões, janelas e outras vias de acesso, após o encerramento do expediente, além de zelar e proteger aintegridade física dos funcionários e população atendida. (NR)
 
 LEI N° 764 DE 28 DE JANEIRO DE 2010.
 
 REQUISITOS DE INVESTIDURA E ATRIBUIÇÕES DOS CARGOS DO QUADRO GERAL DE PESSOAL
 
-TABELA II CARGOS DE NÍVEL MÉDIO ADMINISTRATIVO CARGO H i PADRÀO/REF IC
+TABELA II CARGOS DE NÍVEL MÉDIO ADMINISTRATIVO CARGO H i PADRÀO/REF IC REQUISITOS PARA INGRESSO ESCOLARIDADE Ensino Médio completo. CURSO ESPECIFICO Operacionalização em informática ATRIBUIÇÕES GENÉRICAS Organizar e executar trabalhos de recebimento, registro e entrega de materiais, ferramentas e equipamentos, responsabilizando-se pela estocagem e inventário dos mesmos, observando normas e instruções de armazenagem, bem como, níveis satisfatórios de estoques, solicitando a reposição dentro das necessidades; Recepcionar os materiais entregues pelos fornecedores, conferindo as notas fiscais com os pedidos, verificando quantidades, qualidade e especificações,
 
-ESCOLARIDADE Ensino Médio completo. CURSO ESPECIFICO Operacionalização em informática
+REQUISITOS PARA INGRESSO ESCOLARIDADE Ensino Médio completo. CURSO ESPECIFICO Operacionalização em informática ATRIBUIÇÕES GENÉRICAS Executar ou auxiliar a execução de tarefas relacionadas com as atividades-meio e atividades-fim do órgão de lotação, incluídas as atividades que exijam datilografia ou digitação, respeitados os regulamentos do serviço. PADRAO/REF IA
 
-Organizar e executar trabalhos de recebimento, registro e entrega de materiais, ferramentas e equipamentos, responsabilizando-se pela estocagem e inventário dos mesmos, observando normas e instruções de armazenagem, bem como, níveis satisfatórios de estoques, solicitando a reposição dentro das necessidades; Recepcionar os materiais entregues pelos fornecedores, conferindo as notas fiscais com os pedidos, verificando quantidades, qualidade e especificações,
+REQUISITOS PARA INGRESSO ESCOLARIDADE Ensino Médio completo CURSO ESPECIFICO Operacionalização em informática ATRIBUIÇÕES GENÉRICAS Auxiliar as atividades de agrimensura e topografia no levantamento de superfície e subsolo, analisar mapas e plantas, efetuar reconhecimento de área, fazer picadas, efetuar registros e cálculos, elaborar esboços, plantas e relatórios. ^nT"-""-S^rrt, '.S^ÍV-fS PADRAO/REF 2B CARGO •""•••y r"- •V
 
-ESCOLARIDADE Ensino Médio completo. CURSO ESPECIFICO Operacionalização em informática
-
-Executar ou auxiliar a execução de tarefas relacionadas com as atividades-meio e atividades-fim do órgão de lotação, incluídas as atividades que exijam datilografia ou digitação, respeitados os regulamentos do serviço. PADRAO/REF IA
-
-ESCOLARIDADE Ensino Médio completo CURSO ESPECIFICO Operacionalização em informática
-
-Auxiliar as atividades de agrimensura e topografia no levantamento de superfície e subsolo, analisar mapas e plantas, efetuar reconhecimento de área, fazer picadas, efetuar registros e cálculos, elaborar esboços, plantas e relatórios. ^nT"-""-S^rrt, '.S^ÍV-fS PADRAO/REF 2B CARGO •""•••y r"- •V
-
-ESCOLARIDADE Ensino Médio completo. CURSO ESPECIFICO Autocad e Office Solidworks
-
-Criar e executar plantas e obras de arte ou aplicar as artes visuais associadas ao conhecimento tecnológico, para conceber a forma e a funcionalidade de bens e serviços, pesquisando temas, elaborando propostas, realizando e divulgando os produtos e as artes concebidas. \_ PADRAO/REF 2B CARGO BBH
-
-ESCOLARIDADE Ensino Médio completo CURSO ESPECIFICO Curso Técnico ou Profissionalizante em Programação
-
-Executar ou auxiliar a execução de tarefas e trabalhos relacionados com as atividades-meio e as atividades-fim do órgão de ^
+REQUISITOS PARA INGRESSO ESCOLARIDADE Ensino Médio completo. CURSO ESPECIFICO Autocad e Office Solidworks ATRIBUIÇÕES GENÉRICAS Criar e executar plantas e obras de arte ou aplicar as artes visuais associadas ao conhecimento tecnológico, para conceber a forma e a funcionalidade de bens e serviços, pesquisando temas, elaborando propostas, realizando e divulgando os produtos e as artes concebidas. \_ PADRAO/REF 2B CARGO BBH REQUISITOS PARA INGRESSO ESCOLARIDADE Ensino Médio completo CURSO ESPECIFICO Curso Técnico ou Profissionalizante em Programação ATRIBUIÇÕES GENÉRICAS Executar ou auxiliar a execução de tarefas e trabalhos relacionados com as atividades-meio e as atividades-fim do órgão de ^
 
 lotação, nas áreas de Informática e Computação, incluídas as atividades de desenvolvimento de programas, digitação, identificação de falhas nos sistemas, de verificação das condições de operação dos computadores, respeitados as normas técnicas e osregulamentos do serviço. (NR)
 
@@ -413,19 +389,9 @@ REQUISITOS DE INVESTIDURA E ATRIBUIÇÕES DOS CARGOS DO QUADRO GERAL DE PESSOAL
 
 TABELA III CARGOS DE NÍVEL MÉDIO TÉCNICO
 
-CARGO WmêMiâ PADRÃO/REF
+CARGO WmêMiâ PADRÃO/REF REQUISITOS PARA INGRESSO ESCOLARIDADE Ensino Médio completo CURSO ESPECIFICO Curso Técnico em Agrimensura ATRIBUIÇÕES GENÉRICAS Aplicar os conhecimentos científicos e tecnológicos adquiridos sobre produção, aquisição, armazenagem, análise, disseminação e gerenciamento de informações espaciais relacionadas com o ambiente e com os recursos terrestres, planejando, coordenando e supervisionando trabalhos de suas atribuições T-DÍPÍ??" CARGO í^g^J^^TOwlTiWRVí^lS •iíàÉiMÊãmm PADRAO/REF IA REQUISITOS PARA INGRESSO ESCOLARIDADE Ensino Médio completo CURSO ESPECIFICO Curso Técnico em Transações Imobiliárias, com registro no CRECI ATRIBUIÇÕES GENÉRICAS Orientar no processo de identificação de terreno e habitações, elaborando pareceres e laudos técnicos e avaliações inerentes à área imobiliária, elaborando planos de ações, executando e auxiliando em tarefas e trabalhos relativos à documentação cartorária necessária à transferência de domínio de propriedade, procedendo à captação de vistoria e à montagem documental do processo imobiliário PADRAO/REF IA
 
-ESCOLARIDADE Ensino Médio completo CURSO ESPECIFICO Curso Técnico em Agrimensura
-
-Aplicar os conhecimentos científicos e tecnológicos adquiridos sobre produção, aquisição, armazenagem, análise, disseminação e gerenciamento de informações espaciais relacionadas com o ambiente e com os recursos terrestres, planejando, coordenando e supervisionando trabalhos de suas atribuições T-DÍPÍ??" CARGO í^g^J^^TOwlTiWRVí^lS •iíàÉiMÊãmm PADRAO/REF IA
-
-ESCOLARIDADE Ensino Médio completo CURSO ESPECIFICO Curso Técnico em Transações Imobiliárias, com registro no CRECI
-
-Orientar no processo de identificação de terreno e habitações, elaborando pareceres e laudos técnicos e avaliações inerentes à área imobiliária, elaborando planos de ações, executando e auxiliando em tarefas e trabalhos relativos à documentação cartorária necessária à transferência de domínio de propriedade, procedendo à captação de vistoria e à montagem documental do processo imobiliário PADRAO/REF IA
-
-ESCOLARIDADE Ensino Médio completo CURSO ESPECIFICO Curso Técnico em Topografia
-
-Efetuar o reconhecimento básico da área programada, analisando as características do terreno e executando os trabalhos topográficos relativos a balizamento, colocação de estacas, referência de nível e outros, além de realizar levantamentos topográficos na área demarcada, utilizando-se de equipamentos próprios e registrando os dados obtidos nos levantamentos topográficos, anotando e/ou transferindo dados de um equipamento para outro. Também, deve elaborar cálculos topográficos, plantas, desenhos, esboços, relatórios técnicos, cartas topográficas, aerofotogrametria e georreferenciamento, indicando e anotando pontos e convenções para o desenvolvimento de plantas e projetos.
+REQUISITOS PARA INGRESSO ESCOLARIDADE Ensino Médio completo CURSO ESPECIFICO Curso Técnico em Topografia ATRIBUIÇÕES GENÉRICAS Efetuar o reconhecimento básico da área programada, analisando as características do terreno e executando os trabalhos topográficos relativos a balizamento, colocação de estacas, referência de nível e outros, além de realizar levantamentos topográficos na área demarcada, utilizando-se de equipamentos próprios e registrando os dados obtidos nos levantamentos topográficos, anotando e/ou transferindo dados de um equipamento para outro. Também, deve elaborar cálculos topográficos, plantas, desenhos, esboços, relatórios técnicos, cartas topográficas, aerofotogrametria e georreferenciamento, indicando e anotando pontos e convenções para o desenvolvimento de plantas e projetos.
 
 :$ «Ç
 
@@ -435,9 +401,7 @@ REQUISITOS DE INVESTIDURA E ATRIBUIÇÕES DOS CARGOS DO QUADRO GERAL DE PESSOAL
 
 TABELA IV CARGOS DE NÍVEL MÉDIO ESPECIAL
 
-ESCOLARIDADE Ensino Médio completo CURSO ESPECIFICO Curso Técnico com Habilitação em Agropecuária
-
-Atuar com foco na diversidade de produção e processamento de produtos agropecuários, considerando as características econômicas, sociais e ambientais, implantando e gerenciando sistemas de controle de qualidade na produção, elaborando relatórios e projetos topográficos e de impacto ambiental, laudos, perícias e pareceres, inclusive de incorporação de novas tecnologias. (AC)
+REQUISITOS PARA INGRESSO ESCOLARIDADE Ensino Médio completo CURSO ESPECIFICO Curso Técnico com Habilitação em Agropecuária ATRIBUIÇÕES GENÉRICAS Atuar com foco na diversidade de produção e processamento de produtos agropecuários, considerando as características econômicas, sociais e ambientais, implantando e gerenciando sistemas de controle de qualidade na produção, elaborando relatórios e projetos topográficos e de impacto ambiental, laudos, perícias e pareceres, inclusive de incorporação de novas tecnologias. (AC)
 
 ANEXO III DA LEI N° 764 DE 28 DE JANEIRO DE 2010.
 
@@ -445,55 +409,23 @@ REQUISITOS DE INVESTIDURA E ATRIBUIÇÕES DOS CARGOS DO QUADRO GERAL DE PESSOAL
 
 TABELA V CARGOS DE NÍVEL SUPERIOR ADMINISTRATIVO
 
-PADRAO/REF
+PADRAO/REF REQUISITOS PARA INGRESSO ESCOLARIDADE Bacharelado, com registro profissional. CURSO Administração ESPECÍFICO ATRIBUIÇÕES GENÉRICAS Interpretar, selecionar e aplicar os instrumentos do processo de constituição, estruturação e extinção organizacional, bem como, planejar, organizar, controlar e aplicar metodologias que facilitem a programação e a operacionalização das atividades de pessoal, material, orçamento, organização, sistemas, métodos, análise econômico-financeira, além de atuar em outras atividades correlatas à profissão, respeitadas a formação, a legislação e os regulamentos do Serviço. PADRAO/REF IA
 
-ESCOLARIDADE Bacharelado, com registro profissional. CURSO Administração ESPECÍFICO
+REQUISITOS PARA INGRESSO ESCOLARIDADE Bacharelado, com registro profissional. CURSO Ciências da Computação ou Análise de Sistemas. ESPECÍFICO ATRIBUIÇÕES GENÉRICAS Planejar, executar e acompanhar os projetos de sistemas que envolvam o processamento de dados ou a utilização de recursos de informática e automação, além de elaborar orçamentos específicos e outras atividades correlatas, respeitadas a formação, a legislação profissional e os regulamentos do serviço. CARGO PADRAO/REF
 
-Interpretar, selecionar e aplicar os instrumentos do processo de constituição, estruturação e extinção organizacional, bem como, planejar, organizar, controlar e aplicar metodologias que facilitem a programação e a operacionalização das atividades de pessoal, material, orçamento, organização, sistemas, métodos, análise econômico-financeira, além de atuar em outras atividades correlatas à profissão, respeitadas a formação, a legislação e os regulamentos do Serviço. PADRAO/REF IA
-
-ESCOLARIDADE Bacharelado, com registro profissional. CURSO Ciências da Computação ou Análise de Sistemas. ESPECÍFICO
-
-Planejar, executar e acompanhar os projetos de sistemas que envolvam o processamento de dados ou a utilização de recursos de informática e automação, além de elaborar orçamentos específicos e outras atividades correlatas, respeitadas a formação, a legislação profissional e os regulamentos do serviço. CARGO PADRAO/REF
-
-ESCOLARIDADE Bacharelado, com registro profissional. CURSO Comunicação Social ou Jornalismo
+REQUISITOS PARA INGRESSO ESCOLARIDADE Bacharelado, com registro profissional. CURSO Comunicação Social ou Jornalismo
 
 Praça do Centro Cívico s/n° • CEP: 69.301-380 Boa Vista-RR - Brasil Fone/Fax: 0"(95) 2121-7926/2121-7930
 
-ESPECIFICO
+ESPECIFICO ATRIBUIÇÕES GENÉRICAS Executar atividades correspondentes à divulgação das ações institucionais relativas às políticas e diretrizes corporativas e às atividades das áreas acadêmica, artística, plástica, científica e literária, propiciando a integração do ITERAIMA com a sociedade, respeitada a formação, a legislação profissional e os regulamentos do serviço. CARGO PADRAO/REF IA REQUISITOS PARA INGRESSO ESCOLARIDADE Bacharelado, com registro profissional. CURSO Ciências Jurídicas ou Direito. ESPECÍFICO ATRIBUIÇÕES GENÉRICAS Prestar assistência técnico-jurídica às atividades administrativas, respeitada a formação e a legislação profissional e os regulamentos do serviço, propondo a elaboração de normas e regulamentos e emitindo pareceres em matériasjurídicas, além de desempenhar outras atividades correlatas, respeitadas a formação, a legislação e osregulamentos do serviço. CARGO PADRAO/REF IA REQUISITOS PARA INGRESSO ESCOLARIDADE Bacharelado, com registro profissional. CURSO Serviço Social ESPECÍFICO ATRIBUIÇÕES GENÉRICAS Realizar atividades de programação ou execução qualificada de trabalhos relacionados com o desenvolvimento e a avaliação da comunidade em seus aspectos sociais e assistênciasocial, respeitada a formação, a legislação profissional e os regulamentos do serviço. CARGO PADRAO/REF IA REQUISITOS PARA INGRESSO ESCOLARIDADE Bacharelado, com registro profissional. CURSO Biologia ESPECÍFICO ATRIBUIÇÕES GENÉRICAS" Executar atividades técnicas e científicas que envolvam o planejamento, a supervisão, a coordenação e elaboração de trabalhos relacionados com estudos, pesquisas, projetos, consultorias, emissão de laudos, pareceres técnicos e assessoramento técnico-científico e complementares atinentes à conservação, preservação, erradicação, manejo e melhoramento de organismos e do meioambiente e à educação ambiental. CARGO m) SI PADRÃO/REF IA
 
-Executar atividades correspondentes à divulgação das ações institucionais relativas às políticas e diretrizes corporativas e às atividades das áreas acadêmica, artística, plástica, científica e literária, propiciando a integração do ITERAIMA com a sociedade, respeitada a formação, a legislação profissional e os regulamentos do serviço. CARGO PADRAO/REF IA
+REQUISITOS PARA INGRESSO ESCOLARIDADE Bacharelado, com registro profissional. CURSO Ciências Contábeis. ESPECÍFICO ATRIBUIÇÕES GENÉRICAS Realizar atividades de execução qualificada relativas às finanças, à contabilidade pública, ao planejamento, patrimônio e controle interno, além de atividades de auditoria, compreendendo análise, registro e perícia contábil, elaboração de balancetes edemonstrações contábeis, respeitadaajbrmação, alegislaçãoprofissional eos regulamentos do serviço. CARGO 1 PADRAO/REF IA
 
-ESCOLARIDADE Bacharelado, com registro profissional. CURSO Ciências Jurídicas ou Direito. ESPECÍFICO
-
-Prestar assistência técnico-jurídica às atividades administrativas, respeitada a formação e a legislação profissional e os regulamentos do serviço, propondo a elaboração de normas e regulamentos e emitindo pareceres em matériasjurídicas, além de desempenhar outras atividades correlatas, respeitadas a formação, a legislação e osregulamentos do serviço. CARGO PADRAO/REF IA
-
-ESCOLARIDADE Bacharelado, com registro profissional. CURSO Serviço Social ESPECÍFICO
-
-Realizar atividades de programação ou execução qualificada de trabalhos relacionados com o desenvolvimento e a avaliação da comunidade em seus aspectos sociais e assistênciasocial, respeitada a formação, a legislação profissional e os regulamentos do serviço. CARGO PADRAO/REF IA
-
-ESCOLARIDADE Bacharelado, com registro profissional. CURSO Biologia ESPECÍFICO ATRIBUIÇÕES GENÉRICAS" Executar atividades técnicas e científicas que envolvam o planejamento, a supervisão, a coordenação e elaboração de trabalhos relacionados com estudos, pesquisas, projetos, consultorias, emissão de laudos, pareceres técnicos e assessoramento técnico-científico e complementares atinentes à conservação, preservação, erradicação, manejo e melhoramento de organismos e do meioambiente e à educação ambiental. CARGO m) SI PADRÃO/REF IA
-
-ESCOLARIDADE Bacharelado, com registro profissional. CURSO Ciências Contábeis. ESPECÍFICO
-
-Realizar atividades de execução qualificada relativas às finanças, à contabilidade pública, ao planejamento, patrimônio e controle interno, além de atividades de auditoria, compreendendo análise, registro e perícia contábil, elaboração de balancetes edemonstrações contábeis, respeitadaajbrmação, alegislaçãoprofissional eos regulamentos do serviço. CARGO 1 PADRAO/REF IA
-
-ESCOLARIDADE Bacharelado, com registro profissional. CURSO Ciências Econômicas ou Economia ESPECÍFICO
-
-Realizar trabalhos relacionados com a análise econômica estadual e nacional e das relações internacionais sobre comércio, indústria, finanças, estruturas patrimoniais e investimentos, além da elaboração, acompanhamento e análise de projetos, respeitada a formação, a legislação profissional e os regulamentos do serviço. CARGO ggrofflMCTBsagi PADRAO/REF
-
-ESCOLARIDADE Bacharelado, com registro profissional. CURSO Educação Artística ESPECÍFICO
+REQUISITOS PARA INGRESSO ESCOLARIDADE Bacharelado, com registro profissional. CURSO Ciências Econômicas ou Economia ESPECÍFICO ATRIBUIÇÕES GENÉRICAS Realizar trabalhos relacionados com a análise econômica estadual e nacional e das relações internacionais sobre comércio, indústria, finanças, estruturas patrimoniais e investimentos, além da elaboração, acompanhamento e análise de projetos, respeitada a formação, a legislação profissional e os regulamentos do serviço. CARGO ggrofflMCTBsagi PADRAO/REF REQUISITOS PARA INGRESSO ESCOLARIDADE Bacharelado, com registro profissional. CURSO Educação Artística ESPECÍFICO
 
 Praça do Centro Cívico s/n° • CEP: 69.301-380 Boa Vista-RR - Brasil
 
-Executar atividades correspondentes à organização de eventos e de educação artística, plástica, cultural e literária, propiciando melhoria à saúde e ao bem-estar profissional, além de proferir palestras, cursos e oficinas de disseminação da melhoria da qualidade de vida no trabalho e na integração social, respeitada a formação, a legislação profissional e os regulamentos do serviço. CARGO PADRAO/REF IA
-
-ESCOLARIDADE Bacharelado, com registro profissional. CURSO Psicologia ESPECÍFICO
-
-Realizar acompanhamento de atividades relativas ao comportamento humano e da dinâmica da personalidade, com vistas à orientação e ao ajustamento individual no ambiente do trabalho e nos processos de assentamento, propiciando melhoria à saúde e ao bem-estar profissional e da sociedade assistida, além de proferir palestras, cursos e oficinas de disseminação da melhoria da qualidade de vida no trabalho e na integração social, respeitada a formação, a legislação profissional e os regulamentos do serviço. CARGO 1 PADRÂO/REF IA
-
-ESCOLARIDADE Bacharelado CURSO Secretariado. ESPECÍFICO
-
-Assessorar direções, gerenciando informações e realizando atividades de redação e revisão de textos, o controle de agendas e arquivos, além de prestar serviços na tradução de idiomas e organização de reuniões e eventos, respeitada a formação, a legislação profissional e os regulamentos do serviço. (AC)
+ATRIBUIÇÕES GENÉRICAS Executar atividades correspondentes à organização de eventos e de educação artística, plástica, cultural e literária, propiciando melhoria à saúde e ao bem-estar profissional, além de proferir palestras, cursos e oficinas de disseminação da melhoria da qualidade de vida no trabalho e na integração social, respeitada a formação, a legislação profissional e os regulamentos do serviço. CARGO PADRAO/REF IA REQUISITOS PARA INGRESSO ESCOLARIDADE Bacharelado, com registro profissional. CURSO Psicologia ESPECÍFICO ATRIBUIÇÕES GENÉRICAS Realizar acompanhamento de atividades relativas ao comportamento humano e da dinâmica da personalidade, com vistas à orientação e ao ajustamento individual no ambiente do trabalho e nos processos de assentamento, propiciando melhoria à saúde e ao bem-estar profissional e da sociedade assistida, além de proferir palestras, cursos e oficinas de disseminação da melhoria da qualidade de vida no trabalho e na integração social, respeitada a formação, a legislação profissional e os regulamentos do serviço. CARGO 1 PADRÂO/REF IA REQUISITOS PARA INGRESSO ESCOLARIDADE Bacharelado CURSO Secretariado. ESPECÍFICO ATRIBUIÇÕES GENÉRICAS Assessorar direções, gerenciando informações e realizando atividades de redação e revisão de textos, o controle de agendas e arquivos, além de prestar serviços na tradução de idiomas e organização de reuniões e eventos, respeitada a formação, a legislação profissional e os regulamentos do serviço. (AC)
 
 ANEXO III DA LEI N° 764 DE 28 DE JANEIRO DE 2010.
 
@@ -501,21 +433,17 @@ REQUISITOS DE INVESTIDURA E ATRIBUIÇÕES DOS CARGOS DO QUADRO GERAL DE PESSOAL
 
 TABELA VI CARGOS DE NÍVEL SUPERIOR TECNÓLOGO PADRAO/REF IA
 
-ESCOLARIDADE Tecnólogo, Educação Superior CURSO Tecnologia em Agronegócio ESPECÍFICO
+REQUISITOS PARA INGRESSO ESCOLARIDADE Tecnólogo, Educação Superior CURSO Tecnologia em Agronegócio ESPECÍFICO ATRIBUIÇÕES GENÉRICAS Viabilizar soluções tecnológicas competitivas para o desenvolvimento de negócios na agropecuária, a partir do domínio dos processos de gestão e das cadeias produtivas do setor. Realizar a prospecçâo de novos mercados, análise de viabilidade econômica, identificação de alternativas de captação de recursos, beneficiamento, logística e comercialização são atividades gerenciadas do setor rural, à qualidade e produtividade do negócio, definindo investimentos, insumos e serviços, visando à otimização da produção e o uso racional dos recursos CARGO PADRAO/REF
 
-Viabilizar soluções tecnológicas competitivas para o desenvolvimento de negócios na agropecuária, a partir do domínio dos processos de gestão e das cadeias produtivas do setor. Realizar a prospecçâo de novos mercados, análise de viabilidade econômica, identificação de alternativas de captação de recursos, beneficiamento, logística e comercialização são atividades gerenciadas do setor rural, à qualidade e produtividade do negócio, definindo investimentos, insumos e serviços, visando à otimização da produção e o uso racional dos recursos CARGO PADRAO/REF
-
-ESCOLARIDADE Tecnólogo, Educação Superior CURSO Tecnologia em Gestão Pública ESPECÍFICO
+REQUISITOS PARA INGRESSO ESCOLARIDADE Tecnólogo, Educação Superior CURSO Tecnologia em Gestão Pública ESPECÍFICO
 
 Fone/Fax: 0"(95) 2121-7926/2121-7930
 
 "Amazônia: Patrimônio dos Brasileiros'
 
-Buscar a melhoria na qualidade dos serviços prestados à população, atendendo as demandas sociais, também atuando na liderançade equipes multidisciplinares, na elaboração de processos licitatórios, no controle e avaliação dos processos e rotinas que envolvem a administração pública, com atuação nas áreas de gestão, de assessoramento, de soluções de problemas ambientais, de elaboração de propostas orçamentárias e planejamento público,
+ATRIBUIÇÕES GENÉRICAS Buscar a melhoria na qualidade dos serviços prestados à população, atendendo as demandas sociais, também atuando na liderançade equipes multidisciplinares, na elaboração de processos licitatórios, no controle e avaliação dos processos e rotinas que envolvem a administração pública, com atuação nas áreas de gestão, de assessoramento, de soluções de problemas ambientais, de elaboração de propostas orçamentárias e planejamento público,
 
-ESCOLARIDADE Tecnólogo, Educação Superior CURSO Tecnologia em Gestão Ambiental ESPECÍFICO
-
-Planejar, gerenciar e executar as atividades de diagnóstico, avaliação de impacto, proposição de medidas mitigadoras - corretivas e preventivas - recuperação de áreas degradadas, acompanhamento e monitoramento da qualidade ambiental, no interesse da regulação do uso, controle, proteção e conservação do meio ambiente e também atuando na avaliação de conformidade legal, análise de impacto ambiental, elaboração de laudos e pareceres, podendo elaborar e implantar, ainda, políticas e programas de educação ambiental, contribuindo assim, para a melhoria da qualidade de vida e a preservação da natureza. (AC)
+REQUISITOS PARA INGRESSO ESCOLARIDADE Tecnólogo, Educação Superior CURSO Tecnologia em Gestão Ambiental ESPECÍFICO ATRIBUIÇÕES GENÉRICAS Planejar, gerenciar e executar as atividades de diagnóstico, avaliação de impacto, proposição de medidas mitigadoras - corretivas e preventivas - recuperação de áreas degradadas, acompanhamento e monitoramento da qualidade ambiental, no interesse da regulação do uso, controle, proteção e conservação do meio ambiente e também atuando na avaliação de conformidade legal, análise de impacto ambiental, elaboração de laudos e pareceres, podendo elaborar e implantar, ainda, políticas e programas de educação ambiental, contribuindo assim, para a melhoria da qualidade de vida e a preservação da natureza. (AC)
 
 ANEXO III DA LEI N° 764 DE 28 DE JANEIRO DE 2010.
 
@@ -523,41 +451,13 @@ REQUISITOS DE INVESTIDURA E ATRIBUIÇÕES DOS CARGOS DO QUADRO GERAL DE PESSOAL
 
 TABELA VII CARGOS DE NÍVEL SUPERIOR ESPECIAL
 
-CARGO &fàfâ, PADRAO/REF IA
+CARGO &fàfâ, PADRAO/REF IA REQUISITOS PARA INGRESSO ESCOLARIDADE Bacharelado, com registro profissional. CURSO Arquitetura ESPECÍFICO ATRIBUIÇÕES GENÉRICAS Analisar e elaborar projetos arquitetônicos de loteamentos de áreas urbanas; verificar projetos de urbanização em terrenos e áreas; apreciar as solicitações de loteamentos; elaborar e analisar projetos paisagísticos em geral; acompanhar a execução de parques, praças, jardinse outros; participar de programas de preservação, defesa e desenvolvimento do meio ambiente. CARGO M PADRÃO/REF IA REQUISITOS PARA INGRESSO ESCOLARIDADE Bacharelado, com registro profissional. CURSO Engenharia de Agrimensura ESPECÍFICO ATRIBUIÇÕES GENÉRICAS Realizar e gerenciar levantamentos topográficos, batimétricos, geodésicos e aerofotogramétricos, inclusive na locação de loteamentos, de sistemas de saneamento, irrigação e drenagem, como também no estudo do traçado de cidades, armamentos, estradas e obras hidráulicas; seus serviços afins e correlates. CARGO íIM^MírWPTOMI pãdrao/ref IA REQUISITOS PARA INGRESSO ESCOLARIDADE Bacharelado, com registro profissional. CURSO Agronomia ESPECÍFICO
 
-ESCOLARIDADE Bacharelado, com registro profissional. CURSO Arquitetura ESPECÍFICO
+ATRIBUIÇÕES GENÉRICAS Elaborar e supervisionar projetos referentes a cultivos agrícolas e pastagens, orientando e controlando técnicas, como utilizaçãode terras, reprodução, cuidado e exploração da vegetação florestal para possibilitar um maior rendimento e qualidade
 
-Analisar e elaborar projetos arquitetônicos de loteamentos de áreas urbanas; verificar projetos de urbanização em terrenos e áreas; apreciar as solicitações de loteamentos; elaborar e analisar projetos paisagísticos em geral; acompanhar a execução de parques, praças, jardinse outros; participar de programas de preservação, defesa e desenvolvimento do meio ambiente. CARGO M PADRÃO/REF IA
+dos produtos a^ícol^"owsin<^^ para asilvicultura, ou melhorar ajá existente CARGO PADRAO/REF IA REQUISITOS PARA INGRESSO ESCOLARIDADE Bacharelado, com registro profissional. CURSO Engenharia Civil ESPECÍFICO ATRIBUIÇÕES GENÉRICAS Fazer estudos e análise de interfaceamento de projetos, obras e serviços, executando levantamento, quantificação e orçamento de obras e serviços, além deemitir pareceres e laudos técnicos, propondo alterações e aplicações denormas e procedimentos técnicos, respeitada a formação, a legislação e os regulamentos do serviço; podendo elaborar, executar e dirigir projetos de engenharia, estudando características, preparando planos, métodos detrabalho e demais dados requeridos, para possibilitar e orientar a construção, manutenção e reparo em obras e assegurar padrões técnicos exigidos, bem como analisar processos de solicitações diversas, projetos arquitetônicos deloteamentos edesmembramentos, visando atender as solicitações. CARGO CTBBl H PADRÃO/REF IA REQUISITOS PARA INGRESSO ESCOLARIDADE Bacharelado, com registro profissional. CURSO Engenharia Florestal ESPECÍFICO ATRIBUIÇÕES GENÉRICAS Elaborar e supervisionar projetos referentes à preservação e expansão de áreas florestais, planejando, orientando e controlando técnicas de produção e exploração florestal, e áreas de preservação, contribuindo na implementação de medidas que visem o uso racional das áreas, incluindo a elaboração de projetosde educação ambiental. CARGO ^irtf-- PADRAO/REF IA REQUISITOS PARA INGRESSO ESCOLARIDADE Bacharelado, com registro profissional. CURSO Geografia ESPECÍFICO ATRIBUIÇÕES GENÉRICAS Planejamentos locais e setoriais; elaborar pesquisas geográficas, estudos geo-econômicos, estudos sobre conservação desolo; proceder levantamento derecursos naturais, preparar projetos de demarcação de limites zonais; desenvolver atividades utilizando técnicas de cartografia e geoprocessamento, coletar, interpretar e manipular dados georreferenciados. CARGO mmi PADRAO/REF IA
 
-ESCOLARIDADE Bacharelado, com registro profissional. CURSO Engenharia de Agrimensura ESPECÍFICO
-
-Realizar e gerenciar levantamentos topográficos, batimétricos, geodésicos e aerofotogramétricos, inclusive na locação de loteamentos, de sistemas de saneamento, irrigação e drenagem, como também no estudo do traçado de cidades, armamentos, estradas e obras hidráulicas; seus serviços afins e correlates. CARGO íIM^MírWPTOMI pãdrao/ref IA
-
-ESCOLARIDADE Bacharelado, com registro profissional. CURSO Agronomia ESPECÍFICO
-
-Elaborar e supervisionar projetos referentes a cultivos agrícolas e pastagens, orientando e controlando técnicas, como utilizaçãode terras, reprodução, cuidado e exploração da vegetação florestal para possibilitar um maior rendimento e qualidade
-
-dos produtos a^ícol^"owsin<^^ para asilvicultura, ou melhorar ajá existente CARGO PADRAO/REF IA
-
-ESCOLARIDADE Bacharelado, com registro profissional. CURSO Engenharia Civil ESPECÍFICO
-
-Fazer estudos e análise de interfaceamento de projetos, obras e serviços, executando levantamento, quantificação e orçamento de obras e serviços, além deemitir pareceres e laudos técnicos, propondo alterações e aplicações denormas e procedimentos técnicos, respeitada a formação, a legislação e os regulamentos do serviço; podendo elaborar, executar e dirigir projetos de engenharia, estudando características, preparando planos, métodos detrabalho e demais dados requeridos, para possibilitar e orientar a construção, manutenção e reparo em obras e assegurar padrões técnicos exigidos, bem como analisar processos de solicitações diversas, projetos arquitetônicos deloteamentos edesmembramentos, visando atender as solicitações. CARGO CTBBl H PADRÃO/REF IA
-
-ESCOLARIDADE Bacharelado, com registro profissional. CURSO Engenharia Florestal ESPECÍFICO
-
-Elaborar e supervisionar projetos referentes à preservação e expansão de áreas florestais, planejando, orientando e controlando técnicas de produção e exploração florestal, e áreas de preservação, contribuindo na implementação de medidas que visem o uso racional das áreas, incluindo a elaboração de projetosde educação ambiental. CARGO ^irtf-- PADRAO/REF IA
-
-ESCOLARIDADE Bacharelado, com registro profissional. CURSO Geografia ESPECÍFICO
-
-Planejamentos locais e setoriais; elaborar pesquisas geográficas, estudos geo-econômicos, estudos sobre conservação desolo; proceder levantamento derecursos naturais, preparar projetos de demarcação de limites zonais; desenvolver atividades utilizando técnicas de cartografia e geoprocessamento, coletar, interpretar e manipular dados georreferenciados. CARGO mmi PADRAO/REF IA
-
-ESCOLARIDADE Bacharelado, com registro profissional. CURSO Medicina Veterinária ESPECÍFICO
-
-Elaborar e supervisionar projetos de identificação de áreas para a criação e produção, assegurando a saúde dos animais e, consequentemente, também a de seus donos, controlando as zoonoses, com vistas ao melhoramento genético, à prevenção e tratamento de doenças, acompanhando a inspeção sanitária oficial, avaliando a sanidade dos bovinos, ovinos, peixes, aves, abelhas, porcos, dentre outros, utilizados na produção. PADRAO/REF IA CARGO E
-
-ESCOLARIDADE Bacharelado, com registro profissional CURSO Zootecnia ESPECÍFICO
-
-Elaborar e executar projetos e estudo deviabilidade deáreas para a reprodução animal, aprimoramento genético e nutrição de animais criados para fins comerciais, que visam a aumentar a produção e melhorar a qualidade dos produtos deorigem animal, além deacompanhar experiências com alimentação e pesquisas para prevenir e combater doenças e parasitas, garantindo as condições de higiene, para melhorar a saúdedos rebanhos e a qualidade dos produtos derivados. (AQrv tf
+REQUISITOS PARA INGRESSO ESCOLARIDADE Bacharelado, com registro profissional. CURSO Medicina Veterinária ESPECÍFICO ATRIBUIÇÕES GENÉRICAS Elaborar e supervisionar projetos de identificação de áreas para a criação e produção, assegurando a saúde dos animais e, consequentemente, também a de seus donos, controlando as zoonoses, com vistas ao melhoramento genético, à prevenção e tratamento de doenças, acompanhando a inspeção sanitária oficial, avaliando a sanidade dos bovinos, ovinos, peixes, aves, abelhas, porcos, dentre outros, utilizados na produção. PADRAO/REF IA CARGO E REQUISITOS PARA INGRESSO ESCOLARIDADE Bacharelado, com registro profissional CURSO Zootecnia ESPECÍFICO ATRIBUIÇÕES GENÉRICAS Elaborar e executar projetos e estudo deviabilidade deáreas para a reprodução animal, aprimoramento genético e nutrição de animais criados para fins comerciais, que visam a aumentar a produção e melhorar a qualidade dos produtos deorigem animal, além deacompanhar experiências com alimentação e pesquisas para prevenir e combater doenças e parasitas, garantindo as condições de higiene, para melhorar a saúdedos rebanhos e a qualidade dos produtos derivados. (AQrv tf
 
 **Art. 5o** O Anexo IV, Tabelas I, II, III e IV, passam a vigorar com as seguintes alteraçõeà:
 
@@ -619,21 +519,7 @@ ANEXO VI DA LEI N° 764 DE 28 DE JANEIRO DE 2010. REQUISITOS DE INVESTIDURA E AT
 
 TABELAI CARGOS DE NATUREZA ESPECIAL TÉCNICA SUPERIOR
 
-ESCOLARIDADE Em Aberto CURSO Aberto. ESPECÍFICO
-
-Representar o ITERAIMA e exercer o comando hierárquico sobre pessoal e serviçose a coordenação das competências administrativas, inclusive de ordenação de despesas, além de outras atribuições a serem definidas no Regimento Interno. CARGO 7-W& y CÓDIGO/PADRÃO SUBSIDIO
-
-ESCOLARIDADE Em Aberto CURSO A ser definido no Regimento Interno, conforme as especifícidades de cada diretoria. ESPECÍFICO
-
-Exercer o comando hierárquicosobre pessoal e serviços e a coordenaçãodas competências administrativasde sua diretoria, sob a subordinaçãoda presidência, além de outras atribuiçõesa serem definidas no Regimento Interno. CARGO CÓDIGO/PADRÃO CNETS-1
-
-ESCOLARIDADE Bacharelado. CURSO Direito. ESPECÍFICO
-
-Coordenar os serviços administrativos da Procuradoria e jurídicos do ITERAIMA, representando a autarquia em qualquer juízo ou instância de caráter civil, fiscal, tributário, trabalhista, de acidente de trabalho, falimentar ou especial, nas ações em que a mesma for parte, autor, réu, assistenteou oponente, além de outras atribuições a serem definidas no Regimento Interno. CARGO 8TOMÜ» MMà fPADRÃO/REF CNETS-I
-
-ESCOLARIDADE Bacharelado CURSO A ser definido no Regimento Interno, conforme as especifícidades de cada unidade administrativa, ESPECÍFICO rojeto, programa ou ação.
-
-El Elaborar projetos, pareceres, notas técnicas e informações de baixa, média e alta relevâncias e amplitudes, em assuntos relativos à sua especialização, provendo subsídios e suporte técnico para a implementação e tomada de decisões técnicas e gerenciais dos programas, colaborando na introdução dos elementos de ajuste e sistematização das experiências desenvolvidas, estabelecendo um fluxo regular de dados e informações com os responsáveis pelas tarefas que se fizerem necessários ao longo do processo, além de outras atribuições a serem definidas no Regimento Interno. f\ (AC)
+REQUISITOS PARA INGRESSO ESCOLARIDADE Em Aberto CURSO Aberto. ESPECÍFICO ATRIBUIÇÕES GENÉRICAS Representar o ITERAIMA e exercer o comando hierárquico sobre pessoal e serviçose a coordenação das competências administrativas, inclusive de ordenação de despesas, além de outras atribuições a serem definidas no Regimento Interno. CARGO 7-W& y CÓDIGO/PADRÃO SUBSIDIO REQUISITOS PARA INGRESSO ESCOLARIDADE Em Aberto CURSO A ser definido no Regimento Interno, conforme as especifícidades de cada diretoria. ESPECÍFICO ATRIBUIÇÕES GENÉRICAS Exercer o comando hierárquicosobre pessoal e serviços e a coordenaçãodas competências administrativasde sua diretoria, sob a subordinaçãoda presidência, além de outras atribuiçõesa serem definidas no Regimento Interno. CARGO CÓDIGO/PADRÃO CNETS-1 REQUISITOS PARA INGRESSO ESCOLARIDADE Bacharelado. CURSO Direito. ESPECÍFICO ATRIBUIÇÕES GENÉRICAS Coordenar os serviços administrativos da Procuradoria e jurídicos do ITERAIMA, representando a autarquia em qualquer juízo ou instância de caráter civil, fiscal, tributário, trabalhista, de acidente de trabalho, falimentar ou especial, nas ações em que a mesma for parte, autor, réu, assistenteou oponente, além de outras atribuições a serem definidas no Regimento Interno. CARGO 8TOMÜ» MMà fPADRÃO/REF CNETS-I REQUISITOS PARA INGRESSO ESCOLARIDADE Bacharelado CURSO A ser definido no Regimento Interno, conforme as especifícidades de cada unidade administrativa, ESPECÍFICO rojeto, programa ou ação. ATRIBUIÇÕES GENÉRICAS El Elaborar projetos, pareceres, notas técnicas e informações de baixa, média e alta relevâncias e amplitudes, em assuntos relativos à sua especialização, provendo subsídios e suporte técnico para a implementação e tomada de decisões técnicas e gerenciais dos programas, colaborando na introdução dos elementos de ajuste e sistematização das experiências desenvolvidas, estabelecendo um fluxo regular de dados e informações com os responsáveis pelas tarefas que se fizerem necessários ao longo do processo, além de outras atribuições a serem definidas no Regimento Interno. f\ (AC)
 
 ANEXO VI DA LEI N° 764 DE 28 DE JANEIRO DE 2010.
 
@@ -641,59 +527,31 @@ REQUISITOS DE INVESTIDURA E ATRIBUIÇÕES DOS CARGOS DO QUADRO DE PROVIMENTO EM 
 
 TABELA II CARGOS DE NATUREZA ESPECIAL SUPERIOR
 
-ESCOLARIDADE Em Aberto. CURSO ESPECIFICO A ser definido no Regimento Interno, conformeas especifícidadesde cada projeto.
+REQUISITOS PARA INGRESSO ESCOLARIDADE Em Aberto. CURSO ESPECIFICO A ser definido no Regimento Interno, conformeas especifícidadesde cada projeto. ATRIBUIÇÕES GENÉRICAS Coordenar projetos demédia e alta relevâncias e amplitudes, construindo o plano detrabalho, controlando e verificando se objetivos, escopo, risco, abordagem, orçamento e demais fatores que influenciam o projeto estão corretos, além de outras atribuições a serem definidas no Regimento Interno. CARGO j(iGERENÍÈto^ UNID^TOSj CÓDIGO/PADRÃO CNES -11 REQUISITOS PARA INGRESSO ESCOLARIDADE E A ser definido no Regimento Interno, conforme as especifícidades de cada unidade. CURSO ESPECÍFICO ATRIBUIÇÕES GENÉRICAS Exercer o comando hierárquico sobre pessoal e serviços e a coordenação das competências administrativas de sua gerência, sob subordinação da respectiva diretoria, além de outras atribuições a serem definidas no Regimento Interno CARGO CÓDIGO/PADRÃO CNES - II REQUISITOS PARA INGRESSO ESCOLARIDADE E A ser definido no Regimento Interno. CURSO ESPECÍFICO ATRIBUIÇÕES GENÉRICAS Presidir e coordenar os procedimentos licitatórios, promovendo as medidas necessárias ao processamento ejulgamento das licitações, zelando pela observância dos princípios constitucionais atinentes à Administração Pública, dasnormas gerais das legislações atinentes, da ordem dostrabalhos e daqueles que forem estipulados noato convocatório, além de outras atribuições a serem definidas no Regimento Interno.
 
-Coordenar projetos demédia e alta relevâncias e amplitudes, construindo o plano detrabalho, controlando e verificando se objetivos, escopo, risco, abordagem, orçamento e demais fatores que influenciam o projeto estão corretos, além de outras atribuições a serem definidas no Regimento Interno. CARGO j(iGERENÍÈto^ UNID^TOSj CÓDIGO/PADRÃO CNES -11
-
-ESCOLARIDADE E A ser definido no Regimento Interno, conforme as especifícidades de cada unidade. CURSO ESPECÍFICO
-
-Exercer o comando hierárquico sobre pessoal e serviços e a coordenação das competências administrativas de sua gerência, sob subordinação da respectiva diretoria, além de outras atribuições a serem definidas no Regimento Interno CARGO CÓDIGO/PADRÃO CNES - II
-
-ESCOLARIDADE E A ser definido no Regimento Interno. CURSO ESPECÍFICO
-
-Presidir e coordenar os procedimentos licitatórios, promovendo as medidas necessárias ao processamento ejulgamento das licitações, zelando pela observância dos princípios constitucionais atinentes à Administração Pública, dasnormas gerais das legislações atinentes, da ordem dostrabalhos e daqueles que forem estipulados noato convocatório, além de outras atribuições a serem definidas no Regimento Interno.
-
-ESCOLARIDADE Nível Superior. CURSO ESPECIFICO A ser definido no Regimento Interno, conforme as especifícidades de cada unidade ou ação.
-
-Assessorar, diretamente,a presidênciado ITERAIMA, em assuntos relativosà sua especialização,elaborando pareceres,notas técnicas, minutas e informações, podendo articular-se com unidades da estrutura organizacional interna e órgãos e entidades públicas e privadas, nacionais e internacionais, visando firmar parcerias, convênios ou acordos de cooperação, além de outras atribuições a serem definidas no Regimento Interno. cargo wmm
-
-ESCOLARIDADE E A ser definido no Regimento Interno. CURSO ESPECÍFICO
-
-Auxiliar a presidência da CPL no exercício de suasatribuições, substituindo-o, em seus impedimentos e afastamentos legais, assumindo a coordenação e controledos Calendários de Licitações, dos serviços de secretariado às reuniõesda Comissão e redação das respectivas atas, preparando os mapas comparativos das propostas apresentadas pelos licitantes, contendo a descrição completa doobjeto da licitação, para a organização e manutenção de arquivo atualizado, além de outras atribuições a serem definidas no Regimento Interno.
+REQUISITOS PARA INGRESSO ESCOLARIDADE Nível Superior. CURSO ESPECIFICO A ser definido no Regimento Interno, conforme as especifícidades de cada unidade ou ação. ATRIBUIÇÕES GENÉRICAS Assessorar, diretamente,a presidênciado ITERAIMA, em assuntos relativosà sua especialização,elaborando pareceres,notas técnicas, minutas e informações, podendo articular-se com unidades da estrutura organizacional interna e órgãos e entidades públicas e privadas, nacionais e internacionais, visando firmar parcerias, convênios ou acordos de cooperação, além de outras atribuições a serem definidas no Regimento Interno. cargo wmm REQUISITOS PARA INGRESSO ESCOLARIDADE E A ser definido no Regimento Interno. CURSO ESPECÍFICO ATRIBUIÇÕES GENÉRICAS Auxiliar a presidência da CPL no exercício de suasatribuições, substituindo-o, em seus impedimentos e afastamentos legais, assumindo a coordenação e controledos Calendários de Licitações, dos serviços de secretariado às reuniõesda Comissão e redação das respectivas atas, preparando os mapas comparativos das propostas apresentadas pelos licitantes, contendo a descrição completa doobjeto da licitação, para a organização e manutenção de arquivo atualizado, além de outras atribuições a serem definidas no Regimento Interno.
 
 Praça do CentiO CWico S/n0 •CEP: 69.301-380 •Boa Vista-RR - Brasil
 
-ESCOLARIDADE Em Aberto CURSO ESPECIFICO Aberto.
+ESCOLARIDADE Em Aberto CURSO ESPECIFICO Aberto. ATRIBUIÇÕES GENÉRICAS
 
-CARGO 'kM PADRÃO/REF cne:
-
-ESCOLARIDADE Bacharelado iSifPECÍFIC° 'Adrninístr^ Contabilidade, Economia ou Dh^T
-
-admin^geStã° 0rgamentá™> financeíra\* administrativa, contábil, de pessoal epatrimonial edemais sistemas
+CARGO 'kM PADRÃO/REF cne: REQUISITOS PARA INGRESSO ESCOLARIDADE Bacharelado iSifPECÍFIC° 'Adrninístr^ Contabilidade, Economia ou Dh^T ATRIBUIÇÕES GENÉRICAS admin^geStã° 0rgamentá™> financeíra\* administrativa, contábil, de pessoal epatrimonial edemais sistemas
 
 (
 
 ANEXO VI DA LEI N° 764 DE 28 DE JANEIRO DE 2010.
 
-REQUISITOS DE INVESTIDURA EATRIBUIÇÕES DOS CARGOS DO QUADRO DE PROVIMENTO EM COMISSÃO, DIREÇÃO, CHEFIA O ASSESSORAMENTO OU DE NATUREZA ESPECIAL TABELA III CARGOS DE DIREÇÃO SUPERIOR CARGO CÓDIGO/PADRÃO CD
+REQUISITOS DE INVESTIDURA EATRIBUIÇÕES DOS CARGOS DO QUADRO DE PROVIMENTO EM COMISSÃO, DIREÇÃO, CHEFIA O ASSESSORAMENTO OU DE NATUREZA ESPECIAL TABELA III CARGOS DE DIREÇÃO SUPERIOR CARGO CÓDIGO/PADRÃO CD REQUISITOS PARA INGRESSO ESCOLARIDADE E Aser definido no Regimento Interno, conforme as especifícidades de cada unidade. CURSO ESPECÍFICO
 
-ESCOLARIDADE E Aser definido no Regimento Interno, conforme as especifícidades de cada unidade. CURSO ESPECÍFICO
+ATRIBUIÇÕES GENÉRICAS Exercer ocomando hierárquico sobre pessoal eserviços eacoordenação das competências administrativas de sua divisão subordinação da respectiva gerência, além de outras atribuições aserem definidas no Regimento Interno CARG0 l^ÉRfel<t^E^ROJETPa '"m^A cònicn/PAnuÃn CD REQUISITOS PARA INGRESSO ESCOLARIDADE Em Aberto. CURSO ESPECIFICO Aser definido no Regimento Interno, conforme as especifícidades de cada projeto. ATRIBUIÇÕES GENÉRICAS Coordenar projetos de baixa relevância eamplitude, construindo oplano de trabalho, controlando everificando se objetivos escopo, nsco, abordagem, orçamento edemais fatores que influenciam oprojeto estão corretos, podendo assistir aprojetos. média ealta relevâncias eamplitudes, além de outras atribuições aserem definidas no Regimento Interno. CARGO 31 CÓDIGO/PADRÃO CDS REQUISITOS PARA INGRESSO ESCOLARIDADE E A ser definido no Regimento Interno. CURSO ESPECÍFICO
 
-Exercer ocomando hierárquico sobre pessoal eserviços eacoordenação das competências administrativas de sua divisão subordinação da respectiva gerência, além de outras atribuições aserem definidas no Regimento Interno CARG0 l^ÉRfel<t^E^ROJETPa '"m^A cònicn/PAnuÃn CD
-
-ESCOLARIDADE Em Aberto. CURSO ESPECIFICO Aser definido no Regimento Interno, conforme as especifícidades de cada projeto.
-
-Coordenar projetos de baixa relevância eamplitude, construindo oplano de trabalho, controlando everificando se objetivos escopo, nsco, abordagem, orçamento edemais fatores que influenciam oprojeto estão corretos, podendo assistir aprojetos. média ealta relevâncias eamplitudes, além de outras atribuições aserem definidas no Regimento Interno. CARGO 31 CÓDIGO/PADRÃO CDS
-
-ESCOLARIDADE E A ser definido no Regimento Interno. CURSO ESPECÍFICO
-
-Auxiliar apresidência na redação de atos administrativos de qualquer natureza, segundo normas estabelecidas, elaborando quadros demonstrativos, abrindo processos efichas, procedendo àexpedição de declarações ecertidões, controlando as comunicações eserviços postais, podendo estudar einformar acerca de processos, auxiliando na emissão de pareceres administrativos, além de outras atribuições aserem definidas no Regimento Interno. 1 PADRÃO/REF CDS
+ATRIBUIÇÕES GENÉRICAS Auxiliar apresidência na redação de atos administrativos de qualquer natureza, segundo normas estabelecidas, elaborando quadros demonstrativos, abrindo processos efichas, procedendo àexpedição de declarações ecertidões, controlando as comunicações eserviços postais, podendo estudar einformar acerca de processos, auxiliando na emissão de pareceres administrativos, além de outras atribuições aserem definidas no Regimento Interno. 1 PADRÃO/REF CDS
 
 PAtoto Swwtor Hfflto Campos Pttt& (IO CôtWtO «O Slrf> •CEP: 69301-380 •BoaVista-RR-Brastt FonelFax:0n95) 2121-7926/2121-7930
 
-ESCOLARIDADE E A ser definido no Regimento Interno. CURSO ESPECÍFICO
+REQUISITOS PARA INGRESSO ESCOLARIDADE E A ser definido no Regimento Interno. CURSO ESPECÍFICO
 
-Auxiliar adiretoria na redação de atos administrativos de qualquer natureza, segundo normas estabelecidas, elaborando quadros demonstrativos, abrindo processos e fichas, procedendo à expedição de declarações e certidões, controlando as comunicações eserviços postais, podendo estudar e informar acerca de processos, auxiliando na emissão de pareceres administrativos referentes à unidade em que exerce suas funções, além de outras atribuições aserem definidas no Regimento Interno.
+ATRIBUIÇÕES GENÉRICAS Auxiliar adiretoria na redação de atos administrativos de qualquer natureza, segundo normas estabelecidas, elaborando quadros demonstrativos, abrindo processos e fichas, procedendo à expedição de declarações e certidões, controlando as comunicações eserviços postais, podendo estudar e informar acerca de processos, auxiliando na emissão de pareceres administrativos referentes à unidade em que exerce suas funções, além de outras atribuições aserem definidas no Regimento Interno.
 
 (AC)
 
@@ -701,15 +559,7 @@ ANEXO VI DA LEI N° 764 DE 28 DE JANEIRO DE 2010.
 
 REQUISITOS DE INVESTIDURA E ATRIBUIÇÕES DOS CARGOS DO QUADRO DE PROVIMENTO EM COMISSÃO, DIREÇÃO, CHEFIA OU ASSESSORAMENTO OU DE NATUREZA ESPECIAL
 
-TABELA IV CARGOS DE FUNÇÃO INTERMEDIÁRIA CARGO ABE) 1 1CÓDIGO/PADRÃO CFl-I
-
-ESCOLARIDADE Nível Médio. CURSO ESPECIFICO A ser definido no Regimento Interno, conforme as especifícidades de cada unidade.
-
-Executar tarefas de apoio administrativo, conferindo e consolidando serviços administrativos de natureza básica realizando trabalhos de recepção, reprografia, registros diversos, serviços gerais de digitação de documentos, arquivamento de processos, fichas e protocolo, além de outras atribuições a serem definidas no Regimento Interno CARGO E38 CÓDIGO/PADRÃO CFI - II
-
-ESCOLARIDADE Nível Médio. CURSO ESPECIFICO A ser definido no Regimento Interno, conforme as especifícidades de cada projeto ou ação.
-
-Assistir ao projeto de baixa, média e alta relevâncias e amplitudes, na construção do plano de trabalho, contribuindo para que os objetivos, escopo, risco, abordagem, orçamento e demais fatores que influenciam o projeto estejam corretos, além de outras atribuições a serem definidas no Regimento Interno. (AC)
+TABELA IV CARGOS DE FUNÇÃO INTERMEDIÁRIA CARGO ABE) 1 1CÓDIGO/PADRÃO CFl-I REQUISITOS PARA INGRESSO ESCOLARIDADE Nível Médio. CURSO ESPECIFICO A ser definido no Regimento Interno, conforme as especifícidades de cada unidade. ATRIBUIÇÕES GENÉRICAS Executar tarefas de apoio administrativo, conferindo e consolidando serviços administrativos de natureza básica realizando trabalhos de recepção, reprografia, registros diversos, serviços gerais de digitação de documentos, arquivamento de processos, fichas e protocolo, além de outras atribuições a serem definidas no Regimento Interno CARGO E38 CÓDIGO/PADRÃO CFI - II REQUISITOS PARA INGRESSO ESCOLARIDADE Nível Médio. CURSO ESPECIFICO A ser definido no Regimento Interno, conforme as especifícidades de cada projeto ou ação. ATRIBUIÇÕES GENÉRICAS Assistir ao projeto de baixa, média e alta relevâncias e amplitudes, na construção do plano de trabalho, contribuindo para que os objetivos, escopo, risco, abordagem, orçamento e demais fatores que influenciam o projeto estejam corretos, além de outras atribuições a serem definidas no Regimento Interno. (AC)
 
 **Art. 8o** As despesas decorrentes da aplicação desta Lei correrão à conta de dotação orçamentária consignada para o ITERAIMA.
 

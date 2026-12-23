@@ -67,7 +67,7 @@ FRANCISCO DE ASSIS RODRIGUES Governador do Estado de oraima
 
 Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR — Brasil
 
-DATL/Casa Civil — datleasacivilzr@bol.com.br
+Leandro.Bastos- 25/7/2014 11:34 DATL/Casa Civil — datleasacivilzr@bol.com.br
 
 ## ANEXO VII
 
@@ -89,7 +89,7 @@ TOTAL 45 (V4 1,4925,65
 
 Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR — Brasil
 
-DATL/Casa Civil — datLeasacivilsr@bol.com.br
+Leandro.Bastos- 25/7/2014 11:34 DATL/Casa Civil — datLeasacivilsr@bol.com.br
 
 ## ANEXO VIII
 
@@ -119,4 +119,4 @@ Diretoria Geral.
 
 Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa vista-RR — Brasil
 
-DATL/Casa Civil — datl.casacivil.rr@bol.com.br
+Leandro.Bastos- 25/7/2014 11:34 DATL/Casa Civil — datl.casacivil.rr@bol.com.br

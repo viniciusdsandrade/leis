@@ -21,7 +21,7 @@ LEI COMPLEMENTAR 059 DE 09 DE OUTUBRO DE 2002.
 
 O GOVERNADOR DO ESTADO DE RORAIMA, faco saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei Complementar:
 
-**Art. 1°** O artigo 56 da Lei Complementar n° 052, de 28 de dezembro de 2001, passa a
+**Art. 1°** O artigo 56 da Lei Complementar n° 052, de 28 de dezembro de 2001, passa a vigorar com a seguinte redacao:
 
 Art. 56.
 
@@ -71,7 +71,7 @@ Palacio Senador Helio Campos - Praca do Centro Civico - Centro - Boa Vista - Ror
 
 Paragrafo unico. O Oficial ou Praca beneficiado no "caput" deste artigo nao mais podera ser promovido.
 
-**Art. 2°** O art. 59 da Lei Complementar n° 052, de 28 de dezembro de 2001, passa a
+**Art. 2°** O art. 59 da Lei Complementar n° 052, de 28 de dezembro de 2001, passa a vigorar com a seguinte redacao:
 
 "Art. 59.
 
@@ -95,7 +95,7 @@ II — 02 de julho;
 
 III — 28 de outubro.
 
-**Art. 3°** O art. 74 da Lei Complementar n° 052, de 28 de dezembro de 2001, passa a
+**Art. 3°** O art. 74 da Lei Complementar n° 052, de 28 de dezembro de 2001, passa a vigorar com a seguinte redacao:
 
 Art. 74.
 

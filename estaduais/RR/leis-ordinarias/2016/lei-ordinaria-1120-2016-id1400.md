@@ -35,19 +35,17 @@ Palácio Senador
 
 raima
 
-Praça do Centro Cívico sfn’ CEP: 69.301-380 -Boa Vista-RR
-
-E-maiI.:gabinete 6jigahgov.rr.gov.br Fone/Fax: (95)212t7930’2t217932
+Praça do Centro Cívico sfn’ CEP: 69.301-380 -Boa Vista-RR - Brasil E-maiI.:gabinete 6jigahgov.rr.gov.br Fone/Fax: (95)212t7930’2t217932
 
 “Amazônia: Património dos Brasileiros”
 
 ## ANEXO 1
 
-FONTE: 100- RECURSOS ORDINÂRIOS RO -
+19 SECRETARIA DE ESTADO DA SEGURANÇA PÚBLICA 19102 CORPO DE BOMBEIROS MILITAR DO ESTADO DE RORAIMA FONTE: 100- RECURSOS ORDINÂRIOS RO -
 
 RS 1,00
 
-PROGRAMA DE TRABALHO - (SUPLEMENTAÇÃO)
+CRÉDITO SUPLEMENTAR PROGRAMA DE TRABALHO - (SUPLEMENTAÇÃO)
 
 CÓDIGO ESPECIFICAÇÃO FFE PROJETO ATIVIDADE TOTAL
 
@@ -73,13 +71,15 @@ PERMANENTE - 63.177,08 63.177,08
 
 TOTAL - 63.177,08 63.177,08
 
-Praça do Centro Cívico s/n° CEI’: 69.301-380 -Boa Visla-RR
-
-E-mail.:gabincic gahgov.rr.gov.br Fone/Fax: (95) 21217930/21217932
+Praça do Centro Cívico s/n° CEI’: 69.301-380 -Boa Visla-RR - Brasil E-mail.:gabincic gahgov.rr.gov.br Fone/Fax: (95) 21217930/21217932
 
 ANEXOU
 
-QUADRO DE RECEITA —
+19 SECRETARIA DE ESTADO DA SEGURANÇA PÚBLICA
+
+19102 CORPO DE BOMBEIROS MILITAR DO ESTADO DE RORAIMA
+
+CRÉDITO SUPLEMENTAR QUADRO DE RECEITA —
 
 FONTE: 100- RECURSOS ORDINÁRIOS - RO
 

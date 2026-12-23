@@ -15,9 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-- Amazónia: Património dos Brasileiros" IF) ASSEMBLEIA
-
-DE RORIUMA
+- Amazónia: Património dos Brasileiros" IF) ASSEMBLEIA LEGISLATIVA DE RORIUMA
 
 EMENDA CONSTITUCIONAL N° 050/2017.
 
@@ -39,9 +37,7 @@ A MESA DIRETORA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o P
 
 **§ 5°** Aos membros da Procuradoria Geral do Estado fica vedado o exercício da advocacia privada. (AC)
 
-"Amazônia: Patrimônio dos Brasileiros rr ASSLMBLL IA
-
-DE RORAIMA
+"Amazônia: Patrimônio dos Brasileiros rr ASSLMBLL IA LEGISLATIVA DE RORAIMA
 
 **Art. 3°** Esta Emenda Constitucional entra em vigor na data de sua publicação.
 

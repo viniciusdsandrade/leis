@@ -21,7 +21,9 @@ ESTADO DA PARAÍBA //
 
 LEI N.0 6.550 , DE 17 DE NOVEMBRO DE 1997
 
-Escola Estadual de 1° Grau com sede na cidade de Coremas, neste Estado".
+"Denomina de Advogado NOBEL VITA, a Escola Estadual de 1° Grau com sede na cidade de Coremas, neste Estado".
+
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
 
 **Art. 1°** - Passa a denominar-se de Advogado NOBEL VITA, a Escola Estadual de 1° Grau, com sede na cidade de Coremas, nesta Estado.
 
@@ -37,7 +39,9 @@ ESTADO DA. PA.BA.ÍBA.
 
 , DE 17 DE NOVEMBRO DE 1997
 
-Escola Estadual de 1° e 2" Graus com sede na cidade de Coremas, neste Estado".
+"Denomina de Advogado NOBEL VITA, a Escola Estadual de 1° e 2" Graus com sede na cidade de Coremas, neste Estado".
+
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
 
 **Art. 1°** - Passa a denominar-se de Advogado NOBEL VITA, a Escola Estadual de 1° e 2º Graus, com sede na cidade de Coremas, nesta Estado.
 

@@ -31,11 +31,15 @@ Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 1º** O inciso IV do § 1º do art. 142 da Lei Complementar nº 25, de 27 de junho de 1996 (Lei de Organização Judiciária do Estado - LOJE), alterada pelo art. 1° da Lei Complementar nº 57, de 24 de dezembro de 2003, passa vigorar com a seguinte redação:
 
+''Art. 142. [................................................................]
+
 **§ 1º** [..........................................................................]
 
 IV - gratificação pelo exercício da Presidência e Vice-Presidência do Tribunal e do encargo de Corregedor-Geral da Justiça, correspondente a 25% (vinte e cinco por cento) dos respectivos subsídios; da Diretoria dos Fóruns Cível e Criminal da Comarca da Capital, da Diretoria do Fórum da Comarca de Campina· Grande e da Coordenadoria Estadual dos Juizados Especiais, no valor correspondente a 10% (dez por cento) dos respectivos subsídios; da Diretoria dos demais fóruns do Estado, bem assim das Vice-Diretorias referidas no art. 79, parágrafo único, desta Lei, no valor correspondente a 5% (cinco por cento) dos respectivos subsídios.".
 
 **Art. 2º** Fica acrescentado o § 4° ao art. 142, da Lei Complementar nº 25, de 27 de ·junho de· 1996, (Lei de Organização Judiciária do Estado- LOJE), com a seguinte redação:
+
+''Art. 142. [................................................................]
 
 **§ 4°** Em nenhuma hipótese, a remuneração do magistrado poderá ultrapassar o teto estabelecido para a Magistratura Nacional."
 

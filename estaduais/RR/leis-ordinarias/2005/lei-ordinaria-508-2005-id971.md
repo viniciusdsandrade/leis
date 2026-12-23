@@ -265,7 +265,7 @@ INDICAÇÃO DELOTAÇÃO: Diretoria Geral.
 
 TÍTULO DO CARGO: ADMINISTRADOR GRUPO OCUPACIONAL: NS-2
 
-Planejar, organizar, dirigir e controlar os serviços administrativos e a utilização de recursoshumanos, materiais e financeiros. \_\_
+DESCRIÇÃO SUMÁRIA: Planejar, organizar, dirigir e controlar os serviços administrativos e a utilização de recursoshumanos, materiais e financeiros. \_\_
 
 DESCRIÇÃO DASTAREFAS: Levantar e analisar as rotinas de trabalho, propondo e implantando novos métodos, visando à racionalização dos serviços;
 
@@ -301,7 +301,7 @@ Palácio Senador Hélio Campos Praça do Centro Chico s/n0 • CEP: 69.301-380 �
 
 TITULO DO CARGO: ANALISTA DE SISTEMAS GRUPO OPERACIONAL: NS-2
 
-Analisar e desenvolver estruturas de sistema para a utilização dos programadores de computador da Defensoria Pública, bem como, prestar orientações sobre o uso dos equipamentos e operacionalização dos programas aplicativos.
+DESCRIÇÃO SUMÁRIA: Analisar e desenvolver estruturas de sistema para a utilização dos programadores de computador da Defensoria Pública, bem como, prestar orientações sobre o uso dos equipamentos e operacionalização dos programas aplicativos.
 
 DESCRIÇÃO DAS TAREFAS:
 
@@ -333,7 +333,7 @@ Palácio Senador Hélio Campos Praçado Centro Cívico s/h° •CEP: 69.301-360 
 
 TITULO DO CARGO: BD3LIOTECONOMISTA GRUPO OCUPACIONAL: NS-2
 
-Pesquisar, estudar e proceder registros bibliográficos dedocumentos e informações.
+DESCRIÇÃO SUMÁRIA: Pesquisar, estudar e proceder registros bibliográficos dedocumentos e informações.
 
 DESCRIÇÃO DE TAREFAS: 1. Planejar o sistema de bibliotecas, centros ou serviços de documentação e de informação;
 
@@ -363,7 +363,7 @@ Palácio Senador Hélio Campos Preço do Centro Chico s/h° • CEP: 69.301-380 
 
 TÍTULO DO CARGO: ASSISTENTE SOCIAL GRUPO OCUPACIONAL: NS-2
 
-Executar atividades de assistência à comunidade, buscando o atendimento das necessidades básicas dos indivíduos.
+DESCRIÇÃO SUMÁRIA: Executar atividades de assistência à comunidade, buscando o atendimento das necessidades básicas dos indivíduos.
 
 DESCRIÇÃO DAS TAREFAS:
 
@@ -395,7 +395,7 @@ Diretoria Gee
 
 TITULO DO CARGO: ECONOMISTA GRUPO OCUPACIONAL: NS-2
 
-Elaboração de mapas, demonstrativo orçamentário e financeiro.
+DESCRIÇÃO SUMÁRIA: Elaboração de mapas, demonstrativo orçamentário e financeiro.
 
 DESCRIÇÃO DASTAREFAS: Levantar e analisar dados da conjuntura econômica, tais como, Índices de inflação, preços, entre outros, utilizados como parâmetro na atualização de valores monetários da Defensoria Pública;
 
@@ -425,7 +425,7 @@ ij - ^ "k.\ Palácio Senador Hélio Campos Praçado Centro Cívico s/W» • CEP
 
 TÍTULO DO CARGO: PSICÓLOGO GRUPO OCUPACIONAL: NS-2
 
-Assessorar a Defensoria Pública, executando atividades relacionadas ao comportamento humano e à dinâmica dapersonalidade.
+DESCRIÇÃO SUMÁRIA: Assessorar a Defensoria Pública, executando atividades relacionadas ao comportamento humano e à dinâmica dapersonalidade.
 
 DESCRIÇÃO DASTAREFAS: 1. Prestar assistência psicológica aos membros e servidores daDefensoria Pública; 2. Participar dos processos de recrutamento, seleção, orientação profissional, treinamento e desenvolvimento funcional, e acompanhar as avaliações de desempenho;
 
@@ -451,7 +451,7 @@ X •V \ /#•^ Palácio Senador HéDo Campos /'•l • Praçado CentroCívicos
 
 TÍTULO DO CARGO: SECRETÁRIO EXECUTIVO GRUPO OCUPACIONAL:K$-2
 
-Planejar, executar, acompanhar, dirigir, organizar e controlar as atividades da Administração, redigir e revisar textos e cuidar das relações interpessoais da Defensoria Pública.
+DESCRIÇÃO SUMÁRIA: Planejar, executar, acompanhar, dirigir, organizar e controlar as atividades da Administração, redigir e revisar textos e cuidar das relações interpessoais da Defensoria Pública.
 
 DESCRIÇÃO DAS TAREFAS: 1. Planejar as atividades diárias do Órgão, em consonância com as necessidades dos serviços; 2. Acompanhar a execução das tarefas inerentes aosetor de sualotação; 3. Controlar o fluxo dos documentos, de forma a propiciar ao Órgão um perfeito atendimento dos serviços prestados;
 
@@ -475,7 +475,7 @@ INDICAÇÃO DE LOTAÇÃO:
 
 TÍTULODO CARGO:CONTADOR GRUPO OPERACIONAL: NS-2
 
-Elaborar, coordenar e executar a política contábil, financeira, orçamentária e patrimonial daDefensoria Pública.
+DESCRIÇÃO SUMÁRIA: Elaborar, coordenar e executar a política contábil, financeira, orçamentária e patrimonial daDefensoria Pública.
 
 DESCRIÇÃO DAS TAREFAS:
 
@@ -493,7 +493,7 @@ Palácio Senador Hélio Campos Praça do Centro Cívico s/n° - CEP: 69.301-380 
 
 TÍTULODO CARGO: ANALISTA ADMINISTRATIVO GRUPO OCUPACIONAL: NS-2
 
-Planejar, executar, acompanhar, organizar, dirigir e controlar os serviços administrativos e a utilização de recursos humanos.
+DESCRIÇÃO SUMÁRIA: Planejar, executar, acompanhar, organizar, dirigir e controlar os serviços administrativos e a utilização de recursos humanos.
 
 DESCRIÇÃODAS TAREFAS:
 
@@ -517,7 +517,7 @@ V' T V\* Palácio Senador Hélio Campos >'^ • „-« Praça do Centro CMcos/n0
 
 TÍTULO DO CARGO: PROGRAMADOR DE COMPUTADOR GRUPO OCUPACIONAL: NM-l
 
-Elaborar programas, codificando-os nas linguagens utilizadas, cumprindo os procedimentos lógicos e etapas especificas.
+DESCRIÇÃO SUMÁRIA: Elaborar programas, codificando-os nas linguagens utilizadas, cumprindo os procedimentos lógicos e etapas especificas.
 
 DESCRIÇÃO DETALHADA:
 
@@ -545,7 +545,7 @@ V \*V J$\*\ Palácio Senador Hélio Campos f f\ cr \_.\_ PraçacV>CintraCMcos/rr
 
 TÍTULO DO CARGO: TÉCNICO EM CONTABHJDADE GRUPO OPERACIONAL:NM-1
 
-Executar atividades relativas à contabilidade verificar a regularidade do ato e do fato contábil, efetuar escrituração contábil.
+DESCRIÇÃO SUMÁRIA: Executar atividades relativas à contabilidade verificar a regularidade do ato e do fato contábil, efetuar escrituração contábil.
 
 DESCRIÇÃO DAS TAREFAS:
 
@@ -605,7 +605,7 @@ DiretoriaJGeral.
 
 TÍTULO DO CARGO: OFICIALDE DILIGÊNCIA GRUPO OCUPACIONAL:NMrl
 
-Fazer cumprir as ordens emanadas dos membros da Defensoria Pública a que estiver subordinado.
+DESCRIÇÃO SUMÁRIA: Fazer cumprir as ordens emanadas dos membros da Defensoria Pública a que estiver subordinado.
 
 DESCRIÇÃO DAS TAREFAS:
 
@@ -623,7 +623,7 @@ V" \ 'J?-\ Palácio SenadorHétlo Campos ,rf^ \_ praça,,\_,cenin, chicos/rr»-C
 
 TÍTULODO CARGO:ASSISTENTE ADMINISTRATIVO GRUPOOCUPACIONAL:im-2
 
-Executar, sob supervisão, atividades administrativas nos diversos setores da Defensoria Pública.
+DESCRIÇÃO SUMÁRIA: Executar, sob supervisão, atividades administrativas nos diversos setores da Defensoria Pública.
 
 DESCRIÇÃO DAS TAREFAS:
 
@@ -655,7 +655,7 @@ VT ^ Palácio Senador Hélio Campos .r \*.< £f . praça doCertroClv\_s/n°-CEP:
 
 TÍTULO DO CARGO: AUXILIAR ADMINISTRATIVO GRUPO OCUPACIONAL: NB-l
 
-Auxiliar a execução de tarefas, atender ao público nas portarias dos prédios da Defensoria Pública e operar aparelhos e centrais telefônicas.
+DESCRIÇÃO SUMÁRIA: Auxiliar a execução de tarefas, atender ao público nas portarias dos prédios da Defensoria Pública e operar aparelhos e centrais telefônicas.
 
 DESCRIÇÃO DAS TAREFAS: 1. Recepcionar e identificar as pessoas que procuram a Defensoria Pública, encaminhando-as aos órgãos competentes, mediante distribuição e controle de senhas e crachás de identificação;
 
@@ -681,7 +681,7 @@ V - T /(^ • Palácio Senador Hélio Campos '/'\_.. Praça doCentro Cívico s/h
 
 TITULO DO CARGO: ARTD7ICE GRUPO OCUPACIONAL: NB-1
 
-Executar serviços demanutenção e conservação em geral.
+DESCRIÇÃO SUMÁRIA: Executar serviços demanutenção e conservação em geral.
 
 DESCRIÇÃO DETALHADA: 1. Efetuar serviços de recuperação, reforma e manutenção de bens permanentes e instalações da DefensoriaPública;
 
@@ -703,7 +703,7 @@ Xr~f iftA Palácio Senador Hélio Campos S f-\ & • Praca (toC^ntroCtvtos/rr5-C
 
 TÍTULO DO CARGO: MOTORISTA GRUPO OCUPACIONAL: NB-2
 
-Conduzir veículos automotores, zelando pela segurança dos passageiros.
+DESCRIÇÃO SUMÁRIA: Conduzir veículos automotores, zelando pela segurança dos passageiros.
 
 DESCRIÇÃO DAS TAREFAS:
 
@@ -723,7 +723,7 @@ Palácio Senador HéOo Campos PraçadoCentro Chicos/n"-CEP:69301-380 • BoaVist
 
 TÍTULO DO CARGO: AUXILIAR DE SERVIÇOS GERAIS GRUPO OCUPACIONAL: NB-2
 
-Executar serviços de limpeza e conservação emgeral e serviços de copa.
+DESCRIÇÃO SUMÁRIA: Executar serviços de limpeza e conservação emgeral e serviços de copa.
 
 DESCRIÇÃO DAS TAREFAS:
 

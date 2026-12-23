@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-ASSEMBLEIA LEGISLATIVA DO \_ESTADO DE RORAIMA ".-kniazõnia: Património dos Brasileiros- fr)
+ASSEMBLEIA LEGISLATIVA DO \_ESTADO DE RORAIMA ".-kniazõnia: Património dos Brasileiros- fr) ASSEMBLEIA LEGISLATIVA
 
 LEI N° 1.280 DE 7 DE AGOSTO DE 2018.
 
@@ -47,7 +47,7 @@ VIII — os Anexos de Metas Fiscais e de Riscos Fiscais, conforme definidos na L
 
 Anexos II a IX desta Lei, bem como a implementação de ações do Programa de Reestruturação e Ajuste Fiscal firmado entre a União/Secretaria do Tesouro Nacional e o Estado de Roraima.
 
-ASSEMBLEIA LEGISLATIVA 1)() ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasdetros- r)
+ASSEMBLEIA LEGISLATIVA 1)() ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasdetros- r) ASSEMBLEIA LEGISLATIVA
 
 **Art. 3°** As prioridades da Administração Pública Estadual para o Exercício de 2019, atendidas as despesas que constituem obrigação constitucional ou legal do Estado e as de funcionamento dos órgãos e entidades que integram o Orçamento Fiscal, correspondem ainda, para o Poder Executivo, às metas relativas ao Exercício de 2019, definidas para o investimento em ações constantes do Plano Plurianual 2016-2019, conforme discriminado no Anexo I e, para o Poder Judiciário, o Poder Legislativo, o Ministério Público, a Defensoria Pública e o Ministério Público de Contas, às metas consignadas nos respectivos programas finalísticos do mesmo Plano.
 
@@ -73,7 +73,7 @@ VI - demonstrativos e informações complementares.
 
 **§ 1°** O anexo dos orçamentos fiscal e da seguridade social será composto de quadros ou demonstrativos, com dados consolidados, inclusive dos referenciados no Art. 22 da Lei Federal n° 4.320/1964, observadas as alterações posteriores.
 
-ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA ".-kmazõnia: Património dos tirasiltnros- fj
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA ".-kmazõnia: Património dos tirasiltnros- fj ASSEMBLEIA LEGISLATIVA
 
 **§ 2°** O anexo do orçamento de investimento a que se refere o inciso IV do caput deste artigo será composto de demonstrativos consolidados e por empresa, com a indicação das respectivas fontes de financiamento e aplicação dos recursos.
 
@@ -89,7 +89,7 @@ ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA ".-kmazõnia: Património dos tirasi
 
 **§ 1°** Para fins de planejamento e orçamento, considera-se categoria de programação a denominação genérica que engloba programa, atividade, projeto e operação especial; e o termo ação, a que engloba as três últimas categorias.
 
-ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros. ASSEMBLEIA
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros. ASSEMBLEIA LEGISLATIVA
 
 **§ 2°** Os programas da Administração Pública Estadual, com sua identificação e composição em objetivos, ações, metas e recursos financeiros, serão instituídos no Plano Plurianual ou mediante lei que autorize a inclusão de novos programas.
 
@@ -119,9 +119,7 @@ VI - grupo 6 - Amortização da Dívida - 6.
 
 Praça do Centro Cívico, 202 — Centro - Fone (95) 3623-1395 - Telefax: (95) 3623-362
 
-ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA "Amazônia: Património dos Brasileiros"
-
-De RORAIMA ..... „
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA "Amazônia: Património dos Brasileiros" ASSEMBLEIA LEGISLATIVA De RORAIMA ..... „
 
 **§ 6°** Para os fins de registro, avaliação e contra le da execução orçamentária e financeira da despesa pública, é facultado o desdobramento suplementar dos elementos de despesa pelos órgãos centrais de planejamento e de contabilida i e do Estado.
 
@@ -149,7 +147,7 @@ V - contrapartidas previstas em contratos de empréstimos internos e externos, e
 
 Praça do Centro Cívico, 202 — Centro - Fone (95) 3623-139 5 - Telefax: (95) 3623-3623 CEP: 69.300-000 — Boa Vista — Roraima — Brasil — ALE-RR na Internet: www.al.rr.gov.br
 
-ASSEM131,F IA i-ISLATIVA L)( ) ESTAI X ) 1)E R( )1.A11VIA ".■mazôma Pah imúnio dos I 1.:esi
+ASSEM131,F IA i-ISLATIVA L)( ) ESTAI X ) 1)E R( )1.A11VIA ".■mazôma Pah imúnio dos I 1.:esi ASSEMBLEIA LEGISLATIVA
 
 VI - outras despesas administrativas, investimentos e inversões financeiras.
 
@@ -171,7 +169,7 @@ III - os recursos alocados deverão ser suficientes para a conclusão de uma ou 
 
 I - pessoal e encargos sociais;
 
-ASSEMBLEIA LEGISLATIVA DO ESTA1X) DE RORAIMA "Amazônia: Patrimônio dos Brasileiros-
+ASSEMBLEIA LEGISLATIVA DO ESTA1X) DE RORAIMA "Amazônia: Patrimônio dos Brasileiros- ASSEMBLEIA LEGISLATIVA
 
 II - pagamento de juros, encargos e amortização da dívida;
 
@@ -203,7 +201,7 @@ III - gastos com propaganda, promoção e divulgação institucional, excetuando
 
 IV - sentenças judiciais transitadas em julgado constantes de precatórios jud ciários.
 
-ASSEM13LEIA LEGISLATIVA DO \_ESTADO 1)E ROkAIMA mazõnlai Patrimônio dos Brasileiros- (11)
+ASSEM13LEIA LEGISLATIVA DO \_ESTADO 1)E ROkAIMA mazõnlai Patrimônio dos Brasileiros- (11) ASSEMBLEIA LEGISLATIVA
 
 **Art. 17.** No Projeto de Lei Orçamentária de 2019, somente poderão ser incluídas dotações relativas às operações de crédito contratadas, ou cujo pedido de autorização para a sua realização tenha sido encaminhado, até 30 de agosto do mesmo exercício em que o referido projeto seja elaborado, ao Poder Legislativo, ressalvadas aquelas relacionadas com as operações a serem contratadas junto aos organismos multilaterais de crédito, destinadas a apoiar programas de ajustes setoriais.
 
@@ -219,9 +217,7 @@ ASSEM13LEIA LEGISLATIVA DO \_ESTADO 1)E ROkAIMA mazõnlai Patrimônio dos Brasil
 
 CEP: 69.300-000 — Boa Vista — Roraima — Brasil — ALE-RR na internet: www.al.rr.gov br
 
-ASSEM1-31.KIA I ,K(,ISLATIVA 1)( ) Fìti I Al X) 1)E: R( )KALIVIA " \mazõnia Paltiminuo dos Lirasile°os- I1
-
-LEGISLAI NA
+ASSEM1-31.KIA I ,K(,ISLATIVA 1)( ) Fìti I Al X) 1)E: R( )KALIVIA " \mazõnia Paltiminuo dos Lirasile°os- I1 ASSEMBLEIA LEGISLAI NA
 
 variação do Índice Nacional de Preços ao Consumidor Amplo - IPCA, publicado pelo Instituto Brasileiro de Geografia e Estatística - IBGE e pela variação do crescimento real do PIB, conforme estabelecido no Anexo de Metas Fiscais, projetando-se os acréscimos gerais nos grupos de pessoal e encargos e outras despesas correntes, bem como aqueles necessários ao incremento de novas ações e projetos a serem implementados.
 
@@ -241,7 +237,7 @@ II - encaminhar, através do Sistema Integrado de Planejamento, Contabilidade e 
 
 Praça do Centro Cívico, 202 — Centro - Fone (95) 3623-1395 - Telefax: (95) 3623-36 CEP: 69.300-000 — Boa Vista — Roraima — Brasil — ALE-RR na Internet: www.al.rr.gov.br
 
-ASSEMBLEIA LEGISLATIVA D(.) ESTADO DE KI /RAIIVIA "Amazónia: Património dos Brasileiros" I1
+ASSEMBLEIA LEGISLATIVA D(.) ESTADO DE KI /RAIIVIA "Amazónia: Património dos Brasileiros" I1 ASSEMBLEIA LEGISLATIVA
 
 equivalente a até 3% (três por cento) da sua receita corrente líquida, para atendimento ao disposto no inciso III do Art. 5° da Lei Complementar n° 101/2000.
 
@@ -271,7 +267,7 @@ b) com os dispositivos de texto do Projeto de Lei.
 
 **§ 2°** É obrigatória a execução orçamentária e financeira das emendas parlamentares individuais, ressalvados os impedimentos de ordem técnica ou jurídica.
 
-ASSEMBLEIA LEGISLATIVA D(.) ESI'ADO DE KORAIMA ".-kniazOilia: Patrimônio dos Brasileiros.'
+ASSEMBLEIA LEGISLATIVA D(.) ESI'ADO DE KORAIMA ".-kniazOilia: Patrimônio dos Brasileiros.' ASSEMBLEIA LEGISLATIVA
 
 **§ 3°** Para fins do atendimento da obrigatoriedade de execução das emendas individuais de que trata o § 2° deste artigo, o Projeto de Lei Orçamentária de 2019 conterá reserva de recursos específica em valor equivalente ao montante de 2% da receita corrente líquida, nos termos do § 1° do referido artigo, em observância ao § 3° do art. 113 da Constituição Estadual.
 
@@ -295,7 +291,7 @@ III - clubes e associações de servidores ou quaisquer outras entidades congên
 
 Praça do Centro Cívico, 202 — Centro - Fone (95) 3623-1395 - Telefax: 5) 3623-3623
 
-ASSEMBLEIA LEGISLATIVA 1)0 ESTADO DE RORAIMA Patriniónio dos Brasileiros'. ASSEMBLEIA
+ASSEMBLEIA LEGISLATIVA 1)0 ESTADO DE RORAIMA Patriniónio dos Brasileiros'. ASSEMBLEIA LEGISLATIVA
 
 Utilidade Pública Estadual com finalidade voltada ao amparo dos trabalhadores da defesa social;
 
@@ -355,7 +351,7 @@ III - não afetação das metas fiscais, conforme estabelece o § 2° do art. 17
 
 Praça do Centro Cívico, 202 — Centro - Fone (95) 3623-1395 - Telefax: (9$) 3623-3623
 
-ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA mazónia: Património dos Brasileiros- fp
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA mazónia: Património dos Brasileiros- fp ASSEMBLEIA LEGISLATIVA
 
 n° 62, de 11 de novembro de 2009, e n° 94, de 15 de dezembro de 2016, observando ainda normas específicas que tratam da matéria.
 
@@ -381,7 +377,7 @@ II - certidão de que não tenham sido apostos embargos ou qualquer impugnação
 
 I - número do processo;
 
-ASSEMBLEIA LEGISLATIVA DO ESTAI) )1)E RORAIMA "Amazônia: Patrimônio dos Brasileir ASSEMBLEIA
+ASSEMBLEIA LEGISLATIVA DO ESTAI) )1)E RORAIMA "Amazônia: Patrimônio dos Brasileir ASSEMBLEIA LEGISLATIVA
 
 II - número do precatório;
 
@@ -407,7 +403,7 @@ V - valor do precatório a ser pago, atualizado até 1° de julho de 2018.
 
 Praça do Centro Cívico, 202 — Centro - Fone (95) 3623-1395 - Telefax: (95 3623-3623 CEP: 69.300-000 — Boa Vista — Roraima — Brasil — ALE-RR na internet: w w.al.rr.gov.br
 
-ASSEMBLEIA LEGISLATIVA DO ESTAI)(\_) [)E R( )RALHA "-kmazónia: Patrimônio dos Brasileiros." ri)
+ASSEMBLEIA LEGISLATIVA DO ESTAI)(\_) [)E R( )RALHA "-kmazónia: Patrimônio dos Brasileiros." ri) ASSEMBLEIA LEGISLATIVA
 
 **§ 3°** Caberá ao órgão ou entidade responsável à transferência dos recursos: verificar a implementação das condições previstas neste artigo, mediante a apresentação, pelo Município, de declaração que ateste o cumprimento dessas disposições, acompanhada dos balanços contábeis de 2017, da Lei Orçamentária de 2018 e dos correspondentes documentos comprobatórios; proceder, quando necessário, o bloqueio das dotações pertinentes, bem como ao empenho e registros contábeis correspondentes no FIPLAN; acompanhar e controlar a execução das ações desenvolvidas com os recursos transferidos.
 
@@ -433,7 +429,7 @@ III - auxílios: despesas orçamentárias previstas no § 6° do art. 12 da Lei 
 
 Praça do Centro Cívico, 202 — Centro - Fone (95) 3623-1395 - Telefax: (95) 36 -3623 CEP: 69.300-000 — Boa Vista — Roraima — Brasil — ALE-RR na internet: www.a rr.gov.br
 
-ASSEMBLEIA LEGISLATIVA I ) ESTAM ) DE RORAIMA \ma/Mu:1: Património rios Brasileiros..
+ASSEMBLEIA LEGISLATIVA I ) ESTAM ) DE RORAIMA \ma/Mu:1: Património rios Brasileiros.. ASSEMBLEIA LEGISLATIVA
 
 podendo ser realizada para entidades privadas sem fins lucrativos que prestem atendimento direto ao público.
 
@@ -455,7 +451,7 @@ II - convênio ou outro instrumento congênere, observado o conjunto das disposi
 
 Praça do Centro Cívico, 202 — Centro - Fone (95) 3623-1395 - Telefax: (95) 3623-$623 CEP: 69.300-000 — Boa Vista — Roraima — Brasil — ALE-RR na internet: www.al.rr/gov.br
 
-ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Amazónia: Património dos Brasileiros'
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Amazónia: Património dos Brasileiros' ASSEMBLEIA LEGISLATIVA
 
 pagamento de despesas com pessoal ou de custeio em geral ou de capital, devendo a respectiva execução orçamentária e financeira do total das receitas e despesas ser registrada no Sistema Integrado de Planejamento, Contabilidade e Finanças - FIPLAN.
 
@@ -479,7 +475,7 @@ III - integração de recursos financeiros a fundo de investimento gerido por Ag
 
 Praça do Centro Cívico, 202 — Centro - Fone (95) 3623-1395 - Telefax: (95) 3623'-3623
 
-ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORA1MA "Amazónia: Património dos Brasileiros" I1
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORA1MA "Amazónia: Património dos Brasileiros" I1 ASSEMBLEIA LEGISLATIVA
 
 **§ 1°** O orçamento de investimento detalhará, por empresa, as fontes de financiamento, de modo a evidenciar a origem dos recursos e a despesa, segundo a classificação funcional, as categorias programáticas até seu menor nível, a categoria econômica e o grupo de despesa, nos quais serão aplicados os recursos.
 
@@ -499,7 +495,7 @@ Anexo de Metas Fiscais, os Poderes, o Ministério Público, a Defensoria Públic
 
 **§ 1°** Na hipótese prevista no caput deste artigo, o Poder Executivo comunicará aos demais Poderes e órgãos o montante que corresponder a cada um na limitação de empenho e movimentação financeira, acompanhado de memória de cálculo e da justificação do ato, explicitando os riscos fiscais envolvidos.
 
-ASSEMBLEIA LEGISLATIVA DO ESTADO 1)F R.( WAllVIA "Amazónia: Patrimônio dos Brasileiros--
+ASSEMBLEIA LEGISLATIVA DO ESTADO 1)F R.( WAllVIA "Amazónia: Patrimônio dos Brasileiros-- ASSEMBLEIA LEGISLATIVA
 
 **§ 2°** Os Poderes, o Ministério Público, a Defensoria Pública e o Ministério Público de Contas publicarão ato estabelecendo os montantes que, calculados na forma definida no caput deste artigo, caberão aos respectivos órgãos na limitação de empenho e de movimentação financeira, discriminados por ação orçamentária.
 
@@ -523,7 +519,7 @@ ASSEMBLEIA LEGISLATIVA DO ESTADO 1)F R.( WAllVIA "Amazónia: Patrimônio dos Bra
 
 Praça do Centro Cívico, 202 — Centro - Fone (95) 3623-1395 - Telefax: (95) 3623- 623
 
-ASSEMBLEIA LEGISLATIVA DO ESTADO DE R01~ "Amazónia: Patrimônio dos Brasileiros'
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE R01~ "Amazónia: Patrimônio dos Brasileiros' ASSEMBLEIA LEGISLATIVA
 
 **§ 2°** Cada Projeto de Lei deverá restringir-se a um único tipo de crédito adicional, conforme definido no Art. 41, incisos I e II, da Lei n° 4.320/1964.
 
@@ -551,7 +547,7 @@ II - transpor, remanejar ou transferir recursos de uma categoria de programaçã
 
 **§ 3°** O percentual destinado ao Poder Legislativo definido no caput deste artigo será distribuído conforme estabelecido no § 1° do art. 20 da Lei n° 101/2000.
 
-ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasile. • or)
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasile. • or) ASSEMBLEIA LEGISLATIVA
 
 **Art. 51.** Ficam autorizadas a revisão geral das remunerações, subsídios, proventos e pensões dos servidores ativos, inativos e pensionistas dos Poderes Executivo, Legislativo e Judiciário, do Ministério Público, da Defensoria Pública e do Ministério Público de Contas, cujo percentual será definido em lei específica.
 
@@ -573,7 +569,7 @@ II - não sejam inerentes às categorias funcionai abrangidas por plano de cargo
 
 Praça do Centro Cívico, 202 — Centro - Fone (95) 3623 1395 - Telefax: (95) 3623- 623 CEP: 69.300-000 — Boa Vista — Roraima — Brasil — ALE RR na internet: www.al.rr.gov.br
 
-ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA "Amazóná: Património tios ttrasileiros— II
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA "Amazóná: Património tios ttrasileiros— II ASSEMBLEIA LEGISLATIVA
 
 **§ 2°** Para os efeitos deste artigo, não serão considerados os contratos de terceirização de mão de obra para execução de serviços de limpeza, vigilância e segurança patrimonial e outros de atividades-meio, desde que as categorias funcionais específicas existentes no quadro de pessoal do órgão ou entidade sejam remanescentes de fusões institucionais ou de quadros anteriores, não comportando a existência de vagas para novas admissões ou contratações.
 
@@ -627,7 +623,7 @@ IV - geração de receita própria pelas entidades da administração indireta, 
 
 **Parágrafo único.** Os recursos eventualmente decorrentes das alterações previstas neste artigo serão incorporados aos orçamentos do Estado mediante a abertura de créditos adicionais, no decorrer do exercício, e daquelas propostas através de projeto de lei, somente após a devida aprovação legislativa.
 
-ASSEMBLEIA LEGISLATIVA DO ESTADO 1)E RORAIMA "Amazónia: Patrimônio dos Brasileiros— fr)
+ASSEMBLEIA LEGISLATIVA DO ESTADO 1)E RORAIMA "Amazónia: Patrimônio dos Brasileiros— fr) ASSEMBLEIA LEGISLATIVA
 
 #### CAPÍTULO VII DAS DISPOSIÇÕES FINAIS
 
@@ -651,7 +647,7 @@ Palácio Antônio A sto Martins, 29 de novembro de 2018.
 
 Deputado Estadual J NIER Presidente da Assembleia L o Estado de Roraima
 
-ASSFMBLE1A 1,h( iISLATI VA I AL )O DE R( )RAIMA "Anuriônia l'atlinlónik, dos 13faSlielf0S— r)
+ASSFMBLE1A 1,h( iISLATI VA I AL )O DE R( )RAIMA "Anuriônia l'atlinlónik, dos 13faSlielf0S— r) ASSEMBLEIA LEGISLATIVA
 
 LEI N° 1.280 DE 7 DE AGOSTO DE 2018.
 
@@ -679,23 +675,21 @@ Fundo Operacionalizado Unidade AT 1,00 => Manutenção do Sistema de Custódia S
 
 DIMENSÃO ESTRATÉGICA: Inclusão Social Tipo de Programa: 1 Finalistico PROGRAMA: 37 - Segurança e Defesa do Cidadão
 
-ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA mazônia: Patrimônio dos Brasileiros"
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA mazônia: Patrimônio dos Brasileiros" ASSEMBLEIA LEGISLATIVA
 
 METAS FÍSICAS Unidade de Unidade Ações Produto Tipo 2019 Medida Executora => Ampliação das Unidades de Bombeiros Militares CBMRR Prédio Ampliado Percentual PR 2,00 => Ampliação de Quartéis e Casas de Apoio da PMRR PMRR Unidade Ampliada Unidade PR 10,00 => Ações Sociais da PMRR PMRR Pessoa Atendida Pessoa AT 300,00 => Construção das Unidades de Bombeiros Militares CBMRR Unidade Construída Unidade PR 0,00 => Construção das Unidades de Polícia Civil e Técnica PCRR Unidade Construída Unidade PR 2,00 => Construção de Quartéis e Casas de Apoio da PMRR PMRR Unidade Construída Unidade PR 8,00 => Construção de Unidades da SESP SESP Unidade Construída Unidade PR 1,00 => Construção de Unidades do DL 1 RAN DETRAN/RR Unidade Construída Unidade PR 4,00 => Educação Para o Trânsito DETRAN/RR Atividade Realizada Unidade AT 250,00 => Emissão e Renovação da Carteira Nacional de Habilitação DETRAN/RR Carteiras de identificação expedida Unidade AT 46.000,00 => Formação, Aperfeiçoamento e Especialização dos Profissionais da Segurança API Pública e Defesa Social Profissional Formado Pessoa AT 1.278,00 => Gestão das Políticas de Segurança Pública SESP Políticas de Segurança Pública 4,00 Implantadas Unidade AT => Gestão de Políticas de Garantia dos Direitos do Cidadão SEJUC Cidadão Atendido Pessoa AT 5.000,00 => Gestão de Projetos de Fortalecimento da Cidadania SEJUC Evento Realizado Unidade AT 3,00 => Licenciamento de Veículos DETRAN/RR Veículo Licenciado Unidade AT 216.000,00 => Modernização do Sistema de Informações PMRR Sistema Modernizado Percentual PR 100,00 => Operacionali7ação do Fundo de Reaparelhamento e Aperfeiçoamento da FREA/PM PMRR Fundo Operacionalfrado Unidade AT 1,00
 
-ASSEMBLEIA, LEGISLATIVA DO \_ESTADO DE RORAIMA -.-kmazõnia: Património dos Brasileiros"-
+ASSEMBLEIA, LEGISLATIVA DO \_ESTADO DE RORAIMA -.-kmazõnia: Património dos Brasileiros"- ASSEMBLEIA LEGISLATIVA
 
 => Operacionalização do Fundo de Reequipamento do CBMRR - FREBOM/RR FREBOM Fundo Operacionalizado Unidade AT 1,00 => Operaciona&ação dos Convênios do Sistema de Segurança SESP Projeto Financiado Unidade AT 4,00 => Perícia Criminal PCRR Laudo Pericial Emitido Unidade AT 20.000,00 => Policiamento Civil PCRR Ocorrencias Atendidas Unidade AT 40.000,00 => Policiamento Preventivo PMRR Pessoa Atendida Pessoa AT 21.000,00 => Prevenção e Combate a Sinistros CBMRR Pessoa Atendida Pessoa AT 22.000,00 => Promoção da Cidadania CASA CIVIL Pessoa Atendida Pessoa AT 1.800,00 => Reforma das Unidades de Bombeiros Militares CBMRR Unidade Reformada Unidade AT 5,00 => Reforma de Quartéis e Casas de Apoio da PMRR PMRR Unidade Reformada Unidade AT 10,00 => Reforma de Unidades da Polícia Civil PCRR Unidade Reformada Unidade AT 1,00 DIMENSÃO ESTRATÉGICA: Inclusão Social Tipo de Programa: 1 Finalístico PROGRAMA: 38 - Vigilância em Saúde METAS FÍSICAS Unidade Unidade Ações Produto de Tipo 2019 Executora Medida => Implementação das Políticas de Vigilância Sanitária FUNSESA U Município Assessorado Unidade AT 15,00 => Implementação de Ações de Vigilância Epidemiológica e Ambiental, FUNSESA U Prevenção e Controle de Doenças Programa Implementado Unidade AT 25,00 DIMENSÃO ESTRATÉGICA: Inclusão Social Tipo de Programa: 1 Finalístico 53 - Programa Estadual de Habitação de PROGRAMA: Roraima - BEM MORARR METAS FÍSICAS Unidade Unidade Ações Produto de Tipo 2019 Executora Medida => Adaptação de Casas para Pessoas com Deficiência SETRABES
 
 Praça do Centro Cívico, 202 - Centro - Fone (95) 3623-1395 - Telefax: (95) 3623-3623 CEP: 69.300-000 - Boa Vista - Roraima - Brasil - ALE-RR na internet: www.al.rr.gov.br
 
-ASSEMBLEIA LEGISLATIVA 1)0 ESTADO 1)E RORAIMA "Amazônia: Patrimônio dos Brasileiros"
+ASSEMBLEIA LEGISLATIVA 1)0 ESTADO 1)E RORAIMA "Amazônia: Patrimônio dos Brasileiros" ASSEMBLEIA LEGISLATIVA
 
 Casa Adaptada Unidade PR 500,00 => Administração do PHS SEGAD Servidor Atendido Unidade ANO 200,00 => Apoio Técnico ao Programa BEM MORARR SETRABES Casa construída Unidade AT 1.000,00 => Construção de Unidades Habitacionais SETRABES Unidade Construída Unidade PR 1.700,00 => Manutenção das Atividades do Setor Habitacional CODESAIMA Ação Implementada Unidade AT 1,00 DIMENSÃO ESTRATÉGICA: Inclusão Social Tipo de Programa: 1 Finalístico PROGRAMA: 54 - EmpregaRR METAS FÍSICAS Unidade Unidade Ações Produto de Tipo 2019 Executora Medida => Aparelhamento das Unidades de Atendimento Para Geração de Trabalho, SETRABES Emprego e Renda Unidade Aparelhada Unidade PR 2,00 => Criação e Implementação do Programa Estadual de Economia Solidária SETRABES Pessoa Beneficiada Pessoa PR 2.000,00 => Fomento a Geração de Trabalho, Emprego e Renda SETRABES Pessoa Atendida Pessoa AT 9.800,00 => Implementação da Qualificação Social e Profissional para o Trabalhador SETRABES Formal e Informal Pessoa Qualificada Pessoa AT 9.000,00 => Implementação do Centro de Educação Tecnológica do Trabalhador SETRABES Pessoa Qualificado Pessoa PR 3.000,00 => Intermediação de Mão-de-Obra e Seguro Desemprego SETRABES Pessoa Beneficiada Pessoa AT 3.000,00 => Projeto Estágio Remunerado SETRABES Aluno Beneficiado Pessoa AT 1.000,00 => Reforma das Unidades de Atendimento para Geração de Trabalho, Emprego e SETRABES Renda Unidade Reformada Unidade AT 25,00 DIMENSÃO ESTRATÉGICA: Inclusão Social Tipo de Programa: 1 Finalístico 55 - Proteção PROGRAMA: Social Especial METAS FÍSICAS
 
-ASSEMBLEIA LEGISLATIVA Do ESTADO DE R( )RALHA "Amazônia: Patrimônio dos Brasileiros.'
-
-LEGISLATNA
+ASSEMBLEIA LEGISLATIVA Do ESTADO DE R( )RALHA "Amazônia: Patrimônio dos Brasileiros.' ASSEMBLEIA LEGISLATNA
 
 DIMENSÃO ESTRATÉGICA: Inclusão Social Tipo de Programa: 1 Finalístico PROGRAMA: 67 - Desenvolvimento da Educação Superior METAS FÍSICAS Unidade de Unidade Ações Produto Tipo 2019 Medida Executora => Ampliação de Unidades Educacionais da Educação Superior UERR Unidade Ampliada Unidade PR 1,00 => Aparelhamento das Unidades Educacionais da Educação Superior UERR Unidade Aparelhada Unidade PR 6,00 => Atividade de Extensão e Pós-Graduação UNIVIRR Pessoas Atendidas Pessoa AT 2.800,00 => Atividade de Pesquisa e Produção Científica UNIVIRR Pesquisa Produzida Unidade AT 4,00 => Construção de Unidades Educacionais da Educação Superior UERR Unidade Construída Unidade PR 2,00 => Desenvolvimento do Ensino Superior UERR Aluno Atendido Pessoa AT 5.000,00 => Fortalecimento e Manutenção dos Centros Multimídias para a Educação à UNIVIRR Distância CM Fortalecido Percentual AT 20,00 => Gestão da Política de Educação Superior SEED Aluno Beneficiado Pessoa AT 2.000,00 => Incentivo a Pós-Graduação e Pesquisa Científica Docente e Discente UERR Pesquisa Apoiada Unidade AT 20,00 => Realinção de Cursos de Extensão Universitária UERR Profissional Capacitado Pessoa AT 600,00 => Reforma das Unidades Educacionais da Educação Superior UERR Unidade Reformada Unidade AT 1,00
 
@@ -703,9 +697,7 @@ Unidade de Unidade Ações Produto Tipo 2019 Medida Executora => Aparelhamento d
 
 CEP: 69.300-000 — Boa Vista — Roraima — Brasil — ALE-RR na internet: www.al.u.gov.hr
 
-ASSEMBLEIA LEGISLATIVA DO ESTAM ) DE RORAIMA zõ ni : Patrimônio dos Brasi lei ros''
-
-Lt GELAI NA
+ASSEMBLEIA LEGISLATIVA DO ESTAM ) DE RORAIMA zõ ni : Patrimônio dos Brasi lei ros'' ASSEMBLEIA Lt GELAI NA
 
 Unidade Construída Unidade PR 2,00 => Execução de Atividades na Área de Defesa dos Direitos da Pessoa com Deficiência FEPEDE Fundo Operacionalizado Unidade AT 1,00 => Fortalecimento dos Serviços de Proteção Social Especial FEAS Pessoa Atendida Pessoa AT 2.600,00 => Reforma das Unidades de Atendimento de Proteção Social Especial FEAS Unidade Reformada Unidade AT 5,00
 
@@ -713,29 +705,25 @@ DIMENSÃO ESTRATÉGICA: Inclusão Social Tipo de Programa: 1 Finalístico PROGRA
 
 Refeições Unidade AT 1.000,00 DIMENSÃO ESTRATÉGICA: Inclusão Social Tipo de Programa: 1 Finalístico PROGRAMA: 78 - Atenção Integral à Saúde METAS FÍSICAS Unidade Unidade Ações Produto de Tipo 2019 Executora Medida => Ampliação de Unidades de Saúde FUNSESA U Unidade Ampliada Unidade PR 1,00 => Aparelhamento de Unidades de Saúde FUNSESA U Unidade Aparelhada Unidade PR 2,00 => Apoio às Relações Comunitárias SERBRAS Pessoa Atendida Pessoa AT 600,00 => Assistência Especializada em Saúde FUNSESAU Grupo de Procedimentos Unidade AT 5,00
 
-ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA ".-kmazõttia: Patrimônio dos Brasileiros- II
-
-LEGISLA S/A
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA ".-kmazõttia: Patrimônio dos Brasileiros- II ASSEMBLEIA LEGISLA S/A
 
 => Assistência Farmacêutica e insumos Estratégicos FUNSESAU Unidade Atendida Unidade AT 100,00 => Atenção em Urgência e Emergência FUNSESAU Grupo de Procedimentos Unidade AT 5,00 => Construção de Unidades de Saúde FUNSESAU Unidade Construída Unidade PR 1,00 => Fortalecimento da Atenção Básica FUNSESAU Programa Implementado Unidade AT 10,00 => Reforma de Unidades de Saúde FUNSESAU Unidade Reformada Unidade AT 1,00 => Serviços Complementares Credenciados pelo SUS FUNSESAU Grupo de Procedimentos Unidade AT 5,00 DIMENSÃO ESTRATÉGICA: Inclusão Social Tipo de Programa: 1 Finalístico PROGRAMA: 80 - Desenvolvimento da Educação Básica METAS FÍSICAS Unidade Unidade Ações Produto de Tipo 2019 Executora Medida => Ampliação de Unidades Educacionais de Ensino Fundamental Indígena SEED Unidade Ampliada Unidade PR 4,00 => Ampliação de Unidades Educacionais do Ensino Fundamental SEED Unidade Ampliada Unidade PR 4,00 => Ampháção de Unidades Educacionais do Ensino Fundamental FUNDEB Unidade Ampliada Unidade PR 0,00 => Ampliação de Unidades Educacionais do Ensino Médio FUNDEB Unidade Ampliada Unidade PR 0,00 => Ampliação de Unidades Educacionais do Ensino Médio Indígena SEED Unidade Ampliada Unidade PR 4,00 => Ampliação de Unidades Educacionais e de Apoio Pedagógico SEED Unidade Ampliada Unidade PR 4,00 => Construção de Unidades Educacionais do Ensino Fundamental SEED Unidade Construída Unidade PR 1,00 => Construção de Unidades Educacionais do Ensino Fundamental FUNDEB Unidade Construída Unidade PR 0,00 => Construção de Unidades Educacionais do Ensino Fundamental Indígena SEED Unidade Construída Unidade PR 1,00 => Construção de Unidades Educacionais do Ensino Médio FUNDEB Unidade Construída Unidade PR 1,00
 
-ASSEMBLEIA LEGISLATIVA 1)0 ESTADO 1)E RORAIMA "Amazônia: Patrimônio dos Brasileiros ., Iri
-
-LEGISLATNA
+ASSEMBLEIA LEGISLATIVA 1)0 ESTADO 1)E RORAIMA "Amazônia: Patrimônio dos Brasileiros ., Iri ASSEMBLEIA LEGISLATNA
 
 => Construção de Unidades Educacionais do Ensino Médio Indígena SEED Unidade Constrw'sda Unidade PR 1,00 => Construção de Unidades Educacionais e de Apoio Pedagógico SEED Unidade Construída Unidade PR 1,00 => Fortalecimento da Educação Especial Para Educação Básica FUNDEB Aluno Beneficiado Pessoa AT 1.166,00 => Fortalecimento da Educação de Jovens e Adultos para Educação Básica FUNDEB Aluno Beneficiado Pessoa AT 8.254,00 => Fortalecimento do Ensino Médio FUNDEB Aluno Beneficiado Pessoa AT 18.826,00 => Gestão da Política Educacional SEED Aluno Beneficiado Pessoa AT 18.826,00 => Manutenção e Fortalecimento da Educação Básica e Assistência ao Educando SEED Aluno Atendido Pessoa AT 29.770,00 => Manutenção e Fortalecimento da Educação Especial SEED Aluno Beneficiado Pessoa AT 1.166,00 => Manutenção e Fortalecimento da Educação de Jovens e Adultos SEED Aluno Beneficiado Pessoa AT 8.254,00 => Manutenção e Fortalecimento do Ensino Fundamental FUNDEB Aluno Beneficiado Pessoa AT 41.922,00 => Manutenção e Fortalecimento do Ensino Fundamental Indígena SEED Aluno Atendido Pessoa AT 12.152,00 => Manutenção e Fortalecimento do Ensino Médio SEED Aluno Beneficiado Pessoa AT 16.707,00 => Manutenção e Fortalecimento do Ensino Médio Indígena SEED Aluno Atendido Pessoa AT 2.119,00 => Reforma de Unidades Educacionais do Ensino Fundamental SEED Unidade Reformada Unidade AT 4,00 => Reforma de Unidades Educacionais do Ensino Fundamental FUNDEB Unidade Reformada Unidade AT 0,00 => Reforma de Unidades Educacionais do Ensino Fundamental Indígena SEED Unidade Reformada Unidade AT 4,00 => Reforma de Unidades Educacionais do Ensino Médio FUNDEB Unidade Reformada Unidade AT 4,00 => Reforma de Unidades Educacionais do Ensino Médio Indígena SEED Unidade Reformada Unidade AT 4,00 => Reforma de Unidades Educacionais e de Apoio Pedagógico SEED Unidade Reformada Unidade AT 4,00
 
-ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA mazónia : Património dos Brasileiros— ♦ r
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA mazónia : Património dos Brasileiros— ♦ r ASSEMBLEIA LEGISLATIVA
 
 => Remuneração do Pessoal Técnico Administrativo do Ensino Fundamental - FUNDEB 40% Profissional Remunerado Pessoa AT 864,00 => Remuneração do Pessoal Técnico Administrativo do Ensino Médio - 40% FUNDEB Profissional Remunerado Pessoa AT 305,00 => Remuneração dos Profissionais do Magistério de Ensino Fundamental - FUNDEB 60% Profissional Remunerado Pessoa AT 4.771,00 => Remuneração dos Profissionais do Magistério do Ensino Médio - 60% FUNDEB Profissional Remunerado Pessoa AT 1.883,00 DIMENSÃO ESTRATÉGICA: Inclusão Social Tipo de Programa: 1 Finalístico PROGRAMA: 83 - Proteção Social Básica METAS FÍSICAS Unidade Unidade Ações Produto de Tipo 2019 Executora Medida => Cofinanciamento de Ações Sociais Descentralbadoras da Assistência Social FEAS Básica Projeto Apoiado Unidade AT 15,00 => Gestão Sócio Assistencial da Proteção Social Básica FEAS Evento Apoiado Unidade AT 15,00 => Implementação de Ações Desportivas Comunitárias - Escola do Atleta SETRABES Criança /Adolescente Atendido Pessoa PR 1.150,00 => Inclusão Produtiva Para Famílias em Vulnerabilidade Social FEAS Projeto Apoiado Unidade PR 6,00 DIMENSÃO ESTRATÉGICA: Inclusão Social Tipo de Programa: 1 Finalístico PROGRAMA: 85 - Desenvolvimento Social METAS FÍSICAS Unidade Unidade Ações Produto de Tipo 2019 Executora Medida => Aparelhamento de Unidades de Atendimento Comunitário SETRABES Unidade Aparelhada Unidade PR 10,00 => Apoio ao Programa de Desenvolvimento Social SETRABES Unidade Atendida Unidade AT 16,00 => Construção de Unidades de Atendimento Comunitário SETRABES Unidade Construída Unidade PR 2,00 => Construção do Anexo ao Prédio da SETRABES SETRABES
 
-ASSEMBLEIA LI-':GISLATIVA DO ESTADO DE R01...AIMA "Amazónia: Patrimônio dos Brasileiros-
+ASSEMBLEIA LI-':GISLATIVA DO ESTADO DE R01...AIMA "Amazónia: Patrimônio dos Brasileiros- ASSEMBLEIA LEGISLATIVA
 
 Anexo Construído Unidade PR 0,00 => Manutenção das Unidades Desconcentradas - Rede Viva SETRABES Pessoa Assistida Pessoa AT 1.600,00 => Reforma de Unidades de Atendimento Comunitário SETRABES Reforma Efetuada Unidade AT 10,00 DIMENSÃO ESTRATÉGICA: Inclusão Social Tipo de Programa: 1 Finalístico 95 - Proteção Integral à Criança e ao PROGRAMA: Adolescente METAS FÍSICAS Unidade Unidade Ações Produto de Tipo 2019 Executora Medida => Apoio Técnico e Financeiro aos Municípios, ONGS para Execução de Ações de FECA Proteção a Criança e ao Adolescente Projeto Apoiado Unidade AT 36,00 => Apoio Técnico e Financeiro para Projetos Complementares na Área de Saúde e FECA Educação Projeto Apoiado Unidade AT 12,00 => Implementação de Medidas Socioeducativas para Adolescentes Autores de FECA Atos Infracionais Pessoa Atendida Pessoa AT 86,00
 
 DIMENSÃO ESTRATÉGICA: Inclusão Social Tipo de Programa: 2 Gestão de Políticas Públicas PROGRAMA: 79 - Gestão da Política de Saúde METAS FÍSICAS Unidade Unidade Ações Produto de Tipo 2019 Executora Medida => Formulação e Implementação da Política de Saúde FUNSESAU Município Assistido Unidade AT 15,00 => Gestão do Processo de Regionalização e Descentralização da Saúde FUNSESAU Município Apoiado Unidade PR 15,00 DIMENSÃO ESTRATÉGICA: Inclusão Social Tipo de Programa: 2 Gestão de Políticas Públicas 93 - Gestão das Políticas de Trabalho, PROGRAMA: Combate à Fome, Habitação e da Assistência Social METAS FÍSICAS Unidade Unidade Ações Produto de Tipo 2019 Executora Medida
 
-ASSEMBLEIA LEGISLATIVA IX) ESTADO DE RORAEVIA ".-kmazônia: Patrimônio dos Brasileiros.' Ir)
+ASSEMBLEIA LEGISLATIVA IX) ESTADO DE RORAEVIA ".-kmazônia: Patrimônio dos Brasileiros.' Ir) ASSEMBLEIA LEGISLATIVA
 
 => Fortalecimento das Ações de Planejamento e Controles SETRABES Evento Apoiado Unidade AT 5,00 => Gestão Solidária SETRABES Evento Apoiado Unidade AT 60,00 => Implementação do Sistema Único da Assistência Social FEAS Evento Apoiado Unidade AT 15,00 => Promoção da Igualdade e Enfrentamento da Violência contra a Mulher SETRABES Campanhas Realizada Unidade AT 4,00
 
@@ -863,7 +851,7 @@ Resultados Responsabilidade Atuarial (R$) • ruw...us cApil dUC). (/-1) VV. ..7
 
 Reserva de Contingência 86.389.984,41 Reserva para ajustes do plano - \* Totalizam a Reserva de Benefícios a Conceder Os valores da Responsabilidade Atuarial consideram as contribuições futuras dos servidores.
 
-ASSEMBLEIA LEGISLATIVA DO ESTAM: DE RORAIMA "Amazónia: Património dos Brasileir (15
+ASSEMBLEIA LEGISLATIVA DO ESTAM: DE RORAIMA "Amazónia: Património dos Brasileir (15 ASSEMBLEIA
 
 Custo Mensal (em% da Folha Remuneratória dos Servidores em Atividade)
 
@@ -895,7 +883,7 @@ RESULTADOS OBTIDOS: PLANO FINANCEIRO
 
 A Folha de Remuneração dos Servidores em Atividade e de R$ 28.884.833,52. Custo Mensal (em% da Folha Remuneratória dos Servidores em Atividade)
 
-„,, . f ■• ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros” I1
+„,, . f ■• ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros” I1 ASSEMBLEIA LEGISLATIVA
 
 Beneficio Custo (% da Folha) Auxílio Doença \*\* 0,11% Salario Maternidade \* 0,07%
 
@@ -935,9 +923,7 @@ A análise dos quadros de projeções atuariais revela que, a partir de 2037, o 
 
 Praça do Centro Cívico, 202 - Centro - Fone (95) 3623-1395 - Telefax: (95) 3623-3623 CEP: 69.300 -000 - Boa Vista - Roraima - Brasil - ALE-RR na Internet: www.al.rr.gov.br
 
-ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA "Amazônia : Patrimônio dos Brasileiros
-
-D1 ROROJP4A
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA "Amazônia : Patrimônio dos Brasileiros ASSEMBLEIA LEGISLATIVA D1 ROROJP4A
 
 Receita\* Projetadas para o Fiel do Ano Dwi oxisPro341441:ss para o Fim do Ano Resultado Saldo Financeiro Ano Ative4•Inwtwo. Amidos e Dtvidaa • Previdenedirla• Providenclario do Exercicio (4) 43.4ta Normal Taxa Adm. Inaukciincia Total (al Inativos AuxIlio4 Total )bj c.a - b d • c • ano anterior 968 817,59 0,00 43 1ég: :',50 69 21 571 691.5, 986 817,59 32.540.509.16 20 639.841,52 1.457 953.192,49 2,017 42 211 533.09 902 727,3' 000 40 298 516,46 47 002 055.51 902 727,31 7,904.782,82 7.608.266,33 1.450 345.127,17 2.018 39 393 789,18 2.019 38.786.346,19 888.479.7 0,00 39.674 825.90 54 971 884.76 888 479,71 55.860 384.47' -16.185.538,57 1.434 159.58660 2.020 37 955.947,42 869 002.68 0.00 38.624.950,09 66 602 653.15 869 002,68 67.471055,83 -28.646 705,74 1.405.512.8E2,80 2,021 36 076.095.10 843 674 70 0.00 37.719.769.80 79.050.446.59 543.674,70 79.894.121,30 -42.174.351,49 1.363.338.531.37 2.022 35 032.8'8,44 800 440 56 0.03 35.833.269,02 96 536.738,63 800.440,58 97.337.179,21 -61.503.920,Te1 1.301 834.61 1 ,18 2.023 33:679.338,52 768 894.66 0,00 34448.033.79 110 241 634 08 768 694,66 111 010.328.72 36.562 795 44 1.225 272.315 75 2.024 32.406.200,20 738 833 15 0,00 33.145.033,36 124 204 113.88 833,15 124 942.948,83 -91.797 913,47 738 1.133 474,402127 2.025 30 845.954,52 702 307 90 0.02 31.551.262.42 139 822.059.82 702.307,93 140.524.387,72 -108.973 105,30- 1.024 501.296.97 2.026 29 159 858 93 662 924 64 000 29.832.783 27 156 738.604,99 662.p24.64 157.401.529.63 -127.568.746,361\_ 896.932.550,61 2.027 27 167.667,79 1315 963,19 000 27 7831330 97 176 021 441.31 615 3,19 176637 404 50 -148.853 773,5?" ' "" 748 078 777,09 2.028 25.247,167,77 570.917,79 0.00 25 816.086 56 194 178 947,49 570 17 79 194 747.865 28 .1613.929 7792 579 149 997,37 2.029 21.563.472,69 454.516,59 0,00 22647.98926\_ 223949.933,54 484 15,59 224434.450.1;,-202.388480,84 376782.536,53 2 030 18.590.864,79 414.792,55 0,00 19.035.597.36- 247 004.124,68 414 792.55 247 418,917.43-228,413.320,08 148.349.216,44 2 031 18 559 608,04 367 150,76 99 039 272.09 115 966.030 9F 253 948 096,57 367 150.76 264 915.247 33 -148.349 218,44 0,00 2.032 14 446 1'9,86 3 7 825.73 206 826 241,55 201 590,907,1 2B1 273 361,42 317 825 73 281 590,987 15 0,00 0,00 2.033 2 047 934.81 251.329,29 289.500 062 413 301809.328,36 301 547,997 09 261 329,29 301 839.325.38 0,C4 0,00 2.034 8.347459,74 174.534,52 321.566 115 19 330 190.109,4E 330 015.574,03 174 834.52 330190.190,45 0,00 D,00 2 035 5.752 045,26 113.658,98 342 aso 739,61 348 525.443,85 348 411 784,67 113 658.99 348 525 443 e5„.\_ 0,00 0,00 2 036 2.592 272,40 39.546,39 366 305 036,138 369 015 855,48 368.977 30966 394546 39 369 016 8554.IM- 0,03 000̀ 2 037 1.087.912,97 3.792,49 377.830.507,45 378 902,511,91 375 696 720 43 3 792 49 378 902 512,91 0.00 000 .039 906 221,16 0,00 367.200.690,19 388 108.020,35 388.135.920,35 0.00 388 106 920.3, 0,00 0,00 2 039 906 221116 0,00 365.434 571,96 386 340.793,12 3E35.340793,12 0.00 386.340.793 12 0,02 0,00 -2 040 906 221,16 0,00 393.522 283,74 384 429.504,90 354.428.504,90 0.00 354.428 504.90 0.00 0,00 2 041 036 221,16 0,00 381.452 798,77 382 359,019,93 382 359 019,93 0.00 382 359 019 93 0.00 0,00 2 042 905 221.16 0,00 379.214.817.37 380 121.038.53 380 121.038,53 0.00 380.121 038,53 0.00 0,00 943 935. 221 16 0,00 376.796.427,73 377 702.648,59 377.702.648,89 0,00 377.702 648,8 0.00 0,00 2 044 870 557 22 0,00 274.218,724,21 375 0139 281,43 375 089 281,43 0.00 375.089 281. 0,00 0,00 2.045 870 557 22 0,00 371 395.215,49 377 268 777,71 372 366 772,71 1 0,00 372.256 772.71 0.00 0,00 2.046 870 557.22 0.00 366.353.810.57 369 224 373,79 309 2'24 373,79 0,00 389 224 373.7 0.00 0,00 2.047 870 557 22 0,00 368 082.380,40 365.952.937,62 365 952.937,62 0,00 365.952 937,621 0.30 0,00 2 048 870 557 72 0,00 361 570.764,20 3E2.441 321,42 362.441 321,42 0.00 362.441 321,42 0.00 0.00 2.049 8241394.26 0.00 357 552.319,98 355 677 014,24 3513 677 014,24 0.00 355.577 014,24 0.00 0.00 2.050 824 694.26 0.03 3‘.3 617.057,40 354641 751,86 354 641 751,86 0.00 354 641 751,651 0.00 0 00 2.061 789.020,32 0,00 349.523.447.50 350.312.477,82 360 302477,82 0,00 350,312 477,82' 0,00 0.00 2.052 764 98557 0,00 344 697.678,06 345.662 363,93 345.662.363.93 0,00 345.662.363.932 0,50 0.00 758 240.73 000 339 906 564.76 340 666 805.49 340 666 805,49 0.00 340 666 805 49' 0 DO 000 2.053 2.054 758.240,73 0.00 334 554.701,84 335.312.942,57 336 312 942,57 0.00 335 312 942.57 0,nn 0,00
 
@@ -951,7 +937,7 @@ longo do tempo. Sobre as projeções atuariais para o período de 75 anos, consi
 
 Praça do Centro Cívico, 202 - Centro - Fone (95) 3623- l395 - Telefax: (95) 3623-3623 CEP: 69.300-000 - Boa Vista - Roraima - Brasil - ALE-RR na internet: www.al.rr.gov.br
 
-ASSEMBLEIA LEGISLATIVA DO ESTALX) DE RORAIMA "Amazónia: Património dos Brasileiros'
+ASSEMBLEIA LEGISLATIVA DO ESTALX) DE RORAIMA "Amazónia: Património dos Brasileiros' ASSEMBLEIA LEGISLATIVA
 
 Recoltaa Proletadiepara o Fim do Ano Dos asasIsr ata da o Fim Ano das oltado Saldo Financeiro Mo ator» e (moem", Auxílive e Olvidas • rord nalirlaa PrevIdenclárlo do Exercido (dl Base Normal Taxa Adm Ma ulic iancla Total tal Inativo\* A IN\*\*t L Total b) a•b antorinr 2.055 702 087 21 0,00 328 555 851 30 321 587.728 61 329 587 728 51 008 329 05 .2851 o 2.058 702,067 21 0,00 322 /63 562. 49 323 463 7r 2 455 529 70 0 00 405.029,70 0.00 r, 20 2.057 702.067,21 3 00 316. 14. .23 316 915 303 44 31. 91., 03.44 O .0 318.916.303,44 0,00 .. ',IL, 2.058 702.0367,21 O OC 309 209.745,03 309 911 812,24 309. • 11,.1 . 4 o\*o 309.911.812,24 O 001, ü DO 2.059 656 848.14 0.00 301 779.971,41 302.436 618,55 302 435.819,55 0 \*0 02 405.819,55 0, e B 0,00 2.060 546.566 52 0.00 293 830 990,82 294.477 559. 294.477 559,34 294 477.55934 0 00 0,00 2 061 575.841,59 0.00 285.436.225 84 266,011.867.33 288.011.867,33 Noo 286.011.867.33 0 0+ 0,00 2 062 558.278,70 0,0D 276.460 558,30 277 018.887 06 277.018.867 06 0^00 277 018.867.06 --., O o■ 0,00 2 063 533 726.70 0.00 256.954 498,03 287 488.222.73 267.488 222,73 000 2e7 468 72270 0,00 O CO 2.064 473 345 60 0,00 256 968 447,45 257 431.793,05 257 431 793,05 0,1 o 257 431 793,05 0.00 000 2.065 437 681 66 0,00 246.432.056.90 246 869.735,56 246.059.738,56 000 246.889.738,56 000 0,00 2.066 402.520.04 0,00 235.412.919.43 235 815 439,47 235 815439.47 000 235.815.439.474 0.30 0.00 2 067 395.233.93 0,00 223.691.595.80 224.256 829,73 224 286.829.73 O 00 224.286.829.73 0,00 0.00 2.068 306.543,12 0,00 212 006.578.54 212.315 121,68 212 315.121.66 O r0 212315,121,68 0,00 0,00 2.089 270,879,18 0,00 199794,2,26,55 200.065105,73 200055.106,73 0 200.055.105,73 0,00 0,00 2.070 221,775 08 0,00 187.391.787.69 187 613 582,75 187 813.582.75 187.613.582 0,00 0.00 2 071 17 .44 1 000 174. . .a.,\* 17 1 49 37 17 4 7 0 175.041.049,37 0,00 0,00 2 072 147 898 45 0.00 182 278 3 10 426 250.10 182 426.256,10 5 r 162 428 256,10 0,00 0 00 2 073 112 232,51 0.00 149.734 844,52 149 547.077.03 149,847 077,03 r,0.5\* 14' 7 077 03 0,00 0,00 2.074 112 232,51 0,00 137,268882,73 137 380.896.24 137380 895,24 O oo 137.380895.24 0,00 OAC 7 075 112 2-22.51 0 00 124,991 430 28 125 103 882 79 125,101 tiú 19 0,00 125.103862 79 000 0,00 2.076 76.568.57 0.00 113,012.272, 3 113 068 840 80 113, ,840, O • 113,688 940 O e ‘5 0,00 2.077 21 253 29 1/11 101 395 413 87 101.400,84716 191 405647 16 0x0 101,405047,15 0. ++ \_O0!3 2.076 21,23329 0,00 90 102 732 75 90.1 3. = 9 r 123 996 07 .30 0 90,123 905 07 000 O 00 2.079 21.233,25 0,00 79.283.200.80 79.304.433 69 79.304,433.89 0 00 '79. • .4 0.00 0.03 2 080 21.233,29 0 00 65.986,942.10 09 008 175,39 59 008.1 5.39 O 69.008 175.39. 0.00 0 00 2 051 21.233 29 000 59 270 133,37 59.291 306,08 59 291.38866 0'. o 59.291.386,68 0,00 0 03 2.082 21 233,29 000 50 184 550,36 50.205.783,65 50 208 753,65 0 •o 50 205 783,85 0,00` 0.00 2063 21 233,29 0.00 41.777 103 52 41.798,336,81 41.798 336,61 0 0. 41 798.338 81 0,0W 0.00 2 084 21.233,29 0,00 34.089.342,43 34 110.575.72 34.110 , .72 0 '+r 34.110.575.72 0,00 \_ 0,00 2 085 21.233.29 O 00 27.156 903,37 27 178 130,06 27.178 196 68 0 o 27..178 138.66 0,00 000 2.086 21 233 29 0,00 21 008.854,35 21.030.087,64 21 030.087 64 21.0 e 087,64 0,00 0,00 2.087 21.233.29 3,00 15 666 859 08 15.688.092,35 15.888 092,35 0 .. 15.888092.35 Oe 0,00 2.088 21.233,29 0,00 11.144019.55 1 i 165.252,84 11.165.252,84 O 0, 11,1 .252,84 QCO 0,00 2.069 21.23329 0.00 7 443.137.26 7 464 370,55 7.464.370,55 0 e t 7.464 370,55 OCO 0,00 2.090 21.233,29 0,00 4 553.5018 81 4.575 122,10 e 575.122,10 0 '113 4 575 122.10 0.03 0,00 2.091 21 233,29 C,00 2 447 90'. -1 2.46.142,02 2 469 147 02 0 tt 2 469 142,02 0 on 0 63
 
@@ -959,7 +945,7 @@ A análise dos quadros de projeções atuariais revela que, a partir de 2030, o 
 
 Praça do Centro Cívico, 202 - Centro - Fone (95) 3623-1395 - Telefax: (95) 3623-3623 CEP: 69.300-000 - Boa Vista - Roraima - Brasil - ALE-RR na internet: www.al.rr.gov.br
 
-ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA 'Amazônia: Patrimônio dos Brasileiros
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA 'Amazônia: Patrimônio dos Brasileiros ASSEMBLEIA LEGISLATIVA
 
 FLUXO FINANCEIRO DE RECEITAS E DESPESAS (GERAÇÃO ATUAL + GERAÇÃO FUTURA) PLANO PREVIDENCIÁRIO MILITARES
 
@@ -969,7 +955,7 @@ Y Receitas Proptadas para o Flm do Ano Despesas Pra; emas para 9 çlni do Ano Re
 
 Praça do Centro Cívico, 202 - Centro - Fone (95) 3623-1395 - Telefax: (95) 3623-3623 CEP: 69.300-000 - Boa Vista - Roraima - Brasil - ALE-RR na internet: www.al.rr.gov.br
 
-ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros f)
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros f) ASSEMBLEIA LEGISLATIVA
 
 Receitas ProJemd s para o Fim do Ano Nanes:is Prole das gni o Fim do Anu Resultado Saldo Financeiro Ano Servidor Patronal Amortlzacto do Previdens ia riat Prevnianciária do Exerciclo Idl Base Normal Normal Deficit + Outras Juros letal IaS Inativos Auallios Tocai (b) l =,(1•b o.C• ano Mann' / O60 '',..4 8!!'1. M n .:.: 9.00 23.458A99.34 26 553 146,34 119.933.56690 0,00 119933 568 90 611"0 417.1A 444.221.142J7 i? Cr31 04 5J 20 ii :',:, O Í t 25307645,19 26,612 4951 117,480.826 81 0,00 117,460.62561 ,01 548 130 62 352.375.012,15 , 04 .65000 a ,i[ 0.00 192a2,99 27M43 114.815,14313 000 114.1115.143 15 .87 804,71014+ 264,570,302,01 :i32 2 rh3 04.85000 0 00 000 28.387 786,11 28 492,4 )11 111,995,598,40 0.00 111.996-M4-.63 503.16C1 fi 111.067.111 73 2.054, 104.650 OD 0.00 0,00 20.958 690 43 30,063,46,4T 101991124,00 \_ O 00 108.1111.924.0078 928 553.56 102.138 758` 2 065 104 850.DD 0,00 0,00 31 624.444 27 31.729.004.27 106 792.658.35 0 DO 105 792 85135 .74 083 564.08 28.075194,08 2.066 104.88000 0,00 0,00 33 390 119,00 13.494,769,90 102 391.526.19 0.00 102.391.528,19 .68.896 757,20 -40.821.563,11 0,00 0,00 35.261.927,61 35.366.577,61 98790.713,15 0,03 95 760.713 15 -63,424135,53 .104,245.898,64 2.067 104650,00. 2.068 104.650,00 0.00 0.00 37 246.232 6 37.350.882,88 94 906 707,60 000 94.995.707,60 .57644.824,92 .161,890.523,56 2.069 104 650,00 0,00 0,00 19 349.776.57 39.454.426,57 91.008 823,83 0,00 91 00882353 -5',.534.397,05 .213,444.920.62 2.070 104 650.00 0,00 000 41.579.715.25 41.684365,25 66.834191,09 0,00 66 834.191,09 -45.149.825,84 -258.594.74645 2.071 104.650.00 0,00 0.00 43.943.636,97 44.048286,97 82.480.689,32 0,00 82 480 689,32 18 432.402,35 -297.027,148.80 2.072 104 65000 0 20 0.00 48.449.586,44 46 554.238,44 78.005.781.8e 0,90 78.005 781,66 3' 451.545,42 -328 478,694,22 104.650.00 0.00 0.00 49.106 650,08 49 210 730 96 73.435.935,37 0.00 73 435 935.37 24.225.205 29 -352.703.899,51 2 073 2 074 104.660 DO 0,00 G,00 51.922 142,58 52.026.792.56 68.797.936.25 0.9D 68 797.936,25' 18 771 143 69 -369.475.043,20 2 075 104.650.00 0,00 0.00 54 907 355,25 55.012,000.25 64.119.888.61 0,00 64.119.13 61 -9.107.686.36 -378.582 729 56 2 0713 104.650.00 000 0,00 58 071.856,19 58.178.506.19 59.429.795.61 0.00 59429.795,61 .1.253 259,42 -379.836.018,98 077 104.650,00 0,00 0,00 81426.423,97 61,531,073,87 54.757.422.20 3,00 54.757.422.20 6.773 651,77 -373.062.367.21 104.650,00 D,00 0.00 64 982,452,05 65.087102,08 50132.468,36 0,00 50.132.468.36 14,954 833,71 .356.107.73349 2.078 2.079 104.660,00 000 0,00 66 752,020,21 88.836 67021 45.584.308,22 0,00 45.554.308,22 23272.361,99 .334.835.371.50 2080 1O4 65000 0,00 0.00 72.747,942,96 72.852.602,98 41.142498,71 000 41.142.498,71 31.710.094,27 -303.125.217.23 .262 879,422,41 2.581 92 262,17 0,00 0,0D 76.900 855.82 77 063.117,79 36,837 262,97 M O 00 38.537.262,97 40.245.854.82 2.082 55 500.61 0.01 0,00 81,487 738,89 81 573.239,51 32.697 718.09 0,00 32.697.716,09 48 875.521.41 214 003.901,00 2 083 79.188 77 0,01 0,00 88.253 853,71 86.333.042.44 28, 750.185.08 0.00 28 710 165,08 57 582.877 36 -156.421.023.64 0,01 0,00 91,305.30824 91.371611.01 26.018.88190 0.00 25 018 1613,90 66.359.742 11 -90.06t 281,52 2 084 73.242 25 2.065 65.824 55 0.01 0 00 96.661.268 47 96.727.093,33 21 520.494 64 0,00 21 526,49464 75.200,591139 .14160 682,83 2 088 65.824.55 0,01 0,00 102.330,643,66 102,395.66/52 18 293 198 54 0,00 18 293,198.54 84.103.489,98 09,242 787,15 66 824,85 0,01 0,00 108 340.762.91 108,408.607,77 15.336.054,45 0,00 15.336.054 45 93.070 550,31 162.313 340 47 2.067 2 088 65.824 85 0,01 0,00 114 711.502.90114,777.327,76 12.669.397.64 0,00 11669,397.64 102.107.930,12 264.421.270,59 2.089 65.82465 0.01 0,00 121 464.642.65 121.530 467,51 10.304 117,79 0,00 10.304,117.79 111.226.349,72 375.847 620.30 65.624,85 0.01 0.00 128.823.149.52 128,688 974,38 8.248 500,78 0,00 8.248.500.78 120.440.473,60 496.088.093.91 2.090 2091 e5 824,85\_ 0.01 3 50, 136 211 349,80 130 777 174.66 6.507.549,78 0,00 6.507 519,78 129.769.624,67 625.857.718 78
 
@@ -1043,9 +1029,7 @@ ICMS Outras isenções co ncedidas através de convênios Todo Estado — contri
 
 z o o rn
 
-ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Amazônia: Patrimônio dos Brasileiros
-
-ULGISL ATIVA
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Amazônia: Patrimônio dos Brasileiros ASSEMBLEIA ULGISL ATIVA
 
 LEI N° 1.280 DE 7 DE AGOSTO DE 2018.
 
@@ -1053,7 +1037,7 @@ ANEXO VII RISCOS FISCAIS (Art. 4°, § 3°, da Lei Complementar n° 101, de 2000
 
 A Lei de Responsabilidade Fiscal estabeleceu que a Lei de Diretrizes orçamentárias deverá conter o Anexo de Riscos Fiscais, onde serão avaliados os riscos capazes de afetar as contas públicas, informando as providências a serem tomadas, caso se concretizem. 1. DA RECEITA E DESPESA Os Riscos Orçamentários se constituem dos desvios entre as projeções das receitas e despesas durante a elaboração do orçamento e os seus valores efetivamente realizados durante a execução orçamentária, assim como as variáveis e coeficientes que se relacionam diretamente aos valores estimados. Os desvios podem ocorrer em razão de alterações no cenário econômico e índices observados de inflaão, e ainda, em função de modificações constitucionais e legais que introduzam novas obrigações para o Estado. A projeção de Receita do Estado de Roraima para o período de 20I 8-2021 tem como base a estimativa de receita da Secretaria do Tesouro Nacional - STN, estimativa de receita do Tesouro Estadual e a Lei Orçamentária Anual de 2018, adotando como parâmetros de atualização a inflação prevista, aferida pelo índice Nacional de Preços ao Consumidor Amplo (IPCA) e a variação do crescimento real do PIB. Essas variáveis macroeconômicas segundo o Governo F Especificação 2018 2019 2020 2021 IPCA 4,50% 4,25% 4,00% 4,00% Crescimento real PIB (%) 0,00 3,00 2,40 2,30 Fonte: CGEES / SEPLAN / RR; PLDO Feder 12019 Desta forma, atendendo às projeções acima, as Receitas Primárias do stado para o exercício de 2019, devem atingir o valor de R$ 3,796 bilhões e as Despesas R$ 3,783 bilhões. O R sultado Primário Estimado, proveniente da diferença entre a Receita Primária menos a Despesa, atingirá o montant de R$ 13,250 milhões. Destaque-se que somada às Receitas do Tesouro e Administração Dir ta de R$ 4,515 bilhões, projeta-se uma Receita Previdenciária-IPER de aproximadamente R$ 295 milhões. Estão deduzidos os valores para Formação do FUNDEB de R$ 634 milhões, bem como as Deduções das Transferências Constitucionais aos Municípios de R$ 278 milhões, totalizando a Receita Projetada para 2019, o montante de aproximadamente R$ 3,897bilhões. Considerando as projeções do Governo Federal para a recuperação da economia para o triênio 2019-2021, observamos uma perspectiva de melhora na arrecadação de receitas para `-financiar o orçamento do Estado no ano de 2019. Diante do exposto, visualizamos um cenário favorável na economia brasileira em 2018, com a retomada do crescimento. Considerando que no último exercício a atividade econômica aos poucos está se recompondo, com projeções de mercado estimando uma redução na inflação com trajetória de queda significativa no IPCA (ficando em torno de 2,95%) e uma estimativa de crescimento real do PIB (2,89%) em 2018, com uma previsão de taxa de juros de 6,25% ao final do ano. Deve-se ressaltar que o Estado de Roraima depende fundamentalmente dos recursos de Transferências da União (em torno de 67,04% do Total Geral das Receitas), sendo o Fundo de Participação do Estado - FPE a Fonte de Recursos mais importante, com aproximadamente 55% das receitas disponíveis. Entretanto, verificamos que a arrecadação do FPE realizada em relação ao previsto de 2017 teve um superávit de (0.60%). FPE - BRUTO A rrecadaçã Previsão de Previsão Variação Previsão Variação FONTE o Arrecadação % 2017 % LOA 2019 2017 2018 FPE (valor em R$ milhões) 2.048 2.060 60% 2.246 2.224 (0,98) Fonte: BALANÇO GERAL 2017/Anexo X -2017 SEPLAN/Previsão - 2018 Para o exercício de 2018, temos observado uma tendência de déficit na arrecadação prevista em relação à previsão inicial, conforme demonstrado. O Estado de Roraima, como ferramenta de política econômica da atual gestão, vem buscando o equilíbrio fiscal, adotando as seguintes medidas:
 
-ASSEMBLEIA LEGISLATIVA DO ESTADO E RORAIMA "Amazônia: Patrimônio dos Brasileiros
+ASSEMBLEIA LEGISLATIVA DO ESTADO E RORAIMA "Amazônia: Patrimônio dos Brasileiros ASSEMBLEIA LEGISLATIVA
 
 I. Restrição do Gasto Público para sanar compromissos financeiros da Dívida Fundada e Flutuante; II. Aumento das receitas próprias através de melhorias nos mecanismos de inteligência fiscal, eficiência e qualidade da tributação, atração de investimentos privados, objetivando aumento da base tributária; II. Contingenciamento de recursos e normatização da execução o4amentária. Paralelamente a essas ações, o Estado, em parceria com o Governo Federal via Secretaria do Tesouro Nacional do Ministério da Fazenda, vem implementando o Programa de Reestruturação e Ajuste Fiscal com revisão de metas fiscais, visando assegurar o equilíbrio das contas e eficiência na gestão pública com o propósito de garantir melhores níveis de Investimentos. Desta forma, o Governo Estadual prioriza a otimização na aplicação dos recursos em programas e serviços públicos essenciais prestados à sociedade. 2. DOS RISCOS 2.1. DÍVIDA Os riscos da Dívida Pública Estadual são decorrentes de variações da taxas de juros e de câmbio, afetando o volume de recursos necessários ao pagamento do serviço e do estoque d Dívida, podendo gerar ou não despesa primária. Os riscos da Dívida são especialmente relevantes porque afez a relação entre Dívida e PIB, que é considerada o indicador mais importante de solvência do setor público. O esforço para atingir o equilíbrio financeiro é influenciado pela onjuntura econômica nacional e pelas próprias características da economia local. A Dívida estadual tem influência fundamental na realização das desp sas correntes e de capital, no sentido de que os recursos devem ser canalizados para suprir os débitos anteriores e atuais. Por outro lado, o controle deve ser rigoroso, de forma que o Estado adote uma visão de vanguarda, em relação à evolução das Dívidas, buscando resultados primários futuros maiores que aqueles inicialmente estimados, de forma a manter a trajetória da razão Dívida/ PIB em nível desejado. Nos últimos anos, o estoque da Dívida tem se elevado significativamente, comprometendo assim a capacidade de investimentos do Estado, como podemos observar no quadro abaixo.
 
@@ -1063,13 +1047,13 @@ PERÍODO 2009 2010 2011 2012 2013 2014 2015 2016 2017 2018 Saldo ao Final do 753
 
 2.2. RECEITA As receitas do Estado, projetadas com base nas estimativas da STN do Tesouro Estadual e a composição inflacionária para os anos de 2019 - 2021, poderão sofrer impactos d mudanças de acordo com o cenário econômico nacional e, assim, ocorrer frustração ou excesso de arrecad ção. No caso de frustração, as metas deverão ser reavaliadas e o Estado adotará as medidas necessárias em te os de aumento de outras receitas e/ou diminuição de despesas, de forma a alcançar o superávit primário est belecido, garantindo desta forma sua sustentação fiscal e financeira em bases permanentes. A renúncia de receitas é outro fator que afeta as receitas do tesouro, visto que o Estado deixa de arrecadar devido à concessão de algum beneficio fiscal a certos setores e empresas, todavia, espera-se que o beneficio social em termos de geração de emprego e renda compense a parcela de receita que não se arrecada. O Estado busca uma política de expansão da arrecadação própria por incremento do esforço de arrecadação e do crescimento econômico. Com vistas a essa expansão, pretendendo implementar no período de2018 a 2020 as seguintes ações: a. Melhorar a capacitação do aparelho fiscal, visando agregar maior conhecimento técnico-operacional, objetivando dar mais agilidade e qualidade aos trabalhos fiscais na busca da maior eficiência e eficácia das fiscalizações desenvolvidas. Aumentar a participação de servidores fazendários nos encontros realizados pelos Fiscos Estaduais (CONFAZ, ENCAT, Grupos de Trabalho), visando uma atualização técnico-profissional e das demandas tributárias a nível nacional;
 
-ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros' ♦ r
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros' ♦ r ASSEMBLEIA LEGISLATIVA
 
 b. Desenvolver relatórios gerenciais que proporcionem com maior rapidez, eficiência e eficácia a identificação de indícios de irregularidades praticadas pelos contribuintes, visando o indicativo de fiscalização. Em especial o relatório da "malha fiscal", que, além de diversas informações, permitirá a utilização de índices de desempenho a fim de diagnosticar os contribuintes abaixo da média de cada setor de atividade econômica; c. Viabilizar os instrumentos necessários à utilização das informações provenientes dos cartões de crédito/débito, para subsidiar as atividades de fiscalização, NF-e, da NFC-e e do SPED Fiscal; d. Intensificar a fiscalização de estabelecimentos através do monitoramento das operações realizadas pelos contribuintes, por setor econômico, com base nas informações extraídas o banco de dados existentes na SEFAZ em confronto com as informações levantadas junto aos contribuintes, visando o incremento da arrecadação tributária espontânea, bem como a repressão à sonegação fiscal; e. Intensificar a cobrança de débitos fiscais seja declarado pelo contr buinte ou lançado de oficio, mediante a expedição de aviso de débito, as omissões de apresentação da Guia d Informação Mensal do ICMS - GIM, devidas pelos contribuintes obrigados a apresentação; f. Reestruturação dos postos fiscais, em especial o Posto Fiscal do Jun iá, realizando melhorias nas instalações e equipamento existentes, visando proporcionar melhores condições ao desenvolvimento das atividades de fiscalização realizadas naqueles órgãos de fiscalização; g. Modernização e melhorias no serviço de atendimento via site da S FAZ para os contribuintes e contadores, e ferramentas de trabalho via intranet para os servidores fazendários; h. Revisão e alteração da legislação tributária, visando sua atualizaç o e exclusão de lacunas existentes, por exemplo, das infrações referentes a documentos eletrônicos antes não exis entes, em andamento; i. Em elaboração projeto de alteração de margem de valor agreg o de produtos sujeitos à substituição tributária, com previsão de aumento de arrecadação para essa modalidade e tributação; j. Com a edição de emenda à Constituição Federal n° 87/2015 have á rateio e de forma gradual, do ICMS diferencial de alíquotas para não contribuintes, entre o Estado remetente e o Estado consumidor. Atualmente todo imposto fica para o Estado do remetente. A partir de 2017, 60% do ICM diferencial de alíquotas será devido ao Estado do destinatário, em 2018 de 80% e a partir de 2019, será d 100%. Haverá incremento direto na arrecadação do Estado. Fonte: Departamento da Receita — SEFAZ/RR Em suma, as metas fiscais podem ser afetadas por vários fatores no momento evidenciam-se as mais coerentes. As metas fixadas confirmam o comprometimento do Governo Estadual com a responsabilidade fiscal, contribuindo para a estabilidade e transparência das contas públicas, com o objetivo de assegurar um atendimento adequado das demandas da população, propiciando a criação das condições necessárias para o crescimento sustentado com inclusão social.
 
 CEP: 69.300-000 — Boa Vista — Roraima — Brasil — ALE-RR na Internet: www.al.rr.gov.br
 
-ASSEMBLEIA LEGISLATIVA DO ESTADO DE R01~ ''Amazônia: Patrimônio dos Brasileiros—
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE R01~ ''Amazônia: Patrimônio dos Brasileiros— ASSEMBLEIA LEGISLATIVA
 
 LEI N° 1.280 DE 7 DE AGOSTO DE 2018.
 
@@ -1095,7 +1079,7 @@ Dívida Financeira / Receita Líquida Real Prevista Realizada não ultrapassar 1
 
 CEP: 69.300-000 — Boa Vista — Roraima — Brasil — ALE-RR na internet: www.al.mgov.br
 
-ASSEMBLEIA LEGISLATIVA DO ESTADO DE R()RALMA "Amazônia: Património dos Brasileiros-
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE R()RALMA "Amazônia: Património dos Brasileiros- ASSEMBLEIA LEGISLATIVA
 
 b) Meta 2 — Resultado Primário
 
@@ -1131,7 +1115,7 @@ Prevista Realizada 853 944 Fonte: Balanços Gerais
 
 CEP: 69.300-000 — Boa Vista — Roraima — Brasil — ALE-RR na internet: www.al.rr,gov.br
 
-ASSEMBLEIA LEGISLATIVA 1)0 ESTADODE RORAIMA Oir) ".-kmazônia: Patrimônio dos Brasileiros'
+ASSEMBLEIA LEGISLATIVA 1)0 ESTADODE RORAIMA Oir) ".-kmazônia: Patrimônio dos Brasileiros' ASSEMBLEIA LEGISLATIVA
 
 Portanto, esse resultado no tocante ao ICMS deveu-se ao melhor planejamento e controle dentro do Departamento de Receita/SEFAZ, : epecificamente nas Divisões de Fiscalização e Mercadoria em Trânsito.
 
@@ -1161,9 +1145,7 @@ Considerando que a obrigatoriedade legal de produzir informações de custo no s
 
 • Limitar as outras despesas correntes aos percentuais da RLR 37,80%, em 2017, conforme o Anexo I.
 
-ASSEMBLEIA LEGISLATIVA DO ESTAIX) DE RORAIMA "Amazónia: Património dos Brasileiros'
-
-RORAIMA
+ASSEMBLEIA LEGISLATIVA DO ESTAIX) DE RORAIMA "Amazónia: Património dos Brasileiros' ASSEMBLEIA LEGISLATIVA RORAIMA
 
 O Estado não teria cumprido o compromisso. O percentual realizado foi de 51,12%.
 
@@ -1191,7 +1173,7 @@ O Estado cumpriu o compromisso.
 
 Meta a ser cumprida, com a apresentação deste Relatório.
 
-ASSEMBLEIA LEGISLATIVA DO ESTADO E R(.)RAIMA "Amazônia: Património dos Brasileiros
+ASSEMBLEIA LEGISLATIVA DO ESTADO E R(.)RAIMA "Amazônia: Património dos Brasileiros ASSEMBLEIA LEGISLATIVA
 
 • Divulgar, inclusive em meios eletrônicos de acesso público, os dados e informações relativos ao Programa de Reestruturação e Ajuste Fiscal do Estado, consoante o que dispõe o § 1° do art. 1° da Lei Complementar n° 101, de 4 de maio de 2000;
 
@@ -1225,7 +1207,7 @@ Conforme o quadro acima, a Meta 6 foi atingida, com a redução dos gastos com i
 
 Praça do Centro Cívico, 202 — Centro - Fone (95) 3623-13951- Telefax: (95) 3623-3623 CEP: 69.300-000 — Boa Vista — Roraima — Brasil — ALE-RR n internet: www.al.rr.gov.br
 
-ASSEMBLEIA LEGISLATIVA DO ESTADO I)E R(.)RATIVL4 "Amazónia: Patrimônio dos Brasileiros
+ASSEMBLEIA LEGISLATIVA DO ESTADO I)E R(.)RATIVL4 "Amazónia: Patrimônio dos Brasileiros ASSEMBLEIA LEGISLATIVA
 
 Considerando o acima exposto, o Governo d Estado de Roraima requer valer-se da regra contida no inciso IV do Parágrafo Único do Art. 26 da Medida Provisória n° 2.192- 70, de 24 de agosto de 2001, a avaliação que conclua pelo descumprimento das metas e compromissos poderá ser revista pelo Ministro de Estado da Fazenda, para todos os efeitos, à vista de justificativa fundamentada pelo Estado.
 

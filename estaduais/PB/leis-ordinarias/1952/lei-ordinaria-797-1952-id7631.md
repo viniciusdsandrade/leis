@@ -5,7 +5,7 @@ tipo: "Lei Ordinária"
 numero: "797"
 data: 1952-10-10
 ementa: "AMPLIA O QUADRO DE DESPACHANTES ESTADUAIS."
-versao_texto: "original (arquivo anexado ao SAPL)"
+versao_texto: "original (arquivo anexado ao SAPL); o ato recortado do arquivo, que traz também outros atos"
 publicacao: "DIARIO OFICIAL"
 fonte: "https://sapl.al.pb.leg.br/norma/7631"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/1952/7631/7631_texto_integral.pdf"
@@ -15,32 +15,24 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-- 118 - (Publicada no "Diário Oficial" de 12.10.52). " " " "!
+LEI Nº 797, de 10 de outubro de 1952.
 
-LEI Nº 796 de 10 de outubro de 1952 Autoriza a abertura do crédito especial de Cr$ 60.000,00 para fins que es pecifica.
+Amplia o Quadro de Despachantes
 
-O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Begislativo decreta e eu
+Estaduais.
 
-Artigo único - Fica o Executivo autorizado a a - brir o crédito especial de 0$ 60.000,00 (sessenta mil cruzeiros) , destinado ao pagamento das despesas de hospedagem oficial de personalidades de relêvo e comissoes representativas de entidades coleti vas, que visitaram a Paraíba, no corrente exercício. Palácio do Govérno do Estado da Paraíba, em Joao Pessoa, 10 de outubro de 1952; 64º da Proclamaçao da República . JOSE AMERICO
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-(Publicada no "Diário Oficial" de 12.10.52). .......
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte lei:
 
-LEI Nº 797 de 10 de outubro de 1952 Amplia o Quadro de Despachantes Estaduais.
+**Art. 1º** - O Quadro de Despachantes Estaduais, or1
 
-O GOVERNADOR DO ESTADO DA PARAIBA:
+ado pela Lei N° 326, de 12 de janeiro de 1949, passa a compor - se de vinte e dois (22) despachantes, na Capital e de treze (13), em Campina Grande, podendo cada um deles requerer a nomeação de dois (2) ajudantes.
 
-- 119 - Faço saber que o Poder Legislativo decreta e eu
+**Art. 2º** - Revogam-se as disposições em contrário.
 
-**Art. 1º** - O Quadro de Despachantes Estaduais, cri ado pela Lei N° 326, de 12 de janeiro de 1949, passa a compor - se de vinte e dois (22) despachantes, na Capital e de treze (13), em Campina Grande, podendo cada um deles requerer a nomeaçao de dois (2) ajudantes.
+Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 10 de outubro de 1952; 64º da Proclamação da República.
 
-**Art. 22** - Revogam-se as disposições em contrário. Palacio do Govêrno do Estado da Paraíba, em João Pessoa, 10 de outubro de 1952; 648 da Proclamação da República. JOSÉ AMÉRICO
+JOSÉ AMÉRICO João Jurema
 
 (Publicada no " Diário Oficial" de 12.10.52).
-
-LEI Nº 798, de 13 de outubro de 1952. Aumenta a pensão de D. Silvi- na Rodrigues Sobreira.
-
-O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
-
-**Art. 1º** - Fica elevada, para G$ 700,00 (setecentos cruzeiros), a pensão mensal concedida a D. Silvina Rodrigues - Sobreira.
-
-Art. 2% - Para atender as despesas decorrentes da presente Lei, o Poder Executivo abrirá o crédito especial necessário.

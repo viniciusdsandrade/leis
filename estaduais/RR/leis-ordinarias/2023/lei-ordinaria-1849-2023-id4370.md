@@ -791,9 +791,7 @@ Data-base dos Cálculos: 31/12/2021 Data-base dos Dados: 31/12/2021
 
 Exacttus Consultoria Atuarial Novembro/2022.
 
-IPER
-
-Novembro/2022.
+IPER Relatório Avaliação Atuarial Anual Novembro/2022.
 
 ÍNDICE
 
@@ -829,9 +827,7 @@ ANEXO II – PREVISÃO ORÇAMENTÁRIA ..........................................
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 i
 
-IPER
-
-Novembro/2022.
+IPER Relatório Avaliação Atuarial Anual Novembro/2022.
 
 1 Sumário Executivo
 
@@ -855,9 +851,7 @@ A alíquota de contribuição mensal dos segurados ativos, inativos e pensionist
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 2
 
-IPER
-
-Novembro/2022.
+IPER Relatório Avaliação Atuarial Anual Novembro/2022.
 
 1. até R$ 5.000,00 (cinco mil reais), 11% (onze por cento);
 
@@ -875,9 +869,7 @@ Novembro/2022.
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 3
 
-IPER
-
-Novembro/2022.
+IPER Relatório Avaliação Atuarial Anual Novembro/2022.
 
 Principais resultados:
 
@@ -893,9 +885,7 @@ O valor presente dos aportes do Ente é de R$ 803.915.069,40 para Benefícios a 
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 4
 
-IPER
-
-Novembro/2022.
+IPER Relatório Avaliação Atuarial Anual Novembro/2022.
 
 O valor presente dos aportes do Ente é de R$ 1.127.987.746,28 para Benefícios a Conceder e o valor presente dos aportes dos servidores é de R$ 1.108.198.487,58 para Benefícios a Conceder, resultando em superávit atuarial de R$ 7.493.886,78.
 
@@ -909,9 +899,7 @@ São Paulo, 30 de novembro de 2022.
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 5
 
-IPER
-
-Novembro/2022.
+IPER Relatório Avaliação Atuarial Anual Novembro/2022.
 
 2 Introdução e Objetivo
 
@@ -927,9 +915,7 @@ Uma das ferramentas utilizadas no gerenciamento desses Planos de Benefícios é 
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 6
 
-IPER
-
-Novembro/2022.
+IPER Relatório Avaliação Atuarial Anual Novembro/2022.
 
 O objetivo desta Avaliação é averiguar se o cenário ao qual está inserida a população do Plano de Benefícios está atendendo às necessidades estimadas quando da sua manutenção e relatar a situação técnico-atuarial do Regime Próprio de Previdência Social dos Servidores do Estado de Roraima, legalmente designado pela sigla IPER, cuja gestão única é de responsabilidade Instituto de Previdência do Estado de Roraima - IPER. Através da experiência verificada, ano a ano, e das consequentes constatações tomar-se- ão as devidas providências para acertar quaisquer desvios de percurso ocorridos neste Plano.
 
@@ -941,9 +927,7 @@ A presente avaliação atuarial está posicionada com data base de 31 de dezembr
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 7
 
-IPER
-
-Novembro/2022.
+IPER Relatório Avaliação Atuarial Anual Novembro/2022.
 
 3 Base de Dados
 
@@ -975,9 +959,7 @@ Fundo Previdenciário:
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 8
 
-IPER
-
-Novembro/2022.
+IPER Relatório Avaliação Atuarial Anual Novembro/2022.
 
 Dados Cadastrais
 
@@ -987,9 +969,7 @@ A data-base dos dados para a Avaliação Atuarial de 2022 está posicionada em 3
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 9
 
-IPER
-
-Novembro/2022.
+IPER Relatório Avaliação Atuarial Anual Novembro/2022.
 
 4 Plano de Benefícios
 
@@ -1013,9 +993,7 @@ Este estudo considerou a Emenda Constitucional n.º 103/2019, a Emenda Constituc
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 10
 
-IPER
-
-Novembro/2022.
+IPER Relatório Avaliação Atuarial Anual Novembro/2022.
 
 5 Plano de Custeio
 
@@ -1043,17 +1021,13 @@ A contribuição dos ativos, inativos e pensionistas seguem com alíquotas progr
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 11
 
-IPER
-
-Novembro/2022.
+IPER Relatório Avaliação Atuarial Anual Novembro/2022.
 
 Considerando os efeitos da Portaria Nº 19.451/2020 a taxa de administração foi calculada dentro de plano de custeio, desta forma já compondo o plano de custeio único e adequando o mesmo ao que prevê a Portaria.
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 12
 
-IPER
-
-Novembro/2022.
+IPER Relatório Avaliação Atuarial Anual Novembro/2022.
 
 6 Premissas, Hipóteses Atuariais e Financeiras
 
@@ -1073,9 +1047,7 @@ Hipóteses Valores Taxa de Juros Real (a.a.) 5,00% Taxa Real de Crescimento do S
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 13
 
-IPER
-
-Novembro/2022.
+IPER Relatório Avaliação Atuarial Anual Novembro/2022.
 
 - Considerações sobre Hipóteses Financeiras:
 
@@ -1101,9 +1073,7 @@ O Fator (taxa) de Determinação do Valor Real do Longo do Tempo dos Salários n
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 14
 
-IPER
-
-Novembro/2022.
+IPER Relatório Avaliação Atuarial Anual Novembro/2022.
 
 Fator de Determinação do Valor Real ao Longo do Tempo dos Benefícios (aa)
 
@@ -1115,9 +1085,7 @@ Hipóteses Valores Novos Entrados Não Utilizada Tábua de Mortalidade de Válid
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 15
 
-IPER
-
-Novembro/2022.
+IPER Relatório Avaliação Atuarial Anual Novembro/2022.
 
 - Considerações sobre Hipóteses Biométricas:
 
@@ -1145,9 +1113,7 @@ A Tábua utilizada (Álvaro Vindas) está adequada à legislação.
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 16
 
-IPER
-
-Novembro/2022.
+IPER Relatório Avaliação Atuarial Anual Novembro/2022.
 
 Tábua de Morbidez
 
@@ -1163,9 +1129,7 @@ Conforme Base de Dados Informada
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 17
 
-IPER
-
-Novembro/2022.
+IPER Relatório Avaliação Atuarial Anual Novembro/2022.
 
 7.1.3 Regime Financeiro:
 
@@ -1185,9 +1149,7 @@ Salientamos que o déficit apresentado no Fundo Financeiro será totalmente cobe
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 18
 
-IPER
-
-Novembro/2022.
+IPER Relatório Avaliação Atuarial Anual Novembro/2022.
 
 7.2 Fundo Previdenciário:
 
@@ -1209,9 +1171,7 @@ Essa taxa impacta nos resultados do Valor Atual dos Salários Futuros e Valor At
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 19
 
-IPER
-
-Novembro/2022.
+IPER Relatório Avaliação Atuarial Anual Novembro/2022.
 
 Projeção de Crescimento Real do Salário por Produtividade (a.a) = 0,00%
 
@@ -1231,9 +1191,7 @@ O Fator (taxa) de Determinação do Valor Real ao Longo do Tempo dos Benefícios
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 20
 
-IPER
-
-Novembro/2022.
+IPER Relatório Avaliação Atuarial Anual Novembro/2022.
 
 7.2.2 Hipóteses Biométricas
 
@@ -1253,9 +1211,7 @@ Para a presente Avaliação Atuarial, a IBGE 2020 é a que está sendo utilizada
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 21
 
-IPER
-
-Novembro/2022.
+IPER Relatório Avaliação Atuarial Anual Novembro/2022.
 
 Tábua de Mortalidade de Inválido
 
@@ -1279,9 +1235,7 @@ Conforme Base de Dados Informada
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 22
 
-IPER
-
-Novembro/2022.
+IPER Relatório Avaliação Atuarial Anual Novembro/2022.
 
 7.2.3 Regime Financeiro:
 
@@ -1299,9 +1253,7 @@ Regime Financeiro: Critério de financiamento do plano de benefícios.
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 23
 
-IPER
-
-Novembro/2022.
+IPER Relatório Avaliação Atuarial Anual Novembro/2022.
 
 • Regime Financeiro de Repartição Simples: Regime que objetiva que o custeio anual seja suficiente para garantir o pagamento dos benefícios, ocorridos no ano, e avaliados sob esse regime.
 
@@ -1315,9 +1267,7 @@ Despesas Administrativas: A taxa de administração calculada nesta avaliação 
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 24
 
-IPER
-
-Novembro/2022.
+IPER Relatório Avaliação Atuarial Anual Novembro/2022.
 
 7 Compensação Previdenciária (COMPREV)
 
@@ -1339,9 +1289,7 @@ Este custo, quando requerido junto ao Regime ao qual o servidor estava vinculado
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 25
 
-IPER
-
-Novembro/2022.
+IPER Relatório Avaliação Atuarial Anual Novembro/2022.
 
 8 Balanço Atuarial
 
@@ -1369,9 +1317,7 @@ O déficit atuarial calculado no valor de R$ 3.703.288.947,45 será equacionado 
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 26
 
-IPER
-
-Novembro/2022.
+IPER Relatório Avaliação Atuarial Anual Novembro/2022.
 
 Fundo Previdenciário
 
@@ -1397,9 +1343,7 @@ CÓDIGO TÍTULO VALORES R$
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 27
 
-IPER
-
-Novembro/2022.
+IPER Relatório Avaliação Atuarial Anual Novembro/2022.
 
 9 Análise de Sensibilidade
 
@@ -1427,9 +1371,7 @@ CÓDIGO TÍTULO VALORES
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 28
 
-IPER
-
-Novembro/2022.
+IPER Relatório Avaliação Atuarial Anual Novembro/2022.
 
 10 Previsão Orçamentária
 
@@ -1453,9 +1395,7 @@ Os principais parâmetros e hipóteses, adotados para esse estudo, foram definid
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 29
 
-IPER
-
-Novembro/2022.
+IPER Relatório Avaliação Atuarial Anual Novembro/2022.
 
 Para definição dos custos com Administração, considerou-se que o valor arrecadado será gasto com o pagamento das despesas em cada exercício, o Fluxo Financeiro reflete a entrada e saída de valores, apenas para demonstração.
 
@@ -1469,9 +1409,7 @@ Os resultados aqui apresentados somente se verificarão e serão válidos se efe
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 30
 
-IPER
-
-Novembro/2022.
+IPER Relatório Avaliação Atuarial Anual Novembro/2022.
 
 11 Considerações Finais
 
@@ -1491,9 +1429,7 @@ O plano de custeio mostrou-se adequado nesta Avaliação Atuarial.
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 31
 
-IPER
-
-Novembro/2022.
+IPER Relatório Avaliação Atuarial Anual Novembro/2022.
 
 12 Limitações
 
@@ -1501,17 +1437,13 @@ Este relatório foi preparado para uso exclusivo do IPER, seus respectivos dirig
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 32
 
-IPER
-
-Novembro/2022.
+IPER Relatório Avaliação Atuarial Anual Novembro/2022.
 
 ## Anexos
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 33
 
-IPER
-
-Novembro/2022.
+IPER Relatório Avaliação Atuarial Anual Novembro/2022.
 
 ANEXO I – PARECER ATUARIAL DRAA 2022
 
@@ -1535,9 +1467,7 @@ Massa DRAA 2020 DRAA 2021 Var. % DRAA 2022 Var. % ATIVOS 8.829 7.899 -10,53% 8.1
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 34
 
-IPER
-
-Novembro/2022.
+IPER Relatório Avaliação Atuarial Anual Novembro/2022.
 
 Efetuamos testes de consistências e, consoantes com informações do IPER os dados foram considerados os mínimos suficientes para fins de cálculo atuarial, inclusive comparado com os dados do DRAA de anos imediatamente anteriores.
 
@@ -1563,9 +1493,7 @@ DRAA 2022 = R$ 1.424.226.856,82 DRAA 2021 = R$ 949.154.184,16 DRAA 2020 = R$ 493
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 35
 
-IPER
-
-Novembro/2022.
+IPER Relatório Avaliação Atuarial Anual Novembro/2022.
 
 ALÍQUOTAS DE CUSTEIO O plano de custeio ora calculado das aposentadorias e pensões dos servidores estaduais, prevê uma contribuição constante das remunerações dos ativos, tendo o Estado participação de 14,30% da contribuição e os ativos, inativos e pensionistas contribuindo com alíquotas progressivas conforme Lei Complementar n.º 301 de 23 de julho de 2021.
 
@@ -1585,9 +1513,7 @@ Com base nos fatos apresentados, concluímos que o Fundo Financeiro do Estado de
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 36
 
-IPER
-
-Novembro/2022.
+IPER Relatório Avaliação Atuarial Anual Novembro/2022.
 
 FUNDO PREVIDENCIÁRIO
 
@@ -1611,9 +1537,7 @@ O plano apresentou superávit de R$ 7.493.886,78.
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 37
 
-IPER
-
-Novembro/2022.
+IPER Relatório Avaliação Atuarial Anual Novembro/2022.
 
 Principais hipóteses e premissas da Avaliação Atuarial Os cálculos foram efetuados com base na Tábua Biométrica IBGE-2020, de acordo com a legislação vigente.
 
@@ -1627,9 +1551,7 @@ São Paulo, 30 de novembro de 2022.
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 38
 
-IPER
-
-Novembro/2022.
+IPER Relatório Avaliação Atuarial Anual Novembro/2022.
 
 ANEXO II – PREVISÃO ORÇAMENTÁRIA
 
@@ -1641,9 +1563,7 @@ Fundo Previdenciário
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 39
 
-IPER
-
-Novembro/2022.
+IPER Relatório Avaliação Atuarial Anual Novembro/2022.
 
 Fundo Financeiro ESTADO DE RORAIMA / RR RELATÓRIO RESUMIDO DA EXECUÇÃO ORÇAMENTÁRIA
 
@@ -1657,9 +1577,7 @@ PERÍODO DE REFERÊNCIA: 2022 A 2097 R$ 1,00 RECEITAS DESPESAS RESULTADO SALDO F
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 40
 
-IPER
-
-Novembro/2022.
+IPER Relatório Avaliação Atuarial Anual Novembro/2022.
 
 ESTADO DE RORAIMA / RR RELATÓRIO RESUMIDO DA EXECUÇÃO ORÇAMENTÁRIA
 
@@ -1671,9 +1589,7 @@ ORÇAMENTO DA SEGURIDADE SOCIAL
 
 PERÍODO DE REFERÊNCIA: 2022 A 2097 R$ 1,00 RECEITAS DESPESAS RESULTADO SALDO FINANCEIRO DO EXERCÍCIO PREVIDENCIÁRIAS PREVIDENCIÁRIAS PREVIDENCIÁRIO EXERCÍCIO (e) = ("e" (a) (b) (c = a - b) exercício anterior + c) 2056 - 1.548.616.306,72 (1.548.616.306,72) - 2057 - 1.550.721.606,78 (1.550.721.606,78) - 2058 - 1.551.826.984,82 (1.551.826.984,82) - 2059 - 1.551.847.965,97 (1.551.847.965,97) - 2060 - 1.550.700.649,86 (1.550.700.649,86) - 2061 - 1.548.307.560,22 (1.548.307.560,22) - 2062 - 1.544.579.809,37 (1.544.579.809,37) - 2063 - 1.539.404.266,15 (1.539.404.266,15) - 2064 - 1.532.657.095,32 (1.532.657.095,32) - 2065 - 1.524.217.778,40 (1.524.217.778,40) - 2066 - 1.513.982.848,65 (1.513.982.848,65) - 2067 - 1.501.848.149,85 (1.501.848.149,85) - 2068 - 1.487.686.688,42 (1.487.686.688,42) - 2069 - 1.471.358.124,92 (1.471.358.124,92) - 2070 - 1.452.725.980,02 (1.452.725.980,02) - 2071 - 1.431.732.000,30 (1.431.732.000,30) - 2072 - 1.408.295.488,99 (1.408.295.488,99) - 2073 - 1.382.336.387,19 (1.382.336.387,19) - 2074 - 1.353.774.018,55 (1.353.774.018,55) - 2075 - 1.322.539.933,96 (1.322.539.933,96) - 2076 - 1.288.664.731,41 (1.288.664.731,41) - 2077 - 1.252.534.278,17 (1.252.534.278,17) - 2078 - 1.214.126.658,13 (1.214.126.658,13) - 2079 - 1.173.437.227,41 (1.173.437.227,41) - 2080 - 1.130.506.286,16 (1.130.506.286,16) - 2081 - 1.085.492.921,63 (1.085.492.921,63) - 2082 - 1.039.058.426,89 (1.039.058.426,89) - 2083 - 991.341.934,24 (991.341.934,24) - 2084 - 942.483.964,06 (942.483.964,06) - 2085 - 892.675.255,93 (892.675.255,93) - 2086 - 842.209.434,17 (842.209.434,17) - 2087 - 791.895.908,67 (791.895.908,67) - 2088 - 742.310.584,58 (742.310.584,58) - 2089 - 693.891.225,30 (693.891.225,30) - 2090 - 646.839.175,72 (646.839.175,72) - 2091 - 601.353.325,35 (601.353.325,35) - 2092 - 557.651.417,23 (557.651.417,23) - 2093 - 516.250.622,46 (516.250.622,46) - 2094 - 477.573.660,45 (477.573.660,45) - 2095 - 441.528.284,60 (441.528.284,60) - 2096 - 408.019.922,94 (408.019.922,94) - 2097 - 376.931.552,25 (376.931.552,25) - EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 41
 
-IPER
-
-Novembro/2022.
+IPER Relatório Avaliação Atuarial Anual Novembro/2022.
 
 Notas: 1) Projeção atuarial elaborada em 21/11/2022 e oficialmente enviada para a Secretaria de Previdência - SPREV 2) Este demonstrativo utiliza as seguintes hipóteses: 2.a. Hipóteses Financeiras: Hipóteses Valores Taxa de Juros Real (a.a.) 5,00% Taxa Real de Crescimento do Salário por Mérito (a.a.) 10,54% Projeção de Crescimento Real do Salário por Produtividade (a.a.) 0,00% Projeção de Crescimento Real dos Benefícios do Plano (a.a.) 0,00% Fator de Determinação do Valor Real ao Longo do Tempo dos Salários (a.a.) 100,00% Fator de Determinação do Valor Real ao Longo do Tempo dos Benefícios (a.a.) 100,00%
 
@@ -1685,9 +1601,7 @@ Hipóteses Valores Novos Entrados Não Utilizada Tábua de Mortalidade de Válid
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 42
 
-IPER
-
-Novembro/2022.
+IPER Relatório Avaliação Atuarial Anual Novembro/2022.
 
 Fundo Previdenciário ESTADO DE RORAIMA / RR RELATÓRIO RESUMIDO DA EXECUÇÃO ORÇAMENTÁRIA
 
@@ -1701,9 +1615,7 @@ PERÍODO DE REFERÊNCIA: 2022 A 2097 R$ 1,00 RECEITAS DESPESAS RESULTADO SALDO F
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 43
 
-IPER
-
-Novembro/2022.
+IPER Relatório Avaliação Atuarial Anual Novembro/2022.
 
 ESTADO DE RORAIMA / RR RELATÓRIO RESUMIDO DA EXECUÇÃO ORÇAMENTÁRIA
 
@@ -1717,9 +1629,7 @@ PERÍODO DE REFERÊNCIA: 2022 A 2097 R$ 1,00 RECEITAS DESPESAS RESULTADO SALDO F
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 44
 
-IPER
-
-Novembro/2022.
+IPER Relatório Avaliação Atuarial Anual Novembro/2022.
 
 Notas: 1) Projeção atuarial elaborada em 21/11/2022 e oficialmente enviada para a Secretaria de Previdência - SPREV
 
@@ -1773,9 +1683,7 @@ Data-base dos Cálculos: 31/12/2021 Data-base dos Dados: 31/12/2021
 
 Exacttus Consultoria Atuarial Maio/2022.
 
-RPPM
-
-Maio,2022.
+RPPM Relatório Avaliação Atuarial Anual Maio,2022.
 
 ÍNDICE
 
@@ -1807,9 +1715,7 @@ ANEXO II – PREVISÃO ORÇAMENTÁRIA ..........................................
 
 EXACTTUS Consultoria Atuarial Exatidão de Resultados i
 
-RPPM
-
-Maio, 2022.
+RPPM Relatório Avaliação Atuarial Anual Maio, 2022.
 
 1 Sumário Executivo
 
@@ -1827,9 +1733,7 @@ O custo total apurado do Plano de Benefícios é de 25,54%, calculado na data-ba
 
 EXACTTUS Consultoria Atuarial Exatidão de Resultados
 
-RPPM
-
-Maio, 2022.
+RPPM Relatório Avaliação Atuarial Anual Maio, 2022.
 
 Importante:
 
@@ -1843,9 +1747,7 @@ São Paulo, 06 de maio de 2022.
 
 EXACTTUS Consultoria Atuarial Exatidão de Resultados
 
-RPPM
-
-Maio, 2022.
+RPPM Relatório Avaliação Atuarial Anual Maio, 2022.
 
 2 Introdução e Objetivo
 
@@ -1863,9 +1765,7 @@ O objetivo desta Avaliação é averiguar se o cenário ao qual está inserida a
 
 EXACTTUS Consultoria Atuarial Exatidão de Resultados
 
-RPPM
-
-Maio, 2022.
+RPPM Relatório Avaliação Atuarial Anual Maio, 2022.
 
 Através da experiência verificada, ano a ano, e das consequentes constatações tomar-se-ão as devidas providências para acertar quaisquer desvios de percurso ocorridos neste Plano.
 
@@ -1879,9 +1779,7 @@ Não é objeto da Avaliação Atuarial a auditoria dos dados fornecidos pelo Ins
 
 EXACTTUS Consultoria Atuarial Exatidão de Resultados
 
-RPPM
-
-Maio, 2022.
+RPPM Relatório Avaliação Atuarial Anual Maio, 2022.
 
 3 Base de Dados
 
@@ -1901,9 +1799,7 @@ A data-base dos dados para a Avaliação Atuarial de 2022 está posicionada em 3
 
 EXACTTUS Consultoria Atuarial Exatidão de Resultados
 
-RPPM
-
-Maio, 2022.
+RPPM Relatório Avaliação Atuarial Anual Maio, 2022.
 
 4 Plano de Benefícios
 
@@ -1925,9 +1821,7 @@ b) Pensão por desaparecimento do militar;
 
 EXACTTUS Consultoria Atuarial Exatidão de Resultados
 
-RPPM
-
-Maio, 2022.
+RPPM Relatório Avaliação Atuarial Anual Maio, 2022.
 
 5 Plano de Custeio
 
@@ -1943,9 +1837,7 @@ Descontando-se as alíquotas dos Servidores Militares, atualmente de 9,50%, ter�
 
 EXACTTUS Consultoria Atuarial Exatidão de Resultados
 
-RPPM
-
-Maio, 2022.
+RPPM Relatório Avaliação Atuarial Anual Maio, 2022.
 
 6 Premissas, Hipóteses Atuariais e Financeiras
 
@@ -1969,9 +1861,7 @@ Taxa Real de Crescimento do Salário por Mérito (a.a) = 1,00%
 
 EXACTTUS Consultoria Atuarial Exatidão de Resultados
 
-RPPM
-
-Maio, 2022.
+RPPM Relatório Avaliação Atuarial Anual Maio, 2022.
 
 A Taxa Real de Crescimento do Salário por Mérito adotada foi de 1,00%; essa taxa impacta nos resultados do Valor Atual dos Salários Futuros e Valor Atual dos Benefícios Futuros, influenciando diretamente no Custo do Plano.
 
@@ -1985,9 +1875,7 @@ O Fator (taxa) de Determinação do Valor Real ao Longo do Tempo dos Benefícios
 
 EXACTTUS Consultoria Atuarial Exatidão de Resultados
 
-RPPM
-
-Maio, 2022.
+RPPM Relatório Avaliação Atuarial Anual Maio, 2022.
 
 6.2 Hipóteses Biométricas
 
@@ -2011,9 +1899,7 @@ Observa o parâmetro mínimo estabelecido no art. 21º da Portaria 464/2018 (IBG
 
 EXACTTUS Consultoria Atuarial Exatidão de Resultados
 
-RPPM
-
-Maio, 2022.
+RPPM Relatório Avaliação Atuarial Anual Maio, 2022.
 
 Tábua de Entrada em Invalidez
 
@@ -2035,9 +1921,7 @@ Esclarecemos que todos os cálculos são efetuados com base nos dados individuai
 
 EXACTTUS Consultoria Atuarial Exatidão de Resultados
 
-RPPM
-
-Maio, 2022.
+RPPM Relatório Avaliação Atuarial Anual Maio, 2022.
 
 6.3 Regime Financeiro:
 
@@ -2057,9 +1941,7 @@ Método de Financiamento: Metodologia adotada pelo atuário responsável pelo ac
 
 EXACTTUS Consultoria Atuarial Exatidão de Resultados
 
-RPPM
-
-Maio, 2022.
+RPPM Relatório Avaliação Atuarial Anual Maio, 2022.
 
 • Método de Crédito Unitário Projetado (PUC): Método de financiamento em que a reserva matemática é definida como o valor atual do benefício projetado até a data prevista de início de pagamento de benefício, multiplicado pela razão entre o tempo de serviço atingido na data da avaliação e o tempo de serviço que será alcançado na data da concessão do benefício.
 
@@ -2071,9 +1953,7 @@ Despesas Administrativas: 2,00% da folha de remuneração proventos e pensões d
 
 EXACTTUS Consultoria Atuarial Exatidão de Resultados
 
-RPPM
-
-Maio, 2022.
+RPPM Relatório Avaliação Atuarial Anual Maio, 2022.
 
 7 Balanço Atuarial
 
@@ -2101,9 +1981,7 @@ Os cálculos demonstram que o plano apresenta um déficit no montante de R$339.3
 
 EXACTTUS Consultoria Atuarial Exatidão de Resultados
 
-RPPM
-
-Maio, 2022.
+RPPM Relatório Avaliação Atuarial Anual Maio, 2022.
 
 8 Previsão Orçamentária
 
@@ -2127,9 +2005,7 @@ Os principais parâmetros e hipóteses, adotados para esse estudo, foram definid
 
 EXACTTUS Consultoria Atuarial Exatidão de Resultados
 
-RPPM
-
-Maio, 2022.
+RPPM Relatório Avaliação Atuarial Anual Maio, 2022.
 
 Para definição dos custos com Administração, considerou-se que o valor arrecadado será gasto com o pagamento das despesas em cada exercício, o Fluxo Financeiro reflete a entrada e saída de valores, apenas para demonstração.
 
@@ -2145,9 +2021,7 @@ Os resultados aqui apresentados somente se verificarão e serão válidos se efe
 
 EXACTTUS Consultoria Atuarial Exatidão de Resultados
 
-RPPM
-
-Maio, 2022.
+RPPM Relatório Avaliação Atuarial Anual Maio, 2022.
 
 9 Considerações Finais Rentabilidade do Plano
 
@@ -2171,25 +2045,19 @@ Recomendamos a manutenção da alíquota normal do Ente que é de 16,00%.
 
 EXACTTUS Consultoria Atuarial Exatidão de Resultados
 
-RPPM
-
-Maio, 2022.
+RPPM Relatório Avaliação Atuarial Anual Maio, 2022.
 
 10 Limitações Este relatório foi preparado para uso exclusivo do IPER - RPPM, seus respectivos dirigentes, conselheiros, demais gestores e órgãos fiscalizadores. Nenhum item deste relatório poderá ser compartilhado com qualquer outra parte sem a expressa aprovação, por escrito, da EXACTTUS.
 
 EXACTTUS Consultoria Atuarial Exatidão de Resultados
 
-RPPM
-
-Maio, 2022.
+RPPM Relatório Avaliação Atuarial Anual Maio, 2022.
 
 11 Anexos
 
 EXACTTUS Consultoria Atuarial Exatidão de Resultados
 
-RPPM
-
-Maio, 2022.
+RPPM Relatório Avaliação Atuarial Anual Maio, 2022.
 
 ANEXO I – PARECER ATUARIAL DRAA 2022
 
@@ -2213,9 +2081,7 @@ A base de dados utilizada na presente avaliação atuarial foi considerada satis
 
 EXACTTUS Consultoria Atuarial Exatidão de Resultados
 
-RPPM
-
-Maio, 2022.
+RPPM Relatório Avaliação Atuarial Anual Maio, 2022.
 
 Resultados da Avaliação Atuarial
 
@@ -2239,9 +2105,7 @@ Os cálculos demonstram que o plano apresenta um déficit no montante de R$339.3
 
 EXACTTUS Consultoria Atuarial Exatidão de Resultados
 
-RPPM
-
-Maio, 2022.
+RPPM Relatório Avaliação Atuarial Anual Maio, 2022.
 
 Considerações Finais
 
@@ -2253,9 +2117,7 @@ São Paulo, 06 de maio de 2022.
 
 EXACTTUS Consultoria Atuarial Exatidão de Resultados
 
-RPPM
-
-Maio, 2022.
+RPPM Relatório Avaliação Atuarial Anual Maio, 2022.
 
 ANEXO II – PREVISÃO ORÇAMENTÁRIA
 
@@ -2271,9 +2133,7 @@ PERÍODO DE REFERÊNCIA: 2022 A 2097 R$ 1,00 RECEITAS DESPESAS RESULTADO SALDO F
 
 EXACTTUS Consultoria Atuarial Exatidão de Resultados
 
-RPPM
-
-Maio, 2022.
+RPPM Relatório Avaliação Atuarial Anual Maio, 2022.
 
 ESTADO DE RORAIMA - RR RELATÓRIO RESUMIDO DA EXECUÇÃO ORÇAMENTÁRIA
 
@@ -2285,9 +2145,7 @@ ORÇAMENTO DA SEGURIDADE SOCIAL
 
 PERÍODO DE REFERÊNCIA: 2022 A 2097 R$ 1,00 RECEITAS DESPESAS RESULTADO SALDO FINANCEIRO DO EXERCÍCIO PREVIDENCIÁRIAS PREVIDENCIÁRIAS PREVIDENCIÁRIO EXERCÍCIO (d) = ("d" (a) (b) (c = a - b) exercício anterior + c) 2056 78.631.681,79 283.306.518,01 - 204.674.836,23 438.642.763,24 2057 79.376.747,43 284.514.802,72 - 205.138.055,28 259.823.273,75 2058 80.129.263,74 285.609.904,41 - 205.480.640,67 69.932.029,50 2059 80.889.305,21 286.581.630,74 - 205.692.325,53 - 2060 81.656.947,09 287.419.017,50 - 205.762.070,41 - 2061 82.432.265,39 288.109.881,98 - 205.677.616,59 - 2062 83.215.336,87 288.641.062,78 - 205.425.725,91 - 2063 84.006.239,07 288.999.123,27 - 204.992.884,20 - 2064 84.805.050,29 289.170.580,53 - 204.365.530,23 - 2065 85.611.849,62 289.141.621,18 - 203.529.771,56 - 2066 86.426.716,95 288.896.798,42 - 202.470.081,47 - 2067 87.249.732,95 288.418.963,84 - 201.169.230,90 - 2068 88.080.979,11 287.690.254,53 - 199.609.275,42 - 2069 88.920.537,73 286.692.586,46 - 197.772.048,73 - 2070 89.768.491,94 285.410.403,61 - 195.641.911,67 - 2071 90.624.925,69 283.825.197,85 - 193.200.272,16 - 2072 91.489.923,77 281.916.834,44 - 190.426.910,67 - 2073 92.363.571,84 279.664.013,84 - 187.300.442,00 - 2074 93.245.956,39 277.045.257,47 - 183.799.301,08 - 2075 94.137.164,78 274.041.708,61 - 179.904.543,83 - 2076 95.037.285,26 270.654.121,18 - 175.616.835,92 - 2077 95.946.406,94 266.862.526,08 - 170.916.119,14 - 2078 96.864.619,84 262.650.166,87 - 165.785.547,03 - 2079 97.792.014,87 258.005.680,35 - 160.213.665,48 - 2080 98.728.683,85 252.919.456,94 - 154.190.773,09 - 2081 99.674.719,52 247.385.913,20 - 147.711.193,68 - 2082 100.630.215,54 241.398.674,65 - 140.768.459,11 - 2083 101.595.266,53 234.957.896,23 - 133.362.629,71 - 2084 102.569.968,02 228.078.214,96 - 125.508.246,94 - 2085 103.554.416,53 220.801.263,87 - 117.246.847,34 - 2086 104.548.709,53 213.180.116,45 - 108.631.406,93 - 2087 105.552.945,45 205.239.249,11 - 99.686.303,66 - 2088 106.567.223,74 197.007.611,62 - 90.440.387,88 - 2089 107.591.644,80 188.519.783,46 - 80.928.138,65 - 2090 108.626.310,08 179.827.437,82 - 71.201.127,74 - 2091 109.671.322,01 171.014.843,91 - 61.343.521,90 - 2092 110.726.784,06 162.154.365,46 - 51.427.581,40 - 2093 111.792.800,73 153.304.137,29 - 41.511.336,56 - 2094 112.869.477,57 144.512.886,78 - 31.643.409,22 - 2095 113.956.921,17 135.826.946,91 - 21.870.025,74 - 2096 115.055.239,22 127.304.790,55 - 12.249.551,33 - 2097 116.164.540,44 119.051.384,73 - 2.886.844,29 - EXACTTUS Consultoria Atuarial Exatidão de Resultados
 
-RPPM
-
-Maio, 2022.
+RPPM Relatório Avaliação Atuarial Anual Maio, 2022.
 
 Notas: 1) Projeção atuarial elaborada em 05/05/2022
 

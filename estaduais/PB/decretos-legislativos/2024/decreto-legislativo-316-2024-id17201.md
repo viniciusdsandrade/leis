@@ -51,21 +51,13 @@ DEP. FRANCISCA MOTTA REPUBLICANOS E M E N D A N° T IPO DE EM ENDA DATA
 
 DESTINAÇÃO ATUAL
 
-Órgão: 33000 - Secretaria de Estado da Cultura Unidade Orçamentária: 33902 Fundo de Incentivo à Cultura Augusto dos Anjos Programa/Ação: 5009.4243 - Incentivo à Produção Artístico e Cultural
-
-Fincional: 13392
-
-Dotação Orçamentária - Valor para Inclusão: R$ 50.000,00 (cinquenta mil reais)
+Órgão: 33000 - Secretaria de Estado da Cultura Unidade Orçamentária: 33902 Fundo de Incentivo à Cultura Augusto dos Anjos Programa/Ação: 5009.4243 - Incentivo à Produção Artístico e Cultural Localização: 0287 Estadual Fincional: 13392 GND: 03 Mod. 50 Fte: 1.500 CO: 0000 Dotação Orçamentária - Valor para Inclusão: R$ 50.000,00 (cinquenta mil reais)
 
 [Meta Específica]: Transferir, mediante convênio ou instrumento congênere, para a ASSOCIAÇÃO DAS QUADRILHAS JUNINAS DE PATOS, entidade sem fins lucrativos, inscrita no CNPJ N° 24.234.155/0001-50, localizada na Rua 26 de Julho, n° 130, Centro de Patos/PB, os recursos acima citados, para desenvolvimento e promoção de atividades culturais no município de Patos.
 
 NOVA DESTINAÇÃO
 
-Órgão: Secretario de Estado do Desenvolvimento Humano
-
-Programa/Ação: 5008 2847 Implementação e Estruturação dos Serviços de Proteção Especial - Alta Complexidade Localização: 0287 - Estadual Funcional: 08 243
-
-Dotação Orçamentária - Valor para Inclusão: R$ 50.000,00 (cinquenta mil reais)
+Órgão: Secretario de Estado do Desenvolvimento Humano Unidade Orçamentária: 27.902 Fundo Estadual de Assistência Social Programa/Ação: 5008 2847 Implementação e Estruturação dos Serviços de Proteção Especial - Alta Complexidade Localização: 0287 - Estadual Funcional: 08 243 GND: 03 Mod. 50 Fte: 1.500 CO: 0000 Dotação Orçamentária - Valor para Inclusão: R$ 50.000,00 (cinquenta mil reais)
 
 [Meta Específica] Transferir, mediante convênio ou instrumento congênere, para a ASSOCIAÇÃO PATOENSE DE APOIO AO PORTADOR DE CÂNCER - APPC - entidade sem fins lucrativos, inscrita no CNPJ N° 18.044.219/0001-58, localizada na Rua Francisco Joca, S/N, São Sebastião, Patos — PB 58706-386, os recursos acima citados, para custeio/desenvolvimento de suas atividades em assistência social prestadas à população carente da região.
 
@@ -79,25 +71,13 @@ DEP. FRANCISCA MOTTA REPUBLICANOS E M E N D A N" T IPO DE EMENDA DATA
 
 DESTINAÇÀO ATUAL
 
-Órgão: 27.000 - Secretaria de Estado do Desenvolvimento Humano
-
-Programa/Ação: 5008 2847 Implementação e Estruturação dos Serviços de Proteção Especial - Alta Complexidade
-
-Fincional: 08243
-
-Dotação Orçamentária - Valor para Inclusão: R$ 70.000,00 (setenta mil reais)
+Órgão: 27.000 - Secretaria de Estado do Desenvolvimento Humano Unidade Orçamentária: 27.902 Fundo Estadual de Assistência Social Programa/Ação: 5008 2847 Implementação e Estruturação dos Serviços de Proteção Especial - Alta Complexidade Localização: 0287 Estadual Fincional: 08243 GND: 03 Mod. 50 Fte: 1.500 CO: 0000 Dotação Orçamentária - Valor para Inclusão: R$ 70.000,00 (setenta mil reais)
 
 [Meta Específica]: Transferir, mediante convênio ou instrumento congênere, os recursos acima discriminados, para a Associação de Pais e Amigos dos Autistas de Patos e Região - ASPAA, inscrita no CNPJ n° 31.697.759/0001-07, localizado na Rua Horácio Nóbrega, s/n, Belo Horizonte, CEP 58.704-000, para tins de custeio e apoio aos serviços sociais prestados por esta entidade beneficente.
 
 NOVA DESTINACÃO
 
-Órgão: 33000 - Secretaria de Estado da Cultura Unidade Orçamentária: Fundo de Incentivo à Cultura Augusto dos Anjos Programa/Ação: 5009 4243 Incentivo à Produção Artística e Cultural
-
-Funcional: 13 392
-
-M od. 90 Fte:1.500
-
-Dotação Orçamentária - Valor para Inclusão: R$ 70.000,00 (setenta mil reais)
+Órgão: 33000 - Secretaria de Estado da Cultura Unidade Orçamentária: Fundo de Incentivo à Cultura Augusto dos Anjos Programa/Ação: 5009 4243 Incentivo à Produção Artística e Cultural Localização: 0287 Estadual Funcional: 13 392 GND: 03 M od. 90 Fte:1.500 CO: 0000 Dotação Orçamentária - Valor para Inclusão: R$ 70.000,00 (setenta mil reais)
 
 [Meta Específica]: Reforçar o orçamento da Secretaria de Estado da Cultura (Secult), visando ao desenvolvimento e promoção de atividades culturais no município de Patos.
 
@@ -111,22 +91,12 @@ DEP. JANE PANTA PP E M E N D A N" T IPO DE EM ENDA DATA
 
 DESTINACÃO ATUAL
 
-Órgão: 27.000 - Secretaria de Estado do Desenvolvimento Humano
-
-Programa/Ação: 5008 2847 Implementação e Estruturação dos Serviços de Proteção Especial
-
-Fincional: 08 243 GND: (03-Out)
-
-Dotação Orçamentária - Valor para Inclusão: R$ 300.000,00 (trezentos mil reais)
+Órgão: 27.000 - Secretaria de Estado do Desenvolvimento Humano Unidade Orçamentária: 27.902 Fundo Estadual de Assistência Social Programa/Ação: 5008 2847 Implementação e Estruturação dos Serviços de Proteção Especial Localização: 0287 Estadual Fincional: 08 243 GND: (03-Out) Mod. 50 Fte: 1.500 CO: 0000 Dotação Orçamentária - Valor para Inclusão: R$ 300.000,00 (trezentos mil reais)
 
 [Meta Especítica|: Transferir, mediante convênio ou instrumento congênere, para o PROJETO AGHATA, entidade sem fins lucrativos, inscrita no CNPJ N° 08.101.673/0001-26, localizada na Rua Deputado Geraldo Mariz, 946 - Tambauzinho - João Pessoa - PB, 58.042-060, os recursos acima citados, para desenvolvimento de suas atividades fins.
 
 NOVA DESTINACÃO
 
-Órgão: 25.000 Secretaria Estadual de Saúde Unidade Orçamentária: 25.101 Secretaria Estadual de Saúde Programa/Ação: 5007 2950 Implementação da Estruturação Organizacional da Rede Estadual de Saúde Localização: 0287 - Estadual Funcional: 10 302
-
-Mod. 40
-
-CO: 1002 Dotação Orçamentária - Valor para Inclusão : R$ 300.000,00 (trezentos mil reais)
+Órgão: 25.000 Secretaria Estadual de Saúde Unidade Orçamentária: 25.101 Secretaria Estadual de Saúde Programa/Ação: 5007 2950 Implementação da Estruturação Organizacional da Rede Estadual de Saúde Localização: 0287 - Estadual Funcional: 10 302 GND: 03 Mod. 40 Fte: 1.500 CO: 1002 Dotação Orçamentária - Valor para Inclusão : R$ 300.000,00 (trezentos mil reais)
 
 [Meta Especítlca] Transferir para o município de Santa Rita - PB os recursos acima indicados para custeio em saúde especificamente para o Hospital Infantil Municipal Naelsinho Panta.

@@ -19,6 +19,8 @@ v-
 
 "Amazônia: Patrimônio dos Brasileiros"
 
+LEI N° 852 DE 14 DE JUNHO DE 2012.
+
 "Dispõe sobre a criação de Cargos em Comissão para atender o funcionamento da Estrutura Organizacional da Casa Militar".
 
 O GOVERNADOR DO ESTADO DE RORAIMA: . Faço saber que a Assembléia Legislativa aprovou e eu sanciono a seguinte Lei:
@@ -46,6 +48,8 @@ DATL/Casa Civil - datl.casacivii.rr@bol.com.br
 \^J.
 
 "Amazônia: Patrimônio dos Brasileiros'
+
+LEI N° 852 DE 14 DE JUNHO DE 2012.
 
 ANEXO I QUADRO DE CARGOS COMISSIONADOS E REMUNERAÇÃO
 

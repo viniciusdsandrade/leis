@@ -43,9 +43,7 @@ II - magistério público estadual - o conjunto de todos os ocupantes dos cargos
 
 a) professor I - o titular do cargo da Carreira do Magistério Público Estadual, com função de ' docência na educação infantil ou nas séries iniciais do ensino fundamental;
 
-b) professor II - o titular do cargo da Carreira do Magistério Público Estadual, com função de / docência nas séries finais do ensino fundamental e ensino médio; 1/ GAHNEIE DO GOVERNADOR t m Teb.:(095)623-1663/623-I979/623-I4I0-Fax:(095)623-2410
-
-Palácio Senador Hélio Campos - Praça doCentro Cívico - Centro - Boa Vaia - Roraima - Brasil - CEP 69301 -380 BE RORAIMA fltds i
+b) professor II - o titular do cargo da Carreira do Magistério Público Estadual, com função de / docência nas séries finais do ensino fundamental e ensino médio; 1/ GAHNEIE DO GOVERNADOR t m Teb.:(095)623-1663/623-I979/623-I4I0-Fax:(095)623-2410 GOVERNO Palácio Senador Hélio Campos - Praça doCentro Cívico - Centro - Boa Vaia - Roraima - Brasil - CEP 69301 -380 BE RORAIMA fltds i
 
 ##### SEÇÃO I Da Estrutura da Carreira
 
@@ -105,9 +103,7 @@ IX - a valorização do desempenho, da qualificação e do conhecimento;
 
 X - a garantia de condições para realização de trabalho pedagógico coletivo.
 
-tm
-
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima • Brasil - CEP 69.301 -380 Tds-: t095) 623-1663/ 623-1979/ 623-1410- Fax: (095) 623-2410 ne DADMUA fhds
+tm GOVERNO Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima • Brasil - CEP 69.301 -380 Tds-: t095) 623-1663/ 623-1979/ 623-1410- Fax: (095) 623-2410 ne DADMUA fhds
 
 e
 
@@ -141,9 +137,7 @@ II - nível II - formação em nível superior, em curso normal superior, em cur
 
 III - nível III - formação em nível de Pós-graduação, em cursos na área de educação, com duração mínima de trezentos e sessenta horas.
 
-GAHNETE DO GOVERNADOR tm
-
-PalácioSenador Hélio Campos - Praça do Centro Cívico • Centro - Boa Vista - Roraima - Brasil - CEP 69.301 -380 Tds-: <095) °23-1663/623-1979/ 623-1410 - Fax: (095)623-2410 fhds
+GAHNETE DO GOVERNADOR tm GOVERNO PalácioSenador Hélio Campos - Praça do Centro Cívico • Centro - Boa Vista - Roraima - Brasil - CEP 69.301 -380 Tds-: <095) °23-1663/623-1979/ 623-1410 - Fax: (095)623-2410 fhds
 
 § Io A mudança de nível é automática e vigorará no exercício seguinte aquele em que o interessado apresentar o comprovante da nova habilitação.
 
@@ -175,9 +169,7 @@ III - a avaliação de conhecimentos, valendo 30 pontos;
 
 IV - o tempo de serviço de efetivo exercício no cargo, valendo 10 pontos.
 
-m\*
-
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 Tcb-: í095) 623-1663/623-1979/623-1410- Fax (095)623-2410 DE RORAIMA (hds
+m\* GOVERNO Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 Tcb-: í095) 623-1663/623-1979/623-1410- Fax (095)623-2410 DE RORAIMA (hds
 
 ê
 
@@ -301,9 +293,7 @@ III- pelo exercício de docência com alunos portadores denecessidades educacion
 
 I - ajuda de custo;
 
-tm
-
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301 -380 Teb: (095)623-1663/623-1979/623-1410- Fax: (095)623-2410 DE RORAIMA A\*1\*
+tm GOVERNO Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301 -380 Teb: (095)623-1663/623-1979/623-1410- Fax: (095)623-2410 DE RORAIMA A\*1\*
 
 « •
 
@@ -341,9 +331,7 @@ in - tratar-se de adjunções decorrentes do processo de municipalização.
 
 **Art. 36.** É instituída a Comissão de Gestão do Plano de Carreira do Magistério Público Estadual em caráter permanente com a finalidade de orientar sua implantação, implementação, operacionalização, monitoramento e avaliação do Plano de Carreira.
 
-nu
-
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil• CEP 69.301-380 Teis':(09S)«3-1663/ 623-1979/623-1410- Fax:(095)623-2410 DE RORAIMA fllds
+nu GOVERNO Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil• CEP 69.301-380 Teis':(09S)«3-1663/ 623-1979/623-1410- Fax:(095)623-2410 DE RORAIMA fllds
 
 **Parágrafo único.** A Comissão de Gestão do Plano de Carreira do Magistério Público Estadual será presidida pelo Secretário de Estado da Educação e Cultura e integrada por representantes das Secretarias de Administração, da Fazenda, da Educação e do Conselho Estadual de Educação e, paritariamente, de entidade representativa do Magistério Público Estadual.
 
@@ -395,9 +383,7 @@ Magistério Público Estadual, constante do Anexo V, desta Lei, aí permanecendo
 
 **Art. 42.** A contratação, por tempo determinado, será realizada através de processo seletivo simplificado, coordenada pela Comissão de Gestão do Plano de Carreira, na forma da legislação vigente para atender às necessidades de substituição temporária do titular do cargo de professor em regência.
 
-n u Teb"í093)
-
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Visto - Roraima - Brasil - CEP 69.301-380 623-1663/ 623-1979/ 623-1410 - fax (095) 623-2410 nc daoaiua flids
+n u Teb"í093) GOVERNO Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Visto - Roraima - Brasil - CEP 69.301-380 623-1663/ 623-1979/ 623-1410 - fax (095) 623-2410 nc daoaiua flids
 
 Alt. 43. O valor dos vencimentos referentes às classes da Carreira do Magistério Público Estadual será obtido pela aplicação dos coeficientes seguintes sobre o valor do vencimento básico da Carreira:
 
@@ -475,9 +461,7 @@ Palácio Senador Hélio Campos - RR, Dezembro de 2001.
 
 NEUDO RIBE1 S Governador do Roraima
 
-MM
-
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro • Boa Vista - Roraima - Brasil - CEP 69.301-380 Tels.: (095)623-1663/623-1979/623-1410- Fax:(095)623-2410 riB D/tDAIMA fhds
+MM GOVERNO Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro • Boa Vista - Roraima - Brasil - CEP 69.301-380 Tels.: (095)623-1663/623-1979/623-1410- Fax:(095)623-2410 riB D/tDAIMA fhds
 
 LEI N° 321 de 31 de Dezembro de2001.
 
@@ -511,9 +495,7 @@ Formação em curso superior de graduação, de licenciatura plena com habilita�
 
 1.10. desincumbir-se das demais tarefas indispensáveis ao atendimento dos fins educacionais da escola e ao processo de ensino-aprendizagem.
 
-MM
-
-Palácio SenadorHélio Campos - Praça do CentroCívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 Teb.:(095)623-1663/623-1979/623-1410 - Fajc (095)623-2410 fhds
+MM GOVERNO Palácio SenadorHélio Campos - Praça do CentroCívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 Teb.:(095)623-1663/623-1979/623-1410 - Fajc (095)623-2410 fhds
 
 LEI N° 321 de 31 de Dezembro de 2001.
 
@@ -547,9 +529,7 @@ ATRIBUIÇÕES
 
 \.%. participar integralmente dos períodos dedicados ao planejamento, à avaliação e ao desenvolvimento profissional;
 
-GAHNETE DO GOVERNADOR MM
-
-Palácio SenadorHélio Campos - Praçado Centro Cívico - Centro - BoaVista • Roraima - Brasil • CEP 69.301-360 Teb"<095> 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 DE RORAIMA "^
+GAHNETE DO GOVERNADOR MM GOVERNO Palácio SenadorHélio Campos - Praçado Centro Cívico - Centro - BoaVista • Roraima - Brasil • CEP 69.301-360 Teb"<095> 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 DE RORAIMA "^
 
 1.9. colaborar com as atividades de articulação da escola com as famílias e a comunidade; Continuação do anexo II
 
@@ -581,9 +561,7 @@ Palácio SenadorHélio Campos - Praçado Centro Cívico - Centro - BoaVista • 
 
 2.12. acompanhar e supervisionar o funcionamento das escolas, zelando pelo cumprimento da legislação e normas educacionais e pelo padrão de qualidade de ensino.
 
-MM
-
-Palácio Senador Hélio Campos - Praça do Centro Cívico- Centro - Boa Vista - Roraima • Brasil - CEP 69.301-380 rás-: (°95> 623-1663/623-1979/623-1410 - Fax: (095)623-2410 DE RORAIMA A"1\*
+MM GOVERNO Palácio Senador Hélio Campos - Praça do Centro Cívico- Centro - Boa Vista - Roraima • Brasil - CEP 69.301-380 rás-: (°95> 623-1663/623-1979/623-1410 - Fax: (095)623-2410 DE RORAIMA A"1\*
 
 LEI N° 321 de 31 de Dezembro de 2001.
 
@@ -609,9 +587,7 @@ CONTRATO 25 h SALA DE AULA HORA ATIVIDADE
 
 Educação Infantil - 1"a 4a série 20h 5h
 
-MM
-
-Paládo Senador Hélio Campos - Praça do Centro Cívico- Centro • Boa Vista - Roraima - Brasil - CEP 69.301-380 Tels-: <095> 623-1663/623-1979/623-1410- Fax:(095) 623-2410 DE RORAIMA ^
+MM GOVERNO Paládo Senador Hélio Campos - Praça do Centro Cívico- Centro • Boa Vista - Roraima - Brasil - CEP 69.301-380 Tels-: <095> 623-1663/623-1979/623-1410- Fax:(095) 623-2410 DE RORAIMA ^
 
 -AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
 
@@ -641,9 +617,7 @@ CONTRATO 40h SALA DE AULA HORA ATIVIDADE
 
 5o a 8o série - Ensino Médio 25h 15h
 
-MM
-
-PalécíoSenador Hélio Campos - Praça do Centro Cívico- Centro - Boa Vista - Roraima - Brasil - CEP69.301 -380 Teb-:(095> 623-1663/ 623-1979/ 623-1410 - Fax: (095)623-2410 DE RORAIMA ^^
+MM GOVERNO PalécíoSenador Hélio Campos - Praça do Centro Cívico- Centro - Boa Vista - Roraima - Brasil - CEP69.301 -380 Teb-:(095> 623-1663/ 623-1979/ 623-1410 - Fax: (095)623-2410 DE RORAIMA ^^
 
 LEI N° 321 de 31 de Dezembro de 2001.
 
@@ -665,9 +639,7 @@ CONTRATO 40 h SALA DE AULA HORA ATIVIDADE
 
 5a a 8asérie 25h 15
 
-MM
-
-Paládo SenadorHélio Campos - Praça do CentroCívico - Centre - BoaVista - Roraima • Brasil - CEP69.301 -380 Teb-: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 DE RORAIMA «\*
+MM GOVERNO Paládo SenadorHélio Campos - Praça do CentroCívico - Centre - BoaVista - Roraima • Brasil - CEP69.301 -380 Teb-: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 DE RORAIMA «\*
 
 "AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS\*
 
@@ -695,9 +667,7 @@ PERCENTUAL ENTRE AS CLASSES PM-I e PLP-I
 
 Classe A-100% Classe B-70% Classe C - 60% Classe D-50% Classe E- 45% Classe F- 40%
 
-MM
-
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301 -380 Tcb': (°95> 623-1663/623-1979/ 623-1410 - Fax: (095)623-2410 DE RORAIMA íhds
+MM GOVERNO Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301 -380 Tcb': (°95> 623-1663/623-1979/ 623-1410 - Fax: (095)623-2410 DE RORAIMA íhds
 
 LEIN°321 de 31 de Dezembro de 2001.
 
@@ -721,9 +691,7 @@ PERCENTUAL ENTRE AS CLASSES PLP-II e PLP-ffl
 
 Classe A-100% Classe B - 70% Classe C - 60% Classe D - 50% Classe E- 45% Classe F- 40%
 
-MM
-
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301 -380 Teb-: í095) «23-1663/623-1979/623-1410- Fax (095)623-2410 DE RORAIMA md5
+MM GOVERNO Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301 -380 Teb-: í095) «23-1663/623-1979/623-1410- Fax (095)623-2410 DE RORAIMA md5
 
 •\*,•
 
@@ -739,9 +707,7 @@ Professor de Educação Infantil e de PLP-I 1.500 1.500 Ia a 4a série - Licenci
 
 TOTAL - 5.500 5.500
 
-MM
-
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 Teb- <095> «23-1663/623-1979/623-1410- Fax;(095)623-2410 DE RORAIMA ""^
+MM GOVERNO Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 Teb- <095> «23-1663/623-1979/623-1410- Fax;(095)623-2410 DE RORAIMA ""^
 
 &.
 
@@ -761,9 +727,7 @@ Professor de 5a a 8a e Ensino Médio - Pós-graduação, (lato sensu).
 
 TOTAL 3.500 3.500
 
-MM
-
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 Tek: t095) 623-1663/623-1979/623-1410 - Fax: (095) 623-2410 nc d a d x i u a fhds
+MM GOVERNO Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 Tek: t095) 623-1663/623-1979/623-1410 - Fax: (095) 623-2410 nc d a d x i u a fhds
 
 LEIN°321 de 31 de Dezembro de 2001.
 
@@ -787,6 +751,4 @@ Assistente de Alunos NIGM-411 014 014
 
 TOTAL - 1.229 1.229
 
-MM
-
-Paládo Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301 -380 Teb-: (095)623-1663/623-1979/623-1410- Fax:(095)623-2410 nc dAoiiiua fhds
+MM GOVERNO Paládo Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301 -380 Teb-: (095)623-1663/623-1979/623-1410- Fax:(095)623-2410 nc dAoiiiua fhds

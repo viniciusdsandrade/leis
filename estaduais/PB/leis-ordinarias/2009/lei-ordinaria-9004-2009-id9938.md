@@ -37,9 +37,9 @@ V - publicação de livros técnicos e manuais de autoria dos Procuradores do Es
 
 VII - aquisição de livros, periódicos, boletins de jurisprudência informatizada e tudo que se fizer necessário para modernização, atualização e manutenção da Biblioteca da Procuradoria Geral do Estado;
 
-VIII - pagamento de Honorários Advocatícios, clJsteado pelo Fundo de
+VIII - pagamento de Honorários Advocatícios, clJsteado pelo Fundo de que trata esta Lei Ordinária, devidos ao Procurador Geral e aos Procuradores do Estado, estes nas seguintes condições:
 
-VIl! - pagamento de Honorârios Advocaticios, custeado pelo Fundo de
+VIl! - pagamento de Honorârios Advocaticios, custeado pelo Fundo de que trata esta Lei Ordinária, devidos ao Procurador Geral e aos Procuradores do Estado, estes nas seguintes condições:
 
 a} ativos e em efetivo exercício no cargo a mais de 06 (seis) meses;
 

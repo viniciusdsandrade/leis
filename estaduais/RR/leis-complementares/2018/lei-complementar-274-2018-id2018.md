@@ -15,9 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-ASSEMBLEIA LEGISLATIVA DO ESTAI O DE RORAIMA 4frf) mazônia: Património dos Brasile ros ASSEMBLEIA
-
-De RORAIMA
+ASSEMBLEIA LEGISLATIVA DO ESTAI O DE RORAIMA 4frf) mazônia: Património dos Brasile ros ASSEMBLEIA LEGISLATIVA De RORAIMA
 
 LEI COMPLEMENTAR N° 274, DE 30 DE OUTUBRO DE 2018
 
@@ -55,7 +53,7 @@ II - microempreendedor individual (MEI) — iara efeito de aplicação de dispos
 
 CEP: 69.300-000 — Boa Vista — Roraima — Brasil — ALE-RR na internet: www.al.rr.gov.br
 
-ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA 9) "Amazônia: Patrimônio dos Brasile net- ASSEMBLEIA
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA 9) "Amazônia: Patrimônio dos Brasile net- ASSEMBLEIA LEGISLATIVA
 
 essa categoria, nos termos definidos no § 1° do art. 18-A dá Lei Complementar Federal n° 123, de 2006, e atender a todos os requisitos a ele relativos, previstos nos artigos 18-A, 18-B e 18-C da mesma Lei Complementar Federal.
 
@@ -83,7 +81,7 @@ II - a simplificação, a racionalização e a uniformização dos procedimentos
 
 CEP: 69.300-000 — Boa Vista — Roraima — Brasil — ALE-RR na internet: www.al.rr.gov.br
 
-A.1::•O DE RORAIMA ASSEMBLEIA LEGISLATIVA DO EST mazônia: Património dos Brasile' ros—
+A.1::•O DE RORAIMA ASSEMBLEIA LEGISLATIVA DO EST mazônia: Património dos Brasile' ros— ASSEMBLEIA LEGISLATIVA
 
 **§ 1°** O Poder Executivo estabelecerá os procedimentos para o licenciamento simplificado de empreendimentos de baixo impacto ambiental, definindo e divulgando a listagem das atividades autorizadas por meio da Sala do Empreendedor e de uma Central Virtual de Atendimento.
 
@@ -105,9 +103,7 @@ Parágrafo Único. Os órgãos estaduais responsáveis pelo lançamento de débi
 
 **Art. 8°** No dispositivo de que trata o inciso VI do artigo 1° desta Lei Complementar, serão beneficiadas, por meio de redução no âmbito da tributação estadual, conforme lei Praça do Centro Cívico, n° 202 - Centro - Fone (95) 3623 1395 - Telefax: (95) 3623-3623 CEP: 69.300-000 — Boa Vista — Roraima — Brasil — ALE-RR na Internet: www.al.rr.gov.br
 
-ASSEMBLEIA LEGISLATIVA DO ESTA(:) DE RORAIMA "Amazônia: Patrimônio dos Braros— rio
-
-RORAIMA
+ASSEMBLEIA LEGISLATIVA DO ESTA(:) DE RORAIMA "Amazônia: Patrimônio dos Braros— rio ASSEMBLEIA LEGISLATIVA RORAIMA
 
 posterior, as Microempresas, Pequenas Empresas e Empre as de Pequeno Porte que contratem jovens de 18 (dezoito) a 24 (vinte e quatro) anos, que atendam cumulativamente aos seguintes requisitos:
 
@@ -137,7 +133,7 @@ II — estejam cadastrados no Sistema Nacional e Emprego (SINE).
 
 CEP: 69.300-000 - Boa Vista - Roraima - Brasil - ALE-' • na internet: www.al.rr.gov.br
 
-ASSEMBLEIA LEGISLATIVA DO EST O DE RORAIMA f ril) --Amazônia: Patrimônio dos Brasile ros'
+ASSEMBLEIA LEGISLATIVA DO EST O DE RORAIMA f ril) --Amazônia: Patrimônio dos Brasile ros' ASSEMBLEIA LEGISLATIVA
 
 **Art. 11.** Para a ampliação da participação das microempresas e das empresas de pequeno porte nas licitações, a administração pública estadual deverá:
 
@@ -169,7 +165,7 @@ IV - certidão atualizada relativa a débitos para om o Estado.
 
 **§ 4°** O disposto no § 3° deste artigo deverá contar no instrumento convocatório da licitação. Praça do Centro Cívico, n° 202 - Centro - Fone (95) 3623- 395 - Telefax: (95) 3623-3623 CEP: 69.300-000 — Boa Vista — Roraima — Brasil — ALE- ' na internet: www.al.rr.gov.br
 
-ASSEMBLEIA LEGISLATIVA DO ESTA )0 DE RORAIMA -.Amazónia: Patrimônio dos -Brasil tros.'
+ASSEMBLEIA LEGISLATIVA DO ESTA )0 DE RORAIMA -.Amazónia: Patrimônio dos -Brasil tros.' ASSEMBLEIA LEGISLATIVA
 
 **§ 5°** Para as licitações realizadas na modalidad pregão, será exigida somente prova de regularidade fiscal com a Fazenda Estadual.
 
@@ -199,9 +195,7 @@ II - consórcio composto, em sua totalidade ou parcialmente, por microempresas e
 
 CEP: 69.300-000 — Boa Vista — Roraima — Brasil — ALE-RFR na internet: www.al.rr.gov.br
 
-ASSEMBLEIA LEGISLATIVA Do ESTADO DE RORAIMA tu a i a : Patrimônio dos Brasilim— or)
-
-RORAIMA
+ASSEMBLEIA LEGISLATIVA Do ESTADO DE RORAIMA tu a i a : Patrimônio dos Brasilim— or) ASSEMBLEIA LEGISLATIVA RORAIMA
 
 **§ 2°** Aplica-se o disposto no caput sempre qu houver, local ou regionalmente, o mínimo de três fornecedores competitivos, enquadrados co o microempresa ou como empresa de pequeno porte e que atendam às exigências constantes rio instrumento convocatório.
 
@@ -231,9 +225,7 @@ III - no caso de equivalência dos valores, apres ntados pelas microempresas e p
 
 CEP: 69.300-000 — Boa Vista — Roraima — Brasil — ALE-RR na internet: www.al.rr.gov.br
 
-ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA — Amazônia: Patrimônio dos Brasileiros" 41111)
-
-LEGISLATNA DR RORAIMA
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA — Amazônia: Patrimônio dos Brasileiros" 41111) ASSEMBLEIA LEGISLATNA DR RORAIMA
 
 **Art. 19.** Os órgãos e as entidades contratantes poderão realizar processo licitatório destinado exclusivamente à participação de microempresas e de empresas de pequeno porte nas contratações cujo valor seja de até R$ 80.000,00 (oitenta il reais).
 
@@ -291,7 +283,7 @@ IV - criação de instrumentos específicos d estímulo à atividade associativa
 
 Praça do Centro Cívico, n° 202 - Centro - Fone (95) 3623- 395 - Telefax: (95) 3623-3623 CEP: 69.300-000 — Boa Vista — Roraima — Brasil — ALE- na internet: www.al.rr.gov.br
 
-ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA — Amazônia: Patrimônio dos Brasileiros'.
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA — Amazônia: Patrimônio dos Brasileiros'. ASSEMBLEIA LEGISLATIVA
 
 e empresas de pequeno porte, inclusive apoiando a constituição de incubadoras, com os seguintes objetivos:
 
@@ -327,7 +319,7 @@ c) teste e certificação para orientar as aquisições de produtos, insumos, eq
 
 CEP: 69.300-000 — Boa Vista — Roraima — Brasil — ALE- na internet: www.al.rr.gov.br
 
-ASSEMBLEIA LEGISLATIVA DO ESTA O DE RORAIMA "Amazônia: Patrimônio dos Brasil iros"
+ASSEMBLEIA LEGISLATIVA DO ESTA O DE RORAIMA "Amazônia: Patrimônio dos Brasil iros" ASSEMBLEIA LEGISLATIVA
 
 informação utilizados nos processos de gestão e operação das microempresas e empresas de pequeno porte;
 
@@ -363,7 +355,7 @@ V - promoção de seminários sobre modalidades de apoio tecnológico, suas cara
 
 Praça do Centro Cívico, n° 202 - Centro - Fone (95) 3623- 395 - Telefax: (95) 3623-3623 CEP: 69.300-000 — Boa Vista — Roraima — Brasil — ALE- na Internet: ww w.al.rr.gov.br
 
-ASSEMBLEIA LEGISLATIVA DO ESTAM O DE RORAIMA "Amazônia: Patrimônio dos BrasihÁiros" 411r)
+ASSEMBLEIA LEGISLATIVA DO ESTAM O DE RORAIMA "Amazônia: Patrimônio dos BrasihÁiros" 411r) ASSEMBLEIA LEGISLATIVA
 
 ##### Seção II Incentivos Fiscais à Inovação
 
@@ -389,7 +381,7 @@ III — estimular a pesquisa, o desenvolvimento e a inovação nas microempresas
 
 Praça do Centro Cívico, n° 202 - Centro - Fone (95) 3623- 395 - Telefax: (95) 3623-3623 CEP: 69.300-000 — Boa Vista — Roraima — Brasil — ALE- na internet: www.al.rrlov.br
 
-ASSEMBLEIA LEGISLATIVA DO ESTAIX) DE RORAIMA -Anuce.ôni.1: 1.11 du. BraNihfirox- I r ) ASSE MBLEIA
+ASSEMBLEIA LEGISLATIVA DO ESTAIX) DE RORAIMA -Anuce.ôni.1: 1.11 du. BraNihfirox- I r ) ASSE MBLEIA LEGISLATIVA
 
 #### CAPÍTULO X DO ESTÍMULO AO CRÉDITO E À C PITALIZAÇÃO
 
@@ -423,9 +415,7 @@ II — participar, na forma que vier a regulamentar, de fundos destinados à con
 
 CEP: 69.300-000 — Boa Vista — Roraima — Brasil — ALE-RR na internet: www.al.rr.gov.br
 
-ASSEMBLEIA LEGISLATIVA DO ESTAI )O) DE RORAIMA --Amazônia: Património ft'asilr irns ir)
-
-De RORAIMA
+ASSEMBLEIA LEGISLATIVA DO ESTAI )O) DE RORAIMA --Amazônia: Património ft'asilr irns ir) ASSEMBLEIA LEGISLATIVA De RORAIMA
 
 bancários, para capital de giro, investimento em imobilizado e/ou projetos que envolvam a adoção de inovações tecnológicas.
 
@@ -457,7 +447,7 @@ III - auxiliar o desenvolvimento tecnológico, a certificação e a melhoria da 
 
 CEP: 69.300-000 — Boa Vista — Roraima — Brasil — ALE- na internet: www.al.rr.gov.br
 
-ASSEMBLEIA LEGISLATIVA DO ESTAM(:) DE RORAIMA — .Amazônia: Patrimônio dos Brasile rose
+ASSEMBLEIA LEGISLATIVA DO ESTAM(:) DE RORAIMA — .Amazônia: Patrimônio dos Brasile rose ASSEMBLEIA LEGISLATIVA
 
 •
 
@@ -495,9 +485,7 @@ IV - incentivo ao desenvolvimento de formos associativas, especialmente de socie
 
 CEP: 69.300-000 — Boa Vista — Roraima — Brasil — ALE-RR na internet: www.al.rr.gov.br
 
-ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA - "Amazônia: Patrimônio dos Brasil iros— E r)
-
-DE \*DRAMA
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA - "Amazônia: Patrimônio dos Brasil iros— E r) ASSEMBLEIA LEGISLATIVA DE \*DRAMA
 
 **§ 2°** Os projetos referidos neste artigo poderão assumir a forma de fornecimento de cursos de qualificação, concessão de bolsas de estudo, complementação de ensino básico público, ações de capacitação de professores, e outras ações que o Poder Público entender cabíveis para estimular a educação empreendedora.
 
@@ -527,7 +515,7 @@ VII - a produção de pesquisas e informações sobre inclusão digital.
 
 CEP: 69.300-000 — Boa Vista — Roraima — Brasil — ALE-RR na internet: www.al.rr.gov.br
 
-ASSEMBLEIA LEGISLATIVA DO ESTA O DE RORAIMA -.kmazônia: Patrimônio dos Brasil iros- 01")
+ASSEMBLEIA LEGISLATIVA DO ESTA O DE RORAIMA -.kmazônia: Patrimônio dos Brasil iros- 01") ASSEMBLEIA LEGISLATIVA
 
 #### CAPÍTULO XIII DAS RELAÇÕES DO TRABALHO
 
@@ -557,9 +545,7 @@ V - fazer a interlocução e o monitoramento dos serviços de inspeção municip
 
 CEP: 69.300-000 — Boa Vista — Roraima — Brasil — ALE-RR ng internet: www.al.rr.gov.br
 
-ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasibliros— 4/ 1 )
-
-LEGISLATNA
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasibliros— 4/ 1 ) ASSEMBLEIA LEGISLATNA
 
 #### CAPíTULO XV DO ACESSO À JUSTIÇ
 
@@ -585,7 +571,7 @@ LEGISLATNA
 
 CEP: 69.300-000 — Boa Vista — Roraima — Brasil — ALE-RR na Internet: www.al.rr.gov.br
 
-ASSEMBLEIA LEGISLATIVA I)() ESTADO DE RORAIMA -.Amazônia: Patrimôniodos Brasile ros-
+ASSEMBLEIA LEGISLATIVA I)() ESTADO DE RORAIMA -.Amazônia: Patrimôniodos Brasile ros- ASSEMBLEIA LEGISLATIVA
 
 **Art. 58.** Esta Lei Complementar será regulamentada por ato do Poder Executivo no prazo de 90 (noventa) dias de sua publicação.
 

@@ -31,7 +31,7 @@ O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARAÍBA; Faço saber que o
 
 **Art. 1°** Os incisos I e m do artigo 3° da Lei nO 8.810, de 26 de maio de 2009, que dispõe sobre a Criação do Conselho de Desenvolvimento Econômico e Social do Estado da Paraíba - CDES/PB, ptlSsam a vigorar acrescidos dtlS seguintes atineas "t" a "v" e "p" a "u", respectivamente:
 
-.66 ••••••••••••••••••••••••••••••••••••• ~ •••••••••••• , •••••••••••••••••••••••••••
+"Art. 3° .66 ••••••••••••••••••••••••••••••••••••• ~ •••••••••••• , •••••••••••••••••••••••••••
 
 J- ...........................,.....................................................
 
@@ -57,7 +57,7 @@ u) o Coordenador do Movimento Nós Podcmos Paraíba."
 
 Alt. 2° O inciso II do artigo 3° da Lei n° 8.810, de 26 de maio de 2009, que dispõe sobre a Criação do Conselho de Desenvolvimento Econômico e Social do Estado da Paraíba - CDES!PB, passa a vigorar com a seguinte redação:
 
-..................................................................................
+"Art. 3° ..................................................................................
 
 I1- Até 10 (dez) membros de livre escolha do Governador."
 

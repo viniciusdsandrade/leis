@@ -5,7 +5,7 @@ tipo: "Lei Ordinária"
 numero: "828"
 data: 1952-11-19
 ementa: "AUTORIZA O GOVERNO DO ESTADO A CONCEDER PENSÃO."
-versao_texto: "original (arquivo anexado ao SAPL)"
+versao_texto: "original (arquivo anexado ao SAPL); o ato recortado do arquivo, que traz também outros atos"
 publicacao: "DIARIO OFICIAL"
 fonte: "https://sapl.al.pb.leg.br/norma/7671"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/1952/7671/7671_texto_integral.pdf"
@@ -15,30 +15,22 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-- 162 -
+LEI Nº 828, de 19 de novembro de 1952.
 
-LEI Nº 827, de 18 de novembro de 1952. Cria funções gratificadas.
+Autoriza o Govêrno do Estado a conceder pensão.
 
-O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sancio no a geguinte Lei:
+O Presidente da Assembléia faz saber que o Poder Legis lativo do Estado decreta e promulga a seguinte lei:
 
-**Art. 1º** - Ficam criadas, no Quadro da Secretaria do Tribunal de Justiça, as funçoes gratificadas de Chefes das Secçoes Ju diciária e Administrativa e a de Porteiro, con as gratificações men - sais de G$ 300,00 (trezentos cruzeiros), as duas primeiras, e de .... Crê 100,00 (cem cruzeiros), a última.
+**Art. 1º** - Fica autorizado o Govêrno do Estado a conceder uma pensão mensal de Cr$ 350,00 (trezentos e cinquenta cruzeiros ) a Maria Emília Barbosa, viúva do ex-funcionário Salustiano Barbosa.
 
-**Art. 2º** - Fica o Poder Executivo autorizado a abrir o crédito especial até 0$ 2.100,00 (dois mil e cem cruzeiros), para ten der, no corrente exercicio, ao pagamento da despesa decorrente da pre sente Lei, que entrará em vigor na data de sua publicação, revogadas аз disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em Joao Pes - soa, 18 de novembro de 1952; 64º da Proclamaçao da República. JOSE AMERICO Osías Nacre Gomes (Publicada no "Diário Oficial" de 20.11.52).
+**Art. 2º** - A pensão permitida pela presente lei será re vogada, se a beneficiária contrair novas núpcias ou passar a ter conduta deshonesta.
 
-LEI N° 828, de 19 de novembro de 1952.
+**Art. 3º** - 0 Governador do Estado abrirá o crédito necessário à execuçao da presente Lei, revogadas as disposições em contrário.
 
-- 163 - der pensao.
+Paço da Assembléia Legislativa do Estado da Paraíba, 19 de novembro de 1952.
 
-O Presidente da Assembléia faz saber que o Poder Legia lativo do Estado decreta e promulga a seguinte Lei:
+Ivan Bichara Sobreira PRESIDENTE Tertuliano Corrêa da Costa Brito 1º SECRETÁRIO
 
-**Art. 1º** - Fica autorizado o Govêrno do Estado a conceder uma pensão mensal de 0$ 350,00 (trezentos e cinquenta cruzeiros ) a Maria Emília Barbosa, viúva do ex-funcionário Salustiano Barbosa.
+Fernando Paulo Carrilho Milanês 2º SECRETÁRIO
 
-**Art. 2º** - A pensão permitida pela presente Lei será re vogada, se a beneficiária contrair novas núpcias ou passar a ter conduta deshonesta.
-
-**Art. 3º** - O Governador do Estado abrirá o crédito necessário à execuçao da presente Lei, revogadas as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paraíba, 19 de novembro de 1952. Iven Bichara Sobreira PRESIDENTE Tertuliano Corrêa da Costa Brito 1° SECRETÁRIO Fernando Paulo Carrilho Milanes 2° SECRETÁRIO (Publicada no "Diário Oficial" de 26.11.52). " " " " 1 " 09 " "
-
-LEI N° 829, de 19 de novembro de 1952
-
-der pensao.
-
-O Presidente da Assembléia faz saber que o Poder Legis
+(Publicada no "Diário Oficial" de 26.11.52).

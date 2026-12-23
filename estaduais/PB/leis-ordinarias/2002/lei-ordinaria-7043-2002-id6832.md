@@ -7533,6 +7533,8 @@ s--.m11o~ - a.-.·~~ NOclloO....• ................... EllbcnCllD~ Agnlpamentos
 
 (
 
+Programa de Trabalho R$ 1,00
+
 Reanos de Todas as Fontes e Transferencia!!
 
 34.000 • Secretaria da Infra-Estrutura

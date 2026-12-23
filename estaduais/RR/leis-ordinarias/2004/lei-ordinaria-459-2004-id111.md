@@ -645,6 +645,8 @@ PROGRAMA: Execução doControle Externo
 
 OBJETIVO: Zelar pela correta aplicação dos recursos públicos do Estado e auxiliar a Assembléia Legislativa na função de exercer o Controle Externo. PÚBLICO ALVO: Órgãos e Entidades da Administração Direta e Indireta, entidades construídas ou mantidas peto Estado ou Municípios
 
+Ações Unid. Tipo 2005 Produto
+
 => Operacionalização do Fundo deModernização AT 0 A definir
 
 => Realização deFiscalização Orçamentária, Percentagem AT 87 Auditoria Realizada Financeira e Contábil
@@ -657,17 +659,23 @@ Palácio Senador Hélio Compo» - Praça do Centro Cívico - Centro - Boa Visto 
 
 PROGRAMA: Atuação do Poder Judiciário —1 OBJETIVO: Garantir o Direito do cidadão aoacesso a um sistema judiciário ágil e eficiente PÚBLICO ALVO: População doEstado
 
+Ações Unid. Tipo 2005 Produto
+
 => Construções Prediais do Judiciário Unidade PJ 3 Unidade Construída
 
 => Execução dasAtividades doFUNDEJURR Pessoa AT 88.000
 
 PROGRAMA: Atuação do Poder Judiciário OBJETIVO: Garantir o Direito docidadão ao acesso a umsistema judiciário ágil e eficiente PÚBLICO ALVO: População doEstado
 
+Ações Unid. Tipo 2005 Produto
+
 => Implementação das Atividades Judiciárias Pessoa AT 88.000 Pessoa Assistida
 
 -> Reformas Prediais do Judiciário Unidade PJ 10 Unidade Reformada
 
 PROGRAMA: Defesa da OrdemJurídica e dos InteressesSociaise Individuais Indisponíveis OBJETIVO: Defender a Ordem Juridica, o Regime Democrático e os os Interesses Sociais e Indhriduais PÚBLICO ALVO: População do Estado
+
+Ações Unid. Tipo 2005 Produto
 
 => Garantia dos Direitos Difusos e Coletivos PJ 3.500 Direito Garantido
 
@@ -677,6 +685,8 @@ PROGRAMA: Defesa da OrdemJurídica e dos InteressesSociaise Individuais Indispon
 
 PROGRAMA: Divulgação e Difusão de Informações OBJETIVO: Promover a Divulgação deInformações deInteresse Público e Difusão do Sistema deRádio PÚBLICO ALVO: População do Estado
 
+Ações Unid. Tipo 2005 Produto
+
 => Operactonaltzação dasAções de Radiodifusão Hora AT 0 Tempo deProgramação
 
 => Produção e Divulgação deMatérias Unidade AT Matéria Divulgada Institucionais
@@ -684,6 +694,8 @@ PROGRAMA: Divulgação e Difusão de Informações OBJETIVO: Promover a Divulga�
 => Promoção de Campanhas Publicitárias Unidade PJ Campanha Realizada £j GABINETE DO GOVERNADOR \*í^V Palácio Senador Hélio Campos -Praça do Centro Cívico -Centro - Boa Vista -Roraima - Brasil -CEP 69.301 -380 GOVERNO DE RORAIMA T,?ls:J095) 623-' 6°3'623-1979/ 623-1410 - Fax: (095) 623-2410 «Issl . I amn.iiii ile imuliir
 
 PROGRAMA: Promoção doDesenvolvgnento Municipal OBJETIVO: Fortalecer o Desenvolvimento Socio-Econômico e Ambiental dos Municípios PÚBLICO ALVO: Municípios doEstado.
+
+Ações Unid. Tipo 2005 Produto
 
 => Cooperação Técnica aosMunicípios Unidade AT 15 Município Assessorado
 
@@ -694,6 +706,8 @@ PROGRAMA: Promoção doDesenvolvgnento Municipal OBJETIVO: Fortalecer o Desenvol
 => Formulação e Implementação do Sistema de Percentual AT 10 Sistema Implantado Informações Municipais e Monitoramento das AçõesMunicipais e dos Investimentos Estaduais nosMunicípios
 
 PROGRAMA: Segurança e Defesa do Estado OBJETIVO: Representar o Estado Judicial e Extrajudcialmente e Interpretar AtosNormativos, Unificando a Aplicação da Lei no Âmbito do PoderExecutivo. PÚBLICO ALVO: Governodo Estado
+
+Ações Unid. Tipo 2005 Produto
 
 => Acompanhamento de Processos Unidade AT 3.200 Manifestação Produzida
 
@@ -713,9 +727,13 @@ PROGRAMA: Segurança e Defesa do Estado OBJETIVO: Representar o Estado Judicial 
 
 PROGRAMA: Fortalecimento e Modernização daAdministração Tributária n OBJETIVO: Fortalecer aAdministração Trtoutária. Modernizar oSistema de Arrecadação e Promover a Justiça Fiscal do Estado. PÚBLICO ALVO: População doEstado
 
+Ações Unid. Tipo 2005 Produto
+
 =>AparelhamentoeReaparelhamentode Unidade PJ 5 Postose Agências Unidades doAparelho Arrecadador Aparelhados e
 
 PROGRAMA: Fortalecimento e Modernização da Administração Tributária OBJETIVO: Fortalecer aAdministração Tributária, Modernizar oSistema de Arrecadação e Promover a Justiça Fiscal do Estado. PÚBLICO ALVO: População doEstado
+
+Ações Unid. Tipo 2005 Produto
 
 => Construção de Unidades doAparelho Unidade PJ 0 Anexos, Postose Agências Arrecadador Construídose Aparelhados
 
@@ -728,6 +746,8 @@ PROGRAMA: Fortalecimento e Modernização da Administração Tributária OBJETIV
 => Reforma de Unidades doAparelho Unidade PJ Postose Agências Arrecadador Reformados e Equipados
 
 PROGRAMA: Operacionalização daRepresentação Civil e Política do Governo Estadual OBJETIVO: Promover Assessoramento Direto ao Governador, emAssuntos de Natureza Pditica. Social e Parlamentar. PÚBLICO ALVO: População do Estado
+
+Ações Unid. Tipo 2005 Produto
 
 => Articulação de Relações Exteriores Unidade AT 3 Projeto Elaborado
 
@@ -751,6 +771,8 @@ A---^
 
 PROGRAMA: Operações Especiais OBJETIVO: Em elaboração\* PÚBLICO ALVO: Órgãos e Entidades Públicas.
 
+Ações Unid. Tipo 2005 Produto
+
 => Amortização de Encargos de Financiamento da AT 0 Divida Externa
 
 => Amortização de Encargos de Financiamento da AT Divida Interna
@@ -770,6 +792,8 @@ PROGRAMA: Operações Especiais OBJETIVO: Em elaboração\* PÚBLICO ALVO: Órg�
 \* O objetivoserá acrescentado na Revisão Anualde 2005.
 
 PROGRAMA: Registro Mercantil OBJETIVO: Expandir osServiços Mercantis da JUCERR no Estado deRoraima. PÚBLICO ALVO: Usuáriosda JUCERR
+
+Ações Unid. Tipo 2005 Produto
 
 => Aparelhamento e Reaparelhamento doPrédio Percentuall PJ 50 Prédio Reformado da Junta Comercial do Estado de Roraima
 
@@ -793,11 +817,15 @@ A—í£
 
 PROGRAMA: Extinção e Liquidação de Entidades Públicas Estaduais OBJETIVO: Em elaboração\* PÚBLICO ALVO: Empresas em Extinção
 
+Ações Unid. Tipo 2005 Produto
+
 => Departamento de Estradase Rodagens em Unidade AT 0 Processo Supervisionado Extinção
 
 \* O objetivoserá acrescentado na Revisão Anual de 2005.
 
 PROGRAMA: Ciência, Tecnologia, Pesquisa e Desenvolvimento OBJETIVO: Promover a Gestão, Geração e a Difusão deConhecimento através deEstimulo a Realização dePesquisas Cientificas e Tecnológicas, buscando o Surgimento de Inovações e a Diversificação da Produção, com Temas de Interesse do Estado. PÚBLICO ALVO: População doEstado
+
+Ações Unid. Tipo 2005 Produto
 
 => Aparelhamento do Museu Integrado de Roraima Percentual AT 25 Museu Aparelhado
 
@@ -817,6 +845,8 @@ Tipode Programa: 2 Gestão de Políticas Públicas
 
 PROGRAMA: Gestãodo Planejamento Governamental OBJETIVO: Promover a gestão, o acompanhamento e a avaliação doPlanejamento Estadual PÚBLICO ALVO: Entidades da Administração Publica Estadual
 
+Ações Unid. Tipo 2005 Produto
+
 =>Coordenação da Gestãode Convênios AT 0
 
 => Coordenação de Gestão dos Instrumentos de Unidade AT 24 Relatório Elaborado Planejamento e Orçamento '••A
@@ -828,6 +858,8 @@ rX.~--^u
 "AMAZÔNIAi PATRIMÔNIO DOS BRASILEIROS"
 
 PROGRAMA: Gestão do Planejamento Governamental OBJETIVO: Promover a gestão, o acompanhamento e a avaliação doPlanejamento Estadual PÚBLICO ALVO: Entidades daAdministração Publica Estadual
+
+Ações Unid. Tipo 2005 Produto
 
 => Gestão do Plano Plurianual Unidade AT 60 Programa Avaliado
 
@@ -843,6 +875,8 @@ PROGRAMA: Gestão do Planejamento Governamental OBJETIVO: Promover a gestão, o 
 
 PROGRAMA: Gestão da Execução Financeira, Contábil e deControle Interno OBJETIVO: Aperfeiçoar osProcedmentos das Áreas de Execução Financeira, Contábil e de Controle Interno, buscando Maior Eficiência e Eficácia do Gasto Público. PÚBLICO ALVO: População doEstado
 
+Ações Unid. Tipo 2005 Produto
+
 => Controladoria Preventiva Inspeção AT 5.649 órgãos Públicos Inspecionados
 
 => Implementação e Aperfeiçoamento do Processo Unidade AT Processo Aperfeiçoado de Execução Financeira e Contábil
@@ -850,6 +884,8 @@ PROGRAMA: Gestão da Execução Financeira, Contábil e deControle Interno OBJET
 => Normatização doControle Interno Unidade AT 18 Documento
 
 PROGRAMA: Gestãoda Logística de Transporte OBJETIVO: Otimizar o Gerenciamento dos Meios de Transporte do Governo do Estado. PÚBLICO ALVO: Órgãos da Administração Pública do Estado.
+
+Ações Unid. Tipo 2005 Produto
 
 => Administração e Manutenção da Logística de Unidade AT 1 Serviço Mantido Transporte
 
@@ -870,6 +906,8 @@ Unid. Tipo 2005 Produto Ações
 PROGRAMA: Gestão de Recursos Humanos 3 OBJETIVO: Implementar a área deRecursos Humanos com Instrumentos necessários para a Otimização do seu Gerenciamento.
 
 PÚBLICO ALVO: Órgão daAdministração Pública Estadual
+
+Ações Unid. Tipo 2005 Produto
 
 =>Administração de Recursos Humanos Unidade AT 1 Serviço Gerenciado
 
@@ -897,11 +935,15 @@ kções Unid. Tipo 2005 Produto
 
 PROGRAMA: Gestão de Suprimento 1 OBJETIVO: Integração e Informatização de todas asAtividades necessárias para a Operação e Gestãode Suprimentos. PÚBLICO ALVO: Órgãos daAdministração Pública do Estado.
 
+Ações Unid. Tipo 2005 Produto
+
 => Administração eGerenciamento de Suprimento Unidade AT 1 Serviço Mantido
 
 =>lmDlantacãoelmDlementacão do Sistema Unidade PJ 0 SistemaImplantado Informatizado de Gerenciamento de Suprimento
 
 PROGRAMA: Governo Eletrônico OBJETIVO: Viabilizar. Normalizar, Regulamentar e Coordenar a Gestão daInformatização, provendo osMeios para a Modernização e Desenvolvimento daAdministração Pública. PÚBLICO ALVO: Órgãos e Entidades daAdministração Pública Estadual.
+
+Ações Unid. Tipo 2005 Produto
 
 => Aquisição e Desenvolvimento deSistemas de Unidade AT 2 Sistema Implantado Informação
 
@@ -918,6 +960,8 @@ PROGRAMA: Governo Eletrônico OBJETIVO: Viabilizar. Normalizar, Regulamentar e C
 => Modernização do Parque Tecnológico do Percentual AT 25 ParqueModernizado Plano Diretor de Tecnologia de Informação
 
 PROGRAMA: Gestãode Informações parao Desenvolvimento Sòcio-econômico OBJETIVO: Produzir e difundir informações sòcio-econõmicas. PÚBLICO ALVO: Setores Públicoe Privadodo Estado
+
+Ações Unid. Tipo 2005 Produto
 
 Polócio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380
 
@@ -939,6 +983,8 @@ Ações Unid Tipo 2005 Produto
 
 PROGRAMA: Desenvolvimento de Estratégias Governamentais OBJETIVO: Formular e implementar políticas e estratégias promotoras do fortalecimento pclltico-institucional e de desenvolvimento sócio-econômico. PÚBLICO ALVO: Órgãos e Entidades da Administração Pública Estadual e setor privado
 
+Ações Unid. Tipo 2005 Produto
+
 => Implementação daPolítica de atração de Investimentos Unidade AT 1 Política Implementada
 
 => Planejamento de Estratégias Governamentais Unidade AT Projeto Elaborado
@@ -946,6 +992,8 @@ PROGRAMA: Desenvolvimento de Estratégias Governamentais OBJETIVO: Formular e im
 => Revisão de Programas de Maior Resultado Unidade AT 10 Programa Revisado para a Sociedade
 
 PROGRAMA: Integração Regional e Relações Fronteiriças OBJETIVO: Implementar projetos e articular ações promotoras da inserção do Estado no contexto regional e com osPaíses vizinhos PÚBLICO ALVO: Órgãos e Entidades da Administração Estadual esetor privado
+
+Ações Unid. Tipo 2005 Produto
 
 => Elaboração deProjetos de Desenvolvimento Unidade PJ 15 Projeto Elaborado Regional
 
@@ -956,6 +1004,8 @@ Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista -
 "AMAZÔNIA! PATRIMÔNIO DOS BRASILEIROS"
 
 PROGRAMA: Integração Regional e Relações Fronteiriças Zl OBJETIVO: Implernentarprojetos earticular aço» prornotorasofeinse^cb Estado no contata vizinhos PÚBLICO ALVO: Órgãos e Entidades daAdministração Estadual e setor privado
+
+Ações Unid. Tipo 2005 Produto
 
 => Implementação de Políticas de Espacialização Unidade AT 1 Política Implementada
 
@@ -973,6 +1023,8 @@ MACRO-DIMENSÂO: Infra-Estrutura para o Desenvolvimento Tipo de Programa: 1 Fina
 
 PROGRAMA: Telecomunicações para o Interior OBJETIVO: Integrar a População Através das Telecomunicações. PÚBLICO ALVO: População do Estado
 
+Ações Unid. Tipo 2005 Produto
+
 => Aparelhamento deLaboratório deRadiocomunicação Unidade AT 10 Instrumento Adquirido
 
 => Instalação e Ampliação deEstação de RTV Unidade PJ 6
@@ -987,6 +1039,8 @@ A^-.^
 
 PROGRAMA: Elaboração e Execução de Obras Publicas D OBJETIVO: Promover asInstituições com Instalações Fisicas Achadas para oseu Functonamento PÚBLICO ALVO: Entidades da Administração Pública Estadual
 
+Ações Unid. Tipo 2005 Produto
+
 => Construção doPrédio doTribunal de Contas M2 PJ 2.750 Prédio construído
 
 => Desenvolvimento da Infra-estrutura Urbana Unidade PJ 6 Projeto Elaborado
@@ -998,6 +1052,8 @@ PROGRAMA: Elaboração e Execução de Obras Publicas D OBJETIVO: Promover asIns
 => Reforma eAmpfiacão da Sede e M2 PJ 450 Prédio Reformado e Estacionamento da Secretaria de Infra- construído Estrutura
 
 PROGRAMA: Geração de Energia Elétrica OBJETIVO: Ampliar a Capacidade de Geração de Energia Elétrica PÚBLICO ALVO: População do Estado
+
+Ações Unid. Tipo 2005 Produto
 
 => Formulação e Implementação da Política de N'de PJ 4 Política Implementada Energia no Estado Eventos
 
@@ -1021,7 +1077,7 @@ A^-^
 
 PROGRAMA: Transmissão e Distribuição de Energia Elétrica OBJETIVO: Garantir a Manutenção e aAmpliação dos Sistemas de Transmissão e Distribuição de Energia Elétrica PÚBLICO ALVO: População do Estado
 
-=> Conservação de Energia Elétrica % AT 10 Redução de Perdas
+Ações Unid. Tipo 2005 Produto => Conservação de Energia Elétrica % AT 10 Redução de Perdas
 
 => Expansão da Rede de Distribuição Km PJ 1.205 Rede Construída
 
@@ -1035,7 +1091,7 @@ PROGRAMA: Infra-estruturade Saneamento Básico OBJETIVO: Assegurar a Oferta deÁ
 
 PÚBLICO ALVO: População doEstado
 
-=> Fortalecimento e rJesenvcMnento Institucional Unidade OA do Saneamento Básico
+Ações Unid. Tipo 2005 Produto => Fortalecimento e rJesenvcMnento Institucional Unidade OA do Saneamento Básico
 
 => Implantação, Ampliação e Melhoria doSistema Unidade PJ 1.962 Ligação Domicilar Efetuada
 
@@ -1044,6 +1100,8 @@ PÚBLICO ALVO: População doEstado
 => Racionalização doConsumo de Água Percentual PJ Volume de Água Economizado
 
 PROGRAMA: Infra-estrutura do Sistema Viário OBJETIVO: Promover a Consolidação e Ampliação de Malha Viária. PÚBLICO ALVO: População do Estado
+
+Ações Unid. Tipo 2005 Produto
 
 => Construção de Aeroportos Unidade PJ 1 Aeroporto Construído
 
@@ -1071,6 +1129,8 @@ Obrasde Artes Especiais Km AT 50 Ponte Mantida
 
 PROGRAMA: Infra-estrutura do Sistema Viário n OBJETIVO: Promover a Consolidação e Ampliação deMalha Viária. PÚBLICO ALVO: População do Estado
 
+Ações Unid. Tipo 2005 Produto
+
 => Manutenção de Rodovias Federais Km PJ 282 Rodovia Federal Mantida
 
 => Manutenção de Terminais Rodoviários Unidade AT 1 Terminal Mantido
@@ -1083,6 +1143,8 @@ PROGRAMA: Infra-estrutura do Sistema Viário n OBJETIVO: Promover a Consolidaç�
 
 PROGRAMA: Estratégia Institucional da Infra-estrutura OBJETIVO: Promover a Consolidação e Ampliação da Malha Viária. PÚBLICO ALVO: População do Estado
 
+Ações Unid. Tipo 2005 Produto
+
 => Gestão da Política de Infra-estrutura Unidade AT 0 Projeto MACRO-DIMENSÂO: Produção Sustentável Tipode Programa: 1 Finalistico
 
 PalácioSenador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima• Brasil - CEP 69.301 -380 Tels.: (095) 623-1663/ 623-1979/ 623-1410-Fax: (095) 623-2410
@@ -1092,6 +1154,8 @@ wlss III - .1 eirnnxm de muthr
 "AMAZÔNIAs PATRIMÔNIO DOS BRASILEIROS"
 
 PROGRAMA: Defesa Sanitária OBJETIVO: Assegurar a Defesa Sanitária e a Inspeção de Produtos de Origem Vegetal e Estimular a Expansão e a Modernização da Produção Vegetal. PÚBLICO ALVO: População doEstado.
+
+Ações Unid. Tipo 2005 Produto
 
 => Prevenção e Controle de Doenças Unidade AT 400.000 Animal Assistido
 
@@ -1117,7 +1181,7 @@ Unid Tipo 2005 Produto
 
 => Operacionatização doSistema de Informação Unidade AT 1 SistemaImplantado de Mercado Agrícola
 
-PROGRAMA: Regularização Fundiária OBJETIVO: Proteger a Integridade do Território do Estado e Promover a Regularização Fundiária PÚBLICO ALVO: População Rural
+PROGRAMA: Regularização Fundiária OBJETIVO: Proteger a Integridade do Território do Estado e Promover a Regularização Fundiária PÚBLICO ALVO: População Rural Ações Unid. Tipo 2005 Produto
 
 => Assentamento e Reassentamento de Colonos Unidade PJ 3.702 Famlíia Reassentada
 
@@ -1132,6 +1196,8 @@ wlss III - .1 tangem de mudar
 => Reestruturação Administrativa e Funcional do não tinha na PJ 0 Prédio Construído Instituto de Terras de Roraima folha
 
 PROGRAMA: Assistência Técnica e Extensão Rural OBJETIVO: Garantir a Prestação deAssistência Técnica deQualidade aos Produtores Rurais. PÚBLICO ALVO: ProdutoresRurais
+
+Ações Unid. Tipo 2005 Produto
 
 => Adequação e Melhoria dos Escritórios de Imóvel PJ 28 Escritório Equipados Assistência Técnica e Extensão Rural
 
@@ -1149,11 +1215,15 @@ PROGRAMA: Assistência Técnica e Extensão Rural OBJETIVO: Garantir a Prestaç�
 
 PROGRAMA: Desenvolvimentodos Setores Produtivos OBJETIVO: Melhorar o Desempenho dosSetores Produtivos. PÚBLICO ALVO: Empreendedores e Empresários
 
+Ações Unid. Tipo 2005 Produto
+
 => Apoio a Unidade PJ 9 Processo Modernizado
 
 => Apoio ao Empreendedorismo PJ 3.000 Empreendedor Apoiado
 
 PROGRAMA: Desenvolvimento dos Setores Produtivos OBJETIVO: Melhorar o Desempenho dos SetoresProdutivos. PÚBLICO ALVO: Empreendedores e Empresários
+
+Ações Unid. Tipo 2005 Produto
 
 =>Apoio ao Fortalecimento dos Sub-setores PJ 2.000 Empreendedor Beneficiado
 
@@ -1189,7 +1259,7 @@ Unidade PJ 1 Distrito Modernizado =>Infra-estrutura do Distrito Industrial Gover
 
 => Promoção e Desenvolvimento do Turismo Percentagem PJ 5 FluxoTurístico incrementado
 
-PROGRAMA: Desenvolvimento do Agronegócio OBJETIVO: Contribuir para a Expansão da Produção por Meio da Geração de Excedentes para oConsumo Interno e Exportação. PÚBLICO ALVO: População doEstado
+PROGRAMA: Desenvolvimento do Agronegócio OBJETIVO: Contribuir para a Expansão da Produção por Meio da Geração de Excedentes para oConsumo Interno e Exportação. PÚBLICO ALVO: População doEstado Ações Unid. Tipo 2005 Produto
 
 => Apoio a Indução dasAções de Desenvolvinento PJ 650 Empreendedor Beneficiado doAgro negócio
 
@@ -1251,6 +1321,8 @@ AT 13.000 Produtor Assistido => Incentivo a Agropecuária Familiar
 
 PROGRAMA: Estratégia Institucional Integrada para oDesenvolvinento da Produção OBJETIVO: Estimular a Expansão e a Modernização da Produção Agropecuária. PÚBLICO ALVO: População doEstado.
 
+Ações Unid. Tipo 2005 Produto
+
 => Gestão doPrograma de Desenvolvimento PJ
 
 Institucional Integrado da Produção Agropecuária.
@@ -1297,9 +1369,13 @@ MACRO-DIMENSÃO: InclusãoSociale Cidadania Tipo dePrograma: 1 Finalistico
 
 PROGRAMA: Defesa Civil , ZJ OBJETIVO: Prevenir e Minimizar Desastres, Socorrer e Assistir àsPopulações Atingidas e Recuperar Áreas Afetadas PÚBLICO ALVO: População doEstado
 
+Ações Unid. Tipo 2005 Produto
+
 => Execução dasAtividades deDefesa Civil Pessoa AT 1.800
 
 PROGRAMA: Desenvolvimento da Educação Profissional n OBJETIVO: Implantar a Rede de Educação Profissional PÚBLICO ALVO: População doEstado
+
+Ações Unid. Tipo 2005 Produto
 
 => Manutenção e Fortatecinento daEducação Unidade AT 7 Unidade Atendida Profissional
 
@@ -1419,6 +1495,8 @@ Unidade AT 8.110 Ocorrências Atendidas => Policiamento Civil
 
 PROGRAMA: Vigilância. Prevenção e Conirole deDoenças OBJETIVO: Reduzir a Incidência de Doenças Infectc-Contagiosas eManter sob Controle asDoenças Passíveis de Imunização PÚBLICO ALVO: População doEstado
 
+Ações Unid. Tipo 2005 Produto
+
 (f^j GABINETE DO GOVERNADOR x&^V Palácio Senodor Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraimo - Brasil - CEP 69.301 -380 Tels.: (095) 623-1663/623-1979/623-1410-Fax: (095)623-2410 GOVERNO DE RORAIMA ^((j. . I iimiuati (fV\* tuuttitr
 
 "AMAZÔNIAt PATRIMÔNIO DOS BRASILEIROS"
@@ -1443,7 +1521,7 @@ PROGRAMA: Integração das Políticas deGeração deTrabalho. Emprego e Renda 1
 
 OBJETIVO: Ampliar as Oportunidades deTrabalho e Renda. PÚBLICO ALVO: Pessoas em Idade Economicamente Ativa (Pessoas Desempregadas)
 
-=> Gestão doPrograma Integração das Políticas AT 2 Unidade Adequada de Geração de Trabalho, Emprego e Renda e Equipada (SIGAE,COERe outros) => Implementação do Meu Primeiro Emprego PJ 500 Pessoa Beneficiada
+Ações Unid. Tipo 2005 Produto => Gestão doPrograma Integração das Políticas AT 2 Unidade Adequada de Geração de Trabalho, Emprego e Renda e Equipada (SIGAE,COERe outros) => Implementação do Meu Primeiro Emprego PJ 500 Pessoa Beneficiada
 
 Polócio Senador Hélio Compôs - Praça doCentro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301 -380 Tels.: (095)623-1663/623-1979/623-1410-Fax: (095)623-2410 GOVERNO DE RORAIMA ^ |||. . I voraerut «A\* mudar
 
@@ -1579,11 +1657,11 @@ PROGRAMA: Gestão das Políticas de Etnodes^nvorvirnentoO
 
 OBJETIVO: Promover Ações que assegurem oCrescimento eDeserrvolvimerito da Produção nas Comunidades Indígenas. PÚBLICO ALVO: Comunidades Indígenas
 
-=> Promoção da Identidade Étnica e Patrimônio Unidade AT 32 ComunidadeBeneficiada SócioCultural dos PovosIndígenas. Tipo de Programa: Gestão de Políticas Públicas
+Ações Unid. Tipo 2005 Produto => Promoção da Identidade Étnica e Patrimônio Unidade AT 32 ComunidadeBeneficiada SócioCultural dos PovosIndígenas. Tipo de Programa: Gestão de Políticas Públicas
 
 PROGRAMA: Gestão da Política de Saudei I OBJETIVO: Organizar em 100% aAssistência aSaúde de Forma Regionalizada eHierarquizada no Estado. PÚBLICO ALVO: População doEstado
 
-=> Formulação e Implementação daPolítica de Unidade AT 1 Política l Saúde
+Ações Unid. Tipo 2005 Produto => Formulação e Implementação daPolítica de Unidade AT 1 Política l Saúde
 
 =>Gestão do Processo de Descentralização e Unidade AT 15 Município Beneficiado
 
@@ -1751,6 +1829,8 @@ PROGRAMA: Atuação do PoderLegislativo
 
 OBJETIVO: Formular e apreciar proposições legislativas, exercer a fiscalização e conirole externo do Poder Executivo e desempenhar as demais funções constitucionais, legais e regimentais. PÚBLICO ALVO: População do Estado
 
+Ações Unid. Tipo 2005 Produto
+
 => Ampliação e Equipamentos dasInstalações Fisicas unidade PJ 1 Prédioaparelhado
 
 => Implementação dasAtividades Legislativas unidade AT 1 Projetovotado
@@ -1763,11 +1843,15 @@ PROGRAMA: Execução do Controle Externo
 
 OBJETIVO: Zelar pela correta aplicação dos recursos públicos do Estado e auxiliar a Assembléia Legislativa na função de exercer o Controle Externo. PÚBLICO ALVO: Órgãos e Entidades da Administração Direta e Indireta, entidades construídas ou mantidas pelo Estado ou Municípios
 
+Ações Unid. Tipo 2005 Produto
+
 => Operacionalização doFundo deModernização AT 0 A definir
 
 => Realização deFiscalização Orçamentária, Percentagem AT 87 Auditoria Realizada Financeira e Contábil
 
 PROGRAMA: Atuação do Poder Judiciário OBJETIVO: Garantir oDireito do cidadão ao acesso aum sistema judiciário ágil eeficiente PÚBLICO ALVO: População do Estado
+
+Ações Unid. Tipo 2005 Produto
 
 => Construções Prediais doJudiciário Unidade PJ 3 Unidade Construída
 
@@ -1781,11 +1865,15 @@ c2ü \^..^1
 
 PROGRAMA: Atuação do PoderJudiciário OBJETIVO: Garantir oDireito do cidadão aoacesso a um sistema judiciário ágil e eficiente PÚBLICO ALVO: População do Estado
 
+Ações Unid. Tipo 2005 Produto
+
 => Implementação das Atividades Judiciárias Pessoa AT 88.000 Pessoa Assistida
 
 => Reformas Prediais do Judiciário Unidade PJ 10 Unidade Reformada
 
 PROGRAMA: Defesa da Ordem Juridica edos Interesses Sociais eIndividuais Indisponíveis OBJETIVO: Defender a Ordem Juridica. o Regime Democrático e osInteresses Sociais e Individuais PÚBLICO ALVO: População do Estado
+
+Ações Unid. Tipo 2005 Produto
 
 =>Garantiados Direitos Difusose Coletivos Pessoa PJ 3.500 Direito Garantido
 
@@ -1805,6 +1893,8 @@ Unid. Tipo 2005 Produto
 
 PROGRAMA: Promoção do Desenvolvimento Municipal OBJETIVO: Fortalecer oDesenvolvimento Sócio-Econômico eAmbiental dos Municípios PÚBLICO ALVO: Municípios do Estado.
 
+Ações Unid. Tipo 2005 Produto
+
 => Cooperação Técnica aos Municípios Unidade AT 15 Município Assessorado
 
 GOVERNO DE RORAM Palácio Senodor Hélio Campos- Praça do Cenlio Civico -Ceniro - Boo Visla - Roraima - Brasil - CdP 69 301-380 Tels.: (095) 623-1663/623-1979/623-1410-Fax: (0951 623-2410 ILebb - III - 23/7/2004 -15:18:11 ^ A coragem de mudar
@@ -1818,6 +1908,8 @@ Ji
 => Formulação e Implementação doSistema de Percentual AT 10 Sistema Implantado Informações Municipais e Monitoramento das AçõesMunicipais e dos Investimentos Estaduais nosMunicípios
 
 PROGRAMA: Segurança e Defesa doEstado OBJETIVO: Representar oEstado Judicial eExtrajudicialmente eInterpretar Atos Normativos, Unificando aAplicação da Lei no Âmbitodo Poder Executivo. PÚBLICO ALVO: Governo do Estado
+
+Ações Unid. Tipo 2005 Produto
 
 => Acompanhamento de Processos Unidade AT 3.200 Manifestação Produzida
 
@@ -1839,6 +1931,8 @@ Unid. Tipo 2005 Produto
 
 PROGRAMA: Fortalecimento eModernização da Administração Tributária OBJETIVO: Fortalecer aAdministração Tributária. Modernizar oSistema de Arrecadação ePromover aJustiça Fiscal do Estado PÚBLICO ALVO: População do Estado
 
+Ações Unid. Tipo 2005 Produto
+
 Palácio Senador Hélio Campos -Praça doCeniro Cívico -Centro - Boa visla - Roraima - Brasil -CEP 69 301 -380 Tels.: (095| 623-1663/623-1979/623-1410-Fax: (095) 623-2410 GOVERNO DE RORAUY ILebb-III-23/7/2004-15:18: II
 
 A coragem de mudar
@@ -1857,6 +1951,8 @@ A coragem de mudar
 
 PROGRAMA: Operacionalização daRepresentação Civil e Política do Governo Estadual OBJETIVO: Promover Assessoramento Direto ao Govemador, em Assuntos de Natureza Política, Social eParlamentar PÚBLICO ALVO: População do Estado
 
+Ações Unid. Tipo 2005 Produto
+
 => Articulação de Relações Exteriores Unidade AT 3 Projeto Elaborado
 
 =>Articulação Político Institucional Unidade AT 0 Articulação Realizada
@@ -1870,6 +1966,8 @@ PROGRAMA: Operacionalização daRepresentação Civil e Política do Governo Est
 => Promoção de Eventos Sócio-Politicos Pessoa AT 35.300 Comunidade Atendida
 
 PROGRAMA: Operações Especiais OBJETIVO: Em elaboração\* PÚBLICO ALVO: Órgãos e Entidades Públicas.
+
+Ações Unid. Tipo 2005 Produto
 
 => Amortização de Encargos de Financiamento da AT 0 Dívida Externa
 
@@ -1897,6 +1995,8 @@ do Servidor Público - PASEP
 
 PROGRAMA: Registro Mercantil OBJETIVO: Expandir os Serviços Mercantis da JUCERR noEstado de Roraima. PÚBLICO ALVO: Usuários da JUCERR
 
+Ações Unid. Tipo 2005 Produto
+
 =>Aparelhamento e Reapareihamento do Prédio Percentuall PJ 50 Prédio Reformado da Junta Comercial do Estado de Roraima
 
 => Automatização dos Serviços da Junta Unidade PJ SistemaImplantado Comercial do Estado de Roraima
@@ -1909,6 +2009,8 @@ PROGRAMA: Registro Mercantil OBJETIVO: Expandir os Serviços Mercantis da JUCERR
 
 PROGRAMA: Extinção e Liquidação de Entidades Publicas Estaduais OBJETIVO: Emelaboração\* PÚBLICO ALVO: Empresas em Extinção
 
+Ações Unid. Tipo 2005 Produto
+
 => Departamento de Estradas e Rodagens em Unidade AT 0 ProcessoSupervisionado Extinção
 
 \* O objetivo será acrescentado na Revisão Anual de 2005.
@@ -1920,6 +2022,8 @@ Palácio Senador Hélio Campos - Praça do Ceniro Cívico - Centro - Boa Vista -
 ân
 
 Cientificas e Tecnológicas, buscando oSurgimento de Inovações e aDiversificação da Produção, com Temas de Interesse do Estado. PÚBLICO ALVO: População do Estado
+
+Ações Unid. Tipo 2005 Produto
 
 =>Apareíhamento doMuseu Integrado de Roraima Percentual AT 25 MuseuAparelhado
 
@@ -1939,11 +2043,15 @@ Tipode Programa: 2 Gestão de PolíticasPúblicas
 
 PROGRAMA: Gestão do Planejamento Governamental OBJETIVO: Promover a gestão, o acompanhamento e a avaliação doPlanejamento Estadual PÚBLICO ALVO: Entidades daAdministração Publica Estadual
 
+Ações Unid. Tipo 2005 Produto
+
 =>Coordenação da Gestãode Convênios AT 0
 
 =>Coordenação de Gestãodos Instrumentos de Unidade AT 24 Relatório Elaborado Planejamento e Orçamento
 
 PROGRAMA: Gestão do Planejamento Governamental OBJETIVO: Promover a gestão, o acompanhamento e a avaliação do Planejamento Estadual PÚBLICO ALVO: Entidades daAdministração Publica Estadual
+
+Ações Unid. Tipo 2005 Produto
 
 => Gestão do Plano Plurianual Unidade AT 60 ProgramaAvaliado
 
@@ -1965,6 +2073,8 @@ A coragem de mudar
 
 PROGRAMA: Gestão da Execução Financeira, Contábil e de Controle Interno OBJETIVO: Aperfeiçoar osProcedimentos das Áreas de Execução Financeira, Contábil e deControle Interno, buscando Maior Eficiência e Eficácia do Gasto Público. PÚBLICO ALVO: População do Estado
 
+Ações Unid. Tipo 2005 Produto
+
 => Controladoria Preventiva Inspeção AT 5.649 Órgãos Públicos Inspecionados
 
 => Implementação e Aperfeiçoamento do Processo Unidade AT 2 Processo Aperfeiçoado de Execução Financeira e Contábil
@@ -1973,9 +2083,13 @@ PROGRAMA: Gestão da Execução Financeira, Contábil e de Controle Interno OBJE
 
 PROGRAMA: Gestão da Logística de Transporte OBJETIVO: Otimizar o Gerenciamento dos Meios de Transporte do Governo do Estado. PÚBLICO ALVO: Órgãos daAdministração Pública do Estado.
 
+Ações Unid. Tipo 2005 Produto
+
 => Administração e Manutenção da Logistica de Unidade AT 1 Serviço Mantido Transporte
 
 PROGRAMA: Gestão da Logistica de Transporte OBJETIVO: Otimizar o Gerenciamento dos Meios de Transporte doGoverno do Estado. PÚBLICO ALVO: Órgãos daAdministração Pública do Estado.
+
+Ações Unid. Tipo 2005 Produto
 
 =>Implantação e Implementação do Sistema de Unidade PJ 0 SistemaImplantado Gerenciamento da Logistica de Transporte
 
@@ -1993,6 +2107,8 @@ PROGRAMA: Gestão de Recursos Humanos OBJETIVO: Implementar a áreade Recursos H
 
 PÚBLICO ALVO: Órgão daAdministração Pública Estadual
 
+Ações Unid. Tipo 2005 Produto
+
 => Administração de Recursos Humanos Unidade AT 1 ServiçoGerenciado
 
 =>Formulação e Implementação da Política de Pessoa AT 2.500 Servidor Qualificado Qualificação do Servidor
@@ -2000,6 +2116,8 @@ PÚBLICO ALVO: Órgão daAdministração Pública Estadual
 => Formulação e Implementação do Programa de Unidade AT 1 Sistema Implantado Saúde e Segurançano Trabalho
 
 PROGRAMA: Gestão de Patrimônio OBJETIVO: Aperfeiçoar a Máquina Administrativa, incrementando os Mecanismos Legais, Operacionais, Administrativos e Tecnológicos necessários a Gestãode umEstado Moderno e Empreendedor. PÚBLICO ALVO: Órgãos doGoverno Estadual
+
+Ações Unid. Tipo 2005 Produto
 
 =>Administração e Gerenciamento dos Bens Unidade AT 1 Patrimônio Gerenciado Patrimoniais
 
@@ -2012,6 +2130,8 @@ PROGRAMA: Gestão de Patrimônio OBJETIVO: Aperfeiçoar a Máquina Administrativ
 =>Reforma de Edificações das Unidadesda M2 PJ 2.000 Unidade Reformada Administração
 
 PROGRAMA: Gestãode Suprimento OBJETIVO: Integração e Informatização de todas as Atividades necessárias paraa Operação e Gestão de Suprimentos. PÚBLICO ALVO: Órgãos daAdministração Pública do Estado.
+
+Ações Unid. Tipo 2005 Produto
 
 =>Administração e Gerenciamento de Suprimento Unidade AT 1 ServiçoMantido
 
@@ -2026,6 +2146,8 @@ A coragemde mudar
 <2Y
 
 PROGRAMA: Governo Eletrônico OBJETIVO: Viabilizar, Normatizar, Regulamentar e Coordenar a Gestão daInformatização, provendo osMeios para a Modernização e Desenvolvimento daAdministração Pública. PÚBLICO ALVO: Órgãos e Entidades daAdminisUaçâo Pública Estadual.
+
+Ações Unid. Tipo 2005 Produto
 
 => Aquisição e Desenvolvimento deSistemas de Unidade AT 2 SistemaImplantado Informação
 
@@ -2042,6 +2164,8 @@ PROGRAMA: Governo Eletrônico OBJETIVO: Viabilizar, Normatizar, Regulamentar e C
 => Modernização doParque Tecnológico do Percentual AT 25 Parque Modernizado Plano Diretor de Tecnologia de Informação
 
 PROGRAMA: Gestão de Informações para o Desenvolvimento Sócio-econòmico OBJETIVO: Produzir e difundir informações sócio-econômicas. PÚBLICO ALVO: Setores Públicoe Privadodo Estado
+
+Ações Unid. Tipo 2005 Produto
 
 PROGRAMA: Gestão de Informações para o Desenvolvimento Sécio-econômico OBJETIVO: Produzir e difundir informações sócio-econômicas. PÚBLICO ALVO: Setores Público e Privado do Estado
 
@@ -2061,6 +2185,8 @@ r--\—•^••~JÍ\ £?
 
 PROGRAMA: Desenvolvimento deEstratégias Governamentais OBJETIVO: Formular e implementar políticas e estratégias promotoras do fortalecimento polirjco-institucional e de desenvolvimento sócio-econômico. PÚBLICO ALVO: Órgãos eEntidades da Administração Pública Estadual esetor privado
 
+Ações Unid. Tipo 2005 Produto
+
 => Implementação da Política de atraçãode Investimentos Unidade AT 1 Política Implementada
 
 => Planejamento de Estratégias Governamentais Unidade AT ProjetoElaborado
@@ -2069,11 +2195,15 @@ PROGRAMA: Desenvolvimento deEstratégias Governamentais OBJETIVO: Formular e imp
 
 PROGRAMA: Integração Regional e Relações Fronteiriças OBJETIVO: Implementar projetos e articular ações promotoras da inserção do Estado nocontexto regional e comos Países vizinhos PÚBLICO ALVO: Órgãos e Entidades daAdministração Estadual e setor privado
 
+Ações Unid. Tipo 2005 Produto
+
 =>Elaboração de Projetos de Desenvolvimento Unidade PJ 15 Projeto Elaborado
 
 => Geração de Estudos de Espacializaçâo Unidade AT 15 Estudo Elaborado
 
 PROGRAMA: Integração Regional e Relações Fronteiriças OBJETIVO: Implementar projetos e articular ações promotoras dainserção doEstado nocontexto regional e com os Países vizinhos PÚBLICO ALVO: Órgãos e Entidades daAdministração Estadual e setor privado
+
+Ações Unid. Tipo 2005 Produto
 
 => Implementação de Políticas de Espacializaçâo Unidade AT 1 Política Implementada
 
@@ -2089,11 +2219,15 @@ Tipo de Programa: 3 Serviços ao Estado
 
 PROGRAMA: Gestão da Previdência Social do Estado de Roraima OBJETIVO: Assegurar aos Servidores Contribuintes e seus Dependentes os Benefícios Previdendários. PÚBLICO ALVO: Servidores Contribuintes Ativos. Inativos e seus Dependentes.
 
+Ações Unid. Tipo 2005 Produto
+
 =>Implementação da Previdência Socialao Unidade AT 1 Previdência Implementada Servidor Público Estadual
 
 MACRO-DIMENSÁO: Infra-Estrutura parao Desenvolvimento Tipode Programa: 1 Finallstico
 
 PROGRAMA: Telecomunicações parao Interior OBJETIVO: Integrar a População Através das Telecomunicações. PÚBLICO ALVO: População do Estado
+
+Ações Unid. Tipo 2005 Produto
 
 => Aparelhamento de Laboratório de Radiocomunicação Unidade AT 10 Instrumento Adquirido
 
@@ -2104,6 +2238,8 @@ PROGRAMA: Telecomunicações parao Interior OBJETIVO: Integrar a População Atr
 => Reforma dos Abrigos de TVs M2 PJ 200 Abrigos Reformados
 
 PROGRAMA: Elaboração e Execução de Obras Públicas OBJETIVO: Promover as Instituições com Instalações Físicas Adequadas para o seu Funcionamento PÚBLICO ALVO: Entidades daAdministração Pública Estadual
+
+Ações Unid. Tipo 2005 Produto
 
 => Construção do Prédio do Tribunal de Contas M2 PJ 2.750 Prédio construído
 
@@ -2121,6 +2257,8 @@ rÀ\_-\*s^ 30
 
 PROGRAMA: Geraçãode Energia Elétrica OBJETIVO: Ampliar a Capaddadede Geração de Energia Elétrica PÚBLICO ALVO: População do Estado
 
+Ações Unid. Tipo 2005 Produto
+
 =>Formulação e Implementação da Política de NMe PJ 4 PolíticaImplementada Energia no Estado Eventos
 
 => Manutenção Administrativa da Companhia Unidade AT 0 Órgão Administrado Energética de Roraima
@@ -2134,6 +2272,8 @@ PROGRAMA: Geraçãode Energia Elétrica OBJETIVO: Ampliar a Capaddadede Geraçã
 => Revitalização e Expansãodo Parque Térmico Kw PJ 2.950 Parque Expandido e Revitalizado
 
 PROGRAMA: Transmissão e Distribuição de Energia Elétrica OBJETIVO: Garantir a Manutenção e a Ampliação dosSistemas deTransmissão e Distribuição de Energia Elétrica PÚBLICO ALVO: População do Estado
+
+Ações Unid. Tipo 2005 Produto
 
 => Conservação de Energia Elétrica % AT 10 Reduçãode Perdas
 
@@ -2153,6 +2293,8 @@ A coragem de mudar
 
 3J
 
+Ações Unid. Tipo 2005 Produto
+
 => Fortalecimento e Desenvolvimento Institucional Unidade OA 0 Ação Implementada do Saneamento Básico
 
 => Implantação, Ampliação e Melhoria do Sistema Unidade PJ 1.962 Ligação Domicilar Efetuada de Abastecimento deÁgua
@@ -2162,6 +2304,8 @@ A coragem de mudar
 => Racionalização doConsumo deÁgua Percentual PJ 5 Volume deÁgua Economizado
 
 PROGRAMA: Infra-estrutura do Sistema Viário OBJETIVO: Promover a Consolidação e Ampliação de Malha Viária. PÚBLICO ALVO: População do Estado
+
+Ações Unid. Tipo 2005 Produto
 
 =>Construção de Aeroportos Unidade PJ 1 Aeroporto Construído
 
@@ -2205,11 +2349,15 @@ Unid. Tipo 2005 Produto
 
 PROGRAMA: Estratégia Institucional da Infra-estrutura OBJETIVO: Promover a Consolidação e Ampliação da Malha Viária. PÚBLICO ALVO: População do Estado
 
+Ações Unid. Tipo 2005 Produto
+
 => Gestão da Política de Infra-estrutura Unidade AT 0 ProjetoElaborado
 
 MACRO-DIMENSÃO: Produção Sustentável Tipode Programa: 1 Flnalistico
 
 PROGRAMA: Defesa Sanitária OBJETIVO: Assegurar a DefesaSanitária e a Inspaçãode Produtos de 0 igem Vege tal e Estimular a Expansão e a Modernização da Produção Vegetal. PÚBLICO ALVO: População do Estado.
+
+Ações Unid. Tipo 2005 Produto
 
 =>Prevenção e Controle de Doenças Unidade AT 400.000 Animal Assistido
 
@@ -2220,6 +2368,8 @@ PROGRAMA: Defesa Sanitária OBJETIVO: Assegurar a DefesaSanitária e a Inspaçã
 =>Serviço de Inspeçãoe Fiscalização Animal Unidade AT 808 InspeçãoRealizada
 
 PROGRAMA: Abastecimento Agroalimentar 3 OBJETIVO: Promover Ações queAsseguram a Regularização doAbastecimento Alimentar PÚBLICO ALVO: População do Estado
+
+Ações Unid. Tipo 2005 Produto
 
 => Ampliação daCapaddade deArmazenagem
 
@@ -2241,7 +2391,7 @@ rÃ\_--f^-J/í--i 33
 
 => Operadonalização do Sistemade Informação Unidade AT 1 Sistema Implantado de Mercado Agrícola
 
-PROGRAMA: Regularização Fundiária OBJETIVO: Proteger a Integridade doTerritório do Estado e Promover a Regularização Fundiária PÚBLICO ALVO: População Rural
+PROGRAMA: Regularização Fundiária OBJETIVO: Proteger a Integridade doTerritório do Estado e Promover a Regularização Fundiária PÚBLICO ALVO: População Rural Ações Unid. Tipo 2005 Produto
 
 => Assentamento e Reassentamento de Colonos Unidade PJ 3.702 Família Reassentada
 
@@ -2250,6 +2400,8 @@ PROGRAMA: Regularização Fundiária OBJETIVO: Proteger a Integridade doTerritó
 => Reestruturação Administrativa e Funcional do não tinha na PJ 0 Prédio Construído Instituto de Terras de Roraima folha
 
 PROGRAMA: Assistenda Técnica e Extensão Rural OBJETIVO: Garantir a Prestação de Assistenda Técnicade Qualidade aos Produtores Rurais. PÚBLICO ALVO: Produtores Rurais
+
+Ações Unid. Tipo 2005 Produto
 
 =>Adequação e Melhoria dos Escritórios de Imóvel PJ 28 Escritório Equipados Assistenda Técnica e Extensão Rural
 
@@ -2273,11 +2425,15 @@ r^\.-<^--\*"h/s 3N
 
 PROGRAMA: Desenvolvimento dos Setores Produtivos OBJETIVO: Melhorar o Desempenho dos Setores Produtivos. PÚBLICO ALVO: Empreendedores e Empresários
 
+Ações Unid. Tipo 2005 Produto
+
 => Apoio a Modernização Tecnológica Unidade PJ 9 Processo Modernizado
 
 => Apoio ao Empreendedorismo Pessoa PJ 3.000 Empreendedor Apoiado
 
 PROGRAMA: Desenvolvimento dos Setores Produtivos OBJETIVO: Melhorar o Desempenho dos SetoresProdutivos. PÚBLICO ALVO: Empreendedores e Empresários
+
+Ações Unid. Tipo 2005 Produto
 
 =>Apoio ao Fortalecimento dos Sub-setores Pessoa PJ 2.000 Empreendedor Beneficiado Comércio e Serviços
 
@@ -2311,7 +2467,7 @@ A coragemde mudar
 
 => Promoção e Desenvolvimento do Turismo Percentagem PJ 5 Fluxo Turístico Incrementado
 
-PROGRAMA: Desenvolvimento doAgronegòdo OBJETIVO: Contribuir para a Expansão da Produção por Meio daGeração de Excedentes para o Consumo Interno e Exportação. PÚBLICO ALVO: População do Estado
+PROGRAMA: Desenvolvimento doAgronegòdo OBJETIVO: Contribuir para a Expansão da Produção por Meio daGeração de Excedentes para o Consumo Interno e Exportação. PÚBLICO ALVO: População do Estado Ações Unid. Tipo 2005 Produto
 
 =>Apoio a Indução das Ações de Desenvolvimento Pessoa PJ 650 Empreendedor Benefidado doAgro negócio
 
@@ -2351,6 +2507,8 @@ A coragem de mudar
 
 PROGRAMA: Fortaledmento da Agropecuária Familiar OBJETIVO: Estimular a Expansão e a Modernização daProdução Animal e Vegetal. PÚBLICO ALVO: População do Estado
 
+Ações Unid. Tipo 2005 Produto
+
 => Apoio ao Desenvolvimento da Agricultura Pessoa AT 50 Produtor Atendido Familiar
 
 =>Formulação e Implantação de Projetos de Pessoa AT 500 Produtor Assistido Fortaledmento do Extrativismo
@@ -2363,11 +2521,15 @@ PROGRAMA: Fortaledmento da Agropecuária Familiar OBJETIVO: Estimular a Expansã
 
 PROGRAMA: Estratégia Institucional Integrada para o Desenvolvimento daProdução OBJETIVO: Estimular a Expansão e a Modernização da Produção Agropecuária. PÚBLICO ALVO: População do Estado.
 
+Ações Unid. Tipo 2005 Produto
+
 => Gestão do Programa de Desenvolvimento Unidade PJ 600 Propriedade Assistida Institucional Integrado da Produção Agropecuária.
 
 Tipo de Programa: 2 Gestão de Políticas Públicas
 
 PROGRAMA: Gestão de Políticas de DesenvolvimentoEconômico OBJETIVO: Planejar, Organizar, Dirigir, Orientar, Supervisionar, Executar, Controlar e Avaliar as Políticas de Desenvolvimento Econômico do Estado. PÚBLICO ALVO: População do Estado
+
+Ações Unid. Tipo 2005 Produto
 
 =>Formulação de Políticas de Desenvolvimento Unidade PJ 0 Plano Implementado Econômico
 
@@ -2386,6 +2548,8 @@ Unid. Tipo 2005 Produto
 => Aparelhamento da Fundaçãodo Meio Percentual PJ 25 PrédioAparelhado Ambiente, Ciência e Tecnlogia de Roraima
 
 PROGRAMA: GestãoAmbiental Integrada e Desenvolvimento Sustentável OBJETIVO: Fortalecer e Ampliar os Mecanismos deGestão Ambiental e Viabilizar a Adoção de Modelos de Desenvolvimento Sustentável no Estado. PÚBLICO ALVO: População do Estado
+
+Ações Unid. Tipo 2005 Produto
 
 =>Capacitação Ambiental Pessoa AT 40 Pessoa Capacitada
 
@@ -2407,6 +2571,8 @@ MACRO-DIMENSÀO: Inclusão Social e Cidadania Tipo de Programa: 1 Finalístico
 
 PROGRAMA: Defesa Civil OBJETIVO: Prevenir e Minimizar Desastres, Socorrer e Assistir àsPopulações Atingidas e Recuperar Áreas Afetadas PÚBLICO ALVO: População do Estado
 
+Ações Unid. Tipo 2005 Produto
+
 =>Execução das Atividades de DefesaCivil Pessoa AT 1.800 Pessoa Atendida
 
 Polócio Senador HélioCompôs - Praça do Centro Cívico - Ceniro - Boa Vista- Roroimo - Brasil - CEP69.301-380 WM Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 ILebb - III- 23/7/2004 -15:18:11 GOVERNO DE RORAIn
@@ -2417,11 +2583,15 @@ A—^-Jh, 3$
 
 PROGRAMA: Desenvolvimento da Educação Profissional OBJETIVO: Implantar a Rede de Educação Profissional PÚBLICO ALVO: População do Estado
 
+Ações Unid. Tipo 2005 Produto
+
 => Manutenção e Fortalecimento da Educação Unidade AT 7 Unidade Atendida Profissional
 
 => Melhoria da Rede Física da Educação Unidade AT 2 Unidade Construída Profissional
 
 PROGRAMA: Qualificação de Profissionais para a Educação OBJETIVO: Habilitar e Capadtar os Profissionais da Área deEducação para oAperfeiçoamento do Ensino Público PÚBLICO ALVO: Docentes e Técnicos
+
+Ações Unid. Tipo 2005 Produto
 
 => Capacitação e Habilitação de Profissionais Pessoa AT 7.104 Profissional habilitado para a Educação
 
@@ -2430,6 +2600,8 @@ PROGRAMA: Qualificação de Profissionais para a Educação OBJETIVO: Habilitar 
 => Habilitação e Capacitação de Profissionais do Pessoa AT 555 Profissionais Habilitados Ensino Fundamental para a Educação
 
 PROGRAMA: Desenvolvimento da Educação Física, Desporto e do Lazer OBJETIVO: Contribuir para a Inserção Social, a Melhoria daQualidade de Vida e a Formação da Cidadania PÚBLICO ALVO: Aluno
+
+Ações Unid. Tipo 2005 Produto
 
 => Construção de Unidades e Setores Esportivos Unidade PJ 4 Unidade Construída
 
@@ -2447,6 +2619,8 @@ A coragem de mudar
 
 t\-~^d\* 35
 
+Ações Unid. Tipo 2005 Produto
+
 => Ampliação deUnidades e Áreas de Lazer Unidade PJ 5 Unidade Ampliada Componentes do Patrimônio Cultural
 
 => Ampliação doAcervo Bibliográfico para Unidade PJ 3 Biblioteca Atendida Biblioteca Pública
@@ -2461,7 +2635,7 @@ t\-~^d\* 35
 
 =>Reforma de Unidades e Áreas de Lazer Unidades PJ 0 Unidades Reformadas Componentes do Patrimônio Cultural
 
-PROGRAMA: Gestão do Sistema Penitenciário OBJETIVO: Aperfeiçoar o Modelo Penitenciário e Promover;i Reintegração do Preso à Sodedade PÚBLICO ALVO: População Carcerária
+PROGRAMA: Gestão do Sistema Penitenciário OBJETIVO: Aperfeiçoar o Modelo Penitenciário e Promover;i Reintegração do Preso à Sodedade PÚBLICO ALVO: População Carcerária Ações Unid. Tipo 2005 Produto
 
 =>Ampliação de Unidades Prisionais Unidade PJ 0 Unidade Ampliada
 
@@ -2507,6 +2681,8 @@ HO
 
 PROGRAMA: Segurança e Defesado Cidadão OBJETIVO: PÚBLICO ALVO: População doEstado
 
+Ações Unid. Tipo 2005 Produto
+
 =>Gestão Estadual da Política Antidroga Pessoa AT 148.000 Cidadão Atendido
 
 =>Identificação Civil Unidade AT 43.200 Carteirade Identificação Expedida
@@ -2537,6 +2713,8 @@ PROGRAMA: Vigilânda, Prevenção e Controle de Doenças U OBJETIVO: Reduzir a I
 
 PÚBLICO ALVO: População do Estado
 
+Ações Unid. Tipo 2005 Produto
+
 => Implementação das Políticas deVigilância Unidade AT 15 Política Implementada Epídemiológica
 
 => Implementação dasPolíticas de Vigilância Unidade AT 38 Melhoria dos Indicadores Sanitária
@@ -2545,11 +2723,11 @@ PROGRAMA: Vigilância, Prevenção e Controle de Doenças 3 OBJETIVO: Reduzir a 
 
 PÚBLICO ALVO: População doEstado
 
+Ações Unid. Tipo 2005 Produto
+
 => Implementação doAtendimento Continuo e Unidade AT 440.000 Procedimento Realizado Integral a Familia e a Comunidade
 
-=> Implementação doPrograma Vigilânda, Unidade AT 60 Política Implementada Prevenção e Controle de Doenças PROGRAMA: Habitações de Interesse Sodal OBJETIVO: Permitir o Acesso a Moradia visando a Redução doDéficit Habitadonal de acordo com a LOAS. PÚBLICO ALVO: Famílias carentes Ações Unid Tipo 2005 Produto => Administração e Fiscalização da Construção m1 PJ 900 LotesRegularizados de Casas Populares => Apoio a Melhoria da Habitação de Interesse Unidade PJ 4.750 Habitação Melhorada Social => Apoio a Regularização deLotes e Habitações m' PJ 5.000 Lotes Regularizados Urbanas => Apoio Técnico Social Pessoa AT 900 Pessoa Beneficiada => Construção de Habitações de Interesse Social Unidade PJ 900 Casa construída PROGRAMA: Integração das Políticas de Geração de Trabalho, Emprego e Renda OBJETIVO: Ampliar as Oportunidades de Trabalho e Renda. PÚBLICO ALVO: Pessoasem Idade Economicamente Ativa (Pessoas Desempregadas)
-
-=>AparelhamentoeReaparelhamentodas Unidade AT 0 Unidade Adequada e Equipada Unidades de Atendimento. => Apoio a Geração deTrabalho, Emprego e Pessoa PJ 3.959 Pessoa Beneficiada Renda PROGRAMA: Integração das Políticas deGeração de Trabalho, Emprego e Renda
+=> Implementação doPrograma Vigilânda, Unidade AT 60 Política Implementada Prevenção e Controle de Doenças PROGRAMA: Habitações de Interesse Sodal OBJETIVO: Permitir o Acesso a Moradia visando a Redução doDéficit Habitadonal de acordo com a LOAS. PÚBLICO ALVO: Famílias carentes Ações Unid Tipo 2005 Produto => Administração e Fiscalização da Construção m1 PJ 900 LotesRegularizados de Casas Populares => Apoio a Melhoria da Habitação de Interesse Unidade PJ 4.750 Habitação Melhorada Social => Apoio a Regularização deLotes e Habitações m' PJ 5.000 Lotes Regularizados Urbanas => Apoio Técnico Social Pessoa AT 900 Pessoa Beneficiada => Construção de Habitações de Interesse Social Unidade PJ 900 Casa construída PROGRAMA: Integração das Políticas de Geração de Trabalho, Emprego e Renda OBJETIVO: Ampliar as Oportunidades de Trabalho e Renda. PÚBLICO ALVO: Pessoasem Idade Economicamente Ativa (Pessoas Desempregadas) Ações Unid. Tipo 2005 Produto =>AparelhamentoeReaparelhamentodas Unidade AT 0 Unidade Adequada e Equipada Unidades de Atendimento. => Apoio a Geração deTrabalho, Emprego e Pessoa PJ 3.959 Pessoa Beneficiada Renda PROGRAMA: Integração das Políticas deGeração de Trabalho, Emprego e Renda
 
 ^ OBJETIVO: Ampliar as Oportunidades de Trabalho e Renda. PÚBLICO ALVO: Pessoas em Idade Economicamente Ativa (Pessoas Oesempregadas) Unid. Tipo 2005 Produto
 
@@ -2565,9 +2743,7 @@ Unidade Adequada e => Gestão do Programa Integração das Políticas Unidade AT
 
 => Implementação do Programa Bolsa Qualificação Pessoa PJ Pessoa Qualificada 6.000 => Implementação do Programa Estadual de Pessoa PJ Qualificação e Requalificação Profissional Pessoa Beneficiada AT 6.300 => Inteimediação deMão-de-Obra e Seguro Pessoa Unidade PJ Unidade Adequada e => Reforma das Unidades de Atendimento para Equipada Geração de Trabalho, Emprego e Renda PROGRAMA: Proteção e Defesa dos Direitos da Criança e do Adolescente OBJETIVO: Garantir aDefesa dos Direitos da Criança edo Adolescente mediante Ações Preventivas ede Medidas Sócios Educativas para Autores eAtos Infracionários de Natureza Grave. PÚBLICO ALVO: Crianças eAdolescentes de 0a18 Anos em Situação de Risco Sodal Unid. Tipo 2005 Produto PJ 0 Unidade Aparelhada e >Aparelhamento e Reapareihamento de Unidade Unidades de Atendimento à Criança e ao Adolescente Criança e/ou Adolescente AT 30.000 => Apoio Técnico e Financeiro aos Municípios e Pessoa Atendidos Organizações Não Governamentais -ONG's, para Execução deAções deProteção e Prevenção àCriança e ao Adolescente Pessoa Atendida Pessoa AT 22 => Atendimento em Parcerias à Criança e ao Adolescente com outros Órgãos Unidade Construída => Construção das Unidades de Atendimento à Unidade PJ Criança e aoAdolescente Pessoa Atendida => Gestão do Programa Proteção e Defesa dos Pessoa AT Oireitos daCriança e doAdolescente PROGRAMA: Proteção e Defesa dos Direitos da Criança edo Adolescente ....^«c^ OBJETIVO: Garantir aDefesa dos Direitos da Criança edo Adolescente mediante Ações Preventivas ede Medidas Sócios Educativas para Autores e Atos Infracionários de Natureza Grave. PÚBLICO ALVO Crianças eAdolescentes de 0a18 Anos em Situação de Risco Social Tipo 2005 Produto Ações Unid. 4 Conselho Implantado => Implantação deConselhos Municipais dos Unidade PJ Direitos daCriança e doAdolescente - CMDCA"s e Conselhos Tutelares - CTs Pessoa Atendida PJ 113 => Implementação deMedidas Sócio-Educativas Pessoa para Adolescente Autor de Ato Infracionàrio Pessoa Atendida AT 2.846 => Prevenção e Proteção Social àCriança e ao Pessoa Adolescente Unidade Reformada => Reforma dasUnidades de Atendimento à Unidade AT Criança e aoAdolescente.
 
-PROGRAMA: Proteção e Segurança aoConsumidor OBJETIVO: Divulgar e Fiscalizar osDireitos do Consumidor àSodedade. PÚBLICO ALVO: População doEstado Unid. Tipo 2005 Produto Ações Consumidor Atendido => Defesa dos Interesses doConsumidor Pessoa AT 200.000 AT 2.500 Estabelecimento Fiscalizado => Fiscalização da Qualidade e Produtos Pré- Unidade Medidos ftn Instrumento Aferido => Serviço de Metrologia Legal Unidade AT ^.suu PROGRAMA: Desenvolvimento daEducação Superior OBJETIVO: Proporcionar aFormação em Nível Superior dos Profissionais para aEducação eSegurança Publica. PÚBLICO ALVO: População do Estado
-
-SpliaçãodeUnidadesEducacionaisda Unidade PJ 1 Unidades Ampliadas %%&££• Reapareihamento das Unidade PJ 3 Unidade Aparelhada
+PROGRAMA: Proteção e Segurança aoConsumidor OBJETIVO: Divulgar e Fiscalizar osDireitos do Consumidor àSodedade. PÚBLICO ALVO: População doEstado Unid. Tipo 2005 Produto Ações Consumidor Atendido => Defesa dos Interesses doConsumidor Pessoa AT 200.000 AT 2.500 Estabelecimento Fiscalizado => Fiscalização da Qualidade e Produtos Pré- Unidade Medidos ftn Instrumento Aferido => Serviço de Metrologia Legal Unidade AT ^.suu PROGRAMA: Desenvolvimento daEducação Superior OBJETIVO: Proporcionar aFormação em Nível Superior dos Profissionais para aEducação eSegurança Publica. PÚBLICO ALVO: População do Estado Ações Unid. Tipo 2005 Produto SpliaçãodeUnidadesEducacionaisda Unidade PJ 1 Unidades Ampliadas %%&££• Reapareihamento das Unidade PJ 3 Unidade Aparelhada
 
 Palácio Senador Hélio Campos - Praçado Ceniro Cívico -Ceniro - Boa Vista - Roraima • Brasil -CEP 69.301-380 Tels.: (095| 623-1663/ 623-1979/ 623-1410- Fox: (095) 623-2410 ILebb - III - 23/7/2004 -15:18:11 GOVERNO DE RORAIA
 
@@ -2575,17 +2751,9 @@ A coragem de mudai
 
 M5
 
-Unidades Educacionais da Educação Superior PROGRAMA: Desenvolvimento da Educação Superior OBJETIVO: Proporcionar a Foimação em Nível Superior dos Profissionais para a Educação e Segurança Pública. PÚBLICO ALVO: População do Estado
+Unidades Educacionais da Educação Superior PROGRAMA: Desenvolvimento da Educação Superior OBJETIVO: Proporcionar a Foimação em Nível Superior dos Profissionais para a Educação e Segurança Pública. PÚBLICO ALVO: População do Estado Ações Unid. Tipo 2005 Produto => Apoio a Pesquisa e Produção Cientifica Unidade PJ 5 Pesquisa Apoiada Docente e Discente => Construção de Unidades Educacionais da Unidade PJ 7 Unidade Construída Educação Superior => Formação Continuada para Docentesda Pessoa PJ 751 Professor Habilitado e Educação Superior Atualizado => Formação e Capacitação dos Profissionais do Pessoa PJ 2.500 Profissionais Habilitados Sistema de Segurança e Defesa Social e/ouCapadtados => Formação Superior em Segurançae Cidadania Pessoa PJ 745 Profissionais Formados => Formação Superior para Docente da Educação Pessoa PJ 1.670 Professor Habilitado Superior => Formulação e Implementação da Política de Percentual AT 70 Política Implementada Educação Superior => Realização de Cursosde Extensãoe Pós- Pessoa PJ 105 Profissional Capacitado e Graduação Habilitado => Reforma das Unidades Educacionais da Unidade PJ 3 Unidade Reformada Educação Superior PROGRAMA: Segurança Alimentar OBJETIVO: AtenderFamílias necessitadasque diariamente sofremcom a Fomee com a Pobreza. PÚBLICO ALVO: Pessoas Carentes. Ações Unid. Tipo 2005 Produto => Gestão do Programa Segurança Alimentar Unidade AT 1 Transferênda de Renda com SegurançaAlimentar Garantidíi => ValeAlimentação e Transferênda de Renda Pessoa PJ 45.000 Pessoa Beneficiada PROGRAMA: AtençãoIntegral a Saúde OBJETIVO: Promover o AcessoOrganizíidonal da População aosServiços de Saúde Ambulatorial e Hospitalar da Rede do SUS. Ações Unid. Tipo 2005 Produto => Ampliação de Unidades de Saúde Unidade PJ 1 Unidade Ampliada => Aparelhamento e Reapareihamento de Unidade PJ 5 Unidade Equipada Unidades de Saúde => Apoio as Relações Comunitárias Pessoa AT 1.650 Pessoa Atendida => Atendimento Especializado em Saúde Pessoa AT 0 Pessoa Atendida => Construção de Unidades de Saúde Unidade PJ 4 Unidade Construída => Implementação dos ServiçosLaboratoriais e Unidade AT 80.000 Coleta Realizada Hemoderivados => Implementação e Melhoria dos Serviços de Unidade AT 60 Unidade Atendida Atenção Mêdico-Hospitalares =>Reforma de Unidades de Saúde Unidade PJ 5 Unidade Reformada
 
-=> Apoio a Pesquisa e Produção Cientifica Unidade PJ 5 Pesquisa Apoiada Docente e Discente => Construção de Unidades Educacionais da Unidade PJ 7 Unidade Construída Educação Superior => Formação Continuada para Docentesda Pessoa PJ 751 Professor Habilitado e Educação Superior Atualizado => Formação e Capacitação dos Profissionais do Pessoa PJ 2.500 Profissionais Habilitados Sistema de Segurança e Defesa Social e/ouCapadtados => Formação Superior em Segurançae Cidadania Pessoa PJ 745 Profissionais Formados => Formação Superior para Docente da Educação Pessoa PJ 1.670 Professor Habilitado Superior => Formulação e Implementação da Política de Percentual AT 70 Política Implementada Educação Superior => Realização de Cursosde Extensãoe Pós- Pessoa PJ 105 Profissional Capacitado e Graduação Habilitado => Reforma das Unidades Educacionais da Unidade PJ 3 Unidade Reformada Educação Superior PROGRAMA: Segurança Alimentar OBJETIVO: AtenderFamílias necessitadasque diariamente sofremcom a Fomee com a Pobreza. PÚBLICO ALVO: Pessoas Carentes.
-
-=> Gestão do Programa Segurança Alimentar Unidade AT 1 Transferênda de Renda com SegurançaAlimentar Garantidíi => ValeAlimentação e Transferênda de Renda Pessoa PJ 45.000 Pessoa Beneficiada PROGRAMA: AtençãoIntegral a Saúde OBJETIVO: Promover o AcessoOrganizíidonal da População aosServiços de Saúde Ambulatorial e Hospitalar da Rede do SUS.
-
-=> Ampliação de Unidades de Saúde Unidade PJ 1 Unidade Ampliada => Aparelhamento e Reapareihamento de Unidade PJ 5 Unidade Equipada Unidades de Saúde => Apoio as Relações Comunitárias Pessoa AT 1.650 Pessoa Atendida => Atendimento Especializado em Saúde Pessoa AT 0 Pessoa Atendida => Construção de Unidades de Saúde Unidade PJ 4 Unidade Construída => Implementação dos ServiçosLaboratoriais e Unidade AT 80.000 Coleta Realizada Hemoderivados => Implementação e Melhoria dos Serviços de Unidade AT 60 Unidade Atendida Atenção Mêdico-Hospitalares =>Reforma de Unidades de Saúde Unidade PJ 5 Unidade Reformada
-
-PROGRAMA: Desenvolvimento da Educação Básica OBJETIVO: Desenvolver e fortalecer o ensino comcondições de qualidade nosdiversos níveis e modalidades PÚBLICO ALVO População dicente
-
-=> Administração de RecursosHumanos do Pessoa AT 6.500 Profissional Remunerado Magistério => Administração de Recursos Humanos Técnico Pessoa AT 2.500 Pessoal Remunerado Administrativo => Ampliação de Unidades Educacionais Unidade AT 46 Unidade Ampliada
+PROGRAMA: Desenvolvimento da Educação Básica OBJETIVO: Desenvolver e fortalecer o ensino comcondições de qualidade nosdiversos níveis e modalidades PÚBLICO ALVO População dicente Ações Unid. Tipo 2005 Produto => Administração de RecursosHumanos do Pessoa AT 6.500 Profissional Remunerado Magistério => Administração de Recursos Humanos Técnico Pessoa AT 2.500 Pessoal Remunerado Administrativo => Ampliação de Unidades Educacionais Unidade AT 46 Unidade Ampliada
 
 rj^ => Ampliação de Unidades Educacionais do Unidade PJ 29 UnidadeAmpliada Ensino Fundamental => Construção de Unidades Educacionais Unidade PJ 9 Unidades construídas => Construção de Unidades Educacionais do Unidade PJ 2 Unidade Construída
 
@@ -2597,17 +2765,9 @@ rÀ-^s^ MM
 
 Ensino Fundamental
 
-PROGRAMA: Desenvolvimento da Educação Básica OBJETIVO: Desenvolver e fortalecer o o comcondições de qualidade nos diversos níveis e modalidades PÚBLICO ALVO: População dicente
+PROGRAMA: Desenvolvimento da Educação Básica OBJETIVO: Desenvolver e fortalecer o o comcondições de qualidade nos diversos níveis e modalidades PÚBLICO ALVO: População dicente Ações Unid. Tipo 2005 Produto => Formulação e Gestãoda Política Educacional Percentual AT 60 Política Formulada => Implantação e Implementação do Programa de Pessoa AT 51.803 Aluno Beneficiado Inclusão Digital => Manutenção e Fortalecimento da Educação à Pessoa AT 16.200 Aluno Benefidado Distância => Manutenção e Fortaledmento da Educação de Unidade AT 150 Unidade Mantida Jovens e Adultos => Manutenção e Fortaledmento da Educação Unidade AT 3 Unidade Mantida Espedal => Manutenção e Fortaledmento da Educação Unidade AT 210 Unidade Mantida Indígena => Manutenção e Fortaledmento da Educação Unidade AT 16 Unidade Mantida Infantil => Manutenção e Fortalecimento da Educação no Unidade AT 361 Unidade Mantida Campo => Manutenção e Fortalecimento do Ensino Unidade AT 485 Unidade Mantida Fundamental => Manutenção e Fortalecimento do Ensino Unidade AT 73 Unidade Mantida Fundamental para a Educação Especial => Manutenção e Fortalecimento do Ensino Unidade AT 212 Unidade Mantida Fundamental para a Educação Indígena => Manutenção e Fortalecimento do Ensino Médio Unidade AT 35 Unidade Mantida => Manutenção e Fortalecimento do Programa de Pessoa AT 122.800 Aluno Atendido Assistência ao Educando =>Reforma de Unidades Educadonais Unidade AT 82 Unidade Reformada =>Reforma de Unidades Educacionais do Ensino Unidade AT 16 Unidade Reformada Fundamental
 
-=> Formulação e Gestãoda Política Educacional Percentual AT 60 Política Formulada => Implantação e Implementação do Programa de Pessoa AT 51.803 Aluno Beneficiado Inclusão Digital => Manutenção e Fortalecimento da Educação à Pessoa AT 16.200 Aluno Benefidado Distância => Manutenção e Fortaledmento da Educação de Unidade AT 150 Unidade Mantida Jovens e Adultos => Manutenção e Fortaledmento da Educação Unidade AT 3 Unidade Mantida Espedal => Manutenção e Fortaledmento da Educação Unidade AT 210 Unidade Mantida Indígena => Manutenção e Fortaledmento da Educação Unidade AT 16 Unidade Mantida Infantil => Manutenção e Fortalecimento da Educação no Unidade AT 361 Unidade Mantida Campo => Manutenção e Fortalecimento do Ensino Unidade AT 485 Unidade Mantida Fundamental => Manutenção e Fortalecimento do Ensino Unidade AT 73 Unidade Mantida Fundamental para a Educação Especial => Manutenção e Fortalecimento do Ensino Unidade AT 212 Unidade Mantida Fundamental para a Educação Indígena => Manutenção e Fortalecimento do Ensino Médio Unidade AT 35 Unidade Mantida => Manutenção e Fortalecimento do Programa de Pessoa AT 122.800 Aluno Atendido Assistência ao Educando =>Reforma de Unidades Educadonais Unidade AT 82 Unidade Reformada =>Reforma de Unidades Educacionais do Ensino Unidade AT 16 Unidade Reformada Fundamental
-
-PROGRAMA: Assistência Sodal OBJETIVO: Promover AçõesConjuntas para garantir o Atendimento dasNecessidades Básicas das Populações em Situação de Risco Sodal. PÚBLICO ALVO: Pessoa emSituação deRisco Sodal
-
-=> Aparelhamento das Unidades de Assislênda Unidade AT 0 Unidade Aparelhada Social => Apoio Financeiro para Ações Sodais Unidade PJ 20 Projeto Apoiado Descentralizadas da Assistência Sodal => Atendimento Sodal às Pessoas e Famílias em Pessoas AT 30.410 Pessoa Beneficiada Situação de Vulnerabilidade => Construção de Unidades de Atendimento Social Unidade PJ 1 Unidade Construída => Gestãodo Programa AssistênciaSocial Unidade AT 6 GestãoApoiada =>Reforma de Unidades de Atendimento Social Unidade PJ 1 Unidade Reformada PROGRAMA: Estratégia Institucional Integrada para o Desenvolvimento Social OBJETIVO: Integrar Políticas Públicas para o Desenvolvimento Social. PÚBLICO ALVO: Pessoas emSituação deRisco Sodal.
-
-=> Desenvolvimento Social Pessoa PJ 0 Pessoa Beneficiada PROGRAMA: Gestão das Políticas de Etnodesenvolvimento OBJETIVO: Promover Açõesque assegurem o Crescimento e Desenvolvimento da Produção nas Comunidades Indígenas. PÚBLICO ALVO: Comunidades Indígenas
-
-=> Apoio as Ações de Saúde Indígena Unidade AT 70 Comunidade Indígena Atendida => Apoio as AçõesSodais aos Povos Indígenas Unidade AT 40 Comunidade Atendida
+PROGRAMA: Assistência Sodal OBJETIVO: Promover AçõesConjuntas para garantir o Atendimento dasNecessidades Básicas das Populações em Situação de Risco Sodal. PÚBLICO ALVO: Pessoa emSituação deRisco Sodal Ações Unid. Tipo 2005 Produto => Aparelhamento das Unidades de Assislênda Unidade AT 0 Unidade Aparelhada Social => Apoio Financeiro para Ações Sodais Unidade PJ 20 Projeto Apoiado Descentralizadas da Assistência Sodal => Atendimento Sodal às Pessoas e Famílias em Pessoas AT 30.410 Pessoa Beneficiada Situação de Vulnerabilidade => Construção de Unidades de Atendimento Social Unidade PJ 1 Unidade Construída => Gestãodo Programa AssistênciaSocial Unidade AT 6 GestãoApoiada =>Reforma de Unidades de Atendimento Social Unidade PJ 1 Unidade Reformada PROGRAMA: Estratégia Institucional Integrada para o Desenvolvimento Social OBJETIVO: Integrar Políticas Públicas para o Desenvolvimento Social. PÚBLICO ALVO: Pessoas emSituação deRisco Sodal. Ações Unid. Tipo 2005 Produto => Desenvolvimento Social Pessoa PJ 0 Pessoa Beneficiada PROGRAMA: Gestão das Políticas de Etnodesenvolvimento OBJETIVO: Promover Açõesque assegurem o Crescimento e Desenvolvimento da Produção nas Comunidades Indígenas. PÚBLICO ALVO: Comunidades Indígenas Ações Unid. Tipo 2005 Produto => Apoio as Ações de Saúde Indígena Unidade AT 70 Comunidade Indígena Atendida => Apoio as AçõesSodais aos Povos Indígenas Unidade AT 40 Comunidade Atendida
 
 Palácio Senador Hélio Campos - Praço do Ceniro Cívico - Ceniro - Boo Visla - Roraima - Brasil - CEP 69.301-380 Tels.:(095) 623-1663/ 623-1979/ 623-1410- Fax: (095)623-2410 ILebb - III - 23/7/2O04 -15:18:11 GOVERNO DE RORAM
 
@@ -2615,11 +2775,7 @@ A coragem de mudar
 
 M9
 
-=> Fomento as Atividades Produtivas Auto Unidade AT 253 Comunidades Indígenas Sustentáveis emTerras Indígenas Atendidas PROGRAMA: Gestãodas Políticas de Etnodesenvolvimento OBJETIVO: Promover Ações que assegurem oCrescimento e Desenvolvimento da Produção nas Comunidades Indígenas. PÚBLICO ALVO: Comunidades Indígenas
-
-=> Promoção da Identidade Étnica e Patrimônio Unidade AT 32 Comunidade Beneficiada Sócio-Cultural dos Povos Indígenas. Tipo de Programa: 2 Gestão de Políticas Públicas PROGRAMA: Gestão da Política de Saúde OBJETIVO: Organizar em 100% a Assistência a Saúde de Forma Regionalizada e Hierarquizada no Estado. PÚBLICO ALVO: População do Estado
-
-=> Formulação e Implementação da Política de Unidade AT 1 Política Implementada Saúde =>Gestão doProcesso de Descentralização e Unidade AT 15 Município Benefidado
+=> Fomento as Atividades Produtivas Auto Unidade AT 253 Comunidades Indígenas Sustentáveis emTerras Indígenas Atendidas PROGRAMA: Gestãodas Políticas de Etnodesenvolvimento OBJETIVO: Promover Ações que assegurem oCrescimento e Desenvolvimento da Produção nas Comunidades Indígenas. PÚBLICO ALVO: Comunidades Indígenas Ações Unid. Tipo 2005 Produto => Promoção da Identidade Étnica e Patrimônio Unidade AT 32 Comunidade Beneficiada Sócio-Cultural dos Povos Indígenas. Tipo de Programa: 2 Gestão de Políticas Públicas PROGRAMA: Gestão da Política de Saúde OBJETIVO: Organizar em 100% a Assistência a Saúde de Forma Regionalizada e Hierarquizada no Estado. PÚBLICO ALVO: População do Estado Ações Unid. Tipo 2005 Produto => Formulação e Implementação da Política de Unidade AT 1 Política Implementada Saúde =>Gestão doProcesso de Descentralização e Unidade AT 15 Município Benefidado
 
 T>
 

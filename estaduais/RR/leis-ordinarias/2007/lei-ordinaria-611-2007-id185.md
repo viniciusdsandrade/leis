@@ -17,6 +17,8 @@ baixado_em: 2026-10-13
 
 M-
 
+LEI N° 611 DE 22 DE AGOSTO DE 2007.
+
 "Cria o Centro Estadual de Formação dos Profissionais da Educação de Roraima - CEFORR, e dá outras providências".
 
 0 GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembléia Legislativa aprovou e eu sanciono a seguinte Lei:
@@ -72,6 +74,8 @@ Palácio Senador Hélio Campos/RR, 22 de agosto de 2007.
 OTTOMAR DE SOUSAFTNTO Governador do Estado de Roraima
 
 10/8/2007 09:38:28
+
+LEI N° 611 DE 22 DE AGOSTO DE 2007.
 
 ANEXO ÚNICO
 

@@ -25,15 +25,11 @@ O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARAÍBA; Faço saber que o
 
 **Art. 1o** Ficam extintos os cargos de provimento em comissão abaixo mencionados, criados na Lei n° 8.186, de 16 de março de 2007, integrantes da estrutura organizacional da Secretaria de Estado da Saúde:
 
-Cargos Símbolo Quantidade Diretor Geral do Hospital e Maternidade Severino Viriato CSS-3 01 Diretor Técnico do Hospital e Maternidade Severino Viriato CSS-4 01
-
-Hospital e Maternidade Severino Viriato CSS-6 01 Chefe do Núcleo Financeiro do Hospital e Maternidade Severino Viriato CSS-6 01
+Cargos Símbolo Quantidade Diretor Geral do Hospital e Maternidade Severino Viriato CSS-3 01 Diretor Técnico do Hospital e Maternidade Severino Viriato CSS-4 01 Chefe do Núcleo de Recursos Humanos do Hospital e Maternidade Severino Viriato CSS-6 01 Chefe do Núcleo Financeiro do Hospital e Maternidade Severino Viriato CSS-6 01
 
 **Art. 2°** Ficam criados e integrados à estrutura organizacional do Poder Executivo Estadual os cargos, de provimento em comissão, abaixo especificados, com a remuneração constante na Lei n° 8.186, de 16 de março de 2007:
 
-Cargos Sim bolo Quantidade Diretor Geral do Hospital Infantil Noaldo Leite CSS-2 01 Diretor Técnico do Hospital Infantil Noaldo Leite CSS-3 01 Chefe do Núcleo de Enfermagem do Hospital Infantil Noaldo Leite CSS-5 01 Chefe do Núcleo Médico do Hospital Infantil Noaldo Leite CSS-5 01 Diretor Administrativo do Hospital Infantil Noaldo Leite CSS-3 01 Chefe do Núcleo de Material e Patrimônio do Hospital Infantil Noaldo Leite CSS-5 01 Chefe do Núcleo Financeiro do Hospital . Infantil Noaldo Leite CSS-5 01
-
-Hospital Infantil Noaldo I.:eite CSS-5 01
+Cargos Sim bolo Quantidade Diretor Geral do Hospital Infantil Noaldo Leite CSS-2 01 Diretor Técnico do Hospital Infantil Noaldo Leite CSS-3 01 Chefe do Núcleo de Enfermagem do Hospital Infantil Noaldo Leite CSS-5 01 Chefe do Núcleo Médico do Hospital Infantil Noaldo Leite CSS-5 01 Diretor Administrativo do Hospital Infantil Noaldo Leite CSS-3 01 Chefe do Núcleo de Material e Patrimônio do Hospital Infantil Noaldo Leite CSS-5 01 Chefe do Núcleo Financeiro do Hospital . Infantil Noaldo Leite CSS-5 01 Chefe do Núcleo de Recursos Humanos do Hospital Infantil Noaldo I.:eite CSS-5 01
 
 Assistente Técnico I CSE-2 18
 

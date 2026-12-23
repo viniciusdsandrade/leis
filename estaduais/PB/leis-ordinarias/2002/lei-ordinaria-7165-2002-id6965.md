@@ -35,7 +35,7 @@ Ar,1. 2° - O efetivo será distribuído nos Quadros da Polícia Militar e nas Q
 
 a. QUADRO DE OFICIAIS POLICIAIS MILITARES (QOPM)
 
-CORONEL PM li TENENTE CORONEL PM 23 MAJOR PM 39 CAPITÃO PM 95 1° TENENTE PM 150 2" TENENTE PM 290
+CORONEL PM li TENENTE CORONEL PM 23 MAJOR PM 39 CAPITÃO PM 95 1° TENENTE PM 150 2" TENENTE PM 290 SOMA
 
 b QUADRO DE OFICIAIS BOMBEIROS MILITARES (QOBM)
 
@@ -46,6 +46,8 @@ SOMA 152
 e. QUADRO DE OFICIAIS DE ADMINISTRAÇÃO POLICIAIS MILITARES (QOAPM)
 
 CAPITÃO PM 26 !ºTENENTE PM 51 2ºTENENTE PM 65
+
+SOMA
 
 d. QUADRO DE OFICIAIS ESPECIALISTAS POLICIAIS MILITARES (QOEPM)
 
@@ -87,7 +89,7 @@ a. COMBATENTES (QPMP-0)
 
 SUBTENENTE BM 17 !ºSARGENTO BM 40 2ºSARGENTO BM 75 3ºSARGENTO BM 158 CABO BM 210 SOLDADO BM 1.100
 
-1.600 I\
+SOMA 1.600 I\
 
 **Art. 3°** - Ficam extintas as atuais Qualificações Policiais Militares Particulares (QPMP) da QPMG-1, exceto as QPMP-0 (Combatente), QPMP-4 (Músico) e QPMP-6 (Auxiliar de Saúde) e, todas as Qualificações Policiais Militares Particulares (QPMP) da QPMG-2, exceto a QPMP-0, ficando, também assegurados, todos os direitos adquiridos.
 

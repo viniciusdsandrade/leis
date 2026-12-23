@@ -29,9 +29,7 @@ REQUISITOS DE INVESTIDURA E ATRIBUIÇÕES DOS CARGOS EFETIVOS DO QUADRO DE PESSO
 
 Possuir diploma de nível superior cm Análise de Sistemas. 0=:
 
-CURSO ESPECIFICO Engenharia de Software, Ciência da Computação ou Processamento
-
-pelo MEC
+CURSO ESPECIFICO Engenharia de Software, Ciência da Computação ou Processamento PARA INGRESSO: de Dados, expedido por escolas oficiais ou privadas reconhecidas pelo MEC
 
 ATRIBUIÇÕES GENÉRICAS: S3
 
@@ -41,17 +39,15 @@ Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR - Bras
 
 'Amazônia: Patrimônio dos Brasileiros"
 
-PADRAO/REF 17-A CARGO Desenvolvedor de Software NÍVEL CNS Possuir diploma de nível superior cm Análise de Sistemas, CURSO ESPECÍFICO Engenharia de Software, Ciência da Computação ou Processamento
+ANEXO IV DA LEI 773/2010
 
-pelo MEC.
+PADRAO/REF 17-A CARGO Desenvolvedor de Software NÍVEL CNS Possuir diploma de nível superior cm Análise de Sistemas, CURSO ESPECÍFICO Engenharia de Software, Ciência da Computação ou Processamento PARA INGRESSO: de Dados, expedido por escolas oficiais ou privadas reconhecidas pelo MEC.
 
 ATRIBUIÇÕES GENÉRICAS:
 
 Analisar, projetar, desenvolver, implantar, documentar e manter os sistemas de informação fazendários da Secretaria de Estado da Fazenda; elaborar os modelos de conceito e de implementação para os softwares desenvolvidos para a Secretaria, realizando o mapeamento c desenho de processos de software dentro do ambiente operacional da Secretaria; definir c criar algoritmos lógicos, codificando, testando c preparando a documentação dos programas c dar suporte às atividades de gerenciamento dos projetos de análise c desenvolvimento de softwares.
 
-PADRAO/REF 15- E CARGO Implementador de Software NÍVEL CNS Possuir diploma de nível superior em Análise de Sistemas, CURSO ESPECÍFICO Engenharia de Software, Ciência da Computação ou Processamento
-
-pelo MEC.
+PADRAO/REF 15- E CARGO Implementador de Software NÍVEL CNS Possuir diploma de nível superior em Análise de Sistemas, CURSO ESPECÍFICO Engenharia de Software, Ciência da Computação ou Processamento PARA INGRESSO: de Dados, expedido por escolas oficiais ou privadas reconhecidas pelo MEC.
 
 ATRIBUIÇÕES GENÉRICAS:
 
@@ -59,9 +55,9 @@ Elaborar o mapeamento e desenho de processos de software desenvolvidos para Secr
 
 Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 Boa Vista-RR - Brasil Fone • Fax: (95)2121-7926 / 2121-7930 Lebb-04/08/2011 11:50:45
 
-PADRAO/REF 17-A CARGO Administrador de Banco de Dados NÍVEL CNS Possuir diploma de nível superior cm Análise de Sistemas, CURSO ESPECIFICO Engenharia de Software, Ciência da Computação ou Processamento
+ANEXO IV DA LEI 773/2010
 
-pelo MEC.
+PADRAO/REF 17-A CARGO Administrador de Banco de Dados NÍVEL CNS Possuir diploma de nível superior cm Análise de Sistemas, CURSO ESPECIFICO Engenharia de Software, Ciência da Computação ou Processamento PARA INGRESSO: de Dados, expedido por escolas oficiais ou privadas reconhecidas pelo MEC.
 
 ATRIBUIÇÕES GENÉRICAS:
 
@@ -70,6 +66,8 @@ Planejar, modelar, desenvolver, implantar estruturas de banco de dados no ambien
 PADRAO/REF 17-A CARGO Administrador de Rede de Dados NÍVEL CNS Os possuidores de diploma de nível superior cm Análise de CURSO ESPECIFICO Sistemas, Engenharia de Software, Ciência da Computação ou PARA INGRESSO: Processamento de Dados, expedido por escolas oficiais ou reconhecidas pelo MEC. ATRIBUIÇÕES GENÉRICAS: Administrar a estrutura básica da Rede da Secretaria de Estado da Fazenda (NctFisco-RR), topologias, protocolos e serviços cm redes associados aos diversos níveis do modelo de referencia, bem como dos recursos computacionais relacionados direta ou indiretamente; manter em funcionamento a NetFisco-RR, controlando os recursos de rede disponibilizados aos usuários dos sistemas de informação fazendária; integrar a NetFisco-RR com as redes estaduais e nacionais requeridas, de acordo com as normas técnicas definidas para a utilização da Rede; garantir a integridade dos dados dos usuários da NetFisco-RR. propondo c gerenciando as políticas de segurança da Rede; produzir a documentação referente à estrutura NetFisco-RR e sua conexão com as demais redes; monitorar c controlar a otimização do desempenho da NetFisco-RR, implementando melhorias físicas c lógicas na rede de dados, bem como propondo a ampliações da Rede quando necessário; c desenvolver e manter sistemas de segurança da NctFisco-I dentro dos ambientes operacionais desta Secretaria.
 
 Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 Boa Vista-RR - Brasil Fone • Fax: (95)2121-7926 / 2121-7930 Lebb -04/08/2011 11:50:45
+
+ANEXO IV DA LEI 773/2010
 
 Técnico em Infra-estrutura de Tecnologia de PADRAO/REF 8-A
 

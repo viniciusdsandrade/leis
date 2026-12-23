@@ -39,11 +39,11 @@ II - na unificação que compreenda três cartórios judiciais, o cartório unif
 
 Lei Complementar Estadual nº 96/201 O;
 
-III - na unificação que compreenda quatro cartórios judiciais, o cartório unificado contará com um chefe de cartório de justiça unificado símbolo PJ-SFJ- 02 e um chefe de cartório de justiça unificado adjunto-2 símbolo PJ-SFJ- 12, decorrente da transformação de quatro chefes de cartório previsto no art. 21 do Livro III da Lei
+III - na unificação que compreenda quatro cartórios judiciais, o cartório unificado contará com um chefe de cartório de justiça unificado símbolo PJ-SFJ- 02 e um chefe de cartório de justiça unificado adjunto-2 símbolo PJ-SFJ- 12, decorrente da transformação de quatro chefes de cartório previsto no art. 21 do Livro III da Lei Complementar Estadual nº 96/2010;
 
 IV - na unificação que compreenda cinco cartórios judiciais, o cartório unificado contará com um chefe de cartório de justiça unificado símbolo PJ-SFJ; ~
 
-02 e dois chefes de cartório de justiça unificado adjunto-2 símbolo PJ-SFJ-12, decorrente da transformação de cinco chefes de cartório previsto no art. 21 do Livro III da Lei
+02 e dois chefes de cartório de justiça unificado adjunto-2 símbolo PJ-SFJ-12, decorrente da transformação de cinco chefes de cartório previsto no art. 21 do Livro III da Lei Complementar Estadual nº 96/2010;
 
 V - na unificação que compreenda seis cartórios judiciais, o cartório unificado contará com um chefe de cartório de justiça unificado símbolo PJ-SFJ-02 e três chefes de cartório de justiça unificado adjunto-2 símbolo PJ-SFJ-12, decorrente da transformação de seis chefes de cartório previsto no art. 21 do Livro III da Lei Complementar Estadual nº 96/201 O;
 
@@ -67,7 +67,7 @@ X - na unificação que compreenda onze cartórios judiciais, o cartório unific
 
 XI - na unificação que compreenda doze cartórios judiciais, o cartório unificado contará com um chefe de cartório de justiça unificado símbolo PJ-SFJ- 05 , um chefe de cartório de justiça unificado adjunto-1 símbolo PJ-SFJ- 11 e quatro chefes de cartório de justiça unificado adjunto-2 símbolo PJ-SFJ-12, decorrente dl \ transformação de doze chefes de cartório previsto no art. 21 do Livro III da Le · Complementar Estadual nº 96/201 O;
 
-XII - na unificação que compreenda treze cartórios judiciais, o cartório unificado contará com um chefe de cartório de justiça unificado símbolo PJ-SFJ- 05 , um chefe de cartório de justiça unificado adjunto-1 símbolo PJ-SFJ-11 e cinco chefes de cartório de justiça unificado adjunto-2 símbolo PJ-SFJ-12, decorrente da transformação de treze chefes de cartório previsto no art. 21 do Livro III da Lei
+XII - na unificação que compreenda treze cartórios judiciais, o cartório unificado contará com um chefe de cartório de justiça unificado símbolo PJ-SFJ- 05 , um chefe de cartório de justiça unificado adjunto-1 símbolo PJ-SFJ-11 e cinco chefes de cartório de justiça unificado adjunto-2 símbolo PJ-SFJ-12, decorrente da transformação de treze chefes de cartório previsto no art. 21 do Livro III da Lei Complementar Estadual nº 96/2010;
 
 XIII - na unificação que compreenda catorze cartórios judiciais, o cartório unificado contará com um chefe de cartório de justiça unificado símbolo PJ-SFJ- 06, um chefe de cartório de justiça unificado adjunto-1 símbolo PJ-SFJ-11 e cinco chefes de cartório de justiça unificado adjunto-2 símbolo PJ-SFJ-12, decorrente da transformação de catorze chefes de cartório previsto no art. 21 do Livro III da Lei Complementar Estadual nº 96/201 O;
 
@@ -85,7 +85,7 @@ transformação de dezenove chefes de cartório previsto no art. 21 do Livro III
 
 XIX - na unificação que compreenda vinte cartórios judiciais, o cartório unificado contará com um chefe de caiiório de justiça unificado símbolo PJ-SFJ- 09, um chefe de cartório de justiça unificado adjunto-1 símbolo PJ-SFJ-11 e oito chefes de cartório de justiça unificado adjunto-2 símbolo PJ-SFJ-12, decorrente da transformação de vinte chefes de cartório previsto no art. 21 do Livro III da Lei Complementar Estadual nº 96/201 O;
 
-XX - na unificação que compreenda vinte e um cartórios judiciais, o cartório unificado contará com um chefe de cartório de justiça unificado símbolo PJ- SFJ-09, dois chefes de cartório de justiça unificado adjunto-1 símbolo PJ-SFJ-11 e sete chefes de cartório de justiça unificado adjunto-2 símbolo PJ-SFJ-12, decorrente da transformação de vinte e um chefes de cartório previsto no art. 21 do Livro III da Lei
+XX - na unificação que compreenda vinte e um cartórios judiciais, o cartório unificado contará com um chefe de cartório de justiça unificado símbolo PJ- SFJ-09, dois chefes de cartório de justiça unificado adjunto-1 símbolo PJ-SFJ-11 e sete chefes de cartório de justiça unificado adjunto-2 símbolo PJ-SFJ-12, decorrente da transformação de vinte e um chefes de cartório previsto no art. 21 do Livro III da Lei Complementar Estadual nº 96/2010;
 
 XXI - na unificação que conte com mais de vinte e um cartórios judiciais, o cartório de justiça unificado será composto por um chefe de cartório de justiça unificado símbolo PJ-SFJ-1 O e com a mesma quantidade de chefes de cartórios adjuntos previstos no inciso anterior, observando-se as seguintes regras:
 
@@ -95,7 +95,7 @@ b) a cada 1O (dez) novas unidades somadas à unificação, será acrescido um ch
 
 c) ocorrendo a hipótese prevista na alínea "b", não se aplica o acréscimo previsto na alínea " a" deste inciso, havendo, nesse caso, a redução de um chefe de cartório adjunto-2 símbolo PJ-SFJ-12;
 
-d) as funções previstas neste inciso decorrem da transformação da quantidade das funções equivalentes, previstas no art. 21 do Livro III da Lei
+d) as funções previstas neste inciso decorrem da transformação da quantidade das funções equivalentes, previstas no art. 21 do Livro III da Lei Complementar Estadual nº 96/2010;
 
 **§ 1°** As regras dispostas nos incisos deste artigo se aplicam às unificações já realizadas pelo Tribunal de Justiça da Paraíba.
 

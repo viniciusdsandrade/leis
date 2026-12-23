@@ -25,19 +25,19 @@ O PRl:SIDENTl: DA ASSEMBLÉIA Ll:GISLATIVA DO ESTADO DA PARAíBA; Faço saber qu
 
 **Art. 1°** O Item - Programa de Infra-Estrutura Hídrica a cargo da Secretaria de Estado da Infra-Estrutura, do Anexo Único da Lei n° 8.860, de 15 de julho de 2009, passa a viger com a seguinte redação:
 
-"Programa de Infra-Estrutura Hídrica a cargo da
+"Programa de Infra-Estrutura Hídrica a cargo da Secretaria de Estado da Infra-Estrutura
 
-Perímetro Irrigado das Várzeas de Sousa 6.916.523,00 Adutora do Canga 5.500.000,00 Adutora de Acauã - ltatuba 6.155.854,00 Adutora de Capivara - Uiraúna 928.020,00 Conclusão da Barragem de Jandaia - Bananeiras 12.000.000,00 Recuperação de Barragens Estaduais 5.000.000,00
+Investimento Valor Perímetro Irrigado das Várzeas de Sousa 6.916.523,00 Adutora do Canga 5.500.000,00 Adutora de Acauã - ltatuba 6.155.854,00 Adutora de Capivara - Uiraúna 928.020,00 Conclusão da Barragem de Jandaia - Bananeiras 12.000.000,00 Recuperação de Barragens Estaduais 5.000.000,00
 
-junto ao IJNDES ................................................................ 36.500.397,00".
+Total de Recursos do Empréstimo junto ao IJNDES ................................................................ 36.500.397,00".
 
 **Art. 2°** Fica acrescido ao Anexo Único da Lei n° 8.860, de 15 de julho de 2009 o Item - Programa de Infra-Estrutura a cargo da Secretaria de Estado da Infra-Estrutura, com a seguinte redação:
 
-"Programa de Infra-Estrutura a cargo da
+"Programa de Infra-Estrutura a cargo da Secretaria de Estado da Infra-Estrutura
 
-Construção do Centro de Convenções de João Pessoa 7.630.000,00
+Investimento Valor Construção do Centro de Convenções de João Pessoa 7.630.000,00
 
-junto ao BNDES .................................................................. 7.630.000,00".
+Total de Recursos do Empréstimo junto ao BNDES .................................................................. 7.630.000,00".
 
 **Art. 3°** Esta Lei entra em vigor na data de sua publicação.
 

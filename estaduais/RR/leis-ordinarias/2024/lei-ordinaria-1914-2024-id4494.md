@@ -2181,65 +2181,21 @@ SEPLAN / CGPLAN 8
 
 ANEXO IV - ATRIBUTOS DE PROGRAMAS Cód/Unid. Resp.: 01.101-Assembléia Legislativa do Estado de Roraima Programa.: 001-Atuação do Poder Legislativo Eixo: 01-Gestão e Economia Objetivo: Formular e apreciar proposições legislativas, execer a fiscalização e controle externo do poder público e desempenhar as demais funções constitucionais,legais e regimentais. Público Alvo: População do Estado Natureza: Setorial Tipo: Finalístico Indicador: 003-Taxa de Apreciação de Proposições Legislativas Unidade de Medida: Percentual Apurado em: 31/12/2018 Fonte: ALE/RR Índice mais Recente: 98,60 2024: 85,00 2025: 85,00 2026: 85,00 2027: 85,00 Periodicidade: Anual Base Geográfica: Estadual Fórmula: Número de Proposições Apreciadas / Número de Proposições Apresentadas X 100
 
-Ação: 2011-Implementação das Atividades Legislativas Cód/Função: 01-Legislativa Cód/Subfunção: 031-Ação Legislativa Tipo: Atividade Unid. Executora: 01.101-ALE Modo Implementação: Direta Produto: 0161-Proposição Apreciada Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 1000 2025 1000 2026 1000 2027 1000 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 367.471.400,50 7.943.000,00 375.414.400,50 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 361.848.717,00 10.295.977,00 372.144.694,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 374.513.422,00 10.656.336,00 385.169.758,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 387.621.392,00 11.029.307,00 398.650.699,00 Total... 1.491.454.931,50 39.924.620,00 1.531.379.551,50 Ação: 2318-Operacionalização do Fundo Especial do Poder Legislativo - FUNESPLE Cód/Função: 01-Legislativa Cód/Subfunção: 031-Ação Legislativa Tipo: Atividade Unid. Executora: 01.601-FUNESPLE Modo Implementação: Direta Produto: 0155-Projeto Executado Unid. Medida: Unidade Região: Boa Vista Metas Físicas Quantidade 2024 20 2025 20 2026 20 2027 20 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000
-
-2024 366.732,00 74.665,00 441.397,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000
-
-2025 379.750,00 77.316,00 457.066,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000
+Ação: 2011-Implementação das Atividades Legislativas Cód/Função: 01-Legislativa Cód/Subfunção: 031-Ação Legislativa Tipo: Atividade Unid. Executora: 01.101-ALE Modo Implementação: Direta Produto: 0161-Proposição Apreciada Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 1000 2025 1000 2026 1000 2027 1000 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 367.471.400,50 7.943.000,00 375.414.400,50 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 361.848.717,00 10.295.977,00 372.144.694,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 374.513.422,00 10.656.336,00 385.169.758,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 387.621.392,00 11.029.307,00 398.650.699,00 Total... 1.491.454.931,50 39.924.620,00 1.531.379.551,50 Ação: 2318-Operacionalização do Fundo Especial do Poder Legislativo - FUNESPLE Cód/Função: 01-Legislativa Cód/Subfunção: 031-Ação Legislativa Tipo: Atividade Unid. Executora: 01.601-FUNESPLE Modo Implementação: Direta Produto: 0155-Projeto Executado Unid. Medida: Unidade Região: Boa Vista Metas Físicas Quantidade 2024 20 2025 20 2026 20 2027 20 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000 Despesa Corrente Despesa de Capital Total 2024 366.732,00 74.665,00 441.397,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000 Despesa Corrente Despesa de Capital Total 2025 379.750,00 77.316,00 457.066,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000 Despesa Corrente Despesa de Capital Total
 
 SEPLAN / CGPLAN 9
 
-2026 393.042,00 80.022,00 473.064,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000
-
-2027 406.799,00 82.822,00 489.621,00 Total... 1.546.323,00 314.825,00 1.861.148,00
+2026 393.042,00 80.022,00 473.064,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000 Despesa Corrente Despesa de Capital Total 2027 406.799,00 82.822,00 489.621,00 Total... 1.546.323,00 314.825,00 1.861.148,00
 
 SEPLAN / CGPLAN 10
 
 Cód/Unid. Resp.: 11.101-Tribunal de Contas do Estado de Roraima Programa.: 002-Execução do Controle Externo Eixo: 01-Gestão e Economia Objetivo: Zelar pela correta aplicação dos recursos públicos do Estado e auxiliar a Assembléia Legislativa na função de exercer o controle externo. Público Alvo: Sociedade, Órgãos e Entid. da Administ. Direta e Indireta,entidad constituídas ou mantid. pelo Estado ou Munic Natureza: Multisetorial Tipo: Finalístico Indicador: 028-Taxa de Deliberações Colegiadas Unidade de Medida: Percentual Apurado em: 30/12/2022 Fonte: TCE-RR Índice mais Recente: 84,00 2024: 85,00 2025: 86,00 2026: 87,00 2027: 88,00 Periodicidade: Anual Base Geográfica: Estadual Fórmula: Relação entre o Nº de Deliberações Colegiadas (Processos Julgados) e o Nº de Processos Autuados X 100.
 
-Ação: 2012-Realização de Fiscalização Orçamentária, Financeira e Contábil Cód/Função: 01-Legislativa Cód/Subfunção: 032-Controle Externo Tipo: Atividade Unid. Executora: 11.101-TCE Modo Implementação: Direta Produto: 0026-Auditoria Realizada Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 300 2025 300 2026 300 2027 300 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 103.844.052,00 3.803.930,00 107.647.982,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 106.563.616,00 3.859.334,00 110.422.950,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 110.281.405,00 3.994.411,00 114.275.816,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 114.128.602,00 4.134.215,00 118.262.817,00 Total... 434.817.675,00 15.791.890,00 450.609.565,00 Ação: 2152-Operacionalização do Fundo de Modernização Cód/Função: 01-Legislativa Cód/Subfunção: 032-Controle Externo Tipo: Atividade Unid. Executora: 11.601-FMTCE/RR Modo Implementação: Direta Produto: 0212-Tribunal Modernizado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 1 2025 1 2026 1 2027 1 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000
-
-2024 617.597,00 26.200,00 643.797,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000
-
-2025 633.319,00 33.333,00 666.652,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000
-
-2026 655.485,00 34.500,00 689.985,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000
+Ação: 2012-Realização de Fiscalização Orçamentária, Financeira e Contábil Cód/Função: 01-Legislativa Cód/Subfunção: 032-Controle Externo Tipo: Atividade Unid. Executora: 11.101-TCE Modo Implementação: Direta Produto: 0026-Auditoria Realizada Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 300 2025 300 2026 300 2027 300 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 103.844.052,00 3.803.930,00 107.647.982,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 106.563.616,00 3.859.334,00 110.422.950,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 110.281.405,00 3.994.411,00 114.275.816,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 114.128.602,00 4.134.215,00 118.262.817,00 Total... 434.817.675,00 15.791.890,00 450.609.565,00 Ação: 2152-Operacionalização do Fundo de Modernização Cód/Função: 01-Legislativa Cód/Subfunção: 032-Controle Externo Tipo: Atividade Unid. Executora: 11.601-FMTCE/RR Modo Implementação: Direta Produto: 0212-Tribunal Modernizado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 1 2025 1 2026 1 2027 1 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000 Despesa Corrente Despesa de Capital Total 2024 617.597,00 26.200,00 643.797,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000 Despesa Corrente Despesa de Capital Total 2025 633.319,00 33.333,00 666.652,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000 Despesa Corrente Despesa de Capital Total 2026 655.485,00 34.500,00 689.985,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000 Despesa Corrente Despesa de Capital Total
 
 SEPLAN / CGPLAN 11
 
-2027 678.427,00 35.707,00 714.134,00 Total... 2.584.828,00 129.740,00 2.714.568,00 Ação: 2422-Fiscalização e Controle Externo Cód/Função: 01-Legislativa Cód/Subfunção: 032-Controle Externo Tipo: Atividade Unid. Executora: 33.101-MPC Modo Implementação: Direta Produto: 0325-Processo Analisado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 400 2025 450 2026 500 2027 550 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 22.255.318,00 794.324,00 23.049.642,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 23.073.580,00 794.324,00 23.867.904,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 23.908.957,00 794.324,00 24.703.281,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 24.773.571,00 794.324,00 25.567.895,00 Total... 94.011.426,00 3.177.296,00 97.188.722,00 Ação: 2433-Operacionalização do Fundo de Modernização e Aparelhamento do Ministério Público de Contas do Estado de Roraim Cód/Função: 01-Legislativa Cód/Subfunção: 032-Controle Externo Tipo: Atividade Unid. Executora: 33.601-FMMPC Modo Implementação: Direta Produto: 0070-Fundo Operacionalizado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 1 2025 1 2026 1 2027 1 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000
-
-2024 95.904,00 47.947,00 143.851,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000
-
-2025 99.304,00 49.654,00 148.958,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000
-
-2026 102.784,00 51.387,00 154.171,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000
-
-2027 106.384,00 53.183,00 159.567,00 Total... 404.376,00 202.171,00 606.547,00
+2027 678.427,00 35.707,00 714.134,00 Total... 2.584.828,00 129.740,00 2.714.568,00 Ação: 2422-Fiscalização e Controle Externo Cód/Função: 01-Legislativa Cód/Subfunção: 032-Controle Externo Tipo: Atividade Unid. Executora: 33.101-MPC Modo Implementação: Direta Produto: 0325-Processo Analisado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 400 2025 450 2026 500 2027 550 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 22.255.318,00 794.324,00 23.049.642,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 23.073.580,00 794.324,00 23.867.904,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 23.908.957,00 794.324,00 24.703.281,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 24.773.571,00 794.324,00 25.567.895,00 Total... 94.011.426,00 3.177.296,00 97.188.722,00 Ação: 2433-Operacionalização do Fundo de Modernização e Aparelhamento do Ministério Público de Contas do Estado de Roraim Cód/Função: 01-Legislativa Cód/Subfunção: 032-Controle Externo Tipo: Atividade Unid. Executora: 33.601-FMMPC Modo Implementação: Direta Produto: 0070-Fundo Operacionalizado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 1 2025 1 2026 1 2027 1 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000 Despesa Corrente Despesa de Capital Total 2024 95.904,00 47.947,00 143.851,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000 Despesa Corrente Despesa de Capital Total 2025 99.304,00 49.654,00 148.958,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000 Despesa Corrente Despesa de Capital Total 2026 102.784,00 51.387,00 154.171,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000 Despesa Corrente Despesa de Capital Total 2027 106.384,00 53.183,00 159.567,00 Total... 404.376,00 202.171,00 606.547,00
 
 SEPLAN / CGPLAN 12
 
@@ -2247,157 +2203,33 @@ Cód/Unid. Resp.: 12.101-Tribunal de Justiça do Estado de Roraima Programa.: 00
 
 Indicador: 085-Tempo médio de processo baixado (TMePB) Unidade de Medida: Dia Apurado em: 20/12/2022 Fonte: DataJUD Índice mais Recente: 380,00 2024: 350,00 2025: 350,00 2026: 350,00 2027: 350,00 Periodicidade: Anual Base Geográfica: Estadual Fórmula: TMeIPPB = Tempo médio entre início do processo e primeira baixa.
 
-Ação: 2124-Gestão das Atividades do FUNDEJURR Cód/Função: 02-Judiciária Cód/Subfunção: 061-Ação Judiciária Tipo: Atividade Unid. Executora: 12.601-FUNDEJURR Modo Implementação: Direta Produto: 0069-Fundo Gerenciado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 1 2025 1 2026 1 2027 1 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000
-
-2024 675.000,00 0,00 675.000,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000
-
-2025 675.000,00 0,00 675.000,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000
-
-2026 675.000,00 0,00 675.000,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000
-
-2027 675.000,00 0,00 675.000,00 Total... 2.700.000,00 0,00 2.700.000,00 Ação: 2337-Prestação Jurisdicional Cód/Função: 02-Judiciária Cód/Subfunção: 061-Ação Judiciária Tipo: Atividade Unid. Executora: 12.101-TJ/RR Modo Implementação: Direta Produto: 0333-Processo Baixado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 57000 2025 57000 2026 57000 2027 57000 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 317.455.000,00 0,00 317.455.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 329.302.603,00 0,00 329.302.603,00
+Ação: 2124-Gestão das Atividades do FUNDEJURR Cód/Função: 02-Judiciária Cód/Subfunção: 061-Ação Judiciária Tipo: Atividade Unid. Executora: 12.601-FUNDEJURR Modo Implementação: Direta Produto: 0069-Fundo Gerenciado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 1 2025 1 2026 1 2027 1 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000 Despesa Corrente Despesa de Capital Total 2024 675.000,00 0,00 675.000,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000 Despesa Corrente Despesa de Capital Total 2025 675.000,00 0,00 675.000,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000 Despesa Corrente Despesa de Capital Total 2026 675.000,00 0,00 675.000,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000 Despesa Corrente Despesa de Capital Total 2027 675.000,00 0,00 675.000,00 Total... 2.700.000,00 0,00 2.700.000,00 Ação: 2337-Prestação Jurisdicional Cód/Função: 02-Judiciária Cód/Subfunção: 061-Ação Judiciária Tipo: Atividade Unid. Executora: 12.101-TJ/RR Modo Implementação: Direta Produto: 0333-Processo Baixado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 57000 2025 57000 2026 57000 2027 57000 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 317.455.000,00 0,00 317.455.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 329.302.603,00 0,00 329.302.603,00
 
 SEPLAN / CGPLAN 13
 
-Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 341.664.253,00 0,00 341.664.253,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 353.588.588,00 0,00 353.588.588,00 Total... 1.342.010.444,00 0,00 1.342.010.444,00 Ação: 2430-Desenvolvimento e Capacitação de Servidores e Magistrados Cód/Função: 02-Judiciária Cód/Subfunção: 061-Ação Judiciária Tipo: Atividade Unid. Executora: 12.601-FUNDEJURR Modo Implementação: Direta Produto: 0355-Plano de Capacitação Unid. Medida: Percentual Região: Estado Metas Físicas Quantidade 2024 80 2025 80 2026 80 2027 80 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000
-
-2024 2.170.000,00 30.000,00 2.200.000,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000
-
-2025 2.200.000,00 0,00 2.200.000,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000
-
-2026 2.170.000,00 30.000,00 2.200.000,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000
-
-2027 2.170.000,00 30.000,00 2.200.000,00 Total... 8.710.000,00 90.000,00 8.800.000,00 Ação: 2437-Gestão de Infraestrutura de Tecnologia da Informação e Comunicação Cód/Função: 02-Judiciária Cód/Subfunção: 061-Ação Judiciária Tipo: Atividade Unid. Executora: 12.101-TJ/RR Modo Implementação: Direta Produto: 0352-Serviço de TIC Mantido Unid. Medida: Percentual Região: Estado Metas Físicas Quantidade 2024 90 2025 90 2026 90 2027 90 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 612.853,00 0,00 612.853,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 612.853,00 0,00 612.853,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 612.853,00 0,00 612.853,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 612.853,00 0,00 612.853,00 Total... 2.451.412,00 0,00 2.451.412,00 Ação: 2438-Gestão da Infraestrutura das Instalações Físicas Cód/Função: 02-Judiciária Cód/Subfunção: 061-Ação Judiciária
+Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 341.664.253,00 0,00 341.664.253,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 353.588.588,00 0,00 353.588.588,00 Total... 1.342.010.444,00 0,00 1.342.010.444,00 Ação: 2430-Desenvolvimento e Capacitação de Servidores e Magistrados Cód/Função: 02-Judiciária Cód/Subfunção: 061-Ação Judiciária Tipo: Atividade Unid. Executora: 12.601-FUNDEJURR Modo Implementação: Direta Produto: 0355-Plano de Capacitação Unid. Medida: Percentual Região: Estado Metas Físicas Quantidade 2024 80 2025 80 2026 80 2027 80 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000 Despesa Corrente Despesa de Capital Total 2024 2.170.000,00 30.000,00 2.200.000,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000 Despesa Corrente Despesa de Capital Total 2025 2.200.000,00 0,00 2.200.000,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000 Despesa Corrente Despesa de Capital Total 2026 2.170.000,00 30.000,00 2.200.000,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000 Despesa Corrente Despesa de Capital Total 2027 2.170.000,00 30.000,00 2.200.000,00 Total... 8.710.000,00 90.000,00 8.800.000,00 Ação: 2437-Gestão de Infraestrutura de Tecnologia da Informação e Comunicação Cód/Função: 02-Judiciária Cód/Subfunção: 061-Ação Judiciária Tipo: Atividade Unid. Executora: 12.101-TJ/RR Modo Implementação: Direta Produto: 0352-Serviço de TIC Mantido Unid. Medida: Percentual Região: Estado Metas Físicas Quantidade 2024 90 2025 90 2026 90 2027 90 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 612.853,00 0,00 612.853,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 612.853,00 0,00 612.853,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 612.853,00 0,00 612.853,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 612.853,00 0,00 612.853,00 Total... 2.451.412,00 0,00 2.451.412,00 Ação: 2438-Gestão da Infraestrutura das Instalações Físicas Cód/Função: 02-Judiciária Cód/Subfunção: 061-Ação Judiciária
 
 SEPLAN / CGPLAN 14
 
-Tipo: Atividade Unid. Executora: 12.601-FUNDEJURR Modo Implementação: Direta Produto: 0354-Plano de Obras Unid. Medida: Percentual Região: Estado Metas Físicas Quantidade 2024 90 2025 50 2026 90 2027 90 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000
+Tipo: Atividade Unid. Executora: 12.601-FUNDEJURR Modo Implementação: Direta Produto: 0354-Plano de Obras Unid. Medida: Percentual Região: Estado Metas Físicas Quantidade 2024 90 2025 50 2026 90 2027 90 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000 Despesa Corrente Despesa de Capital Total 2024 650.000,00 600.000,00 1.250.000,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000 Despesa Corrente Despesa de Capital Total 2025 750.000,00 600.000,00 1.350.000,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000 Despesa Corrente Despesa de Capital Total 2026 850.000,00 600.000,00 1.450.000,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000 Despesa Corrente Despesa de Capital Total 2027 950.000,00 600.000,00 1.550.000,00 Total... 3.200.000,00 2.400.000,00 5.600.000,00 Ação: 2454-Manutenção das Atividades de Apoio Cód/Função: 02-Judiciária Cód/Subfunção: 061-Ação Judiciária Tipo: Atividade Unid. Executora: 12.101-TJ/RR Modo Implementação: Direta Produto: 0353-Serviço de Apoio Mantido Unid. Medida: Percentual Região: Estado Metas Físicas Quantidade 2024 90 2025 90 2026 90 2027 90 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 39.611.000,00 0,00 39.611.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 40.412.147,00 0,00 40.412.147,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 41.127.147,00 0,00 41.127.147,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 42.737.147,00 0,00 42.737.147,00 Total... 163.887.441,00 0,00 163.887.441,00 Ação: 2455-Modernização e Expansão da Infraestrutura das Instalações Físicas Cód/Função: 02-Judiciária Cód/Subfunção: 061-Ação Judiciária Tipo: Atividade Unid. Executora: 12.101-TJ/RR Modo Implementação: Direta Produto: 0302-Obra Realizada Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 1 2025 1 2026 1 2027 1 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total SEPLAN / CGPLAN 15
 
-2024 650.000,00 600.000,00 1.250.000,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000
-
-2025 750.000,00 600.000,00 1.350.000,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000
-
-2026 850.000,00 600.000,00 1.450.000,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000
-
-2027 950.000,00 600.000,00 1.550.000,00 Total... 3.200.000,00 2.400.000,00 5.600.000,00 Ação: 2454-Manutenção das Atividades de Apoio Cód/Função: 02-Judiciária Cód/Subfunção: 061-Ação Judiciária Tipo: Atividade Unid. Executora: 12.101-TJ/RR Modo Implementação: Direta Produto: 0353-Serviço de Apoio Mantido Unid. Medida: Percentual Região: Estado Metas Físicas Quantidade 2024 90 2025 90 2026 90 2027 90 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 39.611.000,00 0,00 39.611.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 40.412.147,00 0,00 40.412.147,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 41.127.147,00 0,00 41.127.147,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 42.737.147,00 0,00 42.737.147,00 Total... 163.887.441,00 0,00 163.887.441,00 Ação: 2455-Modernização e Expansão da Infraestrutura das Instalações Físicas Cód/Função: 02-Judiciária Cód/Subfunção: 061-Ação Judiciária Tipo: Atividade Unid. Executora: 12.101-TJ/RR Modo Implementação: Direta Produto: 0302-Obra Realizada Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 1 2025 1 2026 1 2027 1 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-SEPLAN / CGPLAN 15
-
-2024 0,00 10.050.000,00 10.050.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 0,00 50.000,00 50.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 50.000,00 0,00 50.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 50.000,00 0,00 50.000,00 Total... 100.000,00 10.100.000,00 10.200.000,00 Ação: 2456-Desenvolvimento das Atividades de Fiscalização, Auditoria e Correição Cód/Função: 02-Judiciária Cód/Subfunção: 125-Normatização e Fiscalização Tipo: Atividade Unid. Executora: 12.601-FUNDEJURR Modo Implementação: Direta Produto: 0361-Plano Anual de Auditoria Unid. Medida: Percentual Região: Estado Metas Físicas Quantidade 2024 90 2025 90 2026 90 2027 90 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000
-
-2024 50.000,00 0,00 50.000,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000
-
-2025 50.000,00 0,00 50.000,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000
-
-2026 50.000,00 0,00 50.000,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000
-
-2027 50.000,00 0,00 50.000,00 Total... 200.000,00 0,00 200.000,00 Ação: 2457-Modernização e Expansão da Tecnologia da Informação e Comunicação Cód/Função: 02-Judiciária Cód/Subfunção: 061-Ação Judiciária Tipo: Atividade Unid. Executora: 12.601-FUNDEJURR Modo Implementação: Direta Produto: 0362-Plano de Contratação de Solução de Unid. Medida: Percentual TIC Região: Estado Metas Físicas Quantidade 2024 80 2025 80 2026 80 2027 80 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000
-
-2024 7.105.663,00 50.000,00 7.155.663,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000
-
-2025 7.853.697,00 50.000,00 7.903.697,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000
-
-2026 8.411.101,00 50.000,00 8.461.101,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000
-
-2027 8.784.514,00 50.000,00 8.834.514,00
+2024 0,00 10.050.000,00 10.050.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 0,00 50.000,00 50.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 50.000,00 0,00 50.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 50.000,00 0,00 50.000,00 Total... 100.000,00 10.100.000,00 10.200.000,00 Ação: 2456-Desenvolvimento das Atividades de Fiscalização, Auditoria e Correição Cód/Função: 02-Judiciária Cód/Subfunção: 125-Normatização e Fiscalização Tipo: Atividade Unid. Executora: 12.601-FUNDEJURR Modo Implementação: Direta Produto: 0361-Plano Anual de Auditoria Unid. Medida: Percentual Região: Estado Metas Físicas Quantidade 2024 90 2025 90 2026 90 2027 90 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000 Despesa Corrente Despesa de Capital Total 2024 50.000,00 0,00 50.000,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000 Despesa Corrente Despesa de Capital Total 2025 50.000,00 0,00 50.000,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000 Despesa Corrente Despesa de Capital Total 2026 50.000,00 0,00 50.000,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000 Despesa Corrente Despesa de Capital Total 2027 50.000,00 0,00 50.000,00 Total... 200.000,00 0,00 200.000,00 Ação: 2457-Modernização e Expansão da Tecnologia da Informação e Comunicação Cód/Função: 02-Judiciária Cód/Subfunção: 061-Ação Judiciária Tipo: Atividade Unid. Executora: 12.601-FUNDEJURR Modo Implementação: Direta Produto: 0362-Plano de Contratação de Solução de Unid. Medida: Percentual TIC Região: Estado Metas Físicas Quantidade 2024 80 2025 80 2026 80 2027 80 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000 Despesa Corrente Despesa de Capital Total 2024 7.105.663,00 50.000,00 7.155.663,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000 Despesa Corrente Despesa de Capital Total 2025 7.853.697,00 50.000,00 7.903.697,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000 Despesa Corrente Despesa de Capital Total 2026 8.411.101,00 50.000,00 8.461.101,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000 Despesa Corrente Despesa de Capital Total 2027 8.784.514,00 50.000,00 8.834.514,00
 
 SEPLAN / CGPLAN 16
 
-Total... 32.154.975,00 200.000,00 32.354.975,00 Ação: 2458-Aprimoramento da Segurança do Poder Judiciário Cód/Função: 02-Judiciária Cód/Subfunção: 061-Ação Judiciária Tipo: Atividade Unid. Executora: 12.601-FUNDEJURR Modo Implementação: Direta Produto: 0359-Plano de Segurança Institucional Unid. Medida: Percentual Região: Estado Metas Físicas Quantidade 2024 80 2025 80 2026 80 2027 80 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000
-
-2024 650.000,00 40.000,00 690.000,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000
-
-2025 400.000,00 290.000,00 690.000,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000
-
-2026 400.000,00 290.000,00 690.000,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000
-
-2027 300.000,00 390.000,00 690.000,00 Total... 1.750.000,00 1.010.000,00 2.760.000,00 Ação: 2464-Desenvolvimento e Capacitação de Servidores e Magistrados Cód/Função: 02-Judiciária Cód/Subfunção: 061-Ação Judiciária Tipo: Atividade Unid. Executora: 12.101-TJ/RR Modo Implementação: Direta Produto: 0355-Plano de Capacitação Unid. Medida: Percentual Região: Estado Metas Físicas Quantidade 2024 80 2025 80 2026 80 2027 80 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 500.000,00 0,00 500.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 500.000,00 0,00 500.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 500.000,00 0,00 500.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 500.000,00 0,00 500.000,00 Total... 2.000.000,00 0,00 2.000.000,00 Ação: 3573-Construção de Central do Cidadão Cód/Função: 02-Judiciária Cód/Subfunção: 122-Administração Geral Tipo: Projeto Unid. Executora: 12.601-FUNDEJURR Modo Implementação: Direta Produto: 0402-Projeto Executado Unid. Medida: Percentual Região: Estado Metas Físicas Quantidade 2024 90 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000
+Total... 32.154.975,00 200.000,00 32.354.975,00 Ação: 2458-Aprimoramento da Segurança do Poder Judiciário Cód/Função: 02-Judiciária Cód/Subfunção: 061-Ação Judiciária Tipo: Atividade Unid. Executora: 12.601-FUNDEJURR Modo Implementação: Direta Produto: 0359-Plano de Segurança Institucional Unid. Medida: Percentual Região: Estado Metas Físicas Quantidade 2024 80 2025 80 2026 80 2027 80 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000 Despesa Corrente Despesa de Capital Total 2024 650.000,00 40.000,00 690.000,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000 Despesa Corrente Despesa de Capital Total 2025 400.000,00 290.000,00 690.000,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000 Despesa Corrente Despesa de Capital Total 2026 400.000,00 290.000,00 690.000,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000 Despesa Corrente Despesa de Capital Total 2027 300.000,00 390.000,00 690.000,00 Total... 1.750.000,00 1.010.000,00 2.760.000,00 Ação: 2464-Desenvolvimento e Capacitação de Servidores e Magistrados Cód/Função: 02-Judiciária Cód/Subfunção: 061-Ação Judiciária Tipo: Atividade Unid. Executora: 12.101-TJ/RR Modo Implementação: Direta Produto: 0355-Plano de Capacitação Unid. Medida: Percentual Região: Estado Metas Físicas Quantidade 2024 80 2025 80 2026 80 2027 80 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 500.000,00 0,00 500.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 500.000,00 0,00 500.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 500.000,00 0,00 500.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 500.000,00 0,00 500.000,00 Total... 2.000.000,00 0,00 2.000.000,00 Ação: 3573-Construção de Central do Cidadão Cód/Função: 02-Judiciária Cód/Subfunção: 122-Administração Geral Tipo: Projeto Unid. Executora: 12.601-FUNDEJURR Modo Implementação: Direta Produto: 0402-Projeto Executado Unid. Medida: Percentual Região: Estado Metas Físicas Quantidade 2024 90 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000 Despesa Corrente Despesa de Capital Total
 
 SEPLAN / CGPLAN 17
 
-2024 0,00 100.000,00 100.000,00 Total... 0,00 100.000,00 100.000,00 Ação: 3574-Aparelhamento da Central do Cidadão Cód/Função: 02-Judiciária Cód/Subfunção: 122-Administração Geral Tipo: Projeto Unid. Executora: 12.601-FUNDEJURR Modo Implementação: Direta Produto: 0419-Central do Cidadão Aparelhada Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 1 2025 1 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000
-
-2024 0,00 500.000,00 500.000,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000
-
-2025 0,00 200.000,00 200.000,00 Total... 0,00 700.000,00 700.000,00 Ação: 5008-Central do Cidadão Cód/Função: 02-Judiciária Cód/Subfunção: 061-Ação Judiciária Tipo: Ação Não Orçamentária Unid. Executora: 12.101-TJ/RR Modo Implementação: Direta Produto: 0401-Atendimento Realizado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2025 1200 2026 1200 2027 1200
+2024 0,00 100.000,00 100.000,00 Total... 0,00 100.000,00 100.000,00 Ação: 3574-Aparelhamento da Central do Cidadão Cód/Função: 02-Judiciária Cód/Subfunção: 122-Administração Geral Tipo: Projeto Unid. Executora: 12.601-FUNDEJURR Modo Implementação: Direta Produto: 0419-Central do Cidadão Aparelhada Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 1 2025 1 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000 Despesa Corrente Despesa de Capital Total 2024 0,00 500.000,00 500.000,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000 Despesa Corrente Despesa de Capital Total 2025 0,00 200.000,00 200.000,00 Total... 0,00 700.000,00 700.000,00 Ação: 5008-Central do Cidadão Cód/Função: 02-Judiciária Cód/Subfunção: 061-Ação Judiciária Tipo: Ação Não Orçamentária Unid. Executora: 12.101-TJ/RR Modo Implementação: Direta Produto: 0401-Atendimento Realizado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2025 1200 2026 1200 2027 1200
 
 SEPLAN / CGPLAN 18
 
 Cód/Unid. Resp.: 13.101-Casa Civil Programa.: 060-Operacionalização da Representação Civil e Política do Governo Estadual Eixo: 01-Gestão e Economia Objetivo: Promover assessoramento direto ao Governador e Vice-governador em Assuntos de relações públicas, cerimonial de natureza política, social, parlamentar e institucional. Público Alvo: Governo do Estado Natureza: Multisetorial Tipo: Serviços do Estado Indicador: 040-Taxa de Assessoramento ao Governo Unidade de Medida: Percentual Apurado em: 30/12/2022 Fonte: Casa Civil Índice mais Recente: 100,00 2024: 100,00 2025: 100,00 2026: 100,00 2027: 100,00 Periodicidade: Anual Base Geográfica: Estadual Fórmula: ( Nº de Assessoramento Prestado / Nº de Assessoramento Solicitado ) X 100
 
-Ação: 2072-Organização do Cerimonial Público Cód/Função: 04-Administração Cód/Subfunção: 122-Administração Geral Tipo: Atividade Unid. Executora: 13.101-CASA CIVIL Modo Implementação: Direta Produto: 0066-Evento Realizado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 388 2025 427 2026 427 2027 469 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
+Ação: 2072-Organização do Cerimonial Público Cód/Função: 04-Administração Cód/Subfunção: 122-Administração Geral Tipo: Atividade Unid. Executora: 13.101-CASA CIVIL Modo Implementação: Direta Produto: 0066-Evento Realizado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 388 2025 427 2026 427 2027 469 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 883.560,00 0,00 883.560,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 892.395,00 0,00 892.395,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 901.319,56 0,00 901.319,56 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 910.332,75 0,00 910.332,75 Total... 3.587.607,31 0,00 3.587.607,31 Ação: 2128-Transporte Aéreo Interno e Externo a Serviço do Estado Cód/Função: 04-Administração Cód/Subfunção: 781-Transporte Aéreo Tipo: Atividade Unid. Executora: 13.103-CASA MILITAR Modo Implementação: Direta Produto: 0074-Hora de vôo realizada Unid. Medida: Hora Região: Estado Metas Físicas Quantidade 2024 300 2025 300 2026 400 2027 400 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 3.938.192,00 0,00 3.938.192,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 3.938.192,00 0,00 3.938.192,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 3.938.192,00 0,00 3.938.192,00 SEPLAN / CGPLAN 19
 
-2024 883.560,00 0,00 883.560,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 892.395,00 0,00 892.395,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 901.319,56 0,00 901.319,56 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 910.332,75 0,00 910.332,75 Total... 3.587.607,31 0,00 3.587.607,31 Ação: 2128-Transporte Aéreo Interno e Externo a Serviço do Estado Cód/Função: 04-Administração Cód/Subfunção: 781-Transporte Aéreo Tipo: Atividade Unid. Executora: 13.103-CASA MILITAR Modo Implementação: Direta Produto: 0074-Hora de vôo realizada Unid. Medida: Hora Região: Estado Metas Físicas Quantidade 2024 300 2025 300 2026 400 2027 400 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 3.938.192,00 0,00 3.938.192,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 3.938.192,00 0,00 3.938.192,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 3.938.192,00 0,00 3.938.192,00 SEPLAN / CGPLAN 19
-
-Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 4.188.192,00 0,00 4.188.192,00 Total... 16.002.768,00 0,00 16.002.768,00 Ação: 2156-Segurança de Autoridades Cód/Função: 04-Administração Cód/Subfunção: 181-Policiamento Tipo: Atividade Unid. Executora: 13.103-CASA MILITAR Modo Implementação: Direta Produto: 0255-Autoridade Protegida Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 20 2025 20 2026 20 2027 20 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 240.000,00 128.000,00 368.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 248.000,00 150.000,00 398.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 348.000,00 220.000,00 568.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 323.947,00 0,00 323.947,00 Total... 1.159.947,00 498.000,00 1.657.947,00 Ação: 2400-Articulação Político-Institucional Cód/Função: 04-Administração Cód/Subfunção: 122-Administração Geral Tipo: Atividade Unid. Executora: 13.111-SERBRAS Modo Implementação: Direta Produto: 0024-Articulação Realizada Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 450 2025 450 2026 450 2027 450 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 62.000,00 0,00 62.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 62.000,00 0,00 62.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 62.000,00 0,00 62.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 62.000,00 0,00 62.000,00 Total... 248.000,00 0,00 248.000,00 Ação: 5007-Acompanhamento e Elaboração de Processos Técnicos Legislativos Cód/Função: 04-Administração Cód/Subfunção: 122-Administração Geral Tipo: Ação Não Orçamentária Unid. Executora: 13.101-CASA CIVIL Modo Implementação: Direta
+Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 4.188.192,00 0,00 4.188.192,00 Total... 16.002.768,00 0,00 16.002.768,00 Ação: 2156-Segurança de Autoridades Cód/Função: 04-Administração Cód/Subfunção: 181-Policiamento Tipo: Atividade Unid. Executora: 13.103-CASA MILITAR Modo Implementação: Direta Produto: 0255-Autoridade Protegida Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 20 2025 20 2026 20 2027 20 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 240.000,00 128.000,00 368.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 248.000,00 150.000,00 398.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 348.000,00 220.000,00 568.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 323.947,00 0,00 323.947,00 Total... 1.159.947,00 498.000,00 1.657.947,00 Ação: 2400-Articulação Político-Institucional Cód/Função: 04-Administração Cód/Subfunção: 122-Administração Geral Tipo: Atividade Unid. Executora: 13.111-SERBRAS Modo Implementação: Direta Produto: 0024-Articulação Realizada Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 450 2025 450 2026 450 2027 450 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 62.000,00 0,00 62.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 62.000,00 0,00 62.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 62.000,00 0,00 62.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 62.000,00 0,00 62.000,00 Total... 248.000,00 0,00 248.000,00 Ação: 5007-Acompanhamento e Elaboração de Processos Técnicos Legislativos Cód/Função: 04-Administração Cód/Subfunção: 122-Administração Geral Tipo: Ação Não Orçamentária Unid. Executora: 13.101-CASA CIVIL Modo Implementação: Direta
 
 SEPLAN / CGPLAN 20
 
@@ -2407,2565 +2239,603 @@ SEPLAN / CGPLAN 21
 
 Cód/Unid. Resp.: 13.104-Secretaria de Estado da Comunicação Social Programa.: 013-Divulgação e Difusão de Informações Eixo: 01-Gestão e Economia Objetivo: Promover a Divulgação de Informações de Interesse Público e Difusão do Sistema de Rádio. Público Alvo: População do Estado Natureza: Multisetorial Tipo: Finalístico Indicador: 030-Índice de Divulgação de Matérias Institucionais Unidade de Medida: Índice Apurado em: 31/12/2022 Fonte: SECOM Índice mais Recente: 1,64 2024: 1,70 2025: 1,72 2026: 1,73 2027: 1,75 Periodicidade: Anual Base Geográfica: Estadual Fórmula: 1+ ((Número de matérias divulgadas no ano corrente - Número de matérias divulgadas no ano anterior ) / Número de matérias divulgadas no ano anterior) x100
 
-Ação: 2017-Produção e Divulgação de Matérias Institucionais Cód/Função: 24-Comunicações Cód/Subfunção: 721-Comunicações Postais Tipo: Atividade Unid. Executora: 13.104-SECOM Modo Implementação: Direta Produto: 0091-Matéria Divulgada Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 6500 2025 6500 2026 6500 2027 6500 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
+Ação: 2017-Produção e Divulgação de Matérias Institucionais Cód/Função: 24-Comunicações Cód/Subfunção: 721-Comunicações Postais Tipo: Atividade Unid. Executora: 13.104-SECOM Modo Implementação: Direta Produto: 0091-Matéria Divulgada Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 6500 2025 6500 2026 6500 2027 6500 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 15.164.730,00 490.000,00 15.654.730,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 16.401.731,00 490.000,00 16.891.731,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 17.334.000,00 550.000,00 17.884.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 17.701.058,00 570.000,00 18.271.058,00 Total... 66.601.519,00 2.100.000,00 68.701.519,00 Ação: 2018-Operacionalização das Ações de Radiodifusão e de Multiplataformas Digitais na Internet Cód/Função: 24-Comunicações Cód/Subfunção: 722-Telecomunicações Tipo: Atividade Unid. Executora: 13.401-RADIORAIMA Modo Implementação: Direta Produto: 0203-Tempo de Programação Unid. Medida: Hora Região: Estado Metas Físicas Quantidade 2024 8760 2025 8760 2026 8760 2027 8760 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 5.550.280,00 601.028,00 6.151.308,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 6.369.679,00 0,00 6.369.679,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 6.592.618,00 0,00 6.592.618,00 SEPLAN / CGPLAN 22
 
-2024 15.164.730,00 490.000,00 15.654.730,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
+Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 6.823.360,00 0,00 6.823.360,00 Total... 25.335.937,00 601.028,00 25.936.965,00
 
-2025 16.401.731,00 490.000,00 16.891.731,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
+Fonte: 1.501-Outros Recursos não Vinculados CO: 0000 Despesa Corrente Despesa de Capital Total 2025 134.615,00 0,00 134.615,00 Total... 134.615,00 0,00 134.615,00
 
-2026 17.334.000,00 550.000,00 17.884.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 17.701.058,00 570.000,00 18.271.058,00 Total... 66.601.519,00 2.100.000,00 68.701.519,00 Ação: 2018-Operacionalização das Ações de Radiodifusão e de Multiplataformas Digitais na Internet Cód/Função: 24-Comunicações Cód/Subfunção: 722-Telecomunicações Tipo: Atividade Unid. Executora: 13.401-RADIORAIMA Modo Implementação: Direta Produto: 0203-Tempo de Programação Unid. Medida: Hora Região: Estado Metas Físicas Quantidade 2024 8760 2025 8760 2026 8760 2027 8760 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 5.550.280,00 601.028,00 6.151.308,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 6.369.679,00 0,00 6.369.679,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 6.592.618,00 0,00 6.592.618,00 SEPLAN / CGPLAN 22
-
-Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 6.823.360,00 0,00 6.823.360,00 Total... 25.335.937,00 601.028,00 25.936.965,00
-
-Fonte: 1.501-Outros Recursos não Vinculados CO: 0000
-
-2025 134.615,00 0,00 134.615,00 Total... 134.615,00 0,00 134.615,00
-
-Fonte: 1.501-Outros Recursos não Vinculados CO: 0150
-
-2024 130.000,00 0,00 130.000,00 Fonte: 1.501-Outros Recursos não Vinculados CO: 0150
-
-2026 139.327,00 0,00 139.327,00 Fonte: 1.501-Outros Recursos não Vinculados CO: 0150
-
-2027 144.203,00 0,00 144.203,00 Total... 413.530,00 0,00 413.530,00
+Fonte: 1.501-Outros Recursos não Vinculados CO: 0150 Despesa Corrente Despesa de Capital Total 2024 130.000,00 0,00 130.000,00 Fonte: 1.501-Outros Recursos não Vinculados CO: 0150 Despesa Corrente Despesa de Capital Total 2026 139.327,00 0,00 139.327,00 Fonte: 1.501-Outros Recursos não Vinculados CO: 0150 Despesa Corrente Despesa de Capital Total 2027 144.203,00 0,00 144.203,00 Total... 413.530,00 0,00 413.530,00
 
 SEPLAN / CGPLAN 23
 
-Cód/Unid. Resp.: 13.105-Controladoria-Geral do Estado Programa.: 094-Execução do Controle Interno Eixo: 01-Gestão e Economia Objetivo: Executar procedimentos de controle interno, visando a avaliação de resultados, que possam subsidiar reformulações e ajustamento das políticas de governo do Estado, zelando pela aplicação eficiente e eficaz do gasto público. Público Alvo: Órgãos e Entidades da Administração Pública Direta e Indireta e Entidades constituídas ou mantidas pelo Estado Natureza: Setorial Tipo: Gestão de Políticas Públicas Ação: 2328-Acompanhamento e Controle da Aplicação dos Recursos Públicos e Promoção da Transparência Cód/Função: 04-Administração Cód/Subfunção: 124-Controle Interno Tipo: Atividade Unid. Executora: 13.105-CGE Modo Implementação: Direta Produto: 0296-Atividade de Controle Realizada Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 2899 2025 2893 2026 2893 2027 2893 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 8.599.039,00 2.160.000,00 10.759.039,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 8.904.306,00 2.236.679,00 11.140.985,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 9.215.958,00 2.314.962,00 11.530.920,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 9.538.514,00 2.395.987,00 11.934.501,00 Total... 36.257.817,00 9.107.628,00 45.365.445,00
+Cód/Unid. Resp.: 13.105-Controladoria-Geral do Estado Programa.: 094-Execução do Controle Interno Eixo: 01-Gestão e Economia Objetivo: Executar procedimentos de controle interno, visando a avaliação de resultados, que possam subsidiar reformulações e ajustamento das políticas de governo do Estado, zelando pela aplicação eficiente e eficaz do gasto público. Público Alvo: Órgãos e Entidades da Administração Pública Direta e Indireta e Entidades constituídas ou mantidas pelo Estado Natureza: Setorial Tipo: Gestão de Políticas Públicas Ação: 2328-Acompanhamento e Controle da Aplicação dos Recursos Públicos e Promoção da Transparência Cód/Função: 04-Administração Cód/Subfunção: 124-Controle Interno Tipo: Atividade Unid. Executora: 13.105-CGE Modo Implementação: Direta Produto: 0296-Atividade de Controle Realizada Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 2899 2025 2893 2026 2893 2027 2893 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 8.599.039,00 2.160.000,00 10.759.039,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 8.904.306,00 2.236.679,00 11.140.985,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 9.215.958,00 2.314.962,00 11.530.920,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 9.538.514,00 2.395.987,00 11.934.501,00 Total... 36.257.817,00 9.107.628,00 45.365.445,00
 
 SEPLAN / CGPLAN 24
 
 Cód/Unid. Resp.: 13.107-Procuradoria-Geral do Estado de Roraima Programa.: 015-Segurança e Defesa do Estado Eixo: 01-Gestão e Economia Objetivo: Representar o Estado Judicial e Extrajudicialmente e Interpretar Atos Normativos,Unificando a Aplicação da Lei no âmbito do Poder Executivo. Público Alvo: Governo do Estado Natureza: Setorial Tipo: Serviços do Estado Indicador: 004-Taxa de Incremento Anual em Processos Judiciais e Consultoria Realizada em Processo Administrativo Unidade de Medida: Percentual Apurado em: 28/07/2023 Fonte: PGE Índice mais Recente: 50,27 2024: 15,00 2025: 15,00 2026: 15,00 2027: 15,00 Periodicidade: Anual Base Geográfica: Estadual Fórmula: (Manifestação Jurídica + Manifestação Administrativa do ano atual)/(Manifestação Jurídica + Manifestação Administrativa do ano anterior) x 100 - 100. Indicador: 006-Taxa de Incremento Anual de Consultoria Realizada em Processo Administrativo Unidade de Medida: Percentual Apurado em: 31/12/2019 Fonte: PGE Índice mais Recente: 96,45 2024: 13,00 Periodicidade: Anual Base Geográfica: Estadual Fórmula: Consultoria Realizada Atual -Consultoria Realizada no Ano Anterior /Consultoria Realizada no Ano Anterior x100
 
-Ação: 2022-Acompanhamento de Processos e Assessoramento Jurídico Cód/Função: 03-Essencial à Justiça Cód/Subfunção: 092-Representação Judicial e Extrajudicial Tipo: Atividade Unid. Executora: 13.107-PROGE Modo Implementação: Direta Produto: 0089-Manifestação Produzida Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 26569 2025 29226 2026 32148 2027 35363 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 585.598,00 0,00 585.598,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 733.798,00 0,00 733.798,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 933.798,00 0,00 933.798,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 933.798,00 0,00 933.798,00 Total... 3.186.992,00 0,00 3.186.992,00 Ação: 2261-Operacionalização do Fundo Especial da Procuradoria-Geral do Estado de Roraima - FUNDEPRO/RR Cód/Função: 03-Essencial à Justiça Cód/Subfunção: 092-Representação Judicial e Extrajudicial Tipo: Atividade Unid. Executora: 13.601-FUNDEPRO/RR Modo Implementação: Direta Produto: 0070-Fundo Operacionalizado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 1 2025 1 2026 1 2027 1 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000
-
-2024 2.533.572,00 52.008,00 2.585.580,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000
+Ação: 2022-Acompanhamento de Processos e Assessoramento Jurídico Cód/Função: 03-Essencial à Justiça Cód/Subfunção: 092-Representação Judicial e Extrajudicial Tipo: Atividade Unid. Executora: 13.107-PROGE Modo Implementação: Direta Produto: 0089-Manifestação Produzida Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 26569 2025 29226 2026 32148 2027 35363 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 585.598,00 0,00 585.598,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 733.798,00 0,00 733.798,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 933.798,00 0,00 933.798,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 933.798,00 0,00 933.798,00 Total... 3.186.992,00 0,00 3.186.992,00 Ação: 2261-Operacionalização do Fundo Especial da Procuradoria-Geral do Estado de Roraima - FUNDEPRO/RR Cód/Função: 03-Essencial à Justiça Cód/Subfunção: 092-Representação Judicial e Extrajudicial Tipo: Atividade Unid. Executora: 13.601-FUNDEPRO/RR Modo Implementação: Direta Produto: 0070-Fundo Operacionalizado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 1 2025 1 2026 1 2027 1 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000 Despesa Corrente Despesa de Capital Total 2024 2.533.572,00 52.008,00 2.585.580,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000 Despesa Corrente Despesa de Capital Total
 
 SEPLAN / CGPLAN 25
 
-2025 2.627.368,00 50.000,00 2.677.368,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000
-
-2026 2.729.516,00 41.560,00 2.771.076,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000
-
-2027 2.823.594,00 44.469,00 2.868.063,00 Total... 10.714.050,00 188.037,00 10.902.087,00 Ação: 3504-Modernização da PROGE Cód/Função: 03-Essencial à Justiça Cód/Subfunção: 122-Administração Geral Tipo: Projeto Unid. Executora: 13.107-PROGE Modo Implementação: Direta Produto: 0199-Sistema Modernizado Unid. Medida: Percentual Região: Estado Metas Físicas Quantidade 2024 25 2025 25 2026 25 2027 25 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 764.240,00 998.226,00 1.762.466,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 745.332,00 1.166.841,00 1.912.173,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 745.332,00 1.162.530,00 1.907.862,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 745.332,00 2.113.547,00 2.858.879,00 Total... 3.000.236,00 5.441.144,00 8.441.380,00 Ação: 3554-Construção da Nova Sede da PROGE Cód/Função: 03-Essencial à Justiça Cód/Subfunção: 122-Administração Geral Tipo: Projeto Unid. Executora: 13.107-PROGE Modo Implementação: Direta Produto: 0222-Unidade Construída Unid. Medida: Percentual Região: Estado Metas Físicas Quantidade 2024 25 2025 25 2026 25 2027 25 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 647,00 6.518,00 7.165,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 6.518,00 180,00 6.698,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 3.518,00 180,00 3.698,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 3.518,00 297,00 3.815,00 Total... 14.201,00 7.175,00 21.376,00 SEPLAN / CGPLAN 26
+2025 2.627.368,00 50.000,00 2.677.368,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000 Despesa Corrente Despesa de Capital Total 2026 2.729.516,00 41.560,00 2.771.076,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000 Despesa Corrente Despesa de Capital Total 2027 2.823.594,00 44.469,00 2.868.063,00 Total... 10.714.050,00 188.037,00 10.902.087,00 Ação: 3504-Modernização da PROGE Cód/Função: 03-Essencial à Justiça Cód/Subfunção: 122-Administração Geral Tipo: Projeto Unid. Executora: 13.107-PROGE Modo Implementação: Direta Produto: 0199-Sistema Modernizado Unid. Medida: Percentual Região: Estado Metas Físicas Quantidade 2024 25 2025 25 2026 25 2027 25 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 764.240,00 998.226,00 1.762.466,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 745.332,00 1.166.841,00 1.912.173,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 745.332,00 1.162.530,00 1.907.862,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 745.332,00 2.113.547,00 2.858.879,00 Total... 3.000.236,00 5.441.144,00 8.441.380,00 Ação: 3554-Construção da Nova Sede da PROGE Cód/Função: 03-Essencial à Justiça Cód/Subfunção: 122-Administração Geral Tipo: Projeto Unid. Executora: 13.107-PROGE Modo Implementação: Direta Produto: 0222-Unidade Construída Unid. Medida: Percentual Região: Estado Metas Físicas Quantidade 2024 25 2025 25 2026 25 2027 25 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 647,00 6.518,00 7.165,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 6.518,00 180,00 6.698,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 3.518,00 180,00 3.698,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 3.518,00 297,00 3.815,00 Total... 14.201,00 7.175,00 21.376,00 SEPLAN / CGPLAN 26
 
 SEPLAN / CGPLAN 27
 
-Cód/Unid. Resp.: 15.101-Secretaria de Estado da Gestão Estratégica e Administração Programa.: 068-Gestão de Recursos Humanos Estadual Eixo: 01-Gestão e Economia Objetivo: Coordenar e implementar medidas específicas visando a capacitação técnica e qualidade de vida do servidor. Público Alvo: Servidores Públicos do Estado Natureza: Setorial Tipo: Gestão de Políticas Públicas Ação: 2164-Implementação do Programa Qualidade de Vida do Servidor Cód/Função: 04-Administração Cód/Subfunção: 331-Proteção e Benefícios ao Trabalhador Tipo: Atividade Unid. Executora: 15.101-SEGAD Modo Implementação: Direta Produto: 0153-Programa Implementado Unid. Medida: Percentual Região: Boa Vista Metas Físicas Quantidade 2024 100 2025 100 2026 100 2027 50 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 70.000,00 116.247,00 186.247,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 70.000,00 116.247,00 186.247,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 70.000,00 116.247,00 186.247,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 70.000,00 116.247,00 186.247,00 Total... 280.000,00 464.988,00 744.988,00 Ação: 2165-Implementação da Política de Qualificação do Servidor Cód/Função: 04-Administração Cód/Subfunção: 128-Formação de Recursos Humanos Tipo: Atividade Unid. Executora: 15.101-SEGAD Modo Implementação: Direta Produto: 0415-Pessoa Qualificada Unid. Medida: Unidade Região: Boa Vista Metas Físicas Quantidade 2024 6000 2025 8000 2026 10000 2027 8000 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 270.000,00 0,00 270.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 260.000,00 0,00 260.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 260.000,00 0,00 260.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 260.000,00 0,00 260.000,00 Total... 1.050.000,00 0,00 1.050.000,00
+Cód/Unid. Resp.: 15.101-Secretaria de Estado da Gestão Estratégica e Administração Programa.: 068-Gestão de Recursos Humanos Estadual Eixo: 01-Gestão e Economia Objetivo: Coordenar e implementar medidas específicas visando a capacitação técnica e qualidade de vida do servidor. Público Alvo: Servidores Públicos do Estado Natureza: Setorial Tipo: Gestão de Políticas Públicas Ação: 2164-Implementação do Programa Qualidade de Vida do Servidor Cód/Função: 04-Administração Cód/Subfunção: 331-Proteção e Benefícios ao Trabalhador Tipo: Atividade Unid. Executora: 15.101-SEGAD Modo Implementação: Direta Produto: 0153-Programa Implementado Unid. Medida: Percentual Região: Boa Vista Metas Físicas Quantidade 2024 100 2025 100 2026 100 2027 50 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 70.000,00 116.247,00 186.247,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 70.000,00 116.247,00 186.247,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 70.000,00 116.247,00 186.247,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 70.000,00 116.247,00 186.247,00 Total... 280.000,00 464.988,00 744.988,00 Ação: 2165-Implementação da Política de Qualificação do Servidor Cód/Função: 04-Administração Cód/Subfunção: 128-Formação de Recursos Humanos Tipo: Atividade Unid. Executora: 15.101-SEGAD Modo Implementação: Direta Produto: 0415-Pessoa Qualificada Unid. Medida: Unidade Região: Boa Vista Metas Físicas Quantidade 2024 6000 2025 8000 2026 10000 2027 8000 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 270.000,00 0,00 270.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 260.000,00 0,00 260.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 260.000,00 0,00 260.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 260.000,00 0,00 260.000,00 Total... 1.050.000,00 0,00 1.050.000,00
 
 SEPLAN / CGPLAN 28
 
-Programa.: 069-Gestão de Patrimônio Eixo: 01-Gestão e Economia Objetivo: Gerenciar e Administrar os bens imóveis pertencentes ao patrimônio público Estadual. Público Alvo: Órgãos do Governo Estadual Natureza: Multisetorial Tipo: Gestão de Políticas Públicas Ação: 2167-Administração dos Bens Patrimoniais Cód/Função: 04-Administração Cód/Subfunção: 122-Administração Geral Tipo: Atividade Unid. Executora: 15.101-SEGAD Modo Implementação: Direta Produto: 0109-Patrimônio Gerenciado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 1204 2025 1204 2026 1204 2027 1204 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
+Programa.: 069-Gestão de Patrimônio Eixo: 01-Gestão e Economia Objetivo: Gerenciar e Administrar os bens imóveis pertencentes ao patrimônio público Estadual. Público Alvo: Órgãos do Governo Estadual Natureza: Multisetorial Tipo: Gestão de Políticas Públicas Ação: 2167-Administração dos Bens Patrimoniais Cód/Função: 04-Administração Cód/Subfunção: 122-Administração Geral Tipo: Atividade Unid. Executora: 15.101-SEGAD Modo Implementação: Direta Produto: 0109-Patrimônio Gerenciado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 1204 2025 1204 2026 1204 2027 1204 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 310.000,00 200.000,00 510.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 310.000,00 200.000,00 510.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 310.000,00 200.000,00 510.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 310.000,00 200.000,00 510.000,00 Total... 1.240.000,00 800.000,00 2.040.000,00 Ação: 2498-Aumento de Capital em Empresas Estatais Cód/Função: 28-Encargos Especiais Cód/Subfunção: 845-Outras Transferências Tipo: Atividade Unid. Executora: 22.102-OE Modo Implementação: Direta Produto: 0164-Recursos Transferidos Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 1 2025 1 2026 1 2027 1 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 0,00 15.000.000,00 15.000.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 0,00 15.000.000,00 15.000.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 0,00 15.000.000,00 15.000.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 0,00 15.000.000,00 15.000.000,00 Total... 0,00 60.000.000,00 60.000.000,00 Ação: 2530-Reforma de Edifícios Pertencentes a SEGAD Cód/Função: 04-Administração Cód/Subfunção: 122-Administração Geral Tipo: Atividade Unid. Executora: 15.101-SEGAD Modo Implementação: Direta SEPLAN / CGPLAN 29
 
-2024 310.000,00 200.000,00 510.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 310.000,00 200.000,00 510.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 310.000,00 200.000,00 510.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 310.000,00 200.000,00 510.000,00 Total... 1.240.000,00 800.000,00 2.040.000,00 Ação: 2498-Aumento de Capital em Empresas Estatais Cód/Função: 28-Encargos Especiais Cód/Subfunção: 845-Outras Transferências Tipo: Atividade Unid. Executora: 22.102-OE Modo Implementação: Direta Produto: 0164-Recursos Transferidos Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 1 2025 1 2026 1 2027 1 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 0,00 15.000.000,00 15.000.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 0,00 15.000.000,00 15.000.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 0,00 15.000.000,00 15.000.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 0,00 15.000.000,00 15.000.000,00 Total... 0,00 60.000.000,00 60.000.000,00 Ação: 2530-Reforma de Edifícios Pertencentes a SEGAD Cód/Função: 04-Administração Cód/Subfunção: 122-Administração Geral Tipo: Atividade Unid. Executora: 15.101-SEGAD Modo Implementação: Direta SEPLAN / CGPLAN 29
-
-Produto: 0224-Unidade Reformada Unid. Medida: Unidade Região: Boa Vista Metas Físicas Quantidade 2024 2 2025 2 2026 2 2027 1 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 30.000,00 0,00 30.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 40.000,00 0,00 40.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 40.000,00 0,00 40.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 40.000,00 0,00 40.000,00 Total... 150.000,00 0,00 150.000,00 Ação: 3527-Construção de Edifícios Pertencentes a SEGAD Cód/Função: 04-Administração Cód/Subfunção: 122-Administração Geral Tipo: Projeto Unid. Executora: 15.101-SEGAD Modo Implementação: Direta Produto: 0220-Unidade Construída Unid. Medida: Unidade Região: Boa Vista Metas Físicas Quantidade 2024 2 2025 2 2026 2 2027 1 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 0,00 50.000,00 50.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 0,00 50.000,00 50.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 0,00 50.000,00 50.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 0,00 50.000,00 50.000,00 Total... 0,00 200.000,00 200.000,00 Ação: 3571-Ampliação de Edifícios Pertencentes a SEGAD Cód/Função: 04-Administração Cód/Subfunção: 122-Administração Geral Tipo: Projeto Unid. Executora: 15.101-SEGAD Modo Implementação: Direta Produto: 0214-Unidade Ampliada Unid. Medida: Unidade Região: Boa Vista Metas Físicas Quantidade 2024 2 2025 2 2026 2 2027 1
+Produto: 0224-Unidade Reformada Unid. Medida: Unidade Região: Boa Vista Metas Físicas Quantidade 2024 2 2025 2 2026 2 2027 1 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 30.000,00 0,00 30.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 40.000,00 0,00 40.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 40.000,00 0,00 40.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 40.000,00 0,00 40.000,00 Total... 150.000,00 0,00 150.000,00 Ação: 3527-Construção de Edifícios Pertencentes a SEGAD Cód/Função: 04-Administração Cód/Subfunção: 122-Administração Geral Tipo: Projeto Unid. Executora: 15.101-SEGAD Modo Implementação: Direta Produto: 0220-Unidade Construída Unid. Medida: Unidade Região: Boa Vista Metas Físicas Quantidade 2024 2 2025 2 2026 2 2027 1 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 0,00 50.000,00 50.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 0,00 50.000,00 50.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 0,00 50.000,00 50.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 0,00 50.000,00 50.000,00 Total... 0,00 200.000,00 200.000,00 Ação: 3571-Ampliação de Edifícios Pertencentes a SEGAD Cód/Função: 04-Administração Cód/Subfunção: 122-Administração Geral Tipo: Projeto Unid. Executora: 15.101-SEGAD Modo Implementação: Direta Produto: 0214-Unidade Ampliada Unid. Medida: Unidade Região: Boa Vista Metas Físicas Quantidade 2024 2 2025 2 2026 2 2027 1
 
 SEPLAN / CGPLAN 30
 
-Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 0,00 40.000,00 40.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 0,00 40.000,00 40.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 0,00 40.000,00 40.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 0,00 40.000,00 40.000,00 Total... 0,00 160.000,00 160.000,00
+Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 0,00 40.000,00 40.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 0,00 40.000,00 40.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 0,00 40.000,00 40.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 0,00 40.000,00 40.000,00 Total... 0,00 160.000,00 160.000,00
 
 SEPLAN / CGPLAN 31
 
 Cód/Unid. Resp.: 15.301-Instituto de Previdência do Estado de Roraima Programa.: 065-Gestão da Previdência Social do Estado de Roraima Eixo: 01-Gestão e Economia Objetivo: Assegurar aos Servidores Contribuintes e seus Dependentes os Benefícios Previdenciários estabelecidos em Lei. Público Alvo: Servidores Contribuintes Ativos, Inativos e seus Dependentes Natureza: Multisetorial Tipo: Serviços do Estado Indicador: 002-Taxa de Comprometimento da Receita Previdenciária Unidade de Medida: Percentual Apurado em: 30/12/2022 Fonte: IPER Índice mais Recente: 44,97 2024: 46,63 2025: 47,71 2026: 49,14 2027: 50,61 Periodicidade: Anual Base Geográfica: Estadual Fórmula: Despesa Previdenciária/Receita Liquida x 100
 
-Ação: 2311-Pagamento de Aposentadoria e Pensões TCE-RR Cód/Função: 09-Previdência Social Cód/Subfunção: 272-Previdência do Regime Estatutário Tipo: Atividade Unid. Executora: 11.101-TCE Modo Implementação: Direta Produto: 0114-Pessoa Beneficiada Unid. Medida: Pessoa Região: Boa Vista Metas Físicas Quantidade 2024 2 2025 2 2026 2 2027 2 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 450.437,00 0,00 450.437,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 477.463,00 0,00 477.463,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 506.111,00 0,00 506.111,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 536.478,00 0,00 536.478,00 Total... 1.970.489,00 0,00 1.970.489,00 Ação: 2338-Pagamento de Aposentadorias e Pensões Cód/Função: 02-Judiciária Cód/Subfunção: 272-Previdência do Regime Estatutário Tipo: Atividade Unid. Executora: 12.101-TJ/RR Modo Implementação: Direta Produto: 0114-Pessoa Beneficiada Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 8 2025 8 2026 8 2027 8 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 2.581.000,00 0,00 2.581.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 2.741.000,00 0,00 2.741.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 2.741.000,00 0,00 2.741.000,00
+Ação: 2311-Pagamento de Aposentadoria e Pensões TCE-RR Cód/Função: 09-Previdência Social Cód/Subfunção: 272-Previdência do Regime Estatutário Tipo: Atividade Unid. Executora: 11.101-TCE Modo Implementação: Direta Produto: 0114-Pessoa Beneficiada Unid. Medida: Pessoa Região: Boa Vista Metas Físicas Quantidade 2024 2 2025 2 2026 2 2027 2 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 450.437,00 0,00 450.437,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 477.463,00 0,00 477.463,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 506.111,00 0,00 506.111,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 536.478,00 0,00 536.478,00 Total... 1.970.489,00 0,00 1.970.489,00 Ação: 2338-Pagamento de Aposentadorias e Pensões Cód/Função: 02-Judiciária Cód/Subfunção: 272-Previdência do Regime Estatutário Tipo: Atividade Unid. Executora: 12.101-TJ/RR Modo Implementação: Direta Produto: 0114-Pessoa Beneficiada Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 8 2025 8 2026 8 2027 8 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 2.581.000,00 0,00 2.581.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 2.741.000,00 0,00 2.741.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 2.741.000,00 0,00 2.741.000,00
 
 SEPLAN / CGPLAN 32
 
-Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 2.741.000,00 0,00 2.741.000,00 Total... 10.804.000,00 0,00 10.804.000,00 Ação: 2383-Educação Previdenciária Cód/Função: 09-Previdência Social Cód/Subfunção: 272-Previdência do Regime Estatutário Tipo: Atividade Unid. Executora: 15.301-IPER Modo Implementação: Direta Produto: 0275-Servidor Treinado Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 120 2025 120 2026 100 2027 120 Fonte: 1.802-Recursos Vinculados ao RPPS - CO: 0000 Taxa de Administração
-
-2024 340.000,00 0,00 340.000,00 Fonte: 1.802-Recursos Vinculados ao RPPS - CO: 0000 Taxa de Administração
-
-2025 340.000,00 0,00 340.000,00 Fonte: 1.802-Recursos Vinculados ao RPPS - CO: 0000 Taxa de Administração
-
-2026 400.000,00 0,00 400.000,00 Fonte: 1.802-Recursos Vinculados ao RPPS - CO: 0000 Taxa de Administração
-
-2027 480.000,00 0,00 480.000,00 Total... 1.560.000,00 0,00 1.560.000,00 Ação: 2384-Gestão do Fundo Financeiro da Previdência Social ao Servidor Contribuinte do Estado de Roraima Cód/Função: 09-Previdência Social Cód/Subfunção: 272-Previdência do Regime Estatutário Tipo: Atividade Unid. Executora: 15.601-FUNFIPER Modo Implementação: Direta Produto: 0069-Fundo Gerenciado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 1 2025 1 2026 1 2027 1 Fonte: 1.801-Recursos Vinculados ao RPPS - CO: 0000 Fundo em Repartição (Plano Financeiro)
-
-2024 248.932.950,00 0,00 248.932.950,00 Fonte: 1.801-Recursos Vinculados ao RPPS - CO: 0000 Fundo em Repartição (Plano Financeiro)
-
-2025 257.770.070,00 0,00 257.770.070,00 Fonte: 1.801-Recursos Vinculados ao RPPS - CO: 0000 Fundo em Repartição (Plano Financeiro)
-
-2026 266.792.023,00 0,00 266.792.023,00 Fonte: 1.801-Recursos Vinculados ao RPPS - CO: 0000 Fundo em Repartição (Plano Financeiro)
-
-2027 276.129.743,00 0,00 276.129.743,00 Total... 1.049.624.786,00 0,00 1.049.624.786,00 Ação: 2385-Gestão do Fundo Previdenciário da Previdência Social ao Servidor Contribuinte do Estado de Roraima Cód/Função: 09-Previdência Social Cód/Subfunção: 272-Previdência do Regime Estatutário Tipo: Atividade Unid. Executora: 15.602-FUNPREIPER Modo Implementação: Direta
+Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 2.741.000,00 0,00 2.741.000,00 Total... 10.804.000,00 0,00 10.804.000,00 Ação: 2383-Educação Previdenciária Cód/Função: 09-Previdência Social Cód/Subfunção: 272-Previdência do Regime Estatutário Tipo: Atividade Unid. Executora: 15.301-IPER Modo Implementação: Direta Produto: 0275-Servidor Treinado Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 120 2025 120 2026 100 2027 120 Fonte: 1.802-Recursos Vinculados ao RPPS - CO: 0000 Taxa de Administração Despesa Corrente Despesa de Capital Total 2024 340.000,00 0,00 340.000,00 Fonte: 1.802-Recursos Vinculados ao RPPS - CO: 0000 Taxa de Administração Despesa Corrente Despesa de Capital Total 2025 340.000,00 0,00 340.000,00 Fonte: 1.802-Recursos Vinculados ao RPPS - CO: 0000 Taxa de Administração Despesa Corrente Despesa de Capital Total 2026 400.000,00 0,00 400.000,00 Fonte: 1.802-Recursos Vinculados ao RPPS - CO: 0000 Taxa de Administração Despesa Corrente Despesa de Capital Total 2027 480.000,00 0,00 480.000,00 Total... 1.560.000,00 0,00 1.560.000,00 Ação: 2384-Gestão do Fundo Financeiro da Previdência Social ao Servidor Contribuinte do Estado de Roraima Cód/Função: 09-Previdência Social Cód/Subfunção: 272-Previdência do Regime Estatutário Tipo: Atividade Unid. Executora: 15.601-FUNFIPER Modo Implementação: Direta Produto: 0069-Fundo Gerenciado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 1 2025 1 2026 1 2027 1 Fonte: 1.801-Recursos Vinculados ao RPPS - CO: 0000 Fundo em Repartição (Plano Financeiro) Despesa Corrente Despesa de Capital Total 2024 248.932.950,00 0,00 248.932.950,00 Fonte: 1.801-Recursos Vinculados ao RPPS - CO: 0000 Fundo em Repartição (Plano Financeiro) Despesa Corrente Despesa de Capital Total 2025 257.770.070,00 0,00 257.770.070,00 Fonte: 1.801-Recursos Vinculados ao RPPS - CO: 0000 Fundo em Repartição (Plano Financeiro) Despesa Corrente Despesa de Capital Total 2026 266.792.023,00 0,00 266.792.023,00 Fonte: 1.801-Recursos Vinculados ao RPPS - CO: 0000 Fundo em Repartição (Plano Financeiro) Despesa Corrente Despesa de Capital Total 2027 276.129.743,00 0,00 276.129.743,00 Total... 1.049.624.786,00 0,00 1.049.624.786,00 Ação: 2385-Gestão do Fundo Previdenciário da Previdência Social ao Servidor Contribuinte do Estado de Roraima Cód/Função: 09-Previdência Social Cód/Subfunção: 272-Previdência do Regime Estatutário Tipo: Atividade Unid. Executora: 15.602-FUNPREIPER Modo Implementação: Direta
 
 SEPLAN / CGPLAN 33
 
-Produto: 0069-Fundo Gerenciado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 1 2025 1 2026 1 2027 1 Fonte: 1.800-Recursos Vinculados ao RPPS - CO: 0000 Fundo em Capitalização (Plano Previdenciário)
-
-2024 168.534.663,00 0,00 168.534.663,00 Fonte: 1.800-Recursos Vinculados ao RPPS - CO: 0000 Fundo em Capitalização (Plano Previdenciário)
-
-2025 174.517.644,00 0,00 174.517.644,00 Fonte: 1.800-Recursos Vinculados ao RPPS - CO: 0000 Fundo em Capitalização (Plano Previdenciário)
-
-2026 180.625.761,00 0,00 180.625.761,00 Fonte: 1.800-Recursos Vinculados ao RPPS - CO: 0000 Fundo em Capitalização (Plano Previdenciário)
-
-2027 186.947.663,00 0,00 186.947.663,00 Total... 710.625.731,00 0,00 710.625.731,00 Ação: 2459-Gestão do Fundo de Proteção Social dos Militares do Estado de Roraima Cód/Função: 09-Previdência Social Cód/Subfunção: 272-Previdência do Regime Estatutário Tipo: Atividade Unid. Executora: 15.603- Modo Implementação: Direta FUNPROS/MILITAR Produto: 0069-Fundo Gerenciado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 1 2025 1 2026 1 2027 1 Fonte: 1.803-Recursos Vinculados ao Sistema de CO: 0000 Proteção Social dos Militares (SPSM)
-
-2024 77.640.102,00 0,00 77.640.102,00 Fonte: 1.803-Recursos Vinculados ao Sistema de CO: 0000 Proteção Social dos Militares (SPSM)
-
-2025 80.396.326,00 0,00 80.396.326,00 Fonte: 1.803-Recursos Vinculados ao Sistema de CO: 0000 Proteção Social dos Militares (SPSM)
-
-2026 83.210.197,00 0,00 83.210.197,00 Fonte: 1.803-Recursos Vinculados ao Sistema de CO: 0000 Proteção Social dos Militares (SPSM)
-
-2027 86.122.554,00 0,00 86.122.554,00 Total... 327.369.179,00 0,00 327.369.179,00 Ação: 3508-Construção do Imóvel Sede IPER Cód/Função: 09-Previdência Social Cód/Subfunção: 122-Administração Geral Tipo: Projeto Unid. Executora: 15.301-IPER Modo Implementação: Direta Produto: 0222-Unidade Construída Unid. Medida: Percentual Região: Boa Vista Metas Físicas Quantidade 2024 40
+Produto: 0069-Fundo Gerenciado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 1 2025 1 2026 1 2027 1 Fonte: 1.800-Recursos Vinculados ao RPPS - CO: 0000 Fundo em Capitalização (Plano Previdenciário) Despesa Corrente Despesa de Capital Total 2024 168.534.663,00 0,00 168.534.663,00 Fonte: 1.800-Recursos Vinculados ao RPPS - CO: 0000 Fundo em Capitalização (Plano Previdenciário) Despesa Corrente Despesa de Capital Total 2025 174.517.644,00 0,00 174.517.644,00 Fonte: 1.800-Recursos Vinculados ao RPPS - CO: 0000 Fundo em Capitalização (Plano Previdenciário) Despesa Corrente Despesa de Capital Total 2026 180.625.761,00 0,00 180.625.761,00 Fonte: 1.800-Recursos Vinculados ao RPPS - CO: 0000 Fundo em Capitalização (Plano Previdenciário) Despesa Corrente Despesa de Capital Total 2027 186.947.663,00 0,00 186.947.663,00 Total... 710.625.731,00 0,00 710.625.731,00 Ação: 2459-Gestão do Fundo de Proteção Social dos Militares do Estado de Roraima Cód/Função: 09-Previdência Social Cód/Subfunção: 272-Previdência do Regime Estatutário Tipo: Atividade Unid. Executora: 15.603- Modo Implementação: Direta FUNPROS/MILITAR Produto: 0069-Fundo Gerenciado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 1 2025 1 2026 1 2027 1 Fonte: 1.803-Recursos Vinculados ao Sistema de CO: 0000 Proteção Social dos Militares (SPSM) Despesa Corrente Despesa de Capital Total 2024 77.640.102,00 0,00 77.640.102,00 Fonte: 1.803-Recursos Vinculados ao Sistema de CO: 0000 Proteção Social dos Militares (SPSM) Despesa Corrente Despesa de Capital Total 2025 80.396.326,00 0,00 80.396.326,00 Fonte: 1.803-Recursos Vinculados ao Sistema de CO: 0000 Proteção Social dos Militares (SPSM) Despesa Corrente Despesa de Capital Total 2026 83.210.197,00 0,00 83.210.197,00 Fonte: 1.803-Recursos Vinculados ao Sistema de CO: 0000 Proteção Social dos Militares (SPSM) Despesa Corrente Despesa de Capital Total 2027 86.122.554,00 0,00 86.122.554,00 Total... 327.369.179,00 0,00 327.369.179,00 Ação: 3508-Construção do Imóvel Sede IPER Cód/Função: 09-Previdência Social Cód/Subfunção: 122-Administração Geral Tipo: Projeto Unid. Executora: 15.301-IPER Modo Implementação: Direta Produto: 0222-Unidade Construída Unid. Medida: Percentual Região: Boa Vista Metas Físicas Quantidade 2024 40
 
 SEPLAN / CGPLAN 34
 
-2025 40 2026 10 2027 10 Fonte: 1.802-Recursos Vinculados ao RPPS - CO: 0000 Taxa de Administração
-
-2024 0,00 5.000.000,00 5.000.000,00 Fonte: 1.802-Recursos Vinculados ao RPPS - CO: 0000 Taxa de Administração
-
-2025 0,00 5.000.000,00 5.000.000,00 Fonte: 1.802-Recursos Vinculados ao RPPS - CO: 0000 Taxa de Administração
-
-2026 0,00 1.250.000,00 1.250.000,00 Fonte: 1.802-Recursos Vinculados ao RPPS - CO: 0000 Taxa de Administração
-
-2027 0,00 1.250.000,00 1.250.000,00 Total... 0,00 12.500.000,00 12.500.000,00
+2025 40 2026 10 2027 10 Fonte: 1.802-Recursos Vinculados ao RPPS - CO: 0000 Taxa de Administração Despesa Corrente Despesa de Capital Total 2024 0,00 5.000.000,00 5.000.000,00 Fonte: 1.802-Recursos Vinculados ao RPPS - CO: 0000 Taxa de Administração Despesa Corrente Despesa de Capital Total 2025 0,00 5.000.000,00 5.000.000,00 Fonte: 1.802-Recursos Vinculados ao RPPS - CO: 0000 Taxa de Administração Despesa Corrente Despesa de Capital Total 2026 0,00 1.250.000,00 1.250.000,00 Fonte: 1.802-Recursos Vinculados ao RPPS - CO: 0000 Taxa de Administração Despesa Corrente Despesa de Capital Total 2027 0,00 1.250.000,00 1.250.000,00 Total... 0,00 12.500.000,00 12.500.000,00
 
 SEPLAN / CGPLAN 35
 
-Cód/Unid. Resp.: 16.101-Secretaria de Estado de Planejamento e Orçamento - SEPLAN Programa.: 018-Gestão do Planejamento Governamental Eixo: 01-Gestão e Economia Objetivo: Promover a gestão, o acompanhamento e a avaliação do planejamento estadual. Público Alvo: Entidades da Administração Pública Estadual Natureza: Multisetorial Tipo: Gestão de Políticas Públicas Ação: 2246-Gestão dos Instrumentos de Planejamento do Estado Cód/Função: 04-Administração Cód/Subfunção: 121-Planejamento e Orçamento Tipo: Atividade Unid. Executora: 16.101-SEPLAN Modo Implementação: Direta Produto: 0371-Instrumento Gerido Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 3 2025 3 2026 3 2027 3 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
+Cód/Unid. Resp.: 16.101-Secretaria de Estado de Planejamento e Orçamento - SEPLAN Programa.: 018-Gestão do Planejamento Governamental Eixo: 01-Gestão e Economia Objetivo: Promover a gestão, o acompanhamento e a avaliação do planejamento estadual. Público Alvo: Entidades da Administração Pública Estadual Natureza: Multisetorial Tipo: Gestão de Políticas Públicas Ação: 2246-Gestão dos Instrumentos de Planejamento do Estado Cód/Função: 04-Administração Cód/Subfunção: 121-Planejamento e Orçamento Tipo: Atividade Unid. Executora: 16.101-SEPLAN Modo Implementação: Direta Produto: 0371-Instrumento Gerido Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 3 2025 3 2026 3 2027 3 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 380.000,00 0,00 380.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 393.490,00 0,00 393.490,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 407.223,00 0,00 407.223,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 421.476,00 0,00 421.476,00 Total... 1.602.189,00 0,00 1.602.189,00 Ação: 2268-Gestão de Convênios e Captação de Recursos Públicos Cód/Função: 04-Administração Cód/Subfunção: 121-Planejamento e Orçamento Tipo: Atividade Unid. Executora: 16.101-SEPLAN Modo Implementação: Direta Produto: 0270-Instrumento Formalizado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 50 2025 60 2026 80 2027 100 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 40.000,00 0,00 40.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 41.420,00 0,00 41.420,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 42.866,00 0,00 42.866,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 44.366,00 0,00 44.366,00 Total... 168.652,00 0,00 168.652,00 Ação: 2450-Cooperação Técnica e Fomento às Ações de Desenvolvimento Municipal Cód/Função: 04-Administração Cód/Subfunção: 122-Administração Geral SEPLAN / CGPLAN 36
 
-2024 380.000,00 0,00 380.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
+Tipo: Atividade Unid. Executora: 30.101-SECIDADES Modo Implementação: Direta Produto: 0401-Atendimento Realizado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 35000 2025 35000 2026 35000 2027 35000 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 190.000,00 0,00 190.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 313.954,00 0,00 313.954,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 440.500,00 0,00 440.500,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 571.475,00 0,00 571.475,00 Total... 1.515.929,00 0,00 1.515.929,00 Ação: 2481-Planejamento, Desenvolvimento e Implementação do Zoneamento Ecológico-Econômico do Estado de Roraima - ZEE/RR Cód/Função: 04-Administração Cód/Subfunção: 127-Ordenamento Territorial Tipo: Atividade Unid. Executora: 18.101-SEADI Modo Implementação: Direta Produto: 0360-Documentos Temáticos Produzidos Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 8 2025 6 2026 8 2027 8 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 950.000,00 50.000,00 1.000.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 950.000,00 50.000,00 1.000.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 950.000,00 50.000,00 1.000.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 950.000,00 50.000,00 1.000.000,00 Total... 3.800.000,00 200.000,00 4.000.000,00 Ação: 2526-Gestão de Licitação e Contratação Cód/Função: 04-Administração Cód/Subfunção: 122-Administração Geral Tipo: Atividade Unid. Executora: 35.101-SELC Modo Implementação: Direta Produto: 0140-Processo Concluido Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 200 2025 250 2026 270 2027 300 SEPLAN / CGPLAN 37
 
-2025 393.490,00 0,00 393.490,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 407.223,00 0,00 407.223,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 421.476,00 0,00 421.476,00 Total... 1.602.189,00 0,00 1.602.189,00 Ação: 2268-Gestão de Convênios e Captação de Recursos Públicos Cód/Função: 04-Administração Cód/Subfunção: 121-Planejamento e Orçamento Tipo: Atividade Unid. Executora: 16.101-SEPLAN Modo Implementação: Direta Produto: 0270-Instrumento Formalizado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 50 2025 60 2026 80 2027 100 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 40.000,00 0,00 40.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 41.420,00 0,00 41.420,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 42.866,00 0,00 42.866,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 44.366,00 0,00 44.366,00 Total... 168.652,00 0,00 168.652,00 Ação: 2450-Cooperação Técnica e Fomento às Ações de Desenvolvimento Municipal Cód/Função: 04-Administração Cód/Subfunção: 122-Administração Geral SEPLAN / CGPLAN 36
-
-Tipo: Atividade Unid. Executora: 30.101-SECIDADES Modo Implementação: Direta Produto: 0401-Atendimento Realizado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 35000 2025 35000 2026 35000 2027 35000 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 190.000,00 0,00 190.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 313.954,00 0,00 313.954,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 440.500,00 0,00 440.500,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 571.475,00 0,00 571.475,00 Total... 1.515.929,00 0,00 1.515.929,00 Ação: 2481-Planejamento, Desenvolvimento e Implementação do Zoneamento Ecológico-Econômico do Estado de Roraima - ZEE/RR Cód/Função: 04-Administração Cód/Subfunção: 127-Ordenamento Territorial Tipo: Atividade Unid. Executora: 18.101-SEADI Modo Implementação: Direta Produto: 0360-Documentos Temáticos Produzidos Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 8 2025 6 2026 8 2027 8 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 950.000,00 50.000,00 1.000.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 950.000,00 50.000,00 1.000.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 950.000,00 50.000,00 1.000.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 950.000,00 50.000,00 1.000.000,00 Total... 3.800.000,00 200.000,00 4.000.000,00 Ação: 2526-Gestão de Licitação e Contratação Cód/Função: 04-Administração Cód/Subfunção: 122-Administração Geral Tipo: Atividade Unid. Executora: 35.101-SELC Modo Implementação: Direta Produto: 0140-Processo Concluido Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 200 2025 250 2026 270 2027 300 SEPLAN / CGPLAN 37
-
-Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 8.648.389,00 679.600,00 9.327.989,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 9.659.204,00 0,00 9.659.204,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 9.997.345,00 0,00 9.997.345,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 10.347.323,00 0,00 10.347.323,00 Total... 38.652.261,00 679.600,00 39.331.861,00 Ação: 2527-Governo Digital Cód/Função: 04-Administração Cód/Subfunção: 126-Tecnologia da Informação Tipo: Atividade Unid. Executora: 36.101-SEGOD Modo Implementação: Direta Produto: 0410-Serviço Digitalizado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 3 2025 3 2026 3 2027 3 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 3.979.094,00 462.000,00 4.441.094,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 4.136.753,00 462.000,00 4.598.753,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 4.297.710,00 462.000,00 4.759.710,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 4.464.299,00 462.000,00 4.926.299,00 Total... 16.877.856,00 1.848.000,00 18.725.856,00 Ação: 3572-Construção do Edifício da Sede da SELC Cód/Função: 04-Administração Cód/Subfunção: 122-Administração Geral Tipo: Projeto Unid. Executora: 35.101-SELC Modo Implementação: Direta Produto: 0222-Unidade Construída Unid. Medida: Percentual Região: Boa Vista Metas Físicas Quantidade 2024 35 2025 30 2026 20 2027 15 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 0,00 2.000,00 2.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 0,00 2.000,00 2.000,00
+Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 8.648.389,00 679.600,00 9.327.989,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 9.659.204,00 0,00 9.659.204,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 9.997.345,00 0,00 9.997.345,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 10.347.323,00 0,00 10.347.323,00 Total... 38.652.261,00 679.600,00 39.331.861,00 Ação: 2527-Governo Digital Cód/Função: 04-Administração Cód/Subfunção: 126-Tecnologia da Informação Tipo: Atividade Unid. Executora: 36.101-SEGOD Modo Implementação: Direta Produto: 0410-Serviço Digitalizado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 3 2025 3 2026 3 2027 3 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 3.979.094,00 462.000,00 4.441.094,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 4.136.753,00 462.000,00 4.598.753,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 4.297.710,00 462.000,00 4.759.710,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 4.464.299,00 462.000,00 4.926.299,00 Total... 16.877.856,00 1.848.000,00 18.725.856,00 Ação: 3572-Construção do Edifício da Sede da SELC Cód/Função: 04-Administração Cód/Subfunção: 122-Administração Geral Tipo: Projeto Unid. Executora: 35.101-SELC Modo Implementação: Direta Produto: 0222-Unidade Construída Unid. Medida: Percentual Região: Boa Vista Metas Físicas Quantidade 2024 35 2025 30 2026 20 2027 15 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 0,00 2.000,00 2.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 0,00 2.000,00 2.000,00
 
 SEPLAN / CGPLAN 38
 
-Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 0,00 2.000,00 2.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 0,00 2.000,00 2.000,00 Total... 0,00 8.000,00 8.000,00 Ação: 5006-Implementação de Projetos de Inovação e Modernização na Administração Pública Cód/Função: 04-Administração Cód/Subfunção: 122-Administração Geral Tipo: Ação Não Orçamentária Unid. Executora: 15.101-SEGAD Modo Implementação: Direta Produto: 0159-Projeto Implementado Unid. Medida: Unidade Região: Boa Vista Metas Físicas Quantidade 2024 4 2025 4 2026 3 2027 2
+Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 0,00 2.000,00 2.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 0,00 2.000,00 2.000,00 Total... 0,00 8.000,00 8.000,00 Ação: 5006-Implementação de Projetos de Inovação e Modernização na Administração Pública Cód/Função: 04-Administração Cód/Subfunção: 122-Administração Geral Tipo: Ação Não Orçamentária Unid. Executora: 15.101-SEGAD Modo Implementação: Direta Produto: 0159-Projeto Implementado Unid. Medida: Unidade Região: Boa Vista Metas Físicas Quantidade 2024 4 2025 4 2026 3 2027 2
 
 SEPLAN / CGPLAN 39
 
-Programa.: 090-Gestão de Informação, Estudo e Pesquisa para o Desenvolvimento Sócio-econômico Eixo: 01-Gestão e Economia Objetivo: Produzir e difundir informações sócio-econômicas. Público Alvo: Setores Públicos e Privados do Estado Natureza: Setorial Tipo: Gestão de Políticas Públicas Ação: 2267-Gestão de Sistemas de Informações Sócio-Econômicas e Gerenciais Cód/Função: 04-Administração Cód/Subfunção: 121-Planejamento e Orçamento Tipo: Atividade Unid. Executora: 16.101-SEPLAN Modo Implementação: Direta Produto: 0056-Documento Elaborado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 50 2025 50 2026 50 2027 50 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 120.819,00 0,00 120.819,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 125.108,00 0,00 125.108,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 129.474,00 0,00 129.474,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 134.006,00 0,00 134.006,00 Total... 509.407,00 0,00 509.407,00 Ação: 2513-Gestão de Projetos Estratégicos da SEADI Cód/Função: 20-Agricultura Cód/Subfunção: 121-Planejamento e Orçamento Tipo: Atividade Unid. Executora: 18.101-SEADI Modo Implementação: Direta Produto: 0371-Instrumento Gerido Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 4 2025 4 2026 4 2027 4 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 100.000,00 0,00 100.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 100.000,00 0,00 100.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 100.000,00 0,00 100.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 100.000,00 0,00 100.000,00 Total... 400.000,00 0,00 400.000,00
+Programa.: 090-Gestão de Informação, Estudo e Pesquisa para o Desenvolvimento Sócio-econômico Eixo: 01-Gestão e Economia Objetivo: Produzir e difundir informações sócio-econômicas. Público Alvo: Setores Públicos e Privados do Estado Natureza: Setorial Tipo: Gestão de Políticas Públicas Ação: 2267-Gestão de Sistemas de Informações Sócio-Econômicas e Gerenciais Cód/Função: 04-Administração Cód/Subfunção: 121-Planejamento e Orçamento Tipo: Atividade Unid. Executora: 16.101-SEPLAN Modo Implementação: Direta Produto: 0056-Documento Elaborado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 50 2025 50 2026 50 2027 50 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 120.819,00 0,00 120.819,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 125.108,00 0,00 125.108,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 129.474,00 0,00 129.474,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 134.006,00 0,00 134.006,00 Total... 509.407,00 0,00 509.407,00 Ação: 2513-Gestão de Projetos Estratégicos da SEADI Cód/Função: 20-Agricultura Cód/Subfunção: 121-Planejamento e Orçamento Tipo: Atividade Unid. Executora: 18.101-SEADI Modo Implementação: Direta Produto: 0371-Instrumento Gerido Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 4 2025 4 2026 4 2027 4 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 100.000,00 0,00 100.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 100.000,00 0,00 100.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 100.000,00 0,00 100.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 100.000,00 0,00 100.000,00 Total... 400.000,00 0,00 400.000,00
 
 SEPLAN / CGPLAN 40
 
 Cód/Unid. Resp.: 17.101-Secretaria de Estado da Educação e Desporto Programa.: 024-Desenvolvimento da Educação Profissional Eixo: 06-Educação Objetivo: Implementar a Rede de Educação Profissional Público Alvo: População do Estado Natureza: Setorial Tipo: Finalístico Indicador: 045-Taxa de Matrículas Efetivadas na Rede de Educação Profissional Unidade de Medida: Percentual Apurado em: 31/12/2022 Fonte: Censo Escolar 2022-SEED Índice mais Recente: 75,00 2024: 75,00 2025: 75,00 2026: 75,00 2027: 75,00 Periodicidade: Anual Base Geográfica: Estadual Fórmula: Número de Matrículas Efetuadas no Ano Base / Número de vagas ofertadas X 100
 
-Ação: 2197-Adequação da Rede Física da Educação Profissional Cód/Função: 12-Educação Cód/Subfunção: 363-Ensino Profissional Tipo: Atividade Unid. Executora: 17.101-SEED Modo Implementação: Direta Produto: 0285-Aluno Beneficiado Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 20000 2025 20000 2026 20000 2027 20000 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos
-
-2024 150.000,00 100.000,00 250.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos
-
-2025 155.250,00 103.500,00 258.750,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos
-
-2026 160.683,00 107.122,00 267.805,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos
-
-2027 166.308,00 110.872,00 277.180,00 Total... 632.241,00 421.494,00 1.053.735,00 Ação: 2199-Manutenção e Fortalecimento da Educação Profissional Cód/Função: 12-Educação Cód/Subfunção: 363-Ensino Profissional Tipo: Atividade Unid. Executora: 17.101-SEED Modo Implementação: Direta Produto: 0223-Unidade Mantida Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 8 2025 8 2026 8 2027 8 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos
-
-2024 60.980,00 24.000,00 84.980,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos
-
-2025 87.954,00 0,00 87.954,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos
-
-2026 91.033,00 0,00 91.033,00
+Ação: 2197-Adequação da Rede Física da Educação Profissional Cód/Função: 12-Educação Cód/Subfunção: 363-Ensino Profissional Tipo: Atividade Unid. Executora: 17.101-SEED Modo Implementação: Direta Produto: 0285-Aluno Beneficiado Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 20000 2025 20000 2026 20000 2027 20000 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos Despesa Corrente Despesa de Capital Total 2024 150.000,00 100.000,00 250.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos Despesa Corrente Despesa de Capital Total 2025 155.250,00 103.500,00 258.750,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos Despesa Corrente Despesa de Capital Total 2026 160.683,00 107.122,00 267.805,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos Despesa Corrente Despesa de Capital Total 2027 166.308,00 110.872,00 277.180,00 Total... 632.241,00 421.494,00 1.053.735,00 Ação: 2199-Manutenção e Fortalecimento da Educação Profissional Cód/Função: 12-Educação Cód/Subfunção: 363-Ensino Profissional Tipo: Atividade Unid. Executora: 17.101-SEED Modo Implementação: Direta Produto: 0223-Unidade Mantida Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 8 2025 8 2026 8 2027 8 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos Despesa Corrente Despesa de Capital Total 2024 60.980,00 24.000,00 84.980,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos Despesa Corrente Despesa de Capital Total 2025 87.954,00 0,00 87.954,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos Despesa Corrente Despesa de Capital Total 2026 91.033,00 0,00 91.033,00
 
 SEPLAN / CGPLAN 41
 
-Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos
-
-2027 94.219,00 0,00 94.219,00 Total... 334.186,00 24.000,00 358.186,00
+Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos Despesa Corrente Despesa de Capital Total 2027 94.219,00 0,00 94.219,00 Total... 334.186,00 24.000,00 358.186,00
 
 SEPLAN / CGPLAN 42
 
 Programa.: 029-Qualificação de Profissionais para a Educação Eixo: 06-Educação Objetivo: Habilitar e Capacitar os Profissionais da área de Educação para o aperfeiçoamento do ensino público. Público Alvo: Docentes e Técnicos Natureza: Multisetorial Tipo: Finalístico Indicador: 047-Taxa de Profissionais Qualificados para a Educação Básica Unidade de Medida: Percentual Apurado em: 31/12/2022 Fonte: Censo Escolar 2022 - SEED Índice mais Recente: 80,00 2024: 85,00 2025: 85,00 2026: 85,00 2027: 85,00 Periodicidade: Anual Base Geográfica: Estadual Fórmula: Número de profissionais da Educação Básica Qualificados/ Número total de profissionais da Rede Estadual de Ensino da Educação Básica X
 
-Ação: 2196-Capacitação e Habilitação de Profissionais para a Educação Cód/Função: 12-Educação Cód/Subfunção: 128-Formação de Recursos Humanos Tipo: Atividade Unid. Executora: 17.101-SEED Modo Implementação: Direta Produto: 0148-Profissional Qualificado Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 3000 2025 1400 2026 1400 2027 1400 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
+Ação: 2196-Capacitação e Habilitação de Profissionais para a Educação Cód/Função: 12-Educação Cód/Subfunção: 128-Formação de Recursos Humanos Tipo: Atividade Unid. Executora: 17.101-SEED Modo Implementação: Direta Produto: 0148-Profissional Qualificado Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 3000 2025 1400 2026 1400 2027 1400 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 460.000,00 0,00 460.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 165.600,00 0,00 165.600,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 171.396,00 0,00 171.396,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 177.395,00 0,00 177.395,00 Total... 974.391,00 0,00 974.391,00
 
-2024 460.000,00 0,00 460.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 165.600,00 0,00 165.600,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 171.396,00 0,00 171.396,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 177.395,00 0,00 177.395,00 Total... 974.391,00 0,00 974.391,00
-
-Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos
-
-2024 905.000,00 0,00 905.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos
-
-2025 936.675,00 0,00 936.675,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos
-
-2026 969.459,00 0,00 969.459,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos
-
-2027 1.003.390,00 0,00 1.003.390,00 Total... 3.814.524,00 0,00 3.814.524,00 Ação: 2355-Qualificação de Profissionais para Educação Básica Cód/Função: 12-Educação Cód/Subfunção: 128-Formação de Recursos Humanos Tipo: Atividade Unid. Executora: 17.601-FUNDEB Modo Implementação: Direta Produto: 0260-Profissional Qualificado Unid. Medida: Pessoa Região: Estado
+Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos Despesa Corrente Despesa de Capital Total 2024 905.000,00 0,00 905.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos Despesa Corrente Despesa de Capital Total 2025 936.675,00 0,00 936.675,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos Despesa Corrente Despesa de Capital Total 2026 969.459,00 0,00 969.459,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos Despesa Corrente Despesa de Capital Total 2027 1.003.390,00 0,00 1.003.390,00 Total... 3.814.524,00 0,00 3.814.524,00 Ação: 2355-Qualificação de Profissionais para Educação Básica Cód/Função: 12-Educação Cód/Subfunção: 128-Formação de Recursos Humanos Tipo: Atividade Unid. Executora: 17.601-FUNDEB Modo Implementação: Direta Produto: 0260-Profissional Qualificado Unid. Medida: Pessoa Região: Estado
 
 SEPLAN / CGPLAN 43
 
-Metas Físicas Quantidade 2024 5708 2025 5708 2026 5708 2027 5708 Fonte: 1.540-Transferências do FUNDEB - CO: 0000 Impostos e Transferências de Impostos
-
-2024 1.302.366,00 0,00 1.302.366,00 Fonte: 1.540-Transferências do FUNDEB - CO: 0000 Impostos e Transferências de Impostos
-
-2025 1.347.948,00 0,00 1.347.948,00 Fonte: 1.540-Transferências do FUNDEB - CO: 0000 Impostos e Transferências de Impostos
-
-2026 1.395.120,00 0,00 1.395.120,00 Fonte: 1.540-Transferências do FUNDEB - CO: 0000 Impostos e Transferências de Impostos
-
-2027 1.443.948,00 0,00 1.443.948,00 Total... 5.489.382,00 0,00 5.489.382,00 Ação: 2394-Habilitação e Capacitação de Profissionais do IERR Cód/Função: 12-Educação Cód/Subfunção: 364-Ensino Superior Tipo: Atividade Unid. Executora: 17.301-IERR Modo Implementação: Direta Produto: 0286-Profissional Capacitado Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 50 2025 50 2026 50 2027 50 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 40.000,00 0,00 40.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 40.000,00 0,00 40.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 40.000,00 0,00 40.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 100.000,00 0,00 100.000,00 Total... 220.000,00 0,00 220.000,00
+Metas Físicas Quantidade 2024 5708 2025 5708 2026 5708 2027 5708 Fonte: 1.540-Transferências do FUNDEB - CO: 0000 Impostos e Transferências de Impostos Despesa Corrente Despesa de Capital Total 2024 1.302.366,00 0,00 1.302.366,00 Fonte: 1.540-Transferências do FUNDEB - CO: 0000 Impostos e Transferências de Impostos Despesa Corrente Despesa de Capital Total 2025 1.347.948,00 0,00 1.347.948,00 Fonte: 1.540-Transferências do FUNDEB - CO: 0000 Impostos e Transferências de Impostos Despesa Corrente Despesa de Capital Total 2026 1.395.120,00 0,00 1.395.120,00 Fonte: 1.540-Transferências do FUNDEB - CO: 0000 Impostos e Transferências de Impostos Despesa Corrente Despesa de Capital Total 2027 1.443.948,00 0,00 1.443.948,00 Total... 5.489.382,00 0,00 5.489.382,00 Ação: 2394-Habilitação e Capacitação de Profissionais do IERR Cód/Função: 12-Educação Cód/Subfunção: 364-Ensino Superior Tipo: Atividade Unid. Executora: 17.301-IERR Modo Implementação: Direta Produto: 0286-Profissional Capacitado Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 50 2025 50 2026 50 2027 50 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 40.000,00 0,00 40.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 40.000,00 0,00 40.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 40.000,00 0,00 40.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 100.000,00 0,00 100.000,00 Total... 220.000,00 0,00 220.000,00
 
 SEPLAN / CGPLAN 44
 
 Programa.: 030-Desenvolvimento do Desporto e do Lazer Eixo: 06-Educação Objetivo: Promover o desenvolvimento do Desporto e do Lazer, favorecendo o acesso às práticas desportivas e recreativas. Público Alvo: Desportistas e população em geral Natureza: Setorial Tipo: Finalístico Indicador: 046-Incremento Anual dos Serviços de Atend em Práticas Esportivas para os Alunos e de Lazer à Comunidade Unidade de Medida: Percentual Apurado em: 31/12/2022 Fonte: SEED Índice mais Recente: 60,00 2024: 90,00 2025: 90,00 2026: 95,00 2027: 95,00 Periodicidade: Anual Base Geográfica: Estadual Fórmula: Número de atendimentos das atividades desportivas aos Discentes, comunidade desportistas e atividades de lazer no ano / Número de atendimentos no ano anterior X 100
 
-Ação: 2275-Apoio a Eventos Desportivos e de Lazer Comunitário Cód/Função: 27-Desporto e Lazer Cód/Subfunção: 812-Desporto Comunitário Tipo: Atividade Unid. Executora: 17.101-SEED Modo Implementação: Direta Produto: 0066-Evento Realizado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 24 2025 24 2026 24 2027 24 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 1.417.829,00 0,00 1.417.829,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 626.701,00 0,00 626.701,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 648.635,00 0,00 648.635,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 671.337,00 0,00 671.337,00 Total... 3.364.502,00 0,00 3.364.502,00 Ação: 2277-Manutenção e Implementação das Unidades Desportivas Cód/Função: 27-Desporto e Lazer Cód/Subfunção: 812-Desporto Comunitário Tipo: Atividade Unid. Executora: 17.101-SEED Modo Implementação: Direta Produto: 0223-Unidade Mantida Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 10 2025 10 2026 10 2027 10 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 1.619.220,00 840.000,00 2.459.220,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 1.669.893,00 1.248.000,00 2.917.893,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 1.720.019,00 1.300.000,00 3.020.019,00
+Ação: 2275-Apoio a Eventos Desportivos e de Lazer Comunitário Cód/Função: 27-Desporto e Lazer Cód/Subfunção: 812-Desporto Comunitário Tipo: Atividade Unid. Executora: 17.101-SEED Modo Implementação: Direta Produto: 0066-Evento Realizado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 24 2025 24 2026 24 2027 24 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 1.417.829,00 0,00 1.417.829,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 626.701,00 0,00 626.701,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 648.635,00 0,00 648.635,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 671.337,00 0,00 671.337,00 Total... 3.364.502,00 0,00 3.364.502,00 Ação: 2277-Manutenção e Implementação das Unidades Desportivas Cód/Função: 27-Desporto e Lazer Cód/Subfunção: 812-Desporto Comunitário Tipo: Atividade Unid. Executora: 17.101-SEED Modo Implementação: Direta Produto: 0223-Unidade Mantida Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 10 2025 10 2026 10 2027 10 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 1.619.220,00 840.000,00 2.459.220,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 1.669.893,00 1.248.000,00 2.917.893,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 1.720.019,00 1.300.000,00 3.020.019,00
 
 SEPLAN / CGPLAN 45
 
-Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
+Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 1.773.720,00 1.352.000,00 3.125.720,00 Total... 6.782.852,00 4.740.000,00 11.522.852,00 Ação: 2353-Fortalecimento do Desporto Escolar Cód/Função: 27-Desporto e Lazer Cód/Subfunção: 811-Desporto de Rendimento Tipo: Atividade Unid. Executora: 17.101-SEED Modo Implementação: Direta Produto: 0066-Evento Realizado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 10 2025 10 2026 10 2027 10 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 4.356.888,00 0,00 4.356.888,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 4.550.054,00 0,00 4.550.054,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 4.709.306,00 0,00 4.709.306,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 4.874.132,00 0,00 4.874.132,00 Total... 18.490.380,00 0,00 18.490.380,00
 
-2027 1.773.720,00 1.352.000,00 3.125.720,00 Total... 6.782.852,00 4.740.000,00 11.522.852,00 Ação: 2353-Fortalecimento do Desporto Escolar Cód/Função: 27-Desporto e Lazer Cód/Subfunção: 811-Desporto de Rendimento Tipo: Atividade Unid. Executora: 17.101-SEED Modo Implementação: Direta Produto: 0066-Evento Realizado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 10 2025 10 2026 10 2027 10 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 4.356.888,00 0,00 4.356.888,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 4.550.054,00 0,00 4.550.054,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 4.709.306,00 0,00 4.709.306,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 4.874.132,00 0,00 4.874.132,00 Total... 18.490.380,00 0,00 18.490.380,00
-
-Fonte: 1.599-Outros Recursos Vinculados à CO: 0000 Educação
-
-2024 457.709,00 0,00 457.709,00 Fonte: 1.599-Outros Recursos Vinculados à CO: 0000 Educação
-
-2025 473.958,00 0,00 473.958,00 Fonte: 1.599-Outros Recursos Vinculados à CO: 0000 Educação
-
-2026 490.546,00 0,00 490.546,00 Fonte: 1.599-Outros Recursos Vinculados à CO: 0000 Educação
-
-2027 507.715,00 0,00 507.715,00 Total... 1.929.928,00 0,00 1.929.928,00 Ação: 2363-Reforma de Unidades Desportivas Cód/Função: 27-Desporto e Lazer Cód/Subfunção: 812-Desporto Comunitário Tipo: Atividade Unid. Executora: 17.101-SEED Modo Implementação: Direta Produto: 0224-Unidade Reformada Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 8 2025 8 2026 8 2027 8 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
+Fonte: 1.599-Outros Recursos Vinculados à CO: 0000 Educação Despesa Corrente Despesa de Capital Total 2024 457.709,00 0,00 457.709,00 Fonte: 1.599-Outros Recursos Vinculados à CO: 0000 Educação Despesa Corrente Despesa de Capital Total 2025 473.958,00 0,00 473.958,00 Fonte: 1.599-Outros Recursos Vinculados à CO: 0000 Educação Despesa Corrente Despesa de Capital Total 2026 490.546,00 0,00 490.546,00 Fonte: 1.599-Outros Recursos Vinculados à CO: 0000 Educação Despesa Corrente Despesa de Capital Total 2027 507.715,00 0,00 507.715,00 Total... 1.929.928,00 0,00 1.929.928,00 Ação: 2363-Reforma de Unidades Desportivas Cód/Função: 27-Desporto e Lazer Cód/Subfunção: 812-Desporto Comunitário Tipo: Atividade Unid. Executora: 17.101-SEED Modo Implementação: Direta Produto: 0224-Unidade Reformada Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 8 2025 8 2026 8 2027 8 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
 
 SEPLAN / CGPLAN 46
 
-2024 1.055.000,00 0,00 1.055.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 2.390.850,00 0,00 2.390.850,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 2.474.530,00 0,00 2.474.530,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 2.561.138,00 0,00 2.561.138,00 Total... 8.481.518,00 0,00 8.481.518,00
+Despesa Corrente Despesa de Capital Total 2024 1.055.000,00 0,00 1.055.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 2.390.850,00 0,00 2.390.850,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 2.474.530,00 0,00 2.474.530,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 2.561.138,00 0,00 2.561.138,00 Total... 8.481.518,00 0,00 8.481.518,00
 
 SEPLAN / CGPLAN 47
 
 Programa.: 067-Desenvolvimento da Educação Superior Eixo: 06-Educação Objetivo: Proporcionar a Formação Acadêmica em Nível Superior. Público Alvo: População em Geral Natureza: Multisetorial Tipo: Finalístico Indicador: 001-Taxa de Bacharéis e Licenciados Formados Unidade de Medida: Percentual Apurado em: 30/12/2022 Fonte: UERR Índice mais Recente: 10,53 2024: 12,00 2025: 15,00 2026: 17,00 2027: 20,00 Periodicidade: Anual Base Geográfica: Estadual Fórmula: Nº de concluentes / Nº de matrículas X 100 Indicador: 052-Taxa de Matrículas Efetivadas nos Cursos de Extensão Unidade de Medida: Percentual Apurado em: 30/12/2022 Fonte: Pró-Reotoria de Ext. e Cult.- UERR Índice mais Recente: 70,20 2024: 94,00 2025: 96,00 2026: 98,00 2027: 100,00 Periodicidade: Anual Base Geográfica: Estadual Fórmula: Número de matrículas efetivadas / Número de matrículas orfetadas X 100 Indicador: 078-Taxa de Matrículas Efetivadas nos Cursos de Extensão, Graduação e Pós-Graduação Unidade de Medida: Percentual Apurado em: 12/12/2022 Fonte: IERR Índice mais Recente: 80,00 2024: 85,00 2025: 90,00 2026: 95,00 2027: 100,00 Periodicidade: Anual Base Geográfica: Estadual Fórmula: Nº de Matrículas Efetivadas/Nº de Matrículas Ofertadas x 100
 
-Ação: 2241-Realização de Cursos de Extensão Universitária Cód/Função: 12-Educação Cód/Subfunção: 364-Ensino Superior Tipo: Atividade Unid. Executora: 17.201-UERR Modo Implementação: Direta Produto: 0286-Profissional Capacitado Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 850 2025 900 2026 950 2027 1000 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 118.110,00 0,00 118.110,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 120.090,00 0,00 120.090,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 114.590,00 0,00 114.590,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 115.090,00 0,00 115.090,00 Total... 467.880,00 0,00 467.880,00 Ação: 2314-Desenvolvimento do Ensino Superior Cód/Função: 12-Educação Cód/Subfunção: 364-Ensino Superior Tipo: Atividade Unid. Executora: 17.201-UERR Modo Implementação: Direta Produto: 0281-Aluno Atendido Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 1500 2025 1550 2026 1600 2027 1650 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
+Ação: 2241-Realização de Cursos de Extensão Universitária Cód/Função: 12-Educação Cód/Subfunção: 364-Ensino Superior Tipo: Atividade Unid. Executora: 17.201-UERR Modo Implementação: Direta Produto: 0286-Profissional Capacitado Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 850 2025 900 2026 950 2027 1000 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 118.110,00 0,00 118.110,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 120.090,00 0,00 120.090,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 114.590,00 0,00 114.590,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 115.090,00 0,00 115.090,00 Total... 467.880,00 0,00 467.880,00 Ação: 2314-Desenvolvimento do Ensino Superior Cód/Função: 12-Educação Cód/Subfunção: 364-Ensino Superior Tipo: Atividade Unid. Executora: 17.201-UERR Modo Implementação: Direta Produto: 0281-Aluno Atendido Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 1500 2025 1550 2026 1600 2027 1650 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
 
 SEPLAN / CGPLAN 48
 
-2024 6.139.754,00 0,00 6.139.754,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
+Despesa Corrente Despesa de Capital Total 2024 6.139.754,00 0,00 6.139.754,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 3.545.357,00 0,00 3.545.357,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 3.459.754,00 0,00 3.459.754,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 3.459.754,00 0,00 3.459.754,00 Total... 16.604.619,00 0,00 16.604.619,00
 
-2025 3.545.357,00 0,00 3.545.357,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 3.459.754,00 0,00 3.459.754,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 3.459.754,00 0,00 3.459.754,00 Total... 16.604.619,00 0,00 16.604.619,00
-
-Fonte: 1.501-Outros Recursos não Vinculados CO: 0150
-
-2024 784.600,00 0,00 784.600,00 Fonte: 1.501-Outros Recursos não Vinculados CO: 0150
-
-2025 812.453,00 0,00 812.453,00 Fonte: 1.501-Outros Recursos não Vinculados CO: 0150
-
-2026 840.889,00 0,00 840.889,00 Fonte: 1.501-Outros Recursos não Vinculados CO: 0150
-
-2027 870.321,00 0,00 870.321,00 Total... 3.308.263,00 0,00 3.308.263,00 Ação: 2330-Incentivo a Pós-Graduação e Pesquisa Científica Docente e Discente Cód/Função: 12-Educação Cód/Subfunção: 364-Ensino Superior Tipo: Atividade Unid. Executora: 17.201-UERR Modo Implementação: Direta Produto: 0110-Pesquisa Apoiada Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 70 2025 80 2026 90 2027 100 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 348.632,00 0,00 348.632,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 37.357,00 0,00 37.357,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 38.736,00 0,00 38.736,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 43.674,00 0,00 43.674,00 Total... 468.399,00 0,00 468.399,00 Ação: 2331-Reforma das Unidades Educacionais da Educação Superior Cód/Função: 12-Educação Cód/Subfunção: 364-Ensino Superior Tipo: Atividade Unid. Executora: 17.201-UERR Modo Implementação: Direta Produto: 0224-Unidade Reformada Unid. Medida: Unidade Região: Estado
+Fonte: 1.501-Outros Recursos não Vinculados CO: 0150 Despesa Corrente Despesa de Capital Total 2024 784.600,00 0,00 784.600,00 Fonte: 1.501-Outros Recursos não Vinculados CO: 0150 Despesa Corrente Despesa de Capital Total 2025 812.453,00 0,00 812.453,00 Fonte: 1.501-Outros Recursos não Vinculados CO: 0150 Despesa Corrente Despesa de Capital Total 2026 840.889,00 0,00 840.889,00 Fonte: 1.501-Outros Recursos não Vinculados CO: 0150 Despesa Corrente Despesa de Capital Total 2027 870.321,00 0,00 870.321,00 Total... 3.308.263,00 0,00 3.308.263,00 Ação: 2330-Incentivo a Pós-Graduação e Pesquisa Científica Docente e Discente Cód/Função: 12-Educação Cód/Subfunção: 364-Ensino Superior Tipo: Atividade Unid. Executora: 17.201-UERR Modo Implementação: Direta Produto: 0110-Pesquisa Apoiada Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 70 2025 80 2026 90 2027 100 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 348.632,00 0,00 348.632,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 37.357,00 0,00 37.357,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 38.736,00 0,00 38.736,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 43.674,00 0,00 43.674,00 Total... 468.399,00 0,00 468.399,00 Ação: 2331-Reforma das Unidades Educacionais da Educação Superior Cód/Função: 12-Educação Cód/Subfunção: 364-Ensino Superior Tipo: Atividade Unid. Executora: 17.201-UERR Modo Implementação: Direta Produto: 0224-Unidade Reformada Unid. Medida: Unidade Região: Estado
 
 SEPLAN / CGPLAN 49
 
-Metas Físicas Quantidade 2024 1 2025 1 2026 1 2027 1 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 38.694,00 0,00 38.694,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 40.067,00 0,00 40.067,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 38.694,00 0,00 38.694,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 38.694,00 0,00 38.694,00 Total... 156.149,00 0,00 156.149,00 Ação: 2396-Atividade de Extensão, Graduação e Pós-Graduação Cód/Função: 12-Educação Cód/Subfunção: 364-Ensino Superior Tipo: Atividade Unid. Executora: 17.301-IERR Modo Implementação: Direta Produto: 0281-Aluno Atendido Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 2800 2025 2800 2026 2800 2027 2800 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 1.054.000,00 0,00 1.054.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 54.000,00 0,00 54.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 54.000,00 0,00 54.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 152.000,00 0,00 152.000,00 Total... 1.314.000,00 0,00 1.314.000,00 Ação: 2402-Fortalecimento e Manutenção dos Centros Multimídias para a Educação à Distância Cód/Função: 12-Educação Cód/Subfunção: 364-Ensino Superior Tipo: Atividade Unid. Executora: 17.301-IERR Modo Implementação: Direta Produto: 0320-CM Fortalecido Unid. Medida: Percentual Região: Estado Metas Físicas Quantidade 2024 20 2025 20 2026 20 2027 20 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
+Metas Físicas Quantidade 2024 1 2025 1 2026 1 2027 1 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 38.694,00 0,00 38.694,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 40.067,00 0,00 40.067,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 38.694,00 0,00 38.694,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 38.694,00 0,00 38.694,00 Total... 156.149,00 0,00 156.149,00 Ação: 2396-Atividade de Extensão, Graduação e Pós-Graduação Cód/Função: 12-Educação Cód/Subfunção: 364-Ensino Superior Tipo: Atividade Unid. Executora: 17.301-IERR Modo Implementação: Direta Produto: 0281-Aluno Atendido Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 2800 2025 2800 2026 2800 2027 2800 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 1.054.000,00 0,00 1.054.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 54.000,00 0,00 54.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 54.000,00 0,00 54.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 152.000,00 0,00 152.000,00 Total... 1.314.000,00 0,00 1.314.000,00 Ação: 2402-Fortalecimento e Manutenção dos Centros Multimídias para a Educação à Distância Cód/Função: 12-Educação Cód/Subfunção: 364-Ensino Superior Tipo: Atividade Unid. Executora: 17.301-IERR Modo Implementação: Direta Produto: 0320-CM Fortalecido Unid. Medida: Percentual Região: Estado Metas Físicas Quantidade 2024 20 2025 20 2026 20 2027 20 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total
 
 SEPLAN / CGPLAN 50
 
-2024 0,00 107.449,00 107.449,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
+2024 0,00 107.449,00 107.449,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 0,00 107.448,98 107.448,98 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 0,00 107.448,98 107.448,98 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 0,00 150.000,00 150.000,00 Total... 0,00 472.346,96 472.346,96
 
-2025 0,00 107.448,98 107.448,98 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
+Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União Despesa Corrente Despesa de Capital Total 2024 0,00 100.000,00 100.000,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União Despesa Corrente Despesa de Capital Total 2025 0,00 103.550,00 103.550,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União Despesa Corrente Despesa de Capital Total 2026 0,00 107.174,00 107.174,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União Despesa Corrente Despesa de Capital Total 2027 0,00 110.925,00 110.925,00 Total... 0,00 421.649,00 421.649,00 Ação: 2525-Reformas de Polos de Educação Superior Cód/Função: 12-Educação Cód/Subfunção: 122-Administração Geral Tipo: Atividade Unid. Executora: 17.301-IERR Modo Implementação: Direta Produto: 0224-Unidade Reformada Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 2 2025 2 2026 2 2027 2 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 5.000,00 0,00 5.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 5.000,00 0,00 5.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 5.000,00 0,00 5.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 5.000,00 0,00 5.000,00 Total... 20.000,00 0,00 20.000,00 Ação: 3394-Construção de Unidades Educacionais da Educação Superior Cód/Função: 12-Educação Cód/Subfunção: 364-Ensino Superior Tipo: Projeto Unid. Executora: 17.201-UERR Modo Implementação: Direta Produto: 0220-Unidade Construída Unid. Medida: Unidade SEPLAN / CGPLAN 51
 
-2026 0,00 107.448,98 107.448,98 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 0,00 150.000,00 150.000,00 Total... 0,00 472.346,96 472.346,96
-
-Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União
-
-2024 0,00 100.000,00 100.000,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União
-
-2025 0,00 103.550,00 103.550,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União
-
-2026 0,00 107.174,00 107.174,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União
-
-2027 0,00 110.925,00 110.925,00 Total... 0,00 421.649,00 421.649,00 Ação: 2525-Reformas de Polos de Educação Superior Cód/Função: 12-Educação Cód/Subfunção: 122-Administração Geral Tipo: Atividade Unid. Executora: 17.301-IERR Modo Implementação: Direta Produto: 0224-Unidade Reformada Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 2 2025 2 2026 2 2027 2 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 5.000,00 0,00 5.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 5.000,00 0,00 5.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 5.000,00 0,00 5.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 5.000,00 0,00 5.000,00 Total... 20.000,00 0,00 20.000,00 Ação: 3394-Construção de Unidades Educacionais da Educação Superior Cód/Função: 12-Educação Cód/Subfunção: 364-Ensino Superior Tipo: Projeto Unid. Executora: 17.201-UERR Modo Implementação: Direta Produto: 0220-Unidade Construída Unid. Medida: Unidade SEPLAN / CGPLAN 51
-
-Região: Estado Metas Físicas Quantidade 2024 2 2025 2 2026 2 2027 2 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 0,00 5.000,00 5.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 0,00 5.177,00 5.177,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 0,00 5.358,00 5.358,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 0,00 5.545,00 5.545,00 Total... 0,00 21.080,00 21.080,00 Ação: 3396-Aparelhamento das Unidades Educacionais da Educação Superior Cód/Função: 12-Educação Cód/Subfunção: 364-Ensino Superior Tipo: Projeto Unid. Executora: 17.201-UERR Modo Implementação: Direta Produto: 0216-Unidade Aparelhada Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 4 2025 4 2026 4 2027 4 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 0,00 45.000,00 45.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 0,00 74.098,00 74.098,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 0,00 76.691,00 76.691,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 0,00 83.192,00 83.192,00 Total... 0,00 278.981,00 278.981,00 Ação: 3472-Ampliação de Unidades Educacionais da Educação Superior Cód/Função: 12-Educação Cód/Subfunção: 364-Ensino Superior Tipo: Projeto Unid. Executora: 17.201-UERR Modo Implementação: Direta Produto: 0214-Unidade Ampliada Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 1 2025 1 2026 1 2027 1 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
+Região: Estado Metas Físicas Quantidade 2024 2 2025 2 2026 2 2027 2 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 0,00 5.000,00 5.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 0,00 5.177,00 5.177,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 0,00 5.358,00 5.358,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 0,00 5.545,00 5.545,00 Total... 0,00 21.080,00 21.080,00 Ação: 3396-Aparelhamento das Unidades Educacionais da Educação Superior Cód/Função: 12-Educação Cód/Subfunção: 364-Ensino Superior Tipo: Projeto Unid. Executora: 17.201-UERR Modo Implementação: Direta Produto: 0216-Unidade Aparelhada Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 4 2025 4 2026 4 2027 4 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 0,00 45.000,00 45.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 0,00 74.098,00 74.098,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 0,00 76.691,00 76.691,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 0,00 83.192,00 83.192,00 Total... 0,00 278.981,00 278.981,00 Ação: 3472-Ampliação de Unidades Educacionais da Educação Superior Cód/Função: 12-Educação Cód/Subfunção: 364-Ensino Superior Tipo: Projeto Unid. Executora: 17.201-UERR Modo Implementação: Direta Produto: 0214-Unidade Ampliada Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 1 2025 1 2026 1 2027 1 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
 
 SEPLAN / CGPLAN 52
 
-2024 7.824.985,00 0,00 7.824.985,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 8.408.627,00 0,00 8.408.627,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 8.164.141,00 0,00 8.164.141,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 9.602.046,00 0,00 9.602.046,00 Total... 33.999.799,00 0,00 33.999.799,00 Ação: 3569-Construção de Polos de Educação Superior Cód/Função: 12-Educação Cód/Subfunção: 122-Administração Geral Tipo: Projeto Unid. Executora: 17.301-IERR Modo Implementação: Direta Produto: 0220-Unidade Construída Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 2 2025 2 2026 2 2027 2 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 0,00 5.000,00 5.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 0,00 5.000,00 5.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 0,00 5.000,00 5.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 0,00 5.000,00 5.000,00 Total... 0,00 20.000,00 20.000,00
+Despesa Corrente Despesa de Capital Total 2024 7.824.985,00 0,00 7.824.985,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 8.408.627,00 0,00 8.408.627,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 8.164.141,00 0,00 8.164.141,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 9.602.046,00 0,00 9.602.046,00 Total... 33.999.799,00 0,00 33.999.799,00 Ação: 3569-Construção de Polos de Educação Superior Cód/Função: 12-Educação Cód/Subfunção: 122-Administração Geral Tipo: Projeto Unid. Executora: 17.301-IERR Modo Implementação: Direta Produto: 0220-Unidade Construída Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 2 2025 2 2026 2 2027 2 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 0,00 5.000,00 5.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 0,00 5.000,00 5.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 0,00 5.000,00 5.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 0,00 5.000,00 5.000,00 Total... 0,00 20.000,00 20.000,00
 
 SEPLAN / CGPLAN 53
 
 Programa.: 080-Desenvolvimento da Educação Básica Eixo: 06-Educação Objetivo: Desenvolver e fortalecer o ensino com condições de qualidade nos diversos níveis e modalidades. Público Alvo: População Dicente Natureza: Setorial Tipo: Finalístico Indicador: 048-Taxa de Escolarizados Unidade de Medida: Percentual Apurado em: 31/12/2022 Fonte: Censo Escolar 2022 - SEED Índice mais Recente: 85,00 2024: 85,00 2025: 85,00 2026: 85,00 2027: 85,00 Periodicidade: Anual Base Geográfica: Estadual Fórmula: Número de Alunos da Rede Estadual de Ensino - Educação Básica Aprovados/Número de Alunos Rede da Estadual de Ensino - Educação Básica Matriculados x 100.
 
-Ação: 2194-Manutenção e Fortalecimento da Educação Básica e Assistência ao Educando Cód/Função: 12-Educação Cód/Subfunção: 361-Ensino Fundamental Tipo: Atividade Unid. Executora: 17.101-SEED Modo Implementação: Direta Produto: 0281-Aluno Atendido Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 32369 2025 32369 2026 32369 2027 32369 Região: São João da Baliza Metas Físicas Quantidade Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
+Ação: 2194-Manutenção e Fortalecimento da Educação Básica e Assistência ao Educando Cód/Função: 12-Educação Cód/Subfunção: 361-Ensino Fundamental Tipo: Atividade Unid. Executora: 17.101-SEED Modo Implementação: Direta Produto: 0281-Aluno Atendido Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 32369 2025 32369 2026 32369 2027 32369 Região: São João da Baliza Metas Físicas Quantidade Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 26.678.161,59 0,00 26.678.161,59 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 65.469.156,00 0,00 65.469.156,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 67.752.815,00 0,00 67.752.815,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 70.132.198,00 0,00 70.132.198,00 Total... 230.032.330,59 0,00 230.032.330,59
 
-2024 26.678.161,59 0,00 26.678.161,59 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
+Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos Despesa Corrente Despesa de Capital Total 2024 65.988.006,00 2.975.704,00 68.963.710,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos Despesa Corrente Despesa de Capital Total 2025 50.111.016,00 3.165.954,00 53.276.970,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos Despesa Corrente Despesa de Capital Total 2026 51.837.585,00 3.292.592,00 55.130.177,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos Despesa Corrente Despesa de Capital Total 2027 53.647.324,00 3.424.296,00 57.071.620,00 Total... 221.583.931,00 12.858.546,00 234.442.477,00
 
-2025 65.469.156,00 0,00 65.469.156,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 67.752.815,00 0,00 67.752.815,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 70.132.198,00 0,00 70.132.198,00 Total... 230.032.330,59 0,00 230.032.330,59
-
-Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos
-
-2024 65.988.006,00 2.975.704,00 68.963.710,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos
-
-2025 50.111.016,00 3.165.954,00 53.276.970,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos
-
-2026 51.837.585,00 3.292.592,00 55.130.177,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos
-
-2027 53.647.324,00 3.424.296,00 57.071.620,00 Total... 221.583.931,00 12.858.546,00 234.442.477,00
-
-Fonte: 1.550-Transferência do Salário-Educação CO: 0000
+Fonte: 1.550-Transferência do Salário-Educação CO: 0000 Despesa Corrente Despesa de Capital Total
 
 SEPLAN / CGPLAN 54
 
-2024 4.162.257,00 0,00 4.162.257,00 Fonte: 1.550-Transferência do Salário-Educação CO: 0000
+2024 4.162.257,00 0,00 4.162.257,00 Fonte: 1.550-Transferência do Salário-Educação CO: 0000 Despesa Corrente Despesa de Capital Total 2025 4.311.467,00 0,00 4.311.467,00 Fonte: 1.550-Transferência do Salário-Educação CO: 0000 Despesa Corrente Despesa de Capital Total 2026 4.462.368,00 0,00 4.462.368,00 Fonte: 1.550-Transferência do Salário-Educação CO: 0000 Despesa Corrente Despesa de Capital Total 2027 4.618.552,00 0,00 4.618.552,00 Total... 17.554.644,00 0,00 17.554.644,00
 
-2025 4.311.467,00 0,00 4.311.467,00 Fonte: 1.550-Transferência do Salário-Educação CO: 0000
+Fonte: 1.551-Transferência de Recursos do CO: 0000 FNDE - Programa Dinheiro Direto na Escola (PDDE) Despesa Corrente Despesa de Capital Total 2024 80.000,00 0,00 80.000,00 Fonte: 1.551-Transferência de Recursos do CO: 0000 FNDE - Programa Dinheiro Direto na Escola (PDDE) Despesa Corrente Despesa de Capital Total 2025 82.950,00 0,00 82.950,00 Fonte: 1.551-Transferência de Recursos do CO: 0000 FNDE - Programa Dinheiro Direto na Escola (PDDE) Despesa Corrente Despesa de Capital Total 2026 85.854,00 0,00 85.854,00 Fonte: 1.551-Transferência de Recursos do CO: 0000 FNDE - Programa Dinheiro Direto na Escola (PDDE) Despesa Corrente Despesa de Capital Total 2027 88.859,00 0,00 88.859,00 Total... 337.663,00 0,00 337.663,00
 
-2026 4.462.368,00 0,00 4.462.368,00 Fonte: 1.550-Transferência do Salário-Educação CO: 0000
+Fonte: 1.552-Transferências de Recursos do CO: 0000 FNDE - Programa Nacional de Alimentação Escolar (PNAE) Despesa Corrente Despesa de Capital Total 2024 3.549.463,00 0,00 3.549.463,00 Fonte: 1.552-Transferências de Recursos do CO: 0000 FNDE - Programa Nacional de Alimentação Escolar (PNAE) Despesa Corrente Despesa de Capital Total 2025 3.677.536,00 0,00 3.677.536,00 Fonte: 1.552-Transferências de Recursos do CO: 0000 FNDE - Programa Nacional de Alimentação Escolar (PNAE) Despesa Corrente Despesa de Capital Total 2026 3.806.250,00 0,00 3.806.250,00 Fonte: 1.552-Transferências de Recursos do CO: 0000 FNDE - Programa Nacional de Alimentação Escolar (PNAE) Despesa Corrente Despesa de Capital Total 2027 3.939.469,00 0,00 3.939.469,00 Total... 14.972.718,00 0,00 14.972.718,00
 
-2027 4.618.552,00 0,00 4.618.552,00 Total... 17.554.644,00 0,00 17.554.644,00
+Fonte: 1.553-Transferências de Recursos do CO: 0000 FNDE - Programa Nacional de Apoio ao Transporte Escolar (PNATE) Despesa Corrente Despesa de Capital Total 2024 230.000,00 0,00 230.000,00 Fonte: 1.553-Transferências de Recursos do CO: 0000 FNDE - Programa Nacional de Apoio ao Transporte Escolar (PNATE) Despesa Corrente Despesa de Capital Total 2025 145.366,00 0,00 145.366,00 SEPLAN / CGPLAN 55
 
-Fonte: 1.551-Transferência de Recursos do CO: 0000 FNDE - Programa Dinheiro Direto na Escola (PDDE)
+Fonte: 1.553-Transferências de Recursos do CO: 0000 FNDE - Programa Nacional de Apoio ao Transporte Escolar (PNATE) Despesa Corrente Despesa de Capital Total 2026 150.454,00 0,00 150.454,00 Fonte: 1.553-Transferências de Recursos do CO: 0000 FNDE - Programa Nacional de Apoio ao Transporte Escolar (PNATE) Despesa Corrente Despesa de Capital Total 2027 155.720,00 0,00 155.720,00 Total... 681.540,00 0,00 681.540,00 Ação: 2195-Gestão da Política Educacional Cód/Função: 12-Educação Cód/Subfunção: 362-Ensino Médio Tipo: Atividade Unid. Executora: 17.101-SEED Modo Implementação: Direta Produto: 0285-Aluno Beneficiado Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 23018 2025 23018 2026 23018 2027 23018 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 343.000,00 190.000,00 533.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 200.000,00 196.405,00 396.405,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 206.017,00 204.262,00 410.279,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 213.639,00 211.000,00 424.639,00 Total... 962.656,00 801.667,00 1.764.323,00
 
-2024 80.000,00 0,00 80.000,00 Fonte: 1.551-Transferência de Recursos do CO: 0000 FNDE - Programa Dinheiro Direto na Escola (PDDE)
-
-2025 82.950,00 0,00 82.950,00 Fonte: 1.551-Transferência de Recursos do CO: 0000 FNDE - Programa Dinheiro Direto na Escola (PDDE)
-
-2026 85.854,00 0,00 85.854,00 Fonte: 1.551-Transferência de Recursos do CO: 0000 FNDE - Programa Dinheiro Direto na Escola (PDDE)
-
-2027 88.859,00 0,00 88.859,00 Total... 337.663,00 0,00 337.663,00
-
-Fonte: 1.552-Transferências de Recursos do CO: 0000 FNDE - Programa Nacional de Alimentação Escolar (PNAE)
-
-2024 3.549.463,00 0,00 3.549.463,00 Fonte: 1.552-Transferências de Recursos do CO: 0000 FNDE - Programa Nacional de Alimentação Escolar (PNAE)
-
-2025 3.677.536,00 0,00 3.677.536,00 Fonte: 1.552-Transferências de Recursos do CO: 0000 FNDE - Programa Nacional de Alimentação Escolar (PNAE)
-
-2026 3.806.250,00 0,00 3.806.250,00 Fonte: 1.552-Transferências de Recursos do CO: 0000 FNDE - Programa Nacional de Alimentação Escolar (PNAE)
-
-2027 3.939.469,00 0,00 3.939.469,00 Total... 14.972.718,00 0,00 14.972.718,00
-
-Fonte: 1.553-Transferências de Recursos do CO: 0000 FNDE - Programa Nacional de Apoio ao Transporte Escolar (PNATE)
-
-2024 230.000,00 0,00 230.000,00 Fonte: 1.553-Transferências de Recursos do CO: 0000 FNDE - Programa Nacional de Apoio ao Transporte Escolar (PNATE)
-
-2025 145.366,00 0,00 145.366,00 SEPLAN / CGPLAN 55
-
-Fonte: 1.553-Transferências de Recursos do CO: 0000 FNDE - Programa Nacional de Apoio ao Transporte Escolar (PNATE)
-
-2026 150.454,00 0,00 150.454,00 Fonte: 1.553-Transferências de Recursos do CO: 0000 FNDE - Programa Nacional de Apoio ao Transporte Escolar (PNATE)
-
-2027 155.720,00 0,00 155.720,00 Total... 681.540,00 0,00 681.540,00 Ação: 2195-Gestão da Política Educacional Cód/Função: 12-Educação Cód/Subfunção: 362-Ensino Médio Tipo: Atividade Unid. Executora: 17.101-SEED Modo Implementação: Direta Produto: 0285-Aluno Beneficiado Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 23018 2025 23018 2026 23018 2027 23018 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 343.000,00 190.000,00 533.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 200.000,00 196.405,00 396.405,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 206.017,00 204.262,00 410.279,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 213.639,00 211.000,00 424.639,00 Total... 962.656,00 801.667,00 1.764.323,00
-
-Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos
-
-2024 35.000,00 0,00 35.000,00 Total... 35.000,00 0,00 35.000,00 Ação: 2202-Manutenção e Fortalecimento do Ensino Médio Cód/Função: 12-Educação Cód/Subfunção: 362-Ensino Médio Tipo: Atividade Unid. Executora: 17.101-SEED Modo Implementação: Direta Produto: 0285-Aluno Beneficiado Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 23018 2025 23018 2026 23018 2027 23018 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 7.036.897,91 0,00 7.036.897,91 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 34.957.979,00 0,00 34.957.979,00
+Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos Despesa Corrente Despesa de Capital Total 2024 35.000,00 0,00 35.000,00 Total... 35.000,00 0,00 35.000,00 Ação: 2202-Manutenção e Fortalecimento do Ensino Médio Cód/Função: 12-Educação Cód/Subfunção: 362-Ensino Médio Tipo: Atividade Unid. Executora: 17.101-SEED Modo Implementação: Direta Produto: 0285-Aluno Beneficiado Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 23018 2025 23018 2026 23018 2027 23018 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 7.036.897,91 0,00 7.036.897,91 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 34.957.979,00 0,00 34.957.979,00
 
 SEPLAN / CGPLAN 56
 
-Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
+Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 36.181.508,00 0,00 36.181.508,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 37.447.861,00 0,00 37.447.861,00 Total... 115.624.245,91 0,00 115.624.245,91
 
-2026 36.181.508,00 0,00 36.181.508,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
+Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos Despesa Corrente Despesa de Capital Total 2024 27.375.428,00 650.000,00 28.025.428,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos Despesa Corrente Despesa de Capital Total 2025 37.900.000,00 674.442,00 38.574.442,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos Despesa Corrente Despesa de Capital Total 2026 39.223.127,00 701.420,00 39.924.547,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos Despesa Corrente Despesa de Capital Total 2027 40.592.429,00 729.477,00 41.321.906,00 Total... 145.090.984,00 2.755.339,00 147.846.323,00
 
-2027 37.447.861,00 0,00 37.447.861,00 Total... 115.624.245,91 0,00 115.624.245,91
+Fonte: 1.550-Transferência do Salário-Educação CO: 0000 Despesa Corrente Despesa de Capital Total 2024 968.400,00 0,00 968.400,00 Fonte: 1.550-Transferência do Salário-Educação CO: 0000 Despesa Corrente Despesa de Capital Total 2025 1.002.294,00 0,00 1.002.294,00 Fonte: 1.550-Transferência do Salário-Educação CO: 0000 Despesa Corrente Despesa de Capital Total 2026 1.037.374,00 0,00 1.037.374,00 Fonte: 1.550-Transferência do Salário-Educação CO: 0000 Despesa Corrente Despesa de Capital Total 2027 1.073.682,00 0,00 1.073.682,00 Total... 4.081.750,00 0,00 4.081.750,00
 
-Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos
-
-2024 27.375.428,00 650.000,00 28.025.428,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos
-
-2025 37.900.000,00 674.442,00 38.574.442,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos
-
-2026 39.223.127,00 701.420,00 39.924.547,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos
-
-2027 40.592.429,00 729.477,00 41.321.906,00 Total... 145.090.984,00 2.755.339,00 147.846.323,00
-
-Fonte: 1.550-Transferência do Salário-Educação CO: 0000
-
-2024 968.400,00 0,00 968.400,00 Fonte: 1.550-Transferência do Salário-Educação CO: 0000
-
-2025 1.002.294,00 0,00 1.002.294,00 Fonte: 1.550-Transferência do Salário-Educação CO: 0000
-
-2026 1.037.374,00 0,00 1.037.374,00 Fonte: 1.550-Transferência do Salário-Educação CO: 0000
-
-2027 1.073.682,00 0,00 1.073.682,00 Total... 4.081.750,00 0,00 4.081.750,00
-
-Fonte: 1.551-Transferência de Recursos do CO: 0000 FNDE - Programa Dinheiro Direto na Escola (PDDE)
-
-2024 80.000,00 0,00 80.000,00 Fonte: 1.551-Transferência de Recursos do CO: 0000 FNDE - Programa Dinheiro Direto na Escola (PDDE)
-
-2025 82.800,00 0,00 82.800,00 Fonte: 1.551-Transferência de Recursos do CO: 0000 FNDE - Programa Dinheiro Direto na Escola (PDDE)
-
-2026 85.698,00 0,00 85.698,00 Fonte: 1.551-Transferência de Recursos do CO: 0000 FNDE - Programa Dinheiro Direto na Escola (PDDE)
-
-2027 88.697,00 0,00 88.697,00 Total... 337.195,00 0,00 337.195,00
+Fonte: 1.551-Transferência de Recursos do CO: 0000 FNDE - Programa Dinheiro Direto na Escola (PDDE) Despesa Corrente Despesa de Capital Total 2024 80.000,00 0,00 80.000,00 Fonte: 1.551-Transferência de Recursos do CO: 0000 FNDE - Programa Dinheiro Direto na Escola (PDDE) Despesa Corrente Despesa de Capital Total 2025 82.800,00 0,00 82.800,00 Fonte: 1.551-Transferência de Recursos do CO: 0000 FNDE - Programa Dinheiro Direto na Escola (PDDE) Despesa Corrente Despesa de Capital Total 2026 85.698,00 0,00 85.698,00 Fonte: 1.551-Transferência de Recursos do CO: 0000 FNDE - Programa Dinheiro Direto na Escola (PDDE) Despesa Corrente Despesa de Capital Total 2027 88.697,00 0,00 88.697,00 Total... 337.195,00 0,00 337.195,00
 
 SEPLAN / CGPLAN 57
 
-Fonte: 1.552-Transferências de Recursos do CO: 0000 FNDE - Programa Nacional de Alimentação Escolar (PNAE)
+Fonte: 1.552-Transferências de Recursos do CO: 0000 FNDE - Programa Nacional de Alimentação Escolar (PNAE) Despesa Corrente Despesa de Capital Total 2024 1.361.340,00 0,00 1.361.340,00 Fonte: 1.552-Transferências de Recursos do CO: 0000 FNDE - Programa Nacional de Alimentação Escolar (PNAE) Despesa Corrente Despesa de Capital Total 2025 1.408.987,00 0,00 1.408.987,00 Fonte: 1.552-Transferências de Recursos do CO: 0000 FNDE - Programa Nacional de Alimentação Escolar (PNAE) Despesa Corrente Despesa de Capital Total 2026 1.458.301,00 0,00 1.458.301,00 Fonte: 1.552-Transferências de Recursos do CO: 0000 FNDE - Programa Nacional de Alimentação Escolar (PNAE) Despesa Corrente Despesa de Capital Total 2027 1.509.342,00 0,00 1.509.342,00 Total... 5.737.970,00 0,00 5.737.970,00
 
-2024 1.361.340,00 0,00 1.361.340,00 Fonte: 1.552-Transferências de Recursos do CO: 0000 FNDE - Programa Nacional de Alimentação Escolar (PNAE)
-
-2025 1.408.987,00 0,00 1.408.987,00 Fonte: 1.552-Transferências de Recursos do CO: 0000 FNDE - Programa Nacional de Alimentação Escolar (PNAE)
-
-2026 1.458.301,00 0,00 1.458.301,00 Fonte: 1.552-Transferências de Recursos do CO: 0000 FNDE - Programa Nacional de Alimentação Escolar (PNAE)
-
-2027 1.509.342,00 0,00 1.509.342,00 Total... 5.737.970,00 0,00 5.737.970,00
-
-Fonte: 1.553-Transferências de Recursos do CO: 0000 FNDE - Programa Nacional de Apoio ao Transporte Escolar (PNATE)
-
-2024 150.000,00 0,00 150.000,00 Fonte: 1.553-Transferências de Recursos do CO: 0000 FNDE - Programa Nacional de Apoio ao Transporte Escolar (PNATE)
-
-2025 155.250,00 0,00 155.250,00 Fonte: 1.553-Transferências de Recursos do CO: 0000 FNDE - Programa Nacional de Apoio ao Transporte Escolar (PNATE)
-
-2026 160.684,00 0,00 160.684,00 Fonte: 1.553-Transferências de Recursos do CO: 0000 FNDE - Programa Nacional de Apoio ao Transporte Escolar (PNATE)
-
-2027 166.308,00 0,00 166.308,00 Total... 632.242,00 0,00 632.242,00 Ação: 2203-Manutenção e Fortalecimento da Educação de Jovens e Adultos Cód/Função: 12-Educação Cód/Subfunção: 366-Educação de Jovens e Adultos Tipo: Atividade Unid. Executora: 17.101-SEED Modo Implementação: Direta Produto: 0285-Aluno Beneficiado Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 6394 2025 6394 2026 6394 2027 6394 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 8.715.000,00 0,00 8.715.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 9.268.425,00 0,00 9.268.425,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 9.592.820,00 0,00 9.592.820,00
+Fonte: 1.553-Transferências de Recursos do CO: 0000 FNDE - Programa Nacional de Apoio ao Transporte Escolar (PNATE) Despesa Corrente Despesa de Capital Total 2024 150.000,00 0,00 150.000,00 Fonte: 1.553-Transferências de Recursos do CO: 0000 FNDE - Programa Nacional de Apoio ao Transporte Escolar (PNATE) Despesa Corrente Despesa de Capital Total 2025 155.250,00 0,00 155.250,00 Fonte: 1.553-Transferências de Recursos do CO: 0000 FNDE - Programa Nacional de Apoio ao Transporte Escolar (PNATE) Despesa Corrente Despesa de Capital Total 2026 160.684,00 0,00 160.684,00 Fonte: 1.553-Transferências de Recursos do CO: 0000 FNDE - Programa Nacional de Apoio ao Transporte Escolar (PNATE) Despesa Corrente Despesa de Capital Total 2027 166.308,00 0,00 166.308,00 Total... 632.242,00 0,00 632.242,00 Ação: 2203-Manutenção e Fortalecimento da Educação de Jovens e Adultos Cód/Função: 12-Educação Cód/Subfunção: 366-Educação de Jovens e Adultos Tipo: Atividade Unid. Executora: 17.101-SEED Modo Implementação: Direta Produto: 0285-Aluno Beneficiado Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 6394 2025 6394 2026 6394 2027 6394 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 8.715.000,00 0,00 8.715.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 9.268.425,00 0,00 9.268.425,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 9.592.820,00 0,00 9.592.820,00
 
 SEPLAN / CGPLAN 58
 
-Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
+Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 9.928.568,00 0,00 9.928.568,00 Total... 37.504.813,00 0,00 37.504.813,00
 
-2027 9.928.568,00 0,00 9.928.568,00 Total... 37.504.813,00 0,00 37.504.813,00
+Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos Despesa Corrente Despesa de Capital Total 2024 42.130,00 0,00 42.130,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos Despesa Corrente Despesa de Capital Total 2025 43.604,00 0,00 43.604,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos Despesa Corrente Despesa de Capital Total 2026 45.131,00 0,00 45.131,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos Despesa Corrente Despesa de Capital Total 2027 46.710,00 0,00 46.710,00 Total... 177.575,00 0,00 177.575,00
 
-Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos
+Fonte: 1.552-Transferências de Recursos do CO: 0000 FNDE - Programa Nacional de Alimentação Escolar (PNAE) Despesa Corrente Despesa de Capital Total 2024 468.456,00 0,00 468.456,00 Fonte: 1.552-Transferências de Recursos do CO: 0000 FNDE - Programa Nacional de Alimentação Escolar (PNAE) Despesa Corrente Despesa de Capital Total 2025 484.852,00 0,00 484.852,00 Fonte: 1.552-Transferências de Recursos do CO: 0000 FNDE - Programa Nacional de Alimentação Escolar (PNAE) Despesa Corrente Despesa de Capital Total 2026 501.822,00 0,00 501.822,00 Fonte: 1.552-Transferências de Recursos do CO: 0000 FNDE - Programa Nacional de Alimentação Escolar (PNAE) Despesa Corrente Despesa de Capital Total 2027 519.385,00 0,00 519.385,00 Total... 1.974.515,00 0,00 1.974.515,00
 
-2024 42.130,00 0,00 42.130,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos
-
-2025 43.604,00 0,00 43.604,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos
-
-2026 45.131,00 0,00 45.131,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos
-
-2027 46.710,00 0,00 46.710,00 Total... 177.575,00 0,00 177.575,00
-
-Fonte: 1.552-Transferências de Recursos do CO: 0000 FNDE - Programa Nacional de Alimentação Escolar (PNAE)
-
-2024 468.456,00 0,00 468.456,00 Fonte: 1.552-Transferências de Recursos do CO: 0000 FNDE - Programa Nacional de Alimentação Escolar (PNAE)
-
-2025 484.852,00 0,00 484.852,00 Fonte: 1.552-Transferências de Recursos do CO: 0000 FNDE - Programa Nacional de Alimentação Escolar (PNAE)
-
-2026 501.822,00 0,00 501.822,00 Fonte: 1.552-Transferências de Recursos do CO: 0000 FNDE - Programa Nacional de Alimentação Escolar (PNAE)
-
-2027 519.385,00 0,00 519.385,00 Total... 1.974.515,00 0,00 1.974.515,00
-
-Fonte: 1.553-Transferências de Recursos do CO: 0000 FNDE - Programa Nacional de Apoio ao Transporte Escolar (PNATE)
-
-2024 135.000,00 0,00 135.000,00 Fonte: 1.553-Transferências de Recursos do CO: 0000 FNDE - Programa Nacional de Apoio ao Transporte Escolar (PNATE)
-
-2025 139.725,00 0,00 139.725,00 Fonte: 1.553-Transferências de Recursos do CO: 0000 FNDE - Programa Nacional de Apoio ao Transporte Escolar (PNATE)
-
-2026 144.615,00 0,00 144.615,00 Fonte: 1.553-Transferências de Recursos do CO: 0000 FNDE - Programa Nacional de Apoio ao Transporte Escolar (PNATE)
-
-2027 149.677,00 0,00 149.677,00
+Fonte: 1.553-Transferências de Recursos do CO: 0000 FNDE - Programa Nacional de Apoio ao Transporte Escolar (PNATE) Despesa Corrente Despesa de Capital Total 2024 135.000,00 0,00 135.000,00 Fonte: 1.553-Transferências de Recursos do CO: 0000 FNDE - Programa Nacional de Apoio ao Transporte Escolar (PNATE) Despesa Corrente Despesa de Capital Total 2025 139.725,00 0,00 139.725,00 Fonte: 1.553-Transferências de Recursos do CO: 0000 FNDE - Programa Nacional de Apoio ao Transporte Escolar (PNATE) Despesa Corrente Despesa de Capital Total 2026 144.615,00 0,00 144.615,00 Fonte: 1.553-Transferências de Recursos do CO: 0000 FNDE - Programa Nacional de Apoio ao Transporte Escolar (PNATE) Despesa Corrente Despesa de Capital Total 2027 149.677,00 0,00 149.677,00
 
 SEPLAN / CGPLAN 59
 
-Total... 569.017,00 0,00 569.017,00 Ação: 2205-Manutenção e Fortalecimento da Educação Especial Cód/Função: 12-Educação Cód/Subfunção: 367-Educação Especial Tipo: Atividade Unid. Executora: 17.101-SEED Modo Implementação: Direta Produto: 0285-Aluno Beneficiado Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 1956 2025 1956 2026 1956 2027 1956 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
+Total... 569.017,00 0,00 569.017,00 Ação: 2205-Manutenção e Fortalecimento da Educação Especial Cód/Função: 12-Educação Cód/Subfunção: 367-Educação Especial Tipo: Atividade Unid. Executora: 17.101-SEED Modo Implementação: Direta Produto: 0285-Aluno Beneficiado Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 1956 2025 1956 2026 1956 2027 1956 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 2.928.500,00 0,00 2.928.500,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 3.030.997,00 0,00 3.030.997,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 3.137.082,00 0,00 3.137.082,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 3.246.880,00 0,00 3.246.880,00 Total... 12.343.459,00 0,00 12.343.459,00
 
-2024 2.928.500,00 0,00 2.928.500,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
+Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos Despesa Corrente Despesa de Capital Total 2024 8.940,00 0,00 8.940,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos Despesa Corrente Despesa de Capital Total 2025 9.253,00 0,00 9.253,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos Despesa Corrente Despesa de Capital Total 2026 9.577,00 0,00 9.577,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos Despesa Corrente Despesa de Capital Total 2027 9.912,00 0,00 9.912,00 Total... 37.682,00 0,00 37.682,00
 
-2025 3.030.997,00 0,00 3.030.997,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 3.137.082,00 0,00 3.137.082,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 3.246.880,00 0,00 3.246.880,00 Total... 12.343.459,00 0,00 12.343.459,00
-
-Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos
-
-2024 8.940,00 0,00 8.940,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos
-
-2025 9.253,00 0,00 9.253,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos
-
-2026 9.577,00 0,00 9.577,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos
-
-2027 9.912,00 0,00 9.912,00 Total... 37.682,00 0,00 37.682,00
-
-Fonte: 1.552-Transferências de Recursos do CO: 0000 FNDE - Programa Nacional de Alimentação Escolar (PNAE)
-
-2024 126.012,00 0,00 126.012,00 Fonte: 1.552-Transferências de Recursos do CO: 0000 FNDE - Programa Nacional de Alimentação Escolar (PNAE)
-
-2025 130.422,00 0,00 130.422,00 Fonte: 1.552-Transferências de Recursos do CO: 0000 FNDE - Programa Nacional de Alimentação Escolar (PNAE)
-
-2026 134.987,00 0,00 134.987,00
+Fonte: 1.552-Transferências de Recursos do CO: 0000 FNDE - Programa Nacional de Alimentação Escolar (PNAE) Despesa Corrente Despesa de Capital Total 2024 126.012,00 0,00 126.012,00 Fonte: 1.552-Transferências de Recursos do CO: 0000 FNDE - Programa Nacional de Alimentação Escolar (PNAE) Despesa Corrente Despesa de Capital Total 2025 130.422,00 0,00 130.422,00 Fonte: 1.552-Transferências de Recursos do CO: 0000 FNDE - Programa Nacional de Alimentação Escolar (PNAE) Despesa Corrente Despesa de Capital Total 2026 134.987,00 0,00 134.987,00
 
 SEPLAN / CGPLAN 60
 
-Fonte: 1.552-Transferências de Recursos do CO: 0000 FNDE - Programa Nacional de Alimentação Escolar (PNAE)
-
-2027 139.712,00 0,00 139.712,00 Total... 531.133,00 0,00 531.133,00 Ação: 2319-Manutenção e Fortalecimento do Ensino Fundamental Cód/Função: 12-Educação Cód/Subfunção: 361-Ensino Fundamental Tipo: Atividade Unid. Executora: 17.601-FUNDEB Modo Implementação: Direta Produto: 0285-Aluno Beneficiado Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 32369 2025 32902 2026 32902 2027 32902 Fonte: 1.540-Transferências do FUNDEB - CO: 0000 Impostos e Transferências de Impostos
-
-2024 20.710.990,00 0,00 20.710.990,00 Fonte: 1.540-Transferências do FUNDEB - CO: 0000 Impostos e Transferências de Impostos
-
-2025 21.435.876,00 0,00 21.435.876,00 Fonte: 1.540-Transferências do FUNDEB - CO: 0000 Impostos e Transferências de Impostos
-
-2026 22.186.128,00 0,00 22.186.128,00 Fonte: 1.540-Transferências do FUNDEB - CO: 0000 Impostos e Transferências de Impostos
-
-2027 22.962.636,00 0,00 22.962.636,00 Total... 87.295.630,00 0,00 87.295.630,00 Ação: 2320-Fortalecimento do Ensino Médio Cód/Função: 12-Educação Cód/Subfunção: 362-Ensino Médio Tipo: Atividade Unid. Executora: 17.601-FUNDEB Modo Implementação: Direta Produto: 0285-Aluno Beneficiado Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 23018 2025 21363 2026 21363 2027 21363 Fonte: 1.540-Transferências do FUNDEB - CO: 0000 Impostos e Transferências de Impostos
-
-2024 4.069.000,00 0,00 4.069.000,00 Fonte: 1.540-Transferências do FUNDEB - CO: 0000 Impostos e Transferências de Impostos
-
-2025 4.211.424,00 0,00 4.211.424,00 Fonte: 1.540-Transferências do FUNDEB - CO: 0000 Impostos e Transferências de Impostos
-
-2026 4.343.844,00 0,00 4.343.844,00 Fonte: 1.540-Transferências do FUNDEB - CO: 0000 Impostos e Transferências de Impostos
-
-2027 4.495.872,00 0,00 4.495.872,00 Total... 17.120.140,00 0,00 17.120.140,00 Ação: 2321-Fortalecimento da Educação Especial Para Educação Básica Cód/Função: 12-Educação Cód/Subfunção: 367-Educação Especial
+Fonte: 1.552-Transferências de Recursos do CO: 0000 FNDE - Programa Nacional de Alimentação Escolar (PNAE) Despesa Corrente Despesa de Capital Total 2027 139.712,00 0,00 139.712,00 Total... 531.133,00 0,00 531.133,00 Ação: 2319-Manutenção e Fortalecimento do Ensino Fundamental Cód/Função: 12-Educação Cód/Subfunção: 361-Ensino Fundamental Tipo: Atividade Unid. Executora: 17.601-FUNDEB Modo Implementação: Direta Produto: 0285-Aluno Beneficiado Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 32369 2025 32902 2026 32902 2027 32902 Fonte: 1.540-Transferências do FUNDEB - CO: 0000 Impostos e Transferências de Impostos Despesa Corrente Despesa de Capital Total 2024 20.710.990,00 0,00 20.710.990,00 Fonte: 1.540-Transferências do FUNDEB - CO: 0000 Impostos e Transferências de Impostos Despesa Corrente Despesa de Capital Total 2025 21.435.876,00 0,00 21.435.876,00 Fonte: 1.540-Transferências do FUNDEB - CO: 0000 Impostos e Transferências de Impostos Despesa Corrente Despesa de Capital Total 2026 22.186.128,00 0,00 22.186.128,00 Fonte: 1.540-Transferências do FUNDEB - CO: 0000 Impostos e Transferências de Impostos Despesa Corrente Despesa de Capital Total 2027 22.962.636,00 0,00 22.962.636,00 Total... 87.295.630,00 0,00 87.295.630,00 Ação: 2320-Fortalecimento do Ensino Médio Cód/Função: 12-Educação Cód/Subfunção: 362-Ensino Médio Tipo: Atividade Unid. Executora: 17.601-FUNDEB Modo Implementação: Direta Produto: 0285-Aluno Beneficiado Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 23018 2025 21363 2026 21363 2027 21363 Fonte: 1.540-Transferências do FUNDEB - CO: 0000 Impostos e Transferências de Impostos Despesa Corrente Despesa de Capital Total 2024 4.069.000,00 0,00 4.069.000,00 Fonte: 1.540-Transferências do FUNDEB - CO: 0000 Impostos e Transferências de Impostos Despesa Corrente Despesa de Capital Total 2025 4.211.424,00 0,00 4.211.424,00 Fonte: 1.540-Transferências do FUNDEB - CO: 0000 Impostos e Transferências de Impostos Despesa Corrente Despesa de Capital Total 2026 4.343.844,00 0,00 4.343.844,00 Fonte: 1.540-Transferências do FUNDEB - CO: 0000 Impostos e Transferências de Impostos Despesa Corrente Despesa de Capital Total 2027 4.495.872,00 0,00 4.495.872,00 Total... 17.120.140,00 0,00 17.120.140,00 Ação: 2321-Fortalecimento da Educação Especial Para Educação Básica Cód/Função: 12-Educação Cód/Subfunção: 367-Educação Especial
 
 SEPLAN / CGPLAN 61
 
-Tipo: Atividade Unid. Executora: 17.601-FUNDEB Modo Implementação: Direta Produto: 0285-Aluno Beneficiado Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 1956 2025 1692 2026 1692 2027 1692 Fonte: 1.540-Transferências do FUNDEB - CO: 0000 Impostos e Transferências de Impostos
+Tipo: Atividade Unid. Executora: 17.601-FUNDEB Modo Implementação: Direta Produto: 0285-Aluno Beneficiado Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 1956 2025 1692 2026 1692 2027 1692 Fonte: 1.540-Transferências do FUNDEB - CO: 0000 Impostos e Transferências de Impostos Despesa Corrente Despesa de Capital Total 2024 250.000,00 0,00 250.000,00 Fonte: 1.540-Transferências do FUNDEB - CO: 0000 Impostos e Transferências de Impostos Despesa Corrente Despesa de Capital Total 2025 258.750,00 0,00 258.750,00 Fonte: 1.540-Transferências do FUNDEB - CO: 0000 Impostos e Transferências de Impostos Despesa Corrente Despesa de Capital Total 2026 277.179,00 0,00 277.179,00 Fonte: 1.540-Transferências do FUNDEB - CO: 0000 Impostos e Transferências de Impostos Despesa Corrente Despesa de Capital Total 2027 286.880,00 0,00 286.880,00 Total... 1.072.809,00 0,00 1.072.809,00 Ação: 2322-Manutenção e Fortalecimento do Ensino Fundamental Indígena Cód/Função: 12-Educação Cód/Subfunção: 361-Ensino Fundamental Tipo: Atividade Unid. Executora: 17.101-SEED Modo Implementação: Direta Produto: 0281-Aluno Atendido Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 15162 2025 15162 2026 15162 2027 15162 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 5.738.680,00 0,00 5.738.680,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 26.154.450,00 0,00 26.154.450,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 27.069.856,00 0,00 27.069.856,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 28.017.301,00 0,00 28.017.301,00 Total... 86.980.287,00 0,00 86.980.287,00
 
-2024 250.000,00 0,00 250.000,00 Fonte: 1.540-Transferências do FUNDEB - CO: 0000 Impostos e Transferências de Impostos
+Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos Despesa Corrente Despesa de Capital Total 2024 45.324.044,00 300,00 45.324.344,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos Despesa Corrente Despesa de Capital Total 2025 57.708.000,00 892,00 57.708.892,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos SEPLAN / CGPLAN 62
 
-2025 258.750,00 0,00 258.750,00 Fonte: 1.540-Transferências do FUNDEB - CO: 0000 Impostos e Transferências de Impostos
+Despesa Corrente Despesa de Capital Total 2026 59.727.776,00 928,00 59.728.704,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos Despesa Corrente Despesa de Capital Total 2027 61.818.243,00 965,00 61.819.208,00 Total... 224.578.063,00 3.085,00 224.581.148,00
 
-2026 277.179,00 0,00 277.179,00 Fonte: 1.540-Transferências do FUNDEB - CO: 0000 Impostos e Transferências de Impostos
+Fonte: 1.551-Transferência de Recursos do CO: 0000 FNDE - Programa Dinheiro Direto na Escola (PDDE) Despesa Corrente Despesa de Capital Total 2024 80.000,00 0,00 80.000,00 Fonte: 1.551-Transferência de Recursos do CO: 0000 FNDE - Programa Dinheiro Direto na Escola (PDDE) Despesa Corrente Despesa de Capital Total 2025 82.800,00 0,00 82.800,00 Fonte: 1.551-Transferência de Recursos do CO: 0000 FNDE - Programa Dinheiro Direto na Escola (PDDE) Despesa Corrente Despesa de Capital Total 2026 85.698,00 0,00 85.698,00 Fonte: 1.551-Transferência de Recursos do CO: 0000 FNDE - Programa Dinheiro Direto na Escola (PDDE) Despesa Corrente Despesa de Capital Total 2027 88.697,00 0,00 88.697,00 Total... 337.195,00 0,00 337.195,00
 
-2027 286.880,00 0,00 286.880,00 Total... 1.072.809,00 0,00 1.072.809,00 Ação: 2322-Manutenção e Fortalecimento do Ensino Fundamental Indígena Cód/Função: 12-Educação Cód/Subfunção: 361-Ensino Fundamental Tipo: Atividade Unid. Executora: 17.101-SEED Modo Implementação: Direta Produto: 0281-Aluno Atendido Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 15162 2025 15162 2026 15162 2027 15162 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
+Fonte: 1.552-Transferências de Recursos do CO: 0000 FNDE - Programa Nacional de Alimentação Escolar (PNAE) Despesa Corrente Despesa de Capital Total 2024 1.402.907,00 0,00 1.402.907,00 Fonte: 1.552-Transferências de Recursos do CO: 0000 FNDE - Programa Nacional de Alimentação Escolar (PNAE) Despesa Corrente Despesa de Capital Total 2025 1.452.009,00 0,00 1.452.009,00 Fonte: 1.552-Transferências de Recursos do CO: 0000 FNDE - Programa Nacional de Alimentação Escolar (PNAE) Despesa Corrente Despesa de Capital Total 2026 1.502.829,00 0,00 1.502.829,00 Fonte: 1.552-Transferências de Recursos do CO: 0000 FNDE - Programa Nacional de Alimentação Escolar (PNAE) Despesa Corrente Despesa de Capital Total 2027 1.555.428,00 0,00 1.555.428,00 Total... 5.913.173,00 0,00 5.913.173,00
 
-2024 5.738.680,00 0,00 5.738.680,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
+Fonte: 1.553-Transferências de Recursos do CO: 0000 FNDE - Programa Nacional de Apoio ao Transporte Escolar (PNATE) Despesa Corrente Despesa de Capital Total 2024 217.283,00 0,00 217.283,00 Fonte: 1.553-Transferências de Recursos do CO: 0000 FNDE - Programa Nacional de Apoio ao Transporte Escolar (PNATE) Despesa Corrente Despesa de Capital Total 2025 224.888,00 0,00 224.888,00 Fonte: 1.553-Transferências de Recursos do CO: 0000 FNDE - Programa Nacional de Apoio ao Transporte Escolar (PNATE) Despesa Corrente Despesa de Capital Total 2026 232.759,00 0,00 232.759,00 SEPLAN / CGPLAN 63
 
-2025 26.154.450,00 0,00 26.154.450,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
+Fonte: 1.553-Transferências de Recursos do CO: 0000 FNDE - Programa Nacional de Apoio ao Transporte Escolar (PNATE) Despesa Corrente Despesa de Capital Total 2027 240.905,00 0,00 240.905,00 Total... 915.835,00 0,00 915.835,00 Ação: 2323-Manutenção e Fortalecimento do Ensino Médio Indígena Cód/Função: 12-Educação Cód/Subfunção: 362-Ensino Médio Tipo: Atividade Unid. Executora: 17.101-SEED Modo Implementação: Direta Produto: 0281-Aluno Atendido Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 3168 2025 3168 2026 3168 2027 3168 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 5.090.028,00 0,00 5.090.028,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 5.061.150,00 0,00 5.061.150,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 5.246.052,00 0,00 5.246.052,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 5.421.630,00 0,00 5.421.630,00 Total... 20.818.860,00 0,00 20.818.860,00
 
-2026 27.069.856,00 0,00 27.069.856,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
+Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos Despesa Corrente Despesa de Capital Total 2024 35.271.887,00 264.280,00 35.536.167,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos Despesa Corrente Despesa de Capital Total 2025 34.534.066,00 364.280,00 34.898.346,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos Despesa Corrente Despesa de Capital Total 2026 35.752.427,00 378.851,00 36.131.278,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos Despesa Corrente Despesa de Capital Total 2027 36.989.976,00 394.005,00 37.383.981,00 Total... 142.548.356,00 1.401.416,00 143.949.772,00
 
-2027 28.017.301,00 0,00 28.017.301,00 Total... 86.980.287,00 0,00 86.980.287,00
-
-Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos
-
-2024 45.324.044,00 300,00 45.324.344,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos
-
-2025 57.708.000,00 892,00 57.708.892,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos SEPLAN / CGPLAN 62
-
-2026 59.727.776,00 928,00 59.728.704,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos
-
-2027 61.818.243,00 965,00 61.819.208,00 Total... 224.578.063,00 3.085,00 224.581.148,00
-
-Fonte: 1.551-Transferência de Recursos do CO: 0000 FNDE - Programa Dinheiro Direto na Escola (PDDE)
-
-2024 80.000,00 0,00 80.000,00 Fonte: 1.551-Transferência de Recursos do CO: 0000 FNDE - Programa Dinheiro Direto na Escola (PDDE)
-
-2025 82.800,00 0,00 82.800,00 Fonte: 1.551-Transferência de Recursos do CO: 0000 FNDE - Programa Dinheiro Direto na Escola (PDDE)
-
-2026 85.698,00 0,00 85.698,00 Fonte: 1.551-Transferência de Recursos do CO: 0000 FNDE - Programa Dinheiro Direto na Escola (PDDE)
-
-2027 88.697,00 0,00 88.697,00 Total... 337.195,00 0,00 337.195,00
-
-Fonte: 1.552-Transferências de Recursos do CO: 0000 FNDE - Programa Nacional de Alimentação Escolar (PNAE)
-
-2024 1.402.907,00 0,00 1.402.907,00 Fonte: 1.552-Transferências de Recursos do CO: 0000 FNDE - Programa Nacional de Alimentação Escolar (PNAE)
-
-2025 1.452.009,00 0,00 1.452.009,00 Fonte: 1.552-Transferências de Recursos do CO: 0000 FNDE - Programa Nacional de Alimentação Escolar (PNAE)
-
-2026 1.502.829,00 0,00 1.502.829,00 Fonte: 1.552-Transferências de Recursos do CO: 0000 FNDE - Programa Nacional de Alimentação Escolar (PNAE)
-
-2027 1.555.428,00 0,00 1.555.428,00 Total... 5.913.173,00 0,00 5.913.173,00
-
-Fonte: 1.553-Transferências de Recursos do CO: 0000 FNDE - Programa Nacional de Apoio ao Transporte Escolar (PNATE)
-
-2024 217.283,00 0,00 217.283,00 Fonte: 1.553-Transferências de Recursos do CO: 0000 FNDE - Programa Nacional de Apoio ao Transporte Escolar (PNATE)
-
-2025 224.888,00 0,00 224.888,00 Fonte: 1.553-Transferências de Recursos do CO: 0000 FNDE - Programa Nacional de Apoio ao Transporte Escolar (PNATE)
-
-2026 232.759,00 0,00 232.759,00 SEPLAN / CGPLAN 63
-
-Fonte: 1.553-Transferências de Recursos do CO: 0000 FNDE - Programa Nacional de Apoio ao Transporte Escolar (PNATE)
-
-2027 240.905,00 0,00 240.905,00 Total... 915.835,00 0,00 915.835,00 Ação: 2323-Manutenção e Fortalecimento do Ensino Médio Indígena Cód/Função: 12-Educação Cód/Subfunção: 362-Ensino Médio Tipo: Atividade Unid. Executora: 17.101-SEED Modo Implementação: Direta Produto: 0281-Aluno Atendido Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 3168 2025 3168 2026 3168 2027 3168 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 5.090.028,00 0,00 5.090.028,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 5.061.150,00 0,00 5.061.150,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 5.246.052,00 0,00 5.246.052,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 5.421.630,00 0,00 5.421.630,00 Total... 20.818.860,00 0,00 20.818.860,00
-
-Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos
-
-2024 35.271.887,00 264.280,00 35.536.167,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos
-
-2025 34.534.066,00 364.280,00 34.898.346,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos
-
-2026 35.752.427,00 378.851,00 36.131.278,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos
-
-2027 36.989.976,00 394.005,00 37.383.981,00 Total... 142.548.356,00 1.401.416,00 143.949.772,00
-
-Fonte: 1.551-Transferência de Recursos do CO: 0000 FNDE - Programa Dinheiro Direto na Escola (PDDE)
-
-2024 60.000,00 0,00 60.000,00 Fonte: 1.551-Transferência de Recursos do CO: 0000 FNDE - Programa Dinheiro Direto na Escola (PDDE)
-
-2025 62.100,00 0,00 62.100,00
+Fonte: 1.551-Transferência de Recursos do CO: 0000 FNDE - Programa Dinheiro Direto na Escola (PDDE) Despesa Corrente Despesa de Capital Total 2024 60.000,00 0,00 60.000,00 Fonte: 1.551-Transferência de Recursos do CO: 0000 FNDE - Programa Dinheiro Direto na Escola (PDDE) Despesa Corrente Despesa de Capital Total 2025 62.100,00 0,00 62.100,00
 
 SEPLAN / CGPLAN 64
 
-Fonte: 1.551-Transferência de Recursos do CO: 0000 FNDE - Programa Dinheiro Direto na Escola (PDDE)
+Fonte: 1.551-Transferência de Recursos do CO: 0000 FNDE - Programa Dinheiro Direto na Escola (PDDE) Despesa Corrente Despesa de Capital Total 2026 64.273,00 0,00 64.273,00 Fonte: 1.551-Transferência de Recursos do CO: 0000 FNDE - Programa Dinheiro Direto na Escola (PDDE) Despesa Corrente Despesa de Capital Total 2027 66.523,00 0,00 66.523,00 Total... 252.896,00 0,00 252.896,00
 
-2026 64.273,00 0,00 64.273,00 Fonte: 1.551-Transferência de Recursos do CO: 0000 FNDE - Programa Dinheiro Direto na Escola (PDDE)
+Fonte: 1.552-Transferências de Recursos do CO: 0000 FNDE - Programa Nacional de Alimentação Escolar (PNAE) Despesa Corrente Despesa de Capital Total 2024 775.092,00 0,00 775.092,00 Fonte: 1.552-Transferências de Recursos do CO: 0000 FNDE - Programa Nacional de Alimentação Escolar (PNAE) Despesa Corrente Despesa de Capital Total 2025 802.220,00 0,00 802.220,00 Fonte: 1.552-Transferências de Recursos do CO: 0000 FNDE - Programa Nacional de Alimentação Escolar (PNAE) Despesa Corrente Despesa de Capital Total 2026 830.298,00 0,00 830.298,00 Fonte: 1.552-Transferências de Recursos do CO: 0000 FNDE - Programa Nacional de Alimentação Escolar (PNAE) Despesa Corrente Despesa de Capital Total 2027 859.358,00 0,00 859.358,00 Total... 3.266.968,00 0,00 3.266.968,00
 
-2027 66.523,00 0,00 66.523,00 Total... 252.896,00 0,00 252.896,00
-
-Fonte: 1.552-Transferências de Recursos do CO: 0000 FNDE - Programa Nacional de Alimentação Escolar (PNAE)
-
-2024 775.092,00 0,00 775.092,00 Fonte: 1.552-Transferências de Recursos do CO: 0000 FNDE - Programa Nacional de Alimentação Escolar (PNAE)
-
-2025 802.220,00 0,00 802.220,00 Fonte: 1.552-Transferências de Recursos do CO: 0000 FNDE - Programa Nacional de Alimentação Escolar (PNAE)
-
-2026 830.298,00 0,00 830.298,00 Fonte: 1.552-Transferências de Recursos do CO: 0000 FNDE - Programa Nacional de Alimentação Escolar (PNAE)
-
-2027 859.358,00 0,00 859.358,00 Total... 3.266.968,00 0,00 3.266.968,00
-
-Fonte: 1.553-Transferências de Recursos do CO: 0000 FNDE - Programa Nacional de Apoio ao Transporte Escolar (PNATE)
-
-2024 200.000,00 0,00 200.000,00 Fonte: 1.553-Transferências de Recursos do CO: 0000 FNDE - Programa Nacional de Apoio ao Transporte Escolar (PNATE)
-
-2025 207.000,00 0,00 207.000,00 Fonte: 1.553-Transferências de Recursos do CO: 0000 FNDE - Programa Nacional de Apoio ao Transporte Escolar (PNATE)
-
-2026 214.245,00 0,00 214.245,00 Fonte: 1.553-Transferências de Recursos do CO: 0000 FNDE - Programa Nacional de Apoio ao Transporte Escolar (PNATE)
-
-2027 221.743,00 0,00 221.743,00 Total... 842.988,00 0,00 842.988,00 Ação: 2324-Fortalecimento da Educação de Jovens e Adultos para Educação Básica Cód/Função: 12-Educação Cód/Subfunção: 366-Educação de Jovens e Adultos Tipo: Atividade Unid. Executora: 17.601-FUNDEB Modo Implementação: Direta Produto: 0285-Aluno Beneficiado Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 6394 2025 7952 2026 7952 2027 7952
+Fonte: 1.553-Transferências de Recursos do CO: 0000 FNDE - Programa Nacional de Apoio ao Transporte Escolar (PNATE) Despesa Corrente Despesa de Capital Total 2024 200.000,00 0,00 200.000,00 Fonte: 1.553-Transferências de Recursos do CO: 0000 FNDE - Programa Nacional de Apoio ao Transporte Escolar (PNATE) Despesa Corrente Despesa de Capital Total 2025 207.000,00 0,00 207.000,00 Fonte: 1.553-Transferências de Recursos do CO: 0000 FNDE - Programa Nacional de Apoio ao Transporte Escolar (PNATE) Despesa Corrente Despesa de Capital Total 2026 214.245,00 0,00 214.245,00 Fonte: 1.553-Transferências de Recursos do CO: 0000 FNDE - Programa Nacional de Apoio ao Transporte Escolar (PNATE) Despesa Corrente Despesa de Capital Total 2027 221.743,00 0,00 221.743,00 Total... 842.988,00 0,00 842.988,00 Ação: 2324-Fortalecimento da Educação de Jovens e Adultos para Educação Básica Cód/Função: 12-Educação Cód/Subfunção: 366-Educação de Jovens e Adultos Tipo: Atividade Unid. Executora: 17.601-FUNDEB Modo Implementação: Direta Produto: 0285-Aluno Beneficiado Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 6394 2025 7952 2026 7952 2027 7952
 
 SEPLAN / CGPLAN 65
 
-Fonte: 1.540-Transferências do FUNDEB - CO: 0000 Impostos e Transferências de Impostos
-
-2024 150.000,00 0,00 150.000,00 Fonte: 1.540-Transferências do FUNDEB - CO: 0000 Impostos e Transferências de Impostos
-
-2025 155.250,00 0,00 155.250,00 Fonte: 1.540-Transferências do FUNDEB - CO: 0000 Impostos e Transferências de Impostos
-
-2026 166.308,00 0,00 166.308,00 Fonte: 1.540-Transferências do FUNDEB - CO: 0000 Impostos e Transferências de Impostos
-
-2027 172.129,00 0,00 172.129,00 Total... 643.687,00 0,00 643.687,00 Ação: 2359-Reforma de Unidades Educacionais e de Apoio Pedagógico Cód/Função: 12-Educação Cód/Subfunção: 362-Ensino Médio Tipo: Atividade Unid. Executora: 17.101-SEED Modo Implementação: Direta Produto: 0224-Unidade Reformada Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 10 2025 10 2026 10 2027 10 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos
-
-2024 500.000,00 0,00 500.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos
-
-2025 517.500,00 0,00 517.500,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos
-
-2026 535.612,00 0,00 535.612,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos
-
-2027 554.359,00 0,00 554.359,00 Total... 2.107.471,00 0,00 2.107.471,00 Ação: 2364-Reforma de Unidades Educacionais do Ensino Fundamental Cód/Função: 12-Educação Cód/Subfunção: 361-Ensino Fundamental Tipo: Atividade Unid. Executora: 17.101-SEED Modo Implementação: Direta Produto: 0224-Unidade Reformada Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 5 2025 5 2026 5 2027 5 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos
-
-2024 250.000,00 0,00 250.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos
-
-2025 258.750,00 0,00 258.750,00
+Fonte: 1.540-Transferências do FUNDEB - CO: 0000 Impostos e Transferências de Impostos Despesa Corrente Despesa de Capital Total 2024 150.000,00 0,00 150.000,00 Fonte: 1.540-Transferências do FUNDEB - CO: 0000 Impostos e Transferências de Impostos Despesa Corrente Despesa de Capital Total 2025 155.250,00 0,00 155.250,00 Fonte: 1.540-Transferências do FUNDEB - CO: 0000 Impostos e Transferências de Impostos Despesa Corrente Despesa de Capital Total 2026 166.308,00 0,00 166.308,00 Fonte: 1.540-Transferências do FUNDEB - CO: 0000 Impostos e Transferências de Impostos Despesa Corrente Despesa de Capital Total 2027 172.129,00 0,00 172.129,00 Total... 643.687,00 0,00 643.687,00 Ação: 2359-Reforma de Unidades Educacionais e de Apoio Pedagógico Cód/Função: 12-Educação Cód/Subfunção: 362-Ensino Médio Tipo: Atividade Unid. Executora: 17.101-SEED Modo Implementação: Direta Produto: 0224-Unidade Reformada Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 10 2025 10 2026 10 2027 10 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos Despesa Corrente Despesa de Capital Total 2024 500.000,00 0,00 500.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos Despesa Corrente Despesa de Capital Total 2025 517.500,00 0,00 517.500,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos Despesa Corrente Despesa de Capital Total 2026 535.612,00 0,00 535.612,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos Despesa Corrente Despesa de Capital Total 2027 554.359,00 0,00 554.359,00 Total... 2.107.471,00 0,00 2.107.471,00 Ação: 2364-Reforma de Unidades Educacionais do Ensino Fundamental Cód/Função: 12-Educação Cód/Subfunção: 361-Ensino Fundamental Tipo: Atividade Unid. Executora: 17.101-SEED Modo Implementação: Direta Produto: 0224-Unidade Reformada Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 5 2025 5 2026 5 2027 5 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos Despesa Corrente Despesa de Capital Total 2024 250.000,00 0,00 250.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos Despesa Corrente Despesa de Capital Total 2025 258.750,00 0,00 258.750,00
 
 SEPLAN / CGPLAN 66
 
-Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos
-
-2026 267.806,00 0,00 267.806,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos
-
-2027 277.179,00 0,00 277.179,00 Total... 1.053.735,00 0,00 1.053.735,00 Ação: 2365-Reforma de Unidades Educacionais do Ensino Médio Cód/Função: 12-Educação Cód/Subfunção: 362-Ensino Médio Tipo: Atividade Unid. Executora: 17.601-FUNDEB Modo Implementação: Direta Produto: 0224-Unidade Reformada Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 10 2025 1 2026 1 2027 1 Fonte: 1.540-Transferências do FUNDEB - CO: 0000 Impostos e Transferências de Impostos
-
-2024 980.000,00 0,00 980.000,00 Fonte: 1.540-Transferências do FUNDEB - CO: 0000 Impostos e Transferências de Impostos
-
-2025 1.014.300,00 0,00 1.014.300,00 Fonte: 1.540-Transferências do FUNDEB - CO: 0000 Impostos e Transferências de Impostos
-
-2026 1.049.800,00 0,00 1.049.800,00 Fonte: 1.540-Transferências do FUNDEB - CO: 0000 Impostos e Transferências de Impostos
-
-2027 1.086.543,00 0,00 1.086.543,00 Total... 4.130.643,00 0,00 4.130.643,00 Ação: 2452-Reforma de Unidades Educacionais do Ensino Fundamental Indígena Cód/Função: 12-Educação Cód/Subfunção: 361-Ensino Fundamental Tipo: Atividade Unid. Executora: 17.101-SEED Modo Implementação: Direta Produto: 0224-Unidade Reformada Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 5 2025 5 2026 5 2027 5 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos
-
-2024 500.000,00 0,00 500.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos
-
-2025 517.500,00 0,00 517.500,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos
-
-2026 535.612,00 0,00 535.612,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos
-
-2027 554.359,00 0,00 554.359,00
+Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos Despesa Corrente Despesa de Capital Total 2026 267.806,00 0,00 267.806,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos Despesa Corrente Despesa de Capital Total 2027 277.179,00 0,00 277.179,00 Total... 1.053.735,00 0,00 1.053.735,00 Ação: 2365-Reforma de Unidades Educacionais do Ensino Médio Cód/Função: 12-Educação Cód/Subfunção: 362-Ensino Médio Tipo: Atividade Unid. Executora: 17.601-FUNDEB Modo Implementação: Direta Produto: 0224-Unidade Reformada Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 10 2025 1 2026 1 2027 1 Fonte: 1.540-Transferências do FUNDEB - CO: 0000 Impostos e Transferências de Impostos Despesa Corrente Despesa de Capital Total 2024 980.000,00 0,00 980.000,00 Fonte: 1.540-Transferências do FUNDEB - CO: 0000 Impostos e Transferências de Impostos Despesa Corrente Despesa de Capital Total 2025 1.014.300,00 0,00 1.014.300,00 Fonte: 1.540-Transferências do FUNDEB - CO: 0000 Impostos e Transferências de Impostos Despesa Corrente Despesa de Capital Total 2026 1.049.800,00 0,00 1.049.800,00 Fonte: 1.540-Transferências do FUNDEB - CO: 0000 Impostos e Transferências de Impostos Despesa Corrente Despesa de Capital Total 2027 1.086.543,00 0,00 1.086.543,00 Total... 4.130.643,00 0,00 4.130.643,00 Ação: 2452-Reforma de Unidades Educacionais do Ensino Fundamental Indígena Cód/Função: 12-Educação Cód/Subfunção: 361-Ensino Fundamental Tipo: Atividade Unid. Executora: 17.101-SEED Modo Implementação: Direta Produto: 0224-Unidade Reformada Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 5 2025 5 2026 5 2027 5 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos Despesa Corrente Despesa de Capital Total 2024 500.000,00 0,00 500.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos Despesa Corrente Despesa de Capital Total 2025 517.500,00 0,00 517.500,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos Despesa Corrente Despesa de Capital Total 2026 535.612,00 0,00 535.612,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos Despesa Corrente Despesa de Capital Total 2027 554.359,00 0,00 554.359,00
 
 SEPLAN / CGPLAN 67
 
-Total... 2.107.471,00 0,00 2.107.471,00 Ação: 2453-Reforma de Unidades Educacionais do Ensino Médio Indígena Cód/Função: 12-Educação Cód/Subfunção: 362-Ensino Médio Tipo: Atividade Unid. Executora: 17.101-SEED Modo Implementação: Direta Produto: 0224-Unidade Reformada Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 10 2025 10 2026 10 2027 10 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos
+Total... 2.107.471,00 0,00 2.107.471,00 Ação: 2453-Reforma de Unidades Educacionais do Ensino Médio Indígena Cód/Função: 12-Educação Cód/Subfunção: 362-Ensino Médio Tipo: Atividade Unid. Executora: 17.101-SEED Modo Implementação: Direta Produto: 0224-Unidade Reformada Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 10 2025 10 2026 10 2027 10 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos Despesa Corrente Despesa de Capital Total 2024 510.000,00 0,00 510.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos Despesa Corrente Despesa de Capital Total 2025 527.850,00 0,00 527.850,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos Despesa Corrente Despesa de Capital Total 2026 546.325,00 0,00 546.325,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos Despesa Corrente Despesa de Capital Total 2027 565.446,00 0,00 565.446,00 Total... 2.149.621,00 0,00 2.149.621,00 Ação: 2496-Reforma de Unidades Educacionais e de Apoio Pedagógico do Ensino Fundamental Cód/Função: 12-Educação Cód/Subfunção: 361-Ensino Fundamental Tipo: Atividade Unid. Executora: 17.601-FUNDEB Modo Implementação: Direta Produto: 0224-Unidade Reformada Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 5 2025 2 2026 2 2027 2 Fonte: 1.540-Transferências do FUNDEB - CO: 0000 Impostos e Transferências de Impostos Despesa Corrente Despesa de Capital Total 2024 440.000,00 0,00 440.000,00 Total... 440.000,00 0,00 440.000,00
 
-2024 510.000,00 0,00 510.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos
+Fonte: 1.540-Transferências do FUNDEB - CO: 1070 Impostos e Transferências de Impostos Despesa Corrente Despesa de Capital Total Fonte: 1.540-Transferências do FUNDEB - CO: 1070 Impostos e Transferências de Impostos Despesa Corrente Despesa de Capital Total Fonte: 1.540-Transferências do FUNDEB - CO: 1070 Impostos e Transferências de Impostos Despesa Corrente Despesa de Capital Total Total... 0,00 0,00 0,00 Ação: 2505-Reforma de Unidades Educacionais e de Apoio Pedagógicos - Ensino Fundamental Indígena Cód/Função: 12-Educação Cód/Subfunção: 361-Ensino Fundamental Tipo: Atividade Unid. Executora: 17.601-FUNDEB Modo Implementação: Direta Produto: 0224-Unidade Reformada Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 5 2025 2 SEPLAN / CGPLAN 68
 
-2025 527.850,00 0,00 527.850,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos
-
-2026 546.325,00 0,00 546.325,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos
-
-2027 565.446,00 0,00 565.446,00 Total... 2.149.621,00 0,00 2.149.621,00 Ação: 2496-Reforma de Unidades Educacionais e de Apoio Pedagógico do Ensino Fundamental Cód/Função: 12-Educação Cód/Subfunção: 361-Ensino Fundamental Tipo: Atividade Unid. Executora: 17.601-FUNDEB Modo Implementação: Direta Produto: 0224-Unidade Reformada Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 5 2025 2 2026 2 2027 2 Fonte: 1.540-Transferências do FUNDEB - CO: 0000 Impostos e Transferências de Impostos
-
-2024 440.000,00 0,00 440.000,00 Total... 440.000,00 0,00 440.000,00
-
-Fonte: 1.540-Transferências do FUNDEB - CO: 1070 Impostos e Transferências de Impostos
-
-Fonte: 1.540-Transferências do FUNDEB - CO: 1070 Impostos e Transferências de Impostos
-
-Fonte: 1.540-Transferências do FUNDEB - CO: 1070 Impostos e Transferências de Impostos
-
-Total... 0,00 0,00 0,00 Ação: 2505-Reforma de Unidades Educacionais e de Apoio Pedagógicos - Ensino Fundamental Indígena Cód/Função: 12-Educação Cód/Subfunção: 361-Ensino Fundamental Tipo: Atividade Unid. Executora: 17.601-FUNDEB Modo Implementação: Direta Produto: 0224-Unidade Reformada Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 5 2025 2 SEPLAN / CGPLAN 68
-
-2026 2 2027 2 Fonte: 1.540-Transferências do FUNDEB - CO: 0000 Impostos e Transferências de Impostos
-
-2024 580.000,00 0,00 580.000,00 Fonte: 1.540-Transferências do FUNDEB - CO: 0000 Impostos e Transferências de Impostos
-
-2025 600.300,00 0,00 600.300,00 Fonte: 1.540-Transferências do FUNDEB - CO: 0000 Impostos e Transferências de Impostos
-
-2026 621.310,00 0,00 621.310,00 Fonte: 1.540-Transferências do FUNDEB - CO: 0000 Impostos e Transferências de Impostos
-
-2027 643.056,00 0,00 643.056,00 Total... 2.444.666,00 0,00 2.444.666,00 Ação: 2506-Reforma de Unidades Educacionais e de Apoio Pedagógicos - Ensino Médio Indígena Cód/Função: 12-Educação Cód/Subfunção: 362-Ensino Médio Tipo: Atividade Unid. Executora: 17.601-FUNDEB Modo Implementação: Direta Produto: 0224-Unidade Reformada Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 10 2025 5 2026 5 2027 5 Fonte: 1.540-Transferências do FUNDEB - CO: 0000 Impostos e Transferências de Impostos
-
-2024 1.050.000,00 0,00 1.050.000,00 Fonte: 1.540-Transferências do FUNDEB - CO: 0000 Impostos e Transferências de Impostos
-
-2025 1.086.750,00 0,00 1.086.750,00 Fonte: 1.540-Transferências do FUNDEB - CO: 0000 Impostos e Transferências de Impostos
-
-2026 1.124.786,00 0,00 1.124.786,00 Fonte: 1.540-Transferências do FUNDEB - CO: 0000 Impostos e Transferências de Impostos
-
-2027 1.501.589,00 0,00 1.501.589,00 Total... 4.763.125,00 0,00 4.763.125,00 Ação: 2507-Manutenção e Fortalecimento do Ensino Fundamental Indígena Cód/Função: 12-Educação Cód/Subfunção: 361-Ensino Fundamental Tipo: Atividade Unid. Executora: 17.601-FUNDEB Modo Implementação: Direta Produto: 0285-Aluno Beneficiado Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 15162 2025 12927 2026 12927 2027 12927 Fonte: 1.540-Transferências do FUNDEB - CO: 0000 Impostos e Transferências de Impostos
-
-2024 22.812.000,00 0,00 22.812.000,00 Fonte: 1.540-Transferências do FUNDEB - CO: 0000 Impostos e Transferências de Impostos
+2026 2 2027 2 Fonte: 1.540-Transferências do FUNDEB - CO: 0000 Impostos e Transferências de Impostos Despesa Corrente Despesa de Capital Total 2024 580.000,00 0,00 580.000,00 Fonte: 1.540-Transferências do FUNDEB - CO: 0000 Impostos e Transferências de Impostos Despesa Corrente Despesa de Capital Total 2025 600.300,00 0,00 600.300,00 Fonte: 1.540-Transferências do FUNDEB - CO: 0000 Impostos e Transferências de Impostos Despesa Corrente Despesa de Capital Total 2026 621.310,00 0,00 621.310,00 Fonte: 1.540-Transferências do FUNDEB - CO: 0000 Impostos e Transferências de Impostos Despesa Corrente Despesa de Capital Total 2027 643.056,00 0,00 643.056,00 Total... 2.444.666,00 0,00 2.444.666,00 Ação: 2506-Reforma de Unidades Educacionais e de Apoio Pedagógicos - Ensino Médio Indígena Cód/Função: 12-Educação Cód/Subfunção: 362-Ensino Médio Tipo: Atividade Unid. Executora: 17.601-FUNDEB Modo Implementação: Direta Produto: 0224-Unidade Reformada Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 10 2025 5 2026 5 2027 5 Fonte: 1.540-Transferências do FUNDEB - CO: 0000 Impostos e Transferências de Impostos Despesa Corrente Despesa de Capital Total 2024 1.050.000,00 0,00 1.050.000,00 Fonte: 1.540-Transferências do FUNDEB - CO: 0000 Impostos e Transferências de Impostos Despesa Corrente Despesa de Capital Total 2025 1.086.750,00 0,00 1.086.750,00 Fonte: 1.540-Transferências do FUNDEB - CO: 0000 Impostos e Transferências de Impostos Despesa Corrente Despesa de Capital Total 2026 1.124.786,00 0,00 1.124.786,00 Fonte: 1.540-Transferências do FUNDEB - CO: 0000 Impostos e Transferências de Impostos Despesa Corrente Despesa de Capital Total 2027 1.501.589,00 0,00 1.501.589,00 Total... 4.763.125,00 0,00 4.763.125,00 Ação: 2507-Manutenção e Fortalecimento do Ensino Fundamental Indígena Cód/Função: 12-Educação Cód/Subfunção: 361-Ensino Fundamental Tipo: Atividade Unid. Executora: 17.601-FUNDEB Modo Implementação: Direta Produto: 0285-Aluno Beneficiado Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 15162 2025 12927 2026 12927 2027 12927 Fonte: 1.540-Transferências do FUNDEB - CO: 0000 Impostos e Transferências de Impostos Despesa Corrente Despesa de Capital Total 2024 22.812.000,00 0,00 22.812.000,00 Fonte: 1.540-Transferências do FUNDEB - CO: 0000 Impostos e Transferências de Impostos
 
 SEPLAN / CGPLAN 69
 
-2025 23.610.420,00 0,00 23.610.420,00 Fonte: 1.540-Transferências do FUNDEB - CO: 0000 Impostos e Transferências de Impostos
-
-2026 24.436.788,00 0,00 24.436.788,00 Fonte: 1.540-Transferências do FUNDEB - CO: 0000 Impostos e Transferências de Impostos
-
-2027 24.954.661,00 0,00 24.954.661,00 Total... 95.813.869,00 0,00 95.813.869,00 Ação: 2508-Manutenção e Fortalecimento do Ensino Médio Indígena Cód/Função: 12-Educação Cód/Subfunção: 362-Ensino Médio Tipo: Atividade Unid. Executora: 17.601-FUNDEB Modo Implementação: Direta Produto: 0285-Aluno Beneficiado Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 3168 2025 20604 2026 20604 2027 20604 Fonte: 1.540-Transferências do FUNDEB - CO: 0000 Impostos e Transferências de Impostos
-
-2024 7.922.000,00 0,00 7.922.000,00 Fonte: 1.540-Transferências do FUNDEB - CO: 0000 Impostos e Transferências de Impostos
-
-2025 8.199.276,00 0,00 8.199.276,00 Fonte: 1.540-Transferências do FUNDEB - CO: 0000 Impostos e Transferências de Impostos
-
-2026 8.486.244,00 0,00 8.486.244,00 Fonte: 1.540-Transferências do FUNDEB - CO: 0000 Impostos e Transferências de Impostos
-
-2027 8.783.256,00 0,00 8.783.256,00 Total... 33.390.776,00 0,00 33.390.776,00 Ação: 3318-Construção de Unidades Educacionais e de Apoio Pedagógico Cód/Função: 12-Educação Cód/Subfunção: 362-Ensino Médio Tipo: Projeto Unid. Executora: 17.101-SEED Modo Implementação: Direta Produto: 0220-Unidade Construída Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 10 2025 10 2026 10 2027 10 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos
-
-2024 0,00 200.000,00 200.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos
-
-2025 0,00 1.552.500,00 1.552.500,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos
-
-2026 0,00 1.606.837,00 1.606.837,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos
+Despesa Corrente Despesa de Capital Total 2025 23.610.420,00 0,00 23.610.420,00 Fonte: 1.540-Transferências do FUNDEB - CO: 0000 Impostos e Transferências de Impostos Despesa Corrente Despesa de Capital Total 2026 24.436.788,00 0,00 24.436.788,00 Fonte: 1.540-Transferências do FUNDEB - CO: 0000 Impostos e Transferências de Impostos Despesa Corrente Despesa de Capital Total 2027 24.954.661,00 0,00 24.954.661,00 Total... 95.813.869,00 0,00 95.813.869,00 Ação: 2508-Manutenção e Fortalecimento do Ensino Médio Indígena Cód/Função: 12-Educação Cód/Subfunção: 362-Ensino Médio Tipo: Atividade Unid. Executora: 17.601-FUNDEB Modo Implementação: Direta Produto: 0285-Aluno Beneficiado Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 3168 2025 20604 2026 20604 2027 20604 Fonte: 1.540-Transferências do FUNDEB - CO: 0000 Impostos e Transferências de Impostos Despesa Corrente Despesa de Capital Total 2024 7.922.000,00 0,00 7.922.000,00 Fonte: 1.540-Transferências do FUNDEB - CO: 0000 Impostos e Transferências de Impostos Despesa Corrente Despesa de Capital Total 2025 8.199.276,00 0,00 8.199.276,00 Fonte: 1.540-Transferências do FUNDEB - CO: 0000 Impostos e Transferências de Impostos Despesa Corrente Despesa de Capital Total 2026 8.486.244,00 0,00 8.486.244,00 Fonte: 1.540-Transferências do FUNDEB - CO: 0000 Impostos e Transferências de Impostos Despesa Corrente Despesa de Capital Total 2027 8.783.256,00 0,00 8.783.256,00 Total... 33.390.776,00 0,00 33.390.776,00 Ação: 3318-Construção de Unidades Educacionais e de Apoio Pedagógico Cód/Função: 12-Educação Cód/Subfunção: 362-Ensino Médio Tipo: Projeto Unid. Executora: 17.101-SEED Modo Implementação: Direta Produto: 0220-Unidade Construída Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 10 2025 10 2026 10 2027 10 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos Despesa Corrente Despesa de Capital Total 2024 0,00 200.000,00 200.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos Despesa Corrente Despesa de Capital Total 2025 0,00 1.552.500,00 1.552.500,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos Despesa Corrente Despesa de Capital Total 2026 0,00 1.606.837,00 1.606.837,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos
 
 SEPLAN / CGPLAN 70
 
-2027 0,00 1.663.077,00 1.663.077,00 Total... 0,00 5.022.414,00 5.022.414,00
+Despesa Corrente Despesa de Capital Total 2027 0,00 1.663.077,00 1.663.077,00 Total... 0,00 5.022.414,00 5.022.414,00
 
-Fonte: 1.550-Transferência do Salário-Educação CO: 0000
-
-2024 0,00 1.931.536,00 1.931.536,00 Fonte: 1.550-Transferência do Salário-Educação CO: 0000
-
-2025 0,00 1.999.140,00 1.999.140,00 Fonte: 1.550-Transferência do Salário-Educação CO: 0000
-
-2026 0,00 2.069.110,00 2.069.110,00 Fonte: 1.550-Transferência do Salário-Educação CO: 0000
-
-2027 0,00 2.141.528,00 2.141.528,00 Total... 0,00 8.141.314,00 8.141.314,00 Ação: 3319-Ampliação de Unidades Educacionais e de Apoio Pedagógico Cód/Função: 12-Educação Cód/Subfunção: 362-Ensino Médio Tipo: Projeto Unid. Executora: 17.101-SEED Modo Implementação: Direta Produto: 0214-Unidade Ampliada Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 10 2025 10 2026 10 2027 10 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos
-
-2024 0,00 100.000,00 100.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos
-
-2025 0,00 579.600,00 579.600,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos
-
-2026 0,00 599.886,00 599.886,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos
-
-2027 0,00 620.882,00 620.882,00 Total... 0,00 1.900.368,00 1.900.368,00 Ação: 3476-Construção da Sede da Secretaria de Educação, Cultura e Desportos Cód/Função: 12-Educação Cód/Subfunção: 122-Administração Geral Tipo: Projeto Unid. Executora: 17.101-SEED Modo Implementação: Direta Produto: 0222-Unidade Construída Unid. Medida: Percentual Região: Estado Metas Físicas Quantidade 2024 1 2025 1 2026 1 2027 1 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos
-
-2024 0,00 500.000,00 500.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos
+Fonte: 1.550-Transferência do Salário-Educação CO: 0000 Despesa Corrente Despesa de Capital Total 2024 0,00 1.931.536,00 1.931.536,00 Fonte: 1.550-Transferência do Salário-Educação CO: 0000 Despesa Corrente Despesa de Capital Total 2025 0,00 1.999.140,00 1.999.140,00 Fonte: 1.550-Transferência do Salário-Educação CO: 0000 Despesa Corrente Despesa de Capital Total 2026 0,00 2.069.110,00 2.069.110,00 Fonte: 1.550-Transferência do Salário-Educação CO: 0000 Despesa Corrente Despesa de Capital Total 2027 0,00 2.141.528,00 2.141.528,00 Total... 0,00 8.141.314,00 8.141.314,00 Ação: 3319-Ampliação de Unidades Educacionais e de Apoio Pedagógico Cód/Função: 12-Educação Cód/Subfunção: 362-Ensino Médio Tipo: Projeto Unid. Executora: 17.101-SEED Modo Implementação: Direta Produto: 0214-Unidade Ampliada Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 10 2025 10 2026 10 2027 10 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos Despesa Corrente Despesa de Capital Total 2024 0,00 100.000,00 100.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos Despesa Corrente Despesa de Capital Total 2025 0,00 579.600,00 579.600,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos Despesa Corrente Despesa de Capital Total 2026 0,00 599.886,00 599.886,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos Despesa Corrente Despesa de Capital Total 2027 0,00 620.882,00 620.882,00 Total... 0,00 1.900.368,00 1.900.368,00 Ação: 3476-Construção da Sede da Secretaria de Educação, Cultura e Desportos Cód/Função: 12-Educação Cód/Subfunção: 122-Administração Geral Tipo: Projeto Unid. Executora: 17.101-SEED Modo Implementação: Direta Produto: 0222-Unidade Construída Unid. Medida: Percentual Região: Estado Metas Físicas Quantidade 2024 1 2025 1 2026 1 2027 1 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos Despesa Corrente Despesa de Capital Total 2024 0,00 500.000,00 500.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos Despesa Corrente Despesa de Capital Total
 
 SEPLAN / CGPLAN 71
 
-2025 0,00 517.500,00 517.500,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos
-
-2026 0,00 535.612,00 535.612,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos
-
-2027 0,00 554.359,00 554.359,00 Total... 0,00 2.107.471,00 2.107.471,00 Ação: 3480-Construção de Unidades Educacionais do Ensino Fundamental Cód/Função: 12-Educação Cód/Subfunção: 361-Ensino Fundamental Tipo: Projeto Unid. Executora: 17.601-FUNDEB Modo Implementação: Direta Produto: 0220-Unidade Construída Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 5 2025 4 2026 4 2027 4 Fonte: 1.540-Transferências do FUNDEB - CO: 0000 Impostos e Transferências de Impostos
-
-2024 0,00 535.000,00 535.000,00 Fonte: 1.540-Transferências do FUNDEB - CO: 0000 Impostos e Transferências de Impostos
-
-2025 0,00 553.725,00 553.725,00 Fonte: 1.540-Transferências do FUNDEB - CO: 0000 Impostos e Transferências de Impostos
-
-2026 0,00 573.105,00 573.105,00 Fonte: 1.540-Transferências do FUNDEB - CO: 0000 Impostos e Transferências de Impostos
-
-2027 0,00 593.164,00 593.164,00 Total... 0,00 2.254.994,00 2.254.994,00 Ação: 3481-Construção de Unidades Educacionais do Ensino Fundamental Indígena Cód/Função: 12-Educação Cód/Subfunção: 361-Ensino Fundamental Tipo: Projeto Unid. Executora: 17.101-SEED Modo Implementação: Direta Produto: 0220-Unidade Construída Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 5 2025 5 2026 5 2027 5 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos
-
-2024 0,00 100.000,00 100.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos
-
-2025 0,00 517.500,00 517.500,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos
-
-2026 0,00 535.612,00 535.612,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos
+2025 0,00 517.500,00 517.500,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos Despesa Corrente Despesa de Capital Total 2026 0,00 535.612,00 535.612,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos Despesa Corrente Despesa de Capital Total 2027 0,00 554.359,00 554.359,00 Total... 0,00 2.107.471,00 2.107.471,00 Ação: 3480-Construção de Unidades Educacionais do Ensino Fundamental Cód/Função: 12-Educação Cód/Subfunção: 361-Ensino Fundamental Tipo: Projeto Unid. Executora: 17.601-FUNDEB Modo Implementação: Direta Produto: 0220-Unidade Construída Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 5 2025 4 2026 4 2027 4 Fonte: 1.540-Transferências do FUNDEB - CO: 0000 Impostos e Transferências de Impostos Despesa Corrente Despesa de Capital Total 2024 0,00 535.000,00 535.000,00 Fonte: 1.540-Transferências do FUNDEB - CO: 0000 Impostos e Transferências de Impostos Despesa Corrente Despesa de Capital Total 2025 0,00 553.725,00 553.725,00 Fonte: 1.540-Transferências do FUNDEB - CO: 0000 Impostos e Transferências de Impostos Despesa Corrente Despesa de Capital Total 2026 0,00 573.105,00 573.105,00 Fonte: 1.540-Transferências do FUNDEB - CO: 0000 Impostos e Transferências de Impostos Despesa Corrente Despesa de Capital Total 2027 0,00 593.164,00 593.164,00 Total... 0,00 2.254.994,00 2.254.994,00 Ação: 3481-Construção de Unidades Educacionais do Ensino Fundamental Indígena Cód/Função: 12-Educação Cód/Subfunção: 361-Ensino Fundamental Tipo: Projeto Unid. Executora: 17.101-SEED Modo Implementação: Direta Produto: 0220-Unidade Construída Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 5 2025 5 2026 5 2027 5 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos Despesa Corrente Despesa de Capital Total 2024 0,00 100.000,00 100.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos Despesa Corrente Despesa de Capital Total 2025 0,00 517.500,00 517.500,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos Despesa Corrente Despesa de Capital Total 2026 0,00 535.612,00 535.612,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos Despesa Corrente Despesa de Capital Total
 
 SEPLAN / CGPLAN 72
 
-2027 0,00 554.359,00 554.359,00 Total... 0,00 1.707.471,00 1.707.471,00 Ação: 3482-Construção de Unidades Educacionais do Ensino Médio Cód/Função: 12-Educação Cód/Subfunção: 362-Ensino Médio Tipo: Projeto Unid. Executora: 17.601-FUNDEB Modo Implementação: Direta Produto: 0220-Unidade Construída Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 10 2025 1 2026 1 2027 1 Fonte: 1.540-Transferências do FUNDEB - CO: 0000 Impostos e Transferências de Impostos
+2027 0,00 554.359,00 554.359,00 Total... 0,00 1.707.471,00 1.707.471,00 Ação: 3482-Construção de Unidades Educacionais do Ensino Médio Cód/Função: 12-Educação Cód/Subfunção: 362-Ensino Médio Tipo: Projeto Unid. Executora: 17.601-FUNDEB Modo Implementação: Direta Produto: 0220-Unidade Construída Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 10 2025 1 2026 1 2027 1 Fonte: 1.540-Transferências do FUNDEB - CO: 0000 Impostos e Transferências de Impostos Despesa Corrente Despesa de Capital Total 2024 0,00 1.115.000,00 1.115.000,00 Fonte: 1.540-Transferências do FUNDEB - CO: 0000 Impostos e Transferências de Impostos Despesa Corrente Despesa de Capital Total 2025 0,00 1.154.025,00 1.154.025,00 Fonte: 1.540-Transferências do FUNDEB - CO: 0000 Impostos e Transferências de Impostos Despesa Corrente Despesa de Capital Total 2026 0,00 1.194.415,00 1.194.415,00 Fonte: 1.540-Transferências do FUNDEB - CO: 0000 Impostos e Transferências de Impostos Despesa Corrente Despesa de Capital Total 2027 0,00 1.236.219,00 1.236.219,00 Total... 0,00 4.699.659,00 4.699.659,00 Ação: 3483-Construção de Unidades Educacionais do Ensino Médio Indígena Cód/Função: 12-Educação Cód/Subfunção: 362-Ensino Médio Tipo: Projeto Unid. Executora: 17.101-SEED Modo Implementação: Direta Produto: 0220-Unidade Construída Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 10 2025 10 2026 10 2027 10 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos Despesa Corrente Despesa de Capital Total 2024 0,00 100.000,00 100.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos Despesa Corrente Despesa de Capital Total 2025 0,00 103.500,00 103.500,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos Despesa Corrente Despesa de Capital Total 2026 0,00 107.122,00 107.122,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos Despesa Corrente Despesa de Capital Total 2027 0,00 110.872,00 110.872,00 Total... 0,00 421.494,00 421.494,00 Ação: 3489-Ampliação de Unidades Educacionais do Ensino Fundamental Cód/Função: 12-Educação Cód/Subfunção: 361-Ensino Fundamental Tipo: Projeto Unid. Executora: 17.101-SEED Modo Implementação: Direta Produto: 0214-Unidade Ampliada Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade SEPLAN / CGPLAN 73
 
-2024 0,00 1.115.000,00 1.115.000,00 Fonte: 1.540-Transferências do FUNDEB - CO: 0000 Impostos e Transferências de Impostos
-
-2025 0,00 1.154.025,00 1.154.025,00 Fonte: 1.540-Transferências do FUNDEB - CO: 0000 Impostos e Transferências de Impostos
-
-2026 0,00 1.194.415,00 1.194.415,00 Fonte: 1.540-Transferências do FUNDEB - CO: 0000 Impostos e Transferências de Impostos
-
-2027 0,00 1.236.219,00 1.236.219,00 Total... 0,00 4.699.659,00 4.699.659,00 Ação: 3483-Construção de Unidades Educacionais do Ensino Médio Indígena Cód/Função: 12-Educação Cód/Subfunção: 362-Ensino Médio Tipo: Projeto Unid. Executora: 17.101-SEED Modo Implementação: Direta Produto: 0220-Unidade Construída Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 10 2025 10 2026 10 2027 10 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos
-
-2024 0,00 100.000,00 100.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos
-
-2025 0,00 103.500,00 103.500,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos
-
-2026 0,00 107.122,00 107.122,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos
-
-2027 0,00 110.872,00 110.872,00 Total... 0,00 421.494,00 421.494,00 Ação: 3489-Ampliação de Unidades Educacionais do Ensino Fundamental Cód/Função: 12-Educação Cód/Subfunção: 361-Ensino Fundamental Tipo: Projeto Unid. Executora: 17.101-SEED Modo Implementação: Direta Produto: 0214-Unidade Ampliada Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade SEPLAN / CGPLAN 73
-
-2024 5 2025 5 2026 5 2027 5 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos
-
-2024 0,00 100.000,00 100.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos
-
-2025 0,00 103.500,00 103.500,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos
-
-2026 0,00 107.122,00 107.122,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos
-
-2027 0,00 110.872,00 110.872,00 Total... 0,00 421.494,00 421.494,00 Ação: 3490-Ampliação de Unidades Educacionais de Ensino Fundamental Indígena Cód/Função: 12-Educação Cód/Subfunção: 361-Ensino Fundamental Tipo: Projeto Unid. Executora: 17.101-SEED Modo Implementação: Direta Produto: 0214-Unidade Ampliada Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 5 2025 5 2026 5 2027 5 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos
-
-2024 0,00 50.000,00 50.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos
-
-2025 0,00 51.750,00 51.750,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos
-
-2026 0,00 53.561,00 53.561,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos
-
-2027 0,00 55.436,00 55.436,00 Total... 0,00 210.747,00 210.747,00 Ação: 3492-Ampliação de Unidades Educacionais do Ensino Médio Indígena Cód/Função: 12-Educação Cód/Subfunção: 362-Ensino Médio Tipo: Projeto Unid. Executora: 17.101-SEED Modo Implementação: Direta Produto: 0214-Unidade Ampliada Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 10 2025 10 2026 10 2027 10 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos
-
-2024 0,00 100.000,00 100.000,00
+2024 5 2025 5 2026 5 2027 5 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos Despesa Corrente Despesa de Capital Total 2024 0,00 100.000,00 100.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos Despesa Corrente Despesa de Capital Total 2025 0,00 103.500,00 103.500,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos Despesa Corrente Despesa de Capital Total 2026 0,00 107.122,00 107.122,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos Despesa Corrente Despesa de Capital Total 2027 0,00 110.872,00 110.872,00 Total... 0,00 421.494,00 421.494,00 Ação: 3490-Ampliação de Unidades Educacionais de Ensino Fundamental Indígena Cód/Função: 12-Educação Cód/Subfunção: 361-Ensino Fundamental Tipo: Projeto Unid. Executora: 17.101-SEED Modo Implementação: Direta Produto: 0214-Unidade Ampliada Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 5 2025 5 2026 5 2027 5 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos Despesa Corrente Despesa de Capital Total 2024 0,00 50.000,00 50.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos Despesa Corrente Despesa de Capital Total 2025 0,00 51.750,00 51.750,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos Despesa Corrente Despesa de Capital Total 2026 0,00 53.561,00 53.561,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos Despesa Corrente Despesa de Capital Total 2027 0,00 55.436,00 55.436,00 Total... 0,00 210.747,00 210.747,00 Ação: 3492-Ampliação de Unidades Educacionais do Ensino Médio Indígena Cód/Função: 12-Educação Cód/Subfunção: 362-Ensino Médio Tipo: Projeto Unid. Executora: 17.101-SEED Modo Implementação: Direta Produto: 0214-Unidade Ampliada Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 10 2025 10 2026 10 2027 10 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos Despesa Corrente Despesa de Capital Total 2024 0,00 100.000,00 100.000,00
 
 SEPLAN / CGPLAN 74
 
-Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos
-
-2025 0,00 103.500,00 103.500,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos
-
-2026 0,00 107.122,00 107.122,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos
-
-2027 0,00 110.872,00 110.872,00 Total... 0,00 421.494,00 421.494,00 Ação: 3566-Construção de Unidades Educacionais e de Apoio Pedagógico do Ensino Fundamental Cód/Função: 12-Educação Cód/Subfunção: 361-Ensino Fundamental Tipo: Projeto Unid. Executora: 17.101-SEED Modo Implementação: Direta Produto: 0220-Unidade Construída Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 5 2025 5 2026 5 2027 5 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos
-
-2024 0,00 775.000,00 775.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos
-
-2025 0,00 802.125,00 802.125,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos
-
-2026 0,00 830.199,00 830.199,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos
-
-2027 0,00 859.256,00 859.256,00 Total... 0,00 3.266.580,00 3.266.580,00 Ação: 3567-Construção de Unidades Educacionais e de Apoio Pedagógico - Ensino Fundamental Indígena Cód/Função: 12-Educação Cód/Subfunção: 361-Ensino Fundamental Tipo: Projeto Unid. Executora: 17.601-FUNDEB Modo Implementação: Direta Produto: 0220-Unidade Construída Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 3 2025 2 2026 2 2027 2 Fonte: 1.540-Transferências do FUNDEB - CO: 0000 Impostos e Transferências de Impostos
-
-2024 0,00 500.000,00 500.000,00 Fonte: 1.540-Transferências do FUNDEB - CO: 0000 Impostos e Transferências de Impostos
-
-2025 0,00 972.900,00 972.900,00 Fonte: 1.540-Transferências do FUNDEB - CO: 0000 Impostos e Transferências de Impostos
-
-2026 0,00 1.006.951,00 1.006.951,00
+Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos Despesa Corrente Despesa de Capital Total 2025 0,00 103.500,00 103.500,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos Despesa Corrente Despesa de Capital Total 2026 0,00 107.122,00 107.122,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos Despesa Corrente Despesa de Capital Total 2027 0,00 110.872,00 110.872,00 Total... 0,00 421.494,00 421.494,00 Ação: 3566-Construção de Unidades Educacionais e de Apoio Pedagógico do Ensino Fundamental Cód/Função: 12-Educação Cód/Subfunção: 361-Ensino Fundamental Tipo: Projeto Unid. Executora: 17.101-SEED Modo Implementação: Direta Produto: 0220-Unidade Construída Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 5 2025 5 2026 5 2027 5 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos Despesa Corrente Despesa de Capital Total 2024 0,00 775.000,00 775.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos Despesa Corrente Despesa de Capital Total 2025 0,00 802.125,00 802.125,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos Despesa Corrente Despesa de Capital Total 2026 0,00 830.199,00 830.199,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos Despesa Corrente Despesa de Capital Total 2027 0,00 859.256,00 859.256,00 Total... 0,00 3.266.580,00 3.266.580,00 Ação: 3567-Construção de Unidades Educacionais e de Apoio Pedagógico - Ensino Fundamental Indígena Cód/Função: 12-Educação Cód/Subfunção: 361-Ensino Fundamental Tipo: Projeto Unid. Executora: 17.601-FUNDEB Modo Implementação: Direta Produto: 0220-Unidade Construída Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 3 2025 2 2026 2 2027 2 Fonte: 1.540-Transferências do FUNDEB - CO: 0000 Impostos e Transferências de Impostos Despesa Corrente Despesa de Capital Total 2024 0,00 500.000,00 500.000,00 Fonte: 1.540-Transferências do FUNDEB - CO: 0000 Impostos e Transferências de Impostos Despesa Corrente Despesa de Capital Total 2025 0,00 972.900,00 972.900,00 Fonte: 1.540-Transferências do FUNDEB - CO: 0000 Impostos e Transferências de Impostos Despesa Corrente Despesa de Capital Total 2026 0,00 1.006.951,00 1.006.951,00
 
 SEPLAN / CGPLAN 75
 
-Fonte: 1.540-Transferências do FUNDEB - CO: 0000 Impostos e Transferências de Impostos
-
-2027 0,00 1.042.194,00 1.042.194,00 Total... 0,00 3.522.045,00 3.522.045,00 Ação: 3568-Construção de Unidades Educacionais e de Apoio Pedagógico - Ensino Médio Indígena Cód/Função: 12-Educação Cód/Subfunção: 362-Ensino Médio Tipo: Projeto Unid. Executora: 17.601-FUNDEB Modo Implementação: Direta Produto: 0220-Unidade Construída Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 10 2025 2 2026 2 2027 2 Fonte: 1.540-Transferências do FUNDEB - CO: 0000 Impostos e Transferências de Impostos
-
-2024 0,00 1.668.000,00 1.668.000,00 Fonte: 1.540-Transferências do FUNDEB - CO: 0000 Impostos e Transferências de Impostos
-
-2025 0,00 1.758.406,00 1.758.406,00 Fonte: 1.540-Transferências do FUNDEB - CO: 0000 Impostos e Transferências de Impostos
-
-2026 0,00 1.819.950,00 1.819.950,00 Fonte: 1.540-Transferências do FUNDEB - CO: 0000 Impostos e Transferências de Impostos
-
-2027 0,00 1.883.648,00 1.883.648,00 Total... 0,00 7.130.004,00 7.130.004,00 Ação: 4441-Remuneração dos Profissionais do Magistério do Ensino Médio - 70% Cód/Função: 12-Educação Cód/Subfunção: 362-Ensino Médio Tipo: Atividade Unid. Executora: 17.601-FUNDEB Modo Implementação: Direta Produto: 0151-Profissional Remunerado Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 1992 2025 2248 2026 2248 2027 2248 Fonte: 1.540-Transferências do FUNDEB - CO: 1070 Impostos e Transferências de Impostos
-
-2024 183.571.078,00 0,00 183.571.078,00 Fonte: 1.540-Transferências do FUNDEB - CO: 1070 Impostos e Transferências de Impostos
-
-2025 189.996.060,00 0,00 189.996.060,00 Fonte: 1.540-Transferências do FUNDEB - CO: 1070 Impostos e Transferências de Impostos
-
-2026 196.645.920,00 0,00 196.645.920,00 Fonte: 1.540-Transferências do FUNDEB - CO: 1070 Impostos e Transferências de Impostos
-
-2027 203.528.532,00 0,00 203.528.532,00 Total... 773.741.590,00 0,00 773.741.590,00 Ação: 4444-Remuneração do Pessoal Técnico Administrativo do Ensino Fundamental - 30% Cód/Função: 12-Educação Cód/Subfunção: 361-Ensino Fundamental Tipo: Atividade Unid. Executora: 17.601-FUNDEB Modo Implementação: Direta
+Fonte: 1.540-Transferências do FUNDEB - CO: 0000 Impostos e Transferências de Impostos Despesa Corrente Despesa de Capital Total 2027 0,00 1.042.194,00 1.042.194,00 Total... 0,00 3.522.045,00 3.522.045,00 Ação: 3568-Construção de Unidades Educacionais e de Apoio Pedagógico - Ensino Médio Indígena Cód/Função: 12-Educação Cód/Subfunção: 362-Ensino Médio Tipo: Projeto Unid. Executora: 17.601-FUNDEB Modo Implementação: Direta Produto: 0220-Unidade Construída Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 10 2025 2 2026 2 2027 2 Fonte: 1.540-Transferências do FUNDEB - CO: 0000 Impostos e Transferências de Impostos Despesa Corrente Despesa de Capital Total 2024 0,00 1.668.000,00 1.668.000,00 Fonte: 1.540-Transferências do FUNDEB - CO: 0000 Impostos e Transferências de Impostos Despesa Corrente Despesa de Capital Total 2025 0,00 1.758.406,00 1.758.406,00 Fonte: 1.540-Transferências do FUNDEB - CO: 0000 Impostos e Transferências de Impostos Despesa Corrente Despesa de Capital Total 2026 0,00 1.819.950,00 1.819.950,00 Fonte: 1.540-Transferências do FUNDEB - CO: 0000 Impostos e Transferências de Impostos Despesa Corrente Despesa de Capital Total 2027 0,00 1.883.648,00 1.883.648,00 Total... 0,00 7.130.004,00 7.130.004,00 Ação: 4441-Remuneração dos Profissionais do Magistério do Ensino Médio - 70% Cód/Função: 12-Educação Cód/Subfunção: 362-Ensino Médio Tipo: Atividade Unid. Executora: 17.601-FUNDEB Modo Implementação: Direta Produto: 0151-Profissional Remunerado Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 1992 2025 2248 2026 2248 2027 2248 Fonte: 1.540-Transferências do FUNDEB - CO: 1070 Impostos e Transferências de Impostos Despesa Corrente Despesa de Capital Total 2024 183.571.078,00 0,00 183.571.078,00 Fonte: 1.540-Transferências do FUNDEB - CO: 1070 Impostos e Transferências de Impostos Despesa Corrente Despesa de Capital Total 2025 189.996.060,00 0,00 189.996.060,00 Fonte: 1.540-Transferências do FUNDEB - CO: 1070 Impostos e Transferências de Impostos Despesa Corrente Despesa de Capital Total 2026 196.645.920,00 0,00 196.645.920,00 Fonte: 1.540-Transferências do FUNDEB - CO: 1070 Impostos e Transferências de Impostos Despesa Corrente Despesa de Capital Total 2027 203.528.532,00 0,00 203.528.532,00 Total... 773.741.590,00 0,00 773.741.590,00 Ação: 4444-Remuneração do Pessoal Técnico Administrativo do Ensino Fundamental - 30% Cód/Função: 12-Educação Cód/Subfunção: 361-Ensino Fundamental Tipo: Atividade Unid. Executora: 17.601-FUNDEB Modo Implementação: Direta
 
 SEPLAN / CGPLAN 76
 
-Produto: 0151-Profissional Remunerado Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 818 2025 1234 2026 1234 2027 1234 Fonte: 1.540-Transferências do FUNDEB - CO: 1070 Impostos e Transferências de Impostos
-
-2024 36.073.935,00 0,00 36.073.935,00 Fonte: 1.540-Transferências do FUNDEB - CO: 1070 Impostos e Transferências de Impostos
-
-2025 37.338.524,00 0,00 37.338.524,00 Fonte: 1.540-Transferências do FUNDEB - CO: 1070 Impostos e Transferências de Impostos
-
-2026 38.645.364,00 0,00 38.645.364,00 Fonte: 1.540-Transferências do FUNDEB - CO: 1070 Impostos e Transferências de Impostos
-
-2027 39.997.956,00 0,00 39.997.956,00 Total... 152.055.779,00 0,00 152.055.779,00 Ação: 4445-Remuneração do Pessoal Técnico Administrativo do Ensino Médio - 30% Cód/Função: 12-Educação Cód/Subfunção: 362-Ensino Médio Tipo: Atividade Unid. Executora: 17.601-FUNDEB Modo Implementação: Direta Produto: 0151-Profissional Remunerado Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 392 2025 653 2026 653 2027 653 Fonte: 1.540-Transferências do FUNDEB - CO: 1070 Impostos e Transferências de Impostos
-
-2024 19.411.106,00 0,00 19.411.106,00 Fonte: 1.540-Transferências do FUNDEB - CO: 1070 Impostos e Transferências de Impostos
-
-2025 20.090.496,00 0,00 20.090.496,00 Fonte: 1.540-Transferências do FUNDEB - CO: 1070 Impostos e Transferências de Impostos
-
-2026 20.793.660,00 0,00 20.793.660,00 Fonte: 1.540-Transferências do FUNDEB - CO: 1070 Impostos e Transferências de Impostos
-
-2027 21.521.436,00 0,00 21.521.436,00 Total... 81.816.698,00 0,00 81.816.698,00 Ação: 4448-Remuneração dos Profissionais do Magistério de Ensino Fundamental - 70% Cód/Função: 12-Educação Cód/Subfunção: 361-Ensino Fundamental Tipo: Atividade Unid. Executora: 17.601-FUNDEB Modo Implementação: Direta Produto: 0151-Profissional Remunerado Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 3041 2025 4379 2026 4379 2027 4379
+Produto: 0151-Profissional Remunerado Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 818 2025 1234 2026 1234 2027 1234 Fonte: 1.540-Transferências do FUNDEB - CO: 1070 Impostos e Transferências de Impostos Despesa Corrente Despesa de Capital Total 2024 36.073.935,00 0,00 36.073.935,00 Fonte: 1.540-Transferências do FUNDEB - CO: 1070 Impostos e Transferências de Impostos Despesa Corrente Despesa de Capital Total 2025 37.338.524,00 0,00 37.338.524,00 Fonte: 1.540-Transferências do FUNDEB - CO: 1070 Impostos e Transferências de Impostos Despesa Corrente Despesa de Capital Total 2026 38.645.364,00 0,00 38.645.364,00 Fonte: 1.540-Transferências do FUNDEB - CO: 1070 Impostos e Transferências de Impostos Despesa Corrente Despesa de Capital Total 2027 39.997.956,00 0,00 39.997.956,00 Total... 152.055.779,00 0,00 152.055.779,00 Ação: 4445-Remuneração do Pessoal Técnico Administrativo do Ensino Médio - 30% Cód/Função: 12-Educação Cód/Subfunção: 362-Ensino Médio Tipo: Atividade Unid. Executora: 17.601-FUNDEB Modo Implementação: Direta Produto: 0151-Profissional Remunerado Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 392 2025 653 2026 653 2027 653 Fonte: 1.540-Transferências do FUNDEB - CO: 1070 Impostos e Transferências de Impostos Despesa Corrente Despesa de Capital Total 2024 19.411.106,00 0,00 19.411.106,00 Fonte: 1.540-Transferências do FUNDEB - CO: 1070 Impostos e Transferências de Impostos Despesa Corrente Despesa de Capital Total 2025 20.090.496,00 0,00 20.090.496,00 Fonte: 1.540-Transferências do FUNDEB - CO: 1070 Impostos e Transferências de Impostos Despesa Corrente Despesa de Capital Total 2026 20.793.660,00 0,00 20.793.660,00 Fonte: 1.540-Transferências do FUNDEB - CO: 1070 Impostos e Transferências de Impostos Despesa Corrente Despesa de Capital Total 2027 21.521.436,00 0,00 21.521.436,00 Total... 81.816.698,00 0,00 81.816.698,00 Ação: 4448-Remuneração dos Profissionais do Magistério de Ensino Fundamental - 70% Cód/Função: 12-Educação Cód/Subfunção: 361-Ensino Fundamental Tipo: Atividade Unid. Executora: 17.601-FUNDEB Modo Implementação: Direta Produto: 0151-Profissional Remunerado Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 3041 2025 4379 2026 4379 2027 4379
 
 SEPLAN / CGPLAN 77
 
-Fonte: 1.540-Transferências do FUNDEB - CO: 1070 Impostos e Transferências de Impostos
-
-2024 281.636.704,00 0,00 281.636.704,00 Fonte: 1.540-Transferências do FUNDEB - CO: 1070 Impostos e Transferências de Impostos
-
-2025 291.493.992,00 0,00 291.493.992,00 Fonte: 1.540-Transferências do FUNDEB - CO: 1070 Impostos e Transferências de Impostos
-
-2026 301.696.272,00 0,00 301.696.272,00 Fonte: 1.540-Transferências do FUNDEB - CO: 1070 Impostos e Transferências de Impostos
-
-2027 312.255.636,00 0,00 312.255.636,00 Total... 1.187.082.604,00 0,00 1.187.082.604,00 Ação: 4460-Remuneração dos Profissionais do Magistério do Ensino Fundamental Indigena FUNDEB - 70% Cód/Função: 12-Educação Cód/Subfunção: 361-Ensino Fundamental Tipo: Atividade Unid. Executora: 17.101-SEED Modo Implementação: Direta Produto: 0151-Profissional Remunerado Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 100 2025 100 2026 100 2027 100 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos
-
-2024 144.000,00 0,00 144.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos
-
-2025 242.057,00 0,00 242.057,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos
-
-2026 250.531,00 0,00 250.531,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos
-
-2027 259.297,00 0,00 259.297,00 Total... 895.885,00 0,00 895.885,00 Ação: 4461-Remuneração do Pessoal Técnico Administrativo do Ensino Fundamental Indígena FUNDEB - 30%. Cód/Função: 12-Educação Cód/Subfunção: 361-Ensino Fundamental Tipo: Atividade Unid. Executora: 17.101-SEED Modo Implementação: Direta Produto: 0151-Profissional Remunerado Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 25 2025 25 2026 25 2027 25 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos
-
-2024 54.000,00 0,00 54.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos
-
-2025 55.890,00 0,00 55.890,00
+Fonte: 1.540-Transferências do FUNDEB - CO: 1070 Impostos e Transferências de Impostos Despesa Corrente Despesa de Capital Total 2024 281.636.704,00 0,00 281.636.704,00 Fonte: 1.540-Transferências do FUNDEB - CO: 1070 Impostos e Transferências de Impostos Despesa Corrente Despesa de Capital Total 2025 291.493.992,00 0,00 291.493.992,00 Fonte: 1.540-Transferências do FUNDEB - CO: 1070 Impostos e Transferências de Impostos Despesa Corrente Despesa de Capital Total 2026 301.696.272,00 0,00 301.696.272,00 Fonte: 1.540-Transferências do FUNDEB - CO: 1070 Impostos e Transferências de Impostos Despesa Corrente Despesa de Capital Total 2027 312.255.636,00 0,00 312.255.636,00 Total... 1.187.082.604,00 0,00 1.187.082.604,00 Ação: 4460-Remuneração dos Profissionais do Magistério do Ensino Fundamental Indigena FUNDEB - 70% Cód/Função: 12-Educação Cód/Subfunção: 361-Ensino Fundamental Tipo: Atividade Unid. Executora: 17.101-SEED Modo Implementação: Direta Produto: 0151-Profissional Remunerado Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 100 2025 100 2026 100 2027 100 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos Despesa Corrente Despesa de Capital Total 2024 144.000,00 0,00 144.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos Despesa Corrente Despesa de Capital Total 2025 242.057,00 0,00 242.057,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos Despesa Corrente Despesa de Capital Total 2026 250.531,00 0,00 250.531,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos Despesa Corrente Despesa de Capital Total 2027 259.297,00 0,00 259.297,00 Total... 895.885,00 0,00 895.885,00 Ação: 4461-Remuneração do Pessoal Técnico Administrativo do Ensino Fundamental Indígena FUNDEB - 30%. Cód/Função: 12-Educação Cód/Subfunção: 361-Ensino Fundamental Tipo: Atividade Unid. Executora: 17.101-SEED Modo Implementação: Direta Produto: 0151-Profissional Remunerado Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 25 2025 25 2026 25 2027 25 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos Despesa Corrente Despesa de Capital Total 2024 54.000,00 0,00 54.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos Despesa Corrente Despesa de Capital Total 2025 55.890,00 0,00 55.890,00
 
 SEPLAN / CGPLAN 78
 
-Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos
-
-2026 57.846,00 0,00 57.846,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos
-
-2027 59.871,00 0,00 59.871,00 Total... 227.607,00 0,00 227.607,00 Ação: 4462-Remuneração dos Profissionais do Magistério do Ensino Fundamental FUNDEB - 70% Cód/Função: 12-Educação Cód/Subfunção: 361-Ensino Fundamental Tipo: Atividade Unid. Executora: 17.101-SEED Modo Implementação: Direta Produto: 0151-Profissional Remunerado Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 600 2025 600 2026 600 2027 600 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos
-
-2024 168.000,00 0,00 168.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos
-
-2025 173.880,00 0,00 173.880,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos
-
-2026 179.966,00 0,00 179.966,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos
-
-2027 186.266,00 0,00 186.266,00 Total... 708.112,00 0,00 708.112,00 Ação: 4463-Remuneração do Pessoal Técnico Administrativo do Ensino Fundamental FUNDEB - 30%. Cód/Função: 12-Educação Cód/Subfunção: 361-Ensino Fundamental Tipo: Atividade Unid. Executora: 17.101-SEED Modo Implementação: Direta Produto: 0151-Profissional Remunerado Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 100 2025 100 2026 100 2027 100 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos
-
-2024 74.400,00 0,00 74.400,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos
-
-2025 77.004,00 0,00 77.004,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos
-
-2026 79.699,00 0,00 79.699,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos
-
-2027 82.489,00 0,00 82.489,00
+Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos Despesa Corrente Despesa de Capital Total 2026 57.846,00 0,00 57.846,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos Despesa Corrente Despesa de Capital Total 2027 59.871,00 0,00 59.871,00 Total... 227.607,00 0,00 227.607,00 Ação: 4462-Remuneração dos Profissionais do Magistério do Ensino Fundamental FUNDEB - 70% Cód/Função: 12-Educação Cód/Subfunção: 361-Ensino Fundamental Tipo: Atividade Unid. Executora: 17.101-SEED Modo Implementação: Direta Produto: 0151-Profissional Remunerado Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 600 2025 600 2026 600 2027 600 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos Despesa Corrente Despesa de Capital Total 2024 168.000,00 0,00 168.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos Despesa Corrente Despesa de Capital Total 2025 173.880,00 0,00 173.880,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos Despesa Corrente Despesa de Capital Total 2026 179.966,00 0,00 179.966,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos Despesa Corrente Despesa de Capital Total 2027 186.266,00 0,00 186.266,00 Total... 708.112,00 0,00 708.112,00 Ação: 4463-Remuneração do Pessoal Técnico Administrativo do Ensino Fundamental FUNDEB - 30%. Cód/Função: 12-Educação Cód/Subfunção: 361-Ensino Fundamental Tipo: Atividade Unid. Executora: 17.101-SEED Modo Implementação: Direta Produto: 0151-Profissional Remunerado Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 100 2025 100 2026 100 2027 100 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos Despesa Corrente Despesa de Capital Total 2024 74.400,00 0,00 74.400,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos Despesa Corrente Despesa de Capital Total 2025 77.004,00 0,00 77.004,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos Despesa Corrente Despesa de Capital Total 2026 79.699,00 0,00 79.699,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos Despesa Corrente Despesa de Capital Total 2027 82.489,00 0,00 82.489,00
 
 SEPLAN / CGPLAN 79
 
-Total... 313.592,00 0,00 313.592,00 Ação: 4464-Remuneração dos Profissionais do Magistério do Ensino Médio Indigena FUNDEB - 70% Cód/Função: 12-Educação Cód/Subfunção: 362-Ensino Médio Tipo: Atividade Unid. Executora: 17.101-SEED Modo Implementação: Direta Produto: 0151-Profissional Remunerado Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 50 2025 50 2026 50 2027 50 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos
+Total... 313.592,00 0,00 313.592,00 Ação: 4464-Remuneração dos Profissionais do Magistério do Ensino Médio Indigena FUNDEB - 70% Cód/Função: 12-Educação Cód/Subfunção: 362-Ensino Médio Tipo: Atividade Unid. Executora: 17.101-SEED Modo Implementação: Direta Produto: 0151-Profissional Remunerado Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 50 2025 50 2026 50 2027 50 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos Despesa Corrente Despesa de Capital Total 2024 21.600,00 0,00 21.600,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos Despesa Corrente Despesa de Capital Total 2025 22.356,00 0,00 22.356,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos Despesa Corrente Despesa de Capital Total 2026 23.138,00 0,00 23.138,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos Despesa Corrente Despesa de Capital Total 2027 23.948,00 0,00 23.948,00 Total... 91.042,00 0,00 91.042,00 Ação: 4465-Remuneração dos Profissionais do Magistério do Ensino Médio FUNDEB - 70% Cód/Função: 12-Educação Cód/Subfunção: 362-Ensino Médio Tipo: Atividade Unid. Executora: 17.101-SEED Modo Implementação: Direta Produto: 0151-Profissional Remunerado Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 200 2025 200 2026 200 2027 200 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos Despesa Corrente Despesa de Capital Total 2024 33.600,00 0,00 33.600,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos Despesa Corrente Despesa de Capital Total 2025 34.776,00 0,00 34.776,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos Despesa Corrente Despesa de Capital Total 2026 35.993,00 0,00 35.993,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos Despesa Corrente Despesa de Capital Total 2027 37.253,00 0,00 37.253,00 Total... 141.622,00 0,00 141.622,00 Ação: 4466-Remuneração do Pessoal Técnico Administrativo do Ensino Médio Indigena FUNDEB - 30% Cód/Função: 12-Educação Cód/Subfunção: 362-Ensino Médio Tipo: Atividade Unid. Executora: 17.101-SEED Modo Implementação: Direta Produto: 0151-Profissional Remunerado Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 10 SEPLAN / CGPLAN 80
 
-2024 21.600,00 0,00 21.600,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos
-
-2025 22.356,00 0,00 22.356,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos
-
-2026 23.138,00 0,00 23.138,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos
-
-2027 23.948,00 0,00 23.948,00 Total... 91.042,00 0,00 91.042,00 Ação: 4465-Remuneração dos Profissionais do Magistério do Ensino Médio FUNDEB - 70% Cód/Função: 12-Educação Cód/Subfunção: 362-Ensino Médio Tipo: Atividade Unid. Executora: 17.101-SEED Modo Implementação: Direta Produto: 0151-Profissional Remunerado Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 200 2025 200 2026 200 2027 200 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos
-
-2024 33.600,00 0,00 33.600,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos
-
-2025 34.776,00 0,00 34.776,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos
-
-2026 35.993,00 0,00 35.993,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos
-
-2027 37.253,00 0,00 37.253,00 Total... 141.622,00 0,00 141.622,00 Ação: 4466-Remuneração do Pessoal Técnico Administrativo do Ensino Médio Indigena FUNDEB - 30% Cód/Função: 12-Educação Cód/Subfunção: 362-Ensino Médio Tipo: Atividade Unid. Executora: 17.101-SEED Modo Implementação: Direta Produto: 0151-Profissional Remunerado Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 10 SEPLAN / CGPLAN 80
-
-2025 10 2026 10 2027 10 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos
-
-2024 21.600,00 0,00 21.600,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos
-
-2025 22.356,00 0,00 22.356,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos
-
-2026 23.138,00 0,00 23.138,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos
-
-2027 23.948,00 0,00 23.948,00 Total... 91.042,00 0,00 91.042,00 Ação: 4467-Remuneração do Pessoal Técnico Administrativo do Ensino Médio FUNDEB - 30% Cód/Função: 12-Educação Cód/Subfunção: 362-Ensino Médio Tipo: Atividade Unid. Executora: 17.101-SEED Modo Implementação: Direta Produto: 0151-Profissional Remunerado Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 50 2025 50 2026 50 2027 50 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos
-
-2024 45.000,00 0,00 45.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos
-
-2025 46.575,00 0,00 46.575,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos
-
-2026 48.205,00 0,00 48.205,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos
-
-2027 49.892,00 0,00 49.892,00 Total... 189.672,00 0,00 189.672,00 Ação: 4468-Remuneração dos Profissionais do Magistério do Ensino Fundamental Indigena FUNDEB - 70% Cód/Função: 12-Educação Cód/Subfunção: 361-Ensino Fundamental Tipo: Atividade Unid. Executora: 17.601-FUNDEB Modo Implementação: Direta Produto: 0151-Profissional Remunerado Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 1088 2025 3077 2026 3077 2027 3077 Fonte: 1.540-Transferências do FUNDEB - CO: 1070 Impostos e Transferências de Impostos
-
-2024 62.614.000,00 0,00 62.614.000,00
+2025 10 2026 10 2027 10 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos Despesa Corrente Despesa de Capital Total 2024 21.600,00 0,00 21.600,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos Despesa Corrente Despesa de Capital Total 2025 22.356,00 0,00 22.356,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos Despesa Corrente Despesa de Capital Total 2026 23.138,00 0,00 23.138,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos Despesa Corrente Despesa de Capital Total 2027 23.948,00 0,00 23.948,00 Total... 91.042,00 0,00 91.042,00 Ação: 4467-Remuneração do Pessoal Técnico Administrativo do Ensino Médio FUNDEB - 30% Cód/Função: 12-Educação Cód/Subfunção: 362-Ensino Médio Tipo: Atividade Unid. Executora: 17.101-SEED Modo Implementação: Direta Produto: 0151-Profissional Remunerado Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 50 2025 50 2026 50 2027 50 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos Despesa Corrente Despesa de Capital Total 2024 45.000,00 0,00 45.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos Despesa Corrente Despesa de Capital Total 2025 46.575,00 0,00 46.575,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos Despesa Corrente Despesa de Capital Total 2026 48.205,00 0,00 48.205,00 Fonte: 1.500-Recursos não Vinculados de CO: 1001 Impostos Despesa Corrente Despesa de Capital Total 2027 49.892,00 0,00 49.892,00 Total... 189.672,00 0,00 189.672,00 Ação: 4468-Remuneração dos Profissionais do Magistério do Ensino Fundamental Indigena FUNDEB - 70% Cód/Função: 12-Educação Cód/Subfunção: 361-Ensino Fundamental Tipo: Atividade Unid. Executora: 17.601-FUNDEB Modo Implementação: Direta Produto: 0151-Profissional Remunerado Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 1088 2025 3077 2026 3077 2027 3077 Fonte: 1.540-Transferências do FUNDEB - CO: 1070 Impostos e Transferências de Impostos Despesa Corrente Despesa de Capital Total 2024 62.614.000,00 0,00 62.614.000,00
 
 SEPLAN / CGPLAN 81
 
-Fonte: 1.540-Transferências do FUNDEB - CO: 1070 Impostos e Transferências de Impostos
-
-2025 64.805.484,00 0,00 64.805.484,00 Fonte: 1.540-Transferências do FUNDEB - CO: 1070 Impostos e Transferências de Impostos
-
-2026 67.073.676,00 0,00 67.073.676,00 Fonte: 1.540-Transferências do FUNDEB - CO: 1070 Impostos e Transferências de Impostos
-
-2027 69.421.248,00 0,00 69.421.248,00 Total... 263.914.408,00 0,00 263.914.408,00 Ação: 4469-Remuneração dos Profissionais do Magistério do Ensino Médio Indigena FUNDEB - 70% Cód/Função: 12-Educação Cód/Subfunção: 362-Ensino Médio Tipo: Atividade Unid. Executora: 17.601-FUNDEB Modo Implementação: Direta Produto: 0151-Profissional Remunerado Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 649 2025 367 2026 367 2027 367 Fonte: 1.540-Transferências do FUNDEB - CO: 1070 Impostos e Transferências de Impostos
-
-2024 47.855.883,00 0,00 47.855.883,00 Fonte: 1.540-Transferências do FUNDEB - CO: 1070 Impostos e Transferências de Impostos
-
-2025 49.530.840,00 0,00 49.530.840,00 Fonte: 1.540-Transferências do FUNDEB - CO: 1070 Impostos e Transferências de Impostos
-
-2026 51.264.420,00 0,00 51.264.420,00 Fonte: 1.540-Transferências do FUNDEB - CO: 1070 Impostos e Transferências de Impostos
-
-2027 53.058.672,00 0,00 53.058.672,00 Total... 201.709.815,00 0,00 201.709.815,00 Ação: 4470-Remuneração do Pessoal Técnico Administrativo do Ensino Fundamental Indigena - FUNDEB 30% Cód/Função: 12-Educação Cód/Subfunção: 361-Ensino Fundamental Tipo: Atividade Unid. Executora: 17.601-FUNDEB Modo Implementação: Direta Produto: 0151-Profissional Remunerado Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 126 2025 110 2026 110 2027 110 Fonte: 1.540-Transferências do FUNDEB - CO: 1070 Impostos e Transferências de Impostos
-
-2024 2.995.377,00 0,00 2.995.377,00 Fonte: 1.540-Transferências do FUNDEB - CO: 1070 Impostos e Transferências de Impostos
-
-2025 3.100.212,00 0,00 3.100.212,00 Fonte: 1.540-Transferências do FUNDEB - CO: 1070 Impostos e Transferências de Impostos
-
-2026 3.208.716,00 0,00 3.208.716,00
+Fonte: 1.540-Transferências do FUNDEB - CO: 1070 Impostos e Transferências de Impostos Despesa Corrente Despesa de Capital Total 2025 64.805.484,00 0,00 64.805.484,00 Fonte: 1.540-Transferências do FUNDEB - CO: 1070 Impostos e Transferências de Impostos Despesa Corrente Despesa de Capital Total 2026 67.073.676,00 0,00 67.073.676,00 Fonte: 1.540-Transferências do FUNDEB - CO: 1070 Impostos e Transferências de Impostos Despesa Corrente Despesa de Capital Total 2027 69.421.248,00 0,00 69.421.248,00 Total... 263.914.408,00 0,00 263.914.408,00 Ação: 4469-Remuneração dos Profissionais do Magistério do Ensino Médio Indigena FUNDEB - 70% Cód/Função: 12-Educação Cód/Subfunção: 362-Ensino Médio Tipo: Atividade Unid. Executora: 17.601-FUNDEB Modo Implementação: Direta Produto: 0151-Profissional Remunerado Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 649 2025 367 2026 367 2027 367 Fonte: 1.540-Transferências do FUNDEB - CO: 1070 Impostos e Transferências de Impostos Despesa Corrente Despesa de Capital Total 2024 47.855.883,00 0,00 47.855.883,00 Fonte: 1.540-Transferências do FUNDEB - CO: 1070 Impostos e Transferências de Impostos Despesa Corrente Despesa de Capital Total 2025 49.530.840,00 0,00 49.530.840,00 Fonte: 1.540-Transferências do FUNDEB - CO: 1070 Impostos e Transferências de Impostos Despesa Corrente Despesa de Capital Total 2026 51.264.420,00 0,00 51.264.420,00 Fonte: 1.540-Transferências do FUNDEB - CO: 1070 Impostos e Transferências de Impostos Despesa Corrente Despesa de Capital Total 2027 53.058.672,00 0,00 53.058.672,00 Total... 201.709.815,00 0,00 201.709.815,00 Ação: 4470-Remuneração do Pessoal Técnico Administrativo do Ensino Fundamental Indigena - FUNDEB 30% Cód/Função: 12-Educação Cód/Subfunção: 361-Ensino Fundamental Tipo: Atividade Unid. Executora: 17.601-FUNDEB Modo Implementação: Direta Produto: 0151-Profissional Remunerado Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 126 2025 110 2026 110 2027 110 Fonte: 1.540-Transferências do FUNDEB - CO: 1070 Impostos e Transferências de Impostos Despesa Corrente Despesa de Capital Total 2024 2.995.377,00 0,00 2.995.377,00 Fonte: 1.540-Transferências do FUNDEB - CO: 1070 Impostos e Transferências de Impostos Despesa Corrente Despesa de Capital Total 2025 3.100.212,00 0,00 3.100.212,00 Fonte: 1.540-Transferências do FUNDEB - CO: 1070 Impostos e Transferências de Impostos Despesa Corrente Despesa de Capital Total 2026 3.208.716,00 0,00 3.208.716,00
 
 SEPLAN / CGPLAN 82
 
-Fonte: 1.540-Transferências do FUNDEB - CO: 1070 Impostos e Transferências de Impostos
-
-2027 3.321.024,00 0,00 3.321.024,00 Total... 12.625.329,00 0,00 12.625.329,00 Ação: 4471-Remuneração do Pessoal Técnico Administrativo do Ensino Médio Indigena -FUNDEB 30% Cód/Função: 12-Educação Cód/Subfunção: 362-Ensino Médio Tipo: Atividade Unid. Executora: 17.601-FUNDEB Modo Implementação: Direta Produto: 0151-Profissional Remunerado Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 200 2025 15 2026 15 2027 15 Fonte: 1.540-Transferências do FUNDEB - CO: 1070 Impostos e Transferências de Impostos
-
-2024 4.136.417,00 0,00 4.136.417,00 Fonte: 1.540-Transferências do FUNDEB - CO: 1070 Impostos e Transferências de Impostos
-
-2025 4.598.347,00 0,00 4.598.347,00 Fonte: 1.540-Transferências do FUNDEB - CO: 1070 Impostos e Transferências de Impostos
-
-2026 4.759.315,00 0,00 4.759.315,00 Fonte: 1.540-Transferências do FUNDEB - CO: 1070 Impostos e Transferências de Impostos
-
-2027 4.925.896,00 0,00 4.925.896,00 Total... 18.419.975,00 0,00 18.419.975,00
+Fonte: 1.540-Transferências do FUNDEB - CO: 1070 Impostos e Transferências de Impostos Despesa Corrente Despesa de Capital Total 2027 3.321.024,00 0,00 3.321.024,00 Total... 12.625.329,00 0,00 12.625.329,00 Ação: 4471-Remuneração do Pessoal Técnico Administrativo do Ensino Médio Indigena -FUNDEB 30% Cód/Função: 12-Educação Cód/Subfunção: 362-Ensino Médio Tipo: Atividade Unid. Executora: 17.601-FUNDEB Modo Implementação: Direta Produto: 0151-Profissional Remunerado Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 200 2025 15 2026 15 2027 15 Fonte: 1.540-Transferências do FUNDEB - CO: 1070 Impostos e Transferências de Impostos Despesa Corrente Despesa de Capital Total 2024 4.136.417,00 0,00 4.136.417,00 Fonte: 1.540-Transferências do FUNDEB - CO: 1070 Impostos e Transferências de Impostos Despesa Corrente Despesa de Capital Total 2025 4.598.347,00 0,00 4.598.347,00 Fonte: 1.540-Transferências do FUNDEB - CO: 1070 Impostos e Transferências de Impostos Despesa Corrente Despesa de Capital Total 2026 4.759.315,00 0,00 4.759.315,00 Fonte: 1.540-Transferências do FUNDEB - CO: 1070 Impostos e Transferências de Impostos Despesa Corrente Despesa de Capital Total 2027 4.925.896,00 0,00 4.925.896,00 Total... 18.419.975,00 0,00 18.419.975,00
 
 SEPLAN / CGPLAN 83
 
 Cód/Unid. Resp.: 18.101-Secretaria de Estado da Agricultura, Desenvolvimento e Inovação - SEADI Programa.: 034-Abastecimento Agroalimentar Eixo: 02-Desenvolvimento Sustentável Objetivo: Contribuir para a sustentabilidade da atividade agropecuária, mediante a implementação de políticas públicas e de mecanismos de suporte à produção e à comercialização, bem como incentivar os agricultores familiares à promoção da segurança alimentar. Público Alvo: Agricultores Natureza: Multisetorial Tipo: Finalístico Indicador: 037-Taxa de Produtos Comercializados no Ano Unidade de Medida: Percentual Apurado em: 31/12/2022 Fonte: SEADI/CAFI/CDAG Índice mais Recente: 73,55 2024: 5,00 2025: 5,00 2026: 5,00 2027: 5,00 Periodicidade: Anual Base Geográfica: Estadual Fórmula: (Toneladas de Produtos Comercializados no ano atual / Toneladas de Produtos Comercializados ano anterior -1)X100
 
-Ação: 2284-Suporte a Comercialização da Produção Agropecuária, Extrativista, Florestal e Agroindustrial Cód/Função: 20-Agricultura Cód/Subfunção: 605-Abastecimento Tipo: Atividade Unid. Executora: 18.101-SEADI Modo Implementação: Direta Produto: 0269-Produção Comercializada Unid. Medida: Tonelada Região: Estado Metas Físicas Quantidade 2024 28906 2025 30028 2026 31250 2027 32584 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
+Ação: 2284-Suporte a Comercialização da Produção Agropecuária, Extrativista, Florestal e Agroindustrial Cód/Função: 20-Agricultura Cód/Subfunção: 605-Abastecimento Tipo: Atividade Unid. Executora: 18.101-SEADI Modo Implementação: Direta Produto: 0269-Produção Comercializada Unid. Medida: Tonelada Região: Estado Metas Físicas Quantidade 2024 28906 2025 30028 2026 31250 2027 32584 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 304.200,00 0,00 304.200,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 304.200,00 0,00 304.200,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 304.200,00 0,00 304.200,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 304.200,00 0,00 304.200,00 Total... 1.216.800,00 0,00 1.216.800,00
 
-2024 304.200,00 0,00 304.200,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 304.200,00 0,00 304.200,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 304.200,00 0,00 304.200,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 304.200,00 0,00 304.200,00 Total... 1.216.800,00 0,00 1.216.800,00
-
-Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União
-
-2024 0,00 2.159.500,00 2.159.500,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União
-
-2025 0,00 2.159.500,00 2.159.500,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União
-
-2026 0,00 2.159.500,00 2.159.500,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União
-
-2027 0,00 2.159.500,00 2.159.500,00 Total... 0,00 8.638.000,00 8.638.000,00 Ação: 2415-Incentivo à Aquisição da Produção Agropecuária, Extrativista, Florestal e Agroindustrial Cód/Função: 20-Agricultura Cód/Subfunção: 605-Abastecimento Tipo: Atividade Unid. Executora: 18.101-SEADI Modo Implementação: Direta Produto: 0413-Produção Incentivada Unid. Medida: Tonelada
+Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União Despesa Corrente Despesa de Capital Total 2024 0,00 2.159.500,00 2.159.500,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União Despesa Corrente Despesa de Capital Total 2025 0,00 2.159.500,00 2.159.500,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União Despesa Corrente Despesa de Capital Total 2026 0,00 2.159.500,00 2.159.500,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União Despesa Corrente Despesa de Capital Total 2027 0,00 2.159.500,00 2.159.500,00 Total... 0,00 8.638.000,00 8.638.000,00 Ação: 2415-Incentivo à Aquisição da Produção Agropecuária, Extrativista, Florestal e Agroindustrial Cód/Função: 20-Agricultura Cód/Subfunção: 605-Abastecimento Tipo: Atividade Unid. Executora: 18.101-SEADI Modo Implementação: Direta Produto: 0413-Produção Incentivada Unid. Medida: Tonelada
 
 SEPLAN / CGPLAN 84
 
-Região: Estado Metas Físicas Quantidade 2024 957 2025 1053 2026 1158 2027 1274 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
+Região: Estado Metas Físicas Quantidade 2024 957 2025 1053 2026 1158 2027 1274 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 1.995.732,00 0,00 1.995.732,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 1.995.732,00 0,00 1.995.732,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 1.995.732,00 0,00 1.995.732,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 1.995.732,00 0,00 1.995.732,00 Total... 7.982.928,00 0,00 7.982.928,00 Ação: 2494-Suporte ao Processamento de Identificação da Produção Agropecuária, Extrativista, Florestal e Agroindustrial Cód/Função: 20-Agricultura Cód/Subfunção: 605-Abastecimento Tipo: Atividade Unid. Executora: 18.101-SEADI Modo Implementação: Direta Produto: 0143-Produção Comercializada Unid. Medida: Tonelada Região: Estado Metas Físicas Quantidade 2024 440 2025 484 2026 532 2027 585 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 109.600,00 50.000,00 159.600,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 109.600,00 50.000,00 159.600,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 109.600,00 50.000,00 159.600,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 109.600,00 50.000,00 159.600,00 Total... 438.400,00 200.000,00 638.400,00
 
-2024 1.995.732,00 0,00 1.995.732,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
+Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União Despesa Corrente Despesa de Capital Total 2024 0,00 1.700.000,00 1.700.000,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União Despesa Corrente Despesa de Capital Total 2025 0,00 1.700.000,00 1.700.000,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União Despesa Corrente Despesa de Capital Total 2026 0,00 1.700.000,00 1.700.000,00 SEPLAN / CGPLAN 85
 
-2025 1.995.732,00 0,00 1.995.732,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 1.995.732,00 0,00 1.995.732,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 1.995.732,00 0,00 1.995.732,00 Total... 7.982.928,00 0,00 7.982.928,00 Ação: 2494-Suporte ao Processamento de Identificação da Produção Agropecuária, Extrativista, Florestal e Agroindustrial Cód/Função: 20-Agricultura Cód/Subfunção: 605-Abastecimento Tipo: Atividade Unid. Executora: 18.101-SEADI Modo Implementação: Direta Produto: 0143-Produção Comercializada Unid. Medida: Tonelada Região: Estado Metas Físicas Quantidade 2024 440 2025 484 2026 532 2027 585 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 109.600,00 50.000,00 159.600,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 109.600,00 50.000,00 159.600,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 109.600,00 50.000,00 159.600,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 109.600,00 50.000,00 159.600,00 Total... 438.400,00 200.000,00 638.400,00
-
-Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União
-
-2024 0,00 1.700.000,00 1.700.000,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União
-
-2025 0,00 1.700.000,00 1.700.000,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União
-
-2026 0,00 1.700.000,00 1.700.000,00 SEPLAN / CGPLAN 85
-
-Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União
-
-2027 0,00 1.700.000,00 1.700.000,00 Total... 0,00 6.800.000,00 6.800.000,00 Ação: 2509-Organização da Produção e Abastecimento de Centrais de Distribuição de Produtos da Agricultura Familiar Cód/Função: 20-Agricultura Cód/Subfunção: 605-Abastecimento Tipo: Atividade Unid. Executora: 18.303-IATER-RR Modo Implementação: Direta Produto: 0269-Produção Comercializada Unid. Medida: Tonelada Região: Estado Metas Físicas Quantidade 2024 10 2025 10 2026 10 2027 10 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 1.877.400,00 1.200.000,00 3.077.400,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 1.877.400,00 1.200.000,00 3.077.400,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 1.877.400,00 1.200.000,00 3.077.400,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 1.877.400,00 1.200.000,00 3.077.400,00 Total... 7.509.600,00 4.800.000,00 12.309.600,00
+Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União Despesa Corrente Despesa de Capital Total 2027 0,00 1.700.000,00 1.700.000,00 Total... 0,00 6.800.000,00 6.800.000,00 Ação: 2509-Organização da Produção e Abastecimento de Centrais de Distribuição de Produtos da Agricultura Familiar Cód/Função: 20-Agricultura Cód/Subfunção: 605-Abastecimento Tipo: Atividade Unid. Executora: 18.303-IATER-RR Modo Implementação: Direta Produto: 0269-Produção Comercializada Unid. Medida: Tonelada Região: Estado Metas Físicas Quantidade 2024 10 2025 10 2026 10 2027 10 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 1.877.400,00 1.200.000,00 3.077.400,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 1.877.400,00 1.200.000,00 3.077.400,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 1.877.400,00 1.200.000,00 3.077.400,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 1.877.400,00 1.200.000,00 3.077.400,00 Total... 7.509.600,00 4.800.000,00 12.309.600,00
 
 SEPLAN / CGPLAN 86
 
 Programa.: 072-Desenvolvimento dos Setores Produtivos Eixo: 02-Desenvolvimento Sustentável Objetivo: Melhorar o desempenho dos setores produtivos. Público Alvo: Empreendedores e Empresários. Natureza: Multisetorial Tipo: Finalístico Indicador: 062-Taxa de crescimento do PIB no Estado de Roraima Unidade de Medida: Percentual Apurado em: 30/12/2016 Fonte: SEADI Índice mais Recente: 0,20 2024: 3,10 Periodicidade: Outros Base Geográfica: Estadual Fórmula: Crescimento Real no Ano / Crescimento no Ano Anterior X 100 Indicador: 084-Taxa de Organizações Atendidas ao Ano Unidade de Medida: Percentual Apurado em: 12/12/2022 Fonte: DOPCR/IATER Índice mais Recente: 20,00 2024: 25,00 2025: 27,00 2026: 32,00 2027: 35,00 Periodicidade: Anual Base Geográfica: Estadual Fórmula: Quantidade de Organizações Atendidas no ano anterior/Quantidade de Organizações Atendidas no ano correntes x 100 Indicador: 088-Taxa de Crescimento de Empresas Atendidas ao Ano Unidade de Medida: Percentual Apurado em: 01/12/2022 Fonte: SEADI Índice mais Recente: 1.500,00 2024: 20,00 2025: 20,00 2026: 20,00 2027: 20,00 Periodicidade: Anual Base Geográfica: Estadual Fórmula: (Atendimento Ano Atual/ Atendimento Ano Anterior -1) x 100
 
-Ação: 2270-Implementação do Programa de Regionalização do Turismo Cód/Função: 04-Administração Cód/Subfunção: 695-Turismo Tipo: Atividade Unid. Executora: 34.101-SECULT Modo Implementação: Direta Produto: 0097-Município Beneficiado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 15 2025 15 2026 15 2027 15 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
+Ação: 2270-Implementação do Programa de Regionalização do Turismo Cód/Função: 04-Administração Cód/Subfunção: 695-Turismo Tipo: Atividade Unid. Executora: 34.101-SECULT Modo Implementação: Direta Produto: 0097-Município Beneficiado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 15 2025 15 2026 15 2027 15 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 100.000,00 26.701,00 126.701,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 200.000,00 26.701,00 226.701,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 100.000,00 0,00 100.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 100.000,00 0,00 100.000,00 Total... 500.000,00 53.402,00 553.402,00 Ação: 2272-Promoção e Desenvolvimento Industrial e Agro-Industrial Cód/Função: 22-Indústria Cód/Subfunção: 661-Promoção Industrial Tipo: Atividade Unid. Executora: 18.101-SEADI Modo Implementação: Direta Produto: 0059-Empresa Beneficiada Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 80 2025 96 2026 115 2027 138 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total SEPLAN / CGPLAN 87
 
-2024 100.000,00 26.701,00 126.701,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 200.000,00 26.701,00 226.701,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 100.000,00 0,00 100.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 100.000,00 0,00 100.000,00 Total... 500.000,00 53.402,00 553.402,00 Ação: 2272-Promoção e Desenvolvimento Industrial e Agro-Industrial Cód/Função: 22-Indústria Cód/Subfunção: 661-Promoção Industrial Tipo: Atividade Unid. Executora: 18.101-SEADI Modo Implementação: Direta Produto: 0059-Empresa Beneficiada Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 80 2025 96 2026 115 2027 138 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-SEPLAN / CGPLAN 87
-
-2024 801.328,00 150.000,00 951.328,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 801.328,00 150.000,00 951.328,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 801.328,00 150.000,00 951.328,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 801.328,00 150.000,00 951.328,00 Total... 3.205.312,00 600.000,00 3.805.312,00 Ação: 2273-Promoção e Desenvolvimento dos Setores de Comércio e Serviços Cód/Função: 23-Comércio e Serviço Cód/Subfunção: 691-Promoção Comercial Tipo: Atividade Unid. Executora: 18.101-SEADI Modo Implementação: Direta Produto: 0057-Empreendedor Beneficiado Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 83 2025 100 2026 120 2027 144 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 227.915,00 0,00 227.915,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 227.915,00 0,00 227.915,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 227.915,00 0,00 227.915,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 227.915,00 0,00 227.915,00 Total... 911.660,00 0,00 911.660,00 Ação: 2300-Fomento ao Desenvolvimento Sustentável dos Setores Produtivos Cód/Função: 23-Comércio e Serviço Cód/Subfunção: 694-Serviços Financeiros Tipo: Atividade Unid. Executora: 18.502-DESENVOLVE/RR Modo Implementação: Direta Produto: 0058-Empreendimento Financiado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 550 2025 700 2026 1100 2027 1400 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 14.356.383,00 903.888,00 15.260.271,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 14.866.059,00 935.952,00 15.802.011,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
+2024 801.328,00 150.000,00 951.328,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 801.328,00 150.000,00 951.328,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 801.328,00 150.000,00 951.328,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 801.328,00 150.000,00 951.328,00 Total... 3.205.312,00 600.000,00 3.805.312,00 Ação: 2273-Promoção e Desenvolvimento dos Setores de Comércio e Serviços Cód/Função: 23-Comércio e Serviço Cód/Subfunção: 691-Promoção Comercial Tipo: Atividade Unid. Executora: 18.101-SEADI Modo Implementação: Direta Produto: 0057-Empreendedor Beneficiado Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 83 2025 100 2026 120 2027 144 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 227.915,00 0,00 227.915,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 227.915,00 0,00 227.915,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 227.915,00 0,00 227.915,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 227.915,00 0,00 227.915,00 Total... 911.660,00 0,00 911.660,00 Ação: 2300-Fomento ao Desenvolvimento Sustentável dos Setores Produtivos Cód/Função: 23-Comércio e Serviço Cód/Subfunção: 694-Serviços Financeiros Tipo: Atividade Unid. Executora: 18.502-DESENVOLVE/RR Modo Implementação: Direta Produto: 0058-Empreendimento Financiado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 550 2025 700 2026 1100 2027 1400 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 14.356.383,00 903.888,00 15.260.271,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 14.866.059,00 935.952,00 15.802.011,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total
 
 SEPLAN / CGPLAN 88
 
-2026 15.386.393,00 968.688,00 16.355.081,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
+2026 15.386.393,00 968.688,00 16.355.081,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 15.924.944,00 1.002.564,00 16.927.508,00 Total... 60.533.779,00 3.811.092,00 64.344.871,00
 
-2027 15.924.944,00 1.002.564,00 16.927.508,00 Total... 60.533.779,00 3.811.092,00 64.344.871,00
+Fonte: 1.501-Outros Recursos não Vinculados CO: 0150 Despesa Corrente Despesa de Capital Total 2024 0,00 600.000,00 600.000,00 Fonte: 1.501-Outros Recursos não Vinculados CO: 0150 Despesa Corrente Despesa de Capital Total 2025 0,00 621.300,00 621.300,00 Fonte: 1.501-Outros Recursos não Vinculados CO: 0150 Despesa Corrente Despesa de Capital Total 2026 0,00 643.046,00 643.046,00 Fonte: 1.501-Outros Recursos não Vinculados CO: 0150 Despesa Corrente Despesa de Capital Total 2027 0,00 665.552,00 665.552,00 Total... 0,00 2.529.898,00 2.529.898,00 Ação: 2356-Apoio Financeiro ao Setor Produtivo - FUNDER Cód/Função: 20-Agricultura Cód/Subfunção: 608-Promoção da Produção Agropecuária Tipo: Atividade Unid. Executora: 18.606-FUNDER Modo Implementação: Direta Produto: 0058-Empreendimento Financiado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 200 2025 250 2026 300 2027 350 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 132.520,00 0,00 132.520,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 137.224,00 0,00 137.224,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 142.027,00 0,00 142.027,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 146.998,00 0,00 146.998,00 Total... 558.769,00 0,00 558.769,00
 
-Fonte: 1.501-Outros Recursos não Vinculados CO: 0150
+Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000 Despesa Corrente Despesa de Capital Total 2024 0,00 500.000,00 500.000,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000 Despesa Corrente Despesa de Capital Total 2025 0,00 517.750,00 517.750,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000 Despesa Corrente Despesa de Capital Total 2026 0,00 535.871,00 535.871,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000 Despesa Corrente Despesa de Capital Total 2027 0,00 554.627,00 554.627,00 Total... 0,00 2.108.248,00 2.108.248,00 SEPLAN / CGPLAN 89
 
-2024 0,00 600.000,00 600.000,00 Fonte: 1.501-Outros Recursos não Vinculados CO: 0150
+Ação: 2357-Apoio Financeiro ao Setor Produtivo - FUNAVAL Cód/Função: 22-Indústria Cód/Subfunção: 661-Promoção Industrial Tipo: Atividade Unid. Executora: 18.602-FUNAVAL Modo Implementação: Direta Produto: 0154-Projeto Avalizado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 125 2025 125 2026 125 2027 125 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 195.357,00 0,00 195.357,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 202.292,00 0,00 202.292,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 209.372,00 0,00 209.372,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 216.700,00 0,00 216.700,00 Total... 823.721,00 0,00 823.721,00 Ação: 2358-Apoio Financeiro ao Setor Produtivo - FDI Cód/Função: 22-Indústria Cód/Subfunção: 661-Promoção Industrial Tipo: Atividade Unid. Executora: 18.603-FDI Modo Implementação: Direta Produto: 0156-Projeto Apoiado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 16 2025 16 2026 16 2027 16 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 24.595,00 0,00 24.595,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 25.468,00 0,00 25.468,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 26.360,00 0,00 26.360,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 27.282,00 0,00 27.282,00 Total... 103.705,00 0,00 103.705,00
 
-2025 0,00 621.300,00 621.300,00 Fonte: 1.501-Outros Recursos não Vinculados CO: 0150
+Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000 Despesa Corrente Despesa de Capital Total 2024 0,00 197.795,00 197.795,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000 Despesa Corrente Despesa de Capital Total 2025 0,00 204.817,00 204.817,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000 SEPLAN / CGPLAN 90
 
-2026 0,00 643.046,00 643.046,00 Fonte: 1.501-Outros Recursos não Vinculados CO: 0150
+Despesa Corrente Despesa de Capital Total 2026 0,00 211.985,00 211.985,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000 Despesa Corrente Despesa de Capital Total 2027 0,00 219.405,00 219.405,00 Total... 0,00 834.002,00 834.002,00 Ação: 2393-Implementação do Programa de Desenvolvimento do Turismo em Roraima - PRODETUR/RR Cód/Função: 04-Administração Cód/Subfunção: 695-Turismo Tipo: Atividade Unid. Executora: 34.101-SECULT Modo Implementação: Direta Produto: 0097-Município Beneficiado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 15 2025 15 2026 15 2027 15 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 100.001,00 0,00 100.001,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 200.001,00 0,00 200.001,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 100.000,00 0,00 100.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 100.000,00 0,00 100.000,00 Total... 500.002,00 0,00 500.002,00 Ação: 2465-Apoio as Unidades de Produção, Industrialização e Mineração Cód/Função: 22-Indústria Cód/Subfunção: 661-Promoção Industrial Tipo: Atividade Unid. Executora: 18.501-CODESAIMA Modo Implementação: Direta Produto: 0356-Empresa Apoiada Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 10 2025 10 2026 10 2027 10 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 0,00 100.000,00 100.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 0,00 150.000,00 150.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 0,00 120.000,00 120.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 0,00 120.000,00 120.000,00 Total... 0,00 490.000,00 490.000,00 Ação: 2510-Desenvolvimento da Agroindústria Familiar Cód/Função: 20-Agricultura Cód/Subfunção: 661-Promoção Industrial SEPLAN / CGPLAN 91
 
-2027 0,00 665.552,00 665.552,00 Total... 0,00 2.529.898,00 2.529.898,00 Ação: 2356-Apoio Financeiro ao Setor Produtivo - FUNDER Cód/Função: 20-Agricultura Cód/Subfunção: 608-Promoção da Produção Agropecuária Tipo: Atividade Unid. Executora: 18.606-FUNDER Modo Implementação: Direta Produto: 0058-Empreendimento Financiado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 200 2025 250 2026 300 2027 350 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 132.520,00 0,00 132.520,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 137.224,00 0,00 137.224,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 142.027,00 0,00 142.027,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 146.998,00 0,00 146.998,00 Total... 558.769,00 0,00 558.769,00
-
-Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000
-
-2024 0,00 500.000,00 500.000,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000
-
-2025 0,00 517.750,00 517.750,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000
-
-2026 0,00 535.871,00 535.871,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000
-
-2027 0,00 554.627,00 554.627,00 Total... 0,00 2.108.248,00 2.108.248,00 SEPLAN / CGPLAN 89
-
-Ação: 2357-Apoio Financeiro ao Setor Produtivo - FUNAVAL Cód/Função: 22-Indústria Cód/Subfunção: 661-Promoção Industrial Tipo: Atividade Unid. Executora: 18.602-FUNAVAL Modo Implementação: Direta Produto: 0154-Projeto Avalizado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 125 2025 125 2026 125 2027 125 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 195.357,00 0,00 195.357,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 202.292,00 0,00 202.292,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 209.372,00 0,00 209.372,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 216.700,00 0,00 216.700,00 Total... 823.721,00 0,00 823.721,00 Ação: 2358-Apoio Financeiro ao Setor Produtivo - FDI Cód/Função: 22-Indústria Cód/Subfunção: 661-Promoção Industrial Tipo: Atividade Unid. Executora: 18.603-FDI Modo Implementação: Direta Produto: 0156-Projeto Apoiado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 16 2025 16 2026 16 2027 16 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 24.595,00 0,00 24.595,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 25.468,00 0,00 25.468,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 26.360,00 0,00 26.360,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 27.282,00 0,00 27.282,00 Total... 103.705,00 0,00 103.705,00
-
-Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000
-
-2024 0,00 197.795,00 197.795,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000
-
-2025 0,00 204.817,00 204.817,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000 SEPLAN / CGPLAN 90
-
-2026 0,00 211.985,00 211.985,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000
-
-2027 0,00 219.405,00 219.405,00 Total... 0,00 834.002,00 834.002,00 Ação: 2393-Implementação do Programa de Desenvolvimento do Turismo em Roraima - PRODETUR/RR Cód/Função: 04-Administração Cód/Subfunção: 695-Turismo Tipo: Atividade Unid. Executora: 34.101-SECULT Modo Implementação: Direta Produto: 0097-Município Beneficiado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 15 2025 15 2026 15 2027 15 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 100.001,00 0,00 100.001,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 200.001,00 0,00 200.001,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 100.000,00 0,00 100.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 100.000,00 0,00 100.000,00 Total... 500.002,00 0,00 500.002,00 Ação: 2465-Apoio as Unidades de Produção, Industrialização e Mineração Cód/Função: 22-Indústria Cód/Subfunção: 661-Promoção Industrial Tipo: Atividade Unid. Executora: 18.501-CODESAIMA Modo Implementação: Direta Produto: 0356-Empresa Apoiada Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 10 2025 10 2026 10 2027 10 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 0,00 100.000,00 100.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 0,00 150.000,00 150.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 0,00 120.000,00 120.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 0,00 120.000,00 120.000,00 Total... 0,00 490.000,00 490.000,00 Ação: 2510-Desenvolvimento da Agroindústria Familiar Cód/Função: 20-Agricultura Cód/Subfunção: 661-Promoção Industrial SEPLAN / CGPLAN 91
-
-Tipo: Atividade Unid. Executora: 18.303-IATER-RR Modo Implementação: Direta Produto: 0387-Agroindústria Atendida Unid. Medida: Unidade Região: Boa Vista Metas Físicas Quantidade 2024 4 2025 4 2026 4 2027 4 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 311.800,00 476.600,00 788.400,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 341.800,00 446.600,00 788.400,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 341.800,00 446.600,00 788.400,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 341.800,00 446.600,00 788.400,00 Total... 1.337.200,00 1.816.400,00 3.153.600,00 Ação: 2511-Fortalecimento do Associativismo, Cooperativismo e Empreendimentos Rurais Cód/Função: 22-Indústria Cód/Subfunção: 692-Comercialização Tipo: Atividade Unid. Executora: 18.303-IATER-RR Modo Implementação: Direta Produto: 0388-Entidades Atendidas Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 20 2025 20 2026 20 2027 20 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 373.800,00 300.000,00 673.800,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 373.800,00 300.000,00 673.800,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 373.800,00 300.000,00 673.800,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 373.800,00 300.000,00 673.800,00 Total... 1.495.200,00 1.200.000,00 2.695.200,00 Ação: 2514-Fomentar a Criação de Startups e Negócios Inovadores, a Transformação Digital, e o Empreendedorismo Inovador Cód/Função: 19-Ciência e Tecnologia Cód/Subfunção: 572-Desenvolvimento Tecnológico e Engenharia Tipo: Atividade Unid. Executora: 18.101-SEADI Modo Implementação: Direta Produto: 0159-Projeto Implementado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 10 2025 12 2026 14
+Tipo: Atividade Unid. Executora: 18.303-IATER-RR Modo Implementação: Direta Produto: 0387-Agroindústria Atendida Unid. Medida: Unidade Região: Boa Vista Metas Físicas Quantidade 2024 4 2025 4 2026 4 2027 4 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 311.800,00 476.600,00 788.400,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 341.800,00 446.600,00 788.400,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 341.800,00 446.600,00 788.400,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 341.800,00 446.600,00 788.400,00 Total... 1.337.200,00 1.816.400,00 3.153.600,00 Ação: 2511-Fortalecimento do Associativismo, Cooperativismo e Empreendimentos Rurais Cód/Função: 22-Indústria Cód/Subfunção: 692-Comercialização Tipo: Atividade Unid. Executora: 18.303-IATER-RR Modo Implementação: Direta Produto: 0388-Entidades Atendidas Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 20 2025 20 2026 20 2027 20 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 373.800,00 300.000,00 673.800,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 373.800,00 300.000,00 673.800,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 373.800,00 300.000,00 673.800,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 373.800,00 300.000,00 673.800,00 Total... 1.495.200,00 1.200.000,00 2.695.200,00 Ação: 2514-Fomentar a Criação de Startups e Negócios Inovadores, a Transformação Digital, e o Empreendedorismo Inovador Cód/Função: 19-Ciência e Tecnologia Cód/Subfunção: 572-Desenvolvimento Tecnológico e Engenharia Tipo: Atividade Unid. Executora: 18.101-SEADI Modo Implementação: Direta Produto: 0159-Projeto Implementado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 10 2025 12 2026 14
 
 SEPLAN / CGPLAN 92
 
-2027 17 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 1.000.000,00 0,00 1.000.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 1.000.000,00 0,00 1.000.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 1.000.000,00 0,00 1.000.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 1.000.000,00 0,00 1.000.000,00 Total... 4.000.000,00 0,00 4.000.000,00 Ação: 2522-Estímulo à Geração de Negócios e à Competitividade dos Setores Produtivos Cód/Função: 23-Comércio e Serviço Cód/Subfunção: 691-Promoção Comercial Tipo: Atividade Unid. Executora: 18.101-SEADI Modo Implementação: Direta Produto: 0156-Projeto Apoiado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 1000 2025 1200 2026 1440 2027 1728 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 110.080,00 0,00 110.080,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 110.080,00 0,00 110.080,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 110.080,00 0,00 110.080,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 110.080,00 0,00 110.080,00 Total... 440.320,00 0,00 440.320,00 Ação: 2523-Fortalecimento ao Empreendedorismo Cód/Função: 23-Comércio e Serviço Cód/Subfunção: 691-Promoção Comercial Tipo: Atividade Unid. Executora: 18.101-SEADI Modo Implementação: Direta Produto: 0408-Empreendimento Apoiado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 627 2025 752 2026 902 2027 1082 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 671.952,00 0,00 671.952,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
+2027 17 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 1.000.000,00 0,00 1.000.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 1.000.000,00 0,00 1.000.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 1.000.000,00 0,00 1.000.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 1.000.000,00 0,00 1.000.000,00 Total... 4.000.000,00 0,00 4.000.000,00 Ação: 2522-Estímulo à Geração de Negócios e à Competitividade dos Setores Produtivos Cód/Função: 23-Comércio e Serviço Cód/Subfunção: 691-Promoção Comercial Tipo: Atividade Unid. Executora: 18.101-SEADI Modo Implementação: Direta Produto: 0156-Projeto Apoiado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 1000 2025 1200 2026 1440 2027 1728 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 110.080,00 0,00 110.080,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 110.080,00 0,00 110.080,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 110.080,00 0,00 110.080,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 110.080,00 0,00 110.080,00 Total... 440.320,00 0,00 440.320,00 Ação: 2523-Fortalecimento ao Empreendedorismo Cód/Função: 23-Comércio e Serviço Cód/Subfunção: 691-Promoção Comercial Tipo: Atividade Unid. Executora: 18.101-SEADI Modo Implementação: Direta Produto: 0408-Empreendimento Apoiado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 627 2025 752 2026 902 2027 1082 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 671.952,00 0,00 671.952,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total
 
 SEPLAN / CGPLAN 93
 
-2025 671.952,00 0,00 671.952,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 671.952,00 0,00 671.952,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 671.952,00 0,00 671.952,00 Total... 2.687.808,00 0,00 2.687.808,00
+2025 671.952,00 0,00 671.952,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 671.952,00 0,00 671.952,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 671.952,00 0,00 671.952,00 Total... 2.687.808,00 0,00 2.687.808,00
 
 SEPLAN / CGPLAN 94
 
 Programa.: 073-Desenvolvimento e Fortalecimento da Agropecuária Eixo: 02-Desenvolvimento Sustentável Objetivo: Incentivar modelos agropecuários que busquem a sustentabilidade, geração de emprego e renda, com foco na melhoria da qualidade de vida da família agrícola. Público Alvo: Produtores rurais Natureza: Setorial Tipo: Finalístico Indicador: 081-Produtor Assistido Unidade de Medida: Unidade Apurado em: 31/01/2019 Fonte: DEPAG/SEADI Índice mais Recente: 0,00 2024: 2.445,00 2025: 2.445,00 2026: 2.445,00 2027: 2.445,00 Periodicidade: Anual Base Geográfica: Estadual Fórmula: Somatório de Produtores Assistidos Indicador: 090-Incremento Área Plantada de Grãos Unidade de Medida: Percentual Apurado em: 31/12/2022 Fonte: CONAB Índice mais Recente: 20,00 2024: 20,00 2025: 20,00 2026: 20,00 2027: 20,00 Periodicidade: Anual Base Geográfica: Estadual Fórmula: (Área Plantada Atual - Área Plantada Antiga)/Área Plantada Antiga x 100. Indicador: 091-Incremento do Rebanho Bovino de Leite Unidade de Medida: Percentual Apurado em: 31/12/2022 Fonte: ADERR Índice mais Recente: 10,00 2024: 10,00 2025: 10,00 2026: 10,00 2027: 10,00 Periodicidade: Mensal Base Geográfica: Federal Fórmula: (Rebanho Bovino de Leite Atual - Rebanho Bovino de Leite Antigo)/Rebanho Bovino de Leite Antigo x 100.
 
-Ação: 2208-Apoio ao Desenvolvimento da Produção Vegetal Cód/Função: 20-Agricultura Cód/Subfunção: 608-Promoção da Produção Agropecuária Tipo: Atividade Unid. Executora: 18.101-SEADI Modo Implementação: Direta Produto: 0145-Produtor Assistido Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 1457 2025 1603 2026 1763 2027 1779 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
+Ação: 2208-Apoio ao Desenvolvimento da Produção Vegetal Cód/Função: 20-Agricultura Cód/Subfunção: 608-Promoção da Produção Agropecuária Tipo: Atividade Unid. Executora: 18.101-SEADI Modo Implementação: Direta Produto: 0145-Produtor Assistido Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 1457 2025 1603 2026 1763 2027 1779 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 1.531.990,00 1.550.000,00 3.081.990,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 1.531.990,00 450.000,00 1.981.990,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 1.531.990,00 450.000,00 1.981.990,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 1.531.990,00 450.000,00 1.981.990,00 Total... 6.127.960,00 2.900.000,00 9.027.960,00
 
-2024 1.531.990,00 1.550.000,00 3.081.990,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
+Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União Despesa Corrente Despesa de Capital Total 2024 0,00 16.640.500,00 16.640.500,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União Despesa Corrente Despesa de Capital Total 2025 0,00 17.368.250,00 17.368.250,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União Despesa Corrente Despesa de Capital Total 2026 0,00 18.111.221,00 18.111.221,00 SEPLAN / CGPLAN 95
 
-2025 1.531.990,00 450.000,00 1.981.990,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 1.531.990,00 450.000,00 1.981.990,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 1.531.990,00 450.000,00 1.981.990,00 Total... 6.127.960,00 2.900.000,00 9.027.960,00
-
-Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União
-
-2024 0,00 16.640.500,00 16.640.500,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União
-
-2025 0,00 17.368.250,00 17.368.250,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União
-
-2026 0,00 18.111.221,00 18.111.221,00 SEPLAN / CGPLAN 95
-
-Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União
-
-2027 0,00 18.880.196,00 18.880.196,00 Total... 0,00 71.000.167,00 71.000.167,00 Ação: 2231-Recuperação de Áreas Degradadas e Apoio a Projetos de Sistemas Agroflorestais Cód/Função: 20-Agricultura Cód/Subfunção: 608-Promoção da Produção Agropecuária Tipo: Atividade Unid. Executora: 18.101-SEADI Modo Implementação: Direta Produto: 0159-Projeto Implementado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 2 2025 2 2026 2 2027 2 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 170.000,00 0,00 170.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 170.000,00 0,00 170.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 170.000,00 0,00 170.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 170.000,00 0,00 170.000,00 Total... 680.000,00 0,00 680.000,00 Ação: 2278-Desenvolvimento de Projetos de Irrigação e Drenagem Cód/Função: 20-Agricultura Cód/Subfunção: 608-Promoção da Produção Agropecuária Tipo: Atividade Unid. Executora: 18.101-SEADI Modo Implementação: Direta Produto: 0156-Projeto Apoiado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 98 2025 108 2026 119 2027 131 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 20.000,00 50.000,00 70.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 20.000,00 50.000,00 70.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 20.000,00 50.000,00 70.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 20.000,00 50.000,00 70.000,00 Total... 80.000,00 200.000,00 280.000,00 Ação: 2280-Apoio ao Desenvolvimento da Produção Animal Cód/Função: 20-Agricultura Cód/Subfunção: 608-Promoção da Produção Agropecuária Tipo: Atividade Unid. Executora: 18.101-SEADI Modo Implementação: Direta
+Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União Despesa Corrente Despesa de Capital Total 2027 0,00 18.880.196,00 18.880.196,00 Total... 0,00 71.000.167,00 71.000.167,00 Ação: 2231-Recuperação de Áreas Degradadas e Apoio a Projetos de Sistemas Agroflorestais Cód/Função: 20-Agricultura Cód/Subfunção: 608-Promoção da Produção Agropecuária Tipo: Atividade Unid. Executora: 18.101-SEADI Modo Implementação: Direta Produto: 0159-Projeto Implementado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 2 2025 2 2026 2 2027 2 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 170.000,00 0,00 170.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 170.000,00 0,00 170.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 170.000,00 0,00 170.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 170.000,00 0,00 170.000,00 Total... 680.000,00 0,00 680.000,00 Ação: 2278-Desenvolvimento de Projetos de Irrigação e Drenagem Cód/Função: 20-Agricultura Cód/Subfunção: 608-Promoção da Produção Agropecuária Tipo: Atividade Unid. Executora: 18.101-SEADI Modo Implementação: Direta Produto: 0156-Projeto Apoiado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 98 2025 108 2026 119 2027 131 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 20.000,00 50.000,00 70.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 20.000,00 50.000,00 70.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 20.000,00 50.000,00 70.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 20.000,00 50.000,00 70.000,00 Total... 80.000,00 200.000,00 280.000,00 Ação: 2280-Apoio ao Desenvolvimento da Produção Animal Cód/Função: 20-Agricultura Cód/Subfunção: 608-Promoção da Produção Agropecuária Tipo: Atividade Unid. Executora: 18.101-SEADI Modo Implementação: Direta
 
 SEPLAN / CGPLAN 96
 
-Produto: 0145-Produtor Assistido Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 800 2025 880 2026 968 2027 1065 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 1.052.620,00 9.134.301,00 10.186.921,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 742.620,00 10.156.258,00 10.898.878,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 742.620,00 11.607.957,00 12.350.577,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 742.620,00 13.110.465,00 13.853.085,00 Total... 3.280.480,00 44.008.981,00 47.289.461,00 Ação: 2416-Reforma do Prédio Sede da SEADI Cód/Função: 20-Agricultura Cód/Subfunção: 122-Administração Geral Tipo: Atividade Unid. Executora: 18.101-SEADI Modo Implementação: Direta Produto: 0224-Unidade Reformada Unid. Medida: Unidade Região: Boa Vista Metas Físicas Quantidade 2024 1 2025 1 2026 1 2027 1 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 1.000.000,00 0,00 1.000.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 1.000.000,00 0,00 1.000.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 1.000.000,00 0,00 1.000.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 1.000.000,00 0,00 1.000.000,00 Total... 4.000.000,00 0,00 4.000.000,00 Ação: 2447-Gestão da Política Estadual do Agronegócio Cód/Função: 04-Administração Cód/Subfunção: 608-Promoção da Produção Agropecuária Tipo: Atividade Unid. Executora: 18.101-SEADI Modo Implementação: Direta Produto: 0376-Produtor Beneficiado Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 1500 2025 1500 2026 1500 2027 1500
+Produto: 0145-Produtor Assistido Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 800 2025 880 2026 968 2027 1065 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 1.052.620,00 9.134.301,00 10.186.921,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 742.620,00 10.156.258,00 10.898.878,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 742.620,00 11.607.957,00 12.350.577,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 742.620,00 13.110.465,00 13.853.085,00 Total... 3.280.480,00 44.008.981,00 47.289.461,00 Ação: 2416-Reforma do Prédio Sede da SEADI Cód/Função: 20-Agricultura Cód/Subfunção: 122-Administração Geral Tipo: Atividade Unid. Executora: 18.101-SEADI Modo Implementação: Direta Produto: 0224-Unidade Reformada Unid. Medida: Unidade Região: Boa Vista Metas Físicas Quantidade 2024 1 2025 1 2026 1 2027 1 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 1.000.000,00 0,00 1.000.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 1.000.000,00 0,00 1.000.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 1.000.000,00 0,00 1.000.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 1.000.000,00 0,00 1.000.000,00 Total... 4.000.000,00 0,00 4.000.000,00 Ação: 2447-Gestão da Política Estadual do Agronegócio Cód/Função: 04-Administração Cód/Subfunção: 608-Promoção da Produção Agropecuária Tipo: Atividade Unid. Executora: 18.101-SEADI Modo Implementação: Direta Produto: 0376-Produtor Beneficiado Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 1500 2025 1500 2026 1500 2027 1500
 
 SEPLAN / CGPLAN 97
 
-Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 2.550.160,00 0,00 2.550.160,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 15.555.040,00 0,00 15.555.040,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 15.555.040,00 0,00 15.555.040,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 15.555.040,00 0,00 15.555.040,00 Total... 49.215.280,00 0,00 49.215.280,00 Ação: 3385-Implantação de Projetos de Fortalecimento de Novas Técnicas para o Extrativismo Sustentável Cód/Função: 20-Agricultura Cód/Subfunção: 608-Promoção da Produção Agropecuária Tipo: Projeto Unid. Executora: 18.101-SEADI Modo Implementação: Direta Produto: 0412-Projeto Implantado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 10 2025 11 2026 12 2027 13 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 90.000,00 10.000,00 100.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 90.000,00 10.000,00 100.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 90.000,00 10.000,00 100.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 90.000,00 10.000,00 100.000,00 Total... 360.000,00 40.000,00 400.000,00 Ação: 3556-Ampliação do Prédio da SEADI Cód/Função: 20-Agricultura Cód/Subfunção: 122-Administração Geral Tipo: Projeto Unid. Executora: 18.101-SEADI Modo Implementação: Direta Produto: 0214-Unidade Ampliada Unid. Medida: Unidade Região: Boa Vista Metas Físicas Quantidade 2024 1 2025 1 2026 1 2027 1 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 0,00 200.000,00 200.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 0,00 200.000,00 200.000,00
+Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 2.550.160,00 0,00 2.550.160,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 15.555.040,00 0,00 15.555.040,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 15.555.040,00 0,00 15.555.040,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 15.555.040,00 0,00 15.555.040,00 Total... 49.215.280,00 0,00 49.215.280,00 Ação: 3385-Implantação de Projetos de Fortalecimento de Novas Técnicas para o Extrativismo Sustentável Cód/Função: 20-Agricultura Cód/Subfunção: 608-Promoção da Produção Agropecuária Tipo: Projeto Unid. Executora: 18.101-SEADI Modo Implementação: Direta Produto: 0412-Projeto Implantado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 10 2025 11 2026 12 2027 13 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 90.000,00 10.000,00 100.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 90.000,00 10.000,00 100.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 90.000,00 10.000,00 100.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 90.000,00 10.000,00 100.000,00 Total... 360.000,00 40.000,00 400.000,00 Ação: 3556-Ampliação do Prédio da SEADI Cód/Função: 20-Agricultura Cód/Subfunção: 122-Administração Geral Tipo: Projeto Unid. Executora: 18.101-SEADI Modo Implementação: Direta Produto: 0214-Unidade Ampliada Unid. Medida: Unidade Região: Boa Vista Metas Físicas Quantidade 2024 1 2025 1 2026 1 2027 1 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 0,00 200.000,00 200.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 0,00 200.000,00 200.000,00
 
 SEPLAN / CGPLAN 98
 
-Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 0,00 200.000,00 200.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 0,00 200.000,00 200.000,00 Total... 0,00 800.000,00 800.000,00 Ação: 3557-Aparelhamento do Prédio da SEADI Cód/Função: 20-Agricultura Cód/Subfunção: 122-Administração Geral Tipo: Projeto Unid. Executora: 18.101-SEADI Modo Implementação: Direta Produto: 0216-Unidade Aparelhada Unid. Medida: Unidade Região: Boa Vista Metas Físicas Quantidade 2024 1 2025 1 2026 1 2027 1 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 0,00 500.000,00 500.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 0,00 500.000,00 500.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 0,00 500.000,00 500.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 0,00 500.000,00 500.000,00 Total... 0,00 2.000.000,00 2.000.000,00
+Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 0,00 200.000,00 200.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 0,00 200.000,00 200.000,00 Total... 0,00 800.000,00 800.000,00 Ação: 3557-Aparelhamento do Prédio da SEADI Cód/Função: 20-Agricultura Cód/Subfunção: 122-Administração Geral Tipo: Projeto Unid. Executora: 18.101-SEADI Modo Implementação: Direta Produto: 0216-Unidade Aparelhada Unid. Medida: Unidade Região: Boa Vista Metas Físicas Quantidade 2024 1 2025 1 2026 1 2027 1 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 0,00 500.000,00 500.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 0,00 500.000,00 500.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 0,00 500.000,00 500.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 0,00 500.000,00 500.000,00 Total... 0,00 2.000.000,00 2.000.000,00
 
 SEPLAN / CGPLAN 99
 
 Programa.: 084-Ciência, Tecnologia, Pesquisa e Desenvolvimento Eixo: 08-Ciência, Tecnologia e Inovação Objetivo: Formular, promover e executar as políticas de ciência, tecnologia e inovação, mediante estímulo, fomento, apoio, promoção, produção e difusão do conhecimento visando o desenvolvimento sócio-ambiental para a melhoria da qualidade de vida da população. Público Alvo: População do Estado Natureza: Multisetorial Tipo: Finalístico Indicador: 038-Taxa de Apoio à Qualificação Unidade de Medida: Percentual Apurado em: 01/08/2023 Fonte: FAPERR Índice mais Recente: 0,00 2024: 30,00 2025: 60,00 2026: 60,00 2027: 60,00 Periodicidade: Anual Base Geográfica: Estadual Fórmula: Pessoas efetivamente qualificadas / Previsão de pessoas a serem qualificadas X 100 Indicador: 039-Taxa de Produção e Divulgação de Informações Científicas e Tecnológicas Unidade de Medida: Percentual Apurado em: 01/08/2023 Fonte: FAPERR Índice mais Recente: 0,00 2024: 413,00 2025: 416,00 2026: 416,00 2027: 416,00 Periodicidade: Anual Base Geográfica: Estadual Fórmula: Pesquisa+publicação+eventos apoiados / Pesquisa+publicação+eventos previstos X 100
 
-Ação: 2419-Gestão da Política de Ciência, Tecnologia e Inovação Cód/Função: 19-Ciência e Tecnologia Cód/Subfunção: 573-Difusão do Conhecimento Científico e Tecnológico Tipo: Atividade Unid. Executora: 18.101-SEADI Modo Implementação: Direta Produto: 0159-Projeto Implementado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 4 2025 4 2026 4 2027 4 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
+Ação: 2419-Gestão da Política de Ciência, Tecnologia e Inovação Cód/Função: 19-Ciência e Tecnologia Cód/Subfunção: 573-Difusão do Conhecimento Científico e Tecnológico Tipo: Atividade Unid. Executora: 18.101-SEADI Modo Implementação: Direta Produto: 0159-Projeto Implementado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 4 2025 4 2026 4 2027 4 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 125.000,00 75.000,00 200.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 105.000,00 95.000,00 200.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 105.000,00 95.000,00 200.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 105.000,00 95.000,00 200.000,00 Total... 440.000,00 360.000,00 800.000,00 Ação: 2420-Apoio às Iniciativas de Inovação dos Empreendimentos Rurais Cód/Função: 19-Ciência e Tecnologia Cód/Subfunção: 606-Extensão Rural Tipo: Atividade Unid. Executora: 18.303-IATER-RR Modo Implementação: Direta Produto: 0414-Empreendimento Rural Apoiado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 300 2025 300 2026 300 2027 300 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 425.000,00 250.000,00 675.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total SEPLAN / CGPLAN 100
 
-2024 125.000,00 75.000,00 200.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
+2025 425.000,00 250.000,00 675.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 425.000,00 250.000,00 675.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 425.000,00 250.000,00 675.000,00 Total... 1.700.000,00 1.000.000,00 2.700.000,00 Ação: 2502-Promoção da Pesquisa do Conhecimento Científico, Tecnológico e Inovador Cód/Função: 19-Ciência e Tecnologia Cód/Subfunção: 573-Difusão do Conhecimento Científico e Tecnológico Tipo: Atividade Unid. Executora: 18.202-FAPERR Modo Implementação: Direta Produto: 0110-Pesquisa Apoiada Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 443 2025 476 2026 476 2027 476 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 14.564.038,00 800.000,00 15.364.038,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 15.116.561,00 800.000,00 15.916.561,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 15.680.641,00 800.000,00 16.480.641,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 16.264.464,00 800.000,00 17.064.464,00 Total... 61.625.704,00 3.200.000,00 64.825.704,00 Ação: 2532-Informação, Produção e Desenvolvimento Científico no MIRR Cód/Função: 13-Cultura Cód/Subfunção: 571-Desenvolvimento Científico Tipo: Atividade Unid. Executora: 34.101-SECULT Modo Implementação: Direta Produto: 0420-Pesquisa Divulgada Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 1 2025 1 2026 1 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 30.000,00 0,00 30.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 130.003,00 0,00 130.003,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 100.000,00 0,00 100.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 200.500,00 0,00 200.500,00 SEPLAN / CGPLAN 101
 
-2025 105.000,00 95.000,00 200.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 105.000,00 95.000,00 200.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 105.000,00 95.000,00 200.000,00 Total... 440.000,00 360.000,00 800.000,00 Ação: 2420-Apoio às Iniciativas de Inovação dos Empreendimentos Rurais Cód/Função: 19-Ciência e Tecnologia Cód/Subfunção: 606-Extensão Rural Tipo: Atividade Unid. Executora: 18.303-IATER-RR Modo Implementação: Direta Produto: 0414-Empreendimento Rural Apoiado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 300 2025 300 2026 300 2027 300 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 425.000,00 250.000,00 675.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-SEPLAN / CGPLAN 100
-
-2025 425.000,00 250.000,00 675.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 425.000,00 250.000,00 675.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 425.000,00 250.000,00 675.000,00 Total... 1.700.000,00 1.000.000,00 2.700.000,00 Ação: 2502-Promoção da Pesquisa do Conhecimento Científico, Tecnológico e Inovador Cód/Função: 19-Ciência e Tecnologia Cód/Subfunção: 573-Difusão do Conhecimento Científico e Tecnológico Tipo: Atividade Unid. Executora: 18.202-FAPERR Modo Implementação: Direta Produto: 0110-Pesquisa Apoiada Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 443 2025 476 2026 476 2027 476 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 14.564.038,00 800.000,00 15.364.038,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 15.116.561,00 800.000,00 15.916.561,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 15.680.641,00 800.000,00 16.480.641,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 16.264.464,00 800.000,00 17.064.464,00 Total... 61.625.704,00 3.200.000,00 64.825.704,00 Ação: 2532-Informação, Produção e Desenvolvimento Científico no MIRR Cód/Função: 13-Cultura Cód/Subfunção: 571-Desenvolvimento Científico Tipo: Atividade Unid. Executora: 34.101-SECULT Modo Implementação: Direta Produto: 0420-Pesquisa Divulgada Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 1 2025 1 2026 1 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 30.000,00 0,00 30.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 130.003,00 0,00 130.003,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 100.000,00 0,00 100.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 200.500,00 0,00 200.500,00 SEPLAN / CGPLAN 101
-
-Total... 460.503,00 0,00 460.503,00 Ação: 3541-Implementação e Gestão das Plataformas Tecnológicas Rurais Cód/Função: 19-Ciência e Tecnologia Cód/Subfunção: 606-Extensão Rural Tipo: Projeto Unid. Executora: 18.303-IATER-RR Modo Implementação: Direta Produto: 0097-Município Beneficiado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 900 2025 900 2026 900 2027 900 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 1.188.800,00 150.000,00 1.338.800,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 1.188.800,00 150.000,00 1.338.800,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 1.188.800,00 150.000,00 1.338.800,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 1.188.800,00 150.000,00 1.338.800,00 Total... 4.755.200,00 600.000,00 5.355.200,00 Ação: 3565-Apoio à Geração de Empreendimentos Inovadores e Tecnológicos Cód/Função: 19-Ciência e Tecnologia Cód/Subfunção: 573-Difusão do Conhecimento Científico e Tecnológico Tipo: Projeto Unid. Executora: 18.202-FAPERR Modo Implementação: Direta Produto: 0058-Empreendimento Financiado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 50 2025 50 2026 50 2027 50 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 140.000,00 60.000,00 200.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 140.000,00 60.000,00 200.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 140.000,00 60.000,00 200.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 140.000,00 60.000,00 200.000,00 Total... 560.000,00 240.000,00 800.000,00
+Total... 460.503,00 0,00 460.503,00 Ação: 3541-Implementação e Gestão das Plataformas Tecnológicas Rurais Cód/Função: 19-Ciência e Tecnologia Cód/Subfunção: 606-Extensão Rural Tipo: Projeto Unid. Executora: 18.303-IATER-RR Modo Implementação: Direta Produto: 0097-Município Beneficiado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 900 2025 900 2026 900 2027 900 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 1.188.800,00 150.000,00 1.338.800,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 1.188.800,00 150.000,00 1.338.800,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 1.188.800,00 150.000,00 1.338.800,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 1.188.800,00 150.000,00 1.338.800,00 Total... 4.755.200,00 600.000,00 5.355.200,00 Ação: 3565-Apoio à Geração de Empreendimentos Inovadores e Tecnológicos Cód/Função: 19-Ciência e Tecnologia Cód/Subfunção: 573-Difusão do Conhecimento Científico e Tecnológico Tipo: Projeto Unid. Executora: 18.202-FAPERR Modo Implementação: Direta Produto: 0058-Empreendimento Financiado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 50 2025 50 2026 50 2027 50 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 140.000,00 60.000,00 200.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 140.000,00 60.000,00 200.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 140.000,00 60.000,00 200.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 140.000,00 60.000,00 200.000,00 Total... 560.000,00 240.000,00 800.000,00
 
 SEPLAN / CGPLAN 102
 
-Programa.: 098-Gestão do Consórcio Interestadual de Desenvolvimento Sustentável da Amazônia Legal Eixo: 02-Desenvolvimento Sustentável Objetivo: Integrar esforços comuns aos Estados Amazônicos, objetivando acelerar o desenvolvimento econômico, ambiental e sustentável da Amazônia Legal. Público Alvo: Todos os Habitantes da Amazônia Legal Natureza: Setorial Tipo: Gestão de Políticas Públicas Ação: 2484-Implementação de Políticas Públicas para o Desenvolvimento Sócioeconômico da Amazônia Legal Cód/Função: 04-Administração Cód/Subfunção: 121-Planejamento e Orçamento Tipo: Atividade Unid. Executora: 18.101-SEADI Modo Implementação: Direta Produto: 0123-Política Implementada Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 1 2025 1 2026 1 2027 1 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 552.230,00 22.770,00 575.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 552.230,00 22.770,00 575.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 552.230,00 22.770,00 575.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 552.230,00 22.770,00 575.000,00 Total... 2.208.920,00 91.080,00 2.300.000,00
+Programa.: 098-Gestão do Consórcio Interestadual de Desenvolvimento Sustentável da Amazônia Legal Eixo: 02-Desenvolvimento Sustentável Objetivo: Integrar esforços comuns aos Estados Amazônicos, objetivando acelerar o desenvolvimento econômico, ambiental e sustentável da Amazônia Legal. Público Alvo: Todos os Habitantes da Amazônia Legal Natureza: Setorial Tipo: Gestão de Políticas Públicas Ação: 2484-Implementação de Políticas Públicas para o Desenvolvimento Sócioeconômico da Amazônia Legal Cód/Função: 04-Administração Cód/Subfunção: 121-Planejamento e Orçamento Tipo: Atividade Unid. Executora: 18.101-SEADI Modo Implementação: Direta Produto: 0123-Política Implementada Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 1 2025 1 2026 1 2027 1 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 552.230,00 22.770,00 575.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 552.230,00 22.770,00 575.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 552.230,00 22.770,00 575.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 552.230,00 22.770,00 575.000,00 Total... 2.208.920,00 91.080,00 2.300.000,00
 
 SEPLAN / CGPLAN 103
 
 Cód/Unid. Resp.: 18.201-Fundação Estadual do Meio Ambiente e Recursos Hídricos - FEMARH Programa.: 082-Gestão Ambiental e Promoção do Desenvolvimento Sustentável Eixo: 02-Desenvolvimento Sustentável Objetivo: Promover e executar as políticas de meio ambiente, defesa, preservação, uso, conservação e recuperação dos recursos naturais. Público Alvo: População do Estado Natureza: Setorial Tipo: Finalístico Indicador: 053-Taxa de Monitoramento Ambiental Unidade de Medida: Percentual Apurado em: 31/12/2022 Fonte: DMCA/FEMARH-RR Índice mais Recente: 1,08 2024: 53,77 2025: 54,85 2026: 55,95 2027: 57,07 Periodicidade: Anual Base Geográfica: Estadual Fórmula: (Áreas monitoradas no ano/Total da área sob governança do Estado de Roraima (hectares)) x 100 Indicador: 054-Taxa de Gestão dos Recursos Hídricos Unidade de Medida: Percentual Apurado em: 31/12/2022 Fonte: DRHI/FEMARH-RR Índice mais Recente: 88,01 2024: 89,78 2025: 91,57 2026: 93,40 2027: 95,27 Periodicidade: Anual Base Geográfica: Estadual Fórmula: Número de atividades hídricas realizadas no ano/Número de atividades hídricas solicitadas no ano X 100
 
-Ação: 2305-Promoção da Educação Ambiental Cód/Função: 18-Gestão Ambiental Cód/Subfunção: 541-Preservação e Conservação Ambiental Tipo: Atividade Unid. Executora: 18.201-FEMARH Modo Implementação: Direta Produto: 0066-Evento Realizado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 25 2025 26 2026 27 2027 28 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 735.963,00 20.000,00 755.963,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 284.000,00 21.000,00 305.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 288.000,00 22.000,00 310.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 292.000,00 24.000,00 316.000,00 Total... 1.599.963,00 87.000,00 1.686.963,00 Ação: 2308-Gestão do Fundo Estadual do Meio Ambiente Cód/Função: 18-Gestão Ambiental Cód/Subfunção: 541-Preservação e Conservação Ambiental Tipo: Atividade Unid. Executora: 18.604-FEMA Modo Implementação: Direta Produto: 0069-Fundo Gerenciado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 1 2025 1 2026 1 2027 1 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000
-
-2024 1.750.000,00 50.000,00 1.800.000,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000
-
-2025 1.808.900,00 55.000,00 1.863.900,00
+Ação: 2305-Promoção da Educação Ambiental Cód/Função: 18-Gestão Ambiental Cód/Subfunção: 541-Preservação e Conservação Ambiental Tipo: Atividade Unid. Executora: 18.201-FEMARH Modo Implementação: Direta Produto: 0066-Evento Realizado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 25 2025 26 2026 27 2027 28 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 735.963,00 20.000,00 755.963,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 284.000,00 21.000,00 305.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 288.000,00 22.000,00 310.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 292.000,00 24.000,00 316.000,00 Total... 1.599.963,00 87.000,00 1.686.963,00 Ação: 2308-Gestão do Fundo Estadual do Meio Ambiente Cód/Função: 18-Gestão Ambiental Cód/Subfunção: 541-Preservação e Conservação Ambiental Tipo: Atividade Unid. Executora: 18.604-FEMA Modo Implementação: Direta Produto: 0069-Fundo Gerenciado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 1 2025 1 2026 1 2027 1 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000 Despesa Corrente Despesa de Capital Total 2024 1.750.000,00 50.000,00 1.800.000,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000 Despesa Corrente Despesa de Capital Total 2025 1.808.900,00 55.000,00 1.863.900,00
 
 SEPLAN / CGPLAN 104
 
-Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000
+Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000 Despesa Corrente Despesa de Capital Total 2026 1.869.137,00 60.000,00 1.929.137,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000 Despesa Corrente Despesa de Capital Total 2027 1.931.656,00 65.000,00 1.996.656,00 Total... 7.359.693,00 230.000,00 7.589.693,00 Ação: 2334-Gestão do Monitoramento e Fiscalização Ambiental Cód/Função: 18-Gestão Ambiental Cód/Subfunção: 541-Preservação e Conservação Ambiental Tipo: Atividade Unid. Executora: 18.201-FEMARH Modo Implementação: Direta Produto: 0399-Fiscalização Efetivada Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 216 2025 219 2026 222 2027 225 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 270.000,00 430.000,00 700.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 285.000,00 445.000,00 730.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 294.000,00 451.000,00 745.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 305.000,00 465.000,00 770.000,00 Total... 1.154.000,00 1.791.000,00 2.945.000,00 Ação: 2335-Licenciamento e Gestão Ambiental Cód/Função: 18-Gestão Ambiental Cód/Subfunção: 542-Controle Ambiental Tipo: Atividade Unid. Executora: 18.201-FEMARH Modo Implementação: Direta Produto: 0404-Análise Ambiental Realizada Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 798 2025 798 2026 798 2027 798 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 10.000,00 290.000,00 300.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 15.000,00 305.000,00 320.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 26.677,00 350.000,00 376.677,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 35.000,00 390.000,00 425.000,00 Total... 86.677,00 1.335.000,00 1.421.677,00 Ação: 2387-Desenvolvimento Florestal Sustentável SEPLAN / CGPLAN 105
 
-2026 1.869.137,00 60.000,00 1.929.137,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000
+Cód/Função: 18-Gestão Ambiental Cód/Subfunção: 541-Preservação e Conservação Ambiental Tipo: Atividade Unid. Executora: 18.201-FEMARH Modo Implementação: Direta Produto: 0301-Atividade Realizada Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 10 2025 15 2026 20 2027 25 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 500.000,00 0,00 500.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 520.000,00 0,00 520.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 540.000,00 0,00 540.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 565.000,00 0,00 565.000,00 Total... 2.125.000,00 0,00 2.125.000,00 Ação: 2388-Operacionalização do Fundo de Desenvolvimento Florestal do Estado de Roraima Cód/Função: 18-Gestão Ambiental Cód/Subfunção: 541-Preservação e Conservação Ambiental Tipo: Atividade Unid. Executora: 18.605-FUNDEFER Modo Implementação: Direta Produto: 0070-Fundo Operacionalizado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 1 2025 1 2026 1 2027 1 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000 Despesa Corrente Despesa de Capital Total 2024 1.000,00 0,00 1.000,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000 Despesa Corrente Despesa de Capital Total 2025 1.036,00 0,00 1.036,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000 Despesa Corrente Despesa de Capital Total 2026 1.072,00 0,00 1.072,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000 Despesa Corrente Despesa de Capital Total 2027 1.109,00 0,00 1.109,00 Total... 4.217,00 0,00 4.217,00 Ação: 2421-Gestão dos Recursos Hídricos Cód/Função: 18-Gestão Ambiental Cód/Subfunção: 544-Recursos Hídricos Tipo: Atividade Unid. Executora: 18.201-FEMARH Modo Implementação: Direta Produto: 0393-Documento Ambiental Emitido Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 1020 2025 950 2026 920 2027 900 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos SEPLAN / CGPLAN 106
 
-2027 1.931.656,00 65.000,00 1.996.656,00 Total... 7.359.693,00 230.000,00 7.589.693,00 Ação: 2334-Gestão do Monitoramento e Fiscalização Ambiental Cód/Função: 18-Gestão Ambiental Cód/Subfunção: 541-Preservação e Conservação Ambiental Tipo: Atividade Unid. Executora: 18.201-FEMARH Modo Implementação: Direta Produto: 0399-Fiscalização Efetivada Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 216 2025 219 2026 222 2027 225 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
+Despesa Corrente Despesa de Capital Total 2024 0,00 100.000,00 100.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 0,00 105.000,00 105.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 0,00 110.000,00 110.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 0,00 115.000,00 115.000,00 Total... 0,00 430.000,00 430.000,00
 
-2024 270.000,00 430.000,00 700.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
+Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União Despesa Corrente Despesa de Capital Total 2024 210.000,00 40.000,00 250.000,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União Despesa Corrente Despesa de Capital Total 2025 216.000,00 42.875,00 258.875,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União Despesa Corrente Despesa de Capital Total 2026 220.000,00 47.936,00 267.936,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União Despesa Corrente Despesa de Capital Total 2027 224.000,00 53.313,00 277.313,00 Total... 870.000,00 184.124,00 1.054.124,00 Ação: 2489-Gestão e Controle Florestal Cód/Função: 18-Gestão Ambiental Cód/Subfunção: 541-Preservação e Conservação Ambiental Tipo: Atividade Unid. Executora: 18.201-FEMARH Modo Implementação: Direta Produto: 0400-Área Autorizada Unid. Medida: Hectare Região: Estado Metas Físicas Quantidade 2024 20000 2025 21000 2026 22000 2027 23000 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 45.000,00 305.000,00 350.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 58.833,00 317.000,00 375.833,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 75.000,00 345.000,00 420.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 85.000,00 355.000,00 440.000,00 Total... 263.833,00 1.322.000,00 1.585.833,00 Ação: 2503-Apoio ao Sistema Estadual de Unidade de Conservação - SEUC/RR Cód/Função: 18-Gestão Ambiental Cód/Subfunção: 542-Controle Ambiental Tipo: Atividade Unid. Executora: 18.201-FEMARH Modo Implementação: Direta SEPLAN / CGPLAN 107
 
-2025 285.000,00 445.000,00 730.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 294.000,00 451.000,00 745.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 305.000,00 465.000,00 770.000,00 Total... 1.154.000,00 1.791.000,00 2.945.000,00 Ação: 2335-Licenciamento e Gestão Ambiental Cód/Função: 18-Gestão Ambiental Cód/Subfunção: 542-Controle Ambiental Tipo: Atividade Unid. Executora: 18.201-FEMARH Modo Implementação: Direta Produto: 0404-Análise Ambiental Realizada Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 798 2025 798 2026 798 2027 798 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 10.000,00 290.000,00 300.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 15.000,00 305.000,00 320.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 26.677,00 350.000,00 376.677,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 35.000,00 390.000,00 425.000,00 Total... 86.677,00 1.335.000,00 1.421.677,00 Ação: 2387-Desenvolvimento Florestal Sustentável SEPLAN / CGPLAN 105
-
-Cód/Função: 18-Gestão Ambiental Cód/Subfunção: 541-Preservação e Conservação Ambiental Tipo: Atividade Unid. Executora: 18.201-FEMARH Modo Implementação: Direta Produto: 0301-Atividade Realizada Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 10 2025 15 2026 20 2027 25 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 500.000,00 0,00 500.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 520.000,00 0,00 520.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 540.000,00 0,00 540.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 565.000,00 0,00 565.000,00 Total... 2.125.000,00 0,00 2.125.000,00 Ação: 2388-Operacionalização do Fundo de Desenvolvimento Florestal do Estado de Roraima Cód/Função: 18-Gestão Ambiental Cód/Subfunção: 541-Preservação e Conservação Ambiental Tipo: Atividade Unid. Executora: 18.605-FUNDEFER Modo Implementação: Direta Produto: 0070-Fundo Operacionalizado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 1 2025 1 2026 1 2027 1 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000
-
-2024 1.000,00 0,00 1.000,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000
-
-2025 1.036,00 0,00 1.036,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000
-
-2026 1.072,00 0,00 1.072,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000
-
-2027 1.109,00 0,00 1.109,00 Total... 4.217,00 0,00 4.217,00 Ação: 2421-Gestão dos Recursos Hídricos Cód/Função: 18-Gestão Ambiental Cód/Subfunção: 544-Recursos Hídricos Tipo: Atividade Unid. Executora: 18.201-FEMARH Modo Implementação: Direta Produto: 0393-Documento Ambiental Emitido Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 1020 2025 950 2026 920 2027 900 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos SEPLAN / CGPLAN 106
-
-2024 0,00 100.000,00 100.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 0,00 105.000,00 105.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 0,00 110.000,00 110.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 0,00 115.000,00 115.000,00 Total... 0,00 430.000,00 430.000,00
-
-Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União
-
-2024 210.000,00 40.000,00 250.000,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União
-
-2025 216.000,00 42.875,00 258.875,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União
-
-2026 220.000,00 47.936,00 267.936,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União
-
-2027 224.000,00 53.313,00 277.313,00 Total... 870.000,00 184.124,00 1.054.124,00 Ação: 2489-Gestão e Controle Florestal Cód/Função: 18-Gestão Ambiental Cód/Subfunção: 541-Preservação e Conservação Ambiental Tipo: Atividade Unid. Executora: 18.201-FEMARH Modo Implementação: Direta Produto: 0400-Área Autorizada Unid. Medida: Hectare Região: Estado Metas Físicas Quantidade 2024 20000 2025 21000 2026 22000 2027 23000 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 45.000,00 305.000,00 350.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 58.833,00 317.000,00 375.833,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 75.000,00 345.000,00 420.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 85.000,00 355.000,00 440.000,00 Total... 263.833,00 1.322.000,00 1.585.833,00 Ação: 2503-Apoio ao Sistema Estadual de Unidade de Conservação - SEUC/RR Cód/Função: 18-Gestão Ambiental Cód/Subfunção: 542-Controle Ambiental Tipo: Atividade Unid. Executora: 18.201-FEMARH Modo Implementação: Direta SEPLAN / CGPLAN 107
-
-Produto: 0301-Atividade Realizada Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 10 2025 15 2026 20 2027 25 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 630.000,00 100.000,00 730.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 640.000,00 110.000,00 750.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 650.000,00 120.000,00 770.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 679.741,00 125.000,00 804.741,00 Total... 2.599.741,00 455.000,00 3.054.741,00 Ação: 2504-Gestão do Cadastro Ambiental Rural Cód/Função: 18-Gestão Ambiental Cód/Subfunção: 542-Controle Ambiental Tipo: Atividade Unid. Executora: 18.201-FEMARH Modo Implementação: Direta Produto: 0386-Cadastro Elaborado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 400 2025 550 2026 600 2027 700 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 480.000,00 200.000,00 680.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 490.000,00 210.000,00 700.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 500.000,00 220.000,00 720.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 515.000,00 235.000,00 750.000,00 Total... 1.985.000,00 865.000,00 2.850.000,00
+Produto: 0301-Atividade Realizada Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 10 2025 15 2026 20 2027 25 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 630.000,00 100.000,00 730.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 640.000,00 110.000,00 750.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 650.000,00 120.000,00 770.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 679.741,00 125.000,00 804.741,00 Total... 2.599.741,00 455.000,00 3.054.741,00 Ação: 2504-Gestão do Cadastro Ambiental Rural Cód/Função: 18-Gestão Ambiental Cód/Subfunção: 542-Controle Ambiental Tipo: Atividade Unid. Executora: 18.201-FEMARH Modo Implementação: Direta Produto: 0386-Cadastro Elaborado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 400 2025 550 2026 600 2027 700 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 480.000,00 200.000,00 680.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 490.000,00 210.000,00 700.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 500.000,00 220.000,00 720.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 515.000,00 235.000,00 750.000,00 Total... 1.985.000,00 865.000,00 2.850.000,00
 
 SEPLAN / CGPLAN 108
 
 Cód/Unid. Resp.: 18.301-Instituto de Terras e Colonização do Estado de Roraima Programa.: 035-Regularização Fundiária Eixo: 02-Desenvolvimento Sustentável Objetivo: Proteger a Integridade do Território do Estado mediante a Regularização Fundiária. Público Alvo: População Urbana e Rural Natureza: Setorial Tipo: Finalístico Indicador: 009-Destinação das Terras Públicas do Estado Unidade de Medida: Hectare Apurado em: 01/08/2023 Fonte: ITERAIMA Índice mais Recente: 512.248,78 2024: 230.000,00 2025: 250.000,00 2026: 270.000,00 2027: 280.000,00 Periodicidade: Anual Base Geográfica: Estadual Fórmula: Somatório das áreas regularizadas em hectares no exercício
 
-Ação: 2345-Implementação da Política de Colonização e de Assentamento Cód/Função: 21-Organização Agrária Cód/Subfunção: 632-Colonização Tipo: Atividade Unid. Executora: 18.301-ITERAIMA Modo Implementação: Direta Produto: 0343-Família Atendida Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 1250 2025 1500 2026 1750 2027 2000 Fonte: 1.501-Outros Recursos não Vinculados CO: 0150
+Ação: 2345-Implementação da Política de Colonização e de Assentamento Cód/Função: 21-Organização Agrária Cód/Subfunção: 632-Colonização Tipo: Atividade Unid. Executora: 18.301-ITERAIMA Modo Implementação: Direta Produto: 0343-Família Atendida Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 1250 2025 1500 2026 1750 2027 2000 Fonte: 1.501-Outros Recursos não Vinculados CO: 0150 Despesa Corrente Despesa de Capital Total 2024 28.335,00 0,00 28.335,00 Fonte: 1.501-Outros Recursos não Vinculados CO: 0150 Despesa Corrente Despesa de Capital Total 2025 31.335,00 0,00 31.335,00 Fonte: 1.501-Outros Recursos não Vinculados CO: 0150 Despesa Corrente Despesa de Capital Total 2026 52.000,00 0,00 52.000,00 Fonte: 1.501-Outros Recursos não Vinculados CO: 0150 Despesa Corrente Despesa de Capital Total 2027 62.000,00 0,00 62.000,00 Total... 173.670,00 0,00 173.670,00
 
-2024 28.335,00 0,00 28.335,00 Fonte: 1.501-Outros Recursos não Vinculados CO: 0150
+Fonte: 1.756-Recursos de Alienação de CO: 0000 Bens/Ativos - Administração Indireta Despesa Corrente Despesa de Capital Total 2024 0,00 365.000,00 365.000,00 Fonte: 1.756-Recursos de Alienação de CO: 0000 Bens/Ativos - Administração Indireta Despesa Corrente Despesa de Capital Total 2025 0,00 660.500,00 660.500,00 Fonte: 1.756-Recursos de Alienação de CO: 0000 Bens/Ativos - Administração Indireta Despesa Corrente Despesa de Capital Total 2026 0,00 857.394,00 857.394,00 Fonte: 1.756-Recursos de Alienação de CO: 0000 Bens/Ativos - Administração Indireta Despesa Corrente Despesa de Capital Total 2027 0,00 700.000,00 700.000,00 Total... 0,00 2.582.894,00 2.582.894,00 Ação: 2529-Implementação de TI e Comunicação para a Regularização Fundiária Cód/Função: 21-Organização Agrária Cód/Subfunção: 572-Desenvolvimento Tecnológico e Engenharia Tipo: Atividade Unid. Executora: 18.301-ITERAIMA Modo Implementação: Direta Produto: 0417-Gestão Modernizada Unid. Medida: Unidade Região: Boa Vista Metas Físicas Quantidade 2024 9 SEPLAN / CGPLAN 109
 
-2025 31.335,00 0,00 31.335,00 Fonte: 1.501-Outros Recursos não Vinculados CO: 0150
+2025 10 2026 11 2027 12 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 68.750,00 0,00 68.750,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 68.750,00 0,00 68.750,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 75.000,00 0,00 75.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 87.000,00 0,00 87.000,00 Total... 299.500,00 0,00 299.500,00
 
-2026 52.000,00 0,00 52.000,00 Fonte: 1.501-Outros Recursos não Vinculados CO: 0150
-
-2027 62.000,00 0,00 62.000,00 Total... 173.670,00 0,00 173.670,00
-
-Fonte: 1.756-Recursos de Alienação de CO: 0000 Bens/Ativos - Administração Indireta
-
-2024 0,00 365.000,00 365.000,00 Fonte: 1.756-Recursos de Alienação de CO: 0000 Bens/Ativos - Administração Indireta
-
-2025 0,00 660.500,00 660.500,00 Fonte: 1.756-Recursos de Alienação de CO: 0000 Bens/Ativos - Administração Indireta
-
-2026 0,00 857.394,00 857.394,00 Fonte: 1.756-Recursos de Alienação de CO: 0000 Bens/Ativos - Administração Indireta
-
-2027 0,00 700.000,00 700.000,00 Total... 0,00 2.582.894,00 2.582.894,00 Ação: 2529-Implementação de TI e Comunicação para a Regularização Fundiária Cód/Função: 21-Organização Agrária Cód/Subfunção: 572-Desenvolvimento Tecnológico e Engenharia Tipo: Atividade Unid. Executora: 18.301-ITERAIMA Modo Implementação: Direta Produto: 0417-Gestão Modernizada Unid. Medida: Unidade Região: Boa Vista Metas Físicas Quantidade 2024 9 SEPLAN / CGPLAN 109
-
-2025 10 2026 11 2027 12 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 68.750,00 0,00 68.750,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 68.750,00 0,00 68.750,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 75.000,00 0,00 75.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 87.000,00 0,00 87.000,00 Total... 299.500,00 0,00 299.500,00
-
-Fonte: 1.756-Recursos de Alienação de CO: 0000 Bens/Ativos - Administração Indireta
-
-2025 0,00 660.500,00 660.500,00 Fonte: 1.756-Recursos de Alienação de CO: 0000 Bens/Ativos - Administração Indireta
-
-2026 0,00 428.697,00 428.697,00 Total... 0,00 1.089.197,00 1.089.197,00 Ação: 3120-Georreferenciamento e Titulação de Lotes em Áreas Rurais Cód/Função: 21-Organização Agrária Cód/Subfunção: 127-Ordenamento Territorial Tipo: Projeto Unid. Executora: 18.301-ITERAIMA Modo Implementação: Direta Produto: 0344-Lote Rural Regularizado Unid. Medida: Unidade Região: Alto Alegre Metas Físicas Quantidade 2024 81 2025 95 2026 101 2027 118 Região: Amajarí Metas Físicas Quantidade 2024 82 2025 96 2026 124 2027 138 Região: Boa Vista Metas Físicas Quantidade 2024 157 2025 172 2026 183 2027 192 Região: Bonfim Metas Físicas Quantidade 2024 84 2025 99 2026 113 2027 124 Região: Cantá Metas Físicas Quantidade 2024 93
+Fonte: 1.756-Recursos de Alienação de CO: 0000 Bens/Ativos - Administração Indireta Despesa Corrente Despesa de Capital Total 2025 0,00 660.500,00 660.500,00 Fonte: 1.756-Recursos de Alienação de CO: 0000 Bens/Ativos - Administração Indireta Despesa Corrente Despesa de Capital Total 2026 0,00 428.697,00 428.697,00 Total... 0,00 1.089.197,00 1.089.197,00 Ação: 3120-Georreferenciamento e Titulação de Lotes em Áreas Rurais Cód/Função: 21-Organização Agrária Cód/Subfunção: 127-Ordenamento Territorial Tipo: Projeto Unid. Executora: 18.301-ITERAIMA Modo Implementação: Direta Produto: 0344-Lote Rural Regularizado Unid. Medida: Unidade Região: Alto Alegre Metas Físicas Quantidade 2024 81 2025 95 2026 101 2027 118 Região: Amajarí Metas Físicas Quantidade 2024 82 2025 96 2026 124 2027 138 Região: Boa Vista Metas Físicas Quantidade 2024 157 2025 172 2026 183 2027 192 Região: Bonfim Metas Físicas Quantidade 2024 84 2025 99 2026 113 2027 124 Região: Cantá Metas Físicas Quantidade 2024 93
 
 SEPLAN / CGPLAN 110
 
-2025 109 2026 121 2027 135 Região: Caracaraí Metas Físicas Quantidade 2024 97 2025 112 2026 128 2027 145 Região: Caroebe Metas Físicas Quantidade 2024 85 2025 152 2026 188 2027 185 Região: Iracema Metas Físicas Quantidade 2024 25 2025 29 2026 32 2027 34 Região: Mucajaí Metas Físicas Quantidade 2024 72 2025 80 2026 85 2027 102 Região: Normandia Metas Físicas Quantidade 2024 16 2025 25 2026 28 2027 32 Região: Rorainópolis Metas Físicas Quantidade 2024 50 2025 67 2026 75 2027 85 Região: São João da Baliza Metas Físicas Quantidade 2024 38 2025 42 2026 54 2027 63 Região: São Luiz Metas Físicas Quantidade 2024 28 2025 37 2026 49 2027 58 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 10.000,00 0,00 10.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 76.500,00 0,00 76.500,00
+2025 109 2026 121 2027 135 Região: Caracaraí Metas Físicas Quantidade 2024 97 2025 112 2026 128 2027 145 Região: Caroebe Metas Físicas Quantidade 2024 85 2025 152 2026 188 2027 185 Região: Iracema Metas Físicas Quantidade 2024 25 2025 29 2026 32 2027 34 Região: Mucajaí Metas Físicas Quantidade 2024 72 2025 80 2026 85 2027 102 Região: Normandia Metas Físicas Quantidade 2024 16 2025 25 2026 28 2027 32 Região: Rorainópolis Metas Físicas Quantidade 2024 50 2025 67 2026 75 2027 85 Região: São João da Baliza Metas Físicas Quantidade 2024 38 2025 42 2026 54 2027 63 Região: São Luiz Metas Físicas Quantidade 2024 28 2025 37 2026 49 2027 58 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 10.000,00 0,00 10.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 76.500,00 0,00 76.500,00
 
 SEPLAN / CGPLAN 111
 
-Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
+Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 86.444,00 0,00 86.444,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 98.444,00 0,00 98.444,00 Total... 271.388,00 0,00 271.388,00
 
-2026 86.444,00 0,00 86.444,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
+Fonte: 1.501-Outros Recursos não Vinculados CO: 0150 Despesa Corrente Despesa de Capital Total 2024 26.500,00 0,00 26.500,00 Fonte: 1.501-Outros Recursos não Vinculados CO: 0150 Despesa Corrente Despesa de Capital Total 2025 31.307,00 0,00 31.307,00 Fonte: 1.501-Outros Recursos não Vinculados CO: 0150 Despesa Corrente Despesa de Capital Total 2026 32.500,00 0,00 32.500,00 Fonte: 1.501-Outros Recursos não Vinculados CO: 0150 Despesa Corrente Despesa de Capital Total 2027 32.500,00 0,00 32.500,00 Total... 122.807,00 0,00 122.807,00
 
-2027 98.444,00 0,00 98.444,00 Total... 271.388,00 0,00 271.388,00
-
-Fonte: 1.501-Outros Recursos não Vinculados CO: 0150
-
-2024 26.500,00 0,00 26.500,00 Fonte: 1.501-Outros Recursos não Vinculados CO: 0150
-
-2025 31.307,00 0,00 31.307,00 Fonte: 1.501-Outros Recursos não Vinculados CO: 0150
-
-2026 32.500,00 0,00 32.500,00 Fonte: 1.501-Outros Recursos não Vinculados CO: 0150
-
-2027 32.500,00 0,00 32.500,00 Total... 122.807,00 0,00 122.807,00
-
-Fonte: 1.756-Recursos de Alienação de CO: 0000 Bens/Ativos - Administração Indireta
-
-2024 0,00 2.015.000,00 2.015.000,00 Fonte: 1.756-Recursos de Alienação de CO: 0000 Bens/Ativos - Administração Indireta
-
-2025 0,00 660.500,00 660.500,00 Fonte: 1.756-Recursos de Alienação de CO: 0000 Bens/Ativos - Administração Indireta
-
-2026 0,00 857.394,00 857.394,00 Fonte: 1.756-Recursos de Alienação de CO: 0000 Bens/Ativos - Administração Indireta
-
-2027 0,00 818.507,00 818.507,00 Total... 0,00 4.351.401,00 4.351.401,00 Ação: 3512-Gestão e Regularização de Áreas de Propriedade do Estado Cód/Função: 21-Organização Agrária Cód/Subfunção: 632-Colonização Tipo: Projeto Unid. Executora: 18.301-ITERAIMA Modo Implementação: Direta Produto: 0345-Lote Urbano Regularizado Unid. Medida: Unidade Região: Boa Vista Metas Físicas Quantidade 2024 850 2025 1200 2026 500 2027 600 Região: Cantá Metas Físicas Quantidade 2024 50 Região: Iracema Metas Físicas Quantidade 2024 150 2025 80 2026 50 2027 20 Região: Rorainópolis
+Fonte: 1.756-Recursos de Alienação de CO: 0000 Bens/Ativos - Administração Indireta Despesa Corrente Despesa de Capital Total 2024 0,00 2.015.000,00 2.015.000,00 Fonte: 1.756-Recursos de Alienação de CO: 0000 Bens/Ativos - Administração Indireta Despesa Corrente Despesa de Capital Total 2025 0,00 660.500,00 660.500,00 Fonte: 1.756-Recursos de Alienação de CO: 0000 Bens/Ativos - Administração Indireta Despesa Corrente Despesa de Capital Total 2026 0,00 857.394,00 857.394,00 Fonte: 1.756-Recursos de Alienação de CO: 0000 Bens/Ativos - Administração Indireta Despesa Corrente Despesa de Capital Total 2027 0,00 818.507,00 818.507,00 Total... 0,00 4.351.401,00 4.351.401,00 Ação: 3512-Gestão e Regularização de Áreas de Propriedade do Estado Cód/Função: 21-Organização Agrária Cód/Subfunção: 632-Colonização Tipo: Projeto Unid. Executora: 18.301-ITERAIMA Modo Implementação: Direta Produto: 0345-Lote Urbano Regularizado Unid. Medida: Unidade Região: Boa Vista Metas Físicas Quantidade 2024 850 2025 1200 2026 500 2027 600 Região: Cantá Metas Físicas Quantidade 2024 50 Região: Iracema Metas Físicas Quantidade 2024 150 2025 80 2026 50 2027 20 Região: Rorainópolis
 
 SEPLAN / CGPLAN 112
 
-Metas Físicas Quantidade 2024 50 2025 80 2026 20 2027 25 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
+Metas Físicas Quantidade 2024 50 2025 80 2026 20 2027 25 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 10.000,00 0,00 10.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 76.500,00 0,00 76.500,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 86.444,00 0,00 86.444,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 98.444,00 0,00 98.444,00 Total... 271.388,00 0,00 271.388,00
 
-2024 10.000,00 0,00 10.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
+Fonte: 1.501-Outros Recursos não Vinculados CO: 0150 Despesa Corrente Despesa de Capital Total 2024 27.500,00 0,00 27.500,00 Fonte: 1.501-Outros Recursos não Vinculados CO: 0150 Despesa Corrente Despesa de Capital Total 2025 28.500,00 0,00 28.500,00 Fonte: 1.501-Outros Recursos não Vinculados CO: 0150 Despesa Corrente Despesa de Capital Total 2026 22.500,00 0,00 22.500,00 Fonte: 1.501-Outros Recursos não Vinculados CO: 0150 Despesa Corrente Despesa de Capital Total 2027 32.500,00 0,00 32.500,00 Total... 111.000,00 0,00 111.000,00
 
-2025 76.500,00 0,00 76.500,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
+Fonte: 1.756-Recursos de Alienação de CO: 0000 Bens/Ativos - Administração Indireta Despesa Corrente Despesa de Capital Total 2024 0,00 620.000,00 620.000,00 Fonte: 1.756-Recursos de Alienação de CO: 0000 Bens/Ativos - Administração Indireta Despesa Corrente Despesa de Capital Total 2025 0,00 660.500,00 660.500,00 Fonte: 1.756-Recursos de Alienação de CO: 0000 Bens/Ativos - Administração Indireta Despesa Corrente Despesa de Capital Total 2026 0,00 857.394,00 857.394,00 Fonte: 1.756-Recursos de Alienação de CO: 0000 Bens/Ativos - Administração Indireta Despesa Corrente Despesa de Capital Total 2027 0,00 818.507,00 818.507,00 Total... 0,00 2.956.401,00 2.956.401,00 Ação: 3570-Ampliação da Sede do ITERAIMA Cód/Função: 21-Organização Agrária Cód/Subfunção: 122-Administração Geral Tipo: Projeto Unid. Executora: 18.301-ITERAIMA Modo Implementação: Direta Produto: 0409-Sede Ampliada Unid. Medida: Percentual Região: Boa Vista Metas Físicas Quantidade 2024 40 2025 60 SEPLAN / CGPLAN 113
 
-2026 86.444,00 0,00 86.444,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 98.444,00 0,00 98.444,00 Total... 271.388,00 0,00 271.388,00
-
-Fonte: 1.501-Outros Recursos não Vinculados CO: 0150
-
-2024 27.500,00 0,00 27.500,00 Fonte: 1.501-Outros Recursos não Vinculados CO: 0150
-
-2025 28.500,00 0,00 28.500,00 Fonte: 1.501-Outros Recursos não Vinculados CO: 0150
-
-2026 22.500,00 0,00 22.500,00 Fonte: 1.501-Outros Recursos não Vinculados CO: 0150
-
-2027 32.500,00 0,00 32.500,00 Total... 111.000,00 0,00 111.000,00
-
-Fonte: 1.756-Recursos de Alienação de CO: 0000 Bens/Ativos - Administração Indireta
-
-2024 0,00 620.000,00 620.000,00 Fonte: 1.756-Recursos de Alienação de CO: 0000 Bens/Ativos - Administração Indireta
-
-2025 0,00 660.500,00 660.500,00 Fonte: 1.756-Recursos de Alienação de CO: 0000 Bens/Ativos - Administração Indireta
-
-2026 0,00 857.394,00 857.394,00 Fonte: 1.756-Recursos de Alienação de CO: 0000 Bens/Ativos - Administração Indireta
-
-2027 0,00 818.507,00 818.507,00 Total... 0,00 2.956.401,00 2.956.401,00 Ação: 3570-Ampliação da Sede do ITERAIMA Cód/Função: 21-Organização Agrária Cód/Subfunção: 122-Administração Geral Tipo: Projeto Unid. Executora: 18.301-ITERAIMA Modo Implementação: Direta Produto: 0409-Sede Ampliada Unid. Medida: Percentual Região: Boa Vista Metas Físicas Quantidade 2024 40 2025 60 SEPLAN / CGPLAN 113
-
-Fonte: 1.756-Recursos de Alienação de CO: 0000 Bens/Ativos - Administração Indireta
-
-2024 0,00 1.000.000,00 1.000.000,00 Fonte: 1.756-Recursos de Alienação de CO: 0000 Bens/Ativos - Administração Indireta
-
-2025 0,00 1.500.000,00 1.500.000,00 Total... 0,00 2.500.000,00 2.500.000,00
+Fonte: 1.756-Recursos de Alienação de CO: 0000 Bens/Ativos - Administração Indireta Despesa Corrente Despesa de Capital Total 2024 0,00 1.000.000,00 1.000.000,00 Fonte: 1.756-Recursos de Alienação de CO: 0000 Bens/Ativos - Administração Indireta Despesa Corrente Despesa de Capital Total 2025 0,00 1.500.000,00 1.500.000,00 Total... 0,00 2.500.000,00 2.500.000,00
 
 SEPLAN / CGPLAN 114
 
 Cód/Unid. Resp.: 18.302-Agência de Defesa Agropecuária do Estado de Roraima Programa.: 033-Defesa Agropecuária Eixo: 02-Desenvolvimento Sustentável Objetivo: Promover a sanidade animal e vegetal, garantindo a saúde pública. Público Alvo: População em Geral Natureza: Setorial Tipo: Finalístico Indicador: 031-Taxa de Propriedades Fiscalizadas Unidade de Medida: Percentual Apurado em: 30/12/2018 Fonte: ADERR Índice mais Recente: 18,36 2024: 20,00 2025: 20,00 2026: 20,00 2027: 20,00 Periodicidade: Anual Base Geográfica: Estadual Fórmula: Propriedades fiscalizadas / Propriedades cadastradas - 1 x 100
 
-Ação: 2379-Inspeção e Fiscalização de Produtos de Origem Animal Cód/Função: 20-Agricultura Cód/Subfunção: 609-Defesa Agropecuária Tipo: Atividade Unid. Executora: 18.302-ADERR Modo Implementação: Direta Produto: 0295-Inspeção/Fiscalização Realizada Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 1715 2025 1732 2026 1744 2027 1747 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
+Ação: 2379-Inspeção e Fiscalização de Produtos de Origem Animal Cód/Função: 20-Agricultura Cód/Subfunção: 609-Defesa Agropecuária Tipo: Atividade Unid. Executora: 18.302-ADERR Modo Implementação: Direta Produto: 0295-Inspeção/Fiscalização Realizada Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 1715 2025 1732 2026 1744 2027 1747 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 179.200,00 300.000,00 479.200,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 96.000,00 0,00 96.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 96.000,00 0,00 96.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 96.000,00 0,00 96.000,00 Total... 467.200,00 300.000,00 767.200,00
 
-2024 179.200,00 300.000,00 479.200,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 96.000,00 0,00 96.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 96.000,00 0,00 96.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 96.000,00 0,00 96.000,00 Total... 467.200,00 300.000,00 767.200,00
-
-Fonte: 1.501-Outros Recursos não Vinculados CO: 0150
-
-2024 186.643,00 50.000,00 236.643,00 Fonte: 1.501-Outros Recursos não Vinculados CO: 0150
-
-2025 245.046,00 0,00 245.046,00 Fonte: 1.501-Outros Recursos não Vinculados CO: 0150
-
-2026 253.623,00 0,00 253.623,00 Fonte: 1.501-Outros Recursos não Vinculados CO: 0150
-
-2027 232.501,00 30.000,00 262.501,00 Total... 917.813,00 80.000,00 997.813,00 Ação: 2380-Serviços de Inspeção e Fiscalização Vegetal Cód/Função: 20-Agricultura Cód/Subfunção: 609-Defesa Agropecuária Tipo: Atividade Unid. Executora: 18.302-ADERR Modo Implementação: Direta Produto: 0078-Inspeção Realizada Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 252201
+Fonte: 1.501-Outros Recursos não Vinculados CO: 0150 Despesa Corrente Despesa de Capital Total 2024 186.643,00 50.000,00 236.643,00 Fonte: 1.501-Outros Recursos não Vinculados CO: 0150 Despesa Corrente Despesa de Capital Total 2025 245.046,00 0,00 245.046,00 Fonte: 1.501-Outros Recursos não Vinculados CO: 0150 Despesa Corrente Despesa de Capital Total 2026 253.623,00 0,00 253.623,00 Fonte: 1.501-Outros Recursos não Vinculados CO: 0150 Despesa Corrente Despesa de Capital Total 2027 232.501,00 30.000,00 262.501,00 Total... 917.813,00 80.000,00 997.813,00 Ação: 2380-Serviços de Inspeção e Fiscalização Vegetal Cód/Função: 20-Agricultura Cód/Subfunção: 609-Defesa Agropecuária Tipo: Atividade Unid. Executora: 18.302-ADERR Modo Implementação: Direta Produto: 0078-Inspeção Realizada Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 252201
 
 SEPLAN / CGPLAN 115
 
-2025 261882 2026 262433 2027 313098 Fonte: 1.501-Outros Recursos não Vinculados CO: 0150
+2025 261882 2026 262433 2027 313098 Fonte: 1.501-Outros Recursos não Vinculados CO: 0150 Despesa Corrente Despesa de Capital Total 2024 745.388,00 158.579,00 903.967,00 Fonte: 1.501-Outros Recursos não Vinculados CO: 0150 Despesa Corrente Despesa de Capital Total 2025 712.311,00 223.746,00 936.057,00 Fonte: 1.501-Outros Recursos não Vinculados CO: 0150 Despesa Corrente Despesa de Capital Total 2026 783.107,00 185.712,00 968.819,00 Fonte: 1.501-Outros Recursos não Vinculados CO: 0150 Despesa Corrente Despesa de Capital Total 2027 752.015,00 250.712,00 1.002.727,00 Total... 2.992.821,00 818.749,00 3.811.570,00 Ação: 2381-Defesa Sanitária Animal Cód/Função: 20-Agricultura Cód/Subfunção: 609-Defesa Agropecuária Tipo: Atividade Unid. Executora: 18.302-ADERR Modo Implementação: Direta Produto: 0295-Inspeção/Fiscalização Realizada Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 19812 2025 19800 2026 18723 2027 18909 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 1.310.400,00 0,00 1.310.400,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 1.344.000,00 0,00 1.344.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 1.344.000,00 0,00 1.344.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 1.344.000,00 0,00 1.344.000,00 Total... 5.342.400,00 0,00 5.342.400,00
 
-2024 745.388,00 158.579,00 903.967,00 Fonte: 1.501-Outros Recursos não Vinculados CO: 0150
-
-2025 712.311,00 223.746,00 936.057,00 Fonte: 1.501-Outros Recursos não Vinculados CO: 0150
-
-2026 783.107,00 185.712,00 968.819,00 Fonte: 1.501-Outros Recursos não Vinculados CO: 0150
-
-2027 752.015,00 250.712,00 1.002.727,00 Total... 2.992.821,00 818.749,00 3.811.570,00 Ação: 2381-Defesa Sanitária Animal Cód/Função: 20-Agricultura Cód/Subfunção: 609-Defesa Agropecuária Tipo: Atividade Unid. Executora: 18.302-ADERR Modo Implementação: Direta Produto: 0295-Inspeção/Fiscalização Realizada Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 19812 2025 19800 2026 18723 2027 18909 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 1.310.400,00 0,00 1.310.400,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 1.344.000,00 0,00 1.344.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 1.344.000,00 0,00 1.344.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 1.344.000,00 0,00 1.344.000,00 Total... 5.342.400,00 0,00 5.342.400,00
-
-Fonte: 1.501-Outros Recursos não Vinculados CO: 0150
-
-2024 903.968,00 0,00 903.968,00 Fonte: 1.501-Outros Recursos não Vinculados CO: 0150
-
-2025 936.058,00 0,00 936.058,00 Fonte: 1.501-Outros Recursos não Vinculados CO: 0150
-
-2026 968.820,00 0,00 968.820,00 Fonte: 1.501-Outros Recursos não Vinculados CO: 0150
-
-2027 1.002.728,00 0,00 1.002.728,00 Total... 3.811.574,00 0,00 3.811.574,00
+Fonte: 1.501-Outros Recursos não Vinculados CO: 0150 Despesa Corrente Despesa de Capital Total 2024 903.968,00 0,00 903.968,00 Fonte: 1.501-Outros Recursos não Vinculados CO: 0150 Despesa Corrente Despesa de Capital Total 2025 936.058,00 0,00 936.058,00 Fonte: 1.501-Outros Recursos não Vinculados CO: 0150 Despesa Corrente Despesa de Capital Total 2026 968.820,00 0,00 968.820,00 Fonte: 1.501-Outros Recursos não Vinculados CO: 0150 Despesa Corrente Despesa de Capital Total 2027 1.002.728,00 0,00 1.002.728,00 Total... 3.811.574,00 0,00 3.811.574,00
 
 SEPLAN / CGPLAN 116
 
 Cód/Unid. Resp.: 18.303-Instituto de Assistência Técnica e Extensão Rural do Estado de Roraima - IATER Programa.: 058-Assistência Técnica e Extensão Rural Eixo: 02-Desenvolvimento Sustentável Objetivo: Desenvolver processos permanentes e construtivistas, visando a formação de competências, mudanças de atitudes e procedimentos dos atores sociais, objetivando melhoria da qualidade de vida e do desenvolvimento rural sustentável. Público Alvo: Agricultores familiares Natureza: Multisetorial Tipo: Finalístico Indicador: 035-Taxa de Agricultores Atendidos Unidade de Medida: Percentual Apurado em: 31/12/2022 Fonte: IATER-RR Índice mais Recente: 65,00 2024: 65,00 2025: 65,00 2026: 65,00 2027: 65,00 Periodicidade: Anual Base Geográfica: Estadual Fórmula: Número total de atendimentos a agricultores / número total de agricultores x 100
 
-Ação: 2209-Implementação dos Serviços de Assistência Técnica e Extensão Rural Cód/Função: 20-Agricultura Cód/Subfunção: 606-Extensão Rural Tipo: Atividade Unid. Executora: 18.303-IATER-RR Modo Implementação: Direta Produto: 0145-Produtor Assistido Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 42 2025 42 2026 42 2027 42 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
+Ação: 2209-Implementação dos Serviços de Assistência Técnica e Extensão Rural Cód/Função: 20-Agricultura Cód/Subfunção: 606-Extensão Rural Tipo: Atividade Unid. Executora: 18.303-IATER-RR Modo Implementação: Direta Produto: 0145-Produtor Assistido Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 42 2025 42 2026 42 2027 42 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 10.198.363,50 1.348.000,00 11.546.363,50 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 4.742.400,00 350.000,00 5.092.400,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 4.742.400,00 350.000,00 5.092.400,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 4.742.400,00 350.000,00 5.092.400,00 Total... 24.425.563,50 2.398.000,00 26.823.563,50 Ação: 2283-Apoio a Produção e Difusão de Tecnologias Agropecuárias Cód/Função: 20-Agricultura Cód/Subfunção: 606-Extensão Rural Tipo: Atividade Unid. Executora: 18.303-IATER-RR Modo Implementação: Direta Produto: 0411-Produtor Atendido Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 3000 2025 3000 2026 3000 2027 3000 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 35.124.200,00 4.400.000,00 39.524.200,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 34.995.817,00 400.000,00 35.395.817,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 36.906.580,00 400.000,00 37.306.580,00 SEPLAN / CGPLAN 117
 
-2024 10.198.363,50 1.348.000,00 11.546.363,50 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 4.742.400,00 350.000,00 5.092.400,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 4.742.400,00 350.000,00 5.092.400,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 4.742.400,00 350.000,00 5.092.400,00 Total... 24.425.563,50 2.398.000,00 26.823.563,50 Ação: 2283-Apoio a Produção e Difusão de Tecnologias Agropecuárias Cód/Função: 20-Agricultura Cód/Subfunção: 606-Extensão Rural Tipo: Atividade Unid. Executora: 18.303-IATER-RR Modo Implementação: Direta Produto: 0411-Produtor Atendido Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 3000 2025 3000 2026 3000 2027 3000 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 35.124.200,00 4.400.000,00 39.524.200,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 34.995.817,00 400.000,00 35.395.817,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 36.906.580,00 400.000,00 37.306.580,00 SEPLAN / CGPLAN 117
-
-Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 38.884.219,00 400.000,00 39.284.219,00 Total... 145.910.816,00 5.600.000,00 151.510.816,00 Ação: 2382-Operacionalização do Fundo Especial da Assistência Técnica e Extensão Rural Cód/Função: 20-Agricultura Cód/Subfunção: 606-Extensão Rural Tipo: Atividade Unid. Executora: 18.601-FUNDATER-RR Modo Implementação: Direta Produto: 0070-Fundo Operacionalizado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 230 2025 230 2026 230 2027 230 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000
-
-2024 1.340,00 260,00 1.600,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000
-
-2025 1.397,00 260,00 1.657,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000
-
-2026 1.455,00 260,00 1.715,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000
-
-2027 1.515,00 260,00 1.775,00 Total... 5.707,00 1.040,00 6.747,00 Ação: 3387-Fortalecimento das Unidades de Assistência Técnica e Extensão Rural Cód/Função: 20-Agricultura Cód/Subfunção: 606-Extensão Rural Tipo: Projeto Unid. Executora: 18.303-IATER-RR Modo Implementação: Direta Produto: 0219-Unidade Atendida Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 50 2025 50 2026 50 2027 50 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 1.854.400,00 1.000.000,00 2.854.400,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 1.854.400,00 1.000.000,00 2.854.400,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 1.854.400,00 1.000.000,00 2.854.400,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 1.854.400,00 1.000.000,00 2.854.400,00 Total... 7.417.600,00 4.000.000,00 11.417.600,00
+Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 38.884.219,00 400.000,00 39.284.219,00 Total... 145.910.816,00 5.600.000,00 151.510.816,00 Ação: 2382-Operacionalização do Fundo Especial da Assistência Técnica e Extensão Rural Cód/Função: 20-Agricultura Cód/Subfunção: 606-Extensão Rural Tipo: Atividade Unid. Executora: 18.601-FUNDATER-RR Modo Implementação: Direta Produto: 0070-Fundo Operacionalizado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 230 2025 230 2026 230 2027 230 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000 Despesa Corrente Despesa de Capital Total 2024 1.340,00 260,00 1.600,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000 Despesa Corrente Despesa de Capital Total 2025 1.397,00 260,00 1.657,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000 Despesa Corrente Despesa de Capital Total 2026 1.455,00 260,00 1.715,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000 Despesa Corrente Despesa de Capital Total 2027 1.515,00 260,00 1.775,00 Total... 5.707,00 1.040,00 6.747,00 Ação: 3387-Fortalecimento das Unidades de Assistência Técnica e Extensão Rural Cód/Função: 20-Agricultura Cód/Subfunção: 606-Extensão Rural Tipo: Projeto Unid. Executora: 18.303-IATER-RR Modo Implementação: Direta Produto: 0219-Unidade Atendida Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 50 2025 50 2026 50 2027 50 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 1.854.400,00 1.000.000,00 2.854.400,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 1.854.400,00 1.000.000,00 2.854.400,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 1.854.400,00 1.000.000,00 2.854.400,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 1.854.400,00 1.000.000,00 2.854.400,00 Total... 7.417.600,00 4.000.000,00 11.417.600,00
 
 SEPLAN / CGPLAN 118
 
 Cód/Unid. Resp.: 18.501-Companhia de Desenvolvimento de Roraima Programa.: 053-Programa Estadual de Habitação Eixo: 03-Bem Estar Objetivo: Permitir o acesso à moradia, visando a redução do déficit habitacional. Público Alvo: Famílias sem moradia própria Natureza: Setorial Tipo: Finalístico Indicador: 064-Taxa de Redução do Déficit Habitacional Unidade de Medida: Percentual Apurado em: 30/12/2020 Fonte: CODESAIMA Índice mais Recente: 10,50 2024: 9,60 Periodicidade: Anual Base Geográfica: Estadual Fórmula: (Quantidade de obras de construção e melhoria habitacionais realizadas/Déficit habitacional estadual) X 100 Indicador: 079-Taxa de Moradias Regularizadas Unidade de Medida: Percentual Apurado em: 30/11/2022 Fonte: CODESAIMA Índice mais Recente: 8,47 2024: 11,10 2025: 11,10 2026: 11,10 2027: 11,10 Periodicidade: Anual Base Geográfica: Estadual Fórmula: (Quantidade de Moradias Regularizadas / Número de Moradias Irregulares da Carteira Imobiliária da CODESAIMA) x 100 Indicador: 087-Taxa de Melhorias Habitacionais Unidade de Medida: Percentual Apurado em: 17/08/2023 Fonte: CODESAIMA e ESUS Índice mais Recente: 0,00 2024: 4,39 2025: 4,98 2026: 5,57 2027: 6,15 Periodicidade: Anual Base Geográfica: Estadual Fórmula: (Quantidade de Melhorias Habitacionais Realizadas/Déficit Habitacional de Domicílios Precários de Roraima)x 100
 
-Ação: 2301-Apoio das Atividades do Setor Habitacional Cód/Função: 16-Habitação Cód/Subfunção: 482-Habitação Urbana Tipo: Atividade Unid. Executora: 18.501-CODESAIMA Modo Implementação: Direta Produto: 0357-Mutuário Atendido Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 500 2025 500 2026 500 2027 500 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
+Ação: 2301-Apoio das Atividades do Setor Habitacional Cód/Função: 16-Habitação Cód/Subfunção: 482-Habitação Urbana Tipo: Atividade Unid. Executora: 18.501-CODESAIMA Modo Implementação: Direta Produto: 0357-Mutuário Atendido Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 500 2025 500 2026 500 2027 500 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 1.130.000,00 0,00 1.130.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 1.230.000,00 0,00 1.230.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 1.250.000,00 0,00 1.250.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 1.250.000,00 0,00 1.250.000,00 Total... 4.860.000,00 0,00 4.860.000,00 Ação: 3172-Construção e Melhoria de Unidades Habitacionais Cód/Função: 16-Habitação Cód/Subfunção: 482-Habitação Urbana Tipo: Projeto Unid. Executora: 18.501-CODESAIMA Modo Implementação: Direta Produto: 0385-Unidade Habitacional Atendida Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 1500 2025 1700 2026 1900 2027 2100 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos SEPLAN / CGPLAN 119
 
-2024 1.130.000,00 0,00 1.130.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 1.230.000,00 0,00 1.230.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 1.250.000,00 0,00 1.250.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 1.250.000,00 0,00 1.250.000,00 Total... 4.860.000,00 0,00 4.860.000,00 Ação: 3172-Construção e Melhoria de Unidades Habitacionais Cód/Função: 16-Habitação Cód/Subfunção: 482-Habitação Urbana Tipo: Projeto Unid. Executora: 18.501-CODESAIMA Modo Implementação: Direta Produto: 0385-Unidade Habitacional Atendida Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 1500 2025 1700 2026 1900 2027 2100 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos SEPLAN / CGPLAN 119
-
-2024 6.470.000,00 0,00 6.470.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 6.940.000,00 0,00 6.940.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 7.410.000,00 0,00 7.410.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 7.820.000,00 0,00 7.820.000,00 Total... 28.640.000,00 0,00 28.640.000,00
+Despesa Corrente Despesa de Capital Total 2024 6.470.000,00 0,00 6.470.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 6.940.000,00 0,00 6.940.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 7.410.000,00 0,00 7.410.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 7.820.000,00 0,00 7.820.000,00 Total... 28.640.000,00 0,00 28.640.000,00
 
 SEPLAN / CGPLAN 120
 
 Cód/Unid. Resp.: 19.102-Corpo de Bombeiros Militar do Estado de Roraima Programa.: 012-Prevenção, Combate a Sinistro e Defesa Civil ao Cidadão Eixo: 07-Segurança Objetivo: Prestar socorro à população, prevenir e minimizar desastres. Público Alvo: População do Estado de Roraima Natureza: Setorial Tipo: Finalístico Indicador: 076-Taxa de Ocorrências atendidas no Estado Unidade de Medida: Percentual Apurado em: 20/12/2022 Fonte: DIE/CBMRR Índice mais Recente: 93,00 2024: 92,00 2025: 93,00 2026: 94,00 2027: 95,00 Periodicidade: Anual Base Geográfica: Estadual Fórmula: Atendimentos Realizados / Solicitações de Atendimentos X100
 
-Ação: 2016-Execução das Atividades de Defesa Civil Cód/Função: 06-Segurança Pública Cód/Subfunção: 182-Defesa Civil Tipo: Atividade Unid. Executora: 19.102-CBMRR Modo Implementação: Direta Produto: 0346-Operações Realizadas Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 4 2025 4 2026 4 2027 4 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 3.953.200,00 0,00 3.953.200,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 4.093.538,00 0,00 4.093.538,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 4.236.812,00 0,00 4.236.812,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 4.385.100,00 0,00 4.385.100,00 Total... 16.668.650,00 0,00 16.668.650,00 Ação: 2050-Prevenção e Combate a Sinistros Cód/Função: 06-Segurança Pública Cód/Subfunção: 182-Defesa Civil Tipo: Atividade Unid. Executora: 19.102-CBMRR Modo Implementação: Direta Produto: 0103-Ocorrencias Atendidas Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 8000 2025 9300 2026 10700 2027 12000 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 1.115.000,00 0,00 1.115.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 1.154.583,00 0,00 1.154.583,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 1.194.992,00 0,00 1.194.992,00
+Ação: 2016-Execução das Atividades de Defesa Civil Cód/Função: 06-Segurança Pública Cód/Subfunção: 182-Defesa Civil Tipo: Atividade Unid. Executora: 19.102-CBMRR Modo Implementação: Direta Produto: 0346-Operações Realizadas Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 4 2025 4 2026 4 2027 4 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 3.953.200,00 0,00 3.953.200,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 4.093.538,00 0,00 4.093.538,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 4.236.812,00 0,00 4.236.812,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 4.385.100,00 0,00 4.385.100,00 Total... 16.668.650,00 0,00 16.668.650,00 Ação: 2050-Prevenção e Combate a Sinistros Cód/Função: 06-Segurança Pública Cód/Subfunção: 182-Defesa Civil Tipo: Atividade Unid. Executora: 19.102-CBMRR Modo Implementação: Direta Produto: 0103-Ocorrencias Atendidas Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 8000 2025 9300 2026 10700 2027 12000 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 1.115.000,00 0,00 1.115.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 1.154.583,00 0,00 1.154.583,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 1.194.992,00 0,00 1.194.992,00
 
 SEPLAN / CGPLAN 121
 
-Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
+Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 1.236.816,00 0,00 1.236.816,00 Total... 4.701.391,00 0,00 4.701.391,00
 
-2027 1.236.816,00 0,00 1.236.816,00 Total... 4.701.391,00 0,00 4.701.391,00
-
-Fonte: 1.703-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres de outras Entidades
-
-2024 150.000,00 50.000,00 200.000,00 Fonte: 1.703-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres de outras Entidades
-
-2025 155.325,00 51.775,00 207.100,00 Fonte: 1.703-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres de outras Entidades
-
-2026 160.761,00 53.588,00 214.349,00 Fonte: 1.703-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres de outras Entidades
-
-2027 166.388,00 55.463,00 221.851,00 Total... 632.474,00 210.826,00 843.300,00 Ação: 2368-Reforma das Unidades de Bombeiros Militares Cód/Função: 06-Segurança Pública Cód/Subfunção: 182-Defesa Civil Tipo: Atividade Unid. Executora: 19.102-CBMRR Modo Implementação: Direta Produto: 0224-Unidade Reformada Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 1 2025 1 2026 1 2027 1 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 2.400.000,00 0,00 2.400.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 2.485.200,00 0,00 2.485.200,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 2.572.182,00 0,00 2.572.182,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 2.662.208,00 0,00 2.662.208,00 Total... 10.119.590,00 0,00 10.119.590,00 Ação: 2449-Operacionalização do Fundo de Reequipamento do CBMRR - FREBOM/RR Cód/Função: 06-Segurança Pública Cód/Subfunção: 182-Defesa Civil Tipo: Atividade Unid. Executora: 19.601-FREBOM Modo Implementação: Direta Produto: 0070-Fundo Operacionalizado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 1 2025 1 2026 1
+Fonte: 1.703-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres de outras Entidades Despesa Corrente Despesa de Capital Total 2024 150.000,00 50.000,00 200.000,00 Fonte: 1.703-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres de outras Entidades Despesa Corrente Despesa de Capital Total 2025 155.325,00 51.775,00 207.100,00 Fonte: 1.703-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres de outras Entidades Despesa Corrente Despesa de Capital Total 2026 160.761,00 53.588,00 214.349,00 Fonte: 1.703-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres de outras Entidades Despesa Corrente Despesa de Capital Total 2027 166.388,00 55.463,00 221.851,00 Total... 632.474,00 210.826,00 843.300,00 Ação: 2368-Reforma das Unidades de Bombeiros Militares Cód/Função: 06-Segurança Pública Cód/Subfunção: 182-Defesa Civil Tipo: Atividade Unid. Executora: 19.102-CBMRR Modo Implementação: Direta Produto: 0224-Unidade Reformada Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 1 2025 1 2026 1 2027 1 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 2.400.000,00 0,00 2.400.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 2.485.200,00 0,00 2.485.200,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 2.572.182,00 0,00 2.572.182,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 2.662.208,00 0,00 2.662.208,00 Total... 10.119.590,00 0,00 10.119.590,00 Ação: 2449-Operacionalização do Fundo de Reequipamento do CBMRR - FREBOM/RR Cód/Função: 06-Segurança Pública Cód/Subfunção: 182-Defesa Civil Tipo: Atividade Unid. Executora: 19.601-FREBOM Modo Implementação: Direta Produto: 0070-Fundo Operacionalizado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 1 2025 1 2026 1
 
 SEPLAN / CGPLAN 122
 
-2027 1 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000
-
-2024 1.566.231,00 306.232,00 1.872.463,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000
-
-2025 1.621.832,00 317.103,00 1.938.935,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000
-
-2026 1.679.407,00 327.391,00 2.006.798,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000
-
-2027 1.739.026,00 338.010,00 2.077.036,00 Total... 6.606.496,00 1.288.736,00 7.895.232,00 Ação: 2519-Suporte Pré-Hospitalar e Proteção à Vida Cód/Função: 06-Segurança Pública Cód/Subfunção: 182-Defesa Civil Tipo: Atividade Unid. Executora: 19.102-CBMRR Modo Implementação: Direta Produto: 0406-Vítima Atendida Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 2500 2025 3000 2026 3500 2027 4000 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 300.000,00 100.000,00 400.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 310.650,00 103.550,00 414.200,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 321.522,00 107.175,00 428.697,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 332.776,00 110.925,00 443.701,00 Total... 1.264.948,00 421.650,00 1.686.598,00 Ação: 2520-Valorização Profissional e Qualidade de Vida Cód/Função: 06-Segurança Pública Cód/Subfunção: 182-Defesa Civil Tipo: Atividade Unid. Executora: 19.102-CBMRR Modo Implementação: Direta Produto: 0407-Atendimento Realizado Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 6800 2025 6900 2026 7000 2027 7100 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 350.000,00 50.000,00 400.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 362.425,00 51.775,00 414.200,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
+2027 1 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000 Despesa Corrente Despesa de Capital Total 2024 1.566.231,00 306.232,00 1.872.463,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000 Despesa Corrente Despesa de Capital Total 2025 1.621.832,00 317.103,00 1.938.935,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000 Despesa Corrente Despesa de Capital Total 2026 1.679.407,00 327.391,00 2.006.798,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000 Despesa Corrente Despesa de Capital Total 2027 1.739.026,00 338.010,00 2.077.036,00 Total... 6.606.496,00 1.288.736,00 7.895.232,00 Ação: 2519-Suporte Pré-Hospitalar e Proteção à Vida Cód/Função: 06-Segurança Pública Cód/Subfunção: 182-Defesa Civil Tipo: Atividade Unid. Executora: 19.102-CBMRR Modo Implementação: Direta Produto: 0406-Vítima Atendida Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 2500 2025 3000 2026 3500 2027 4000 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 300.000,00 100.000,00 400.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 310.650,00 103.550,00 414.200,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 321.522,00 107.175,00 428.697,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 332.776,00 110.925,00 443.701,00 Total... 1.264.948,00 421.650,00 1.686.598,00 Ação: 2520-Valorização Profissional e Qualidade de Vida Cód/Função: 06-Segurança Pública Cód/Subfunção: 182-Defesa Civil Tipo: Atividade Unid. Executora: 19.102-CBMRR Modo Implementação: Direta Produto: 0407-Atendimento Realizado Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 6800 2025 6900 2026 7000 2027 7100 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 350.000,00 50.000,00 400.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 362.425,00 51.775,00 414.200,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
 
 SEPLAN / CGPLAN 123
 
-2026 375.109,00 53.588,00 428.697,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 388.238,00 55.463,00 443.701,00 Total... 1.475.772,00 210.826,00 1.686.598,00 Ação: 2521-Ações Sociais do Corpo de Bombeiro Militar de Roraima Cód/Função: 06-Segurança Pública Cód/Subfunção: 182-Defesa Civil Tipo: Atividade Unid. Executora: 19.102-CBMRR Modo Implementação: Direta Produto: 0113-Pessoa Atendida Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 12300 2025 12400 2026 12500 2027 12600 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 300.000,00 100.000,00 400.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 310.650,00 103.550,00 414.200,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 321.522,00 107.175,00 428.697,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 332.776,00 110.925,00 443.701,00 Total... 1.264.948,00 421.650,00 1.686.598,00 Ação: 3477-Construção das Unidades de Bombeiros Militares Cód/Função: 06-Segurança Pública Cód/Subfunção: 182-Defesa Civil Tipo: Projeto Unid. Executora: 19.102-CBMRR Modo Implementação: Direta Produto: 0220-Unidade Construída Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 4 2025 1 2026 1 2027 1 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 0,00 2.617.410,00 2.617.410,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 0,00 2.710.330,00 2.710.330,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 0,00 2.805.189,00 2.805.189,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 0,00 2.903.371,00 2.903.371,00 Total... 0,00 11.036.300,00 11.036.300,00 Ação: 3495-Ampliação das Unidades de Bombeiros Militares
+Despesa Corrente Despesa de Capital Total 2026 375.109,00 53.588,00 428.697,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 388.238,00 55.463,00 443.701,00 Total... 1.475.772,00 210.826,00 1.686.598,00 Ação: 2521-Ações Sociais do Corpo de Bombeiro Militar de Roraima Cód/Função: 06-Segurança Pública Cód/Subfunção: 182-Defesa Civil Tipo: Atividade Unid. Executora: 19.102-CBMRR Modo Implementação: Direta Produto: 0113-Pessoa Atendida Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 12300 2025 12400 2026 12500 2027 12600 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 300.000,00 100.000,00 400.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 310.650,00 103.550,00 414.200,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 321.522,00 107.175,00 428.697,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 332.776,00 110.925,00 443.701,00 Total... 1.264.948,00 421.650,00 1.686.598,00 Ação: 3477-Construção das Unidades de Bombeiros Militares Cód/Função: 06-Segurança Pública Cód/Subfunção: 182-Defesa Civil Tipo: Projeto Unid. Executora: 19.102-CBMRR Modo Implementação: Direta Produto: 0220-Unidade Construída Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 4 2025 1 2026 1 2027 1 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 0,00 2.617.410,00 2.617.410,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 0,00 2.710.330,00 2.710.330,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 0,00 2.805.189,00 2.805.189,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 0,00 2.903.371,00 2.903.371,00 Total... 0,00 11.036.300,00 11.036.300,00 Ação: 3495-Ampliação das Unidades de Bombeiros Militares
 
 SEPLAN / CGPLAN 124
 
-Cód/Função: 06-Segurança Pública Cód/Subfunção: 182-Defesa Civil Tipo: Projeto Unid. Executora: 19.102-CBMRR Modo Implementação: Direta Produto: 0214-Unidade Ampliada Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 1 2025 1 2026 1 2027 1 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 0,00 351.000,00 351.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 0,00 363.460,00 363.460,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 0,00 376.181,00 376.181,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 0,00 389.347,00 389.347,00 Total... 0,00 1.479.988,00 1.479.988,00
+Cód/Função: 06-Segurança Pública Cód/Subfunção: 182-Defesa Civil Tipo: Projeto Unid. Executora: 19.102-CBMRR Modo Implementação: Direta Produto: 0214-Unidade Ampliada Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 1 2025 1 2026 1 2027 1 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 0,00 351.000,00 351.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 0,00 363.460,00 363.460,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 0,00 376.181,00 376.181,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 0,00 389.347,00 389.347,00 Total... 0,00 1.479.988,00 1.479.988,00
 
 SEPLAN / CGPLAN 125
 
 Cód/Unid. Resp.: 20.601-Fundo Estadual de Saúde Programa.: 038-Vigilância em Saúde Eixo: 05-Saúde Objetivo: Fortalecer o processo de promoção, prevenção, recuperação, controle e avaliação da saúde, por meio de implementação das políticas estratégicas da vigilância em saúde. Público Alvo: População do Estado Natureza: Setorial Tipo: Finalístico Indicador: 026-Taxa de metas alcançadas por política de saúde Unidade de Medida: Percentual Apurado em: 28/02/2019 Fonte: SESAU Índice mais Recente: 73,00 2024: 75,00 Periodicidade: Anual Base Geográfica: Estadual Fórmula: Número de metas alcançadas por políticas de saúde/Número de metas pactuadas e programadas x 100 Indicador: 086-Municípios que Alcançaram as Metas da Vigilância em Saúde no PQA-VS Unidade de Medida: Unidade Apurado em: 31/12/2021 Fonte: SESAU/CGVS Índice mais Recente: 11,00 2024: 11,00 2025: 12,00 2026: 13,00 2027: 13,00 Periodicidade: Anual Base Geográfica: Estadual Fórmula: Número total de municípios que alcançaram no mínimo 70% das metas do Programa de Qualificação das Ações de Vigilância em Saúde (PQA-VS).
 
-Ação: 2176-Implementação de Ações das Vigilâncias Epidemiológica e Ambiental para a Prevenção e o Controle de Doenças Cód/Função: 10-Saúde Cód/Subfunção: 305-Vigilância Epidemiológica Tipo: Atividade Unid. Executora: 20.601-FUNSESAU Modo Implementação: Direta Produto: 0398-Registro de Doença Unid. Medida: Percentual Região: Estado Metas Físicas Quantidade 2024 65 2025 70 2026 75 2027 80 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
+Ação: 2176-Implementação de Ações das Vigilâncias Epidemiológica e Ambiental para a Prevenção e o Controle de Doenças Cód/Função: 10-Saúde Cód/Subfunção: 305-Vigilância Epidemiológica Tipo: Atividade Unid. Executora: 20.601-FUNSESAU Modo Implementação: Direta Produto: 0398-Registro de Doença Unid. Medida: Percentual Região: Estado Metas Físicas Quantidade 2024 65 2025 70 2026 75 2027 80 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 3.605.963,50 0,00 3.605.963,50 Total... 3.605.963,50 0,00 3.605.963,50
 
-2024 3.605.963,50 0,00 3.605.963,50 Total... 3.605.963,50 0,00 3.605.963,50
+Fonte: 1.600-Transferências Fundo a Fundo CO: 0000 SUS - Bloco de Manutenção das Ações e Serv. Púb. de Saúde Despesa Corrente Despesa de Capital Total 2024 2.350.622,00 30.190,00 2.380.812,00 Fonte: 1.600-Transferências Fundo a Fundo CO: 0000 SUS - Bloco de Manutenção das Ações e Serv. Púb. de Saúde Despesa Corrente Despesa de Capital Total 2025 2.380.812,00 0,00 2.380.812,00 Fonte: 1.600-Transferências Fundo a Fundo CO: 0000 SUS - Bloco de Manutenção das Ações e Serv. Púb. de Saúde Despesa Corrente Despesa de Capital Total 2026 2.380.812,00 0,00 2.380.812,00 Fonte: 1.600-Transferências Fundo a Fundo CO: 0000 SUS - Bloco de Manutenção das Ações e Serv. Púb. de Saúde Despesa Corrente Despesa de Capital Total 2027 2.380.812,00 0,00 2.380.812,00 Total... 9.493.058,00 30.190,00 9.523.248,00 Ação: 2177-Implementação das Políticas de Vigilância Sanitária Cód/Função: 10-Saúde Cód/Subfunção: 304-Vigilância Sanitária Tipo: Atividade Unid. Executora: 20.601-FUNSESAU Modo Implementação: Direta Produto: 0394-Procedimento Realizado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 900 SEPLAN / CGPLAN 126
 
-Fonte: 1.600-Transferências Fundo a Fundo CO: 0000 SUS - Bloco de Manutenção das Ações e Serv. Púb. de Saúde
-
-2024 2.350.622,00 30.190,00 2.380.812,00 Fonte: 1.600-Transferências Fundo a Fundo CO: 0000 SUS - Bloco de Manutenção das Ações e Serv. Púb. de Saúde
-
-2025 2.380.812,00 0,00 2.380.812,00 Fonte: 1.600-Transferências Fundo a Fundo CO: 0000 SUS - Bloco de Manutenção das Ações e Serv. Púb. de Saúde
-
-2026 2.380.812,00 0,00 2.380.812,00 Fonte: 1.600-Transferências Fundo a Fundo CO: 0000 SUS - Bloco de Manutenção das Ações e Serv. Púb. de Saúde
-
-2027 2.380.812,00 0,00 2.380.812,00 Total... 9.493.058,00 30.190,00 9.523.248,00 Ação: 2177-Implementação das Políticas de Vigilância Sanitária Cód/Função: 10-Saúde Cód/Subfunção: 304-Vigilância Sanitária Tipo: Atividade Unid. Executora: 20.601-FUNSESAU Modo Implementação: Direta Produto: 0394-Procedimento Realizado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 900 SEPLAN / CGPLAN 126
-
-2025 1000 2026 1100 2027 1200 Fonte: 1.600-Transferências Fundo a Fundo CO: 0000 SUS - Bloco de Manutenção das Ações e Serv. Púb. de Saúde
-
-2024 630.000,00 0,00 630.000,00 Fonte: 1.600-Transferências Fundo a Fundo CO: 0000 SUS - Bloco de Manutenção das Ações e Serv. Púb. de Saúde
-
-2025 630.000,00 0,00 630.000,00 Fonte: 1.600-Transferências Fundo a Fundo CO: 0000 SUS - Bloco de Manutenção das Ações e Serv. Púb. de Saúde
-
-2026 630.000,00 0,00 630.000,00 Fonte: 1.600-Transferências Fundo a Fundo CO: 0000 SUS - Bloco de Manutenção das Ações e Serv. Púb. de Saúde
-
-2027 630.000,00 0,00 630.000,00 Total... 2.520.000,00 0,00 2.520.000,00
+2025 1000 2026 1100 2027 1200 Fonte: 1.600-Transferências Fundo a Fundo CO: 0000 SUS - Bloco de Manutenção das Ações e Serv. Púb. de Saúde Despesa Corrente Despesa de Capital Total 2024 630.000,00 0,00 630.000,00 Fonte: 1.600-Transferências Fundo a Fundo CO: 0000 SUS - Bloco de Manutenção das Ações e Serv. Púb. de Saúde Despesa Corrente Despesa de Capital Total 2025 630.000,00 0,00 630.000,00 Fonte: 1.600-Transferências Fundo a Fundo CO: 0000 SUS - Bloco de Manutenção das Ações e Serv. Púb. de Saúde Despesa Corrente Despesa de Capital Total 2026 630.000,00 0,00 630.000,00 Fonte: 1.600-Transferências Fundo a Fundo CO: 0000 SUS - Bloco de Manutenção das Ações e Serv. Púb. de Saúde Despesa Corrente Despesa de Capital Total 2027 630.000,00 0,00 630.000,00 Total... 2.520.000,00 0,00 2.520.000,00
 
 SEPLAN / CGPLAN 127
 
 Programa.: 078-Atenção Integral à Saúde Eixo: 05-Saúde Objetivo: Ampliar e melhorar as condições de acesso universal aos serviços de saúde, buscando integralidade da atenção à saúde. Público Alvo: População do Estado Natureza: Multisetorial Tipo: Finalístico Indicador: 027-Taxa de alcance das metas programadas por Unidade de Saúde Unidade de Medida: Percentual Apurado em: 28/02/2019 Fonte: SESAU Índice mais Recente: 75,60 2024: 75,00 Periodicidade: Anual Base Geográfica: Estadual Fórmula: Número de metas alcançadas no local e período/Número de metas programadas no mesmo local e período X 100 Indicador: 089-Índice de Acesso aos Procedimentos Hospitalares e Ambulatoriais Realizados por 100.000 hab. Unidade de Medida: Unidade Apurado em: 31/12/2022 Fonte: SESAU Índice mais Recente: 771.323,00 2024: 790.000,00 2025: 810.000,00 2026: 840.000,00 2027: 860.000,00 Periodicidade: Anual Base Geográfica: Estadual Fórmula: Número de procedimentos ambulatoriais e hospitalares realizados / população total residente x 100.000 hab.
 
-Ação: 2174-Assistência Especializada em Saúde Cód/Função: 10-Saúde Cód/Subfunção: 302-Assistência Hospitalar e Ambulatorial Tipo: Atividade Unid. Executora: 20.601-FUNSESAU Modo Implementação: Direta Produto: 0403-Procedimento Especializado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 3800000 2025 3900000 2026 4000000 2027 4100000 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
+Ação: 2174-Assistência Especializada em Saúde Cód/Função: 10-Saúde Cód/Subfunção: 302-Assistência Hospitalar e Ambulatorial Tipo: Atividade Unid. Executora: 20.601-FUNSESAU Modo Implementação: Direta Produto: 0403-Procedimento Especializado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 3800000 2025 3900000 2026 4000000 2027 4100000 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 90.250.566,00 0,00 90.250.566,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 83.081.782,00 0,00 83.081.782,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 86.694.974,00 0,00 86.694.974,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 89.945.440,00 0,00 89.945.440,00 Total... 349.972.762,00 0,00 349.972.762,00
 
-2024 90.250.566,00 0,00 90.250.566,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 83.081.782,00 0,00 83.081.782,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 86.694.974,00 0,00 86.694.974,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 89.945.440,00 0,00 89.945.440,00 Total... 349.972.762,00 0,00 349.972.762,00
-
-Fonte: 1.500-Recursos não Vinculados de CO: 1002 Impostos
-
-2024 6.452.290,00 0,00 6.452.290,00 Fonte: 1.500-Recursos não Vinculados de CO: 1002 Impostos
-
-2025 6.672.958,00 0,00 6.672.958,00 Fonte: 1.500-Recursos não Vinculados de CO: 1002 Impostos
-
-2026 6.898.503,00 0,00 6.898.503,00 Fonte: 1.500-Recursos não Vinculados de CO: 1002 Impostos
-
-2027 7.131.672,00 0,00 7.131.672,00 Total... 27.155.423,00 0,00 27.155.423,00
+Fonte: 1.500-Recursos não Vinculados de CO: 1002 Impostos Despesa Corrente Despesa de Capital Total 2024 6.452.290,00 0,00 6.452.290,00 Fonte: 1.500-Recursos não Vinculados de CO: 1002 Impostos Despesa Corrente Despesa de Capital Total 2025 6.672.958,00 0,00 6.672.958,00 Fonte: 1.500-Recursos não Vinculados de CO: 1002 Impostos Despesa Corrente Despesa de Capital Total 2026 6.898.503,00 0,00 6.898.503,00 Fonte: 1.500-Recursos não Vinculados de CO: 1002 Impostos Despesa Corrente Despesa de Capital Total 2027 7.131.672,00 0,00 7.131.672,00 Total... 27.155.423,00 0,00 27.155.423,00
 
 SEPLAN / CGPLAN 128
 
-Fonte: 1.600-Transferências Fundo a Fundo CO: 0000 SUS - Bloco de Manutenção das Ações e Serv. Púb. de Saúde
+Fonte: 1.600-Transferências Fundo a Fundo CO: 0000 SUS - Bloco de Manutenção das Ações e Serv. Púb. de Saúde Despesa Corrente Despesa de Capital Total 2024 35.179.591,00 0,00 35.179.591,00 Fonte: 1.600-Transferências Fundo a Fundo CO: 0000 SUS - Bloco de Manutenção das Ações e Serv. Púb. de Saúde Despesa Corrente Despesa de Capital Total 2025 37.001.932,00 0,00 37.001.932,00 Fonte: 1.600-Transferências Fundo a Fundo CO: 0000 SUS - Bloco de Manutenção das Ações e Serv. Púb. de Saúde Despesa Corrente Despesa de Capital Total 2026 38.129.999,00 0,00 38.129.999,00 Fonte: 1.600-Transferências Fundo a Fundo CO: 0000 SUS - Bloco de Manutenção das Ações e Serv. Púb. de Saúde Despesa Corrente Despesa de Capital Total 2027 39.323.598,00 0,00 39.323.598,00 Total... 149.635.120,00 0,00 149.635.120,00 Ação: 2179-Fortalecimento da Atenção Primária à Saúde Cód/Função: 10-Saúde Cód/Subfunção: 301-Atenção Básica Tipo: Atividade Unid. Executora: 20.601-FUNSESAU Modo Implementação: Direta Produto: 0394-Procedimento Realizado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 12000 2025 13000 2026 14000 2027 15000 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 2.991.926,50 0,00 2.991.926,50 Total... 2.991.926,50 0,00 2.991.926,50
 
-2024 35.179.591,00 0,00 35.179.591,00 Fonte: 1.600-Transferências Fundo a Fundo CO: 0000 SUS - Bloco de Manutenção das Ações e Serv. Púb. de Saúde
+Fonte: 1.500-Recursos não Vinculados de CO: 1002 Impostos Despesa Corrente Despesa de Capital Total 2024 4.289.600,00 80.000,00 4.369.600,00 Fonte: 1.500-Recursos não Vinculados de CO: 1002 Impostos Despesa Corrente Despesa de Capital Total 2025 8.099.200,00 0,00 8.099.200,00 Fonte: 1.500-Recursos não Vinculados de CO: 1002 Impostos Despesa Corrente Despesa de Capital Total 2026 7.649.200,00 0,00 7.649.200,00 Fonte: 1.500-Recursos não Vinculados de CO: 1002 Impostos Despesa Corrente Despesa de Capital Total 2027 7.649.200,00 0,00 7.649.200,00 Total... 27.687.200,00 80.000,00 27.767.200,00
 
-2025 37.001.932,00 0,00 37.001.932,00 Fonte: 1.600-Transferências Fundo a Fundo CO: 0000 SUS - Bloco de Manutenção das Ações e Serv. Púb. de Saúde
+Fonte: 1.600-Transferências Fundo a Fundo CO: 0000 SUS - Bloco de Manutenção das Ações e Serv. Púb. de Saúde Despesa Corrente Despesa de Capital Total 2024 9.716.395,00 0,00 9.716.395,00 Fonte: 1.600-Transferências Fundo a Fundo CO: 0000 SUS - Bloco de Manutenção das Ações e Serv. Púb. de Saúde Despesa Corrente Despesa de Capital Total 2025 9.716.395,00 0,00 9.716.395,00 SEPLAN / CGPLAN 129
 
-2026 38.129.999,00 0,00 38.129.999,00 Fonte: 1.600-Transferências Fundo a Fundo CO: 0000 SUS - Bloco de Manutenção das Ações e Serv. Púb. de Saúde
+Fonte: 1.600-Transferências Fundo a Fundo CO: 0000 SUS - Bloco de Manutenção das Ações e Serv. Púb. de Saúde Despesa Corrente Despesa de Capital Total 2026 9.716.395,00 0,00 9.716.395,00 Fonte: 1.600-Transferências Fundo a Fundo CO: 0000 SUS - Bloco de Manutenção das Ações e Serv. Púb. de Saúde Despesa Corrente Despesa de Capital Total 2027 9.716.395,00 0,00 9.716.395,00 Total... 38.865.580,00 0,00 38.865.580,00 Ação: 2251-Assistência Farmacêutica e Insumos Estratégicos Cód/Função: 10-Saúde Cód/Subfunção: 302-Assistência Hospitalar e Ambulatorial Tipo: Atividade Unid. Executora: 20.601-FUNSESAU Modo Implementação: Direta Produto: 0397-Procedimento Medicamentoso Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 500000 2025 600000 2026 700000 2027 800000 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 12.959.038,00 820.000,00 13.779.038,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 5.101.326,00 0,00 5.101.326,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 3.869.213,00 0,00 3.869.213,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 3.572.353,00 0,00 3.572.353,00 Total... 25.501.930,00 820.000,00 26.321.930,00
 
-2027 39.323.598,00 0,00 39.323.598,00 Total... 149.635.120,00 0,00 149.635.120,00 Ação: 2179-Fortalecimento da Atenção Primária à Saúde Cód/Função: 10-Saúde Cód/Subfunção: 301-Atenção Básica Tipo: Atividade Unid. Executora: 20.601-FUNSESAU Modo Implementação: Direta Produto: 0394-Procedimento Realizado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 12000 2025 13000 2026 14000 2027 15000 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
+Fonte: 1.500-Recursos não Vinculados de CO: 1002 Impostos Despesa Corrente Despesa de Capital Total 2024 15.699.016,00 0,00 15.699.016,00 Fonte: 1.500-Recursos não Vinculados de CO: 1002 Impostos Despesa Corrente Despesa de Capital Total 2025 13.077.596,00 0,00 13.077.596,00 Fonte: 1.500-Recursos não Vinculados de CO: 1002 Impostos Despesa Corrente Despesa de Capital Total 2026 14.215.483,00 0,00 14.215.483,00 Fonte: 1.500-Recursos não Vinculados de CO: 1002 Impostos Despesa Corrente Despesa de Capital Total 2027 15.079.665,00 0,00 15.079.665,00 Total... 58.071.760,00 0,00 58.071.760,00
 
-2024 2.991.926,50 0,00 2.991.926,50 Total... 2.991.926,50 0,00 2.991.926,50
-
-Fonte: 1.500-Recursos não Vinculados de CO: 1002 Impostos
-
-2024 4.289.600,00 80.000,00 4.369.600,00 Fonte: 1.500-Recursos não Vinculados de CO: 1002 Impostos
-
-2025 8.099.200,00 0,00 8.099.200,00 Fonte: 1.500-Recursos não Vinculados de CO: 1002 Impostos
-
-2026 7.649.200,00 0,00 7.649.200,00 Fonte: 1.500-Recursos não Vinculados de CO: 1002 Impostos
-
-2027 7.649.200,00 0,00 7.649.200,00 Total... 27.687.200,00 80.000,00 27.767.200,00
-
-Fonte: 1.600-Transferências Fundo a Fundo CO: 0000 SUS - Bloco de Manutenção das Ações e Serv. Púb. de Saúde
-
-2024 9.716.395,00 0,00 9.716.395,00 Fonte: 1.600-Transferências Fundo a Fundo CO: 0000 SUS - Bloco de Manutenção das Ações e Serv. Púb. de Saúde
-
-2025 9.716.395,00 0,00 9.716.395,00 SEPLAN / CGPLAN 129
-
-Fonte: 1.600-Transferências Fundo a Fundo CO: 0000 SUS - Bloco de Manutenção das Ações e Serv. Púb. de Saúde
-
-2026 9.716.395,00 0,00 9.716.395,00 Fonte: 1.600-Transferências Fundo a Fundo CO: 0000 SUS - Bloco de Manutenção das Ações e Serv. Púb. de Saúde
-
-2027 9.716.395,00 0,00 9.716.395,00 Total... 38.865.580,00 0,00 38.865.580,00 Ação: 2251-Assistência Farmacêutica e Insumos Estratégicos Cód/Função: 10-Saúde Cód/Subfunção: 302-Assistência Hospitalar e Ambulatorial Tipo: Atividade Unid. Executora: 20.601-FUNSESAU Modo Implementação: Direta Produto: 0397-Procedimento Medicamentoso Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 500000 2025 600000 2026 700000 2027 800000 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 12.959.038,00 820.000,00 13.779.038,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 5.101.326,00 0,00 5.101.326,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 3.869.213,00 0,00 3.869.213,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 3.572.353,00 0,00 3.572.353,00 Total... 25.501.930,00 820.000,00 26.321.930,00
-
-Fonte: 1.500-Recursos não Vinculados de CO: 1002 Impostos
-
-2024 15.699.016,00 0,00 15.699.016,00 Fonte: 1.500-Recursos não Vinculados de CO: 1002 Impostos
-
-2025 13.077.596,00 0,00 13.077.596,00 Fonte: 1.500-Recursos não Vinculados de CO: 1002 Impostos
-
-2026 14.215.483,00 0,00 14.215.483,00 Fonte: 1.500-Recursos não Vinculados de CO: 1002 Impostos
-
-2027 15.079.665,00 0,00 15.079.665,00 Total... 58.071.760,00 0,00 58.071.760,00
-
-Fonte: 1.600-Transferências Fundo a Fundo CO: 0000 SUS - Bloco de Manutenção das Ações e Serv. Púb. de Saúde
-
-2024 14.834.795,00 0,00 14.834.795,00
+Fonte: 1.600-Transferências Fundo a Fundo CO: 0000 SUS - Bloco de Manutenção das Ações e Serv. Púb. de Saúde Despesa Corrente Despesa de Capital Total 2024 14.834.795,00 0,00 14.834.795,00
 
 SEPLAN / CGPLAN 130
 
-Fonte: 1.600-Transferências Fundo a Fundo CO: 0000 SUS - Bloco de Manutenção das Ações e Serv. Púb. de Saúde
+Fonte: 1.600-Transferências Fundo a Fundo CO: 0000 SUS - Bloco de Manutenção das Ações e Serv. Púb. de Saúde Despesa Corrente Despesa de Capital Total 2025 15.626.136,00 0,00 15.626.136,00 Fonte: 1.600-Transferências Fundo a Fundo CO: 0000 SUS - Bloco de Manutenção das Ações e Serv. Púb. de Saúde Despesa Corrente Despesa de Capital Total 2026 17.097.203,00 0,00 17.097.203,00 Fonte: 1.600-Transferências Fundo a Fundo CO: 0000 SUS - Bloco de Manutenção das Ações e Serv. Púb. de Saúde Despesa Corrente Despesa de Capital Total 2027 18.290.801,00 0,00 18.290.801,00 Total... 65.848.935,00 0,00 65.848.935,00 Ação: 2370-Reforma de Unidades de Saúde Cód/Função: 10-Saúde Cód/Subfunção: 302-Assistência Hospitalar e Ambulatorial Tipo: Atividade Unid. Executora: 20.601-FUNSESAU Modo Implementação: Direta Produto: 0391-Unidade Reformada Unid. Medida: Percentual Região: Estado Metas Físicas Quantidade 2024 60 2025 70 2026 80 2027 90 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 2.580.000,00 1.155.963,50 3.735.963,50 Total... 2.580.000,00 1.155.963,50 3.735.963,50
 
-2025 15.626.136,00 0,00 15.626.136,00 Fonte: 1.600-Transferências Fundo a Fundo CO: 0000 SUS - Bloco de Manutenção das Ações e Serv. Púb. de Saúde
+Fonte: 1.500-Recursos não Vinculados de CO: 1002 Impostos Despesa Corrente Despesa de Capital Total 2024 700.000,00 0,00 700.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 1002 Impostos Despesa Corrente Despesa de Capital Total 2025 725.000,00 0,00 725.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 1002 Impostos Despesa Corrente Despesa de Capital Total 2026 750.000,00 0,00 750.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 1002 Impostos Despesa Corrente Despesa de Capital Total 2027 775.000,00 0,00 775.000,00 Total... 2.950.000,00 0,00 2.950.000,00
 
-2026 17.097.203,00 0,00 17.097.203,00 Fonte: 1.600-Transferências Fundo a Fundo CO: 0000 SUS - Bloco de Manutenção das Ações e Serv. Púb. de Saúde
+Fonte: 1.600-Transferências Fundo a Fundo CO: 0000 SUS - Bloco de Manutenção das Ações e Serv. Púb. de Saúde Despesa Corrente Despesa de Capital Total 2024 100.000,00 0,00 100.000,00 Fonte: 1.600-Transferências Fundo a Fundo CO: 0000 SUS - Bloco de Manutenção das Ações e Serv. Púb. de Saúde Despesa Corrente Despesa de Capital Total 2025 150.000,00 0,00 150.000,00 Fonte: 1.600-Transferências Fundo a Fundo CO: 0000 SUS - Bloco de Manutenção das Ações e Serv. Púb. de Saúde Despesa Corrente Despesa de Capital Total 2026 200.000,00 0,00 200.000,00 SEPLAN / CGPLAN 131
 
-2027 18.290.801,00 0,00 18.290.801,00 Total... 65.848.935,00 0,00 65.848.935,00 Ação: 2370-Reforma de Unidades de Saúde Cód/Função: 10-Saúde Cód/Subfunção: 302-Assistência Hospitalar e Ambulatorial Tipo: Atividade Unid. Executora: 20.601-FUNSESAU Modo Implementação: Direta Produto: 0391-Unidade Reformada Unid. Medida: Percentual Região: Estado Metas Físicas Quantidade 2024 60 2025 70 2026 80 2027 90 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
+Fonte: 1.600-Transferências Fundo a Fundo CO: 0000 SUS - Bloco de Manutenção das Ações e Serv. Púb. de Saúde Despesa Corrente Despesa de Capital Total 2027 250.000,00 0,00 250.000,00 Total... 700.000,00 0,00 700.000,00 Ação: 2434-Atenção em Urgência e Emergência Cód/Função: 10-Saúde Cód/Subfunção: 302-Assistência Hospitalar e Ambulatorial Tipo: Atividade Unid. Executora: 20.601-FUNSESAU Modo Implementação: Direta Produto: 0395-Procedimento de Urgência Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 77000 2025 78000 2026 79000 2027 80000 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 82.696.712,00 0,00 82.696.712,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 83.081.781,00 0,00 83.081.781,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 86.694.975,00 0,00 86.694.975,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 89.945.439,00 0,00 89.945.439,00 Total... 342.418.907,00 0,00 342.418.907,00
 
-2024 2.580.000,00 1.155.963,50 3.735.963,50 Total... 2.580.000,00 1.155.963,50 3.735.963,50
+Fonte: 1.500-Recursos não Vinculados de CO: 1002 Impostos Despesa Corrente Despesa de Capital Total 2024 23.555.577,00 200.000,00 23.755.577,00 Fonte: 1.500-Recursos não Vinculados de CO: 1002 Impostos Despesa Corrente Despesa de Capital Total 2025 24.050.017,00 0,00 24.050.017,00 Fonte: 1.500-Recursos não Vinculados de CO: 1002 Impostos Despesa Corrente Despesa de Capital Total 2026 24.948.415,00 0,00 24.948.415,00 Fonte: 1.500-Recursos não Vinculados de CO: 1002 Impostos Despesa Corrente Despesa de Capital Total 2027 25.731.881,00 0,00 25.731.881,00 Total... 98.285.890,00 200.000,00 98.485.890,00
 
-Fonte: 1.500-Recursos não Vinculados de CO: 1002 Impostos
-
-2024 700.000,00 0,00 700.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 1002 Impostos
-
-2025 725.000,00 0,00 725.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 1002 Impostos
-
-2026 750.000,00 0,00 750.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 1002 Impostos
-
-2027 775.000,00 0,00 775.000,00 Total... 2.950.000,00 0,00 2.950.000,00
-
-Fonte: 1.600-Transferências Fundo a Fundo CO: 0000 SUS - Bloco de Manutenção das Ações e Serv. Púb. de Saúde
-
-2024 100.000,00 0,00 100.000,00 Fonte: 1.600-Transferências Fundo a Fundo CO: 0000 SUS - Bloco de Manutenção das Ações e Serv. Púb. de Saúde
-
-2025 150.000,00 0,00 150.000,00 Fonte: 1.600-Transferências Fundo a Fundo CO: 0000 SUS - Bloco de Manutenção das Ações e Serv. Púb. de Saúde
-
-2026 200.000,00 0,00 200.000,00 SEPLAN / CGPLAN 131
-
-Fonte: 1.600-Transferências Fundo a Fundo CO: 0000 SUS - Bloco de Manutenção das Ações e Serv. Púb. de Saúde
-
-2027 250.000,00 0,00 250.000,00 Total... 700.000,00 0,00 700.000,00 Ação: 2434-Atenção em Urgência e Emergência Cód/Função: 10-Saúde Cód/Subfunção: 302-Assistência Hospitalar e Ambulatorial Tipo: Atividade Unid. Executora: 20.601-FUNSESAU Modo Implementação: Direta Produto: 0395-Procedimento de Urgência Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 77000 2025 78000 2026 79000 2027 80000 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 82.696.712,00 0,00 82.696.712,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 83.081.781,00 0,00 83.081.781,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 86.694.975,00 0,00 86.694.975,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 89.945.439,00 0,00 89.945.439,00 Total... 342.418.907,00 0,00 342.418.907,00
-
-Fonte: 1.500-Recursos não Vinculados de CO: 1002 Impostos
-
-2024 23.555.577,00 200.000,00 23.755.577,00 Fonte: 1.500-Recursos não Vinculados de CO: 1002 Impostos
-
-2025 24.050.017,00 0,00 24.050.017,00 Fonte: 1.500-Recursos não Vinculados de CO: 1002 Impostos
-
-2026 24.948.415,00 0,00 24.948.415,00 Fonte: 1.500-Recursos não Vinculados de CO: 1002 Impostos
-
-2027 25.731.881,00 0,00 25.731.881,00 Total... 98.285.890,00 200.000,00 98.485.890,00
-
-Fonte: 1.600-Transferências Fundo a Fundo CO: 0000 SUS - Bloco de Manutenção das Ações e Serv. Púb. de Saúde
-
-2024 36.498.343,00 0,00 36.498.343,00 Fonte: 1.600-Transferências Fundo a Fundo CO: 0000 SUS - Bloco de Manutenção das Ações e Serv. Púb. de Saúde
-
-2025 37.632.684,00 0,00 37.632.684,00
+Fonte: 1.600-Transferências Fundo a Fundo CO: 0000 SUS - Bloco de Manutenção das Ações e Serv. Púb. de Saúde Despesa Corrente Despesa de Capital Total 2024 36.498.343,00 0,00 36.498.343,00 Fonte: 1.600-Transferências Fundo a Fundo CO: 0000 SUS - Bloco de Manutenção das Ações e Serv. Púb. de Saúde Despesa Corrente Despesa de Capital Total 2025 37.632.684,00 0,00 37.632.684,00
 
 SEPLAN / CGPLAN 132
 
-Fonte: 1.600-Transferências Fundo a Fundo CO: 0000 SUS - Bloco de Manutenção das Ações e Serv. Púb. de Saúde
+Fonte: 1.600-Transferências Fundo a Fundo CO: 0000 SUS - Bloco de Manutenção das Ações e Serv. Púb. de Saúde Despesa Corrente Despesa de Capital Total 2026 38.417.751,00 0,00 38.417.751,00 Fonte: 1.600-Transferências Fundo a Fundo CO: 0000 SUS - Bloco de Manutenção das Ações e Serv. Púb. de Saúde Despesa Corrente Despesa de Capital Total 2027 39.611.351,00 0,00 39.611.351,00 Total... 152.160.129,00 0,00 152.160.129,00 Ação: 2435-Regulação em Saúde Integrada aos Serviços do SUS Cód/Função: 10-Saúde Cód/Subfunção: 302-Assistência Hospitalar e Ambulatorial Tipo: Atividade Unid. Executora: 20.601-FUNSESAU Modo Implementação: Direta Produto: 0396-Serviço Regulado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 13 2025 14 2026 15 2027 16 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 5.311.927,00 0,00 5.311.927,00 Total... 5.311.927,00 0,00 5.311.927,00
 
-2026 38.417.751,00 0,00 38.417.751,00 Fonte: 1.600-Transferências Fundo a Fundo CO: 0000 SUS - Bloco de Manutenção das Ações e Serv. Púb. de Saúde
+Fonte: 1.500-Recursos não Vinculados de CO: 1002 Impostos Despesa Corrente Despesa de Capital Total 2024 7.301.278,00 0,00 7.301.278,00 Fonte: 1.500-Recursos não Vinculados de CO: 1002 Impostos Despesa Corrente Despesa de Capital Total 2025 7.550.981,00 0,00 7.550.981,00 Fonte: 1.500-Recursos não Vinculados de CO: 1002 Impostos Despesa Corrente Despesa de Capital Total 2026 7.806.204,00 0,00 7.806.204,00 Fonte: 1.500-Recursos não Vinculados de CO: 1002 Impostos Despesa Corrente Despesa de Capital Total 2027 8.070.053,00 0,00 8.070.053,00 Total... 30.728.516,00 0,00 30.728.516,00
 
-2027 39.611.351,00 0,00 39.611.351,00 Total... 152.160.129,00 0,00 152.160.129,00 Ação: 2435-Regulação em Saúde Integrada aos Serviços do SUS Cód/Função: 10-Saúde Cód/Subfunção: 302-Assistência Hospitalar e Ambulatorial Tipo: Atividade Unid. Executora: 20.601-FUNSESAU Modo Implementação: Direta Produto: 0396-Serviço Regulado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 13 2025 14 2026 15 2027 16 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
+Fonte: 1.600-Transferências Fundo a Fundo CO: 0000 SUS - Bloco de Manutenção das Ações e Serv. Púb. de Saúde Despesa Corrente Despesa de Capital Total 2024 28.222.210,00 0,00 28.222.210,00 Fonte: 1.600-Transferências Fundo a Fundo CO: 0000 SUS - Bloco de Manutenção das Ações e Serv. Púb. de Saúde Despesa Corrente Despesa de Capital Total 2025 28.892.554,00 0,00 28.892.554,00 Fonte: 1.600-Transferências Fundo a Fundo CO: 0000 SUS - Bloco de Manutenção das Ações e Serv. Púb. de Saúde Despesa Corrente Despesa de Capital Total 2026 30.020.621,00 0,00 30.020.621,00 Fonte: 1.600-Transferências Fundo a Fundo CO: 0000 SUS - Bloco de Manutenção das Ações e Serv. Púb. de Saúde Despesa Corrente Despesa de Capital Total 2027 31.114.221,00 0,00 31.114.221,00 SEPLAN / CGPLAN 133
 
-2024 5.311.927,00 0,00 5.311.927,00 Total... 5.311.927,00 0,00 5.311.927,00
+Total... 118.249.606,00 0,00 118.249.606,00 Ação: 3297-Ampliação de Unidades de Saúde Cód/Função: 10-Saúde Cód/Subfunção: 302-Assistência Hospitalar e Ambulatorial Tipo: Projeto Unid. Executora: 20.601-FUNSESAU Modo Implementação: Direta Produto: 0392-Unidade Ampliada Unid. Medida: Percentual Região: Estado Metas Físicas Quantidade 2024 60 2025 70 2026 80 2027 90 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 0,00 305.963,50 305.963,50 Total... 0,00 305.963,50 305.963,50
 
-Fonte: 1.500-Recursos não Vinculados de CO: 1002 Impostos
+Fonte: 1.500-Recursos não Vinculados de CO: 1002 Impostos Despesa Corrente Despesa de Capital Total 2025 0,00 200.000,00 200.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 1002 Impostos Despesa Corrente Despesa de Capital Total 2026 0,00 250.000,00 250.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 1002 Impostos Despesa Corrente Despesa de Capital Total 2027 0,00 300.000,00 300.000,00 Total... 0,00 750.000,00 750.000,00
 
-2024 7.301.278,00 0,00 7.301.278,00 Fonte: 1.500-Recursos não Vinculados de CO: 1002 Impostos
-
-2025 7.550.981,00 0,00 7.550.981,00 Fonte: 1.500-Recursos não Vinculados de CO: 1002 Impostos
-
-2026 7.806.204,00 0,00 7.806.204,00 Fonte: 1.500-Recursos não Vinculados de CO: 1002 Impostos
-
-2027 8.070.053,00 0,00 8.070.053,00 Total... 30.728.516,00 0,00 30.728.516,00
-
-Fonte: 1.600-Transferências Fundo a Fundo CO: 0000 SUS - Bloco de Manutenção das Ações e Serv. Púb. de Saúde
-
-2024 28.222.210,00 0,00 28.222.210,00 Fonte: 1.600-Transferências Fundo a Fundo CO: 0000 SUS - Bloco de Manutenção das Ações e Serv. Púb. de Saúde
-
-2025 28.892.554,00 0,00 28.892.554,00 Fonte: 1.600-Transferências Fundo a Fundo CO: 0000 SUS - Bloco de Manutenção das Ações e Serv. Púb. de Saúde
-
-2026 30.020.621,00 0,00 30.020.621,00 Fonte: 1.600-Transferências Fundo a Fundo CO: 0000 SUS - Bloco de Manutenção das Ações e Serv. Púb. de Saúde
-
-2027 31.114.221,00 0,00 31.114.221,00 SEPLAN / CGPLAN 133
-
-Total... 118.249.606,00 0,00 118.249.606,00 Ação: 3297-Ampliação de Unidades de Saúde Cód/Função: 10-Saúde Cód/Subfunção: 302-Assistência Hospitalar e Ambulatorial Tipo: Projeto Unid. Executora: 20.601-FUNSESAU Modo Implementação: Direta Produto: 0392-Unidade Ampliada Unid. Medida: Percentual Região: Estado Metas Físicas Quantidade 2024 60 2025 70 2026 80 2027 90 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 0,00 305.963,50 305.963,50 Total... 0,00 305.963,50 305.963,50
-
-Fonte: 1.500-Recursos não Vinculados de CO: 1002 Impostos
-
-2025 0,00 200.000,00 200.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 1002 Impostos
-
-2026 0,00 250.000,00 250.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 1002 Impostos
-
-2027 0,00 300.000,00 300.000,00 Total... 0,00 750.000,00 750.000,00
-
-Fonte: 1.601-Transferências Fundo a Fundo CO: 0000 SUS - Bloco de Estruturação da Rede de Serv. Púb. de Saúde
-
-2024 0,00 2.000.000,00 2.000.000,00 Fonte: 1.601-Transferências Fundo a Fundo CO: 0000 SUS - Bloco de Estruturação da Rede de Serv. Púb. de Saúde
-
-2025 0,00 2.086.616,00 2.086.616,00 Fonte: 1.601-Transferências Fundo a Fundo CO: 0000 SUS - Bloco de Estruturação da Rede de Serv. Púb. de Saúde
-
-2026 0,00 2.175.043,00 2.175.043,00 Fonte: 1.601-Transferências Fundo a Fundo CO: 0000 SUS - Bloco de Estruturação da Rede de Serv. Púb. de Saúde
-
-2027 0,00 2.266.565,00 2.266.565,00 Total... 0,00 8.528.224,00 8.528.224,00 Ação: 3298-Aparelhamento de Unidades de Saúde Cód/Função: 10-Saúde Cód/Subfunção: 302-Assistência Hospitalar e Ambulatorial Tipo: Projeto Unid. Executora: 20.601-FUNSESAU Modo Implementação: Direta Produto: 0216-Unidade Aparelhada Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 2 2025 2 2026 2 2027 2
+Fonte: 1.601-Transferências Fundo a Fundo CO: 0000 SUS - Bloco de Estruturação da Rede de Serv. Púb. de Saúde Despesa Corrente Despesa de Capital Total 2024 0,00 2.000.000,00 2.000.000,00 Fonte: 1.601-Transferências Fundo a Fundo CO: 0000 SUS - Bloco de Estruturação da Rede de Serv. Púb. de Saúde Despesa Corrente Despesa de Capital Total 2025 0,00 2.086.616,00 2.086.616,00 Fonte: 1.601-Transferências Fundo a Fundo CO: 0000 SUS - Bloco de Estruturação da Rede de Serv. Púb. de Saúde Despesa Corrente Despesa de Capital Total 2026 0,00 2.175.043,00 2.175.043,00 Fonte: 1.601-Transferências Fundo a Fundo CO: 0000 SUS - Bloco de Estruturação da Rede de Serv. Púb. de Saúde Despesa Corrente Despesa de Capital Total 2027 0,00 2.266.565,00 2.266.565,00 Total... 0,00 8.528.224,00 8.528.224,00 Ação: 3298-Aparelhamento de Unidades de Saúde Cód/Função: 10-Saúde Cód/Subfunção: 302-Assistência Hospitalar e Ambulatorial Tipo: Projeto Unid. Executora: 20.601-FUNSESAU Modo Implementação: Direta Produto: 0216-Unidade Aparelhada Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 2 2025 2 2026 2 2027 2
 
 SEPLAN / CGPLAN 134
 
-Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
+Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 80.000,00 2.780.000,00 2.860.000,00 Total... 80.000,00 2.780.000,00 2.860.000,00
 
-2024 80.000,00 2.780.000,00 2.860.000,00 Total... 80.000,00 2.780.000,00 2.860.000,00
+Fonte: 1.500-Recursos não Vinculados de CO: 1002 Impostos Despesa Corrente Despesa de Capital Total 2024 0,00 150.000,00 150.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 1002 Impostos Despesa Corrente Despesa de Capital Total 2025 0,00 175.000,00 175.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 1002 Impostos Despesa Corrente Despesa de Capital Total 2026 0,00 200.000,00 200.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 1002 Impostos Despesa Corrente Despesa de Capital Total 2027 0,00 225.000,00 225.000,00 Total... 0,00 750.000,00 750.000,00
 
-Fonte: 1.500-Recursos não Vinculados de CO: 1002 Impostos
+Fonte: 1.600-Transferências Fundo a Fundo CO: 0000 SUS - Bloco de Manutenção das Ações e Serv. Púb. de Saúde Despesa Corrente Despesa de Capital Total 2024 0,00 60.000,00 60.000,00 Fonte: 1.600-Transferências Fundo a Fundo CO: 0000 SUS - Bloco de Manutenção das Ações e Serv. Púb. de Saúde Despesa Corrente Despesa de Capital Total 2025 0,00 80.000,00 80.000,00 Fonte: 1.600-Transferências Fundo a Fundo CO: 0000 SUS - Bloco de Manutenção das Ações e Serv. Púb. de Saúde Despesa Corrente Despesa de Capital Total 2026 0,00 100.000,00 100.000,00 Fonte: 1.600-Transferências Fundo a Fundo CO: 0000 SUS - Bloco de Manutenção das Ações e Serv. Púb. de Saúde Despesa Corrente Despesa de Capital Total 2027 0,00 120.000,00 120.000,00 Total... 0,00 360.000,00 360.000,00
 
-2024 0,00 150.000,00 150.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 1002 Impostos
-
-2025 0,00 175.000,00 175.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 1002 Impostos
-
-2026 0,00 200.000,00 200.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 1002 Impostos
-
-2027 0,00 225.000,00 225.000,00 Total... 0,00 750.000,00 750.000,00
-
-Fonte: 1.600-Transferências Fundo a Fundo CO: 0000 SUS - Bloco de Manutenção das Ações e Serv. Púb. de Saúde
-
-2024 0,00 60.000,00 60.000,00 Fonte: 1.600-Transferências Fundo a Fundo CO: 0000 SUS - Bloco de Manutenção das Ações e Serv. Púb. de Saúde
-
-2025 0,00 80.000,00 80.000,00 Fonte: 1.600-Transferências Fundo a Fundo CO: 0000 SUS - Bloco de Manutenção das Ações e Serv. Púb. de Saúde
-
-2026 0,00 100.000,00 100.000,00 Fonte: 1.600-Transferências Fundo a Fundo CO: 0000 SUS - Bloco de Manutenção das Ações e Serv. Púb. de Saúde
-
-2027 0,00 120.000,00 120.000,00 Total... 0,00 360.000,00 360.000,00
-
-Fonte: 1.601-Transferências Fundo a Fundo CO: 0000 SUS - Bloco de Estruturação da Rede de Serv. Púb. de Saúde
-
-2024 0,00 3.804.375,00 3.804.375,00 Fonte: 1.601-Transferências Fundo a Fundo CO: 0000 SUS - Bloco de Estruturação da Rede de Serv. Púb. de Saúde
-
-2025 0,00 3.890.991,00 3.890.991,00 Fonte: 1.601-Transferências Fundo a Fundo CO: 0000 SUS - Bloco de Estruturação da Rede de Serv. Púb. de Saúde
-
-2026 0,00 3.979.418,00 3.979.418,00 Fonte: 1.601-Transferências Fundo a Fundo CO: 0000 SUS - Bloco de Estruturação da Rede de Serv. Púb. de Saúde
-
-2027 0,00 4.070.940,00 4.070.940,00
+Fonte: 1.601-Transferências Fundo a Fundo CO: 0000 SUS - Bloco de Estruturação da Rede de Serv. Púb. de Saúde Despesa Corrente Despesa de Capital Total 2024 0,00 3.804.375,00 3.804.375,00 Fonte: 1.601-Transferências Fundo a Fundo CO: 0000 SUS - Bloco de Estruturação da Rede de Serv. Púb. de Saúde Despesa Corrente Despesa de Capital Total 2025 0,00 3.890.991,00 3.890.991,00 Fonte: 1.601-Transferências Fundo a Fundo CO: 0000 SUS - Bloco de Estruturação da Rede de Serv. Púb. de Saúde Despesa Corrente Despesa de Capital Total 2026 0,00 3.979.418,00 3.979.418,00 Fonte: 1.601-Transferências Fundo a Fundo CO: 0000 SUS - Bloco de Estruturação da Rede de Serv. Púb. de Saúde Despesa Corrente Despesa de Capital Total 2027 0,00 4.070.940,00 4.070.940,00
 
 SEPLAN / CGPLAN 135
 
-Total... 0,00 15.745.724,00 15.745.724,00 Ação: 3299-Construção de Unidades de Saúde Cód/Função: 10-Saúde Cód/Subfunção: 302-Assistência Hospitalar e Ambulatorial Tipo: Projeto Unid. Executora: 20.601-FUNSESAU Modo Implementação: Direta Produto: 0222-Unidade Construída Unid. Medida: Percentual Região: Estado Metas Físicas Quantidade 2024 60 2025 70 2026 80 2027 90 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
+Total... 0,00 15.745.724,00 15.745.724,00 Ação: 3299-Construção de Unidades de Saúde Cód/Função: 10-Saúde Cód/Subfunção: 302-Assistência Hospitalar e Ambulatorial Tipo: Projeto Unid. Executora: 20.601-FUNSESAU Modo Implementação: Direta Produto: 0222-Unidade Construída Unid. Medida: Percentual Região: Estado Metas Físicas Quantidade 2024 60 2025 70 2026 80 2027 90 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 0,00 900.000,00 900.000,00 Total... 0,00 900.000,00 900.000,00
 
-2024 0,00 900.000,00 900.000,00 Total... 0,00 900.000,00 900.000,00
+Fonte: 1.500-Recursos não Vinculados de CO: 1002 Impostos Despesa Corrente Despesa de Capital Total 2024 0,00 100.000,00 100.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 1002 Impostos Despesa Corrente Despesa de Capital Total 2025 0,00 125.000,00 125.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 1002 Impostos Despesa Corrente Despesa de Capital Total 2026 0,00 150.000,00 150.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 1002 Impostos Despesa Corrente Despesa de Capital Total 2027 0,00 175.000,00 175.000,00 Total... 0,00 550.000,00 550.000,00
 
-Fonte: 1.500-Recursos não Vinculados de CO: 1002 Impostos
+Fonte: 1.600-Transferências Fundo a Fundo CO: 0000 SUS - Bloco de Manutenção das Ações e Serv. Púb. de Saúde Despesa Corrente Despesa de Capital Total 2024 0,00 100.000,00 100.000,00 Fonte: 1.600-Transferências Fundo a Fundo CO: 0000 SUS - Bloco de Manutenção das Ações e Serv. Púb. de Saúde Despesa Corrente Despesa de Capital Total 2025 0,00 150.000,00 150.000,00 Fonte: 1.600-Transferências Fundo a Fundo CO: 0000 SUS - Bloco de Manutenção das Ações e Serv. Púb. de Saúde Despesa Corrente Despesa de Capital Total 2026 0,00 200.000,00 200.000,00 Fonte: 1.600-Transferências Fundo a Fundo CO: 0000 SUS - Bloco de Manutenção das Ações e Serv. Púb. de Saúde Despesa Corrente Despesa de Capital Total 2027 0,00 250.000,00 250.000,00 Total... 0,00 700.000,00 700.000,00
 
-2024 0,00 100.000,00 100.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 1002 Impostos
+Fonte: 1.601-Transferências Fundo a Fundo CO: 0000 SUS - Bloco de Estruturação da Rede de Serv. Púb. de Saúde Despesa Corrente Despesa de Capital Total 2024 0,00 1.515.278,00 1.515.278,00 Fonte: 1.601-Transferências Fundo a Fundo CO: 0000 SUS - Bloco de Estruturação da Rede de Serv. Púb. de Saúde SEPLAN / CGPLAN 136
 
-2025 0,00 125.000,00 125.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 1002 Impostos
-
-2026 0,00 150.000,00 150.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 1002 Impostos
-
-2027 0,00 175.000,00 175.000,00 Total... 0,00 550.000,00 550.000,00
-
-Fonte: 1.600-Transferências Fundo a Fundo CO: 0000 SUS - Bloco de Manutenção das Ações e Serv. Púb. de Saúde
-
-2024 0,00 100.000,00 100.000,00 Fonte: 1.600-Transferências Fundo a Fundo CO: 0000 SUS - Bloco de Manutenção das Ações e Serv. Púb. de Saúde
-
-2025 0,00 150.000,00 150.000,00 Fonte: 1.600-Transferências Fundo a Fundo CO: 0000 SUS - Bloco de Manutenção das Ações e Serv. Púb. de Saúde
-
-2026 0,00 200.000,00 200.000,00 Fonte: 1.600-Transferências Fundo a Fundo CO: 0000 SUS - Bloco de Manutenção das Ações e Serv. Púb. de Saúde
-
-2027 0,00 250.000,00 250.000,00 Total... 0,00 700.000,00 700.000,00
-
-Fonte: 1.601-Transferências Fundo a Fundo CO: 0000 SUS - Bloco de Estruturação da Rede de Serv. Púb. de Saúde
-
-2024 0,00 1.515.278,00 1.515.278,00 Fonte: 1.601-Transferências Fundo a Fundo CO: 0000 SUS - Bloco de Estruturação da Rede de Serv. Púb. de Saúde SEPLAN / CGPLAN 136
-
-2025 0,00 1.601.894,00 1.601.894,00 Fonte: 1.601-Transferências Fundo a Fundo CO: 0000 SUS - Bloco de Estruturação da Rede de Serv. Púb. de Saúde
-
-2026 0,00 1.690.322,00 1.690.322,00 Fonte: 1.601-Transferências Fundo a Fundo CO: 0000 SUS - Bloco de Estruturação da Rede de Serv. Púb. de Saúde
-
-2027 0,00 1.781.846,00 1.781.846,00 Total... 0,00 6.589.340,00 6.589.340,00 Ação: 3558-Ação de Enfrentamento Emergêncial Decorrente do Coronavírus (COVID-19) Cód/Função: 10-Saúde Cód/Subfunção: 302-Assistência Hospitalar e Ambulatorial Tipo: Projeto Unid. Executora: 20.601-FUNSESAU Modo Implementação: Direta Produto: 0340-Grupo de Procedimentos Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 1 Fonte: 1.602-Transferências Fundo a Fundo CO: 0000 SUS - Bloco de Manutenção das ASPS - COVID
-
-2024 1.000,00 0,00 1.000,00 Total... 1.000,00 0,00 1.000,00
+Despesa Corrente Despesa de Capital Total 2025 0,00 1.601.894,00 1.601.894,00 Fonte: 1.601-Transferências Fundo a Fundo CO: 0000 SUS - Bloco de Estruturação da Rede de Serv. Púb. de Saúde Despesa Corrente Despesa de Capital Total 2026 0,00 1.690.322,00 1.690.322,00 Fonte: 1.601-Transferências Fundo a Fundo CO: 0000 SUS - Bloco de Estruturação da Rede de Serv. Púb. de Saúde Despesa Corrente Despesa de Capital Total 2027 0,00 1.781.846,00 1.781.846,00 Total... 0,00 6.589.340,00 6.589.340,00 Ação: 3558-Ação de Enfrentamento Emergêncial Decorrente do Coronavírus (COVID-19) Cód/Função: 10-Saúde Cód/Subfunção: 302-Assistência Hospitalar e Ambulatorial Tipo: Projeto Unid. Executora: 20.601-FUNSESAU Modo Implementação: Direta Produto: 0340-Grupo de Procedimentos Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 1 Fonte: 1.602-Transferências Fundo a Fundo CO: 0000 SUS - Bloco de Manutenção das ASPS - COVID Despesa Corrente Despesa de Capital Total 2024 1.000,00 0,00 1.000,00 Total... 1.000,00 0,00 1.000,00
 
 SEPLAN / CGPLAN 137
 
-Programa.: 079-Gestão da Política de Saúde Eixo: 05-Saúde Objetivo: Organizar a assistência à saúde em forma de rede com o aprimoramento da governança, transparência e em consonância com os princípios e diretrizes do SUS. Público Alvo: População do Estado Natureza: Setorial Tipo: Gestão de Políticas Públicas Ação: 2178-Formulação e Implementação da Política de Saúde Cód/Função: 10-Saúde Cód/Subfunção: 121-Planejamento e Orçamento Tipo: Atividade Unid. Executora: 20.601-FUNSESAU Modo Implementação: Direta Produto: 0095-Município Assistido Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 12 2025 13 2026 14 2027 15 Fonte: 1.500-Recursos não Vinculados de CO: 1002 Impostos
+Programa.: 079-Gestão da Política de Saúde Eixo: 05-Saúde Objetivo: Organizar a assistência à saúde em forma de rede com o aprimoramento da governança, transparência e em consonância com os princípios e diretrizes do SUS. Público Alvo: População do Estado Natureza: Setorial Tipo: Gestão de Políticas Públicas Ação: 2178-Formulação e Implementação da Política de Saúde Cód/Função: 10-Saúde Cód/Subfunção: 121-Planejamento e Orçamento Tipo: Atividade Unid. Executora: 20.601-FUNSESAU Modo Implementação: Direta Produto: 0095-Município Assistido Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 12 2025 13 2026 14 2027 15 Fonte: 1.500-Recursos não Vinculados de CO: 1002 Impostos Despesa Corrente Despesa de Capital Total 2024 1.080.000,00 20.000,00 1.100.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 1002 Impostos Despesa Corrente Despesa de Capital Total 2025 1.100.000,00 0,00 1.100.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 1002 Impostos Despesa Corrente Despesa de Capital Total 2026 1.100.000,00 0,00 1.100.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 1002 Impostos Despesa Corrente Despesa de Capital Total 2027 1.100.000,00 0,00 1.100.000,00 Total... 4.380.000,00 20.000,00 4.400.000,00
 
-2024 1.080.000,00 20.000,00 1.100.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 1002 Impostos
-
-2025 1.100.000,00 0,00 1.100.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 1002 Impostos
-
-2026 1.100.000,00 0,00 1.100.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 1002 Impostos
-
-2027 1.100.000,00 0,00 1.100.000,00 Total... 4.380.000,00 20.000,00 4.400.000,00
-
-Fonte: 1.600-Transferências Fundo a Fundo CO: 0000 SUS - Bloco de Manutenção das Ações e Serv. Púb. de Saúde
-
-2024 90.000,00 0,00 90.000,00 Fonte: 1.600-Transferências Fundo a Fundo CO: 0000 SUS - Bloco de Manutenção das Ações e Serv. Púb. de Saúde
-
-2025 90.000,00 0,00 90.000,00 Fonte: 1.600-Transferências Fundo a Fundo CO: 0000 SUS - Bloco de Manutenção das Ações e Serv. Púb. de Saúde
-
-2026 90.000,00 0,00 90.000,00 Fonte: 1.600-Transferências Fundo a Fundo CO: 0000 SUS - Bloco de Manutenção das Ações e Serv. Púb. de Saúde
-
-2027 90.000,00 0,00 90.000,00 Total... 360.000,00 0,00 360.000,00 Ação: 2499-Recursos de Emendas Parlamentares na Modalidade Transferências Especiais Destinadas a Ações de Saúde Cód/Função: 10-Saúde Cód/Subfunção: 845-Outras Transferências Tipo: Atividade Unid. Executora: 20.601-FUNSESAU Modo Implementação: Direta Produto: 0164-Recursos Transferidos Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 1 2025 1
+Fonte: 1.600-Transferências Fundo a Fundo CO: 0000 SUS - Bloco de Manutenção das Ações e Serv. Púb. de Saúde Despesa Corrente Despesa de Capital Total 2024 90.000,00 0,00 90.000,00 Fonte: 1.600-Transferências Fundo a Fundo CO: 0000 SUS - Bloco de Manutenção das Ações e Serv. Púb. de Saúde Despesa Corrente Despesa de Capital Total 2025 90.000,00 0,00 90.000,00 Fonte: 1.600-Transferências Fundo a Fundo CO: 0000 SUS - Bloco de Manutenção das Ações e Serv. Púb. de Saúde Despesa Corrente Despesa de Capital Total 2026 90.000,00 0,00 90.000,00 Fonte: 1.600-Transferências Fundo a Fundo CO: 0000 SUS - Bloco de Manutenção das Ações e Serv. Púb. de Saúde Despesa Corrente Despesa de Capital Total 2027 90.000,00 0,00 90.000,00 Total... 360.000,00 0,00 360.000,00 Ação: 2499-Recursos de Emendas Parlamentares na Modalidade Transferências Especiais Destinadas a Ações de Saúde Cód/Função: 10-Saúde Cód/Subfunção: 845-Outras Transferências Tipo: Atividade Unid. Executora: 20.601-FUNSESAU Modo Implementação: Direta Produto: 0164-Recursos Transferidos Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 1 2025 1
 
 SEPLAN / CGPLAN 138
 
-2026 1 2027 1 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 1,00 30.279.632,50 30.279.633,50 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 1,00 0,00 1,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 1,00 0,00 1,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 1,00 0,00 1,00 Total... 4,00 30.279.632,50 30.279.636,50 Ação: 3300-Gestão do Processo de Regionalização e Descentralização da Saúde Cód/Função: 10-Saúde Cód/Subfunção: 121-Planejamento e Orçamento Tipo: Projeto Unid. Executora: 20.601-FUNSESAU Modo Implementação: Direta Produto: 0093-Município Apoiado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 12 2025 13 2026 14 2027 15 Fonte: 1.500-Recursos não Vinculados de CO: 1002 Impostos
-
-2024 100.000,00 0,00 100.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 1002 Impostos
-
-2025 100.000,00 0,00 100.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 1002 Impostos
-
-2026 100.000,00 0,00 100.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 1002 Impostos
-
-2027 100.000,00 0,00 100.000,00 Total... 400.000,00 0,00 400.000,00
+2026 1 2027 1 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 1,00 30.279.632,50 30.279.633,50 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 1,00 0,00 1,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 1,00 0,00 1,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 1,00 0,00 1,00 Total... 4,00 30.279.632,50 30.279.636,50 Ação: 3300-Gestão do Processo de Regionalização e Descentralização da Saúde Cód/Função: 10-Saúde Cód/Subfunção: 121-Planejamento e Orçamento Tipo: Projeto Unid. Executora: 20.601-FUNSESAU Modo Implementação: Direta Produto: 0093-Município Apoiado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 12 2025 13 2026 14 2027 15 Fonte: 1.500-Recursos não Vinculados de CO: 1002 Impostos Despesa Corrente Despesa de Capital Total 2024 100.000,00 0,00 100.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 1002 Impostos Despesa Corrente Despesa de Capital Total 2025 100.000,00 0,00 100.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 1002 Impostos Despesa Corrente Despesa de Capital Total 2026 100.000,00 0,00 100.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 1002 Impostos Despesa Corrente Despesa de Capital Total 2027 100.000,00 0,00 100.000,00 Total... 400.000,00 0,00 400.000,00
 
 SEPLAN / CGPLAN 139
 
 Cód/Unid. Resp.: 21.101-Secretaria de Estado da Infra-Estrutura Programa.: 042-Inovação Tecnológica nas Telecomunicações Eixo: 04-Infraestrutura Objetivo: Garantir a prestação dos serviços de telecomunicações de forma contínua, primando pela inovação tecnológica. Público Alvo: População do Estado Natureza: Setorial Tipo: Finalístico Indicador: 055-Taxa de Localidades Atendidas Unidade de Medida: Percentual Apurado em: 31/07/2023 Fonte: DETEL/SEINF Índice mais Recente: 90,00 2024: 90,00 2025: 93,00 2026: 95,00 2027: 96,00 Periodicidade: Anual Base Geográfica: Estadual Fórmula: (Número de localidades atendidas ao ano com os serviços / Total de localidades existentes no Estado) X 100
 
-Ação: 2413-Fortalecimento de Redes de Radiocomunicações, Dados de Voz e Imagem no Estado Cód/Função: 24-Comunicações Cód/Subfunção: 722-Telecomunicações Tipo: Atividade Unid. Executora: 21.101-SEINF Modo Implementação: Direta Produto: 0042-Comunidade Atendida Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 11 2025 13 2026 13 2027 13 Fonte: 1.708-Transferência da União Referente à CO: 0000 Compensação Financeira de Recursos Minerais
-
-2024 66.804,00 0,00 66.804,00 Fonte: 1.708-Transferência da União Referente à CO: 0000 Compensação Financeira de Recursos Minerais
-
-2025 69.176,00 0,00 69.176,00 Fonte: 1.708-Transferência da União Referente à CO: 0000 Compensação Financeira de Recursos Minerais
-
-2026 71.597,00 0,00 71.597,00 Fonte: 1.708-Transferência da União Referente à CO: 0000 Compensação Financeira de Recursos Minerais
-
-2027 74.103,00 0,00 74.103,00 Total... 281.680,00 0,00 281.680,00
+Ação: 2413-Fortalecimento de Redes de Radiocomunicações, Dados de Voz e Imagem no Estado Cód/Função: 24-Comunicações Cód/Subfunção: 722-Telecomunicações Tipo: Atividade Unid. Executora: 21.101-SEINF Modo Implementação: Direta Produto: 0042-Comunidade Atendida Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 11 2025 13 2026 13 2027 13 Fonte: 1.708-Transferência da União Referente à CO: 0000 Compensação Financeira de Recursos Minerais Despesa Corrente Despesa de Capital Total 2024 66.804,00 0,00 66.804,00 Fonte: 1.708-Transferência da União Referente à CO: 0000 Compensação Financeira de Recursos Minerais Despesa Corrente Despesa de Capital Total 2025 69.176,00 0,00 69.176,00 Fonte: 1.708-Transferência da União Referente à CO: 0000 Compensação Financeira de Recursos Minerais Despesa Corrente Despesa de Capital Total 2026 71.597,00 0,00 71.597,00 Fonte: 1.708-Transferência da União Referente à CO: 0000 Compensação Financeira de Recursos Minerais Despesa Corrente Despesa de Capital Total 2027 74.103,00 0,00 74.103,00 Total... 281.680,00 0,00 281.680,00
 
 SEPLAN / CGPLAN 140
 
 Programa.: 043-Infraestrutura em Obras Públicas e Urbanismo Eixo: 04-Infraestrutura Objetivo: Dotar os Espaços Públicos com Infraestrutura Adequada. Público Alvo: População do Estado Natureza: Setorial Tipo: Finalístico Indicador: 066-Taxa de Projetos Concluídos Unidade de Medida: Percentual Apurado em: 31/07/2023 Fonte: SEINF Índice mais Recente: 76,00 2024: 79,00 2025: 85,00 2026: 88,00 2027: 90,00 Periodicidade: Anual Base Geográfica: Estadual Fórmula: Número de projetos concluídos / número de projetos previstos x 100
 
-Ação: 2414-Reforma de Prédios Públicos Cód/Função: 04-Administração Cód/Subfunção: 451-Infraestrutura Urbana Tipo: Atividade Unid. Executora: 21.101-SEINF Modo Implementação: Direta Produto: 0319-Prédio Reformado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 5 2025 5 2026 5 2027 5 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
+Ação: 2414-Reforma de Prédios Públicos Cód/Função: 04-Administração Cód/Subfunção: 451-Infraestrutura Urbana Tipo: Atividade Unid. Executora: 21.101-SEINF Modo Implementação: Direta Produto: 0319-Prédio Reformado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 5 2025 5 2026 5 2027 5 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 5.302.600,00 0,00 5.302.600,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 3.000.000,00 0,00 3.000.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 3.000.000,00 0,00 3.000.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 3.000.000,00 0,00 3.000.000,00 Total... 14.302.600,00 0,00 14.302.600,00 Ação: 3342-Elaboração e Gestão de Projetos de Obras Públicas Cód/Função: 15-Urbanismo Cód/Subfunção: 451-Infraestrutura Urbana Tipo: Projeto Unid. Executora: 21.101-SEINF Modo Implementação: Direta Produto: 0158-Projeto Elaborado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 6 2025 2 2026 2 2027 2 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 0,00 800.000,00 800.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 0,00 1.000.000,00 1.000.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 0,00 1.500.000,00 1.500.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos SEPLAN / CGPLAN 141
 
-2024 5.302.600,00 0,00 5.302.600,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
+Despesa Corrente Despesa de Capital Total 2027 0,00 1.500.000,00 1.500.000,00 Total... 0,00 4.800.000,00 4.800.000,00 Ação: 3467-Construção de Prédios Públicos Cód/Função: 04-Administração Cód/Subfunção: 451-Infraestrutura Urbana Tipo: Projeto Unid. Executora: 21.101-SEINF Modo Implementação: Direta Produto: 0133-Prédio Construído Unid. Medida: Unidade Região: Boa Vista Metas Físicas Quantidade 2024 6 Região: Estado Metas Físicas Quantidade 2024 1 2025 1 2026 1 2027 1 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 500.000,00 14.157.579,00 14.657.579,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 0,00 3.000.000,00 3.000.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 0,00 3.000.000,00 3.000.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 0,00 3.000.000,00 3.000.000,00 Total... 500.000,00 23.157.579,00 23.657.579,00
 
-2025 3.000.000,00 0,00 3.000.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
+Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União Despesa Corrente Despesa de Capital Total 2024 0,00 12.487.383,00 12.487.383,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União Despesa Corrente Despesa de Capital Total 2025 0,00 503.196,00 503.196,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União Despesa Corrente Despesa de Capital Total 2026 0,00 503.196,00 503.196,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União Despesa Corrente Despesa de Capital Total 2027 0,00 503.196,00 503.196,00 Total... 0,00 13.996.971,00 13.996.971,00 Ação: 3536-Obras de Infraestrutura Urbanística Cód/Função: 15-Urbanismo Cód/Subfunção: 451-Infraestrutura Urbana Tipo: Projeto Unid. Executora: 21.101-SEINF Modo Implementação: Direta Produto: 0302-Obra Realizada Unid. Medida: Unidade Região: Boa Vista Metas Físicas Quantidade 2024 2 Região: Estado Metas Físicas Quantidade 2024 7 2025 4 SEPLAN / CGPLAN 142
 
-2026 3.000.000,00 0,00 3.000.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
+2026 4 2027 4 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 19.025.699,50 20.812.938,50 39.838.638,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 2.000.000,00 8.000.000,00 10.000.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 2.000.000,00 8.000.000,00 10.000.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 2.000.000,00 8.000.000,00 10.000.000,00 Total... 25.025.699,50 44.812.938,50 69.838.638,00
 
-2027 3.000.000,00 0,00 3.000.000,00 Total... 14.302.600,00 0,00 14.302.600,00 Ação: 3342-Elaboração e Gestão de Projetos de Obras Públicas Cód/Função: 15-Urbanismo Cód/Subfunção: 451-Infraestrutura Urbana Tipo: Projeto Unid. Executora: 21.101-SEINF Modo Implementação: Direta Produto: 0158-Projeto Elaborado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 6 2025 2 2026 2 2027 2 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 0,00 800.000,00 800.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 0,00 1.000.000,00 1.000.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 0,00 1.500.000,00 1.500.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos SEPLAN / CGPLAN 141
-
-2027 0,00 1.500.000,00 1.500.000,00 Total... 0,00 4.800.000,00 4.800.000,00 Ação: 3467-Construção de Prédios Públicos Cód/Função: 04-Administração Cód/Subfunção: 451-Infraestrutura Urbana Tipo: Projeto Unid. Executora: 21.101-SEINF Modo Implementação: Direta Produto: 0133-Prédio Construído Unid. Medida: Unidade Região: Boa Vista Metas Físicas Quantidade 2024 6 Região: Estado Metas Físicas Quantidade 2024 1 2025 1 2026 1 2027 1 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 500.000,00 14.157.579,00 14.657.579,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 0,00 3.000.000,00 3.000.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 0,00 3.000.000,00 3.000.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 0,00 3.000.000,00 3.000.000,00 Total... 500.000,00 23.157.579,00 23.657.579,00
-
-Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União
-
-2024 0,00 12.487.383,00 12.487.383,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União
-
-2025 0,00 503.196,00 503.196,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União
-
-2026 0,00 503.196,00 503.196,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União
-
-2027 0,00 503.196,00 503.196,00 Total... 0,00 13.996.971,00 13.996.971,00 Ação: 3536-Obras de Infraestrutura Urbanística Cód/Função: 15-Urbanismo Cód/Subfunção: 451-Infraestrutura Urbana Tipo: Projeto Unid. Executora: 21.101-SEINF Modo Implementação: Direta Produto: 0302-Obra Realizada Unid. Medida: Unidade Região: Boa Vista Metas Físicas Quantidade 2024 2 Região: Estado Metas Físicas Quantidade 2024 7 2025 4 SEPLAN / CGPLAN 142
-
-2026 4 2027 4 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 19.025.699,50 20.812.938,50 39.838.638,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 2.000.000,00 8.000.000,00 10.000.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 2.000.000,00 8.000.000,00 10.000.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 2.000.000,00 8.000.000,00 10.000.000,00 Total... 25.025.699,50 44.812.938,50 69.838.638,00
-
-Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União
-
-2024 0,00 16.831.254,00 16.831.254,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União
-
-2025 0,00 15.000.000,00 15.000.000,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União
-
-2026 0,00 20.000.000,00 20.000.000,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União
-
-2027 0,00 20.000.000,00 20.000.000,00 Total... 0,00 71.831.254,00 71.831.254,00 Ação: 3537-Ampliação de Prédios Públicos Cód/Função: 04-Administração Cód/Subfunção: 451-Infraestrutura Urbana Tipo: Projeto Unid. Executora: 21.101-SEINF Modo Implementação: Direta Produto: 0318-Prédio Ampliado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 1 2025 1 2026 1 2027 1 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 0,00 214.336,00 214.336,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 0,00 500.000,00 500.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 0,00 500.000,00 500.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 0,00 500.000,00 500.000,00
+Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União Despesa Corrente Despesa de Capital Total 2024 0,00 16.831.254,00 16.831.254,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União Despesa Corrente Despesa de Capital Total 2025 0,00 15.000.000,00 15.000.000,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União Despesa Corrente Despesa de Capital Total 2026 0,00 20.000.000,00 20.000.000,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União Despesa Corrente Despesa de Capital Total 2027 0,00 20.000.000,00 20.000.000,00 Total... 0,00 71.831.254,00 71.831.254,00 Ação: 3537-Ampliação de Prédios Públicos Cód/Função: 04-Administração Cód/Subfunção: 451-Infraestrutura Urbana Tipo: Projeto Unid. Executora: 21.101-SEINF Modo Implementação: Direta Produto: 0318-Prédio Ampliado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 1 2025 1 2026 1 2027 1 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 0,00 214.336,00 214.336,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 0,00 500.000,00 500.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 0,00 500.000,00 500.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 0,00 500.000,00 500.000,00
 
 SEPLAN / CGPLAN 143
 
@@ -4975,833 +2845,209 @@ SEPLAN / CGPLAN 144
 
 Programa.: 047-Geração de Energia Eixo: 04-Infraestrutura Objetivo: Ampliar a capacidade de geração de energia por fontes alternativas. Público Alvo: População do Estado Natureza: Multisetorial Tipo: Finalístico Indicador: 057-Taxa de crescimento da capacidade de geração de energia elétrica em MW/h Unidade de Medida: Percentual Apurado em: 31/07/2023 Fonte: DETEL/SEINF Índice mais Recente: 8,78 2024: 10,50 2025: 14,00 2026: 18,10 2027: 20,10 Periodicidade: Anual Base Geográfica: Estadual Fórmula: Capacidade de geração de energia elétrica instalada em relação a capacidade de energia elétrica a ser gerada X 100.
 
-Ação: 2405-Apoio e Pesquisa em Energia por Fontes Sustentáveis Cód/Função: 25-Energia Cód/Subfunção: 752-Energia Elétrica Tipo: Atividade Unid. Executora: 18.101-SEADI Modo Implementação: Direta Produto: 0060-Energia Elétrica Gerada Unid. Medida: Mega Watt-Hora Região: Estado Metas Físicas Quantidade 2024 6 2025 6 2026 6 2027 6 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
+Ação: 2405-Apoio e Pesquisa em Energia por Fontes Sustentáveis Cód/Função: 25-Energia Cód/Subfunção: 752-Energia Elétrica Tipo: Atividade Unid. Executora: 18.101-SEADI Modo Implementação: Direta Produto: 0060-Energia Elétrica Gerada Unid. Medida: Mega Watt-Hora Região: Estado Metas Físicas Quantidade 2024 6 2025 6 2026 6 2027 6 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 100.000,00 0,00 100.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 100.000,00 0,00 100.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 100.000,00 0,00 100.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 100.000,00 0,00 100.000,00 Total... 400.000,00 0,00 400.000,00 Ação: 3523-Execução e Gestão de Projetos de Infraestrutura de Geração de Energia por Fontes Alternativas Cód/Função: 25-Energia Cód/Subfunção: 752-Energia Elétrica Tipo: Projeto Unid. Executora: 21.101-SEINF Modo Implementação: Direta Produto: 0060-Energia Elétrica Gerada Unid. Medida: Mega Watt-Hora Região: Estado Metas Físicas Quantidade 2024 2 2025 15 2026 15 2027 15 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 0,00 200.000,00 200.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 0,00 500.000,00 500.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 0,00 500.000,00 500.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos SEPLAN / CGPLAN 145
 
-2024 100.000,00 0,00 100.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
+Despesa Corrente Despesa de Capital Total 2027 0,00 500.000,00 500.000,00 Total... 0,00 1.700.000,00 1.700.000,00
 
-2025 100.000,00 0,00 100.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 100.000,00 0,00 100.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 100.000,00 0,00 100.000,00 Total... 400.000,00 0,00 400.000,00 Ação: 3523-Execução e Gestão de Projetos de Infraestrutura de Geração de Energia por Fontes Alternativas Cód/Função: 25-Energia Cód/Subfunção: 752-Energia Elétrica Tipo: Projeto Unid. Executora: 21.101-SEINF Modo Implementação: Direta Produto: 0060-Energia Elétrica Gerada Unid. Medida: Mega Watt-Hora Região: Estado Metas Físicas Quantidade 2024 2 2025 15 2026 15 2027 15 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 0,00 200.000,00 200.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 0,00 500.000,00 500.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 0,00 500.000,00 500.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos SEPLAN / CGPLAN 145
-
-2027 0,00 500.000,00 500.000,00 Total... 0,00 1.700.000,00 1.700.000,00
-
-Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União
-
-2025 0,00 1.000.000,00 1.000.000,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União
-
-2026 0,00 1.000.000,00 1.000.000,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União
-
-2027 0,00 1.000.000,00 1.000.000,00 Total... 0,00 3.000.000,00 3.000.000,00
+Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União Despesa Corrente Despesa de Capital Total 2025 0,00 1.000.000,00 1.000.000,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União Despesa Corrente Despesa de Capital Total 2026 0,00 1.000.000,00 1.000.000,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União Despesa Corrente Despesa de Capital Total 2027 0,00 1.000.000,00 1.000.000,00 Total... 0,00 3.000.000,00 3.000.000,00
 
 SEPLAN / CGPLAN 146
 
 Programa.: 048-Transmissão, Distribuição e Comercialização de Energia Elétrica Eixo: 04-Infraestrutura Objetivo: Garantir a Manutenção, a Ampliação e a Comercialização dos Sistemas de Transmissão e Distribuição de Energia Elétrica no Interior do Estado. Público Alvo: População do Interior do Estado Natureza: Multisetorial Tipo: Finalístico Indicador: 049-Taxa de Domicílios Atendidos com Energia Elétrica no Interior do Estado Unidade de Medida: Percentual Apurado em: 31/07/2023 Fonte: DETEL/SEINF Índice mais Recente: 82,44 2024: 90,00 2025: 93,50 2026: 97,00 2027: 98,00 Periodicidade: Anual Base Geográfica: Estadual Fórmula: Número de Domicílios Atendidos com Energia Elétrica no Interior do Estado, no Ano / Número Total de Domicílos no Interior do Estado X
 
-Ação: 3450-Execução e Gestão de Projetos de Infraestrutura em Energia Elétrica Cód/Função: 25-Energia Cód/Subfunção: 752-Energia Elétrica Tipo: Projeto Unid. Executora: 21.101-SEINF Modo Implementação: Direta Produto: 0167-Rede Elétrica Expandida Unid. Medida: Quilômetro Região: Cantá Metas Físicas Quantidade 2024 15 Região: Estado Metas Físicas Quantidade 2024 44 2025 222 2026 222 2027 222 Região: Pacaraima Metas Físicas Quantidade 2024 20 Região: São Luiz Metas Físicas Quantidade 2024 30 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
+Ação: 3450-Execução e Gestão de Projetos de Infraestrutura em Energia Elétrica Cód/Função: 25-Energia Cód/Subfunção: 752-Energia Elétrica Tipo: Projeto Unid. Executora: 21.101-SEINF Modo Implementação: Direta Produto: 0167-Rede Elétrica Expandida Unid. Medida: Quilômetro Região: Cantá Metas Físicas Quantidade 2024 15 Região: Estado Metas Físicas Quantidade 2024 44 2025 222 2026 222 2027 222 Região: Pacaraima Metas Físicas Quantidade 2024 20 Região: São Luiz Metas Físicas Quantidade 2024 30 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 2.940.202,00 11.667.925,50 14.608.127,50 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 1.450.973,00 6.000.000,00 7.450.973,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 1.933.101,00 7.500.000,00 9.433.101,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 1.933.101,00 7.500.000,00 9.433.101,00 Total... 8.257.377,00 32.667.925,50 40.925.302,50
 
-2024 2.940.202,00 11.667.925,50 14.608.127,50 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 1.450.973,00 6.000.000,00 7.450.973,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 1.933.101,00 7.500.000,00 9.433.101,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 1.933.101,00 7.500.000,00 9.433.101,00 Total... 8.257.377,00 32.667.925,50 40.925.302,50
-
-Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União
-
-2024 0,00 10.027.322,00 10.027.322,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União
-
-2025 0,00 20.000.000,00 20.000.000,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União
-
-2026 0,00 22.000.000,00 22.000.000,00
+Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União Despesa Corrente Despesa de Capital Total 2024 0,00 10.027.322,00 10.027.322,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União Despesa Corrente Despesa de Capital Total 2025 0,00 20.000.000,00 20.000.000,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União Despesa Corrente Despesa de Capital Total 2026 0,00 22.000.000,00 22.000.000,00
 
 SEPLAN / CGPLAN 147
 
-Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União
-
-2027 0,00 22.000.000,00 22.000.000,00 Total... 0,00 74.027.322,00 74.027.322,00
+Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União Despesa Corrente Despesa de Capital Total 2027 0,00 22.000.000,00 22.000.000,00 Total... 0,00 74.027.322,00 74.027.322,00
 
 SEPLAN / CGPLAN 148
 
 Programa.: 049-Infraestrutura do Saneamento Básico Eixo: 04-Infraestrutura Objetivo: Assegurar a Oferta de Água de Boa Qualidade e Ampliar o Sistema de Coleta e Tratamento de Esgoto Sanitário. Público Alvo: População do Estado Natureza: Setorial Tipo: Finalístico Indicador: 019-Taxa de Abastecimento de Água do Estado Unidade de Medida: Percentual Apurado em: 30/12/2018 Fonte: CAER Índice mais Recente: 81,47 2024: 81,50 2025: 81,50 2026: 81,50 2027: 81,50 Periodicidade: Anual Base Geográfica: Estadual Fórmula: Número de Habitantes Atendidos com Abastecimento de Água / Número da População do Estado X 100 Indicador: 020-Taxa de Atendimento de Esgoto Sanitário do Estado Unidade de Medida: Percentual Apurado em: 30/12/2018 Fonte: CAER Índice mais Recente: 47,71 2024: 69,00 2025: 69,00 2026: 69,00 2027: 69,00 Periodicidade: Anual Base Geográfica: Estadual Fórmula: Número de Habitantes Atendidos com Esgoto Sanitário / Número Total da População do Estado x 100 Indicador: 072-Taxa de Abastecimento Urbano de Água Unidade de Medida: Percentual Apurado em: 30/12/2018 Fonte: CAER Índice mais Recente: 99,75 2024: 99,68 2025: 99,68 2026: 99,68 2027: 99,68 Periodicidade: Anual Base Geográfica: Estadual Fórmula: Número de Habitantes Urbanos Abastecidos com Água / Número total da População Urbana do Estado x 100 Indicador: 073-Taxa de Atendimento Urbano de Esgoto Sanitário Unidade de Medida: Percentual Apurado em: 30/12/2018 Fonte: CAER Índice mais Recente: 61,44 2024: 89,00 2025: 89,00 2026: 89,00 2027: 89,00 Periodicidade: Anual Base Geográfica: Estadual Fórmula: Número de Habitantes Urbanos Atendidos com Esgoto Sanitário / Número Total da População Urbana do Estado x 100
 
-Ação: 3452-Execução e Gestão de Projetos de Infraestrutura em Saneamento Básico Cód/Função: 17-Saneamento Cód/Subfunção: 512-Saneamento Básico Urbano Tipo: Projeto Unid. Executora: 21.101-SEINF Modo Implementação: Direta Produto: 0166-Rede Distribuída Unid. Medida: Quilômetro Região: Estado Metas Físicas Quantidade 2024 24 2025 55 2026 55 2027 55 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
+Ação: 3452-Execução e Gestão de Projetos de Infraestrutura em Saneamento Básico Cód/Função: 17-Saneamento Cód/Subfunção: 512-Saneamento Básico Urbano Tipo: Projeto Unid. Executora: 21.101-SEINF Modo Implementação: Direta Produto: 0166-Rede Distribuída Unid. Medida: Quilômetro Região: Estado Metas Físicas Quantidade 2024 24 2025 55 2026 55 2027 55 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 0,00 759.999,00 759.999,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 0,00 1.899.999,00 1.899.999,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 0,00 1.899.999,00 1.899.999,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 0,00 1.899.999,00 1.899.999,00 Total... 0,00 6.459.996,00 6.459.996,00
 
-2024 0,00 759.999,00 759.999,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 0,00 1.899.999,00 1.899.999,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 0,00 1.899.999,00 1.899.999,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 0,00 1.899.999,00 1.899.999,00 Total... 0,00 6.459.996,00 6.459.996,00
-
-Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União
-
-2024 0,00 5.000.000,00 5.000.000,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União
+Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União Despesa Corrente Despesa de Capital Total 2024 0,00 5.000.000,00 5.000.000,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União Despesa Corrente Despesa de Capital Total
 
 SEPLAN / CGPLAN 149
 
-2025 0,00 12.000.000,00 12.000.000,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União
-
-2026 0,00 12.000.000,00 12.000.000,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União
-
-2027 0,00 12.000.000,00 12.000.000,00 Total... 0,00 41.000.000,00 41.000.000,00 Ação: 3575-Execução e Gestão de Projetos de Infraestrutura em Saneamento Básico em Áreas Rurais Cód/Função: 17-Saneamento Cód/Subfunção: 511-Saneamento Básico Rural Tipo: Projeto Unid. Executora: 21.101-SEINF Modo Implementação: Direta Produto: 0166-Rede Distribuída Unid. Medida: Quilômetro Região: Estado Metas Físicas Quantidade 2024 1 2025 1 2026 1 2027 1 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 0,00 1,00 1,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 0,00 1,00 1,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 0,00 1,00 1,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 0,00 1,00 1,00 Total... 0,00 4,00 4,00
+2025 0,00 12.000.000,00 12.000.000,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União Despesa Corrente Despesa de Capital Total 2026 0,00 12.000.000,00 12.000.000,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União Despesa Corrente Despesa de Capital Total 2027 0,00 12.000.000,00 12.000.000,00 Total... 0,00 41.000.000,00 41.000.000,00 Ação: 3575-Execução e Gestão de Projetos de Infraestrutura em Saneamento Básico em Áreas Rurais Cód/Função: 17-Saneamento Cód/Subfunção: 511-Saneamento Básico Rural Tipo: Projeto Unid. Executora: 21.101-SEINF Modo Implementação: Direta Produto: 0166-Rede Distribuída Unid. Medida: Quilômetro Região: Estado Metas Físicas Quantidade 2024 1 2025 1 2026 1 2027 1 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 0,00 1,00 1,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 0,00 1,00 1,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 0,00 1,00 1,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 0,00 1,00 1,00 Total... 0,00 4,00 4,00
 
 SEPLAN / CGPLAN 150
 
 Programa.: 075-Infraestrutura do Sistema Viário Eixo: 04-Infraestrutura Objetivo: Promover a Ampliação e Manutenção da Malha Viária do Estado de Roraima Público Alvo: População do Estado Natureza: Setorial Tipo: Finalístico Indicador: 056-Taxa de Malha Viária Ampliada Unidade de Medida: Percentual Apurado em: 31/07/2023 Fonte: DEIT/SEINF Índice mais Recente: 60,00 2024: 65,00 2025: 70,00 2026: 80,00 2027: 85,00 Periodicidade: Anual Base Geográfica: Estadual Fórmula: Extensão da malha viária ampliada / extensão total da malha viária X 100 Indicador: 068-Taxa de Malha Viária Mantida Unidade de Medida: Percentual Apurado em: 31/07/2023 Fonte: DEIT/SEINF Índice mais Recente: 75,00 2024: 80,00 2025: 85,00 2026: 90,00 2027: 90,00 Periodicidade: Anual Base Geográfica: Estadual Fórmula: Extensão de Malha Viária Mantida/Extensão Total da Malha Viária X 100
 
-Ação: 2222-Pavimentação de Rodovias Federais Cód/Função: 26-Transporte Cód/Subfunção: 782-Transporte Rodoviário Tipo: Atividade Unid. Executora: 21.101-SEINF Modo Implementação: Direta Produto: 0181-Rodovia Federal Pavimentada Unid. Medida: Quilômetro Região: Estado Metas Físicas Quantidade 2024 18 2025 18 2026 18 2027 18 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
+Ação: 2222-Pavimentação de Rodovias Federais Cód/Função: 26-Transporte Cód/Subfunção: 782-Transporte Rodoviário Tipo: Atividade Unid. Executora: 21.101-SEINF Modo Implementação: Direta Produto: 0181-Rodovia Federal Pavimentada Unid. Medida: Quilômetro Região: Estado Metas Físicas Quantidade 2024 18 2025 18 2026 18 2027 18 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 0,00 24.825.363,00 24.825.363,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 0,00 25.000.000,00 25.000.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 0,00 26.000.000,00 26.000.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 0,00 26.000.000,00 26.000.000,00 Total... 0,00 101.825.363,00 101.825.363,00
 
-2024 0,00 24.825.363,00 24.825.363,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
+Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União Despesa Corrente Despesa de Capital Total 2024 0,00 22.000.000,00 22.000.000,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União Despesa Corrente Despesa de Capital Total 2025 0,00 20.000.000,00 20.000.000,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União Despesa Corrente Despesa de Capital Total 2026 0,00 14.000.000,00 14.000.000,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União Despesa Corrente Despesa de Capital Total 2027 0,00 22.000.000,00 22.000.000,00 Total... 0,00 78.000.000,00 78.000.000,00 Ação: 2223-Manutenção de Rodovias Federais SEPLAN / CGPLAN 151
 
-2025 0,00 25.000.000,00 25.000.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
+Cód/Função: 26-Transporte Cód/Subfunção: 782-Transporte Rodoviário Tipo: Atividade Unid. Executora: 21.101-SEINF Modo Implementação: Direta Produto: 0180-Rodovia Federal Mantida Unid. Medida: Quilômetro Região: Estado Metas Físicas Quantidade 2024 1 2025 1 2026 1 2027 1 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União Despesa Corrente Despesa de Capital Total 2024 528.867,00 0,00 528.867,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União Despesa Corrente Despesa de Capital Total 2025 600.000,00 0,00 600.000,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União Despesa Corrente Despesa de Capital Total 2026 600.000,00 0,00 600.000,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União Despesa Corrente Despesa de Capital Total 2027 600.000,00 0,00 600.000,00 Total... 2.328.867,00 0,00 2.328.867,00 Ação: 2224-Elaboração e Gestão de Projetos de Infraestrutura Cód/Função: 15-Urbanismo Cód/Subfunção: 451-Infraestrutura Urbana Tipo: Atividade Unid. Executora: 21.101-SEINF Modo Implementação: Direta Produto: 0158-Projeto Elaborado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 6 2025 8 2026 8 2027 8 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 0,00 2.100.000,00 2.100.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 0,00 5.000.000,00 5.000.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 0,00 5.000.000,00 5.000.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 0,00 5.000.000,00 5.000.000,00 Total... 0,00 17.100.000,00 17.100.000,00 Ação: 2226-Manutenção de Estradas Vicinais Cód/Função: 26-Transporte Cód/Subfunção: 782-Transporte Rodoviário Tipo: Atividade Unid. Executora: 21.101-SEINF Modo Implementação: Direta Produto: 0230-Vicinal Mantida Unid. Medida: Quilômetro Região: Estado Metas Físicas Quantidade 2024 300 2025 230 2026 230 SEPLAN / CGPLAN 152
 
-2026 0,00 26.000.000,00 26.000.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
+2027 230 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 153.547.522,00 0,00 153.547.522,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 20.000.000,00 0,00 20.000.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 20.000.000,00 0,00 20.000.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 20.000.000,00 0,00 20.000.000,00 Total... 213.547.522,00 0,00 213.547.522,00
 
-2027 0,00 26.000.000,00 26.000.000,00 Total... 0,00 101.825.363,00 101.825.363,00
-
-Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União
-
-2024 0,00 22.000.000,00 22.000.000,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União
-
-2025 0,00 20.000.000,00 20.000.000,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União
-
-2026 0,00 14.000.000,00 14.000.000,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União
-
-2027 0,00 22.000.000,00 22.000.000,00 Total... 0,00 78.000.000,00 78.000.000,00 Ação: 2223-Manutenção de Rodovias Federais SEPLAN / CGPLAN 151
-
-Cód/Função: 26-Transporte Cód/Subfunção: 782-Transporte Rodoviário Tipo: Atividade Unid. Executora: 21.101-SEINF Modo Implementação: Direta Produto: 0180-Rodovia Federal Mantida Unid. Medida: Quilômetro Região: Estado Metas Físicas Quantidade 2024 1 2025 1 2026 1 2027 1 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União
-
-2024 528.867,00 0,00 528.867,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União
-
-2025 600.000,00 0,00 600.000,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União
-
-2026 600.000,00 0,00 600.000,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União
-
-2027 600.000,00 0,00 600.000,00 Total... 2.328.867,00 0,00 2.328.867,00 Ação: 2224-Elaboração e Gestão de Projetos de Infraestrutura Cód/Função: 15-Urbanismo Cód/Subfunção: 451-Infraestrutura Urbana Tipo: Atividade Unid. Executora: 21.101-SEINF Modo Implementação: Direta Produto: 0158-Projeto Elaborado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 6 2025 8 2026 8 2027 8 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 0,00 2.100.000,00 2.100.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 0,00 5.000.000,00 5.000.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 0,00 5.000.000,00 5.000.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 0,00 5.000.000,00 5.000.000,00 Total... 0,00 17.100.000,00 17.100.000,00 Ação: 2226-Manutenção de Estradas Vicinais Cód/Função: 26-Transporte Cód/Subfunção: 782-Transporte Rodoviário Tipo: Atividade Unid. Executora: 21.101-SEINF Modo Implementação: Direta Produto: 0230-Vicinal Mantida Unid. Medida: Quilômetro Região: Estado Metas Físicas Quantidade 2024 300 2025 230 2026 230 SEPLAN / CGPLAN 152
-
-2027 230 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 153.547.522,00 0,00 153.547.522,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 20.000.000,00 0,00 20.000.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 20.000.000,00 0,00 20.000.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 20.000.000,00 0,00 20.000.000,00 Total... 213.547.522,00 0,00 213.547.522,00
-
-Fonte: 1.720-Transferências da União Ref. às CO: 0000 Part. na Exploração de Petróleo e Gás Natural Destinadas ao FEP
-
-2024 6.000.000,00 0,00 6.000.000,00 Fonte: 1.720-Transferências da União Ref. às CO: 0000 Part. na Exploração de Petróleo e Gás Natural Destinadas ao FEP
-
-2025 8.000.000,00 0,00 8.000.000,00 Fonte: 1.720-Transferências da União Ref. às CO: 0000 Part. na Exploração de Petróleo e Gás Natural Destinadas ao FEP
-
-2026 8.901.504,00 0,00 8.901.504,00 Fonte: 1.720-Transferências da União Ref. às CO: 0000 Part. na Exploração de Petróleo e Gás Natural Destinadas ao FEP
-
-2027 9.834.562,00 0,00 9.834.562,00 Total... 32.736.066,00 0,00 32.736.066,00 Ação: 2227-Manutenção de Obras de Artes Especiais Cód/Função: 26-Transporte Cód/Subfunção: 782-Transporte Rodoviário Tipo: Atividade Unid. Executora: 21.101-SEINF Modo Implementação: Direta Produto: 0101-Obra Mantida Unid. Medida: Metro Região: Estado Metas Físicas Quantidade 2024 855 2025 1437 2026 1437 2027 1437 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 10.100.000,00 0,00 10.100.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 15.000.000,00 0,00 15.000.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 15.000.000,00 0,00 15.000.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
+Fonte: 1.720-Transferências da União Ref. às CO: 0000 Part. na Exploração de Petróleo e Gás Natural Destinadas ao FEP Despesa Corrente Despesa de Capital Total 2024 6.000.000,00 0,00 6.000.000,00 Fonte: 1.720-Transferências da União Ref. às CO: 0000 Part. na Exploração de Petróleo e Gás Natural Destinadas ao FEP Despesa Corrente Despesa de Capital Total 2025 8.000.000,00 0,00 8.000.000,00 Fonte: 1.720-Transferências da União Ref. às CO: 0000 Part. na Exploração de Petróleo e Gás Natural Destinadas ao FEP Despesa Corrente Despesa de Capital Total 2026 8.901.504,00 0,00 8.901.504,00 Fonte: 1.720-Transferências da União Ref. às CO: 0000 Part. na Exploração de Petróleo e Gás Natural Destinadas ao FEP Despesa Corrente Despesa de Capital Total 2027 9.834.562,00 0,00 9.834.562,00 Total... 32.736.066,00 0,00 32.736.066,00 Ação: 2227-Manutenção de Obras de Artes Especiais Cód/Função: 26-Transporte Cód/Subfunção: 782-Transporte Rodoviário Tipo: Atividade Unid. Executora: 21.101-SEINF Modo Implementação: Direta Produto: 0101-Obra Mantida Unid. Medida: Metro Região: Estado Metas Físicas Quantidade 2024 855 2025 1437 2026 1437 2027 1437 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 10.100.000,00 0,00 10.100.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 15.000.000,00 0,00 15.000.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 15.000.000,00 0,00 15.000.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
 
 SEPLAN / CGPLAN 153
 
-2027 16.900.000,00 0,00 16.900.000,00 Total... 57.000.000,00 0,00 57.000.000,00
+Despesa Corrente Despesa de Capital Total 2027 16.900.000,00 0,00 16.900.000,00 Total... 57.000.000,00 0,00 57.000.000,00
 
-Fonte: 1.501-Outros Recursos não Vinculados CO: 0000
+Fonte: 1.501-Outros Recursos não Vinculados CO: 0000 Despesa Corrente Despesa de Capital Total 2024 2.227.605,00 0,00 2.227.605,00 Fonte: 1.501-Outros Recursos não Vinculados CO: 0000 Despesa Corrente Despesa de Capital Total 2025 3.000.000,00 0,00 3.000.000,00 Fonte: 1.501-Outros Recursos não Vinculados CO: 0000 Despesa Corrente Despesa de Capital Total 2026 3.291.451,00 0,00 3.291.451,00 Fonte: 1.501-Outros Recursos não Vinculados CO: 0000 Despesa Corrente Despesa de Capital Total 2027 3.593.103,00 0,00 3.593.103,00 Total... 12.112.159,00 0,00 12.112.159,00
 
-2024 2.227.605,00 0,00 2.227.605,00 Fonte: 1.501-Outros Recursos não Vinculados CO: 0000
-
-2025 3.000.000,00 0,00 3.000.000,00 Fonte: 1.501-Outros Recursos não Vinculados CO: 0000
-
-2026 3.291.451,00 0,00 3.291.451,00 Fonte: 1.501-Outros Recursos não Vinculados CO: 0000
-
-2027 3.593.103,00 0,00 3.593.103,00 Total... 12.112.159,00 0,00 12.112.159,00
-
-Fonte: 1.720-Transferências da União Ref. às CO: 0000 Part. na Exploração de Petróleo e Gás Natural Destinadas ao FEP
-
-2024 6.074.579,00 0,00 6.074.579,00 Fonte: 1.720-Transferências da União Ref. às CO: 0000 Part. na Exploração de Petróleo e Gás Natural Destinadas ao FEP
-
-2025 10.757.277,00 0,00 10.757.277,00 Fonte: 1.720-Transferências da União Ref. às CO: 0000 Part. na Exploração de Petróleo e Gás Natural Destinadas ao FEP
-
-2026 10.757.277,00 0,00 10.757.277,00 Fonte: 1.720-Transferências da União Ref. às CO: 0000 Part. na Exploração de Petróleo e Gás Natural Destinadas ao FEP
-
-2027 10.757.277,00 0,00 10.757.277,00 Total... 38.346.410,00 0,00 38.346.410,00 Ação: 2228-Manutenção de Rodovias Estaduais Cód/Função: 26-Transporte Cód/Subfunção: 782-Transporte Rodoviário Tipo: Atividade Unid. Executora: 21.101-SEINF Modo Implementação: Direta Produto: 0178-Rodovia Estadual Mantida Unid. Medida: Quilômetro Região: Estado Metas Físicas Quantidade 2024 114 2025 190 2026 190 2027 190 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 4.055.963,00 0,00 4.055.963,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 9.500.000,00 0,00 9.500.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 9.500.000,00 0,00 9.500.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
+Fonte: 1.720-Transferências da União Ref. às CO: 0000 Part. na Exploração de Petróleo e Gás Natural Destinadas ao FEP Despesa Corrente Despesa de Capital Total 2024 6.074.579,00 0,00 6.074.579,00 Fonte: 1.720-Transferências da União Ref. às CO: 0000 Part. na Exploração de Petróleo e Gás Natural Destinadas ao FEP Despesa Corrente Despesa de Capital Total 2025 10.757.277,00 0,00 10.757.277,00 Fonte: 1.720-Transferências da União Ref. às CO: 0000 Part. na Exploração de Petróleo e Gás Natural Destinadas ao FEP Despesa Corrente Despesa de Capital Total 2026 10.757.277,00 0,00 10.757.277,00 Fonte: 1.720-Transferências da União Ref. às CO: 0000 Part. na Exploração de Petróleo e Gás Natural Destinadas ao FEP Despesa Corrente Despesa de Capital Total 2027 10.757.277,00 0,00 10.757.277,00 Total... 38.346.410,00 0,00 38.346.410,00 Ação: 2228-Manutenção de Rodovias Estaduais Cód/Função: 26-Transporte Cód/Subfunção: 782-Transporte Rodoviário Tipo: Atividade Unid. Executora: 21.101-SEINF Modo Implementação: Direta Produto: 0178-Rodovia Estadual Mantida Unid. Medida: Quilômetro Região: Estado Metas Físicas Quantidade 2024 114 2025 190 2026 190 2027 190 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 4.055.963,00 0,00 4.055.963,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 9.500.000,00 0,00 9.500.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 9.500.000,00 0,00 9.500.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
 
 SEPLAN / CGPLAN 154
 
-2027 12.000.000,00 0,00 12.000.000,00 Total... 35.055.963,00 0,00 35.055.963,00
+Despesa Corrente Despesa de Capital Total 2027 12.000.000,00 0,00 12.000.000,00 Total... 35.055.963,00 0,00 35.055.963,00
 
-Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União
+Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União Despesa Corrente Despesa de Capital Total 2025 15.000.000,00 0,00 15.000.000,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União Despesa Corrente Despesa de Capital Total 2026 8.000.000,00 0,00 8.000.000,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União Despesa Corrente Despesa de Capital Total 2027 4.488.013,00 0,00 4.488.013,00 Total... 27.488.013,00 0,00 27.488.013,00
 
-2025 15.000.000,00 0,00 15.000.000,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União
+Fonte: 1.720-Transferências da União Ref. às CO: 0000 Part. na Exploração de Petróleo e Gás Natural Destinadas ao FEP Despesa Corrente Despesa de Capital Total 2024 1.500.000,00 0,00 1.500.000,00 Total... 1.500.000,00 0,00 1.500.000,00 Ação: 2229-Pavimentação de Rodovias Estaduais Cód/Função: 26-Transporte Cód/Subfunção: 782-Transporte Rodoviário Tipo: Atividade Unid. Executora: 21.101-SEINF Modo Implementação: Direta Produto: 0179-Rodovia Estadual Pavimentada Unid. Medida: Quilômetro Região: Alto Alegre Metas Físicas Quantidade 2024 8 Região: Estado Metas Físicas Quantidade 2024 8 2025 15 2026 15 2027 15 Região: Iracema Metas Físicas Quantidade 2024 10 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 0,00 13.095.000,00 13.095.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 0,00 2.000.000,00 2.000.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 0,00 2.000.000,00 2.000.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 0,00 2.000.000,00 2.000.000,00 Total... 0,00 19.095.000,00 19.095.000,00
 
-2026 8.000.000,00 0,00 8.000.000,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União
-
-2027 4.488.013,00 0,00 4.488.013,00 Total... 27.488.013,00 0,00 27.488.013,00
-
-Fonte: 1.720-Transferências da União Ref. às CO: 0000 Part. na Exploração de Petróleo e Gás Natural Destinadas ao FEP
-
-2024 1.500.000,00 0,00 1.500.000,00 Total... 1.500.000,00 0,00 1.500.000,00 Ação: 2229-Pavimentação de Rodovias Estaduais Cód/Função: 26-Transporte Cód/Subfunção: 782-Transporte Rodoviário Tipo: Atividade Unid. Executora: 21.101-SEINF Modo Implementação: Direta Produto: 0179-Rodovia Estadual Pavimentada Unid. Medida: Quilômetro Região: Alto Alegre Metas Físicas Quantidade 2024 8 Região: Estado Metas Físicas Quantidade 2024 8 2025 15 2026 15 2027 15 Região: Iracema Metas Físicas Quantidade 2024 10 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 0,00 13.095.000,00 13.095.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 0,00 2.000.000,00 2.000.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 0,00 2.000.000,00 2.000.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 0,00 2.000.000,00 2.000.000,00 Total... 0,00 19.095.000,00 19.095.000,00
-
-Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União
-
-2024 0,00 30.050.588,00 30.050.588,00
+Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União Despesa Corrente Despesa de Capital Total 2024 0,00 30.050.588,00 30.050.588,00
 
 SEPLAN / CGPLAN 155
 
-Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União
+Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União Despesa Corrente Despesa de Capital Total 2025 0,00 20.000.000,00 20.000.000,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União Despesa Corrente Despesa de Capital Total 2026 0,00 21.268.612,00 21.268.612,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União Despesa Corrente Despesa de Capital Total 2027 0,00 21.268.612,00 21.268.612,00 Total... 0,00 92.587.812,00 92.587.812,00 Ação: 2440-Implantação e Gestão de Aeródromos Cód/Função: 26-Transporte Cód/Subfunção: 781-Transporte Aéreo Tipo: Atividade Unid. Executora: 21.101-SEINF Modo Implementação: Direta Produto: 0332-Unidade Gerenciada Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 1 2025 1 2026 1 2027 1 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 0,00 25.000,00 25.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 0,00 50.000,00 50.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 0,00 30.000,00 30.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 0,00 30.000,00 30.000,00 Total... 0,00 135.000,00 135.000,00
 
-2025 0,00 20.000.000,00 20.000.000,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União
+Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União Despesa Corrente Despesa de Capital Total 2024 0,00 10.000.000,00 10.000.000,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União Despesa Corrente Despesa de Capital Total 2025 0,00 5.000.000,00 5.000.000,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União Despesa Corrente Despesa de Capital Total 2026 0,00 3.000.000,00 3.000.000,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União Despesa Corrente Despesa de Capital Total 2027 0,00 3.000.000,00 3.000.000,00 Total... 0,00 21.000.000,00 21.000.000,00 Ação: 3340-Construção de Estradas Vicinais Cód/Função: 26-Transporte Cód/Subfunção: 782-Transporte Rodoviário Tipo: Projeto Unid. Executora: 21.101-SEINF Modo Implementação: Direta Produto: 0229-Vicinal Construída Unid. Medida: Quilômetro Região: Amajarí SEPLAN / CGPLAN 156
 
-2026 0,00 21.268.612,00 21.268.612,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União
+Metas Físicas Quantidade 2024 26 Região: Estado Metas Físicas Quantidade 2024 75 2025 300 2026 300 2027 300 Região: São João da Baliza Metas Físicas Quantidade 2024 57 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 0,00 22.462.611,00 22.462.611,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 0,00 14.000.000,00 14.000.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 0,00 15.000.000,00 15.000.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 0,00 15.000.000,00 15.000.000,00 Total... 0,00 66.462.611,00 66.462.611,00
 
-2027 0,00 21.268.612,00 21.268.612,00 Total... 0,00 92.587.812,00 92.587.812,00 Ação: 2440-Implantação e Gestão de Aeródromos Cód/Função: 26-Transporte Cód/Subfunção: 781-Transporte Aéreo Tipo: Atividade Unid. Executora: 21.101-SEINF Modo Implementação: Direta Produto: 0332-Unidade Gerenciada Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 1 2025 1 2026 1 2027 1 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
+Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União Despesa Corrente Despesa de Capital Total 2024 0,00 58.037.595,00 58.037.595,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União Despesa Corrente Despesa de Capital Total 2025 0,00 48.000.000,00 48.000.000,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União Despesa Corrente Despesa de Capital Total 2026 0,00 58.000.000,00 58.000.000,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União Despesa Corrente Despesa de Capital Total 2027 0,00 58.000.000,00 58.000.000,00 Total... 0,00 222.037.595,00 222.037.595,00
 
-2024 0,00 25.000,00 25.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 0,00 50.000,00 50.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 0,00 30.000,00 30.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 0,00 30.000,00 30.000,00 Total... 0,00 135.000,00 135.000,00
-
-Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União
-
-2024 0,00 10.000.000,00 10.000.000,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União
-
-2025 0,00 5.000.000,00 5.000.000,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União
-
-2026 0,00 3.000.000,00 3.000.000,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União
-
-2027 0,00 3.000.000,00 3.000.000,00 Total... 0,00 21.000.000,00 21.000.000,00 Ação: 3340-Construção de Estradas Vicinais Cód/Função: 26-Transporte Cód/Subfunção: 782-Transporte Rodoviário Tipo: Projeto Unid. Executora: 21.101-SEINF Modo Implementação: Direta Produto: 0229-Vicinal Construída Unid. Medida: Quilômetro Região: Amajarí SEPLAN / CGPLAN 156
-
-Metas Físicas Quantidade 2024 26 Região: Estado Metas Físicas Quantidade 2024 75 2025 300 2026 300 2027 300 Região: São João da Baliza Metas Físicas Quantidade 2024 57 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 0,00 22.462.611,00 22.462.611,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 0,00 14.000.000,00 14.000.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 0,00 15.000.000,00 15.000.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 0,00 15.000.000,00 15.000.000,00 Total... 0,00 66.462.611,00 66.462.611,00
-
-Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União
-
-2024 0,00 58.037.595,00 58.037.595,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União
-
-2025 0,00 48.000.000,00 48.000.000,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União
-
-2026 0,00 58.000.000,00 58.000.000,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União
-
-2027 0,00 58.000.000,00 58.000.000,00 Total... 0,00 222.037.595,00 222.037.595,00
-
-Fonte: 1.720-Transferências da União Ref. às CO: 0000 Part. na Exploração de Petróleo e Gás Natural Destinadas ao FEP
-
-2024 0,00 8.095.528,00 8.095.528,00 Total... 0,00 8.095.528,00 8.095.528,00 Ação: 3341-Construção de Obras de Artes Especiais Cód/Função: 26-Transporte Cód/Subfunção: 782-Transporte Rodoviário Tipo: Projeto Unid. Executora: 21.101-SEINF Modo Implementação: Direta Produto: 0102-Obra Realizada Unid. Medida: Metro Região: Estado Metas Físicas Quantidade 2024 275 2025 457 2026 457
+Fonte: 1.720-Transferências da União Ref. às CO: 0000 Part. na Exploração de Petróleo e Gás Natural Destinadas ao FEP Despesa Corrente Despesa de Capital Total 2024 0,00 8.095.528,00 8.095.528,00 Total... 0,00 8.095.528,00 8.095.528,00 Ação: 3341-Construção de Obras de Artes Especiais Cód/Função: 26-Transporte Cód/Subfunção: 782-Transporte Rodoviário Tipo: Projeto Unid. Executora: 21.101-SEINF Modo Implementação: Direta Produto: 0102-Obra Realizada Unid. Medida: Metro Região: Estado Metas Físicas Quantidade 2024 275 2025 457 2026 457
 
 SEPLAN / CGPLAN 157
 
-2027 457 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
+2027 457 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 0,00 5.000.000,00 5.000.000,00 Total... 0,00 5.000.000,00 5.000.000,00
 
-2024 0,00 5.000.000,00 5.000.000,00 Total... 0,00 5.000.000,00 5.000.000,00
+Fonte: 1.501-Outros Recursos não Vinculados CO: 0000 Despesa Corrente Despesa de Capital Total 2024 0,00 5.814.090,00 5.814.090,00 Fonte: 1.501-Outros Recursos não Vinculados CO: 0000 Despesa Corrente Despesa de Capital Total 2025 0,00 5.327.175,00 5.327.175,00 Fonte: 1.501-Outros Recursos não Vinculados CO: 0000 Despesa Corrente Despesa de Capital Total 2026 0,00 5.327.175,00 5.327.175,00 Fonte: 1.501-Outros Recursos não Vinculados CO: 0000 Despesa Corrente Despesa de Capital Total 2027 0,00 5.327.175,00 5.327.175,00 Total... 0,00 21.795.615,00 21.795.615,00
 
-Fonte: 1.501-Outros Recursos não Vinculados CO: 0000
+Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União Despesa Corrente Despesa de Capital Total 2024 0,00 8.000.000,00 8.000.000,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União Despesa Corrente Despesa de Capital Total 2025 0,00 22.000.000,00 22.000.000,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União Despesa Corrente Despesa de Capital Total 2026 0,00 25.000.000,00 25.000.000,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União Despesa Corrente Despesa de Capital Total 2027 0,00 27.000.000,00 27.000.000,00 Total... 0,00 82.000.000,00 82.000.000,00
 
-2024 0,00 5.814.090,00 5.814.090,00 Fonte: 1.501-Outros Recursos não Vinculados CO: 0000
-
-2025 0,00 5.327.175,00 5.327.175,00 Fonte: 1.501-Outros Recursos não Vinculados CO: 0000
-
-2026 0,00 5.327.175,00 5.327.175,00 Fonte: 1.501-Outros Recursos não Vinculados CO: 0000
-
-2027 0,00 5.327.175,00 5.327.175,00 Total... 0,00 21.795.615,00 21.795.615,00
-
-Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União
-
-2024 0,00 8.000.000,00 8.000.000,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União
-
-2025 0,00 22.000.000,00 22.000.000,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União
-
-2026 0,00 25.000.000,00 25.000.000,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União
-
-2027 0,00 27.000.000,00 27.000.000,00 Total... 0,00 82.000.000,00 82.000.000,00
-
-Fonte: 1.720-Transferências da União Ref. às CO: 0000 Part. na Exploração de Petróleo e Gás Natural Destinadas ao FEP
-
-2024 0,00 3.204.134,00 3.204.134,00 Fonte: 1.720-Transferências da União Ref. às CO: 0000 Part. na Exploração de Petróleo e Gás Natural Destinadas ao FEP
-
-2025 0,00 7.000.000,00 7.000.000,00 Fonte: 1.720-Transferências da União Ref. às CO: 0000 Part. na Exploração de Petróleo e Gás Natural Destinadas ao FEP
-
-2026 0,00 7.000.000,00 7.000.000,00 Fonte: 1.720-Transferências da União Ref. às CO: 0000 Part. na Exploração de Petróleo e Gás Natural Destinadas ao FEP
-
-2027 0,00 7.000.000,00 7.000.000,00 Total... 0,00 24.204.134,00 24.204.134,00 Ação: 3447-Desenvolvimento da Infra-Estrutura de Transportes Cód/Função: 26-Transporte Cód/Subfunção: 782-Transporte Rodoviário Tipo: Projeto Unid. Executora: 21.601-FEIT Modo Implementação: Direta
+Fonte: 1.720-Transferências da União Ref. às CO: 0000 Part. na Exploração de Petróleo e Gás Natural Destinadas ao FEP Despesa Corrente Despesa de Capital Total 2024 0,00 3.204.134,00 3.204.134,00 Fonte: 1.720-Transferências da União Ref. às CO: 0000 Part. na Exploração de Petróleo e Gás Natural Destinadas ao FEP Despesa Corrente Despesa de Capital Total 2025 0,00 7.000.000,00 7.000.000,00 Fonte: 1.720-Transferências da União Ref. às CO: 0000 Part. na Exploração de Petróleo e Gás Natural Destinadas ao FEP Despesa Corrente Despesa de Capital Total 2026 0,00 7.000.000,00 7.000.000,00 Fonte: 1.720-Transferências da União Ref. às CO: 0000 Part. na Exploração de Petróleo e Gás Natural Destinadas ao FEP Despesa Corrente Despesa de Capital Total 2027 0,00 7.000.000,00 7.000.000,00 Total... 0,00 24.204.134,00 24.204.134,00 Ação: 3447-Desenvolvimento da Infra-Estrutura de Transportes Cód/Função: 26-Transporte Cód/Subfunção: 782-Transporte Rodoviário Tipo: Projeto Unid. Executora: 21.601-FEIT Modo Implementação: Direta
 
 SEPLAN / CGPLAN 158
 
-Produto: 0351-Projeto Executado Unid. Medida: Quilômetro Região: Estado Metas Físicas Quantidade 2024 11 2025 12 2026 12 2027 12 Fonte: 1.750-Recursos da Contribuição de CO: 0000 Intervenção no Domínio Econômico - CIDE
-
-2024 1.573.741,00 1.500.000,00 3.073.741,00 Fonte: 1.750-Recursos da Contribuição de CO: 0000 Intervenção no Domínio Econômico - CIDE
-
-2025 1.582.859,00 1.600.000,00 3.182.859,00 Fonte: 1.750-Recursos da Contribuição de CO: 0000 Intervenção no Domínio Econômico - CIDE
-
-2026 1.594.259,00 1.700.000,00 3.294.259,00 Fonte: 1.750-Recursos da Contribuição de CO: 0000 Intervenção no Domínio Econômico - CIDE
-
-2027 1.609.558,00 1.800.000,00 3.409.558,00 Total... 6.360.417,00 6.600.000,00 12.960.417,00
+Produto: 0351-Projeto Executado Unid. Medida: Quilômetro Região: Estado Metas Físicas Quantidade 2024 11 2025 12 2026 12 2027 12 Fonte: 1.750-Recursos da Contribuição de CO: 0000 Intervenção no Domínio Econômico - CIDE Despesa Corrente Despesa de Capital Total 2024 1.573.741,00 1.500.000,00 3.073.741,00 Fonte: 1.750-Recursos da Contribuição de CO: 0000 Intervenção no Domínio Econômico - CIDE Despesa Corrente Despesa de Capital Total 2025 1.582.859,00 1.600.000,00 3.182.859,00 Fonte: 1.750-Recursos da Contribuição de CO: 0000 Intervenção no Domínio Econômico - CIDE Despesa Corrente Despesa de Capital Total 2026 1.594.259,00 1.700.000,00 3.294.259,00 Fonte: 1.750-Recursos da Contribuição de CO: 0000 Intervenção no Domínio Econômico - CIDE Despesa Corrente Despesa de Capital Total 2027 1.609.558,00 1.800.000,00 3.409.558,00 Total... 6.360.417,00 6.600.000,00 12.960.417,00
 
 SEPLAN / CGPLAN 159
 
 Cód/Unid. Resp.: 22.101-Secretaria de Estado da Fazenda Programa.: 051-Fortalecimento e Modernização da Gestão Fiscal Eixo: 01-Gestão e Economia Objetivo: Fortalecer a Administração Tributária, modernizar o Sistema de Arrecadação e promover a justiça fiscal do Estado. Público Alvo: Governo do Estado Natureza: Setorial Tipo: Serviços do Estado Indicador: 011-Participação Percentual da Receita Própria Arrecadada no Total da Receita do Estado Unidade de Medida: Percentual Apurado em: 31/12/2022 Fonte: SEFAZ Índice mais Recente: 27,64 2024: 29,38 2025: 29,38 2026: 29,38 2027: 29,38 Periodicidade: Anual Base Geográfica: Estadual Fórmula: (Receita Própria / Receita Total) X 100 Indicador: 014-Taxa de Incremento da Receita Própria Unidade de Medida: Percentual Apurado em: 30/12/2022 Fonte: SEFAZ Índice mais Recente: 2,83 2024: 11,39 2025: 5,77 2026: 5,87 2027: 5,87 Periodicidade: Anual Base Geográfica: Estadual Fórmula: ((Receita Própria no ano atual / Receita Própria no ano anterior) -1) x 100
 
-Ação: 2215-Gestão Tributária Estadual Cód/Função: 04-Administração Cód/Subfunção: 129-Administração de Receitas Tipo: Atividade Unid. Executora: 22.101-SEFAZ Modo Implementação: Direta Produto: 0315-Incremento na Arrecadação Unid. Medida: Percentual Região: Estado Metas Físicas Quantidade 2024 15 2025 15 2026 15 2027 15 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 487.816,00 1.000.000,00 1.487.816,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 487.816,00 1.000.000,00 1.487.816,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 487.816,00 1.000.000,00 1.487.816,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 487.816,00 1.000.000,00 1.487.816,00 Total... 1.951.264,00 4.000.000,00 5.951.264,00 Ação: 2252-Operacionalização do Fundo de Modernização e Desenvolvimento Fazendário-FUNSEFAZ Cód/Função: 04-Administração Cód/Subfunção: 123-Administração Financeira Tipo: Atividade Unid. Executora: 22.601-FUNSEFAZ Modo Implementação: Direta Produto: 0070-Fundo Operacionalizado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 1 2025 1 2026 1 2027 1 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000
-
-2024 90.000,00 260.000,00 350.000,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000
-
-2025 102.425,00 260.000,00 362.425,00
+Ação: 2215-Gestão Tributária Estadual Cód/Função: 04-Administração Cód/Subfunção: 129-Administração de Receitas Tipo: Atividade Unid. Executora: 22.101-SEFAZ Modo Implementação: Direta Produto: 0315-Incremento na Arrecadação Unid. Medida: Percentual Região: Estado Metas Físicas Quantidade 2024 15 2025 15 2026 15 2027 15 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 487.816,00 1.000.000,00 1.487.816,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 487.816,00 1.000.000,00 1.487.816,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 487.816,00 1.000.000,00 1.487.816,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 487.816,00 1.000.000,00 1.487.816,00 Total... 1.951.264,00 4.000.000,00 5.951.264,00 Ação: 2252-Operacionalização do Fundo de Modernização e Desenvolvimento Fazendário-FUNSEFAZ Cód/Função: 04-Administração Cód/Subfunção: 123-Administração Financeira Tipo: Atividade Unid. Executora: 22.601-FUNSEFAZ Modo Implementação: Direta Produto: 0070-Fundo Operacionalizado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 1 2025 1 2026 1 2027 1 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000 Despesa Corrente Despesa de Capital Total 2024 90.000,00 260.000,00 350.000,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000 Despesa Corrente Despesa de Capital Total 2025 102.425,00 260.000,00 362.425,00
 
 SEPLAN / CGPLAN 160
 
-Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000
+Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000 Despesa Corrente Despesa de Capital Total 2026 115.110,00 260.000,00 375.110,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000 Despesa Corrente Despesa de Capital Total 2027 128.239,00 260.000,00 388.239,00 Total... 435.774,00 1.040.000,00 1.475.774,00 Ação: 2294-Aperfeiçoamento da Gestão Financeira e Contábil Cód/Função: 04-Administração Cód/Subfunção: 123-Administração Financeira Tipo: Atividade Unid. Executora: 22.101-SEFAZ Modo Implementação: Direta Produto: 0139-Processo Aperfeiçoado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 2 2025 2 2026 2 2027 2 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 96.400,00 0,00 96.400,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 96.400,00 0,00 96.400,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 96.400,00 0,00 96.400,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 96.400,00 0,00 96.400,00 Total... 385.600,00 0,00 385.600,00 Ação: 2372-Reforma de Unidades do Aparelho Arrecadador Cód/Função: 04-Administração Cód/Subfunção: 129-Administração de Receitas Tipo: Atividade Unid. Executora: 22.101-SEFAZ Modo Implementação: Direta Produto: 0224-Unidade Reformada Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 1 2025 1 2026 1 2027 1 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 1.000.000,00 0,00 1.000.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 1.000.000,00 0,00 1.000.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 1.000.000,00 0,00 1.000.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 1.000.000,00 0,00 1.000.000,00 Total... 4.000.000,00 0,00 4.000.000,00 Ação: 2512-Apoio aos Serviços da Loteria SEPLAN / CGPLAN 161
 
-2026 115.110,00 260.000,00 375.110,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000
+Cód/Função: 04-Administração Cód/Subfunção: 130-Administração de Concessões Tipo: Atividade Unid. Executora: 18.101-SEADI Modo Implementação: Direta Produto: 0371-Instrumento Gerido Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 1 2025 1 2026 1 2027 1 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 200.000,00 0,00 200.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 200.000,00 0,00 200.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 200.000,00 0,00 200.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 200.000,00 0,00 200.000,00 Total... 800.000,00 0,00 800.000,00 Ação: 3168-Aperfeiçoamento da Tecnologia de Informação Fazendária Cód/Função: 04-Administração Cód/Subfunção: 129-Administração de Receitas Tipo: Projeto Unid. Executora: 22.101-SEFAZ Modo Implementação: Direta Produto: 0316-Módulos Aperfeiçoados Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 2 2025 2 2026 2 2027 2 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 7.488.846,00 96.247,00 7.585.093,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 8.414.009,00 96.247,00 8.510.256,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 9.358.522,00 96.247,00 9.454.769,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 10.336.094,00 96.247,00 10.432.341,00 Total... 35.597.471,00 384.988,00 35.982.459,00 Ação: 3315-Aparelhamento de Unidades do Aparelho Arrecadador Cód/Função: 04-Administração Cód/Subfunção: 129-Administração de Receitas Tipo: Projeto Unid. Executora: 22.101-SEFAZ Modo Implementação: Direta Produto: 0216-Unidade Aparelhada Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 11 2025 11 2026 11 SEPLAN / CGPLAN 162
 
-2027 128.239,00 260.000,00 388.239,00 Total... 435.774,00 1.040.000,00 1.475.774,00 Ação: 2294-Aperfeiçoamento da Gestão Financeira e Contábil Cód/Função: 04-Administração Cód/Subfunção: 123-Administração Financeira Tipo: Atividade Unid. Executora: 22.101-SEFAZ Modo Implementação: Direta Produto: 0139-Processo Aperfeiçoado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 2 2025 2 2026 2 2027 2 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 96.400,00 0,00 96.400,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 96.400,00 0,00 96.400,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 96.400,00 0,00 96.400,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 96.400,00 0,00 96.400,00 Total... 385.600,00 0,00 385.600,00 Ação: 2372-Reforma de Unidades do Aparelho Arrecadador Cód/Função: 04-Administração Cód/Subfunção: 129-Administração de Receitas Tipo: Atividade Unid. Executora: 22.101-SEFAZ Modo Implementação: Direta Produto: 0224-Unidade Reformada Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 1 2025 1 2026 1 2027 1 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 1.000.000,00 0,00 1.000.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 1.000.000,00 0,00 1.000.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 1.000.000,00 0,00 1.000.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 1.000.000,00 0,00 1.000.000,00 Total... 4.000.000,00 0,00 4.000.000,00 Ação: 2512-Apoio aos Serviços da Loteria SEPLAN / CGPLAN 161
-
-Cód/Função: 04-Administração Cód/Subfunção: 130-Administração de Concessões Tipo: Atividade Unid. Executora: 18.101-SEADI Modo Implementação: Direta Produto: 0371-Instrumento Gerido Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 1 2025 1 2026 1 2027 1 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 200.000,00 0,00 200.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 200.000,00 0,00 200.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 200.000,00 0,00 200.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 200.000,00 0,00 200.000,00 Total... 800.000,00 0,00 800.000,00 Ação: 3168-Aperfeiçoamento da Tecnologia de Informação Fazendária Cód/Função: 04-Administração Cód/Subfunção: 129-Administração de Receitas Tipo: Projeto Unid. Executora: 22.101-SEFAZ Modo Implementação: Direta Produto: 0316-Módulos Aperfeiçoados Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 2 2025 2 2026 2 2027 2 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 7.488.846,00 96.247,00 7.585.093,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 8.414.009,00 96.247,00 8.510.256,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 9.358.522,00 96.247,00 9.454.769,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 10.336.094,00 96.247,00 10.432.341,00 Total... 35.597.471,00 384.988,00 35.982.459,00 Ação: 3315-Aparelhamento de Unidades do Aparelho Arrecadador Cód/Função: 04-Administração Cód/Subfunção: 129-Administração de Receitas Tipo: Projeto Unid. Executora: 22.101-SEFAZ Modo Implementação: Direta Produto: 0216-Unidade Aparelhada Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 11 2025 11 2026 11 SEPLAN / CGPLAN 162
-
-2027 11 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 0,00 135.640,00 135.640,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 0,00 135.640,00 135.640,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 0,00 135.640,00 135.640,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 0,00 135.640,00 135.640,00 Total... 0,00 542.560,00 542.560,00 Ação: 3317-Construção de Unidades do Aparelho Arrecadador Cód/Função: 04-Administração Cód/Subfunção: 129-Administração de Receitas Tipo: Projeto Unid. Executora: 22.101-SEFAZ Modo Implementação: Direta Produto: 0220-Unidade Construída Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 1 2025 1 2026 1 2027 1 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 0,00 1.000,00 1.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 0,00 1.000,00 1.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 0,00 1.000,00 1.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 0,00 1.000,00 1.000,00 Total... 0,00 4.000,00 4.000,00 Ação: 3468-Ampliação de Unidades do Aparelho Arrecador Cód/Função: 04-Administração Cód/Subfunção: 129-Administração de Receitas Tipo: Projeto Unid. Executora: 22.101-SEFAZ Modo Implementação: Direta Produto: 0214-Unidade Ampliada Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 1 2025 1 2026 1 2027 1 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 0,00 1.000,00 1.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
+2027 11 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 0,00 135.640,00 135.640,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 0,00 135.640,00 135.640,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 0,00 135.640,00 135.640,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 0,00 135.640,00 135.640,00 Total... 0,00 542.560,00 542.560,00 Ação: 3317-Construção de Unidades do Aparelho Arrecadador Cód/Função: 04-Administração Cód/Subfunção: 129-Administração de Receitas Tipo: Projeto Unid. Executora: 22.101-SEFAZ Modo Implementação: Direta Produto: 0220-Unidade Construída Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 1 2025 1 2026 1 2027 1 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 0,00 1.000,00 1.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 0,00 1.000,00 1.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 0,00 1.000,00 1.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 0,00 1.000,00 1.000,00 Total... 0,00 4.000,00 4.000,00 Ação: 3468-Ampliação de Unidades do Aparelho Arrecador Cód/Função: 04-Administração Cód/Subfunção: 129-Administração de Receitas Tipo: Projeto Unid. Executora: 22.101-SEFAZ Modo Implementação: Direta Produto: 0214-Unidade Ampliada Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 1 2025 1 2026 1 2027 1 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 0,00 1.000,00 1.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total
 
 SEPLAN / CGPLAN 163
 
-2025 0,00 1.000,00 1.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 0,00 1.000,00 1.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 0,00 1.000,00 1.000,00 Total... 0,00 4.000,00 4.000,00 Ação: 3538-Programa de Modernização da Gestão Fiscal - PROFISCO Cód/Função: 04-Administração Cód/Subfunção: 129-Administração de Receitas Tipo: Projeto Unid. Executora: 22.101-SEFAZ Modo Implementação: Direta Produto: 0314-Programa Implantado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 1 2025 1 2026 1 2027 1 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 4.227,00 1.080,00 5.307,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 4.227,00 1.080,00 5.307,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 4.227,00 1.080,00 5.307,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 4.227,00 1.080,00 5.307,00 Total... 16.908,00 4.320,00 21.228,00
+2025 0,00 1.000,00 1.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 0,00 1.000,00 1.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 0,00 1.000,00 1.000,00 Total... 0,00 4.000,00 4.000,00 Ação: 3538-Programa de Modernização da Gestão Fiscal - PROFISCO Cód/Função: 04-Administração Cód/Subfunção: 129-Administração de Receitas Tipo: Projeto Unid. Executora: 22.101-SEFAZ Modo Implementação: Direta Produto: 0314-Programa Implantado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 1 2025 1 2026 1 2027 1 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 4.227,00 1.080,00 5.307,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 4.227,00 1.080,00 5.307,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 4.227,00 1.080,00 5.307,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 4.227,00 1.080,00 5.307,00 Total... 16.908,00 4.320,00 21.228,00
 
 SEPLAN / CGPLAN 164
 
 Programa.: 061-Operações Especiais Eixo: 01-Gestão e Economia Objetivo: Amortizar Encargos das Dívidas Públicas, Contribuir Para a Formação do Patrimônio Público do Servidor - PASEP e Promover a Melhor Distribuição de Recursos Destinados aos Municípios. Público Alvo: Órgãos e Entidades Públicas Natureza: Multisetorial Tipo: Gestão de Políticas Públicas Indicador: 011-Participação Percentual da Receita Própria Arrecadada no Total da Receita do Estado Unidade de Medida: Percentual Apurado em: 31/12/2022 Fonte: SEFAZ Índice mais Recente: 27,64 2024: 29,38 Periodicidade: Anual Base Geográfica: Estadual Fórmula: (Receita Própria / Receita Total) X 100
 
-Ação: 2037-Execução de Sentenças Judiciais Cód/Função: 28-Encargos Especiais Cód/Subfunção: 846-Outros Encargos Especiais Tipo: Atividade Unid. Executora: 22.102-OE Modo Implementação: Direta Produto: 0130-Precatório Pago Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 2 2025 2 2026 2 2027 2 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 159.890.268,00 0,00 159.890.268,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 162.359.663,00 0,00 162.359.663,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 164.880.707,00 0,00 164.880.707,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 167.489.988,00 0,00 167.489.988,00 Total... 654.620.626,00 0,00 654.620.626,00 Ação: 2073-Amortização de Encargos de Financiamento da Dívida Interna Cód/Função: 28-Encargos Especiais Cód/Subfunção: 843-Serviço da Dívida Interna Tipo: Atividade Unid. Executora: 22.102-OE Modo Implementação: Direta Produto: 0052-Dívida Interna Amortizada Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 1 2025 1 2026 1 2027 1 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 270.277.321,00 116.079.837,00 386.357.158,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 270.277.321,00 189.725.594,00 460.002.915,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 270.277.321,00 211.824.083,00 482.101.404,00
+Ação: 2037-Execução de Sentenças Judiciais Cód/Função: 28-Encargos Especiais Cód/Subfunção: 846-Outros Encargos Especiais Tipo: Atividade Unid. Executora: 22.102-OE Modo Implementação: Direta Produto: 0130-Precatório Pago Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 2 2025 2 2026 2 2027 2 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 159.890.268,00 0,00 159.890.268,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 162.359.663,00 0,00 162.359.663,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 164.880.707,00 0,00 164.880.707,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 167.489.988,00 0,00 167.489.988,00 Total... 654.620.626,00 0,00 654.620.626,00 Ação: 2073-Amortização de Encargos de Financiamento da Dívida Interna Cód/Função: 28-Encargos Especiais Cód/Subfunção: 843-Serviço da Dívida Interna Tipo: Atividade Unid. Executora: 22.102-OE Modo Implementação: Direta Produto: 0052-Dívida Interna Amortizada Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 1 2025 1 2026 1 2027 1 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 270.277.321,00 116.079.837,00 386.357.158,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 270.277.321,00 189.725.594,00 460.002.915,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 270.277.321,00 211.824.083,00 482.101.404,00
 
 SEPLAN / CGPLAN 165
 
-Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
+Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 270.277.321,00 234.696.019,00 504.973.340,00 Total... 1.081.109.284,00 752.325.533,00 1.833.434.817,00 Ação: 2074-Transferência de Recursos a Municípios em Situação de Emergência ou Calamidade Cód/Função: 04-Administração Cód/Subfunção: 845-Outras Transferências Tipo: Atividade Unid. Executora: 22.102-OE Modo Implementação: Direta Produto: 0096-Municipio Atendido Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 15 2025 15 2026 15 2027 15 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 1.000,00 0,00 1.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 1.000,00 0,00 1.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 1.000,00 0,00 1.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 1.000,00 0,00 1.000,00 Total... 4.000,00 0,00 4.000,00 Ação: 2114-Contribuição para a Formação do Patrimônio do Servidor Público - PASEP Cód/Função: 28-Encargos Especiais Cód/Subfunção: 845-Outras Transferências Tipo: Atividade Unid. Executora: 22.102-OE Modo Implementação: Direta Produto: 0278-Patrimônio do Servidor Formado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 10 2025 10 2026 10 2027 10 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 66.005.322,00 0,00 66.005.322,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 66.005.322,00 0,00 66.005.322,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 66.005.322,00 0,00 66.005.322,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 66.005.322,00 0,00 66.005.322,00 Total... 264.021.288,00 0,00 264.021.288,00
 
-2027 270.277.321,00 234.696.019,00 504.973.340,00 Total... 1.081.109.284,00 752.325.533,00 1.833.434.817,00 Ação: 2074-Transferência de Recursos a Municípios em Situação de Emergência ou Calamidade Cód/Função: 04-Administração Cód/Subfunção: 845-Outras Transferências Tipo: Atividade Unid. Executora: 22.102-OE Modo Implementação: Direta Produto: 0096-Municipio Atendido Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 15 2025 15 2026 15 2027 15 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 1.000,00 0,00 1.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 1.000,00 0,00 1.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 1.000,00 0,00 1.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 1.000,00 0,00 1.000,00 Total... 4.000,00 0,00 4.000,00 Ação: 2114-Contribuição para a Formação do Patrimônio do Servidor Público - PASEP Cód/Função: 28-Encargos Especiais Cód/Subfunção: 845-Outras Transferências Tipo: Atividade Unid. Executora: 22.102-OE Modo Implementação: Direta Produto: 0278-Patrimônio do Servidor Formado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 10 2025 10 2026 10 2027 10 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 66.005.322,00 0,00 66.005.322,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 66.005.322,00 0,00 66.005.322,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 66.005.322,00 0,00 66.005.322,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 66.005.322,00 0,00 66.005.322,00 Total... 264.021.288,00 0,00 264.021.288,00
-
-Fonte: 1.501-Outros Recursos não Vinculados CO: 0000
+Fonte: 1.501-Outros Recursos não Vinculados CO: 0000 Despesa Corrente Despesa de Capital Total
 
 SEPLAN / CGPLAN 166
 
-2024 81.229,00 0,00 81.229,00 Fonte: 1.501-Outros Recursos não Vinculados CO: 0000
+2024 81.229,00 0,00 81.229,00 Fonte: 1.501-Outros Recursos não Vinculados CO: 0000 Despesa Corrente Despesa de Capital Total 2025 84.113,00 0,00 84.113,00 Fonte: 1.501-Outros Recursos não Vinculados CO: 0000 Despesa Corrente Despesa de Capital Total 2026 87.057,00 0,00 87.057,00 Fonte: 1.501-Outros Recursos não Vinculados CO: 0000 Despesa Corrente Despesa de Capital Total 2027 90.104,00 0,00 90.104,00 Total... 342.503,00 0,00 342.503,00
 
-2025 84.113,00 0,00 84.113,00 Fonte: 1.501-Outros Recursos não Vinculados CO: 0000
+Fonte: 1.708-Transferência da União Referente à CO: 0000 Compensação Financeira de Recursos Minerais Despesa Corrente Despesa de Capital Total 2024 675,00 0,00 675,00 Fonte: 1.708-Transferência da União Referente à CO: 0000 Compensação Financeira de Recursos Minerais Despesa Corrente Despesa de Capital Total 2025 699,00 0,00 699,00 Fonte: 1.708-Transferência da União Referente à CO: 0000 Compensação Financeira de Recursos Minerais Despesa Corrente Despesa de Capital Total 2026 723,00 0,00 723,00 Fonte: 1.708-Transferência da União Referente à CO: 0000 Compensação Financeira de Recursos Minerais Despesa Corrente Despesa de Capital Total 2027 749,00 0,00 749,00 Total... 2.846,00 0,00 2.846,00
 
-2026 87.057,00 0,00 87.057,00 Fonte: 1.501-Outros Recursos não Vinculados CO: 0000
+Fonte: 1.720-Transferências da União Ref. às CO: 0000 Part. na Exploração de Petróleo e Gás Natural Destinadas ao FEP Despesa Corrente Despesa de Capital Total 2024 251.255,00 0,00 251.255,00 Fonte: 1.720-Transferências da União Ref. às CO: 0000 Part. na Exploração de Petróleo e Gás Natural Destinadas ao FEP Despesa Corrente Despesa de Capital Total 2025 260.175,00 0,00 260.175,00 Fonte: 1.720-Transferências da União Ref. às CO: 0000 Part. na Exploração de Petróleo e Gás Natural Destinadas ao FEP Despesa Corrente Despesa de Capital Total 2026 269.281,00 0,00 269.281,00 Fonte: 1.720-Transferências da União Ref. às CO: 0000 Part. na Exploração de Petróleo e Gás Natural Destinadas ao FEP Despesa Corrente Despesa de Capital Total 2027 278.705,00 0,00 278.705,00 Total... 1.059.416,00 0,00 1.059.416,00
 
-2027 90.104,00 0,00 90.104,00 Total... 342.503,00 0,00 342.503,00
+Fonte: 1.750-Recursos da Contribuição de CO: 0000 Intervenção no Domínio Econômico - CIDE Despesa Corrente Despesa de Capital Total 2024 31.048,00 0,00 31.048,00 Fonte: 1.750-Recursos da Contribuição de CO: 0000 Intervenção no Domínio Econômico - CIDE Despesa Corrente Despesa de Capital Total 2025 32.150,00 0,00 32.150,00 SEPLAN / CGPLAN 167
 
-Fonte: 1.708-Transferência da União Referente à CO: 0000 Compensação Financeira de Recursos Minerais
+Fonte: 1.750-Recursos da Contribuição de CO: 0000 Intervenção no Domínio Econômico - CIDE Despesa Corrente Despesa de Capital Total 2026 33.275,00 0,00 33.275,00 Fonte: 1.750-Recursos da Contribuição de CO: 0000 Intervenção no Domínio Econômico - CIDE Despesa Corrente Despesa de Capital Total 2027 34.440,00 0,00 34.440,00 Total... 130.913,00 0,00 130.913,00 Ação: 2120-Amortização de Encargos de Financiamento da Dívida Externa Cód/Função: 28-Encargos Especiais Cód/Subfunção: 844-Serviço da Dívida Externa Tipo: Atividade Unid. Executora: 22.102-OE Modo Implementação: Direta Produto: 0051-Dívida Externa Amortizada Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 1 2025 1 2026 1 2027 1 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 46.000,00 0,00 46.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 46.000,00 0,00 46.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 46.000,00 0,00 46.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 46.000,00 0,00 46.000,00 Total... 184.000,00 0,00 184.000,00 Ação: 2126-Transferência de Recursos ao Fundo Nacional de Segurança e Educação de Trânsito - FUNSET Cód/Função: 06-Segurança Pública Cód/Subfunção: 845-Outras Transferências Tipo: Atividade Unid. Executora: 19.301-DETRAN/RR Modo Implementação: Direta Produto: 0164-Recursos Transferidos Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 12 2025 12 2026 12 2027 12 Fonte: 1.752-Recursos Vinculados ao Trânsito CO: 0000 Despesa Corrente Despesa de Capital Total 2024 366.000,00 0,00 366.000,00 Fonte: 1.752-Recursos Vinculados ao Trânsito CO: 0000 Despesa Corrente Despesa de Capital Total 2025 366.000,00 0,00 366.000,00 Fonte: 1.752-Recursos Vinculados ao Trânsito CO: 0000 Despesa Corrente Despesa de Capital Total 2026 366.000,00 0,00 366.000,00 Fonte: 1.752-Recursos Vinculados ao Trânsito CO: 0000 Despesa Corrente Despesa de Capital Total 2027 366.000,00 0,00 366.000,00 Total... 1.464.000,00 0,00 1.464.000,00 Ação: 2495-Recursos de Transferência Especiais por Emenda Parlamentar SEPLAN / CGPLAN 168
 
-2024 675,00 0,00 675,00 Fonte: 1.708-Transferência da União Referente à CO: 0000 Compensação Financeira de Recursos Minerais
-
-2025 699,00 0,00 699,00 Fonte: 1.708-Transferência da União Referente à CO: 0000 Compensação Financeira de Recursos Minerais
-
-2026 723,00 0,00 723,00 Fonte: 1.708-Transferência da União Referente à CO: 0000 Compensação Financeira de Recursos Minerais
-
-2027 749,00 0,00 749,00 Total... 2.846,00 0,00 2.846,00
-
-Fonte: 1.720-Transferências da União Ref. às CO: 0000 Part. na Exploração de Petróleo e Gás Natural Destinadas ao FEP
-
-2024 251.255,00 0,00 251.255,00 Fonte: 1.720-Transferências da União Ref. às CO: 0000 Part. na Exploração de Petróleo e Gás Natural Destinadas ao FEP
-
-2025 260.175,00 0,00 260.175,00 Fonte: 1.720-Transferências da União Ref. às CO: 0000 Part. na Exploração de Petróleo e Gás Natural Destinadas ao FEP
-
-2026 269.281,00 0,00 269.281,00 Fonte: 1.720-Transferências da União Ref. às CO: 0000 Part. na Exploração de Petróleo e Gás Natural Destinadas ao FEP
-
-2027 278.705,00 0,00 278.705,00 Total... 1.059.416,00 0,00 1.059.416,00
-
-Fonte: 1.750-Recursos da Contribuição de CO: 0000 Intervenção no Domínio Econômico - CIDE
-
-2024 31.048,00 0,00 31.048,00 Fonte: 1.750-Recursos da Contribuição de CO: 0000 Intervenção no Domínio Econômico - CIDE
-
-2025 32.150,00 0,00 32.150,00 SEPLAN / CGPLAN 167
-
-Fonte: 1.750-Recursos da Contribuição de CO: 0000 Intervenção no Domínio Econômico - CIDE
-
-2026 33.275,00 0,00 33.275,00 Fonte: 1.750-Recursos da Contribuição de CO: 0000 Intervenção no Domínio Econômico - CIDE
-
-2027 34.440,00 0,00 34.440,00 Total... 130.913,00 0,00 130.913,00 Ação: 2120-Amortização de Encargos de Financiamento da Dívida Externa Cód/Função: 28-Encargos Especiais Cód/Subfunção: 844-Serviço da Dívida Externa Tipo: Atividade Unid. Executora: 22.102-OE Modo Implementação: Direta Produto: 0051-Dívida Externa Amortizada Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 1 2025 1 2026 1 2027 1 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 46.000,00 0,00 46.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 46.000,00 0,00 46.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 46.000,00 0,00 46.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 46.000,00 0,00 46.000,00 Total... 184.000,00 0,00 184.000,00 Ação: 2126-Transferência de Recursos ao Fundo Nacional de Segurança e Educação de Trânsito - FUNSET Cód/Função: 06-Segurança Pública Cód/Subfunção: 845-Outras Transferências Tipo: Atividade Unid. Executora: 19.301-DETRAN/RR Modo Implementação: Direta Produto: 0164-Recursos Transferidos Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 12 2025 12 2026 12 2027 12 Fonte: 1.752-Recursos Vinculados ao Trânsito CO: 0000
-
-2024 366.000,00 0,00 366.000,00 Fonte: 1.752-Recursos Vinculados ao Trânsito CO: 0000
-
-2025 366.000,00 0,00 366.000,00 Fonte: 1.752-Recursos Vinculados ao Trânsito CO: 0000
-
-2026 366.000,00 0,00 366.000,00 Fonte: 1.752-Recursos Vinculados ao Trânsito CO: 0000
-
-2027 366.000,00 0,00 366.000,00 Total... 1.464.000,00 0,00 1.464.000,00 Ação: 2495-Recursos de Transferência Especiais por Emenda Parlamentar SEPLAN / CGPLAN 168
-
-Cód/Função: 28-Encargos Especiais Cód/Subfunção: 845-Outras Transferências Tipo: Atividade Unid. Executora: 22.102-OE Modo Implementação: Direta Produto: 0384-Transferência Realizada Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 24 2025 24 2026 24 2027 24 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 0,00 22.252.063,50 22.252.063,50 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 0,00 319,00 319,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 0,00 319,00 319,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 0,00 319,00 319,00 Total... 0,00 22.253.020,50 22.253.020,50
+Cód/Função: 28-Encargos Especiais Cód/Subfunção: 845-Outras Transferências Tipo: Atividade Unid. Executora: 22.102-OE Modo Implementação: Direta Produto: 0384-Transferência Realizada Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 24 2025 24 2026 24 2027 24 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 0,00 22.252.063,50 22.252.063,50 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 0,00 319,00 319,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 0,00 319,00 319,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 0,00 319,00 319,00 Total... 0,00 22.253.020,50 22.253.020,50
 
 SEPLAN / CGPLAN 169
 
 Programa.: 066-Extinção e Liquidação de Entidades Públicas Estaduais Eixo: 01-Gestão e Economia Objetivo: Liquidar saldo devedor com fornecedores e causas trabalhistas constantes nos processos. Público Alvo: Empresas em Extinção Natureza: Setorial Tipo: Gestão de Políticas Públicas Indicador: 024-Taxa de Liquidação de Processos Unidade de Medida: Percentual Apurado em: 30/12/2014 Fonte: DER - EX Índice mais Recente: 4,00 2024: 10,00 Periodicidade: Anual Base Geográfica: Estadual Fórmula: Número de Processos Liquidados / Número de Processos em Liquidação X 100
 
-Ação: 3377-Departamento de Estradas de Rodagens em Extinção Cód/Função: 28-Encargos Especiais Cód/Subfunção: 846-Outros Encargos Especiais Tipo: Projeto Unid. Executora: 28.301-DER/RR em Modo Implementação: Direta Extinção Produto: 0142-Processo Liquidado Unid. Medida: Unidade Região: Boa Vista Metas Físicas Quantidade 2024 100 2025 100 2026 100 2027 100 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 1.116.743,00 219.612,00 1.336.355,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 1.142.596,00 241.200,00 1.383.796,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 1.189.228,00 243.000,00 1.432.228,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 1.232.756,00 249.600,00 1.482.356,00 Total... 4.681.323,00 953.412,00 5.634.735,00
+Ação: 3377-Departamento de Estradas de Rodagens em Extinção Cód/Função: 28-Encargos Especiais Cód/Subfunção: 846-Outros Encargos Especiais Tipo: Projeto Unid. Executora: 28.301-DER/RR em Modo Implementação: Direta Extinção Produto: 0142-Processo Liquidado Unid. Medida: Unidade Região: Boa Vista Metas Físicas Quantidade 2024 100 2025 100 2026 100 2027 100 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 1.116.743,00 219.612,00 1.336.355,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 1.142.596,00 241.200,00 1.383.796,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 1.189.228,00 243.000,00 1.432.228,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 1.232.756,00 249.600,00 1.482.356,00 Total... 4.681.323,00 953.412,00 5.634.735,00
 
 SEPLAN / CGPLAN 170
 
 Cód/Unid. Resp.: 22.301-Junta Comercial do Estado de Roraima Programa.: 063-Registro Mercantil e Integração Eixo: 01-Gestão e Economia Objetivo: Expandir os Serviços de Registro Mercantil e Integração no Estado de Roraima. Público Alvo: Empresas Mercantis, Instituições Públicas e Privadas e Cidadãos Comuns Natureza: Setorial Tipo: Finalístico Indicador: 043-Taxa de Empresas Constituídas Unidade de Medida: Percentual Apurado em: 02/01/2023 Fonte: SRM - JUCERR Índice mais Recente: 100,00 2024: 100,00 2025: 100,00 2026: 100,00 2027: 100,00 Periodicidade: Anual Base Geográfica: Estadual Fórmula: Registro Efetivados / Solicitação de Registros X 100
 
-Ação: 2248-Serviços de Registros Mercantis Cód/Função: 23-Comércio e Serviço Cód/Subfunção: 691-Promoção Comercial Tipo: Atividade Unid. Executora: 22.301-JUCERR Modo Implementação: Direta Produto: 0176-Registro Efetivado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 22980 2025 27576 2026 33091 2027 39709 Fonte: 1.501-Outros Recursos não Vinculados CO: 0150
-
-2024 259.850,00 0,00 259.850,00 Fonte: 1.501-Outros Recursos não Vinculados CO: 0150
-
-2025 330.850,00 0,00 330.850,00 Fonte: 1.501-Outros Recursos não Vinculados CO: 0150
-
-2026 403.335,00 0,00 403.335,00 Fonte: 1.501-Outros Recursos não Vinculados CO: 0150
-
-2027 478.357,00 0,00 478.357,00 Total... 1.472.392,00 0,00 1.472.392,00
+Ação: 2248-Serviços de Registros Mercantis Cód/Função: 23-Comércio e Serviço Cód/Subfunção: 691-Promoção Comercial Tipo: Atividade Unid. Executora: 22.301-JUCERR Modo Implementação: Direta Produto: 0176-Registro Efetivado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 22980 2025 27576 2026 33091 2027 39709 Fonte: 1.501-Outros Recursos não Vinculados CO: 0150 Despesa Corrente Despesa de Capital Total 2024 259.850,00 0,00 259.850,00 Fonte: 1.501-Outros Recursos não Vinculados CO: 0150 Despesa Corrente Despesa de Capital Total 2025 330.850,00 0,00 330.850,00 Fonte: 1.501-Outros Recursos não Vinculados CO: 0150 Despesa Corrente Despesa de Capital Total 2026 403.335,00 0,00 403.335,00 Fonte: 1.501-Outros Recursos não Vinculados CO: 0150 Despesa Corrente Despesa de Capital Total 2027 478.357,00 0,00 478.357,00 Total... 1.472.392,00 0,00 1.472.392,00
 
 SEPLAN / CGPLAN 171
 
 Cód/Unid. Resp.: 23.101-Secretaria de Estado do Trabalho e Bem-Estar Social Programa.: 054-Mais Emprego Eixo: 03-Bem Estar Objetivo: Ampliar as Oportunidades de Trabalho e Renda. Público Alvo: Pessoas em Idade Economicamente Ativa (Pessoas Desempregadas) Natureza: Setorial Tipo: Finalístico Indicador: 065-Taxa Relativa de Empregos Intermediados pelo SINE Unidade de Medida: Percentual Apurado em: 31/12/2022 Fonte: SETRABES Índice mais Recente: 4,88 2024: 10,00 2025: 15,00 2026: 20,00 2027: 25,00 Periodicidade: Anual Base Geográfica: Estadual Fórmula: (Número de pessoas colocadas no mercado de trabalho no ano através do SINE-RR /quantidade de vagas de emprego ofertadas pelo SINE-RR no ano) X 100
 
-Ação: 2348-Implementação da Qualificação Social e Profissional para o Trabalhador Formal e Informal Cód/Função: 11-Trabalho Cód/Subfunção: 333-Empregabilidade Tipo: Atividade Unid. Executora: 23.101-SETRABES Modo Implementação: Direta Produto: 0117-Pessoa Qualificada Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 160 2025 160 2026 160 2027 160 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
+Ação: 2348-Implementação da Qualificação Social e Profissional para o Trabalhador Formal e Informal Cód/Função: 11-Trabalho Cód/Subfunção: 333-Empregabilidade Tipo: Atividade Unid. Executora: 23.101-SETRABES Modo Implementação: Direta Produto: 0117-Pessoa Qualificada Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 160 2025 160 2026 160 2027 160 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 6.692.022,50 0,00 6.692.022,50 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 214.000,00 0,00 214.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 214.000,00 0,00 214.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 214.000,00 0,00 214.000,00 Total... 7.334.022,50 0,00 7.334.022,50 Ação: 2350-Fomento a Geração de Trabalho, Emprego e Renda Cód/Função: 11-Trabalho Cód/Subfunção: 334-Fomento ao Trabalho Tipo: Atividade Unid. Executora: 23.101-SETRABES Modo Implementação: Direta Produto: 0113-Pessoa Atendida Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 4425 2025 4425 2026 4425 2027 4425 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 301.472,00 0,00 301.472,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 301.472,00 0,00 301.472,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 301.472,00 0,00 301.472,00 SEPLAN / CGPLAN 172
 
-2024 6.692.022,50 0,00 6.692.022,50 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
+Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 301.472,00 0,00 301.472,00 Total... 1.205.888,00 0,00 1.205.888,00 Ação: 2487-Fortalecimento da Política do Trabalho Cód/Função: 11-Trabalho Cód/Subfunção: 331-Proteção e Benefícios ao Trabalhador Tipo: Atividade Unid. Executora: 23.604-FET/RR Modo Implementação: Direta Produto: 0113-Pessoa Atendida Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 17400 2025 17400 2026 17400 2027 17400 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 260.000,00 16.000,00 276.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 273.064,00 16.000,00 289.064,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 286.401,00 16.000,00 302.401,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 300.205,00 16.000,00 316.205,00 Total... 1.119.670,00 64.000,00 1.183.670,00
 
-2025 214.000,00 0,00 214.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 214.000,00 0,00 214.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 214.000,00 0,00 214.000,00 Total... 7.334.022,50 0,00 7.334.022,50 Ação: 2350-Fomento a Geração de Trabalho, Emprego e Renda Cód/Função: 11-Trabalho Cód/Subfunção: 334-Fomento ao Trabalho Tipo: Atividade Unid. Executora: 23.101-SETRABES Modo Implementação: Direta Produto: 0113-Pessoa Atendida Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 4425 2025 4425 2026 4425 2027 4425 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 301.472,00 0,00 301.472,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 301.472,00 0,00 301.472,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 301.472,00 0,00 301.472,00 SEPLAN / CGPLAN 172
-
-Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 301.472,00 0,00 301.472,00 Total... 1.205.888,00 0,00 1.205.888,00 Ação: 2487-Fortalecimento da Política do Trabalho Cód/Função: 11-Trabalho Cód/Subfunção: 331-Proteção e Benefícios ao Trabalhador Tipo: Atividade Unid. Executora: 23.604-FET/RR Modo Implementação: Direta Produto: 0113-Pessoa Atendida Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 17400 2025 17400 2026 17400 2027 17400 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 260.000,00 16.000,00 276.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 273.064,00 16.000,00 289.064,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 286.401,00 16.000,00 302.401,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 300.205,00 16.000,00 316.205,00 Total... 1.119.670,00 64.000,00 1.183.670,00
-
-Fonte: 1.714-Transferências Fundo a Fundo de CO: 0000 Recursos do Fundo de Amparo ao Trabalhador - FAT
-
-2024 529.920,00 200.000,00 729.920,00 Fonte: 1.714-Transferências Fundo a Fundo de CO: 0000 Recursos do Fundo de Amparo ao Trabalhador - FAT
-
-2025 555.832,00 200.000,00 755.832,00 Fonte: 1.714-Transferências Fundo a Fundo de CO: 0000 Recursos do Fundo de Amparo ao Trabalhador - FAT
-
-2026 582.286,00 200.000,00 782.286,00 Fonte: 1.714-Transferências Fundo a Fundo de CO: 0000 Recursos do Fundo de Amparo ao Trabalhador - FAT
-
-2027 609.666,00 200.000,00 809.666,00 Total... 2.277.704,00 800.000,00 3.077.704,00
+Fonte: 1.714-Transferências Fundo a Fundo de CO: 0000 Recursos do Fundo de Amparo ao Trabalhador - FAT Despesa Corrente Despesa de Capital Total 2024 529.920,00 200.000,00 729.920,00 Fonte: 1.714-Transferências Fundo a Fundo de CO: 0000 Recursos do Fundo de Amparo ao Trabalhador - FAT Despesa Corrente Despesa de Capital Total 2025 555.832,00 200.000,00 755.832,00 Fonte: 1.714-Transferências Fundo a Fundo de CO: 0000 Recursos do Fundo de Amparo ao Trabalhador - FAT Despesa Corrente Despesa de Capital Total 2026 582.286,00 200.000,00 782.286,00 Fonte: 1.714-Transferências Fundo a Fundo de CO: 0000 Recursos do Fundo de Amparo ao Trabalhador - FAT Despesa Corrente Despesa de Capital Total 2027 609.666,00 200.000,00 809.666,00 Total... 2.277.704,00 800.000,00 3.077.704,00
 
 SEPLAN / CGPLAN 173
 
 Programa.: 055-Proteção Social Especial Eixo: 03-Bem Estar Objetivo: Garantir o direito à assistência social de pessoas em risco pessoal e social no estado de Roraima. Público Alvo: Famílias em risco pessoal e social no estado de Roraima Natureza: Setorial Tipo: Finalístico Indicador: 059-Taxa de Atendimento a Pessoas em Risco Social Unidade de Medida: Percentual Apurado em: 31/12/2022 Fonte: SETRABES Índice mais Recente: 32,68 2024: 60,00 2025: 50,00 2026: 50,00 2027: 50,00 Periodicidade: Anual Base Geográfica: Estadual Fórmula: (Número de pessoas atendidas no exercício / número de pessoas previstas para atendimento no exercício) X 100
 
-Ação: 2244-Fortalecimento dos Serviços de Proteção Social Especial Cód/Função: 08-Assistência Social Cód/Subfunção: 244-Assistência Comunitária Tipo: Atividade Unid. Executora: 23.601-FEAS Modo Implementação: Direta Produto: 0113-Pessoa Atendida Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 1367 2025 1367 2026 1367 2027 1367 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
+Ação: 2244-Fortalecimento dos Serviços de Proteção Social Especial Cód/Função: 08-Assistência Social Cód/Subfunção: 244-Assistência Comunitária Tipo: Atividade Unid. Executora: 23.601-FEAS Modo Implementação: Direta Produto: 0113-Pessoa Atendida Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 1367 2025 1367 2026 1367 2027 1367 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 9.493.000,00 0,00 9.493.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 10.251.480,00 0,00 10.251.480,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 11.536.281,00 0,00 11.536.281,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 12.866.050,00 0,00 12.866.050,00 Total... 44.146.811,00 0,00 44.146.811,00
 
-2024 9.493.000,00 0,00 9.493.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 10.251.480,00 0,00 10.251.480,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 11.536.281,00 0,00 11.536.281,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 12.866.050,00 0,00 12.866.050,00 Total... 44.146.811,00 0,00 44.146.811,00
-
-Fonte: 1.660-Transferência de Recursos do CO: 0000 Fundo Nacional de Assistência Social - FNAS
-
-2024 79.640,00 0,00 79.640,00 Fonte: 1.660-Transferência de Recursos do CO: 0000 Fundo Nacional de Assistência Social - FNAS
-
-2025 103.675,00 0,00 103.675,00 Fonte: 1.660-Transferência de Recursos do CO: 0000 Fundo Nacional de Assistência Social - FNAS
-
-2026 128.213,00 0,00 128.213,00 Fonte: 1.660-Transferência de Recursos do CO: 0000 Fundo Nacional de Assistência Social - FNAS
-
-2027 153.609,00 0,00 153.609,00 Total... 465.137,00 0,00 465.137,00 Ação: 2352-Cofinanciamento de Ações da Proteção Social Especial em Parceria com Outros Órgãos Cód/Função: 08-Assistência Social Cód/Subfunção: 244-Assistência Comunitária Tipo: Atividade Unid. Executora: 23.601-FEAS Modo Implementação: Direta
+Fonte: 1.660-Transferência de Recursos do CO: 0000 Fundo Nacional de Assistência Social - FNAS Despesa Corrente Despesa de Capital Total 2024 79.640,00 0,00 79.640,00 Fonte: 1.660-Transferência de Recursos do CO: 0000 Fundo Nacional de Assistência Social - FNAS Despesa Corrente Despesa de Capital Total 2025 103.675,00 0,00 103.675,00 Fonte: 1.660-Transferência de Recursos do CO: 0000 Fundo Nacional de Assistência Social - FNAS Despesa Corrente Despesa de Capital Total 2026 128.213,00 0,00 128.213,00 Fonte: 1.660-Transferência de Recursos do CO: 0000 Fundo Nacional de Assistência Social - FNAS Despesa Corrente Despesa de Capital Total 2027 153.609,00 0,00 153.609,00 Total... 465.137,00 0,00 465.137,00 Ação: 2352-Cofinanciamento de Ações da Proteção Social Especial em Parceria com Outros Órgãos Cód/Função: 08-Assistência Social Cód/Subfunção: 244-Assistência Comunitária Tipo: Atividade Unid. Executora: 23.601-FEAS Modo Implementação: Direta
 
 SEPLAN / CGPLAN 174
 
-Produto: 0093-Município Apoiado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 15 2025 15 2026 15 2027 15 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
+Produto: 0093-Município Apoiado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 15 2025 15 2026 15 2027 15 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 510.000,00 0,00 510.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 510.000,00 0,00 510.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 510.000,00 0,00 510.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 510.000,00 0,00 510.000,00 Total... 2.040.000,00 0,00 2.040.000,00
 
-2024 510.000,00 0,00 510.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
+Fonte: 1.660-Transferência de Recursos do CO: 0000 Fundo Nacional de Assistência Social - FNAS Despesa Corrente Despesa de Capital Total 2024 506.400,00 0,00 506.400,00 Fonte: 1.660-Transferência de Recursos do CO: 0000 Fundo Nacional de Assistência Social - FNAS Despesa Corrente Despesa de Capital Total 2025 506.400,00 0,00 506.400,00 Fonte: 1.660-Transferência de Recursos do CO: 0000 Fundo Nacional de Assistência Social - FNAS Despesa Corrente Despesa de Capital Total 2026 506.400,00 0,00 506.400,00 Fonte: 1.660-Transferência de Recursos do CO: 0000 Fundo Nacional de Assistência Social - FNAS Despesa Corrente Despesa de Capital Total 2027 506.400,00 0,00 506.400,00 Total... 2.025.600,00 0,00 2.025.600,00 Ação: 2473-Execução de Atividades na Área de Defesa dos Direitos dos Migrantes e Refugiados Cód/Função: 08-Assistência Social Cód/Subfunção: 244-Assistência Comunitária Tipo: Atividade Unid. Executora: 23.601-FEAS Modo Implementação: Direta Produto: 0112-Pessoa Assistida Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 182 2025 182 2026 182 2027 182 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 1.000,00 0,00 1.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 1.000,00 0,00 1.000,00 SEPLAN / CGPLAN 175
 
-2025 510.000,00 0,00 510.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
+Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 1.000,00 0,00 1.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 1.000,00 0,00 1.000,00 Total... 4.000,00 0,00 4.000,00
 
-2026 510.000,00 0,00 510.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 510.000,00 0,00 510.000,00 Total... 2.040.000,00 0,00 2.040.000,00
-
-Fonte: 1.660-Transferência de Recursos do CO: 0000 Fundo Nacional de Assistência Social - FNAS
-
-2024 506.400,00 0,00 506.400,00 Fonte: 1.660-Transferência de Recursos do CO: 0000 Fundo Nacional de Assistência Social - FNAS
-
-2025 506.400,00 0,00 506.400,00 Fonte: 1.660-Transferência de Recursos do CO: 0000 Fundo Nacional de Assistência Social - FNAS
-
-2026 506.400,00 0,00 506.400,00 Fonte: 1.660-Transferência de Recursos do CO: 0000 Fundo Nacional de Assistência Social - FNAS
-
-2027 506.400,00 0,00 506.400,00 Total... 2.025.600,00 0,00 2.025.600,00 Ação: 2473-Execução de Atividades na Área de Defesa dos Direitos dos Migrantes e Refugiados Cód/Função: 08-Assistência Social Cód/Subfunção: 244-Assistência Comunitária Tipo: Atividade Unid. Executora: 23.601-FEAS Modo Implementação: Direta Produto: 0112-Pessoa Assistida Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 182 2025 182 2026 182 2027 182 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 1.000,00 0,00 1.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 1.000,00 0,00 1.000,00 SEPLAN / CGPLAN 175
-
-Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 1.000,00 0,00 1.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 1.000,00 0,00 1.000,00 Total... 4.000,00 0,00 4.000,00
-
-Fonte: 1.660-Transferência de Recursos do CO: 0000 Fundo Nacional de Assistência Social - FNAS
-
-2024 1.000,00 0,00 1.000,00 Fonte: 1.660-Transferência de Recursos do CO: 0000 Fundo Nacional de Assistência Social - FNAS
-
-2025 1.000,00 0,00 1.000,00 Fonte: 1.660-Transferência de Recursos do CO: 0000 Fundo Nacional de Assistência Social - FNAS
-
-2026 1.000,00 0,00 1.000,00 Fonte: 1.660-Transferência de Recursos do CO: 0000 Fundo Nacional de Assistência Social - FNAS
-
-2027 1.000,00 0,00 1.000,00 Total... 4.000,00 0,00 4.000,00
+Fonte: 1.660-Transferência de Recursos do CO: 0000 Fundo Nacional de Assistência Social - FNAS Despesa Corrente Despesa de Capital Total 2024 1.000,00 0,00 1.000,00 Fonte: 1.660-Transferência de Recursos do CO: 0000 Fundo Nacional de Assistência Social - FNAS Despesa Corrente Despesa de Capital Total 2025 1.000,00 0,00 1.000,00 Fonte: 1.660-Transferência de Recursos do CO: 0000 Fundo Nacional de Assistência Social - FNAS Despesa Corrente Despesa de Capital Total 2026 1.000,00 0,00 1.000,00 Fonte: 1.660-Transferência de Recursos do CO: 0000 Fundo Nacional de Assistência Social - FNAS Despesa Corrente Despesa de Capital Total 2027 1.000,00 0,00 1.000,00 Total... 4.000,00 0,00 4.000,00
 
 SEPLAN / CGPLAN 176
 
 Programa.: 083-Proteção Social Básica Eixo: 03-Bem Estar Objetivo: Promover Ações de Atendimento às Famílias em Vulnerabilidade e Risco Social no Estado de Roraima. Público Alvo: Famílias em vulnerabilidades e risco social no Estado de Roraima Natureza: Setorial Tipo: Finalístico Indicador: 069-Taxa de Atendimento a Famílias em Vulnerabilidade Social Básica Unidade de Medida: Percentual Apurado em: 31/12/2022 Fonte: SETRABES Índice mais Recente: 96,38 2024: 90,00 2025: 90,00 2026: 90,00 2027: 90,00 Periodicidade: Anual Base Geográfica: Estadual Fórmula: (Número de famílias atendidas no ano / número de famílias previstas para atendimento no ano) x 100
 
-Ação: 2093-Cofinanciamento de Ações Sociais Descentralizadoras da Assistência Social Básica Cód/Função: 08-Assistência Social Cód/Subfunção: 244-Assistência Comunitária Tipo: Atividade Unid. Executora: 23.601-FEAS Modo Implementação: Direta Produto: 0378-Município Cofinanciado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 15 2025 15 2026 15 2027 15 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
+Ação: 2093-Cofinanciamento de Ações Sociais Descentralizadoras da Assistência Social Básica Cód/Função: 08-Assistência Social Cód/Subfunção: 244-Assistência Comunitária Tipo: Atividade Unid. Executora: 23.601-FEAS Modo Implementação: Direta Produto: 0378-Município Cofinanciado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 15 2025 15 2026 15 2027 15 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 1.155.280,00 0,00 1.155.280,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 1.155.280,00 0,00 1.155.280,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 1.155.280,00 0,00 1.155.280,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 1.155.280,00 0,00 1.155.280,00 Total... 4.621.120,00 0,00 4.621.120,00 Ação: 2297-Fortalecimento da Proteção Social Básica Cód/Função: 08-Assistência Social Cód/Subfunção: 244-Assistência Comunitária Tipo: Atividade Unid. Executora: 23.601-FEAS Modo Implementação: Direta Produto: 0330-Família Atendida Unid. Medida: Família Região: Estado Metas Físicas Quantidade 2024 26315 2025 26315 2026 26315 2027 26315 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 15.261.317,50 2.693.577,00 17.954.894,50 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 13.743.931,00 0,00 13.743.931,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 13.743.931,00 0,00 13.743.931,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos SEPLAN / CGPLAN 177
 
-2024 1.155.280,00 0,00 1.155.280,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
+Despesa Corrente Despesa de Capital Total 2027 13.743.931,00 0,00 13.743.931,00 Total... 56.493.110,50 2.693.577,00 59.186.687,50 Ação: 2474-Apoio a Gestão do Programa ACESSUAS TRABALHO Cód/Função: 08-Assistência Social Cód/Subfunção: 244-Assistência Comunitária Tipo: Atividade Unid. Executora: 23.601-FEAS Modo Implementação: Direta Produto: 0093-Município Apoiado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 5 2025 5 2026 5 2027 5 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 10.000,00 0,00 10.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 10.000,00 0,00 10.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 10.000,00 0,00 10.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 10.000,00 0,00 10.000,00 Total... 40.000,00 0,00 40.000,00 Ação: 2475-Apoio a Gestão do Programa Benefício de Prestação Continuada - BPC Cód/Função: 08-Assistência Social Cód/Subfunção: 244-Assistência Comunitária Tipo: Atividade Unid. Executora: 23.601-FEAS Modo Implementação: Direta Produto: 0093-Município Apoiado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 15 2025 15 2026 15 2027 15 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 10.000,00 0,00 10.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 10.000,00 0,00 10.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 10.000,00 0,00 10.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 10.000,00 0,00 10.000,00 Total... 40.000,00 0,00 40.000,00 Ação: 2476-Apoio à Gestão do Programa Primeira Infância no SUAS / Criança Feliz Cód/Função: 08-Assistência Social Cód/Subfunção: 244-Assistência Comunitária Tipo: Atividade Unid. Executora: 23.601-FEAS Modo Implementação: Direta Produto: 0093-Município Apoiado Unid. Medida: Unidade Região: Estado SEPLAN / CGPLAN 178
 
-2025 1.155.280,00 0,00 1.155.280,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 1.155.280,00 0,00 1.155.280,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 1.155.280,00 0,00 1.155.280,00 Total... 4.621.120,00 0,00 4.621.120,00 Ação: 2297-Fortalecimento da Proteção Social Básica Cód/Função: 08-Assistência Social Cód/Subfunção: 244-Assistência Comunitária Tipo: Atividade Unid. Executora: 23.601-FEAS Modo Implementação: Direta Produto: 0330-Família Atendida Unid. Medida: Família Região: Estado Metas Físicas Quantidade 2024 26315 2025 26315 2026 26315 2027 26315 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 15.261.317,50 2.693.577,00 17.954.894,50 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 13.743.931,00 0,00 13.743.931,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 13.743.931,00 0,00 13.743.931,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos SEPLAN / CGPLAN 177
-
-2027 13.743.931,00 0,00 13.743.931,00 Total... 56.493.110,50 2.693.577,00 59.186.687,50 Ação: 2474-Apoio a Gestão do Programa ACESSUAS TRABALHO Cód/Função: 08-Assistência Social Cód/Subfunção: 244-Assistência Comunitária Tipo: Atividade Unid. Executora: 23.601-FEAS Modo Implementação: Direta Produto: 0093-Município Apoiado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 5 2025 5 2026 5 2027 5 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 10.000,00 0,00 10.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 10.000,00 0,00 10.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 10.000,00 0,00 10.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 10.000,00 0,00 10.000,00 Total... 40.000,00 0,00 40.000,00 Ação: 2475-Apoio a Gestão do Programa Benefício de Prestação Continuada - BPC Cód/Função: 08-Assistência Social Cód/Subfunção: 244-Assistência Comunitária Tipo: Atividade Unid. Executora: 23.601-FEAS Modo Implementação: Direta Produto: 0093-Município Apoiado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 15 2025 15 2026 15 2027 15 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 10.000,00 0,00 10.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 10.000,00 0,00 10.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 10.000,00 0,00 10.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 10.000,00 0,00 10.000,00 Total... 40.000,00 0,00 40.000,00 Ação: 2476-Apoio à Gestão do Programa Primeira Infância no SUAS / Criança Feliz Cód/Função: 08-Assistência Social Cód/Subfunção: 244-Assistência Comunitária Tipo: Atividade Unid. Executora: 23.601-FEAS Modo Implementação: Direta Produto: 0093-Município Apoiado Unid. Medida: Unidade Região: Estado SEPLAN / CGPLAN 178
-
-Metas Físicas Quantidade 2024 15 2025 15 2026 15 2027 15 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 15.000,00 0,00 15.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 15.000,00 0,00 15.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 15.000,00 0,00 15.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 15.000,00 0,00 15.000,00 Total... 60.000,00 0,00 60.000,00 Ação: 2477-Apoio à Gestão do Programa BOLSA FAMÍLIA Cód/Função: 08-Assistência Social Cód/Subfunção: 244-Assistência Comunitária Tipo: Atividade Unid. Executora: 23.601-FEAS Modo Implementação: Direta Produto: 0066-Evento Realizado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 15 2025 15 2026 15 2027 15 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 15.000,00 0,00 15.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 15.000,00 0,00 15.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 15.000,00 0,00 15.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 15.000,00 0,00 15.000,00 Total... 60.000,00 0,00 60.000,00 Ação: 2515-Desenvolvimento da Primeira Infância no SUAS Cód/Função: 08-Assistência Social Cód/Subfunção: 244-Assistência Comunitária Tipo: Atividade Unid. Executora: 23.601-FEAS Modo Implementação: Direta Produto: 0330-Família Atendida Unid. Medida: Família Região: Estado Metas Físicas Quantidade 2024 63000 2025 63000 2026 63000 2027 63000 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
+Metas Físicas Quantidade 2024 15 2025 15 2026 15 2027 15 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 15.000,00 0,00 15.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 15.000,00 0,00 15.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 15.000,00 0,00 15.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 15.000,00 0,00 15.000,00 Total... 60.000,00 0,00 60.000,00 Ação: 2477-Apoio à Gestão do Programa BOLSA FAMÍLIA Cód/Função: 08-Assistência Social Cód/Subfunção: 244-Assistência Comunitária Tipo: Atividade Unid. Executora: 23.601-FEAS Modo Implementação: Direta Produto: 0066-Evento Realizado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 15 2025 15 2026 15 2027 15 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 15.000,00 0,00 15.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 15.000,00 0,00 15.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 15.000,00 0,00 15.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 15.000,00 0,00 15.000,00 Total... 60.000,00 0,00 60.000,00 Ação: 2515-Desenvolvimento da Primeira Infância no SUAS Cód/Função: 08-Assistência Social Cód/Subfunção: 244-Assistência Comunitária Tipo: Atividade Unid. Executora: 23.601-FEAS Modo Implementação: Direta Produto: 0330-Família Atendida Unid. Medida: Família Região: Estado Metas Físicas Quantidade 2024 63000 2025 63000 2026 63000 2027 63000 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total
 
 SEPLAN / CGPLAN 179
 
-2024 10.124.171,00 0,00 10.124.171,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 9.424.171,00 0,00 9.424.171,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 9.424.171,00 0,00 9.424.171,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 9.424.171,00 0,00 9.424.171,00 Total... 38.396.684,00 0,00 38.396.684,00
+2024 10.124.171,00 0,00 10.124.171,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 9.424.171,00 0,00 9.424.171,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 9.424.171,00 0,00 9.424.171,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 9.424.171,00 0,00 9.424.171,00 Total... 38.396.684,00 0,00 38.396.684,00
 
 SEPLAN / CGPLAN 180
 
 Programa.: 085-Desenvolvimento Social Eixo: 03-Bem Estar Objetivo: Integrar Políticas Públicas para o Desenvolvimento Social Público Alvo: Pessoas em Situação de Risco Social Natureza: Setorial Tipo: Finalístico Indicador: 042-Taxa de Atendimentos Socioassistenciais Unidade de Medida: Percentual Apurado em: 31/12/2022 Fonte: SETRABES Índice mais Recente: 21,82 2024: 90,00 2025: 90,00 2026: 90,00 2027: 90,00 Periodicidade: Anual Base Geográfica: Estadual Fórmula: Número de atendimentos realizados no ano / Número de atendimentos previstos ao ano X 100
 
-Ação: 2339-Fortalecimento do Sistema Sócioeducativo Cód/Função: 08-Assistência Social Cód/Subfunção: 243-Assistência à Criança e ao Adolescente Tipo: Atividade Unid. Executora: 23.602-FECA Modo Implementação: Direta Produto: 0113-Pessoa Atendida Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 402 2025 402 2026 402 2027 402 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
+Ação: 2339-Fortalecimento do Sistema Sócioeducativo Cód/Função: 08-Assistência Social Cód/Subfunção: 243-Assistência à Criança e ao Adolescente Tipo: Atividade Unid. Executora: 23.602-FECA Modo Implementação: Direta Produto: 0113-Pessoa Atendida Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 402 2025 402 2026 402 2027 402 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 4.244.374,00 0,00 4.244.374,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 4.489.189,00 0,00 4.489.189,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 4.646.311,00 0,00 4.646.311,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 4.808.932,00 0,00 4.808.932,00 Total... 18.188.806,00 0,00 18.188.806,00 Ação: 2341-Fortalecimento da Política de Segurança Alimentar e Nutricional Cód/Função: 08-Assistência Social Cód/Subfunção: 244-Assistência Comunitária Tipo: Atividade Unid. Executora: 23.101-SETRABES Modo Implementação: Direta Produto: 0113-Pessoa Atendida Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 197360 2025 197360 2026 197360 2027 197360 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 111.252.585,00 0,00 111.252.585,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 158.037.120,00 0,00 158.037.120,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 164.963.557,00 0,00 164.963.557,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos SEPLAN / CGPLAN 181
 
-2024 4.244.374,00 0,00 4.244.374,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
+Despesa Corrente Despesa de Capital Total 2027 172.132.420,00 0,00 172.132.420,00 Total... 606.385.682,00 0,00 606.385.682,00 Ação: 2436-Fortalecimento da Política Pública para as Mulheres Cód/Função: 08-Assistência Social Cód/Subfunção: 244-Assistência Comunitária Tipo: Atividade Unid. Executora: 23.101-SETRABES Modo Implementação: Direta Produto: 0113-Pessoa Atendida Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 27500 2025 27500 2026 27500 2027 27500 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 385.006,00 0,00 385.006,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 385.006,00 0,00 385.006,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 385.006,00 0,00 385.006,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 385.006,00 0,00 385.006,00 Total... 1.540.024,00 0,00 1.540.024,00 Ação: 2466-Fortalecimento da Política da Pessoa Idosa Cód/Função: 08-Assistência Social Cód/Subfunção: 244-Assistência Comunitária Tipo: Atividade Unid. Executora: 23.605-FEDDIR Modo Implementação: Direta Produto: 0113-Pessoa Atendida Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 1200 2025 1200 2026 1200 2027 1200 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 423.978,00 0,00 423.978,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 439.029,00 0,00 439.029,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 454.395,00 0,00 454.395,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 470.299,00 0,00 470.299,00 Total... 1.787.701,00 0,00 1.787.701,00 Ação: 2468-Gerenciamento da Casa da Mulher Brasileira Cód/Função: 08-Assistência Social Cód/Subfunção: 244-Assistência Comunitária Tipo: Atividade Unid. Executora: 23.101-SETRABES Modo Implementação: Direta Produto: 0365-Pessoa Atendida Unid. Medida: Unidade Região: Estado SEPLAN / CGPLAN 182
 
-2025 4.489.189,00 0,00 4.489.189,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 4.646.311,00 0,00 4.646.311,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 4.808.932,00 0,00 4.808.932,00 Total... 18.188.806,00 0,00 18.188.806,00 Ação: 2341-Fortalecimento da Política de Segurança Alimentar e Nutricional Cód/Função: 08-Assistência Social Cód/Subfunção: 244-Assistência Comunitária Tipo: Atividade Unid. Executora: 23.101-SETRABES Modo Implementação: Direta Produto: 0113-Pessoa Atendida Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 197360 2025 197360 2026 197360 2027 197360 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 111.252.585,00 0,00 111.252.585,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 158.037.120,00 0,00 158.037.120,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 164.963.557,00 0,00 164.963.557,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos SEPLAN / CGPLAN 181
-
-2027 172.132.420,00 0,00 172.132.420,00 Total... 606.385.682,00 0,00 606.385.682,00 Ação: 2436-Fortalecimento da Política Pública para as Mulheres Cód/Função: 08-Assistência Social Cód/Subfunção: 244-Assistência Comunitária Tipo: Atividade Unid. Executora: 23.101-SETRABES Modo Implementação: Direta Produto: 0113-Pessoa Atendida Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 27500 2025 27500 2026 27500 2027 27500 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 385.006,00 0,00 385.006,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 385.006,00 0,00 385.006,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 385.006,00 0,00 385.006,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 385.006,00 0,00 385.006,00 Total... 1.540.024,00 0,00 1.540.024,00 Ação: 2466-Fortalecimento da Política da Pessoa Idosa Cód/Função: 08-Assistência Social Cód/Subfunção: 244-Assistência Comunitária Tipo: Atividade Unid. Executora: 23.605-FEDDIR Modo Implementação: Direta Produto: 0113-Pessoa Atendida Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 1200 2025 1200 2026 1200 2027 1200 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 423.978,00 0,00 423.978,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 439.029,00 0,00 439.029,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 454.395,00 0,00 454.395,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 470.299,00 0,00 470.299,00 Total... 1.787.701,00 0,00 1.787.701,00 Ação: 2468-Gerenciamento da Casa da Mulher Brasileira Cód/Função: 08-Assistência Social Cód/Subfunção: 244-Assistência Comunitária Tipo: Atividade Unid. Executora: 23.101-SETRABES Modo Implementação: Direta Produto: 0365-Pessoa Atendida Unid. Medida: Unidade Região: Estado SEPLAN / CGPLAN 182
-
-Metas Físicas Quantidade 2024 4000 2025 4000 2026 4000 2027 4000 Fonte: 1.665-Transferências de Convênios e CO: 0000 Instrumentos Congêneres Vinculados à Assistência Social
-
-2024 100.000,00 0,00 100.000,00 Fonte: 1.665-Transferências de Convênios e CO: 0000 Instrumentos Congêneres Vinculados à Assistência Social
-
-2025 103.550,00 0,00 103.550,00 Fonte: 1.665-Transferências de Convênios e CO: 0000 Instrumentos Congêneres Vinculados à Assistência Social
-
-2026 107.174,00 0,00 107.174,00 Fonte: 1.665-Transferências de Convênios e CO: 0000 Instrumentos Congêneres Vinculados à Assistência Social
-
-2027 110.925,00 0,00 110.925,00 Total... 421.649,00 0,00 421.649,00 Ação: 2469-Fortalecimento da Política Pública para a Juventude Cód/Função: 08-Assistência Social Cód/Subfunção: 244-Assistência Comunitária Tipo: Atividade Unid. Executora: 23.101-SETRABES Modo Implementação: Direta Produto: 0113-Pessoa Atendida Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 26260 2025 26260 2026 26260 2027 26260 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 3.788.904,00 0,00 3.788.904,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 1.085.000,00 0,00 1.085.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 1.085.000,00 0,00 1.085.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 1.085.000,00 0,00 1.085.000,00 Total... 7.043.904,00 0,00 7.043.904,00 Ação: 2470-Mais Esporte - Mais Cidadania Cód/Função: 08-Assistência Social Cód/Subfunção: 812-Desporto Comunitário Tipo: Atividade Unid. Executora: 23.101-SETRABES Modo Implementação: Direta Produto: 0113-Pessoa Atendida Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 40000 2025 40000 2026 40000 2027 40000
+Metas Físicas Quantidade 2024 4000 2025 4000 2026 4000 2027 4000 Fonte: 1.665-Transferências de Convênios e CO: 0000 Instrumentos Congêneres Vinculados à Assistência Social Despesa Corrente Despesa de Capital Total 2024 100.000,00 0,00 100.000,00 Fonte: 1.665-Transferências de Convênios e CO: 0000 Instrumentos Congêneres Vinculados à Assistência Social Despesa Corrente Despesa de Capital Total 2025 103.550,00 0,00 103.550,00 Fonte: 1.665-Transferências de Convênios e CO: 0000 Instrumentos Congêneres Vinculados à Assistência Social Despesa Corrente Despesa de Capital Total 2026 107.174,00 0,00 107.174,00 Fonte: 1.665-Transferências de Convênios e CO: 0000 Instrumentos Congêneres Vinculados à Assistência Social Despesa Corrente Despesa de Capital Total 2027 110.925,00 0,00 110.925,00 Total... 421.649,00 0,00 421.649,00 Ação: 2469-Fortalecimento da Política Pública para a Juventude Cód/Função: 08-Assistência Social Cód/Subfunção: 244-Assistência Comunitária Tipo: Atividade Unid. Executora: 23.101-SETRABES Modo Implementação: Direta Produto: 0113-Pessoa Atendida Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 26260 2025 26260 2026 26260 2027 26260 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 3.788.904,00 0,00 3.788.904,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 1.085.000,00 0,00 1.085.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 1.085.000,00 0,00 1.085.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 1.085.000,00 0,00 1.085.000,00 Total... 7.043.904,00 0,00 7.043.904,00 Ação: 2470-Mais Esporte - Mais Cidadania Cód/Função: 08-Assistência Social Cód/Subfunção: 812-Desporto Comunitário Tipo: Atividade Unid. Executora: 23.101-SETRABES Modo Implementação: Direta Produto: 0113-Pessoa Atendida Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 40000 2025 40000 2026 40000 2027 40000
 
 SEPLAN / CGPLAN 183
 
-Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 6.475.926,50 0,00 6.475.926,50 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 5.750.000,00 0,00 5.750.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 5.750.000,00 0,00 5.750.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 5.750.000,00 0,00 5.750.000,00 Total... 23.725.926,50 0,00 23.725.926,50 Ação: 2479-Fortalecimento da Política de Inclusão e Atenção Integral à Pessoa com Deficiência Cód/Função: 08-Assistência Social Cód/Subfunção: 242-Assistência ao Portador de Deficiência Tipo: Atividade Unid. Executora: 23.603-FEPEDE Modo Implementação: Direta Produto: 0112-Pessoa Assistida Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 1700 2025 1700 2026 1700 2027 1700 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 1.757.740,00 0,00 1.757.740,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 1.825.891,00 0,00 1.825.891,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 1.895.467,00 0,00 1.895.467,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 1.967.478,00 0,00 1.967.478,00 Total... 7.446.576,00 0,00 7.446.576,00 Ação: 2517-Atenção Integral à Política de Enfrentamento às Drogas no Estado de Roraima Cód/Função: 08-Assistência Social Cód/Subfunção: 244-Assistência Comunitária Tipo: Atividade Unid. Executora: 23.101-SETRABES Modo Implementação: Direta Produto: 0290-Pessoas Atendidas Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 3000 2025 3000 2026 3000 2027 3000 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 374.560,00 0,00 374.560,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 74.560,00 0,00 74.560,00
+Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 6.475.926,50 0,00 6.475.926,50 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 5.750.000,00 0,00 5.750.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 5.750.000,00 0,00 5.750.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 5.750.000,00 0,00 5.750.000,00 Total... 23.725.926,50 0,00 23.725.926,50 Ação: 2479-Fortalecimento da Política de Inclusão e Atenção Integral à Pessoa com Deficiência Cód/Função: 08-Assistência Social Cód/Subfunção: 242-Assistência ao Portador de Deficiência Tipo: Atividade Unid. Executora: 23.603-FEPEDE Modo Implementação: Direta Produto: 0112-Pessoa Assistida Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 1700 2025 1700 2026 1700 2027 1700 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 1.757.740,00 0,00 1.757.740,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 1.825.891,00 0,00 1.825.891,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 1.895.467,00 0,00 1.895.467,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 1.967.478,00 0,00 1.967.478,00 Total... 7.446.576,00 0,00 7.446.576,00 Ação: 2517-Atenção Integral à Política de Enfrentamento às Drogas no Estado de Roraima Cód/Função: 08-Assistência Social Cód/Subfunção: 244-Assistência Comunitária Tipo: Atividade Unid. Executora: 23.101-SETRABES Modo Implementação: Direta Produto: 0290-Pessoas Atendidas Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 3000 2025 3000 2026 3000 2027 3000 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 374.560,00 0,00 374.560,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 74.560,00 0,00 74.560,00
 
 SEPLAN / CGPLAN 184
 
-Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 74.560,00 0,00 74.560,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 74.560,00 0,00 74.560,00 Total... 598.240,00 0,00 598.240,00 Ação: 2518-Fortalecimento da Política de Igualdade Racial Cód/Função: 08-Assistência Social Cód/Subfunção: 244-Assistência Comunitária Tipo: Atividade Unid. Executora: 23.101-SETRABES Modo Implementação: Direta Produto: 0365-Pessoa Atendida Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 3500 2025 3500 2026 3500 2027 3500 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 38.000,00 0,00 38.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 38.000,00 0,00 38.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 38.000,00 0,00 38.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 38.000,00 0,00 38.000,00 Total... 152.000,00 0,00 152.000,00 Ação: 3551-Fortalecimento do Sistema de Segurança Alimentar e Nutricional de Roraima Cód/Função: 08-Assistência Social Cód/Subfunção: 306-Alimentação e Nutrição Tipo: Projeto Unid. Executora: 23.101-SETRABES Modo Implementação: Direta Produto: 0290-Pessoas Atendidas Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 453 2025 523 2026 453 2027 453 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 29.000,00 0,00 29.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 29.000,00 0,00 29.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 29.000,00 0,00 29.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 29.000,00 0,00 29.000,00
+Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 74.560,00 0,00 74.560,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 74.560,00 0,00 74.560,00 Total... 598.240,00 0,00 598.240,00 Ação: 2518-Fortalecimento da Política de Igualdade Racial Cód/Função: 08-Assistência Social Cód/Subfunção: 244-Assistência Comunitária Tipo: Atividade Unid. Executora: 23.101-SETRABES Modo Implementação: Direta Produto: 0365-Pessoa Atendida Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 3500 2025 3500 2026 3500 2027 3500 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 38.000,00 0,00 38.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 38.000,00 0,00 38.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 38.000,00 0,00 38.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 38.000,00 0,00 38.000,00 Total... 152.000,00 0,00 152.000,00 Ação: 3551-Fortalecimento do Sistema de Segurança Alimentar e Nutricional de Roraima Cód/Função: 08-Assistência Social Cód/Subfunção: 306-Alimentação e Nutrição Tipo: Projeto Unid. Executora: 23.101-SETRABES Modo Implementação: Direta Produto: 0290-Pessoas Atendidas Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 453 2025 523 2026 453 2027 453 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 29.000,00 0,00 29.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 29.000,00 0,00 29.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 29.000,00 0,00 29.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 29.000,00 0,00 29.000,00
 
 SEPLAN / CGPLAN 185
 
@@ -5809,155 +3055,39 @@ Total... 116.000,00 0,00 116.000,00
 
 SEPLAN / CGPLAN 186
 
-Programa.: 093-Planejamento e Gestão das Políticas de Assistência Social Eixo: 03-Bem Estar Objetivo: Coordenar, planejar, monitorar, avaliar e implementar políticas de Assistência Social. Público Alvo: Pessoas em Vulnerabilidade Social Natureza: Setorial Tipo: Gestão de Políticas Públicas Ação: 2343-Apoio às Ações de Planejamento, Monitoramento e Controle do SUAS-RR Cód/Função: 08-Assistência Social Cód/Subfunção: 122-Administração Geral Tipo: Atividade Unid. Executora: 23.601-FEAS Modo Implementação: Direta Produto: 0065-Evento Apoiado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 89 2025 89 2026 89 2027 89 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
+Programa.: 093-Planejamento e Gestão das Políticas de Assistência Social Eixo: 03-Bem Estar Objetivo: Coordenar, planejar, monitorar, avaliar e implementar políticas de Assistência Social. Público Alvo: Pessoas em Vulnerabilidade Social Natureza: Setorial Tipo: Gestão de Políticas Públicas Ação: 2343-Apoio às Ações de Planejamento, Monitoramento e Controle do SUAS-RR Cód/Função: 08-Assistência Social Cód/Subfunção: 122-Administração Geral Tipo: Atividade Unid. Executora: 23.601-FEAS Modo Implementação: Direta Produto: 0065-Evento Apoiado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 89 2025 89 2026 89 2027 89 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 336.113,00 0,00 336.113,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 336.113,00 0,00 336.113,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 336.113,00 0,00 336.113,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 336.113,00 0,00 336.113,00 Total... 1.344.452,00 0,00 1.344.452,00
 
-2024 336.113,00 0,00 336.113,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 336.113,00 0,00 336.113,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 336.113,00 0,00 336.113,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 336.113,00 0,00 336.113,00 Total... 1.344.452,00 0,00 1.344.452,00
-
-Fonte: 1.660-Transferência de Recursos do CO: 0000 Fundo Nacional de Assistência Social - FNAS
-
-2024 90.000,00 0,00 90.000,00 Fonte: 1.660-Transferência de Recursos do CO: 0000 Fundo Nacional de Assistência Social - FNAS
-
-2025 90.000,00 0,00 90.000,00 Fonte: 1.660-Transferência de Recursos do CO: 0000 Fundo Nacional de Assistência Social - FNAS
-
-2026 90.000,00 0,00 90.000,00 Fonte: 1.660-Transferência de Recursos do CO: 0000 Fundo Nacional de Assistência Social - FNAS
-
-2027 90.000,00 0,00 90.000,00 Total... 360.000,00 0,00 360.000,00 Ação: 2467-Fortalecimento do Conselho Estadual de Defesa dos Direitos da Pessoa Idosa Cód/Função: 08-Assistência Social Cód/Subfunção: 122-Administração Geral Tipo: Atividade Unid. Executora: 23.101-SETRABES Modo Implementação: Direta Produto: 0301-Atividade Realizada Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 68 2025 68 2026 68
+Fonte: 1.660-Transferência de Recursos do CO: 0000 Fundo Nacional de Assistência Social - FNAS Despesa Corrente Despesa de Capital Total 2024 90.000,00 0,00 90.000,00 Fonte: 1.660-Transferência de Recursos do CO: 0000 Fundo Nacional de Assistência Social - FNAS Despesa Corrente Despesa de Capital Total 2025 90.000,00 0,00 90.000,00 Fonte: 1.660-Transferência de Recursos do CO: 0000 Fundo Nacional de Assistência Social - FNAS Despesa Corrente Despesa de Capital Total 2026 90.000,00 0,00 90.000,00 Fonte: 1.660-Transferência de Recursos do CO: 0000 Fundo Nacional de Assistência Social - FNAS Despesa Corrente Despesa de Capital Total 2027 90.000,00 0,00 90.000,00 Total... 360.000,00 0,00 360.000,00 Ação: 2467-Fortalecimento do Conselho Estadual de Defesa dos Direitos da Pessoa Idosa Cód/Função: 08-Assistência Social Cód/Subfunção: 122-Administração Geral Tipo: Atividade Unid. Executora: 23.101-SETRABES Modo Implementação: Direta Produto: 0301-Atividade Realizada Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 68 2025 68 2026 68
 
 SEPLAN / CGPLAN 187
 
-2027 68 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 159.940,00 0,00 159.940,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 159.940,00 0,00 159.940,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 159.940,00 0,00 159.940,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 159.940,00 0,00 159.940,00 Total... 639.760,00 0,00 639.760,00 Ação: 2471-Fortalecimento do Conselho Estadual de Assistência Social Cód/Função: 08-Assistência Social Cód/Subfunção: 122-Administração Geral Tipo: Atividade Unid. Executora: 23.601-FEAS Modo Implementação: Direta Produto: 0301-Atividade Realizada Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 64 2025 64 2026 64 2027 64 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 327.116,00 15.000,00 342.116,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 327.116,00 15.000,00 342.116,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 327.116,00 15.000,00 342.116,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 327.116,00 15.000,00 342.116,00 Total... 1.308.464,00 60.000,00 1.368.464,00 Ação: 2472-Aprimoramento da Gestão do Trabalho e Educação Permanente do SUAS Cód/Função: 08-Assistência Social Cód/Subfunção: 122-Administração Geral Tipo: Atividade Unid. Executora: 23.601-FEAS Modo Implementação: Direta Produto: 0191-Servidor Atendido Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 1400 2025 1400 2026 1400 2027 1400 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 726.720,00 0,00 726.720,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
+2027 68 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 159.940,00 0,00 159.940,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 159.940,00 0,00 159.940,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 159.940,00 0,00 159.940,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 159.940,00 0,00 159.940,00 Total... 639.760,00 0,00 639.760,00 Ação: 2471-Fortalecimento do Conselho Estadual de Assistência Social Cód/Função: 08-Assistência Social Cód/Subfunção: 122-Administração Geral Tipo: Atividade Unid. Executora: 23.601-FEAS Modo Implementação: Direta Produto: 0301-Atividade Realizada Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 64 2025 64 2026 64 2027 64 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 327.116,00 15.000,00 342.116,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 327.116,00 15.000,00 342.116,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 327.116,00 15.000,00 342.116,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 327.116,00 15.000,00 342.116,00 Total... 1.308.464,00 60.000,00 1.368.464,00 Ação: 2472-Aprimoramento da Gestão do Trabalho e Educação Permanente do SUAS Cód/Função: 08-Assistência Social Cód/Subfunção: 122-Administração Geral Tipo: Atividade Unid. Executora: 23.601-FEAS Modo Implementação: Direta Produto: 0191-Servidor Atendido Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 1400 2025 1400 2026 1400 2027 1400 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 726.720,00 0,00 726.720,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total
 
 SEPLAN / CGPLAN 188
 
-2025 726.720,00 0,00 726.720,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 726.720,00 0,00 726.720,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 726.720,00 0,00 726.720,00 Total... 2.906.880,00 0,00 2.906.880,00 Ação: 2480-Fortalecimento do Conselho Estadual da Pessoa com Deficiência Cód/Função: 08-Assistência Social Cód/Subfunção: 122-Administração Geral Tipo: Atividade Unid. Executora: 23.603-FEPEDE Modo Implementação: Direta Produto: 0301-Atividade Realizada Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 41 2025 41 2026 41 2027 41 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 162.000,00 0,00 162.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 162.000,00 0,00 162.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 162.000,00 0,00 162.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 162.000,00 0,00 162.000,00 Total... 648.000,00 0,00 648.000,00 Ação: 2488-Manutenção do Funcionamento do Conselho Estadual do Trabalho Cód/Função: 11-Trabalho Cód/Subfunção: 122-Administração Geral Tipo: Atividade Unid. Executora: 23.604-FET/RR Modo Implementação: Direta Produto: 0301-Atividade Realizada Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 17 2025 17 2026 17 2027 17 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 92.000,00 0,00 92.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 92.000,00 0,00 92.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 92.000,00 0,00 92.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
+2025 726.720,00 0,00 726.720,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 726.720,00 0,00 726.720,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 726.720,00 0,00 726.720,00 Total... 2.906.880,00 0,00 2.906.880,00 Ação: 2480-Fortalecimento do Conselho Estadual da Pessoa com Deficiência Cód/Função: 08-Assistência Social Cód/Subfunção: 122-Administração Geral Tipo: Atividade Unid. Executora: 23.603-FEPEDE Modo Implementação: Direta Produto: 0301-Atividade Realizada Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 41 2025 41 2026 41 2027 41 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 162.000,00 0,00 162.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 162.000,00 0,00 162.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 162.000,00 0,00 162.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 162.000,00 0,00 162.000,00 Total... 648.000,00 0,00 648.000,00 Ação: 2488-Manutenção do Funcionamento do Conselho Estadual do Trabalho Cód/Função: 11-Trabalho Cód/Subfunção: 122-Administração Geral Tipo: Atividade Unid. Executora: 23.604-FET/RR Modo Implementação: Direta Produto: 0301-Atividade Realizada Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 17 2025 17 2026 17 2027 17 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 92.000,00 0,00 92.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 92.000,00 0,00 92.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 92.000,00 0,00 92.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total
 
 SEPLAN / CGPLAN 189
 
-2027 92.000,00 0,00 92.000,00 Total... 368.000,00 0,00 368.000,00 Ação: 2497-Gestão do Conselho Estadual da Crianca e do Adolescente Cód/Função: 08-Assistência Social Cód/Subfunção: 122-Administração Geral Tipo: Atividade Unid. Executora: 23.101-SETRABES Modo Implementação: Direta Produto: 0301-Atividade Realizada Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 49 2025 49 2026 49 2027 49 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
+2027 92.000,00 0,00 92.000,00 Total... 368.000,00 0,00 368.000,00 Ação: 2497-Gestão do Conselho Estadual da Crianca e do Adolescente Cód/Função: 08-Assistência Social Cód/Subfunção: 122-Administração Geral Tipo: Atividade Unid. Executora: 23.101-SETRABES Modo Implementação: Direta Produto: 0301-Atividade Realizada Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 49 2025 49 2026 49 2027 49 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 194.940,00 0,00 194.940,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 194.940,00 0,00 194.940,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 194.940,00 0,00 194.940,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 194.940,00 0,00 194.940,00 Total... 779.760,00 0,00 779.760,00 Ação: 2516-Fortalecimento da Vigilância Socioassistencial Cód/Função: 08-Assistência Social Cód/Subfunção: 122-Administração Geral Tipo: Atividade Unid. Executora: 23.601-FEAS Modo Implementação: Direta Produto: 0301-Atividade Realizada Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 69 2025 69 2026 69 2027 69 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 167.797,00 0,00 167.797,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 167.797,00 0,00 167.797,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 167.797,00 0,00 167.797,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 167.797,00 0,00 167.797,00 Total... 671.188,00 0,00 671.188,00 Ação: 2531-Apoio à Gestão no Fortalecimento das Políticas Públicas Intersetoriais Cód/Função: 08-Assistência Social Cód/Subfunção: 122-Administração Geral Tipo: Atividade Unid. Executora: 23.101-SETRABES Modo Implementação: Direta Produto: 0418-Eventos Realizados Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade SEPLAN / CGPLAN 190
 
-2024 194.940,00 0,00 194.940,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 194.940,00 0,00 194.940,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 194.940,00 0,00 194.940,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 194.940,00 0,00 194.940,00 Total... 779.760,00 0,00 779.760,00 Ação: 2516-Fortalecimento da Vigilância Socioassistencial Cód/Função: 08-Assistência Social Cód/Subfunção: 122-Administração Geral Tipo: Atividade Unid. Executora: 23.601-FEAS Modo Implementação: Direta Produto: 0301-Atividade Realizada Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 69 2025 69 2026 69 2027 69 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 167.797,00 0,00 167.797,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 167.797,00 0,00 167.797,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 167.797,00 0,00 167.797,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 167.797,00 0,00 167.797,00 Total... 671.188,00 0,00 671.188,00 Ação: 2531-Apoio à Gestão no Fortalecimento das Políticas Públicas Intersetoriais Cód/Função: 08-Assistência Social Cód/Subfunção: 122-Administração Geral Tipo: Atividade Unid. Executora: 23.101-SETRABES Modo Implementação: Direta Produto: 0418-Eventos Realizados Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade SEPLAN / CGPLAN 190
-
-2024 15 2025 15 2026 15 2027 15 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 158.000,00 0,00 158.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 158.000,00 0,00 158.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 158.000,00 0,00 158.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 158.000,00 0,00 158.000,00 Total... 632.000,00 0,00 632.000,00
+2024 15 2025 15 2026 15 2027 15 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 158.000,00 0,00 158.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 158.000,00 0,00 158.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 158.000,00 0,00 158.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 158.000,00 0,00 158.000,00 Total... 632.000,00 0,00 632.000,00
 
 SEPLAN / CGPLAN 191
 
 Programa.: 097-Estruturação das Unidades do SUAS-RR Eixo: 03-Bem Estar Objetivo: Estruturar as Unidades Públicas do SUAS-RR (abrigos, redes e demais estruturas que sejam de responsabilidade desta SETRABES) Público Alvo: Usuários e Servidores do SUAS-RR Natureza: Setorial Tipo: Finalístico Indicador: 080-Percentual de Estruturas Implantadas e ou Recuperadas Unidade de Medida: Percentual Apurado em: 31/12/2022 Fonte: SETRABES Índice mais Recente: 42,42 2024: 50,00 2025: 50,00 2026: 70,00 2027: 70,00 Periodicidade: Anual Base Geográfica: Estadual Fórmula: (Quantidades das Unidades Implantadas e/ou Recuperadas no Ano / Quantidades de Implantações e/ou Recuperações de Unidades Previstas no Ano) X 100
 
-Ação: 2375-Reforma das Unidades Públicas do SUAS-RR Cód/Função: 08-Assistência Social Cód/Subfunção: 244-Assistência Comunitária Tipo: Atividade Unid. Executora: 23.101-SETRABES Modo Implementação: Direta Produto: 0224-Unidade Reformada Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 6 2025 6 2026 6 2027 6 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 5.878.956,00 20.850,00 5.899.806,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 5.878.956,00 20.850,00 5.899.806,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 5.878.956,00 20.850,00 5.899.806,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 5.878.956,00 20.850,00 5.899.806,00 Total... 23.515.824,00 83.400,00 23.599.224,00 Ação: 3421-Construção das Unidades do SUAS-RR Cód/Função: 08-Assistência Social Cód/Subfunção: 244-Assistência Comunitária Tipo: Projeto Unid. Executora: 23.101-SETRABES Modo Implementação: Direta Produto: 0220-Unidade Construída Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 5 2025 5 2026 5 2027 5 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 0,00 501.000,00 501.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 0,00 501.000,00 501.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 0,00 501.000,00 501.000,00
+Ação: 2375-Reforma das Unidades Públicas do SUAS-RR Cód/Função: 08-Assistência Social Cód/Subfunção: 244-Assistência Comunitária Tipo: Atividade Unid. Executora: 23.101-SETRABES Modo Implementação: Direta Produto: 0224-Unidade Reformada Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 6 2025 6 2026 6 2027 6 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 5.878.956,00 20.850,00 5.899.806,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 5.878.956,00 20.850,00 5.899.806,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 5.878.956,00 20.850,00 5.899.806,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 5.878.956,00 20.850,00 5.899.806,00 Total... 23.515.824,00 83.400,00 23.599.224,00 Ação: 3421-Construção das Unidades do SUAS-RR Cód/Função: 08-Assistência Social Cód/Subfunção: 244-Assistência Comunitária Tipo: Projeto Unid. Executora: 23.101-SETRABES Modo Implementação: Direta Produto: 0220-Unidade Construída Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 5 2025 5 2026 5 2027 5 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 0,00 501.000,00 501.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 0,00 501.000,00 501.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 0,00 501.000,00 501.000,00
 
 SEPLAN / CGPLAN 192
 
-Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 0,00 501.000,00 501.000,00 Total... 0,00 2.004.000,00 2.004.000,00 Ação: 3422-Aparelhamento das Unidades do SUAS-RR Cód/Função: 08-Assistência Social Cód/Subfunção: 244-Assistência Comunitária Tipo: Projeto Unid. Executora: 23.101-SETRABES Modo Implementação: Direta Produto: 0216-Unidade Aparelhada Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 23 2025 23 2026 23 2027 23 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 0,00 4.905.100,00 4.905.100,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 0,00 4.905.100,00 4.905.100,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 0,00 4.905.100,00 4.905.100,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 0,00 4.905.100,00 4.905.100,00 Total... 0,00 19.620.400,00 19.620.400,00
+Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 0,00 501.000,00 501.000,00 Total... 0,00 2.004.000,00 2.004.000,00 Ação: 3422-Aparelhamento das Unidades do SUAS-RR Cód/Função: 08-Assistência Social Cód/Subfunção: 244-Assistência Comunitária Tipo: Projeto Unid. Executora: 23.101-SETRABES Modo Implementação: Direta Produto: 0216-Unidade Aparelhada Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 23 2025 23 2026 23 2027 23 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 0,00 4.905.100,00 4.905.100,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 0,00 4.905.100,00 4.905.100,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 0,00 4.905.100,00 4.905.100,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 0,00 4.905.100,00 4.905.100,00 Total... 0,00 19.620.400,00 19.620.400,00
 
 SEPLAN / CGPLAN 193
 
 Cód/Unid. Resp.: 25.101-Ministério Público do Estado de Roraima Programa.: 004-Defesa da Ordem Jurídica e dos Interesses Sociais e Individuais Indisponíveis Eixo: 01-Gestão e Economia Objetivo: Defender a Ordem Jurídica, o Regime Democrático e os Interesses Sociais e Individuais. Público Alvo: População do Estado Natureza: Setorial Tipo: Finalístico Indicador: 074-Taxa de Processos com Manifestação Ministerial Unidade de Medida: Percentual Apurado em: 30/12/2022 Fonte: MPE Índice mais Recente: 99,90 2024: 100,00 2025: 100,00 2026: 100,00 2027: 100,00 Periodicidade: Anual Base Geográfica: Estadual Fórmula: Número de Processos com Manifestação Ministerial / Soma dos Processos Recebidos x 100
 
-Ação: 2182-Garantia dos Direitos Difusos e Coletivos Cód/Função: 03-Essencial à Justiça Cód/Subfunção: 091-Defesa da Ordem Jurídica Tipo: Atividade Unid. Executora: 25.101-MPE Modo Implementação: Direta Produto: 0325-Processo Analisado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 39000 2025 39500 2026 40000 2027 40500 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 133.913.658,00 1.300.000,00 135.213.658,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 138.668.743,00 1.345.000,00 140.013.743,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 143.522.150,00 1.392.075,00 144.914.225,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 148.545.428,00 1.440.794,00 149.986.222,00 Total... 564.649.979,00 5.477.869,00 570.127.848,00 Ação: 2249-Operacionalização do Fundo Especial do MPE Cód/Função: 03-Essencial à Justiça Cód/Subfunção: 062-Defesa do Interesse Público no Processo Judiciário Tipo: Atividade Unid. Executora: 25.601-FUEMP/RR Modo Implementação: Direta Produto: 0070-Fundo Operacionalizado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 1 2025 1 2026 1 2027 1 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000
-
-2024 60.000,00 354.153,00 414.153,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000
-
-2025 62.130,00 366.726,00 428.856,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000
-
-2026 64.336,00 379.529,00 443.865,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000
-
-SEPLAN / CGPLAN 194
+Ação: 2182-Garantia dos Direitos Difusos e Coletivos Cód/Função: 03-Essencial à Justiça Cód/Subfunção: 091-Defesa da Ordem Jurídica Tipo: Atividade Unid. Executora: 25.101-MPE Modo Implementação: Direta Produto: 0325-Processo Analisado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 39000 2025 39500 2026 40000 2027 40500 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 133.913.658,00 1.300.000,00 135.213.658,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 138.668.743,00 1.345.000,00 140.013.743,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 143.522.150,00 1.392.075,00 144.914.225,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 148.545.428,00 1.440.794,00 149.986.222,00 Total... 564.649.979,00 5.477.869,00 570.127.848,00 Ação: 2249-Operacionalização do Fundo Especial do MPE Cód/Função: 03-Essencial à Justiça Cód/Subfunção: 062-Defesa do Interesse Público no Processo Judiciário Tipo: Atividade Unid. Executora: 25.601-FUEMP/RR Modo Implementação: Direta Produto: 0070-Fundo Operacionalizado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 1 2025 1 2026 1 2027 1 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000 Despesa Corrente Despesa de Capital Total 2024 60.000,00 354.153,00 414.153,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000 Despesa Corrente Despesa de Capital Total 2025 62.130,00 366.726,00 428.856,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000 Despesa Corrente Despesa de Capital Total 2026 64.336,00 379.529,00 443.865,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000 Despesa Corrente Despesa de Capital Total SEPLAN / CGPLAN 194
 
 2027 66.400,00 393.001,00 459.401,00 Total... 252.866,00 1.493.409,00 1.746.275,00
 
@@ -5965,399 +3095,85 @@ SEPLAN / CGPLAN 195
 
 Cód/Unid. Resp.: 26.101-Secretaria de Estado da Justiça e Cidadania Programa.: 036-Gestão do Sistema Penitenciário Eixo: 07-Segurança Objetivo: Aperfeiçoar o Modelo Penitenciário e Promover a Reintegração do Preso à Sociedade. Público Alvo: População Carcerária Natureza: Setorial Tipo: Finalístico Indicador: 018-Taxa de Reeducando Reintegrado Unidade de Medida: Percentual Apurado em: 31/12/2022 Fonte: SEJUC Índice mais Recente: 40,00 2024: 40,00 2025: 55,00 2026: 65,00 2027: 80,00 Periodicidade: Anual Base Geográfica: Estadual Fórmula: Número de Reeducandos Reitegrados / Total de Reeducandos no Sistema Prisional X 100
 
-Ação: 2122-Reintegração Social Cód/Função: 14-Direitos à Cidadania Cód/Subfunção: 421-Custódia e Reintegração Social Tipo: Atividade Unid. Executora: 26.101-SEJUC Modo Implementação: Direta Produto: 0118-Pessoa Reintegrada Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 2060 2025 3115 2026 4050 2027 5482 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 10.000,00 0,00 10.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 10.000,00 0,00 10.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 10.000,00 0,00 10.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 10.000,00 0,00 10.000,00 Total... 40.000,00 0,00 40.000,00 Ação: 2123-Manutenção do Sistema de Prisional Cód/Função: 14-Direitos à Cidadania Cód/Subfunção: 421-Custódia e Reintegração Social Tipo: Atividade Unid. Executora: 26.101-SEJUC Modo Implementação: Direta Produto: 0116-Pessoa Custodiada Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 5149 2025 5664 2026 6230 2027 6853 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 48.608.795,00 0,00 48.608.795,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 50.610.807,00 0,00 50.610.807,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 52.454.691,00 0,00 52.454.691,00
+Ação: 2122-Reintegração Social Cód/Função: 14-Direitos à Cidadania Cód/Subfunção: 421-Custódia e Reintegração Social Tipo: Atividade Unid. Executora: 26.101-SEJUC Modo Implementação: Direta Produto: 0118-Pessoa Reintegrada Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 2060 2025 3115 2026 4050 2027 5482 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 10.000,00 0,00 10.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 10.000,00 0,00 10.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 10.000,00 0,00 10.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 10.000,00 0,00 10.000,00 Total... 40.000,00 0,00 40.000,00 Ação: 2123-Manutenção do Sistema de Prisional Cód/Função: 14-Direitos à Cidadania Cód/Subfunção: 421-Custódia e Reintegração Social Tipo: Atividade Unid. Executora: 26.101-SEJUC Modo Implementação: Direta Produto: 0116-Pessoa Custodiada Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 5149 2025 5664 2026 6230 2027 6853 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 48.608.795,00 0,00 48.608.795,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 50.610.807,00 0,00 50.610.807,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 52.454.691,00 0,00 52.454.691,00
 
 SEPLAN / CGPLAN 196
 
-Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
+Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 54.370.112,00 0,00 54.370.112,00 Total... 206.044.405,00 0,00 206.044.405,00 Ação: 2376-Reforma de Unidades Prisionais Cód/Função: 14-Direitos à Cidadania Cód/Subfunção: 421-Custódia e Reintegração Social Tipo: Atividade Unid. Executora: 26.101-SEJUC Modo Implementação: Direta Produto: 0224-Unidade Reformada Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 6 2025 2 2026 2 2027 2 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 200.000,00 0,00 200.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 100.000,00 0,00 100.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 200.000,00 0,00 200.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 300.000,00 0,00 300.000,00 Total... 800.000,00 0,00 800.000,00 Ação: 2386-Operacionalização do Fundo Penitenciário do Estado de Roraima - FUNPER Cód/Função: 14-Direitos à Cidadania Cód/Subfunção: 421-Custódia e Reintegração Social Tipo: Atividade Unid. Executora: 26.601-FUNPER Modo Implementação: Direta Produto: 0070-Fundo Operacionalizado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 1 2025 1 2026 1 2027 1 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000 Despesa Corrente Despesa de Capital Total 2024 25.000,00 25.000,00 50.000,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000 Despesa Corrente Despesa de Capital Total 2025 25.000,00 26.775,00 51.775,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000 Despesa Corrente Despesa de Capital Total 2026 26.587,00 27.000,00 53.587,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000 Despesa Corrente Despesa de Capital Total 2027 27.463,00 28.000,00 55.463,00 Total... 104.050,00 106.775,00 210.825,00 Ação: 3304-Construção de Unidades Prisionais Cód/Função: 14-Direitos à Cidadania Cód/Subfunção: 421-Custódia e Reintegração Social Tipo: Projeto Unid. Executora: 26.101-SEJUC Modo Implementação: Direta Produto: 0222-Unidade Construída Unid. Medida: Percentual Região: Estado Metas Físicas Quantidade SEPLAN / CGPLAN 197
 
-2027 54.370.112,00 0,00 54.370.112,00 Total... 206.044.405,00 0,00 206.044.405,00 Ação: 2376-Reforma de Unidades Prisionais Cód/Função: 14-Direitos à Cidadania Cód/Subfunção: 421-Custódia e Reintegração Social Tipo: Atividade Unid. Executora: 26.101-SEJUC Modo Implementação: Direta Produto: 0224-Unidade Reformada Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 6 2025 2 2026 2 2027 2 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 200.000,00 0,00 200.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 100.000,00 0,00 100.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 200.000,00 0,00 200.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 300.000,00 0,00 300.000,00 Total... 800.000,00 0,00 800.000,00 Ação: 2386-Operacionalização do Fundo Penitenciário do Estado de Roraima - FUNPER Cód/Função: 14-Direitos à Cidadania Cód/Subfunção: 421-Custódia e Reintegração Social Tipo: Atividade Unid. Executora: 26.601-FUNPER Modo Implementação: Direta Produto: 0070-Fundo Operacionalizado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 1 2025 1 2026 1 2027 1 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000
-
-2024 25.000,00 25.000,00 50.000,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000
-
-2025 25.000,00 26.775,00 51.775,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000
-
-2026 26.587,00 27.000,00 53.587,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000
-
-2027 27.463,00 28.000,00 55.463,00 Total... 104.050,00 106.775,00 210.825,00 Ação: 3304-Construção de Unidades Prisionais Cód/Função: 14-Direitos à Cidadania Cód/Subfunção: 421-Custódia e Reintegração Social Tipo: Projeto Unid. Executora: 26.101-SEJUC Modo Implementação: Direta Produto: 0222-Unidade Construída Unid. Medida: Percentual Região: Estado Metas Físicas Quantidade SEPLAN / CGPLAN 197
-
-2024 50 2025 60 2026 70 2027 100 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 0,00 100.000,00 100.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 0,00 200.000,00 200.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 0,00 300.000,00 300.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 0,00 400.000,00 400.000,00 Total... 0,00 1.000.000,00 1.000.000,00 Ação: 3307-Aparelhamento de Unidades Prisionais Cód/Função: 14-Direitos à Cidadania Cód/Subfunção: 421-Custódia e Reintegração Social Tipo: Projeto Unid. Executora: 26.101-SEJUC Modo Implementação: Direta Produto: 0216-Unidade Aparelhada Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 6 2025 8 2026 8 2027 8 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 0,00 150.000,00 150.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 0,00 150.000,00 150.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 0,00 150.000,00 150.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 0,00 150.000,00 150.000,00 Total... 0,00 600.000,00 600.000,00
+2024 50 2025 60 2026 70 2027 100 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 0,00 100.000,00 100.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 0,00 200.000,00 200.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 0,00 300.000,00 300.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 0,00 400.000,00 400.000,00 Total... 0,00 1.000.000,00 1.000.000,00 Ação: 3307-Aparelhamento de Unidades Prisionais Cód/Função: 14-Direitos à Cidadania Cód/Subfunção: 421-Custódia e Reintegração Social Tipo: Projeto Unid. Executora: 26.101-SEJUC Modo Implementação: Direta Produto: 0216-Unidade Aparelhada Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 6 2025 8 2026 8 2027 8 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 0,00 150.000,00 150.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 0,00 150.000,00 150.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 0,00 150.000,00 150.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 0,00 150.000,00 150.000,00 Total... 0,00 600.000,00 600.000,00
 
 SEPLAN / CGPLAN 198
 
 Programa.: 037-Segurança e Defesa do Cidadão Eixo: 07-Segurança Objetivo: Promover a Defesa do Cidadão, Aprimorando a Capacidade Gerencial e Operacional dos Órgãos de Segurança Pública. Público Alvo: População do Estado Natureza: Multisetorial Tipo: Finalístico Indicador: 008-Taxa de Infração de Trânsito Registrada no Estado Unidade de Medida: Percentual Apurado em: 30/12/2022 Fonte: DETRAN-RR Índice mais Recente: 36,85 2024: 20,00 2025: 19,00 2026: 19,00 2027: 17,00 Periodicidade: Anual Base Geográfica: Municipal Fórmula: Número de Infração Registrada / Total de Veiculos Registrados x 100 Indicador: 022-Taxa de Crimes Ocorridos Unidade de Medida: Percentual Apurado em: 01/06/2023 Fonte: NEAC Índice mais Recente: 3,19 2024: 6,50 2025: 6,65 2026: 6,75 2027: 7,00 Periodicidade: Anual Base Geográfica: Estadual Fórmula: Número de Crimes Ocorridos / Total da População x 100 Indicador: 025-Taxa de Pessoas Atendidas Unidade de Medida: Percentual Apurado em: 30/12/2022 Fonte: PMRR Índice mais Recente: 92,89 2024: 94,00 2025: 95,00 2026: 96,00 2027: 97,00 Periodicidade: Semestral Base Geográfica: Estadual Fórmula: Número de pessoas atendidas / total de pessoas necessitando atendimento x 100
 
-Ação: 2046-Emissão e Renovação da Carteira Nacional de Habilitação Cód/Função: 06-Segurança Pública Cód/Subfunção: 183-Informação e Inteligência Tipo: Atividade Unid. Executora: 19.301-DETRAN/RR Modo Implementação: Direta Produto: 0374-Carteira de Habilitação Expedida Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 47000 2025 48000 2026 48000 2027 49000 Fonte: 1.501-Outros Recursos não Vinculados CO: 0150
-
-2024 1.650.282,00 0,00 1.650.282,00 Fonte: 1.501-Outros Recursos não Vinculados CO: 0150
-
-2025 1.650.282,00 0,00 1.650.282,00 Fonte: 1.501-Outros Recursos não Vinculados CO: 0150
-
-2026 1.650.282,00 0,00 1.650.282,00 Fonte: 1.501-Outros Recursos não Vinculados CO: 0150
-
-2027 1.650.282,00 0,00 1.650.282,00 Total... 6.601.128,00 0,00 6.601.128,00 Ação: 2047-Licenciamento de Veículos Cód/Função: 06-Segurança Pública Cód/Subfunção: 183-Informação e Inteligência Tipo: Atividade Unid. Executora: 19.301-DETRAN/RR Modo Implementação: Direta Produto: 0228-Veículo Licenciado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 190000 2025 195000 2026 195000 2027 200000 Fonte: 1.501-Outros Recursos não Vinculados CO: 0150
-
-2024 1.389.228,00 0,00 1.389.228,00 Fonte: 1.501-Outros Recursos não Vinculados CO: 0150
+Ação: 2046-Emissão e Renovação da Carteira Nacional de Habilitação Cód/Função: 06-Segurança Pública Cód/Subfunção: 183-Informação e Inteligência Tipo: Atividade Unid. Executora: 19.301-DETRAN/RR Modo Implementação: Direta Produto: 0374-Carteira de Habilitação Expedida Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 47000 2025 48000 2026 48000 2027 49000 Fonte: 1.501-Outros Recursos não Vinculados CO: 0150 Despesa Corrente Despesa de Capital Total 2024 1.650.282,00 0,00 1.650.282,00 Fonte: 1.501-Outros Recursos não Vinculados CO: 0150 Despesa Corrente Despesa de Capital Total 2025 1.650.282,00 0,00 1.650.282,00 Fonte: 1.501-Outros Recursos não Vinculados CO: 0150 Despesa Corrente Despesa de Capital Total 2026 1.650.282,00 0,00 1.650.282,00 Fonte: 1.501-Outros Recursos não Vinculados CO: 0150 Despesa Corrente Despesa de Capital Total 2027 1.650.282,00 0,00 1.650.282,00 Total... 6.601.128,00 0,00 6.601.128,00 Ação: 2047-Licenciamento de Veículos Cód/Função: 06-Segurança Pública Cód/Subfunção: 183-Informação e Inteligência Tipo: Atividade Unid. Executora: 19.301-DETRAN/RR Modo Implementação: Direta Produto: 0228-Veículo Licenciado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 190000 2025 195000 2026 195000 2027 200000 Fonte: 1.501-Outros Recursos não Vinculados CO: 0150 Despesa Corrente Despesa de Capital Total 2024 1.389.228,00 0,00 1.389.228,00 Fonte: 1.501-Outros Recursos não Vinculados CO: 0150 Despesa Corrente Despesa de Capital Total
 
 SEPLAN / CGPLAN 199
 
-2025 1.389.228,00 0,00 1.389.228,00 Fonte: 1.501-Outros Recursos não Vinculados CO: 0150
+2025 1.389.228,00 0,00 1.389.228,00 Fonte: 1.501-Outros Recursos não Vinculados CO: 0150 Despesa Corrente Despesa de Capital Total 2026 1.389.228,00 0,00 1.389.228,00 Fonte: 1.501-Outros Recursos não Vinculados CO: 0150 Despesa Corrente Despesa de Capital Total 2027 1.389.228,00 0,00 1.389.228,00 Total... 5.556.912,00 0,00 5.556.912,00 Ação: 2048-Polícia Judiciária Civil Cód/Função: 06-Segurança Pública Cód/Subfunção: 181-Policiamento Tipo: Atividade Unid. Executora: 19.105-PCRR Modo Implementação: Direta Produto: 0405-Peça Produzida Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 240000 2025 260000 2026 280000 2027 300000 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 603.750,00 0,00 603.750,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 625.183,00 0,00 625.183,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 647.064,00 0,00 647.064,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 669.711,00 0,00 669.711,00 Total... 2.545.708,00 0,00 2.545.708,00 Ação: 2049-Policiamento Preventivo Cód/Função: 06-Segurança Pública Cód/Subfunção: 181-Policiamento Tipo: Atividade Unid. Executora: 19.103-PMRR Modo Implementação: Direta Produto: 0113-Pessoa Atendida Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 50094 2025 55100 2026 60600 2027 66670 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 14.191.311,00 302.000,00 14.493.311,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 14.891.311,00 52.324,00 14.943.635,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 15.607.653,00 102.000,00 15.709.653,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 16.191.311,00 311.170,00 16.502.481,00 Total... 60.881.586,00 767.494,00 61.649.080,00 SEPLAN / CGPLAN 200
 
-2026 1.389.228,00 0,00 1.389.228,00 Fonte: 1.501-Outros Recursos não Vinculados CO: 0150
-
-2027 1.389.228,00 0,00 1.389.228,00 Total... 5.556.912,00 0,00 5.556.912,00 Ação: 2048-Polícia Judiciária Civil Cód/Função: 06-Segurança Pública Cód/Subfunção: 181-Policiamento Tipo: Atividade Unid. Executora: 19.105-PCRR Modo Implementação: Direta Produto: 0405-Peça Produzida Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 240000 2025 260000 2026 280000 2027 300000 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 603.750,00 0,00 603.750,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 625.183,00 0,00 625.183,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 647.064,00 0,00 647.064,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 669.711,00 0,00 669.711,00 Total... 2.545.708,00 0,00 2.545.708,00 Ação: 2049-Policiamento Preventivo Cód/Função: 06-Segurança Pública Cód/Subfunção: 181-Policiamento Tipo: Atividade Unid. Executora: 19.103-PMRR Modo Implementação: Direta Produto: 0113-Pessoa Atendida Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 50094 2025 55100 2026 60600 2027 66670 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 14.191.311,00 302.000,00 14.493.311,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 14.891.311,00 52.324,00 14.943.635,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 15.607.653,00 102.000,00 15.709.653,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 16.191.311,00 311.170,00 16.502.481,00 Total... 60.881.586,00 767.494,00 61.649.080,00 SEPLAN / CGPLAN 200
-
-Ação: 2173-Ações Sociais da PMRR Cód/Função: 06-Segurança Pública Cód/Subfunção: 244-Assistência Comunitária Tipo: Atividade Unid. Executora: 19.103-PMRR Modo Implementação: Direta Produto: 0113-Pessoa Atendida Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 6790 2025 7469 2026 8216 2027 9038 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 375.000,00 100.000,00 475.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 375.000,00 100.000,00 475.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 375.000,00 100.000,00 475.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 375.000,00 100.000,00 475.000,00 Total... 1.500.000,00 400.000,00 1.900.000,00 Ação: 2185-Gestão de Políticas de Garantia dos Direitos do Cidadão Cód/Função: 14-Direitos à Cidadania Cód/Subfunção: 422-Direitos Individuais, Coletivos e Difusos Tipo: Atividade Unid. Executora: 26.101-SEJUC Modo Implementação: Direta Produto: 0040-Cidadão Atendido Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 2330 2025 2330 2026 2330 2027 2330 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 2.030.706,00 0,00 2.030.706,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 2.030.706,00 0,00 2.030.706,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 2.030.706,00 0,00 2.030.706,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 2.030.706,00 0,00 2.030.706,00 Total... 8.122.824,00 0,00 8.122.824,00 Ação: 2186-Gestão de Projetos de Fortalecimento da Cidadania Cód/Função: 14-Direitos à Cidadania Cód/Subfunção: 422-Direitos Individuais, Coletivos e Difusos Tipo: Atividade Unid. Executora: 26.101-SEJUC Modo Implementação: Direta Produto: 0066-Evento Realizado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade
+Ação: 2173-Ações Sociais da PMRR Cód/Função: 06-Segurança Pública Cód/Subfunção: 244-Assistência Comunitária Tipo: Atividade Unid. Executora: 19.103-PMRR Modo Implementação: Direta Produto: 0113-Pessoa Atendida Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 6790 2025 7469 2026 8216 2027 9038 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 375.000,00 100.000,00 475.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 375.000,00 100.000,00 475.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 375.000,00 100.000,00 475.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 375.000,00 100.000,00 475.000,00 Total... 1.500.000,00 400.000,00 1.900.000,00 Ação: 2185-Gestão de Políticas de Garantia dos Direitos do Cidadão Cód/Função: 14-Direitos à Cidadania Cód/Subfunção: 422-Direitos Individuais, Coletivos e Difusos Tipo: Atividade Unid. Executora: 26.101-SEJUC Modo Implementação: Direta Produto: 0040-Cidadão Atendido Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 2330 2025 2330 2026 2330 2027 2330 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 2.030.706,00 0,00 2.030.706,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 2.030.706,00 0,00 2.030.706,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 2.030.706,00 0,00 2.030.706,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 2.030.706,00 0,00 2.030.706,00 Total... 8.122.824,00 0,00 8.122.824,00 Ação: 2186-Gestão de Projetos de Fortalecimento da Cidadania Cód/Função: 14-Direitos à Cidadania Cód/Subfunção: 422-Direitos Individuais, Coletivos e Difusos Tipo: Atividade Unid. Executora: 26.101-SEJUC Modo Implementação: Direta Produto: 0066-Evento Realizado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade
 
 SEPLAN / CGPLAN 201
 
-2024 3 2025 3 2026 3 2027 3 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 10.000,00 0,00 10.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 10.000,00 0,00 10.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 10.000,00 0,00 10.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 10.000,00 0,00 10.000,00 Total... 40.000,00 0,00 40.000,00 Ação: 2260-Promoção da Cidadania Cód/Função: 14-Direitos à Cidadania Cód/Subfunção: 422-Direitos Individuais, Coletivos e Difusos Tipo: Atividade Unid. Executora: 13.101-CASA CIVIL Modo Implementação: Direta Produto: 0113-Pessoa Atendida Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 3000 2025 3150 2026 3400 2027 3550 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 74.000,00 0,00 74.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 74.740,00 0,00 74.740,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 75.487,40 0,00 75.487,40 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 76.742,27 0,00 76.742,27 Total... 300.969,67 0,00 300.969,67 Ação: 2288-Educação Para o Trânsito Cód/Função: 06-Segurança Pública Cód/Subfunção: 131-Comunicação Social Tipo: Atividade Unid. Executora: 19.301-DETRAN/RR Modo Implementação: Direta Produto: 0301-Atividade Realizada Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 230 2025 240 2026 240 2027 250 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
+2024 3 2025 3 2026 3 2027 3 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 10.000,00 0,00 10.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 10.000,00 0,00 10.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 10.000,00 0,00 10.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 10.000,00 0,00 10.000,00 Total... 40.000,00 0,00 40.000,00 Ação: 2260-Promoção da Cidadania Cód/Função: 14-Direitos à Cidadania Cód/Subfunção: 422-Direitos Individuais, Coletivos e Difusos Tipo: Atividade Unid. Executora: 13.101-CASA CIVIL Modo Implementação: Direta Produto: 0113-Pessoa Atendida Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 3000 2025 3150 2026 3400 2027 3550 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 74.000,00 0,00 74.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 74.740,00 0,00 74.740,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 75.487,40 0,00 75.487,40 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 76.742,27 0,00 76.742,27 Total... 300.969,67 0,00 300.969,67 Ação: 2288-Educação Para o Trânsito Cód/Função: 06-Segurança Pública Cód/Subfunção: 131-Comunicação Social Tipo: Atividade Unid. Executora: 19.301-DETRAN/RR Modo Implementação: Direta Produto: 0301-Atividade Realizada Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 230 2025 240 2026 240 2027 250 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total
 
 SEPLAN / CGPLAN 202
 
 2024 4.720.000,00 0,00 4.720.000,00 Total... 4.720.000,00 0,00 4.720.000,00
 
-Fonte: 1.501-Outros Recursos não Vinculados CO: 0150
+Fonte: 1.501-Outros Recursos não Vinculados CO: 0150 Despesa Corrente Despesa de Capital Total 2024 252.000,00 0,00 252.000,00 Fonte: 1.501-Outros Recursos não Vinculados CO: 0150 Despesa Corrente Despesa de Capital Total 2025 252.000,00 0,00 252.000,00 Fonte: 1.501-Outros Recursos não Vinculados CO: 0150 Despesa Corrente Despesa de Capital Total 2026 252.000,00 0,00 252.000,00 Fonte: 1.501-Outros Recursos não Vinculados CO: 0150 Despesa Corrente Despesa de Capital Total 2027 252.000,00 0,00 252.000,00 Total... 1.008.000,00 0,00 1.008.000,00
 
-2024 252.000,00 0,00 252.000,00 Fonte: 1.501-Outros Recursos não Vinculados CO: 0150
+Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União Despesa Corrente Despesa de Capital Total 2024 105.139,00 105.000,00 210.139,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União Despesa Corrente Despesa de Capital Total 2025 112.599,00 105.000,00 217.599,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União Despesa Corrente Despesa de Capital Total 2026 120.215,00 105.000,00 225.215,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União Despesa Corrente Despesa de Capital Total 2027 128.097,00 105.000,00 233.097,00 Total... 466.050,00 420.000,00 886.050,00
 
-2025 252.000,00 0,00 252.000,00 Fonte: 1.501-Outros Recursos não Vinculados CO: 0150
+Fonte: 1.752-Recursos Vinculados ao Trânsito CO: 0000 Despesa Corrente Despesa de Capital Total 2024 1.256.401,00 182.244,00 1.438.645,00 Fonte: 1.752-Recursos Vinculados ao Trânsito CO: 0000 Despesa Corrente Despesa de Capital Total 2025 1.256.400,00 182.256,00 1.438.656,00 Fonte: 1.752-Recursos Vinculados ao Trânsito CO: 0000 Despesa Corrente Despesa de Capital Total 2026 1.406.400,00 182.256,00 1.588.656,00 Fonte: 1.752-Recursos Vinculados ao Trânsito CO: 0000 Despesa Corrente Despesa de Capital Total 2027 1.406.400,00 182.256,00 1.588.656,00 Total... 5.325.601,00 729.012,00 6.054.613,00 Ação: 2315-Formação, Aperfeiçoamento e Especialização dos Profissionais da Segurança Pública e Defesa Social Cód/Função: 06-Segurança Pública Cód/Subfunção: 128-Formação de Recursos Humanos Tipo: Atividade Unid. Executora: 19.104-API Modo Implementação: Direta Produto: 0149-Profissional Formado Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 1300 2025 1300 2026 1300 2027 1300 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total SEPLAN / CGPLAN 203
 
-2026 252.000,00 0,00 252.000,00 Fonte: 1.501-Outros Recursos não Vinculados CO: 0150
-
-2027 252.000,00 0,00 252.000,00 Total... 1.008.000,00 0,00 1.008.000,00
-
-Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União
-
-2024 105.139,00 105.000,00 210.139,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União
-
-2025 112.599,00 105.000,00 217.599,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União
-
-2026 120.215,00 105.000,00 225.215,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União
-
-2027 128.097,00 105.000,00 233.097,00 Total... 466.050,00 420.000,00 886.050,00
-
-Fonte: 1.752-Recursos Vinculados ao Trânsito CO: 0000
-
-2024 1.256.401,00 182.244,00 1.438.645,00 Fonte: 1.752-Recursos Vinculados ao Trânsito CO: 0000
-
-2025 1.256.400,00 182.256,00 1.438.656,00 Fonte: 1.752-Recursos Vinculados ao Trânsito CO: 0000
-
-2026 1.406.400,00 182.256,00 1.588.656,00 Fonte: 1.752-Recursos Vinculados ao Trânsito CO: 0000
-
-2027 1.406.400,00 182.256,00 1.588.656,00 Total... 5.325.601,00 729.012,00 6.054.613,00 Ação: 2315-Formação, Aperfeiçoamento e Especialização dos Profissionais da Segurança Pública e Defesa Social Cód/Função: 06-Segurança Pública Cód/Subfunção: 128-Formação de Recursos Humanos Tipo: Atividade Unid. Executora: 19.104-API Modo Implementação: Direta Produto: 0149-Profissional Formado Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 1300 2025 1300 2026 1300 2027 1300 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-SEPLAN / CGPLAN 203
-
-2024 1.551.269,00 20.000,00 1.571.269,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 1.463.296,00 163.753,00 1.627.049,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 1.472.511,00 211.485,00 1.683.996,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 1.642.936,00 100.000,00 1.742.936,00 Total... 6.130.012,00 495.238,00 6.625.250,00 Ação: 2367-Reforma de Unidades da Polícia Civil Cód/Função: 06-Segurança Pública Cód/Subfunção: 181-Policiamento Tipo: Atividade Unid. Executora: 19.105-PCRR Modo Implementação: Direta Produto: 0224-Unidade Reformada Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 1 2025 1 2026 1 2027 1 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 25.000,00 0,00 25.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 25.890,00 0,00 25.890,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 26.800,00 0,00 26.800,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 27.740,00 0,00 27.740,00 Total... 105.430,00 0,00 105.430,00 Ação: 2369-Reforma de Quartéis e Casas de Apoio da PMRR Cód/Função: 06-Segurança Pública Cód/Subfunção: 181-Policiamento Tipo: Atividade Unid. Executora: 19.103-PMRR Modo Implementação: Direta Produto: 0224-Unidade Reformada Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 5 2025 5 2026 5 2027 5 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 4.414.062,00 0,00 4.414.062,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 4.414.062,00 0,00 4.414.062,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
+2024 1.551.269,00 20.000,00 1.571.269,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 1.463.296,00 163.753,00 1.627.049,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 1.472.511,00 211.485,00 1.683.996,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 1.642.936,00 100.000,00 1.742.936,00 Total... 6.130.012,00 495.238,00 6.625.250,00 Ação: 2367-Reforma de Unidades da Polícia Civil Cód/Função: 06-Segurança Pública Cód/Subfunção: 181-Policiamento Tipo: Atividade Unid. Executora: 19.105-PCRR Modo Implementação: Direta Produto: 0224-Unidade Reformada Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 1 2025 1 2026 1 2027 1 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 25.000,00 0,00 25.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 25.890,00 0,00 25.890,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 26.800,00 0,00 26.800,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 27.740,00 0,00 27.740,00 Total... 105.430,00 0,00 105.430,00 Ação: 2369-Reforma de Quartéis e Casas de Apoio da PMRR Cód/Função: 06-Segurança Pública Cód/Subfunção: 181-Policiamento Tipo: Atividade Unid. Executora: 19.103-PMRR Modo Implementação: Direta Produto: 0224-Unidade Reformada Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 5 2025 5 2026 5 2027 5 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 4.414.062,00 0,00 4.414.062,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 4.414.062,00 0,00 4.414.062,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total
 
 SEPLAN / CGPLAN 204
 
-2026 4.414.062,00 0,00 4.414.062,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 4.414.062,00 0,00 4.414.062,00 Total... 17.656.248,00 0,00 17.656.248,00 Ação: 2398-Gestão das Políticas de Segurança Pública Cód/Função: 06-Segurança Pública Cód/Subfunção: 183-Informação e Inteligência Tipo: Atividade Unid. Executora: 19.101-SESP Modo Implementação: Direta Produto: 0292-Políticas de Segurança Pública Unid. Medida: Unidade Implantadas Região: Estado Metas Físicas Quantidade 2024 3 2025 3 2026 3 2027 3 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 16.131.040,00 0,00 16.131.040,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 16.703.692,00 0,00 16.703.692,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 17.296.673,00 0,00 17.296.673,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 17.910.705,00 0,00 17.910.705,00 Total... 68.042.110,00 0,00 68.042.110,00 Ação: 2399-Operacionalização dos Convênios do Sistema de Segurança Cód/Função: 06-Segurança Pública Cód/Subfunção: 181-Policiamento Tipo: Atividade Unid. Executora: 19.101-SESP Modo Implementação: Direta Produto: 0293-Projeto Financiado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 10 2025 10 2026 10 2027 10 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 300.000,00 300.000,00 600.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 310.650,00 310.650,00 621.300,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 321.678,00 321.679,00 643.357,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 336.100,00 333.000,00 669.100,00 Total... 1.268.428,00 1.265.329,00 2.533.757,00
+2026 4.414.062,00 0,00 4.414.062,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 4.414.062,00 0,00 4.414.062,00 Total... 17.656.248,00 0,00 17.656.248,00 Ação: 2398-Gestão das Políticas de Segurança Pública Cód/Função: 06-Segurança Pública Cód/Subfunção: 183-Informação e Inteligência Tipo: Atividade Unid. Executora: 19.101-SESP Modo Implementação: Direta Produto: 0292-Políticas de Segurança Pública Unid. Medida: Unidade Implantadas Região: Estado Metas Físicas Quantidade 2024 3 2025 3 2026 3 2027 3 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 16.131.040,00 0,00 16.131.040,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 16.703.692,00 0,00 16.703.692,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 17.296.673,00 0,00 17.296.673,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 17.910.705,00 0,00 17.910.705,00 Total... 68.042.110,00 0,00 68.042.110,00 Ação: 2399-Operacionalização dos Convênios do Sistema de Segurança Cód/Função: 06-Segurança Pública Cód/Subfunção: 181-Policiamento Tipo: Atividade Unid. Executora: 19.101-SESP Modo Implementação: Direta Produto: 0293-Projeto Financiado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 10 2025 10 2026 10 2027 10 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 300.000,00 300.000,00 600.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 310.650,00 310.650,00 621.300,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 321.678,00 321.679,00 643.357,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 336.100,00 333.000,00 669.100,00 Total... 1.268.428,00 1.265.329,00 2.533.757,00
 
 SEPLAN / CGPLAN 205
 
-Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União
+Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União Despesa Corrente Despesa de Capital Total 2024 0,00 3.000.000,00 3.000.000,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União Despesa Corrente Despesa de Capital Total 2025 0,00 3.106.500,00 3.106.500,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União Despesa Corrente Despesa de Capital Total 2026 0,00 3.215.228,00 3.215.228,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União Despesa Corrente Despesa de Capital Total 2027 0,00 3.327.760,00 3.327.760,00 Total... 0,00 12.649.488,00 12.649.488,00 Ação: 2412-Perícia Criminal Cód/Função: 06-Segurança Pública Cód/Subfunção: 183-Informação e Inteligência Tipo: Atividade Unid. Executora: 19.105-PCRR Modo Implementação: Direta Produto: 0084-Laudo Pericial Emitido Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 21000 2025 23000 2026 24000 2027 25000 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 535.750,00 0,00 535.750,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 554.769,00 0,00 554.769,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 574.185,00 0,00 574.185,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 594.281,00 0,00 594.281,00 Total... 2.258.985,00 0,00 2.258.985,00 Ação: 2460-Operacionalização do Fundo de Reaparelhamento e Aperfeiçoamento da PMRR Cód/Função: 06-Segurança Pública Cód/Subfunção: 181-Policiamento Tipo: Atividade Unid. Executora: 19.602-FREA/PM Modo Implementação: Direta Produto: 0070-Fundo Operacionalizado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 1 2025 1 2026 1 2027 1 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000 Despesa Corrente Despesa de Capital Total 2024 667.378,00 0,00 667.378,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000 Despesa Corrente Despesa de Capital Total 2025 621.963,00 69.107,00 691.070,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000 Despesa Corrente Despesa de Capital Total SEPLAN / CGPLAN 206
 
-2024 0,00 3.000.000,00 3.000.000,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União
+2026 643.730,00 71.527,00 715.257,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000 Despesa Corrente Despesa de Capital Total 2027 666.262,00 74.029,00 740.291,00 Total... 2.599.333,00 214.663,00 2.813.996,00 Ação: 2461-Operacionalização do Fundo de Modernização, Manutenção e Desenvolvimento da Polícia Civil - FUNDESPOL - RR Cód/Função: 06-Segurança Pública Cód/Subfunção: 181-Policiamento Tipo: Atividade Unid. Executora: 19.603-FUNDESPOL - RR Modo Implementação: Direta Produto: 0070-Fundo Operacionalizado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 1 2025 1 2026 1 2027 1 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000 Despesa Corrente Despesa de Capital Total 2024 1.380.000,00 120.000,00 1.500.000,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000 Despesa Corrente Despesa de Capital Total 2025 1.380.000,00 173.250,00 1.553.250,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000 Despesa Corrente Despesa de Capital Total 2026 1.407.614,00 200.000,00 1.607.614,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000 Despesa Corrente Despesa de Capital Total 2027 1.463.880,00 200.000,00 1.663.880,00 Total... 5.631.494,00 693.250,00 6.324.744,00 Ação: 2485-Desenvolvimento de Políticas de Segurança Pública, Prevenção e Enfrentamento à Criminalidade Cód/Função: 06-Segurança Pública Cód/Subfunção: 181-Policiamento Tipo: Atividade Unid. Executora: 19.604-FESP/RR Modo Implementação: Direta Produto: 0377-Projeto Apoiado Unid. Medida: Percentual Região: Estado Metas Físicas Quantidade 2024 25 2025 25 2026 25 2027 25 Fonte: 1.713-Transferências Fundo a Fundo de CO: 0000 Recursos do Fundo de Segurança Pública - FSP Despesa Corrente Despesa de Capital Total 2024 132.000,00 100.040,00 232.040,00 Fonte: 1.713-Transferências Fundo a Fundo de CO: 0000 Recursos do Fundo de Segurança Pública - FSP Despesa Corrente Despesa de Capital Total 2025 138.106,00 102.171,00 240.277,00 Fonte: 1.713-Transferências Fundo a Fundo de CO: 0000 Recursos do Fundo de Segurança Pública - FSP Despesa Corrente Despesa de Capital Total 2026 140.000,00 114.000,00 254.000,00 Fonte: 1.713-Transferências Fundo a Fundo de CO: 0000 Recursos do Fundo de Segurança Pública - FSP Despesa Corrente Despesa de Capital Total 2027 146.560,00 111.500,00 258.060,00 Total... 556.666,00 427.711,00 984.377,00 Ação: 2486-Valorização dos Profissionais de Segurança Pública Cód/Função: 06-Segurança Pública Cód/Subfunção: 128-Formação de Recursos Humanos Tipo: Atividade Unid. Executora: 19.604-FESP/RR Modo Implementação: Direta SEPLAN / CGPLAN 207
 
-2025 0,00 3.106.500,00 3.106.500,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União
-
-2026 0,00 3.215.228,00 3.215.228,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União
-
-2027 0,00 3.327.760,00 3.327.760,00 Total... 0,00 12.649.488,00 12.649.488,00 Ação: 2412-Perícia Criminal Cód/Função: 06-Segurança Pública Cód/Subfunção: 183-Informação e Inteligência Tipo: Atividade Unid. Executora: 19.105-PCRR Modo Implementação: Direta Produto: 0084-Laudo Pericial Emitido Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 21000 2025 23000 2026 24000 2027 25000 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 535.750,00 0,00 535.750,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 554.769,00 0,00 554.769,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 574.185,00 0,00 574.185,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 594.281,00 0,00 594.281,00 Total... 2.258.985,00 0,00 2.258.985,00 Ação: 2460-Operacionalização do Fundo de Reaparelhamento e Aperfeiçoamento da PMRR Cód/Função: 06-Segurança Pública Cód/Subfunção: 181-Policiamento Tipo: Atividade Unid. Executora: 19.602-FREA/PM Modo Implementação: Direta Produto: 0070-Fundo Operacionalizado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 1 2025 1 2026 1 2027 1 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000
-
-2024 667.378,00 0,00 667.378,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000
-
-2025 621.963,00 69.107,00 691.070,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000
-
-SEPLAN / CGPLAN 206
-
-2026 643.730,00 71.527,00 715.257,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000
-
-2027 666.262,00 74.029,00 740.291,00 Total... 2.599.333,00 214.663,00 2.813.996,00 Ação: 2461-Operacionalização do Fundo de Modernização, Manutenção e Desenvolvimento da Polícia Civil - FUNDESPOL - RR Cód/Função: 06-Segurança Pública Cód/Subfunção: 181-Policiamento Tipo: Atividade Unid. Executora: 19.603-FUNDESPOL - RR Modo Implementação: Direta Produto: 0070-Fundo Operacionalizado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 1 2025 1 2026 1 2027 1 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000
-
-2024 1.380.000,00 120.000,00 1.500.000,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000
-
-2025 1.380.000,00 173.250,00 1.553.250,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000
-
-2026 1.407.614,00 200.000,00 1.607.614,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000
-
-2027 1.463.880,00 200.000,00 1.663.880,00 Total... 5.631.494,00 693.250,00 6.324.744,00 Ação: 2485-Desenvolvimento de Políticas de Segurança Pública, Prevenção e Enfrentamento à Criminalidade Cód/Função: 06-Segurança Pública Cód/Subfunção: 181-Policiamento Tipo: Atividade Unid. Executora: 19.604-FESP/RR Modo Implementação: Direta Produto: 0377-Projeto Apoiado Unid. Medida: Percentual Região: Estado Metas Físicas Quantidade 2024 25 2025 25 2026 25 2027 25 Fonte: 1.713-Transferências Fundo a Fundo de CO: 0000 Recursos do Fundo de Segurança Pública - FSP
-
-2024 132.000,00 100.040,00 232.040,00 Fonte: 1.713-Transferências Fundo a Fundo de CO: 0000 Recursos do Fundo de Segurança Pública - FSP
-
-2025 138.106,00 102.171,00 240.277,00 Fonte: 1.713-Transferências Fundo a Fundo de CO: 0000 Recursos do Fundo de Segurança Pública - FSP
-
-2026 140.000,00 114.000,00 254.000,00 Fonte: 1.713-Transferências Fundo a Fundo de CO: 0000 Recursos do Fundo de Segurança Pública - FSP
-
-2027 146.560,00 111.500,00 258.060,00 Total... 556.666,00 427.711,00 984.377,00 Ação: 2486-Valorização dos Profissionais de Segurança Pública Cód/Função: 06-Segurança Pública Cód/Subfunção: 128-Formação de Recursos Humanos Tipo: Atividade Unid. Executora: 19.604-FESP/RR Modo Implementação: Direta SEPLAN / CGPLAN 207
-
-Produto: 0377-Projeto Apoiado Unid. Medida: Percentual Região: Estado Metas Físicas Quantidade 2024 25 2025 25 2026 25 2027 25 Fonte: 1.713-Transferências Fundo a Fundo de CO: 0000 Recursos do Fundo de Segurança Pública - FSP
-
-2024 152.000,00 40.000,00 192.000,00 Fonte: 1.713-Transferências Fundo a Fundo de CO: 0000 Recursos do Fundo de Segurança Pública - FSP
-
-2025 156.000,00 42.816,00 198.816,00 Fonte: 1.713-Transferências Fundo a Fundo de CO: 0000 Recursos do Fundo de Segurança Pública - FSP
-
-2026 140.000,00 60.462,00 200.462,00 Fonte: 1.713-Transferências Fundo a Fundo de CO: 0000 Recursos do Fundo de Segurança Pública - FSP
-
-2027 160.000,00 52.308,00 212.308,00 Total... 608.000,00 195.586,00 803.586,00 Ação: 2533-Implementação dos Serviços de Saúde da Policlínica da Polícia Militar Cód/Função: 06-Segurança Pública Cód/Subfunção: 302-Assistência Hospitalar e Ambulatorial Tipo: Atividade Unid. Executora: 19.103-PMRR Modo Implementação: Direta Produto: 0113-Pessoa Atendida Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 5000 2025 5000 2026 5000 2027 5000 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 0,00 200.000,00 200.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 0,00 200.000,00 200.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 0,00 200.000,00 200.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 0,00 200.000,00 200.000,00 Total... 0,00 800.000,00 800.000,00 Ação: 3290-Construção das Unidades de Polícia Civil e Técnica Cód/Função: 06-Segurança Pública Cód/Subfunção: 181-Policiamento Tipo: Projeto Unid. Executora: 19.105-PCRR Modo Implementação: Direta Produto: 0220-Unidade Construída Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 2 2025 2
+Produto: 0377-Projeto Apoiado Unid. Medida: Percentual Região: Estado Metas Físicas Quantidade 2024 25 2025 25 2026 25 2027 25 Fonte: 1.713-Transferências Fundo a Fundo de CO: 0000 Recursos do Fundo de Segurança Pública - FSP Despesa Corrente Despesa de Capital Total 2024 152.000,00 40.000,00 192.000,00 Fonte: 1.713-Transferências Fundo a Fundo de CO: 0000 Recursos do Fundo de Segurança Pública - FSP Despesa Corrente Despesa de Capital Total 2025 156.000,00 42.816,00 198.816,00 Fonte: 1.713-Transferências Fundo a Fundo de CO: 0000 Recursos do Fundo de Segurança Pública - FSP Despesa Corrente Despesa de Capital Total 2026 140.000,00 60.462,00 200.462,00 Fonte: 1.713-Transferências Fundo a Fundo de CO: 0000 Recursos do Fundo de Segurança Pública - FSP Despesa Corrente Despesa de Capital Total 2027 160.000,00 52.308,00 212.308,00 Total... 608.000,00 195.586,00 803.586,00 Ação: 2533-Implementação dos Serviços de Saúde da Policlínica da Polícia Militar Cód/Função: 06-Segurança Pública Cód/Subfunção: 302-Assistência Hospitalar e Ambulatorial Tipo: Atividade Unid. Executora: 19.103-PMRR Modo Implementação: Direta Produto: 0113-Pessoa Atendida Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 5000 2025 5000 2026 5000 2027 5000 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 0,00 200.000,00 200.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 0,00 200.000,00 200.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 0,00 200.000,00 200.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 0,00 200.000,00 200.000,00 Total... 0,00 800.000,00 800.000,00 Ação: 3290-Construção das Unidades de Polícia Civil e Técnica Cód/Função: 06-Segurança Pública Cód/Subfunção: 181-Policiamento Tipo: Projeto Unid. Executora: 19.105-PCRR Modo Implementação: Direta Produto: 0220-Unidade Construída Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 2 2025 2
 
 SEPLAN / CGPLAN 208
 
-2026 2 2027 2 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 0,00 836.248,00 836.248,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 0,00 865.934,00 865.934,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 0,00 896.241,00 896.241,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 0,00 927.609,00 927.609,00 Total... 0,00 3.526.032,00 3.526.032,00 Ação: 3494-Construção de Quartéis e Casas de Apoio da PMRR Cód/Função: 06-Segurança Pública Cód/Subfunção: 181-Policiamento Tipo: Projeto Unid. Executora: 19.103-PMRR Modo Implementação: Direta Produto: 0220-Unidade Construída Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 5 2025 5 2026 5 2027 5 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 0,00 4.302.059,00 4.302.059,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 0,00 4.302.059,00 4.302.059,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 0,00 4.302.059,00 4.302.059,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 0,00 4.302.059,00 4.302.059,00 Total... 0,00 17.208.236,00 17.208.236,00 Ação: 3496-Ampliação de Quartéis e Casas de Apoio da PMRR Cód/Função: 06-Segurança Pública Cód/Subfunção: 181-Policiamento Tipo: Projeto Unid. Executora: 19.103-PMRR Modo Implementação: Direta Produto: 0214-Unidade Ampliada Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 3 2025 3 2026 3 2027 3 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 0,00 14.062,00 14.062,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
+2026 2 2027 2 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 0,00 836.248,00 836.248,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 0,00 865.934,00 865.934,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 0,00 896.241,00 896.241,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 0,00 927.609,00 927.609,00 Total... 0,00 3.526.032,00 3.526.032,00 Ação: 3494-Construção de Quartéis e Casas de Apoio da PMRR Cód/Função: 06-Segurança Pública Cód/Subfunção: 181-Policiamento Tipo: Projeto Unid. Executora: 19.103-PMRR Modo Implementação: Direta Produto: 0220-Unidade Construída Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 5 2025 5 2026 5 2027 5 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 0,00 4.302.059,00 4.302.059,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 0,00 4.302.059,00 4.302.059,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 0,00 4.302.059,00 4.302.059,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 0,00 4.302.059,00 4.302.059,00 Total... 0,00 17.208.236,00 17.208.236,00 Ação: 3496-Ampliação de Quartéis e Casas de Apoio da PMRR Cód/Função: 06-Segurança Pública Cód/Subfunção: 181-Policiamento Tipo: Projeto Unid. Executora: 19.103-PMRR Modo Implementação: Direta Produto: 0214-Unidade Ampliada Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 3 2025 3 2026 3 2027 3 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 0,00 14.062,00 14.062,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
 
 SEPLAN / CGPLAN 209
 
-2025 0,00 14.062,00 14.062,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 0,00 14.062,00 14.062,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 0,00 14.062,00 14.062,00 Total... 0,00 56.248,00 56.248,00 Ação: 3526-Construção de Unidades do DETRAN Cód/Função: 06-Segurança Pública Cód/Subfunção: 122-Administração Geral Tipo: Projeto Unid. Executora: 19.301-DETRAN/RR Modo Implementação: Direta Produto: 0220-Unidade Construída Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 1 2025 1 2026 1 2027 1 Fonte: 1.501-Outros Recursos não Vinculados CO: 0150
-
-2024 0,00 127.776,00 127.776,00 Fonte: 1.501-Outros Recursos não Vinculados CO: 0150
-
-2025 0,00 127.776,00 127.776,00 Fonte: 1.501-Outros Recursos não Vinculados CO: 0150
-
-2026 0,00 127.776,00 127.776,00 Fonte: 1.501-Outros Recursos não Vinculados CO: 0150
-
-2027 0,00 127.776,00 127.776,00 Total... 0,00 511.104,00 511.104,00
+Despesa Corrente Despesa de Capital Total 2025 0,00 14.062,00 14.062,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 0,00 14.062,00 14.062,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 0,00 14.062,00 14.062,00 Total... 0,00 56.248,00 56.248,00 Ação: 3526-Construção de Unidades do DETRAN Cód/Função: 06-Segurança Pública Cód/Subfunção: 122-Administração Geral Tipo: Projeto Unid. Executora: 19.301-DETRAN/RR Modo Implementação: Direta Produto: 0220-Unidade Construída Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 1 2025 1 2026 1 2027 1 Fonte: 1.501-Outros Recursos não Vinculados CO: 0150 Despesa Corrente Despesa de Capital Total 2024 0,00 127.776,00 127.776,00 Fonte: 1.501-Outros Recursos não Vinculados CO: 0150 Despesa Corrente Despesa de Capital Total 2025 0,00 127.776,00 127.776,00 Fonte: 1.501-Outros Recursos não Vinculados CO: 0150 Despesa Corrente Despesa de Capital Total 2026 0,00 127.776,00 127.776,00 Fonte: 1.501-Outros Recursos não Vinculados CO: 0150 Despesa Corrente Despesa de Capital Total 2027 0,00 127.776,00 127.776,00 Total... 0,00 511.104,00 511.104,00
 
 SEPLAN / CGPLAN 210
 
 Programa.: 062-Proteção e Segurança ao Consumidor Eixo: 03-Bem Estar Objetivo: Divulgar e Fiscalizar os Direitos do Consumidor à Sociedade. Público Alvo: População do Estado Natureza: Multisetorial Tipo: Finalístico Indicador: 050-Taxa de Atendimento aos Interesses do Consumidor Unidade de Medida: Percentual Apurado em: 31/12/2022 Fonte: PROCON/SEJUC Índice mais Recente: 100,00 2024: 95,00 2025: 97,00 2026: 99,00 2027: 100,00 Periodicidade: Anual Base Geográfica: Estadual Fórmula: Número de solicitações resolvidas / Número de solicitações demandadas X 100 Indicador: 051-Taxa de estabelecimentos comerciais visitados no Estado Unidade de Medida: Percentual Apurado em: 31/12/2022 Fonte: IPEM Índice mais Recente: 100,00 2024: 92,00 2025: 92,00 2026: 92,00 2027: 92,00 Periodicidade: Anual Base Geográfica: Estadual Fórmula: Número de estabelecimentos comerciais visitados ao ano / Total de estabelecimentos comerciais existentes no Estado X 100
 
-Ação: 2143-Serviço de Metrologia Legal Cód/Função: 06-Segurança Pública Cód/Subfunção: 125-Normatização e Fiscalização Tipo: Atividade Unid. Executora: 22.302-IPEM/RR Modo Implementação: Direta Produto: 0080-Instrumento Aferido Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 8197 2025 8197 2026 8197 2027 8197 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
+Ação: 2143-Serviço de Metrologia Legal Cód/Função: 06-Segurança Pública Cód/Subfunção: 125-Normatização e Fiscalização Tipo: Atividade Unid. Executora: 22.302-IPEM/RR Modo Implementação: Direta Produto: 0080-Instrumento Aferido Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 8197 2025 8197 2026 8197 2027 8197 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 100.000,00 15.500,00 115.500,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 100.000,00 15.000,00 115.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 102.000,00 20.000,00 122.000,00 Total... 302.000,00 50.500,00 352.500,00
 
-2025 100.000,00 15.500,00 115.500,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 100.000,00 15.000,00 115.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 102.000,00 20.000,00 122.000,00 Total... 302.000,00 50.500,00 352.500,00
-
-Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União
-
-2024 171.000,00 0,00 171.000,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União
-
-2025 137.690,00 25.000,00 162.690,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União
-
-2026 138.000,00 50.000,00 188.000,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União
-
-2027 178.000,00 10.000,00 188.000,00 Total... 624.690,00 85.000,00 709.690,00 Ação: 2144-Serviço de Fiscalização da Qualidade Cód/Função: 06-Segurança Pública Cód/Subfunção: 125-Normatização e Fiscalização Tipo: Atividade Unid. Executora: 22.302-IPEM/RR Modo Implementação: Direta Produto: 0078-Inspeção Realizada Unid. Medida: Unidade
+Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União Despesa Corrente Despesa de Capital Total 2024 171.000,00 0,00 171.000,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União Despesa Corrente Despesa de Capital Total 2025 137.690,00 25.000,00 162.690,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União Despesa Corrente Despesa de Capital Total 2026 138.000,00 50.000,00 188.000,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União Despesa Corrente Despesa de Capital Total 2027 178.000,00 10.000,00 188.000,00 Total... 624.690,00 85.000,00 709.690,00 Ação: 2144-Serviço de Fiscalização da Qualidade Cód/Função: 06-Segurança Pública Cód/Subfunção: 125-Normatização e Fiscalização Tipo: Atividade Unid. Executora: 22.302-IPEM/RR Modo Implementação: Direta Produto: 0078-Inspeção Realizada Unid. Medida: Unidade
 
 SEPLAN / CGPLAN 211
 
-Região: Estado Metas Físicas Quantidade 2024 5760 2025 5760 2026 5760 2027 5760 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
+Região: Estado Metas Físicas Quantidade 2024 5760 2025 5760 2026 5760 2027 5760 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 100.000,00 10.000,00 110.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 100.000,00 10.000,00 110.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 147.452,00 0,00 147.452,00 Total... 347.452,00 20.000,00 367.452,00
 
-2025 100.000,00 10.000,00 110.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 100.000,00 10.000,00 110.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 147.452,00 0,00 147.452,00 Total... 347.452,00 20.000,00 367.452,00
-
-Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União
-
-2024 89.900,00 0,00 89.900,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União
-
-2025 89.900,00 10.000,00 99.900,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União
-
-2026 90.000,00 10.000,00 100.000,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União
-
-2027 133.253,00 10.000,00 143.253,00 Total... 403.053,00 30.000,00 433.053,00 Ação: 2243-Defesa dos Interesses do Consumidor Cód/Função: 14-Direitos à Cidadania Cód/Subfunção: 422-Direitos Individuais, Coletivos e Difusos Tipo: Atividade Unid. Executora: 26.101-SEJUC Modo Implementação: Direta Produto: 0047-Consumidor Atendido Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 3000 2025 3300 2026 3630 2027 3993 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 10.000,00 0,00 10.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 10.000,00 0,00 10.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 10.000,00 0,00 10.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
+Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União Despesa Corrente Despesa de Capital Total 2024 89.900,00 0,00 89.900,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União Despesa Corrente Despesa de Capital Total 2025 89.900,00 10.000,00 99.900,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União Despesa Corrente Despesa de Capital Total 2026 90.000,00 10.000,00 100.000,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União Despesa Corrente Despesa de Capital Total 2027 133.253,00 10.000,00 143.253,00 Total... 403.053,00 30.000,00 433.053,00 Ação: 2243-Defesa dos Interesses do Consumidor Cód/Função: 14-Direitos à Cidadania Cód/Subfunção: 422-Direitos Individuais, Coletivos e Difusos Tipo: Atividade Unid. Executora: 26.101-SEJUC Modo Implementação: Direta Produto: 0047-Consumidor Atendido Unid. Medida: Pessoa Região: Estado Metas Físicas Quantidade 2024 3000 2025 3300 2026 3630 2027 3993 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 10.000,00 0,00 10.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 10.000,00 0,00 10.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 10.000,00 0,00 10.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total
 
 SEPLAN / CGPLAN 212
 
-2027 10.000,00 0,00 10.000,00 Total... 40.000,00 0,00 40.000,00 Ação: 2462-Operacionalização do Fundo Estadual de Defesa do Consumidor Cód/Função: 14-Direitos à Cidadania Cód/Subfunção: 422-Direitos Individuais, Coletivos e Difusos Tipo: Atividade Unid. Executora: 26.602-FUNDECON Modo Implementação: Direta Produto: 0070-Fundo Operacionalizado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 1 2025 1 2026 1 2027 1 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000
+2027 10.000,00 0,00 10.000,00 Total... 40.000,00 0,00 40.000,00 Ação: 2462-Operacionalização do Fundo Estadual de Defesa do Consumidor Cód/Função: 14-Direitos à Cidadania Cód/Subfunção: 422-Direitos Individuais, Coletivos e Difusos Tipo: Atividade Unid. Executora: 26.602-FUNDECON Modo Implementação: Direta Produto: 0070-Fundo Operacionalizado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 1 2025 1 2026 1 2027 1 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000 Despesa Corrente Despesa de Capital Total 2024 50.000,00 200.000,00 250.000,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000 Despesa Corrente Despesa de Capital Total 2025 50.000,00 208.875,00 258.875,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000 Despesa Corrente Despesa de Capital Total 2026 55.000,00 212.936,00 267.936,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000 Despesa Corrente Despesa de Capital Total 2027 65.000,00 212.313,00 277.313,00 Total... 220.000,00 834.124,00 1.054.124,00 Ação: 3548-Construção de Unidades de Fiscalização e Aferição do IPEMRR Cód/Função: 04-Administração Cód/Subfunção: 122-Administração Geral Tipo: Projeto Unid. Executora: 22.302-IPEM/RR Modo Implementação: Direta Produto: 0220-Unidade Construída Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 1 2025 1 2026 1 2027 1 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 0,00 10.000,00 10.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 0,00 50.000,00 50.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 0,00 94.002,00 94.002,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 0,00 100.000,00 100.000,00 Total... 0,00 254.002,00 254.002,00
 
-2024 50.000,00 200.000,00 250.000,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000
-
-2025 50.000,00 208.875,00 258.875,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000
-
-2026 55.000,00 212.936,00 267.936,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000
-
-2027 65.000,00 212.313,00 277.313,00 Total... 220.000,00 834.124,00 1.054.124,00 Ação: 3548-Construção de Unidades de Fiscalização e Aferição do IPEMRR Cód/Função: 04-Administração Cód/Subfunção: 122-Administração Geral Tipo: Projeto Unid. Executora: 22.302-IPEM/RR Modo Implementação: Direta Produto: 0220-Unidade Construída Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 1 2025 1 2026 1 2027 1 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 0,00 10.000,00 10.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 0,00 50.000,00 50.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 0,00 94.002,00 94.002,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 0,00 100.000,00 100.000,00 Total... 0,00 254.002,00 254.002,00
-
-Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União
-
-2024 0,00 10.000,00 10.000,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União
+Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União Despesa Corrente Despesa de Capital Total 2024 0,00 10.000,00 10.000,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União Despesa Corrente Despesa de Capital Total
 
 SEPLAN / CGPLAN 213
 
-2025 0,00 25.210,00 25.210,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União
-
-2026 0,00 17.943,00 17.943,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União
-
-2027 0,00 10.000,00 10.000,00 Total... 0,00 63.153,00 63.153,00
+2025 0,00 25.210,00 25.210,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União Despesa Corrente Despesa de Capital Total 2026 0,00 17.943,00 17.943,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União Despesa Corrente Despesa de Capital Total 2027 0,00 10.000,00 10.000,00 Total... 0,00 63.153,00 63.153,00
 
 SEPLAN / CGPLAN 214
 
@@ -6367,201 +3183,59 @@ Ação: 2235-Fomento as Atividades Produtivas Auto Sustentáveis em Terras Indí
 
 SEPLAN / CGPLAN 215
 
-Metas Físicas Quantidade 2024 35 2025 35 2026 39 2027 39 Região: São João da Baliza Metas Físicas Quantidade 2024 3 2025 3 2026 3 2027 3 Região: São Luiz Metas Físicas Quantidade Região: Uiramutâ Metas Físicas Quantidade 2024 121 2025 120 2026 121 2027 121 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
+Metas Físicas Quantidade 2024 35 2025 35 2026 39 2027 39 Região: São João da Baliza Metas Físicas Quantidade 2024 3 2025 3 2026 3 2027 3 Região: São Luiz Metas Físicas Quantidade Região: Uiramutâ Metas Físicas Quantidade 2024 121 2025 120 2026 121 2027 121 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 2.575.175,00 315.250,00 2.890.425,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 1.955.175,00 15.250,00 1.970.425,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 1.955.175,00 15.250,00 1.970.425,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 1.955.175,00 15.250,00 1.970.425,00 Total... 8.440.700,00 361.000,00 8.801.700,00
 
-2024 2.575.175,00 315.250,00 2.890.425,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 1.955.175,00 15.250,00 1.970.425,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 1.955.175,00 15.250,00 1.970.425,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 1.955.175,00 15.250,00 1.970.425,00 Total... 8.440.700,00 361.000,00 8.801.700,00
-
-Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União
-
-2024 0,00 100.000,00 100.000,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União
-
-2025 0,00 107.100,00 107.100,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União
-
-2026 0,00 114.349,00 114.349,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União
-
-2027 0,00 121.851,00 121.851,00 Total... 0,00 443.300,00 443.300,00 Ação: 2237-Articulação de Programas Sociais e Ambientais aos Povos Indígenas Cód/Função: 14-Direitos à Cidadania Cód/Subfunção: 423-Assistência aos Povos Indígenas Tipo: Atividade Unid. Executora: 27.101-SEPI Modo Implementação: Direta Produto: 0044-Comunidade Indígena Atendida Unid. Medida: Unidade Região: Alto Alegre Metas Físicas Quantidade 2024 10 2025 13 SEPLAN / CGPLAN 216
+Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União Despesa Corrente Despesa de Capital Total 2024 0,00 100.000,00 100.000,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União Despesa Corrente Despesa de Capital Total 2025 0,00 107.100,00 107.100,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União Despesa Corrente Despesa de Capital Total 2026 0,00 114.349,00 114.349,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União Despesa Corrente Despesa de Capital Total 2027 0,00 121.851,00 121.851,00 Total... 0,00 443.300,00 443.300,00 Ação: 2237-Articulação de Programas Sociais e Ambientais aos Povos Indígenas Cód/Função: 14-Direitos à Cidadania Cód/Subfunção: 423-Assistência aos Povos Indígenas Tipo: Atividade Unid. Executora: 27.101-SEPI Modo Implementação: Direta Produto: 0044-Comunidade Indígena Atendida Unid. Medida: Unidade Região: Alto Alegre Metas Físicas Quantidade 2024 10 2025 13 SEPLAN / CGPLAN 216
 
 2026 16 2027 20 Região: Amajarí Metas Físicas Quantidade 2024 22 2025 26 2026 29 2027 33 Região: Boa Vista Metas Físicas Quantidade 2024 16 2025 20 2026 26 2027 30 Região: Bonfim Metas Físicas Quantidade 2024 9 2025 17 2026 23 2027 27 Região: Cantá Metas Físicas Quantidade 2024 6 2025 7 2026 7 2027 8 Região: Caracaraí Metas Físicas Quantidade Região: Caroebe Metas Físicas Quantidade 2024 4 2025 6 2026 8 2027 10 Região: Mucajaí Metas Físicas Quantidade Região: Normandia Metas Físicas Quantidade 2024 38 2025 50 2026 62 2027 75 Região: Pacaraima Metas Físicas Quantidade 2024 30 2025 42 2026 53 2027 60 Região: São João da Baliza Metas Físicas Quantidade 2024 3 2025 3 2027 3 Região: São Luiz Metas Físicas Quantidade 2026 3 Região: Uiramutâ Metas Físicas Quantidade 2024 45
 
 SEPLAN / CGPLAN 217
 
-2025 63 2026 70 2027 90 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 802.212,00 183.000,00 985.212,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 792.212,50 193.000,00 985.212,50 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 845.212,50 140.000,00 985.212,50 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 792.212,50 193.000,00 985.212,50 Total... 3.231.849,50 709.000,00 3.940.849,50 Ação: 2299-Promoção da Identidade Étnica e Patrimônio Sócio-Cultural dos Povos Indígenas Cód/Função: 13-Cultura Cód/Subfunção: 423-Assistência aos Povos Indígenas Tipo: Atividade Unid. Executora: 27.101-SEPI Modo Implementação: Direta Produto: 0044-Comunidade Indígena Atendida Unid. Medida: Unidade Região: Alto Alegre Metas Físicas Quantidade 2024 4 2025 6 2026 8 2027 11 Região: Amajarí Metas Físicas Quantidade 2024 5 2025 8 2026 11 2027 14 Região: Boa Vista Metas Físicas Quantidade 2024 4 2025 5 2026 6 2027 7 Região: Bonfim Metas Físicas Quantidade 2024 6 2025 8 2026 10 2027 12 Região: Cantá Metas Físicas Quantidade 2024 3 2025 5 2026 6 2027 7 Região: Caroebe Metas Físicas Quantidade 2024 2 2025 3 2026 5 2027 7
+2025 63 2026 70 2027 90 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 802.212,00 183.000,00 985.212,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 792.212,50 193.000,00 985.212,50 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 845.212,50 140.000,00 985.212,50 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 792.212,50 193.000,00 985.212,50 Total... 3.231.849,50 709.000,00 3.940.849,50 Ação: 2299-Promoção da Identidade Étnica e Patrimônio Sócio-Cultural dos Povos Indígenas Cód/Função: 13-Cultura Cód/Subfunção: 423-Assistência aos Povos Indígenas Tipo: Atividade Unid. Executora: 27.101-SEPI Modo Implementação: Direta Produto: 0044-Comunidade Indígena Atendida Unid. Medida: Unidade Região: Alto Alegre Metas Físicas Quantidade 2024 4 2025 6 2026 8 2027 11 Região: Amajarí Metas Físicas Quantidade 2024 5 2025 8 2026 11 2027 14 Região: Boa Vista Metas Físicas Quantidade 2024 4 2025 5 2026 6 2027 7 Região: Bonfim Metas Físicas Quantidade 2024 6 2025 8 2026 10 2027 12 Região: Cantá Metas Físicas Quantidade 2024 3 2025 5 2026 6 2027 7 Região: Caroebe Metas Físicas Quantidade 2024 2 2025 3 2026 5 2027 7
 
 SEPLAN / CGPLAN 218
 
-Região: Mucajaí Metas Físicas Quantidade 2024 1 2025 2 2026 3 2027 4 Região: Normandia Metas Físicas Quantidade 2024 12 2025 16 2026 18 2027 22 Região: Pacaraima Metas Físicas Quantidade 2024 6 2025 10 2026 13 2027 18 Região: São João da Baliza Metas Físicas Quantidade 2024 2 2025 3 2026 4 2027 5 Região: Uiramutâ Metas Físicas Quantidade 2024 10 2025 15 2026 20 2027 25 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
+Região: Mucajaí Metas Físicas Quantidade 2024 1 2025 2 2026 3 2027 4 Região: Normandia Metas Físicas Quantidade 2024 12 2025 16 2026 18 2027 22 Região: Pacaraima Metas Físicas Quantidade 2024 6 2025 10 2026 13 2027 18 Região: São João da Baliza Metas Físicas Quantidade 2024 2 2025 3 2026 4 2027 5 Região: Uiramutâ Metas Físicas Quantidade 2024 10 2025 15 2026 20 2027 25 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 811.000,00 174.213,00 985.213,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 811.000,00 174.212,50 985.212,50 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 811.000,00 174.212,50 985.212,50 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 811.000,00 174.212,50 985.212,50 Total... 3.244.000,00 696.850,50 3.940.850,50
 
-2024 811.000,00 174.213,00 985.213,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
+Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União Despesa Corrente Despesa de Capital Total 2024 0,00 100.000,00 100.000,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União Despesa Corrente Despesa de Capital Total 2025 0,00 100.000,00 100.000,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União Despesa Corrente Despesa de Capital Total 2026 0,00 100.000,00 100.000,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União SEPLAN / CGPLAN 219
 
-2025 811.000,00 174.212,50 985.212,50 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 811.000,00 174.212,50 985.212,50 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 811.000,00 174.212,50 985.212,50 Total... 3.244.000,00 696.850,50 3.940.850,50
-
-Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União
-
-2024 0,00 100.000,00 100.000,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União
-
-2025 0,00 100.000,00 100.000,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União
-
-2026 0,00 100.000,00 100.000,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União SEPLAN / CGPLAN 219
-
-2027 0,00 100.000,00 100.000,00 Total... 0,00 400.000,00 400.000,00 Ação: 3562-Construção da Sede da Secretária de Estado dos Povos Indígenas Cód/Função: 04-Administração Cód/Subfunção: 122-Administração Geral Tipo: Projeto Unid. Executora: 27.101-SEPI Modo Implementação: Direta Produto: 0222-Unidade Construída Unid. Medida: Percentual Região: Estado Metas Físicas Quantidade 2024 1 2025 1 2026 1 2027 1 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 0,00 20.000,00 20.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 0,00 20.000,00 20.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 0,00 20.000,00 20.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 0,00 20.000,00 20.000,00 Total... 0,00 80.000,00 80.000,00
+Despesa Corrente Despesa de Capital Total 2027 0,00 100.000,00 100.000,00 Total... 0,00 400.000,00 400.000,00 Ação: 3562-Construção da Sede da Secretária de Estado dos Povos Indígenas Cód/Função: 04-Administração Cód/Subfunção: 122-Administração Geral Tipo: Projeto Unid. Executora: 27.101-SEPI Modo Implementação: Direta Produto: 0222-Unidade Construída Unid. Medida: Percentual Região: Estado Metas Físicas Quantidade 2024 1 2025 1 2026 1 2027 1 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 0,00 20.000,00 20.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 0,00 20.000,00 20.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 0,00 20.000,00 20.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 0,00 20.000,00 20.000,00 Total... 0,00 80.000,00 80.000,00
 
 SEPLAN / CGPLAN 220
 
 Cód/Unid. Resp.: 32.101-Defensoria Pública do Estado de Roraima Programa.: 096-Prestação da Defesa Jurídica e da Cidadania aos Necessitados Eixo: 03-Bem Estar Objetivo: Assegurar a Assistência Jurídica, judicial e extrajudicial, integral ao cidadão necessitado do Estado de Roraima. Público Alvo: População Hipossuficiente do Estado Natureza: Setorial Tipo: Finalístico Indicador: 007-Taxa de Expansão de Assistência Jurídica Realizada Unidade de Medida: Percentual Apurado em: 31/12/2022 Fonte: Corregedoria/DPE Índice mais Recente: 56,18 2024: 1,00 2025: 1,00 2026: 1,00 2027: 1,00 Periodicidade: Anual Base Geográfica: Estadual Fórmula: (Número de Assistências Jurídicas Realizadas no Ano / Número de Assistências Jurídicas Realizadas no Ano Anterior - 1) X 100
 
-Ação: 2259-Assistência Jurídica Gratuita ao Cidadão Cód/Função: 14-Direitos à Cidadania Cód/Subfunção: 422-Direitos Individuais, Coletivos e Difusos Tipo: Atividade Unid. Executora: 32.101-DPE Modo Implementação: Direta Produto: 0375-Assistência Realizada Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 260000 2025 262600 2026 265226 2027 267878 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 96.410.451,00 1.932.285,00 98.342.736,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 98.727.403,00 0,00 98.727.403,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 102.182.863,00 0,00 102.182.863,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 105.759.262,00 0,00 105.759.262,00 Total... 403.079.979,00 1.932.285,00 405.012.264,00 Ação: 2378-Operacionalização do Fundo Especial da Defensoria Pública - FUNDPE/RR Cód/Função: 14-Direitos à Cidadania Cód/Subfunção: 422-Direitos Individuais, Coletivos e Difusos Tipo: Atividade Unid. Executora: 32.601-FUNDPE/RR Modo Implementação: Direta Produto: 0070-Fundo Operacionalizado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 1 2025 1 2026 1 2027 1 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000
-
-2024 395.753,00 128.000,00 523.753,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000
-
-2025 542.346,00 0,00 542.346,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000
-
-2026 561.328,00 0,00 561.328,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000
+Ação: 2259-Assistência Jurídica Gratuita ao Cidadão Cód/Função: 14-Direitos à Cidadania Cód/Subfunção: 422-Direitos Individuais, Coletivos e Difusos Tipo: Atividade Unid. Executora: 32.101-DPE Modo Implementação: Direta Produto: 0375-Assistência Realizada Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 260000 2025 262600 2026 265226 2027 267878 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 96.410.451,00 1.932.285,00 98.342.736,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 98.727.403,00 0,00 98.727.403,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 102.182.863,00 0,00 102.182.863,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 105.759.262,00 0,00 105.759.262,00 Total... 403.079.979,00 1.932.285,00 405.012.264,00 Ação: 2378-Operacionalização do Fundo Especial da Defensoria Pública - FUNDPE/RR Cód/Função: 14-Direitos à Cidadania Cód/Subfunção: 422-Direitos Individuais, Coletivos e Difusos Tipo: Atividade Unid. Executora: 32.601-FUNDPE/RR Modo Implementação: Direta Produto: 0070-Fundo Operacionalizado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 1 2025 1 2026 1 2027 1 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000 Despesa Corrente Despesa de Capital Total 2024 395.753,00 128.000,00 523.753,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000 Despesa Corrente Despesa de Capital Total 2025 542.346,00 0,00 542.346,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000 Despesa Corrente Despesa de Capital Total 2026 561.328,00 0,00 561.328,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000
 
 SEPLAN / CGPLAN 221
 
-2027 580.974,00 0,00 580.974,00 Total... 2.080.401,00 128.000,00 2.208.401,00
+Despesa Corrente Despesa de Capital Total 2027 580.974,00 0,00 580.974,00 Total... 2.080.401,00 128.000,00 2.208.401,00
 
 SEPLAN / CGPLAN 222
 
 Cód/Unid. Resp.: 34.101-Secretaria de Estado da Cultura e Turismo - SECULT Programa.: 031-Proteção, Produção e Difusão Cultural Eixo: 03-Bem Estar Objetivo: Promover, apoiar, proteger, difundir, incentivar e fortalecer a proteção, produção cultural do Estado de Roraima. Público Alvo: População do Estado Natureza: Setorial Tipo: Finalístico Indicador: 077-Taxa de Eventos Culturais Unidade de Medida: Percentual Apurado em: 31/12/2022 Fonte: SECULT/RR Índice mais Recente: 100,00 2024: 100,00 2025: 100,00 2026: 100,00 2027: 100,00 Periodicidade: Anual Base Geográfica: Estadual Fórmula: Número de projetos e ações no ano/Número de projetos e ações no ano anterior X 100
 
-Ação: 2425-Fomento à Difusão Cultural Cód/Função: 13-Cultura Cód/Subfunção: 392-Difusão Cultural Tipo: Atividade Unid. Executora: 34.101-SECULT Modo Implementação: Direta Produto: 0155-Projeto Executado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 30 2025 30 2026 30 2027 30 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 30.988.074,50 0,00 30.988.074,50 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 14.542.487,00 0,00 14.542.487,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 15.349.532,00 0,00 15.349.532,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 16.184.823,00 0,00 16.184.823,00 Total... 77.064.916,50 0,00 77.064.916,50 Ação: 2426-Reforma de Unidades e Áreas de Lazer Componentes do Patrimônio Cultural Cód/Função: 13-Cultura Cód/Subfunção: 392-Difusão Cultural Tipo: Atividade Unid. Executora: 34.101-SECULT Modo Implementação: Direta Produto: 0224-Unidade Reformada Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 2 2025 2 2026 2 2027 2 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 50.000,00 0,00 50.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 50.000,00 0,00 50.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 50.000,00 0,00 50.000,00
+Ação: 2425-Fomento à Difusão Cultural Cód/Função: 13-Cultura Cód/Subfunção: 392-Difusão Cultural Tipo: Atividade Unid. Executora: 34.101-SECULT Modo Implementação: Direta Produto: 0155-Projeto Executado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 30 2025 30 2026 30 2027 30 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 30.988.074,50 0,00 30.988.074,50 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 14.542.487,00 0,00 14.542.487,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 15.349.532,00 0,00 15.349.532,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 16.184.823,00 0,00 16.184.823,00 Total... 77.064.916,50 0,00 77.064.916,50 Ação: 2426-Reforma de Unidades e Áreas de Lazer Componentes do Patrimônio Cultural Cód/Função: 13-Cultura Cód/Subfunção: 392-Difusão Cultural Tipo: Atividade Unid. Executora: 34.101-SECULT Modo Implementação: Direta Produto: 0224-Unidade Reformada Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 2 2025 2 2026 2 2027 2 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 50.000,00 0,00 50.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 50.000,00 0,00 50.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 50.000,00 0,00 50.000,00
 
 SEPLAN / CGPLAN 223
 
-Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 50.000,00 0,00 50.000,00 Total... 200.000,00 0,00 200.000,00 Ação: 2427-Proteção do Patrimônio Cultural Cód/Função: 13-Cultura Cód/Subfunção: 392-Difusão Cultural Tipo: Atividade Unid. Executora: 34.101-SECULT Modo Implementação: Direta Produto: 0300-Patrimônio Cultural Protegido Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 1 2025 1 2026 1 2027 1 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 283.729,00 88.000,00 371.729,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 298.000,00 73.729,00 371.729,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 254.705,00 73.729,00 328.434,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 254.205,00 73.729,00 327.934,00 Total... 1.090.639,00 309.187,00 1.399.826,00 Ação: 2428-Apoio à Produção Cultural Cód/Função: 13-Cultura Cód/Subfunção: 392-Difusão Cultural Tipo: Atividade Unid. Executora: 34.101-SECULT Modo Implementação: Direta Produto: 0155-Projeto Executado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 4 2025 1 2026 49 2027 49 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 1.263.000,00 480.000,00 1.743.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 3.985.242,00 30.000,00 4.015.242,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 4.285.242,00 30.000,00 4.315.242,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 4.185.242,00 30.000,00 4.215.242,00 Total... 13.718.726,00 570.000,00 14.288.726,00
+Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 50.000,00 0,00 50.000,00 Total... 200.000,00 0,00 200.000,00 Ação: 2427-Proteção do Patrimônio Cultural Cód/Função: 13-Cultura Cód/Subfunção: 392-Difusão Cultural Tipo: Atividade Unid. Executora: 34.101-SECULT Modo Implementação: Direta Produto: 0300-Patrimônio Cultural Protegido Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 1 2025 1 2026 1 2027 1 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 283.729,00 88.000,00 371.729,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 298.000,00 73.729,00 371.729,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 254.705,00 73.729,00 328.434,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 254.205,00 73.729,00 327.934,00 Total... 1.090.639,00 309.187,00 1.399.826,00 Ação: 2428-Apoio à Produção Cultural Cód/Função: 13-Cultura Cód/Subfunção: 392-Difusão Cultural Tipo: Atividade Unid. Executora: 34.101-SECULT Modo Implementação: Direta Produto: 0155-Projeto Executado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 4 2025 1 2026 49 2027 49 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 1.263.000,00 480.000,00 1.743.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 3.985.242,00 30.000,00 4.015.242,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 4.285.242,00 30.000,00 4.315.242,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 4.185.242,00 30.000,00 4.215.242,00 Total... 13.718.726,00 570.000,00 14.288.726,00
 
 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União
 
 SEPLAN / CGPLAN 224
 
-2024 0,00 100.000,00 100.000,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União
-
-2025 0,00 103.550,00 103.550,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União
-
-2026 0,00 107.174,00 107.174,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União
-
-2027 0,00 110.925,00 110.925,00 Total... 0,00 421.649,00 421.649,00 Ação: 2446-Operacionalização do Fundo Estadual de Cultura - FUNCULTURA Cód/Função: 13-Cultura Cód/Subfunção: 392-Difusão Cultural Tipo: Atividade Unid. Executora: 34.601-FUNCULTURA Modo Implementação: Direta Produto: 0070-Fundo Operacionalizado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 1 2025 1 2026 1 2027 1 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000
-
-2024 39.000,00 10.000,00 49.000,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000
-
-2025 50.775,00 0,00 50.775,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000
-
-2026 52.587,00 0,00 52.587,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000
-
-2027 54.463,00 0,00 54.463,00 Total... 196.825,00 10.000,00 206.825,00 Ação: 2500-Execução das Atividades do Museu Integrado de Roraima - MIRR Cód/Função: 13-Cultura Cód/Subfunção: 391-Patrimônio Histórico, Artístico e Arqueológico Tipo: Atividade Unid. Executora: 34.101-SECULT Modo Implementação: Direta Produto: 0025-Atividades Administrativa Mantida Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 3 2025 3 2026 3 2027 3 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 105.000,00 85.000,00 190.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 105.000,00 85.000,00 190.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 105.000,00 85.000,00 190.000,00
+Despesa Corrente Despesa de Capital Total 2024 0,00 100.000,00 100.000,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União Despesa Corrente Despesa de Capital Total 2025 0,00 103.550,00 103.550,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União Despesa Corrente Despesa de Capital Total 2026 0,00 107.174,00 107.174,00 Fonte: 1.700-Outras Transferências de Convênios CO: 0000 ou Instrumentos Congêneres da União Despesa Corrente Despesa de Capital Total 2027 0,00 110.925,00 110.925,00 Total... 0,00 421.649,00 421.649,00 Ação: 2446-Operacionalização do Fundo Estadual de Cultura - FUNCULTURA Cód/Função: 13-Cultura Cód/Subfunção: 392-Difusão Cultural Tipo: Atividade Unid. Executora: 34.601-FUNCULTURA Modo Implementação: Direta Produto: 0070-Fundo Operacionalizado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 1 2025 1 2026 1 2027 1 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000 Despesa Corrente Despesa de Capital Total 2024 39.000,00 10.000,00 49.000,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000 Despesa Corrente Despesa de Capital Total 2025 50.775,00 0,00 50.775,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000 Despesa Corrente Despesa de Capital Total 2026 52.587,00 0,00 52.587,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000 Despesa Corrente Despesa de Capital Total 2027 54.463,00 0,00 54.463,00 Total... 196.825,00 10.000,00 206.825,00 Ação: 2500-Execução das Atividades do Museu Integrado de Roraima - MIRR Cód/Função: 13-Cultura Cód/Subfunção: 391-Patrimônio Histórico, Artístico e Arqueológico Tipo: Atividade Unid. Executora: 34.101-SECULT Modo Implementação: Direta Produto: 0025-Atividades Administrativa Mantida Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 3 2025 3 2026 3 2027 3 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 105.000,00 85.000,00 190.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 105.000,00 85.000,00 190.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 105.000,00 85.000,00 190.000,00
 
 SEPLAN / CGPLAN 225
 
-Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 105.000,00 85.000,00 190.000,00 Total... 420.000,00 340.000,00 760.000,00 Ação: 3544-Construção de Unidades e Áreas de Lazer Componentes do Patrimônio Cultural Cód/Função: 13-Cultura Cód/Subfunção: 392-Difusão Cultural Tipo: Projeto Unid. Executora: 34.101-SECULT Modo Implementação: Direta Produto: 0220-Unidade Construída Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 1 2025 1 2026 1 2027 1 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 0,00 80.000,00 80.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 0,00 80.000,00 80.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 0,00 80.000,00 80.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 0,00 80.000,00 80.000,00 Total... 0,00 320.000,00 320.000,00 Ação: 3545-Ampliação de Unidades e Áreas de Lazer Componentes do Patrimônio Cultural Cód/Função: 13-Cultura Cód/Subfunção: 392-Difusão Cultural Tipo: Projeto Unid. Executora: 34.101-SECULT Modo Implementação: Direta Produto: 0214-Unidade Ampliada Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 1 2025 1 2026 1 2027 1 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2024 0,00 80.000,00 80.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2025 0,00 80.000,00 80.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2026 0,00 80.000,00 80.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos
-
-2027 0,00 80.000,00 80.000,00 Total... 0,00 320.000,00 320.000,00 Ação: 3564-Ação de Enfrentamento Emergencial Decorrente do Coronavírus (COVID - 19) Cód/Função: 13-Cultura Cód/Subfunção: 392-Difusão Cultural Tipo: Projeto Unid. Executora: 34.601-FUNCULTURA Modo Implementação: Direta
+Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 105.000,00 85.000,00 190.000,00 Total... 420.000,00 340.000,00 760.000,00 Ação: 3544-Construção de Unidades e Áreas de Lazer Componentes do Patrimônio Cultural Cód/Função: 13-Cultura Cód/Subfunção: 392-Difusão Cultural Tipo: Projeto Unid. Executora: 34.101-SECULT Modo Implementação: Direta Produto: 0220-Unidade Construída Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 1 2025 1 2026 1 2027 1 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 0,00 80.000,00 80.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 0,00 80.000,00 80.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 0,00 80.000,00 80.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 0,00 80.000,00 80.000,00 Total... 0,00 320.000,00 320.000,00 Ação: 3545-Ampliação de Unidades e Áreas de Lazer Componentes do Patrimônio Cultural Cód/Função: 13-Cultura Cód/Subfunção: 392-Difusão Cultural Tipo: Projeto Unid. Executora: 34.101-SECULT Modo Implementação: Direta Produto: 0214-Unidade Ampliada Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 1 2025 1 2026 1 2027 1 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2024 0,00 80.000,00 80.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2025 0,00 80.000,00 80.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2026 0,00 80.000,00 80.000,00 Fonte: 1.500-Recursos não Vinculados de CO: 0000 Impostos Despesa Corrente Despesa de Capital Total 2027 0,00 80.000,00 80.000,00 Total... 0,00 320.000,00 320.000,00 Ação: 3564-Ação de Enfrentamento Emergencial Decorrente do Coronavírus (COVID - 19) Cód/Função: 13-Cultura Cód/Subfunção: 392-Difusão Cultural Tipo: Projeto Unid. Executora: 34.601-FUNCULTURA Modo Implementação: Direta
 
 SEPLAN / CGPLAN 226
 
-Produto: 0005-Serviço Implementado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 4517 2025 4517 2026 4517 2027 4517 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000
+Produto: 0005-Serviço Implementado Unid. Medida: Unidade Região: Estado Metas Físicas Quantidade 2024 4517 2025 4517 2026 4517 2027 4517 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000 Despesa Corrente Despesa de Capital Total 2024 1.000,00 0,00 1.000,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000 Despesa Corrente Despesa de Capital Total 2025 1.000,00 0,00 1.000,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000 Despesa Corrente Despesa de Capital Total 2026 1.000,00 0,00 1.000,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000 Despesa Corrente Despesa de Capital Total 2027 1.000,00 0,00 1.000,00 Total... 4.000,00 0,00 4.000,00
 
-2024 1.000,00 0,00 1.000,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000
-
-2025 1.000,00 0,00 1.000,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000
-
-2026 1.000,00 0,00 1.000,00 Fonte: 1.759-Recursos Vinculados a Fundos CO: 0000
-
-2027 1.000,00 0,00 1.000,00 Total... 4.000,00 0,00 4.000,00
-
-Fonte: 1.759-Recursos Vinculados a Fundos CO: 0150
-
-Fonte: 1.759-Recursos Vinculados a Fundos CO: 0150
-
-Total... 0,00 0,00 0,00
+Fonte: 1.759-Recursos Vinculados a Fundos CO: 0150 Despesa Corrente Despesa de Capital Total Fonte: 1.759-Recursos Vinculados a Fundos CO: 0150 Despesa Corrente Despesa de Capital Total Total... 0,00 0,00 0,00
 
 SEPLAN / CGPLAN 227
 

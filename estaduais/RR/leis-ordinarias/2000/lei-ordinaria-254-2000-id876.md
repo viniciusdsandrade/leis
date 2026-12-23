@@ -33,9 +33,7 @@ Art. Io Para os efeitos desta Lei, considera-se pesca esportiva, a praticada com
 
 **Art. 2o** Fica instituído o Cadastro de Pesca Esportiva e a Carteira de Pescador Esportivo que serão regulamentados pelo Poder Executivo. § Io O Cadastro de Pesca Esportiva tem por fim proceder o registro de pessoas físicasíle jurídicas que realizem a atividade de pesca esportiva no Estado de Roraima.
 
-n ^^ GABINETE DO GOVERNADOR m\*
-
-Palácio Senador Hélio Campos - Praço do Cenlro Cívico - Cenlro - Boa Vuta - Roraima - Braiil - CEP: 69301-970 Teb.: (095) 623-1663 / 623-1979 / 623-1410 - Fax:(095) 623-2440
+n ^^ GABINETE DO GOVERNADOR m\* GOVERNO Palácio Senador Hélio Campos - Praço do Cenlro Cívico - Cenlro - Boa Vuta - Roraima - Braiil - CEP: 69301-970 Teb.: (095) 623-1663 / 623-1979 / 623-1410 - Fax:(095) 623-2440
 
 V
 
@@ -61,9 +59,7 @@ II - as áreas de entorno para proteção, se for o caso;
 
 III - as características físicas, biológicas e paisagísticas do local;
 
-GABINETE DO GOVERNADOR fttt
-
-PalácioSenador HélioCompôs - Praça do Cenlro Cívico- Cenlro - Boa Vista - Roraima• Brasil - CEP: 69301-970 Teto.:(095) 623-1663 / 623-1979 / 623-1410 - Fax: (095) 623-2440
+GABINETE DO GOVERNADOR fttt GOVERNO PalácioSenador HélioCompôs - Praça do Cenlro Cívico- Cenlro - Boa Vista - Roraima• Brasil - CEP: 69301-970 Teto.:(095) 623-1663 / 623-1979 / 623-1410 - Fax: (095) 623-2440
 
 IV - as normas específicas de uso e ocupação com o fim de preservar as características do local.
 
@@ -131,8 +127,6 @@ Palácio Senador Hélio Campos - RR, afo de março de 2000.
 
 FRANCISCO FLAMARIOyPORTELA Governador do Estado áe Roraima em Exercício
 
-GABINETE DO GOVERNADOR \*\*\*t
-
-Palácio Senador Hélio CamposWrtfçá do Cenlro Cívico -Cenlro - Boa Vista - Roraima - Brasil - CEP: 69.301-970 Tels.: (095) 623-1663 / 623-1979 / 623-1410 - Fax:(095) 623-2440
+GABINETE DO GOVERNADOR \*\*\*t GOVERNO Palácio Senador Hélio CamposWrtfçá do Cenlro Cívico -Cenlro - Boa Vista - Roraima - Brasil - CEP: 69.301-970 Tels.: (095) 623-1663 / 623-1979 / 623-1410 - Fax:(095) 623-2440
 
 O £&\*\*\*• / aqui

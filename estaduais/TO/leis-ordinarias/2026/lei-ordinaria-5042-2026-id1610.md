@@ -33,6 +33,8 @@ ANEXO ÙNICO À LEI Nº 5.042, DE 12 DE JUNHO DE 2026.
 
 “ANEXO I À LEI Nº 3.464, DE 25 DE ABRIL DE 2019
 
+CARGOS DE DIREÇÃO, CHEFIA E SÍMBOLO QUANTIDADE ASSESSORAMENTO
+
 Diretor-Geral - 1
 
 Assessor Jurídico do Procurador-Geral de Justiça DAM 7 5
@@ -74,6 +76,8 @@ Chefe da Assessoria de Tecnologia da Informação - DAM 6 1 Sistemas Finalístic
 Chefe da Assessoria de Tecnologia da Informação - DAM 6 1 Análise e Desenvolvimento de Sistemas
 
 Chefe de Cartório DAM 6 1
+
+CARGOS DE DIREÇÃO, CHEFIA E SÍMBOLO QUANTIDADE ASSESSORAMENTO
 
 Chefe de Secretaria do Colégio de Procuradores DAM 6 1
 

@@ -97,9 +97,7 @@ III - Nível Fundamental - NF.
 
 **§4°** Ao servidor que já pertencia ao Quadro de Pessoal Efetivo do Poder Judiciário do Estado de Roraima e ingressar em novo cargo por concurso público será garantido o valor do/vencimento do cargo anterior, a título de Diferença Individual e, findo o estágio probatório, em casya&ffpmv&ção, será considerado para efeito de concessão de progressão funcional o tempo de serviço p/estadjcy no/cargo anterior. Y T
 
-Fone/Fax: 0\*\*(95) 21217926/ 21217930
-
-DATLACasa Civil - datl.casacivil.rr@bol.com.br
+Fone/Fax: 0\*\*(95) 21217926/ 21217930 Ediangela.Siqueira DATLACasa Civil - datl.casacivil.rr@bol.com.br
 
 **§5°** O valor da Diferença Individual consistirá na diferença entre o vencimento do cargo anterior e o vencimento do novo cargo.
 
@@ -127,9 +125,7 @@ DATLACasa Civil - datl.casacivil.rr@bol.com.br
 
 **Art. 13.** Os procedimentos e os critérios para a avaliação de desempenho e a/parficjpação em cursos de qualificação serão estabelecidos em Resolução do Tribunal Pleno. 1/
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR- Brasil Fone/Fax: 0\*\*(95) 21217926/21217930
-
-DATLACasa Civil - datl.casacivil.rr@bol.com.br
+Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR- Brasil Fone/Fax: 0\*\*(95) 21217926/21217930 Ediangela.Siqueira DATLACasa Civil - datl.casacivil.rr@bol.com.br
 
 **Parágrafo único.** A avaliação terá periodicidade anual para os servidores com estabilidade adquirida e semestral para os servidores em estágio probatório e os procedimentos terão orientação técnica e acompanhamento da Secretaria de Gestão de Pessoas.
 
@@ -155,9 +151,7 @@ DATLACasa Civil - datl.casacivil.rr@bol.com.br
 
 **Art. 17.** No âmbito da jurisdição do Tribunal e de cada juízo, é vedada a nomeação ou designação, para os cargos em comissão, de cônjuge, companheiro, parente ou afim, em linha reta ou colateral, até o terceiro grau, inclusive, dos respectivos membros, dos juizes vinculados e çjós servidores ocupantes de cargos de direção, chefia e assessoramento, salvo a de ocupante de cargo de/yprovimento efetivo das Carreiras do Quadro de Pessoal do Poder Judiciário, caso em que a vedação^^e/trita à nomeação ou designação para servir perante o magistrado ou servidor determinante da iiicompatib/lidade.
 
-Fone/Fa\:0\*\*(95)2I217926/21217930
-
-DATL\Casa Civil - datI.casacivil.rr@bol.com.br
+Fone/Fa\:0\*\*(95)2I217926/21217930 Ediangela.Siqueira DATL\Casa Civil - datI.casacivil.rr@bol.com.br
 
 #### CAPÍTULO III DOS DIREITOS E VANTAGENS
 
@@ -189,9 +183,7 @@ IV - Rorainópolis e São Luiz do Anauá: 30% (trinta por cento). fll
 
 **Art. 23.** Conceder-se-á Auxílio-Alimentação aos servidores do Poder jMícwro d6 Estado de Roraima, conforme critérios estabelecidos em Resolução do Tribunal Pleno, nq Iirç^íe d/ até 40% (quarenta por cento) do vencimento inicial dos cargos da carreira TJ/NM.
 
-Fone/Fax: 0\*\*(95) 21217926/ 21217930
-
-DATLACasa Civil - datl.casacivil.rr@bol.com.br
+Fone/Fax: 0\*\*(95) 21217926/ 21217930 Ediangela.Siqueira DATLACasa Civil - datl.casacivil.rr@bol.com.br
 
 **Parágrafo único.** 0 Auxílio-Alimentação poderá ser concedido, desde que autorizado por Resolução do Tribunal Pleno, aos servidores cedidos de outros órgãos da Administração Pública Federal. Estadual e Municipal, inclusive aos Policiais Militares que prestam serviço no Poder Judiciário.
 
@@ -239,9 +231,7 @@ III - quando o servidor deixar de apresentar documentação exigida ou incorrer 
 
 **Art. 28.** Conceder-se-á indenização de transporte aos ocupantes dos/^i^as/efetivos de Analista Judiciário - Especialidade: Oficial de Justiça Avaliador, código TJ/NS, e Oficial c|e Jiistiça - em extinção, código TJ/NM, no percentual de 60% (sessenta por cento) do vencimento /nicial do/ cargos da carreira TJ/NM.
 
-Fone/Fax: 0\*\*(95) 21217926/21217930
-
-DATLACasa Civil - datl.casacivil.rr@bol.com.br
+Fone/Fax: 0\*\*(95) 21217926/21217930 Ediangela.Siqueira DATLACasa Civil - datl.casacivil.rr@bol.com.br
 
 **Art. 29.** Os ocupantes do cargo efetivo de Oficial de Justiça - em extinção, código TJ/NM, perceberão Diferença Individual no valor correspondente à diferença entre o vencimento do nível em que se encontram na carreira TJ/NM e o vencimento inicial da carreira TJ/NS.
 
@@ -279,9 +269,7 @@ IV - penalidade disciplinar de suspensão aplicada ao servidor, por decis^o/)^ q
 
 **Parágrafo único.** Para os efeitos deste artigo, interrupção é a solução de commuidade da contagem de tempo, iniciando novo cômputo a partir da cessação da causa que a determinar.'
 
-Fone/Fav. 0\*\*(95) 21217926/ 21217930
-
-DATLACasa Civil - datl.casacivil.rr@bol.com.br
+Fone/Fav. 0\*\*(95) 21217926/ 21217930 Ediangela.Siqueira DATLACasa Civil - datl.casacivil.rr@bol.com.br
 
 **Art. 35** Os períodos de licença-prêmio já adquiridos e não gozados pelo servidor, em caso de vacância do cargo, serão convertidos em pecúnia, e pagos a títulos de indenização ao próprio servidor ou aos seus pensionistas, quando for o caso.
 
@@ -307,9 +295,7 @@ II - de 40 (quarenta) horas semanais, sendo 8 (oito) horas diárias, com interva
 
 **Art. 42.** Aos ocupantes do cargo da Carreira de Técnico Judiciário /-/ Esáecialidade Proteção à Criança e ao Adolescente e Especialidade Acompanhamento de Penas e Medidas Alternativas, são conferidas as denominações de Agente de Proteção e Agente de Acompanhamento, respectivaniente, para fins de identificação funcional.
 
-Fone/Fax: 0\*\*(95) 21217926 / 21217930
-
-DATLACasa Civil - datl.casacivil.rr@bol.com.br
+Fone/Fax: 0\*\*(95) 21217926 / 21217930 Ediangela.Siqueira DATLACasa Civil - datl.casacivil.rr@bol.com.br
 
 **Art. 43.** As vagas do cargo efetivo de Oficial de Justiça - em extinção, código TJ/NM, serão automaticamente destinadas ao cargo de Analista Judiciário - Especialidade: Oficial de Justiça Avaliador, código TJ/NS, à medida que ocorrer a vacância.
 
@@ -339,9 +325,7 @@ Palácio Senador Hélio Campos/RR, '4 de agosto de 2014.
 
 FRANCISCO DE ASSIS RODRIGUES Governador do Estado do'Roraima
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR- Brasil Fone/Fax: 0\*\*(95) 21217926/21217930
-
-DATLACasa Civil -datl.casacivil.rr@boI.corn.br
+Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR- Brasil Fone/Fax: 0\*\*(95) 21217926/21217930 Ediangela.Siqueira DATLACasa Civil -datl.casacivil.rr@boI.corn.br
 
 "Amazônia: Patrimônio dos Brasileiros'
 
@@ -369,9 +353,7 @@ TJ/NS 5.578.66
 
 TJ/NM 2.789,3 TJ/NF 1.597,52
 
-Fone/Fax: 0\*\*(95) 21217926/21217930
-
-DATLACasa Civil - datI.casacivil.rr@bol.com.br
+Fone/Fax: 0\*\*(95) 21217926/21217930 Ediangela.Siqueira DATLACasa Civil - datI.casacivil.rr@bol.com.br
 
 'Amazônia: Patrimônio dos Brasileiros"
 
@@ -401,9 +383,7 @@ Comissionados 402
 
 TOTAL 1174
 
-Fone/Fax: 0\*\*(95) 21217926/21217930
-
-DATL\Casa Civil - datl.casaciviI.rr@bol.com.br
+Fone/Fax: 0\*\*(95) 21217926/21217930 Ediangela.Siqueira DATL\Casa Civil - datl.casaciviI.rr@bol.com.br
 
 "Amazônia: Patrimônio dos Brasileiros'
 
@@ -419,9 +399,7 @@ TITULO DO CARGO: ANALISTA JUDICIÁRIO ESPECIALIDADE: ANÁLISE DE SISTEMAS DESCRI
 
 TITULO DO CARGO: ANALISTA JUDICIÁRIO ESPECIALIDADE: ARQUITETURA DESCRIÇÃO SUMARIA DAS ATIVIDADES: Elaborar e executar projetos arquitetônicosJexlar acompanhamento às reformas em prédios do Poder Judiciário. REQUISITOS DE ESCOLARIDADE: Ensino Superior completo. FORMAÇÃO ESPECIALIZADA: Diploma, devidamente registrado, de conclusão de curse/de afafauaçã^dííníVel superior em Arquitetura, emitido por instituição oficial de ensino reconhecida pelo MEC, e registro no orgão^de classe correspondente.
 
-Fone/Fax: 0\*\*(95) 21217926 / 21217930
-
-DATL\Casa Civil - datl.casacivil.rr@bol.com.br
+Fone/Fax: 0\*\*(95) 21217926 / 21217930 Ediangela.Siqueira DATL\Casa Civil - datl.casacivil.rr@bol.com.br
 
 "Amazônia: Patrimônio dos Brasileiros'
 
@@ -455,9 +433,7 @@ TITULO DO CARGO: OFICIAL DE JUSTIÇA - EM EXTINÇÃO DESCRIÇÃO SUMARIA DAS ATI
 
 TITULO DO CARGO: TÉCNICO JUDICIÁRIO DESCRIÇÃO SUMARIA DAS ATIVIDADES: Executar as atividades administrativas e cartorária/, e/n YÁ 2a instâncias. REQUISITOS DE ESCOLARIDADE: Ensino Médio completo. COMPETÊNCIAS ESPECÍFICAS: Não há necessidade.
 
-Fone/Fax: 0\*\*(95) 21217926/21217930
-
-DATL\Casa Civil - datl.casacivil.rr@bol.com.br
+Fone/Fax: 0\*\*(95) 21217926/21217930 Ediangela.Siqueira DATL\Casa Civil - datl.casacivil.rr@bol.com.br
 
 'Amazônia: Patrimônio dos Brasileiros'
 
@@ -473,6 +449,4 @@ TITULO DO CARGO: AUXILIAR ADMINISTRATIVO DESCRIÇÃO SUMARIA DAS ATIVIDADES: Exe
 
 TITULO DO CARGO: MOTORISTA - EM EXTINÇÃO DESCRIÇÃO SUMARIA DAS ATIVIDADES: Dirigir veículos do Poder Judiciário do Esta REQUISITOS DE ESCOLARIDADE: Ensino Fundamental completo. COMPETÊNCIAS ESPECÍFICAS: Carteira Nacional de Habilitação, Categoria "A e D" ou
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR- Brasil Fone/Fax: 0\*\*(95) 21217926/21217930
-
-DATL\Casa Civil - datl.casacivil.rr@bol.com.br
+Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR- Brasil Fone/Fax: 0\*\*(95) 21217926/21217930 Ediangela.Siqueira DATL\Casa Civil - datl.casacivil.rr@bol.com.br

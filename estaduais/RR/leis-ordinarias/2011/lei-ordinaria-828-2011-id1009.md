@@ -67,7 +67,7 @@ IX - cargo público, codunto de atribuições e responsabilidadescometidas a um 
 
 X - cargo de proünlento eâetivo, aquele para o qual o correspondente provimento cxioc aprovação em concurso público de provas ou de provas e títulos; ' ' ' '''''''- --'' de pessoal XI -ETmN des gnada por aa cujo proilll;R?a é exclusivo de servidores e6etivos da quadro
 
-Boa Vista-RR Brasil Ê=:'E:1%;::gS820 n''b;930 -380 DA'r'L/Caso Civil
+Palácio Senador HélioCampos Boa Vista-RR Brasil Ê=:'E:1%;::gS820 n''b;930 -380 DA'r'L/Caso Civil
 
 Amazõnia: Património dos Brasileiros
 
@@ -129,7 +129,7 @@ AH. T O Quadro de Pessoal do DETRAN/RR é constituído por 1 - Quadro de Cargos 
 
 respectivasfunçõesuadrodas Funç:)es.Cratincadasantitaljjl$:,, ónfarmidadedo Anexo lv, com as
 
-Praça do Centro Cívico gn'- Centro - CEP: 69.301-380 Boa Vista-RR B rasil Fode - Fax: (95) 2121-7926 / 2121-7930 Lebb - 21/11/2011 11:43:10 DATUCasa vivi
+Palácio Senador HélioCampos Praça do Centro Cívico gn'- Centro - CEP: 69.301-380 Boa Vista-RR B rasil Fode - Fax: (95) 2121-7926 / 2121-7930 Lebb - 21/11/2011 11:43:10 DATUCasa vivi
 
 Amazõnia: Património dos Brasileiros
 
@@ -165,9 +165,7 @@ c) prova de capacidade física, de caráter eliminatóiio 11- Área de atuação
 
 a) prova escrita objetiva, de carátereliminatç e clqssiflcatório:
 
-b) exame médico, de caráter eliminatória
-
-Praça do Centro Cívico s/na. Centro - CEP: 69 301-380 . Boa vista-RO .-. n,,,.:. Pane. Fax:(95)2121-7926/ 2121-7930 ''' --- --''"'''-'---"-aa" Lel)b /2011 11:43:10 DATL/Casa Civil
+b) exame médico, de caráter eliminatória Palácio Senador HélioCampos Praça do Centro Cívico s/na. Centro - CEP: 69 301-380 . Boa vista-RO .-. n,,,.:. Pane. Fax:(95)2121-7926/ 2121-7930 ''' --- --''"'''-'---"-aa" Lel)b /2011 11:43:10 DATL/Casa Civil
 
 GOVERNO DE ROltAIMA Amazõnia: Património dos Brasileiros
 
@@ -187,9 +185,7 @@ $ 1' Observados os requisitos estabelecidosnos incisos desle artigo, em sendo o 
 
 **Art. 12.** A progressão vertical é a mudança de uma classe para outra imediatamente subseqt.lente,e será concedida automaticamente, desde que atendidos os seguintes requtsítos: 1 - a cada cinco anos de efetivo exercício obter conceito igual ou superior a 70% (setenta por cento) dos pontos possíveis. em todos os procedimentos de Avaliação Periódica de Desempenho 11] - estar em e6etivo exercício IV não ter mais do que doze tàltas injusLiHicadasnos 60% (sessenta por cento) últimos meses, imediatamente anteriores à data da homologação do respectivo resultado da Avaliação Periódica de Desempenho
 
-«-..., ; .:= i::i:..l:i.=:h:T:lÊ:..'lE'11.U,:::Úi;$7Ç::!:i=':. :1::::.jmedi«'««''
-
-Praça do Centro CÍviCOS/Ra-Centro - CEP: 69.301-380 Boa Vista-RR Bus Pane . Fax: (95) 2121-7926 / 2121-7930 Lel)b - 21/1 1/201 1 11:43:10 DATL/Casa Civil
+«-..., ; .:= i::i:..l:i.=:h:T:lÊ:..'lE'11.U,:::Úi;$7Ç::!:i=':. :1::::.jmedi«'««'' Palácio Senador HélioCampos Praça do Centro CÍviCOS/Ra-Centro - CEP: 69.301-380 Boa Vista-RR Bus Pane . Fax: (95) 2121-7926 / 2121-7930 Lel)b - 21/1 1/201 1 11:43:10 DATL/Casa Civil
 
 Amazõnia: Pa&imõnio dos Brasileiros
 
@@ -217,7 +213,7 @@ c) periódica de desempenho, a cada doze meses; e d).comparativa, entre servidor
 
 AR. 15. São oUetivos do Sistema de Avaliação de De empenho, alcançados })or meio do Subsistema de Avaliação Especial de Desempenllo e do s&!)á lema de Avaliação Periódica de Desempenho
 
-Praça do Centro Cívico s/Ro- Centro - CEP: 69.301-380 Boa Vista-RR Brasil Forte . Fax: {95) 2121-7926 / 2121-7930 Lebb - 21/11/2011 11:43:10 DATUCasa Civi
+Palácio Senador HélioCampos Praça do Centro Cívico s/Ro- Centro - CEP: 69.301-380 Boa Vista-RR Brasil Forte . Fax: {95) 2121-7926 / 2121-7930 Lebb - 21/11/2011 11:43:10 DATUCasa Civi
 
 GOVERNO DE RORA].'MA Amazõn a; Património dos Brasileiros
 
@@ -277,9 +273,7 @@ ill - Anexo Vll, Tabela das Funções Gratificados, expressa em gratificações.
 
 iniciais, na conformidade do Anexo V desta Lei=básico conespondente a sua classe, padrão e referência {l - em comissão percebera a remuneração de que trata o Anexo VI.
 
-**Art. 22.** Ao servidor e$etivodo DETRAN designada o exercício de cargo em comissão. bem corno, os cedidos de outros órgãos da Administração Dll4ü g!},4pdireta do Estado de Roraima
-
-Êl=:':=FIEI'alba:'Bl-g'{.; CEP:6'."'-:" Boa Vista-RR Brasi DALI./Casa Civil
+**Art. 22.** Ao servidor e$etivodo DETRAN designada o exercício de cargo em comissão. bem corno, os cedidos de outros órgãos da Administração Dll4ü g!},4pdireta do Estado de Roraima Palácio Senador HélioCampos Êl=:':=FIEI'alba:'Bl-g'{.; CEP:6'."'-:" Boa Vista-RR Brasi DALI./Casa Civil
 
 Amazõaia: Patrim6aio dos Brasileiros
 
@@ -329,7 +323,7 @@ $2' Os casos omissos serão decididos pelo Conselho de Administração do DETRAN
 
 1 - 20% (vinte por cento), para os de nível superior 11- 15% (quinze por cento), para os de nível médio; e 1ll - 15% (quinze por cento).'para os dc nível ündame41
 
-Forte Fax. (95) 21vlco s/no-/Celtlo 7930 : 69.301-380 . Boa Vista-RR -- Brasil Lebb - 21/11/2011 11:43:'10 DATL/Casa Civi
+Palácio Senador HélioCampos Forte Fax. (95) 21vlco s/no-/Celtlo 7930 : 69.301-380 . Boa Vista-RR -- Brasil Lebb - 21/11/2011 11:43:'10 DATL/Casa Civi
 
 Amazõnia: Património dos Br s leiras
 
@@ -375,9 +369,7 @@ DETRAN/ltR: Divisão de Arrecadação, subordi'nadaà Diretoria de Administraç�
 
 **Parágrafo único.** A Seção de Multas do DETR4ff/ca subordinada à Divisão de Multas: e a Seção de An-ecadação, à Divisão de Arrecadação.
 
-Ad. 40. Ficam criados os cargos em comissão de 1 - Diretor Jurídico - DAS - 6:
-
-Praça do Centro Cívico s/Ro- Centro - CEP: 69 301-380 . Boa \rip n oo n.-:. Forte. Fax(95)2121-7926 / 2121-7930 ' '' ' uvu -'a'a'-\*'''Dld ll
+Ad. 40. Ficam criados os cargos em comissão de 1 - Diretor Jurídico - DAS - 6: Palácio Senador HélioCampos Praça do Centro Cívico s/Ro- Centro - CEP: 69 301-380 . Boa \rip n oo n.-:. Forte. Fax(95)2121-7926 / 2121-7930 ' '' ' uvu -'a'a'-\*'''Dld ll
 
 Lebb - 21/11/2011 11:43:10 DATUCasa Civil
 
@@ -455,7 +447,7 @@ Palácio Senador Hélio Campos/RR, 24 de novembro de 201 1
 
 PRANcisco ÓérASSiSiÍ6nKiGUES Govemador do Estado de Roraima, em exercício
 
-Praça do Centro Cívico s/oo-Centro - CEP: 69.301-380 8oa Vista-RR Brasil Fine . Fax: (95) 2121-7926 / 2121-7930 Lebb - 21/1 1/201 1 11:43:10 DATL/Casa vivi
+Palácio Senador HélioCampos Praça do Centro Cívico s/oo-Centro - CEP: 69.301-380 8oa Vista-RR Brasil Fine . Fax: (95) 2121-7926 / 2121-7930 Lebb - 21/1 1/201 1 11:43:10 DATL/Casa vivi
 
 Amazõnia: Património dos Brasileiros
 
@@ -468,6 +460,8 @@ AdJninistnittor (14 Ad\agudo Cotttndor ltconoinjstít )3 ülalisül dc Sistct:ll
 recJiico cn! Rede dc Compliiããã; ) I'Ócnico cm Ati\-idade Adtninistrntisa !-A }-1 77 I'rogrmnador dc Computador []2 técnico cm Cantai)Élidadc
 
 I'étnico un Atix-icktclcdt: [11 t-A Vistoriador dc Vcíçulcls 2() I'nii ito 7t)
+
+Palácio Senador HélioCampos
 
 ;:bBigFn-õtn;n 69. 301-380 Boa Vista-RR B rasil
 
@@ -489,7 +483,7 @@ Técnico cll] Atividadc Administclti\a i-A : [
 
 Au.biliar Téctticc !-A 3-E {ÍI 33
 
-Praça do Centro CÍÜCO S/Ra. Centro 7930 : 69'301-380 . Boa Vista-RR -- Brasil DATL/Casa Civil
+Palácio Senador HélioCampos Praça do Centro CÍÜCO S/Ra. Centro 7930 : 69'301-380 . Boa Vista-RR -- Brasil DATL/Casa Civil
 
 Amazõnia: Património dos Brasileiros
 
@@ -501,7 +495,7 @@ ANEXO IV UADRO DAS PUNCOXS (;RATIO'lCAI)AS. i)PN{)miNArf\rc l?Ç\IT A N'FITA Tnr
 
 Exmtinildor dc Transito FG-2 Visloríador dc Veículos Ageiltc de Pisa)li FG-] TOTAL
 
-ntro - CEp: 69.301-380 Boa Vista-RR Brasa 121-7930 DATL/CasaCivil
+Palácio Senador HélioCampos ntro - CEp: 69.301-380 Boa Vista-RR Brasa 121-7930 DATL/CasaCivil
 
 GOVERNO DE ROltAl!\4A Amazõnia: Património dos Brasileiros
 
@@ -529,7 +523,7 @@ l
 
 ANEXO Vll Real UNEliAÇÃo DAS runçõES iRAi'iF'icADAS - PGS
 
-Praça do Centro Cívico s/Ro- Centro - CEP: 69.301-380 . Boa vista-Rn - Q,ani. Fode. Fax:(95)2121-7926 / 2121-7930 ''' '' --- '-'-'u -'-' '''.''ao" Lebb - 21/11/2011 11=43:10 DATUCasa Civil
+Palácio Senador HélioCampos Praça do Centro Cívico s/Ro- Centro - CEP: 69.301-380 . Boa vista-Rn - Q,ani. Fode. Fax:(95)2121-7926 / 2121-7930 ''' '' --- '-'-'u -'-' '''.''ao" Lebb - 21/11/2011 11=43:10 DATUCasa Civil
 
 GOVERNO DE RORAIRIA Amazõnia: Patdmõnio dos Brasileiros
 
@@ -555,9 +549,7 @@ l ÜB;lK$.m.gãh:sHHe= as ateias progrilinadas e os
 
 ias c riorillasc a aplicaçãoda
 
-11 $ F :==u=::m=w::'" ;
-
-69.301480 Boa Vista-RR Brasil
+11 $ F :==u=::m=w::'" ; Palácio Senador HélioCampos 69.301480 Boa Vista-RR Brasil
 
 DATL/Casa Civj
 
@@ -601,7 +593,7 @@ supervisionar os cálculos dc reavaliação do :ltivo e de depreciação dc veí
 
 '::;;r=::TH=:'==M::=;==T':==:=.: ==:::!W===== executar outn3starcÊis corrclatas. d;===:: /
 
-ê;l;t..o - CEP: 69.301-380 Boa Vista-RR Brasil / 2121-7930 DATL/Casa Civil
+Palácio Senador HélioCampos ê;l;t..o - CEP: 69.301-380 Boa Vista-RR Brasil / 2121-7930 DATL/Casa Civil
 
 GOVERNO DE RORATMA Amazõnia: Patrimóniodos Brasileiros
 
@@ -627,9 +619,7 @@ prol.issional.no órgão de classe. plrlinlaadorccon )ácido pelo MEC. Tniãcgo,
 
 'gEt:.' :a:vn!\ne3á=:i::Tu:.:=e?à;RT!=nlu=:hn'=.un=:
 
-$:H$:1:1='=1=w;nTHWm.W;.=::"ll.::':l=
-
-os quc sc íizercnt necessários
+$:H$:1:1='=1=w;nTHWm.W;.=::"ll.::':l= Palácio Senador HélioCampos os quc sc íizercnt necessários
 
 Praça do Centro CÍUCO S/Ra-Centro - CEp: 69.301-380 . Boa Vista-RR - Brasíl
 
@@ -709,9 +699,7 @@ zelar pela manutcrtção c conservação do material, dos cquip:uncntos e do esp
 
 yusUmento, porcentagcnsc outrospagacÜcitosconlpanlltwou fálicos, ehtuando cálculos, conversão de !urdidas
 
-:$i$M$i s=nEmsn==W;.«.«"""
-
-69.301-380 Boa Vista-RR Brasil
+:$i$M$i s=nEmsn==W;.«.«""" Palácio Senador HélioCampos 69.301-380 Boa Vista-RR Brasil
 
 DATUCasa Civil
 
@@ -773,7 +761,7 @@ n protocolar documentos, mediaitte regislro cin li\ ms próprios, c encaminha lo
 
 cxccuiar c receber Ugaçõcs telefónicas. rcgistmndo os tclefoncinas iilcndidos c adorando rccad(lé/:lllàido ror o caso:
 
-Praça do Centro Cívico s/n'- Centro - CEP: 69.301-380 Boa Vista-RR Brasil Forte . Fax: (95} 2121-7926 / 2121-7930 Lebb - 21/11/2011 1 1:43:10 DATL/Casa Cívi
+Palácio Senador HélioCampos Praça do Centro Cívico s/n'- Centro - CEP: 69.301-380 Boa Vista-RR Brasil Forte . Fax: (95} 2121-7926 / 2121-7930 Lebb - 21/11/2011 1 1:43:10 DATL/Casa Cívi
 
 Amazõnia: Pa&ímõniodas Brasileiros
 
@@ -791,7 +779,7 @@ as portas. nas paradasdo veículça de passageiros, medianteobservância do limi
 
 participar de opcmção dc túnsito, conüorinc disposto na legslação vigente; \,,.? operar equipantcatos especiais de remoção, tais como mundo plataüomt:)sespcp'âis e Qlnros: cxcculzlr outn)s ativídadcs corrclatas. ' ' /' n
 
-Boa Vista-RR Brasil Ê=?3::1'78:!gEg:'/C2el'â;CEP: DATL/Casa Civil " "'-3a'
+Palácio Senador HélioCampos Boa Vista-RR Brasil Ê=?3::1'78:!gEg:'/C2el'â;CEP: DATL/Casa Civil " "'-3a'
 
 MOVER.NO DE liORAINIA .Rmazõnia: PatHmõnio dos Brasileiros
 
@@ -813,7 +801,7 @@ como]jr. pn\a ivanlenlc,as peçasjprocessua s de interessedo DETRAN/RR nas açõ
 
 an:alisar.oquandosolicitado. mhutils de contratos, convênios. ternos ou qlmlqw7lljZitro ato ou rlcgócio jurídico a ser exercer ouinls funções compatíveis com a naturcz:} c finalidade insiittlciona], bctn comi é:#cssamcflte delegadas.
 
-Praça do Centro CÍviCOS/Ra-Centro CEP: 69.301-380 Boa Vista-RR Brasil Fome Fax: (95) 2121-7926 / 2121 '930 Lebb - 21/11/2011 1 1:43:10 OATL/Casa Civil
+Palácio Senador HélioCampos Praça do Centro CÍviCOS/Ra-Centro CEP: 69.301-380 Boa Vista-RR Brasil Fome Fax: (95) 2121-7926 / 2121 '930 Lebb - 21/11/2011 1 1:43:10 OATL/Casa Civil
 
 GOVERNO DE RO RAIMA Amazõnia: Patdmõnio dos Brasileiros
 
@@ -835,9 +823,7 @@ organinir c nuintcr atualizado arquivo da clocumcntação rclati\.a às denúnci
 
 eÀ.ÊdÓ+:CI.fÉfT DE ÓABW TE io Completo.
 
-apoiarc assistir a Direção no desenvolvimento dc suas competências: analisar expedientes e preparar encaminllamcntos receber, distribuir e controlar todo o expediente c corrcspondêilcia destinada à Dircção }iantcr a agenda atualizada dos contpronlissos ittcnder:ls pessoasquc procuram a Dircção transmitir ordens emitidas pela Dircção: enviar ])ar l os sctotcs interessados toda inüornlação peRincntc executar outras at.ividadcs quc ]hc forem incumbidos, no interesse da Aut:uq ...M
-
-Praça do Centra CÍviCO S/Ra. Censo - CEP 69.301-380 Boa Vista-RR Brasil Fine . Fax: (95) 2t21-7926 / 2121-7930 Lebb - 21/1 1/2011 1 1:43:10 DATL/Casa Civil
+apoiarc assistir a Direção no desenvolvimento dc suas competências: analisar expedientes e preparar encaminllamcntos receber, distribuir e controlar todo o expediente c corrcspondêilcia destinada à Dircção }iantcr a agenda atualizada dos contpronlissos ittcnder:ls pessoasquc procuram a Dircção transmitir ordens emitidas pela Dircção: enviar ])ar l os sctotcs interessados toda inüornlação peRincntc executar outras at.ividadcs quc ]hc forem incumbidos, no interesse da Aut:uq ...M Palácio Senador HélioCampos Praça do Centra CÍviCO S/Ra. Censo - CEP 69.301-380 Boa Vista-RR Brasil Fine . Fax: (95) 2t21-7926 / 2121-7930 Lebb - 21/1 1/2011 1 1:43:10 DATL/Casa Civil
 
 Amazõnia: Pa&imõnio dos Brasileiros
 
@@ -933,7 +919,7 @@ identificar e analisar as tendências da opinião pública sobre a atuação da 
 
 ;cxccutaroutras atividadcsquc ll)c Gorcmincumbid:ls no interesseda Autarquia. =.:==., Zi/'""'''l /
 
-.'Õ;;lt,. - CEP: 69.301-3ao Boa Vista-RR Brasil / 2121-7930 DATUCasa Civi
+Palácio Senador HélioCampos .'Õ;;lt,. - CEP: 69.301-3ao Boa Vista-RR Brasil / 2121-7930 DATUCasa Civi
 
 A.mazênia: Patdmõnio das Brasileiras
 
@@ -1109,7 +1095,7 @@ SEÇAO n Do Quadro de Pessoal
 
 Art. 7' O Quadro de Pessoal do DETRAN/liR é constituído por 1 - Quadro de Cargos de Provimento E6etivo QCPE, na con6omlidade do Anexo l desta Lei, com a descrição dos cargos multidisciplinares, das classes, amplitude dos vencimentos, disciplinas de atuação e quantitativo dos cargos e das respectivas classes 11 Quadro de Cargos de Provimento em Comissão, Direção, Coordenação e Assessoramento Superiores QDAS, com os respectivos padrões,quantitativos e níveisde remuneração, na conformidade do Anexo lll 111- Quadro das Funções Gratifiçadas QRG, na cónfbmiidadedo Anexo IV. com as respectivas fiinções gratifícadas, denominações e quantitativo
 
-Praça do Centro Cívico s/no-Centro - CEP: 69.301-380 . Boa Vista-RR Brasi l Fone ' Fax: (95) 2121-7926 / 2121-7930 Lebb - 21/1 1/201 1 1 1:43:10 DATL/Casa Civil
+Palácio Senador HélioCampos Praça do Centro Cívico s/no-Centro - CEP: 69.301-380 . Boa Vista-RR Brasi l Fone ' Fax: (95) 2121-7926 / 2121-7930 Lebb - 21/1 1/201 1 1 1:43:10 DATL/Casa Civil
 
 Amazõnia: Património dos Brasileiros
 
@@ -1143,9 +1129,7 @@ c) prova de capacidade física, de caráter eliminatório 11- Área de atuação
 
 a) prova escrita objetiva, de caráter eliminatéH;iQe c!©siÊicatório=
 
-b) exame médico, de caráter eliminatória
-
-Praça do Centro Cívico s/no-Centro- CEP: 69.301-380. Boa Vista-RR - Brasil Fone Fax: (95) 2121-7926 / 2121-7930 Lebb - 21/1 1/201 1 ll :43:10 DATL/Casa Civil
+b) exame médico, de caráter eliminatória Palácio Senador HélioCampos Praça do Centro Cívico s/no-Centro- CEP: 69.301-380. Boa Vista-RR - Brasil Fone Fax: (95) 2121-7926 / 2121-7930 Lebb - 21/1 1/201 1 ll :43:10 DATL/Casa Civil
 
 Amazõnia: Patdmõnio dos Brasileiros
 
@@ -1167,7 +1151,7 @@ $ 2' Na concessão da progressão horizontal, a lei a ser aplicada é aquela vig
 
 V - não ter soÊido punição disciplinar nos 60(se$sç4a) últimos meses, imediatamente anterior à data da homologação do respectivo resultado da Avalia#$/Periódica de Desempenho;
 
-Praça do Centro Cívico s/no-Centro - CEP: 69.301-380 . Boa Vista-RR B rasil Fone Fax: (95) 2121-7926 / 2121-7930 Lebb- 21/11/201 11:43:10 DATL/Casa Civil
+Palácio Senador HélioCampos Praça do Centro Cívico s/no-Centro - CEP: 69.301-380 . Boa Vista-RR B rasil Fone Fax: (95) 2121-7926 / 2121-7930 Lebb- 21/11/201 11:43:10 DATL/Casa Civil
 
 Amazânia: Património dos Brasileiros
 
@@ -1231,7 +1215,7 @@ g 2' O servidor que obtiver média inferior a 50%(cinquenta por cento) dos ponto
 
 $ 3' Reprovado, em conformidade com o parág ffo.anterior, o servidor será submetido a procedimento administrativo, do qual, após ser-lhe garant ampla defesa, sendo confirmada a reprovação, decorrerá a sua exoneração
 
-Praça do Centro CÍviCOS/Ra.Centro - CEP: 69.301-380 Boa Vista-RR Brasa Fine ' Fax: (95) 2121-7926 / 2121-7930 Lebb - 21/1 1/201 1 11:43:10 DATL/Casa Civil
+Palácio Senador HélioCampos Praça do Centro CÍviCOS/Ra.Centro - CEP: 69.301-380 Boa Vista-RR Brasa Fine ' Fax: (95) 2121-7926 / 2121-7930 Lebb - 21/1 1/201 1 11:43:10 DATL/Casa Civil
 
 Amazõnia: Patrimóniodos Brasileiros
 
@@ -1253,7 +1237,7 @@ IV - plano de aperfeiçoamento do servidor, caracterizado pelas recomendações 
 
 Art. 22: Ao servidor e6etivodo DETRAN designad(;\plíÍ%o exercício de cargo em comissão bem como, os cedidos de outros órgãos da Administração Di4t?r gll-Vdireta do Estado de Roraima
 
-Praça do Centro Cívico s/Ro- Centro - CEP: 69.301-380 . Boa Vista-RR -- Brasi Fone Fax: (95) 2121-7926/ 2121-7930 Lebb - 21/1 1/201 1 1 1 :43:10 DATL/Casa Civil
+Palácio Senador HélioCampos Praça do Centro Cívico s/Ro- Centro - CEP: 69.301-380 . Boa Vista-RR -- Brasi Fone Fax: (95) 2121-7926/ 2121-7930 Lebb - 21/1 1/201 1 1 1 :43:10 DATL/Casa Civil
 
 Amazõnia: Patrimóniodos Brasileiros
 
@@ -1275,9 +1259,7 @@ IV - o exercício de mais de um cargo do Quadro de Direção e Assessoramento Su
 
 **Art. 27.** O auxílio alimentação não será: 1 - incorporado ao vencimento, remuneração, provento ou pensão; 11- çoiúgurado como rendimentotributável, não sabendo incidência de contribuição para o Plano de Seguridade Social do servidor público, considerando seu caráter indenizatório 111- caracterizado como salário utilidade ou prestação /n /za/z/ra.
 
-**Art. 28.** O servidor que acumule cargo ou emprego: na fú .Constituição, fará jus à percepção de um único auxílio alimentação.
-
-Praça do Centro Cívico s/no-Centro - CEP: 69.301-380 Boa Vista-RR - Brasil Fine Fax: (95) 2121-7926 / 2121-7930 Lebb- 21/11/2011 11:43:10 DATL/CasaCivil
+**Art. 28.** O servidor que acumule cargo ou emprego: na fú .Constituição, fará jus à percepção de um único auxílio alimentação. Palácio Senador HélioCampos Praça do Centro Cívico s/no-Centro - CEP: 69.301-380 Boa Vista-RR - Brasil Fine Fax: (95) 2121-7926 / 2121-7930 Lebb- 21/11/2011 11:43:10 DATL/CasaCivil
 
 Amazõnia: Patdmõnio dos Brasileiros
 
@@ -1303,7 +1285,7 @@ Parágrafo único: No cálculo do abono pecuniário, será considerado o valor d
 
 **Art. 33.** Fica instituídaa Gratiâlcaçãode Atividade de Trânsito, a ser paga mensalmente,aos servidores e6etivos integrantesdo Plano de Carreira do DETRAN, nível superior, médio e fiindamental nos percentuais indicados nos incisos deste artigo, calculados sobre o vencimento básico inicial do cargo do servidor na classe ''l", padrão "l" e referência ''A'' 1- 20%(vinte por cento), para os de nível superior; 11- 15%(quinze por cento), para os de nível médio; e llJ - 15% (quinze por cento), para os de nível flindamet
 
-Praça do Centro Cívico s/no-Centro - CEP: 69.301-380 . Boa Vista-RR Brasi l Fone Fax: (95) 2121-7926 / 2121-7930 Lebb- 21/11/201111:43:10 DATL/Casa Civil
+Palácio Senador HélioCampos Praça do Centro Cívico s/no-Centro - CEP: 69.301-380 . Boa Vista-RR Brasi l Fone Fax: (95) 2121-7926 / 2121-7930 Lebb- 21/11/201111:43:10 DATL/Casa Civil
 
 Amazõnia: Patrimóniodos Brasileiros
 
@@ -1325,9 +1307,7 @@ $l' O afastamento para realização de especialização e mestrado será concedi
 
 g2' O afastamento para realização de doutorado será concedido ao servidor que tenha, no mínimo, 04 (quatro) anos de e6etivoexercício no DET RAN, desde que não tenha se afastado por licença para tratar de assuntos particulmes ou para licença çapacitação nos 02(dois) anos anteriores à data da solicitação de afastamento
 
-g3' Ao servidor beneficiado pelo disposto neste artigo não será concedida exoneração ou licença para tratar de interesse particular, antes de decorrido pel#odo igual ao do afastamento, ressalvada a hipotese de ressarcimento ao erário, em valor correspondente'gls vencimentos que auferiu durante o seu afastamento
-
-Praça do Centro Cívico s/Ro-Centro - CEP: 69.301-380. Boa Vista-RR -- Brasil Fone ' Fax: (95) 2121-7926 / 2121-7930 Lebb- 21/11/2011ll :43:10 DATL/Casa Civil
+g3' Ao servidor beneficiado pelo disposto neste artigo não será concedida exoneração ou licença para tratar de interesse particular, antes de decorrido pel#odo igual ao do afastamento, ressalvada a hipotese de ressarcimento ao erário, em valor correspondente'gls vencimentos que auferiu durante o seu afastamento Palácio Senador HélioCampos Praça do Centro Cívico s/Ro-Centro - CEP: 69.301-380. Boa Vista-RR -- Brasil Fone ' Fax: (95) 2121-7926 / 2121-7930 Lebb- 21/11/2011ll :43:10 DATL/Casa Civil
 
 Amazõnia: Patrimóniodos Brasileiros
 
@@ -1351,9 +1331,7 @@ g 3' Os cargos a que se refere este artigo estão dispostos no Anexo 1, constand
 
 **Parágrafo único.** A Seção de Multas do IDE'l'R.âc$Ãca subordinadaà Divisão de Multas: e a Seção de An-ecadação, à Divisão de Anecadação.
 
-**Art. 40.** Ficam criados os cargos em comissão de: 1 - Diretor Jurídico - DAS 6
-
-Praça do Centro Cívico s/no-Centro - CEP: 69.301-380. Boa Vista-RR -- Brasa Fine ' Fax: (95) 2121-7926 / 2121-7930 Lebb- 21/11/2011 11:43;10 DATL/Casa Civil
+**Art. 40.** Ficam criados os cargos em comissão de: 1 - Diretor Jurídico - DAS 6 Palácio Senador HélioCampos Praça do Centro Cívico s/no-Centro - CEP: 69.301-380. Boa Vista-RR -- Brasa Fine ' Fax: (95) 2121-7926 / 2121-7930 Lebb- 21/11/2011 11:43;10 DATL/Casa Civil
 
 Amazõnia: Património dos Brasileiros
 
@@ -1385,9 +1363,7 @@ V - em caso de empateno númerode votos para compor a lista, obedecer-se-á,para
 
 VI - a lista tríplice será entregueao Govemador do ]ãágdo de Roraima, no prazo de cinco dias úteisapósa eleiçãopara escolhae nomeaçãodo Diretor Juríd&Óçio..t)ETRAN
 
-Vll - os casos omissos serão resolvidos pela comissão. \' /
-
-Praça do Centro Cívico s/no-Centro - CEP: 69.301-380 Boa Vista-RR -- Brasil Fine ' Fax:(95) 2121-7926/ 2121-7930 Lebb- 21/11/2011 11:43:10 DATL/Casa Civil
+Vll - os casos omissos serão resolvidos pela comissão. \' / Palácio Senador HélioCampos Praça do Centro Cívico s/no-Centro - CEP: 69.301-380 Boa Vista-RR -- Brasil Fine ' Fax:(95) 2121-7926/ 2121-7930 Lebb- 21/11/2011 11:43:10 DATL/Casa Civil
 
 Amazõnia: Património dos Brasileiros
 
@@ -1407,7 +1383,7 @@ $ 13. O cargo de Consultor Jurídico é privativo dos servidores efetivos do DET
 
 IV - na hipótese do inciso anterior, faltando menos da metàãqdo mandato a ser cumprido, o Diretor-Presidente nomeará o I' suplente e, caso haja impossibilidade'abÉlpa%unir, será designado o 2 suplente para o restante do mandato
 
-Praça do Centro Cívico s/Ro-Centro - CEP: 69.301-380. Boa Vista-RR B rasil Fine ' Fax: (95) 2121-7926 / 2121-7930 Lebb - 21/1 1/201 1 1 1 :43:10 DATL/Casa Civil
+Palácio Senador HélioCampos Praça do Centro Cívico s/Ro-Centro - CEP: 69.301-380. Boa Vista-RR B rasil Fine ' Fax: (95) 2121-7926 / 2121-7930 Lebb - 21/1 1/201 1 1 1 :43:10 DATL/Casa Civil
 
 Amazõnia: Património dos Brasileiros
 
@@ -1431,7 +1407,7 @@ Palácio Senador Hélio Campos/ltR, 24 de novembro de 20] ]
 
 FRANCISCO ÓéASSIS ]ÍÓDRIGUES Governador do Estado de Roraima, em exercício
 
-Praça do Centro Cívico s/no- Centro - CEP: 69.301-380 Boa Vista-RR Brasi l Fone Fax: (95) 2121-7926 / 2121-7930 Lebb- 21/11/2011 11:43:10 DATL/Casa Civil
+Palácio Senador HélioCampos Praça do Centro Cívico s/no- Centro - CEP: 69.301-380 Boa Vista-RR Brasi l Fone Fax: (95) 2121-7926 / 2121-7930 Lebb- 21/11/2011 11:43:10 DATL/Casa Civil
 
 Amazõnia: Património dos Brasileiros
 
@@ -1441,7 +1417,7 @@ QUADRO DOS CARGOS DE PROVIMENTO EFEIIVO, DESCRIÇÃO DOS CARGOS MIJLTIDISCIPLINA
 
 EstaUstico [)2 Médico [)2 Psicólogo ()2 Pedagogo ()2 Técnico em Rede de Computador ()2 récnjco en] Ativjclaclc Programador dc Computador ()2 Administram\a 111 l-A E: 77 I'étnico em Contabilidade 03 Técnico Administrativo 7f) I'étnico em Atividade de Vistoiiador de veículos 20 Trânsito [lÊ l-A 3E 7() àgçnte de l iscalização de Trânsito 5()
 
-Praça do Centro Cívico s/no-Centro - CEP: 69.301-380. Boa Vista-RR B rasil Fone Fax:(95) 2121-7926/ 2121-7930 Lebb- 21/11/201 11:43:10 DATUCasa Civi
+Palácio Senador HélioCampos Praça do Centro Cívico s/no-Centro - CEP: 69.301-380. Boa Vista-RR B rasil Fone Fax:(95) 2121-7926/ 2121-7930 Lebb- 21/11/201 11:43:10 DATUCasa Civi
 
 Amazõnia: Patrimóniodos Brasileiros
 
@@ -1457,7 +1433,7 @@ Técnico ejn Atividade Adininistnaü\a 11 65 l-A 3-E 111 56 7() Técnico em Aüv
 
 Auüliar Técnico 11 38 l-A 3-E 111 33
 
-Praça do Centro Cívico s/n'- Centro - CEP: 69.301-380 Boa Vista-RR Brasil Fone Fax: (95) 2121-7926 / 2121-7930 Lebb - 21/11/2011 11:43:10 DATL/Casa Civil
+Palácio Senador HélioCampos Praça do Centro Cívico s/n'- Centro - CEP: 69.301-380 Boa Vista-RR Brasil Fone Fax: (95) 2121-7926 / 2121-7930 Lebb - 21/11/2011 11:43:10 DATL/Casa Civil
 
 Amazõnia: Patrimóniodos Brasileiros
 
@@ -1467,15 +1443,13 @@ AlqEXO IV
 
 DENOAaNAÇÂO NÍVEL QUAmT Chefe de Seção FG-3 3() Examinador de Trânsito 2() FG-2 Chefe de Eqüpe de Agente de Fiscalização de Trânsito [)5 Vistoríador de Veículos 1() FG-] Agente de Fiscalização de Trânsito 36 roTÀt: loo
 
-Praça do Centro Cívico s/Ro-Centro - CEP: 69.301-380 Boa Vista-RR Brasil Fine Fax: (95) 2121-7926 / 2121-7930 Lebb - 21/1 1/201 1 1 1:43:10 DATL/Casa Civi
+Palácio Senador HélioCampos Praça do Centro Cívico s/Ro-Centro - CEP: 69.301-380 Boa Vista-RR Brasil Fine Fax: (95) 2121-7926 / 2121-7930 Lebb - 21/1 1/201 1 1 1:43:10 DATL/Casa Civi
 
 Amazõnia: Património dos Brasileiros
 
 ANEXO V VENCIMENTO BÁSICO DO QCPE, EWRESSA EM CLASSES, PADRÕES E REFERÊNCIAS INICIAIS CARGO REFERÊNCIA A 2.326,95 l 2.396,?? l i.;i l 2.ó97,57l 2.77s,50l 2.861li61 i.!j47,71l 3.03ó,15 3.i27,23 l 3.22i,053.317168 13.4ijliÍT'3.iijji 3.õ25,32 l 3.734,07 l 3.846ljÓ l 3.9ói,48 l 4.0s0.33 Analista Técnico H 4.202,73 l 4.32s,82 1 4.4$ilêi l 4.592,45 l 4.730.22 4.872,12 l 5.018,28 l S.i6i:ã4 1'5.323,89 l 5.483.61 5.648,i3l 5.8i7,57l 5.992,09 161i?ili6[ãã'i?.Õã IH õ.547,73l Õ.?44li6 1 7.590,ó1 l 7.8i8,32 l 8.052,8s l 8 29414ã [ã.3ã]j.ãÍ i.074,93 l i.l07,i8l l.i4Õ14Õ l i.Ü:iBÍT13Õi:ii l i.24ó,i4l i.283,53 l i.322,04 l i.36i:?ÕI'i;itjã.3i i.444,62 l 1.48?l96 1 i.532,õo l 1.578,58 l l.õ25llji i.õ74,72 l i.724,95 l i.77õ,70 l 1.830lM l i.igã:bÕ' Técnico em Atividade Administrativa n i.94i,4ól i.999,õ9 l 2.059,69 l i.iiil4ã [ã'ÍÉ3.'iã 2.250,õ7l 2.3i8li9 l i.lji7,75 1 2.459,37l 2.533:iã 2.ó09,15l 2.687,42l 2.7óil04l i.ü i:õíT'ã.õ3êlãi HI 3.024,72l i.ii5146 1 3.1i08,931 3.305,i9 l 3.404.3i 50õ,48 l 3.õii,ó8 l 3.72ÕIÓI l lj.831,62 1 3.94õ.57 i.2i0,54 l 1.246,8õ l i.284,27 l 1.3221?$ 1 i.lj6jl;Ü' i.403,35 l i.445,45 l i.48s,8il i.53314s l i.jj$.ãã i.õ2õ,87 l i.675,67 l i.?ijl$5 1 1.777.72l 1.831.05 Técnico em Atividade de Trânsito i.885,98 l i.942,5? 1 2.oÕÕlã41 2.060,87l 2.i22.69 (Agente de Fiscalização de Trânsito H 2.i8õ,38 l 2.25il9õ l ã.3i9,53 1 2.389,ii l 2.460.7ã e Vistoriador de Veículosy Motorista Operacional 2.534,6i l 2.õio,õ5 1 2.õsil$j 1 2.769.64l 2.852.72 2.938,30 l 3.026,45 l 3. 1 1 clãs l lj.jíõ:?ãT'ã.'ãõ?:õi IH 3.406,30 l 3.5081;i9 l 3.ói3,74 l 3.722,i6 1 3.iljlj:ãã 3.948,84 l 4.067l3Õ1 4.iÉ9,32 l 4.314,99 l 4.444.:i:i 75i,7õl 774,3il 797lS41iii'3ã't l 871,50l 897,641 924,571 952,311 $sÓ.Éi 1.010,311 i.040,õi l i.07i,83 l i.i03,9sl i.i3?liÓ 1.171,22 l 1.206,36 l 1.242,55 l 1.279,82 l 1.318.jã Auxiliar Técluco H 1.357,771 i.39s,50 l i.440,45 l i.483.õ71 i.j28.ii i.574,02l i.õ2i,24 l i.õõ9,88l i.?i$197l i.77i.57 i.s24,72].879,46 l 1.935,84 l i.993.92 l i.Ójlj.?i In 2.iis,3s l 2.n8,8i l ):Vq4,is l 2.3ii,se i.ãÉo,s4 2.452,27l 2.525,84I''«601,ó; l 2.679,êj l ã.'jãÕ:ÕI
 
-/
-
-Praça do Centro Cívico s/n'- Centro - CEP: 69.301-380 Boa Vista-RR B rasil Fine Fax: (95) 2121-7926 / 2121-7930 Lebb - 21/11/2011 11:43:10 DATL/Casa Civil
+/ Palácio Senador HélioCampos Praça do Centro Cívico s/n'- Centro - CEP: 69.301-380 Boa Vista-RR B rasil Fine Fax: (95) 2121-7926 / 2121-7930 Lebb - 21/11/2011 11:43:10 DATL/Casa Civil
 
 Amazõnía: Patrimóniodos Brasileiros
 
@@ -1495,7 +1469,7 @@ DAS VENCIMENTO 7 Subsídio Lei n' 642, de 04.04.2008 6 Subsídio Lei n' 642. de 
 
 ANEXO Vll REMUNERAÇÃO DAS FUNÇÕES GRATHICADAS FGS
 
-Praça do Centro Cívico s/n'- Centro - CEP: 69.301-380 . Boa Vista-RR - Brasa Fine ' Fax: (95) 2121-7926 / 2121-7930 Lebb - 21/1 1/201 1 1 1:43:10 DATL/Casa Civil
+Palácio Senador HélioCampos Praça do Centro Cívico s/n'- Centro - CEP: 69.301-380 . Boa Vista-RR - Brasa Fine ' Fax: (95) 2121-7926 / 2121-7930 Lebb - 21/1 1/201 1 1 1:43:10 DATL/Casa Civil
 
 :Amazõnia: Patdmõnio dos Brasileiros
 
@@ -1531,9 +1505,7 @@ Amazõnia: Patrimóniodos Brasileiros
 
 CARGO - ANALISTA TÉCNICO - ECONOMISTA PADRÃOE REFERÊNCIAINICIAIS: l-A NÍVEL DE ESCOLARIDADE: Superior Completo, com certificado reconhecidopeloMEC O: Curso superior completo em Economia ou Ciências Económicas e registro profissional no órgão de classe DESCRICÃO DAS ATRIBUICÕES: planear, pesquisar e analisar as previsões de natureza económica, financcim e administrativa, fonnulando soluções e dirctrizes para os problemas económicos, executando tarefas relativas a orçamentos financeiros da instituição, conciliando programas e promovendo eficiente utilização de recursos e contenção de custos planelar, analisar e estudar as previsões de natureza económica, fínanceim e administrativa, aplicando os phncípios e teoria da economia no tmtamentode asstmtos referentes à produção, incmmcnto e distribuição de bens; realizouestudos e pesquisas destinados a identificar as causas determinantesda produção e a forma de promover uma distribuição satisfatória dos seus resultados pela coletividade, dc acordo com a contribuição de cada um e pesquisar, analisar e interpretar dados económicos e estatísticos, procurando, através do uso de modelos matemáticos, uma representaçãodo comportamento dos fenómenos económicos da realidade elaborar estudos destinados ao planeamento global, regional e setorial de atividadcs a serem desempenlladaspelo sistema econonuco: analisar dados coletados relativos à política económica, Êinanceina,orçamentária, comercial, cambial. de crédito e outras. para formular estratégias dc ação adequadas a cada caso traçar planos económicos, baseando-se nos estudos e análises efetuados e em informes coletados sobre os aspectos conjuntumis da economia examinar o fluxo de caixa duninte o exercício considerado, verificando documentos pertinentes, para certiÊlcar-seda correção dos balanços dirigir as atividadesrotineirase especiaisde sua área, dividindo, ordenandoe orientandoas tarefas, para assegura a observância dos prazos e a qualidade dos serviços realizar estudos e análises financeiros a respeito de investimentos de capital, rentabilidadee projetos, instalações e obtenção de recursos ânanceiros necessários à consecução dos projetos prowdenciar o levantamentode dados e informações indispensáveisàs justificativas económicas de novos proüetosou â modificação dos existentes analisar os dados económicos e estatísticos coletados por diversas fontes e diferentes níveis, interpretando seu signiâcado e os fenõinenos retmtados, pam decidir sobre sua utilização na solução de problemas ou políticas a serem adotadas; elaborar proletos de financiamento pam captação de recursos, acompanhando suas negociações; executar outras tarefas correlatas
 
-CARGO - ANALISTA TÉCNICO - ENGENHEIRO DE TRÁFEGO PADRÃO E KErEKENCiA INICIAIS: l-A NÍVEL DE ESCOLARIDADE: Superior Completo, com certificado reconhecido pelo MEC eB;E=;BEQ111$110 ESPECIFICO: Curso superior completo em Engenharia, com habilitação em Tráfego, e registro profissional no órgão de classe DESCRIÇÃO DAS ATRIBUICÕES: dirigir, orientar e fiscalizar a execução de prqetos de edificações, instalações e fundações de engenharia, bem comia. implantar projetos de organização e controle de cuculação, por vias públicas de trânsito, emiti paremres c orientação sobre questõesda sua promissão plançlm, elaborar, coordenar, fiscalizar, dirigir e executar pmüetosde engenhana civil, preparação de planos, métodos de üabaUlo e demais dados requeridos, para possibilitar e orientar a construção, manutenção e reparo de (ú)ras e assegurar os padrões técnicos exigidos planear e elaborar prqetos de engenllaria civil, estudando traçados c espwilicações, preparando plantas, orçamentos técnicas de execução e outros dados, pam possibilitar e orientar o traçado, a constrição, conservação e remodelação de obras, dentro dos padrões técnicos; proceder a uma avaliação geral das condições requeridas para a obra. estudando o prQjeto e examinando as características do terreno disponível, pam determinar o local mais apropriado pam a construção; preparar o programa de tmbaUto, elaborando plantas, crogzífs, cronogramas e outJ éubsl fos que se ülzcrem necessários: para possibilitar a orientação e fiscalização do desenvolvimento das(ú)ras /
-
-Praça do Centro Cívico s/n'- Centro - CEP: 69.301..380 Boa Vista-RR - Brasil Fone Fax: (95) 2121-7926 / 2121-7930 Lebb- 21/11/2011 11:43:10 DATUCasa Civil
+CARGO - ANALISTA TÉCNICO - ENGENHEIRO DE TRÁFEGO PADRÃO E KErEKENCiA INICIAIS: l-A NÍVEL DE ESCOLARIDADE: Superior Completo, com certificado reconhecido pelo MEC eB;E=;BEQ111$110 ESPECIFICO: Curso superior completo em Engenharia, com habilitação em Tráfego, e registro profissional no órgão de classe DESCRIÇÃO DAS ATRIBUICÕES: dirigir, orientar e fiscalizar a execução de prqetos de edificações, instalações e fundações de engenharia, bem comia. implantar projetos de organização e controle de cuculação, por vias públicas de trânsito, emiti paremres c orientação sobre questõesda sua promissão plançlm, elaborar, coordenar, fiscalizar, dirigir e executar pmüetosde engenhana civil, preparação de planos, métodos de üabaUlo e demais dados requeridos, para possibilitar e orientar a construção, manutenção e reparo de (ú)ras e assegurar os padrões técnicos exigidos planear e elaborar prqetos de engenllaria civil, estudando traçados c espwilicações, preparando plantas, orçamentos técnicas de execução e outros dados, pam possibilitar e orientar o traçado, a constrição, conservação e remodelação de obras, dentro dos padrões técnicos; proceder a uma avaliação geral das condições requeridas para a obra. estudando o prQjeto e examinando as características do terreno disponível, pam determinar o local mais apropriado pam a construção; preparar o programa de tmbaUto, elaborando plantas, crogzífs, cronogramas e outJ éubsl fos que se ülzcrem necessários: para possibilitar a orientação e fiscalização do desenvolvimento das(ú)ras / Palácio Senador HélioCampos Praça do Centro Cívico s/n'- Centro - CEP: 69.301..380 Boa Vista-RR - Brasil Fone Fax: (95) 2121-7926 / 2121-7930 Lebb- 21/11/2011 11:43:10 DATUCasa Civil
 
 Amazõnia: Patrimóniodos Brasileiros
 
@@ -1541,7 +1513,7 @@ Amazõnia: Patrimóniodos Brasileiros
 
 CARGO - ANALISTA TÉCNICO - ESTATÍSTICO EÂD!!ÃOE RXI'EitÊNCiAWiCimS: i-Â dor Completo, com certificado reconhecido pelo MEC : Curso superior completo em Estatística ou Matemática e registro profissional no órgão ÇIZISsc PESÇBIÇÃO DAS ATRBUICÕES e realizar pesquisas, levantamentose estudos estatísticos, planQjandoe orientando a roleta e tratamento dos dados. analisando e interpretandoos dados obtidos, para determinar correlações, quadros comparativos, tabelas e padrões constantes do comportamento de detemünados âenõmcnos planear, efetuar e/ou dirigir pesquisas, levantamento e outros estudos estatísticos, utilizando instrumentos e roleta ou orientando pesquisadores, pam obter os dados estatísticos pretendidos avalia os dados coletados, procedendo à crítica dos formulários e de outros instrumentos de coleta, paria constatar se são completos e exatos organizar e orientar o tratamentodos dados, cálculos de medidas, índices, distribuição, coeíiciência de correlação e outros elementos,orientando as tafetás de codificação e concentraçãoem quadros, gráficos e outras formas adequadas,para permitir sua análise e interpretação analisar c interpretaros dados, conclacionando os valores segundo a natureza, sequência ou grandeza, para estabelecer padrões mais ou menos constantes no comportamento de determinados fenómenos aprece:tar os resultados de suas pesquisas, servindo-se de quadros, gláíicos, diagramas, nlatórios e outms formas, paria possibilitar a utilização dos mesmos por usuários interessados elaborar instruções técnicas quanto ao uso de métodos estatísticos e a realização dos inquéritos e pesquisas especiais redigindo infonnações sobre metodologia, planeamento, execução e resultados, pariaorientar a execução de trabalhos e investigações estatísticas. redigir questionáriose insüuções de trabalho, consultandomanuais estatísticose bibliografias aHtns,quando necessário: para assegurar a obtenção carreta das informações desdadas participar da elabomção de piqetos de sistemas de processamentode dados e tratamento de informações, indicando a forma de emprego de vários métodos estatísticos, orientando quanto à roleta, análise q)$1tamento dos dados, para assegura l carreta aplicação e eãlcácia dos métodos empregados redigir e rewsar infomies estatísticos, introduzindo as coneções necessárias, pai:l to!!tá-los claros e inteligíveis aos executar outras tarefas correlatas.
 
-Praça do Centro Cívico s/Ro-Centro - CEP: 69.301-.380 Boa Vista-RR Brasil Fone ' Fax: (95) 2121-7926 / 2121-7930 Lebb - 21/11/2011 11:43:10 DATL/Casa Civil
+Palácio Senador HélioCampos Praça do Centro Cívico s/Ro-Centro - CEP: 69.301-.380 Boa Vista-RR Brasil Fone ' Fax: (95) 2121-7926 / 2121-7930 Lebb - 21/11/2011 11:43:10 DATL/Casa Civil
 
 Amazânia: Patrimóniodos Brasileiros
 
@@ -1555,15 +1527,13 @@ CARGO - JLNALBTA TÉCNICO - PSICÓLO(;0 !ADRÃÓ E REFERÊNCIA mlCKIS: l À dor 
 
 CARGO - ANALISTA TÉCNICO - PEDAGOGO BABlüõic RjnzRÊNciA iniCiAiS:"i.Á PRE-REQUISITO ESPECIFICO: Curso cõrs: planear, organizar e executar atividades relacionadas com campanhas pam educação prestar assessoria e consultoria técnica em assuntos de natureza sócio-educacional na
 
-Praça do Centro Cívico s/no- Centro - CEP: 69.301-380 Boa Vista-RR B rasil Fone ' Fax: (95) 2121-7926 / 2121-7930 Lebb - 21/1 1/201 1 1 1 :43:10 DATUCasa Civi
+Palácio Senador HélioCampos Praça do Centro Cívico s/no- Centro - CEP: 69.301-380 Boa Vista-RR B rasil Fone ' Fax: (95) 2121-7926 / 2121-7930 Lebb - 21/1 1/201 1 1 1 :43:10 DATUCasa Civi
 
 Amazõnia: Patrimóniodos Brasileiros
 
 elaborar metodologia e técnicas específicas de procedimentos educacionais de interesse do Orgão e emitir laudos e pareceres sobre assuntos de sua área de competência planear, coordenar, orientar, supervisionar, controlar, executar e avaliar qualquer atividade que implique na aplicação dos conhecimentos da área pedagógica prestar assessoria e consultoria técnica em assuntos de natureza socioeducaçional elabora estudos e pareceres técnicos, para orientar a tomada de decisões, em processos de planejamento ou organização e participar, denü'o de sua especialidade, de equipes multipronlssionais, na elaboração, análise e implantação de programas e proüctos elaborar metodologias e técnicas específicas de procedimentos educacionais, para melhoria da qualidade dos trabalhos elaborar e/ou participar de pmUetosde pesquisa visando à implantação c ampliação de serüços especializados na arca pedagógica e fomecer dados estatísticos e apresentar relatórios de suas atividadesl executar outms atividades compatíveis com a função.
 
-CARGO - TÉCNICO EM ATIVIDADE ADMmlSTRATIVA - TÉCNICO ADMINISTRATIVO PADRÃOE REFERÊNCIA INICIAIS: l-A NÍVEL DE ESCOLARIDADE: Médio Completo. OESCKiCÃO DAS ATRIBUICÕES: colaborar na elaboração de planos, programas e proUetos, objetivando o desenvolvimento do DETRAN . colabora em ações que objetivem atingir os níveis de excelência de atendimentoa que se propõe a autarquia, visando à satisfação do usuário com os serviços prestados; colaborar em ações que tenham por ânalidade a ampliação da responsabilidade social da autarquia; participar das ações de modernização administmtiva, objetivando o desenvolvimento institucional do DETRAN: e participar das atividades que visem à va]orizaçâo profissional dos servidores do DETltAN: participar, de acordo com as normas estabelecidas, das atividades de avaliação de desempenho dos servidores: manter atualizados e organizados, de acordo com a orientação recebida, arquivos e bancos de dadosl executar ou supervisionar as atívidades refenntes ao registio, disüibuição, remessa c arquivamento do expediente ldininistrativo, de acordo com as nomlas estabelecidas colaborar nas atividades administmtivas de apoio e controle referentesà sua área de atuação; redigir correspondência oficial, atas de reuniões e outros documentos oficiais, submetendo-osà apreciação superior; operar microcomputador, digitando documentos, utilizando programas básicos e aplicativos manter registro das atividades desenvolvidas, colabomndo na prepamção e elaboração de relatórios parciais e anuais participar de estudos pam a mcionalização de rotinas técnicas ou administrativas, bem como, para a elaboração de manuais de serviço e de normas de procedimentos realizar, quando solicitado, estudos, pesquisas e levantamentode dados, apresentando-osem forma de mapas demonstrativos, gráficos e textos atender usuários dos serviços do DETRAN e seus servidores, prestando informações, anotando recados c indicando locais de atendimento zelar pela manutenção e conservação do material, dos equipamentos e do espaço físico onde exerce suas atividadcs: realizar outras atribuições de nível dc complexidade compatíveis com sua qualiõcação supervisionar os trabalhos administmüvos desenvolvidos por equipamentos orientar e proceder à tranitação de processos, orçamentos, contratos e demais assuntos administrativos. consultando documentos eln arquivos e ülchários, levantando dados, efetuando cálculos e prestando informações, quando necessário elaborar, redigir, revisor, encainidlar e digita canas, ofícios, circulares, tabelas, gíánicos, instruções, normas, memorandos e outros elaborar, analisar e atualizar quadros demonstrativos, tabelas, giáÊcos, efetuando cálculos, conversão de medidas. ajustamento, porcentagens e outros pam efeitos comparativos; participar de estudos e prqetos a serem elaborados e desenvolvidos por técnicos na área adipil)i$tmtival elaborar relatórios de atividades, com base em informações de arquivos, Hlcháhos c outros; )'r / aplicar sob supervisão e orientação, leis, regulamentos e as referentes a administmção gejl;à/(;,l!ei):cjljca, em assuntos de pequena complexidade; ' Z,'""7./
-
-Praça do Centro Cívico s/na. Centro - CEP: 69.301-380 . Boa Vista-RR Brasi l Fone ' Fax: (95) 2121-7926 / 2121-7930 Lebb- 21/11/2011 11:43:10 DATL/Casa Civil
+CARGO - TÉCNICO EM ATIVIDADE ADMmlSTRATIVA - TÉCNICO ADMINISTRATIVO PADRÃOE REFERÊNCIA INICIAIS: l-A NÍVEL DE ESCOLARIDADE: Médio Completo. OESCKiCÃO DAS ATRIBUICÕES: colaborar na elaboração de planos, programas e proUetos, objetivando o desenvolvimento do DETRAN . colabora em ações que objetivem atingir os níveis de excelência de atendimentoa que se propõe a autarquia, visando à satisfação do usuário com os serviços prestados; colaborar em ações que tenham por ânalidade a ampliação da responsabilidade social da autarquia; participar das ações de modernização administmtiva, objetivando o desenvolvimento institucional do DETRAN: e participar das atividades que visem à va]orizaçâo profissional dos servidores do DETltAN: participar, de acordo com as normas estabelecidas, das atividades de avaliação de desempenho dos servidores: manter atualizados e organizados, de acordo com a orientação recebida, arquivos e bancos de dadosl executar ou supervisionar as atívidades refenntes ao registio, disüibuição, remessa c arquivamento do expediente ldininistrativo, de acordo com as nomlas estabelecidas colaborar nas atividades administmtivas de apoio e controle referentesà sua área de atuação; redigir correspondência oficial, atas de reuniões e outros documentos oficiais, submetendo-osà apreciação superior; operar microcomputador, digitando documentos, utilizando programas básicos e aplicativos manter registro das atividades desenvolvidas, colabomndo na prepamção e elaboração de relatórios parciais e anuais participar de estudos pam a mcionalização de rotinas técnicas ou administrativas, bem como, para a elaboração de manuais de serviço e de normas de procedimentos realizar, quando solicitado, estudos, pesquisas e levantamentode dados, apresentando-osem forma de mapas demonstrativos, gráficos e textos atender usuários dos serviços do DETRAN e seus servidores, prestando informações, anotando recados c indicando locais de atendimento zelar pela manutenção e conservação do material, dos equipamentos e do espaço físico onde exerce suas atividadcs: realizar outras atribuições de nível dc complexidade compatíveis com sua qualiõcação supervisionar os trabalhos administmüvos desenvolvidos por equipamentos orientar e proceder à tranitação de processos, orçamentos, contratos e demais assuntos administrativos. consultando documentos eln arquivos e ülchários, levantando dados, efetuando cálculos e prestando informações, quando necessário elaborar, redigir, revisor, encainidlar e digita canas, ofícios, circulares, tabelas, gíánicos, instruções, normas, memorandos e outros elaborar, analisar e atualizar quadros demonstrativos, tabelas, giáÊcos, efetuando cálculos, conversão de medidas. ajustamento, porcentagens e outros pam efeitos comparativos; participar de estudos e prqetos a serem elaborados e desenvolvidos por técnicos na área adipil)i$tmtival elaborar relatórios de atividades, com base em informações de arquivos, Hlcháhos c outros; )'r / aplicar sob supervisão e orientação, leis, regulamentos e as referentes a administmção gejl;à/(;,l!ei):cjljca, em assuntos de pequena complexidade; ' Z,'""7./ Palácio Senador HélioCampos Praça do Centro Cívico s/na. Centro - CEP: 69.301-380 . Boa Vista-RR Brasi l Fone ' Fax: (95) 2121-7926 / 2121-7930 Lebb- 21/11/2011 11:43:10 DATL/Casa Civil
 
 Amazõnia: Património dos Brasileiros
 
@@ -1573,9 +1543,7 @@ CARGO- TÉCNICO !M ATIVIDADE ADMINISTRATIVA- PROGRAMADOR DE COWUTADOR P:AD:R:AOE
 
 SARGO - TÉCNICO EM ATIVIDADE ADMINISTRATIVA- TÉCNICO EM REDE DE COWUTADOR e:A11:R:AO E REFEjtENCIA INICIAilS: l-A : Médio Completo
 
-PRE.REQU IS TO :SPECljilCO; Curso Técnico ou Profissionalizante em GeKnciamento de Rede de Computador realizar ativídades que envolvam criação, execução e avaliação de prometodc redes dc rompi odores: realizar atividades que exijam conhecimentos específicos e aproflmdados de informática e je ]nepma natureza e grau de complexidade que venham a ser determinadas pela autoridade superior; instalar e montar as redes lógicas, dentro do órgão realizar monitorainento de rede entre as máquinas realizar tarefas técnicas referentes ao funcionamento de equipamentosl auxiliar o acesso à intemet e inti7inet desempenhar outras atividades correlatas.
-
-Praça do Centro Cívico s/Ro- Centro - CEP: 69.301-.380 - Boa Vista-RR -- Brasil Fine ' Fax: (95) 2121-7926 / 2121-7930 Lebb - 21/11/2011 11:43:10 DATUCasa Civil
+PRE.REQU IS TO :SPECljilCO; Curso Técnico ou Profissionalizante em GeKnciamento de Rede de Computador realizar ativídades que envolvam criação, execução e avaliação de prometodc redes dc rompi odores: realizar atividades que exijam conhecimentos específicos e aproflmdados de informática e je ]nepma natureza e grau de complexidade que venham a ser determinadas pela autoridade superior; instalar e montar as redes lógicas, dentro do órgão realizar monitorainento de rede entre as máquinas realizar tarefas técnicas referentes ao funcionamento de equipamentosl auxiliar o acesso à intemet e inti7inet desempenhar outras atividades correlatas. Palácio Senador HélioCampos Praça do Centro Cívico s/Ro- Centro - CEP: 69.301-.380 - Boa Vista-RR -- Brasil Fine ' Fax: (95) 2121-7926 / 2121-7930 Lebb - 21/11/2011 11:43:10 DATUCasa Civil
 
 Amazõnia: Patrimóniodos Brasileiros
 
@@ -1583,7 +1551,7 @@ CARGO- tÉcmlco qw ATll/.IDADEADMINISTRATIVA- TÉCNIco EM CONTABILIDADE PADRÃO 
 
 CARGO- TÉCNICO EM ATIVIDADE DE TRÂNSITO -AGENTE DE FISCALIZAÇÃO DE TRÂNSITO !j4:DKÃO E REFERÊNCIA INICIAIS: l-A NÍVEL DE ESCOLAR.IDADE: Médio Completo. PRE-REQUISITO ESPECH'lCO: Aprovação no Curso de Formação de Agente de Fiscalização de Trânsito e Carteira Nacional de Habilitação, no mínimo categoria "AB DESCRICÃO DAS ATRIBUICOES: executar a fiscalização de trânsito, quando e confonne convênio firmado, como agente do órgão ou entidade executiva de trânsito ou rodoviária(União, Estado ou Municípios), concomitantementecom os demais agentescredenciados executar a fiscalização de trânsito nas vias urbanas, laxnandoautos de infmção relativos às competênciasdos órgãos ou entidades executivos de trânsito dos Estados e do Distrito Federal, e outros casos previstos na legislação de trânsito lpliçando as medidas adminisüativas cabíveis, no exercício mgular do poder de polícia de üânsito e fiscalizar veículos utilizados na aprendizagem e nos exames de prática de dueção cfetuar a fiscalização dos esUbelwimentos que vendam. comprem. desmentem e/ou recuperem veículosl reter, remover ou apreender veículos, na forma da legislação inteúerir sobre o uso regular da via, com medidasde segurança, tais como: controlar, desviar, limitar ou interrompero fluxo de veículos sempre quc, em função de acidente automobilístico, se dizer necessário, ou quando o interesse público assimo detenninar realizar a segurança de trânsito de autoridades, além dc sua escolta, quando solicitador e controlar o trânsito em eventos públicos que alterem o fluxo de trânsito de veículos e pedestres; realizar diligências a(hninistmüvas e judiciais fiscalizar e inspecionar as instalaçõesfísicas, a documentaçãoe os equipamentosutilizados na fabricação das placas e tarletas fiscalizar o desenvolvimento das atividades dos instrutores nâo vinculados: fiscalizar as aulas práticas e teóricas referentes à obtenção da carteim nacional de habilitação, além de outros cursos e/ou aulas previstos na ]egis]ação pertinente; tratar com respeito e urbanidade os usuários das vias públicas, procedendo a abordagem com os cuidados e técnica devidos: e cooperar e manter o espírito de salidaiiedade com os companheiros de trabalho proceder, pública e particularmente, de forma que digmHlquea filnção pública . luar ao conhecimento da autoridade superior procedimentos ou ordem que julgar irregulares na execução das atribuições o cargo participar de campanhas educativas de trânsitos 8 elaborar relatório, quando solicitado pelo seu chefe imediato, sobre dados de opemções e fiscahzad&a9de trânsito: apresentar-se ao serviço trajando uniforme especíÊlco: e executar prontamente as ordens legais emanadas pelo scu chefe imediato;
 
-Praça do Centro Cívico s/Ro-Centro - CEP: 69.301-380. Boa Vista-RR Brasi Fone Fax: (95) 2121-7926 / 2121-7930 Lebb - 21/11/2011 11:43:10 DATL/Casa Civil
+Palácio Senador HélioCampos Praça do Centro Cívico s/Ro-Centro - CEP: 69.301-380. Boa Vista-RR Brasi Fone Fax: (95) 2121-7926 / 2121-7930 Lebb - 21/11/2011 11:43:10 DATL/Casa Civil
 
 Amazõnia: Patrimóniodos Brasileiros
 
@@ -1593,7 +1561,7 @@ CARGO- TÉCNICO EM ATIVIDADE DI TRÂNSITO- VISTORIADOR DE VEÍCULOS PADRÃO E RE
 
 registmr a enüega de material em limos próprios, fazendo conta do registro, a natureza e a quantidade do material enuegue, bem como, a data c a assinatura dos responsáveis efetuar levantamentos periódicos pam atualização das Hlchasde controle do material em estoque, no almoxarifado: . classinlcar, organizar e prepamr expedientes, protocolando, distribuindo, fazendo anotações e contmle: e manter arquivos atualizados, dispondo documentos diversos em pastas próprias ' protocolar documentos, mediante registro em livros próprios, e encaminha.los aos setores competentes recepcionar pessoas em antessalas de gabinete, üomecendo-lhesinfomlações, orientando-as e\cítcaminlimdo-as aos setores competentes e/ou as pessoas indicadas: executar e receber ligações telefónicas, Kgist:rondo os telefonemas atendidos e anotando recad( q ndo for o caso:
 
-Praça do Centro Cívico s/Ro-Centro - CEP: 69.301-.380 Boa Vista-RR Brasil Fone Fax: (95) 2121-7926 / 2121-7930 Lebb - 21/1 1/201 1 1 1 :43:10 DATL/Casa Civil
+Palácio Senador HélioCampos Praça do Centro Cívico s/Ro-Centro - CEP: 69.301-.380 Boa Vista-RR Brasil Fone Fax: (95) 2121-7926 / 2121-7930 Lebb - 21/1 1/201 1 1 1 :43:10 DATL/Casa Civil
 
 Amazõnia: Patrimóniodos Brasileiros
 
@@ -1601,7 +1569,7 @@ coletar dados diversos, consultando documentos, arquivos e fichários. efctuando
 
 CARGO - MOTORISTA OPERACIONAL PADRÃO E REFERÊNCIA INICIAIS: l-A NJy:Elí.:DE:ESCOLARIDADE: Médio Completo PRE.REQUISITO ESPECÍFICO: Carteira Nacional dc Habilitação, no mínimo categoria "AE' DESCRI(AO DAS ATKiBUICÕKS: ' dirigir veículos leves e pesados(automóveis, õnibus, caminhões, carretas e outros correlatos), em serviços urbanos, viagens interestaduaise/ou intennunicipais, transportando pessoas e/ou materiais examinar, diariamente, as condições dc funcionamento do veículo, abastecendo-o regularmente e providenciando a sua manutenção, vistoriando pneumáticos, direção, freios, nível de água e óleo, bateria, radiador, combustível. sistema elétrico c outros itens de manutenção, pam certificar-se de suas condições de funcionamento recolher passageiros em lugres e horas predeterminados, conduzindo-os pelos itinerários estabelecidos. confonnc instruções específicas rea[lzar vagens para outras ]oca]idades, segundo ordens superiores e atendendo às necessidades dos serviços, de acordo com o cronograma estabelecido recolher o veículo à gamgem, quando concluído o serviço, comunicando, por escrito, qualquer defeito, observando e solicitando os reparos necessários, pariaassegura seu bom estado responsabilizar-se pela segurança de passageiros, mediante observância do limite de velocidade e cuidados ao abra e fecha as portas, nas p:fiadas do veículo zelar pela guarda, conservação e limpeza de veículo, para que seja mantido em condições regulares de funcionamento executar ou auxiliar a execuçãode tarefas relacionadas com as aüvidades meio e fím do órgão de lotação, bem como conduzir veículos automotoresoperacionais(viatura, guincho e micro-õnibus) e veículos apreendidosnas operações,'de trânsito de acordo com a legislação, as nonnas técnicas e os Kgulamentos do serviço participar de operação de trânsito, conforme disposto na legislação vigente; » operar equipamentos especiais de remoção, tais como munck, plataformas esoeçÓâíse outros: executar outras atividades cornlatas.
 
-Praça do Centro Cívico s/no- Centro - CEP: 69.301-380 Boa Vista-RR Brasa Fone ' Fax: (95) 2121-7926 / 2121-7930 Lebb - 21/11/2011 11:43:10 DATL/Casa Civil
+Palácio Senador HélioCampos Praça do Centro Cívico s/no- Centro - CEP: 69.301-380 Boa Vista-RR Brasa Fone ' Fax: (95) 2121-7926 / 2121-7930 Lebb - 21/11/2011 11:43:10 DATL/Casa Civil
 
 Amazõnia: Patrimóniodos Brasileiros
 
@@ -1613,7 +1581,7 @@ CARGO - CONSULTOR XRIDICO or Completo em Dinito, com certificado reconhecido pel
 
 celebrado em nome do DETRAN/RR: de contmtos, convênios, termos ou qualque$@ ato ou negócio jurídico a ser exercer outras funções compatíveis com a natureza e finalidade institucional, bem come is #)!?fbssamente delegadas.
 
-Praça do Centro Cívico s/Ro- Centro - CEP: 69.301-380 . Boa Vista-RR -- Brasil Fone Fax: (95) 2121-7926 / 2121-7930 Lebb- 21/11/201 11:43:10 DATUCasa Civi
+Palácio Senador HélioCampos Praça do Centro Cívico s/Ro- Centro - CEP: 69.301-380 . Boa Vista-RR -- Brasil Fone Fax: (95) 2121-7926 / 2121-7930 Lebb- 21/11/201 11:43:10 DATUCasa Civi
 
 Amazõnia: Património dos Brasileiros
 
@@ -1625,7 +1593,7 @@ de pcoorrocesso Administrativo Disciplinar e de Cotniçãq prazos e trabalhos ex
 
 materiais,veículdes de urnase equipamentosdo])ETRAN: de licitação, contnataçã?,de obras e serviços, aquisição de processar e julgar a habilitação preliminar, a inscrição em registro cadastíal, to o» cancelaincnto, c as propostas, conforme disposto na legislação . elaborar minutas dc editais c contratos: estipular o preço dos editais de licitação e seus Anexos;
 
-Praça do Centro Cívico s/Ro-Centro - CEP: 69.301-380 . Boa Vista-RR Brasil Fine ' Fax: (95) 2121-7926 / 2121-7930 Lebb - 21/1 1/201 1 1 1:43:10 DATL/Casa Civil
+Palácio Senador HélioCampos Praça do Centro Cívico s/Ro-Centro - CEP: 69.301-380 . Boa Vista-RR Brasil Fine ' Fax: (95) 2121-7926 / 2121-7930 Lebb - 21/1 1/201 1 1 1:43:10 DATL/Casa Civil
 
 Amazõnia: Património dos Brasileiros
 
@@ -1635,7 +1603,7 @@ CARGO - OUVIDOR GERAL ADE: Médio Completo. OESCKiCÃo DAS ATRIBUICOES: atuar na
 
 CARGO- ClIEFE DE GABINETE NlyE!:c:11B ESCOLARIDADE: Médio Completo. DESCRICÃO DAS ATRIBUICÕES: apoiar e assistir a Direção no desenvolvimento de suas competênciasl analisar expedientes e preparar encaminhamentos receber,disüibuir e consolar todo o expedientec correspondênciadestinadaà Direção manter a agenda atualizada dos compromissos atender às pessoas que procuram a Direçãol e tmnsmiür ordens emitidas pela Dneçãol enviar para os setores interessadostoda informação pertinente; /&7 executar outras atividades que Ihe forem incumbidas, no interesse da Autarquia, peia'iãi
 
-Praça do Centro Cívico s/Ro-Centro - CEP: 69.301-380. Boa Vista-RR Brasil Fine Fax: (95) 2121-7926/ 2121-7930 Lebb - 21/1 1/201 1 1 1 :43:10 DATUCasa Civil
+Palácio Senador HélioCampos Praça do Centro Cívico s/Ro-Centro - CEP: 69.301-380. Boa Vista-RR Brasil Fine Fax: (95) 2121-7926/ 2121-7930 Lebb - 21/1 1/201 1 1 1 :43:10 DATUCasa Civil
 
 Amazõnia: Património dos Brasileiros
 
@@ -1661,7 +1629,7 @@ disporETRAN;o material normativo intemo e, sempre que possível, âequentar os c
 
 medire atestara entregae a qualidade dosprodutos,obus e serviços,em conÊormldade comas especiÊcações do respectivo instrumento conuatual informar, mensalmente,por relatório, ao superior imediato o gmu de execução físico-financeira. informando também. de imediato, qualquer paralisação solicitar encerramento do Contrato e elaborar prestação de contas, quando aplicável acompanhar, fiscalizando e orientando o cumprimento dos contmtos e convênios, controlando os seus prazos de vigência e execução, requerendo fomtalmente ao actor competente, as prorrogações e aditivos necessários, devidamente justiÊlcados notificar, âomlalmente, a contratada ou o convenente, nos casos de descumprimentosdq. cláusulas conhatuais, para ]presentarjustiülcativa, sob pena de aplicação das penalidades legais; ' v;7 ' " '' diligenciar e zelar pela fiel execução do objeto contratado, com estas a salvaguardar os iáWrel$8esdo DETRAN. bem como, observar o estrito cumprimento da legislação que regulamenta a matéria executar outras aüvidades correlatas
 
-Praça do Centro Cívico s/n'- Centro - CEP: 69.301-380 . Boa Vista-RR Brasil Fone Fax: (95) 2121-7926 / 2121-7930 Lebb- 21/11/2011 11:43:10 DATL/Casa Civil
+Palácio Senador HélioCampos Praça do Centro Cívico s/n'- Centro - CEP: 69.301-380 . Boa Vista-RR Brasil Fone Fax: (95) 2121-7926 / 2121-7930 Lebb- 21/11/2011 11:43:10 DATL/Casa Civil
 
 Amazõnia: Património dos Brasileiros
 
@@ -1671,7 +1639,7 @@ CARGO- ClIEFE DE CIRETRAN NÍVEL DE ESCOLARIDADE: Médio Completo. DESCRIÇÃO D
 
 CARGO - CHEFE DAASSESSORIA DE COMUNICAÇÃO NÍVEL DE ESCOLARIDADE: Superior Completo em Comunicação Social, com certificado Kconhecido pelo MEC. ]lESCKiCÃO DAS ATRIBUICÕES: planear, promover, coordenar e executar as atividades de comunicação social, no âmbito do DETRAN, observada a política pertinenteadorada pelo Govemo do Estado acompanharo noticiário das principais publicações da imprensa e identi.ficar, selecionar e difundir as matérias de interesse do DETRAN apurar e selecionar matérias e noticiosos gerados no âmbito do DETRAN, com vistas a sua redação, edição e difusão definir e encaminhar à Gerência de Tecnologia da Inüonnação dados da Autarquia que serão inseridos na rede mundial de computadores e identiÊlcare analisar as tendências da opinião pública sobre a atuação da Autarquias realizar contatos da Autarquia com os veículos de comunicaçãol manter arquivo de matériajomalística de interesse da Autarquia; manter cadastro atualizado de autoridades de órgãos do Governo Estadual, de outras entidades públicas ou privadas e de órgãos ligados à imprensa; realizar, acompanhar e controlar a divulgação de inüorlnaçõese temas relativos à Autarquia interagir com a diretoria para definir a publicidade a ser utilizada na programação da Autarquia receber sugestões, questionamentos, críticas, elogios, denúncias de usuários, e providenciar as medidas e respostasl elaborar, ouvindo os diversos setores da Autarquia, e promover a divulgação dos boletins intemos opinar nos processos de conüatação e/ou despesas referentes a publicaçõesl dirigir, coordenar e supervisionar o exercício das atividades específicas e genéricas das uni(Wktesque lhes são diretamente subordinadas / executar outras atividades que Ihe forem incumbidas no intcmsse da Autarquia.
 
-Praça do Centro Cívico s/Ro-Centro - CEP: 69.301-380- Boa Vista-RR -- Brasil Fone ' Fax:(95) 2121-7926/ 2121-7930 Lebb- 21/11/2011 11:43:10 DATL/Casa Civi
+Palácio Senador HélioCampos Praça do Centro Cívico s/Ro-Centro - CEP: 69.301-380- Boa Vista-RR -- Brasil Fone ' Fax:(95) 2121-7926/ 2121-7930 Lebb- 21/11/2011 11:43:10 DATL/Casa Civi
 
 Amazõnia: Património dos Brasileiros
 
@@ -1681,7 +1649,7 @@ comprovar a legalidade e avaliar os resultados, quanto à eülcácia e eÊlciên
 
 8 observar as normas de conduta estabelecidasno seu código de ética, conjunto de prindpios e preceitos mínimos que norteiam os serviços de conüoladoria examinar os aros de admissão de pessoal, a qualquer título, inclusive as nomeaçõespara cargo de provimento em comissão; examuiar as concessões de aposentadorias c pensões; avaliar a adequação e eficiência dos controles e dos meios utilizados pam a proteção dos ativos, comprovando, se necessário, a sua existência real avaliar os sistemas estabelecidos, nomias, procedimentos, estruturas organizacionais quanto a aspectos de eülciência efetividade, qualidade e segurança, pam assegurar a observância das políticas, metas, planos, leis e regulamentose sua efetiva utilização, inclusive, prevenindo ou revelando erros ou fraudes elaborar relatórios, estatísticase estudos referentes às atividades da Unidade desempenharousas atribuições típicas da Unidade, delegadas pela autoridade superior ou (blgíiiáíp em normas.
 
-Praça do Centro Cívico s/no-Centro - CEP: 69.301-380 Boa Vista-RR Brasil Fine ' Fax: (95) 2121-7926 / 2121-7930 Lebb - 21/11/2011 11:43:10 DATL/Casa Civil
+Palácio Senador HélioCampos Praça do Centro Cívico s/no-Centro - CEP: 69.301-380 Boa Vista-RR Brasil Fine ' Fax: (95) 2121-7926 / 2121-7930 Lebb - 21/11/2011 11:43:10 DATL/Casa Civil
 
 Amazõnia: Patrimóniodos Brasileiros
 

@@ -5,7 +5,7 @@ tipo: "Lei Ordinária"
 numero: "706"
 data: 1952-01-03
 ementa: "CONSIDERA DE UTILIDADE PÚBLICA A \"FLOTILHA DE SNIPES DA PARAÍBA\"."
-versao_texto: "original (arquivo anexado ao SAPL)"
+versao_texto: "original (arquivo anexado ao SAPL); o ato recortado do arquivo, que traz também outros atos"
 publicacao: "DIARIO OFICIAL"
 fonte: "https://sapl.al.pb.leg.br/norma/6850"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/1952/6850/6850_texto_integral.pdf"
@@ -15,32 +15,20 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-- 2 - cução da presente Lei, fica o Poder Executivo autorizado a abrir o crédito especial de 0$ 3 000 000,00 (três milhões de cruzeiros). contreir empréstimo até esta importância, ou, ainda, a utilizar o crédito concedido para fins semelhantes, pela Lei n° 636, de
+LEI Nº 706, de 3 de janeiro de 1952.
 
-de rovembro de 1951.
+Considera de utilidade pública a "Flotilha de Snipes da Paraíba".
 
-**Art. 5º** - A presente Lei não será executada senao apór o loteamento pelo Estado das terras de Pirdobal e Cama ratuba, do seu patrimônio, inclusive das ocupadas por terceiros que não sejam reconhecidamente pobres.
+O GOVERIADOR DO ESTATO DA PARAÍBA,
 
-**Art. 69** - Revogam-se as disposições em con-
+Faço saber que o Poder Legislativo decreta eu sanciono a seguinte Iei:
 
-Palácio do Govêrno do Estado da Paraíba, em João Pessos, 3 de janeiro de 1952; 64º da Proclamação da Repúbli- C8 •
+**Art. 1º** - É considerada de utilidade públi ca a sociedade "Flotilha de Snipes da Paraíba", com séde na ense ada de Tambaú, no município de João Pessoa.
 
-José Fernandes de Lima João Jurema (Publicado no "Diário Oficial" de 8.1.52)
+**Art. 2º** - Revogam-se as disposições em com trário. Palácio do Govêrno do Estado da Paraíba, em
 
-LEI Nº 706, de 3 de janeiro de 1952. Considera de utilidade pública a "Flotilha de Snipes da Paraíba".
+João Pessoa, 3 de janeiro de 1952; 64º da Proclamação da República.
 
-O GOVERNADOR DO ESTADO DA PARAIRA,
+JOSÉ AMÉRICO Osias Nacre Gomes
 
-- 3 - Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
-
-**Art. 18** - É considerada de utilidade públi ca a sociedade "Flotilha de Snipes da Paraíba", com séde ra ense ada de Tambaú, no municipio de Jogo Pessoa.
-
-Art. 2l - Revogam-se as disposições em con
-
-Palácio do Govêrro do Estado da Paraíba, em João Pessoa, 3 de janeiro de 1052; 642 da Proclamação da República.
-
-Osías Nacre Gomes (Publicado no "Diário Oficial" de 8.1.52).
-
-LEI Nº 707. de 3 de janeiro de 1952. Subvenciona o "Grupo Escolar Santo Antônio" e a "Escola Profissional Irineu Joffily", de Campina Grande. O GOVERMADOR DO ESTADO DA PARAIBA, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
-
-**Art. 12** - Fica concedida uma subvenção mensal de G$ 2 000,00 (dois mil cruzeiros) ao "Grupo Escolar Santo
+(Publicado no "Diário Oficial" de 8.1.52).

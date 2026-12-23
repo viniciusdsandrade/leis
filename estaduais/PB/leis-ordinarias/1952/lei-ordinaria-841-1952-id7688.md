@@ -5,7 +5,7 @@ tipo: "Lei Ordinária"
 numero: "841"
 data: 1952-11-29
 ementa: "CONCEDE PENSÃO."
-versao_texto: "original (arquivo anexado ao SAPL)"
+versao_texto: "original (arquivo anexado ao SAPL); o ato recortado do arquivo, que traz também outros atos"
 publicacao: "DIARIO OFICIAL"
 fonte: "https://sapl.al.pb.leg.br/norma/7688"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/1952/7688/7688_texto_integral.pdf"
@@ -15,30 +15,30 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-- 177 -
+LEI Nº 841, de 29 de novembro de 1952.
 
-2° SECRETÁRIO
+Concede pensão.
 
-LEI Nº 841, de 29 de novembro de 1952. Concede pensão.
+O Presidente da Assembléia faz saber que o Poder
 
-**Art. 1°** - Fica concedida a D. Adalcina Aurélia Guedes, viúva do ex-cabo da Polícia Militar Desidério Dias de Arru da, e às suas filhas menores Maria do Socorro Guedes de Arruda e Selma Guedes de Arruda, uma pensão mensal de C$ 500,00 (quinhentos cruzeiros).
+Legislativo do Estado decreta e promulga a seguinte lei:
 
-**Art. 2º** - Está o Poder Executivo autorizado a abrir o crédito necessário, no corrente exercício financeiro.
+**Art. 1º** - Fica concedida a D. Adalcina Aurélia
 
-**Art. 3º** - Esta Lei entrará em vigor a partir de sua publicaçao, revogadas as disposições em contrário.
+Guedes, viúva do ex-cabo da Polícia Militar Desidério Dias de Arruda, e às suas filhas menores Maria do Socorro Guedes de Arruda Selma Guedes de Arruda, uma pensão mensal de Cr$ 500,00 (quinhentos cruzeiros).
 
-- 178 - Tertuliano Correa da Costę Brito
+**Art. 2º** - Está o Poder Executivo autorizado abrir o crédito necessário, no corrente exercício financeiro.
 
-2° SECRETARIO
+**Art. 3º** - Esta lei entrará em vigor a partir de sua publicação, revogadas as disposições em contrário.
 
-.. 89
+Paço da Assembléia Legislativa do Estado da Para íba, 29 de novembro de 1952.
 
-LEI Nº 842, de 29 de novembro de 1952. Autoriza\_o Govêrno do Estado a conceder pensao.
+Ivan Bichara Sobreira PRESIDENTE
 
-**Art. 1º** - Em favor de Iara Azevêdo, filha do ex-sargento reformado da Polícia Militar do Estado, José Sabino de A- zevêdo, fica o Govêrho do Estado autorizado a conceder a pensão de Cr$ 400,00 (quatrocentos cruzeiros) mensais, que será entregue a D. Maria Senhorinha Azevédo, enquanto o pátrio poder.
+Tertuliano Correa da Costa Brito 1º SECRETÁRIO
 
-**Art. 2º** - O Governador do Estado abrirá, no corrente exercicio, o crédito necessario ao cumprimento desta Lei.
+Fernando Paulo Carrilho Milanê: 2º SECRETÁRIO
 
-**Art. 38** - Revogam-se as disposições em contrário.
+"Diário Oficial" de 5.12.52).
 
-1° SECRETARIO Fernando 2e Paulo Carrilho Milanes SECRETÁRIO
+(Publicado

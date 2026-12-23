@@ -21,7 +21,7 @@ INSTITUI O FUNDO ESTADUAL DE SAÜDE DA OUTRAS PROVIDÊNCIAS1.
 
 O GOVERNADOR DO ESTADO DE RORAIMA/ FAÇO SABER QUE A Assembléia Legislativa do Estado aprovou e eu sanciono a segjinte LEI:
 
-**Art. 1º** - Fica instituído o Fundo Estadual de Saúde - FUNDES/ composto de recursos destinados ao Setor de Saúde do! Estado de roraima/ visando a promoção de ações médicas/ sanitárias/ epidemiológi cas/ hospitalares e de apoio às ações de saúde/ bem como fiscalização às agressões ao meio ambiente/ em articulação com as esferas federal e municipal/ desenvolvidas ou coordenadas pela secretaria estadual de
+**Art. 1º** - Fica instituído o Fundo Estadual de Saúde - FUNDES/ composto de recursos destinados ao Setor de Saúde do! Estado de roraima/ visando a promoção de ações médicas/ sanitárias/ epidemiológi cas/ hospitalares e de apoio às ações de saúde/ bem como fiscalização às agressões ao meio ambiente/ em articulação com as esferas federal e municipal/ desenvolvidas ou coordenadas pela secretaria estadual de Saúde.
 
 **Art. 2º** - Constituem-se receitas do Fundo Estadual de Saúde - FUNDES as transferencias feitas pelo Governo Federal a conta do orçamento da seguridade social/ as dotações próprias do estado de Roraima consignadas no orçamento Estadual\* doações ou quaisquer outras formas de ingresso/ inclusive operações de crédito contratadas para ESTE FIM.
 
@@ -53,7 +53,7 @@ ART. 82 - A CONTABILIDADE DO FUNDO ESTADUAL DE SjAUDE EN VOLVERÁ os Sistemas Or
 
 Art. 92-0 Fundo Estadual de Saúde terá vigenci A ILIMITA A.
 
-**Art. 10** - Os efeitos desta Lei são contados a partir de 2 de janeiro de 1992/ para 0 fim de funcionamento do fundo jestadual
+**Art. 10** - Os efeitos desta Lei são contados a partir de 2 de janeiro de 1992/ para 0 fim de funcionamento do fundo jestadual Saúde.
 
 •X'
 

@@ -45,9 +45,15 @@ ANEXO ÚNICO
 
 EMENDA Nº 02
 
-Tovar Correia Lima
+AUTOR Dep. PARTIDO Tovar Correia Lima
+
+EMENDA Nº TIPO DE EMENDA DATA
 
 02 APROPRIAÇÃO/IMPOSITIVA
+
+DESTINAÇÃO ATUAL
+
+NOVA DESTINAÇÃO
 
 EMENDA Nº 04
 
@@ -381,7 +387,7 @@ DEP. CIDA RAMOS
 
 APROPRIAÇÃO/IMPOSITIVA
 
-Órgão: 27.000 Secretaria de Estado do Desenvolvimento Humano Unidade Orçamentária: 27. 902 Fundo Estadual de Assistência Social Programa/Ação: 5008 2847 Implementação e Estruturação dos Serviços de Proteção Especial – Alta Complexidade Localização: 0287 Estadual Funcional: 08 243 GND:03 Mod. 50 Fte:1.500 CO: 0000 Dotação Orçamentária - Valor para Inclusão: R$ 100.000,00 (cem mil reais) Meta: Transferir, mediante convênio ou instrumento congênere, para a ASSOCIAÇÃO COMUNITÁRIA NOSSASENHORA DA CONCEIÇÃO, entidade sem fins lucrativos, inscrita no CNPJ Nº 08.607.483/0001-07,localizada no município de Mari - PB, os recursos acima citados, para custeio e desenvolvimento de suas atividades em assistência social
+DESTINAÇÃO ATUAL Órgão: 27.000 Secretaria de Estado do Desenvolvimento Humano Unidade Orçamentária: 27. 902 Fundo Estadual de Assistência Social Programa/Ação: 5008 2847 Implementação e Estruturação dos Serviços de Proteção Especial – Alta Complexidade Localização: 0287 Estadual Funcional: 08 243 GND:03 Mod. 50 Fte:1.500 CO: 0000 Dotação Orçamentária - Valor para Inclusão: R$ 100.000,00 (cem mil reais) Meta: Transferir, mediante convênio ou instrumento congênere, para a ASSOCIAÇÃO COMUNITÁRIA NOSSASENHORA DA CONCEIÇÃO, entidade sem fins lucrativos, inscrita no CNPJ Nº 08.607.483/0001-07,localizada no município de Mari - PB, os recursos acima citados, para custeio e desenvolvimento de suas atividades em assistência social
 
 EMENDA Nº 232 AUTOR PARTIDO PT
 
@@ -1049,7 +1055,7 @@ DEP. GILBERTINHO
 
 APROPRIAÇÃO/IMPOSITIVA
 
-Órgão: 37000 – Secretaria de Estado do Planejamento, Orçamento e Gestão Unidade Orçamentária: 37902 – Fundo do Desenvolvimento do Estado da Paraíba Programa/Ação: 5001/1990 – Transferências a Municípios – FDE Localização: 0287 - Estadual Funcional: 08.845 GND: 03 Mod. 40 Fte:1.500 CO: 0000 Dotação Orçamentária – 2.500.000,000 (dois milhões e quinhentos reais). Meta Específica: Transferir os recursos acima discriminados para o Município de Cacimbas-PB, pessoa jurídica de direito público, destinados à execução de serviços de terraplenagem em estradas vicinais do referido Município.
+NOVA DESTINAÇÃO Órgão: 37000 – Secretaria de Estado do Planejamento, Orçamento e Gestão Unidade Orçamentária: 37902 – Fundo do Desenvolvimento do Estado da Paraíba Programa/Ação: 5001/1990 – Transferências a Municípios – FDE Localização: 0287 - Estadual Funcional: 08.845 GND: 03 Mod. 40 Fte:1.500 CO: 0000 Dotação Orçamentária – 2.500.000,000 (dois milhões e quinhentos reais). Meta Específica: Transferir os recursos acima discriminados para o Município de Cacimbas-PB, pessoa jurídica de direito público, destinados à execução de serviços de terraplenagem em estradas vicinais do referido Município.
 
 EMENDA Nº 674 AUTOR PARTIDO
 

@@ -43,6 +43,8 @@ a) Categorias de Nível Superior
 
 Códieo Empreeo Público Quantidade Salário SSA-1.501 Médico 957 R$ 3.202,00 SSA-1.502 Cirurgião Dentista 23 R$ 3.202,00 SSA-1.504 Enfermeiro 363 R$ 980,00 SSA-1.505 Fisioterapeuta 109 R$ 980,00 SSA-1.506 Farmacêutico 49 R$ 980,00 SSA-1.507 Bioquímico 47 R$ 980,00 SSA-1.508 Nutricionista 54 R$ 980,00 SSA-1.510 Assistente Social 92 R$ 980,00 SSA-1.511 Psicólogo 60 R$ 980,00 SSA-1.514 Fonoaudiólogo 15 R$ 980,00 SSA-1.516 Terapeuta Ocupacional 5 R$ 980,00
 
+b) Categorias de Nível Médio
+
 Quantidade Salário SSA-1.521 Técnico de Enfermagem 1.099 R$ 520,00 SSA-1.522 Técnico de Laboratório 63 R$ 520,00 SSA-1.523 Técnico em Radiologia R$ 520,00
 
 ## ANEXO II
@@ -51,9 +53,9 @@ I - Empregos Públicos com Lotação no Hospital de Emergência e Trauma Senador
 
 a) Categorias de Nível Superior
 
-Códi20 Empr~o Público Quantidade SSA-1.501 Médico 246 SSA-1.502 Cirurgião Dentista 07 SSA-1.504 Enfermeiro 73 SSA-1.505 Fisioterapeuta 19 SSA-1.506 Farmacêutico 06
+Códi20 Empr~o Público Quantidade SSA-1.501 Médico 246 SSA-1.502 Cirurgião Dentista 07 SSA-1.504 Enfermeiro 73 SSA-1.505 Fisioterapeuta 19 SSA-1.506 Farmacêutico 06 SSA-1.507 Bioquímico 07 SSA-1.508 Nutricionista 06 SSA-1.510 Assistente Social 15 SSA-1.511 Psicólogo 09
 
-SSA-1.508 Nutricionista 06 SSA-1.510 Assistente Social 15 SSA-1.511 Psicólogo 09
+b) Categorias de Nível Médio
 
 Códi20 Empres?o Público Quantidade SSA-1.521 Técnico de Enfermagem 307 SSA-1.522 Técnico de Laboratório 11 SSA-1.523 Técnico em Radiologia 23
 
@@ -61,9 +63,9 @@ II - Empregos Públicos com Lotação no Hospital de Urgência e Emergência de 
 
 a) Categorias de Nível Superior
 
-Códi20 Emprego Público Quantidade SSA-1.501 Médico 231 SSA-1.502 Cirurgião Dentista 07 SSA-1.504 Enfermeiro 78 SSA-1.505 Fisioterapeuta 22 SSA-1.506 Farmacêutico 08
+Códi20 Emprego Público Quantidade SSA-1.501 Médico 231 SSA-1.502 Cirurgião Dentista 07 SSA-1.504 Enfermeiro 78 SSA-1.505 Fisioterapeuta 22 SSA-1.506 Farmacêutico 08 SSA-1.507 Bioquímico 07 SSA-1.508 Nutricionista 09 SSA-1.510 Assistente Social 17 SSA-1.511 Psicólogo ,.......,\_ 12 /' ~'- \
 
-SSA-1.508 Nutricionista 09 SSA-1.510 Assistente Social 17 SSA-1.511 Psicólogo ,.......,\_ 12 /' ~'- \
+b) Categorias de Nível Médio
 
 Código Empre20 Público Quantidade SSA-1.521 Técnico de Enfermagem 306 SSA-1.522 Técnico de Laboratório 12 SSA-1 .523 Técnico em Radiologia 24
 
@@ -71,9 +73,9 @@ III - Empregos Públicos com Lotação no Hospital Regional Deputado Jandhuy Car
 
 a) Categorias de Nível Superior
 
-Códi20 Emprego Público Quantidade SSA-1.501 Médico 130 SSA-1.502 Cirurgião Dentista 07 SSA-1.504 Enfermeiro 44 SSA-1.505 Fisioterapeuta 14 SSA-1.506 Farmacêutico 07
+Códi20 Emprego Público Quantidade SSA-1.501 Médico 130 SSA-1.502 Cirurgião Dentista 07 SSA-1.504 Enfermeiro 44 SSA-1.505 Fisioterapeuta 14 SSA-1.506 Farmacêutico 07 SSA-1.507 Bioquímico 07 SSA-1 .508 Nutricionista 07 SSA-1.510 Assistente Social 07 SSA-1.511 Psicólogo 07
 
-SSA-1 .508 Nutricionista 07 SSA-1.510 Assistente Social 07 SSA-1.511 Psicólogo 07
+b) Categorias de Nível Médio
 
 Códi o Quantidade SSA-1.521 Técnico de Enferm em 97 SSA-1.522 Técnico de Laboratório 06 SSA-1.523 Técnico em Radiolo ·a 06
 
@@ -81,9 +83,9 @@ IV - Empregos Públicos com Lotação no Hospital Regional Manoel Gonçalves de 
 
 a) Categoria de Nível Superior
 
-Código Empre20 Público Quantidade SSA-1.501 Médico 122 SSA-1.504 Enfermeiro 44 SSA-1.505 Fisioterapeuta 14 SSA-1.506 Fannacêutico 07
+Código Empre20 Público Quantidade SSA-1.501 Médico 122 SSA-1.504 Enfermeiro 44 SSA-1.505 Fisioterapeuta 14 SSA-1.506 Fannacêutico 07 SSA-1.507 Bioquímico 07 SSA-1.508 Nutricionista 06 SSA-1.510 Assistente Social 08 SSA-1.511 Psicólogo 06
 
-SSA-1.508 Nutricionista 06 SSA-1.510 Assistente Social 08 SSA-1.511 Psicólogo 06
+b) Categorias de Nível Médio
 
 Códi20 Empres!:o Público Quantidade SSA-1.521 Técnico de Enfermagem 98 SSA-1.522 Técnico de Laboratório 08 SSA-1.523 Técnico em Radiologia 06
 
@@ -93,6 +95,8 @@ a) Categoria de Nível Superior
 
 Códi20 Empres?o Público Quantidade SSA-1.501 Médico 74 SSA-1.504 Enfermeiro 39 SSA-1.505 Fisioterapeuta 03 SSA-1.506 Farmacêutico 04 SSA-1.507 Bioquímico 04 SSA-1.508 Nutricionista 03 SSA-1.510 Assistente Social 03 SSA-1.511 Psicólogo {~~ - 03 '--.-V ~
 
+b) Categorias de Nível Médio
+
 Códieo Emprego Público Quantidade SSA-1.521 Técnico de Enfermagem 76 SSA-1.522 Técnico de Laboratório 04 SSA-1.523 Técnico em Radiologia 07
 
 VI - Empregos Públicos com Lotação na Maternidade Frei Damião
@@ -101,15 +105,17 @@ a) Categoria de Nível Superior
 
 Código Emprego Público Quantidade SSA-1.501 Médico 27 SSA-1.504 Enfermeiro 31 SSA-1.505 Fisioterapeuta 03 SSA-1.506 Farmacêutico 06 SSA-1.507 Bioquímico 03 SSA-1.508 Nutricionista 01 SSA-1.510 Assistente Social 06
 
+b) Categorias de Nível Médio
+
 Código Emprego Público Quantidade SSA-1.521 Técnico de Enfermagem 58 SSA-1.522 Técnico de Laboratório 06
 
 VII - Empregos Públicos com Lotação no Hospital Infantil Arlinda Marques
 
 a) Categoria de Nível Superior
 
-Código Emprego Público Quantidade SSA-1.501 Médico 53 SSA-1.504 Enfermeiro 17 SSA-1.505 Fisioterapeuta 07 SSA-1.506 Farmacêutico 06
+Código Emprego Público Quantidade SSA-1.501 Médico 53 SSA-1.504 Enfermeiro 17 SSA-1.505 Fisioterapeuta 07 SSA-1.506 Farmacêutico 06 SSA-1.507 Bioquímico 07 SSA-1.508 Nutricionista 12 SSA-1.510 Assistente Social 14 SSA-1.511 Psicólogo ~ 05 (~ ~- ·\
 
-SSA-1.508 Nutricionista 12 SSA-1.510 Assistente Social 14 SSA-1.511 Psicólogo ~ 05 (~ ~- ·\
+b) Categorias de Nível Médio
 
 Códi20 Empre20 Público Quantidade SSA-1.521 Técnico de Enfermagem 57 SSA-1.522 Técnico de Laboratório 07 SSA-1.523 Técnico em Radiologia 09
 
@@ -118,6 +124,8 @@ VIII - Empregos Públicos com Lotação no Hospital de Doenças Infecto-contagio
 a) Categoria de Nível Superior
 
 Códi20 Empre20 Público Quantidade SSA-1.501 Médico 63 SSA-1.504 Enfermeiro 37 SSA-1.505 Fisioterapeuta 12 SSA-1.506 Farmacêutico 05 SSA-1.507 Bioquímico 05 SSA-1.508 Nutricionista 08 SSA-1.510 Assistente Social 17 SSA-1.511 Psicólogo 13
+
+b) Categorias de Nível Médio
 
 Código Emprego Público Quantidade SSA-1.521 Técnico de Enfermagem 100 SSA-1.522 Técnico de Laboratório 09 SSA-1.523 Técnico em Radiolocia 06
 

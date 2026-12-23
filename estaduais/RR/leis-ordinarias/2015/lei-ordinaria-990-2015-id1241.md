@@ -19,6 +19,8 @@ ASSEN1BLEIA LLGISL.1T1VA DO ESTADO DE RORA[MA Nold/ów: Pdtrimomo do, tirzi:ille
 
 I' r < a cloYvvo
 
+LEI N° 990 DE 27 DE ABRIL DE 2015.
+
 Altera as Leis n° 840, de 18 de janeiro de 2012 e 925 de 13 de setembro de 2013, que Dispõem sobre o Quadro de Pessoal e o Plano de Cargos, Carreiras e Remuneração do Ministério Público de Contas do Estado de Roraima, e dá outras providências.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA, no uso de suas atribuições legais, faz saber que o Plenário aprovou e ele, Deputado Jalser Renier Padilha, nos termos do § 8° do art. 43 da Constituição Estadual, promulga a seguinte Lei:
@@ -61,6 +63,8 @@ CEP: 69.301-380 - Boa Vista - Roraima - Brasil - Site: wmvalsr.gov.br
 
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA l'atrimomo tios Brzi:ileiros
 
+LEI N° 990 DE 27 DE ABRIL DE 2015.
+
 ## ANEXO I
 
 TABELA DE CARGOS EM COMISSÃO
@@ -72,6 +76,8 @@ PALÁCIO ANTÔNIO AUGUSTO MARTINS - SUPERINTENDÊNCIA LEGISLATIVA
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA -Amazów:c
 
 4 Fona do Povo
+
+LEI N° 990 DE 27 DE ABRIL DE 2015.
 
 ## ANEXO II
 

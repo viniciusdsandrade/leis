@@ -17,7 +17,7 @@ Estado de Roraima "Amazônia: patrimônio dos brasileiros"
 
 LEI Nº 1.923, DE 18 DE JANEIRO DE 2024.
 
-Assegura às gestantes o direito à ultrassonografia morfológica, na forma que especifica, e dá outras
+Assegura às gestantes o direito à ultrassonografia morfológica, na forma que especifica, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
@@ -61,7 +61,7 @@ CONSIDERANDO que o veto parcial aposto à Lei n. 1.923, de 18 de janeiro de 2024
 
 LEI N. 1.923,DE 18DE JANEIRO DE 2024
 
-Partes vetadas da Lei n. ].923, de 18 de janeiro de 2024, que assegura às gestantes o direito à ultrassonogrania morfológica,na forma que especifica, e dá outras
+Partes vetadas da Lei n. ].923, de 18 de janeiro de 2024, que assegura às gestantes o direito à ultrassonogrania morfológica,na forma que especifica, e dá outras providências.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORATMA, nos termos do $ 8' do art. 43 da Constituição Estadual, promulga:
 

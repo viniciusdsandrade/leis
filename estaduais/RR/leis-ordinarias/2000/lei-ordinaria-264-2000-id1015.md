@@ -41,9 +41,7 @@ VII - área de Música; VIU - área de Comunicação e Audiovisual;
 
 IX - área de Artes Cênicas; e
 
-JlÃIÃ GABINETE DO GOVERNADOR GOVERNO Palácio Senodor Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP
-
-O O\*\*, t a\*\* Teb . {095j 623.io63/623-1979/ 623-1410 - Fax: (095) 623-2410
+JlÃIÃ GABINETE DO GOVERNADOR GOVERNO Palácio Senodor Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP DE RORAIMA 69.301-380 O O\*\*, t a\*\* Teb . {095j 623.io63/623-1979/ 623-1410 - Fax: (095) 623-2410
 
 'AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
 
@@ -73,6 +71,4 @@ Palácio Senador Hélio Campos-RR, 12 de julho de 2000.
 
 CAMPOS Governador do-Êstado dé Roraima
 
-ÀÁÀA GABINETE DO GOVERNADOR GOVERNO Palácio Senador Hélio Campos - Praça do Centro Cívico - Centra - Boa Vista - Roraima - Brasil - CEP
-
-"^^ Tels.: (095) 623-1663/623-1979/623-1410-Fax: (095)623-2410
+ÀÁÀA GABINETE DO GOVERNADOR GOVERNO Palácio Senador Hélio Campos - Praça do Centro Cívico - Centra - Boa Vista - Roraima - Brasil - CEP DE RORAIMA 69.301-380 "^^ Tels.: (095) 623-1663/623-1979/623-1410-Fax: (095)623-2410

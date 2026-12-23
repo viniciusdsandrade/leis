@@ -27,9 +27,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art, 1° Ficam os bancos, as agências bancárias, os
-
-congêneres, que realizem qualquer tipo de operação de crédito, saques, depósitos ou movimentação em moeda corrente, obrigados a instalarem divisórias individuais entre os caixas de atendimento e o espaço reservado para clientes que aguardam atendimento, proporcionando privacidade às operações financeiras.
+Art, 1° Ficam os bancos, as agências bancárias, os correspondentes bancários, as Casas Lotéricas, as agências dos Correios e congêneres, que realizem qualquer tipo de operação de crédito, saques, depósitos ou movimentação em moeda corrente, obrigados a instalarem divisórias individuais entre os caixas de atendimento e o espaço reservado para clientes que aguardam atendimento, proporcionando privacidade às operações financeiras.
 
 Parágrafo úuico. As divisórias deverão ter, no mlmmo, 1,80 em (um metro e oitenta centímetro) de altura e ser confeccionada em material opaco que impeça por completo a visibilidade de ambos os lados.
 
@@ -37,9 +35,7 @@ Art. 2" O não cumprimento desta Lei por parte importará o infrator em multa di
 
 **Art. 3°** A fiscalização do cumprimento desta Lei e a aplicação de penalidades competirão ao órgão estadual de defesa do ~~;~~:~~;e ~o:!~~~:r:Ue~~ às entidades municipais as{1lelhadas
 
-**Art. 4°** Os bancos, as agências bancárias, os
-
-congêneres terão o prazo de 90 (noventa) dias, a contar da data da publicação desta Lei, para proceder à devida adaptação às suas disposições.
+**Art. 4°** Os bancos, as agências bancárias, os correspondentes bancários, as Casas Lotéricas, as agências dos Correios e congêneres terão o prazo de 90 (noventa) dias, a contar da data da publicação desta Lei, para proceder à devida adaptação às suas disposições.
 
 **Art. 5°** Esta Lei entra em vigor na data de sua publicação
 

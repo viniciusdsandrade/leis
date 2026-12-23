@@ -19,19 +19,23 @@ baixado_em: 2026-10-13
 
 LEI N° 269 DE 03 DE AGOSTO DE 2000
 
-outras providências."
+"Dispõe sobre a denominação de Bem Público e dá outras providências."
 
-Art. Io Fica denominada José Vieira de Sales Guerra a ponte sobre o Rio
+O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA, no uso de suas
 
-**Art. 2o** O Poder executivo Estadual, através do Departamento de Estradas e
+atribuições legais, faz saber que o Plenário aprovou e eu, Deputado Edio Vieira Lopes, nos termos do § 4o do Art. 43 da Constituição Estadual promulgo a seguinte Lei:
 
-constantes do presente^Instrumento Normativo.
+Art. Io Fica denominada José Vieira de Sales Guerra a ponte sobre o Rio Branco, localizada no Município de Caracaraí, neste Estado.
 
-**Art. 3o** As despesas decorrentes da aplicação desta Lei correrão à conta de
+**Art. 2o** O Poder executivo Estadual, através do Departamento de Estradas e Rodagem - DER/RR, tomará as providências necessárias para a fixação de placas indicativas constantes do presente^Instrumento Normativo.
+
+**Art. 3o** As despesas decorrentes da aplicação desta Lei correrão à conta de dotação orçamentária do Departamento de Estradas e Rodagens - DER/RR.
 
 **Art. 4o** Esta Lei entra em vigor na data de sua publicação.
 
 Art 5o Revogam-se as disposições em contrário.
+
+Palácio Antônio Martins, 03 de agosto de 2000.
 
 CEP: 69.3DI-3BD BOA VISTA RORAIMA BRASIL
 
@@ -39,19 +43,23 @@ CEP: 69.3DI-3BD BOA VISTA RORAIMA BRASIL
 
 LEIN° 269 DE 03 DE AGOSTO DE 2000
 
-outras providências.1'
+"Dispõe sobre a denominação de Bem Público e dá outras providências.1'
 
-Art. Io Fica denominada José Vieira de Sales Guerra a ponte sobre o Rio
+O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA, no uso de suas
 
-**Art. 2°** O Poder executivo Estadual, através do Departamento de Estradas e
+atribuições legais, faz saber que o Plenário aprovou e eu, Deputado Edio Vieira Lopes, nos termos do § 4o do Art. 43 da Constituição Estadual promulgo a seguinte Lei:
 
-constantes do presente Instrumento Normativo.
+Art. Io Fica denominada José Vieira de Sales Guerra a ponte sobre o Rio Branco, localizada no Município de Caracaraí, neste Estado.
 
-**Art. 3o** As despesas decorrentes da aplicação desta Lei correrão à conta de
+**Art. 2°** O Poder executivo Estadual, através do Departamento de Estradas e Rodagem - DER/RR, tomará as providências necessárias para a fixação de placas indicativas constantes do presente Instrumento Normativo.
+
+**Art. 3o** As despesas decorrentes da aplicação desta Lei correrão à conta de dotação orçamentária do Departamento de Estradas e Rodagens - DER/RR.
 
 **Art. 4o** Esta Lei entra em vigor na data de sua publicação.
 
 **Art. 5o** Revogam-se as disposições em contrário.
+
+Palácio Antônio Martins, 03 de agosto de 2000.
 
 Deputado EDIO VIEIRA LOPES Presider
 

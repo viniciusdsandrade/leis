@@ -885,7 +885,7 @@ ANEXO I – PARECER ATUARIAL DRAA 2021 .........................................
 
 ANEXO II – PREVISÃO ORÇAMENTÁRIA ............................................................ 39
 
-exacttus@exacttus.com.br – Tel 11 5083.9734 i
+EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 i
 
 1 Sumário Executivo
 
@@ -907,7 +907,7 @@ O atual plano de custeio das aposentadorias e pensões dos servidores estaduais,
 
 Entretanto salientamos que de acordo com o disposto na Emenda Constitucional nº 103/2019 e na Portaria SEPRT/ME n.º 1.348 de 3 de dezembro de 2019 a contribuição do servidor deverá ser de 14,00% igualando ao dos servidores da União.
 
-exacttus@exacttus.com.br – Tel 11 5083.9734 2
+EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 2
 
 Principais resultados:
 
@@ -921,7 +921,7 @@ O valor presente dos aportes do Ente é de R$ 643.149.288,33 para Benefícios a 
 
 ✓ Fundo Previdenciário O Regime Financeiro estabelecido para os servidores vinculados ao Fundo Previdenciário é o de Regime de Capitalização para os benefícios de aposentadorias programadas e pensão por morte de aposentado inválido, Regime de Repartição de Capitais de Cobertura para os benefícios de risco de aposentadoria por invalidez e pensão por morte de segurado em atividade.
 
-exacttus@exacttus.com.br – Tel 11 5083.9734 3
+EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 3
 
 O valor presente dos aportes do Ente é de R$ 1.344.580.350,25 para Benefícios a Conceder e o valor presente dos aportes dos servidores é de R$ 1.056.455.989,48 para Benefícios a Conceder, resultando em déficit atuarial de R$ 532.602.606,91.
 
@@ -935,7 +935,7 @@ Salientamos que os resultados desta avaliação atuarial são extremamente sens�
 
 São Paulo, 20 de outubro de 2021.
 
-exacttus@exacttus.com.br – Tel 11 5083.9734 4
+EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 4
 
 2 Introdução e Objetivo
 
@@ -949,7 +949,7 @@ Concluindo o que dizem as normas legais, a implantação de um Plano de Benefíc
 
 Uma das ferramentas utilizadas no gerenciamento desses Planos de Benefícios é o acompanhamento técnico-atuarial, o qual denominamos Avaliação Atuarial, tendo em vista a necessidade de garantir a cobertura dos riscos assumidos pelo Plano de Benefícios, preservando-lhe o equilíbrio atuarial, sem a necessidade de resseguro por parte do Tesouro.
 
-exacttus@exacttus.com.br – Tel 11 5083.9734 5
+EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 5
 
 O objetivo desta Avaliação é averiguar se o cenário ao qual está inserida a população do Plano de Benefícios está atendendo às necessidades estimadas quando da sua manutenção e relatar a situação técnico-atuarial do Regime Próprio de Previdência Social dos Servidores do Estado de Roraima, legalmente designado pela sigla IPER, cuja gestão única é de responsabilidade Instituto de Previdência do Estado de Roraima - IPER. Através da experiência verificada, ano a ano, e das consequentes constatações tomar-se- ão as devidas providências para acertar quaisquer desvios de percurso ocorridos neste Plano.
 
@@ -959,7 +959,7 @@ Os cálculos atuariais levaram em consideração as particularidades individuais
 
 A presente avaliação atuarial está posicionada com data base de 31 de dezembro de 2020. Utilizamos, para cálculos dos valores apresentados, critérios atuariais internacionalmente aceitos.
 
-exacttus@exacttus.com.br – Tel 11 5083.9734 6
+EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 6
 
 3 Base de Dados
 
@@ -987,7 +987,7 @@ Fundo Previdenciário:
 
 ➢ Ingresso no serviço público em Roraima após 18/01/2005.
 
-exacttus@exacttus.com.br – Tel 11 5083.9734 7
+EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 7
 
 Dados Cadastrais
 
@@ -995,7 +995,7 @@ Em relatório específico apresentamos as estatísticas relativas à Base de Dad
 
 A data-base dos dados para a Avaliação Atuarial de 2021 está posicionada em 31/12/2020.
 
-exacttus@exacttus.com.br – Tel 11 5083.9734 8
+EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 8
 
 4 Plano de Benefícios
 
@@ -1017,7 +1017,7 @@ a) pensão por morte.
 
 Este estudo considerou a Emenda Constitucional n.º 103/2019, a Emenda Constitucional nº 41/2003, a Lei nº 9.717/99, a Portaria 402, a Portaria MF nº 464, de 19 de novembro de 2018 e a Portaria SEPRT/ME n.º 1.348 de 3 de dezembro de 2019, entre outras legislações específicas.
 
-exacttus@exacttus.com.br – Tel 11 5083.9734 9
+EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 9
 
 5 Plano de Custeio
 
@@ -1041,13 +1041,13 @@ Taxa de Administração 2,00
 
 Considerando as alterações após a EC n.º 103/2019 salientamos que de acordo com o disposto na Emenda Constitucional nº 103/2019 e na Portaria SEPRT/ME n.º 1.348 de 3
 
-exacttus@exacttus.com.br – Tel 11 5083.9734 10
+EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 10
 
 de dezembro de 2019 a contribuição do servidor deverá ser de 14,00% igualando ao dos servidores da União. Desta forma teremos um plano de custeio de 28,25%, sendo 14,00% de participação dos servidores e 14,25% de participação do Estado.
 
 Considerando os efeitos da Portaria Nº 19.451/2020 a taxa de administração foi calculada dentro de plano de custeio, desta forma já compondo o plano de custeio único e adequando o mesmo ao que prevê a Portaria.
 
-exacttus@exacttus.com.br – Tel 11 5083.9734 11
+EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 11
 
 6 Premissas, Hipóteses Atuariais e Financeiras
 
@@ -1065,7 +1065,7 @@ Foi alterada a taxa real de crescimento salarial conforme estudo específico rea
 
 Hipóteses Valores Taxa de Juros Real (a.a.) 5,46% Taxa Real de Crescimento do Salário por Mérito (a.a.) 5,92%\* Projeção de Crescimento Real do Salário por Produtividade (a.a.) 0,00% Projeção de Crescimento Real dos Benefícios do Plano (a.a.) 0,00% Fator de Determinação do Valor Real ao Longo do Tempo dos 100,00% Salários (a.a.) Fator de Determinação do Valor Real ao Longo do Tempo dos 100,00% Benefícios (a.a.) \*Conforme estudo atuarial específico
 
-exacttus@exacttus.com.br – Tel 11 5083.9734 12
+EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 12
 
 - Considerações sobre Hipóteses Financeiras:
 
@@ -1089,7 +1089,7 @@ Fator de Determinação do Valor Real ao Longo do Tempo dos Salários (aa)
 
 O Fator (taxa) de Determinação do Valor Real do Longo do Tempo dos Salários não foi considerado. Essa taxa impacta nos resultados do Valor Atual dos Salários Futuros e Valor Atual dos Benefícios Futuros, influenciando diretamente no Custo do Plano.
 
-exacttus@exacttus.com.br – Tel 11 5083.9734 13
+EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 13
 
 Fator de Determinação do Valor Real ao Longo do Tempo dos Benefícios (aa)
 
@@ -1099,7 +1099,7 @@ O Fator (taxa) de Determinação do Valor Real ao Longo do Tempo dos Benefícios
 
 Hipóteses Valores Novos Entrados Não Utilizada Tábua de Mortalidade de Válido (evento gerador morte) IBGE-2019 Tábua de Mortalidade de Válido (evento gerador sobrevivência) IBGE-2019 Tábua de Mortalidade de Inválido IBGE-2019 Tábua de Entrada em Invalidez Álvaro Vindas Tábua de Morbidez Não Utilizada Outras Tábuas Utilizadas Não Utilizada Composição Familiar Base de Dados
 
-exacttus@exacttus.com.br – Tel 11 5083.9734 14
+EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 14
 
 - Considerações sobre Hipóteses Biométricas:
 
@@ -1125,7 +1125,7 @@ Tábua de Entrada em Invalidez
 
 A Tábua utilizada (Álvaro Vindas) está adequada à legislação.
 
-exacttus@exacttus.com.br – Tel 11 5083.9734 15
+EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 15
 
 Tábua de Morbidez
 
@@ -1139,7 +1139,7 @@ Composição Familiar
 
 Conforme Base de Dados Informada
 
-exacttus@exacttus.com.br – Tel 11 5083.9734 16
+EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 16
 
 7.1.3 Regime Financeiro:
 
@@ -1157,7 +1157,7 @@ O intuito da utilização dos mesmos métodos é a demonstração dos valores pr
 
 Salientamos que o déficit apresentado no Fundo Financeiro será totalmente coberto por aportes do Ente, não havendo acréscimo na contribuição futura dos servidores cobertos pelo mesmo.
 
-exacttus@exacttus.com.br – Tel 11 5083.9734 17
+EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 17
 
 7.2 Fundo Previdenciário:
 
@@ -1177,7 +1177,7 @@ Taxa Real de Crescimento do Salário por Mérito (a.a) = 2,52%
 
 Essa taxa impacta nos resultados do Valor Atual dos Salários Futuros e Valor Atual dos Benefícios Futuros, influenciando diretamente no Custo do Plano. A taxa foi definida conforme estudo específico.
 
-exacttus@exacttus.com.br – Tel 11 5083.9734 18
+EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 18
 
 Projeção de Crescimento Real do Salário por Produtividade (a.a) = 0,00%
 
@@ -1195,7 +1195,7 @@ Fator de Determinação do Valor Real ao Longo do Tempo dos Benefícios (a.a)
 
 O Fator (taxa) de Determinação do Valor Real ao Longo do Tempo dos Benefícios não foi considerado. Essa taxa impacta nos resultados do Valor Atual dos Benefícios Futuros, influenciando diretamente no Custo do Plano.
 
-exacttus@exacttus.com.br – Tel 11 5083.9734 19
+EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 19
 
 7.2.2 Hipóteses Biométricas
 
@@ -1213,7 +1213,7 @@ Tábua de Mortalidade de Válido (evento gerador sobrevivência)
 
 Para a presente Avaliação Atuarial, a IBGE 2019 é a que está sendo utilizada. Como a Tábua IBGE 2019 prevê uma maior longevidade da população (mais adequada à realidade atual) ocasiona uma pequena elevação dos encargos do plano.
 
-exacttus@exacttus.com.br – Tel 11 5083.9734 20
+EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 20
 
 Tábua de Mortalidade de Inválido
 
@@ -1235,7 +1235,7 @@ Composição Familiar
 
 Conforme Base de Dados Informada
 
-exacttus@exacttus.com.br – Tel 11 5083.9734 21
+EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 21
 
 7.2.3 Regime Financeiro:
 
@@ -1251,7 +1251,7 @@ Regime Financeiro: Critério de financiamento do plano de benefícios.
 
 • Regime Financeiro de Repartição de Capitais de Cobertura: Regime que objetiva que o custeio anual seja suficiente para garantir a constituição das reservas necessárias para pagamento dos benefícios, ocorridos no ano, e avaliados sob esse regime. Esse regime admite-se a constituição de fundos de oscilação de riscos. No entanto, na data da ocorrência do evento, a reserva necessária deve ser constituída imediatamente, para pagamento de todos os benefícios futuros gerados pelo respectivo evento.
 
-exacttus@exacttus.com.br – Tel 11 5083.9734 22
+EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 22
 
 • Regime Financeiro de Repartição Simples: Regime que objetiva que o custeio anual seja suficiente para garantir o pagamento dos benefícios, ocorridos no ano, e avaliados sob esse regime.
 
@@ -1263,7 +1263,7 @@ Método de Financiamento: Metodologia adotada pelo atuário responsável pelo ac
 
 Despesas Administrativas: A taxa de administração calculada nesta avaliação atuarial é de 2% compondo o plano de custeio único conforme definido na Portaria Nº 19.451/2020.
 
-exacttus@exacttus.com.br – Tel 11 5083.9734 23
+EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 23
 
 7 Compensação Previdenciária (COMPREV)
 
@@ -1283,7 +1283,7 @@ Este custo, quando requerido junto ao Regime ao qual o servidor estava vinculado
 
 ▪ Responsabilidade integral da do Ente Público.
 
-exacttus@exacttus.com.br – Tel 11 5083.9734 24
+EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 24
 
 8 Balanço Atuarial
 
@@ -1309,7 +1309,7 @@ CÓDIGO TÍTULO VALORES
 
 O déficit atuarial calculado no valor de R$ 1.732.211.549,67 será equacionado com aportes do Governo Estadual, de forma a complementar as despesas previdenciárias do Fundo Financeiro, até a extinção da massa de servidores a ele vinculado, considerado como Contribuições Futuras do Ente, distribuídos entre Benefícios Concedidos e Benefícios a Conceder.
 
-exacttus@exacttus.com.br – Tel 11 5083.9734 25
+EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 25
 
 Fundo Previdenciário
 
@@ -1337,11 +1337,11 @@ Os cálculos demonstram que o plano apresenta um déficit atuarial no montante d
 
 Informamos que o déficit atuarial calculado nesta avaliação atuarial no montante de R$532.602.606,91 deverá ser equacionado considerando o plano de equacionamento do total do déficit a amortizar em 35 anos até 2055, à taxa de juros de 5,46% ao ano, considerando pagamentos postecipados (ao final de cada período) no valor de R$34.437.586,01 anuais, conforme a seguir:
 
-exacttus@exacttus.com.br – Tel 11 5083.9734 26
+EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 26
 
 Saldo Inicial (-) Pagamento Ano Aportes (R$) Juros (R$) Saldo Final (R$) (R$) (R$) 2021 34.437.586,01 532.602.606,91 (34.437.586,01) 29.080.102,34 527.245.123,24 2022 34.437.586,01 527.245.123,24 (34.437.586,01) 28.787.583,73 521.595.120,96 2023 34.437.586,01 521.595.120,96 (34.437.586,01) 28.479.093,60 515.636.628,56 2024 34.437.586,01 515.636.628,56 (34.437.586,01) 28.153.759,92 509.352.802,47 2025 34.437.586,01 509.352.802,47 (34.437.586,01) 27.810.663,01 502.725.879,48 2026 34.437.586,01 502.725.879,48 (34.437.586,01) 27.448.833,02 495.737.126,49 2027 34.437.586,01 495.737.126,49 (34.437.586,01) 27.067.247,11 488.366.787,59 2028 34.437.586,01 488.366.787,59 (34.437.586,01) 26.664.826,60 480.594.028,18 2029 34.437.586,01 480.594.028,18 (34.437.586,01) 26.240.433,94 472.396.876,11 2030 34.437.586,01 472.396.876,11 (34.437.586,01) 25.792.869,44 463.752.159,54 2031 34.437.586,01 463.752.159,54 (34.437.586,01) 25.320.867,91 454.635.441,44 2032 34.437.586,01 454.635.441,44 (34.437.586,01) 24.823.095,10 445.020.950,53 2033 34.437.586,01 445.020.950,53 (34.437.586,01) 24.298.143,90 434.881.508,43 2034 34.437.586,01 434.881.508,43 (34.437.586,01) 23.744.530,36 424.188.452,78 2035 34.437.586,01 424.188.452,78 (34.437.586,01) 23.160.689,52 412.911.556,29 2036 34.437.586,01 412.911.556,29 (34.437.586,01) 22.544.970,97 401.018.941,26 2037 34.437.586,01 401.018.941,26 (34.437.586,01) 21.895.634,19 388.476.989,44 2038 34.437.586,01 388.476.989,44 (34.437.586,01) 21.210.843,62 375.250.247,06 2039 34.437.586,01 375.250.247,06 (34.437.586,01) 20.488.663,49 361.301.324,54 2040 34.437.586,01 361.301.324,54 (34.437.586,01) 19.727.052,32 346.590.790,85 2041 34.437.586,01 346.590.790,85 (34.437.586,01) 18.923.857,18 331.077.062,02 2042 34.437.586,01 331.077.062,02 (34.437.586,01) 18.076.807,59 314.716.283,60 2043 34.437.586,01 314.716.283,60 (34.437.586,01) 17.183.509,08 297.462.206,68 2044 34.437.586,01 297.462.206,68 (34.437.586,01) 16.241.436,48 279.266.057,16 2045 34.437.586,01 279.266.057,16 (34.437.586,01) 15.247.926,72 260.076.397,87 2046 34.437.586,01 260.076.397,87 (34.437.586,01) 14.200.171,32 239.838.983,18 2047 34.437.586,01 239.838.983,18 (34.437.586,01) 13.095.208,48 218.496.605,66 2048 34.437.586,01 218.496.605,66 (34.437.586,01) 11.929.914,67 195.988.934,32 2049 34.437.586,01 195.988.934,32 (34.437.586,01) 10.700.995,81 172.252.344,12 2050 34.437.586,01 172.252.344,12 (34.437.586,01) 9.404.977,99 147.219.736,10 2051 34.437.586,01 147.219.736,10 (34.437.586,01) 8.038.197,59 120.820.347,69 2052 34.437.586,01 120.820.347,69 (34.437.586,01) 6.596.790,98 92.979.552,66 2053 34.437.586,01 92.979.552,66 (34.437.586,01) 5.076.683,58 63.618.650,23 2054 34.437.586,01 63.618.650,23 (34.437.586,01) 3.473.578,30 32.654.642,53 2055 34.437.586,01 32.654.642,53 (34.437.586,01) 1.782.943,48 (0,00)
 
-exacttus@exacttus.com.br – Tel 11 5083.9734 27
+EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 27
 
 9 Análise de Sensibilidade
 
@@ -1367,7 +1367,7 @@ CÓDIGO TÍTULO VALORES
 
 (1-2) RESULTADO ATUARIAL (Déficit/Superávit ou Equilíbrio Atuarial) (8.028.624.241,73)
 
-exacttus@exacttus.com.br – Tel 11 5083.9734 28
+EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 28
 
 10 Previsão Orçamentária
 
@@ -1389,7 +1389,7 @@ A Projeção Atuarial reflete o comportamento do Ativo Líquido do plano, dentro
 
 Os principais parâmetros e hipóteses, adotados para esse estudo, foram definidos na Avaliação Atuarial do Regime Próprio e por estatísticas realizadas sobre a massa de servidores na data desta avaliação.
 
-exacttus@exacttus.com.br – Tel 11 5083.9734 29
+EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 29
 
 Para definição dos custos com Administração, considerou-se que o valor arrecadado será gasto com o pagamento das despesas em cada exercício, o Fluxo Financeiro reflete a entrada e saída de valores, apenas para demonstração.
 
@@ -1401,7 +1401,7 @@ Pode-se verificar através das tabelas ao final do Anexo II-PREVISÃO ORÇAMENT�
 
 Os resultados aqui apresentados somente se verificarão e serão válidos se efetivamente ocorrer na prática às hipóteses formuladas e se as contribuições forem realizadas conforme indicado nesta avaliação atuarial.
 
-exacttus@exacttus.com.br – Tel 11 5083.9734 30
+EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 30
 
 11 Considerações Finais
 
@@ -1419,17 +1419,17 @@ Plano de Custeio
 
 Recomenda-se a implantação em lei Estadual das novas alíquotas de custeio calculadas nesta Avaliação Atuarial.
 
-exacttus@exacttus.com.br – Tel 11 5083.9734 31
+EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 31
 
 12 Limitações
 
 Este relatório foi preparado para uso exclusivo do IPER, seus respectivos dirigentes, SPREV - Secretaria de Previdência e órgãos governamentais competentes para sua análise, fiscalização e auditoria. Nenhum item deste relatório poderá ser compartilhado com qualquer outra parte sem a expressa aprovação, por escrito, da EXACTTUS.
 
-exacttus@exacttus.com.br – Tel 11 5083.9734 32
+EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 32
 
 ## Anexos
 
-exacttus@exacttus.com.br – Tel 11 5083.9734 33
+EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 33
 
 ANEXO I – PARECER ATUARIAL DRAA 2021
 
@@ -1451,7 +1451,7 @@ FUNDO PREVIDENCIÁRIO
 
 Massa DRAA 2019 Var. % DRAA 2020 Var. % DRAA 2021 Var. % ATIVOS 8.695 32,30% 8.829 1,54% 7.899 -10,53% INATIVOS 71 97,22% 97 36,62% 118 21,65% PENSIONISTAS 98 44,12% 115 17,35% 188 63,48%
 
-exacttus@exacttus.com.br – Tel 11 5083.9734 34
+EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 34
 
 Efetuamos testes de consistências e, consoantes com informações do IPER os dados foram considerados os mínimos suficientes para fins de cálculo atuarial, inclusive comparado com os dados do DRAA de anos imediatamente anteriores.
 
@@ -1475,7 +1475,7 @@ Calculamos também o Valor Atual dos Benefícios Futuros Concedidos, que compara
 
 DRAA 2021 = R$ 949.154.184,16 DRAA 2020 = R$ 493.258.126,84 DRAA 2019 = R$ 766.948.856,19
 
-exacttus@exacttus.com.br – Tel 11 5083.9734 35
+EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 35
 
 ALÍQUOTAS DE CUSTEIO O plano de custeio ora calculado das aposentadorias e pensões dos servidores Estaduais prevê uma contribuição constante de 28,25% das remunerações dos ativos, tendo o Estado participação de 14,25% da contribuição e os ativos, inativos e pensionistas contribuem com 14%. O plano de custeio já prevê a taxa de administração calculada de 2% conforme Portaria Nº 19.451/2020.
 
@@ -1493,7 +1493,7 @@ Recomendamos a implantação em lei Estadual das novas alíquotas de custeio cal
 
 Com base nos fatos apresentados, concluímos que o Fundo Financeiro do Estado de Roraima - IPER encontra-se em situação de déficit financeiro-atuarial, devidamente equacionado com aportes do Ente, entretanto, salientamos que os resultados desta avaliação atuarial são extremamente sensíveis às variações das hipóteses, premissas e base de dados utilizadas e aplicadas.
 
-exacttus@exacttus.com.br – Tel 11 5083.9734 36
+EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 36
 
 FUNDO PREVIDENCIÁRIO
 
@@ -1515,7 +1515,7 @@ DÉFICIT OU SUPERÁVIT ATUARIAL
 
 O déficit apurado é de R$ 532.602.606,91. Informamos que o déficit atuarial calculado nesta avaliação atuarial no montante de R$532.602.606,91 deverá ser equacionado considerando o plano de equacionamento do total do déficit a amortizar em 35 anos até 2055, à taxa de juros de
 
-exacttus@exacttus.com.br – Tel 11 5083.9734 37
+EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 37
 
 5,46% ao ano, considerando pagamentos postecipados (ao final de cada período) no valor de R$34.437.586,01 anuais
 
@@ -1533,7 +1533,7 @@ Com base nos fatos apresentados, concluímos que o Fundo Previdenciário do Esta
 
 São Paulo, 20 de outubro de 2021.
 
-exacttus@exacttus.com.br – Tel 11 5083.9734 38
+EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 38
 
 ANEXO II – PREVISÃO ORÇAMENTÁRIA
 
@@ -1543,7 +1543,7 @@ e
 
 Fundo Previdenciário
 
-exacttus@exacttus.com.br – Tel 11 5083.9734 39
+EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 39
 
 Fundo Financeiro ESTADO DE RORAIMA / RR RELATÓRIO RESUMIDO DA EXECUÇÃO ORÇAMENTÁRIA
 
@@ -1555,7 +1555,7 @@ ORÇAMENTO DA SEGURIDADE SOCIAL
 
 PERÍODO DE REFERÊNCIA: 2021 A 2096 R$ 1,00 RECEITAS DESPESAS RESULTADO SALDO FINANCEIRO DO EXERCÍCIO PREVIDENCIÁRIAS PREVIDENCIÁRIAS PREVIDENCIÁRIO EXERCÍCIO (e) = ("e" (a) (b) (c = a - b) exercício anterior + c) 2020 2.408.798.595,83 2021 263.090.161,93 74.306.429,08 188.783.732,85 2.597.582.328,68 2022 273.113.899,09 77.519.213,66 195.594.685,44 2.793.177.014,12 2023 283.467.322,19 79.518.728,28 203.948.593,91 2.997.125.608,03 2024 294.280.123,45 80.796.625,80 213.483.497,65 3.210.609.105,68 2025 305.545.105,23 82.996.729,33 222.548.375,90 3.433.157.481,58 2026 316.988.415,33 87.685.593,77 229.302.821,56 3.662.460.303,14 2027 328.474.892,00 97.014.294,88 231.460.597,13 3.893.920.900,27 2028 307.577.857,77 214.699.812,81 92.878.044,96 3.986.798.945,23 2029 310.864.471,86 223.551.237,69 87.313.234,17 4.074.112.179,40 2030 314.753.919,37 230.361.082,68 84.392.836,69 4.158.505.016,09 2031 318.117.297,09 240.244.474,09 77.872.823,00 4.236.377.839,09 2032 320.546.008,33 254.768.229,90 65.777.778,42 4.302.155.617,51 2033 299.051.037,37 347.806.367,80 (48.755.330,43) 4.253.400.287,08 2034 275.509.606,88 409.801.771,21 (134.292.164,33) 4.119.108.122,75 2035 252.471.412,05 463.104.375,18 (210.632.963,13) 3.908.475.159,62 2036 235.962.240,93 484.995.530,18 (249.033.289,25) 3.659.441.870,37 2037 217.654.688,71 506.719.791,42 (289.065.102,71) 3.370.376.767,67 2038 195.909.521,96 533.829.048,33 (337.919.526,37) 3.032.457.241,30 2039 159.231.444,47 598.232.662,75 (439.001.218,28) 2.593.456.023,02 2040 120.309.024,34 663.895.334,64 (543.586.310,29) 2.049.869.712,72 2041 87.194.407,02 678.808.398,12 (591.613.991,10) 1.458.255.721,63 2042 52.361.898,75 690.066.105,87 (637.704.207,12) 820.551.514,51 2043 15.402.981,35 701.129.884,64 (685.726.903,29) 134.824.611,21 2044 3.686.844,88 709.650.093,32 (705.963.248,43) - 2045 2.692.842,59 718.171.698,33 (715.478.855,74) - 2046 2.006.077,36 725.764.411,92 (723.758.334,56) - 2047 1.915.713,52 729.678.782,80 (727.763.069,28) - 2048 1.753.058,60 734.118.170,28 (732.365.111,68) - 2049 1.536.185,37 738.047.622,27 (736.511.436,91) - 2050 795.201,84 743.923.473,09 (743.128.271,25) - 2051 451.819,23 747.827.250,94 (747.375.431,71) - 2052 271.091,54 751.251.709,52 (750.980.617,99) - 2053 144.582,15 753.631.211,35 (753.486.629,20) - 2054 - 755.519.778,11 (755.519.778,11) -
 
-exacttus@exacttus.com.br – Tel 11 5083.9734 40
+EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 40
 
 ESTADO DE RORAIMA / RR RELATÓRIO RESUMIDO DA EXECUÇÃO ORÇAMENTÁRIA
 
@@ -1567,7 +1567,7 @@ ORÇAMENTO DA SEGURIDADE SOCIAL
 
 PERÍODO DE REFERÊNCIA: 2021 A 2096 R$ 1,00 RECEITAS DESPESAS RESULTADO SALDO FINANCEIRO DO EXERCÍCIO PREVIDENCIÁRIAS PREVIDENCIÁRIAS PREVIDENCIÁRIO EXERCÍCIO (e) = ("e" (a) (b) (c = a - b) exercício anterior + c) 2055 - 756.687.493,54 (756.687.493,54) - 2056 - 757.385.328,99 (757.385.328,99) - 2057 - 757.570.385,58 (757.570.385,58) - 2058 - 757.195.599,38 (757.195.599,38) - 2059 - 756.213.460,72 (756.213.460,72) - 2060 - 754.581.019,59 (754.581.019,59) - 2061 - 752.257.562,30 (752.257.562,30) - 2062 - 749.192.684,08 (749.192.684,08) - 2063 - 745.324.338,11 (745.324.338,11) - 2064 - 740.587.790,15 (740.587.790,15) - 2065 - 734.925.422,45 (734.925.422,45) - 2066 - 728.290.312,37 (728.290.312,37) - 2067 - 720.633.214,17 (720.633.214,17) - 2068 - 711.895.004,43 (711.895.004,43) - 2069 - 702.013.129,60 (702.013.129,60) - 2070 - 690.968.533,23 (690.968.533,23) - 2071 - 678.729.160,47 (678.729.160,47) - 2072 - 665.273.951,41 (665.273.951,41) - 2073 - 650.581.567,48 (650.581.567,48) - 2074 - 634.631.683,79 (634.631.683,79) - 2075 - 617.413.227,89 (617.413.227,89) - 2076 - 599.252.770,83 (599.252.770,83) - 2077 - 580.147.033,32 (580.147.033,32) - 2078 - 560.101.065,97 (560.101.065,97) - 2079 - 539.130.896,50 (539.130.896,50) - 2080 - 517.271.036,09 (517.271.036,09) - 2081 - 494.624.307,30 (494.624.307,30) - 2082 - 471.672.856,94 (471.672.856,94) - 2083 - 448.472.867,56 (448.472.867,56) - 2084 - 425.069.992,22 (425.069.992,22) - 2085 - 401.528.298,42 (401.528.298,42) - 2086 - 377.939.331,75 (377.939.331,75) - 2087 - 354.690.375,85 (354.690.375,85) - 2088 - 332.025.679,57 (332.025.679,57) - 2089 - 310.115.458,68 (310.115.458,68) - 2090 - 289.000.411,11 (289.000.411,11) - 2091 - 268.719.271,20 (268.719.271,20) - 2092 - 249.326.581,20 (249.326.581,20) - 2093 - 230.999.874,29 (230.999.874,29) - 2094 - 213.892.850,59 (213.892.850,59) - 2095 - 197.954.802,10 (197.954.802,10) - 2096 - 183.124.958,75 (183.124.958,75) -
 
-exacttus@exacttus.com.br – Tel 11 5083.9734 41
+EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 41
 
 Notas: 1) Projeção atuarial elaborada em 14/10/2021 e oficialmente enviada para a Secretaria de Previdência - SPREV 2) Este demonstrativo utiliza as seguintes hipóteses: 2.a. Hipóteses Financeiras: Hipóteses Valores Taxa de Juros Real (a.a.) 5,46% Taxa Real de Crescimento do Salário por Mérito (a.a.) 5,92% Projeção de Crescimento Real do Salário por Produtividade (a.a.) 0,00% Projeção de Crescimento Real dos Benefícios do Plano (a.a.) 0,00% Fator de Determinação do Valor Real ao Longo do Tempo dos Salários (a.a.) 100,00% Fator de Determinação do Valor Real ao Longo do Tempo dos Benefícios (a.a.) 100,00%
 
@@ -1577,7 +1577,7 @@ Hipóteses Valores Novos Entrados Não Utilizada Tábua de Mortalidade de Válid
 
 2.c. Outras Hipóteses: Hipóteses Valores Idade média - Ativos\* 47,85 Idade média - Inativos\* 58,45 Idade média - Pensionistas\* 34,62 Massa salarial\* R$ 40.126.227,19 \*Fonte: Base de Dados do IPER - RORAIMA - RR
 
-exacttus@exacttus.com.br – Tel 11 5083.9734 42
+EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 42
 
 Fundo Previdenciário ESTADO DE RORAIMA / RR RELATÓRIO RESUMIDO DA EXECUÇÃO ORÇAMENTÁRIA
 
@@ -1589,7 +1589,7 @@ ORÇAMENTO DA SEGURIDADE SOCIAL
 
 PERÍODO DE REFERÊNCIA: 2021 A 2096 R$ 1,00 RECEITAS DESPESAS RESULTADO SALDO FINANCEIRO DO EXERCÍCIO PREVIDENCIÁRIAS PREVIDENCIÁRIAS PREVIDENCIÁRIO EXERCÍCIO (d) = ("d" (a) (b) (c = a - b) exercício anterior + c) 2020 1.448.487.848,87 2021 141.382.706,47 13.835.794,85 127.546.911,62 1.655.122.197,03 2022 146.934.702,05 14.598.733,47 132.335.968,58 1.877.827.837,58 2023 152.743.215,02 15.439.722,80 137.303.492,22 2.117.660.729,73 2024 158.732.412,16 17.128.326,06 141.604.086,10 2.374.889.091,67 2025 164.892.302,08 20.788.421,54 144.103.880,54 2.648.661.916,62 2026 171.109.181,02 27.068.162,05 144.041.018,98 2.937.319.876,25 2027 177.523.078,79 31.229.427,27 146.293.651,51 3.243.991.193,00 2028 184.245.188,80 39.099.372,18 145.145.816,61 3.566.258.928,75 2029 191.029.557,86 44.703.231,79 146.326.326,07 3.907.302.992,33 2030 197.775.363,66 53.150.422,46 144.624.941,20 4.265.266.676,91 2031 204.739.345,36 67.817.217,45 136.922.127,91 4.635.072.365,38 2032 211.775.260,97 90.638.191,12 121.137.069,85 5.009.284.386,38 2033 216.974.703,38 124.556.858,55 92.417.844,83 5.375.209.158,71 2034 221.710.591,10 154.158.761,01 67.551.830,09 5.736.247.408,87 2035 224.845.161,30 179.330.597,15 45.514.564,15 6.094.961.081,55 2036 230.085.273,91 199.514.614,63 30.570.659,28 6.458.316.615,88 2037 236.946.930,91 239.675.330,73 (2.728.399,83) 6.808.212.303,28 2038 240.914.798,83 295.552.462,25 (54.637.663,42) 7.125.303.031,62 2039 241.873.126,12 343.949.151,34 (102.076.025,22) 7.412.268.551,93 2040 242.542.629,69 388.652.155,07 (146.109.525,38) 7.670.868.889,49 2041 245.184.635,45 443.534.762,52 (198.350.127,07) 7.891.348.203,78 2042 248.293.915,79 519.352.444,88 (271.058.529,09) 8.051.157.286,61 2043 248.548.718,57 587.319.341,23 (338.770.622,67) 8.151.979.851,80 2044 248.624.306,88 648.794.816,51 (400.170.509,62) 8.196.907.442,08 2045 249.426.107,46 709.044.127,54 (459.618.020,08) 8.184.840.568,33 2046 249.347.384,76 758.638.472,62 (509.291.087,86) 8.122.441.775,51 2047 251.917.205,13 819.707.859,36 (567.790.654,22) 7.998.136.442,23 2048 253.091.784,54 863.179.230,03 (610.087.445,48) 7.824.747.246,49 2049 258.325.322,66 895.042.845,67 (636.717.523,01) 7.615.260.923,14 2050 264.939.079,28 922.107.831,17 (657.168.751,89) 7.373.885.417,65 2051 271.696.854,71 939.433.499,49 (667.736.644,78) 7.108.762.916,67 2052 280.412.381,51 958.924.529,96 (678.512.148,45) 6.818.389.223,47 2053 289.080.497,46 976.135.781,78 (687.055.284,31) 6.503.617.990,76 2054 299.111.246,02 983.737.331,35 (684.626.085,33) 6.174.089.447,73
 
-exacttus@exacttus.com.br – Tel 11 5083.9734 43
+EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 43
 
 ESTADO DE RORAIMA / RR RELATÓRIO RESUMIDO DA EXECUÇÃO ORÇAMENTÁRIA
 
@@ -1601,7 +1601,7 @@ ORÇAMENTO DA SEGURIDADE SOCIAL
 
 PERÍODO DE REFERÊNCIA: 2021 A 2096 R$ 1,00 RECEITAS DESPESAS RESULTADO SALDO FINANCEIRO DO EXERCÍCIO PREVIDENCIÁRIAS PREVIDENCIÁRIAS PREVIDENCIÁRIO EXERCÍCIO (d) = ("d" (a) (b) (c = a - b) exercício anterior + c) 2055 310.610.788,83 992.521.962,23 (681.911.173,40) 5.829.283.558,17 2056 322.535.875,79 997.205.400,59 (674.669.524,80) 5.472.892.915,64 2057 335.437.310,82 1.001.526.716,60 (666.089.405,78) 5.105.623.463,06 2058 348.854.803,25 1.005.450.824,52 (656.596.021,27) 4.727.794.482,87 2059 362.808.995,38 1.008.942.247,99 (646.133.252,61) 4.339.798.809,02 2060 377.321.355,20 1.011.963.329,30 (634.641.974,10) 3.942.109.849,89 2061 392.414.209,40 1.014.472.817,24 (622.058.607,84) 3.535.290.439,85 2062 408.110.777,78 1.016.426.486,56 (608.315.708,78) 3.120.001.589,09 2063 424.435.208,89 1.017.778.125,53 (593.342.916,64) 2.697.010.759,21 2064 441.412.617,25 1.018.480.206,46 (577.067.589,21) 2.267.199.957,45 2065 459.069.121,94 1.018.482.959,58 (559.413.837,64) 1.831.575.237,49 2066 477.431.886,81 1.017.733.784,23 (540.301.897,42) 1.391.277.348,04 2067 496.529.162,29 1.016.177.116,33 (519.647.954,04) 947.593.137,20 2068 516.390.328,78 1.013.753.649,74 (497.363.320,96) 501.968.401,53 2069 537.045.941,93 1.010.407.531,73 (473.361.589,80) 56.014.286,45 2070 558.527.779,61 1.006.075.668,70 (447.547.889,10) (388.475.222,61) 2071 580.868.890,79 1.000.693.640,86 (419.824.750,07) (808.299.972,68) 2072 604.103.646,42 994.194.272,71 (390.090.626,29) (1.198.390.598,97) 2073 628.267.792,28 986.506.642,22 (358.238.849,94) (1.556.629.448,91) 2074 653.398.503,97 977.558.790,13 (324.160.286,16) (1.880.789.735,07) 2075 679.534.444,13 967.327.811,61 (287.793.367,49) (2.168.583.102,56) 2076 706.715.821,89 955.743.462,67 (249.027.640,78) (2.417.610.743,33) 2077 734.984.454,77 942.736.719,27 (207.752.264,50) (2.625.363.007,83) 2078 764.383.832,96 928.243.947,55 (163.860.114,59) (2.789.223.122,43) 2079 794.959.186,28 912.215.582,27 (117.256.395,99) (2.906.479.518,41) 2080 826.757.553,73 894.624.591,99 (67.867.038,26) (2.974.346.556,67) 2081 859.827.855,88 875.452.424,58 (15.624.568,70) (2.989.971.125,37) 2082 894.220.970,11 854.700.994,01 39.519.976,10 (2.950.451.149,27) 2083 929.989.808,92 832.369.772,39 97.620.036,53 (2.852.831.112,73) 2084 967.189.401,28 808.477.506,60 158.711.894,67 (2.694.119.218,06) 2085 1.005.876.977,33 783.088.598,80 222.788.378,53 (2.471.330.839,53) 2086 1.046.112.056,42 756.316.228,17 289.795.828,25 (2.181.535.011,28) 2087 1.087.956.538,68 728.315.252,14 359.641.286,54 (1.821.893.724,74) 2088 1.131.474.800,22 699.224.871,12 432.249.929,11 (1.389.643.795,64) 2089 1.176.733.792,23 669.179.382,58 507.554.409,65 (882.089.385,98) 2090 1.223.803.143,92 638.316.900,24 585.486.243,68 (296.603.142,30) 2091 1.272.755.269,68 606.855.539,39 665.899.730,29 369.296.587,99 2092 1.323.665.480,47 575.064.040,01 748.601.440,46 1.138.061.622,16 2093 1.376.612.099,68 543.174.280,41 833.437.819,27 2.033.637.606,00 2094 1.431.676.583,67 511.394.304,06 920.282.279,61 3.064.956.498,89 2095 1.488.943.647,02 479.967.842,28 1.008.975.804,74 4.241.278.928,47 2096 1.548.501.392,90 449.191.346,37 1.099.310.046,53 5.572.162.804,49
 
-exacttus@exacttus.com.br – Tel 11 5083.9734 44
+EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 44
 
 Notas: 1) Projeção atuarial elaborada em 14/10/2021 e oficialmente enviada para a Secretaria de Previdência - SPREV
 
@@ -1617,7 +1617,7 @@ Hipóteses Valores Novos Entrados Não Utilizada Tábua de Mortalidade de Válid
 
 2.c. Outras Hipóteses: Hipóteses Valores Idade média - Ativos\* 41,83 Idade média - Inativos\* 59,17 Idade média - Pensionistas\* 28,97 Massa salarial\* R$ 41.849.580,35 \*Fonte: Base de Dados do IPER - RORAIMA - RR
 
-exacttus@exacttus.com.br – Tel 11 5083.9734 45
+EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 45
 
 LEI DE DIRETRIZES ORÇAMENTÁRIA 2023
 
