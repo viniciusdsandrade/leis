@@ -39,6 +39,27 @@ class HashesMunicipaisTest(unittest.TestCase):
             self.assertEqual(subprocess.run(cmd, capture_output=True).returncode, 1)
             self.assertIn('hash do corpo diverge', saida.read_text())
 
+    def test_aviso_do_diario_com_varias_normas_sob_um_codigo(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            raiz = Path(tmp)
+            ibge = raiz / "ibge.json"
+            ibge.write_text(json.dumps([{"id": 123, "nome": "Cidade", "regiao-imediata": {"regiao-intermediaria": {"UF": {"sigla": "SP"}}}}]))
+            def auditoria(*normas):
+                nomes = []
+                for i, (numero, aviso) in enumerate(normas):
+                    meta = {"municipio": "Cidade", "uf": "SP", "tipo": "Lei Ordinária", "numero": numero, "fonte": "https://diario/1.pdf", "codigo_identificador": "046E020F",
+                            **({"observacao_fonte": "O diário traz só a epígrafe e a ementa; diz que o inteiro teor está no site do município."} if aviso else {})}
+                    p = raiz / f"municipais/SP/cidade/leis-ordinarias/2026/lei-{i}.md"
+                    p.parent.mkdir(parents=True, exist_ok=True)
+                    p.write_text('---\n' + '\n'.join(k + ': ' + json.dumps(v, ensure_ascii=False) for k, v in meta.items()) + '\n---\n# Lei\n\nInstitui.\n')
+                    nomes.append(str(p.relative_to(raiz)))
+                (raiz / "lista.txt").write_text('\n'.join(nomes) + '\n')
+                return subprocess.run([sys.executable, '-I', str(SCRIPT), '--raiz', tmp, '--lista', str(raiz / "lista.txt"), '--ibge', str(ibge), '--saida', str(raiz / "s.json")],
+                                      capture_output=True).returncode
+            self.assertEqual(auditoria(("7808", True), ("7809", True)), 0)
+            self.assertEqual(auditoria(("7808", True), ("7808", True)), 1)
+            self.assertEqual(auditoria(("7808", False), ("7809", False)), 1)
+
 
 if __name__ == '__main__':
     unittest.main()

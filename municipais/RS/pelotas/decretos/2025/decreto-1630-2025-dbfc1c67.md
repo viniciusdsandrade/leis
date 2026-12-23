@@ -6,179 +6,68 @@ tipo: "Decreto"
 numero: "1630"
 data: 2025-11-24
 ano: "2025"
-revogada: false
+revogada: null
 versao_texto: "publicação original"
+extrator: "geometria-colunas-v3"
+sha256_pdf: "fddda1ec346174acd4fa15c7a88b817102d0572a4f62968f3f3c11c03849f947"
 publicacao: "Diário Oficial de 06/01/2026"
 data_publicacao: 2026-01-06
 codigo_identificador: "DBFC1C67"
 fonte: "https://www-storage.voxtecnologia.com.br/?m=sigpub.publicacao&f=159&i=publicado_117752_2026-01-05_fc914d069e0cc1b9540a68e6975f35d4.pdf"
-baixado_em: 2026-10-15
+baixado_em: 2026-12-23
 ---
 # DECRETO Nº 1.630, DE 24 DE NOVEMBRO DE 2025
 
 DECRETO Nº 1.630, DE 24 DE NOVEMBRO DE 2025
-O PREFEITO MUNICIPAL DE PELOTAS, no uso de suas
-atribuições legais, NOMEIA, a contar de 24 de novembro de 2025,
-conforme Decreto n.º 1.630 de 24 de novembro de 2025, para exercer
-em estágio probatório o cargo abaixo, em razão de ter sido aprovado
-em concurso público aberto pelo Edital n.º 134/2019, nos termos da
-Lei Municipal n.º 4.449, de 13 de dezembro de 1999:
+
+O PREFEITO MUNICIPAL DE PELOTAS, no uso de suas atribuições legais, NOMEIA, a contar de 24 de novembro de 2025, conforme Decreto n.º 1.630 de 24 de novembro de 2025, para exercer em estágio probatório o cargo abaixo, em razão de ter sido aprovado em concurso público aberto pelo Edital n.º 134/2019, nos termos da Lei Municipal n.º 4.449, de 13 de dezembro de 1999:
+
 REPOSIÇÃO DO EDITAL N° 501/2025
-CARGO
-CLASS.
-20°
-21°
-22°
-23°
-24°
-25°
-26°
-27°
 
-CONTADOR – CONCURSO N° 13/19
+CARGO CONTADOR – CONCURSO N° 13/19
+
 DATA DA ADMISSÃO: 10/12/2025
-HORÁRIO EXAME HORÁRIO
-CANDIDATO
-MÉDICO
-PSICOLÓGICO
-ADMISSIONAL
-ADMISSIONAL
-JULIANA GUTERRES
-08:30
-08:10
-JAQUELINE PISKE DA SILVA
-08:30
-08:10
-FABIULA LARROZA DE BRITO
-08:40
-08:10
+
+HORÁRIO EXAME HORÁRIO   EXAME
+
+CLASS. CANDIDATO
+
+MÉDICO PSICOLÓGICO
+
+ADMISSIONAL ADMISSIONAL
+
+20° JULIANA GUTERRES 08:30 08:10
+
+21°   JAQUELINE PISKE DA SILVA 08:30   08:10
+
+22°   FABIULA LARROZA DE BRITO 08:40   08:10
+
 VALERIA BEATRIZ GAUTIER
-08:40
-08:10
+
+23°   08:40 08:10
+
 MARIA
+
 KEILA CRISTINA GOMES DA
-08:50
-08:10
+
+24°   08:50 08:10
+
 COSTA
-LETICIA MORTAGUA MALLIE
-08:50
-08:10
-MARTA DA COSTA FONSECA
-09:30
-09:10
-FABIANO SOUZA DONINI
-09:30
-09:10
 
-EXAME
+25° LETICIA MORTAGUA MALLIE 08:50   08:10
 
-ENGENHEIRO CIVIL – CONCURSO Nº 17/19
-CANDIDATO
-GABRIEL TERRA FERON
+26°   MARTA DA COSTA FONSECA 09:30   09:10
 
-CLASS.
-415°
-419°
-427°
-448°
-453°
-455°
-457°
-461°
-
-OFICIAL ADMINISTRATIVO –
-CONCURSO Nº 06/19
-CANDIDATO
-ALEXANDRA DA SILVA RODEGHIERO
-PAULO JOSÉ DA SILVA ALVES JUNIOR
-LAURA SINOTT CARVALHO
-ALINE MACHADO PEREIRA
-SILVANA LEMOS GONCALVES
-FABIANA FEDATTO BERNARDON
-MARIANA MOREIRA DE AGUIAR
-EDMILSON MACHADO FERNANDES
-
-CARGO
-CLASS.
-57°
-
-DENTISTA – CONCURSO Nº 14/19
-CANDIDATO
-BIANCA DE ANDRADES MANJABOSCO
-
-CARGO
-CLASS.
-11°
-
-ECONOMISTA – CONCURSO Nº 15/19
-CANDIDATO
-EWERTON DA SILVA QUARTIERI
-
-CARGO
-
-2. A PREFEITA EM EXERCÍCIO DO MUNICÍPIO DE
-PELOTAS, no uso de suas atribuições legais, NOMEIA, a contar de
-04 de dezembro de 2025, conforme Decreto n.º 1.657 de 04 de
-dezembro de 2025, para exercer em estágio probatório o cargo abaixo,
-em razão de ter sido aprovado em concurso público aberto pelo Edital
-n.º 134/2019, nos termos da Lei Municipal n.º 4.449, de 13 de
-dezembro de 1999:
-REPOSIÇÃO DO EDITAL N° 510/2025
-CARGO
-30°
-
-ENGENHEIRO CIVIL – CONCURSO Nº 17/19
-THAINA RENARD DE OLIVEIRA
-
-REPOSIÇÃO DO EDITAL N° 538/2025
-CLASS.
-488°
-489°
-490°
-491°
-492°
-493°
-494°
-495°
-496°
-
-OFICIAL ADMINISTRATIVO –
-CONCURSO Nº 06/19
-CANDIDATO
-VINICIUS QUEVEDO VALADAO
-GABRIEL PINTO AMARO DA SILVEIRA
-CARLOS EDUARDO FREITAS FAGUNDES
-CANDIDATO JÁ NOMEADO PELA CLASSIFICAÇÃO PRETOS E PARDOS
-PABLO DOS SANTOS GONDRAN
-CAMILA MARTINS VELLAR
-CAROLINE DE OLIVEIRA PRADEL BOND
-CAROLINA BACCHIERI DUARTE FALCAO
-ALONSO SANCHES CORDEIRO
-
-CARGO
-CLASS.
-60°
-
-DENTISTA – CONCURSO Nº 14/19
-CANDIDATO
-CAROLINA MAIA RAMALHO
-
-CARGO
-CLASS.
-12°
-
-ECONOMISTA – CONCURSO Nº 15/19
-CANDIDATO
-RAQUEL ALVES PEREZ
-
-CARGO
-
-CONVOCAÇÃO
+27° FABIANO SOUZA DONINI 09:30 09:10
 
 FERNANDO STEPHAN MARRONI
+
 Prefeito Municipal
+
 CARLA DA SILVA CASSAIS
+
 Secretária Municipal de Recursos Humanos
+
 Registre-se e publique-se.
-Publicado por:
-Juliana Dos Santos Nunes
+
+Publicado por: Juliana Dos Santos Nunes

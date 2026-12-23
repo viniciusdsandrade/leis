@@ -73,14 +73,16 @@ UFS = {
 
 # Só o que é norma. A edição municipal é dominada por extrato de contrato, aviso de licitação,
 # portaria de nomeação e resultado de concurso — nenhum deles é norma de caráter geral.
+# entre o tipo e o número: "DECRETO EXECUTIVO N°", "LEI DE N.°", "LEI ORDINÁRIA DO EXECUTIVO N°"; sem o "N", exige o ano ou a data: "LEI 1.894/2026"
+_ATE_O_NUMERO = (r"(?:DE\s+)?(?:N|\d[\d.]*(?:\s*/\s*\d{4}\b|,?\s*(?:[-–]\s*)?(?:DE\s+)?\d{1,2}\s+(?:DE\s+)?[A-ZÇ]+\s+(?:DE\s+)?\d{4}\b))")
 TIPOS = [
-    (re.compile(r"^LEI\s+COMPLEMENTAR\s+N", re.I), "lei complementar"),
+    (re.compile(r"^LEI\s+COMPLEMENTAR\s+(?:MUNICIPAL\s+)?" + _ATE_O_NUMERO, re.I), "lei complementar"),
     (re.compile(r"^LEI\s+ORG[ÂA]NICA", re.I), "lei organica"),
     (re.compile(r"^EMENDA\s+[ÀA]\s+LEI\s+ORG[ÂA]NICA", re.I), "emenda a lei organica"),
-    (re.compile(r"^LEI\s+(?:(?:MUNICIPAL|ORDIN[ÁA]RIA)\s+)?N", re.I), "lei ordinaria"),
-    (re.compile(r"^DECRETO\s+LEGISLATIVO\s+N", re.I), "decreto legislativo"),
+    (re.compile(r"^LEI\s+(?:(?:MUNI(?:CI)?PAL|ORDIN[ÁA]RIA|D[OE]\s+(?:EXECUTIVO|LEGISLATIVO))\s+){0,3}" + _ATE_O_NUMERO, re.I), "lei ordinaria"),
+    (re.compile(r"^DECRETO\s+LEGISLATIVO\s+(?:MUNICIPAL\s+)?" + _ATE_O_NUMERO, re.I), "decreto legislativo"),
     (re.compile(r"^RESOLU[ÇC][ÃA]O\s+N", re.I), "resolucao"),
-    (re.compile(r"^DECRETO\s+(?:MUNICIPAL\s+)?N", re.I), "decreto"),
+    (re.compile(r"^DECRETO\s+(?:(?:MUNICIPAL|EXECUTIVO|DE\s+DISPENSA)\s+){0,2}" + _ATE_O_NUMERO, re.I), "decreto"),
 ]
 
 CODIGO = re.compile(r"^Código Identificador:\s*(\w+)\s*$", re.M)
@@ -90,10 +92,15 @@ CODIGO = re.compile(r"^Código Identificador:\s*(\w+)\s*$", re.M)
 # só começa igual ("ESTADO DE GOIÁS, E A EMPRESA...") não vira cabeçalho.
 ENTIDADE = re.compile(r"^(?:PREFEITURA\s+DO\s+MUNIC[ÍI]PIO|PREFEITURA\s+MUNICIPAL|PREFEITURA|MUNIC[ÍI]PIO|C[ÂA]MARA\s+MUNICIPAL"
                       r"|C[ÂA]MARA|GOVERNO\s+MUNICIPAL)\s+D[AEO]S?\s+(.+?)\s*$", re.M)
+# "CÂMARA MUNICIPAL DE VEREADORES DO MORENO", "CÂMARA DOS VEREADORES DO MUNICÍPIO DE ITAPETIM": o que vem antes do nome da cidade
+VEREADORES = re.compile(r"^VEREADORES(?:\s+D[AEO]S?(?:\s+MUNIC[ÍI]PIO(?:\s+D[AEO]S?)?)?\b)?\s*", re.I)
 ESTADO = re.compile(r"^ESTADO\s+D[AEO]S?\s+(.+?)\s*$", re.M)
 # "ALEXÂNIA-GO", "SÃO PAULO/SP": a sigla do estado no fim do nome do município
 SUFIXO_UF = re.compile(r"\s*[-/]\s*[A-Z]{2}\s*$")
-NUMERO = re.compile(r"\bN[.ºo°\s]{0,4}(\d[\d.]*)", re.I)
+# o ordinal também vem como anel ("N˚"), zero sobrescrito ("N⁰"), "Nª" ou seguido de sinal ("Nº: 27", "N°- 047")
+NUMERO = re.compile(r"\bN(?:[.ºo°ª˚⁰ᵒ\s]{0,4}|\.?[º°ª˚⁰]\s?[:.-]{1,2}\s{0,2})(\d[\d.]*)", re.I)
+# sem o "N"; em "DECRETO Nº , 06 DE ABRIL DE 2026" o número falta e o 06 é o dia
+SEM_N = re.compile(r"^(?:LEI|DECRETO|RESOLU[ÇC][ÃA]O)[^\d\n]{0,40}?\s(\d[\d.]*)(?![\d.]|[º°]?\s+(?:DE\s+)?(?:JAN|FEV|MAR[ÇC]|ABR|MAI|JUN|JUL|AGO|SET|OUT|NOV|DEZ)[A-Z]*\b)", re.I)
 DATA_EXTENSO = re.compile(r"(\d{1,2})\s+DE\s+([A-ZÀ-Ÿa-zà-ÿ]+)\s+DE\s+(\d{4})", re.I)
 DATA_BARRA = re.compile(r"\b(\d{1,4})\s*/\s*(\d{4})\b")
 MESES = {m: i + 1 for i, m in enumerate(
@@ -347,11 +354,16 @@ def atos(texto):
         for e in ESTADO.finditer(cabecalho):
             uf = UFS.get(normalizar_chave(e.group(1))) or uf
         for e in ENTIDADE.finditer(cabecalho):
-            candidato = e.group(1)
-            proxima = cabecalho[e.end():].lstrip("\n").split("\n", 1)[0].strip()
-            nome = municipio_oficial(uf, candidato + " " + proxima) if proxima else None
+            candidato = VEREADORES.sub("", e.group(1))
+            proxima = cabecalho[e.end():].lstrip("\f\n").split("\n", 1)[0].strip()
+            nome = municipio_oficial(uf, (candidato + " " + proxima).strip()) if proxima else None
             municipio = nome or municipio_oficial(uf, candidato, prefixo=True)
         yield uf, municipio, bloco, m.group(1)
+
+
+def numero_da_epigrafe(linha):
+    """O número da norma, com "N" ou sem ele ("LEI 1.894/2026")."""
+    return NUMERO.search(linha or "") or SEM_N.match(linha or "")
 
 
 def linha_epigrafe(linhas, indice):
@@ -383,13 +395,13 @@ def epigrafe(bloco):
         if 6 <= len(linha) <= 200 and (e_epigrafe(linha) or epigrafe_contextual(linhas, indice)):
             for padrao, chave in TIPOS:
                 if padrao.match(linha):
-                    numero = NUMERO.search(linha)
+                    numero = numero_da_epigrafe(linha)
                     if numero and not DATA_EXTENSO.search(linha):
                         for proximo in range(indice + 1, min(indice + 9, len(linhas))):
                             repetida = linha_epigrafe(linhas, proximo)
                             if re.match(r"^(?:Art\.|CONSIDERANDO|RESOLVE|DECRETA|O PREFEITO)\b", repetida, re.I):
                                 break
-                            outro = NUMERO.search(repetida)
+                            outro = numero_da_epigrafe(repetida)
                             if (padrao.match(repetida) and outro
                                     and outro.group(1).replace(".", "") == numero.group(1).replace(".", "")
                                     and DATA_EXTENSO.search(repetida) and e_epigrafe(repetida)):
@@ -418,7 +430,7 @@ def cobertura_bloco(bloco):
 
 def gravar_referencia(uf, municipio, bloco, codigo, data, fonte, cobertura):
     titulo, tipo, _ = epigrafe(bloco)
-    numero = NUMERO.search(titulo or "")
+    numero = numero_da_epigrafe(titulo)
     dados = {"uf":uf,"municipio":municipio,"codigo_identificador":codigo,
              "titulo":titulo,"tipo":tipo,"numero":numero.group(1).replace(".", "") if numero else "",
              "data_publicacao":str(data),"fonte":fonte,"cobertura":cobertura,
@@ -472,7 +484,7 @@ def gravar(uf, municipio, titulo, chave, bloco, codigo, data_edicao, link):
     if not municipio:
         raise RuntimeError("município sem correspondência exata no cadastro IBGE da UF")
     pasta, tipo_nome = CANONICO[chave]
-    num = NUMERO.search(titulo)
+    num = numero_da_epigrafe(titulo)
     numero = num.group(1).replace(".", "") if num else ""
     data = data_da_epigrafe(titulo, data_edicao.year)
     data_na_fonte = ""

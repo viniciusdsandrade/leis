@@ -1,0 +1,70 @@
+---
+titulo: "DECRETO Nº 2.593 DE 20 DE FEVEREIRO DE 2026"
+uf: "RS"
+municipio: "FAGUNDES VARELA"
+tipo: "Decreto"
+numero: "2593"
+data: 2026-02-20
+ementa: "ABRE CRÉDITO ESPECIAL NA LEI ORÇAMENTÁRIA ANUAL DO EXERCÍCIO 2026."
+ano: "2026"
+revogada: null
+versao_texto: "publicação original"
+extrator: "geometria-colunas-v3"
+sha256_pdf: "b9369d55c8c565e774f500f998243370778b0e3aaf2d1bd5783bb5e320d7337f"
+publicacao: "Diário Oficial de 23/02/2026"
+data_publicacao: 2026-02-23
+codigo_identificador: "B47EDFD3"
+fonte: "https://www-storage.voxtecnologia.com.br/?m=sigpub.publicacao&f=159&i=publicado_117786_2026-02-20_5d196095fa6e13253013b556247a557f.pdf"
+baixado_em: 2026-12-23
+---
+# DECRETO Nº 2.593 DE 20 DE FEVEREIRO DE 2026
+
+DECRETO Nº 2.593 DE 20 DE FEVEREIRO DE 2026
+
+DECRETO Nº 2.593 DE 20 DE FEVEREIRO DE 2026
+
+ABRE CRÉDITO ESPECIAL NA LEI ORÇAMENTÁRIA ANUAL DO EXERCÍCIO 2026. O PREFEITO MUNICIPAL, no uso das atribuições que lhe são conferidas pela Lei Orgânica Municipal,
+
+DECRETA:
+
+Art. 1º Fica o Poder Executivo autorizado a abrir um crédito especial no orçamento municipal para o exercício de 2026, aprovado pelas Leis Municipais nº 2.540 de 19 de novembro de 2025 e nº 2.573, de 20 de fevereiro de 2026, no valor de R$ 67.000,00 (sessenta e sete mil reais) na seguinte dotação orçamentária:
+
+06 – SEC MUNIC DA SAÚDE E ASSISTÊNCIA SOCIAL
+
+06.01 – Secretaria da Saúde
+
+06.01.10.304.0118.2.167 Ações de Vigilância Sanitária
+
+3.1.90.04 – Contratação por Tempo Determinado ( ) ........................... R$ 55.000,00
+
+Recurso 1.500 Recursos não Vinculados de Impostos
+
+3.1.90.04 – Contratação por Tempo Determinado ( ) ........................... R$ 12.000,00
+
+Recurso 1.600 - Transferências Fundo a Fundo de Recursos do SUS provenientes do Governo Federal - Bloco de Manutenção das Ações e Serviços Públicos de Saúde
+
+Art. 2º Servirá de recurso para atender ao crédito suplementar supracitado a redução da seguinte dotação orçamentária:
+
+06 – SEC MUNIC DA SAÚDE E ASSISTÊNCIA SOCIAL
+
+06.01 – Secretaria da Saúde
+
+06.01.10.304.0118.2.167 Ações de Vigilância Sanitária
+
+3.1.90.11 – Vencimentos e Vantagens Fixas Pessoal Civil (1705) .......... R$ 55.000,00
+
+Recurso 1.500 Recursos não Vinculados de Impostos
+
+3.1.90.11 – Vencimentos e Vantagens Fixas Pessoal Civil (1704) .......... R$ 12.000,00
+
+Recurso 1.600 - Transferências Fundo a Fundo de Recursos do SUS provenientes do Governo Federal - Bloco de Manutenção das Ações e Serviços Públicos de Saúde
+
+Art. 3º Este Decreto entra em vigor na data de sua publicação.
+
+Fagundes Varela, 20 de fevereiro de 2026.
+
+NELTON CARLOS CONTE
+
+Prefeito Municipal
+
+Publicado por: Paula Meotti

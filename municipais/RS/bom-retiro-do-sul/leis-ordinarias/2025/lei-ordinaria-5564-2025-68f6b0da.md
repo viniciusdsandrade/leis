@@ -6,34 +6,40 @@ tipo: "Lei Ordinária"
 numero: "5564"
 data: 2025-11-03
 ano: "2025"
-revogada: false
+revogada: null
 versao_texto: "publicação original"
+extrator: "geometria-colunas-v3"
+sha256_pdf: "0fe5ea16e233418487a45ca74f64b17cc1e4b7518823359b54eddf3805339c54"
 publicacao: "Diário Oficial de 29/04/2026"
 data_publicacao: 2026-04-29
 codigo_identificador: "68F6B0DA"
 fonte: "https://www-storage.voxtecnologia.com.br/?m=sigpub.publicacao&f=159&i=publicado_117832_2026-04-28_52573336f45e1bb041eef42f233de866.pdf"
-baixado_em: 2026-10-15
+baixado_em: 2026-12-23
 ---
 # LEI Nº 5.564 DE 03 DE NOVEMBRO DE 2025
 
 LEI Nº 5.564 DE 03 DE NOVEMBRO DE 2025
-CELSO PAZUCH, Prefeito Municipal de Bom Retiro do Sul, Estado
-do Rio Grande do Sul, em cumprimento ao disposto no art. 58 da Lei
-Orgânica do Município.
-FAÇO SABER que o Poder Legislativo aprovou e eu sanciono e
-promulgo a seguinte Lei:
-Art. 1º A via pública denominada como RUA B iniciando na rua João
-Jacob Ohlweiler até a área de propriedade dos herdeiros de João
-Batista dos Santos, na quadra 10 do setor 04, neste Município, passa a
-denominar-se Rua José Olavo Schmidt.
+
+CELSO PAZUCH, Prefeito Municipal de Bom Retiro do Sul, Estado do Rio Grande do Sul, em cumprimento ao disposto no art. 58 da Lei Orgânica do Município.
+
+FAÇO SABER que o Poder Legislativo aprovou e eu sanciono e promulgo a seguinte Lei:
+
+Art. 1º A via pública denominada como RUA B iniciando na rua João Jacob Ohlweiler até a área de propriedade dos herdeiros de João Batista dos Santos, na quadra 10 do setor 04, neste Município, passa a denominar-se Rua José Olavo Schmidt.
+
 Art. 2º Esta Lei entra em vigor na data de sua publicação.
-Gabinete do Prefeito de Bom Retiro do Sul, 03 de novembro de 2025.
-CELSO PAZUCH
+
+Gabinete do Prefeito de Bom Retiro do Sul, 03 de novembro de 2025. CELSO PAZUCH
+
 Prefeito Municipal
+
 Registre-se e Publique-se
+
 Sec. Administração e Planejamento
+
 MARCELE KERBER
+
 CPF 018.846.600-29
+
 Matrícula 5454
-Publicado por:
-Bárbara Aline Ferrari
+
+Publicado por: Bárbara Aline Ferrari

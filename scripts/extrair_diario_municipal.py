@@ -269,9 +269,11 @@ def texto_da_pagina(pagina, layout):
             continue
         texto = " ".join(w[4] for w in palavras)
         y = min(w[1] for w in palavras)
-        if y < 60 and ("Diário Oficial" in texto or re.match(r"^ANO [IVX]+", texto)):
+        # O cabeçalho e o pé repetidos ficam na borda da folha (até 15 pontos do alto e 28 do pé, em 90 mil páginas). Mais para
+        # dentro já é texto: a primeira linha "sua publicação no Diário Oficial dos Municípios", o número da última linha de uma tabela.
+        if y < 20 and ("Diário Oficial" in texto or re.match(r"^ANO [IVX]+", texto)):
             continue
-        if y > altura - 40 and ("diariomunicipal.com.br" in texto or re.fullmatch(r"\d+", texto)):
+        if y > altura - 30 and ("diariomunicipal.com.br" in texto or re.fullmatch(r"\d+", texto)):
             continue
         linhas.append(palavras)
     palavras = [w for l in linhas for w in l]

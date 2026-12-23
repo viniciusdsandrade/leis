@@ -4,1160 +4,508 @@ uf: "RS"
 municipio: "GUAÍBA"
 tipo: "Decreto"
 numero: "54"
-data: 
+data: 2026-02-26
+data_obtida_de: "fecho"
+ementa: "Abre Crédito Adicional Suplementar no valor de R$ 1.039.577,75 (UM MILHÃO, TRINTA E NOVE MIL, QUINHENTOS E SETENTA E SETE REAIS E SETENTA E CINCO CENTAVOS), para reforço de dotações consignadas no orçamento vigente, e dá outras providências."
 ano: "2026"
-revogada: false
+revogada: null
 versao_texto: "publicação original"
+extrator: "geometria-colunas-v3"
+sha256_pdf: "8784a1468348bbe6b32ecc02c71f970c13312754019c3fea140e9e6c3213058a"
 publicacao: "Diário Oficial de 27/02/2026"
 data_publicacao: 2026-02-27
 codigo_identificador: "BF332F7E"
 fonte: "https://www-storage.voxtecnologia.com.br/?m=sigpub.publicacao&f=159&i=publicado_117790_2026-02-26_14a044eba852edf30d8f200bf09a3c89.pdf"
-baixado_em: 2026-10-15
+baixado_em: 2026-12-23
 ---
 # DECRETO Nº 54/2026
 
 DECRETO Nº 54/2026
+
 DECRETO Nº 54/2026
-Abre Crédito Adicional Suplementar no valor de R$ 1.039.577,75 (UM MILHÃO, TRINTA E NOVE MIL, QUINHENTOS E
-SETENTA E SETE REAIS E SETENTA E CINCO CENTAVOS), para reforço de dotações consignadas no orçamento vigente, e
-dá outras providências.
-O Prefeito Municipal de GUAÍBA, RIO GRANDE DO SUL, no uso de suas atribuições legais e de acordo com a Lei nº 4869, art. 3º, inciso III,
-alínea “a”, de 26 de dezembro de 2025,
+
+Abre Crédito Adicional Suplementar no valor de R$ 1.039.577,75 (UM MILHÃO, TRINTA E NOVE MIL, QUINHENTOS E SETENTA E SETE REAIS E SETENTA E CINCO CENTAVOS), para reforço de dotações consignadas no orçamento vigente, e dá outras providências. O Prefeito Municipal de GUAÍBA, RIO GRANDE DO SUL, no uso de suas atribuições legais e de acordo com a Lei nº 4869, art. 3º, inciso III, alínea “a”, de 26 de dezembro de 2025,
+
 DECRETA:
-Art. 1º - Fica aberto no orçamento vigente o crédito adicional de caráter suplementar no valor global de R$ 46.882,35 (QUARENTA E SEIS MIL,
-OITOCENTOS E OITENTA E DOIS REAIS E TRINTA E CINCO CENTAVOS), para reforço de dotações orçamentárias, sob a seguinte
-classificação econômica e programática:
-
-www.diariomunicipal.com.br/famurs
-
-297
-
-Rio Grande do Sul , 27 de Fevereiro de 2026 • Diário Oficial dos Municípios do Estado do Rio Grande do Sul •
-CLASSIFICAÇÃO INSTITUCIONAL
-CLASSIFICAÇÃO FUNCIONAL PROGRAMÁTICA
-Elemento de Despesa
-Órgão
-Unidade
-Código
-Projeto/Atividade
-12 - SEC MUNIC DE 001
-DEPTOS
-Ações culturais, eventos e
-0013.0391.0202.2009
-33350410000000000000
-CULTURA
-SUBORDINADOS
-religiosidade
-TOTAL DOS CRÉDITOS SUPLEMENTARES
-
-ANO XVIII | Nº 4277
-
-Fonte
-Recurso
-
-de Código
-Reduzido
-
-15002002
-
-2650
-
-Valor Suplementado
-46.882,35
-R$ 46.882,35
-
-Art. 2º - O crédito aberto de acordo com o art 1º, será compensado através do produto da redução orçamentária, sob a seguinte classificação
-econômica e programática:
-CLASSIFICAÇÃO INSTITUCIONAL
-Órgão
-Unidade
-02 - GABINETE DO 008 - RESERVA
-PREFEITO
-CONTINGÊNCIA
-TOTAL DOS CRÉDITOS
 
-DE
+Art. 1º - Fica aberto no orçamento vigente o crédito adicional de caráter suplementar no valor global de R$ 46.882,35 (QUARENTA E SEIS MIL, OITOCENTOS E OITENTA E DOIS REAIS E TRINTA E CINCO CENTAVOS), para reforço de dotações orçamentárias, sob a seguinte classificação econômica e programática:
 
-CLASSIFICAÇÃO FUNCIONAL PROGRAMÁTICA
-Código
-Projeto/Atividade
+CLASSIFICAÇÃO INSTITUCIONAL   CLASSIFICAÇÃO FUNCIONAL PROGRAMÁTICA   Fonte   de Código
 
-Elemento de Despesa
+Elemento de Despesa   Valor Suplementado
 
-Fonte
-Recurso
+Órgão   Unidade   Código   Projeto/Atividade   Recurso Reduzido
 
-0099.0999.0103.2029
+12 - SEC MUNIC DE 001   -   DEPTOS   Ações culturais, eventos e
 
-39999040000000000000
+0013.0391.0202.2009   33350410000000000000 15002002 2650 46.882,35
 
-15000001
+CULTURA SUBORDINADOS   religiosidade
 
-Reserva de Contingência
+TOTAL DOS CRÉDITOS SUPLEMENTARES   R$ 46.882,35
 
-de Código
-Reduzido
-92
-
-Valor Suplementado
-46.882,35
-R$ 46.882,35
-
-Art. 3º - Fica aberto no orçamento vigente o crédito adicional de caráter suplementar no valor global de R$ 20.000,00 (VINTE MIL REAIS), para
-reforço de dotações orçamentárias, sob a seguinte classificação econômica e programática:
-CLASSIFICAÇÃO INSTITUCIONAL
-CLASSIFICAÇÃO FUNCIONAL PROGRAMÁTICA
-Elemento de Despesa
-Órgão
-Unidade
-Código
-Projeto/Atividade
-12 - SEC MUNIC DE 001
-DEPTOS
-Ações culturais, eventos e
-0013.0391.0202.2009
-33350410000000000000
-CULTURA
-SUBORDINADOS
-religiosidade
-12 - SEC MUNIC DE 001
-DEPTOS
-Ações culturais, eventos e
-0013.0391.0202.2009
-33350410000000000000
-CULTURA
-SUBORDINADOS
-religiosidade
-TOTAL DOS CRÉDITOS SUPLEMENTARES
+Art. 2º - O crédito aberto de acordo com o art 1º, será compensado através do produto da redução orçamentária, sob a seguinte classificação econômica e programática:
 
-Fonte
-Recurso
+CLASSIFICAÇÃO INSTITUCIONAL   CLASSIFICAÇÃO FUNCIONAL PROGRAMÁTICA   Fonte   de Código
 
-de Código
-Reduzido
+Elemento de Despesa   Valor Suplementado
 
-15001009
+Órgão   Unidade   Código   Projeto/Atividade   Recurso Reduzido
 
-2641
+02 - GABINETE DO 008 - RESERVA DE
 
-10.000,00
+0099.0999.0103.2029 Reserva de Contingência 39999040000000000000 15000001 92 46.882,35 PREFEITO CONTINGÊNCIA
 
-15001009
+TOTAL DOS CRÉDITOS   R$ 46.882,35
 
-2641
+Art. 3º - Fica aberto no orçamento vigente o crédito adicional de caráter suplementar no valor global de R$ 20.000,00 (VINTE MIL REAIS), para reforço de dotações orçamentárias, sob a seguinte classificação econômica e programática:
 
-10.000,00
+CLASSIFICAÇÃO INSTITUCIONAL   CLASSIFICAÇÃO FUNCIONAL PROGRAMÁTICA   Fonte   de Código
 
-Valor Suplementado
+Elemento de Despesa   Valor Suplementado
 
-R$ 20.000,00
+Órgão   Unidade   Código   Projeto/Atividade   Recurso Reduzido
 
-Art. 4º - O crédito aberto de acordo com o art 3º, será compensado através do produto da redução orçamentária, sob a seguinte classificação
-econômica e programática:
-CLASSIFICAÇÃO INSTITUCIONAL
-Órgão
-Unidade
-02 - GABINETE DO 008 - RESERVA
-PREFEITO
-CONTINGÊNCIA
-TOTAL DOS CRÉDITOS
+12 - SEC MUNIC DE 001   -   DEPTOS   Ações culturais, eventos e
 
-DE
+0013.0391.0202.2009   33350410000000000000 15001009 2641 10.000,00
 
-CLASSIFICAÇÃO FUNCIONAL PROGRAMÁTICA
-Código
-Projeto/Atividade
+CULTURA SUBORDINADOS   religiosidade
 
-Elemento de Despesa
+12 - SEC MUNIC DE 001   -   DEPTOS   Ações culturais, eventos e
 
-Fonte
-Recurso
+0013.0391.0202.2009   33350410000000000000 15001009 2641 10.000,00
 
-0099.0999.0103.2029
+CULTURA SUBORDINADOS   religiosidade
 
-39999020000000000000
+TOTAL DOS CRÉDITOS SUPLEMENTARES   R$ 20.000,00
 
-15000001
+Art. 4º - O crédito aberto de acordo com o art 3º, será compensado através do produto da redução orçamentária, sob a seguinte classificação econômica e programática:
 
-Reserva de Contingência
+CLASSIFICAÇÃO INSTITUCIONAL   CLASSIFICAÇÃO FUNCIONAL PROGRAMÁTICA   Fonte   de Código
 
-de Código
-Reduzido
-90
+Elemento de Despesa   Valor Suplementado
 
-Valor Suplementado
-20.000,00
-R$ 20.000,00
+Órgão   Unidade   Código   Projeto/Atividade   Recurso Reduzido
 
-Art. 5º - Fica aberto no orçamento vigente o crédito adicional de caráter suplementar no valor global de R$ 30.000,00 (TRINTA MIL REAIS), para
-reforço de dotações orçamentárias, sob a seguinte classificação econômica e programática:
-CLASSIFICAÇÃO INSTITUCIONAL
-CLASSIFICAÇÃO FUNCIONAL PROGRAMÁTICA
-Elemento de Despesa
-Órgão
-Unidade
-Código
-Projeto/Atividade
-12 - SEC MUNIC DE 001
-DEPTOS
-Ações culturais, eventos e
-0013.0391.0202.2009
-33350410000000000000
-CULTURA
-SUBORDINADOS
-religiosidade
-12 - SEC MUNIC DE 001
-DEPTOS
-Ações culturais, eventos e
-0013.0391.0202.2009
-33350410000000000000
-CULTURA
-SUBORDINADOS
-religiosidade
-TOTAL DOS CRÉDITOS SUPLEMENTARES
+02 - GABINETE DO 008 - RESERVA DE
 
-Fonte
-Recurso
+0099.0999.0103.2029 Reserva de Contingência 39999020000000000000 15000001 90 20.000,00 PREFEITO CONTINGÊNCIA
 
-de Código
-Reduzido
+TOTAL DOS CRÉDITOS   R$ 20.000,00
 
-15001006
+Art. 5º - Fica aberto no orçamento vigente o crédito adicional de caráter suplementar no valor global de R$ 30.000,00 (TRINTA MIL REAIS), para reforço de dotações orçamentárias, sob a seguinte classificação econômica e programática:
 
-2640
+CLASSIFICAÇÃO INSTITUCIONAL   CLASSIFICAÇÃO FUNCIONAL PROGRAMÁTICA   Fonte   de Código
 
-10.000,00
+Elemento de Despesa   Valor Suplementado
 
-15001006
+Órgão   Unidade   Código   Projeto/Atividade   Recurso Reduzido
 
-2640
+12 - SEC MUNIC DE 001   -   DEPTOS   Ações culturais, eventos e
 
-20.000,00
+0013.0391.0202.2009   33350410000000000000 15001006 2640 10.000,00
 
-Valor Suplementado
+CULTURA SUBORDINADOS   religiosidade
 
-R$ 30.000,00
+12 - SEC MUNIC DE 001   -   DEPTOS   Ações culturais, eventos e
 
-Art. 6º - O crédito aberto de acordo com o art 5º, será compensado através do produto da redução orçamentária, sob a seguinte classificação
-econômica e programática:
-CLASSIFICAÇÃO INSTITUCIONAL
-Órgão
-Unidade
-02 - GABINETE DO 008 - RESERVA
-PREFEITO
-CONTINGÊNCIA
-TOTAL DOS CRÉDITOS
+0013.0391.0202.2009   33350410000000000000 15001006 2640 20.000,00
 
-DE
+CULTURA SUBORDINADOS   religiosidade
 
-CLASSIFICAÇÃO FUNCIONAL PROGRAMÁTICA
-Código
-Projeto/Atividade
+TOTAL DOS CRÉDITOS SUPLEMENTARES   R$ 30.000,00
 
-Elemento de Despesa
+Art. 6º - O crédito aberto de acordo com o art 5º, será compensado através do produto da redução orçamentária, sob a seguinte classificação econômica e programática:
 
-Fonte
-Recurso
+CLASSIFICAÇÃO INSTITUCIONAL   CLASSIFICAÇÃO FUNCIONAL PROGRAMÁTICA   Fonte   de Código
 
-0099.0999.0103.2029
+Elemento de Despesa   Valor Suplementado
 
-39999020000000000000
+Órgão   Unidade   Código   Projeto/Atividade   Recurso Reduzido
 
-15000001
+02 - GABINETE DO 008 - RESERVA DE
 
-Reserva de Contingência
+0099.0999.0103.2029 Reserva de Contingência 39999020000000000000 15000001 90 30.000,00 PREFEITO CONTINGÊNCIA
 
-de Código
-Reduzido
-90
+TOTAL DOS CRÉDITOS   R$ 30.000,00
 
-Valor Suplementado
-30.000,00
-R$ 30.000,00
+Art. 7º - Fica aberto no orçamento vigente o crédito adicional de caráter suplementar no valor global de R$ 40.000,00 (QUARENTA MIL REAIS), para reforço de dotações orçamentárias, sob a seguinte classificação econômica e programática:
 
-Art. 7º - Fica aberto no orçamento vigente o crédito adicional de caráter suplementar no valor global de R$ 40.000,00 (QUARENTA MIL REAIS),
-para reforço de dotações orçamentárias, sob a seguinte classificação econômica e programática:
-CLASSIFICAÇÃO INSTITUCIONAL
-CLASSIFICAÇÃO FUNCIONAL PROGRAMÁTICA
-Elemento de Despesa
-Órgão
-Unidade
-Código
-Projeto/Atividade
-12 - SEC MUNIC DE 001
-DEPTOS
-Ações culturais, eventos e
-0013.0391.0202.2009
-33350410000000000000
-CULTURA
-SUBORDINADOS
-religiosidade
-12 - SEC MUNIC DE 001
-DEPTOS
-Ações culturais, eventos e
-0013.0391.0202.2009
-33350410000000000000
-CULTURA
-SUBORDINADOS
-religiosidade
-TOTAL DOS CRÉDITOS SUPLEMENTARES
+CLASSIFICAÇÃO INSTITUCIONAL   CLASSIFICAÇÃO FUNCIONAL PROGRAMÁTICA   Fonte   de Código
 
-Fonte
-Recurso
+Elemento de Despesa   Valor Suplementado
 
-de Código
-Reduzido
+Órgão   Unidade   Código   Projeto/Atividade   Recurso Reduzido
 
-15002004
+12 - SEC MUNIC DE 001   -   DEPTOS   Ações culturais, eventos e
 
-2646
+0013.0391.0202.2009   33350410000000000000 15002004 2646 20.000,00
 
-20.000,00
+CULTURA SUBORDINADOS   religiosidade
 
-15002004
+12 - SEC MUNIC DE 001   -   DEPTOS   Ações culturais, eventos e
 
-2646
+0013.0391.0202.2009   33350410000000000000 15002004 2646 20.000,00
 
-20.000,00
+CULTURA SUBORDINADOS   religiosidade
 
-Valor Suplementado
+TOTAL DOS CRÉDITOS SUPLEMENTARES   R$ 40.000,00
 
-R$ 40.000,00
+Art. 8º - O crédito aberto de acordo com o art 7º, será compensado através do produto da redução orçamentária, sob a seguinte classificação econômica e programática:
 
-Art. 8º - O crédito aberto de acordo com o art 7º, será compensado através do produto da redução orçamentária, sob a seguinte classificação
-econômica e programática:
-CLASSIFICAÇÃO INSTITUCIONAL
-Órgão
-Unidade
-02 - GABINETE DO 008 - RESERVA
-PREFEITO
-CONTINGÊNCIA
-TOTAL DOS CRÉDITOS
+CLASSIFICAÇÃO INSTITUCIONAL   CLASSIFICAÇÃO FUNCIONAL PROGRAMÁTICA   Fonte   de Código
 
-DE
+Elemento de Despesa   Valor Suplementado
 
-CLASSIFICAÇÃO FUNCIONAL PROGRAMÁTICA
-Código
-Projeto/Atividade
+Órgão   Unidade   Código   Projeto/Atividade   Recurso Reduzido
 
-Elemento de Despesa
+02 - GABINETE DO 008 - RESERVA DE
 
-Fonte
-Recurso
+0099.0999.0103.2029 Reserva de Contingência 39999040000000000000 15000001 92 40.000,00 PREFEITO CONTINGÊNCIA
 
-0099.0999.0103.2029
+TOTAL DOS CRÉDITOS   R$ 40.000,00
 
-39999040000000000000
+Art. 9º - Fica aberto no orçamento vigente o crédito adicional de caráter suplementar no valor global de R$ 10.000,00 (DEZ MIL REAIS), para reforço de dotações orçamentárias, sob a seguinte classificação econômica e programática:
 
-15000001
+CLASSIFICAÇÃO INSTITUCIONAL   CLASSIFICAÇÃO FUNCIONAL PROGRAMÁTICA   Fonte   de Código
 
-Reserva de Contingência
+Elemento de Despesa   Valor Suplementado
 
-de Código
-Reduzido
-92
+Órgão   Unidade   Código   Projeto/Atividade   Recurso Reduzido
 
-Valor Suplementado
-40.000,00
-R$ 40.000,00
+12 - SEC MUNIC DE 001   -   DEPTOS   Ações culturais, eventos e
 
-Art. 9º - Fica aberto no orçamento vigente o crédito adicional de caráter suplementar no valor global de R$ 10.000,00 (DEZ MIL REAIS), para
-reforço de dotações orçamentárias, sob a seguinte classificação econômica e programática:
-CLASSIFICAÇÃO INSTITUCIONAL
-CLASSIFICAÇÃO FUNCIONAL PROGRAMÁTICA
-Elemento de Despesa
-Órgão
-Unidade
-Código
-Projeto/Atividade
-12 - SEC MUNIC DE 001
-DEPTOS
-Ações culturais, eventos e
-0013.0391.0202.2009
-33350410000000000000
-CULTURA
-SUBORDINADOS
-religiosidade
-TOTAL DOS CRÉDITOS SUPLEMENTARES
+0013.0391.0202.2009   33350410000000000000 15001004 2644 10.000,00
 
-www.diariomunicipal.com.br/famurs
+CULTURA SUBORDINADOS   religiosidade
 
-Fonte
-Recurso
+TOTAL DOS CRÉDITOS SUPLEMENTARES   R$ 10.000,00
 
-de Código
-Reduzido
+Art. 10º - O crédito aberto de acordo com o art 9º, será compensado através do produto da redução orçamentária, sob a seguinte classificação econômica e programática:
 
-15001004
+CLASSIFICAÇÃO INSTITUCIONAL   CLASSIFICAÇÃO FUNCIONAL PROGRAMÁTICA   Fonte   de Código
 
-2644
+Elemento de Despesa   Valor Suplementado
 
-Valor Suplementado
-10.000,00
-R$ 10.000,00
+Órgão   Unidade   Código   Projeto/Atividade   Recurso Reduzido
 
-298
+02 - GABINETE DO 008 - RESERVA DE
 
-Rio Grande do Sul , 27 de Fevereiro de 2026 • Diário Oficial dos Municípios do Estado do Rio Grande do Sul •
+0099.0999.0103.2029 Reserva de Contingência 39999020000000000000 15000001 90 10.000,00
 
-ANO XVIII | Nº 4277
+PREFEITO CONTINGÊNCIA
 
-Art. 10º - O crédito aberto de acordo com o art 9º, será compensado através do produto da redução orçamentária, sob a seguinte classificação
-econômica e programática:
-CLASSIFICAÇÃO INSTITUCIONAL
-Órgão
-Unidade
-02 - GABINETE DO 008 - RESERVA
-PREFEITO
-CONTINGÊNCIA
-TOTAL DOS CRÉDITOS
+TOTAL DOS CRÉDITOS   R$ 10.000,00
 
-DE
+Art. 11º - Fica aberto no orçamento vigente o crédito adicional de caráter suplementar no valor global de R$ 20.000,00 (VINTE MIL REAIS), para reforço de dotações orçamentárias, sob a seguinte classificação econômica e programática:
 
-CLASSIFICAÇÃO FUNCIONAL PROGRAMÁTICA
-Código
-Projeto/Atividade
+CLASSIFICAÇÃO INSTITUCIONAL   CLASSIFICAÇÃO FUNCIONAL PROGRAMÁTICA   Fonte   de Código
 
-Elemento de Despesa
+Elemento de Despesa   Valor Suplementado
 
-Fonte
-Recurso
+Órgão   Unidade   Código   Projeto/Atividade   Recurso Reduzido
 
-0099.0999.0103.2029
+12 - SEC MUNIC DE 001   -   DEPTOS   Ações culturais, eventos e
 
-39999020000000000000
+0013.0391.0202.2009   33350410000000000000 15001015 2638 10.000,00
 
-15000001
+CULTURA SUBORDINADOS   religiosidade
 
-Reserva de Contingência
+12 - SEC MUNIC DE 001   -   DEPTOS   Ações culturais, eventos e
 
-de Código
-Reduzido
-90
+0013.0391.0202.2009   33350410000000000000 15001015 2638 10.000,00
 
-Valor Suplementado
-10.000,00
-R$ 10.000,00
+CULTURA SUBORDINADOS   religiosidade
 
-Art. 11º - Fica aberto no orçamento vigente o crédito adicional de caráter suplementar no valor global de R$ 20.000,00 (VINTE MIL REAIS), para
-reforço de dotações orçamentárias, sob a seguinte classificação econômica e programática:
-CLASSIFICAÇÃO INSTITUCIONAL
-CLASSIFICAÇÃO FUNCIONAL PROGRAMÁTICA
-Elemento de Despesa
-Órgão
-Unidade
-Código
-Projeto/Atividade
-12 - SEC MUNIC DE 001
-DEPTOS
-Ações culturais, eventos e
-0013.0391.0202.2009
-33350410000000000000
-CULTURA
-SUBORDINADOS
-religiosidade
-12 - SEC MUNIC DE 001
-DEPTOS
-Ações culturais, eventos e
-0013.0391.0202.2009
-33350410000000000000
-CULTURA
-SUBORDINADOS
-religiosidade
-TOTAL DOS CRÉDITOS SUPLEMENTARES
+TOTAL DOS CRÉDITOS SUPLEMENTARES   R$ 20.000,00
 
-Fonte
-Recurso
+Art. 12º - O crédito aberto de acordo com o art 11º, será compensado através do produto da redução orçamentária, sob a seguinte classificação econômica e programática:
 
-de Código
-Reduzido
+CLASSIFICAÇÃO INSTITUCIONAL   CLASSIFICAÇÃO FUNCIONAL PROGRAMÁTICA   Fonte   de Código
 
-15001015
+Elemento de Despesa   Valor Suplementado
 
-2638
+Órgão   Unidade   Código   Projeto/Atividade   Recurso Reduzido
 
-10.000,00
+02 - GABINETE DO 008 - RESERVA DE
 
-15001015
+0099.0999.0103.2029 Reserva de Contingência 39999020000000000000 15000001 90 20.000,00
 
-2638
+PREFEITO CONTINGÊNCIA
 
-10.000,00
+TOTAL DOS CRÉDITOS   R$ 20.000,00
 
-Valor Suplementado
+Art. 13º - Fica aberto no orçamento vigente o crédito adicional de caráter suplementar no valor global de R$ 39.930,7 (TRINTA E NOVE MIL, NOVECENTOS E TRINTA REAIS E SETENTA CENTAVOS), para reforço de dotações orçamentárias, sob a seguinte classificação econômica e programática:
 
-R$ 20.000,00
+CLASSIFICAÇÃO INSTITUCIONAL   CLASSIFICAÇÃO FUNCIONAL PROGRAMÁTICA   Fonte   de Código
 
-Art. 12º - O crédito aberto de acordo com o art 11º, será compensado através do produto da redução orçamentária, sob a seguinte classificação
-econômica e programática:
-CLASSIFICAÇÃO INSTITUCIONAL
-Órgão
-Unidade
-02 - GABINETE DO 008 - RESERVA
-PREFEITO
-CONTINGÊNCIA
-TOTAL DOS CRÉDITOS
+Elemento de Despesa   Valor Suplementado
 
-DE
+Órgão   Unidade   Código   Projeto/Atividade   Recurso Reduzido
 
-CLASSIFICAÇÃO FUNCIONAL PROGRAMÁTICA
-Código
-Projeto/Atividade
+12 - SEC MUNIC DE 001   -   DEPTOS   Ações culturais, eventos e
 
-Elemento de Despesa
+0013.0391.0202.2009   33350410000000000000 15002009 2649 39.930,70
 
-Fonte
-Recurso
+CULTURA SUBORDINADOS   religiosidade
 
-0099.0999.0103.2029
+TOTAL DOS CRÉDITOS SUPLEMENTARES   R$ 39.930,70
 
-39999020000000000000
+Art. 14º - O crédito aberto de acordo com o art 13º, será compensado através do produto da redução orçamentária, sob a seguinte classificação econômica e programática:
 
-15000001
+CLASSIFICAÇÃO INSTITUCIONAL   CLASSIFICAÇÃO FUNCIONAL PROGRAMÁTICA   Fonte   de Código
 
-Reserva de Contingência
+Elemento de Despesa   Valor Suplementado
 
-de Código
-Reduzido
-90
+Órgão   Unidade   Código   Projeto/Atividade   Recurso Reduzido
 
-Valor Suplementado
-20.000,00
-R$ 20.000,00
+02 - GABINETE DO 008 - RESERVA DE
 
-Art. 13º - Fica aberto no orçamento vigente o crédito adicional de caráter suplementar no valor global de R$ 39.930,7 (TRINTA E NOVE MIL,
-NOVECENTOS E TRINTA REAIS E SETENTA CENTAVOS), para reforço de dotações orçamentárias, sob a seguinte classificação econômica e
-programática:
-CLASSIFICAÇÃO INSTITUCIONAL
-CLASSIFICAÇÃO FUNCIONAL PROGRAMÁTICA
-Elemento de Despesa
-Órgão
-Unidade
-Código
-Projeto/Atividade
-12 - SEC MUNIC DE 001
-DEPTOS
-Ações culturais, eventos e
-0013.0391.0202.2009
-33350410000000000000
-CULTURA
-SUBORDINADOS
-religiosidade
-TOTAL DOS CRÉDITOS SUPLEMENTARES
+0099.0999.0103.2029 Reserva de Contingência 39999040000000000000 15000001 92 39.930,70
 
-Fonte
-Recurso
+PREFEITO CONTINGÊNCIA
 
-de Código
-Reduzido
+TOTAL DOS CRÉDITOS   R$ 39.930,70
 
-15002009
+Art. 15º - Fica aberto no orçamento vigente o crédito adicional de caráter suplementar no valor global de R$ 219.000,00 (DUZENTOS E DEZENOVE MIL REAIS), para reforço de dotações orçamentárias, sob a seguinte classificação econômica e programática:
 
-2649
+CLASSIFICAÇÃO INSTITUCIONAL   CLASSIFICAÇÃO FUNCIONAL PROGRAMÁTICA   Fonte   de Código
 
-Valor Suplementado
-39.930,70
-R$ 39.930,70
+Elemento de Despesa   Valor Suplementado
 
-Art. 14º - O crédito aberto de acordo com o art 13º, será compensado através do produto da redução orçamentária, sob a seguinte classificação
-econômica e programática:
-CLASSIFICAÇÃO INSTITUCIONAL
-Órgão
-Unidade
-02 - GABINETE DO 008 - RESERVA
-PREFEITO
-CONTINGÊNCIA
-TOTAL DOS CRÉDITOS
+Órgão   Unidade   Código   Projeto/Atividade   Recurso Reduzido
 
-DE
+12 - SEC MUNIC DE 001   -   DEPTOS   Ações culturais, eventos e
 
-CLASSIFICAÇÃO FUNCIONAL PROGRAMÁTICA
-Código
-Projeto/Atividade
+0013.0391.0202.2009   33350410000000000000 15001007 2648 109.500,00
 
-Elemento de Despesa
+CULTURA SUBORDINADOS   religiosidade
 
-Fonte
-Recurso
+12 - SEC MUNIC DE 001   -   DEPTOS   Ações culturais, eventos e
 
-0099.0999.0103.2029
+0013.0391.0202.2009   33350410000000000000 15001007 2648 109.500,00
 
-39999040000000000000
+CULTURA SUBORDINADOS   religiosidade
 
-15000001
+TOTAL DOS CRÉDITOS SUPLEMENTARES   R$ 219.000,00
 
-Reserva de Contingência
+Art. 16º - O crédito aberto de acordo com o art 15º, será compensado através do produto da redução orçamentária, sob a seguinte classificação econômica e programática:
 
-de Código
-Reduzido
-92
+CLASSIFICAÇÃO INSTITUCIONAL   CLASSIFICAÇÃO FUNCIONAL PROGRAMÁTICA   Fonte   de Código
 
-Valor Suplementado
-39.930,70
-R$ 39.930,70
+Elemento de Despesa   Valor Suplementado
 
-Art. 15º - Fica aberto no orçamento vigente o crédito adicional de caráter suplementar no valor global de R$ 219.000,00 (DUZENTOS E
-DEZENOVE MIL REAIS), para reforço de dotações orçamentárias, sob a seguinte classificação econômica e programática:
-CLASSIFICAÇÃO INSTITUCIONAL
-CLASSIFICAÇÃO FUNCIONAL PROGRAMÁTICA
-Elemento de Despesa
-Órgão
-Unidade
-Código
-Projeto/Atividade
-12 - SEC MUNIC DE 001
-DEPTOS
-Ações culturais, eventos e
-0013.0391.0202.2009
-33350410000000000000
-CULTURA
-SUBORDINADOS
-religiosidade
-12 - SEC MUNIC DE 001
-DEPTOS
-Ações culturais, eventos e
-0013.0391.0202.2009
-33350410000000000000
-CULTURA
-SUBORDINADOS
-religiosidade
-TOTAL DOS CRÉDITOS SUPLEMENTARES
+Órgão   Unidade   Código   Projeto/Atividade   Recurso Reduzido
 
-Fonte
-Recurso
+02 - GABINETE DO 008 - RESERVA DE
 
-de Código
-Reduzido
+0099.0999.0103.2029 Reserva de Contingência 39999020000000000000 15000001 90 219.000,00
 
-15001007
+PREFEITO CONTINGÊNCIA
 
-2648
+TOTAL DOS CRÉDITOS   R$ 219.000,00
 
-109.500,00
+Art. 17º - Fica aberto no orçamento vigente o crédito adicional de caráter suplementar no valor global de R$ 35.000,00 (TRINTA E CINCO MIL REAIS), para reforço de dotações orçamentárias, sob a seguinte classificação econômica e programática:
 
-15001007
+CLASSIFICAÇÃO INSTITUCIONAL   CLASSIFICAÇÃO FUNCIONAL PROGRAMÁTICA   Fonte   de Código
 
-2648
+Elemento de Despesa   Valor Suplementado
 
-109.500,00
+Órgão   Unidade   Código   Projeto/Atividade   Recurso Reduzido
 
-Valor Suplementado
+12 - SEC MUNIC DE 001   -   DEPTOS   Ações culturais, eventos e
 
-R$ 219.000,00
+0013.0391.0202.2009   33350410000000000000 15002003 2647 35.000,00
 
-Art. 16º - O crédito aberto de acordo com o art 15º, será compensado através do produto da redução orçamentária, sob a seguinte classificação
-econômica e programática:
-CLASSIFICAÇÃO INSTITUCIONAL
-Órgão
-Unidade
-02 - GABINETE DO 008 - RESERVA
-PREFEITO
-CONTINGÊNCIA
-TOTAL DOS CRÉDITOS
+CULTURA SUBORDINADOS   religiosidade
 
-DE
+TOTAL DOS CRÉDITOS SUPLEMENTARES   R$ 35.000,00
 
-CLASSIFICAÇÃO FUNCIONAL PROGRAMÁTICA
-Código
-Projeto/Atividade
+Art. 18º - O crédito aberto de acordo com o art 17º, será compensado através do produto da redução orçamentária, sob a seguinte classificação econômica e programática:
 
-Elemento de Despesa
+CLASSIFICAÇÃO INSTITUCIONAL   CLASSIFICAÇÃO FUNCIONAL PROGRAMÁTICA   Fonte   de Código
 
-Fonte
-Recurso
+Elemento de Despesa   Valor Suplementado
 
-0099.0999.0103.2029
+Órgão   Unidade   Código   Projeto/Atividade   Recurso Reduzido
 
-39999020000000000000
+02 - GABINETE DO 008 - RESERVA DE
 
-15000001
+0099.0999.0103.2029 Reserva de Contingência 39999040000000000000 15000001 92 35.000,00
 
-Reserva de Contingência
+PREFEITO CONTINGÊNCIA
 
-de Código
-Reduzido
-90
+TOTAL DOS CRÉDITOS   R$ 35.000,00
 
-Valor Suplementado
-219.000,00
-R$ 219.000,00
+Art. 19º - Fica aberto no orçamento vigente o crédito adicional de caráter suplementar no valor global de R$ 40.000,00 (QUARENTA MIL REAIS), para reforço de dotações orçamentárias, sob a seguinte classificação econômica e programática:
 
-Art. 17º - Fica aberto no orçamento vigente o crédito adicional de caráter suplementar no valor global de R$ 35.000,00 (TRINTA E CINCO MIL
-REAIS), para reforço de dotações orçamentárias, sob a seguinte classificação econômica e programática:
-CLASSIFICAÇÃO INSTITUCIONAL
-CLASSIFICAÇÃO FUNCIONAL PROGRAMÁTICA
-Elemento de Despesa
-Órgão
-Unidade
-Código
-Projeto/Atividade
-12 - SEC MUNIC DE 001
-DEPTOS
-Ações culturais, eventos e
-0013.0391.0202.2009
-33350410000000000000
-CULTURA
-SUBORDINADOS
-religiosidade
-TOTAL DOS CRÉDITOS SUPLEMENTARES
+CLASSIFICAÇÃO INSTITUCIONAL   CLASSIFICAÇÃO FUNCIONAL PROGRAMÁTICA   Fonte   de Código
 
-Fonte
-Recurso
+Elemento de Despesa   Valor Suplementado
 
-de Código
-Reduzido
+Órgão   Unidade   Código   Projeto/Atividade   Recurso Reduzido
 
-15002003
+12 - SEC MUNIC DE 001   -   DEPTOS   Ações culturais, eventos e
 
-2647
+0013.0391.0202.2009   33350410000000000000 15002007 2643 40.000,00
 
-Valor Suplementado
-35.000,00
-R$ 35.000,00
+CULTURA SUBORDINADOS   religiosidade
 
-Art. 18º - O crédito aberto de acordo com o art 17º, será compensado através do produto da redução orçamentária, sob a seguinte classificação
-econômica e programática:
-CLASSIFICAÇÃO INSTITUCIONAL
-Órgão
-Unidade
+TOTAL DOS CRÉDITOS SUPLEMENTARES   R$ 40.000,00
 
-CLASSIFICAÇÃO FUNCIONAL PROGRAMÁTICA
-Código
-Projeto/Atividade
+Art. 20º - O crédito aberto de acordo com o art 19º, será compensado através do produto da redução orçamentária, sob a seguinte classificação econômica e programática:
 
-Elemento de Despesa
+CLASSIFICAÇÃO INSTITUCIONAL   CLASSIFICAÇÃO FUNCIONAL PROGRAMÁTICA   Fonte   de Código
 
-www.diariomunicipal.com.br/famurs
+Elemento de Despesa   Valor Suplementado
 
-Fonte
-Recurso
+Órgão   Unidade   Código   Projeto/Atividade   Recurso Reduzido
 
-de Código
-Reduzido
+02 - GABINETE DO 008 - RESERVA DE
 
-Valor Suplementado
+0099.0999.0103.2029 Reserva de Contingência 39999040000000000000 15000001 92 40.000,00
 
-299
+PREFEITO CONTINGÊNCIA
 
-Rio Grande do Sul , 27 de Fevereiro de 2026 • Diário Oficial dos Municípios do Estado do Rio Grande do Sul •
-02 - GABINETE DO 008 - RESERVA
-PREFEITO
-CONTINGÊNCIA
-TOTAL DOS CRÉDITOS
+TOTAL DOS CRÉDITOS   R$ 40.000,00
 
-DE
+Art. 21º - Fica aberto no orçamento vigente o crédito adicional de caráter suplementar no valor global de R$ 300.000,00 (TREZENTOS MIL REAIS), para reforço de dotações orçamentárias, sob a seguinte classificação econômica e programática:
 
-0099.0999.0103.2029
+CLASSIFICAÇÃO INSTITUCIONAL   CLASSIFICAÇÃO FUNCIONAL PROGRAMÁTICA   Fonte   de Código
 
-Reserva de Contingência
+Elemento de Despesa   Valor Suplementado
 
-39999040000000000000
+Órgão   Unidade   Código   Projeto/Atividade   Recurso Reduzido
 
-15000001
+12 - SEC MUNIC DE 001   -   DEPTOS   Ações culturais, eventos e
 
-ANO XVIII | Nº 4277
-92
+0013.0391.0202.2009   33350410000000000000 15001014 2639 150.000,00
 
-35.000,00
-R$ 35.000,00
+CULTURA SUBORDINADOS   religiosidade
 
-Art. 19º - Fica aberto no orçamento vigente o crédito adicional de caráter suplementar no valor global de R$ 40.000,00 (QUARENTA MIL REAIS),
-para reforço de dotações orçamentárias, sob a seguinte classificação econômica e programática:
-CLASSIFICAÇÃO INSTITUCIONAL
-CLASSIFICAÇÃO FUNCIONAL PROGRAMÁTICA
-Elemento de Despesa
-Órgão
-Unidade
-Código
-Projeto/Atividade
-12 - SEC MUNIC DE 001
-DEPTOS
-Ações culturais, eventos e
-0013.0391.0202.2009
-33350410000000000000
-CULTURA
-SUBORDINADOS
-religiosidade
-TOTAL DOS CRÉDITOS SUPLEMENTARES
+12 - SEC MUNIC DE 001   -   DEPTOS   Ações culturais, eventos e
 
-Fonte
-Recurso
+0013.0391.0202.2009   33350410000000000000 15001014 2639 150.000,00
 
-de Código
-Reduzido
+CULTURA SUBORDINADOS   religiosidade
 
-15002007
+TOTAL DOS CRÉDITOS SUPLEMENTARES   R$ 300.000,00
 
-2643
+Art. 22º - O crédito aberto de acordo com o art 21º, será compensado através do produto da redução orçamentária, sob a seguinte classificação econômica e programática:
 
-Valor Suplementado
-40.000,00
-R$ 40.000,00
+CLASSIFICAÇÃO INSTITUCIONAL   CLASSIFICAÇÃO FUNCIONAL PROGRAMÁTICA   Fonte   de Código
 
-Art. 20º - O crédito aberto de acordo com o art 19º, será compensado através do produto da redução orçamentária, sob a seguinte classificação
-econômica e programática:
-CLASSIFICAÇÃO INSTITUCIONAL
-Órgão
-Unidade
-02 - GABINETE DO 008 - RESERVA
-PREFEITO
-CONTINGÊNCIA
-TOTAL DOS CRÉDITOS
+Elemento de Despesa   Valor Suplementado
 
-DE
+Órgão   Unidade   Código   Projeto/Atividade   Recurso Reduzido
 
-CLASSIFICAÇÃO FUNCIONAL PROGRAMÁTICA
-Código
-Projeto/Atividade
+02 - GABINETE DO 008 - RESERVA DE
 
-Elemento de Despesa
+0099.0999.0103.2029 Reserva de Contingência 39999020000000000000 15000001 90 300.000,00
 
-Fonte
-Recurso
+PREFEITO CONTINGÊNCIA
 
-0099.0999.0103.2029
+TOTAL DOS CRÉDITOS   R$ 300.000,00
 
-39999040000000000000
+Art. 23º - Fica aberto no orçamento vigente o crédito adicional de caráter suplementar no valor global de R$ 100.000,00 (CEM MIL REAIS), para reforço de dotações orçamentárias, sob a seguinte classificação econômica e programática:
 
-15000001
+CLASSIFICAÇÃO INSTITUCIONAL   CLASSIFICAÇÃO FUNCIONAL PROGRAMÁTICA   Fonte   de Código
 
-Reserva de Contingência
+Elemento de Despesa   Valor Suplementado
 
-de Código
-Reduzido
-92
+Órgão   Unidade   Código   Projeto/Atividade   Recurso Reduzido
 
-Valor Suplementado
-40.000,00
-R$ 40.000,00
+12 - SEC MUNIC DE 001   -   DEPTOS   Ações culturais, eventos e
 
-Art. 21º - Fica aberto no orçamento vigente o crédito adicional de caráter suplementar no valor global de R$ 300.000,00 (TREZENTOS MIL
-REAIS), para reforço de dotações orçamentárias, sob a seguinte classificação econômica e programática:
-CLASSIFICAÇÃO INSTITUCIONAL
-CLASSIFICAÇÃO FUNCIONAL PROGRAMÁTICA
-Elemento de Despesa
-Órgão
-Unidade
-Código
-Projeto/Atividade
-12 - SEC MUNIC DE 001
-DEPTOS
-Ações culturais, eventos e
-0013.0391.0202.2009
-33350410000000000000
-CULTURA
-SUBORDINADOS
-religiosidade
-12 - SEC MUNIC DE 001
-DEPTOS
-Ações culturais, eventos e
-0013.0391.0202.2009
-33350410000000000000
-CULTURA
-SUBORDINADOS
-religiosidade
-TOTAL DOS CRÉDITOS SUPLEMENTARES
+0013.0391.0202.2009   33350410000000000000 15001016 2645 100.000,00
 
-Fonte
-Recurso
+CULTURA SUBORDINADOS   religiosidade
 
-de Código
-Reduzido
+TOTAL DOS CRÉDITOS SUPLEMENTARES   R$ 100.000,00
 
-15001014
+Art. 24º - O crédito aberto de acordo com o art 23º, será compensado através do produto da redução orçamentária, sob a seguinte classificação econômica e programática:
 
-2639
+CLASSIFICAÇÃO INSTITUCIONAL   CLASSIFICAÇÃO FUNCIONAL PROGRAMÁTICA   Fonte   de Código
 
-150.000,00
+Elemento de Despesa   Valor Suplementado
 
-15001014
+Órgão   Unidade   Código   Projeto/Atividade   Recurso Reduzido
 
-2639
+02 - GABINETE DO 008 - RESERVA DE
 
-150.000,00
+0099.0999.0103.2029 Reserva de Contingência 39999020000000000000 15000001 90 100.000,00
 
-Valor Suplementado
+PREFEITO CONTINGÊNCIA
 
-R$ 300.000,00
+TOTAL DOS CRÉDITOS   R$ 100.000,00
 
-Art. 22º - O crédito aberto de acordo com o art 21º, será compensado através do produto da redução orçamentária, sob a seguinte classificação
-econômica e programática:
-CLASSIFICAÇÃO INSTITUCIONAL
-Órgão
-Unidade
-02 - GABINETE DO 008 - RESERVA
-PREFEITO
-CONTINGÊNCIA
-TOTAL DOS CRÉDITOS
+Art. 25º - Fica aberto no orçamento vigente o crédito adicional de caráter suplementar no valor global de R$ 88.764,7 (OITENTA E OITO MIL, SETECENTOS E SESSENTA E QUATRO REAIS E SETENTA CENTAVOS), para reforço de dotações orçamentárias, sob a seguinte classificação econômica e programática:
 
-DE
+CLASSIFICAÇÃO INSTITUCIONAL   CLASSIFICAÇÃO FUNCIONAL PROGRAMÁTICA   Fonte   de Código
 
-CLASSIFICAÇÃO FUNCIONAL PROGRAMÁTICA
-Código
-Projeto/Atividade
+Elemento de Despesa   Valor Suplementado
 
-Elemento de Despesa
+Órgão   Unidade   Código   Projeto/Atividade   Recurso Reduzido
 
-Fonte
-Recurso
+12 - SEC MUNIC DE 001   -   DEPTOS   Ações culturais, eventos e
 
-0099.0999.0103.2029
+0013.0391.0202.2009   33350410000000000000 15002005 2642 88.764,70
 
-39999020000000000000
+CULTURA SUBORDINADOS   religiosidade
 
-15000001
+TOTAL DOS CRÉDITOS SUPLEMENTARES   R$ 88.764,70
 
-Reserva de Contingência
+Art. 26º - O crédito aberto de acordo com o art 25º, será compensado através do produto da redução orçamentária, sob a seguinte classificação econômica e programática:
 
-de Código
-Reduzido
-90
+CLASSIFICAÇÃO INSTITUCIONAL   CLASSIFICAÇÃO FUNCIONAL PROGRAMÁTICA   Fonte   de Código
 
-Valor Suplementado
-300.000,00
-R$ 300.000,00
+Elemento de Despesa   Valor Suplementado
 
-Art. 23º - Fica aberto no orçamento vigente o crédito adicional de caráter suplementar no valor global de R$ 100.000,00 (CEM MIL REAIS), para
-reforço de dotações orçamentárias, sob a seguinte classificação econômica e programática:
-CLASSIFICAÇÃO INSTITUCIONAL
-CLASSIFICAÇÃO FUNCIONAL PROGRAMÁTICA
-Elemento de Despesa
-Órgão
-Unidade
-Código
-Projeto/Atividade
-12 - SEC MUNIC DE 001
-DEPTOS
-Ações culturais, eventos e
-0013.0391.0202.2009
-33350410000000000000
-CULTURA
-SUBORDINADOS
-religiosidade
-TOTAL DOS CRÉDITOS SUPLEMENTARES
+Órgão   Unidade   Código   Projeto/Atividade   Recurso Reduzido
 
-Fonte
-Recurso
+02 - GABINETE DO 008 - RESERVA DE
 
-de Código
-Reduzido
+0099.0999.0103.2029 Reserva de Contingência 39999040000000000000 15000001 92 88.764,70
 
-15001016
+PREFEITO CONTINGÊNCIA
 
-2645
+TOTAL DOS CRÉDITOS   R$ 88.764,70
 
-Valor Suplementado
-100.000,00
-R$ 100.000,00
+Art. 27º - Fica aberto no orçamento vigente o crédito adicional de caráter suplementar no valor global de R$ 50.000,00 (CINQUENTA MIL REAIS), para reforço de dotações orçamentárias, sob a seguinte classificação econômica e programática:
 
-Art. 24º - O crédito aberto de acordo com o art 23º, será compensado através do produto da redução orçamentária, sob a seguinte classificação
-econômica e programática:
-CLASSIFICAÇÃO INSTITUCIONAL
-Órgão
-Unidade
-02 - GABINETE DO 008 - RESERVA
-PREFEITO
-CONTINGÊNCIA
-TOTAL DOS CRÉDITOS
+CLASSIFICAÇÃO INSTITUCIONAL   CLASSIFICAÇÃO FUNCIONAL PROGRAMÁTICA   Fonte   de Código
 
-DE
+Elemento de Despesa   Valor Suplementado
 
-CLASSIFICAÇÃO FUNCIONAL PROGRAMÁTICA
-Código
-Projeto/Atividade
+Órgão   Unidade   Código   Projeto/Atividade   Recurso Reduzido
 
-Elemento de Despesa
+12 - SEC MUNIC DE 001   -   DEPTOS   Ações culturais, eventos e
 
-Fonte
-Recurso
+0013.0391.0202.2009   33350410000000000000 15002005 2642 15.000,00
 
-0099.0999.0103.2029
+CULTURA SUBORDINADOS   religiosidade
 
-39999020000000000000
+12 - SEC MUNIC DE 001   -   DEPTOS   Ações culturais, eventos e
 
-15000001
+0013.0391.0202.2009   33350410000000000000 15002005 2642 35.000,00
 
-Reserva de Contingência
+CULTURA SUBORDINADOS   religiosidade
 
-de Código
-Reduzido
-90
+TOTAL DOS CRÉDITOS SUPLEMENTARES   R$ 50.000,00
 
-Valor Suplementado
-100.000,00
-R$ 100.000,00
+Art. 28º - O crédito aberto de acordo com o art 27º, será compensado através do produto da redução orçamentária, sob a seguinte classificação econômica e programática:
 
-Art. 25º - Fica aberto no orçamento vigente o crédito adicional de caráter suplementar no valor global de R$ 88.764,7 (OITENTA E OITO MIL,
-SETECENTOS E SESSENTA E QUATRO REAIS E SETENTA CENTAVOS), para reforço de dotações orçamentárias, sob a seguinte
-classificação econômica e programática:
-CLASSIFICAÇÃO INSTITUCIONAL
-CLASSIFICAÇÃO FUNCIONAL PROGRAMÁTICA
-Elemento de Despesa
-Órgão
-Unidade
-Código
-Projeto/Atividade
-12 - SEC MUNIC DE 001
-DEPTOS
-Ações culturais, eventos e
-0013.0391.0202.2009
-33350410000000000000
-CULTURA
-SUBORDINADOS
-religiosidade
-TOTAL DOS CRÉDITOS SUPLEMENTARES
+CLASSIFICAÇÃO INSTITUCIONAL   CLASSIFICAÇÃO FUNCIONAL PROGRAMÁTICA   Fonte   de Código
 
-Fonte
-Recurso
+Elemento de Despesa   Valor Suplementado
 
-de Código
-Reduzido
+Órgão   Unidade   Código   Projeto/Atividade   Recurso Reduzido
 
-15002005
+02 - GABINETE DO 008 - RESERVA DE 0099.0999.0103.2029 Reserva de Contingência 39999040000000000000 15000001 92 50.000,00 PREFEITO CONTINGÊNCIA
 
-2642
+TOTAL DOS CRÉDITOS   R$ 50.000,00
 
-Valor Suplementado
-88.764,70
-R$ 88.764,70
+Art. 29º - Este Decreto entra em vigor na data de sua publicação. Gabinete do Prefeito Municipal de Guaíba, 26 de Fevereiro de 2026. MARCELO MARANATA SOARES REINALDO Prefeito Municipal RAFAEL DE AVILA TEIXEIRA Secretário de Administração CPF: 018.065.400-45
 
-Art. 26º - O crédito aberto de acordo com o art 25º, será compensado através do produto da redução orçamentária, sob a seguinte classificação
-econômica e programática:
-CLASSIFICAÇÃO INSTITUCIONAL
-Órgão
-Unidade
-02 - GABINETE DO 008 - RESERVA
-PREFEITO
-CONTINGÊNCIA
-TOTAL DOS CRÉDITOS
-
-DE
-
-CLASSIFICAÇÃO FUNCIONAL PROGRAMÁTICA
-Código
-Projeto/Atividade
-
-Elemento de Despesa
-
-Fonte
-Recurso
-
-0099.0999.0103.2029
-
-39999040000000000000
-
-15000001
-
-Reserva de Contingência
-
-de Código
-Reduzido
-92
-
-Valor Suplementado
-88.764,70
-R$ 88.764,70
-
-Art. 27º - Fica aberto no orçamento vigente o crédito adicional de caráter suplementar no valor global de R$ 50.000,00 (CINQUENTA MIL
-REAIS), para reforço de dotações orçamentárias, sob a seguinte classificação econômica e programática:
-
-www.diariomunicipal.com.br/famurs
-
-300
-
-Rio Grande do Sul , 27 de Fevereiro de 2026 • Diário Oficial dos Municípios do Estado do Rio Grande do Sul •
-CLASSIFICAÇÃO INSTITUCIONAL
-CLASSIFICAÇÃO FUNCIONAL PROGRAMÁTICA
-Elemento de Despesa
-Órgão
-Unidade
-Código
-Projeto/Atividade
-12 - SEC MUNIC DE 001
-DEPTOS
-Ações culturais, eventos e
-0013.0391.0202.2009
-33350410000000000000
-CULTURA
-SUBORDINADOS
-religiosidade
-12 - SEC MUNIC DE 001
-DEPTOS
-Ações culturais, eventos e
-0013.0391.0202.2009
-33350410000000000000
-CULTURA
-SUBORDINADOS
-religiosidade
-TOTAL DOS CRÉDITOS SUPLEMENTARES
-
-ANO XVIII | Nº 4277
-
-Fonte
-Recurso
-
-de Código
-Reduzido
-
-15002005
-
-2642
-
-15.000,00
-
-15002005
-
-2642
-
-35.000,00
-
-Valor Suplementado
-
-R$ 50.000,00
-
-Art. 28º - O crédito aberto de acordo com o art 27º, será compensado através do produto da redução orçamentária, sob a seguinte classificação
-econômica e programática:
-CLASSIFICAÇÃO INSTITUCIONAL
-Órgão
-Unidade
-02 - GABINETE DO 008 - RESERVA
-PREFEITO
-CONTINGÊNCIA
-TOTAL DOS CRÉDITOS
-
-DE
-
-CLASSIFICAÇÃO FUNCIONAL PROGRAMÁTICA
-Código
-Projeto/Atividade
-
-Elemento de Despesa
-
-Fonte
-Recurso
-
-0099.0999.0103.2029
-
-39999040000000000000
-
-15000001
-
-Reserva de Contingência
-
-de Código
-Reduzido
-92
-
-Valor Suplementado
-50.000,00
-R$ 50.000,00
-
-Art. 29º - Este Decreto entra em vigor na data de sua publicação.
-Gabinete do Prefeito Municipal de Guaíba, 26 de Fevereiro de 2026.
-MARCELO MARANATA SOARES REINALDO
-Prefeito Municipal
-RAFAEL DE AVILA TEIXEIRA
-Secretário de Administração
-CPF: 018.065.400-45
-Publicado por:
-Lauren Oliveira Bastos
+Publicado por: Lauren Oliveira Bastos

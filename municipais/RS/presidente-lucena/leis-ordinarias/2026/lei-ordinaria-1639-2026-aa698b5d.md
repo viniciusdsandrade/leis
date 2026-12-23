@@ -6,131 +6,90 @@ tipo: "Lei Ordinária"
 numero: "1639"
 data: 2026-04-02
 ano: "2026"
-revogada: false
+revogada: null
 versao_texto: "publicação original"
+extrator: "geometria-colunas-v3"
+sha256_pdf: "56fd3c934ce3d7949efa866adcfad0d42bf6f3c71142e21167230eb44296c2fd"
 publicacao: "Diário Oficial de 06/04/2026"
 data_publicacao: 2026-04-06
 codigo_identificador: "AA698B5D"
 fonte: "https://www-storage.voxtecnologia.com.br/?m=sigpub.publicacao&f=159&i=publicado_117815_2026-04-02_5d472f27c942ab3876c7563f39e3fcdf.pdf"
-baixado_em: 2026-10-15
+baixado_em: 2026-12-23
 ---
 # LEI MUNICIPAL Nº 1.639, DE 02 DE ABRIL DE 2026.
 
-LEI MUNICIPAL Nº 1.639, DE 02 DE ABRIL DE 2026.
+LEI MUNICIPAL Nº 1.639, DE 02 DE ABRIL DE 2026. AUMENTA O NÚMERO DE CARGOS DE TÉCNICO EM ENFERMAGEM, E DÁ OUTRAS PROVIDÊNCIAS.
 
-www.diariomunicipal.com.br/famurs
+O PREFEITO MUNICIPAL DE PRESIDENTE LUCENA, no uso de suas atribuições legais, faço saber que a Câmara aprovou e eu sanciono a seguinte:
 
-151
-
-Rio Grande do Sul , 06 de Abril de 2026 • Diário Oficial dos Municípios do Estado do Rio Grande do Sul •
-
-ANO XVIII | Nº 4302
-
-AUMENTA O NÚMERO DE CARGOS DE TÉCNICO EM ENFERMAGEM, E DÁ OUTRAS PROVIDÊNCIAS.
-O PREFEITO MUNICIPAL DE PRESIDENTE LUCENA, no uso de suas atribuições legais, faço saber que a Câmara aprovou e eu sanciono a
-seguinte:
 LEI
-Art. 1º Fica alterada a redação do Art.3° da Lei Municipal n° 808/2012, quanto ao número de cargos de TÉCNICO EM ENFERMAGEM,
-acrescentando mais 01 (uma) vaga, conforme abaixo:
-Art. 3º - O quadro de cargos de provimento efetivo é integrado pelas seguintes categorias funcionais, com o respectivo número de cargos e padrões
-de vencimento:
-Denominação da Categoria Funcional
-- Agente Administrativo
-- Agente de Fiscalização
-- Assistente Social - 20h
-- Auxiliar de Desenvolvimento Infantil
-- Auxiliar de Serviços Gerais - 22h
-- Auxiliar de Serviços Gerais - 30h
-- Auxiliar de Serviços Gerais - 40h
-- Dentista - 20h
-- Desenhista/Projetista
-- Enfermeiro(a)
-- Engenheiro (a)
-- Farmacêutico
-- Médico – 10h
-- Médico – 20h
-- Motorista
-- Nutricionista
-- Operador de Máquina
-- Operário
-- Operário Especializado
-- Psicólogo
-- Técnico em Contabilidade
-- Técnico(a) de Enfermagem
-- Tesoureiro
-- Telefonista/Recepcionista
-- Contador
-- Fonoaudiólogo
-- Fiscal Tributário
-- Licenciador Ambiental
-- Procurador
 
-Nº de cargos
-12
-02
-02
-14
-02
-01
-20
-02
-01
-02
-01
-02
-02
-03
-10
-01
-08
-10
-02
-01
-01
-05
-01
-03
-01
-02
-01
-01
-01
+Art. 1º Fica alterada a redação do Art.3° da Lei Municipal n° 808/2012, quanto ao número de cargos de TÉCNICO EM ENFERMAGEM, acrescentando mais 01 (uma) vaga, conforme abaixo:
 
-Padrão
-EF 05
-EF 05
-EF 09
-EF 04
-EF 01
-EF 01a
-EF 02
-EF 11
-EF 07
-EF 11
-EF 11
-EF 10
-EF 09
-EF 12
-EF 04
-EF 10
-EF 07
-EF 03
-EF 07
-EF 10
-EF 10
-EF 10
-EF 08
-EF 02
-EF 09
-EF 09
-EF 09
-EF 09
-EF 09
+Art. 3º - O quadro de cargos de provimento efetivo é integrado pelas seguintes categorias funcionais, com o respectivo número de cargos e padrões de vencimento:
+
+Denominação da Categoria Funcional   Nº de cargos   Padrão
+
+- Agente Administrativo   12   EF 05
+
+- Agente de Fiscalização   02   EF 05
+
+- Assistente Social - 20h   02   EF 09
+
+- Auxiliar de Desenvolvimento Infantil   14   EF 04
+
+- Auxiliar de Serviços Gerais - 22h   02   EF 01
+
+- Auxiliar de Serviços Gerais - 30h   01   EF 01a
+
+- Auxiliar de Serviços Gerais - 40h   20   EF 02
+
+- Dentista - 20h   02   EF 11
+
+- Desenhista/Projetista   01   EF 07
+
+- Enfermeiro(a)   02   EF 11
+
+- Engenheiro (a)   01   EF 11
+
+- Farmacêutico   02   EF 10
+
+- Médico – 10h   02   EF 09
+
+- Médico – 20h   03   EF 12
+
+- Motorista   10   EF 04
+
+- Nutricionista   01   EF 10
+
+- Operador de Máquina   08   EF 07
+
+- Operário   10   EF 03
+
+- Operário Especializado   02   EF 07
+
+- Psicólogo   01   EF 10
+
+- Técnico em Contabilidade   01   EF 10
+
+- Técnico(a) de Enfermagem   05   EF 10
+
+- Tesoureiro   01   EF 08
+
+- Telefonista/Recepcionista   03   EF 02
+
+- Contador   01   EF 09
+
+- Fonoaudiólogo   02   EF 09
+
+- Fiscal Tributário   01   EF 09
+
+- Licenciador Ambiental   01   EF 09
+
+- Procurador   01   EF 09
 
 Art. 2º Em decorrência da presente Lei, o número de cargos de TÉCNICO EM ENFERMAGEM, passa a ser de 05 (cinco) cargos.
-Art. 3º Esta Lei entra em vigor na data da sua publicação.
-Presidente Lucena, 02 de abril de 2026.
-LUIZ JOSÉ SPANIOL
-Prefeito Municipal
-Publicado por:
-Lucineia Gubert
+
+Art. 3º Esta Lei entra em vigor na data da sua publicação. Presidente Lucena, 02 de abril de 2026. LUIZ JOSÉ SPANIOL Prefeito Municipal
+
+Publicado por: Lucineia Gubert

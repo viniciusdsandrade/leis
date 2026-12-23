@@ -5,142 +5,116 @@ municipio: "SÃO VENDELINO"
 tipo: "Decreto"
 numero: "112"
 data: 2025-12-09
+ementa: "Abre créditos suplementares no valor de R$ 6.495,00 (seis mil, quatrocentos e noventa e cinco reais)."
 ano: "2025"
-revogada: false
+revogada: null
 versao_texto: "publicação original"
+extrator: "geometria-colunas-v3"
+sha256_pdf: "8784a1468348bbe6b32ecc02c71f970c13312754019c3fea140e9e6c3213058a"
 publicacao: "Diário Oficial de 27/02/2026"
 data_publicacao: 2026-02-27
 codigo_identificador: "D46CBE0B"
 fonte: "https://www-storage.voxtecnologia.com.br/?m=sigpub.publicacao&f=159&i=publicado_117790_2026-02-26_14a044eba852edf30d8f200bf09a3c89.pdf"
-baixado_em: 2026-10-15
+baixado_em: 2026-12-23
 ---
 # DECRETO Nº 112, DE 9 DE DEZEMBRO DE 2025.
 
 DECRETO Nº 112, DE 9 DE DEZEMBRO DE 2025.
-DECRETO Nº 112, DE 9 de dezembro de 2025.
-Abre créditos suplementares no valor de R$ 6.495,00 (seis mil, quatrocentos e noventa e cinco reais).
-RÉGIS PAULO FRITZEN, Prefeito Municipal de São Vendelino, no uso de suas atribuições legais e em conformidade com a Lei Municipal nº
-1.607, de 28 de novembro de 2024,
+
+DECRETO Nº 112, DE 9 de dezembro de 2025. Abre créditos suplementares no valor de R$ 6.495,00 (seis mil, quatrocentos e noventa e cinco reais).
+
+RÉGIS PAULO FRITZEN, Prefeito Municipal de São Vendelino, no uso de suas atribuições legais e em conformidade com a Lei Municipal nº 1.607, de 28 de novembro de 2024,
+
 DECRETA:
-Art. 1º. São abertos créditos suplementares no montante de R$ 6.495,00 (seis mil, quatrocentos e noventa e cinco reais) assim especificados:
-CRÉDITO SUPLEMENTAR
+
+Art. 1º. São abertos créditos suplementares no montante de R$ 6.495,00 (seis mil, quatrocentos e noventa e cinco reais) assim especificados: CRÉDITO SUPLEMENTAR
+
 5 - REDUÇÕES NA MESMA ENTIDADE
-05
 
-SECRETARIA MUNICIPAL DA FAZENDA
+05   SECRETARIA MUNICIPAL DA FAZENDA
 
-www.diariomunicipal.com.br/famurs
+001   MANUT DA SECRETARIA DA FAZENDA
 
-240
+04.123.0005   Manutencao Secretaria Fazenda
 
-Rio Grande do Sul , 27 de Fevereiro de 2026 • Diário Oficial dos Municípios do Estado do Rio Grande do Sul •
+04.123.0005.2007   MANUTENCAO SEC MUN DA FAZENDA
 
-ANO XVIII | Nº 4277
+500   Recursos não Vinculados de Impostos
 
-001
-04.123.0005
-04.123.0005.2007
-500
-0001
-005012 - 3.3.3.90.30
+0001   RECURSO LIVRE
 
-MANUT DA SECRETARIA DA FAZENDA
-Manutencao Secretaria Fazenda
-MANUTENCAO SEC MUN DA FAZENDA
-Recursos não Vinculados de Impostos
-RECURSO LIVRE
-MATERIAL DE CONSUMO
+005012 - 3.3.3.90.30   MATERIAL DE CONSUMO   140,00
 
-140,00
+06   SECRET MUN.EDUCACAO,CULT.E DESPORTO
 
-06
-003
-12.361.0008
-12.361.0008.2133
-546
-1028
-006560 - 3.3.3.90.39
+003   RECURSOS VINCULADOS
 
-SECRET MUN.EDUCACAO,CULT.E DESPORTO
-RECURSOS VINCULADOS
-Manutencao Ensino Fundamental
-ESCOLA TEMPO INTEGRAL
-Transferências do FUNDEB - Complementação da União - ETI
-ESCOLA EM TEMPO INTEGRAL ETI CICLO 24/25
-OUTROS SERV. TERCEIROS - P. JURÍDICA
+12.361.0008   Manutencao Ensino Fundamental
 
-4.505,00
+12.361.0008.2133   ESCOLA TEMPO INTEGRAL
 
-06
-005
-13.392.0209
-13.392.0209.2064
-500
-0001
-006155 - 3.3.3.90.39
+546   Transferências do FUNDEB - Complementação da União - ETI
 
-SECRET MUN.EDUCACAO,CULT.E DESPORTO
-CULTURA E TURISMO
-Incentivo a Cultura
-MANUTENCAO ATIV.CULTURAIS E INCENTIVOS A CULTURA
-Recursos não Vinculados de Impostos
-RECURSO LIVRE
-OUTROS SERV. TERCEIROS - P. JURÍDICA
+1028   ESCOLA EM TEMPO INTEGRAL ETI CICLO 24/25
 
-350,00
+006560 - 3.3.3.90.39   OUTROS SERV. TERCEIROS - P. JURÍDICA   4.505,00
 
-09
-001
-04.122.0016
-04.122.0016.2016
-500
-0001
-009014 - 3.3.3.90.30
+06   SECRET MUN.EDUCACAO,CULT.E DESPORTO
 
-SECRETARIA MUNIC.DE OBRAS E TRANSITO
-MANUT DA SEC DE OBRAS/TRANSITO
-Manutencao Secretaria Obras
-MANUT SEC MUN OBRAS E TRANSITO
-Recursos não Vinculados de Impostos
-RECURSO LIVRE
-MATERIAL DE CONSUMO
-TOTAL DE CRÉDITO SUPLEMENTAR
+005   CULTURA E TURISMO
 
-1.500,00
-6.495,00
+13.392.0209   Incentivo a Cultura
 
-Art. 2º. Os créditos de que trata o artigo anterior serão cobertos por:
-I: a seguinte redução orçamentária:
-REDUÇÃO DE CRÉDITO
+13.392.0209.2064   MANUTENCAO ATIV.CULTURAIS E INCENTIVOS A CULTURA
+
+500   Recursos não Vinculados de Impostos
+
+0001   RECURSO LIVRE
+
+006155 - 3.3.3.90.39   OUTROS SERV. TERCEIROS - P. JURÍDICA   350,00
+
+09   SECRETARIA MUNIC.DE OBRAS E TRANSITO
+
+001   MANUT DA SEC DE OBRAS/TRANSITO
+
+04.122.0016   Manutencao Secretaria Obras
+
+04.122.0016.2016   MANUT SEC MUN OBRAS E TRANSITO
+
+500   Recursos não Vinculados de Impostos
+
+0001   RECURSO LIVRE
+
+009014 - 3.3.3.90.30   MATERIAL DE CONSUMO   1.500,00
+
+TOTAL DE CRÉDITO SUPLEMENTAR   6.495,00
+
+Art. 2º. Os créditos de que trata o artigo anterior serão cobertos por: I: a seguinte redução orçamentária: REDUÇÃO DE CRÉDITO
+
 5 - REDUÇÕES NA MESMA ENTIDADE
-06
-001
-12.128.0008
-12.128.0008.2130
-500
-0020
-006204 - 3.3.3.90.39
 
-SECRET MUN.EDUCACAO,CULT.E DESPORTO
-MANUTENCAO E DESENVOLVIMENTO ENSINO MDE
-Manutencao Ensino Fundamental
-MANUTENÇÃO DA FORMAÇÃO DOS PROFISSIONAIS
-Recursos não Vinculados de Impostos
-MDE
-OUTROS SERV. TERCEIROS - P. JURÍDICA
-TOTAL DE REDUÇÃO DE CRÉDITO
+06   SECRET MUN.EDUCACAO,CULT.E DESPORTO
 
-6.495,00
-6.495,00
+001   MANUTENCAO E DESENVOLVIMENTO ENSINO MDE
 
-II: Superávit financeiro apurado no exercício anterior no valor de 0,00 (seis mil, quatrocentos e noventa e cinco reais).
-III: Excesso de arrecadação no valor de 0,00 ().
-Art.3º. Revogadas as disposições em contrário, este Decreto entrará em vigor na data da sua publicação.
-GABINETE DO PREFEITO MUNICIPAL DE SÃO VENDELINO, 9 de dezembro de 2025.
-RÉGIS PAULO FRITZEN
-Prefeito Municipal
-Registre-se e Publique-se
-CAREN ISABEL SCHNEIDER DALCIN
-Secretária Municipal Geral de Governo
-Publicado por:
-Priscila Weschenfelder do Monte
+12.128.0008   Manutencao Ensino Fundamental
+
+12.128.0008.2130   MANUTENÇÃO DA FORMAÇÃO DOS PROFISSIONAIS
+
+500   Recursos não Vinculados de Impostos
+
+0020   MDE
+
+006204 - 3.3.3.90.39   OUTROS SERV. TERCEIROS - P. JURÍDICA   6.495,00
+
+TOTAL DE REDUÇÃO DE CRÉDITO   6.495,00
+
+II: Superávit financeiro apurado no exercício anterior no valor de 0,00 (seis mil, quatrocentos e noventa e cinco reais). III: Excesso de arrecadação no valor de 0,00 ().
+
+Art.3º. Revogadas as disposições em contrário, este Decreto entrará em vigor na data da sua publicação. GABINETE DO PREFEITO MUNICIPAL DE SÃO VENDELINO, 9 de dezembro de 2025.
+
+RÉGIS PAULO FRITZEN Prefeito Municipal
+
+Registre-se e Publique-se CAREN ISABEL SCHNEIDER DALCIN Secretária Municipal Geral de Governo
+
+Publicado por: Priscila Weschenfelder do Monte

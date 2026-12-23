@@ -1,0 +1,257 @@
+---
+titulo: "RESOLUÇÃO Nº 002/2026"
+uf: "PE"
+municipio: "FREI MIGUELINHO"
+tipo: "Resolução"
+numero: "002"
+data: 2026-01-19
+data_obtida_de: "fecho"
+ementa: "Dispõe sobre a publicação da lista definitiva de beneficiários do rateio dos recursos oriundos dos Precatórios do FUNDEF no Município de Frei Miguelinho/PE e dá outras providências."
+ano: "2026"
+revogada: null
+versao_texto: "publicação original"
+extrator: "geometria-colunas-v3"
+sha256_pdf: "2385c228e4df683b6dcf7587285debbbfcf8413a5a12c9f72b253b1dfb02f13d"
+publicacao: "Diário Oficial de 20/01/2026"
+data_publicacao: 2026-01-20
+codigo_identificador: "3ABCD6B4"
+fonte: "https://www-storage.voxtecnologia.com.br/?m=sigpub.publicacao&f=365&i=publicado_115730_2026-01-19_3470bbef1d59a3e96ddf1f78cf77a00c.pdf"
+baixado_em: 2026-12-23
+---
+# RESOLUÇÃO Nº 002/2026
+
+RESOLUÇÃO Nº 002/2026
+
+RESOLUÇÃO Nº 002/2026
+
+Dispõe sobre a publicação da lista definitiva de beneficiários do rateio dos recursos oriundos dos Precatórios do FUNDEF no Município de Frei Miguelinho/PE e dá outras providências.
+
+A Secretaria Municipal de Administração juntamente com a Secretaria Municipal de Educação do Município de Frei Miguelinho, no uso de suas atribuições legais, especialmente aquelas conferidas pela Lei Municipal nº 591/2022, e
+
+CONSIDERANDO a necessidade de garantir a transparência, a publicidade e o controle social na distribuição dos recursos oriundos dos Precatórios do FUNDEF;
+
+CONSIDERANDO o disposto na legislação municipal que regulamenta os critérios de habilitação e rateio dos referidos recursos;
+
+CONSIDERANDO a conclusão da análise dos cadastros, documentos e informações prestadas pelos potenciais beneficiários;
+
+RESOLVE:
+
+Art. 1º Tornar pública a lista nominal definitiva dos beneficiários habilitados ao rateio dos recursos oriundos dos Precatórios do FUNDEF do Município de Frei Miguelinho, elaborada em conformidade com a Lei Municipal nº 591/2022 e demais normas aplicáveis.
+
+Art. 2º A lista de beneficiários de que trata o artigo anterior será divulgada também nos meios oficiais do Município, inclusive no sítio eletrônico oficial e no mural da Prefeitura Municipal, para conhecimento geral.
+
+Art. 3º Os valores individuais a serem pagos a cada beneficiário observarão os critérios legais, de acordo com os cálculos já divulgados em atos anteriores.
+
+Art. 4º Esta Resolução entra em vigor na data de sua publicação.
+
+Frei Miguelinho/PE, 19 de janeiro de 2026.
+
+ALIANDRA ALVES LUCENA PEREIRA DE OLIVEIRA
+
+Secretária Municipal de Administração
+
+MARIA AUXILIADORA PEREIRA
+
+Secretária Municipal de Educação
+
+PREFEITURA DE FREI MIGUELINHO
+
+LISTA DE BENEFICIÁRIOS DOS PRECATÓRIOS DO FUNDEF
+
+036.***.***-16 AERIDES SOARES DE AZEVEDO
+
+034.***.***-10 ALCINEIDE MARIA DE LUCENA
+
+000.***.***-74 ALEXSANDRA ROSENDO DE OLIVEIRA
+
+945.***.***-53 ANDREIA MARIA DE MOURA
+
+030.***.***-46 ANDREIA MARIA LEITAO DA SILVA
+
+023.***.***-05 ANDREY DE PAULA MEDEIROS
+
+010.***.***-89 BENEDITA MARIA DE SOUSA
+
+401.***.***-72 CARLOS ALBERTO ARRUDA CAMPOS
+
+472.***.***-91 CARMELITA SILVA DA COSTA
+
+255.***.***-84 CAROLINA DOS SANTOS VERAS E SILVA
+
+299.***.***-06 CELIA CORREIA DE ARRUDA
+
+253.***.***-20 CICERA JOSEFA DA SILVA
+
+141.***.***-87 CLAUDICEIA CORREIA DE ARRUDA
+
+945.***.***-72 CLAUDIVÂNIA MARIA DE LUCENA
+
+034.***.***-92 CLECIO JOSE DE SOUSA
+
+188.***.***-34 CLEONICE MOURA DE ANDRADE SILVA
+
+029.***.***-52 CLODENICE MARIA DE MOURA
+
+879.***.***-00 CRISTINA MARIA DE ARRUDA
+
+026.***.***-66 DEIZE MOURA DE SOUSA VICENTE
+
+880.***.***-68 EDMILSON GONCALVES DE ARRUDA
+
+060.***.***-02 ELIANE GOMES SILVA
+
+493.***.***-20 ELIANE LUCENA DE SOUZA
+
+338.***.***-68 ELIZABETE LUCENA DE SOUZA
+
+141.***.***-91 ESTELITA MARIA DA SILVA
+
+665.***.***-00 ETIENNE HENRIQUE LEAL
+
+232.***.***-68 EUNICE PEDRO DA SILVA
+
+034.***.***-02 EVALDA LOURENCO DE LIMA
+
+319.***.***-04 EVERALDO BRAZ DE SOUSA
+
+032.***.***-57 FABIANA SOARES OLIVEIRA E SILVA
+
+855.***.***-20 FLAVIO ALVES DA SILVA
+
+920.***.***-20 FLAVIO CABRAL DO NASCIMENTO
+
+478.***.***-72 GISELE LEMOS CABRAL
+
+435.***.***-04 HELENA BERNARDINA DA CONCEICAO 022.***.***-03 HELENA MARIA DOS SANTOS 196.***.***-91 IVANILDO JOSE DA SILVA 435.***.***-15 IVONE AGOSTINHO DA SILVA 032.***.***-69 IVONE PEREIRA DE MOURA 277.***.***-72 IVONETE ALVES DA SILVA 089.***.***-53 JAIME ALVES DE MOURA 032.***.***-97 JAISE SANTOS DA SILVA
+
+032.***.***-28 JANAINA LIMA DE SOUSA 022.***.***-03 JANAINE SILVA SARINHO 856.***.***-20 JOELMA RITA DOS SANTOS 040.***.***-08 JOSE ALVES DOS SANTOS 627.***.***-82 JOSE CARLOS DE SOUSA
+
+023.***.***-56 JOSE CEZAR GOMES
+
+022.***.***-42 JOSE ERNILDO DE MORAIS 304.***.***-20 JOSÉ EVANDRO GONÇALVES DE LIMA 023.***.***-65 JOSE JERONILDO COSTA DE LIMA 633.***.***-20 JOSE LEITAO ALVES
+
+051.***.***-00 JOSE VITORINO DE ALMEIDA 100.***.***-49 JOSEFA BARBOSA DE MOURA 043.***.***-20 JOSEFA BERNARDINA DE MOURA SANTOS 843.***.***-53 JOSEFA MONICA FERREIRA DE MOURA DA SILVA
+
+848.***.***-53 JOSELMA DA SILVA MOURA 021.***.***-30 JOSENILDA SILVA DE SOUSA 145.***.***-68 JOSENILDO PEREIRA DE SOUZA 025.***.***-47 JOSIANE APARECIDA LUCAS BEZERRA 030.***.***-58 JOSILENE SALES DA SILVA 389.***.***-91 JOSINALVA DA SILVA DUARTE 024.***.***-77 JOSINETE SILVA DE OLIVEIRA LIMA 864.***.***-91 JOSIVANIA CABRAL DE BRITO 026.***.***-05 JUVELUCIA MARIA DA SILVA 029.***.***-28 LEIDJANE MARIA SALES
+
+486.***.***-72 LENICE MARIA DE LIMA
+
+019.***.***-40 LENIRA FRANCISCA DE MOURA SILVA 472.***.***-82 LENY DE MOURA BORBA
+
+034.***.***-12 LILIAN ALVES DE LIMA
+
+067.***.***-32 LINEIDE KARLA ARRUDA DA SILVA ANDRADE
+
+343.***.***-04 LUCENILDA BATISTA DE MOURA SILVA 545.***.***-20 LUCI LIMA CABRAL
+
+033.***.***-38 LUCIANA PEDRO DA SILVA 477.***.***-00 LUCIENE MARIA DOS SANTOS 435.***.***-91 LUCINEIDE BATISTA DE MOURA 449.***.***-34 LUIZA MARIA COSTA DA SILVA 448.***.***-91 LUZIA MARIA DE LIMA
+
+031.***.***-76 LUZINALDA DE OLIVEIRA SOARES 771.***.***-68 MANOEL BASILIO DA SILVA NETO 168.***.***-00 MANOEL LUIZ DE FRANCA 843.***.***-53 MARCIA ARANTES DE MOURA 909.***.***-87 MARGARETHE MIRTIS ARANTES 742.***.***-91 MARGARIDA SANTANA DA SILVA 042.***.***-20 MARIA ALVES DE SOUZA AGUIAR 394.***.***-87 MARIA ANA DOS SANTOS 704.***.***-49 MARIA APARECIDA DE BARROS FELIPE 024.***.***-63 MARIA CONCEICAO DA COSTA SOUSA 141.***.***-00 MARIA DA CONCEICAO DE ALMEIDA 704.***.***-00 MARIA DA GLORIA DE LIMA 128.***.***-20 MARIA DA LUZ LIMA
+
+418.***.***-20 MARIA DAS DORES ALVES 026.***.***-51 MARIA DAS DORES DE MOURA 972.***.***-25 MARIA DAS DORES DE MOURA 326.***.***-72 MARIA DAS GRACAS RAMOS GONCALVES DA SILVA
+
+329.***.***-87 MARIA DE FATIMA DE BARROS LIMA 141.***.***-87 MARIA DE JESUS RAMOS DE MOURA 299.***.***-15 MARIA DO CARMO SILVA LIMA 880.***.***-04 MARIA DO LIVRAMENTO XAVIER 419.***.***-72 MARIA DO SOCORRO DE MOURA 389.***.***-91 MARIA DO SOCORRO SILVA DE SOUSA 024.***.***-00 MARIA DOROTEIA DE OLIVEIRA 404.***.***-15 MARIA DUCICLEIDE DE OLIVEIRA 419.***.***-15 MARIA IVANISE DOS SANTOS MOURA 419.***.***-04 MARIA IZABEL GONÇALVES DE LIMA 551.***.***-00 MARIA JOSE ALVES DE SOUSA
+
+457.***.***-49 MARIA JOSE DE ALMEIDA
+
+128.***.***-00 MARIA JOSE DE LIMA
+
+843.***.***-34 MARIA JOSE DE MOURA
+
+253.***.***-82 MARIA JOSE DOS SANTOS LIMA
+
+493.***.***-68 MARIA JOSE PEREIRA DE MOURA
+
+521.***.***-04 MARIA LIDINALVA MOURA DOS SANTOS
+
+443.***.***-04 MARIA LUCIENE DA SILVA
+
+843.***.***-87 MARIA LUCINEIDE BARBOSA DA SILVA
+
+329.***.***-04 MARIA MORAES DA FONSECA
+
+030.***.***-86 MARIA REGINA SILVA DE FRANCA
+
+225.***.***-87 MARIA RITA DOS SANTOS
+
+036.***.***-42 MARIA ROSELIA SOARES
+
+190.***.***-00 MARIA SEVERINA DE MOURA
+
+718.***.***-04 MARIA SILVANIA DE LIMA ARAUJO
+
+190.***.***-15 MARIA SOARES DE MOURA
+
+258.***.***-15 MARLUCE DO ESPIRITO SANTO BISPO
+
+901.***.***-00 MARLUCE GONÇALVES DE OLIVEIRA
+
+073.***.***-80 MARY FEITOSA DE LIMA
+
+693.***.***-34 NAIARA PEREIRA FERREIRA
+
+843.***.***-00 NEJANE BARBOSA DA FONSECA
+
+329.***.***-34 NELMA MARIA DA SILVA GOMES
+
+026.***.***-17 NILVANIA BARBOSA DA FONSECA
+
+712.***.***-20 NORMA CRISTINA MIRANDA SILVA
+
+044.***.***-90 NÚBIA REJANE CABRAL DE BRITO CAVALCANTI
+
+026.***.***-01 PAULO SERGIO BARBOSA
+
+038.***.***-20 POLLYANE COSTA DA SILVA BARBOS
+
+028.***.***-64 RAQUEL ANTONIA DA SILVA ANDRADE
+
+032.***.***-10 RAQUEL ELITA BEZERRA DE ALMEIDA
+
+026.***.***-24 REGINA MARIA DE SANTANA SILVA
+
+960.***.***-34 REJANE SILVA DE SOUSA NASCIMENTO
+
+519.***.***-15 RISONEIDE ALVES DE SOUZA
+
+021.***.***-04 RITA BARBOSA DE BARROS
+
+415.***.***-00 ROBENILDA FERREIRA DE QUEIROZ
+
+057.***.***-30 ROBERTA ALVES DOS SANTOS BARBOSA
+
+039.***.***-85 ROSANGELA LEMOS CABRAL
+
+021.***.***-01 ROSINEIDE MARIA DO NASCIMENTO
+
+051.***.***-72 SEVERINA MARIA DE ALMEIDA SOUSA
+
+460.***.***-68 SEVERINA MARIA DE BARROS SILVA
+
+357.***.***-00 SEVERINO BRAZ FILHO
+
+031.***.***-08 SEVERINO LOURENCO DE LIMA
+
+028.***.***-01 SOLANGE LEAL DE ARRUDA
+
+019.***.***-61 SUELI RIBEIRO DE SALES
+
+438.***.***-15 SUELY BARBOSA DA SILVA
+
+960.***.***-15 TATIANA DA SILVA SOARES
+
+389.***.***-53 TEREZINHA FRANCISCA DE SOUZA
+
+033.***.***-04 VANILUCIA BARBOSA DE LUCENA
+
+026.***.***-10 VELMALUCIA DA SILVA
+
+448.***.***-91 VERA LUCIA BARROS DE OLIVEIRA
+
+843.***.***-04 VERA LUCIA MARIA DA SILVA
+
+253.***.***-68 VERONICA MARIA GONCALVES BARBOSA DA SILVA
+
+027.***.***-01 ZENAIDE ALVES DE OLIVEIRA
+
+Publicado por: Maria Luiza de Lucena

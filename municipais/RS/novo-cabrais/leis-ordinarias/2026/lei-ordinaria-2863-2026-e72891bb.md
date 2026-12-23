@@ -1,0 +1,48 @@
+---
+titulo: "LEI Nº 2863/2026, DE 13 DE FEVEREIRO DE 2026"
+uf: "RS"
+municipio: "NOVO CABRAIS"
+tipo: "Lei Ordinária"
+numero: "2863"
+data: 2026-02-13
+ementa: "Estende aos ocupantes de cargos eletivos, vereadores, o mesmo índice de revisão geral concedido pelo Poder Legislativo e dá outras providências."
+ano: "2026"
+revogada: null
+versao_texto: "publicação original"
+extrator: "geometria-colunas-v3"
+sha256_pdf: "dada1369c220c33410c19887881b7161cbd5955d09457fa8919552e0b5c5be1e"
+publicacao: "Diário Oficial de 16/02/2026"
+data_publicacao: 2026-02-16
+codigo_identificador: "E72891BB"
+fonte: "https://www-storage.voxtecnologia.com.br/?m=sigpub.publicacao&f=159&i=publicado_117781_2026-02-13_f4bcb136778b5f118148dbefe262e85e.pdf"
+baixado_em: 2026-12-23
+---
+# LEI Nº 2863/2026, DE 13 DE FEVEREIRO DE 2026
+
+LEI Nº 2863/2026, DE 13 DE FEVEREIRO DE 2026
+
+Estende aos ocupantes de cargos eletivos, vereadores, o mesmo índice de revisão geral concedido pelo Poder Legislativo e dá outras providências.
+
+O PREFEITO MUNICIPAL DE NOVO CABRAIS, em exercício, no uso das atribuições que lhe confere o art. 57 da Lei Orgânica, faz saber que a Câmara de Vereadores de Novo Cabrais aprovou e ele sanciona e promulga a seguinte Lei:
+
+Art. 1º - A revisão geral, anual, de que trata o Inciso X, parte final, do
+
+Art. 37, da Constituição Federal, será feita, pela aplicação do Índice de 4,26% (quatro inteiros virgula vinte e seis por cento) aplica-se ao Subsídio dos Vereadores, nos mesmos índices e nas mesmas condições.
+
+Art. 2º - As despesas decorrentes da presente Lei ocorrerão por conta de verbas orçamentárias próprias.
+
+Art. 3º A presente Lei entrará em vigor na data de sua publicação, com seus efeitos vigendo a partir de 1º de Fevereiro de 2026.
+
+Novo Cabrais, 13 de fevereiro de 2026.
+
+MAIQUEL ANDRIEL SECKLER BUTZKE
+
+Prefeito Municipal em Exercício
+
+Registre-se e Publique-se
+
+EDSON JOEL LAWALL
+
+Secretário de Administração
+
+Publicado por: Jarbas Ivanês Deicke
