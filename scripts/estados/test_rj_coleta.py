@@ -77,6 +77,16 @@ class InterfaceTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "elemento visual"):
             rj.corpo_normativo(pagina_com(self.ESPACADOR, figura))
 
+    def test_imagem_sem_tamanho_para_ter_texto_nao_barra(self):
+        figura = '<img src="/contlei.nsf/x/TextoL/0.4396?OpenElement&amp;FieldElemFormat=gif" width="%s" height="%s">'
+        corpo = rj.corpo_normativo(pagina_com(figura % (1, 1), figura % (16, 1), figura % (2, 3)))
+        self.assertIn("Fica criado o fundo", corpo)
+        self.assertNotIn("•", corpo)
+        self.assertIn("•", rj.corpo_normativo(pagina_com(figura % (9, 9))))
+        for medida in ((10, 10), (32, 24), ("", 1)):
+            with self.assertRaisesRegex(ValueError, "elemento visual"):
+                rj.corpo_normativo(pagina_com(figura % medida))
+
     def test_identidade_exata(self):
         base = {"width": "170", "height": "1", "src": ICONES + "ecblank.gif", "border": "0", "alt": ""}
         self.assertTrue(rj.imagem_de_interface(base))

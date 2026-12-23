@@ -1351,12 +1351,17 @@
 {"norma":"SE/decretos/2026/dec-1584-2026-id42971","revoga":{"SE/decretos/2025/dec-1333-2025-id34455":["Art. 1, Inciso XI"]}}
 {"norma":"SE/decretos/2026/dec-1588-2026-id43113","altera":{"SE/decretos/2002/dec-21400-2002-id31521":[],"SE/decretos/2025/dec-1277-2025-id33963":["Art. 3, Inciso IV"]},"revoga":{"SE/decretos/2025/dec-1277-2025-id33963":["Art. 3, Inciso IV"]}}
 {"norma":"SE/decretos/2026/dec-1589-2026-id43139","altera":{"SE/decretos/2026/dec-1444-2026-id36717":["Art. 1, Inciso II"]}}
+{"norma":"SE/decretos/2026/dec-1600-2026-id43244","regulamenta":{"SE/leis-ordinarias/2026/l-10069-2026-id12644":[]}}
+{"norma":"SE/decretos/2026/dec-1601-2026-id43245","regulamenta":{"SE/leis-ordinarias/2026/l-10064-2026-id12639":[]}}
+{"norma":"SE/decretos/2026/dec-1602-2026-id43246","regulamenta":{"SE/leis-ordinarias/2026/l-10065-2026-id12640":[]}}
 {"norma":"SE/decretos/2026/dec-1603-2026-id43247","altera":{"SE/decretos/2002/dec-21400-2002-id31521":[]}}
 {"norma":"SE/decretos/2026/dec-1610-2026-id43333","altera":{"SE/decretos/2002/dec-21400-2002-id31521":[]}}
 {"norma":"SE/decretos/2026/dec-1611-2026-id43334","altera":{"SE/decretos/2002/dec-21400-2002-id31521":[]}}
 {"norma":"SE/decretos/2026/dec-1614-2026-id43369","altera":{"SE/decretos/2026/dec-1585-2026-id43003":["Art. 1"]}}
 {"norma":"SE/decretos/2026/dec-1615-2026-id43412","altera":{"SE/decretos/2002/dec-21400-2002-id31521":[]}}
 {"norma":"SE/decretos/2026/dec-1618-2026-id43415","altera":{"SE/decretos/2024/dec-796-2024-id31283":["Art. 1"]}}
+{"norma":"SE/decretos/2026/dec-1633-2026-id43490","altera":{"SE/decretos/2026/dec-1381-2026-id35722":["Art. 1"]}}
+{"norma":"SE/decretos/2026/dec-1634-2026-id43491","altera":{"SE/decretos/2024/dec-796-2024-id31283":["Art. 1, Inciso VII"]}}
 {"norma":"SE/decretos-lei/1969/dl-10-1969-id8808","altera":{"SE/leis-ordinarias/1959/l-943-1959-id8743":["Art. 4","Art. 5","Art. 7"],"SE/leis-ordinarias/1967/l-1505-1967-id8498":["Art. 11"]}}
 {"norma":"SE/decretos-lei/1969/dl-126-1969-id9241","altera":{"SE/leis-ordinarias/1957/l-883-1957-id7995":["Art. 4, Parágrafo Único"]}}
 {"norma":"SE/decretos-lei/1969/dl-144-1969-id8834","altera":{"SE/leis-ordinarias/1963/l-1218-1963-id8213":["Art. 553, § 1","Art. 600"]}}
@@ -1779,6 +1784,7 @@
 {"norma":"SE/leis-complementares/2026/c-467-2026-id12591","acrescenta":{"SE/leis-complementares/1996/c-27-1996-id9349":["Art. 87, Inciso IX"]}}
 {"norma":"SE/leis-complementares/2026/c-468-2026-id12592","altera":{"SE/leis-complementares/2015/c-265-2015-id9586":["Art. 12"]}}
 {"norma":"SE/leis-complementares/2026/c-469-2026-id12593","altera":{"SE/leis-complementares/1990/c-1-1990-id9323":[]},"acrescenta":{"SE/leis-complementares/1990/c-1-1990-id9323":["Art. 1-A"]}}
+{"norma":"SE/leis-complementares/2026/c-470-2026-id12631","altera":{"SE/leis-complementares/2018/c-307-2018-id10082":["Anexo Único"],"SE/leis-complementares/2026/c-456-2026-id12483":["Art. 2"]}}
 {"norma":"SE/leis-delegadas/1970/ld-2-1970-id5584","altera":{"SE/decretos-lei/1970/dl-292-1970-id7222":[]}}
 {"norma":"SE/leis-delegadas/1971/ld-3-1971-id5585","altera":{"SE/decretos-lei/1969/dl-251-1969-id8963":[]}}
 {"norma":"SE/leis-delegadas/1971/ld-6-1971-id5588","altera":{"SE/leis-delegadas/1970/ld-2-1970-id5584":["Art. 3, Caput"]}}
@@ -2817,6 +2823,14 @@
 {"norma":"SE/leis-ordinarias/2026/l-10044-2026-id12618","revoga":{"SE/leis-ordinarias/1990/l-2942-1990-id6934":[""]}}
 {"norma":"SE/leis-ordinarias/2026/l-10050-2026-id12624","altera":{"SE/leis-ordinarias/2008/l-6450-2008-id2545":[]},"acrescenta":{"SE/leis-ordinarias/2008/l-6450-2008-id2545":["Art. 6-A","Art. 6-B","Art. 6-C","Art. 6-D","Art. 6-E","Art. 6-F","Art. 6-G"]},"revoga":{"SE/leis-ordinarias/2010/l-7002-2010-id5201":[""]}}
 {"norma":"SE/leis-ordinarias/2026/l-10051-2026-id12625","altera":{"SE/leis-ordinarias/2010/l-6925-2010-id5124":[]}}
+{"norma":"SE/leis-ordinarias/2026/l-10058-2026-id12633","altera":{"SE/leis-ordinarias/2021/l-8943-2021-id10055":["Art. 1, § 14"]}}
+{"norma":"SE/leis-ordinarias/2026/l-10059-2026-id12634","altera":{"SE/leis-ordinarias/2005/l-5784-2005-id1860":[]}}
+{"norma":"SE/leis-ordinarias/2026/l-10060-2026-id12635","altera":{"SE/leis-ordinarias/2025/l-9850-2025-id12363":["Art. 1","Art. 6"]},"revoga":{"SE/leis-ordinarias/2025/l-9850-2025-id12363":["Art. 6"]}}
+{"norma":"SE/leis-ordinarias/2026/l-10062-2026-id12637","altera":{"SE/leis-ordinarias/1996/l-3796-1996-id2300":[]}}
+{"norma":"SE/leis-ordinarias/2026/l-10063-2026-id12638","altera":{"SE/leis-ordinarias/2019/l-8638-2019-id9656":["Anexo Único"]}}
+{"norma":"SE/leis-ordinarias/2026/l-10064-2026-id12639","acrescenta":{"SE/leis-ordinarias/2017/l-8293-2017-id5494":["Art. 2, § 3"]}}
+{"norma":"SE/leis-ordinarias/2026/l-10065-2026-id12640","altera":{"SE/leis-ordinarias/2019/l-8593-2019-id9702":[]}}
+{"norma":"SE/leis-ordinarias/2026/l-10068-2026-id12643","revoga":{"SE/leis-ordinarias/2007/l-6257-2007-id4700":[""]}}
 {"norma":"SE/leis-ordinarias/2026/l-9856-2026-id12412","altera":{"SE/leis-ordinarias/2023/l-9156-2023-id11449":[]},"revoga":{"SE/leis-ordinarias/1995/l-3630-1995-id4503":[""],"SE/leis-ordinarias/2005/l-5774-2005-id1850":[""]}}
 {"norma":"SE/leis-ordinarias/2026/l-9857-2026-id12413","altera":{"SE/leis-ordinarias/2024/l-9371-2024-id11880":[]}}
 {"norma":"SE/leis-ordinarias/2026/l-9871-2026-id12427","revoga":{"SE/leis-ordinarias/2004/l-5481-2004-id1558":[""]}}

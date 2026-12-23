@@ -3911,6 +3911,16 @@
 {"norma":"GO/decretos/2026/dec-11000-2026-id118540","altera":{"GO/decretos/2023/dec-10263-2023-id107154":["Anexo I"]}}
 {"norma":"GO/decretos/2026/dec-11001-2026-id118606","altera":{"GO/decretos/2026/dec-10989-2026-id117678":[]},"revoga":{"GO/decretos/2026/dec-10989-2026-id117678":["Art. 3"]}}
 {"norma":"GO/decretos/2026/dec-11002-2026-id118784","altera":{"GO/decretos/2026/dec-10957-2026-id116242":[]}}
+{"norma":"GO/decretos/2026/dec-11006-2026-id119122","altera":{"GO/decretos/1997/dec-4852-1997-id67266":["Anexo IX"],"GO/decretos/2018/dec-9142-2018-id70324":["Art. 5"],"GO/decretos/2020/dec-9724-2020-id103462":[]}}
+{"norma":"GO/decretos/2026/dec-11008-2026-id119154","revoga":{"GO/decretos/2025/dec-10815-2025-id111618":[""]}}
+{"norma":"GO/decretos/2026/dec-11012-2026-id119136","altera":{"GO/decretos/1997/dec-4852-1997-id67266":["Anexo VIII"],"GO/decretos/2020/dec-9724-2020-id103462":[],"GO/decretos/2022/dec-10187-2022-id106543":[]}}
+{"norma":"GO/decretos/2026/dec-11015-2026-id119139","altera":{"GO/decretos/2025/dec-10713-2025-id110994":[]}}
+{"norma":"GO/decretos/2026/dec-11017-2026-id119251","altera":{"GO/decretos/2024/dec-10464-2024-id108819":[]},"revoga":{"GO/decretos/2009/dec-6999-2009-id64047":[""]}}
+{"norma":"GO/decretos/2026/dec-11023-2026-id119258","altera":{"GO/decretos/1997/dec-4852-1997-id67266":["Anexo XIII"],"GO/decretos/2023/dec-10192-2023-id106592":[]},"revoga":{"GO/decretos/1997/dec-4852-1997-id67266":["Art. 33","Anexo XIII"]}}
+{"norma":"GO/decretos/2026/dec-11024-2026-id119321","altera":{"GO/decretos/1997/dec-4852-1997-id67266":["Anexo IX"]}}
+{"norma":"GO/decretos/2026/dec-11027-2026-id119338","revoga":{"GO/decretos/2025/dec-10814-2025-id111617":[""]}}
+{"norma":"GO/decretos/2026/dec-11028-2026-id119339","altera":{"GO/decretos/2026/dec-11001-2026-id118606":[]},"revoga":{"GO/decretos/2026/dec-11001-2026-id118606":["Art. 1, § 1"]}}
+{"norma":"GO/decretos/2026/dec-11033-2026-id119344","altera":{"GO/decretos/1997/dec-4852-1997-id67266":["Anexo IX","Art. 8, Caput"]}}
 {"norma":"GO/decretos-lei/1937/dl-003-1937-id102910","revoga":{"GO/leis-ordinarias/1937/lei-133-1937-id100504":[""]}}
 {"norma":"GO/decretos-lei/1937/dl-054-1937-id102921","revoga":{"GO/decretos/1933/dec-3266-1933-id71087":[""],"GO/decretos/1933/dec-4149-1933-id71751":[""],"GO/leis-ordinarias/1937/lei-253-1937-id100609":[""],"GO/decretos/1934/dec-5189-1934-id71338":[""],"GO/leis-ordinarias/1936/lei-065-1936-id100375":[""],"GO/leis-ordinarias/1936/lei-080-1936-id100477":[""],"GO/leis-ordinarias/1937/lei-141-1937-id100510":[""]}}
 {"norma":"GO/decretos-lei/1937/dl-056-1937-id102922","revoga":{"GO/leis-ordinarias/1935/lei-021-1935-id98432":[""],"GO/leis-ordinarias/1937/lei-200-1937-id100568":["Art. 1"]}}
@@ -4103,6 +4113,8 @@
 {"norma":"GO/emendas-constitucionais/2025/ec-86-2025-id110662","altera":{"GO/constituicao/1989/ce-sn-1989-id103152":[]}}
 {"norma":"GO/emendas-constitucionais/2025/ec-87-2025-id111453","altera":{"GO/constituicao/1989/ce-sn-1989-id103152":["Art. 15"]}}
 {"norma":"GO/emendas-constitucionais/2025/ec-88-2025-id111842","altera":{"GO/constituicao/1989/ce-sn-1989-id103152":[]}}
+{"norma":"GO/emendas-constitucionais/2026/ec-89-2026-id119160","altera":{"GO/constituicao/1989/ce-sn-1989-id103152":["Art. 65","Art. 97","Art. 121"]}}
+{"norma":"GO/emendas-constitucionais/2026/ec-90-2026-id119179","altera":{"GO/constituicao/1989/ce-sn-1989-id103152":["Art. 11","Art. 65","Art. 97"]}}
 {"norma":"GO/leis-complementares/1990/lc-004-1990-id101045","altera":{"GO/leis-complementares/1990/lc-002-1990-id101043":[]}}
 {"norma":"GO/leis-complementares/1991/lc-007-1991-id101040","altera":{"GO/leis-complementares/1990/lc-002-1990-id101043":[]}}
 {"norma":"GO/leis-complementares/1991/lc-008-1991-id101041","altera":{"GO/leis-complementares/1990/lc-002-1990-id101043":["Art. 7, § 3"]}}
@@ -4276,6 +4288,7 @@
 {"norma":"GO/leis-complementares/2026/lc-214-2026-id116000","altera":{"GO/leis-complementares/2020/lc-161-2020-id103671":[]}}
 {"norma":"GO/leis-complementares/2026/lc-215-2026-id117340","altera":{"GO/leis-complementares/2025/lc-205-2025-id110694":[]}}
 {"norma":"GO/leis-complementares/2026/lc-216-2026-id118534","altera":{"GO/leis-complementares/2020/lc-160-2020-id103687":[]}}
+{"norma":"GO/leis-complementares/2026/lc-218-2026-id119325","altera":{"GO/leis-complementares/2006/lc-058-2006-id100990":[]}}
 {"norma":"GO/leis-delegadas/2003/ld-06-2003-id101150","altera":{"GO/leis-delegadas/2003/ld-04-2003-id101146":["Art. 1, Parágrafo Único"]}}
 {"norma":"GO/leis-delegadas/2003/ld-07-2003-id101149","altera":{"GO/leis-delegadas/2003/ld-03-2003-id101152":[]}}
 {"norma":"GO/leis-ordinarias/1897/lei-140-1897-id99258","altera":{"GO/leis-ordinarias/1892/lei-14-1892-id99132":[]}}
@@ -7579,6 +7592,20 @@
 {"norma":"GO/leis-ordinarias/2026/lei-24598-2026-id118722","altera":{"GO/leis-ordinarias/2020/lei-20917-2020-id103633":["Anexo I"]}}
 {"norma":"GO/leis-ordinarias/2026/lei-24608-2026-id118769","altera":{"GO/leis-ordinarias/1991/lei-11651-1991-id87836":[]}}
 {"norma":"GO/leis-ordinarias/2026/lei-24630-2026-id118884","regulamenta":{"GO/leis-ordinarias/2020/lei-20850-2020-id103434":["Art. 4, § 6"]}}
+{"norma":"GO/leis-ordinarias/2026/lei-24635-2026-id118912","altera":{"GO/leis-ordinarias/2023/lei-21904-2023-id107096":[]}}
+{"norma":"GO/leis-ordinarias/2026/lei-24643-2026-id118965","altera":{"GO/leis-ordinarias/2015/lei-18807-2015-id91496":[]}}
+{"norma":"GO/leis-ordinarias/2026/lei-24664-2026-id119178","altera":{"GO/leis-ordinarias/2011/lei-17475-2011-id89468":[],"GO/leis-ordinarias/2017/lei-19951-2017-id99826":["Art. 1"]},"revoga":{"GO/leis-ordinarias/2012/lei-17688-2012-id89678":[""],"GO/leis-ordinarias/2023/lei-21792-2023-id106749":[""],"GO/leis-ordinarias/2011/lei-17475-2011-id89468":["Art. 1, Parágrafo Único"]}}
+{"norma":"GO/leis-ordinarias/2026/lei-24678-2026-id119288","revoga":{"GO/leis-ordinarias/2016/lei-19319-2016-id98630":[""]}}
+{"norma":"GO/leis-ordinarias/2026/lei-24679-2026-id119289","altera":{"GO/leis-ordinarias/2024/lei-22710-2024-id108862":[]}}
+{"norma":"GO/leis-ordinarias/2026/lei-24680-2026-id119290","altera":{"GO/leis-ordinarias/2006/lei-15704-2006-id79756":["Anexo I"]},"revoga":{"GO/leis-ordinarias/2006/lei-15704-2006-id79756":["Art. 20"]}}
+{"norma":"GO/leis-ordinarias/2026/lei-24684-2026-id119295","altera":{"GO/leis-ordinarias/2023/lei-22447-2023-id108202":["Art. 5"]}}
+{"norma":"GO/leis-ordinarias/2026/lei-24709-2026-id119327","altera":{"GO/leis-ordinarias/2023/lei-21880-2023-id107066":[]}}
+{"norma":"GO/leis-ordinarias/2026/lei-24710-2026-id119328","altera":{"GO/leis-ordinarias/2026/lei-24664-2026-id119178":[]}}
+{"norma":"GO/leis-ordinarias/2026/lei-24711-2026-id119329","altera":{"GO/leis-ordinarias/2006/lei-15949-2006-id80062":[]}}
+{"norma":"GO/leis-ordinarias/2026/lei-24712-2026-id119331","altera":{"GO/leis-ordinarias/1991/lei-11651-1991-id87836":[]}}
+{"norma":"GO/leis-ordinarias/2026/lei-24713-2026-id119332","altera":{"GO/leis-ordinarias/1991/lei-11651-1991-id87836":[]}}
+{"norma":"GO/leis-ordinarias/2026/lei-24715-2026-id119334","altera":{"GO/leis-ordinarias/2023/lei-22089-2023-id107456":[]}}
+{"norma":"GO/leis-ordinarias/2026/lei-24719-2026-id119323","altera":{"GO/leis-ordinarias/2026/lei-24218-2026-id113781":[],"GO/leis-ordinarias/2026/lei-24019-2026-id112043":["Anexo VI"]}}
 {"norma":"GO/resolucoes/2023/res-2-2023-id107858","altera":{"GO/resolucoes/2020/res-1-2020-id107491":[]}}
 {"norma":"GO/resolucoes/2023/res-3-2023-id107859","altera":{"GO/resolucoes/2023/res-1-2023-id107857":[]}}
 {"norma":"GO/resolucoes/2023/res-4-2023-id108073","altera":{"GO/resolucoes/2023/res-1-2023-id107857":[]}}
