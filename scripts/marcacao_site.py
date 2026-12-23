@@ -27,6 +27,27 @@ FECHAM_PARAGRAFO = frozenset("blockquote div dl h1 h2 h3 h4 h5 h6 hr ol p pre ta
 RISCO = frozenset(("s", "del", "strike"))
 
 
+CPF = re.compile(r"(?<![\d.])(\d{3})\.(\d{3})\.(\d{3})(\s?[-–/]\s?)(\d{2})(?!\d)")
+CPF_DE_OUTRO_JEITO = re.compile(r"(\bC\.?P\.?F\b\D{0,20})(\d{3})([. ]?\d{3}[. ]?\d{3}\s?[-–/.]?\s?)(\d{2})(?!\d)", re.I)  # sem ponto ou sem traço: só com a sigla antes
+
+
+def cpf_valido(numero):
+    """Os dois últimos algarismos conferem com os outros nove?"""
+    d = [int(x) for x in numero]
+    return all(sum(n * peso for n, peso in zip(d, range(k + 1, 1, -1))) * 10 % 11 % 10 == d[k] for k in (9, 10))
+
+
+def ocultar_cpf(s):
+    """"•••.456.789-••": a lei de homenagem ou de pensão traz às vezes o CPF de alguém, que o site não precisa espalhar.
+
+    Vale para as páginas e para as listas; o leitor faz o mesmo com o texto que busca no GitHub (app.js, ocultarCpf()).
+    """
+    def trocar(m):
+        perto = m.string[max(0, m.start() - 40):m.start()]
+        return f"•••.{m[2]}.{m[3]}{m[4]}••" if cpf_valido(m[1] + m[2] + m[3] + m[5]) or re.search(r"\bc\.?p\.?f\b", perto, re.I) else m[0]
+    return CPF_DE_OUTRO_JEITO.sub(r"\1•••\3••", CPF.sub(trocar, s))
+
+
 class No:
     __slots__ = ("tag", "attrs", "filhos")
 

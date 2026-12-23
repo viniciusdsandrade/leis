@@ -753,7 +753,7 @@ class Situacao(unittest.TestCase):
         casos = [dict(revogada=None, forca_legal_fonte='["NotInForce"]'), dict(revogada=None, forca_legal_fonte="[]"),
                  dict(revogada=False, forca_legal_fonte='["NotInForce"]'), dict(revogada=True), dict(vigente_fonte=False), {}]
         textos = [cabecalho(titulo="Decreto nº 1", **c) + "Art. 1º" for c in casos]
-        saida = no_site(["documento"], "process.stdout.write(JSON.stringify(entrada.map(function (t) {"
+        saida = no_site(["CPF", "documento"], "process.stdout.write(JSON.stringify(entrada.map(function (t) {"
                                        " var c = lerCabecalho(t).campos; return [semVigorNoCabecalho(c), c.forca_legal_fonte"
                                        " ? valorFicha('forca_legal_fonte', c.forca_legal_fonte) : null]; })));", textos)
         self.assertEqual([s for s, _ in saida],
