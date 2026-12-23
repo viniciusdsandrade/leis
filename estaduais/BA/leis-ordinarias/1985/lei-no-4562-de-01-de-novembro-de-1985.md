@@ -87,5 +87,3 @@ Antonio Bião Martins Luna
 Benito da Gama Santos
 
 Waldeck Vieira Ornelas
-
-&lt;div class="field

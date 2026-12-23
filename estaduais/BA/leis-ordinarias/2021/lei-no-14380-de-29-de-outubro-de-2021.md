@@ -169,5 +169,3 @@ VALOR DEVIDO A TÍTULO DE 13º SALÁRIO DO ANO DE [?]: R$[?]
 E por estarem justos e contratados, os **PARTÍCIPES** assinam o presente **TERMO** em 02 (duas) vias de igual teor e forma.
 
 Salvador, [?] de [?] de [?].
-
-&lt;div class="field

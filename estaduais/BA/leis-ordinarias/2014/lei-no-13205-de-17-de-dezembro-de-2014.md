@@ -2228,5 +2228,3 @@ A
 | **SÍMBOLO** | **VALOR DA FUNÇÃO** | PERCENTUAL |
 | --- | --- | --- |
 | **TCM-FG03** | **R$ 1.569,63** | 0,179582 |
-
-&lt;div class="field

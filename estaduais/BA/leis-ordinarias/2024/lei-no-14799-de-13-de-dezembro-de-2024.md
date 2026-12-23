@@ -242,5 +242,3 @@ Secretário de Administração Penitenciária e Ressocialização
 | Especialista (*lato sensu*) | 89,25 |
 | Mestrado *(stricto sensu)* | 102,00 |
 | Doutorado *(stricto sensu)* | 127,25 |
-
-&lt;div class="field

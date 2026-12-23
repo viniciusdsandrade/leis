@@ -245,5 +245,3 @@ Secretário da Administração
 | CABO | 804 | 804 |
 | SOLDADO 1ª CLASSE | 2.745 | 2.745 |
 | TOTAL | 4.460 | 4.460 |
-
-&lt;div class="field

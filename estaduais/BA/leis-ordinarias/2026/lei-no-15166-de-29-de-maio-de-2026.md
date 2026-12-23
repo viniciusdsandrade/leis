@@ -124,5 +124,3 @@ XIII - inspeção para cadastro de usuários de recursos hídricos, imóveis rur
 XIV - estudos e inspeções de campo para subsidiar a criação de Unidades de Conservação, a elaboração, implementação e revisãode de Planos de Manejo e a promoção de projetos socioambientais executados nessas áreas protegidas;
 
 XV - realização em campo de campanhas de sensibilização e engajamento social.
-
-&lt;div class="field

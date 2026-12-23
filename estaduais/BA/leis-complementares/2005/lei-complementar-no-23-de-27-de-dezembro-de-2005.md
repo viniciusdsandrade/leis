@@ -112,18 +112,3 @@ Cargo: ASSISTENTE DE PROCURADORIA
 | Gratificação pelo Exercício de Assistência em Procuradoria ? GEAP |  |  |  |  |  |  |  |
 | Nível | 01 | 02 | 03 | 04 | 05 | 06 | 07 |
 | 186,09 | 254,50 | 329,76 | 363,96 | 454,27 | 554,16 | 610,25 |  |
-
-**Casa Civil | Estado da Bahia**
-
-3ª Avenida, nº 390, Centro Administrativo da Bahia - Salvador - Bahia
-
-CEP: 41.745-005
-
-Horário de funcionamento: De segunda à sexta-feira das 08:30 às 12:00 e 13:30 às 18:00h
-
-Email: ciled@casacivil.ba.gov.br
-
-Exerça sua cidadania. Fale com a Ouvidoria, ligue 162.
-
-Todo o conteúdo desse site está publicado sob a licença  
-Creative Commons Atribuição-SemDerivações 3.0 Brasil.

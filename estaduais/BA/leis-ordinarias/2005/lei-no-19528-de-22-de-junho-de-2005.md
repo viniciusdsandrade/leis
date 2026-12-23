@@ -104,18 +104,3 @@ IX - os empregados inativos de fundações instituídas pelo Estado, com persona
 Inciso IX acrescido pela Lei nº 12.918, de 11 de novembro de 2013.
 
 X - os servidores públicos já aposentados ou que venham a se aposentar à custa do Regime Geral de Previdência Social - RGPS que tenham exercido, por 10 (dez) anos, contínuos ou não, cargo de provimento temporário no serviço público estadual, anteriores à inativação, e tenham contribuído, na qualidade de beneficiários, para o Sistema de Assistência à Saúde dos Servidores Públicos Estaduais durante este período, desde que tenham exercido cargo de provimento temporário por período de, no mínimo, 02 (dois) anos ininterruptos no serviço público estadual imediatamente anteriores à aposentadoria.
-
-**Casa Civil | Estado da Bahia**
-
-3ª Avenida, nº 390, Centro Administrativo da Bahia - Salvador - Bahia
-
-CEP: 41.745-005
-
-Horário de funcionamento: De segunda à sexta-feira das 08:30 às 12:00 e 13:30 às 18:00h
-
-Email: ciled@casacivil.ba.gov.br
-
-Exerça sua cidadania. Fale com a Ouvidoria, ligue 162.
-
-Todo o conteúdo desse site está publicado sob a licença  
-Creative Commons Atribuição-SemDerivações 3.0 Brasil.

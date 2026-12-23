@@ -234,5 +234,3 @@ QUADRO DE CARGOS DA CARREIRA DE PROFESSOR INDÍGENA
 | DM | 0,7 |  |
 | DG | 0,9 |  |
 | DE | 1,11 |  |
-
-&lt;div class="field

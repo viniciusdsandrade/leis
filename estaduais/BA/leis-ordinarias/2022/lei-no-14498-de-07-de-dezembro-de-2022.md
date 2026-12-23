@@ -25,5 +25,3 @@ Declara de utilidade pública o ABRIGO SÃO FRANCISCO DE ASSIS, com sede e foro 
 Deputado ADOLFO MENEZES
 
 Presidente
-
-&lt;div class="field

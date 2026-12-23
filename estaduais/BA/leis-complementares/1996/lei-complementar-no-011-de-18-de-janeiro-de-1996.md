@@ -3710,5 +3710,3 @@ Abaré, Acajutiba, Amélia Rodrigues, América Dourada, Anagé, Andaraí, Angica
 | Coordenador da Central de Apoio Técnico | 01 |
 | Coordenador de Gestão da Informação | 01 |
 | Coordenador de Promotoria de Justiça Regional | 29 |
-
-&lt;div class="field

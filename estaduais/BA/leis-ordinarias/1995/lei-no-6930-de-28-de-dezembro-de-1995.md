@@ -535,5 +535,3 @@ Secretário da Saúde
 Edilson Souto Freire
 
 Secretário da Educação
-
-&lt;div class="field

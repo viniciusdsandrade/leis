@@ -247,18 +247,3 @@ ANEXO ÚNICO
 | 8.250,01 a 9.250,00 | 341,90 | 136,76 | 75,22 |
 | 9.250,01 a 10.250,00 | 351,00 | 140,40 | 77,22 |
 | 10.250,01 ou mais | 360,10 | 144,04 | 79,22 |
-
-**Casa Civil | Estado da Bahia**
-
-3ª Avenida, nº 390, Centro Administrativo da Bahia - Salvador - Bahia
-
-CEP: 41.745-005
-
-Horário de funcionamento: De segunda à sexta-feira das 08:30 às 12:00 e 13:30 às 18:00h
-
-Email: ciled@casacivil.ba.gov.br
-
-Exerça sua cidadania. Fale com a Ouvidoria, ligue 162.
-
-Todo o conteúdo desse site está publicado sob a licença  
-Creative Commons Atribuição-SemDerivações 3.0 Brasil.

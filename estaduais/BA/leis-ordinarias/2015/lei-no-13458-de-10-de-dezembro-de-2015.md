@@ -459,5 +459,3 @@ Secretário de Justiça, Direitos Humanos e Desenvolvimento Social
 Osvaldo Barreto Filho
 
 Secretário da Educação
-
-&lt;div class="field

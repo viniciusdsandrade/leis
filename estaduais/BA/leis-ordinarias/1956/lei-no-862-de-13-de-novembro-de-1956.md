@@ -196,18 +196,3 @@ ESQUEMA DE EXECUÇÃO E PREVISÃO DE CUSTOS:
 | Despesa com estudos, locação, etc... |  |  | 8.266.500,00 |
 | Eventuais de construções (15%) |  |  | 41.625.000,00 |
 | TOTAL GERAL |  |  | 327.391.500,00 |
-
-**Casa Civil | Estado da Bahia**
-
-3ª Avenida, nº 390, Centro Administrativo da Bahia - Salvador - Bahia
-
-CEP: 41.745-005
-
-Horário de funcionamento: De segunda à sexta-feira das 08:30 às 12:00 e 13:30 às 18:00h
-
-Email: ciled@casacivil.ba.gov.br
-
-Exerça sua cidadania. Fale com a Ouvidoria, ligue 162.
-
-Todo o conteúdo desse site está publicado sob a licença  
-Creative Commons Atribuição-SemDerivações 3.0 Brasil.

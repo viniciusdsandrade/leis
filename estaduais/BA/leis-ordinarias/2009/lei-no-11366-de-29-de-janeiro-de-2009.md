@@ -379,5 +379,3 @@ número inteiro imediatamente superior.
 | Classe 4 - Nível 1 | 10 |
 | Classe 4 - Nível 2 | 11 |
 | Classe 4 - Nível 3 |  |
-
-&lt;div class="field

@@ -41,5 +41,3 @@ Secretário da Casa Civil em exercício
 | IV | 202 | 34 | 35 |
 | V | 202 | 23 | 27 |
 | **Total** | **979** | **118** | **360** |
-
-&lt;div class="field

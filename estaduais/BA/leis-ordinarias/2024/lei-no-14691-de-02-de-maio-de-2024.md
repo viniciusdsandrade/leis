@@ -35,5 +35,3 @@ Secretário da Casa Civil
 Bruno Gomes Monteiro
 
 Secretário de Cultura
-
-&lt;div class="field

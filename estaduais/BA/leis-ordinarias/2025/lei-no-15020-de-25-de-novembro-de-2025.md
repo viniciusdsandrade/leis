@@ -25,5 +25,3 @@ Declara de utilidade pública a Associação do Grupo de Artesões do Povoado de
 Deputada IVANA BASTOS
 
 Presidente
-
-&lt;div class="field

@@ -43,18 +43,3 @@ Ivo Braga
 RELAÇÃO DOS PROCESSOS REFERENTES A CONTAS DE EXERCÍCIOS ANTERIORES DO DEPARTAMENTO DOS CORREIOS E TELÉGRAFOS QUE SE ENCONTRAM NA SEÇÃO DA DÍVIDA PÚBLICA DA D. M. D. P., AGUARDANDO ABERTURA DE CRÉDITO ESPECIAL:
 
 Importa a presente relação em hum milhão cento e sessenta e quatro mil cento noventa e nove cruzeiros e dez centavos (Cr$1.164.199,10 ).
-
-**Casa Civil | Estado da Bahia**
-
-3ª Avenida, nº 390, Centro Administrativo da Bahia - Salvador - Bahia
-
-CEP: 41.745-005
-
-Horário de funcionamento: De segunda à sexta-feira das 08:30 às 12:00 e 13:30 às 18:00h
-
-Email: ciled@casacivil.ba.gov.br
-
-Exerça sua cidadania. Fale com a Ouvidoria, ligue 162.
-
-Todo o conteúdo desse site está publicado sob a licença  
-Creative Commons Atribuição-SemDerivações 3.0 Brasil.

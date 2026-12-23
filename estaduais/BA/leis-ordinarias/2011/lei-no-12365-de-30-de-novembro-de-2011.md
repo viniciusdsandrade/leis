@@ -668,5 +668,3 @@ Secretário da Casa Civil em exercício
 Antônio Albino Canelas Rubim
 
 Secretário de Cultura
-
-&lt;div class="field

@@ -87,5 +87,3 @@ Secretário da Fazenda
 Sérgio Luís Lacerda Brito
 
 Secretário de Infraestrutura
-
-&lt;div class="field

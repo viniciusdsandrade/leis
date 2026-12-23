@@ -135,5 +135,3 @@ Altera o Anexo II da Lei Complementar nº 11, de 18 de janeiro de 1996, que disp
 | Coordenador da Central de Apoio Técnico | 01 |
 | Coordenador de Gestão da Informação | 01 |
 | Coordenador de Promotoria de Justiça Regional | 29 |
-
-&lt;div class="field

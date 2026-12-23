@@ -25,5 +25,3 @@ Declara de utilidade pública a ASSOCIAÇÃO CONQUISTENSE PARA ATENDIMENTO ESPEC
 Deputado ADOLFO MENEZES
 
 Presidente
-
-&lt;div class="field

@@ -63,5 +63,3 @@ Secretário da Fazenda
 Luciana Menezes Silva
 
 Secretária da Educação em exercício
-
-&lt;div class="field

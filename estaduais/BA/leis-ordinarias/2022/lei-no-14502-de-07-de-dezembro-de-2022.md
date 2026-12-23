@@ -25,5 +25,3 @@ Declara de utilidade pública a ASSOCIAÇÃO DOS SERVIDORES DA POLÍCIA FEDERAL 
 Deputado ADOLFO MENEZES
 
 Presidente
-
-&lt;div class="field

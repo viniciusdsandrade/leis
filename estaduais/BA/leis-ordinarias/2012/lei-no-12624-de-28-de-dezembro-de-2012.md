@@ -85,18 +85,3 @@ Partindo do P9, situado no limite com a Área 02 segue limitando-se com terras d
 | 13 | 553.926,8507 | 8.561.767,6351 |
 | 39 | 553.927,7525 | 8.561.759,9224 |
 | 38 | 553.766,4058 | 8.561.689,2455 |
-
-**Casa Civil | Estado da Bahia**
-
-3ª Avenida, nº 390, Centro Administrativo da Bahia - Salvador - Bahia
-
-CEP: 41.745-005
-
-Horário de funcionamento: De segunda à sexta-feira das 08:30 às 12:00 e 13:30 às 18:00h
-
-Email: ciled@casacivil.ba.gov.br
-
-Exerça sua cidadania. Fale com a Ouvidoria, ligue 162.
-
-Todo o conteúdo desse site está publicado sob a licença  
-Creative Commons Atribuição-SemDerivações 3.0 Brasil.

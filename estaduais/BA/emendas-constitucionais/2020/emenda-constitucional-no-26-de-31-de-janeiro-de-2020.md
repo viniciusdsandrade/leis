@@ -252,5 +252,3 @@ Deputada MARIA DEL CARMEN LULA
 Deputado TOM ARAÚJO
 
 2º Secretário
-
-&lt;div class="field

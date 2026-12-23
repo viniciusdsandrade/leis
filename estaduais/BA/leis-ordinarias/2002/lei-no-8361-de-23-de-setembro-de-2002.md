@@ -376,18 +376,3 @@ Redação do Anexo VII de acordo com o art. 1º da Lei nº 8.729, de 04 de setem
 | Ocupantes das Carreiras de Auxiliar em Serviços de Saúde e Carreiras Técnicas em Serviços de Saúde do Grupo Ocupacional Serviços Públicos de Saúde e cargos correlatos integrados em Quadro Especial, em exercício na SESAB e no HEMOBA | 0,38 | 0,50 |
 | Ocupantes de cargos das classes 2 e 3 do Plano de carreira do Servidor Civil | 0,30 | 0,40 |
 | Ocupantes de cargos da classe 1 do Plano de Carreira do Servidor Civil | 0,21 | 0,28 |
-
-**Casa Civil | Estado da Bahia**
-
-3ª Avenida, nº 390, Centro Administrativo da Bahia - Salvador - Bahia
-
-CEP: 41.745-005
-
-Horário de funcionamento: De segunda à sexta-feira das 08:30 às 12:00 e 13:30 às 18:00h
-
-Email: ciled@casacivil.ba.gov.br
-
-Exerça sua cidadania. Fale com a Ouvidoria, ligue 162.
-
-Todo o conteúdo desse site está publicado sob a licença  
-Creative Commons Atribuição-SemDerivações 3.0 Brasil.

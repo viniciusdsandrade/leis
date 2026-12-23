@@ -552,5 +552,3 @@ Aroldo Cedraz de Oliveira
 Reinaldo Teixeira Braga
 
 Luiz Carlos Magnavita Bacellar
-
-&lt;div class="field

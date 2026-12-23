@@ -25,5 +25,3 @@ Declara de utilidade pública O INSTITUTO DE ESTUDOS E PESQUISAS PARA O DESENVOL
 Deputado ADOLFO MENEZES
 
 Presidente
-
-&lt;div class="field

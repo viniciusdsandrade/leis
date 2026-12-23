@@ -25,5 +25,3 @@ Declara de utilidade pública a CASA DE ORAÇÃO BEZERRA DE MENEZES, com sede e 
 Deputado ADOLFO MENEZES
 
 Presidente
-
-&lt;div class="field

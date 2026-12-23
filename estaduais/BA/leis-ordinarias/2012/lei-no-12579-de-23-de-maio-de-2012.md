@@ -57,18 +57,3 @@ Município: Rio Real - U.F.: Ba
 DESCRIÇÃO
 
 Inicia-se a descrição deste perímetro no vértice 33, de coordenadas N 8.731.217,203 e E 617.811,293, situado no limite com ÁREA REMANESCENTE DO ESTADO E TRAVESSA A.C.M., segue com azimute de 109º02'52" e distância de 28,36m, confrontando neste trecho com ÁREA REMANESCENTE DO ESTADO até o vértice 32, de coordenadas N 8.731.207,948 e E 617.838,099; segue com azimute de 199º53'02" e distância de 23,21m, com frontando neste trecho com COLÉGIO ESTADUAL DR. JOSÉ C. BAPTISTA até o vértice 17, de coordenadas N 8.731.186,120 e E 617.830,205, segue com azimute de 201º17'41" e distância de 12,87 m, confrontando neste trecho com AVENIDA A.C.M. até o vértice 31, de coordenadas N 8.731.174,128 e E 617.825.531; segue com azimute de 289º55'46" e distância de 13,82m, confrontando neste trecho com AVENIDA A.C.M. até o vértice 16, de coordenadas de N 8.731.178,838 e E 617.812,541; segue com azimute de 289º02'52 e distância de 13,19m, confrontando neste trecho com AVENIDA A.C.M. até o vértice 15, de coordenadas N 8.731.183,144 e E 617.800,071; segue com azimute de 18º01'26" e distância de 31,91m, confrontando neste trecho com TRAVESSA A.C.M. até o vértice 28, de coordenadas N 8.731.213,489 e E 617.809,945; segue com azimute de 19º57'03" e distância de 3,95m, confrontando neste trecho com TRAVESSA A.C.M. até o vértice 33, de coordenadas N 8.731.217,203 e E 617.811,293 ponto inicial da descrição deste perímetro. Todas as coordenadas aqui descritas estão no Sistema Geodésico Brasileiro, a partir da estação, e encontram-se representadas no Sistema UTM, referenciadas no Meridiano Central 39º WGr, tendo como Datum o SAD-69. Todos os azimutes e distâncias, áreas e perímetros foram calculados no plano de projeção UTM.
-
-**Casa Civil | Estado da Bahia**
-
-3ª Avenida, nº 390, Centro Administrativo da Bahia - Salvador - Bahia
-
-CEP: 41.745-005
-
-Horário de funcionamento: De segunda à sexta-feira das 08:30 às 12:00 e 13:30 às 18:00h
-
-Email: ciled@casacivil.ba.gov.br
-
-Exerça sua cidadania. Fale com a Ouvidoria, ligue 162.
-
-Todo o conteúdo desse site está publicado sob a licença  
-Creative Commons Atribuição-SemDerivações 3.0 Brasil.

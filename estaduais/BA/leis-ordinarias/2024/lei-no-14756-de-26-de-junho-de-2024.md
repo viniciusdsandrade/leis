@@ -162,5 +162,3 @@ José Carlos Souto de Castro Filho
 Secretário de Administração Penitenciária e Ressocialização
 
 enitenciária e Ressocialização
-
-&lt;div class="field

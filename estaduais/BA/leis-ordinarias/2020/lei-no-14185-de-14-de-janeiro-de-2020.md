@@ -45,5 +45,3 @@ ANEXO ÚNICO
 | **ROD.** | **INÍCIO** | **FIM** | **KM INICIAL** | **KM FINAL** | **EXTENSÃO KM** | **SUPERFÍCIE** |
 | --- | --- | --- | --- | --- | --- | --- |
 | **BA-130** | **BR-116** | **BR-330** | **0,0** | **13,3** | **13,3** | **PAV** |
-
-&lt;div class="field

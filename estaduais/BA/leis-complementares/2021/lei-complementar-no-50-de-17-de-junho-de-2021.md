@@ -199,5 +199,3 @@ Secretário da Casa Civil em exercício
 | Assistente Orçamentário | DAI-4 | 02 |
 | Coordenador III | DAI-4 | 35 |
 | Coordenador IV | DAI-5 | 39 |
-
-&lt;div class="field

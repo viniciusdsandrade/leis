@@ -39,5 +39,3 @@ Secretário da Casa Civil em exercício
 Marcelo Werner Derschum Filho
 
 Secretário da Segurança Pública
-
-&lt;div class="field

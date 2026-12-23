@@ -3735,5 +3735,3 @@ Redação original: "Art. 53 - Fica legalizado o funcionamento de hotéis-cassin
 *Participantes*: – Colbert Martins, Daniel Gomes, Emiliano José, Ernani Rocha, João Lyrio, Luciano Santana, Paulo Fábio Dantas, Rubem Carneiro.
 
 *In memorian*: – Luís Cabral
-
-&lt;div class="field

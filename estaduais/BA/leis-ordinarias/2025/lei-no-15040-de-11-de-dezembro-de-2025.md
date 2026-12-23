@@ -181,5 +181,3 @@ Secretário da Fazenda
 Danielle Thomaz Ferreira Cintra
 
 Secretária da Administração em exercício
-
-&lt;div class="field

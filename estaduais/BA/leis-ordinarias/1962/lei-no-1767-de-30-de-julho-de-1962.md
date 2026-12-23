@@ -72,18 +72,3 @@ Lei nº 1.767, de 30/07/1962
 LEIA-SE da seguinte maneira:
 
 Os limites com o município de Mata de São Jõao: Começa no rio Sauípe, na foz do rio Tibetuba, daí em reta ao marco no lugar Estiva e finalmente em reta ao lugar Covão, subindo pelo talvegue a foz do Rio Oricó Grande.
-
-**Casa Civil | Estado da Bahia**
-
-3ª Avenida, nº 390, Centro Administrativo da Bahia - Salvador - Bahia
-
-CEP: 41.745-005
-
-Horário de funcionamento: De segunda à sexta-feira das 08:30 às 12:00 e 13:30 às 18:00h
-
-Email: ciled@casacivil.ba.gov.br
-
-Exerça sua cidadania. Fale com a Ouvidoria, ligue 162.
-
-Todo o conteúdo desse site está publicado sob a licença  
-Creative Commons Atribuição-SemDerivações 3.0 Brasil.

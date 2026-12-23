@@ -1170,5 +1170,3 @@ Secretário da Administração
 | DENOMINAÇÃO | CLASSE | Nº DE CARGOS |
 | Assistente de Procuradoria | I | 77 |
 | II | 39 |  |
-
-&lt;div class="field

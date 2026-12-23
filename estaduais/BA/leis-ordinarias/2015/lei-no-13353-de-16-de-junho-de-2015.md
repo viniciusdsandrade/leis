@@ -45,18 +45,3 @@ Secretário de Infraestrutura
 | CÓDIGO SNV | ROD. | INÍCIO | FIM | EXT. KM | ROD. EST. |
 | 430BBA0065 | BR-430 | ENTR BA-172(A) /464 (B) (SANTANA) | ENTR BR-172(B) /576 (A) | 6,0 | BA-172 |
 | 430BBA0075 | BR-430 | ENTR BR-576(B) / BA-161(A) (P/SÍTIO DO MATO) | ENTR BR-349 (A) /BA-161(B) | 22,0 | BA-161 |
-
-**Casa Civil | Estado da Bahia**
-
-3ª Avenida, nº 390, Centro Administrativo da Bahia - Salvador - Bahia
-
-CEP: 41.745-005
-
-Horário de funcionamento: De segunda à sexta-feira das 08:30 às 12:00 e 13:30 às 18:00h
-
-Email: ciled@casacivil.ba.gov.br
-
-Exerça sua cidadania. Fale com a Ouvidoria, ligue 162.
-
-Todo o conteúdo desse site está publicado sob a licença  
-Creative Commons Atribuição-SemDerivações 3.0 Brasil.

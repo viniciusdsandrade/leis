@@ -64,18 +64,3 @@ ANEXO ÚNICO
 | 324BBA0245 | BR - 324 | ENTR. BA - 131 (P/ CAÉM) | ENTR. BA - 417 | 19,40 | BAT - 324 |
 | 324BBA0250 | BR - 324 | ENTR. BA - 417 | ENTR. BR - 407 (CAPIM GROSSO) | 28,70 | BAT - 324 |
 |  | BR - 367 | ENTR. BR -101 (B)/ 275 (A) (ITAGIMIRIM) | ENTR. BA - 275 (B) (DIV BA/MG) (P/SALTO DA DIVISA) | 42,00 | BA - 275 |
-
-**Casa Civil | Estado da Bahia**
-
-3ª Avenida, nº 390, Centro Administrativo da Bahia - Salvador - Bahia
-
-CEP: 41.745-005
-
-Horário de funcionamento: De segunda à sexta-feira das 08:30 às 12:00 e 13:30 às 18:00h
-
-Email: ciled@casacivil.ba.gov.br
-
-Exerça sua cidadania. Fale com a Ouvidoria, ligue 162.
-
-Todo o conteúdo desse site está publicado sob a licença  
-Creative Commons Atribuição-SemDerivações 3.0 Brasil.

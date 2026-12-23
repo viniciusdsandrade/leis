@@ -80,5 +80,3 @@ Secretário de Justiça, Direitos Humanos e Desenvolvimento Social
 Fábio Vilas-Boas Pinto
 
 Secretário da Saúde
-
-&lt;div class="field

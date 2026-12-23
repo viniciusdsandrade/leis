@@ -63,5 +63,3 @@ Redação anterior de acordo com a Lei nº 12.360, de 13 de outubro de 2011.
 | 7 | 100 | 90 |
 | 8 | 520 | 500 |
 | TOTAL | 1400 | 1300 |
-
-&lt;div class="field

@@ -110,5 +110,3 @@ Secretário da Casa Civil em exercício
 | Oficial Administrativo II |  |  |  |  |  |  |
 | Assessor Técnico Jurídico de Promotoria |  |  |  |  |  |  |
 | CMP —1 | Oficial Administrativo I | 892,84 |  |  |  |  |
-
-&lt;div class="field

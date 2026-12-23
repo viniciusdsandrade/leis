@@ -61,5 +61,3 @@ Secretário da Casa Civil
 | DAI-4 | 2.273,33 |  |
 | DAI-5 | 1.703,94 |  |
 | DAI-6 | 1.703,94 |  |
-
-&lt;div class="field

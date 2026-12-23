@@ -27,7 +27,7 @@ auto-estrada auto-estradas auto-falantes auto-organização auto-suficiência au
 auxiliando-os auxilio-funeral auxiliá-lo auxiliá-los auxílio-alimentação auxílio-creche auxílio-doença auxílio-educação auxílio-fardamento
 auxílio-funeral auxílio-invalidez auxílio-moradia auxílio-natalidade auxílio-reclusão auxílio-saúde auxílio-transporte avisando-se aw-import
 baquirivu-guaçu barriga-verde baseando-se basear-se baseia-se batata-doce batata-semente bc-tr beija-flor belém-brasília bem-estar beneficiar-se
-bi-pgdf bibliotecário-auxiliar bicho-da biritiba-mirim boa-fé body-law bolsa-atleta bolsa-auxílio bolsa-escola bolsa-estágio bolsas-auxílio
+benefício-alimentação bi-pgdf bibliotecário-auxiliar bicho-da biritiba-mirim boa-fé body-law bolsa-atleta bolsa-auxílio bolsa-escola bolsa-estágio bolsas-auxílio
 bombeiro-militar bombeiros-militares border-bottom border-collapse border-left border-right border-top bota-fora branco-acre brasil-bolívia
 brasil-estados brasileiro-boliviana brasília-df buco-maxilo buritis-mg buscando-se bx-sk cabe-lhe cabendo-lhe cabendo-lhes caber-lhe cacs-fundeb
 cad-icms cadastrar-se calcula-se calculando-se calcular-se call-center camada-textual caminhão-trator caminhões-tratores campinas-sp campinas-unicamp

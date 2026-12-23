@@ -256,5 +256,3 @@ Revogada pelo art. 11 da Lei nº 12.609, de 27 de dezembro de 2012.
 | LINHA RETA, CÔNJUGES, ENTRE IRMÀOS | 4 | 6 | 10 |  |
 | ENTRE TIOS E SOBRINHOS, ENTRE AVÓS E NETOS E ENTRE PRIMOS IRMÃOS | 8 | 10 | 15 |  |
 | ALÉM DO QUINTO GRAU E NÃO PARENTES | 15 | 20 | 25 |  |
-
-&lt;div class="field

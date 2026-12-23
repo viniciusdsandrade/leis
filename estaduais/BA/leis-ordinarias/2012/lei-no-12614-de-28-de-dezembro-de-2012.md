@@ -75,18 +75,3 @@ OESTE: com Instituto Baiano do Fumo e Mata.
 DESCRIÇÃO DO PERÍMETRO
 
 Inicia-se a descrição deste perímetro no vértice E1, de coordenadas N 8.599.948,434 e E 488.240,894, situado no limite com ÁREA CONSTRUÍDA, RUA LOTEAMENTO VILLA DO BOSQUE E MATA CAZUZINHA, deste, segue com azimute de 159º24´37" e distância de 79,96m, confrontando neste trecho com, até o vértice E2, de coordenadas N 8.599.873,583 e E 488.269,013; deste, segue com azimute 244º3659 e distância de 37,50m, confrontando neste trecho com ÁREA DO IBF, até o vértice E3, de coordenadas N 8.599.857,509 e E 488.235,137; deste, segue com azimute de 243º0321 e distância de 9,85m, confrontando neste trecho com ÁREA DO IBF, até vértice E4, de coordenadas N 8.599.853,044 e E 488.226,353; deste, segue com azimute de 334º23´58" e distância de 77,42m, confrontando neste trecho com ÁREA DO IBF, até o vértice E5, de coordenadas N 8.599.922,863 e E 488.192,901; deste, segue com azimute de 62º01´07" e distância de 23,34m, confrontando neste trecho com RUA ANTONIO CARLOS BRITO, até o vértice E6 de coordenadas N 8.599.933,814 e E 488.213,513; deste, segue com azimute 61º53'57" e distância 31,04m, confrontando neste trecho com RUA ANTNIO CARLOS BRITO, até o vértice E1, de coordenadas N 8.599.948,434 e E 488.240,894; ponto inicial da descrição deste perímetro. Todas as coordenadas aqui descritas estão georreferenciadas ao Sistema Geodésico Brasileiro, a partir da estação ativa da Capitania dos Portos, homologada pelo IBGE SAT 93030 do município de Bom Jesus da Lapa, de coordenadas E 670.991,851 e N 8.534.062,652, e encontram-se representadas no sistema UTM, referenciadas ao Meridiano Central 39º WGr, tendo como o Datum o SAD-69. Todos os azimutes e distâncias, áreas e perímetro foram calculados no plano de projeção UTM.
-
-**Casa Civil | Estado da Bahia**
-
-3ª Avenida, nº 390, Centro Administrativo da Bahia - Salvador - Bahia
-
-CEP: 41.745-005
-
-Horário de funcionamento: De segunda à sexta-feira das 08:30 às 12:00 e 13:30 às 18:00h
-
-Email: ciled@casacivil.ba.gov.br
-
-Exerça sua cidadania. Fale com a Ouvidoria, ligue 162.
-
-Todo o conteúdo desse site está publicado sob a licença  
-Creative Commons Atribuição-SemDerivações 3.0 Brasil.

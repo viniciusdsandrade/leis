@@ -33,5 +33,3 @@ GABINETE DA PRESIDÊNCIA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DA BAHIA, EM 12 DE 
 Deputada IVANA BASTOS
 
 Presidente em exercício
-
-&lt;div class="field

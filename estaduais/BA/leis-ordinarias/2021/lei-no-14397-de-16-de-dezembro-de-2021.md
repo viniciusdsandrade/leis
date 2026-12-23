@@ -41,5 +41,3 @@ Secretário da Administração
 Hélio Jorge Oliveira Paixão
 
 Secretário da Segurança Pública em exercício
-
-&lt;div class="field

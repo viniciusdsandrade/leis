@@ -214,18 +214,3 @@ Onde se lê :
 Leia-se :
 
 **Art. 9º** inciso II - Nas comarcas da 1ª entrância: NCr$240,00 (duzentos e quarenta cruzeiros novos); NCr$180,00 (cento e oitenta cruzeiros novos), NCr$125,00 (cento e vinte e cinco cruzeiros novos) respectivamente para as categorias compreendidas nas alíneas a, b e c do item anterior.
-
-**Casa Civil | Estado da Bahia**
-
-3ª Avenida, nº 390, Centro Administrativo da Bahia - Salvador - Bahia
-
-CEP: 41.745-005
-
-Horário de funcionamento: De segunda à sexta-feira das 08:30 às 12:00 e 13:30 às 18:00h
-
-Email: ciled@casacivil.ba.gov.br
-
-Exerça sua cidadania. Fale com a Ouvidoria, ligue 162.
-
-Todo o conteúdo desse site está publicado sob a licença  
-Creative Commons Atribuição-SemDerivações 3.0 Brasil.

@@ -62,18 +62,3 @@ Relação das Leis a que se refere o Artigo 1º do Projeto de Lei que autoriza a
 | 4. Lei nº 1.312, de 0l/09/60 (período de 18/03/55 a 22/01/61) | Cr$ 157.265,40 |
 | 5. Lei nº 1.899, de 25/04/63 (período de 26/04 a 31/12/63) | Cr$ 122.500,00 |
 |  | Cr$2.432.097,20 |
-
-**Casa Civil | Estado da Bahia**
-
-3ª Avenida, nº 390, Centro Administrativo da Bahia - Salvador - Bahia
-
-CEP: 41.745-005
-
-Horário de funcionamento: De segunda à sexta-feira das 08:30 às 12:00 e 13:30 às 18:00h
-
-Email: ciled@casacivil.ba.gov.br
-
-Exerça sua cidadania. Fale com a Ouvidoria, ligue 162.
-
-Todo o conteúdo desse site está publicado sob a licença  
-Creative Commons Atribuição-SemDerivações 3.0 Brasil.

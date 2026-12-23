@@ -147,18 +147,3 @@ II- Imposto de transmissão de propriedade "causa-mortis".
 IV- Imposto sobre vendas e consignações.
 
 A Contribuição de melhoria será cobrada sobre a valorização obtida pelo imóvel, de acordo com a Lei Federal nº 854, de 10 de outubro de 1949, na seguinte base:
-
-**Casa Civil | Estado da Bahia**
-
-3ª Avenida, nº 390, Centro Administrativo da Bahia - Salvador - Bahia
-
-CEP: 41.745-005
-
-Horário de funcionamento: De segunda à sexta-feira das 08:30 às 12:00 e 13:30 às 18:00h
-
-Email: ciled@casacivil.ba.gov.br
-
-Exerça sua cidadania. Fale com a Ouvidoria, ligue 162.
-
-Todo o conteúdo desse site está publicado sob a licença  
-Creative Commons Atribuição-SemDerivações 3.0 Brasil.

@@ -127,18 +127,3 @@ Secretário da Educação
 | Secretário de Departamento | DAI-5 | 40 | 9 | 15 | 14 |
 | Secretário de Colegiado | DAI-5 | 71 | 28 | 20 | 26 |
 | Secretário Assistente | DAI-5 | 31 | - | - | - |
-
-**Casa Civil | Estado da Bahia**
-
-3ª Avenida, nº 390, Centro Administrativo da Bahia - Salvador - Bahia
-
-CEP: 41.745-005
-
-Horário de funcionamento: De segunda à sexta-feira das 08:30 às 12:00 e 13:30 às 18:00h
-
-Email: ciled@casacivil.ba.gov.br
-
-Exerça sua cidadania. Fale com a Ouvidoria, ligue 162.
-
-Todo o conteúdo desse site está publicado sob a licença  
-Creative Commons Atribuição-SemDerivações 3.0 Brasil.

@@ -618,18 +618,3 @@ Associação dos Pequenos Produtores Rurais de Vazea dos Bois Associação dos P
 | BRASÍLIA - DF | Centro de Sexologia de Brasília CESEX | 00.627.851/0001-69 |
 |  | Empresa Brasileira de Pesquisa Agropecuária | 00.348.003/0001-10 |
 | PETROLINA - PE | Grupo de Coco do Vale - GCV | 03.172.320/0001-17 |
-
-**Casa Civil | Estado da Bahia**
-
-3ª Avenida, nº 390, Centro Administrativo da Bahia - Salvador - Bahia
-
-CEP: 41.745-005
-
-Horário de funcionamento: De segunda à sexta-feira das 08:30 às 12:00 e 13:30 às 18:00h
-
-Email: ciled@casacivil.ba.gov.br
-
-Exerça sua cidadania. Fale com a Ouvidoria, ligue 162.
-
-Todo o conteúdo desse site está publicado sob a licença  
-Creative Commons Atribuição-SemDerivações 3.0 Brasil.

@@ -39,5 +39,3 @@ Secretário da Casa Civil
 Eduardo Mendonça Sodré Martins
 
 Secretário do Meio Ambiente
-
-&lt;div class="field

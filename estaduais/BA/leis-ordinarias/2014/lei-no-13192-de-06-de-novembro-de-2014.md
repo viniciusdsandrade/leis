@@ -1281,5 +1281,3 @@ Acrescido pela Lei 15.029 de 26 de novembro de 2025
 | CARGO | SUBSÍDIO |
 | --- | --- |
 | AUDITOR | R$32.979,86 |
-
-&lt;div class="field

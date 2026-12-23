@@ -25,5 +25,3 @@ Declara de utilidade pública a ASSOCIAÇÃO EDUCACIONAL E CULTURAL MANDACARU - 
 Deputado ADOLFO MENEZES
 
 Presidente
-
-&lt;div class="field

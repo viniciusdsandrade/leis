@@ -99,5 +99,3 @@ Secretário da Casa Civil em exercício
 Hélio Jorge Oliveira da Paixão
 
 Secretário da Segurança Pública em exercício
-
-&lt;div class="field

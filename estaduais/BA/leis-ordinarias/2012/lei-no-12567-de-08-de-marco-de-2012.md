@@ -600,18 +600,3 @@ A
 |  | 1 | 2 | 3 | 4 | 5 | 6 |
 | B | 1.489,22 | 1.768,86 | 2.025,92 | 2.318,44 | 2.653,24 | 3.036,30 |
 | C | 1.747,20 | 2.111,06 | 2.410,80 | 2.779,82 | 3.157,30 | 3.626,64 |
-
-**Casa Civil | Estado da Bahia**
-
-3ª Avenida, nº 390, Centro Administrativo da Bahia - Salvador - Bahia
-
-CEP: 41.745-005
-
-Horário de funcionamento: De segunda à sexta-feira das 08:30 às 12:00 e 13:30 às 18:00h
-
-Email: ciled@casacivil.ba.gov.br
-
-Exerça sua cidadania. Fale com a Ouvidoria, ligue 162.
-
-Todo o conteúdo desse site está publicado sob a licença  
-Creative Commons Atribuição-SemDerivações 3.0 Brasil.

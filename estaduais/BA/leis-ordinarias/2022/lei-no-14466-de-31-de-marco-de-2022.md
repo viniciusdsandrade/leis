@@ -59,5 +59,3 @@ Secretário da Casa Civil em exercício
 Fábio Rodamilans Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento em exercício
-
-&lt;div class="field

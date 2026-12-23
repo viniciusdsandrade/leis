@@ -167,5 +167,3 @@ Secretário da Fazenda
 Danilo de Melo Souza
 
 Secretário da Educação em exercício
-
-&lt;div class="field

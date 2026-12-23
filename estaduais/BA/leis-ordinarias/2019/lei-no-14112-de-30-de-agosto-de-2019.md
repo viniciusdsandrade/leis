@@ -55,5 +55,3 @@ Secretário da Educação
 | PROFESSOR TITULAR | 241 | 211 | 245 | 193 |
 | PROFESSOR PLENO | 167 | 135 | 110 | 105 |
 | TOTAL | 1114 | 871 | 2063 | 960 |
-
-&lt;div class="field

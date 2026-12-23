@@ -150,18 +150,3 @@ TABELA DE VENCIMENTOS
 | PROFESSOR ASSISTENTE | 1.920,24 | 3.840,48 | 5.760,72 |  |
 | PROFESSOR ADJUNTO | 2.227,44 | 4.454,88 | 6.682,32 |  |
 | PROFESSOR TITULAR | 2.628,36 | 5.256,72 | 7.885,08 |  |
-
-**Casa Civil | Estado da Bahia**
-
-3ª Avenida, nº 390, Centro Administrativo da Bahia - Salvador - Bahia
-
-CEP: 41.745-005
-
-Horário de funcionamento: De segunda à sexta-feira das 08:30 às 12:00 e 13:30 às 18:00h
-
-Email: ciled@casacivil.ba.gov.br
-
-Exerça sua cidadania. Fale com a Ouvidoria, ligue 162.
-
-Todo o conteúdo desse site está publicado sob a licença  
-Creative Commons Atribuição-SemDerivações 3.0 Brasil.

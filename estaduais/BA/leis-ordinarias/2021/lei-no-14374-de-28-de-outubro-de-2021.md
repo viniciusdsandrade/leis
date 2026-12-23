@@ -29,5 +29,3 @@ GABINETE DA PRESIDÊNCIA DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA BAHIA, EM 28 DE
 Deputado PAULO RANGEL
 
 Presidente Interino
-
-&lt;div class="field

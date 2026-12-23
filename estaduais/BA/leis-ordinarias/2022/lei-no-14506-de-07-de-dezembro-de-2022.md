@@ -25,5 +25,3 @@ Declara de utilidade pública a ASSOCIAÇÃO CAPOEIRA SOL NASCENTE – ACSN -, c
 Deputado ADOLFO MENEZES
 
 Presidente
-
-&lt;div class="field

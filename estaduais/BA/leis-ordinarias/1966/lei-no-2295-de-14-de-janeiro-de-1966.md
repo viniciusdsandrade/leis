@@ -171,18 +171,3 @@ Onde se lê: - no § 1º do artigo 9º letra a, conjuge sobrevivente - Leia-se: 
 Onde se lê: - no § 2º do artigo 9ºque exerçam cargos. Leia-se que exercem cargos.
 
 Onde se lê: - no Parágrafo único do artigo 16, ao alcança-lo esteja matriculado em curso oficial. - Leia-se: ao alcançá-la esteja matriculado em curso oficial.
-
-**Casa Civil | Estado da Bahia**
-
-3ª Avenida, nº 390, Centro Administrativo da Bahia - Salvador - Bahia
-
-CEP: 41.745-005
-
-Horário de funcionamento: De segunda à sexta-feira das 08:30 às 12:00 e 13:30 às 18:00h
-
-Email: ciled@casacivil.ba.gov.br
-
-Exerça sua cidadania. Fale com a Ouvidoria, ligue 162.
-
-Todo o conteúdo desse site está publicado sob a licença  
-Creative Commons Atribuição-SemDerivações 3.0 Brasil.

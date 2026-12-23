@@ -95,5 +95,3 @@ Secretário da Casa Civil em exercício
 João Leão
 
 Secretário de Desenvolvimento Econômico
-
-&lt;div class="field

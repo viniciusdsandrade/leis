@@ -235,18 +235,3 @@ Capitães, oficiais subalternos, aspirantes a oficial, subtenentes ou sargentos,
 § 2º- Os oficiais em função própria ao seu posto na Casa Militar do Governador, na Assistência Militar do Vice-Governador e na Assistência Militar do Secretário da Segurança Pública farão jus à indenização de representação que lhes for cabível segundo os regimentos daqueles órgãos.
 
 § 3º- Aplica-se à representação o mesmo preceito contido no parágrafo 4º do artigo 5º desta Lei.
-
-**Casa Civil | Estado da Bahia**
-
-3ª Avenida, nº 390, Centro Administrativo da Bahia - Salvador - Bahia
-
-CEP: 41.745-005
-
-Horário de funcionamento: De segunda à sexta-feira das 08:30 às 12:00 e 13:30 às 18:00h
-
-Email: ciled@casacivil.ba.gov.br
-
-Exerça sua cidadania. Fale com a Ouvidoria, ligue 162.
-
-Todo o conteúdo desse site está publicado sob a licença  
-Creative Commons Atribuição-SemDerivações 3.0 Brasil.

@@ -118,5 +118,3 @@ Secretário da Administração
 | 68 | 571204,7748 | 8577367,6654 |
 | 69 | 571231,0403 | 8577373,7562 |
 | Referenciadas ao SIRGAS 2000 |  |  |
-
-&lt;div class="field

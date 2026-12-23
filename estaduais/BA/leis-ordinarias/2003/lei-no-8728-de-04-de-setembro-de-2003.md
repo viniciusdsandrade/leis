@@ -53,18 +53,3 @@ ANEXO ÚNICO
 3.Prédio Comercial localizado na Rua Plácido de Castro, nº 240 bairro Guarani, no Município de Vitória da Conquista, medindo 215,88 m² de área construída e 300,00 m² de área de terreno.
 
 4.Prédio Comercial localizado na Rua do Triunfo, nº 29 Centro, no Município de Vitória da Conquista, medindo 378,86 m² de área construída e 752,86 m² de área de terreno.
-
-**Casa Civil | Estado da Bahia**
-
-3ª Avenida, nº 390, Centro Administrativo da Bahia - Salvador - Bahia
-
-CEP: 41.745-005
-
-Horário de funcionamento: De segunda à sexta-feira das 08:30 às 12:00 e 13:30 às 18:00h
-
-Email: ciled@casacivil.ba.gov.br
-
-Exerça sua cidadania. Fale com a Ouvidoria, ligue 162.
-
-Todo o conteúdo desse site está publicado sob a licença  
-Creative Commons Atribuição-SemDerivações 3.0 Brasil.

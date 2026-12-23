@@ -55,5 +55,3 @@ Secretário da Casa Civil
 Jerônimo Rodrigues Souza
 
 Secretário da Educação
-
-&lt;div class="field

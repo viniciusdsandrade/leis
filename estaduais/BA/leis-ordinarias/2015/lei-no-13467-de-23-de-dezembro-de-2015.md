@@ -230,5 +230,3 @@ Secretário da Casa Civil
 Jorge Fontes Hereda
 
 Secretário de Desenvolvimento Econômico
-
-&lt;div class="field

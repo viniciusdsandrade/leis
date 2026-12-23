@@ -140,5 +140,3 @@ Secretário da Agricultura, Irrigação e Reforma Agrária
 Juliano Sousa Matos
 
 Secretário do Meio Ambiente
-
-&lt;div class="field

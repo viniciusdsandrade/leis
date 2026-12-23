@@ -83,5 +83,3 @@ Secretário da Agricultura, Pecuária, Irrigação, Pesca e Aquicultura
 Elisabete de Oliveira Costa Santos
 
 Secretária de Desenvolvimento Rural
-
-&lt;div class="field

@@ -129,18 +129,3 @@ A parte variável da remuneração dos Auxiliares e Serventuários da Justiça a
 I - Tabeliães, oficiais dos registros públicos e escrivães 20% (vinte por cento) da renda do respectivo cartório para o titular e 10% (dez por cento) para distribuição igual entre os sub-tabeliães, sub-oficiais dos registros e sub-escrivães.
 
 II - Avaliadores, depositários públicos, distribuidor e partidos, contadores, porteiros dos auditórios e oficiais de justiça - 20% (vinte por cento) da renda da respectiva serventia.
-
-**Casa Civil | Estado da Bahia**
-
-3ª Avenida, nº 390, Centro Administrativo da Bahia - Salvador - Bahia
-
-CEP: 41.745-005
-
-Horário de funcionamento: De segunda à sexta-feira das 08:30 às 12:00 e 13:30 às 18:00h
-
-Email: ciled@casacivil.ba.gov.br
-
-Exerça sua cidadania. Fale com a Ouvidoria, ligue 162.
-
-Todo o conteúdo desse site está publicado sob a licença  
-Creative Commons Atribuição-SemDerivações 3.0 Brasil.

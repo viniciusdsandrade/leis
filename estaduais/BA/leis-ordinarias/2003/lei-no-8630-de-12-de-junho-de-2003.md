@@ -121,18 +121,3 @@ Secretário da Fazenda
 |  | 3328 | Infra-Estrutura para Saneamento Básico | 10 - Saúde | 17 - Saneamento |  |  |
 |  | 3329 | Infra-Estrutura para Abastecimento de Água em Núcleos Urbanos | 10 - Saúde | 17 - Saneamento |  |  |
 |  | 3331 | Infra-Estrutura para Esgotamento Sanitário | 10 - Saúde | 17 - Saneamento |  |  |
-
-**Casa Civil | Estado da Bahia**
-
-3ª Avenida, nº 390, Centro Administrativo da Bahia - Salvador - Bahia
-
-CEP: 41.745-005
-
-Horário de funcionamento: De segunda à sexta-feira das 08:30 às 12:00 e 13:30 às 18:00h
-
-Email: ciled@casacivil.ba.gov.br
-
-Exerça sua cidadania. Fale com a Ouvidoria, ligue 162.
-
-Todo o conteúdo desse site está publicado sob a licença  
-Creative Commons Atribuição-SemDerivações 3.0 Brasil.

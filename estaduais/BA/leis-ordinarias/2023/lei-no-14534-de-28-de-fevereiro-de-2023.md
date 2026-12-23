@@ -145,5 +145,3 @@ Secretário de Turismo
 | Assessor Administrativo | DAI-4 | 01 |
 | Coordenador III | DAI-4 | 05 |
 | Secretário Administrativo I | DAI-5 | 04 |
-
-&lt;div class="field

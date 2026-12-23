@@ -306,5 +306,3 @@ BENS IMÓVEIS DESTINADOS ÀS OPERAÇÕES DAS CENTRAIS DE ABASTECIMENTOS (CEASAS)
 | 4. Mercado do Rio Vermelho | Av. Juracy Magalhães Júnior, nº 1624, Rio Vermelho, Salvador/BA. |
 | 5. Mercado da Sete Portas | Rua Cônego Pereira, s/n, Sete Portas, Salvador/BA. |
 | 6. Mercado do Produtor de Jaguaquara | Av. Barão do Rio Branco, s/n, Centro, Jaguaquara/BA. |
-
-&lt;div class="field

@@ -25,5 +25,3 @@ Declara de utilidade pública a Federação Baiana de Karatê Interestilos, com 
 Deputada IVANA BASTOS
 
 Presidente
-
-&lt;div class="field

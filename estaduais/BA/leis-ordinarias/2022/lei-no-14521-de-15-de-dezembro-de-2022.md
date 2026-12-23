@@ -1547,5 +1547,3 @@ Secretário de Administração Penitenciária e Ressocialização
 | Assessor Administrativo | DAI-4 | 01 |
 | Coordenador III | DAI-4 | 11 |
 | Secretário Administrativo I | DAI-5 | 06 |
-
-&lt;div class="field

@@ -1598,5 +1598,3 @@ IV - RESPONSABILIDADE DO DELEGATÁRIO OU DO SUBSTITUTO
 1) Os titulares de cartórios serão responsáveis solidariamente ou por substituição pelas taxas não recolhidas ou recolhidas a menor, na forma do Código Tributário do Estado da Bahia.
 
 2) A cobrança indevida ou excessiva de custas, taxas e emolumentos sujeitarão o infrator, sem prejuízo de outras sanções legais e disciplinares, à restituição em dobro dos emolumentos cobrados em excesso ou indevidamente, atualizados com base nos mesmos critérios aplicados aos créditos tributários do Estado.
-
-&lt;div class="field

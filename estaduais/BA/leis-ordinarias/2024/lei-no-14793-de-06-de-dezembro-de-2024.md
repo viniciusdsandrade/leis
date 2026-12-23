@@ -37,5 +37,3 @@ Secretário da Casa Civil em exercício
 Rowenna dos Santos Brito
 
 Secretária da Educação
-
-&lt;div class="field

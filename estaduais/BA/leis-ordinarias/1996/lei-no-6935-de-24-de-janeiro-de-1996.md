@@ -137,18 +137,3 @@ Anexo Único sem efeito de acordo com o art. 16 da Lei nº 7.251, de 09 de janei
 | Ajudante de Ordens | DAI-4 | 02 |
 | Secretário de Gabinete II | DAI-4 | 02 |
 | Comandante de Companhia Independente | DAI-4 | 10 |
-
-**Casa Civil | Estado da Bahia**
-
-3ª Avenida, nº 390, Centro Administrativo da Bahia - Salvador - Bahia
-
-CEP: 41.745-005
-
-Horário de funcionamento: De segunda à sexta-feira das 08:30 às 12:00 e 13:30 às 18:00h
-
-Email: ciled@casacivil.ba.gov.br
-
-Exerça sua cidadania. Fale com a Ouvidoria, ligue 162.
-
-Todo o conteúdo desse site está publicado sob a licença  
-Creative Commons Atribuição-SemDerivações 3.0 Brasil.

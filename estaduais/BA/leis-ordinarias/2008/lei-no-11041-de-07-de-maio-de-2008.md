@@ -428,5 +428,3 @@ Secretária da Casa Civil
 Afonso Bandeira Florence
 
 Secretário de Desenvolvimento Urbano
-
-&lt;div class="field

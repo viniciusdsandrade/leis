@@ -82,18 +82,3 @@ Lei nº 1676, de 13-4-1962.
 Leia-se: o limite do Município de TABOCAS DO BREJO VELHO, com o Município de BARREIRAS da seguinte maneira:
 
 "Começa no alto da serra Geral ou dos Bois, no marco fronteiro a nascente do riacho da Areia de onde se dirige em reta ao centro da lagoa das Gauíras; daí em reta ao marco ao lugar Olho d'Água do Bonito ou do Álvaro; daí em reta a passagem do Jacaré no marimbu de São João."
-
-**Casa Civil | Estado da Bahia**
-
-3ª Avenida, nº 390, Centro Administrativo da Bahia - Salvador - Bahia
-
-CEP: 41.745-005
-
-Horário de funcionamento: De segunda à sexta-feira das 08:30 às 12:00 e 13:30 às 18:00h
-
-Email: ciled@casacivil.ba.gov.br
-
-Exerça sua cidadania. Fale com a Ouvidoria, ligue 162.
-
-Todo o conteúdo desse site está publicado sob a licença  
-Creative Commons Atribuição-SemDerivações 3.0 Brasil.

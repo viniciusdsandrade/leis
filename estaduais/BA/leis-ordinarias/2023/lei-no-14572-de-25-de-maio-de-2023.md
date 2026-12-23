@@ -952,5 +952,3 @@ Secretário da Segurança Pública
 \*P.O - Provimento Ordinário
 
 \*P.C.E. - Promoção por Condições Especiais
-
-&lt;div class="field

@@ -129,18 +129,3 @@ Secretário da Administração
 | 1º Sargento | 606,50 | 732,62 | 886,00 | 1.070,06 | 1.291,59 |
 | Cabo | 543,39 | 657,83 | 796,52 | 961,24 | 1.160,64 |
 | Soldado | 520,09 | 629,98 | 762,20 | 921,89 | 1.112,49 |
-
-**Casa Civil | Estado da Bahia**
-
-3ª Avenida, nº 390, Centro Administrativo da Bahia - Salvador - Bahia
-
-CEP: 41.745-005
-
-Horário de funcionamento: De segunda à sexta-feira das 08:30 às 12:00 e 13:30 às 18:00h
-
-Email: ciled@casacivil.ba.gov.br
-
-Exerça sua cidadania. Fale com a Ouvidoria, ligue 162.
-
-Todo o conteúdo desse site está publicado sob a licença  
-Creative Commons Atribuição-SemDerivações 3.0 Brasil.

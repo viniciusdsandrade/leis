@@ -79,5 +79,3 @@ Secretário de Desenvolvimento Rural
 Cláudio Ramos Peixoto
 
 Secretário do Planejamento
-
-&lt;div class="field

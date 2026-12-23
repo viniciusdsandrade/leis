@@ -96,5 +96,3 @@ Secretário da Segurança Pública
 | Major | 1.969,50 |
 | Tenente Coronel | 2.058,55 |
 | Coronel | 2.169,37 |
-
-&lt;div class="field

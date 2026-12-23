@@ -149,18 +149,3 @@ Raymundo da Silva Vasconcellos
 | 4 | 6.840,00 | 7.524,00 | 8.276,40 | 9.104,04 | 10.014,44 | 11.015,88 |
 | 5 | 8.208,00 | 9.028,80 | 9.931,68 | 10.924,84 | 12.017,33 | 13.219,0 |
 | 6 | 8.892,00 | 9.781,20 | 10.759,32 | 11.835,25 | 13.018,77 | 14.320, 65 |
-
-**Casa Civil | Estado da Bahia**
-
-3ª Avenida, nº 390, Centro Administrativo da Bahia - Salvador - Bahia
-
-CEP: 41.745-005
-
-Horário de funcionamento: De segunda à sexta-feira das 08:30 às 12:00 e 13:30 às 18:00h
-
-Email: ciled@casacivil.ba.gov.br
-
-Exerça sua cidadania. Fale com a Ouvidoria, ligue 162.
-
-Todo o conteúdo desse site está publicado sob a licença  
-Creative Commons Atribuição-SemDerivações 3.0 Brasil.

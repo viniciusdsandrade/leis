@@ -69,18 +69,3 @@ Raphael Cincurá
 | 019 - 1º Tens. | 34.000,00 | 646.000,00 | 7.752.000,00 |
 | 254 - 2º Tens. | 30.000,00 | 7.620.000,00 | 91.440.000,00 |
 |  |  | 10.654.000,00 | 127.848.000,00 |
-
-**Casa Civil | Estado da Bahia**
-
-3ª Avenida, nº 390, Centro Administrativo da Bahia - Salvador - Bahia
-
-CEP: 41.745-005
-
-Horário de funcionamento: De segunda à sexta-feira das 08:30 às 12:00 e 13:30 às 18:00h
-
-Email: ciled@casacivil.ba.gov.br
-
-Exerça sua cidadania. Fale com a Ouvidoria, ligue 162.
-
-Todo o conteúdo desse site está publicado sob a licença  
-Creative Commons Atribuição-SemDerivações 3.0 Brasil.

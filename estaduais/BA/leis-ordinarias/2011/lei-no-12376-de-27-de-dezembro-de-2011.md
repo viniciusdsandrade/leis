@@ -279,18 +279,3 @@ Presidente
 | VERA CRUZ | Associação Cultural , Beneficente, Carnavalesca Bloco As Sapatonnas De Gameleira | 11.757.420/0001-33 |
 | VITÓRIA DA CONQUISTA | Projeto do Pequeno Ofício | 00.974.571/0001-27 |
 | WENCESLAU GUIMARÃES | Associação Beneficente E Cultural "Projeto Resgate Brasil" | 11.431.042/0001-01 |
-
-**Casa Civil | Estado da Bahia**
-
-3ª Avenida, nº 390, Centro Administrativo da Bahia - Salvador - Bahia
-
-CEP: 41.745-005
-
-Horário de funcionamento: De segunda à sexta-feira das 08:30 às 12:00 e 13:30 às 18:00h
-
-Email: ciled@casacivil.ba.gov.br
-
-Exerça sua cidadania. Fale com a Ouvidoria, ligue 162.
-
-Todo o conteúdo desse site está publicado sob a licença  
-Creative Commons Atribuição-SemDerivações 3.0 Brasil.

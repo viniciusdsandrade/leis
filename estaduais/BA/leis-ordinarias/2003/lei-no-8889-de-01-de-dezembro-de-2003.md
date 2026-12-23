@@ -4560,5 +4560,3 @@ ANEXO XXIX- Alterado pela Lei 14.963 de 08 de setembro de 2025
 | **III** | 1.347,45 | 1.550,60 | 1.796,40 |
 | **IV** | 1.907,64 | 2.180,49 | 2.480,61 |
 | **V** | 2.646,60 | 3.009,75 | 3.409,22 |
-
-&lt;div class="field

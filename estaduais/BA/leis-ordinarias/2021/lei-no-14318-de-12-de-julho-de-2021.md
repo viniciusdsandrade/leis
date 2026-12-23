@@ -213,5 +213,3 @@ Secretário da Casa Civil em exercício
 Jerônimo Rodrigues Souza
 
 Secretário da Educação
-
-&lt;div class="field

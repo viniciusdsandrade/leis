@@ -1108,5 +1108,3 @@ Observar as peculiaridades dos supervisionados, com vistas a extrair suas habili
 Desempenhar outras atribuições que lhe forem determinadas na sua área de atuação.
 
 Superior incompleto.
-
-&lt;div class="field

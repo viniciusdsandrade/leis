@@ -59,18 +59,3 @@ Proprietário: Companhia de Desenvolvimento Urbano do Estado da Bahia - CONDER
 LIMITES E CONFRONTAÇÕES
 
 Partindo-se do ponto V-1, de coordenadas X=572562,4199E e Y=8576567,3825N, daí, com distância de 195,33m e ângulo de 160º12'23", determina-se o ponto V-2 de coordenadas X=572628,5595E e Y=8576383,5819N, daí, com distância de 34,49m e ângulo de 300º28'57", determina-se o ponto V-3 de coordenadas X=572598,8294E e Y=8576401,0820N, daí, com distância de 97,09m e ângulo de 289º10'22", determina-se o ponto V-4 de coordenadas X=572513,2396E e Y=8576446,9224N, daí, com distância de 70,35m e ângulo de 338º47'35", determina-se o ponto V-5 de coordenadas X=572487,7897E e Y=8576512,5125N, daí, com distância de 92,73m e ângulo de 339º21'11", determina-se o ponto V-6 de coordenadas X=572455,0900E e Y=8576599,2928N, daí, com distância de 21,41m e ângulo de 341º41'02", determina-se o ponto V-7 de coordenadas X=572448,3600E e Y=8576619,6229N, daí, com distância de 90,20m e ângulo de 78º55'23", determina-se o ponto V-8 de coordenadas geográficas X=572536,8821E e Y=8576636,9531N, daí, com distância de 74,11m e ângulo de 159º50'35", retorna-se em deslocamento retilíneo de 74,11m e azimute 159º50351" ao ponto V-1, fechando-se a área poligonal em descrição.
-
-**Casa Civil | Estado da Bahia**
-
-3ª Avenida, nº 390, Centro Administrativo da Bahia - Salvador - Bahia
-
-CEP: 41.745-005
-
-Horário de funcionamento: De segunda à sexta-feira das 08:30 às 12:00 e 13:30 às 18:00h
-
-Email: ciled@casacivil.ba.gov.br
-
-Exerça sua cidadania. Fale com a Ouvidoria, ligue 162.
-
-Todo o conteúdo desse site está publicado sob a licença  
-Creative Commons Atribuição-SemDerivações 3.0 Brasil.

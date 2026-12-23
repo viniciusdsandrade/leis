@@ -119,5 +119,3 @@ Secretário da Administração
 | 5 | 6.630,94 | 7.107,24 | 7.583,48 | 8.070,68 | 8.557,98 | 9.163,70 | 9.769,40 | 10.425,58 | 11.081,72 |
 
 VIGÊNCIA A PARTIR DE 01 DE JUNHO DE 2026
-
-&lt;div class="field

@@ -25,5 +25,3 @@ Declara de utilidade pública a ASSOCIAÇÃO LUIZA ARAÚJO DO CARMO – CRECHE P
 Deputado ADOLFO MENEZES
 
 Presidente
-
-&lt;div class="field

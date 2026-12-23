@@ -78,5 +78,3 @@ Secretário da Educação
 | E | 1.000 |  |
 | M | 400 |  |
 | D | 200 |  |
-
-&lt;div class="field

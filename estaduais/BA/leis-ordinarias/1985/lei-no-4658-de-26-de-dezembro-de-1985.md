@@ -616,18 +616,3 @@ Bom Jesus da Lapa, Brejolândia, Canápolis, Carinhanha, Cocos, Coribe, Correnti
 | Defensor Público de 1ª Classe | Cr$ 8.006.940 |
 | Defensor Público de 2ª Classe | Cr$ 7.090.946 |
 | Defensor Público de 3ª Classe | Cr$ 5.909.596 |
-
-**Casa Civil | Estado da Bahia**
-
-3ª Avenida, nº 390, Centro Administrativo da Bahia - Salvador - Bahia
-
-CEP: 41.745-005
-
-Horário de funcionamento: De segunda à sexta-feira das 08:30 às 12:00 e 13:30 às 18:00h
-
-Email: ciled@casacivil.ba.gov.br
-
-Exerça sua cidadania. Fale com a Ouvidoria, ligue 162.
-
-Todo o conteúdo desse site está publicado sob a licença  
-Creative Commons Atribuição-SemDerivações 3.0 Brasil.

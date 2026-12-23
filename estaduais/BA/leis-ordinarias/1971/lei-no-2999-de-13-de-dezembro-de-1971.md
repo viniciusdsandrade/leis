@@ -87,18 +87,3 @@ LEIA-SE:
 **Art. 2º** - Os artigos 3º , 5º e seu § 1º , 7º e seus parágrafos e § 1º do artigo 17 da Lei Delegada nº 2, de 01 de dezembro de 1969, passam a ter a seguinte redação:
 
 **Art. 3º** - A classe de Sub-Procurador Geral do Estado será provida mediante acesso alternado de hum (1) por antiguidade e dois (2) por merecimento dos integrantes da 1ª classe da carreira de Procurador do Estado, indicados na segunda hipótese, em lista tríplice organizada pelo Conselho de Procuradores.
-
-**Casa Civil | Estado da Bahia**
-
-3ª Avenida, nº 390, Centro Administrativo da Bahia - Salvador - Bahia
-
-CEP: 41.745-005
-
-Horário de funcionamento: De segunda à sexta-feira das 08:30 às 12:00 e 13:30 às 18:00h
-
-Email: ciled@casacivil.ba.gov.br
-
-Exerça sua cidadania. Fale com a Ouvidoria, ligue 162.
-
-Todo o conteúdo desse site está publicado sob a licença  
-Creative Commons Atribuição-SemDerivações 3.0 Brasil.

@@ -93,5 +93,3 @@ Secretário de Turismo
 Cláudio Ramos Peixoto
 
 Secretário do Planejamento
-
-&lt;div class="field

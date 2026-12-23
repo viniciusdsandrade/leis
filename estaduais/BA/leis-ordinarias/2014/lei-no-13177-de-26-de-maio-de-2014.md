@@ -66,18 +66,3 @@ Secretário da Administração
 | V23 | X=551613.0625 Y=8563482.0343 Z= 0.0000 | 200º36'56,2" | 4,12m |
 | V24 | X=551611.6121 Y=8563478.1788 Z= 0.0000 | 200º57'16,8" | 3,05m |
 | V25 | X=551610.3616 Y=8563474.9132 Z= 0.0000 | 290º56'55,9" | 53,27m |
-
-**Casa Civil | Estado da Bahia**
-
-3ª Avenida, nº 390, Centro Administrativo da Bahia - Salvador - Bahia
-
-CEP: 41.745-005
-
-Horário de funcionamento: De segunda à sexta-feira das 08:30 às 12:00 e 13:30 às 18:00h
-
-Email: ciled@casacivil.ba.gov.br
-
-Exerça sua cidadania. Fale com a Ouvidoria, ligue 162.
-
-Todo o conteúdo desse site está publicado sob a licença  
-Creative Commons Atribuição-SemDerivações 3.0 Brasil.

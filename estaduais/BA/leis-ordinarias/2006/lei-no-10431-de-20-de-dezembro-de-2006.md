@@ -2879,5 +2879,3 @@ Secretário de Governo
 Vladimir Abdala Nunes
 
 Secretário de Meio Ambiente e Recursos Hídricos
-
-&lt;div class="field

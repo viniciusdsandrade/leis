@@ -221,5 +221,3 @@ Vigência a partir de 01/03/2008
 |  | Professor não Licenciado | 1 | 415,01 | 830,02 |  |  |  |  |  |  |
 |  |  | 2 | 420,77 | 841,54 |  |  |  |  |  |  |
 |  |  |  | 3 | 560,00 | 1.120,00 |  |  |  |  |  |
-
-&lt;div class="field

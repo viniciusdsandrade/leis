@@ -373,5 +373,3 @@ Secretário da Segurança Pública
 Jerônimo Rodrigues Souza
 
 Secretário da Educação
-
-&lt;div class="field

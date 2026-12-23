@@ -1739,18 +1739,3 @@ b) Garantias prestadas através do Fundo de Desenvolvimento Econômico e Social 
 Com relação às operações de garantia tratadas no item "a" acima, considerando o prazo de desembolso, a natureza da garantia e a existência de dotação orçamentária para atender às obrigações contratuais, inexiste risco adicional para as finanças públicas do Estado. Quanto à garantia prestada pelo Fundese, eventual risco seria diluído ao longo do tempo, além do que o Estado estaria coberto por recursos do próprio Fundo, reduzindo proporcionalmente seu programa de investimento e evitando, assim, quaisquer efeitos sobre as metas fiscais estabelecidas.
 
 Informe-se ainda que, no orçamento do Estado, são consignadas dotações específicas para o pagamento de precatórios, além da previsão de uma reserva de contingência, constituindo, deste modo, um montante capaz de atender ocorrências que possam causar impacto na situação das contas fiscais da Administração Pública Estadual.
-
-**Casa Civil | Estado da Bahia**
-
-3ª Avenida, nº 390, Centro Administrativo da Bahia - Salvador - Bahia
-
-CEP: 41.745-005
-
-Horário de funcionamento: De segunda à sexta-feira das 08:30 às 12:00 e 13:30 às 18:00h
-
-Email: ciled@casacivil.ba.gov.br
-
-Exerça sua cidadania. Fale com a Ouvidoria, ligue 162.
-
-Todo o conteúdo desse site está publicado sob a licença  
-Creative Commons Atribuição-SemDerivações 3.0 Brasil.

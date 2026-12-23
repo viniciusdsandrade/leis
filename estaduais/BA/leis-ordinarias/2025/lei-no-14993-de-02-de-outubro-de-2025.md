@@ -45,5 +45,3 @@ Secretário da Administração
 Marcelo Werner Derschum Filho
 
 Secretário da Segurança Pública
-
-&lt;div class="field

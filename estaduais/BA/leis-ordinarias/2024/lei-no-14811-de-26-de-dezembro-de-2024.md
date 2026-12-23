@@ -613,5 +613,3 @@ Alteração
 Observação:
 
 Adequação do texto da Iniciativa
-
-&lt;div class="field

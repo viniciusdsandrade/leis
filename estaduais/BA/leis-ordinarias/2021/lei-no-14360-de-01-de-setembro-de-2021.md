@@ -199,5 +199,3 @@ Secretário de Justiça, Direitos Humanos e Desenvolvimento Social
 Jerônimo Rodrigues Souza
 
 Secretário da Educação
-
-&lt;div class="field

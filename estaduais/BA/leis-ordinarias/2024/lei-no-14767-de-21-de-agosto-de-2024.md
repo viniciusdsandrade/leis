@@ -43,5 +43,3 @@ Secretário da Fazenda
 Jusmari Terezinha de Souza Oliveira
 
 Secretária de Desenvolvimento Urbano
-
-&lt;div class="field

@@ -482,5 +482,3 @@ I - CARGOS PRIVATIVOS DO POSTO DE CORONEL DO QOPM
 | CABO | 9.315 | 9.315 |  |  |  |  |  |
 | SOLDADO 1ª CLASSE | 20.820 | 20.820 |  |  |  |  |  |
 | TOTAL | 39.396 | 39.396 |  |  |  |  |  |
-
-&lt;div class="field

@@ -137,18 +137,3 @@ Secretário da Fazenda
 | Escrituras registradas (Matrícula nº 14.066/ Matrícula nº 15.779) | DESENBAHIA | Avenida Tancredo Neves, edf. Sede Desenbahia | 776 | Caminho das Árvores | Salvador |
 | Certidão do Cartório do 3º Ofício de registro de imóveis - Livro 3-M, sob o nº 20.955, fls. 256 | DEPARTAMENTO ESTADUAL DE TRÂNSITO - DETRAN | Av. Antônio Carlos Magalhães | 7744 | Saramandaia | Salvador |
 | Certidão do Cartório do 3º Ofício de registro de imóveis - Livro 3-M, sob o nº 20.955, fls. 256 | TERMINAL RODOVIÁRIO DE SALVADOR | Av. Antônio Carlos Magalhães | S/N | Saramandaia | Salvador |
-
-**Casa Civil | Estado da Bahia**
-
-3ª Avenida, nº 390, Centro Administrativo da Bahia - Salvador - Bahia
-
-CEP: 41.745-005
-
-Horário de funcionamento: De segunda à sexta-feira das 08:30 às 12:00 e 13:30 às 18:00h
-
-Email: ciled@casacivil.ba.gov.br
-
-Exerça sua cidadania. Fale com a Ouvidoria, ligue 162.
-
-Todo o conteúdo desse site está publicado sob a licença  
-Creative Commons Atribuição-SemDerivações 3.0 Brasil.

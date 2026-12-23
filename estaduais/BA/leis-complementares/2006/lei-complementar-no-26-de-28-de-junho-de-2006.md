@@ -3553,5 +3553,3 @@ Secretária da Administração
 | Coordenador de Defensoria Pública Regional | Especial | 27 |
 | Coordenador de Defensoria Pública Especializada | Especial | 20 |
 | Defensor-Assessor do Gabinete | Especial | 04 |
-
-&lt;div class="field

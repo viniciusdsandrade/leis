@@ -121,5 +121,3 @@ Secretário da Segurança Pública em exercício
 Carlos Martins Marques de Santana
 
 Secretário de Justiça, Direitos Humanos e Desenvolvimento Social
-
-&lt;div class="field

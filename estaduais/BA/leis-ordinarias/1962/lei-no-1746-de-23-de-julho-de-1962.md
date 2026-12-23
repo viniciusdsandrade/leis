@@ -70,18 +70,3 @@ Na Lei nº 1746, de 23 de julho de 1962, publicada no Diário Oficial de 28/07/1
 LEIA-SE da seguinte maneira, os limites com o município de Jacobina:
 
 Começa na reta tirada do lugar Serrolândia, para o riacho da Sapucaia, na Foz do Riacho da Jaqueira, no marco no lugar Várzea Nova; daí segue em reta que passando pelo lugar Selamin até o marco à margem do Rio Peixe ou da Pedra d'Água; por este abaixo até a represa do rio do Peixe; daí em reta à nascente do Riacho Pai Tomé; daí em reta na direção Sul até o marco à margem do rio Jacuípe.
-
-**Casa Civil | Estado da Bahia**
-
-3ª Avenida, nº 390, Centro Administrativo da Bahia - Salvador - Bahia
-
-CEP: 41.745-005
-
-Horário de funcionamento: De segunda à sexta-feira das 08:30 às 12:00 e 13:30 às 18:00h
-
-Email: ciled@casacivil.ba.gov.br
-
-Exerça sua cidadania. Fale com a Ouvidoria, ligue 162.
-
-Todo o conteúdo desse site está publicado sob a licença  
-Creative Commons Atribuição-SemDerivações 3.0 Brasil.

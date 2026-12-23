@@ -80,5 +80,3 @@ Secretário da Administração
 Maurício Teles Barbosa
 
 Secretário da Segurança Pública
-
-&lt;div class="field

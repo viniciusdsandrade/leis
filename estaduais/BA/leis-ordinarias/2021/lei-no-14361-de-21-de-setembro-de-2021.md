@@ -45,5 +45,3 @@ Secretário da Administração
 Ricardo César Mandarino Barretto
 
 Secretário da Segurança Pública
-
-&lt;div class="field

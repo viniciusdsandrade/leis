@@ -43,5 +43,3 @@ Presidente
 | Assistente de Gestão II | 35 |  |
 | Assistente de Segurança Institucional II | 06 |  |
 | TOTAL | 60 |  |
-
-&lt;div class="field

@@ -39,5 +39,3 @@ Deputado JÚNIOR MUNIZ
 1º Secretário Deputado
 
 ALAN SANCHES
-
-&lt;div class="field

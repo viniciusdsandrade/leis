@@ -61,18 +61,3 @@ FUSO 24 (UTM)
 Área: 1519,45m²
 
 Partindo do ponto 01 de coordenadas UTM X: 554.156,29 e Y: 8.565.920,93; daí segue-se no sentido Sudeste, seguindo o logradouro Rua do Limoeiro, código de logradouro (PMS) nº 431, com distância de 26,39m, até chegar ao ponto 02 de coordenadas UTM X: 554.180,62 e Y: 8.565.910,69; daí segue-se no sentido Norte, com distância de 4,73m, até chegar ao ponto 03 de coordenadas UTM X: 554.181,92 e Y: 8.565.915,25; seguindo no sentido Sudeste, com distância de 3,48m, até chegar ao ponto 04 de coordenadas UTM X: 554.185,13 e Y: 8.565.913,91; daí segue-se no sentido Nordeste, limitando-se com a lateral esquerda da edificação do STS - Banco de Sangue, localizada no logradouro Rua do Limoeiro, código de logradouro (PMS) nº 431, com distância de 24,96m, até chegar ao ponto 05 de coordenadas UTM X: 554.191,96 e Y: 8.565.937,92; daí segue-se no sentido Sudeste, limitando-se com o fundo da edificação do STS - Banco de Sangue, com distância de 16,04m, até chegar ao ponto 06 de coordenadas UTM X: 554.206,83 e Y: 8.565.931,91; daí segue-se no sentido Sudeste, limitando-se com o fundo do edifício Magno Batista, localizado no logradouro Rua do Limoeiro, código de logradouro (PMS) nº 431, com distância de 11,11m até chegar ao ponto 07 de coordenadas UTM X: 554.217,13 e Y: 8.565.927,77; daí segue-se no sentido Norte, seguindo o logradouro Rua Bela Vista do Cabral, código de logradouro (PMS) nº 735, com distância de 23,45m, até chegar ao ponto 08 de coordenadas UTM X: 554.216,45 e Y: 8.565.951,21; daí segue no sentido Oeste, limitando-se com a lateral direita do edifício Oriente, localizado no logradouro Rua Bela Vista do Cabral, código de logradouro (PMS) nº 735, com distância de 38,40m, até chegar ao ponto 09 de coordenadas UTM X: 554.178,05 e Y: 8.565.950,54; daí segue-se no sentido Norte, com uma distância de 6,65m, até chegar ao ponto 10 de coordenadas UTM X: 554.177,92 e Y: 8.565.957,19; daí segue-se no sentido Oeste, com distância de 9,08m, até chegar ao ponto 11 de coordenadas UTM X: 554.168,85 e Y: 8.565.957,03; seguindo no sentido Sul, limitando-se com o fundo do terreno da Maternidade Climério de Oliveira, localizada no logradouro Rua do Limoeiro, código de logradouro (PMS) nº 437, com distância de 6,74m, até chegar ao ponto 12 de coordenadas UTM X: 554.167,88 e Y: 8.565.950,36; daí segue-se no sentido Sudoeste, limitando-se, também, com o fundo do terreno citado anteriormente, com distância de 31,64m, até chegar ao ponto 01, fechando a poligonal.
-
-**Casa Civil | Estado da Bahia**
-
-3ª Avenida, nº 390, Centro Administrativo da Bahia - Salvador - Bahia
-
-CEP: 41.745-005
-
-Horário de funcionamento: De segunda à sexta-feira das 08:30 às 12:00 e 13:30 às 18:00h
-
-Email: ciled@casacivil.ba.gov.br
-
-Exerça sua cidadania. Fale com a Ouvidoria, ligue 162.
-
-Todo o conteúdo desse site está publicado sob a licença  
-Creative Commons Atribuição-SemDerivações 3.0 Brasil.

@@ -449,18 +449,3 @@ Hamilton Cohim
 |  | 25.600,00 | PJ | 15 | 35.700,00 |
 |  | 27.000,00 | PJ | 16 | 37.550,00 |
 |  | 32.000,00 | PJ | 17 | 44.100,00 |
-
-**Casa Civil | Estado da Bahia**
-
-3ª Avenida, nº 390, Centro Administrativo da Bahia - Salvador - Bahia
-
-CEP: 41.745-005
-
-Horário de funcionamento: De segunda à sexta-feira das 08:30 às 12:00 e 13:30 às 18:00h
-
-Email: ciled@casacivil.ba.gov.br
-
-Exerça sua cidadania. Fale com a Ouvidoria, ligue 162.
-
-Todo o conteúdo desse site está publicado sob a licença  
-Creative Commons Atribuição-SemDerivações 3.0 Brasil.

@@ -51,5 +51,3 @@ Secretário da Administração
 | PROFESSOR TITULAR | 241 | 211 | 288 | 193 |
 | PROFESSOR PLENO | 261 | 170 | 175 | 142 |
 | TOTAL | 1.114 | 871 | 2.063 | 960 |
-
-&lt;div class="field

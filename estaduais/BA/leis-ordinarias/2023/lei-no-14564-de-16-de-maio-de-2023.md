@@ -275,5 +275,3 @@ Secretário da Casa Civil
 Osni Cardoso de Araújo
 
 Secretário de Desenvolvimento Rural
-
-&lt;div class="field

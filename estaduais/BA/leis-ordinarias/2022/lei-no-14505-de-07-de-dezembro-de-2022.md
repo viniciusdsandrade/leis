@@ -25,5 +25,3 @@ Declara de utilidade pública a ASSOCIAÇÃO COMUNITÁRIA DA REGIÃO DE VILA VEL
 Deputado ADOLFO MENEZES
 
 Presidente
-
-&lt;div class="field

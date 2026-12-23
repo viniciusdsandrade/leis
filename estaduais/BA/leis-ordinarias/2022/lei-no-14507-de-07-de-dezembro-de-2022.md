@@ -25,5 +25,3 @@ Declara de utilidade pública a ASSOCIAÇÃO CASA DAS MULHERES, com sede e foro 
 Deputado ADOLFO MENEZES
 
 Presidente
-
-&lt;div class="field

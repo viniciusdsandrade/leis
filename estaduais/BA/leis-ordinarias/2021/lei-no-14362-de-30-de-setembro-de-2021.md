@@ -57,5 +57,3 @@ Secretário da Fazenda
 Jerônimo Rodrigues Souza
 
 Secretário da Educação
-
-&lt;div class="field

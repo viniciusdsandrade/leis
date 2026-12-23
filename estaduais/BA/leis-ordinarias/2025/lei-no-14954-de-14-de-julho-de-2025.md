@@ -2356,5 +2356,3 @@ Anexo IX da Lei nº 8.966, de 22 de dezembro de 2003 - Vencimentos das Funções
 | Desenvolver atividades de Agente de Contratação (condução de processos licitatórios) | R$ 1.637,51 |
 | Desenvolver atividades com acúmulo de funções | R$ 909,73 |
 | Desenvolver atividades de investigações estruturadas | R$ 1.455,56 |
-
-&lt;div class="field

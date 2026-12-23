@@ -217,5 +217,3 @@ Secretário de Desenvolvimento Social e Combate à Pobreza
 | Especialista (*lato sensu*) | 52,50 |
 | Mestrado *(stricto sensu)* | 60,00 |
 | Doutorado *(stricto sensu)* | 75,00 |
-
-&lt;div class="field

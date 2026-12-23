@@ -1395,5 +1395,3 @@ Atividades de Nível Superior - Especial
 |  | 1 | 250 | 12.000.000,00 |
 | Técnico em Serviço Público | 2 | 100 | 13.200.000,00 |
 |  | 3 | 50 | 14.520.000,00 |
-
-&lt;div class="field

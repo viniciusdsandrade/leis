@@ -546,5 +546,3 @@ Secretário de Turismo
 Nilton Vasconcelos Júnior
 
 Secretário do Trabalho, Emprego, Renda e Esporte
-
-&lt;div class="field

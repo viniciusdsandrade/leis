@@ -6078,5 +6078,3 @@ Secretário de Turismo
 |  | SALVADOR | 4 | PROTESTO DE TÍTULOS |  |  |  |  |
 |  | SALVADOR | 1 | DEPOSITÁRIO PÚBLICO |  |  |  |  |
 |  | TOTAL | 218 |  |  |  |  |  |
-
-&lt;div class="field

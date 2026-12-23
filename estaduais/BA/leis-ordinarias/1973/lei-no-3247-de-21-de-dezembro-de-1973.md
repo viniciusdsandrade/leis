@@ -300,18 +300,3 @@ LEIS ORDINÁRIAS - 1974
 3.358, de 30 de dezembro de 1974. Reestrutura a Procuradoria Geral do Estado e dá outras providências. D.O.31.12.74.
 
 CONTEÚDO DAS LEIS ORDINÁRIAS - 1974
-
-**Casa Civil | Estado da Bahia**
-
-3ª Avenida, nº 390, Centro Administrativo da Bahia - Salvador - Bahia
-
-CEP: 41.745-005
-
-Horário de funcionamento: De segunda à sexta-feira das 08:30 às 12:00 e 13:30 às 18:00h
-
-Email: ciled@casacivil.ba.gov.br
-
-Exerça sua cidadania. Fale com a Ouvidoria, ligue 162.
-
-Todo o conteúdo desse site está publicado sob a licença  
-Creative Commons Atribuição-SemDerivações 3.0 Brasil.

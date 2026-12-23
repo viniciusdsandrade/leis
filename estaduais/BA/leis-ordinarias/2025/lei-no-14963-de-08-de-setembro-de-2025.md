@@ -1818,5 +1818,3 @@ CARREIRAS DE NÍVEL SUPERIOR
 | V | 10 |
 | VI | 8 |
 | VII | 6 |
-
-&lt;div class="field

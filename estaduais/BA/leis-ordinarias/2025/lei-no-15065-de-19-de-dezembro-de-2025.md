@@ -117,5 +117,3 @@ Secretário de Administração Penitenciária e Ressocialização
 Mateus da Cunha Dias
 
 Secretário Extraordinário do Sistema Viário Oeste Ponte Salvador-Itaparica
-
-&lt;div class="field

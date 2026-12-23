@@ -25,5 +25,3 @@ Declara de utilidade pública a Associação Comercial Empresarial e Agrícola d
 Deputada IVANA BASTOS
 
 Presidente
-
-&lt;div class="field

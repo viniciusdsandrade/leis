@@ -59,5 +59,3 @@ Governador
 Afonso Bandeira Florence
 
 Secretário da Casa Civil
-
-&lt;div class="field

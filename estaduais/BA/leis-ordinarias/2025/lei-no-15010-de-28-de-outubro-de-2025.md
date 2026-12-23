@@ -141,5 +141,3 @@ Secretária de Assistência e Desenvolvimento Social
 
 José Carlos Souto de Castro Filho  
 Secretário de Administração Penitenciária e Ressocialização
-
-&lt;div class="field

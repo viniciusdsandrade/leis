@@ -386,5 +386,3 @@ Secretário de Desenvolvimento Urbano
 Rafael Esmeraldo Lucchesi Ramacciotti
 
 Secretário Extraordinário para Assuntos de Ciência, Tecnologia e Inovação
-
-&lt;div class="field

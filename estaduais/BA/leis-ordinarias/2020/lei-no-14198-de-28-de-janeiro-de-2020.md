@@ -63,5 +63,3 @@ Secretário de Desenvolvimento Urbano
 Jerônimo Rodrigues Souza
 
 Secretário da Educação
-
-&lt;div class="field

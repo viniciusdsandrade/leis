@@ -111,5 +111,3 @@ Secretário da Fazenda
 Paulo Renato Dantas Gaudenzi
 
 Secretário da Cultura e Turismo
-
-&lt;div class="field

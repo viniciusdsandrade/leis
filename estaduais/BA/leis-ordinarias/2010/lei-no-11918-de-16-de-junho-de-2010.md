@@ -281,5 +281,3 @@ Secretária da Casa Civil
 | Diretor de Modernização |  | 1 |
 | Secretário de Planejamento e Orçamento | TJ - FC1 | 1 |
 | Secretário de Tecnologia da Informação e Modernização |  | 1 |
-
-&lt;div class="field

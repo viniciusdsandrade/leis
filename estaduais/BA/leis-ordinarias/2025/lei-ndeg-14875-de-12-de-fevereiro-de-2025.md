@@ -35,5 +35,3 @@ Dispõe sobre a obrigatoriedade das escolas sediadas na Bahia oferecerem aulas d
 Deputada IVANA BASTOS
 
 Presidente em exercício
-
-&lt;div class="field

@@ -889,5 +889,3 @@ Vigência a partir de 01/01/2010
 | PROFESSOR ASSISTENTE | 2.405,35 |
 | PROFESSOR ADJUNTO | 2.790,11 |
 | PROFESSOR TITULAR | 3.292,35 |
-
-&lt;div class="field

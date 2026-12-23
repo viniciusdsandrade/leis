@@ -25,5 +25,3 @@ Declara de utilidade pública a ASSOCIAÇÃO AGROECOLÓGICA DE DESENVOLVIMENTO R
 Deputado ADOLFO MENEZES
 
 Presidente
-
-&lt;div class="field

@@ -485,5 +485,3 @@ Secretário da Administração
 Jorge José Santos Pereira Solla
 
 Secretário da Saúde
-
-&lt;div class="field

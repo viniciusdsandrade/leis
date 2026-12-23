@@ -25,5 +25,3 @@ Declara de utilidade pública a Associação Integrada Tocando a Vida com Amor -
 Deputada IVANA BASTOS
 
 Presidente
-
-&lt;div class="field

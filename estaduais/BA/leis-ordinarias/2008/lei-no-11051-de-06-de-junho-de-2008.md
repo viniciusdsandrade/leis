@@ -609,5 +609,3 @@ Técnico em Agropecuária, Técnico em Agricultura, Técnico em Agroecologia, T�
 Técnico em Regulação
 
 Ensino médio, mediante a apresentação de certificado reconhecido pelo Ministério da Educação, abrangendo inclusive os cursos de natureza técnico-profissionalizante, estes últimos nos termos das Diretrizes Curriculares Nacionais para a Educação Profissional de Nível Técnico, fixadas por meio de Resolução da Câmara de Educação Básica do Ministério da Educação, observadas as áreas profissionais e cargas horárias mínimas estabelecidas.
-
-&lt;div class="field

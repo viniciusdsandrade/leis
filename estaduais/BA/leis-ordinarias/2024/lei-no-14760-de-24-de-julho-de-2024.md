@@ -63,5 +63,3 @@ Secretário da Fazenda
 Davidson de Magalhães Santos
 
 Secretário do Trabalho, Emprego, Renda e Esporte
-
-&lt;div class="field

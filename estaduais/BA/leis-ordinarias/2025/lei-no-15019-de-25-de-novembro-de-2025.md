@@ -25,5 +25,3 @@ Declara de utilidade pública o Instituto Social e Cultural Ativa Vale, com sede
 Deputada IVANA BASTOS
 
 Presidente
-
-&lt;div class="field

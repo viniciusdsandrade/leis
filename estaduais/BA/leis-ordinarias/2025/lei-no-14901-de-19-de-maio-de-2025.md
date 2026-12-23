@@ -157,5 +157,3 @@ Secretário de Ciência, Tecnologia e Inovação
 Rowenna dos Santos Brito
 
 Secretária da Educação
-
-&lt;div class="field

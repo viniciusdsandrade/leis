@@ -70,18 +70,3 @@ Wilson Lins
 LEIA-SE do seguinte modo a divisão do município de Pau Brasil com o Município de Itabuna:
 
 "Começa no encontro do divisor de águas das bacias dos rios Pardo e Colônia com a linha tirada da foz do córrego do Nado para o marco do cruzamento da antiga estrada de Itabuna e Vitória da Conquista, no rio colônia, e daí continua pelo mesmo divisor de águas até o encontro do divisor de águas dos córregos de Panelão e Água Preta". E ONDE SE LÊ na mesma Lei: Juracy Magalhães e Wilson Lins, LEIA-SE: Juracy Magalhães, Manso Cabral."
-
-**Casa Civil | Estado da Bahia**
-
-3ª Avenida, nº 390, Centro Administrativo da Bahia - Salvador - Bahia
-
-CEP: 41.745-005
-
-Horário de funcionamento: De segunda à sexta-feira das 08:30 às 12:00 e 13:30 às 18:00h
-
-Email: ciled@casacivil.ba.gov.br
-
-Exerça sua cidadania. Fale com a Ouvidoria, ligue 162.
-
-Todo o conteúdo desse site está publicado sob a licença  
-Creative Commons Atribuição-SemDerivações 3.0 Brasil.

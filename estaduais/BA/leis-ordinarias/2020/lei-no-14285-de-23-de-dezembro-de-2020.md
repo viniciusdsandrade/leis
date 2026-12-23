@@ -47,5 +47,3 @@ Secretário da Casa Civil em exercício
 Arany Santana Neves Santos
 
 Secretária de Cultura
-
-&lt;div class="field
