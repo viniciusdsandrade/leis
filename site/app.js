@@ -16,7 +16,7 @@
 (function () {
   'use strict';
 
-  var SEM_VIGOR = 1, INICIO_DO_TEXTO = 2, OCR = 4, PENDENTE = 8, TEM_PAGINA = 16;
+  var SEM_VIGOR = 1, INICIO_DO_TEXTO = 2, OCR = 4, PENDENTE = 8, TEM_PAGINA = 16, EM_MAIUSCULAS = 32;
   var VERSAO_TERMOS = 2;          // a de scripts/catalogo_site.py
   var POR_PAGINA = 30;            // resultados de busca por página
   var PASSO_LISTA = 100;          // normas exibidas por vez numa pasta
@@ -1618,6 +1618,13 @@
     return -1;
   }
 
+  // a ementa que a fonte traz em maiúsculas, em letras normais: a da lista, ou a de dados.inteiras se a lista a corta
+  function ementaLegivel(dados, k) {
+    var doc = dados.docs[k];
+    if (!(doc[6] & EM_MAIUSCULAS) || doc[6] & INICIO_DO_TEXTO) return '';
+    return dados.inteiras && dados.inteiras[k] || (/…$/.test(doc[2]) ? '' : doc[2]);
+  }
+
   // a página própria da norma também registra: ver registrarRecente() em pagina.js
   function registrarRecente(caminho, titulo, ementa, marcas) {
     var lista = recentesGuardados().filter(function (r) { return r.c !== caminho; });
@@ -1649,7 +1656,7 @@
       var doc = previa.docs[k];
       ctx.titulo.textContent = semMarcas(doc[1]);
       linhaMeta(ctx.meta, previa.tipos[doc[5]], doc[3] ? dataBR(doc[3]) : '', '', doc[6], previa.pend && previa.pend[k]);
-      if (doc[2] && !(doc[6] & INICIO_DO_TEXTO)) { ctx.ementa.textContent = semMarcas(doc[2]); ctx.ementa.hidden = false; }
+      if (doc[2] && !(doc[6] & INICIO_DO_TEXTO)) { ctx.ementa.textContent = semMarcas(ementaLegivel(previa, k) || doc[2]); ctx.ementa.hidden = false; }
     }
     definirTitulo(ctx.titulo.textContent || stem);
     anexar(ctx.cabeca, [ctx.meta, ctx.titulo, ctx.ementa]);
@@ -1739,11 +1746,12 @@
     var c = lido.campos;
     var corpoMd = lido.corpo.replace(/^\s*#\s+[^\n]*\n/, '');  // o título já vai no h1
     var tituloMd = /^\s*#\s+(.+)$/m.exec(lido.corpo);
-    var titulo = semMarcas(c.titulo) || (tituloMd ? tituloMd[1].replace(/[*_`]/g, '') : ctx.stem);
-    var ementa = semMarcas(c.ementa);
+    var indice = dados ? posicaoNaPasta(dados, ctx.stem) : -1;
+    var titulo = indice >= 0 ? semMarcas(dados.docs[indice][1]) : semMarcas(c.titulo) || (tituloMd ? tituloMd[1].replace(/[*_`]/g, '') : ctx.stem);
+    var legivel = indice >= 0 ? ementaLegivel(dados, indice) : '';
+    var ementa = semMarcas(legivel || c.ementa);
     definirTitulo(titulo);
 
-    var indice = dados ? posicaoNaPasta(dados, ctx.stem) : -1;
     var marcas = indice >= 0 ? dados.docs[indice][6] : 0;
     var pendencia = dados && dados.pend && indice >= 0 ? dados.pend[indice] : null;
     if (semVigorNoCabecalho(c)) marcas |= SEM_VIGOR;
@@ -1833,6 +1841,10 @@
       if (v === null || v === '' || v === '[]') return;  // "[]" é o que a base do Senado traz quando não informa a situação
       (CAMPOS[k] ? principais : tecnicos).push(el('div', null, el('dt', null, CAMPOS[k] || k), el('dd', null, valorFicha(k, v))));
     });
+    if (legivel) {
+      principais.push(el('div', null, el('dt', null, 'Ementa'),
+        el('dd', null, 'A fonte a publica em maiúsculas. Aqui ela está em letras normais, por conversão automática.')));
+    }
     var detalhes = el('details', { class: 'detalhes' }, el('summary', null, 'Detalhes da norma'),
       el('div', { class: 'detalhes-corpo' },
         principais.length ? el('dl', { class: 'ficha' }, principais) : null,

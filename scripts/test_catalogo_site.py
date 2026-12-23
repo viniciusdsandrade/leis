@@ -164,6 +164,11 @@ class Termos(unittest.TestCase):
 
 
 class Extracao(unittest.TestCase):
+    def setUp(self):  # aqui importa que trecho do texto é o resumo; a caixa dele está em EmCaixaNormal
+        sem_tabela = patch.object(catalogo_site, "grafia", lambda: ())
+        sem_tabela.start()
+        self.addCleanup(sem_tabela.stop)
+
     def test_registro_vem_do_cabecalho(self):
         reg = catalogo_site.extrair(ACERVO["federal/leis-ordinarias/1990/lei-8079-1990-09-13.md"], "lei-8079-1990-09-13.md")
         titulo, resumo, data, numero, tipo, marcas, municipio = reg
@@ -338,6 +343,98 @@ class Extracao(unittest.TestCase):
         self.assertEqual(catalogo_site.termos_da_norma("reguladores/anvisa/resolucoes/2020/rdc-1-2020.md", reg)["anvisa"], 1)
 
 
+@unittest.skipUnless(os.path.exists(catalogo_site.GRAFIA), "sem site/grafia.tsv")
+class EmCaixaNormal(unittest.TestCase):
+    def test_a_ementa_em_maiusculas(self):
+        for fonte, legivel in (
+                ("ALTERA O ART. 2º-A DA LEI Nº 5.645, DE 6 DE JANEIRO DE 2010, E DÁ OUTRAS PROVIDÊNCIAS.",
+                 "Altera o art. 2º-A da Lei nº 5.645, de 6 de janeiro de 2010, e dá outras providências."),
+                ("CONCEDE LICENÇA AO DEPUTADO PARA AUSENTAR-SE DO PAÍS", "Concede licença ao Deputado para ausentar-se do País"),
+                # sigla, rodovia, algarismo romano, letra solta e plural entre parênteses
+                ("ABRE CRÉDITO À FUNDAÇÃO UNIVERSIDADE DO ESTADO DO RIO DE JANEIRO – UERJ", "Abre crédito à Fundação Universidade do Estado do Rio de Janeiro – UERJ"),
+                ("DENOMINA RODOVIA JOÃO CÂNDIDO A RS-403", "Denomina Rodovia João Cândido a RS-403"),
+                ("ALTERA O ANEXO XIV DA LEI Nº 5, QUE AUTORIZA CONVÊNIO COM A PETROBRAS S/A", "Altera o Anexo XIV da Lei nº 5, que autoriza convênio com a Petrobras S/A"),
+                ("AUTORIZA O(S) MUNICÍPIO(S) DE LAGARTO-SE A CELEBRAR CONVÊNIO", "Autoriza o(s) município(s) de Lagarto-SE a celebrar convênio")):
+            with self.subTest(fonte):
+                self.assertEqual(catalogo_site.resumo_legivel(fonte), legivel)
+
+    def test_volta_o_acento_que_a_fonte_nao_usou(self):
+        self.assertEqual(catalogo_site.resumo_legivel("ABRE AO MINISTERIO DA EDUCAÇÃO O CREDITO ESPECIAL PARA A REGIÃO, E DA OUTRAS PROVIDENCIAS."),
+                         "Abre ao Ministério da Educação o crédito especial para a Região, e dá outras providências.")
+
+    def test_vale_a_grafia_do_texto_da_norma(self):
+        ementa = "OUTORGA PERMISSÃO À KYNO FILMES LTDA. PARA EXPLORAR SERVIÇO DE RADIODIFUSÃO EM CONCEIÇÃO DO PARÁ, PELO FUNDOVIX."
+        self.assertEqual(catalogo_site.resumo_legivel(ementa, "Outorga permissão à kyno filmes ltda. para explorar serviço.\n\nArt. 1º É outorgada permissão à Kyno Filmes Ltda. "
+                                                      "para explorar serviço de radiodifusão, pelo FUNDOVIX, em Conceição do Pará.\n"),
+                         "Outorga permissão à Kyno Filmes Ltda. para explorar serviço de radiodifusão em Conceição do Pará, pelo FUNDOVIX.")
+
+    def test_so_a_frase_em_maiusculas_muda(self):
+        self.assertEqual(catalogo_site.resumo_legivel("DENOMINA VIA PÚBLICA DO MUNICÍPIO. Fica denominada RUA ANA DE SOUZA a Rua 9."),
+                         "Denomina via pública do Município. Fica denominada RUA ANA DE SOUZA a Rua 9.")
+        for resumo in ("Nomeia ANA DE SOUZA para o cargo de Assistente da Secretaria.", "Institui o Programa ABC.", "", "Aprova o Regimento do IBGE e do INSS."):
+            self.assertEqual(catalogo_site.resumo_legivel(resumo), resumo)
+            self.assertFalse(catalogo_site.em_maiusculas(resumo))
+        # a palavra que a fonte já escreveu em minúsculas fica como está
+        self.assertEqual(catalogo_site.resumo_legivel("DISPÕE SOBRE ABERTURA DE CRÉDITO ADICIONAL SUPLEMENTAR, NO VALOR DE R$ 2.500,00 (Dois mil e quinhentos reais)"),
+                         "Dispõe sobre abertura de crédito adicional suplementar, no valor de R$ 2.500,00 (Dois mil e quinhentos reais)")
+
+    def test_a_busca_acha_as_mesmas_palavras(self):
+        for texto in AMOSTRAS + [t.upper() for t in AMOSTRAS] + ["INSTITUI O PÓLO DE INFORMÁTICA NA REGIÃO DO TRIÂNGULO, E DA OUTRAS PROVIDENCIAS."]:
+            self.assertEqual(catalogo_site.termos(catalogo_site.em_caixa_normal(texto)), catalogo_site.termos(texto), texto)
+
+    def test_epigrafe_em_maiusculas(self):
+        for fonte, legivel in (
+                ("PORTARIA GM/MS Nº 11.208, DE 1º DE MARÇO DE 2026", "Portaria GM/MS nº 11.208, de 1º de março de 2026"),
+                ("RESOLUÇÃO-RE nº 1.975, DE 23 DE Maio DE 2025", "Resolução-RE nº 1.975, de 23 de maio de 2025"),
+                ("Portaria SERES/MEC Nº 951, DE 19 DE DEZEMBRO DE 2025", "Portaria SERES/MEC nº 951, de 19 de dezembro de 2025"),
+                ("PORTARIA Nº 294/SUROD, DE 13 DE AGOSTO DE 2021", "Portaria nº 294/SUROD, de 13 de agosto de 2021"),
+                ("LEI N.º 15.943, DE 29.12.15 (D.O. 30.12.15)", "Lei n.º 15.943, de 29.12.15 (D.O. 30.12.15)"),
+                ("INSTRUÇÃO NORMATIVA CGU Nº 5, DE 2 DE JUNHO DE 2024", "Instrução Normativa CGU nº 5, de 2 de junho de 2024"),
+                # o que vem depois da epígrafe é ementa
+                ("LEI Nº 2.047/2026 - DISPÕE SOBRE A CRIAÇÃO DO CONSELHO", "Lei nº 2.047/2026 - Dispõe sobre a criação do Conselho"),
+                ("LEI Nº 15 REVOGA A LEI Nº 9.503, DE 23 DE SETEMBRO DE 1997", "Lei nº 15 Revoga a Lei nº 9.503, de 23 de setembro de 1997")):
+            with self.subTest(fonte):
+                self.assertEqual(catalogo_site.titulo_legivel(fonte), legivel)
+        for titulo in ("Lei nº 8.078 de 11/09/1990", "Portaria GM/MS nº 5", "PAUTA DE JULGAMENTO", "ADI 5.543", ""):
+            self.assertEqual(catalogo_site.titulo_legivel(titulo), titulo)
+
+    def test_no_catalogo(self):
+        longa = "AUTORIZA O PODER EXECUTIVO A ABRIR CRÉDITO SUPLEMENTAR " + "E A CELEBRAR CONVÊNIO COM O MUNICÍPIO " * 12
+        repo = tempfile.mkdtemp()
+        self.addCleanup(shutil.rmtree, repo)
+        pasta = "estaduais/MG/leis-ordinarias/2020"
+        commit = criar_repo(os.path.join(repo, "acervo"), {
+            f"{pasta}/lei-1.md": cabecalho(titulo="LEI Nº 1, DE 2 DE JANEIRO DE 2020", ementa="DECLARA DE UTILIDADE PÚBLICA A ASSOCIAÇÃO DOS MORADORES."),
+            f"{pasta}/lei-2.md": cabecalho(titulo="Lei nº 2", ementa=longa.strip()),
+            f"{pasta}/lei-3.md": cabecalho(titulo="Lei nº 3", ementa="Dispõe sobre o IPVA.")})
+        cache, lidos, original = os.path.join(repo, "cache.jsonl.gz"), [], catalogo_site.extrair
+        estatico = os.path.join(repo, "site")
+        os.mkdir(estatico)
+        shutil.copy(catalogo_site.GRAFIA, estatico)
+        with open(os.path.join(estatico, "index.html"), "w", encoding="utf-8") as f:
+            f.write("<html></html>")
+
+        def gerado(nome):
+            lidos.clear()
+            with patch.object(catalogo_site, "extrair", lambda texto, arquivo: lidos.append(arquivo) or original(texto, arquivo)):
+                gerar(os.path.join(repo, "acervo"), os.path.join(repo, nome), "--cache", cache, "--estatico", estatico)
+            return ler_json(repo, nome, "dados", commit[:12], "p", "estaduais", "MG", "leis-ordinarias", "2020.json.gz")
+        dados = gerado("um")
+        self.assertEqual([d[1] for d in dados["docs"]], ["Lei nº 1, de 2 de janeiro de 2020", "Lei nº 2", "Lei nº 3"])
+        self.assertEqual([d[6] for d in dados["docs"]], [catalogo_site.EM_MAIUSCULAS, catalogo_site.EM_MAIUSCULAS, 0])
+        self.assertEqual(dados["docs"][0][2], "Declara de utilidade pública a Associação dos Moradores.")
+        # a lista corta a ementa longa, e o leitor recebe a inteira
+        self.assertTrue(dados["docs"][1][2].endswith("…"))
+        self.assertEqual((list(dados["inteiras"]), dados["inteiras"]["1"].upper()), (["1"], longa.strip()))
+        self.assertFalse(os.path.exists(os.path.join(repo, "um", "grafia.tsv")))
+        # de outra versão da grafia, só elas são lidas de novo
+        self.assertEqual(gerado("dois"), dados)
+        self.assertEqual(lidos, [])
+        with patch.object(catalogo_site, "VERSAO_DA_GRAFIA", "outra"):
+            self.assertEqual(gerado("tres"), dados)
+        self.assertEqual(lidos, ["lei-1.md", "lei-2.md"])
+
+
 class NomeDoMunicipio(unittest.TestCase):
     def test_maiusculas_viram_o_nome_como_se_escreve(self):
         for bruto, nome in (("PORTO REAL DO COLÉGIO", "Porto Real do Colégio"), ("TANQUE D'ARCA", "Tanque d'Arca"),
@@ -505,7 +602,7 @@ class Geracao(unittest.TestCase):
                     a.pop("gerado_em"), b.pop("gerado_em")
                 self.assertEqual(a, b, rel)
         with gzip.open(self.cache, "rt", encoding="utf-8") as f:
-            self.assertEqual(f.readline().strip(), catalogo_site.VERSAO_CACHE)
+            self.assertEqual(f.readline().strip(), f"{catalogo_site.VERSAO_CACHE}\t{catalogo_site.VERSAO_DA_GRAFIA}")
 
     def test_a_ementa_do_acordao_entra_mesmo_depois_do_limite_de_leitura(self):
         docs = ler_json(self.base, "p", "jurisprudencia", "stf", "controle-concentrado.json.gz")["docs"]

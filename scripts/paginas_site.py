@@ -30,6 +30,7 @@ from urllib.parse import quote, urlsplit
 import marcacao_site as marcacao
 from marcacao_site import No, atributo as a_, escapar as e_
 
+EM_LETRAS_NORMAIS = "A fonte a publica em maiúsculas. Aqui ela está em letras normais, por conversão automática."
 TEM_PAGINA = 16              # marca, na lista da pasta, da norma que tem página própria (as outras marcas estão em catalogo_site.py)
 LIMITE_DO_SITE = 950_000_000  # bytes do site inteiro; o GitHub Pages aceita até 1 GB
 LIMITE_DAS_PAGINAS = 700_000_000  # e o das páginas: o que sobra é para o catálogo crescer sem tirar página do ar
@@ -724,8 +725,8 @@ class Site:
         codigo = self.codigos.get(n.caminho)
         marcas = n.marcas
         sofre, faz = self.relacoes_de(n)
-        titulo = sem_marcas(campos.get("titulo")) or sem_marcas(n.titulo)
-        ementa = sem_marcas(campos.get("ementa"))
+        titulo = sem_marcas(n.titulo)
+        ementa = sem_marcas(c.resumo_legivel(" ".join(str(campos.get("ementa") or "").split()), corpo))
         texto = marcacao.texto_da_norma(corpo, titulo, ementa, self.resolver(n, raiz), self.notas_de_mudanca(raiz, self.mudancas_sem_texto(campos, sofre)))
         perguntas = self.conferir_perguntas(n, texto.html, sofre) if n.caminho in self.perguntas else []
         nome = self.nome(n)
@@ -768,6 +769,8 @@ class Site:
         ficha = "".join(f"<div><dt>{rotulo}</dt><dd>{e_(data_br(str(campos[k])) if re.search('data|_em$', k) else sem_marcas(campos[k]))}</dd></div>" for k, rotulo in (
             ("numero", "Número"), ("situacao", "Situação"), ("publicacao", "Publicação"), ("urn", "URN"), ("versao_texto", "Versão do texto"), ("baixado_em", "Baixado em"),
             ("texto_conferido_em", "Conferido com o Planalto em")) if campos.get(k) not in (None, "", "[]", True, False))
+        if ementa and marcas & c.EM_MAIUSCULAS:
+            ficha += f"<div><dt>Ementa</dt><dd>{EM_LETRAS_NORMAIS}</dd></div>"
         vizinhas = self.por_pasta[n.pasta]
         k = vizinhas.index(n)
         lados = "".join(f'<a class="vizinha{classe}" rel="{rel}" href="{a_(codificar(v.arquivo))}"><small>{rotulo}</small><strong>{e_(self.nome(v))}</strong></a>' for v, classe, rel, rotulo in (
@@ -1109,6 +1112,7 @@ class Site:
 - "Sem vigor" no topo quer dizer que a fonte informa revogação. A falta do aviso não prova que a norma esteja em vigor
 - "Texto original, sem as mudanças posteriores" quer dizer que o texto pode estar desatualizado: veja a lista "Mudaram esta norma"
 - "OCR" quer dizer texto lido de documento escaneado, com possíveis erros
+- A ementa que a fonte publica em maiúsculas aparece no site em letras normais, com os acentos que faltavam, por conversão automática. Para citar ao pé da letra, use a do Markdown, que é a da fonte
 
 ## Listas
 
