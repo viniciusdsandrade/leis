@@ -38,6 +38,7 @@ test_comum_decodificar.py
 test_comum_executar.py
 test_comum_sem_html.py
 test_comum_datas_conferidas.py
+test_conferir_site.py
 test_comum_celulas_word.py
 test_comum_campos_word.py
 test_comum_retencao_word.py
