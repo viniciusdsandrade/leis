@@ -40,7 +40,8 @@ LIMITE_DAS_PAGINAS = 700_000_000  # e o das páginas: o que sobra é para o cat�
 CASCA, PESO_DO_TEXTO = 9700, 1.21  # quanto pesa uma página: o que cerca o texto, em bytes, e o texto em HTML para cada byte em Markdown (medidos)
 MINIMO_DE_TEXTO = 200        # caracteres: abaixo disso a fonte não trouxe o texto, e a página não teria o que mostrar
 ARTIGOS_DE_LEI_ORGANICA = 30  # as câmaras cadastram com esse tipo emendas, leis comuns e até portarias; a menor de verdade tem 36 artigos
-RELACOES_MINIMAS = 3         # normas que mudam ou regulamentam outra: o corte das federais antigas
+RELACOES_MINIMAS = 3         # normas que mudam, regulamentam ou citam outra: o corte das federais antigas
+RELACOES_DE_DECRETO_REVOGADO = 5  # e o dos decretos antigos sem vigor: com menos que isso, são quase todos quadro de pessoal ou concessão
 RELACOES_VISTAS, RELACOES_NA_PAGINA = 8, 60
 TEXTO_LONGO = 4_000          # caracteres: umas seis telas de celular; daí em diante a página ganha o "Procurar no texto" (LONGO, em app.js)
 URLS_POR_MAPA = 45_000       # o protocolo aceita 50 mil por arquivo
@@ -69,7 +70,7 @@ REVOGADA_POR = re.compile(r"Revogad[oa] pel[oa] .+?\d{4}(?=\.(?:\s|$))", re.I)  
 DIAS_DESDE = "1900-01-01"
 POR_DIA, POR_MES, PERTO, LONGE = 3, 5, 15, 60   # quantas de cada dia e de cada mês; até quantos dias de distância se procura outra
 NOTA_MINIMA = 2.5
-E_OUTRAS = re.compile(r",?\s+e\s+(?:dá|determina)\s+outras\s+providências\.?$", re.I)
+E_OUTRAS = re.compile(r",?\s+e\s+(?:dá|determina)\s+outras\s+providências[.\s]*$", re.I)
 PESO_DO_TIPO = {"atos-institucionais": 6, "emendas-constitucionais": 5, "leis-complementares": 5, "leis-constitucionais": 4, "leis-ordinarias": 4,
                 "decretos-lei": 3.5, "leis-delegadas": 3, "medidas-provisorias": 2, "decretos": 1, "decretos-nao-numerados": 1}
 # trata de uma pessoa só, ou de luto e tragédia: fica de fora
@@ -388,8 +389,10 @@ class Site:
     def escolher(self, sofre, faz, federais, docs_federais):
         """Fecha a fila: tira as federais antigas pouco citadas e põe as mais novas de cada grupo na frente."""
         self.sofre, self.faz, self.federais, self.docs_federais = sofre, faz, federais, docs_federais
-        fila = [n for n in self.candidatas.values()
-                if n.grupo != 4 or len(sofre.get(n.caminho[len("federal/"):], ())) >= RELACOES_MINIMAS]
+
+        def minimo(n):
+            return RELACOES_DE_DECRETO_REVOGADO if n.marcas & self.c.SEM_VIGOR and n.pasta.startswith("federal/decretos/") else RELACOES_MINIMAS
+        fila = [n for n in self.candidatas.values() if n.grupo != 4 or len(sofre.get(n.caminho[len("federal/"):], ())) >= minimo(n)]
         self.fila = sorted(fila, key=lambda n: (n.grupo, tuple(-ord(x) for x in n.data[:10]), n.caminho))
         self.exatas, self.pelo_ano = {}, {}  # para as citações: (base, pasta do tipo, número, data) e (…, ano)
         for pasta, docs in docs_federais.items():
