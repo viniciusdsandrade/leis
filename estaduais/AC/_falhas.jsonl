@@ -27,3 +27,4 @@
 {"id": 1889, "url": "https://sapl.al.ac.leg.br/media/sapl/public/normajuridica/2005/1889/1889_texto_integral.doc", "motivo": "comentários de revisão do Word, que o textutil põe no texto; conferir o documento", "status": "sem_texto"}
 {"norma": "Lei Ordinária nº 2.135, de 23 de julho de 2009", "fonte": "https://sapl.al.ac.leg.br/norma/3719", "motivo": "o arquivo da fonte é o de outra norma: Lei Ordinária nº 2.136, de 23 de julho de 2009", "status": "sem_texto"}
 {"norma": "Lei Complementar Consolidada nº 1.301, de 17 de dezembro de 1999", "fonte": "https://sapl.al.ac.leg.br/norma/1591", "motivo": "o arquivo da fonte é o de outra norma: Lei Ordinária nº 1.301, de 17 de dezembro de 1999", "status": "sem_texto"}
+{"norma": "Lei Ordinária nº 53, de 05 de novembro de 2009", "fonte": "https://sapl.al.ac.leg.br/norma/3743", "motivo": "o arquivo da fonte é o de outra norma: Lei Ordinária nº 2.151, de 05 de novembro de 2009", "status": "sem_texto"}

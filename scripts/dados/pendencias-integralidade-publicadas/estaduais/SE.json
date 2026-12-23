@@ -463060,7 +463060,7 @@
     },
     {
       "path": "estaduais/SE/decretos/2013/dec-29226-2013-id606.md",
-      "sha256_md": "a5d030eb827c9a9fde91656ac3b312c6cbfa294fc3fc06bc36582cc051904fc1",
+      "sha256_md": "6cfb9153d42ff2e74a16d3866683eabee7579a4a2e3cf732d1aa8ad960e3da4e",
       "estado": "texto_por_ocr_sem_revisao",
       "motivo": "O texto do decreto veio da camada de OCR que a fonte pôs no PDF escaneado, sem revisão: pode ter erro de reconhecimento, inclusive nos números.",
       "evidencia": {

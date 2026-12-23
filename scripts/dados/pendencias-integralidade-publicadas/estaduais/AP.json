@@ -84,18 +84,6 @@
         "regra": "bloco do texto vazio na página",
         "detectado_por": "scripts/estados/ap.py --reler em 2026-12-03"
       }
-    },
-    {
-      "path": "estaduais/AP/leis-ordinarias/2013/lei-1734-2013-p19285.md",
-      "sha256_md": "97d980ce435383bf691dca0d8d77a40161fe65f0b6bfdf10fba4fe6346f0df97",
-      "estado": "texto_de_outro_ato_na_fonte",
-      "motivo": "A página da fonte para este ato traz o texto de outro (\"LEI Nº 1.634, DE 29 DE MARÇO DE 2012\"): falta o texto próprio.",
-      "evidencia": {
-        "fonte": "https://elegis.al.ap.leg.br/portal/proposicao/19285/texto-integral",
-        "epigrafe_da_pagina": "LEI Nº 1.634, DE 29 DE MARÇO DE 2012",
-        "regra": "as palavras próprias da ementa (o nome do homenageado, o objeto) não estão no texto da página",
-        "detectado_por": "scripts/estados/ap.py --reler em 2026-12-03"
-      }
     }
   ]
 }

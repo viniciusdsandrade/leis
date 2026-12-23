@@ -5,7 +5,7 @@ tipo: "Lei Ordinária"
 numero: "14880"
 data: 2025-03-25
 ementa: "Altera a Lei nº 10.963, de 16 de abril de 2008, e a Lei nº 14.668, de 23 de abril de 2024, na forma que indica, e dá outras providências."
-versao_texto: "texto do Portal de Legislação da Bahia"
+versao_texto: "texto do Portal de Legislação da Bahia; a lei recortada do texto da fonte, que traz também outra lei"
 publicacao: "DOE quarta-feira, 26 de Março de 2025"
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-14880-de-25-de-marco-de-2025"
 baixado_em: 2026-10-13
@@ -128,59 +128,3 @@ Secretário da Administração
 | 3 | 5.132,78 | 5.209,76 | 5.287,94 | 5.521,10 | 5.847,56 | 6.253,44 | 6.659,30 | 7.098,94 | 7.538,50 |  |
 | 4 | 5.348,64 | 5.728,40 | 6.108,08 | 6.496,58 | 6.885,08 | 7.368,04 | 7.850,98 | 8.374,12 | 8.897,22 |  |
 | 5 | 6.291,36 | 6.743,26 | 7.195,12 | 7.657,38 | 8.119,72 | 8.694,40 | 9.269,08 | 9.891,66 | 10.514,22 |  |
-
-LEI Nº 14.881 DE 25 DE MARÇO DE 2025
-
-Altera o Quadro Especial de Cargos em Comissão da Casa Civil, na forma que indica, e dá outras providências.
-
-**O GOVERNADOR DO ESTADO DA BAHIA**, faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
-
-**Art. 1º** - Ficam criados, na estrutura do Quadro Especial de Cargos em Comissão da Casa Civil, os seguintes cargos em comissão:
-
-**I -** 06 (seis) cargos de Assistente Especial, símbolo DAS-2A;
-
-**II -** 12 (doze) cargos de Assistente, símbolo DAS-2B;
-
-**III -** 14 (quatorze) cargos de Assistente I, símbolo DAS-2C;
-
-**IV -** 06 (seis) cargos de Coordenador Técnico, símbolo DAS-2D;
-
-**V -** 10 (dez) cargos de Assistente II, símbolo DAS-3;
-
-**VI -** 15 (quinze) cargos de Assistente III, símbolo DAI-4.
-
-**Art. 2º** - O Quadro Especial de Cargos em Comissão da Casa Civil é o constante do Anexo Único desta Lei.
-
-**Art. 3º** - Fica o Poder Executivo autorizado a promover as modificações orçamentárias que se fizerem necessárias ao cumprimento do disposto nesta Lei, respeitados os valores globais constantes do orçamento do exercício de 2025 e do Plano Plurianual.
-
-**Art. 4º** - A implementação do disposto nesta Lei observará o previsto no parágrafo único do art. 162 da Constituição Estadual e as normas pertinentes da Lei Complementar Federal nº 101, de 04 de maio de 2000.
-
-**Art. 5º** - Esta Lei entra em vigor na data de sua publicação.
-
-PALÁCIO DO GOVERNO DO ESTADO DA BAHIA, em 25 de março de 2025.
-
-JERÔNIMO RODRIGUES
-
-Governador
-
-Afonso Bandeira Florence
-
-Secretário da Casa Civil
-
-Edelvino da Silva Góes Filho
-
-Secretário da Administração
-
-| ANEXO ÚNICO QUADRO ESPECIAL DE CARGOS EM COMISSÃO DA CASA CIVIL |  |  |
-| --- | --- | --- |
-| CARGO | SÍMBOLO | QUANTIDADE |
-| Assistente Especial | DAS-2A | 10 |
-| Assistente | DAS-2B | 18 |
-| Assistente I | DAS-2C | 41 |
-| Coordenador Técnico | DAS-2D | 06 |
-| Assistente II | DAS-3 | 22 |
-| Coordenador II | DAS-3 | 01 |
-| Assistente III | DAI-4 | 30 |
-| Assistente IV | DAI-5 | 21 |
-
-&lt;div class="field
