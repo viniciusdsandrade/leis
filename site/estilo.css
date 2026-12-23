@@ -306,6 +306,50 @@ details.tecnico > p { margin: 6px 0 0; font-family: var(--mono); font-size: .812
 .rota-interna #capa { display: none; }
 .sem-dados { margin-top: 16px; }
 .nota-local { margin: 12px 0 0; font-size: .8125rem; color: var(--suave); }
+.convite { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 12px; margin-top: 12px; padding: 16px 20px; border-left: 4px solid var(--capa-fio); border-radius: 10px; background: var(--capa); color: var(--sobre-capa); text-decoration: none; }
+.convite strong { font: 600 1.1875rem/1.3 var(--serifa); color: var(--capa-ouro); }
+.convite span { color: var(--sobre-capa-2); }
+.convite:hover strong { text-decoration: underline; }
+
+/* "que lei nasceu com você?" (nasci.js): o cartão é a capa do livro, feito para caber num print */
+.nasci { max-width: 440px; margin-top: 24px; }
+.nasci label { display: block; margin-bottom: 6px; font-weight: 600; }
+.nasci-campo { display: flex; gap: 8px; }
+.nasci-campo input { flex: 1; min-width: 0; height: 54px; padding: 0 16px; border: 1px solid var(--borda-campo); border-radius: 12px; background: var(--superficie); font-size: 1.25rem; font-variant-numeric: tabular-nums; }
+.nasci-campo input:focus { outline: 2px solid var(--foco); outline-offset: -1px; box-shadow: 0 0 0 4px var(--anel); }
+.nasci-campo input[aria-invalid="true"] { border-color: var(--perigo); }
+.nasci-campo .botao { min-height: 54px; padding: 0 20px; border-radius: 12px; font-size: 1rem; }
+.nasci-erro { margin: 8px 0 0; color: var(--perigo); font-weight: 550; }
+.nasci-erro:empty { display: none; }
+.nasci-nota { max-width: 60ch; margin: 8px 0 0; font-size: .875rem; color: var(--suave); }
+.nasci[aria-busy="true"] .botao { opacity: .6; }
+#nasci-resultado { margin-top: 28px; }
+#nasci-resultado h3 { margin: 32px 0 12px; font: 600 1.1875rem/1.3 var(--serifa); }
+.nasci-cartao { max-width: 560px; padding: clamp(24px, 6vw, 40px); border: 1px solid var(--capa-2); border-top: 6px solid var(--capa-fio); border-radius: 16px; background: var(--capa); color: var(--sobre-capa); box-shadow: var(--sombra-2); --foco: var(--capa-ouro); }
+.nasci-cartao p { margin: 0; }
+.nasci-cartao h2 { margin: 6px 0 0; font-size: clamp(1.75rem, 1.3rem + 2.2vw, 2.5rem); line-height: 1.12; color: var(--capa-ouro); overflow-wrap: anywhere; }
+.nasci-cartao h2:focus { outline: none; }
+.nasci-cartao.sem-apelido h2 { font-size: 1.25rem; }
+.nasci-cartao.sem-apelido .nasci-ementa { margin-top: 10px; font-size: clamp(1.375rem, 1.1rem + 1.2vw, 1.75rem); line-height: 1.3; }
+.nasci-data { font-size: .9375rem; color: var(--sobre-capa-2); }
+.nasci-cartao .nasci-quando { margin-top: 20px; font-weight: 600; }
+.nasci-cartao .nasci-ref { margin-top: 6px; color: var(--sobre-capa-2); }
+.nasci-cartao .nasci-ementa { margin-top: 16px; font: 400 1.1875rem/1.45 var(--serifa); overflow-wrap: anywhere; }
+.nasci-cartao .nasci-endereco { margin-top: 28px; padding-top: 14px; border-top: 1px solid var(--capa-toque); font-size: .875rem; color: var(--sobre-capa-2); overflow-wrap: anywhere; }
+.nasci-acoes { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+.marcos-dica { margin: -4px 0 16px; color: var(--texto-2); }
+.marcos { list-style: none; max-width: 640px; margin: 0; padding: 0; }
+.marcos li { position: relative; display: grid; grid-template-columns: 3.25rem minmax(0, 1fr); gap: 0 28px; padding-bottom: 22px; }
+.marcos li::before { content: ""; position: absolute; left: calc(3.25rem + 13px); top: .75em; bottom: -.75em; width: 2px; background: var(--borda-forte); }
+.marcos li::after { content: ""; position: absolute; left: calc(3.25rem + 9px); top: .5em; width: 10px; height: 10px; border: 2px solid var(--realce); border-radius: 50%; background: var(--fundo); }
+.marcos li:last-child::before { display: none; }
+.marcos a { font: 600 1.0625rem/1.4 var(--serifa); }
+.marcos p { margin: 2px 0 0; color: var(--texto-2); font-size: .9375rem; }
+.marco-ano { font-weight: 600; font-variant-numeric: tabular-nums; color: var(--suave); }
+.marcos .marco-idade { color: var(--realce); font-weight: 600; }
+.marcos .voce { font: 600 1.0625rem/1.4 var(--serifa); }
+.marcos .voce::after { background: var(--realce); }
+.marcos .voce .marco-ano { font-family: var(--sans); font-size: 1rem; color: var(--realce); }
 
 .codigos { grid-template-columns: repeat(auto-fill, minmax(248px, 1fr)); gap: 10px; }
 .js .codigos:not(.todos) > li:nth-child(n+13) { display: none; }
@@ -797,7 +841,7 @@ dialog.folha.sem-modal { position: fixed; inset: auto 0 0 0; z-index: 60; margin
   @page { margin: 18mm 16mm; }
   html { scroll-padding-top: 0; }
   body { display: block; font-size: 11pt; }
-  .topo, .rodape, .pular, .recados, .trilha, .busca, .acoes, .doc-leitura, .lateral, .flutuante, .vizinhas, .detalhes, .norma-atual, .procurar, .fichas.corridas, .direito .botao, dialog, .esqueleto { display: none !important; }
+  .topo, .rodape, .pular, .recados, .trilha, .busca, .acoes, .doc-leitura, .lateral, .flutuante, .vizinhas, .detalhes, .norma-atual, .procurar, .fichas.corridas, .direito .botao, .nasci, .nasci-acoes, .nasci-nota, dialog, .esqueleto { display: none !important; }
   main { padding: 0; }
   .env { max-width: none; padding: 0; }
   .doc { max-width: none; }

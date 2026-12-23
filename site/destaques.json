@@ -55,5 +55,30 @@
     {"slug": "proibido-para-mulheres", "caminho": "federal/decretos-lei/1941/del-3199-1941-04-14", "art": "54", "tema": "historia", "titulo": "1941: esporte proibido para mulheres", "texto": "O decreto-lei vetava às mulheres os esportes “incompativeis com as condições de sua natureza”. Não vale mais."},
     {"slug": "lei-aurea", "caminho": "federal/leis-ordinarias/1888/lei-3353-1888-05-13", "art": "1", "tema": "historia", "titulo": "A lei que acabou com a escravidão tem dois artigos", "texto": "É a Lei Áurea, de 13 de maio de 1888. Cabe inteira na tela do celular."},
     {"slug": "escolas-de-1827", "caminho": "federal/leis-ordinarias/1827/lei-sn-1827-10-15-s27", "art": "1", "tema": "historia", "titulo": "A lei de 1827 que mandou abrir escolas pelo Império", "texto": "É de 15 de outubro, o mesmo dia em que hoje se comemora o Dia do Professor."}
+  ],
+  "marcos": [
+    {"caminho": "federal/decretos/1932/dec-21076-1932-02-24", "nome": "Voto das mulheres", "texto": "O Código Eleitoral de 1932 dá o voto a homens e mulheres, “sem distinção de sexo”."},
+    {"caminho": "federal/decretos-lei/1940/del-2848-1940-12-07", "nome": "Código Penal", "texto": "O que é crime e qual é a pena."},
+    {"caminho": "federal/decretos-lei/1943/del-5452-1943-05-01", "nome": "CLT", "texto": "As leis do trabalho reunidas num texto só."},
+    {"caminho": "federal/leis-ordinarias/1962/lei-4090-1962-07-13", "nome": "13º salário", "texto": "Todo empregado passa a receber uma gratificação em dezembro."},
+    {"caminho": "federal/leis-ordinarias/1962/lei-4121-1962-08-27", "nome": "Estatuto da Mulher Casada", "texto": "A mulher casada sai da lista de incapazes do Código Civil."},
+    {"caminho": "federal/leis-ordinarias/1966/lei-5107-1966-09-13", "nome": "FGTS", "texto": "Nasce o Fundo de Garantia do Tempo de Serviço."},
+    {"caminho": "federal/leis-ordinarias/1977/lei-6515-1977-12-26", "nome": "Divórcio", "texto": "O casamento passa a poder terminar pelo divórcio."},
+    {"caminho": "constituicao", "data": "1988-10-05", "nome": "Constituição Federal", "texto": "A Constituição que veio depois da ditadura, com os direitos de cada um no artigo 5º."},
+    {"caminho": "federal/leis-ordinarias/1989/lei-7716-1989-01-05", "nome": "Lei do Racismo", "texto": "Define os crimes de preconceito de raça ou de cor."},
+    {"caminho": "federal/leis-ordinarias/1990/lei-8069-1990-07-13", "nome": "Estatuto da Criança e do Adolescente", "texto": "O ECA, com os direitos de quem ainda não fez 18 anos."},
+    {"caminho": "federal/leis-ordinarias/1990/lei-8078-1990-09-11", "nome": "Código de Defesa do Consumidor", "texto": "Troca, garantia, cobrança e propaganda enganosa passam a ter regra."},
+    {"caminho": "federal/leis-ordinarias/1990/lei-8080-1990-09-19", "nome": "Lei do SUS", "texto": "Organiza o Sistema Único de Saúde."},
+    {"caminho": "federal/medidas-provisorias/1994/mpv-542-1994-06-30", "nome": "Plano Real", "texto": "O real vira a moeda do país no dia seguinte, 1º de julho."},
+    {"caminho": "federal/leis-ordinarias/1997/lei-9503-1997-09-23", "nome": "Código de Trânsito Brasileiro", "texto": "Entre outras regras, cinto de segurança em todas as vias do país."},
+    {"caminho": "federal/leis-ordinarias/1999/lei-9787-1999-02-10", "nome": "Lei dos Genéricos", "texto": "A lei passa a prever o medicamento genérico."},
+    {"caminho": "federal/leis-ordinarias/2002/lei-10406-2002-01-10", "nome": "Código Civil", "texto": "Família, contratos, herança e vizinhança num código novo."},
+    {"caminho": "federal/leis-ordinarias/2003/lei-10741-2003-10-01", "nome": "Estatuto da Pessoa Idosa", "texto": "Direitos de quem tem 60 anos ou mais."},
+    {"caminho": "federal/leis-ordinarias/2006/lei-11340-2006-08-07", "nome": "Lei Maria da Penha", "texto": "Contra a violência doméstica e familiar."},
+    {"caminho": "federal/leis-ordinarias/2008/lei-11705-2008-06-19", "nome": "Lei Seca", "texto": "Álcool zero para quem dirige."},
+    {"caminho": "federal/leis-ordinarias/2014/lei-12965-2014-04-23", "nome": "Marco Civil da Internet", "texto": "Direitos e deveres de quem usa a internet no Brasil."},
+    {"caminho": "federal/leis-ordinarias/2015/lei-13146-2015-07-06", "nome": "Estatuto da Pessoa com Deficiência", "texto": "A Lei Brasileira de Inclusão."},
+    {"caminho": "federal/leis-ordinarias/2018/lei-13709-2018-08-14", "nome": "Lei Geral de Proteção de Dados", "texto": "A LGPD, com regras para quem usa os seus dados pessoais."},
+    {"caminho": "federal/emendas-constitucionais/2026/emc-141-2026-10-16", "nome": "Fim da escala 6x1", "texto": "Dois dias de descanso por semana e, por etapas, jornada de 40 horas."}
   ]
 }

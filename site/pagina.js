@@ -224,17 +224,26 @@
     if (bloco) { bloco.open = true; bloco.scrollIntoView(); }
   }
 
+  // compartilha pelo sistema ou, onde não há isso, copia o link; nasci.js também usa. oQue = {titulo, texto, url}
+  function botaoDePassar(oQue) {
+    var b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'botao';
+    rotular(b, navigator.share ? 'compartilhar' : 'link', navigator.share ? 'Compartilhar' : 'Copiar link');
+    if (!navigator.share) b.setAttribute('aria-live', 'polite');
+    b.addEventListener('click', function () {
+      if (navigator.share) navigator.share({ title: oQue.titulo, text: oQue.texto, url: oQue.url }).catch(function () { /* a pessoa desistiu */ });
+      else copiarPeloBotao(b, oQue.url, 'Link copiado');
+    });
+    return b;
+  }
+  window.botaoDePassar = botaoDePassar;
+
   // Em /direitos, cada pergunta se passa adiante pelo endereço curto dela, que tem prévia própria (Site.encaminhar, em paginas_site.py).
   function ligarPergunta(pergunta) {
-    var b = document.createElement('button'), texto = pergunta.querySelector('h3').textContent, url = raiz() + pergunta.id;
-    b.type = 'button';
-    b.className = 'botao fantasma';
-    rotular(b, navigator.share ? 'compartilhar' : 'link', navigator.share ? 'Compartilhar' : 'Copiar link');
-    if (navigator.share) b.setAttribute('aria-label', 'Compartilhar: ' + texto); else b.setAttribute('aria-live', 'polite');
-    b.addEventListener('click', function () {
-      if (navigator.share) navigator.share({ title: texto, text: texto, url: url }).catch(function () { /* a pessoa desistiu */ });
-      else copiarPeloBotao(b, url, 'Link copiado');
-    });
+    var texto = pergunta.querySelector('h3').textContent, b = botaoDePassar({ titulo: texto, texto: texto, url: raiz() + pergunta.id });
+    b.classList.add('fantasma');
+    if (navigator.share) b.setAttribute('aria-label', 'Compartilhar: ' + texto);
     pergunta.querySelector('.direito-fonte').append(b);
   }
 
