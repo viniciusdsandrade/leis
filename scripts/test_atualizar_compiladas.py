@@ -96,6 +96,23 @@ class OndeEsta(unittest.TestCase):
             self.assertTrue(erro.exception.args[1].endswith("/l0094.htm"))
 
 
+    def test_a_pagina_que_o_servidor_so_tem_em_html(self):
+        class Rede(self.Rede):
+            def get(self, url, timeout=60):
+                if url.endswith("d38817.htm") and "1950-1969" in url:
+                    self.pedidos.append(url[len(ac.BASE):])
+                    raise RuntimeError(f"falhou após 4 tentativas: {url}: HTTP Error 300: Multiple Choices")
+                return super().get(url, timeout)
+        norma = "decretos/1956/dec-38817-1956-03-05"
+        with tempfile.TemporaryDirectory() as pasta:
+            rede = Rede({"decreto/1950-1969/d38817.html": "<p>DECRETO Nº 38.817</p>"})
+            achadas = list(ac.paginas(rede, norma, pasta))
+            self.assertEqual([u[len(ac.BASE):] for u, _ in achadas], ["decreto/1950-1969/d38817.html"])
+            rede.pedidos = []
+            self.assertEqual(list(ac.paginas(rede, norma, pasta)), achadas)
+            self.assertEqual(rede.pedidos, [])
+
+
 class Pendentes(unittest.TestCase):
     def test_execucao_parcial_nao_apaga_as_outras(self):
         with tempfile.TemporaryDirectory() as pasta:
@@ -256,6 +273,19 @@ class APagina(unittest.TestCase):
         self.assertEqual(novo.count("Regulamento da licitação"), 3)
         with self.assertRaisesRegex(ValueError, "não traz o anexo II, nem mostra mudança"):
             self.conferir(*ARTIGOS, *um, atual=antigo, novas={LEI_NOVA: False})
+
+    def test_o_aviso_da_redacao_substituida_que_fica_sem_risco(self):
+        self.assertEqual(ac.sem_o_risco("**Art. 2º** O grupo é vinculado ao Ministério."), ac.SEM_O_RISCO)
+        self.assertIn("com a redação substituída antes da nova", ac.sem_o_risco("Art. 2º A.\n\nArt. 2º B. (Redação dada pelo Decreto nº 830, de 1962)"))
+        self.assertEqual(ac.sem_o_risco("~~Art. 2º A.~~\n\nArt. 2º B. (Redação dada pelo Decreto nº 830, de 1962)"), ac.SEM_O_RISCO)
+
+    def test_o_marcador_do_anexo_que_falta_continua(self):
+        antigo = ORIGINAL + "\n&lt;&lt;Anexo>>\n"
+        mudou = (ARTIGOS[0], f"<strike>{ARTIGOS[1]}</strike>", self.NOVO, ARTIGOS[2])
+        novo = ac.texto_novo(antigo, *self.conferir(*mudou, atual=antigo), "https://x", "2026-12-23")
+        self.assertTrue(novo.endswith("\n\n&lt;&lt;Anexo>>\n"), novo[-80:])
+        com_anexo = ac.texto_novo(antigo, *self.conferir(*mudou, "ANEXO", "Quadro dos cargos.", atual=antigo), "https://x", "2026-12-23")
+        self.assertNotIn("&lt;&lt;Anexo>>", com_anexo)
 
     def test_o_artigo_com_o_numero_errado_na_pagina(self):
         trocado = ARTIGOS[2].replace("Art. 3º Não", "Art. 8ºNão")

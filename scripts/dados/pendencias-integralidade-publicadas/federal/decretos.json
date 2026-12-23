@@ -938,7 +938,7 @@
     },
     {
       "path": "federal/decretos/2000/dec-3457-2000-05-12.md",
-      "sha256_md": "31fa2593252954efc1bde298252fb344a0c2d89f4a368934a3e4b83dbd3ce66c",
+      "sha256_md": "2209dfda30117c202d976d9415006dc27b61391f59829218a731a03e4551ecc4",
       "estado": "objeto_proprio_ausente_na_transcricao",
       "motivo": "Aprovação própria aponta suplemento; fonte e MD terminam no fecho/assinaturas/notas/rótulo sem texto, tabela ou conteúdo visual do objeto. Rótulo/link não é suplemento transcrito.",
       "evidencia": {
@@ -978,7 +978,7 @@
     },
     {
       "path": "federal/decretos/2000/dec-3450-2000-05-09.md",
-      "sha256_md": "f2c2747026f78df6a4ee4f572ca282205f2e0b97828334a51a60ae400458ebdf",
+      "sha256_md": "5155ef40e2aba029713331b79625e0395d54af0692811f0ce937dcbe86632d0a",
       "estado": "objeto_proprio_ausente_na_transcricao",
       "motivo": "Aprovação própria aponta suplemento; fonte e MD terminam no fecho/assinaturas/notas/rótulo sem texto, tabela ou conteúdo visual do objeto. Rótulo/link não é suplemento transcrito.",
       "evidencia": {
@@ -1079,7 +1079,7 @@
     },
     {
       "path": "federal/decretos/2000/dec-3382-2000-03-14.md",
-      "sha256_md": "4ca28c8477b4d71c20f4f6d2e2ed68c895873f1aa34e7ae2106f4a518490c6eb",
+      "sha256_md": "21bf4357fd1cc9e2a3a8ba440ee767946770da3ba3f3ad93e2b63d221f555c17",
       "estado": "objeto_proprio_ausente_na_transcricao",
       "motivo": "Aprovação própria aponta suplemento; fonte e MD terminam no fecho/assinaturas/notas/rótulo sem texto, tabela ou conteúdo visual do objeto. Rótulo/link não é suplemento transcrito.",
       "evidencia": {
@@ -1100,7 +1100,7 @@
     },
     {
       "path": "federal/decretos/2000/dec-3354-2000-01-28.md",
-      "sha256_md": "f362230b89109dc66fd8203ecdf64fa1ec3a463e038d1f0c57b92d535feb941f",
+      "sha256_md": "98d0642f7d8f9f24de328743a3482ae752f536b9e497cf595e32268a15fe7dc6",
       "estado": "objeto_proprio_ausente_na_transcricao",
       "motivo": "Aprovação própria aponta suplemento; fonte e MD terminam no fecho/assinaturas/notas/rótulo sem texto, tabela ou conteúdo visual do objeto. Rótulo/link não é suplemento transcrito.",
       "evidencia": {
@@ -1204,7 +1204,7 @@
     },
     {
       "path": "federal/decretos/1999/dec-3129-1999-08-09.md",
-      "sha256_md": "ceb29b5cefd6abb7217d5da3293919145550879b28cd3ea55cfff9dba4f0c24a",
+      "sha256_md": "8af919cbe5d49687a292e4dbc584b4b39a663650bbf1c85e5224ed0d19aa0ed8",
       "estado": "objeto_proprio_ausente_na_transcricao",
       "motivo": "Aprovação própria aponta suplemento; fonte e MD terminam no fecho/assinaturas/notas/rótulo sem texto, tabela ou conteúdo visual do objeto. Rótulo/link não é suplemento transcrito.",
       "evidencia": {
@@ -1267,7 +1267,7 @@
     },
     {
       "path": "federal/decretos/1999/dec-3034-1999-04-27.md",
-      "sha256_md": "a07f37cb58a502353a80c75bac31145eef4bb0628880c33a5175d9d12680e728",
+      "sha256_md": "9fa6d53dd8a20a09da756bf79b12261ec203494d649d17916ede9e16a114859f",
       "estado": "objeto_proprio_ausente_na_transcricao",
       "motivo": "Aprovação própria aponta suplemento; fonte e MD terminam no fecho/assinaturas/notas/rótulo sem texto, tabela ou conteúdo visual do objeto. Rótulo/link não é suplemento transcrito.",
       "evidencia": {
@@ -1309,7 +1309,7 @@
     },
     {
       "path": "federal/decretos/1999/dec-2971-1999-02-26.md",
-      "sha256_md": "604bbe31ae38abf784603e494c49bc175708adc30212a56b02cdfd9a8a3ff23d",
+      "sha256_md": "f65b8a6b78043736937ae44b295f07e24b044484f5b959ff7b13d217f11010da",
       "estado": "objeto_proprio_ausente_na_transcricao",
       "motivo": "Aprovação própria aponta suplemento; fonte e MD terminam no fecho/assinaturas/notas/rótulo sem texto, tabela ou conteúdo visual do objeto. Rótulo/link não é suplemento transcrito.",
       "evidencia": {
@@ -1350,7 +1350,7 @@
     },
     {
       "path": "federal/decretos/1998/dec-2912-1998-12-29.md",
-      "sha256_md": "670eae5d6b67c9c33ecd09845d8684fe7eb8b346bd0f657dd6b1414c5564dc7e",
+      "sha256_md": "461e2c374bd28b62b2b86c41f8fe07ccb78279329108f0d5ed52916b4bed9087",
       "estado": "objeto_proprio_ausente_na_transcricao",
       "motivo": "Aprovação própria aponta suplemento; fonte e MD terminam no fecho/assinaturas/notas/rótulo sem texto, tabela ou conteúdo visual do objeto. Rótulo/link não é suplemento transcrito.",
       "evidencia": {
@@ -15192,7 +15192,7 @@
     },
     {
       "path": "federal/decretos/1969/dec-65675-1969-10-29.md",
-      "sha256_md": "e085f24d0dc7ba5ef28b67e7901e221cbb9ce675c40d0cb369e7bb430a2c5ca1",
+      "sha256_md": "424af52387b10d961a74cb787960a99db415054a11a484c27d77464f3acd7e21",
       "estado": "suplemento_ausente_na_transcricao",
       "motivo": "Suplemento próprio referido pelo decreto ausente da transcrição: somente fecho, assinaturas, nota ou rótulo/link vazio, sem corpo do objeto.",
       "evidencia": {
@@ -191847,7 +191847,7 @@
     },
     {
       "path": "federal/decretos/1937/dec-1520-1937-03-19.md",
-      "sha256_md": "a0b4ada582acc3046ed422c4be7fc8738dbf1beedaa6392ec1b40c61510dcb65",
+      "sha256_md": "2363d56cf8daee83c5e2d1aef2da9d1ba4837b27500e45bde9f6fe37ebbcc400",
       "estado": "ausencia_na_transcricao",
       "motivo": "Suplemento próprio referido pelo decreto ausente da transcrição: somente fecho, assinaturas, nota ou rótulo/link vazio, sem corpo do objeto.",
       "evidencia": {
@@ -217863,7 +217863,7 @@
     },
     {
       "path": "federal/decretos/1955/dec-37744-1955-08-12.md",
-      "sha256_md": "8ee804c01d376e924c3f4fe2a29906676fb8a843ec114e735c9c96b931ced611",
+      "sha256_md": "4e989e01d60e18723b15b350540ca5e8ffde8cca972b5329f522361822f2e6b5",
       "estado": "ausencia_na_transcricao",
       "motivo": "Suplemento próprio referido pelo decreto ausente da transcrição: somente fecho, assinaturas, nota ou rótulo/link vazio, sem corpo do objeto.",
       "evidencia": {
@@ -221143,7 +221143,7 @@
     },
     {
       "path": "federal/decretos/1957/dec-41851-1957-07-12.md",
-      "sha256_md": "48f762d5f1bff62d7a47f7dc87b9019061f9592b791acc9c0964e39b45e6a6e3",
+      "sha256_md": "0f8b680549002b8db761fc9a3ed9314e5b3f87feda0da9998c22a5cb27e0835b",
       "estado": "ausencia_na_transcricao",
       "motivo": "Suplemento próprio referido pelo decreto ausente da transcrição: somente fecho, assinaturas, nota ou rótulo/link vazio, sem corpo do objeto.",
       "evidencia": {
@@ -223815,7 +223815,7 @@
     },
     {
       "path": "federal/decretos/1959/dec-46900-1959-09-24.md",
-      "sha256_md": "06440570001c621212bff5dc16e79a70acc003b7618ecabb9a0936a2544f010e",
+      "sha256_md": "b7e3396886f8b74f67ad1b032ab472ac71b4c136da80caa3619a57b416bdedb8",
       "estado": "ausencia_na_transcricao",
       "motivo": "Suplemento próprio referido pelo decreto ausente da transcrição: somente fecho, assinaturas, nota ou rótulo/link vazio, sem corpo do objeto.",
       "evidencia": {
@@ -233941,7 +233941,7 @@
     },
     {
       "path": "federal/decretos/1969/dec-65223-1969-09-25.md",
-      "sha256_md": "4fbac26a987f18913a5408053ebcae98f10d99cb34ae564805267b4e962ce8e1",
+      "sha256_md": "b16b28bdc2e2fdfee01452b341c24339829091696e3b06934bc9eb2355aa5790",
       "estado": "ausencia_na_transcricao",
       "motivo": "Suplemento próprio referido pelo decreto ausente da transcrição: somente fecho, assinaturas, nota ou rótulo/link vazio, sem corpo do objeto.",
       "evidencia": {
@@ -243859,7 +243859,7 @@
     },
     {
       "path": "federal/decretos/1960/dec-48983-1960-10-01.md",
-      "sha256_md": "8c810ba395db86dff15df6b32ce3615056413376d60d37097977c6cdb5980316",
+      "sha256_md": "f7eb10cbc559202d362f3825e26fdb053e6cfd663182e29d8cb96c182dc3a608",
       "estado": "anexo_ausente_na_fonte_textual",
       "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
       "evidencia": {
@@ -268824,7 +268824,7 @@
     },
     {
       "path": "federal/decretos/2003/dec-4643-2003-03-24.md",
-      "sha256_md": "f86bdb6e4c39a0b99bd19d2bb79ef3f8791d69a12323287e5e49ca445613fb46",
+      "sha256_md": "56454b55ccfd13501670fbb596069a661002613367067c132bc113c9953e8841",
       "estado": "anexo_ausente_na_fonte_textual",
       "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
       "evidencia": {
@@ -271919,7 +271919,7 @@
     },
     {
       "path": "federal/decretos/2006/dec-5886-2006-09-06.md",
-      "sha256_md": "ec89e0332b25aeaa309cbc25eca679a304a66ef5c2fa63d5f245daa31110a4c5",
+      "sha256_md": "a8484dfd3117721aab1fc1027b0b401454794d9e614099f60cd35388c49d54bc",
       "estado": "anexo_ausente_na_fonte_textual",
       "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
       "evidencia": {
