@@ -2,7 +2,7 @@ name: Site de consulta
 
 # Gera o catálogo do acervo (scripts/catalogo_site.py) e as páginas das normas (scripts/paginas_site.py) e publica site/ no GitHub Pages.
 # Roda a cada atualização da main e uma vez por dia; em pull request que mexe no site, só testa
-# e gera um catálogo pequeno, sem publicar.
+# e gera um catálogo pequeno, sem publicar. Antes de publicar, scripts/conferir_site.py barra o site com defeito.
 
 on:
   push:
@@ -10,13 +10,20 @@ on:
   schedule:
     - cron: "17 9 * * *"  # 06:17 em Brasília
   workflow_dispatch:
+    inputs:
+      aceitar_queda:
+        description: Publicar mesmo com bem menos normas ou páginas do que as que estão no ar
+        type: boolean
+        default: false
   pull_request:
     paths:
       - site/**
       - scripts/catalogo_site.py
+      - scripts/conferir_site.py
       - scripts/marcacao_site.py
       - scripts/paginas_site.py
       - scripts/test_catalogo_site.py
+      - scripts/test_conferir_site.py
       - scripts/test_paginas_site.py
       - .github/workflows/site.yml
 
@@ -35,20 +42,22 @@ jobs:
     steps:
       # O tree de HEAD não cabe no disco do runner: clone sem blobs e checkout só do gerador e do
       # site. O gerador lê o acervo direto do git e baixa só os blobs que faltam no cache.
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
         with:
           fetch-depth: 1
           filter: blob:none
           sparse-checkout-cone-mode: false
           sparse-checkout: |
             /scripts/catalogo_site.py
+            /scripts/conferir_site.py
             /scripts/marcacao_site.py
             /scripts/paginas_site.py
             /scripts/test_catalogo_site.py
+            /scripts/test_conferir_site.py
             /scripts/test_paginas_site.py
             /site/
 
-      - uses: actions/setup-python@v7
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0  # v7.1.0
         with:
           python-version: "3.12"
 
@@ -56,11 +65,12 @@ jobs:
         run: |
           python3 scripts/test_catalogo_site.py
           python3 scripts/test_paginas_site.py
+          python3 scripts/test_conferir_site.py
 
       # o cache guarda o que foi extraído de cada blob: com ele, só são lidos os .md novos ou alterados e os das normas com página
       - name: Restaurar o cache do catálogo
         if: github.event_name != 'pull_request'
-        uses: actions/cache/restore@v6
+        uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9  # v6.1.0
         with:
           path: ${{ runner.temp }}/catalogo.jsonl.gz
           key: catalogo-site-v1-${{ github.sha }}
@@ -76,14 +86,30 @@ jobs:
 
       - name: Guardar o cache do catálogo
         if: github.event_name != 'pull_request'
-        uses: actions/cache/save@v6
+        uses: actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9  # v6.1.0
         with:
           path: ${{ runner.temp }}/catalogo.jsonl.gz
           key: catalogo-site-v1-${{ github.sha }}
 
+      # se algo reprovar, nada é empacotado: o site que está no ar continua lá
+      - name: Conferir o site
+        env:
+          EVENTO: ${{ github.event_name }}
+          ACEITAR: ${{ inputs.aceitar_queda && '--aceitar-queda' || '' }}
+        run: |
+          if [ "$EVENTO" = pull_request ]; then
+            python3 -I scripts/conferir_site.py "$RUNNER_TEMP/site" --pedaco
+            exit
+          fi
+          # quantas normas e páginas estão no ar; sem resposta, a conferência avisa e segue sem comparar
+          site=$(sed -n 's/.*property="og:url" content="\([^"]*\)".*/\1/p' site/index.html)
+          versao=$(curl -fsS --retry 3 --max-time 30 "${site}dados/atual.json" | sed -n 's/.*"versao":"\([0-9a-f]*\)".*/\1/p') || true
+          curl -fsS --retry 3 --max-time 30 -o "$RUNNER_TEMP/no-ar.json" "${site}dados/$versao/estado.json" || rm -f "$RUNNER_TEMP/no-ar.json"
+          python3 -I scripts/conferir_site.py "$RUNNER_TEMP/site" --no-ar "$RUNNER_TEMP/no-ar.json" $ACEITAR
+
       - name: Empacotar o site
         if: github.event_name != 'pull_request'
-        uses: actions/upload-pages-artifact@v5
+        uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf  # v5.0.1
         with:
           path: ${{ runner.temp }}/site
 
@@ -105,4 +131,4 @@ jobs:
       cancel-in-progress: false
     steps:
       - id: publicacao
-        uses: actions/deploy-pages@v5
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346  # v5.0.1

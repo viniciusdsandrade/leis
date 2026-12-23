@@ -1,0 +1,63 @@
+name: Análise de segurança
+
+# CodeQL no JavaScript do site, no Python dos coletores e do gerador e nos próprios workflows. A configuração pronta do GitHub não
+# serve: ela baixa o repositório inteiro (~21 GB em 1,5 milhão de arquivos), que não cabe no disco do runner.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - site/**
+      - scripts/**/*.py
+      - .github/**
+  pull_request:
+    paths:
+      - site/**
+      - scripts/**/*.py
+      - .github/**
+  schedule:
+    - cron: "41 8 * * 1"  # segunda-feira, 05:41 em Brasília
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: codeql-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  codeql:
+    name: CodeQL (${{ matrix.linguagem }})
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: read
+      security-events: write  # é onde os achados são gravados
+    strategy:
+      fail-fast: false
+      matrix:
+        linguagem: [javascript-typescript, python, actions]
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /site/
+            /scripts/**/*.py
+            /.github/
+
+      - uses: github/codeql-action/init@536ab0cf61cdc964bbc218ac93b5274e7c297b2c  # v4.39.7
+        with:
+          languages: ${{ matrix.linguagem }}
+          build-mode: none
+          config: |
+            paths-ignore:
+              - site/vendor
+
+      - uses: github/codeql-action/analyze@536ab0cf61cdc964bbc218ac93b5274e7c297b2c  # v4.39.7
+        with:
+          category: /language:${{ matrix.linguagem }}

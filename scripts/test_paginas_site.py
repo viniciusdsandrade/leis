@@ -375,22 +375,27 @@ class Pagina(HTMLParser):
             self.links += [a[k] for k in ("href", "src", "action") if k in a]
 
 
+def gerar_site(tmp):
+    """O site do ACERVO de teste: (repositório, saída, arquivos do site, avisos)."""
+    repo, saida, estatico = (os.path.join(tmp, x) for x in ("repo", "saida", "site"))
+    criar_repo(repo, ACERVO)
+    shutil.copytree(SITE, estatico)
+    for nome, dados in (("destaques.json", DESTAQUES), ("direitos.json", DIREITOS)):
+        with open(os.path.join(estatico, nome), "w", encoding="utf-8") as f:
+            json.dump(dados, f)
+    avisos = []
+    with patch.object(paginas_site, "avisar", avisos.append):
+        gerar(repo, saida, "--estatico", estatico)
+    return repo, saida, estatico, avisos
+
+
 @com_o_site
 class SitePronto(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.tmp = tempfile.mkdtemp()
         cls.addClassCleanup(shutil.rmtree, cls.tmp)
-        cls.repo, cls.saida, cls.estatico = (os.path.join(cls.tmp, x) for x in ("repo", "saida", "site"))
-        criar_repo(cls.repo, ACERVO)
-        shutil.copytree(SITE, cls.estatico)
-        with open(os.path.join(cls.estatico, "destaques.json"), "w", encoding="utf-8") as f:
-            json.dump(DESTAQUES, f)
-        with open(os.path.join(cls.estatico, "direitos.json"), "w", encoding="utf-8") as f:
-            json.dump(DIREITOS, f)
-        cls.avisos = []
-        with patch.object(paginas_site, "avisar", cls.avisos.append):
-            gerar(cls.repo, cls.saida, "--estatico", cls.estatico)
+        cls.repo, cls.saida, cls.estatico, cls.avisos = gerar_site(cls.tmp)
         cls.url = catalogo_site.endereco_do_site(os.path.join(cls.estatico, "index.html"))
         cls.paginas = {}
         for raiz, _dirs, arquivos in os.walk(cls.saida):
