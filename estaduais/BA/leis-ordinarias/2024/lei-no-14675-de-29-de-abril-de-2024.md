@@ -49,5 +49,3 @@ Aplica sanções administrativas aos estabelecimentos comerciais cujos funcioná
 Deputado ADOLFO MENEZES
 
 Presidente
-
-&lt;div class="field

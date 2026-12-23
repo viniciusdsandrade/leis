@@ -45,5 +45,3 @@ ANEXO ÚNICO
 | CÓDIGO SNV | ROD. | INÍCIO | FIM | EXT. KM | ROD. EST. |
 | --- | --- | --- | --- | --- | --- |
 | 242BBA0065 | BR-242 | ENTR BA-120(A)/497 (CASTRO ALVES) | ENTR BR-116(A) | 22,3 | BA-120 |
-
-&lt;div class="field

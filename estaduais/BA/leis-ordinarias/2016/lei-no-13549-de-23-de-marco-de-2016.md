@@ -49,5 +49,3 @@ Secretário da Fazenda
 Cláudio Ramos Peixoto
 
 Secretário do Planejamento em exercício
-
-&lt;div class="field

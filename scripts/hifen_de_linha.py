@@ -7,6 +7,7 @@ import re
 from palavras_compostas import COMPOSTAS
 
 LETRA = r"[^\W\d_ºª¹²³]"
+SE_LHE = {"lhe", "lhes"}  # "aplicando-se-" + "lhes"
 ENCLISE = {"se", "lhe", "lhes", "lo", "la", "los", "las", "me", "nos", "vos"}
 LIGACAO = {"a", "o", "e", "as", "os", "de", "da", "do", "das", "dos", "em", "na", "no", "nas", "nos", "que", "ou", "para", "com", "por", "à", "ao", "às", "aos", "se"}
 PREFIXOS = {"infra", "contra", "extra", "supra", "intra", "ultra", "sub", "super", "inter", "hiper", "auto", "anti", "semi", "co", "sócio", "macro", "micro", "mini",
@@ -30,7 +31,8 @@ def unir(linha, proxima):
     m, p = _ABERTA.search(linha), re.match(rf"{LETRA}+", proxima)
     if not m or not p or ITEM.match(m[1]):
         return f"{linha} {proxima}"
-    if f"{m[1]}-{p[0]}".lower() in COMPOSTAS or p[0].islower() and _enclise(m[1], p[0]):
+    if f"{m[1]}-{p[0]}".lower() in COMPOSTAS or p[0].islower() and (_enclise(m[1], p[0]) or m[1].lower() == "se" and p[0] in SE_LHE
+                                                                              or m[1].lower() == "pré" and len(p[0]) > 4):
         return linha + proxima
     if p[0][0].isupper() and not (m[1].isupper() and p[0].isupper()):
         return f"{linha} {proxima}"

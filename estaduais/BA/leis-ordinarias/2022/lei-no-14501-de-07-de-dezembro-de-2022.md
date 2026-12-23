@@ -25,5 +25,3 @@ Declara de utilidade pública a ASSOCIAÇÃO DE PAIS E AMIGOS DOS EXCEPCIONAIS �
 Deputado ADOLFO MENEZES
 
 Presidente
-
-&lt;div class="field

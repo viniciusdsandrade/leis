@@ -43,5 +43,3 @@ Secretário da Fazenda
 Marcus Benício Foltz Cavalcanti
 
 Secretário de Infraestrutura
-
-&lt;div class="field

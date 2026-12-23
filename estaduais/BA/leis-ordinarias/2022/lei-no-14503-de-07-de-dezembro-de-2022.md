@@ -25,5 +25,3 @@ Declara de utilidade pública a ASSOCIAÇÃO MÃOS PROTETORAS DE JAGUARARI, com 
 Deputado ADOLFO MENEZES
 
 Presidente
-
-&lt;div class="field

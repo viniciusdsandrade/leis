@@ -73,5 +73,3 @@ Secretário da Administração
 André Nascimento Curvello
 
 Secretário de Comunicação Social
-
-&lt;div class="field

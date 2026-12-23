@@ -238,5 +238,3 @@ Secretário de Desenvolvimento Urbano
 Rafael Lucchesi
 
 Secretário de Ciência, Tecnologia e Inovação
-
-&lt;div class="field

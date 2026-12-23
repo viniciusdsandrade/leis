@@ -434,5 +434,3 @@ Assistente de Serviço de Saúde
 | **III** | 44 | 12 |
 | **IV** | 36 | 10 |
 | **V** | - | 7 |
-
-&lt;div class="field

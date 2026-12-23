@@ -640,5 +640,3 @@ DIREÇÃO E ASSESSORAMENTO SUPERIOR - SÍMBOLOS DAS-2C, DAS-2B DAS-2A E DAS-1
 |  |  | 18 anos | Superior com Extensão\* ( com no mínimo 240 horas de duração ) | 6 |
 |  | 5 | 18 anos | Superior com Extensão\* ( com no mínimo 240 horas de duração ) | 6 |
 | \* Em área de interesse da Sefaz, conforme dispuser Programa Permanente de Capacitação e Desenvolvimento. |  |  |  |  |
-
-&lt;div class="field

@@ -562,5 +562,3 @@ Assegurar o cumprimento dos serviços de justiça prestados pelos Magistrados e 
 | Aparelhar unidades da Defensoria |  |  |
 | Realizar concurso público |  |  |
 | Aprimorar a comunicação e publicidade institucional |  |  |
-
-&lt;div class="field

@@ -51,5 +51,3 @@ Secretário da Casa Civil
 Juremar de Oliveira
 
 Secretário do Trabalho, Emprego, Renda e Esporte em exercício
-
-&lt;div class="field

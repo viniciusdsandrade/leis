@@ -132,5 +132,3 @@ PTO-P-0013
 
 Referenciadas ao SIRGAS 2000  
 Poligonal com 4.995,65m²
-
-&lt;div class="field

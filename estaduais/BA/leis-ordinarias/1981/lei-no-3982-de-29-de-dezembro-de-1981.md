@@ -1310,5 +1310,3 @@ ONDE SE LÊ:
 LEIA - SE:
 
 ... Art. 259 - Revogam-se as disposições em contrário, em especial a Lei nº 2.905, de 15 de fevereiro de 1971. ....
-
-&lt;div class="field

@@ -1371,5 +1371,3 @@ Secretário de Relações Institucionais
 Valmir Carlos da Assunção
 
 Secretário de Desenvolvimento Social e Combate à Pobreza
-
-&lt;div class="field

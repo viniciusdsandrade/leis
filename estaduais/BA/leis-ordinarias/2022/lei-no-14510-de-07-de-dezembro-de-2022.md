@@ -25,5 +25,3 @@ Declara de utilidade pública a CÁRITAS DIOCESANA DE RUY BARBOSA, com sede e fo
 Deputado ADOLFO MENEZES
 
 Presidente
-
-&lt;div class="field

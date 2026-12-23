@@ -59,5 +59,3 @@ Marcelo Werner Derschum Filho
 Secretário da Segurança Pública
 
 Secretário do Planejamento
-
-&lt;div class="field

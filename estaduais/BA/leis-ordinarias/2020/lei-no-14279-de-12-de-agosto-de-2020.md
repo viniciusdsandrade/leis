@@ -65,5 +65,3 @@ II - instituições de ensino superior: 30% (trinta por cento) de desconto no pa
 **Deputado NELSON LEAL**
 
 Presidente
-
-&lt;div class="field

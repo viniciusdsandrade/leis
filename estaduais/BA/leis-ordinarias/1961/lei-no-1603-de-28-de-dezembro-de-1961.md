@@ -65,18 +65,3 @@ Na Lei nº 1.603, de 28/12/1961, publicada no Diário Oficial de 31-12-61, a al�
 LEIA-SE do seguinte modo:
 
 "b - Não serão concedidos auxílios em dinheiro às vítimas das enchente e inundações, mas apenas em materiais, nos limites e quantidades previstos em orçamentos especificados, aprovados pela Secretaria da Viação e Obras Públicas, ficando a mão de obra por conta da família socorrida".
-
-**Casa Civil | Estado da Bahia**
-
-3ª Avenida, nº 390, Centro Administrativo da Bahia - Salvador - Bahia
-
-CEP: 41.745-005
-
-Horário de funcionamento: De segunda à sexta-feira das 08:30 às 12:00 e 13:30 às 18:00h
-
-Email: ciled@casacivil.ba.gov.br
-
-Exerça sua cidadania. Fale com a Ouvidoria, ligue 162.
-
-Todo o conteúdo desse site está publicado sob a licença  
-Creative Commons Atribuição-SemDerivações 3.0 Brasil.

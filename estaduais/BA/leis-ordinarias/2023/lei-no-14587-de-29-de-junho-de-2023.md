@@ -54,5 +54,3 @@ Secretário da Administração
 | 7 | 100 | 90 |
 | 8 | 520 | 500 |
 | TOTAL | 1400 | 1300 |
-
-&lt;div class="field

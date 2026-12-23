@@ -581,5 +581,3 @@ PROCURADORIA GERAL DO ESTADO - PGE
 | Assistente Orçamentário | DAI-4 | 02 |
 | Coordenador III | DAI-4 | 29 |
 | Coordenador IV | DAI-5 | 34 |
-
-&lt;div class="field

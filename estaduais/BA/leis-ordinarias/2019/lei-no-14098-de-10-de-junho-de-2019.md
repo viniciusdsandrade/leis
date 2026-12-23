@@ -93,5 +93,3 @@ Secretário da Administração
 |  | II | 280 | 210 | 127 | 130 |  |
 |  | III | 364 | 193 | 145 | 140 |  |
 |  | IV | 129 | 60 | 73 | 133 |  |
-
-&lt;div class="field

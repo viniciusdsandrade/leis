@@ -143,18 +143,3 @@ Leia-se:
 **Art. 3º** - ..................................
 
 **§ 2º** - Se a pessoa jurídica adquirente iniciar suas atividades após a aquisição ou menos de 02 (dois) anos antes dela, apurar-se-á a preponderância referida no parágrafo anterior levando-se em conta os 03 (três) primeiros anos seguintes à data da aquisição.
-
-**Casa Civil | Estado da Bahia**
-
-3ª Avenida, nº 390, Centro Administrativo da Bahia - Salvador - Bahia
-
-CEP: 41.745-005
-
-Horário de funcionamento: De segunda à sexta-feira das 08:30 às 12:00 e 13:30 às 18:00h
-
-Email: ciled@casacivil.ba.gov.br
-
-Exerça sua cidadania. Fale com a Ouvidoria, ligue 162.
-
-Todo o conteúdo desse site está publicado sob a licença  
-Creative Commons Atribuição-SemDerivações 3.0 Brasil.

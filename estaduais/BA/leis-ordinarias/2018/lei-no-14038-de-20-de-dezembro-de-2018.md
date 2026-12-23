@@ -107,5 +107,3 @@ Secretário da Administração
 Luiza Costa Maia
 
 Secretária de Desenvolvimento Econômico
-
-&lt;div class="field

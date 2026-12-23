@@ -65,5 +65,3 @@ Deputado JÚNIOR MUNIZ
 Deputado ALAN SANCHES
 
 2º Secretário
-
-&lt;div class="field

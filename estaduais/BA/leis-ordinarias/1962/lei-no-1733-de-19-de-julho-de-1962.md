@@ -75,18 +75,3 @@ Na Lei nº 1.733, de 19 de julho de 1962.
 LEIA-SE o parágrafo único da seguinte maneira:
 
 Na avaliação prevista neste artigo, levar-se-ão em conta a superfície e o valor do território desmembrado, bem como a média municipal nele arrecadada no último triênio.
-
-**Casa Civil | Estado da Bahia**
-
-3ª Avenida, nº 390, Centro Administrativo da Bahia - Salvador - Bahia
-
-CEP: 41.745-005
-
-Horário de funcionamento: De segunda à sexta-feira das 08:30 às 12:00 e 13:30 às 18:00h
-
-Email: ciled@casacivil.ba.gov.br
-
-Exerça sua cidadania. Fale com a Ouvidoria, ligue 162.
-
-Todo o conteúdo desse site está publicado sob a licença  
-Creative Commons Atribuição-SemDerivações 3.0 Brasil.

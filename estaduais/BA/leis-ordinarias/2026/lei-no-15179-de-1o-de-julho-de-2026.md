@@ -35,5 +35,3 @@ GABINETE DA PRESIDÊNCIA DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA BAHIA, em 1º d
 Deputada IVANA BASTOS
 
 Presidente
-
-&lt;div class="field

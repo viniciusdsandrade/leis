@@ -2248,5 +2248,3 @@ Revogado pelo art.4º da Lei 14.580 de 02 de junho de 2023.
 | Coordenador IV | DAI-5 | 466 |
 | Oficial de Gabinete | DAI-5 | 01 |
 | Secretário Administrativo I | DAI-5 | 30 |
-
-&lt;div class="field

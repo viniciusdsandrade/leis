@@ -235,18 +235,3 @@ RELAÇÃO DAS ENTIDADES CANDIDATAS A SUBVENÇÕES, AUXÍLIOS E CONTRIBUIÇÕES -
 | Comunidade Terapêutica Fazenda Vida e Esperança - COTEFAVE | 05.264.921/0001-85 |  |
 | Sociedade Cristo Rei | 13.743.448/0001-47 |  |
 | XIQUE-XIQUE | Associação dos Servidores Federais da Saúde de Xique-Xique | 05.841.782/0001-05 |
-
-**Casa Civil | Estado da Bahia**
-
-3ª Avenida, nº 390, Centro Administrativo da Bahia - Salvador - Bahia
-
-CEP: 41.745-005
-
-Horário de funcionamento: De segunda à sexta-feira das 08:30 às 12:00 e 13:30 às 18:00h
-
-Email: ciled@casacivil.ba.gov.br
-
-Exerça sua cidadania. Fale com a Ouvidoria, ligue 162.
-
-Todo o conteúdo desse site está publicado sob a licença  
-Creative Commons Atribuição-SemDerivações 3.0 Brasil.

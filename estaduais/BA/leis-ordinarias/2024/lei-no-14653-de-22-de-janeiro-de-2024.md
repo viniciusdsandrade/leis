@@ -261,5 +261,3 @@ Secretário da Segurança Pública
 | Mecânico de Voo | DAI-4 | 05 |
 | Coordenador III | DAI-4 | 53 |
 | Secretário Administrativo I | DAI-5 | 01 |
-
-&lt;div class="field

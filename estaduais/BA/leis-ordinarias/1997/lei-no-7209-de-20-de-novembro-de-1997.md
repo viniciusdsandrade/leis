@@ -225,5 +225,3 @@ Secretário da Justiça e Direitos Humanos
 Sérgio Augusto Martins Moysés
 
 Secretário da Administração
-
-&lt;div class="field

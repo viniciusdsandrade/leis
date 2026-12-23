@@ -297,5 +297,3 @@ observado o previsto nos incisos I e II deste artigo, a Detentora ficará sujeit
 **§1º** - A remoção da Estação Transmissora de Radiocomunicação deverá ocorrer em, no máximo, 180 (cento e oitenta) dias a partir da emissão das licenças de infraestrutura da Estação que irá substituí-la.
 
 §2º- O prazo máximo para a remoção de Estação Transmissora de Radiocomunicação não poderá ser maior que 2 (dois) anos a partir do momento da notificação da necessidade de remoção pelo Município.”
-
-&lt;div class="field

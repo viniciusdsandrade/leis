@@ -302,5 +302,3 @@ Secretário da Agricultura, Pecuária, Irrigação, Pesca e Aquicultura
 
 Marcelo Werner Derschum Filho  
 Secretário da Segurança Pública
-
-&lt;div class="field

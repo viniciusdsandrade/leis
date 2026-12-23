@@ -101,18 +101,3 @@ Redação do item 15 do Anexo Único de acordo com o art. 6º da Lei nº 8.633, 
 Redação original: "15. Sobreloja do Edifício Roosevelt, situado na rua da Bélgica, nº 02, Comércio, no município de Salvador - Ba, medindo 458,11 m²."
 
 16\. 17 (dezessete) lotes localizados no Loteamento Miragem, no município de Lauro de Freitas - Ba, medindo 14.673,42 m².
-
-**Casa Civil | Estado da Bahia**
-
-3ª Avenida, nº 390, Centro Administrativo da Bahia - Salvador - Bahia
-
-CEP: 41.745-005
-
-Horário de funcionamento: De segunda à sexta-feira das 08:30 às 12:00 e 13:30 às 18:00h
-
-Email: ciled@casacivil.ba.gov.br
-
-Exerça sua cidadania. Fale com a Ouvidoria, ligue 162.
-
-Todo o conteúdo desse site está publicado sob a licença  
-Creative Commons Atribuição-SemDerivações 3.0 Brasil.

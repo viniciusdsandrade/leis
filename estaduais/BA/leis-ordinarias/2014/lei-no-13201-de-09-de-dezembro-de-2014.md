@@ -2039,5 +2039,3 @@ I - CARGOS PRIVATIVOS DO POSTO DE CORONEL DO QOPM
 \*P.O - Provimento Ordinário
 
 \*P.C.E. - Promoção por Condições Especiais
-
-&lt;div class="field

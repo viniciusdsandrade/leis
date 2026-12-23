@@ -494,5 +494,3 @@ Anexo IV acrescido pela Lei nº 12.916, de 31 de outubro de 2013.)
 |  |  | Demais Classes | 1,0500 |
 |  | DE | A | 1,1100 |
 |  |  | Demais Classes | 1,1900 |
-
-&lt;div class="field

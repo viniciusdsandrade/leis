@@ -83,5 +83,3 @@ GRUPO OCUPACIONAL SEGURANÇA PÚBLICA SISTEMA POLICIAL CIVIL DE CARREIRA PROFISS
 | Perito Criminal de Polícia Civil | 500 |
 | Perito Médico Legista de Policial Civil | 350 |
 | Perito Odonto-Legal de Polícia Civil | 50 |
-
-&lt;div class="field

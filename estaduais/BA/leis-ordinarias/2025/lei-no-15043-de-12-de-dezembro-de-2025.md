@@ -110,5 +110,3 @@ QUADRO DE CARGOS EM COMISSÃO DO CORPO DE BOMBEIROS MILITAR DA BAHIA - CBMBA
 | Coordenador III | DAI-4 | 26 |
 | Tripulante Operacional | DAI-4 | 06 |
 | Mecânico de Voo | DAI-4 | 02 |
-
-&lt;div class="field

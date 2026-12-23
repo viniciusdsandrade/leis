@@ -673,5 +673,3 @@ VIGÊNCIA A PARTIR DE 1º JULHO DE 2014
 | I | **1.148,18** |  |
 | **II** | 1.153,85 |  |
 | **III** | 1.168,63 |  |
-
-&lt;div class="field

@@ -13,8 +13,9 @@ import re
 import sys
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
-from comum import RAIZ_ESTADUAIS, caminhos, decodificar, documento_para_md, executar, gravar  # noqa: E402
+from comum import RAIZ_ESTADUAIS, caminhos, decodificar, documento_para_md, executar, extrair_texto, gravar  # noqa: E402
 from data_da_epigrafe import corrigir as com_a_data_da_epigrafe  # noqa: E402
+import rodape_do_portal  # noqa: E402
 from robots_txt import RedeConformeRobots  # noqa: E402
 
 UF = "MT"
@@ -99,7 +100,7 @@ def processar(it):
         ("numero", numero),
         ("data", data),
         ("ementa", it["ementa"]),
-        ("versao_texto", "redação atual (PDF gerado pela ALMT)"),
+        ("versao_texto", rodape_do_portal.versao_da_almt(extrair_texto(doc, url, ctype)[1] or "") or rodape_do_portal.VERSAO_MT),
         ("urn", it["urn"] if it["urn"] != "constituicao" else ""),
         ("fonte", fonte_pagina),
     ]

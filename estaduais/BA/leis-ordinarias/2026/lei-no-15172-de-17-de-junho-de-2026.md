@@ -265,5 +265,3 @@ Secretário da Administração
 \*P.O - Provimento Ordinário
 
 \*P.C.E. - Promoção por Condições Especiais
-
-&lt;div class="field

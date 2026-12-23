@@ -73,18 +73,3 @@ OESTE: com ÁREA REMANESCENTE DA ANTIGA ESTAÇÃO EXPERIMENTAL WALDEMAR GUIMARÃ
 DESCRIÇÃO DO PERÍMETRO
 
 Inicia-se a descrição deste perímetro no ponto 1 de coordenadas N 8.565.158,749 e E 473.225,922 Sistema UTM e meridiano central 39º, SAD 69, situado na RUA VIRIATO LOBO, segue com distância de 35,11m; confrontando neste trecho com a RUA VIRIATO LOBO, até o ponto 2, de coordenadas N 8.565.180,360 e E 473.198,247, segue com distância de 108,80 m; confrontando neste trecho com a ÁREA REMANESCENTE DA ANTIGA ESTAÇÃO EXPERIMENTAL WALDEMAR GUIMARÃES COVA, até o ponto 3, de coordenadas N 8.565.280,695 e E 473.240,314, segue com distância de 33,60m; confrontando neste trecho com a ÁREA REMANESCENTE DA ANTIGA ESTAÇÃO EXPERIMENTAL WALDEMAR GUIMARÃES COVA, até o ponto 4, de coordenadas N 8.565.258,241 e E 473.265,314, segue com distância de 107,01m; confrontando neste trecho com a ÁREA REMANESCENTE DA ANTIGA ESTAÇÃO EXPERIMENTAL WALDEMAR GUIMARÃES COVA, até o ponto 1, ponto inicial do presente memorial, fechando assim um polígono cuja área equivale a 3.529,00m². Todos os azimutes e distâncias, área e perímetro foram calculados no plano topográfico local.
-
-**Casa Civil | Estado da Bahia**
-
-3ª Avenida, nº 390, Centro Administrativo da Bahia - Salvador - Bahia
-
-CEP: 41.745-005
-
-Horário de funcionamento: De segunda à sexta-feira das 08:30 às 12:00 e 13:30 às 18:00h
-
-Email: ciled@casacivil.ba.gov.br
-
-Exerça sua cidadania. Fale com a Ouvidoria, ligue 162.
-
-Todo o conteúdo desse site está publicado sob a licença  
-Creative Commons Atribuição-SemDerivações 3.0 Brasil.

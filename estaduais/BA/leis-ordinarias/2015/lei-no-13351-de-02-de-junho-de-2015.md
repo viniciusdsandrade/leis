@@ -47,18 +47,3 @@ ANEXO ÚNICO
 | 349BBA0470 | BR-349 | ENTR BA-172(A)/ (SANTA MARIA DA VITORIA) | ENTR BR-135 (CORRENTINA) | 51,2 | BAT-349 |
 | 349BBA0480 | BR-349 | ENTR BR-135 (CORRENTINA) | PONTO VI (POSTO ABASTECIMENTO) | 91,8 | BAT-349 |
 | 349BBA0490 | BR-349 | PONTO VI (POSTO ABASTECIMENTO) | ENTR BR-020(A) | 90,0 | BAT-349 |
-
-**Casa Civil | Estado da Bahia**
-
-3ª Avenida, nº 390, Centro Administrativo da Bahia - Salvador - Bahia
-
-CEP: 41.745-005
-
-Horário de funcionamento: De segunda à sexta-feira das 08:30 às 12:00 e 13:30 às 18:00h
-
-Email: ciled@casacivil.ba.gov.br
-
-Exerça sua cidadania. Fale com a Ouvidoria, ligue 162.
-
-Todo o conteúdo desse site está publicado sob a licença  
-Creative Commons Atribuição-SemDerivações 3.0 Brasil.

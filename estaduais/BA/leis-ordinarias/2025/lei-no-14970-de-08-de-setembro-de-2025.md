@@ -65,5 +65,3 @@ Secretário da Casa Civil
 Angelo Mario Cerqueira de Almeida
 
 Secretário de Desenvolvimento Econômico
-
-&lt;div class="field

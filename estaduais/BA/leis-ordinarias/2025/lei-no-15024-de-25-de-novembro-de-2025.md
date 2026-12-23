@@ -25,5 +25,3 @@ Declara de utilidade pública a Associação Desportiva e Cultural Vila Verde, c
 Deputada IVANA BASTOS
 
 Presidente
-
-&lt;div class="field

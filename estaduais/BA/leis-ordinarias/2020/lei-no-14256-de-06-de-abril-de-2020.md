@@ -43,5 +43,3 @@ Secretário da Fazenda
 Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
-
-&lt;div class="field

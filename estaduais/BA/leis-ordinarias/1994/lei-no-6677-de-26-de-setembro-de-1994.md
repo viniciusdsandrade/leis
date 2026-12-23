@@ -2296,5 +2296,3 @@ Secretário da Segurança Pública
 ANTONIO RODRIGUES DO NASCIMENTO FILHO
 
 Secretário do Trabalho e Ação Social
-
-&lt;div class="field

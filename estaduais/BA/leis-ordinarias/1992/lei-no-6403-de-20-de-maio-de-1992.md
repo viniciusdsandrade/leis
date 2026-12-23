@@ -454,5 +454,3 @@ Secretário da Indústria Comércio e Turismo
 César Augusto Rabello Borges
 
 Secretário de Recursos Hídricos, Saneamento e Habitação
-
-&lt;div class="field

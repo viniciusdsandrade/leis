@@ -45,5 +45,3 @@ Secretário da Administração
 Pedro César Gaspar Dórea
 
 Secretário de Infraestrutura em exercício
-
-&lt;div class="field

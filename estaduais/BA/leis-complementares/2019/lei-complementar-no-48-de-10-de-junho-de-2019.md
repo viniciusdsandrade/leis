@@ -774,5 +774,3 @@ Secretário de Infraestrutura Hídrica e Saneamento
 | Terra Nova | PORTAL DO SERTÃO |
 | Feira de Santana | PORTAL DO SERTÃO |
 | Serra Preta | PORTAL DO SERTÃO |
-
-&lt;div class="field

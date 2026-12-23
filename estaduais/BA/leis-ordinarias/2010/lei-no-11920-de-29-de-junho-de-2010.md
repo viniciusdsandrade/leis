@@ -232,18 +232,3 @@ Exercício 2011
 | Capitão | 1.107 | 52 | - | 100 | 90 | 15 | 1.364 |
 | 1º Tenente | 2.324 | 101 | 69 | 344 | 144 | 47 | 3.029 |
 | Total | 3.866 | 172 | 70 | 454 | 294 | 65 | 4.921 |
-
-**Casa Civil | Estado da Bahia**
-
-3ª Avenida, nº 390, Centro Administrativo da Bahia - Salvador - Bahia
-
-CEP: 41.745-005
-
-Horário de funcionamento: De segunda à sexta-feira das 08:30 às 12:00 e 13:30 às 18:00h
-
-Email: ciled@casacivil.ba.gov.br
-
-Exerça sua cidadania. Fale com a Ouvidoria, ligue 162.
-
-Todo o conteúdo desse site está publicado sob a licença  
-Creative Commons Atribuição-SemDerivações 3.0 Brasil.

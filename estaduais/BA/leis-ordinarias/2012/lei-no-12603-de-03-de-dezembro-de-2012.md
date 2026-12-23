@@ -124,18 +124,3 @@ Secretário da Educação
 |  |  | 40 hs | 2.325,28 | 2.500,36 | 2.675,42 | 2.865,38 | 3.055,32 | 3.289,16 | 3.522,98 | 3.762,21 | 4.001,44 | 4.596,18 | 5.240,46 |
 |  | D | 20 hs | 1.383,56 | 1.487,72 | 1.591,88 | 1.704,90 | 1.817,91 | 1.957,04 | 2.096,16 | 2.238,50 | 2.380,84 | 2.734,71 | 3.118,08 |
 |  |  | 40 hs | 2.767,12 | 2.975,44 | 3.183,76 | 3.409,79 | 3.635,82 | 3.914,08 | 4.192,32 | 4.477,00 | 4.761,68 | 5.469,42 | 6.236,16 |
-
-**Casa Civil | Estado da Bahia**
-
-3ª Avenida, nº 390, Centro Administrativo da Bahia - Salvador - Bahia
-
-CEP: 41.745-005
-
-Horário de funcionamento: De segunda à sexta-feira das 08:30 às 12:00 e 13:30 às 18:00h
-
-Email: ciled@casacivil.ba.gov.br
-
-Exerça sua cidadania. Fale com a Ouvidoria, ligue 162.
-
-Todo o conteúdo desse site está publicado sob a licença  
-Creative Commons Atribuição-SemDerivações 3.0 Brasil.

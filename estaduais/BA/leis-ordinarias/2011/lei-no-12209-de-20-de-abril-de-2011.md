@@ -1158,5 +1158,3 @@ Secretário de Relações Institucionais
 Carlos Alberto Lopes Brasileiro
 
 Secretário de Desenvolvimento Social e Combate à Pobreza
-
-&lt;div class="field

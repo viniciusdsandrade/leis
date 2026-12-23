@@ -90,18 +90,3 @@ Por ilegíveis, LEIAM-SE da seguinte maneira os artigos 3º e 4º.:
 **Art. 3º** - A eleição para Prefeitos e Vereadores do Município de Vera Cruz se realizará a 07 de outubro de 1962 e a instalação do município e posse dos eleitos efetivar-se-ão a 07 de abril de 1963, ficando seu território até lá sob a administração do Município de Itaparica.
 
 **Art. 4º** - O município de Itaparica, fica obrigado a aplicar nos distritos de Vera Cruz, Mar Grande, Jeribatuba e Cacha-Pregos, até sua definitiva emancipação 70% da renda arrecadada no referido distrito.
-
-**Casa Civil | Estado da Bahia**
-
-3ª Avenida, nº 390, Centro Administrativo da Bahia - Salvador - Bahia
-
-CEP: 41.745-005
-
-Horário de funcionamento: De segunda à sexta-feira das 08:30 às 12:00 e 13:30 às 18:00h
-
-Email: ciled@casacivil.ba.gov.br
-
-Exerça sua cidadania. Fale com a Ouvidoria, ligue 162.
-
-Todo o conteúdo desse site está publicado sob a licença  
-Creative Commons Atribuição-SemDerivações 3.0 Brasil.

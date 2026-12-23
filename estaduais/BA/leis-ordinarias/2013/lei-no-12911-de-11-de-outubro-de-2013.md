@@ -109,5 +109,3 @@ Secretário da Casa Civil
 Cícero de Carvalho Monteiro
 
 Secretário de Desenvolvimento Urbano
-
-&lt;div class="field

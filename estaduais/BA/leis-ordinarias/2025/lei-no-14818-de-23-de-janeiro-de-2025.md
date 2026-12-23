@@ -137,5 +137,3 @@ Secretária da Educação
 | Professor Assistente | 3.073,25 | 6.146,50 | 9.219,75 |
 | Professor Adjunto | 3.564,95 | 7.129,90 | 10.694,85 |
 | Professor Titular | 4.206,64 | 8.413,28 | 12.619,92 |
-
-&lt;div class="field

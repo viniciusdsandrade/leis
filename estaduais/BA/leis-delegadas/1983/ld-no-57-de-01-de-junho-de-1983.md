@@ -191,5 +191,3 @@ Governador
 Paulo Ganem Souto
 
 Waldeck Vieira Ornelas
-
-&lt;div class="field

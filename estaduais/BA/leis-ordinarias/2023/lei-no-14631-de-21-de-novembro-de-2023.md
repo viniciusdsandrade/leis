@@ -128,5 +128,3 @@ Secretária de Assistência e Desenvolvimento Social
 José Antônio Maia Gonçalves
 
 Secretário de Administração Penitenciária e Ressocializ
-
-&lt;div class="field

@@ -751,18 +751,3 @@ II - intermediar as relações com a sociedade civil e as políticas setoriais, 
 **Art. 20** - As representações institucionais e as representações juvenis de toda a Bahia deverão reunir-se para, em conjunto e em regime de conferência, proceder o controle social e a construção de demandas legitimamente apresentadas, a fim de consolidar o Estado Social e Democrático de Direito.
 
 **Art. 21** - Caberá ao Conselho Estadual de Juventude, através dos seus Grupos de Trabalho, Comissões Temáticas ou outros instrumentos que vier a constituir, acompanhar e monitorar a consolidação das estratégias e objetivos dos Planos de Ações Bienais.
-
-**Casa Civil | Estado da Bahia**
-
-3ª Avenida, nº 390, Centro Administrativo da Bahia - Salvador - Bahia
-
-CEP: 41.745-005
-
-Horário de funcionamento: De segunda à sexta-feira das 08:30 às 12:00 e 13:30 às 18:00h
-
-Email: ciled@casacivil.ba.gov.br
-
-Exerça sua cidadania. Fale com a Ouvidoria, ligue 162.
-
-Todo o conteúdo desse site está publicado sob a licença  
-Creative Commons Atribuição-SemDerivações 3.0 Brasil.

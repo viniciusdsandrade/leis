@@ -121,5 +121,3 @@ Secretário da Segurança Pública em exercício
 | MAJOR | 7.001,17 | 7.961,69 | 9.113,51 | 10.566,47 | 12.229,81 |
 | TENENTE CORONEL | 7.787,90 | 8.822,62 | 10.060,34 | 11.610,88 | 13.395,22 |
 | CORONEL | 8.628,67 | 9.772,71 | 11.143,21 | 12.857,73 | 14.833,48 |
-
-&lt;div class="field

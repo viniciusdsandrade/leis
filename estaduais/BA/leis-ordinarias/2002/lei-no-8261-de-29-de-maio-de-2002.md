@@ -1089,5 +1089,3 @@ Secretária da Educação
 | PROFESSOR NÃO LICENCIADO | 1 | 1.100 | ENSINO MÉDIO COMPLETO |
 | 2 | 100 | LICENCIATURA A PARTIR DO 6º SEMESTRE |  |
 | 3 | 1.600 | FORMAÇÃO DE NÍVEL SUPERIOR |  |
-
-&lt;div class="field

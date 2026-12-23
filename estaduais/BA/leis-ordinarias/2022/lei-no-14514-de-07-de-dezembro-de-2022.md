@@ -25,5 +25,3 @@ Declara de utilidade pública o LAR DOS IDOSOS SANTO ANTÔNIO DE CARAVELAS, com 
 Deputado ADOLFO MENEZES
 
 Presidente
-
-&lt;div class="field

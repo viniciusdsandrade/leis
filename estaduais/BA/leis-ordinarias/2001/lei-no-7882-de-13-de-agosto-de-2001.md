@@ -168,18 +168,3 @@ Vigência a partir de 01.08.2001
 | 2ª | 951,50 | 1.223,20 | 1.547,70 | 1.938,20 | 2.406,80 |
 | 1ª | 994,40 | 1.284,80 | 1.633,50 | 2.052,60 | 2.555,30 |
 | ESPECIAL | 1.093,40 | 1.415,70 | 1.801,80 | 2.266,00 | 2.822,60 |
-
-**Casa Civil | Estado da Bahia**
-
-3ª Avenida, nº 390, Centro Administrativo da Bahia - Salvador - Bahia
-
-CEP: 41.745-005
-
-Horário de funcionamento: De segunda à sexta-feira das 08:30 às 12:00 e 13:30 às 18:00h
-
-Email: ciled@casacivil.ba.gov.br
-
-Exerça sua cidadania. Fale com a Ouvidoria, ligue 162.
-
-Todo o conteúdo desse site está publicado sob a licença  
-Creative Commons Atribuição-SemDerivações 3.0 Brasil.

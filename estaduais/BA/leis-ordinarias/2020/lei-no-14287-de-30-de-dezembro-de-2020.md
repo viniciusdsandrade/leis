@@ -6289,5 +6289,3 @@ Secretário da Casa Civil em exercício
 Manoel Vitório da Silva Filho
 
 Secretário da Fazenda
-
-&lt;div class="field

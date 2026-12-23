@@ -286,18 +286,3 @@ Gratificação de Incentivo à Melhoria da Qualidade de Assistência Médica
 | Ocupantes das Carreiras de Auxiliar em Serviços de Saúde e Carreiras Técnicas em Serviços de Saúde do Grupo Ocupacional Serviços Públicos de Saúde e cargos correlatos integrados em Quadro Especial, em exercício na SESAB e no HEMOBA. | 0,51 | 0,67 |
 | Ocupantes do cargo de Técnico Administrativo do Grupo Ocupacional Técnico Administrativo. | 0,40 | 0,53 |
 | Ocupantes do cargo de Auxiliar Administrativo do Grupo Ocupacional Técnico Administrativo. | 0,30 | 0,40 |
-
-**Casa Civil | Estado da Bahia**
-
-3ª Avenida, nº 390, Centro Administrativo da Bahia - Salvador - Bahia
-
-CEP: 41.745-005
-
-Horário de funcionamento: De segunda à sexta-feira das 08:30 às 12:00 e 13:30 às 18:00h
-
-Email: ciled@casacivil.ba.gov.br
-
-Exerça sua cidadania. Fale com a Ouvidoria, ligue 162.
-
-Todo o conteúdo desse site está publicado sob a licença  
-Creative Commons Atribuição-SemDerivações 3.0 Brasil.

@@ -59,5 +59,3 @@ Secretário da Fazenda
 Dilma Santana de Jesus
 
 Secretária do Planejamento em exercício
-
-&lt;div class="field

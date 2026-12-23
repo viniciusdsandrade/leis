@@ -51,5 +51,3 @@ Secretário da Fazenda
 Cláudio Ramos Peixoto
 
 Secretário do Planejamento
-
-&lt;div class="field

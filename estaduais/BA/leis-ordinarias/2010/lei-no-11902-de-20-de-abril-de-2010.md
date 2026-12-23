@@ -124,5 +124,3 @@ Secretário de Relações Institucionais
 Arany Santana Neves Santos
 
 Secretária de Desenvolvimento Social e Combate à Pobreza
-
-&lt;div class="field

@@ -71,18 +71,3 @@ ANEXO ÚNICO
 12 - Área medindo 87.120,00m², objeto da Matrícula nº 19.337, Registro Geral nº R-2-19.337, feito junto ao Cartório de Registro do 1º Ofício de Registro de Imóveis e Hipotecas da Comarca de Feira de Santana - BA.
 
 13 - Área medindo 105.000,00m², objeto da Matrícula nº 31.999, Registro Geral nº R-2-31.999, feito junto ao Cartório de Registro do 1º Ofício de Registro de Imóveis e Hipotecas da Comarca de Feira de Santana - BA.
-
-**Casa Civil | Estado da Bahia**
-
-3ª Avenida, nº 390, Centro Administrativo da Bahia - Salvador - Bahia
-
-CEP: 41.745-005
-
-Horário de funcionamento: De segunda à sexta-feira das 08:30 às 12:00 e 13:30 às 18:00h
-
-Email: ciled@casacivil.ba.gov.br
-
-Exerça sua cidadania. Fale com a Ouvidoria, ligue 162.
-
-Todo o conteúdo desse site está publicado sob a licença  
-Creative Commons Atribuição-SemDerivações 3.0 Brasil.

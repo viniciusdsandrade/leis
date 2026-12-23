@@ -41,5 +41,3 @@ JERÔNIMO RODRIGUES
 Governador
 
 Afonso Bandeira Florence
-
-&lt;div class="field

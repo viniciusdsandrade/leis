@@ -94,5 +94,3 @@ Secretário da Administração
 | P49 | 554.357,74 | 8.562.051,14 |
 | P50 | 554.367,78 | 8.562.041,85 |
 | Poligonal com 8.807,00m² Referenciadas ao SIRGAS 2000 |  |  |
-
-&lt;div class="field

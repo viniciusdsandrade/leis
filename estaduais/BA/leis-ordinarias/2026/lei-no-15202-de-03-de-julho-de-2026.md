@@ -283,5 +283,3 @@ Secretário do Meio Ambiente
 Edson Vieira Porto
 
 Secretário de Ciência, Tecnologia e Inovação
-
-&lt;div class="field

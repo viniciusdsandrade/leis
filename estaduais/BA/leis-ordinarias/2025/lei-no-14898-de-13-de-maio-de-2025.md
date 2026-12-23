@@ -47,5 +47,3 @@ Cláudio Ramos PeixotoSecretário do Planejamento
 Manoel Vitório da Silva Filho
 
 Secretário da Fazenda
-
-&lt;div class="field

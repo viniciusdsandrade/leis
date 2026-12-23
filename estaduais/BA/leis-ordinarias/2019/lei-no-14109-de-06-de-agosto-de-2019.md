@@ -47,5 +47,3 @@ Secretário de Infraestrutura
 Julieta Maria Cardoso Palmeira
 
 Secretária de Políticas para as Mulheres
-
-&lt;div class="field

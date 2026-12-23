@@ -45,5 +45,3 @@ Secretário de Infraestrutura Hídrica e Saneamento
 Manoel Vitório da Silva Filho
 
 Secretário da Fazenda
-
-&lt;div class="field

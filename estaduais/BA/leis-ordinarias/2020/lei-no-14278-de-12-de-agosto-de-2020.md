@@ -47,5 +47,3 @@ baixado_em: 2026-10-13
 **Deputado NELSON LEAL**
 
 **Presidente**
-
-&lt;div class="field

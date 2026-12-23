@@ -771,5 +771,3 @@ Secretário do Trabalho, Emprego, Renda e Esporte
 Luiz Carlos Caetano
 
 Secretário de Relações Institucionais
-
-&lt;div class="field

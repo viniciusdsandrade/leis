@@ -241,5 +241,3 @@ Secretário de Administração Penitenciária e Ressocialização
 | 40 a 49 anos | 208,35 |
 | 50 a 59 anos | 287,12 |
 | a partir de 60 anos | 588,39 |
-
-&lt;div class="field

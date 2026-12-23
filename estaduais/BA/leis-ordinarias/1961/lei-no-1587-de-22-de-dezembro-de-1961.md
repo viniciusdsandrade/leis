@@ -75,18 +75,3 @@ Na Lei nº 1.587, de 22 de dezembro de 1961.
 LEIA-SE da seguinte maneira o artigo 1º.
 
 "Art. 1º - Fica o Poder Executivo autorizado a abrir, na Secretaria da Fazenda, à Secretaria da Viação e Obras Públicas, o crédito especial de Cr$1.549.824,20 (hum milhão quinhentos e quarenta e nove mil, oitocentos e vinte e quatro cruzeiros e vinte centavos), a fim de atender ao pagamento de contas de exercícios anteriores, conforme relação anexa".
-
-**Casa Civil | Estado da Bahia**
-
-3ª Avenida, nº 390, Centro Administrativo da Bahia - Salvador - Bahia
-
-CEP: 41.745-005
-
-Horário de funcionamento: De segunda à sexta-feira das 08:30 às 12:00 e 13:30 às 18:00h
-
-Email: ciled@casacivil.ba.gov.br
-
-Exerça sua cidadania. Fale com a Ouvidoria, ligue 162.
-
-Todo o conteúdo desse site está publicado sob a licença  
-Creative Commons Atribuição-SemDerivações 3.0 Brasil.

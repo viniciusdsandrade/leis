@@ -25,5 +25,3 @@ Declara de utilidade pública a ASSOCIAÇÃO DOS FEIRANTES COMUNITÁRIOS INTINER
 Deputado ADOLFO MENEZES
 
 Presidente
-
-&lt;div class="field

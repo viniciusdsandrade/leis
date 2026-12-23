@@ -91,5 +91,3 @@ Secretário do Planejamento, Ciência e Tecnologia, em exercício
 Sérgio Augusto Martins Moysés
 
 Secretário da Administração
-
-&lt;div class="field

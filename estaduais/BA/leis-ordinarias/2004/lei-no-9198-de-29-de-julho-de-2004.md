@@ -45,5 +45,3 @@ Secretário da Segurança Pública
 Marcelo Barros
 
 Secretário da Administração
-
-&lt;div class="field

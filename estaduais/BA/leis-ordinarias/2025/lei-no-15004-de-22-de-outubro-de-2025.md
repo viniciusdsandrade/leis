@@ -93,5 +93,3 @@ Secretário da Administração
 Sérgio Luís Lacerda Brito
 
 Secretário de Infraestrutura
-
-&lt;div class="field

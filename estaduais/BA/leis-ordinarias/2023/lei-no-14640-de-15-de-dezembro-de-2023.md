@@ -954,5 +954,3 @@ Secretário da Casa Civil
 | TCE-04 | 0,570450 |  |
 | TCE-05 | 0,570450 |  |
 | TCE-06 | 0,570450 |  |
-
-&lt;div class="field

@@ -27,5 +27,3 @@ Declara de utilidade pública o CENTRO DE CONVIVÊNCIA DO IDOSO E DA FAMÍLIA, c
 Deputado ADOLFO MENEZES
 
 Presidente
-
-&lt;div class="field

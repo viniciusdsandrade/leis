@@ -53,5 +53,3 @@ Secretário de Desenvolvimento Rural
 Joseph Leonardo Aquilles Cordeiro Bandeira
 
 Secretário da Agricultura, Pecuária, Irrigação, Pesca e Aquicultura
-
-&lt;div class="field

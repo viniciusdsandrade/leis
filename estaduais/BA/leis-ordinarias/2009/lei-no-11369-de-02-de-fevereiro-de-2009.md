@@ -155,5 +155,3 @@ Secretário da Administração
 | 2a | 75% |
 | 1a | 65% |
 | ESPECIAL | 55% |
-
-&lt;div class="field

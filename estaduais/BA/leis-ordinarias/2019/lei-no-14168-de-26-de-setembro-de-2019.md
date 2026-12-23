@@ -46,5 +46,3 @@ Secretário da Casa Civil
 | Promotor de Justiça de Entrância Intermediária | 128 |
 | Promotor de Justiça de Entrância Inicial | 184 |
 | Promotor de Justiça Substituto | 25 |
-
-&lt;div class="field

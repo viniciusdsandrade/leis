@@ -197,5 +197,3 @@ Secretário da Casa Civil
 Jusmari Terezinha de Souza Oliveira
 
 Secretária de Desenvolvimento Urbano
-
-&lt;div class="field

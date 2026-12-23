@@ -25,5 +25,3 @@ Declara de utilidade pública a ASSOCIAÇÃO DOS MISSIONÁRIOS DA FRATERNIDADE C
 Deputado ADOLFO MENEZES
 
 Presidente
-
-&lt;div class="field

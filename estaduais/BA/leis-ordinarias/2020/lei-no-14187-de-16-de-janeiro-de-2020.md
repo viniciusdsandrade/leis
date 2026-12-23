@@ -45,5 +45,3 @@ Secretário da Educação
 Edelvino da Silva Góes Filho
 
 Secretário da Administração
-
-&lt;div class="field

@@ -165,5 +165,3 @@ Secretário do Trabalho, Emprego, Renda e Esporte
 Manoel Vitório da Silva Filho
 
 Secretário da Fazenda
-
-&lt;div class="field

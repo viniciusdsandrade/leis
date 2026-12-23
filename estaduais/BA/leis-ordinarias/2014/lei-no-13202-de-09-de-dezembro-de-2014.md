@@ -899,5 +899,3 @@ Redação anterior do anexo IV de acordo com a Lei n°13.589 de 10 de novembro d
 | 5. | Curso de Formação de Oficiais Policial Militar |
 | 6. | Curso de Aperfeiçoamento de Oficiais Policial Militar |
 | 7. | Curso de Superior de Polícia Militar |
-
-&lt;div class="field

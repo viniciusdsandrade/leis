@@ -25,5 +25,3 @@ Declara de utilidade pública a ASSOCIAÇÃO DAS COMUNIDADES PAROQUIAIS DE MATA 
 Deputado ADOLFO MENEZES
 
 Presidente
-
-&lt;div class="field

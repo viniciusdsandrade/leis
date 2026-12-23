@@ -524,5 +524,3 @@ Secretário da Segurança Pública
 José Sérgio Gabrielli de Azevedo
 
 Secretário do Planejamento
-
-&lt;div class="field

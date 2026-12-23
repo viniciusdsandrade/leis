@@ -65,18 +65,3 @@ Laurindo de Oliveira Regis Filho
 | 380 | Cabos de Esquadra | a | 1.700,00 | 3.192.000,00 |
 | 40 | Soldados Corneteiros | a | 1.600,00 | 336.000,00 |
 | 1981 | Soldados Mobilizáveis engajados ou reengajados de vencimentos de Cr$750,00 e Cr$800,00 | a | 1.555,00 | 18.247.860,00 |
-
-**Casa Civil | Estado da Bahia**
-
-3ª Avenida, nº 390, Centro Administrativo da Bahia - Salvador - Bahia
-
-CEP: 41.745-005
-
-Horário de funcionamento: De segunda à sexta-feira das 08:30 às 12:00 e 13:30 às 18:00h
-
-Email: ciled@casacivil.ba.gov.br
-
-Exerça sua cidadania. Fale com a Ouvidoria, ligue 162.
-
-Todo o conteúdo desse site está publicado sob a licença  
-Creative Commons Atribuição-SemDerivações 3.0 Brasil.

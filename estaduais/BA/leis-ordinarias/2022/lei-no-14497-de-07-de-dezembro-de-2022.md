@@ -25,5 +25,3 @@ Declara de utilidade pública o INSTITUTO TANIA TOKO XATLE, com sede e foro no m
 Deputado ADOLFO MENEZES
 
 Presidente
-
-&lt;div class="field

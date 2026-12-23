@@ -81,5 +81,3 @@ Secretário da Educação
 Tereza Cristina Paim Xavier Carvalho
 
 Secretária da Saúde em exercício
-
-&lt;div class="field

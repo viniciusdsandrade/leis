@@ -49,5 +49,3 @@ Vigência a partir de 1º de maio de 2025
 | Técnico Administrativo | 60% |
 | Auxiliar Administrativo | 60% |
 | Analista Técnico | 30% |
-
-&lt;div class="field

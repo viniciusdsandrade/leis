@@ -435,5 +435,3 @@ Secretário de Ciência, Tecnologia e Inovação
 Luís Maurício Bacellar Batista
 
 Secretário de Turismo
-
-&lt;div class="field

@@ -254,5 +254,3 @@ Secretária da Saúde em exercício
 | GID |  |  |  |  |  |  |  |  |
 | Mínima | Máxima |  |  |  |  |  |  |  |
 | 3.282,42 | 4.737,73 |  |  |  |  |  |  |  |
-
-&lt;div class="field

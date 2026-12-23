@@ -29,5 +29,3 @@ JURACY MAGALHÃES
 Governador
 
 Arthur César Berenguer
-
-&lt;div class="field

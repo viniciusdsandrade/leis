@@ -39,5 +39,3 @@ Secretário de Infraestrutura
 João Leão
 
 Secretário do Planejamento
-
-&lt;div class="field

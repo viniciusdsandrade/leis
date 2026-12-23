@@ -33,5 +33,3 @@ Governador
 Carlos Mello
 
 Secretário da Casa Civil em exercício
-
-&lt;div class="field

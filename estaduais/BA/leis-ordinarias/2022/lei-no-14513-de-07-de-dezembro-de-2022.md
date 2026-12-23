@@ -25,5 +25,3 @@ Declara de utilidade pública a ASSOCIAÇÃO E CRECHE SILDUDU, com sede e foro n
 Deputado ADOLFO MENEZES
 
 Presidente
-
-&lt;div class="field

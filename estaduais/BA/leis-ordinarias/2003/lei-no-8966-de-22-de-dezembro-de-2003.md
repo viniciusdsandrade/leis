@@ -575,5 +575,3 @@ Anexos de acordo com a Lei nº 14.589 de 15 de agosto de 2023.
 | Oficial Administrativo II | 56 |  |  |
 | Assessor Técnico Jurídico de Promotoria | 500 |  |  |
 | CMP - 1 | Oficial Administrativo I | 52 | 928,55 |
-
-&lt;div class="field

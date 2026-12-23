@@ -25,5 +25,3 @@ Declara de utilidade pública a ASSOCIAÇÃO CULTURAL DE CAPOEIRA MESTRES DO AMA
 Deputado ADOLFO MENEZES
 
 Presidente
-
-&lt;div class="field

@@ -1167,5 +1167,3 @@ Secretário de Turismo em exercício
 Nestor Duarte Guimarães Neto
 
 Secretário de Administração Penitenciária e Ressocialização
-
-&lt;div class="field

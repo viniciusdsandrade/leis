@@ -65,5 +65,3 @@ Deputado MARCELINHO VEIGA
 Deputado SAMUEL JÚNIOR
 
 2º Secretário
-
-&lt;div class="field

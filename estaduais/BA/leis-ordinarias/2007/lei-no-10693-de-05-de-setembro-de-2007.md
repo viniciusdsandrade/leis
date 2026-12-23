@@ -59,5 +59,3 @@ Secretária da Justiça, Cidadania e Direitos Humanos
 Manoel Vitório da Silva Filho
 
 Secretário da Administração
-
-&lt;div class="field

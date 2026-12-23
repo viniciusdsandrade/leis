@@ -31,5 +31,3 @@ Governador
 Rui Costa
 
 Secretário da Casa Civil
-
-&lt;div class="field

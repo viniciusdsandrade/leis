@@ -137,5 +137,3 @@ Secretário da Casa Civil em exercício
 Fábio Vilas-Boas Pinto
 
 Secretário da Saúde
-
-&lt;div class="field

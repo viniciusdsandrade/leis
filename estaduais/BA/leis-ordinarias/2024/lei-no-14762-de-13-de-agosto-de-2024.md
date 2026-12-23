@@ -125,5 +125,3 @@ Secretário de Relações Institucionais em exercício
 Rowenna dos Santos Brito
 
 Secretária da Educação em exercício
-
-&lt;div class="field

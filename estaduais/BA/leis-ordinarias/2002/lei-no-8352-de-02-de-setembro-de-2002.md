@@ -424,5 +424,3 @@ Secretário de Governo
 Ana Lúcia Barbosa Castelo Branco
 
 Secretária da Educação
-
-&lt;div class="field

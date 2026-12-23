@@ -261,5 +261,3 @@ Secretário da Administração
 | Geoambientais | Biologia; Geologia; Engenharia Sanitária e Ambiental; Geografia; Meteorologia; Engenharia Cartográfica; Engenharia de Agrimensura. |
 | Informações Estatísticas | Economia; Matemática; Estatística. |
 | Documentação e Disseminação de Informações | Ciência da Computação; Processamento de dados; Administração; Biblioteconomia; Comunicação Social; Sistemas de Informação. |
-
-&lt;div class="field

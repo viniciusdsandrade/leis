@@ -29,18 +29,3 @@ PALÁCIO DO GOVERNO DO ESTADO DA BAHIA, em 03 de julho de 1959.
 Diário Oficial de 04/07/1959.
 
 A Lei nº 1.136, de 03 de julho de 1959 saiu sem assinatura. Deverá depois de Palácio do Governo do Estado da Bahia, em 3 de julho de 1959, se ler: JURACY MAGALHÃES - Aliomar Baleeiro - Vieira de Mello.
-
-**Casa Civil | Estado da Bahia**
-
-3ª Avenida, nº 390, Centro Administrativo da Bahia - Salvador - Bahia
-
-CEP: 41.745-005
-
-Horário de funcionamento: De segunda à sexta-feira das 08:30 às 12:00 e 13:30 às 18:00h
-
-Email: ciled@casacivil.ba.gov.br
-
-Exerça sua cidadania. Fale com a Ouvidoria, ligue 162.
-
-Todo o conteúdo desse site está publicado sob a licença  
-Creative Commons Atribuição-SemDerivações 3.0 Brasil.

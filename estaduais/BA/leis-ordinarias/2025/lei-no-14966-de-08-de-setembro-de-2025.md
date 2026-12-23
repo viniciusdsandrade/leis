@@ -165,5 +165,3 @@ Secretário do Planejamento
 | 14 | 70% |
 
 (\*) O resultado da aplicação do percentual deve ser arredondado para o número inteiro imediatamente superior.
-
-&lt;div class="field

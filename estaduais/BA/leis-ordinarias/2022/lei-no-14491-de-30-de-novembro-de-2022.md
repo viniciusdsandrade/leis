@@ -132,5 +132,3 @@ Secretário da Educação em exercício
 | 20 | Serrinha |
 | 21 | Teixeira de Freitas |
 | 22 | Vitória da Conquista |
-
-&lt;div class="field

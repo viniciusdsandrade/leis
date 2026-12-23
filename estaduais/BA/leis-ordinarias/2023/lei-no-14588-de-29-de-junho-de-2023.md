@@ -121,5 +121,3 @@ Secretário de Justiça e Direitos Humanos
 Adélia Maria Carvalho de Melo Pinheiro
 
 Secretária da Educação
-
-&lt;div class="field

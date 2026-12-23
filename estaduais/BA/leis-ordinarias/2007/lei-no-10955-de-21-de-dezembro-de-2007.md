@@ -824,5 +824,3 @@ Secretário de Desenvolvimento Social e Combate à Pobreza
 | Assistente IV | DAI-5 | 03 |
 | Secretário Administrativo I | DAI-5 | 09 |
 | Secretário Administrativo II | DAI-6 | 10 |
-
-&lt;div class="field

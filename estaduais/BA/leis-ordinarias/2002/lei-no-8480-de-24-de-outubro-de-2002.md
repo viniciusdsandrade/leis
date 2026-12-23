@@ -133,18 +133,3 @@ Tabela de Vencimentos ? 40 Horas
 | 2 | 447,72 | 501,72 | 561,72 | 629,72 | 705,72 | 791,72 |
 | 3 | 640,00 | 774,00 | 936,00 | 1.132,00 | 1.370,00 | 1.656,00 |
 | 4 | 768,00 | 928,00 | 1.122,00 | 1.356,00 | 1.638,00 | 1.980,00 |
-
-**Casa Civil | Estado da Bahia**
-
-3ª Avenida, nº 390, Centro Administrativo da Bahia - Salvador - Bahia
-
-CEP: 41.745-005
-
-Horário de funcionamento: De segunda à sexta-feira das 08:30 às 12:00 e 13:30 às 18:00h
-
-Email: ciled@casacivil.ba.gov.br
-
-Exerça sua cidadania. Fale com a Ouvidoria, ligue 162.
-
-Todo o conteúdo desse site está publicado sob a licença  
-Creative Commons Atribuição-SemDerivações 3.0 Brasil.

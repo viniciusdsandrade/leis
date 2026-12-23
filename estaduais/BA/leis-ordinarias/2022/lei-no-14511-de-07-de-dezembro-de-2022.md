@@ -25,5 +25,3 @@ Declara de utilidade pública o IPFER - INSTITUTO PATAS E FOCINHOS DE ENTRE RIOS
 Deputado ADOLFO MENEZES
 
 Presidente
-
-&lt;div class="field

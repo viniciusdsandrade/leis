@@ -305,5 +305,3 @@ Secretária da Casa Civil
 Valmir Carlos da Assunção
 
 Secretário de Desenvolvimento Social e Combate à Pobreza
-
-&lt;div class="field

@@ -204,5 +204,3 @@ ANEXO ÚNICO
 | de 40 a 49 anos | 271,55 |
 | de 50 a 59 anos | 362,10 |
 | a partir de 60 anos | 485,26 |
-
-&lt;div class="field

@@ -403,5 +403,3 @@ Secretário da Agricultura, Pecuária, Irrigação, Pesca e Aquicultura
 Osni Cardoso de Araújo
 
 Secretário de Desenvolvimento Rural
-
-&lt;div class="field

@@ -127,5 +127,3 @@ Secretário da Fazenda
 João Leão
 
 Secretário de Desenvolvimento Econômico
-
-&lt;div class="field

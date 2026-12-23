@@ -36,7 +36,9 @@ class Unir(unittest.TestCase):
                               ("o Decreto-", "lei nº 1"): "o Decreto-lei nº 1", ("aplica-", "se a regra"): "aplica-se a regra",
                               ("mantê-", "los em dia"): "mantê-los em dia", ("a SECRE-", "TARIA de"): "a SECRETARIA de",
                               ("inciso II-", "a multa"): "inciso II- a multa", ("Campinas-", "São Paulo"): "Campinas- São Paulo",
-                              ("sem hífen", "no fim"): "sem hífen no fim", ("a mão-de-", "obra local"): "a mão-de-obra local"}.items():
+                              ("sem hífen", "no fim"): "sem hífen no fim", ("a mão-de-", "obra local"): "a mão-de-obra local",
+                              ("aplicando-se-", "lhes o disposto"): "aplicando-se-lhes o disposto", ("as pré-", "condições"): "as pré-condições",
+                              ("o pré-", "dio"): "o prédio"}.items():
             with self.subTest(a=a):
                 self.assertEqual(unir(a, b), certo)
 

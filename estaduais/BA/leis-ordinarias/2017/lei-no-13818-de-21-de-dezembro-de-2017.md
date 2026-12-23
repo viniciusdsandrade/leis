@@ -84,18 +84,3 @@ Tabela 1.1 - Detalhamento dos Subtrechos Homogêneos de Projeto do Sistema Rodov
 | 17 | ENTR BR 330 (AC GENTIO DO OURO) - BARRA (MARGEM OESTE DO RIO SÃO FRANCISCO) | 194,4 | 146,4 | 48,0 |
 | SUBTOTAL BA-160 | 85,5 |  |  |  |
 | TOTAL GERAL | 546,6 |  |  |  |
-
-**Casa Civil | Estado da Bahia**
-
-3ª Avenida, nº 390, Centro Administrativo da Bahia - Salvador - Bahia
-
-CEP: 41.745-005
-
-Horário de funcionamento: De segunda à sexta-feira das 08:30 às 12:00 e 13:30 às 18:00h
-
-Email: ciled@casacivil.ba.gov.br
-
-Exerça sua cidadania. Fale com a Ouvidoria, ligue 162.
-
-Todo o conteúdo desse site está publicado sob a licença  
-Creative Commons Atribuição-SemDerivações 3.0 Brasil.

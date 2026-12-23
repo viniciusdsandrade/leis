@@ -29,6 +29,7 @@ import numeracao_word
 import planilha_word
 import tabelas_word
 import caracteres_invisiveis
+import rodape_do_portal
 import colunas_pdf
 import hifen_de_linha
 import leiaute_ocr
@@ -334,7 +335,7 @@ def gravar(md_path, fonte_path, html_bruto, meta, corpo_md):
     if correcao := datas_conferidas()[1].get(os.path.relpath(md_path, RAIZ_ESTADUAIS)):
         meta, corpo_md = com_data_conferida(meta, corpo_md, correcao)
     meta = [(k, caracteres_invisiveis.limpar(windows1252.ler(sem_ligaduras(sem_html(v)) if k in DE_TEXTO else v)) if isinstance(v, str) and k != "fonte" else v) for k, v in meta]
-    corpo_md = caracteres_invisiveis.limpar(sem_ligaduras(windows1252.ler(corpo_md)))
+    corpo_md = rodape_do_portal.limpar(dict(meta).get("uf"), caracteres_invisiveis.limpar(sem_ligaduras(windows1252.ler(corpo_md))))
     os.makedirs(os.path.dirname(fonte_path), exist_ok=True)
     with gzip.open(fonte_path, "wb") as f:
         f.write(html_bruto if isinstance(html_bruto, bytes) else html_bruto.encode("utf-8"))

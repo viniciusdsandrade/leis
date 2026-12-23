@@ -362,18 +362,3 @@ ANEXO ÚNICO
 |  | Associação dos Amigos dos Bairros Conquistinha e São Luiz | 16.232.423/0001-77 |
 |  | Sindicato dos Trabalhadores Rurais de Vitória da Conquista | 14.239.479/0001-28 |
 | WANDERLEY | Associação dos Evangélicos de Wanderley | 04.331.284/0001-50 |
-
-**Casa Civil | Estado da Bahia**
-
-3ª Avenida, nº 390, Centro Administrativo da Bahia - Salvador - Bahia
-
-CEP: 41.745-005
-
-Horário de funcionamento: De segunda à sexta-feira das 08:30 às 12:00 e 13:30 às 18:00h
-
-Email: ciled@casacivil.ba.gov.br
-
-Exerça sua cidadania. Fale com a Ouvidoria, ligue 162.
-
-Todo o conteúdo desse site está publicado sob a licença  
-Creative Commons Atribuição-SemDerivações 3.0 Brasil.

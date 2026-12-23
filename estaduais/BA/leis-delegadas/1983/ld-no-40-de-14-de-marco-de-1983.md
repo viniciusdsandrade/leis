@@ -110,5 +110,3 @@ CARGOS EM COMISSÃO DA CASA MILITAR DO GABINETE DO GOVERNADOR
 | Diretor de Serviço | DAS-5 | 05 |
 | Diretor da Inspetoria Setorial de Finanças | DAS-5 | 01 |
 | Diretor Adjunto | DAS-4 | 04 |
-
-&lt;div class="field

@@ -166,5 +166,3 @@ Redação do Anexo único de acordo com o art. 5º da Lei nº 11.483, de 10 de j
 | PROCURADOR – CLASSE C | R$ 19.027,80 |
 | PROCURADOR – CLASSE B | R$ 17.695,85 |
 | PROCURADOR – CLASSE A | R$ 16.811,06 |
-
-&lt;div class="field

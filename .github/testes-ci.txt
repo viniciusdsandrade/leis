@@ -179,3 +179,4 @@ test_ordinais_do_ocr.py
 test_baixar_senado_publicacoes.py
 test_sigpub_extrair.py
 test_sigpub_montar.py
+test_rodape_do_portal.py

@@ -443,5 +443,3 @@ Secretário de Desenvolvimento Econômico
 Josias Gomes da Silva
 
 Secretário de Desenvolvimento Rural
-
-&lt;div class="field

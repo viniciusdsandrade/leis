@@ -32,18 +32,3 @@ Dispõe sobre o Quadro da Procuradoria Geral do Estado e dá outras providência
 **Art. 4º** - Vetado.
 
 **Art. 5º** - Aos integrantes da carreira de Procurador do Estado não serão deferidas percentagens ou participações pela execução da dívida ativa ou defesa dos interesses da Fazenda em processos de inventário ou outros de qualquer natureza em que o Estado figure como autor, réu, assistente ou oponente.
-
-**Casa Civil | Estado da Bahia**
-
-3ª Avenida, nº 390, Centro Administrativo da Bahia - Salvador - Bahia
-
-CEP: 41.745-005
-
-Horário de funcionamento: De segunda à sexta-feira das 08:30 às 12:00 e 13:30 às 18:00h
-
-Email: ciled@casacivil.ba.gov.br
-
-Exerça sua cidadania. Fale com a Ouvidoria, ligue 162.
-
-Todo o conteúdo desse site está publicado sob a licença  
-Creative Commons Atribuição-SemDerivações 3.0 Brasil.

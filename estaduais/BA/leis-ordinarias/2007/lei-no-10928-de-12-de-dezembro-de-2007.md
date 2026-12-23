@@ -104,18 +104,3 @@ Presidente
 | UBAIRA | Associação Assistencial Professora Isaura | 03.493.100/0001-95 |
 | VITORIA DA CONQUISTA | Movimento Cultural Ogum Xorokê | 03.290.375/0001-21 |
 | VITORIA DA CONQUISTA | Associação de Moradores, Agricultores Familiares e Trabalhadores Rurais do Povoado de Mãe Eliotéria e Lagoa do Batista | 07.521.907/0001-45 |
-
-**Casa Civil | Estado da Bahia**
-
-3ª Avenida, nº 390, Centro Administrativo da Bahia - Salvador - Bahia
-
-CEP: 41.745-005
-
-Horário de funcionamento: De segunda à sexta-feira das 08:30 às 12:00 e 13:30 às 18:00h
-
-Email: ciled@casacivil.ba.gov.br
-
-Exerça sua cidadania. Fale com a Ouvidoria, ligue 162.
-
-Todo o conteúdo desse site está publicado sob a licença  
-Creative Commons Atribuição-SemDerivações 3.0 Brasil.

@@ -127,18 +127,3 @@ Redação de acordo com o art. 4º da Lei nº 8.576, de 22 de janeiro de 2003: "
 7\. Fazenda Catuaba sito na zona urbana do Município de Jacobina - BA, medindo 60.000,00 m².
 
 Item 7 do Anexo II supresso pelo art. 4º da Lei nº 8.482, de 06 de novembro de 2002.
-
-**Casa Civil | Estado da Bahia**
-
-3ª Avenida, nº 390, Centro Administrativo da Bahia - Salvador - Bahia
-
-CEP: 41.745-005
-
-Horário de funcionamento: De segunda à sexta-feira das 08:30 às 12:00 e 13:30 às 18:00h
-
-Email: ciled@casacivil.ba.gov.br
-
-Exerça sua cidadania. Fale com a Ouvidoria, ligue 162.
-
-Todo o conteúdo desse site está publicado sob a licença  
-Creative Commons Atribuição-SemDerivações 3.0 Brasil.

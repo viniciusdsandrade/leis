@@ -107,5 +107,3 @@ Luiz Alberto Brasil de Souza
 Lauro da Silva Correia
 
 Álvaro Fernandes da Cunha
-
-&lt;div class="field

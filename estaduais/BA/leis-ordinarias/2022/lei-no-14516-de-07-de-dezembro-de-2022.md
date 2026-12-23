@@ -25,5 +25,3 @@ Declara de utilidade pública o INSTITUTO KIRIUS, com sede e foro no município 
 Deputado ADOLFO MENEZES
 
 Presidente
-
-&lt;div class="field

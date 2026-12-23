@@ -225,5 +225,3 @@ Coordenador IV
 DAI-5
 
 37
-
-&lt;div class="field

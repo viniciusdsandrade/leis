@@ -654,18 +654,3 @@ Presidente
 | VITÓRIA DA CONQUISTA | Movimento Cultural Ogun Xoroké | 03.290.375/0001-21 |
 | VITÓRIA DA CONQUISTA | Pastoral da Saúde da Paróquia Nossa Senhora Aparecida | 01.677.718/0001-80 |
 | VITÓRIA DA CONQUISTA | Pólo Sindical da Região Sudoeste do Estado da Bahia | 01.385.170/0001-02 |
-
-**Casa Civil | Estado da Bahia**
-
-3ª Avenida, nº 390, Centro Administrativo da Bahia - Salvador - Bahia
-
-CEP: 41.745-005
-
-Horário de funcionamento: De segunda à sexta-feira das 08:30 às 12:00 e 13:30 às 18:00h
-
-Email: ciled@casacivil.ba.gov.br
-
-Exerça sua cidadania. Fale com a Ouvidoria, ligue 162.
-
-Todo o conteúdo desse site está publicado sob a licença  
-Creative Commons Atribuição-SemDerivações 3.0 Brasil.
