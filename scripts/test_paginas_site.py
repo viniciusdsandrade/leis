@@ -1,4 +1,7 @@
 """Testes das páginas estáticas do site: o texto da norma em HTML (marcacao_site.py) e o que paginas_site.py escreve."""
+import base64
+import gzip
+import hashlib
 import json
 import os
 import re
@@ -27,7 +30,7 @@ def texto(corpo, **mais):
 
 
 def sem_etiquetas(html):
-    return re.sub(r"\s+", " ", marcacao.html.unescape(re.sub(r"<[^>]+>", " ", html))).strip()
+    return re.sub(r"\s+", " ", marcacao.html.unescape(re.sub(r"<style>.*?</style>|<[^>]+>", " ", html))).strip()
 
 
 class TextoSeguro(unittest.TestCase):
@@ -56,7 +59,7 @@ class Cpf(unittest.TestCase):
         for antes, depois in (("111.444.777-35", "•••.444.777-••"), ("CPF nº 111.444.777-00", "CPF nº •••.444.777-••"), ("CPF 11144477735", "CPF •••444777••"), ("CNPJ 11.144.477/0001-35", None),
                               ("processo 111.444.777-00", None), ("R$ 111.444.777,35", None), ("item 1.111.444.777-35", None)):
             with self.subTest(antes):
-                self.assertEqual(paginas_site.ocultar_cpf(antes), depois or antes)
+                self.assertEqual(marcacao.ocultar_cpf(antes), depois or antes)
 
 
 class EstruturaDoTexto(unittest.TestCase):
@@ -116,6 +119,13 @@ class MesmaRegraDoLeitor(unittest.TestCase):
                 [{"r": ""}, "Lei nº 1"], [{"r": "?"}, "Decreto nº 1"], [{"r": "?"}, "Lei nº 1"], [{"a": ""}, "Decreto nº 1"], [{"t": "", "o": ""}, "Medida Provisória nº 1"], [{"g": ""}, "Lei nº 1"]]
         self.assertEqual([[paginas_site.descrever_atos(a, passiva, t) for passiva in (False, True)] for a, t in atos],
                          no_site(["relações"], "process.stdout.write(JSON.stringify(entrada.map(function (x) { return [descreverAtos(x[0], false, x[1]), descreverAtos(x[0], true, x[1])]; })));", atos))
+
+    def test_o_cpf(self):
+        textos = ["Pensão a Fulana, CPF 111.444.777-35.", "111.444.777-35 111.444.777-35", "1.111.444.777-35", "CPF nº 111.444.777-00 e processo 111.444.777-00", "processo nº 222.444.777-00", "cpf: 11144477735",
+                  "CPF/MF sob o nº 111.444.777 – 35;111.444.777/35", "CNPJ 11.144.477/0001-35", "R$ 111.444.777,35", "111.444.777-350", "CPF nº " + "x" * 40 + " 111.444.777-00", "000.000.000-00", "C.P.F. nº 111444777-35", "CPF 111 444 777 - 35", "CPF nº 111.444.77735", "NIT 11144477735", "CPF: 123, de 1990"]
+        esperado = [marcacao.ocultar_cpf(t) for t in textos]
+        self.assertEqual(sum("•" in t for t in esperado), 9)
+        self.assertEqual(esperado, no_site(["CPF"], "process.stdout.write(JSON.stringify(entrada.map(ocultarCpf)));", textos))
 
     def test_o_que_a_fonte_riscou(self):
         blocos = [["Art. 1º Antigo.", ""], ["Art. 1º Novo.", None], ["Art. 2º Revogado. (Revogado pela Lei nº 9, de 2020)", "(Revogado pela Lei nº 9, de 2020)"], ["§ 1º Antigo.", ""], ["§ 1º Novo.", None],
@@ -297,6 +307,8 @@ ACERVO = {
     "federal/leis-ordinarias/2021/lei-14200-2021-06-01.md":
         cabecalho(titulo="Lei nº 14.200 </title><script>alert(1)</script>", tipo="Lei Ordinária", numero="14200", data="2021-06-01",
                   ementa='"><img src=x onerror=alert(1)> e </script><script>alert(2)</script>', fonte="javascript:alert(1)") + "Art. 1º Texto. <script>alert(3)</script>" + RESTO,
+    "reguladores/anvisa/resolucoes/2020/rdc-2-2020.md":
+        cabecalho(titulo="RDC nº 2/2020", tipo="Resolução", numero="2", data="2020-03-01", ementa="Indefere o pedido de Fulana, CPF nº 111.444.777-35.") + "Art. 1º Fica indeferido.",
     CARAMELO + ".md": cabecalho(titulo="Lei nº 18.389 de 22/01/2026", tipo="Lei Ordinária", numero="18389", data="2026-01-22", ementa="Declara de interesse cultural o vira-lata caramelo.", fonte=FONTE)
     + "Artigo 1º - Fica declarada." + RESTO,
     "estaduais/SP/constituicao/constituicao-1989.md":
@@ -450,6 +462,29 @@ class SitePronto(unittest.TestCase):
                 for dados in re.findall(r'<script type="application/ld\+json">(.*?)</script>', self.paginas[caminho], re.S):
                     self.assertEqual(json.loads(dados)["@context"], "https://schema.org")
 
+    def test_a_politica_de_cada_pagina(self):
+        """Com a CSP, o navegador recusaria em silêncio o que estivesse embutido no HTML: aqui nada pode estar, a não ser o que ela mesma libera."""
+        for caminho, html in self.paginas.items():
+            if 'http-equiv="refresh"' in html:
+                continue
+            with self.subTest(caminho):
+                politica = re.search(r'<meta charset="utf-8">\n<meta http-equiv="Content-Security-Policy" content="([^"]+)">', html)[1]
+                self.assertIn("default-src 'none'; script-src 'self'", politica)
+                self.assertNotIn("unsafe", politica)
+                self.assertNotRegex(html, r"<[a-z][^<>]*\s(?:style|on[a-z]+)=")
+                for codigo in re.findall(r"<(?:script|style)>(.*?)</(?:script|style)>", html, re.S):
+                    self.assertIn(base64.b64encode(hashlib.sha256(codigo.encode()).digest()).decode(), politica)
+
+    def test_nenhum_arquivo_traz_cpf_inteiro(self):
+        lidos = 0
+        for raiz, _dirs, arquivos in os.walk(self.saida):
+            for nome in arquivos:
+                with open(os.path.join(raiz, nome), "rb") as f:
+                    dados = f.read()
+                lidos += 1
+                self.assertNotIn(b"111.444.777-35", gzip.decompress(dados) if nome.endswith(".gz") else dados, nome)
+        self.assertGreater(lidos, 50)
+
     def test_a_pagina_de_uma_norma(self):
         html = self.paginas[CDC + ".html"]
         lei = json.loads(re.search(r'<script type="application/ld\+json">(.*?)</script>', html, re.S)[1])["@graph"][0]
@@ -556,7 +591,7 @@ class SitePronto(unittest.TestCase):
         capa = self.paginas["index.html"]
         self.assertNotRegex(capa, r"<!--\w+-->")
         visivel = sem_etiquetas(capa)
-        for trecho in ("14 normas, cada uma com o link", "O vira-lata caramelo está na lei", "Posso devolver?", "Código de Defesa do Consumidor", "Atos de agências", "De 1943 a 2026"):
+        for trecho in ("15 normas, cada uma com o link", "O vira-lata caramelo está na lei", "Posso devolver?", "Código de Defesa do Consumidor", "Atos de agências", "De 1943 a 2026"):
             self.assertIn(trecho, visivel)
         self.assertNotIn("Código que não está neste acervo", visivel)
         self.assertIn(f'href="{CDC}#art-49"', capa)

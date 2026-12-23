@@ -58,6 +58,8 @@ from xml.sax.saxutils import escape
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.append(os.path.join(RAIZ, "scripts"))  # python3 -I não procura módulos na pasta do script
+from marcacao_site import ocultar_cpf  # noqa: E402
+
 AREAS = {  # as pastas do acervo, na ordem em que o site as mostra, e o que há em cada uma
     "federal": "Leis, decretos, decretos-leis, medidas provisórias, emendas e atos institucionais, de 1808 a hoje.",
     "estaduais": "Constituições e legislação das 27 unidades da federação.",
@@ -1406,7 +1408,7 @@ def gerar(args):
                 reg = extrair(bruto.decode("utf-8", "replace"), nome)
                 novos[guardado] = reg
             usados[guardado] = reg
-            reg = [titulo_legivel(reg[0]), *reg[1:]]
+            reg = [ocultar_cpf(titulo_legivel(reg[0])), ocultar_cpf(reg[1]), *reg[2:]]
             titulo, resumo, data, numero, tipo, marcas, municipio = reg
             if caminho in pendentes:
                 marcas |= PENDENTE

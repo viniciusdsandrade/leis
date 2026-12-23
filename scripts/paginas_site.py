@@ -20,8 +20,10 @@ Site.serve), para nenhum endereço sumir de um dia para o outro, e LIMITE_DAS_PA
 
 Todo endereço público sai de og:url, em site/index.html: mudar de domínio é mudar essa linha.
 """
+import base64
 import collections
 import datetime
+import hashlib
 import json
 import math
 import os
@@ -37,7 +39,7 @@ EM_LETRAS_NORMAIS = "A fonte a publica em maiúsculas. Aqui ela está em letras 
 TEM_PAGINA = 16              # marca, na lista da pasta, da norma que tem página própria (as outras marcas estão em catalogo_site.py)
 LIMITE_DO_SITE = 950_000_000  # bytes do site inteiro; o GitHub Pages aceita até 1 GB
 LIMITE_DAS_PAGINAS = 700_000_000  # e o das páginas: o que sobra é para o catálogo crescer sem tirar página do ar
-CASCA, PESO_DO_TEXTO = 9700, 1.21  # quanto pesa uma página: o que cerca o texto, em bytes, e o texto em HTML para cada byte em Markdown (medidos)
+CASCA, PESO_DO_TEXTO = 9950, 1.21  # quanto pesa uma página: o que cerca o texto, em bytes, e o texto em HTML para cada byte em Markdown (medidos)
 MINIMO_DE_TEXTO = 200        # caracteres: abaixo disso a fonte não trouxe o texto, e a página não teria o que mostrar
 ARTIGOS_DE_LEI_ORGANICA = 30  # as câmaras cadastram com esse tipo emendas, leis comuns e até portarias; a menor de verdade tem 36 artigos
 RELACOES_MINIMAS = 3         # normas que mudam, regulamentam ou citam outra: o corte das federais antigas
@@ -122,19 +124,6 @@ def com_ponto(numero):
     return numero_br(int(m[1])) + m[2].upper() if m and int(m[1]) else None
 
 
-CPF = re.compile(r"(?<![\d.])(\d{3})\.(\d{3})\.(\d{3})(\s?[-–/]\s?)(\d{2})(?!\d)")
-CPF_SEM_PONTOS = re.compile(r"(\bCPF\b\D{0,20})(\d{3})(\d{6})(\d{2})(?!\d)", re.I)
-
-
-def ocultar_cpf(s):
-    """"•••.456.789-••": a lei de homenagem ou de pensão traz às vezes o CPF de alguém, que não precisa ir parar num buscador."""
-    def trocar(m):
-        d = [int(x) for x in m[1] + m[2] + m[3] + m[5]]
-        valido = all(sum(n * peso for n, peso in zip(d, range(k + 1, 1, -1))) * 10 % 11 % 10 == d[k] for k in (9, 10))
-        return f"•••.{m[2]}.{m[3]}{m[4]}••" if valido or re.search(r"\bcpf\b", m.string[max(0, m.start() - 40):m.start()], re.I) else m[0]
-    return CPF_SEM_PONTOS.sub(r"\1•••\3••", CPF.sub(trocar, s))
-
-
 ETIQUETA_SOLTA = re.compile(r"</?[a-z][a-z0-9]*(?:\s[^<>]*)?/?>|<[a-z][^<>]*$", re.I)
 
 
@@ -145,7 +134,7 @@ def sem_marcas(s):
         s = ETIQUETA_SOLTA.sub("", s)
     if "&" in s:
         s = marcacao.ENTIDADE.sub(lambda m: marcacao.html.unescape(m[0]), s)
-    return ocultar_cpf(" ".join(s.split()))
+    return marcacao.ocultar_cpf(" ".join(s.split()))
 
 
 def cortar(s, limite):
@@ -522,6 +511,15 @@ class Site:
 
     # ---- peças comuns
 
+    @staticmethod
+    def politica(scripts=(), estilos=(), imagens="", conexoes=""):
+        """A CSP: o navegador só roda script e estilo que venham do próprio site, ou os embutidos cujo conteúdo é exatamente este.
+
+        Num <meta> o navegador ignora frame-ancestors, que depende de cabeçalho do servidor."""
+        resumo = lambda textos: "".join(f" 'sha256-{base64.b64encode(hashlib.sha256(t.encode()).digest()).decode()}'" for t in textos)
+        return ('<meta http-equiv="Content-Security-Policy" content="default-src \'none\'; ' + f"script-src 'self'{resumo(scripts)}; style-src 'self'{resumo(estilos)}; font-src 'self'; "
+                f"img-src 'self'{imagens}; connect-src 'self'{conexoes}; manifest-src 'self'; form-action 'self'; base-uri 'none'\">")
+
     def cabeca(self, raiz, caminho, titulo, descricao, dados=None, tipo="website", extra="", imagem="og.png"):
         endereco = self.url + codificar(caminho)
         ld = f'<script type="application/ld+json">{self.json_seguro(dados)}</script>\n' if dados else ""
@@ -529,6 +527,7 @@ class Site:
 <html lang="pt-BR"{' class="com-barra"' if tipo == "article" else ""}>
 <head>
 <meta charset="utf-8">
+{self.politica()}
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>{e_(titulo)}</title>
 <meta name="description" content="{a_(descricao)}">
@@ -766,7 +765,7 @@ class Site:
         """O HTML da página de uma norma, e a data para o mapa do site."""
         c, raiz = self.c, "../" * n.caminho.count("/")
         campos, inteiro = self.textos[n.caminho]
-        corpo = ocultar_cpf(inteiro)
+        corpo = marcacao.ocultar_cpf(inteiro)
         partes = n.caminho.split("/")
         codigo = self.codigos.get(n.caminho)
         marcas = n.marcas
@@ -1074,7 +1073,8 @@ class Site:
         self.mapa["inicio"].append(("nasci", None))
 
     def painel(self, arvore, total):
-        """O acervo em números, com o gráfico parado. app.js põe no lugar o que responde ao toque: ver painelAcervo() e graficoDecadas()."""
+        """O acervo em números, com o gráfico parado, e o CSS com a altura das colunas dele: a CSP não aceita style no elemento. app.js põe no
+        lugar o que responde ao toque: ver painelAcervo() e graficoDecadas()."""
         soma, teto = collections.Counter(), int(self.data_commit[:4]) + 1
 
         def somar(no):
@@ -1092,21 +1092,25 @@ class Site:
         partes += [quantos(sum(len(uf.get("s", ())) for uf in areas["municipais"].get("s", ())), "município", "municípios")] if "municipais" in areas else []
         partes += [quantos(len(areas["reguladores"].get("s", ())), "órgão regulador", "órgãos reguladores")] if "reguladores" in areas else []
         decadas = [(d, sum(n for ano, n in soma.items() if ano // 10 * 10 == d)) for d in range(min(soma) // 10 * 10, max(soma) + 1, 10)] if soma else []
-        grafico = ""
+        grafico = alturas = ""
         if len(decadas) > 1:
             maximo, salto = max(n for _d, n in decadas), 5 if len(decadas) > 12 else 2 if len(decadas) > 6 else 1
             d, n = decadas[-1]
+            alturas = "".join(f".coluna:nth-child({k}) i{{height:{max(1.5, 100 * n_ / maximo) if n_ else 0:.4g}%}}" for k, (_d, n_) in enumerate(decadas, 1))
             grafico = (f'<figure class="grafico"><figcaption><span class="grafico-titulo">Normas por década</span><p class="grafico-leitura"><strong>Década de {d}</strong> · {quantos(n, "norma", "normas")}</p></figcaption>'
-                       '<div class="colunas" aria-hidden="true">' + "".join(f'<span class="coluna{" ativa" if x is decadas[-1] else ""}"><i style="height:{max(1.5, 100 * x[1] / maximo) if x[1] else 0:.4g}%"></i></span>' for x in decadas)
+                       '<div class="colunas" aria-hidden="true">' + "".join(f'<span class="coluna{" ativa" if x is decadas[-1] else ""}"><i></i></span>' for x in decadas)
                        + '</div><div class="colunas-eixo" aria-hidden="true">' + "".join(f"<span>{x[0] if k % salto == 0 else ''}</span>" for k, x in enumerate(decadas))
                        + '</div><details class="tabela-dados"><summary>Ver os números</summary><table><thead><tr><th scope="col">Década</th><th scope="col">Normas</th></tr></thead><tbody>'
                        + "".join(f'<tr><th scope="row">{d}</th><td>{numero_br(n)}</td></tr>' for d, n in decadas) + "</tbody></table></details></figure>")
         return (f'<aside class="painel" aria-label="O acervo em números"><p class="painel-rotulo">Normas no acervo</p><p class="painel-numero">{numero_br(total)}</p>'
-                f'<p class="painel-nota">{" · ".join(partes)}</p>{grafico}</aside>')
+                f'<p class="painel-nota">{" · ".join(partes)}</p>{grafico}</aside>'), alturas
 
     def capa(self, arvore, contagem, recentes, total):
         """Troca cada marca de site/index.html pelo que ela anuncia. O leitor (telaInicio, em app.js) usa a capa como a encontra."""
-        painel = self.painel(arvore, total)
+        painel, alturas = self.painel(arvore, total)
+        arquivo = os.path.join(self.saida, "index.html")
+        with open(arquivo, encoding="utf-8") as f:
+            html = f.read()
         por_slug = {d["slug"]: d for d in self.destaques["curiosidades"] + self.respondidas}
         descricao = (f"{numero_br(total)} normas do Brasil em Markdown, copiadas de fontes oficiais: Constituição, leis federais, estaduais e municipais, atos de órgãos reguladores e jurisprudência. "
                      "Cada arquivo traz título, tipo, número, data, ementa e o link da fonte.")
@@ -1121,7 +1125,9 @@ class Site:
         ordem = list(self.c.AREAS)
         qualidade = [(contagem.get("sem_vigor"), "sem vigor"), (contagem.get("ocr"), "por OCR"), (contagem.get("pendentes"), "com a integralidade pendente")]
         trocas = {
-            "dados": f'<link rel="canonical" href="{a_(self.url)}">\n<script type="application/ld+json">{self.json_seguro(dados)}</script>',
+            # o leitor, que mora na capa, busca o texto da norma no GitHub e mostra a imagem que ele traz da fonte
+            "politica": self.politica(re.findall(r"<script>(.*?)</script>", html, re.S), [alturas], " data: https:", " https://raw.githubusercontent.com"),
+            "dados": f'<style>{alturas}</style>\n<link rel="canonical" href="{a_(self.url)}">\n<script type="application/ld+json">{self.json_seguro(dados)}</script>',
             "atualizado": data_br(self.data_commit),
             "total": numero_br(total),
             "painel": painel,
@@ -1137,9 +1143,6 @@ class Site:
                              for f in sorted(arvore.get("s", ()), key=lambda f: ordem.index(f["n"]))),
             "qualidade": ": " + enumerar([f"{numero_br(n)} {o_que}" for n, o_que in qualidade if n]) if any(n for n, _o in qualidade) else "",
         }
-        arquivo = os.path.join(self.saida, "index.html")
-        with open(arquivo, encoding="utf-8") as f:
-            html = f.read()
         if set(re.findall(r"<!--(\w+)-->", html)) != set(trocas):
             raise SystemExit(f"site/index.html: as marcas da capa são {', '.join(sorted(trocas))}")
         self.gravar("index.html", re.sub(r"<!--(\w+)-->", lambda m: trocas[m[1]], html))

@@ -490,6 +490,27 @@
     return v.filter(function (x, k) { return x.length >= 2 && v.indexOf(x) === k; });
   }
 
+  // ---------------------------------------------------------------- CPF (espelho de ocultar_cpf() em scripts/marcacao_site.py)
+
+  // O texto vem do GitHub como a fonte o publicou; as listas e as páginas já chegam assim. Sem (?<!…), que o Safari só lê desde a versão 16.4.
+  var CPF = /(^|[^\d.])(\d{3})\.(\d{3})\.(\d{3})(\s?[-–\/]\s?)(\d{2})(?!\d)/g,
+    CPF_DE_OUTRO_JEITO = /(\bC\.?P\.?F\b\D{0,20})(\d{3})([. ]?\d{3}[. ]?\d{3}\s?[-–\/.]?\s?)(\d{2})(?!\d)/gi;
+
+  function cpfValido(numero) {
+    return [9, 10].every(function (k) {
+      for (var i = 0, soma = 0; i < k; i++) soma += numero[i] * (k + 1 - i);
+      return soma * 10 % 11 % 10 === Number(numero[k]);
+    });
+  }
+
+  function ocultarCpf(s) {
+    return s.replace(CPF, function (tudo, antes, a, b, c, traco, fim, onde) {
+      var inicio = onde + antes.length;
+      if (!cpfValido(a + b + c + fim) && !/\bc\.?p\.?f\b/i.test(s.slice(Math.max(0, inicio - 40), inicio))) return tudo;
+      return antes + '•••.' + b + '.' + c + traco + '••';
+    }).replace(CPF_DE_OUTRO_JEITO, '$1•••$3••');
+  }
+
   // ---------------------------------------------------------------- árvore
 
   function indexarArvore() {
@@ -1584,18 +1605,21 @@
   }
 
   function lerCabecalho(texto) {
-    var vazio = { campos: {}, ordem: [], corpo: texto };
-    if (texto.slice(0, 3) !== '---') return vazio;
+    function lido(campos, ordem, inteiro) {
+      var corpo = ocultarCpf(inteiro);
+      return { campos: campos, ordem: ordem, corpo: corpo, ocultouCpf: corpo !== inteiro };
+    }
+    if (texto.slice(0, 3) !== '---') return lido({}, [], texto);
     var re = /\n---[ \t]*\r?(?:\n|$)/g;
     re.lastIndex = 3;
     var m = re.exec(texto);
-    if (!m) return vazio;
+    if (!m) return lido({}, [], texto);
     var campos = {}, ordem = [];
     texto.slice(3, m.index).split(/\r?\n/).forEach(function (linha) {
       var c = /^([A-Za-z_][\w-]*):[ \t]?(.*)$/.exec(linha);
-      if (c) { campos[c[1]] = valorYaml(c[2]); ordem.push(c[1]); }
+      if (c) { campos[c[1]] = valorYaml(/^["']?https?:/.test(c[2]) ? c[2] : ocultarCpf(c[2])); ordem.push(c[1]); }
     });
-    return { campos: campos, ordem: ordem, corpo: texto.slice(m.index + m[0].length) };
+    return lido(campos, ordem, texto.slice(m.index + m[0].length));
   }
 
   var textos = [];                // as últimas normas lidas: voltar a uma delas não espera a rede
@@ -1794,6 +1818,7 @@
     }
     if (marcas & OCR) avisos.push(aviso('info', [el('strong', null, 'Texto lido por OCR. '), 'Veio de um documento escaneado e pode ter erros de reconhecimento: confira o original antes de citar.']));
     if (marcas & PENDENTE) avisos.push(aviso('', [el('strong', null, 'Pode estar incompleto. '), pendencia || 'O texto ainda não foi conferido por inteiro: pode faltar um anexo ou uma imagem.']));
+    if (lido.ocultouCpf) avisos.push(aviso('info', [el('strong', null, 'CPF com dígitos ocultos. '), 'Esta página esconde parte dos números de CPF que o texto oficial traz.']));
 
     // a Constituição não tem cabeçalho: a fonte dela é o link da primeira nota
     if (!c.fonte) c.fonte = (/^> Fonte: \[[^\]]*\]\((https?:\/\/[^)\s]+)\)/m.exec(corpoMd) || [])[1];
