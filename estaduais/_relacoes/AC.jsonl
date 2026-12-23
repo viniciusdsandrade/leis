@@ -47,7 +47,6 @@
 {"norma":"AC/leis-complementares/2000/lei-complementar-88-2000-id1679","altera":{"AC/leis-complementares/1983/lei-complementar-8-1983-id1746":[]}}
 {"norma":"AC/leis-complementares/2000/lei-complementar-89-2000-id1680","altera":{"AC/leis-complementares/2000/lei-complementar-88-2000-id1679":[],"AC/leis-complementares/1983/lei-complementar-8-1983-id1746":["Art. 145","Art. 146"]}}
 {"norma":"AC/leis-complementares/2001/lei-complementar-100-2001-id1691","altera":{"AC/leis-complementares/1997/lei-complementar-55-1997-id1775":[]}}
-{"norma":"AC/leis-complementares/2001/lei-complementar-90-2001-id1681","altera":{"AC/leis-ordinarias/1995/lei-ordinaria-1168-1995-id428":[]}}
 {"norma":"AC/leis-complementares/2001/lei-complementar-91-2001-id1682","altera":{"AC/leis-complementares/1999/lei-complementar-67-1999-id1785":["Art. 6, Caput","Art. 29, § 1","Art. 13","Art. 14","Art. 33","Art. 6, Inciso III","Art. 20","Art. 36"]},"acrescenta":{"AC/leis-complementares/1999/lei-complementar-67-1999-id1785":["Art. 9, § 3","Art. 33"]},"revoga":{"AC/leis-complementares/2000/lei-complementar-87-2000-id1678":[""]}}
 {"norma":"AC/leis-complementares/2001/lei-complementar-92-2001-id1683","altera":{"AC/leis-complementares/1999/lei-complementar-63-1999-id1781":[]},"acrescenta":{"AC/leis-complementares/1999/lei-complementar-63-1999-id1781":["Art. 90"]}}
 {"norma":"AC/leis-complementares/2001/lei-complementar-93-2001-id1684","altera":{"AC/leis-complementares/2000/lei-complementar-82-2000-id1675":[],"AC/leis-complementares/1993/lei-complementar-39-1993-id1765":["Art. 143"]}}
@@ -62,8 +61,6 @@
 {"norma":"AC/leis-complementares/2002/lei-complementar-107-2002-id1698","regulamenta":{"AC/constituicao/1989/constituicao-ac-casa-civil":["Art. 208"]}}
 {"norma":"AC/leis-complementares/2002/lei-complementar-108-2002-id1699","altera":{"AC/leis-complementares/2002/lei-complementar-105-2002-id1696":["Art. 15"]}}
 {"norma":"AC/leis-complementares/2002/lei-complementar-109-2002-id1700","altera":{"AC/leis-complementares/2000/lei-complementar-84-2000-id1671":["Art. 7","Art. 9","Art. 16","Art. 17","Art. 19","Art. 20","Art. 48"]}}
-{"norma":"AC/leis-complementares/2002/lei-complementar-110-2002-id1701","altera":{"AC/leis-complementares/1999/lei-complementar-67-1999-id1785":[]}}
-{"norma":"AC/leis-complementares/2002/lei-complementar-111-2002-id1702","altera":{"AC/leis-complementares/1999/lei-complementar-67-1999-id1785":[]}}
 {"norma":"AC/leis-complementares/2002/lei-complementar-112-2002-id1703","revoga":{"AC/leis-complementares/1988/lei-complementar-21-1988-id1759":[""]}}
 {"norma":"AC/leis-complementares/2002/lei-complementar-113-2002-id1704","altera":{"AC/leis-complementares/1997/lei-complementar-55-1997-id1775":["Art. 35"]}}
 {"norma":"AC/leis-complementares/2002/lei-complementar-115-2002-id1706","altera":{"AC/leis-complementares/1999/lei-complementar-63-1999-id1781":["Art. 73","Art. 74","Art. 82","Art. 84, Parágrafo Único"]}}
@@ -214,7 +211,7 @@
 {"norma":"AC/leis-complementares/2024/lc-461-2024-legis6005","altera":{"AC/leis-complementares/2006/lei-complementar-158-2006-id1931":[]}}
 {"norma":"AC/leis-complementares/2024/lc-471-2024-legis6112","altera":{"AC/leis-complementares/1994/lei-complementar-45-1994-id1769":[]}}
 {"norma":"AC/leis-complementares/2024/lc-475-2024-legis6185","altera":{"AC/leis-complementares/2006/lei-complementar-158-2006-id1931":[]}}
-{"norma":"AC/leis-complementares/2024/lc-478-2024-legis6210","altera":{"AC/leis-complementares/1993/lei-complementar-38-1993-id1764":[]},"revoga":{"AC/leis-complementares/1989/lei-complementar-25-1989-id1812":[""]}}
+{"norma":"AC/leis-complementares/2024/lc-478-2024-legis6210","altera":{"AC/leis-complementares/1993/lei-complementar-38-1993-id1764":[]}}
 {"norma":"AC/leis-complementares/2024/lc-481-2024-legis6244","altera":{"AC/leis-complementares/1997/lei-complementar-55-1997-id1775":[]}}
 {"norma":"AC/leis-complementares/2024/lc-484-2024-legis6255","altera":{"AC/leis-complementares/1993/lei-complementar-38-1993-id1764":[]}}
 {"norma":"AC/leis-complementares/2025/lc-501-2025-legis6611","altera":{"AC/leis-complementares/1994/lei-complementar-45-1994-id1769":[]}}
@@ -288,7 +285,6 @@
 {"norma":"AC/leis-ordinarias/1979/lei-ordinaria-681-1979-id1014","altera":{"AC/leis-ordinarias/1974/lei-ordinaria-531-1974-id1561":[]}}
 {"norma":"AC/leis-ordinarias/1979/lei-ordinaria-686-1979-id1019","altera":{"AC/leis-ordinarias/1979/lei-ordinaria-680-1979-id1013":["Art. 1, § 4"]}}
 {"norma":"AC/leis-ordinarias/1979/lei-ordinaria-688-1979-id1021","revoga":{"AC/leis-ordinarias/1966/lei-ordinaria-94-1966-id1060":["Art. 5","Art. 64"]}}
-{"norma":"AC/leis-ordinarias/1979/lei-ordinaria-697-1979-id1030","altera":{"AC/leis-ordinarias/1979/lei-ordinaria-688-1979-id1021":["Art. 5"]}}
 {"norma":"AC/leis-ordinarias/1980/lei-ordinaria-706-1980-id1142","altera":{"AC/leis-ordinarias/1979/lei-ordinaria-678-1979-id1011":["Art. 2"]}}
 {"norma":"AC/leis-ordinarias/1980/lei-ordinaria-712-1980-id1152","altera":{"AC/leis-ordinarias/1979/lei-ordinaria-688-1979-id1021":["Art. 7"]}}
 {"norma":"AC/leis-ordinarias/1980/lei-ordinaria-715-1980-id1158","altera":{"AC/leis-ordinarias/1975/lei-ordinaria-574-1975-id1064":["Art. 4"]}}
@@ -405,7 +401,6 @@
 {"norma":"AC/leis-ordinarias/2002/lei-ordinaria-1448-2002-id140","altera":{"AC/leis-ordinarias/2001/lei-ordinaria-1406-2001-id208":["Art. 1"]}}
 {"norma":"AC/leis-ordinarias/2002/lei-ordinaria-1461-2002-id153","altera":{"AC/leis-ordinarias/2001/lei-ordinaria-1415-2001-id217":["Art. 3"]}}
 {"norma":"AC/leis-ordinarias/2002/lei-ordinaria-1465-2002-id157","altera":{"AC/leis-ordinarias/2001/lei-ordinaria-1394-2001-id196":["Art. 6"],"AC/leis-ordinarias/2001/lei-ordinaria-1413-2001-id215":["Art. 6","Art. 18"],"AC/leis-ordinarias/2001/lei-ordinaria-1417-2001-id219":["Art. 6","Art. 7"],"AC/leis-ordinarias/2001/lei-ordinaria-1418-2001-id220":["Art. 6","Art. 7"],"AC/leis-ordinarias/2001/lei-ordinaria-1419-2001-id221":["Art. 6","Art. 7"]}}
-{"norma":"AC/leis-ordinarias/2002/lei-ordinaria-1466-2002-id158","altera":{"AC/leis-ordinarias/1991/lei-ordinaria-1013-1991-id1875":[]}}
 {"norma":"AC/leis-ordinarias/2003/lei-ordinaria-1473-2003-id47","revoga":{"AC/leis-ordinarias/1997/lei-ordinaria-1224-1997-id288":[""]}}
 {"norma":"AC/leis-ordinarias/2003/lei-ordinaria-1483-2003-id77","altera":{"AC/leis-ordinarias/1995/lei-ordinaria-1169-1995-id429":["Art. 25"]},"acrescenta":{"AC/leis-ordinarias/1995/lei-ordinaria-1169-1995-id429":["Art. 25, Parágrafo Único"]}}
 {"norma":"AC/leis-ordinarias/2003/lei-ordinaria-1486-2003-id80","revoga":{"AC/leis-ordinarias/1999/lei-ordinaria-1282-1999-id1539":[""]}}
@@ -438,7 +433,6 @@
 {"norma":"AC/leis-ordinarias/2004/lei-ordinaria-1548-2004-id39","altera":{"AC/leis-ordinarias/2001/lei-ordinaria-1426-2001-id228":["Art. 9"]}}
 {"norma":"AC/leis-ordinarias/2004/lei-ordinaria-1549-2004-id40","altera":{"AC/leis-ordinarias/1992/lei-ordinaria-1033-1992-id469":["Art. 1"]}}
 {"norma":"AC/leis-ordinarias/2004/lei-ordinaria-1557-2004-id379","altera":{"AC/leis-ordinarias/2000/lei-ordinaria-1351-2000-id260":["Art. 1","Art. 2"]}}
-{"norma":"AC/leis-ordinarias/2004/lei-ordinaria-1564-2004-id386","altera":{"AC/leis-ordinarias/2000/lei-ordinaria-1340-2000-id249":[]}}
 {"norma":"AC/leis-ordinarias/2004/lei-ordinaria-1568-2004-id390","altera":{"AC/leis-ordinarias/1976/lei-ordinaria-588-1976-id1082":["Art. 1"]}}
 {"norma":"AC/leis-ordinarias/2004/lei-ordinaria-1570-2004-id392","altera":{"AC/leis-ordinarias/1992/lei-ordinaria-1030-1992-id466":["Art. 1"]}}
 {"norma":"AC/leis-ordinarias/2004/lei-ordinaria-1571-2004-id393","altera":{"AC/leis-ordinarias/1992/lei-ordinaria-1029-1992-id465":["Art. 1"]}}
@@ -553,7 +547,7 @@
 {"norma":"AC/leis-ordinarias/2009/lei-ordinaria-2155-2009-id3758","altera":{"AC/leis-ordinarias/2001/lei-ordinaria-1418-2001-id220":["Anexo I"],"AC/leis-ordinarias/2006/lei-ordinaria-1704-2006-id1904":[]}}
 {"norma":"AC/leis-ordinarias/2009/lei-ordinaria-2178-2009-id3779","altera":{"AC/leis-ordinarias/2008/lei-ordinaria-2009-2008-id3519":[]}}
 {"norma":"AC/leis-ordinarias/2010/l-2257-2010-legis424","altera":{"AC/leis-ordinarias/2004/lei-ordinaria-1566-2004-id388":["Art. 14, § 6"]}}
-{"norma":"AC/leis-ordinarias/2010/l-2271-2010-legis438","altera":{"AC/leis-ordinarias/2004/lei-ordinaria-1579-2004-id448":[]},"revoga":{"AC/leis-ordinarias/2001/lei-ordinaria-1421-2001-id223":[""]}}
+{"norma":"AC/leis-ordinarias/2010/l-2271-2010-legis438","altera":{"AC/leis-ordinarias/2004/lei-ordinaria-1579-2004-id448":[]}}
 {"norma":"AC/leis-ordinarias/2010/l-2275-2010-legis442","altera":{"AC/leis-ordinarias/2009/lei-ordinaria-2116-2009-id3700":["Art. 5"]}}
 {"norma":"AC/leis-ordinarias/2010/l-2278-2010-legis445","altera":{"AC/leis-ordinarias/2004/lei-ordinaria-1579-2004-id448":["Art. 1, § 2"]}}
 {"norma":"AC/leis-ordinarias/2010/l-2293-2010-legis460","altera":{"AC/leis-ordinarias/2008/lei-ordinaria-2024-2008-id3538":[]},"acrescenta":{"AC/leis-ordinarias/2008/lei-ordinaria-2024-2008-id3538":["Art. 4-A"]}}

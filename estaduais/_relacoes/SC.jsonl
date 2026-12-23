@@ -3201,7 +3201,7 @@
 {"norma":"SC/decretos/2022/dec-1736-2022-id52213","revoga":{"SC/decretos/2014/dec-2185-2014-id45769":[""]}}
 {"norma":"SC/decretos/2022/dec-1738-2022-id50432","altera":{"SC/decretos/2012/dec-1323-2012-id47172":["Anexo Único"]}}
 {"norma":"SC/decretos/2022/dec-1741-2022-id33690","altera":{"SC/decretos/2018/dec-1484-2018-id47970":["Art. 5"]}}
-{"norma":"SC/decretos/2022/dec-1768-2022-id52329","altera":{"SC/decretos/2011/dec-127-2011-id33749":["Art. 18"],"SC/decretos/2022/dec-1699-2022-id31789":[]},"acrescenta":{"SC/decretos/2022/dec-1699-2022-id31789":["Art. 5-A"]}}
+{"norma":"SC/decretos/2022/dec-1768-2022-id52329","altera":{"SC/decretos/2011/dec-127-2011-id33749":["Art. 18"],"SC/decretos/2022/dec-1699-2022-id31789":[]}}
 {"norma":"SC/decretos/2022/dec-1769-2022-id35093","altera":{"SC/decretos/2021/dec-1371-2021-id51821":["Art. 9"]}}
 {"norma":"SC/decretos/2022/dec-1780-2022-id36571","revoga":{"SC/decretos/2002/dec-3872-2002-id40368":[""]}}
 {"norma":"SC/decretos/2022/dec-1788-2022-id32849","altera":{"SC/decretos/2020/dec-559-2020-id30774":["Art. 4"]}}
@@ -4337,7 +4337,7 @@
 {"norma":"SC/leis-complementares/2025/lc-871-2025-id22834","altera":{"SC/leis-complementares/2019/lc-736-2019-id20386":["Art. 5","Anexo IX","Art. 22","Art. 25"]},"revoga":{"SC/leis-complementares/2023/lc-815-2023-id21902":["Art. 1, Parágrafo Único"]}}
 {"norma":"SC/leis-complementares/2025/lc-874-2025-id52669","altera":{"SC/leis-complementares/1993/lc-90-1993-id10516":["Anexo XXIV","Art. 34","Art. 36"]}}
 {"norma":"SC/leis-complementares/2025/lc-875-2025-id52870","altera":{"SC/leis-complementares/2021/lc-785-2021-id21353":["Art. 4","Anexo I"]}}
-{"norma":"SC/leis-complementares/2025/lc-876-2025-id52871","altera":{"SC/leis-complementares/2007/lc-380-2007-id15849":["Art. 8"],"SC/leis-ordinarias/2015/lei-16773-2015-id19314":[]},"acrescenta":{"SC/leis-ordinarias/2015/lei-16773-2015-id19314":["Art. 20-A"]}}
+{"norma":"SC/leis-complementares/2025/lc-876-2025-id52871","altera":{"SC/leis-complementares/2007/lc-380-2007-id15849":["Art. 8"],"SC/leis-ordinarias/2015/lei-16773-2015-id19314":[]}}
 {"norma":"SC/leis-complementares/2025/lc-877-2025-id52872","altera":{"SC/leis-complementares/2006/lc-345-2006-id15518":["Art. 10"]}}
 {"norma":"SC/leis-complementares/2025/lc-878-2025-id52873","altera":{"SC/leis-complementares/2012/lc-575-2012-id17993":[],"SC/leis-complementares/2018/lc-717-2018-id20140":["Anexo III","Anexo V","Anexo X"]}}
 {"norma":"SC/leis-complementares/2025/lc-879-2025-id52972","altera":{"SC/leis-complementares/2005/lc-306-2005-id15296":["Art. 4","Art. 12"],"SC/leis-ordinarias/2005/lei-13344-2005-id15052":["Art. 2","Art. 3","Art. 4","Art. 5","Art. 7"]}}
@@ -4345,7 +4345,7 @@
 {"norma":"SC/leis-complementares/2025/lc-882-2025-id53345","altera":{"SC/leis-complementares/2023/lc-831-2023-id22071":["Art. 5","Art. 6","Art. 8","Art. 10","Art. 14","Art. 15","Art. 18","Art. 20","Art. 22"]}}
 {"norma":"SC/leis-complementares/2025/lc-883-2025-id53346","altera":{"SC/leis-complementares/2022/lc-795-2022-id21363":["Art. 3","Art. 4"],"SC/leis-complementares/2008/lc-412-2008-id16358":["Art. 70"]}}
 {"norma":"SC/leis-complementares/2025/lc-885-2025-id53429","altera":{"SC/leis-complementares/2018/lc-724-2018-id20222":["Art. 1","Art. 3","Art. 5","Art. 7","Art. 8","Art. 11","Art. 13","Art. 18","Art. 21","Art. 23","Art. 38","Art. 42","Art. 49","Art. 50"],"SC/leis-complementares/2012/lc-582-2012-id18064":["Art. 1","Anexo I"],"SC/leis-ordinarias/2017/lei-17354-2017-id19985":["Art. 3"],"SC/leis-complementares/2019/lc-741-2019-id20438":["Art. 5","Art. 7","Art. 20","Art. 22-A","Art. 37","Art. 49","Art. 107"],"SC/leis-ordinarias/2025/lei-19383-2025-id52973":["Art. 18"]}}
-{"norma":"SC/leis-complementares/2025/lc-886-2025-id53480","altera":{"SC/leis-complementares/2019/lc-736-2019-id20386":["Art. 5, Inciso IV","Art. 23, § 5"]},"revoga":{"SC/leis-complementares/2025/lc-871-2025-id22834":["Art. 14"]}}
+{"norma":"SC/leis-complementares/2025/lc-886-2025-id53480","altera":{"SC/leis-complementares/2019/lc-736-2019-id20386":["Art. 5, Inciso IV","Art. 23, § 5"],"SC/leis-complementares/2025/lc-871-2025-id22834":[]},"revoga":{"SC/leis-complementares/2025/lc-871-2025-id22834":["Art. 14"]}}
 {"norma":"SC/leis-complementares/2025/lc-889-2025-id53624","altera":{"SC/resolucoes/2006/res-1-2006-id21627":["Art. 2"],"SC/leis-complementares/2015/lc-642-2015-id19112":[],"SC/leis-complementares/2023/lc-824-2023-id21911":["Art. 11"]}}
 {"norma":"SC/leis-complementares/2025/lc-891-2025-id53723","altera":{"SC/leis-complementares/2005/lc-317-2005-id15416":["Art. 4","Art. 5","Art. 7","Art. 14","Art. 20","Art. 24","Art. 34","Art. 99","Anexo II","Anexo III"],"SC/leis-complementares/2010/lc-485-2010-id17118":["Art. 1"],"SC/leis-complementares/2021/lc-780-2021-id21348":["Art. 1","Art. 2"],"SC/leis-ordinarias/2025/lei-19398-2025-id53109":["Art. 2","Art. 5","Art. 18"],"SC/leis-ordinarias/2021/lei-18302-2021-id21297":["Art. 4","Art. 5","Art. 6","Art. 7","Art. 8","Art. 9","Art. 14","Art. 20"],"SC/leis-complementares/2009/lc-465-2009-id16949":[]},"revoga":{"SC/leis-complementares/2005/lc-317-2005-id15416":["Art. 103"],"SC/leis-complementares/2010/lc-485-2010-id17118":["Art. 1, Parágrafo Único"],"SC/leis-complementares/2021/lc-780-2021-id21348":["Art. 2, § 2"],"SC/leis-complementares/2021/lc-783-2021-id21351":["Art. 3"],"SC/leis-ordinarias/2021/lei-18302-2021-id21297":["Art. 14, § 2"]}}
 {"norma":"SC/leis-complementares/2025/lc-892-2025-id53724","altera":{"SC/leis-complementares/2019/lc-755-2019-id20637":["Art. 12, § 4"],"SC/leis-complementares/2022/lc-807-2022-id21872":["Art. 21"]},"acrescenta":{"SC/leis-complementares/2019/lc-755-2019-id20637":["Art. 12, § 5"]}}
@@ -6564,7 +6564,7 @@
 {"norma":"SC/leis-ordinarias/2024/lei-18917-2024-id52734","altera":{"SC/leis-ordinarias/2021/lei-18059-2021-id20856":["Art. 1","Art. 2"]}}
 {"norma":"SC/leis-ordinarias/2024/lei-18918-2024-id52735","altera":{"SC/leis-ordinarias/2017/lei-17292-2017-id19914":["Art. 5"]}}
 {"norma":"SC/leis-ordinarias/2024/lei-18919-2024-id52737","altera":{"SC/leis-ordinarias/2018/lei-17565-2018-id20236":["Anexo I"]}}
-{"norma":"SC/leis-ordinarias/2024/lei-18920-2024-id22420","altera":{"SC/leis-complementares/2019/lc-741-2019-id20438":["Art. 37","Anexo III"],"SC/leis-ordinarias/2014/lei-16465-2014-id18950":[]},"acrescenta":{"SC/leis-ordinarias/2014/lei-16465-2014-id18950":["Art. 18-A"]}}
+{"norma":"SC/leis-ordinarias/2024/lei-18920-2024-id22420","altera":{"SC/leis-ordinarias/2014/lei-16465-2014-id18950":[],"SC/leis-complementares/2019/lc-741-2019-id20438":["Art. 37","Anexo III"]},"acrescenta":{"SC/leis-ordinarias/2014/lei-16465-2014-id18950":["Art. 18-A"]}}
 {"norma":"SC/leis-ordinarias/2024/lei-18922-2024-id22423","altera":{"SC/leis-promulgadas/2015/leip-16722-2015-id19256":["Anexo Único"]}}
 {"norma":"SC/leis-ordinarias/2024/lei-18923-2024-id22424","altera":{"SC/leis-promulgadas/2015/leip-16720-2015-id19251":["Anexo I"]}}
 {"norma":"SC/leis-ordinarias/2024/lei-18924-2024-id22425","altera":{"SC/leis-ordinarias/2018/lei-17565-2018-id20236":["Anexo I"]}}

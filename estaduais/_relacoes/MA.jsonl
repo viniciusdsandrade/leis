@@ -702,7 +702,7 @@
 {"norma":"MA/leis-ordinarias/2017/lei-10725-2017","altera":{"MA/leis-ordinarias/2017/lei-10681-2017":["Art. 2"]}}
 {"norma":"MA/leis-ordinarias/2017/lei-10751-2017","revoga":{"MA/leis-ordinarias/2012/lei-9656-2012":["Anexo II"]}}
 {"norma":"MA/leis-ordinarias/2017/lei-10752-2017","altera":{"MA/leis-ordinarias/2016/lei-10505-2016":["Art. 1"]}}
-{"norma":"MA/leis-ordinarias/2017/lei-10755-2017","altera":{"MA/leis-ordinarias/2016/lei-10489-2016":["Art. 1, § 1"]},"revoga":{"MA/leis-ordinarias/2007/lei-8616-2007":[""]}}
+{"norma":"MA/leis-ordinarias/2017/lei-10755-2017","altera":{"MA/leis-ordinarias/2016/lei-10489-2016":["Art. 1, § 1"]}}
 {"norma":"MA/leis-ordinarias/2017/lei-10756-2017","altera":{"MA/leis-ordinarias/2008/lei-8912-2008":[]},"revoga":{"MA/leis-ordinarias/2008/lei-8912-2008":["Art. 6, § 2"]}}
 {"norma":"MA/leis-ordinarias/2017/lei-10763-2017","altera":{"MA/leis-ordinarias/1976/lei-3754-1976":["Art. 1"]}}
 {"norma":"MA/leis-ordinarias/2017/lei-10765-2017","altera":{"MA/leis-ordinarias/2010/lei-9125-2010":[]}}
@@ -1028,7 +1028,7 @@
 {"norma":"MA/leis-ordinarias/2026/lei-12846-2026","altera":{"MA/leis-ordinarias/2015/lei-10213-2015":["Art. 53, Inciso XI"]}}
 {"norma":"MA/leis-ordinarias/2026/lei-12848-2026","altera":{"MA/leis-ordinarias/2020/lei-11206-2020":["Art. 4, Caput"]}}
 {"norma":"MA/leis-ordinarias/2026/lei-12862-2026","altera":{"MA/leis-ordinarias/2014/lei-10145-2014":["Art. 2"]}}
-{"norma":"MA/leis-ordinarias/2026/lei-12863-2026","altera":{"MA/leis-ordinarias/2002/lei-7799-2002":["Art. 35, § 4"]},"acrescenta":{"MA/leis-ordinarias/2002/lei-7799-2002":["Art. 35, § 6"]},"revoga":{"MA/leis-ordinarias/2020/lei-11382-2020":["Art. 2, § 2"]}}
+{"norma":"MA/leis-ordinarias/2026/lei-12863-2026","altera":{"MA/leis-ordinarias/2002/lei-7799-2002":["Art. 35, § 4"],"MA/leis-ordinarias/2020/lei-11382-2020":[]},"acrescenta":{"MA/leis-ordinarias/2002/lei-7799-2002":["Art. 35, § 6"]},"revoga":{"MA/leis-ordinarias/2020/lei-11382-2020":["Art. 2, § 2"]}}
 {"norma":"MA/leis-ordinarias/2026/lei-12873-2026","altera":{"MA/leis-complementares/2009/lc-125-2009":["Anexo Único"]}}
 {"norma":"MA/leis-ordinarias/2026/lei-12890-2026","altera":{"MA/leis-ordinarias/2020/lei-11342-2020":["Art. 8, Caput","Art. 9","Art. 12, § 2","Art. 13, Caput","Art. 14","Art. 7","Art. 11","Art. 22","Art. 28, Parágrafo Único"]}}
 {"norma":"MA/leis-ordinarias/2026/lei-12891-2026","altera":{"MA/leis-ordinarias/2023/lei-12121-2023":["Anexo IV"]}}

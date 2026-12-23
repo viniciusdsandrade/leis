@@ -2593,7 +2593,7 @@
 {"norma":"PR/decretos/2025/dec-10949-2025-id368102","altera":{"PR/decretos/2017/dec-7871-2017-id182608":[]}}
 {"norma":"PR/decretos/2025/dec-10950-2025-id368105","altera":{"PR/decretos/2018/dec-11973-2018-id212796":[]}}
 {"norma":"PR/decretos/2025/dec-10951-2025-id368106","altera":{"PR/decretos/2022/dec-10086-2022-id259084":[]}}
-{"norma":"PR/decretos/2025/dec-10961-2025-id368259","altera":{"PR/decretos/2023/dec-3843-2023-id309098":[],"PR/decretos/2022/dec-11567-2022-id267375":[],"PR/decretos/2020/dec-5673-2020-id239188":[],"PR/decretos/2012/dec-6544-2012-id82096":[]},"acrescenta":{"PR/decretos/2013/dec-7462-2013-id89034":["Art. 7"]}}
+{"norma":"PR/decretos/2025/dec-10961-2025-id368259","altera":{"PR/decretos/2023/dec-3843-2023-id309098":[],"PR/decretos/2022/dec-11567-2022-id267375":[],"PR/decretos/2020/dec-5673-2020-id239188":[],"PR/decretos/2012/dec-6544-2012-id82096":[]}}
 {"norma":"PR/decretos/2025/dec-11063-2025-id369183","altera":{"PR/decretos/2025/dec-10590-2025-id365266":[],"PR/decretos/2023/dec-3434-2023-id305655":[]}}
 {"norma":"PR/decretos/2025/dec-11064-2025-id369185","altera":{"PR/decretos/2025/dec-10655-2025-id365952":[]}}
 {"norma":"PR/decretos/2025/dec-11197-2025-id369996","altera":{"PR/decretos/2025/dec-10731-2025-id366466":[]}}
@@ -3222,6 +3222,7 @@
 {"norma":"PR/leis-ordinarias/1971/lei-6188-1971-id9663","altera":{"PR/leis-ordinarias/1970/lei-6174-1970-id10297":["Art. 56"]}}
 {"norma":"PR/leis-ordinarias/1971/lei-6206-1971-id9773","altera":{"PR/leis-ordinarias/1969/lei-5982-1969-id11062":["Art. 9"]}}
 {"norma":"PR/leis-ordinarias/1971/lei-6248-1971-id10075","altera":{"PR/leis-ordinarias/1963/lei-4766-1963-id11478":["Art. 7"]}}
+{"norma":"PR/leis-ordinarias/1971/lei-6256-1971-id10225","revoga":{"PR/leis-ordinarias/1970/lei-6125-1970-id9975":[""]}}
 {"norma":"PR/leis-ordinarias/1972/lei-6290-1972-id9505","altera":{"PR/leis-ordinarias/1955/lei-2375-1955-id16141":[]}}
 {"norma":"PR/leis-ordinarias/1972/lei-6291-1972-id9544","altera":{"PR/leis-ordinarias/1970/lei-6174-1970-id10297":["Art. 53"]}}
 {"norma":"PR/leis-ordinarias/1972/lei-6306-1972-id9622","altera":{"PR/leis-ordinarias/1966/lei-5410-1966-id11619":["Art. 1"]}}
@@ -3801,7 +3802,7 @@
 {"norma":"PR/leis-ordinarias/2008/lei-15800-2008-id5639","altera":{"PR/leis-ordinarias/2006/lei-15329-2006-id506":["Art. 6"]}}
 {"norma":"PR/leis-ordinarias/2008/lei-15846-2008-id9134","altera":{"PR/leis-ordinarias/2003/lei-14277-2003-id5826":["Art. 263","Art. 264"]}}
 {"norma":"PR/leis-ordinarias/2008/lei-15847-2008-id9208","altera":{"PR/leis-ordinarias/2003/lei-14277-2003-id5826":["Art. 263"]}}
-{"norma":"PR/leis-ordinarias/2008/lei-15862-2008-id9163","altera":{"PR/leis-ordinarias/1999/lei-12493-1999-id2334":["Art. 10"]}}
+{"norma":"PR/leis-ordinarias/2008/lei-15862-2008-id9163","altera":{"PR/leis-ordinarias/1999/lei-12493-1999-id2334":["Art. 10"]},"revoga":{"PR/leis-ordinarias/2007/lei-15456-2007-id1636":[""]}}
 {"norma":"PR/leis-ordinarias/2008/lei-15873-2008-id9295","altera":{"PR/leis-ordinarias/2005/lei-14636-2005-id3815":["Art. 1"]}}
 {"norma":"PR/leis-ordinarias/2008/lei-15878-2008-id10121","altera":{"PR/leis-ordinarias/2003/lei-14077-2003-id1869":["Art. 3"]}}
 {"norma":"PR/leis-ordinarias/2008/lei-15884-2008-id12562","altera":{"PR/leis-ordinarias/2007/lei-15608-2007-id5844":["Art. 152","Art. 154"]}}
@@ -5138,7 +5139,7 @@
 {"norma":"PR/leis-ordinarias/2025/lei-22804-2025-id377232","altera":{"PR/leis-ordinarias/1975/lei-6755-1975-id9600":["Art. 1"]}}
 {"norma":"PR/leis-ordinarias/2025/lei-22809-2025-id377823","altera":{"PR/leis-ordinarias/2023/lei-21358-2023-id278100":["Anexo II"],"PR/leis-complementares/2024/lc-271-2024-id333454":["Anexo II"]}}
 {"norma":"PR/leis-ordinarias/2025/lei-22815-2025-id378217","altera":{"PR/leis-ordinarias/2005/lei-14814-2005-id2213":["Art. 1"]}}
-{"norma":"PR/leis-ordinarias/2025/lei-22822-2025-id378184","altera":{"PR/leis-ordinarias/2014/lei-18135-2014-id124357":[]},"acrescenta":{"PR/leis-ordinarias/2024/lei-22033-2024-id329817":["Art. 23, Inciso XVII"]}}
+{"norma":"PR/leis-ordinarias/2025/lei-22822-2025-id378184","acrescenta":{"PR/leis-ordinarias/2024/lei-22033-2024-id329817":["Art. 23, Inciso XVII"]}}
 {"norma":"PR/leis-ordinarias/2025/lei-22833-2025-id379337","altera":{"PR/leis-ordinarias/2019/lei-20099-2019-id230367":[]}}
 {"norma":"PR/leis-ordinarias/2025/lei-22840-2025-id379326","altera":{"PR/leis-ordinarias/2009/lei-16244-2009-id52562":[]}}
 {"norma":"PR/leis-ordinarias/2025/lei-22860-2025-id379787","altera":{"PR/leis-ordinarias/2022/lei-21081-2022-id265851":["Art. 14, § 2"]}}
@@ -5390,6 +5391,7 @@
 {"norma":"PR/resolucoes/2023/res-027-2023-id284896","altera":{"PR/resolucoes/2022/res-1146-2022-id265954":["Art. 2, Inciso IV"]}}
 {"norma":"PR/resolucoes/2023/res-066-2023-id288264","acrescenta":{"PR/resolucoes/2023/res-058-2023-id287738":["Art. 2, Inciso XV"]}}
 {"norma":"PR/resolucoes/2023/res-149-2023-id291438","revoga":{"PR/resolucoes/2023/res-134-2023-id290896":[""]}}
+{"norma":"PR/resolucoes/2023/res-188-2023-id293882","revoga":{"PR/resolucoes/2023/res-123-2023-id290506":[""]}}
 {"norma":"PR/resolucoes/2023/res-192-2023-id294194","revoga":{"PR/resolucoes/2023/res-075-2023-id289091":[""]}}
 {"norma":"PR/resolucoes/2023/res-204-2023-id294491","revoga":{"PR/resolucoes/2023/res-143-2023-id291176":[""]}}
 {"norma":"PR/resolucoes/2023/res-219-2023-id295243","revoga":{"PR/resolucoes/2023/res-177-2023-id293172":[""]}}
@@ -5399,10 +5401,13 @@
 {"norma":"PR/resolucoes/2023/res-244-2023-id296617","revoga":{"PR/resolucoes/2023/res-096-2023-id290210":[""],"PR/resolucoes/2023/res-126-2023-id290513":[""]}}
 {"norma":"PR/resolucoes/2023/res-253-2023-id296970","revoga":{"PR/resolucoes/2023/res-127-2023-id290895":[""]}}
 {"norma":"PR/resolucoes/2023/res-256-2023-id296992","revoga":{"PR/resolucoes/2023/res-151-2023-id291447":[""]}}
+{"norma":"PR/resolucoes/2023/res-259-2023-id297462","altera":{"PR/resolucoes/2023/res-160-2023-id292150":[]},"revoga":{"PR/resolucoes/2023/res-176-2023-id293168":[""]}}
 {"norma":"PR/resolucoes/2023/res-271-2023-id297798","revoga":{"PR/resolucoes/2023/res-242-2023-id296288":["Art. 3, Inciso I"]}}
 {"norma":"PR/resolucoes/2023/res-272-2023-id297807","revoga":{"PR/resolucoes/2023/res-215-2023-id295079":["Art. 2"]}}
 {"norma":"PR/resolucoes/2023/res-274-2023-id298060","revoga":{"PR/resolucoes/2023/res-268-2023-id297792":[""]}}
 {"norma":"PR/resolucoes/2023/res-280-2023-id298396","revoga":{"PR/resolucoes/2023/res-248-2023-id296811":[""]}}
+{"norma":"PR/resolucoes/2023/res-286-2023-id298529","revoga":{"PR/resolucoes/2023/res-242-2023-id296288":["Art. 3, Inciso II"]}}
+{"norma":"PR/resolucoes/2023/res-289-2023-id298648","altera":{"PR/resolucoes/2023/res-127-2023-id290895":[]}}
 {"norma":"PR/resolucoes/2023/res-290-2023-id298902","revoga":{"PR/resolucoes/2023/res-289-2023-id298648":["Art. 1, Inciso II"]}}
 {"norma":"PR/resolucoes/2023/res-293-2023-id299037","revoga":{"PR/resolucoes/2023/res-267-2023-id297785":[""]}}
 {"norma":"PR/resolucoes/2023/res-294-2023-id299121","revoga":{"PR/resolucoes/2023/res-266-2023-id297782":[""]}}
@@ -5429,6 +5434,7 @@
 {"norma":"PR/resolucoes/2023/res-370-2023-id303111","revoga":{"PR/resolucoes/2023/res-141-2023-id291172":["Art. 2, Inciso III"]}}
 {"norma":"PR/resolucoes/2023/res-373-2023-id303676","revoga":{"PR/resolucoes/2023/res-129-2023-id290559":[""]}}
 {"norma":"PR/resolucoes/2023/res-383-2023-id304131","revoga":{"PR/resolucoes/2023/res-223-2023-id295450":[""]}}
+{"norma":"PR/resolucoes/2023/res-395-2023-id304711","revoga":{"PR/resolucoes/2023/res-236-2023-id296100":["Art. 1, Inciso II"],"PR/resolucoes/2023/res-242-2023-id296288":["Art. 1, Inciso I"]}}
 {"norma":"PR/resolucoes/2023/res-407-2023-id305225","revoga":{"PR/resolucoes/2023/res-347-2023-id302066":[""]}}
 {"norma":"PR/resolucoes/2023/res-408-2023-id305227","revoga":{"PR/resolucoes/2023/res-236-2023-id296100":["Art. 2, Inciso III"]}}
 {"norma":"PR/resolucoes/2023/res-416-2023-id305462","revoga":{"PR/resolucoes/2020/res-409-2020-id239048":[""]}}
@@ -5485,6 +5491,7 @@
 {"norma":"PR/resolucoes/2024/res-700-2024-id327217","revoga":{"PR/resolucoes/2023/res-290-2023-id298902":[""]}}
 {"norma":"PR/resolucoes/2024/res-702-2024-id327593","revoga":{"PR/resolucoes/2023/res-062-2023-id288261":[""]}}
 {"norma":"PR/resolucoes/2024/res-704-2024-id327626","revoga":{"PR/resolucoes/2023/res-093-2023-id289970":[""]}}
+{"norma":"PR/resolucoes/2024/res-706-2024-id327735","revoga":{"PR/resolucoes/2021/res-598-2021-id246253":[""],"PR/resolucoes/2022/res-1241-2022-id268432":[""]}}
 {"norma":"PR/resolucoes/2024/res-715-2024-id328351","altera":{"PR/resolucoes/2024/res-703-2024-id327625":[]}}
 {"norma":"PR/resolucoes/2024/res-716-2024-id328101","revoga":{"PR/resolucoes/2023/res-295-2023-id299129":[""]}}
 {"norma":"PR/resolucoes/2024/res-718-2024-id328353","revoga":{"PR/resolucoes/2023/res-435-2023-id306415":[""]}}
@@ -5555,6 +5562,7 @@
 {"norma":"PR/resolucoes/2025/res-1166-2025-id357309","revoga":{"PR/resolucoes/2023/res-215-2023-id295079":["Art. 1, Inciso I"]}}
 {"norma":"PR/resolucoes/2025/res-1167-2025-id357487","revoga":{"PR/resolucoes/2024/res-730-2024-id328628":[""]}}
 {"norma":"PR/resolucoes/2025/res-1183-2025-id358408","altera":{"PR/resolucoes/2025/res-1172-2025-id357719":[]}}
+{"norma":"PR/resolucoes/2025/res-1186-2025-id358631","revoga":{"PR/resolucoes/2025/res-1170-2025-id357493":["Art. 1, Inciso XV"]}}
 {"norma":"PR/resolucoes/2025/res-1200-2025-id359530","revoga":{"PR/resolucoes/2025/res-1087-2025-id352520":["Art. 1, Inciso IV"]}}
 {"norma":"PR/resolucoes/2025/res-1208-2025-id360045","revoga":{"PR/resolucoes/2025/res-1201-2025-id359547":["Art. 1, Inciso I"]}}
 {"norma":"PR/resolucoes/2025/res-1210-2025-id360053","altera":{"PR/resolucoes/2025/res-1191-2025-id358935":["Art. 1, Inciso I"]}}
@@ -5582,6 +5590,7 @@
 {"norma":"PR/resolucoes/2025/res-1287-2025-id365042","altera":{"PR/resolucoes/2025/res-1038-2025-id349022":[]}}
 {"norma":"PR/resolucoes/2025/res-1289-2025-id365158","revoga":{"PR/resolucoes/2018/res-383-2018-id209917":[""],"PR/resolucoes/2020/res-435-2020-id239933":[""]}}
 {"norma":"PR/resolucoes/2025/res-1297-2025-id366080","revoga":{"PR/resolucoes/2025/res-1270-2025-id364133":[""]}}
+{"norma":"PR/resolucoes/2025/res-1302-2025-id366200","revoga":{"PR/resolucoes/2024/res-946-2024-id342785":[""]}}
 {"norma":"PR/resolucoes/2025/res-1304-2025-id366363","altera":{"PR/resolucoes/2025/res-1300-2025-id366192":[]}}
 {"norma":"PR/resolucoes/2025/res-1306-2025-id366986","revoga":{"PR/resolucoes/2025/res-1257-2025-id363391":[""]}}
 {"norma":"PR/resolucoes/2025/res-1312-2025-id367315","altera":{"PR/resolucoes/2025/res-1233-2025-id362230":["Art. 2, Inciso XVII"]}}
@@ -5613,6 +5622,7 @@
 {"norma":"PR/resolucoes/2026/res-1444-2026-id383512","revoga":{"PR/resolucoes/2024/res-912-2024-id338846":[""]}}
 {"norma":"PR/resolucoes/2026/res-1476-2026-id387165","revoga":{"PR/resolucoes/2025/res-1303-2025-id366201":[""]}}
 {"norma":"PR/resolucoes/2026/res-1477-2026-id387167","revoga":{"PR/resolucoes/2026/res-1443-2026-id383379":[""]}}
+{"norma":"PR/resolucoes/2026/res-1479-2026-id387659","revoga":{"PR/resolucoes/2024/res-934-2024-id340903":[""]}}
 {"norma":"PR/resolucoes/2026/res-1494-2026-id389950","revoga":{"PR/resolucoes/2023/res-452-2023-id307155":["Art. 1, Inciso IV"]}}
 {"norma":"PR/resolucoes/2026/res-1507-2026-id391055","revoga":{"PR/resolucoes/2025/res-1356-2025-id372515":[""]}}
 {"norma":"PR/resolucoes/2026/res-1507-2026-id391224","revoga":{"PR/resolucoes/2025/res-1356-2025-id372515":[""]}}
@@ -5624,6 +5634,7 @@
 {"norma":"PR/resolucoes/2026/res-1534-2026-id395278","altera":{"PR/resolucoes/2025/res-1251-2025-id362945":[]}}
 {"norma":"PR/resolucoes/2026/res-1548-2026-id397090","altera":{"PR/resolucoes/2026/res-1492-2026-id389948":[]}}
 {"norma":"PR/resolucoes/2026/res-1550-2026-id397094","altera":{"PR/resolucoes/2025/res-1354-2025-id372441":[]}}
+{"norma":"PR/resolucoes/2026/res-1551-2026-id397096","revoga":{"PR/resolucoes/2024/res-870-2024-id335131":["Art. 1, Inciso II"]}}
 {"norma":"PR/resolucoes/2026/res-1554-2026-id397424","revoga":{"PR/resolucoes/2026/res-1546-2026-id396685":["Art. 1, Inciso III"]}}
 {"norma":"PR/resolucoes/2026/res-1566-2026-id399247","revoga":{"PR/resolucoes/2025/res-1295-2025-id365678":[""]}}
 {"norma":"PR/resolucoes/2026/res-1572-2026-id399296","revoga":{"PR/resolucoes/2026/res-1492-2026-id389948":[""]}}

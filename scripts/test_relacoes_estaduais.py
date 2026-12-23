@@ -40,6 +40,44 @@ class NaEmenta(unittest.TestCase):
             with self.subTest(ementa):
                 self.assertEqual(r.da_frase(ementa), [])
 
+    def test_a_ementa_citada_nao_e_desta_norma(self):
+        for ementa in ('Altera a Lei nº 5, de 1 de maio de 1990, que "Dispõe sobre o fundo, revoga a Lei nº 4, de 1 de maio de 1980, e dá outras providências".',
+                       "Altera a Lei nº 5, de 1 de maio de 1990 (Cria o fundo, revoga a Lei nº 4, de 1 de maio de 1980).",
+                       "Altera a Lei nº 5, de 1 de maio de 1990, que “Cria o fundo, revoga a Lei nº 4, de 1 de maio de 1980",
+                       "Altera a Lei nº 5, de 1 de maio de 1990, que cria o fundo, revoga a Lei nº 4, de 1 de maio de 1980, e dá outras providências."):
+            with self.subTest(ementa):
+                self.assertEqual(r.o_que_faz(ementa, "Art. 1º Aplica-se o disposto na Lei nº 4, de 1980."), [("altera", "lei", "5", "1990-05-01", "1990", [])])
+        self.assertEqual(r.da_frase('"Altera a Lei nº 5, de 1 de maio de 1990."'), [("altera", "lei", "5", "1990-05-01", "1990", [])])
+
+    def test_depois_de_que_os_artigos_decidem(self):
+        ementa = "Altera a Lei nº 5, de 1 de maio de 1990, que cria o fundo, revoga a Lei nº 4, de 1 de maio de 1980, e dá outras providências."
+        self.assertIn(("revoga", "lei", "4", "1980-05-01", "1980", [""]), r.o_que_faz(ementa, "Art. 1º O fundo muda.\n\nArt. 2º Deixa de vigorar, por revogação, a Lei nº 4, de 1980."))
+        self.assertIn("revoga", [x[0] for x in r.o_que_faz(ementa.replace("o fundo, revoga", "o fundo e revoga"), "Art. 1º O fundo muda.\n\nArt. 2º Deixa de vigorar, por revogação, a Lei nº 4, de 1980.")])
+        self.assertEqual(r.o_que_faz("Altera a Lei nº 5, de 1 de maio de 1990, que altera e acrescenta dispositivos da Lei nº 4, de 1 de maio de 1980.", "Art. 1º O art. 2º da lei que altera a Lei nº 4, de 1980, muda."),
+                         [("altera", "lei", "5", "1990-05-01", "1990", [])])
+        self.assertNotIn("revoga", [x[0] for x in r.o_que_faz(ementa, "Art. 1º O fundo muda.\n\nArt. 2º Revogam-se as disposições em contrário.")])
+
+    def test_os_colchetes_de_dentro_contam_outra_norma(self):
+        for ementa in ("[Altera a Lei nº 5, de 1 de maio de 1990.]", "[Altera a Lei nº 5, de 1 de maio de 1990].", "[Altera a Lei nº 5, de 1 de maio de 1990 [que cria o fundo]].", "[Altera a Lei nº 5, de 1 de maio de 1990 [que cria o fundo]", "[Altera a Lei nº 5, de 1 de maio de 1990, [que cria o fundo]], e dá outras providências."):
+            self.assertEqual(r.da_frase(ementa), [("altera", "lei", "5", "1990-05-01", "1990", [])], ementa)
+        self.assertEqual(r.da_frase("[Revoga a Portaria nº 436, de 1 de maio de 2019 [que altera a de nº 9, revoga os arts. 9º a 14 da Portaria nº 250, de 29 de agosto de 2017], e restabelece a de nº 250.]"),
+                         [("revoga", "portaria", "436", "2019-05-01", "2019", [""])])
+
+        self.assertEqual(r.da_frase("Altera o Decreto nº 9, de 1 de maio de 2008, [que altera a Lei nº 4, de 4 de janeiro de 2008 [que cria o fundo]], revoga a Lei n] 5, de 1 de maio de 1990 (DODF 3 [extra]), e dá outras providências."),
+                         [("altera", "decreto", "9", "2008-05-01", "2008", []), ("revoga", "lei", "5", "1990-05-01", "1990", [""])])
+
+    def test_revogar_uma_parte_nao_e_revogar_a_norma(self):
+        ementa = "Designa servidor e revoga a Resolução nº 160, de 1 de maio de 2023."
+        self.assertEqual(r.o_que_faz(ementa, "Art. 1º Fica designada a servidora, ficando revogada a designação efetivada pela alínea c do inciso XXI da Resolução nº 160, de 2023."), [("altera", "resolucao", "160", "2023-05-01", "2023", [])])
+        self.assertEqual(r.o_que_faz(ementa, "Art. 1º Fica designada a servidora, ficando revogada sua designação efetivada pela Resolução nº 160, de 2023."), [("revoga", "resolucao", "160", "2023-05-01", "2023", [""])])
+
+    def test_a_ementa_que_e_de_outro_ato_nao_conta(self):
+        ementa = "DECRETO Nº 2.273, DE 3 DE MAIO DE 2010. Revoga o Decreto nº 8, de 1 de maio de 1990."
+        self.assertEqual(r.o_que_faz(ementa, "Art. 1º Fica declarada de utilidade pública a área.", "2275"), [])
+        self.assertEqual(r.o_que_faz(ementa.replace("DECRETO Nº", "D E C R E T O N°"), "Art. 1º Fica declarada de utilidade pública a área.", "2275"), [])
+        self.assertEqual(len(r.o_que_faz(ementa, "Art. 1º Fica revogado o benefício.", "2.273")), 1)
+        self.assertEqual(len(r.o_que_faz("LEI Nº 7. 026, DE 2007. Revoga a Lei nº 8, de 1 de maio de 1990.", "", "7026")), 1)
+
     def test_sem_ementa_vale_a_rubrica(self):
         corpo = "# DECRETO Nº 9\n\n**Revoga o Decreto nº 8, de 1 de maio de 1990.**\n\nO GOVERNADOR\n\nArt. 1º Fica."
         self.assertEqual(r.o_que_faz("", corpo), [("revoga", "decreto", "8", "1990-05-01", "1990", [""])])
@@ -47,6 +85,7 @@ class NaEmenta(unittest.TestCase):
 
     def test_ementa_em_maiusculas_nao_prende_o_programa(self):
         antes = time.monotonic()
+        r.da_frase("Cria o fundo que " + "adit" * 4000 + " e revoga a Lei nº 5, de 1990")
         r.da_frase("REVOGA DECRETOS QUE CONCEDEM INCENTIVO FINANCEIRO DO FUNDO OPERACAO EMPRESA DO ESTADO DO RIO GRANDE DO SUL - FUNDOPEM/RS E DECRETOS " + "CONCEDENTES DE INCENTIVOS " * 40)
         self.assertLess(time.monotonic() - antes, 2)
 

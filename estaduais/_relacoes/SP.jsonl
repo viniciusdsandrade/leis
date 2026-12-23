@@ -3294,7 +3294,7 @@
 {"norma":"SP/decretos/1975/dec-5990-1975-04-15-id148263","altera":{"SP/decretos/1975/dec-5954-1975-04-04-id148227":[]}}
 {"norma":"SP/decretos/1975/dec-6008-1975-04-22-id148281","revoga":{"SP/decretos/1974/dec-3923-1974-07-01-id145452":[""]}}
 {"norma":"SP/decretos/1975/dec-6033-1975-04-24-id148306","altera":{"SP/decretos/1975/dec-5758-1975-02-28-id148031":["Art. 1"]}}
-{"norma":"SP/decretos/1975/dec-6059-1975-04-28-id148332","altera":{"SP/decretos/1974/dec-3980-1974-07-08-id145509":[]}}
+{"norma":"SP/decretos/1975/dec-6059-1975-04-28-id148332","altera":{"SP/decretos/1974/dec-3980-1974-07-08-id145509":[]},"revoga":{"SP/decretos/1975/dec-5558-1975-01-28-id147831":[""]}}
 {"norma":"SP/decretos/1975/dec-6060-1975-04-28-id148333","altera":{"SP/decretos/1975/dec-5979-1975-04-14-id148252":[]}}
 {"norma":"SP/decretos/1975/dec-6074-1975-04-28-id148347","altera":{"SP/decretos/1963/dec-42850-1963-12-30-id73540":["Art. 395"]},"acrescenta":{"SP/decretos/1963/dec-42850-1963-12-30-id73540":["Art. 395, Parágrafo Único"]}}
 {"norma":"SP/decretos/1975/dec-6084-1975-04-30-id148357","altera":{"SP/decretos/1975/dec-5979-1975-04-14-id148252":[]}}
@@ -4014,7 +4014,7 @@
 {"norma":"SP/decretos/1979/dec-14524-1979-12-26-id75431","altera":{"SP/decretos/1979/dec-13112-1979-01-11-id122406":["Art. 1, Inciso I"]}}
 {"norma":"SP/decretos/1979/dec-14526-1979-12-26-id75429","altera":{"SP/decretos/1978/dec-11827-1978-07-03-id154169":["Art. 5"]}}
 {"norma":"SP/decretos/1979/dec-14528-1979-12-26-id75427","altera":{"SP/decretos/1978/dec-11973-1978-07-31-id154315":["Art. 44"]}}
-{"norma":"SP/decretos/1979/dec-14529-1979-12-26-id75426","altera":{"SP/decretos/1978/dec-11973-1978-07-31-id154315":["Art. 50"]}}
+{"norma":"SP/decretos/1979/dec-14529-1979-12-26-id75426","altera":{"SP/decretos/1978/dec-11973-1978-07-31-id154315":["Art. 50"]},"revoga":{"SP/decretos/1979/dec-13819-1979-08-21-id76194":[""],"SP/decretos/1979/dec-13882-1979-09-04-id76122":[""]}}
 {"norma":"SP/decretos/1979/dec-14530-1979-12-26-id75425","altera":{"SP/decretos/1979/dec-13542-1979-05-24-id76866":[]}}
 {"norma":"SP/decretos/1979/dec-14531-1979-12-26-id75424","altera":{"SP/decretos/1977/dec-9693-1977-04-18-id151966":["Art. 36","Art. 37","Art. 57"]}}
 {"norma":"SP/decretos/1979/dec-14532-1979-12-26-id75423","altera":{"SP/decretos/1977/dec-9693-1977-04-18-id151966":["Art. 65"]}}
@@ -6414,7 +6414,7 @@
 {"norma":"SP/decretos/2000/dec-44952-2000-06-06-id4539","revoga":{"SP/decretos/2000/dec-44940-2000-05-29-id4527":[""]}}
 {"norma":"SP/decretos/2000/dec-44960-2000-06-14-id4547","altera":{"SP/decretos/1992/dec-35374-1992-07-23-id17664":["Art. 2"],"SP/decretos/2000/dec-44723-2000-02-23-id4031":[]}}
 {"norma":"SP/decretos/2000/dec-44962-2000-06-14-id4549","altera":{"SP/decretos/1997/dec-41990-1997-07-23-id8832":["Art. 6, Inciso V","Art. 6"]}}
-{"norma":"SP/decretos/2000/dec-44989-2000-06-23-id4576","altera":{"SP/decretos/1999/dec-44566-1999-12-20-id8679":["Art. 17, Inciso II"],"SP/decretos/1998/dec-43473-1998-09-22-id7019":["Art. 34"]},"acrescenta":{"SP/decretos/1998/dec-43473-1998-09-22-id7019":["Art. 34, Parágrafo Único"]}}
+{"norma":"SP/decretos/2000/dec-44989-2000-06-23-id4576","altera":{"SP/decretos/1999/dec-44566-1999-12-20-id8679":["Art. 17, Inciso II"],"SP/decretos/1998/dec-43473-1998-09-22-id7019":["Art. 34"]}}
 {"norma":"SP/decretos/2000/dec-44990-2000-06-23-id4577","altera":{"SP/decretos/1998/dec-43259-1998-06-29-id6772":["Art. 1"]}}
 {"norma":"SP/decretos/2000/dec-44991-2000-06-23-id4578","altera":{"SP/decretos/1999/dec-44448-1999-11-24-id8498":["Art. 9"]}}
 {"norma":"SP/decretos/2000/dec-44998-2000-06-27-id4585","altera":{"SP/decretos/1995/dec-39972-1995-02-17-id11739":["Art. 22"]}}
@@ -8174,6 +8174,7 @@
 {"norma":"SP/decretos/2015/dec-61592-2015-10-28-id176189","revoga":{"SP/decretos/2015/dec-61120-2015-02-10-id174098":[""]}}
 {"norma":"SP/decretos/2015/dec-61603-2015-11-05-id176261","altera":{"SP/decretos/2011/dec-57537-2011-11-23-id164099":[]}}
 {"norma":"SP/decretos/2015/dec-61606-2015-11-05-id176264","revoga":{"SP/decretos/2009/dec-54528-2009-07-07-id156924":[""],"SP/decretos/2009/dec-54615-2009-07-29-id157024":[""]}}
+{"norma":"SP/decretos/2015/dec-61607-2015-11-05-id176265","revoga":{"SP/decretos/2000/dec-45404-2000-11-16-id4986":[""]}}
 {"norma":"SP/decretos/2015/dec-61636-2015-11-24-id176465","acrescenta":{"SP/decretos/2015/dec-61036-2015-01-01-id173868":["Art. 60, Inciso I"]}}
 {"norma":"SP/decretos/2015/dec-61637-2015-11-24-id176466","altera":{"SP/decretos/2013/dec-59182-2013-05-14-id170237":[]}}
 {"norma":"SP/decretos/2015/dec-61659-2015-11-26-id176536","altera":{"SP/decretos/2010/dec-55587-2010-03-17-id159184":[]}}
@@ -8468,6 +8469,7 @@
 {"norma":"SP/decretos/2018/dec-64016-2018-12-27-id189067","altera":{"SP/decretos/2010/dec-56027-2010-07-20-id159957":["Art. 4"]}}
 {"norma":"SP/decretos/2018/dec-64017-2018-12-27-id189068","altera":{"SP/decretos/2012/dec-57743-2012-01-19-id165250":["Art. 7"]}}
 {"norma":"SP/decretos/2018/dec-64018-2018-12-27-id189069","altera":{"SP/decretos/2012/dec-57743-2012-01-19-id165250":["Art. 7"]}}
+{"norma":"SP/decretos/2018/dec-64028-2018-12-27-id189083","revoga":{"SP/decretos/2018/dec-63798-2018-11-09-id188291":[""]}}
 {"norma":"SP/decretos/2018/dec-64030-2018-12-27-id189085","altera":{"SP/decretos/2015/dec-61163-2015-03-10-id174198":[]}}
 {"norma":"SP/decretos/2018/dec-64056-2018-12-28-id189132","altera":{"SP/decretos/1998/dec-43493-1998-09-29-id7135":["Art. 5"]}}
 {"norma":"SP/decretos/2019/dec-64059-2019-01-01-id189125","altera":{"SP/decretos/2015/dec-61036-2015-01-01-id173868":[]}}
@@ -8808,7 +8810,7 @@
 {"norma":"SP/decretos/2021/dec-66306-2021-12-07-id201261","altera":{"SP/decretos/2017/dec-62796-2017-08-23-id182924":["Art. 1"]}}
 {"norma":"SP/decretos/2021/dec-66322-2021-12-10-id201321","altera":{"SP/decretos/2013/dec-59782-2013-11-21-id171762":["Art. 1"],"SP/decretos/2021/dec-65812-2021-06-23-id198826":["Art. 4, Inciso VI"]}}
 {"norma":"SP/decretos/2021/dec-66348-2021-12-16-id201406","altera":{"SP/decretos/1997/dec-41628-1997-03-10-id9411":["Art. 10","Art. 10, Inciso IX"]}}
-{"norma":"SP/decretos/2021/dec-66351-2021-12-17-id201420","altera":{"SP/leis-complementares/2011/lc-1144-2011-07-11-id161700":[]},"regulamenta":{"SP/leis-complementares/2021/lc-1363-2021-12-13-id201340":[]}}
+{"norma":"SP/decretos/2021/dec-66351-2021-12-17-id201420","regulamenta":{"SP/leis-complementares/2021/lc-1363-2021-12-13-id201340":[]}}
 {"norma":"SP/decretos/2021/dec-66353-2021-12-17-id201422","altera":{"SP/decretos/2019/dec-64728-2019-12-27-id192845":[]}}
 {"norma":"SP/decretos/2021/dec-66373-2021-12-22-id201488","revoga":{"SP/decretos/2021/dec-65823-2021-06-25-id198860":[""]}}
 {"norma":"SP/decretos/2021/dec-66374-2021-12-23-id201640","regulamenta":{"SP/leis-ordinarias/2021/lei-17461-2021-11-25-id201040":[]}}
@@ -9021,7 +9023,7 @@
 {"norma":"SP/decretos/2024/dec-68344-2024-02-29-id209137","altera":{"SP/decretos/1978/dec-11074-1978-01-05-id74275":["Art. 32","Anexo Único"]}}
 {"norma":"SP/decretos/2024/dec-68345-2024-02-29-id209138","altera":{"SP/decretos/2003/dec-47907-2003-06-24-id2031":[]}}
 {"norma":"SP/decretos/2024/dec-68346-2024-02-29-id209143","revoga":{"SP/decretos/2010/dec-55498-2010-02-26-id159063":[""]}}
-{"norma":"SP/decretos/2024/dec-68348-2024-02-29-id209149","altera":{"SP/decretos/2020/dec-65348-2020-12-09-id196427":[],"SP/decretos/2022/dec-66807-2022-06-02-id203789":[]},"acrescenta":{"SP/decretos/2022/dec-66807-2022-06-02-id203789":["Art. 11, Parágrafo Único"]}}
+{"norma":"SP/decretos/2024/dec-68348-2024-02-29-id209149","altera":{"SP/decretos/2020/dec-65348-2020-12-09-id196427":[]},"acrescenta":{"SP/decretos/2022/dec-66807-2022-06-02-id203789":["Art. 11, Parágrafo Único"]}}
 {"norma":"SP/decretos/2024/dec-68371-2024-03-08-id209167","regulamenta":{"SP/leis-ordinarias/2023/lei-17626-2023-02-07-id206886":[]}}
 {"norma":"SP/decretos/2024/dec-68385-2024-03-12-id209186","altera":{"SP/decretos/2024/dec-68306-2024-01-16-id209077":[]}}
 {"norma":"SP/decretos/2024/dec-68404-2024-03-20-id209221","altera":{"SP/decretos/2014/dec-60397-2014-04-25-id172816":["Art. 4, § 2"]}}
@@ -9932,7 +9934,6 @@
 {"norma":"SP/leis-complementares/2021/lc-1360-2021-08-24-id199660","revoga":{"SP/leis-complementares/2012/lc-1178-2012-06-26-id167348":[""]}}
 {"norma":"SP/leis-complementares/2021/lc-1361-2021-10-21-id200540","revoga":{"SP/leis-ordinarias/1978/lei-1721-1978-07-07-id30564":[""],"SP/leis-complementares/2008/lc-1078-2008-12-17-id147361":[""],"SP/leis-complementares/2009/lc-1086-2009-02-18-id154835":[""],"SP/leis-complementares/2010/lc-1121-2010-06-30-id159819":[""]}}
 {"norma":"SP/leis-complementares/2021/lc-1362-2021-11-30-id201121","revoga":{"SP/leis-complementares/2011/lc-1146-2011-08-24-id161913":[""]}}
-{"norma":"SP/leis-complementares/2021/lc-1363-2021-12-13-id201340","altera":{"SP/leis-complementares/2011/lc-1144-2011-07-11-id161700":[]}}
 {"norma":"SP/leis-complementares/2021/lc-1365-2021-12-22-id201620","altera":{"SP/leis-ordinarias/1974/lei-452-1974-10-02-id38971":["Art. 9, § 2"]}}
 {"norma":"SP/leis-complementares/2021/lc-1366-2021-12-23-id201489","altera":{"SP/leis-complementares/2006/lc-988-2006-01-09-id59904":["Art. 75, § 4"]},"acrescenta":{"SP/leis-complementares/2006/lc-988-2006-01-09-id59904":["Art. 155, § 3"]}}
 {"norma":"SP/leis-complementares/2022/lc-1372-2022-01-12-id201700","altera":{"SP/leis-ordinarias/1968/lei-10291-1968-11-26-id28629":["Art. 1, § 2","Art. 2"]}}
@@ -11110,6 +11111,7 @@
 {"norma":"SP/leis-ordinarias/1978/lei-1736-1978-07-14-id30598","revoga":{"SP/decretos-lei/1946/dl-16236-1946-10-28-id67921":[""],"SP/decretos-lei/1947/dl-17075-1947-03-08-id70235":[""]}}
 {"norma":"SP/leis-ordinarias/1978/lei-1747-1978-08-25-id30624","altera":{"SP/leis-ordinarias/1974/lei-440-1974-09-24-id38809":["Art. 92, § 3","Art. 87, § 5"]}}
 {"norma":"SP/leis-ordinarias/1978/lei-1804-1978-10-18-id30774","altera":{"SP/decretos-lei/1970/dl-232-1970-04-17-id49432":["Art. 5"]}}
+{"norma":"SP/leis-ordinarias/1978/lei-1834-1978-11-07-id30850","revoga":{"SP/leis-ordinarias/1978/lei-1640-1978-05-11-id30359":[""]}}
 {"norma":"SP/leis-ordinarias/1978/lei-1874-1978-12-08-id30945","altera":{"SP/leis-ordinarias/1976/lei-997-1976-05-31-id46075":["Art. 7","Art. 8"]}}
 {"norma":"SP/leis-ordinarias/1978/lei-1875-1978-12-08-id30947","acrescenta":{"SP/leis-ordinarias/1978/lei-1553-1978-02-13-id30138":["Art. 1, Parágrafo Único"]}}
 {"norma":"SP/leis-ordinarias/1978/lei-1902-1978-12-20-id31024","revoga":{"SP/decretos-lei/1970/dl-241-1970-05-13-id49494":["Art. 3, § 2"]}}
@@ -11335,7 +11337,7 @@
 {"norma":"SP/leis-ordinarias/1991/lei-7600-1991-12-05-id19127","altera":{"SP/leis-ordinarias/1991/lei-7446-1991-07-16-id20090":["Art. 1"]}}
 {"norma":"SP/leis-ordinarias/1991/lei-7642-1991-12-20-id18941","altera":{"SP/decretos-lei/1970/dl-260-1970-05-29-id49548":["Art. 19"]}}
 {"norma":"SP/leis-ordinarias/1991/lei-7644-1991-12-23-id18881","altera":{"SP/leis-ordinarias/1989/lei-6606-1989-12-20-id23709":[]}}
-{"norma":"SP/leis-ordinarias/1991/lei-7646-1991-12-26-id18889","altera":{"SP/leis-ordinarias/1989/lei-6556-1989-11-30-id23890":[],"SP/leis-ordinarias/1989/lei-6374-1989-03-01-id25030":[]}}
+{"norma":"SP/leis-ordinarias/1991/lei-7646-1991-12-26-id18889","altera":{"SP/leis-ordinarias/1989/lei-6556-1989-11-30-id23890":[]}}
 {"norma":"SP/leis-ordinarias/1991/lei-7664-1991-12-30-id18837","altera":{"SP/leis-ordinarias/1990/lei-6645-1990-01-09-id23487":["Art. 2, Inciso VII"]}}
 {"norma":"SP/leis-ordinarias/1992/lei-7722-1992-03-30-id18553","altera":{"SP/leis-ordinarias/1991/lei-7260-1991-05-10-id20597":["Art. 1"]}}
 {"norma":"SP/leis-ordinarias/1992/lei-7824-1992-04-30-id18333","altera":{"SP/leis-ordinarias/1973/lei-110-1973-06-25-id28958":["Art. 1","Art. 2","Art. 3"]}}

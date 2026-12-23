@@ -171,18 +171,48 @@ def tudo_revogado(objeto, onde):
         r"par[áa]grafo|§|inciso|al[íi]nea|\bitens?\b|\bitem\b|\bletras?\b|\bcaput\b|express[ãa]o", objeto, re.I)
 
 
-def da_frase(texto):
-    """[(relação, tipo da norma citada ou "constituicao", número, data, ano, dispositivos)] da ementa, ou da rubrica."""
+def sem_os_de_fora(texto):
+    """O SINJ-DF põe entre colchetes a ementa que ele mesmo escreveu. Sai o par que abre a frase; os de dentro contam outra norma: "Altera a Portaria nº 5 [que cria o comitê]"."""
+    texto = texto.strip(" .")
+    if texto[:1] != "[":
+        return texto
+    nivel = 0
+    for i, c in enumerate(texto):
+        nivel += (c == "[") - (c == "]")
+        if not nivel:
+            return texto[1:i] + texto[i + 1:]
+    return texto[1:]
+
+
+def sem_citacao(texto):
+    """A frase com as aspas e os parênteses vazios. O que vai dentro é o nome ou a ementa de outra norma: 'Altera a Lei nº 5, que "Dispõe sobre X, revoga a Lei nº 4"'."""
+    texto = texto.strip(" .")
+    if texto[:1] in ("\"", "“") and (texto.count("\"") + texto.count("“") + texto.count("”") == 1 or re.fullmatch(r"[\"“][^\"“”]*[\"”]", texto)):
+        texto = texto.strip("\"“”")
+    texto = re.sub(r"“[^”]*(?:”|$)|\"[^\"]*(?:\"|$)", '""', texto)
+    antes = None
+    while texto != antes:  # de dentro para fora: "[que regulamenta a Lei nº 4 [que cria o fundo]]"
+        antes, texto = texto, re.sub(r"\([^()\[\]]+(?:\)|$)|\[(?:[^\[\]()]|\(\))*(?:\]|$)", "()", texto)
+    return texto
+
+
+def da_frase(texto, confirma=lambda relacao, numero: False):
+    """[(relação, tipo da norma citada ou "constituicao", número, data, ano, dispositivos)] da ementa, ou da rubrica.
+
+    Depois de "que", o verbo pode ser de outra norma: "Altera a Lei nº 5, de 1990, que cria o fundo e revoga a Lei nº 4, de 1980". Só vale se confirma(), que procura nos artigos."""
     if not AGE.search(texto):
         return []
-    texto = re.sub(r"\s+", " ", re.sub(r"[\[\]*_~\\]+", "", texto)).strip(" \"“”'‘’.")
+    texto = re.sub(r"\s+", " ", re.sub(r"(?<=\b[Nn])\]|[*_~\\]+", "", texto)).strip()  # "LEI COMPLEMENTAR N] 827"
+    texto = sem_citacao(sem_os_de_fora(texto)).strip(" \"“”'‘’.[]")
     saida, pendentes = [], []
     for v in VERBO.finditer(texto):
         antes = texto[:v.start()]
-        if DE_OUTRO.search(antes) or (v["antes"].strip() in ("e", "e também") and re.search(r"\bque\b", antes, re.I)):
+        relacao = next(n for n, _ in VERBOS if v[n])
+        duvida = v["antes"].strip()[:1] not in ("", ";", ".") and re.search(r"\bque\b", antes, re.I)
+        # em "que altera e acrescenta dispositivos da Lei" os dois verbos são da outra norma, e os artigos desta a citam sem mudá-la
+        if DE_OUTRO.search(antes) or duvida and (v["antes"].strip(" ,")[:1].lower() == "e" and relacao != "revoga" or CADEIA.search(antes)):
             pendentes = []
             continue
-        relacao = next(n for n, _ in VERBOS if v[n])
         resto = texto[v.end():]
         achados = ler_objetos(resto)
         if not achados:  # "altera o art. 5º e revoga o art. 6º da Lei...": o primeiro verbo tem o objeto do segundo
@@ -191,16 +221,18 @@ def da_frase(texto):
             continue
         for r, trecho in pendentes:
             c = classificar(r, trecho, achados[0][2]) if dispositivos(trecho) or r == "altera" else None
-            if c and c != ("revoga", [""]):
+            if c and c != ("revoga", [""]) and not (duvida and not confirma(r, achados[0][0][1])):
                 saida.append((c[0], *achados[0][0], c[1]))
         pendentes = []
         for alvo, objeto, regulamento, _fim in achados:
             c = classificar(relacao, objeto, regulamento)
-            if c:
+            if c and not (duvida and not confirma(relacao, alvo[1])):
                 saida.append((c[0], *alvo, c[1]))
     return saida
 
 
+MUDA = r"(?:alter|modific|acresc|inclu|adit|revog|unific|introduz|suprim)\w*"
+CADEIA = re.compile(rf"\bque\s+{MUDA}(?:(?:\s*,\s*|\s+e\s+){MUDA})*$", re.I)
 AGE = re.compile(r"\b(?:alter|modific|reda[çc]|acresc|adit|adicion|inclu|inser|introdu|revog|regulament|promove|efetua|procede|faz\b)", re.I)
 ARTIGO = re.compile(r"^[ \t>*_#]*(?:art(?:igo)?\b\.?\s*\d[\d.]*\s*[º°ªo]?(?:-[A-Z]{1,2}\b)?|par[áa]grafo\s+[úu]nico|§\s*\d+\s*[º°o]?)[ \t*_.:–—-]*", re.I)
 ITEM = re.compile(r"^[ \t>*_-]*(?:[IVXLC]{1,7}|[a-z]|\d{1,2}(?:\.\d{1,2})?)\s*[-–—.)][ \t*_]*(?=\S)")
@@ -383,12 +415,42 @@ def ler(raiz, uf):
                 m = re.search(rf"(?m)^{campo}: (.*)$", cabecalho)
                 v = m[1].strip() if m else ""
                 valor[campo] = json.loads(v) if len(v) > 1 and v[0] == v[-1] == '"' else v
-            normas.append((os.path.relpath(arquivo, base)[:-3].replace(os.sep, "/"), valor["numero"], valor["data"], o_que_faz(valor["ementa"], corpo)))
+            normas.append((os.path.relpath(arquivo, base)[:-3].replace(os.sep, "/"), valor["numero"], valor["data"], o_que_faz(valor["ementa"], corpo, valor["numero"])))
     return normas
 
 
-def o_que_faz(ementa, corpo):
-    return da_frase(ementa or rubrica(corpo)) + do_corpo(corpo)
+# o que vem antes do tipo e do número da norma citada, quando o artigo só trata de uma parte dela
+PARTE_DELA = re.compile(r"\b(?:al[íi]neas?|incisos?|ite(?:m|ns)|letras?)\b[^.;]*$", re.I)
+EPIGRAFE = re.compile(r"[\s\"“*\[]*(?:lei|decreto|resolu[çc][ãa]o|emenda|portaria)\b[a-zà-ú \t-]*?\s*n\s?[.º°ºo]*\s*(\d[\d. ]*\d|\d)", re.I)
+FEITO = {"revoga": r"revog|sem efeito", "regulamenta": r"regulament"}
+
+
+def nos_artigos(corpo):
+    """confirma() de da_frase: diz se os artigos citam a norma perto do que se diz que esta faz com ela."""
+    inicio = next((m.start() for m in re.finditer(r"(?mi)^[ \t>*_#]*(?:art(?:igo)?\b|a r t)\s?\.?\s*(?:1(?!\d)|[úu]nico)", corpo)), None)
+    artigos = re.sub(r"\s+", " ", corpo[inicio:]) if inicio is not None else ""
+
+    def confirma(relacao, numero):
+        if not numero:
+            return False
+        citada = r"(?<![\d.])0*" + r"\.?".join(re.sub(r"\D", "", numero)) + r"(?!\.?\d)"
+        if relacao == "só uma parte":
+            citacoes = [artigos[max(0, m.start() - 90):m.start()] for m in re.finditer(citada, artigos)]
+            return bool(citacoes) and all(PARTE_DELA.search(c) for c in citacoes)
+        return any(re.search(FEITO.get(relacao, r"alter|modific|reda[çc]|acresc|acrescent|inclu|adit|vigorar|substitu"), artigos[max(0, m.start() - 1500):m.end() + 150], re.I)
+                   for m in re.finditer(citada, artigos))
+    return confirma
+
+
+def o_que_faz(ementa, corpo, numero=""):
+    epigrafe = EPIGRAFE.match(re.sub(r"\b([A-Z]) (?=[A-Z]\b(?!\s?[.°]))", r"\1", ementa[:60]))  # "D E C R E T O"
+    if epigrafe and numero and re.sub(r"\D", "", epigrafe[1]).lstrip("0") != re.sub(r"\D", "", numero).lstrip("0"):
+        ementa = ""  # a ficha traz a ementa de outro ato
+    nos, do = nos_artigos(corpo), do_corpo(corpo)
+    da = da_frase(ementa or rubrica(corpo), nos)
+    inteiras = {(tipo, n) for relacao, tipo, n, _dia, _ano, onde in do if relacao == "revoga" and onde == [""]}
+    # "revoga a Resolução nº 160", diz a ementa; o artigo só revoga a designação "efetivada pela alínea c do inciso XXI da Resolução nº 160"
+    return [("altera", *x[1:5], []) if x[0] == "revoga" and x[5] == [""] and (x[1], x[2]) not in inteiras and nos("só uma parte", x[2]) else x for x in da] + do
 
 
 def uma_uf(raiz, uf):

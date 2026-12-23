@@ -195,7 +195,6 @@
 {"norma":"PI/leis-complementares/2017/lei-complementar-228-2017-id4365","altera":{"PI/leis-complementares/1993/lei-complementar-12-1993-id669":[],"PI/leis-ordinarias/1979/lei-3716-1979-id3169":["Art. 1"]}}
 {"norma":"PI/leis-complementares/2017/lei-complementar-229-2017-id5252","altera":{"PI/leis-ordinarias/1979/lei-3716-1979-id3169":["Art. 42","Art. 43","Art. 44-A"]},"revoga":{"PI/leis-ordinarias/1979/lei-3716-1979-id3169":["Art. 46"]}}
 {"norma":"PI/leis-complementares/2017/lei-complementar-230-2017-id4367","revoga":{"PI/leis-complementares/2008/lei-complementar-115-2008-id145":[""]}}
-{"norma":"PI/leis-complementares/2018/lei-complementar-232-2018-id4369","altera":{"PI/leis-complementares/2017/lei-complementar-230-2017-id4367":["Anexo VIII","Anexo X"]}}
 {"norma":"PI/leis-complementares/2018/lei-complementar-236-2018-id4373","altera":{"PI/leis-ordinarias/2004/lei-5425-2004-id267":["Art. 6","Art. 7"]}}
 {"norma":"PI/leis-complementares/2018/lei-complementar-237-2018-id4374","altera":{"PI/leis-complementares/2017/lei-complementar-230-2017-id4367":["Art. 48, § 4","Art. 63"]}}
 {"norma":"PI/leis-complementares/2018/lei-complementar-238-2018-id4375","altera":{"PI/leis-complementares/1993/lei-complementar-12-1993-id669":["Art. 6"]}}
@@ -420,7 +419,7 @@
 {"norma":"PI/leis-ordinarias/2001/lei-5211-2001-id1660","altera":{"PI/leis-ordinarias/1979/lei-3716-1979-id3169":["Art. 71"]}}
 {"norma":"PI/leis-ordinarias/2001/lei-5218-2001-id1671","altera":{"PI/leis-ordinarias/2000/lei-5182-2000-id1694":[]}}
 {"norma":"PI/leis-ordinarias/2002/lei-5221-2002-id1410","altera":{"PI/leis-ordinarias/2001/lei-5210-2001-id738":[]}}
-{"norma":"PI/leis-ordinarias/2002/lei-5241-2002-id1446","acrescenta":{"PI/leis-ordinarias/1989/lei-4257-1989-id1689":["Art. 32, § 11"],"PI/leis-ordinarias/1996/lei-4859-1996-id1688":["Art. 4, § 11"]}}
+{"norma":"PI/leis-ordinarias/2002/lei-5241-2002-id1446","acrescenta":{"PI/leis-ordinarias/1989/lei-4257-1989-id1689":["Art. 32, § 11"]}}
 {"norma":"PI/leis-ordinarias/2002/lei-5243-2002-id1471","altera":{"PI/leis-ordinarias/1979/lei-3716-1979-id3169":["Art. 168"]}}
 {"norma":"PI/leis-ordinarias/2002/lei-5245-2002-id1473","altera":{"PI/leis-ordinarias/2000/lei-5162-2000-id1672":[]}}
 {"norma":"PI/leis-ordinarias/2003/lei-5288-2003-id1543","altera":{"PI/leis-ordinarias/1997/lei-4995-1997-id1545":["Art. 3","Art. 6"]}}
@@ -915,7 +914,7 @@
 {"norma":"PI/leis-ordinarias/2024/lei-8367-2024-id6129","altera":{"PI/leis-ordinarias/1989/lei-4257-1989-id1689":["Art. 48, § 1"],"PI/leis-ordinarias/1988/lei-4254-1988-id1828":["Art. 4-B"]},"acrescenta":{"PI/leis-ordinarias/1988/lei-4254-1988-id1828":["Art. 4-C"]}}
 {"norma":"PI/leis-ordinarias/2024/lei-8368-2024-id6126","altera":{"PI/leis-complementares/2004/lei-complementar-40-2004-id76":[],"PI/leis-ordinarias/2016/lei-6764-2016-id3792":["Art. 4-A, § 4"]}}
 {"norma":"PI/leis-ordinarias/2024/lei-8369-2024-id6127","altera":{"PI/leis-ordinarias/2022/lei-7884-2022-id5434":["Art. 37"],"PI/leis-ordinarias/2010/lei-6021-2010-id584":["Art. 2-A"],"PI/leis-ordinarias/2023/lei-7990-2023-id5593":["Art. 1","Art. 2","Art. 3"],"PI/leis-ordinarias/2007/lei-5641-2007-id428":["Art. 1","Art. 2","Art. 3","Art. 3-A","Art. 3-B","Art. 3-C","Art. 3-E","Art. 3-F","Art. 4","Art. 5","Art. 6","Art. 7","Art. 9","Art. 10"]},"acrescenta":{"PI/leis-ordinarias/2022/lei-7884-2022-id5434":["Art. 12-A"]}}
-{"norma":"PI/leis-ordinarias/2024/lei-8385-2024-id6170","altera":{"PI/leis-ordinarias/2024/lei-8327-2024-id6058":["Art. 2","Art. 3"]},"revoga":{"PI/leis-ordinarias/2021/lei-7497-2021-id4921":[""],"PI/leis-ordinarias/2022/lei-7880-2022-id5418":[""]}}
+{"norma":"PI/leis-ordinarias/2024/lei-8385-2024-id6170","altera":{"PI/leis-ordinarias/2024/lei-8327-2024-id6058":["Art. 2","Art. 3"]}}
 {"norma":"PI/leis-ordinarias/2024/lei-8387-2024-id6171","altera":{"PI/leis-ordinarias/1981/lei-3808-1981-id2184":["Art. 10, Caput","Art. 91"],"PI/leis-ordinarias/1984/lei-3936-1984-id1173":["Art. 17"],"PI/leis-complementares/1996/lei-complementar-17-1996-id674":["Art. 4"],"PI/leis-complementares/2006/lei-complementar-68-2006-id107":["Art. 24"]},"acrescenta":{"PI/leis-ordinarias/1981/lei-3808-1981-id2184":["Art. 28-A","Art. 59-B"],"PI/leis-ordinarias/1984/lei-3936-1984-id1173":["Art. 17-A"]},"revoga":{"PI/leis-ordinarias/2016/lei-6792-2016-id3881":["Art. 16, § 5"]}}
 {"norma":"PI/leis-ordinarias/2024/lei-8391-2024-id6167","altera":{"PI/leis-ordinarias/2017/lei-6938-2017-id4023":["Art. 1","Art. 2"]},"acrescenta":{"PI/leis-ordinarias/2017/lei-6938-2017-id4023":["Art. 3","Art. 4","Art. 5","Art. 6"]}}
 {"norma":"PI/leis-ordinarias/2024/lei-8392-2024-id6172","altera":{"PI/leis-ordinarias/1989/lei-4257-1989-id1689":[],"PI/leis-ordinarias/1988/lei-4254-1988-id1828":["Anexo I"],"PI/leis-ordinarias/2017/lei-7001-2017-id4161":["Art. 4, Inciso I"]},"revoga":{"PI/leis-ordinarias/1989/lei-4257-1989-id1689":["Art. 24, § 1"]}}

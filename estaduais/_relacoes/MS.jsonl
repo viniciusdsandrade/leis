@@ -3803,7 +3803,7 @@
 {"norma":"MS/leis-complementares/2019/lc-267-2019-6ac05bc50cb7","altera":{"MS/leis-complementares/2015/lc-201-2015-807a0566515c":[]}}
 {"norma":"MS/leis-complementares/2019/lc-268-2019-c708f73fd0a5","altera":{"MS/leis-complementares/1990/lc-053-1990-ff6e653dca4d":["Art. 95"]}}
 {"norma":"MS/leis-complementares/2019/lc-270-2019-94e2eb383a9e","altera":{"MS/leis-complementares/2016/lc-230-2016-a3952be82fed":["Art. 13"]}}
-{"norma":"MS/leis-complementares/2019/lc-271-2019-8b5ba03f7582","altera":{"MS/leis-complementares/2005/lc-114-2005-f252edbe0419":[],"MS/leis-complementares/2018/lc-247-2018-7cfb8ed09ce8":[]},"acrescenta":{"MS/leis-complementares/2018/lc-247-2018-7cfb8ed09ce8":["Art. 3, Parágrafo Único"]}}
+{"norma":"MS/leis-complementares/2019/lc-271-2019-8b5ba03f7582","altera":{"MS/leis-complementares/2005/lc-114-2005-f252edbe0419":[]},"acrescenta":{"MS/leis-complementares/2018/lc-247-2018-7cfb8ed09ce8":["Art. 3, Parágrafo Único"]}}
 {"norma":"MS/leis-complementares/2020/lc-272-2020-2e13baa7a346","altera":{"MS/leis-complementares/2015/lc-213-2015-8fbcc50a87ea":["Art. 1","Art. 2"]}}
 {"norma":"MS/leis-complementares/2020/lc-273-2020-1bdd5838970c","altera":{"MS/leis-complementares/2001/lc-95-2001-99c7b4e15e02":[]}}
 {"norma":"MS/leis-complementares/2020/lc-275-2020-a9bb6df78b6e","altera":{"MS/leis-complementares/1990/lc-053-1990-ff6e653dca4d":[]}}
@@ -4934,7 +4934,7 @@
 {"norma":"MS/leis-ordinarias/2019/lei-5464-2019-b935173931d2","altera":{"MS/leis-ordinarias/2019/lei-5366-2019-5a9b71f4b380":["Art. 2, Caput"]}}
 {"norma":"MS/leis-ordinarias/2019/lei-5466-2019-df25c1980cde","revoga":{"MS/leis-ordinarias/2006/lei-3244-2006-54fee35da86a":[""],"MS/leis-ordinarias/2007/lei-3479-2007-ff180a7933fe":[""],"MS/leis-ordinarias/2011/lei-4038-2011-e4b4270a275e":[""],"MS/leis-ordinarias/2015/lei-4696-2015-b91bd9dc0b38":[""]}}
 {"norma":"MS/leis-ordinarias/2019/lei-5470-2019-05afaa3e66e6","altera":{"MS/leis-ordinarias/2017/lei-5143-2017-117bd4e6af63":["Art. 3","Art. 5"]},"revoga":{"MS/leis-ordinarias/2017/lei-5143-2017-117bd4e6af63":["Art. 4"]}}
-{"norma":"MS/leis-ordinarias/2019/lei-5472-2019-198175c8fef9","altera":{"MS/leis-ordinarias/2016/lei-4857-2016-02969b694545":["Art. 3","Art. 18"]},"acrescenta":{"MS/leis-ordinarias/2015/lei-4715-2015-4034390002a3":["Art. 12-I"]}}
+{"norma":"MS/leis-ordinarias/2019/lei-5472-2019-198175c8fef9","altera":{"MS/leis-ordinarias/2016/lei-4857-2016-02969b694545":["Art. 3","Art. 18"]}}
 {"norma":"MS/leis-ordinarias/2019/lei-5476-2019-6572cd8a4614","altera":{"MS/leis-ordinarias/1997/lei-1810-1997-037448c46af3":[],"MS/leis-ordinarias/1999/lei-2062-1999-4663e60a43c5":[]},"revoga":{"MS/leis-ordinarias/2001/lei-2212-2001-470a580e08b6":["Art. 2","Anexo Único"]}}
 {"norma":"MS/leis-ordinarias/2019/lei-5477-2019-3302ad5c44b3","altera":{"MS/leis-ordinarias/1990/lei-1102-1990-d5cfc722c5b2":["Art. 192"]}}
 {"norma":"MS/leis-ordinarias/2019/lei-5478-2019-9f6f9981920c","altera":{"MS/leis-ordinarias/2012/lei-4282-2012-8ca10702c914":["Anexo"]}}
@@ -5149,7 +5149,6 @@
 {"norma":"MS/leis-ordinarias/2023/lei-6088-2023-63be19fe5056","altera":{"MS/leis-ordinarias/2017/lei-5038-2017-329ce5e16567":["Art. 4, Caput","Art. 5","Art. 6"]}}
 {"norma":"MS/leis-ordinarias/2023/lei-6102-2023-d4994e649766","altera":{"MS/leis-ordinarias/2011/lei-4135-2011-f12a1379d763":[]}}
 {"norma":"MS/leis-ordinarias/2023/lei-6104-2023-90534c758868","altera":{"MS/leis-ordinarias/2018/lei-5225-2018-e4e29bb30287":["Art. 15"]}}
-{"norma":"MS/leis-ordinarias/2023/lei-6106-2023-3e3be964ca20","altera":{"MS/leis-ordinarias/2023/lei-6093-2023-aaa344a6410e":[]}}
 {"norma":"MS/leis-ordinarias/2023/lei-6110-2023-c0b7883bbd87","altera":{"MS/leis-ordinarias/2001/lei-2315-2001-53cafa2247e7":[],"MS/leis-ordinarias/2022/lei-6009-2022-28ef4d8b5b52":[]},"revoga":{"MS/leis-ordinarias/2012/lei-4170-2012-613f681fad6d":["Art. 2"]}}
 {"norma":"MS/leis-ordinarias/2023/lei-6113-2023-ba315b1114f4","altera":{"MS/leis-ordinarias/2019/lei-5466-2019-df25c1980cde":[]}}
 {"norma":"MS/leis-ordinarias/2023/lei-6114-2023-c49c7f15b76b","altera":{"MS/leis-ordinarias/2009/lei-3687-2009-79ef7b3b8b4b":["Art. 7"]}}

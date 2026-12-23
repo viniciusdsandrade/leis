@@ -576,7 +576,7 @@
 {"norma":"RR/leis-ordinarias/2016/lei-ordinaria-1138-2016-id1710","altera":{"RR/leis-ordinarias/1993/lei-ordinaria-59-1993-id557":["Anexo Único"]}}
 {"norma":"RR/leis-ordinarias/2016/lei-ordinaria-1150-2016-id1748","altera":{"RR/leis-ordinarias/1998/lei-ordinaria-215-1998-id364":[]}}
 {"norma":"RR/leis-ordinarias/2016/lei-ordinaria-1159-2016-id1765","altera":{"RR/leis-ordinarias/2016/lei-ordinaria-1027-2016-id1641":[]}}
-{"norma":"RR/leis-ordinarias/2017/lei-ordinaria-1164-2017-id1787","altera":{"RR/leis-ordinarias/2001/lei-ordinaria-297-2001-id1154":[]}}
+{"norma":"RR/leis-ordinarias/2017/lei-ordinaria-1164-2017-id1787","altera":{"RR/leis-ordinarias/2001/lei-ordinaria-297-2001-id1154":[]},"revoga":{"RR/leis-ordinarias/2007/lei-ordinaria-580-2007-id859":[""]}}
 {"norma":"RR/leis-ordinarias/2017/lei-ordinaria-1169-2017-id1826","altera":{"RR/leis-ordinarias/2011/lei-ordinaria-828-2011-id1009":["Art. 7, § 3","Art. 11","Art. 20, Inciso II","Art. 25","Art. 37","Art. 38","Art. 34","Art. 42, Inciso VI"]},"revoga":{"RR/leis-ordinarias/2011/lei-ordinaria-828-2011-id1009":["Anexo II"]}}
 {"norma":"RR/leis-ordinarias/2017/lei-ordinaria-1175-2017-id1856","altera":{"RR/leis-ordinarias/2012/lei-ordinaria-880-2012-id1547":[]}}
 {"norma":"RR/leis-ordinarias/2017/lei-ordinaria-1177-2017-id1865","altera":{"RR/leis-ordinarias/1999/lei-ordinaria-232-1999-id763":["Art. 3"]}}
@@ -751,7 +751,7 @@
 {"norma":"RR/leis-ordinarias/2025/lei-ordinaria-2156-2025-id4862","revoga":{"RR/leis-ordinarias/2017/lei-ordinaria-1166-2017-id1805":[""]}}
 {"norma":"RR/leis-ordinarias/2025/lei-ordinaria-2175-2025-id4893","altera":{"RR/leis-ordinarias/2014/lei-ordinaria-965-2014-id652":[]}}
 {"norma":"RR/leis-ordinarias/2025/lei-ordinaria-2181-2025-id4905","altera":{"RR/leis-ordinarias/2020/lei-ordinaria-1439-2020-id1321":[]},"acrescenta":{"RR/leis-ordinarias/2020/lei-ordinaria-1439-2020-id1321":["Art. 11-A"]}}
-{"norma":"RR/leis-ordinarias/2025/lei-ordinaria-2192-2025-id4875","altera":{"RR/leis-ordinarias/1993/lei-ordinaria-59-1993-id557":[]},"revoga":{"RR/leis-ordinarias/2017/lei-ordinaria-1187-2017-id1911":[""]}}
+{"norma":"RR/leis-ordinarias/2025/lei-ordinaria-2192-2025-id4875","revoga":{"RR/leis-ordinarias/2017/lei-ordinaria-1187-2017-id1911":[""]}}
 {"norma":"RR/leis-ordinarias/2025/lei-ordinaria-2205-2025-id4883","altera":{"RR/leis-ordinarias/2020/lei-ordinaria-1386-2020-id724":[]}}
 {"norma":"RR/leis-ordinarias/2025/lei-ordinaria-2206-2025-id4916","revoga":{"RR/leis-ordinarias/1996/lei-ordinaria-125-1996-id714":["Art. 16"]}}
 {"norma":"RR/leis-ordinarias/2025/lei-ordinaria-2209-2025-id4919","altera":{"RR/leis-ordinarias/2017/lei-ordinaria-1172-2017-id1842":["Art. 11-A"]}}

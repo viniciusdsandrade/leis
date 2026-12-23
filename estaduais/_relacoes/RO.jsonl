@@ -30,7 +30,6 @@
 {"norma":"RO/decretos-legislativos/2022/decreto-legislativo-1807-2022-id10757","revoga":{"RO/decretos-legislativos/2021/decreto-legislativo-1483-2021-id10164":[""],"RO/decretos-legislativos/2021/decreto-legislativo-1476-2021-id10157":[""],"RO/decretos-legislativos/2021/decreto-legislativo-1548-2021-id10205":[""]}}
 {"norma":"RO/decretos-legislativos/2022/decreto-legislativo-1885-2022-id10841","revoga":{"RO/constituicao/1989/constituicao-estadual-2-1989-id7419":["Art. 20-A, Parágrafo Único"]}}
 {"norma":"RO/decretos-legislativos/2022/decreto-legislativo-2054-2022-id11127","revoga":{"RO/decretos-legislativos/2021/decreto-legislativo-1360-2021-id10002":[""]}}
-{"norma":"RO/decretos-legislativos/2023/decreto-legislativo-2105-2023-id11264","acrescenta":{"RO/leis-ordinarias/2018/lei-ordinaria-4426-2018-id8737":["Art. 3, § 10"]}}
 {"norma":"RO/decretos-legislativos/2023/decreto-legislativo-2266-2023-id11490","revoga":{"RO/decretos-legislativos/1984/decreto-legislativo-4-1984-id3990":[""]}}
 {"norma":"RO/decretos-legislativos/2023/decreto-legislativo-2407-2023-id11759","revoga":{"RO/decretos-legislativos/2023/decreto-legislativo-2403-2023-id11737":[""]}}
 {"norma":"RO/decretos-legislativos/2023/decreto-legislativo-2476-2023-id11860","revoga":{"RO/decretos-legislativos/2023/decreto-legislativo-2473-2023-id11855":[""]}}
@@ -751,14 +750,13 @@
 {"norma":"RO/leis-complementares/2016/lei-complementar-871-2016-id7486","altera":{"RO/leis-complementares/2013/lei-complementar-730-2013-id6408":[]},"acrescenta":{"RO/leis-complementares/2013/lei-complementar-730-2013-id6408":["Art. 15-A"]}}
 {"norma":"RO/leis-complementares/2016/lei-complementar-872-2016-id7495","revoga":{"RO/leis-complementares/2014/lei-complementar-784-2014-id6806":[""]}}
 {"norma":"RO/leis-complementares/2016/lei-complementar-874-2016-id7532","altera":{"RO/leis-complementares/2013/lei-complementar-746-2013-id6568":["Art. 8"]}}
-{"norma":"RO/leis-complementares/2016/lei-complementar-875-2016-id7531","altera":{"RO/leis-complementares/2011/lei-complementar-622-2011-id5381":[],"RO/leis-complementares/2008/lei-complementar-447-2008-id4139":[],"RO/leis-complementares/1992/lei-complementar-68-1992-id3785":[],"RO/leis-complementares/2015/lei-complementar-827-2015-id7145":[]},"acrescenta":{"RO/leis-complementares/2015/lei-complementar-827-2015-id7145":["Art. 76-A"]},"revoga":{"RO/leis-complementares/2015/lei-complementar-827-2015-id7145":["Art. 69-A"]}}
+{"norma":"RO/leis-complementares/2016/lei-complementar-875-2016-id7531","altera":{"RO/leis-complementares/2015/lei-complementar-827-2015-id7145":[]},"acrescenta":{"RO/leis-complementares/2015/lei-complementar-827-2015-id7145":["Art. 76-A"]},"revoga":{"RO/leis-complementares/2015/lei-complementar-827-2015-id7145":["Art. 69-A"]}}
 {"norma":"RO/leis-complementares/2016/lei-complementar-877-2016-id7540","altera":{"RO/leis-complementares/2004/lei-complementar-296-2004-id429":["Art. 3"]}}
 {"norma":"RO/leis-complementares/2016/lei-complementar-879-2016-id7542","altera":{"RO/leis-complementares/2015/lei-complementar-842-2015-id7290":["Art. 2, Inciso I","Art. 7","Art. 2"],"RO/leis-ordinarias/1996/lei-ordinaria-688-1996-id4569":["Art. 2","Art. 27-A"]}}
-{"norma":"RO/leis-complementares/2016/lei-complementar-880-2016-id7563","altera":{"RO/leis-complementares/2012/lei-complementar-680-2012-id5882":[]}}
 {"norma":"RO/leis-complementares/2016/lei-complementar-881-2016-id7543","altera":{"RO/leis-ordinarias/1992/lei-ordinaria-435-1992-id958":["Art. 9"]}}
 {"norma":"RO/leis-complementares/2016/lei-complementar-882-2016-id7544","altera":{"RO/leis-complementares/2011/lei-complementar-622-2011-id5381":["Art. 9"]}}
 {"norma":"RO/leis-complementares/2016/lei-complementar-883-2016-id7545","altera":{"RO/leis-complementares/2015/lei-complementar-827-2015-id7145":["Anexo II"]}}
-{"norma":"RO/leis-complementares/2016/lei-complementar-885-2016-id7547","altera":{"RO/leis-complementares/2015/lei-complementar-841-2015-id7274":["Anexo II"],"RO/leis-complementares/2015/lei-complementar-827-2015-id7145":[],"RO/leis-complementares/2011/lei-complementar-622-2011-id5381":[],"RO/leis-complementares/2008/lei-complementar-447-2008-id4139":[],"RO/leis-complementares/1992/lei-complementar-68-1992-id3785":[],"RO/leis-ordinarias/2013/lei-ordinaria-2981-2013-id6162":[]},"revoga":{"RO/leis-complementares/2013/lei-complementar-706-2013-id6200":[""],"RO/leis-complementares/2015/lei-complementar-827-2015-id7145":["Art. 47"]}}
+{"norma":"RO/leis-complementares/2016/lei-complementar-885-2016-id7547","altera":{"RO/leis-complementares/2015/lei-complementar-841-2015-id7274":["Anexo II"]}}
 {"norma":"RO/leis-complementares/2016/lei-complementar-886-2016-id7573","altera":{"RO/leis-complementares/2013/lei-complementar-714-2013-id6269":[]},"revoga":{"RO/leis-ordinarias/2005/lei-ordinaria-1462-2005-id3439":[""],"RO/leis-complementares/2013/lei-complementar-714-2013-id6269":["Art. 6","Art. 10"]}}
 {"norma":"RO/leis-complementares/2016/lei-complementar-887-2016-id7572","altera":{"RO/leis-complementares/2012/lei-complementar-680-2012-id5882":["Art. 66"]}}
 {"norma":"RO/leis-complementares/2016/lei-complementar-888-2016-id7571","altera":{"RO/leis-complementares/2015/lei-complementar-827-2015-id7145":["Anexo II"]}}
@@ -809,7 +807,7 @@
 {"norma":"RO/leis-complementares/2017/lei-complementar-953-2017-id8069","acrescenta":{"RO/leis-complementares/1994/lei-complementar-117-1994-id250":["Art. 20, § 3"]}}
 {"norma":"RO/leis-complementares/2017/lei-complementar-954-2017-id8066","altera":{"RO/leis-complementares/2016/lei-complementar-868-2016-id7455":["Art. 4, § 1"]}}
 {"norma":"RO/leis-complementares/2017/lei-complementar-955-2017-id8144","altera":{"RO/leis-complementares/2007/lei-complementar-369-2007-id7473":[]}}
-{"norma":"RO/leis-complementares/2017/lei-complementar-956-2017-id8127","altera":{"RO/leis-complementares/1992/lei-complementar-61-1992-id194":[]},"revoga":{"RO/leis-complementares/1997/lei-complementar-186-1997-id319":[""]}}
+{"norma":"RO/leis-complementares/2017/lei-complementar-956-2017-id8127","revoga":{"RO/leis-complementares/1997/lei-complementar-186-1997-id319":[""]}}
 {"norma":"RO/leis-complementares/2017/lei-complementar-957-2017-id8128","acrescenta":{"RO/leis-complementares/1992/lei-complementar-68-1992-id3785":["Art. 192-A","Art. 192-B","Art. 192-C"]}}
 {"norma":"RO/leis-complementares/2017/lei-complementar-958-2017-id8129","altera":{"RO/leis-complementares/2017/lei-complementar-940-2017-id7892":[]},"acrescenta":{"RO/leis-complementares/2017/lei-complementar-940-2017-id7892":["Art. 19, Inciso IV"]},"revoga":{"RO/leis-complementares/2017/lei-complementar-940-2017-id7892":["Art. 18, § 1"]}}
 {"norma":"RO/leis-complementares/2017/lei-complementar-959-2017-id8188","altera":{"RO/leis-complementares/2014/lei-complementar-769-2014-id6690":["Art. 1","Art. 2","Art. 3"]}}
@@ -859,7 +857,7 @@
 {"norma":"RO/leis-complementares/2019/lei-complementar-1017-2019-id8882","altera":{"RO/leis-complementares/1993/lei-complementar-94-1993-id227":["Art. 36","Art. 74","Art. 75","Art. 70"]},"acrescenta":{"RO/leis-complementares/1993/lei-complementar-94-1993-id227":["Art. 50, § 5"]}}
 {"norma":"RO/leis-complementares/2019/lei-complementar-1018-2019-id8883","altera":{"RO/leis-complementares/1993/lei-complementar-94-1993-id227":[]}}
 {"norma":"RO/leis-complementares/2019/lei-complementar-1019-2019-id8884","altera":{"RO/leis-complementares/2006/lei-complementar-358-2006-id489":[]}}
-{"norma":"RO/leis-complementares/2019/lei-complementar-1020-2019-id8885","altera":{"RO/leis-complementares/2013/lei-complementar-731-2013-id6409":["Anexo I"],"RO/leis-complementares/2014/lei-complementar-785-2014-id6822":["Art. 17"]}}
+{"norma":"RO/leis-complementares/2019/lei-complementar-1020-2019-id8885","altera":{"RO/leis-complementares/2013/lei-complementar-731-2013-id6409":["Anexo I"]}}
 {"norma":"RO/leis-complementares/2019/lei-complementar-1021-2019-id8886","acrescenta":{"RO/leis-complementares/2018/lei-complementar-967-2018-id8228":["Art. 16, § 3"]}}
 {"norma":"RO/leis-complementares/2019/lei-complementar-1022-2019-id8887","altera":{"RO/leis-complementares/2018/lei-complementar-967-2018-id8228":["Anexo I","Anexo VII"]},"acrescenta":{"RO/leis-complementares/2018/lei-complementar-967-2018-id8228":["Art. 2, § 4"]}}
 {"norma":"RO/leis-complementares/2019/lei-complementar-1023-2019-id8918","altera":{"RO/leis-complementares/1996/lei-complementar-154-1996-id287":["Art. 73, Inciso IV"],"RO/leis-complementares/2016/lei-complementar-859-2016-id7410":["Art. 109-A","Art. 116","Art. 120"]},"revoga":{"RO/leis-complementares/2014/lei-complementar-763-2014-id6664":[""],"RO/leis-complementares/1996/lei-complementar-154-1996-id287":["Art. 111"],"RO/leis-complementares/2004/lei-complementar-307-2004-id440":["Art. 6","Art. 7","Art. 8","Art. 9","Art. 10","Art. 11","Art. 12","Art. 16","Art. 17","Art. 18","Art. 18-A","Art. 19","Art. 20","Art. 22","Art. 23","Art. 24","Art. 26","Art. 27","Art. 27-A","Art. 27-B","Art. 27-C","Art. 27-D","Art. 27-E","Art. 29","Art. 30","Art. 31","Art. 32","Art. 34","Art. 35","Art. 36","Art. 37","Art. 38","Art. 38-A","Art. 39","Art. 42","Art. 43","Art. 44"],"RO/leis-complementares/2009/lei-complementar-508-2009-id4660":["Art. 4","Art. 5"],"RO/leis-complementares/2014/lei-complementar-765-2014-id6666":["Art. 2","Art. 3","Art. 4","Anexo Único"],"RO/leis-complementares/2014/lei-complementar-786-2014-id6823":["Art. 3","Art. 6"],"RO/leis-complementares/2014/lei-complementar-799-2014-id6883":["Art. 14"]}}
@@ -966,7 +964,7 @@
 {"norma":"RO/leis-complementares/2022/lei-complementar-1152-2022-id10541","altera":{"RO/leis-complementares/2017/lei-complementar-965-2017-id8225":["Anexo II"]}}
 {"norma":"RO/leis-complementares/2022/lei-complementar-1153-2022-id10542","altera":{"RO/leis-complementares/2021/lei-complementar-1117-2021-id10281":["Art. 1"]}}
 {"norma":"RO/leis-complementares/2022/lei-complementar-1155-2022-id10484","altera":{"RO/leis-complementares/2013/lei-complementar-731-2013-id6409":["Art. 15, Caput"]}}
-{"norma":"RO/leis-complementares/2022/lei-complementar-1156-2022-id10485","altera":{"RO/leis-complementares/2020/lei-complementar-1056-2020-id9283":["Anexo I"]},"revoga":{"RO/leis-complementares/2013/lei-complementar-731-2013-id6409":["Art. 14, § 1"]}}
+{"norma":"RO/leis-complementares/2022/lei-complementar-1156-2022-id10485","altera":{"RO/leis-complementares/2020/lei-complementar-1056-2020-id9283":["Anexo I"],"RO/leis-complementares/2013/lei-complementar-731-2013-id6409":[]},"revoga":{"RO/leis-complementares/2013/lei-complementar-731-2013-id6409":["Art. 14, § 1"]}}
 {"norma":"RO/leis-complementares/2022/lei-complementar-1157-2022-id10486","altera":{"RO/leis-complementares/2017/lei-complementar-965-2017-id8225":["Art. 139","Art. 140"]}}
 {"norma":"RO/leis-complementares/2022/lei-complementar-1158-2022-id10487","altera":{"RO/leis-complementares/1992/lei-complementar-68-1992-id3785":["Art. 53"]},"acrescenta":{"RO/leis-complementares/1992/lei-complementar-68-1992-id3785":["Art. 53"]}}
 {"norma":"RO/leis-complementares/2022/lei-complementar-1159-2022-id10554","altera":{"RO/leis-complementares/2003/lei-complementar-283-2003-id4717":["Art. 1","Art. 4","Art. 5, Inciso I"]}}
@@ -1066,7 +1064,7 @@
 {"norma":"RO/leis-complementares/2025/lei-complementar-1263-2025-id12443","altera":{"RO/leis-complementares/2020/lei-complementar-1056-2020-id9283":["Art. 20, Caput"]}}
 {"norma":"RO/leis-complementares/2025/lei-complementar-1264-2025-id12446","revoga":{"RO/leis-complementares/2006/lei-complementar-358-2006-id489":[""]}}
 {"norma":"RO/leis-complementares/2025/lei-complementar-1265-2025-id12448","altera":{"RO/leis-complementares/2013/lei-complementar-703-2013-id6176":["Art. 18","Anexo I"]}}
-{"norma":"RO/leis-complementares/2025/lei-complementar-1266-2025-id12480","acrescenta":{"RO/leis-complementares/2024/lei-complementar-1247-2024-id12196":["Art. 8, Parágrafo Único"]},"revoga":{"RO/leis-complementares/2015/lei-complementar-829-2015-id7128":[""]}}
+{"norma":"RO/leis-complementares/2025/lei-complementar-1266-2025-id12480","acrescenta":{"RO/leis-complementares/2024/lei-complementar-1247-2024-id12196":["Art. 8, Parágrafo Único"]}}
 {"norma":"RO/leis-complementares/2025/lei-complementar-1267-2025-id12484","altera":{"RO/leis-complementares/2020/lei-complementar-1056-2020-id9283":["Art. 2, Inciso II","Art. 12-A","Art. 15","Art. 18, § 2","Anexo II-A","Anexo III-A","Anexo V","Anexo VII"]},"acrescenta":{"RO/leis-complementares/2020/lei-complementar-1056-2020-id9283":["Art. 2, Inciso I"]}}
 {"norma":"RO/leis-complementares/2025/lei-complementar-1268-2025-id12489","altera":{"RO/leis-complementares/2017/lei-complementar-965-2017-id8225":["Art. 71","Art. 159, Caput"]},"acrescenta":{"RO/leis-complementares/2017/lei-complementar-965-2017-id8225":["Art. 131-A","Art. 138-A"]}}
 {"norma":"RO/leis-complementares/2025/lei-complementar-1269-2025-id12546","altera":{"RO/leis-complementares/2024/lei-complementar-1257-2024-id12380":["Art. 24"]}}
@@ -1655,7 +1653,7 @@
 {"norma":"RO/leis-ordinarias/2013/lei-ordinaria-3269-2013-id6561","altera":{"RO/leis-ordinarias/2000/lei-ordinaria-950-2000-id1473":["Art. 6, Inciso IV"]}}
 {"norma":"RO/leis-ordinarias/2013/lei-ordinaria-3272-2013-id6564","altera":{"RO/leis-ordinarias/2012/lei-ordinaria-2747-2012-id5726":["Art. 3, Inciso I"]}}
 {"norma":"RO/leis-ordinarias/2013/lei-ordinaria-3297-2013-id6592","altera":{"RO/leis-ordinarias/2010/lei-ordinaria-2262-2010-id4920":[]}}
-{"norma":"RO/leis-ordinarias/2013/lei-ordinaria-3305-2013-id6598","altera":{"RO/leis-ordinarias/2011/lei-ordinaria-2589-2011-id5508":[]},"revoga":{"RO/leis-ordinarias/2009/lei-ordinaria-2104-2009-id4678":[""],"RO/leis-ordinarias/2011/lei-ordinaria-2589-2011-id5508":["Art. 5, § 5"]}}
+{"norma":"RO/leis-ordinarias/2013/lei-ordinaria-3305-2013-id6598","altera":{"RO/leis-ordinarias/2011/lei-ordinaria-2589-2011-id5508":[]},"revoga":{"RO/leis-ordinarias/2011/lei-ordinaria-2589-2011-id5508":["Art. 5, § 5"]}}
 {"norma":"RO/leis-ordinarias/2013/lei-ordinaria-3308-2013-id6601","altera":{"RO/leis-ordinarias/2013/lei-ordinaria-3138-2013-id6407":["Art. 5","Art. 7","Art. 14"]},"revoga":{"RO/leis-ordinarias/2013/lei-ordinaria-3138-2013-id6407":["Art. 13"]}}
 {"norma":"RO/leis-ordinarias/2013/lei-ordinaria-3309-2013-id6602","altera":{"RO/leis-ordinarias/2002/lei-ordinaria-1072-2002-id3049":[]}}
 {"norma":"RO/leis-ordinarias/2013/lei-ordinaria-3311-2013-id6604","altera":{"RO/leis-ordinarias/1996/lei-ordinaria-688-1996-id4569":["Art. 27"]},"acrescenta":{"RO/leis-ordinarias/2005/lei-ordinaria-1558-2005-id3535":["Art. 1-A, § 8"]}}
@@ -1694,7 +1692,7 @@
 {"norma":"RO/leis-ordinarias/2015/lei-ordinaria-3521-2015-id7019","acrescenta":{"RO/leis-ordinarias/2014/lei-ordinaria-3497-2014-id6981":["Art. 14, § 3"]}}
 {"norma":"RO/leis-ordinarias/2015/lei-ordinaria-3522-2015-id7024","altera":{"RO/leis-ordinarias/2003/lei-ordinaria-1252-2003-id3229":["Art. 1","Art. 2"]}}
 {"norma":"RO/leis-ordinarias/2015/lei-ordinaria-3526-2015-id7032","altera":{"RO/leis-ordinarias/2012/lei-ordinaria-2913-2012-id6005":["Art. 2"]}}
-{"norma":"RO/leis-ordinarias/2015/lei-ordinaria-3527-2015-id7033","altera":{"RO/leis-ordinarias/2009/lei-ordinaria-2186-2009-id4816":["Anexo Único"]},"revoga":{"RO/leis-ordinarias/2015/lei-ordinaria-3517-2015-id8257":[""]}}
+{"norma":"RO/leis-ordinarias/2015/lei-ordinaria-3527-2015-id7033","revoga":{"RO/leis-ordinarias/2015/lei-ordinaria-3517-2015-id8257":[""]}}
 {"norma":"RO/leis-ordinarias/2015/lei-ordinaria-3532-2015-id7040","altera":{"RO/leis-ordinarias/2014/lei-ordinaria-3350-2014-id6699":[]}}
 {"norma":"RO/leis-ordinarias/2015/lei-ordinaria-3551-2015-id7075","altera":{"RO/leis-ordinarias/2012/lei-ordinaria-2840-2012-id5869":["Art. 2, Inciso II"]}}
 {"norma":"RO/leis-ordinarias/2015/lei-ordinaria-3556-2015-id7079","altera":{"RO/leis-ordinarias/2015/lei-ordinaria-3511-2015-id6997":[]},"acrescenta":{"RO/leis-ordinarias/2015/lei-ordinaria-3511-2015-id6997":["Art. 4-A"]}}
@@ -1758,10 +1756,10 @@
 {"norma":"RO/leis-ordinarias/2016/lei-ordinaria-3881-2016-id7632","revoga":{"RO/leis-ordinarias/2015/lei-ordinaria-3656-2015-id7249":["Art. 3, Parágrafo Único"]}}
 {"norma":"RO/leis-ordinarias/2016/lei-ordinaria-3882-2016-id7633","altera":{"RO/leis-ordinarias/2000/lei-ordinaria-950-2000-id1473":["Art. 12, § 1"]}}
 {"norma":"RO/leis-ordinarias/2016/lei-ordinaria-3884-2016-id7635","altera":{"RO/leis-ordinarias/1993/lei-ordinaria-515-1993-id1038":["Art. 1"]}}
-{"norma":"RO/leis-ordinarias/2016/lei-ordinaria-3887-2016-id7638","altera":{"RO/leis-ordinarias/2004/lei-ordinaria-1386-2004-id3363":["Anexo IV"],"RO/leis-ordinarias/2002/lei-ordinaria-1068-2002-id4133":[]}}
+{"norma":"RO/leis-ordinarias/2016/lei-ordinaria-3887-2016-id7638","altera":{"RO/leis-ordinarias/2004/lei-ordinaria-1386-2004-id3363":["Anexo IV"]}}
 {"norma":"RO/leis-ordinarias/2016/lei-ordinaria-3890-2016-id7641","altera":{"RO/leis-ordinarias/2015/lei-ordinaria-3594-2015-id7146":["Art. 44"]}}
 {"norma":"RO/leis-ordinarias/2016/lei-ordinaria-3892-2016-id7642","altera":{"RO/leis-ordinarias/2002/lei-ordinaria-1064-2002-id3041":[]}}
-{"norma":"RO/leis-ordinarias/2016/lei-ordinaria-3894-2016-id7644","altera":{"RO/leis-ordinarias/1996/lei-ordinaria-688-1996-id4569":[],"RO/leis-ordinarias/2000/lei-ordinaria-912-2000-id1435":[],"RO/leis-ordinarias/2005/lei-ordinaria-1558-2005-id3535":["Art. 2, § 5","Art. 1-A, § 8"]},"revoga":{"RO/leis-ordinarias/1996/lei-ordinaria-688-1996-id4569":["Art. 92, § 1"]}}
+{"norma":"RO/leis-ordinarias/2016/lei-ordinaria-3894-2016-id7644","altera":{"RO/leis-ordinarias/1996/lei-ordinaria-688-1996-id4569":[],"RO/leis-ordinarias/2005/lei-ordinaria-1558-2005-id3535":["Art. 2, § 5","Art. 1-A, § 8"]},"revoga":{"RO/leis-ordinarias/1996/lei-ordinaria-688-1996-id4569":["Art. 92, § 1"]}}
 {"norma":"RO/leis-ordinarias/2016/lei-ordinaria-3896-2016-id7646","revoga":{"RO/leis-ordinarias/1990/lei-ordinaria-301-1990-id824":[""]}}
 {"norma":"RO/leis-ordinarias/2016/lei-ordinaria-3897-2016-id7650","altera":{"RO/leis-ordinarias/2011/lei-ordinaria-2482-2011-id5335":["Art. 1","Art. 4","Art. 5"]}}
 {"norma":"RO/leis-ordinarias/2016/lei-ordinaria-3900-2016-id7647","altera":{"RO/leis-ordinarias/2007/lei-ordinaria-1758-2007-id3732":[],"RO/leis-ordinarias/2007/lei-ordinaria-1724-2007-id3700":["Art. 1-A"]}}
@@ -1785,7 +1783,7 @@
 {"norma":"RO/leis-ordinarias/2016/lei-ordinaria-3967-2016-id7774","altera":{"RO/leis-ordinarias/2016/lei-ordinaria-3921-2016-id7689":[]}}
 {"norma":"RO/leis-ordinarias/2017/lei-ordinaria-3972-2017-id7805","altera":{"RO/leis-ordinarias/2013/lei-ordinaria-3018-2013-id6215":[]}}
 {"norma":"RO/leis-ordinarias/2017/lei-ordinaria-3973-2017-id7806","revoga":{"RO/leis-ordinarias/2015/lei-ordinaria-3595-2015-id7140":[""]}}
-{"norma":"RO/leis-ordinarias/2017/lei-ordinaria-3974-2017-id7807","altera":{"RO/leis-ordinarias/2011/lei-ordinaria-2589-2011-id5508":[]},"revoga":{"RO/leis-ordinarias/2009/lei-ordinaria-2104-2009-id4678":[""]}}
+{"norma":"RO/leis-ordinarias/2017/lei-ordinaria-3974-2017-id7807","altera":{"RO/leis-ordinarias/2011/lei-ordinaria-2589-2011-id5508":[]}}
 {"norma":"RO/leis-ordinarias/2017/lei-ordinaria-3979-2017-id7826","revoga":{"RO/leis-ordinarias/2006/lei-ordinaria-1604-2006-id3580":[""]}}
 {"norma":"RO/leis-ordinarias/2017/lei-ordinaria-3985-2017-id7827","revoga":{"RO/leis-ordinarias/2017/lei-ordinaria-3973-2017-id7806":[""]}}
 {"norma":"RO/leis-ordinarias/2017/lei-ordinaria-3986-2017-id7820","altera":{"RO/leis-ordinarias/2015/lei-ordinaria-3599-2015-id7144":[]}}
@@ -1801,7 +1799,7 @@
 {"norma":"RO/leis-ordinarias/2017/lei-ordinaria-4068-2017-id7953","altera":{"RO/leis-ordinarias/2015/lei-ordinaria-3504-2015-id6990":["Art. 2"]}}
 {"norma":"RO/leis-ordinarias/2017/lei-ordinaria-4076-2017-id7961","revoga":{"RO/leis-ordinarias/2012/lei-ordinaria-2688-2012-id5639":[""]}}
 {"norma":"RO/leis-ordinarias/2017/lei-ordinaria-4078-2017-id9193","altera":{"RO/leis-ordinarias/2005/lei-ordinaria-1473-2005-id3450":[]}}
-{"norma":"RO/leis-ordinarias/2017/lei-ordinaria-4081-2017-id7971","altera":{"RO/leis-ordinarias/1996/lei-ordinaria-688-1996-id4569":[],"RO/leis-ordinarias/2000/lei-ordinaria-912-2000-id1435":[]}}
+{"norma":"RO/leis-ordinarias/2017/lei-ordinaria-4081-2017-id7971","altera":{"RO/leis-ordinarias/1996/lei-ordinaria-688-1996-id4569":[]}}
 {"norma":"RO/leis-ordinarias/2017/lei-ordinaria-4093-2017-id7991","altera":{"RO/leis-ordinarias/2016/lei-ordinaria-3924-2016-id7692":[]}}
 {"norma":"RO/leis-ordinarias/2017/lei-ordinaria-4095-2017-id7993","altera":{"RO/leis-ordinarias/2017/lei-ordinaria-4059-2017-id7944":["Art. 1, Caput","Art. 5"]}}
 {"norma":"RO/leis-ordinarias/2017/lei-ordinaria-4107-2017-id8141","altera":{"RO/leis-ordinarias/2016/lei-ordinaria-3864-2016-id7594":[]}}
@@ -1841,10 +1839,10 @@
 {"norma":"RO/leis-ordinarias/2017/lei-ordinaria-4217-2017-id8218","revoga":{"RO/leis-ordinarias/2014/lei-ordinaria-3366-2014-id6766":[""]}}
 {"norma":"RO/leis-ordinarias/2017/lei-ordinaria-4218-2017-id8219","altera":{"RO/leis-ordinarias/2002/lei-ordinaria-1053-2002-id3030":[]}}
 {"norma":"RO/leis-ordinarias/2017/lei-ordinaria-4220-2017-id8221","acrescenta":{"RO/leis-ordinarias/2016/lei-ordinaria-3864-2016-id7594":["Art. 5, Inciso XLI"]}}
-{"norma":"RO/leis-ordinarias/2017/lei-ordinaria-4223-2017-id8222","altera":{"RO/leis-ordinarias/2007/lei-ordinaria-1841-2007-id3868":[]},"revoga":{"RO/leis-ordinarias/2001/lei-ordinaria-1017-2001-id2994":[""]}}
+{"norma":"RO/leis-ordinarias/2017/lei-ordinaria-4223-2017-id8222","altera":{"RO/leis-ordinarias/2007/lei-ordinaria-1841-2007-id3868":[]}}
 {"norma":"RO/leis-ordinarias/2017/lei-ordinaria-4225-2017-id8234","altera":{"RO/leis-ordinarias/2000/lei-ordinaria-920-2000-id1443":[]}}
 {"norma":"RO/leis-ordinarias/2017/lei-ordinaria-4229-2017-id8223","altera":{"RO/leis-ordinarias/2002/lei-ordinaria-1052-2002-id3029":[]},"acrescenta":{"RO/leis-ordinarias/2002/lei-ordinaria-1052-2002-id3029":["Anexo III"]}}
-{"norma":"RO/leis-ordinarias/2018/lei-ordinaria-4236-2018-id8254","acrescenta":{"RO/leis-ordinarias/2001/lei-ordinaria-982-2001-id1505":["Art. 3, Inciso VI"]},"revoga":{"RO/leis-ordinarias/2000/lei-ordinaria-886-2000-id1409":[""]}}
+{"norma":"RO/leis-ordinarias/2018/lei-ordinaria-4236-2018-id8254","acrescenta":{"RO/leis-ordinarias/2001/lei-ordinaria-982-2001-id1505":["Art. 3, Inciso VI"]}}
 {"norma":"RO/leis-ordinarias/2018/lei-ordinaria-4237-2018-id8348","altera":{"RO/leis-ordinarias/2013/lei-ordinaria-3270-2013-id6562":[]}}
 {"norma":"RO/leis-ordinarias/2018/lei-ordinaria-4238-2018-id8259","altera":{"RO/leis-ordinarias/2012/lei-ordinaria-2721-2012-id5732":["Art. 1, Parágrafo Único"]}}
 {"norma":"RO/leis-ordinarias/2018/lei-ordinaria-4245-2018-id8284","altera":{"RO/leis-ordinarias/2012/lei-ordinaria-2771-2012-id5794":["Art. 3"]}}
@@ -1887,7 +1885,7 @@
 {"norma":"RO/leis-ordinarias/2019/lei-ordinaria-4473-2019-id8851","altera":{"RO/leis-ordinarias/2013/lei-ordinaria-3018-2013-id6215":["Art. 30","Art. 33"]}}
 {"norma":"RO/leis-ordinarias/2019/lei-ordinaria-4475-2019-id8853","revoga":{"RO/leis-ordinarias/2017/lei-ordinaria-4043-2017-id7913":[""]}}
 {"norma":"RO/leis-ordinarias/2019/lei-ordinaria-4480-2019-id8846","altera":{"RO/leis-ordinarias/2016/lei-ordinaria-3846-2016-id7574":["Art. 7, Caput","Anexo Único"]}}
-{"norma":"RO/leis-ordinarias/2019/lei-ordinaria-4487-2019-id8861","altera":{"RO/leis-ordinarias/1987/lei-ordinaria-150-1987-id673":["Art. 9, Inciso VII"]},"revoga":{"RO/leis-ordinarias/2004/lei-ordinaria-1353-2004-id3330":["Art. 2"]}}
+{"norma":"RO/leis-ordinarias/2019/lei-ordinaria-4487-2019-id8861","altera":{"RO/leis-ordinarias/1987/lei-ordinaria-150-1987-id673":["Art. 9, Inciso VII"]}}
 {"norma":"RO/leis-ordinarias/2019/lei-ordinaria-4488-2019-id8898","altera":{"RO/leis-ordinarias/2009/lei-ordinaria-2204-2009-id4885":["Art. 18, Parágrafo Único","Art. 18"]}}
 {"norma":"RO/leis-ordinarias/2019/lei-ordinaria-4491-2019-id8900","revoga":{"RO/leis-ordinarias/2009/lei-ordinaria-2117-2009-id4690":[""]}}
 {"norma":"RO/leis-ordinarias/2019/lei-ordinaria-4519-2019-id8953","altera":{"RO/leis-ordinarias/2016/lei-ordinaria-3924-2016-id7692":["Art. 17"]}}
@@ -2200,7 +2198,7 @@
 {"norma":"RO/leis-ordinarias/2026/lei-ordinaria-6399-2026-id13884","altera":{"RO/leis-ordinarias/2023/lei-ordinaria-5714-2023-id11920":[]}}
 {"norma":"RO/leis-ordinarias/2026/lei-ordinaria-6400-2026-id13887","revoga":{"RO/leis-ordinarias/2017/lei-ordinaria-3989-2017-id7831":[""]}}
 {"norma":"RO/leis-ordinarias/2026/lei-ordinaria-6418-2026-id14024","altera":{"RO/leis-ordinarias/2025/lei-ordinaria-6284-2025-id13332":["Art. 2"]}}
-{"norma":"RO/leis-ordinarias/2026/lei-ordinaria-6419-2026-id14025","altera":{"RO/leis-ordinarias/2023/lei-ordinaria-5714-2023-id11920":[]},"acrescenta":{"RO/leis-ordinarias/2023/lei-ordinaria-5714-2023-id11920":["Art. 2-A","Art. 2-B","Art. 2-C","Art. 2-D"]},"revoga":{"RO/leis-ordinarias/2009/lei-ordinaria-2186-2009-id4816":[""]}}
+{"norma":"RO/leis-ordinarias/2026/lei-ordinaria-6419-2026-id14025","altera":{"RO/leis-ordinarias/2023/lei-ordinaria-5714-2023-id11920":[]},"acrescenta":{"RO/leis-ordinarias/2023/lei-ordinaria-5714-2023-id11920":["Art. 2-A","Art. 2-B","Art. 2-C","Art. 2-D"]}}
 {"norma":"RO/leis-ordinarias/2026/lei-ordinaria-6446-2026-id14129","altera":{"RO/leis-ordinarias/2014/lei-ordinaria-3423-2014-id6846":["Art. 3, Caput","Art. 8, Parágrafo Único"]}}
 {"norma":"RO/leis-ordinarias/2026/lei-ordinaria-6454-2026-id14140","altera":{"RO/leis-ordinarias/2016/lei-ordinaria-3949-2016-id7804":[]},"acrescenta":{"RO/leis-ordinarias/2016/lei-ordinaria-3949-2016-id7804":["Art. 4-A"]}}
 {"norma":"RO/leis-ordinarias/2026/lei-ordinaria-6456-2026-id14142","revoga":{"RO/leis-ordinarias/2026/lei-ordinaria-6358-2026-id13607":[""]}}
@@ -2393,15 +2391,15 @@
 {"norma":"RO/resolucoes/2024/resolucao-603-2024-id12417","revoga":{"RO/resolucoes/2024/resolucao-599-2024-id12409":["Art. 19, Parágrafo Único"]}}
 {"norma":"RO/resolucoes/2024/resolucao-604-2024-id12418","altera":{"RO/resolucoes/2024/resolucao-601-2024-id12411":["Anexo Único"]}}
 {"norma":"RO/resolucoes/2025/resolucao-605-2025-id12481","altera":{"RO/resolucoes/2021/resolucao-499-2021-id10330":["Art. 3"],"RO/resolucoes/2024/resolucao-601-2024-id12411":["Art. 8","Anexo Único"]},"acrescenta":{"RO/resolucoes/2024/resolucao-601-2024-id12411":["Art. 1, § 8"]}}
-{"norma":"RO/resolucoes/2025/resolucao-606-2025-id12482","altera":{"RO/resolucoes/2024/resolucao-601-2024-id12411":["Art. 8","Anexo Único"],"RO/resolucoes/2021/resolucao-499-2021-id10330":["Art. 3"]},"acrescenta":{"RO/resolucoes/2024/resolucao-601-2024-id12411":["Art. 1, § 8"]},"revoga":{"RO/resolucoes/2021/resolucao-486-2021-id9863":[""]}}
-{"norma":"RO/resolucoes/2025/resolucao-607-2025-id12485","acrescenta":{"RO/resolucoes/2024/resolucao-601-2024-id12411":["Art. 3, § 3"]},"revoga":{"RO/resolucoes/2021/resolucao-486-2021-id9863":[""]}}
+{"norma":"RO/resolucoes/2025/resolucao-606-2025-id12482","altera":{"RO/resolucoes/2024/resolucao-601-2024-id12411":["Art. 8","Anexo Único"],"RO/resolucoes/2021/resolucao-499-2021-id10330":["Art. 3"]},"acrescenta":{"RO/resolucoes/2024/resolucao-601-2024-id12411":["Art. 1, § 8"]}}
+{"norma":"RO/resolucoes/2025/resolucao-607-2025-id12485","acrescenta":{"RO/resolucoes/2024/resolucao-601-2024-id12411":["Art. 3, § 3"]}}
 {"norma":"RO/resolucoes/2025/resolucao-612-2025-id12498","altera":{"RO/resolucoes/2025/resolucao-609-2025-id12492":["Art. 8, Caput"]}}
-{"norma":"RO/resolucoes/2025/resolucao-613-2025-id12499","acrescenta":{"RO/resolucoes/2024/resolucao-601-2024-id12411":["Art. 1, § 9"]},"revoga":{"RO/resolucoes/2021/resolucao-486-2021-id9863":[""]}}
-{"norma":"RO/resolucoes/2025/resolucao-618-2025-id12533","acrescenta":{"RO/resolucoes/2024/resolucao-600-2024-id12410":["Art. 15-A"]},"revoga":{"RO/resolucoes/2016/resolucao-349-2016-id7596":[""]}}
-{"norma":"RO/resolucoes/2025/resolucao-620-2025-id12536","acrescenta":{"RO/resolucoes/2024/resolucao-601-2024-id12411":["Art. 1, § 10"]},"revoga":{"RO/resolucoes/2021/resolucao-486-2021-id9863":[""]}}
+{"norma":"RO/resolucoes/2025/resolucao-613-2025-id12499","acrescenta":{"RO/resolucoes/2024/resolucao-601-2024-id12411":["Art. 1, § 9"]}}
+{"norma":"RO/resolucoes/2025/resolucao-618-2025-id12533","acrescenta":{"RO/resolucoes/2024/resolucao-600-2024-id12410":["Art. 15-A"]}}
+{"norma":"RO/resolucoes/2025/resolucao-620-2025-id12536","acrescenta":{"RO/resolucoes/2024/resolucao-601-2024-id12411":["Art. 1, § 10"]}}
 {"norma":"RO/resolucoes/2025/resolucao-622-2025-id12550","revoga":{"RO/resolucoes/2023/resolucao-558-2023-id11590":[""]}}
-{"norma":"RO/resolucoes/2025/resolucao-624-2025-id12578","altera":{"RO/resolucoes/2024/resolucao-601-2024-id12411":["Anexo Único"]},"revoga":{"RO/resolucoes/2021/resolucao-486-2021-id9863":[""]}}
-{"norma":"RO/resolucoes/2025/resolucao-627-2025-id12581","altera":{"RO/resolucoes/2024/resolucao-601-2024-id12411":["Art. 1, § 7"]},"revoga":{"RO/resolucoes/2021/resolucao-486-2021-id9863":[""]}}
+{"norma":"RO/resolucoes/2025/resolucao-624-2025-id12578","altera":{"RO/resolucoes/2024/resolucao-601-2024-id12411":["Anexo Único"]}}
+{"norma":"RO/resolucoes/2025/resolucao-627-2025-id12581","altera":{"RO/resolucoes/2024/resolucao-601-2024-id12411":["Art. 1, § 7"]}}
 {"norma":"RO/resolucoes/2025/resolucao-629-2025-id12661","revoga":{"RO/resolucoes/2025/resolucao-616-2025-id12531":[""]}}
 {"norma":"RO/resolucoes/2025/resolucao-631-2025-id12696","altera":{"RO/resolucoes/2024/resolucao-588-2024-id12258":[]}}
 {"norma":"RO/resolucoes/2025/resolucao-636-2025-id12757","revoga":{"RO/resolucoes/2025/resolucao-625-2025-id12579":[""]}}
@@ -2410,11 +2408,11 @@
 {"norma":"RO/resolucoes/2025/resolucao-643-2025-id12949","altera":{"RO/resolucoes/2023/resolucao-561-2023-id11615":["Art. 2"]}}
 {"norma":"RO/resolucoes/2025/resolucao-645-2025-id12951","altera":{"RO/resolucoes/2025/resolucao-637-2025-id12758":["Art. 1, Caput"]}}
 {"norma":"RO/resolucoes/2025/resolucao-647-2025-id13064","acrescenta":{"RO/resolucoes/2023/resolucao-561-2023-id11615":["Art. 2, Inciso XX"]}}
-{"norma":"RO/resolucoes/2025/resolucao-648-2025-id13130","acrescenta":{"RO/resolucoes/2024/resolucao-601-2024-id12411":["Art. 1, § 8-A"]},"revoga":{"RO/resolucoes/2021/resolucao-486-2021-id9863":[""]}}
-{"norma":"RO/resolucoes/2025/resolucao-656-2025-id13194","acrescenta":{"RO/resolucoes/2024/resolucao-601-2024-id12411":["Art. 3, § 4"]},"revoga":{"RO/resolucoes/2021/resolucao-486-2021-id9863":[""]}}
+{"norma":"RO/resolucoes/2025/resolucao-648-2025-id13130","acrescenta":{"RO/resolucoes/2024/resolucao-601-2024-id12411":["Art. 1, § 8-A"]}}
+{"norma":"RO/resolucoes/2025/resolucao-656-2025-id13194","acrescenta":{"RO/resolucoes/2024/resolucao-601-2024-id12411":["Art. 3, § 4"]}}
 {"norma":"RO/resolucoes/2025/resolucao-658-2025-id13293","altera":{"RO/resolucoes/2012/resolucao-211-2012-id5709":["Art. 1, § 2"]},"acrescenta":{"RO/resolucoes/2012/resolucao-211-2012-id5709":["Art. 4, § 2"]}}
 {"norma":"RO/resolucoes/2026/resolucao-659-2026-id13412","altera":{"RO/resolucoes/2021/resolucao-499-2021-id10330":["Art. 1","Art. 3","Art. 2"]}}
-{"norma":"RO/resolucoes/2026/resolucao-663-2026-id13568","altera":{"RO/resolucoes/2024/resolucao-601-2024-id12411":["Art. 3, Caput","Art. 7, Parágrafo Único"]},"acrescenta":{"RO/resolucoes/2024/resolucao-601-2024-id12411":["Art. 7, § 2"]},"revoga":{"RO/resolucoes/2021/resolucao-486-2021-id9863":[""]}}
+{"norma":"RO/resolucoes/2026/resolucao-663-2026-id13568","altera":{"RO/resolucoes/2024/resolucao-601-2024-id12411":["Art. 3, Caput","Art. 7, Parágrafo Único"]},"acrescenta":{"RO/resolucoes/2024/resolucao-601-2024-id12411":["Art. 7, § 2"]}}
 {"norma":"RO/resolucoes/2026/resolucao-668-2026-id13599","altera":{"RO/resolucoes/2024/resolucao-581-2024-id12179":["Art. 5, § 2","Art. 9"]},"acrescenta":{"RO/resolucoes/2024/resolucao-581-2024-id12179":["Art. 10, § 1"]}}
 {"norma":"RO/resolucoes/2026/resolucao-670-2026-id13601","altera":{"RO/resolucoes/2025/resolucao-640-2025-id12858":["Art. 1, Inciso III"]}}
 {"norma":"RO/resolucoes/2026/resolucao-671-2026-id13814","altera":{"RO/resolucoes/2026/resolucao-669-2026-id13600":["Art. 4","Art. 6, Inciso I"]}}

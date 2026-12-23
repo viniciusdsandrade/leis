@@ -1407,7 +1407,7 @@
 {"norma":"DF/decretos/2014/dec-36036-2014-11-20","altera":{"DF/decretos/2010/dec-32598-2010-12-15":["Art. 30"]}}
 {"norma":"DF/decretos/2014/dec-36043-2014-11-21","altera":{"DF/decretos/2014/dec-35666-2014-07-24":["Art. 1, Inciso II"]}}
 {"norma":"DF/decretos/2014/dec-36062-2014-11-26","altera":{"DF/decretos/2010/dec-32598-2010-12-15":["Art. 30"]}}
-{"norma":"DF/decretos/2014/dec-36072-2014-11-27","altera":{"DF/decretos/2010/dec-31793-2010-06-11":[]}}
+{"norma":"DF/decretos/2014/dec-36072-2014-11-27","altera":{"DF/decretos/2010/dec-31793-2010-06-11":[],"DF/decretos/2011/dec-33431-2011-12-20":[]}}
 {"norma":"DF/decretos/2014/dec-36084-2014-12-01","altera":{"DF/decretos/2014/dec-35881-2014-10-07":["Art. 1, Parágrafo Único","Art. 2, Parágrafo Único"]}}
 {"norma":"DF/decretos/2014/dec-36087-2014-12-02","altera":{"DF/decretos/2014/dec-35505-2014-06-05":["Art. 1, Inciso XIV"]}}
 {"norma":"DF/decretos/2014/dec-36103-2014-12-04","altera":{"DF/decretos/2014/dec-36084-2014-12-01":["Art. 14"]},"revoga":{"DF/decretos/2014/dec-36084-2014-12-01":["Art. 19"]}}
@@ -2093,7 +2093,7 @@
 {"norma":"DF/decretos/2019/dec-40302-2019-12-05","altera":{"DF/decretos/2018/dec-39272-2018-08-02":["Art. 67","Art. 88","Art. 90"]},"revoga":{"DF/decretos/2018/dec-39272-2018-08-02":["Art. 90, § 4"]}}
 {"norma":"DF/decretos/2019/dec-40303-2019-12-05","altera":{"DF/decretos/2019/dec-40076-2019-09-03":[]}}
 {"norma":"DF/decretos/2019/dec-40313-2019-12-11","altera":{"DF/decretos/2019/dec-40213-2019-10-30":[]}}
-{"norma":"DF/decretos/2019/dec-40315-2019-12-13","altera":{"DF/leis-complementares/2009/lc-806-2009-06-12":[],"DF/decretos/2014/dec-35738-2014-08-18":[]}}
+{"norma":"DF/decretos/2019/dec-40315-2019-12-13","altera":{"DF/decretos/2014/dec-35738-2014-08-18":[]}}
 {"norma":"DF/decretos/2019/dec-40327-2019-12-19","revoga":{"DF/decretos/2019/dec-39610-2019-01-01":["Art. 7, Inciso V"]}}
 {"norma":"DF/decretos/2019/dec-40329-2019-12-19","altera":{"DF/decretos/2006/dec-27521-2006-12-19":[]}}
 {"norma":"DF/decretos/2019/dec-40334-2019-12-20","altera":{"DF/decretos/2019/dec-39610-2019-01-01":[]}}
@@ -3516,6 +3516,7 @@
 {"norma":"DF/instrucoes-normativas/2019/in-3-2019-05-06","altera":{"DF/instrucoes-normativas/2015/in-1-2015-03-04":[]}}
 {"norma":"DF/instrucoes-normativas/2019/in-4-2019-02-07","altera":{"DF/instrucoes-normativas/2018/in-1-2018-01-17":["Art. 3, § 1","Art. 3"]},"acrescenta":{"DF/instrucoes-normativas/2018/in-1-2018-01-17":["Art. 3, § 4"]}}
 {"norma":"DF/instrucoes-normativas/2019/in-4-2019-03-19","altera":{"DF/instrucoes-normativas/2017/in-04-2017-04-26":["Art. 1"]}}
+{"norma":"DF/instrucoes-normativas/2019/in-7-2019-05-03","revoga":{"DF/instrucoes-normativas/2019/in-5-2019-04-29":[""]}}
 {"norma":"DF/instrucoes-normativas/2019/in-9-2019-05-10","altera":{"DF/instrucoes-normativas/2018/in-6-2018-05-25":["Art. 5","Art. 10","Art. 11","Art. 12","Art. 25","Art. 10, Caput","Art. 26"]},"revoga":{"DF/instrucoes-normativas/2018/in-6-2018-05-25":["Art. 27"]}}
 {"norma":"DF/instrucoes-normativas/2020/in-1-2020-01-15","altera":{"DF/instrucoes-normativas/2019/in-2-2019-09-02":["Art. 4"]}}
 {"norma":"DF/instrucoes-normativas/2020/in-1-2020-02-21","altera":{"DF/instrucoes-normativas/2017/in-2-2017-03-28":[]}}
@@ -6320,7 +6321,6 @@
 {"norma":"DF/portarias/2014/port-59-2014-03-24","altera":{"DF/portarias/2012/port-134-2012-09-14":[]}}
 {"norma":"DF/portarias/2014/port-63-2014-03-13","altera":{"DF/portarias/2013/port-188-2013-09-20":["Art. 1"]}}
 {"norma":"DF/portarias/2014/port-65-2014-03-25","altera":{"DF/portarias/2013/port-85-2013-04-29":["Anexo I"]}}
-{"norma":"DF/portarias/2014/port-67-2014-09-26","altera":{"DF/portarias/2014/port-48-2014-07-02":[]}}
 {"norma":"DF/portarias/2014/port-7-2014-01-06","altera":{"DF/portarias/2006/port-225-2006-07-19":["Art. 1","Art. 1, Inciso IX"]}}
 {"norma":"DF/portarias/2014/port-70-2014-03-31","altera":{"DF/portarias/2014/port-58-2014-02-27":["Art. 1, Inciso VIII"]}}
 {"norma":"DF/portarias/2014/port-72-2014-04-03","altera":{"DF/portarias/2006/port-225-2006-07-19":["Art. 1, Inciso IX"]}}
@@ -6954,6 +6954,7 @@
 {"norma":"DF/portarias/2018/port-104-2018-04-19","revoga":{"DF/portarias/2014/port-12-2014-02-20":[""]}}
 {"norma":"DF/portarias/2018/port-104-2018-05-03","revoga":{"DF/portarias/2016/port-185-2016-12-01":[""]}}
 {"norma":"DF/portarias/2018/port-105-2018-03-12","altera":{"DF/decretos/2017/dec-38782-2017-12-29":[]}}
+{"norma":"DF/portarias/2018/port-106-2018-04-20","altera":{"DF/portarias/2016/port-158-2016-09-20":[]}}
 {"norma":"DF/portarias/2018/port-106-2018-12-19","altera":{"DF/portarias/2018/port-29-2018-06-19":[]}}
 {"norma":"DF/portarias/2018/port-107-2018-05-03","revoga":{"DF/portarias/2017/port-225-2017-10-03":[""]}}
 {"norma":"DF/portarias/2018/port-108-2018-05-07","revoga":{"DF/portarias/2016/port-98-2016-08-10":[""]}}
@@ -6966,6 +6967,7 @@
 {"norma":"DF/portarias/2018/port-119-2018-03-22","altera":{"DF/decretos/2017/dec-38782-2017-12-29":[]}}
 {"norma":"DF/portarias/2018/port-12-2018-02-06","revoga":{"DF/portarias/2015/port-78-2015-11-04":[""]}}
 {"norma":"DF/portarias/2018/port-120-2018-03-06","revoga":{"DF/portarias/2016/port-226-2016-09-12":["Art. 12"]}}
+{"norma":"DF/portarias/2018/port-122-2018-05-16","acrescenta":{"DF/portarias/2017/port-230-2017-10-03":["Art. 7, Inciso IX"]}}
 {"norma":"DF/portarias/2018/port-122-2018-10-31","revoga":{"DF/portarias/2016/port-58-2016-07-27":[""]}}
 {"norma":"DF/portarias/2018/port-1227-2018-11-05","altera":{"DF/portarias/2017/port-444-2017-08-23":["Art. 2"]}}
 {"norma":"DF/portarias/2018/port-123-2018-09-24","altera":{"DF/portarias/2018/port-60-2018-06-26":[]}}
@@ -7155,6 +7157,7 @@
 {"norma":"DF/portarias/2018/port-609-2018-10-25","revoga":{"DF/portarias/2016/port-310-2016-11-14":[""]}}
 {"norma":"DF/portarias/2018/port-61-2018-05-24","revoga":{"DF/portarias/2017/port-45-2017-03-14":[""]}}
 {"norma":"DF/portarias/2018/port-63-2018-02-14","altera":{"DF/decretos/2017/dec-38782-2017-12-29":[]}}
+{"norma":"DF/portarias/2018/port-63-2018-09-04","altera":{"DF/portarias/2018/port-54-2018-08-14":["Art. 1"]}}
 {"norma":"DF/portarias/2018/port-67-2018-06-04","altera":{"DF/portarias/2017/port-72-2017-05-25":[]}}
 {"norma":"DF/portarias/2018/port-68-2018-02-16","altera":{"DF/decretos/2017/dec-38782-2017-12-29":[]}}
 {"norma":"DF/portarias/2018/port-68-2018-07-18","revoga":{"DF/portarias/2017/port-11-2017-03-23":[""]}}
@@ -7364,6 +7367,7 @@
 {"norma":"DF/portarias/2019/port-381-2019-12-20","altera":{"DF/portarias/2012/port-130-2012-08-29":[]}}
 {"norma":"DF/portarias/2019/port-382-2019-12-20","altera":{"DF/portarias/2018/port-60-2018-03-06":[]}}
 {"norma":"DF/portarias/2019/port-383-2019-12-20","altera":{"DF/portarias/2019/port-155-2019-04-26":["Anexo IV"]}}
+{"norma":"DF/portarias/2019/port-384-2019-10-24","revoga":{"DF/portarias/2018/port-305-2018-08-21":[""]}}
 {"norma":"DF/portarias/2019/port-387-2019-12-20","revoga":{"DF/portarias/2014/port-234-2014-10-23":[""]}}
 {"norma":"DF/portarias/2019/port-389-2019-12-24","altera":{"DF/decretos/2019/dec-39652-2019-02-05":[]}}
 {"norma":"DF/portarias/2019/port-392-2019-12-26","altera":{"DF/decretos/2019/dec-39652-2019-02-05":[]}}
@@ -7426,6 +7430,7 @@
 {"norma":"DF/portarias/2019/port-86-2019-12-11","revoga":{"DF/portarias/2018/port-6-2018-03-14":[""],"DF/portarias/2019/port-50-2019-08-16":[""]}}
 {"norma":"DF/portarias/2019/port-88-2019-02-21","altera":{"DF/decretos/2019/dec-39652-2019-02-05":[]}}
 {"norma":"DF/portarias/2019/port-89-2019-09-05","altera":{"DF/portarias/2019/port-49-2019-05-27":[]}}
+{"norma":"DF/portarias/2019/port-91-2019-12-17","regulamenta":{"DF/decretos/2019/dec-40213-2019-10-30":[]}}
 {"norma":"DF/portarias/2019/port-95-2019-02-27","altera":{"DF/decretos/2019/dec-39652-2019-02-05":[]}}
 {"norma":"DF/portarias/2019/port-96-2019-02-27","altera":{"DF/portarias/2018/port-543-2018-12-04":[]}}
 {"norma":"DF/portarias/2019/port-97-2019-09-24","altera":{"DF/portarias/2019/port-28-2019-04-09":["Art. 6"]}}
@@ -7980,6 +7985,7 @@
 {"norma":"DF/portarias/2021/port-283-2021-10-20","altera":{"DF/decretos/2021/dec-41727-2021-01-20":[]}}
 {"norma":"DF/portarias/2021/port-287-2021-10-27","altera":{"DF/decretos/2021/dec-41727-2021-01-20":[]}}
 {"norma":"DF/portarias/2021/port-289-2021-10-28","altera":{"DF/decretos/2021/dec-41727-2021-01-20":[]}}
+{"norma":"DF/portarias/2021/port-29-2021-01-08","revoga":{"DF/portarias/2019/port-916-2019-11-01":[""]}}
 {"norma":"DF/portarias/2021/port-29-2021-01-19","revoga":{"DF/portarias/2019/port-298-2019-10-14":[""]}}
 {"norma":"DF/portarias/2021/port-291-2021-06-17","revoga":{"DF/portarias/2019/port-120-2019-04-05":[""]}}
 {"norma":"DF/portarias/2021/port-291-2021-09-06","altera":{"DF/portarias/2021/port-152-2021-05-31":["Art. 1"]}}
@@ -8056,6 +8062,7 @@
 {"norma":"DF/portarias/2021/port-419-2021-12-08","revoga":{"DF/portarias/2021/port-5-2021-01-08":["Art. 15"]}}
 {"norma":"DF/portarias/2021/port-420-2021-11-11","altera":{"DF/portarias/2021/port-350-2021-10-28":[]}}
 {"norma":"DF/portarias/2021/port-425-2021-12-17","altera":{"DF/portarias/2021/port-289-2021-09-06":["Art. 2"]}}
+{"norma":"DF/portarias/2021/port-43-2021-03-04","altera":{"DF/portarias/2020/port-19-2020-02-12":[]}}
 {"norma":"DF/portarias/2021/port-43-2021-03-19","revoga":{"DF/portarias/2015/port-232-2015-12-03":[""]}}
 {"norma":"DF/portarias/2021/port-434-2021-12-20","altera":{"DF/portarias/2021/port-8-2021-01-14":["Art. 3"]}}
 {"norma":"DF/portarias/2021/port-435-2021-08-30","revoga":{"DF/portarias/2020/port-285-2020-09-24":[""]}}

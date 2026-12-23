@@ -1683,7 +1683,7 @@
 {"norma":"GO/decretos/2004/dec-5968-2004-id61164","altera":{"GO/decretos/2001/dec-5355-2001-id61593":[],"GO/decretos/2001/dec-5458-2001-id61692":["Art. 6"]}}
 {"norma":"GO/decretos/2004/dec-5982-2004-id61177","altera":{"GO/decretos/1997/dec-4852-1997-id67266":[]}}
 {"norma":"GO/decretos/2004/dec-5984-2004-id61179","altera":{"GO/decretos/1997/dec-4852-1997-id67266":["Art. 1","Anexo IX"]}}
-{"norma":"GO/decretos/2004/dec-5987-2004-id61182","altera":{"GO/decretos/2004/dec-5961-2004-id61157":["Art. 1, Inciso III"],"GO/decretos/2001/dec-5355-2001-id61593":["Art. 1"]}}
+{"norma":"GO/decretos/2004/dec-5987-2004-id61182","altera":{"GO/decretos/2001/dec-5355-2001-id61593":["Art. 1"],"GO/decretos/2004/dec-5961-2004-id61157":["Art. 1, Inciso III"]}}
 {"norma":"GO/decretos/2004/dec-5988-2004-id61183","altera":{"GO/decretos/1992/dec-3786-1992-id63664":[]}}
 {"norma":"GO/decretos/2004/dec-5991-2004-id61186","altera":{"GO/decretos/1997/dec-4852-1997-id67266":[]}}
 {"norma":"GO/decretos/2004/dec-5993-2004-id61188","altera":{"GO/decretos/2003/dec-5832-2003-id61368":["Art. 2"]}}
@@ -3116,7 +3116,7 @@
 {"norma":"GO/decretos/2019/dec-9478-2019-id72386","altera":{"GO/decretos/1997/dec-4852-1997-id67266":["Anexo IX"]}}
 {"norma":"GO/decretos/2019/dec-9479-2019-id72393","altera":{"GO/decretos/1997/dec-4852-1997-id67266":["Anexo VIII","Art. 2"]}}
 {"norma":"GO/decretos/2019/dec-9480-2019-id72394","altera":{"GO/decretos/1997/dec-4852-1997-id67266":["Anexo X"]}}
-{"norma":"GO/decretos/2019/dec-9486-2019-id72401","altera":{"GO/decretos/2019/dec-9432-2019-id72002":["Art. 4, Inciso II"],"GO/decretos/2019/dec-9433-2019-id72003":["Art. 4"]},"regulamenta":{"GO/leis-ordinarias/2018/lei-20367-2018-id100311":[]}}
+{"norma":"GO/decretos/2019/dec-9486-2019-id72401","altera":{"GO/decretos/2019/dec-9432-2019-id72002":["Art. 4, Inciso II"],"GO/decretos/2019/dec-9433-2019-id72003":["Art. 4"]}}
 {"norma":"GO/decretos/2019/dec-9489-2019-id72400","revoga":{"GO/decretos/2016/dec-8621-2016-id68890":[""]}}
 {"norma":"GO/decretos/2019/dec-9490-2019-id72403","altera":{"GO/decretos/2018/dec-9252-2018-id70644":[]}}
 {"norma":"GO/decretos/2019/dec-9491-2019-id72404","altera":{"GO/decretos/2011/dec-7398-2011-id64488":["Art. 12"]}}
@@ -3262,7 +3262,7 @@
 {"norma":"GO/decretos/2021/dec-10018-2021-id104735","revoga":{"GO/decretos/2021/dec-10012-2021-id104718":[""]}}
 {"norma":"GO/decretos/2021/dec-10019-2021-id104736","altera":{"GO/decretos/2021/dec-9960-2021-id104371":[]}}
 {"norma":"GO/decretos/2021/dec-9777-2021-id103685","revoga":{"GO/decretos/2005/dec-6339-2005-id61076":[""]}}
-{"norma":"GO/decretos/2021/dec-9779-2021-id103690","altera":{"GO/decretos/2019/dec-9528-2019-id72443":[],"GO/decretos/2019/dec-9581-2019-id72493":[]}}
+{"norma":"GO/decretos/2021/dec-9779-2021-id103690","altera":{"GO/decretos/2019/dec-9581-2019-id72493":[],"GO/decretos/2019/dec-9528-2019-id72443":[]}}
 {"norma":"GO/decretos/2021/dec-9791-2021-id103710","altera":{"GO/decretos/1997/dec-4852-1997-id67266":[]}}
 {"norma":"GO/decretos/2021/dec-9792-2021-id103711","altera":{"GO/decretos/2019/dec-9543-2019-id72458":[]}}
 {"norma":"GO/decretos/2021/dec-9793-2021-id103712","altera":{"GO/decretos/2020/dec-9660-2020-id103155":[]}}
@@ -3304,7 +3304,7 @@
 {"norma":"GO/decretos/2021/dec-9850-2021-id103942","altera":{"GO/decretos/1997/dec-4852-1997-id67266":["Anexo XII"]}}
 {"norma":"GO/decretos/2021/dec-9851-2021-id103943","altera":{"GO/decretos/1997/dec-4852-1997-id67266":[],"GO/decretos/2016/dec-8802-2016-id69550":["Art. 6"],"GO/decretos/2020/dec-9716-2020-id103439":["Art. 5, Inciso VIII"],"GO/decretos/2021/dec-9834-2021-id103901":[]}}
 {"norma":"GO/decretos/2021/dec-9852-2021-id103945","altera":{"GO/decretos/2000/dec-5265-2000-id61834":[]}}
-{"norma":"GO/decretos/2021/dec-9853-2021-id103946","revoga":{"GO/decretos/2020/dec-9737-2020-id103555":["Art. 8, Inciso I"],"GO/decretos/2017/dec-9067-2017-id69811":[""]}}
+{"norma":"GO/decretos/2021/dec-9853-2021-id103946","revoga":{"GO/decretos/2017/dec-9067-2017-id69811":[""],"GO/decretos/2020/dec-9737-2020-id103555":["Art. 8, Inciso I"]}}
 {"norma":"GO/decretos/2021/dec-9854-2021-id103947","altera":{"GO/decretos/2021/dec-9848-2021-id103937":[]},"revoga":{"GO/decretos/2021/dec-9848-2021-id103937":["Art. 6","Art. 7","Art. 8"]}}
 {"norma":"GO/decretos/2021/dec-9856-2021-id103949","altera":{"GO/decretos/2020/dec-9751-2020-id103610":[]},"revoga":{"GO/decretos/2020/dec-9751-2020-id103610":["Art. 27-A"],"GO/decretos/2020/dec-9685-2020-id103251":[""],"GO/decretos/2021/dec-9829-2021-id103896":[""]}}
 {"norma":"GO/decretos/2021/dec-9859-2021-id103959","altera":{"GO/decretos/2015/dec-8407-2015-id67487":[]}}
@@ -3318,7 +3318,7 @@
 {"norma":"GO/decretos/2021/dec-9873-2021-id103990","altera":{"GO/decretos/1997/dec-4852-1997-id67266":["Anexo IX"]}}
 {"norma":"GO/decretos/2021/dec-9874-2021-id103991","altera":{"GO/decretos/1997/dec-4852-1997-id67266":["Anexo IX"]}}
 {"norma":"GO/decretos/2021/dec-9876-2021-id103995","revoga":{"GO/decretos/2019/dec-9484-2019-id72396":["Art. 5"]}}
-{"norma":"GO/decretos/2021/dec-9877-2021-id103996","altera":{"GO/decretos/2021/dec-9853-2021-id103946":[]},"revoga":{"GO/decretos/2021/dec-9853-2021-id103946":["Art. 5, Inciso I"]}}
+{"norma":"GO/decretos/2021/dec-9877-2021-id103996","revoga":{"GO/decretos/2021/dec-9853-2021-id103946":["Art. 5, Inciso I"]}}
 {"norma":"GO/decretos/2021/dec-9878-2021-id103997","revoga":{"GO/decretos/2021/dec-9853-2021-id103946":["Art. 5, Inciso II"]}}
 {"norma":"GO/decretos/2021/dec-9884-2021-id104068","altera":{"GO/decretos/2020/dec-9719-2020-id103446":[]}}
 {"norma":"GO/decretos/2021/dec-9885-2021-id104069","altera":{"GO/decretos/2019/dec-9449-2019-id72019":[]}}
@@ -3395,7 +3395,7 @@
 {"norma":"GO/decretos/2022/dec-10040-2022-id105080","altera":{"GO/decretos/2019/dec-9581-2019-id72493":[]}}
 {"norma":"GO/decretos/2022/dec-10041-2022-id105081","altera":{"GO/decretos/2020/dec-9597-2020-id72512":[]}}
 {"norma":"GO/decretos/2022/dec-10042-2022-id105082","altera":{"GO/decretos/2019/dec-9526-2019-id72441":[]}}
-{"norma":"GO/decretos/2022/dec-10044-2022-id105108","altera":{"GO/decretos/2019/dec-9432-2019-id72002":[]},"regulamenta":{"GO/leis-ordinarias/2018/lei-20367-2018-id100311":[]}}
+{"norma":"GO/decretos/2022/dec-10044-2022-id105108","altera":{"GO/decretos/2019/dec-9432-2019-id72002":[]}}
 {"norma":"GO/decretos/2022/dec-10045-2022-id105109","altera":{"GO/decretos/2021/dec-9876-2021-id103995":["Anexo Único"]}}
 {"norma":"GO/decretos/2022/dec-10046-2022-id105110","altera":{"GO/decretos/2020/dec-9593-2020-id72508":["Anexo Único"]}}
 {"norma":"GO/decretos/2022/dec-10047-2022-id105112","altera":{"GO/decretos/1997/dec-4852-1997-id67266":["Anexo VIII","Anexo IX","Anexo XII","Anexo XIII","Art. 482","Art. 483, § 1"]}}
@@ -3408,7 +3408,7 @@
 {"norma":"GO/decretos/2022/dec-10055-2022-id105141","revoga":{"GO/decretos/2016/dec-8777-2016-id69526":[""]},"regulamenta":{"GO/leis-ordinarias/2003/lei-14600-2003-id81226":[]}}
 {"norma":"GO/decretos/2022/dec-10056-2022-id105144","revoga":{"GO/decretos/2015/dec-8467-2015-id67547":[""]}}
 {"norma":"GO/decretos/2022/dec-10057-2022-id105145","altera":{"GO/decretos/2021/dec-9943-2021-id104289":["Anexo Único"]}}
-{"norma":"GO/decretos/2022/dec-10059-2022-id105155","altera":{"GO/decretos/2021/dec-9853-2021-id103946":[]},"revoga":{"GO/decretos/2017/dec-9067-2017-id69811":[""]}}
+{"norma":"GO/decretos/2022/dec-10059-2022-id105155","altera":{"GO/decretos/2021/dec-9853-2021-id103946":[]}}
 {"norma":"GO/decretos/2022/dec-10061-2022-id105170","altera":{"GO/decretos/2017/dec-9082-2017-id69825":[]}}
 {"norma":"GO/decretos/2022/dec-10062-2022-id105255","altera":{"GO/decretos/2021/dec-9883-2021-id104002":[]}}
 {"norma":"GO/decretos/2022/dec-10064-2022-id105257","altera":{"GO/decretos/2018/dec-9177-2018-id70398":[]}}
@@ -3418,7 +3418,6 @@
 {"norma":"GO/decretos/2022/dec-10069-2022-id105302","altera":{"GO/decretos/2021/dec-9842-2021-id103925":["Anexo III"]}}
 {"norma":"GO/decretos/2022/dec-10071-2022-id105403","altera":{"GO/decretos/1997/dec-4852-1997-id67266":["Anexo V-B","Anexo VIII"]}}
 {"norma":"GO/decretos/2022/dec-10073-2022-id105408","altera":{"GO/decretos/2002/dec-5642-2002-id61523":["Art. 11"]}}
-{"norma":"GO/decretos/2022/dec-10076-2022-id105411","altera":{"GO/decretos/2009/dec-6949-2009-id63859":[]}}
 {"norma":"GO/decretos/2022/dec-10077-2022-id105412","altera":{"GO/decretos/2012/dec-7733-2012-id65963":[]}}
 {"norma":"GO/decretos/2022/dec-10079-2022-id105415","altera":{"GO/decretos/2021/dec-9960-2021-id104371":[]}}
 {"norma":"GO/decretos/2022/dec-10081-2022-id105431","altera":{"GO/decretos/2021/dec-9920-2021-id104255":[]}}
@@ -3428,7 +3427,7 @@
 {"norma":"GO/decretos/2022/dec-10086-2022-id105546","altera":{"GO/decretos/1997/dec-4852-1997-id67266":[],"GO/decretos/2021/dec-9952-2021-id104311":[]}}
 {"norma":"GO/decretos/2022/dec-10087-2022-id105547","revoga":{"GO/decretos/2019/dec-9484-2019-id72396":["Art. 8"]}}
 {"norma":"GO/decretos/2022/dec-10088-2022-id105591","altera":{"GO/decretos/2012/dec-7647-2012-id65617":[]}}
-{"norma":"GO/decretos/2022/dec-10090-2022-id105600","altera":{"GO/decretos/2021/dec-9853-2021-id103946":["Art. 2","Anexo Único"]},"revoga":{"GO/decretos/2017/dec-9067-2017-id69811":[""]}}
+{"norma":"GO/decretos/2022/dec-10090-2022-id105600","altera":{"GO/decretos/2021/dec-9853-2021-id103946":["Art. 2","Anexo Único"]}}
 {"norma":"GO/decretos/2022/dec-10093-2022-id105650","altera":{"GO/decretos/2019/dec-9550-2019-id72465":[]}}
 {"norma":"GO/decretos/2022/dec-10095-2022-id105658","altera":{"GO/decretos/2019/dec-9568-2019-id72482":[]}}
 {"norma":"GO/decretos/2022/dec-10096-2022-id105653","altera":{"GO/decretos/2016/dec-8800-2016-id69542":[]}}
@@ -3517,7 +3516,7 @@
 {"norma":"GO/decretos/2023/dec-10256-2023-id106998","altera":{"GO/decretos/1997/dec-4852-1997-id67266":["Anexo IX"]}}
 {"norma":"GO/decretos/2023/dec-10259-2023-id107123","altera":{"GO/decretos/1997/dec-4852-1997-id67266":["Anexo VIII"]}}
 {"norma":"GO/decretos/2023/dec-10261-2023-id107131","altera":{"GO/decretos/2023/dec-10206-2023-id106713":[]}}
-{"norma":"GO/decretos/2023/dec-10262-2023-id107156","altera":{"GO/decretos/2021/dec-9939-2021-id104285":["Anexo Único"]},"revoga":{"GO/decretos/2007/dec-6668-2007-id62404":[""]}}
+{"norma":"GO/decretos/2023/dec-10262-2023-id107156","altera":{"GO/decretos/2021/dec-9939-2021-id104285":["Anexo Único"]}}
 {"norma":"GO/decretos/2023/dec-10264-2023-id107175","altera":{"GO/decretos/2021/dec-9853-2021-id103946":["Anexo Único"]},"revoga":{"GO/decretos/2023/dec-10203-2023-id106712":[""]}}
 {"norma":"GO/decretos/2023/dec-10266-2023-id107195","altera":{"GO/decretos/2009/dec-6930-2009-id63840":[]}}
 {"norma":"GO/decretos/2023/dec-10267-2023-id107196","altera":{"GO/decretos/2023/dec-10218-2023-id106750":["Art. 3","Art. 4","Anexo III"]},"revoga":{"GO/decretos/2019/dec-9462-2019-id72160":["Art. 8","Art. 16","Anexo III"]}}
@@ -7339,7 +7338,7 @@
 {"norma":"GO/leis-ordinarias/2024/lei-22980-2024-id109452","altera":{"GO/leis-ordinarias/2009/lei-16488-2009-id87214":[]}}
 {"norma":"GO/leis-ordinarias/2024/lei-23004-2024-id109496","altera":{"GO/leis-ordinarias/1998/lei-13345-1998-id82892":[]}}
 {"norma":"GO/leis-ordinarias/2024/lei-23008-2024-id109500","altera":{"GO/leis-ordinarias/1997/lei-13194-1997-id82287":[]}}
-{"norma":"GO/leis-ordinarias/2024/lei-23009-2024-id109501","altera":{"GO/leis-ordinarias/2023/lei-22317-2023-id107865":[],"GO/leis-ordinarias/2024/lei-22874-2024-id109225":[]},"revoga":{"GO/leis-ordinarias/2023/lei-22087-2023-id107444":["Art. 10, § 3"]}}
+{"norma":"GO/leis-ordinarias/2024/lei-23009-2024-id109501","altera":{"GO/leis-ordinarias/2023/lei-22317-2023-id107865":[],"GO/leis-ordinarias/2023/lei-22087-2023-id107444":[],"GO/leis-ordinarias/2024/lei-22874-2024-id109225":[]},"revoga":{"GO/leis-ordinarias/2023/lei-22087-2023-id107444":["Art. 10, § 3"]}}
 {"norma":"GO/leis-ordinarias/2024/lei-23012-2024-id109597","altera":{"GO/leis-ordinarias/2023/lei-22093-2023-id107460":[]}}
 {"norma":"GO/leis-ordinarias/2024/lei-23020-2024-id109607","altera":{"GO/leis-ordinarias/2018/lei-20247-2018-id100182":[]}}
 {"norma":"GO/leis-ordinarias/2024/lei-23022-2024-id109623","altera":{"GO/leis-ordinarias/2021/lei-21116-2021-id104378":[]}}
@@ -7576,7 +7575,7 @@
 {"norma":"GO/leis-ordinarias/2026/lei-24582-2026-id118698","altera":{"GO/leis-ordinarias/2006/lei-15941-2006-id80054":[]}}
 {"norma":"GO/leis-ordinarias/2026/lei-24595-2026-id118719","altera":{"GO/leis-ordinarias/1998/lei-13266-1998-id82811":[]}}
 {"norma":"GO/leis-ordinarias/2026/lei-24596-2026-id118720","altera":{"GO/leis-ordinarias/2023/lei-21792-2023-id106749":[]}}
-{"norma":"GO/leis-ordinarias/2026/lei-24597-2026-id118721","altera":{"GO/leis-ordinarias/2026/lei-24411-2026-id116082":[]},"revoga":{"GO/leis-ordinarias/2016/lei-19452-2016-id98768":[""]}}
+{"norma":"GO/leis-ordinarias/2026/lei-24597-2026-id118721","altera":{"GO/leis-ordinarias/2026/lei-24411-2026-id116082":[]}}
 {"norma":"GO/leis-ordinarias/2026/lei-24598-2026-id118722","altera":{"GO/leis-ordinarias/2020/lei-20917-2020-id103633":["Anexo I"]}}
 {"norma":"GO/leis-ordinarias/2026/lei-24608-2026-id118769","altera":{"GO/leis-ordinarias/1991/lei-11651-1991-id87836":[]}}
 {"norma":"GO/leis-ordinarias/2026/lei-24630-2026-id118884","regulamenta":{"GO/leis-ordinarias/2020/lei-20850-2020-id103434":["Art. 4, § 6"]}}
