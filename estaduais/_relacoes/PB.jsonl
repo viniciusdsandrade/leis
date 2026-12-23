@@ -7,10 +7,12 @@
 {"norma":"PB/emendas-constitucionais/1994/emenda-constitucional-6-1994-id12032","altera":{"PB/constituicao/1989/constituicao-pb-alpb-ec61-2025":[]}}
 {"norma":"PB/emendas-constitucionais/1995/emenda-constitucional-7-1995-id12033","acrescenta":{"PB/constituicao/1989/constituicao-pb-alpb-ec61-2025":["Art. 54, Inciso VIII"]}}
 {"norma":"PB/emendas-constitucionais/1996/emenda-constitucional-8-1996-id12034","altera":{"PB/constituicao/1989/constituicao-pb-alpb-ec61-2025":["Art. 15, § 1"]}}
+{"norma":"PB/emendas-constitucionais/1997/emenda-constitucional-9-1997-id12035","altera":{"PB/constituicao/1989/constituicao-pb-alpb-ec61-2025":["Art. 178, Parágrafo Único"]}}
 {"norma":"PB/emendas-constitucionais/1999/emenda-constitucional-10-1999-id12036","altera":{"PB/constituicao/1989/constituicao-pb-alpb-ec61-2025":["Art. 10, Inciso II","Art. 79, Caput","Art. 84, Caput","Art. 10, Inciso LI"]}}
 {"norma":"PB/emendas-constitucionais/1999/emenda-constitucional-11-1999-id12044","altera":{"PB/constituicao/1989/constituicao-pb-alpb-ec61-2025":["Art. 14"]}}
 {"norma":"PB/emendas-constitucionais/1999/emenda-constitucional-12-1999-id12045","altera":{"PB/constituicao/1989/constituicao-pb-alpb-ec61-2025":["Art. 59, Caput"]}}
 {"norma":"PB/emendas-constitucionais/2002/emenda-constitucional-14-2002-id12047","altera":{"PB/constituicao/1989/constituicao-pb-alpb-ec61-2025":["Art. 55"]}}
+{"norma":"PB/emendas-constitucionais/2003/emenda-constitucional-15-2003-id12048","acrescenta":{"PB/constituicao/1989/constituicao-pb-alpb-ec61-2025":["Art. 229, § 1"]}}
 {"norma":"PB/emendas-constitucionais/2003/emenda-constitucional-16-2003-id12049","altera":{"PB/constituicao/1989/constituicao-pb-alpb-ec61-2025":["Art. 59, § 4"]}}
 {"norma":"PB/emendas-constitucionais/2003/emenda-constitucional-17-2003-id12050","altera":{"PB/constituicao/1989/constituicao-pb-alpb-ec61-2025":["Art. 69, § 2"]}}
 {"norma":"PB/emendas-constitucionais/2003/emenda-constitucional-18-2003-id12051","altera":{"PB/constituicao/1989/constituicao-pb-alpb-ec61-2025":["Art. 30","Art. 31","Art. 32","Art. 33","Art. 34","Art. 35","Art. 37","Art. 39","Art. 40","Art. 41","Art. 201"]}}
@@ -26,6 +28,7 @@
 {"norma":"PB/emendas-constitucionais/2012/emenda-constitucional-31-2012-id12065","altera":{"PB/constituicao/1989/constituicao-pb-alpb-ec61-2025":["Art. 45"]},"acrescenta":{"PB/constituicao/1989/constituicao-pb-alpb-ec61-2025":["Art. 45, § 5"]}}
 {"norma":"PB/emendas-constitucionais/2013/emenda-constitucional-32-2013-id11379","acrescenta":{"PB/constituicao/1989/constituicao-pb-alpb-ec61-2025":["Art. 2, Inciso XXI"]}}
 {"norma":"PB/emendas-constitucionais/2013/emenda-constitucional-33-2013-id11384","altera":{"PB/constituicao/1989/constituicao-pb-alpb-ec61-2025":["Art. 228"]}}
+{"norma":"PB/emendas-constitucionais/2014/emenda-constitucional-34-2014-id12066","altera":{"PB/constituicao/1989/constituicao-pb-alpb-ec61-2025":["Art. 63"]}}
 {"norma":"PB/emendas-constitucionais/2014/emenda-constitucional-35-2014-id12067","altera":{"PB/constituicao/1989/constituicao-pb-alpb-ec61-2025":["Art. 138"]}}
 {"norma":"PB/emendas-constitucionais/2014/emenda-constitucional-36-2014-id12068","acrescenta":{"PB/constituicao/1989/constituicao-pb-alpb-ec61-2025":["Art. 63, § 5"]}}
 {"norma":"PB/emendas-constitucionais/2014/emenda-constitucional-37-2014-id12069","acrescenta":{"PB/constituicao/1989/constituicao-pb-alpb-ec61-2025":["Art. 48-A"]}}
@@ -148,6 +151,7 @@
 {"norma":"PB/leis-complementares/2012/lei-complementar-108-2012-id13424","altera":{"PB/leis-complementares/2010/lei-complementar-96-2010-id9841":["Art. 15"]}}
 {"norma":"PB/leis-complementares/2012/lei-complementar-111-2012-id13421","altera":{"PB/leis-complementares/2008/lei-complementar-87-2008-id9126":["Art. 36"]}}
 {"norma":"PB/leis-complementares/2012/lei-complementar-114-2012-id13418","altera":{"PB/leis-complementares/2010/lei-complementar-96-2010-id9841":["Art. 9, Inciso LII","Art. 13"]}}
+{"norma":"PB/leis-complementares/2013/lei-complementar-120-2013-id13403","altera":{"PB/leis-complementares/2010/lei-complementar-96-2010-id9841":["Art. 118, Inciso I"]}}
 {"norma":"PB/leis-complementares/2013/lei-complementar-121-2013-id11526","altera":{"PB/leis-complementares/2010/lei-complementar-97-2010-id9842":[]}}
 {"norma":"PB/leis-complementares/2014/lei-complementar-122-2014-id11527","altera":{"PB/leis-complementares/2010/lei-complementar-96-2010-id9841":["Art. 242, Caput"]}}
 {"norma":"PB/leis-complementares/2014/lei-complementar-124-2014-id12099","revoga":{"PB/leis-complementares/2008/lei-complementar-85-2008-id9541":["Art. 211"]}}
@@ -155,6 +159,7 @@
 {"norma":"PB/leis-complementares/2015/lei-complementar-130-2015-id12094","altera":{"PB/leis-complementares/2010/lei-complementar-96-2010-id9841":[]}}
 {"norma":"PB/leis-complementares/2015/lei-complementar-132-2015-id12096","altera":{"PB/leis-complementares/2010/lei-complementar-97-2010-id9842":["Art. 98, § 2"]}}
 {"norma":"PB/leis-complementares/2015/lei-complementar-134-2015-id11972","altera":{"PB/leis-complementares/2010/lei-complementar-96-2010-id9841":[]}}
+{"norma":"PB/leis-complementares/2015/lei-complementar-135-2015-id11973","altera":{"PB/leis-complementares/2010/lei-complementar-96-2010-id9841":["Art. 118, Inciso I"]}}
 {"norma":"PB/leis-complementares/2015/lei-complementar-137-2015-id12097","altera":{"PB/leis-complementares/2010/lei-complementar-96-2010-id9841":["Art. 2"]}}
 {"norma":"PB/leis-complementares/2016/lei-complementar-138-2016-id12116","altera":{"PB/leis-complementares/2011/lei-complementar-101-2011-id10888":["Art. 1"]}}
 {"norma":"PB/leis-complementares/2016/lei-complementar-141-2016-id12304","altera":{"PB/leis-complementares/2010/lei-complementar-96-2010-id9841":["Art. 9"]}}
@@ -553,6 +558,7 @@
 {"norma":"PB/leis-ordinarias/2005/lei-ordinaria-7830-2005-id7978","altera":{"PB/leis-ordinarias/2002/lei-ordinaria-7131-2002-id6928":["Art. 4"]}}
 {"norma":"PB/leis-ordinarias/2005/lei-ordinaria-7838-2005-id7986","altera":{"PB/leis-ordinarias/2003/lei-ordinaria-7337-2003-id7156":["Art. 3"]},"revoga":{"PB/leis-ordinarias/2003/lei-ordinaria-7332-2003-id7151":["Art. 16"]}}
 {"norma":"PB/leis-ordinarias/2005/lei-ordinaria-7839-2005-id7987","altera":{"PB/leis-ordinarias/2002/lei-ordinaria-7069-2002-id8265":[]}}
+{"norma":"PB/leis-ordinarias/2005/lei-ordinaria-7840-2005-id7988","altera":{"PB/leis-ordinarias/1989/lei-ordinaria-5127-1989-id4716":[]}}
 {"norma":"PB/leis-ordinarias/2005/lei-ordinaria-7860-2005-id8008","altera":{"PB/leis-ordinarias/2005/lei-ordinaria-7779-2005-id7928":[]},"revoga":{"PB/leis-ordinarias/2005/lei-ordinaria-7779-2005-id7928":["Art. 25"]}}
 {"norma":"PB/leis-ordinarias/2005/lei-ordinaria-7868-2005-id8016","altera":{"PB/leis-ordinarias/2005/lei-ordinaria-7867-2005-id8015":[]}}
 {"norma":"PB/leis-ordinarias/2005/lei-ordinaria-7869-2005-id8017","altera":{"PB/leis-ordinarias/2004/lei-ordinaria-7694-2004-id7550":[]}}
@@ -1199,6 +1205,7 @@
 {"norma":"PB/leis-ordinarias/2025/lei-ordinaria-13865-2025-id17946","altera":{"PB/leis-ordinarias/2008/lei-ordinaria-8539-2008-id12486":["Art. 2"]}}
 {"norma":"PB/leis-ordinarias/2025/lei-ordinaria-13871-2025-id17953","altera":{"PB/leis-ordinarias/2014/lei-ordinaria-10300-2014-id11473":[]}}
 {"norma":"PB/leis-ordinarias/2025/lei-ordinaria-13898-2025-id18027","altera":{"PB/leis-ordinarias/2016/lei-ordinaria-10796-2016-id12240":[]}}
+{"norma":"PB/leis-ordinarias/2025/lei-ordinaria-13958-2025-id18111","acrescenta":{"PB/leis-ordinarias/2011/lei-ordinaria-9577-2011-id10194":["Art. 4, Inciso I"]}}
 {"norma":"PB/leis-ordinarias/2025/lei-ordinaria-13972-2025-id18139","altera":{"PB/leis-ordinarias/2013/lei-ordinaria-10229-2013-id11399":["Art. 1, § 1"]}}
 {"norma":"PB/leis-ordinarias/2025/lei-ordinaria-13986-2025-id18163","altera":{"PB/leis-ordinarias/2013/lei-ordinaria-10228-2013-id11402":[]}}
 {"norma":"PB/leis-ordinarias/2025/lei-ordinaria-14066-2025-id18269","altera":{"PB/leis-ordinarias/2007/lei-ordinaria-8442-2007-id8858":["Anexo III"]}}
@@ -1229,6 +1236,7 @@
 {"norma":"PB/leis-ordinarias/2026/lei-ordinaria-14347-2026-id18682","altera":{"PB/leis-ordinarias/2018/lei-ordinaria-11288-2018-id13128":["Art. 1, Caput","Art. 7"]},"acrescenta":{"PB/leis-ordinarias/2018/lei-ordinaria-11288-2018-id13128":["Art. 7, Inciso VI"]}}
 {"norma":"PB/leis-ordinarias/2026/lei-ordinaria-14358-2026-id18693","altera":{"PB/leis-ordinarias/2021/lei-ordinaria-11859-2021-id13963":[]}}
 {"norma":"PB/leis-ordinarias/2026/lei-ordinaria-14377-2026-id18736","altera":{"PB/leis-ordinarias/2006/lei-ordinaria-7956-2006-id8105":["Anexo II"]}}
+{"norma":"PB/leis-ordinarias/2026/lei-ordinaria-14378-2026-id18737","acrescenta":{"PB/leis-ordinarias/2007/lei-ordinaria-8186-2007-id8556":["Art. 3, Inciso X"]}}
 {"norma":"PB/leis-ordinarias/2026/lei-ordinaria-14379-2026-id18738","altera":{"PB/leis-ordinarias/2007/lei-ordinaria-8427-2007-id8816":[]}}
 {"norma":"PB/leis-ordinarias/2026/lei-ordinaria-14380-2026-id18739","altera":{"PB/leis-ordinarias/2008/lei-ordinaria-8634-2008-id9056":["Anexo II"]}}
 {"norma":"PB/leis-ordinarias/2026/lei-ordinaria-14387-2026-id18745","altera":{"PB/leis-ordinarias/2007/lei-ordinaria-8186-2007-id8556":[]}}

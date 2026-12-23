@@ -184,9 +184,13 @@ def sem_os_de_fora(texto):
     return texto[1:]
 
 
+# a alínea “e”, os itens "1" e "2.1", o inciso ‘XI-A’: as aspas são da letra ou do número, não de uma citação
+LETRA_ENTRE_ASPAS = re.compile(r"[“\"‘'’]([a-z]{1,2}|[IVXLCDM]{1,7}(?:-[A-Z])?|\d{1,3}(?:\.\d{1,3}){0,3})[”\"’'‘]", re.I)
+
+
 def sem_citacao(texto):
     """A frase com as aspas e os parênteses vazios. O que vai dentro é o nome ou a ementa de outra norma: 'Altera a Lei nº 5, que "Dispõe sobre X, revoga a Lei nº 4"'."""
-    texto = texto.strip(" .")
+    texto = LETRA_ENTRE_ASPAS.sub(r"\1", texto.strip(" ."))
     if texto[:1] in ("\"", "“") and (texto.count("\"") + texto.count("“") + texto.count("”") == 1 or re.fullmatch(r"[\"“][^\"“”]*[\"”]", texto)):
         texto = texto.strip("\"“”")
     texto = re.sub(r"“[^”]*(?:”|$)|\"[^\"]*(?:\"|$)", '""', texto)
@@ -328,11 +332,21 @@ def tipo_citado(tipo):
     return "emenda constitucional" if t.startswith("emenda") else "decreto-lei" if re.fullmatch(r"decreto ?- ?lei", t) else "lei" if t.startswith("lei ordinaria") else t
 
 
-class Indice:
-    """Acha a norma da UF pelo tipo, número e data. Duas com os mesmos dados: não dá para saber."""
+CORRIGENDA = re.compile(r"\b(?:corrigenda|errata)\b", re.I)
 
-    def __init__(self):
-        self.exatas, self.pelo_ano, self.constituicao = {}, {}, {}
+
+def sequencias(texto):
+    """As sequências de quatro palavras do texto, contadas: medem quanto dois textos têm em comum."""
+    palavras = re.findall(r"\w+", sem_acento(texto.lower()))
+    return collections.Counter(tuple(palavras[i:i + 4]) for i in range(max(1, len(palavras) - 3)))
+
+
+class Indice:
+    """Acha a norma da UF pelo tipo, número e data. De duas com os mesmos dados não dá para saber, a não ser que sejam o mesmo ato em dois cadastros da
+    fonte (a publicação e a republicação): aí valem as duas. `texto` devolve o corpo de uma norma pelo caminho."""
+
+    def __init__(self, texto=None):
+        self.exatas, self.pelo_ano, self.constituicao, self.datas, self.texto, self.lidas = {}, {}, {}, {}, texto, {}
 
     def por(self, caminho, numero, data):
         uf, pasta = caminho.split("/")[:2]
@@ -341,31 +355,48 @@ class Indice:
         n = numero_puro(numero)
         if not n:
             return
+        self.datas[caminho] = data[:10]
         ano = data[:4] or next((p for p in caminho.split("/") if re.fullmatch(r"\d{4}", p)), "")
         for indice, quando in ((self.exatas, data[:10]), (self.pelo_ano, ano)):
             if quando:
                 chave = uf, pasta, n, quando
-                indice[chave] = None if chave in indice else caminho
+                indice.setdefault(chave, []).append(caminho)
+
+    def do_ato(self, caminhos, por_orgao):
+        """Os cadastros do ato citado, ou [] se são atos diferentes. A corrigenda só conta o que mudou na publicação: não é o ato."""
+        if len(caminhos) == 1:
+            return caminhos
+        if not self.texto or por_orgao or len({self.datas[c] for c in caminhos}) > 1:
+            return []
+        chave = tuple(caminhos)
+        if chave not in self.lidas:
+            textos = {c: self.texto(c) for c in caminhos}
+            atos = [c for c in caminhos if not CORRIGENDA.search(textos[c][:700])] or caminhos
+            seq = [sequencias(textos[c]) for c in atos]
+            iguais = all(sum((a & b).values()) >= 0.6 * sum((a | b).values()) for i, a in enumerate(seq) for b in seq[:i])
+            self.lidas[chave] = atos if iguais else []
+        return self.lidas[chave]
 
     def achar(self, uf, tipo, numero, data, ano):
+        """Os caminhos da norma citada: nenhum, um ou os vários cadastros do mesmo ato."""
         if tipo == "constituicao":
-            return self.constituicao.get(uf)
+            return [self.constituicao[uf]] if self.constituicao.get(uf) else []
         if not numero:
-            return None
+            return []
         for pasta in PASTAS[tipo]:
-            if data and (achada := self.exatas.get((uf, pasta, numero, data))):
-                return achada
+            if data and (achadas := self.do_ato(self.exatas.get((uf, pasta, numero, data), [""]), tipo in POR_ORGAO)) and achadas != [""]:
+                return achadas
         if data and tipo in POR_ORGAO:  # cada órgão tem a sua numeração: a do mesmo número e outra data pode ser de outro
-            return None
+            return []
         for pasta in PASTAS[tipo][:1]:
-            if ano and (achada := self.pelo_ano.get((uf, pasta, numero, ano))):
-                return achada
-        return None
+            if ano and (achadas := self.do_ato(self.pelo_ano.get((uf, pasta, numero, ano), [""]), tipo in POR_ORGAO)) and achadas != [""]:
+                return achadas
+        return []
 
 
-def ligar(uf, normas):
+def ligar(uf, normas, texto=None):
     """[(caminho, número, data, o que faz)] das normas da UF -> (registros, contagem, citadas que faltam)."""
-    indice = Indice()
+    indice = Indice(texto)
     for caminho, numero, data, _faz in normas:
         indice.por(caminho, numero, data)
     datas = {c: d for c, _n, d, _f in normas}
@@ -373,17 +404,18 @@ def ligar(uf, normas):
     for caminho, _numero, data, faz in normas:
         registro = {}
         for relacao, tipo, numero, dia, ano, onde in faz:
-            alvo = indice.achar(uf, tipo, numero, dia, ano)
-            if not alvo:
+            alvos = indice.achar(uf, tipo, numero, dia, ano)
+            if not alvos:
                 conta["fora do acervo"] += 1
                 if ano and numero:
                     faltam[tipo, numero, dia or ano] += 1
                 continue
-            if alvo == caminho or tipo != "constituicao" and data and datas.get(alvo) and datas[alvo] > data:
+            if caminho in alvos or tipo != "constituicao" and data and datas.get(alvos[0]) and datas[alvos[0]] > data:
                 conta["ela mesma ou mais nova"] += 1
                 continue
-            ja = registro.setdefault(relacao, {}).setdefault(alvo, [])
-            ja += [d for d in onde if d not in ja]
+            for alvo in alvos:
+                ja = registro.setdefault(relacao, {}).setdefault(alvo, [])
+                ja += [d for d in onde if d not in ja]
         # a mudança sem dispositivo já está nas outras, e quem revoga a norma inteira não a altera
         revogadas = {a for a, o in registro.get("revoga", {}).items() if "" in o}
         for alvo in revogadas:
@@ -459,7 +491,11 @@ def o_que_faz(ementa, corpo, numero=""):
 
 def uma_uf(raiz, uf, mais=None):
     normas = ler(raiz, uf, mais)
-    return uf, len(normas), *ligar(uf, normas)
+
+    def texto(caminho):
+        arquivo = next(a for a in (Path(r, "estaduais", caminho + ".md") for r in (mais, raiz) if r) if a.exists())
+        return arquivo.read_text(encoding="utf-8").split("\n---\n", 1)[1].lstrip("\n").split("\n\n", 1)[-1]
+    return uf, len(normas), *ligar(uf, normas, texto)
 
 
 def main(argv=None):

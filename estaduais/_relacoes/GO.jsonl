@@ -96,6 +96,7 @@
 {"norma":"GO/decretos/1971/dec-176-1971-id70708","altera":{"GO/decretos/1971/dec-121-1971-id70656":["Art. 1"]}}
 {"norma":"GO/decretos/1971/dec-177-1971-id70709","revoga":{"GO/decretos/1971/dec-140-1971-id70670":[""]}}
 {"norma":"GO/decretos/1971/dec-178-1971-id70710","altera":{"GO/decretos/1962/dec-20-1962-id109724":["Art. 2"]}}
+{"norma":"GO/decretos/1971/dec-180-1971-id70712","altera":{"GO/decretos/1971/dec-017-1971-id70559":["Art. 1"]}}
 {"norma":"GO/decretos/1971/dec-194-1971-id70725","altera":{"GO/decretos/1971/dec-018-1971-id70560":[]}}
 {"norma":"GO/decretos/1971/dec-197-1971-id70728","altera":{"GO/decretos/1971/dec-117-1971-id70652":[]}}
 {"norma":"GO/decretos/1971/dec-210-1971-id70741","altera":{"GO/decretos/1971/dec-126-1971-id70661":[]}}
@@ -646,6 +647,7 @@
 {"norma":"GO/decretos/1982/dec-2111-1982-id66548","altera":{"GO/decretos/1980/dec-1800-1980-id66808":[]}}
 {"norma":"GO/decretos/1982/dec-2117-1982-id66553","altera":{"GO/decretos/1977/dec-1336-1977-id67780":[]}}
 {"norma":"GO/decretos/1982/dec-2119-1982-id66555","altera":{"GO/decretos/1970/dec-213-1970-id71680":[]}}
+{"norma":"GO/decretos/1982/dec-2120-1982-id66556","altera":{"GO/decretos/1971/dec-229-1971-id70760":[]}}
 {"norma":"GO/decretos/1982/dec-2121-1982-id66557","altera":{"GO/decretos/1970/dec-213-1970-id71680":[]}}
 {"norma":"GO/decretos/1982/dec-2153-1982-id66602","altera":{"GO/decretos/1979/dec-1701-1979-id67090":[]}}
 {"norma":"GO/decretos/1982/dec-2160-1982-id66610","revoga":{"GO/decretos/1974/dec-300-1974-id69076":[""]}}
@@ -1129,6 +1131,7 @@
 {"norma":"GO/decretos/1992/dec-3843-1992-id63718","revoga":{"GO/decretos/1992/dec-3740-1992-id63793":[""]}}
 {"norma":"GO/decretos/1992/dec-3844-1992-id63719","revoga":{"GO/decretos/1992/dec-3739-1992-id63792":[""]}}
 {"norma":"GO/decretos/1992/dec-3847-1992-id63204","altera":{"GO/decretos/1992/dec-3745-1992-id72395":[]}}
+{"norma":"GO/decretos/1992/dec-3857-1992-id63731","altera":{"GO/decretos/1986/dec-2610-1986-id65740":["Art. 1, Inciso III"]}}
 {"norma":"GO/decretos/1992/dec-3860-1992-id63734","altera":{"GO/decretos/1992/dec-3831-1992-id63706":[]}}
 {"norma":"GO/decretos/1992/dec-3861-1992-id63735","altera":{"GO/decretos/1992/dec-3806-1992-id63683":["Art. 2"]}}
 {"norma":"GO/decretos/1992/dec-3868-1992-id63742","altera":{"GO/decretos/1991/dec-3588-1991-id62333":[]}}
@@ -1388,6 +1391,7 @@
 {"norma":"GO/decretos/1999/dec-5041-1999-id61965","altera":{"GO/decretos/1999/dec-5006-1999-id61930":["Art. 1, Parágrafo Único"]}}
 {"norma":"GO/decretos/1999/dec-5045-1999-id61969","altera":{"GO/decretos/1997/dec-4852-1997-id67266":[]}}
 {"norma":"GO/decretos/1999/dec-5047-1999-id61971","altera":{"GO/decretos/1995/dec-4455-1995-id62865":["Art. 3"]}}
+{"norma":"GO/decretos/1999/dec-5048-1999-id61972","altera":{"GO/decretos/1994/dec-4253-1994-id62742":["Art. 5"]}}
 {"norma":"GO/decretos/1999/dec-5050-1999-id61974","altera":{"GO/decretos/1999/dec-5037-1999-id61961":["Art. 2"]}}
 {"norma":"GO/decretos/1999/dec-5051-1999-id61975","revoga":{"GO/decretos/1996/dec-4706-1996-id63227":[""]}}
 {"norma":"GO/decretos/1999/dec-5052-1999-id61976","altera":{"GO/decretos/1991/dec-3666-1991-id63115":[]}}
@@ -1566,6 +1570,7 @@
 {"norma":"GO/decretos/2002/dec-5627-2002-id61508","altera":{"GO/decretos/1992/dec-3822-1992-id63202":[]}}
 {"norma":"GO/decretos/2002/dec-5628-2002-id61509","altera":{"GO/decretos/1997/dec-4852-1997-id67266":[]}}
 {"norma":"GO/decretos/2002/dec-5633-2002-id61514","revoga":{"GO/decretos/2000/dec-5168-2000-id61740":[""],"GO/decretos/2000/dec-5224-2000-id61795":[""]}}
+{"norma":"GO/decretos/2002/dec-5634-2002-id61515","altera":{"GO/decretos/2002/dec-5611-2002-id61493":["Art. 2"]}}
 {"norma":"GO/decretos/2002/dec-5635-2002-id61516","altera":{"GO/decretos/2000/dec-5229-2000-id61800":[]}}
 {"norma":"GO/decretos/2002/dec-5641-2002-id61522","altera":{"GO/decretos/2002/dec-5629-2002-id61510":["Art. 1, Inciso X"]}}
 {"norma":"GO/decretos/2002/dec-5643-2002-id61524","altera":{"GO/decretos/2001/dec-5443-2001-id61677":["Art. 13"]}}
@@ -1575,6 +1580,7 @@
 {"norma":"GO/decretos/2002/dec-5650-2002-id61531","altera":{"GO/decretos/1997/dec-4777-1997-id62246":[]}}
 {"norma":"GO/decretos/2002/dec-5651-2002-id63255","altera":{"GO/decretos/1997/dec-4852-1997-id67266":[]}}
 {"norma":"GO/decretos/2002/dec-5655-2002-id61535","altera":{"GO/decretos/2001/dec-5515-2001-id61721":[]}}
+{"norma":"GO/decretos/2002/dec-5658-2002-id61538","altera":{"GO/decretos/2000/dec-5216-2000-id61787":[]}}
 {"norma":"GO/decretos/2002/dec-5659-2002-id61539","altera":{"GO/decretos/2002/dec-5624-2002-id61505":[]}}
 {"norma":"GO/decretos/2002/dec-5660-2002-id61540","altera":{"GO/decretos/1992/dec-3822-1992-id63202":[]}}
 {"norma":"GO/decretos/2002/dec-5662-2002-id61542","revoga":{"GO/decretos/2001/dec-5525-2001-id61731":[""]}}
@@ -2121,6 +2127,7 @@
 {"norma":"GO/decretos/2009/dec-6906-2009-id63368","revoga":{"GO/decretos/2003/dec-5757-2003-id61298":["Art. 3, Inciso I"]}}
 {"norma":"GO/decretos/2009/dec-6907-2009-id63369","regulamenta":{"GO/leis-ordinarias/2008/lei-16434-2008-id87151":[]}}
 {"norma":"GO/decretos/2009/dec-6914-2009-id63378","altera":{"GO/decretos/2008/dec-6765-2008-id63175":[]}}
+{"norma":"GO/decretos/2009/dec-6917-2009-id63379","acrescenta":{"GO/decretos/2006/dec-6584-2006-id60802":["Art. 2, Inciso I"]}}
 {"norma":"GO/decretos/2009/dec-6918-2009-id63382","altera":{"GO/decretos/1997/dec-4852-1997-id67266":["Anexo IX"]}}
 {"norma":"GO/decretos/2009/dec-6919-2009-id63384","revoga":{"GO/decretos/1994/dec-4253-1994-id62742":["Art. 5, § 3"]}}
 {"norma":"GO/decretos/2009/dec-6920-2009-id63385","regulamenta":{"GO/leis-ordinarias/2005/lei-15121-2005-id80022":[]}}
@@ -2173,6 +2180,7 @@
 {"norma":"GO/decretos/2009/dec-7035-2009-id64080","altera":{"GO/decretos/2009/dec-6998-2009-id64046":["Art. 4"]}}
 {"norma":"GO/decretos/2009/dec-7041-2009-id64089","altera":{"GO/decretos/2009/dec-6895-2009-id63359":["Art. 7"]},"revoga":{"GO/decretos/2001/dec-5359-2001-id61597":[""],"GO/decretos/2001/dec-5448-2001-id61682":[""],"GO/decretos/2001/dec-5495-2001-id62499":[""],"GO/decretos/2003/dec-5851-2003-id61387":["Art. 4, § 2"],"GO/decretos/2004/dec-6054-2004-id61249":[""],"GO/decretos/2005/dec-6116-2005-id60860":[""]}}
 {"norma":"GO/decretos/2009/dec-7043-2009-id64091","altera":{"GO/decretos/1997/dec-4852-1997-id67266":[]}}
+{"norma":"GO/decretos/2009/dec-7044-2009-id64088","altera":{"GO/decretos/1997/dec-4852-1997-id67266":["Art. 56, Inciso I"]}}
 {"norma":"GO/decretos/2009/dec-7045-2009-id64097","altera":{"GO/decretos/2005/dec-6138-2005-id60882":["Art. 15"]}}
 {"norma":"GO/decretos/2010/dec-7050-2010-id64096","altera":{"GO/decretos/2009/dec-6882-2009-id63346":["Art. 1"]}}
 {"norma":"GO/decretos/2010/dec-7053-2010-id64099","regulamenta":{"GO/leis-ordinarias/2010/lei-16885-2010-id88602":[]}}
@@ -2303,6 +2311,7 @@
 {"norma":"GO/decretos/2011/dec-7416-2011-id64734","altera":{"GO/decretos/2011/dec-7233-2011-id64279":["Anexo Único"]}}
 {"norma":"GO/decretos/2011/dec-7418-2011-id64802","altera":{"GO/decretos/1997/dec-4852-1997-id67266":["Anexo VIII"]}}
 {"norma":"GO/decretos/2011/dec-7422-2011-id64781","altera":{"GO/decretos/2011/dec-7245-2011-id64314":[]}}
+{"norma":"GO/decretos/2011/dec-7423-2011-id64782","altera":{"GO/decretos/2009/dec-6946-2009-id63852":[]}}
 {"norma":"GO/decretos/2011/dec-7425-2011-id64800","altera":{"GO/decretos/2008/dec-6804-2008-id63274":["Art. 26, § 1"]}}
 {"norma":"GO/decretos/2011/dec-7427-2011-id64797","altera":{"GO/decretos/2011/dec-7321-2011-id64352":[]}}
 {"norma":"GO/decretos/2011/dec-7430-2011-id64798","altera":{"GO/decretos/2011/dec-7204-2011-id64253":[]}}
@@ -2459,6 +2468,7 @@
 {"norma":"GO/decretos/2013/dec-7801-2013-id66066","altera":{"GO/decretos/2012/dec-7588-2012-id65474":[]}}
 {"norma":"GO/decretos/2013/dec-7802-2013-id66071","altera":{"GO/decretos/2012/dec-7588-2012-id65474":[]}}
 {"norma":"GO/decretos/2013/dec-7804-2013-id66067","altera":{"GO/decretos/2011/dec-7466-2011-id65048":[]}}
+{"norma":"GO/decretos/2013/dec-7805-2013-id66069","altera":{"GO/decretos/2008/dec-6716-2008-id62459":["Art. 1"]}}
 {"norma":"GO/decretos/2013/dec-7806-2013-id66068","altera":{"GO/decretos/1997/dec-4852-1997-id67266":["Art. 8, Inciso LV","Anexo IX"]}}
 {"norma":"GO/decretos/2013/dec-7808-2013-id66074","revoga":{"GO/decretos/2011/dec-7364-2011-id64922":[""],"GO/decretos/2011/dec-7482-2011-id65177":[""]}}
 {"norma":"GO/decretos/2013/dec-7811-2013-id66083","altera":{"GO/decretos/2012/dec-7700-2012-id65691":["Art. 2"]}}
@@ -2519,6 +2529,7 @@
 {"norma":"GO/decretos/2013/dec-7965-2013-id66475","altera":{"GO/decretos/2002/dec-5652-2002-id61532":[],"GO/decretos/2005/dec-6295-2005-id61034":["Art. 52"]}}
 {"norma":"GO/decretos/2013/dec-7973-2013-id66500","altera":{"GO/decretos/2013/dec-7940-2013-id66444":[]}}
 {"norma":"GO/decretos/2013/dec-7974-2013-id66473","altera":{"GO/decretos/2013/dec-7926-2013-id66427":[]}}
+{"norma":"GO/decretos/2013/dec-7975-2013-id66501","altera":{"GO/decretos/2013/dec-7856-2013-id66164":["Art. 1, Inciso I"]}}
 {"norma":"GO/decretos/2013/dec-7980-2013-id66508","altera":{"GO/decretos/1997/dec-4852-1997-id67266":["Art. 11","Anexo IX"]}}
 {"norma":"GO/decretos/2013/dec-7982-2013-id66505","altera":{"GO/decretos/2013/dec-7809-2013-id66075":[]}}
 {"norma":"GO/decretos/2013/dec-7983-2013-id66509","altera":{"GO/decretos/1997/dec-4852-1997-id67266":[]}}
@@ -2975,6 +2986,7 @@
 {"norma":"GO/decretos/2018/dec-9178-2018-id70399","altera":{"GO/decretos/1997/dec-4852-1997-id67266":[]}}
 {"norma":"GO/decretos/2018/dec-9179-2018-id70400","altera":{"GO/decretos/2017/dec-8973-2017-id69719":[]}}
 {"norma":"GO/decretos/2018/dec-9181-2018-id70416","altera":{"GO/decretos/1995/dec-4546-1995-id62953":[]}}
+{"norma":"GO/decretos/2018/dec-9183-2018-id70404","altera":{"GO/decretos/2010/dec-7061-2010-id64107":["Art. 2"]}}
 {"norma":"GO/decretos/2018/dec-9185-2018-id70406","altera":{"GO/decretos/1997/dec-4852-1997-id67266":[]}}
 {"norma":"GO/decretos/2018/dec-9186-2018-id70407","altera":{"GO/decretos/2017/dec-9050-2017-id69796":[]}}
 {"norma":"GO/decretos/2018/dec-9187-2018-id70408","altera":{"GO/decretos/1997/dec-4852-1997-id67266":["Anexo IX"]}}
@@ -3826,7 +3838,6 @@
 {"norma":"GO/decretos/2025/dec-10810-2025-id111598","altera":{"GO/decretos/2023/dec-10318-2023-id107714":[]}}
 {"norma":"GO/decretos/2025/dec-10811-2025-id111597","altera":{"GO/decretos/2024/dec-10389-2024-id108400":[]}}
 {"norma":"GO/decretos/2025/dec-10812-2025-id111611","altera":{"GO/decretos/2023/dec-10218-2023-id106750":["Art. 1","Anexo III"]}}
-{"norma":"GO/decretos/2025/dec-10815-2025-id111618","revoga":{"GO/decretos/2025/dec-10637-2025-id110421":[""]}}
 {"norma":"GO/decretos/2025/dec-10816-2025-id111619","regulamenta":{"GO/leis-ordinarias/2025/lei-23290-2025-id110516":[]}}
 {"norma":"GO/decretos/2025/dec-10817-2025-id111638","altera":{"GO/decretos/2023/dec-10218-2023-id106750":[],"GO/decretos/2024/dec-10516-2024-id109252":[]}}
 {"norma":"GO/decretos/2025/dec-10820-2025-id111641","altera":{"GO/decretos/2024/dec-10499-2024-id109177":["Anexo III"]}}
@@ -3860,6 +3871,7 @@
 {"norma":"GO/decretos/2026/dec-10896-2026-id113864","altera":{"GO/decretos/1997/dec-4852-1997-id67266":["Anexo IX"]}}
 {"norma":"GO/decretos/2026/dec-10897-2026-id113909","altera":{"GO/decretos/1997/dec-4852-1997-id67266":["Anexo VIII","Anexo XII","Anexo XIX"]}}
 {"norma":"GO/decretos/2026/dec-10898-2026-id114127","altera":{"GO/decretos/2023/dec-10218-2023-id106750":["Art. 2","Anexo III"],"GO/decretos/2026/dec-10868-2026-id113502":[]}}
+{"norma":"GO/decretos/2026/dec-10899-2026-id114180","regulamenta":{"GO/leis-ordinarias/2022/lei-21231-2022-id104746":["Art. 15"]}}
 {"norma":"GO/decretos/2026/dec-10900-2026-id114181","altera":{"GO/decretos/2026/dec-10860-2026-id112578":[]},"revoga":{"GO/decretos/2026/dec-10860-2026-id112578":["Art. 8"]}}
 {"norma":"GO/decretos/2026/dec-10901-2026-id114185","altera":{"GO/decretos/2023/dec-10218-2023-id106750":["Art. 1","Anexo I","Art. 2","Art. 3","Anexo III"]}}
 {"norma":"GO/decretos/2026/dec-10903-2026-id114236","altera":{"GO/decretos/2023/dec-10218-2023-id106750":["Art. 1","Anexo I"],"GO/decretos/2024/dec-10408-2024-id108460":[]}}
@@ -3967,6 +3979,7 @@
 {"norma":"GO/decretos-lei/1944/dl-067-1944-id101642","altera":{"GO/decretos-lei/1943/dl-7337-1943-id101710":[]}}
 {"norma":"GO/decretos-lei/1944/dl-078-1944-id101646","altera":{"GO/decretos-lei/1942/dl-5797-1942-id101844":["Art. 3"]}}
 {"norma":"GO/decretos-lei/1944/dl-131-1944-id101660","altera":{"GO/decretos-lei/1938/dl-0879-1938-id102884":["Art. 6"]}}
+{"norma":"GO/decretos-lei/1944/dl-210-1944-id101679","altera":{"GO/decretos-lei/1941/dl-5173-1941-id102949":["Art. 4"]}}
 {"norma":"GO/decretos-lei/1944/dl-238-1944-id101684","altera":{"GO/decretos-lei/1944/dl-010-1944-id101615":[]}}
 {"norma":"GO/decretos-lei/1945/dl-001-1945-id101410","revoga":{"GO/decretos-lei/1944/dl-155-1944-id101664":[""]}}
 {"norma":"GO/decretos-lei/1945/dl-009-1945-id101417","altera":{"GO/decretos-lei/1942/dl-5966-1942-id101882":["Art. 27"]}}
@@ -4055,6 +4068,7 @@
 {"norma":"GO/emendas-constitucionais/2000/ec-26-2000-id102984","altera":{"GO/constituicao/1989/ce-sn-1989-id103152":["Art. 16, § 3"]}}
 {"norma":"GO/emendas-constitucionais/2001/ec-27-2001-id102985","altera":{"GO/constituicao/1989/ce-sn-1989-id103152":["Art. 92, Inciso X"]}}
 {"norma":"GO/emendas-constitucionais/2001/ec-28-2001-id102986","altera":{"GO/constituicao/1989/ce-sn-1989-id103152":["Art. 110-A"]},"acrescenta":{"GO/constituicao/1989/ce-sn-1989-id103152":["Art. 110-A"]}}
+{"norma":"GO/emendas-constitucionais/2001/ec-29-2001-id102987","altera":{"GO/constituicao/1989/ce-sn-1989-id103152":["Art. 46, Inciso VIII"]}}
 {"norma":"GO/emendas-constitucionais/2001/ec-30-2001-id102988","altera":{"GO/constituicao/1989/ce-sn-1989-id103152":["Art. 20"]}}
 {"norma":"GO/emendas-constitucionais/2001/ec-31-2001-id102989","revoga":{"GO/constituicao/1989/ce-sn-1989-id103152":["Art. 72, § 2"]}}
 {"norma":"GO/emendas-constitucionais/2002/ec-32-2002-id102990","acrescenta":{"GO/constituicao/1989/ce-sn-1989-id103152":["Art. 158, § 4"]}}
@@ -4146,6 +4160,7 @@
 {"norma":"GO/leis-complementares/2003/lc-043-2003-id101007","altera":{"GO/leis-complementares/1999/lc-027-1999-id101020":["Art. 1, § 2"]}}
 {"norma":"GO/leis-complementares/2003/lc-044-2003-id101008","altera":{"GO/leis-complementares/1998/lc-024-1998-id101022":[]}}
 {"norma":"GO/leis-complementares/2003/lc-045-2003-id101009","altera":{"GO/leis-complementares/1998/lc-026-1998-id101024":["Art. 79","Art. 106, § 6"]}}
+{"norma":"GO/leis-complementares/2004/lc-047-2004-id100999","acrescenta":{"GO/leis-complementares/1998/lc-026-1998-id101024":["Art. 35, § 1"]}}
 {"norma":"GO/leis-complementares/2004/lc-048-2004-id101000","altera":{"GO/leis-complementares/1999/lc-027-1999-id101020":["Art. 1, Caput"]}}
 {"norma":"GO/leis-complementares/2004/lc-049-2004-id101001","altera":{"GO/leis-complementares/1999/lc-027-1999-id101020":["Art. 1, § 3"]}}
 {"norma":"GO/leis-complementares/2005/lc-050-2005-id100992","altera":{"GO/leis-complementares/1998/lc-026-1998-id101024":[]}}
@@ -4162,6 +4177,7 @@
 {"norma":"GO/leis-complementares/2008/lc-065-2008-id101051","altera":{"GO/leis-complementares/1998/lc-025-1998-id101023":["Anexo I"],"GO/leis-ordinarias/2004/lei-14810-2004-id80745":["Anexo IX"],"GO/leis-ordinarias/1997/lei-13162-1997-id82255":["Anexo I"]}}
 {"norma":"GO/leis-complementares/2009/lc-066-2009-id101053","revoga":{"GO/leis-complementares/2000/lc-029-2000-id101016":["Art. 9","Art. 10","Art. 11","Art. 12","Art. 19","Art. 20","Art. 21"],"GO/leis-ordinarias/2001/lei-13903-2001-id81525":["Art. 93"]}}
 {"norma":"GO/leis-complementares/2009/lc-067-2009-id101054","altera":{"GO/leis-complementares/1998/lc-026-1998-id101024":[]}}
+{"norma":"GO/leis-complementares/2009/lc-068-2009-id101055","acrescenta":{"GO/leis-complementares/1998/lc-026-1998-id101024":["Art. 35, § 1"]}}
 {"norma":"GO/leis-complementares/2009/lc-069-2009-id101056","altera":{"GO/leis-complementares/1998/lc-026-1998-id101024":[]}}
 {"norma":"GO/leis-complementares/2009/lc-070-2009-id101057","altera":{"GO/leis-complementares/1998/lc-026-1998-id101024":["Art. 37, Inciso II"]}}
 {"norma":"GO/leis-complementares/2009/lc-071-2009-id101058","altera":{"GO/leis-complementares/1998/lc-026-1998-id101024":[]}}
@@ -4347,6 +4363,7 @@
 {"norma":"GO/leis-ordinarias/1955/lei-1073-1955-id97203","altera":{"GO/leis-ordinarias/1952/lei-727-1952-id97760":["Art. 4"]}}
 {"norma":"GO/leis-ordinarias/1955/lei-1105-1955-id97235","altera":{"GO/leis-ordinarias/1951/lei-488-1951-id97857":[]}}
 {"norma":"GO/leis-ordinarias/1955/lei-1122-1955-id97251","altera":{"GO/leis-ordinarias/1952/lei-715-1952-id97749":["Art. 1"]}}
+{"norma":"GO/leis-ordinarias/1955/lei-1140-1955-id97270","altera":{"GO/leis-ordinarias/1947/lei-89-1947-id98308":["Art. 49, § 7"]}}
 {"norma":"GO/leis-ordinarias/1955/lei-1141-1955-id97271","altera":{"GO/leis-ordinarias/1955/lei-1076-1955-id97206":[]}}
 {"norma":"GO/leis-ordinarias/1955/lei-1188-1955-id97317","altera":{"GO/leis-ordinarias/1952/lei-717-1952-id97751":["Art. 14, § 4"]}}
 {"norma":"GO/leis-ordinarias/1956/lei-1224-1956-id96933","altera":{"GO/leis-ordinarias/1953/lei-862-1953-id97537":["Art. 1"]}}
@@ -4456,6 +4473,7 @@
 {"norma":"GO/leis-ordinarias/1963/lei-4829-1963-id93758","altera":{"GO/leis-ordinarias/1959/lei-2665-1959-id95725":["Art. 1"]}}
 {"norma":"GO/leis-ordinarias/1963/lei-4882-1963-id93808","altera":{"GO/leis-ordinarias/1961/lei-3595-1961-id94680":["Art. 8"]}}
 {"norma":"GO/leis-ordinarias/1963/lei-4931-1963-id93860","altera":{"GO/leis-ordinarias/1962/lei-4323-1962-id94364":[],"GO/leis-ordinarias/1951/lei-488-1951-id97857":[]}}
+{"norma":"GO/leis-ordinarias/1963/lei-4937-1963-id93866","altera":{"GO/leis-ordinarias/1947/lei-89-1947-id98308":["Art. 49"]}}
 {"norma":"GO/leis-ordinarias/1963/lei-5033-1963-id93961","altera":{"GO/leis-ordinarias/1962/lei-4040-1962-id94081":["Art. 4"]}}
 {"norma":"GO/leis-ordinarias/1964/lei-5130-1964-id92667","altera":{"GO/leis-ordinarias/1963/lei-5000-1963-id93928":[]}}
 {"norma":"GO/leis-ordinarias/1964/lei-5145-1964-id92682","altera":{"GO/leis-ordinarias/1963/lei-5000-1963-id93928":[]}}
@@ -4512,8 +4530,10 @@
 {"norma":"GO/leis-ordinarias/1965/lei-6260-1965-id92560","altera":{"GO/leis-ordinarias/1964/lei-5555-1964-id93136":[]}}
 {"norma":"GO/leis-ordinarias/1966/lei-6286-1966-id91823","altera":{"GO/leis-ordinarias/1963/lei-5000-1963-id93928":[]}}
 {"norma":"GO/leis-ordinarias/1966/lei-6316-1966-id91854","revoga":{"GO/leis-ordinarias/1964/lei-5154-1964-id92691":[""]}}
+{"norma":"GO/leis-ordinarias/1966/lei-6364-1966-id91901","altera":{"GO/leis-ordinarias/1955/lei-1087-1955-id97217":["Art. 9"]}}
 {"norma":"GO/leis-ordinarias/1966/lei-6365-1966-id91902","altera":{"GO/leis-ordinarias/1963/lei-5003-1963-id93931":[]}}
 {"norma":"GO/leis-ordinarias/1966/lei-6370-1966-id91907","altera":{"GO/leis-ordinarias/1964/lei-5570-1964-id93151":[]}}
+{"norma":"GO/leis-ordinarias/1966/lei-6378-1966-id91915","altera":{"GO/leis-ordinarias/1962/lei-4100-1962-id94141":["Art. 329"]}}
 {"norma":"GO/leis-ordinarias/1966/lei-6381-1966-id91918","altera":{"GO/leis-ordinarias/1963/lei-5000-1963-id93928":["Anexo IV"]}}
 {"norma":"GO/leis-ordinarias/1966/lei-6382-1966-id91919","altera":{"GO/leis-ordinarias/1963/lei-4640-1963-id93584":["Art. 7, Parágrafo Único"]}}
 {"norma":"GO/leis-ordinarias/1966/lei-6387-1966-id91924","altera":{"GO/decretos-lei/1946/dl-406-1946-id101516":[]}}
@@ -4568,6 +4588,7 @@
 {"norma":"GO/leis-ordinarias/1968/lei-6975-1968-id91152","altera":{"GO/leis-ordinarias/1962/lei-4100-1962-id94141":["Art. 80"]}}
 {"norma":"GO/leis-ordinarias/1968/lei-7008-1968-id91100","altera":{"GO/leis-ordinarias/1962/lei-4190-1962-id94230":[]}}
 {"norma":"GO/leis-ordinarias/1968/lei-7010-1968-id91102","altera":{"GO/leis-ordinarias/1967/lei-6725-1967-id91533":[]}}
+{"norma":"GO/leis-ordinarias/1968/lei-7019-1968-id91111","altera":{"GO/leis-ordinarias/1967/lei-6725-1967-id91533":["Art. 60"]}}
 {"norma":"GO/leis-ordinarias/1968/lei-7020-1968-id91112","altera":{"GO/leis-ordinarias/1962/lei-4009-1962-id94050":[]}}
 {"norma":"GO/leis-ordinarias/1968/lei-7025-1968-id91117","altera":{"GO/leis-ordinarias/1960/lei-3325-1960-id95485":["Art. 1"]}}
 {"norma":"GO/leis-ordinarias/1968/lei-7061-1968-id91274","altera":{"GO/leis-ordinarias/1966/lei-6410-1966-id91937":[]}}
@@ -4708,6 +4729,7 @@
 {"norma":"GO/leis-ordinarias/1977/lei-8360-1977-id87763","altera":{"GO/leis-ordinarias/1951/lei-472-1951-id97779":["Art. 1"]}}
 {"norma":"GO/leis-ordinarias/1977/lei-8363-1977-id87766","altera":{"GO/leis-ordinarias/1967/lei-6725-1967-id91533":[]}}
 {"norma":"GO/leis-ordinarias/1977/lei-8373-1977-id87776","altera":{"GO/leis-ordinarias/1973/lei-7760-1973-id88779":[],"GO/leis-ordinarias/1977/lei-8282-1977-id87686":["Art. 1, Parágrafo Único"]}}
+{"norma":"GO/leis-ordinarias/1977/lei-8376-1977-id87779","altera":{"GO/leis-ordinarias/1965/lei-6020-1965-id92305":["Art. 11"]}}
 {"norma":"GO/leis-ordinarias/1977/lei-8386-1977-id87789","altera":{"GO/leis-ordinarias/1973/lei-7760-1973-id88779":[]}}
 {"norma":"GO/leis-ordinarias/1977/lei-8393-1977-id87796","altera":{"GO/leis-ordinarias/1967/lei-6830-1967-id91812":["Art. 68"]}}
 {"norma":"GO/leis-ordinarias/1978/lei-8397-1978-id87438","altera":{"GO/decretos-lei/1969/dl-084-1969-id101406":[]}}
@@ -4745,6 +4767,7 @@
 {"norma":"GO/leis-ordinarias/1979/lei-8611-1979-id86812","altera":{"GO/leis-ordinarias/1977/lei-8230-1977-id87636":[]}}
 {"norma":"GO/leis-ordinarias/1979/lei-8617-1979-id86818","altera":{"GO/leis-ordinarias/1978/lei-8407-1978-id87448":["Art. 1"]}}
 {"norma":"GO/leis-ordinarias/1979/lei-8645-1979-id86846","altera":{"GO/leis-ordinarias/1971/lei-7408-1971-id90095":["Art. 7"]}}
+{"norma":"GO/leis-ordinarias/1979/lei-8647-1979-id86848","altera":{"GO/leis-ordinarias/1972/lei-7585-1972-id89099":["Art. 22, § 4"]}}
 {"norma":"GO/leis-ordinarias/1979/lei-8650-1979-id86851","altera":{"GO/leis-ordinarias/1978/lei-8400-1978-id87441":["Art. 87"],"GO/leis-ordinarias/1978/lei-8401-1978-id87442":["Art. 17, Parágrafo Único"],"GO/leis-ordinarias/1967/lei-6725-1967-id91533":["Art. 60"],"GO/leis-ordinarias/1977/lei-8274-1977-id87678":["Art. 1"]}}
 {"norma":"GO/leis-ordinarias/1979/lei-8654-1979-id86855","altera":{"GO/leis-ordinarias/1967/lei-6725-1967-id91533":[]}}
 {"norma":"GO/leis-ordinarias/1979/lei-8663-1979-id86864","revoga":{"GO/leis-ordinarias/1967/lei-6596-1967-id91600":[""],"GO/leis-ordinarias/1967/lei-6671-1967-id91479":[""],"GO/leis-ordinarias/1972/lei-7589-1972-id89103":[""],"GO/leis-ordinarias/1973/lei-7683-1973-id88706":[""],"GO/leis-ordinarias/1978/lei-8422-1978-id87467":[""]}}
@@ -4869,6 +4892,7 @@
 {"norma":"GO/leis-ordinarias/1985/lei-9845-1985-id85703","altera":{"GO/leis-ordinarias/1977/lei-8269-1977-id87673":["Art. 169, § 2"],"GO/leis-ordinarias/1977/lei-8268-1977-id87672":["Art. 169, § 2"]}}
 {"norma":"GO/leis-ordinarias/1985/lei-9864-1985-id85719","altera":{"GO/leis-ordinarias/1967/lei-6725-1967-id91533":[]}}
 {"norma":"GO/leis-ordinarias/1985/lei-9882-1985-id85737","altera":{"GO/leis-ordinarias/1984/lei-9609-1984-id85998":["Art. 4"]}}
+{"norma":"GO/leis-ordinarias/1985/lei-9899-1985-id85754","altera":{"GO/leis-ordinarias/1980/lei-8874-1980-id87339":["Art. 9"]}}
 {"norma":"GO/leis-ordinarias/1985/lei-9901-1985-id85756","altera":{"GO/decretos-lei/1970/dl-147-1970-id101294":["Art. 199"]}}
 {"norma":"GO/leis-ordinarias/1985/lei-9909-1985-id85764","altera":{"GO/leis-ordinarias/1967/lei-6725-1967-id91533":["Anexo III"]}}
 {"norma":"GO/leis-ordinarias/1985/lei-9933-1985-id85787","altera":{"GO/leis-ordinarias/1979/lei-8752-1979-id86952":["Art. 27","Art. 28","Art. 29","Art. 30","Art. 32","Art. 39","Art. 41","Art. 42","Art. 43"],"GO/leis-ordinarias/1973/lei-7730-1973-id88777":["Art. 192, Inciso III"]}}
@@ -5438,6 +5462,7 @@
 {"norma":"GO/leis-ordinarias/2004/lei-14840-2004-id80775","altera":{"GO/leis-ordinarias/1975/lei-8000-1975-id88133":["Art. 24"]}}
 {"norma":"GO/leis-ordinarias/2004/lei-14851-2004-id80786","altera":{"GO/leis-ordinarias/1975/lei-8033-1975-id88165":["Art. 11"]}}
 {"norma":"GO/leis-ordinarias/2004/lei-14852-2004-id80787","altera":{"GO/leis-ordinarias/1999/lei-13453-1999-id81297":["Art. 1"],"GO/leis-ordinarias/2004/lei-14781-2004-id80716":["Art. 1"]}}
+{"norma":"GO/leis-ordinarias/2004/lei-14878-2004-id80813","altera":{"GO/leis-ordinarias/2001/lei-13847-2001-id81487":["Art. 2, Inciso I"]}}
 {"norma":"GO/leis-ordinarias/2004/lei-14881-2004-id80816","altera":{"GO/leis-ordinarias/2003/lei-14469-2003-id81094":["Art. 9"]}}
 {"norma":"GO/leis-ordinarias/2004/lei-14884-2004-id80819","revoga":{"GO/leis-ordinarias/2001/lei-13939-2001-id85049":[""]}}
 {"norma":"GO/leis-ordinarias/2004/lei-14887-2004-id80822","altera":{"GO/leis-ordinarias/1999/lei-13506-1999-id81349":[]},"revoga":{"GO/leis-ordinarias/1999/lei-13506-1999-id81349":["Art. 4, § 1"]}}
@@ -5559,6 +5584,7 @@
 {"norma":"GO/leis-ordinarias/2006/lei-15615-2006-id79657","altera":{"GO/leis-ordinarias/1997/lei-13194-1997-id82287":["Art. 2"]}}
 {"norma":"GO/leis-ordinarias/2006/lei-15619-2006-id79661","altera":{"GO/leis-ordinarias/2001/lei-13919-2001-id81561":[]}}
 {"norma":"GO/leis-ordinarias/2006/lei-15620-2006-id79662","altera":{"GO/leis-ordinarias/1999/lei-13550-1999-id81392":["Art. 13"]},"revoga":{"GO/leis-ordinarias/1983/lei-9391-1983-id86151":["Art. 6, Inciso VI"]}}
+{"norma":"GO/leis-ordinarias/2006/lei-15623-2006-id79665","altera":{"GO/leis-ordinarias/2000/lei-13664-2000-id82034":["Art. 2, Inciso VIII"]}}
 {"norma":"GO/leis-ordinarias/2006/lei-15625-2006-id79667","altera":{"GO/leis-ordinarias/1991/lei-11651-1991-id87836":["Art. 94"]},"revoga":{"GO/leis-ordinarias/1991/lei-11651-1991-id87836":["Art. 94, § 5"]}}
 {"norma":"GO/leis-ordinarias/2006/lei-15629-2006-id79671","altera":{"GO/leis-ordinarias/2006/lei-15597-2006-id79633":["Art. 1, Inciso I","Art. 1"]}}
 {"norma":"GO/leis-ordinarias/2006/lei-15630-2006-id79672","altera":{"GO/leis-delegadas/2003/ld-08-2003-id101148":["Art. 2, § 1"]},"revoga":{"GO/leis-delegadas/2003/ld-08-2003-id101148":["Art. 2, § 2"]}}
@@ -5628,6 +5654,7 @@
 {"norma":"GO/leis-ordinarias/2006/lei-15944-2006-id80057","altera":{"GO/leis-ordinarias/2001/lei-13919-2001-id81561":[]}}
 {"norma":"GO/leis-ordinarias/2006/lei-15945-2006-id80058","altera":{"GO/leis-ordinarias/2003/lei-14469-2003-id81094":[],"GO/leis-ordinarias/2004/lei-14750-2004-id80689":["Art. 4, Inciso VI"]}}
 {"norma":"GO/leis-ordinarias/2006/lei-15946-2006-id80059","altera":{"GO/leis-ordinarias/2003/lei-14408-2003-id81034":["Art. 24"]}}
+{"norma":"GO/leis-ordinarias/2006/lei-15947-2006-id80060","altera":{"GO/leis-ordinarias/1999/lei-13569-1999-id81411":["Art. 24"]}}
 {"norma":"GO/leis-ordinarias/2006/lei-15948-2006-id80061","revoga":{"GO/leis-ordinarias/2005/lei-15476-2005-id80565":[""]}}
 {"norma":"GO/leis-ordinarias/2006/lei-15949-2006-id80062","altera":{"GO/leis-ordinarias/2005/lei-15397-2005-id80486":["Art. 1"],"GO/leis-ordinarias/2006/lei-15696-2006-id79745":["Art. 1"],"GO/leis-delegadas/2003/ld-05-2003-id101151":["Art. 1","Art. 2","Art. 4"],"GO/leis-delegadas/2003/ld-10-2003-id101144":["Art. 9, Inciso III"]},"revoga":{"GO/leis-ordinarias/2005/lei-15125-2005-id79572":[""],"GO/leis-ordinarias/1992/lei-11866-1992-id84139":["Art. 20"]}}
 {"norma":"GO/leis-ordinarias/2007/lei-15953-2007-id80066","altera":{"GO/leis-ordinarias/2006/lei-15745-2006-id79818":["Anexo"]}}
@@ -6235,6 +6262,7 @@
 {"norma":"GO/leis-ordinarias/2014/lei-18484-2014-id90707","altera":{"GO/leis-ordinarias/2012/lei-17807-2012-id89801":["Art. 1"]}}
 {"norma":"GO/leis-ordinarias/2014/lei-18490-2014-id90712","altera":{"GO/leis-ordinarias/2011/lei-17418-2011-id89408":["Art. 1"]}}
 {"norma":"GO/leis-ordinarias/2014/lei-18492-2014-id90714","altera":{"GO/leis-ordinarias/1999/lei-13453-1999-id81297":["Art. 1"],"GO/leis-ordinarias/2012/lei-17816-2012-id89810":["Art. 1"]}}
+{"norma":"GO/leis-ordinarias/2014/lei-18501-2014-id90726","altera":{"GO/leis-ordinarias/2000/lei-13664-2000-id82034":["Art. 2, Inciso VIII"]}}
 {"norma":"GO/leis-ordinarias/2014/lei-18503-2014-id90728","altera":{"GO/leis-ordinarias/1990/lei-11180-1990-id84509":[],"GO/leis-ordinarias/2000/lei-13591-2000-id81960":[],"GO/leis-ordinarias/2013/lei-18199-2013-id90313":[]}}
 {"norma":"GO/leis-ordinarias/2014/lei-18505-2014-id90723","altera":{"GO/leis-ordinarias/2002/lei-14275-2002-id81837":[]}}
 {"norma":"GO/leis-ordinarias/2014/lei-18507-2014-id90724","altera":{"GO/leis-ordinarias/2001/lei-14050-2001-id81616":["Art. 1, Inciso XVIII"],"GO/leis-ordinarias/2013/lei-18357-2013-id90511":["Art. 1","Anexo Único"]}}
@@ -7161,7 +7189,6 @@
 {"norma":"GO/leis-ordinarias/2023/lei-22085-2023-id107325","altera":{"GO/leis-ordinarias/2020/lei-20734-2020-id100957":["Art. 1"]}}
 {"norma":"GO/leis-ordinarias/2023/lei-22087-2023-id107444","altera":{"GO/leis-ordinarias/2022/lei-21527-2022-id105974":["Anexo III"]}}
 {"norma":"GO/leis-ordinarias/2023/lei-22088-2023-id107455","altera":{"GO/leis-ordinarias/1991/lei-11651-1991-id87836":[]}}
-{"norma":"GO/leis-ordinarias/2023/lei-22089-2023-id107456","altera":{"GO/leis-ordinarias/2022/lei-21670-2022-id106378":[]}}
 {"norma":"GO/leis-ordinarias/2023/lei-22090-2023-id107457","altera":{"GO/leis-ordinarias/1984/lei-9518-1984-id85908":["Art. 1"]}}
 {"norma":"GO/leis-ordinarias/2023/lei-22091-2023-id107458","altera":{"GO/leis-ordinarias/2022/lei-21479-2022-id105766":[]}}
 {"norma":"GO/leis-ordinarias/2023/lei-22104-2023-id107480","altera":{"GO/leis-ordinarias/2008/lei-16209-2008-id86745":[]}}
@@ -7600,7 +7627,7 @@
 {"norma":"GO/leis-ordinarias/2026/lei-24680-2026-id119290","altera":{"GO/leis-ordinarias/2006/lei-15704-2006-id79756":["Anexo I"]},"revoga":{"GO/leis-ordinarias/2006/lei-15704-2006-id79756":["Art. 20"]}}
 {"norma":"GO/leis-ordinarias/2026/lei-24684-2026-id119295","altera":{"GO/leis-ordinarias/2023/lei-22447-2023-id108202":["Art. 5"]}}
 {"norma":"GO/leis-ordinarias/2026/lei-24709-2026-id119327","altera":{"GO/leis-ordinarias/2023/lei-21880-2023-id107066":[]}}
-{"norma":"GO/leis-ordinarias/2026/lei-24710-2026-id119328","altera":{"GO/leis-ordinarias/2026/lei-24664-2026-id119178":[]}}
+{"norma":"GO/leis-ordinarias/2026/lei-24710-2026-id119328","altera":{"GO/leis-ordinarias/2026/lei-24145-2026-id113597":["Art. 2, Inciso II"],"GO/leis-ordinarias/2026/lei-24664-2026-id119178":[]}}
 {"norma":"GO/leis-ordinarias/2026/lei-24711-2026-id119329","altera":{"GO/leis-ordinarias/2006/lei-15949-2006-id80062":[]}}
 {"norma":"GO/leis-ordinarias/2026/lei-24712-2026-id119331","altera":{"GO/leis-ordinarias/1991/lei-11651-1991-id87836":[]}}
 {"norma":"GO/leis-ordinarias/2026/lei-24713-2026-id119332","altera":{"GO/leis-ordinarias/1991/lei-11651-1991-id87836":[]}}

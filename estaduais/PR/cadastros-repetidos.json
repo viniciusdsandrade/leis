@@ -1,12 +1,12 @@
 {
  "descricao": "Números do Paraná com mais de um cadastro (codAto) no Sistema Estadual de Legislação, por tipo, número e ano (scripts/estados/cadastros_repetidos_pr.py). Os registros ficam no acervo como a fonte os publica; o índice só os agrupa.",
- "total": 1259,
+ "total": 1269,
  "resumo": {
   "decretos": {
    "corrigenda": 24,
    "mesmo texto sem nota": 37,
    "outro texto": 45,
-   "republicação": 592
+   "republicação": 594
   },
   "leis-complementares": {
    "corrigenda": 3,
@@ -16,8 +16,8 @@
   "leis-ordinarias": {
    "corrigenda": 43,
    "mesmo texto sem nota": 14,
-   "outro texto": 58,
-   "republicação": 348
+   "outro texto": 64,
+   "republicação": 349
   },
   "portarias": {
    "outro texto": 3,
@@ -26,7 +26,7 @@
   "resolucoes": {
    "mesmo texto sem nota": 2,
    "outro texto": 45,
-   "republicação": 35
+   "republicação": 36
   }
  },
  "grupos": [
@@ -1129,8 +1129,8 @@
    "numero": "4717",
    "ano": "1989",
    "classe": "republicação",
-   "semelhanca": 1.0,
-   "mesma_data": false,
+   "semelhanca": 0.95,
+   "mesma_data": true,
    "cadastros": [
     {
      "codAto": "36787",
@@ -1142,7 +1142,7 @@
     {
      "codAto": "56172",
      "path": "estaduais/PR/decretos/1989/dec-4717-1989-id56172.md",
-     "data": "1989-01-05",
+     "data": "1989-01-31",
      "publicacao": "Diário Oficial nº 2957 de 15 de Fevereiro de 1989",
      "nota": "republicação"
     }
@@ -2199,8 +2199,8 @@
    "numero": "6343",
    "ano": "1989",
    "classe": "mesmo texto sem nota",
-   "semelhanca": 1.0,
-   "mesma_data": false,
+   "semelhanca": 0.97,
+   "mesma_data": true,
    "cadastros": [
     {
      "codAto": "53221",
@@ -2212,7 +2212,7 @@
     {
      "codAto": "59568",
      "path": "estaduais/PR/decretos/1989/dec-6343-1989-id59568.md",
-     "data": "1989-12-21",
+     "data": "1989-12-20",
      "publicacao": "Diário Oficial nº 3167 de 27 de Dezembro de 1989",
      "nota": null
     }
@@ -2895,8 +2895,8 @@
    "numero": "7125",
    "ano": "1990",
    "classe": "republicação",
-   "semelhanca": 0.94,
-   "mesma_data": false,
+   "semelhanca": 0.89,
+   "mesma_data": true,
    "cadastros": [
     {
      "codAto": "17985",
@@ -2908,7 +2908,7 @@
     {
      "codAto": "56269",
      "path": "estaduais/PR/decretos/1990/dec-7125-1990-id56269.md",
-     "data": "1990-06-25",
+     "data": "1990-07-25",
      "publicacao": "Diário Oficial nº 3318 de 31 de Julho de 1990",
      "nota": "republicação"
     }
@@ -3736,7 +3736,7 @@
    "ano": "1992",
    "classe": "republicação",
    "semelhanca": 1.0,
-   "mesma_data": false,
+   "mesma_data": true,
    "cadastros": [
     {
      "codAto": "18456",
@@ -3755,7 +3755,7 @@
     {
      "codAto": "53457",
      "path": "estaduais/PR/decretos/1992/dec-1229-1992-id53457.md",
-     "data": "1992-08-27",
+     "data": "1992-03-27",
      "publicacao": "Diário Oficial nº 3732 de 28 de Abril de 1992",
      "nota": null
     }
@@ -5875,13 +5875,13 @@
    "numero": "3235",
    "ano": "1997",
    "classe": "republicação",
-   "semelhanca": 0.93,
-   "mesma_data": false,
+   "semelhanca": 0.88,
+   "mesma_data": true,
    "cadastros": [
     {
      "codAto": "25788",
      "path": "estaduais/PR/decretos/1997/dec-3235-1997-id25788.md",
-     "data": "1997-07-07",
+     "data": "1997-06-26",
      "publicacao": "Diário Oficial nº 5039 de 7 de Julho de 1997",
      "nota": "republicação"
     },
@@ -9530,8 +9530,8 @@
    "numero": "5096",
    "ano": "2009",
    "classe": "republicação",
-   "semelhanca": 0.42,
-   "mesma_data": false,
+   "semelhanca": 0.41,
+   "mesma_data": true,
    "cadastros": [
     {
      "codAto": "50685",
@@ -9543,7 +9543,7 @@
     {
      "codAto": "53663",
      "path": "estaduais/PR/decretos/2009/dec-5096-2009-id53663.md",
-     "data": "2009-06-10",
+     "data": "2009-07-10",
      "publicacao": "Diário Oficial nº 8022 de 28 de Julho de 2009",
      "nota": "republicação"
     }
@@ -9818,13 +9818,13 @@
    "numero": "6839",
    "ano": "2010",
    "classe": "republicação",
-   "semelhanca": 1.0,
-   "mesma_data": false,
+   "semelhanca": 0.96,
+   "mesma_data": true,
    "cadastros": [
     {
      "codAto": "55864",
      "path": "estaduais/PR/decretos/2010/dec-6839-2010-id55864.md",
-     "data": "2010-04-28",
+     "data": "2010-04-27",
      "publicacao": "Diário Oficial nº 8209 de 28 de Abril de 2010",
      "nota": "republicação"
     },
@@ -10730,13 +10730,13 @@
    "numero": "2022",
    "ano": "2011",
    "classe": "republicação",
-   "semelhanca": 0.81,
-   "mesma_data": false,
+   "semelhanca": 0.77,
+   "mesma_data": true,
    "cadastros": [
     {
      "codAto": "61088",
      "path": "estaduais/PR/decretos/2011/dec-2022-2011-id61088.md",
-     "data": "2011-07-27",
+     "data": "2011-07-14",
      "publicacao": "Diário Oficial nº 8516 de 27 de Julho de 2011",
      "nota": "republicação"
     },
@@ -12050,8 +12050,8 @@
    "numero": "10194",
    "ano": "2014",
    "classe": "republicação",
-   "semelhanca": 0.81,
-   "mesma_data": false,
+   "semelhanca": 0.75,
+   "mesma_data": true,
    "cadastros": [
     {
      "codAto": "113977",
@@ -12063,7 +12063,7 @@
     {
      "codAto": "114098",
      "path": "estaduais/PR/decretos/2014/dec-10194-2014-id114098.md",
-     "data": "2014-02-19",
+     "data": "2014-02-18",
      "publicacao": "Diário Oficial nº 9150 de 19 de Fevereiro de 2014",
      "nota": "republicação"
     }
@@ -12458,7 +12458,7 @@
    "numero": "11810",
    "ano": "2018",
    "classe": "republicação",
-   "semelhanca": 0.77,
+   "semelhanca": 0.79,
    "mesma_data": true,
    "cadastros": [
     {
@@ -14889,8 +14889,8 @@
    "numero": "3943",
    "ano": "2020",
    "classe": "republicação",
-   "semelhanca": 0.87,
-   "mesma_data": false,
+   "semelhanca": 0.85,
+   "mesma_data": true,
    "cadastros": [
     {
      "codAto": "231088",
@@ -14902,7 +14902,7 @@
     {
      "codAto": "231208",
      "path": "estaduais/PR/decretos/2020/dec-3943-2020-id231208.md",
-     "data": "2020-02-06",
+     "data": "2020-01-31",
      "publicacao": "Diário Oficial nº 10621 de 6 de Fevereiro de 2020",
      "nota": "republicação"
     }
@@ -15897,8 +15897,8 @@
    "numero": "7939",
    "ano": "2021",
    "classe": "republicação",
-   "semelhanca": 0.98,
-   "mesma_data": false,
+   "semelhanca": 0.96,
+   "mesma_data": true,
    "cadastros": [
     {
      "codAto": "249718",
@@ -15910,7 +15910,7 @@
     {
      "codAto": "249756",
      "path": "estaduais/PR/decretos/2021/dec-7939-2021-id249756.md",
-     "data": "2021-06-23",
+     "data": "2021-06-22",
      "publicacao": "Diário Oficial nº 10961 de 23 de Junho de 2021",
      "nota": "republicação"
     }
@@ -16848,6 +16848,54 @@
      "path": "estaduais/PR/decretos/2025/dec-8816-2025-id353236.md",
      "data": "2025-02-04",
      "publicacao": "Diário Oficial nº 11848 de 19 de Fevereiro de 2025",
+     "nota": "republicação"
+    }
+   ]
+  },
+  {
+   "tipo": "decretos",
+   "numero": "15883",
+   "ano": "2026",
+   "classe": "republicação",
+   "semelhanca": 1.0,
+   "mesma_data": true,
+   "cadastros": [
+    {
+     "codAto": "412211",
+     "path": "estaduais/PR/decretos/2026/dec-15883-2026-id412211.md",
+     "data": "2026-11-24",
+     "publicacao": "Diário Oficial nº 12275 de 24 de Novembro de 2026",
+     "nota": null
+    },
+    {
+     "codAto": "412950",
+     "path": "estaduais/PR/decretos/2026/dec-15883-2026-id412950.md",
+     "data": "2026-11-24",
+     "publicacao": "Diário Oficial nº 12281 de 2 de Dezembro de 2026",
+     "nota": "republicação"
+    }
+   ]
+  },
+  {
+   "tipo": "decretos",
+   "numero": "16099",
+   "ano": "2026",
+   "classe": "republicação",
+   "semelhanca": 0.92,
+   "mesma_data": true,
+   "cadastros": [
+    {
+     "codAto": "414328",
+     "path": "estaduais/PR/decretos/2026/dec-16099-2026-id414328.md",
+     "data": "2026-12-14",
+     "publicacao": "Diário Oficial nº 12289 de 14 de Dezembro de 2026",
+     "nota": null
+    },
+    {
+     "codAto": "414630",
+     "path": "estaduais/PR/decretos/2026/dec-16099-2026-id414630.md",
+     "data": "2026-12-14",
+     "publicacao": "Diário Oficial nº 12291 de 16 de Dezembro de 2026",
      "nota": "republicação"
     }
    ]
@@ -18603,7 +18651,7 @@
    "numero": "754",
    "ano": "1951",
    "classe": "republicação",
-   "semelhanca": 0.91,
+   "semelhanca": 0.89,
    "mesma_data": true,
    "cadastros": [
     {
@@ -18625,6 +18673,13 @@
      "path": "estaduais/PR/leis-ordinarias/1951/lei-754-1951-id56111.md",
      "data": "1951-10-23",
      "publicacao": "Diário Oficial nº 213 de 22 de Novembro de 1951",
+     "nota": "republicação"
+    },
+    {
+     "codAto": "56113",
+     "path": "estaduais/PR/leis-ordinarias/1951/lei-754-1951-id56113.md",
+     "data": "1951-10-23",
+     "publicacao": "Diário Oficial nº 219 de 29 de Novembro de 1951",
      "nota": "republicação"
     }
    ]
@@ -19225,6 +19280,30 @@
      "path": "estaduais/PR/leis-ordinarias/1952/lei-1074-1952-id55981.md",
      "data": "1952-12-11",
      "publicacao": "Diário Oficial nº 229 de 9 de Janeiro de 1953",
+     "nota": "republicação"
+    }
+   ]
+  },
+  {
+   "tipo": "leis-ordinarias",
+   "numero": "1078",
+   "ano": "1952",
+   "classe": "republicação",
+   "semelhanca": 0.88,
+   "mesma_data": true,
+   "cadastros": [
+    {
+     "codAto": "16249",
+     "path": "estaduais/PR/leis-ordinarias/1952/lei-1078-1952-id16249.md",
+     "data": "1952-12-12",
+     "publicacao": "Diário Oficial nº 229 de 13 de Dezembro de 1952",
+     "nota": null
+    },
+    {
+     "codAto": "55982",
+     "path": "estaduais/PR/leis-ordinarias/1952/lei-1078-1952-id55982.md",
+     "data": "1952-12-12",
+     "publicacao": "Diário Oficial nº 237 de 24 de Dezembro de 1958",
      "nota": "republicação"
     }
    ]
@@ -21389,7 +21468,7 @@
    "ano": "1958",
    "classe": "republicação",
    "semelhanca": 1.0,
-   "mesma_data": false,
+   "mesma_data": true,
    "cadastros": [
     {
      "codAto": "12984",
@@ -21401,7 +21480,7 @@
     {
      "codAto": "56126",
      "path": "estaduais/PR/leis-ordinarias/1958/lei-3723-1958-id56126.md",
-     "data": "1958-03-27",
+     "data": "1958-06-27",
      "publicacao": "Diário Oficial nº 123 de 1 de Agosto de 1958",
      "nota": "republicação"
     }
@@ -21635,8 +21714,8 @@
    "numero": "3967",
    "ano": "1959",
    "classe": "republicação",
-   "semelhanca": 0.91,
-   "mesma_data": false,
+   "semelhanca": 0.9,
+   "mesma_data": true,
    "cadastros": [
     {
      "codAto": "12247",
@@ -21648,7 +21727,7 @@
     {
      "codAto": "20979",
      "path": "estaduais/PR/leis-ordinarias/1959/lei-3967-1959-id20979.md",
-     "data": "1955-05-13",
+     "data": "1959-05-13",
      "publicacao": "Diário Oficial nº 60 de 16 de Maio de 1959",
      "nota": "republicação"
     }
@@ -25029,10 +25108,17 @@
    "tipo": "leis-ordinarias",
    "numero": "10699",
    "ano": "1993",
-   "classe": "republicação",
-   "semelhanca": 0.59,
+   "classe": "outro texto",
+   "semelhanca": 0.03,
    "mesma_data": true,
    "cadastros": [
+    {
+     "codAto": "5850",
+     "path": "estaduais/PR/leis-ordinarias/1993/lei-10699-1993-id5850.md",
+     "data": "1993-12-29",
+     "publicacao": "Diário Oficial nº 4242 de 14 de Abril de 1994",
+     "nota": null
+    },
     {
      "codAto": "10046",
      "path": "estaduais/PR/leis-ordinarias/1993/lei-10699-1993-id10046.md",
@@ -25078,8 +25164,8 @@
    "numero": "10895",
    "ano": "1994",
    "classe": "republicação",
-   "semelhanca": 0.84,
-   "mesma_data": false,
+   "semelhanca": 0.83,
+   "mesma_data": true,
    "cadastros": [
     {
      "codAto": "5513",
@@ -25091,7 +25177,7 @@
     {
      "codAto": "9659",
      "path": "estaduais/PR/leis-ordinarias/1994/lei-10895-1994-id9659.md",
-     "data": "1994-06-25",
+     "data": "1994-07-25",
      "publicacao": "Diário Oficial nº 4312 de 25 de Julho de 1994",
      "nota": "republicação"
     }
@@ -26001,6 +26087,30 @@
   },
   {
    "tipo": "leis-ordinarias",
+   "numero": "15458",
+   "ano": "2007",
+   "classe": "republicação",
+   "semelhanca": 0.81,
+   "mesma_data": true,
+   "cadastros": [
+    {
+     "codAto": "1214",
+     "path": "estaduais/PR/leis-ordinarias/2007/lei-15458-2007-id1214.md",
+     "data": "2007-01-15",
+     "publicacao": "Diário Oficial nº 7401 de 31 de Janeiro de 2007",
+     "nota": null
+    },
+    {
+     "codAto": "148768",
+     "path": "estaduais/PR/leis-ordinarias/2007/lei-15458-2007-id148768.md",
+     "data": "2007-01-15",
+     "publicacao": "Diário Oficial nº 9570 de 6 de Novembro de 2015",
+     "nota": "republicação"
+    }
+   ]
+  },
+  {
+   "tipo": "leis-ordinarias",
    "numero": "15487",
    "ano": "2007",
    "classe": "republicação",
@@ -26680,6 +26790,30 @@
   },
   {
    "tipo": "leis-ordinarias",
+   "numero": "17043",
+   "ano": "2011",
+   "classe": "outro texto",
+   "semelhanca": 0.05,
+   "mesma_data": true,
+   "cadastros": [
+    {
+     "codAto": "64029",
+     "path": "estaduais/PR/leis-ordinarias/2011/lei-17043-2011-id64029.md",
+     "data": "2011-12-30",
+     "publicacao": "Diário Oficial nº 8620 de 30 de Dezembro de 2011",
+     "nota": null
+    },
+    {
+     "codAto": "72809",
+     "path": "estaduais/PR/leis-ordinarias/2011/lei-17043-2011-id72809.md",
+     "data": "2011-12-30",
+     "publicacao": "Diário Oficial nº 8738 de 21 de Junho de 2012",
+     "nota": null
+    }
+   ]
+  },
+  {
+   "tipo": "leis-ordinarias",
    "numero": "17298",
    "ano": "2012",
    "classe": "republicação",
@@ -26818,6 +26952,30 @@
      "path": "estaduais/PR/leis-ordinarias/2013/lei-17681-2013-id108507.md",
      "data": "2013-09-17",
      "publicacao": "Diário Oficial nº 9078 de 4 de Novembro de 2013",
+     "nota": null
+    }
+   ]
+  },
+  {
+   "tipo": "leis-ordinarias",
+   "numero": "17826",
+   "ano": "2013",
+   "classe": "outro texto",
+   "semelhanca": 0.05,
+   "mesma_data": true,
+   "cadastros": [
+    {
+     "codAto": "112488",
+     "path": "estaduais/PR/leis-ordinarias/2013/lei-17826-2013-id112488.md",
+     "data": "2013-12-13",
+     "publicacao": "Diário Oficial nº 9107 de 16 de Dezembro de 2013",
+     "nota": null
+    },
+    {
+     "codAto": "149558",
+     "path": "estaduais/PR/leis-ordinarias/2013/lei-17826-2013-id149558.md",
+     "data": "2013-12-13",
+     "publicacao": "Diário Oficial nº 9173 de 26 de Março de 2014",
      "nota": null
     }
    ]
@@ -27952,6 +28110,30 @@
   },
   {
    "tipo": "leis-ordinarias",
+   "numero": "18948",
+   "ano": "2016",
+   "classe": "outro texto",
+   "semelhanca": 0.01,
+   "mesma_data": true,
+   "cadastros": [
+    {
+     "codAto": "167544",
+     "path": "estaduais/PR/leis-ordinarias/2016/lei-18948-2016-id167544.md",
+     "data": "2016-12-22",
+     "publicacao": "Diário Oficial nº 9854 de 30 de Dezembro de 2016",
+     "nota": null
+    },
+    {
+     "codAto": "168923",
+     "path": "estaduais/PR/leis-ordinarias/2016/lei-18948-2016-id168923.md",
+     "data": "2016-12-22",
+     "publicacao": "Diário Oficial nº 9891 de 21 de Fevereiro de 2017",
+     "nota": "republicação"
+    }
+   ]
+  },
+  {
+   "tipo": "leis-ordinarias",
    "numero": "18956",
    "ano": "2017",
    "classe": "republicação",
@@ -28100,7 +28282,7 @@
    "ano": "2018",
    "classe": "outro texto",
    "semelhanca": 0.06,
-   "mesma_data": false,
+   "mesma_data": true,
    "cadastros": [
     {
      "codAto": "210664",
@@ -28112,8 +28294,56 @@
     {
      "codAto": "214770",
      "path": "estaduais/PR/leis-ordinarias/2018/lei-19695-2018-id214770.md",
-     "data": "2018-12-13",
+     "data": "2018-11-12",
      "publicacao": "Diário Oficial nº 10338 de 19 de Dezembro de 2018",
+     "nota": null
+    }
+   ]
+  },
+  {
+   "tipo": "leis-ordinarias",
+   "numero": "19783",
+   "ano": "2018",
+   "classe": "outro texto",
+   "semelhanca": 0.07,
+   "mesma_data": true,
+   "cadastros": [
+    {
+     "codAto": "213656",
+     "path": "estaduais/PR/leis-ordinarias/2018/lei-19783-2018-id213656.md",
+     "data": "2018-12-20",
+     "publicacao": "Diário Oficial nº 10339 de 20 de Dezembro de 2018",
+     "nota": null
+    },
+    {
+     "codAto": "219259",
+     "path": "estaduais/PR/leis-ordinarias/2018/lei-19783-2018-id219259.md",
+     "data": "2018-12-20",
+     "publicacao": "Diário Oficial nº 10421 de 23 de Abril de 2019",
+     "nota": "republicação"
+    }
+   ]
+  },
+  {
+   "tipo": "leis-ordinarias",
+   "numero": "19802",
+   "ano": "2018",
+   "classe": "outro texto",
+   "semelhanca": 0.01,
+   "mesma_data": true,
+   "cadastros": [
+    {
+     "codAto": "213688",
+     "path": "estaduais/PR/leis-ordinarias/2018/lei-19802-2018-id213688.md",
+     "data": "2018-12-21",
+     "publicacao": "Diário Oficial nº 10340 de 21 de Dezembro de 2018",
+     "nota": null
+    },
+    {
+     "codAto": "218886",
+     "path": "estaduais/PR/leis-ordinarias/2018/lei-19802-2018-id218886.md",
+     "data": "2018-12-21",
+     "publicacao": "Diário Oficial nº 10413 de 10 de Abril de 2019",
      "nota": null
     }
    ]
@@ -29859,7 +30089,7 @@
    "numero": "391",
    "ano": "2020",
    "classe": "republicação",
-   "semelhanca": 0.86,
+   "semelhanca": 0.9,
    "mesma_data": true,
    "cadastros": [
     {
@@ -30048,7 +30278,7 @@
    "numero": "688",
    "ano": "2021",
    "classe": "republicação",
-   "semelhanca": 0.89,
+   "semelhanca": 0.94,
    "mesma_data": true,
    "cadastros": [
     {
@@ -30676,6 +30906,30 @@
      "path": "estaduais/PR/resolucoes/2026/res-1507-2026-id391224.md",
      "data": "2026-04-09",
      "publicacao": "Diário Oficial nº 12125 de 14 de Abril de 2026",
+     "nota": "republicação"
+    }
+   ]
+  },
+  {
+   "tipo": "resolucoes",
+   "numero": "1732",
+   "ano": "2026",
+   "classe": "republicação",
+   "semelhanca": 0.92,
+   "mesma_data": true,
+   "cadastros": [
+    {
+     "codAto": "413783",
+     "path": "estaduais/PR/resolucoes/2026/res-1732-2026-id413783.md",
+     "data": "2026-12-09",
+     "publicacao": "Diário Oficial nº 12286 de 9 de Dezembro de 2026",
+     "nota": null
+    },
+    {
+     "codAto": "414394",
+     "path": "estaduais/PR/resolucoes/2026/res-1732-2026-id414394.md",
+     "data": "2026-12-09",
+     "publicacao": "Diário Oficial nº 12289 de 14 de Dezembro de 2026",
      "nota": "republicação"
     }
    ]

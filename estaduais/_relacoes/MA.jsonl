@@ -32,7 +32,7 @@
 {"norma":"MA/emendas-constitucionais/2018/ec-79-2018","altera":{"MA/constituicao/1989/constituicao-ma-uema-ec81-2019":["Art. 19, § 9"]}}
 {"norma":"MA/emendas-constitucionais/2019/ec-81-2019","altera":{"MA/constituicao/1989/constituicao-ma-uema-ec81-2019":["Art. 147, Inciso IX"]}}
 {"norma":"MA/emendas-constitucionais/2019/ec-82-2019","altera":{"MA/constituicao/1989/constituicao-ma-uema-ec81-2019":["Art. 41"]}}
-{"norma":"MA/emendas-constitucionais/2019/ec-83-2019","altera":{"MA/constituicao/1989/constituicao-ma-uema-ec81-2019":["Art. 24"]}}
+{"norma":"MA/emendas-constitucionais/2019/ec-83-2019","altera":{"MA/constituicao/1989/constituicao-ma-uema-ec81-2019":["Art. 24"]},"acrescenta":{"MA/constituicao/1989/constituicao-ma-uema-ec81-2019":["Art. 19, Inciso XVI"]}}
 {"norma":"MA/emendas-constitucionais/2019/ec-85-2019","altera":{"MA/constituicao/1989/constituicao-ma-uema-ec81-2019":["Art. 92, § 4"]}}
 {"norma":"MA/emendas-constitucionais/2020/ec-86-2020","altera":{"MA/constituicao/1989/constituicao-ma-uema-ec81-2019":["Art. 193"]}}
 {"norma":"MA/emendas-constitucionais/2020/ec-87-2020","altera":{"MA/constituicao/1989/constituicao-ma-uema-ec81-2019":[]}}
@@ -202,6 +202,7 @@
 {"norma":"MA/leis-ordinarias/1998/lei-7083-1998","altera":{"MA/leis-ordinarias/1994/lei-6168-1994":[]}}
 {"norma":"MA/leis-ordinarias/1998/lei-7099-1998","altera":{"MA/leis-ordinarias/1995/lei-6433-1995":[]}}
 {"norma":"MA/leis-ordinarias/1998/lei-7167-1998","altera":{"MA/leis-ordinarias/1994/lei-6199-1994":[]}}
+{"norma":"MA/leis-ordinarias/1998/lei-7182-1998","acrescenta":{"MA/leis-ordinarias/1996/lei-6866-1996":["Art. 40, Inciso X"]}}
 {"norma":"MA/leis-ordinarias/1998/lei-7233-1998","altera":{"MA/leis-ordinarias/1996/lei-6688-1996":["Art. 1","Art. 2","Art. 5"]}}
 {"norma":"MA/leis-ordinarias/1998/lei-7325-1998","revoga":{"MA/leis-ordinarias/1996/lei-6872-1996":[""],"MA/leis-ordinarias/1997/lei-6904-1997":[""]}}
 {"norma":"MA/leis-ordinarias/1998/lei-7356-1998","altera":{"MA/leis-ordinarias/1994/lei-6107-1994":["Art. 94"],"MA/leis-ordinarias/1995/lei-6513-1995":["Art. 75"]}}
@@ -450,7 +451,7 @@
 {"norma":"MA/leis-ordinarias/2010/lei-9121-2010","revoga":{"MA/leis-ordinarias/1995/lei-6429-1995":[""]}}
 {"norma":"MA/leis-ordinarias/2010/lei-9124-2010","altera":{"MA/leis-ordinarias/2003/lei-8009-2003":[]},"acrescenta":{"MA/leis-ordinarias/2003/lei-8009-2003":["Art. 6"]}}
 {"norma":"MA/leis-ordinarias/2010/lei-9127-2010","altera":{"MA/leis-ordinarias/2002/lei-7799-2002":["Anexo II"]}}
-{"norma":"MA/leis-ordinarias/2010/lei-9131-2010","altera":{"MA/leis-ordinarias/1995/lei-6513-1995":[]},"revoga":{"MA/leis-ordinarias/1995/lei-6513-1995":["Art. 15, Inciso IV"]}}
+{"norma":"MA/leis-ordinarias/2010/lei-9131-2010","altera":{"MA/leis-ordinarias/1995/lei-6513-1995":["Art. 15, Inciso I","Art. 16","Art. 62, Inciso III","Art. 78, Caput"]},"revoga":{"MA/leis-ordinarias/1995/lei-6513-1995":["Art. 15, Inciso IV"]}}
 {"norma":"MA/leis-ordinarias/2010/lei-9167-2010","altera":{"MA/leis-ordinarias/2010/lei-9117-2010":["Art. 2"]}}
 {"norma":"MA/leis-ordinarias/2010/lei-9189-2010","altera":{"MA/leis-ordinarias/2007/lei-8740-2007":["Art. 1"]}}
 {"norma":"MA/leis-ordinarias/2010/lei-9197-2010","revoga":{"MA/leis-ordinarias/2002/lei-7749-2002":[""]}}

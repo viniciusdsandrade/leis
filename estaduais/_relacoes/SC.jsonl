@@ -25,7 +25,7 @@
 {"norma":"SC/decretos/1959/dec-781-1959-id35587","altera":{"SC/decretos/1958/dec-760-1958-id36061":["Art. 2"]}}
 {"norma":"SC/decretos/1959/dec-848-1959-id36671","altera":{"SC/decretos/1957/dec-464-1957-id37201":["Art. 11, Parágrafo Único","Art. 15"]}}
 {"norma":"SC/decretos/1960/dec-25-1960-id36730","altera":{"SC/decretos/1959/dec-62-1959-id36206":["Art. 2"]}}
-{"norma":"SC/decretos/1962/dec-2247-1962-id37004","regulamenta":{"SC/leis-ordinarias/1960/lei-2293-1960-id2875":["Art. 80"]}}
+{"norma":"SC/decretos/1962/dec-2247-1962-id37004","regulamenta":{"SC/leis-ordinarias/1960/lei-2293-1960-id2875":["Art. 80"],"SC/leis-ordinarias/1961/lei-2975-1961-id3792":["Art. 49"]}}
 {"norma":"SC/decretos/1963/dec-1092-1963-id37624","regulamenta":{"SC/leis-ordinarias/1963/lei-3191-1963-id4134":["Art. 183"]}}
 {"norma":"SC/decretos/1964/dec-1228-1964-id35631","regulamenta":{"SC/leis-ordinarias/1963/lei-3191-1963-id4134":["Art. 53"]}}
 {"norma":"SC/decretos/1964/dec-1969-1964-id37246","regulamenta":{"SC/leis-ordinarias/1964/lei-3514-1964-id4558":["Art. 6"]}}
@@ -602,7 +602,7 @@
 {"norma":"SC/decretos/1991/dec-372-1991-id27979","regulamenta":{"SC/leis-ordinarias/1988/lei-7373-1988-id8660":["Art. 28"]}}
 {"norma":"SC/decretos/1991/dec-40-1991-id26878","revoga":{"SC/decretos/1987/dec-1251-1987-id37031":[""]}}
 {"norma":"SC/decretos/1991/dec-401-1991-id27398","altera":{"SC/decretos/1989/dec-4455-1989-id38135":[]}}
-{"norma":"SC/decretos/1991/dec-405-1991-id26896","revoga":{"SC/decretos/1989/dec-3129-1989-id39264":[""]}}
+{"norma":"SC/decretos/1991/dec-405-1991-id26896","altera":{"SC/decretos/1987/dec-31773-1987-id33309":["Art. 1, Parágrafo Único","Art. 2"]},"revoga":{"SC/decretos/1989/dec-3129-1989-id39264":[""]}}
 {"norma":"SC/decretos/1991/dec-410-1991-id26393","revoga":{"SC/decretos/1989/dec-3590-1989-id39232":[""]}}
 {"norma":"SC/decretos/1991/dec-413-1991-id27903","altera":{"SC/decretos/1990/dec-4710-1990-id38500":["Art. 4","Art. 6, § 1"]},"revoga":{"SC/decretos/1991/dec-100-1991-id27384":[""]}}
 {"norma":"SC/decretos/1991/dec-434-1991-id27907","revoga":{"SC/decretos/1991/dec-6548-1991-id27348":[""]}}
@@ -611,6 +611,7 @@
 {"norma":"SC/decretos/1991/dec-484-1991-id29437","altera":{"SC/decretos/1981/dec-13382-1981-id34737":[]},"revoga":{"SC/decretos/1987/dec-1252-1987-id37532":[""],"SC/decretos/1988/dec-1843-1988-id36666":[""]}}
 {"norma":"SC/decretos/1991/dec-525-1991-id29012","altera":{"SC/decretos/1984/dec-23432-1984-id31392":["Art. 5"]},"revoga":{"SC/decretos/1984/dec-21402-1984-id31416":[""]}}
 {"norma":"SC/decretos/1991/dec-534-1991-id28949","altera":{"SC/decretos/1987/dec-1047-1987-id37494":["Art. 4"]},"revoga":{"SC/decretos/1987/dec-1047-1987-id37494":["Art. 8","Art. 9"]}}
+{"norma":"SC/decretos/1991/dec-535-1991-id29455","altera":{"SC/decretos/1987/dec-31773-1987-id33309":["Art. 1, Parágrafo Único","Art. 2"]}}
 {"norma":"SC/decretos/1991/dec-562-1991-id29960","altera":{"SC/decretos/1989/dec-3784-1989-id37921":[]}}
 {"norma":"SC/decretos/1991/dec-616-1991-id28503","altera":{"SC/decretos/1987/dec-31728-1987-id37212":["Art. 5"]}}
 {"norma":"SC/decretos/1991/dec-63-1991-id25872","revoga":{"SC/decretos/1988/dec-1489-1988-id36238":[""]}}
@@ -825,6 +826,7 @@
 {"norma":"SC/decretos/1995/dec-3-1995-id22996","altera":{"SC/decretos/1989/dec-2993-1989-id38266":[]}}
 {"norma":"SC/decretos/1995/dec-307-1995-id25141","altera":{"SC/decretos/1982/dec-17231-1982-id47270":["Art. 1","Art. 2","Art. 4"]}}
 {"norma":"SC/decretos/1995/dec-322-1995-id25143","altera":{"SC/decretos/1991/dec-533-1991-id28443":["Art. 1","Art. 2"]}}
+{"norma":"SC/decretos/1995/dec-332-1995-id24643","altera":{"SC/decretos/1993/dec-3539-1993-id25416":["Art. 9, Inciso I","Art. 10"]}}
 {"norma":"SC/decretos/1995/dec-333-1995-id25145","altera":{"SC/decretos/1991/dec-1286-1991-id30578":["Art. 14"]}}
 {"norma":"SC/decretos/1995/dec-362-1995-id24144","altera":{"SC/decretos/1983/dec-19237-1983-id35109":[]},"revoga":{"SC/decretos/1995/dec-293-1995-id23105":[""]}}
 {"norma":"SC/decretos/1995/dec-396-1995-id24575","regulamenta":{"SC/leis-ordinarias/1995/lei-9885-1995-id11375":[]}}
@@ -855,6 +857,7 @@
 {"norma":"SC/decretos/1996/dec-1170-1996-id40244","altera":{"SC/decretos/1995/dec-611-1995-id24651":["Art. 3"]}}
 {"norma":"SC/decretos/1996/dec-1330-1996-id38545","revoga":{"SC/decretos/1996/dec-767-1996-id41263":[""]}}
 {"norma":"SC/decretos/1996/dec-1381-1996-id36406","altera":{"SC/decretos/1996/dec-1164-1996-id38698":["Art. 3, Parágrafo Único"]}}
+{"norma":"SC/decretos/1996/dec-1459-1996-id39293","altera":{"SC/decretos/1995/dec-19-1995-id24029":["Art. 3, Inciso II"]}}
 {"norma":"SC/decretos/1996/dec-1460-1996-id39787","regulamenta":{"SC/leis-ordinarias/1996/lei-10111-1996-id11612":[]}}
 {"norma":"SC/decretos/1996/dec-1482-1996-id37868","revoga":{"SC/decretos/1978/dec-4473-1978-id32450":[""]}}
 {"norma":"SC/decretos/1996/dec-1520-1996-id23354","altera":{"SC/decretos/1989/dec-2993-1989-id38266":[]}}
@@ -973,6 +976,7 @@
 {"norma":"SC/decretos/1998/dec-3623-1998-id30589","revoga":{"SC/decretos/1991/dec-1018-1991-id28550":[""]}}
 {"norma":"SC/decretos/1998/dec-3635-1998-id28069","altera":{"SC/decretos/1993/dec-4019-1993-id26541":[]}}
 {"norma":"SC/decretos/1998/dec-3674-1998-id29589","altera":{"SC/decretos/1990/dec-4710-1990-id38500":["Art. 3"]}}
+{"norma":"SC/decretos/1998/dec-3675-1998-id30093","altera":{"SC/decretos/1997/dec-1836-1997-id23956":["Art. 6, Inciso I"]}}
 {"norma":"SC/decretos/1998/dec-3683-1998-id30094","revoga":{"SC/decretos/1995/dec-63-1995-id25091":[""],"SC/decretos/1991/dec-1234-1991-id30398":["Art. 1, Parágrafo Único"]}}
 {"norma":"SC/decretos/1999/dec-11-1999-id29252","altera":{"SC/decretos/1999/dec-1-1999-id28579":["Art. 2"]}}
 {"norma":"SC/decretos/1999/dec-113-1999-id30599","altera":{"SC/decretos/1995/dec-19-1995-id24029":["Art. 3"]}}
@@ -1077,6 +1081,7 @@
 {"norma":"SC/decretos/2001/dec-2527-2001-id42414","altera":{"SC/decretos/2000/dec-1513-2000-id41522":["Art. 2, Inciso II"]}}
 {"norma":"SC/decretos/2001/dec-2540-2001-id42070","altera":{"SC/decretos/2000/dec-1490-2000-id41798":["Art. 9","Art. 16, § 8","Art. 16"]}}
 {"norma":"SC/decretos/2001/dec-2571-2001-id40606","revoga":{"SC/decretos/1999/dec-133-1999-id32619":["Art. 4, § 1"]}}
+{"norma":"SC/decretos/2001/dec-2599-2001-id40633","altera":{"SC/decretos/2001/dec-2441-2001-id42683":["Art. 1, Inciso III"]}}
 {"norma":"SC/decretos/2001/dec-2722-2001-id41822","altera":{"SC/decretos/2000/dec-2003-2000-id40584":["Art. 5"]}}
 {"norma":"SC/decretos/2001/dec-2733-2001-id40846","altera":{"SC/decretos/1999/dec-333-1999-id39515":["Art. 1"]}}
 {"norma":"SC/decretos/2001/dec-2771-2001-id41826","altera":{"SC/decretos/1998/dec-3490-1998-id31709":["Art. 8"]},"revoga":{"SC/decretos/2001/dec-2396-2001-id42067":[""]}}
@@ -1101,6 +1106,7 @@
 {"norma":"SC/decretos/2001/dec-3293-2001-id41196","altera":{"SC/decretos/2000/dec-2001-2000-id42508":["Art. 3, § 2"]}}
 {"norma":"SC/decretos/2001/dec-3305-2001-id42195","altera":{"SC/decretos/1993/dec-4162-1993-id26104":["Art. 56"]}}
 {"norma":"SC/decretos/2001/dec-3363-2001-id42783","altera":{"SC/decretos/2001/dec-2818-2001-id40850":["Art. 7"]}}
+{"norma":"SC/decretos/2001/dec-3383-2001-id41312","altera":{"SC/decretos/1995/dec-19-1995-id24029":["Art. 3, Inciso I"]}}
 {"norma":"SC/decretos/2001/dec-3514-2001-id42058","regulamenta":{"SC/leis-ordinarias/2000/lei-11436-2000-id13018":[]}}
 {"norma":"SC/decretos/2001/dec-3516-2001-id40590","revoga":{"SC/decretos/1985/dec-28189-1985-id45788":[""]}}
 {"norma":"SC/decretos/2001/dec-3636-2001-id42552","altera":{"SC/decretos/1989/dec-2993-1989-id38266":[]}}
@@ -1249,6 +1255,7 @@
 {"norma":"SC/decretos/2004/dec-1985-2004-id44743","altera":{"SC/decretos/2004/dec-1344-2004-id43632":["Art. 3, Parágrafo Único"]}}
 {"norma":"SC/decretos/2004/dec-2025-2004-id43258","revoga":{"SC/decretos/1994/dec-4938-1994-id24569":[""]}}
 {"norma":"SC/decretos/2004/dec-2026-2004-id43752","altera":{"SC/decretos/1995/dec-14-1995-id23504":["Art. 2, Inciso I"],"SC/decretos/2004/dec-1362-2004-id41895":["Art. 1"]}}
+{"norma":"SC/decretos/2004/dec-2054-2004-id45246","altera":{"SC/decretos/1995/dec-19-1995-id24029":["Art. 3, Inciso I"]}}
 {"norma":"SC/decretos/2004/dec-2059-2004-id43260","acrescenta":{"SC/decretos/1999/dec-37-1999-id28244":["Art. 2, Parágrafo Único"]}}
 {"norma":"SC/decretos/2004/dec-2077-2004-id44250","altera":{"SC/decretos/2004/dec-1475-2004-id44238":[]}}
 {"norma":"SC/decretos/2004/dec-2105-2004-id44750","altera":{"SC/decretos/2003/dec-307-2003-id36988":["Art. 17, § 5","Art. 23"]}}
@@ -1290,7 +1297,7 @@
 {"norma":"SC/decretos/2005/dec-3026-2005-id43034","revoga":{"SC/decretos/2004/dec-1355-2004-id44651":[""]}}
 {"norma":"SC/decretos/2005/dec-3043-2005-id43528","revoga":{"SC/decretos/2001/dec-2099-2001-id40739":[""]}}
 {"norma":"SC/decretos/2005/dec-3053-2005-id45019","revoga":{"SC/decretos/2004/dec-1555-2004-id43488":[""]}}
-{"norma":"SC/decretos/2005/dec-3062-2005-id43530","altera":{"SC/decretos/1990/dec-4606-1990-id37355":["Art. 3"]},"acrescenta":{"SC/decretos/1990/dec-4606-1990-id37355":["Art. 3, § 3"]}}
+{"norma":"SC/decretos/2005/dec-3062-2005-id43530","altera":{"SC/decretos/1990/dec-4606-1990-id37355":["Art. 3"]},"acrescenta":{"SC/decretos/1990/dec-4606-1990-id37355":["Art. 3, § 3"],"SC/decretos/1994/dec-4195-1994-id27118":["Art. 2, Parágrafo Único"]}}
 {"norma":"SC/decretos/2005/dec-3065-2005-id44025","altera":{"SC/decretos/2003/dec-703-2003-id34901":[]}}
 {"norma":"SC/decretos/2005/dec-3072-2005-id45021","revoga":{"SC/decretos/2003/dec-1164-2003-id44622":[""]}}
 {"norma":"SC/decretos/2005/dec-3075-2005-id44027","altera":{"SC/decretos/2004/dec-1638-2004-id43990":["Art. 6, § 3","Art. 6, § 1","Art. 45"]}}
@@ -1444,6 +1451,7 @@
 {"norma":"SC/decretos/2006/dec-4671-2006-id44570","altera":{"SC/decretos/2001/dec-2029-2001-id39457":[]}}
 {"norma":"SC/decretos/2006/dec-4688-2006-id43403","altera":{"SC/decretos/2006/dec-4000-2006-id43670":["Art. 1, § 3","Art. 1"]}}
 {"norma":"SC/decretos/2006/dec-4699-2006-id44892","acrescenta":{"SC/decretos/2004/dec-2640-2004-id44198":["Art. 1, § 4"]}}
+{"norma":"SC/decretos/2006/dec-4705-2006-id44412","altera":{"SC/decretos/1981/dec-14250-1981-id30738":["Art. 42, Inciso I","Art. 44, Inciso I","Art. 45"]}}
 {"norma":"SC/decretos/2006/dec-4726-2006-id44393","revoga":{"SC/decretos/1981/dec-13382-1981-id34737":[""],"SC/decretos/1991/dec-484-1991-id29437":[""],"SC/decretos/1995/dec-105-1995-id25109":[""],"SC/decretos/1995/dec-273-1995-id23103":[""]}}
 {"norma":"SC/decretos/2006/dec-4730-2006-id43405","altera":{"SC/decretos/2003/dec-307-2003-id36988":[],"SC/decretos/2005/dec-3760-2005-id43416":[]}}
 {"norma":"SC/decretos/2006/dec-4754-2006-id43899","revoga":{"SC/decretos/2006/dec-4273-2006-id45224":[""]}}
@@ -2687,6 +2695,7 @@
 {"norma":"SC/decretos/2017/dec-1065-2017-id48480","revoga":{"SC/decretos/2016/dec-696-2016-id48241":[""]}}
 {"norma":"SC/decretos/2017/dec-1069-2017-id46306","revoga":{"SC/decretos/2005/dec-3091-2005-id44525":[""]},"regulamenta":{"SC/leis-complementares/2007/lc-381-2007-id15852":["Art. 132"]}}
 {"norma":"SC/decretos/2017/dec-1073-2017-id48295","revoga":{"SC/decretos/2004/dec-2762-2004-id41416":[""]}}
+{"norma":"SC/decretos/2017/dec-1075-2017-id48140","altera":{"SC/decretos/2009/dec-2617-2009-id45464":["Art. 54, Inciso II"]}}
 {"norma":"SC/decretos/2017/dec-1076-2017-id48637","altera":{"SC/decretos/2007/dec-288-2007-id44591":["Art. 1"]}}
 {"norma":"SC/decretos/2017/dec-1094-2017-id49036","regulamenta":{"SC/leis-ordinarias/2016/lei-16876-2016-id19432":[]}}
 {"norma":"SC/decretos/2017/dec-1109-2017-id49248","altera":{"SC/decretos/2017/dec-1034-2017-id49939":["Art. 1"]},"acrescenta":{"SC/decretos/2017/dec-1034-2017-id49939":["Art. 1, Inciso III-A"]}}
@@ -3741,7 +3750,7 @@
 {"norma":"SC/emendas-constitucionais/2002/ec-025-2002-id21797","altera":{"SC/constituicao/1989/ce-sn-1989-id52785":["Art. 69","Art. 111"]}}
 {"norma":"SC/emendas-constitucionais/2002/ec-026-2002-id21798","altera":{"SC/constituicao/1989/ce-sn-1989-id52785":["Art. 120"]},"acrescenta":{"SC/constituicao/1989/ce-sn-1989-id52785":["Art. 120, § 5"]}}
 {"norma":"SC/emendas-constitucionais/2002/ec-027-2002-id21799","altera":{"SC/constituicao/1989/ce-sn-1989-id52785":["Art. 40, Inciso XX"]}}
-{"norma":"SC/emendas-constitucionais/2002/ec-028-2002-id21800","altera":{"SC/constituicao/1989/ce-sn-1989-id52785":["Art. 41"]}}
+{"norma":"SC/emendas-constitucionais/2002/ec-028-2002-id21800","altera":{"SC/constituicao/1989/ce-sn-1989-id52785":["Art. 41","Art. 83, Inciso XI"]}}
 {"norma":"SC/emendas-constitucionais/2002/ec-029-2002-id21801","altera":{"SC/constituicao/1989/ce-sn-1989-id52785":["Art. 111, Parágrafo Único"]}}
 {"norma":"SC/emendas-constitucionais/2002/ec-030-2002-id21804","altera":{"SC/constituicao/1989/ce-sn-1989-id52785":["Art. 42"]}}
 {"norma":"SC/emendas-constitucionais/2002/ec-031-2002-id21803","altera":{"SC/constituicao/1989/ce-sn-1989-id52785":["Art. 24, Inciso III"]}}
@@ -3754,7 +3763,7 @@
 {"norma":"SC/emendas-constitucionais/2004/ec-038-2004-id21788","altera":{"SC/constituicao/1989/ce-sn-1989-id52785":["Art. 8","Art. 13","Art. 14","Art. 18","Art. 21","Art. 23","Art. 24","Art. 25","Art. 26","Art. 27","Art. 29","Art. 31","Art. 39","Art. 40","Art. 44","Art. 46","Art. 50","Art. 58","Art. 69","Art. 71","Art. 78","Art. 80","Art. 81","Art. 83","Art. 98","Art. 99","Art. 103","Art. 110","Art. 111","Art. 118","Art. 123","Art. 132","Art. 136","Art. 137","Art. 164","Art. 20","Art. 30, § 4","Art. 73, § 3","Art. 131, Inciso X","Art. 132, Inciso III","Art. 182, § 3","Art. 185","Art. 71, Inciso XIV","Art. 162, Inciso VI"]},"acrescenta":{"SC/constituicao/1989/ce-sn-1989-id52785":["Art. 23-A","Art. 104-A","Art. 105-A","Art. 111-A"]}}
 {"norma":"SC/emendas-constitucionais/2005/ec-039-2005-id21784","altera":{"SC/constituicao/1989/ce-sn-1989-id52785":["Art. 105","Art. 109-A"]},"revoga":{"SC/constituicao/1989/ce-sn-1989-id52785":["Art. 106, Inciso II"]}}
 {"norma":"SC/emendas-constitucionais/2005/ec-040-2005-id21785","acrescenta":{"SC/constituicao/1989/ce-sn-1989-id52785":["Art. 148-A"]}}
-{"norma":"SC/emendas-constitucionais/2005/ec-041-2005-id21786","altera":{"SC/constituicao/1989/ce-sn-1989-id52785":["Art. 70"]}}
+{"norma":"SC/emendas-constitucionais/2005/ec-041-2005-id21786","altera":{"SC/constituicao/1989/ce-sn-1989-id52785":["Art. 40","Art. 70"]}}
 {"norma":"SC/emendas-constitucionais/2005/ec-42-2005-id21783","altera":{"SC/constituicao/1989/ce-sn-1989-id52785":["Art. 77","Art. 78","Art. 80","Art. 81","Art. 83","Art. 88","Art. 89","Art. 91","Art. 96","Art. 98","Art. 99","Art. 100"]}}
 {"norma":"SC/emendas-constitucionais/2006/ec-43-2006-id21781","altera":{"SC/constituicao/1989/ce-sn-1989-id52785":["Art. 45"]}}
 {"norma":"SC/emendas-constitucionais/2006/ec-44-2006-id21782","altera":{"SC/constituicao/1989/ce-sn-1989-id52785":["Art. 46"]}}
@@ -3814,7 +3823,9 @@
 {"norma":"SC/emendas-constitucionais/2026/ec-100-2026-id53961","altera":{"SC/constituicao/1989/ce-sn-1989-id52785":["Art. 173"]}}
 {"norma":"SC/emendas-constitucionais/2026/ec-101-2026-id54121","altera":{"SC/constituicao/1989/ce-sn-1989-id52785":["Art. 120","Art. 120-C"]},"revoga":{"SC/constituicao/1989/ce-sn-1989-id52785":["Art. 120, § 12"]}}
 {"norma":"SC/emendas-constitucionais/2026/ec-102-2026-id54773","altera":{"SC/constituicao/1989/ce-sn-1989-id52785":["Art. 193"]}}
+{"norma":"SC/emendas-constitucionais/2026/ec-103-2026-id54774","altera":{"SC/constituicao/1989/ce-sn-1989-id52785":["Art. 83, Inciso XI"]}}
 {"norma":"SC/leis-complementares/1975/lc-04-1975-id6260","regulamenta":{"SC/constituicao/1989/ce-sn-1989-id52785":["Art. 87"]}}
+{"norma":"SC/leis-complementares/1976/lc-6-1976-id6379","altera":{"SC/leis-complementares/1975/lc-05-1975-id6336":["Art. 21"]},"acrescenta":{"SC/leis-complementares/1975/lc-05-1975-id6336":["Art. 39, Inciso I"]}}
 {"norma":"SC/leis-complementares/1976/lc-8-1976-id6464","altera":{"SC/leis-complementares/1975/lc-05-1975-id6336":["Art. 65"]}}
 {"norma":"SC/leis-complementares/1979/lc-10-1979-id6752","revoga":{"SC/leis-complementares/1968/lc-1-1968-id5323":[""],"SC/leis-complementares/1969/lc-2-1969-id5514":[""],"SC/leis-complementares/1972/lc-3-1972-id5901":[""]}}
 {"norma":"SC/leis-complementares/1980/lc-11-1980-id6904","altera":{"SC/leis-complementares/1975/lc-05-1975-id6336":["Art. 24"]}}
@@ -4101,6 +4112,7 @@
 {"norma":"SC/leis-complementares/2011/lc-546-2011-id17663","altera":{"SC/leis-complementares/2005/lc-281-2005-id14999":["Art. 14"]}}
 {"norma":"SC/leis-complementares/2011/lc-549-2011-id17714","revoga":{"SC/leis-complementares/2007/lc-381-2007-id15852":["Art. 56, Inciso XIX"]}}
 {"norma":"SC/leis-complementares/2011/lc-550-2011-id17741","altera":{"SC/leis-complementares/2007/lc-380-2007-id15849":["Art. 12"]}}
+{"norma":"SC/leis-complementares/2011/lc-551-2011-id17761","altera":{"SC/leis-complementares/2009/lc-459-2009-id16847":["Art. 1, Inciso IV"]}}
 {"norma":"SC/leis-complementares/2011/lc-554-2011-id17765","altera":{"SC/leis-complementares/2005/lc-317-2005-id15416":["Art. 60"]}}
 {"norma":"SC/leis-complementares/2011/lc-558-2011-id17804","altera":{"SC/leis-complementares/2004/lc-260-2004-id14545":["Art. 8, Inciso II"]}}
 {"norma":"SC/leis-complementares/2011/lc-559-2011-id17805","altera":{"SC/leis-complementares/2006/lc-318-2006-id15456":[]}}
@@ -4418,6 +4430,7 @@
 {"norma":"SC/leis-ordinarias/1960/lei-2611-1960-id3290","altera":{"SC/leis-ordinarias/1955/lei-1292-1955-id1536":[]}}
 {"norma":"SC/leis-ordinarias/1960/lei-2623-1960-id3302","altera":{"SC/leis-promulgadas/1954/leip-198-1954-id1487":["Art. 76"]}}
 {"norma":"SC/leis-ordinarias/1960/lei-2634-1960-id3314","revoga":{"SC/leis-ordinarias/1958/lei-1918-1958-id2336":[""]}}
+{"norma":"SC/leis-ordinarias/1960/lei-2651-1960-id3331","altera":{"SC/leis-ordinarias/1959/lei-2156-1959-id2674":["Art. 2"]}}
 {"norma":"SC/leis-ordinarias/1961/lei-2680-1961-id3430","altera":{"SC/leis-promulgadas/1954/leip-198-1954-id1487":["Art. 234"]}}
 {"norma":"SC/leis-ordinarias/1961/lei-2710-1961-id3473","altera":{"SC/leis-ordinarias/1960/lei-2436-1960-id3069":["Art. 34"]}}
 {"norma":"SC/leis-ordinarias/1961/lei-2754-1961-id3532","altera":{"SC/leis-ordinarias/1952/lei-663-1952-id717":["Art. 33"]}}
@@ -4858,6 +4871,7 @@
 {"norma":"SC/leis-ordinarias/1990/lei-7897-1990-id9155","altera":{"SC/leis-ordinarias/1989/lei-7866-1989-id9124":["Art. 1"]}}
 {"norma":"SC/leis-ordinarias/1990/lei-7907-1990-id9168","altera":{"SC/leis-ordinarias/1989/lei-7884-1989-id9142":["Art. 3"]}}
 {"norma":"SC/leis-ordinarias/1990/lei-7923-1990-id9184","altera":{"SC/leis-ordinarias/1966/lei-3938-1966-id5049":[]}}
+{"norma":"SC/leis-ordinarias/1990/lei-7924-1990-id9185","altera":{"SC/leis-ordinarias/1989/lei-7547-1989-id8804":["Art. 20","Art. 27, Inciso IX","Anexo Único"]}}
 {"norma":"SC/leis-ordinarias/1990/lei-7925-1990-id9186","altera":{"SC/leis-ordinarias/1989/lei-7584-1989-id8841":["Art. 3"]}}
 {"norma":"SC/leis-ordinarias/1990/lei-7972-1990-id9342","altera":{"SC/leis-ordinarias/1989/lei-7756-1989-id9013":["Art. 1"]}}
 {"norma":"SC/leis-ordinarias/1990/lei-7975-1990-id9238","revoga":{"SC/leis-ordinarias/1988/lei-7526-1988-id8782":[""]}}
@@ -5608,6 +5622,7 @@
 {"norma":"SC/leis-ordinarias/2011/lei-15453-2011-id17529","altera":{"SC/leis-ordinarias/2009/lei-15031-2009-id17033":["Anexo Único"]}}
 {"norma":"SC/leis-ordinarias/2011/lei-15455-2011-id22094","altera":{"SC/leis-ordinarias/2006/lei-13707-2006-id15457":["Art. 1"]}}
 {"norma":"SC/leis-ordinarias/2011/lei-15458-2011-id17534","altera":{"SC/leis-ordinarias/2007/lei-14031-2007-id15885":["Anexo Único"],"SC/leis-ordinarias/2009/lei-14739-2009-id16687":[]}}
+{"norma":"SC/leis-ordinarias/2011/lei-15462-2011-id17539","altera":{"SC/leis-ordinarias/1981/lei-5867-1981-id21251":["Art. 3"]}}
 {"norma":"SC/leis-ordinarias/2011/lei-15463-2011-id17540","altera":{"SC/leis-ordinarias/1998/lei-10739-1998-id12272":[]}}
 {"norma":"SC/leis-ordinarias/2011/lei-15471-2011-id17550","altera":{"SC/leis-ordinarias/2002/lei-12413-2002-id14051":[]}}
 {"norma":"SC/leis-ordinarias/2011/lei-15476-2011-id17555","altera":{"SC/leis-ordinarias/2010/lei-15382-2010-id17448":["Art. 6"]}}
@@ -5889,6 +5904,7 @@
 {"norma":"SC/leis-ordinarias/2017/lei-17172-2017-id19772","altera":{"SC/leis-ordinarias/2005/lei-13334-2005-id15035":["Art. 8"]}}
 {"norma":"SC/leis-ordinarias/2017/lei-17175-2017-id19776","altera":{"SC/leis-ordinarias/2017/lei-17065-2017-id19650":["Art. 1"]}}
 {"norma":"SC/leis-ordinarias/2017/lei-17180-2017-id19781","altera":{"SC/leis-promulgadas/2015/leip-16720-2015-id19251":["Anexo I"]}}
+{"norma":"SC/leis-ordinarias/2017/lei-17185-2017-id19789","altera":{"SC/leis-ordinarias/2016/lei-16940-2016-id19503":["Art. 28, Inciso X"]}}
 {"norma":"SC/leis-ordinarias/2017/lei-17201-2017-id19809","revoga":{"SC/leis-ordinarias/1948/lei-147-1948-id160":[""],"SC/leis-ordinarias/1948/lei-171-1948-id184":[""],"SC/leis-ordinarias/1948/lei-172-1948-id185":[""],"SC/leis-ordinarias/1949/lei-330-1949-id352":[""],"SC/leis-ordinarias/1949/lei-341-1949-id363":[""],"SC/leis-ordinarias/1949/lei-354-1949-id377":[""],"SC/leis-ordinarias/1951/lei-504-1951-id538":[""],"SC/leis-ordinarias/1951/lei-511-1951-id545":[""],"SC/leis-ordinarias/1951/lei-611-1951-id656":[""],"SC/leis-ordinarias/1951/lei-646-1951-id694":[""],"SC/leis-ordinarias/1952/lei-715-1952-id790":[""],"SC/leis-ordinarias/1953/lei-826-1953-id926":[""],"SC/leis-ordinarias/1953/lei-988-1953-id1137":[""],"SC/leis-promulgadas/1954/leip-182-1954-id1382":[""],"SC/leis-ordinarias/1954/lei-1193-1954-id1400":[""],"SC/leis-ordinarias/1954/lei-1200-1954-id1409":[""],"SC/leis-ordinarias/1954/lei-1236-1954-id1445":[""],"SC/leis-ordinarias/1955/lei-1286-1955-id1527":[""],"SC/leis-ordinarias/1955/lei-1370-1955-id1639":[""],"SC/leis-ordinarias/1955/lei-1381-1955-id1650":[""],"SC/leis-ordinarias/1955/lei-1385-1955-id1654":[""],"SC/leis-ordinarias/1955/lei-1406-1955-id1674":[""],"SC/leis-ordinarias/1955/lei-1407-1955-id1675":[""],"SC/leis-ordinarias/1956/lei-1479-1956-id1762":[""],"SC/leis-ordinarias/1956/lei-1524-1956-id1814":[""],"SC/leis-ordinarias/1956/lei-1525-1956-id1815":[""],"SC/leis-ordinarias/1956/lei-1541-1956-id1838":[""],"SC/leis-ordinarias/1956/lei-1546-1956-id1845":[""],"SC/leis-ordinarias/1956/lei-1600-1956-id1916":[""],"SC/leis-ordinarias/1956/lei-1608-1956-id1929":[""],"SC/leis-ordinarias/1957/lei-1647-1957-id1970":[""],"SC/leis-ordinarias/1957/lei-1696-1957-id2038":[""],"SC/leis-ordinarias/1958/lei-1843-1958-id2230":[""],"SC/leis-ordinarias/1958/lei-1853-1958-id2243":[""],"SC/leis-ordinarias/1958/lei-1863-1958-id2259":[""],"SC/leis-ordinarias/1958/lei-1883-1958-id2286":[""],"SC/leis-ordinarias/1959/lei-1963-1959-id2395":[""],"SC/leis-ordinarias/1959/lei-1984-1959-id2415":[""],"SC/leis-ordinarias/1959/lei-2002-1959-id2439":[""],"SC/leis-ordinarias/1959/lei-2046-1959-id2512":[""],"SC/leis-ordinarias/1959/lei-2050-1959-id2520":[""],"SC/leis-ordinarias/1959/lei-2056-1959-id2532":[""],"SC/leis-ordinarias/1959/lei-2138-1959-id2641":[""],"SC/leis-ordinarias/1959/lei-2139-1959-id2642":[""],"SC/leis-promulgadas/1959/leip-451-1959-id2609":[""],"SC/leis-promulgadas/1959/leip-452-1959-id2610":[""],"SC/leis-ordinarias/1959/lei-2192-1959-id2720":[""],"SC/leis-promulgadas/1960/leip-530-1960-id2857":[""],"SC/leis-promulgadas/1960/leip-543-1960-id2891":[""],"SC/leis-ordinarias/1960/lei-2311-1960-id2909":[""],"SC/leis-ordinarias/1960/lei-2382-1960-id2999":[""],"SC/leis-ordinarias/1960/lei-2384-1960-id3001":[""],"SC/leis-ordinarias/1960/lei-2411-1960-id3030":[""],"SC/leis-promulgadas/1960/leip-574-1960-id3032":[""],"SC/leis-ordinarias/1960/lei-2439-1960-id3074":[""],"SC/leis-ordinarias/1960/lei-2519-1960-id3161":[""],"SC/leis-ordinarias/1960/lei-2524-1960-id3166":[""],"SC/leis-ordinarias/1960/lei-2540-1960-id3189":[""],"SC/leis-ordinarias/1960/lei-2541-1960-id3190":[""],"SC/leis-promulgadas/1960/leip-606-1960-id3207":[""],"SC/leis-promulgadas/1960/leip-613-1960-id3225":[""],"SC/leis-promulgadas/1960/leip-619-1960-id3231":[""],"SC/leis-promulgadas/1960/leip-626-1960-id3237":[""],"SC/leis-ordinarias/1960/lei-2575-1960-id3252":[""],"SC/leis-ordinarias/1960/lei-2588-1960-id3265":[""],"SC/leis-ordinarias/1960/lei-2589-1960-id3266":[""],"SC/leis-ordinarias/1960/lei-2591-1960-id3268":[""],"SC/leis-ordinarias/1960/lei-2595-1960-id3274":[""],"SC/leis-ordinarias/1960/lei-2629-1960-id3308":[""],"SC/leis-promulgadas/1961/leip-642-1961-id3356":[""],"SC/leis-promulgadas/1961/leip-654-1961-id3368":[""],"SC/leis-promulgadas/1961/leip-659-1961-id3373":[""],"SC/leis-promulgadas/1961/leip-660-1961-id3374":[""],"SC/leis-promulgadas/1961/leip-708-1961-id3450":[""],"SC/leis-promulgadas/1961/leip-709-1961-id3451":[""],"SC/leis-promulgadas/1961/leip-710-1961-id3452":[""],"SC/leis-promulgadas/1961/leip-711-1961-id3453":[""],"SC/leis-promulgadas/1961/leip-714-1961-id3483":[""],"SC/leis-promulgadas/1961/leip-715-1961-id3484":[""],"SC/leis-promulgadas/1961/leip-723-1961-id3496":[""],"SC/leis-promulgadas/1961/leip-739-1961-id3563":[""],"SC/leis-ordinarias/1961/lei-2808-1961-id3606":[""],"SC/leis-promulgadas/1961/leip-745-1961-id3613":[""],"SC/leis-ordinarias/1961/lei-2820-1961-id3621":[""],"SC/leis-ordinarias/1961/lei-2828-1961-id3631":[""],"SC/leis-ordinarias/1961/lei-2833-1961-id3632":[""],"SC/leis-ordinarias/1961/lei-2836-1961-id3634":[""]}}
 {"norma":"SC/leis-ordinarias/2017/lei-17203-2017-id19816","revoga":{"SC/leis-ordinarias/2013/lei-16066-2013-id18243":[""]}}
 {"norma":"SC/leis-ordinarias/2017/lei-17215-2017-id19830","altera":{"SC/leis-complementares/2004/lc-260-2004-id14545":["Art. 8","Art. 4"],"SC/leis-complementares/2006/lc-323-2006-id15472":["Art. 19"]},"revoga":{"SC/leis-complementares/2004/lc-260-2004-id14545":["Art. 8, Inciso II"]}}

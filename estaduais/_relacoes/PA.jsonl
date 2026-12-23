@@ -78,6 +78,7 @@
 {"norma":"PA/decretos/1999/dec-3312-1999-lei3312_1999_46138","altera":{"PA/decretos/1992/dec-709-1992-lei709_1992_77824":["Art. 3"]},"revoga":{"PA/decretos/1996/dec-976-1996-lei976_1996_13117":[""],"PA/decretos/1996/dec-977-1996-lei977_1996_69518":[""],"PA/decretos/1996/dec-978-1996-lei978_1996_44567":[""],"PA/decretos/1996/dec-1690-1996-lei1690_1996_47198":[""]}}
 {"norma":"PA/decretos/1999/dec-3330-1999-lei3330_1999_18422","altera":{"PA/decretos/1997/dec-2070-1997-lei2070_1997_72899":[]}}
 {"norma":"PA/decretos/1999/dec-3331-1999-lei3331_1999_58782","altera":{"PA/decretos/1995/dec-264-1995-lei264_1995_62573":["Anexo I"]},"acrescenta":{"PA/decretos/1995/dec-264-1995-lei264_1995_62573":["Art. 1, § 3"]}}
+{"norma":"PA/decretos/1999/dec-3349-1999-lei3349_1999_92672","altera":{"PA/decretos/1999/dec-3312-1999-lei3312_1999_16783":["Art. 2","Art. 4","Art. 5","Art. 11"],"PA/decretos/1999/dec-3312-1999-lei3312_1999_46138":["Art. 2","Art. 4","Art. 5","Art. 11"]}}
 {"norma":"PA/decretos/1999/dec-3356b-1999-lei3356b_1999_56834","altera":{"PA/decretos/1996/dec-1637-1996-lei1637_1996_72522":["Art. 5"]}}
 {"norma":"PA/decretos/1999/dec-3357-1999-lei3357_1999_28494","altera":{"PA/decretos/1995/dec-252-1995-lei252_1995_73415":["Art. 2"]}}
 {"norma":"PA/decretos/1999/dec-3417-1999-lei3417_1999_18234","altera":{"PA/decretos/1996/dec-1819-1996-lei1819_1996_85778":["Art. 6, § 1"]}}
@@ -86,6 +87,7 @@
 {"norma":"PA/decretos/2000/dec-3913-2000-lei3913_2000_61468","altera":{"PA/decretos/1996/dec-1638-1996-lei1638_1996_76589":[]},"acrescenta":{"PA/decretos/1996/dec-1638-1996-lei1638_1996_76589":["Art. 4","Art. 5","Art. 6","Art. 7","Art. 8","Art. 9"]},"revoga":{"PA/decretos/1996/dec-1638-1996-lei1638_1996_76589":["Art. 2"]}}
 {"norma":"PA/decretos/2000/dec-3918-2000-lei3918_2000_46966","altera":{"PA/decretos/1994/dec-2711-1994-lei2711_1994_39545":["Art. 28"]}}
 {"norma":"PA/decretos/2000/dec-3942-2000-lei3942_2000_58748","revoga":{"PA/decretos/1997/dec-2054-1997-lei2054_1997_65887":[""]}}
+{"norma":"PA/decretos/2000/dec-4082-2000-lei4082_2000_36853","revoga":{"PA/decretos/1999/dec-3432-1999-lei3432_1999_22857":[""],"PA/decretos/1999/dec-3432-1999-lei3432_1999_37534":[""]}}
 {"norma":"PA/decretos/2000/dec-4204-2000-lei4204_2000_24914","revoga":{"PA/decretos/1995/dec-264-1995-lei264_1995_62573":["Art. 145"]}}
 {"norma":"PA/decretos/2000/dec-4313-2000-lei4313_2000_64514","altera":{"PA/decretos/2000/dec-3940-2000-lei3940_2000_16562":["Art. 6"]}}
 {"norma":"PA/decretos/2000/dec-4370-2000-lei4370_2000_15182","revoga":{"PA/decretos/1993/dec-1457-1993-lei1457_1993_48345":[""]}}
@@ -228,6 +230,7 @@
 {"norma":"PA/decretos/2006/dec-2461-2006-lei2461_2006_94439","altera":{"PA/decretos/2001/dec-5086-2001-lei5086_2001_35968":["Art. 2","Anexo"]}}
 {"norma":"PA/decretos/2006/dec-2489-2006-lei2489_2006_65528","revoga":{"PA/decretos/2006/dec-2331-2006-lei2331_2006_33536":[""]}}
 {"norma":"PA/decretos/2006/dec-2490-2006-lei2490_2006_53513","revoga":{"PA/decretos/2006/dec-2333-2006-lei2333_2006_69541":[""]}}
+{"norma":"PA/decretos/2006/dec-2491-2006-lei2491_2006_75317","revoga":{"PA/decretos/2006/dec-2330-2006-lei2330_2006_51449":[""],"PA/decretos/2006/dec-2330-2006-lei2330_2006_94431":[""]}}
 {"norma":"PA/decretos/2006/dec-2492-2006-lei2492_2006_95194","revoga":{"PA/decretos/2006/dec-2332-2006-lei2332_2006_89519":[""]}}
 {"norma":"PA/decretos/2006/dec-2532-2006-lei2532_2006_53863","revoga":{"PA/decretos/2006/dec-2046-2006-lei2046_2006_82767":[""]}}
 {"norma":"PA/decretos/2006/dec-2535-2006-lei2535_2006_88515","altera":{"PA/decretos/2006/dec-2071-2006-lei2071_2006_59455":["Art. 12, § 1"]}}
@@ -562,16 +565,19 @@
 {"norma":"PA/decretos/2018/dec-2312-2018-lei2312_2018_25284","revoga":{"PA/decretos/2001/dec-4827-2001-lei4827_2001_49439":[""]}}
 {"norma":"PA/decretos/2018/dec-2314-2018-lei2314_2018_95867","altera":{"PA/decretos/2010/dec-2168-2010-lei2168_2010_82327":["Art. 2"]}}
 {"norma":"PA/decretos/2018/dec-2316-2018-lei2316_2018_92256","altera":{"PA/decretos/1997/dec-2410-1997-lei2410_1997_34899":["Art. 1"]}}
-{"norma":"PA/decretos/2019/dec-01-2019-lei01_2019_37471","revoga":{"PA/decretos/2015/dec-1347-2015-lei1347_2015_33894":[""]}}
+{"norma":"PA/decretos/2019/dec-01-2019-lei01_2019_37471","revoga":{"PA/decretos/2015/dec-1347-2015-lei1347_2015_33894":[""],"PA/decretos/2017/dec-1739-2017-lei1739_2017_45452":[""],"PA/decretos/2017/dec-1739-2017-lei1739_2017_74944":[""]}}
 {"norma":"PA/decretos/2019/dec-03-2019-lei03_2019_83513","altera":{"PA/decretos/2015/dec-1230-2015-lei1230_2015_22256":["Art. 8"]}}
+{"norma":"PA/decretos/2019/dec-04-2019-lei04_2019_96616","revoga":{"PA/decretos/2019/dec-03-2019-lei03_2019_83513":[""],"PA/decretos/2019/dec-3-2019-lei3_2019_69815":[""]}}
 {"norma":"PA/decretos/2019/dec-21-2019-lei21_2019_39475","regulamenta":{"PA/leis-ordinarias/1996/lei-5980-1996-lei5980_1996_36692":[]}}
 {"norma":"PA/decretos/2019/dec-3-2019-lei3_2019_69815","altera":{"PA/decretos/2015/dec-1230-2015-lei1230_2015_22256":["Art. 8"]}}
 {"norma":"PA/decretos/2019/dec-310-2019-lei310_2019_71191","revoga":{"PA/decretos/2014/dec-1095-2014-lei1095_2014_31149":[""]}}
 {"norma":"PA/decretos/2019/dec-315-2019-lei315_2019_78567","revoga":{"PA/decretos/1996/dec-1555-1996-lei1555_1996_88282":[""]}}
+{"norma":"PA/decretos/2019/dec-4-2019-lei4_2019_21932","revoga":{"PA/decretos/2019/dec-03-2019-lei03_2019_83513":[""],"PA/decretos/2019/dec-3-2019-lei3_2019_69815":[""]}}
 {"norma":"PA/decretos/2020/dec-501-2020-lei501_2020_67456","altera":{"PA/decretos/2010/dec-2576-2010-lei2576_2010_53929":["Art. 72"]}}
 {"norma":"PA/decretos/2020/dec-504-2020-lei504_2020_84555","revoga":{"PA/decretos/2006/dec-2704-2006-lei2704_2006_96442":[""]}}
 {"norma":"PA/decretos/2020/dec-528-2020-lei528_2020_92223","revoga":{"PA/decretos/2013/dec-693-2013-lei693_2013_77221":[""]}}
 {"norma":"PA/decretos/2020/dec-534-2020-lei534_2020_46122","altera":{"PA/decretos/2010/dec-2168-2010-lei2168_2010_82327":["Art. 2"]},"revoga":{"PA/decretos/2003/dec-199-2003-lei199_2003_75478":[""],"PA/decretos/2006/dec-2069-2006-lei2069_2006_95593":[""],"PA/decretos/2008/dec-967-2008-lei967_2008_92148":[""]}}
+{"norma":"PA/decretos/2020/dec-552-2020-lei552_2020_86637","revoga":{"PA/decretos/2010/dec-2435-2010-lei2435_2010_57554":[""],"PA/decretos/2010/dec-2435-2010-lei2435_2010_85961":[""]}}
 {"norma":"PA/decretos/2020/dec-554-2020-lei554_2020_13276","revoga":{"PA/decretos/2011/dec-150-2011-lei150_2011_48823":[""]}}
 {"norma":"PA/decretos/2020/dec-562-2020-lei562_2020_34156","altera":{"PA/decretos/2017/dec-1887-2017-lei1887_2017_11881":[]}}
 {"norma":"PA/decretos/2020/dec-578-2020-lei578_2020_14387","altera":{"PA/decretos/2016/dec-1522-2016-lei1522_2016_75618":[]}}
@@ -615,6 +621,7 @@
 {"norma":"PA/decretos/2021/dec-1647-2021-lei1647_2021_92279","altera":{"PA/decretos/2021/dec-1392-2021-lei1392_2021_73616":[]}}
 {"norma":"PA/decretos/2021/dec-1795-2021-lei1795_2021_89457","regulamenta":{"PA/leis-ordinarias/2021/lei-9260-2021-lei9260_2021_44137":[]}}
 {"norma":"PA/decretos/2021/dec-1942-2021-lei1942_2021_65864","regulamenta":{"PA/leis-ordinarias/2020/lei-9048-2020-lei9048_2020_93797":["Art. 9, § 5"]}}
+{"norma":"PA/decretos/2021/dec-2044-2021-lei2044_2021_38471","revoga":{"PA/decretos/2020/dec-800-202-lei800_202_24516":[""],"PA/decretos/2020/dec-800-202-lei800_202_57865":[""],"PA/decretos/2020/dec-800-2020-lei800_2020_78275":[""]}}
 {"norma":"PA/decretos/2022/dec-2123-2022-lei2123_2022_14876","altera":{"PA/decretos/2022/dec-2117-2022-lei2117_2022_49111":[]},"revoga":{"PA/decretos/2022/dec-2117-2022-lei2117_2022_49111":["Art. 4, § 1"]}}
 {"norma":"PA/decretos/2022/dec-2129-2022-lei2129_2022_12718","altera":{"PA/decretos/2008/dec-1066-2008-lei1066_2008_23594":["Anexo Único"]}}
 {"norma":"PA/decretos/2022/dec-2146-2022-lei2146_2022_52341","altera":{"PA/decretos/2008/dec-1066-2008-lei1066_2008_23594":["Anexo Único"]}}
@@ -647,11 +654,12 @@
 {"norma":"PA/decretos/2022/dec-2624-2022-lei2624_2022_39384","altera":{"PA/decretos/2010/dec-2211-2010-lei2211_2010_18447":[]}}
 {"norma":"PA/decretos/2022/dec-2702-2022-lei2702_2022_86855","revoga":{"PA/decretos/2022/dec-2136-2022-lei2136_2022_91632":["Art. 1, Inciso XIII"]}}
 {"norma":"PA/decretos/2022/dec-2706-2022-lei2706_2022_33522","regulamenta":{"PA/leis-ordinarias/2021/lei-9319-2021-lei9319_2021_69785":[]}}
+{"norma":"PA/decretos/2022/dec-2710-2022-lei2710_2022_83528","altera":{"PA/decretos/2022/dec-2695-2022-lei2695_2022_26395":[],"PA/decretos/2022/dec-2695-2022-lei2695_2022_38699":[]}}
 {"norma":"PA/decretos/2022/dec-2711-2022-lei2711_2022_15277","altera":{"PA/decretos/2022/dec-2557-2022-lei2557_2022_15882":[]}}
 {"norma":"PA/decretos/2022/dec-2722-2022-lei2722_2022_14451","altera":{"PA/decretos/2022/dec-2557-2022-lei2557_2022_15882":[]}}
 {"norma":"PA/decretos/2022/dec-2724-2022-lei2724_2022_86355","altera":{"PA/decretos/2013/dec-870-2013-lei870_2013_85847":[]}}
 {"norma":"PA/decretos/2022/dec-2747-2022-lei2747_2022_13555","altera":{"PA/decretos/2018/dec-1954-2018-lei1954_2018_46298":[]},"revoga":{"PA/decretos/2018/dec-1954-2018-lei1954_2018_46298":["Art. 2, Inciso II"]}}
-{"norma":"PA/decretos/2022/dec-2766-2022-lei2766_2022_31911","altera":{"PA/decretos/2015/dec-1230-2015-lei1230_2015_22256":[]},"revoga":{"PA/decretos/1997/dec-2376-1997-lei2376_1997_89247":[""],"PA/decretos/2003/dec-389-2003-lei389_2003_86637":[""],"PA/decretos/2011/dec-200-2011-lei200_2011_79657":[""]}}
+{"norma":"PA/decretos/2022/dec-2766-2022-lei2766_2022_31911","altera":{"PA/decretos/2015/dec-1230-2015-lei1230_2015_22256":[]},"revoga":{"PA/decretos/1997/dec-2376-1997-lei2376_1997_89247":[""],"PA/decretos/2003/dec-389-2003-lei389_2003_86637":[""],"PA/decretos/2011/dec-200-2011-lei200_2011_79657":[""],"PA/decretos/2012/dec-327-2012-lei327_2012_17378":[""],"PA/decretos/2012/dec-327-2012-lei327_2012_34864":[""]}}
 {"norma":"PA/decretos/2022/dec-2779-2022-lei2779_2022_22144","altera":{"PA/decretos/2014/dec-1017-2014-lei1017_2014_16437":[]}}
 {"norma":"PA/decretos/2022/dec-2787-2022-lei2787_2022_17695","revoga":{"PA/decretos/2010/dec-2168-2010-lei2168_2010_82327":[""]}}
 {"norma":"PA/decretos/2022/dec-2791-2022-lei2791_2022_62882","altera":{"PA/decretos/2008/dec-1238-2008-lei1238_2008_62582":[]}}
@@ -701,7 +709,7 @@
 {"norma":"PA/decretos/2023/dec-3290-2023-lei3290_2023_18825","altera":{"PA/decretos/2001/dec-4676-2001-lei4676_2001_68386":[]}}
 {"norma":"PA/decretos/2023/dec-3291-2023-lei3291_2023_58127","altera":{"PA/decretos/2001/dec-4676-2001-lei4676_2001_68386":[]}}
 {"norma":"PA/decretos/2023/dec-3301-2023-lei3301_2023_95329","altera":{"PA/decretos/2023/dec-3226-2023-lei3226_2023_44877":[]}}
-{"norma":"PA/decretos/2023/dec-3302-2023-_DECRETO_N_3-302_DE_29_DE_AGOSTO_DE_2023","revoga":{"PA/decretos/2013/dec-733-2013-lei733_2013_62211":[""],"PA/decretos/2013/dec-768-2013-lei768_2013_86416":[""]}}
+{"norma":"PA/decretos/2023/dec-3302-2023-_DECRETO_N_3-302_DE_29_DE_AGOSTO_DE_2023","altera":{"PA/decretos/2017/dec-1835-2017-lei1835_2017_63796":[],"PA/decretos/2017/dec-1835-2017-lei1835_2017_72929":[]},"revoga":{"PA/decretos/2013/dec-733-2013-lei733_2013_62211":[""],"PA/decretos/2013/dec-768-2013-lei768_2013_86416":[""]}}
 {"norma":"PA/decretos/2023/dec-3328-2023-lei3328_2023_84543","altera":{"PA/decretos/2014/dec-1017-2014-lei1017_2014_16437":["Art. 5"]}}
 {"norma":"PA/decretos/2023/dec-3329-2023-lei3329_2023_42599","altera":{"PA/decretos/2008/dec-1178-2008-lei1178_2008_96679":[]}}
 {"norma":"PA/decretos/2023/dec-3333-2023-lei3333_2023_25959","revoga":{"PA/decretos/2021/dec-2003-2021-lei2003_2021_68271":[""]}}
@@ -756,6 +764,7 @@
 {"norma":"PA/decretos/2024/dec-4028-2024-lei4028_2024_33793","revoga":{"PA/decretos/2020/dec-891-2020-lei891_2020_91981":[""]}}
 {"norma":"PA/decretos/2024/dec-4035-2024-lei4035_2024_36965","altera":{"PA/decretos/2024/dec-4025-2024-lei4025_2024_91138":[]}}
 {"norma":"PA/decretos/2024/dec-4036-2024-lei4036_2024_75188","altera":{"PA/decretos/2023/dec-2939-2023-lei2939_2023_56454":["Art. 2"]},"revoga":{"PA/decretos/2023/dec-2939-2023-lei2939_2023_56454":["Art. 2, Parágrafo Único"]}}
+{"norma":"PA/decretos/2024/dec-4040-2024-lei_20260522120132_0a8dc19e","revoga":{"PA/decretos/2017/dec-1835-2017-lei1835_2017_63796":[""],"PA/decretos/2017/dec-1835-2017-lei1835_2017_72929":[""]}}
 {"norma":"PA/decretos/2024/dec-4057-2024-lei4057_2024_44628","altera":{"PA/decretos/2023/dec-3119-2023-lei3119_2023_37927":[]},"revoga":{"PA/decretos/2023/dec-3119-2023-lei3119_2023_37927":["Art. 4, Parágrafo Único","Art. 15, Parágrafo Único"]}}
 {"norma":"PA/decretos/2024/dec-4059-2024-lei4059_2024_81595","revoga":{"PA/decretos/2018/dec-2181-2018-lei2181_2018_63528":[""]}}
 {"norma":"PA/decretos/2024/dec-4073-2024-lei4073_2024_86861","altera":{"PA/decretos/2001/dec-4676-2001-lei4676_2001_68386":[]}}
@@ -968,6 +977,7 @@
 {"norma":"PA/emendas-constitucionais/2010/ec-47-2010-lei47_2010_82712","altera":{"PA/constituicao/1989/constituicao-pa":["Art. 99, § 9"]}}
 {"norma":"PA/emendas-constitucionais/2011/ec-48-2011-lei48_2011_93238","altera":{"PA/constituicao/1989/constituicao-pa":["Art. 241"]}}
 {"norma":"PA/emendas-constitucionais/2011/ec-49-2011-lei49_2011_17215","acrescenta":{"PA/constituicao/1989/constituicao-pa":["Art. 230, Inciso VIII"]}}
+{"norma":"PA/emendas-constitucionais/2011/ec-50-2011-lei50_2011_95467","altera":{"PA/constituicao/1989/constituicao-pa":["Art. 161, Inciso I"]}}
 {"norma":"PA/emendas-constitucionais/2011/ec-51-2011-lei51_2011_62487","altera":{"PA/constituicao/1989/constituicao-pa":["Art. 119, § 3","Art. 120"]}}
 {"norma":"PA/emendas-constitucionais/2012/ec-52-2012-lei52_2012_28575","altera":{"PA/constituicao/1989/constituicao-pa":["Art. 90"]}}
 {"norma":"PA/emendas-constitucionais/2012/ec-53-2012-lei53_2012_94376","altera":{"PA/constituicao/1989/constituicao-pa":["Art. 120"]}}
@@ -980,6 +990,7 @@
 {"norma":"PA/emendas-constitucionais/2014/ec-60-2014-lei60_2014_24199","altera":{"PA/constituicao/1989/constituicao-pa":["Art. 162"]}}
 {"norma":"PA/emendas-constitucionais/2014/ec-61-2014-lei61_2014_33696","acrescenta":{"PA/constituicao/1989/constituicao-pa":["Art. 204-A"]}}
 {"norma":"PA/emendas-constitucionais/2014/ec-62-2014-lei62_2014_39442","altera":{"PA/constituicao/1989/constituicao-pa":["Art. 310","Art. 338"]},"acrescenta":{"PA/constituicao/1989/constituicao-pa":["Art. 204-A"]}}
+{"norma":"PA/emendas-constitucionais/2015/ec-63-2015-lei63_2015_57631","altera":{"PA/constituicao/1989/constituicao-pa":["Art. 161, Inciso I"]}}
 {"norma":"PA/emendas-constitucionais/2015/ec-64-2015-lei64_2015_64873","acrescenta":{"PA/constituicao/1989/constituicao-pa":["Art. 120, Parágrafo Único"]}}
 {"norma":"PA/emendas-constitucionais/2015/ec-65-2015-lei65_2015_67639","altera":{"PA/constituicao/1989/constituicao-pa":["Art. 285, Caput","Art. 285"]},"acrescenta":{"PA/constituicao/1989/constituicao-pa":["Art. 285, § 5"]}}
 {"norma":"PA/emendas-constitucionais/2015/ec-66-2015-lei66_2015_65391","altera":{"PA/constituicao/1989/constituicao-pa":["Art. 255"]},"acrescenta":{"PA/constituicao/1989/constituicao-pa":["Art. 255, Inciso IX"]}}
@@ -1005,9 +1016,9 @@
 {"norma":"PA/emendas-constitucionais/2023/ec-86-2023-lei86_2023_36586","altera":{"PA/constituicao/1989/constituicao-pa":["Art. 119, Inciso I"]}}
 {"norma":"PA/emendas-constitucionais/2023/ec-87-2023-lei87_2023_47295","altera":{"PA/constituicao/1989/constituicao-pa":["Art. 132"]}}
 {"norma":"PA/emendas-constitucionais/2023/ec-88-2023-lei88_2023_44445","altera":{"PA/constituicao/1989/constituicao-pa":["Art. 186"]}}
-{"norma":"PA/emendas-constitucionais/2023/ec-89-2023-lei89_2023_71692","altera":{"PA/constituicao/1989/constituicao-pa":[]}}
+{"norma":"PA/emendas-constitucionais/2023/ec-89-2023-lei89_2023_71692","altera":{"PA/constituicao/1989/constituicao-pa":["Art. 278"]}}
 {"norma":"PA/emendas-constitucionais/2024/ec-90-2024-lei90_2024_62322","altera":{"PA/constituicao/1989/constituicao-pa":["Art. 128, Caput"]}}
-{"norma":"PA/emendas-constitucionais/2024/ec-91-2024-lei91_2024_31685","altera":{"PA/constituicao/1989/constituicao-pa":[]}}
+{"norma":"PA/emendas-constitucionais/2024/ec-91-2024-lei91_2024_31685","altera":{"PA/constituicao/1989/constituicao-pa":["Art. 249, Inciso VI"]}}
 {"norma":"PA/emendas-constitucionais/2024/ec-92-2024-lei92_2024_31972","altera":{"PA/constituicao/1989/constituicao-pa":["Art. 155"]}}
 {"norma":"PA/emendas-constitucionais/2024/ec-93-2024-lei93_2024_89757","revoga":{"PA/constituicao/1989/constituicao-pa":["Art. 31, Inciso XIX"]}}
 {"norma":"PA/emendas-constitucionais/2025/ec-94-2025-lei94_2025_65558","altera":{"PA/constituicao/1989/constituicao-pa":["Art. 312"]}}
@@ -1015,7 +1026,7 @@
 {"norma":"PA/emendas-constitucionais/2025/ec-97-2025-lei97_2025_39498","altera":{"PA/constituicao/1989/constituicao-pa":[]}}
 {"norma":"PA/emendas-constitucionais/2025/ec-98-2025-lei98_2025_21393","altera":{"PA/constituicao/1989/constituicao-pa":["Art. 151"]}}
 {"norma":"PA/emendas-constitucionais/2025/ec-99-2025-lei99_2025_31182","altera":{"PA/constituicao/1989/constituicao-pa":[]},"acrescenta":{"PA/constituicao/1989/constituicao-pa":["Art. 193, Inciso V"]}}
-{"norma":"PA/emendas-constitucionais/2026/ec-100-2026-lei100_2026_23574","altera":{"PA/constituicao/1989/constituicao-pa":[]}}
+{"norma":"PA/emendas-constitucionais/2026/ec-100-2026-lei100_2026_23574","altera":{"PA/constituicao/1989/constituicao-pa":["Art. 41"]}}
 {"norma":"PA/emendas-constitucionais/2026/ec-101-2026-lei_20260929094931_4bf75484","altera":{"PA/constituicao/1989/constituicao-pa":[]}}
 {"norma":"PA/leis-complementares/1990/lc-04-1990-lei04_1990_92636","regulamenta":{"PA/constituicao/1989/constituicao-pa":["Art. 323"]}}
 {"norma":"PA/leis-complementares/1991/lc-07-1991-_DE_25_DE_SETEMBRO_DE_1991_-_REPUBLICADA","revoga":{"PA/leis-ordinarias/1987/lei-5389-1987-lei5389_1987_57548":[""]}}
@@ -1110,7 +1121,7 @@
 {"norma":"PA/leis-complementares/2022/lc-146-2022-lei146_2022_82451","revoga":{"PA/leis-complementares/1993/lc-14-1993-lei14_1993_33692":["Art. 3, § 1"]}}
 {"norma":"PA/leis-complementares/2022/lc-147-2022-lei147_2022_83647","altera":{"PA/leis-complementares/2020/lc-131-2020-lei131_2020_95445":[]}}
 {"norma":"PA/leis-complementares/2022/lc-148-2022-lei148_2022_42396","altera":{"PA/leis-complementares/2002/lc-39-2002-lei39_2002_71515":[]}}
-{"norma":"PA/leis-complementares/2022/lc-149-2022-lei149_2022_34477","altera":{"PA/leis-complementares/2021/lc-142-2021-lei142_2021_53841":[]}}
+{"norma":"PA/leis-complementares/2022/lc-149-2022-lei149_2022_34477","altera":{"PA/leis-complementares/2021/lc-142-2021-lei142_2021_53841":[]},"revoga":{"PA/leis-ordinarias/1998/lei-6108-1998-lei6108_1998_65851":[""],"PA/leis-ordinarias/1998/lei-6108-1998-lei6108_1998_72431":[""]}}
 {"norma":"PA/leis-complementares/2022/lc-150-2022-lei150_2022_33615","altera":{"PA/leis-ordinarias/1994/lei-5856-1994-lei5856_1994_91563":["Anexo II"]},"revoga":{"PA/leis-complementares/2016/lc-108-2016-lei108_2016_36854":["Art. 2"],"PA/leis-ordinarias/2014/lei-8060-2014-lei8060_2014_29623":["Art. 4"],"PA/leis-ordinarias/2019/lei-8849-2019-lei8849_2019_89329":["Art. 3"]}}
 {"norma":"PA/leis-complementares/2022/lc-151-2022-lei151_2022_41771","altera":{"PA/leis-complementares/1992/lc-09-1992-lei09_1992_69811":["Art. 3-A","Art. 8","Art. 9","Art. 9-B","Art. 16"]}}
 {"norma":"PA/leis-complementares/2022/lc-152-2022-lei152_2022_85421","altera":{"PA/leis-complementares/2013/lc-86-2013-lei86_2013_72941":[]}}
@@ -1207,6 +1218,7 @@
 {"norma":"PA/leis-ordinarias/1966/lei-3726-1966-lei3726_1966_74714","altera":{"PA/leis-ordinarias/1965/lei-3300-1965-lei3300_1965_41496":["Art. 5"]}}
 {"norma":"PA/leis-ordinarias/1966/lei-3760-1966-lei3760_1966_77852","altera":{"PA/leis-ordinarias/1955/lei-1127-1955-lei1127_1955_28685":["Anexo II"]}}
 {"norma":"PA/leis-ordinarias/1966/lei-3781-1966-lei3781_1966_16787","altera":{"PA/leis-ordinarias/1949/lei-158-1949-lei158_1949_32521":["Art. 43","Art. 73"]}}
+{"norma":"PA/leis-ordinarias/1966/lei-3809-1966-lei3809_1966_31251","revoga":{"PA/leis-ordinarias/1966/lei-3708-1966-lei3708_1966_22387":["Art. 4, Parágrafo Único"],"PA/leis-ordinarias/1966/lei-3708-1966-lei3708_1966_61468":["Art. 4, Parágrafo Único"]}}
 {"norma":"PA/leis-ordinarias/1966/lei-3811-1966-lei3811_1966_31392","revoga":{"PA/leis-ordinarias/1947/lei-47-A-1947-lei47-A_1947_14296":[""]}}
 {"norma":"PA/leis-ordinarias/1967/lei-3813-1967-lei3813_1967_47333","altera":{"PA/leis-ordinarias/1965/lei-3267-1965-lei3267_1965_85359":["Art. 84"]}}
 {"norma":"PA/leis-ordinarias/1967/lei-3852-1967-lei3852_1967_75456","altera":{"PA/leis-ordinarias/1966/lei-3810-1966-lei3810_1966_51547":[]}}
@@ -1270,6 +1282,7 @@
 {"norma":"PA/leis-ordinarias/1983/lei-5080-1983-lei5080_1983_61562","altera":{"PA/leis-ordinarias/1978/lei-4797-1978-lei4797_1978_62445":[]}}
 {"norma":"PA/leis-ordinarias/1983/lei-5085-1983-lei5085_1983_82173","altera":{"PA/leis-ordinarias/1978/lei-4809-1978-lei4809_1978_41716":["Art. 4"]}}
 {"norma":"PA/leis-ordinarias/1983/lei-5088-1983-lei5088_1983_14333","altera":{"PA/leis-ordinarias/1972/lei-4453-1972-lei4453_1972_64174":[]}}
+{"norma":"PA/leis-ordinarias/1983/lei-5097A-1983-lei5097A_1983_85974","altera":{"PA/leis-ordinarias/1978/lei-4797-1978-lei4797_1978_62445":["Art. 3"]}}
 {"norma":"PA/leis-ordinarias/1983/lei-5098-1983-lei5098_1983_55644","altera":{"PA/leis-ordinarias/1978/lei-4797-1978-lei4797_1978_62445":["Art. 11","Art. 27"]}}
 {"norma":"PA/leis-ordinarias/1983/lei-5099-1983-lei5099_1983_63588","altera":{"PA/leis-ordinarias/1953/lei-749-1953-lei749_1953_42245":["Art. 116","Art. 117","Art. 119"]}}
 {"norma":"PA/leis-ordinarias/1984/lei-5114-1984-lei5114_1984_15444","altera":{"PA/leis-ordinarias/1981/lei-5005-1981-lei5005_1981_58449":["Art. 1"]}}
@@ -1300,6 +1313,7 @@
 {"norma":"PA/leis-ordinarias/1985/lei-5263-1985-lei5263_1985_78554","altera":{"PA/leis-ordinarias/1984/lei-5146-1984-lei5146_1984_63581":["Art. 27"]}}
 {"norma":"PA/leis-ordinarias/1985/lei-5264-1985-lei5264_1985_96843","altera":{"PA/leis-ordinarias/1979/lei-4827-1979-lei4827_1979_51779":["Art. 20"]}}
 {"norma":"PA/leis-ordinarias/1985/lei-5283-1985-lei5283_1985_38258","altera":{"PA/leis-ordinarias/1973/lei-4473-1973-lei4473_1973_46824":[]}}
+{"norma":"PA/leis-ordinarias/1985/lei-5285-1985-lei5285_1985_89497","altera":{"PA/leis-ordinarias/1981/lei-5008-1981-c1_LEI_N_5-008_DE_10_DE_DEZEMBRO_DE_1981":["Art. 200, Parágrafo Único","Art. 338, Parágrafo Único"]}}
 {"norma":"PA/leis-ordinarias/1985/lei-5292-1985-lei5292_1985_37961","altera":{"PA/leis-ordinarias/1982/lei-5033-1982-lei5033_1982_43464":["Art. 9, § 1","Art. 11","Art. 46"]}}
 {"norma":"PA/leis-ordinarias/1985/lei-5295-1985-lei5295_1985_86185","altera":{"PA/leis-ordinarias/1979/lei-4884-1979-lei4884_1979_54585":["Art. 1"]}}
 {"norma":"PA/leis-ordinarias/1985/lei-5296-1985-lei5296_1985_25579","altera":{"PA/leis-ordinarias/1984/lei-5146-1984-lei5146_1984_63581":[]}}
@@ -1342,6 +1356,7 @@
 {"norma":"PA/leis-ordinarias/1994/lei-5817-1994-lei5817_1994_14466","altera":{"PA/leis-ordinarias/1980/lei-4946-1980-lei4946_1980_33179":["Art. 3"]}}
 {"norma":"PA/leis-ordinarias/1994/lei-5821-1994-lei5821_1994_43622","altera":{"PA/leis-ordinarias/1973/lei-4461-1973-lei4461_1973_69753":["Art. 2"]}}
 {"norma":"PA/leis-ordinarias/1994/lei-5855-1994-lei5855_1994_54587","revoga":{"PA/leis-ordinarias/1992/lei-5721-1992-lei5721_1992_21858":[""]}}
+{"norma":"PA/leis-ordinarias/1994/lei-5863-1994-lei5863_1994_49617","altera":{"PA/leis-ordinarias/1985/lei-5249-1985-lei5249_1985_54923":["Art. 24"]}}
 {"norma":"PA/leis-ordinarias/1994/lei-5873-1994-lei5873_1994_54965","acrescenta":{"PA/leis-ordinarias/1989/lei-5530-1989-lei5530_1989_48941":["Art. 12, Inciso II"]}}
 {"norma":"PA/leis-ordinarias/1994/lei-5876-1994-lei5876_1994_11861","altera":{"PA/leis-ordinarias/1994/lei-5834-1994-lei5834_1994_44854":["Art. 3, Inciso VI"]}}
 {"norma":"PA/leis-ordinarias/1995/lei-5895-1995-lei5895_1995_63271","altera":{"PA/leis-ordinarias/1989/lei-5530-1989-lei5530_1989_48941":["Art. 12"]}}
@@ -1597,6 +1612,7 @@
 {"norma":"PA/leis-ordinarias/2013/lei-7697-2013-lei7697_2013_11956","altera":{"PA/leis-ordinarias/1981/lei-5008-1981-c1_LEI_N_5-008_DE_10_DE_DEZEMBRO_DE_1981":["Art. 212, Inciso II","Art. 212"]}}
 {"norma":"PA/leis-ordinarias/2013/lei-7698-2013-lei7698_2013_23474","altera":{"PA/leis-ordinarias/2007/lei-6969-2007-lei6969_2007_11561":["Art. 3"]}}
 {"norma":"PA/leis-ordinarias/2013/lei-7699-2013-lei7699_2013_49834","altera":{"PA/leis-ordinarias/1997/lei-6099-1997-lei6099_1997_22681":["Art. 1","Art. 19"]}}
+{"norma":"PA/leis-ordinarias/2013/lei-7728-2013-lei7728_2013_46578","altera":{"PA/leis-ordinarias/1998/lei-6108-1998-lei6108_1998_65851":["Art. 2","Art. 5"],"PA/leis-ordinarias/1998/lei-6108-1998-lei6108_1998_72431":["Art. 2","Art. 5"]}}
 {"norma":"PA/leis-ordinarias/2013/lei-7733-2013-lei7733_2013_26137","revoga":{"PA/leis-ordinarias/2002/lei-6459-2002-lei6459_2002_39727":["Art. 21"]}}
 {"norma":"PA/leis-ordinarias/2013/lei-7735-2013-lei7735_2013_56962","altera":{"PA/leis-ordinarias/2009/lei-7362-2009-lei7362_2009_32682":["Art. 3"]},"acrescenta":{"PA/leis-ordinarias/2009/lei-7362-2009-lei7362_2009_32682":["Art. 3, Parágrafo Único"]}}
 {"norma":"PA/leis-ordinarias/2013/lei-7736-2013-lei7736_2013_79446","revoga":{"PA/leis-ordinarias/2012/lei-7677-2012-lei7677_2012_83174":[""]}}
@@ -1754,6 +1770,7 @@
 {"norma":"PA/leis-ordinarias/2021/lei-9313-2021-lei9313_2021_55863","altera":{"PA/leis-ordinarias/1994/lei-5810-1994-88f_LEI_N_5-810_DE_24_DE_JANEIRO_DE_1994":[]}}
 {"norma":"PA/leis-ordinarias/2021/lei-9322-2021-lei9322_2021_52141","altera":{"PA/leis-ordinarias/2014/lei-8030-2014-lei8030_2014_79979":["Art. 5, § 3"],"PA/leis-ordinarias/2010/lei-7442-2010-lei7442_2010_69844":["Art. 11","Art. 31","Art. 32"]},"acrescenta":{"PA/leis-ordinarias/2010/lei-7442-2010-lei7442_2010_69844":["Art. 32-A"]}}
 {"norma":"PA/leis-ordinarias/2021/lei-9325-2021-lei9325_2021_31645","altera":{"PA/leis-ordinarias/2019/lei-8937-2019-lei8937_2019_55513":[]}}
+{"norma":"PA/leis-ordinarias/2021/lei-9331-2021-lei9331_2021_93211","altera":{"PA/leis-ordinarias/2021/lei-9237-2021-lei9237_2021_23663":[],"PA/leis-ordinarias/2021/lei-9237-2021-lei9237_2021_31938":[]}}
 {"norma":"PA/leis-ordinarias/2021/lei-9341-2021-lei9341_2021_29156","altera":{"PA/leis-ordinarias/2007/lei-6941-2007-lei6941_2007_59829":["Art. 1, Parágrafo Único"]}}
 {"norma":"PA/leis-ordinarias/2021/lei-9348-2021-lei9348_2021_42754","altera":{"PA/leis-ordinarias/1994/lei-5810-1994-88f_LEI_N_5-810_DE_24_DE_JANEIRO_DE_1994":["Art. 91"]}}
 {"norma":"PA/leis-ordinarias/2021/lei-9349-2021-lei9349_2021_98932","altera":{"PA/leis-ordinarias/2016/lei-8406-2016-lei8406_2016_27732":["Art. 2"]},"revoga":{"PA/leis-ordinarias/2016/lei-8406-2016-lei8406_2016_27732":["Art. 1, Parágrafo Único"]}}
@@ -1809,6 +1826,7 @@
 {"norma":"PA/leis-ordinarias/2022/lei-9660-2022-lei9660_2022_15485","altera":{"PA/leis-ordinarias/2011/lei-7594-2011-lei7594_2011_21289":[]}}
 {"norma":"PA/leis-ordinarias/2022/lei-9665-2022-lei9665_2022_47361","altera":{"PA/leis-ordinarias/2005/lei-6713-2005-lei6713_2005_96992":[]},"revoga":{"PA/leis-ordinarias/2005/lei-6713-2005-lei6713_2005_96992":["Art. 12","Art. 13","Art. 17"]}}
 {"norma":"PA/leis-ordinarias/2022/lei-9676-2022-lei9676_2022_61767","altera":{"PA/leis-ordinarias/2022/lei-9625-2022-lei9625_2022_61117":[]}}
+{"norma":"PA/leis-ordinarias/2022/lei-9707-2022-lei9707_2022_84174","altera":{"PA/leis-ordinarias/2019/lei-8930-2019-lei8930_2019_36975":[],"PA/leis-ordinarias/2019/lei-8930-2019-lei8930_2019_93668":[]}}
 {"norma":"PA/leis-ordinarias/2022/lei-9710-2022-lei9710_2022_27261","altera":{"PA/leis-ordinarias/1994/lei-5810-1994-88f_LEI_N_5-810_DE_24_DE_JANEIRO_DE_1994":[]}}
 {"norma":"PA/leis-ordinarias/2022/lei-9720-2022-lei9720_2022_92895","altera":{"PA/leis-ordinarias/2021/lei-9389-2021-lei9389_2021_28775":[]}}
 {"norma":"PA/leis-ordinarias/2022/lei-9723-2022-lei9723_2022_99591","altera":{"PA/leis-ordinarias/2005/lei-6717-2005-lei6717_2005_48995":["Art. 2"]}}
@@ -2049,6 +2067,7 @@
 {"norma":"PA/resolucoes/1985/res-04-1985-lei04_1985_64989","regulamenta":{"PA/leis-ordinarias/1984/lei-5198-1984-lei5198_1984_22565":[]}}
 {"norma":"PA/resolucoes/1985/res-24-1985-lei24_1985_13341","altera":{"PA/resolucoes/1972/res-09-1972-lei09_1972_43126":["Art. 28"]}}
 {"norma":"PA/resolucoes/1985/res-31-1985-lei31_1985_58559","altera":{"PA/resolucoes/1980/res-19-1980-lei19_1980_17517":[]}}
+{"norma":"PA/resolucoes/1985/res-32-1985-lei32_1985_15753","altera":{"PA/resolucoes/1985/res-16-1985-lei16_1985_29854":[]}}
 {"norma":"PA/resolucoes/1985/res-33-1985-lei33_1985_68347","altera":{"PA/resolucoes/1985/res-14-1985-lei14_1985_75352":["Art. 1"]}}
 {"norma":"PA/resolucoes/1985/res-41-1985-lei41_1985_27114","altera":{"PA/resolucoes/1985/res-14-1985-lei14_1985_75352":["Art. 1"]}}
 {"norma":"PA/resolucoes/1986/res-06-1986-lei06_1986_24763","altera":{"PA/resolucoes/1972/res-09-1972-lei09_1972_43126":["Art. 95"]}}
