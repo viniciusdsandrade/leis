@@ -225,7 +225,7 @@ class QueLeiNasceuComVoce(unittest.TestCase):
         site.c, site.data_commit, site.sofre, site.normas, site.codigos, site.marcos = catalogo_site, hoje + "T10:00:00-03:00", {}, {}, {}, {}
         doc = lambda arquivo, dia, ementa, marcas=0: [arquivo, "Lei " + arquivo, ementa, dia, "1", 0, marcas]
         site.docs_federais = {"federal/leis-ordinarias/2001": [
-            doc("livro", "2001-03-10", "Institui o Dia Nacional do Livro e dá outras providências."), doc("livro-de-novo", "2001-03-10", "Institui o Dia Nacional do Livro Infantil."),
+            doc("livro", "2001-03-10", "Institui o Dia Nacional do Livro e dá outras providências.."), doc("livro-de-novo", "2001-03-10", "Institui o Dia Nacional do Livro Infantil."),
             doc("rotina", "2001-03-10", "Dispõe sobre a organização dos registros."), doc("quadro", "2001-03-12", "Altera o quadro de pessoal da empresa."), doc("escola", "2001-03-20", "Dispõe sobre o ensino nas escolas."),
             doc("so-o-texto", "2001-06-01", "Institui o Dia Nacional da Leitura.", catalogo_site.INICIO_DO_TEXTO), doc("sem-dia", "2001", "Institui o Dia Nacional da Escrita.")]}
         return site
@@ -617,6 +617,18 @@ class QuemEntra(unittest.TestCase):
                 ("municipais/SP/campinas/decretos/2026/x.md", "2026-02-01", None), ("reguladores/anvisa/x/2026/x.md", "2026-01-01", None)):
             with self.subTest(caminho, data=data):
                 self.assertEqual(paginas_site.grupo_da_norma(caminho, data), grupo)
+
+    def test_federal_antiga_entra_pelas_relacoes(self):
+        site, sofre, sem_vigor = object.__new__(paginas_site.Site), {}, catalogo_site.SEM_VIGOR
+        site.c, site.candidatas = catalogo_site, {}
+        for caminho, relacoes, marcas in (
+                ("federal/decretos/1960/a-vigor-2", 2, 0), ("federal/decretos/1960/b-vigor-3", 3, 0), ("federal/decretos/1960/c-revogado-4", 4, sem_vigor),
+                ("federal/decretos/1960/d-revogado-5", 5, sem_vigor), ("federal/decretos-lei/1960/e-revogado-3", 3, sem_vigor), ("federal/leis-ordinarias/1960/f-revogada-3", 3, sem_vigor)):
+            pasta, arquivo = caminho.rsplit("/", 1)
+            site.candidatas[caminho] = paginas_site.Norma(caminho, pasta, arquivo, "", "", "", "1960-01-01", "", "", marcas, "", paginas_site.grupo_da_norma(caminho + ".md", "1960-01-01"))
+            sofre[caminho[len("federal/"):]] = dict.fromkeys(range(relacoes))
+        site.escolher(sofre, {}, {}, {})
+        self.assertEqual({n.arquivo for n in site.fila}, {"b-vigor-3", "d-revogado-5", "e-revogado-3", "f-revogada-3"})
 
 
 if __name__ == "__main__":
