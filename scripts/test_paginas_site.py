@@ -520,7 +520,7 @@ class SitePronto(unittest.TestCase):
         self.assertEqual(estado["codigos"][1], ["CDC", "Código de Defesa do Consumidor", "Lei 8.078/1990", CDC + ".md", ["cdc", "codigo-do-consumidor"]])
         self.assertEqual((estado["marcas"]["pagina"], estado["paginas"]), (paginas_site.TEM_PAGINA, sum('"@type":"Legislation"' in h for h in self.paginas.values())))
         with open(APP_JS, encoding="utf-8") as f:
-            self.assertIn(f"TEM_PAGINA = {paginas_site.TEM_PAGINA};", f.read())
+            self.assertIn(f"TEM_PAGINA = {paginas_site.TEM_PAGINA}, EM_MAIUSCULAS = {catalogo_site.EM_MAIUSCULAS};", f.read())
 
     def test_sem_espaco_ficam_so_as_de_destaque(self):
         saida = os.path.join(self.tmp, "apertada")

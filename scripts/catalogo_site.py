@@ -40,8 +40,10 @@ A lista vai em diferenças sucessivas (o primeiro valor, depois cada um menos o 
 import argparse
 import collections
 import datetime
+import functools
 import gzip
 import hashlib
+import itertools
 import json
 import os
 import re
@@ -79,6 +81,7 @@ ARTIGO_NA_BASE = r"Art\. ?(\d+(?:\.\d{3})*)[º°]?(?:-([A-Z]{1,2}))?"
 VERSAO_CACHE = "catalogo-site 1"
 VERSAO_JULGADO = "2"        # de assunto_do_julgado(): mudando, só os julgados são lidos de novo, e não o acervo
 VERSAO_DO_INICIO = "2"     # de inicio_do_texto(): mudando, só as normas sem ementa no cabeçalho são lidas de novo
+VERSAO_DA_GRAFIA = "1"      # de em_caixa_normal() e de site/grafia.tsv: mudando, só as normas com o resumo em maiúsculas na fonte são lidas de novo
 VERSAO_FEDERAL = "2"        # do que só vale para as normas federais (forca_legal_fonte): mudando, só elas são lidas de novo
 VERSAO_TERMOS = 2           # regras de termos() e formato do índice; o site confere antes de buscar
 LIMITE_CABECALHO = 16384    # bytes lidos do começo de cada norma
@@ -93,6 +96,7 @@ SEM_VIGOR = 1        # revogada ou sem vigor, segundo o cabeçalho
 INICIO_DO_TEXTO = 2  # sem ementa: o resumo é o começo do texto
 OCR = 4              # texto obtido por OCR
 PENDENTE = 8         # no registro de pendências de integralidade
+EM_MAIUSCULAS = 32   # a fonte traz a ementa, ou o começo do texto, em maiúsculas: aqui o resumo vai em caixa normal (o 16 é de paginas_site.py)
 
 AREA_ROTULO = {
     "federal": "Federal", "estaduais": "Estadual", "municipais": "Municipal",
@@ -503,6 +507,251 @@ def inicio_do_texto(corpo, titulo):
     return achado
 
 
+# --- o que a fonte traz em maiúsculas -----------------------------------------------------------------
+
+# Uma norma em cada quatro tem a ementa toda em maiúsculas, e os decretos federais antigos, sem parte dos acentos: é ruim de ler
+# na lista e no buscador. No catálogo e no alto da página ela vai em caixa normal, palavra por palavra. Vale a grafia que o texto
+# da própria norma usa naquela vizinhança ("Conceição do Pará"); se ele não traz a palavra, a mais comum nas ementas do acervo,
+# que está em site/grafia.tsv (feito por aprender_grafia.py). Só mudam a caixa e os acentos, e o texto da norma fica como a fonte
+# o publicou.
+GRAFIA = os.path.join(RAIZ, "site", "grafia.tsv")
+COMECO_LIDO = 2500       # caracteres do texto da norma em que se procura a grafia
+CERTEZA = 40             # em décimos de log-chance (98%): só com ela se muda uma letra de quem usa acentos
+PALAVRA = re.compile(r"[^\W\d_ºª]+")
+NUMERO = re.compile(r"\d")
+MINUSCULA = re.compile(r"[a-zß-öø-ÿ]")
+OITO_MAIUSCULAS = re.compile(r"(?:[A-ZÀ-ÖØ-Þ][^A-ZÀ-ÖØ-Þa-zß-öø-ÿ]*){8}")   # sem minúscula no meio
+ABRE_FRASE = re.compile(r"[.!?;:]\s|\n")   # entre duas palavras
+LIGACAO = frozenset("""a o as os à às e de da do das dos em no na nos nas ao aos com para por pelo pela pelos pelas que se um uma ou
+sobre sob entre ate até como seu sua seus suas""".split())
+UFS = frozenset("ac al am ap ba ce df es go ma mg ms mt pa pb pe pi pr rj rn ro rr rs sc se sp to".split())
+PRONOMES = frozenset("se a o as os lo la los las lhe lhes".split())
+VERBO = re.compile(r"(?:ndo|[aei]r|[ae]m)$")
+ABREVIATURAS = frozenset("arts assoc cia coop dept eireli ltda port proc prof profa univ".split())   # o ponto delas não acaba a frase
+ACENTO_AGUDO = re.compile(r"[ÁÉÍÓÚÂÊÔÀÜ]", re.I)   # há fonte que usa til e cedilha, mas nenhum destes
+ROMANO = re.compile(r"(?!(?:DI|DIX|MIX)$)(?=[MDCLXVI]{2,}$)M*(?:CM|CD|D?C{0,3})(?:XC|XL|L?X{0,3})(?:IX|IV|V?I{0,3})$")
+SEM_VOGAL = re.compile(r"[^AEIOUYÁÉÍÓÚÂÊÔÃÕ]+$")
+COMECO_DE_SIGLA = re.compile(   # "PMERJ", "DPI": duas consoantes que não abrem palavra nem nome de gente
+    r"(?!B[LR]|C[HLRZ]|D[JRZ]|F[LR]|G[HLNRU]|H|K|L|M[CN]|N|P[FHLNRST]|QU|R|S|T[CHRSZ]|V[LR]|W|Y|Z)[BCDFGJKLMNPQRSTVWXZ]{2}")
+MES_DA_DATA = re.compile(r"(?i)(?<=\d)[º°]? de " + MES + r"(?= de \d)")
+Palavra = collections.namedtuple("Palavra", "achado chave antes depois conteudo inicio lados")
+
+
+@functools.lru_cache(maxsize=1 << 17)
+def sem_acento(palavra):
+    return DIACRITICOS.sub("", unicodedata.normalize("NFD", palavra.lower()))
+
+
+def palavras(texto, so=None):
+    """Cada palavra do texto, sem acento, com as vizinhas: a anterior, a seguinte e a última que não é de ligação.
+
+    No lugar da vizinha, "^" e "$" são as pontas do texto, e "#", um número no meio. `inicio` diz se a palavra abre uma frase;
+    `lados` são as duas vizinhas como o texto as escreve. `so` limita às palavras de um conjunto.
+    """
+    achados = list(PALAVRA.finditer(texto))
+    chaves = [sem_acento(m[0]) for m in achados]
+    conteudo = "^"
+    for i, m in enumerate(achados):
+        if so is None or chaves[i] in so:
+            anterior, seguinte = achados[i - 1] if i else None, achados[i + 1] if i + 1 < len(achados) else None
+            entre = texto[anterior.end():m.start()] if anterior else ""
+            antes = "^" if not anterior else "#" if NUMERO.search(entre) else chaves[i - 1]
+            depois = "$" if not seguinte else "#" if NUMERO.search(texto, m.end(), seguinte.start()) else chaves[i + 1]
+            yield Palavra(m, chaves[i], antes, depois, conteudo, not anterior or bool(ABRE_FRASE.search(entre)),
+                          (anterior[0] if anterior else "", seguinte[0] if seguinte else ""))
+        if chaves[i] not in LIGACAO:
+            conteudo = chaves[i]
+
+
+def vizinhancas(letras, p, forma=""):
+    """As linhas de grafia.tsv que falam da palavra naquele lugar: "de janeiro", "janeiro de>", "rio~janeiro" (a última que não é de
+    ligação) e "A-janeiro" (a caixa dessa última: "A" maiúscula, "a" minúscula, "^" se abre a frase; "+" quando ela vem logo antes)."""
+    ligada = p.antes in LIGACAO
+    linhas = [f"{p.antes} {letras}", f"{letras} {p.depois}>"]
+    if ligada:
+        linhas.append(f"{p.conteudo}~{letras}")
+    if forma:
+        linhas.append(f"{forma}{'-' if ligada else '+'}{letras}")
+    return linhas
+
+
+@functools.lru_cache(maxsize=None)
+def grafia():
+    """As tabelas de grafia.tsv, {palavra ou vizinhança: (grafia, certeza)}: a das letras ("credito": "crédito") e a da caixa."""
+    if not os.path.exists(GRAFIA):
+        return ()
+    with open(GRAFIA, encoding="utf-8") as f:
+        return tuple({chave: (forma, int(certeza)) for chave, forma, certeza in (linha.split("\t") for linha in bloco.splitlines())}
+                     for bloco in f.read().split("\n\n"))
+
+
+def mais_provavel(tabela, letras, p, forma=""):
+    """(grafia, certeza) da palavra naquele lugar: soma o que dizem as vizinhanças, em décimos de log-chance. (None, 0) se ninguém a conhece."""
+    geral = tabela.get(letras)
+    if not geral:
+        return None, 0
+    achadas = [x for x in map(tabela.get, vizinhancas(letras, p, forma)) if x]
+
+    def soma(g):
+        base = geral[1] if g == geral[0] else -geral[1]
+        return base + sum((certeza if outra == g else -certeza) - base for outra, certeza in achadas)
+    return max(((g, soma(g)) for g in {geral[0], *(g for g, _c in achadas)}), key=lambda x: (x[1], x[0]))
+
+
+def pistas(p):
+    """Os lugares do texto em que a grafia da palavra vale também para a ementa, do mais para o menos seguro."""
+    tem_antes, tem_depois = p.antes not in ("^", "#"), p.depois not in ("$", "#")
+    if tem_antes and tem_depois:
+        yield p.antes, p.chave, p.depois
+    if tem_antes:
+        yield (p.conteudo, p.antes, p.chave, "") if p.antes in LIGACAO else (p.antes, p.chave)
+    if tem_depois and p.depois not in LIGACAO:
+        yield "", p.chave, p.depois
+
+
+def grafias_do_texto(corpo, procuradas):
+    """{pista: grafia} das palavras procuradas no começo do texto, sem as que abrem frase, em que a maiúscula não diz nada, e sem os
+    trechos em maiúsculas."""
+    das_letras, da_caixa = grafia()
+    limpo = MARCA_MD.sub(lambda m: m.group(1) or "", ETIQUETA.sub(" ", corpo[:COMECO_LIDO]))
+    achadas = {}
+    for p in palavras(unicodedata.normalize("NFC", limpo), procuradas):
+        g = p.achado[0]
+        antes, alta, depois = (len(w) > 1 and w.isupper() for w in (p.lados[0], g, p.lados[1]))
+        if p.inicio or alta and antes or depois and g[0].isupper():
+            continue
+        if alta:   # "a LEI nº 5" é destaque; sigla é a que a tabela conhece ou, se não a conhece, a que não tem acento
+            usual = da_caixa.get(das_letras.get(p.chave, (g.lower(),))[0])
+            if usual and not usual[0].isupper() or not usual and p.chave != g.lower():
+                continue
+            achadas["", p.chave, ""] = g   # a sigla vale em qualquer lugar
+        for pista in pistas(p):
+            if pista not in achadas or achadas[pista].islower() and not g.islower():   # escrita dos dois jeitos, vale a maiúscula
+                achadas[pista] = g
+    return achadas
+
+
+def com_a_caixa_de(modelo, letras):
+    """As letras na caixa do modelo; "" se ele mistura as duas ("PARAíBA") ou não existe."""
+    if not modelo or modelo.islower():
+        return modelo and letras
+    if modelo == modelo.capitalize():
+        return letras.capitalize()
+    return letras.upper() if modelo.isupper() else ""
+
+
+def caixa_pelo_lugar(p, letras, vem, antes, depois):
+    """A palavra cuja caixa não depende do uso: sigla colada a número, letra solta, UF, algarismo romano. "" se não é o caso.
+
+    `letras` é ela em minúsculas; `vem`, a palavra anterior, já escrita, ou "" se ela abre a frase; `antes` e `depois`, os três
+    caracteres de cada lado.
+    """
+    fonte, chave = p.achado[0], p.chave
+    esquerda, direita, colada = antes[-1:] or " ", depois[:1] or " ", bool(PALAVRA.match(antes[-2:-1]))
+    if chave == "n" and direita in "º°." or chave == "s" and esquerda in "º°ª'’´":                       # "nº", "nºs", "APAE's"
+        return chave
+    if colada and esquerda == "(" and direita == ")":                                                     # "servidor(es)"
+        return letras
+    if colada and esquerda == "-" and chave in PRONOMES and (not vem[:1].isupper() or VERBO.search(vem)):   # "ausentar-se", e não "Aracaju-SE"
+        return letras
+    if chave not in ("art", "lei", "ex") and (len(fonte) <= 3 and esquerda.isdigit()                      # "5G"
+                                              or len(fonte) <= 4 and re.match(r"[-/]\d", depois)          # "BR-101", "DAS-5"
+                                              or len(fonte) <= 4 and direita.isdigit() and chave not in LIGACAO
+                                              or chave == "das" and esquerda == "-"):                     # "Assessoramento Superiores-DAS"
+        return fonte
+    if len(fonte) == 1 and (chave not in LIGACAO or esquerda in "-./"                                     # "art. 2º-A", "S/A"
+                            or direita in "./" and depois[1:3].lower() != "ou"                            # "A. Silva", mas "e/ou"
+                            or letras in "ao" and direita in ",;)" and esquerda in ' "“'):                # "Conjunto A, Lote 1"
+        return fonte
+    if chave in UFS and re.search(r"[-/(–—]\s?$", antes) and not direita.isalnum() or ROMANO.match(fonte):   # "/RS", "- SP", "XIV"
+        return fonte
+    return ""
+
+
+def parece_sigla(fonte, antes, depois):
+    """Palavra que nem o texto nem a tabela conhecem: "(IRPEN)", "- FUNDOPIMES,", "SQS"."""
+    return 1 < len(fonte) <= 10 and bool(SEM_VOGAL.match(fonte) or len(fonte) < 8 and COMECO_DE_SIGLA.match(fonte) or antes[-1:] == "(" and depois[:1] == ")"
+                                         or re.search(r"\s[-–—]\s?$", antes) and re.match(r"[,.;)]|$|\s[-–—]", depois))
+
+
+def em_caixa_normal(texto, corpo=""):
+    """A ementa em maiúsculas passada a caixa normal, com os acentos que a fonte não usou. `corpo` é o texto da norma."""
+    if not grafia():
+        return texto
+    das_letras, da_caixa = grafia()
+    texto = unicodedata.normalize("NFC", texto)
+    lidas, acentua = list(palavras(texto)), bool(ACENTO_AGUDO.search(texto))
+    no_texto = grafias_do_texto(corpo, {p.chave for p in lidas})
+    partes, fim, vem, forma, anterior = [], 0, "", "^", ""
+    for p in lidas:
+        inicio, fonte = p.achado.start(), p.achado[0]
+        antes, depois = texto[max(0, inicio - 3):inicio], texto[p.achado.end():p.achado.end() + 3]
+        pista = fonte if fonte.islower() or len(fonte) > 1 and fonte == fonte.capitalize() else next(filter(None, map(no_texto.get, [*pistas(p), ("", p.chave, "")])), "")
+        # as letras são as do texto da norma ou as da ementa, salvo se é quase certo que falta ou sobra acento
+        letras = (pista or fonte).lower()
+        usual, certeza = mais_provavel(das_letras, p.chave, p)
+        if usual and certeza >= (CERTEZA if pista or acentua else 1):
+            letras = usual
+        letras = {"á": "à", "ã": "à", "ás": "às", "ãs": "às"}.get(letras, letras)
+        g = (caixa_pelo_lugar(p, letras, vem, antes, depois) or letras in LIGACAO and letras or com_a_caixa_de(pista, letras)
+             or mais_provavel(da_caixa, letras, p, forma)[0] or com_a_caixa_de(mais_provavel(da_caixa, usual or p.chave, p, forma)[0], letras)
+             or (fonte if parece_sigla(fonte, antes, depois) else letras.capitalize()))
+        if p.chave not in LIGACAO:
+            forma = "^" if p.inicio else "A" if g[0].isupper() else "a"
+        vem = "" if p.inicio else g
+        entre = texto[fim:inicio]
+        if not partes or re.search(r"[.!?]\s+[\"“”'(]*$", entre) and len(anterior) > 3 and anterior not in ABREVIATURAS:
+            g = g[0].upper() + g[1:]
+        partes += (entre, g)
+        fim, anterior = p.achado.end(), p.chave
+    return MES_DA_DATA.sub(lambda m: m[0].lower(), "".join(partes) + texto[fim:])
+
+
+def trechos(resumo):
+    """[(se está em maiúsculas, trecho)], frase a frase. A que só destaca um nome ("Nomeia FULANO DE TAL para o cargo") não está."""
+    if not OITO_MAIUSCULAS.search(resumo):
+        return [(False, resumo)]
+    frases = itertools.groupby(re.split(r"(?<=[.!?:;]) ", resumo), lambda f: maiusculo(f) or not MINUSCULA.search(f))
+    juntas = [(altas, " ".join(grupo)) for altas, grupo in frases]
+    return [(altas and maiusculo(trecho), trecho) for altas, trecho in juntas]
+
+
+def em_maiusculas(resumo):
+    return any(altas for altas, _trecho in trechos(resumo))
+
+
+def resumo_legivel(resumo, corpo=""):
+    return " ".join(em_caixa_normal(trecho, corpo) if altas else trecho for altas, trecho in trechos(resumo))
+
+
+ESPECIES = frozenset("""ata ato atos autorizativa circular complementar conjunta conjuntas conjunto constitucional consolidada consulta convênio
+declaratório decreto deliberação despacho edital emenda executiva executivo homologatória instrução interministerial interna legislativa
+legislativo lei leis municipal normativa normativas normativo operacional ordinária orgânica parecer pareceres portaria portarias promulgada
+protocolo provimento recomendação resolução resoluções retificação serviço solução súmula técnica""".split())
+MESES_POR_EXTENSO = frozenset(MESES.split("|")) | {"março"}
+EPIGRAFE = re.compile(r"(?i)\D*(?:\d\S*(?:[^,\d]{0,40},?\s*(?:de\s+)?(?:\d{1,2}[º°]?\s+de\s+" + MES + r"(?:\s+de\s+\d{4})?|\d{1,2}[./]\d{1,2}[./]\d{2,4}))?)?")
+
+
+def titulo_legivel(titulo):
+    """"PORTARIA GM/MS Nº 5, DE 3 DE MAIO DE 2020" vira "Portaria GM/MS nº 5, de 3 de maio de 2020".
+
+    Na epígrafe mudam a espécie, o "nº", as preposições e o mês, e a sigla fica como está. O que vem depois dela é ementa.
+    """
+    primeira, letras = PALAVRA.match(titulo), [c for c in titulo if c.isalpha()]
+    if not primeira or primeira[0].lower() not in ESPECIES or 2 * sum(c.isupper() for c in letras) <= len(letras) or not grafia():
+        return titulo
+    caixa = grafia()[1]
+
+    def trocar(m):
+        palavra, letras, resto = m[0], m[0].lower(), titulo[m.end():]
+        if letras in MESES_POR_EXTENSO or letras in ("de", "da", "dos", "das", "e", "n") or letras == "do" and re.match(r"\s+[^\s\d]", resto):
+            return letras
+        return palavra.capitalize() if letras in ESPECIES or len(palavra) > 6 and letras in caixa and not caixa[letras][0].isupper() else palavra
+    fim = EPIGRAFE.match(titulo).end()
+    ementa = titulo[fim:] if re.search(r"[^\W\d_]{4}", titulo[fim:]) else ""
+    return PALAVRA.sub(trocar, titulo[:len(titulo) - len(ementa)]) + (ementa and em_caixa_normal(ementa))
+
+
 def assunto_do_julgado(corpo):
     """De que trata o julgado: a ementa do acórdão, a questão e a tese do tema, o enunciado da súmula.
 
@@ -583,6 +832,9 @@ def extrair(texto, nome):
             resumo = assunto_do_julgado(corpo)[:LIMITE_INDICE]
         if resumo:
             marcas |= INICIO_DO_TEXTO
+    if em_maiusculas(resumo):
+        resumo = resumo_legivel(resumo, corpo)
+        marcas |= EM_MAIUSCULAS
     if sem_vigor(campos):
         marcas |= SEM_VIGOR
     if "OCR" in campo("versao_texto") or "obtido por OCR" in corpo[:4000]:
@@ -903,14 +1155,16 @@ def carregar_cache(arquivo):
         return cache
     try:
         with gzip.open(arquivo, "rt", encoding="utf-8") as f:
-            if f.readline().rstrip("\n") != VERSAO_CACHE:
+            versao, _, da_grafia = f.readline().rstrip("\n").partition("\t")
+            if versao != VERSAO_CACHE:
                 print("cache de outra versão: ignorado", file=sys.stderr)
                 return {}
             for linha in f:
                 guardada, _, reg = linha.rstrip("\n").partition("\t")
                 reg, chave = json.loads(reg), guardada.partition("|")[0]
-                if chave_no_arquivo(chave, reg) == guardada:
-                    cache[chave] = reg
+                if chave_no_arquivo(chave, reg) != guardada or da_grafia != VERSAO_DA_GRAFIA and (reg[5] & EM_MAIUSCULAS or em_maiusculas(reg[1])):
+                    continue
+                cache[chave] = reg
     except (OSError, EOFError, ValueError) as e:  # corrompido: lê tudo de novo
         print(f"cache ilegível ({e}): ignorado", file=sys.stderr)
         return {}
@@ -920,7 +1174,7 @@ def carregar_cache(arquivo):
 def gravar_cache(arquivo, registros):
     tmp = arquivo + ".tmp"
     with gzip.open(tmp, "wt", encoding="utf-8", compresslevel=6) as f:
-        f.write(VERSAO_CACHE + "\n")
+        f.write(f"{VERSAO_CACHE}\t{VERSAO_DA_GRAFIA}\n")
         for chave in sorted(registros):
             f.write(chave_no_arquivo(chave, registros[chave]) + "\t" + json.dumps(registros[chave], ensure_ascii=False, separators=(",", ":")) + "\n")
     os.replace(tmp, arquivo)
@@ -1135,7 +1389,7 @@ def gerar(args):
     i = 0
     for pasta in pastas:
         inicio_pasta[pasta] = i
-        tipos, docs, pend = [], [], {}
+        tipos, docs, pend, inteiras = [], [], {}, {}
         for nome, blob in por_pasta[pasta]:
             caminho = pasta + "/" + nome if pasta else nome
             guardado = chave_do_cache(pasta, blob)
@@ -1147,6 +1401,7 @@ def gerar(args):
                 reg = extrair(bruto.decode("utf-8", "replace"), nome)
                 novos[guardado] = reg
             usados[guardado] = reg
+            reg = [titulo_legivel(reg[0]), *reg[1:]]
             titulo, resumo, data, numero, tipo, marcas, municipio = reg
             if caminho in pendentes:
                 marcas |= PENDENTE
@@ -1156,6 +1411,8 @@ def gerar(args):
             if tipo not in tipos:
                 tipos.append(tipo)
             if len(resumo) > LIMITE_RESUMO:
+                if marcas & EM_MAIUSCULAS and not marcas & INICIO_DO_TEXTO and len(resumo) < LIMITE_INDICE:
+                    inteiras[len(docs)] = resumo   # para o leitor, que no arquivo da norma só acha a ementa em maiúsculas
                 resumo = resumo[:LIMITE_RESUMO - 1].rstrip() + "…"
             docs.append([nome[:-3], titulo, resumo, data, numero, tipos.index(tipo), marcas])
             if itens_relacoes and pasta.startswith("federal/"):
@@ -1169,6 +1426,7 @@ def gerar(args):
             contagem["sem_vigor"] += bool(marcas & SEM_VIGOR)
             contagem["ocr"] += bool(marcas & OCR)
             contagem["inicio_do_texto"] += bool(marcas & INICIO_DO_TEXTO)
+            contagem["em_maiusculas"] += bool(marcas & EM_MAIUSCULAS)
             contagem["pendentes"] += bool(marcas & PENDENTE)
             i += 1
         dados = {"tipos": tipos, "docs": docs}
@@ -1176,6 +1434,8 @@ def gerar(args):
             docs_federais[pasta] = docs
         if pend:
             dados["pend"] = pend
+        if inteiras:
+            dados["inteiras"] = inteiras
         gravar_json(os.path.join(base, arquivo_pasta(pasta)), dados)
     total = i
     gravar_json(os.path.join(base, "datas.json"), {"anos": sequencias(anos), "sem_vigor": sequencias(sem_vigor)})
@@ -1252,7 +1512,7 @@ def gerar(args):
         "versao": versao, "commit": commit, "data_commit": data_commit,
         "gerado_em": datetime.datetime.now(datetime.timezone.utc).replace(microsecond=0).isoformat(),
         "repo": repo_publico, "total": total, "pastas": len(pastas),
-        "marcas": {"sem_vigor": SEM_VIGOR, "inicio_do_texto": INICIO_DO_TEXTO, "ocr": OCR, "pendente": PENDENTE},
+        "marcas": {"sem_vigor": SEM_VIGOR, "inicio_do_texto": INICIO_DO_TEXTO, "ocr": OCR, "pendente": PENDENTE, "em_maiusculas": EM_MAIUSCULAS},
         "contagem": dict(contagem),
         "busca": {"versao_termos": VERSAO_TERMOS, "prefixo": PREFIXO, "stop": sorted(STOP),
                   "termos": len(postings), "arquivos_proprios": proprios, "baldes": len(baldes)},
@@ -1263,6 +1523,8 @@ def gerar(args):
     if args.estatico:
         for raiz_est, _dirs, arquivos in os.walk(args.estatico):
             for nome in arquivos:
+                if nome == os.path.basename(GRAFIA):   # só a geração a usa
+                    continue
                 origem = os.path.join(raiz_est, nome)
                 destino = os.path.join(saida, os.path.relpath(origem, args.estatico))
                 os.makedirs(os.path.dirname(destino), exist_ok=True)

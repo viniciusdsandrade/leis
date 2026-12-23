@@ -17,8 +17,10 @@ mais procurados ([/leis/cdc](https://viniciusdsandrade.github.io/leis/cdc),
 [/leis/clt](https://viniciusdsandrade.github.io/leis/clt)). As
 [perguntas do dia a dia](https://viniciusdsandrade.github.io/leis/direitos) trazem uma resposta curta,
 o trecho da lei e o link do artigo. Para agentes de IA, há o
-[llms.txt](https://viniciusdsandrade.github.io/leis/llms.txt). O site é refeito a cada
-atualização deste repositório. A página
+[llms.txt](https://viniciusdsandrade.github.io/leis/llms.txt). A ementa que a fonte publica em
+maiúsculas aparece no site em letras normais, por conversão automática
+([`site/grafia.tsv`](site/grafia.tsv)); nos arquivos deste repositório ela fica como na fonte. O site
+é refeito a cada atualização deste repositório. A página
 [O que o acervo cobre](https://viniciusdsandrade.github.io/leis/#/cobertura) mostra os anos de cada
 estado, município e órgão, e os anos sem nenhuma norma.
 
@@ -31,7 +33,7 @@ estado, município e órgão, e os anos sem nenhuma norma.
 
 ## O acervo
 
-Em 22/12/2026 eram **1.624.359 documentos**. As contagens por série, com meta, fonte e pasta,
+Em 23/12/2026 eram **1.624.359 documentos**. As contagens por série, com meta, fonte e pasta,
 são regeneradas a cada commit em **[PROGRESSO.md](PROGRESSO.md)**, a partir do escopo definido em
 [`scripts/plano.py`](scripts/plano.py).
 
