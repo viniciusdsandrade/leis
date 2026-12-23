@@ -93,7 +93,9 @@ def situacao_da_ementa(ementa):
 # As palavras da própria fonte para a norma que perdeu o vigor sem que o cabeçalho o diga em `revogada`
 REVOGACAO_NA_FONTE = re.compile(r"(?i)revogação (?:expressa|t[áa]cita|por consolidação)$")
 SEM_VIGOR_NA_FONTE = re.compile(r"(?i)(?:(?:declarad[ao] )?inconstitucional(?: total)?|efeitos cessados|tornad[ao](?:\(a\))? sem efeito|anulad[ao]|cancelad[ao]|caducad[ao]|"
-                                r"sustad[ao](?:\(a\))?|declarad[ao] insubs?isi?s?tente)$")
+                                r"sustad[ao](?:\(a\))?|declarad[ao] insubs?isi?s?tente|"
+                                # a medida provisória que não vale mais: outra ou a lei tomou o lugar dela, ou o Congresso não a aprovou
+                                r"reeditada(?: com alteração)?|convertida em lei|sem eficácia|rejeitada|prejudicada)$")
 
 
 def _pela_situacao_da_fonte(cabecalho, situacao):

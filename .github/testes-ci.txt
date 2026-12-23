@@ -170,6 +170,7 @@ test_letras_espacadas.py
 test_separar_coladas.py
 test_riscos_pdf.py
 test_situacao_da_nota.py
+test_situacao_federal.py
 test_data_da_epigrafe.py
 test_html_para_markdown.py
 test_ordinais_do_ocr.py

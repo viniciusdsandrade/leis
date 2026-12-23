@@ -4,7 +4,7 @@
   "pendentes": [
     {
       "path": "federal/decretos-nao-numerados/1829/dec-sn-1829-03-05-s0.md",
-      "sha256_md": "5dd80a6a3e051dac66d397617ecff55522c25134e35b1d7bab36c8d5d1b4df49",
+      "sha256_md": "ded2f36486e595a8548cdad4305a143a7bcaf55daeee9932e46b3a6453a64bdf",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem (traço ou chave de tabela, figura ou quadro escaneado): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -20,7 +20,7 @@
     },
     {
       "path": "federal/decretos-nao-numerados/1830/dec-sn-1830-12-03-s0.md",
-      "sha256_md": "44a8ec44149a7bb83ba83fc18494339368d0ef713c7b2d349b9a45abc5f0fc93",
+      "sha256_md": "1758bb92ae1ae06f63013c62c1b178ea44a27a9223db86af33557d08bdcadafc",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem (traço ou chave de tabela, figura ou quadro escaneado): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -36,7 +36,7 @@
     },
     {
       "path": "federal/decretos-nao-numerados/1832/dec-sn-1832-02-17-s0.md",
-      "sha256_md": "c718e6e3516e856624b848d8abf0b4b9e09e6f809e13b12990d90732bb82b297",
+      "sha256_md": "a946dfdbaa34329e40ffe8245eccc025cb261c4d0d224874e8e933fd5c6a6cb3",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem (traço ou chave de tabela, figura ou quadro escaneado): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -52,7 +52,7 @@
     },
     {
       "path": "federal/decretos-nao-numerados/1832/dec-sn-1832-07-16-s0.md",
-      "sha256_md": "57fd42a20c210822ba6e0638dc15fb7a32a514e0c7b731a7dabf9dc2599a29c0",
+      "sha256_md": "09ffa03b618b5d2e66665645f3b3d9a822de2d35137ce0888c1799417c034d3b",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem (traço ou chave de tabela, figura ou quadro escaneado): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -68,7 +68,7 @@
     },
     {
       "path": "federal/decretos-nao-numerados/1833/dec-sn-1833-03-26-s0.md",
-      "sha256_md": "0c38248c8e53c9400565a89c6e065dc16f8a1c2e93e2defc0a9643be6ba772c0",
+      "sha256_md": "ae3fd45d75bbe6358241d7f75e8ded1dec8c1bb31de5cb3d44f0386b62bb8749",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem (traço ou chave de tabela, figura ou quadro escaneado): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -84,7 +84,7 @@
     },
     {
       "path": "federal/decretos-nao-numerados/1834/dec-sn-1834-09-20-s0.md",
-      "sha256_md": "4367d2aacc15675bfb4d4a3ffd670a9738ad5e31fa4ab9c9904714534d1f0b99",
+      "sha256_md": "680536f33a7372109889ecb6c3263a23692b021c6ed80f36d45cd7b1adf1724e",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem (traço ou chave de tabela, figura ou quadro escaneado): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -100,7 +100,7 @@
     },
     {
       "path": "federal/decretos-nao-numerados/1820/dec-sn-1820-01-22-s12.md",
-      "sha256_md": "3e96315f79f9b92e5885df6fa077e22980752bb48e4286fdaaeaf060faf899ac",
+      "sha256_md": "d0fd3c627a99fb013cf3eb9362ddb79b3bb2eb48564d220c1b7b21e6623f62c6",
       "estado": "anexo_ausente_na_fonte_textual",
       "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
       "evidencia": {

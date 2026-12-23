@@ -72,7 +72,8 @@ class SituacaoDaNota(unittest.TestCase):
 
     def test_situacoes_da_fonte_sem_a_marca(self):
         for situacao, marca in (("Revogação por Consolidação", "revogada: true"), ("Inconstitucional", "vigente_fonte: false"),
-                                ("Tornado(a) sem efeito", "vigente_fonte: false"), ("Efeitos cessados", "vigente_fonte: false")):
+                                ("Tornado(a) sem efeito", "vigente_fonte: false"), ("Efeitos cessados", "vigente_fonte: false"),
+                                ("Reeditada com alteração", "vigente_fonte: false"), ("Convertida em Lei", "vigente_fonte: false")):
             novo = s.com_a_situacao(arquivo("Texto.", f'situacao: "{situacao}"', "revogada: null"))
             self.assertIn("\n" + marca + "\n---\n", novo)
             self.assertTrue(catalogo_site.sem_vigor(catalogo_site.ler_cabecalho(novo)[0]))
