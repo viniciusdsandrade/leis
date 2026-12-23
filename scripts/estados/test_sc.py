@@ -170,5 +170,75 @@ class Releitura(unittest.TestCase):
         self.assertIn("baixado_em: 2026-12-03\n---\n# LEI Nº 1\n\n", texto)
 
 
+class PaginaComQuadro(unittest.TestCase):
+    """Desde outubro de 2026 a página do ato só tem a ficha, e o texto vem no quadro /documento."""
+    PAGINA = ('<html><head><meta property="og:title" content="DECRETO Nº 1773, DE 26 DE OUTUBRO DE 2026"/></head><body><span>Carregando documento…</span>'
+              '<iframe src="/ato-normativo/54600/documento" class="d-block" title="Texto do ato"></iframe><aside><div class="ato-dados"><section>'
+              '<h2>Ementa</h2><p class="ato-dados-ementa">Declara de utilidade pública os imóveis &amp; benfeitorias que menciona.</p></section><section><dl>'
+              '<dt>Data</dt><dd>26/10/2026</dd><dt>Vigência</dt><dd><div><span> <!-- -->27/10/2026</span><span> - </span><span>atual</span></div></dd>'
+              '<dt>Publicação</dt><dd><span><a href="https://portal.doe.sea.sc.gov.br/22869.pdf">DOE Nº 22869 27/10/2026 pág. 5<span></span></a></span></dd>'
+              '</dl></section></div></aside></body></html>')
+    DOCUMENTO = ('<html><head></head><body><p>DECRETO Nº 1.773, DE 26 DE OUTUBRO DE 2026</p><p>O GOVERNADOR DO ESTADO DE SANTA CATARINA, DECRETA:</p>'
+                 '<p>Art. 1º Ficam declarados de utilidade pública os imóveis atingidos pela faixa de domínio.</p></body></html>')
+
+    def processar(self, respostas):
+        pedidos, gravados = [], []
+
+        def get(url, timeout=0):
+            pedidos.append(url[len(sc.BASE):])
+            return respostas.get(pedidos[-1], (404, b"", ""))
+        with tempfile.TemporaryDirectory() as raiz, mock.patch.object(sc, "RAIZ_ESTADUAIS", raiz), mock.patch.object(sc.rede, "get", get), \
+                mock.patch.object(sc, "caminhos", lambda uf, *partes: (os.path.join(raiz, *partes) + ".md", os.path.join(raiz, *partes))), \
+                mock.patch.object(sc, "gravar", lambda md, fonte, bruto, meta, corpo: gravados.append((os.path.basename(md), bruto, dict(meta), corpo))):
+            return sc.processar(54600), pedidos, gravados
+
+    def test_o_texto_vem_do_quadro_e_os_campos_da_ficha(self):
+        html = "text/html; charset=utf-8"
+        (situacao, _), pedidos, gravados = self.processar({"/ato-normativo/54600": (200, self.PAGINA.encode(), html),
+                                                           "/ato-normativo/54600/documento": (200, self.DOCUMENTO.encode(), html)})
+        self.assertEqual((situacao, pedidos), ("ok", ["/ato-normativo/54600", "/ato-normativo/54600/documento"]))
+        nome, bruto, meta, corpo = gravados[0]
+        self.assertEqual((nome, bruto), ("dec-1773-2026-id54600.md", self.DOCUMENTO.encode()))
+        self.assertEqual((meta["numero"], meta["data"], meta["data_publicacao"], meta["publicacao"]),
+                         ("1773", "2026-10-26", "2026-10-27", "DOE Nº 22869 27/10/2026 pág. 5"))
+        self.assertEqual(meta["ementa"], "Declara de utilidade pública os imóveis & benfeitorias que menciona.")
+        self.assertIn("faixa de domínio", corpo)
+        self.assertNotIn("Carregando", corpo)
+
+    def test_o_quadro_que_nao_responde_e_falha(self):
+        (situacao, falha), _, gravados = self.processar({"/ato-normativo/54600": (200, self.PAGINA.encode(), "text/html; charset=utf-8")})
+        self.assertEqual((situacao, falha["http"], gravados), ("sem_texto", 404, []))
+
+    def test_o_quadro_com_o_documento_de_outro_ato(self):
+        html, outro = "text/html; charset=utf-8", self.DOCUMENTO.replace("1.773, DE 26 DE OUTUBRO DE 2026", "656, DE 7 DE JANEIRO DE 1998")
+        (situacao, falha), _, gravados = self.processar({"/ato-normativo/54600": (200, self.PAGINA.encode(), html),
+                                                         "/ato-normativo/54600/documento": (200, outro.encode(), html)})
+        self.assertEqual((situacao, gravados), ("sem_texto", []))
+        self.assertIn("outro ato: DECRETO Nº 656", falha["motivo"])
+
+    def test_os_atos_que_a_ficha_diz_alterados(self):
+        grupo = ('<section class="relacionamentos-grupo"><button><span class="flex-grow-1">{}</span></button><ul><li>'
+                 '<a href="/ato-normativo/{}">LEI</a></li></ul></section>')
+        pagina = grupo.format("Altera Documento", 10) + grupo.format("Revoga Parcialmente Documento", 11) + grupo.format("Regulamenta", 12) + grupo.format("Alterado por", 13)
+        self.assertEqual(sc.alterados(pagina), {"10", "11"})
+        self.assertEqual(sc.alterados(pagina, "Revoga Documento"), set())
+        self.assertEqual(sc.alterados(grupo.format("Revoga Documento", 14), "Revoga Documento"), {"14"})
+
+    def test_a_revogacao_que_so_o_ato_novo_diz(self):
+        def ato(numero, corpo="x"):
+            return f'---\ntitulo: "D"\ntipo: "Decreto"\nnumero: "{numero}"\ndata: 2026-10-16\n---\n# DECRETO\n\n{corpo}\n'
+        novo = ato("1760", "**Art. 3º** Vigora na data da publicação.\n\n**Art. 4º** Ficam revogados:\n\nI – os itens 5 e 7 do art. 18 do Decreto nº 4.196, de 1994;"
+                           "\n\nII – o Decreto nº 1.380, de 2021; e\n\nIII – o Decreto nº 50, de 2023.\n\n**Art. 5º** Fica mantido o Decreto nº 60, de 2023.")
+        self.assertEqual(sc.nota_de_revogacao(novo, ato("1.380")), "Revogado pelo Decreto 1.760/2026")
+        self.assertEqual(sc.nota_de_revogacao(novo, ato("50")), "Revogado pelo Decreto 1.760/2026")
+        self.assertEqual(sc.nota_de_revogacao(ato("1820", "**Art. 71.** Fica revogado o Decreto nº 1.306, de 2025.\n\nFlorianópolis, 26 de novembro." + "\n\nTabela" * 900),
+                                              ato("1.306")), "Revogado pelo Decreto 1.820/2026")
+        for numero in ("4.196", "380", "60"):
+            self.assertEqual(sc.nota_de_revogacao(novo, ato(numero)), "", numero)
+
+    def test_a_pagina_antiga_nao_tem_painel(self):
+        self.assertEqual(sc.informacoes(self.DOCUMENTO), {})
+
+
 if __name__ == "__main__":
     unittest.main()
