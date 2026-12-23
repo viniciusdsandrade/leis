@@ -1,20 +1,20 @@
 # Progresso
 
-Gerado em 23/12/2026 12:44:15 (America/Recife). Escopo: `scripts/plano.py`.
+Gerado em 23/12/2026 12:51:34 (America/Recife). Escopo: `scripts/plano.py`.
 
 Percentuais usam somente documentos e metas das séries com universo estimado ou contado. Séries sem meta ficam fora do cálculo. Cada série contribui até sua própria meta. Volume não comprova integralidade das fontes ou qualidade das conversões.
 
-**1.641.378 documentos · 1.485.675 / ~12.915.029 nas séries com meta (11.5%) · 29.897 sem meta**
+**1.633.128 documentos · 1.477.439 / ~12.915.029 nas séries com meta (11.4%) · 29.897 sem meta**
 
 ![progresso](progresso.svg)
 
-Há 70.888 pendências de integralidade registradas em [registro auditável](scripts/dados/pendencias-integralidade-publicadas/), um arquivo por pasta do acervo. Esses documentos ficam fora da contagem até validação; seus textos e histórico são preservados.
+Há 79.138 pendências de integralidade registradas em [registro auditável](scripts/dados/pendencias-integralidade-publicadas/), um arquivo por pasta do acervo. Esses documentos ficam fora da contagem até validação; seus textos e histórico são preservados.
 
 ## Fase 1 — legislação federal e leis estaduais
 
 Planalto, Senado, Câmara e assembleias.
 
-547.275 documentos · 541.302 / ~587.430 nas séries com meta (92.1%) · 0 sem meta
+539.025 documentos · 533.066 / ~587.430 nas séries com meta (90.7%) · 0 sem meta
 
 ### Constituição Federal
 
@@ -29,25 +29,25 @@ Planalto, Senado, Câmara e assembleias.
 
 ### Leis federais
 
-29.606 / ~29.644 documentos (99.9%)
+27.312 / ~29.644 documentos (92.1%)
 
 | | Tipo de norma | Tem | Meta | Pasta | Fonte |
 | :-: | --- | ---: | ---: | --- | --- |
-| 🟦 | Leis ordinárias, numeradas e não numeradas (1822–hoje) | 16.847 | 16.883 | `federal/leis-ordinarias` | Senado (índice) + normas.leg.br (texto) |
-| ✅ | Leis complementares | 244 | 244 | `federal/leis-complementares` | normas.leg.br |
+| 🟦 | Leis ordinárias, numeradas e não numeradas (1822–hoje) | 14.853 | 16.883 | `federal/leis-ordinarias` | Senado (índice) + normas.leg.br (texto) |
+| 🟦 | Leis complementares | 243 | 244 | `federal/leis-complementares` | normas.leg.br |
 | ✅ | Atos complementares (1965–1978) | 105 | 105 | `federal/atos-complementares` | Senado (legis.senado.leg.br) |
 | ✅ | Leis delegadas (série encerrada) | 13 | 13 | `federal/leis-delegadas` | normas.leg.br |
 | ✅ | Leis constitucionais da Carta de 1937 (1938–1946) | 21 | 21 | `federal/leis-constitucionais` | https://www.planalto.gov.br/ccivil_03/LEIS/LCT/Quadro_Lct.htm |
-| 🟦 | Decretos-leis (série encerrada em 1988) | 12.376 | 12.378 | `federal/decretos-lei` | normas.leg.br |
+| 🟦 | Decretos-leis (série encerrada em 1988) | 12.077 | 12.378 | `federal/decretos-lei` | normas.leg.br |
 
 ### Atos do Congresso
 
-42.411 documentos · 42.379 / ~42.484 nas séries com meta (99.8%) · 0 sem meta
+41.851 documentos · 41.833 / ~42.484 nas séries com meta (98.5%) · 0 sem meta
 
 | | Tipo de norma | Tem | Meta | Pasta | Fonte |
 | :-: | --- | ---: | ---: | --- | --- |
-| 🟦 | Decretos legislativos (os do Poder Legislativo desde 1828) | 25.925 | 26.011 | `federal/decretos-legislativos` | normas.leg.br + Senado |
-| ✅ | Medidas provisórias (originais e reedições) | 7.511 | 7.497 | `federal/medidas-provisorias` | Planalto + normas.leg.br |
+| 🟦 | Decretos legislativos (os do Poder Legislativo desde 1828) | 25.894 | 26.011 | `federal/decretos-legislativos` | normas.leg.br + Senado |
+| 🟦 | Medidas provisórias (originais e reedições) | 6.982 | 7.497 | `federal/medidas-provisorias` | Planalto + normas.leg.br |
 | ✅ | Resoluções do Senado Federal | 6.596 | 6.578 | `federal/resolucoes-senado` | normas.leg.br |
 | 🟦 | Resoluções da Câmara dos Deputados | 2.285 | 2.300 | `federal/resolucoes-camara` | camara.leg.br |
 | 🟦 | Resoluções do Congresso Nacional e da Revisão Constitucional | 91 | 95 | `federal/resolucoes-congresso` | normas.leg.br |
@@ -55,22 +55,22 @@ Planalto, Senado, Câmara e assembleias.
 
 ### Decretos do Executivo federal
 
-150.492 / ~165.923 documentos (90.7%)
+145.096 / ~165.923 documentos (87.4%)
 
 | | Tipo de norma | Tem | Meta | Pasta | Fonte |
 | :-: | --- | ---: | ---: | --- | --- |
-| 🟦 | Decretos numerados (1834–hoje, todas as séries) | 134.970 | 149.346 | `federal/decretos` | normas.leg.br + Planalto |
-| 🟦 | Decretos não numerados (1808–hoje) | 15.316 | 16.049 | `federal/decretos-nao-numerados` | Planalto + Senado |
+| 🟦 | Decretos numerados (1834–hoje, todas as séries) | 132.355 | 149.346 | `federal/decretos` | normas.leg.br + Planalto |
+| 🟦 | Decretos não numerados (1808–hoje) | 12.535 | 16.049 | `federal/decretos-nao-numerados` | Planalto + Senado |
 | 🟦 | Alvarás, cartas, manifestos e proclamações da Corte (1808–1837) | 186 | 508 | `federal/alvaras-e-cartas` | Senado (legis.senado.leg.br) |
 | ✅ | Regulamentos consolidados (RIR, RIPI, Aduaneiro, RPS, PAF) | 20 | 20 | `federal/regulamentos` | Planalto |
 
 ### Tratados internacionais
 
-3.091 documentos · 3.080 / ~5.680 nas séries com meta (54.2%) · 0 sem meta
+2.720 documentos · 2.709 / ~5.680 nas séries com meta (47.7%) · 0 sem meta
 
 | | Tipo de norma | Tem | Meta | Pasta | Fonte |
 | :-: | --- | ---: | ---: | --- | --- |
-| 🟦 | Decretos de promulgação de tratados | 2.930 | 4.000 | `tratados/decretos-de-promulgacao.json` | normas.leg.br + Planalto |
+| 🟦 | Decretos de promulgação de tratados | 2.559 | 4.000 | `tratados/decretos-de-promulgacao.json` | normas.leg.br + Planalto |
 | 🟦 | Tratados de direitos humanos (status constitucional/supralegal) | 12 | 40 | `tratados/direitos-humanos` | MRE + Planalto |
 | 🟦 | Convenções da OIT ratificadas | 98 | 100 | `tratados/oit` | ilo.org + MTE |
 | ✅ | Acordos de bitributação | 51 | 40 | `tratados/bitributacao` | RFB |

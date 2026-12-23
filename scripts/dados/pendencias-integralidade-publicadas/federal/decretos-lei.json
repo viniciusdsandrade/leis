@@ -1,0 +1,4572 @@
+{
+  "data": "2026-12-23",
+  "criterio": "Textos preservados; integralidade não validada. Pendências não contam para progresso até revisão com fonte complementar. Estado conservador não afirma ausência definitiva.",
+  "pendentes": [
+    {
+      "path": "federal/decretos-lei/1938/del-1023-a-1938-12-31.md",
+      "sha256_md": "892aa3b649a54e0b6f64263d1890f5485be4178582022e1c41d407a3dc291f9d",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1938-12-31;1023-a",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1938/del-204-1938-01-25.md",
+      "sha256_md": "17bf9e44ebb259d659c75be7bb97f9ab74df310a94c18bb4b13ae754984da703",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1938-01-25;204",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1938/del-301-1938-02-24.md",
+      "sha256_md": "085ce30d1dd5ed4e94fd6d398a01ecc3ad0cd5ad4c71d670d373076ec6354af4",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1938-02-24;301",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "Anexo"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1938/del-466-1938-06-04.md",
+      "sha256_md": "c838ed3b93422c941f56f6524bc133a78fa31c94324bf65191de83b085b12e1e",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1938-06-04;466",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1938/del-476-1938-06-08.md",
+      "sha256_md": "72f7f2361b40f2806ced7cbf93e2656be9591f0ce10ed45e87fa9f42511d65f6",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1938-06-08;476",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1938/del-611-1938-08-11.md",
+      "sha256_md": "fea7ced5bc3c2f32346548f39bfebd300470073b5281ff9d1c1ceae45194132a",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1938-08-11;611",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1938/del-739-1938-09-24.md",
+      "sha256_md": "05223ec8a6f5360cade07aa67ac59b4316c904cfab0bb6f428904aabc133dc6f",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://www.planalto.gov.br/ccivil_03/decreto-lei/1937-1946/del0739.htm",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO",
+            "ANEXO",
+            "ANEXO",
+            "ANEXO",
+            "ANEXO",
+            "ANEXO",
+            "ANEXO",
+            "ANEXO",
+            "ANEXO",
+            "ANEXO",
+            "ANEXO",
+            "ANEXO",
+            "ANEXO",
+            "ANEXO",
+            "ANEXO",
+            "ANEXO",
+            "ANEXO",
+            "ANEXO",
+            "ANEXO",
+            "ANEXO",
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1938/del-765-1938-10-05.md",
+      "sha256_md": "7b1ac0944edcd7286e65711ee238fc4ab11dc9d4fcc7bb05898bb6c1d585936d",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1938-10-05;765",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1938/del-893-1938-11-26.md",
+      "sha256_md": "b62d39b2bc965b8784e5460ccb7c0ff3cedcb41079221ee5466868dac4e46306",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1938-11-26;893",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1938/del-968-1938-12-21.md",
+      "sha256_md": "2b8c1fa8a248309ebe860f8dffae0e1ed661e5e2240ebe07e512118d33e57783",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1938-12-21;968",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1939/del-1461-1939-07-29.md",
+      "sha256_md": "df1ac5043cd63448e84fb731bdf75c0e62ad85ce0a425721955209388759e10e",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1939-07-29;1461",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1939/del-1485-1939-08-03.md",
+      "sha256_md": "6c16a2a3aab293f9b2804fabd229ad3eadb66b83283ce441f3085fa1b96b8176",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1939-08-03;1485",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1939/del-1488-1939-08-04.md",
+      "sha256_md": "304614445c022c3d903059837dd0d6a16ab3078ca68f5955b9ea2102a40f4b65",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1939-08-04;1488",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1939/del-1489-1939-08-04.md",
+      "sha256_md": "9ee38807560d034eb340c91f05a35e5cae9fdee4a5c71b399a4a9e17a31db693",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1939-08-04;1489",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1939/del-1492-1939-08-04.md",
+      "sha256_md": "f33fa123648a99c37fbe2dd7f795ca2b5528425d2392703dfd2ee347c12c1cec",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1939-08-04;1492",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1939/del-1513-1939-08-16.md",
+      "sha256_md": "c8f499cba48bec8908132d41a48388bdb692a26cba11daa40fd9f7f17d9cdf0b",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1939-08-16;1513",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1939/del-1568-1939-09-06.md",
+      "sha256_md": "b3eee2484f9c2a932c2dfd5a6d550e9c9dd49477f8030ed1f33eb76e9afa06e4",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1939-09-06;1568",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1939/del-1711-1939-10-27.md",
+      "sha256_md": "64007386b07bb322481132c558ec169a80615c386a0ecb63a3dbef82562d4033",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1939-10-27;1711",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1939/del-1753-1939-11-09.md",
+      "sha256_md": "37b3edeb778749c0ac4a91b238d498f8f9f67dad1590e387683519377c6133b0",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1939-11-09;1753",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1939/del-1763-1939-11-10.md",
+      "sha256_md": "036a5d15ea2ba8406ee13bb71b80a561826d76de6e5a15b2f249944bdb8ba4f4",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1939-11-10;1763",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1939/del-1804-1939-11-24.md",
+      "sha256_md": "45ac1bd1dad627df11e7033702ace5e734bc7611b96e7096a8ae52ee2b80f6a8",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1939-11-24;1804",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1939/del-1847-1939-12-07.md",
+      "sha256_md": "d3962aae280508dd53e0dfb1c565403db1184eede8768a091663455e710a432b",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1939-12-07;1847",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1940/del-1954-1940-01-09.md",
+      "sha256_md": "06e9c6d815a5cca87bf977efc173c9e68c43c27d2840a19ff44c70713f10e7dd",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1940-01-09;1954",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1940/del-1972-1940-01-19.md",
+      "sha256_md": "1055c7c286d4872792129d25d285b1e96010dc042c9a837624084d805068dee0",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1940-01-19;1972",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1940/del-2010-1940-02-09.md",
+      "sha256_md": "4c7e5083fdd502551ce67c0983f88b694f60bcf735f993b25f4c2e0c52d90783",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1940-02-09;2010",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1940/del-2069-1940-03-07.md",
+      "sha256_md": "dd32d639cc8219b6461321da51d077e970f4d945dbeac166e0d4957dd9bbb621",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1940-03-07;2069",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1940/del-2166-1940-05-06.md",
+      "sha256_md": "c6de2167bde265b663928de3ed5f3bff4f2adf9a46e085625d38c9613ac8ea88",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1940-05-06;2166",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1940/del-2182-1940-05-09.md",
+      "sha256_md": "a65291089934a4e7d924ef5de8bb4cf1e4b15e62ee9470c06e11273bd82564e1",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1940-05-09;2182",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1940/del-2186-1940-05-13.md",
+      "sha256_md": "34e9c85b85204323a393a6a72d3c1c65b6b018304dbcc326b215a8fbe96bda02",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1940-05-13;2186",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1940/del-2207-1940-05-20.md",
+      "sha256_md": "e731dc94d901ca9a436680307264def2b66d6e292f5bc944a3dfadb0b92b288b",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1940-05-20;2207",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1940/del-2224-1940-05-23.md",
+      "sha256_md": "f4d27bf81e6162834e99cea429f18d9a2d5f50d46c4a3709c718603fb5aced60",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1940-05-23;2224",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1940/del-2268-1940-06-03.md",
+      "sha256_md": "447f81486014d03720a30576c6dc2c49f32ee95f3ef5986e6450e00f97d42b67",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1940-06-03;2268",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1940/del-2318-1940-06-19.md",
+      "sha256_md": "62c69f31d4753e17ebe4bea697793e0f6a9c7f87c162e3a33fe3adb94151a64c",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1940-06-19;2318",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1940/del-2352-1940-06-29.md",
+      "sha256_md": "10cd332f17fa0fca1ee4ac30bea9408fca09de9e5e70aeffebeac16c5c359af6",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1940-06-29;2352",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO",
+            "ANEXO",
+            "ANEXO",
+            "ANEXO",
+            "ANEXO",
+            "ANEXO",
+            "ANEXO",
+            "ANEXO",
+            "ANEXO",
+            "ANEXO",
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1940/del-2412-1940-07-16.md",
+      "sha256_md": "71d9fa46d9804433ba232416bb84afafab33ae856c4ac90424c0d1d773d66c8d",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1940-07-16;2412",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1940/del-2416-1940-07-17.md",
+      "sha256_md": "bdc0b2ee677c0e06b4ad9b331c077e64f5c14c7aa51e04a31bc6660d4b818c2c",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1940-07-17;2416",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO",
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1940/del-2441-1940-07-23.md",
+      "sha256_md": "e03d5f485f1e4b671d38f423d9587c222a6535fc1001362619fd67a46c1d4e06",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1940-07-23;2441",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1940/del-2475-1940-08-05.md",
+      "sha256_md": "c1c2d41b41cfd418faefd8d9e07a92c1fdeb569e660538076fb0cdde85bc71b2",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1940-08-05;2475",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1940/del-2522-1940-08-23.md",
+      "sha256_md": "897bb3c96ddbeda43e5ae453a94d7fcbc5e8fc4ef0b6b7c84f8d2c0b61d847ad",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1940-08-23;2522",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1940/del-2523-1940-08-23.md",
+      "sha256_md": "e09c65158c671a70f789afeeb99567f4c9016a233f25d88af410c9542c84827b",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1940-08-23;2523",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1940/del-2649-1940-10-01.md",
+      "sha256_md": "c236c62604833cd6e42a01cba5ed1e8ff27c525de4156e92c1b75f323c53e923",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1940-10-01;2649",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1940/del-2651-1940-10-01.md",
+      "sha256_md": "2d09fc303b204a8666e3634f08a5195fd1d239865acfb6d6c4058e4dcf007815",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1940-10-01;2651",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1940/del-2655-1940-10-02.md",
+      "sha256_md": "f4ee9279b4ca574894fd9939fb851efcf96850b5e099883dfa153feb389efeb3",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1940-10-02;2655",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1940/del-2678-1940-10-07.md",
+      "sha256_md": "fb7ca644828e59accd3fdfb04825828adec6eb00fb596eb9ee92189e960d3897",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1940-10-07;2678",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1940/del-2773-1940-11-11.md",
+      "sha256_md": "435e8e3b1816b248e5b47c7e2ffc152d394a080a4f7eaf08a4ec1092d0ed73a8",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1940-11-11;2773",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO",
+            "ANEXO",
+            "ANEXO",
+            "ANEXO",
+            "ANEXO",
+            "ANEXO",
+            "ANEXO",
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1940/del-2874-1940-12-16.md",
+      "sha256_md": "bb219e5f426d1f69506237b67ba8e5d8827cf829d5b4442ea68890e3800ef379",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1940-12-16;2874",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1940/del-2900-1940-12-24.md",
+      "sha256_md": "55563db71d6055e78043e5da4aa68da32ccfb5a86e45dec570586ab226e02a43",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1940-12-24;2900",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1940/del-2901-1940-12-24.md",
+      "sha256_md": "7672f7a7b0fb7a15d8396a5d937c677fefd2c697791bd866a419c7b138dd2dea",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1940-12-24;2901",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1940/del-2903-1940-12-24.md",
+      "sha256_md": "04fe9e676ba98691a9f25f5d01d8c298be80d8cc1a879cb5dac1a44647426879",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1940-12-24;2903",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1940/del-2904-1940-12-24.md",
+      "sha256_md": "10974377885d9aa5a22b4c4d334bdf75da9e30d73521d6c3566eb2c8bd23b87f",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1940-12-24;2904",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1940/del-2910-1940-12-26.md",
+      "sha256_md": "a7d6a12f6e2a69ed36261bf7056781a0d4e14b4faa770591918d85ccba069001",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1940-12-26;2910",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1941/del-2957-1941-01-17.md",
+      "sha256_md": "d053204e394cfb7cdb35ea870e0f79ce45e81d810fe15df58fa5e5afbd2bb1cb",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1941-01-17;2957",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1941/del-2963-1941-01-20.md",
+      "sha256_md": "f18c739862ec1458db042815e4a069eaf55418217f2ca97700f68a09067e66c6",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1941-01-20;2963",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1941/del-2964-1941-01-20.md",
+      "sha256_md": "112e1d278715f4b77180092a83935a971f5ffa8e7323fdad17fd20fc45931e2b",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1941-01-20;2964",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1941/del-2994-1941-01-28.md",
+      "sha256_md": "affcb6a94e0c0bcdfbcaa44212b17a18b3a53f8b36ad8a238ae4cea9dcd80490",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1941-01-28;2994",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1941/del-3016-1941-02-01.md",
+      "sha256_md": "62334e47a6abbfd22fcef4e8aff95e9193fa99055392961167504378b2ade0ef",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1941-02-01;3016",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1941/del-3043-1941-02-11.md",
+      "sha256_md": "9c6fa55c4c30f6a418eb2a5ff3ce8d2a2adf944f2e5b373d69890f1743242d51",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1941-02-11;3043",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1941/del-3072-1941-02-21.md",
+      "sha256_md": "26e311e00a2c2518550b357f3ab734a5441ab2f03356a1abd6052f4bec4b8fcb",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1941-02-21;3072",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1941/del-3073-1941-02-21.md",
+      "sha256_md": "72271b3b1468226896f32867f381b0e40857689680fd5ed4b09047a7868af6cb",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1941-02-21;3073",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1941/del-3082-1941-02-28.md",
+      "sha256_md": "0c800e17fe875953fa4d473e1b95853bc3397d6c6e2162f7c3bc99f5543e8381",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1941-02-28;3082",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1941/del-3083-1941-02-28.md",
+      "sha256_md": "df4c16f45e5524fb2843cccafdd6ada27d72933e27e7ae1c92b4aad2a0615a0d",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1941-02-28;3083",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1941/del-3151-1941-03-27.md",
+      "sha256_md": "476e9693551d650a06243de20d7350c2eb74649d5f70fb334474c74c2ab6ae36",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1941-03-27;3151",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1941/del-3153-1941-03-27.md",
+      "sha256_md": "1d2126b7fc70d95ac4c683f0c5090b7ba044b5e651902f994e718b40bcea654b",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1941-03-27;3153",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1941/del-3239-1941-05-07.md",
+      "sha256_md": "858e475d2188285c1ea1e3b43945227dc569061bfb9f4d669bd609c85d2d00d9",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1941-05-07;3239",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1941/del-3265-1941-05-12.md",
+      "sha256_md": "432122af07e9c7f8301faefae20ad62c89015d381733c2dd531387a5ec55db46",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1941-05-12;3265",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1941/del-3347-1941-06-12.md",
+      "sha256_md": "050adce42567cfab65a53c0a5b7c17aa75cda258aebb743f94abdfedbdbc9dca",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1941-06-12;3347",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1941/del-3422-1941-07-12.md",
+      "sha256_md": "ed117f12f062d1ffc9b22d9a48837df47a7c6ad9677404e2c0516448f2a1ead1",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1941-07-12;3422",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1941/del-3425-1941-07-15.md",
+      "sha256_md": "287d49808d711e8773cd093aa935409f1c7f68ce098eb9e8207a5d8cb8d8ca44",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1941-07-15;3425",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1941/del-3426-1941-07-16.md",
+      "sha256_md": "e6cfad9978bd4346964fc03b46053c3ecd1373e422824d7c8c920e795e0b6c6b",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1941-07-16;3426",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1941/del-3441-1941-07-18.md",
+      "sha256_md": "b326bc001642ef131705a6d99010bb513bfb018540f0d144376299d761ffc228",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1941-07-18;3441",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1941/del-3442-1941-07-18.md",
+      "sha256_md": "643f78b33e047cb0b788fc83a72d055f089dd67f741a336516c4487ec856c24b",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1941-07-18;3442",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1941/del-3484-1941-08-11.md",
+      "sha256_md": "661d9051bd7e6615a65ee10a9512267809b41094c7b18b1c89a60ec751131dcf",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1941-08-11;3484",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1941/del-3550-1941-08-25.md",
+      "sha256_md": "dcf044ae8b085e27f1aa1fbc54027e9148034cc2c070792da01541e03bf80155",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1941-08-25;3550",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1941/del-3680-1941-10-02.md",
+      "sha256_md": "6888cf053084411b695d7d72832ffc2529ac3b65fe7322dc718680f45f9ad943",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1941-10-02;3680",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1941/del-3707-1941-10-14.md",
+      "sha256_md": "64eaa9b4a9bed25e2512490d18c12a6b8ce0253ee4535684a25fb37285d0ae16",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1941-10-14;3707",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1941/del-3731-1941-10-18.md",
+      "sha256_md": "8d8756e59abe808eb22178c3942171c4ab9f0990b4da8778942b5e16c78fdd07",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1941-10-18;3731",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1941/del-3759-1941-10-25.md",
+      "sha256_md": "310d475fdcb2b7b0ec5e78ede1ff66211ebc6508e4bd9a7b68ac366936c2342a",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1941-10-25;3759",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO",
+            "ANEXO",
+            "ANEXO",
+            "ANEXO",
+            "ANEXO",
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1941/del-3761-1941-10-25.md",
+      "sha256_md": "76648f4e0cd00d473752365b3bd6e838aa3e4a261b2edbdedc720e814b14e74c",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1941-10-25;3761",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1941/del-3800-1941-11-06.md",
+      "sha256_md": "9bcd157b661bc2fdce71df8f096113c4ccc4d2e58b6045a1a0e546c24403c8d6",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1941-11-06;3800",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1941/del-3804-1941-11-06.md",
+      "sha256_md": "9e14d85a58204b3b5520a94a42eb9d3f3a18568ccb6f36d69a9990eeb5a447d2",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1941-11-06;3804",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1941/del-3858-1941-11-21.md",
+      "sha256_md": "fa634bcba5c24e7ae2db58974b6120d7b417cf5d36ac5fe2c9fdc0132cc2ae7d",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1941-11-21;3858",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO",
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1941/del-3870-1941-11-29.md",
+      "sha256_md": "eaa643585278e0310f574e081808b3d2059568ff4f7c529a48a093d579241bae",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1941-11-29;3870",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1941/del-3898-1941-12-05.md",
+      "sha256_md": "692661cfda54f55c2e27fb691783cf667f22fef215b74906934f6b8f1d5349e9",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1941-12-05;3898",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1941/del-3907-1941-12-08.md",
+      "sha256_md": "47f2e6c9174b562be678c06f8722fcae748f9abd0e99302e61564a2eb3a51b3b",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1941-12-08;3907",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1941/del-3941-1941-12-16.md",
+      "sha256_md": "d1409d64c2dc4b47d546afc3437c669d3c01ad6d0e23daebf7998c750b6d271f",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1941-12-16;3941",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1942/del-4054-1942-01-27.md",
+      "sha256_md": "2b5d0cf060db2272a0f9dd3ea3cc4aef65fe4ea93d78e3b1217486451fb43a9c",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1942-01-27;4054",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1942/del-4069-1942-01-29.md",
+      "sha256_md": "8ca3c09a4f7581fdbd6b8a794a05904eb4f74913d0cbcd81267ca3ca1d4a695e",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1942-01-29;4069",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1942/del-4099-1942-02-06.md",
+      "sha256_md": "1e730f6a232db6ccca7d24d4bc94fa28da3b5fa1cafddcddd08d63518bf4fafc",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1942-02-06;4099",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1942/del-4274-1942-04-17.md",
+      "sha256_md": "72a043129834876cf5288f3b37faca9caba3254db6c88a8e5118cb9d90132171",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1942-04-17;4274",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO",
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1942/del-4391-1942-06-18.md",
+      "sha256_md": "84b30bc389d812f6bdf08807b30f89a9eef17bfff3222ec96b7a83acb92f6a0d",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1942-06-18;4391",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1942/del-4401-1942-06-24.md",
+      "sha256_md": "0071ce08901b89a1f911dd487fe2986745952ff1b08e32999434f05912f85bb6",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1942-06-24;4401",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1942/del-4420-1942-06-29.md",
+      "sha256_md": "1adaeb699f0329aeb1dacf0f1271d6d8eeea86236ac9552296754043de1b1e2d",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1942-06-29;4420",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1942/del-4490-1942-07-17.md",
+      "sha256_md": "52e768aafaf4f6727c7c261439b41f8001ba8e17e2923748b0699d3d4b0a64c3",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1942-07-17;4490",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1942/del-4575-1942-08-12.md",
+      "sha256_md": "4d288e70cb82bf97ac03c84339a2ccc6524b39bb2a9156962c2cd6539cc5e861",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1942-08-12;4575",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1942/del-4619-1942-08-26.md",
+      "sha256_md": "0ae26c9a38b6e06bebe53a01ed69441291286da22722d67b363c191b7559aa2b",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1942-08-26;4619",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1942/del-4655-1942-09-03.md",
+      "sha256_md": "89535ece0f42428eb2ea184a2099fb05632a8ef00ff4d6e56dc231edbe6e89aa",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1942-09-03;4655",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO",
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1942/del-4763-1942-09-30.md",
+      "sha256_md": "19952684bf328bcc2ff163a2c0cd971e0be48a9be1aae2cb6fffcbd5f7d3d20e",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1942-09-30;4763",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1942/del-4863-1942-10-23.md",
+      "sha256_md": "09825db155c9510a63a8af903fb2393c793ccbb4e23d3934a73ba537b6e8f674",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1942-10-23;4863",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1942/del-4877-1942-10-26.md",
+      "sha256_md": "e0cbb22f65929053cf39bb088e5c009577ba7f438e1ef84630115d3277d35092",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1942-10-26;4877",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1942/del-4981-1942-11-20.md",
+      "sha256_md": "3e1e6a7c79082e63687122656e6bedbc2d2ab2583149796009faa39d9f67072b",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1942-11-20;4981",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1942/del-4988-1942-11-23.md",
+      "sha256_md": "aa777938a5e34caebb56d17942cc80c628fc78f5110b3b2758fb8e7ea2124986",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1942-11-23;4988",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1943/del-5202-1943-01-18.md",
+      "sha256_md": "1bc83fd9459825022671e001dfb2a0a33024d560687b7ef94fdd2f97e57130db",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1943-01-18;5202",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1943/del-5209-1943-01-20.md",
+      "sha256_md": "2f57e6b989820eaa0eb3f14d2f96a6fc69bbc1183d49faab5a182f1448e21cd0",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1943-01-20;5209",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1943/del-5309-1943-03-09.md",
+      "sha256_md": "dcc418f3be3fc4a068854a1a1133caf5c2f8ec26f7797bffb4389a46400c021e",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1943-03-09;5309",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1943/del-5389-1943-04-12.md",
+      "sha256_md": "e51f241df6196aefbf0d7ca7bfb5dd1a7d26038f5d30e3ad16a6ddfbf876a4e3",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1943-04-12;5389",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1943/del-5391-1943-04-12.md",
+      "sha256_md": "9de5e0fd8825ebc993626b070bfd120ee1cd8fab1f1384e574e764c0449060f6",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1943-04-12;5391",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1943/del-5393-1943-04-12.md",
+      "sha256_md": "ca18ec4430215835c1bb691ea0c9e014f0535d746f88814f37f2c6262982d795",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1943-04-12;5393",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1943/del-5395-1943-04-12.md",
+      "sha256_md": "03d3b5c26aa168959ea462b1c9ce20080a4ceacf5a0f128bdf478484a72bdc6d",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1943-04-12;5395",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1943/del-5396-1943-04-12.md",
+      "sha256_md": "6db46d3dc9072532677e9413ff56ab288ddfc541ede278b137df7e3e69340e69",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1943-04-12;5396",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1943/del-5397-1943-04-12.md",
+      "sha256_md": "9d0addd3165088260664676b084061b66aa8f8c8509f483b5cd7d16b156cbd31",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1943-04-12;5397",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1943/del-5482-1943-05-13.md",
+      "sha256_md": "14d06a38dcec514bb6da8182894fc8850a61a1b517e7c80c6add4c6ffec88057",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1943-05-13;5482",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1943/del-5505-1943-05-20.md",
+      "sha256_md": "6c18f105705aeef3c9ec5a8d837a331e66d478565cea4251530ba495d3efe681",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1943-05-20;5505",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1943/del-5621-1943-06-24.md",
+      "sha256_md": "eb3d9721532ce8766867854f8a1ca41102ab6b12071d30a91547924b22771e03",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1943-06-24;5621",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1943/del-5830-1943-09-17.md",
+      "sha256_md": "d80ee3acca2896ad6a5ff382b1c98fe8df1bbec8250d5258afeeea7daf2167dd",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1943-09-17;5830",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1943/del-5831-1943-09-17.md",
+      "sha256_md": "1a93ca28605c54be0b5eaaf04f6ad33fc9b30bd1a80e67fe9c02afc6b86d792c",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1943-09-17;5831",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1943/del-5902-1943-10-21.md",
+      "sha256_md": "48c5aa0b23d9b9fd6ed9530b911c2fa852aac854cf10edd543211571fffea830",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1943-10-21;5902",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO",
+            "ANEXO",
+            "ANEXO",
+            "ANEXO",
+            "ANEXO",
+            "ANEXO",
+            "ANEXO",
+            "ANEXO",
+            "ANEXO",
+            "ANEXO",
+            "ANEXO",
+            "ANEXO",
+            "ANEXO",
+            "ANEXO",
+            "ANEXO",
+            "ANEXO",
+            "ANEXO",
+            "ANEXO",
+            "ANEXO",
+            "ANEXO",
+            "ANEXO",
+            "ANEXO",
+            "ANEXO",
+            "ANEXO",
+            "ANEXO",
+            "ANEXO",
+            "ANEXO",
+            "ANEXO",
+            "ANEXO",
+            "ANEXO",
+            "ANEXO",
+            "ANEXO",
+            "ANEXO",
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1944/del-6297-1944-02-28.md",
+      "sha256_md": "c2aceb9cbbfdc06b6c5d72c72ac1412590d83ddeaaaf30f6191e709652a939be",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1944-02-28;6297",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1944/del-6341-1944-03-11.md",
+      "sha256_md": "1c54aeb0b54c255e812add5937c6fdb53cd43aaecd84faa2a2b38a71bd38ddf7",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1944-03-11;6341",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1944/del-6344-1944-03-15.md",
+      "sha256_md": "33e65ef2d821cc94a0865bacf4e7e2d3fe3e45efa67c04a0fa135a0480f40bc8",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1944-03-15;6344",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1944/del-6346-1944-03-15.md",
+      "sha256_md": "3bac648576812c6284ed9c189ab16bed8169cbf344dd8e15b6411691522b5bac",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1944-03-15;6346",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1944/del-6373-1944-03-27.md",
+      "sha256_md": "b2d416b1bf3388e61a99356812201e52641c06f41df5853d3ce48a8e037f19bb",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1944-03-27;6373",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1944/del-6461-1944-05-02.md",
+      "sha256_md": "5d9bd642dd6709ede8a60c50d87d0fe29fa1884ee1d9d011af388ff4252d9673",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1944-05-02;6461",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1944/del-6466-1944-05-03.md",
+      "sha256_md": "62ac95857676ebc57b764c0fcd6ea5d34da6ff7b995b3249b57942da7ed37ee4",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1944-05-03;6466",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1944/del-6468-1944-05-03.md",
+      "sha256_md": "94ee0d6f83af74da1bf85d6720bda3fcdb06c06c01e6c5e63f45b74580ab8bfb",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1944-05-03;6468",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1944/del-6469-1944-05-03.md",
+      "sha256_md": "a40335f485e56d1c99764368dfb607540b219786ba2a2f5487a08611c93d6aff",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1944-05-03;6469",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1944/del-6479-1944-05-09.md",
+      "sha256_md": "e453e662c2b995cc33e346126b30df49a36258819d3fd1ce9d67ec7cb22818c1",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1944-05-09;6479",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1944/del-6499-1944-05-13.md",
+      "sha256_md": "833c6587011fae43db78d4d1f4dbd1444289d57e3aeef34c5264d881e34ec4ec",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1944-05-13;6499",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1944/del-6511-1944-05-18.md",
+      "sha256_md": "e018b03c86726baf3fffe724b550f04c37db0b915c648ec5d32849dbfd4af3b2",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1944-05-18;6511",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1944/del-6557-1944-06-05.md",
+      "sha256_md": "83d926bf2faf91693e6821c5c4a7d1a45cbc8f740fd9e85945cf3486ac5af3f7",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1944-06-05;6557",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1944/del-6573-1944-06-08.md",
+      "sha256_md": "f92f5fb49497e72cb4391e2a5f3ec46910c0b779c7bfd91d539ecac3bc3514e6",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1944-06-08;6573",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1944/del-6670-1944-07-10.md",
+      "sha256_md": "794697c40945fab396c10d7eb964d3710ebb506bcb457369920da2ef34ec431e",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1944-07-10;6670",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1944/del-6706-1944-07-18.md",
+      "sha256_md": "87d56d22b4bc29da0eda3877a779bfde633a9883d30c3e794cb6f23648a39dd3",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1944-07-18;6706",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1944/del-6789-1944-08-14.md",
+      "sha256_md": "ff2a34c0968b3817d52a7f1072d684af2a1c18a9e48f003c1239b8113cf59a74",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1944-08-14;6789",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1944/del-6797-1944-08-17.md",
+      "sha256_md": "a764f0a339766d517505f60dcccecad0d8123b3783ad95ea08daa77a2c8ae228",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1944-08-17;6797",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1944/del-6821-1944-08-24.md",
+      "sha256_md": "bb17ad08b6d1758725fb3649726ea5bff6dc9f8937983dc7994ec9e3720e6f25",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1944-08-24;6821",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1944/del-6822-1944-08-24.md",
+      "sha256_md": "f184c9b268678face9492622774f65a460a9cd50ea973340a4804ec8c1fca47b",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1944-08-24;6822",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1944/del-6851-1944-09-04.md",
+      "sha256_md": "8821a985e7d0e299cf36924264bf58d8aa1763b87f5061e52d139176776cad2d",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1944-09-04;6851",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1944/del-6863-1944-09-08.md",
+      "sha256_md": "e8eb86cc2c39e4cbcb28249086790eeec69a0b249162141c088bc2faab10d584",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1944-09-08;6863",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1944/del-6925-1944-10-04.md",
+      "sha256_md": "f2c14e857cdc566f44dfb05f19a3eb93e303f3a437159ba3b075375758693ed6",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1944-10-04;6925",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1944/del-6946-1944-10-10.md",
+      "sha256_md": "7d34f1ee71105e9be291dfc0163b9ff779bd32bc93137419c9039f9afeeaffd6",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1944-10-10;6946",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1944/del-6948-1944-10-11.md",
+      "sha256_md": "8dfd3378b9e160aa9d59da05008d3251e967aa2e63d5f6e6c66ad8dde0126380",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1944-10-11;6948",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1944/del-6951-1944-10-11.md",
+      "sha256_md": "1512d348a955f0b2898098ac2c661fe6dc5c291d87fa00e82c0f6181a899afb2",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1944-10-11;6951",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1944/del-7001-1944-10-30.md",
+      "sha256_md": "e10eb7a02f75b18ab8e0dea65c72233dc39d637547a7380502a9c67bcf9cc1b4",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1944-10-30;7001",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1944/del-7004-1944-10-31.md",
+      "sha256_md": "e0e042761eda407a6f56438e5a51eae58080642d45df37c72e0b6d76a7d80d3d",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1944-10-31;7004",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1944/del-7019-1944-11-03.md",
+      "sha256_md": "df7d0082d615f8a064427baf953df0bcbb6452c8f8b586ed0a4480c36deb0bb0",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1944-11-03;7019",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1944/del-7037-1944-11-10.md",
+      "sha256_md": "6b149a85f1875ec439b449dfd272c402026f5e9d37b23a8a3c7d398befbcc56d",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1944-11-10;7037",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1944/del-7141-1944-12-07.md",
+      "sha256_md": "f9e7684222f75acc39ce19eb97237a668845f0e16d71c1123e3f3455bbc01ef0",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1944-12-07;7141",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1945/del-7247-1945-01-16.md",
+      "sha256_md": "ca41abea95977ae1888f1d34b6590ace2db9deb18bfc51a01de5665f17d4e4bb",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1945-01-16;7247",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1945/del-7250-1945-01-17.md",
+      "sha256_md": "6766c45bd539b176e25388f63c47c0da3a4d425a526c390f25d2927ac16da0b1",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1945-01-17;7250",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1945/del-7258-1945-01-18.md",
+      "sha256_md": "6b0cd58eb89c08f75056358263c7ae38a7f9a43dcf3da6c639502a59b1922682",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1945-01-18;7258",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1945/del-7260-1945-01-19.md",
+      "sha256_md": "ce59e0916a6f29e643e5708eb4f1fbfbe277889d6f5b9ca22828afaf75ae432a",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1945-01-19;7260",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1945/del-7307-1945-02-08.md",
+      "sha256_md": "b8c6ee02d87bdcca8c02a7db8f1a4580923b4de12664e8bc9b0ef0b93a35116d",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1945-02-08;7307",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1945/del-7308-1945-02-08.md",
+      "sha256_md": "471800e9bee910ee2323e39bc6db681bfa6205806fd3d2b1aa886534e9e6d229",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1945-02-08;7308",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1945/del-7320-1945-02-14.md",
+      "sha256_md": "1cf231e08b02058efd0bb8e8fbb471aa24cf45944315997b4f286f6ce69b95a3",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1945-02-14;7320",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1945/del-7337-1945-02-23.md",
+      "sha256_md": "d5134bfcbe5f6156cbafbecb8d1306217145047b86b1e3a5232e4704940f5550",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1945-02-23;7337",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1945/del-7372-1945-03-12.md",
+      "sha256_md": "1dab384dfce7f58264174dd1c9222cc6f341c1584f5687cc270991b833d8c74b",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1945-03-12;7372",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1945/del-7400-1945-03-19.md",
+      "sha256_md": "c52f31dfadc8760a3409d64edeb0f33af7b05fc8f902bcfc5452ca0942bbe086",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1945-03-19;7400",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1945/del-7402-1945-03-21.md",
+      "sha256_md": "1b026444acdcdafa66bdfa69eb38ae9e8600649e7991721f94f1bf064deb1b92",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1945-03-21;7402",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1945/del-7403-1945-03-21.md",
+      "sha256_md": "36a372b2b0e598fbf1a0aaa93eeca967e6ffab5d9236c702b8bddfe71b775d5b",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1945-03-21;7403",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "TABELA"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1945/del-7420-1945-03-26.md",
+      "sha256_md": "41f02b703f97fa591e767ba8c17ccb02d1cd6c722ea65ea2e79b7ef5ab0b760d",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1945-03-26;7420",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1945/del-7436-1945-04-04.md",
+      "sha256_md": "ad5385b41e0a5b5c2e17059cc86c802ae461b9df45c9b9f0b913267746075bbe",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1945-04-04;7436",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1945/del-7450-1945-04-09.md",
+      "sha256_md": "ba881d059cd8814fc2f29e2bba105a11d091492d04eb75ac76c863256c8b3515",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1945-04-09;7450",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1945/del-7468-1945-04-16.md",
+      "sha256_md": "5256e0305f182cfd6ba7a38a92f118ab48e1678012f82198bd8f2a8262d2512e",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1945-04-16;7468",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1945/del-7510-1945-04-30.md",
+      "sha256_md": "bfd1819ae92036b310bf78b7b67d276c3490c9506f2a94933506ae8b8d2ab988",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1945-04-30;7510",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1945/del-7514-1945-05-02.md",
+      "sha256_md": "9ebef67888fb2908d4eb3f5ecfedf6c81434764935c916698774f58f7c9545f3",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1945-05-02;7514",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1945/del-7531-1945-05-07.md",
+      "sha256_md": "165b6e81d5715ef9f984190871e74eabe5396f8941413eda32a74e1f1922fb84",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1945-05-07;7531",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1945/del-7537-1945-05-10.md",
+      "sha256_md": "9d6efe43f09b797095bda6d0de58cd6adb7cc445140d8c5769a3c1b40a0367e3",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1945-05-10;7537",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1945/del-7543-1945-05-11.md",
+      "sha256_md": "209c13d2fbbe99d2a6e31eb94c2b9f6697c62c8961a4ae84ac07315702a814ff",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1945-05-11;7543",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1945/del-7544-1945-05-11.md",
+      "sha256_md": "bd4ed1f4849311feac2671c2bd4e1e6bbd050964e8f0ad83d4d9e1f46fb4cb49",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1945-05-11;7544",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1945/del-7545-1945-05-11.md",
+      "sha256_md": "6daaecca9c096ec363e9c2408cf6065af160e932b472aaa6f7eb7a2256177484",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1945-05-11;7545",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1945/del-7547-1945-05-14.md",
+      "sha256_md": "f1a542500021188e0ef7629cb320ac228f80603b0c89eb814f01dd81c26fe057",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1945-05-14;7547",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1945/del-7560-1945-05-18.md",
+      "sha256_md": "6a0cce4dcd40333bbb48fcecdaebdb7bed80031e19e56823e3eea747eef2e72b",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1945-05-18;7560",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1945/del-7568-1945-05-21.md",
+      "sha256_md": "03e8db7eb92d69f101ed47f92e5b6c98b2150695bb42f8baf4a57f775118ace9",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1945-05-21;7568",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1945/del-7573-1945-05-21.md",
+      "sha256_md": "7aa4eeaafc033f424a8e8ea50e801691730c9233d0881fb86693aef13b963811",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1945-05-21;7573",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1945/del-7578-1945-05-23.md",
+      "sha256_md": "ea8d36b92daf3ec48faa8c4eb02c5f6a95bd81b3e167516bcd240bc7fb0b74d1",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1945-05-23;7578",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1945/del-7651-1945-06-18.md",
+      "sha256_md": "e4550c3e6c3bcc6c3f5680c2ffd04dae4781a522cba5a22d4be0db40e8b0332d",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1945-06-18;7651",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1945/del-7654-1945-06-18.md",
+      "sha256_md": "67d15f559d01e58e4113d226fcdbba98aa78a8ee48514fc1c4456c892e11a268",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1945-06-18;7654",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1945/del-7684-1945-06-28.md",
+      "sha256_md": "0818f3b48f59fa212ea062d2a321dfcc1bdbae1f5ff7742966096be1ccefcff4",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1945-06-28;7684",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1945/del-7722-1945-07-09.md",
+      "sha256_md": "36effe427808279288b148b294aa2dde17e898ea5547cef446e41ed49019c385",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1945-07-09;7722",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1945/del-7726-1945-07-11.md",
+      "sha256_md": "0a99f38b8919be04fb51804b44314182cf3fa321527bb6e52ca2204d7da5fae9",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1945-07-11;7726",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1945/del-7739-1945-07-13.md",
+      "sha256_md": "b4677d91d30bb9e25a346cd0aab067263136c9a93ba8c1ebd52aabab513b572e",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1945-07-13;7739",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1945/del-7741-1945-07-13.md",
+      "sha256_md": "95c2f0ea3300b97b0f5271122fdea53aad60a103b2f3f98724d7a0ed1a2e9750",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1945-07-13;7741",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1945/del-7743-1945-07-16.md",
+      "sha256_md": "d6d04ba7077c2625aa4447d4ce4567ab187c17927a45614dba0b56651690f360",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1945-07-16;7743",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1945/del-7749-1945-07-17.md",
+      "sha256_md": "63a6a9b19807e882abab9c8c17521dd3f41e267608c1e83c541d0426b81ea47d",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1945-07-17;7749",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1945/del-7752-1945-07-17.md",
+      "sha256_md": "be3b8679460e2e2db9582ddaadb2fdc56400645e8c5d15e9eae1279b03abfb63",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1945-07-17;7752",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1945/del-7754-1945-07-17.md",
+      "sha256_md": "05187bb4ee1833cf1e67036d6240c90572c6b3878e405fe72f5b83f82d108434",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1945-07-17;7754",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1945/del-7755-1945-07-17.md",
+      "sha256_md": "a0acced5a56a7b458bc1731a215ddbebd2e870a86fbee8f1a41e5fc50e6eac41",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1945-07-17;7755",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1945/del-7757-1945-07-19.md",
+      "sha256_md": "674f0b96c23d0edf2a7b2ca32aef8ecc4b765f64a56c8ef0a2a35370c3c7cf1c",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1945-07-19;7757",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1945/del-7763-1945-07-20.md",
+      "sha256_md": "1a93264418fb2f265fc4133a25c864b0a809ba41235628ba11e95665b7201197",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1945-07-20;7763",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1945/del-7927-1945-09-03.md",
+      "sha256_md": "5a20a9fbc913ca37ce9e518a1339b15c8d3f752f8e38d13875e081f16b7c226d",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1945-09-03;7927",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1945/del-7929-1945-09-03.md",
+      "sha256_md": "d8cc066c427466eecda7cc9f50add2ef075e6c71692935231cde4acdd19004b7",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1945-09-03;7929",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1945/del-7977-1945-09-20.md",
+      "sha256_md": "ed69f48b67f893792af39a8ef18b8d865ec5069073975b43b38c11217e260981",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1945-09-20;7977",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1945/del-8004-1945-09-27.md",
+      "sha256_md": "0af45e260ef16683a7084164272cf73847ef3c16a24790c0e2e6f42b2bf7da9c",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1945-09-27;8004",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1945/del-8070-1945-10-10.md",
+      "sha256_md": "104934fa0d70c19572abd1af312099a06a8bea5bdf6c5bde7a9576160fe3be7e",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1945-10-10;8070",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1945/del-8101-1945-10-17.md",
+      "sha256_md": "a3cf9dedcbcff984ee752c634952a5959d147ea94231acb532b5bf5becf71ef8",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1945-10-17;8101",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1945/del-8120-1945-10-19.md",
+      "sha256_md": "c8b1756c7950eed53628515853a6eeff92d05b44e95f27000697e0c3beac9783",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1945-10-19;8120",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "Anexo"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1945/del-8225-1945-11-27.md",
+      "sha256_md": "89306631f501f2e03f580bc9eab30f33265957c67adca91f8c3134170bff70fc",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1945-11-27;8225",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1945/del-8226-1945-11-27.md",
+      "sha256_md": "e1f43423de52cbc9862b7a0f2d4eb5a477080224683ce756033cc4e9dad60ca1",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1945-11-27;8226",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1945/del-8261-1945-11-30.md",
+      "sha256_md": "d2293ca14e900c6bea9eeb7a9d9f7a29723ee7df7ca357ad06265e85dc4c0657",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1945-11-30;8261",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1945/del-8262-1945-11-30.md",
+      "sha256_md": "a4ba5bc817d07a4b75c74122217e7bf98395830bfef766b850e57060db77ff2f",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1945-11-30;8262",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1945/del-8280-1945-12-04.md",
+      "sha256_md": "2dd5b3b71fa67d026576ddfff71557e31c89676a5cdfd9b01db855f66c352de9",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1945-12-04;8280",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1945/del-8287-1945-12-05.md",
+      "sha256_md": "7a604e75459d152ac2c7718ae5d4d787b4d863050264cb628f28060e464b3371",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1945-12-05;8287",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1945/del-8316-1945-12-07.md",
+      "sha256_md": "cf6558985ca544b0045727b9b5c79c85d322a30d21670ad7384706feb0290eb5",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1945-12-07;8316",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1945/del-8329-1945-12-10.md",
+      "sha256_md": "dc73ffc2d61faa7b0c5ccae562719c51fb98152c31f8b48bc863b511afa97380",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1945-12-10;8329",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1945/del-8386-1945-12-17.md",
+      "sha256_md": "29e57fb5fb52d17952eb9e4540bfa25dd37cd96a6b84dddcc1298d650adeb3cc",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1945-12-17;8386",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1945/del-8388-1945-12-17.md",
+      "sha256_md": "331a8932d2e520ff957655cb274e60f64a91cefc8790d511cb32efab6004d5de",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1945-12-17;8388",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1945/del-8399-1945-12-19.md",
+      "sha256_md": "46eb962ba1c0a3abda00e64bd7da9d10c7e048008aed7aecb91770beaf317d71",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1945-12-19;8399",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1945/del-8405-1945-12-20.md",
+      "sha256_md": "03e741dd8d1c41eb32cc81a3f5ea993bf57524fb8bf3588a965a0440636191c6",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1945-12-20;8405",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1945/del-8406-1945-12-20.md",
+      "sha256_md": "e5c3108d30eec7cd7bdc293730764e81c99d1445431a5d34ab295cec18104a2c",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1945-12-20;8406",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1945/del-8407-1945-12-20.md",
+      "sha256_md": "00b2b95e9a712fc144600a5dabf26eaf3f4a36284ad60e4011d46a851008b6f2",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1945-12-20;8407",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1945/del-8409-1945-12-20.md",
+      "sha256_md": "96e211e39b72f38d2a895a3a84dacd8f42cf23b04c5adc89c30db7a91e128458",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1945-12-20;8409",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1945/del-8410-1945-12-20.md",
+      "sha256_md": "dfac3f74d38fdf6cc2f96d6d0e22c9f345fc8dc409c90c777c51f08ae82f092c",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1945-12-20;8410",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1945/del-8411-1945-12-20.md",
+      "sha256_md": "b9c288110b94cb7f0c9b32f76946a5a12d67269a87b92ff91f78caba1521d7dc",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1945-12-20;8411",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1945/del-8432-1945-12-24.md",
+      "sha256_md": "9b56404a60e4187551a24c7b591805cb3be634eaf79a914ceccb8854a93ceec8",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1945-12-24;8432",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1945/del-8433-1945-12-24.md",
+      "sha256_md": "dcacb9bc18ce32550cb86ce1fb5e70d7353c6a75c3d29251ab3ba8ad1f6cab40",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1945-12-24;8433",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1945/del-8475-1945-12-27.md",
+      "sha256_md": "647475a590dd2491fb286d98b9f6934231295cbec2a120ee5ad8ad4457a85b39",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1945-12-27;8475",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "Anexo"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1945/del-8480-1945-12-27.md",
+      "sha256_md": "b17f5025a93987dadcf9be11f4f40dbf5fd90e7dbac43f1e6e3bcbabb08ca9b4",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1945-12-27;8480",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1945/del-8485-1945-12-28.md",
+      "sha256_md": "b7e78f50be54c742729e056c525fdd732bfde900e22f45a1860063eceed9edad",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1945-12-28;8485",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1945/del-8487-1945-12-28.md",
+      "sha256_md": "757535999794a733b808fd799acb572d500e0390040940b24072e859228baedd",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1945-12-28;8487",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1945/del-8498-1945-12-28.md",
+      "sha256_md": "63f3e3355d42908672bcbd649ebf24dd32343711ee9c4adcedd8c804cdfb6261",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1945-12-28;8498",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1945/del-8512-1945-12-31.md",
+      "sha256_md": "8e80a950467a4ced63fce6a314aeeaafea5416168c7d4f720335b9ff1444b586",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1945-12-31;8512",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1946/del-8610-1946-01-09.md",
+      "sha256_md": "eed2e3c9b81b21144ca62b0e79a0e8e9fc3c7214eef1c370e18adfbd4d7da9fa",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1946-01-09;8610",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1946/del-8649-1946-01-11.md",
+      "sha256_md": "18dc2f5250e0d9fcbbc15375c146bb56c09d308fc5d92efee6077f692f7f5e3e",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1946-01-11;8649",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1946/del-8671-1946-01-14.md",
+      "sha256_md": "dc6a64fda2f4483ceb277fdc5737c863bdc786d02360378278caece0f2a1f170",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1946-01-14;8671",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1946/del-8695-1946-01-16.md",
+      "sha256_md": "e4854e771e10375052053ac3ecc52b11be85fdd12489c1a83e58d3f4be0cc315",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1946-01-16;8695",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1946/del-8696-1946-01-16.md",
+      "sha256_md": "7f99f0e66cecd9499e69e79f06f303b870473a48f888bd5eb353b3db1cf59fcc",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1946-01-16;8696",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1946/del-8698-1946-01-16.md",
+      "sha256_md": "3d6d5e9ff95f1d56899c76220d943e2a5eaeee6488133c257a668dba86d133f9",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1946-01-16;8698",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1946/del-8724-1946-01-18.md",
+      "sha256_md": "d60343818e10946513da055877b7b4dbf98617b098d3faa9e3192e2186a42755",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1946-01-18;8724",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1946/del-8737-1946-01-19.md",
+      "sha256_md": "29bd311c529a6cd1fe6d5c84a893d70af30478e838dd5a56e5a33ef457994b1f",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1946-01-19;8737",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1946/del-8741-1946-01-19.md",
+      "sha256_md": "1e8e6b617a26faf528bd20420bf7a110516d8906e6f868555aba54028cb2fc1a",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1946-01-19;8741",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1946/del-8754-1946-01-21.md",
+      "sha256_md": "0f06f8ebc864d2c14f9b339cf041467002fa012d23cf2e85a75553deda7489aa",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1946-01-21;8754",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1946/del-8771-1946-01-22.md",
+      "sha256_md": "a0a5447809101ba01f8116bf55c0c39d7f0f3d5075ffeffad5ffda493a9af712",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1946-01-22;8771",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1946/del-8772-1946-01-22.md",
+      "sha256_md": "62c9addd3748f4b2e60c0d6d69c49b2ce84e1ab069e3f497b7b1fcbb82073b9f",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1946-01-22;8772",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1946/del-8776-1946-01-22.md",
+      "sha256_md": "4a210727f1b9b4f2d8854c9eb9250f77ee310f68757d7ed0ea4d5bfb0d084c91",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1946-01-22;8776",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1946/del-8831-1946-01-24.md",
+      "sha256_md": "fb4f18b27db0566ad74a79c79dd86ed69c1ec909047358b63ffecdfaa941a8df",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1946-01-24;8831",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1946/del-8833-1946-01-24.md",
+      "sha256_md": "adb2cf48aaabd16cc543f6910118056e8785c5fdf34fc7d182707fc857ec3162",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1946-01-24;8833",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1946/del-8860-1946-01-24.md",
+      "sha256_md": "848339f950f16eddc09471e36206cedc60c10fbc720170e731d3f6517fd3bc68",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1946-01-24;8860",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1946/del-8910-1946-01-24.md",
+      "sha256_md": "2681fbd896514ff8417c88adcd2e77328d4896a9e422e27bd967d9402a7c0336",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1946-01-24;8910",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1946/del-8914-1946-01-24.md",
+      "sha256_md": "ef9974b8c8dc92e4601296db39fd2e3cc66922bfd83356e051dd60a69574d81e",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1946-01-24;8914",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1946/del-8923-1946-01-26.md",
+      "sha256_md": "9b32ca6b65da4a7a43f4847ac26505093286f515f41dbace814688e196e94962",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1946-01-26;8923",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1946/del-8925-1946-01-26.md",
+      "sha256_md": "a7b759f1c15c9c2b95d49bd496d220653973f3e14f56a6c4be0fa7bbb895338a",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1946-01-26;8925",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1946/del-8932-1946-01-26.md",
+      "sha256_md": "76ce3c1104ec8b39258755ccda23d7284dc840c6a4c3d4b74defbc75a2089333",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1946-01-26;8932",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1946/del-8948-1946-01-26.md",
+      "sha256_md": "00ca37b2ba777366913af597990e88234acd98226c304a770f733983242f9938",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1946-01-26;8948",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1946/del-8959-1946-01-28.md",
+      "sha256_md": "5d22d1fa7d140ccabc97cc522ef8c45edebf5fd398289db9245bb1a77c1956ff",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1946-01-28;8959",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1946/del-8961-1946-01-28.md",
+      "sha256_md": "3dc411190c1917472e676e75713ff80b546f1986a41422c2964877cb102d0ac8",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1946-01-28;8961",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1946/del-8990-1946-02-16.md",
+      "sha256_md": "b1f173fec05262988f5790aadc2df24e301f3873c5750aa2a9f007de5f5696a5",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1946-02-16;8990",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1946/del-9008-1946-02-21.md",
+      "sha256_md": "db29c0e4933604acba5a8d4a36914236f0e816b6985025a94cd309a565a06c4d",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1946-02-21;9008",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1946/del-9135-1946-04-05.md",
+      "sha256_md": "790286f3e0514078f9c1538c049255127370b98ff186b2e5924eef2797c0a5db",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1946-04-05;9135",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1946/del-9163-1946-04-11.md",
+      "sha256_md": "849e56617337084017c202841305752cb1bff9a8ac5f5ed30abf83c3b898f4b7",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1946-04-11;9163",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1946/del-9164-1946-04-11.md",
+      "sha256_md": "3ae536e168f2107de7af22fc2522b9cba64ea15394bc8e45da1df92e5493e3b5",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1946-04-11;9164",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1946/del-9196-1946-04-23.md",
+      "sha256_md": "6fb978a1578565877bfeae64b738f1c367222455efc2391b6f7086c4b5bab6f1",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1946-04-23;9196",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1946/del-9291-1946-05-27.md",
+      "sha256_md": "44eff04f64bb9216d3dba50843b7e8190617bc1c4ec3411934441621c237074a",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1946-05-27;9291",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1946/del-9338-1946-06-10.md",
+      "sha256_md": "aec8cef6f56a0c90e41cc6c3ba662f268eae55a23817b3e5b8c0c7b5667ed3a3",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1946-06-10;9338",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1946/del-9365-1946-06-15.md",
+      "sha256_md": "60d29a53f52e192e8b454e6c1064bcac6e3648484c7cede025be3806943f8e6d",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1946-06-15;9365",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1946/del-9626-1946-08-22.md",
+      "sha256_md": "9dd854fa72689af586d98f3e7c6d279faf3f7193405348dd75f096bea06c8910",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1946-08-22;9626",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1966/del-81-1966-12-21.md",
+      "sha256_md": "df695b4ae5f6fb18088468a5219b7efc87a647119c80b3c58a740052e49bc078",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1966-12-21;81",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "Anexos"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1969/del-1005-1969-10-21.md",
+      "sha256_md": "197c530fbecba03e9405b116816c84ab70cf5bbc01bf05b077d61884db42b79a",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1969-10-21;1005",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "Anexo"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1973/del-1295-1973-12-21.md",
+      "sha256_md": "feaabc1afab4ce439f0e06d1d36a060c4322ef6ced0523da6b1d505417b16904",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1973-12-21;1295",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "Anexo"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1974/del-1313-1974-02-28.md",
+      "sha256_md": "0cb3a0aff805a1f1379fad98f2cbeac1aa940e98ecd2ac709ae4010a99431dd2",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1974-02-28;1313",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "Anexo"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1974/del-1334-1974-06-25.md",
+      "sha256_md": "e0b37f7e7633a1b177dddea3abad414a410f2c229df8286615033000cbac0227",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1974-06-25;1334",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "Anexo"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1974/del-1364-1974-11-28.md",
+      "sha256_md": "7cde91b5169a88d9dfdeda06759043e8b4ac44e8723785eb32ac04a49f809b3b",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1974-11-28;1364",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "Anexo"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1975/del-1415-1975-08-20.md",
+      "sha256_md": "ba4740bd7beca22f57a41b0745f745d426964bfa3dce930d0c9e2962040e5d6b",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1975-08-20;1415",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "Anexo"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1976/del-1447-1976-02-13.md",
+      "sha256_md": "0039fcec076ed3e4b83a489d9182559043675281671143666dcabd0ef1b6703e",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1976-02-13;1447",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "Anexo"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1976/del-1458-1976-04-19.md",
+      "sha256_md": "9098921a5ebee83eda5d8df28c3d13d0f3e3c0b8d62b90f4f491d4e8a13c62aa",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1976-04-19;1458",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "Anexo"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1978/del-1623-1978-04-25.md",
+      "sha256_md": "f574342052466546db9edea95dadfd6340ac5966b95764bab290acaf0a8d872e",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1978-04-25;1623",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "Anexo"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1979/del-1660-1979-01-24.md",
+      "sha256_md": "54b28543a5f9e06e1f6d4ef378375c72f3d72155152a311cb7c1e8c171052312",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1979-01-24;1660",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "Anexos"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1979/del-1667-1979-02-13.md",
+      "sha256_md": "3de65efbd1b4670143cdbfade8fb315baed4823984dbff5f75723cadaa8379bb",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1979-02-13;1667",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "Anexo"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1979/del-1668-1979-02-13.md",
+      "sha256_md": "eb288dad0ffd2ffe22f2cb091c130d15a1a9eeb01aa7fdf21766e8d557a9fb87",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1979-02-13;1668",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "Anexos"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1979/del-1714-1979-11-21.md",
+      "sha256_md": "72fcd627083027885e5f3693f30fdf3c3b28e5ec9917bba46b1dd23a3f7346de",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1979-11-21;1714",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "Anexo"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1979/del-1727-1979-12-10.md",
+      "sha256_md": "8f3acfde94af3eead67a9b732addc3752c4916ac5e343b1f3e2a811d9da3ed8a",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1979-12-10;1727",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "Anexo"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1979/del-1746-1979-12-27.md",
+      "sha256_md": "9f4247bd0d14fb0c44694c1076cfafa89305b085713a5d3faf37b9547e9a57a1",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1979-12-27;1746",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "Anexos"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1981/del-1860-1981-02-18.md",
+      "sha256_md": "402a26caaf6e5b149258ebf1a67aed7ee716cd081a7a058324d19a549e181590",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1981-02-18;1860",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "Anexo"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1981/del-1877-1981-07-15.md",
+      "sha256_md": "dc52a0484dd5065f18a7871bd8f856cfdc8837115239cee4f20f8367a8a21820",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1981-07-15;1877",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "Anexo"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1981/del-1883-1981-09-02.md",
+      "sha256_md": "2a85f1892b7479decea89499866f41f2e5b30c12a4a61ed40e0122fb32a9dca8",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1981-09-02;1883",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "Anexo"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1982/del-1969-1982-11-25.md",
+      "sha256_md": "528829478d39a2d9953e02700f79e013aabf3844af1ee03bd5b0e3ca9bc359e3",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1982-11-25;1969",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "Anexo"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1982/del-1974-1982-12-09.md",
+      "sha256_md": "b355de798b81d1f4a34422f35ef627dab7236400d4a8553f470e0f6242413c06",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1982-12-09;1974",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "Anexos"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1982/del-1995-1982-12-29.md",
+      "sha256_md": "569393ec3edd5c2e001a86daeebddbd42feac91d37bccbea874010f5aab4ba58",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1982-12-29;1995",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "Anexo"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1982/del-1996-1982-12-30.md",
+      "sha256_md": "be6b0e55525ae30fe5d660e8592523146f3e7165dbdb4b6761ab9de51b761e85",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1982-12-30;1996",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "Anexo"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1983/del-2078-1983-12-20.md",
+      "sha256_md": "8ee87f786129b5c1fd059d5ad65b0b7338cbe8cae4da3ca02b1e97227ec5054a",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1983-12-20;2078",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "Anexo"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1983/del-2084-1983-12-22.md",
+      "sha256_md": "4bb58785abc98dad1975b2f174492726f34522f0412f5f166173eb656cbd746f",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1983-12-22;2084",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "Anexo"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1984/del-2112-1984-04-17.md",
+      "sha256_md": "adae053429b37bcb3c8d6a984641172c7213f91a1c62c98c60cf0c32cb6776cc",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1984-04-17;2112",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "Anexos"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1984/del-2114-1984-04-23.md",
+      "sha256_md": "3753732fea60ed9961f3647807f43f686db2392dca0aa83c729b99a5a42f551f",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1984-04-23;2114",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "Anexo"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1984/del-2128-1984-06-20.md",
+      "sha256_md": "e15a2fc0f949fd4b3459f56c964c3dbf2db0befd6347ee60337d0b8df3207c13",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1984-06-20;2128",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "Anexo"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1984/del-2177-1984-12-03.md",
+      "sha256_md": "f58c88446ab70974b3098e562e4f01c742420752a63dd17d65c3f8f782af4ad9",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1984-12-03;2177",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "Anexo"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1984/del-2190-1984-12-26.md",
+      "sha256_md": "57a6e594a064c7c57803b8bb973ec6df16c39c6776f3f4f9f08d976d5941782f",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1984-12-26;2190",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "Anexo"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1984/del-2196-1984-12-26.md",
+      "sha256_md": "395d74a228bbcf95d887ed364c83df302806d013a3a01ae7471b5a21b3334099",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1984-12-26;2196",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "Anexo"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1984/del-2205-1984-12-27.md",
+      "sha256_md": "7e852cedbbc1932831b9cf8a0175f737c9e7180a3905b57a0893e5df91b667a5",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1984-12-27;2205",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "Anexo"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1985/del-2219-1985-01-03.md",
+      "sha256_md": "096230233d1fd3f807209181613424aed118b38ab1ec547600a5a9e72e991b5e",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1985-01-03;2219",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "Anexo"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1985/del-2228-1985-01-17.md",
+      "sha256_md": "ab9d8747844573f9703476591c99b51ffa0f6e9ea420d0cc0ac5d618433cf791",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1985-01-17;2228",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "Anexos"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1985/del-2245-1985-02-14.md",
+      "sha256_md": "46ac36f0295214999ec83c3e6d449f22be319d6136a618e0bebf3043f253c540",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1985-02-14;2245",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "Anexo"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1985/del-2246-1985-02-21.md",
+      "sha256_md": "fba7c026517efca2c926d8d9f5ee6678c64a0065ec0236bb677f6f7f4a87d964",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1985-02-21;2246",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "Anexos"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1985/del-2254-1985-03-04.md",
+      "sha256_md": "74296180533e1cd49962fe6698c3b689fba8c041de89dcc63071598077c7e9b1",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1985-03-04;2254",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "Anexo"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1985/del-2261-1985-03-12.md",
+      "sha256_md": "5427add7faaf025749ea936a852ee5bfcf61c452063bdef700a4c18bcc0b86db",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1985-03-12;2261",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "Anexo"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1985/del-2267-1985-03-13.md",
+      "sha256_md": "e387e7f95bbeee37362cb86c7ffcebbff37c8abba468104310802141ad8e9871",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1985-03-13;2267",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "Anexo"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1986/del-2283-1986-02-27.md",
+      "sha256_md": "6db1ece06e034c98568d13c309bc57ae4e359eb66f4d6f438ad8e08816f4d41b",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1986-02-27;2283",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "Anexo I",
+            "Anexo II",
+            "Anexo III"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1987/del-2334-1987-06-11.md",
+      "sha256_md": "2d3af5ffc15bfacccc59deca43fb9bc6410c7364665f9b96a6167900b0c84134",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1987-06-11;2334",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "Anexo"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1987/del-2390-1987-12-18.md",
+      "sha256_md": "0fd5385daf63ae8af435e3c2b82e31aa10ef48fc2d38fa4e43be8a51d7c0f16d",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1987-12-18;2390",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXOS"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1987/del-2402-1987-12-21.md",
+      "sha256_md": "d7a703ba72ca2c194b5ecba8e8f26e820922fce47aeb374e01d2a78d319a930c",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1987-12-21;2402",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "Anexos"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-lei/1988/del-2473-1988-09-08.md",
+      "sha256_md": "f7ff919ccab2e8f730cfdc8d643701c7caaf121d309b13db909d215618974dc9",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1988-09-08;2473",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    }
+  ]
+}

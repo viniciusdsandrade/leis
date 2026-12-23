@@ -34,16 +34,16 @@ estado, município e órgão, e os anos sem nenhuma norma.
 
 ## O acervo
 
-Em 23/12/2026 eram **1.641.378 documentos**. As contagens por série, com meta, fonte e pasta,
+Em 23/12/2026 eram **1.633.128 documentos**. As contagens por série, com meta, fonte e pasta,
 são regeneradas a cada commit em **[PROGRESSO.md](PROGRESSO.md)**, a partir do escopo definido em
 [`scripts/plano.py`](scripts/plano.py).
 
 | Fase | Escopo | Documentos | Cobertura da meta |
 | --- | --- | ---: | ---: |
-| 1 | Legislação federal e leis estaduais | 547.275 | 92,1% |
+| 1 | Legislação federal e leis estaduais | 539.025 | 90,7% |
 | 2 | Infralegal e jurisprudência | 899.410 | 38,3% |
 | 3 | Direito municipal | 194.693 | 1,8% |
-| | **Total** | **1.641.378** | |
+| | **Total** | **1.633.128** | |
 
 [COBERTURA.md](COBERTURA.md) traz os números por esfera e tipo, com as lacunas.
 [estatisticas.html](estatisticas.html) reúne gráficos sobre o acervo num arquivo único, que abre
@@ -217,7 +217,12 @@ espaços mudam. Rode-o depois de coletar atos digitalizados.
 
 Várias fontes só dizem que a norma foi revogada numa nota no alto do texto. `scripts/situacao_da_nota.py` leva essa
 nota para `situacao` e marca `revogada: true`; rode-o depois de cada coleta. `vigente_fonte: false` quer dizer que a
-fonte dá a norma como sem vigor por outro motivo, como inconstitucionalidade ou efeitos cessados.
+fonte dá a norma como sem vigor por outro motivo, como inconstitucionalidade, efeitos cessados ou, na medida provisória,
+reedição, conversão em lei e rejeição.
+
+Nas normas federais, `forca_legal_fonte` é a situação que a base do Senado dá: `NotInForce` é sem vigor, por qualquer motivo, e
+`[]` quer dizer que a base não diz nada. Nesse caso `revogada` fica `null`, porque a falta da marca não prova que a norma vale.
+`scripts/situacao_federal.py` escreve esses campos nas normas que ainda não os têm.
 
 Quando a ficha da fonte traz a data da publicação em vez da data da norma, `data` segue a epígrafe e `data_da_ficha`
 guarda a outra (`scripts/data_da_epigrafe.py`). Com `--pelo-fecho`, o script também corrige a data digitada errada na ficha,
@@ -427,6 +432,7 @@ em `scripts/bin/tessdata/por.traineddata`, com SHA-256
 python3 -I scripts/baixar_federal.py
 python3 -I scripts/coletar_relacoes_federais.py --saida /tmp/relacoes   # quem mudou quem, na base do Senado (~240 mil pedidos)
 python3 -I scripts/relacoes_federais.py --brutos /tmp/relacoes          # grava federal/_relacoes
+python3 -I scripts/situacao_federal.py --brutos /tmp/relacoes --gravar  # leva a situação da base ao cabeçalho
 python3 -I scripts/atualizar_compiladas.py                              # troca pelo compilado o texto das normas mudadas depois dele
 python3 -I scripts/estados/sp.py                  # um estado por script
 python3 -I scripts/estados/sapl.py baixar PB      # estados com SAPL

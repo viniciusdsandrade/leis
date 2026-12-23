@@ -1,0 +1,22 @@
+{
+  "data": "2026-12-23",
+  "criterio": "Textos preservados; integralidade não validada. Pendências não contam para progresso até revisão com fonte complementar. Estado conservador não afirma ausência definitiva.",
+  "pendentes": [
+    {
+      "path": "federal/leis-complementares/2014/lcp-147-2014-08-07.md",
+      "sha256_md": "e4d14fd1b401ce00087858df035d7cc966bef68242998a09f51a73641164c76d",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:lei.complementar:2014-08-07;147",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO",
+            "TABELA"
+          ]
+        }
+      }
+    }
+  ]
+}

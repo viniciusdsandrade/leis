@@ -1,6 +1,8 @@
 {"norma":"decretos/1890/dec-1209-1890-12-26","altera":{"decretos/1890/dec-1027-1890-11-14":[]}}
 {"norma":"decretos/1890/dec-245-1890-03-05","regulamenta":{"decretos/1889/dec-10160-1889-01-05":[]}}
+{"norma":"decretos/1890/dec-277-c-1890-03-22","revoga":{"decretos/1868/dec-4214-1868-06-20":[]}}
 {"norma":"decretos/1890/dec-308-1890-04-09","altera":{"decretos/1889/dec-10437-1889-11-09":[]}}
+{"norma":"decretos/1890/dec-363-1890-04-26","revoga":{"decretos/1868/dec-4116-1868-03-14":[]}}
 {"norma":"decretos/1890/dec-581-1890-07-18","sem_vigor":true}
 {"norma":"decretos/1890/dec-584-1890-07-19","sem_vigor":true}
 {"norma":"decretos/1890/dec-642-1890-08-09","altera":{"decretos/1889/dec-10433-1889-11-09":[]}}
@@ -27,4 +29,5 @@
 {"norma":"decretos/1898/dec-2799-1898-01-19","altera":{"decretos/1891/dec-1256-1891-01-10":[]}}
 {"norma":"decretos/1898/dec-3014-1898-09-26","altera":{"decretos/1897/dec-2458-1897-02-10":[]}}
 {"norma":"decretos/1899/dec-3443-1899-10-16","revoga":{"decretos/1894/dec-1661-1894-01-27":[]}}
+{"norma":"decretos/1899/dec-3478-1899-11-07","altera":{"decretos/1851/dec-858-1851-11-10":[],"decretos/1854/dec-1325-1854-02-10":[]}}
 {"norma":"decretos/1899/dec-3535-1899-12-21","regulamenta":{"leis-ordinarias/1899/lei-641-1899-11-14":[]}}
