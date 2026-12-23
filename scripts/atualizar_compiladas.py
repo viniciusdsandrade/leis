@@ -33,6 +33,7 @@ import unicodedata
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from baixar_decretos_planalto import ALTERACAO, BASE, corpo_da_pagina, em_markdown, endereco, preparar  # noqa: E402
 from comum import decodificar, yaml_str  # noqa: E402
+from registrar_lacunas_federais import MARCADOR, marcadores_sem_anexo  # noqa: E402
 from robots_txt import RedeConformeRobots  # noqa: E402
 
 RAIZ = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "federal"))
@@ -380,7 +381,17 @@ def conferir(norma, atual, novas, pagina):
         return corpo_da_pagina(pagina, numero, ESPECIES[pasta], manter_risco=True)[0], f"{nota}.", imagens, erratas, anexos
     if not nota and artigos(corpo) and not vigentes:
         raise ValueError("a página risca todos os artigos e não diz que a norma foi revogada")
-    return corpo, nota and f"{nota}. O Planalto risca o texto inteiro da norma revogada; aqui ela está sem o risco.", imagens, erratas, anexos
+    return corpo, nota and f"{nota}. {sem_o_risco(corpo)}", imagens, erratas, anexos
+
+
+def sem_o_risco(corpo):
+    """O aviso da norma revogada, que o Planalto risca inteira: sem o risco, a redação substituída não se distingue da que a substituiu."""
+    repetidas = " Um dispositivo alterado pode aparecer mais de uma vez, com a redação substituída antes da nova."
+    return SEM_O_RISCO + (repetidas if REDACAO_DADA.search(corpo) and "~~" not in corpo else "")
+
+
+SEM_O_RISCO = "O Planalto risca o texto inteiro da norma revogada; aqui ela está sem o risco."
+REDACAO_DADA = re.compile(r"(?i)\((?:reda[çc][ãa]o dad|nova reda|reda[çc][ãa]o do )")
 
 
 def trocar_campos(cabecalho, **valores):
@@ -425,8 +436,15 @@ def texto_novo(atual, corpo, nota, imagens, erratas, anexos, url, hoje):
     if imagens:
         valores["imagens_nao_transcritas"] = yaml_str(f"{imagens} {'imagem' if imagens == 1 else 'imagens'} na página da fonte, sem transcrição neste arquivo")
     junto = f"\n> {aviso}\n" + "".join(f"\n{a}\n" for a in anexos) if anexos else ""
+    marcador = marcadores_sem_anexo(resto) and not anexos and not re.search(r"(?mi)^\W*anexo\b", corpo) and MARCADOR.search(resto)
+    if marcador:  # "<<Anexo>>": a página também não traz o anexo, e o arquivo continua a dizer que ele falta
+        junto += f"\n{marcador[0]}\n"
     junto += "".join(f"\n## Retificação\n\n{e}\n" for e in erratas)  # as que a fonte trazia no corpo do texto
     return trocar_campos(cabecalho, **valores) + f"\n---\n{titulo}\n\n{corpo.strip()}\n{junto}{posteriores}"
+
+
+def guardada(pasta, rel):
+    return os.path.join(pasta, re.sub(r"[^\w.-]+", "_", rel) + ".gz")
 
 
 def paginas(rede, norma, pasta):
@@ -438,21 +456,31 @@ def paginas(rede, norma, pasta):
         lista.seek(0)
         sabidos = set(lista.read().split())
         for rel in enderecos(norma):
-            arq = os.path.join(pasta, re.sub(r"[^\w.-]+", "_", rel) + ".gz")
-            if os.path.exists(arq):
-                with gzip.open(arq, "rb") as f:
-                    yield BASE + rel, decodificar(f.read())
-                continue
-            if rel in sabidos:
-                continue
-            status, bruto, tipo = rede.get(BASE + rel, timeout=90)
-            if status == 200 and bruto:
-                with gzip.open(arq + ".tmp", "wb") as f:
-                    f.write(bruto)
-                os.replace(arq + ".tmp", arq)
-                yield BASE + rel, decodificar(bruto, tipo)
-            elif status == 404:
-                lista.write(rel + "\n")
+            for nome in (rel, rel + "l"):  # a página que só existe em .html foi guardada com esse nome
+                arq = guardada(pasta, nome)
+                if os.path.exists(arq):
+                    with gzip.open(arq, "rb") as f:
+                        yield BASE + nome, decodificar(f.read())
+                    break
+            else:
+                if rel in sabidos:
+                    continue
+                nome = rel
+                try:
+                    status, bruto, tipo = rede.get(BASE + rel, timeout=90)
+                except RuntimeError as e:
+                    if "HTTP Error 300" not in str(e):  # "Multiple Choices": o servidor não tem a .htm e aponta a .html de mesmo nome
+                        raise
+                    nome = rel + "l"
+                    status, bruto, tipo = rede.get(BASE + nome, timeout=90)
+                if status == 200 and bruto:
+                    arq = guardada(pasta, nome)
+                    with gzip.open(arq + ".tmp", "wb") as f:
+                        f.write(bruto)
+                    os.replace(arq + ".tmp", arq)
+                    yield BASE + nome, decodificar(bruto, tipo)
+                elif status == 404:
+                    lista.write(rel + "\n")
 
 
 def procurar(rede, norma, atual, novas, pasta):
