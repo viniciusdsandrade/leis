@@ -3,6 +3,7 @@ import json
 import os
 import re
 import shutil
+import subprocess
 import sys
 import tempfile
 import unittest
@@ -151,7 +152,7 @@ class Destaques(unittest.TestCase):
         self.assertEqual(len(curtos), len(set(curtos)))
         for s in curtos:
             self.assertRegex(s, r"^[a-z0-9]+(-[a-z0-9]+)*$")
-            self.assertNotIn(s, set(catalogo_site.AREAS) | {"dados", "vendor", "fontes", "index", "curiosidades", "direitos", "sitemap"})
+            self.assertNotIn(s, set(catalogo_site.AREAS) | {"dados", "vendor", "fontes", "index", "curiosidades", "direitos", "nasci", "sitemap"})
             self.assertFalse(os.path.exists(os.path.join(SITE, s)), s)
         self.assertLessEqual(set(d["capa"]), {x["slug"] for x in chamadas})
         self.assertEqual(len(d["capa"]), 6)
@@ -162,6 +163,11 @@ class Destaques(unittest.TestCase):
                 self.assertRegex(x.get("art", "1"), r"^\d+(-[a-z]+)?$")
                 self.assertRegex(x["caminho"], r"^(federal|estaduais|municipais)/[^.]+$")
         self.assertLessEqual({x["tema"] for x in d["curiosidades"]}, set(paginas_site.TEMAS))
+        self.assertEqual(len({x["caminho"] for x in d["marcos"]}), len(d["marcos"]))
+        for x in d["marcos"]:
+            with self.subTest(x["nome"]):
+                self.assertTrue(len(x["nome"]) <= 40 and len(x["texto"]) <= 90 and x["texto"].endswith("."))
+                self.assertRegex(x.get("data") or x["caminho"], r"\d{4}-\d{2}-\d{2}$")
 
     def test_as_perguntas_do_dia_a_dia(self):
         with open(os.path.join(SITE, "direitos.json"), encoding="utf-8") as f:
@@ -198,6 +204,62 @@ class Destaques(unittest.TestCase):
         for (chave, slug), achadas in zip(chaves, responder([c for c, _s in chaves])):
             with self.subTest(chave):
                 self.assertIn(slug, achadas)
+
+
+class QueLeiNasceuComVoce(unittest.TestCase):
+    def test_a_nota_prefere_o_que_e_de_todo_mundo(self):
+        nota = lambda ementa, tipo="leis-ordinarias", mudancas=0: paginas_site.nota_do_dia(tipo, ementa, mudancas)
+        self.assertGreater(nota("Institui o Dia Nacional da Consciência Negra."), nota("Dispõe sobre a organização do Ministério da Fazenda."))
+        self.assertGreater(nota("Dispõe sobre a organização do Ministério da Fazenda."), nota("Altera o quadro de pessoal do Ministério da Fazenda."))
+        self.assertGreater(nota("Dispõe sobre o inquilinato urbano.", mudancas=30), nota("Dispõe sobre o inquilinato urbano."))
+        self.assertGreater(nota("Dispõe sobre o inquilinato urbano."), nota("Dispõe sobre o inquilinato urbano.", "decretos"))
+        self.assertLess(nota("Abre ao Ministério da Educação o crédito suplementar de Cr$ 1.000,00.", "decretos"), paginas_site.NOTA_MINIMA)
+        # ato sobre uma pessoa, luto, ementa que não diz nada ou tipo que não interessa
+        for ementa, tipo in (("Concede pensão especial a Fulana de Tal.", "leis-ordinarias"), ("Autoriza o cidadão brasileiro Fulano a pesquisar quartzo.", "decretos"), ("Declara luto oficial por três dias.", "decretos"),
+                             ("Dá outras providências.", "leis-ordinarias"), ("Aprova o texto do Acordo sobre o Dia Nacional do Livro.", "decretos-legislativos")):
+            with self.subTest(ementa):
+                self.assertIsNone(nota(ementa, tipo))
+
+    def site(self, hoje="2001-12-31"):
+        site = object.__new__(paginas_site.Site)
+        site.c, site.data_commit, site.sofre, site.normas, site.codigos, site.marcos = catalogo_site, hoje + "T10:00:00-03:00", {}, {}, {}, {}
+        doc = lambda arquivo, dia, ementa, marcas=0: [arquivo, "Lei " + arquivo, ementa, dia, "1", 0, marcas]
+        site.docs_federais = {"federal/leis-ordinarias/2001": [
+            doc("livro", "2001-03-10", "Institui o Dia Nacional do Livro e dá outras providências."), doc("livro-de-novo", "2001-03-10", "Institui o Dia Nacional do Livro Infantil."),
+            doc("rotina", "2001-03-10", "Dispõe sobre a organização dos registros."), doc("quadro", "2001-03-12", "Altera o quadro de pessoal da empresa."), doc("escola", "2001-03-20", "Dispõe sobre o ensino nas escolas."),
+            doc("so-o-texto", "2001-06-01", "Institui o Dia Nacional da Leitura.", catalogo_site.INICIO_DO_TEXTO), doc("sem-dia", "2001", "Institui o Dia Nacional da Escrita.")]}
+        return site
+
+    def test_o_dia_ou_a_norma_mais_perto(self):
+        site = self.site()
+        d = site.dias_do_ano(site.por_dia(), 2001)
+        do_dia = lambda k: [d["n"][i][0] for i in d["d"].get(k, [])]
+        self.assertEqual(do_dia("0310"), ["Lei livro", "Lei rotina"])   # as duas do livro começam igual: fica uma
+        self.assertEqual(do_dia("0312"), ["Lei livro"])                  # a do dia é só de rotina
+        self.assertEqual((do_dia("0314"), do_dia("0318")), (["Lei livro"], ["Lei escola"]))
+        self.assertEqual((do_dia("0501"), do_dia("0601")), (["Lei escola"], []))   # longe demais de tudo
+        self.assertEqual([d["n"][i][0] for i in d["m"][2]], ["Lei livro", "Lei escola", "Lei rotina"])
+        self.assertEqual(d["n"][0], ["Lei livro", "Institui o Dia Nacional do Livro.", "./#/d/federal/leis-ordinarias/2001/livro.md", "2001-03-10", ""])
+        self.assertIsNone(site.dias_do_ano(site.por_dia(), 1950))
+        site = self.site("2001-03-15")
+        self.assertEqual(max(site.dias_do_ano(site.por_dia(), 2001)["d"]), "0315")   # o ano corrente vai até o commit
+
+    @com_o_site
+    def test_a_data_digitada(self):
+        with open(os.path.join(SITE, "nasci.js"), encoding="utf-8") as f:
+            funcoes = f.read().split("'use strict';", 1)[1].split("  function el(", 1)[0]
+        no_node = lambda conta, entrada: json.loads(subprocess.run(
+            ["node", "-e", funcoes + f"var e = JSON.parse(require('fs').readFileSync(0, 'utf8')); process.stdout.write(JSON.stringify(e.map(function (x) {{ return {conta}; }})));"],
+            input=json.dumps(entrada).encode(), stdout=subprocess.PIPE, check=True).stdout)
+        casos = {"12/04/1990": "1990-04-12", " 1/2/1990 ": "1990-02-01", "12-4-90": "1990-04-12", "12.04.05": "2005-04-12", "12041990": "1990-04-12", "120490": "1990-04-12", "1990-04-12": "1990-04-12",
+                 "29/02/2000": "2000-02-29", "29/02/1900": "", "31/04/1990": "", "04/31/1990": "", "0/1/1990": "", "12/04": "", "abril": "", "12/04/199": ""}
+        self.assertEqual(no_node("lerData(x, '2026-12-23')", list(casos)), list(casos.values()))
+        dias = {("1990-04-12", "1990-04-12"): ["No dia em que você nasceu", "no dia em que você nasceu"], ("1990-04-12", "1990-04-13"): ["Um dia depois de você nascer", "você tinha menos de 1 mês"],
+                ("1990-04-12", "1990-04-09"): ["3 dias antes de você nascer", "menos de 1 mês antes de você"], ("1990-04-12", "1990-07-11"): ["90 dias depois de você nascer", "você tinha 2 meses"],
+                ("1990-04-12", "1997-04-11"): ["2556 dias depois de você nascer", "você tinha 6 anos"], ("1990-04-12", "1997-04-12"): ["2557 dias depois de você nascer", "você tinha 7 anos"],
+                ("1990-04-12", "1989-04-12"): ["365 dias antes de você nascer", "1 ano antes de você"]}
+        self.assertEqual(no_node("[distancia(x[0], x[1]), idade(x[0], x[1])]", list(dias)), list(dias.values()))
+        self.assertEqual(no_node("porExtenso(x)", ["1990-04-12", "2000-01-01", "1968-12-13"]), ["Quinta-feira, 12 de abril de 1990", "Sábado, 1º de janeiro de 2000", "Sexta-feira, 13 de dezembro de 1968"])
 
 
 class TrechoDaLei(unittest.TestCase):
@@ -258,6 +320,8 @@ DESTAQUES = {
                 {"slug": "nao-ha", "sigla": "NH", "nome": "Código que não está neste acervo", "ref": "Lei 1/2000", "caminho": "federal/leis-ordinarias/2000/lei-1-2000-01-01"}],
     "curiosidades": [{"slug": "caramelo", "caminho": CARAMELO, "art": "1", "tema": "bichos", "titulo": "O vira-lata caramelo está na lei", "texto": "Desde janeiro de 2026."},
                      {"slug": "sem-artigo", "caminho": CLT, "art": "999", "tema": "historia", "titulo": "Aponta um artigo que não há", "texto": "O link perde a âncora."}],
+    "marcos": [{"caminho": "constituicao", "data": "1988-10-05", "nome": "Constituição Federal", "texto": "Os direitos de cada um."}, {"caminho": CLT, "nome": "CLT", "texto": "As leis do trabalho."},
+               {"caminho": "federal/leis-ordinarias/2000/lei-1-2000-01-01", "nome": "Fora deste acervo", "texto": "Não aparece."}],
 }
 
 
@@ -451,6 +515,17 @@ class SitePronto(unittest.TestCase):
         self.assertEqual(self.lidas["sem-artigo.html"].metas["refresh"], f"0; url={CLT}")  # o artigo não existe: o link leva ao começo
         self.assertNotIn("nao-ha.html", self.paginas)
         self.assertNotIn("refresh", self.lidas["constituicao.html"].metas)
+
+    def test_que_lei_nasceu_com_voce(self):
+        html = self.paginas["nasci.html"]
+        self.assertEqual(re.findall(r'<li data-dia="([^"]+)">.*?<a href="([^"]+)">', html), [("1943-05-01", CLT), ("1988-10-05", "constituicao")])
+        self.assertIn('data-anos="1943-2000"', html)
+        self.assertRegex(html, r'<input id="nasci-dia"(?![^>]* name=)')   # sem nome, o campo não vai no endereço nem se o script falhar
+        d = ler_json(self.saida, "dados", "dias", "1988.json")
+        self.assertEqual([d["n"][i][4] for i in d["d"]["1005"]], ["Constituição Federal"])
+        d = ler_json(self.saida, "dados", "dias", "1990.json")
+        self.assertEqual([d["n"][i] for i in d["d"]["0911"]], [["Lei nº 8.078 de 11/09/1990", "Dispõe sobre a proteção do consumidor.", CDC, "1990-09-11", "Código de Defesa do Consumidor"]])
+        self.assertIn('href="nasci"', self.paginas["index.html"])
 
     def test_so_fica_a_pergunta_que_a_lei_ainda_responde(self):
         ficam = ["arrependimento", "conferida-depois", "outro-artigo"]

@@ -16,7 +16,8 @@ leis federais desde 1988 e as normas mais citadas têm página própria, com end
 mais procurados ([/leis/cdc](https://viniciusdsandrade.github.io/leis/cdc),
 [/leis/clt](https://viniciusdsandrade.github.io/leis/clt)). As
 [perguntas do dia a dia](https://viniciusdsandrade.github.io/leis/direitos) trazem uma resposta curta,
-o trecho da lei e o link do artigo. Para agentes de IA, há o
+o trecho da lei e o link do artigo, e [Que lei nasceu com você?](https://viniciusdsandrade.github.io/leis/nasci)
+mostra a norma federal do dia em que a pessoa nasceu, sem que a data saia do aparelho. Para agentes de IA, há o
 [llms.txt](https://viniciusdsandrade.github.io/leis/llms.txt). A ementa que a fonte publica em
 maiúsculas aparece no site em letras normais, por conversão automática
 ([`site/grafia.tsv`](site/grafia.tsv)); nos arquivos deste repositório ela fica como na fonte. O site

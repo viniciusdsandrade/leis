@@ -732,11 +732,16 @@ MESES_POR_EXTENSO = frozenset(MESES.split("|")) | {"março"}
 EPIGRAFE = re.compile(r"(?i)\D*(?:\d\S*(?:[^,\d]{0,40},?\s*(?:de\s+)?(?:\d{1,2}[º°]?\s+de\s+" + MES + r"(?:\s+de\s+\d{4})?|\d{1,2}[./]\d{1,2}[./]\d{2,4}))?)?")
 
 
+CODIGO_DO_SENADO = re.compile(r"\s*\( seq-sf: \d+ \)$")
+
+
 def titulo_legivel(titulo):
     """"PORTARIA GM/MS Nº 5, DE 3 DE MAIO DE 2020" vira "Portaria GM/MS nº 5, de 3 de maio de 2020".
 
-    Na epígrafe mudam a espécie, o "nº", as preposições e o mês, e a sigla fica como está. O que vem depois dela é ementa.
+    Na epígrafe mudam a espécie, o "nº", as preposições e o mês, e a sigla fica como está. O que vem depois dela é ementa. Sai do título
+    o código que a base do Senado dá às normas sem número: "Decreto de 02/10/1998 ( seq-sf: 1 )".
     """
+    titulo = CODIGO_DO_SENADO.sub("", titulo)
     primeira, letras = PALAVRA.match(titulo), [c for c in titulo if c.isalpha()]
     if not primeira or primeira[0].lower() not in ESPECIES or 2 * sum(c.isupper() for c in letras) <= len(letras) or not grafia():
         return titulo

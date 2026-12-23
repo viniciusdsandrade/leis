@@ -8,6 +8,7 @@ e quem lê apenas o HTML não vê nada. Este módulo, chamado por catalogo_site.
     <apelido>.html              endereço curto (/cdc, /caramelo) que leva à página da norma, com prévia própria
     index.html                  a capa: site/index.html com os números e as listas do acervo no lugar das marcas <!--…-->
     curiosidades.html           as leis curiosas de site/destaques.json, por tema
+    nasci.html, dados/dias/     que norma federal saiu no dia em que a pessoa nasceu; o que escolhe as do dia está em nota_do_dia()
     direitos.html, direitos.json  as perguntas do dia a dia de site/direitos.json que a lei ainda responde do mesmo jeito
     404.html                    leva o caminho de uma norma sem página ao leitor do site
     sitemap.xml, sitemap-*.xml  o mapa do site
@@ -20,7 +21,9 @@ Site.serve), para nenhum endereço sumir de um dia para o outro, e LIMITE_DAS_PA
 Todo endereço público sai de og:url, em site/index.html: mudar de domínio é mudar essa linha.
 """
 import collections
+import datetime
 import json
+import math
 import os
 import re
 import sys
@@ -46,6 +49,7 @@ LEIS = ("leis-ordinarias", "leis-complementares")
 TEMAS = {"bichos": "Bichos", "comida": "Comida", "esporte": "Esporte", "cidades": "Capitais de tudo", "cultura": "Cultura e datas", "historia": "Do fundo do baú"}
 
 SITE = "Legislação brasileira"
+CONVITE = '<a class="convite" href="nasci"><strong>Que lei nasceu com você?</strong> <span>Digite a sua data de nascimento e veja o que saiu no mesmo dia.</span></a>\n'
 UF_DE = {"AC": "do Acre", "AL": "de Alagoas", "AM": "do Amazonas", "AP": "do Amapá", "BA": "da Bahia", "CE": "do Ceará", "DF": "do Distrito Federal",
          "ES": "do Espírito Santo", "GO": "de Goiás", "MA": "do Maranhão", "MG": "de Minas Gerais", "MS": "de Mato Grosso do Sul", "MT": "de Mato Grosso",
          "PA": "do Pará", "PB": "da Paraíba", "PE": "de Pernambuco", "PI": "do Piauí", "PR": "do Paraná", "RJ": "do Rio de Janeiro",
@@ -60,6 +64,35 @@ ARTIGO_NO_COMECO = re.compile(r"^[\W_]*art(?:igo)?\b[.\s]*\d", re.I | re.M)
 TEXTO_ORIGINAL = re.compile(r"(?:original|publica|republica)", re.I)
 RISCADO = re.compile(r'<(s|del|strike)\b.*?</\1>|<(\w+)[^>]*\bclass="[^"]*\briscado\b.*?</\2>', re.S)
 REVOGADA_POR = re.compile(r"Revogad[oa] pel[oa] .+?\d{4}(?=\.(?:\s|$))", re.I)  # "Revogado pelo Decreto nº 11.077, de 2022. O Planalto risca..."
+
+# "Que lei nasceu com você?" (/nasci): o que torna uma norma interessante para quem fez aniversário no dia dela
+DIAS_DESDE = "1900-01-01"
+POR_DIA, POR_MES, PERTO, LONGE = 3, 5, 15, 60   # quantas de cada dia e de cada mês; até quantos dias de distância se procura outra
+NOTA_MINIMA = 2.5
+E_OUTRAS = re.compile(r",?\s+e\s+(?:dá|determina)\s+outras\s+providências\.?$", re.I)
+PESO_DO_TIPO = {"atos-institucionais": 6, "emendas-constitucionais": 5, "leis-complementares": 5, "leis-constitucionais": 4, "leis-ordinarias": 4,
+                "decretos-lei": 3.5, "leis-delegadas": 3, "medidas-provisorias": 2, "decretos": 1, "decretos-nao-numerados": 1}
+# trata de uma pessoa só, ou de luto e tragédia: fica de fora
+FORA_DO_DIA = re.compile(r"""\b(?:pens(?:ao|oes)\b|cidada(?:o|os|a|as)\b|viuva|bacharel|senhora?\b|dona?\b|herdeir|lavrar?\b|pesquisar\b|jazida|naturaliz|exonera|demit|
+    aposenta(?!doria)|provento|ex-(?:funcionari|servidor|combatente)|indulto|luto\b|pena\ de\b|promove\b|nacionalidade|montepio|condecora|extradi|expuls|falec|mort[eo]|
+    vitima|calamidade|indeniza|sitio\b|intervencao)""", re.X)
+# assunto de repartição: perde pontos
+DE_REPARTICAO = re.compile(r"""\b(?:credito|retific|isen(?:ta|cao)|receita|despesa|orcament|cargos?\b|quadros?\b|vencimento|gratificac|prorrog|utilidade\ publica|desapropri|
+    transposic|enquadrament|protocolo|autoriza|reconhec|doa(?:r|cao)\b|soldo|remunerac|delega|dispendio|pessoal\b|contrato|nova\ redac|tribuna(?:l|is)\ regiona|varas?\b|
+    subvenc|aforament|imove(?:l|is)|taxas?\b|energia\ eletrica|concess|outorga|renova\b|permissao|companhia|sociedade\ (?:anonima|por)|ltda|funcoes|lotacao|carreira|tabela|
+    servidor|verba|dotac|remanej|efetivos?\b|aliquota|tarifa|impost|fundo\b|regimento|estrutura|comissao|grupo\ de\ trabalho|acordo\b|ajuste\b|convenio|dispositivo|artigos?\b|
+    arts?\b|inciso|paragrafo|decreto|empresa\b|estatutos?\ d[ao]\ |coletoria|consulado|embaixada|regulament|capital\ social|faculdade|transfere\b|redistribu|extin[gct]|suprime|
+    desativa|cota\b|contingente|fiscaliza)""", re.X)
+SO_MEXE_EM_OUTRA = re.compile(r"(?:altera|modifica|acresce|revoga|suspende|inclui|da nova|torna sem|prorroga|abre |fixa|estende|restabelece|dispoe sobre a (?:execuc|aplicac)ao|consolida)")
+# assunto de todo mundo: ganha pontos
+DE_TODO_MUNDO = re.compile(r"""\b(?:dia\ (?:nacional|mundial|internacional|d[oa]s?)\b|semana\ (?:nacional|d[ao])\b|ano\ (?:inter)?nacional\b|parque\ nacional|protecao\ ambiental|terra\ indigena|
+    reserva\ (?:biologica|indigena|ecologica|extrativista)|estacao\ ecologica|floresta\ nacional|codigo\ (?!de\ vencimentos)|estatuto\ d[aoe]s?\ (?!univers|banco|caixa|funda)|
+    lei\ organica|proibe|simbolo|bandeira|hino\b|heroi|patron[oa]\b|capital\ nacional|monumento|patrimonio\ (?:historic|cultural|natural)|consumidor|crianca|adolescente|mulher|
+    idos[oa]|gestante|maternidade|paternidade|trabalhador|empregad[oa]s?\ domestic|casamento|divorcio|futebol|esporte|desport|olimpi|copa\ do\ mundo|loteria|cruzeiro\b|cruzado|
+    moeda|cinema|radiodifus|televis|carnaval|feriado|salario.minimo|gratificacao\ de\ natal|ferias\b|greve\b|ensino\b|escolas?\b|crimes?\b|racismo|eleic|voto\b|transito\b|fauna|
+    caca\b|pesca\b|animais|florest|indios?\b|aviac|espacial|antartida|museu|biblioteca|teatro|artista|petrole|energia\ nuclear|brasilia\b|profissao|medicamento|cigarr|fumo\b|
+    bebida|vacina|transplante|doacao\ de\ (?:sangue|orgaos)|internet|computador|hora\ de\ verao|cria\ o\ (?:estado|municipio|territorio|ministerio|instituto)|
+    cria\ [ao]\ universidade|institui\ [ao]s?\ )""", re.X)
 
 Norma = collections.namedtuple("Norma", "caminho pasta arquivo blob titulo resumo data numero tipo marcas municipio grupo")
 Relacao = collections.namedtuple("Relacao", "caminho titulo data atos")
@@ -157,6 +190,15 @@ def grupo_da_norma(caminho, data):
 
 FEZ = {"a": "alterou", "c": "acrescentou", "r": "revogou", "t": "retificou", "o": "consolidou", "s": "sucedeu", "g": "regulamentou"}
 FEITO = {"a": "alterad", "c": "acrescentad", "r": "revogad", "t": "retificad", "o": "consolidad", "s": "sucedid", "g": "regulamentad"}
+
+
+def nota_do_dia(tipo, ementa, mudancas):
+    """Quanto a norma interessa a quem nasceu no dia dela, ou None. `tipo` é a pasta do tipo; `mudancas`, quantas outras já mexeram nela."""
+    texto = marcacao.sem_acento(ementa.lower())
+    if tipo not in PESO_DO_TIPO or not 25 <= len(texto) <= 400 or texto.startswith("art") or FORA_DO_DIA.search(texto):
+        return None
+    chato, bom = (min(5, 2.5 * len(set(r.findall(texto)))) for r in (DE_REPARTICAO, DE_TODO_MUNDO))
+    return PESO_DO_TIPO[tipo] + 1.2 * math.log2(1 + mudancas) + bom - chato - 2 * bool(SO_MEXE_EM_OUTRA.match(texto)) - (len(texto) > 220)
 
 
 def enumerar(lista):
@@ -327,8 +369,9 @@ class Site:
         self.perguntas = collections.defaultdict(list)  # norma -> as perguntas que ela responde
         for p in self.direitos["perguntas"]:
             self.perguntas[p["caminho"]].append(p)
-        self.fixas = set(self.codigos) | set(self.curiosidades) | set(self.perguntas)
-        for nome in ("estilo.css", "pagina.js"):
+        self.marcos = {d["caminho"]: d for d in self.destaques["marcos"]}
+        self.fixas = set(self.codigos) | set(self.curiosidades) | set(self.perguntas) | set(self.marcos)
+        for nome in ("estilo.css", "pagina.js", "nasci.js"):
             self.versoes[nome] = c.versao_do_arquivo(os.path.join(estatico, nome))
 
     # ---- escolha
@@ -344,7 +387,7 @@ class Site:
 
     def escolher(self, sofre, faz, federais, docs_federais):
         """Fecha a fila: tira as federais antigas pouco citadas e põe as mais novas de cada grupo na frente."""
-        self.sofre, self.faz, self.federais = sofre, faz, federais
+        self.sofre, self.faz, self.federais, self.docs_federais = sofre, faz, federais, docs_federais
         fila = [n for n in self.candidatas.values()
                 if n.grupo != 4 or len(sofre.get(n.caminho[len("federal/"):], ())) >= RELACOES_MINIMAS]
         self.fila = sorted(fila, key=lambda n: (n.grupo, tuple(-ord(x) for x in n.data[:10]), n.caminho))
@@ -889,7 +932,7 @@ class Site:
         self.gravar("curiosidades.html", "".join((
             self.cabeca("", "curiosidades", titulo, descricao, dados), self.topo(""), trilha,
             f'<header class="cabeca"><h1>{e_(titulo)}</h1><p class="descricao">Todas estão no acervo, com o texto e o link da fonte oficial. Toque em uma para ler o artigo.</p></header>\n',
-            blocos, self.rodape(""))))
+            blocos, CONVITE, self.rodape(""))))
         self.mapa["inicio"].append(("curiosidades", None))
 
     def conferir_perguntas(self, n, html, sofre):
@@ -949,6 +992,83 @@ class Site:
                                                       "Para ajuda gratuita, procure a Defensoria Pública do seu estado; em compras, o Procon; no trabalho, o sindicato da sua categoria."), "</section>\n",
             self.rodape(""))))
         self.mapa["inicio"].append(("direitos", self.direitos["conferidas_em"]))
+
+    def por_dia(self):
+        """{dia: [(nota, caminho, título, ementa), ...]}: as federais de cada dia que passam da nota mínima, da mais para a menos interessante."""
+        hoje, dias = self.data_commit[:10], collections.defaultdict(list)
+        for caminho, d in self.marcos.items():
+            n = self.normas.get(caminho)
+            if n:
+                dias[d.get("data") or n.data].append((99, caminho, sem_marcas(n.titulo), d["texto"]))
+        for pasta, docs in self.docs_federais.items():
+            for arquivo, titulo, resumo, data, _numero, _tipo, marcas in docs:
+                if DIAS_DESDE <= data <= hoje and re.fullmatch(r"\d{4}-\d\d-\d\d", data) and not marcas & self.c.INICIO_DO_TEXTO and f"{pasta}/{arquivo}" not in self.marcos:
+                    ementa = sem_marcas(resumo)
+                    nota = nota_do_dia(pasta.split("/")[1], ementa, len(self.sofre.get(f"{pasta}/{arquivo}"[len("federal/"):], ())))
+                    if nota is not None and nota >= NOTA_MINIMA:
+                        dias[data].append((nota, f"{pasta}/{arquivo}", sem_marcas(titulo), ementa))
+        for dia, lista in dias.items():
+            lista.sort(key=lambda x: (-x[0], x[1]))
+            comeco = {}  # no mesmo dia saem decretos quase iguais: fica um de cada
+            for x in lista:
+                comeco.setdefault(" ".join(marcacao.sem_acento(x[3].lower()).split()[:5]), x)
+            dias[dia] = list(comeco.values())[:POR_DIA]
+        return dias
+
+    def dias_do_ano(self, dias, ano):
+        """O arquivo dados/dias/<ano>.json: {"n": [[título, ementa, link, dia, apelido], ...], "d": {"0412": [posições em "n"]}, "m": [as do mês, 12 vezes]}. O dia sem
+        norma leva à mais interessante de perto, que perde meio ponto por dia de distância."""
+        lugar, normas = {}, []
+
+        def posicao(dia, x):
+            _nota, caminho, titulo, ementa = x
+            if caminho not in lugar:
+                lugar[caminho] = len(normas)
+                apelido = (self.marcos.get(caminho) or self.codigos.get(caminho) or {}).get("nome", "")
+                normas.append([titulo, cortar(E_OUTRAS.sub(".", ementa), 220), self.link("" if caminho in self.normas else "./", caminho), dia, apelido])
+            return lugar[caminho]
+        do_dia, do_mes, d = {}, [[] for _ in range(12)], datetime.date(ano, 1, 1)
+        while d.year == ano and d.isoformat() <= self.data_commit[:10]:
+            dia, um_dia = d.isoformat(), datetime.timedelta(1)
+            escolhidas = [(dia, x) for x in dias.get(dia, ())]
+            do_mes[d.month - 1] += escolhidas
+            for ate in (PERTO, LONGE):
+                if not escolhidas:
+                    outros = [(k, (d + k * um_dia).isoformat()) for k in range(-ate, ate + 1)]
+                    escolhidas = [(o, x) for _nota, o, x in sorted(((dias[o][0][0] - abs(k) / 2, o, dias[o][0]) for k, o in outros if o in dias), key=lambda y: -y[0])[:1]]
+            if escolhidas:
+                do_dia[f"{d:%m%d}"] = [posicao(o, x) for o, x in escolhidas]
+            d += um_dia
+        do_mes = [[posicao(o, x) for o, x in sorted(lista, key=lambda y: -y[1][0])[:POR_MES]] for lista in do_mes]
+        return {"n": normas, "d": do_dia, "m": do_mes} if normas else None
+
+    def pagina_de_nascimento(self):
+        """"Que lei nasceu com você?": a pessoa digita a data, e site/nasci.js mostra as normas do dia. A data não sai do aparelho: a página só pede o arquivo do ano."""
+        dias, anos = self.por_dia(), []
+        for ano in range(int(DIAS_DESDE[:4]), int(self.data_commit[:4]) + 1):
+            dados = self.dias_do_ano(dias, ano)
+            if dados:
+                self.gravar(f"dados/dias/{ano}.json", json.dumps(dados, ensure_ascii=False, separators=(",", ":")))
+                anos.append(ano)
+        trilha, migalhas = self.trilha("", [("Que lei nasceu com você?", None)])
+        titulo, descricao = "Que lei nasceu com você?", "Digite a data do seu nascimento e veja que lei ou decreto federal saiu no mesmo dia, com o texto e o link da fonte oficial."
+        dados = {"@context": "https://schema.org", "@graph": [migalhas, {"@type": "WebPage", "url": self.endereco("nasci"), "name": titulo, "description": descricao, "inLanguage": "pt-BR",
+                 "isPartOf": {"@type": "WebSite", "name": SITE, "url": self.url}}]}
+        marcos = sorted((d.get("data") or self.normas[c].data, d) for c, d in self.marcos.items() if c in self.normas)
+        linhas = "".join(f'<li data-dia="{dia}"><span class="marco-ano">{dia[:4]}</span><div><a href="{a_(codificar(d["caminho"]))}">{e_(d["nome"])}</a><p>{e_(d["texto"])}</p></div></li>\n' for dia, d in marcos)
+        self.gravar("nasci.html", "".join((
+            self.cabeca("", "nasci", titulo, descricao, dados, extra=f'<script src="nasci.js{self.versoes["nasci.js"]}" defer></script>\n'), self.topo(""), trilha,
+            f'<header class="cabeca"><h1>{titulo}</h1><p class="descricao">Digite a data do seu nascimento e veja que lei ou decreto federal saiu no mesmo dia.</p></header>\n',
+            f'<form class="nasci" id="nasci" data-anos="{min(anos, default=0)}-{max(anos, default=0)}" novalidate hidden><label for="nasci-dia">Data de nascimento</label>'
+            '<div class="nasci-campo"><input id="nasci-dia" type="text" inputmode="numeric" autocomplete="bday" placeholder="dd/mm/aaaa" maxlength="10" aria-describedby="nasci-erro nasci-nota">'
+            '<button class="botao primario" type="submit">Descobrir</button></div><p class="nasci-erro" id="nasci-erro" role="alert"></p>'
+            '<p class="nasci-nota" id="nasci-nota">A data fica no seu aparelho. O site só baixa a lista de leis do ano.</p></form>\n'
+            '<noscript><p class="nota-local">Esta página precisa de JavaScript. Sem ele, veja as <a href="federal/">normas federais por tipo e ano</a>.</p></noscript>\n'
+            '<section id="nasci-resultado" aria-labelledby="nasci-titulo" hidden></section>\n',
+            '<section class="bloco" aria-labelledby="t-marcos"><div class="bloco-cabeca"><h2 id="t-marcos">Leis que mudaram a vida no Brasil</h2></div>'
+            f'<p class="marcos-dica">Com a sua data, a lista diz quantos anos você tinha em cada uma.</p><ol class="marcos">\n{linhas}</ol></section>\n' if marcos else "",
+            self.rodape(""))))
+        self.mapa["inicio"].append(("nasci", None))
 
     def painel(self, arvore, total):
         """O acervo em números, com o gráfico parado. app.js põe no lugar o que responde ao toque: ver painelAcervo() e graficoDecadas()."""
@@ -1164,6 +1284,7 @@ class Site:
         listas = self.listas(arvore)
         self.pagina_de_curiosidades()
         self.pagina_de_direitos()
+        self.pagina_de_nascimento()
         self.capa(arvore, contagem, recentes, total)
         curtos = self.curtos()
         self.erro_404()
