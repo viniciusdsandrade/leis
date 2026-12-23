@@ -19,6 +19,7 @@ import json
 import os
 import re
 import sys
+import threading
 import urllib.parse
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
@@ -124,6 +125,28 @@ def arquivo_texto(s):
     return None, False
 
 
+DONOS, TRANCA = {}, threading.Lock()  # caminho sem .md -> ch_norma de quem o tem
+
+
+def dono(md):
+    """O ch_norma da norma que já está em `md`, ou None."""
+    if md not in DONOS and os.path.exists(md):
+        with open(md, encoding="utf-8") as f:
+            m = re.search(r'(?m)^fonte: "?https?://[^/]+/sinj/Norma/([^/]+)/', f.read(8000))
+        DONOS[md] = m[1] if m else ""
+    return DONOS.get(md)
+
+
+def lugar(pasta, ano, slug, ch):
+    """Os caminhos da norma. Cada órgão do DF numera as suas portarias: a segunda com o mesmo número e o mesmo dia leva o ch_norma no nome."""
+    with TRANCA:
+        md, fonte = caminhos(UF, pasta, ano, slug)
+        if dono(md) not in (None, "", ch):
+            md, fonte = caminhos(UF, pasta, ano, f"{slug}-id{ch[:8]}")
+        DONOS.setdefault(md, ch)
+    return md, fonte
+
+
 def processar(s):
     pasta, nome, prefixo = TIPOS[s["_ch_tipo"]]
     d, m, a = (s.get("dt_assinatura") or "01/01/0000").split("/")
@@ -131,7 +154,7 @@ def processar(s):
     slug = f"{prefixo}-{numero or 'sn'}-{a}-{m}-{d}"
     if s.get("nr_sequencial"):
         slug += f"-s{s['nr_sequencial']}"
-    md, fonte = caminhos(UF, pasta, a, slug)
+    md, fonte = lugar(pasta, a, slug, s["ch_norma"])
     if os.path.exists(md):
         return "pulado", None
     nome_arq, compilado = arquivo_texto(s)

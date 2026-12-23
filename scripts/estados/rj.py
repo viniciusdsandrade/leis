@@ -196,7 +196,14 @@ def corpo_normativo(pagina):
                 self.attrs = dict(attrs)
         parser = Imagem()
         parser.feed(m[0])
-        return "" if imagem_de_interface(parser.attrs) else m[0]
+        if imagem_de_interface(parser.attrs):
+            return ""
+        lados = [int(v) for v in (parser.attrs.get("width"), parser.attrs.get("height")) if re.fullmatch(r"\d+", v or "")]
+        # Colada do Word, a tabela traz imagens de 1 a 3 pontos que só guardam o lugar da célula, e o marcador de lista vira
+        # um quadradinho de 9 por 9. Nenhuma das duas comporta letra ou número.
+        if len(lados) == 2 and min(lados) <= 3:
+            return ""
+        return "• " if len(lados) == 2 and max(lados) <= 9 else m[0]
     trecho = re.sub(r"<img\b[^>]*>", remover_interface, trecho, flags=re.I)
     # O que a base mostra tachado, a redação revogada, fica tachado (~~). O par de ~~ que o leitor de Markdown não
     # reconheceria ("d~~) Auditoria~~") vira <del>.

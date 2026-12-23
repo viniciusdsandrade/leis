@@ -77,6 +77,30 @@ class Pendencias(unittest.TestCase):
         self.assertTrue(embutida.startswith("data:image/png;base64, sha256 "), embutida)
 
 
+class Indice(unittest.TestCase):
+    """A API recusa de vez em quando uma página no meio da lista; a recusa não pode passar por fim da lista."""
+
+    def coletar(self, respostas):
+        pedidos = iter(respostas)
+
+        def get(url, _tipo):
+            status, ids = next(pedidos)
+            return status, json.dumps({"total_resultados": 3, "resultados": [{"id": i} for i in ids]}).encode(), None
+        with tempfile.TemporaryDirectory() as raiz, mock.patch.object(go, "RAIZ_ESTADUAIS", raiz), mock.patch.object(go, "TIPOS", {1: "lei"}), \
+                mock.patch.object(go.rede, "get", get), mock.patch.object(go.time, "sleep"):
+            return [i["id"] for i in go.indice(refazer=True)]
+
+    def test_pede_de_novo_a_pagina_recusada(self):
+        self.assertEqual(self.coletar([(200, [1, 2]), (403, []), (200, [2, 3])]), [1, 2, 3])
+
+    def test_recusa_que_nao_passa_para_a_coleta(self):
+        with self.assertRaisesRegex(RuntimeError, "página 2 do tipo 1"):
+            self.coletar([(200, [1, 2])] + [(503, [])] * 4)
+
+    def test_a_lista_que_acaba_antes_do_total_fica_com_o_que_veio(self):
+        self.assertEqual(self.coletar([(200, [1, 2]), (200, [])]), [1, 2])
+
+
 class Situacao(unittest.TestCase):
     def test_muda_com_a_fonte(self):
         cab = 'numero: "1"\nsituacao: "Em Vigor"\nrevogada: false\nversao_texto: "x"'

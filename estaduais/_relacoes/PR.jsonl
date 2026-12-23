@@ -5216,7 +5216,7 @@
 {"norma":"PR/portarias/1998/port-1091-1998-id67416","revoga":{"PR/portarias/1998/port-1069-1998-id67369":[""]}}
 {"norma":"PR/portarias/2017/port-31-2017-id169045","revoga":{"PR/portarias/2015/port-17-2015-id149243":[""]}}
 {"norma":"PR/portarias/2022/port-055-2022-id266091","altera":{"PR/portarias/2022/port-054-2022-id265945":[]}}
-{"norma":"PR/portarias/2022/port-090-2022-id276608","revoga":{"PR/resolucoes/2022/res-1069-2022-id263507":[""]}}
+{"norma":"PR/portarias/2022/port-090-2022-id276608","altera":{"PR/resolucoes/2022/res-1069-2022-id263507":[]}}
 {"norma":"PR/portarias/2023/port-26-2023-id305350","altera":{"PR/portarias/2023/port-25-2023-id305276":[]}}
 {"norma":"PR/portarias/2023/port-34-2023-id308004","revoga":{"PR/portarias/2023/port-33-2023-id307163":["Art. 1, Inciso IV"]}}
 {"norma":"PR/portarias/2024/port-102-2024-id348031","revoga":{"PR/portarias/2024/port-74-2024-id332950":[""]}}
@@ -5350,34 +5350,34 @@
 {"norma":"PR/resolucoes/2022/res-1147-2022-id265961","revoga":{"PR/resolucoes/2022/res-1109-2022-id265055":[""],"PR/resolucoes/2022/res-1110-2022-id265056":[""],"PR/resolucoes/2022/res-1113-2022-id265078":[""],"PR/resolucoes/2022/res-1114-2022-id265079":[""]}}
 {"norma":"PR/resolucoes/2022/res-1162-2022-id266171","revoga":{"PR/resolucoes/2022/res-1126-2022-id265254":[""]}}
 {"norma":"PR/resolucoes/2022/res-1164-2022-id266173","revoga":{"PR/resolucoes/2020/res-386-2020-id237676":[""]}}
-{"norma":"PR/resolucoes/2022/res-1170-2022-id266289","revoga":{"PR/resolucoes/2021/res-888-2021-id254640":[""]}}
-{"norma":"PR/resolucoes/2022/res-1177-2022-id266541","revoga":{"PR/resolucoes/2022/res-1122-2022-id265098":[""]}}
+{"norma":"PR/resolucoes/2022/res-1170-2022-id266289","altera":{"PR/resolucoes/2021/res-888-2021-id254640":[]}}
+{"norma":"PR/resolucoes/2022/res-1177-2022-id266541","altera":{"PR/resolucoes/2022/res-1122-2022-id265098":[]}}
 {"norma":"PR/resolucoes/2022/res-1180-2022-id266657","revoga":{"PR/resolucoes/2021/res-590-2021-id245960":[""]}}
-{"norma":"PR/resolucoes/2022/res-1181-2022-id266658","revoga":{"PR/resolucoes/2021/res-794-2021-id252716":[""]}}
+{"norma":"PR/resolucoes/2022/res-1181-2022-id266658","altera":{"PR/resolucoes/2021/res-794-2021-id252716":[]}}
 {"norma":"PR/resolucoes/2022/res-1224-2022-id267920","revoga":{"PR/resolucoes/2021/res-602-2021-id246257":[""]}}
 {"norma":"PR/resolucoes/2022/res-1241-2022-id268432","altera":{"PR/resolucoes/2021/res-598-2021-id246253":[]}}
-{"norma":"PR/resolucoes/2022/res-1243-2022-id268587","revoga":{"PR/resolucoes/2019/res-206-2019-id227992":[""]}}
+{"norma":"PR/resolucoes/2022/res-1243-2022-id268587","altera":{"PR/resolucoes/2019/res-206-2019-id227992":[]}}
 {"norma":"PR/resolucoes/2022/res-1244-2022-id268651","altera":{"PR/resolucoes/2021/res-706-2021-id249710":[]}}
-{"norma":"PR/resolucoes/2022/res-1245-2022-id268869","revoga":{"PR/resolucoes/2022/res-973-2022-id259771":[""]}}
-{"norma":"PR/resolucoes/2022/res-1246-2022-id268872","revoga":{"PR/resolucoes/2022/res-1234-2022-id268185":[""]}}
-{"norma":"PR/resolucoes/2022/res-1256-2022-id269553","revoga":{"PR/resolucoes/2022/res-1140-2022-id265672":[""]}}
+{"norma":"PR/resolucoes/2022/res-1245-2022-id268869","altera":{"PR/resolucoes/2022/res-973-2022-id259771":[]}}
+{"norma":"PR/resolucoes/2022/res-1246-2022-id268872","altera":{"PR/resolucoes/2022/res-1234-2022-id268185":[]}}
+{"norma":"PR/resolucoes/2022/res-1256-2022-id269553","altera":{"PR/resolucoes/2022/res-1140-2022-id265672":[]}}
 {"norma":"PR/resolucoes/2022/res-1262-2022-id269737","revoga":{"PR/resolucoes/2022/res-1028-2022-id261778":[""]}}
 {"norma":"PR/resolucoes/2022/res-1267-2022-id270081","altera":{"PR/resolucoes/2015/res-10-2015-id137126":[]}}
 {"norma":"PR/resolucoes/2022/res-1269-2022-id270349","altera":{"PR/resolucoes/2021/res-707-2021-id249753":["Art. 1, Inciso II"]}}
-{"norma":"PR/resolucoes/2022/res-1272-2022-id270373","revoga":{"PR/resolucoes/2022/res-989-2022-id260211":[""]}}
-{"norma":"PR/resolucoes/2022/res-1275-2022-id270536","revoga":{"PR/resolucoes/2022/res-1231-2022-id268175":[""]}}
+{"norma":"PR/resolucoes/2022/res-1272-2022-id270373","altera":{"PR/resolucoes/2022/res-989-2022-id260211":[]}}
+{"norma":"PR/resolucoes/2022/res-1275-2022-id270536","altera":{"PR/resolucoes/2022/res-1231-2022-id268175":[]}}
 {"norma":"PR/resolucoes/2022/res-1280-2022-id270856","revoga":{"PR/resolucoes/2022/res-1007-2022-id261215":[""]}}
-{"norma":"PR/resolucoes/2022/res-1291-2022-id271648","revoga":{"PR/resolucoes/2022/res-1021-2022-id261433":[""]}}
-{"norma":"PR/resolucoes/2022/res-1292-2022-id271652","revoga":{"PR/resolucoes/2022/res-1258-2022-id269561":[""]}}
-{"norma":"PR/resolucoes/2022/res-1300-2022-id272513","revoga":{"PR/resolucoes/2022/res-955-2022-id259036":[""]}}
+{"norma":"PR/resolucoes/2022/res-1291-2022-id271648","altera":{"PR/resolucoes/2022/res-1021-2022-id261433":[]}}
+{"norma":"PR/resolucoes/2022/res-1292-2022-id271652","altera":{"PR/resolucoes/2022/res-1258-2022-id269561":[]}}
+{"norma":"PR/resolucoes/2022/res-1300-2022-id272513","altera":{"PR/resolucoes/2022/res-955-2022-id259036":[]}}
 {"norma":"PR/resolucoes/2022/res-1309-2022-id273499","revoga":{"PR/resolucoes/2020/res-329-2020-id233282":[""]}}
 {"norma":"PR/resolucoes/2022/res-1314-2022-id274911","revoga":{"PR/resolucoes/2021/res-787-2021-id252243":[""]}}
-{"norma":"PR/resolucoes/2022/res-1318-2022-id275002","revoga":{"PR/resolucoes/2022/res-1015-2022-id261251":[""]}}
-{"norma":"PR/resolucoes/2022/res-1319-2022-id275004","revoga":{"PR/resolucoes/2021/res-728-2021-id250463":[""]}}
+{"norma":"PR/resolucoes/2022/res-1318-2022-id275002","altera":{"PR/resolucoes/2022/res-1015-2022-id261251":[]}}
+{"norma":"PR/resolucoes/2022/res-1319-2022-id275004","altera":{"PR/resolucoes/2021/res-728-2021-id250463":[]}}
 {"norma":"PR/resolucoes/2022/res-1322-2022-id275219","revoga":{"PR/resolucoes/2022/res-1060-2022-id262844":[""]}}
 {"norma":"PR/resolucoes/2022/res-1323-2022-id275115","revoga":{"PR/resolucoes/2022/res-1193-2022-id267435":[""]}}
 {"norma":"PR/resolucoes/2022/res-1328-2022-id275422","revoga":{"PR/resolucoes/2022/res-1320-2022-id275051":[""]}}
-{"norma":"PR/resolucoes/2022/res-1339-2022-id277090","revoga":{"PR/resolucoes/2021/res-909-2021-id255314":[""]}}
+{"norma":"PR/resolucoes/2022/res-1339-2022-id277090","altera":{"PR/resolucoes/2021/res-909-2021-id255314":[]}}
 {"norma":"PR/resolucoes/2022/res-1340-2022-id277094","revoga":{"PR/resolucoes/2021/res-894-2021-id255056":[""]}}
 {"norma":"PR/resolucoes/2022/res-950-2022-id259083","revoga":{"PR/resolucoes/2021/res-517-2021-id244369":[""]}}
 {"norma":"PR/resolucoes/2022/res-956-2022-id259192","revoga":{"PR/resolucoes/2021/res-825-2021-id253172":[""]}}
@@ -5390,7 +5390,7 @@
 {"norma":"PR/resolucoes/2023/res-01-2023-id282317","revoga":{"PR/resolucoes/2021/res-512-2021-id244333":[""]}}
 {"norma":"PR/resolucoes/2023/res-027-2023-id284896","altera":{"PR/resolucoes/2022/res-1146-2022-id265954":["Art. 2, Inciso IV"]}}
 {"norma":"PR/resolucoes/2023/res-066-2023-id288264","acrescenta":{"PR/resolucoes/2023/res-058-2023-id287738":["Art. 2, Inciso XV"]}}
-{"norma":"PR/resolucoes/2023/res-149-2023-id291438","revoga":{"PR/resolucoes/2023/res-134-2023-id290896":[""]}}
+{"norma":"PR/resolucoes/2023/res-149-2023-id291438","altera":{"PR/resolucoes/2023/res-134-2023-id290896":[]}}
 {"norma":"PR/resolucoes/2023/res-188-2023-id293882","revoga":{"PR/resolucoes/2023/res-123-2023-id290506":[""]}}
 {"norma":"PR/resolucoes/2023/res-192-2023-id294194","revoga":{"PR/resolucoes/2023/res-075-2023-id289091":[""]}}
 {"norma":"PR/resolucoes/2023/res-204-2023-id294491","revoga":{"PR/resolucoes/2023/res-143-2023-id291176":[""]}}
@@ -5398,19 +5398,19 @@
 {"norma":"PR/resolucoes/2023/res-224-2023-id295456","revoga":{"PR/resolucoes/2023/res-217-2023-id295237":[""]}}
 {"norma":"PR/resolucoes/2023/res-225-2023-id295457","revoga":{"PR/resolucoes/2023/res-178-2023-id293177":[""]}}
 {"norma":"PR/resolucoes/2023/res-241-2023-id296287","altera":{"PR/resolucoes/2023/res-198-2023-id294211":[]}}
-{"norma":"PR/resolucoes/2023/res-244-2023-id296617","revoga":{"PR/resolucoes/2023/res-096-2023-id290210":[""],"PR/resolucoes/2023/res-126-2023-id290513":[""]}}
-{"norma":"PR/resolucoes/2023/res-253-2023-id296970","revoga":{"PR/resolucoes/2023/res-127-2023-id290895":[""]}}
-{"norma":"PR/resolucoes/2023/res-256-2023-id296992","revoga":{"PR/resolucoes/2023/res-151-2023-id291447":[""]}}
-{"norma":"PR/resolucoes/2023/res-259-2023-id297462","altera":{"PR/resolucoes/2023/res-160-2023-id292150":[]},"revoga":{"PR/resolucoes/2023/res-176-2023-id293168":[""]}}
+{"norma":"PR/resolucoes/2023/res-244-2023-id296617","altera":{"PR/resolucoes/2023/res-126-2023-id290513":[]},"revoga":{"PR/resolucoes/2023/res-096-2023-id290210":[""]}}
+{"norma":"PR/resolucoes/2023/res-253-2023-id296970","altera":{"PR/resolucoes/2023/res-127-2023-id290895":[]}}
+{"norma":"PR/resolucoes/2023/res-256-2023-id296992","altera":{"PR/resolucoes/2023/res-151-2023-id291447":[]}}
+{"norma":"PR/resolucoes/2023/res-259-2023-id297462","altera":{"PR/resolucoes/2023/res-176-2023-id293168":[],"PR/resolucoes/2023/res-160-2023-id292150":[]}}
 {"norma":"PR/resolucoes/2023/res-271-2023-id297798","revoga":{"PR/resolucoes/2023/res-242-2023-id296288":["Art. 3, Inciso I"]}}
 {"norma":"PR/resolucoes/2023/res-272-2023-id297807","revoga":{"PR/resolucoes/2023/res-215-2023-id295079":["Art. 2"]}}
-{"norma":"PR/resolucoes/2023/res-274-2023-id298060","revoga":{"PR/resolucoes/2023/res-268-2023-id297792":[""]}}
-{"norma":"PR/resolucoes/2023/res-280-2023-id298396","revoga":{"PR/resolucoes/2023/res-248-2023-id296811":[""]}}
+{"norma":"PR/resolucoes/2023/res-274-2023-id298060","altera":{"PR/resolucoes/2023/res-268-2023-id297792":[]}}
+{"norma":"PR/resolucoes/2023/res-280-2023-id298396","altera":{"PR/resolucoes/2023/res-248-2023-id296811":[]}}
 {"norma":"PR/resolucoes/2023/res-286-2023-id298529","revoga":{"PR/resolucoes/2023/res-242-2023-id296288":["Art. 3, Inciso II"]}}
 {"norma":"PR/resolucoes/2023/res-289-2023-id298648","altera":{"PR/resolucoes/2023/res-127-2023-id290895":[]}}
 {"norma":"PR/resolucoes/2023/res-290-2023-id298902","revoga":{"PR/resolucoes/2023/res-289-2023-id298648":["Art. 1, Inciso II"]}}
 {"norma":"PR/resolucoes/2023/res-293-2023-id299037","revoga":{"PR/resolucoes/2023/res-267-2023-id297785":[""]}}
-{"norma":"PR/resolucoes/2023/res-294-2023-id299121","revoga":{"PR/resolucoes/2023/res-266-2023-id297782":[""]}}
+{"norma":"PR/resolucoes/2023/res-294-2023-id299121","altera":{"PR/resolucoes/2023/res-266-2023-id297782":[]}}
 {"norma":"PR/resolucoes/2023/res-295-2023-id299129","revoga":{"PR/resolucoes/2023/res-229-2023-id295654":["Art. 1, Inciso I"]}}
 {"norma":"PR/resolucoes/2023/res-300-2023-id299947","revoga":{"PR/resolucoes/2023/res-198-2023-id294211":["Art. 2, Inciso I"]}}
 {"norma":"PR/resolucoes/2023/res-307-2023-id300168","revoga":{"PR/resolucoes/2023/res-111-2023-id290258":["Art. 1, Inciso III"]}}
@@ -5418,7 +5418,7 @@
 {"norma":"PR/resolucoes/2023/res-320-2023-id300730","altera":{"PR/resolucoes/2023/res-160-2023-id292150":[]}}
 {"norma":"PR/resolucoes/2023/res-321-2023-id301435","revoga":{"PR/resolucoes/2023/res-251-2023-id296819":[""]}}
 {"norma":"PR/resolucoes/2023/res-323-2023-id300752","revoga":{"PR/resolucoes/2023/res-014-2023-id282129":[""]}}
-{"norma":"PR/resolucoes/2023/res-324-2023-id300754","revoga":{"PR/resolucoes/2023/res-165-2023-id293010":[""]}}
+{"norma":"PR/resolucoes/2023/res-324-2023-id300754","altera":{"PR/resolucoes/2023/res-165-2023-id293010":[]}}
 {"norma":"PR/resolucoes/2023/res-325-2023-id300755","revoga":{"PR/resolucoes/2023/res-094-2023-id290194":[""]}}
 {"norma":"PR/resolucoes/2023/res-328-2023-id300936","altera":{"PR/resolucoes/2023/res-151-2023-id291447":[]}}
 {"norma":"PR/resolucoes/2023/res-334-2023-id301000","revoga":{"PR/resolucoes/2023/res-054-2023-id287043":[""]}}
@@ -5426,13 +5426,13 @@
 {"norma":"PR/resolucoes/2023/res-343-2023-id301812","revoga":{"PR/resolucoes/2023/res-255-2023-id296990":[""]}}
 {"norma":"PR/resolucoes/2023/res-346-2023-id303715","revoga":{"PR/resolucoes/2023/res-369-2023-id303108":[""]}}
 {"norma":"PR/resolucoes/2023/res-347-2023-id302066","revoga":{"PR/resolucoes/2023/res-091-2023-id289966":[""]}}
-{"norma":"PR/resolucoes/2023/res-349-2023-id302224","revoga":{"PR/resolucoes/2023/res-333-2023-id300980":[""]}}
-{"norma":"PR/resolucoes/2023/res-350-2023-id302604","revoga":{"PR/resolucoes/2023/res-063-2023-id288265":[""]}}
+{"norma":"PR/resolucoes/2023/res-349-2023-id302224","altera":{"PR/resolucoes/2023/res-333-2023-id300980":[]}}
+{"norma":"PR/resolucoes/2023/res-350-2023-id302604","altera":{"PR/resolucoes/2023/res-063-2023-id288265":[]}}
 {"norma":"PR/resolucoes/2023/res-351-2023-id302605","altera":{"PR/resolucoes/2023/res-349-2023-id302224":["Art. 1"]}}
 {"norma":"PR/resolucoes/2023/res-355-2023-id302687","revoga":{"PR/resolucoes/2023/res-236-2023-id296100":["Art. 1, Inciso I"]}}
 {"norma":"PR/resolucoes/2023/res-369-2023-id303108","revoga":{"PR/resolucoes/2023/res-236-2023-id296100":["Art. 2, Inciso V"]}}
 {"norma":"PR/resolucoes/2023/res-370-2023-id303111","revoga":{"PR/resolucoes/2023/res-141-2023-id291172":["Art. 2, Inciso III"]}}
-{"norma":"PR/resolucoes/2023/res-373-2023-id303676","revoga":{"PR/resolucoes/2023/res-129-2023-id290559":[""]}}
+{"norma":"PR/resolucoes/2023/res-373-2023-id303676","altera":{"PR/resolucoes/2023/res-129-2023-id290559":[]}}
 {"norma":"PR/resolucoes/2023/res-383-2023-id304131","revoga":{"PR/resolucoes/2023/res-223-2023-id295450":[""]}}
 {"norma":"PR/resolucoes/2023/res-395-2023-id304711","revoga":{"PR/resolucoes/2023/res-236-2023-id296100":["Art. 1, Inciso II"],"PR/resolucoes/2023/res-242-2023-id296288":["Art. 1, Inciso I"]}}
 {"norma":"PR/resolucoes/2023/res-407-2023-id305225","revoga":{"PR/resolucoes/2023/res-347-2023-id302066":[""]}}
@@ -5446,24 +5446,24 @@
 {"norma":"PR/resolucoes/2023/res-455-2023-id307458","revoga":{"PR/resolucoes/2023/res-199-2023-id294219":[""]}}
 {"norma":"PR/resolucoes/2023/res-459-2023-id307705","revoga":{"PR/resolucoes/2023/res-292-2023-id299104":[""],"PR/resolucoes/2023/res-311-2023-id300203":[""]}}
 {"norma":"PR/resolucoes/2023/res-463-2023-id307729","revoga":{"PR/resolucoes/2023/res-060-2023-id288124":[""]}}
-{"norma":"PR/resolucoes/2023/res-480-2023-id309615","revoga":{"PR/resolucoes/2023/res-343-2023-id301812":[""]}}
+{"norma":"PR/resolucoes/2023/res-480-2023-id309615","altera":{"PR/resolucoes/2023/res-343-2023-id301812":[]}}
 {"norma":"PR/resolucoes/2023/res-495-2023-id311096","revoga":{"PR/resolucoes/2023/res-341-2023-id301810":[""]}}
 {"norma":"PR/resolucoes/2023/res-501-2023-id311798","revoga":{"PR/resolucoes/2023/res-151-2023-id291447":["Art. 1, Inciso III"]}}
 {"norma":"PR/resolucoes/2023/res-502-2023-id311800","altera":{"PR/resolucoes/2023/res-026-2023-id284895":[]}}
 {"norma":"PR/resolucoes/2023/res-512-2023-id313150","revoga":{"PR/resolucoes/2023/res-049-2023-id286188":["Art. 1, Inciso II"]}}
 {"norma":"PR/resolucoes/2023/res-87-2023-id306049","altera":{"PR/resolucoes/2022/res-082-2022-id278675":[]}}
 {"norma":"PR/resolucoes/2024/res-01-2024-id331626","regulamenta":{"PR/decretos/2024/dec-5919-2024-id327205":[]}}
-{"norma":"PR/resolucoes/2024/res-1006-2024-id346629","revoga":{"PR/resolucoes/2023/res-371-2023-id303359":[""]}}
+{"norma":"PR/resolucoes/2024/res-1006-2024-id346629","altera":{"PR/resolucoes/2023/res-371-2023-id303359":[]}}
 {"norma":"PR/resolucoes/2024/res-1010-2024-id347301","revoga":{"PR/resolucoes/2024/res-839-2024-id334081":[""]}}
-{"norma":"PR/resolucoes/2024/res-1012-2024-id347929","revoga":{"PR/resolucoes/2023/res-389-2023-id304221":[""]}}
+{"norma":"PR/resolucoes/2024/res-1012-2024-id347929","altera":{"PR/resolucoes/2023/res-389-2023-id304221":[]}}
 {"norma":"PR/resolucoes/2024/res-1013-2024-id347950","revoga":{"PR/resolucoes/2023/res-245-2023-id296622":[""]}}
 {"norma":"PR/resolucoes/2024/res-527-2024-id316578","revoga":{"PR/resolucoes/2023/res-452-2023-id307155":["Art. 3, Inciso II"]}}
 {"norma":"PR/resolucoes/2024/res-532-2024-id317181","revoga":{"PR/resolucoes/2023/res-293-2023-id299037":[""]}}
 {"norma":"PR/resolucoes/2024/res-540-2024-id317576","altera":{"PR/resolucoes/2023/res-453-2023-id307162":[]}}
-{"norma":"PR/resolucoes/2024/res-547-2024-id317937","revoga":{"PR/resolucoes/2023/res-525-2023-id315342":[""]}}
+{"norma":"PR/resolucoes/2024/res-547-2024-id317937","altera":{"PR/resolucoes/2023/res-525-2023-id315342":[]}}
 {"norma":"PR/resolucoes/2024/res-549-2024-id318361","revoga":{"PR/resolucoes/2023/res-452-2023-id307155":["Art. 2, Inciso II"]}}
-{"norma":"PR/resolucoes/2024/res-561-2024-id318818","revoga":{"PR/resolucoes/2023/res-194-2023-id294199":[""]}}
-{"norma":"PR/resolucoes/2024/res-567-2024-id319366","revoga":{"PR/resolucoes/2023/res-474-2023-id308515":[""]}}
+{"norma":"PR/resolucoes/2024/res-561-2024-id318818","altera":{"PR/resolucoes/2023/res-194-2023-id294199":[]}}
+{"norma":"PR/resolucoes/2024/res-567-2024-id319366","altera":{"PR/resolucoes/2023/res-474-2023-id308515":[]}}
 {"norma":"PR/resolucoes/2024/res-576-2024-id320023","altera":{"PR/resolucoes/2022/res-1146-2022-id265954":["Art. 2"]}}
 {"norma":"PR/resolucoes/2024/res-578-2024-id320030","revoga":{"PR/resolucoes/2023/res-421-2023-id305565":[""]}}
 {"norma":"PR/resolucoes/2024/res-583-2024-id320176","revoga":{"PR/resolucoes/2023/res-073-2023-id289081":["Art. 1, Inciso IV"]}}
@@ -5473,16 +5473,16 @@
 {"norma":"PR/resolucoes/2024/res-603-2024-id321232","revoga":{"PR/resolucoes/2023/res-479-2023-id309372":[""]}}
 {"norma":"PR/resolucoes/2024/res-608-2024-id321594","revoga":{"PR/resolucoes/2023/res-023-2023-id284888":["Art. 1, Inciso III"]}}
 {"norma":"PR/resolucoes/2024/res-610-2024-id321596","revoga":{"PR/resolucoes/2024/res-601-2024-id320997":[""]}}
-{"norma":"PR/resolucoes/2024/res-612-2024-id321600","revoga":{"PR/resolucoes/2024/res-582-2024-id320053":[""]}}
+{"norma":"PR/resolucoes/2024/res-612-2024-id321600","altera":{"PR/resolucoes/2024/res-582-2024-id320053":[]}}
 {"norma":"PR/resolucoes/2024/res-617-2024-id321778","revoga":{"PR/resolucoes/2023/res-011-2023-id304170":["Art. 1, Inciso III"]}}
 {"norma":"PR/resolucoes/2024/res-621-2024-id322099","revoga":{"PR/resolucoes/2024/res-568-2024-id319368":[""]}}
 {"norma":"PR/resolucoes/2024/res-631-2024-id322416","revoga":{"PR/resolucoes/2023/res-383-2023-id304131":[""]}}
 {"norma":"PR/resolucoes/2024/res-647-2024-id323560","revoga":{"PR/resolucoes/2023/res-467-2023-id308002":[""]}}
 {"norma":"PR/resolucoes/2024/res-648-2024-id323563","revoga":{"PR/portarias/2024/port-48-2024-id320180":[""]}}
 {"norma":"PR/resolucoes/2024/res-655-2024-id324224","revoga":{"PR/resolucoes/2024/res-539-2024-id317523":[""]}}
-{"norma":"PR/resolucoes/2024/res-656-2024-id324229","revoga":{"PR/resolucoes/2024/res-631-2024-id322416":[""]}}
+{"norma":"PR/resolucoes/2024/res-656-2024-id324229","altera":{"PR/resolucoes/2024/res-631-2024-id322416":[]}}
 {"norma":"PR/resolucoes/2024/res-665-2024-id324854","revoga":{"PR/resolucoes/2024/res-572-2024-id319845":[""]}}
-{"norma":"PR/resolucoes/2024/res-666-2024-id324856","revoga":{"PR/resolucoes/2023/res-291-2023-id298904":[""]}}
+{"norma":"PR/resolucoes/2024/res-666-2024-id324856","altera":{"PR/resolucoes/2023/res-291-2023-id298904":[]}}
 {"norma":"PR/resolucoes/2024/res-668-2024-id324858","revoga":{"PR/resolucoes/2024/res-614-2024-id321603":[""]}}
 {"norma":"PR/resolucoes/2024/res-682-2024-id325844","revoga":{"PR/resolucoes/2024/res-669-2024-id324859":[""],"PR/resolucoes/2023/res-209-2023-id295042":[""],"PR/resolucoes/2023/res-221-2023-id295248":[""]}}
 {"norma":"PR/resolucoes/2024/res-685-2024-id326553","revoga":{"PR/resolucoes/2023/res-042-2023-id286078":[""]}}
@@ -5490,30 +5490,30 @@
 {"norma":"PR/resolucoes/2024/res-694-2024-id326961","revoga":{"PR/resolucoes/2024/res-617-2024-id321778":[""]}}
 {"norma":"PR/resolucoes/2024/res-700-2024-id327217","revoga":{"PR/resolucoes/2023/res-290-2023-id298902":[""]}}
 {"norma":"PR/resolucoes/2024/res-702-2024-id327593","revoga":{"PR/resolucoes/2023/res-062-2023-id288261":[""]}}
-{"norma":"PR/resolucoes/2024/res-704-2024-id327626","revoga":{"PR/resolucoes/2023/res-093-2023-id289970":[""]}}
+{"norma":"PR/resolucoes/2024/res-704-2024-id327626","altera":{"PR/resolucoes/2023/res-093-2023-id289970":[]}}
 {"norma":"PR/resolucoes/2024/res-706-2024-id327735","revoga":{"PR/resolucoes/2021/res-598-2021-id246253":[""],"PR/resolucoes/2022/res-1241-2022-id268432":[""]}}
 {"norma":"PR/resolucoes/2024/res-715-2024-id328351","altera":{"PR/resolucoes/2024/res-703-2024-id327625":[]}}
 {"norma":"PR/resolucoes/2024/res-716-2024-id328101","revoga":{"PR/resolucoes/2023/res-295-2023-id299129":[""]}}
-{"norma":"PR/resolucoes/2024/res-718-2024-id328353","revoga":{"PR/resolucoes/2023/res-435-2023-id306415":[""]}}
+{"norma":"PR/resolucoes/2024/res-718-2024-id328353","altera":{"PR/resolucoes/2023/res-435-2023-id306415":[]}}
 {"norma":"PR/resolucoes/2024/res-736-2024-id329019","revoga":{"PR/resolucoes/2024/res-713-2024-id328110":[""]}}
 {"norma":"PR/resolucoes/2024/res-743-2024-id329542","revoga":{"PR/resolucoes/2024/res-722-2024-id328365":[""]}}
 {"norma":"PR/resolucoes/2024/res-747-2024-id329549","revoga":{"PR/resolucoes/2023/res-470-2023-id308260":[""]}}
-{"norma":"PR/resolucoes/2024/res-756-2024-id330203","revoga":{"PR/resolucoes/2024/res-745-2024-id329544":[""]}}
+{"norma":"PR/resolucoes/2024/res-756-2024-id330203","altera":{"PR/resolucoes/2024/res-745-2024-id329544":[]}}
 {"norma":"PR/resolucoes/2024/res-758-2024-id330206","revoga":{"PR/resolucoes/2021/res-757-2021-id251678":[""]}}
 {"norma":"PR/resolucoes/2024/res-768-2024-id330864","revoga":{"PR/resolucoes/2023/res-401-2023-id305036":["Art. 1, Inciso IV"]}}
 {"norma":"PR/resolucoes/2024/res-779-2024-id331364","revoga":{"PR/resolucoes/2023/res-492-2023-id311073":[""]}}
 {"norma":"PR/resolucoes/2024/res-782-2024-id331379","revoga":{"PR/resolucoes/2024/res-595-2024-id320990":[""]}}
 {"norma":"PR/resolucoes/2024/res-783-2024-id331382","revoga":{"PR/resolucoes/2024/res-647-2024-id323560":[""]}}
-{"norma":"PR/resolucoes/2024/res-788-2024-id331817","revoga":{"PR/resolucoes/2023/res-147-2023-id291435":[""]}}
-{"norma":"PR/resolucoes/2024/res-789-2024-id331819","revoga":{"PR/resolucoes/2023/res-456-2023-id307572":[""]}}
+{"norma":"PR/resolucoes/2024/res-788-2024-id331817","altera":{"PR/resolucoes/2023/res-147-2023-id291435":[]}}
+{"norma":"PR/resolucoes/2024/res-789-2024-id331819","altera":{"PR/resolucoes/2023/res-456-2023-id307572":[]}}
 {"norma":"PR/resolucoes/2024/res-803-2024-id332181","revoga":{"PR/resolucoes/2024/res-575-2024-id320016":[""]}}
-{"norma":"PR/resolucoes/2024/res-862-2024-id334870","revoga":{"PR/resolucoes/2024/res-688-2024-id326588":[""],"PR/resolucoes/2023/res-026-2023-id284895":[""]}}
+{"norma":"PR/resolucoes/2024/res-862-2024-id334870","altera":{"PR/resolucoes/2024/res-688-2024-id326588":[]},"revoga":{"PR/resolucoes/2023/res-026-2023-id284895":[""]}}
 {"norma":"PR/resolucoes/2024/res-868-2024-id334878","revoga":{"PR/resolucoes/2024/res-811-2024-id332722":[""]}}
 {"norma":"PR/resolucoes/2024/res-869-2024-id334880","revoga":{"PR/resolucoes/2024/res-838-2024-id334078":[""]}}
 {"norma":"PR/resolucoes/2024/res-877-2024-id335590","revoga":{"PR/resolucoes/2024/res-816-2024-id333058":["Art. 1, Inciso I"]}}
 {"norma":"PR/resolucoes/2024/res-890-2024-id337013","revoga":{"PR/resolucoes/2023/res-077-2023-id289491":[""]}}
 {"norma":"PR/resolucoes/2024/res-891-2024-id337016","revoga":{"PR/resolucoes/2024/res-685-2024-id326553":[""]}}
-{"norma":"PR/resolucoes/2024/res-895-2024-id337320","revoga":{"PR/resolucoes/2024/res-685-2024-id326553":[""]}}
+{"norma":"PR/resolucoes/2024/res-895-2024-id337320","altera":{"PR/resolucoes/2024/res-685-2024-id326553":[]}}
 {"norma":"PR/resolucoes/2024/res-897-2024-id337502","revoga":{"PR/resolucoes/2023/res-286-2023-id298529":["Art. 1, Inciso II"]}}
 {"norma":"PR/resolucoes/2024/res-899-2024-id337511","altera":{"PR/resolucoes/2023/res-485-2023-id309964":["Art. 2, Inciso III"]}}
 {"norma":"PR/resolucoes/2024/res-909-2024-id337835","revoga":{"PR/resolucoes/2024/res-883-2024-id336491":[""]}}
@@ -5526,24 +5526,24 @@
 {"norma":"PR/resolucoes/2024/res-956-2024-id343286","revoga":{"PR/resolucoes/2024/res-834-2024-id333839":["Art. 3"]}}
 {"norma":"PR/resolucoes/2024/res-96-2024-id346607","revoga":{"PR/resolucoes/2022/res-78-2022-id261283":[""]}}
 {"norma":"PR/resolucoes/2024/res-960-2024-id343304","altera":{"PR/resolucoes/2023/res-401-2023-id305036":["Art. 1"]}}
-{"norma":"PR/resolucoes/2024/res-965-2024-id343869","revoga":{"PR/resolucoes/2024/res-957-2024-id343289":[""]}}
+{"norma":"PR/resolucoes/2024/res-965-2024-id343869","altera":{"PR/resolucoes/2024/res-957-2024-id343289":[]}}
 {"norma":"PR/resolucoes/2024/res-970-2024-id344291","altera":{"PR/resolucoes/2023/res-420-2023-id305475":["Art. 1"]}}
-{"norma":"PR/resolucoes/2024/res-975-2024-id344307","revoga":{"PR/resolucoes/2024/res-763-2024-id330518":[""]}}
+{"norma":"PR/resolucoes/2024/res-975-2024-id344307","altera":{"PR/resolucoes/2024/res-763-2024-id330518":[]}}
 {"norma":"PR/resolucoes/2024/res-983-2024-id344902","revoga":{"PR/resolucoes/2023/res-363-2023-id303113":[""]}}
 {"norma":"PR/resolucoes/2024/res-984-2024-id344903","revoga":{"PR/resolucoes/2023/res-098-2023-id290216":[""]}}
-{"norma":"PR/resolucoes/2024/res-987-2024-id345043","revoga":{"PR/resolucoes/2024/res-541-2024-id317581":[""]}}
-{"norma":"PR/resolucoes/2024/res-988-2024-id345408","revoga":{"PR/resolucoes/2023/res-445-2023-id307132":[""]}}
+{"norma":"PR/resolucoes/2024/res-987-2024-id345043","altera":{"PR/resolucoes/2024/res-541-2024-id317581":[]}}
+{"norma":"PR/resolucoes/2024/res-988-2024-id345408","altera":{"PR/resolucoes/2023/res-445-2023-id307132":[]}}
 {"norma":"PR/resolucoes/2024/res-991-2024-id345424","revoga":{"PR/resolucoes/2023/res-101-2023-id290224":[""]}}
-{"norma":"PR/resolucoes/2024/res-992-2024-id345425","revoga":{"PR/resolucoes/2024/res-737-2024-id329024":[""]}}
-{"norma":"PR/resolucoes/2024/res-993-2024-id345428","revoga":{"PR/resolucoes/2024/res-976-2024-id344308":[""]}}
+{"norma":"PR/resolucoes/2024/res-992-2024-id345425","altera":{"PR/resolucoes/2024/res-737-2024-id329024":[]}}
+{"norma":"PR/resolucoes/2024/res-993-2024-id345428","altera":{"PR/resolucoes/2024/res-976-2024-id344308":[]}}
 {"norma":"PR/resolucoes/2025/res-01-2025-id355053","regulamenta":{"PR/decretos/2024/dec-5919-2024-id327205":[]}}
 {"norma":"PR/resolucoes/2025/res-1029-2025-id348423","revoga":{"PR/resolucoes/2023/res-406-2023-id305224":[""]}}
 {"norma":"PR/resolucoes/2025/res-1086-2025-id352519","revoga":{"PR/resolucoes/2023/res-411-2023-id305263":[""]}}
-{"norma":"PR/resolucoes/2025/res-1098-2025-id352867","revoga":{"PR/resolucoes/2025/res-1062-2025-id350725":[""]}}
-{"norma":"PR/resolucoes/2025/res-1101-2025-id352870","revoga":{"PR/resolucoes/2024/res-590-2024-id320978":[""]}}
+{"norma":"PR/resolucoes/2025/res-1098-2025-id352867","altera":{"PR/resolucoes/2025/res-1062-2025-id350725":[]}}
+{"norma":"PR/resolucoes/2025/res-1101-2025-id352870","altera":{"PR/resolucoes/2024/res-590-2024-id320978":[]}}
 {"norma":"PR/resolucoes/2025/res-1112-2025-id353602","revoga":{"PR/resolucoes/2024/res-1020-2024-id348024":["Art. 1, Inciso I"]}}
 {"norma":"PR/resolucoes/2025/res-1113-2025-id353606","altera":{"PR/resolucoes/2023/res-236-2023-id296100":["Art. 1"]}}
-{"norma":"PR/resolucoes/2025/res-1114-2025-id353608","revoga":{"PR/resolucoes/2024/res-929-2024-id340482":[""]}}
+{"norma":"PR/resolucoes/2025/res-1114-2025-id353608","altera":{"PR/resolucoes/2024/res-929-2024-id340482":[]}}
 {"norma":"PR/resolucoes/2025/res-1117-2025-id353998","revoga":{"PR/resolucoes/2022/res-1273-2022-id270376":[""]}}
 {"norma":"PR/resolucoes/2025/res-1118-2025-id354115","revoga":{"PR/resolucoes/2025/res-1070-2025-id351633":[""]}}
 {"norma":"PR/resolucoes/2025/res-1119-2025-id354116","altera":{"PR/resolucoes/2023/res-401-2023-id305036":["Art. 1, Inciso XI"]}}
@@ -5554,23 +5554,23 @@
 {"norma":"PR/resolucoes/2025/res-1141-2025-id356221","revoga":{"PR/resolucoes/2025/res-1122-2025-id354123":[""]}}
 {"norma":"PR/resolucoes/2025/res-1144-2025-id356388","revoga":{"PR/resolucoes/2023/res-186-2023-id293730":["Art. 1, Inciso II"]}}
 {"norma":"PR/resolucoes/2025/res-1148-2025-id356681","revoga":{"PR/resolucoes/2025/res-1038-2025-id349022":["Art. 1, Inciso IV"]}}
-{"norma":"PR/resolucoes/2025/res-1154-2025-id356787","revoga":{"PR/resolucoes/2023/res-348-2023-id302223":[""]}}
+{"norma":"PR/resolucoes/2025/res-1154-2025-id356787","altera":{"PR/resolucoes/2023/res-348-2023-id302223":[]}}
 {"norma":"PR/resolucoes/2025/res-1155-2025-id356789","revoga":{"PR/resolucoes/2019/res-003-2019-id215143":[""]}}
 {"norma":"PR/resolucoes/2025/res-1156-2025-id356988","revoga":{"PR/resolucoes/2023/res-024-2023-id284893":["Art. 2"]}}
-{"norma":"PR/resolucoes/2025/res-1163-2025-id357115","revoga":{"PR/resolucoes/2024/res-581-2024-id320051":[""]}}
+{"norma":"PR/resolucoes/2025/res-1163-2025-id357115","altera":{"PR/resolucoes/2024/res-581-2024-id320051":[]}}
 {"norma":"PR/resolucoes/2025/res-1165-2025-id357305","revoga":{"PR/resolucoes/2023/res-006-2023-id280457":[""]}}
 {"norma":"PR/resolucoes/2025/res-1166-2025-id357309","revoga":{"PR/resolucoes/2023/res-215-2023-id295079":["Art. 1, Inciso I"]}}
-{"norma":"PR/resolucoes/2025/res-1167-2025-id357487","revoga":{"PR/resolucoes/2024/res-730-2024-id328628":[""]}}
+{"norma":"PR/resolucoes/2025/res-1167-2025-id357487","altera":{"PR/resolucoes/2024/res-730-2024-id328628":[]}}
 {"norma":"PR/resolucoes/2025/res-1183-2025-id358408","altera":{"PR/resolucoes/2025/res-1172-2025-id357719":[]}}
 {"norma":"PR/resolucoes/2025/res-1186-2025-id358631","revoga":{"PR/resolucoes/2025/res-1170-2025-id357493":["Art. 1, Inciso XV"]}}
 {"norma":"PR/resolucoes/2025/res-1200-2025-id359530","revoga":{"PR/resolucoes/2025/res-1087-2025-id352520":["Art. 1, Inciso IV"]}}
 {"norma":"PR/resolucoes/2025/res-1208-2025-id360045","revoga":{"PR/resolucoes/2025/res-1201-2025-id359547":["Art. 1, Inciso I"]}}
 {"norma":"PR/resolucoes/2025/res-1210-2025-id360053","altera":{"PR/resolucoes/2025/res-1191-2025-id358935":["Art. 1, Inciso I"]}}
-{"norma":"PR/resolucoes/2025/res-1215-2025-id360547","revoga":{"PR/resolucoes/2025/res-1169-2025-id357492":[""]}}
+{"norma":"PR/resolucoes/2025/res-1215-2025-id360547","altera":{"PR/resolucoes/2025/res-1169-2025-id357492":[]}}
 {"norma":"PR/resolucoes/2025/res-1220-2025-id361146","revoga":{"PR/resolucoes/2025/res-1057-2025-id350129":[""]}}
-{"norma":"PR/resolucoes/2025/res-1221-2025-id361148","revoga":{"PR/resolucoes/2024/res-854-2024-id334504":[""]}}
+{"norma":"PR/resolucoes/2025/res-1221-2025-id361148","altera":{"PR/resolucoes/2024/res-854-2024-id334504":[]}}
 {"norma":"PR/resolucoes/2025/res-1229-2025-id361821","revoga":{"PR/resolucoes/2025/res-1129-2025-id355128":["Art. 1, Inciso II"]}}
-{"norma":"PR/resolucoes/2025/res-1230-2025-id361955","revoga":{"PR/resolucoes/2024/res-584-2024-id320398":[""]}}
+{"norma":"PR/resolucoes/2025/res-1230-2025-id361955","altera":{"PR/resolucoes/2024/res-584-2024-id320398":[]}}
 {"norma":"PR/resolucoes/2025/res-1233-2025-id362230","altera":{"PR/resolucoes/2020/res-292-2020-id231913":[]}}
 {"norma":"PR/resolucoes/2025/res-1234-2025-id362238","revoga":{"PR/resolucoes/2025/res-1231-2025-id361956":["Art. 1, Inciso IV"]}}
 {"norma":"PR/resolucoes/2025/res-1238-2025-id362531","revoga":{"PR/resolucoes/2024/res-970-2024-id344291":["Art. 1, Inciso II"]}}
@@ -5580,32 +5580,32 @@
 {"norma":"PR/resolucoes/2025/res-1247-2025-id362940","revoga":{"PR/resolucoes/2025/res-1140-2025-id356220":[""]}}
 {"norma":"PR/resolucoes/2025/res-1254-2025-id363137","revoga":{"PR/resolucoes/2023/res-501-2023-id311798":[""]}}
 {"norma":"PR/resolucoes/2025/res-1257-2025-id363391","revoga":{"PR/resolucoes/2025/res-1146-2025-id356677":["Art. 2"]}}
-{"norma":"PR/resolucoes/2025/res-1258-2025-id363392","revoga":{"PR/resolucoes/2025/res-1229-2025-id361821":[""]}}
+{"norma":"PR/resolucoes/2025/res-1258-2025-id363392","altera":{"PR/resolucoes/2025/res-1229-2025-id361821":[]}}
 {"norma":"PR/resolucoes/2025/res-1260-2025-id363488","revoga":{"PR/resolucoes/2025/res-1249-2025-id362943":["Art. 3, Inciso II"]}}
-{"norma":"PR/resolucoes/2025/res-1267-2025-id364130","revoga":{"PR/resolucoes/2025/res-1220-2025-id361146":[""]}}
+{"norma":"PR/resolucoes/2025/res-1267-2025-id364130","altera":{"PR/resolucoes/2025/res-1220-2025-id361146":[]}}
 {"norma":"PR/resolucoes/2025/res-1276-2025-id364488","revoga":{"PR/resolucoes/2025/res-1222-2025-id361150":["Art. 3"]}}
 {"norma":"PR/resolucoes/2025/res-1278-2025-id364492","altera":{"PR/resolucoes/2025/res-1233-2025-id362230":["Art. 2, Inciso VIII"]}}
 {"norma":"PR/resolucoes/2025/res-1281-2025-id364591","revoga":{"PR/resolucoes/2024/res-731-2024-id328737":[""]}}
-{"norma":"PR/resolucoes/2025/res-1285-2025-id364926","revoga":{"PR/resolucoes/2023/res-407-2023-id305225":[""]}}
+{"norma":"PR/resolucoes/2025/res-1285-2025-id364926","altera":{"PR/resolucoes/2023/res-407-2023-id305225":[]}}
 {"norma":"PR/resolucoes/2025/res-1287-2025-id365042","altera":{"PR/resolucoes/2025/res-1038-2025-id349022":[]}}
 {"norma":"PR/resolucoes/2025/res-1289-2025-id365158","revoga":{"PR/resolucoes/2018/res-383-2018-id209917":[""],"PR/resolucoes/2020/res-435-2020-id239933":[""]}}
 {"norma":"PR/resolucoes/2025/res-1297-2025-id366080","revoga":{"PR/resolucoes/2025/res-1270-2025-id364133":[""]}}
-{"norma":"PR/resolucoes/2025/res-1302-2025-id366200","revoga":{"PR/resolucoes/2024/res-946-2024-id342785":[""]}}
+{"norma":"PR/resolucoes/2025/res-1302-2025-id366200","altera":{"PR/resolucoes/2024/res-946-2024-id342785":[]}}
 {"norma":"PR/resolucoes/2025/res-1304-2025-id366363","altera":{"PR/resolucoes/2025/res-1300-2025-id366192":[]}}
-{"norma":"PR/resolucoes/2025/res-1306-2025-id366986","revoga":{"PR/resolucoes/2025/res-1257-2025-id363391":[""]}}
+{"norma":"PR/resolucoes/2025/res-1306-2025-id366986","altera":{"PR/resolucoes/2025/res-1257-2025-id363391":[]}}
 {"norma":"PR/resolucoes/2025/res-1312-2025-id367315","altera":{"PR/resolucoes/2025/res-1233-2025-id362230":["Art. 2, Inciso XVII"]}}
 {"norma":"PR/resolucoes/2025/res-1314-2025-id367440","revoga":{"PR/resolucoes/2025/res-1109-2025-id353598":["Art. 1, Inciso III"]}}
 {"norma":"PR/resolucoes/2025/res-1326-2025-id368463","revoga":{"PR/resolucoes/2025/res-1311-2025-id367438":["Art. 3, Inciso II"]}}
 {"norma":"PR/resolucoes/2025/res-1333-2025-id369101","altera":{"PR/resolucoes/2025/res-1204-2025-id359879":[]}}
 {"norma":"PR/resolucoes/2025/res-1342-2025-id370459","revoga":{"PR/resolucoes/2025/res-1339-2025-id370144":["Art. 2, Inciso I"]}}
-{"norma":"PR/resolucoes/2025/res-1346-2025-id371198","revoga":{"PR/resolucoes/2024/res-1010-2024-id347301":[""]}}
+{"norma":"PR/resolucoes/2025/res-1346-2025-id371198","altera":{"PR/resolucoes/2024/res-1010-2024-id347301":[]}}
 {"norma":"PR/resolucoes/2025/res-1348-2025-id371503","revoga":{"PR/resolucoes/2025/res-1337-2025-id369845":[""]}}
 {"norma":"PR/resolucoes/2025/res-1349-2025-id371504","altera":{"PR/resolucoes/2024/res-911-2024-id338836":["Art. 6","Art. 7"]}}
 {"norma":"PR/resolucoes/2025/res-1353-2025-id371843","altera":{"PR/resolucoes/2023/res-433-2023-id306276":["Art. 1, Inciso III"]}}
 {"norma":"PR/resolucoes/2025/res-1356-2025-id372515","revoga":{"PR/resolucoes/2024/res-1003-2024-id346065":[""]}}
 {"norma":"PR/resolucoes/2025/res-1365-2025-id373756","revoga":{"PR/resolucoes/2024/res-816-2024-id333058":["Art. 1, Inciso IV"]}}
-{"norma":"PR/resolucoes/2025/res-1371-2025-id374653","revoga":{"PR/resolucoes/2024/res-551-2024-id318363":[""]}}
-{"norma":"PR/resolucoes/2025/res-1372-2025-id374665","revoga":{"PR/resolucoes/2025/res-1361-2025-id373193":[""]}}
+{"norma":"PR/resolucoes/2025/res-1371-2025-id374653","altera":{"PR/resolucoes/2024/res-551-2024-id318363":[]}}
+{"norma":"PR/resolucoes/2025/res-1372-2025-id374665","altera":{"PR/resolucoes/2025/res-1361-2025-id373193":[]}}
 {"norma":"PR/resolucoes/2025/res-1373-2025-id374695","altera":{"PR/resolucoes/2025/res-1369-2025-id374643":[]}}
 {"norma":"PR/resolucoes/2025/res-1387-2025-id376187","revoga":{"PR/resolucoes/2023/res-379-2023-id303871":["Art. 1"]}}
 {"norma":"PR/resolucoes/2025/res-1388-2025-id376188","revoga":{"PR/resolucoes/2024/res-892-2024-id337018":["Art. 1, Inciso VI"]}}
@@ -5624,8 +5624,8 @@
 {"norma":"PR/resolucoes/2026/res-1477-2026-id387167","revoga":{"PR/resolucoes/2026/res-1443-2026-id383379":[""]}}
 {"norma":"PR/resolucoes/2026/res-1479-2026-id387659","revoga":{"PR/resolucoes/2024/res-934-2024-id340903":[""]}}
 {"norma":"PR/resolucoes/2026/res-1494-2026-id389950","revoga":{"PR/resolucoes/2023/res-452-2023-id307155":["Art. 1, Inciso IV"]}}
-{"norma":"PR/resolucoes/2026/res-1507-2026-id391055","revoga":{"PR/resolucoes/2025/res-1356-2025-id372515":[""]}}
-{"norma":"PR/resolucoes/2026/res-1507-2026-id391224","revoga":{"PR/resolucoes/2025/res-1356-2025-id372515":[""]}}
+{"norma":"PR/resolucoes/2026/res-1507-2026-id391055","altera":{"PR/resolucoes/2025/res-1356-2025-id372515":[]}}
+{"norma":"PR/resolucoes/2026/res-1507-2026-id391224","altera":{"PR/resolucoes/2025/res-1356-2025-id372515":[]}}
 {"norma":"PR/resolucoes/2026/res-1508-2026-id391089","revoga":{"PR/resolucoes/2023/res-395-2023-id304711":["Art. 1, Inciso III"]}}
 {"norma":"PR/resolucoes/2026/res-1510-2026-id391228","revoga":{"PR/resolucoes/2025/res-1068-2025-id351426":[""],"PR/resolucoes/2025/res-1345-2025-id371195":["Art. 3, Inciso IV"]}}
 {"norma":"PR/resolucoes/2026/res-1512-2026-id391725","revoga":{"PR/resolucoes/2026/res-1469-2026-id386191":[""]}}

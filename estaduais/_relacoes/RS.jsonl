@@ -7717,6 +7717,11 @@
 {"norma":"RS/leis-ordinarias/2026/lei-16560-2026-id77383","altera":{"RS/leis-ordinarias/1985/lei-8109-1985-id21415":[]}}
 {"norma":"RS/leis-ordinarias/2026/lei-16563-2026-id77402","altera":{"RS/leis-ordinarias/2021/lei-15766-2021-id72286":[]}}
 {"norma":"RS/leis-ordinarias/2026/lei-16564-2026-id77403","altera":{"RS/leis-ordinarias/2008/lei-12903-2008-id51348":[]}}
+{"norma":"RS/leis-ordinarias/2026/lei-16570-2026-id77610","altera":{"RS/leis-ordinarias/2021/lei-15737-2021-id72203":["Anexo II"],"RS/leis-ordinarias/1980/lei-7356-1980-id26547":[]},"revoga":{"RS/leis-ordinarias/1980/lei-7356-1980-id26547":["Art. 147"]}}
+{"norma":"RS/leis-ordinarias/2026/lei-16576-2026-id77616","altera":{"RS/leis-ordinarias/2018/lei-15172-2018-id64647":[]}}
+{"norma":"RS/leis-ordinarias/2026/lei-16580-2026-id77620","altera":{"RS/leis-ordinarias/1998/lei-11173-1998-id6374":[]}}
+{"norma":"RS/leis-ordinarias/2026/lei-16582-2026-id77622","altera":{"RS/leis-ordinarias/2022/lei-15875-2022-id72797":[]}}
+{"norma":"RS/leis-ordinarias/2026/lei-16615-2026-id77680","altera":{"RS/leis-ordinarias/2023/lei-15950-2023-id73177":[]}}
 {"norma":"RS/resolucoes/1966/res-1522-1966-id42207","altera":{"RS/resolucoes/1965/res-1426-1965-id43409":["Art. 6"]},"revoga":{"RS/resolucoes/1965/res-1426-1965-id43409":["Art. 7"]}}
 {"norma":"RS/resolucoes/1966/res-1561-1966-id41727","altera":{"RS/resolucoes/1965/res-1426-1965-id43409":["Art. 3"]}}
 {"norma":"RS/resolucoes/1966/res-1564-1966-id41413","altera":{"RS/resolucoes/1964/res-1290-1964-id44454":["Art. 1"]}}
@@ -8310,6 +8315,7 @@
 {"norma":"RS/resolucoes/2025/res-mesa-2042-2025-id76633","altera":{"RS/resolucoes/2025/res-mesa-1967-2025-id75922":[]}}
 {"norma":"RS/resolucoes/2025/res-mesa-2050-2025-id76704","altera":{"RS/resolucoes/2001/res-mesa-419-2001-id1905":[]}}
 {"norma":"RS/resolucoes/2025/res-mesa-2051-2025-id76705","altera":{"RS/resolucoes/2025/res-mesa-1967-2025-id75922":[]}}
+{"norma":"RS/resolucoes/2026/res-3291-2026-id77676","altera":{"RS/resolucoes/1991/res-2288-1991-id20428":[]},"revoga":{"RS/resolucoes/1991/res-2288-1991-id20428":["Art. 93-H"]}}
 {"norma":"RS/resolucoes/2026/res-mesa-2062-2026-id76899","altera":{"RS/resolucoes/2025/res-mesa-2052-2025-id76706":[]}}
 {"norma":"RS/resolucoes/2026/res-mesa-2068-2026-id76995","altera":{"RS/resolucoes/1995/res-mesa-370-1995-id11899":[]}}
 {"norma":"RS/resolucoes/2026/res-mesa-2074-2026-id77098","altera":{"RS/resolucoes/2025/res-mesa-1985-2025-id76049":[]}}

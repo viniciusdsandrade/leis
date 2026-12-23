@@ -69,7 +69,8 @@ class NaEmenta(unittest.TestCase):
     def test_revogar_uma_parte_nao_e_revogar_a_norma(self):
         ementa = "Designa servidor e revoga a Resolução nº 160, de 1 de maio de 2023."
         self.assertEqual(r.o_que_faz(ementa, "Art. 1º Fica designada a servidora, ficando revogada a designação efetivada pela alínea c do inciso XXI da Resolução nº 160, de 2023."), [("altera", "resolucao", "160", "2023-05-01", "2023", [])])
-        self.assertEqual(r.o_que_faz(ementa, "Art. 1º Fica designada a servidora, ficando revogada sua designação efetivada pela Resolução nº 160, de 2023."), [("revoga", "resolucao", "160", "2023-05-01", "2023", [""])])
+        self.assertEqual(r.o_que_faz(ementa, "Art. 1º Fica designada a servidora, ficando revogada sua designação, efetivada pela Resolução nº 160, de 2023."), [("altera", "resolucao", "160", "2023-05-01", "2023", [])])
+        self.assertEqual(r.o_que_faz(ementa, "Art. 1º Fica designada a servidora.\n\nArt. 2º Fica revogada a designação feita em 2022; revoga-se a Resolução nº 160, de 2023."), [("revoga", "resolucao", "160", "2023-05-01", "2023", [""])])
 
     def test_a_ementa_que_e_de_outro_ato_nao_conta(self):
         ementa = "DECRETO Nº 2.273, DE 3 DE MAIO DE 2010. Revoga o Decreto nº 8, de 1 de maio de 1990."

@@ -19,6 +19,7 @@ import json
 import os
 import re
 import sys
+import time
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -58,14 +59,24 @@ def indice(refazer=False):
         return json.load(open(arq, encoding="utf-8"))
     itens = []
     for tid in TIPOS:
-        pag = 1
-        while True:
-            st, dados, _ = rede.get(f"{API}?page={pag}&tipo_legislacao={tid}", "application/json")
-            res = json.loads(dados)["resultados"] if st == 200 else []
-            if not res:
+        do_tipo, total, pag = {}, None, 1
+        while total is None or len(do_tipo) < total:
+            for espera in (0, 5, 30, 120):  # a API às vezes recusa uma página no meio da lista, e a recusa não é o fim dela
+                time.sleep(espera)
+                st, dados, _ = rede.get(f"{API}?page={pag}&tipo_legislacao={tid}", "application/json")
+                if st == 200:
+                    break
+            else:
+                raise RuntimeError(f"GO: a página {pag} do tipo {tid} respondeu HTTP {st}; o índice ficaria incompleto")
+            resposta = json.loads(dados)
+            if not resposta["resultados"]:
                 break
-            itens += res
+            total = resposta["total_resultados"]
+            do_tipo.update((r["id"], r) for r in resposta["resultados"])
             pag += 1
+        if total and len(do_tipo) < total:
+            print(f"[{UF}] tipo {tid}: a API anuncia {total} normas e listou {len(do_tipo)}", flush=True)
+        itens += do_tipo.values()
         print(f"[{UF}] índice tipo {tid}: {len(itens)} acumulado", flush=True)
     os.makedirs(pasta, exist_ok=True)
     with open(arq, "w", encoding="utf-8") as f:

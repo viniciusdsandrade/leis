@@ -1,0 +1,1038 @@
+{
+  "data": "2026-12-23",
+  "criterio": "Textos preservados; integralidade não validada. Pendências não contam para progresso até revisão com fonte complementar. Estado conservador não afirma ausência definitiva.",
+  "pendentes": [
+    {
+      "path": "estaduais/RJ/decretos/2001/dec-29281-2001-4c2d55eea8.md",
+      "sha256_md": "e9e7b8a9cc1ab14a3b08cd07ece3ce93aec395648d7093ddeb8ef7fde481ea16",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "A página da fonte traz anexo em arquivo ligado ao texto, sem transcrição: o arquivo tem o texto do ato, sem o conteúdo do anexo.",
+      "evidencia": {
+        "fonte": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=53&url=L2RlY2VzdC5uc2YvYTkxMmExZGViNTQwN2QzNjgzMjU2OWQwMDA2Zjk5ZDkvNGMyZDU1ZWVhODc3MDNiOTAzMjU2YWQ1MDA2ZmJjNzY%2FT3BlbkRvY3VtZW50",
+        "imagens": 1,
+        "regra": "imagem no campo do texto que não é peça da página nem a rubrica entre a data e o nome de quem assina",
+        "detectado_por": "releitura das páginas guardadas em 2026-12-23"
+      }
+    },
+    {
+      "path": "estaduais/RJ/decretos/2001/dec-27815-2001-ba075d3688.md",
+      "sha256_md": "1e82c8d6791f7685bb4e62680be4cee417ab93111a21f8c7f3bf61771cf9a3a8",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "A página da fonte traz anexo em arquivo ligado ao texto, sem transcrição: o arquivo tem o texto do ato, sem o conteúdo do anexo.",
+      "evidencia": {
+        "fonte": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=53&url=L2RlY2VzdC5uc2YvYTkxMmExZGViNTQwN2QzNjgzMjU2OWQwMDA2Zjk5ZDkvYmEwNzVkMzY4OGQ1ZjI0YzAzMjU2OWY5MDA4MDg1NjY%2FT3BlbkRvY3VtZW50",
+        "imagens": 1,
+        "regra": "imagem no campo do texto que não é peça da página nem a rubrica entre a data e o nome de quem assina",
+        "detectado_por": "releitura das páginas guardadas em 2026-12-23"
+      }
+    },
+    {
+      "path": "estaduais/RJ/decretos/2000/dec-25956-2000-131ad0e06b.md",
+      "sha256_md": "c3a73e3146b3cd5fe558b9aa897c56538a6910a1f1e532f43ff5e3dd5bb85ca3",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "A página da fonte traz como imagem parte do ato (quadro, mapa, organograma ou fórmula), sem transcrição: o arquivo tem o texto do ato, sem o conteúdo da imagem.",
+      "evidencia": {
+        "fonte": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=53&url=L2RlY2VzdC5uc2YvYTkxMmExZGViNTQwN2QzNjgzMjU2OWQwMDA2Zjk5ZDkvMTMxYWQwZTA2YmJiZmQ3YjAzMjU2OWYyMDA2MDEzMDA%2FT3BlbkRvY3VtZW50",
+        "imagens": 1,
+        "regra": "imagem no campo do texto que não é peça da página nem a rubrica entre a data e o nome de quem assina",
+        "detectado_por": "releitura das páginas guardadas em 2026-12-23"
+      }
+    },
+    {
+      "path": "estaduais/RJ/decretos/2000/dec-27427-2000-e435cb69bb.md",
+      "sha256_md": "8a592e18a76911faa1755d97fc76a8ba6b980a393efbbfcfe056b1760a03b6a0",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "A página da fonte traz anexo em arquivo ligado ao texto, sem transcrição: o arquivo tem o texto do ato, sem o conteúdo do anexo.",
+      "evidencia": {
+        "fonte": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=53&url=L2RlY2VzdC5uc2YvYTkxMmExZGViNTQwN2QzNjgzMjU2OWQwMDA2Zjk5ZDkvZTQzNWNiNjliYjQ3ZmZhNzAzMjU2OWExMDA4MGI1NmM%2FT3BlbkRvY3VtZW50",
+        "imagens": 1,
+        "regra": "imagem no campo do texto que não é peça da página nem a rubrica entre a data e o nome de quem assina",
+        "detectado_por": "releitura das páginas guardadas em 2026-12-23"
+      }
+    },
+    {
+      "path": "estaduais/RJ/decretos/2000/dec-26743-2000-0df9ee327b.md",
+      "sha256_md": "7fad31368e3698c104c11dcf9cb2e27b53c5f75ee7985dcb0c80f4e75f51196f",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "A página da fonte traz como imagem parte do ato (quadro, mapa, organograma ou fórmula), sem transcrição: o arquivo tem o texto do ato, sem o conteúdo da imagem.",
+      "evidencia": {
+        "fonte": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=53&url=L2RlY2VzdC5uc2YvYTkxMmExZGViNTQwN2QzNjgzMjU2OWQwMDA2Zjk5ZDkvMGRmOWVlMzI3YjE1MDQ0NTAzMjU2OWY5MDA3MjhkNDU%2FT3BlbkRvY3VtZW50",
+        "imagens": 1,
+        "regra": "imagem no campo do texto que não é peça da página nem a rubrica entre a data e o nome de quem assina",
+        "detectado_por": "releitura das páginas guardadas em 2026-12-23"
+      }
+    },
+    {
+      "path": "estaduais/RJ/decretos/2000/dec-26324-2000-42e5ce3593.md",
+      "sha256_md": "fd946fb115bf223be2cd12a72f943e43484ca5a0e410c4167e96108b83734759",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "A página da fonte traz como imagem parte do ato (quadro, mapa, organograma ou fórmula), sem transcrição: o arquivo tem o texto do ato, sem o conteúdo da imagem.",
+      "evidencia": {
+        "fonte": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=53&url=L2RlY2VzdC5uc2YvYTkxMmExZGViNTQwN2QzNjgzMjU2OWQwMDA2Zjk5ZDkvNDJlNWNlMzU5MzdjNDgyYzAzMjU2OWYyMDA3N2ZmNWQ%2FT3BlbkRvY3VtZW50",
+        "imagens": 1,
+        "regra": "imagem no campo do texto que não é peça da página nem a rubrica entre a data e o nome de quem assina",
+        "detectado_por": "releitura das páginas guardadas em 2026-12-23"
+      }
+    },
+    {
+      "path": "estaduais/RJ/decretos/2000/dec-26457-2000-8b1ae440be.md",
+      "sha256_md": "4fbc0d1ca7dcd95007b0ef70482581ce61a5e857c2c3b6ff998052e3f5e57293",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "A página da fonte traz como imagem parte do ato (quadro, mapa, organograma ou fórmula), sem transcrição: o arquivo tem o texto do ato, sem o conteúdo da imagem.",
+      "evidencia": {
+        "fonte": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=53&url=L2RlY2VzdC5uc2YvYTkxMmExZGViNTQwN2QzNjgzMjU2OWQwMDA2Zjk5ZDkvOGIxYWU0NDBiZTA3M2RjZDAzMjU2OWY5MDA2ZDAyZWM%2FT3BlbkRvY3VtZW50",
+        "imagens": 1,
+        "regra": "imagem no campo do texto que não é peça da página nem a rubrica entre a data e o nome de quem assina",
+        "detectado_por": "releitura das páginas guardadas em 2026-12-23"
+      }
+    },
+    {
+      "path": "estaduais/RJ/leis-complementares/2009/lc-134-2009-fc625922fc.md",
+      "sha256_md": "8612926d96835807ff574017919a094285479699d49b11bc31f305fc3cacc978",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "A página da fonte traz como imagem parte do ato (quadro, mapa, organograma ou fórmula), sem transcrição: o arquivo tem o texto do ato, sem o conteúdo da imagem.",
+      "evidencia": {
+        "fonte": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=52&url=L2NvbnRsZWkubnNmL2E5OWUzMTdhOWNmZWMzODMwMzI1Njg2MjAwNzFmNWQyL2ZjNjI1OTIyZmM1ZjU1MGQ4MzI1NzZhMzAwNjYwYjgzP09wZW5Eb2N1bWVudA%3D%3D",
+        "imagens": 14,
+        "regra": "imagem no campo do texto que não é peça da página nem a rubrica entre a data e o nome de quem assina",
+        "detectado_por": "releitura das páginas guardadas em 2026-12-23"
+      }
+    },
+    {
+      "path": "estaduais/RJ/leis-complementares/2009/lc-132-2009-fa76024275.md",
+      "sha256_md": "bfa2613a36716c4fc0347046be9bf3b826b82b52af65ff55c83834d2e4c68c3f",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "A página da fonte traz como imagem parte do ato (quadro, mapa, organograma ou fórmula), sem transcrição: o arquivo tem o texto do ato, sem o conteúdo da imagem.",
+      "evidencia": {
+        "fonte": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=52&url=L2NvbnRsZWkubnNmL2E5OWUzMTdhOWNmZWMzODMwMzI1Njg2MjAwNzFmNWQyL2ZhNzYwMjQyNzUyMDdjMDM4MzI1NzY4ZTAwNzA1OTAwP09wZW5Eb2N1bWVudA%3D%3D",
+        "imagens": 4,
+        "regra": "imagem no campo do texto que não é peça da página nem a rubrica entre a data e o nome de quem assina",
+        "detectado_por": "releitura das páginas guardadas em 2026-12-23"
+      }
+    },
+    {
+      "path": "estaduais/RJ/leis-ordinarias/2013/lei-6380-2013-bcb81db321.md",
+      "sha256_md": "2d82e07112117b3548061a46756ca245ff3708c0e5f9a34bd3c2df779e33b69d",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "A página da fonte traz anexo em arquivo ligado ao texto, sem transcrição: o arquivo tem o texto do ato, sem o conteúdo do anexo.",
+      "evidencia": {
+        "fonte": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=53&url=L2NvbnRsZWkubnNmL2M4YWEwOTAwMDI1ZmVlZjYwMzI1NjRlYzAwNjBkZmZmL2JjYjgxZGIzMjFhN2Q1NmY4MzI1N2FmNjAwNjE0MDk5P09wZW5Eb2N1bWVudA%3D%3D",
+        "imagens": 1,
+        "regra": "imagem no campo do texto que não é peça da página nem a rubrica entre a data e o nome de quem assina",
+        "detectado_por": "releitura das páginas guardadas em 2026-12-23"
+      }
+    },
+    {
+      "path": "estaduais/RJ/leis-ordinarias/2013/lei-6573-2013-608a3e9795.md",
+      "sha256_md": "9ec32c7504b13cf2fc9f83aa43b32d820b4d4aca5cf53a3826c37bc86027be9c",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "A página da fonte traz como imagem parte do ato (quadro, mapa, organograma ou fórmula), sem transcrição: o arquivo tem o texto do ato, sem o conteúdo da imagem.",
+      "evidencia": {
+        "fonte": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=53&url=L2NvbnRsZWkubnNmL2M4YWEwOTAwMDI1ZmVlZjYwMzI1NjRlYzAwNjBkZmZmLzYwOGEzZTk3OTVmMjhmYjM4MzI1N2MwYzAwNTgwYzg2P09wZW5Eb2N1bWVudA%3D%3D",
+        "imagens": 1,
+        "regra": "imagem no campo do texto que não é peça da página nem a rubrica entre a data e o nome de quem assina",
+        "detectado_por": "releitura das páginas guardadas em 2026-12-23"
+      }
+    },
+    {
+      "path": "estaduais/RJ/leis-ordinarias/2013/lei-6642-2013-5b661b8f01.md",
+      "sha256_md": "63527d26a353adc9deb9e597f1fb369b33d893581faeba48904533591ba8b303",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "A página da fonte traz como imagem parte do ato (quadro, mapa, organograma ou fórmula), sem transcrição: o arquivo tem o texto do ato, sem o conteúdo da imagem.",
+      "evidencia": {
+        "fonte": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=53&url=L2NvbnRsZWkubnNmL2M4YWEwOTAwMDI1ZmVlZjYwMzI1NjRlYzAwNjBkZmZmLzViNjYxYjhmMDE1MWY3NTE4MzI1N2M0NzAwNWFlZjMwP09wZW5Eb2N1bWVudA%3D%3D",
+        "imagens": 1,
+        "regra": "imagem no campo do texto que não é peça da página nem a rubrica entre a data e o nome de quem assina",
+        "detectado_por": "releitura das páginas guardadas em 2026-12-23"
+      }
+    },
+    {
+      "path": "estaduais/RJ/leis-ordinarias/2013/lei-6379-2013-fd15714469.md",
+      "sha256_md": "17083e4de73ed870eb7f52845f59bf47e3cd6dd2227ce4f72dba1b0634b6e1e3",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "A página da fonte traz anexo em arquivo ligado ao texto, sem transcrição: o arquivo tem o texto do ato, sem o conteúdo do anexo.",
+      "evidencia": {
+        "fonte": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=53&url=L2NvbnRsZWkubnNmL2M4YWEwOTAwMDI1ZmVlZjYwMzI1NjRlYzAwNjBkZmZmL2ZkMTU3MTQ0NjllODdhNmE4MzI1N2FmNjAwNWUwZGQ1P09wZW5Eb2N1bWVudA%3D%3D",
+        "imagens": 1,
+        "regra": "imagem no campo do texto que não é peça da página nem a rubrica entre a data e o nome de quem assina",
+        "detectado_por": "releitura das páginas guardadas em 2026-12-23"
+      }
+    },
+    {
+      "path": "estaduais/RJ/leis-ordinarias/2014/lei-6908-2014-8d7d4f1016.md",
+      "sha256_md": "bc31c593274c5b58582de1b75f4daaffe27febc5cebb6b2901381181f72d570e",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "A página da fonte traz como imagem parte do ato (quadro, mapa, organograma ou fórmula), sem transcrição: o arquivo tem o texto do ato, sem o conteúdo da imagem.",
+      "evidencia": {
+        "fonte": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=53&url=L2NvbnRsZWkubnNmL2M4YWEwOTAwMDI1ZmVlZjYwMzI1NjRlYzAwNjBkZmZmLzhkN2Q0ZjEwMTZmYWQ1MWE4MzI1N2Q3ZjAwNWI2Nzk5P09wZW5Eb2N1bWVudA%3D%3D",
+        "imagens": 3,
+        "regra": "imagem no campo do texto que não é peça da página nem a rubrica entre a data e o nome de quem assina",
+        "detectado_por": "releitura das páginas guardadas em 2026-12-23"
+      }
+    },
+    {
+      "path": "estaduais/RJ/leis-ordinarias/2022/lei-9661-2022-1b1c510092.md",
+      "sha256_md": "e28a3aa3e2552fb853ebd8da42da69ad630b5537b15e6342aebfc3955de75d6a",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "A página da fonte traz como imagem parte do ato (quadro, mapa, organograma ou fórmula), sem transcrição: o arquivo tem o texto do ato, sem o conteúdo da imagem.",
+      "evidencia": {
+        "fonte": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=53&url=L2NvbnRsZWkubnNmL2M4YWEwOTAwMDI1ZmVlZjYwMzI1NjRlYzAwNjBkZmZmLzFiMWM1MTAwOTJlYzdiMTkwMzI1ODgzODAwNjEzYzFlP09wZW5Eb2N1bWVudA%3D%3D",
+        "imagens": 1,
+        "regra": "imagem no campo do texto que não é peça da página nem a rubrica entre a data e o nome de quem assina",
+        "detectado_por": "releitura das páginas guardadas em 2026-12-23"
+      }
+    },
+    {
+      "path": "estaduais/RJ/leis-ordinarias/2022/lei-9722-2022-321e4b25d4.md",
+      "sha256_md": "493d98531b919af4144ccaf4bd7855b3a3d0477e8c2d28b58f1423592646a257",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "A página da fonte traz como imagem parte do ato (quadro, mapa, organograma ou fórmula), sem transcrição: o arquivo tem o texto do ato, sem o conteúdo da imagem.",
+      "evidencia": {
+        "fonte": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=53&url=L2NvbnRsZWkubnNmL2M4YWEwOTAwMDI1ZmVlZjYwMzI1NjRlYzAwNjBkZmZmLzMyMWU0YjI1ZDRmMDM1MzAwMzI1ODg2ODAwNmNiY2E2P09wZW5Eb2N1bWVudA%3D%3D",
+        "imagens": 1,
+        "regra": "imagem no campo do texto que não é peça da página nem a rubrica entre a data e o nome de quem assina",
+        "detectado_por": "releitura das páginas guardadas em 2026-12-23"
+      }
+    },
+    {
+      "path": "estaduais/RJ/leis-ordinarias/2022/lei-9731-2022-d16d834e5e.md",
+      "sha256_md": "f300f5c16297e561cb8e91af12f3b4ae6b0dd1bff2c6d1bb6b6cbc915153a0e6",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "A página da fonte traz anexo em arquivo ligado ao texto, sem transcrição: o arquivo tem o texto do ato, sem o conteúdo do anexo.",
+      "evidencia": {
+        "fonte": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=53&url=L2NvbnRsZWkubnNmL2M4YWEwOTAwMDI1ZmVlZjYwMzI1NjRlYzAwNjBkZmZmL2QxNmQ4MzRlNWU0ZjRiYzEwMzI1ODg2ZjAwMDA2OWMwP09wZW5Eb2N1bWVudA%3D%3D",
+        "imagens": 1,
+        "regra": "imagem no campo do texto que não é peça da página nem a rubrica entre a data e o nome de quem assina",
+        "detectado_por": "releitura das páginas guardadas em 2026-12-23"
+      }
+    },
+    {
+      "path": "estaduais/RJ/leis-ordinarias/2022/lei-9756-2022-8abfa29e61.md",
+      "sha256_md": "dd299146357c5975fbd8865d2e27b921fefd2da0f63461e3a83eb90c3dc9f3a5",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "A página da fonte traz como imagem parte do ato (quadro, mapa, organograma ou fórmula), sem transcrição: o arquivo tem o texto do ato, sem o conteúdo da imagem.",
+      "evidencia": {
+        "fonte": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=53&url=L2NvbnRsZWkubnNmL2M4YWEwOTAwMDI1ZmVlZjYwMzI1NjRlYzAwNjBkZmZmLzhhYmZhMjllNjFhMTAwM2EwMzI1ODg3NTAwNjljM2JmP09wZW5Eb2N1bWVudA%3D%3D",
+        "imagens": 1,
+        "regra": "imagem no campo do texto que não é peça da página nem a rubrica entre a data e o nome de quem assina",
+        "detectado_por": "releitura das páginas guardadas em 2026-12-23"
+      }
+    },
+    {
+      "path": "estaduais/RJ/leis-ordinarias/2022/lei-9748-2022-f70e3a3d6f.md",
+      "sha256_md": "672287062fef951bbb895f3563a6e3487132fded5bf891128c32175d99b40ccc",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "A página da fonte traz como imagem parte do ato (quadro, mapa, organograma ou fórmula), sem transcrição: o arquivo tem o texto do ato, sem o conteúdo da imagem.",
+      "evidencia": {
+        "fonte": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=53&url=L2NvbnRsZWkubnNmL2M4YWEwOTAwMDI1ZmVlZjYwMzI1NjRlYzAwNjBkZmZmL2Y3MGUzYTNkNmZiZGJmZDkwMzI1ODg3MjAwNTVlNDQzP09wZW5Eb2N1bWVudA%3D%3D",
+        "imagens": 9,
+        "regra": "imagem no campo do texto que não é peça da página nem a rubrica entre a data e o nome de quem assina",
+        "detectado_por": "releitura das páginas guardadas em 2026-12-23"
+      }
+    },
+    {
+      "path": "estaduais/RJ/leis-ordinarias/2025/lei-10978-2025-03b51dda30.md",
+      "sha256_md": "1a3ea302a7f10d84b91ebf61565836c12f3a4465804e64970c632c1296bb3360",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "A página da fonte traz como imagem parte do ato (quadro, mapa, organograma ou fórmula), sem transcrição: o arquivo tem o texto do ato, sem o conteúdo da imagem.",
+      "evidencia": {
+        "fonte": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=53&url=L2NvbnRsZWkubnNmL2M4YWEwOTAwMDI1ZmVlZjYwMzI1NjRlYzAwNjBkZmZmLzAzYjUxZGRhMzBkYmMxNTEwMzI1OGQxYjAwNDUxZmU5P09wZW5Eb2N1bWVudA%3D%3D",
+        "imagens": 1,
+        "regra": "imagem no campo do texto que não é peça da página nem a rubrica entre a data e o nome de quem assina",
+        "detectado_por": "releitura das páginas guardadas em 2026-12-23"
+      }
+    },
+    {
+      "path": "estaduais/RJ/leis-ordinarias/2025/lei-11021-2025-351a288b2b.md",
+      "sha256_md": "a49e97878879f11eb062dd123c00950d97ce5f3d2187eba67e9cb940341b2af7",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "A página da fonte traz como imagem parte do ato (quadro, mapa, organograma ou fórmula), sem transcrição: o arquivo tem o texto do ato, sem o conteúdo da imagem.",
+      "evidencia": {
+        "fonte": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=53&url=L2NvbnRsZWkubnNmL2M4YWEwOTAwMDI1ZmVlZjYwMzI1NjRlYzAwNjBkZmZmLzM1MWEyODhiMmJkNDc4ZjkwMzI1OGQ0NTAwM2FiYTAxP09wZW5Eb2N1bWVudA%3D%3D",
+        "imagens": 6,
+        "regra": "imagem no campo do texto que não é peça da página nem a rubrica entre a data e o nome de quem assina",
+        "detectado_por": "releitura das páginas guardadas em 2026-12-23"
+      }
+    },
+    {
+      "path": "estaduais/RJ/leis-ordinarias/2023/lei-9971-2023-d456c83ffd.md",
+      "sha256_md": "d1939f1411dbb2955496ee38cb34f42a4de54d06605949739561d9099319c01c",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "A página da fonte traz anexo em arquivo ligado ao texto, sem transcrição: o arquivo tem o texto do ato, sem o conteúdo do anexo.",
+      "evidencia": {
+        "fonte": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=53&url=L2NvbnRsZWkubnNmL2M4YWEwOTAwMDI1ZmVlZjYwMzI1NjRlYzAwNjBkZmZmL2Q0NTZjODNmZmQ1MmFiNTAwMzI1ODkzOTAwNTljZWY3P09wZW5Eb2N1bWVudA%3D%3D",
+        "imagens": 1,
+        "regra": "imagem no campo do texto que não é peça da página nem a rubrica entre a data e o nome de quem assina",
+        "detectado_por": "releitura das páginas guardadas em 2026-12-23"
+      }
+    },
+    {
+      "path": "estaduais/RJ/leis-ordinarias/2023/lei-9983-2023-dc9fa7069c.md",
+      "sha256_md": "94a0fbaaabeeb594d1c5d6e4354dcf831bbd966d4fb71599a48ca3e8290a1458",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "A página da fonte traz anexo em arquivo ligado ao texto, sem transcrição: o arquivo tem o texto do ato, sem o conteúdo do anexo.",
+      "evidencia": {
+        "fonte": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=53&url=L2NvbnRsZWkubnNmL2M4YWEwOTAwMDI1ZmVlZjYwMzI1NjRlYzAwNjBkZmZmL2RjOWZhNzA2OWNhOWUzYmMwMzI1ODk4NzAwNmQ1YTNjP09wZW5Eb2N1bWVudA%3D%3D",
+        "imagens": 1,
+        "regra": "imagem no campo do texto que não é peça da página nem a rubrica entre a data e o nome de quem assina",
+        "detectado_por": "releitura das páginas guardadas em 2026-12-23"
+      }
+    },
+    {
+      "path": "estaduais/RJ/leis-ordinarias/2008/lei-5355-2008-dce480d9fa.md",
+      "sha256_md": "764443e9ed685a60ff932579924445817156098c26cf25d1fab301216fd067e4",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "A página da fonte traz anexo em arquivo ligado ao texto, sem transcrição: o arquivo tem o texto do ato, sem o conteúdo do anexo.",
+      "evidencia": {
+        "fonte": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=53&url=L2NvbnRsZWkubnNmL2M4YWEwOTAwMDI1ZmVlZjYwMzI1NjRlYzAwNjBkZmZmL2RjZTQ4MGQ5ZmEyMDJlZDI4MzI1NzUyZTAwNjFhNGRhP09wZW5Eb2N1bWVudA%3D%3D",
+        "imagens": 1,
+        "regra": "imagem no campo do texto que não é peça da página nem a rubrica entre a data e o nome de quem assina",
+        "detectado_por": "releitura das páginas guardadas em 2026-12-23"
+      }
+    },
+    {
+      "path": "estaduais/RJ/leis-ordinarias/2006/lei-4796-2006-11e0f14963.md",
+      "sha256_md": "2241afe4ef8d01955e6ca07f9c6bebd5bca145a536c71f8c381dafcf3c611484",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "A página da fonte traz anexo em arquivo ligado ao texto, sem transcrição: o arquivo tem o texto do ato, sem o conteúdo do anexo.",
+      "evidencia": {
+        "fonte": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=53&url=L2NvbnRsZWkubnNmL2M4YWEwOTAwMDI1ZmVlZjYwMzI1NjRlYzAwNjBkZmZmLzExZTBmMTQ5NjNmNzI3NTE4MzI1NzFiNTAwNzFiOTdjP09wZW5Eb2N1bWVudA%3D%3D",
+        "imagens": 2,
+        "regra": "imagem no campo do texto que não é peça da página nem a rubrica entre a data e o nome de quem assina",
+        "detectado_por": "releitura das páginas guardadas em 2026-12-23"
+      }
+    },
+    {
+      "path": "estaduais/RJ/leis-ordinarias/2006/lei-4793-2006-d528c4fc78.md",
+      "sha256_md": "97ce207ec97fd4e04c9dbcccd1194e96797262ac40980fa7c594aa4f58d009ff",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "A página da fonte traz anexo em arquivo ligado ao texto, sem transcrição: o arquivo tem o texto do ato, sem o conteúdo do anexo.",
+      "evidencia": {
+        "fonte": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=53&url=L2NvbnRsZWkubnNmL2M4YWEwOTAwMDI1ZmVlZjYwMzI1NjRlYzAwNjBkZmZmL2Q1MjhjNGZjNzgwNzgxNWE4MzI1NzFiNTAwNzA5NTEwP09wZW5Eb2N1bWVudA%3D%3D",
+        "imagens": 6,
+        "regra": "imagem no campo do texto que não é peça da página nem a rubrica entre a data e o nome de quem assina",
+        "detectado_por": "releitura das páginas guardadas em 2026-12-23"
+      }
+    },
+    {
+      "path": "estaduais/RJ/leis-ordinarias/2006/lei-4789-2006-4b702d131d.md",
+      "sha256_md": "24739182d2145ae9aba8ef7cd477ae49ed0455e9983b518655bf151c4f0bc80d",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "A página da fonte traz anexo em arquivo ligado ao texto, sem transcrição: o arquivo tem o texto do ato, sem o conteúdo do anexo.",
+      "evidencia": {
+        "fonte": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=53&url=L2NvbnRsZWkubnNmL2M4YWEwOTAwMDI1ZmVlZjYwMzI1NjRlYzAwNjBkZmZmLzRiNzAyZDEzMWQ4MWQxY2U4MzI1NzFiNTAwNmVmZDk0P09wZW5Eb2N1bWVudA%3D%3D",
+        "imagens": 2,
+        "regra": "imagem no campo do texto que não é peça da página nem a rubrica entre a data e o nome de quem assina",
+        "detectado_por": "releitura das páginas guardadas em 2026-12-23"
+      }
+    },
+    {
+      "path": "estaduais/RJ/leis-ordinarias/2006/lei-4802-2006-9582f5fad7.md",
+      "sha256_md": "23dc11e69b60e09cda407d63b6bbd8c7366fd38ca2029a8ea99d3513c0592729",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "A página da fonte traz como imagem parte do ato (quadro, mapa, organograma ou fórmula), sem transcrição: o arquivo tem o texto do ato, sem o conteúdo da imagem.",
+      "evidencia": {
+        "fonte": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=53&url=L2NvbnRsZWkubnNmL2M4YWEwOTAwMDI1ZmVlZjYwMzI1NjRlYzAwNjBkZmZmLzk1ODJmNWZhZDdlOTBjYjI4MzI1NzFiNjAwNjlkYWE0P09wZW5Eb2N1bWVudA%3D%3D",
+        "imagens": 7,
+        "regra": "imagem no campo do texto que não é peça da página nem a rubrica entre a data e o nome de quem assina",
+        "detectado_por": "releitura das páginas guardadas em 2026-12-23"
+      }
+    },
+    {
+      "path": "estaduais/RJ/leis-ordinarias/2006/lei-4781-2006-20f2c39061.md",
+      "sha256_md": "0cd7911b756175637b755a1d7a8e722b3264da1b3edfb5a5be9c80a26b6266c2",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "A página da fonte traz anexo em arquivo ligado ao texto, sem transcrição: o arquivo tem o texto do ato, sem o conteúdo do anexo.",
+      "evidencia": {
+        "fonte": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=53&url=L2NvbnRsZWkubnNmL2M4YWEwOTAwMDI1ZmVlZjYwMzI1NjRlYzAwNjBkZmZmLzIwZjJjMzkwNjE1OGY3ZDY4MzI1NzE5YTAwNzMwMGYxP09wZW5Eb2N1bWVudA%3D%3D",
+        "imagens": 8,
+        "regra": "imagem no campo do texto que não é peça da página nem a rubrica entre a data e o nome de quem assina",
+        "detectado_por": "releitura das páginas guardadas em 2026-12-23"
+      }
+    },
+    {
+      "path": "estaduais/RJ/leis-ordinarias/2006/lei-4805-2006-b887a111aa.md",
+      "sha256_md": "cb0b8e917d6bd33452d3f13dbfefb0740806ccb436058fe60f1e48a7881ffbbb",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "A página da fonte traz anexo em arquivo ligado ao texto, sem transcrição: o arquivo tem o texto do ato, sem o conteúdo do anexo.",
+      "evidencia": {
+        "fonte": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=53&url=L2NvbnRsZWkubnNmL2M4YWEwOTAwMDI1ZmVlZjYwMzI1NjRlYzAwNjBkZmZmL2I4ODdhMTExYWFjZWU1ZWU4MzI1NzFiNzAwNjczMzJjP09wZW5Eb2N1bWVudA%3D%3D",
+        "imagens": 1,
+        "regra": "imagem no campo do texto que não é peça da página nem a rubrica entre a data e o nome de quem assina",
+        "detectado_por": "releitura das páginas guardadas em 2026-12-23"
+      }
+    },
+    {
+      "path": "estaduais/RJ/leis-ordinarias/2006/lei-4799-2006-51033307d7.md",
+      "sha256_md": "443a19e38378fda1d1a79d05b2147d78444992bf1212a978e450ee5882859ce6",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "A página da fonte traz anexo em arquivo ligado ao texto, sem transcrição: o arquivo tem o texto do ato, sem o conteúdo do anexo.",
+      "evidencia": {
+        "fonte": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=53&url=L2NvbnRsZWkubnNmL2M4YWEwOTAwMDI1ZmVlZjYwMzI1NjRlYzAwNjBkZmZmLzUxMDMzMzA3ZDdlMzY1ZGM4MzI1NzFiNjAwNWM1ZTZhP09wZW5Eb2N1bWVudA%3D%3D",
+        "imagens": 5,
+        "regra": "imagem no campo do texto que não é peça da página nem a rubrica entre a data e o nome de quem assina",
+        "detectado_por": "releitura das páginas guardadas em 2026-12-23"
+      }
+    },
+    {
+      "path": "estaduais/RJ/leis-ordinarias/2006/lei-4787-2006-7d75947b6e.md",
+      "sha256_md": "42cc6875042566a531bb134e5263996a68acfa979deb51b09baa8e7cf5668f96",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "A página da fonte traz anexo em arquivo ligado ao texto, sem transcrição: o arquivo tem o texto do ato, sem o conteúdo do anexo.",
+      "evidencia": {
+        "fonte": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=53&url=L2NvbnRsZWkubnNmL2M4YWEwOTAwMDI1ZmVlZjYwMzI1NjRlYzAwNjBkZmZmLzdkNzU5NDdiNmVhNWUwMTc4MzI1NzFiNTAwNjhmN2RlP09wZW5Eb2N1bWVudA%3D%3D",
+        "imagens": 1,
+        "regra": "imagem no campo do texto que não é peça da página nem a rubrica entre a data e o nome de quem assina",
+        "detectado_por": "releitura das páginas guardadas em 2026-12-23"
+      }
+    },
+    {
+      "path": "estaduais/RJ/leis-ordinarias/2006/lei-4791-2006-b64ba089ab.md",
+      "sha256_md": "f5a9395c9008ae801a58c64d351374412b4c01b41f00d60512c92ed1012d44a1",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "A página da fonte traz anexo em arquivo ligado ao texto, sem transcrição: o arquivo tem o texto do ato, sem o conteúdo do anexo.",
+      "evidencia": {
+        "fonte": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=53&url=L2NvbnRsZWkubnNmL2M4YWEwOTAwMDI1ZmVlZjYwMzI1NjRlYzAwNjBkZmZmL2I2NGJhMDg5YWI2Y2VkNTc4MzI1NzFiNTAwNmFmODc2P09wZW5Eb2N1bWVudA%3D%3D",
+        "imagens": 11,
+        "regra": "imagem no campo do texto que não é peça da página nem a rubrica entre a data e o nome de quem assina",
+        "detectado_por": "releitura das páginas guardadas em 2026-12-23"
+      }
+    },
+    {
+      "path": "estaduais/RJ/leis-ordinarias/2006/lei-4801-2006-f4d729967d.md",
+      "sha256_md": "fec1a777f33ff89b4cc5e09424b3bdcbd063c4021853f80ebdd28f75146ded0d",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "A página da fonte traz anexo em arquivo ligado ao texto, sem transcrição: o arquivo tem o texto do ato, sem o conteúdo do anexo.",
+      "evidencia": {
+        "fonte": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=53&url=L2NvbnRsZWkubnNmL2M4YWEwOTAwMDI1ZmVlZjYwMzI1NjRlYzAwNjBkZmZmL2Y0ZDcyOTk2N2Q1MDA0ZGQ4MzI1NzFiNjAwNjk0N2ZlP09wZW5Eb2N1bWVudA%3D%3D",
+        "imagens": 4,
+        "regra": "imagem no campo do texto que não é peça da página nem a rubrica entre a data e o nome de quem assina",
+        "detectado_por": "releitura das páginas guardadas em 2026-12-23"
+      }
+    },
+    {
+      "path": "estaduais/RJ/leis-ordinarias/2006/lei-4795-2006-cc3b49aef7.md",
+      "sha256_md": "2cbea9dd0439a744b45997b3634c6a43fc8e80aac926b87e1cffe181ada1bd3e",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "A página da fonte traz anexo em arquivo ligado ao texto, sem transcrição: o arquivo tem o texto do ato, sem o conteúdo do anexo.",
+      "evidencia": {
+        "fonte": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=53&url=L2NvbnRsZWkubnNmL2M4YWEwOTAwMDI1ZmVlZjYwMzI1NjRlYzAwNjBkZmZmL2NjM2I0OWFlZjdjMTZkM2E4MzI1NzFiNTAwNzFiYjAzP09wZW5Eb2N1bWVudA%3D%3D",
+        "imagens": 4,
+        "regra": "imagem no campo do texto que não é peça da página nem a rubrica entre a data e o nome de quem assina",
+        "detectado_por": "releitura das páginas guardadas em 2026-12-23"
+      }
+    },
+    {
+      "path": "estaduais/RJ/leis-ordinarias/2006/lei-4790-2006-efeeed8411.md",
+      "sha256_md": "b5f1f433c6aa70baec8ff5997fdc20acb8515d6b5ecb8efa989d4e9a875d4dad",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "A página da fonte traz anexo em arquivo ligado ao texto, sem transcrição: o arquivo tem o texto do ato, sem o conteúdo do anexo.",
+      "evidencia": {
+        "fonte": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=53&url=L2NvbnRsZWkubnNmL2M4YWEwOTAwMDI1ZmVlZjYwMzI1NjRlYzAwNjBkZmZmL2VmZWVlZDg0MTFjNTYyNTA4MzI1NzFhMzAwNjM0NDQ5P09wZW5Eb2N1bWVudA%3D%3D",
+        "imagens": 3,
+        "regra": "imagem no campo do texto que não é peça da página nem a rubrica entre a data e o nome de quem assina",
+        "detectado_por": "releitura das páginas guardadas em 2026-12-23"
+      }
+    },
+    {
+      "path": "estaduais/RJ/leis-ordinarias/2006/lei-4804-2006-ab41165809.md",
+      "sha256_md": "b7da8213dca26247a2f1dae25096116b702834a192669f8cce862f089f5fb026",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "A página da fonte traz anexo em arquivo ligado ao texto, sem transcrição: o arquivo tem o texto do ato, sem o conteúdo do anexo.",
+      "evidencia": {
+        "fonte": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=53&url=L2NvbnRsZWkubnNmL2M4YWEwOTAwMDI1ZmVlZjYwMzI1NjRlYzAwNjBkZmZmL2FiNDExNjU4MDk3ZDY1ZGE4MzI1NzFiNjAwNmY3ZDZlP09wZW5Eb2N1bWVudA%3D%3D",
+        "imagens": 6,
+        "regra": "imagem no campo do texto que não é peça da página nem a rubrica entre a data e o nome de quem assina",
+        "detectado_por": "releitura das páginas guardadas em 2026-12-23"
+      }
+    },
+    {
+      "path": "estaduais/RJ/leis-ordinarias/2006/lei-4803-2006-beef0ac88c.md",
+      "sha256_md": "8c7602466de629cbc7d6337f2f3f917ac93538cd6640e7c0b2f06695c1c4b848",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "A página da fonte traz anexo em arquivo ligado ao texto, sem transcrição: o arquivo tem o texto do ato, sem o conteúdo do anexo.",
+      "evidencia": {
+        "fonte": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=53&url=L2NvbnRsZWkubnNmL2M4YWEwOTAwMDI1ZmVlZjYwMzI1NjRlYzAwNjBkZmZmL2JlZWYwYWM4OGMwYmZhOTY4MzI1NzFiNjAwNmUyZGFiP09wZW5Eb2N1bWVudA%3D%3D",
+        "imagens": 3,
+        "regra": "imagem no campo do texto que não é peça da página nem a rubrica entre a data e o nome de quem assina",
+        "detectado_por": "releitura das páginas guardadas em 2026-12-23"
+      }
+    },
+    {
+      "path": "estaduais/RJ/leis-ordinarias/2006/lei-4794-2006-4725e9a106.md",
+      "sha256_md": "979df5f6af6e79a27c97e30c44e0a24295fd2149d9648e6bc89694fae7335b4f",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "A página da fonte traz anexo em arquivo ligado ao texto, sem transcrição: o arquivo tem o texto do ato, sem o conteúdo do anexo.",
+      "evidencia": {
+        "fonte": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=53&url=L2NvbnRsZWkubnNmL2M4YWEwOTAwMDI1ZmVlZjYwMzI1NjRlYzAwNjBkZmZmLzQ3MjVlOWExMDYwMTVhZTI4MzI1NzFiNTAwNzExOGFmP09wZW5Eb2N1bWVudA%3D%3D",
+        "imagens": 7,
+        "regra": "imagem no campo do texto que não é peça da página nem a rubrica entre a data e o nome de quem assina",
+        "detectado_por": "releitura das páginas guardadas em 2026-12-23"
+      }
+    },
+    {
+      "path": "estaduais/RJ/leis-ordinarias/2006/lei-4792-2006-1a262c6823.md",
+      "sha256_md": "e9ca1c5bfb94ecfe6e5024f1d58db32dce862f62c61737f60548fea233b9689c",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "A página da fonte traz anexo em arquivo ligado ao texto, sem transcrição: o arquivo tem o texto do ato, sem o conteúdo do anexo.",
+      "evidencia": {
+        "fonte": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=53&url=L2NvbnRsZWkubnNmL2M4YWEwOTAwMDI1ZmVlZjYwMzI1NjRlYzAwNjBkZmZmLzFhMjYyYzY4MjMyNjdjYmQ4MzI1NzFiNTAwNmZiN2M5P09wZW5Eb2N1bWVudA%3D%3D",
+        "imagens": 3,
+        "regra": "imagem no campo do texto que não é peça da página nem a rubrica entre a data e o nome de quem assina",
+        "detectado_por": "releitura das páginas guardadas em 2026-12-23"
+      }
+    },
+    {
+      "path": "estaduais/RJ/leis-ordinarias/2006/lei-4798-2006-73d305ec6a.md",
+      "sha256_md": "88dfb2e002d6739537ec7730523ee459f8f03d0163fff846ed0dc380ce819866",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "A página da fonte traz anexo em arquivo ligado ao texto, sem transcrição: o arquivo tem o texto do ato, sem o conteúdo do anexo.",
+      "evidencia": {
+        "fonte": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=53&url=L2NvbnRsZWkubnNmL2M4YWEwOTAwMDI1ZmVlZjYwMzI1NjRlYzAwNjBkZmZmLzczZDMwNWVjNmE1YTkwNTQ4MzI1NzFiNjAwNWJhOTk0P09wZW5Eb2N1bWVudA%3D%3D",
+        "imagens": 1,
+        "regra": "imagem no campo do texto que não é peça da página nem a rubrica entre a data e o nome de quem assina",
+        "detectado_por": "releitura das páginas guardadas em 2026-12-23"
+      }
+    },
+    {
+      "path": "estaduais/RJ/leis-ordinarias/2006/lei-4800-2006-aa5390d4c5.md",
+      "sha256_md": "a12ae7b4228cd447d07d1c2e15d150fbf7970d9b6aae6be8f1c8321c9a69e35d",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "A página da fonte traz anexo em arquivo ligado ao texto, sem transcrição: o arquivo tem o texto do ato, sem o conteúdo do anexo.",
+      "evidencia": {
+        "fonte": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=53&url=L2NvbnRsZWkubnNmL2M4YWEwOTAwMDI1ZmVlZjYwMzI1NjRlYzAwNjBkZmZmL2FhNTM5MGQ0YzU4ZGI3NzQ4MzI1NzFiNjAwNjZhMmJhP09wZW5Eb2N1bWVudA%3D%3D",
+        "imagens": 1,
+        "regra": "imagem no campo do texto que não é peça da página nem a rubrica entre a data e o nome de quem assina",
+        "detectado_por": "releitura das páginas guardadas em 2026-12-23"
+      }
+    },
+    {
+      "path": "estaduais/RJ/leis-ordinarias/2006/lei-4797-2006-0bfa83a108.md",
+      "sha256_md": "69e2f7b25b18a66eed9f765c0bef3524f9c9657e53476045eef446fb4b288f10",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "A página da fonte traz anexo em arquivo ligado ao texto, sem transcrição: o arquivo tem o texto do ato, sem o conteúdo do anexo.",
+      "evidencia": {
+        "fonte": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=53&url=L2NvbnRsZWkubnNmL2M4YWEwOTAwMDI1ZmVlZjYwMzI1NjRlYzAwNjBkZmZmLzBiZmE4M2ExMDhkMzdlMTc4MzI1NzFiNTAwNzM3MjU4P09wZW5Eb2N1bWVudA%3D%3D",
+        "imagens": 3,
+        "regra": "imagem no campo do texto que não é peça da página nem a rubrica entre a data e o nome de quem assina",
+        "detectado_por": "releitura das páginas guardadas em 2026-12-23"
+      }
+    },
+    {
+      "path": "estaduais/RJ/leis-ordinarias/2007/lei-4990-2007-039b2f51c9.md",
+      "sha256_md": "3e8f848a5d2f5a951c2dd2a9c828d0f162bb4f4701c0ec260e411884142abc64",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "A página da fonte traz anexo em arquivo ligado ao texto, sem transcrição: o arquivo tem o texto do ato, sem o conteúdo do anexo.",
+      "evidencia": {
+        "fonte": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=53&url=L2NvbnRsZWkubnNmL2M4YWEwOTAwMDI1ZmVlZjYwMzI1NjRlYzAwNjBkZmZmLzAzOWIyZjUxYzljY2Q0Yzg4MzI1NzI2NDAwNTJjNWU2P09wZW5Eb2N1bWVudA%3D%3D",
+        "imagens": 1,
+        "regra": "imagem no campo do texto que não é peça da página nem a rubrica entre a data e o nome de quem assina",
+        "detectado_por": "releitura das páginas guardadas em 2026-12-23"
+      }
+    },
+    {
+      "path": "estaduais/RJ/leis-ordinarias/2009/lei-5597-2009-32b7447f27.md",
+      "sha256_md": "3bac2ef1db5a51f0963d1f1599efa2e1a56603bf15c1cbdb8b1c528cd12fd4e5",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "A página da fonte traz como imagem parte do ato (quadro, mapa, organograma ou fórmula), sem transcrição: o arquivo tem o texto do ato, sem o conteúdo da imagem.",
+      "evidencia": {
+        "fonte": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=53&url=L2NvbnRsZWkubnNmL2M4YWEwOTAwMDI1ZmVlZjYwMzI1NjRlYzAwNjBkZmZmLzMyYjc0NDdmMjcxMTg0MGY4MzI1NzY5NDAwNTY1MDkxP09wZW5Eb2N1bWVudA%3D%3D",
+        "imagens": 1,
+        "regra": "imagem no campo do texto que não é peça da página nem a rubrica entre a data e o nome de quem assina",
+        "detectado_por": "releitura das páginas guardadas em 2026-12-23"
+      }
+    },
+    {
+      "path": "estaduais/RJ/leis-ordinarias/2009/lei-5380-2009-9790e931d4.md",
+      "sha256_md": "3500d26be0ccb63c54262c3761100df29e1cbff3e49bf911acaad6b54120d79b",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "A página da fonte traz anexo em arquivo ligado ao texto, sem transcrição: o arquivo tem o texto do ato, sem o conteúdo do anexo.",
+      "evidencia": {
+        "fonte": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=53&url=L2NvbnRsZWkubnNmL2M4YWEwOTAwMDI1ZmVlZjYwMzI1NjRlYzAwNjBkZmZmLzk3OTBlOTMxZDQ1OGM5YmM4MzI1NzU0NzAwNjRlNDFlP09wZW5Eb2N1bWVudA%3D%3D",
+        "imagens": 1,
+        "regra": "imagem no campo do texto que não é peça da página nem a rubrica entre a data e o nome de quem assina",
+        "detectado_por": "releitura das páginas guardadas em 2026-12-23"
+      }
+    },
+    {
+      "path": "estaduais/RJ/leis-ordinarias/2009/lei-5592-2009-23d3220664.md",
+      "sha256_md": "51069c60437fec8da3669840afe763f091729a0f0dd40accf45627cd293caad9",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "A página da fonte traz como imagem parte do ato (quadro, mapa, organograma ou fórmula), sem transcrição: o arquivo tem o texto do ato, sem o conteúdo da imagem.",
+      "evidencia": {
+        "fonte": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=53&url=L2NvbnRsZWkubnNmL2M4YWEwOTAwMDI1ZmVlZjYwMzI1NjRlYzAwNjBkZmZmLzIzZDMyMjA2NjQ3MmQ2NjA4MzI1NzY4YzAwNTIxYTQ0P09wZW5Eb2N1bWVudA%3D%3D",
+        "imagens": 1,
+        "regra": "imagem no campo do texto que não é peça da página nem a rubrica entre a data e o nome de quem assina",
+        "detectado_por": "releitura das páginas guardadas em 2026-12-23"
+      }
+    },
+    {
+      "path": "estaduais/RJ/leis-ordinarias/2009/lei-5539-2009-f9d9c199d8.md",
+      "sha256_md": "24e769749292d51ecc4cea51c968a636f653d6c513540eca36240a362021d2f0",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "A página da fonte traz como imagem parte do ato (quadro, mapa, organograma ou fórmula), sem transcrição: o arquivo tem o texto do ato, sem o conteúdo da imagem.",
+      "evidencia": {
+        "fonte": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=53&url=L2NvbnRsZWkubnNmL2M4YWEwOTAwMDI1ZmVlZjYwMzI1NjRlYzAwNjBkZmZmL2Y5ZDljMTk5ZDg2YmRiZmQ4MzI1NzYzMTAwNWUzMzAyP09wZW5Eb2N1bWVudA%3D%3D",
+        "imagens": 3,
+        "regra": "imagem no campo do texto que não é peça da página nem a rubrica entre a data e o nome de quem assina",
+        "detectado_por": "releitura das páginas guardadas em 2026-12-23"
+      }
+    },
+    {
+      "path": "estaduais/RJ/leis-ordinarias/2017/lei-7826-2017-c25e635c6b.md",
+      "sha256_md": "75b3cebc31c73c3890eb4268d83ff205c7602cde51544a0f40907a02fe9f7a2a",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "A página da fonte traz anexo em arquivo ligado ao texto, sem transcrição: o arquivo tem o texto do ato, sem o conteúdo do anexo.",
+      "evidencia": {
+        "fonte": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=53&url=L2NvbnRsZWkubnNmL2M4YWEwOTAwMDI1ZmVlZjYwMzI1NjRlYzAwNjBkZmZmL2MyNWU2MzVjNmIxYThkMGI4MzI1ODIwOTAwNWEyZmVkP09wZW5Eb2N1bWVudA%3D%3D",
+        "imagens": 1,
+        "regra": "imagem no campo do texto que não é peça da página nem a rubrica entre a data e o nome de quem assina",
+        "detectado_por": "releitura das páginas guardadas em 2026-12-23"
+      }
+    },
+    {
+      "path": "estaduais/RJ/leis-ordinarias/2010/lei-5773-2010-340687eba8.md",
+      "sha256_md": "0211d741f48967ad83a9d011752dcab2f61620ec4acc98991c704082e6efb254",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "A página da fonte traz anexo em arquivo ligado ao texto, sem transcrição: o arquivo tem o texto do ato, sem o conteúdo do anexo.",
+      "evidencia": {
+        "fonte": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=53&url=L2NvbnRsZWkubnNmL2M4YWEwOTAwMDI1ZmVlZjYwMzI1NjRlYzAwNjBkZmZmLzM0MDY4N2ViYThhMDdlMjM4MzI1NzczZjAwNjhjODc1P09wZW5Eb2N1bWVudA%3D%3D",
+        "imagens": 2,
+        "regra": "imagem no campo do texto que não é peça da página nem a rubrica entre a data e o nome de quem assina",
+        "detectado_por": "releitura das páginas guardadas em 2026-12-23"
+      }
+    },
+    {
+      "path": "estaduais/RJ/leis-ordinarias/2010/lei-5769-2010-7c950ac36f.md",
+      "sha256_md": "ec5826ec14099f59938cc341932fc71a2ade97935cb3131027d5c0ed58498e16",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "A página da fonte traz como imagem parte do ato (quadro, mapa, organograma ou fórmula), sem transcrição: o arquivo tem o texto do ato, sem o conteúdo da imagem.",
+      "evidencia": {
+        "fonte": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=53&url=L2NvbnRsZWkubnNmL2M4YWEwOTAwMDI1ZmVlZjYwMzI1NjRlYzAwNjBkZmZmLzdjOTUwYWMzNmZmMDRlNTg4MzI1Nzc1MzAwNzFhYzkyP09wZW5Eb2N1bWVudA%3D%3D",
+        "imagens": 1,
+        "regra": "imagem no campo do texto que não é peça da página nem a rubrica entre a data e o nome de quem assina",
+        "detectado_por": "releitura das páginas guardadas em 2026-12-23"
+      }
+    },
+    {
+      "path": "estaduais/RJ/leis-ordinarias/2010/lei-5761-2010-eeab48e567.md",
+      "sha256_md": "d0eaf0371fa52dc421c81681a5e5f5915369eee5494b79082af06a78094dc5f8",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "A página da fonte traz como imagem parte do ato (quadro, mapa, organograma ou fórmula), sem transcrição: o arquivo tem o texto do ato, sem o conteúdo da imagem.",
+      "evidencia": {
+        "fonte": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=53&url=L2NvbnRsZWkubnNmL2M4YWEwOTAwMDI1ZmVlZjYwMzI1NjRlYzAwNjBkZmZmL2VlYWI0OGU1Njc0Mzk5ZDA4MzI1Nzc1MzAwNmVmMDE0P09wZW5Eb2N1bWVudA%3D%3D",
+        "imagens": 2,
+        "regra": "imagem no campo do texto que não é peça da página nem a rubrica entre a data e o nome de quem assina",
+        "detectado_por": "releitura das páginas guardadas em 2026-12-23"
+      }
+    },
+    {
+      "path": "estaduais/RJ/leis-ordinarias/2010/lei-5648-2010-0ad2f51faa.md",
+      "sha256_md": "754ff44af22deacca6ce3e23b9a42e53f5b3ca29007509785b691e294fd3a646",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "A página da fonte traz anexo em arquivo ligado ao texto, sem transcrição: o arquivo tem o texto do ato, sem o conteúdo do anexo.",
+      "evidencia": {
+        "fonte": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=53&url=L2NvbnRsZWkubnNmL2M4YWEwOTAwMDI1ZmVlZjYwMzI1NjRlYzAwNjBkZmZmLzBhZDJmNTFmYWFlNzViNjk4MzI1NzZhNDAwNjdhN2YxP09wZW5Eb2N1bWVudA%3D%3D",
+        "imagens": 1,
+        "regra": "imagem no campo do texto que não é peça da página nem a rubrica entre a data e o nome de quem assina",
+        "detectado_por": "releitura das páginas guardadas em 2026-12-23"
+      }
+    },
+    {
+      "path": "estaduais/RJ/leis-ordinarias/2010/lei-5759-2010-96d3ef06d5.md",
+      "sha256_md": "900ec5a9777f090d46c9779d50ae30f6931a34a3e4f87dc9badbb1cdc1da2087",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "A página da fonte traz como imagem parte do ato (quadro, mapa, organograma ou fórmula), sem transcrição: o arquivo tem o texto do ato, sem o conteúdo da imagem.",
+      "evidencia": {
+        "fonte": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=53&url=L2NvbnRsZWkubnNmL2M4YWEwOTAwMDI1ZmVlZjYwMzI1NjRlYzAwNjBkZmZmLzk2ZDNlZjA2ZDU3YTE1MWU4MzI1Nzc1MzAwNmQ2ZDhlP09wZW5Eb2N1bWVudA%3D%3D",
+        "imagens": 1,
+        "regra": "imagem no campo do texto que não é peça da página nem a rubrica entre a data e o nome de quem assina",
+        "detectado_por": "releitura das páginas guardadas em 2026-12-23"
+      }
+    },
+    {
+      "path": "estaduais/RJ/leis-ordinarias/2010/lei-5842-2010-184767adad.md",
+      "sha256_md": "8e72c279858ce252105f267e0d77c35cd2ce4990b5fb01a28898c5850829aff2",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "A página da fonte traz anexo em arquivo ligado ao texto, sem transcrição: o arquivo tem o texto do ato, sem o conteúdo do anexo.",
+      "evidencia": {
+        "fonte": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=53&url=L2NvbnRsZWkubnNmL2M4YWEwOTAwMDI1ZmVlZjYwMzI1NjRlYzAwNjBkZmZmLzE4NDc2N2FkYWQyYWEyOGI4MzI1NzdmYTAwNmRlNzU3P09wZW5Eb2N1bWVudA%3D%3D",
+        "imagens": 1,
+        "regra": "imagem no campo do texto que não é peça da página nem a rubrica entre a data e o nome de quem assina",
+        "detectado_por": "releitura das páginas guardadas em 2026-12-23"
+      }
+    },
+    {
+      "path": "estaduais/RJ/leis-ordinarias/2010/lei-5772-2010-ec825b4eff.md",
+      "sha256_md": "51fa65a1c6a581bc8980f95aa01b1a3d3fe0b12c46d8823d1372e4bc9f5ed0f1",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "A página da fonte traz como imagem parte do ato (quadro, mapa, organograma ou fórmula), sem transcrição: o arquivo tem o texto do ato, sem o conteúdo da imagem.",
+      "evidencia": {
+        "fonte": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=53&url=L2NvbnRsZWkubnNmL2M4YWEwOTAwMDI1ZmVlZjYwMzI1NjRlYzAwNjBkZmZmL2VjODI1YjRlZmZiNmI0YzM4MzI1Nzc1MzAwNzJkZWM3P09wZW5Eb2N1bWVudA%3D%3D",
+        "imagens": 15,
+        "regra": "imagem no campo do texto que não é peça da página nem a rubrica entre a data e o nome de quem assina",
+        "detectado_por": "releitura das páginas guardadas em 2026-12-23"
+      }
+    },
+    {
+      "path": "estaduais/RJ/leis-ordinarias/2010/lei-5764-2010-cba70e4b7d.md",
+      "sha256_md": "3eae9df87ff799c9470673e76ac1e7f238d23e047007ada315051f180847d425",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "A página da fonte traz como imagem parte do ato (quadro, mapa, organograma ou fórmula), sem transcrição: o arquivo tem o texto do ato, sem o conteúdo da imagem.",
+      "evidencia": {
+        "fonte": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=53&url=L2NvbnRsZWkubnNmL2M4YWEwOTAwMDI1ZmVlZjYwMzI1NjRlYzAwNjBkZmZmL2NiYTcwZTRiN2Q1ZjI1NzY4MzI1Nzc1MzAwNzA0OWU4P09wZW5Eb2N1bWVudA%3D%3D",
+        "imagens": 1,
+        "regra": "imagem no campo do texto que não é peça da página nem a rubrica entre a data e o nome de quem assina",
+        "detectado_por": "releitura das páginas guardadas em 2026-12-23"
+      }
+    },
+    {
+      "path": "estaduais/RJ/leis-ordinarias/2010/lei-5689-2010-a6de1cf9d4.md",
+      "sha256_md": "0e47cc962ea29eb2e4b7780acb6e3ef0c33e925f7964764a802518979abc390f",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "A página da fonte traz como imagem parte do ato (quadro, mapa, organograma ou fórmula), sem transcrição: o arquivo tem o texto do ato, sem o conteúdo da imagem.",
+      "evidencia": {
+        "fonte": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=53&url=L2NvbnRsZWkubnNmL2M4YWEwOTAwMDI1ZmVlZjYwMzI1NjRlYzAwNjBkZmZmL2E2ZGUxY2Y5ZDRlMWMyZGI4MzI1NzcwNjAwNjBiMTJjP09wZW5Eb2N1bWVudA%3D%3D",
+        "imagens": 2,
+        "regra": "imagem no campo do texto que não é peça da página nem a rubrica entre a data e o nome de quem assina",
+        "detectado_por": "releitura das páginas guardadas em 2026-12-23"
+      }
+    },
+    {
+      "path": "estaduais/RJ/leis-ordinarias/2010/lei-5757-2010-93efe53d4e.md",
+      "sha256_md": "cbcd21bc8acd3b59be6cb2452c1adb8b6d8c5f2374a6ead9a780f801cf9eaa19",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "A página da fonte traz como imagem parte do ato (quadro, mapa, organograma ou fórmula), sem transcrição: o arquivo tem o texto do ato, sem o conteúdo da imagem.",
+      "evidencia": {
+        "fonte": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=53&url=L2NvbnRsZWkubnNmL2M4YWEwOTAwMDI1ZmVlZjYwMzI1NjRlYzAwNjBkZmZmLzkzZWZlNTNkNGUxZDI0ZmI4MzI1Nzc1MzAwNmJhYzk0P09wZW5Eb2N1bWVudA%3D%3D",
+        "imagens": 2,
+        "regra": "imagem no campo do texto que não é peça da página nem a rubrica entre a data e o nome de quem assina",
+        "detectado_por": "releitura das páginas guardadas em 2026-12-23"
+      }
+    },
+    {
+      "path": "estaduais/RJ/leis-ordinarias/2010/lei-5762-2010-b3e3ce42a4.md",
+      "sha256_md": "986b21db244e965149476d02bdc5f17963048a3fbebb780d4dbfff7371c0e5c4",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "A página da fonte traz como imagem parte do ato (quadro, mapa, organograma ou fórmula), sem transcrição: o arquivo tem o texto do ato, sem o conteúdo da imagem.",
+      "evidencia": {
+        "fonte": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=53&url=L2NvbnRsZWkubnNmL2M4YWEwOTAwMDI1ZmVlZjYwMzI1NjRlYzAwNjBkZmZmL2IzZTNjZTQyYTQzNWVlOWY4MzI1Nzc1MzAwNmY2MjEyP09wZW5Eb2N1bWVudA%3D%3D",
+        "imagens": 1,
+        "regra": "imagem no campo do texto que não é peça da página nem a rubrica entre a data e o nome de quem assina",
+        "detectado_por": "releitura das páginas guardadas em 2026-12-23"
+      }
+    },
+    {
+      "path": "estaduais/RJ/leis-ordinarias/2010/lei-5758-2010-d3b4bd05dc.md",
+      "sha256_md": "afa915a8edbbe1c06fc3a4f17e15b87c0ec866c75a1aef323d39cbc6be3fd8f9",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "A página da fonte traz anexo em arquivo ligado ao texto, sem transcrição: o arquivo tem o texto do ato, sem o conteúdo do anexo.",
+      "evidencia": {
+        "fonte": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=53&url=L2NvbnRsZWkubnNmL2M4YWEwOTAwMDI1ZmVlZjYwMzI1NjRlYzAwNjBkZmZmL2QzYjRiZDA1ZGMyNGE1MDM4MzI1Nzc1MzAwNmMyMDg4P09wZW5Eb2N1bWVudA%3D%3D",
+        "imagens": 3,
+        "regra": "imagem no campo do texto que não é peça da página nem a rubrica entre a data e o nome de quem assina",
+        "detectado_por": "releitura das páginas guardadas em 2026-12-23"
+      }
+    },
+    {
+      "path": "estaduais/RJ/leis-ordinarias/2010/lei-5737-2010-859a0868b9.md",
+      "sha256_md": "d7f2f4bf77a2d7e173c8b7ec1d0a1e8fde27d2b81e6b82ac8c4d01555a5491b5",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "A página da fonte traz como imagem parte do ato (quadro, mapa, organograma ou fórmula), sem transcrição: o arquivo tem o texto do ato, sem o conteúdo da imagem.",
+      "evidencia": {
+        "fonte": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=53&url=L2NvbnRsZWkubnNmL2M4YWEwOTAwMDI1ZmVlZjYwMzI1NjRlYzAwNjBkZmZmLzg1OWEwODY4Yjk3ZGMwNmQ4MzI1NzcyMzAwNjZkZWZhP09wZW5Eb2N1bWVudA%3D%3D",
+        "imagens": 1,
+        "regra": "imagem no campo do texto que não é peça da página nem a rubrica entre a data e o nome de quem assina",
+        "detectado_por": "releitura das páginas guardadas em 2026-12-23"
+      }
+    },
+    {
+      "path": "estaduais/RJ/leis-ordinarias/2010/lei-5738-2010-b38474df91.md",
+      "sha256_md": "9556dac9e6635edd3949b8476b2fcd3fc41614a4a5d174fbbb3b50aeb6f4090a",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "A página da fonte traz anexo em arquivo ligado ao texto, sem transcrição: o arquivo tem o texto do ato, sem o conteúdo do anexo.",
+      "evidencia": {
+        "fonte": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=53&url=L2NvbnRsZWkubnNmL2M4YWEwOTAwMDI1ZmVlZjYwMzI1NjRlYzAwNjBkZmZmL2IzODQ3NGRmOTE3Y2Q5MTE4MzI1NzczYzAwNjgxNDFlP09wZW5Eb2N1bWVudA%3D%3D",
+        "imagens": 5,
+        "regra": "imagem no campo do texto que não é peça da página nem a rubrica entre a data e o nome de quem assina",
+        "detectado_por": "releitura das páginas guardadas em 2026-12-23"
+      }
+    },
+    {
+      "path": "estaduais/RJ/leis-ordinarias/2010/lei-5760-2010-d24597846e.md",
+      "sha256_md": "9fe1c0e3ccff9f5b094b57da677b0f0b16a5258dad68d67b963a62b976354fff",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "A página da fonte traz como imagem parte do ato (quadro, mapa, organograma ou fórmula), sem transcrição: o arquivo tem o texto do ato, sem o conteúdo da imagem.",
+      "evidencia": {
+        "fonte": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=53&url=L2NvbnRsZWkubnNmL2M4YWEwOTAwMDI1ZmVlZjYwMzI1NjRlYzAwNjBkZmZmL2QyNDU5Nzg0NmUyMjEwNjE4MzI1Nzc1MzAwNmU1MTJjP09wZW5Eb2N1bWVudA%3D%3D",
+        "imagens": 1,
+        "regra": "imagem no campo do texto que não é peça da página nem a rubrica entre a data e o nome de quem assina",
+        "detectado_por": "releitura das páginas guardadas em 2026-12-23"
+      }
+    },
+    {
+      "path": "estaduais/RJ/leis-ordinarias/2010/lei-5777-2010-be512a0da9.md",
+      "sha256_md": "672e06b77885c9a97915d863d840f1a896e706fab7dcb46ae349e5e00551a780",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "A página da fonte traz como imagem parte do ato (quadro, mapa, organograma ou fórmula), sem transcrição: o arquivo tem o texto do ato, sem o conteúdo da imagem.",
+      "evidencia": {
+        "fonte": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=53&url=L2NvbnRsZWkubnNmL2M4YWEwOTAwMDI1ZmVlZjYwMzI1NjRlYzAwNjBkZmZmL2JlNTEyYTBkYTlhOGYyZGU4MzI1Nzc1MzAwNzU1NDQ4P09wZW5Eb2N1bWVudA%3D%3D",
+        "imagens": 1,
+        "regra": "imagem no campo do texto que não é peça da página nem a rubrica entre a data e o nome de quem assina",
+        "detectado_por": "releitura das páginas guardadas em 2026-12-23"
+      }
+    },
+    {
+      "path": "estaduais/RJ/leis-ordinarias/2010/lei-5756-2010-8833850e7e.md",
+      "sha256_md": "4ac9634e459a2694b147d0487a43066060c70bada95bdd7febfa25e1247df024",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "A página da fonte traz como imagem parte do ato (quadro, mapa, organograma ou fórmula), sem transcrição: o arquivo tem o texto do ato, sem o conteúdo da imagem.",
+      "evidencia": {
+        "fonte": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=53&url=L2NvbnRsZWkubnNmL2M4YWEwOTAwMDI1ZmVlZjYwMzI1NjRlYzAwNjBkZmZmLzg4MzM4NTBlN2UyMzJlZGI4MzI1Nzc1MzAwNmE0ZjJmP09wZW5Eb2N1bWVudA%3D%3D",
+        "imagens": 4,
+        "regra": "imagem no campo do texto que não é peça da página nem a rubrica entre a data e o nome de quem assina",
+        "detectado_por": "releitura das páginas guardadas em 2026-12-23"
+      }
+    },
+    {
+      "path": "estaduais/RJ/leis-ordinarias/2026/lei-11236-2026-fdd47acd58.md",
+      "sha256_md": "93a14d6eab8c57df874a4c140ea6409d5d3e48148fb2edc83e81aaaeafcce820",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "A página da fonte traz como imagem parte do ato (quadro, mapa, organograma ou fórmula), sem transcrição: o arquivo tem o texto do ato, sem o conteúdo da imagem.",
+      "evidencia": {
+        "fonte": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=53&url=L2NvbnRsZWkubnNmL2M4YWEwOTAwMDI1ZmVlZjYwMzI1NjRlYzAwNjBkZmZmL2ZkZDQ3YWNkNThjMDEyNzgwMzI1OGUxZjAwNDE1N2U4P09wZW5Eb2N1bWVudA%3D%3D",
+        "imagens": 15,
+        "regra": "imagem no campo do texto que não é peça da página nem a rubrica entre a data e o nome de quem assina",
+        "detectado_por": "releitura das páginas guardadas em 2026-12-23"
+      }
+    },
+    {
+      "path": "estaduais/RJ/leis-ordinarias/2021/lei-9185-2021-5101bb4e0d.md",
+      "sha256_md": "a206723ac4e6793083bfd40617f7064e65ae4cc46057c8b6212f8b5ffb6f191a",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "A página da fonte traz anexo em arquivo ligado ao texto, sem transcrição: o arquivo tem o texto do ato, sem o conteúdo do anexo.",
+      "evidencia": {
+        "fonte": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=53&url=L2NvbnRsZWkubnNmL2M4YWEwOTAwMDI1ZmVlZjYwMzI1NjRlYzAwNjBkZmZmLzUxMDFiYjRlMGRiMjVjNzYwMzI1ODY3ZjAwNWQyNzdlP09wZW5Eb2N1bWVudA%3D%3D",
+        "imagens": 1,
+        "regra": "imagem no campo do texto que não é peça da página nem a rubrica entre a data e o nome de quem assina",
+        "detectado_por": "releitura das páginas guardadas em 2026-12-23"
+      }
+    },
+    {
+      "path": "estaduais/RJ/leis-ordinarias/2020/lei-8731-2020-a62e5b0099.md",
+      "sha256_md": "a90d613c84a7a77bf307bafa7d1790878c42070768c8ce09f66a1c1f85f72a75",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "A página da fonte traz anexo em arquivo ligado ao texto, sem transcrição: o arquivo tem o texto do ato, sem o conteúdo do anexo.",
+      "evidencia": {
+        "fonte": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=53&url=L2NvbnRsZWkubnNmL2M4YWEwOTAwMDI1ZmVlZjYwMzI1NjRlYzAwNjBkZmZmL2E2MmU1YjAwOTlhZWJhYTIwMzI1ODRlODAwNjFlNmQ0P09wZW5Eb2N1bWVudA%3D%3D",
+        "imagens": 1,
+        "regra": "imagem no campo do texto que não é peça da página nem a rubrica entre a data e o nome de quem assina",
+        "detectado_por": "releitura das páginas guardadas em 2026-12-23"
+      }
+    },
+    {
+      "path": "estaduais/RJ/leis-ordinarias/2020/lei-8824-2020-8ed31cfe4f.md",
+      "sha256_md": "f16c7995f5d7216da678ca5f0031812e3b26c15758aa164d072df40451955358",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "A página da fonte traz anexo em arquivo ligado ao texto, sem transcrição: o arquivo tem o texto do ato, sem o conteúdo do anexo.",
+      "evidencia": {
+        "fonte": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=53&url=L2NvbnRsZWkubnNmL2M4YWEwOTAwMDI1ZmVlZjYwMzI1NjRlYzAwNjBkZmZmLzhlZDMxY2ZlNGZiMzZhNTUwMzI1ODU3YTAwNzZiOGZhP09wZW5Eb2N1bWVudA%3D%3D",
+        "imagens": 4,
+        "regra": "imagem no campo do texto que não é peça da página nem a rubrica entre a data e o nome de quem assina",
+        "detectado_por": "releitura das páginas guardadas em 2026-12-23"
+      }
+    },
+    {
+      "path": "estaduais/RJ/leis-ordinarias/2020/lei-8756-2020-677a840f90.md",
+      "sha256_md": "22694ca6f52c21274fc83b095d833701929fba452e6cd28ae6e399fbb0080e4a",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "A página da fonte traz como imagem parte do ato (quadro, mapa, organograma ou fórmula), sem transcrição: o arquivo tem o texto do ato, sem o conteúdo da imagem.",
+      "evidencia": {
+        "fonte": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=53&url=L2NvbnRsZWkubnNmL2M4YWEwOTAwMDI1ZmVlZjYwMzI1NjRlYzAwNjBkZmZmLzY3N2E4NDBmOTBiNjJmZTcwMzI1ODUzYjAwNzA1YzUwP09wZW5Eb2N1bWVudA%3D%3D",
+        "imagens": 1,
+        "regra": "imagem no campo do texto que não é peça da página nem a rubrica entre a data e o nome de quem assina",
+        "detectado_por": "releitura das páginas guardadas em 2026-12-23"
+      }
+    },
+    {
+      "path": "estaduais/RJ/leis-ordinarias/2018/lei-7947-2018-d227e859ef.md",
+      "sha256_md": "179f06f0320c5f98aa57b6e46c4293cc16fdf8f9fd5af16a56011ef1002b6d31",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "A página da fonte traz como imagem parte do ato (quadro, mapa, organograma ou fórmula), sem transcrição: o arquivo tem o texto do ato, sem o conteúdo da imagem.",
+      "evidencia": {
+        "fonte": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=53&url=L2NvbnRsZWkubnNmL2M4YWEwOTAwMDI1ZmVlZjYwMzI1NjRlYzAwNjBkZmZmL2QyMjdlODU5ZWY5N2E1NGE4MzI1ODI4NzAwNWM2YWFjP09wZW5Eb2N1bWVudA%3D%3D",
+        "imagens": 1,
+        "regra": "imagem no campo do texto que não é peça da página nem a rubrica entre a data e o nome de quem assina",
+        "detectado_por": "releitura das páginas guardadas em 2026-12-23"
+      }
+    },
+    {
+      "path": "estaduais/RJ/leis-ordinarias/2018/lei-7989-2018-b66e1562bf.md",
+      "sha256_md": "675dede0465e90c1b625d79f3f8f582f224d3678fa364ab28bb0805250857b7d",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "A página da fonte traz como imagem parte do ato (quadro, mapa, organograma ou fórmula), sem transcrição: o arquivo tem o texto do ato, sem o conteúdo da imagem.",
+      "evidencia": {
+        "fonte": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=53&url=L2NvbnRsZWkubnNmL2M4YWEwOTAwMDI1ZmVlZjYwMzI1NjRlYzAwNjBkZmZmL2I2NmUxNTYyYmY5NjIyNWY4MzI1ODJiMTAwNWJkZmY1P09wZW5Eb2N1bWVudA%3D%3D",
+        "imagens": 1,
+        "regra": "imagem no campo do texto que não é peça da página nem a rubrica entre a data e o nome de quem assina",
+        "detectado_por": "releitura das páginas guardadas em 2026-12-23"
+      }
+    },
+    {
+      "path": "estaduais/RJ/leis-ordinarias/2018/lei-7946-2018-80ccd5543d.md",
+      "sha256_md": "77a482f93f72db61212be7419bc9b9f816080d59959143ec8abc151379037d47",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "A página da fonte traz como imagem parte do ato (quadro, mapa, organograma ou fórmula), sem transcrição: o arquivo tem o texto do ato, sem o conteúdo da imagem.",
+      "evidencia": {
+        "fonte": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=53&url=L2NvbnRsZWkubnNmL2M4YWEwOTAwMDI1ZmVlZjYwMzI1NjRlYzAwNjBkZmZmLzgwY2NkNTU0M2RiYTAyMjI4MzI1ODI4MzAwNjBiY2RmP09wZW5Eb2N1bWVudA%3D%3D",
+        "imagens": 9,
+        "regra": "imagem no campo do texto que não é peça da página nem a rubrica entre a data e o nome de quem assina",
+        "detectado_por": "releitura das páginas guardadas em 2026-12-23"
+      }
+    },
+    {
+      "path": "estaduais/RJ/leis-ordinarias/2018/lei-7845-2018-4f2ef70701.md",
+      "sha256_md": "ac3ce478423dffe47cdfc6da6fc750e70b649c690a7389911c1f204d3f9ae5b1",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "A página da fonte traz como imagem parte do ato (quadro, mapa, organograma ou fórmula), sem transcrição: o arquivo tem o texto do ato, sem o conteúdo da imagem.",
+      "evidencia": {
+        "fonte": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=53&url=L2NvbnRsZWkubnNmL2M4YWEwOTAwMDI1ZmVlZjYwMzI1NjRlYzAwNjBkZmZmLzRmMmVmNzA3MDE5MjcyMDU4MzI1ODIxNzAwNjVkODI1P09wZW5Eb2N1bWVudA%3D%3D",
+        "imagens": 4,
+        "regra": "imagem no campo do texto que não é peça da página nem a rubrica entre a data e o nome de quem assina",
+        "detectado_por": "releitura das páginas guardadas em 2026-12-23"
+      }
+    },
+    {
+      "path": "estaduais/RJ/leis-ordinarias/2018/lei-8271-2018-1161c812eb.md",
+      "sha256_md": "19cd91af4818feed96a9b837dbf61657dfd5710bb4ddd41c119ae16da803eacc",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "A página da fonte traz anexo em arquivo ligado ao texto, sem transcrição: o arquivo tem o texto do ato, sem o conteúdo do anexo.",
+      "evidencia": {
+        "fonte": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=53&url=L2NvbnRsZWkubnNmL2M4YWEwOTAwMDI1ZmVlZjYwMzI1NjRlYzAwNjBkZmZmLzExNjFjODEyZWIzNDg4NTkwMzI1ODM3NzAwNWU0NDk3P09wZW5Eb2N1bWVudA%3D%3D",
+        "imagens": 1,
+        "regra": "imagem no campo do texto que não é peça da página nem a rubrica entre a data e o nome de quem assina",
+        "detectado_por": "releitura das páginas guardadas em 2026-12-23"
+      }
+    },
+    {
+      "path": "estaduais/RJ/leis-ordinarias/2011/lei-5891-2011-70a000aa12.md",
+      "sha256_md": "3505e8f13ae76bb5b77d9830b3889ece8c7cb6eccbd807398521eae02c2655f5",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "A página da fonte traz como imagem parte do ato (quadro, mapa, organograma ou fórmula), sem transcrição: o arquivo tem o texto do ato, sem o conteúdo da imagem.",
+      "evidencia": {
+        "fonte": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=53&url=L2NvbnRsZWkubnNmL2M4YWEwOTAwMDI1ZmVlZjYwMzI1NjRlYzAwNjBkZmZmLzcwYTAwMGFhMTJlMWEyNTA4MzI1NzgzZTAwNWE1NDI1P09wZW5Eb2N1bWVudA%3D%3D",
+        "imagens": 5,
+        "regra": "imagem no campo do texto que não é peça da página nem a rubrica entre a data e o nome de quem assina",
+        "detectado_por": "releitura das páginas guardadas em 2026-12-23"
+      }
+    },
+    {
+      "path": "estaduais/RJ/leis-ordinarias/2011/lei-6128-2011-becb3765ad.md",
+      "sha256_md": "1b3c292365c67499d6c73ac25145222683e8a3c3249c2aa9fd3d0b2299b851fa",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "A página da fonte traz como imagem parte do ato (quadro, mapa, organograma ou fórmula), sem transcrição: o arquivo tem o texto do ato, sem o conteúdo da imagem.",
+      "evidencia": {
+        "fonte": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=53&url=L2NvbnRsZWkubnNmL2M4YWEwOTAwMDI1ZmVlZjYwMzI1NjRlYzAwNjBkZmZmL2JlY2IzNzY1YWQxNGIwYTA4MzI1Nzk4MjAwNjdkMjQ2P09wZW5Eb2N1bWVudA%3D%3D",
+        "imagens": 1,
+        "regra": "imagem no campo do texto que não é peça da página nem a rubrica entre a data e o nome de quem assina",
+        "detectado_por": "releitura das páginas guardadas em 2026-12-23"
+      }
+    },
+    {
+      "path": "estaduais/RJ/leis-ordinarias/2011/lei-5933-2011-4c4a4491d4.md",
+      "sha256_md": "32d0eed5430c7d82774ee54b84a02f64aa9c31a9496b56f394a1393d483b267b",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "A página da fonte traz como imagem parte do ato (quadro, mapa, organograma ou fórmula), sem transcrição: o arquivo tem o texto do ato, sem o conteúdo da imagem.",
+      "evidencia": {
+        "fonte": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=53&url=L2NvbnRsZWkubnNmL2M4YWEwOTAwMDI1ZmVlZjYwMzI1NjRlYzAwNjBkZmZmLzRjNGE0NDkxZDQyNmZhMmI4MzI1Nzg2OTAwNjA2OTkyP09wZW5Eb2N1bWVudA%3D%3D",
+        "imagens": 3,
+        "regra": "imagem no campo do texto que não é peça da página nem a rubrica entre a data e o nome de quem assina",
+        "detectado_por": "releitura das páginas guardadas em 2026-12-23"
+      }
+    },
+    {
+      "path": "estaduais/RJ/leis-ordinarias/2011/lei-5971-2011-4603f767ea.md",
+      "sha256_md": "c5abaac4fe549ce2df95425e99c1dd992d8d5f73c1c153071376d21b23a243f9",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "A página da fonte traz como imagem parte do ato (quadro, mapa, organograma ou fórmula), sem transcrição: o arquivo tem o texto do ato, sem o conteúdo da imagem.",
+      "evidencia": {
+        "fonte": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=53&url=L2NvbnRsZWkubnNmL2M4YWEwOTAwMDI1ZmVlZjYwMzI1NjRlYzAwNjBkZmZmLzQ2MDNmNzY3ZWE2M2U3ZTE4MzI1Nzg5MjAwNWQ1OWNhP09wZW5Eb2N1bWVudA%3D%3D",
+        "imagens": 1,
+        "regra": "imagem no campo do texto que não é peça da página nem a rubrica entre a data e o nome de quem assina",
+        "detectado_por": "releitura das páginas guardadas em 2026-12-23"
+      }
+    },
+    {
+      "path": "estaduais/RJ/leis-ordinarias/2016/lei-7415-2016-9313e2c8ef.md",
+      "sha256_md": "719adee44e3335945a6ea89440a3d091587bd6688eddd3ba46aee73a34893b13",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "A página da fonte traz como imagem parte do ato (quadro, mapa, organograma ou fórmula), sem transcrição: o arquivo tem o texto do ato, sem o conteúdo da imagem.",
+      "evidencia": {
+        "fonte": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=53&url=L2NvbnRsZWkubnNmL2M4YWEwOTAwMDI1ZmVlZjYwMzI1NjRlYzAwNjBkZmZmLzkzMTNlMmM4ZWZjYjBlYjE4MzI1ODAyMDAwNjJkNWM4P09wZW5Eb2N1bWVudA%3D%3D",
+        "imagens": 1,
+        "regra": "imagem no campo do texto que não é peça da página nem a rubrica entre a data e o nome de quem assina",
+        "detectado_por": "releitura das páginas guardadas em 2026-12-23"
+      }
+    },
+    {
+      "path": "estaduais/RJ/leis-ordinarias/2016/lei-7464-2016-0a86c40040.md",
+      "sha256_md": "14737ca45771ddfa2b058f0d51ee3dc5991198635f182f2e8d292234a5e5824e",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "A página da fonte traz como imagem parte do ato (quadro, mapa, organograma ou fórmula), sem transcrição: o arquivo tem o texto do ato, sem o conteúdo da imagem.",
+      "evidencia": {
+        "fonte": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=53&url=L2NvbnRsZWkubnNmL2M4YWEwOTAwMDI1ZmVlZjYwMzI1NjRlYzAwNjBkZmZmLzBhODZjNDAwNDA0NDY2MjM4MzI1ODA1MTAwNjA1MGIxP09wZW5Eb2N1bWVudA%3D%3D",
+        "imagens": 1,
+        "regra": "imagem no campo do texto que não é peça da página nem a rubrica entre a data e o nome de quem assina",
+        "detectado_por": "releitura das páginas guardadas em 2026-12-23"
+      }
+    },
+    {
+      "path": "estaduais/RJ/leis-ordinarias/2016/lei-7210-2016-0d1e27951f.md",
+      "sha256_md": "97ea3a8cf5990a9ff60bd501e694d67377cbdb1684b84bd292ec72143510af62",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "A página da fonte traz anexo em arquivo ligado ao texto, sem transcrição: o arquivo tem o texto do ato, sem o conteúdo do anexo.",
+      "evidencia": {
+        "fonte": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=53&url=L2NvbnRsZWkubnNmL2M4YWEwOTAwMDI1ZmVlZjYwMzI1NjRlYzAwNjBkZmZmLzBkMWUyNzk1MWZiYmNiZDA4MzI1N2YzZjAwNTU4YTNmP09wZW5Eb2N1bWVudA%3D%3D",
+        "imagens": 1,
+        "regra": "imagem no campo do texto que não é peça da página nem a rubrica entre a data e o nome de quem assina",
+        "detectado_por": "releitura das páginas guardadas em 2026-12-23"
+      }
+    },
+    {
+      "path": "estaduais/RJ/leis-ordinarias/2005/lei-4688-2005-104ffb4f7b.md",
+      "sha256_md": "56cdd2ba40f5bef292613242e70e6ea57dbd4f7556e4eee0a81cfb3ed347c4dd",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "A página da fonte traz anexo em arquivo ligado ao texto, sem transcrição: o arquivo tem o texto do ato, sem o conteúdo do anexo.",
+      "evidencia": {
+        "fonte": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=53&url=L2NvbnRsZWkubnNmL2M4YWEwOTAwMDI1ZmVlZjYwMzI1NjRlYzAwNjBkZmZmLzEwNGZmYjRmN2JjNTc1OTM4MzI1NzBlZDAwNTg1NmM3P09wZW5Eb2N1bWVudA%3D%3D",
+        "imagens": 1,
+        "regra": "imagem no campo do texto que não é peça da página nem a rubrica entre a data e o nome de quem assina",
+        "detectado_por": "releitura das páginas guardadas em 2026-12-23"
+      }
+    },
+    {
+      "path": "estaduais/RJ/decretos/2001/dec-28674-2001-30937fb9af.md",
+      "sha256_md": "209ff91e6a721aadf5129d73a774c4da519626ad8dbc50b301164bad556e28ae",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "A página da fonte traz como imagem parte do ato (quadro, mapa, organograma ou fórmula), sem transcrição: o arquivo tem o texto do ato, sem o conteúdo da imagem.",
+      "evidencia": {
+        "fonte": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=53&url=L2RlY2VzdC5uc2YvYTkxMmExZGViNTQwN2QzNjgzMjU2OWQwMDA2Zjk5ZDkvMzA5MzdmYjlhZmU5N2Y0MzgzMjU2ZDg3MDA2OWQ1NTQ%2FT3BlbkRvY3VtZW50",
+        "imagens": 3,
+        "regra": "imagem no campo do texto que não é peça da página nem a rubrica entre a data e o nome de quem assina",
+        "detectado_por": "releitura das páginas guardadas em 2026-12-23"
+      }
+    },
+    {
+      "path": "estaduais/RJ/leis-ordinarias/2005/lei-4620-2005-e6b71c2f18.md",
+      "sha256_md": "81361df37210ddca16fa80e876cadcfd988b0cc82387ffce053c548af25915f0",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "A página da fonte traz anexo em arquivo ligado ao texto, sem transcrição: o arquivo tem o texto do ato, sem o conteúdo do anexo.",
+      "evidencia": {
+        "fonte": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=53&url=L2NvbnRsZWkubnNmL2M4YWEwOTAwMDI1ZmVlZjYwMzI1NjRlYzAwNjBkZmZmL2U2YjcxYzJmMTg4M2YzNTk4MzI1NzA5OTAwNmEzZDU0P09wZW5Eb2N1bWVudA%3D%3D",
+        "imagens": 1,
+        "regra": "imagem no campo do texto que não é peça da página nem a rubrica entre a data e o nome de quem assina",
+        "detectado_por": "releitura das páginas guardadas em 2026-12-23"
+      }
+    }
+  ]
+}

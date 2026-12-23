@@ -400,8 +400,12 @@ def ligar(uf, normas):
     return registros, conta, faltam
 
 
-def ler(raiz, uf):
-    """(caminho sem estaduais/ e .md, número, data, o que faz) das normas da UF."""
+def ler(raiz, uf, mais=None):
+    """(caminho sem estaduais/ e .md, número, data, o que faz) das normas da UF. As de `mais`, a pasta de trabalho de um PR, entram junto e valem no lugar
+    das do mesmo caminho em `raiz`."""
+    if mais:
+        novas = {n[0]: n for n in ler(mais, uf)}
+        return sorted([n for n in ler(raiz, uf) if n[0] not in novas] + list(novas.values()), key=lambda n: n[0].split("/"))
     base = os.path.join(raiz, "estaduais")
     normas = []
     for pasta, pastas, arquivos in os.walk(os.path.join(base, uf)):
@@ -420,7 +424,7 @@ def ler(raiz, uf):
 
 
 # o que vem antes do tipo e do número da norma citada, quando o artigo só trata de uma parte dela
-PARTE_DELA = re.compile(r"\b(?:al[íi]neas?|incisos?|ite(?:m|ns)|letras?)\b[^.;]*$", re.I)
+PARTE_DELA = re.compile(r"\b(?:al[íi]neas?|incisos?|ite(?:m|ns)|letras?)\b[^.;]*$|\bdesigna[çc](?:[ãa]o|[õo]es)\b[^.;]*\bpel[ao]s?\b[^.;]*$", re.I)
 EPIGRAFE = re.compile(r"[\s\"“*\[]*(?:lei|decreto|resolu[çc][ãa]o|emenda|portaria)\b[a-zà-ú \t-]*?\s*n\s?[.º°ºo]*\s*(\d[\d. ]*\d|\d)", re.I)
 FEITO = {"revoga": r"revog|sem efeito", "regulamenta": r"regulament"}
 
@@ -435,7 +439,7 @@ def nos_artigos(corpo):
             return False
         citada = r"(?<![\d.])0*" + r"\.?".join(re.sub(r"\D", "", numero)) + r"(?!\.?\d)"
         if relacao == "só uma parte":
-            citacoes = [artigos[max(0, m.start() - 90):m.start()] for m in re.finditer(citada, artigos)]
+            citacoes = [artigos[max(0, m.start() - 200):m.start()] for m in re.finditer(citada, artigos)]
             return bool(citacoes) and all(PARTE_DELA.search(c) for c in citacoes)
         return any(re.search(FEITO.get(relacao, r"alter|modific|reda[çc]|acresc|acrescent|inclu|adit|vigorar|substitu"), artigos[max(0, m.start() - 1500):m.end() + 150], re.I)
                    for m in re.finditer(citada, artigos))
@@ -453,8 +457,8 @@ def o_que_faz(ementa, corpo, numero=""):
     return [("altera", *x[1:5], []) if x[0] == "revoga" and x[5] == [""] and (x[1], x[2]) not in inteiras and nos("só uma parte", x[2]) else x for x in da] + do
 
 
-def uma_uf(raiz, uf):
-    normas = ler(raiz, uf)
+def uma_uf(raiz, uf, mais=None):
+    normas = ler(raiz, uf, mais)
     return uf, len(normas), *ligar(uf, normas)
 
 
@@ -464,12 +468,13 @@ def main(argv=None):
     ap.add_argument("--gravar", action="store_true")
     ap.add_argument("--faltam", type=Path, help="grava aqui as normas citadas que o acervo não tem")
     ap.add_argument("--raiz", type=Path, default=RAIZ, help="o acervo a ler")
+    ap.add_argument("--mais", type=Path, help="outra raiz, com as normas novas ou mudadas que o acervo ainda não tem")
     ap.add_argument("--saida", type=Path, help="onde gravar (padrão: estaduais/_relacoes da raiz)")
     args = ap.parse_args(argv)
     ufs = args.uf or sorted((p.name for p in (args.raiz / "estaduais").iterdir() if re.fullmatch(r"[A-Z]{2}", p.name)), key=lambda u: u not in ("SP", "PR", "MG", "DF"))
     total, ausentes = collections.Counter(), []
     with concurrent.futures.ProcessPoolExecutor(min(8, os.cpu_count() or 1)) as executor:
-        for uf, quantas, registros, conta, faltam in executor.map(uma_uf, [args.raiz] * len(ufs), ufs):
+        for uf, quantas, registros, conta, faltam in executor.map(uma_uf, [args.raiz] * len(ufs), ufs, [args.mais] * len(ufs)):
             total.update(conta)
             ausentes += [[n, uf, *citada] for citada, n in faltam.items()]
             print(uf, quantas, "normas,", len(registros), "agem", dict(sorted(conta.items())), flush=True)

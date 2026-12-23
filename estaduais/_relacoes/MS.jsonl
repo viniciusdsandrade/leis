@@ -3465,6 +3465,14 @@
 {"norma":"MS/decretos/2026/dec-16798-2026-cd8c7f40dc26","altera":{"MS/decretos/2013/dec-13724-2013-f9de4f12a7f7":["Art. 3-A"],"MS/decretos/2022/dec-15855-2022-d3cdc5524d60":["Art. 40"]}}
 {"norma":"MS/decretos/2026/dec-16800-2026-738f3cd2cc64","altera":{"MS/decretos/2024/dec-16366-2024-28989e8f06f8":["Art. 2"]}}
 {"norma":"MS/decretos/2026/dec-16805-2026-8df0f5ed6354","altera":{"MS/decretos/2026/dec-16785-2026-23e971568787":["Art. 1"]}}
+{"norma":"MS/decretos/2026/dec-16807-2026-fce068a63ee5","altera":{"MS/decretos/2016/dec-14494-2016-798333b9c4d2":["Art. 41"]}}
+{"norma":"MS/decretos/2026/dec-16809-2026-1944f200ac9d","altera":{"MS/decretos/1998/dec-9203-1998-9c9e3a59ea62":[],"MS/decretos/2026/dec-16788-2026-852b8c038b1c":["Art. 4"]}}
+{"norma":"MS/decretos/2026/dec-16810-2026-09cf6fc3b2f9","revoga":{"MS/decretos/2025/dec-16682-2025-744dcc21bdf8":[""]}}
+{"norma":"MS/decretos/2026/dec-16811-2026-95379e4041bd","regulamenta":{"MS/leis-ordinarias/2022/lei-5976-2022-c86119c3eb51":[]}}
+{"norma":"MS/decretos/2026/dec-16817-2026-90bee5f43ece","regulamenta":{"MS/leis-ordinarias/2026/lei-6663-2026-575ccd99dfd6":[]}}
+{"norma":"MS/decretos/2026/dec-16818-2026-e5fef6aca161","altera":{"MS/decretos/1998/dec-9203-1998-9c9e3a59ea62":[],"MS/decretos/2012/dec-13525-2012-c4a31f97db51":[],"MS/decretos/2026/dec-16779-2026-330b30e92dbe":["Art. 5"]}}
+{"norma":"MS/decretos/2026/dec-16819-2026-32a491eac42c","altera":{"MS/decretos/1998/dec-9203-1998-9c9e3a59ea62":[]}}
+{"norma":"MS/decretos/2026/dec-16820-2026-adbfbcb43bd9","altera":{"MS/decretos/2024/dec-16536-2024-f2e7eca9bacb":["Art. 4, § 1"]}}
 {"norma":"MS/decretos-lei/1979/dl-100-1979-93214ca696f9","altera":{"MS/decretos-lei/1979/dl-17-1979-62ff4462087b":["Art. 16"]}}
 {"norma":"MS/decretos-lei/1979/dl-109-1979-92962b90c763","altera":{"MS/decretos-lei/1979/dl-81-1979-8b1e7f0d02a5":["Art. 3, Inciso VII"]}}
 {"norma":"MS/decretos-lei/1979/dl-110-1979-3f3dd370eae0","altera":{"MS/decretos-lei/1979/dl-31-1979-0e67b1955756":[]}}
@@ -3586,6 +3594,10 @@
 {"norma":"MS/emendas-constitucionais/2024/ec-95-2024-185a3f426d89","altera":{"MS/constituicao/1989/ce-sn-1989-dfde24a4767d":[]}}
 {"norma":"MS/emendas-constitucionais/2025/ec-96-2025-ff96f7caa1f0","altera":{"MS/constituicao/1989/ce-sn-1989-dfde24a4767d":["Art. 88, Caput","Art. 88"]}}
 {"norma":"MS/emendas-constitucionais/2025/ec-97-2025-8f53dc8edf8d","altera":{"MS/constituicao/1989/ce-sn-1989-dfde24a4767d":[]}}
+{"norma":"MS/emendas-constitucionais/2026/ec-100-2026-9e2bbe997694","altera":{"MS/constituicao/1989/ce-sn-1989-dfde24a4767d":["Art. 61"]},"acrescenta":{"MS/constituicao/1989/ce-sn-1989-dfde24a4767d":["Art. 61, § 4"]}}
+{"norma":"MS/emendas-constitucionais/2026/ec-101-2026-b1a24cccde02","altera":{"MS/constituicao/1989/ce-sn-1989-dfde24a4767d":[]}}
+{"norma":"MS/emendas-constitucionais/2026/ec-98-2026-3f6d642e6586","altera":{"MS/constituicao/1989/ce-sn-1989-dfde24a4767d":[]}}
+{"norma":"MS/emendas-constitucionais/2026/ec-99-2026-2f64c34bb456","altera":{"MS/constituicao/1989/ce-sn-1989-dfde24a4767d":[]},"acrescenta":{"MS/constituicao/1989/ce-sn-1989-dfde24a4767d":["Art. 41-A"]}}
 {"norma":"MS/leis-complementares/1980/lc-3-1980-98533e1fb578","altera":{"MS/leis-complementares/1980/lc-2-1980-a876dcf93687":["Art. 76"]}}
 {"norma":"MS/leis-complementares/1981/lc-6-1981-de63c6897a57","altera":{"MS/leis-complementares/1979/lc-1-1979-899c9993efbc":[]}}
 {"norma":"MS/leis-complementares/1982/lc-11-1982-f3b23dc7ae22","revoga":{"MS/decretos-lei/1979/dl-37-1979-314d563ec742":[""]}}
@@ -3878,6 +3890,13 @@
 {"norma":"MS/leis-complementares/2025/lc-352-2025-0e7da0af5899","revoga":{"MS/leis-complementares/1997/lc-081-1997-56167e659c9e":[""],"MS/leis-ordinarias/2022/lei-5989-2022-3841485924b9":[""]}}
 {"norma":"MS/leis-complementares/2025/lc-353-2025-b1d9a5b7b948","revoga":{"MS/leis-complementares/2024/lc-338-2024-8ede4f033753":[""]}}
 {"norma":"MS/leis-complementares/2025/lc-354-2025-0fd71a25696b","revoga":{"MS/leis-complementares/2024/lc-339-2024-bbe00b55c0db":[""]}}
+{"norma":"MS/leis-complementares/2026/lc-356-2026-3508a55ccdec","altera":{"MS/leis-complementares/2005/lc-114-2005-f252edbe0419":["Anexo I"]}}
+{"norma":"MS/leis-complementares/2026/lc-357-2026-afdcae69f5c3","altera":{"MS/leis-complementares/2001/lc-93-2001-3a836f159c1b":[],"MS/leis-complementares/2025/lc-349-2025-2c4a8d6b306a":[]}}
+{"norma":"MS/leis-complementares/2026/lc-359-2026-be2943a64f55","altera":{"MS/leis-complementares/1991/lc-57-1991-4651954e86e6":[],"MS/leis-ordinarias/2012/lei-4219-2012-ee59357deae5":[],"MS/leis-ordinarias/2022/lei-5941-2022-cc9d754b9f88":[]}}
+{"norma":"MS/leis-complementares/2026/lc-360-2026-4548a3c508a9","altera":{"MS/leis-complementares/2005/lc-114-2005-f252edbe0419":[]}}
+{"norma":"MS/leis-complementares/2026/lc-361-2026-4e93c01cdc60","altera":{"MS/leis-complementares/2001/lc-95-2001-99c7b4e15e02":["Art. 96"]}}
+{"norma":"MS/leis-complementares/2026/lc-362-2026-b1a7faba699e","altera":{"MS/leis-complementares/2000/lc-087-2000-cc3aad25c098":["Art. 62"]},"revoga":{"MS/leis-complementares/2000/lc-087-2000-cc3aad25c098":["Art. 62, § 2"]}}
+{"norma":"MS/leis-complementares/2026/lc-363-2026-b37dd4a689b1","altera":{"MS/leis-complementares/2000/lc-087-2000-cc3aad25c098":[]},"acrescenta":{"MS/leis-complementares/2000/lc-087-2000-cc3aad25c098":["Anexo XVII"]}}
 {"norma":"MS/leis-ordinarias/1979/lei-14-1979-ddf7019a9094","altera":{"MS/decretos-lei/1979/dl-49-1979-34fd8db42aab":["Art. 1","Art. 2","Art. 5","Art. 6"]}}
 {"norma":"MS/leis-ordinarias/1979/lei-16-1979-c72c067ed671","altera":{"MS/decretos-lei/1979/dl-37-1979-314d563ec742":[],"MS/decretos-lei/1979/dl-97-1979-50c82f3ff13d":["Art. 1"],"MS/decretos-lei/1979/dl-24-1979-dfc1782b8e8f":["Art. 83","Art. 84","Art. 77"]}}
 {"norma":"MS/leis-ordinarias/1979/lei-18-1979-d5c87dfdd927","altera":{"MS/decretos-lei/1979/dl-31-1979-0e67b1955756":["Art. 24"]}}
@@ -5349,3 +5368,32 @@
 {"norma":"MS/leis-ordinarias/2026/lei-6639-2026-346ddc57b1ed","altera":{"MS/leis-ordinarias/2010/lei-3945-2010-a19103f1de3f":[]}}
 {"norma":"MS/leis-ordinarias/2026/lei-6640-2026-5379601b187d","altera":{"MS/leis-ordinarias/2010/lei-3945-2010-a19103f1de3f":[]}}
 {"norma":"MS/leis-ordinarias/2026/lei-6641-2026-cd0bd4e4fe91","altera":{"MS/leis-ordinarias/2024/lei-6339-2024-a1b96dd15058":["Art. 1","Anexo"],"MS/leis-ordinarias/2005/lei-3150-2005-1113a13db3fd":[]}}
+{"norma":"MS/leis-ordinarias/2026/lei-6642-2026-809e8c2644c0","altera":{"MS/leis-ordinarias/1993/lei-1444-1993-1a6ea776e6ac":["Art. 1"]}}
+{"norma":"MS/leis-ordinarias/2026/lei-6645-2026-2d3dc3c0c35c","altera":{"MS/leis-ordinarias/2010/lei-3945-2010-a19103f1de3f":[]}}
+{"norma":"MS/leis-ordinarias/2026/lei-6646-2026-a201b9338aa3","altera":{"MS/leis-ordinarias/2014/lei-4541-2014-99598e34a306":[]},"acrescenta":{"MS/leis-ordinarias/2014/lei-4541-2014-99598e34a306":["Art. 2-A"]}}
+{"norma":"MS/leis-ordinarias/2026/lei-6648-2026-a149a83b3a82","altera":{"MS/leis-ordinarias/2010/lei-3945-2010-a19103f1de3f":[]}}
+{"norma":"MS/leis-ordinarias/2026/lei-6649-2026-1999ab5dff68","altera":{"MS/leis-ordinarias/2010/lei-3945-2010-a19103f1de3f":[]}}
+{"norma":"MS/leis-ordinarias/2026/lei-6653-2026-f9a8df3fcbd0","altera":{"MS/leis-ordinarias/2006/lei-3310-2006-b4bdecf1102c":["Art. 110, § 1","Art. 148"]}}
+{"norma":"MS/leis-ordinarias/2026/lei-6654-2026-5bf2194e83f9","altera":{"MS/leis-ordinarias/1997/lei-1810-1997-037448c46af3":[],"MS/leis-ordinarias/2007/lei-3476-2007-5833e9273e98":[]}}
+{"norma":"MS/leis-ordinarias/2026/lei-6655-2026-320d392f6b94","altera":{"MS/leis-ordinarias/2026/lei-6612-2026-b9a63893527f":[]},"revoga":{"MS/leis-ordinarias/2026/lei-6612-2026-b9a63893527f":["Art. 12, § 4"]}}
+{"norma":"MS/leis-ordinarias/2026/lei-6662-2026-f472a02b775b","altera":{"MS/leis-ordinarias/2010/lei-3945-2010-a19103f1de3f":[]}}
+{"norma":"MS/leis-ordinarias/2026/lei-6664-2026-d40230ae2f27","altera":{"MS/leis-ordinarias/2024/lei-6338-2024-4c5043c8b20c":["Art. 1, Caput"]}}
+{"norma":"MS/leis-ordinarias/2026/lei-6666-2026-88bf4feee13c","altera":{"MS/leis-ordinarias/1997/lei-1810-1997-037448c46af3":[]}}
+{"norma":"MS/leis-ordinarias/2026/lei-6668-2026-4d11579b424c","altera":{"MS/leis-ordinarias/2023/lei-6170-2023-bb5b7ccaa64d":[]}}
+{"norma":"MS/leis-ordinarias/2026/lei-6669-2026-15d4cae76fa0","altera":{"MS/leis-ordinarias/2025/lei-6388-2025-57b32d158af9":[]},"revoga":{"MS/leis-ordinarias/2025/lei-6388-2025-57b32d158af9":["Art. 1, § 2"]}}
+{"norma":"MS/leis-ordinarias/2026/lei-6670-2026-8d7d2a99b411","altera":{"MS/leis-ordinarias/2023/lei-6128-2023-4f55a4c47b34":["Art. 3"]}}
+{"norma":"MS/leis-ordinarias/2026/lei-6671-2026-ac4f80b49109","altera":{"MS/leis-ordinarias/2023/lei-6135-2023-0df00cc75453":[]}}
+{"norma":"MS/leis-ordinarias/2026/lei-6672-2026-5b69e0a6bd61","altera":{"MS/leis-ordinarias/2019/lei-5434-2019-731477e321fe":["Art. 5","Art. 7, Inciso II","Art. 8, Inciso III"]},"revoga":{"MS/leis-ordinarias/2011/lei-4086-2011-e23a79e5dcaf":[""],"MS/leis-ordinarias/2016/lei-4818-2016-a9111c3b81a3":[""],"MS/leis-ordinarias/2021/lei-5719-2021-63ce6907d13e":[""],"MS/leis-ordinarias/2022/lei-6023-2022-469462aa4657":[""]}}
+{"norma":"MS/leis-ordinarias/2026/lei-6673-2026-cbdcca04672a","revoga":{"MS/leis-ordinarias/2025/lei-6387-2025-668fc9c8020c":[""]}}
+{"norma":"MS/leis-ordinarias/2026/lei-6674-2026-bbf1e5e1c5e1","altera":{"MS/leis-ordinarias/2023/lei-6150-2023-234d51e1a452":[]}}
+{"norma":"MS/leis-ordinarias/2026/lei-6675-2026-99412894647a","altera":{"MS/leis-ordinarias/2010/lei-3877-2010-e396b4c62476":["Art. 19-D"]}}
+{"norma":"MS/leis-ordinarias/2026/lei-6678-2026-251d89f6fcf6","altera":{"MS/leis-ordinarias/1997/lei-1810-1997-037448c46af3":[]}}
+{"norma":"MS/leis-ordinarias/2026/lei-6679-2026-1d012fe195ce","altera":{"MS/leis-ordinarias/2022/lei-5976-2022-c86119c3eb51":[]}}
+{"norma":"MS/leis-ordinarias/2026/lei-6680-2026-fb4398570bc4","altera":{"MS/leis-ordinarias/2014/lei-4510-2014-db46d85c91b6":["Art. 52, Caput"]}}
+{"norma":"MS/leis-ordinarias/2026/lei-6685-2026-98a3b1b7023a","altera":{"MS/leis-ordinarias/2024/lei-6253-2024-6c592136f3cf":["Art. 18"]}}
+{"norma":"MS/leis-ordinarias/2026/lei-6687-2026-7f1589021242","revoga":{"MS/leis-ordinarias/2023/lei-6036-2023-828f6703b7e6":[""]}}
+{"norma":"MS/leis-ordinarias/2026/lei-6689-2026-7a2eb482cad6","altera":{"MS/leis-ordinarias/1990/lei-1102-1990-d5cfc722c5b2":["Art. 156"]}}
+{"norma":"MS/leis-ordinarias/2026/lei-6690-2026-ab71b35cc72b","altera":{"MS/leis-ordinarias/1995/lei-1627-1995-41665c79c81c":[],"MS/leis-ordinarias/2000/lei-2156-2000-50b319456918":["Art. 1"]},"revoga":{"MS/decretos-lei/1979/dl-11-1979-961839ce9b3a":[""],"MS/leis-ordinarias/1998/lei-1929-1998-bbc8215d94c2":[""],"MS/leis-ordinarias/2001/lei-2228-2001-abadd24304d6":[""],"MS/leis-ordinarias/2001/lei-2307-2001-abeab5757a5e":["Art. 2"],"MS/leis-ordinarias/2017/lei-5060-2017-225e3d349317":["Art. 7"],"MS/leis-ordinarias/2022/lei-6035-2022-aafbaadf7516":[""],"MS/leis-ordinarias/2023/lei-6042-2023-cc363cb6eeb4":[""],"MS/leis-ordinarias/2023/lei-6186-2023-3eabb7047172":["Art. 1"],"MS/leis-ordinarias/2023/lei-6171-2023-977fa59702ef":["Art. 84"],"MS/leis-ordinarias/2024/lei-6258-2024-91a7da20b0ad":["Art. 3","Art. 6","Anexo I"],"MS/leis-ordinarias/2024/lei-6360-2024-94ed5796ead2":[""],"MS/leis-ordinarias/2024/lei-6368-2024-792938921d48":["Art. 1"],"MS/leis-ordinarias/2025/lei-6538-2025-4e3c626dea11":["Art. 13"]}}
+{"norma":"MS/leis-ordinarias/2026/lei-6691-2026-660c954d970d","altera":{"MS/leis-ordinarias/2014/lei-4630-2014-a3036483f5cb":[],"MS/leis-ordinarias/2019/lei-5404-2019-b87b00002202":[],"MS/leis-ordinarias/2025/lei-6523-2025-9ad18952a095":[]},"revoga":{"MS/leis-ordinarias/2014/lei-4630-2014-a3036483f5cb":["Art. 1, Parágrafo Único"]}}
+{"norma":"MS/leis-ordinarias/2026/lei-6692-2026-e249444c2309","altera":{"MS/leis-ordinarias/2014/lei-4490-2014-b723c3cb94b6":[],"MS/leis-ordinarias/2002/lei-2518-2002-8eaccc2af5d2":[]}}
+{"norma":"MS/leis-ordinarias/2026/lei-6693-2026-58dfe0f7ff68","altera":{"MS/leis-ordinarias/2016/lei-4894-2016-a88a2f1eca8e":["Anexo II"]}}
