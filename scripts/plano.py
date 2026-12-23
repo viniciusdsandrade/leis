@@ -61,8 +61,8 @@ PLANO = [
          "normas.leg.br"),
 
     # ------------------------------------------------------------------------- Atos do Congresso
-    Item("Atos do Congresso", "Decretos legislativos", "federal/decretos-legislativos", 21775, 1,
-         "normas.leg.br"),
+    Item("Atos do Congresso", "Decretos legislativos (os do Poder Legislativo desde 1828)", "federal/decretos-legislativos", 26011, 1,
+         "normas.leg.br + Senado"),
     Item("Atos do Congresso", "Medidas provisórias (originais e reedições)", "federal/medidas-provisorias", 7497, 1,
          "Planalto + normas.leg.br"),
     Item("Atos do Congresso", "Resoluções do Senado Federal", "federal/resolucoes-senado", 6578, 1,
@@ -76,10 +76,12 @@ PLANO = [
          "senado.leg.br, camara.leg.br"),
 
     # ---------------------------------------------------------- Decretos do Executivo federal
-    Item("Decretos do Executivo federal", "Decretos numerados (1889–hoje, as duas séries)",
-         "federal/decretos", 139127, 1, "normas.leg.br + Planalto"),
-    Item("Decretos do Executivo federal", "Decretos não numerados", "federal/decretos-nao-numerados", 14510, 1,
-         "Planalto"),
+    Item("Decretos do Executivo federal", "Decretos numerados (1834–hoje, todas as séries)",
+         "federal/decretos", 149346, 1, "normas.leg.br + Planalto"),
+    Item("Decretos do Executivo federal", "Decretos não numerados (1808–hoje)", "federal/decretos-nao-numerados", 16049, 1,
+         "Planalto + Senado"),
+    Item("Decretos do Executivo federal", "Alvarás, cartas, manifestos e proclamações da Corte (1808–1837)", "federal/alvaras-e-cartas", 508, 1,
+         "Senado (legis.senado.leg.br)"),
     Item("Decretos do Executivo federal", "Regulamentos consolidados (RIR, RIPI, Aduaneiro, RPS, PAF)",
          "federal/regulamentos", 20, 1, "Planalto"),
 

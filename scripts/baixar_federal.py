@@ -321,9 +321,21 @@ FECHO_DATADO = re.compile(
     r"|SALA DAS SESSOES DO GOVERNO PROVISORIO)[,.;\s]*(?:EM\s+|AOS?\s+)?(?:DE\s*)?"
     r"(?P<dia>\d{1,2})[º°O]?\s*(?:DE\s*)?(?P<mes>" + _MESES_FECHO + r")\s*[,;]?\s*(?:DE\s*)?"
     r"(?P<ano>[12]\.?\d{3})(?!\d)[,.;\s]+(?:\d+\s*[º°O]?\s*(?:ANNO\s+)?DA\s+(?:INDEPENDENCIA|REPUBLICA))")
-# Fórmula de quem decreta: a imperial ("Hei por bem Decretar", "Hei por bem approvar") ou a republicana, com o
-# Presidente (ou o Governo Provisório, a Junta, o Conselho de Ministros) e o verbo dispositivo.
-FORMULA_IMPERIAL = re.compile(r"\bHEI POR BEM\b")
+# O fecho imperial traz a data por extenso ("em trinta e um de Agosto de mil oitocentos setenta e quatro, quinquagesimo
+# terceiro da Independencia e do Imperio"), na grafia da época e com o defeito da digitação ("miI", "Lndependencia").
+POR_EXTENSO = {"PRIMEIRO": 1, "HUM": 1, "UM": 1, "DOUS": 2, "DOIS": 2, "TREZ": 3, "TRES": 3, "QUATRO": 4, "CINCO": 5, "SEIS": 6, "SETE": 7, "OITO": 8,
+               "NOVE": 9, "DEZ": 10, "ONZE": 11, "DOZE": 12, "TREZE": 13, "QUATORZE": 14, "QUATORSE": 14, "CATORZE": 14, "QUINZE": 15,
+               "DEZASEIS": 16, "DESASEIS": 16, "DESAZEIS": 16, "DEZESEIS": 16, "DEZESSEIS": 16, "DEZASETE": 17, "DEZESETE": 17, "DEZESSETE": 17, "DEZOITO": 18, "DEZANOVE": 19,
+               "DEZENOVE": 19, "VINTE": 20, "TRINTA": 30, "QUARENTA": 40, "CINCOENTA": 50, "CINCOENTRA": 50, "CINQUENTA": 50, "SESSENTA": 60,
+               "SETENTA": 70, "OITENTA": 80}
+_EXTENSO = "(?:" + "|".join(sorted(POR_EXTENSO, key=len, reverse=True)) + ")"
+_EXTENSO = rf"{_EXTENSO}(?:\s+(?:E\s+)?{_EXTENSO})?"
+FECHO_IMPERIAL = re.compile(
+    rf"\b(?P<dia>{_EXTENSO}|\d{{1,2}}[º°O]?)\s*,?\s+(?:DIAS?\s+)?(?:DO\s+ME[ZS]\s+)?(?:D[EOA]\s+)?(?P<mes>{_MESES_FECHO})\s*,?\s+(?:DE\s+|DO\s+ANNO\s+DE\s+)?"
+    rf"(?:MI[LI]\s+OITO[\s-]?CENT[OE]S\s*,?\s*(?:E\s+)?(?P<extenso>{_EXTENSO})(?!\s+E\b)|(?P<ano>1\.?8\d\d))[,.;:\s]+[A-Z\dº°, ]{{0,60}}?\b[IL]N?DEPENDENCIA")
+# Fórmula de quem decreta: a imperial ("Hei por bem Decretar", "o Regente em Nome do Imperador ha por bem approvar") ou a
+# republicana, com o Presidente (ou o Governo Provisório, a Junta, o Conselho de Ministros) e o verbo dispositivo.
+FORMULA_IMPERIAL = re.compile(r"\bH(?:EI|A) POR [BH]EM\b")
 AUTORIDADE = re.compile(r"\b(?:(?:VICE-)?PRESIDENTE DA REPUBLICA|CHEFE DO GOVERNO PROVISORIO|GOVERNO PROVISORIO"
                         r"|JUNTA GOVERNATIVA|CONSELHO DE MINISTROS)\b")
 VERBO_DISPOSITIVO = re.compile(r"\b(?:RESOLVE|RESOLVEM|DECRETA|DECRETAM|DETERMINA)\b")
@@ -346,6 +358,29 @@ def _maiusculas_sem_acento(texto):
                                        if not unicodedata.combining(c))).strip()
 
 
+def _por_extenso(palavras):
+    return sum(POR_EXTENSO[p] for p in palavras.split() if p != "E")
+
+
+def fechos_datados(texto):
+    """[(data ISO ou "", início, fim)] dos fechos com a marca da era, em algarismos ou por extenso, na ordem do texto."""
+    achados = {}
+    for m in FECHO_DATADO.finditer(texto):
+        achados[m.end()] = (m["dia"], m["mes"], m["ano"].replace(".", ""), m.start())
+    for m in FECHO_IMPERIAL.finditer(texto):
+        dia = re.sub(r"\D", "", m["dia"]) or _por_extenso(m["dia"])
+        ano = m["ano"].replace(".", "") if m["ano"] else 1800 + _por_extenso(m["extenso"])
+        if not any(inicio <= m.start() < fim for fim, (*_, inicio) in achados.items()):
+            achados[m.end()] = (dia, m["mes"], ano, m.start())
+    fechos = []
+    for fim, (dia, mes, ano, inicio) in achados.items():
+        try:
+            fechos.append((dt.date(int(ano), MESES[mes], int(dia)).isoformat(), inicio, fim))
+        except ValueError:
+            fechos.append(("", inicio, fim))
+    return sorted(fechos, key=lambda f: f[1])
+
+
 def dispositivo_unico_integro(corpo, numero, data):
     """Decreto sem artigo cujo texto se mostra inteiro: o do Império e muitos da República têm dispositivo único
     ("Hei por bem derogar...", "resolve abrir o credito...").
@@ -362,16 +397,10 @@ def dispositivo_unico_integro(corpo, numero, data):
     if not epigrafe or epigrafe["numero"] != numero_normalizado(numero) or epigrafe["data"] != data:
         return False
     texto = _maiusculas_sem_acento(corpo)
-    fechos = []
-    for m in FECHO_DATADO.finditer(texto):
-        try:
-            if dt.date(int(m["ano"].replace(".", "")), MESES[m["mes"]], int(m["dia"])).isoformat() == data:
-                fechos.append(m)
-        except ValueError:
-            continue
+    fechos = [(inicio, fim) for quando, inicio, fim in fechos_datados(texto) if quando == data]
     if not fechos:
         return False
-    antes, depois = texto[:fechos[0].start()], texto[fechos[0].end():]
+    antes, depois = texto[:fechos[0][0]], texto[fechos[0][1]:]
     autoridade = AUTORIDADE.search(antes)
     if FORMULA_IMPERIAL.search(antes) or (autoridade and VERBO_DISPOSITIVO.search(antes)):
         return True
@@ -392,12 +421,7 @@ def data_da_epigrafe_desmentida_pelo_fecho(divergencia, corpo, data):
     esperada, encontrada = divergencia["identidade_esperada"], divergencia["epigrafe_encontrada"]
     if encontrada["numero"] != esperada["numero"] or encontrada["data"] == data:
         return None
-    fechos = []
-    for m in FECHO_DATADO.finditer(_maiusculas_sem_acento(corpo)):
-        try:
-            fechos.append(dt.date(int(m["ano"].replace(".", "")), MESES[m["mes"]], int(m["dia"])).isoformat())
-        except ValueError:
-            fechos.append("")
+    fechos = [quando for quando, _, _ in fechos_datados(_maiusculas_sem_acento(corpo))]
     return encontrada["data"] if fechos and fechos[0] == data and encontrada["data"] not in fechos else None
 
 
