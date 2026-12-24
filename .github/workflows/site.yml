@@ -1,44 +1,87 @@
 name: Site de consulta
 
 # Gera o catálogo do acervo (scripts/catalogo_site.py) e as páginas das normas (scripts/paginas_site.py) e publica site/ no GitHub Pages.
-# Roda a cada atualização da main e uma vez por dia; em pull request que mexe no site, só testa
-# e gera um catálogo pequeno, sem publicar. Antes de publicar, scripts/conferir_site.py barra o site com defeito.
+# O que mexe no site ou no gerador é publicado na hora; o que só mexe no acervo espera a próxima publicação, de três em três horas, e
+# várias coletas saem juntas. Para não esperar: "Run workflow". Em pull request que mexe no site, só testa e gera um catálogo pequeno.
+# Antes de publicar, scripts/conferir_site.py e scripts/abrir_no_navegador.py barram o site com defeito. Depois, o navegador confere o que
+# está no ar e, se houver defeito, a versão anterior volta sozinha.
 
 on:
   push:
     branches: [main]
+    paths: &do_site
+      - site/**
+      - scripts/abrir_no_navegador.py
+      - scripts/catalogo_site.py
+      - scripts/conferir_site.py
+      - scripts/marcacao_site.py
+      - scripts/paginas_site.py
+      - scripts/test_abrir_no_navegador.py
+      - scripts/test_catalogo_site.py
+      - scripts/test_conferir_site.py
+      - scripts/test_paginas_site.py
+      - .github/workflows/site.yml
   schedule:
-    - cron: "17 9 * * *"  # 06:17 em Brasília
+    - cron: "17 */3 * * *"
   workflow_dispatch:
     inputs:
       aceitar_queda:
         description: Publicar mesmo com bem menos normas ou páginas do que as que estão no ar
         type: boolean
         default: false
+      ensaiar_volta:
+        description: "Ensaio: publicar e voltar à versão anterior, como se a nova tivesse defeito"
+        type: boolean
+        default: false
   pull_request:
-    paths:
-      - site/**
-      - scripts/catalogo_site.py
-      - scripts/conferir_site.py
-      - scripts/marcacao_site.py
-      - scripts/paginas_site.py
-      - scripts/test_catalogo_site.py
-      - scripts/test_conferir_site.py
-      - scripts/test_paginas_site.py
-      - .github/workflows/site.yml
+    paths: *do_site
 
 permissions:
   contents: read
 
+env:
+  SITE: https://viniciusdsandrade.github.io/leis/  # o mesmo do og:url de site/index.html
+
 jobs:
+  novidade:
+    name: Há o que publicar?
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      actions: read
+    outputs:
+      publicar: ${{ steps.ver.outputs.publicar }}
+    steps:
+      # só a publicação de três em três horas se pergunta isso: ela pula o que já está no ar e o que já falhou duas vezes
+      - id: ver
+        env:
+          EVENTO: ${{ github.event_name }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          publicar=sim
+          if [ "$EVENTO" = schedule ]; then
+            no_ar=$(curl -fsSL --retry 3 --max-time 30 "${SITE}dados/atual.json?$GITHUB_RUN_ID" | sed -n 's/.*"versao":"\([0-9a-f]*\)".*/\1/p') || true
+            falhas=$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/site.yml/runs?head_sha=$GITHUB_SHA&status=failure" -q .total_count) || falhas=0
+            if [ -n "$no_ar" ] && [ "${GITHUB_SHA#"$no_ar"}" != "$GITHUB_SHA" ]; then
+              publicar=nao; echo "::notice::a versão $no_ar já está no ar"
+            elif [ "$falhas" -ge 2 ]; then
+              publicar=nao; echo "::warning::esta versão já falhou $falhas vezes; para insistir, use Run workflow"
+            fi
+          fi
+          echo "publicar=$publicar" >> "$GITHUB_OUTPUT"
+
   catalogo:
     name: Catálogo do site
+    needs: novidade
+    if: needs.novidade.outputs.publicar == 'sim'
     runs-on: ubuntu-latest
     # sem cache (primeira execução ou cache expirado), baixa os blobs de todos os .md (~2,4 GB)
     timeout-minutes: 180
     concurrency:
       group: site-catalogo-${{ github.ref }}
       cancel-in-progress: true
+    outputs:
+      somas: ${{ steps.somas.outputs.somas }}
     steps:
       # O tree de HEAD não cabe no disco do runner: clone sem blobs e checkout só do gerador e do
       # site. O gerador lê o acervo direto do git e baixa só os blobs que faltam no cache.
@@ -48,10 +91,12 @@ jobs:
           filter: blob:none
           sparse-checkout-cone-mode: false
           sparse-checkout: |
+            /scripts/abrir_no_navegador.py
             /scripts/catalogo_site.py
             /scripts/conferir_site.py
             /scripts/marcacao_site.py
             /scripts/paginas_site.py
+            /scripts/test_abrir_no_navegador.py
             /scripts/test_catalogo_site.py
             /scripts/test_conferir_site.py
             /scripts/test_paginas_site.py
@@ -66,6 +111,7 @@ jobs:
           python3 scripts/test_catalogo_site.py
           python3 scripts/test_paginas_site.py
           python3 scripts/test_conferir_site.py
+          python3 scripts/test_abrir_no_navegador.py
 
       # o cache guarda o que foi extraído de cada blob: com ele, só são lidos os .md novos ou alterados e os das normas com página
       - name: Restaurar o cache do catálogo
@@ -101,34 +147,150 @@ jobs:
             python3 -I scripts/conferir_site.py "$RUNNER_TEMP/site" --pedaco
             exit
           fi
+          grep -qF "property=\"og:url\" content=\"$SITE\"" site/index.html || { echo "::error::o endereço do site mudou no index.html e não aqui"; exit 1; }
           # quantas normas e páginas estão no ar; sem resposta, a conferência avisa e segue sem comparar
-          site=$(sed -n 's/.*property="og:url" content="\([^"]*\)".*/\1/p' site/index.html)
-          versao=$(curl -fsS --retry 3 --max-time 30 "${site}dados/atual.json" | sed -n 's/.*"versao":"\([0-9a-f]*\)".*/\1/p') || true
-          curl -fsS --retry 3 --max-time 30 -o "$RUNNER_TEMP/no-ar.json" "${site}dados/$versao/estado.json" || rm -f "$RUNNER_TEMP/no-ar.json"
+          versao=$(curl -fsSL --retry 3 --max-time 30 "${SITE}dados/atual.json" | sed -n 's/.*"versao":"\([0-9a-f]*\)".*/\1/p') || true
+          curl -fsSL --retry 3 --max-time 30 -o "$RUNNER_TEMP/no-ar.json" "${SITE}dados/$versao/estado.json" || rm -f "$RUNNER_TEMP/no-ar.json"
           python3 -I scripts/conferir_site.py "$RUNNER_TEMP/site" --no-ar "$RUNNER_TEMP/no-ar.json" $ACEITAR
+
+      - name: Abrir o site num navegador
+        run: python3 -I scripts/abrir_no_navegador.py "$RUNNER_TEMP/site"
 
       - name: Empacotar o site
         if: github.event_name != 'pull_request'
         uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf  # v5.0.1
         with:
           path: ${{ runner.temp }}/site
+          retention-days: 14  # é o que a volta à versão anterior usa
+
+      # quem gera o site não pode assinar por ele: passa as somas adiante, e o outro job as assina
+      - name: Somar o que vai ser publicado
+        id: somas
+        if: github.event_name != 'pull_request'
+        run: |
+          versao=$(sed -n 's/.*"versao":"\([0-9a-f]*\)".*/\1/p' "$RUNNER_TEMP/site/dados/atual.json")
+          {
+            echo 'somas<<FIM'
+            (cd "$RUNNER_TEMP" && sha256sum artifact.tar)
+            (cd "$RUNNER_TEMP/site" && sha256sum index.html ./*.js vendor/*.js ./*.css "dados/$versao/estado.json" | sed 's#  \./#  #')
+            echo FIM
+          } >> "$GITHUB_OUTPUT"
 
   publicar:
     name: Publicar no GitHub Pages
     if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
     needs: catalogo
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 60
     permissions:
+      contents: read       # os scripts da conferência
+      actions: read        # o pacote da versão anterior
       pages: write
       id-token: write
+      attestations: write
     environment:
       name: github-pages
       url: ${{ steps.publicacao.outputs.page_url }}
-    # uma publicação por vez, sem cancelar a que está em andamento
+    # uma publicação por vez, sem cancelar a que está em andamento. A conferência e a volta ficam no mesmo job para que nenhuma outra
+    # publicação entre no meio delas
     concurrency:
       group: site-publicacao
       cancel-in-progress: false
     steps:
-      - id: publicacao
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /scripts/abrir_no_navegador.py
+            /scripts/catalogo_site.py
+            /scripts/conferir_site.py
+            /scripts/marcacao_site.py
+            /scripts/paginas_site.py
+
+      - name: Escrever as somas
+        env:
+          SOMAS: ${{ needs.catalogo.outputs.somas }}
+        run: printf '%s\n' "$SOMAS" | tee "$RUNNER_TEMP/somas.txt"
+
+      # a prova de que cada arquivo saiu deste workflow e deste commit. Para conferir:
+      #   curl -O https://viniciusdsandrade.github.io/leis/app.js && gh attestation verify app.js --repo viniciusdsandrade/leis
+      - name: Assinar a prova de origem
+        continue-on-error: true  # o serviço de assinatura fora do ar não segura a publicação
+        uses: actions/attest@1e69f48acb82d1966a394da916b4c1698aa569d6  # v4.2.2
+        with:
+          subject-checksums: ${{ runner.temp }}/somas.txt
+
+      - name: Publicar
+        id: publicacao
         uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346  # v5.0.1
+
+      # 1 é defeito, e a versão anterior volta; 2 é não ter dado para conferir: avisa, e o site fica como está
+      - name: Conferir o que está no ar
+        id: no_ar
+        env:
+          ENSAIO: ${{ inputs.ensaiar_volta }}
+        run: |
+          codigo=0
+          python3 -I scripts/abrir_no_navegador.py --no-ar "$SITE" --versao "$GITHUB_SHA" --tentativas 3 || codigo=$?
+          if [ "$ENSAIO" = true ]; then echo "::warning::ensaio: a versão nova será tratada como se tivesse defeito"; codigo=1; fi
+          echo "codigo=$codigo" >> "$GITHUB_OUTPUT"
+          exit "$codigo"
+
+      # a última execução que terminou bem, ou seja, que também passou pela conferência no ar, e que ainda tem o pacote guardado
+      - name: Achar a versão anterior
+        id: anterior
+        if: failure() && steps.no_ar.outputs.codigo == '1'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api "repos/$GITHUB_REPOSITORY/actions/workflows/site.yml/runs?branch=main&status=success&per_page=50" \
+              -q ".workflow_runs[] | select(.event != \"pull_request\" and .head_repository.full_name == \"$GITHUB_REPOSITORY\") | \"\(.id) \(.head_sha)\"" > "$RUNNER_TEMP/boas.txt"
+          while read -r execucao commit; do
+            pacote=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$execucao/artifacts?name=github-pages" -q '[.artifacts[] | select(.expired | not)] | length')
+            if [ "$pacote" -gt 0 ]; then
+              echo "volta para $commit, da execução $execucao"
+              { echo "execucao=$execucao"; echo "commit=$commit"; } >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
+          done < "$RUNNER_TEMP/boas.txt"
+          echo "::error::nenhuma versão anterior guardada: o site com defeito continua no ar"
+          exit 1
+
+      - name: Baixar a versão anterior
+        id: baixar
+        if: failure() && steps.anterior.outputs.execucao
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333  # v8.0.2
+        with:
+          name: github-pages
+          path: ${{ runner.temp }}/anterior
+          run-id: ${{ steps.anterior.outputs.execucao }}
+          github-token: ${{ github.token }}
+
+      - name: Empacotar a versão anterior
+        id: empacotar
+        if: failure() && steps.baixar.outcome == 'success'
+        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a  # v7.0.1
+        with:
+          name: github-pages-anterior
+          path: ${{ runner.temp }}/anterior/artifact.tar
+          retention-days: 1
+          if-no-files-found: error
+          overwrite: true  # na segunda tentativa da mesma execução, ele já existe
+
+      - name: Voltar à versão anterior
+        id: volta
+        if: failure() && steps.empacotar.outcome == 'success'
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346  # v5.0.1
+        with:
+          artifact_name: github-pages-anterior
+
+      - name: Conferir a volta
+        if: failure() && steps.volta.outcome == 'success'
+        env:
+          COMMIT: ${{ steps.anterior.outputs.commit }}
+        run: |
+          python3 -I scripts/abrir_no_navegador.py --no-ar "$SITE" --versao "$COMMIT" --tentativas 3
+          echo "::error::a versão nova tinha defeito e saiu do ar; voltou a de $COMMIT"

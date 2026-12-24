@@ -21,6 +21,7 @@ test_baixar_decretos_planalto.py
 test_baixar_dioly.py
 test_baixar_legislacao_sp.py
 test_baixar_uberlandia.py
+test_abrir_no_navegador.py
 test_baseline_municipal_head_20261027.py
 test_bibjuri_campinas.py
 test_capitais_https.py
