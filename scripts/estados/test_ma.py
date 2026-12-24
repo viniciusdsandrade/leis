@@ -36,6 +36,12 @@ class Cabecalho(unittest.TestCase):
         self.assertEqual(self.data("LEI Nº 4.804, DE 17 DE 1990", 4804, fecho=FECHO), "")
         self.assertEqual(self.data("LEI Nº 4.804, DE 17 DE 1987", 4804, fecho=FECHO + FECHO.replace("17 DE SET", "18 DE SET")), "")
 
+    def test_nomes_no_ged_com_tres_algarismos(self):
+        self.assertEqual(ma.codigos("LC", 101)[:2] + ma.codigos("LC", 101)[-2:], ["101", "100", "002", "001"])
+        self.assertIn("14", ma.codigos("LC", 101))
+        self.assertIn("014", ma.codigos("LC", 101))
+        self.assertEqual(ma.codigos("LEI", 3), ["3", "2", "1"])
+
     def test_epigrafe_de_outro_numero(self):
         self.assertIsNone(ma.cabecalho_proprio(TIMBRE + "LEI Nº 4.822, DE 19 DE NOVEMBRO DE 1987\n\nDispõe sobre a redução de multa.", "LEI", 4823))
 

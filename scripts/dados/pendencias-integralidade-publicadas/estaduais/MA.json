@@ -1,0 +1,18 @@
+{
+  "data": "2026-12-24",
+  "criterio": "Textos preservados; integralidade não validada. Pendências não contam para progresso até revisão com fonte complementar. Estado conservador não afirma ausência definitiva.",
+  "pendentes": [
+    {
+      "path": "estaduais/MA/leis-complementares/1991/lc-13-1991.md",
+      "sha256_md": "6689abcfde6e986013ba2fae9c15afd07c61b09f3cefa031a44004b5a5b82099",
+      "estado": "texto_cortado_na_fonte",
+      "motivo": "O PDF da fonte acaba no título da Seção I do Capítulo II (\"Do Ingresso\"), depois do art. 53: faltam os artigos seguintes da lei.",
+      "evidencia": {
+        "fonte": "https://arquivos.al.ma.leg.br:8443/ged/legislacao/LC_013",
+        "sha256_fonte": "dbaea154863e99f1700f5ccd6993755396046e7dc1e7936b911d24882eb8417a",
+        "regra": "texto da última página do PDF, comparado com o Markdown",
+        "detectado_por": "conferência do fim de cada PDF, 2026-12-24"
+      }
+    }
+  ]
+}

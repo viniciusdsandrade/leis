@@ -40,7 +40,8 @@ DATAS_CONFERIDAS = {
     "LEI_2119": "1961-03-03", "LEI_2664": "1966-07-04", "LEI_2673": "1966-08-11", "LEI_2744": "1967-07-04", "LEI_2985": "1969-09-30",
     "LEI_2986": "1969-09-30", "LEI_2992": "1969-10-23", "LEI_3036": "1970-05-29", "LEI_3037": "1970-05-29", "LEI_3072": "1970-09-01",
     "LEI_3077": "1970-10-12", "LEI_3287": "1972-10-20", "LEI_5150": "1991-07-18", "LEI_5154": "1991-07-18", "LEI_5156": "1991-07-18",
-    "LEI_5631": "1993-01-22", "LEI_5664": "1993-04-26", "LEI_5942": "1994-05-30", "LEI_6923": "1997-06-05", "LEI_7393": "1999-06-30"}
+    "LEI_5631": "1993-01-22", "LEI_5664": "1993-04-26", "LEI_5942": "1994-05-30", "LEI_6923": "1997-06-05", "LEI_7393": "1999-06-30",
+    "LC_013": "1991-10-25"}  # a epígrafe da LC 13 diz 12/01/1998; as leis que a citam, 25/10/1991
 # "PALÁCIO DO GOVÊRNO DO ESTADO DO MARANHÃO, EM SÃO LUÍS, 12 DE AGÔSTO DE 1964, 142º DA INDEPENDÊNCIA"
 FECHO = re.compile(r"(?:PLEN[ÁA]RIO|PAL[ÁA]CIO|AL[ÁA]CIO DO GOVERN)[^\n]{0,200}?\b(\d{1,2})[º°]?\s+DE\s+([A-ZÀ-Ý]{4,9})\s+DE\s+(\d{4})\b", re.I)
 rede = Rede(rps=2, headers={"User-Agent": "Mozilla/5.0 (compatible; coletor/1.0)"})
@@ -97,13 +98,20 @@ def titulo_do_ato(info, numero):
     return f"{info['tipo']} nº {numero}" + (f", de {data[8:10]}/{data[5:7]}/{data[:4]}" if data else "")
 
 
+def codigos(prefixo, maximo):
+    """Os números como o GED os escreve no nome do arquivo, do maior para o menor. As emendas e as leis complementares até a 99
+    têm três algarismos ("LC_014"), e o nome curto pode ser de outra lei: LC_1 é de 2003, e LC_001, de 1977."""
+    saida = [str(n) for n in range(maximo, 0, -1)]
+    return saida + [f"{n:03d}" for n in range(99, 0, -1)] if prefixo in ("EC", "LC") else saida
+
+
 def processar(item):
-    prefixo, numero = item
-    pasta = TIPOS[prefixo][0]
-    url = f"{B}/{prefixo}_{numero}"
-    cache = Path(RAIZ_ESTADUAIS) / UF / "_indice" / "ged" / f"{prefixo}_{numero}.pdf.gz"
+    prefixo, codigo = item
+    numero, pasta = int(codigo), TIPOS[prefixo][0]
+    url = f"{B}/{prefixo}_{codigo}"
+    cache = Path(RAIZ_ESTADUAIS) / UF / "_indice" / "ged" / f"{prefixo}_{codigo}.pdf.gz"
     cache.parent.mkdir(parents=True, exist_ok=True)
-    anteriores = list((Path(RAIZ_ESTADUAIS) / UF / "_fonte" / pasta).glob(f"*/{prefixo.lower()}-{numero}-*.html.gz"))
+    anteriores = list((Path(RAIZ_ESTADUAIS) / UF / "_fonte" / pasta).glob(f"*/{prefixo.lower()}-{codigo}-*.html.gz"))
     if cache.exists():
         doc, ctype, st = gzip.decompress(cache.read_bytes()), "application/pdf", 200
     elif anteriores:
@@ -117,14 +125,17 @@ def processar(item):
     if st == 404:
         return "inexistente", None
     if st != 200 or not doc:
-        return "sem_texto", {"norma": f"{prefixo}_{numero}", "http": st}
+        return "sem_texto", {"norma": f"{prefixo}_{codigo}", "http": st}
     cache.write_bytes(gzip.compress(doc))
     corpo, motivo = documento_para_md(doc, url, ctype)
     if corpo is None:
-        return "sem_texto", {"norma": f"{prefixo}_{numero}", "url": url, "motivo": motivo}
+        return "sem_texto", {"norma": f"{prefixo}_{codigo}", "url": url, "motivo": motivo}
     info = cabecalho_proprio(corpo, prefixo, numero)
     if info is None:
-        return "sem_texto", {"norma": f"{prefixo}_{numero}", "url": url, "motivo": "epígrafe própria não reconhecida"}
+        return "sem_texto", {"norma": f"{prefixo}_{codigo}", "url": url, "motivo": "epígrafe própria não reconhecida"}
+    if f"{prefixo}_{codigo}" in DATAS_CONFERIDAS:
+        info["data"] = DATAS_CONFERIDAS[f"{prefixo}_{codigo}"]
+        info["ano"] = info["data"][:4]
     data, ano, ementa = info["data"], info["ano"], info["ementa"]
     titulo = titulo_do_ato(info, numero)
     md, fonte = caminhos(UF, info["pasta"], ano, f"{info['sigla']}-{numero}-{ano}")
@@ -193,8 +204,7 @@ if __name__ == "__main__":
     if "--datas" in sys.argv:
         conferir_datas(aplicar="--aplica" in sys.argv)
         sys.exit()
-    itens = [(p, n) for p, (_, _, maximo) in TIPOS.items() for n in range(maximo, 0, -1)]
+    itens = [(p, n) for p, (_, _, maximo) in TIPOS.items() for n in codigos(p, maximo)]
     if len(sys.argv) > 1:
         itens = [tuple(x.split("_")) for x in sys.argv[1].split(",")]
-        itens = [(p, int(n)) for p, n in itens]
     executar(UF, itens, processar, workers=3)
