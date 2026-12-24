@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 681, de 11 de dezembro de 2018
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 RESOLUÇÃO LEGISLATIVA N. 681, DE 6 DE DEZEMBRO DE 2018.
 
 CONCEDE a Medalha Ruy Araújo ao Senhor RUBEM ALVES DA SILVA JÚNIOR, médico-cirurgião, professor universitário, responsável técnico pelo Serviço do Programa de Residência Médica no Hospital Universitário Getúlio Vargas (HUGV), no Estado do Amazonas.
@@ -28,5 +26,3 @@ RESOLUÇÃO LEGISLATIVA:
 **Art. 2.º** A referida Medalha será outorgada em Sessão Solene, realizada no Plenário Ruy Araújo, previamente convocada pela Presidência da Assembleia Legislativa do Estado do Amazonas.
 
 **Art. 3.º** Esta Resolução entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444, CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

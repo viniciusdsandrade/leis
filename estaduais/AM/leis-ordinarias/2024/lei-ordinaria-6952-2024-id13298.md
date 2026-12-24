@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.952, de 27 de junho de 2024
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.952, DE 27 DE JUNHO DE 2024.
 
 INSTITUI o mês Maio Laranja, dedicado ao enfrentamento à violência sexual contra crianças e adolescentes.
@@ -32,5 +30,3 @@ DECRETA:
 **Art. 4º** A referida data passará a integrar o Calendário Oficial do Amazonas.
 
 **Art. 5º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

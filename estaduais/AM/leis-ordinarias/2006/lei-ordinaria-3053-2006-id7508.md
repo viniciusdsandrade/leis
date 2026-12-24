@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.053, de 03 de maio de 2006
 
-PODER LEGISLATIVO
-
 LEI Nº 3053 de 03/05/2006
 
 CRIA a carreira de Analista de Planejamento e Gestão no Quadro de Pessoal da Secretaria de Estado de Planejamento e Desenvolvimento Econômico, e dá outras providências.

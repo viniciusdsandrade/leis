@@ -38,5 +38,3 @@ art. 2.º da referida Resolução.
 **Art. 5.º** Os limites determinados no art. 2.º, incisos IX e XII, § 2.º da Resolução Legislativa n. 460, de 21 de outubro de 2009, passam a ser de R$8.000,00 (oito mil reais).
 
 **Art. 6.º** Esta Resolução entra em vigor na data de sua publicação, com efeitos retroativos a contar de 1.º de fevereiro de 2013, revogadas as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

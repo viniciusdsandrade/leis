@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.817, de 17 de abril de 2019
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.817, DE 17 DE ABRIL DE 2019.
 
 ASSEGURA a Educação Física como componente curricular obrigatório em todas as etapas e modalidades da educação básica, em escolas públicas e particulares, no âmbito do Estado do Amazonas.
@@ -34,5 +32,3 @@ DECRETA:
 **Art. 3.º** As escolas estaduais, municipais e particulares deverão se adequar ao disposto nesta Lei no prazo de 02 (dois) anos, contados a partir da data de sua publicação.
 
 **Art. 4.º** Esta Lei entra em vigor a data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444 www.ale.am.gov.br

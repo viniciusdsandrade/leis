@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 1565 , DE 13 DE janeiro DE 2006. Declara de utilidade pública a Associação dos Moradores Rurais e Amigos do distrito de São Carlos.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:

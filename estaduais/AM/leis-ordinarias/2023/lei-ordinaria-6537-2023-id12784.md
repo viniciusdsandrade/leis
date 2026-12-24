@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.537, de 25 de outubro de 2023
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.537, DE 25 DE OUTUBRO DE 2023.
 
 REVOGA as Leis Promulgadas nos 149, de 21 de maio de 2013, e 371, de 5 de maio de 2017, e as Leis Ordinárias nos 4.915, de 12 de setembro de 2019, 5.099, de 14 de janeiro de 2020, 5.652, de 21 de outubro de 2021, e 6.021, de 3 de agosto de 2022.
@@ -38,5 +36,3 @@ V – Lei Ordinária nº 5.652, 21 de outubro de 2021, que “INSTITUI o Selo Am
 VI – Lei Ordinária nº 6.021, de 3 de agosto de 2022, que “DISPÕE sobre a afixação de cartaz informando sobre direitos e garantias dos usuários, bem como as diretrizes de segurança, trafegabilidade, proteção, legislação e informativos estaduais nas embarcações flutuantes não motorizadas comerciais e industriais no âmbito do Estado do Amazonas.”;
 
 **Art. 2º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

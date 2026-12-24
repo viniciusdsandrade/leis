@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 327, de 29 de junho de 2010
 
-ESTADO DE RONDONIA ASSEMBLÉIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 327, 29 DE JUNHO DE 2010.
 
 Concede a Medalha do Mérito Legislativo ao Senhor Tenente- Coronel PM, Mauro Palú.

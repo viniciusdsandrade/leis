@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 185 Disponibilização: 01/10/2024 Publicação: 01/10/2024
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.883, DE 1° DE OUTUBRO DE 2024. Dispõe sobre as sanções aplicáveis em virtude da responsabilidade por incêndios e queimadas e dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -62,7 +60,3 @@ III - perda da função pública, entendida em sentido amplo alcançando todas a
 Palácio do Governo do Estado de Rondônia, em 1° de outubro de 2024, 136° da República.
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governado Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 01/10/2024, às 15:11, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0053183224 e o código CRC D60E3CC0.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.004857/2024-34 SEI nº 0053183224

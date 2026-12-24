@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 314, de 30 de novembro de 2001
 
-PODER LEGISLATIVO
-
 RESOLUÇÃO LEGISLATIVA Nº 314/2001 de 30/11/2001
 
 Ementa: ALTERA o art. 7º, da Resolução Legislativa nº 156, de 23 de novembro de 1988, para acrescentar novas atribuições da Diretoria Geral da Assembléia Legislativa do Estado do Amazonas, e dá outras providencias.

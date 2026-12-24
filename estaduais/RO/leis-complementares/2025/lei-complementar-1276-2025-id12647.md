@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 81 Disponibilização: 30/04/2025 Publicação: 30/04/2025
 
-GOVERNADORIA - CASA CIVIL
-
 LEI COMPLEMENTAR N° 1.276, DE 30 DE ABRIL DE 2025. Acresce e revoga dispositivos da Lei Complementar n° 965, de 20 de dezembro de 2017.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei Complementar:
@@ -64,7 +62,3 @@ Assessor V 7 CDS-05 Assessor IV 5 CDS-04 TOTAL 40
 ...................................................................................................................................................................................................................................................... ”(NR)
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 30/04/2025, às 15:58, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0059747458 e o código CRC E24707AD.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0014.000508/2024-34 SEI nº 0059747458

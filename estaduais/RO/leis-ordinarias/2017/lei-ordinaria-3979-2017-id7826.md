@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N. 3.979 , DE 21DE FEVEREIRO DE 2017. Revoga a Lei n° 1.604, de 24 de abril de 2006, que "Institui feriado estadual, toda segunda-feira de carnaval, em homenagem ao Dia do Comerciário.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 252 Disponibilização: 27/12/2021 Publicação: 23/12/2021
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.230, DE 23 DE DEZEMBRO DE 2021.
 
 Institui o Adicional de Compensação Orgânica, para militares do Estado de Rondônia que desenvolvem atividades de Mergulho de Segurança Pública, acrescenta e revoga dispositivo da Lei n° 1.063, de 10 de abril de 2002.
@@ -45,12 +43,4 @@ Palácio do Governo do Estado de Rondônia, em 23 de dezembro de 2021, 134° da 
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25548291&in… 1/2
-
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 23/12/2021, às 16:32, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0023041518 e o código CRC A74258AE.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0004.034661/2018-36 SEI nº 0023041518
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25548291&in… 2/2

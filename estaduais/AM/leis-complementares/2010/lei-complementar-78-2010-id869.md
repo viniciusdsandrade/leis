@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 78, de 05 de agosto de 2010
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI COMPLEMENTAR Nº 78/2010 de 05/08/2010
 
 Ementa: ALTERA, na forma que especifica, o artigo 72 da Lei n.º 1.762, de 14 de novembro de 1986, que “DISPÕE sobre o Estatuto dos Funcionários Públicos Civis do Estado do Amazonas”.
@@ -36,5 +34,3 @@ Texto:
 Lei n.º 1.762, de 14 de novembro de l986, com texto consolidado em face das disposições desta Lei.
 
 **Art. 3.º** Esta Lei Complementar entrará em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

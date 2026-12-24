@@ -15,8 +15,6 @@ baixado_em: 2026-10-15
 
 ftl#Pf~ •...r.!~ D tiI.&t!q QC 1" 2 ..ktok $ J - ~. ----.. av .. ·.~J ..J?1 \_\_ .j 2 co1 ......-.. ...-
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 197, DE 07 DE ABRIL DE 2004.
 
 Concede o título honorífico de Honra ao Mérito ao Senhor Aldir Guimarães Passarinho, ex-Ministro do Supremo Tribunal Federal.

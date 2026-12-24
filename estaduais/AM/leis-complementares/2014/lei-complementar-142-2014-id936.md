@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 142, de 23 de junho de 2014
 
-PODER LEGISLATIVO
-
 LEI COMPLEMENTAR Nº 142/2014 de 23/06/2014
 
 Ementa: ALTERA, na forma que especifica, a remuneração dos Procuradores do Estado, e dá outras providências.

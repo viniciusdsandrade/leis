@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 296, de 08 de setembro de 1999
 
-PODER LEGISLATIVO
-
 RESOLUÇÃO LEGISLATIVA Nº 296/1999 de 08/09/1999
 
 Ementa: AUTORIZA a substituição, por troca, de aparelhos celulares entre a Assembléia Legislativa do Estado do Amazonas e a Amazônia Celular, e dá outras providências.

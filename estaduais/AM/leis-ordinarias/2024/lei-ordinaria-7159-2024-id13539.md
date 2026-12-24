@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.159, de 11 de novembro de 2024
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.159, DE 11 DE NOVEMBRO DE 2024.
 
 ALTERA a Lei nº 6.399, de 14 de setembro de 2023, na forma que especifica.
@@ -26,5 +24,3 @@ DECRETA:
 **Art. 1º** A Lei nº 6.399, de 14 de setembro de 2023, passa a vigorar acrescida do artigo 1º-A, com a seguinte redação: “Art. 1º-A. Fica instituído o Dia do Consumidor no Calendário de Eventos do Estado do Amazonas, a ser comemorado, anualmente, no dia 15 de março.” (NR).
 
 **Art. 2º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

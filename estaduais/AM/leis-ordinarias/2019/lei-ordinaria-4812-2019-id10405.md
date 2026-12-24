@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.812, de 17 de abril de 2019
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.812, DE 17 DE ABRIL DE 2019.
 
 DISPÕE sobre a Política Estadual de Formação e Qualificação Profissional de Mulheres, no âmbito do Estado do Amazonas.
@@ -48,5 +46,3 @@ II - temáticas sobre o empreendedorismo, direitos humanos e trabalhistas, gest�
 **Art. 6.º** O Poder Executivo regulamentará esta Lei para sua fiel execução.
 
 **Art. 7.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444 www.ale.am.gov.br

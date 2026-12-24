@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.603, de 09 de maio de 2011
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3603 de 09/05/2011
 
 OBRIGA que todos os hospitais e maternidades estaduais e particulares do Amazonas exijam a apresentação da certidão de nascimento dos recém-nascidos quando da alta das mães.
@@ -32,5 +30,3 @@ OBRIGA que todos os hospitais e maternidades estaduais e particulares do Amazona
 **Art. 3º.** Esta lei deverá ter ampla divulgação por meio da Secretaria de Estado de Saúde.
 
 **Art. 4º** - Esta lei entrará em vigor 90 (noventa) dias a partir da data de sua publicação, revogadas as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

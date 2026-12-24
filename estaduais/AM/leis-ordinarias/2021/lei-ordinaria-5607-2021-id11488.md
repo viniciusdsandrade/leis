@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.607, de 16 de setembro de 2021
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.607, DE 16 DE SETEMBRO DE 2021.
 
 CRIA o Selo Produto Amazonense, destinado a atestar a origem e a incentivar o consumo de produtos hortifrutigranjeiros produzidos no Estado do Amazonas.
@@ -44,5 +42,3 @@ DECRETA:
 **Art. 8.º** As despesas decorrentes da execução desta Lei correrão por conta das dotações orçamentárias próprias, suplementadas se necessário.
 
 **Art. 9.º** Esta Lei entra em vigor após decorridos 60 (sessenta) dias da data de sua publicação oficial.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

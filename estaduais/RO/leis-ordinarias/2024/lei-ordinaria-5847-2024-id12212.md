@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 163 Disponibilização: 30/08/2024 Publicação: 30/08/2024
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.847, DE 30 DE AGOSTO DE 2024. Autoriza o Poder Executivo a abrir crédito adicional suplementar por superávit financeiro, em favor da unidade orçamentária Secretaria de Estado de Finanças - Sefin, e crédito adicional suplementar por anulação, em favor da unidade Corpo de Bombeiros Militar - CBM, ambos até o valor de R$ 5.103.415,75.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -56,7 +54,3 @@ CORPO DE BOMBEIRO
 MILITAR - CBM ASSEGURAR A MANUTENÇÃO 15.004.06.122.1015.2087 339015 2.500.0 2.000.000,00 ADMINISTRATIVA DA UNIDADE 339030 2.500.0 3.103.415,75 TOTAL R$ 5.103.415,75
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 30/08/2024, às 14:36, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0052352827 e o código CRC 2CA73372.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.001569/2024-71 SEI nº 0052352827

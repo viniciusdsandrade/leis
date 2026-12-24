@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.880, de 16 de julho de 2019
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 4.880, DE 16 DE JULHO DE 2019.
 
 DISPÕE sobre a perda ou extravio do cartão ou tíquete de estacionamentos comerciais do Estado do Amazonas, e dá outras providências.
@@ -48,5 +46,3 @@ II – multa no valor de R$1.000,00 (mil reais) a R$10.000,00 (dez mil reais), c
 **§ 2.º** O valor da multa constante deste artigo será corrigido, anualmente, pelo Índice de Preços ao Consumidor Amplo-Especial (IPCA-e) ou por outro índice que o substitua.
 
 **Art. 4.º** Esta Lei entra em vigor na data da sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

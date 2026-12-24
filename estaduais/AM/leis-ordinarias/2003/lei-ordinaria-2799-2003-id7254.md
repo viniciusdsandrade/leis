@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.799, de 04 de junho de 2003
 
-PODER LEGISLATIVO
-
 LEI Nº 2799 de 04/06/2003
 
 DISPÕE sobre a instituição da EMPRESA DE HABITAÇÃO DO AMAZONAS - HABITAR, e dá outras providências.

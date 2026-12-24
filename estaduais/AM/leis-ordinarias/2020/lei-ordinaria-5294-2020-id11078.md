@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.294, de 29 de outubro de 2020
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.294, DE 29 DE OUTUBRO DE 2020.
 
 ALTERA o inciso XI do art. 8.º da
@@ -30,5 +28,3 @@ DECRETA:
 XI – extração e beneficiamento de petróleo bruto e produção de combustíveis líquidos e gasosos, exceto biocombustível; ” (NR)
 
 **Art. 2.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.732, de 21 de dezembro de 2021
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.732, DE 21 DE DEZEMBRO DE 2021.
 
 ALTERA, na forma que especifica, a
@@ -32,5 +30,3 @@ II – os procedimentos exigidos para a inscrição e realização do concurso s
 **Art. 2º** O Poder Executivo promoverá, por intermédio da Casa Civil, no prazo de 30 (trinta) dias, a republicação da Lei n. 2.750, de 23 de setembro de 2002, com texto consolidado em face das disposições desta Lei.
 
 **Art. 3º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

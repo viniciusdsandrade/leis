@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 749, de 08 de agosto de 2023
 
-PROPOSIÇÃO 2023/SEGOV-PI/SGI/PROTO-ALEPI-SEGOV Teresina/PI, 10 de
-
 DECRETO LEGISLATIVO Nº 749 DE 08 DE AGOSTO DE 2023 Dispõe sobre a concessão do Título de Cidadania Piauiense a Sra. Maria Francisca Sousa de Aguiar.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ, Faço saber que o Poder Legislativo, nos termos dos artigos 27, V “g” do Regimento Interno, aprovou e eu, em obediência ao disposto no art. 19, VI, “j” do mesmo Regimento, promulgo o seguinte:
@@ -26,14 +24,6 @@ DECRETO LEGISLATIVO
 **Art. 2º** A entrega da honraria será realizada em Sessão Solene no Plenário da Assembleia Legislativa do estado do Piauí.
 
 **Art. 3º** Este Decreto Legislativo entra em vigor na data de sua publicação. PALÁCIO PETRÔNIO PORTELLA, em Teresina (PI), 08 de agosto de 2023.
-
-código verificador 8743493 e o código CRC 476C141D.
-
-SEI nº 8743493
-
-SEGOV\_Proposição SEGOV-PI/SGI/PROTO-ALEPI-SEGOV 8743493 SEI 00010.007716/2023-13 / pg. 1
-
-EXPEDIENTE 2023/SEGOV-PI/SGI/PROTO-ALEPI-SEGOV Teresina/PI, 10 de
 
 OFÍCIO PRES. SGM Nº 176/2023
 
@@ -50,11 +40,3 @@ Assim, a fim de que possa o Cerimonial desta Casa Legislativa agendar a solenida
 Atenciosamente
 
 (Documento assinado eletronicamente)
-
-código verificador 8748399 e o código CRC EFB28159.
-
-SEGOV\_Expediente SEGOV-PI/SGI/PROTO-ALEPI-SEGOV 8748399 SEI 00010.007716/2023-13 / pg. 2
-
-SEI nº 8748399
-
-SEGOV\_Expediente SEGOV-PI/SGI/PROTO-ALEPI-SEGOV 8748399 SEI 00010.007716/2023-13 / pg. 3

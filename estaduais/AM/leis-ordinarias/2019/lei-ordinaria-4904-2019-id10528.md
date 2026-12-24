@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.904, de 02 de agosto de 2019
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 4.904, DE 2 DE AGOSTO DE 2019.
 
 ALTERA, na forma que especifica, a
@@ -32,5 +30,3 @@ DECRETA:
 **Art. 2.º** As vantagens atualizadas até a data desta Lei serão revistas e o valor excessivo será segregado em rubrica específica e mantido inalterado.
 
 **Art. 3.º** Revogadas as disposições em contrário, esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

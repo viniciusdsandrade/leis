@@ -13,11 +13,7 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 5.109, de 21 de setembro de 2021
 
-23/09/2021 11:15 SEI/ABC - 0020534407 - Lei
-
 Diário Oficial do Estado de Rondônia nº 190 Disponibilização: 22/09/2021 Publicação: 22/09/2021
-
-GOVERNADORIA - CASA CIVIL
 
 LEI N° 5.109, DE 21 DE SETEMBRO DE 2021. Institui no Estado de Rondônia o Dia do Imigrante Pomerano.
 
@@ -34,9 +30,3 @@ Palácio do Governo do Estado de Rondônia, em 21 de setembro de 2021, 133° da 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 21/09/2021, às 17:25, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0020534407 e o código CRC 43047AAE.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.404320/2021-28 SEI nº 0020534407
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=22818775&in… 1/1

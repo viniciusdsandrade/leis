@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.388, de 09 de novembro de 2016
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.388, DE 28/11/2016
 
 DECLARA de utilidade pública a FEDERAÇÃO AMAZONENSE DE BANDAS E FANFARRAS (FAMBAF), e dá outras providências.
@@ -28,5 +26,3 @@ DECRETA:
 **Parágrafo único.** Incumbe à Secretaria de Estado de Justiça, Direitos Humanos e Cidadania o exame da regularidade da documentação a que se refere a Lei n. 86, de 4 de dezembro de 1963, alterada pela Lei Promulgada n. 15, de 1.º de agosto de 1966, por ocasião do respectivo registro.
 
 **Art. 2.º** Esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444, CNPJ: 04.530.820/0001-46 www.aleam.gov.br

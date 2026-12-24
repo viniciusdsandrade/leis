@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.481, de 30 de dezembro de 1997
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2481 de 30/12/1997
 
 ACRESCENTA parágrafo ao artigo 14 da Lei nº 1.939, de 27 de dezembro de 1989, e dá outras providências.
@@ -44,5 +42,3 @@ VI - investimentos em projetos sociais ou que visem a promoção do Estado do Am
 **Art. 3º** - Fica o Poder Executivo autorizado a expedir normas regulamentares necessárias à aplicação desta Lei.
 
 **Art. 4º** - Revogadas as disposições em contrário, esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

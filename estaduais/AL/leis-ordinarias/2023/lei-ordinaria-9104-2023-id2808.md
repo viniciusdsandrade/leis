@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # LEI ORDINARIA nº 9.104, de 15 de dezembro de 2023
 
-ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
-
 LEI Nº 9.104, DE 15 DE DEZEMBRO DE 2023. CONSIDERA DE UTILIDADE PÚBLICA O INSTITUTO PROFISSIONALIZANTE E DE ASSISTÊNCIA SOCIAL DE ATALAIA – IPAS.
 
 O GOVERNADOR DO ESTADO DE ALAGOAS Faço saber que o Poder Legislativo Estadual decreta e eu sanciono a seguinte Lei: Art. 1º Fica considerado de Utilidade Pública o INSTITUTO PROFISSIONALIZANTE E DE ASSISTÊNCIA SOCIAL DE ATALAIA – IPAS, com atuação nas áreas de educação básica e técnica, assistencialismo, esporte, cultura e de apoio ao emprego e renda do município e do estado, inscrito no Cadastro Nacional da Pessoa Jurídica – CNPJ sob o nº 12.697.120/0001-79, com sede na Rua Pedro Lins Raposo, sem número, CEP 57.690-000, bairro José Paulino, fundada em 8 de outubro de 2010, localizada no município de Atalaia, Alagoas.

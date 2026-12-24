@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.444, de 08 de julho de 1997
 
-PODER LEGISLATIVO
-
 LEI Nº 2444 de 08/07/1997
 
 FIXA valor para efeito de cálculo das Retribuições de Produtividade criadas pela Lei nº 2.343, de 19 de julho de 1995 e dá outras providências.

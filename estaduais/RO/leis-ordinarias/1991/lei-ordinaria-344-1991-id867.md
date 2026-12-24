@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 344, de 11 de dezembro de 1991
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI NQ 344 DE 11 DE DEZEMBRO DE 1991.
 
 Dispõe sobre a abertura de Cré dito Suplementar.

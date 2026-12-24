@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.910, de 05 de julho de 1989
 
-PODER LEGISLATIVO
-
 LEI Nº 1910 de 05/07/1989
 
 EXTINGUE a Secretaria de Estado da Segurança Pública, institui a Superintendência Geral de Polícia Judiciária do Estado do Amazonas.

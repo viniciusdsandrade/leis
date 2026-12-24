@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 65, de 09 de julho de 2009
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI PROMULGADA Nº 65 de 09/07/2009
 
 TORNA obrigatório o uso do equipamento de sinalização de naufrágio em todas as embarcações de transporte de passageiros, cargas e de passeio no Estado do Amazonas.
@@ -36,5 +34,3 @@ c) carretel de aço com 0,50m de largura e 0,20m de altura, com 150m de cabo de 
 **Art. 3º** - O não cumprimento desta lei implicará em multa diária no valor de R$ 2.000,00 (dois mil reais), a serem recolhidos ao erário público estadual, conforme normas a serem estabelecidas pelo executivo;
 
 **Art. 4º** - Esta lei entra em vigor na data de sua publicação, tendo os proprietários e instituições o prazo de 06 (seis) meses para se adequarem ao que se refere esta norma, revogadas as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

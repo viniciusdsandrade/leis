@@ -26,5 +26,3 @@ RESOLUÇÃO LEGISLATIVA:
 **Art. 1º** - Fica alterado o artigo 1º da Resolução Legislativa n. 396, de 29 de junho de 2006, sendo acrescido no quantitativo das dependências e instalações do prédio da Assembleia Legislativa do Estado do Amazonas, o MINI-PLENÁRIO CÓNEGO JOAQUIM GONÇALVES DE AZEVEDO, conforme abaixo disposto: MINI-PLENÁRIO 1 DEPUTADA ELIZABETH AZIZE MINI-PLENÁRIO 2 DEPUTADO NATANAEL BENTO RODRIGUES MINI-PLENÁRIO 3 CÓNEGO JOAQUIM GONÇALVES DE AZEVEDO
 
 **Art. 2º** - Revogadas as disposição em contrário, esta Resolução entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

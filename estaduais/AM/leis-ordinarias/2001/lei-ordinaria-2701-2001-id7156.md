@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.701, de 19 de dezembro de 2001
 
-PODER LEGISLATIVO
-
 LEI Nº 2701 de 19/12/2001
 
 REESTRUTURA a Sociedade de Navegação, Portos e Hidrovias do Estado do Amazonas – SNPH e dá outras providências. (Lei nº 3127, D.Of. nº 31.098 de 10.05.07 - Revoga esta Lei).

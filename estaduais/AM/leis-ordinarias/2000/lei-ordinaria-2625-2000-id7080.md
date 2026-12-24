@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.625, de 26 de dezembro de 2000
 
-PODER LEGISLATIVO
-
 LEI Nº 2625 de 26/12/2000
 
 Estima a Receita e Fixa a Despesa do Estado para o exercício financeiro de 2001.

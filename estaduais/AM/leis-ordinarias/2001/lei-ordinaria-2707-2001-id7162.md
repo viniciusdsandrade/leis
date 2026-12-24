@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.707, de 26 de dezembro de 2001
 
-PODER LEGISLATIVO
-
 LEI Nº 2707 de 26/12/2001
 
 CONSIDERA de Utilidade Pública a entidade “CASA DE SAÚDE SÃO PAULO”.

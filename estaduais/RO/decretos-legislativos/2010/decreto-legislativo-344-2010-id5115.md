@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 344, de 23 de novembro de 2010
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 344, DE 23 DE NOVEMBRO DE 2010.
 
 Concede a Medalha do Mérito Legislativo ao Senhor Subtenente PM José Francisco Teixeira da Silva.

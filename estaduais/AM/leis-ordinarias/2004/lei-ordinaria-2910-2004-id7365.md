@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.910, de 02 de agosto de 2004
 
-PODER LEGISLATIVO
-
 LEI Nº 2910 de 02/08/2004
 
 DISPÕE sobre as diretrizes para a elaboração da Lei Orçamentária de 2.005 e dá outras providências. (LDO) Reproduzida – D.Of. nº 30.448 de 24.08.04

@@ -15,8 +15,6 @@ baixado_em: 2026-10-15
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DO PIAUÍ ASSEMBLEIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 494 DE 28 DE FEVEREIRO DE 2018 Dispõe sobre a aprovação do nome de JOSÉ WILLIAN TRINDADE CARVALHO, para ocupar o cargo de Diretor do Conselho Deliberativo da Agência de Regulação dos Serviços Públicos Delegados do Estado do Piauí - AGRESPI.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ Faço saber que o Poder Legislativo, na conformidade do disposto no art. 7°, da

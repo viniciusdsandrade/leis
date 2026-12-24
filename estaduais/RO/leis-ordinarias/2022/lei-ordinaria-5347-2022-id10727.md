@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 93 Disponibilização: 20/05/2022 Publicação: 19/05/2022
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.347, DE 19 DE MAIO DE 2022.
 
 Autoriza o Poder Executivo a abrir crédito adicional suplementar por superavit financeiro e crédito adicional especial por anulação, até o valor de R$ 22.861.106,37, e cria Ação.
@@ -39,7 +37,7 @@ Palácio do Governo do Estado de Rondônia, em 19 de maio de 2022, 134° da Rep�
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
-ANEXO I https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=29080249&in… 1/3
+ANEXO I
 
 CRÉDITO ADICIONAL SUPLEMENTAR POR SUPERAVIT FINANCEIRO SUPLEMENTA Fonte Código Especificação Despesa de Valor Recurso SECRETARIA DE ESTADO DE 22.861.106,37 FINANÇAS - SEFIN ASSEGURAR A MANUTENÇÃO 14.001.04.122.1015.2087 339039 0300 22.861.106,37 ADMINISTRATIVA DA UNIDADE TOTAL R$ 22.861.106,37
 
@@ -54,8 +52,6 @@ CRÉDITO ADICIONAL ESPECIAL POR ANULAÇÃO SUPLEMENTA Fonte Código Especificaç
 ## ANEXO IV
 
 Cria Ação na Lei n° 5.246, de 10 de janeiro de 2022, bem como Plano Plurianual do Estado de Rondônia, para o período de 2020-2023, Lei n° 4.647, de 18 de novembro de 2019.
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=29080249&in… 2/3
 
 Unidade Orçamentária: 27001 - Secretaria de Estado de Obras e Serviços Públicos - SEOSP.
 
@@ -82,9 +78,3 @@ Unidade de Medida: Porcentagem.
 Meta Física: Não acumulativo.
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 19/05/2022, às 17:34, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0028959716 e o código CRC 342C7265.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.068148/2022-68 SEI nº 0028959716
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=29080249&in… 3/3

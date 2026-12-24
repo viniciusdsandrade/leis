@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 210 Disponibilização: 07/11/2024 Publicação: 07/11/2024
 
-GOVERNADORIA - CASA CIVIL
-
 LEI COMPLEMENTAR N° 1.253, DE 7 DE NOVEMBRO DE 2024. Acresce dispositivos à Lei Complementar n° 168, de 27 de dezembro de 1996.
 
 O VICE-GOVERNADOR, no exercício do cargo de GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei Complementar:
@@ -40,7 +38,3 @@ Palácio do Governo do Estado de Rondônia, em 7 de novembro de 2024, 136° da R
 SÉRGIO GONÇALVES DA SILVA Governador em exercício
 
 Documento assinado eletronicamente por Sérgio Gonçalves da Silva, Vice Governador, em 07/11/2024, às 15:46, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0054520606 e o código CRC B09529C0.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0019.023967/2023-65 SEI nº 0054520606

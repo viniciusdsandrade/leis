@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.583, de 29 de dezembro de 2010
 
-PODER LEGISLATIVO
-
 LEI Nº 3583 de 29/12/2010
 
 AUTORIZA o Poder Executivo a instituir Serviço Social Autônomo denominado Agência Amazonense de Desenvolvimento Econômico e Social - AADES, e dá outras providências.

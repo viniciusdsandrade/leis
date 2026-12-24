@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.301, de 09 de dezembro de 1994
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2301 de 09/12/1994
 
 AUTORIZA o Poder Executivo a abrir crédito especial de 1.000.000,00 (Hum milhão de reais) e dá outras providências
@@ -28,5 +26,3 @@ AUTORIZA o Poder Executivo a abrir crédito especial de 1.000.000,00 (Hum milhã
 **Art. 2°** - O crédito de que trata o artigo anterior fica automaticamente registrado no Tribunal de Contas do Estado será compensado com importância de igual valor à conta da Fonte 21 - Cota Parte do Fundo de participação dos Estados, mediante anulação da dotação abaixo discriminada: 22100 - Secretaria de Estado do Planejamento e Articulação com os Municípios 22101 - Gabinete do Secretário 0740183.3006 - Implementação do Programa de Interiorização e Desenvolvimento - PID 4323 – Transferências a Municípios - 21 - R$ 1.000.000,00
 
 **Art.3°** - Revogadas as disposições em contrário, esta Lei entrará em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

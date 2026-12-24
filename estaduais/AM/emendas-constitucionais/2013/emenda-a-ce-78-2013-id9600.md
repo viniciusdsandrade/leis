@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Emenda a CE nº 78, de 12 de julho de 2013
 
-PODER LEGISLATIVO
-
 EMENDA A CE Nº 78 de 12/07/2013
 
 ALTERA a Constituição do Estado do Amazonas e dá outras providências. Reproduzida no e-DOALEAM, Edição n. 369 de 03.12.2013.

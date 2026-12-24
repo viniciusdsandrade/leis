@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.330, de 05 de maio de 2016
 
-PODER LEGISLATIVO
-
 LEI Nº 4330 de 30/05/2016
 
 DISCIPLINA a atividade de aquicultura no Estado do Amazonas e dá outras providências.

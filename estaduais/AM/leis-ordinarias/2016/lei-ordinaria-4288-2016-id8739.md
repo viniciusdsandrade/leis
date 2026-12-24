@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.288, de 18 de janeiro de 2016
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 4288 de 18/01/2016
 
 DISPÕE sobre a obrigatoriedade dos meios de hospedagem de informar as autoridades competentes à presença de crianças e adolescentes, sem o devido acompanhamento dos pais ou responsáveis a qualquer hora do dia ou da noite, no âmbito do Estado do Amazonas.
@@ -31,5 +29,3 @@ DISPÕE sobre a obrigatoriedade dos meios de hospedagem de informar as autoridad
 **Art. 4.º** O descumprimento da presente Lei acarretará aos seus infratores a aplicação de multa pecuniária, a ser recolhida pelo Estado do Amazonas, através do seu órgão competente, no valor mínimo de R$500,00 (quinhentos reais), e máximo de R$10.000,00 (dez mil reais), independente das demais sanções previstas em lei, devendo estes valores serem corrigidos anualmente, de acordo com o Índice Geral de Preços do Mercado (IGP-M).
 
 **Art. 5.º** Esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

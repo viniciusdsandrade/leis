@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 181 Disponibilização: 25/09/2023 Publicação: 22/09/2023
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.623, DE 22 DE SETEMBRO DE 2023.
 
 Dispõe sobre a proibição do uso de fogos de artifício e artefatos pirotécnicos com estampido, no âmbito do estado de Rondônia, e dá outras providências.
@@ -40,11 +38,3 @@ Palácio do Governo do Estado de Rondônia, em 22 de setembro de 2023, 135° da 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 22/09/2023, às 14:35, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-Lei N° 5.623, DE 22 DE SETEMBRO DE 2023. (0041699475) SEI 0005.004295/2023-48 / pg. 1
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0041699475 e o código CRC D34924F7.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.004295/2023-48 SEI nº 0041699475
-
-Lei N° 5.623, DE 22 DE SETEMBRO DE 2023. (0041699475) SEI 0005.004295/2023-48 / pg. 2

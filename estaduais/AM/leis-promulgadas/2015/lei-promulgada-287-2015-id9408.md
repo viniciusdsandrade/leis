@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 287, de 03 de dezembro de 2015
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI PROMULGADA Nº 287 de 03/12/2015
 
 DISPÕE sobre a obrigatoriedade da disponibilização de cadeira de rodas nas repartições públicas estaduais no âmbito do Estado do Amazonas.
@@ -32,5 +30,3 @@ LEI PROMULGADA:
 **Art. 3.º** As despesas com a execução desta Lei correrão por conta de dotações orçamentárias próprias, suplementadas se necessário.
 
 **Art. 4.º** Esta Lei entra em vigor 180 (cento e oitenta) dias, a contar da data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

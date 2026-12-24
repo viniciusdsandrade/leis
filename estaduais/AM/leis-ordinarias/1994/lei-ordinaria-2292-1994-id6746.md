@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.292, de 22 de julho de 1994
 
-PODER LEGISLATIVO
-
 LEI Nº 2292 de 22/07/1994
 
 DISPÕE sobre as Diretrizes Orçamentárias para o exercício de 1995, e dá outras providências. (VETO PARCIAL nº 02 D.Of. nº 27.996 de 22.07.94 – Vetado § 1º do art. 36).

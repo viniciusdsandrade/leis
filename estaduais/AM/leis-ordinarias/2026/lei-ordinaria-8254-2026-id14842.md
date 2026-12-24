@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.254, de 07 de maio de 2026
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 8.254, DE 7 DE MAIO DE 2026.
 
 ALTERA a Lei nº 6.531, de 20 de outubro de 2023, que: “DISPÕE sobre a permanência do profissional Fisioterapeuta nas maternidades públicas e privadas”.
@@ -32,5 +30,3 @@ Lei Federal nº 938, de 13 de outubro de 1969, no Decreto Federal nº 90.640, de
 **§ 2º** A presença do fisioterapeuta não se confunde com a presença do acompanhante, instituída pela Lei Federal nº 11.108, de 7 de abril de 2005. § 3º A gestante que desejar que sua fisioterapeuta acompanhe o parto deverá comunicar previamente o hospital.” (NR)
 
 **Art. 5º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

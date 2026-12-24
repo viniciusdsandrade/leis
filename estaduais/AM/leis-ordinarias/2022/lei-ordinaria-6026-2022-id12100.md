@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.026, de 03 de agosto de 2022
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 6026, DE 3 DE AGOSTO DE 2022.
 
 DECLARA o Festejo em Honra a Nossa Senhora das Dores Padroeira do Município de Manicoré como Patrimônio Cultural de Natureza Imaterial.
@@ -28,5 +26,3 @@ DECRETA:
 **Art. 2º** Cabe ao Poder Executivo a adoção das medidas cabíveis para o registro do bem material e imaterial, nos termos da legislação pertinente.
 
 **Art. 3º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.844, de 21 de dezembro de 2012
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3844 de 21/12/2012
 
 ALTERA o Plano Plurianual do Estado do Amazonas para o período 2012-2015.
@@ -24,5 +22,3 @@ ALTERA o Plano Plurianual do Estado do Amazonas para o período 2012-2015.
 **Art. 2.º** A inclusão, exclusão e alteração de programas e ações, bem como de seus respectivos atributos, tem como finalidade ajustá-lo às circunstâncias e à reavaliação da realidade social, econômica e financeira do Estado e, também, ao processo gradual de reestruturação do gasto público, em cumprimento à Lei Complementar n. 101, de 4 de maio de 2000 (Lei de Responsabilidade Fiscal).
 
 **Art. 3.º** Esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

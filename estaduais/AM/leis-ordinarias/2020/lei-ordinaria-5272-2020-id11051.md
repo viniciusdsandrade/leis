@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.272, de 14 de outubro de 2020
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.272, DE 14 DE OUTUBRO DE 2020.
 
 INSTITUI a Semana de Prevenção do Diabetes Mellitus em cães e gatos.
@@ -40,5 +38,3 @@ IV – realizar o devido encaminhamento dos casos detectados para acompanhamento
 **Art. 4.º** As instituições privadas de Medicina Veterinária poderão efetuar parcerias com organizações não governamentais, associações profissionais, órgãos públicos estaduais e outras entidades afins para implementar os objetivos pretendidos pela Semana de Prevenção do Diabetes em cães e gatos.
 
 **Art. 5.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

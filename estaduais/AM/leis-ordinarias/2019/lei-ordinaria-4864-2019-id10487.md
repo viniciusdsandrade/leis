@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.864, de 15 de julho de 2019
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 4.864, DE 15 DE JULHO DE 2019.
 
 ALTERA, na forma que especifica, os artigos 34-A e 43-A, da Lei n. 2.826, de 29 de setembro de 2003, que regulamenta a Política Estadual de Incentivos Fiscais e Extrafiscais.
@@ -39,4 +37,4 @@ IX – saúde, sendo obrigatoriamente 10% da dotação inicial dos recursos do F
 
 **Art. 4.º** Fica o Poder Executivo autorizado a expedir normas regulamentares para a execução desta Lei.
 
-**Art. 5.º** Esta Lei entra em vigor na data de sua publicação, retroagindo seus efeitos a 1.º de janeiro de 2019, e revogando-se em 31 de dezembro de 2020 o inciso II, do § 2.º do art. 34-A e inciso IX do § 2.º do art. 43-A da Lei n. 2.826, de 29 de setembro de 2003. Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br
+**Art. 5.º** Esta Lei entra em vigor na data de sua publicação, retroagindo seus efeitos a 1.º de janeiro de 2019, e revogando-se em 31 de dezembro de 2020 o inciso II, do § 2.º do art. 34-A e inciso IX do § 2.º do art. 43-A da Lei n. 2.826, de 29 de setembro de 2003.

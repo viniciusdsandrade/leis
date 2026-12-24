@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 2386., DE 28 DE DEZEMBRO DE 2010. Concede redução de base de cálculo do ICMS incidente nas operações internas com querosene de aviação (QAV) destinado a empresa de serviço de transporte aéreo de passageiros que especifica.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:

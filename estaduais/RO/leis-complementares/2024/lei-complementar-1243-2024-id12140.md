@@ -16,8 +16,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 115 Disponibilização: 25/06/2024 Publicação: 25/06/2024
 
-GOVERNADORIA - CASA CIVIL
-
 LEI COMPLEMENTAR N° 1.243, DE 24 DE JUNHO DE 2024.
 
 Altera e acrescenta dispositivos à Lei Complementar n° 1.056, de 26 de fevereiro de 2020, que “Estabelece a Estrutura Organizacional Político-Administrativa da Assembleia Legislativa do Estado de Rondônia”, e altera e acrescenta dispositivos à
@@ -50,8 +48,6 @@ V - executar outras atividades correlatas, a critério do Departamento de Cerimo
 
 **Art. 2°** Fica alterada a Tabela 19 - Departamento de Cerimonial do Anexo II-A Órgãos de
 
-Lei Complementar N° 1.243, DE 24 DE JUNHO DE 2024. (0049945423) SEI 0005.003278/2024-74 / pg. 1
-
 Natureza Administrativa da Lei Complementar n° 1.056, de 2020, que passa a vigorar da seguinte forma:
 
 “ANEXO II-A
@@ -80,14 +76,6 @@ VI - Auxílio Cultural.
 
 Palácio do Governo do Estado de Rondônia, em 24 de junho de 2024, 136° da República.
 
-Lei Complementar N° 1.243, DE 24 DE JUNHO DE 2024. (0049945423) SEI 0005.003278/2024-74 / pg. 2
-
 SÉRGIO GONÇALVES DA SILVA Governador em exercício
 
 Documento assinado eletronicamente por Sérgio Gonçalves da Silva, Vice Governador, em 24/06/2024, às 17:32, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0049945423 e o código CRC 94DDFD15.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0005.003278/2024-74 SEI nº 0049945423
-
-Lei Complementar N° 1.243, DE 24 DE JUNHO DE 2024. (0049945423) SEI 0005.003278/2024-74 / pg. 3

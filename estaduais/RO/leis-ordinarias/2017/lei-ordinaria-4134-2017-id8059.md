@@ -16,8 +16,6 @@ baixado_em: 2026-10-13
 
 Autor'..L· )kf2..;.p$~~~~1,?( D. O. n°.1l!:-de~~~)~/.L
 
-Assembleia Legislativa do Estado de Rondônia
-
 LEI N° 4.134, DE 18 DE SETEMBRO DE 2017.
 
 Dispõe sobre a divulgação da campanha "Coração Azul contra o Tráfico de Pessoas" no Estado.

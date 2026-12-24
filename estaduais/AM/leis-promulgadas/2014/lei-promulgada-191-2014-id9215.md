@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 191, de 27 de março de 2014
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI PROMULGADA Nº 191 de 27/03/2014
 
 REAJUSTA o vencimento dos servidores efetivos, ativos e aposentados da Assembleia Legislativa do Estado do Amazonas.
@@ -28,5 +26,3 @@ LEI PROMULGADA:
 **Art. 2.º** As despesas decorrentes desta Lei correrão à conta do orçamento do Legislativo Estadual.
 
 **Art. 3.º** Revogadas as disposições em contrário, esta Lei entra em vigor na data de sua publicação, retroagindo seus efeitos a partir de 1.º de março de 2014.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

@@ -16,8 +16,6 @@ baixado_em: 2026-10-15
 
 AutOr.~1'f1d:...E../E..J~~--1 'o. O. nO jg). dff!1/JiJ- i-
 
-Assembleia Legislativa do Estado de Rondônia
-
 DECRETO LEGISLATIVO N° 764, DE 8 DE NOVEMBRO DE 2017.
 
 Concede a Medalha do Mérito Legislativo ao Dr. Edson Jorge Badra.

@@ -17,8 +17,6 @@ tf
 
 •"fes\*\*^"-
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 1521, DE 31 DE AGOSTO DE 2005.
 
 Dispõe sobre autorização ao Poder Judiciário para alienação de bens.

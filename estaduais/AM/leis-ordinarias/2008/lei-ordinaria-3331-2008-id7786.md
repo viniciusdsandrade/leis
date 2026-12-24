@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.331, de 23 de dezembro de 2008
 
-PODER LEGISLATIVO
-
 LEI Nº 3331 de 23/12/2008
 
 DISPÕE sobre o Sistema Estadual de Defesa Civil - SIEDEC, e estabelece outras providências.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 659, de 10 de abril de 2018
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 \*RESOLUÇÃO LEGISLATIVA N. 659, DE 4 DE ABRIL DE 2018.
 
 CONCEDE a Medalha Ruy Araújo ao Desembargador YEDO SIMÕES DE OLIVEIRA.
@@ -30,5 +28,3 @@ RESOLUÇÃO LEGISLATIVA:
 **Art. 3.º** Esta Resolução entra em vigor na data da sua publicação.
 
 \* Republicada por haver sido publicada com incorreções no e-DOALEAM, Edição n. 1.097 de 4.4.2018.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444, CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

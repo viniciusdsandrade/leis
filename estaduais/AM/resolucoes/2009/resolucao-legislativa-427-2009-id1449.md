@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 427, de 02 de abril de 2009
 
-PODER LEGISLATIVO
-
 RESOLUÇÃO LEGISLATIVA Nº 427/2009 de 02/04/2009
 
 Ementa: AUTORIZA a Assembléia Legislativa do Estado do Amazonas a instituir a Fundação Rádio e Televisão Deputado Homero de Miranda Leão, vinculada à Assembléia Legislativa do Estado do Amazonas e dá outras providências.

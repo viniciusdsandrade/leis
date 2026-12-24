@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.478, de 23 de dezembro de 1997
 
-PODER LEGISLATIVO
-
 LEI Nº 2478 de 23/12/1997
 
 ESTIMA a Receita e FIXA a Despesa do Estado para o exercício financeiro de 1998.

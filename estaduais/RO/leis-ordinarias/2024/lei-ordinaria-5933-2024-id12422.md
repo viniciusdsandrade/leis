@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 237 Disponibilização: 17/12/2024 Publicação: 17/12/2024
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.933, DE 17 DE DEZEMBRO DE 2024. Autoriza o Poder Executivo a abrir crédito adicional suplementar por excesso de arrecadação, até o valor de R$ 618.391,63, em favor da unidade orçamentária Tribunal de Contas do Estado - TCE.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -48,7 +46,3 @@ Código Especificação Tipo de Valor
 CESSÃO DO DIREITO DE OPERACIONALIZAÇÃO DE 13610111 PAGAMENTOS - PODERES A 1.899.0 618.391,63 EXECUTIVO E LEGISLATIVO - PRINCIPAL
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 17/12/2024, às 15:43, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0055818629 e o código CRC 349A4378.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.007520/2024-21 SEI nº 0055818629

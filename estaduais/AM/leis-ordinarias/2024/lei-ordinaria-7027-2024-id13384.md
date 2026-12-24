@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.027, de 30 de agosto de 2024
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.027, DE 30 DE AGOSTO DE 2024.
 
 INSTITUI o Dia Estadual da Pessoa com Doença Pulmonar Obstrutiva Crônica (DPOC).
@@ -28,5 +26,3 @@ DECRETA:
 **Art. 2º** O Poder Executivo Estadual deverá realizar campanhas com objetivo conscientizar a população em geral, bem como a comunidade médico-científica, sobre a importância da prevenção, diagnóstico precoce e tratamento adequado da DPOC.
 
 **Art. 3º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

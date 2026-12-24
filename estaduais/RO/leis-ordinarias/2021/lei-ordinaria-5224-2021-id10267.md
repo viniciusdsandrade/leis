@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 252 Disponibilização: 27/12/2021 Publicação: 23/12/2021
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.224, DE 22 DE DEZEMBRO DE 2021.
 
 Autoriza o Poder Executivo a transferir, mediante doação, imóvel pertencente ao estado de Rondônia para o município de Cerejeiras.
@@ -38,11 +36,3 @@ Palácio do Governo do Estado de Rondônia, em 22 de dezembro de 2021, 134° da 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 23/12/2021, às 16:32, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0023038362 e o código CRC B803370D.
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25544933&in… 1/2
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0064.007663/2020-62 SEI nº 0023038362
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25544933&in… 2/2

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 4.428, de 10 de dezembro de 2018
 
-10/12/2018 SEI/ABC - 3980222 - Lei
-
 CASA CIVIL - CASA CIVIL
 
 LEI N. 4.428, DE 10 DE DEZEMBRO DE 2018.
@@ -34,9 +32,3 @@ Palácio do Governo do Estado de Rondônia, em 10 de dezembro de 2018, 131º da 
 DANIEL PEREIRA Governador
 
 Documento assinado eletronicamente por Daniel Pereira, Governador, em 10/12/2018, às 10:46, conforme horário oficial de Brasília, com fundamento no caput III, art. 12 do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site h p://sei.sistemas.ro.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código verificador 3980222 e o código CRC E2FEE2C0.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0041.299515/2018-16 SEI nº 3980222
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=4570018&infr… 1/1

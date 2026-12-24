@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.070, de 06 de janeiro de 2026
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 8.070, DE 6 DE JANEIRO DE 2026.
 
 ESTABELECE diretrizes para a promoção da orientação profissional e preparação para o mercado de trabalho entre estudantes do ensino médio da Rede Estadual de Ensino do Amazonas.
@@ -44,5 +42,3 @@ VI – utilização de ferramentas pedagógicas, como testes de perfil ou intere
 **Art. 4º** A implementação das ações decorrentes das diretrizes de que trata esta Lei poderá ser considerada pela SEDUC-AM conforme sua conveniência administrativa, disponibilidade orçamentária e planejamento estratégico.
 
 **Art. 5º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

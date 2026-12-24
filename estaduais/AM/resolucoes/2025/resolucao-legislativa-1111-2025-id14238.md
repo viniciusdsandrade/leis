@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 1.111, de 21 de agosto de 2025
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 RESOLUÇÃO LEGISLATIVA Nº 1.111, DE 20 DE AGOSTO DE 2025.
 
 CONCEDE às servidoras públicas da Assembleia Legislativa do Estado do Amazonas o direito a uma folga anual remunerada para realização de exames para prevenção do câncer de colo de útero.
@@ -28,5 +26,3 @@ RESOLUÇÃO LEGISLATIVA:
 **Art. 2º** As despesas decorrentes da aplicação desta Resolução correrão por meio das dotações orçamentárias próprias.
 
 **Art. 3º** Esta Resolução Legislativa entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

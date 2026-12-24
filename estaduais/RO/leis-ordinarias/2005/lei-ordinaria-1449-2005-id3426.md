@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.449, de 02 de fevereiro de 2005
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 1449. DE 2 DE FEVEREIRO DE 2005.
 
 Declara de utilidade pública o Lar Espírita da Ter ceira Idade André Luiz, em Porto Velho.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.274, de 15 de julho de 2008
 
-PODER LEGISLATIVO
-
 LEI Nº 3274 de 15/07/2008
 
 DISPÕE sobre as diretrizes para a elaboração e execução da Lei Orçamentária de 2009 e dá outras providências.

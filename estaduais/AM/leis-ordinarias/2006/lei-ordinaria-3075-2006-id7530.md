@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.075, de 01 de agosto de 2006
 
-PODER LEGISLATIVO
-
 LEI Nº 3075 de 01/08/2006
 
 DISPÕE sobre as diretrizes para a elaboração da Lei Orçamentaria de 2007, e dá outras providências. (Decreto nº 26.439, D.Of. nº 31.010 de 29.12.06 - Reformula os Quadros de Detalhamento da Despesa)

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI COMPLEMENTAR N. 903 , DE 14 DE OUTUBRO DE 2016. Dispõe sobre percentual mínimo de preenchimento dos cargos em comissão por servidores ocupantes de cargos efetivos da Estrutura Organizacional do Departamento Estadual de Trânsito do Estado de Rondônia - DETRAN e dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei Complementar:

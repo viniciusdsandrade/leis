@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 560, de 05 de novembro de 2014
 
-Assembléia Legislativa do Estado de Rondônia
-
 DECRETO LEGISLATIVO N° 560, DE 5 DE NOVEMBRO DE 2014.
 
 Concede a Medalha do Mérito Legislativo ao Senhor Claudemir Roberto de Miranda.

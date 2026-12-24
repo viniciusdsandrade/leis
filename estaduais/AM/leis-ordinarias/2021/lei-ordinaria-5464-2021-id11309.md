@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.464, de 14 de maio de 2021
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.464, DE 14 DE MAIO DE 2021.
 
 DISPÕE sobre a inclusão no calendário escolar, como atividade extracurricular uma oficina de profissões para alunos de escolas estaduais do Estado do Amazonas.
@@ -46,5 +44,3 @@ V – viabilizar palestras sobre as exigências do mercado de trabalho para cada
 **Art. 5.º** As despesas decorrentes da aplicação da presente Lei correrão por conta de dotações orçamentárias próprias, suplementadas se necessário.
 
 **Art. 6.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

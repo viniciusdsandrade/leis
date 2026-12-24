@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 310, de 01 de março de 2010
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 310, DE 01 DE MARÇO DE 2010.
 
 Concede Título Honorífico de Honra ao Mérito à Igreja Evangélica Assembleia de Deus em Porto Velho pela comemoração dos 88° ano de fundação da Igreja em Porto Velho.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 865, de 04 de abril de 2016
 
-Assembleia Legislativa do Estado de Rondônia
-
 LEI COMPLEMENTAR N° 865, DE 4 DE ABRIL DE 2016.
 
 Altera e acrescenta dispositivos à Lei Complementar n? 329, de 20 de dezembro de 2005.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 4.489, de 21 de maio de 2019
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N. 4.489, DE 21 DE MAIO DE 2019.
 
 Autoriza o Poder Executivo a transferir, mediante doação, ao Município de Rolim de Moura, o imóvel constituído por terreno e edificação, pertencente ao Estado de Rondônia.
@@ -35,8 +33,4 @@ Palácio do Governo do Estado de Rondônia, em 21 de maio de 2019, 131º da Rep�
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 21/05/2019, às 16:28, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 6005383 e o código CRC ED74BC46.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.035730/2019-08 SEI nº 6005383
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 21/05/2019, às 16:28, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.

@@ -55,8 +55,6 @@ II - Defensor Público de Nível 1;
 
 III - Defensor Público de Nível 2;
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=4572505&infr… 1/3
-
 IV - Defensor Público de Nível 3;
 
 V - Defensores Públicos de Nível 4.
@@ -95,14 +93,8 @@ Defensor Público de 1ª Entrância Defensor Público de Nível 1
 
 Defensor Público de 2ª Entrância Defensor Público de Nível 2
 
-Defensor Público de 3ª Entrância Defensor Público de Nível 3 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=4572505&infr… 2/3
+Defensor Público de 3ª Entrância Defensor Público de Nível 3
 
 Defensor Público de Entrância Especial Defensor Público de Nível 4
 
 Documento assinado eletronicamente por Daniel Pereira, Governador, em 10/12/2018, às 10:46, conforme horário oficial de Brasília, com fundamento no caput III, art. 12 do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site h p://sei.sistemas.ro.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código verificador 3982458 e o código CRC E8FEB6BA.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0005.457315/2018-12 SEI nº 3982458
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=4572505&infr… 3/3

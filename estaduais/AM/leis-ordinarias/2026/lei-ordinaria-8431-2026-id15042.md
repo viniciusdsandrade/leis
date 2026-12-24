@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.431, de 30 de junho de 2026
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 8.431, DE 30 DE JUNHO DE 2026.
 
 ALTERA, na forma que especifica, a Lei Promulgada nº 241, de 31 de março de 2015, que: “CONSOLIDA a legislação relativa à pessoa com deficiência no Estado do Amazonas, e dá outras providências.”
@@ -44,5 +42,3 @@ b) inserção em cadastro estadual de empresas que promovem acessibilidade, com 
 VI – estabelecer parcerias técnicas, sem custos ao erário, com organizações e associações da sociedade civil, para apoio na elaboração de projetos de adaptação.” (NR)
 
 **Art. 2º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

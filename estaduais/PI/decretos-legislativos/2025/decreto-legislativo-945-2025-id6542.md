@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 945, de 02 de abril de 2025
 
-PROPOSIÇÃO 2025/SEGOV-PI/GAB/PROTO-ALEPI Teresina/PI, 07 de abril de
-
 DECRETO LEGISLATIVO Nº 945 DE 02 DE ABRIL DE 2025 Dispõe sobre a concessão de Título de Cidadão Piauiense ao Sr. Márcio André Oliveira Brito.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ, Faço saber que o Poder Legislativo, nos termos do artigo 27, inciso V, alínea “g” do Regimento Interno, aprovou e eu, em obediência ao contido no art. 19, do mesmo Regimento, promulgo o seguinte:
@@ -26,14 +24,6 @@ DECRETO LEGISLATIVO
 **Art. 2º** A entrega do Título será realizada na Assembleia Legislativa do estado do Piauí.
 
 **Art. 3º** Este Decreto Legislativo entra em vigor na data de sua publicação. PALÁCIO PETRÔNIO PORTELLA, em Teresina (PI), 02 de abril de
-
-código verificador 017549923 e o código CRC 77520DA0.
-
-SEI nº 017549923
-
-SEGOV\_Proposição SEGOV-PI/GAB/PROTO-ALEPI 017549923 SEI 00010.004315/2025-73 / pg. 1
-
-EXPEDIENTE 2025/SEGOV-PI/GAB/PROTO-ALEPI Teresina/PI, 07 de abril de
 
 OFÍCIO PRES. SGM Nº 068/2025
 
@@ -50,11 +40,3 @@ Assim, a fim de que possa o Cerimonial desta Casa Legislativa agendar a solenida
 Atenciosamente
 
 (Documento assinado eletronicamente)
-
-SEGOV\_Expediente SEGOV-PI/GAB/PROTO-ALEPI 017550424 SEI 00010.004315/2025-73 / pg. 2
-
-código verificador 017550424 e o código CRC B7ED7EDA.
-
-SEI nº 017550424
-
-SEGOV\_Expediente SEGOV-PI/GAB/PROTO-ALEPI 017550424 SEI 00010.004315/2025-73 / pg. 3

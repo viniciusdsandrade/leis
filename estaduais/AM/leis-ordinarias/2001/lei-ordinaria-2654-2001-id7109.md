@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.654, de 03 de julho de 2001
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2654 de 03/07/2001
 
 AUTORIZA a participação acionária da Sociedade de Navegação, Portos e Hidrovias do Estado do Amazonas - SNPH - no capital social da Empresa de Revitalização do Porto de Manaus Ltda., no limite e forma que especifica. (Reproduzido no D.Of. nº 29.684, de 04.07.01)
@@ -30,5 +28,3 @@ DECRETA:
 **Art. 2.º** - Revogam-se as disposições em contrário.
 
 **Art. 3.º** - Esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

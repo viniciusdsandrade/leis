@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 128 Disponibilização: 06/07/2026 Publicação: 06/07/2026
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI N° 6.461, DE 2 DE JULHO DE 2026.
 
 Institui a Política Estadual de Apoio, Proteção e Valorização dos Trabalhadores de Aplicativos de Transporte por Motocicleta e de Entrega por Aplicativos no estado de Rondônia, e dá outras providências.
@@ -50,8 +48,6 @@ III - área de descanso;
 IV - pontos de recarga de aparelhos celulares;
 
 V - estacionamento para motocicletas; e
-
-Lei N° 6.461, DE 2 DE JULHO DE 2026. (73907682) SEI 0005.003681/2026-65 / pg. 1
 
 VI - acesso à internet.
 
@@ -105,11 +101,7 @@ IV - equipamentos de rastreamento e segurança; e
 
 V - equipamentos utilizados na atividade de entrega.
 
-**Art. 8°** As ações previstas nesta Lei observarão a disponibilidade orçamentária e financeira
-
-Lei N° 6.461, DE 2 DE JULHO DE 2026. (73907682) SEI 0005.003681/2026-65 / pg. 2
-
-do Estado.
+**Art. 8°** As ações previstas nesta Lei observarão a disponibilidade orçamentária e financeira do Estado.
 
 **Art. 9°** Esta Lei não regulamenta o serviço de transporte individual privado de passageiros nem cria requisitos para o exercício da atividade econômica das plataformas digitais ou dos trabalhadores.
 
@@ -120,9 +112,3 @@ Rondônia, 2 de julho de 2026; 205° da Independência e 138° da República.
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 02/07/2026, às 15:59, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 73907682 e o código CRC 10E8386B.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.003681/2026-65 SEI nº 73907682
-
-Lei N° 6.461, DE 2 DE JULHO DE 2026. (73907682) SEI 0005.003681/2026-65 / pg. 3

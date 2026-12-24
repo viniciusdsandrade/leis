@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.076, de 01 de agosto de 2006
 
-PODER LEGISLATIVO
-
 LEI Nº 3076 de 01/08/2006
 
 CONCEDE aos estudantes meia entrada em cinemas, teatros, circos, eventos culturais, desportivos, artísticos e educacionais, parques e casas de diversão, em todos os Municípios do Estado do Amazonas, e dá outras providências.

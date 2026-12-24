@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.845, de 05 de abril de 2022
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.845, DE 5 DE ABRIL DE 2022.
 
 INSTITUI o Dia Estadual de Mobilização e Combate ao Assédio Sexual contra Mulheres no Ambiente de Trabalho.

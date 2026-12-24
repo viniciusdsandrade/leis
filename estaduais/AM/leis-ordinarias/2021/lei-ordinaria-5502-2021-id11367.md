@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.502, de 17 de junho de 2021
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.502, DE 17 DE JUNHO DE 2021.
 
 DENOMINA o Hospital do Sangue de “HOSPITAL DO SANGUE IDENIR DE ARAÚJO RODRIGUES”.
@@ -26,5 +24,3 @@ DECRETA:
 **Art. 1.º** O Hospital do Sangue, localizado na Avenida Pedro Teixeira – D. Pedro, Manaus/AM, CEP 69040-000, passa a denominar-se HOSPITAL DO SANGUE IDENIR DE ARAÚJO RODRIGUES.
 
 **Art. 2.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

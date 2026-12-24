@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 173 Disponibilização: 04/09/2020 Publicação: 04/09/2020
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 4.852, DE 3 DE SETEMBRO DE 2020.
 
 Autoriza o Poder Executivo a abrir Crédito Adicional Suplementar por Superavit Financeiro, até o valor de R$ 416.570,50 em favor da Unidade Orçamentária Agência de Regulação de Serviços Públicos Delegados do Estado de Rondônia - AGERO.
@@ -39,12 +37,6 @@ CRÉDITO ADICIONAL SUPLEMENTAR POR SUPERAVIT FINANCEIRO SUPLEMENTA Fonte Código
 
 4490 0643 200.000,00
 
-TOTAL R$ 416.570,50 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=14950750&in… 1/2
+TOTAL R$ 416.570,50
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 03/09/2020, às 16:39, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0013352224 e o código CRC 34ED12EC.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.287062/2020-71 SEI nº 0013352224
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=14950750&in… 2/2
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 03/09/2020, às 16:39, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.

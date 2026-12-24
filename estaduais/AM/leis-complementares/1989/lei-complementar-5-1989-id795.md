@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 5, de 20 de dezembro de 1989
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI COMPLEMENTAR Nº 5/1989 de 20/12/1989
 
 Ementa: Altera dispositivo da Lei Complementar nº 02, de 1º de fevereiro de 1983.
@@ -32,5 +30,3 @@ Texto:
 Parágrafo Único - É permitido o aproveitamento de servidores estaduais efetivos ou estáveis que estiverem prestando serviço no Ministério Publico do Estado do Amazonas.
 
 **Art. 5º** - Esta Lei Complementar entrará em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

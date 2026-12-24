@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-Assembleia Legislativa do Estado de Rondônia.
-
 Altera a redação do artigo 2º da Lei n° 1.353, de 12 de julho de 2004, que "Fixa a altura e idade para ingresso na Polícia Militar e Corpo de Bombeiros Militar do Estado de Rondônia".
 
 Faço saber que a Assembleia Legislativa do Estado de Rondônia decretou, e eu, nos termos do § 7º do artigo 42 da Constituição Estadual, promulgo a seguinte Lei:

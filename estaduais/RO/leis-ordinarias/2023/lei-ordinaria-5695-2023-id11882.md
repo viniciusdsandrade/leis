@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 237 Disponibilização: 19/12/2023 Publicação: 18/12/2023
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.695, DE 18 DE DEZEMBRO DE 2023. Concede reajuste no soldo dos Militares, altera
 
 Anexos, altera e acresce dispositivos às Leis n° 1.063, de 10 de abril de 2002, n° 5.230, de 23 de dezembro de 2021, Decreto-Lei n° 09-A, de 09 de março de 1982 e revoga a Lei n° 2.656, de 20 de dezembro de 2011.
@@ -158,7 +156,3 @@ TABELA DE SOLDO PM/BM Soldo em janeiro de Soldo em janeiro de Soldo em janeiro d
 Terceiro-Sargento R$ 6.922,47 R$ 7.961,54 R$ 9.000,00 Cabo R$ 5.460,06 R$ 6.030,20 R$ 6.600,00 Soldado R$ 4.782,57 R$ 5.041,36 R$ 5.300,00 ”(NR)
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 18/12/2023, às 19:22, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0044556611 e o código CRC 5BBF89D1.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0037.008883/2023-83 SEI nº 0044556611

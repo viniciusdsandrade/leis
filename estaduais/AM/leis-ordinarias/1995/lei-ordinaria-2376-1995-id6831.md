@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.376, de 29 de dezembro de 1995
 
-PODER LEGISLATIVO
-
 LEI Nº 2376 de 29/12/1995
 
 Estima a Receita e fixa a DESPESA do Estado para o exercício financeiro de 1996.

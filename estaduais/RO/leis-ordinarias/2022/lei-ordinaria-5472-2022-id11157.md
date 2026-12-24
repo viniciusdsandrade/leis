@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 234 Disponibilização: 08/12/2022 Publicação: 08/12/2022
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.472, DE 8 DE DEZEMBRO DE 2022. Autoriza o Poder Executivo a abrir crédito adicional suplementar por excesso de arrecadação, até o valor de R$ 580.654,04, em favor da unidade orçamentária Fundo Penitenciário do Estado de Rondônia - FUPEN.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -39,12 +37,4 @@ CRÉDITO ADICIONAL SUPLEMENTAR POR EXCESSO DE ARRECADAÇÃO SUPLEMENTA Fonte Có
 
 CRÉDITO POR EXCESSO DE ARRECADAÇÃO EXCESSO Fonte Código Especificação Tipo de Valor Recurso Transferências de Recursos do Fundo Penitenciário 2419530100 A 0216 580.654,04 Nacional - FUPEN - Principal TOTAL R$ 580.654,04
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=34717110&inf… 1/2
-
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 08/12/2022, às 10:07, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0034241376 e o código CRC ADC80F37.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.069649/2022-61 SEI nº 0034241376
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=34717110&inf… 2/2

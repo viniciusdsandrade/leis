@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 2.191, de 25 de novembro de 2009
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 2191, DE 25 DE NOVEMBRO DE 2009.
 
 Dá nova redação ao artigo 2o da Lei n° 2.090, de 17 dejunhode2009.

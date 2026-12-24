@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 252 Disponibilização: 27/12/2021 Publicação: 23/12/2021
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.236, DE 23 DE DEZEMBRO DE 2021. Cria o selo Produto 100% Rondônia no âmbito Estadual, Revoga a Lei n° 1.194, de 3 de abril de 2003, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -49,8 +47,6 @@ VI - valorizar as pequenas produções.
 
 **Art. 5°** O produtor ou indústria que pretender se candidatar à utilização do selo Produto 100% Rondônia em suas embalagens deve comprovar que atende aos requisitos obrigatórios para a sua obtenção.
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25443027&in… 1/3
-
 **Art. 6º** Caberá ao órgão expedidor do selo Produto 100% Rondônia definir os documentos necessários à comprovação da origem do produto no estado de Rondônia.
 
 **Parágrafo único.** É essencial que o requerente apresente autodeclaração, assumindo total responsabilidade quanto à segurança na produção, armazenagem e transporte dos produtos pleiteados à utilização do selo Produto 100% Rondônia, bem como que sua fabricação total seja em solo rondoniense.
@@ -78,11 +74,3 @@ https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web
 Palácio do Governo do Estado de Rondônia, em 23 de dezembro de 2021, 134° da República.
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 23/12/2021, às 17:27, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0022943419 e o código CRC FE76B689.
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25443027&in… 2/3
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.575275/2021-95 SEI nº 0022943419
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25443027&in… 3/3

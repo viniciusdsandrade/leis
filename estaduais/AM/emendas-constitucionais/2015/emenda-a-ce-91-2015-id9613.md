@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Emenda a CE nº 91, de 13 de julho de 2015
 
-PODER LEGISLATIVO
-
 EMENDA A CE Nº 91 de 13/07/2015
 
 ACRESCENTA o artigo 289-A e parágrafos às Disposições Constitucionais Gerais da Constituição do Estado do Amazonas.

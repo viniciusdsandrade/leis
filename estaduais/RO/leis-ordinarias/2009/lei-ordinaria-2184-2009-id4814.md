@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 2184, DE 25 DE NOVEMBRO DE 2009. Autoriza o Poder Executivo proceder a doação de imóvel de propriedade do Estado de Rondônia para a Junta Comercial do Estado de Rondônia - JUCER.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.891, de 06 de junho de 2013
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3891 de 06/06/2013
 
 RATIFICA o Protocolo de Intenções firmado entre o Município de Manaus e o Estado do Amazonas para constituição do Consórcio PROAMA - CPP.
@@ -24,5 +22,3 @@ RATIFICA o Protocolo de Intenções firmado entre o Município de Manaus e o Est
 **Parágrafo único.** A ratificação de que trata este artigo é sem reservas, nos termos do Anexo Único, parte integrante da presente Lei.
 
 **Art. 2.º** Esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

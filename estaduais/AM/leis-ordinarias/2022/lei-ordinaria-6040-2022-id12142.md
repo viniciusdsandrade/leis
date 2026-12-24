@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.040, de 24 de novembro de 2022
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.040, DE 24 DE NOVEMBRO DE 2022.
 
 DISPÕE sobre a obrigatoriedade de concessionárias e permissionárias que prestam serviço público de saneamento básico, no âmbito do Estado do Amazonas, publicarem nas plataformas digitais e meios de comunicação, todo o processo realizado para tratamento de esgoto.
@@ -48,5 +46,3 @@ III – multa duplicada em caso de reincidência.
 **Parágrafo único.** Sendo descumprido o que está estabelecido nesta Lei, o consumidor deverá de imediato comunicar a órgão ou Entidade Estadual a ser definido em decreto.
 
 **Art. 4º** Esta Lei entra em vigor após decorridos 90 (noventa) dias após sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

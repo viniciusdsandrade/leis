@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 3, de 01 de novembro de 1983
 
-GOVERNADORIA
-
 LEI N9 003 DE Ô1 DE NOVEMBRO DE 1.983.
 
 "Fixa os valores dos salários dos empre "%
@@ -62,8 +60,6 @@ CÕDIGO: AL-ATM
 NÍVEIS SALÁRIO MENSAL CR$
 
 AL - ATM 1 Cr$ 130.000,00 AL - ATM 2 Cr$ 150.000,00 AL - ATM 3 Cr$ 18 0.0 00,00 AL - ATM 4 Cr$ 210.0 00,00 AL - ATM 5 Cr$ 240.000,00 AL - ATM 6 Cr$ 260.000,00
-
-GOVERNADORIA
 
 III - GRUPO: ATIVIDADES DE SERVIÇOS AUXILIARES
 

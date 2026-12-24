@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 395, de 28 de junho de 2017
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI PROMULGADA N. 395, DE 28 DE JUNHO DE 2017.
 
 INSTITUI a Semana Boa Respiração na rede pública de ensino do Estado do Amazonas.
@@ -41,5 +39,3 @@ II - prevenir o surgimento de doenças respiratórias.
 **Art. 5.º** O Poder Executivo regulamentará as disposições contidas nesta Lei.
 
 **Art. 6.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444, CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

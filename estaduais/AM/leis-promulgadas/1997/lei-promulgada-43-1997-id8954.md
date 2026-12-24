@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 43, de 07 de março de 1997
 
-PODER LEGISLATIVO
-
 LEI PROMULGADA Nº 43 de 07/03/1997
 
 RESTAURA os anexos XII e XIII, da Lei Nº 2.429, de 16 de dezembro de 1996, e dá outras providências

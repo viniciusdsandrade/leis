@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.769, de 12 de junho de 2012
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3769 de 12/06/2012
 
 DISPÕE sobre a criação de Campanha de Prevenção ao Consumo de “crack e oxi” no âmbito do Estado do Amazonas e dá outras providências.
@@ -34,5 +32,3 @@ DISPÕE sobre a criação de Campanha de Prevenção ao Consumo de “crack e ox
 **Art. 4º** - As eventuais despesas decorrentes da aplicação desta lei correrão a conta de dotações orçamentárias próprias, consignadas no orçamento vigente, e suplementadas se necessário.
 
 **Art. 5º** - Esta lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.320, de 13 de abril de 2016
 
-PODER LEGISLATIVO
-
 LEI Nº 4320 de 03/05/2016
 
 AUTORIZA o Chefe do Poder Executivo a criar no Plano Plurianual - PPA 2016/2019, programa e ações para o Fundo Especial do Corpo de Bombeiros Militar do Estado do Amazonas e a abrir crédito adicional especial no Orçamento Fiscal vigente da Administração Indireta, que especifica.

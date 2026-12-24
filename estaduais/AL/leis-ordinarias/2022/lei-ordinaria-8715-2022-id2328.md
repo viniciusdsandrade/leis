@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # LEI ORDINARIA nº 8.715, de 15 de julho de 2022
 
-ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
-
 LEI Nº 8.715, DE 15 DE JULHO DE 2022. ALTERA A LEI ESTADUAL Nº 6.564, DE 5 DE JANEIRO DE 2005, E DÁ OUTRAS PROVIDÊNCIAS.
 
 O GOVERNADOR DO ESTADO DE ALAGOAS Faço saber que o Poder Legislativo Estadual decreta e eu sanciono a seguinte Lei:

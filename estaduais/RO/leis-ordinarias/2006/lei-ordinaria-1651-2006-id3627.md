@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.651, de 03 de julho de 2006
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 LEI N° 1651, DE 3 DE JULHO DE 2006
 
 Matéria vetada pelo Governador do Estado e mantido o texto pelaAssembléia Legislativa, do Pro jetode Lei que "Autoriza o Poder Executivo a instituir, no âmbito do Estado de Rondônia, recompensa aos policiais civis e militares pela apreensão de armas de fogo".

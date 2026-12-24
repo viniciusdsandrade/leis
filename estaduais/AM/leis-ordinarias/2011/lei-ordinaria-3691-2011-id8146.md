@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.691, de 21 de dezembro de 2011
 
-PODER LEGISLATIVO
-
 LEI Nº 3691 de 21/12/2011
 
 CRIA cargos efetivos destinados à Capital e ao Interior do Estado, extingue cargos efetivos da Capital e cria cargos comissionados.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.893, de 30 de dezembro de 1988
 
-PODER LEGISLATIVO
-
 LEI Nº 1893 de 30/12/1988
 
 ALTERA dispositivos da Lei nº 1320, de 28 de dezembro1978 e dá outras providências.

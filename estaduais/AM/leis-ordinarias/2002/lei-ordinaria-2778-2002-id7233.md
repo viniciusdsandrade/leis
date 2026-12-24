@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.778, de 30 de dezembro de 2002
 
-PODER LEGISLATIVO
-
 LEI Nº 2778 de 30/12/2002
 
 INSTITUI a carreira de Administrador Público e dá outras providências. (Declarada a inconstitucionalidade do art. 3º, caput e § 1º e o §4º do art. 5º - ADIN n.

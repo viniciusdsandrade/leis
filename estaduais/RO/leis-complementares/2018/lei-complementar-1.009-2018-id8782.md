@@ -38,10 +38,4 @@ Documento assinado eletronicamente por Daniel Pereira, Governador, em 20/12/2018
 
 A auten cidade deste documento pode ser conferida no site h p://sei.sistemas.ro.gov.br/sei/controlador\_externo.php?
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=4748917&infr… 1/2
-
-acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código verificador 4142812 e o código CRC AE027708.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0005.466381/2018-83 SEI nº 4142812
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=4748917&infr… 2/2
+acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o

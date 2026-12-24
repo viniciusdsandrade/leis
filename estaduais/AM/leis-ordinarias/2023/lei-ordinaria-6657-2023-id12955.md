@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.657, de 22 de dezembro de 2023
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.657, DE 22 DE DEZEMBRO DE 2023.
 
 ALTERA a Lei nº 5.123, de 15 de janeiro de 2020, que “DISPÕE sobre a criação do Cadastro Estadual de Protetores e Cuidadores de Animais no Amazonas”.
@@ -30,5 +28,3 @@ DECRETA:
 **Art. 2º** Altera o artigo 3º da Lei nº 5.123, de 15 de janeiro de 2020, que passa a vigorar com a seguinte redação: “Art. 3º O cadastro dos cuidadores ou protetores junto à Secretaria de Estado do Meio Ambiente (SEMA), tem como finalidade dar-lhes e regulamentar o recebimento de benefícios dos programas públicos gratuitos fornecidos pelos órgãos públicos estaduais ou municipais, relativos aos processos de castração, vacinação e atendimento emergencial de forma prioritária de animais que estejam sob os cuidados dos referidos protetores ou cuidadores...............................................................................................”(NR)
 
 **Art. 3º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

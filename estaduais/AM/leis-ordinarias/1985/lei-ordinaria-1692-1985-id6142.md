@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.692, de 15 de julho de 1985
 
-PODER LEGISLATIVO
-
 LEI Nº 1692 de 15/07/1985
 
 ALTERA os Anexos II, III e IV da Lei nº 1501 de 30 de dezembro de 1981.

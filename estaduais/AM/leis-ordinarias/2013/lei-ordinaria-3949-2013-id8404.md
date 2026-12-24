@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.949, de 09 de outubro de 2013
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3949 de 09/10/2013
 
 CONCEDE isenção do ICMS nas saídas internas de energia elétrica destinadas ao operador do Programa Águas para Manaus - PROAMA.
@@ -36,5 +34,3 @@ c) concessão do desconto do benefício no valor da energia cobrada do operador,
 **Art. 2.º** Fica o Poder Executivo autorizado a expedir normas regulamentares para a execução do disposto nesta Lei.
 
 **Art. 3.º** Esta Lei entra em vigor na data de sua publicação, produzindo efeitos até 31 de dezembro de 2018.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

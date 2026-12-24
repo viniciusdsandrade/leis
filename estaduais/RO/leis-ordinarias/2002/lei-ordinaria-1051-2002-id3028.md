@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 €s%
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEIN0 1051 -DE 18 DE FEVEREIRO DE 2002.
 
 Altera o capuí do artigo Io da Lei n° 996, de 27 de julho de 2001.

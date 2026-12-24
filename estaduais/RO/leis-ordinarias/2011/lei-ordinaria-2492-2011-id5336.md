@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 LEI N° 2.492, DE 30 DE MAIO 2011 Autoriza o Poder Executivo a destinar 1% da verba orçamentária destinada à saúde no Estado para que seja utilizada na prevenção, tratamento e recuperação de dependentes de drogas de quaisquer naturezas.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO, Faço saber que a Assembleia Legislativa decretou, e Eu, nos termos do § 7° do artigo 42 da Constituição do Estadual, promulgo a seguinte Lei:

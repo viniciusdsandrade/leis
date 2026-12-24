@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.882, de 22 de dezembro de 1988
 
-PODER LEGISLATIVO
-
 LEI Nº 1882 de 22/12/1988
 
 ACRESCE cargos ao Anexo I da Lei nº 1853, de 18 de julho de 1988.

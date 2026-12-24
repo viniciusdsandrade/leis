@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 t • 'u!DEP.CHICO PARAfBA E OUTROS DO. J50.s0IZ5"IC1tI"W02. ..
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 EMENDA CONSTITUCIONAL N° 026/02
 
 Acrescenta dispositivos ao artigo 98 da Constituição Estadual.

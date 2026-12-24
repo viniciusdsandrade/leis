@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 235 Disponibilização: 15/12/2023 Publicação: 14/12/2023
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.674, DE 14 DE DEZEMBRO DE 2023. Concede Auxílio Extraordinário para os servidores do quadro de pessoal da Assembleia Legislativa do Estado de Rondônia - ALE/RO.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -36,7 +34,3 @@ Palácio do Governo do Estado de Rondônia, em 14 de dezembro de 2023, 136° da 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 14/12/2023, às 18:24, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0044456509 e o código CRC 4468959C.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.006060/2023-91 SEI nº 0044456509

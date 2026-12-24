@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.695, de 27 de dezembro de 2006
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 1695, DE 27 DE DEZEMBRO DE 2006.
 
 Dá nova redação ao artigo 3°. da Lei n° 1.678, de 23 de novembro de 2006.

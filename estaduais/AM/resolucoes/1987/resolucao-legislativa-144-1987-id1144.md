@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 144, de 01 de abril de 1987
 
-PODER LEGISLATIVO
-
 RESOLUÇÃO LEGISLATIVA Nº 144/1987 de 01/04/1987
 
 Ementa: MODIFICA o Regimento Interno da Assembléia Legislativa, reorganizando as comissões Técnicas Permanentes e dá outras providências.

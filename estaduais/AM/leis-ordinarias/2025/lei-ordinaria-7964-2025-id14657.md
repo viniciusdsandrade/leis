@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.964, de 10 de dezembro de 2025
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.964, DE 10 DE DEZEMBRO DE 2025.
 
 DECLARA a Festa do Açaí no Município de Manicoré como Patrimonio Cultural de Natureza Imaterial do Estado do Amazonas.
@@ -26,5 +24,3 @@ LEI:
 **Art. 1º** Ficam acrescidos o inciso XIII e o parágrafo único ao Art. 1º Fica declarada como Patrimônio Cultural e Imaterial do Estado do Amazonas a Festa do Açaí, do Município de Manicoré, nos termos do art. 206, II, da Constituição do Amazonas.
 
 **Art. 2º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

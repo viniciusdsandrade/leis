@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.591, de 18 de fevereiro de 2011
 
-PODER LEGISLATIVO
-
 LEI Nº 3591 de 18/02/2011
 
 DISPÕE sobre a criação da Secretaria Executiva de Administração no âmbito da AGÊNCIA DE COMUNICAÇÃO SOCIAL – AGECOM, e dá outras providências.

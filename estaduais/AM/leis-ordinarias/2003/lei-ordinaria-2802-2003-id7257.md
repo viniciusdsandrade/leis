@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.802, de 11 de junho de 2003
 
-PODER LEGISLATIVO
-
 LEI Nº 2802 de 11/06/2003
 
 DISPÕE sobre a instituição da AGÊNCIA DE AGRONEGÓCIOS DO ESTADO DO AMAZONAS - AGROAMAZON, e dá outras providências.

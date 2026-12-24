@@ -13,10 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução nº 63, de 30 de junho de 1995
 
-ESTADO DE RONDONIA
-
-ASSEMBLÉIA LEGISLATIVA
-
 R E SOLUçÃ O N° 063
 
 Altera a reda;cão do Art. 109 do Regimento Interno, já alterada pelas Resoluções 56/94 e 61/95, e dá outras providências.

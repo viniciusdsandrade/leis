@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 •-
 
-GOVERNO DO ESTADO DE RONDÔNIA
-
 LEI NQ 617 , DE 08 DE AGOSTO DE 1995.
 
 Autoriza a contratação emergen ciai de profissionais de níveis superior e médio para a área da saúde, e dá outras providên cias.

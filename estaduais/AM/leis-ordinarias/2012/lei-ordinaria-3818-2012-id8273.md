@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.818, de 26 de setembro de 2012
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3818 de 26/09/2012
 
 CRIA o artigo 66-A na Lei n. 2.708, de 26 de dezembro de 2001, regulando a licença para interesses particulares.
@@ -30,5 +28,3 @@ CRIA o artigo 66-A na Lei n. 2.708, de 26 de dezembro de 2001, regulando a licen
 **§4º.** O Procurador-Geral de Justiça, por Ato próprio, poderá regulamentar a presente lei, estabelecendo critérios complementares para a concessão da licença, a fim de atender aos superiores interesses da Administração”.
 
 **Art. 2º** - Esta lei entrará em vigor na data de sua publicação, revogando-se as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

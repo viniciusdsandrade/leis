@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.281, de 28 de dezembro de 2015
 
-PODER LEGISLATIVO
-
 LEI Nº 4281 de 28/12/2015
 
 DISPÕE sobre medidas relativas aos Jogos Olímpicos e Paralímpicos de 2016.

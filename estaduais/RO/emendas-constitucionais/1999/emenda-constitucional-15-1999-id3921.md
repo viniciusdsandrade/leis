@@ -19,8 +19,6 @@ LU. u ./1 / 1'J.9...l 8.f .. i . ...• J "
 
 T N
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 EMENDA CONSTITUCIONAL N° 15
 
 Acrescenta parágrafo ao art. 187, da Constituição Estadual.

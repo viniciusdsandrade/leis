@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 444, de 19 de dezembro de 2017
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI PROMULGADA N. 444, DE 19 DE DEZEMBRO DE 2017.
 
 CONCEDE o Título de Cidadão do Amazonas ao Senhor Durango Martins Duarte.
@@ -29,5 +27,3 @@ LEI PROMULGADA:
 **Parágrafo único.** A entrega do Título será realizada em reunião especial, que ocorrerá em dia e hora definidos pela Mesa Diretora da Assembleia Legislativa do Estado do Amazonas.
 
 **Art. 2.º** Esta Lei entra em vigor na data da sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444, CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

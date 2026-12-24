@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 4.300, de 15 de junho de 2018
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N. 4.300 .DE 15 DE JUNHO DE 2018.
 
 Autoriza o Ministério Público do Estado de Rondônia a transferir, mediante doação com encargo, imóveis de sua propriedade para os municípios que especifica.

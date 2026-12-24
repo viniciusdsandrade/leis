@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.596, de 01 de setembro de 2021
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.596, DE 1.º DE SETEMBRO DE 2021.
 
 DISPÕE sobre o prazo de validade do laudo médico-pericial que atesta Transtorno do Espectro do Autismo - TEA, para os fins que especifica.
@@ -32,5 +30,3 @@ DECRETA:
 **§ 3.º** A apresentação do laudo de que trata esta Lei não exclui o cumprimento dos demais requisitos para a obtenção dos benefícios a que se refere o caput.
 
 **Art. 2.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

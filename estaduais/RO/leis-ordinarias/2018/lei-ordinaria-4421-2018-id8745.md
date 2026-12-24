@@ -42,8 +42,6 @@ SUPERINTENDÊNCIA DA JUVENTUDE, CULTURA, 30.000,00 ESPORTE E LAZER - SEJUCEL
 
 16.004.27.811.1216.1064 IMPLEMENTAR O 3390 0100 30.000,00
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=4449549&infr… 1/4
-
 DESENVOLVIMENTO DO DESPORTO DE RENDIMENTO – PRODER
 
 FUNDAÇÃO CULTURAL DO ESTADO DE RONDÔNIA - 2.064.502,91 FUNCER
@@ -74,8 +72,6 @@ ASSEGURAR A MANUTENÇÃO 18.001.04.122.1015.2087 3390 0100 50.000,00 ADMINISTRAT
 
 SECRETARIA DE ESTADO DA 200.000,00 AGRICULTURA - SEAGRI
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=4449549&infr… 2/4
-
 19.001.04.122.1015.2087 ASSEGURAR A MANUTENÇÃO 3390 0100 150.000,00 ADMINISTRATIVA DA UNIDADE
 
 PROMOVER A PUBLICIDADE 19.001.04.131.1015.2554 3390 0100 50.000,00 INSTITUCIONAL
@@ -100,12 +96,4 @@ EFETUAR TRANSFERÊNCIAS 11.025.04.122.1249.0196 4440 0100 2.441.147,36 VOLUNTÁR
 
 TOTAL R$ 2.441.147,36
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=4449549&infr… 3/4
-
 Documento assinado eletronicamente por Daniel Pereira, Governador, em 30/11/2018, às 12:56, conforme horário oficial de Brasília, com fundamento no caput III, art. 12 do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site h p://sei.sistemas.ro.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código verificador 3871481 e o código CRC D54F508B.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.427268/2018-25 SEI nº 3871481
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=4449549&infr… 4/4

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 175 DE 08 DE DEZEMBRO DE 1987. Autoriza o Poder Executivo a con trair empréstimo junto do Banco do Brasil S/A, e dá outras provi dencias.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, faço sa ber que a Assembléia Legislativa decreta e eu sanciono a seguin te Lei:

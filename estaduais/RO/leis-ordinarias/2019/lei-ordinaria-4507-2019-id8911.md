@@ -35,4 +35,4 @@ PROMOVER A 1943 PROFISSIONALIZAÇÃOE 16.020.12.363.1242.1143 DESENVOLYIMENTO PA
 
 0621 NO SISTEMA PENITENCIÁRIO DO ESTADO R$ TOTAL
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em sei! 05/06/2019, às 17:18, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e assinatura seus §§ 19 e 2º, do Decreto nº 21.794, de 5 Abril de 2017. eletrônica A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 6197108 e o código CRC DC6D2B77. Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0035.120778/2019-55 SEl n° 6197108
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em sei! 05/06/2019, às 17:18, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e assinatura seus §§ 19 e 2º, do Decreto nº 21.794, de 5 Abril de 2017. eletrônica  Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0035.120778/2019-55 SEl n° 6197108

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 247, de 31 de março de 2015
 
-PODER LEGISLATIVO
-
 LEI PROMULGADA Nº 247 de 31/03/2015
 
 INSTITUI normas e procedimentos para a reciclagem, gerenciamento e destinação final de lixo tecnológico.

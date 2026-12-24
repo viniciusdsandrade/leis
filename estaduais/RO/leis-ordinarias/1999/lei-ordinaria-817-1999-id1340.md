@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 817, de 25 de junho de 1999
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 817 , DE 25 DE junho DE 1999.
 
 Denomina POLICIAL ALDENIS RODRIGUES DO NASCIMENTO, o prédio da Terceira Delegacia de Polícia em Porto Velho.

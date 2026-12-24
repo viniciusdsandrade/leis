@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.319, de 13 de abril de 2016
 
-PODER LEGISLATIVO
-
 LEI Nº 4319 de 15/04/2016
 
 DISPÕE sobre a organização da Secretaria de Estado da Administração e Gestão - SEAD, e dá outras providências.

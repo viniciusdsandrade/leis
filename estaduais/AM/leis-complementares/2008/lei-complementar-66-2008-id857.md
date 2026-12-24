@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 66, de 30 de dezembro de 2008
 
-PODER LEGISLATIVO
-
 LEI COMPLEMENTAR Nº 66/2008 de 30/12/2008
 
 Ementa: MODIFICA dispositivos da Lei Complementar nº 19, de 29 de dezembro de 1997, que institui o Código Tributário do Estado do Amazonas, e dá outras providências. (Reproduzida no D.Of. nº 31.508, de 15.01.09)

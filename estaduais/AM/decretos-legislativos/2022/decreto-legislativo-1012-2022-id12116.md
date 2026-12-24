@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 1.012, de 01 de novembro de 2022
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO Nº 1012, DE 1º DE NOVEMBRO DE 2022.
 
 APROVA o nome indicado para a recondução do Conselho Permanente de Disciplina do Corpo de Bombeiros Militar do Estado do Amazonas, da Corregedoria-Geral do Sistema de Segurança Pública.
@@ -26,5 +24,3 @@ DECRETO LEGISLATIVO:
 **Art. 1º** Fica aprovada a recondução do Coronel QOBM JOSEMAR DE SOUZA SANTOS, para continuar a compor, na qualidade de Presidente, o Conselho Permanente de Disciplina do Corpo de Bombeiros Militar do Estado do Amazonas, da Corregedoria-Geral do Sistema de Segurança Pública, nos termos das Leis nos 3.204, de 21 de dezembro de 2007; 3.930, de 13 de setembro de 2013; 3.278, de 21 de julho de 2008 e 3.374, de 4 de junho de 2009.
 
 **Art. 2º** Este Decreto Legislativo entra em vigor na data de sua publicação, com efeitos retroativos a 26 de fevereiro de 2022.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

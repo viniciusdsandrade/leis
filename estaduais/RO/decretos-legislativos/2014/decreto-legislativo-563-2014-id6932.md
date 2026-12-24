@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 563, de 05 de novembro de 2014
 
-Assembléia Legislativa do Estado de Rondônia
-
 DECRETO LEGISLATIVO N° 563, DE 5 DE NOVEMBRO DE 2014.
 
 Concede o Título Honorífico de Cidadão do Estado de Rondônia ao Dr. Fausto Martuscelli Monteiro.

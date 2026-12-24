@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.175, de 20 de setembro de 2007
 
-PODER LEGISLATIVO
-
 LEI Nº 3175 de 20/09/2007
 
 AUTORIZA o Poder Executivo a desenvolver ações e aporte de Contrapartida Estadual para implementar o Programa Carta de Crédito - Recursos FGTS na modalidade produção de unidades habitacionais, Operações Coletivas, regulamentado pela Resolução do Conselho Curador do FGTS de n° 291/98, com as alterações da Resolução n° 460/2004, de 14 de dezembro de

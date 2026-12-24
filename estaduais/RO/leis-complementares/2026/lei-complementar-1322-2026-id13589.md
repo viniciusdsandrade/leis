@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 60 Disponibilização: 30/03/2026 Publicação: 30/03/2026
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI COMPLEMENTAR N° 1.322, DE 27 DE MARÇO DE 2026.
 
 Dispõe sobre a proposição, a transparência e a eventual execução das emendas parlamentares de comissão na lei orçamentária anual do estado de Rondônia, altera e revoga dispositivos da Lei n° 6.084, de 21 de julho de 2025.
@@ -42,8 +40,6 @@ III - a disponibilidade orçamentária e financeira; e
 IV - os critérios técnicos aplicáveis.
 
 #### CAPÍTULO II DA PROPOSIÇÃO DAS EMENDAS DE COMISSÃO
-
-Lei Complementar N° 1.322, DE 27 DE MARÇO DE 2026. (70556726) SEI 0020.003195/2026-59 / pg. 1
 
 **Art. 4°** As emendas de comissão serão aprovadas no âmbito das comissões permanentes da Alero, nos termos da legislação orçamentária.
 
@@ -91,11 +87,7 @@ IX - os dados de execução física da política pública.
 
 #### CAPÍTULO IV DA EXECUÇÃO DAS EMENDAS
 
-**Art. 8°** A eventual execução das programações decorrentes de emendas de comissão
-
-Lei Complementar N° 1.322, DE 27 DE MARÇO DE 2026. (70556726) SEI 0020.003195/2026-59 / pg. 2
-
-observará o disposto no art. 3°, parágrafo único.
+**Art. 8°** A eventual execução das programações decorrentes de emendas de comissão observará o disposto no art. 3°, parágrafo único.
 
 #### CAPÍTULO V DAS PARCERIAS COM ORGANIZAÇÕES DA SOCIEDADE CIVIL
 
@@ -129,11 +121,7 @@ IV - ao controle externo exercido pelo Tribunal de Contas do Estado de Rondônia
 
 **Art. 13.** A execução das programações decorrentes de emendas de comissão observará os princípios da legalidade, impessoalidade, moralidade, publicidade, eficiência e transparência.
 
-**Art. 14.** Fica autorizado o Poder Executivo a remanejar, a seu critério, até 1,0% (um por cento) da receita corrente líquida do exercício anterior ao do encaminhamento do Projeto a lei orçamentária anual para atender as indicações aprovadas por comissões permanentes da Alero, na forma do art. 43, § 1°,
-
-Lei Complementar N° 1.322, DE 27 DE MARÇO DE 2026. (70556726) SEI 0020.003195/2026-59 / pg. 3
-
-inciso III, da Lei federal n° 4.320, de 17 de março de 1964, que “Estatui Normas Gerais de Direito Financeiro para elaboração e controle dos orçamentos e balanços da União, dos Estados, dos Municípios e do Distrito Federal.”, sem incidir no limite estabelecido no art. 8°, caput, inciso I, da Lei n° 6.324, de 22 de janeiro de 2026, que “Estima a receita e fixa a despesa do estado de Rondônia para o exercício financeiro de 2026.”, ou outra que vier a substituí-la.
+**Art. 14.** Fica autorizado o Poder Executivo a remanejar, a seu critério, até 1,0% (um por cento) da receita corrente líquida do exercício anterior ao do encaminhamento do Projeto a lei orçamentária anual para atender as indicações aprovadas por comissões permanentes da Alero, na forma do art. 43, § 1°, inciso III, da Lei federal n° 4.320, de 17 de março de 1964, que “Estatui Normas Gerais de Direito Financeiro para elaboração e controle dos orçamentos e balanços da União, dos Estados, dos Municípios e do Distrito Federal.”, sem incidir no limite estabelecido no art. 8°, caput, inciso I, da Lei n° 6.324, de 22 de janeiro de 2026, que “Estima a receita e fixa a despesa do estado de Rondônia para o exercício financeiro de 2026.”, ou outra que vier a substituí-la.
 
 **Art. 15.** Fica autorizado o Poder Executivo a alterar as dotações orçamentárias, conforme o
 
@@ -164,11 +152,3 @@ Rondônia, 27 de março de 2026; 205° da Independência e 138° da República.
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 30/03/2026, às 10:53, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-Lei Complementar N° 1.322, DE 27 DE MARÇO DE 2026. (70556726) SEI 0020.003195/2026-59 / pg. 4
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 70556726 e o código CRC 28751EBD.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0020.003195/2026-59 SEI nº 70556726
-
-Lei Complementar N° 1.322, DE 27 DE MARÇO DE 2026. (70556726) SEI 0020.003195/2026-59 / pg. 5

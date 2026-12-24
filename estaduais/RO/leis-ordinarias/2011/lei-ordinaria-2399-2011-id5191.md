@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 2.399, de 03 de fevereiro de 2011
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 2399, DE 3 DE FEVEREIRO DE 2011.
 
 Declara de utilidade pública a Associação Profissional das Empregadas Domésticas e Lavadeiras de Jaru - ASPRODOLAJA.

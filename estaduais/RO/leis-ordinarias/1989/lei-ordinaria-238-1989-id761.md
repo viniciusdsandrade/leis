@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 238, de 06 de setembro de 1989
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N^ 238 , DE 06 DE SETEMBRO DE 1989.
 
 Concede reajuste de vencimentos , salários, cargos em comissão, fun ções de confiança, gratificações , proventos e pensões aos servidores da Administração Direta,Autarquias e Fundações do Poder Executivo, e dá outras providências.

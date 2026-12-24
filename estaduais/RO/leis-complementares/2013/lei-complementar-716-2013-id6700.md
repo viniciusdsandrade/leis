@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI COMPLEMENTAR N. 716 , DE 19 DE JUNHO DE 2013. Altera a redação do caput do artigo 53 e respectivos parágrafos, da Lei Complementar n. 94, de 3 novembro de 1993, que dispõe sobre o Código de Organização e Divisão Judiciária do Estado de Rondônia.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei Complementar:

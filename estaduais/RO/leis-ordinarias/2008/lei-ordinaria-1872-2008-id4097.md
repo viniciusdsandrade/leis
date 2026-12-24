@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 1872, DE 14 DE MARÇO DE 2008. Unifica, para efeito do transporte escolar, o calendário do início das aulas no primeiro e segundo semestre de cada ano letivo no Estado de Rondônia, no âmbito municipal e estadual, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:

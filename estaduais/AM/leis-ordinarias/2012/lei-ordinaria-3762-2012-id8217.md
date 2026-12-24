@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.762, de 30 de maio de 2012
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3762 de 30/05/2012
 
 DETERMINA que em todos os brinquedos e demais atrações existentes em parques de diversões em funcionamento no Estado do Amazonas sejam fixadas, em local visível para o público, placas informativas com dados sobre manutenção, vistoria técnica e eventuais riscos na utilização desses aparelhos e dá outras providências.
@@ -30,5 +28,3 @@ DETERMINA que em todos os brinquedos e demais atrações existentes em parques d
 **Art. 3º** - A fiscalização do cumprimento desta lei e a aplicação das penalidades competem ao Órgão Estadual de Defesa do Consumidor, ao Ministério Público à entidade municipal assemelhada formalmente conveniada.
 
 **Art. 4º** - Esta lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

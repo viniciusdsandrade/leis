@@ -13,10 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 716, de 06 de maio de 2014
 
-PODER LEGISLATIVO
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO Nº 716 de 06/05/2014 Ementa:
 
 APROVA a indicação dos nomes do Cel. QOPM R/R José Bernardo da Encarnação Neto e do Maj. QOPM Núbia do Carmo Brandão, para compor o 4.º Conselho Permanente de Disciplina (PMAM) como Presidente e 1.º Membro.
@@ -32,5 +28,3 @@ DECRETO LEGISLATIVO:
 DESIGNAR Órgão Membro Função Validade 4.º Conselho Permanente de Disciplina (PMAM) Cel. QOPM R/R José Bernardo da Encarnação Neto Presidente 27/01/2014 Maj. QOPM Núbia do Carmo Brandão 1.º Membro 27/01/2014
 
 **Art. 2.º** Este Decreto Legislativo entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Edifício José de Jesus Lins de Albuquerque, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

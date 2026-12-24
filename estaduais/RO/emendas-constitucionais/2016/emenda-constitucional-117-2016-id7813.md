@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 \
 
-Assembleia Legislativa do Estado de Rondônia
-
 EMENDA CONSTITUCIONAL N° 117/2016
 
 Acrescenta ao art. 88 da Constituição Estadual de Rondônia os incisos IX e X que incluem no rol de legitimados para propor Ação Direta de Inconstitucionalidade de lei ou ato normativo estadual ou municipal, em face desta Constituição, também as Comissões Permanentes e os Membros da Assembleia Legislativa.

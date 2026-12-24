@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.637, de 12 de janeiro de 2001
 
-PODER LEGISLATIVO
-
 LEI Nº 2637 de 12/01/2001
 
 AUTORIZA o Poder Executivo a instituir a UNIVERSIDADE DO ESTADO. ( Lei nº 2640, D.Of. nº 29626, de 05.04.01 - Dá nova redação a esta Lei).

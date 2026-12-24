@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.444, de 18 de setembro de 2023
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.444, DE 18 DE SETEMBRO DE 2023.
 
 ALTERA, na forma que especifica, a Lei nº 4.605, de 28 de maio de 2018, que “ESTABELECE as normas gerais para a realização de concurso público pela administração direta, autarquia e fundacional no Estado do Amazonas”.
@@ -30,5 +28,3 @@ DECRETA:
 **Art. 2º** O Poder Executivo poderá regulamentar esta Lei, estabelecendo as normas necessárias ao seu fiel cumprimento.
 
 **Art. 3º** Esta Lei entra em vigor após decorridos 30 (trinta) dias de sua publicação oficial.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.999, de 11 de novembro de 2019
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 4.999, DE 11 DE NOVEMBRO DE 2019.
 
 DISPÕE sobre o peso máximo do material escolar transportado por alunos da rede estadual pública e privada do Estado do Amazonas.
@@ -44,5 +42,3 @@ II – 10 % quando se tratar de ensino fundamental e médio.
 **Art. 7.º** O Poder Executivo regulamentará esta Lei.
 
 **Art. 8.º** Esta Lei entra em vigor no ano letivo subsequente à data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

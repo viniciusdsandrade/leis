@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 706, de 15 de julho de 2019
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 RESOLUÇÃO LEGISLATIVA N. 706, DE 11 DE JULHO DE 2019.
 
 INSTITUI a “Medalha de Mérito Ireyde Simonetti” pela defesa dos direitos da criança e do adolescente.
@@ -32,5 +30,3 @@ RESOLUÇÃO LEGISLATIVA:
 **Art. 3.º** As despesas decorrentes com o evento da entrega da “Medalha de Mérito Ireyde Simonetti” pela defesa da criança e do adolescente ocorrerão por rubrica consignada no orçamento do Poder Legislativo.
 
 **Art. 4.º** Esta Resolução entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

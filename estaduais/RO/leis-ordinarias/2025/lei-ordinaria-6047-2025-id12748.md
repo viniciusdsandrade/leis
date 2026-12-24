@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 103 Disponibilização: 04/06/2025 Publicação: 03/06/2025
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI N° 6.047, DE 3 DE JUNHO DE 2025.
 
 Altera o Anexo I - Anexo de Metas Fiscais da
@@ -36,14 +34,6 @@ Rondônia, 3 de junho de 2025; 204° da Independência e 137° da República.
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 03/06/2025, às 18:07, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0060825361 e o código CRC 9228FE5E.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.000368/2024-56 SEI nº 0060825361
-
-Lei N° 6.047, DE 3 DE JUNHO DE 2025. (0060825361) SEI 0035.000368/2024-56 / pg. 1
-
-Diário Oficial do Estado de Rondônia nº 103 Disponibilização: 04/06/2025 Publicação: 03/06/2025
 
 GOVERNO DO ESTADO DE RONDÔNIA Casa Civil - CASA CIVIL Diretoria Técnica Legislativa - CASACIVIL-DITELGAB
 
@@ -81,8 +71,6 @@ Defensoria Pública 1,47% 344.538,00
 
 Saúde - 12% - inciso II do Art. 77 da C.F. 2.812.558,00
 
-Adendo 0060833442 SEI 0035.000368/2024-56 / pg. 2
-
 Educação (complemento) - 25,6% - Art. 6.000.124,00 212 da C.F.
 
 Assistência Social - 0,05% da Rec. Tributária Líquida/ LDO 2024/ P. Único do Art. 204 11.719,00 da C.F.
@@ -117,14 +105,6 @@ Fonte: SEPOG, SEFIN, SEDUC, EMATER; junho/2025. Demonstrativo conforme Portarias
 
 Notas: 1. Aumento Permanente de Receita informada pela Secretaria de Finanças (SEFIN) resultante de estudos junto à SEGEP e SETIC, conforme Nota Técnica 10 (0053509522) em relação ao IRPF. 2. Redução de Despesa conforme estudos constantes nos processos SEI: (0035.006322/2024-41) e Redução Permanente de Despesa no âmbito da EMATER, considerando a desoneração de folha pelo plano de demissão voluntária e estudos apresentados, processo sei 0011.004521/2025-73 e extinção dos fundos PROLEITE e FUNCAFÉ. 3. Para o cálculo das Novas Despesas Obrigatórias de Caráter Continuado considerou-se o crescimento das despesas de pessoal em função de aprovação na Assembleia Legislava do Estado do Rondônia das leis que reestruturaram as carreiras do Poder Executivo. As carreiras consideradas para Reestruturação de Carreiras, sendo: Secretaria de Planejamento e Orçamento (SEPOG, R$ 9.693.441,00), e Contadoria Geral do Estado (COGES, R$ 10.198.400,92). 4. Do aumento permanente de receita, considerando uma destinação de 25,6%, tem-se o valor de 6.000.124,00 para lastrear uma parte dos reajustes dos professores, bem como dos técnicos e analistas da SEDUC (processos 0029.024902/2023-18 e 0029.023382/2023-26). 5. Valorização dos servidores da Assistência Técnica e Extensão Rural (EMATER) no valor de R$ 15.671.376,87. O processo contempla a estimativa da despesa para os próximos exercícios, conforme artigos 16 e 17 da LRF, bem como as medidas de compensação.
 
-Adendo 0060833442 SEI 0035.000368/2024-56 / pg. 3
-
 ..........................................................................................................................................................................” (NR)
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 03/06/2025, às 18:07, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0060833442 e o código CRC 7E55A101.
-
-Referência: Caso responda este(a) Adendo, indicar expressamente o Processo nº 0035.000368/2024-56 SEI nº 0060833442
-
-Adendo 0060833442 SEI 0035.000368/2024-56 / pg. 4

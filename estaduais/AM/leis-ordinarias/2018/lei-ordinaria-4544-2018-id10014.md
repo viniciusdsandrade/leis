@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.544, de 04 de janeiro de 2018
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.544, DE 4 DE JANEIRO DE 2018.
 
 INSTITUI o Dia da Educação, Conscientização e Orientação sobre a Fissura Lábio- Palatina, e dá outras providências.
@@ -40,5 +38,3 @@ V - estimular os profissionais de saúde a realizarem o diagnóstico precoce e a
 **Art. 3.º** Para o cumprimento do disposto nesta Lei, poderão ser realizadas parcerias com universidades, associações e conselhos representativos das categorias profissionais afetas ao tema, e ainda com outras entidades públicas ou privadas.
 
 **Art. 4.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444 www.ale.am.gov.br

@@ -16,7 +16,7 @@ baixado_em: 2026-10-15
 
 PORTARIA CGAUT/SUSEP nº 125, de 10 de AGOSTO de 2026
 
-O COORDENADOR-GERAL DA COORDENAÇÃO-GERAL DE AUTORIZAÇÕES DA SUPERINTENDÊNCIA DE SEGUROS PRIVADOS - CGAUT, no uso da competência subdelegada pelo Superintendente da Susep, por meio da Portaria nº 8.186, de 21 de julho de 2023, tendo em vista o disposto no inciso I do ar go 36 do Decreto-Lei nº 73, de 21 de novembro de 1966, com base nos incisos I e V do ar go 5º da Resolução CNSP nº 422, de 11 de novembro de 2021, e o que consta do processo Susep nº 15414.624239/2026-22, resolve:
+O COORDENADOR-GERAL DA COORDENAÇÃO-GERAL DE AUTORIZAÇÕES DA SUPERINTENDÊNCIA DE SEGUROS PRIVADOS - CGAUT, no uso da competência subdelegada pelo Superintendente da Susep, por meio da Portaria nº 8.186, de 21 de julho de 2023, tendo em vista o disposto no inciso I do artigo 36 do Decreto-Lei nº 73, de 21 de novembro de 1966, com base nos incisos I e V do artigo 5º da Resolução CNSP nº 422, de 11 de novembro de 2021, e o que consta do processo Susep nº 15414.624239/2026-22, resolve:
 
 **Art. 1º** Ficam homologadas as seguintes deliberações tomadas pelo acionista único de TRADITIO COMPANHIA DE SEGUROS, CNPJ nº 33.041.062/0001-09, com sede na cidade do Rio de Janeiro - RJ, nas assembleias gerais ordinária e extraordinária realizadas cumulativamente em 31 de março de 2026:
 

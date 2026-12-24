@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 2328, DE 14 DE JULHO DE 2010. Denomina de Rodovia Marcão Campagnolli a Rodovia RO 399, no trecho que liga o Município de Cerejeiras ao Município de Colorado D'Oeste.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:

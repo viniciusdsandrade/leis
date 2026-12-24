@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.729, de 21 de agosto de 2025
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.729, DE 21 DE AGOSTO DE 2025.
 
 INSTITUI diretrizes para criação do Programa Merenda Escolar Vegetariana nas escolas públicas do Estado do Amazonas.
@@ -34,5 +32,3 @@ DECRETA:
 **Art. 5º** As despesas decorrentes da execução desta Lei correrão por conta das dotações orçamentárias próprias, suplementadas se necessário.
 
 **Art. 6º** Esta Lei entra em vigor após decorridos 90 (noventa) dias da data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

@@ -39,15 +39,9 @@ Ante o exposto, diante das razões encimadas, é forçosa a implementação do p
 
 Certo de ser honrado com a elevada compreensão de Vossas
 
-Mensagem N° 162, DE 20 DE JULHO DE 2020. (0012472256) SEI 0005.253860/2020-56 / pg. 1
-
 Excelências e, consequentemente à pronta aprovação deste veto parcial, antecipo sinceros agradecimentos pelo imprescindível apoio, subscrevendo-me com especial estima e consideração.
 
-informando o código verificador 0012472256 e o código CRC 6D6C418E.
-
-Referência: Caso responda esta Mensagem, indicar expressamente o Processo nº SEI nº 0012472256
-
-Mensagem N° 162, DE 20 DE JULHO DE 2020. (0012472256) SEI 0005.253860/2020-56 / pg. 2
+informando o
 
 LEI COMPLEMENTAR N° 1.063, DE 20 DE JULHO DE 2020.
 
@@ -71,8 +65,4 @@ II - mensalidade instituída para custeio de tratamento odontológico, oftalmol�
 
 Palácio do Governo do Estado de Rondônia, em 20 de julho de 2020, 132° da República.
 
-informando o código verificador 0012472284 e o código CRC 460E9903.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº SEI nº 0012472284
-
-Lei Complementar N° 1.063, DE 20 DE JULHO DE 2020. (0012472284) SEI 0005.253860/2020-56 / pg. 3
+informando o

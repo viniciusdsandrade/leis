@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.260, de 17 de novembro de 2015
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 4260 de 17/11/2015
 
 DECLARA a Vila de Paricatuba como Patrimônio Histórico Cultural Imaterial do Estado do Amazonas, e dá outras providências.
@@ -24,5 +22,3 @@ DECLARA a Vila de Paricatuba como Patrimônio Histórico Cultural Imaterial do E
 **Parágrafo único.** Entende-se como Patrimônio Histórico Cultural Imaterial conhecimentos enraizados no cotidiano das comunidades; manifestações literárias, musicais, plásticas, cênicas e lúdicas; rituais e festas que marcam a vivência coletiva da religiosidade, do entretenimento e de outras práticas da vida social; além de mercados, feiras, santuários, praças e demais espaços onde se concentram e se reproduzem práticas culturais..
 
 **Art. 2.º** Esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

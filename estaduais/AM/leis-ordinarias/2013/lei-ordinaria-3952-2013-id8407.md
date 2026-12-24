@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.952, de 04 de novembro de 2013
 
-PODER LEGISLATIVO
-
 LEI Nº 3952 de 04/11/2013
 
 DISPÕE sobre a criação da Unidade de Pronto Atendimento - UPA 24h e Maternidade Enfermeira Celina Villacrez Ruiz, na estrutura organizacional da Secretaria de Estado de Saúde - SUSAM, e dá outras providências. (Republicada no D.O.E. n. 32.678 de 11.11.13)

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.725, de 17 de dezembro de 2018
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.725, DE 17 DE DEZEMBRO DE 2018.
 
 CONCEDE O Título de Cidadão do Amazonas ao Senhor CLOVES BARBOSA DE SIQUEIRA, delegatário do 6.º Cartório de Protesto de Títulos e Letras de Câmbio da Comarca de Manaus.
@@ -28,5 +26,3 @@ DECRETA:
 **Parágrafo único.** O Título, referido no caput deste artigo, será entregue em Sessão Especial da Assembleia Legislativa, que ocorrerá em dia e hora a serem definidas pela Mesa Diretora.
 
 **Art. 2.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444 www.ale.am.gov.br

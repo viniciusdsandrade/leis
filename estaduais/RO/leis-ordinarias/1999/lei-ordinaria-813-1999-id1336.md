@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 813, de 25 de junho de 1999
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 813 , DE 25 DE junho DE 1999.
 
 Denomina Policial DIVINO JOSÉ DE OLIVEIRA, o prédio da Segunda Delegacia de Polícia em Ariquemes.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 210, de 28 de novembro de 2014
 
-PODER LEGISLATIVO
-
 LEI PROMULGADA Nº 210 de 28/11/2014
 
 DISPÕE sobre a criação da Carteira de Identidade Funcional dos Servidores Públicos do Estado do Amazonas, conforme o disposto nesta Lei, e dá outras providências.

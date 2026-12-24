@@ -13,11 +13,7 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 5.387, de 11 de julho de 2022
 
-11/07/2022 22:20 SEI/ABC - 0030314466 - Lei
-
 Diário Oficial do Estado de Rondônia nº 130 Disponibilização: 12/07/2022 Publicação: 11/07/2022
-
-GOVERNADORIA - CASA CIVIL
 
 LEI N° 5.387, DE 11 DE JULHO DE 2022. Acrescenta dispositivo ao art. 1° da Lei n° 4.423, de 6 de dezembro de 2018.
 
@@ -38,9 +34,3 @@ Palácio do Governo do Estado de Rondônia, em 11 de julho de 2022, 134° da Rep
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 11/07/2022, às 14:42, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0030314466 e o código CRC 2DE1205E.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.070248/2022-10 SEI nº 0030314466
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=30527443&inf… 1/1

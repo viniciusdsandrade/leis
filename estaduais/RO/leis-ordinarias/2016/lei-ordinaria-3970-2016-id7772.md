@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 &£à
 
-GOVERNADORIA
-
 LEI N. 3.970 , DE 28 DE DEZEMBRO DE 2016.
 
 Estima a receita e fixa a despesa do Estado de Rondônia para o exercício financeiro de 2017.
@@ -57,8 +55,6 @@ Receitas de Contribuições Intra-Orçamentárias 222.965.828,00
 
 W
 
-GOVERNADORIA
-
 Outras Receitas Correntes Intra-Orçamentaria 21.320.232,00 TOTAL DAS RECEITAS 7.346.024.884,00
 
 **Art. 4°.** A despesa total, no mesmo valor da receita total, é fixada em R$ 7.346.024.884,00 (sete bilhões, trezentos e quarenta e seis milhões, vinte e quatro mil, oitocentos e oitenta e quatro reais), sendo:
@@ -97,8 +93,6 @@ Superintendência de Gestão dos Gastos Públicos Administrativos 95.961.989
 
 V Secretaria de Estado do Planejamento, Orçamento e Gestão i 266.162.952 1
 
-GOVERNADORIA
-
 Superintendência Estadual de Gestão de Pessoas 35.255.833 Superintendência Estadual de Compras e Licitação 8.852.369
 
 Secretaria de Estado de Finanças 169.016.702 Recursos Sob a Supervisão da SEFIN 270.000.000 Secretaria de Estado de Segurança, Defesa e Cidadania 814.023.895 Polícia Civil 8.100.000 Corpo de Bombeiro Militar 2.450.000 Polícia Militar 14.500.000 Superintendência de Polícia Técnico-Científica 1.500.000 Secretaria de Estado da Educação 1.194.926.191 Superintendência Estadual da Juventude, Cultura, Esporte e Lazer 15.626.539 Hospital de Base Doutor Ary Pinheiro 1.100.000 Complexo Hospitalar Regional de Caçoai 1.100.000 Hospital e Pronto Socorro João Paulo II 600.000 Policlínica Osvaldo Cruz 600.000 Superintendência de Estado de Políticas Sobre Drogas 7.159.789
@@ -110,8 +104,6 @@ Secretaria de Estado da Agricultura 32.960.098 Secretaria de Estado de Justiça 
 Fundo Previdenciário do IPERON 485.450.613 Fundo Previdenciário Capitalizado do IPERON 155.923.435 Fundo para Infraestrutura de Transporte e Habitação 138.193.408 Fundo de Desenvolvimento e Aperfeiçoamento da Administração 4.791.200 Tributária Fundo Especial de Reequipamento Policial 2.255.807 Fundo Especial do Corpo de Bombeiros Militar 16.808.276 Fundo Especial de Modernização e Reaparelhamento da Polícia 947.670 Militar do Estado Fundo estadual de prevenção, fiscalização e repressão de 300.000 entorpecentes Fundo Estadual de Saúde 974.324.225 Fundo Especial de Proteção Ambiental 10.992.561 Fundo de Apoio à Cultura do Café em Rondônia 67.500
 
 Fundo Estadual de Sanidade Animal 14.912.667 Fundo de Inv. e Apoio ao Programa de Desenvolvimento da 7.400.000 Pecuária Leiteira do Estado Fundo Penitenciário 3.685.520
-
-GOVERNADORIA
 
 Fundo Estadual de Combate e Erradicação da Pobreza de Rondônia 10.148.062 Fundo Estadual de Assistência Social 2.015.339 Fundo Estadual dos Direitos da Criança e do Adolescente 1.200.000 Fundações e Autarquias 658.896.737 Junta Comercial do Estado de Rondônia 8.903.440 Agência de Regulação de Serviços Públicos Delegados do Estado de 450.000 Rondônia Instituto de Previdência dos Servidores Públicos 33.143.314 Departamento Estadual de Estradas, Rodagem, Infraestrutura e 136.934.007 Serviços Públicos Departamento Estadual de Trânsito 214.655.113 Instituto Estadual de Educação Rural Abaitará 2.150.000 Centro de Medicina Tropical do Estado de Rondônia 600.000
 
@@ -130,8 +122,6 @@ TOTAL 7346.0lí4.884,00
 **Art. 7°.** A Secretaria de Estado de Planejamento, Orçamento e Gestão - SEPOG divulgará o Quadro de Detalhamento da Despesa - QDD, especificando para cada categoria de programação, no seu menor nível, os elementos de despesa, com os valores fixados no desdobramento da despesa previsto no artigo 5° desta Lei. %
 
 T
-
-GOVERNADORIA
 
 **§ 1°.** Nos termos do artigo 6o, da Portaria Interministerial n° 163, de 4 de maio de 2001 e o artigo 5o da Lei Estadual n. 3.864, de 21 de julho de 2016 - LDO 2017, a qual dispõe sobre a discriminação mínima da despesa na Lei Orçamentária até a modalidade de aplicação, a SEPOG, no âmbito do Poder Executivo, bem como os demais Poderes e unidades orçamentárias autônomas, por ato próprio, durante a execução orçamentária, promoverão os ajustes necessários ao Quadro de Detalhamento da Despesa, em nível de elemento, para atender as necessidades supervenientes.
 
@@ -154,8 +144,6 @@ GOVERNADORIA
 **Parágrafo único.** Se verificado, em 1° de dezembro de 2017, que os recursos orçamentários para pagamento dos precatórios expedido pelo Tribunal são superiores ao total dos depósitos a serem efetuados até o final do exercício financeiro, na forma do artigo 2o, §§1° e 2o da emenda à Constituição Federal n. 62, de 2009, fica o Poder Executivo autorizado a remanejar os recursos orçamentários alocados no Tribunal de Justiça para a cobertura de possíveis déficits orçamentários para pagamentos dedespesa com pessoal do Poder Executivo até o limite da diferença apurada. V
 
 ^:% T
-
-GOVERNADORIA
 
 **Art. 13.** O Poder Executivo tomará as medidas necessárias para manter os dispêndios compatíveis como comportamento da receita na forma do artigo 8° e 9o tia Lei Complementar Federal n. 101, de 04 de maio de 2000.
 

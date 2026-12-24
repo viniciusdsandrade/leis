@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.949, de 04 de outubro de 2019
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 4.949, DE 4 DE OUTUBRO DE 2019.
 
 INSTITUI, no Calendário Oficial do Estado do Amazonas, o mês Abril Marrom, dedicado à prevenção e combate aos diversos tipos de cegueira e à reabilitação de pessoas afetadas pela cegueira.
@@ -30,5 +28,3 @@ DECRETA:
 **Parágrafo único.** Para a efetivação dos objetos dispostos no caput deste artigo, o Poder Executivo Estadual está autorizado a elaborar ações sociais, realizadas, em conjunto ou isoladamente, por suas Secretarias.
 
 **Art. 3.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

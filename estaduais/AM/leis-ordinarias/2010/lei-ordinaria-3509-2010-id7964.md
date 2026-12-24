@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.509, de 20 de maio de 2010
 
-PODER LEGISLATIVO
-
 LEI Nº 3509 de 20/05/2010
 
 ALTERA, na forma que especifica, a remuneração dos Policiais e Bombeiros Militares do Estado do Amazonas, constante do Anexo Único da Lei n.º 2.986, de 25 de outubro de 2005. (De autoria do Poder Executivo)

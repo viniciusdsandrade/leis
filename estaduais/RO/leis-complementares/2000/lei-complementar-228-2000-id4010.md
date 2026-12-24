@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 228, de 31 de janeiro de 2000
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI COMPLEMENTAR N° 228 , DE 10 DE JANEIRO DE 2000.
 
 Dispõe sobre a criação do Sistema Próprio de Previdência Social dos Servidores Públicos Civis e Militares, Ativos e Inativos e dos Pensionistas do Estado de Rondônia e adota outras providências.

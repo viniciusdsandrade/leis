@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.643, de 26 de julho de 2011
 
-PODER LEGISLATIVO
-
 LEI Nº 3643 de 26/07/2011
 
 DISPÕE sobre a criação da Secretaria Executiva Adjunta de Infraestrutura na Secretaria de Estado de Produção Rural - SEPROR e ALTERA, na forma que especifica, a Lei Delegada n. 84, de 18 de maio de 2007, e dá outras providências.

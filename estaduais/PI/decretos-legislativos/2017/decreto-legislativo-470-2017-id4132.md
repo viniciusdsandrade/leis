@@ -17,8 +17,6 @@ baixado_em: 2026-10-15
 
 MAR DO COPALA ESTADO DO PIAUÍ
 
-ASSEMBLEIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 470 DE 11 DE JULHO DE 2017 Dispõe sobre a atribuição de Título de Cidadão Honorário Piauiense ao Coronel Engenheiro do Exército Brasileiro Alessandro da Silva.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ Faço saber que o Poder Legislativo, nos termos dos artigos 27, V "g' do Regimento Interno, aprovou e eu, em obediência ao disposto no art. 19, VI, I®¿ do mesmo Regimento, promulgo o seguinte

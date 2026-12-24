@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.939, de 30 de dezembro de 2004
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2939 de 30/12/2004
 
 INSTITUI o Fundo Estadual de Habitação – FEH e dá outras providências. (Decreto nº 24.828, D. Of. nº 30.565 de 24.02.05 – Regulamenta esta Lei) (TEXTO CONSOLIDADO no D. Of. nº 30.856 de 08.05.06, em função das alterações promovidas pelo
@@ -38,5 +36,3 @@ Decreto nº 25.757, de 23 de março de 2006).
 **Art. 8º** - Os recursos do Fundo instituído por esta Lei serão movimentados em conta específica, aberta em instituição financeira oficial.
 
 **Art. 9º** - Revogadas as disposições em contrário, esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

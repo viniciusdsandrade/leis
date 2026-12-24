@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 1555, DE 26 DE DEZEMBRO DE 2005. Autoriza o Poder Executivo a abrir crédito suplementar e criar elementos de despesas até o montante de R$ 297.200,00 em favor dos Recursos sob a Supervisão da SEPLAD - RS-SEPLAD e Secretaria de Estado do Esporte, da Cultura e do Lazer - SECEL.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:

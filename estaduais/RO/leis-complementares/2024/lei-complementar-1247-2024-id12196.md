@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 141 Disponibilização: 31/07/2024 Publicação: 31/07/2024
 
-GOVERNADORIA - CASA CIVIL
-
 LEI COMPLEMENTAR N° 1.247, DE 31 DE JULHO DE 2024.
 
 Institui as Superintendências Regionais de Educação, no âmbito da Secretaria de Estado da Educação - Seduc, altera e revoga dispositivos da Lei Complementar n° 680, de 7 de setembro de 2012, altera anexo da Lei Complementar n° 965, de 20 de dezembro de 2017, e revoga a Lei Complementar n° 829, de 15 de julho de 2015.
@@ -40,8 +38,6 @@ II - será classificada como Superintendência Regional de Educação II aquela 
 III - será classificada como Superintendência Regional de Educação III aquela que tiver o quantitativo de até 15 unidades escolares da rede pública estadual sob sua jurisdição.
 
 **Parágrafo único.** A classificação das Superintendências ocorrerá uma vez ao ano, com base no censo escolar.
-
-Lei Complementar N° 1.247, DE 31 DE JULHO DE 2024. (0051329839) SEI 0029.072934/2023-20 / pg. 1
 
 **Art. 5°** As Gerências de Execução da Política de Educação Escolar Indígena, tomando-se como critério o número de escolas de cada jurisdição, obedecerão à classificação do Anexo III, conforme a seguir:
 
@@ -74,8 +70,6 @@ VI - cumprir as exigências da Lei Estadual n° 2.928, de 19 de dezembro de 2012
 **§ 3°** Além dos requisitos previstos nos §§ 1° e 2° deste artigo, deverá ter correlação com a função desempenhada na origem, vedada a contratação, nomeação ou cedência de servidor que desempenha funções alheias ao previsto.
 
 **§ 4°** Os nomeados nos cargos mencionados neste artigo poderão dispensar os requisitos previstos no caput e nos §§ 1°, 2° e 3° até 31 de dezembro 2024, visando garantir a continuidade dos trabalhos e a transferência adequada das responsabilidades.
-
-Lei Complementar N° 1.247, DE 31 DE JULHO DE 2024. (0051329839) SEI 0029.072934/2023-20 / pg. 2
 
 **Art. 8°** Os cargos de Coordenador Pedagógico; Gerente de Apoio à Política de Alfabetização; Gerente de Execução da Política de Educação Básica; Gerente de Execução da Política de Inclusão e Diversidade Educacional; Gerente de Gestão Escolar, Informação e Documentação Educacional; Gerente de Mídias e Tecnologia Educacional; Gerente de Educação Física, Esporte, Arte e Cultura Escolar; Gerente de Execução da Política de Educação Escolar Indígena e Chefe de Núcleo de Apoio Pedagógico ao Baixo Madeira serão privativos dos profissionais do magistério, pertencentes ao quadro efetivo.
 
@@ -123,8 +117,6 @@ s) outras atividades de natureza congênere.
 
 II - no âmbito das Superintendências Regionais de Educação:
 
-Lei Complementar N° 1.247, DE 31 DE JULHO DE 2024. (0051329839) SEI 0029.072934/2023-20 / pg. 3
-
 .......................................................................................................................................................
 
 Art. 16............................................................................................................................................
@@ -153,11 +145,7 @@ V - Economista: orientar e assessorar a Secretaria de Estado da Educação e as 
 
 ......................................................................................................................................................
 
-**§ 4°** Ao Profissional da Educação Básica de Rede Pública Estadual em cumprimento de
-
-Lei Complementar N° 1.247, DE 31 DE JULHO DE 2024. (0051329839) SEI 0029.072934/2023-20 / pg. 4
-
-estágio probatório fica vedada a relotação, salvo nos casos destinados ao atendimento de vagas em aberto quando excedente naquela localidade, devidamente confirmada pela Superintendência Regional de Educação e autorizada pela Gerência de Recursos Humanos.
+**§ 4°** Ao Profissional da Educação Básica de Rede Pública Estadual em cumprimento de estágio probatório fica vedada a relotação, salvo nos casos destinados ao atendimento de vagas em aberto quando excedente naquela localidade, devidamente confirmada pela Superintendência Regional de Educação e autorizada pela Gerência de Recursos Humanos.
 
 ......................................................................................................................................................
 
@@ -193,8 +181,6 @@ II - a Lei Complementar n° 829, de 15 de julho de 2015.
 
 **Art. 16.** Esta Lei Complementar entra em vigor na data da sua publicação, observado o
 
-Lei Complementar N° 1.247, DE 31 DE JULHO DE 2024. (0051329839) SEI 0029.072934/2023-20 / pg. 5
-
 disposto no art. 14.
 
 Palácio do Governo do Estado de Rondônia, em 31 de julho de 2024, 136° da República.
@@ -215,15 +201,11 @@ de Buritis Jacinópolis Distrito de Rio Pardo Distrito de Rio Branco Cacoal Supe
 
 Superintendência Regional de Educação 7 Espigão D’Oeste de Espigão D’Oeste
 
-Lei Complementar N° 1.247, DE 31 DE JULHO DE 2024. (0051329839) SEI 0029.072934/2023-20 / pg. 6
-
 Distrito de Extrema Distrito de Vista Superintendência Regional de Educação 8 Alegre do Abunã de Extrema Distrito de Nova Califórnia Guajará-Mirim Nova Mamoré Superintendência Regional de Educação Distrito do Iata
 
 de Guajará-Mirim Distrito de Surpresa Distrito de Nova Dimensão Jaru Governador Jorge Teixeira Theobroma Distrito de Colina Superintendência Regional de Educação 10 Verde de Jaru Distrito de Santa Cruz da Serra Distrito de Tarilândia Distrito de Bom Jesus Ji-Paraná Alvorada do Oeste Presidente Médici Distrito de Nova Londrina Distrito de Nova Superintendência Regional de Educação 11 Colina de Ji-Paraná Distrito de Novo Riachuelo Distrito de Vila Bandeira Branca Distrito Estrela de Rondônia Machadinho do Superintendência Regional de Educação 12 Oeste de Machadinho do Oeste Vale do Anari Ouro Preto do Oeste Mirante da Serra Nova União Superintendência Regional de Educação Teixeirópolis
 
 de Ouro Preto do Oeste Urupá Vale do Paraíso Distrito de Rondominas
-
-Lei Complementar N° 1.247, DE 31 DE JULHO DE 2024. (0051329839) SEI 0029.072934/2023-20 / pg. 7
 
 Porto Velho Candeias do Jamari Itapuã do Oeste Distrito de Jaci Paraná Distrito de União Superintendência Regional de Educação Bandeirantes
 
@@ -240,8 +222,6 @@ Classificação das Superintendências Regionais de Educação
 Ordem Superintendência Regional de Educação I 1 Superintendência Regional de Educação de Porto Velho
 
 Ordem Superintendência Regional de Educação II 1 Superintendência Regional de Educação de Ariquemes 2 Superintendência Regional de Educação de Cacoal 3 Superintendência Regional de Educação de Cerejeiras
-
-Lei Complementar N° 1.247, DE 31 DE JULHO DE 2024. (0051329839) SEI 0029.072934/2023-20 / pg. 8
 
 4 Superintendência Regional de Educação de Guajará- Mirim
 
@@ -267,24 +247,12 @@ Gerência Superintendência Regional de Educação Gerência de Execução da Po
 
 ................................................................................................................................
 
-Lei Complementar N° 1.247, DE 31 DE JULHO DE 2024. (0051329839) SEI 0029.072934/2023-20 / pg. 9
-
 Superintendência Regional de Educação - Super, subordinada à Seduc
 
 Função Quant. Simbologia Superintendente Regional de Educação I 1 CDS-13 Superintendente Regional de Educação II 10 CDS-12 Superintendente Regional de Educação III 7 CDS-11 Coordenador Administrativo e Financeiro I 1 CDS-10 Coordenador de Recursos Humanos I 1 CDS-10 Coordenador Pedagógico I 1 CDS-10 Coordenador Administrativo e Financeiro II 10 CDS-09 Coordenador de Recursos Humanos II 10 CDS-09 Coordenador Pedagógico II 10 CDS-09 Coordenador Administrativo e Financeiro III 7 CDS-08 Coordenador de Recursos Humanos III 7 CDS-08 Coordenador Pedagógico III 7 CDS-08 Gerente Administrativo I 1 CDS-08 Gerente da Análise de Direitos e Vantagens I 1 CDS-08 Gerente de Acompanhamento do Planejamento e 1 CDS-08 Execução dos Repasses Financeiros I Gerente de Administração de Pessoal I 1 CDS-08 Gerente de Apoio à Política de Alfabetização I 1 CDS-08 Gerente de Contratação, Lotação e Movimentação 1 CDS-08 de Pessoal I Gerente de Educação Física, Esporte, Arte e 1 CDS-08 Cultura Escolar I Gerente de Execução da Política de Educação 1 CDS-08 Básica I Gerente de Execução da Política de Educação 1 CDS-08 Escolar Indígena I Gerente de Execução da Política de Inclusão e 1 CDS-08 Diversidade Educacional I Gerente de Fiscalização de Convênios e Fomentos 1 CDS-08 I Gerente de Gestão Escolar, Informação e 1 CDS-08 Documentação Educacional I Gerente de Mídias e Tecnologia Educacional I 1 CDS-08 Gerente Técnico I 1 CDS-08 Gerente Administrativo II 10 CDS-07 Gerente da Análise de Direitos e Vantagens II 10 CDS-07 Gerente de Acompanhamento do Planejamento e 10 CDS-07 Execução dos Repasses Financeiros II Gerente de Administração de Pessoal II 10 CDS-07
 
-Lei Complementar N° 1.247, DE 31 DE JULHO DE 2024. (0051329839) SEI 0029.072934/2023-20 / pg. 10
-
 Gerente de Apoio à Política de Alfabetização II 10 CDS-07 Gerente de Contratação, Lotação e Movimentação 10 CDS-07 de Pessoal II Gerente de Educação Física, Esporte, Arte e 10 CDS-07 Cultura Escolar II Gerente de Execução da Política de Educação 10 CDS-07 Básica II Gerente de Execução da Política de Inclusão e 10 CDS-07 Diversidade Educacional II Gerente de Execução da Política de Educação 6 CDS-07 Escolar Indígena II Gerente de Fiscalização de Convênios e Fomentos 10 CDS-07 II Gerente de Gestão Escolar, Informação e 10 CDS-07 Documentação Educacional II Gerente de Mídias e Tecnologia Educacional II 10 CDS-07 Gerente Técnico II 10 CDS-07 Gerente Administrativo III 7 CDS-06 Gerente da Análise de Direitos e Vantagens III 7 CDS-06 Gerente de Acompanhamento do Planejamento e 7 CDS-06 Execução dos Repasses Financeiros III Gerente de Administração de Pessoal III 7 CDS-06 Gerente de Apoio à Política de Alfabetização III 7 CDS-06 Gerente de Contratação, Lotação e Movimentação 7 CDS-06 de Pessoal III Gerente de Educação Física, Esporte, Arte e 7 CDS-06 Cultura Escolar III Gerente de Execução da Política de Educação 7 CDS-06 Básica III Gerente de Execução da Política de Educação 6 CDS-06 Escolar Indígena III Gerente de Execução da Política de Inclusão e 7 CDS-06 Diversidade Educacional III Gerente de Fiscalização de Convênios e Fomentos 7 CDS-06 III Gerente de Gestão Escolar, Informação e 7 CDS-06 Documentação Educacional III Gerente de Mídias e Tecnologia Educacional III 7 CDS-06 Gerente Técnico III 7 CDS-06 Chefe de Núcleo de Apoio Administrativo ao 1 CDS-03 Baixo Madeira Chefe de Núcleo de Apoio Pedagógico ao Baixo 1 CDS-03 Madeira Assessor VII 18 CDS-07
-
-Lei Complementar N° 1.247, DE 31 DE JULHO DE 2024. (0051329839) SEI 0029.072934/2023-20 / pg. 11
 
 Assessor III 18 CDS-03 TOTAL 357
 
 ” (NR) Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 31/07/2024, às 13:57, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0051329839 e o código CRC 6BD533C4.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0029.072934/2023-20 SEI nº 0051329839
-
-Lei Complementar N° 1.247, DE 31 DE JULHO DE 2024. (0051329839) SEI 0029.072934/2023-20 / pg. 12

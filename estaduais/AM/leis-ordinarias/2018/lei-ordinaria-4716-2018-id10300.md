@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.716, de 18 de dezembro de 2018
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.716, DE 18 DE DEZEMBRO DE 2018.
 
 OBRIGA hospitais, públicos ou particulares, a notificarem a polícia civil da internação de paciente que não possua identificação no âmbito do Estado do Amazonas.
@@ -41,5 +39,3 @@ IV - seja acometido por qualquer outra causa que lhe suprima, ainda que temporar
 **Art. 2.º** O Poder Executivo regulamentará a presente Lei no que couber.
 
 **Art. 3.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444 www.ale.am.gov.br

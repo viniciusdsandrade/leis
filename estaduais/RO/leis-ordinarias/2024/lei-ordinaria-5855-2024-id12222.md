@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 166 Disponibilização: 04/09/2024 Publicação: 04/09/2024
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.855, DE 4 DE SETEMBRO DE 2024. Autoriza o Poder Executivo a abrir crédito adicional suplementar por anulação, até o valor de R$ 106.000.000,00, em favor da unidade orçamentária Secretaria de Estado da Educação - Seduc.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -39,8 +37,6 @@ REMUNERAÇÃO DE 11.009.04.122.1015.2234 319011 1.500.0 21.000.000,00 PESSOAL AT
 
 REMUNERAÇÃO DE 11.025.26.122.1015.2234 319011 1.500.0 13.000.000,00 PESSOAL ATIVO E ENCARGOS SOCIAIS SECRETARIA DE ESTADO DO PLANEJAMENTO, 40.611.807,00 ORÇAMENTO E GESTÃO - SEPOG
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=54119125&inf… 1/4
-
 ATENDER A 13.001.04.122.1015.2091 SERVIDORES COM 339046 1.500.0 3.000.000,00 AUXÍLIOS
 
 REMUNERAÇÃO DE 13.001.04.122.1015.2234 319011 1.500.0 5.000.000,00 PESSOAL ATIVO E ENCARGOS SOCIAIS RESERVA DE 13.001.99.999.0000.9999 999999 1.500.0 32.611.807,00 CONTINGÊNCIA SECRETARIA DE ESTADO DO 3.000.000,00 DESENVOLVIMENTO AMBIENTAL - SEDAM
@@ -50,8 +46,6 @@ REMUNERAÇÃO DE 18.001.18.122.1015.2234 319011 1.500.0 3.000.000,00 PESSOAL ATI
 REMUNERAÇÃO DE 19.025.20.122.1015.2234 319011 1.500.0 1.500.000,00 PESSOAL ATIVO E ENCARGOS SOCIAIS 319013 1.500.0 800.000,00 SECRETARIA DE ESTADO DA ASSISTÊNCIA E DO 24.886.193,00 DESENVOLVIMENTO SOCIAL - SEAS FORTALECER O 23.001.08.244.2162.4068 DESENVOLVIMENTO 339032 1.500.0 5.155.750,25 SOCIECONÔMICO 339039 1.500.0 10.818.767,36 339048 1.500.0 8.911.675,39 SECRETARIA DE ESTADO DE OBRAS E 1.202.000,00 SERVIÇOS PÚBLICOS - SEOSP ATENDER A 27.001.15.122.1015.2091 SERVIDORES COM 339008 1.500.0 37.000,00 AUXÍLIOS 339046 1.500.0 100.000,00 339049 1.500.0 250.000,00 339093 1.500.0 15.000,00
 
 REMUNERAÇÃO DE 27.001.15.122.1015.2234 319011 1.500.0 300.000,00 PESSOAL ATIVO E ENCARGOS SOCIAIS 319016 1.500.0 300.000,00 319113 1.500.0 200.000,00 TOTAL R$ 106.000.000,00
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=54119125&inf… 2/4
 
 ## ANEXO II
 
@@ -65,12 +59,4 @@ ESTRUTURA E 16.001.12.366.2158.4049 FUNCIONAMENTO DA 339040 1.500.0 83.889,12 ED
 
 ESTRUTURA E 16.001.12.367.2158.4045 339040 1.500.0 534,57 FUNCIONAMENTO DA EDUCAÇÃO ESPECIAL 449052 1.500.0 1.422,45 TOTAL R$ 106.000.000,00
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=54119125&inf… 3/4
-
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 04/09/2024, às 12:38, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0052482209 e o código CRC 663C9EDB.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.005547/2024-80 SEI nº 0052482209
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=54119125&inf… 4/4

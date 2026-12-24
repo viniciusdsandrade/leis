@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 471, de 26 de junho de 2013
 
-Assembleia Legislativa do Estado de Rondônia.
-
 DECRETO LEGISLATIVO N° 471, DE 26 DE JUNHO DE 2013
 
 Concede Título Honorífico de Honra ao Mérito a Professora Úrsula Depeiza Maloney.

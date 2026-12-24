@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 i
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 LEI N° 1669, DE 13 DE SETEMBRO DE 2006.
 
 Dá nova redação ao capuí do artigo Io da Lei n° 1.592, de 31 de março de 2006.

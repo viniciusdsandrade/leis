@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.812, de 17 de julho de 2003
 
-PODER LEGISLATIVO
-
 LEI Nº 2812 de 17/07/2003
 
 INSTITUI o Sistema de Segurança contra Incêndio e Pânico em Edificações e Áreas de Risco e dá outras providências. (Decreto nº 24.054 – D.Of. nº 30.327 de 01.03.04 - Aprova o Regulamento do Sistema de Segurança Contra Incêndio, Instituído por esta Lei).

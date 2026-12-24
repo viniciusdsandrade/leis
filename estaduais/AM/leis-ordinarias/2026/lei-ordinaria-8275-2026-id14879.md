@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.275, de 20 de maio de 2026
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 8.275, DE 20 DE MAIO DE 2026.
 
 ALTERA a Lei Promulgada nº 241 de 2015, de 31 de março de 2015, que consolida a legislação relativa à pessoa com deficiência no Estado do Amazonas, para fins de instituir o dia Estadual das Pessoas com Deficiência PcD das Forças de Segurança do Estado do Amazonas.
@@ -29,5 +27,3 @@ LEI:
 XII – Dia Estadual das Pessoas com Deficiência PcD das Forças de Segurança do Estado do Amazonas, a ser comemorado, anualmente, no dia 13 de dezembro, no Estado do Amazonas”. (NR)
 
 **Art. 2º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

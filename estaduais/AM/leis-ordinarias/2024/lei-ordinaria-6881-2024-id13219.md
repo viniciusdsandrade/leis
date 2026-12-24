@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.881, de 16 de maio de 2024
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.881, DE 16 DE MAIO DE 2024.
 
 INSTITUI o Dia Estadual de Conscientização sobre a Doença de Osteogênese Imperfeita.
@@ -36,5 +34,3 @@ III – o apoio às atividades organizadas e desenvolvidas pela comunidade civil
 IV – a atenção às mínimas alterações, como a representação de diferentes graus de fragilidade óssea, fraturas sem causa aparente, ossos curvados, dentes escuros e frágeis, perda progressiva de audição, baixa estatura, dificuldade de locomoção e deformidades na coluna e na caixa torácica, que contribuem para o diagnóstico precoce da doença.
 
 **Art. 3º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

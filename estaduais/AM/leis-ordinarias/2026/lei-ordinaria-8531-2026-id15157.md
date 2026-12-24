@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.531, de 16 de setembro de 2026
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 8.531, DE 16 DE SETEMBRO DE 2026.
 
 INSTITUI a Semana Estadual do Esporte Comunitário no âmbito do Estado do Amazonas.
@@ -48,5 +46,3 @@ V – apoio a iniciativas de associações, escolas e projetos sociais voltados 
 **Art. 7º** A execução das ações previstas nesta Lei ocorrerá à conta de dotações orçamentárias próprias, consignadas no orçamento vigente, podendo ser suplementadas, se necessário.
 
 **Art. 8º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.355, de 14 de janeiro de 2025
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.355, DE 14 DE JANEIRO DE 2025.
 
 DISPÕE sobre obrigatoriedade de os estabelecimentos comerciais afixarem placas informativas acerca da data de validade dos produtos em promoção que estiverem próximos do vencimento.
@@ -34,5 +32,3 @@ DECRETA:
 **Art. 4º** O valor recolhido a título de multa será revertido ao Instituto de Defesa do Consumidor – PROCON/AM, a quem compete, no âmbito suas atribuições e competências legais, fiscalizar o cumprimento desta Lei e aplicar as sanções cabíveis em caso de descumprimento, respeitando os princípios do contraditório e da ampla defesa.
 
 **Art. 5º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

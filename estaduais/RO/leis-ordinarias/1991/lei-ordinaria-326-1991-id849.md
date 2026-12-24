@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 LEI Nº 326, DE 15 DE AGOSTO DE 1991. Fixa os vencimentos dos Desem bargadores do Tribunal de Jus-\* tiça do Estado de Rondônia.
 
 O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RON DÔNIA, Faço saber que a Assembléia Legislativa do Estado de Ron Silver donia decretou, o Governador do Estado de Rondonia sancionou, e eu da Presidente da Assembleia, nos termos do § 79 do Art. 42 nani Constituição Estadual, promulgo a seguinte Lei: Santos,

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.546, de 30 de setembro de 2026
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 8.546, DE 30 DE OUTUBRO DE 2026.
 
 MODIFICA a ementa e acrescenta dispositivos à Lei nº 5.149, de 2 de abril de 2020, que dispõe sobre a afixação de placas informativas sobre auxílio preventivo ao suicídio na Ponte Jornalista Phelippe Daou (Ponte Rio Negro).
@@ -36,5 +34,3 @@ DECRETA:
 **Art. 3º** O Poder Executivo poderá regulamentar esta Lei, estabelecendo as normas necessárias ao seu fiel cumprimento.
 
 **Art. 4º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

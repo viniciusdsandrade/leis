@@ -57,8 +57,6 @@ f) Piripiri, com 3 (três) Varas e 1 (um) Juizado Especial Cível, Criminal e da
 
 g) Oeiras, com 2 (duas) Varas e 1 (um) Juizado Especial Cível, Criminal e da Fazenda
 
-LEI COMPLEMENTAR 320 (0019493207) SEI 00010.009401/2025-72 / pg. 1
-
 h) Corrente, com 2 (duas) Varas e 1 (um) Juizado Especial Cível, Criminal e da Fazenda Pública agregado à Vara;
 
 i) São Raimundo Nonato, com 2 (duas) Varas e 1 (um) Juizado Especial Cível, Criminal e da Fazenda Pública;
@@ -103,8 +101,6 @@ c) quando pelo menos um dos imóveis envolvidos se destine à agricultura ou à 
 
 **§ 5º** A unidade prevista no inciso X deste artigo contará com o apoio técnico, material e operacional da Comissão Regional de Soluções Fundiárias e o do Núcleo de Regularização
 
-LEI COMPLEMENTAR 320 (0019493207) SEI 00010.009401/2025-72 / pg. 2
-
 Fundiária.
 
 **§ 6º** Sempre que necessário, o juiz requisitará apoio técnico ao Instituto de Terras do Piauí – INTERPI e/ou outros órgãos, mediante prévia celebração de Termo de Cooperação Técnica.
@@ -147,16 +143,8 @@ II - 2ª Vara, com competência para processar e julgar as ações cíveis em ge
 
 PALÁCIO DE KARNAK, em Teresina (PI), 04 de agosto de 2025.
 
-LEI COMPLEMENTAR 320 (0019493207) SEI 00010.009401/2025-72 / pg. 3
-
 (assinado eletronicamente) RAFAEL TAJRA FONTELES Governador do Estado do Piauí
 
 (assinado eletronicamente) IVANOVICK FEITOSA DIAS PINHEIRO Secretário de Governo
 
 Documento assinado eletronicamente por RAFAEL TAJRA FONTELES, Governador do Estado do Piauí, em 05/08/2025, às 14:03, conforme horário oficial de Brasília, com fundamento no Cap. III, Art. 14 do Decreto Estadual nº 18.142, de 28 de fevereiro de 2019.
-
-A autenticidade deste documento pode ser conferida no site https://sei.pi.gov.br/sei/controlador\_externo.php?acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código verificador 0019493207 e o código CRC 5361D703.
-
-Referência: Caso responda este Documento, indicar expressamente o Processo nº 00010.009401/2025-72 SEI nº 0019493207
-
-LEI COMPLEMENTAR 320 (0019493207) SEI 00010.009401/2025-72 / pg. 4

@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA
-
-GOVERNADORIA
-
 LEI NQ 322 DE 17 DE JULHO DE 1991.
 
 Dispõe sobre a construção de embriões, e/ou, pré-moldados habitacionais, para atender a população carente.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 205, de 28 de junho de 1993
 
-PODER LEGISLATIVO
-
 RESOLUÇÃO LEGISLATIVA Nº 205/1993 de 28/06/1993
 
 Ementa: CRIA o Cargo de Auditores Internos da Assembléia Legislativa do Estado do Amazonas e dá outras providências.

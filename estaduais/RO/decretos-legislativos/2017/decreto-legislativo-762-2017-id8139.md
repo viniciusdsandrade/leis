@@ -16,8 +16,6 @@ baixado_em: 2026-10-15
 
 Autor.lt'p· DIG· nQ.l~ D. Ó. n° )g4 de OOIlLJ@l~
 
-Assembleia Legislativa do Estado de Rondônia
-
 DECRETO LEGISLATIVO N° 762, DE 1° DE NOVEMBRO DE 2017.
 
 Concede a Medalha do Mérito Legislativo in memoriam ao Dom Gérard Jean Paul Roger Verdier.

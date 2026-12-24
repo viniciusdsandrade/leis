@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.442, de 14 de outubro de 2009
 
-PODER LEGISLATIVO
-
 LEI Nº 3442 de 14/10/2009
 
 CONCEDE reajuste, na forma e nos percentuais que especifica, aos Agentes Aquaviários, integrantes do Quadro de Pessoal da Superintendência Estadual de Navegação, Portos e Hidrovias – SNPH, e dá outras providências.

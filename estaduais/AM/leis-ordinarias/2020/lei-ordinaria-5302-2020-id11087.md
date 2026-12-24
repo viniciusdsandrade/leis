@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.302, de 04 de novembro de 2020
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.302, DE 4 DE NOVEMBRO DE 2020.
 
 INSTITUI o Dia Estadual do Musicoterapeuta.
@@ -30,5 +28,3 @@ DECRETA:
 **Art. 3.º** Para a consecução dos objetivos desta Lei, o Poder Executivo poderá buscar a colaboração de entidades que congreguem, a qualquer título, os profissionais de musicoterapia.
 
 **Art. 4.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

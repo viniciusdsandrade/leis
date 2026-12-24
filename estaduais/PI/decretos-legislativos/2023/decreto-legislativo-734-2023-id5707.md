@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 734, de 20 de junho de 2023
 
-PROPOSIÇÃO 2023/SEGOV-PI/SGI/PROTO-ALEPI-SEGOV Teresina/PI, 22 de
-
 DECRETO LEGISLATIVO Nº 734 DE 20 DE JUNHO DE 2023 Dispõe sobre a concessão do Título de Cidadania Piauiense à Senhora Ivaneide Assunção Tavares Rodrigues.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ, Faço saber que o Poder Legislativo, nos termos dos artigos 27, V “g” do Regimento Interno, aprovou e eu, em obediência ao disposto no art. 19, VI, “j” do mesmo Regimento, promulgo o seguinte:
@@ -28,14 +26,6 @@ DECRETO LEGISLATIVO
 **Art. 3º** Este Decreto entra em vigor na data de sua publicação. PALÁCIO PETRÔNIO PORTELLA, em Teresina (PI), 20 de junho de 2023.
 
 26/06/2023, às 11:16, conforme horário oficial de Brasília, com fundamento
-
-código verificador 8096673 e o código CRC 0AA57822.
-
-SEI nº 8096673
-
-SEGOV\_Proposição SEGOV-PI/SGI/PROTO-ALEPI-SEGOV 8096673 SEI 00010.005928/2023-66 / pg. 1
-
-EXPEDIENTE 2023/SEGOV-PI/SGI/PROTO-ALEPI-SEGOV Teresina/PI, 26 de
 
 OFÍCIO PRES. SGM Nº 149/2023
 
@@ -54,11 +44,3 @@ Atenciosamente
 (Assinado eletronicamente)
 
 26/06/2023, às 11:17, conforme horário oficial de Brasília, com fundamento
-
-código verificador 8136070 e o código CRC B16D46FE.
-
-SEGOV\_Expediente SEGOV-PI/SGI/PROTO-ALEPI-SEGOV 8136070 SEI 00010.005928/2023-66 / pg. 2
-
-SEI nº 8136070
-
-SEGOV\_Expediente SEGOV-PI/SGI/PROTO-ALEPI-SEGOV 8136070 SEI 00010.005928/2023-66 / pg. 3

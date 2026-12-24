@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.589, de 01 de setembro de 2021
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.589, DE 1.º DE SETEMBRO DE 2021.
 
 ALTERA a redação do § 1.º do art. 144 da Lei Promulgada n. 241, de 31 de março de 2015, que “Consolida a Legislação relativa à pessoa com deficiência no Estado do Emazonas, e dá outras providências”.
@@ -36,5 +34,3 @@ III – caso a oferta de vagas seja menor que 5 (cinco), deve-se somar a quantid
 IV – a gratuidade de inscrição é assegurada à pessoa com deficiência comprovadamente carente, desde que apresente comprovante atualizado na inscrição no Cadastro Único - CadÚnico, para programas sociais do Governo Federal.”
 
 **Art. 2.º** Esta Lei entra em vigor na data da sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

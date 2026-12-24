@@ -13,10 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 934, de 17 de dezembro de 2024
 
-GOVERNO DO ESTADO DO PIAUÍ SECRETARIA DE GOVERNO DO ESTADO DO PIAUÍ - SEGOV-PI SETOR DE PROTOCOLO ALEPI - SEGOV-PI Av. Antonino Freire, 1450 Palácio de Karnak - Bairro Centro, Teresina/PI, CEP 64001-140 Telefone: - http://www.pi.gov.br
-
-PROPOSIÇÃO 2025/SEGOV-PI/GAB/PROTO-ALEPI Teresina/PI, 15 de janeiro de 2025.
-
 DECRETO LEGISLATIVO Nº 934 DE 17 DE DEZEMBRO DE 2024 Dispõe sobre a concessão de Título de Cidadania Piauiense à Sra. Luiza Helena Trajano Inácio Rodrigues.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ, Faço saber que o Poder Legislativo, em conformidade com o dispositivo no
@@ -30,18 +26,6 @@ DECRETO LEGISLATIVO
 **Art. 2º** A entrega do Título será realizada na Assembleia Legislativa do estado do Piauí.
 
 **Art. 3º** Este Decreto Legislativo entra em vigor na data da sua publicação. PALÁCIO PETRÔNIO PORTELLA, em Teresina (PI), 17 de dezembro de 2024. Dep. FRANZÉ SILVA Presidente Documento assinado eletronicamente por Francisco José Alves da Silva - RG.641761-SSP-PI, Presidente da Assembleia Legislativa, em 16/01/2025, às 10:56, conforme horário oficial de Brasília, com fundamento no Cap. III, Art. 14 do Decreto Estadual nº 18.142, de 28 de fevereiro de 2019.
-
-A autenticidade deste documento pode ser conferida no site https://sei.pi.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código verificador 016161690 e o código CRC 89EC4852.
-
-SEGOV\_Proposição SEGOV-PI/GAB/PROTO-ALEPI 016161690 SEI 00010.000426/2025-19 / pg. 1
-
-SEI nº 016161690 00010.000426/2025-19
-
-SEGOV\_Proposição SEGOV-PI/GAB/PROTO-ALEPI 016161690 SEI 00010.000426/2025-19 / pg. 2
-
-GOVERNO DO ESTADO DO PIAUÍ SECRETARIA DE GOVERNO DO ESTADO DO PIAUÍ - SEGOV-PI SETOR DE PROTOCOLO ALEPI - SEGOV-PI Av. Antonino Freire, 1450 Palácio de Karnak - Bairro Centro, Teresina/PI, CEP 64001-140 Telefone: - http://www.pi.gov.br
-
-EXPEDIENTE 2025/SEGOV-PI/GAB/PROTO-ALEPI Teresina/PI, 16 de janeiro de 2025.
 
 OFÍCIO PRES. SGM Nº 009/2025
 
@@ -58,11 +42,3 @@ Assim, a fim de que possa o Cerimonial desta Casa Legislativa agendar a solenida
 Atenciosamente
 
 Dep. FRANZÉ SILVA Presidente Documento assinado eletronicamente por Francisco José Alves da Silva - RG.641761-SSP-PI, Presidente da Assembleia Legislativa, em 16/01/2025, às 10:56, conforme horário oficial de Brasília, com fundamento no Cap. III, Art. 14 do Decreto Estadual nº 18.142, de 28 de fevereiro de 2019.
-
-A autenticidade deste documento pode ser conferida no site https://sei.pi.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código verificador 016184816 e o código CRC 3BA0A7F4.
-
-SEGOV\_Expediente SEGOV-PI/GAB/PROTO-ALEPI 016184816 SEI 00010.000426/2025-19 / pg. 3
-
-SEI nº 016184816 00010.000426/2025-19
-
-SEGOV\_Expediente SEGOV-PI/GAB/PROTO-ALEPI 016184816 SEI 00010.000426/2025-19 / pg. 4

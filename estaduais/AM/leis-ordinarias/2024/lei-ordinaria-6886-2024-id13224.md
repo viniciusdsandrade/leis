@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.886, de 16 de maio de 2024
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.886, DE 16 DE MAIO DE 2024.
 
 DISPÕE sobre a criação do Selo Empresa Amiga da Saúde.
@@ -40,5 +38,3 @@ II – difundir a importância de ações efetivas nos espaços de trabalho para
 **Art. 5º** Cabe ao Poder Executivo, na forma de regulamento, definir a forma de concessão do Selo Empresa Amiga da Saúde.
 
 **Art. 6º** Esta Lei entra em vigor na data da sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

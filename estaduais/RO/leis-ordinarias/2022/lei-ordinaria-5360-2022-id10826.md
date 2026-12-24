@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 113 Disponibilização: 20/06/2022 Publicação: 17/06/2022
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.360, DE 17 DE JUNHO DE 2022.
 
 Altera e revoga dispositivos da Lei n° 1.353, de 12 de julho de 2004, revoga dispositivo da Lei n° 4.096 e da Lei n° 4.907, de 28 de junho de 2017.
@@ -54,11 +52,3 @@ Palácio do Governo do Estado de Rondônia, em 17 de junho de 2022, 134° da Rep
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 17/06/2022, às 14:33, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=29856947&in… 1/2
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0029686475 e o código CRC E5B1BAB8.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0037.068394/2022-08 SEI nº 0029686475
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=29856947&in… 2/2

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.100, de 21 de dezembro de 2022
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.100, DE 21 DE DEZEMBRO DE 2022.
 
 DISPÕE sobre a instituição do Programa de Incentivo à Prática de Futebol Feminino, no âmbito do Estado do Amazonas, e dá outras providências.
@@ -36,5 +34,3 @@ DECRETA:
 **Art. 5º** As despesas decorrentes da presente Lei correrão à conta de dotações orçamentárias próprias.
 
 **Art. 6º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 11, de 21 de dezembro de 1993
 
-PODER LEGISLATIVO
-
 LEI COMPLEMENTAR Nº 11/1993 de 21/12/1993
 
 Ementa: Dispõe sobre a Lei Orgânica do Ministério Público do Estado do Amazonas e dá outras providências. Republicada nº Diário 27.867 de 14.01.94

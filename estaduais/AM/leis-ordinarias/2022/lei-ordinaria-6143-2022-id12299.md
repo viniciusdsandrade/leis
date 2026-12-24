@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.143, de 27 de dezembro de 2022
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.143, DE 27 DE DEZEMBRO DE 2022.
 
 INSTITUI o Selo Amigo da Criança e do Adolescente no Estado do Amazonas.
@@ -50,5 +48,3 @@ título Amigo da Criança e do Adolescente e da chancela oficial, que poderá se
 **Art. 6º** As despesas decorrentes da execução desta Lei correrão à conta das dotações orçamentárias próprias, consignadas no orçamento vigente e suplementadas se necessário.
 
 **Art. 7º** Esta Lei entra em vigor na data de sua publicação
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 13, de 06 de dezembro de 1994
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI COMPLEMENTAR Nº 13/1994 de 06/12/1994
 
 Ementa: Altera dispositivos da Lei Complementar nº 011, de 17.12.93 e dá outras providências. (Errata Lei Complementar nº 013 D. Of. 20.12.94).
@@ -30,5 +28,3 @@ Parágrafo Único - Para candidatar-se à eleição para o cargo de Procura-dor-
 **§ 1º** - Vagando o cargo de Procurador-Geral de Justiça ou, concluído o período do mandato, assumirá, até o seu provimento regular, o membro mais antigo do Colégio de Procuradores de Justiça, que, de imediato, convocará os integrantes da carreira para dar início ao processo sucessório, na forma prevista no artigo 22, desta Lei”.
 
 **Art. 3º** - Esta Lei entrará em vigência na data de sua publicação, ficando revogadas as disposições em contrário, especialmente o artigo 360, da Lei Complementar Estadual nº 011, de dezembro de 1993.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

@@ -15,8 +15,6 @@ baixado_em: 2026-10-15
 
 ~/
 
-Assembleia Legislativa do Estado de Rondônia.
-
 DECRETO LEGISLATIVO N° 452, DE 20 DE DEZEMBRO DE 2012.
 
 Concede Medalha de Mérito Legislativo ao Senhor Leonildo Nery Rodrigues.

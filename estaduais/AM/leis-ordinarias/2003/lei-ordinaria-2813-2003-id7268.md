@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.813, de 18 de julho de 2003
 
-PODER LEGISLATIVO
-
 LEI Nº 2813 de 18/07/2003
 
 DISPÕE sobre a criação e instituição da Autarquia LOTERIA DO ESTADO DO AMAZONAS - LOTEAM, e dá outras providências.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 363, de 04 de outubro de 1988
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO Nº 363 de 04/10/1988
 
 Ementa:
@@ -42,5 +40,3 @@ Parágrafo Único - Os valores fixados na Tabela Anexa, terão validade a partir
 TABELA ANEXA
 
 MANDATÁRIO (Cz$) SUBSÍDIO (Cz$) REPRESENTAÇÕES (Cz$) DIÁRIA (Cz$) GOVERNADOR DO ESTADO 639.332,42 639.332,42 42.622,16 VICE-GOVERNADOR 447.531,25 447.531,25 29.835,42
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

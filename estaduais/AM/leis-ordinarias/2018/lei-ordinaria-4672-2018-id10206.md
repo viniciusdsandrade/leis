@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.672, de 23 de outubro de 2018
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.672, DE 23 DE OUTUBRO DE 2018.
 
 INSTITUI o Dia do Adventista no Estado do Amazonas.
@@ -31,5 +29,3 @@ LEI:
 **Parágrafo único.** A data, ora instituída, passará a constar do Calendário Oficial de Eventos do Estado do Amazonas.
 
 **Art. 3.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444 www.ale.am.gov.br

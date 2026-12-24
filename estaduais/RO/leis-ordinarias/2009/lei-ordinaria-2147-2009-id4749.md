@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 2.147, de 03 de setembro de 2009
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 2147, DE 3 DE SETEMBRO DE 2009.
 
 Obriga os hospitais públicos ou particulares a comunicarem à delegacia de polícia mais próxima, os casos de atendimentos de mulheres com suspeita de aborto, realizados em seus prontos-socorros.

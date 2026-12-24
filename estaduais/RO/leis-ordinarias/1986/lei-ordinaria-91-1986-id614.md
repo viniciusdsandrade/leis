@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 91, de 07 de janeiro de 1986
 
-GOVERNADORIA
-
 LEI N? 91 DE 07 DE JANEIRO DE 1986
 
 Autoriza o Poder Executivo a contrair empréstimo e prestar caução ou penhor junto ao Tesou ro Nacional, no montante de US$ 40,000,000, para fins que especifica.

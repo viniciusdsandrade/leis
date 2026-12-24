@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.951, de 04 de outubro de 2019
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 4.951, DE 4 DE OUTUBRO DE 2019.
 
 INSTITUI a Semana Estadual de Prevenção da Gravidez na Adolescência, que dispõe sobre políticas públicas que previnam a gravidez na adolescência.
@@ -38,5 +36,3 @@ III – a disseminação de informações que contribuam para a redução da gra
 **Art. 4.º** As ações voltadas para a prevenção da gravidez na adolescência não devem ficar restritas apenas à Semana, ora instituída, mas deve se protrair no tempo, através de políticas públicas, de caráter permanente, de esclarecimentos, notadamente, nas escolas públicas e particulares do Estado do Amazonas.
 
 **Art. 5.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

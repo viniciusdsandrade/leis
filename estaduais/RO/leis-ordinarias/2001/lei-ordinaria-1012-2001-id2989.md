@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 LEI N° 1012, DE 01 DE OUTUBRO DE 2001. Matéria vetada pelo Governador do Estado e mantido o texto pela Assembléia Legislativa, do Projeto de Lei que "Acrescenta parágrafo ao artigo 3° da Lei n° 749, de 04 de novembro de 1997". A Assembléia Legislativa do Estado de Rondônia manteve, e eu, Natanael Silva, Presidente da Assembléia Legislativa, nos termos do § 7° do artigo 42 da Constituição Estadual, promulgo a seguinte Lei:
 
 **Art. 1°.** Fica acrescido o § 4° ao artigo 3° da Lei n° 749, de 04 de novembro de 1997, com a seguir- te redação: "Art. 3°

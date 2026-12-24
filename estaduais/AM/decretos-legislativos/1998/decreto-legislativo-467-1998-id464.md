@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 467, de 20 de agosto de 1998
 
-PODER LEGISLATIVO
-
 DECRETO LEGISLATIVO Nº 467 de 20/08/1998
 
 Ementa:

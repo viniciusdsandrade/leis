@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 381, de 31 de maio de 2017
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI PROMULGADA N. 381, DE 31 DE MAIO DE 2017.
 
 DISPÕE sobre a obrigação de o Poder Público Estadual fornecer informações relativas a obras públicas em execução às Câmaras dos Municípios interessados.
@@ -39,5 +37,3 @@ V - memorial descritivo.
 **Art. 2.º** A entrega dos documentos enumerados não exclui o direito de acesso à informação requisitada pelas Câmaras Municipais, bem como de eventuais aditivos aos projetos.
 
 **Art. 3.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444, CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

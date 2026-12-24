@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 229 Disponibilização: 02/12/2022 Publicação: 01/12/2022
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.466, DE 1° DE DEZEMBRO DE 2022. Autoriza o Poder Executivo a abrir crédito adicional suplementar por excesso de arrecadação e crédito adicional suplementar por anulação, até o valor de R$ 699.565,77.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -43,8 +41,6 @@ CRÉDITO ADICIONAL SUPLEMENTAR POR EXCESSO DE ARRECADAÇÃO
 
 SECRETARIA DE ESTADO 699.565,77
 
-https://sei.sistemas.ro.gov.br/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=34556438&infra\_… 1/3
-
 DE FINANÇAS - SEFIN ASSEGURAR A MANUTENÇÃO 14.001.04.122.1015.2087 339039 0223 699.565,77 ADMINISTRATIVA DA UNIDADE
 
 ## ANEXO II
@@ -65,14 +61,8 @@ SECRETARIA DE ESTADO 699.565,77 DE FINANÇAS - SEFIN ASSEGURAR A MANUTENÇÃO 14
 
 CRÉDITO ADICIONAL SUPLEMENTAR POR ANULAÇÃO
 
-RECURSOS SOB A 699.565,77 https://sei.sistemas.ro.gov.br/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=34556438&infra\_… 2/3
+RECURSOS SOB A 699.565,77
 
 SUPERVISÃO DA SEFIN - RS- SEFIN ASSEGURAR RECURSOS 14.002.28.846.0000.0130 PARA PAGAMENTO DO 339047 0223 699.565,77 PASEP
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 01/12/2022, às 16:39, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0034090313 e o código CRC 15793F1D.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.069307/2022-41 SEI nº 0034090313
-
-https://sei.sistemas.ro.gov.br/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=34556438&infra\_… 3/3

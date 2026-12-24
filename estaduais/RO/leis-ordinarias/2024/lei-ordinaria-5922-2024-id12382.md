@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 232 Disponibilização: 11/12/2024 Publicação: 11/12/2024
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.922, DE 10 DE DEZEMBRO DE 2024. Institui a Campanha de Conscientização sobre as Doenças Ocultas, dispõe sobre a utilização do Cordão de Girassol e dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -68,7 +66,3 @@ Palácio do Governo do Estado de Rondônia, em 10 de dezembro de 2024, 137° da 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 11/12/2024, às 14:22, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0055332951 e o código CRC 4C71671F.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.005908/2024-45 SEI nº 0055332951

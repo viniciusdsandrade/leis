@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.110, de 28 de dezembro de 2006
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3110 de 28/12/2006
 
 ALTERA, na forma que especifica, a Lei n° 3.106, de 21 de dezembro de 2006, que estima a receita e fixa a despesa do Estado para o exercício financeiro de 2007.
@@ -28,5 +26,3 @@ ALTERA, na forma que especifica, a Lei n° 3.106, de 21 de dezembro de 2006, que
 **Art. 3°** - Revogam-se as disposições em contrário.
 
 **Art. 4°** - Esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

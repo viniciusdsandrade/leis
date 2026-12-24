@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Emenda a CE nº 36, de 16 de dezembro de 1999
 
-PODER LEGISLATIVO
-
 EMENDA A CE Nº 36 de 16/12/1999
 
 Republicada no Diário Oficial nº 29.325 de 10/01/2000 Errata no Diário Oficial nº 29.794 de 17/12/2001

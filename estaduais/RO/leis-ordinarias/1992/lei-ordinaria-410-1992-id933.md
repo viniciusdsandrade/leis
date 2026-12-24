@@ -143,8 +143,6 @@ li \
 
 l \\s J
 
-GOVERNADORIA
-
 D | | || g
 
 ||||g i||
@@ -160,8 +158,6 @@ Recepcionista de Gabinete 05 F.G.-2 54 .579,00
 Motorista de Gabinete II 03 F.G.-l 36 .386,00
 
 Agente Oper. de Trânsito 12 F.G.-l 36 .386,00
-
-GOVERNADORIA
 
 D | | || g
 
@@ -194,8 +190,6 @@ CC-03 132 275,00 150% 330.687,00
 CC-02 115 919,00 150% 289.797,00
 
 CC-01 109 299,00 150% 273.247,00
-
-GOVERNADORIA
 
 DETRAN
 

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.303, de 18 de dezembro de 2015
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 4303 de 18/01/2016
 
 ESTABELECE o dia 10 de julho para comemoração da abolição da escravatura no Estado do Amazonas.
@@ -24,5 +22,3 @@ ESTABELECE o dia 10 de julho para comemoração da abolição da escravatura no 
 **Parágrafo único.** Serão realizadas palestras, seminários, sessões especiais e programações que demonstrem a importância dos negros na construção da cultura no Estado do Amazonas.
 
 **Art. 2.º** Esta Lei entra em vigor a partir da data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

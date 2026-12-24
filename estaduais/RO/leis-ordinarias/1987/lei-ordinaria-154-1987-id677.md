@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 -v
 
-GOVERNO DO ESTADO DE RONDÔNIA
-
 LEI N9 154 DE 27 DE MAIO DE 19 87
 
 Dispõe sobre a criação do Quadro Permanente e Tabela de Cargos e Sala rios, os Cargos em Comissão, Tabela de Vencimento dos Cargos em Comis\_ são e Tabela de Gratificação Espe ciai por função do Instituto de Pre vidência dos Servidores Públicos do Estado de Rondônia - IPERON.

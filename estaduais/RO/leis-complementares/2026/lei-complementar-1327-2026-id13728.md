@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 65 Disponibilização: 07/04/2026 Publicação: 06/04/2026
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI COMPLEMENTAR N° 1.327, DE 6 DE ABRIL DE 2026. Altera a Tabela 02 do Anexo II-A da Lei Complementar n° 1.056, de 26 de fevereiro de 2020, que “Estabelece a Estrutura Organizacional Político-Administrativa da Assembleia Legislativa do Estado de Rondônia.”.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei Complementar:
@@ -42,7 +40,3 @@ Rondônia, 6 de abril de 2026; 205° da Independência e 138° da República.
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 06/04/2026, às 23:40, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 70895705 e o código CRC DA8857BE.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0005.001824/2026-02 SEI nº 70895705

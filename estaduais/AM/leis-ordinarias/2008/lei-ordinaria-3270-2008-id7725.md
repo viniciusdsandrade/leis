@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.270, de 09 de julho de 2008
 
-PODER LEGISLATIVO
-
 LEI Nº 3270 de 09/07/2008
 
 MODIFICA dispositivos da Lei n.º 2.826, de 29 de setembro de 2003, que “Regulamenta a Política Estadual de Incentivos Fiscais e Extrafiscais, e dá outras providências”.

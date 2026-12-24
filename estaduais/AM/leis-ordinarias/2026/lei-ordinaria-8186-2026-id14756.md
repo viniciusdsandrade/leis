@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.186, de 10 de abril de 2026
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 8.186, DE 10 DE ABRIL DE 2026.
 
 DISPÕE sobre o atendimento psicológico e assistencial às famílias e aos sobreviventes vítimas de acidentes de trânsito no âmbito do Estado Amazonas.
@@ -32,5 +30,3 @@ DECRETA:
 **Art. 3º** Em toda notificação de acidente de trânsito com vítimas fatais e sobreviventes, os órgãos competentes poderão realizar buscas ativas para localizar as famílias e os sobreviventes, a fim de garantir-lhes o atendimento psicológico adequado.
 
 **Art. 4º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.478, de 05 de maio de 2025
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.478, DE 5 DE MAIO DE 2025.
 
 REAJUSTA o valor do auxílio instituído pela Lei nº 1.735, de 14 de novembro de 1985, e dá outras providências.
@@ -28,5 +26,3 @@ DECRETA:
 **Art. 2º** As despesas decorrentes da execução desta Lei correrão à conta das dotações específicas consignadas no Orçamento do Poder Executivo para a Secretaria de Estado de Administração e Gestão – SEAD.
 
 **Art. 3º** Esta Lei entra em vigor na data de sua publicação, retroagindo seus efeitos a 1º de janeiro de 2025.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 253 Disponibilização: 05/01/2021 Publicação: 30/12/2020
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 4.938, DE 30 DE DEZEMBRO DE 2020. Estima a receita e fixa a despesa do Estado de Rondônia para o exercício financeiro de 2021.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte Lei:
@@ -62,8 +60,6 @@ ALIENAÇÃO DE BENS 424.192,00
 AMORTIZAÇÕES DE EMPRÉSTIMOS -
 
 TRANSFERÊNCIAS DE CAPITAL 150.811.037,00
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17226767&infra\_s… 1/8
 
 CATEGORIA ECONÔMICA PREVISÃO INICIAL
 
@@ -113,8 +109,6 @@ JUDICIÁRIO TOT 656.522.230,00 0,00 196.834.825,00 40.611.000,00 0,00 0,00
 
 FIS 501.918.906,00 0,00 196.834.825,00 40.611.000,00 0,00 0,00
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17226767&infra\_s… 2/8
-
 PESSOAL E JUROS E OUTRAS INVERSÕES AMORTIZAÇÃO RE PODER, ÓRGÃO ESFERA ENCARGOS ENCARGOS DESPESAS INVESTIMENTOS FINANCEIRAS DA DÍVIDA CON SOCIAIS DA DÍVIDA CORRENTES
 
 SEG 154.603.324,00 0,00 0,00 0,00 0,00 0,00
@@ -147,7 +141,7 @@ TOT 153.118.707,00 0,00 68.065.573,00 3.768.604,00 0,00 0,00 21.000 SECRETARIA D
 
 TOT 31.631.821,00 0,00 48.943.678,00 4.780.626,00 0,00 0,00 23.000 SECRETARIA DE ESTADO DE SEG 31.631.821,00 0,00 48.943.678,00 4.780.626,00 0,00 0,00 ASSISTÊNCIA SOCIAL FIS 0,00 0,00 0,00 0,00 0,00 0,00
 
-27.000 SEC. DE EST. TOT 2.904.452,00 0,00 2.089.060,00 2.506.488,00 0,00 0,00 DE OBRAS E SERV PÚBLICOS https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17226767&infra\_s… 3/8
+27.000 SEC. DE EST. TOT 2.904.452,00 0,00 2.089.060,00 2.506.488,00 0,00 0,00 DE OBRAS E SERV PÚBLICOS
 
 PESSOAL E JUROS E OUTRAS INVERSÕES AMORTIZAÇÃO RE PODER, ÓRGÃO ESFERA ENCARGOS ENCARGOS DESPESAS INVESTIMENTOS FINANCEIRAS DA DÍVIDA CON SOCIAIS DA DÍVIDA CORRENTES
 
@@ -210,8 +204,6 @@ TOTAL SEGURIDADE 1.155.750.231,00 0,00 647.242.858,00 34.637.173,00 0,00 0,00 35
 11.026 AG. REG. SERV. PÚBL. DEL. DO EST. DE RO 1.461.958,00 441.620,00 1.903.578,00
 
 11.033 FUNDAÇÃO RONDÔNIA 4.294.088,00 504.292,00 4.798.380,00
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17226767&infra\_s… 4/8
 
 ÓRGÃO, UNIDADE ORÇAMENTÁRIA TESOURO OUTRAS FONTES TOTAL
 
@@ -293,8 +285,6 @@ https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web
 
 18.001 SECRET. DESENVOLVIMENTO AMBIENTAL 30.000.000,00 9.426.506,00 39.426.506,00
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17226767&infra\_s… 5/8
-
 ÓRGÃO, UNIDADE ORÇAMENTÁRIA TESOURO OUTRAS FONTES TOTAL
 
 18.011 FUNDO ESPECIAL DE PROTEÇÃO AMBIENTAL 11.838.312,00 11.838.312,00
@@ -361,8 +351,6 @@ Total Geral 5.659.900.849,00 2.960.258.865,00 8.620.159.714,00
 
 **§ 1°** Considerando o artigo 6° da Portaria Interministerial n° 163, de 4 de maio de 2001 e o Art. 9° do Projeto de Lei de Diretrizes Orçamentárias para o Exercício de 2021, encaminhado à Assembleia Legislativa do Estado de Rondônia através da Mensagem n° 71, de 15 de abril de 2020, a qual dispõe sobre a discriminação mínima da despesa na Lei Orçamentária até a modalidade de aplicação, a SEPOG, no âmbito do Poder Executivo, bem como os demais Poderes e Unidades Orçamentárias Autônomas, por ato próprio, durante a execução orçamentária, promoverão os ajustes necessários ao Quadro de Detalhamento da Despesa, em nível de elemento, para atender as necessidades supervenientes.
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17226767&infra\_s… 6/8
-
 **§ 2°** Inclui-se no disposto do § 1° deste artigo os ajustes entre as fontes de recursos próprios e de contrapartida, assim como os ajustes entre o Grupo de Fonte de Recursos, quando destinados à adequação da identificação dos recursos do exercício corrente e de exercícios anteriores, observado o agrupamento correspondente e a disponibilidade financeira.
 
 **Art. 8°** No curso da execução orçamentária fica autorizado o remanejamento de dotações orçamentárias, previstos no inciso III do §1° do artigo 43 da Lei Federal n° 4.320, de 1964, de uma mesma ação ou de uma ação para outra, de uma mesma categoria econômica e ainda de uma categoria econômica para outra, dentro da mesma unidade orçamentária, até o limite de 20% (vinte por cento) da dotação da Unidade Orçamentária, devendo ser preservada as dotações para execução das despesas decorrentes de Emendas Parlamentares.
@@ -407,12 +395,4 @@ Emendas Parlamentares, aprovadas pelo Poder Legislativo, mediante Ofício do aut
 
 Palácio do Governo do Estado de Rondônia, em 30 de dezembro de 2020, 133° da República.
 
-MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 30/12/2020, às 18:24, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17226767&infra\_s… 7/8
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0015395793 e o código CRC FCA2916D.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.308420/2020-96 SEI nº 0015395793
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17226767&infra\_s… 8/8
+MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 30/12/2020, às 18:24, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 351, de 20 de dezembro de 1991
 
-GOVERNO DO ESTADO DE RONDÔNIA
-
 f GOVERNADORIA
 
 LEI NQ 351 DE 20 DE DEZEMBRO DE 1991.

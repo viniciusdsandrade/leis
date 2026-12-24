@@ -49,8 +49,6 @@ VI - garantir acesso à educação par^osjHhos menores que perderem o sustento f
 
 I
 
-GOVERNADORIA
-
 VII - apoiar programas pedagógicos relacionados com o trabalho de readaptação social e profissional das vítimas;
 
 VIII - promover a publicação periódica de esclarecimento ao público sobre este programa de proteção e auxílio às vítimas de violência;
@@ -82,8 +80,6 @@ VI - assistência jurídica.
 **Art. 6o** A Secretaria de Estado da Segurança, Defesa e Cidadania destacará, no âmbito dos quadros efetivos dos órgãos que a integram, os recursos humanos necessários para prestação dos serviços conforme dispõe esta Lei.
 
 **Parágrafo único.** Os conselhos estaduais) vinculados a Secretaria de Estado da Segurança, Defesa e Cidadania serão cientificados deste programa/e poderão atuar em conjunto para o cumprimento desta Lei, em forma de colaboração, bem como fentidaaes que atuam com atendimento humanitário sem fins lucrati vos.
-
-GOVERNADORIA
 
 **Art. 7o** As despesas com a execução desta Lei correrão à conta de dotações próprias da Secretaria de Estado da Segurança, Defesa e Cidadania, consignadas no orçamento vigente e suplementadas, se neces sário, devendo as previsões futuras destinar recursos especificados para o seu fiel cumprimento.
 

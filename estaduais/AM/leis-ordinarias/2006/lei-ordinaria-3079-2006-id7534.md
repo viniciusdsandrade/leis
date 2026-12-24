@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.079, de 02 de agosto de 2006
 
-PODER LEGISLATIVO
-
 LEI Nº 3079 de 02/08/2006
 
 DISPÕE sobre o combate à prática de discriminação em razão de orientação sexual do indivíduo, a aplicação das penalidades decorrentes e dá outras providências. (Reproduzida no D.Of. nº 30.941 de 12.09.06)

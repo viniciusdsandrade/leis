@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.555, de 10 de junho de 2025
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.555, DE 10 DE JUNHO DE 2025. DISPÕE sobre a comprovação de matrícula e frequência escolar dos atletas com idade inferior ou igual a 18 (dezoito) anos que tenham vínculo contratual com entidades desportivas.
 
 A ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
@@ -48,5 +46,3 @@ IV – encaminhamento da denúncia da entidade à Federação Desportiva de Atle
 **Art. 6º** Fica revogada a Lei nº 3551, de 20 de agosto de 2010.
 
 **Art. 7º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

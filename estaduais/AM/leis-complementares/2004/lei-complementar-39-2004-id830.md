@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 39, de 29 de dezembro de 2004
 
-PODER LEGISLATIVO
-
 LEI COMPLEMENTAR Nº 39/2004 de 29/12/2004
 
 Ementa: MODIFICA o artigo 178 da Lei Complementar nº 19, de 29 de dezembro de 1997 – Código Tributário do Estado do Amazonas, na parte referente à tabela Taxa de Segurança Pública - DETRAN.

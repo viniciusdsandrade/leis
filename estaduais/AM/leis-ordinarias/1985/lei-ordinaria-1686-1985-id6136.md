@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.686, de 20 de junho de 1985
 
-PODER LEGISLATIVO
-
 LEI Nº 1686 de 20/06/1985
 
 ALTERA dispositivos das Lei nºs 1503, de 30 de dezembro de 1981, 1.323 de 28, de dezembro de 1978, Cria cargos em comissão e dá outras providências.

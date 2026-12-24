@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 LEI N9 557, DE 08 DE ABRIL DE 1994.
 
 Matéria vetada pelo Governador do Estado e mantida pela Assembléia Legislativa, do Projeto de Lei que "Assegura as pessoas reconhecidamente pobres a gratuidade para obtenção das certidões de nascimento e de óbito, e dá outras providências".

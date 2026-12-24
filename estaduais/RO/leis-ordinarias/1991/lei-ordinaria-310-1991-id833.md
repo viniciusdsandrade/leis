@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA
-
 LEI N° 310 1991. MAIO DE DE 17 DE Altera Tabela de Vencimentos do Pes soal da Administração Direta do PO der Executivo, e dá outras providên cias.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembléia Legislativa decreta e eu sanciono a se guinte Lei:

@@ -14,8 +14,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 763, de 01 de novembro de 2017
 
-Assembleia Legislativa do Estado de Rondônia
-
 DECRETO LEGISLATIVO N° 763, DE 1° DE NOVEMBRO DE 2017.
 
 Concede a Medalha do Mérito Legislativo ao Senhor Lourival Júnior de Araújo Lopes.

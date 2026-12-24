@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.345, de 16 de dezembro de 2020
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.345, DE 16 DE DEZEMBRO DE 2020.
 
 ASSEGURA a disponibilização de profissional apto a se comunicar na Língua Brasileira de Sinais – Libras, nas unidades e nos órgãos da rede pública de saúde do Amazonas que prestam atendimento à população.
@@ -43,5 +41,3 @@ VI – Centros de Atenção Integral à Melhor Idade - CAIMIs.
 **Art. 2.º** Os profissionais aptos a se comunicar na Língua Brasileira de Sinais – Libras, serão do quadro das unidades e órgãos da rede pública de saúde.
 
 **Art. 3.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

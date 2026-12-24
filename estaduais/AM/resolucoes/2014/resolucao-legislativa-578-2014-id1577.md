@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 578, de 12 de dezembro de 2014
 
-PODER LEGISLATIVO
-
 RESOLUÇÃO LEGISLATIVA Nº 578/2014 de 12/12/2014
 
 Ementa: CONCEDE a Medalha do Mérito Legislativo Educacional “PROFESSORA IGNÊS DE VASCONCELOS DIAS” aos Profissionais de Educação que indica.

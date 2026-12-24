@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.852, de 19 de novembro de 2003
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2852 de 19/11/2003
 
 CONCEDE Pensão Especial ao ex-deputado estadual PAULO PEDRAÇA SAMPAIO, e dá outras providências.
@@ -28,5 +26,3 @@ Art 3º - O benefício de que trata a presente Lei é intransferível, não pode
 **Art. 4º** - Esta Lei entra em vigor na data de sua publicação.
 
 **Art. 5º** - Revogam-se as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

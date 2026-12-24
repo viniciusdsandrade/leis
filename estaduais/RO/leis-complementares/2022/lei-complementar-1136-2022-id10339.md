@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 7 Disponibilização: 13/01/2022 Publicação: 12/01/2022
 
-GOVERNADORIA - CASA CIVIL
-
 LEI COMPLEMENTAR N° 1.136, DE 12 DE JANEIRO DE 2022.
 
 Acresce dispositivos à Lei Complementar n° 283, de 14 de agosto de 2003 e à Lei n° 1.473, de 13 de maio de 2005.
@@ -47,16 +45,8 @@ Lei Complementar n° 283, de 14 de agosto de 2003, incidentes sobre a base de c�
 
 **§ 4°** A contribuição prevista no inciso V não se aplica ainda aos estabelecimentos comerciais e Centros de Distribuição localizados no Estado de Rondônia, quando as mercadorias efetivamente sejam armazenadas e transitarem fisicamente por seus estabelecimentos nesse Estado.” (NR)
 
-https://sei.sistemas.ro.gov.br/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25961752&infra\_… 1/2
-
 **Art. 3°** Esta Lei Complementar entra em vigor na data de sua publicação, produzindo efeitos a partir do quarto mês subsequente ao da publicação.
 
 Palácio do Governo do Estado de Rondônia, em 12 de janeiro de 2022, 134° da República.
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 12/01/2022, às 23:23, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0023414917 e o código CRC E5D09B81.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0005.606992/2021-76 SEI nº 0023414917
-
-https://sei.sistemas.ro.gov.br/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25961752&infra\_… 2/2

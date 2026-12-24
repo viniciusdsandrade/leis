@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 443, de 28 de maio de 2008
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI COMPLEMENTAR N° 443, DE 28 DE MAIO DE 2008.
 
 Altera o Anexo único da Lei Complementar n° 329, de 19 de dezembro de 2005.

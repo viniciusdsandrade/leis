@@ -39,8 +39,6 @@ II – o destinatário do serviço considerar-se-á localizado no Estado da ocor
 
 III - a alínea “e” do inciso I do art. 23:
 
-LEI COMPLEMENTAR 289 (10015161) SEI 00009.028915/2023-02 / pg. 1
-
 "Art. 23. (...)
 
 I - (...)
@@ -72,8 +70,6 @@ V - o inciso VI do caput do art. 33:
 "Art. 33 (...)
 
 VI - documento fiscal em que seja indicado estabelecimento destinatário diverso do recebedor da mercadoria ou serviço, não se aplicando a vedação em relação à Nota Fiscal de Energia Elétrica Eletrônica e às notas fiscais de serviços de comunicação, na forma prevista no Regulamento; (...)" (NR)
-
-LEI COMPLEMENTAR 289 (10015161) SEI 00009.028915/2023-02 / pg. 2
 
 VI - o caput do art. 35:
 
@@ -109,8 +105,6 @@ I - o inciso XIII do art. 2º;
 
 II - o inciso IX do art. 33.
 
-LEI COMPLEMENTAR 289 (10015161) SEI 00009.028915/2023-02 / pg. 3
-
 **Art. 4º** As alíneas “b” e “c” do inciso I do caput do art. 8º da Lei nº 4.261, de 1º de fevereiro de 1989, passa a vigorar com a seguinte redação:
 
 “Art. 8º (...)
@@ -137,11 +131,7 @@ c) cuja soma dos valores venais da totalidade do quinhão hereditário seja igua
 
 **Art. 8º** O art. 28-D da Lei Complementar nº 62, de 26 de dezembro de 2005, passa a vigorar com a seguinte redação:
 
-“Art. 28 – D. Aos servidores ativos, inativos e pensionistas do cargo de Auditor Fiscal da Fazenda Estadual – AFFE, a gratificação prevista no art. 28, será acrescida, a partir de abril de 2018, de parte correspondente à divisão de valor apurado trimestralmente, que terá como parâmetro para seu cálculo 0,14 (quatorze centésimos) do valor arrecadado no trimestre anterior, com multas relativas aos impostos da competência estadual,
-
-LEI COMPLEMENTAR 289 (10015161) SEI 00009.028915/2023-02 / pg. 4
-
-descontados os valores restituídos no período, observado limite próprio mensal máximo igual ao fixado para a parte de que trata o art. 28, I.’’(NR)
+“Art. 28 – D. Aos servidores ativos, inativos e pensionistas do cargo de Auditor Fiscal da Fazenda Estadual – AFFE, a gratificação prevista no art. 28, será acrescida, a partir de abril de 2018, de parte correspondente à divisão de valor apurado trimestralmente, que terá como parâmetro para seu cálculo 0,14 (quatorze centésimos) do valor arrecadado no trimestre anterior, com multas relativas aos impostos da competência estadual, descontados os valores restituídos no período, observado limite próprio mensal máximo igual ao fixado para a parte de que trata o art. 28, I.’’(NR)
 
 **Art. 9º** O §2º do art. 28-D da Lei Complementar nº 62, de 26 de dezembro de 2005, fica revogado.
 
@@ -152,9 +142,3 @@ PALÁCIO DE KARNAK, em Teresina (PI), 16 de novembro de 2023.
 (assinado eletronicamente) RAFAEL TAJRA FONTELES Governador do Estado do Piauí
 
 (assinado eletronicamente) MARCELO NUNES NOLLETO Secretário de Governo Documento assinado eletronicamente por MARCELO NUNES NOLLETO - Matr.0371313-0, Secretário de Governo do Estado do Piauí, em 16/11/2023, às 21:06, conforme horário oficial de Brasília, com fundamento no Cap. III, Art. 14 do Decreto Estadual nº 18.142, de 28 de fevereiro de 2019. Documento assinado eletronicamente por RAFAEL TAJRA FONTELES, Governador do Estado do Piauí, em 16/11/2023, às 21:09, conforme horário oficial de Brasília, com fundamento no Cap. III, Art. 14 do Decreto Estadual nº 18.142, de 28 de fevereiro de 2019.
-
-A autenticidade deste documento pode ser conferida no site https://sei.pi.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código verificador 10015161 e o código CRC 85805DE0.
-
-Referência: Caso responda este Documento, indicar expressamente o Processo nº SEI nº 10015161 00009.028915/2023-02
-
-LEI COMPLEMENTAR 289 (10015161) SEI 00009.028915/2023-02 / pg. 5

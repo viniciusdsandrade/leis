@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 m\*Tí }f :§ • &
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 Í.EI N" 941 , DE 13 DE DEZEMBRO DE 2000.
 
 Declara de Utilidade Pública a Fundação Pró-Rondônia, com sede no município de Porto Velho.

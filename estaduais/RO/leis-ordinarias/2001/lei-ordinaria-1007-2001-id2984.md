@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.007, de 30 de julho de 2001
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 1007, DE 30 DE JULHO DE 2001.
 
 Dispõe sobre a obrigatoriedade dos Centros de Formação de Condutores.

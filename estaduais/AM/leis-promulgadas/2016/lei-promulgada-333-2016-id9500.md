@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 333, de 10 de maio de 2016
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI PROMULGADA Nº 333 de 10/05/2016
 
 INSTITUI o Programa de Escovação Dental Supervisionada - PEDS, nas escolas de educação infantil e ensino fundamental da rede estadual de educação, no âmbito do Estado do Amazonas.
@@ -44,5 +42,3 @@ II - encaminhar a cada escola um profissional da área da saúde, com formação
 **Art. 5.º** O Executivo regulamentará esta Lei no prazo de 90 (noventa) dias, contado da data de sua publicação.
 
 **Art. 6.º** Esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

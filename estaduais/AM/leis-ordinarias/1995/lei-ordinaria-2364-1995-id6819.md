@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.364, de 11 de dezembro de 1995
 
-PODER LEGISLATIVO
-
 LEI Nº 2364 de 11/12/1995
 
 INSTITUI o FUNDO ESTADUAL DE SAÚDE e dá outras providências.

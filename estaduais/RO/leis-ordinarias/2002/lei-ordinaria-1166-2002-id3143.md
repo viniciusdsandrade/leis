@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.166, de 30 de dezembro de 2002
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEIN° 1166 ,DE 30 DE DEZEMBRO DE 2002.
 
 Estabelece prazo para despachos em processos de pessoas maiores de 65 (sessenta e cinco) anos.

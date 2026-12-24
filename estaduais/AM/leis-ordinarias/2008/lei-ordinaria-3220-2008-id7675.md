@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.220, de 02 de janeiro de 2008
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3220 de 02/01/2008
 
 DISPÕE sobre a obrigatoriedade das concessionárias e distribuidoras de energia elétrica o ressarcimento de eventuais prejuízos causados aos consumidores em decorrência de deficiência no fornecimento de energia elétrica e dá outras providências.
@@ -26,5 +24,3 @@ DISPÕE sobre a obrigatoriedade das concessionárias e distribuidoras de energia
 **Art. 3.º** - As concessionárias e distribuidoras de energia elétrica, não serão responsabilizadas nos “casos fortuitos” causados pelas fortes cargas atmosféricas.
 
 **Art. 4.º** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

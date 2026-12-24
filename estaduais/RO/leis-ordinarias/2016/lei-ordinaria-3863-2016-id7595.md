@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-Assembleia Legislativa do Estado de Rondônia
-
 LEI N° 3.863, DE 20 DE JULHO DE 2016. Declara de utilidade pública à Associação dos Trabalhadores Rurais do Assentamento Migrante de Ariquemes - ATRAMA, com sede no Município de Ariquemes.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO, Faço saber que a Assembleia Legislativa do Estado de Rondônia decretou, e eu, nos termos dos §§ 3° e 7° do artigo 42 da Constituição Estadual, promulgo a seguinte Lei:

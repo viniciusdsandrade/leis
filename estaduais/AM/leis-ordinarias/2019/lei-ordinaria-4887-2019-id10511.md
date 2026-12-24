@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.887, de 22 de julho de 2019
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 4.887, DE 22 DE JULHO DE 2019.
 
 DISPÕE sobre a afixação de placa informando aos consumidores sobre desconto na antecipação de pagamento de dívidas.
@@ -38,5 +36,3 @@ I – multa de 200 UFIR’s (Unidade Fiscal de Referência), que será revertida
 II – em caso de reincidência, aplica-se o dobro do disposto no inciso anterior.
 
 **Art. 5.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

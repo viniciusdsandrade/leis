@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDONIA GOVERNADORIA
-
 LEI COMPLEMENTAR Nº 69, DE 23 DE DEZEMBRO DE 1992. Altera dispositivos, da Lei Complementar no 42, de :19 de março de 1991, e dá ou tras providências.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA , faço saber que a Assembléia Legislativa decreta e eu sanciono a se guinte Lei Complementar:

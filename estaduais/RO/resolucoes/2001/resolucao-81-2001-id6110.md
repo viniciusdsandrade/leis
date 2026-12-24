@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução nº 81, de 03 de junho de 2001
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 RESOLUÇÃO N° 81/01
 
 Autoriza a Mesa Diretora a celebrar Convênios com Universidades Públicas e Privadas.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.568, de 06 de novembro de 2023
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.568, DE 6 DE NOVEMBRO DE 2023.
 
 ALTERA a Lei Promulgada nº 241, de 31 de março de 2015, que “Consolida a legislação relativa à pessoa com deficiência no Estado do Amazonas, e dá outras providências”.
@@ -32,5 +30,3 @@ II – deficiência física: alteração completa ou parcial de um ou mais segme
 art. 115-A com a seguinte redação: “Art. 115-A. Fica assegurada a prioridade de vaga para os alunos, cujos pais ou responsáveis legais sejam pessoas com deficiência, em unidade de rede pública estadual de educação mais próxima de seu domicílio ou local de trabalho de seu responsável.” (NR)
 
 **Art. 3º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

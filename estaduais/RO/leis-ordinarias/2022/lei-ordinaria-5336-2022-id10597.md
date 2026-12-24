@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 77 Disponibilização: 27/04/2022 Publicação: 27/04/2022
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.336, DE 26 DE ABRIL DE 2022.
 
 Autoriza o Poder Executivo a abrir crédito adicional suplementar por excesso de arrecadação, até o valor de R$ 1.159.794,62, em favor da unidade orçamentária Fundo de Desenvolvimento Institucional do Ministério Público de Rondônia - FUNDIMPER.
@@ -54,9 +52,5 @@ Código Especificação Tipo de Valor
 MULTAS PREVISTAS EM LEGISLAÇÃO A 0227 1.159.794,62 19110103 ESPECÍFICA - DÍVIDA ATIVA TOTAL R$ 1.159.794,62
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 26/04/2022, às 18:58, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0028302639 e o código CRC 32430E78.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.068059/2022-11 SEI nº 0028302639
 
 Criado por 50913824291, versão 3 por 49755811249 em 26/04/2022 18:41:26.

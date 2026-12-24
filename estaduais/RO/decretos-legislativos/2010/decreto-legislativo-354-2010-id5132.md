@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 354, de 24 de novembro de 2010
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 354, DE 24 DE NOVEMBRO DE 2010.
 
 Concede Título Honorífico de Cidadão do Estado de Rondônia ao Senhor Euflávio Odilon Ribeiro.

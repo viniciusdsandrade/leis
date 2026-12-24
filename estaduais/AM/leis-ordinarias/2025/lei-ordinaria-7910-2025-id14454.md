@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.910, de 18 de novembro de 2025
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.910 DE 18 DE NOVEMBRO DE 2025. INSTITUI diretrizes para a fiscalização Ambiental e dos Recursos Hídricos.
 
 A ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
@@ -40,5 +38,3 @@ V – priorização da fiscalização em áreas de maior risco de degradação a
 **Art. 4º** Os órgãos competentes poderão estabelecer convênios, parcerias ou cooperação técnica com instituições públicas e privadas para otimizar a fiscalização ambiental e dos recursos hídricos no Estado.
 
 **Art. 5º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

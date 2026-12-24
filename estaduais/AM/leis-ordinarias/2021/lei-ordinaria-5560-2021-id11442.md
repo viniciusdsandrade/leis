@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.560, de 17 de agosto de 2021
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.560, DE 17 DE AGOSTO DE 2021.
 
 DISPÕE sobre a permissão para o deficiente físico utilizar o seu automóvel adaptado, para prestar a prova prática exigida pelo Detran/AM, na obtenção da Carteira Nacional de Habilitação - CNH.
@@ -27,5 +25,3 @@ O PRESIDENTE DA MESA DIRETORA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS, n
 **Parágrafo único.** O veículo a que se refere o caput poderá ou não estar no nome do habilitando, desde que esteja perfeitamente adaptado, segundo a indicação da Junta Médica Examinadora.
 
 **Art. 2.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

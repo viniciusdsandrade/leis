@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N. 4.070 , DE 22 DE MAIO DE 2017. Dispõe sobre a correção de erro material em relação às Taxas de Permanência ou Diária e Liberação de Veículos Apreendidos sem o Serviço de Guincho constantes da Tabela de Serviços e Taxas do Departamento Estadual de Trânsito do Estado de Rondônia - DETRAN, de que trata a Lei n° 3.963, de 21 de dezembro de 2016.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:

@@ -16,8 +16,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N. 3.598 , DE 23 DE JULHO DE 2015. Dispõe sobre a obrigatoriedade de devolução integral e em espécie, do troco ao consumidor de bens e serviços, nos estabelecimentos situados no Estado e dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:

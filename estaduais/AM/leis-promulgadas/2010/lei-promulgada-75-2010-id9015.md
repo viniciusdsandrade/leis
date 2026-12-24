@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 75, de 23 de fevereiro de 2010
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI PROMULGADA Nº 75 de 23/02/2010
 
 PROÍBE o transporte em pé de passageiros de ônibus em linhas intermunicipais, com percursos superiores a trinta minutos de duração e dá outras providências.
@@ -50,5 +48,3 @@ III - nos boletins, jornais ou impressos publicados pelas concessionárias.
 **Art. 9º** - Aplica-se no que couber a Lei nº 3.006, de 29 de novembro de 2005, que “Dispõe sobre o Serviço Público de Transporte Rodoviário Intermunicipal Coletivo de Passageiros e dá outras providências”.
 
 **Art. 10** - Esta lei entrará em vigor na data da sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

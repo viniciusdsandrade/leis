@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # LEI ORDINARIA nº 7.451, de 13 de março de 2013
 
-ESTADO DE ALAGOAS ASSEMBLÉIA LEGISLATIVA ESTADUAL
-
 LEI Nº 7.451, DE 13 DE MARÇO DE 2013.
 
 O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE ALAGOAS, no uso das atribuições que lhe confere o parágrafo 6º do artigo 89 da Constituição Estadual, promulga a seguinte Lei:

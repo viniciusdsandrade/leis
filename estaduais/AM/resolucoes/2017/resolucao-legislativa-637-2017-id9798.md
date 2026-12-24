@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 637, de 18 de maio de 2017
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 RESOLUÇÃO LEGISLATIVA N. 637, DE 17 DE MAIO DE 2017.
 
 ALTERA o inciso IV e acrescenta inciso IX ao
@@ -50,5 +48,3 @@ f) encaminhamento dos processos à Gerência de Assistência às Comissões. (..
 IX - a Gerência não receberá proposição que não preencher as condições firmadas no inciso IV deste parágrafo. ”
 
 **Art. 3.º** Esta Resolução Legislativa entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444, CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

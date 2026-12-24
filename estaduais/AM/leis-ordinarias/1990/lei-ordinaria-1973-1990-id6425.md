@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.973, de 22 de agosto de 1990
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 1973 de 22/08/1990
 
 ALTERA as tabelas XI e XII da Lei nº 1946 de 14 de março de 1990.
@@ -36,5 +34,3 @@ T A B E L A XII
 Secretaria de Educação e Cultura - SEDUC Gratificações de Funções de Chefia
 
 FUNÇÕES NÍVEIS VALOR (Cr$ 1,00) Chefe de Núcleo Chefe de Serviço Chefe de Setor ASE-6 ASE-7 ASE-8 15.052 12.040 9.632
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.858, de 02 de maio de 2024
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.858, DE 2 DE MAIO DE 2024.
 
 INSTITUI a Política Estadual de Incentivo das Bandas e Fanfarras.
@@ -48,5 +46,3 @@ V – valorizar a importância das bandas e fanfarras na cultura local e estadua
 **Art. 7º** O Poder Executivo, para os fins de consecução desta Lei, poderá firmar parcerias público-privadas, bem como convênios.
 
 **Art. 8º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

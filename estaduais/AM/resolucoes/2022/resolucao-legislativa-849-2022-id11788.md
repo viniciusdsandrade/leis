@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 849, de 11 de março de 2022
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 RESOLUÇÃO LEGISLATIVA N. 849, DE 9 DE MARÇO DE 2022.
 
 ALTERA a Resolução Legislativa n. 779, de 21 de dezembro de 2020, que “INSTITUI a Medalha de Honra ao Mérito Cultural e dá outras providências”.
@@ -26,5 +24,3 @@ A MESA DIRETORA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS, nos termos do a
 **Art. 2º** Altera o art. 1º da Resolução Legislativa n. 779, de 21 de dezembro de 2020, que passa a vigorar com a seguinte redação: “Art. 1º Fica instituída a Medalha de Honra ao Mérito Legislativo Cultural – Zezinho Corrêa, honraria outorgada pelo Poder Legislativo Estadual aos contribuintes para a Cultura, que se destacaram no cumprimento Cultural no Estado do Amazonas.”
 
 **Art. 3º** Esta Resolução entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

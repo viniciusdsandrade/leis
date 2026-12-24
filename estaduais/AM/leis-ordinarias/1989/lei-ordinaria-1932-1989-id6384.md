@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.932, de 01 de dezembro de 1989
 
-PODER LEGISLATIVO
-
 LEI Nº 1932 de 01/12/1989
 
 CRIA Fundo de Incentivos a Produtividade Fiscal.

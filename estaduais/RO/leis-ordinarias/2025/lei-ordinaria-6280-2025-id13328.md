@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 223 Disponibilização: 26/11/2025 Publicação: 26/11/2025
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI N° 6.280, DE 26 DE NOVEMBRO DE 2025.
 
 Autoriza o Poder Executivo a abrir crédito adicional suplementar por superávit financeiro, até o valor de R$ 36.863.330,31, crédito adicional suplementar por excesso de arrecadação, até o valor de R$ 21.271.271,35, e crédito adicional suplementar por anulação, até o valor de R$ 65.809.619,58.
@@ -33,11 +31,7 @@ O PRESIDENTE DO TRIBUNAL DE JUSTIÇA DO ESTADO DE RONDÔNIA, no exercício do ca
 
 **Art. 3°** Fica o Poder Executivo autorizado a desvincular os recursos do Anexo I e do Anexo II dentro dos preceitos da Emenda Constitucional n° 132, de 20 de dezembro de 2023, com fundamento na Constituição Federal, no art. 76-A do Ato das Disposições Constitucionais Transitórias - ADCT, no valor de R$ 65.809.619,58, conforme Anexo IV.
 
-**Art. 4°** Fica o Poder Executivo autorizado a abrir crédito adicional suplementar por anulação, até o valor de R$ 65.809.619,58 (sessenta e cinco milhões oitocentos e nove mil seiscentos e dezenove reais e cinquenta e oito centavos), em favor da unidade orçamentária Fundo Estadual de Saúde - FES, para dar cobertura orçamentária às despesas correntes, no presente exercício, a serem alocadas
-
-Lei N° 6.280, DE 26 DE NOVEMBRO DE 2025. (0066798976) SEI 0035.005128/2025-29 / pg. 1
-
-conforme Anexo V.
+**Art. 4°** Fica o Poder Executivo autorizado a abrir crédito adicional suplementar por anulação, até o valor de R$ 65.809.619,58 (sessenta e cinco milhões oitocentos e nove mil seiscentos e dezenove reais e cinquenta e oito centavos), em favor da unidade orçamentária Fundo Estadual de Saúde - FES, para dar cobertura orçamentária às despesas correntes, no presente exercício, a serem alocadas conforme Anexo V.
 
 **Parágrafo único.** Os recursos necessários à execução do disposto no caput decorrerão de anulação parcial de dotações orçamentárias, indicadas no Anexo IV e nos valores especificados.
 
@@ -63,8 +57,6 @@ TOTAL R$ 36.863.330,31
 
 CRÉDITO ADICIONAL SUPLEMENTAR POR EXCESSO DE ARRECADAÇÃO SUPLEMENTA Fonte Código Especificação Despesa de Valor Recurso
 
-Lei N° 6.280, DE 26 DE NOVEMBRO DE 2025. (0066798976) SEI 0035.005128/2025-29 / pg. 2
-
 FUNDO DE INVESTIMENTO E DESENVOLVIMENTO 20.000.000,00 INDUSTRIAL DO ESTADO DE RONDÔNIA - FIDER
 
 PROMOVER A MODERNIZAÇÃO E DESENVOLVIMENTO DA 11.013.19.573.2000.4144 339039 1.899.0 20.000.000,00 ECONOMIA POR MEIO DA CIÊNCIA E TECNOLOGIA E INOVAÇÃO JUNTA COMERCIAL DO ESTADO DE RONDÔNIA - 1.271.271,35 JUCER
@@ -81,8 +73,6 @@ CRÉDITO POR EXCESSO DE ARRECADAÇÃO EXCESSO Fonte Código Especificação Tipo
 
 CRÉDITO POR DESVINCULAÇÃO/ANULAÇÃO DESVINCULA/REDUZ Fonte Código Especificação Despesa de Valor Recurso
 
-Lei N° 6.280, DE 26 DE NOVEMBRO DE 2025. (0066798976) SEI 0035.005128/2025-29 / pg. 3
-
 FUNDO DE INVESTIMENTO E DESENVOLVIMENTO INDUSTRIAL DO 20.833.885,28 ESTADO DE RONDÔNIA - FIDER
 
 PROMOVER A MODERNIZAÇÃO E DESENVOLVIMENTO 11.013.19.573.2000.4144 DA ECONOMIA POR 339039 1.899.0 20.000.000,00 MEIO DA CIÊNCIA E TECNOLOGIA E INOVAÇÃO 339039 2.899.0 833.885,28 JUNTA COMERCIAL DO ESTADO DE 4.294.863,14 RONDÔNIA - JUCER
@@ -94,8 +84,6 @@ PROMOVER A MODERNIZAÇÃO E DESENVOLVIMENTO 11.013.19.573.2000.4144 DA ECONOMIA 
 15.014.06.122.1015.2087 339030 2.759.0 2.451.582,58 ADMINISTRATIVA DA
 
 339039 2.759.0 1.473.335,63 REALIZAR OBRAS E 15.014.06.182.2103.1275 MELHORIAS DE 449051 2.759.0 2.748.523,07 INFRAESTRUTURA MODERNIZAR A 15.014.06.182.2103.2279 AVIAÇÃO DE 339039 2.759.0 167.691,36 SEGURANÇA PÚBLICA FUNDO ESTADUAL DE SANIDADE ANIMAL - 11.791.137,83 FESA CONSTRUIR, AMPLIAR E 19.014.20.609.2095.1196 REFORMAR AS 449051 2.759.0 11.791.137,83 UNIDADES
-
-Lei N° 6.280, DE 26 DE NOVEMBRO DE 2025. (0066798976) SEI 0035.005128/2025-29 / pg. 4
 
 AGÊNCIA DE DEFESA SANITÁRIA AGROSILVOPASTORIL 22.048.600,69 DO ESTADO DE RONDÔNIA - IDARON
 
@@ -112,11 +100,3 @@ REMUNERAÇÃO DE 17.012.10.122.1015.2234 319007 2.501.0 30.000,00 PESSOAL ATIVO 
 TOTAL R$ 65.809.619,58
 
 Documento assinado eletronicamente por Raduan Miguel Filho, Governador em Exercício, em 26/11/2025, às 16:02, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-Lei N° 6.280, DE 26 DE NOVEMBRO DE 2025. (0066798976) SEI 0035.005128/2025-29 / pg. 5
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0066798976 e o código CRC 5830AC2E.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.005128/2025-29 SEI nº 0066798976
-
-Lei N° 6.280, DE 26 DE NOVEMBRO DE 2025. (0066798976) SEI 0035.005128/2025-29 / pg. 6

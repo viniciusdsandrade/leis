@@ -15,8 +15,6 @@ baixado_em: 2026-10-15
 
 f Auíor ~ D:íIUi.õ'\ã = ·-:-1 : D. O. n° .;1Q de~/J.L/~ ~ ••...•.c=.> •. .,.P, I~~,,;.........-....· ..
 
-ESTADO DE RONDONIA ASSEMBLÉIA LEGISLATIVA
-
 RESOLUçAo Nº 057
 
 Incorpora ao vencimento dos servidores do Quadro Efetivo da Assembléia Legislativa do Estado de Rondônia, benefícios concedidos pela Lei 288, de 15 de junho de 1990, e dá outras providências.

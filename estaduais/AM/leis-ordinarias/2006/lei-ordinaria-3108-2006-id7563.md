@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.108, de 27 de dezembro de 2006
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3108 de 27/12/2006
 
 MODIFICA o artigo 5° da Lei n° 3.075, de 1° de agosto de 2006, que dispõe sobre as diretrizes para a elaboração da Lei Orçamentária de 2007.
@@ -34,5 +32,3 @@ b) Tribunal de Contas do Estado 2,5%”. .......................................
 **Art. 2°** Revogam-se as disposições em contrário.
 
 **Art. 3°** Esta Lei entra em vigor na data de sua publicação retroagindo seus efeitos à data de vigência da Lei n° 3.075, de 1° de agosto de 2006.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

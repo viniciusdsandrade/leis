@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.731, de 07 de novembro de 1985
 
-PODER LEGISLATIVO
-
 LEI Nº 1731 de 07/11/1985
 
 DISPÕE sobre o Quadro Permanente de Pessoal do Conselho de Contas dos Municípios.

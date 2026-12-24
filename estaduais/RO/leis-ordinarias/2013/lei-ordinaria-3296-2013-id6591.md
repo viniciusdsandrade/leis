@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 3.296, de 16 de dezembro de 2013
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N. 3.296 , DE 16 DE DEZEMBRO DE 2013.
 
 Autoriza o Poder Executivo a abrir crédito adicional suplementar por anulação para atender às despesas correntes com Pessoal e Encargos Sociais, Juros e Encargos da Dívida, Amortização da Dívida e Outras Despesas Correntes.

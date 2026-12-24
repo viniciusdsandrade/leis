@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.888, de 30 de dezembro de 1988
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 1888 de 30/12/1988
 
 DISPÕE sobre a extinção de Autarquia Imprensa Oficial do Estado do Amazonas.
@@ -40,5 +38,3 @@ DISPÕE sobre a extinção de Autarquia Imprensa Oficial do Estado do Amazonas.
 **Art. 6º** - Os servidores de outros Estados e/ou outras repartições públicas colocados à disposição da Imprensa Oficial ou por esta cedidos sob qualquer forma, deverão retornar aos seus Órgãos de Origem, a partir da publicação da presente Lei, ficando sem efeito desde então qualquer ato da Administração Pública que contrarie a presente Lei.
 
 **Art. 7º** - Revogam-se as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

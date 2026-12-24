@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ASSEMBLEIA LEGISLATIVA
-
 LEI N° 1643, DE 29 DE JUNHO DE 2006. Matéria vetada pelo Governador do Estado e mantido o texto pela Assembléia Legislativa, do Projeto de Lei que "Dispõe sobre o subsídio de Conselheiro, Auditor e Procurador do Ministério Público junto ao Tribunal de Contas e dá outras providências". A Assembléia Legislativa do Estado de Rondônia manteve, e eu, Carlão de Oliveira, Presidente da Assembléia Legislativa, nos termos do § 7° do art. 42 da Constituição Estadual, promulgo a seguinte Lei:
 
 **Art. 1°.** O subsídio mensal de Conselheiro do Tribunal de Contas do Estado de Rondônia será de R$ 19.403,75 (dezenove mil, quatrocentos e três reais e setenta e cinco centavos), a partir de 1° de janeiro de 2005, excluídas as verbas de natureza indenizatória, idêntico ao subsídio de Desembargador do Tribunal de Justiça do Estado, equivalente a 90,25% (noventa inteiros e vinte e cinco centésimos por cento) do subsídio mensal, em espécie, dos Ministros do Supremo Tribunal Federal.

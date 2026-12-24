@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.800, de 29 de agosto de 2012
 
-PODER LEGISLATIVO
-
 LEI Nº 3800 de 29/08/2012
 
 DISPÕE sobre a Política Geral de Produção Rural do Estado do Amazonas e dá outras providências.

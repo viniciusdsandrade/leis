@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.994, de 11 de novembro de 2019
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 4.994, DE 11 DE NOVEMBRO DE 2019.
 
 DISPÕE sobre a proibição de inquirir sobre a religião e a orientação sexual de candidatos em questionários de emprego, admissão ou adesão a empresas públicas ou privadas, sociedades, associações, clubes e afins.
@@ -34,5 +32,3 @@ DECRETA:
 **Art. 4.º** O Poder Executivo regulamentará aplicação da presente Lei em 90 (noventa) dias.
 
 **Art. 5.º** Esta Lei entra em vigor após decorridos 90 (noventa) dias de sua publicação oficial.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

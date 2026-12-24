@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 891, de 11 de março de 2020
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO N. 891, DE 11 DE MARÇO DE 2020.
 
 APROVA os nomes indicados para compor o Conselho Estadual de Saúde - CES.
@@ -28,5 +26,3 @@ DECRETO LEGISLATIVO:
 SEGMENTO DOS USUÁRIOS Representação Titulares Representante de Movimentos Sociais e Populares Marcos Alexandro Alves Corrêa Organizados Representante de Entidade de Defesa do Meio Ambiente Sheila Maria Rodrigues Viana.
 
 **Art. 2.º** Este Decreto Legislativo entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

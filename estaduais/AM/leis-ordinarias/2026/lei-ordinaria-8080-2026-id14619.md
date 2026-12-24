@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.080, de 07 de janeiro de 2026
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 8.080, DE 7 DE JANEIRO DE 2026.
 
 INSTITUI a criação do Memorial aos Ex-Governadores do Estado do Amazonas.
@@ -40,5 +38,3 @@ III – preservar o patrimônio histórico, fortalecendo a identidade cultural d
 IV – oferecer um ambiente para exposições, eventos educativos e culturais que celebrem a história e a liderança do Amazonas.
 
 **Art. 5º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

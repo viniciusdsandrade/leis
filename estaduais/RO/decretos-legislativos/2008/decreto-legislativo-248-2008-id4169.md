@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 248, de 27 de março de 2008
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 248, DE 27 DE MARÇO DE 2008.
 
 Concede Título de Honra ao Mérito ao escritor Matias Alves Mendes.

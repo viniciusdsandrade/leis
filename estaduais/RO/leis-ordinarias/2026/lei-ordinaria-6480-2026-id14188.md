@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 132 Disponibilização: 13/07/2026 Publicação: 10/07/2026
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI N° 6.480, DE 10 DE JULHO DE 2026.
 
 Altera e revoga dispositivos da Lei n° 2.746, de 18 de maio de 2012.
@@ -50,8 +48,6 @@ h) 1 (um) representante da Casa Civil;
 ....................................................................................................................................................
 
 II - 10 (dez) membros titulares e seus respectivos suplentes, representantes da sociedade civil, conforme disposição a seguir:
-
-Lei N° 6.480, DE 10 DE JULHO DE 2026. (74307525) SEI 0032.003473/2024-77 / pg. 1
 
 a) 1 (um) representante de Artes Cênicas (Colegiado de Teatro, Dança e Circo);
 
@@ -90,11 +86,3 @@ Rondônia, 10 de julho de 2026; 205° da Independência e 138° da República.
 ALEXANDRE MIGUEL Governador em Exercício
 
 Documento assinado eletronicamente por ALEXANDRE MIGUEL, Governador em Exercício, em 10/07/2026, às 18:19, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-Lei N° 6.480, DE 10 DE JULHO DE 2026. (74307525) SEI 0032.003473/2024-77 / pg. 2
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 74307525 e o código CRC CB71AD92.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0032.003473/2024-77 SEI nº 74307525
-
-Lei N° 6.480, DE 10 DE JULHO DE 2026. (74307525) SEI 0032.003473/2024-77 / pg. 3

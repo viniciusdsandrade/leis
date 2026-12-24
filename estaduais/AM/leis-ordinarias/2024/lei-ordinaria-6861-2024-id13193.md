@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.861, de 02 de maio de 2024
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.861, DE 2 DE MAIO DE 2024.
 
 DISPÕE sobre o monitoramento da qualidade dos exames de mamografia do Estado.
@@ -40,5 +38,3 @@ VI – incentivo à capacitação dos médicos para a avaliação da qualidade d
 VII – publicidade à listagem dos serviços de diagnóstico por imagem que realizam exames de mamografia em conformidade com os requisitos técnicos estabelecidos para o controle de qualidade.
 
 **Art. 2º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.439, de 18 de setembro de 2023
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.439, DE 18 DE SETEMBRO DE 2023.
 
 DISPÕE sobre a garantia de licença de até três dias consecutivos, a cada mês, às mulheres que compõe a administração pública direta e indireta do Estado do Amazonas.
@@ -32,5 +30,3 @@ DECRETA:
 **Art. 2º** A servidora fica obrigada a renovar o laudo médico a cada 12 (doze) meses, a fim de comprovar sintomas graves associados ao fluxo menstrual, que será apresentado ao Departamento de Recursos Humanos do órgão da Administração Pública Direta e/ou Indireta do Estado do Amazonas.
 
 **Art. 3º** Esta Lei entra em vigor na data da sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

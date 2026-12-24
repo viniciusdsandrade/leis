@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.685, de 10 de outubro de 2001
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2685 de 10/10/2001
 
 TORNA obrigatória a disponibilização de cadeiras de roda por parte dos Shopping, hipermercados e assemelhados, para a utilização por pessoas portadoras de deficiência física e dá outras providências.
@@ -34,5 +32,3 @@ DECRETA:
 **Art. 5.º** - Esta lei entra em vigor na data de sua publicação, cuja regulamentação, por Decreto do Poder Executivo, será efetivada no prazo de 90 (noventa) dias.
 
 **Art. 6.º** - Revogam-se as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

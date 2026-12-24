@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 560, de 11 de outubro de 2013
 
-PODER LEGISLATIVO
-
 RESOLUÇÃO LEGISLATIVA Nº 560/2013 de 11/10/2013
 
 Ementa: REGULAMENTA o artigo 10 da Lei n. 171, de 04 de setembro de 2013, e dá outras providências.

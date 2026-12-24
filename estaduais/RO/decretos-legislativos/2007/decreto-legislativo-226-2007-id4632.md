@@ -15,8 +15,6 @@ baixado_em: 2026-10-15
 
 A utJr~$ ~lo.~:L C1\_\_:-\_~\_\_T~~ . \_\_l \_\_ DO. n~JLd6 \_.o.~\_I\_~\_!Qq7}- I ~ c+· ,)O.~ •
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 226, DE 19 DE JULHO DE 2007.
 
 Determina a realização de consulta plebiscitária relativa à criação do município de Extrema de Rondô- ma.

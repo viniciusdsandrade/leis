@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 2.156, de 17 de setembro de 2009
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 2156, DE 17 DE SETEMBRO DE 2009.
 
 Denomina de Dr. Gutemberg Mendonça Granja, o Instituto de Criminalista do Estado de Rondônia.

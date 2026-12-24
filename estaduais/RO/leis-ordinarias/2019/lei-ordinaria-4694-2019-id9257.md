@@ -39,7 +39,7 @@ DE PLANEJAMENTO, 22.957.789,78 ORÇAMENTO E GESTÃO - SEPOG
 
 13.001.99.999.1015.9999 RESERVA DE 9999
 
-19.644.789,78 CONTINGÊNCIA https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=10572051&in... 1/3
+19.644.789,78 CONTINGÊNCIA
 
 DA SEGURANÇA, 4.018.982,42 DEFESA E CIDADANIA - SESDEC
 
@@ -71,12 +71,10 @@ ANEXO II CRÉDITO ADICIONAL SUPLEMENTAR POR ANULAÇÃO SUPLEMENTA
 
 Fonte de
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_webåacao\_origem=arvore\_visualizar&id\_documento=10572051&in... 2/3
-
 FUNDO 41.428.963,10 PREVIDENCIÁRIO DO IPERON - FUNPRERO REALIZAR PAGAMENTOS DE 13.011.09.272.1019.2854 3190
 
 APOSENTADORIA E 41.428.963,10 PENSÕES
 
 sei! Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 12/12/2019, às 15:57, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1° e 2º, do assinatura
 
-Decreto n° 21.794, de 5 Abril de 2017. eletronica : A autenticidade deste documento pode ser conferida no site portal do SEL, informando o código verificador 9345221 e o código CRC 495B63F8. Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0035.541792/2019-99 SEl n° 9345221 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=10572051&in... 3/3
+Decreto n° 21.794, de 5 Abril de 2017. eletronica :  Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0035.541792/2019-99 SEl n° 9345221

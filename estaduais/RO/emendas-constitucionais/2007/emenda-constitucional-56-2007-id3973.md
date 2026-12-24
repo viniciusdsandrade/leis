@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 \ -~ \ .
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 EMENDA CONSTITUCIONAL N° 056/2007
 
 Acrescenta dispositivos à Constituição Estadual.

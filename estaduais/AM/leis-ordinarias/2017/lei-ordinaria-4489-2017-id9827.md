@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.489, de 23 de junho de 2017
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.489, DE 23 DE JUNHO DE 2017.
 
 CRIA o Programa Educativo de Prevenção de Quedas Acidentais, em especial para Terceira Idade, e institui o dia 24 de junho como o Dia de Prevenção à Queda de Idosos no âmbito do Estado do Amazonas.
@@ -32,5 +30,3 @@ DECRETA:
 **Art. 2.º** (Vetado)
 
 **Art. 3.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444 www.ale.am.gov.br

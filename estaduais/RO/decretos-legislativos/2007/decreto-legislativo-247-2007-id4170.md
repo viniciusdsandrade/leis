@@ -15,8 +15,6 @@ baixado_em: 2026-10-15
 
 ,1~, ~ T
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 247, DE 21 DE DEZEMBRO DE 2007.
 
 Concede Título de Honra ao Mérito à Senhora Dra. Helma Santana Amorim.

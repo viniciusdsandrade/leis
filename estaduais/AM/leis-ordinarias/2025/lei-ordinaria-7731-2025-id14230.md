@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.731, de 21 de agosto de 2025
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 Lei nº 7.731, DE 21 DE AGOSTO DE 2025.
 
 INSTITUI o Dia do Jovem Assembleiano no Calendário Oficial de Eventos do Estado do Amazonas.
@@ -42,5 +40,3 @@ IV – estimular a integração e cooperação entre os jovens das diversas cong
 **Art. 5º** O Poder Executivo, por meio de seus órgãos competentes, poderá apoiar as atividades relacionadas ao Dia do Jovem Assembleiano, fornecendo suporte logístico, institucional e financeiro, de acordo com a disponibilidade orçamentária.
 
 **Art. 6º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

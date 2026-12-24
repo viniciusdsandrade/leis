@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.200, de 19 de dezembro de 2007
 
-PODER LEGISLATIVO
-
 LEI Nº 3200 de 19/12/2007
 
 DISPÕE sobre a criação da UNIDADE DE GESTÃO DO PROGRAMA DE ACELERAÇÃO DO CRESCIMENTO NO ESTADO DO AMAZONAS - UGPAC/AM, definindo suas finalidades, competências e estrutura organizacional, fixando o seu quadro de cargos comissionados e estabelecendo outras providências.

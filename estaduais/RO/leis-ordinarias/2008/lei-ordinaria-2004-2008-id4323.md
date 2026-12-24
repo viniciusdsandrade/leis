@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 2.004, de 16 de dezembro de 2008
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 2004.DE 16 DE DEZEMBRO DE 2008.
 
 Declara de utilidade pública a Associação dos Açaizeiros - Agro-Extrativistas de Guajará-Mirim - ASAGUAM. com sede no Município de Guajará- Mirim.

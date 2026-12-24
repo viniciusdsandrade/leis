@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.835, de 03 de dezembro de 2012
 
-PODER LEGISLATIVO
-
 LEI Nº 3835 de 03/12/2012
 
 DISPÕE sobre a criação de cargos de provimento efetivo na Secretaria de Estado de Educação e Qualidade do Ensino - SEDUC, ALTERA, na forma que especifica, a Lei n.1.762, de 14 de novembro de 1986 e Leis Delegadas n.75 e 107, de 18 de maio de 2007, e dá outras providências.

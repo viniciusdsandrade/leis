@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.888, de 06 de junho de 2013
 
-PODER LEGISLATIVO
-
 LEI Nº 3888 de 06/06/2013
 
 ALTERA, na forma que especifica, a remuneração dos servidores da Secretaria de Estado de Educação e Qualidade do Ensino, constante do Anexo II da

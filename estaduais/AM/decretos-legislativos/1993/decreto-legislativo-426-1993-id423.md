@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 426, de 05 de julho de 1993
 
-PODER LEGISLATIVO
-
 DECRETO LEGISLATIVO Nº 426 de 05/07/1993
 
 Ementa:

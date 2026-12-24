@@ -39,7 +39,7 @@ II - pagamento à vista ou parcelado do crédito tributário, em moeda corrente.
 
 **§ 2º** A parcela do crédito tributário referente ao imposto deverá ser recolhida, conforme a modalidade do benefício escolhida entre os incisos I a III do artigo 5°, por meio de DARE pago antecipadamente à parcela referente à multa pecuniária, a qual somente será disponibilizada para pagamento na mesma modalidade escolhida para o pagamento do imposto.
 
-**§ 3º** Caso o decurso do prazo previsto no caput ocorra em dia não útil ou sem expediente bancário, o pagamento da parcela única ou da primeira parcela deverá ser antecipada para o dia útil e com expediente bancário anterior àquele. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=10582128&in... 1/3
+**§ 3º** Caso o decurso do prazo previsto no caput ocorra em dia não útil ou sem expediente bancário, o pagamento da parcela única ou da primeira parcela deverá ser antecipada para o dia útil e com expediente bancário anterior àquele.
 
 **Art. 4°** Independente do pagamento de taxas, a adesão ao programa dar-se-á mediante o recolhimento aos cofres públicos, dentro do prazo previsto no artigo 3º, dos valores contemplados com o benefício, cujo cálculo e emissão do Documento de Arrecadação de Receitas Estaduais - DARE será disponibilizado por meio do Portal do Contribuinte, acessível no sítio da SEFIN, na internet, no endereço eletrônico www.sefin.ro.gov.br.
 
@@ -73,7 +73,7 @@ I - a inobservância de qualquer das exigências estabelecidas nesta Lei;
 
 II - a falta de pagamento de qualquer uma das parcelas, por prazo superior a 90 (noventa) dias;
 
-III - a ausência do pagamento do mesmo tributo beneficiado, por prazo superior a 90 (noventa) dias, a contar da data do vencimento previsto na legislação, cujo fato gerador tenha ocorrido a partir da data de efetivação da adesão ao programa; https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=10582128&in... 2/3
+III - a ausência do pagamento do mesmo tributo beneficiado, por prazo superior a 90 (noventa) dias, a contar da data do vencimento previsto na legislação, cujo fato gerador tenha ocorrido a partir da data de efetivação da adesão ao programa;
 
 IV - o atraso no pagamento de mais de três parcelas, sucessivas ou não; e
 
@@ -93,4 +93,4 @@ II - não autoriza o levantamento, pelo contribuinte ou pelo interessado, de imp
 
 **Art. 12.** Aplicam-se à quitação integral dos créditos tributários incluídos no REFAZ IPVA/ITCD as disposições do artigo 9°, da Lei Federal n° 10.684, de 30 de maio de 2003.
 
-**Art. 13.** Esta Lei entra em vigor na data de sua publicação. Palácio do Governo do Estado de Rondônia, em 12 de dezembro de 2019, 132° da República. MARCOS JOSÉ ROCHA DOS SANTOS. Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em sei! 12/12/2019, às 15:57, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e assinatura eletrônica seus §§ 1° e 2º, do Decreto n° 21.794, de 5 Abril de 2017. A autenticidade deste documento pode ser conferida no site portal do SEL, informando o código verificador 9354514 e o código CRC 605AC473. Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0030.482740/2019-13 SEl n° 9354514 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=10582128&in... 3/3
+**Art. 13.** Esta Lei entra em vigor na data de sua publicação. Palácio do Governo do Estado de Rondônia, em 12 de dezembro de 2019, 132° da República. MARCOS JOSÉ ROCHA DOS SANTOS. Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em sei! 12/12/2019, às 15:57, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e assinatura eletrônica seus §§ 1° e 2º, do Decreto n° 21.794, de 5 Abril de 2017.  Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0030.482740/2019-13 SEl n° 9354514

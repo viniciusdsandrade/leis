@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 83, de 08 de julho de 2010
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI PROMULGADA Nº 83 de 08/07/2010
 
 DETERMINA as concessionárias de Serviços Públicos fornecedoras de energia elétrica e água a expedir notificação acompanhada de Aviso de Recebimento (AR) comunicando a realização de vistoria técnica no medidor do usuário em todo o Estado do Amazonas.
@@ -36,5 +34,3 @@ II - multa, graduada de acordo com a gravidade da infração, a vantagem auferid
 **Art. 3º** - Caberá ao Poder Executivo determinar o órgão competente para a fiscalização e cumprimento desta lei.
 
 **Art. 4º** - Esta lei entrará em vigor na data de sua publicação, revogando-se as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

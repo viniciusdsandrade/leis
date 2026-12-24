@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 986, de 12 de julho de 2023
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 RESOLUÇÃO LEGISLATIVA Nº 986, DE 11 DE JULHO DE 2023.
 
 CONCEDE a Medalha do Mérito Ruy Araújo ao Senhor TARCÍSIO GOMES DE FREITAS, Governador do Estado de São Paulo.
@@ -32,5 +30,3 @@ DECRETA:
 Deputado ROBERTO CIDADE Deputado CARLOS BESSA Presidente 1º Vice-Presidente Deputada ALESSANDRA CAMPÊLO Deputado FELIPE SOUZA 2º Vice-Presidente 3º Vice-Presidente Deputado JOÃO LUIZ Deputado ABDALA FRAXE Secretário-Geral 1º Secretário Deputada JOANA DARC Deputado CABO MACIEL 2º Secretário 3º Secretário Deputado SINÉSIO CAMPOS Deputado DR. GOMES Ouvidor Corregedor
 
 Visto: WANDER MOTTA Diretor-Geral
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

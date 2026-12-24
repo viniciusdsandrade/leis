@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 3.412, de 12 de agosto de 2014
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N. 3.412 ,DE12 DE AGOSTO DE 2014.
 
 Declara de utilidade pública a Associação dos Estudantes do Ensino Superior de Primavera de Rondônia - AEESP.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.753, de 10 de janeiro de 2024
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.753, DE 10 DE JANEIRO DE 2024.
 
 INSTITUI o Dia da Prática Esportiva nas escolas públicas do Estado do Amazonas.
@@ -36,5 +34,3 @@ DECRETA:
 **Art. 6º** O Poder Executivo regulamentará a presente Lei.
 
 **Art. 7º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

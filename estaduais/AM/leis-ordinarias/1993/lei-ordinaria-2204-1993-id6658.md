@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.204, de 10 de maio de 1993
 
-PODER LEGISLATIVO
-
 LEI Nº 2204 de 10/05/1993
 
 ALTERA dispositivos da Lei nº 1975, de 31 de agosto de 1990.

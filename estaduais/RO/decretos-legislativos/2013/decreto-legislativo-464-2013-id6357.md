@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 464, de 15 de maio de 2013
 
-Assembleia Legislativa do Estado de Rondônia.
-
 DECRETO LEGISLATIVO N° 464, DE 15 DE MAIO DE 2013
 
 Concede a Medalha do Mérito Legislativo ao Cabo PM Rene Marques dos Santos.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.208, de 07 de agosto de 2015
 
-PODER LEGISLATIVO
-
 LEI Nº 4208 de 07/08/2015
 
 DISPÕE sobre as diretrizes para a elaboração e a execução da Lei Orçamentária de 2016, e dá outras providências.

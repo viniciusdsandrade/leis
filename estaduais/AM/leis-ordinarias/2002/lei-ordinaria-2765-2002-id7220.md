@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.765, de 19 de dezembro de 2002
 
-PODER LEGISLATIVO
-
 LEI Nº 2765 de 19/12/2002
 
 INSTITUI a política estadual de prevenção e atenção integral à saúde da pessoa portadora de diabetes e dá outras providências.

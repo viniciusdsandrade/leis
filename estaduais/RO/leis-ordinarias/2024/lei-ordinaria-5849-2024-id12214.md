@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 163 Disponibilização: 30/08/2024 Publicação: 30/08/2024
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.849, DE 30 DE AGOSTO DE 2024. Autoriza o Poder Executivo a abrir crédito adicional suplementar por superávit financeiro, até o valor de R$ 21.664.474,24, em favor da unidade orçamentária Fundo Especial do Corpo de Bombeiros Militar do Estado de Rondônia - Funesbom.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -38,7 +36,3 @@ CRÉDITO ADICIONAL SUPLEMENTAR POR SUPERÁVIT FINANCEIRO SUPLEMENTA Fonte Códig
 339031 2.759.0 100.000,00 339039 2.759.0 5.500.000,00 339047 2.759.0 30.000,00 339093 2.759.0 1.283,47 339093 2.700.0 31.810,00 REALIZAR PAGAMENTOS 15.014.06.182.1015.1490 DE PROFISSIONAIS 319004 2.759.0 100.000,00 TEMPORÁRIOS 339004 2.759.0 20.000,00 REALIZAR OBRAS E 15.014.06.182.2103.1275 MELHORIAS DE 449051 2.759.0 9.906.338,42 INFRAESTRUTURA 449051 2.755.0 2.565.210,62 449051 2.703.0 2.828.704,80 449051 2.706.0 192.131,31 TOTAL R$ 21.664.474,24
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 30/08/2024, às 14:36, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0052354085 e o código CRC BA076037.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.002316/2024-14 SEI nº 0052354085

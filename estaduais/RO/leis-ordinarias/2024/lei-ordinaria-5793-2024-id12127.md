@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 108 Disponibilização: 17/06/2024 Publicação: 14/06/2024
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.793, DE 14 DE JUNHO DE 2024. Autoriza o Poder Executivo a abrir crédito adicional suplementar por excesso de arrecadação, em favor da unidade orçamentária Secretaria de Estado de Finanças - Sefin e crédito adicional suplementar por anulação, em favor da unidade orçamentária Procuradoria-Geral do Estado - PGE, até o valor de R$ 12.480.429,08.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -64,7 +62,3 @@ PROCURADORIA-GERAL
 DO ESTADO - PGE REALIZAR PAGAMENTO DE ADVOGADOS DATIVOS, 11.003.04.846.0000.0023 HONORÁRIOS EVENTUAIS, 339091 1.711.0 12.480.429,08 RPV E OUTROS PAGAMENTOS JUDICIAIS TOTAL R$ 12.480.429,08
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 14/06/2024, às 17:26, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0049786602 e o código CRC 3AE9B620.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.001462/2024-22 SEI nº 0049786602

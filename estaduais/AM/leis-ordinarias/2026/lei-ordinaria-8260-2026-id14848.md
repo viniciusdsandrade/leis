@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.260, de 07 de maio de 2026
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 8.260, DE 7 DE MAIO DE 2026.
 
 DISPÕE sobre a obrigatoriedade de hospitais, clínicas e centros veterinários privados aceitarem exames laboratoriais e complementares pré-operatórios realizados em unidades públicas veterinárias, no âmbito do Estado do Amazonas.
@@ -42,5 +40,3 @@ IV – apresentarem informações suficientes para avaliação pré-operatória 
 **Art. 5º** O disposto nesta Lei não se aplica aos procedimentos que demandem métodos diagnósticos de alta complexidade indisponíveis na rede pública veterinária, desde que devidamente justificados pelo profissional responsável.
 
 **Art. 6º** Esta Lei entra em vigor na data de sua publicação oficial.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

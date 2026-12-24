@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 78 Disponibilização: 16/04/2021 Publicação: 15/04/2021
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 4.977, DE 15 DE ABRIL DE 2021.
 
 Autoriza o Poder Executivo a abrir Crédito Adicional Suplementar por Anulação e Crédito Adicional Especial por Anulação, até o valor de R$ 130.971.094,52, e cria Ação, para reforço de dotações consignadas no vigente orçamento.
@@ -40,8 +38,6 @@ Lei n° 4.320, de 19 de março de 1964.
 Palácio do Governo do Estado de Rondônia, em 15 de abril de 2021, 133° da República.
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=19388611&inf… 1/8
 
 ## ANEXO I
 
@@ -84,8 +80,6 @@ ASSEGURAR A REMUNERAÇÃO DE 13.001.04.122.1015.2234 PESSOAL ATIVO E ENCARGOS 31
 13.001.04.122.2041.2079 DESENVOLVER POLÍTICAS PÚBLICAS 339014 0100 100.000,00
 
 339030 0100 30.000,00
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=19388611&inf… 2/8
 
 339033 0100 60.000,00
 
@@ -137,8 +131,6 @@ CONSÓRCIO INTERESTADUAL DO 13.001.04.123.2133.4545 337170 0100 800.000,00 BRASI
 
 339030 0100 1.250.000,00
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=19388611&inf… 3/8
-
 339040 0100 3.050.000,00
 
 449052 0100 5.900.000,00
@@ -176,8 +168,6 @@ ASSEGURAR A REMUNERAÇÃO DE 11.025.26.122.1015.2234 PESSOAL ATIVO E ENCARGOS 31
 FUNDO DE APOIO À CULTURA DO 800.000,00 CAFÉ EM RONDÔNIA - FUNCAFÉ
 
 MODERNIZAR A CAFEICULTURA 339093 19.011.20.608.2005.1091 0100 800.000,00
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=19388611&inf… 4/8
 
 SECRETARIA DE ESTADO DE OBRAS E SERVIÇOS PÚBLICOS - 92.658.981,52 SEOSP
 
@@ -217,8 +207,6 @@ SECRETARIA DE ESTADO DO PLANEJAMENTO, ORÇAMENTO E 250.000,00 GESTÃO - SEPOG
 
 REALIZAR PAGAMENTOS DE 13.001.04.122.1015.2490 319004 0100 250.000,00 PROFISSIONAIS TEMPORÁRIOS
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=19388611&inf… 5/8
-
 SECRETARIA DE ESTADO DE 23.181.965,28 OBRAS E SERVIÇOS PÚBLICOS - SEOSP
 
 REALIZAR PAGAMENTOS DE 27.001.04.122.1015.2490 319004 0100 23.181.965,28 PROFISSIONAIS TEMPORÁRIOS
@@ -254,8 +242,6 @@ Tipo: Atividade.
 Descrição: Assegurar a remuneração de pessoal temporário e encargos sociais.
 
 Finalidade: Realizar pagamentos de remuneração de pessoal temporário e encargos sociais.
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=19388611&inf… 6/8
 
 Modo de Execução: Efetuar o pagamento da remuneração de pessoal temporário e encargos sociais.
 
@@ -293,8 +279,6 @@ Modo de Execução: Execução de serviços de terraplanagem, para melhorias de 
 
 Função/Subfunção: Agricultura/Promoção da produção agropecuária.
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=19388611&inf… 7/8
-
 Forma de Implementação: Direta.
 
 Esfera: Fiscal.
@@ -307,10 +291,4 @@ Meta Física: não cumulativo.
 
 Programa PDES: Diretriz 03 e Programa 004 - Fortalecimento da Agricultura Familiar.
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 15/04/2021, às 15:49, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0017377650 e o código CRC 173EB83F.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.157927/2021-56 SEI nº 0017377650
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=19388611&inf… 8/8
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 15/04/2021, às 15:49, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.

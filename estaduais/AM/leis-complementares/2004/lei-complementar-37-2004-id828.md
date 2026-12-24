@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 37, de 28 de setembro de 2004
 
-PODER LEGISLATIVO
-
 LEI COMPLEMENTAR Nº 37/2004 de 28/09/2004
 
 Ementa: MODIFICA dispositivos da Lei Complementar nº 19, de 29 de dezembro de 1997 – Código Tributário do Estado do Amazonas.

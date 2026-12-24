@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 300, de 07 de dezembro de 2000
 
-PODER LEGISLATIVO
-
 RESOLUÇÃO LEGISLATIVA Nº 300/2000 de 07/12/2000
 
 Ementa: AUTORIZA a doação de bens móveis do patrimônio da Assembléia Legislativa do Estado do Amazonas e dá outras providências.

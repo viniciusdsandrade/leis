@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 150 Disponibilização: 13/08/2024 Publicação: 13/08/2024
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.843, DE 13 DE AGOSTO DE 2024. Autoriza o Poder Executivo a abrir crédito adicional suplementar por superávit financeiro, até o valor de R$ 1.759.783,68, em favor da unidade orçamentária Junta Comercial do Estado de Rondônia - Jucer.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -35,14 +33,6 @@ ANEXO ÚNICO
 
 CRÉDITO ADICIONAL SUPLEMENTAR POR SUPERÁVIT FINANCEIRO SUPLEMENTA Fonte Código Especificação Despesa de Valor Recurso JUNTA COMERCIAL DO ESTADO DE RONDÔNIA - 1.759.783,68 JUCER ASSEGURAR A MANUTENÇÃO 11.022.23.122.1015.2087 449051 2.500.0 120.000,00 ADMINISTRATIVA DA UNIDADE 449052 2.500.0 300.000,00 339036 2.500.0 150.000,00
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=53355698&in… 1/2
-
 339039 2.500.0 769.783,68 339139 2.500.0 40.000,00 339040 2.500.0 300.000,00 REALIZAR PAGAMENTOS DA CONTRIBUIÇÃO DO PASEP 11.022.28.846.0000.0205 (PROGRAMA DE FORMAÇÃO 339047 2.500.0 80.000,00 DO PATRIMÔNIO DOS SERVIDORES PÚBLICOS) TOTAL R$ 1.759.783,68
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 13/08/2024, às 13:03, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0051758994 e o código CRC 6F561EC6.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.002229/2024-67 SEI nº 0051758994
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=53355698&in… 2/2

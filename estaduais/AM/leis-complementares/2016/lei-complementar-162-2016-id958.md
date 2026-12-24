@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 162, de 18 de março de 2016
 
-PODER LEGISLATIVO
-
 LEI COMPLEMENTAR Nº 162/2016 de 18/03/2016
 
 Ementa: ESTABELECE condições e requisitos para a classificação de Municípios de Interesse Turístico e dá outras providências.

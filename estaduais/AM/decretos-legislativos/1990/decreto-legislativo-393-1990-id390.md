@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 393, de 14 de dezembro de 1990
 
-PODER LEGISLATIVO
-
 DECRETO LEGISLATIVO Nº 393 de 14/12/1990
 
 Ementa:

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE RONDÔNIA ASSEMBLEIA LEGISLATIVA
-
 LEI N° 1599, DE 20 DE ABRIL DE 2006. Matéria vetada pelo Governador do Estado e mantido o texto pela Assembléia Legislativa, do Projeto de Lei que "Autoriza o Poder Executivo a criar o Concurso Cultural Escolar no âmbito da rede pública estadual de ensinoạ A Assembléia Legislativa do Estado de Rondônia manteve, e eu, Carlão de Oliveira, Presidente da Assembléia Legislativa, nos termos do § 7° do art. 42 da Constituição Estadual, promulgo a seguinte Lei:
 
 **Art. 1°.** Fica o Poder Executivo autorizado a criar, no âmbito da rede pública estadual de ensino o Concurso Cultural Escolar, nos termos desta Lei, com o objetivo de incentivar os educandos a desenvolverem suas aptidões em práticas culturais.

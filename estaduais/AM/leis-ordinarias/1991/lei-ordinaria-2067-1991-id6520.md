@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.067, de 20 de setembro de 1991
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2067 de 20/09/1991
 
 AUTORIZA o Poder Executivo contratar financiamento com a Caixa Econômica Federal - CEF, através do Programa de Apoio ao Desenvolvimento Urbano no valor de Cr$ 5.091.358.303,16.
@@ -32,5 +30,3 @@ AUTORIZA o Poder Executivo contratar financiamento com a Caixa Econômica Federa
 **Art. 4º** - Esta Lei entrará em vigor a partir da data de sua publicação.
 
 **Art. 5º** - Revogam-se as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

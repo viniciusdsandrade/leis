@@ -16,8 +16,6 @@ baixado_em: 2026-10-13
 
 Autor:.~I'..L.I~~...:.....L~~4""" D. O. nO
 
-Assembleia Legislativa do Estado de Rondônia
-
 LEI N° 4.233, DE 9 DE JANEIRO DE 2018.
 
 Declara de utilidade pública a Associação dos Ferroviários da Estrada de Ferro Madeira Mamoré - ASFEMM, com sede no Município de Porto Velho.

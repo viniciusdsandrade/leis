@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 147 Disponibilização: 30/07/2020 Publicação: 30/07/2020
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 4.816, DE 29 DE JULHO DE 2020.
 
 Autoriza o Poder Executivo a abrir Crédito Adicional Suplementar por Superavit Financeiro, até o valor de R$ 33.356.809,37, em favor da Unidade Orçamentária Assembleia Legislativa do Estado de Rondônia - ALE-RO e Crédito Adicional Suplementar por Anulação, até o valor de R$ 20.000.000,00, em favor das Unidades Orçamentárias: Departamento Estadual de Estradas de Rodagem e Transportes - DER e Secretaria de Estado do Planejamento, Orçamento e Gestão - SEPOG.
@@ -39,8 +37,6 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa de
 
 Palácio do Governo do Estado de Rondônia, em 29 de julho de 2020, 132° da República.
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=14254723&in… 1/3
-
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 ## ANEXO I
@@ -57,16 +53,8 @@ ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA - 20.000.000,00 ALE MANTER A ADMIN
 
 ## ANEXO III
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=14254723&in… 2/3
-
 CRÉDITO ADICIONAL SUPLEMENTAR POR ANULAÇÃO SUPLEMENTA
 
 DEPARTAMENTO ESTADUAL DE ESTRADAS DE RODAGEM 10.000.000,00 E TRANSPORTES - DER EFETUAR TRANSFERÊNCIAS 11.025.26.122.2106.2428 4440 0300 10.000.000,00 VOLUNTÁRIAS SECRETARIA DE ESTADO DO PLANEJAMENTO, 10.000.000,00 ORÇAMENTO E GESTÃO - SEPOG FOMENTAR O 13.001.04.122.2121.4546 DESENVOLVIMENTO NOS 10 4440 0300 10.000.000,00 POLOS REGIONAIS
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 29/07/2020, às 17:33, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0012712048 e o código CRC 253E419B.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.288857/2020-04 SEI nº 0012712048
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=14254723&in… 3/3
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 29/07/2020, às 17:33, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.

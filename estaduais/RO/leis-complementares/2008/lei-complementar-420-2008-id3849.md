@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 420, de 09 de janeiro de 2008
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI COMPLEMENTAR N° 420, DE 9 DE JANEIRO DE 2008.
 
 Dispõe sobre o Plano de Carreira, Cargos e Remuneração dos Profissionais da Educação Básica do Estado de Rondônia, e dá outras providências.

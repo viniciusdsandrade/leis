@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.736, de 05 de janeiro de 2024
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.736, DE 5 DE JANEIRO DE 2024.
 
 TORNA obrigatória a realização do Teste do Reflexo Vermelho em todos os hospitais e maternidades para crianças recém-nascidas no Estado do Amazonas.
@@ -42,5 +40,3 @@ II – ser realizado por profissional médico pediatra ou pelo médico assistent
 **Art. 6º** Aplicam-se as penalidades previstas na Lei Federal nº 6.437, de 20 de agosto de 1977, ou em outra que venha substituí-la, aos gestores responsáveis pelos estabelecimentos de saúde que infringirem as disposições desta Lei.
 
 **Art. 7º** Esta Lei entra em vigor após decorridos 90 (noventa) dias de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

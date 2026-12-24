@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 96 Disponibilização: 22/05/2020 Publicação: 21/05/2020
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 4.774, DE 21 DE MAIO DE 2020.
 
 Autoriza o Poder Executivo a abrir Crédito Adicional Suplementar por Anulação até o valor de R$ 6.750.000,00, em favor das Unidades Orçamentárias: Superintendência Estadual de Turismo - SETUR, Superintendência Estadual de Patrimônio e Regularização Fundiária- SEPAT e Secretaria de Estado de Finanças - SEFIN.
@@ -40,8 +38,6 @@ DO PLANEJAMENTO, 6.750.000,00 ORÇAMENTO E GESTÃO - SEPOG
 GESTÃO DA CAPTAÇÃO DE 13.001.04.122.2041.2422 4490 1100 250.000,00 RECURSOS
 
 13.001.04.122.2121.4546 FOMENTAR O 4490 0100 3.500.000,00 DESENVOLVIMENTO NOS
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=13085021&in… 1/3
 
 10 POLOS REGIONAIS
 
@@ -71,12 +67,4 @@ APRIMORAR A GESTÃO 14.001.04.129.2007.3013 3390 0100 1.733.700,00 DO CRÉDITO T
 
 TOTAL R$ 6.750.000,00
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=13085021&in… 2/3
-
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 21/05/2020, às 19:36, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0011637515 e o código CRC DC03BB2F.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.173878/2020-18 SEI nº 0011637515
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=13085021&in… 3/3
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 21/05/2020, às 19:36, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.

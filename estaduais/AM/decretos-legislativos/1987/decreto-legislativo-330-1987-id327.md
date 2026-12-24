@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 330, de 17 de junho de 1987
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO Nº 330 de 17/06/1987
 
 Ementa:
@@ -36,5 +34,3 @@ Decreto Legislativo nº 321, de 05 de dezembro de 1986, ficam reajustados em 40%
 **Art. 3º** - Revogadas as disposições em contrário.
 
 **Art. 4º** - Respeitado o disposto no artigo 1º, este Decreto Legislativo entrará em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

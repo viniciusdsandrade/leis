@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 896, de 11 de março de 2020
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO N. 896, DE 11 DE MARÇO DE 2020.
 
 APROVA o nome indicado para composição do Conselho Permanente de Disciplina do Corpo de Bombeiros Militar do Estado do Amazonas.
@@ -26,5 +24,3 @@ DECRETO LEGISLATIVO:
 **Art. 1.º** Fica aprovado o nome indicado para composição do Conselho Permanente de Disciplina do Corpo de Bombeiros Militar do Estado do Amazonas, a contar de 26 de fevereiro de 2020: RECONDUZIR NOME FUNÇÃO Conselho Permanente de Cel. QOBM Josemar de Souza Disciplina (CBMAM) Presidente Santos
 
 **Art. 2.º** Este Decreto Legislativo entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

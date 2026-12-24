@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.155, de 20 de janeiro de 2015
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 4155 de 20/01/2015
 
 TORNA obrigatória a afixação de cartazes em todos os estabelecimentos de comercialização de passagens aéreas no Estado, informando sobre o inteiro teor dos artigos 47 e 48 da Resolução ANAC n. 9, de 5 de junho de 2007, e dá outras providências.
@@ -34,5 +32,3 @@ Lei n. 2.228, de 29 de junho de 1994.
 **§3.º** Caberá ao PROCON/AM (Programa de Proteção e Orientação ao Consumidor do Estado do Amazonas) a fiscalização para o cumprimento das disposições e a aplicação da penalidade de multa prevista no caput.
 
 **Art. 3.º** Esta Lei entra em vigor no prazo de 60 (sessenta) dias após a data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

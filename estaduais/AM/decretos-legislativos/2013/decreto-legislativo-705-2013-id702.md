@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 705, de 11 de outubro de 2013
 
-PODER LEGISLATIVO
-
 DECRETO LEGISLATIVO Nº 705 de 11/10/2013 Ementa:
 
 APROVA a indicação dos nomes para compor o Conselho Estadual de Ciência, Tecnologia e Inovação - CONECTI.

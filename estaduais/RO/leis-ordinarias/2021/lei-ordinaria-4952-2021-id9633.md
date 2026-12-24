@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 12 Disponibilização: 20/01/2021 Publicação: 19/01/2021
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 4.952, DE 19 DE JANEIRO DE 2021. Altera, acresce e revoga dispositivos da Lei n° 688, de 27 de dezembro de 1996, altera dispositivos da Lei n° 950, de 22 de dezembro de 2000 e altera e revoga dispositivos da Lei n° 959, de 28 de dezembro de 2000.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte Lei:
@@ -39,7 +37,7 @@ art. 76, o valor da base de cálculo da multa será convertido em quantidade de 
 
 I - das multas calculadas de acordo com as alíneas “a” e “b” do inciso II do art. 76, aquela do respectivo imposto;
 
-II - das multas calculadas de acordo com a alínea “c” do inciso II do art. 76, aquela da apresentação das informações econômico-fiscais estabelecidas na legislação tributária; e https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17622479&infra\_s… 1/4
+II - das multas calculadas de acordo com a alínea “c” do inciso II do art. 76, aquela da apresentação das informações econômico-fiscais estabelecidas na legislação tributária; e
 
 III - das multas calculadas de acordo com o inciso III do art. 76, aquela da ocorrência do respectivo fato gerador.
 
@@ -64,8 +62,6 @@ III - das multas calculadas de acordo com o inciso III do art. 76, aquela da oco
 **§ 1°** ..........................................................................................................................................
 
 I - não exceder a 300 (trezentas) UPF/RO, computados, para esse fim, os juros de mora, e considerando-se o valor da UPF/RO vigente à data da decisão; ou
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17622479&infra\_s… 2/4
 
 **Art. 174.** As disposições desta Lei concernentes ao Processo Administrativo Tributário, ao pedido da restituição de tributos, à constituição do crédito tributário, à multa de mora, aos juros de mora, e à Certidão Negativa aplicam-se aos demais tributos da competência tributária do Estado.
 
@@ -93,7 +89,7 @@ https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web
 
 **Art. 4°** Acresce os §§ 1°, 2°, 3° e 4° ao art. 46-A da Lei n° 688, de 1996, com a seguinte redação:
 
-“Art. 46- A. .................................................................................................................................................. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17622479&infra\_s… 3/4
+“Art. 46- A. ..................................................................................................................................................
 
 **§ 1°** Os juros serão de 1% (um por cento) no mês do pagamento, exceto se esse for o do vencimento original da obrigação.
 
@@ -117,12 +113,6 @@ Palácio do Governo do Estado de Rondônia, em 19 de janeiro de 2021, 133° da R
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 19/01/2021, às 16:59, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 19/01/2021, às 16:59, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do
 
 Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0015760363 e o código CRC 24F6B102.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0030.482091/2020-94 SEI nº 0015760363
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17622479&infra\_s… 4/4

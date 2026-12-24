@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 766, de 08 de outubro de 2020
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 RESOLUÇÃO LEGISLATIVA N. 766, DE 06 DE OUTUBRO DE 2020.
 
 CONCEDE a Medalha Ruy Araújo ao Doutor AFONSO LUIZ COSTA LINS JÚNIOR, Presidente do Conselho Regional de Engenharia e Agronomia do Estado do Amazonas.
@@ -28,5 +26,3 @@ RESOLUÇÃO LEGISLATIVA:
 **Art. 2.º** A outorga da medalha supramencionada deve ocorrer em Sessão Solene, a ser realizada no Plenário Ruy Araújo, convocada pela Presidência da Assembleia Legislativa do Estado do Amazonas.
 
 **Art. 3.º** Esta Resolução Legislativa entra em vigor na data da sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

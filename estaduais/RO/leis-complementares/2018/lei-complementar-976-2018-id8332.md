@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI COMPLEMENTAR N. 976 , DE 27 DE ABRIL DE 2018. Altera a Lei Complementar n° 944, de 25 de abril de 2017, e acrescenta item 49 na Tabela de Especificação das Fontes/Destinações de Recursos do § 9° do artigo 5° da
 
 Lei n° 4.112, de 17 de julho de 2017.

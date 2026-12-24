@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 306, de 30 de março de 2001
 
-PODER LEGISLATIVO
-
 RESOLUÇÃO LEGISLATIVA Nº 306/2001 de 30/03/2001
 
 Ementa: ESTABELECE o rol das Comissões Técnicas Permanentes da Assembléia Legislativa do Estado do Amazonas, e dá outras providências.

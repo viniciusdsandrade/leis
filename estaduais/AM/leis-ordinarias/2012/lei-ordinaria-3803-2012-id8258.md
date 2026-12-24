@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.803, de 29 de agosto de 2012
 
-PODER LEGISLATIVO
-
 LEI Nº 3803 de 29/08/2012
 
 DISPÕE sobre a produção, o transporte interno, a comercialização, o armazenamento, a utilização, o destino final das embalagens vazias, o controle, a inspeção e a fiscalização de agrotóxicos, seus componentes e afins, no Estado do Amazonas e dá outras providências.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.568, de 14 de março de 2018
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.568, DE 14 DE MARÇO DE 2018.
 
 INSTITUI a Semana Estadual de Conscientização sobre os Direitos das Gestantes no Estado do Amazonas.
@@ -32,5 +30,3 @@ DECRETA:
 **Art. 3.º** O Poder Executivo poderá organizar, nortear e publicar as atividades da Semana Estadual de Conscientização sobre os Direitos das Gestantes, bem como as conclusões consequentes das atividades.
 
 **Art. 4.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444 www.ale.am.gov.br

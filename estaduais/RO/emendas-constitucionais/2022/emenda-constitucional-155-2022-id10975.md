@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-Assembleia Legislativa do Estado de Rondônia.
-
 EMENDA CONSTITUCIONAL Nº 155, DE 24 DE AGOSTO DE 2022. Repristina a redação do artigo 20-A da Constituição do Estado, dada pela Emenda Constitucional n° 72/2010.
 
 A MESA DIRETORA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do § 3º do artigo 38 da Constituição do Estado, promulga a seguinte Emenda ao texto Constitucional:

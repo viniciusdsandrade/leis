@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 386, de 22 de junho de 2017
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI PROMULGADA N. 386, DE 22 DE JUNHO DE 2017.
 
 DISPÕE sobre a criação de um aplicativo para denúncias de violação ao direito da criança e adolescente no Estado do Amazonas.
@@ -63,5 +61,3 @@ f) o aplicativo deverá ser acessível de forma gratuita.
 **Art. 6.º** As despesas decorrentes da execução desta Lei correrão à conta das dotações orçamentárias próprias.
 
 **Art. 7.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444, CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

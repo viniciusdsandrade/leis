@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.646, de 11 de agosto de 2011
 
-PODER LEGISLATIVO
-
 LEI Nº 3646 de 11/08/2011
 
 ALTERA, na forma que especifica, a remuneração dos servidores do Quadro de Pessoal Permanente do Sistema Estadual de Saúde, e dá outras providências.

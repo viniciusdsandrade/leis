@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 244, de 31 de março de 2015
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI PROMULGADA Nº 244 de 31/03/2015
 
 DISPÕE que as empresas que utilizam produtos nocivos à saúde do trabalhador e ao meio ambiente são responsáveis pela lavagem dos uniformes de seus empregados, conforme especifica.
@@ -34,5 +32,3 @@ LEI PROMULGADA:
 **Art. 4.º** O Poder Executivo regulamentará a presente lei.
 
 **Art. 5.º** Esta lei entrará em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.140, de 16 de março de 2020
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.140, DE 16 DE MARÇO DE 2020.
 
 INSTITUI a Campanha Estadual Escola Amiga dos Animais na rede pública estadual de ensino.
@@ -42,5 +40,3 @@ II – cuidados aos animais que poderão ser levados à escola em dia previament
 **Art. 4.º** Todas as escolas poderão aderir a Campanha Escola Amiga dos Animais, assim como as escolas das redes estadual e privada.
 
 **Art. 5.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

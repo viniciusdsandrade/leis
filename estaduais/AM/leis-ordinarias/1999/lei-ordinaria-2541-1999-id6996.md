@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.541, de 23 de junho de 1999
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2541 de 23/06/1999
 
 CONSIDERA de Utilidade Pública o CENTRO ESPÍRITA “CASA DO CAMINHO”, fundado em 01.04.94, instituição civil, de caráter filosófico, científico e religioso, sem fins lucrativos, com sede e foro em Manaus, Estado do Amazonas.
@@ -26,5 +24,3 @@ CONSIDERA de Utilidade Pública o CENTRO ESPÍRITA “CASA DO CAMINHO”, fundad
 **Art. 2º** - Revogam-se as disposições em contrário.
 
 **Art. 3º** - Esta Lei entrará em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

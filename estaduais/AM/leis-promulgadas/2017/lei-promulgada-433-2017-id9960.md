@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 433, de 18 de outubro de 2017
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI PROMULGADA N. 433, DE 18 DE OUTUBRO DE 2017.
 
 CRIA o serviço NARCODENÚNCIA no Estado de Amazonas.
@@ -31,5 +29,3 @@ LEI PROMULGADA:
 **Art. 2.º** A normatização desta Lei ficará a cargo do Poder Executivo.
 
 **Art. 3.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444, CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

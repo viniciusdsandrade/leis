@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 269, de 13 de julho de 2015
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI PROMULGADA Nº 269 de 13/07/2015
 
 DISPÕE sobre a instituição da Semana de Prevenção e Combate à Anemia Falciforme no Estado do Amazonas, a ser realizada, anualmente, na segunda semana do mês de maio.
@@ -46,5 +44,3 @@ VI - divulgar as atividades desenvolvidas pela rede pública estadual de saúde 
 **Art. 5.º** As despesas decorrentes da execução desta Lei correrão à conta de dotações orçamentárias próprias.
 
 **Art. 6.º** Esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

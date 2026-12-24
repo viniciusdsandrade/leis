@@ -32,5 +32,3 @@ II - a entrega da medalha a cada um dos agraciados ocorrerá em reunião solene,
 **Art. 2º** - Esta Resolução entrará em vigor na data de sua publicação.
 
 **Art. 3º** - Ficam revogadas as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

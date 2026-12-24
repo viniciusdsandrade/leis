@@ -645,8 +645,6 @@ II - servidores colocados à disposição de outros órgãos sem nus ou afastado
 
 l9
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 § 2". O valor da Gratificação de Efetivo Exercício será correspondente a 5% (cinco por cento) do Valor de Referência da Carreira D, Referência Salarial 16, constante da Tabela Salarial do Anexo XII desta
 
 Lei Complementar.
@@ -670,8 +668,6 @@ cApÍTULo vlu DAS TABELAS SALARIAIS
 §l".vETADO.
 
 § 2". O teto remuneratório dos cargos em comissão de que trata esta Lei Complementar não poderá exceder ao valor de R$ 8.000,00 (oito mil reais).
-
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
 
 § 3'. Os valores pagos acima do teto remuneratório de que tr:ata o parágrafo anterior, ficam dispensados de reposição e os valores excedentes deste teto, percebidos cle boa fe, até a entrada em vigor desta Lei Complementar, com base na legislação então vigente, não serão objeto de devolução, nos termos da Súmula n" 106 do Tribunal de Contas da União,
 

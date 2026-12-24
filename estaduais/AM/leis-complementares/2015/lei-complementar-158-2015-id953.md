@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 158, de 08 de outubro de 2015
 
-PODER LEGISLATIVO
-
 LEI COMPLEMENTAR Nº 158/2015 de 08/10/2015
 
 Ementa: MODIFICA dispositivos do Código Tributário do Estado do Amazonas, instituído pela Lei Complementar n. 19, de 1997.

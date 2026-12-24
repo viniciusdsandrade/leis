@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
-
 LEI N° 6.135 DE 30 DE DEZEMBRO DE 1999 DISPÕE, NOS TERMOS DO ARTIGO 176, § 1°, DA CONSTITUIÇÃO ESTADUAL, SOBRE O PLANO PARA O ESTADO DO PLURIANUAL 2000-2003 E DÁ OUTRAS QUADRIÊNIO PROVIDÊNCIAS.
 
 O GOVERNADOR DO ESTADO DE ALAGOAS Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.695, de 22 de dezembro de 2011
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3695 de 22/12/2011
 
 AUTORIZA o Estado do Amazonas a ceder o uso à FUNDAÇÃO NOKIA DE ENSINO da área que especifica.
@@ -34,5 +32,3 @@ IV - OESTE - com terras pertencentes à SUFRAMA reservada à Polícia Federal, l
 **Art. 3.º** A cessão deverá ser formalizada pela Secretaria de Estado de Educação e Qualidade do Ensino - SEDUC, por Termo de Cessão de Uso.
 
 **Art. 4.o** Esta Lei entra em vigor na data de sua publicação, retroagindo seus efeitos a 16 de agosto de 2007.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

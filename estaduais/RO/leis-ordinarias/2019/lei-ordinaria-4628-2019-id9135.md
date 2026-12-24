@@ -35,7 +35,7 @@ FUNDO DE RECONSTITUIÇÃO DE 576.065,14 BENS LESADOS - FRBL
 
 0649 LESADOS 180.000,00 3390 0649
 
-R$ 576.065,14 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_visualizar&acao\_origem=protocolo\_pesquisa\_rapida&id\_documento=976767... 1/2
+R$ 576.065,14
 
 31/10/2019ł
 
@@ -57,4 +57,4 @@ MULTAS PREVISTAS NA LEGISLAÇÃO SOBRE DEFESA 19100411 323.934,86 A 0249 DOS DIR
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 30/10/2019, sei! às 16:59, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1° e 2º, do assinatura
 
-Decreto n° 21.794, de 5 Abril de 2017. eletrônica A autenticidade deste documento pode ser conferida no site portal do SEL, informando o código verificador 8611420 e o código CRC C51F1F79. Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0035.425083/2019-67 SEl n° 8611420 Criado por 02253373206, versão 8 por 49755811249 em 30/10/2019 12:59:51. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_visualizar&acao\_origem=protocolo\_pesquisa\_rapida&id\_documento=976767... 2/2
+Decreto n° 21.794, de 5 Abril de 2017. eletrônica  Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0035.425083/2019-67 SEl n° 8611420 Criado por 02253373206, versão 8 por 49755811249 em 30/10/2019 12:59:51.

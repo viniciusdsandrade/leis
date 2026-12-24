@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.648, de 22 de agosto de 2011
 
-PODER LEGISLATIVO
-
 LEI Nº 3648 de 22/08/2011
 
 ALTERA, na forma que especifica, a remuneração dos servidores do Quadro de Pessoal da Fundação Televisão Rádio e Cultura do Amazonas - FUNTEC, e dá outras providências.

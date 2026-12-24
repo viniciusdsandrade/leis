@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.508, de 01 de julho de 2021
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.508, DE 1.º DE JULHO DE 2021.
 
 INSTITUI os Jogos Abertos da Terceira Idade no Estado do Amazonas.
@@ -31,5 +29,3 @@ O PRESIDENTE DA MESA DIRETORA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS, n
 **Parágrafo único.** Poderão representar o Município, associações e entidades que atuam com a pessoa idosa, desde que designadas pelo Poder Executivo Municipal para tal fim.
 
 **Art. 4.º** Esta Lei entra em vigor após decorridos 90 (noventa) dias da data de sua publicação oficial.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 Q-;;'~~~;~~;rJ nulor J)~~\_\_ DO o ;;-•••••••..• W ... ..n de. I ..! í9
 
-ESTADO DE RONDÔNIA
-
-ASSEMBLÉIA LEGISLATIVA
-
 EMENDA CONSTITUCIONAL NQ 02
 
 Suprime o parágrafo único do Art. 42 das Disposições Constitucionais Tran sitórias da Constituição do Estado de Rondônia.

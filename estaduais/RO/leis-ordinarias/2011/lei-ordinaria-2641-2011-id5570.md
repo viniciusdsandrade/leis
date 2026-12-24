@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 1943 vA /, 1981 RONDÔNIA
 
-Assembléia Legislativa do Estado de Rondônia
-
 LEI N° 2.641, DE 12 DE DEZEMBRO DE 2011
 
 Revoga as Leis n° 2.387, de janeiro de 2011, n° 2.388, de janeiro de 2011, e n° 2.502, de junho de 2011.

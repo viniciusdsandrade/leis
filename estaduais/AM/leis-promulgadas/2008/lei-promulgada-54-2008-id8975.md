@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 54, de 12 de março de 2008
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI PROMULGADA Nº 54 de 12/03/2008
 
 REAJUSTA os vencimentos dos servidores efetivos da Assembléia Legislativa do Estado do Amazonas e dá outras providências.
@@ -38,5 +36,3 @@ II - 7% (sete por cento) a contar de 1º de março de 2008.
 **Art. 5º** - As despesas decorrentes desta lei correrão à conta do orçamento do Legislativo Estadual.
 
 **Art. 6º** - Revogadas as disposições em contrário, esta lei entrará em vigor na data de sua publicação, com efeitos financeiros a partir de 1º de março de 2008.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.916, de 30 de junho de 2008
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 1916 , DE 30 DE JUNHO DE 2008.
 
 Determina a fixação de placas indicativas de prestação de serviços ao SUS bem como a especificação de especialidades e serviços prestados.

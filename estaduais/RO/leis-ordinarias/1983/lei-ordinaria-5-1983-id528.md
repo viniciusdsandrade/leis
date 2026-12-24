@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 ♦■"
 
-GOVERNADORIA
-
 LEI N\* 0€ DE JV DE DE 1983
 
 Fixa os limites do Municí pio de Cerejeiras.

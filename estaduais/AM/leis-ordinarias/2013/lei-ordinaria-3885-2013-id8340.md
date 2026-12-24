@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.885, de 23 de maio de 2013
 
-PODER LEGISLATIVO
-
 LEI Nº 3885 de 23/05/2013
 
 FIXA os subsídios dos Conselheiros, Procuradores e Auditores do Tribunal de Contas do Estado do Amazonas.

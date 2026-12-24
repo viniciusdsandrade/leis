@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 li
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 1431, DE 30 DE DEZEMBRO DE 2004.
 
 Altera o artigo 2°, da Lei n° 509, de 8 de setembro de 1993, que "Fixa o efetivo da Polícia Militar do Estado", e dá outras providências.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 545, de 13 de junho de 2008
 
-PODER LEGISLATIVO
-
 DECRETO LEGISLATIVO Nº 545 de 13/06/2008
 
 Ementa:

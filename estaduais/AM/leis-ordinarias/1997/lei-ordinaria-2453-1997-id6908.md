@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.453, de 21 de julho de 1997
 
-PODER LEGISLATIVO
-
 LEI Nº 2453 de 21/07/1997
 
 DISPÕE sobre o Quadro de Pessoal do Tribunal de Contas do Estado do Amazonas e dá outras providências.

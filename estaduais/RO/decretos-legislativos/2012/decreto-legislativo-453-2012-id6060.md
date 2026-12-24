@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 453, de 20 de dezembro de 2012
 
-Assembleia Legislativa do Estado de Rondônia.
-
 DECRETO LEGISLATIVO N° 453, DE 20 DE DEZEMBRO DE 2012.
 
 Concede a Medalha do Mérito Legislativo ao Soldado PM Hemerson dos Santos Ferreira.

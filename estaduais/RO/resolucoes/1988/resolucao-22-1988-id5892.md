@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução nº 22, de 23 de setembro de 1988
 
-ESTADO DE RONDONIA
-
 Assembléia Legislativa
 
 RESOLUÇÃO NQ 22

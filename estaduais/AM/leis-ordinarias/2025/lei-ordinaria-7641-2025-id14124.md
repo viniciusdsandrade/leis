@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.641, de 08 de julho de 2025
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.641, DE 8 DE JULHO DE 2025.
 
 DISPÕE sobre as diretrizes para a elaboração e a execução da Lei Orçamentária de 2026.
@@ -46,8 +44,6 @@ VIII – as disposições finais.
 #### CAPÍTULO II DAS METAS E PRIORIDADES DA ADMINISTRAÇÃO PÚBLICA ESTADUAL
 
 **Art. 2º** Em consonância com o artigo 157, § 2º, inciso I, da Constituição Estadual, as Metas e as Prioridades da Administração Pública Estadual para o exercício financeiro de 2026, serão estabelecidas no Plano Plurianual 2024-2027.
-
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 
 #### CAPÍTULO III DA PROJEÇÃO DAS RECEITAS E DESPESAS PARA O EXERCÍCIO FINANCEIRO DE 2026
 
@@ -81,11 +77,7 @@ V – a desmobilização ou aquisição de ativos públicos.
 
 **§ 2º** O Poder Executivo colocará à disposição dos demais Poderes, do Ministério Público e da Defensoria Pública, no mínimo, trinta dias antes do prazo final para encaminhamento de suas propostas orçamentárias, os estudos e as estimativas das receitas para o exercício de 2026, inclusive da receita corrente líquida, e as respectivas memórias de cálculo, nos termos do § 3º do artigo 12 da Lei Complementar Federal nº 101, de 4 de maio de 2000.
 
-**§ 3º** As receitas diretamente arrecadadas dos órgãos, fundos, autarquias, fundações, empresas públicas, sociedades de economia mista e demais empresas em que o Estado, direta ou indiretamente, detenha a maioria do capital social com direito a voto, devem ser registradas nas suas respectivas unidades gestoras de origem e serem destinadas a custear, preferencialmente,
-
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
-os gastos com pessoal, auxílios, benefícios e encargos sociais.
+**§ 3º** As receitas diretamente arrecadadas dos órgãos, fundos, autarquias, fundações, empresas públicas, sociedades de economia mista e demais empresas em que o Estado, direta ou indiretamente, detenha a maioria do capital social com direito a voto, devem ser registradas nas suas respectivas unidades gestoras de origem e serem destinadas a custear, preferencialmente, os gastos com pessoal, auxílios, benefícios e encargos sociais.
 
 #### CAPÍTULO IV DOS CRITÉRIOS PARA A DISTRIBUIÇÃO SETORIAL E REGIONAL DOS RECURSOS PARA OS ÓRGÃOS E PODERES DO ESTADO E PARA OS MUNICÍPIOS
 
@@ -125,8 +117,6 @@ VIII – às ações e serviços de saúde, conforme item 4 do Anexo II desta Le
 
 IX – aos convênios de entrada firmados com entidades nacionais e internacionais;
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 X – à fixação das despesas com sentenças judiciais transitadas em julgado, conforme item 8 do Anexo II desta Lei;
 
 XI – à fixação de despesas com os serviços da dívida, conforme item 9 do Anexo II desta Lei;
@@ -161,8 +151,6 @@ I – existirem cargos vagos a preencher;
 
 II – houver prévia dotação orçamentária suficiente para o atendimento da despesa; e
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 III – for observado o limite previsto no artigo 8º desta Lei.
 
 **Art. 10.** No exercício financeiro de 2026, as despesas com pessoal e encargos sociais dos três Poderes do Estado, bem como do Ministério Público, observarão o limite de 60% (sessenta por cento) da Receita Corrente Líquida Estadual, de acordo com a legislação vigente.
@@ -193,8 +181,6 @@ III – manifestação técnica da Secretaria de Estado da Fazenda sobre o méri
 
 **§ 2º** Os Órgãos e Entidades do Poder Executivo, quando da possibilidade de aumento na despesa com pessoal, deverão encaminhar a estimativa do impacto orçamentário-financeiro no exercício em que deva entrar em vigor e nos dois subsequentes, juntamente com a declaração do titular do órgão e do ordenador de despesa, conforme estabelecem os artigos 16 e 17 da Lei Complementar nº 101, de 4 de maio de 2000, à Secretaria de Estado da Fazenda e à Fundação Fundo Previdenciário do Estado do Amazonas, órgãos responsáveis pelo cálculo a que se refere o
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 inciso III do §2º do artigo 10 desta Lei.
 
 **§ 3º** As propostas previstas no §1º deste artigo e as Leis delas decorrentes, não poderão conter dispositivo que crie ou aumente despesa com efeitos financeiros anteriores à sua entrada em vigor ou à plena eficácia da norma.
@@ -224,8 +210,6 @@ Capítulo.
 ##### Seção I Da Estrutura e Organização dos Orçamentos
 
 **Art. 15.** Para efeito desta Lei, entende-se por:
-
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 
 I – PROGRAMA: instrumento de organização da ação governamental, visando à concretização dos objetivos pretendidos, sendo mensurado por indicadores estabelecidos no Plano Plurianual;
 
@@ -260,8 +244,6 @@ I – produto diferente daquele informado na ação; e
 II – denominação que evidencie finalidade divergente daquela especificada na ação.
 
 **§ 4º** A finalidade da ação, constante na especificação dos subtítulos, durante a execução orçamentária, poderá sofrer alteração, desde que seja para fins de complementação, sob a
-
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 
 supervisão dos Órgãos Centrais de Planejamento e Orçamento do Estado.
 
@@ -302,8 +284,6 @@ VI – Amortização da Dívida (6).
 **§ 5º** A modalidade de aplicação destina-se a indicar se os recursos serão aplicados:
 
 I – diretamente, pela unidade detentora do crédito orçamentário ou, mediante descentralização de crédito orçamentário, por outro órgão ou entidade integrante dos
-
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 
 Orçamentos Fiscal ou da Seguridade Social; ou
 
@@ -351,11 +331,7 @@ XIX – Aplicação Direta Decorrente de Operação de Órgãos, Fundos e Entida
 
 XX – a Reserva de Contingência, prevista no artigo 22 desta Lei, será identificada pelo dígito (99), no que se refere à modalidade de aplicação, sendo vedada a execução orçamentária na referida modalidade.
 
-**Art. 18.** Fica o Poder Executivo autorizado a incorporar na elaboração dos orçamentos, as eventuais modificações ocorridas na estrutura organizacional do Estado, bem como na
-
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
-classificação orçamentária da receita e da despesa, por alterações na legislação federal, ocorridas após o encaminhamento do Projeto da Lei de Diretrizes Orçamentárias 2026, à Assembleia Legislativa do Estado do Amazonas.
+**Art. 18.** Fica o Poder Executivo autorizado a incorporar na elaboração dos orçamentos, as eventuais modificações ocorridas na estrutura organizacional do Estado, bem como na classificação orçamentária da receita e da despesa, por alterações na legislação federal, ocorridas após o encaminhamento do Projeto da Lei de Diretrizes Orçamentárias 2026, à Assembleia Legislativa do Estado do Amazonas.
 
 **Art. 19.** A alocação dos créditos orçamentários será feita diretamente à unidade orçamentária responsável pela execução das ações correspondentes, ficando proibida a consignação de recursos a título de transferências para unidades integrantes dos Orçamentos Fiscal e da Seguridade Social.
 
@@ -385,8 +361,6 @@ II – DESPESAS: discriminadas na forma prevista no artigo 17 e nos demais dispo
 
 **Art. 21.** A Lei Orçamentária Anual, discriminará em categorias de programação específicas as dotações destinadas:
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 I – à participação em constituição ou aumento de capital das empresas;
 
 II – ao pagamento de precatórios judiciais de que trata o artigo 100 da Constituição Federal, alterado pelas Emendas Constitucionais nos 62, de 9 de dezembro de 2009, 113 de 08 de dezembro de 2021 e 114, de 16 dezembro de 2021 e Lei Estadual nº 6.112, de 23 de dezembro de 2022, alterada pela Lei nº 6.219, de 30 de março de 2023; e
@@ -409,11 +383,7 @@ III – ao cumprimento de débitos judiciais transitados em julgado considerados
 
 **Art. 25.** Na elaboração e execução dos Orçamentos Fiscal e da Seguridade Social de todos os Poderes, deverão ser observados os limites de despesas com pessoal, na forma do disposto nos artigos 8º e 11 desta Lei, respectivamente.
 
-**Art. 26.** Os projetos em fase de execução, desde que revalidados à luz das prioridades
-
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
-estabelecidas nesta Lei, terão preferência sobre novos projetos.
+**Art. 26.** Os projetos em fase de execução, desde que revalidados à luz das prioridades estabelecidas nesta Lei, terão preferência sobre novos projetos.
 
 **Art. 27.** O custeio com pessoal e encargos sociais terá prevalência absoluta sobre qualquer outro tipo de dispêndio.
 
@@ -447,11 +417,7 @@ V – data da autuação do precatório; e
 
 VI – valor do precatório a ser pago.
 
-**§ 3º** Compete aos Poderes, ao Ministério Público e à Defensoria Pública alocar recursos,
-
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
-em seus respectivos orçamentos, para o pagamento de precatórios e requisições de pequeno valor, decorrentes de decisões judiciais favoráveis aos servidores a eles vinculados, não sendo permitido ao Poder Executivo assumir as referidas despesas.
+**§ 3º** Compete aos Poderes, ao Ministério Público e à Defensoria Pública alocar recursos, em seus respectivos orçamentos, para o pagamento de precatórios e requisições de pequeno valor, decorrentes de decisões judiciais favoráveis aos servidores a eles vinculados, não sendo permitido ao Poder Executivo assumir as referidas despesas.
 
 **Art. 33.** Se o Projeto de Lei Orçamentária Anual não for aprovado pela Assembleia Legislativa do Estado do Amazonas e a respectiva Lei não for sancionada pelo Governador do Estado até 31 de dezembro de 2025, a programação nele constante poderá ser executada para o atendimento de despesas que constituem obrigações constitucionais ou legais do Estado, selecionadas no Anexo II desta Lei.
 
@@ -479,11 +445,7 @@ VII – o demonstrativo das Transferências Constitucionais aos Municípios.
 
 ###### Subseção I Ao Setor Privado
 
-**Art. 35.** A transferência de recursos a título de subvenções sociais, nos termos do artigo 16 da Lei Federal nº 4.320, de 17 de março de 1964, atenderá as entidades privadas, sem fins lucrativos, que exerçam atividades de natureza continuada nas áreas de assistência social, saúde e educação, prestem atendimento direto ao público e tenham certificação de entidade
-
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
-beneficente, de acordo com a área de atuação, nos termos da legislação vigente.
+**Art. 35.** A transferência de recursos a título de subvenções sociais, nos termos do artigo 16 da Lei Federal nº 4.320, de 17 de março de 1964, atenderá as entidades privadas, sem fins lucrativos, que exerçam atividades de natureza continuada nas áreas de assistência social, saúde e educação, prestem atendimento direto ao público e tenham certificação de entidade beneficente, de acordo com a área de atuação, nos termos da legislação vigente.
 
 **Art. 36.** A transferência de recursos a título de contribuição corrente somente será destinada a despesas orçamentárias às quais não correspondam contraprestação direta em bens e serviços e não sejam reembolsáveis pelo recebedor, inclusive as destinadas a atender as despesas de manutenção de outras entidades de direito público ou privado.
 
@@ -507,11 +469,7 @@ V – qualificadas para o desenvolvimento de atividades culturais.
 
 **§ 3º** A contratação de serviços de consultoria, inclusive aquela realizada no âmbito de acordos de cooperação técnica com organismos e entidades internacionais, somente será autorizada para execução de atividades que, comprovadamente, não possam ser desempenhadas por servidores ou empregados da administração pública estadual, no âmbito do órgão ou entidade, publicando-se no Diário Oficial do Estado, além do extrato, a justificativa e a autorização do contrato, descrição completa do objeto do contrato, o quantitativo médio de consultores, custo total e a especificação dos serviços e o prazo de conclusão.
 
-**Art. 38.** As entidades qualificadas como Organização da Sociedade Civil de Interesse Público – OSCIP, Organizações da Sociedade ‘Civil – OSC e a Organização Social – OS, e as entidades detentoras do Título de Utilidade Pública Estadual, poderão receber recursos oriundos de transferências previstas na Lei Federal nº 4.320, de 17 de março de 1964, por meio de instrumentos jurídicos, preferencialmente, Termo de Parceria ou Termo de Colaboração, caso em
-
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
-que deverão ser observadas as disposições das Leis Federais n os 9.790, de 23 de março de 1999; 9.637, de 15 de maio de 1998; 13.019, de 31 de julho de 2014, respectivamente; Lei Estadual nº 3.017, de 21 de dezembro de 2005, Decreto Estadual nº 42.086 de 18 de março de 2020 e
+**Art. 38.** As entidades qualificadas como Organização da Sociedade Civil de Interesse Público – OSCIP, Organizações da Sociedade ‘Civil – OSC e a Organização Social – OS, e as entidades detentoras do Título de Utilidade Pública Estadual, poderão receber recursos oriundos de transferências previstas na Lei Federal nº 4.320, de 17 de março de 1964, por meio de instrumentos jurídicos, preferencialmente, Termo de Parceria ou Termo de Colaboração, caso em que deverão ser observadas as disposições das Leis Federais n os 9.790, de 23 de março de 1999; 9.637, de 15 de maio de 1998; 13.019, de 31 de julho de 2014, respectivamente; Lei Estadual nº 3.017, de 21 de dezembro de 2005, Decreto Estadual nº 42.086 de 18 de março de 2020 e
 
 Decreto Federal nº 11.948 de 12 de março de 2024.
 
@@ -541,8 +499,6 @@ emendas parlamentares impositivas individuais e coletivas.
 
 I – 0,5% (meio por cento) a 2% (dois por cento) para Municípios com até 50.000 (cinquenta mil) habitantes;
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 II – 2% (dois por cento) a 4% (quatro por cento) para Municípios de 50.000 (cinquenta mil) habitantes.
 
 **Art. 42.** A partir da instituição do Cadastro Informativo de Inadimplência do Estado – CADIN/AM, de que trata a Lei nº 2.596, de 28 de janeiro de 2000, somente poderão receber transferências de recursos, a título de subvenção social, auxílio ou transferências voluntárias, as entidades ou municípios, conforme o caso, que comprovarem regularidade junto ao referido cadastro.
@@ -566,8 +522,6 @@ Lei Orçamentária Anual e em seus créditos adicionais poderão ser modificados
 I – dos dirigentes dos órgãos detentores do crédito, quando as alterações orçamentárias envolverem somente os subtítulos e as modalidades de aplicação dentro de uma mesma ação; e
 
 II – do Secretário de Estado da Fazenda, quando as alterações orçamentárias forem referentes à permuta de fontes de recursos.
-
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 
 **§ 1º** A portaria referente à alteração que trata o inciso I do caput deste artigo, deverá ser assinada somente pelo dirigente do órgão detentor do crédito.
 
@@ -593,8 +547,6 @@ PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 
 **§ 4º** Nos casos de crédito à conta de recursos de excesso de arrecadação, as exposições de motivos, de que trata o § 1º deste artigo, conterão a atualização das estimativas de receitas para o exercício, apresentadas de acordo com a classificação de que trata o inciso I do § 1º do artigo 20 desta Lei.
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 **§ 5º** Os créditos adicionais, aprovados pela Assembleia Legislativa do Estado do Amazonas, serão considerados automaticamente abertos, com a sanção da respectiva Lei.
 
 **Art. 48.** Os recursos alocados na Lei Orçamentária Anual, destinados ao pagamento de precatórios judiciais, somente poderão ser cancelados, para a abertura de créditos adicionais com outra finalidade, mediante autorização específica da Assembleia Legislativa do Estado do Amazonas ou para fins de encerramento do exercício.
@@ -614,8 +566,6 @@ PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 ##### Seção VI Das Diretrizes Específicas do Orçamento da Seguridade Social
 
 **Art. 54.** O Orçamento da Seguridade Social compreenderá as dotações destinadas a atender às ações de saúde, previdência e assistência social, na forma do disposto nos artigos 181, 182, 183, 184 e 185 da Constituição Estadual, e nos artigos 194, 195, 196, 198, 199, 200, 201, 203 e 204 da Constituição Federal e Emenda Constitucional nº 29, de 13 de setembro de 2000, regulamentada pela Lei Complementar nº 141, de 13 de janeiro de 2012.
-
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 
 ##### Seção VII Das Diretrizes Específicas do Orçamento de Investimentos das Estatais
 
@@ -647,8 +597,6 @@ V – de outras origens.
 
 **Art. 57.** O Poder Executivo deverá elaborar e publicar, até 30 (trinta) dias após a publicação da Lei Orçamentária Anual de 2026, Cronograma Anual de Desembolso Mensal, por órgão do Poder Executivo, observando, em relação às despesas constantes nesse cronograma, a
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 abrangência necessária à obtenção das metas fiscais, nos termos do artigo 8º da Lei Complementar Federal nº 101, de 4 de maio de 2000.
 
 **Art. 58.** Caso seja necessária à limitação do empenho das dotações orçamentárias e da movimentação financeira de que trata o artigo 9º da Lei Complementar Federal nº 101, de 4 de maio de 2000, será fixado, separadamente, percentual de limitação do conjunto de “projetos” e de “atividades” e “operações especiais”, calculado de forma proporcional à participação dos Poderes, do Ministério Público e da Defensoria Pública no total das dotações iniciais constantes na Lei Orçamentária Anual de 2026, em cada um dos 2 (dois) conjuntos, excluídas:
@@ -675,8 +623,6 @@ I – benefícios e incentivos fiscais;
 
 II – equalização do sistema de tributação do Imposto Sobre Operações Relativas à Circulação de Mercadorias e Sobre Prestações de Serviços de Transporte Interestadual e
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 Intermunicipal e de Comunicação – ICMS;
 
 III – fiscalização e controle das renúncias fiscais condicionadas;
@@ -699,11 +645,7 @@ V – tratamento diferenciado às microempresas e empresas de pequeno porte e co
 
 **Art. 61.** Na concessão de financiamentos a que se refere o artigo anterior, serão observadas as seguintes prioridades:
 
-I – estímulo ao uso múltiplo e sustentável das florestas do Estado do Amazonas,
-
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
-mediante a utilização de seus recursos madeireiros e não madeireiros disponíveis, utilizando manejo florestal sustentável;
+I – estímulo ao uso múltiplo e sustentável das florestas do Estado do Amazonas, mediante a utilização de seus recursos madeireiros e não madeireiros disponíveis, utilizando manejo florestal sustentável;
 
 II – apoio ao desenvolvimento de empreendimentos empresariais, agroindustriais, cooperativas, associações e produtores rurais, que se insiram na cadeia produtiva da fruticultura, mandiocultura, fitoterápicos e fitocosméticos, manejo de crocodilianos, pesca e piscicultura, florestais e não madeireiros, turismo, juta e malva, extração do látex, castanha, guaraná, feijão de praia e outros de relevância para o Estado;
 
@@ -726,8 +668,6 @@ X – expansão da infraestrutura da indústria, da agricultura e da agroindúst
 XI – necessidade de sustentabilidade ambiental, com a desburocratização para fins de financiamento agropecuário no Bioma Amazônia, usando-se o crédito para promover ganhos de produtividade e possibilitar maior produção em menos terras, aumentando a redução do desmatamento;
 
 XII – as concessões de financiamentos ao setor rural estão condicionadas ao cumprimento da Lei nº 12.651, de 25 de maio de 2012, Decreto nº 7.830, de 17 de outubro de 2012, que dispõe sobre o Cadastro Ambiental Rural e Resolução nº 4.422, de 25 de junho de
-
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 
 2015, bem como a Lei Estadual nº 7.434, de 07 de abril de 2025, que dispõe sobre a concessão de crédito e dispensa de licenciamento ambiental;
 
@@ -752,8 +692,6 @@ XXI – apoio ao desenvolvimento de cooperativas de catadores de matérias recic
 #### CAPÍTULO IX DO REGIME DE EXECUÇÃO DAS EMENDAS PARLAMENTARES ESTADUAIS IMPOSITIVAS DE BANCADAS E INDIVIDUAIS
 
 **Art. 62.** O Projeto de Lei Orçamentária Anual disporá de reservas específicas para o atendimento das emendas parlamentares impositivas, conforme preconiza os §§§ 8°. 9º, 10 e 11 do art. 158 da Emenda Constitucional nº 126, de 30 de julho de 2021.
-
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 
 **§ 1º** As emendas parlamentares impositivas individuais serão aprovadas no limite previsto no art. 158, § 8º, da Constituição Estadual, com a metade deste percentual destinada a ações e serviços públicos de saúde.
 
@@ -791,8 +729,6 @@ emendas individuais, e o dobro deste valor para as emendas de iniciativa de banc
 
 Emendas Parlamentares ao Orçamento Estadual da Assembleia Legislativa do Estado do
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 Amazonas.
 
 § 7ºAs alterações posteriores nas emendas impositivas de bancada, só poderão ser realizadas pela bancada autora da emenda mediante elaboração de nova ata, sendo que, ocorrendo a mudança da composição da Bancada do partido ou bloco partidário, somente poderão ser alteradas mediante autorização da Mesa Diretora.
@@ -814,8 +750,6 @@ Amazonas.
 **§ 3º** Não será objeto de remanejamento, por parte do órgão, os eventuais saldos parciais ou totais de emenda parlamentar impositiva para outras programações divergentes à sua origem e objeto ao qual foi criado, podendo o saldo remanescente ser reutilizado a critério pelo parlamentar autor da emenda, podendo realizar nova indicação, obedecendo o calendário previsto na legislação.
 
 **Art. 65.** As dotações orçamentárias destinadas ao atendimento das emendas parlamentares impositivas individuais e de bancada, de que trata este capítulo, estando compatíveis com os objetos propostos, seguirão a programação financeira e os cronogramas de execução mensal estabelecido nos incisos I, e §§ 1º e 2º, do artigo 6º da Emenda Constitucional
-
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 
 nº 126, de 30 de julho de 2021, observado a regra receita corrente líquida para fins de aplicação dos limites de despesa de pessoal de que trata o caput do artigo 161 da Constituição Estadual.
 
@@ -839,8 +773,6 @@ Lei Orçamentária Anual de que trata o artigo 62.
 
 **§ 2º** Não poderão ser cancelados recursos correspondentes a pessoal e encargos sociais, serviços da dívida, transferências constitucionais aos municípios, precatórios, obrigações tributárias e contributivas, fontes vinculadas, operações de crédito, encargos com pensões especiais e outras obrigações, recursos próprios de unidades da administração indireta, exceto quando remanejados para a própria unidade, contrapartidas de programas financiados, valor referente ao percentual mínimo estabelecido para a reserva de contingência contida no artigo22 desta Lei, valor projetado para custeio de contas públicas alocados em ação específica e
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 manutenção mínima dos órgãos e unidades da administração pública, para se constituírem em recursos de emendas à despesa.
 
 **Art. 70.** As proposições legislativas e as suas emendas, observado o disposto no artigo 59 da Constituição Federal, que, direta ou indiretamente, importem ou autorizem redução de receita ou aumento de despesa, deverão ser instruídas, obrigatoriamente, com demonstrativo do impacto orçamentário-financeiro no exercício em que devam entrar em vigor e nos dois exercícios subsequentes.
@@ -862,8 +794,6 @@ manutenção mínima dos órgãos e unidades da administração pública, para s
 **Art. 72.** Sem prejuízo das demais regras aplicáveis à espécie, o não recolhimento mensal da retenção em folha de pagamento dos órgãos e entidades da Administração Direta, Indireta e Fundacional do Poder Executivo, dos demais Poderes e do Ministério Público, do imposto de que trata o inciso I doartigo157 da Constituição Federal, autoriza a automática compensação, pelo Tesouro Estadual, dos valores correspondentes, no mês subsequente.
 
 **Art. 73.** O desembolso dos recursos financeiros, correspondentes aos créditos orçamentários e adicionais consignados aos Poderes Legislativo, Judiciário e ao Ministério Público será feito até o dia 20 (vinte) de cada mês, na forma do disposto no artigo 160 da Constituição Estadual, assim como a Defensoria Pública.
-
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 
 **Art. 74.** A base de cálculo da receita tributária líquida a ser repassada aos Poderes Legislativo, Judiciário, ao Ministério Público e a Defensoria Pública considerará a receita tributária líquida do mês imediatamente anterior àquele do repasse.
 
@@ -887,11 +817,7 @@ PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 
 **§ 1º** O disposto neste artigo não prejudicará a entrega das receitas vinculadas aos respectivos beneficiários.
 
-**§ 2º** A comprovação de utilização das receitas vinculadas do Tesouro Estadual, nas
-
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
-finalidades para as quais foram instituídas, será demonstrada mediante relatório anual da execução da despesa orçamentária.
+**§ 2º** A comprovação de utilização das receitas vinculadas do Tesouro Estadual, nas finalidades para as quais foram instituídas, será demonstrada mediante relatório anual da execução da despesa orçamentária.
 
 **Art. 83.** Para os efeitos do artigo 16 da Lei Complementar Federal nº 101, de 4 de maio de 2000:
 
@@ -920,8 +846,6 @@ III – pela verificação das restrições financeiras à emissão de empenho e
 IV – pela retenção e recolhimento tributário e previdenciário, garantindo que as obrigações fiscais e previdenciárias sejam cumpridas; e
 
 V – pela observância da precedência para a execução de ações governamentais de natureza contínua e permanente.
-
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 
 **Art. 88.** Acompanha esta Lei o Anexo II, contendo a relação das ações que constituem obrigações constitucionais ou legais do Estado, nos termos do § 2º do artigo 9º da Lei Complementar Federal nº 101, de 4 de maio de 2000.
 
@@ -1205,7 +1129,7 @@ Valor Previsto Valor Realizado Parâmetros 2024 2024 PIB nominal 168.895.755 169
 
 Receita Corrente Líquida - RCL 23.231.107 26.591.617 NOTA (2): 1 - Valor do PIB nominal do Estado, informado pelo Departamento de Estudos, Pesquisas e Informações - DEPI/SEDECTI; e 2 - As Metas Fiscais para o Exercício de 2024 foram elaboradas conforme orienta o MDF 14º edição: A partir da data de validade das novas regras o ente deve preencher os demonstrativos fiscais utilizando a metodologia ou entendimento atualmente válidos para todo o período de referência, ainda que abranja os períodos anteriores a entrada em vigor da nova norma. Não se trata de aplicação retroativa, mais da apli cação de modo uniforme das regras estabelecidas para elaboração do demonstrativo.
 
-Demonstrativo das Metas Anuais Em cumprimento ao disposto na Lei Complementar n.º 101, de 4 de maio de 2000, o Anexo de Metas Anuais da Lei de Diretrizes Orçamentárias que orientará a elaboração da Lei Orçamentária de 2026, estabelece a meta de resultado primário do setor público consolidado para o exercício de 2026 e indica as metas de 2027 e 2028. A cada exercício, havendo mudanças no cenário macroeconômico interno e externo, as metas são revistas no sentido de manter uma política fiscal responsável e equilibrada. Nesse sentido, tanto o cenário externo quanto o interno constituem desafios para a realização de projeções que envolvem a perspectiva econômica para o período de 2026 a 2028, tendo em vista o elevado nível de incerteza para prever a duração dos efeitos adversos, sobre o nível de atividade econômica. A economia global caminha para um cenário de desaceleração, influenciada pela intensificação das tensões comerciais, pelos conflitos geopolíticos, pela volatilidade dos preços e pela instabilidade política. O aumento das taxas de juros e as mudanças na condução da política monetária tendem a exercer impactos significativos sobre as economias, inclusive a brasileira. As projeções das metas anuais para a LDO 2026 e para os dois anos subsequentes foram estabelecidas através do comportamento das principais variáveis macroeconômicas que auxiliaram a traçar o cenário econômico do Brasil e, consequentemente do Estado do Amazonas, tendo como base as estimativas do Banco Central, expectativas de mercado no relatório Focus de 11/04/2025 . Além dos desempenhos esperados para algumas categorias de receitas e de principais categorias de despesas, tendo como referências as metas fiscais estabelecidas nos anos anteriores. No exercício de 2025 foi considerado um incremento na receita de capital na ordem de R$ 1,3 bilhão em razão da aprovação pela STN das operações de crédito PROHABCAP com o Banco do Brasil, PROSAI PARINTINS, PROSAMIM+ e PROFISCO contratadas com o Banco Interamericano de Desenvolvimento – (BID). Cabe ressaltar que o Governo do Estado do Amazonas está em tratativas para a contratação com o Banco Internacional para Reconstrução e Desenvolvimento (BIRD) da operação de crédito de Reestruturação da Dívida Pública no valor total de US$ 585 milhões de dólares. O resultado da projeção das receitas de 2026, 2027 e 2028 foi obtido através da multiplicação das receitas projetadas para o exercício de 2025 atualizadas, observados os seguintes índices para cada exercício: Av. Mário Ypiranga Monteiro, 3950
+Demonstrativo das Metas Anuais Em cumprimento ao disposto na Lei Complementar n.º 101, de 4 de maio de 2000, o Anexo de Metas Anuais da Lei de Diretrizes Orçamentárias que orientará a elaboração da Lei Orçamentária de 2026, estabelece a meta de resultado primário do setor público consolidado para o exercício de 2026 e indica as metas de 2027 e 2028. A cada exercício, havendo mudanças no cenário macroeconômico interno e externo, as metas são revistas no sentido de manter uma política fiscal responsável e equilibrada. Nesse sentido, tanto o cenário externo quanto o interno constituem desafios para a realização de projeções que envolvem a perspectiva econômica para o período de 2026 a 2028, tendo em vista o elevado nível de incerteza para prever a duração dos efeitos adversos, sobre o nível de atividade econômica. A economia global caminha para um cenário de desaceleração, influenciada pela intensificação das tensões comerciais, pelos conflitos geopolíticos, pela volatilidade dos preços e pela instabilidade política. O aumento das taxas de juros e as mudanças na condução da política monetária tendem a exercer impactos significativos sobre as economias, inclusive a brasileira. As projeções das metas anuais para a LDO 2026 e para os dois anos subsequentes foram estabelecidas através do comportamento das principais variáveis macroeconômicas que auxiliaram a traçar o cenário econômico do Brasil e, consequentemente do Estado do Amazonas, tendo como base as estimativas do Banco Central, expectativas de mercado no relatório Focus de 11/04/2025 . Além dos desempenhos esperados para algumas categorias de receitas e de principais categorias de despesas, tendo como referências as metas fiscais estabelecidas nos anos anteriores. No exercício de 2025 foi considerado um incremento na receita de capital na ordem de R$ 1,3 bilhão em razão da aprovação pela STN das operações de crédito PROHABCAP com o Banco do Brasil, PROSAI PARINTINS, PROSAMIM+ e PROFISCO contratadas com o Banco Interamericano de Desenvolvimento – (BID). Cabe ressaltar que o Governo do Estado do Amazonas está em tratativas para a contratação com o Banco Internacional para Reconstrução e Desenvolvimento (BIRD) da operação de crédito de Reestruturação da Dívida Pública no valor total de US$ 585 milhões de dólares. O resultado da projeção das receitas de 2026, 2027 e 2028 foi obtido através da multiplicação das receitas projetadas para o exercício de 2025 atualizadas, observados os seguintes índices para cada exercício:
 
 2025.10000.00000.9.023192 / Pg. 44
 

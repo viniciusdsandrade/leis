@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 166, de 30 de agosto de 2013
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI PROMULGADA Nº 166 de 30/08/2013
 
 DISPÕE sobre a vacinação de pessoa idosa e pessoa com deficiência em seu domicílio ou em entidade que lhes prestem assistência, na forma que menciona.
@@ -36,5 +34,3 @@ II - pessoa idosa, aquela que tiver idade igual ou superior a 60 (sessenta) anos
 **Art. 3.º** As despesas decorrentes da execução desta Lei correrão à conta de dotação orçamentária própria, suplementadas, se necessário.
 
 **Art. 4.º** Esta Lei entra em vigor após decorridos 60 (sessenta) dias de sua publicação oficial.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

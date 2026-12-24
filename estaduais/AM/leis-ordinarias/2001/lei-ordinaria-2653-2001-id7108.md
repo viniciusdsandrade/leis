@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.653, de 03 de julho de 2001
 
-PODER LEGISLATIVO
-
 LEI Nº 2653 de 03/07/2001
 
 MODIFICA o artigo 99 da Lei nº 2.423, de 10.12.96, cria e transforma cargos de provimento em comissão no Quadro de Pessoal do Tribunal de Contas do Estado, altera a simbologia dos cargos comissionados que especifica. (Reproduzido no D.Of. nº 29.683 de 03.06.01).

@@ -15,8 +15,6 @@ baixado_em: 2026-10-15
 
 Autor O I D. d4.0\_-..I..:~\_\_.\_
 
-Assembleia Legislativa do Estado de Rondônia
-
 DECRETO LEGISLATIVO N° 634, DE 27 DE ABRIL DE 2016.
 
 Concede Título Honorífico de Cidadão do Estado de Rondônia ao Senhor Neodi Carlos Francisco de Oliveira.

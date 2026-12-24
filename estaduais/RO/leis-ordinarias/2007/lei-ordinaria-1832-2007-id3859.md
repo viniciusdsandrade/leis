@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 1832, DE 28 DE DEZEMBRO DE 2007. Altera disposto do Anexo V e revoga dispositivo da
 
 Lei n° 1.638, de 8 de junho de 2006, e dá outras providências.

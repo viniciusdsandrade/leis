@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.354, de 14 de janeiro de 2025
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.354, DE 14 DE JANEIRO DE 2025.
 
 ALTERA a Lei nº 6.458, de 22 de setembro de 2023, que “Consolida a legislação relativa à pessoa com o transtorno do espectro do autismo (TEA) e dá outras providências”.
@@ -42,5 +40,3 @@ V – informações sobre os recursos e serviços de apoio disponíveis para pes
 **§ 2º** As empresas que não cumprirem com as obrigações estabelecidas nesta Lei estarão sujeitas a sanções administrativas, tais como advertência, multa e interdição do estabelecimento.”
 
 **Art. 2º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

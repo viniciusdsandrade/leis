@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 t\* -
 
-GOVERNO DO ESTADO DE RONDÔNIA
-
 LEI Ne 654 . DE 20 DE MAIO DE 1996.
 
 Autoriza a contratação de traba lhadores por tempo determinado, e dá outras providencias.

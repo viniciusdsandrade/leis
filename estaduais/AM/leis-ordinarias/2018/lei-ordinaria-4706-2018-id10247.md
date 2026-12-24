@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.706, de 03 de dezembro de 2018
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.706, DE 3 DE DEZEMBRO DE 2018.
 
 ALTERA o inciso II do artigo 8.º da Lei n. 4.576, de 9 de abril de 2018, que “DISPÕE sobre a reestruturação remuneratória de servidores da Polícia Civil do Estado, na forma que especifica, e dá outras providências.
@@ -30,5 +28,3 @@ II - GRATIFICAÇÃO DE INCENTIVO À QUALIFICAÇÃO - GRAIQ: atribuída especific
 **Art. 2.º** O Poder Executivo promoverá, por meio da Casa Civil, com o auxílio da Polícia Civil do Estado do Amazonas, no prazo de 60 (sessenta) dias, a republicação da Lei n. 4.576, de 9 de abril de 2018, com texto consolidado em face das disposições desta Lei.
 
 **Art. 3.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444 www.ale.am.gov.br

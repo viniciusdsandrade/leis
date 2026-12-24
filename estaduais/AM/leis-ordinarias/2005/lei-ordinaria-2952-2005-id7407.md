@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.952, de 16 de maio de 2005
 
-PODER LEGISLATIVO
-
 LEI Nº 2952 de 16/05/2005
 
 DISPÕE sobre a criação, junto à Fundação Televisão e Rádio Cultura do Amazonas - FUNTEC, dos cargos de provimento efetivo que especifica, e dá outras providências.

@@ -13,11 +13,7 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 5.486, de 16 de dezembro de 2022
 
-19/12/2022 08:23 SEI/ABC - 0034495973 - Lei
-
 Diário Oficial do Estado de Rondônia nº 240 Disponibilização: 19/12/2022 Publicação: 16/12/2022
-
-GOVERNADORIA - CASA CIVIL
 
 LEI N° 5.486, DE 16 DE DEZEMBRO DE 2022. Autoriza o Poder Executivo a efetuar transferência de recursos para aumento de capital social da Companhia Rondoniense de Gás S.A - RONGÁS.
 
@@ -36,9 +32,3 @@ Palácio do Governo do Estado de Rondônia, em 16 de dezembro de 2022, 135° da 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 16/12/2022, às 15:19, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0034495973 e o código CRC 3368F7FA.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0014.068077/2022-41 SEI nº 0034495973
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=34986171&in… 1/1

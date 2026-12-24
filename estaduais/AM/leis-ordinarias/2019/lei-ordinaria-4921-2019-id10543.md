@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.921, de 09 de setembro de 2019
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 4.921, DE 9 DE SETEMBRO DE 2019.
 
 DISPÕE sobre o embarque e desembarque de pessoas com deficiência física, usuárias do sistema de transporte coletivo intermunicipal rodoviário, no âmbito do Estado do Amazonas.
@@ -41,5 +39,3 @@ Lei e fixará adesivos, em local de alta visibilidade, no espaço interno de tod
 **Art. 5.º** O Poder Executivo regulamentará a presente Lei.
 
 **Art. 6.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

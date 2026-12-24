@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 w \*..
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEIN° 1102 , DE 6 DE AGOSTO DE 2002.
 
 Dispõe sobre a instituição de programa de prevenção e combate à prostituição infantil.

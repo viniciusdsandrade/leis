@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.820, de 26 de agosto de 2003
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2820 de 26/08/2003
 
 RECONHECE como de utilidade pública o “Conselho Comunitário do Bairro do Parque Dez de Novembro” e dá outras providências.
@@ -26,5 +24,3 @@ RECONHECE como de utilidade pública o “Conselho Comunitário do Bairro do Par
 **Art. 2º** - Revogam-se as disposições em contrário.
 
 **Art. 3º** - Esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.682, de 05 de novembro de 2018
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.682, DE 5 DE NOVEMBRO DE 2018.
 
 DISPÕE sobre a instalação de equipamentos e mobiliários urbanos adaptados às necessidades de acesso e uso de pessoa com deficiência no âmbito do Programa das Academias ao Ar Livre, e dá outras providências.
@@ -34,5 +32,3 @@ DECRETA:
 **Art. 4.º** As despesas decorrentes da execução desta Lei correrão por conta de dotações orçamentárias próprias, suplementadas se necessário.
 
 **Art. 5.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444 www.ale.am.gov.br

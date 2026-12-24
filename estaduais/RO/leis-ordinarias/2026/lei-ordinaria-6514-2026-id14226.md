@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 167 Disponibilização: 28/08/2026 Publicação: 28/08/2026
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI N° 6.514, DE 27 DE AGOSTO DE 2026.
 
 Autoriza o Poder Executivo a abrir crédito adicional suplementar por superávit financeiro, até o valor de R$ 1.442.168,35, em favor da unidade orçamentária Instituto Estadual de Desenvolvimento da Educação Profissional - Idep.
@@ -39,14 +37,6 @@ CRÉDITO ADICIONAL SUPLEMENTAR POR SUPERÁVIT FINANCEIRO SUPLEMENTA
 
 INSTITUTO ESTADUAL DE DESENVOLVIMENTO DA 1.442.168,35 EDUCAÇÃO PROFISSIONAL - IDEP
 
-Lei N° 6.514, DE 27 DE AGOSTO DE 2026. (75952717) SEI 0035.002095/2026-46 / pg. 1
-
 PROMOVER CURSOS DE QUALIFICAÇÃO 16.020.12.363.2134.2355 339030 2.569.0 83.251,33 PROFISSIONAL E FORMAÇÃO INICIAL E CONTINUADA 339018 2.569.0 607.989,70 339036 2.569.0 558.490,00 339014 2.569.0 30.000,00 339033 2.569.0 9.000,00 339047 2.569.0 90.714,42 339093 2.569.0 62.722,90 TOTAL R$ 1.442.168,35
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 28/08/2026, às 09:13, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 75952717 e o código CRC 76DF09E0.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.002095/2026-46 SEI nº 75952717
-
-Lei N° 6.514, DE 27 DE AGOSTO DE 2026. (75952717) SEI 0035.002095/2026-46 / pg. 2

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 194, de 08 de abril de 2019
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI COMPLEMENTAR N. 194, DE 8 DE ABRIL DE 2019.
 
 DISPÕE sobre a Justiça Itinerante; altera a Lei Complementar n. 17, de 23 de janeiro de 1997, que dispõe sobre a Divisão e a Organização Judiciária do Estado do Amazonas, bem como sobre o Regime Jurídico da Magistratura e a Organização dos Serviços Auxiliares da Justiça, e dá outras providências.
@@ -30,5 +28,3 @@ DECRETA:
 **Parágrafo único.** A Justiça Itinerante será dirigida por um Juiz designado pela Presidência do Tribunal de Justiça do Estado do Amazonas, sob o gerenciamento da Coordenadoria-Geral dos Juizados Especiais.”
 
 **Art. 2.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444 www.ale.am.gov.br

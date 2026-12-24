@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE RONDÔNIA ASSEMBLEIA LEGISLATIVA
-
 LEI N° 1780, DE 26 DE SETEMBRO DE 2007. Matéria vetada pelo Governador do Estado e mantido o texto pela Assembléia Legislativa, do Projeto de Lei que "Altera dispositivos da Lei n° 150, de 06 de março de 1987, com redação dada pela Lei n° 676, de 27 de novembro de 1996ồạồi A Assembléia Legislativa do Estado de Rondônia manteve, e eu, Neodi Carlos, Presidente da Assembléia Legislativa, nos termos do § 7° do art. 42 da Constituição Estadual, promulgo a seguinte Lei:
 
 **Art. 1°.** O parágrafo único do artigo 1° da Lei n° 150, de 6 de março de 1987, passa a vigorar com a seguinte redação: "Art. 1°

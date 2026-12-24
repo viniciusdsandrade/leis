@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.677, de 16 de julho de 2025
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.677, DE 16 DE JULHO DE 2025.
 
 INSTITUI a Corrida contra o Feminicídio e a Violência Contra as Mulheres.
@@ -40,5 +38,3 @@ III – promover a mobilização social para a construção de uma cultura de re
 **Art. 5º** As despesas decorrentes da execução desta Lei correrão por conta das dotações orçamentárias próprias, suplementadas se necessário.
 
 **Art. 6º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 308, de 26 de novembro de 2004
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI COMPLEMENTAR N° 308, DE 9 DE NOVEMBRO DE 2004.
 
 Acrescenta dispositivos ao artigo T da Lei Complementar n° 233, de 6 de junho de 2000.

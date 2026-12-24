@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.375, de 04 de junho de 2009
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3375 de 04/06/2009
 
 MODIFICA, o artigo 2º da Lei nº 2.557, de 03 de setembro de 1999, e dá outras providências.
@@ -24,5 +22,3 @@ MODIFICA, o artigo 2º da Lei nº 2.557, de 03 de setembro de 1999, e dá outras
 **Art. 2º** - O Poder Executivo promoverá, por intermédio da Casa Civil, no prazo de 30 (trinta) dias, a republicação da Lei nº 2.557, de 03 de setembro de 1999, com texto consolidado em face das alterações promovidas por esta Lei.
 
 **Art. 3º** - Revogadas as disposições em contrário, esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

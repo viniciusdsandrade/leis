@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 62 Disponibilização: 05/04/2022 Publicação: 04/04/2022
 
-GOVERNADORIA - CASA CIVIL
-
 LEI COMPLEMENTAR N° 1.157, DE 4 DE ABRIL DE 2022.
 
 Altera dispositivos da Lei Complementar n° 965, de 20 de dezembro de 2017 e dá outras providências.
@@ -96,7 +94,3 @@ Chefe de Núcleo de Segurança de Estabelecimento Penal IV FG-04 16 Chefe de Nú
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 04/04/2022, às 20:34, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do
 
 Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0027795375 e o código CRC 588E72F8.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0033.029804/2022-27 SEI nº 0027795375

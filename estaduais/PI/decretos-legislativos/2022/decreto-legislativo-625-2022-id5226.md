@@ -15,8 +15,6 @@ baixado_em: 2026-10-15
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ASSEMBLEIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 625 DE 04 DE MAIO DE 2022 Dispõe sobre a concessão de Título de Cidadão Piauiense ao Excelentíssimo Ministro do Superior Tribunal de Justiça - STJ, Dr. Luis Felipe Salomão.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ, Faço saber que, em obediência ao disposto no art. 102, XIII, da Constituição do estado do Piauí, o Poder Legislativo, nos termos dos artigos 27, V "g" do Regimento Interno, aprovou e eu, em obediência ao disposto no art. 19, VI, \*j" do mesmo Regimento, promulgo o seguinte:

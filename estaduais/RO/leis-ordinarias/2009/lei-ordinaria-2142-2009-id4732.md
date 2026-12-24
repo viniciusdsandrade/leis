@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 2.142, de 26 de agosto de 2009
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 2142, DE 26 DE AGOSTO DE 2009.
 
 Autoriza o Poder Executivo mediante acordo mútuo a realizar obras e serviços de engenharia para os Poderes Legislativo e Judiciário, bem como Ministério Público do Estado, Defensoria Pública do Estado e Tribunal de Contas do Estado.

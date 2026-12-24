@@ -31,9 +31,9 @@ Art. 2ẠỊ. VETADO.
 
 **Art. 5°.** Esta Lei entra em vigor na data de sua publicação.
 
-seil Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 15/05/2019, às 18:01, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1° e 2°, do Decreto nº 21.794, de 5 Abril de 2017. eletrônica A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 5789714 e o código CRC 7F37E2C9. SEl n° 5789714 Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0005.172894/2019-15 \_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=6628485&infr... 1/1 httos://sei sistemas.ro.gov.b
+seil Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 15/05/2019, às 18:01, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1° e 2°, do Decreto nº 21.794, de 5 Abril de 2017. eletrônica  SEl n° 5789714 Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0005.172894/2019-15 \_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=6628485&infr... 1/1 httos://sei sistemas.ro.gov.b
 
-DIARIO diof.ro.gov.br Atos do executivo OFICIAL imprensaoficial@diof.ro.gov.br Página - 5 Estado de Rondônia Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 15/05/2019, às 18:01, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1° e 2°, do Decreto n° 21.794. de 5 Abril de 2017. A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 5936111 e o código CRC 8C6021E5.
+DIARIO diof.ro.gov.br Atos do executivo OFICIAL imprensaoficial@diof.ro.gov.br Página - 5 Estado de Rondônia Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 15/05/2019, às 18:01, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1° e 2°, do Decreto n° 21.794. de 5 Abril de 2017.
 
 Cria a "Lei Nicolas Naitz", em memória às crianças e adolescentes desaparecidos, a ser instituída no dia 22 de maio de cada ano, e dá outras providências.
 
@@ -49,7 +49,7 @@ Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
 
 **Art. 5°.** Esta Lei entra em vigor na data de sua publicação.
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 15/05/2019, às 18:01, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1° e 2°, do Decreto n° 21.794, de 5 Abril de 2017. A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 5789714 e o código CRC 7F37E2C9.
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 15/05/2019, às 18:01, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1° e 2°, do Decreto n° 21.794, de 5 Abril de 2017.
 
 LEI N. 4.486, DE 15 DE MAIO DE 2019. Autoriza o Poder Executivo a abrir crédito suplementar por superavit financeiro, até o montante de R$ 2.814.106,97, em favor da Unidade Orçamentária: Secretaria de Estado do Planejamento, Orçamento e Gestão - SEPOG.
 

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.740, de 12 de abril de 2012
 
-PODER LEGISLATIVO
-
 LEI Nº 3740 de 12/04/2012
 
 DISPÕE sobre o Plano de Cargos, Carreiras e Remuneração do Instituto de Pesos e Medidas do Estado do Amazonas, ESTABELECE as diretrizes básicas para a administração de pessoal, e dá outras providências.

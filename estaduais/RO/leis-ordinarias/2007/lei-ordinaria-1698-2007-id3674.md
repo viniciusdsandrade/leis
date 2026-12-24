@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNADORIA
-
 LEI N. 1.698 DE 01 DE JANEIRO DE 2007 Estima a receita e fixa a despesa do Estado de Rondônia para o exercício financeiro de 2007.
 
 O GOVERNADOR DO ESTADO DE RONDÓNIA, faço saber que Assembléia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -30,8 +28,6 @@ II - o Orçamento da Seguridade Social, abrangendo todas as entidades e órgãos
 **Art. 3º.** A receita decorrerá da arrecadação efetuada nos termos da legislação vigente e segundo as especificações constantes dos anexos desta Lei, com o seguinte desdobramento: Desdobramento da Receita Em R$ 1,00 Valor Especificação RECEITAS CORRENTES 3.340.071.000,00 1.599.162.000,00 RECEITA TRIBUTARIA RECEITAS DE CONTRIBUICOES 67.140.000,00 51.929.000,00 RECEITA PATRIMONIAL 66.961.000,00 RECEITA DE SERVICOS 1.399.052.000,00 TRANSFERENCIAS CORRENTES 155.827.000.00 OUTRAS RECEITAS CORRENTES 30.190.000,00 RECEITAS DE CAPITAL 22.498.000,00 OPERACOES DE CREDITO 7.692.000,00 TRANSFERENCIAS DE CAPITAL (314.324.000,00) DEDUCOES DA RECEITA CORRENTE (160.134.000,00) DEDUCAO DE RECEITA DE ICMS P.FORMACAO.DO FUNDEF (154.190.000,00) DEDUCAO DE RECEITA PARA A FORMAC.FUNDEF-TRANSF.UNIAO 3.055.937.000,00 RECEITA TOTAL
 
 **§ 1º.** Encontram-se incluídos no total referido neste artigo os recursos próprios das Autarquias- Fundações e Fundos.
-
-GOVERNADORIA
 
 **§ 2º.** Em caso de excesso de arrecadação de recursos próprios, o valor será repartido de forma proporcional ao orçado entre os Poderes Executivo, Legislativo e Judiciário, o Ministério Público do Estado e Defensoria Pública.
 
@@ -56,8 +52,6 @@ Discriminação
 Secretaria de Estado da Educação 509.655.550 509.655.550 9.898.000 Secretaria de Estado de Desenvolvimento Ambiental 9.898.000 Secretaria de Estado da Agricultura, Produção e 73.219.208 73.219.208ł Desenvolvimento Econômico e Social 3.071.680 3.071.680 Secretaria de Estado dos Esportes, da Cultura e do Lazer 72.228.376 Secretaria de Estado de Administração Penitenciária 72.228.376 Secretaria de Estado de Administração 12.600.510 12.600.510 Fundos 411.941.967 5.000.000 406.941.967 4.512.000 Fundo Estadual de Assistência Social 4.512.000 2.830.000 Fundo Estadual dos Direitos da Criança e do Adolescente 2.830.000 2.980.000 2.980.000 Fundo Especial de Reequipamento Policial 2.356.000 2.356.000 Fundo Especial do Corpo de Bombeiros Militar 330.795.967 330.795.967 Fundo Estadual de Saúde 1.988.000 Fundo Especial de Proteção Ambiental 1.988.000 300.000 300.000 Fundo de Desenvolvimento Agricola do Estado de Rondônia Fundo de Infra-Estrutura e Transporte - FITHA 61.080.000 61.080.000ł 4.599.000 4.599.000 Fundo de Investimento e Desenvolvimento Industrial do Estado 401.000 Fundo Penitenciário 401.000 100.000 FESPREM 100.000 177.361.600 Administração Indireta (Fundações e Autarquias) 400.399.264 223.037.664 7.011.000 7.011.000 Agencia Estadual de Vigilância Sanitária e Saúde Fundação de Assistência Social do Estado de Rondônia 17.095.390 17.095.390 Instituto de Previdência do Servidor Público do Estado de 106.816.600 106.816.600 Rondônia Departamento Estadual de Trânsito 58.338.000 58.338.000 Fundação de Hematologia e Hemoterapia do Estado de 22.055.000 22.055.000 Rondônia Centro de Educação Técnico-Profissional da Área de Saúde 1.557.700 1.557.700 Departamento de Estradas de Rodagem 137.031.574 265.000 137.296.574 Departamento de Obras e Serviços Públicos do Estado de 17.771.000 35.000 17.736.000 Rondônia Instituto de Pesos e Medidas 813.000 978.000 1.791.000 Junta Comercial do Estado de Rondônia 3.020.000 3.020.000 Agência de Defesa Sanitária Agrosilvopastoril do Estado de 7.909.000 27.647.000 19.738.000 Rondônia 2.873.575.400 TOTAL 182.361.600 3.055.937.000
 
 **§ 1º.** Integram o Orçamento Fiscal as dotações orçamentárias à conta do Tesouro do Estado destinadas às Empresas, a título de subscrição de ações, subvenção econômica e contribuição corrente.
-
-GOVERNADORIA
 
 **§ 2°.** Integram o Orçamento Fiscal ou o da Seguridade Social, conforme o vínculo institucional de cada uma das entidades, as dotações orçamentárias à conta do Tesouro do Estado, destinadas às Fundações, Autarquias e Fundos.
 
@@ -86,8 +80,6 @@ V - fonte 5 equivalente à 0207, 0229, 3208, 3209, 3212, 3220, 3221, 3222 e 3223
 VI - fonte 6 equivalente à 3215.
 
 **§ 5º.** As fontes de recursos estabelecidas nesta Lei estão aglomeradas na forma do parágrafo anterior, com a seguinte referência:
-
-GOVERNADORIA
 
 I - fonte 1: recursos do Tesouro do Estado;
 
@@ -118,8 +110,6 @@ III - fonte 5: recursos vinculados federais;
 **Art. 8°.** Todas as despesas autorizadas nesta Lei e classificadas como pessoal e encargos sociais não poderão ser remanejadas para outros grupos de despesas.
 
 **Art. 9°.** A reserva de contingência somente poderá ser utilizada mediante prévia autorização legislativa, exceto em caso de abertura de crédito extraordinário, nos termos do artigo 44 da Lei n° 4.320, de 17 de março de 1964, e para atender ao disposto no parágrafo deste artigo.
-
-GOVERNADORIA
 
 **Parágrafo único.** No transcorrer do exercício, o Poder Executivo abrirá créditos suplementares, com recursos da reserva de contingência, para o Tribunal de Justiça e Ministério Público do Estado, até o montante de R$ 26.800.000,00 (vinte e seis milhões e oitocentos mil reais) e R$ 8.800.000,00 (oito milhões e oitocentos mil reais), respectivamente, para cobrir déficits de despesas com pessoal e encargos sociais, de acordo com a solicitação, condicionado à comprovação do cumprimento dos limites das referidas despesas, nos termos da Lei Complementar Federal n° 101, de maio de 2000.
 

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.627, de 18 de maio de 2006
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 1627, DE 18 DE MAIO DE 2006.
 
 Declara de utilidade pública a Associação de Mulhe res Evangélicas - AME, de Caçoai.

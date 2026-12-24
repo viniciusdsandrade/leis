@@ -15,8 +15,6 @@ baixado_em: 2026-10-15
 
 ~s.(Q . ~,~ .. tw - .:;,~ ~ tI Autore CSl.$Á-<~ 0uLtJ..& ·,r ,.1. ~ .• "!- D. cY.{o ~..2. d~ Ql/~/~(f '~~ 1~\· •••• ••.. \1 1943 \.\ I 1981 .~. RONDÓNIA s ~
 
-Assembleia Legislativa do Estado de Rondônia.
-
 DECRETO LEGISLATIVO N° 392, DE 31 DE AGOSTO DE 2011.
 
 Concede Título Honorífico de Honra ao Mérito à Senhora Lucimar Alencar de Menezes.

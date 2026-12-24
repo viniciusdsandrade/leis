@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.794, de 06 de maio de 2003
 
-PODER LEGISLATIVO
-
 LEI Nº 2794 de 06/05/2003
 
 REGULA o processo administrativo no âmbito da Administração Pública Estadual. (Regula Julgamento de procedimento administrativo de 10 para 5 anos)

@@ -13,10 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 161, de 21 de setembro de 1987
 
-GOVERNO DO ESTADO DE RONDÔNIA
-
-GOVERNADORIA
-
 LEI N^ 161, DE 21 DE SETEMBRO DE 1987.
 
 Dispõe sobre o exercício de cargos, funções ou empre\_ gos de Coordenador de Comuni cação Social, de Assessor de Imprensa ou equivalentes.

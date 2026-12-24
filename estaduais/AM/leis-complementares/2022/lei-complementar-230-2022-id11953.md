@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 230, de 10 de junho de 2022
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI COMPLEMENTAR N. 230, DE 10 DE JUNHO DE 2022.
 
 ALTERA, na forma que especifica, a Lei Complementar nº 216, de 8 de setembro de 2021, que regulamenta o inciso III do art. 157 e os artigos 158 e 158-A da Constituição do Estado do Amazonas.
@@ -36,5 +34,3 @@ emenda, desde que não tenha ocorrido qualquer alteração superveniente na resp
 **§ 6º** A autorização de que trata o parágrafo anterior será precedida de emissão de relatório elaborado pela Diretora de Emendas Parlamentares e Orçamento Estadual, apontando o risco de inexequibilidade da emenda e recomendando a alteração adequada.”
 
 **Art. 3º** Esta Lei entra em vigor na data da sua publicação, com efeitos retroativos a 1º de fevereiro de 2022, ficando validadas as alterações autorizadas nos seus termos a partir da retroação dos seus efeitos.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

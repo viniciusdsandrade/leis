@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 113, de 27 de dezembro de 2012
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI COMPLEMENTAR Nº 113/2012 de 27/12/2012
 
 Ementa: DISPÕE sobre o direito de não opção pela carreira de Defensor Público aos Advogados de Ofício do extinto Departamento de Assistência Judiciária da Secretaria de Estado da Justiça, nos termos do artigo 21 do Ato das Disposições Constitucionais Transitórias.
@@ -36,5 +34,3 @@ Texto:
 **Art. 4.º** A Defensoria Pública editará normas específicas para regular a vida funcional do Advogado de Ofício no que tange a impedimentos e restrições de direitos e prerrogativas.
 
 **Art. 5.º** Revogadas as disposições em contrário, esta Lei Complementar entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

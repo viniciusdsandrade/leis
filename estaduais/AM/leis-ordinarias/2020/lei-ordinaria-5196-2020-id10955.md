@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.196, de 25 de maio de 2020
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.196, DE 25 DE MAIO DE 2020.
 
 AUTORIZA o Poder Executivo a realizar parcerias com a rede hoteleira do Estado do Amazonas para atendimento dos profissionais da rede pública de saúde.
@@ -30,5 +28,3 @@ DECRETA:
 **Art. 3.º** O Poder Executivo regulamentará esta Lei no prazo de 10 (dez) dias, contados da data de sua publicação.
 
 **Art. 4.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 247 Disponibilização: 16/12/2021 Publicação: 16/12/2021
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.196, DE 16 DE DEZEMBRO DE 2021. Autoriza o Poder Executivo a abrir Crédito Adicional Especial por Superavit Financeiro, até o valor de R$ 46.480,00 e cria Ação em favor da Unidade Orçamentária Secretaria de Estado de Finanças - SEFIN.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -72,7 +70,3 @@ Meta física: Não acumulativo.
 Vinculação ao PDES: Diretrizes: Modernização da Gestão Pública (04) Programa: Apoio à modernização da Gestão Pública (001).
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 16/12/2021, às 12:50, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0022896529 e o código CRC CE7C88E7.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.509110/2021-78 SEI nº 0022896529

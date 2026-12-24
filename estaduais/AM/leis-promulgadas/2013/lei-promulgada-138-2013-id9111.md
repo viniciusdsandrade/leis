@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 138, de 17 de abril de 2013
 
-PODER LEGISLATIVO
-
 LEI PROMULGADA Nº 138 de 17/04/2013
 
 DISPÕE sobre a oferta de Ensino Religioso nas escolas do Sistema de Ensino do Amazonas e dá outras providências.

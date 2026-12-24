@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.142, de 11 de dezembro de 2002
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 LEI N° 1142, DE 11 DE DEZEMBRO DE 2002.
 
 Dispõe sobre a compensação de crédito tribu tário com débito do Estado de Rondônia, decorrente de Precatório Judicial.

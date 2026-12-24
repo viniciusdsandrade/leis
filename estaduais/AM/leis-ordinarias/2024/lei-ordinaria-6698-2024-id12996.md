@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.698, de 04 de janeiro de 2024
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.698, DE 4 DE JANEIRO DE 2024.
 
 INSTITUI a Semana de Conscientização acerca da Segurança Digital nas Escolas Estaduais do Estado do Amazonas.
@@ -42,5 +40,3 @@ V – a conscientização sobre os cuidados que se deve ter com equipamentos ele
 **Art. 3º** Na Semana reservada à conscientização acerca de segurança digital, tanto quanto possível, deverá ser buscada a interdisciplinaridade nas aulas ministradas, tendo como pano de fundo a discussão dos temas recomendados pela coordenação, atendendo aos objetivos propostos no artigo 2º.
 
 **Art. 4º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

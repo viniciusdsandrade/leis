@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI COMPLEMENTAR N. 683 , DE 14 DE NOVEMBRO DE 2012. Altera o § 8° do artigo 10 da Lei Complementar n° 413, de 28 de dezembro de 2007, que "Institui o Plano de Classificação de Cargos e Salários dos Servidores da Secretaria de Estado de Justiça e dá outras providências".
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei Complementar:

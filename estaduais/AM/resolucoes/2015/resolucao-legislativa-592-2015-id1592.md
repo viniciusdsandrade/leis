@@ -28,5 +28,3 @@ RESOLUÇÃO LEGISLATIVA:
 **Art. 2.º** Será concedida às personalidades, independente de raça, credo, sexo e naturalidade, e a entidades, que tenham participação de destaque no seio cultural, religioso, político ou jurídico da sociedade amazonense.”
 
 **Art. 2.º** Esta Resolução Legislativa entra em vigor na data da sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

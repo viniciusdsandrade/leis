@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.264, de 27 de novembro de 2015
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 4264 de 27/11/2015
 
 AUTORIZA o Chefe do Poder Executivo a contratar financiamento junto ao Banco do Brasil, na forma em que menciona, e dá outras providências. Reproduzida no D.O. n. 33.180, de 09.12.15.
@@ -38,5 +36,3 @@ AUTORIZA o Chefe do Poder Executivo a contratar financiamento junto ao Banco do 
 **Art. 4.º** O Poder Executivo fica autorizado a vincular, como contragarantias à garantia da União, as cotas de repartição constitucional previstas nos artigos 157 e 159, complementadas pelas receitas tributárias estabelecidas no artigo 155 da Constituição Federal, nos termos do §4.º do artigo 167, bem como outras garantias em direito admitidas.
 
 **Art. 5.º** Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

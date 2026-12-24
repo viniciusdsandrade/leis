@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.567, de 06 de novembro de 2023
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.567, DE 6 DE NOVEMBRO DE 2023.
 
 DISPÕE sobre o treinamento e a capacitação dos profissionais que realizam o atendimento direto às pessoas com Transtorno de Espectro Autista (TEA).
@@ -36,5 +34,3 @@ DECRETA:
 **Art. 6º** Os órgãos públicos e as empresas privadas terão 180 (cento e oitenta) dias para se adequarem aos dispositivos desta Lei.
 
 **Art. 7º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

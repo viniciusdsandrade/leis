@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.930, de 29 de novembro de 1989
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 1930 de 29/11/1989
 
 MODIFICA o artigo 18 da Lei nº 1829 de 30.12.87.
@@ -24,5 +22,3 @@ MODIFICA o artigo 18 da Lei nº 1829 de 30.12.87.
 **Art. 2º** - Revogam-se as disposições em contrário.
 
 **Art. 3º** - Esta Lei entrará em vigor na data de sua publicação, retroagindo seus efeitos a 30 de dezembro de 1987.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

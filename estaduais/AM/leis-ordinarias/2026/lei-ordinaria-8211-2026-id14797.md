@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.211, de 28 de abril de 2026
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 8.211, DE 28 DE ABRIL DE 2026.
 
 DISPÕE sobre a Política Estadual de Capacitação em Inteligência Artificial (IA) dos professores da rede pública de ensino e dá outras providências.
@@ -42,5 +40,3 @@ IV – estimular a capacitação dos professores no manuseio de ferramentas de I
 **Art. 5º** Revoga-se a Lei nº 8.140, de 18 de março de 2026.
 
 **Art. 6º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

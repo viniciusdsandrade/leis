@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.812, de 25 de setembro de 2012
 
-PODER LEGISLATIVO
-
 LEI Nº 3812 de 25/09/2012
 
 ALTERA, na forma que especifica, a Lei n. 3.432, de 15 de setembro de 2009, que “CRIA a Política Estadual de Atenção à Pessoa com Deficiência, o Fundo Estadual de Apoio à Pessoa com Deficiência, o Conselho Estadual dos Direitos da Pessoa com Deficiência do Amazonas e Institui a Conferência Estadual dos Direitos da Pessoa com Deficiência.”. Reproduzida por haver sido publicada com

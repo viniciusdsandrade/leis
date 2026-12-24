@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 5 Disponibilização: 09/01/2025 Publicação: 08/01/2025
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.979, DE 8 DE JANEIRO DE 2025. Institui a Semana de Lazer, Cultural e Esportiva da Pessoa com Deficiência, a ser realizada anualmente durante a semana da Pessoa com Deficiência Intelectual e Múltipla, no período de 21 a 28 de agosto, nos 52 municípios do estado de Rondônia. O VICE-GOVERNADOR, no exercício do cargo de GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
 
 **Art. 1°** Fica instituída a Semana de Lazer, Cultural e Esportiva da Pessoa com Deficiência, a ser realizada anualmente durante a Semana da Pessoa com Deficiência Intelectual e Múltipla, no período de 21 a 28 de agosto.
@@ -34,7 +32,3 @@ LEI N° 5.979, DE 8 DE JANEIRO DE 2025. Institui a Semana de Lazer, Cultural e E
 Palácio do Governo do Estado de Rondônia, em 8 de janeiro de 2025, 137° da República.
 
 SÉRGIO GONÇALVES DA SILVA Governador em exercício Documento assinado eletronicamente por Sérgio Gonçalves da Silva, Vice Governador, em 08/01/2025, às 14:06, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0055801677 e o código CRC 07F6B44B.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.006469/2024-98 SEI nº 0055801677

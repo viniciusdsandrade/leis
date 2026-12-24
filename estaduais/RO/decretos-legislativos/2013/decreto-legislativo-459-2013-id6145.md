@@ -20,8 +20,6 @@ baixado_em: 2026-10-15
 
 ..• ~
 
-Assembleia Legislativa do Estado de Rondônia.
-
 DECRETO LEGISLATIVO N° 459, DE 21 DE FEVEREIRO DE 2013.
 
 Concede Medalha do Mérito Legislativo ao 3° SGT/PM, Laércio Ferraz de Souza.

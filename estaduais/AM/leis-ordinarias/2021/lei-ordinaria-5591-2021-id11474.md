@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.591, de 01 de setembro de 2021
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.591, DE 1.º DE SETEMBRO DE 2021.
 
 DETERMINA o recebimento remoto de receitas médicas por farmácias e drogarias, em caráter emergencial, enquanto perdurar a epidemia do COVID-19.
@@ -42,5 +40,3 @@ V – outro meio remoto disponibilizado pelas farmácias ou drogarias.
 **Art. 2.º** As farmácias e drogarias, por ocasião da realização da entrega dos medicamentos de acordo com sua organização de funcionamento, farão também o recolhimento da receita original para que sejam cumpridos os devidos trâmites legais de compra de medicamentos, inclusive os medicamentos controlados.
 
 **Art. 3.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

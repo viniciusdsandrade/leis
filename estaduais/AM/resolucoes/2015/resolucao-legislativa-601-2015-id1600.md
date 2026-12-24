@@ -40,5 +40,3 @@ III - dar publicidade para as iniciativas construtivas dos homenageados, referen
 **Art. 4.º** As despesas decorrentes com o evento da entrega da Medalha de Mérito na Defesa dos Direitos Humanos da Mulher ocorrerão por rubrica consignada no orçamento do Poder Legislativo.
 
 **Art. 5.º** Esta Resolução entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

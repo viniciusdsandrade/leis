@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 210 Disponibilização: 07/11/2024 Publicação: 07/11/2024
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.907, DE 7 DE NOVEMBRO DE 2024. Autoriza o Poder Executivo a abrir crédito adicional suplementar por superávit financeiro, até o valor de R$ 255.692,00, em favor da unidade orçamentária Fundação de Amparo ao Desenvolvimento das Ações Científicas e Tecnológicas e à Pesquisa do Estado de Rondônia - Fapero.
 
 O VICE-GOVERNADOR, no exercício do cargo de GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -38,7 +36,3 @@ CRÉDITO ADICIONAL SUPLEMENTAR POR SUPERÁVIT FINANCEIRO SUPLEMENTA Fonte Códig
 CIENTÍFICO, TECNOLÓGICO E DE INOVAÇÃO 449052 2.700.0 144.000,00 TOTAL R$ 255.692,00
 
 Documento assinado eletronicamente por Sérgio Gonçalves da Silva, Vice Governador, em 07/11/2024, às 15:46, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0054529249 e o código CRC 59ADA4BE.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.003072/2024-97 SEI nº 0054529249

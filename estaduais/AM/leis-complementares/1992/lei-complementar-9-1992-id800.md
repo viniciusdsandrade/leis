@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 9, de 23 de novembro de 1992
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI COMPLEMENTAR Nº 9/1992 de 23/11/1992
 
 Ementa: Dá nova redação a dispositiva da Lei Complementar nº 08/92, de 03.11.92.
@@ -28,5 +26,3 @@ Texto:
 **§ 2º** - Para a primeira eleição de que trata a presente Lei, dispensar-se-à prazo para desincompatibilização dos ocupantes dos Cargos de Procurador Geral de Justiça, Corregedor Geral e integrantes do Conselho Superior do Ministério Publico”. “Art. 7º - As eleições para a formação da lista tríplice serão realizadas até o dia 30 de dezembro dos anos pares”.
 
 **Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

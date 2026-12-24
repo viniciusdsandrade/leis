@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 .. v» -«\*-
 
-GOVERNADORIA
-
 LEI NQ 316 , DE 03 DE JULHO DE 1991.
 
 Autoriza o Poder Executivo a

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 2170, DE 10 DE NOVEMBRO DE 2009. Estende e incorpora a Gratificação de Atividade Especifica - GAE aos vencimentos dos cargos do Grupo Ocupacional Saúde.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -34,8 +32,6 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa d
 **Art. 3°.** O Anexo I, II, III e IV da Lei n° 1.386, de 2004, passam a vigorar nos termos do Anexo 1, II, III e IV desta Lei, respectivamente.
 
 **Art. 4°.** Esta Lei entra em vigor na data de sua publicação. Palácio do Governo do Estado de Rondônia, em 10 de novembro de 2009, 121° da República. ando IVO NARCISO CASSOL Governador
-
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
 
 ANEXO I NÍVEL 1 - PROFISSIONAIS DE NÍVEL SUPERIOR ESPECÍFICOS DO SISTEMA ÚNICO DE SAÚDE
 
@@ -57,8 +53,6 @@ D 2.712,78 2.767,04 2.659,59 2.408,87 2.506,19 2.457,05 2.361,64 2.607,44 2.556,
 
 3.306,8ł 3.178,46 3.242,03 2.936,40 2.822,38 3.055.0ął 3.116,13 2.995,13 2.878,83 Ivo Narciso Cassol Governador
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 ANEXO I NIVEL 2 - TÉCNICOS ESPECÍFICOS DO SISTEMA ÚNICO DE SAÚDE
 
 573,24 584,70 529,59 519,20 540,18 509,02 499,04 550,98 562,00
@@ -75,8 +69,6 @@ B 1.177,12 1.154,0ął 1.024,75 1.045,25 1.066,1zł 1.109,2ął 1.004,6ćźł 1.
 
 1.595,98 1.564,6ął 1.503,9zął 1.534,01 1.362,1łł 1.445,53 1.417,19 1.474,44 1.389,40 vo Narciso Cassol Governador
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 ANEXO I NÍVEL 3 - ASSISTENTES DO SISTEMA ÚNICO DE SAÚDE
 
 815,42 783,75 799,43 768,39 753,32 738,55 724,07 709,87 695,95
@@ -90,8 +82,6 @@ ANEXO I NÍVEL 3 - ASSISTENTES DO SISTEMA ÚNICO DE SAÚDE
 1.019,48 979,90 999,49 960,68 941,85 923,38 887,52 905,27 870,12
 
 1.218,38 1.194,4ęł 1.171,07 1.148,10 1.081,8ęŚ 1.125,59 1.103,5zźł 1.039,87 1.060,67 Ivo Nareiso Cassol Governador
-
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
 
 ANEXO I NÍVEL 4 - ASSISTENTES DO GRUPO EM EXTINÇÃO DO SISTEMA ÚNICO DE SAÚDE
 
@@ -109,8 +99,6 @@ B 863,26 797,51 829,73 813,46 846,33 736,78 781,88 766,55 751,52
 
 1.055,28 1.097,92 1.076,3ąź 1.034,59 955,80 974,92 994,42 1.014,30 937,06 Ivo Narciso Cassol Governador
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 ANEXO II GRUPO OCUPACIONAL/SERVIÇOS DIVERSOS
 
 584,70 540,18 573,24 550,98 562,00 519,20 499,04 509,02 529,59
@@ -124,8 +112,6 @@ B 655,07 617,29 629,64 605,19 642,23 593,32 559,10 570,28 581,69
 760,63 745,72 731,09 702,70 716,76 662,17 688,93 675,42 649,19
 
 873,72 891,20 909,02 856,59 791,36 807,19 775,84 823,33 839,80 Ivo Narciso Cassol Governador
-
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
 
 ANEXO II GRUPO OCUPACIONAL/ATIVIDADES NÍVEL SUPERIOR
 
@@ -143,8 +129,6 @@ B 1.261,0źł 1.236,30 1.212,05 1.076,2ł 1.164,9ęł 1.119,75 1.188,29 1.142,15
 
 1.603,74 | 1.635,81, 1.668,53 1.735,94 1.701,90 1.481,60 1.511,24 1.572,29 1.541,46 Ivo Nareiso Cassol Governador
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 ANEXO II GRUPO OCUPACIONAL/APOIO TÉCNICO ADMINISTRATIVO E TRANS
 
 584,10 572,65 550,41 529,04 539,62 561,42
@@ -159,11 +143,7 @@ B 593,32 605,19 617,29 570,28 581,69 559,10
 
 856,59 823,33 807,19 775,84 839,80 791,36 Ivo Narciso Cassol Governador
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 ANEXO III TABELA DOS VALORES DA GRATIFICAÇÃO DE ATIVIDADE ESPECÍFICA VALORES DA GRATIFICAÇÃO VALORES POR CARGO Assistente Social ANS-307, lotados e em efetivo R$ 475,06 exercício na estrutura da Secretaria de Estado da Saúde e da FHEMERON. Atividades de Nível Superior - ANS-300, Administrador ANS-301, Analista de Sistema ANS- 304, Contador ANS-315, Economista ANS-316, Engenheiro Eletricista ANS-320, Engenheiro Industrial ANS-322, Estatístico ANS-327, Sociólogo ANS-345, Técnico em Assuntos Educacionais ANS- 347, Técnico em Comunicação Social ANS-348 e R$ 180,18 Zootecnista ANS-354, Arquiteto Urbanista ANS - 300, Engenheiro de Segurança do Trabalho ANS - 300, Engenheiro Sanitário ANS - 300, Engenheiro Civil ANS - 300, Engenheiro Mecânico ANS - 300, Físico ANS - 300, Geógrafo ANS - 300, lotados e em efetivo exercício na estrutura da Secretaria de Estado da Saúde e da FHEMERON. ANS-800, Administrativo Técnico Apoio Desenhista/Cadista ATA - 800, Agente em Atividades Administrativa ATA-805, Agente em Serviços Técnico ATA-804, Mecânico em Aeronave ATA-702, Técnico em Agrimensura ATA-818, R$ 117,93 Técnico em Agropecuária ATA-817, Técnico em Contabilidade ATA-820, Técnico em Informática ATA-827, Técnico em Mecânica ATA-829 e Técnica em Serviços de Engenharia ATA-839, lotados e em efetivo exercício na estrutura da Secretaria de Estado da Saúde e da FHEMERON. Serviços Diversos - AND-900, Agente de Serviços em Atividades Auxiliar Gerais ASD-901, Administrativa ASD-902, Auxiliar em Serviços Gerais ASD-915, Auxiliar em Serviços Técnicos ASD-906, Auxiliar Oficial de Manutenção ASD-913, R$ 85,17 Datilografo ASD-907, Motorista ASD-909, Oficial de Manutenção ASD-910, Operador de Maquinas Pesadas ASD-911 e Vigilante ASD-912, lotados e em efetivo exercício na estrutura da Secretaria de Estado da Saúde e da FHEMERON. Ivo Narciso Cassol Governador Ivo Narciso Cassol Governador
-
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
 
 ANEXO IV TABELA DOS VALORES DA GRATIFICAÇÃO DE ATIVIDADE ESPECÍFICA VALORES DA GRATIFICAÇÃO VALORES POR CARGO Administrador Hospitalar ANS-302, Biólogo ANS-312, Biomédico ANS-313, Cirurgião ANS-317, ANS-314, Enfermeiro Dentista Engenheiro Químico ANS-343, Farmacêutico ANS-328, Farmacêutico Bioquímico ANS-329, Fisioterapeuta ANS-330, Fonoaudiólogo ANS- R$ 475,06 332, Médico ANS-336, Médico Veterinário ANS-337, Nutricionista ANS-340, Psicólogo ANS-341, Sanitarista ANS-344 e Terapeuta Ocupacional ANS-352, lotados e em efetivo exercício na estrutura da Secretaria de Estado da Saúde e da Fundação HEMERON. Técnico em Farmácia ATA - 800, Técnico em Hemoterapia ATA - 800, Técnico em Órtese e Prótese ATA - 800, Técnico em Registro e Informações e Saúde ATA - 800, Técnico em Vigilância em Saúde ATA - 800, Agente de Serviço de Saúde ATA-803, Técnico em ATA-822, Técnico Entermagem em Equipamento e Aparelhos Médicos ATA-824, Técnico em Higiene Dental ATA-825, Técnico R$ 198,90 Histologia ATA-826, Técnico em em Laboratório ATA-828, Técnico em Nutrição de Dietética ATA-831, Técnico em Ortopedia em Química ATA- ATA-832, Técnico 835, Técnico em Radiologia ATA- 836, Técnico Radioterapia ATA-837, Técnico em em Reabilitação ATA-838 e Técnico em Serviço de Saúde ATA-840 lotados e em efetivo exercício na estrutura da Secretaria de Estado da Saúde e da Fundação HEMERON. Auxiliar de Enfermagem ASD-903 e Auxiliar de Serviços de Saúde ASD-904 lotados e em R$ 148,97 efetivo exercício na estrutura da Secretaria de Estado da Saúde e da Fundação HEMERON. Ivo Narciso Cassol Governador
 

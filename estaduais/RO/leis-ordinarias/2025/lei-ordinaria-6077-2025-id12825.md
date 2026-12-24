@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 123 Disponibilização: 04/07/2025 Publicação: 03/07/2025
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI N° 6.077, DE 3 DE JULHO DE 2025.
 
 Autoriza o Poder Executivo a abrir crédito adicional suplementar por superávit financeiro, até o valor de R$ 2.847.235,88, e crédito adicional suplementar por excesso de arrecadação, até o valor de R$ 1.000.000,00, em favor da unidade orçamentária Entidade Autárquica de Assistência Técnica e Extensão Rural do Estado de Rondônia - Emater-RO.
@@ -39,8 +37,6 @@ MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 ## ANEXO I
 
-Lei N° 6.077, DE 3 DE JULHO DE 2025. (0061763541) SEI 0035.002235/2025-03 / pg. 1
-
 CRÉDITO ADICIONAL SUPLEMENTAR POR SUPERÁVIT FINANCEIRO SUPLEMENTA
 
 Código Especificação Despesa de Valor
@@ -57,8 +53,6 @@ ENTIDADE AUTÁRQUICA DE ASSISTÊNCIA TÉCNICA E EXTENSÃO RURAL DO 1.000.000,00 
 
 ## ANEXO III
 
-Lei N° 6.077, DE 3 DE JULHO DE 2025. (0061763541) SEI 0035.002235/2025-03 / pg. 2
-
 CRÉDITO POR EXCESSO DE ARRECADAÇÃO EXCESSO
 
 Código Especificação Tipo de Valor
@@ -66,9 +60,3 @@ Código Especificação Tipo de Valor
 OUTRAS RECEITAS DE 29999901 A 1.700.0 1.000.000,00 CAPITAL - PRINCIPAL
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 03/07/2025, às 19:45, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0061763541 e o código CRC 80249C67.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.002235/2025-03 SEI nº 0061763541
-
-Lei N° 6.077, DE 3 DE JULHO DE 2025. (0061763541) SEI 0035.002235/2025-03 / pg. 3

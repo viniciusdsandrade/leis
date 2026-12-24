@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.615, de 11 de dezembro de 2023
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.615, DE 11 DE DEZEMBRO DE 2023.
 
 INSTITUI o Dia Estadual da Criança Traqueostomizada.
@@ -28,5 +26,3 @@ DECRETA:
 **Art. 2º** Esta data tem por objetivo estimular a realização de debates e outras atividades que divulguem as políticas públicas e ações de cuidado integral às crianças traqueostomizadas.
 
 **Art. 3º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

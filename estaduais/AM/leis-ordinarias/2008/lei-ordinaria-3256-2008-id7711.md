@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.256, de 30 de maio de 2008
 
-PODER LEGISLATIVO
-
 LEI Nº 3256 de 30/05/2008
 
 ALTERA a remuneração dos servidores da Polícia Civil do Estado do Amazonas, constante do Anexo II da Lei n.º 2.875, de 25 de março de 2004, “INSTITUI o PLANO DE CLASSIFICAÇÃO DE CARGOS, CARREIRAS E REMUNERAÇÃO dos servidores da Polícia Civil do Estado do Amazonas”.

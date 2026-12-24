@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 445, de 11 de abril de 2018
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI PROMULGADA N. 445, DE 11 DE ABRIL DE 2018.
 
 DISPÕE sobre medidas de recuperação aplicadas a infratores que tenham sido autores de violência intrafamiliar e de gênero no âmbito do Estado do Amazonas e dá outras providências.
@@ -54,5 +52,3 @@ VII - noções de psicopatologia.
 **Art. 5.º** A capacitação referida nos artigos anteriores será extensiva aos agentes comunitários que atuem em suas comunidades na prevenção da violência intrafamiliar e de gênero.
 
 **Art. 6.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444, CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.237, de 12 de dezembro de 2024
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.237, DE 12 DE DEZEMBRO DE 2024.
 
 INSTITUI o Dia Estadual do Agente de Trânsito.
@@ -28,5 +26,3 @@ DECRETA:
 **Art. 2º** Os órgãos e entidades de trânsito do Estado do Amazonas, durante o mês de maio e especialmente na celebração do Dia Estadual do Agente de Trânsito, poderão desenvolver atividades e programas de atualização profissional, campanhas de prevenção de acidentes, assim como o reconhecimento do seu trabalho anual.
 
 **Art. 3º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

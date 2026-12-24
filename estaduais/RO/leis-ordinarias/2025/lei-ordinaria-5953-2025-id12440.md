@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 5 Disponibilização: 09/01/2025 Publicação: 08/01/2025
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.953, DE 8 DE JANEIRO DE 2025. Altera e acrescenta dispositivos à Lei n° 4.660, de 26 de novembro de 2019, que “Dispõe sobre o corte de fornecimento de energia elétrica, no âmbito do Estado de Rondônia, em conformidade ao estabelecido na Resolução da Agência Nacional de Energia Elétrica - ANEEL e dá outras providências.”. O VICE-GOVERNADOR, no exercício do cargo de GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
 
 **Art. 1°** Ficam alterados o caput dos arts. 2° e 10 da Lei n° 4.660, de 26 de novembro de 2019, que passam a vigorar com as seguintes redações:
@@ -50,11 +48,3 @@ Palácio do Governo do Estado de Rondônia, em 8 de janeiro de 2025, 137° da Re
 SÉRGIO GONÇALVES DA SILVA Governador em exercício
 
 Documento assinado eletronicamente por Sérgio Gonçalves da Silva, Vice Governador, em 08/01/2025, às 14:06, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=58020245&inf… 1/2
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0056191333 e o código CRC DDF8D64D.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.006470/2024-12 SEI nº 0056191333
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=58020245&inf… 2/2

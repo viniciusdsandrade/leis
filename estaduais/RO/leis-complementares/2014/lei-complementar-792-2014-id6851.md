@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI COMPLEMENTAR N. 792 , DE 9 DE SETEMBRO DE 2014. Acrescenta § 3° ao artigo 88 da Lei Complementar n° 733, de 10 de outubro de 2013, que "Dispõe sobre a estruturação organizacional e o funcionamento da Administração Pública Estadual, extingue, incorpora e funde órgãos do Poder Executivo Estadual e dá outras providênciasằ
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei Complementar:

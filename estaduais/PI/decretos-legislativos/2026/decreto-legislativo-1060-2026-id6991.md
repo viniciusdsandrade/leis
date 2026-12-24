@@ -13,10 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 1.060, de 28 de abril de 2026
 
-GOVERNO DO ESTADO DO PIAUÍ SECRETARIA DE GOVERNO DO ESTADO DO PIAUÍ - SEGOV-PI SETOR DE PROTOCOLO ALEPI - SEGOV-PI Av. Antonino Freire, 1450 Palácio de Karnak - Bairro Centro, Teresina/PI, CEP 64001-140 Telefone: - http://www.pi.gov.br
-
-PROPOSIÇÃO 2026/SEGOV-PI/GAB/PROTO-ALEPI Teresina/PI, 29 de abril de 2026.
-
 DECRETO LEGISLATIVO Nº 1060 DE 28 DE ABRIL DE 2026 Dispõe sobre a concessão de Medalha do Mérito Legislativo do Estado do Piauí à senhora FRANCISCA CELESTINA DE SOUSA MOURA.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ, faço saber que o Poder Legislativo, nos termos do art. 27, inciso V, alínea "g" do Regimento Interno, aprovou e eu, em obediência ao contido no art. 19, do mesmo Regimento, promulgo o seguinte:
@@ -30,9 +26,3 @@ DECRETO LEGISLATIVO
 **Art. 3º** Este Decreto Legislativo entra em vigor na data da sua publicação. PALÁCIO PETRÔNIO PORTELLA, em Teresina (PI), 28 de abril de 2026. Dep. SEVERO EULÁLIO Presidente
 
 Documento assinado eletronicamente por SEVERO MARIA EULALIO NETO - Matr.0000000- 0, Presidente da ALEPI, em 29/04/2026, às 13:05, conforme horário oficial de Brasília, com fundamento no Cap. III, Art. 14 do Decreto Estadual nº 18.142, de 28 de fevereiro de 2019.
-
-A autenticidade deste documento pode ser conferida no site https://sei.pi.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código verificador 0023821632 e o código CRC 6C1DA209.
-
-Referência: Caso responda este Documento, indicar expressamente o Processo nº SEI nº 0023821632 00010.004477/2026-92
-
-SEGOV\_Proposição 0023821632 SEI 00010.004477/2026-92 / pg. 1

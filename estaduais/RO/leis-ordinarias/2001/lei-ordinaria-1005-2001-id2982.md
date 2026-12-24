@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.005, de 30 de julho de 2001
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 1005, DE 30 DE JULHO DE 2001.
 
 Dispõe sobre reservas de habitação para a mulher • sustentáculo de família e dá outras providências.

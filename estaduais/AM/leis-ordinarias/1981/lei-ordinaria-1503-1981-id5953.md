@@ -13,10 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.503, de 30 de dezembro de 1981
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 1503 de 30/12/1981
 
 1503 24.921 30.12.81 DISPÕE sobre a Organização e divisão Judiciária do Estado do Amazonas. (Lei nº 1.528, D.Of. nº 25.017 de 25.05.82 de 25.05.82 – Dá nova redação aos itens II e III aos arts. 53 e 55 desta Lei). (Lei nº 1.578, D.Of. nº 25.159 de 22.12.82 – Altera os arts. 42,73 e 75 desta Lei). (Lei nº 1.606, D.Of. nº 25.310 de 03.08.83 - Dá nova redação a esta Lei). (Lei nº
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

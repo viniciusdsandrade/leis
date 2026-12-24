@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 2.123, de 13 de julho de 2009
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 2123. DE 13 DE JULHO DE 2009.
 
 Declara de utilidade pública o Centro de Tradições Gaúchas Queréncia Nova. do Município de Ariquemes.

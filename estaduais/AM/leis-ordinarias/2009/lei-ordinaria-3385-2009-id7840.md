@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.385, de 17 de junho de 2009
 
-PODER LEGISLATIVO
-
 LEI Nº 3385 de 17/06/2009
 
 ALTERA, na forma que especifica, a remuneração dos servidores da Secretaria de Estado de Educação e Qualidade do Ensino, constante do Anexo II da

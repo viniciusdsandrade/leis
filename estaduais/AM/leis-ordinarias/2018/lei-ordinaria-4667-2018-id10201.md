@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.667, de 23 de outubro de 2018
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.667, DE 23 DE OUTUBRO DE 2018.
 
 DISPÕE sobre os serviços comerciais de tosa e banho em cães e gatos no Estado do Amazonas.
@@ -43,5 +41,3 @@ II - em caso de reincidência, 1000 UFIR (Unidades Fiscais de Referência);
 III - em caso de nova reincidência, a interdição do estabelecimento.
 
 **Art. 5.º** Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444 www.ale.am.gov.br

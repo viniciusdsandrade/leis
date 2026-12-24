@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 252 Disponibilização: 27/12/2021 Publicação: 23/12/2021
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.239, DE 23 DE DEZEMBRO DE 2021. Dispõe sobre a implantação de medidas de proteção e de inclusão da pessoa gorda ou obesa nos espaços públicos e privados do estado de Rondônia e institui o Dia Estadual do Combate à Gordofobia.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte Lei:
@@ -44,8 +42,6 @@ VI - todo ato que se traduza em preconceito, desmerecimento, ou que faça com qu
 **Parágrafo único.** O combate à gordofobia tem por objetivo viabilizar todo e qualquer direito, garantia do ir e vir, o combate ao bullying, o acesso em todos os espaços, garantindo tratamento digno e, sobretudo, sem preconceitos.
 
 **Art. 5°** O tratamento abusivo e discriminatório em razão de condição da pessoa gorda ou obesa poderá ser enquadrado na hipótese de discriminação.
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25227693&in… 1/3
 
 **Parágrafo único.** Considera-se discriminação em razão da condição pessoal toda forma de distinção, restrição ou exclusão, por ação ou omissão, que tenha o propósito ou o efeito de prejudicar, impedir ou anular o reconhecimento ou o exercício dos direitos e das liberdades fundamentais de pessoa obesa ou gorda, incluindo a recusa de adaptações razoáveis e de fornecimento de tecnologias assistivas.
 
@@ -87,14 +83,6 @@ IV - no Ministério Público Estadual, nos demais casos.
 
 **Art. 14.** Esta Lei entra em vigor na data de sua publicação.
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25227693&in… 2/3
-
 Palácio do Governo do Estado de Rondônia, em 23 de dezembro de 2021, 134° da República.
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 23/12/2021, às 17:27, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0022753570 e o código CRC FBC813D2.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.575187/2021-93 SEI nº 0022753570
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25227693&in… 3/3

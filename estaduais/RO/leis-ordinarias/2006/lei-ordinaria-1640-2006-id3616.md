@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.640, de 13 de junho de 2006
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 1640 ,DE 13 DE JUNHO DE 2006.
 
 Declara de utilidade pública a Comunidade Terapêu tica Nova Vida, em Vilhena.

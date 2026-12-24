@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.564, de 05 de novembro de 1999
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2564 de 05/11/1999
 
 DECLARA de Utilidade Pública a Associação Evangélica “Pequeninos de Jesus”.
@@ -26,5 +24,3 @@ DECLARA de Utilidade Pública a Associação Evangélica “Pequeninos de Jesus�
 **Art. 2º** - Esta Lei entrará em vigor na data de sua publicação.
 
 **Art. 3º** - Revogam-se as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

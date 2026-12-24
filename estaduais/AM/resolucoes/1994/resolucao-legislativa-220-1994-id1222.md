@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 220, de 05 de abril de 1994
 
-PODER LEGISLATIVO
-
 RESOLUÇÃO LEGISLATIVA Nº 220/1994 de 05/04/1994
 
 Ementa: FIXA os valores dos Vencimentos e Proventos em URV e da outrás providencias.

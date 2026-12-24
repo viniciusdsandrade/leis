@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.217, de 28 de novembro de 2024
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.217, DE 28 DE NOVEMBRO DE 2024.
 
 DISPÕE sobre a obrigatoriedade de inserir nas obras a informação sobre arborização e replantio de árvores.
@@ -28,5 +26,3 @@ DECRETA:
 **Parágrafo único.** Em caso de impossibilidade de informar a quantidade de árvores e vegetação pelo número excessivo, será necessária a informação do espaço desmatado em hectares ou metros quadrado.
 
 **Art. 2º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

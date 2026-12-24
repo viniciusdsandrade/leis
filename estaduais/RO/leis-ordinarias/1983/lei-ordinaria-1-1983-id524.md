@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1, de 19 de setembro de 1983
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 LEI N? 1, DE 19 DE SETEMBRO DE 1 98 3.
 
 Da nova redação ao parágrafo único do artigo 19 e ao art\_i go 29, do Decreto-Lei n9 071, de 5 de agosto de 1 983.

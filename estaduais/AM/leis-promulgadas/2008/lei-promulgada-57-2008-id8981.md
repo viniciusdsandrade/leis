@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 57, de 19 de dezembro de 2008
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI PROMULGADA Nº 57 de 19/12/2008
 
 DISPÕE sobre a obrigatoriedade dos hotéis de turismo de selva, manterem em funcionamento setor de emergência médica, dotado de profissionais da área, e dá outras providências.
@@ -32,5 +30,3 @@ LEI PROMULGADA:
 **Art. 3º** - Esta lei entra em vigor na data de sua publicação.
 
 **Art. 4º** - Revogam-se as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

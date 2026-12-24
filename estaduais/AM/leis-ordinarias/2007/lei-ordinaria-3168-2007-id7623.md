@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.168, de 31 de agosto de 2007
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3168 de 31/08/2007
 
 DISPÕE sobre a “utilização” das contra capas de cadernos escolares, distribuídos aos alunos da rede pública de ensino, em campanhas sócio-educativas e dá outras providências.
@@ -24,5 +22,3 @@ DISPÕE sobre a “utilização” das contra capas de cadernos escolares, distr
 **Art. 2º** - O Poder Executivo regulamentará a presente lei no prazo de 60 (sessenta) dias.
 
 **Art. 3º** - Esta lei entra em vigor na data de sua publicação, revogando-se as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

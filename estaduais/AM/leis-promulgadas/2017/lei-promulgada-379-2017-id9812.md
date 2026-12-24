@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 379, de 31 de maio de 2017
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI PROMULGADA N. 379, DE 31 DE MAIO DE 2017.
 
 DISPÕE sobre a assistência especial a ser fornecida às parturientes, cujos filhos recém-nascidos sejam pessoas com deficiência.
@@ -33,5 +31,3 @@ LEI PROMULGADA:
 **Art. 4.º** O Poder Executivo, por seus órgãos competentes, adotará as medidas necessárias para a consecução dos objetivos desta Lei, especialmente no que se refere à listagem das instituições especializadas.
 
 **Art. 5.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444, CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

@@ -26,5 +26,3 @@ RESOLUÇÃO LEGISLATIVA:
 **Art. 1º** - O Auditório do Centro de Convivência do Servidor da Assembleia Legislativa do Estado do Amazonas é denominado de Senador João Bosco Ramos de Lima.
 
 **Art. 2º** - Esta Resolução entra vigor na data da sua publicação, revogando-se as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

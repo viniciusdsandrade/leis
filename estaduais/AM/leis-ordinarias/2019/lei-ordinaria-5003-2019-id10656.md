@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.003, de 11 de novembro de 2019
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.003, DE 11 DE NOVEMBRO DE 2019.
 
 CONSIDERA o sanduíche “X- Caboquinho” como Patrimônio Cultural de Natureza Material e Imaterial do Estado do Amazonas.
@@ -26,5 +24,3 @@ DECRETA:
 **Art. 1.º** Fica declarado, nos termos do art. 206, II, da Constituição do Amazonas, Patrimônio Cultural de Natureza Material e Imaterial do Estado do Amazonas o sanduíche “X- Caboquinho”.
 
 **Art. 2.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

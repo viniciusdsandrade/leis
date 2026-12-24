@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.876, de 11 de maio de 2022
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.876, DE 11 DE MAIO DE 2022.
 
 INCLUI o dia 2 de maio no Calendário Cultural do Estado do Amazonas, data em que se comemoram as aparições de Nossa Senhora do Rosário e da Paz, no Município de Itapiranga.

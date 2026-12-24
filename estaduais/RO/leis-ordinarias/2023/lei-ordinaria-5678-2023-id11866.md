@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 235 Disponibilização: 15/12/2023 Publicação: 14/12/2023
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.678, DE 14 DE DEZEMBRO DE 2023. Autoriza o Poder Executivo a abrir crédito adicional suplementar por anulação, até o valor de R$ 23.364.471,65, em favor da unidade orçamentária Fundo Estadual de Saúde - FES.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -54,7 +52,3 @@ FUNDO ESTADUAL DE 23.364.471,65 SAÚDE - FES REALIZAR PAGAMENTOS 17.012.10.122.1
 319016 1.500.0 3.094.500,42 319113 1.500.0 623.387,20 TOTAL R$ 23.364.471,65
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 14/12/2023, às 16:01, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0044472876 e o código CRC 6D5DA235.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.003613/2023-04 SEI nº 0044472876

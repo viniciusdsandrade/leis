@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.460, de 09 de setembro de 1997
 
-PODER LEGISLATIVO
-
 LEI Nº 2460 de 09/09/1997
 
 INSTITUI a Loteria Social do Estado do Amazonas e dá outras providências.

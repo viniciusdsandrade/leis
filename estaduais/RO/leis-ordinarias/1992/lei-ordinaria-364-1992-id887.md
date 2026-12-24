@@ -17,10 +17,6 @@ baixado_em: 2026-10-13
 
 "t -y
 
-GOVERNO DO ESTADO DE RONDÔNIA
-
-GOVERNADORIA
-
 LEI NQ 364 DE 13 DE FEVEREIRO DE 1992.
 
 Cria o município de Jamari, áes membrado dos municípios de Porto Velho e Ariquemes.

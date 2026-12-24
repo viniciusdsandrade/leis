@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.023, de 05 de janeiro de 2026
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 8.023, DE 5 DE JANEIRO DE 2026.
 
 ALTERA, na forma que especifica, a Lei Promulgada nº 241, de 31 de março de 2015 que: “CONSOLIDA a legislação relativa à pessoa com deficiência no Estado do Amazonas, e dá outras providências”.
@@ -38,5 +36,3 @@ IV – retirar ou privar da autonomia funcional.
 **§ 2º** Em caso de condenação por danos financeiros e morais à pessoa com deficiência, o Estado do Amazonas poderá propor ação de regresso contra agente público que cometer a violência institucional nos casos de dolo ou culpa.”
 
 **Art. 2º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

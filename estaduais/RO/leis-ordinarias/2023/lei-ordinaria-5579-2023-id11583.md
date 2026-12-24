@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 139 Disponibilização: 26/07/2023 Publicação: 25/07/2023
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.579, DE 25 DE JULHO DE 2023. Reconhece a Língua Brasileira dos Sinais - LIBRAS oficialmente no âmbito do Estado de Rondônia. O VICE-GOVERNADOR DO ESTADO DE RONDÔNIA, no exercício do cargo de GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
 
 **Art. 1°** Fica reconhecida, no estado de Rondônia, a Língua Brasileira de Sinais - LIBRAS, e outros recursos de expressão a ela associados, como língua de instrução e meio de comunicação objetiva e de uso corrente das comunidades surdas.
@@ -34,7 +32,3 @@ Palácio do Governo do Estado de Rondônia, em de 25 julho de 2023, 135° da Rep
 SÉRGIO GONÇALVES DA SILVA Governador em exercício
 
 Documento assinado eletronicamente por Sérgio Gonçalves da Silva, Vice Governador, em 25/07/2023, às 20:19, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0040061820 e o código CRC BDE4AD01.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.003276/2023-02 SEI nº 0040061820

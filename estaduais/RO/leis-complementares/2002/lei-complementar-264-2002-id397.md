@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 264, de 13 de maio de 2002
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 LEI COMPLEMENTAR N° 264, DE 13 DE MAIO DE 2002.
 
 Acrescenta parágrafos ao artigo 8o da Lei Comple mentar n° 168, de 27 de dezembro de 1996, que Institui e regulamenta o Fundo Especial de Reequi- (J pamento Policial - FUNRESPOL, e dá outras providências.

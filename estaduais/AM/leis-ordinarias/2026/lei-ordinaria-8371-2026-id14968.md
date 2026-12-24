@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.371, de 11 de junho de 2026
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 8.371, DE 11 DE JUNHO DE 2026.
 
 INSTITUI o Programa de Educação Ambiental (PROAMB) nas escolas públicas de ensino fundamental e médio do Estado do Amazonas.
@@ -56,5 +54,3 @@ IV – respeito e cuidados com a fauna e a flora.
 **Art. 8º** A presente Lei será regulamentada pelo Estado do Amazonas.
 
 **Art. 9º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

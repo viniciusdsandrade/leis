@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 752, de 20 de fevereiro de 2020
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 RESOLUÇÃO LEGISLATIVA N. 752, DE 19 DE FEVEREIRO DE 2020.
 
 CONCEDE a Medalha Ruy Araújo ao Senhor FRANCISCO ORLEILSON GUIMARÃES, advogado e Secretário de Segurança Municipal de Rio Preto da Eva/AM.
@@ -26,5 +24,3 @@ A MESA DIRETORA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS, na forma do art
 **Parágrafo único.** A outorga da Medalha será realizada em Reunião Especial da Assembleia Legislativa, que ocorrerá em dia e hora definidos pela Mesa Diretora deste Poder.
 
 **Art. 2.º** Esta Resolução Legislativa entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

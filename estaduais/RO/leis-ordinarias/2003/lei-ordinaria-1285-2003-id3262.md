@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.285, de 23 de dezembro de 2003
 
-GOVERNO DO ESTADO DE RONDÔNIA
-
 LEIN0 1285 ,DE 23 DE DEZEMBRO DE 2003.
 
 Autoriza o Poder Executivo a abrir crédito adicional suplementar até o montante de R$ 401.000,00 no presente exercício.

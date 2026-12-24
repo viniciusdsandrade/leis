@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.810, de 09 de outubro de 2025
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.810 DE 9 DE OUTUBRO DE 2025.
 
 DISPÕE sobre a proibição de revistas íntimas vexatórias em visitantes de estabelecimentos prisionais no Estado do Amazonas.
@@ -54,5 +52,3 @@ III – a ação seja previamente autorizada pela autoridade competente e regist
 **Art. 3º** O Poder Executivo poderá regulamentar essa Lei para garantir a sua execução.
 
 **Art. 4º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

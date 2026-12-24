@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.318, de 01 de abril de 2004
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 LEI N° 1318, DE 01 DE ABRIL DE 2004.
 
 Matéria vetada pelo Governador do Estado e mantido o texto pela Assembléia Legislativa, do Pro jeto de Lei que "Autoriza o Poder Executivo a instituir o Programa Estadual de Distribuição de Leite para crianças de 6 (seis) a 36 (trinta e seis) meses de idade.".

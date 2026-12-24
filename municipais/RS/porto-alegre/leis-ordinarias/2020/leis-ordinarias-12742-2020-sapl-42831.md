@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 0003/19/ http:
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/42831"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/2020/42831/3692_cl_305412_1.pdf"
 sha256_fonte: "038c6a0dc7b1d26875d1d295d1d0ac92b99f92d7a36c484ddb3bc9527b0f39bc"
-sha256_texto: "29cbf1f8dcede8af95a79a068a0a4cce46ea2bcff7deabc7d627fea5544fa600"
+sha256_texto: "acbc6d1b5fe153a6d928dbcab0f42f7b402ced957c973b79ae911a9b7d5c4fbc"
 baixado_em: "2026-12-22"
 ---
 
@@ -22,19 +22,19 @@ PROC. Nº 0003/19 PLL Nº 003/19
 
 LEI 12.742, DE 6 DE NOVEMBRO DE 2020.
 
-Determina a criação de repositório de julgados dos recursos apresentados às no ficações de infração por meio da Junta Administra va de Recurso de Infração (JARI), da Empresa Pública de Transporte e Circulação (EPTC).
+Determina a criação de repositório de julgados dos recursos apresentados às notificações de infração por meio da Junta Administrativa de Recurso de Infração (JARI), da Empresa Pública de Transporte e Circulação (EPTC).
 
 O PRESIDENTE DA CÂMARA MUNICIPAL DE PORTO ALEGRE Faço saber, no uso das atribuições que me obrigam os §§ 5º e 7° do art. 77 da Lei Orgânica do Município de Porto Alegre, que a Câmara Municipal aprovou e eu promulgo a Lei nº 12.742, de 6 de novembro de 2020, como segue:
 
-**Art. 1º** Fica determinada a criação de repositório de julgados dos recursos apresentados às no ficações de infração por meio da Junta Administra va de Recurso de Infração (JARI), da Empresa Pública de Transporte e Circulação (EPTC).
+**Art. 1º** Fica determinada a criação de repositório de julgados dos recursos apresentados às notificações de infração por meio da Junta Administrativa de Recurso de Infração (JARI), da Empresa Pública de Transporte e Circulação (EPTC).
 
-**Parágrafo único.** As decisões sobre os recursos, após sua publicação e a devida in mação de seu autor, serão divulgadas no repositório referido no caput deste ar go:
+**Parágrafo único.** As decisões sobre os recursos, após sua publicação e a devida intimação de seu autor, serão divulgadas no repositório referido no caput deste artigo:
 
-I – por meio do sí o eletrônico da JARI e do Portal Transparência da EPTC, resguardando-se a iden dade do condutor; e
+I – por meio do sítio eletrônico da JARI e do Portal Transparência da EPTC, resguardando-se a identidade do condutor; e
 
 II – no prazo de 3 (três) dias, contados da data de publicação da decisão.
 
-**Art. 2º** A JARI também incluirá no repositório as decisões de recurso de infração de trânsito que assumirem matérias diversas ou conflitantes com outras anteriormente publicadas, de modo a transparecer o corpo jurisprudencial da junta administra va.
+**Art. 2º** A JARI também incluirá no repositório as decisões de recurso de infração de trânsito que assumirem matérias diversas ou conflitantes com outras anteriormente publicadas, de modo a transparecer o corpo jurisprudencial da junta administrativa.
 
 **Art. 3º** Esta Lei entra em vigor na data de sua publicação.
 
@@ -48,7 +48,7 @@ Ver. João Carlos Nedel, 1º Secretário. Documento assinado eletronicamente por
 
 Documento assinado eletronicamente por João Carlos Cavalheiro Nedel, Vereador, em 17/11/2020, às 14:52, conforme horário oficial de Brasília, com fundamento no Art. 10, § 2º da Medida Provisória nº 2200-2/2001 e nas Resoluções de Mesa nºs 491/15, 495/15 e 504/15 da Câmara Municipal de Porto Alegre.
 
-A auten cidade deste documento pode ser conferida no site h ps://sei.camarapoa.rs.gov.br, informando o código verificador 0179329 e o código CRC 4ED6CF71.
+A auten cidade deste documento pode ser conferida no site https://sei.camarapoa.rs.gov.br, informando o código verificador 0179329 e o código CRC 4ED6CF71.
 
 Referência: Processo nº 203.00016/2020-33 SEI nº 0179329
 

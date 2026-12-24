@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 477 , DE 18 DE MAIO DE 1993.
 
 Fixa o quantitativo do cargo de Agente Fiscal de Trânsito de Mercadorias - Código TAF-402.

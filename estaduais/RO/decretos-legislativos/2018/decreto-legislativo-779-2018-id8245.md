@@ -14,8 +14,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 779, de 06 de março de 2018
 
-Assembleia Legislativa do Estado de Rondônia
-
 DECRETO LEGISLATIVO N° 779, DE 6 DE MARÇO DE 2018.
 
 Concede o Título de Cidadão Honorífico do Estado de Rondônia ao Dr. Paulo Sergio Marquezini.

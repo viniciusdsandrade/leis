@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.505, de 12 de novembro de 1998
 
-PODER LEGISLATIVO
-
 LEI Nº 2505 de 12/11/1998
 
 AUTORIZA o Poder Executivo a constituir a Agência de Desenvolvimento e Fomento do Estado do Amazonas; a realizar o empréstimo que especifica, e dá outras providências.

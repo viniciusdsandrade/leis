@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.889, de 06 de junho de 2013
 
-PODER LEGISLATIVO
-
 LEI Nº 3889 de 06/06/2013
 
 ALTERA, na forma que especifica, a remuneração dos Servdores do Instituto de Pesos e Medidas do Estado do Amazonas, MODIFICA a Lei n. 3.740, de 12 de abril de 2012, na forma que especifica, e dá outras providências.

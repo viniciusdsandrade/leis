@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.286, de 18 de janeiro de 2016
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 4286 de 18/01/2016
 
 DECLARA o Bar do Cipriano como Patrimônio Histórico Cultural Imaterial do Estado do Amazonas.
@@ -25,5 +23,3 @@ DECLARA o Bar do Cipriano como Patrimônio Histórico Cultural Imaterial do Esta
 **Art. 2.º** Para fins do disposto nesta Lei, o Poder Executivo do Estado do Amazonas procederá aos registros necessários nos livros próprios do órgão competente, nos termos da legislação pertinente.
 
 **Art. 3.º** Esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

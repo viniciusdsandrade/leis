@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 643, de 15 de junho de 2016
 
-Assembleia Legislativa do Estado de Rondônia
-
 DECRETO LEGISLATIVO N° 643, DE 15 DE JUNHO DE 2016.
 
 Concede Medalha do Mérito Legislativo ao 2° Tenente QOPMlSubcomandante da 36a CIPM, Alexandre Fernandes de Castro.

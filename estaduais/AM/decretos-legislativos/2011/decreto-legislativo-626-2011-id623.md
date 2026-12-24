@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 626, de 04 de março de 2011
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO Nº 626 de 04/03/2011
 
 Ementa:
@@ -32,5 +30,3 @@ DECRETO LEGISLATIVO:
 REPRESENTAÇÃO CONSELHEIRO TITULAR CONSELHEIRO SUPLENTE Poder Executivo - SEDUC - Adalberto Augusto Pereira da Silva - Kátia Regina Menezes Mendes Professores - SINTEAM - Raimundo Torres de Albuquerque - Manoel Paixão Freitas da Costa - Sebastião Chagas Padilha da Silva - Leila Dorotéia de Castro Pais e responsáveis de alunos - Sebastião André Marques da Cunha - Ricardo de Souza Cabral Rego - Roselane Loureiro de Souza - Ivelizes Maria de Souza Tavares Sociedade Civil Organizada Conselho Regional de Nutricionistas - 7ª Região/AM - Eliana Figueiredo Rodrigues - Lúcia Cavalcante de Souza Sociedade Civil Organizada SINDIPAN - Ricieri Braiz Gabaldi - Carlos Alberto Marques de Azevedo
 
 **Art. 2º** - Este Decreto Legislativo entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

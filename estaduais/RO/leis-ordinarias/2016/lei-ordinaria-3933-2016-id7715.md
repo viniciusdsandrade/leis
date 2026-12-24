@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N. 3.933 , DE 16 DE NOVEMBRO DE 2016. Revoga a Lei n° 2.954, de 26 de dezembro de 2012, que "Autoriza o Estado de Rondônia a assumir a responsabilidade pelo pagamento da dívida da Companhia de Aguas e Esgoto do Estado de Rondônia - CAERD, junto à Eletrobrás Distribuidora de Rondônia, conforme especifica.".
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:

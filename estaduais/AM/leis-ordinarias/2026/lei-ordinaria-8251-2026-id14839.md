@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.251, de 07 de maio de 2026
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 8.251, DE 7 DE MAIO DE 2026.
 
 DISPÕE sobre a Campanha de Conscientização sobre insuficiência renal em cães e gatos.
@@ -38,5 +36,3 @@ IV – incentivo à adoção de medidas de prevenção, como garantir a hidrata�
 **Art. 3º** A Campanha de Conscientização sobre insuficiência renal em animais domésticos poderá contar com a cooperação da iniciativa privada, de entidades civis ou de organizações profissionais ou científicas que possam prestar esclarecimentos e informações sobre a doença e suas formas de detecção e tratamento.
 
 **Art. 4º** Esta Lei entra em vigor na data da sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

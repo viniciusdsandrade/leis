@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.824, de 03 de setembro de 2003
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2824 de 03/09/2003
 
 DISPÕE sobre a realização da Semana de Conservação Escolar, integrando o calendário da Secretaria de Estado da Educação, e dá outras providências.
@@ -32,5 +30,3 @@ DISPÕE sobre a realização da Semana de Conservação Escolar, integrando o ca
 **Art. 4º** - Revogam-se as disposições em contrário.
 
 **Art. 5º** - Esta Lei entrará em vigor a partir da data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

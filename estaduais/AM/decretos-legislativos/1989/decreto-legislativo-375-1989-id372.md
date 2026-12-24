@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 375, de 22 de setembro de 1989
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO Nº 375 de 22/09/1989
 
 Ementa:
@@ -30,5 +28,3 @@ DECRETO LEGISLATIVO:
 **Art. 1º** - Fica referendado o Decreto Legislativo nº 373, de 07 de julho de 1989 que "Concede licença ao Deputado RAYMUNDO NONATO LOPES para exercer o cargo de Secretário de Estado de Administração e dá outras providências", nos termos do Artigo 27, alínea "c" e § 3º alínea "c" e o artigo 28, da Resolução Legislativa nº 103, de 10 de dezembro de 1980 Regimento Interno da Assembléia Legislativa, durante o exercício da referida função.
 
 **Art. 2º** - Este Decreto entrará em vigor na data de sua promulgação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

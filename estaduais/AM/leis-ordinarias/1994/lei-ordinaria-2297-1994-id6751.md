@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.297, de 14 de setembro de 1994
 
-PODER LEGISLATIVO
-
 LEI Nº 2297 de 14/09/1994
 
 INSTITUI o Programa de Incentivo ao Turismo de Compras, e dá outras providências

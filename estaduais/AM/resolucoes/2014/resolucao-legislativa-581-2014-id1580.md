@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 581, de 22 de dezembro de 2014
 
-PODER LEGISLATIVO
-
 RESOLUÇÃO LEGISLATIVA Nº 581/2014 de 22/12/2014
 
 Ementa: REGULAMENTA a jornada normal de trabalho diária de 6 (seis) horas e o Regime de Compensação de Horário.

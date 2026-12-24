@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 1590 , DE 10 DE FEVEREIRO DE 2006. Dispõe sobre o Plano Plurianual do Estado de Rondônia, para o período de 2004-2007 - Versão Atualizada 2006-2007, nos termos do artigo 135, da Constituição Estadual, alterado pela
 
 Emenda Constitucional n° 021/2001 e dá outras providências.
@@ -44,8 +42,6 @@ VIII - Vilhena, Chupinguaia, Colorado D'Oeste, Cerejeiras, Cabixi, Pimenteiras e
 **Art. 3°** O Plano Plurianual - versão atualizada 2006-2007, estruturado em Programas, contém os seguintes anexos: 1 - Relatório de Totais por Órgão; e
 
 II - Relatório Analítico dos Programas por área de intervenção, Órgão e Microrregião.
-
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
 
 **Art. 4°** As prioridades e metas para o ano de 2006, são aquelas contidas na programação orçamentária do referido exercício.
 

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.012, de 21 de dezembro de 1990
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2012 de 21/12/1990
 
 CONCEDE isenção do IPVA aos Veículos utilizados na categoria de aluguel (TAXI) e os destinados ao transporte de passageiros e cargas com itinerário e freqüência (Recreio)
@@ -28,5 +26,3 @@ melhoria das condições de segurança e higiene.
 **Art. 2º** O Poder Executivo baixará Decreto regulamentando a presente Lei, dentro do prazo de 60 (sessenta) dias, a contar da data de sua publicação.
 
 **Art. 3º** Revogadas as disposições em contrário, esta Lei entrará em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

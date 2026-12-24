@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 810, de 15 de junho de 1999
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 LEI N° 810, DE 15 DE JUNHO DE 1999.
 
 Matéria vetada pelo Governador do Estado e mantido o texto pela Assembléia Legislativa, do Projeto de Lei que "Isenta do pagamento de taxas e emolu mentos que menciona, as Associações de Pais e Professores e os Conselhos Comunitá rios".

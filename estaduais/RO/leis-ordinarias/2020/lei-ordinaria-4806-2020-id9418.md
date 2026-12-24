@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 132 Disponibilização: 10/07/2020 Publicação: 09/07/2020
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 4.806, DE 9 DE JULHO DE 2020.
 
 Autoriza o Poder Executivo a abrir Crédito Adicional Suplementar por Superavit Financeiro, até o valor de R$ 27.274.759,09, em favor da Unidade Orçamentária Fundo de Aperfeiçoamento dos Serviços Judiciários - FUJU.
@@ -42,8 +40,6 @@ Fonte de Código Especificação Despesa Valor Recurso
 FUNDO DE APERFEIÇOAMENTO 27.274.759,09 DOS SERVIÇOS JUDICIÁRIOS - FUJU
 
 AUMENTAR A PRODUTIVIDADE DE 03.011.02.061.2076.1415 4490 0601 210.468,92
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=13897002&in… 1/2
 
 3390 0601 15.840,00
 
@@ -71,10 +67,4 @@ SERVIDORES DO PJRO
 
 TOTAL R$ 27.274.759,09
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 09/07/2020, às 14:31, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0012382185 e o código CRC BCB08EBD.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.202500/2020-39 SEI nº 0012382185
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=13897002&in… 2/2
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 09/07/2020, às 14:31, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.

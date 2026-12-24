@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Emenda a CE nº 21, de 28 de dezembro de 1995
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 EMENDA A CE Nº 21 de 28/12/1995
 
 ALTERA a redação dos §§ 2º e 3º do art. 17 do Ato das Disposições Constitucionais Transitórias, e acrescenta os §§ 4º, 5º e 6º, da Constituição do Estado do Amazonas.
@@ -40,5 +38,3 @@ EMENDA CONSTITUCIONAL
 **§ 6º.** Os recursos provenientes do recolhimento a que se refere o § 3º deste artigo, serão destinados integralmente para aplicação em investimentos na área social, nos termos do § 5º, do art. 151, desta Constituição.
 
 **Art. 2º.** Esta emenda entrará em vigor na data da sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

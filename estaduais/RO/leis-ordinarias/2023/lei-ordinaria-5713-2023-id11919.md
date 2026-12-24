@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 5.713, de 29 de dezembro de 2023
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.713, DE 29 DE DEZEMBRO DE 2023. Altera o Anexo I - Anexo de Metas Fiscais - Metas Anuais da Lei n° 5.403, de 18 de julho de 2022.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -31,10 +29,6 @@ MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 29/12/2023, às 17:03, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0044839740 e o código CRC 8B007486.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.068182/2022-32 SEI nº 0044839740
-
 GOVERNO DO ESTADO DE RONDÔNIA Casa Civil - CASA CIVIL ADENDO
 
 ANEXO ÚNICO “ANEXO I
@@ -50,7 +44,3 @@ Notas:
 ”(NR)
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 29/12/2023, às 17:03, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0044839770 e o código CRC 30856C7F.
-
-Referência: Caso responda este(a) Adendo, indicar expressamente o Processo nº 0035.068182/2022-32 SEI nº 0044839770

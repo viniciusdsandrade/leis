@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.137, de 10 de março de 2020
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.137, DE 10 DE MARÇO DE 2020.
 
 DISPÕE sobre a instalação de placas em braile nas paradas de ônibus e seu roteiro de viagem nos terminais e rodoviárias do Estado do Amazonas.
@@ -44,5 +42,3 @@ IV – sempre ser instaladas nos batentes ou paredes adjacentes, nunca diretamen
 **Art. 4.º** As despesas decorrentes da presente Lei correrão por conta de dotações orçamentárias próprias, consignadas no orçamento do Estado.
 
 **Art. 5.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

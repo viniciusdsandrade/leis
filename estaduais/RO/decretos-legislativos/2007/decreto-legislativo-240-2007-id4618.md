@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 240, de 21 de dezembro de 2007
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 240, DE 21 DE DEZEMBRO DE 2007.
 
 Concede Título Honorífico de Cidadão do Estado de Rondônia ao Senador José Agripino.

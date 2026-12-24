@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # LEI ORDINARIA nº 7.871, de 19 de janeiro de 2017
 
-ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
-
 LEI Nº 7.871, DE 19 DE JANEIRO DE 2017.
 
 ESTIMA A RECEITA E FIXA A DESPESA DO ESTADO DE ALAGOAS PARA O EXERCÍCIO FINANCEIRO DE 2017.
@@ -37,8 +35,6 @@ III – o Orçamento de Investimento das empresas em que o Estado de Alagoas, di
 
 **Art. 2º** A receita total estimada nos Orçamentos Fiscal e da Seguridade Social do Estado é de R$ 10.242.454.224,00 (dez bilhões, duzentos e quarenta e dois milhões, quatrocentos e cinquenta e quatro mil, duzentos e vinte e quatro reais), incluindo-se neste total os recursos das autarquias e fundações, exceto das que não recebem transferências à conta do Tesouro Estadual, e será arrecadada nos termos da legislação vigente e constante dos quadros integrantes deste Orçamento, observado o seguinte desdobramento:
 
-ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
-
 ESPECIFICAÇÃO VALOR (Em R$ 1,00) 1. RECEITAS CORRENTES 9.430.998.269 1.1.Receita Tributária 4.418.472.784 1.2.Receita de Contribuições 212.865.850 1.3.Receita Patrimonial 142.850.434 1.4.Receita de serviços 1.100.000 1.5.Transferências Correntes 4.347.123.686 1.5.1 Transferências Multigovernamentais (FUNDEB) 626.575.660 1.6.Outras Receitas Correntes 112.925.019 1.7.Receitas Correntes Intra-orçamentárias 1.408.902.867 1.8.(-) Redutor FUNDEB (Dedução da Receita Corrente) (1.213.242.371)
 
 2. RECEITAS DE CAPITAL 509.064.255 2.1. Operações de Crédito 23.850.000 2.2. Alienação de Bens 6.069 2.3. Transferências de Capital 474.148.186 2.4. Receitas de Capital Intra-orçamentárias 11.060.000
@@ -56,8 +52,6 @@ ESPECIFICAÇÃO VALOR (Em R$ 1,00) 1. RECEITAS CORRENTES 9.430.998.269 1.1.Recei
 anexos que integram esta Lei, apresenta o seguinte desdobramento por categoria econômica:
 
 ESPECIFICAÇÃO VALOR (Em R$ 1,00) 1. DESPESAS CORRENTES 8.982.233.637 1.1. Pessoal e Encargos Sociais 4.638.256.109 1.1.1. Reserva do RPPS 30.012.491 1.2. Juros e Encargos da Dívida 346.087.536 1.3. Outras Despesas Correntes 2.581.363.652
-
-ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
 
 1.4. Despesas Correntes Intra-Orçamentárias 1.416.526.340
 
@@ -81,8 +75,6 @@ VALOR (Em R$ ESPECIFICAÇÃO 1,00) 1. RECURSOS PARA AUMENTO DO PATRIMÔNIO LÍQU
 
 3. TOTAL GERAL DO ORÇAMENTO DE INVESTIMENTO 34.156.801
 
-ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
-
 ##### Seção II Da Fixação da Despesa
 
 **Art. 5º** A despesa do Orçamento de Investimento das Empresas no mesmo valor da receita é fixada em R$ 34.156.801,00 (trinta e quatro milhões, cento e cinquenta e seis mil, oitocentos e um reais) desdobrados em:
@@ -101,8 +93,6 @@ VALOR (Em R$ ESPECIFICAÇÃO 1,00) 1. SECRETARIA DE ESTADO DO DESENVOLVIMENTO EC
 
 **Art. 6º** Fica o Poder Executivo autorizado a abrir ao Orçamento Fiscal e da Seguridade Social, durante o exercício, créditos suplementares até o limite de 15% (quinze por cento) do total da despesa fixada no art. 3º desta Lei, inclusive para fins de transposição, remanejamento ou transferência, em cumprimento ao disposto nos incisos V e VI do art. 178 da Constituição Estadual e nos arts. 7º e 43 da Lei Federal nº 4.320, de 17 de março de 1964, observado ainda o disposto nos arts. 46 e 47 da Lei Estadual nº 7.805, de 2016 (Lei de Diretrizes Orçamentárias para 2017) sendo vedada, no entanto, a utilização desta autorização para abrir créditos suplementares aos Poderes Legislativo e Judiciário, Ministério Público, Defensoria Pública e Tribunal de Contas, não se aplicando, também, nestes casos, as regras previstas nos §§ 1º a 8º a seguir elencados:
 
-ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
-
 **§ 1º** Durante a execução orçamentária, poderão ser incorporados ao orçamento anual, mediante abertura de créditos suplementares, os programas e ações do Plano Plurianual 2016- 2019, os quais não tenham sido incluídos nesta Lei.
 
 **§ 2º** Fica o Poder Executivo autorizado a promover a inclusão de categoria econômica, grupo de despesa, modalidade de aplicação e fonte de recursos em projeto, atividade ou operação especial constantes da lei orçamentária e de seus créditos adicionais mediante a abertura de crédito suplementar.
@@ -118,8 +108,6 @@ ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
 **§ 7º** Sem prejuízo do limite previsto no caput deste artigo, fica autorizada a abertura de créditos suplementares que tenham por objeto a fixação de despesas com pessoal, encargos sociais, precatórios judiciais, dívida pública estadual e contrapartidas de convênios até o limite do valor correspondente a 30% (trinta por cento) da respectiva despesa fixada nesta Lei.
 
 **§ 8º** A abertura de créditos suplementares, por ato do Poder Executivo, relativo a despesas financiadas por convênios novos ou reativados e operações de crédito, não incluídas nas previsões orçamentárias, na forma do art. 7º da Lei Federal nº 4.320, de 1964, para alterações ou inclusões de categorias econômicas, grupos de despesas e modalidade de aplicação em projeto, atividade ou operação especial constantes desta lei orçamentária e de seus créditos adicionais, não onerará o limite autorizado no caput deste artigo.
-
-ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
 
 #### CAPÍTULO V AUTORIZAÇÃO PARA CONTRATAÇÃO DE OPERAÇÕES DE CRÉDITO
 
@@ -145,8 +133,6 @@ Lei de Diretrizes Orçamentárias para 2017.
 
 **Art. 12.** Os saldos de recursos ordinários e os superávits financeiros apurados no final do exercício de 2017 nas contas das unidades orçamentárias dos órgãos e Poderes do Estado, apurados em balanço, devem ser devolvidos ao Tesouro.
 
-ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
-
 **Parágrafo único.** O disposto no caput deste artigo não se aplica aos fundos que têm suas receitas legalmente vinculadas a determinadas finalidades.
 
 **Art. 13.** Alterem-se os duodécimos das unidade orçamentárias a seguir elencadas que passam a ser nos seguintes montantes: 01001 – ASSEMBLEIA LEGISLATIVA ESTADUAL – TOTAL DA UNIDADE R$ 201.244.813,00 (duzentos e um milhões, duzentos e quarenta e quatro mil, oitocentos e treze reais); 01002 – TRIBUNAL DE CONTAS – TOTAL DA UNIDADE R$ 90.050.576,00 (noventa milhões, cinquenta mil e quinhentos e setenta e seis reais); 02003 – TRIBUNAL DE JUSTIÇA – TOTAL DA UNIDADE R$ 432.140.800,00 (quatrocentos e trinta e dois milhões, cento e quarenta mil e oitocentos reais) e 03004 – MINISTÉRIO PÚBLICO – TOTAL DA UNIDADE R$ 143.336.031,00 (cento e quarenta e três milhões, trezentos e trinta e três mil e trinta e um reais); os recursos decorrentes das alterações, em seus acréscimos, serão alocados no elemento de despesa 3.3.90/0100, fonte tesouro estadual, dos programas de trabalho 01122000120040000 – MANUTENÇÃO DA ASSEMBLEIA LEGISLATIVA ESTADUAL, 01032000220050000 – MANUTENÇÃO DO TRIBUNAL DE CONTAS, 02122000322110000 – MANUTENÇÃO DOS ÓRGÃOS DO PODER JUDICIÁRIO – 2º GRAU e 03122000321070000 – MANUTENÇÃO DAS ATIVIDADES DO MINISTERIO PÚBLICO – cujos recursos, no mesmo montante, para suportar os acréscimos decorrerão de anulação parcial da unidade orçamentária 91997 – ENCARGOS GERAIS DO ESTADO – RECURSOS SOB SUPERVISÃO DA SEFAZ 17010, 04122000420570000 – ENCARGOS CENTRALIZADO DA ADMINISTRAÇÃO GERAL, elemento de despesa 3.3.90/0100, fonte Tesouro Estadual.
@@ -156,8 +142,6 @@ ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
 **§ 1º** Acréscimo na Unidade Orçamentária – DEFENSORIA PÚBLICA GERAL DO ESTADO DE ALAGOAS: Em R$ 1,00
 
 Natureza da Total do PT Código Ação PI Localização Despesa/ Orçamentário/PT Projeto Após Fonte Emenda de Lei Emenda AMPLIAÇÃO DO ACESSO Todo o DA 210 3.3.90./0100 80.000 1.586.208 1.666.208 03092020641340000 Estado POPULAÇÃO À JUSTIÇA Total da Unidade 80.000 1.586.208 1.666.208
-
-ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
 
 **§ 2º** Decréscimos nas Unidades Orçamentárias ENCARGOS GERAIS DO ESTADO – RECURSOS SOB SUPERVISÃO DA SEFAZ, código do órgão 91997:
 
@@ -175,8 +159,6 @@ Lei Redução Fonte ENCARGOS CENTRALIZADO Todo o 04122000420570000 DA 210 3.3.90
 
 **Art. 16.** Adicionar a MANUTENÇÃO DAS ATIVIDADES DO ÓRGÃO, código do órgão 14541, no elemento de despesa 3.3.90, fonte Tesouro Estadual (0100), Código Orçamentário/PT 20122000420010000, na forma abaixo descriminada:
 
-ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
-
 **§ 1º** Acréscimo na Unidade Orçamentária – INSTITUTO DE TERRAS E REFORMA AGRÁRIA DE ALAGOAS: Em R$ 1,00 Natureza Total do PT Código da Ação PI Localização Projeto de Após Orçamentário/PT Despesa/ Emenda
 
 Lei Emenda Fonte MANUTENÇÃO DAS Todo o 210 3.3.90/0100 910.000 500.000 1.410.000 20122000420010000 ATIVIDADES DO Estado ÓRGÃO Total da Unidade 910.000 500.000 1.410.000
@@ -188,8 +170,6 @@ Lei Redução Fonte ENCARGOS CENTRALIZADO Todo o 04122000420570000 DA 210 3.3.90
 **Art. 17.** Alterar na Unidade Orçamentária – 13017 – SECRETARIA DE ESTADO DO PLANEJAMENTO, GESTÃO E PATRIMÔNIO – SEPLAG, o programa de trabalho com a denominação EMENDAS PARLAMENTARES, adicionando aos elementos de despesas existentes e criando novos, cabendo à Secretaria de Estado do Planejamento, Gestão e Patrimônio promover as alterações necessárias ao programa, ficando definidos e classificados, conforme a seguir discriminados:
 
 **§ 1º** Modifique-se na Unidade Orçamentária Secretaria de Estado do Planejamento, Gestão e Patrimônio, código do órgão 13017, o Programa de Trabalho – EMENDAS PARLAMENTARES: Em R$ 1,00 Naturez Total do PT a da Código Ação PI Localização Despesa Projeto de Saldo após Orçamentário/PT Emenda / Lei emenda Fonte TRANSFERÊ 4.4.40.4 Todo o NCIAS A 210 2/ 8.000.000 37.550.000 45.550.000 Estado MUNICÍPIOS 0100 SUBVENÇÃ 3.3.50.4 Todo o O 210 3/ 2.000.000 6.250.000 8.250.000 Estado 04122000420560000 SOCIAL 0100 APLICAÇÕE Todo o S 210 4.4.90 – 200.000 200.000 Estado DIRETA Total 10.000.000 44.000.000 54.000.000
-
-ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
 
 **§ 2º** Decréscimo na unidade orçamentária ENCARGOS GERAIS DO ESTADO – RECURSOS SOB SUPERVISÃO DA SEFAZ, código do órgão 91997:
 
@@ -222,8 +202,6 @@ Liga Alagoana Contra a Tuberculose 300.000
 Santa Casa de Penedo 200.000
 
 Santa Casa de São Miguel dos Campos 200.000
-
-ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
 
 FUNDANOR – Fundação de Amparo ao Menor 100.000
 
@@ -259,11 +237,7 @@ Prefeitura de Barra de Santo Antônio 100.000 Prefeitura de Barra de Santo Antô
 
 Prefeitura de Belém – Aquisição de Ambulâncias 130.000 Prefeitura Municipal de Belo Monte-Aquisição de Ambulâncias 200.000 Prefeitura Municipal de Cacimbinhas 150.000 Prefeitura Municipal de Cajueiro 100.000 Prefeitura Municipal de Canapi 200.000 Prefeitura Municipal de Campestre – Aquisição de Ambulâncias 130.000 Prefeitura Municipal de Campestre 400.000
 
-ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
-
 Prefeitura Municipal de Campo Alegre 250.000 Prefeitura Municipal de Capela 300.000 Prefeitura de Chã Preta 1.000.000 Prefeitura Municipal de Colônia Leopoldina 500.000 Prefeitura Municipal de Dois Riachos – Aquisição de Ambulâncias 130.000 Prefeitura Municipal de Igaci 300.000 Prefeitura de Jaramataia 200.000 Prefeitura Municipal de Junqueiro 250.000 Prefeitura de Lagoa da Canoa 300.000 Prefeitura Municipal de Limoeiro de Anadia – Aquisição de 300.000 Ambulâncias Prefeitura Municipal de Maragogi 200.000 Prefeitura Municipal de Maravilha – Aquisição de Ambulâncias 130.000 Prefeitura Municipal de Maravilha – Calçamento 200.000 Prefeitura de Marechal Deodoro 1.000.000 Prefeitura Municipal de Maribondo 300.000 Prefeitura de Mar Vermelho 100.000 Prefeitura Municipal de Messias 100.000 Prefeitura Municipal de Olivença – Aquisição de Ambulâncias 130.000 Pref. de Olho D’Água Grande – Aquisição de Ambulâncias 130.000 Prefeitura de Palestina 250.000 Prefeitura de Palmeira dos Índios 1.000.000 Prefeitura Municipal de Paripueira 100.000 Prefeitura de Passo de Camaragibe 300.000 Prefeitura Municipal de Pindoba 150.000 Prefeitura Porto Real do Colégio 300.000 Prefeitura Municipal de Quebrangulo 100.000 Prefeitura de Santana do Ipanema – (aplicação para o Hospital 1.000.000 Regional Dr. Clodolfo Rodrigues de Mello) Prefeitura Santa Luzia do Norte 250.000 Prefeitura Municipal de São Braz – Aquisição de Ambulâncias 130.000 Prefeitura de São José da Tapera 100.000 Prefeitura Municipal de Satuba 300.000 Prefeitura Municipal de São Miguel dos Campos 2.000.000 Prefeitura de São Sebastião 250.000 Prefeitura Municipal de Traipu – Aquisição de Ambulâncias 130.000 Prefeitura Municipal de Teotônio Vilela 250.000
-
-ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
 
 Prefeitura Municipal de Jacuípe 130.000 Prefeitura de Viçosa 400.000 Prefeitura Municipal de Batalha – Aquisição de Caminhão Coletor 260.000 de Lixo Prefeitura Municipal de Batalha – Construção de Centro 570.000 Administrativo Prefeitura Municipal de Batalha – Exposição Agropecuária 260.000 Prefeitura Municipal de Água Branca – Aquisição de Trator 130.000 Prefeitura Municipal de Igreja Nova – Aquisição de Trator 130.000 Prefeitura Municipal de Jacaré dos Homens – Aquisição de Trator 130.000 Prefeitura Municipal de Pariconha – Aquisição de Trator 130.000 Prefeitura Municipal de São Miguel dos Milagres – Aquisição de 130.000 Trator Prefeitura Municipal de União dos Palmares – Aquisição de Trator 130.000 Prefeitura Municipal de Major Izidoro – Aquisição de Trator 130.000 Total 20.480.000
 
@@ -280,8 +254,6 @@ Grupo de Natureza da Despesa: 4.4.90
 Fonte de Recurso: 0100 – Recursos Ordinários Dotação Orçamentária – Valor para Inclusão: R$ 200.000,00 (duzentos mil reais) 200.000 TOTAL
 
 **§ 4º** A classificação e definição das emendas parlamentares previstas neste programa de trabalho serão individualizadas para cada parlamentar dividindo-se os montantes destinados às transferências a municípios, subvenções e aplicações diretas pelo número de parlamentares da Assembleia Legislativa, na razão de 27 (vinte e sete), que se incumbirão, junto à Secretaria de Estado do Planejamento, Gestão e Patrimônio – SEPLAG, de promoverem as destinações, observadas as normas de regência.
-
-ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
 
 **§ 5º** Sofrerão classificação e definição por ato do Chefe do Poder Executivo, os saldos remanescentes resultantes dos recursos orçamentários não classificados e definidos na forma do § 3º deste artigo, onde serão observados os saldos remanescentes a que cada parlamentar de forma individualizada ainda tenha para alocação, conforme previsto no parágrafo anterior.
 

@@ -35,8 +35,6 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa de
 
 **Parágrafo único.** As indicações devem ser encaminhadas à Assembleia Legislativa do Estado de Rondônia até a primeira quinzena de setembro.
 
-**Art. 5°.** Esta Lei entra em vigor na data de sua publicação. Palácio do Governo do Estado de Rondônia, em 22 de julho de 2019, 131° da República. MARCOS JOSÉ ROCHA DOS SANTOS Governador assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em sei! 23/07/2019, às 16:34, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017. A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 6909598 e o código CRC FD499113.
+**Art. 5°.** Esta Lei entra em vigor na data de sua publicação. Palácio do Governo do Estado de Rondônia, em 22 de julho de 2019, 131° da República. MARCOS JOSÉ ROCHA DOS SANTOS Governador assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em sei! 23/07/2019, às 16:34, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
 26/07/2019îšź
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0005.288333/2019-29 SEI n° 6909598

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.810, de 11 de julho de 2003
 
-PODER LEGISLATIVO
-
 LEI Nº 2810 de 11/07/2003
 
 DISPÕE sobre as diretrizes para a elaboração da Lei Orçamentária de 2004 e dá outras providências.

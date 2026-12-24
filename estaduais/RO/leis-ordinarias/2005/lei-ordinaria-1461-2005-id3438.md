@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 LEI N° 1461, DE 11 DE ABRIL DE 2005 Matéria vetada pelo Governador do Estado e mantido o texto pela Assembléia Legislativa, do Projeto de Lei que "Dá nova redação à Lei n° 921, de 10 de outubro de 2000". A Assembléia Legislativa do Estado de Rondônia manteve, e eu, Carlão de Oliveira, Presidente da Assembléia Legislativa, nos termos do § 7º, do Art. 42 da Constituição Estadual, promulgo a seguinte Lei:
 
 **Art. 1°.** Fica o Poder Executivo autorizado a criar o Centro de Referência de Saúde do Trabalhador do Estado de Rondônia - CEREST.

@@ -13,11 +13,7 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 5.448, de 16 de novembro de 2022
 
-17/11/2022 09:21 SEI/ABC - 0033376382 - Lei
-
 Diário Oficial do Estado de Rondônia nº 218 Disponibilização: 17/11/2022 Publicação: 16/11/2022
-
-GOVERNADORIA - CASA CIVIL
 
 LEI N° 5.448, DE 16 DE NOVEMBRO DE 2022. Institui a Semana Estadual do Ciclismo, para estimular a prática da modalidade como atividade esportiva e meio de transporte sustentável. O VICE-GOVERNADOR DO ESTADO DE RONDÔNIA, no exercício do cargo de GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
 
@@ -36,9 +32,3 @@ III - informar aos ciclistas e a população em geral a importância do ciclismo
 Palácio do Governo do Estado de Rondônia, em 16 de novembro 2022, 135° da República.
 
 JOSÉ ATÍLIO SALAZAR MARTINS Governador em exercício Documento assinado eletronicamente por JOSÉ ATÍLIO SALAZAR MARTINS, Vice-Governador, em 16/11/2022, às 17:24, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0033376382 e o código CRC 9D301E9C.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.071672/2022-73 SEI nº 0033376382
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=33795090&in… 1/1

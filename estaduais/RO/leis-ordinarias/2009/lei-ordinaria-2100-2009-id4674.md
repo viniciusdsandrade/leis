@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 2.100, de 07 de julho de 2009
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 2100. DE 7 DE JULHO DE 2009.
 
 Autoriza o Poder Executivo Estadual proceder a doação de Imóvel de Propriedade do Estado ao Instituto Nacional de Colonização e Reforma Agrária - INCRA.

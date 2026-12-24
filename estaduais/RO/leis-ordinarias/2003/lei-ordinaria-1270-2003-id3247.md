@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 .
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEIN° 1270, DE 12 DE DEZEMBRO DE 2003.
 
 Autoriza o Poder Executivo a abrir crédito adicional suplementar até o montante de R$ 100.000,00 (cem mil reais), no exercício corrente.

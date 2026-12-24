@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 2293, DE 29 DE ABRIL DE 2010. Autoriza o Poder Executivo Estadual proceder a cessão de uso gratuito de área de propriedade do Estado de Rondônia para o Instituto Nacional de Metrologia, Normalização e Qualidade Industrial - INMETRO.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:

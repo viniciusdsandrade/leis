@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 400, de 05 de julho de 2017
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI PROMULGADA N. 400, DE 5 DE JULHO DE 2017.
 
 DETERMINA a proibição do sistema de utilização de comandas em boates, danceterias, casas noturnas e similares em todo Estado.
@@ -41,5 +39,3 @@ b) o dobro do valor da última multa aplicada, cumulativamente, em caso de reinc
 **Art. 4.º** Os estabelecimentos comerciais terão prazo de 60 (sessenta) dias, contados da data de sua publicação.
 
 **Art. 5.º** Esta Lei entra em vigor na data da sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444, CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

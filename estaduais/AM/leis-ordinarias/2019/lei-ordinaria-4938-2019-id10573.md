@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.938, de 30 de setembro de 2019
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 4.938, DE 30 DE SETEMBRO DE 2019.
 
 DECLARA Patrimônio Cultural Imaterial do Estado do Amazonas a Fundação Allan Kardec.
@@ -28,5 +26,3 @@ DECRETA:
 **Art. 2.º** Incumbe ao Poder Executivo a adoção das medidas cabíveis para o registro do bem material e imaterial, nos termos da legislação pertinente.
 
 **Art. 3.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

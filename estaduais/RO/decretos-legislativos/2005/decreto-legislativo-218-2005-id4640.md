@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 218, de 30 de novembro de 2005
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 218, DE 30 DE NOVEMBRO DE 2005.
 
 Concede Título Honorífico de Honra ao Mérito ao Dr. Willian Soto Santiago.

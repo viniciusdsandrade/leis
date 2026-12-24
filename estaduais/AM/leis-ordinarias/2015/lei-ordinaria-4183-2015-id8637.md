@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.183, de 26 de junho de 2015
 
-PODER LEGISLATIVO
-
 LEI Nº 4183 de 26/06/2015
 
 APROVA o Plano Estadual de Educação do Estado do Amazonas e dá outras providências.

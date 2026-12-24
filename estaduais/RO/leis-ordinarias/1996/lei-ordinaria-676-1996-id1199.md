@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 676, de 27 de novembro de 1996
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 676, DE 27 DE NOVEMBRO DE 1996.
 
 Altera o inciso IV do artigo 9o e revo ga o artigo 15 da Lei n° 150, de 06 de março de 1987.

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 2357, DE 16 DE NOVEMBRO DE 2010. Autoriza o Poder Executivo Estadual a transferir, mediante doação, à edificação do imóvel pertencente ao Estado de Rondônia, onde se encontra estabelecido o Centro de Saúde Osvaldo Cruz, nas condições que especifica.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:

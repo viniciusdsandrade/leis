@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.140, de 10 de dezembro de 2002
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 LEI N° 1140, DE 10 DE DEZEMBRO DE 2002.
 
 Matéria vetada pelo Governador do Estado emantido otexto pela Assembléia Legislativa, do Pro jeto de Lei que "Regulamenta aemissão de receituário médico edá outras providencias . Sfâjg/

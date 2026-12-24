@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.178, de 03 de janeiro de 2023
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.178, DE 3 DE JANEIRO DE 2023.
 
 DISPÕE sobre a criação do serviço telefônico via Whatsapp para denúncia de maus-tratos contra a Pessoa com Deficiência.
@@ -42,5 +40,3 @@ DECRETA:
 **Art. 8º** O Poder Executivo poderá regulamentar esta Lei estabelecendo as normas necessárias ao seu fiel cumprimento.
 
 **Art. 9º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

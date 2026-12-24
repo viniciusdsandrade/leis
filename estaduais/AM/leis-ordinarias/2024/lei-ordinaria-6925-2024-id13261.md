@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.925, de 06 de junho de 2024
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.925, DE 6 DE JUNHO DE 2024.
 
 RECONHECE a Corrida de Casqueta/Rabeta como modalidade esportiva criada no Estado do Amazonas.
@@ -26,5 +24,3 @@ DECRETA:
 **Art. 1º** Fica reconhecida, como modalidade esportiva criada no Estado do Amazonas, a corrida de Casqueta/Rabeta.
 
 **Art. 2º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

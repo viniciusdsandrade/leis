@@ -13,10 +13,6 @@ baixado_em: 2026-10-13
 ---
 # LEI ORDINARIA nº 6.156, de 30 de maio de 2000
 
-**ESTADO DE ALAGOAS**
-
-**ASSEMBLÉIA LEGISLATIVA ESTADUAL**
-
 **A PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE ALAGOAS,** no uso das atribuições que lhe confere o parágrafo 6º do artigo 89 da Constituição Estadual, promulga a seguinte Lei:
 
 **LEI Nº 6.156, DE 30 DE MAIO DE 2000.**

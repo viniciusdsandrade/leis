@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.316, de 23 de fevereiro de 2016
 
-PODER LEGISLATIVO
-
 LEI Nº 4316 de 18/03/2016
 
 DISPÕE Sobre a implantação dos Centros de Estudos Profissionalizantes para a Pessoa com Transtorno de Espectro Autista no Estado do Amazonas e dá outras providências.

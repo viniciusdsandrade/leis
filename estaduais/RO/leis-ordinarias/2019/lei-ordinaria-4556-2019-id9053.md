@@ -31,8 +31,8 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa de
 
 ANEXO I CRÉDITO SUPLEMENTAR POR SUPERAVIT FINANCEIRO SUPLEMENTA Fonte Especificação de Valor Código Despesa Recurso FUNDAÇÃO DE HEMATOLOGIA E HEMOTERAPIA DO ESTADO - 1.699.939,70 FHEMERON 17.032.10.302.1246.2145 ASSISTÊNCIA HEMOTERÁPICA E 0640 555.320,64
 
-HEMATOLÓGICA https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=8504271&infr... 1/2
+HEMATOLÓGICA
 
 27/08/2019 -
 
-0609 1.144.619,06 R$ TOTAL 1.699.939,70 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em sei! 23/08/2019, às 15:23, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e assinatura seus §§ 1° e 2°, do Decreto n° 21.794, de 5 Abril de 2017. eletrônica A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 7479751 e o código CRC 6BFC2FC7. Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0035.205120/2019-12 SEl n° 7479751 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=8504271&infr... 212
+0609 1.144.619,06 R$ TOTAL 1.699.939,70 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em sei! 23/08/2019, às 15:23, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e assinatura seus §§ 1° e 2°, do Decreto n° 21.794, de 5 Abril de 2017. eletrônica  Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0035.205120/2019-12 SEl n° 7479751 212

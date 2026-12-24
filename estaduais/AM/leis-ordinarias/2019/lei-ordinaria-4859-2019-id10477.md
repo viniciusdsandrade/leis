@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.859, de 03 de julho de 2019
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 4.859, DE 3 DE JULHO DE 2019.
 
 INSTITUI o Dia Estadual do Conselheiro Tutelar no âmbito do Estado do Amazonas.
@@ -34,5 +32,3 @@ DECRETA:
 **Art. 4.º** O Poder Executivo poderá regulamentar esta Lei no que couber.
 
 **Art. 5.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

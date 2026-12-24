@@ -28,5 +28,3 @@ RESOLUÇÃO LEGISLATIVA:
 **Art. 2°** - O Prêmio Assembléia Legislativa de Imprensa, com regras específicas quanto às homenagens a antigos jornalistas, valores das premiações, prazos, criação de Comissões para pré-seleção, seleção e julgamento dos trabalhos inscritos na forma de Regulamento a ser instituído através de Ato da Mesa Diretora;
 
 **Art. 3°** - Esta Resolução Legislativa entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.570, de 22 de dezembro de 2010
 
-PODER LEGISLATIVO
-
 LEI Nº 3570 de 22/12/2010
 
 ALTERA a Lei nº 2.826, de 29 de setembro de 2003, que regulamenta a Política Estadual de Incentivos Fiscais e Extrafiscais nos termos da Constituição do Estado e dá outras providências.

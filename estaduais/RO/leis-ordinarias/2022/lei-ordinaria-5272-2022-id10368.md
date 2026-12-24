@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 7 Disponibilização: 13/01/2022 Publicação: 12/01/2022
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.272, DE 12 DE JANEIRO DE 2022.
 
 Dispõe sobre a obrigatoriedade das operadoras de planos de saúde, que atuam no âmbito do Estado de Rondônia, notificarem os usuários, prévia e individualmente, sobre o descredenciamento de hospitais, clínicas, laboratórios, médicos e assemelhados, bem como sobre os novos credenciados, e dá outras providências.
@@ -43,10 +41,4 @@ Palácio do Governo do Estado de Rondônia, em 12 de janeiro de 2022, 134° da R
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 12/01/2022, às 23:23, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25755838&in… 1/2
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0023225914 e o código CRC 24FBDA9F.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.606932/2021-53 SEI nº 0023225914
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25755838&in… 2/2
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 12/01/2022, às 23:23, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.

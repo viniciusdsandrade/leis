@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.114, de 18 de março de 2026
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 8.114, DE 18 DE MARÇO DE 2026.
 
 INCLUI, no Calendário Oficial de Eventos do Estado do Amazonas, a Via Sacra, realizada pela Paróquia Cristo Libertador no Município de Manacapuru.
@@ -28,5 +26,3 @@ LEI:
 **Art. 2º** A Via Sacra de Manacapuru é reconhecida como manifestação cultural e religiosa de relevante interesse social, que contribui para a preservação das tradições cristãs, a promoção da fé e o fortalecimento da identidade cultural local.
 
 **Art. 3º** Esta Lei entra em vigor na data da sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

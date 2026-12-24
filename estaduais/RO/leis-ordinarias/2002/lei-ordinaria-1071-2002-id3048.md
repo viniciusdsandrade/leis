@@ -47,8 +47,6 @@ II - a comunicação imediata à CGRH sobre a desistência do curso de graduaç�
 
 Publicado no Diálo Oficiali nº4976 cucia9,5 102 02730002202
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 **Parágrafo único.** Poderá, ainda, o Poder Executivo, segundo o critério do interesse público, firmar novos convenios com o objeto de atender o disposto no caput do artigo 1° desta Lei.
 
 **Art. 5°** As despesas decorrentes da aplicação desta Lei correrão à conta da dotação orçamentária da Secretaria de Estado da Educação.

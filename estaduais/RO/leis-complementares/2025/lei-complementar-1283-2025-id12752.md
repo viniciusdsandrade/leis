@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 97 Disponibilização: 26/05/2025 Publicação: 26/05/2025
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI COMPLEMENTAR N° 1.283, DE 26 DE MAIO DE 2025.
 
 Transfere recursos e saldos positivos existentes no Fundo de Investimento e Apoio ao Programa de Desenvolvimento da Pecuária Leiteira do Estado de Rondônia - Proleite e no Fundo de Apoio à Cultura do Café em Rondônia - Funcafé/RO para o orçamento fiscal da Entidade Autárquica de Assistência Técnica e Extensão Rural do Estado de Rondônia - Emater-RO, revoga a Lei Complementar n° 547, de 21 de dezembro de 2009, altera dispositivos da Lei n° 1.558, de 26 de dezembro de 2005, altera dispositivo da
@@ -35,11 +33,7 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa de
 
 **§ 1°** Em relação ao Fundo Proleite, passarão a integrar as receitas da Emater-RO:
 
-I - as contribuições não compulsórias, resultantes de incentivo tributário, conforme dispõe
-
-Lei Complementar N° 1.283, DE 26 DE MAIO DE 2025. (0060522225) SEI 0011.004543/2025-33 / pg. 1
-
-legislação estadual específica;
+I - as contribuições não compulsórias, resultantes de incentivo tributário, conforme dispõe legislação estadual específica;
 
 II - a dotação orçamentária do tesouro estadual, conforme a Lei de Diretrizes Orçamentárias - LDO, bem como do poder público municipal e federal;
 
@@ -72,8 +66,6 @@ III - implantação de projetos que visem um maior grau de produção, produtivi
 IV - criação de um regime especial para as micro e pequenas usinas de leite, entre outras, que simplifique suas obrigações tributárias, de forma a garantir sua sobrevivência no mercado, ampliando sua capacidade de geração de emprego e renda;
 
 V - articulação integrada com órgãos ligados ao setor produtivo, industrial e comercial, buscando o surgimento de unidades processadoras de pequeno porte na zona rural, obedecendo-se o
-
-Lei Complementar N° 1.283, DE 26 DE MAIO DE 2025. (0060522225) SEI 0011.004543/2025-33 / pg. 2
 
 zoneamento sócio-econômico-ecológico;
 
@@ -111,11 +103,7 @@ III - ..........................................................................
 
 ......................................................................................................................
 
-b) 0,7 % (zero vírgula sete por cento) sobre o faturamento total para a Emater-RO, quando se
-
-Lei Complementar N° 1.283, DE 26 DE MAIO DE 2025. (0060522225) SEI 0011.004543/2025-33 / pg. 3
-
-tratar de estabelecimento cuja atividade principal seja a indicada no art. 1°, caput, inciso II; e
+b) 0,7 % (zero vírgula sete por cento) sobre o faturamento total para a Emater-RO, quando se tratar de estabelecimento cuja atividade principal seja a indicada no art. 1°, caput, inciso II; e
 
 ......................................................................................................................
 
@@ -155,8 +143,6 @@ I - se enquadrado no regime normal, 10% (dez por cento) do valor do crédito pre
 
 II - se enquadrado no regime simplificado, 30% (trinta por cento) do valor total de valores de tributos devidos mensalmente declarados por meio do Programa Gerador do Documento de Arrecadação do Simples Nacional - Declaratório - PGDAS-D.”(NR)
 
-Lei Complementar N° 1.283, DE 26 DE MAIO DE 2025. (0060522225) SEI 0011.004543/2025-33 / pg. 4
-
 **Art. 11.** Fica extinto o Funcafé/RO, instituído pela Lei n° 2.030, de 2009, sub-rogando à Emater-RO todos os direitos e obrigações decorrentes do Funcafé/RO.
 
 **Art. 12.** Cabe ao Liquidante Geral da Secretaria de Estado de Finanças - Sefin, cargo criado pela Lei Complementar n° 464, de 11 de julho de 2008, promover as providências atinentes à extinção do Funcafé.
@@ -180,9 +166,3 @@ Rondônia, 26 de maio de 2025; 204° da Independência e 137° da República.
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 26/05/2025, às 12:22, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0060522225 e o código CRC 60D0ACD5.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0011.004543/2025-33 SEI nº 0060522225
-
-Lei Complementar N° 1.283, DE 26 DE MAIO DE 2025. (0060522225) SEI 0011.004543/2025-33 / pg. 5

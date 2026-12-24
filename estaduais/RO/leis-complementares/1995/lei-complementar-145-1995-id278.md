@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA
-
 LEI COMPLEMENTAR N° 145 , DE 27 DE DEZEMBRO DE 1995.
 
 Cria o Conselho Estadual de Assistência Social, o Fundo Estadual de Assistência Social, e dá outras providências.

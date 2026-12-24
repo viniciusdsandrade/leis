@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.084, de 25 de outubro de 1991
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2084 de 25/10/1991
 
 DISCIPLINA procedimentos fiscais para operações de importação de mercadorias estrangeiras.
@@ -36,5 +34,3 @@ Parágrafo Único - O crédito fiscal de que trata este artigo será calculado s
 **Art. 6º** Para fruição dos benefícios desta Lei os contribuintes deverão submeter-se a regime especial de registro, apuração, recolhimento, emissão e escrituração de documentos fiscais, nos termos previstos em Regulamento.
 
 **Art. 7º** Revogadas as disposições em contrário, esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

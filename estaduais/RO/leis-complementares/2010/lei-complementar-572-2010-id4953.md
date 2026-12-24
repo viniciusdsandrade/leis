@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI COMPLEMENTAR N° 572, DE 31 DE MARÇO DE 2010. Institui no âmbito do Departamento Estadual de Trânsito do Estado de Rondônia a Divisão de Transportes, cria cargos de Direção Superior e altera disposições contidas na Lei Complementar n° 369, de 22 de fevereiro de 2007.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei Complementar:
@@ -46,8 +44,6 @@ IX - dirigir Guinchos;
 X - manter-se disponível e em regime de sobreaviso, todas as vezes que houver a realização de "Blitze" ou quando se fizer necessário a utilização dos serviços de Guincho;
 
 XI - examinar, diariamente, as condições de funcionamento do veículo, abastecendo-o regularmente e providenciando a sua manutenção, vistoriando pneumáticos, direção, freios, nível de água e óleo, bateria, radiador, sistema elétrico e outros itens de manutenção, para certificar-se de suas condições de funcionamento;
-
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
 
 XII - realizar viagens para outras localidades, dentro da área de abrangência definidos em regulamento, segundo ordens superiores e atendendo às necessidades dos serviços, de acordo com o cronograma estabelecido;
 
@@ -79,19 +75,13 @@ XVII - executar outras atividades correlatas.
 
 **Art. 6°.** Ficam revogados os incisos III, IV, V, VIII, IX e X do artigo 65 da Lei Complementar n° 369, de 2007.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 **Art. 7°.** Esta Lei Complementar entra em vigor na data de sua publicação. Palácio do Governo do Estado de Rondônia, em 29 de março de 2010, 122° da República. Ктов IVO NARCISO CASSOL Governador
-
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
 
 ANEXO I SIMBOLO QUANTIDADE CARGO Chefe Divisão de Transportes e Guincho CDS-13
 
 CDS-12 Chefe Seção de Transportes e Guincho
 
 TOTAL
-
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
 
 ANEXO II 13.2. Gerência de Administração; 13.2.1. Divisão de Administração; 13.2.1.1. Seção de Protocolo Geral e Arquivo; 13.2.1.2. Seção de Serviços Gerais; 13.2.1.3. Seção de Orçamento; 13.2.1.4. Seção de Liquidação; 13.2.2. Divisão de Patrimônio; 13.2.2.1. Seção de Controle Patrimonial; 13.2.2.2. Seção de Tombamento; 13.2.3. Divisão de Almoxarifado; 13.2.3.1. Seção de Controle de Materiais; 13.2.3.2. Seção de Distribuição de Materiais; 13.2.4. Divisão de Transporte; 13.2.4.1. Seção de Suporte à Frota (Região I); 13.2.4.2. Seção de Suporte à Frota (Região II); 13.2.4.3. Seção de Suporte à Frota (Região III); 13.2.4.4. Seção de Suporte à Frota (Região IV); 13.2.4.5. Seção de Suporte à Frota (Região V); 13.2.4.6. Seção de Suporte à Frota (Região VI); 13.2.4.7. Seção de Suporte à Frota (Região VII); 13.2.4.8. Seção de Suporte à Frota (Região VIII); 13.2.4.9. Seção de Suporte à Frota (Região IX)Ạạ
 

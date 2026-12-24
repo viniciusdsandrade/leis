@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 246 Disponibilização: 18/12/2020 Publicação: 17/12/2020
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 4.930, DE 17 DE DEZEMBRO DE 2020. Autoriza a concessão de remissão e anistia dos créditos tributários do ICMS, constituídos ou não, decorrentes dos benefícios fiscais instituídos, por legislação estadual publicada até 8 de agosto de 2017, em desacordo com o disposto na alínea “g” do inciso XII do § 2° do artigo 155 da Constituição Federal, nos termos da Lei Complementar n° 160, de 7 de agosto de 2017 e do Convênio ICMS 190/17 de 15 de dezembro de 2017 e revoga a Lei n° 2.906, de 3 de dezembro de 2012.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte Lei:
@@ -39,8 +37,6 @@ c) modificação de ato normativo ou concessivo, para reduzir-lhe o alcance ou m
 
 I - de ações ou embargos à execução fiscal relacionados aos respectivos créditos tributários, com renúncia ao direito sobre o qual se fundam, nos Autos judiciais respectivos, com a quitação integral pelo sujeito passivo das custas e demais despesas processuais;
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17117775&infra\_si… 1/2
-
 II - de impugnações, defesas e recursos eventualmente apresentados pelo sujeito passivo no âmbito administrativo; e
 
 III - pelo advogado do sujeito passivo da cobrança de eventuais honorários de sucumbência da Unidade Federada.
@@ -57,12 +53,6 @@ Palácio do Governo do Estado de Rondônia, em 17 de dezembro de 2020, 133° da 
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 17/12/2020, às 15:26, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 17/12/2020, às 15:26, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do
 
 Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0015294175 e o código CRC 59C2EDA1.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0030.051552/2020-81 SEI nº 0015294175
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17117775&infra\_si… 2/2

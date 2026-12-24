@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 2.553, de 08 de setembro de 2011
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N. 2.553 DE 8 DE SETEMBRO DE 2011.
 
 Declara de utilidade pública a Associação Rondoniense do Cavalo de Rédeas - ARCR, com sede no Município de Caçoai.

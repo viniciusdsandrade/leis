@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 1.145, de 25 de fevereiro de 2026
 
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO Nº 1.145, DE 25 DE FEVEREIRO DE 2026.
 
 APROVA a indicação dos nomes que especifica para composição do Conselho de Recursos Fiscais da Secretaria de Estado da Fazenda.

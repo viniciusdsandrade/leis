@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-Assembleia Legislativa do Estado de Rondônia.
-
 EMENDA CONSTITUCIONAL N° 166, DE 14 DE DEZEMBRO DE 2023. Acrescenta os §§ 16 e 17 ao artigo 20 da Constituição do estado de Rondônia e dá outras providências.
 
 A MESA DIRETORA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do § 3º do artigo 38 da Constituição do Estado, promulga a seguinte Emenda ao texto Constitucional:

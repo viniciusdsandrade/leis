@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 2.557, de 23 de setembro de 2011
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEIN. 2.557 , DE 23 DE SETEMBRO DE 2011.
 
 Autoriza o Poder Executivo a transferir, mediante doação, imóveis pertencentes ao Estado de Rondônia, para a Prefeitura Municipal de Ariquemes.

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 231 Disponibilização: 08/12/2023 Publicação: 08/12/2023
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.672, DE 8 DE DEZEMBRO DE 2023. Autoriza o Poder Executivo a abrir crédito adicional suplementar por superávit financeiro, até o valor de R$ 57.283.676,27, em favor da unidade orçamentária Secretaria de Estado da Educação - SEDUC.
 
 O VICE-GOVERNADOR, no exercício do cargo de GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -38,7 +36,3 @@ CRÉDITO ADICIONAL SUPLEMENTAR POR SUPERÁVIT FINANCEIRO SUPLEMENTA Fonte Códig
 TECNOLÓGICA DE TI 449040 2.550.0 3.678.543,08 449052 2.550.0 2.971.993,92 APOIAR AÇÕES PARA O DESENVOLVIMENTO DA 16.001.12.366.2124.2375 339032 2.500.0 3.400.950,00 EDUCAÇÃO DE JOVENS E ADULTOS MODERNIZAR A 16.001.12.368.2125.1005 INFRAESTRUTURA FÍSICA 449051 2.550.0 8.557.400,00 EDUCACIONAL 339039 2.550.0 509.843,10 ATENDER ESTUDANTES 16.001.12.368.2125.2385 COM TRANSPORTE 339039 2.550.0 239.276,90 ESCOLAR DESCENTRALIZAR 16.001.12.368.2125.2393 RECURSOS ÀS UNIDADES 335039 2.500.0 8.369.077,52 EXECUTORAS 445051 2.500.0 3.414.509,61 16.001.12.368.2125.2395 CELEBRAR PACTOS 334041 2.500.0 3.045.413,56 444042 2.500.0 4.199.298,82 445042 2.500.0 2.011.733,05 EQUIPAR UNIDADES 16.001.12.368.2125.2398 449052 2.550.0 14.387.864,65 EDUCACIONAIS TOTAL R$ 57.283.676,27
 
 Documento assinado eletronicamente por Sérgio Gonçalves da Silva, Vice Governador, em 08/12/2023, às 11:36, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0044261358 e o código CRC 2C60A8BF.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.003514/2023-14 SEI nº 0044261358

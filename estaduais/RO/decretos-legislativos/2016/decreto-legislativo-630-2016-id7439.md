@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 630, de 06 de abril de 2016
 
-Assembleia Legislativa do Estado de Rondônia
-
 DECRETO LEGISLATIVO N° 630, DE 6 DE ABRIL DE 2016.
 
 Concede Medalha do Mérito Legislativo ao Sub-Comandante da Polícia Militar do Estado de Rondônia, Senhor Clairton Pereira da Silva.

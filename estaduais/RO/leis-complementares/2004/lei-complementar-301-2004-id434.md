@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 301, de 26 de julho de 2004
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI COMPLEMENTAR N° 301. DE 26 DE JULHO DE 2004. Autoriza o Poder Executivo a desenvolver ações para a implementação do Programa de Subsídio à Habitação de Interesse Social no âmbito do Estado de Rondônia.
 
 0 GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que aAssembléia Legislativa decreta eeu sanciono aseguinte Lei Complementar: Art Io. Fica o Poder Executivo autorizado a desenvolver todas ações necessárias para a implementação no âmbito do Estado de Rondônia, do Programa de Subsídio à Habitação de Interesse y& Social, criado pela Medida Provisória n° 2212, de 30 de agosto de 2001.

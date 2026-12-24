@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 148, de 19 de dezembro de 2014
 
-PODER LEGISLATIVO
-
 LEI COMPLEMENTAR Nº 148/2014 de 19/12/2014
 
 Ementa: MODIFICA dispositivos do Código Tributário do Estado do Amazonas, instituído pela Lei Complementar n.19, de 29 de dezembro de 1997. Reproduzida no D.O.E. n. 32.953 de 30.12.14

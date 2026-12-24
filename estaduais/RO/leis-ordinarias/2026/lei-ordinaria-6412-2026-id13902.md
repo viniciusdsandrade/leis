@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 92 Disponibilização: 15/05/2026 Publicação: 14/05/2026
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI N° 6.412, DE 14 DE MAIO DE 2026.
 
 Autoriza o Poder Executivo a abrir crédito adicional suplementar por superávit financeiro, até o valor de R$ 670.000,00, abrir crédito adicional especial por superávit financeiro, até o valor de R$ 16.117.000,00, e cria programas e ações, em favor da unidade orçamentária Fundo de Desenvolvimento Institucional do Tribunal de Contas do Estado de Rondônia - FDI/TCE-RO.
@@ -33,8 +31,6 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa de
 
 **Art. 4°** Esta Lei entra em vigor na data de sua publicação.
 
-Lei N° 6.412, DE 14 DE MAIO DE 2026. (72202430) SEI 0035.001504/2026-97 / pg. 1
-
 Rondônia, 14 de maio de 2026; 205° da Independência e 138° da República.
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
@@ -46,8 +42,6 @@ CRÉDITO ADICIONAL SUPLEMENTAR POR SUPERÁVIT FINANCEIRO SUPLEMENTA Fonte Códig
 ## ANEXO II
 
 CRÉDITO ADICIONAL ESPECIAL POR SUPERÁVIT FINANCEIRO SUPLEMENTA Fonte Código Especificação Despesa de Valor Recurso FUNDO DE DESENVOLVIMENTO INSTITUCIONAL DO 16.117.000,00 TRIBUNAL DE CONTAS DO ESTADO DE RONDÔNIA - FDI/TCE-RO REFORMA E ADAPTAÇÃO 02.011.01.122.1010.1421 449051 2.500.0 1.600.000,00 DE IMÓVEIS DO TCE/RO GESTÃO DOS ATIVOS DE TECNOLOGIA DA 02.011.01.126.1010.1221 449052 2.500.0 6.000.000,00 INFORMAÇÃO E DA COMUNICAÇÃO GESTÃO DOS RECURSOS DE 02.011.01.126.1010.2973 TI E DESENVOLVIMENTO 339040 2.500.0 6.977.000,00 DE SOFTWARE PROMOVER AÇÕES 02.011.01.032.2146.2538 EDUCACIONAIS E DE 339035 2.500.0 1.540.000,00 COOPERAÇÃO TÉCNICA
-
-Lei N° 6.412, DE 14 DE MAIO DE 2026. (72202430) SEI 0035.001504/2026-97 / pg. 2
 
 TOTAL R$ 16.117.000,00
 
@@ -61,8 +55,6 @@ Ação criada pertencente ao Programa 1010 - APRIMORAMENTO DA GESTÃO DE GOVERNA
 
 1221 - GESTÃO DOS ATIVOS DE TECNOLOGIA DA INFORMAÇÃO E DA Ação: COMUNICAÇÃO Tipo de Ação: Projeto Tem o objetivo de garantir a ampliação e manutenção de hardware e softwares, Finalidade da essenciais para o funcionamento eficiente do TCE-RO de maneira a contribuir com o Ação: fortalecimento e manutenção da capacidade operacional e laboral do TCE-RO. Contratação de serviço de fornecimento de softwares e aquisição de equipamentos Modo de permanentes, para viabilizar a manutenção da infraestrutura tecnológica do TCE-RO Execução: e garantir a disponibilidade de soluções para o suporte das demandas crescentes de processamento de dados e conectividade.
 
-Lei N° 6.412, DE 14 DE MAIO DE 2026. (72202430) SEI 0035.001504/2026-97 / pg. 3
-
 Função: Legislativa Subfunção: Tecnologia da Informação Esfera: Fiscal Ativos tangíveis e intangíveis de Tecnologia da Informação e Comunicação Descrição do modernos e atuais, para atender às demandas das áreas fins e meio de forma a produto: garantir a execução de ações e atividades estratégicas, operacionais e administrativas. Unidade de medida: Porcentagem
 
 Forma de Direta Implementação:
@@ -74,8 +66,6 @@ Ação: 1421 - REFORMA E ADAPTAÇÃO DE IMÓVEIS DO TCE/RO Tipo de Ação: Proje
 Ação criada pertencente ao Programa 1010 - APRIMORAMENTO DA GESTÃO DE GOVERNANÇA INSTITUCIONAL DO TCE/RO
 
 2973 - GESTÃO DOS RECURSOS DE TI E DESENVOLVIMENTO DE Ação: SOFTWARE Tipo de Ação: Atividade
-
-Lei N° 6.412, DE 14 DE MAIO DE 2026. (72202430) SEI 0035.001504/2026-97 / pg. 4
 
 Modernizar serviços através do uso de software, ferramentas tecnológicas e serviços voltados ao suporte e manutenção de ferramentas de TI, de forma a permitir a Finalidade da otimização de recursos humanos e materiais, assim como, diminuição do tempo Ação: despendido em análises, fiscalizações e julgamentos, além de possibilitar a adequação a normas e frameworks, contribuindo para adoção de melhores práticas voltadas à inovação, modernização e segurança tecnológica do TCE-RO.
 
@@ -91,14 +81,6 @@ Ação criada pertencente ao Programa 2146 - AVALIAÇÃO DE POLÍTICAS PÚBLICAS
 
 2538 - PROMOVER AÇÕES EDUCACIONAIS E DE COOPERAÇÃO Ação: TÉCNICA
 
-Lei N° 6.412, DE 14 DE MAIO DE 2026. (72202430) SEI 0035.001504/2026-97 / pg. 5
-
 Tipo de Ação: Atividade Disseminar boas práticas que produzam resultados relevantes nas políticas públicas Finalidade da priorizadas no planejamento estratégico, visando a melhoria do Índice de Governança Ação: em Políticas Educacionais e Índice de Governança em Políticas de Proteção das Unidades de Conservação. Modo de A ação será executada através de oficinas, eventos e outras formas de capacitação. Execução: Função: Legislativa Subfunção: Controle Externo Esfera: Fiscal Descrição do Capacitação dos Jurisdicionados produto: Unidade de Unidade medida: Forma de Direta Implementação:
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 14/05/2026, às 16:01, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 72202430 e o código CRC 67DB0F4A.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.001504/2026-97 SEI nº 72202430
-
-Lei N° 6.412, DE 14 DE MAIO DE 2026. (72202430) SEI 0035.001504/2026-97 / pg. 6

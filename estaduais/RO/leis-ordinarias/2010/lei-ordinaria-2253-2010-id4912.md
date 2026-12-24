@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 2.253, de 03 de março de 2010
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 2253, DE 3 DE MARÇO DE 2010.
 
 Acrescenta dispositivo à Lei n° 1.067, de 19 de abril de 2002 e à Lei n° 1.993, de 2 de dezembro de 2008.

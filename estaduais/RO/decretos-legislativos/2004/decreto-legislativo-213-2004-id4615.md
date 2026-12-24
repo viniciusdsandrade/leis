@@ -15,8 +15,6 @@ baixado_em: 2026-10-15
 
 - F E Fi c,.,,,,1 ..i.;?ação Comissao • • A uíer l-~ Q\_:Ç..Ç.ªID.e.ntár.ia . DO. n° !.~. i de .q2...! .. .9L .. 1~5.
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 213, DE 30 DE DEZEMBRO DE 2004.
 
 Aprova as contas do Governador do Estado, referente ao exercício financeiro de 2000.

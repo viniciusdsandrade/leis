@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 W, ,M V
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEIN° 1105 , DE 6 DE AGOSTO DE 2002.
 
 Acrescenta dispositivo a Lei n° 994, de 27 de julho de 2001.

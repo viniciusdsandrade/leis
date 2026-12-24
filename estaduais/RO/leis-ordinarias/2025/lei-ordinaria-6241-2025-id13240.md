@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 217 Disponibilização: 17/11/2025 Publicação: 14/11/2025
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI N° 6.241, DE 14 DE NOVEMBRO DE 2025.
 
 Autoriza o Poder Executivo a abrir crédito adicional suplementar por superávit financeiro, até o valor de R$ 123.345,53, e crédito adicional suplementar por excesso de arrecadação, até o valor de R$ 14.719,51, em favor da unidade orçamentária Secretaria de Estado de Obras e Serviços Públicos - Seosp.
@@ -39,8 +37,6 @@ MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 ## ANEXO I
 
-Lei N° 6.241, DE 14 DE NOVEMBRO DE 2025. (0066445728) SEI 0035.004691/2025-80 / pg. 1
-
 CRÉDITO ADICIONAL SUPLEMENTAR POR SUPERÁVIT FINANCEIRO SUPLEMENTA Fonte Código Especificação Despesa de Valor Recurso SECRETARIA DE ESTADO DE OBRAS E SERVIÇOS 123.345,53 PÚBLICOS - SEOSP REALIZAR A CONSTRUÇÃO 27.001.15.451.2183.1638 449093 2.700.0 123.345,53 DE OBRAS PÚBLICAS TOTAL R$ 123.345,53
 
 ## ANEXO II
@@ -52,11 +48,3 @@ CRÉDITO ADICIONAL SUPLEMENTAR POR EXCESSO DE ARRECADAÇÃO SUPLEMENTA Fonte Có
 CRÉDITO POR EXCESSO DE ARRECADAÇÃO EXCESSO Fonte Código Especificação Tipo de Valor Recurso REMUNERAÇÃO DE 13210101 DEPÓSITOS BANCÁRIOS A 1.700.0 14.719,51 - PRINCIPAL TOTAL R$ 14.719,51
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 14/11/2025, às 20:43, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-Lei N° 6.241, DE 14 DE NOVEMBRO DE 2025. (0066445728) SEI 0035.004691/2025-80 / pg. 2
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0066445728 e o código CRC CB5675D0.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.004691/2025-80 SEI nº 0066445728
-
-Lei N° 6.241, DE 14 DE NOVEMBRO DE 2025. (0066445728) SEI 0035.004691/2025-80 / pg. 3

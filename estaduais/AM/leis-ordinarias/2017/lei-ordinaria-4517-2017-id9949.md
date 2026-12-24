@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.517, de 26 de setembro de 2017
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.517, DE 26 DE SETEMBRO DE 2017.
 
 DECLARA de utilidade e interesse público a ASSOCIAÇÃO DÊ UMA CHANCE À VIDA, e dá outras providências.
@@ -34,5 +32,3 @@ DECRETA:
 **Art. 2.º** Os direitos assegurados à ASSOCIAÇÃO DÊ UMA CHANCE À VIDA, na presente Lei, serão mantidos durante e enquanto perdurarem as atividades e os objetivos consignados em seu Estatuto Social, só cessando quando as finalidades para a qual foi instituída forem desvirtuadas, e desde que devidamente comprovadas mediante o devido processo legal e com todas as garantias do contraditório e da ampla defesa.
 
 **Art. 3.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444 www.ale.am.gov.br

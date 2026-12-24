@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.693, de 21 de dezembro de 2011
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3693 de 21/12/2011
 
 CRIA cargos na estrutura administrativa do Ministério Público do Estado do Amazonas.
@@ -24,5 +22,3 @@ CRIA cargos na estrutura administrativa do Ministério Público do Estado do Ama
 **Art. 2º** - As despesas decorrentes das alterações produzidas pela presente lei correrão à conta das dotações próprias consignadas para o orçamento vigente e subsequentes da Procuradoria-Geral de Justiça, observadas as disposições da Lei de Responsabilidade Fiscal.
 
 **Art. 3º** - Esta lei entra em vigor na data da sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

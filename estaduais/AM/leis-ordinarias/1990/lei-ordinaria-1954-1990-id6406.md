@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.954, de 25 de maio de 1990
 
-PODER LEGISLATIVO
-
 LEI Nº 1954 de 25/05/1990
 
 AUTORIZA o Poder Executivo a instituir a FUNDAÇÃO VILA OLÍMPICA DE MANAUS e dá outras providências..

@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 602, de 02 de junho de 2010
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO Nº 602 de 02/06/2010
 
 Ementa:
@@ -34,5 +32,3 @@ RECONDUZIR ÓRGÃO NOME MEMBRO PROCON PAULO FERREIRA MARINHO Titular SANDRO HENR
 DESIGNAR ÓRGÃO NOME MEMBRO IPEM ANA EUNICE ALEIXO Titular MARCO ANTÔNIO BATISTA Suplente
 
 **Art. 2º** - Este Decreto Legislativo entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

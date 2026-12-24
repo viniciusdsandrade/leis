@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.767, de 11 de janeiro de 2019
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.767, DE 11 DE JANEIRO DE 2019.
 
 TORNA obrigatória a divulgação da lista oficial dos inscritos nos programas habitacionais do Estado do Amazonas.
@@ -36,5 +34,3 @@ III - os critérios para cadastramento e seleção.
 **Art. 2.º** O Poder Executivo deve, ainda, tornar pública, a cada mês, a quantidade de inscritos e selecionados no período, atualizando a lista de espera.
 
 **Art. 3.º** Esta Lei entra em vigor na data da sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444 www.ale.am.gov.br

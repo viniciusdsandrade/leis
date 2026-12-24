@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução nº 87, de 26 de março de 2002
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 RESOLUÇÃO N° 087/02
 
 Transfere, eventualmente, a sede do Poder Legislativo para o fim que menciona.

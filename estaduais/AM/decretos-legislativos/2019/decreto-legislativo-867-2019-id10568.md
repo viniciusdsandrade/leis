@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 867, de 25 de junho de 2019
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO N. 867, DE 25 DE JUNHO DE 2019.
 
 APROVA os nomes para compor o Conselho Penitenciário do Estado do Amazonas - COPEN.
@@ -28,5 +26,3 @@ DECRETO LEGISLATIVO:
 Representação Membros Suplentes Data de Validade Profissional atuante na área de Laércio Estumano da Silva Direito Penal 02/05/2019 Profissional atuante na área de DESIGNAR Eliane Andrade Martins Direito Processual Penal Representante da Comunidade Maria das Graças Simões Ferreira 03/04/2019
 
 **Art. 2.º** Este Decreto Legislativo entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

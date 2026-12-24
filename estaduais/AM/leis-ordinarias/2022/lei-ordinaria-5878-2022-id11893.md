@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.878, de 04 de maio de 2022
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.878, DE 4 DE MAIO DE 2022.
 
 REAJUSTA o valor do auxílio instituído pela Lei n. 1.735, de 14 de novembro de 1985, e dá outras providências.

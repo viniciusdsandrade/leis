@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.254, de 14 de junho de 2023
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.254, DE 14 DE JUNHO DE 2023.
 
 DISPÕE sobre atendimento em Língua Brasileiras de Sinais (LIBRAS), por profissional tradutor, guia-intérprete e intérprete de Libras nas repartições públicas, empresas concessionárias de serviços públicos e agências bancárias.
@@ -34,5 +32,3 @@ DECRETA:
 **Art. 3º** O Poder Executivo, por intermédio da Secretaria de Estado de Justiça, Direitos Humanos e Cidadania, regulamentará as atribuições inerentes aos profissionais que atuarão nas repartições públicas.
 
 **Art. 4º** Esta Lei entra em vigor 120 (cento e vinte) dias após sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

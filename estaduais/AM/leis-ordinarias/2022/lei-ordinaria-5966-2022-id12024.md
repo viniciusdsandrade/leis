@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.966, de 08 de julho de 2022
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5966, DE 8 DE JULHO DE 2022.
 
 DISPÕE sobre o cancelamento da multa contratual de fidelidade por empresas prestadoras de serviços de internet, TV por assinatura, empresas de telefonia fixa e móvel, quando o consumidor comprovar que perdeu o vínculo empregatício após a adesão ao contrato.
@@ -40,5 +38,3 @@ DECRETA:
 **Art. 5º** Revoga-se a Lei Promulgada nº 212, de 28 de novembro de 2014.
 
 **Art. 6º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

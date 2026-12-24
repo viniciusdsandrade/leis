@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.513, de 16 de dezembro de 1998
 
-PODER LEGISLATIVO
-
 LEI Nº 2513 de 16/12/1998
 
 INSTITUI a obrigatoriedade do cadastro de empresas responsáveis pelo transporte de cargas ou produtos perigosos junto ao Órgão Estadual do Meio Ambiente e dá outras providências.

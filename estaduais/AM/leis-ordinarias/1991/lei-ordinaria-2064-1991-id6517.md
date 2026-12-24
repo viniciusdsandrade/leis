@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.064, de 02 de setembro de 1991
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2064 de 02/09/1991
 
 CONCEDE o Título de “Cidadã do Amazonas” a Excelentíssima Senhora Maria Emília Martins Mestrinho de Medeiros Raposo
@@ -24,5 +22,3 @@ CONCEDE o Título de “Cidadã do Amazonas” a Excelentíssima Senhora Maria E
 **Art. 2º** - A entrega do referido Título será efetuada em Sessão solene a ser previamente convocada pelo Presidente da Assembléia Legislativa. MLMF:.
 
 **Art. 3º** - Esta Lei entrará em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

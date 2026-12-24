@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 43, de 20 de maio de 2005
 
-PODER LEGISLATIVO
-
 LEI COMPLEMENTAR Nº 43/2005 de 20/05/2005
 
 Ementa: ALTERA dispositivos da Lei Complementar nº 30, de 27 de dezembro de 2001, e dá outras providências. (DISPÕE sobre o Regime Proprio de Previdência do Estado do Amazonas, estabelece seus Planos de BENEFÍCIOS E CUSTEIO, CRIA ÒRGÃO GESTOR E DÁ OUTRAS PROVIDÊNCIAS).

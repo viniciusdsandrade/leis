@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.795, de 12 de janeiro de 2022
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 Lei n. 5.795, DE 12 DE JANEIRO DE 2022.
 
 DECLARA como Patrimônio Cultural Imaterial do Estado do Amazonas, o Boneco feito com a massa do guaraná.

@@ -43,7 +43,7 @@ I - ao término de seu período de vigência, automaticamente;
 
 II - por insuficiência de desempenho, consoante o artigo 6°, na data da correspondente à decisão;
 
-III - por iniciativa do contratado, 45 (quarenta e cinco) dias após a comunicação formal, salvo decisão fundamentada da Administração, admitindo a redução deste prazo; e https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=9765174&infr... 1/3
+III - por iniciativa do contratado, 45 (quarenta e cinco) dias após a comunicação formal, salvo decisão fundamentada da Administração, admitindo a redução deste prazo; e
 
 IV - pela imposição de penalidade de demissão.
 
@@ -69,6 +69,6 @@ III - 2 (dois) anos nas transgressões, cuja pena cominada seja de demissão.
 
 **Art. 8°.** Esta Lei entra em vigor na data de sua publicação. Palácio do Governo do Estado de Rondônia, em 30 de outubro de 2019, 131° da República. MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
-ANEXO ÚNICO VALORES DA HORA DE INSTRUTORIA, TUTORIA E DOCÊNCIA TITULAÇÃO VALOR https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=9765174&infr... 2/3
+ANEXO ÚNICO VALORES DA HORA DE INSTRUTORIA, TUTORIA E DOCÊNCIA TITULAÇÃO VALOR
 
-NÃO GRADUADO R$ 20,00 GRADUAÇÃO (BACHARELADO, LICENCIATURA OU TECNOLOGIA) R$ 32,00 PÓS-GRADUAÇÃO LATU SENSU R$ 40,00 PÓS-GRADUAÇÃO STRICTO SENSU (MESTRADO) R$ 55,00 PÓS-GRADUAÇÃO STRICTO SENSU (DOUTORADO) R$ 60,00 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em sei! 30/10/2019, às 16:59, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e assinatura eletrônica seus §§ 1° e 2º, do Decreto nº 21.794, de 5 Abril de 2017. A autenticidade deste documento pode ser conferida no site portal do SEL, informando o código verificador 8609174 e o código CRC 375294B8. Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0048.124778/2019-85 SEl n° 8609174 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=9765174&infr... 3/3
+NÃO GRADUADO R$ 20,00 GRADUAÇÃO (BACHARELADO, LICENCIATURA OU TECNOLOGIA) R$ 32,00 PÓS-GRADUAÇÃO LATU SENSU R$ 40,00 PÓS-GRADUAÇÃO STRICTO SENSU (MESTRADO) R$ 55,00 PÓS-GRADUAÇÃO STRICTO SENSU (DOUTORADO) R$ 60,00 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em sei! 30/10/2019, às 16:59, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e assinatura eletrônica seus §§ 1° e 2º, do Decreto nº 21.794, de 5 Abril de 2017.  Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0048.124778/2019-85 SEl n° 8609174

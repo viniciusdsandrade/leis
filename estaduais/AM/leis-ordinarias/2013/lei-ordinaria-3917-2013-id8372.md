@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.917, de 01 de agosto de 2013
 
-PODER LEGISLATIVO
-
 LEI Nº 3917 de 01/08/2013
 
 DISPÕE sobre a reserva de no mínimo 5% do total das unidades dos programas habitacionais que tenham a participação, a qualquer título, do Poder Público Estadual, às pessoas com deficiência, e dá outras providências.

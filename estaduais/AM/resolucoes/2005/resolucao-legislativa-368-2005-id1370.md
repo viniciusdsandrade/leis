@@ -28,5 +28,3 @@ RESOLUÇÃO LEGISLATIVA:
 **Art. 2°** - Ficam revogados o art. 2° da Resolução Legislativa nº 302, de 30 de novembro de 2000, o art. 63, da Resolução Legislativa nº 156, de 23 de novembro de 1986 e a Resolução Legislativa nº 316, de 27 de março de 2002.
 
 **Art. 3°** - Esta Resolução entra em vigor na data de sua publicação, revogadas as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

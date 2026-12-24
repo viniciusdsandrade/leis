@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.637, de 14 de dezembro de 2023
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.637, DE 14 DE DEZEMBRO DE 2023.
 
 PRORROGA o prazo dos incentivos tributários de que trata a Lei nº 5.688, de 12 de novembro de 2021, que “AUTORIZA o Poder Executivo Estadual a isentar as taxas do Departamento Estadual de Trânsito do Amazonas, relativas aos cursos obrigatórios, para o exercício das atividades profissionais de mototaxista e motofretista”, AUTORIZA o Departamento Estadual de Trânsito do Amazonas a promover a doação de Equipamentos de Proteção Individual (EPIs), aos profissionais mototaxistas e motofretistas, nos casos que especifica, e dá outras providências.
@@ -30,5 +28,3 @@ DECRETA:
 **Art. 3º** Em razão do disposto no artigo 1º desta Lei, o artigo 6º da Lei Estadual nº 5.688, de 12 de novembro de 2021, passa a vigorar com a seguinte redação: “Art. 6º Os incentivos tributários de que trata esta Lei vigorarão até 1º de janeiro de 2027.”
 
 **Art. 4º** Esta Lei entra em vigor na data de sua publicação, com efeitos a contar de 12 de novembro de 2023.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

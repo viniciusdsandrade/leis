@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 500, de 07 de novembro de 2013
 
-Assembleia Legislativa do Estado de Rondônia.
-
 DECRETO LEGISLATIVO N° 500, DE 07 DE NOVEMBRO DE 2013.
 
 Concede Título Honorífico de Cidadão do Estado de Rondônia ao Senhor Airton Gomes.

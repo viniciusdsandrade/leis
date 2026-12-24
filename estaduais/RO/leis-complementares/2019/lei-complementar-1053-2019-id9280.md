@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-Assembleia Legislativa do Estado de Rondônia.
-
 LEI COMPLEMENTAR N° 1.053, DE 16 DE DEZEMBRO DE 2019 Acrescenta dispositivos à Lei Complementar n° 536, de 9 de dezembro de 2009. A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA decreta: Faço saber que a Assembleia Legislativa do Estado de Rondônia decretou, e eu, nos termos do §§ 5° e 7° do artigo 42 da Constituição Estadual, promulgo a seguinte Lei Complementar.
 
 **Art. 1º.** Fica acrescido a alínea "c" o inciso VII, do § 2° do artigo 1°, da Lei Complementar n° 536, de 9 de dezembro de 2009, que "Cria o Fundo Estadual de Defesa Sanitária Animal - FESA-RO e institui a Taxa de Defesa Sanitária Animal do Estado de Rondônia", com a seguinte redação: "Art. 1°

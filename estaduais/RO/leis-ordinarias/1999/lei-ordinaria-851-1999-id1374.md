@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Sor-'
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 851 , DE 19 DE NOVEMBRO DE 1999.
 
 Autoriza a isenção da taxa para expedição da Cédula de Identidade para estudantes de Io e 2o Graus da rede pública estadual, convocados para disputa da competição que especifica.

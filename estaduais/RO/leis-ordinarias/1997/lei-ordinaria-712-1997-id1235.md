@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE RONDÔNIA ASSEMBLEIA LEGISLATIVA
-
 LEI N° 712, DE 23 DE MAIO DE 1997. Matéria vetada pelo Governador do Estado e mantido o texto pela Assembléia Legislativa, do Projeto de Lei que "Autoriza o Poder Executivo a criar, no âmbito da Rede Pública Estadual de Ensino, a nível de 1° e 2° grau, o curso básico de informática. A Assembléia Legislativa do Estado de Rondônia manteve e eu, Marcos Donadon, Presidente da Assembléia Legislativa, nos termos do
 
 **§ 7º** do art. 42 da Constituição Estadual, promulgo a seguinte Lei:

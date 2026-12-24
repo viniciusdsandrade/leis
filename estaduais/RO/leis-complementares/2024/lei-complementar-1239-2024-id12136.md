@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 111 Disponibilização: 20/06/2024 Publicação: 19/06/2024
 
-GOVERNADORIA - CASA CIVIL
-
 LEI COMPLEMENTAR N° 1.239, DE 19 DE JUNHO DE 2024. Altera a Tabela 02 do Anexo I-A; as Tabelas 01 e 02 do Anexo II-A; a Tabela 01 do Anexo
 
 III-A e as Tabelas 01 e 03 do Anexo IV, todas da Lei Complementar nº 1.056, de 26 de fevereiro de 2020, que “Estabelece a Estrutura Organizacional Político-Administrativa da Assembleia Legislativa do Estado de Rondônia”.
@@ -39,8 +37,6 @@ ANEXO II-A
 
 ÓRGÃOS DE NATUREZA ADMINISTRATIVA
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=51400586&in… 1/4
-
 TABELA 01
 
 SECRETARIA GERAL
@@ -61,7 +57,7 @@ TABELA 01
 
 REMUNERAÇÃO DE CARGOS DE DIREÇÃO, CHEFIA E ASSESSORAMENTO SUPERIOR DE GABINETES
 
-Código Valor (R$) DAG-01 24.000,00 DAG-02 18.500,00 DAG-02-A 13.420,00 DAG-03 6.160,00 DAG-04 4.400,00 DAG-05 2.160,00 DAG-06 1.412,00 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=51400586&in… 2/4
+Código Valor (R$) DAG-01 24.000,00 DAG-02 18.500,00 DAG-02-A 13.420,00 DAG-03 6.160,00 DAG-04 4.400,00 DAG-05 2.160,00 DAG-06 1.412,00
 
 ## ANEXO IV
 
@@ -87,12 +83,4 @@ Código Valor (R$) AS-01 1.412,00 AS-02 1.600,00 AS-03 2.000,00 AS-04 2.200,00 A
 
 Palácio do Governo do Estado de Rondônia, em 19 de junho de 2024, 136° da República.
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=51400586&in… 3/4
-
 SÉRGIO GONÇALVES DA SILVA Governador em exercício Documento assinado eletronicamente por Sérgio Gonçalves da Silva, Vice Governador, em 19/06/2024, às 17:58, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0049912327 e o código CRC 1ABC36DB.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0005.003275/2024-31 SEI nº 0049912327
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=51400586&in… 4/4

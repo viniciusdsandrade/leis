@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI NQ 456 , DE 29 DE DEZEMBRO DE 1992
 
 Declara de Utilida.de Pública a Associação Beneficiente Casa de Saúde Santa Marcelina Obras Sociais, em Porto Velho.

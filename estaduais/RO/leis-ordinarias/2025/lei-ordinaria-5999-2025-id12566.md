@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 68 Disponibilização: 10/04/2025 Publicação: 10/04/2025
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.999, DE 10 DE ABRIL DE 2025. Autoriza o Poder Executivo a abrir crédito adicional suplementar por anulação, até o valor de R$ 65.411.764,27, em favor da unidade orçamentária Secretaria de Estado da Educação - Seduc.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -36,8 +34,6 @@ MARCOS JOSÉ ROCHA DOS SANTOS Governador
 CRÉDITO POR ANULAÇÃO REDUZ
 
 16.001.12.361.2156.1524 319004 1.500.0 12.563.251,00
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=61171146&inf… 1/3
 
 16.001.12.361.2158.1619 TEMPORÁRIOS DA 319004 1.500.0 710.729,00
 
@@ -63,8 +59,6 @@ CRÉDITO ADICIONAL SUPLEMENTAR POR ANULAÇÃO SUPLEMENTA
 
 16.001.12.361.2156.1647 EXECUTAR PLANO DE 445042 1.500.0 244.733,10 ACESSIBILIDADE E PREVENÇÃO A INCÊNDIO
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=61171146&inf… 2/3
-
 E PÂNICO NAS ESCOLAS DE ENSINO FUNDAMENTAL CELEBRAR PACTOS PARA 16.001.12.361.2156.4038 MELHORIA DO ENSINO 334041 1.500.0 2.248.119,00 FUNDAMENTAL
 
 16.001.12.361.2158.1619 TEMPORÁRIOS DA 339004 1.500.0 710.729,00
@@ -80,9 +74,3 @@ E PÂNICO NAS ESCOLAS DE ENSINO FUNDAMENTAL CELEBRAR PACTOS PARA 16.001.12.361.2
 16.001.12.367.2158.1581 339004 1.500.0 234.849,00
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 10/04/2025, às 12:59, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0059169108 e o código CRC A60A388F.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.000855/2025-08 SEI nº 0059169108
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=61171146&inf… 3/3

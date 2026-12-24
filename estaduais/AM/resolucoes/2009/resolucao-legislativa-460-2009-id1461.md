@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 460, de 21 de outubro de 2009
 
-PODER LEGISLATIVO
-
 RESOLUÇÃO LEGISLATIVA Nº 460/2009 de 21/10/2009
 
 Ementa: INSTITUI a Cota para o Exercício da Atividade Parlamentar.

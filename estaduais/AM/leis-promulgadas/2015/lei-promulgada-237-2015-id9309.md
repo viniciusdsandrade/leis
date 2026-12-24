@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 237, de 31 de março de 2015
 
-PODER LEGISLATIVO
-
 LEI PROMULGADA Nº 237 de 31/03/2015
 
 DISPÕE sobre a obrigatoriedade de todos os empreendimentos de interesse turístico no âmbito do Estado do Amazonas a manterem adaptações e de acessibilidade às pessoas com deficiência física - PDF, e a pessoa idosa e dá outras providências.

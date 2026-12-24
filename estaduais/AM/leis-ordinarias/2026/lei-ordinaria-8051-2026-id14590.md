@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.051, de 06 de janeiro de 2026
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 8.051, DE 6 DE JANEIRO DE 2026. ALTERA, na forma que especifica, a Lei nº 6.653, de 22 de dezembro de 2023, que “ESTABELECE penalidades administrativas destinadas a combater o roubo, o furto e a receptação de cabos e fios metálicos, geradores, baterias, transformadores e placas metálicas no Estado do Amazonas”.
 
 A ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
@@ -28,5 +26,3 @@ DECRETA:
 **§ 2º** Para fins desta Lei, considera-se material metálico os fios de cobre e alumínio e, por semelhança, a fibra ótica utilizada para a transmissão de sinais de áudio, vídeo e dados telefônicos, bem como metais nobres, tais como ouro, prata, platina e similares.” (N.R.)
 
 **Art. 3º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

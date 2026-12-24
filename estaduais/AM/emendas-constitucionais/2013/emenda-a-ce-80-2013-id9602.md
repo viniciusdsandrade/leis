@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Emenda a CE nº 80, de 23 de dezembro de 2013
 
-PODER LEGISLATIVO
-
 EMENDA A CE Nº 80 de 23/12/2013
 
 ALTERA o Título V, Capítulo VI, Seção II, “Da Saúde”, da Constituição do Estado do Amazonas, na forma que especifica, e dá outras providências.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.222, de 22 de setembro de 2003
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 1222 ,DE 22 DE SETEMBRO DE 2003.
 
 Dispõe sobre autorização ao Poder Judiciário para alienação de bens.

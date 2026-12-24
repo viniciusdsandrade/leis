@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 136 Disponibilização: 19/07/2022 Publicação: 19/07/2022
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.404, DE 18 DE JULHO DE 2022. Dispõe sobre a transferência de recursos para o aumento da participação acionária em favor da Companhia de Água e Esgoto de Rondônia - CAERD, dispõe sobre a abertura do crédito adicional suplementar por anulação na Secretaria de Desenvolvimento Econômico - SEDEC e dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -43,7 +41,7 @@ III - impedir ou mitigar os riscos iminentes na prestação desses serviços no 
 
 #### CAPÍTULO III
 
-Á https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=30744820&inf… 1/2
+Á
 
 DO AUMENTO DA PARTICIPAÇÃO ACIONÁRIA
 
@@ -70,9 +68,3 @@ Palácio do Governo do Estado de Rondônia, em 18 de julho de 2022, 134° da Rep
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 18/07/2022, às 15:38, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0030518289 e o código CRC B7B6A31B.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0041.068076/2022-70 SEI nº 0030518289
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=30744820&inf… 2/2

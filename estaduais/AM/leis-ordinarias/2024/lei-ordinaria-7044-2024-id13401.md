@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.044, de 03 de setembro de 2024
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.044, DE 3 DE SETEMBRO DE 2024.
 
 ESTABELECE diretrizes para conscientização da população sobre os riscos do Uso do Transporte Clandestino e Priorização do Transporte Seguro no Estado do Amazonas.
@@ -40,5 +38,3 @@ III – parcerias com órgãos públicos, entidades e associações que colabore
 **Art. 5º** O Poder Executivo Estadual poderá celebrar convênios com municípios e entidades da sociedade civil para a implementação das ações de conscientização previstas nesta Lei.
 
 **Art. 6º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

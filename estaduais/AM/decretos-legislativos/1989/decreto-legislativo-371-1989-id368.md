@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 371, de 19 de junho de 1989
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO Nº 371 de 19/06/1989
 
 Ementa:
@@ -40,5 +38,3 @@ Parágrafo Único - Os valores fixados na TABELA ANEXA, terão validade a partir
 **Art. 5º** - Respeitando o disposto no artigo 1º e seu Parágrafo Único, este Decreto Legislativo entrará em vigor na data de sua publicação.
 
 MANDATÁRIO (NCz$) SUBSÍDIO (NCz$) REPRESENTAÇÃO (NCz$) DIÁRIA (NCz$) GOVERNADOR DO ESTADO 3.592,00 3.592,00 237,00 VICE-GOVERNADOR 2.515,00 2.515,00 170,00
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

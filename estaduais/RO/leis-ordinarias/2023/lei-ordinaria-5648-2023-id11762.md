@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 215 Disponibilização: 16/11/2023 Publicação: 16/11/2023
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.648, DE 16 DE NOVEMBRO DE 2023. Autoriza o Poder Executivo a abrir crédito adicional suplementar por excesso de arrecadação, até o valor de R$ 27.563.051,32, em favor da unidade orçamentária Fundo Estadual de Desenvolvimento da Cultura - FEDEC/RO.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -50,7 +48,3 @@ Código Especificação Tipo de Valor
 OUTRAS TRANSFERÊNCIAS DE RECURSOS DA UNIÃO E 17199901 A 1.715.0 20.278.136,86 DE SUAS ENTIDADES - PRINCIPAL OUTRAS TRANSFERÊNCIAS DE RECURSOS DA UNIÃO E 17199901 A 1.716.0 7.284.914,46 DE SUAS ENTIDADES - PRINCIPAL TOTAL R$ 27.563.051,32
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 16/11/2023, às 11:24, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0043564362 e o código CRC 68E28913.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.003166/2023-85 SEI nº 0043564362

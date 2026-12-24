@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE RONDÔNIA ASSEMBLEIA LEGISLATIVA
-
 LEI N° 1606, DE 24 DE ABRIL DE 2006. Matéria vetada pelo Governador do Estado e mantido o texto pela Assembleia Legislativa, do Projeto de Lei que "Dispõe sobre a isenção da taxa de inscrição em vestibular de instituição de ensino superior no Estado de Rondônia". A Assembléia Legislativa do Estado de Rondônia manteve, e eu, Carlão de Oliveira, Presidente da Assembléia Legislativa, nos termos do § 7° do art. 42 da Constituição Estadual, promulgo a seguinte Lei:
 
 **Art. 1°.** Ficam os alunos que concluíram o ensino médio na rede pública isentos do recolhimento da taxa de inscrição em vestibular de instituição de ensino superior no Estado de Rondônia.

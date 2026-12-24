@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 550, de 16 de outubro de 2008
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO Nº 550 de 16/10/2008
 
 Ementa:
@@ -32,5 +30,3 @@ DECRETO LEGISLATIVO:
 CONSELHO ESTADUAL DE DEFESA DO CONSUMIDOR – CONDECON Representação Membro Titular Substituído Membro Titular Nomeado Agência de Comunicação do Estado Maria do Carmo Lopes dos Santos Lúcia Carla da Gama Rodrigues Ordem dos Advogados do Brasil - Secção do Amazonas João Alberto Ponce de Leão Júnior Hildeberto Corrêa Dias Defensoria Pública do Estado do Amazonas Carlos Alberto Souza de Almeida Filho Marco Aurélio Martins da Silva
 
 **Art. 2º** - Este Decreto Legislativo entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

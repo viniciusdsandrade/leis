@@ -35,11 +35,7 @@ I - adaptação: iniciativas e medidas para reduzir a vulnerabilidade dos sistem
 
 II - agricultor familiar: aquele que pratica atividade no meio rural, atendendo, simultaneamente, aos requisitos de não deter, a qualquer título, área maior do que 4 (quatro) módulos fiscais e utilizar predominantemente mão de obra da própria família nas atividades econômicas de sua unidade produtiva, que devem corresponder à maior parte de sua renda;
 
-III - consentimento livre, prévio e informado: existência comprovada de um acordo legítimo de determinada comunidade com a sua participação em um programa ou projeto de Redução de Emissões de Carbono pelo Desmatamento e Degradação Florestal - REDD+, obtido sem nenhuma forma de coação, previamente ao início da implementação do referido programa ou projeto, e baseado em uma comunicação
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=4670606&in… 1/24
-
-clara e inequívoca da proposta, em linguagem de fácil compreensão para o público envolvido, permitindo a efetiva compreensão dos seus elementos e implicações;
+III - consentimento livre, prévio e informado: existência comprovada de um acordo legítimo de determinada comunidade com a sua participação em um programa ou projeto de Redução de Emissões de Carbono pelo Desmatamento e Degradação Florestal - REDD+, obtido sem nenhuma forma de coação, previamente ao início da implementação do referido programa ou projeto, e baseado em uma comunicação clara e inequívoca da proposta, em linguagem de fácil compreensão para o público envolvido, permitindo a efetiva compreensão dos seus elementos e implicações;
 
 IV - efeitos adversos das mudanças do clima: mudanças no meio físico ou biota, resultantes da mudança do clima que tenham efeitos deletérios significativos sobre a composição, resiliência ou produtividade de ecossistemas naturais e manejados, sobre o funcionamento de sistemas socioeconômicos ou sobre a saúde e o bem-estar humano;
 
@@ -69,8 +65,6 @@ XVI - mudança do clima: mudança de clima que possa ser direta ou indiretamente
 
 XVII - pagador de serviços ambientais: Poder Público ou agente privado situado na condição de beneficiário ou usuário de serviços ambientais, em nome próprio ou de uma coletividade;
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=4670606&in… 2/24
-
 XVIII - Pagamento por Serviços Ambientais - PSA: transação contratual mediante a qual um pagador, beneficiário ou usuário de serviços ambientais transfere a um provedor desses serviços recursos financeiros ou outra forma de remuneração, nas condições acertadas, respeitadas as disposições legais e regulamentares pertinentes;
 
 XIX - permanência: longevidade de um reservatório de carbono e a estabilidade de seus estoques, considerando a gestão e perturbações ambientais da área em que está localizado;
@@ -97,7 +91,7 @@ XXIX - serviços ecossistêmicos: aqueles realizados naturalmente, fundamentais 
 
 XXX - sumidouro: processo, atividade ou mecanismo que remova da atmosfera GEE ou seus precursores;
 
-XXXI - Unidade de Redução de Emissões - UR: unidade de medida correspondente a uma tonelada de dióxido de carbono equivalente (tCO2-eq) que deixou de ser emitida em relação às Emissões de https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=4670606&in… 3/24
+XXXI - Unidade de Redução de Emissões - UR: unidade de medida correspondente a uma tonelada de dióxido de carbono equivalente (tCO2-eq) que deixou de ser emitida em relação às Emissões de
 
 Referência -ER, em razão de ações implementadas, mensuradas e verificadas no âmbito do SGSA;
 
@@ -125,7 +119,7 @@ IV - o desenvolvimento sustentável é a condição para enfrentar as alteraçõ
 
 V - as ações de enfrentamento das alterações climáticas, atuais e futuras, devem considerar e integrar as ações promovidas nas esferas federal, estadual e municipal por Entidades públicas e privadas.
 
-**Art. 5º.** O Estado definirá um plano com medidas reais, mensuráveis e verificáveis para reduzir suas emissões antrópicas de gases de efeito estufa, com base no Inventário Estadual de Emissões de GEE, na Política Nacional de Mudança do Clima e demais legislações em vigor, devendo, para tanto, adotar, dentre outros instrumentos: https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=4670606&in… 4/24
+**Art. 5º.** O Estado definirá um plano com medidas reais, mensuráveis e verificáveis para reduzir suas emissões antrópicas de gases de efeito estufa, com base no Inventário Estadual de Emissões de GEE, na Política Nacional de Mudança do Clima e demais legislações em vigor, devendo, para tanto, adotar, dentre outros instrumentos:
 
 I - metas de redução de emissões de GEE;
 
@@ -159,8 +153,6 @@ IX - do usuário-pagador, segundo o qual o utilizador do recurso natural deve ar
 
 X - do provedor-recebedor, que assegura o acesso a recursos ou benefícios às pessoas, grupos ou comunidades cujo modo de vida ou ação auxilie na conservação do meio ambiente, garantindo que a natureza preste serviços ambientais à sociedade;
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=4670606&in… 5/24
-
 XI - das responsabilidades comuns, porém diferenciadas, segundo o qual a contribuição de cada um para o esforço de mitigação deve ser dimensionada de acordo com sua respectiva responsabilidade pelos impactos na mudança do clima;
 
 XII - do acesso à informação, transparência e participação pública, que consiste na promoção, incentivo e permissão da divulgação de dados e informações para formação de uma consciência pública sobre a necessidade de preservação da qualidade ambiental e do equilíbrio ecológico, por meio da participação popular no processo de tomada de decisão e acesso à justiça, nos temas relacionados à mudança do clima;
@@ -190,8 +182,6 @@ IV - formulação e integração de normas de uso do solo e zoneamento com a fin
 V - incorporação da dimensão climática na avaliação de planos, programas e projetos públicos e privados no Estado;
 
 VI - promoção de cooperação com todas as esferas de governo, organizações multilaterais, organizações não governamentais, empresas, institutos de pesquisa e demais atores relevantes para a implementação desta política;
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=4670606&in… 6/24
 
 VII - compatibilização e integração com acordos políticos, planos e programas governamentais que tenham interface com as mudanças climáticas e serviços ambientais na esfera estadual, federal e internacional;
 
@@ -233,8 +223,6 @@ X - os Instrumentos Financeiros, Econômicos e de Incentivos.
 
 **Art. 9º.** Fica instituído o Sistema Estadual de Governança Climática e Serviços Ambientais - SGSA, com o objetivo de implementar a Política ora instituída.
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=4670606&in… 7/24
-
 **Art. 10.** Integram o SGSA:
 
 I - o Conselho Gestor;
@@ -275,8 +263,6 @@ VII - monitorar os programas e projetos de redução e/ou mitigação de emissõ
 
 VIII - administrar o Fundo Estadual de Governança Climática e Serviços Ambientais, nos termos do artigo 15 desta Lei;
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=4670606&in… 8/24
-
 IX - dar ampla publicidade às informações relevantes do Sistema Estadual de Contabilidade de Redução de Emissões, com periodicidade adequada, incluindo informações sobre os métodos e critérios utilizados; o cadastro de projetos e ações de redução de emissões; a alocação e registro de reduções de emissões; o monitoramento dos programas, projetos e ações vinculado a esta Lei; o monitoramento das emissões de GEE e a contabilidade das reduções de emissões e aumentos de remoções;
 
 X - contratar auditorias independentes para avaliação do Sistema Estadual de Contabilidade de Emissões; e
@@ -307,11 +293,7 @@ IV - tributos específicos e de incentivos para implantação da PGSA.
 
 **Art. 16.** A Política Estadual de Governança Climática e Serviços Ambientais - PGSA e Serviços adotará um Plano Estadual de Educação Ambiental, a ser definido de forma participativa, mediante convocação e convite da Secretaria de Estado da Educação - SEDUC, visando ao estabelecimento de programas e metas para educação, pesquisa, treinamento, capacitação e conscientização pública a respeito do fenômeno das mudanças climáticas.
 
-**Parágrafo único.** O Plano deverá contemplar medidas no nível estadual, por Entidades públicas e privadas, com a finalidade de promover o entendimento do fenômeno e permitir a adequada
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=4670606&in… 9/24
-
-tomada de decisões, promoção de ações e minimização de riscos, principalmente no que diz respeito à mitigação dos impactos, adaptação e análise de vulnerabilidades.
+**Parágrafo único.** O Plano deverá contemplar medidas no nível estadual, por Entidades públicas e privadas, com a finalidade de promover o entendimento do fenômeno e permitir a adequada tomada de decisões, promoção de ações e minimização de riscos, principalmente no que diz respeito à mitigação dos impactos, adaptação e análise de vulnerabilidades.
 
 ##### Seção III Da Comunicação Estadual
 
@@ -340,8 +322,6 @@ IV - metas de redução de emissão progressivas e finais com estratégias de mi
 V - plano de ação, com medidas a serem tomadas, programas a serem desenvolvidos, planejamento territorial, econômico e socioambiental e projetos a serem implantados para o atendimento das metas previstas obrigatórias, com designação de cronograma e recursos para sua implementação;
 
 VI - diretrizes e critérios para projetos de redução de emissões de GEE;
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=4670606&i… 10/24
 
 VII - medidas prioritárias para autorizações, licenças, tributação e incentivos;
 
@@ -385,8 +365,6 @@ VII - declaração das emissões realizadas no ano calendário anterior.
 
 **§ 3º.** O Poder Público definirá, entre outros, os seguintes incentivos para adesão ao Registro Estadual de Reduções de Emissões:
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=4670606&i… 11/24
-
 I - fomento para reduções de emissões de GEE;
 
 II - ampliação do prazo de renovação de licenças ambientais;
@@ -421,8 +399,6 @@ II - em sua totalidade, no caso de pessoa jurídica de direito público.
 
 **§ 5º.** Os proponentes de projetos de redução de emissões a quem forem alocadas as URs poderão usá-las para obter recursos financeiros das fontes referidas no § 4º deste artigo.
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=4670606&i… 12/24
-
 ##### Seção V Do Sistema de Contabilidade Estadual de Redução de Emissões
 
 **Art. 25.** A Contabilidade Estadual de Redução de Emissões é o instrumento de contabilização das reduções de emissões e dos aumentos de remoções, expressos em toneladas de dióxido de carbono (CO2), resultantes das atividades cadastradas no Registro Estadual de Reduções de Emissões.
@@ -453,7 +429,7 @@ https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web
 
 **§ 5º.** As condições de utilização de UR do sistema de que tratam os § 3º e 4º deste artigo deverão ser aprovadas pelo Conselho Gestor.
 
-##### Seção VII https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento_imprimir_web&acao_origem=arvore_visualizar&id_documento=4670606&i… 13/24
+##### Seção VII
 
 Do Sistema Estadual de Salvaguardas
 
@@ -487,7 +463,7 @@ III - Programa de Pagamento por Serviços Ambientais.
 
 **Art. 32.** O Programa de Incentivo à Conservação de Serviços Ambientais reúne um conjunto de diretrizes, normas e instrumentos, podendo incluir instrumentos econômicos, fiscais, administrativos e creditícios para fomento e desenvolvimento das atividades de REDD+ e suas variações, sistemas agroflorestais, manejo e conservação do solo, conservação da sociobiodiversidade, aplicáveis a povos indígenas, comunidades tradicionais, agricultura familiar e demais grupos sociais ou setores da economia, a temas ou tipos de atividades específicos, ou a determinadas regiões geográficas do Estado, com objetivo de:
 
-I - reduzir o desmatamento e a degradação florestal e as emissões de gases de efeito estufa associadas; https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=4670606&i… 14/24
+I - reduzir o desmatamento e a degradação florestal e as emissões de gases de efeito estufa associadas;
 
 II - garantir a conservação de áreas de vegetação nativa e estímulo de bancos de sementes;
 
@@ -521,11 +497,7 @@ V - incentivo à assistência técnica voltada aos objetivos desta Lei.
 
 ##### Seção IX Da Avaliação Ambiental Estratégica
 
-**Art. 36.** A Avaliação Ambiental Estratégica do processo de desenvolvimento setorial deve ter periodicidade quinquenal e analisar de forma sistemática as consequências ambientais de políticas, planos,
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=4670606&i… 15/24
-
-programas e projetos públicos e privados, frente aos desafios das mudanças climáticas, dentre outros aspectos, considerando:
+**Art. 36.** A Avaliação Ambiental Estratégica do processo de desenvolvimento setorial deve ter periodicidade quinquenal e analisar de forma sistemática as consequências ambientais de políticas, planos, programas e projetos públicos e privados, frente aos desafios das mudanças climáticas, dentre outros aspectos, considerando:
 
 I - estratégias aplicáveis àquelas zonas e atividades de maior vulnerabilidade às mudanças climáticas, prováveis impactos e medidas de prevenção e adaptação;
 
@@ -565,8 +537,6 @@ VI - captar recursos provenientes de:
 
 a) fundos nacionais, estaduais e internacionais, públicos e/ou privados; e
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=4670606&i… 16/24
-
 b) acordos bilaterais ou multilaterais sobre o clima.
 
 **Art. 38.** Fica o Estado autorizado, por meio de sua Administração Direta ou Indireta e/ou através de parceria público privada, a alienar títulos decorrentes das Reduções Certificadas de Emissões - RCEs de sua titularidade, desde que devidamente contabilizadas ou registradas.
@@ -599,8 +569,6 @@ V - transporte sustentável, em todas as fases da produção e desta para o cons
 
 VI - incentivar a redução do combustível fóssil no transporte urbano, estimulando o uso do combustível renovável;
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=4670606&i… 17/24
-
 VII - incentivos econômicos e fiscais para geração de energia a partir de fontes renováveis, bem como para instalação de sistemas redutores de GEE;
 
 VIII - implementar sistemas de eficiência energética nos edifícios públicos e redes de transmissão e distribuição;
@@ -628,8 +596,6 @@ XIV - indústria sustentável, por meio do estímulo ao desenvolvimento e implem
 ##### Seção II Do Disciplinamento do Uso do Solo e Recursos Naturais
 
 **Art. 44.** O disciplinamento do uso do solo e recursos naturais observará, em especial, o Plano de Ação para a Prevenção e Controle do Desmatamento na Amazônia Legal - PPCDAM; o Plano Estadual de Agricultura de Baixo Carbono - ABC; o Zoneamento Socioeconômico Ecológico- ZSEE; a
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=4670606&i… 18/24
 
 Política Estadual Agrícola para Florestas Plantadas; o Plano Estadual de Recursos Hídricos; o Programa de Agroecologia e outras políticas pertinentes e, dentre outros resultados, buscará:
 
@@ -665,8 +631,6 @@ XV - promover projetos de REDD+, como mecanismos de retribuição pela manutenç
 
 XVI - promover a gestão e o manejo sustentável dos recursos florestais, madeireiros e não madeireiros, das florestas públicas estaduais em unidades de conservação, visando produzir benefícios ambientais e sociais diretos e indiretos para as populações locais e para a sociedade como um todo, através da criação e fortalecimento das economias inclusivas e sustentáveis de base florestal;
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=4670606&i… 19/24
-
 XVII - promover processos de pesquisa, educação e extensão para compreensão do papel das florestas plantadas, áreas naturais, sistema agroflorestais e ILPFs no ciclo do carbono e como serão afetadas pelas mudanças climáticas;
 
 XVIII - promover projetos que visam à criação ou aumento de sumidouros florestais;
@@ -698,8 +662,6 @@ VI - promoção de campanhas estaduais de redução do consumo de água.
 **Art. 46.** O Plano Estadual de Resíduos Sólidos e as ações no âmbito da Política Estadual de Resíduos Sólidos devem contemplar as mudanças climáticas, a definição das áreas de maior vulnerabilidade e as ações de prevenção, adaptação e mitigação, com ênfase na redução, reuso, reciclagem e recuperação do conteúdo energético dos resíduos.
 
 **Art. 47.** Os empreendimentos de alta concentração ou circulação de pessoas deverão instalar equipamentos e manter programas de coleta seletiva de resíduos sólidos, como condição para a obtenção das pertinentes licenças e autorizações ambientais.
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=4670606&i… 20/24
 
 **Art. 48.** As empresas responsáveis pela gestão de esgotos sanitários deverão adotar medidas de controle e redução progressiva das emissões de gases de efeito estufa proveniente de suas estações de tratamento.
 
@@ -733,11 +695,7 @@ VIII - fomento a pesquisas e desenvolvimento na área do transporte sustentável
 
 ##### Seção VI Do Pagamento por Serviços Ambientais - PSA
 
-**Art. 53.** O Pagamento por Serviços Ambientais - PSA é a transação contratual mediante a qual um pagador, beneficiário ou usuário de serviços ambientais transfere a um provedor desses serviços
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=4670606&i… 21/24
-
-recursos financeiros ou outra forma de remuneração, nas condições acertadas, respeitadas as disposições legais e regulamentares pertinentes.
+**Art. 53.** O Pagamento por Serviços Ambientais - PSA é a transação contratual mediante a qual um pagador, beneficiário ou usuário de serviços ambientais transfere a um provedor desses serviços recursos financeiros ou outra forma de remuneração, nas condições acertadas, respeitadas as disposições legais e regulamentares pertinentes.
 
 **§ 1º.** O pagador de serviços ambientais a que se refere o caput deste artigo é o Poder Público ou o agente privado situado na condição de beneficiário ou usuário de serviços ambientais, em nome próprio ou de uma coletividade.
 
@@ -766,8 +724,6 @@ recursos financeiros ou outra forma de remuneração, nas condições acertadas,
 ##### Seção VIII Da Adaptação e Defesa Civil
 
 **Art. 59.** O Poder Executivo Estadual, no âmbito da Defesa Civil, estabelecerá um plano estratégico de prevenção e adaptação aos efeitos adversos da mudança do clima e aos eventos climáticos extremos que possam gerar situação de calamidade pública, notadamente em áreas de vulnerabilidade direta.
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=4670606&i… 22/24
 
 **Parágrafo único.** O Sistema Estadual de Defesa Civil poderá estabelecer parcerias com instituições públicas e privadas para o desenvolvimento e implementação de seus planos de ação.
 
@@ -801,16 +757,8 @@ IV - realização de campanhas de esclarecimento sobre as causas, efeitos relati
 
 **Art. 68.** Esta Lei entra em vigor na data de sua publicação.
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=4670606&i… 23/24
-
 Palácio do Governo do Estado de Rondônia, em 17 de dezembro de 2018, 131º da República.
 
 DANIEL PEREIRA Governador
 
 Documento assinado eletronicamente por Daniel Pereira, Governador, em 17/12/2018, às 11:08, conforme horário oficial de Brasília, com fundamento no caput III, art. 12 do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site h p://sei.sistemas.ro.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código verificador 4071446 e o código CRC 078B7C20.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0028.058884/2018-11 SEI nº 4071446
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=4670606&i… 24/24

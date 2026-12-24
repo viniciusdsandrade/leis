@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.454, de 08 de julho de 2026
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 8.454, DE 8 DE JULHO DE 2026.
 
 INSTITUI o Dia Estadual do Ativista da causa dos povos indígenas.
@@ -32,5 +30,3 @@ DECRETA:
 **Art. 2º** O Poder Executivo regulamentará esta Lei no que couber.
 
 **Art. 3º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

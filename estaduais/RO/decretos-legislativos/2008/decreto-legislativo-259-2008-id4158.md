@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 259, de 28 de maio de 2008
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 259, DE 28 DE MAIO DE 2008.
 
 Concede a Medalha do Mérito Legislativo ao Senhor 3° Sargento PM Allan Amorim Lins.

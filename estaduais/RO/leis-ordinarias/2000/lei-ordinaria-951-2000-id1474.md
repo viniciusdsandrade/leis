@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 951, de 22 de dezembro de 2000
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 951 , DE 22 DE DEZEMBRO DE 2000.
 
 Dá nova redação ao inciso I, do artigo 3o. da Lei n° 98. de 11 de abril de 1986.

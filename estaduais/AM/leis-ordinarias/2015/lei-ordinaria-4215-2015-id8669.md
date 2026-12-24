@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.215, de 08 de outubro de 2015
 
-PODER LEGISLATIVO
-
 LEI Nº 4215 de 08/10/2015
 
 MODIFICA dispositivos da Lei n. 2.826, de 2003, que regulamenta a Política Estadual de Incentivos Fiscais e Extrafiscais nos termos da Constituição do Estado, e dá outras providências.

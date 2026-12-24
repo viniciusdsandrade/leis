@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.290, de 26 de outubro de 2020
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.290, DE 26 DE OUTUBRO DE 2020.
 
 DISPÕE sobre o estabelecimento de horário de check-in e check-out, junto aos hotéis, pousadas e estabelecimentos congêneres.
@@ -34,5 +32,3 @@ DECRETA:
 **Art. 3.º** O Poder Executivo poderá regulamentar a presente Lei.
 
 **Art. 4.º** Esta Lei entra em vigor após decorridos 60 (sessenta) dias de sua publicação oficial.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

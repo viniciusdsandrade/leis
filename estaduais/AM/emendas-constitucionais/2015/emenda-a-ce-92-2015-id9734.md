@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Emenda a CE nº 92, de 25 de novembro de 2015
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 EMENDA CONSTITUCIONAL N. 92, DE 3.12.2015
 
 ALTERA o artigo 33, §1.º, II, d da Constituição do Estado do Amazonas, o qual dispõe sobre a iniciativa das leis complementares e ordinárias.
@@ -32,5 +30,3 @@ II - (...)
 d) organização da Procuradoria-Geral do Estado;”
 
 **Art. 2.º** Esta Emenda Constitucional entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444, CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

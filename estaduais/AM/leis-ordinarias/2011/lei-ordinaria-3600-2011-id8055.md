@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.600, de 03 de maio de 2011
 
-PODER LEGISLATIVO
-
 LEI Nº 3600 de 03/05/2011
 
 ALTERA, na forma que especifica, a Lei n. 3.592, de 04 de março de 2011, e dá outras providências.

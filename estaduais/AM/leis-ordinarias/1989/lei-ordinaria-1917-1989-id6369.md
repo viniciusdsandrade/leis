@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.917, de 24 de agosto de 1989
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 1917 de 24/08/1989
 
 ALTERA a Lei nº 1798, de 15 de setembro de 1987, que passa a viger com a seguinte redação.
@@ -24,5 +22,3 @@ ALTERA a Lei nº 1798, de 15 de setembro de 1987, que passa a viger com a seguin
 **Art. 2º** - O Poder Executivo fará incluir nas propostas orçamentárias anuais, inclusive as relativas ao Orçamento Plurianual de Investimentos, dotações suficientes à cobertura das responsabilidades financeiras do Estado decorrentes da execução desta Lei.
 
 **Art. 3º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

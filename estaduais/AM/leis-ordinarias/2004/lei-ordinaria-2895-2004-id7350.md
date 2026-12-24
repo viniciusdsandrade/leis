@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.895, de 03 de junho de 2004
 
-PODER LEGISLATIVO
-
 LEI Nº 2895 de 03/06/2004
 
 AUTORIZA o Poder Executivo a instituir a FUNDAÇÃO DE VIGILÂNCIA EM SAÚDE DO ESTADO DO AMAZONAS e dá outras providências.

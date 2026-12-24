@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.718, de 07 de novembro de 1985
 
-PODER LEGISLATIVO
-
 LEI Nº 1718 de 07/11/1985
 
 DISPÕE sobre o Quadro Administrativo e a Restruturação da Carreira Policial Civil da Secretaria de Estado da Segurança e dá outras providências.

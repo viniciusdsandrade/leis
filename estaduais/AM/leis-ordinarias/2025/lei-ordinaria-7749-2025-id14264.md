@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.749, de 12 de setembro de 2025
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.749, DE 12 DE SETEMBRO DE 2025.
 
 INSTITUI o Dia Estadual da Cultura Portuguesa no Estado do Amazonas.
@@ -44,5 +42,3 @@ II – incentivar a preservação da memória da influência da Cultura Portugue
 III – fomentar políticas públicas que facilitem o acesso a bens culturais imateriais lusoamazonenses.
 
 **Art. 5º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

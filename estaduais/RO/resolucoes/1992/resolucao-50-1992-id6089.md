@@ -15,10 +15,6 @@ baixado_em: 2026-10-15
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE RONDÔNIA
-
-ASSEMBLÉIA LEGISLATIVA
-
 RESOLUçAO NQ 05 O
 
 Modifica dispositivos da Resolução nQ 044 que "Concede auxílio creche aos funcionários efetivos desta Casa e dá outras provid~ncias~.

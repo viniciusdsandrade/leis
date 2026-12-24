@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.112, de 18 de março de 2026
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 8.112, DE 18 DE MARÇO DE 2026.
 
 ALTERA a Lei nº 7.128, de 17 de outubro de 2024, que DISPÕE sobre a obrigatoriedade da assinatura física das pessoas idosas acima de 80 anos, ou a adoção de procedimento de segurança, em contratos de operação de crédito firmados por meio eletrônico ou telefônico.
@@ -28,5 +26,3 @@ LEI:
 **Art. 2º** O art. 1º da Lei nº 7.128, de 17 de outubro de 2024, passa a vigorar com a seguinte redação: “Art. 1º Fica obrigada, a assinatura física das pessoas idosas acima de 70 anos, ou a adoção de procedimento de segurança, em contratos de operação de crédito firmados por meio eletrônico ou telefônico com instituições financeiras e de crédito, seus representantes ou prepostos, no âmbito do Estado do Amazonas. ’’(N.R)
 
 **Art. 3º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

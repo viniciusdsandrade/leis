@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.259, de 30 de maio de 2008
 
-PODER LEGISLATIVO
-
 LEI Nº 3259 de 30/05/2008
 
 ALTERA os artigos 2.º, 4.º, 8.º, o Anexo Único e REVOGA o artigo 7.º da Lei n.º 3.203, de 20 de dezembro de 2007.

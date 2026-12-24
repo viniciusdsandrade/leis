@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 577, de 12 de dezembro de 2014
 
-PODER LEGISLATIVO
-
 RESOLUÇÃO LEGISLATIVA Nº 577/2014 de 12/12/2014
 
 Ementa: INSTITUI a Medalha Professor Paulo Freire, pelo avanço da Educação no Amazonas, em reconhecimento às escolas e universidades formuladoras de projetos e programas educacionais que resultem em melhoria da educa ção básica, e dá outras providências.

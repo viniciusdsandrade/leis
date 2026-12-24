@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.109, de 22 de dezembro de 2014
 
-PODER LEGISLATIVO
-
 LEI Nº 4109 de 22/12/2014
 
 ESTIMA a receita e fixa a despesa do Estado para o exercício financeiro de 2015.

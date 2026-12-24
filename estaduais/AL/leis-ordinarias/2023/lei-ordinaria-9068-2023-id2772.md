@@ -51,8 +51,6 @@ MARCELO VICTOR CORREIA DOS SANTOS Presidente
 
 Publicado no Diário Oficial Eletrônico da Assembleia Legislativa de Alagoas, Edição nº 1644 de 18.12.2023.
 
-ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
-
 LEI Nº 9.068, DE 17 DE NOVEMBRO DE 2023.
 
 DISPÕE SOBRE O PLANO PLURIANUAL – PPA PARA O PERÍODO DE 2024-2027, NOS TERMOS DO § 1º DO ART. 176 DA CONSTITUIÇÃO ESTADUAL, E DÁ OUTRAS PROVIDÊNCIAS.
@@ -85,8 +83,6 @@ X – Operações Especiais: despesas que não contribuem para manutenção, exp
 
 **§ 2º** O PPA consta do Anexo I desta Lei e é composto por:
 
-ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
-
 I – Panorama Socioeconômico;
 
 II – Quadro 1: estrutura programática – gestão (Poder Executivo);
@@ -114,8 +110,6 @@ VII – Quadro 6: meta financeira por programa.
 **§ 3º** Os valores consignados no PPA para ações são referenciais e não se constituem em limites à programação das despesas expressas nas leis orçamentárias e nos créditos adicionais.
 
 **§ 4º** Os valores referidos no caput deste artigo e suas correspondentes programações de gastos deverão ser adequados, quando da elaboração da proposta orçamentária anual, à previsão de receita, às metas e aos limites fiscais fixados para o respectivo exercício.
-
-ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
 
 **Art. 4º** A inclusão, exclusão ou alteração de programas constantes desta Lei será encaminhada à Assembleia Legislativa Estadual – ALE por meio de projeto de lei específico ou de revisão do PPA, ressalvado o disposto no art. 9º desta Lei.
 
@@ -145,8 +139,6 @@ III – adequar o título dos produtos, das unidades de medidas, das metas e reg
 
 **§ 3º** Os órgãos e entidades do Poder Executivo responsáveis pelo monitoramento dos indicadores deverão produzir, coletar, armazenar, tratar e publicar dados necessários para o acompanhamento dos indicadores.
 
-ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
-
 **Art. 9º** O Poder Executivo, por meio da SEPLAG, enviará ao Poder Legislativo, até o dia 30 de abril de cada exercício financeiro, relatório de avaliação da execução do PPA 2024-2027, que conterá:
 
 I – realização física e financeira das ações de cada programa no exercício financeiro anterior e no acumulado dos anos de abrangência do PPA;
@@ -167,8 +159,6 @@ V – (VETADO).
 
 **Art. 11.** A Estrutura Programática – Gestão (Poder Executivo) na parte referente ao órgão 24003 – SECRETARIA DE ESTADO DA CIDADANIA E DA PESSOA COM DEFICIÊNCIA, na forma existente reproduzida no inciso I, fica substituída conforme o inciso II:
 
-ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
-
 I – Quadro existente:
 
 II – Quadro modificado:
@@ -176,8 +166,6 @@ II – Quadro modificado:
 **Art. 12.** A Estrutura Programática – Temático (Poder Executivo) na parte referente ao órgão 24003 – SECRETARIA DE ESTADO DA CIDADANIA E DA PESSOA COM DEFICIÊNCIA, referente à ação 5026 – PROMOÇÃO DE AÇÕES PARA CAUSA ANIMAL, na forma existente reproduzida no inciso I, fica substituída conforme o inciso II:
 
 I – Quadro existente:
-
-ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
 
 II – Quadro modificado:
 

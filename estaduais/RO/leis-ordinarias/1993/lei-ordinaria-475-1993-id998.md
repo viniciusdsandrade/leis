@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA
-
 LEI NQ 475 DE 26 DE ABRIL DE 1993
 
 Acrescenta e altera dispositivos da Lei nQ 301, de 21 de dezembro de 1990.

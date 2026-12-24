@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 246, de 06 de junho de 2023
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI COMPLEMENTAR Nº 246, DE 6 DE JUNHO DE 2023.
 
 ACRESCE à Lei Complementar 011/1993 –
@@ -36,5 +34,3 @@ j) outras vantagens indenizatórias previstas na Lei, inclusive as concedidas ao
 VIII – a compensação por assunção de acervo processual e procedimental, que corresponderá ao valor de até um terço (1/3) do subsídio dos membros, na forma definida por Ato do Procurador-Geral de Justiça.” (NR)
 
 **Art. 3º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

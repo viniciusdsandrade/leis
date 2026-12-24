@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 171, de 11 de setembro de 2013
 
-PODER LEGISLATIVO
-
 LEI PROMULGADA Nº 171 de 11/09/2013
 
 ALTERA dispositivos da Lei n. 3.013, de 12 de dezembro de 2005, e dá outras providências.

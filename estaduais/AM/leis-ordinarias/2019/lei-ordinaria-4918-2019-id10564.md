@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.918, de 12 de setembro de 2019
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 4.918, DE 12 DE SETEMBRO DE 2019.
 
 DISPÕE sobre a disponibilização de alimento e água aos animais de rua pelos cidadãos em espaços públicos no Estado do Amazonas.
@@ -43,5 +41,3 @@ III – caso o animal se mostre relutante em ingerir o alimento ou água, não d
 **Parágrafo único.** Caso consume o impedimento de fato, deve ser oferecida denúncia por descumprimento desta Lei, quando então a sanção passa a ser de 100 UFIR's, por ato praticado.
 
 **Art. 5.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

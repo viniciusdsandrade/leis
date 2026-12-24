@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.072, de 30 de setembro de 2024
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.072, DE 30 DE SETEMBRO DE 2024.
 
 ACRESCENTA os artigos 125-A e 125-B à Lei Promulgada nº 241, de 31 de março de 2015, que consolida a legislação relativa à pessoa com deficiência.
@@ -38,5 +36,3 @@ IV – outras alternativas que se mostrem viáveis.” (N.R)
 **Art. 2º** O disposto nesta Lei poderá ser executado com a colaboração técnica e financeira de entidade pública ou privada, por meio de convênio ou instrumento congênere.
 
 **Art. 3º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

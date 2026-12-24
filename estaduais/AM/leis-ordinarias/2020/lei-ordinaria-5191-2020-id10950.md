@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.191, de 25 de maio de 2020
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.191, DE 25 DE MAIO DE 2020.
 
 INSTITUI, no Calendário Oficial do Estado do Amazonas, o Festival do Artesanato de Janauari.
@@ -36,5 +34,3 @@ II – promover geração de renda à comunidade, bem como o incentivo, o resgat
 III – aproximar os grupos produtivos do Poder Público, bem como de parceiros e patrocinadores, fortalecendo a ideia de cooperação institucional e interação progressiva e inclusiva entre esses e a comunidade.
 
 **Art. 3.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

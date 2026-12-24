@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.402, de 23 de junho de 2026
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 8.402, DE 23 DE JUNHO DE 2026.
 
 DENOMINA, o Instituto Médico Legal do Amazonas (IML/AM) de Dr. Arnaldo Ramos de Oliveira.
@@ -27,5 +25,3 @@ LEI:
 **Art. 1º** O Instituto Médico Legal do Amazonas (IML/AM) localizado na Avenida Noel Nutels, 300 - Cidade Nova II, passa a denominar-se de Instituto Médico Legal Dr. Arnaldo Ramos de Oliveira.
 
 **Art. 2º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

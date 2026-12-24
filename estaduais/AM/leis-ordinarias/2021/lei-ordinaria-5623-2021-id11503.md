@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.623, de 24 de setembro de 2021
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.623, DE 24 DE SETEMBRO DE 2021.
 
 INSTITUI o atendimento educacional voluntário nos estabelecimentos públicos estaduais de ensino básico.
@@ -38,5 +36,3 @@ III – pessoas que comprovem à direção escolar que tem capacitação para o 
 **Parágrafo único.** Para a execução da presente Lei podem ser firmadas parcerias com associações comunitárias e outras entidades da sociedade civil.
 
 **Art. 3º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

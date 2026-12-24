@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.776, de 18 de janeiro de 2019
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.776, DE 18 DE JANEIRO DE 2019.
 
 DISPÕE sobre os procedimentos de segurança a serem adotados para confecção e entrega de carimbos de uso profissional, institucional e da atividade empresarial no Estado do Amazonas.
@@ -54,5 +52,3 @@ III - VETADO
 **Parágrafo único.** A multa pecuniária deverá ser revertida ao Fundo Estadual de Defesa do Consumidor (FUNDECON).
 
 **Art. 6.º** Esta Lei entra em vigor 90 (noventa) dias após a data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444 www.ale.am.gov.br

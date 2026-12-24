@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução nº 99, de 06 de setembro de 2004
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 RESOLUÇÃO N° 099/04
 
 Dispõe sobre a cnaçao e competências da Frente Parlamentar de Apoio a Micro e Pequenas Empresas do Estado de Rondônia.

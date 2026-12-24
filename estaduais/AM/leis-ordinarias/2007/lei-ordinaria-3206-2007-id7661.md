@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.206, de 27 de dezembro de 2007
 
-PODER LEGISLATIVO
-
 LEI Nº 3206 de 27/12/2007
 
 DISPÕE sobre o Sistema Estadual de Habitação de Interesse Social - SEHIS/AM, cria o Fundo Estadual de Habitação de Interesse Social - FEHIS e institui o Conselho Gestor do FEHIS.

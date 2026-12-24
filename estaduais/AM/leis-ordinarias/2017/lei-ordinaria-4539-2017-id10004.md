@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.539, de 28 de dezembro de 2017
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.539, DE 28 DE DEZEMBRO DE 2017.
 
 INSTITUI, no âmbito do Estado Amazonas, o Dia da Capoeira, e dá outras providências.
@@ -30,5 +28,3 @@ DECRETA:
 **Art. 3.º** No Dia da Capoeira, além de apresentações dessa manifestação cultural, serão realizadas exposições, debates e afins.
 
 **Art. 4.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444 www.ale.am.gov.br

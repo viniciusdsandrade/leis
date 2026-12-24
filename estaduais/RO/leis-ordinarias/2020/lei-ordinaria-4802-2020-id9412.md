@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 126 Disponibilização: 02/07/2020 Publicação: 01/07/2020
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 4.802, DE 1° DE JULHO DE 2020.
 
 Autoriza o Poder Executivo a abrir Crédito Adicional Especial por Anulação, até o valor de R$ 645.000,00, e cria Ação e Subfunção em favor da Unidade Orçamentária Agência Estadual de Vigilância em Saúde - AGEVISA.
@@ -41,7 +39,7 @@ CRÉDITO POR ANULAÇÃO REDUZ
 
 AGÊNCIA ESTADUAL DE 645.000,00
 
-Â Ú https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=13734244&in… 1/3
+Â Ú
 
 VIGILÂNCIA EM SAÚDE - AGEVISA EXECUTAR AÇÕES DE 17.034.10.305.2023.2263 3390 0209 421.250,00 VIGILÂNCIA EM SAÚDE 3390 0207 153.750,00 4490 0207 70.000,00 TOTAL R$ 645.000,00
 
@@ -61,14 +59,6 @@ TOTAL R$ 645.000,00
 
 Cria Ação e Subfunção na Lei Orçamentária Anual - Lei nº 4.709, de 30 de dezembro de 2019 e no Plano Plurianual do Estado de Rondônia, para o período de 2020-2023 - Lei nº 4.647, de 18 de novembro de 2019. AÇÃO 2946 - EXECUTAR AÇÕES DE VIGILÂNCIA SANITÁRIA. Finalidade: Promover ações capazes de eliminar, diminuir ou prevenir riscos à saúde e de intervir nos problemas sanitários decorrentes do meio ambiente, da produção e circulação de bens e da prestação de serviços de interesse da saúde. Modo de Execução: Realização de atividades de Cadastramento, Inspeção Sanitária, Investigação Sanitária de Eventos, Monitoramento de Produtos e outras situações de risco.
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=13734244&in… 2/3
-
 Função: 10 - Saúde. Sub-Função: 304 - Vigilância Sanitária. Forma de implementação: Direta. Esfera: Seguridade. Descrição do Produto: Ações de Vigilância Sanitária executadas. Unidade de Medida: Porcentagem. Meta Física: Não Acumulativo.
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 01/07/2020, às 16:45, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0012233147 e o código CRC D58C771F.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.219579/2020-37 SEI nº 0012233147
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=13734244&in… 3/3
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 01/07/2020, às 16:45, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.

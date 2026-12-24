@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 176 Disponibilização: 18/09/2023 Publicação: 15/09/2023
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.619, DE 15 DE SETEMBRO DE 2023. Institui, no Calendário Oficial do Estado de Rondônia, o Dia Estadual da Advocacia Jovem, a ser comemorado, anualmente, no dia 23 de setembro.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -32,7 +30,3 @@ Palácio do Governo do Estado de Rondônia, em 15 de setembro de 2023, 135° da 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 15/09/2023, às 16:36, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0041378950 e o código CRC 3D5329CE.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.004179/2023-29 SEI nº 0041378950

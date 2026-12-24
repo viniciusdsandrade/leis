@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.280, de 28 de dezembro de 2015
 
-PODER LEGISLATIVO
-
 LEI Nº 4280 de 28/12/2015
 
 CRIA o Fundo Especial do Corpo de Bombeiros Militar do Estado do Amazonas - FUNESBOM e dá outras providências.

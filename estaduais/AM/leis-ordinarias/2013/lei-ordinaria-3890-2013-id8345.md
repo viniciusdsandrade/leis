@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.890, de 06 de junho de 2013
 
-PODER LEGISLATIVO
-
 LEI Nº 3890 de 06/06/2013
 
 ESTABELECE normas para concessão de subvenções sociais, na área da Assistência Social, pelo Estado do Amazonas e dá outras providências.

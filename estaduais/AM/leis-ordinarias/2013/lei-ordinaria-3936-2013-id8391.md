@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.936, de 26 de setembro de 2013
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3936 de 26/09/2013
 
 DISPÕE sobre a obrigatoriedade de afixação de cartazes nos terminais, postos de vendas e estações hidroviárias do Estado do Amazonas, contendo os termos relativos à Resolução n. 260 - ANTAQ, de 27/07/2004, informando concessão de benefícios aos idosos.
@@ -32,5 +30,3 @@ DISPÕE sobre a obrigatoriedade de afixação de cartazes nos terminais, postos 
 **Art. 4º** As despesas decorrentes da execução desta lei correrão à conta das dotações consignadas no orçamento vigente.
 
 **Art. 5º** Esta lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

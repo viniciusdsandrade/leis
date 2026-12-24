@@ -13,11 +13,7 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 5.053, de 06 de julho de 2021
 
-07/07/2021 SEI/ABC - 0019050698 - Lei
-
 Diário Oficial do Estado de Rondônia nº 135 Disponibilização: 07/07/2021 Publicação: 06/07/2021
-
-GOVERNADORIA - CASA CIVIL
 
 LEI N° 5.053, DE 6 DE JULHO DE 2021. Inclui no calendário oficial do Estado de Rondônia o dia 20 de junho como o Dia de Inauguração do Forte Príncipe da Beira.
 
@@ -36,9 +32,3 @@ Palácio do Governo do Estado de Rondônia, em 6 de julho de 2021, 133° da Rep�
 MARCOS JOSÉ ROCHA DO SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 06/07/2021, às 17:55, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0019050698 e o código CRC 76294EAA.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.259038/2021-80 SEI nº 0019050698
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=21201373&in… 1/1

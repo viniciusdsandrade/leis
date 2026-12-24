@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.000, de 18 de fevereiro de 2014
 
-PODER LEGISLATIVO
-
 LEI Nº 4000 de 18/02/2014
 
 DISPÕE sobre a criação do CENTRO DE REABILITAÇÃO EM DEPENDÊNCIA QUÍMICA, na estrutura organizacional da Secretaria de Estado de Saúde, ALTERA a Lei Delegada n. 77, de 18 de maio de 2007, republicada em 06 de junho de 2007, e dá outras providências. Reproduzida no D.O.E. n. 32.751 de 26.12.14

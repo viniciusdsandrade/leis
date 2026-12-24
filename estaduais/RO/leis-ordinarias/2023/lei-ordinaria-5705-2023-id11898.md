@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 239 Disponibilização: 20/12/2023 Publicação: 20/12/2023
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.705, DE 20 DE DEZEMBRO DE 2023. Dispõe sobre a criação do 2° Tabelionato de Notas no Município de Rolim de Moura, bem como altera a Lei Estadual n° 2.771, de 8 de junho de 2012, que reorganiza os serviços notariais e registrais do Estado de Rondônia.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -49,7 +47,7 @@ IV - um Tabelionato de Protesto.” (NR)
 
 **Art. 5°** Para reorganização dos serviços notariais e registrais, ficam alteradas as serventias da Comarca de Rolim de Moura constantes no Anexo Único da Lei n° 2.771, de 2012, que passam a vigorar conforme Anexo Único desta Lei.
 
-**Art. 6°** Fica revogado o art. 13 da Lei Estadual n° 2.771, de 2012. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=45600033&in… 1/2
+**Art. 6°** Fica revogado o art. 13 da Lei Estadual n° 2.771, de 2012.
 
 **Art. 7°** Esta Lei entra em vigor na data de sua publicação.
 
@@ -62,9 +60,3 @@ ANEXO ÚNICO
 COMARCA MUNICÍPIO/LOCALIDADE SERVENTIA Ofício de Registro Civil das Pessoas Naturais e Rolim de Moura Nova Estrela Tabelionato de Notas do distrito de Nova Estrela 1° Tabelionato de Notas do município de Rolim de Rolim de Moura Rolim de Moura Moura Ofício de Registro Civil das Pessoas Naturais e 2° Rolim de Moura Rolim de Moura Tabelionato de Notas do município de Rolim de Moura Ofício de Registro de Imóveis, Títulos e Rolim de Moura Rolim de Moura Documentos e Civil das Pessoas Jurídicas da comarca de Rolim de Moura Tabelionato de Protesto de Títulos da comarca de Rolim de Moura Rolim de Moura Rolim de Moura
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 20/12/2023, às 14:53, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0044467786 e o código CRC 63D8F9AE.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.005920/2023-79 SEI nº 0044467786
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=45600033&in… 2/2

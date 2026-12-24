@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA
-
 LEI N2 656 DE 22 DE MAIO DE 1996.
 
 Dispõe sobre os Juizados Especiais Cíveis e Criminais no Estado de Ron

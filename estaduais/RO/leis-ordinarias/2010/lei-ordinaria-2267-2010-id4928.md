@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 2267, DE 24 DE MARÇO DE 2010. Cria cargos de Procurador de Justiça, elevando a composição do Ministério Público do Estado, e altera dispositivos da Lei n° 57, de 25 de outubro de 1985.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:

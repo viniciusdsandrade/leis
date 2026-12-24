@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE RONDÔNIA ASSEMBLEIA LEGISLATIVA
-
 LEI N° 711, DE 08 DE MAIO DE 1997. Matéria vetada pelo Governador do Estado e mantido o texto pela Assembléia Legislativa, do Projeto de Lei que "Estabelece o percentual de multa de mora praticados pelas Empresas controladas pelo Estado que prestam serviços à populaçãoồại A Assembléia Legislativa do Estado de Rondônia manteve e eu, Marcos Donadon, Presidente da Assembléia Legislativa, nos termos do § 7° do art. 42 da Constituição Estadual, promulgo a seguinte Lei:
 
 **Art. 1°** - O percentual de multa de mora, que será praticado pelas Empresas de Economia Mista, Empresas Públicas e Autarquias, que prestam serviços à comunidade serão os seguintes: 1 - 2% (dois por cento) sobre o valor da fatura até trinta dias seguintes ao vencimento;

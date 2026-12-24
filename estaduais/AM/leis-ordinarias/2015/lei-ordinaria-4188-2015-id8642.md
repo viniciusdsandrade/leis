@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.188, de 26 de junho de 2015
 
-PODER LEGISLATIVO
-
 LEI Nº 4188 de 26/06/2015
 
 ALTERA os incisos I a VII do artigo 8.º, §§ 1.º e 2.º e caput do artigo 9.º e §2.º do artigo 31, todos da Lei n. 2.923, de 27 de outubro de 2004.

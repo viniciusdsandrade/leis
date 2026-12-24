@@ -27,7 +27,7 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa de
 
 **Art. 3°.** Esta Lei entra em vigor na data de sua publicação. Palácio do Governo do Estado de Rondônia, em 18 de setembro de 2019, 131° da República. MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
-ANEXO I CRÉDITO ADICIONAL SUPLEMENTAR POR ANULAÇÃO REDUZ https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=8997643&infr... 1/4
+ANEXO I CRÉDITO ADICIONAL SUPLEMENTAR POR ANULAÇÃO REDUZ
 
 Código Especificação Fonte Despesa Valor de Recurso ESTADO PARA RESULTADOS - 3.000.000,00 EpR
 
@@ -67,7 +67,7 @@ SECRETARIA DE ESTADO DA ASSISTÊNCIA E DO 1.000.000,00 DESENVOLVIMENTO SOCIAL - 
 
 1.000.000,00
 
-R$ 16.823.150,00 TOTAL https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=8997643&infr... 2/4
+R$ 16.823.150,00 TOTAL
 
 ANEXO II CRÉDITO ADICIONAL SUPLEMENTAR POR ANULAÇÃO SUPLEMENTA Fonte Código Especificação de Despesa Valor Recurso PROCURADORIA-GERAL DO 5.100.000,00 ESTADO - PGE ATENDER A SERVIDORES COM 11.003.04.122.1015.2091
 
@@ -103,7 +103,7 @@ CONTROLADORIA-GERAL 750.000,00 DO ESTADO - CGE
 
 SUPERINTENDÊNCIA DE GESTÃO DOS GASTOS 150.000,00 PÚBLICOS ADMINISTRATIVOS - SUGESP ATENDER A SERVIDORES COM 11.009.04.122.1015.2091
 
-150.000,00 AUXÍLIOS SECRETARIA DE ESTADO DO PLANEJAMENTO, 18.050,00 ORÇAMENTO E GESTÃO - SEPOG ASSEGURAR A MANUTENÇÃO https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=8997643&infr... 3/4
+150.000,00 AUXÍLIOS SECRETARIA DE ESTADO DO PLANEJAMENTO, 18.050,00 ORÇAMENTO E GESTÃO - SEPOG ASSEGURAR A MANUTENÇÃO
 
 13.001.04.122.1015.2087 ADMINISTRATIVA DA
 
@@ -127,4 +127,4 @@ SECRETARIA DE ESTADO DA 5.100,00 JUSTIÇA - SEJUS ASSEGURAR A MANUTENÇÃO 21.00
 
 5.100,00 UNIDADE FUNDO ESTADUAL DE COMBATE E ERRADICAÇÃO 4.000.000,00 DA POBREZA DE RONDÔNIA - FECOEP/RO PROMOVER ACESSO AOS 23.011.08.244.1121.2197 0117
 
-2.800.000,00 SERVIÇOS PÚBLICOS 0117 4490 1.200.000,00 TOTAL R$ 16.823.150,00 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em sei! 18/09/2019, às 13:17, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e assinatura seus §§ 1° e 2°, do Decreto n° 21.794, de 5 Abril de 2017. eletrônica A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 7920556 e o código CRC BF537577. Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0035.362898/2019-28 SEl n° 7920556 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=8997643&infr... 4/4
+2.800.000,00 SERVIÇOS PÚBLICOS 0117 4490 1.200.000,00 TOTAL R$ 16.823.150,00 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em sei! 18/09/2019, às 13:17, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e assinatura seus §§ 1° e 2°, do Decreto n° 21.794, de 5 Abril de 2017. eletrônica  Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0035.362898/2019-28 SEl n° 7920556

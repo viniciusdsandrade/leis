@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 109, de 14 de dezembro de 2011
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI PROMULGADA Nº 109 de 14/12/2011
 
 CRIA o Projeto Cultura-Cidadã no Estado do Amazonas.
@@ -48,5 +46,3 @@ III - a duração de tempo dessa parceria deverá ser de no mínimo um ano, pode
 **Art. 6º** - Esta lei será regulamentada pelo Poder Executivo no que couber para garantir a sua execução.
 
 **Art. 7º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

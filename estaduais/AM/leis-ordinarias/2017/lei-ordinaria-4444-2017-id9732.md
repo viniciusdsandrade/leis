@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.444, de 15 de março de 2017
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.444, DE 15/3/2017
 
 INSTITUI, no Calendário Oficial do Estado do Amazonas, a Semana de Conscientização pelo Diagnóstico Precoce do HIV e dá outras providências.
@@ -34,5 +32,3 @@ DECRETA:
 **Art. 3.º** As despesas decorrentes da execução desta Lei correrão à conta de dotações orçamentárias próprias da Secretaria de Estado da Saúde, suplementadas se necessário.
 
 **Art. 4.º** Esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444, CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 104 Disponibilização: 21/05/2021 Publicação: 20/05/2021
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 4.992, DE 20 DE MAIO DE 2021.
 
 Dispõe sobre o abandono material e afetivo da pessoa idosa e dá outras providências.
@@ -49,14 +47,6 @@ V - situações que guardem similaridade para as quais a autoridade competente r
 
 Palácio do Governo do Estado de Rondônia, em 20 de maio de 2021, 133° da República.
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=19982876&in… 1/2
-
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 20/05/2021, às 11:59, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0017929864 e o código CRC 106E2CD9.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.186804/2021-80 SEI nº 0017929864
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=19982876&in… 2/2
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 20/05/2021, às 11:59, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.

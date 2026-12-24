@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.222, de 08 de outubro de 2015
 
-PODER LEGISLATIVO
-
 LEI Nº 4222 de 08/10/2015
 
 INSTITUI o Cadastro Técnico Estadual de Atividades Potencialmente Poluidoras ou Utilizadoras de Recursos Ambientais, integrante do Sistema Nacional do Meio Ambiente - SISNAMA, a Taxa de Controle e Fiscalização Ambiental (TCFA/AM) de acordo com a Lei Federal n. 6.938, de 31 de agosto de 1981 e suas alterações, e dá outras providências.

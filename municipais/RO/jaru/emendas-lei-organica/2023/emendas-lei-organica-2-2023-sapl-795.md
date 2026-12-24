@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.jaru.ro.leg.br/norma/795"
 fonte_texto: "https://sapl.jaru.ro.leg.br/media/sapl/public/normajuridica/2023/795/emenda_lo.pdf"
 sha256_fonte: "c35a2654ae8a4f4323562bf0f2dac6b94d6cf8d37816964036c7dbb570e03e8a"
-sha256_texto: "fc77c0626a080cf9e2db3634dcf26f49e81a2317b4159198ca23238799a0ba2c"
+sha256_texto: "66de147652a9cd1df71b58664efcce80d3d0a6502b82e01c1daf92229edd661d"
 baixado_em: "2026-10-15"
 ---
 
@@ -25,13 +25,13 @@ A MESA DIRETORA DA CÂMARA MUNICIPAL DE JARU, Estado de Rondônia, nos termos do
 
 **§ 3º** do art. 59 da Lei Orgânica Municipal, promulga a seguinte emenda à Lei Orgânica:
 
-Altera os ar gos 69 e 72 da Lei Orgânica do Município de Jaru/RO.
+Altera os artigos 69 e 72 da Lei Orgânica do Município de Jaru/RO.
 
 **Art. 1º** A Lei Orgânica Municipal passa a vigorar com a seguinte redação:
 
 **Art. 69** . . .
 
-XXVII - Encaminhar ao Prefeito, por escrito, pedido de informação sobre fato ou ato relacionado com a matéria legisla va em tramitação, ou sujeita a fiscalização da Câmara
+XXVII - Encaminhar ao Prefeito, por escrito, pedido de informação sobre fato ou ato relacionado com a matéria legislativa em tramitação, ou sujeita a fiscalização da Câmara
 
 Municipal importando crime de responsabilidade o não atendimento no prazo de 30
 
@@ -39,9 +39,9 @@ Municipal importando crime de responsabilidade o não atendimento no prazo de 30
 
 **§ 3º** No caso do inciso XXVII, mediante ato da mesa diretora da Câmara Municipal, será
 
-admi da a prorrogação, uma única vez, por igual período, desde que seja requerida pelo
+admitida a prorrogação, uma única vez, por igual período, desde que seja requerida pelo
 
-chefe do execu vo dentro do prazo para resposta. (AC)
+chefe do executivo dentro do prazo para resposta. (AC)
 
 **Art. 72** . . .
 
@@ -57,7 +57,7 @@ de 30 (trinta) dias. (NR)
 
 ser prorrogado, uma única vez, por igual período, desde que seja requerido pelo chefe do
 
-execu vo dentro do prazo para resposta. (AC)
+executivo dentro do prazo para resposta. (AC)
 
 CMJ - Emenda 2 de 20/03/2023, assinado na forma da Resolução nº 265/2022 (ID: 1574075 e CRC: FCBBA74D). 1/2
 

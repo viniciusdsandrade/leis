@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.144, de 09 de julho de 1992
 
-PODER LEGISLATIVO
-
 LEI Nº 2144 de 09/07/1992
 
 CRIA cargos comissionados no Quadro de Pessoal da Assembléia Legislativa e dá outras providências

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.647, de 11 de julho de 2025
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.647, DE 11 DE JULHO DE 2025.
 
 ALTERA a Lei Promulgada nº 241, de 31 de março de 2015, na forma que especifica.
@@ -36,5 +34,3 @@ DECRETA:
 **§ 5º** O Poder Executivo regulamentará o funcionamento do Banco de Talentos, no que couber.” (NR)
 
 **Art. 2º** Esta Lei entra em vigor após decorridos 45 (quarenta e cinco) dias da sua publicação oficial.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

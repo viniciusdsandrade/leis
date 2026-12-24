@@ -17,8 +17,6 @@ baixado_em: 2026-10-15
 
 Assembleia Legisktiva AL-P-(SGM) N° 351/2020 - Covid-19 (Piauí) Teresina (PI), 16 de dezembro de 2020. Ilustríssima Senhora ANI HEINRICH SANDERS A/C do Deputado ZÉ SANTANA Senhora Ani Heinrich Sanders, Tenho a satisfação de dirigir-me a Vossa Senhoria para informá-la de que, acolhendo proposição do Deputado ZE SANTANA, o Plenário deste Poder decidiu, na forma do disposto no art. 27, inciso V, alinea "g" do Regimento Interno desta Casa Legislativa, atribuir-ihe o título de Cidadã Honorária Piauiense, materializado através do Decreto Legislativo n° 570, de 08 de dezembro de 2019, desta Casa Legislativa, via original anexa. Assim, a fim de que possa o Cerimonial desta Casa Legislativa agendar a solenidade de entrega do respectivo documento, solicito se digne de informar a esta Assembleia Legislativa, a data em que, a seu critério, poderá receber aquela homenagem. Atenciosamente Dep. THEMISTOCLES FILHO Presidente 051C1|2021 teub Shikiy Assembleia Legislativa do Estado do Piauí Av. Marechal Castelo Branco, 201 CEP.: 64.000-810 - Fone: (86) 3221-7214
 
-ASSEMBLEIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 570 DE 08 DE DEZEMBRO DE 2020 Dispõe sobre a atribuição do Título de Cidadão Honorário Piauiense a Senhora Ani Heinrich Sanders.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ, Faço saber que o Poder Legislativo, nos termos dos artigos 27, V "g" do Regimento Interno, aprovou e eu, em obediência ao disposto no art. 19, VI, ii do mesmo Regimento, promulgo o seguinte:

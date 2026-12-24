@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.213, de 28 de novembro de 2024
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.213, DE 28 DE NOVEMBRO DE 2024.
 
 INSTITUI as Comunidades Turísticas Sustentáveis – CTS e cria o Selo Amazonense de Turismo Sustentável.
@@ -50,5 +48,3 @@ V – recursos culturais.
 **Art. 6º** O Poder Executivo poderá regulamentar a presente Lei, fins de lhe assegurar a devida execução e observância.
 
 **Art. 7º** Esta Lei entra em vigor após decorridos 60 (sessenta) dias de sua publicação oficial.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

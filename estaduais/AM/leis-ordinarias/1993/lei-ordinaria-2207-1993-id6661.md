@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.207, de 10 de maio de 1993
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2207 de 10/05/1993
 
 CONSIDERA de Utilidade Pública o Centro Recreativo dos Professores de Manicoré - CREPOM
@@ -26,5 +24,3 @@ Parágrafo Único - Incumbe à Secretaria de Estado da Justiça, Segurança Púb
 **Art. 2º** - Revogadas as disposições em contrário, esta Lei entrará em vigor na data de sua publicação.
 
 Deputado MANOEL DO CARMO CHAVES NETO Presidente
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

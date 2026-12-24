@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 '.
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 EMENDA CONSTITUCIONAL N° 047/2006
 
 Acrescenta o § 4° ao artigo II da Constituição Estadual, para disciplinar o exercício de cargos em comissão por cônjuges, companheiros civis e parentes do Governador, do Vice-Governador, de Secretários de Estado, de dirigentes máximos de fundações e autarquias, e de Membros da Assembléia Legislativa, do Tribunal de Contas, do Poder Judiciário e do Ministério Público,

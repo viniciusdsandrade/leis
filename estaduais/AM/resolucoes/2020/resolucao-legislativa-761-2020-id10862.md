@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 761, de 03 de abril de 2020
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 RESOLUÇÃO LEGISLATIVA N. 761 , DE 2 DE ABRIL DE 2020.
 
 ACRESCENTA o art. 40-A e o § 7.º ao art. 65 da Resolução Legislativa n. 469, de 19 de março de 2010, que dispõe sobre o Regimento Interno da Assembleia Legislativa do Estado do Amazonas.
@@ -36,5 +34,3 @@ RESOLUÇÃO LEGISLATIVA:
 **§ 7.º** Aplicam-se ao Plenário as disposições relacionadas às reuniões virtuais no âmbito das Comissões Técnicas, nos termos do art. 40-A deste Regimento Interno, conforme regulamentação da Mesa Diretora.” (NR).
 
 **Art. 3.º** Esta Resolução entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

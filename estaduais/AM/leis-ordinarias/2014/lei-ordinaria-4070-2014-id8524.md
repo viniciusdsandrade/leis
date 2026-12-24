@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.070, de 04 de agosto de 2014
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 4070 de 04/08/2014
 
 DISPÕE sobre a obrigatoriedade das empresas públicas e privadas do Estado do Amazonas incluir em seus impressos de divulgação de shows, eventos, produtos e serviços mensagens de teor de preservação ambiental e dá outras providências.
@@ -46,5 +44,3 @@ d) cassação do alvará de funcionamento da empresa, a partir da quarta autuaç
 **Art. 6º** - A partir da data de publicação desta lei as empresas terão o prazo de 90 (noventa) dias para se adequar ao que ela determina, não podendo nenhum de seus impressos que tratam o §1° do artigo 1º serem confeccionados em desconformidade, assim como os impressos que tratam o § 2° do artigo 1º devidamente substituídos ou adaptados.
 
 **Art. 7º** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

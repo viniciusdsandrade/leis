@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.829, de 30 de dezembro de 1987
 
-PODER LEGISLATIVO
-
 LEI Nº 1829 de 30/12/1987
 
 DISPÕE sobre a organização do Tribunal de Contas dos Municípios. (\*) REPRODUZIDO D. Of. nº 26415, de 04.02.88

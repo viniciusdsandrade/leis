@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA
-
 LEI NQ 599 , DE 19 DE DEZEMBRO DE 1994.
 
 Modifica e acrescenta disposi tivos à Lei nQ 473, de 12 de a b r i l de 1993.

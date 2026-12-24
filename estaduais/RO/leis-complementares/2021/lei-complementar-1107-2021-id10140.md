@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 224 Disponibilização: 12/11/2021 Publicação: 12/11/2021
 
-GOVERNADORIA - CASA CIVIL
-
 LEI COMPLEMENTAR N° 1.107, DE 12 DE NOVEMBRO DE 2021. Altera dispositivos das Leis Complementares n° 620, de 20 de junho de 2011, n° 767, de 4 de abril de 2014 e n° 965, de 20 de dezembro de 2017 e dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei Complementar:
@@ -40,8 +38,6 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa de
 **§ 2°** Os servidores de que trata esta Lei Complementar, quando nomeados ou designados para ocupar cargos de direção superior ou função gratificada no âmbito da Procuradoria Geral do Estado, farão jus ao recebimento da Gratificação de Atividade de Apoio da Procuradoria Geral do Estado - GAAPGE cumulada com os valores de referência do cargo de direção superior ou da função gratificada.
 
 **§ 3°** A Gratificação de Atividade de Apoio da Procuradoria Geral do Estado - GAAPGE não será devida aos servidores que forem cedidos ou removidos a qualquer outro órgão, entidade ou Poder, das esferas federal, Estaduais, Distritais e Municipais.
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=24439902&in… 1/5
 
 **§ 4°** Os servidores que receberem a Gratificação de Atividade de Apoio da Procuradoria Geral do Estado - GAAPGE não farão jus à Gratificação de Atividade Específica de que trata a Lei nº 1.953, de 17 de setembro de 2008.”.
 
@@ -81,8 +77,6 @@ IV - Classe Especial.
 
 **Parágrafo único.** Os Procuradores do Estado nomeados em cargos de Secretário de Estado, Superintendente ou Dirigente máximo de Autarquia ou Fundação, poderão optar pelo subsídio do cargo de Procurador do Estado acrescido de gratificação no percentual definido no inciso I do artigo 6° desta Lei Complementar, a qual correrá por conta do respectivo ente em que for nomeado. ”
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=24439902&in… 2/5
-
 **Art. 3°** Fica criado o auxílio-alimentação, no âmbito da Procuradoria Geral do Estado, aos servidores efetivos e comissionados e Procuradores do Estado em efetivo exercício.
 
 **§ 1°** O auxílio-alimentação será concedido em espécie, incluída em folha de pagamento, no valor máximo de até 5% (cinco por cento) do subsídio de Procurador do Estado de Classe Especial.
@@ -113,7 +107,7 @@ https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web
 
 **Art. 9°** Os valores de referência dos Cargos de Direção Superior e das Funções Gratificadas de que trata o artigo anterior são os constantes no Anexo I da Lei Complementar n° 965, de 20 de dezembro de 2017, ou outra que vier a substituir.
 
-**Art. 10.** Ficam revogadas as tabelas dos Cargos de Direção Superior e Funções Gratificadas da Procuradoria Geral do Estado, constantes dos Anexos II e III da Lei Complementar n° 965, de 20 de dezembro de 2017. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=24439902&in… 3/5
+**Art. 10.** Ficam revogadas as tabelas dos Cargos de Direção Superior e Funções Gratificadas da Procuradoria Geral do Estado, constantes dos Anexos II e III da Lei Complementar n° 965, de 20 de dezembro de 2017.
 
 **Art. 11.** O Anexo II da Lei Complementar n° 620, de 20 de junho de 2011, passa a vigorar conforme o Anexo II desta Lei Complementar.
 
@@ -132,8 +126,6 @@ MARCOS JOSÉ ROCHA DOS SANTOS Governador
 ## ANEXO I
 
 “ANEXO II Tabela de Cargos de Direção Superior da Procuradoria Geral do Estado - PGE CARGO QUANTITATIVO SÍMBOLO Chefe de Gabinete da Procuradoria Geral 1 CDS-15 Diretor 6 CDS-13 Controlador Interno 1 CDS-12 Coordenador 7 CDS-09 Encarregado de proteção de dados 1 CDS-09 Ouvidor 1 CDS-08 Assessor de Segurança Institucional 1 CDS-08 Assessor Especial I do Gabinete da Procuradoria Geral 3 CDS-09 Assessor Especial II do Gabinete da Procuradoria Geral 3 CDS-08 Assessor do Corregedor-Geral 1 CDS-07 Assessor X 1 CDS-10 Assessor VIII 4 CDS-08 Assessor VII 8 CDS-07 Assessor VI 6 CDS-06 Assessor de Diretoria 12 CDS-07 Assistente de Procurador do Estado 6 CDS-05 TOTAL 62
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=24439902&in… 4/5
 
 ## ANEXO III
 
@@ -160,9 +152,3 @@ QUADRO DE CLASSIFICAÇÃO DOS CARGOS CARREIRA: PROCURADOR DO ESTADO
 CATEGORIA FUNCIONAL CLASSE CARGO QUANTIDADE ESPECIAL PROCURADOR SUPERIOR PROCURADOR DO 120 INTERMEDIÁRIA ESTADO INICIAL
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 12/11/2021, às 12:23, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0022023724 e o código CRC 7B166F88.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0020.489389/2021-25 SEI nº 0022023724
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=24439902&in… 5/5

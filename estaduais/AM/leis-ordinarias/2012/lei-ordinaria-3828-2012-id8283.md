@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.828, de 03 de dezembro de 2012
 
-PODER LEGISLATIVO
-
 LEI Nº 3828 de 03/12/2012
 
 DISPÕE sobre a UNIDADE GESTORA DA CIDADE UNIVERSITÁRIA DO AMAZONAS - UG CIDADE UNIVERSITÁRIA, definindo sua finalidade, competência e estrutura organizacional, fixando seu quadro de cargos comissionados, e dá outras providências.

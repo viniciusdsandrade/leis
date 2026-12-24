@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.196, de 09 de abril de 2003
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEIN° 1196 , DE 9 DE ABRIL DE2003.
 
 Autoriza o Estado de Rondônia a desistir dos recursos interpostos e a renunciar ao direito de re correr nas ações judiciais originadas em decorrência das demissões e exonerações veiculadas pelos

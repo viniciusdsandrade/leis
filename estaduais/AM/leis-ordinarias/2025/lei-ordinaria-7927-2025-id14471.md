@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.927, de 18 de novembro de 2025
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.927 DE 18 DE NOVEMBRO DE 2025. ALTERA, na forma que especifica, a Lei Promulgada nº 241, de 31 de março de 2015, que “CONSOLIDA a legislação relativa à pessoa com deficiência no Estado do Amazonas, e dá outras providências”.
 
 A ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
@@ -36,5 +34,3 @@ art. 110-A, com a seguinte redação: “Art. 110-A. Fica criada a Carteira de I
 **§ 5º** A validação de autenticidade da Carteira de Identificação Digital para a Pessoa com Deficiência será através de QR-code e código validador em site disponibilizado para esta função.” (NR)
 
 **Art. 2º** Esta Lei entra em vigor após decorridos 45 (quarenta e cinco) dias da data de sua publicação oficial.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

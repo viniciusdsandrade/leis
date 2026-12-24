@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE ALAGOAS
-
 LEI COMPLEMENTAR NO 13 DE 07 DE JulhO DE 1993 ESTABELECE LIMITES AS DESPESAS COM PESSOAL ATIVO E INATIVO DO ESTADO E ADOTA PROVIDEN CIAS CORRELATAS.
 
 O GOVERNADOR DO ESTADO DE ALAGOAS Faço saber que o Poder Legislativo decreta e eu promulgo a seguinte Lei

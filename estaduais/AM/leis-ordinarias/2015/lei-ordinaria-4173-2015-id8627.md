@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.173, de 04 de maio de 2015
 
-PODER LEGISLATIVO
-
 LEI Nº 4173 de 04/05/2015
 
 DISPÕE sobre a revisão geral anual dos vencimentos e proventos dos servidores públicos ativos e inativos e pensionistas do Tribunal de Contas do Estado do Amazonas, e dá outras providências.

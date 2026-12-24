@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 233 Disponibilização: 26/11/2021 Publicação: 26/11/2021
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.163, DE 25 DE NOVEMBRO DE 2021. Autoriza o Poder Executivo a abrir Crédito Adicional Suplementar por Anulação, até o valor de R$ 744.750,00, em favor da Unidade Orçamentária Superintendência Estadual de Turismo - SETUR.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -37,8 +35,6 @@ CRÉDITO POR ANULAÇÃO REDUZ
 
 SECRETARIA DE ESTADO DO PLANEJAMENTO, 744.750,00 ORÇAMENTO E GESTÃO - SEPOG PROMOVER A GESTÃO DE 13.001.04.126.1015.2064 339040 0100 300.000,00 T.I. 449052 0100 444.750,00
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=24779361&in… 1/2
-
 ## ANEXO II
 
 CRÉDITO ADICIONAL SUPLEMENTAR POR ANULAÇÃO SUPLEMENTA
@@ -46,9 +42,3 @@ CRÉDITO ADICIONAL SUPLEMENTAR POR ANULAÇÃO SUPLEMENTA
 SUPERINTENDÊNCIA ESTADUAL DE TURISMO - 744.750,00 SETUR ASSEGURAR A MANUTENÇÃO 11.004.23.122.1015.2087 339030 0100 15.000,00 ADMINISTRATIVA DA UNIDADE 339039 0100 12.000,00 PROMOVER ATIVIDADES DE 11.004.23.695.2108.2194 APOIO E DIVULGAÇÃO DO 449052 0100 330.000,00 TURISMO DE RO 339039 0100 216.800,00 339014 0100 82.000,00 339033 0100 30.000,00 339030 0100 58.950,00
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 25/11/2021, às 14:40, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0022338487 e o código CRC 658651A5.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.483304/2021-36 SEI nº 0022338487
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=24779361&in… 2/2

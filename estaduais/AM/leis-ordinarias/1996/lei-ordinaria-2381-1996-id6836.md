@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.381, de 15 de março de 1996
 
-PODER LEGISLATIVO
-
 LEI Nº 2381 de 15/03/1996
 
 ALTERA dispositivo da Lei nº 2.330, de 29 de maio de 1995 e dá outras providências.

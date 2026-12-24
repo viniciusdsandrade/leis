@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 84, de 08 de julho de 2010
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI PROMULGADA Nº 84 de 08/07/2010
 
 INSTITUI no Calendário Oficial do Estado do Amazonas o dia 20 de novembro, data de aniversário da morte de Zumbi dos Palmares e Dia Nacional da Consciência Negra, como feriado estadual.
@@ -26,5 +24,3 @@ LEI PROMULGADA:
 **Art. 1º** - Fica instituído no Calendário Oficial do Estado do Amazonas o dia 20 de novembro, data do aniversário da morte de Zumbi dos Palmares e Dia da Consciência Negra, como feriado estadual.
 
 **Art. 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

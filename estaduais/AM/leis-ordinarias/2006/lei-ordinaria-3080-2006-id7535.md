@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.080, de 02 de agosto de 2006
 
-PODER LEGISLATIVO
-
 LEI Nº 3080 de 02/08/2006
 
 DISCIPLINA o desmonte de veículos automotores, a comercialização de peças usadas e recondicionadas, bem como o credenciamento dos estabelecimentos comerciais afins.

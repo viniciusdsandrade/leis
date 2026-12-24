@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 382, de 22 de junho de 2017
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI PROMULGADA N. 382, DE 22 DE JUNHO DE 2017.
 
 DISPÕE sobre a realização em locais públicos de cultos religiosos e dá outras providências.
@@ -35,5 +33,3 @@ LEI PROMULGADA:
 **Art. 4.º** Os cultos, pregações ou cânticos não deverão contrariar a ordem pública, obedecendo sempre à legislação pertinente ao sossego e, ainda, não poderão sofrer quaisquer restrições do Poder Público.
 
 **Art. 5.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444, CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 688, de 22 de fevereiro de 2017
 
-Assembleia Legislativa do Estado de Rondônia
-
 DECRETO LEGISLATIVO N° 688, DE 22 DE FEVEREIRO DE 2017.
 
 Susta os efeitos do art. 19 do Decreto Governamental n° 8.881, de 11 de outubro de 1999, que "Dispõe sobre Cursos e Estágios no Corpo de Bombeiros Militar do Estado de Rondônia e dá outras providências."

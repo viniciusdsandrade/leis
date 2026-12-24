@@ -14,8 +14,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 941, de 16 de dezembro de 2020
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO N. 941, DE 16 DE DEZEMBRO DE 2020.
 
 APROVA a indicação de nomes para a composição do Conselho Curador da Universidade do Estado Amazonas.
@@ -29,5 +27,3 @@ DECRETO LEGISLATIVO:
 ENTIDADE NOME Conselho Estadual de Educação do Amazonas - Titular: Simone de Souza Lima CEE/AM Suplente: Luciana Lima de Brito Cauper Centro da Indústria do Estado do Amazonas - Titular: Luiz Augusto Barreto Rocha CIEAM Suplente: Armando Ennes do Vale Junior Federação das Indústrias do Estado do Titular: Antônio Carlos da Silva Amazonas - FIEAM Suplente: Nelson Azevedo dos Santos Fundação de Amparo à Pesquisa do Estado do Titular: Márcia Perales Mendes Silva Amazonas - FAPEAM Suplente: José Dantas Cyrino Junior Sindicato dos Servidores Públicos Estaduais do Titular: Hélio Braz da Silva Amazonas - SISPEAM Suplente: Cássio Glauber Santos Bernardes
 
 **Art. 2.º** Este Decreto Legislativo entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

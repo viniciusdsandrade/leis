@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.339, de 30 de dezembro de 2008
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3339 de 30/12/2008
 
 DISPÕE sobre a utilização de passagens e prêmios de milhagens aéreas advindas de recursos públicos do Estado do Amazonas, e estabelece outras providências.
@@ -38,5 +36,3 @@ II - 70% (setenta por cento) para locomoção de atletas e técnicos competidore
 **Art. 4.°** Esta Lei entra em vigor na data de sua publicação.
 
 **Art. 5.°** Revogam-se as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

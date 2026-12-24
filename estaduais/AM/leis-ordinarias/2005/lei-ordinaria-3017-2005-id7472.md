@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.017, de 21 de dezembro de 2005
 
-PODER LEGISLATIVO
-
 LEI Nº 3017 de 21/12/2005
 
 DISPÕE sobre a qualificação de pessoas jurídicas de direito privado, sem fins lucrativos, como Organizações da Sociedade Civil de Interesse Público, institui e disciplina o Termo de Parceria no âmbito do Estado do Amazonas e dá outras providências. (Decreto nº 25.761, D.Of. nº 30.829 de 24.03.06, regulamenta esta Lei).

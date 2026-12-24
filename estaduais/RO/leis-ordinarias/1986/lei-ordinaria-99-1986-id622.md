@@ -13,10 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 99, de 24 de abril de 1986
 
-GOVERNO DO ESTADO DE RONDÔNIA
-
-GOVERNADORIA
-
 LEI N2 DE 24 DE ABRIL DE 1986.
 
 Acrescenta itens ao artigo 62, da Lei n^ 86, de 23 de dezembro de 1985, que "Insti. tui a cobrança do Imposto so bre a Propriedade de Veícu los Automotores". V 5

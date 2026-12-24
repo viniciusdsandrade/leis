@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 247 Disponibilização: 16/12/2021 Publicação: 16/12/2021
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.195, DE 16 DE DEZEMBRO DE 2021. Autoriza o Poder Executivo a abrir Crédito Adicional Suplementar por Anulação, até o valor de R$ 566.160,00, em favor da Unidade Orçamentária Secretaria de Estado do Desenvolvimento Econômico - SEDEC.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -46,9 +44,5 @@ CRÉDITO ADICIONAL SUPLEMENTAR POR ANULAÇÃO SUPLEMENTA
 DO DESENVOLVIMENTO 566.160,00 ECONÔMICO - SEDEC INCENTIVO E PROMOÇÃO 11.006.23.661.2000.1002 DO DESENVOLVIMENTO 339039 0100 566.160,00 ECONÔMICO TOTAL R$ 566.160,00
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 16/12/2021, às 12:50, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0022895253 e o código CRC ECA3B2AB.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.552791/2021-94 SEI nº 0022895253
 
 Criado por 50913824291, versão 3 por 02833271204 em 16/12/2021 11:08:32.

@@ -34,5 +34,3 @@ RESOLUÇÃO LEGISLATIVA:
 **Art. 4º** - Estende-se ao 2º VP, SG e 1º Sec., o que determina o art. 2º, da R.L. nº 332, de 10.02.2003, com remuneração equivalente a 20% (vinte por cento) menor.
 
 **Art. 5°** - Esta Resolução entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

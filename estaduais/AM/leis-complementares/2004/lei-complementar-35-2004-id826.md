@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 35, de 13 de setembro de 2004
 
-PODER LEGISLATIVO
-
 LEI COMPLEMENTAR Nº 35/2004 de 13/09/2004
 
 Ementa: MODIFICA dispositivos da Lei Complementar nº 17, de 23 de janeiro de 1997, que dispõe sobre a Divisão e a Organização Judiciária do Estado do Amazonas, bem como sobre o Regime Jurídico da Magistratura e a Organização dos Serviços Auxiliares da Justiça.

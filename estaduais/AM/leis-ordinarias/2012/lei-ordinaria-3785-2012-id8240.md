@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.785, de 24 de julho de 2012
 
-PODER LEGISLATIVO
-
 LEI Nº 3785 de 24/07/2012
 
 DISPÕE sobre o licenciamento ambiental no Estado do Amazonas, REVOGA a Lei n. 3.219, de 28 de dezembro de 2007, e dá outras providências.

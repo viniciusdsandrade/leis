@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Emenda Constitucional nº 18, de 25 de novembro de 1999
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 EMENDA CONSTITUCIONAL N° 18
 
 Dá nova redação ao inciso II do art. 28 da Constituição Estadual.

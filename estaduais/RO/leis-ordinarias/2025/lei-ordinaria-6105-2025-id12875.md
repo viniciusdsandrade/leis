@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 150 Disponibilização: 11/08/2025 Publicação: 11/08/2025
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI N° 6.105, DE 11 DE AGOSTO DE 2025.
 
 Autoriza o Poder Executivo a abrir crédito adicional suplementar por superávit financeiro, em favor da unidade orçamentária Secretaria de Estado de Finanças - Sefin, e abrir crédito adicional suplementar por anulação, em favor da unidade orçamentária Superintendência Estadual de Turismo - Setur, até o valor de R$ 250.000,00.
@@ -41,8 +39,6 @@ MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 CRÉDITO ADICIONAL SUPLEMENTAR POR SUPERÁVIT FINANCEIRO SUPLEMENTA
 
-Lei N° 6.105, DE 11 DE AGOSTO DE 2025. (0063025459) SEI 0035.002890/2025-53 / pg. 1
-
 Fonte Código Especificação Despesa de Valor Recurso SECRETARIA DE ESTADO DE 250.000,00 FINANÇAS - SEFIN ASSEGURAR A MANUTENÇÃO 14.001.04.122.1015.2087 ADMINISTRATIVA DA 339039 2.501.0 250.000,00 UNIDADE TOTAL R$ 250.000,00
 
 ## ANEXO II
@@ -54,11 +50,3 @@ CRÉDITO POR ANULAÇÃO REDUZ Fonte Código Especificação Despesa de Valor Rec
 CRÉDITO ADICIONAL SUPLEMENTAR POR ANULAÇÃO SUPLEMENTA Fonte Código Especificação Despesa de Valor Recurso SUPERINTENDÊNCIA ESTADUAL DE TURISMO - 250.000,00 SETUR PROMOVER ATIVIDADES DE 11.004.23.695.2108.2194 APOIO E DIVULGAÇÃO DO 339014 2.501.0 250.000,00 TURISMO DE RO TOTAL R$ 250.000,00
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 11/08/2025, às 15:04, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-Lei N° 6.105, DE 11 DE AGOSTO DE 2025. (0063025459) SEI 0035.002890/2025-53 / pg. 2
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0063025459 e o código CRC FA659E57.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.002890/2025-53 SEI nº 0063025459
-
-Lei N° 6.105, DE 11 DE AGOSTO DE 2025. (0063025459) SEI 0035.002890/2025-53 / pg. 3

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 352, de 20 de dezembro de 1991
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N9 352 DE 20 DE DEZEMBRO DE 1991.
 
 Autoriza o Poder Executivo a alienar,

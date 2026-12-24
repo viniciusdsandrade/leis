@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.991, de 15 de janeiro de 2014
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3991 de 15/01/2014
 
 DISPÕE sobre a obrigatoriedade do exame biométrico nas escolas estaduais, incluindo exames de vista, ouvido, obesidade e anorexia, e dá outras providências.
@@ -30,5 +28,3 @@ DISPÕE sobre a obrigatoriedade do exame biométrico nas escolas estaduais, incl
 **Parágrafo único.** As escolas especializadas terão que matricular os alunos que tiverem qualquer das deficiências detectadas por meio do exame citado no artigo 1º.
 
 **Art. 5º** - Esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

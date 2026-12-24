@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.723, de 07 de novembro de 1985
 
-PODER LEGISLATIVO
-
 LEI Nº 1723 de 07/11/1985
 
 DISPÕE sobre o Quadro de Pessoal Estatutário da Secretaria para Assuntos Fundiários e Projetos Especiais.

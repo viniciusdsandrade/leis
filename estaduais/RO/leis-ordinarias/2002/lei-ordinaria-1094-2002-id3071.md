@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.094, de 29 de julho de 2002
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEIN° 1094 ,DE 29 DE JULHO DE 2002.
 
 Declara de Utilidade Pública a Loja Maçônica Estudo e Trabalho, de Porto Velho.

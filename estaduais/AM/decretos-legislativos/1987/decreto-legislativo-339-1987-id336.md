@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 339, de 09 de novembro de 1987
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO Nº 339 de 09/11/1987
 
 Ementa:
@@ -32,5 +30,3 @@ DECRETO LEGISLATIVO:
 **Art. 2º** - Fica nomeado o Sr. FERNANDO VITALINO DA SILVA, para exercer o cargo de Interventor Estadual no Município de URUCURITUBA, com a finalidade de restabelecer a normalidade nas finanças municipais.
 
 **Art. 3º** - Este Decreto entrará em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

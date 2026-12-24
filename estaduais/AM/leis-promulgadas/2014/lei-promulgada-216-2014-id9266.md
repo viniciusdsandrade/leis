@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 216, de 28 de novembro de 2014
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI PROMULGADA Nº 216 de 28/11/2014
 
 DISPÕE sobre a prestação de informação da utilidade do IMEI (International Mobile Equipment Identity) (Identificação Internacional de Equipamento Móvel) na nota fiscal, e dá outras providências.
@@ -34,5 +32,3 @@ LEI PROMULGADA:
 **Art. 3.º** O Poder Executivo regulamentará a presente Lei, no prazo de 60 (sessenta) dias, a contar da data da sua publicação.
 
 **Art. 4.º** Esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 200 Disponibilização: 06/10/2021 Publicação: 06/10/2021
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.112, DE 5 DE OUTUBRO DE 2021. Autoriza o Poder Executivo a abrir Crédito Adicional Suplementar por Anulação, até o valor de R$ 235.754,18, em favor da Unidade Orçamentária Fundo Especial do Corpo de Bombeiros Militar do Estado de Rondônia - FUNESBOM.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -37,8 +35,6 @@ CRÉDITO POR ANULAÇÃO REDUZ
 
 REALIZAR PAGAMENTOS 15.014.06.182.1015.2490 DE PROFISSIONAIS 319004 0226 172.006,93 TEMPORÁRIOS 319013 0226 63.747,25
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23489104&in… 1/2
-
 ## ANEXO II
 
 CRÉDITO ADICIONAL SUPLEMENTAR POR ANULAÇÃO SUPLEMENTA
@@ -46,9 +42,3 @@ CRÉDITO ADICIONAL SUPLEMENTAR POR ANULAÇÃO SUPLEMENTA
 ASSEGURAR A MANUTENÇÃO 15.014.06.122.2103.2087 339015 0226 135.754,18 ADMINISTRATIVA DA UNIDADE 339033 0226 100.000,00
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 05/10/2021, às 16:20, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0021145316 e o código CRC E4F5584E.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.385180/2021-24 SEI nº 0021145316
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23489104&in… 2/2

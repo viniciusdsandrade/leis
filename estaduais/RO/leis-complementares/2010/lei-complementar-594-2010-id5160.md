@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI COMPLEMENTAR N° 594, DE 28 DE DEZEMBRO DE 2010. Regulamenta a gratificação pelo exercício cumulativo de cargos ou funções no âmbito do Ministério Público do Estado de Rondônia, criada pelo artigo 117, inciso X, da Lei Complementar n° 93, de 3 de novembro de 1993.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei Complementar:

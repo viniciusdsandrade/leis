@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDONIA
-
 LEI COMPLEMENTAR N° 68, DE 09 DE DEZEMBRO DE 1992. Dispõe sobre o Regime Jurídico dos Servidores Públicos Civis do Estado de Rondônia, das Au tarquias e das Fundações Públi cas Estaduais, e dá outras pro vidências.
 
 O GOVERNADOR DO ESTADO DE RONDONIA , faço saber que a Assembléia Legislativa decreta e eu sanciono a se guinte Lei Complementar:

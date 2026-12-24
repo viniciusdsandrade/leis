@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.284, de 14 de maio de 2026
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 8.284, DE 14 DE MAIO DE 2026.
 
 INCLUI, no Calendário Oficial de Eventos do Estado do Amazonas, as ações e eventos promovidos pela Associação Brasileira de Bares e Restaurantes - Seccional Amazonas (ABRASEL/AM).
@@ -46,5 +44,3 @@ VII – Projeto ABRASEL nas Comunidades, realizado anualmente a partir do mês d
 **Art. 4º** Ficam inseridos no Calendário Oficial de Eventos do Estado do Amazonas os eventos anuais promovidos pela Associação Brasileira de Bares e Restaurantes - Seccional Amazonas (ABRASEL/AM) por esta Lei terá periodicidade anual.
 
 **Art. 5º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

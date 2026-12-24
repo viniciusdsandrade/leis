@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 199 Disponibilização: 09/10/2020 Publicação: 09/10/2020
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 4.873, DE 8 DE OUTUBRO DE 2020.
 
 Autoriza o Poder Executivo a abrir Crédito Adicional Suplementar por Excesso de Arrecadação, até o valor de R$ 1.400.000,00, em favor da Unidade Orçamentária Fundo de Reconstituição de Bens Lesados - FRBL.
@@ -41,12 +39,4 @@ CRÉDITO ADICIONAL SUPLEMENTAR POR EXCESSO DE ARRECADAÇÃO SUPLEMENTA Fonte Có
 
 CRÉDITO SUPLEMENTAR POR EXCESSO DE ARRECADAÇÃO EXCESSO Fonte de Código Especificação Tipo Valor Recurso MULTAS PREVISTAS NA LEGISLAÇÃO SOBRE DEFESA DOS 19100411 A 0249 1.400.000,00 DIREITOS DIFUSOS - PRINCIPAL TOTAL R$ 1.400.000,00
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=15639956&in… 1/2
-
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 09/10/2020, às 09:22, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0013963630 e o código CRC DB199C07.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.346865/2020-74 SEI nº 0013963630
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=15639956&in… 2/2
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 09/10/2020, às 09:22, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.

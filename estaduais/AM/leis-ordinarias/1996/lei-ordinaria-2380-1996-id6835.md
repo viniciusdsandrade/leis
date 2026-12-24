@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.380, de 01 de março de 1996
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2380 de 01/03/1996
 
 ALTERA a redação do inciso VII, do artigo 19 e alínea “a” do artigo 34, da Lei nº 1.939, de 27 de dezembro de 1989 e dá outras providências.
@@ -36,5 +34,3 @@ a) deixar de cumprir as disposições dos incisos II, III, IV, VI e VII do art. 
 **Art. 3º** - Acrescenta a alínea “h” ao art 7º da Lei de que trata o art. 3º, com a seguinte redação: “Art. 7º - ................................................................................. ................................................................................. h - promovam atividades ligadas à indústria do turismo”.
 
 **Art. 4º** - Revogadas as disposições em contrario, esta lei entra em vigor nesta data, passando a produzir seus efeitos a partir da publicação no Diário Oficial do Estado.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

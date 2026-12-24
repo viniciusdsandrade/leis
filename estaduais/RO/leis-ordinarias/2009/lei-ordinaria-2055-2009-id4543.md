@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 2.055, de 14 de abril de 2009
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 LEI N° 2.055, DE 14 ABRIL DE 2009.
 
 Dispõe sobre o oferecimento obri gatório de máquinas bloqueadas a sites pornográficos aos menores de 18 anos nos cyber cafés do Estado de Rondônia.

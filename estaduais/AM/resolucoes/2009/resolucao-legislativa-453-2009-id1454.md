@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 453, de 16 de julho de 2009
 
-PODER LEGISLATIVO
-
 RESOLUÇÃO LEGISLATIVA Nº 453/2009 de 16/07/2009
 
 Ementa: INSTITUI o Manual de Cargos de provimento efetivo que especifica, integrantes da Organização Administrativa da Assembleia Legislativa do Estado do Amazonas.

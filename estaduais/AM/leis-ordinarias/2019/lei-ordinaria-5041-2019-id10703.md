@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.041, de 02 de dezembro de 2019
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.041, DE 2 DE DEZEMBRO DE 2019.
 
 INSTITUI o Dia Estadual de Combate à Violência Obstétrica no Estado do Amazonas.
@@ -38,5 +36,3 @@ III – combater a violência obstétrica por meio da difusão de conhecimento, 
 **Art. 4.º** Por ocasião do Dia Estadual de Combate à Violência Obstétrica, o Poder Público poderá, em parceria com entidades, associações e grupos socialmente envolvidos com o tema, efetivar ações de mobilização, campanhas, palestras, debates, encontros, seminários, panfletagens, estudos e outras atividades que visem à divulgação e prevenção da violência obstétrica.
 
 **Art. 5.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

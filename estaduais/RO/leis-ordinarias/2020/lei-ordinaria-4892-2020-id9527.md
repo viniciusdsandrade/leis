@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 4.892, de 27 de novembro de 2020
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 4.892, DE 27 DE NOVEMBRO DE 2020. Institui a Política de Regularização Fundiária de Terras Públicas Rurais e Urbanas pertencentes ao Estado de Rondônia e dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte Lei:
@@ -41,7 +39,7 @@ II - ocupação direta: aquela exercida pelo ocupante e sua unidade familiar;
 
 III - ocupação indireta: aquela exercida somente por interposta pessoa;
 
-IV - exploração direta: atividade econômica em imóvel rural e gerenciada diretamente pelo ocupante com o auxílio de seus familiares, de terceiros, ainda que sejam assalariados ou por meio de pessoa jurídica, cujo capital social ele seja titular majoritário ou integral; https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=16713497&infra\_… 1/10
+IV - exploração direta: atividade econômica em imóvel rural e gerenciada diretamente pelo ocupante com o auxílio de seus familiares, de terceiros, ainda que sejam assalariados ou por meio de pessoa jurídica, cujo capital social ele seja titular majoritário ou integral;
 
 V - exploração indireta: atividade econômica exercida em imóvel rural e gerenciada, de fato ou de direito, por terceiros, que não sejam os requerentes;
 
@@ -77,8 +75,6 @@ XVI - Valor da Terra Nua - VTN: é o valor de mercado do imóvel, nas condiçõe
 
 XVII - a função social é cumprida quando a propriedade atende o aproveitamento racional e adequado, a utilização apropriada dos recursos naturais disponíveis e preservação do meio ambiente, os dispositivos que regulam as relações de trabalho e a exploração que favorece o bem-estar dos proprietários, conforme rege o artigo 186 da Constituição Federal de 1988;
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=16713497&infra\_… 2/10
-
 XVIII - regularização de ocupação em terras públicas na esfera registral: é aquela catalogada nos cartórios de registro de imóveis da comarca competente; e
 
 XIX - regularização de ocupação em terras públicas na esfera ambiental: é aquela que atende a legislação ambiental vigente.
@@ -113,9 +109,7 @@ III - as áreas rurais e urbanas decorrentes de desapropriação, de dação em 
 
 **Parágrafo único.** Após a edição do ato regulamentador disposto no § 6° do artigo 102 da Lei n° 13.465, de 2017, o Governador do Estado, por ato próprio regulamentará no que couber à Regularização Fundiária dessas glebas.
 
-**Art. 8°** O Estado de Rondônia fica autorizado a receber processos administrativos da União, com exceção daqueles que está em tramite processual administrativo findado com cadastro já efetivados, ou em https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=16713497&infra\_… 3/10
-
-fase de discussão judicial (sub-judice) acerca do procedimento administrativo.
+**Art. 8°** O Estado de Rondônia fica autorizado a receber processos administrativos da União, com exceção daqueles que está em tramite processual administrativo findado com cadastro já efetivados, ou em fase de discussão judicial (sub-judice) acerca do procedimento administrativo.
 
 **§ 1°** Os valores a que se referem o caput serão revertidos ao Fundo que trata da Regularização Fundiária.
 
@@ -151,7 +145,7 @@ IX - que a área não tenha sido objeto de auto de infração ambiental, sequer 
 
 X - não haja impugnação legítima de terceiros sobre a área.
 
-**Art. 11.** Preenchidos os requisitos previstos no artigo 10 desta Lei, o órgão responsável pela regularização fundiária, regularizará as áreas ocupadas mediante alienação. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=16713497&infra\_… 4/10
+**Art. 11.** Preenchidos os requisitos previstos no artigo 10 desta Lei, o órgão responsável pela regularização fundiária, regularizará as áreas ocupadas mediante alienação.
 
 **§ 1°** Serão regularizadas as ocupações de áreas não superiores a 2.500 ha (dois mil e quinhentos hectares).
 
@@ -181,7 +175,7 @@ X - não haja impugnação legítima de terceiros sobre a área.
 
 **§ 4°** Na hipótese de inexistirem parâmetros para a definição do valor da terra nua na forma de que trata o § 1° deste artigo, a administração pública utilizará como referência; avaliações de preços produzidas, preferencialmente por entidades públicas, justificadamente.
 
-**§ 5°** Será acrescido no valor de VTN, o valor de custo do georreferenciamento, desde que esteja certificado e tenha sido elaborado por empresa pública ou contratada para este fim. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=16713497&infra\_… 5/10
+**§ 5°** Será acrescido no valor de VTN, o valor de custo do georreferenciamento, desde que esteja certificado e tenha sido elaborado por empresa pública ou contratada para este fim.
 
 **Art. 15.** Os requisitos para a regularização fundiária dos imóveis de que trata esta Lei serão verificados por meio de vistoria prévia in loco, em imóveis acima de 04 (quatro) módulos fiscais, a ser realizada pelo órgão responsável pela regularização fundiária do Estado.
 
@@ -210,8 +204,6 @@ X - não haja impugnação legítima de terceiros sobre a área.
 **§ 1°** O procedimento de doação deverá ser instruído pelo Município com os seguintes documentos, além de outros que poderão ser exigidos em regulamento, expedido pelo órgão responsável pela regularização fundiária do Estado:
 
 I - pedido de doação devidamente fundamentado e assinado pelo Prefeito;
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=16713497&infra\_… 6/10
 
 II - comprovação das condições de ocupação;
 
@@ -253,7 +245,7 @@ VIII - vistoria obrigatória nos imóveis acima de 04 (quatro) módulos fiscais.
 
 **§ 2°** O requerente poderá enviar documentos, via e-mail ou outra forma eletrônica.
 
-**§ 3°** O Estado e o órgão responsável pela regularização fundiária do Estado, disponibilizarão o acesso externo do Sistema Eletrônico de Informações - SEI ao beneficiário para acompanhamento do processo. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=16713497&infra\_… 7/10
+**§ 3°** O Estado e o órgão responsável pela regularização fundiária do Estado, disponibilizarão o acesso externo do Sistema Eletrônico de Informações - SEI ao beneficiário para acompanhamento do processo.
 
 **§ 4°** O processo administrativo de regularização fundiária será disciplinado através de Decreto do Poder Executivo Estadual que regulamentará, inclusive, a sua tramitação, prazos, etapas e conclusões no órgão responsável pela política fundiária.
 
@@ -284,8 +276,6 @@ Decreto do Poder Executivo Estadual.
 **§ 3°** O perímetro da área poderá ser alterado no cartório em caso de comprovação do erro ocorrido na demarcação, desde que seja georreferenciada e certificada pelo Órgão Responsável pela Regularização Fundiária do Estado, assim como o devido registro do imóvel no Cadastro Ambiental Rural - CAR.
 
 **§ 4°** A cláusula de inalienabilidade vigorará pelo período de 10 (dez) anos, contados a partir de sua assinatura.
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=16713497&infra\_… 8/10
 
 **§ 5°** Fica instituído o Cadastro Rural do Estado de Rondônia e sua estatística imobiliária, objetivando:
 
@@ -321,14 +311,6 @@ Palácio do Governo do Estado de Rondônia, em 27 de novembro de 2020, 133° da 
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 30/11/2020, às 11:31, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 30/11/2020, às 11:31, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do
 
 Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0014920552 e o código CRC 50BCD64B.
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=16713497&infra\_… 9/10
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0064.306845/2019-80 SEI nº 0014920552
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=16713497&infra… 10/10

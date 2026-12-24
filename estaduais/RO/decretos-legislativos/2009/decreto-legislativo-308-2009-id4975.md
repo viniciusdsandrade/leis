@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 308, de 23 de fevereiro de 2010
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 308, DE 23 DE FEVEREIRO DE 2010.
 
 Determina a realização de consulta plebiscitária referente à criação do Município de Nova Califórnia.

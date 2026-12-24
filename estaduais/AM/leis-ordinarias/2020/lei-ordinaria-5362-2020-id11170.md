@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.362, de 29 de dezembro de 2020
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.362, DE 29 DE DEZEMBRO DE 2020.
 
 INSTITUI a Campanha Água Mais Vida.
@@ -32,5 +30,3 @@ I – a ampla divulgação, por meio da afixação de cartazes, sobre os benefí
 II – a instalação de pontos para a oferta de água, como bebedouros e filtros.
 
 **Art. 3.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

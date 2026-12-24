@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.271, de 10 de janeiro de 1994
 
-PODER LEGISLATIVO
-
 LEI Nº 2271 de 10/01/1994
 
 DISPÕE sobre o regime jurídico peculiar dos funcionários da Polícia Civil do Estado do Amazonas - Estatuto do Policial Civil e dá outras providências. (VETO PARCIAL nº 01- Vetado o § 6º do art. 2º). (ERRATA - D.Of. nº 27.959 de 31.05.94).

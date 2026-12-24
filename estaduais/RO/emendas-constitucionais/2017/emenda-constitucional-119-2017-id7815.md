@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Emenda Constitucional nº 119, de 16 de fevereiro de 2017
 
-Assembleia Legislativa do Estado de Rondônia
-
 EMENDA CONSTITUCIONAL N° 119/2017
 
 Acrescenta os parágrafos 4° e 5° ao art. 127 da Constituição do Estado de Rondônia.

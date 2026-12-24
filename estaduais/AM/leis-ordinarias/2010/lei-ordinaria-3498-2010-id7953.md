@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.498, de 19 de abril de 2010
 
-PODER LEGISLATIVO
-
 LEI Nº 3498 de 19/04/2010
 
 DISPÕE sobre o ingresso na Polícia Militar do Amazonas, e dá outras providências. (De autoria do Poder Executivo)

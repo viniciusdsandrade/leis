@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 34, de 14 de fevereiro de 1992
 
-PODER LEGISLATIVO
-
 LEI PROMULGADA Nº 34 de 14/02/1992
 
 INSTITUI o Plano de Cargos e Vencimentos da Assembléia Legislativa, e dá outras providências.

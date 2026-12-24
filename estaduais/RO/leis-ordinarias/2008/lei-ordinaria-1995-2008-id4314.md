@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.995, de 11 de dezembro de 2008
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEIN° 1995 , DE 11 DE DEZEMBRO DE 2008.
 
 Estabelece o início do ano letivo para o primeiro dia útil do mês de março.

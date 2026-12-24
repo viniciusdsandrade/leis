@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.735, de 21 de agosto de 2025
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.735, DE 21 DE AGOSTO DE 2025.
 
 ALTERA a Lei nº 6.386, de 2 de agosto de 2023, que dispõe sobre a vedação de vinculação do Poder Público Estadual a pessoa física ou jurídica condenada por crime cibernético ou matéria falsa, na forma que especifica.
@@ -32,5 +30,3 @@ DECRETA:
 **Art. 2º** Fica criado o art. 1º-A da Lei nº 6.386, de 2 de agosto de 2023, que passa a vigorar com a seguinte redação: “Art. 1º-A. O Poder Executivo poderá regulamentar esta Lei, especialmente no tocante à fiscalização, abertura de canais de denúncias nos órgãos públicos estaduais, compartilhamento de informações sobre os atos ilícitos entre órgãos públicos de diferentes níveis da Federação, e outros aspectos que tornem efetiva a identificação de responsáveis e a coibição das práticas delituosas de produção, divulgação ou compartilhamento de informação ou notícia falsa.” (NR)
 
 **Art. 3º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

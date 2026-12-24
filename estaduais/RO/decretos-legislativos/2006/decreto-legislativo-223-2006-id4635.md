@@ -15,8 +15,6 @@ baixado_em: 2026-10-15
 
 Autor~\_- \_\_H~d.P..-~ -6te no\_f1.~1:. de \_~'f[\_J\_J~ \_\_J~Çi
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 223, DE 20 DE DEZEMBRO DE 2006.
 
 Concede o título honorífico de Cidadão do Estado de Rondônia ao médico veterinário Fernando José Soares Neto.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.209, de 23 de abril de 2026
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 8.209, DE 23 DE ABRIL DE 2026.
 
 DISPÕE sobre a inclusão, no Calendário Oficial de Eventos do Estado do Amazonas, o aniversário da Cidade de Barreirinha, comemorado no dia 9 de junho.
@@ -26,5 +24,3 @@ DECRETA:
 **Art. 1º** Fica incluído no Calendário Oficial de Eventos do Estado do Amazonas o aniversário da Cidade de Barreirinha, a ser comemorado anualmente no dia 9 de junho.
 
 **Art. 2º** Esta Lei entra em vigor na data da sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

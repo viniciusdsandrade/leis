@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.830, de 03 de outubro de 2003
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2830 de 03/10/2003
 
 AUTORIZA o pagamento de indenizações a policiais civis e militares e a bombeiros militares, ou a seus dependentes legais, nas formas e condições que especifica. (Decreto nº 24.595 – D.Of. nº 30.472 de 29.09.04 – Regulamenta esta Lei)
@@ -32,5 +30,3 @@ II - R$ 100.000,00 (cem mil reais) em caso de morte do servidor, pagos aos seus 
 **Art. 3.º** - O Poder Executivo regulamentará, no prazo de noventa dias, a presente Lei.
 
 **Art. 4.º** - Revogadas as disposições em contrário, esta Lei entra em vigor na data de sua publicação, operando efeitos a contar de 1.º de setembro de 2.003.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

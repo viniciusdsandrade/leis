@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.013, de 14 de dezembro de 2005
 
-PODER LEGISLATIVO
-
 LEI Nº 3013 de 14/12/2005
 
 DISPÕE sobre o Plano de Cargos, Carreiras e Remuneração da esfera administrativa da Assembléia Legislativa do Estado do Amazonas e dá outras providências.

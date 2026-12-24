@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.387, de 08 de janeiro de 2021
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.387, DE 8 DE JANEIRO DE 2021.
 
 INSTITUI o Dia Estadual de Ações contra a Obesidade.
@@ -38,5 +36,3 @@ III – eventos com celebridades e esportistas em destaque.
 **Art. 4.º** O Poder Executivo regulamentará esta Lei no que couber.
 
 **Art. 5.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

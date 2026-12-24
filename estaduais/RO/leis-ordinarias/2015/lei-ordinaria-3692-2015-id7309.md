@@ -43,8 +43,6 @@ GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA MENSAGEM N. 320 , DE 14 DE DEZEMBRO 
 
 **Art. 178-A.** As empresas concessionárias, permissionárias ou autoritárias de transporte rodoviário intermunicipal que, efetivamente, concederem a gratuidade nos termos do artigo 3° da Lei n° 1.307, de 15 de janeiro de 2004, poderão utilizar na apuração de ICMS de sua responsabilidade, crédito outorgado equivalente ao valor do benefício concedido, na forma estabelecida em regulamento próprio a ser expedido pelo Governo do Estado de Rondônia no prazo máximo de 60 (sessenta) dias, contados a partir de 1° de janeiro de 2016. Sem adentrar no mérito da matéria, verifica-se, preliminarmente, que a Emenda Parlamentar insere dispositivo no corpo principal da Lei n. 688, de 1996, utilizando-se de numeração preexistente, o que caracteriza impropriedade formal de caráter relevante. Não fosse apenas por isso, ainda, sob o aspecto formal, o texto trata da concessão de benefício fiscal, matéria disposta em capitulo diverso da localização proposta no texto legal. Ante o exposto, e analisando o texto contestado, outra medida não cabe a essa Digna Casa Legislativa, senão reconhecer que a Emenda apresentada não atende às exigências preliminares de natureza formal de caráter relevante, não podendo, portanto, prosperar, razão pela qual não cabe outra medida senão vetar parcialmente o Projeto em comento. Certo de ser honrado com a elevada compreensão de Vossas Excelências e, consequentemente, com a pronta aprovação do mencionado veto parcial, antecipo sinceros agradecimentos pelo imprescindível apoio, subscrevendo-me com especial estima e consideração. CONFÚCIO AIRES MOURA Governador
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N. 3.692, DE 14 DE DEZEMBRO DE 2015. Acrescenta, altera e revoga dispositivos da Lei n. 688, de 27 de dezembro de 1996, que instituiu o Imposto sobre Operações relativas à Circulação de Mercadorias e sobre Prestação de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação - ICMS.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -62,8 +60,6 @@ XIV - solidariamente, a pessoa que tenha interesse comum na situação que const
 **§ 1º.** Os Auditores Fiscais de Tributos Estaduais, incumbidos de realizar tarefas de fiscalização devem:
 
 PUBLICADO NO DIARIO OFICIA Nº. 2842 DO DIA 14/12/2015
-
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
 
 I - identificar-se através de documento de identidade funcional;
 
@@ -90,8 +86,6 @@ b) estando comprovado o recebimento dos documentos fiscais, deixá-los de consta
 c) de qualquer forma praticar ou deixar de praticar ato de sua competência, desde que fique comprovado que havia recebido o documento fiscal ou detinha a informação de interesse do fisco.
 
 **§ 3º.** Considera-se contabilista o contador, o técnico em contabilidade e o responsável pela escrituração fiscal da empresaạẠạ
-
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
 
 Art. 59-C..
 
@@ -209,8 +203,6 @@ XIV - solidariamente, a pessoa que tenha interesse comum na situação que const
 
 **Art. 60.** A fiscalização e orientação fiscal sobre o imposto competem, vinculada e exclusivamente, à Coordenadoria da Receita Estadual, através do corpo funcional de Auditores Fiscais de Tributos Estaduais lotados e em exercício nas suas unidades, reservando-se ao Coordenador Geral da Receita Estadual o relacionamento e tomada de decisões junto aos órgãos e entidades da administração pública federal, estadual e municipal, direta e indireta.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 **§ 1º.** Os Auditores Fiscais de Tributos Estaduais incumbidos de realizar tarefas de fiscalização devem:
 
 I - identificar-se através de documento de identidade funcional;
@@ -236,8 +228,6 @@ a) constar na escrituração fiscal ou informar ao fisco dados ou valores diverg
 b) estando comprovado o recebimento dos documentos fiscais, deixá-los de constar na escrituração fiscal ou declaração ao fisco;
 
 c) de qualquer forma praticar ou deixar de praticar ato de sua competência, desde que fique comprovado que havia recebido o documento fiscal ou detinha a informação de interesse do fisco.
-
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
 
 **§ 3º.** Considera-se contabilista o contador, o técnico em contabilidade e o responsável pela escrituração fiscal da empresaạẠạ
 

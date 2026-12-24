@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 133, de 13 de outubro de 1986
 
-GOVERNADORIA
-
 LEI N^ 133 DE 13 DE OUTUBRO DE 1986.
 
 Cria as Comarcas de
@@ -44,8 +42,6 @@ b), um (1) oficial contador, partidor e avaliador;
 <t
 
 & .V
-
-GOVERNADORIA
 
 c) um (1) oficial depositário público.
 

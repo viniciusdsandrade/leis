@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.332, de 13 de janeiro de 2025
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.332, DE 13 DE JANEIRO DE 2025.
 
 DISPÕE sobre a valorização e promoção de produtos da Região Amazônica com Indicação Geográfica, reconhecidos pelo Instituto Nacional da Propriedade Industrial (INPI).
@@ -38,5 +36,3 @@ DECRETA:
 **Art. 7º** O Poder Executivo poderá estabelecer parcerias com instituições de pesquisa e desenvolvimento para promover a inovação e aprimoramento dos processos produtivos dos produtos com Indicação Geográfica.
 
 **Art. 8º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

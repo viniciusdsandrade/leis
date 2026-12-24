@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 172 Disponibilização: 12/09/2024 Publicação: 12/09/2024
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.871, DE 12 DE SETEMBRO DE 2024. Autoriza o Poder Executivo a abrir crédito adicional suplementar por superávit financeiro, até o valor de R$ 3.568.517,27, e crédito adicional suplementar por excesso de arrecadação, até o valor de R$ 790.332,03, em favor da unidade orçamentária Secretaria de Estado da Justiça - Sejus.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -62,7 +60,3 @@ OUTRAS TRANSFERÊNCIAS DE 24149901 CONVÊNIOS DA UNIÃO E DE A 1.700.0 726.399,7
 SUAS ENTIDADES - PRINCIPAL
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 12/09/2024, às 14:09, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0052788510 e o código CRC 694EE7D5.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.000773/2024-74 SEI nº 0052788510

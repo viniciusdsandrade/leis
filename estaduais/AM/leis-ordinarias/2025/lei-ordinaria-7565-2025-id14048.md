@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.565, de 11 de junho de 2025
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.565, DE 11 DE JUNHO DE 2025. DISPÕE sobre a inserção obrigatória de mensagem de prevenção e cuidado com a saúde mental nas faturas do mês de setembro emitidas pela concessionária Energia Elétrica do Estado do Amazonas.
 
 A ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
@@ -32,5 +30,3 @@ II – destacar a importância do cuidado com a saúde mental;
 III – informações sobre contatos públicos para se buscar ajuda.
 
 **Art. 3º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

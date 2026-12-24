@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.594, de 28 de janeiro de 2000
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2594 de 28/01/2000
 
 DISPÕE sobre a aplicação de recursos em pesquisas e desenvolvimento pelas empresas de produção de bens e serviços de informática beneficiadas com incentivos fiscais do Estado, e dá outras providências.
@@ -28,5 +26,3 @@ DISPÕE sobre a aplicação de recursos em pesquisas e desenvolvimento pelas emp
 **Art. 2º** - As empresas de produção de bens e serviços de informática de que trata o artigo anterior, deverão observar os atos normativos e procedimentos administrativos federais quando da aplicaçào dos recursos em pesquisas e desenvolvimento a que se refere esta Lei.
 
 **Art. 3º** - Revogadas as disposições em contrário, esta Lei entra em vigor na data de sua publicaçào.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

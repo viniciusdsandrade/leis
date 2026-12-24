@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.943, de 23 de fevereiro de 2005
 
-PODER LEGISLATIVO
-
 LEI Nº 2943 de 23/02/2005
 
 MODIFICA o artigo 4° da Lei n° 2.939, de 30 de dezembro de 2004, e dá outras providências. (Reproduzida no D.Of. nº 30.574 de 09.03.05)

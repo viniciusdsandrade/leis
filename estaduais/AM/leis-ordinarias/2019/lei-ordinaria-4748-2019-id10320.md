@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.748, de 03 de janeiro de 2019
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.748, DE 3 DE JANEIRO DE 2019.
 
 DISPÕE sobre a vacinação domiciliar às pessoas com deficiência motora, multideficiência profunda com dificuldade de locomoção, doenças incapacitantes e degenerativas, e dá outras providências.
@@ -42,5 +40,3 @@ II - pessoa com multideficiência profunda: qualquer pessoa com deficiência mot
 **Art. 3.º** O Poder Executivo regulamentará esta Lei no prazo de 60 (sessenta) dias a contar da data de sua publicação.
 
 **Art. 4.º** Esta Lei entra em vigor na data da sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444 www.ale.am.gov.br

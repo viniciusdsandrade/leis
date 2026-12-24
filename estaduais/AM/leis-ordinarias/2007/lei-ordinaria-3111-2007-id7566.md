@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.111, de 02 de janeiro de 2007
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3111 de 02/01/2007
 
 CONCEDE pensão especial ao compositor FRANCISCO FERREIRA DA SILVA.
@@ -30,5 +28,3 @@ CONCEDE pensão especial ao compositor FRANCISCO FERREIRA DA SILVA.
 **Art. 3.°** As despesas decorrentes da execução desta lei correrão à conta das dotações específicas consignadas no Orçamento do Poder Executivo Estadual.
 
 **Art. 4.°** Esta lei entra em vigor na data de sua publicação, operando efeitos financeiros a partir de 1° de janeiro de 2007.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

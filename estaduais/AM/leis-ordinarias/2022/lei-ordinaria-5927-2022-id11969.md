@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.927, de 14 de junho de 2022
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.927, DE 14 DE JUNHO DE 2022.
 
 DISPÕE sobre normas preventivas quanto ao abandono involuntário de menores no interior dos veículos nos estacionamentos públicos ou privados.
@@ -36,5 +34,3 @@ DECRETA:
 **Art. 5º** Os estabelecimentos terão prazo de 90 (noventa) dias para se adequar a presente Lei.
 
 **Art. 7º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

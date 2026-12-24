@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.385, de 11 de abril de 1996
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2385 de 11/04/1996
 
 AUTORIZA o Chefe do Poder Executivo a alienar o imóvel que menciona para fins que especifica, e dá outras providências.
@@ -28,5 +26,3 @@ Parágrafo Único - É condição de eficácia e validade da alienação ora aut
 **Art. 2º** - O preço e condições de pagamento do imóvel objeto de alienação de que trata esta lei é o constante do Processo nº 6.337/95-1/GAGOV.
 
 Art. 4º- Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

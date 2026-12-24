@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 724, de 03 de julho de 2013
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI COMPLEMENTAR N. 724 , DE 03 DE JULHO DE 2013.
 
 Vincula o Conselho Estadual de Entorpecentes - CONEN à Secretaria de Estado de Justiça - SEJUS, dispõe sobre os recursos do FESPREN e dá outras providências.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.905, de 26 de maio de 2022
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.905, DE 26 DE MAIO DE 2022.
 
 INSTITUI o Dia do Trabalhador Portuário Avulso do Estado do Amazonas, a ser comemorado anualmente.

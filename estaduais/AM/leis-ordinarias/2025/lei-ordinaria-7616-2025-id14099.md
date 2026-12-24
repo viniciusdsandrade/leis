@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.616, de 02 de julho de 2025
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.616, DE 2 DE JULHO DE 2025.
 
 INSTITUI o Dia dos Profissionais da Educação Infantil.
@@ -38,5 +36,3 @@ IV – estimular a realização de atividades educativas e culturais que envolva
 **Art. 3º** O Poder Executivo poderá, em colaboração com instituições de ensino, organizações não governamentais e outras entidades, promover eventos e campanhas alusivas ao Dia dos Profissionais da Educação Infantil, como palestras, seminários, oficinas e atividades culturais.
 
 **Art. 4º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 LEI N° 884, DE 03 DE JANEIRO DE 2000. Acrescenta Parágrafo único ao artigo 2° da Lei n° 846, de 10 de novembro de 1999.
 
 O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RONDÔNIA, Faço saber que a Assembléia Legislativa do Estado de Rondônia decretou, o Governador do Estado de Rondônia sancionou, e eu Silvernani Santos, Presidente da Assembléia, nos termos dos §§ 3° e 7º, do Art. 42 da Constituição Estadual, promulgo a seguinte Lei:

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.013, de 24 de março de 2014
 
-PODER LEGISLATIVO
-
 LEI Nº 4013 de 24/03/2014
 
 ALTERA, na forma que especifica, a Lei n. 2.750, de 23 de setembro de 2002, e dá outras providências.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 316, de 05 de abril de 2002
 
-PODER LEGISLATIVO
-
 RESOLUÇÃO LEGISLATIVA Nº 316/2002 de 05/04/2002
 
 Ementa: AUTORIZA a regularização junto ao Fisco Federal das parcelas acessórias correlatas ao Imposto de Renda de Pessoal Física, nos termos que especifica e dá outras providências.

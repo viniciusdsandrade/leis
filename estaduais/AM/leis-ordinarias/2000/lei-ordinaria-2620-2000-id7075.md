@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.620, de 04 de dezembro de 2000
 
-PODER LEGISLATIVO
-
 LEI Nº 2620 de 04/12/2000
 
 CRIA o Fundo Especial do Tribunal de Justiça do Estado do Amazonas – FUNETJ, modifica Lei n.º 2.429/96 e dá outras providências.

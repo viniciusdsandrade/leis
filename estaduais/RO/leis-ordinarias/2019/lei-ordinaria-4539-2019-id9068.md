@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa de
 
 **Art. 2°.** VETADO.
 
-**Art. 3°.** Esta Lei entra em vigor na data de sua publicação. Palácio do Governo do Estado de Rondônia, em 22 de julho de 2019, 131° da República. MARCOS JOSÉ ROCHA DOS SANTOS Governador sei! Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 23/07/2019, às 16:34, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e assinatura seus §§ 1° e 2°, do Decreto n° 21.794, de 5 Abril de 2017. eletronica A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 6941098 e o código CRC 95CE734C. Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0005.288309/2019-90 SEl n° 6941098
+**Art. 3°.** Esta Lei entra em vigor na data de sua publicação. Palácio do Governo do Estado de Rondônia, em 22 de julho de 2019, 131° da República. MARCOS JOSÉ ROCHA DOS SANTOS Governador sei! Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 23/07/2019, às 16:34, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e assinatura seus §§ 1° e 2°, do Decreto n° 21.794, de 5 Abril de 2017. eletronica  Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0005.288309/2019-90 SEl n° 6941098
 
 Autor CASSiR MULETA D.O. n° 181 de 26/09/19 Assembleia Legislativa do Estado de Rondônia.
 

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 395, de 20 de novembro de 2007
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI COMPLEMENTAR N° 395 , DE 20 DE NOVEMBRO DE 2007.
 
 Dá nova redação ao § 3o do art. 61 do Código de Organização e Divisão Judiciária do Estado de Rondônia, instituído pela Lei Complementar n° 94, de 3 de dezembro de 1993.

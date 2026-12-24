@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 98 Disponibilização: 27/05/2025 Publicação: 27/05/2025
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI N° 6.043, DE 27 DE MAIO DE 2025.
 
 Altera os incisos I e II do § 3° do artigo 10 da
@@ -46,11 +44,3 @@ Rondônia, 27 de maio de 2025; 204° da Independência e 137° da República.
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 27/05/2025, às 11:35, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-Lei N° 6.043, DE 27 DE MAIO DE 2025. (0060281604) SEI 0005.002373/2025-31 / pg. 1
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0060281604 e o código CRC 424C249F.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.002373/2025-31 SEI nº 0060281604
-
-Lei N° 6.043, DE 27 DE MAIO DE 2025. (0060281604) SEI 0005.002373/2025-31 / pg. 2

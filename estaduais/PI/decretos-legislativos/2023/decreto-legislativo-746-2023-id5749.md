@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 746, de 08 de agosto de 2023
 
-PROPOSIÇÃO 2023/SEGOV-PI/SGI/PROTO-ALEPI-SEGOV Teresina/PI, 10 de
-
 DECRETO LEGISLATIVO Nº 746 DE 08 DE AGOSTO DE 2023 Dispõe sobre a atribuição do Título de Cidadão Honorário Piauiense a Juan Carlos Cisneros Martinez.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ, Faço saber que o Poder Legislativo, nos termos dos artigos 27, V “g” do Regimento Interno, aprovou e eu, em obediência ao disposto no art. 19, VI, “j” do mesmo Regimento, promulgo o seguinte:
@@ -28,14 +26,6 @@ DECRETO LEGISLATIVO
 **Art. 3º** Este Decreto Legislativo entra em vigor na data de sua publicação. PALÁCIO PETRÔNIO PORTELLA, em Teresina (PI), 08 de agosto de 2023.
 
 11/08/2023, às 10:02, conforme horário oficial de Brasília, com fundamento
-
-código verificador 8742685 e o código CRC BEB04EE7.
-
-SEI nº 8742685
-
-SEGOV\_Proposição SEGOV-PI/SGI/PROTO-ALEPI-SEGOV 8742685 SEI 00010.007713/2023-80 / pg. 1
-
-EXPEDIENTE 2023/SEGOV-PI/SGI/PROTO-ALEPI-SEGOV Teresina/PI, 10 de
 
 OFÍCIO PRES. SGM Nº 173/2023
 
@@ -54,11 +44,3 @@ Atenciosamente
 (Documento assinado eletronicamente)
 
 11/08/2023, às 10:03, conforme horário oficial de Brasília, com fundamento
-
-código verificador 8749729 e o código CRC 4F73507E.
-
-SEGOV\_Expediente SEGOV-PI/SGI/PROTO-ALEPI-SEGOV 8749729 SEI 00010.007713/2023-80 / pg. 2
-
-SEI nº 8749729
-
-SEGOV\_Expediente SEGOV-PI/SGI/PROTO-ALEPI-SEGOV 8749729 SEI 00010.007713/2023-80 / pg. 3

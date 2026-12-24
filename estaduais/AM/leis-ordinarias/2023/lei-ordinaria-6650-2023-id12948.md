@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.650, de 22 de dezembro de 2023
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.650, DE 22 DE DEZEMBRO DE 2023.
 
 CRIA diretrizes para incentivo ao uso da Terapia Assistida por Animais como tratamento terapêutico complementar.
@@ -38,5 +36,3 @@ DECRETA:
 **Art. 4º** O Poder Executivo poderá regulamentar a presente Lei dentro da sua esfera de competência e no que tange aos seus respectivos órgãos responsáveis.
 
 **Art. 5º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

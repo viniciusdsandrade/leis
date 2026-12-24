@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.554, de 02 de setembro de 1999
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2554 de 02/09/1999
 
 RECONHECE como de UTILIDADE PÚBLICA A ASSOCIAÇÃO DAS DONAS DE CASA DO ESTADO DO AMAZONAS - ADCEA.
@@ -28,5 +26,3 @@ Lei nº 15, de 01 de agosto de 1966.
 **Art. 2º** - Revoga – se as disposições em contrário.
 
 **Art. 3º** - Esta Lei entrara em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

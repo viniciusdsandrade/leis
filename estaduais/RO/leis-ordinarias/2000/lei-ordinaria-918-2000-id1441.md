@@ -69,8 +69,6 @@ v - pela autenticação de cópias de documentos únicos de identidade, CPF ou t
 
 J
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 **§ 1°** - Do valor da arrecadação, mencionada no "caput" deste artigo, poderão ser deduzidos custos de pessoal e materiais necessários à prestação do serviço e respectiva manutenção, até o limite de 10% (dez por cento), conforme detalhamento em planilha fmanceira aprovada pela Corregedoria Geral da Justiça.
 
 **§ 2°** - Os Oficiais de Registro requererão o pagamento do respectivo ressarcimento até o dia 10 (dez) do mês subseqüente, indicando o total de registros de nascimento, assentos de óbito e respectivas certidões, devendo o repasse ser feito pelo Tribunal de Justiça até o dia 20 (vinte) seguinte.

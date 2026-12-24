@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 654, de 16 de fevereiro de 2012
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO Nº 654 de 16/02/2012 Ementa:
 
 APROVA os nomes indicados para compor o Conselho Fiscal da Fundação de Amparo à Pesquisa do Estado do Amazonas - FAPEAM.
@@ -30,5 +28,3 @@ DECRETO LEGISLATIVO:
 CONSELHO FISCAL Rosineide de Melo Roldão Sílvio Jardim de Oliveira Silva Presidente - Titular Suplente José Maria Cruz Severina de Oliveira dos Reis Titular Suplente Silas Guedes de Oliveira Maria de Nazaré Pereira da Silva Titular Suplente
 
 **Art. 2º** - Este Decreto Legislativo entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

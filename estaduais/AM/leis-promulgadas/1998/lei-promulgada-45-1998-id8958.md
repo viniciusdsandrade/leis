@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 45, de 19 de março de 1998
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI PROMULGADA Nº 45 de 19/03/1998
 
 DISPÕE sobre o abono de falta ao serviço do funcionário que doar sangue, cujo ato seja devidamente atestado pela Fundação de Hematologia e Hemoterapia do Amazonas (HEMOAM), e dá outras providências.
@@ -28,5 +26,3 @@ LEI PROMULGADA :
 **Art. 2º** - Acrescente-se, ainda, ao artigo 86, da Lei nº 1.762, de 14 de novembro de 1986 o parágrafo segundo que vigorará com a seguinte redação: “Para os efeitos deste artigo, o funcionário apresentará o atestado no primeiro dia em que retornar ao serviço”.
 
 **Art. 3º** - Esta Lei entrará em vigor na data de sua publicação, revogadas, no entanto, as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

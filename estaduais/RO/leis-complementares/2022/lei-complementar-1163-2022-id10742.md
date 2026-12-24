@@ -79,8 +79,6 @@ V - a mesma documentação prevista nos incisos III, IV, XVI, XXI e XXII do § 2
 
 ANEXO I "ANEXO I-A ÓRGÃOS DE NATUREZA POLÍTICA TABELA 01 GABINETES DAS COMISSÕES PERMANENTES Unidade Política
 
-Lei Complementar N° 1.163, DE 8 DE JUNHO DE 2022. (0029223459) SEI 0005.069570/2022-98 / pg. 3
-
 GABINETES DAS COMISSÕES PERMANENTES Assessor Técnico
 
 **§ 3°** do art. 12-A AT 01-30 isiativ
@@ -777,6 +775,6 @@ IV - assessorar a direção superior da unidade no que tange à comunicação e 
 
 V - articular e acompanhar junto às demais unidades a elaboração de respostas para órgãos externos;
 
-VI - executar outras tarefas correlatas de assessoramento à direção superior." (NR) assinado eletronicamente por Marcos José Rocha dos Santos, Governador, JenRona sei! Documento 08/06/2022, às 13:55, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ assinatura 1° e 2°, do Decreto n° 21.794, de 5 Abril de 2017. eletronica A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0029223459 e o código CRC EC3CCD6C. SEI n° 0029223459 Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo n° 0005.069570/2022-98 SEI 0005.069570/2022-98 / pg. 21
+VI - executar outras tarefas correlatas de assessoramento à direção superior." (NR) assinado eletronicamente por Marcos José Rocha dos Santos, Governador, JenRona sei! Documento 08/06/2022, às 13:55, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ assinatura 1° e 2°, do Decreto n° 21.794, de 5 Abril de 2017. eletronica  SEI n° 0029223459 Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo n° 0005.069570/2022-98 SEI 0005.069570/2022-98 / pg. 21
 
 Lei Complementar N° 1.163, DE 8 DE JUNHO DE 2022. (0029223459)

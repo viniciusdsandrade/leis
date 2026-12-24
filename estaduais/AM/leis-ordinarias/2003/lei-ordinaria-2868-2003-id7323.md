@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.868, de 19 de dezembro de 2003
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2868 de 19/12/2003
 
 MODIFICA dispositivos da Lei n.º 2.827, de 29 de setembro de 2.003, que disciplina o tratamento diferenciado às microempresas de pequeno porte e dá outras providências.
@@ -38,5 +36,3 @@ d) .............................................................................
 Lei n.º 2.827, de 29 de setembro de 2.003, com texto consolidado em face das disposições desta Lei.
 
 **Art. 3.º** - Revogadas as disposições em contrário, esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

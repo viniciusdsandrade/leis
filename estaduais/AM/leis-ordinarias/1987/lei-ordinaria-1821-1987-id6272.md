@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.821, de 11 de dezembro de 1987
 
-PODER LEGISLATIVO
-
 LEI Nº 1821 de 11/12/1987
 
 REAJUSTA os vencimentos, salários, soldos e proventos dos servidores públicos civis e militares: conceder abono salarial. (ERRATA – D.Of. nº 26.389, de 28.12.87). (\*) REPRODUZIDO D.Of. nº 26.402, de 18.01.87.

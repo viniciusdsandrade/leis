@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 60, de 19 de dezembro de 2008
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 60 de 19/12/2008
 
 INSTITUI o “PROGRAMA EDUCATIVO E DE ALIMENTAÇÃO DIFERENCIADA PARA ALUNOS DIABÉTICOS” nas unidades escolares da rede estadual de ensino do Estado do Amazonas.
@@ -44,5 +42,3 @@ LEI PROMULGADA:
 **Art. 6º** - As despesas decorrentes desta lei correrão por conta das dotações orçamentárias existentes, suplementadas se necessárias, ficando facultada suas inclusões nos orçamentos futuros.
 
 **Art. 7º** - Esta lei entrará em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

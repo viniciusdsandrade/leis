@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 221 Disponibilização: 26/11/2024 Publicação: 26/11/2024
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.919, DE 26 DE NOVEMBRO DE 2024. Institui, no âmbito do Ministério Público do Estado de Rondônia, o Programa de Aposentadoria Incentivada - PAI, destinado aos servidores de seu quadro efetivo que preencham os requisitos para a aposentadoria voluntária, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -57,8 +55,6 @@ II - em parcelas mensais, segundo cronograma de desembolso definido na regulamen
 
 **Art. 5°** A indenização instituída nesta Lei não interfere no cálculo dos proventos de aposentadoria a que tiver direito o aderente na forma da legislação.
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=56713784&inf… 1/2
-
 **Art. 6°** Os pedidos de adesão ao Programa de Aposentadoria Incentivada serão classificados pelo recebimento cronológico, observada a apresentação da documentação pertinente e segundo listagem formada a partir de análise do órgão gerenciador, e nesta ordem decididos pelo Procurador-Geral de Justiça.
 
 **Art. 7°** Cabe ao Procurador-Geral de Justiça definir a margem dos recursos orçamentário-financeiros destinados ao custeio do Programa de Aposentadoria Incentivada instituído por esta Lei.
@@ -72,9 +68,3 @@ Palácio do Governo do Estado de Rondônia, em 26 de novembro de 2024, 137° da 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 26/11/2024, às 12:51, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0054945834 e o código CRC F7D76A56.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.005791/2024-08 SEI nº 0054945834
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=56713784&inf… 2/2

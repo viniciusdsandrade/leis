@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.483, de 22 de fevereiro de 2010
 
-PODER LEGISLATIVO
-
 LEI Nº 3483 de 22/02/2010
 
 INSTITUI a Gratificação Médica de Interiorização, no âmbito do Estado do Amazonas. (De autoria do Poder Executivo)

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-Assembleia Legislativa do Estado de Rondônia.
-
 EMENDA CONSTITUCIONAL Nº 154, DE 29 DE JUNHO DE 2022. Revoga o parágrafo único do artigo 20-A da Constituição Estadual.
 
 A MESA DIRETORA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do § 3º do artigo 38 da Constituição do Estado, promulga a seguinte Emenda ao texto Constitucional:

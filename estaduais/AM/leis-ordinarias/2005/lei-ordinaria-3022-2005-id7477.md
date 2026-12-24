@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.022, de 28 de dezembro de 2005
 
-PODER LEGISLATIVO
-
 LEI Nº 3022 de 28/12/2005
 
 ALTERA a Lei n° 2.826, de 29 de setembro de 2003, que regulamenta a Política Estadual de Incentivos Fiscais e Extrafiscais, e dá outras providências. (Republicada no D.Of. nº 30.787 de 23.01.06) (Republicada no D.Of. nº 30.866 de 22.05.06)

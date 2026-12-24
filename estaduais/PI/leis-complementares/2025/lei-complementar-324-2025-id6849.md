@@ -53,8 +53,6 @@ I - 97 (noventa e sete) cargos de Promotor de Justiça de Entrância Final;” (
 
 **Art. 4º** O art. 12, inciso XIII, da Lei Complementar estadual nº 12, de 18 de dezembro de 1993, passa a vigorar com a seguinte redação:
 
-LEI COMPLEMENTAR 324 (0021122239) SEI 00010.014699/2025-32 / pg. 1
-
 “ Art. 12. (...):
 
 XIII - delegar suas funções administrativas, inclusive a ordenação de despesas;” (NR)
@@ -76,9 +74,3 @@ PALÁCIO DE KARNAK, em Teresina (PI), 11 de novembro de 2025.
 (assinado eletronicamente) IVANOVICK FEITOSA DIAS PINHEIRO Secretário de Governo
 
 Documento assinado eletronicamente por RAFAEL TAJRA FONTELES, Governador do Estado do Piauí, em 11/11/2025, às 14:27, conforme horário oficial de Brasília, com fundamento no Cap. III, Art. 14 do Decreto Estadual nº 18.142, de 28 de fevereiro de 2019.
-
-A autenticidade deste documento pode ser conferida no site https://sei.pi.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código verificador 0021122239 e o código CRC 6B9D9684.
-
-Referência: Caso responda este Documento, indicar expressamente o Processo nº SEI nº 0021122239 00010.014699/2025-32
-
-LEI COMPLEMENTAR 324 (0021122239) SEI 00010.014699/2025-32 / pg. 2

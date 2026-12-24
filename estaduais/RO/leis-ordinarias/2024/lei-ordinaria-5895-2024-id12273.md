@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 196 Disponibilização: 17/10/2024 Publicação: 17/10/2024
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.895, DE 17 DE OUTUBRO DE 2024. Autoriza o Poder Executivo a abrir crédito adicional suplementar por excesso de arrecadação, em favor da unidade orçamentária Secretaria de Estado do Planejamento, Orçamento e Gestão - Sepog, e crédito adicional suplementar por anulação, em favor da unidade orçamentária Secretaria de Estado de Obras e Serviços Públicos - Seosp, até o valor de R$ 3.223.066,60.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -68,7 +66,3 @@ CRÉDITO ADICIONAL SUPLEMENTAR POR ANULAÇÃO SUPLEMENTA
 SECRETARIA DE ESTADO DE OBRAS E SERVIÇOS 3.223.066,60 PÚBLICOS - SEOSP REALIZAR A CONSTRUÇÃO 27.001.15.451.2183.1638 449051 1.706.0 3.223.066,60 DE OBRAS PÚBLICAS TOTAL R$ 3.223.066,60
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 17/10/2024, às 15:19, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0053853482 e o código CRC E66DD04C.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.005107/2024-22 SEI nº 0053853482

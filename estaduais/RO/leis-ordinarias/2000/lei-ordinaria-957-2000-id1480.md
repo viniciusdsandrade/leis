@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 957, de 22 de dezembro de 2000
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEIN0 957 ,DE 22 DE DEZEMBRO DE 2000.
 
 Autoriza o Poder Executivo a isentar os comprovadamente carentes na forma da Lei, do pagamento das taxas para emissão da Carteira Nacional de Habilitação.

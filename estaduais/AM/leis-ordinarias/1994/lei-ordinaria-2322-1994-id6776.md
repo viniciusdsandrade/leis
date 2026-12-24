@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.322, de 29 de dezembro de 1994
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2322 de 29/12/1994
 
 CRIA na estrutura do Tribunal de Contas do Estado do Amazonas, Função de Confiança de Assistente Militar e fixa a respectiva Gratificação de Representação e dá outras providências. (ERRATA – D.Of. nº 28.114 de 17.01.95).
@@ -32,5 +30,3 @@ CRIA na estrutura do Tribunal de Contas do Estado do Amazonas, Função de Confi
 **Art. 5º** - As despesas decorrentes desta Lei correrão à conta das dotações orçamentárias próprias do Tribunal de Contas do Estado do Amazonas.
 
 **Art. 6º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.532, de 28 de dezembro de 2017
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.532, DE 28 DE DEZEMBRO DE 2017.
 
 AUTORIZA o Poder Executivo a conceder isenção do IPVA para os veículos empregados na prestação de serviço de transporte coletivo público e urbano convencional de passageiros no Município de Manaus.
@@ -30,5 +28,3 @@ DECRETA:
 **Art. 2.º** Fica o Poder Executivo autorizado a expedir normas regulamentares para a obtenção do benefício de que trata esta Lei.
 
 **Art. 3.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444 www.ale.am.gov.br

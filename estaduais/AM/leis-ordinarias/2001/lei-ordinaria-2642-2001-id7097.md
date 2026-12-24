@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.642, de 18 de abril de 2001
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2642 de 18/04/2001
 
 MODIFICA o artigo 20 da Lei n.0 1.116, de 18 de abril de 1974.
@@ -30,5 +28,3 @@ DECRETA:
 **Parágrafo único** - A antiguidade no posto é contada a partir da data do ato da promoção, ressalvados os casos de desconto de tempo não-computável, de acordo com o Estatuto dos policiais militares e de promoção post-mortem, por bravura e em ressarcimento de preterição, quando poderá ser estabelecida outra data.”
 
 **Art. 2.º** - Revogadas as disposições em contrário, especialmente a Lei n.0 2.533, de 20 de abril de 1999, esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

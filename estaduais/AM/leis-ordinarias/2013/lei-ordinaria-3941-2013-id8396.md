@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.941, de 09 de outubro de 2013
 
-PODER LEGISLATIVO
-
 LEI Nº 3941 de 09/10/2013
 
 INSTITUI a UNIDADE DE GERENCIAMENTO DO PROGRAMA DE ACELERAÇÃO DO DESENVOLVIMENTO DA EDUCAÇÃO DO AMAZONAS - UG-PADEAM na estrutura organizacional da Secretaria de Estado de Educação e Qualidade do Ensino, definindo suas finalidades, competências e estrutura organizacional, fixando o seu quadro de cargos comissionados e

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 2.378, de 28 de dezembro de 2010
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 2378. DE 28 DE DEZEMBRO DE 2010.
 
 Declara de utilidade pública a Academia Rondônia de Formação de Atletas - ARFA.

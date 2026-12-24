@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 312, de 02 de março de 2010
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 312, DE 2 DE MARÇO DE 2010.
 
 Concede Título de Honra ao Mérito ao Senhor Mauro Sposito.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 978, de 06 de julho de 2023
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 RESOLUÇÃO LEGISLATIVA N. 978, DE 5 DE JULHO DE 2023.
 
 CONCEDE a Medalha Ruy Araújo ao Senhor DANIEL CARDOSO GERHARD.
@@ -40,5 +38,3 @@ Deputado SINÉSIO CAMPOS Deputado FAUSTO JÚNIOR 2º Secretário 3º Secretário
 Deputado FELIPE SOUZA Deputada THEREZINHA RUIZ Ouvidor Corregedor
 
 Visto: WANDER MOTTA Diretor-Geral
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

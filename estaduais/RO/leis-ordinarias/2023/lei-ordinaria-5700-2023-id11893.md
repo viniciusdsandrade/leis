@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 238 Disponibilização: 20/12/2023 Publicação: 19/12/2023
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.700, DE 19 DE DEZEMBRO DE 2023. Altera anexo da Lei n° 3.678, de 27 de novembro de 2015.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -104,7 +102,3 @@ Meta 35 - Implantar, em cooperação com o Ministério do Turismo, política de 
 Meta 36 - Aumentar, gradativamente, os recursos financeiros e as estruturas nas diferentes esferas governamentais, destinados à cultura, com crédito no FEDEC-RO, provenientes do orçamento do estado de Rondônia, de transferência do Fundo Nacional de Cultura e do Ministério do Turismo, de compensações e outras formas de financiamento previstas na legislação, em observância às Leis n° 2.745 e n° 2.747, ambas de 18 de maio de 2012.” (NR)
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 19/12/2023, às 16:08, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0044556567 e o código CRC F7113C0A.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0032.068874/2022-19 SEI nº 0044556567

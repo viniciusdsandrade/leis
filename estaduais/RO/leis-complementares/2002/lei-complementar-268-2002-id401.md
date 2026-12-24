@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 268, de 22 de outubro de 2002
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 LEI COMPLEMENTAR N° 268, DE 22 DE OUTUBRO DE 2002.
 
 Matéria vetada pelo Governador do Estado e mantido o texto pela Assembléia Legislativa, do Pro jeto de Lei Complementar que "Acrescenta parágralb ao artigo 123 da Lei Complementar n° 68, de 09 dezembro de 1992".

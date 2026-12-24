@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.384, de 18 de março de 1996
 
-PODER LEGISLATIVO
-
 LEI Nº 2384 de 18/03/1996
 
 AUTORIZA o Chefe do Poder Executivo a criar a autarquia denominada Instituto de Desenvolvimento Agropecuário do Estado do Amazonas - IDAM e dá outras providências.

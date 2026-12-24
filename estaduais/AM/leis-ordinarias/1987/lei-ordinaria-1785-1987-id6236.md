@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.785, de 17 de junho de 1987
 
-PODER LEGISLATIVO
-
 LEI Nº 1785 de 17/06/1987
 
 AUTORIZA o Poder Executivo a criar a Fundação para o Desenvolvimento e Apoio Comunitário do estado do Amazonas – FUNDAC. CRIA o Fundo Comunitário do Estado do Amazonas - FUCAM.

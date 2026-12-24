@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 112 Disponibilização: 15/06/2026 Publicação: 12/06/2026
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI COMPLEMENTAR N° 1.343, DE 3 DE JUNHO DE 2026.
 
 Estabelece medidas de incentivo e fomento ao empreendedorismo inovador e social, à capacitação profissional, à pesquisa e ao desenvolvimento científico e tecnológico do estado de Rondônia, altera e acresce dispositivos às Leis Complementares n° 61, de 21 de julho de 1992, e n° 283, de 14 de agosto de 2003.
@@ -35,11 +33,7 @@ III - redução das desigualdades das regiões em âmbito estadual, de acordo co
 
 IV - descentralização das atividades de ciência, tecnologia e inovação no Estado, com desconcentração em cada ente;
 
-V - promoção da cooperação e interação entre os atores dos ecossistemas de inovação do
-
-Lei Complementar N° 1.343, DE 3 DE JUNHO DE 2026. (72918774) SEI 0041.340035/2021-35 / pg. 1
-
-estado de Rondônia, considerando organizações da administração pública, instituições de ensino e pesquisa, Instituições Científicas, Tecnológicas e de Inovação - ICTs, empresas, organizações da sociedade civil, entre outras;
+V - promoção da cooperação e interação entre os atores dos ecossistemas de inovação do estado de Rondônia, considerando organizações da administração pública, instituições de ensino e pesquisa, Instituições Científicas, Tecnológicas e de Inovação - ICTs, empresas, organizações da sociedade civil, entre outras;
 
 VI - estímulo à atividade de inovação nas ICTs do estado de Rondônia e empresas, inclusive para atração, constituição e instalação de centros de pesquisa, desenvolvimento e inovação de parques, polos tecnológicos, arranjos produtivos locais e clusters tecnológicos do Estado;
 
@@ -69,11 +63,7 @@ I - inovação - introdução de novidade ou aperfeiçoamento no meio produtivo,
 
 II - serviços de apoio ao empreendedorismo inovador - atividades que estimulem o desenvolvimento de produtos ou serviços inovadores, ou a geração de empreendimentos inovadores como as empresas de base tecnológica, realizados em ambientes promotores da inovação;
 
-III - Instituição Científica, Tecnológica e de Inovação - ICT - órgão ou entidade da administração pública direta ou indireta ou pessoa jurídica de direito privado sem fins
-
-Lei Complementar N° 1.343, DE 3 DE JUNHO DE 2026. (72918774) SEI 0041.340035/2021-35 / pg. 2
-
-lucrativos, legalmente constituída sob as leis brasileiras, com sede e foro no estado de Rondônia, que inclua, em sua missão institucional ou em seu objetivo social ou estatutário, a pesquisa básica ou aplicada de caráter científico ou tecnológico ou o desenvolvimento de novos produtos, serviços ou processos, de acordo com o art. 2°, caput, inciso V, da Lei Federal n° 10.973, de 2 de dezembro de 2004:
+III - Instituição Científica, Tecnológica e de Inovação - ICT - órgão ou entidade da administração pública direta ou indireta ou pessoa jurídica de direito privado sem fins lucrativos, legalmente constituída sob as leis brasileiras, com sede e foro no estado de Rondônia, que inclua, em sua missão institucional ou em seu objetivo social ou estatutário, a pesquisa básica ou aplicada de caráter científico ou tecnológico ou o desenvolvimento de novos produtos, serviços ou processos, de acordo com o art. 2°, caput, inciso V, da Lei Federal n° 10.973, de 2 de dezembro de 2004:
 
 a) ICT pública - integrante da administração pública direta ou indireta, incluídas as empresas públicas e as sociedades de economia mista; e
 
@@ -96,8 +86,6 @@ X - tecnologia social - produtos, técnicas ou metodologias reaplicáveis, desen
 XI - tecnologia ambiental - produtos, técnicas ou metodologias reaplicáveis, desenvolvidos para garantir a utilização racional e sustentável dos recursos naturais, para prevenir, mitigar ou reduzir os danos ao meio ambiente ou para recuperar áreas naturais ou recursos naturais degradados; e
 
 XII - empresa de base tecnológica - empresa cuja atividade está direcionada para o desenvolvimento de produtos e processos com base na aplicação de conhecimentos científicos e tecnológicos, utilizando técnicas avançadas ou pioneiras, ou que desenvolvam projetos de ciência, tecnologia e inovação (P&DI), buscando um crescimento acelerado e impactar positivamente o desenvolvimento econômico e social.
-
-Lei Complementar N° 1.343, DE 3 DE JUNHO DE 2026. (72918774) SEI 0041.340035/2021-35 / pg. 3
 
 #### CAPÍTULO II INOVAÇÃO APLICADA À MELHORIA DE VIDA
 
@@ -130,8 +118,6 @@ II - ...........................................................................
 ..............................................................................................................
 
 c) concessão de áreas destinadas à instalação de ambientes que atuem em prol do empreendedorismo inovador, tais como incubadoras, aceleradoras e parques tecnológicos;
-
-Lei Complementar N° 1.343, DE 3 DE JUNHO DE 2026. (72918774) SEI 0041.340035/2021-35 / pg. 4
 
 III - ......................................................................................................
 
@@ -169,8 +155,6 @@ XIII - doações e patrocínios de pessoas físicas e jurídicas de direito priv
 
 IV - investir no mínimo 10% (dez por cento) do seu orçamento anual em iniciativas ligadas à
 
-Lei Complementar N° 1.343, DE 3 DE JUNHO DE 2026. (72918774) SEI 0041.340035/2021-35 / pg. 5
-
 inovação; e
 
 V - desenvolver políticas públicas que resultem em estímulos e tratamentos diferenciados às empresas de base tecnológica.
@@ -184,9 +168,3 @@ Rondônia, 3 de junho de 2026; 205° da Independência e 138° da República.
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 12/06/2026, às 20:54, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 72918774 e o código CRC D7788678.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0041.340035/2021-35 SEI nº 72918774
-
-Lei Complementar N° 1.343, DE 3 DE JUNHO DE 2026. (72918774) SEI 0041.340035/2021-35 / pg. 6

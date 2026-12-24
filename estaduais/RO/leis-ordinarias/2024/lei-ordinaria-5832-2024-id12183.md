@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 5.832, de 16 de julho de 2024
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.832, DE 16 DE JULHO DE 2024. Dispõe sobre as Diretrizes para a elaboração da Lei Orçamentária de 2025.
 
 O VICE-GOVERNADOR, no exercício do cargo de GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -841,10 +839,6 @@ SÉRGIO GONÇALVES DA SILVA Governador em exercício
 
 Documento assinado eletronicamente por Sérgio Gonçalves da Silva, Vice Governador, em 16/07/2024, às 15:53, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0050660686 e o código CRC 15C02525.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.000368/2024-56 SEI nº 0050660686
-
 GOVERNO DO ESTADO DE RONDÔNIA Casa Civil - CASA CIVIL ADENDO
 
 LEI DE DIRETRIZES ORÇAMENTÁRIAS 2025
@@ -1009,10 +1003,6 @@ Aumento Permanente da Receita (500 + 501) \* Nota 1 524.063.781,92 (-) Transfer�
 
 Documento assinado eletronicamente por Sérgio Gonçalves da Silva, Vice Governador, em 16/07/2024, às 15:53, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0050670766 e o código CRC 12AE0CC7.
-
-Referência: Caso responda este(a) Adendo, indicar expressamente o Processo nº 0035.000368/2024-56 SEI nº 0050670766
-
 Criado por 03249229229, versão 5 por 89579666253 em 12/07/2024 08:58:40.
 
 GOVERNO DO ESTADO DE RONDÔNIA Casa Civil - CASA CIVIL ADENDO
@@ -1053,10 +1043,6 @@ Documento assinado eletronicamente por Sérgio Gonçalves da Silva, Vice Governa
 
 Decreto nº 21.794, de 5 Abril de 2017.
 
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0050671530 e o código CRC C5A4F992.
-
-Referência: Caso responda este(a) Adendo, indicar expressamente o Processo nº 0035.000368/2024-56 SEI nº 0050671530
-
 GOVERNO DO ESTADO DE RONDÔNIA Casa Civil - CASA CIVIL ADENDO
 
 LEI DE DIRETRIZES ORÇAMENTÁRIAS 2025
@@ -1074,10 +1060,6 @@ Quantidade Programa Descrição Produto Unidade Região 2025 Unidade: 11.006 - S
 Documento assinado eletronicamente por Sérgio Gonçalves da Silva, Vice Governador, em 16/07/2024, às 15:53, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do
 
 Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0050674228 e o código CRC 9BEE7376.
-
-Referência: Caso responda este(a) Adendo, indicar expressamente o Processo nº 0035.000368/2024-56 SEI nº 0050674228
 
 GOVERNO DO ESTADO DE RONDÔNIA Casa Civil - CASA CIVIL ADENDO
 
@@ -1162,7 +1144,3 @@ Terceiros de terceiros. Controle dos demais recursos financeiros Outros Recursos
 Identificador de Uso Código Nomenclatura 0 Recursos não destinados à contrapartida 1 Recursos destinados à contrapartida 2 Contrapartida de empréstimo
 
 Documento assinado eletronicamente por Sérgio Gonçalves da Silva, Vice Governador, em 16/07/2024, às 15:53, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0050674390 e o código CRC 40039E92.
-
-Referência: Caso responda este(a) Adendo, indicar expressamente o Processo nº 0035.000368/2024-56 SEI nº 0050674390

@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.384, de 13 de fevereiro de 2025
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.384, DE 13 DE FEVEREIRO DE 2025.
 
 ALTERA, na forma que especifica, a Lei nº 5.032, de 4 de dezembro de 2019, que “VEDA, no Estado do Amazonas, a nomeação para cargos em comissão de pessoas que tenham sido condenadas com base na Lei Federal nº 11.340, de 7 de agosto de 2006.”
@@ -37,5 +35,3 @@ III – previstas nos artigos 217-A e subsequentes do Código Penal Brasileiro; 
 IV – previstas nos artigos 88 e subsequentes da Lei nº 13.146, de 6 de Julho de 2015 – Lei Brasileira de Inclusão da Pessoa com Deficiência (Estatuto da Pessoa com Deficiência). ...................................................................................................................” (NR)
 
 **Art. 2º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

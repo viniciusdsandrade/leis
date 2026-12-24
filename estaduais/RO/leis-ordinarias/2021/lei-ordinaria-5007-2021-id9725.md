@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 104 Disponibilização: 21/05/2021 Publicação: 20/05/2021
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.007, DE 20 DE MAIO DE 2021.
 
 Altera e acresce dispositivos à Lei n° 4.663, de 28 de novembro de 2019.
@@ -39,8 +37,6 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa de
 
 **Art. 47.** Para a realização de todo evento, a organização será obrigada a observar regulamentos de competições e provas próprios, que constem expressamente as penalidades em casos de descumprimento desta Lei, bem como o que dispõe a Lei Fe eral n° 10.519, de 17 de julho de 2002, sob pena de impedimento do evento.
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=20141270&in… 1/2
-
 ......................................................................................................................................”
 
 **Art. 20** Acresce o inciso IV ao art. 1° e o § 3° ao art. 31 da Lei n°4.663, de 2019, com a seguinte redação:
@@ -61,10 +57,4 @@ Palácio do Governo do Estado de Rondônia, em 20 de maio de 2021, 133° da Rep�
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 20/05/2021, às 15:10, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0018077266 e o código CRC FB8944DC.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0032.371253/2020-40 SEI nº 0018077266
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=20141270&in… 2/2
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 20/05/2021, às 15:10, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.

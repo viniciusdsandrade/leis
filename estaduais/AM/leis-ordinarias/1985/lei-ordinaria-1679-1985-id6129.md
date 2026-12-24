@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.679, de 13 de março de 1985
 
-PODER LEGISLATIVO
-
 LEI Nº 1679 de 13/03/1985
 
 INTRODUZ alterações da Lei nº 1538 de 27 de julho de 1982, cria cargos de provimentos em Comissão no Quadro Permanente de Pessoal da Assembléia Legislativa do Estado, e dá outras providências.

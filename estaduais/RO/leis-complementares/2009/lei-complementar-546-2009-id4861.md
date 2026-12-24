@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 546, de 21 de dezembro de 2009
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI COMPLEMENTAR N° 546, DE 21 DE DEZEMBRO DE 2009.
 
 Altera o parágrafo único do artigo 10 da Lei Complementar n° 178, de 9 de julho de 1997.

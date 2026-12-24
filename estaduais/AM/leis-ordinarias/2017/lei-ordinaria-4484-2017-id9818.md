@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.484, de 07 de junho de 2017
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.484, DE 7 DE JUNHO DE 2017.
 
 DISPÕE sobre a proibição da cobrança da taxa de desperdício pelos estabelecimentos comerciais do Estado do Amazonas que operam sob o sistema de rodízio e/ou bufê e dá outras providências.
@@ -38,5 +36,3 @@ DECRETA:
 **Parágrafo único.** O valor da multa prevista nesta Lei será revertido ao Fundo Estadual de Defesa do Consumidor, criado pela Lei n. 2.228, de 29 de junho de 1994.
 
 **Art. 4.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444 www.ale.am.gov.br

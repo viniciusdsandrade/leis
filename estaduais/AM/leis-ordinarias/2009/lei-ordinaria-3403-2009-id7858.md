@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.403, de 07 de julho de 2009
 
-PODER LEGISLATIVO
-
 LEI Nº 3403 de 07/07/2009
 
 DISPÕE sobre a criação da Secretaria de Estado para os Povos Indígenas - SEIND, definindo suas finalidades, competências e estrutura organizacional, fixando o seu quadro de cargos comissionados, AUTORIZA a extinção da Fundação Estadual dos Povos Indígenas – FEPI, e dá outras providências.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 118, de 28 de setembro de 2012
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI PROMULGADA Nº 118 de 28/09/2012
 
 DISPÕE sobre a obrigatoriedade das bancas de jornais e revistas, além de outros estabelecimentos que efetuem a sua comercialização em todo o Estado do Amazonas, organizarem locais específicos para exporem revistas de caráter erótico ou pornográfico, e dá outras providências.
@@ -50,5 +48,3 @@ V - cassação da Licença de Funcionamento.
 **Art. 7º** - O valor arrecadado com a aplicação das penalidades previstas nesta lei será destinado ao Fundo de Promoção Social - FPS/Amazonas.
 
 **Art. 8º** - Esta lei entrará em vigor na data da sua publicação, revogadas as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

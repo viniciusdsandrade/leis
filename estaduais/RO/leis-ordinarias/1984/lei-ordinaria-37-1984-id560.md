@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNADORIA
-
 LEI N° DE DE 1984. DE DEZEMBRO Estima o orçamento pluri anual de investimento para o triênio 1985 a 1987.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA Faço saber que a Assembléia Legislativa decreta e eu sanciono a se guinte Lei:
@@ -26,8 +24,6 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA Faço saber que a Assembléia Legislativa de
 **Art. 2º** Os recursos previstos para o fun cionamento do orçamento plurianual de investimentos, para o triê nio 1985 a 1987, estão distribuídos conforme o anexo I, que inte gra esta Lei.
 
 **Art. 3º** A programação das despesas de ca pital, por órgãos e por funções, discrimina-se na forma dos anexos II e III, que integram esta Lei. n2
-
-GOVERNADORIA
 
 **Art. 4º** A distribuição dos recursos e dispêndios, fixados nos Artigos 2º e 3º desta Lei, poderá ser re programada pelo executivo, mantendo-se inalterados os valores totais estabelecidos para cada exercício.
 

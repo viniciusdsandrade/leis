@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.240, de 09 de setembro de 1993
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2240 de 09/09/1993
 
 AUTORIZA a aplicação de recursos financeiros pelo Ministério Público do Estado do Amazonas.
@@ -22,5 +20,3 @@ AUTORIZA a aplicação de recursos financeiros pelo Ministério Público do Esta
 **Art. 1°** - Fica o Ministério Público do Estado do Amazonas autorizado a aplicar os recursos públicos que lhe são repassados, no sistema de mercado de capitais, na conformidade da legislação em vigor.
 
 **Art. 2°** - Revogadas as disposições em contrário, esta Lei entrará em vigor na data de sua publicação. MLMF:.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 I AUlor\_~sulí~o ê04BA1~ I D. O. n° obg~;L ~~~\_s de~1 •• ~ I0U2JE \_n\_\_~""\_··\_·\_
 
-Assembleia Legislativa do Estado de Rondônia
-
 LEI N° 3.746, DE 30 DE DEZEMBRO DE 2015.
 
 Dispõe sobre a proibição das empresas fornecedoras de energia elétrica e de água, de exigirem para troca de titularidade o pagamento de débito do antigo proprietário, no âmbito do Estado de Rondônia.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.596, de 19 de abril de 2011
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3596 de 19/04/2011
 
 ESTABELECE data-base para revisão geral anual na remuneração dos Membros e Servidores do Ministério Público do Estado do Amazonas.
@@ -22,5 +20,3 @@ ESTABELECE data-base para revisão geral anual na remuneração dos Membros e Se
 **Art. 1º** - É estabelecido o mês de janeiro como data-base para revisão geral anual na remuneração dos Membros e Servidores do Ministério Público do Estado do Amazonas.
 
 **Art. 2º** - Esta lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

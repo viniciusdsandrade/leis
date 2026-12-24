@@ -40,8 +40,6 @@ CRÉDITO SUPLEMENTAR POR SUPERAVIT FINANCEIRO SUPLEMENTA
 
 Fonte de Código Especificação Despesa Valor Recurso
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=3896538&infr… 1/2
-
 FUNDO ESTADUAL DE 4.330.402,00 COMBATE E ERRADICAÇÃO DA POBREZA DE RONDÔNIA - FECOEP/RO
 
 FORTALECER A INCLUSÃO 23.011.08.244.1121.2196 3390 0317 2.000.000,00 SOCIOPRODUTIVA
@@ -57,9 +55,3 @@ PROMOVER ACESSO AOS 23.011.08.244.1121.2197 4450 0317 50.402,00 SERVIÇOS PÚBLI
 TOTAL R$ 4.330.402,00
 
 Documento assinado eletronicamente por Daniel Pereira, Governador, em 19/10/2018, às 13:47, conforme horário oficial de Brasília, com fundamento no caput III, art. 12 do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site h p://sei.sistemas.ro.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código verificador 3386326 e o código CRC 7912C89D.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.349761/2018-05 SEI nº 3386326
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=3896538&infr… 2/2

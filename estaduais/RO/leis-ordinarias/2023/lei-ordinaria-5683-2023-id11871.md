@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 5.683, de 14 de dezembro de 2023
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.683, DE 14 DE DEZEMBRO DE 2023. Altera e acresce ao quadro - Estimativa e Compensação da Renúncia de Receita do Anexo de Metas Fiscais que compõe o Anexo I da Lei n° 5.584, de 31 de julho de 2023.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -30,10 +28,6 @@ Palácio do Governo do Estado de Rondônia, em 14 de dezembro de 2023, 136° da 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 14/12/2023, às 16:01, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0044473209 e o código CRC 4C0588C6.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.001427/2023-22 SEI nº 0044473209
 
 GOVERNO DO ESTADO DE RONDÔNIA Casa Civil - CASA CIVIL ADENDO
 
@@ -106,7 +100,3 @@ De acordo com a Conab, Rondônia é o 2º maior produtor de café conilon do pa�
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 14/12/2023, às 16:01, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do
 
 Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0044473224 e o código CRC AA6A1787.
-
-Referência: Caso responda este(a) Adendo, indicar expressamente o Processo nº 0035.001427/2023-22 SEI nº 0044473224

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.913, de 18 de novembro de 2025
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.913 DE 18 DE NOVEMBRO DE 2025. DISPÕE sobre medidas de incentivos à prática do xadrez nas escolas Estaduais de ensino fundamental e médio.
 
 A ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
@@ -28,5 +26,3 @@ DECRETA:
 **Art. 2º** Ficam estabelecidas, por meio dos órgãos competentes, parcerias com entidades públicas ou privadas, visando à implementação e desenvolvimento das atividades referentes ao xadrez.
 
 **Art. 3º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

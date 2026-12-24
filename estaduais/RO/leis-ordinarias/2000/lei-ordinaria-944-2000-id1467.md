@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 944, de 20 de dezembro de 2000
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 94^, DE 20 DE DEZEMBRO DE 2000.
 
 Dispõe sobre a abertura de crédito adicional suplementar e dá outras providências.

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDONIA
-
 DE 30 DE DEZEMBRO DE 1988.
 
 LEI N° 215 Institui a cobrança do Imposto sobre a Propriedade de Veícu los Automotores - IPVA.

@@ -35,7 +35,7 @@ Despesa
 
 FUNDO PENITENCIÁRIO - 1.811.241,32ł FUPEN PROMOVER A PROFISSIONALIZAÇÃO E 21.011.11.421.1242.1143 DESENVOLVIMENTO DO
 
-4490 APENADO NO SISTEMA PENITENCIÁRIO DO ESTADO https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=8648744&infr... 1/2
+4490 APENADO NO SISTEMA PENITENCIÁRIO DO ESTADO
 
 R$ 1.811.241,32 TOTAL
 
@@ -47,4 +47,4 @@ Tipo
 
 OUTRAS TRANSFERÊNCIAS DA
 
-24189911 UNIÃO - PRINCIPAL R$ 1.811.241,32 TOTAL Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em sei! 30/08/2019, às 14:34, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017. eletrônica A autenticidade deste documento pode ser conferida no site portal do SEL, informando o código verificador 7602895 e o código CRC E1E5342B. SEl nº 7602895 Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0035.135267/2019-38 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=8648744&infr.…. 212
+24189911 UNIÃO - PRINCIPAL R$ 1.811.241,32 TOTAL Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em sei! 30/08/2019, às 14:34, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017. eletrônica  SEl nº 7602895 Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0035.135267/2019-38 212

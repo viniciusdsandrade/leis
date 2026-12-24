@@ -14,8 +14,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 849, de 21 de dezembro de 2018
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 DECRETO LEGISLATIVO N. 849, DE 21 DE DEZEMBRO DE 2018.
 
 APROVA os nomes indicados para a composição do Conselho Estadual de Assistência Social - CEAS.
@@ -43,5 +41,3 @@ ENTIDADE REPRESENTAÇÃO DE ORGANIZAÇÃO DE ASSISTÊNCIA SOCIAL
 Inspetoria Salesiana Missionária da JOSELY MOURA DOS SANTOS 1 Suplente 21.03.2018 Amazônia - ISMA MARTINS
 
 **Art. 2.º** Este Decreto Legislativo entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444, CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.582, de 28 de dezembro de 1999
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2582 de 28/12/1999
 
 AUTORIZA o Poder Executivo a firmar convênios com as Prefeituras Municipais criando os (Centros de Convivência da Terceira Idade), e dá outras providências.
@@ -30,5 +28,3 @@ AUTORIZA o Poder Executivo a firmar convênios com as Prefeituras Municipais cri
 **Art. 5º** - As despesas decorrentes da implantação dos Centros de Convivência correrão por conta de dotações orçamentárias próprias.
 
 **Art. 6º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

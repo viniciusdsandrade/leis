@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.818, de 31 de março de 2022
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.818, DE 31 DE MARÇO DE 2022.
 
 PROÍBE a cobrança pelo restabelecimento de serviços públicos.

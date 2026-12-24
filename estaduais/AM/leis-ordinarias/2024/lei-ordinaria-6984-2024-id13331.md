@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.984, de 11 de julho de 2024
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.984, DE 11 DE JULHO DE 2024.
 
 INSTITUI diretrizes para criação do
@@ -50,5 +48,3 @@ II – não tenham cometido infrações ambientais nos últimos 10 (dez) anos.
 **Art. 8º** As despesas decorrentes da execução desta Lei correrão por conta das dotações orçamentárias próprias, suplementadas se necessário.
 
 **Art. 9º** Esta Lei entra em vigor após decorridos 90 (noventa) dias da data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

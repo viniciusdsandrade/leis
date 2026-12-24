@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.255, de 07 de maio de 2026
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 8.255, DE 7 DE MAIO DE 2026.
 
 INSTITUI o cadastro estadual de saberes tradicionais femininos.
@@ -54,5 +52,3 @@ IV – saberes relacionados ao cuidado comunitário, à oralidade, à religiosid
 **Art. 5º** Caberá ao Poder Executivo, por meio do órgão competente na área da cultura, regulamentar esta Lei no prazo de 90 (noventa) dias a partir da sua publicação.
 
 **Art. 6º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

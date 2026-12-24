@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.320, de 26 de dezembro de 1994
 
-PODER LEGISLATIVO
-
 LEI Nº 2320 de 26/12/1994
 
 ESTIMA a Receita e fixa a Despesa do Estado para o exercício financeiro de 1995.

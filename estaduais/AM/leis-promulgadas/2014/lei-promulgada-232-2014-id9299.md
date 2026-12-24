@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 232, de 22 de dezembro de 2014
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI PROMULGADA Nº 232 de 22/12/2014
 
 RESERVA vagas para alunos com deficiência nos contratos e convênios de estágios.
@@ -42,5 +40,3 @@ LEI PROMULGADA:
 **Art. 7.º** As empresas e os agentes públicos que descumprirem esta Lei se sujeitarão às penalidades previstas na Lei Federal n. 8.666, de 21 de junho de 1993.
 
 **Art. 8.º** Esta Lei entra em vigor na data de sua publicação oficial.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

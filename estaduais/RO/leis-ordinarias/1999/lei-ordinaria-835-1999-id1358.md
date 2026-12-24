@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 X.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 835 , DE 21 DE SETEMBRO DE 1999.
 
 Altera e acrescenta dispositivos da

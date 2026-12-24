@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.715, de 15 de fevereiro de 2012
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3715 de 15/02/2012
 
 ALTERA, na forma que especifica, a Lei n. 3.514, de 08 de junho de 2010, que “DISPÕE sobre a organização básica da Polícia Militar do Estado do Amazonas e dá outras providências.”
@@ -44,5 +42,3 @@ j) Batalhão de Policiamento de Trânsito. .....................................
 Lei n. 3.514, de 08 de junho de 2010, com texto consolidado em face das alterações promovidas por esta Lei.
 
 **Art. 6.°** Revogadas as disposições em contrário, esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

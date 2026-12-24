@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 327, de 11 de dezembro de 2002
 
-PODER LEGISLATIVO
-
 RESOLUÇÃO LEGISLATIVA Nº 327/2002 de 11/12/2002
 
 Ementa: CRIA a Gratificação de Assessoramento Jurídico no âmbito da Assembléia Legislativa do Estado do Amazonas, e dá outras providências.

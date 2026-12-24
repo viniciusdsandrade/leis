@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 620, de 02 de março de 2016
 
-Assembleia Legislativa do Estado de Rondônia
-
 DECRETO LEGISLATIVO N° 620, DE 2 DE MARÇO DE 2016
 
 Concede Medalha do Mérito Legislativo ao Tenente Coronel da Polícia Militar Paulo Sérgio Gomes Sityá.

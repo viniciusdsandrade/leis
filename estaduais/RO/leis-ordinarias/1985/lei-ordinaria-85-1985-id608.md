@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N? 85 DE 20 DE DEZEMBRO DE 1985
 
 Estabelece critérios e normas para a exploração dos transportes coletivos intermuni cipais de passageiros no Estado.

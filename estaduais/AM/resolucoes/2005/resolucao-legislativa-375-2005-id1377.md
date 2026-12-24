@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 375, de 29 de setembro de 2005
 
-PODER LEGISLATIVO
-
 RESOLUÇÃO LEGISLATIVA Nº 375/2005 de 29/09/2005
 
 Ementa: DISPÕE sobre a criação, no âmbito da Assembléia Legislativa, do “Programa da Cidadania” compreendendo a “Instituição do Parlamento Jovem Amazonense” e dá outras providências.

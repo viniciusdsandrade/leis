@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.947, de 04 de outubro de 2019
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 4.947, DE 4 DE OUTUBRO DE 2019.
 
 INSTITUI, nas redes pública e privada de ensino, a Semana de Conscientização sobre os Tipos de Violências Doméstica e Familiar contra a Mulher.
@@ -32,5 +30,3 @@ DECRETA:
 **Art. 4.º** A Semana de que trata esta Lei constará no calendário anual das escolas públicas e privadas, desde a educação infantil ao ensino médio.
 
 **Art. 5.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

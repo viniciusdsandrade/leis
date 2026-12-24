@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.968, de 13 de dezembro de 2013
 
-PODER LEGISLATIVO
-
 LEI Nº 3968 de 13/12/2013
 
 AUTORIZA os Procuradores do Estado do Amazonas a desistirem de ações de execução e dá outras providências.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # LEI ORDINARIA nº 9.108, de 15 de dezembro de 2023
 
-ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
-
 LEI Nº 9.108, DE 15 DE DEZEMBRO DE 2023. CONSIDERA DE UTILIDADE PÚBLICA ESTADUAL A ONG FILHOS DO PATACHO.
 
 O GOVERNADOR DO ESTADO DE ALAGOAS Faço saber que o Poder Legislativo Estadual decreta e eu sanciono a seguinte Lei:

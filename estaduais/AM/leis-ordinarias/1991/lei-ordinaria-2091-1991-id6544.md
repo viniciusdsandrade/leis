@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.091, de 05 de dezembro de 1991
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2091 de 05/12/1991
 
 CORRIGE monetariamente as estimativas fixadas p/a Receita e a Despesa do Estado p/ o exercício de 1991 de que trata a Lei nº 2015, D.Of. nº 27.122 de 28.12.90 .
@@ -32,5 +30,3 @@ CORRIGE monetariamente as estimativas fixadas p/a Receita e a Despesa do Estado 
 **Art. 4º** - 0 Chefe do Poder Executivo, dentro do limite de crédito fixado pela correção objeto do Art. 1º desta Lei, por ato próprio, procederá as alterações administrativas-orçamentárias que se fizerem a necessárias, ficando desde já autorizado a abrir e remanejar os créditos adicionais, especiais inclusive relativos a projetos e atividades requeridos para essa finalidade.
 
 **Art. 5º** - Esta Lei entrará em vigor na data de sua publicação, revogando as disposições em contrario.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

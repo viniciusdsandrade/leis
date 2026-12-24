@@ -15,8 +15,6 @@ baixado_em: 2026-10-15
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DO PIAUÍ
-
 ASSEMBLELA LEGISLATIVA
 
 DECRETO LEGISLATIVO N° 520 DE 04 DE JUNHO DE 2019 Dispõe sobre a concessão de Título de Cidadania Piauiense ao Reverendíssimo Sr. Padre Roberto Agostini.

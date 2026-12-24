@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.187, de 27 de novembro de 2024
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.187, DE 27 DE NOVEMBRO DE 2024.
 
 INSTITUI o Mês de Conscientização e Prevenção do Diabetes no Estado do Amazonas, denominado Novembro Azul.
@@ -48,5 +46,3 @@ VI – prestar as devidas orientações e intervenções às pessoas em tratamen
 **Art. 4º** Como parte das ações relativas ao Novembro Azul, o Poder Executivo ofertará aos profissionais de saúde e educação da rede pública cursos de atualização acerca do diabetes.
 
 **Art. 5º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

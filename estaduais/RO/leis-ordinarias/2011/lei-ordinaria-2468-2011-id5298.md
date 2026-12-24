@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 2.468, de 18 de maio de 2011
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 2468, DE 18 DE MAIO DE 2011.
 
 Declara de utilidade pública o Centro de Recuperação Abisai - Associação Assistencial Ocupacional de Tratamento de Quimiodependentes, com sede no Município de Caçoai.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 497, de 21 de dezembro de 2001
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO Nº 497 de 21/12/2001
 
 Ementa:
@@ -30,5 +28,3 @@ DECRETA:
 **Art. 1º** - Fica aprovada a indicação do nome do Servidor Renato Almeida Jorge Elias, para compor o Conselho Estadual de Entorpecentes - CONEN/AM, representando aquele Órgão em substituição ao Cap. QOPM Augusto Sérgio Farias Pereira.
 
 **Art. 2º** - Este Decreto Legislativo entrará em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

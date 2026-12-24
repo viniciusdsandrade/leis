@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução nº 78, de 29 de novembro de 1999
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 RESOLUÇÃO N° 78/99
 
 Denomina "Biraci Lourenço Freitas da Silva" a Sala de Imprensa da Assembléia Legislativa do Estado de Rondônia.

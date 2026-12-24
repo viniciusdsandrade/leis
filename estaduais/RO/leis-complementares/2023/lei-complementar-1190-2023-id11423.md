@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 85 Disponibilização: 09/05/2023 Publicação: 08/05/2023
 
-GOVERNADORIA - CASA CIVIL
-
 LEI COMPLEMENTAR N° 1.190, DE 8 DE MAIO DE 2023. Dispõe sobre a revisão geral dos vencimentos dos servidores do Ministério Público do Estado de Rondônia. O VICE-GOVERNADOR, no exercício do cargo de GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei Complementar:
 
 **Art. 1°** Fica concedida revisão geral de 6,0% (seis por cento) aos vencimentos dos servidores efetivos e comissionados do Ministério Público do Estado de Rondônia, com efeitos financeiros a partir do dia 1º de maio de 2023, ficando alterados o Anexo I da Lei Complementar nº 790, de 28 de agosto de 2014, e os anexos III e IV da Lei Complementar nº 303, de 26 de julho de 2004, conforme os Anexos I, II e III, respectivamente, da presente Lei Complementar.
@@ -86,7 +84,3 @@ Lei Complementar nº 303, de 26 de julho de 2004 TABELA DE VENCIMENTO DOS CARGOS
 TABELA DE VENCIMENTO DOS CARGOS EM COMISSÃO E DE GRATIFICAÇÕES DAS FUNÇÕES DE CONFIANÇA PARTE II Atividades de Função Gratificada REFERÊNCIA VENCIMENTO MP-FG-03 R$ 3.334,98 MP-FG-02 R$ 1.677,82 MP-FG-01 R$ 1.263,98
 
 Documento assinado eletronicamente por Sérgio Gonçalves da Silva, Vice Governador, em 08/05/2023, às 20:53, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0037919310 e o código CRC 0CAB48EB.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0005.001905/2023-51 SEI nº 0037919310

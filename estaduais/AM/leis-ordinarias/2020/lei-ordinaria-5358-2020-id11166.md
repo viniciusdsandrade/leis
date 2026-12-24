@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.358, de 29 de dezembro de 2020
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.358, DE 29 DE DEZEMBRO DE 2020.
 
 INSERE no Calendário Oficial de Eventos do Estado do Amazonas o Junho Violeta, mês de conscientização e prevenção contra a violência à pessoa idosa.
@@ -48,5 +46,3 @@ IX – divulgar os preceitos contidos na Declaração Universal dos Direitos Hum
 **Art. 3.º** Para regularidade e longevidade dos efeitos e objetivos desta Lei, o Junho Violeta tem o símbolo de um pequeno laço de cor violeta, sendo, anualmente, incentivada a iluminação ou decoração voluntária da parte externa de prédios públicos ou privados, com luzes ou faixas na cor violeta também a título de simbologia.
 
 **Art. 4.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

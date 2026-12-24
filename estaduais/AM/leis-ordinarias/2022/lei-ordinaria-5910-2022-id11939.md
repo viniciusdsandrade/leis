@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.910, de 01 de junho de 2022
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.910, DE 1.º DE JUNHO DE 2022. DECLARA como Patrimônio Cultural e imaterial do Estado do Amazonas, o Programa Carrossel da Saudade.
 
 A ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
@@ -26,5 +24,3 @@ DECRETA:
 **Art. 2º** Cabe ao Poder Executivo a adoção das medidas cabíveis para o registro do bem material e imaterial, nos termos da legislação pertinente.
 
 **Art. 3º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

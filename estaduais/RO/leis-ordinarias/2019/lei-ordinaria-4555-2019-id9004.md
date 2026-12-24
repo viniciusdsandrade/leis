@@ -31,10 +31,8 @@ ANEXO I CRÉDITO SUPLEMENTAR POR SUPERAVIT FINANCEIRO SUPLEMENTA Código Especif
 
 TRIBUTÁRIA - FUNDAT 14.012.04.123.1277.2121 APRIMORAR A INFRA- 775.689,18 ESTRUTURA DA 3390
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_webåacao\_origem=arvore\_visualizar&id\_documento=8503438&infr.. 1/2
-
 TRIBUTÁRIA POR MEIO DO FUNDAT
 
 1.809.941,42 4490 R$ TOTAL
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em sei! 23/08/2019, às 13:06, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e assinatura eletrônica seus §§ 19 e 2º, do Decreto n° 21.794, de 5 Abril de 2017. A autenticidade deste documento pode ser conferida no site portal do SEL, informando o código verificador 7478981 e o código CRC 5BE726B7. Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0035.200400/2019-34 SEl n° 7478981 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=8503438&infr... 2/2
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em sei! 23/08/2019, às 13:06, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e assinatura eletrônica seus §§ 19 e 2º, do Decreto n° 21.794, de 5 Abril de 2017.  Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0035.200400/2019-34 SEl n° 7478981

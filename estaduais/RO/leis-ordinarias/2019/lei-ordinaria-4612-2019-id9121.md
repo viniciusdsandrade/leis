@@ -99,7 +99,7 @@ Motocicleta HONDA XLR 125 XLR 125 9C2JD170XWR002362
 
 Motocicleta HONDA XLR 125
 
-XLR 125 9C2JD170XWRO01803 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=9455468&infr... 1/4
+XLR 125 9C2JD170XWRO01803
 
 XLR 125 Motocicleta HONDA XLR 125 9C2JD170XWR002667 Automóvel VOLKSWAGEN GOL 1.6 Mi
 
@@ -213,7 +213,7 @@ L200 93XLNK3402C115219
 
 Camioneta MITSUBISHI L200 CD 4x4 L
 
-L200 93XLNK3402C115213 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=9455468&infr... 214
+L200 93XLNK3402C115213 214
 
 Camioneta MITSUBISHI L200 CD 4x4 L
 
@@ -325,7 +325,7 @@ YAMAHA 40XWS Motor de Popa 04 Tempos MERCURY 90HP ME90ELPT EFI 45
 
 2391 BRANCO Corujinha 1800
 
-2401 Gerador de Energia BRANCO Curujinha Corujinha 1800 BRANCO https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=9455468&infr... 3/4
+2401 Gerador de Energia BRANCO Curujinha Corujinha 1800 BRANCO
 
 Gerador de Energia BRANCO Curujinha
 
@@ -337,4 +337,4 @@ CANÇÃO 3720 Carreta Semi-Reboque p/ Barcos CANÇÃO Tucano
 
 Tucano 9A9BCO55151CT4113 Lancha em Alumínio 06 metros+motor 90HP+reboque
 
-6112 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 15/10/2019, às 13:37, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017. A autenticidade deste documento pode ser conferida no site portal do SEL, informando o código verificador 8327668 e o código CRC 41987844. Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0015.041641/2019-73 SEl n° 8327668 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=9455468&infr... 4/4
+6112 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 15/10/2019, às 13:37, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.  Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0015.041641/2019-73 SEl n° 8327668

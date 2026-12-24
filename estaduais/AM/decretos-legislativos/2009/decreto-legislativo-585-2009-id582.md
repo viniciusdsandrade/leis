@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 585, de 07 de outubro de 2009
 
-PODER LEGISLATIVO
-
 DECRETO LEGISLATIVO Nº 585 de 07/10/2009
 
 Ementa:

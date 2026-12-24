@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.627, de 28 de dezembro de 2000
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2627 de 28/12/2000
 
 ALTERA dispositivo da Lei nº 2.084, de 25 de outubro de 1991, que disciplina procedimentos fiscais para operações de importação de mercadorias.
@@ -26,5 +24,3 @@ ALTERA dispositivo da Lei nº 2.084, de 25 de outubro de 1991, que disciplina pr
 **§ 2º** - O crédito fiscal de que trata este artigo será calculado sobre o valor da operação, utilizado por ocasião das saídas das mercadorias.”
 
 **Art. 2º** - Esta Lei entra em vigor na data de sua publicação, produzindo seus efeitos a partir de 1º de janeiro de 2.001.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

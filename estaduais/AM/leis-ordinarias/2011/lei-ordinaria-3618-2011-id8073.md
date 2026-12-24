@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.618, de 01 de junho de 2011
 
-PODER LEGISLATIVO
-
 LEI Nº 3618 de 01/06/2011
 
 AUTORIZA o Chefe do Poder Executivo a incluir no Plano Plurianual - PPA 2008/2011 ações para a Secretaria de Estado dos Direitos da Pessoa com Deficiência – SEPED e, a abrir crédito adicional especial no Orçamento da Seguridade vigente da Administração Direta, e dá outras providências.

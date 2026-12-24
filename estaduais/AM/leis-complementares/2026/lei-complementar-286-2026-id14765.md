@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 286, de 15 de abril de 2026
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI COMPLEMENTAR Nº 285, DE 15 DE ABRIL DE 2026.
 
 CRIA os cargos que especifica, pertencentes ao quadro funcional do Ministério Público do Estado do Amazonas, e dá outras providências.
@@ -36,5 +34,3 @@ III – a definição das atribuições das respectivas Promotorias far-se-á no
 **Art. 3º** O desrespeito aos procedimentos previstos nesta Lei ensejará a apuração e a propositura das medidas cabíveis contra o ordenador da despesa infundada ou temerária, sem prejuízo do direito à representação para a destituição do cargo, perante o Colégio de Procuradores de Justiça ou a Assembleia Legislativa do Estado, nos termos e fins designados em lei.
 
 **Art. 4º** Esta Lei Complementar entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

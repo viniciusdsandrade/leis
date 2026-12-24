@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 132, de 23 de dezembro de 2013
 
-PODER LEGISLATIVO
-
 LEI COMPLEMENTAR Nº 132/2013 de 23/12/2013
 
 Ementa: MODIFICA dispositivos do Código Tributário do Estado do Amazonas, instituído pela Lei Complementar n. 19, de 29 de dezembro de 1997.

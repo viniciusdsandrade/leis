@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 132, de 28 de setembro de 2012
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI PROMULGADA Nº 132 de 28/09/2012
 
 TORNA obrigatória a exibição de informes publicitários nas salas de cinema do Estado do Amazonas, esclarecendo as consequências do uso de drogas.
@@ -28,5 +26,3 @@ LEI PROMULGADA:
 **Art. 2º** - Esta lei poderá ser regulamentada pelo Poder Executivo para garantir a sua execução.
 
 **Art. 3º** - Esta lei entrará em vigor no prazo de 180 (cento e oitenta) dias a contar da data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

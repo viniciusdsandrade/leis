@@ -35,7 +35,7 @@ IPERON - FUNPRERO
 
 13.011.09.272.1019.2854
 
-TOTAL R$ 274.638,23 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_webåacao\_origem=arvore\_visualizar&id\_documento=10567217&in... 1/2
+TOTAL R$ 274.638,23
 
 13/12/201ł SEIABC - 9340767 - Lei =
 
@@ -45,4 +45,4 @@ TRIBUNAL DE CONTAS DO ESTADO - TC
 
 02.001.09.272.1019.2854
 
-TOTAL R$ 274.638,23 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em sei! 12/12/2019, às 15:57, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e assinatura eletrônica seus §§ 19 e 2º, do Decreto n° 21.794, de 5 Abril de 2017. A autenticidade deste documento pode ser conferida no site portal do SEL, informando o código verificador 9340767 e o código CRC FOE91594. Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0035.533092/2019-21 SEl n° 9340767 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=10567217&in... 2/2
+TOTAL R$ 274.638,23 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em sei! 12/12/2019, às 15:57, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e assinatura eletrônica seus §§ 19 e 2º, do Decreto n° 21.794, de 5 Abril de 2017.  Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0035.533092/2019-21 SEl n° 9340767

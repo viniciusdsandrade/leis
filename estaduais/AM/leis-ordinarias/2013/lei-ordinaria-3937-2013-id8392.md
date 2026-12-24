@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.937, de 30 de setembro de 2013
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3937 de 30/09/2013
 
 ESTABELECE normas para o transporte de veículos automotores em embarcações em todos os Portos do Estado do Amazonas.
@@ -32,5 +30,3 @@ ESTABELECE normas para o transporte de veículos automotores em embarcações em
 **Art. 5º** - As despesas decorrentes com a execução da presente lei ocorrerão à conta de dotação orçamentária própria, suplementadas se necessário.
 
 **Art. 6º** - O Poder Executivo regulamentará a presente lei no prazo de sessenta dias a contar da data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

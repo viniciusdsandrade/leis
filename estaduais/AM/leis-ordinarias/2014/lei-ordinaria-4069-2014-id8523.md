@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.069, de 04 de agosto de 2014
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 4069 de 04/08/2014
 
 DISPÕE sobre estágios aos estudantes de cursos superiores de Assistência Social, Psicologia e Artes, em clínicas pediátricas ou casas de atendimento a crianças portadora de HIV ou de câncer e dá outras providências.
@@ -26,5 +24,3 @@ DISPÕE sobre estágios aos estudantes de cursos superiores de Assistência Soci
 **Art. 3.º** Esta Lei entra em vigor na data de sua publicação.
 
 **Art. 4.º** Revogam-se as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

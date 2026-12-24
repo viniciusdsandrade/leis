@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI COMPLEMENTAR N° 273 , DE 12 DE DEZEMBRO DE 2002. Extingue o Fundo de Planejamento e de Desenvolvimento Industrial do Estado de Rondônia - FIDER, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que Assembléia Legislativa decreta e eu sanciono a seguinte Lei Complementar:

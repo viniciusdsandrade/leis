@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 403, de 13 de outubro de 2011
 
-Assembleia Legislativa do Estado de Rondônia.
-
 DECRETO LEGISLATIVO N° 403, DE 13 DE OUTUBRO DE 2011.
 
 Dá nova redação ao parágrafo único do artigo 2° do Decreto Legislativo n? 309, de 23 de fevereiro de 2010, fixando novo prazo para realizar a consulta plebiscitária referente à criação do Município de Tari- lândia.

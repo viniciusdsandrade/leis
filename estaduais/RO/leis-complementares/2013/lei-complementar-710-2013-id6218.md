@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI COMPLEMENTAR N. 710 , DE 19 DE ABRIL DE 2013. Acrescenta o art. 78-A à Lei Complementar n. 154, de 26 de julho de 1996.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei Complementar: '. Acrescenta o art. 78-A na Lei Complementar n. 154, de 26 de julho de 1996, que passa a

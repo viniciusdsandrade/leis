@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.003, de 22 de novembro de 2005
 
-PODER LEGISLATIVO
-
 LEI Nº 3003 de 22/11/2005
 
 INSTITUI o Programa Amazonense de Promoção do Artesanato e dá outras providências.

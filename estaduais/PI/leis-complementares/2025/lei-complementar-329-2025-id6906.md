@@ -41,8 +41,6 @@ I - o crescimento real da despesa primária corrente não poderá ser inferior a
 
 II - a variação nominal resultante constituirá o limite máximo de despesa para o exercício seguinte, vedada a incorporação automática de créditos adicionais ou outros ajustes temporários à base de cálculo dos exercícios posteriores.
 
-LEI COMPLEMENTAR 329 (0021691097) SEI 00017.003583/2025-16 / pg. 1
-
 ......................................................................................................” (NR)
 
 **Art. 2º** Esta Lei Complementar entra em vigor na data de sua publicação.
@@ -54,9 +52,3 @@ PALÁCIO DE KARNAK, em Teresina (PI), 17 de dezembro de 2025.
 (assinado eletronicamente) IVANOVICK FEITOSA DIAS PINHEIRO Secretário de Governo
 
 Documento assinado eletronicamente por RAFAEL TAJRA FONTELES, Governador do Estado do Piauí, em 19/12/2025, às 13:08, conforme horário oficial de Brasília, com fundamento no Cap. III, Art. 14 do Decreto Estadual nº 18.142, de 28 de fevereiro de 2019.
-
-A autenticidade deste documento pode ser conferida no site https://sei.pi.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código verificador 0021691097 e o código CRC 2B15896C.
-
-Referência: Caso responda este Documento, indicar expressamente o Processo nº SEI nº 0021691097 00017.003583/2025-16
-
-LEI COMPLEMENTAR 329 (0021691097) SEI 00017.003583/2025-16 / pg. 2

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.156, de 28 de dezembro de 2022
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.156, DE 28 DE DEZEMBRO DE 2022.
 
 DISPÕE sobre a afixação de placas informativas sobre a proibição do abandono de animais e seus reflexos penais nos cemitérios públicos, no âmbito do Estado do Amazonas.
@@ -30,5 +28,3 @@ DECRETA:
 **Art. 3º** O Poder Executivo poderá regulamentar esta Lei estabelecendo as normas necessárias ao seu fiel cumprimento.
 
 **Art. 4º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

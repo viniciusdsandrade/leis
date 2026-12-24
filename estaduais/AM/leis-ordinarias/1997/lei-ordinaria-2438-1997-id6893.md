@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.438, de 12 de maio de 1997
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2438 de 12/05/1997
 
 AUTORIZA o Poder Executivo a vender as ações da HERMASA Navegação da Amazônia S.A., de propriedade do Estado do Amazonas e dá outras providências.
@@ -28,5 +26,3 @@ AUTORIZA o Poder Executivo a vender as ações da HERMASA Navegação da Amazôn
 **Art. 2º** - O valor proveniente da venda das ações prevista nesta Lei, será utilizado em investimentos no interior do Estado, em projetos de atividades econômicas privadas, através de participação acionária e/ou em infra-estrutura básica social e econômica.
 
 **Art. 3º** - Revogadas as disposições em contrário, esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

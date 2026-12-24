@@ -17,10 +17,6 @@ baixado_em: 2026-10-13
 
 V
 
-GOVERNO DO ESTADO DE RONDÔNIA
-
-GOVERNADORIA
-
 LEI COMPLEMENTAR N° 60 DE 21 DE JULHO DE 1992.
 
 Dispõe sobre a Política Agrícola do Estado de Rondônia, e dá ou trás providências.

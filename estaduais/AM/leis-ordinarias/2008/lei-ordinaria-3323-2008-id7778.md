@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.323, de 22 de dezembro de 2008
 
-PODER LEGISLATIVO
-
 LEI Nº 3323 de 22/12/2008
 
 ALTERA, na forma que especifica, a Lei n.º 3.114, de 08 de janeiro de 2007, que INSTITUI o PLANO DE CARREIRA E REMUNERAÇÃO DOS SERVIDORE S T É C N I C O S E ADMINISTRATIVOS DA UNIVERSIDADE DO ESTADO DO AMAZONAS e dá outras providências.

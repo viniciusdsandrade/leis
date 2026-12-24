@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.101, de 23 de dezembro de 1991
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2101 de 23/12/1991
 
 AUTORIZA o Poder Executivo a promover doação de imóvel a União Federal representada pela Secretária de Ciência e Tecnologia da Presidência da República destinado ao Instituto Nacional de pesquisa da Amazônia.
@@ -26,5 +24,3 @@ AUTORIZA o Poder Executivo a promover doação de imóvel a União Federal repre
 **Art. 3°** - A doação em apreço será formalizada através de escritura pública de doação, que será levada a registro no competente Cartório Imobiliário da Comarca de Manaus.
 
 Art. 4°- Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

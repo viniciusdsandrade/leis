@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.714, de 15 de fevereiro de 2012
 
-PODER LEGISLATIVO
-
 LEI Nº 3714 de 15/02/2012
 
 ALTERA, na forma que especifica, a Lei Delegada n. 87, de 18 de maio de 2007, que “DISPÕE sobre a POLÍCIA CIVIL DO ESTADO DO AMAZONAS, definindo suas finalidades, competências e estrutura organizacional, fixando o seu quadro de cargos comissionados e estabelecendo outras providências.”

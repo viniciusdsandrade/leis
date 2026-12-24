@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 1828, DE 20 DE DEZEMBRO DE 2007. Autoriza o Poder Executivo a doar bens que tenham sido adquiridos, produzidos e/ou construídos através de recursos provenientes da celebração de convênios.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei: Ar. 1º. Fica o Poder Executivo autorizado a doar os bens móveis e imóveis adquiridos, produzidos e/ou construídos pelos municípios ou pelas entidades convenentes com recursos provenientes de convênios celebrados com o Governo do Estado, independente da fonte de recursos.

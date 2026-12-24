@@ -13,11 +13,7 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 4.711, de 15 de janeiro de 2020
 
-16/01/2020 SEI/ABC - 9740710 - Lei
-
 Diário Oficial do Estado de Rondônia nº 10 Disponibilização: 16/01/2020 Publicação: 15/01/2020
-
-GOVERNADORIA - CASA CIVIL
 
 LEI Nº 4.711, DE 15 DE JANEIRO DE 2020.
 
@@ -35,10 +31,4 @@ Palácio do Governo do Estado de Rondônia, em 15 de janeiro de 2020, 132° da R
 
 JOSÉ ATÍLIO SALAZAR MARTINS Governador em exercício
 
-Documento assinado eletronicamente por JOSÉ ATÍLIO SALAZAR MARTINS, Vice-Governador, em 15/01/2020, às 13:17, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 9740710 e o código CRC 418E4468.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0030.465875/2019-14 SEI nº 9740710
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=11003883&inf… 1/1
+Documento assinado eletronicamente por JOSÉ ATÍLIO SALAZAR MARTINS, Vice-Governador, em 15/01/2020, às 13:17, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.

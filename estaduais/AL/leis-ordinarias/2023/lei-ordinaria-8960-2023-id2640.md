@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # LEI ORDINARIA nº 8.960, de 14 de setembro de 2023
 
-ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
-
 LEI Nº 8.960, DE 14 DE SETEMBRO DE 2023. PROPÕE ALTERAÇÃO NA LEI ESTADUAL Nº 7.858, DE 28 DE DEZEMBRO DE 2016, E DÁ OUTRAS PROVIDÊNCIAS.
 
 O GOVERNADOR DO ESTADO DE ALAGOAS Faço saber que o Poder Legislativo Estadual decreta e eu sanciono a seguinte Lei:

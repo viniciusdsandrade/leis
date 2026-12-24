@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.916, de 01 de agosto de 2013
 
-PODER LEGISLATIVO
-
 LEI Nº 3916 de 01/08/2013
 
 DISPÕE sobre as diretrizes para a elaboração e a execução da Lei Orçamentária de 2014, e dá outras providências.

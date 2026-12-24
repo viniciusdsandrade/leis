@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDONIA
-
 LEI N° DE 11 DE MAIO DE 1988
 
 Cria o Município de Machadi nho D'Oeste, desmembrado dos Municípios de Ariquemes, Jaru e Ji-Paraná

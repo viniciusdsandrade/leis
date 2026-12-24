@@ -16,8 +16,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 193 Disponibilização: 10/10/2025 Publicação: 10/10/2025
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI N° 6.196, DE 10 DE OUTUBRO DE 2025.
 
 Autoriza o Poder Executivo a abrir crédito adicional suplementar por excesso de arrecadação, em favor da unidade orçamentária Secretaria de Estado de Finanças - Sefin, e crédito adicional suplementar por anulação, em favor da unidade orçamentária Secretaria de Estado de Obras e Serviços Públicos - Seosp, até o valor de R$ 13.097.000,00.
@@ -37,8 +35,6 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa de
 Rondônia, 10 de outubro de 2025; 204° da Independência e 137° da República.
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
-
-Lei N° 6.196, DE 10 DE OUTUBRO DE 2025. (0065266295) SEI 0035.004639/2025-23 / pg. 1
 
 ## ANEXO I
 
@@ -64,14 +60,6 @@ CRÉDITO POR ANULAÇÃO REDUZ
 
 CRÉDITO ADICIONAL SUPLEMENTAR POR ANULAÇÃO SUPLEMENTA
 
-Lei N° 6.196, DE 10 DE OUTUBRO DE 2025. (0065266295) SEI 0035.004639/2025-23 / pg. 2
-
 DE OBRAS E SERVIÇOS 13.097.000,00 PÚBLICOS - SEOSP EFETUAR 27.001.15.451.2183.2428 TRANSFERÊNCIAS 444042 1.899.0 13.097.000,00 VOLUNTÁRIAS
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 10/10/2025, às 13:55, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0065266295 e o código CRC 3F17E0C7.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.004639/2025-23 SEI nº 0065266295
-
-Lei N° 6.196, DE 10 DE OUTUBRO DE 2025. (0065266295) SEI 0035.004639/2025-23 / pg. 3

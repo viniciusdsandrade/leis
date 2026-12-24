@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 2.467, de 18 de maio de 2011
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 2467, DE 18 DE MAIO DE 2011.
 
 Declara de utilidade pública a Associação dos Cowboys Profissionais de Rodeio do Estado de Rondônia - ACPR, com sede no Município de Caçoai.

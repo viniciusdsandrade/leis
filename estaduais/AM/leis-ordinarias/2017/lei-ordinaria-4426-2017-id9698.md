@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.426, de 09 de janeiro de 2017
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.426, DE 9/1/2017
 
 INSTITUI o Dia Estadual do Mestre de Cerimônia no âmbito do Estado do Amazonas.
@@ -28,5 +26,3 @@ DECRETA:
 **Art. 2.º** A data instituída por esta Lei passará a integrar o Calendário Oficial do Estado do Amazonas.
 
 **Art. 3.º** Esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444, CNPJ: 04.530.820/0001-46 www.aleam.gov.br

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.062, de 27 de dezembro de 2019
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.062, DE 27 DE DEZEMBRO DE 2019.
 
 INSTITUI o Selo Empresa Amiga do Consumidor.
@@ -46,5 +44,3 @@ III – viabilizar solução de demandas consumeristas pela via administrativa, 
 **Art. 8.º** O Poder Executivo regulamentará esta Lei no que couber.
 
 **Art. 9.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

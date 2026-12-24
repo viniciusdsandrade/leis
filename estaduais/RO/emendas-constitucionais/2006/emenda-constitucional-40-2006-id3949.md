@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Emenda Constitucional nº 40, de 18 de janeiro de 2006
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 EMENDA CONSTITUCIONAL N° 040/2006
 
 Modifica a redação do artigo 128 da Constituição Estadual.

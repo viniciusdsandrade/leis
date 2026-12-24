@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 235 Disponibilização: 15/12/2023 Publicação: 14/12/2023
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.680, DE 14 DE DEZEMBRO DE 2023. Autoriza o Poder Executivo a abrir crédito adicional suplementar por excesso de arrecadação, até o valor de R$ 192.196,80, em favor da unidade orçamentária Secretaria de Estado de Segurança, Defesa e Cidadania - SESDEC.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -48,7 +46,3 @@ Código Especificação Tipo de Valor
 OUTRAS TRANSFERÊNCIAS DE 17179901 CONVÊNIOS DA UNIÃO E DE A 1.700.0 192.196,80 SUAS ENTIDADES - PRINCIPAL
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 14/12/2023, às 16:01, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0044472485 e o código CRC C40F04CC.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.003307/2023-60 SEI nº 0044472485

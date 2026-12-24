@@ -38,5 +38,3 @@ IV - divulgar os direitos relativos aos portadores de doenças inflamatórias in
 **Art. 4.º** Caberá à Diretoria de Comunicação da Assembleia Legislativa, estabelecer período de divulgação da campanha.
 
 **Art. 5.º** Esta Resolução entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444, CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

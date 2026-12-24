@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 974, de 15 de maio de 2001
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEIN° 974 , DE 15 DE MAIO DE 2001
 
 Dispõe sobre a prorrogação da Lei n° 895, de 08 de maio de 2000.

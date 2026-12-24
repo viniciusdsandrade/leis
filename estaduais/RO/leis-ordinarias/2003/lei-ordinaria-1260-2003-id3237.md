@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.260, de 04 de dezembro de 2003
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEIN0 1260 ,DE l\* DE DEZEMBRO DE 2003.
 
 Proíbe a interrupção da execução de obras e serviços públicos.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.333, de 10 de dezembro de 2020
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.333, DE 10 DE DEZEMBRO DE 2020.
 
 DISPÕE sobre a formação de equipes de apoio em todas as escolas públicas do ensino fundamental e médio.
@@ -38,5 +36,3 @@ DECRETA:
 **Art. 3.º** Ao término do mandato, cada integrante da equipe receberá da direção do estabelecimento, uma declaração escrita, para fins curriculares, constando que o mesmo participou, naquele ano letivo, de uma equipe de apoio.
 
 **Art. 4.º** Esta Lei entra em vigor na data de sua publicação oficial.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

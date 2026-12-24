@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 90, de 20 de setembro de 2011
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI COMPLEMENTAR Nº 90/2011 de 20/09/2011
 
 Ementa: ALTERA dispositivo da Lei Orgânica do Tribunal de Contas do Estado do Amazonas e dá outras providências.
@@ -44,5 +42,3 @@ Texto:
 **Art. 2º** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário, em especial o
 
 art. 3º da Lei Ordinária n. 3.452, de 10 de dezembro de 2009.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

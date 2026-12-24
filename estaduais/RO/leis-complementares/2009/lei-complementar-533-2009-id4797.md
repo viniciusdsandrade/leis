@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 533, de 18 de novembro de 2009
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI COMPLEMENTAR N° 533, DE 18 DE NOVEMBRO DE 2009.
 
 Altera os Anexos I e III da Lei Complementar n° 529, de 10 de novembro de 2009.

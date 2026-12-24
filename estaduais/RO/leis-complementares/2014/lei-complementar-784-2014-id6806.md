@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI COMPLEMENTAR N. 784 , DE 30 DE JUNHO DE 2014. Acrescenta dispositivos ao artigo 2° e revoga o inciso VI, do § 2°, do artigo 7°, da Lei Complementar n° 233, de 6 de junho de 2000.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei Complementar:

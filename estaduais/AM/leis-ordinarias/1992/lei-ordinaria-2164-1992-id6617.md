@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.164, de 22 de setembro de 1992
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2164 de 22/09/1992
 
 DÁ nova redação ao Parágrafo Único do artigo 33 da Lei nº 1.939 de 27 de dezembro de 1989.
@@ -32,5 +30,3 @@ c) executar processos de revistas que atente contra a moral e os bons costumes.
 d) prática de violência sexual prevalecendo-se de sua condição hierárquica superior, na relação de trabalho.
 
 **Art. 2º** - Revogadas as disposições em contrário, esta proposição entrará em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.850, de 13 de julho de 1988
 
-PODER LEGISLATIVO
-
 LEI Nº 1850 de 13/07/1988
 
 AUTORIZA o Poder Executivo a constituir a Sociedade de Economia Mista Companhia de Pescados da Amazônia S/A (ERRATA D.Of. nº 26.520, de 12.07.88).

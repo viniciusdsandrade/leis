@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 3.342, de 01 de abril de 2014
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEIN. 3.342 , DE 1Q DE ABRIL DE 2014.
 
 Dispõe sobre o parcelamento de débitos do Estado de Rondônia com seu Regime Próprio de Previdência Social - RPPS.

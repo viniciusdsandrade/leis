@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 164 Disponibilização: 29/08/2025 Publicação: 29/08/2025
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI N° 6.144, DE 29 DE AGOSTO DE 2025. Cria, na estrutura da Polícia Civil do Estado de Rondônia, o Departamento de Combate à Corrupção e ao Crime Organizado - Decco e o Departamento de Inteligência Policial - DIP, e revoga a Lei n° 4.630, de 31 de outubro de 2019.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -45,7 +43,7 @@ d) Núcleo de Tecnologia da Informação; e
 
 e) Núcleo de Gestão e Conformidade de Dados;
 
-VIII - Laboratório de Tecnologia contra Crimes Cibernéticos - Ciber-Lab: https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=65798346&inf… 1/3
+VIII - Laboratório de Tecnologia contra Crimes Cibernéticos - Ciber-Lab:
 
 a) Núcleo de Inteligência Cibernética;
 
@@ -89,16 +87,8 @@ IX - Núcleo de Comissariado e Disque Denúncia.
 
 **Art. 9°** Esta Lei entra em vigor na data de sua publicação.
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=65798346&inf… 2/3
-
 Rondônia, 29 de agosto de 2025; 204° da Independência e 137° da República.
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 29/08/2025, às 14:05, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0063564042 e o código CRC FA4E501C.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0019.016772/2025-21 SEI nº 0063564042
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=65798346&inf… 3/3

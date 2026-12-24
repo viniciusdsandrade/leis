@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.676, de 12 de novembro de 2021
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.676, DE 12 DE NOVEMBRO DE 2021.
 
 DISPÕE sobre as práticas e condutas em temporadas de compras no estilo black friday.
@@ -46,5 +44,3 @@ II – criar um ambiente de legalidade e respeito mútuo entre os estabeleciment
 **Art. 6º** A fiscalização do cumprimento desta Lei e a aplicação das penalidades competem aos órgãos de Proteção e Defesa do Consumidor.
 
 **Art. 7º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

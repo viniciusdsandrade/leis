@@ -15,8 +15,6 @@ baixado_em: 2026-10-15
 
 -,
 
-Assembleia Legislativa do Estado de Rondônia
-
 DECRETO LEGISLATIVO N° 695, DE 26 DE ABRIL DE 2017.
 
 Concede a Medalha do Mérito Legislativo ao Major Gustavo Luiz de Lima Correia.

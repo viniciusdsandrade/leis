@@ -16,8 +16,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE RONDÔNIA ASSEMBLEIA LEGISLATIVA
-
 LEI COMPLEMENTAR N° 289, DE 10 DE DEZEMBRO DE 2003. Dispõe sobre o subsídio dos Auditores e Procuradores do Ministério Público junto ao Tribunal de Contas do Estado e dá outras providências.
 
 O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RONDÔNIA, Faço saber que a Assembléia Legislativa do Estado de Rondônia decretou, o Governador do Estado de Rondônia sancionou, e eu, Carlão de Oliveira, Presidente da Assembléia, nos termos dos §§ 3° e 7°, do

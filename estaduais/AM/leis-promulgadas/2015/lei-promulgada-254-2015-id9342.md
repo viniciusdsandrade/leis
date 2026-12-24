@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 254, de 31 de março de 2015
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI PROMULGADA Nº 254 de 31/03/2015
 
 DISPÕE sobre aquisição, por órgãos e entidades da administração pública estadual, de gêneros alimentícios produzidos por agricultor familiar ou empreendedor familiar rural.
@@ -36,5 +34,3 @@ II - inviabilidade de fornecimento regular e constante dos gêneros alimentício
 III - inadequação dos gêneros alimentícios às condições higiênico-sanitárias pertinentes.
 
 **Art. 2.º** Esta Lei entra em vigor na data de sua publicação, não se aplicando aos contratos em execução.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

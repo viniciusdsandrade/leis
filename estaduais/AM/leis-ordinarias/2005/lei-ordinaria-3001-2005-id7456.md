@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.001, de 18 de novembro de 2005
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3001 de 18/11/2005
 
 DISPÕE sobre a obrigatoriedade de casas especializadas em vendas de fardamentos militares, em geral, bem como da polícia militar e polícia civil, número de matrícula e registro da corporação a qual pertence o pretenso comprador, que especifica.
@@ -28,5 +26,3 @@ DISPÕE sobre a obrigatoriedade de casas especializadas em vendas de fardamentos
 **Art. 4º** - O Poder Executivo regulamentará esta Lei em 60 (sessenta) dias, a partir da data de sua publicação.
 
 **Art. 5º** - Esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

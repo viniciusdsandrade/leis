@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 288, de 17 de novembro de 2003
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 LEI COMPLEMENTAR N° 288, DE 17 DE NOVEMBRO DE 2003.
 
 Matéria vetada pelo Governador do Estado e mantido o texto pela Assembléia Legislativa, do Projeto de Lei Complementar que "Altera o artigo 209, da Lei Complementar n° 93, de 3 de novembro de 1993".

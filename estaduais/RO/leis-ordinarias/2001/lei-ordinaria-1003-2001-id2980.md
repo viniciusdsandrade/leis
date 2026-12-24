@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.003, de 27 de julho de 2001
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEIN0 1003 ,DE 27 DE JULHO DE 2001.
 
 Autoriza o Poder Executivo conceder a isenção do pagamento do ITCD e IPVA para as associações e cooperativas de produtores rurais, quando do recebimento de bens doados pelo Poder Público Estadual e Municipal.

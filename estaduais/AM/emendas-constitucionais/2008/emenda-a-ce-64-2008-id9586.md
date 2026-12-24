@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Emenda a CE nº 64, de 09 de dezembro de 2008
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 EMENDA A CE Nº 64 de 09/12/2008
 
 ALTERA o § 2° do artigo 20, da Constituição do Estado do Amazonas, e dá outras providências.
@@ -28,5 +26,3 @@ EMENDA CONSTITUCIONAL:
 **Art. 2º** - Esta Emenda Constitucional entra em vigor na data de sua publicação, gerando seus efeitos a contar das eleições de 2010.
 
 **Art. 3º** - Revogam-se as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

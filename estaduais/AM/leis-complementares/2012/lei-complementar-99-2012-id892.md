@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 99, de 13 de março de 2012
 
-PODER LEGISLATIVO
-
 LEI COMPLEMENTAR Nº 99/2012 de 13/03/2012
 
 Ementa: ALTERA os artigos 130 a 141 da Lei Complementar n. 17, de 23 de janeiro de 1997, adequando a Justiça de Paz às normas da Constituição Federal, e dá outras providências.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 133, de 07 de junho de 1985
 
-PODER LEGISLATIVO
-
 RESOLUÇÃO LEGISLATIVA Nº 133/1985 de 07/06/1985
 
 Ementa: INTRODUZ alterações do Regimento Interno da Assembléia Legislativa, reestruturando as Comissões Técnicas Permanentes.

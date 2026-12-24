@@ -31,12 +31,10 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa de
 
 ANEXO I CRÉDITO POR ANULAÇÃO REDUZ
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=10152055&in... 1/2
-
 10.000,00 | 03.011.02.122.2065.1616 IMPLANTAR USINA 3390 0601 FOTOVOLTAICA NO PODER JUDICIARIO DE RONDÔNIA 5.869.000,00 4490 0601 R$ 5.879.000,00 TOTAL
 
 ANEXO II CRÉDITO ADICIONAL ESPECIAL POR ANULAÇÃO SUPLEMENTA
 
 REFORMAR PREDIC 0601
 
-DO FORUM SANDRA 03.011.02.122.2065.1412 4490 NASCIMENTO TOTAL R$ 5.879.000,00 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em sei! 20/11/2019, às 16:27, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e assinatura eletrônica seus §§ 1° e 2°, do Decreto nº 21.794, de 5 Abril de 2017. A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 8961743 e o código CRC AC3C3CD8. SEl n° 8961743 Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0035.448099/2019-48 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=10152055&in... 2/2
+DO FORUM SANDRA 03.011.02.122.2065.1412 4490 NASCIMENTO TOTAL R$ 5.879.000,00 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em sei! 20/11/2019, às 16:27, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e assinatura eletrônica seus §§ 1° e 2°, do Decreto nº 21.794, de 5 Abril de 2017.  SEl n° 8961743 Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0035.448099/2019-48

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.494, de 15 de maio de 2025
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.494, DE 15 DE MAIO DE 2025.
 
 INSTITUI a Semana Estadual de Doação de Leite Humano.
@@ -38,5 +36,3 @@ II – celebrar, conscientizar e divulgar o tema da Doação de Leite Humano atr
 **Art. 5º** Ao Poder Executivo cabe estabelecer a regulamentação e fixação da programação a ser desenvolvida durante a Semana Estadual de Doação de Leite Humano, instituída por esta Lei.
 
 **Art. 6º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

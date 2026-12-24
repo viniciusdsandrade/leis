@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.027, de 06 de maio de 2014
 
-PODER LEGISLATIVO
-
 LEI Nº 4027 de 06/05/2014
 
 INSTITUI o Fundo de Amparo e Proteção a Vítimas e Testemunhas Ameaçadas.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.182, de 05 de novembro de 2007
 
-PODER LEGISLATIVO
-
 LEI Nº 3182 de 05/11/2007
 
 ALTERA, na forma que especifica, a Lei n° 2.826, de 29 de setembro de 2003, que regulamenta a Política Estadual de Incentivos Fiscais e Extrafiscais, e dá outras providências.

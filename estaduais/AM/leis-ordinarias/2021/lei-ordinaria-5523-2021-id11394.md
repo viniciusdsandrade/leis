@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.523, de 06 de julho de 2021
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.523, DE 6 DE JULHO DE 2021.
 
 ALTERA o Plano Plurianual para o período 2020-2023.
@@ -30,5 +28,3 @@ Anexo I, na forma anexa a esta Lei, de acordo com as Orientações Estratégicas
 **Art. 2.º** A inclusão, exclusão e alteração de programas e ações, bem como de seus respectivos atributos, tem como finalidade ajustá-los às circunstâncias e à reavaliação da realidade social, econômica e financeira do Estado e, também, ao processo gradual de reestruturação do gasto público, em cumprimento à Lei Complementar n. 101, de 4 de maio de 2000 (Lei de Responsabilidade Fiscal).
 
 **Art. 3.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

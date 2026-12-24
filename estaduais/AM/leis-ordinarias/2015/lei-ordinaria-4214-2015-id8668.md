@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.214, de 08 de outubro de 2015
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 4214 de 08/10/2015
 
 AUTORIZA o Poder Executivo a isentar do ICMS o fornecimento de energia elétrica para os consumidores beneficiados pela Tarifa Social de Energia Elétrica, enquadrados na Subclasse Residencial Baixa Renda, nos termos da legislação federal.
@@ -26,5 +24,3 @@ AUTORIZA o Poder Executivo a isentar do ICMS o fornecimento de energia elétrica
 **Art. 2.º** Fica o Poder Executivo autorizado a expedir normas regulamentares para a execução do disposto nesta Lei.
 
 **Art. 3.º** Esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

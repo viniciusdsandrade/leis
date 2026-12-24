@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 681, de 28 de fevereiro de 2013
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO Nº 681 de 28/02/2013 Ementa:
 
 APROVA os nomes abaixo listados para comporem o Conselho Estadual de Acompanhamento e Controle Social do Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação/Conselho do FUNDEB.
@@ -32,5 +30,3 @@ DESIGNAÇÃO
 REPRESENTAÇÃO TITULAR SUPLENTE Poder Executivo Estadual CYNTHIA MARIA BINDÁ LEITE DALIMAR DE MATOS RIBEIRO RECONDUÇÃO REPRESENTAÇÃO TITULARES SUPLENTES Poder Executivo Estadual OTONIS DIÓGENES MATINS LOPES REGINA MARIA CABRAL FREIRE NORINETE GARCIA REGO HELENE LENIZE FRANÇA GARCIA
 
 **Art. 2.º** Este Decreto Legislativo entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

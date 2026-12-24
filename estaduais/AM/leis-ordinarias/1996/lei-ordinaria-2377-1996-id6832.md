@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.377, de 03 de janeiro de 1996
 
-PODER LEGISLATIVO
-
 LEI Nº 2377 de 03/01/1996
 
 DISPÕE sobre o Plano de Carreiras, Cargos e Vencimentos da Secretaria de Estado da Educação e dá outras providências. (Decreto nº 16.952, D.Of. nº 28.362 de 22.09.96 – Enquadra funcionários da SEDUC). (Decreto nº 18.135, D.Of. nº 28.773 de 26.09.97 - Enquadra os servidores da SEDUC nos cargos de carreira e vencimentos).

@@ -57,8 +57,6 @@ XXX - a iniciativa para propor ao Conselho Superior da Defensoria Pública ediç
 
 **Art. 77-B.** O Defensor Público do Estado poderá ser cedido ou colocado à
 
-LEI COMPLEMENTAR 332 (0021874589) SEI 00010.015933/2025-49 / pg. 1
-
 disposição de órgão ou entidade da União, dos Estados, do Distrito Federal, dos Municípios ou Poder Judiciário, para o exercício de cargo em comissão ou função de confiança, mediante ato fundamentado do Defensor Público- Geral.
 
 **§ 1º** A cessão de que trata o caput dar-se-á com ônus para o cessionário, mantida a contagem de tempo de serviço para todos os efeitos legais, exceto para promoção por merecimento;
@@ -97,16 +95,8 @@ III - multa de mora de 2% (dois por cento) sobre o valor atualizado do débito.
 
 PALÁCIO DE KARNAK, em Teresina (PI), 07 de janeiro de 2026.
 
-LEI COMPLEMENTAR 332 (0021874589) SEI 00010.015933/2025-49 / pg. 2
-
 (assinado eletronicamente) RAFAEL TAJRA FONTELES Governador do Estado
 
 (assinado eletronicamente) PEDRO ALVES DE CARVALHO ROCHA FILHO Secretário de Governo, em substituição
 
 Documento assinado eletronicamente por RAFAEL TAJRA FONTELES, Governador do Estado do Piauí, em 07/01/2026, às 23:14, conforme horário oficial de Brasília, com fundamento no Cap. III, Art. 14 do Decreto Estadual nº 18.142, de 28 de fevereiro de 2019.
-
-A autenticidade deste documento pode ser conferida no site https://sei.pi.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código verificador 0021874589 e o código CRC 38BD1013.
-
-Referência: Caso responda este Documento, indicar expressamente o Processo nº SEI nº 0021874589 00010.015933/2025-49
-
-LEI COMPLEMENTAR 332 (0021874589) SEI 00010.015933/2025-49 / pg. 3

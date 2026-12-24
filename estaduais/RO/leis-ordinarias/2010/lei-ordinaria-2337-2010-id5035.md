@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 2.337, de 19 de julho de 2010
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 2337, DE 19 DE JULHO DE 2010.
 
 Autoriza o Poder Executivo Estadual proceder a doação de imóvel de propriedade do Estado de Rondônia para a União Federal, nas condições que especifica.

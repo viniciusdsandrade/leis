@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.531, de 16 de agosto de 2010
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3531 de 16/08/2010
 
 DISPÕE sobre a divulgação de fotografias de pessoas desaparecidas do Estado do Amazonas na forma que menciona a lei e dá outras providências. (De autoria do Deputado Carlos Alberto)
@@ -42,5 +40,3 @@ IV - durante todo o horário de funcionamento, nos casos dos incisos I e II do a
 **Art. 3º** - A atualização do rol de fotografias será procedida a cada trimestre, sendo de incumbência da Secretaria de Estado de Segurança Pública (SSP), em conformidade com o parágrafo único do artigo 1º.
 
 **Art. 9º** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

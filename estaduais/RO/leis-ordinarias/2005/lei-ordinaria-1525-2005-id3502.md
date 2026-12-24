@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.525, de 13 de setembro de 2005
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 1525, DE 13 DE SETEMBRO DE 2005.
 
 Declara de utilidade pública a Associação de Pais e Amigos dos Excepcionais Centro Educacional de No va Brasilândia D'Oeste - CNEB.

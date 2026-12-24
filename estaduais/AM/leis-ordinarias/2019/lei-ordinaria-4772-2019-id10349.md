@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.772, de 11 de janeiro de 2019
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.772, DE 11 DE JANEIRO DE 2019.
 
 DISPÕE sobre a obrigatoriedade de divulgação dos benefícios para jovens de baixa renda no serviço de transporte coletivo interestadual, no âmbito do Estado do Amazonas.
@@ -32,5 +30,3 @@ D E C R E T A:
 **Art. 2.º** As sanções pelo descumprimento desta Lei serão as previstas no Código de Defesa do Consumidor, com suas penas e multas, na Lei Federal n. 8.078, de 11 de setembro de 1990.
 
 **Art. 3.º** Esta Lei entra em vigor 90 (noventa) dias após a sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444 www.ale.am.gov.br

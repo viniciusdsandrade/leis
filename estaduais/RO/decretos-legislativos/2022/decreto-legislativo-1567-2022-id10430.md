@@ -17,8 +17,6 @@ baixado_em: 2026-10-15
 
 Autor Dep. Jair Montes DO-e-ALE n°\_ de 17/03/22
 
-Assembleia Legislativa do Estado de Rondônia.
-
 DECRETO LEGISLATIVO Nº 1.567, DE 16 DE MARÇO DE 2022. Concede o Título Honorífico de Honra ao Mérito ao Senhor Carlos Alberto Martins Manvailer.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do inciso IX do § 1º do artigo 14, combinado com os artigos 166 e 167 do Regimento Interno, promulga o seguinte Decreto Legislativo:

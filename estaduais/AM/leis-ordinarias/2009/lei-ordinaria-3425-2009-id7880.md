@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.425, de 27 de agosto de 2009
 
-PODER LEGISLATIVO
-
 LEI Nº 3425 de 27/08/2009
 
 DISPÕE sobre a transformação da FUNDAÇÃO DE HEMATOLOGIA E HEMOTERAPIA DO AMAZONAS – FHEMOAM em FUNDAÇÃO HOSPITALAR DE HEMATOLOGIA E HEMOTERAPIA DO AMAZONAS - FHEMOAM, ALTERA, na forma que especifica, a Lei Delegada n.º 109, de 18 de maio de 2007, e dá outras providências.

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 121 Disponibilização: 26/06/2026 Publicação: 25/06/2026
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI N° 6.451, DE 25 DE JUNHO DE 2026.
 
 Autoriza o Poder Executivo a abrir crédito adicional suplementar por anulação, até o valor de R$ 2.664.000,00, em favor da unidade o r ç a m e n t á r i a Entidade Autárquica de Assistência Técnica e Extensão Rural do Estado de Rondônia - Emater/RO.
@@ -37,8 +35,6 @@ MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 CRÉDITO POR ANULAÇÃO REDUZ
 
-Lei N° 6.451, DE 25 DE JUNHO DE 2026. (73730173) SEI 0035.001975/2026-03 / pg. 1
-
 ASSEGURAR A REMUNERAÇÃO DE PESSOAL 19.025.20.122.2024.4234 ATIVO E ENCARGOS SOCIAIS 319011 1.500.0 2.664.000,00 EM ATIVIDADES FINALÍSTICAS TOTAL R$ 2.664.000,00
 
 ## ANEXO II
@@ -48,9 +44,3 @@ CRÉDITO ADICIONAL SUPLEMENTAR POR ANULAÇÃO SUPLEMENTA
 ATENDER A SERVIDORES 19.025.20.122.1015.2091 339046 1.500.0 666.000,00 COM AUXÍLIOS ATENDER SERVIDORES DE 19.025.20.122.2024.4091 ATIVIDADES FINALÍSTICAS 339046 1.500.0 1.998.000,00 COM AUXÍLIOS TOTAL R$ 2.664.000,00
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 25/06/2026, às 20:41, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 73730173 e o código CRC 584BF850.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.001975/2026-03 SEI nº 73730173
-
-Lei N° 6.451, DE 25 DE JUNHO DE 2026. (73730173) SEI 0035.001975/2026-03 / pg. 2

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.930, de 21 de dezembro de 2004
 
-PODER LEGISLATIVO
-
 LEI Nº 2930 de 21/12/2004
 
 ESTIMA a Receita e fixa a Despesa do Estado para o exercício financeiro de 2.005 e dá outras providências.

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 232 Disponibilização: 10/12/2025 Publicação: 09/12/2025
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI COMPLEMENTAR N° 1.312, DE 9 DE DEZEMBRO DE 2025.
 
 Fica autorizada, no âmbito da Assembleia Legislativa do Estado de Rondônia - ALERO, a implementação da Politica Sazonal de Reconhecimento e Valorização de colaboradores auxiliares - estagiários, menores aprendizes e terceirizados - e dá outras providências.
@@ -35,11 +33,7 @@ II - menores aprendizes: colaboradores auxiliares cujo regime jurídico segue a 
 
 III - terceirizados: aqueles contratados por empresa prestadora de serviços para atuar nas instalações de uma tomadora de serviços, no caso, a Assembleia Legislativa do Estado de Rondônia - ALE/RO, havendo vínculo empregatício somente com a empresa prestadora de serviço, assim como competindo a esta a assunção por todos os encargos trabalhistas, nos termos da Lei n° 6.019, de 3 de janeiro de 1974.
 
-**Art. 2°** A Política Sazonal de Reconhecimento e Valorização dos Colaboradores Auxiliares
-
-Lei Complementar Nº 1.312, DE 9 DE DEZEMBRO DE 2025. (0067098005) SEI 0005.007696/2025-11 / pg. 1
-
-obedece aos seguintes princípios:
+**Art. 2°** A Política Sazonal de Reconhecimento e Valorização dos Colaboradores Auxiliares obedece aos seguintes princípios:
 
 I - mera liberalidade;
 
@@ -79,14 +73,6 @@ Rondônia, 9 de dezembro de 2025; 204° da Independência e 137° da República.
 
 MARCOS JOSÉ ROCHA DOS SANTOS
 
-Lei Complementar Nº 1.312, DE 9 DE DEZEMBRO DE 2025. (0067098005) SEI 0005.007696/2025-11 / pg. 2
-
 Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 09/12/2025, às 18:40, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0067098005 e o código CRC 6264E208.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0005.007696/2025-11 SEI nº 0067098005
-
-Lei Complementar Nº 1.312, DE 9 DE DEZEMBRO DE 2025. (0067098005) SEI 0005.007696/2025-11 / pg. 3

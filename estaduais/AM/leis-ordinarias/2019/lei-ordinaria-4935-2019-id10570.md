@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.935, de 30 de setembro de 2019
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 4.935, DE 30 DE SETEMBRO DE 2019.
 
 DISPÕE sobre a realização de exame preventivo de câncer de próstata em servidores públicos no âmbito do Estado do Amazonas.
@@ -30,5 +28,3 @@ DECRETA:
 **Art. 3.º** O comprovante do exame realizado será recolhido pelo órgão público e devidamente arquivado.
 
 **Art. 4.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

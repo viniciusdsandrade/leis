@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.365, de 07 de julho de 2016
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.365 DE 11/7/2016
 
 AUTORIZA o Poder Executivo a realizar compensação de ICMS com a sociedade empresária PETROBRAS, na forma que especifica.
@@ -40,5 +38,3 @@ IV - Defensoria Pública 1,0%.
 **Art. 2.º** Fica o Poder Executivo autorizado a realizar as alterações necessárias na Lei n. 4.269, de 15 de dezembro de 2015, que estima a receita e fixa a despesa do Estado para o exercício financeiro de 2016, visando às entradas e compensações de que trata a presente Lei.
 
 **Art. 3.º** Esta Lei entra em vigor na data da sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444, CNPJ: 04.530.820/0001-46 www.aleam.gov.br

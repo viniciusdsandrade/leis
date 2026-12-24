@@ -26,5 +26,3 @@ RESOLUÇÃO LEGISLATIVA:
 **Art. 1º** - Fica transferida para o Teatro Amazonas, a sede da Assembléia Legislativa, durante a realização no dia 1º de janeiro de 2007, da Reunião Solene de posse do Governador e Vice-Governador eleitos no pleito de 1º de outubro de 2006.
 
 **Art. 2º** - Esta Resolução entrará em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

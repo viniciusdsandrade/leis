@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 277, de 26 de abril de 1990
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI nQ 277 DE 26 DE ABRIL DE 1990
 
 Autoriza o Poder Executivo

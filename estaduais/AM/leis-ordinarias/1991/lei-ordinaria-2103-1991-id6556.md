@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.103, de 26 de dezembro de 1991
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2103 de 26/12/1991
 
 CONSIDERA de Utilidade Pública a Associação de Desenvolvimento Comunitário “Nova Esperança – Lago do Josefa-Autazes-Am.
@@ -28,5 +26,3 @@ Parágrafo Único - Incumbe á Secretaria de Estado da Justiça, nos termos da L
 **Art. 3º** - Esta Lei entrará em vigor na data de sua publicação.
 
 Deputado JOSUÉ FILHO Presidente
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

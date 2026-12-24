@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 4.184, de 21 de novembro de 2017
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEIN. 4.184 ,DE 21 DE NOVEMBRO DE 2017.
 
 Dispõe sobre a obrigatoriedade de inclusão do símbolo do transtorno do espectro do Autista nas placas ou avisos de atendimento prioritário e dá outras providencias.

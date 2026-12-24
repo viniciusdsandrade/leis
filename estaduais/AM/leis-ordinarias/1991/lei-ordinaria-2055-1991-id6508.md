@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.055, de 11 de julho de 1991
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2055 de 11/07/1991
 
 AUTORIZA o Poder Executivo a dispensar multa, juros, de mora e reduzir correção monetária de débitos fiscais dos casos que especifica.
@@ -42,5 +40,3 @@ Parágrafo Único - O reconhecimento do beneficio de que trata o artigo anterior
 **Art. 5º** - Fica o Poder Executivo autorizado a baixar as normas complementares para a fiel execução desta Lei.
 
 **Art. 6º** - Revogadas as disposições em contrário, esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

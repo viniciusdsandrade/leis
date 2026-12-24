@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 531, de 17 de dezembro de 1993
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 LEI Ni 531, DE 17 DE DEZEMBRO DE 1993.
 
 Dá nova denominação ao Municí^ pio de Vila Nova do Mamoré.

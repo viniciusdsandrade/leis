@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.369, de 05 de janeiro de 2021
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.369, DE 5 DE JANEIRO DE 2021.
 
 DISPÕE sobre a multa para quem divulgar, por meio eletrônico, notícias falsas (fake news) sobre epidemias, endemias e pandemias.
@@ -30,5 +28,3 @@ DECRETA:
 **Art. 2.º** O Poder Executivo poderá regulamentar a presente Lei para sua fiel execução.
 
 **Art. 3.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

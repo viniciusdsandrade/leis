@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.025, de 05 de janeiro de 2026
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 8.025, DE 5 DE JANEIRO DE 2026.
 
 INSTITUI diretrizes para a criação de Bibliotecas Digitais nas escolas públicas estaduais.
@@ -50,5 +48,3 @@ III – capacitação contínua de educadores no uso pedagógico dessas ferramen
 **Art. 6º** O programa de Bibliotecas Digitais também poderá estabelecer parcerias com plataformas educacionais e editoras, visando ampliar a oferta de conteúdos e recursos adicionais, incluindo livros de literatura, pesquisa científica e desenvolvimento profissional para os educadores.
 
 **Art. 7º** Esta Lei entra em vigor 60 (sessenta) dias após a data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

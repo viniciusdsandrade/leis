@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI COMPLEMENTAR N. 823 , DE 3 DE JUNHO DE 2015. Extingue Cargos de Direção Superior, constantes do
 
 Anexo II, da Lei Complementar n. 733, de 10 de outubro de 2013, na Tabela de Cargos de Direção Superior da Administração Direta e Indireta do Poder Executivo - Secretaria de Estado do Desenvolvimento Ambiental - SEDAM.
@@ -38,8 +36,6 @@ TOTAL
 Lei Complementar n. 733, de 10 de outubro de 2013, passa a vigorar conforme Anexo Único desta Lei Complementar.
 
 **Art. 3°.** Esta Lei Complementar entra em vigor na data de sua publicação. Palácio do Governo do Estado de Rondônia, em 3 de junho de 2015, 127° da República. baur CONFÚCÍO AIRES MOURA Governador
-
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
 
 ANEXO ÚNICO Secretaria de Estado do Desenvolvimento Ambiental - SEDAM Cargo Símbolo Quant. Secretário de Estado Subsídio Secretário Adjunto CDS-12
 

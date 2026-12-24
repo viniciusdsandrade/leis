@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 136, de 28 de novembro de 1997
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 DECRETO LEGISLA TIVO N° 136, DE 28 DE NOVEMBRO DE 1997.
 
 Suspende a execução da Lei n" 530, de 16 de dezembro de 1993.

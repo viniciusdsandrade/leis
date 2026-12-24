@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 374, de 22 de setembro de 1989
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO Nº 374 de 22/09/1989
 
 Ementa:
@@ -30,5 +28,3 @@ DECRETO LEGISLATIVO:
 **Art. 1º** - Fica concedida licença, ao Deputado CARLOS EDUARDO DE SOUZA BRAGA, Líder do Governo na Assembléia Legislativa do Estado do Amazonas, para ausentar-se do País no período de 11 a 14 de setembro de 1989.
 
 **Art. 2º** - Respeitado o disposto no artigo anterior, este Decreto Legislativo entrará em vigor na data de sua promulgação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

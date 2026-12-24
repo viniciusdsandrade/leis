@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 184 Disponibilização: 23/09/2026 Publicação: 23/09/2026
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI N° 6.522, DE 23 DE SETEMBRO DE 2026.
 
 Autoriza o Poder Executivo a abrir crédito adicional suplementar por anulação, até o valor de R$ 54.501.000,00, em favor da unidade orçamentária Tribunal de Justiça do Estado de Rondônia - TJRO.
@@ -37,8 +35,6 @@ MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 CRÉDITO POR ANULAÇÃO REDUZ
 
-Lei N° 6.522, DE 23 DE SETEMBRO DE 2026. (76718164) SEI 0035.002882/2026-98 / pg. 1
-
 ASSEGURAR A REMUNERAÇÃO, O PAGAMENTO DE 03.001.02.122.1012.2481 BENEFÍCIOS E DESPESAS 319092 1.500.0 54.501.000,00 DE CARÁTER INDENIZATÓRIO AOS MAGISTRADOS DO PJRO
 
 TOTAL R$ 54.501.000,00
@@ -50,9 +46,3 @@ CRÉDITO ADICIONAL ADICIONAL SUPLEMENTAR POR ANULAÇÃO SUPLEMENTA
 ASSEGURAR A REMUNERAÇÃO, O PAGAMENTO DE 03.001.02.122.1012.2481 BENEFÍCIOS E DESPESAS 339093 1.500.0 54.501.000,00 DE CARÁTER INDENIZATÓRIO AOS MAGISTRADOS DO PJRO TOTAL R$ 54.501.000,00
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 23/09/2026, às 14:59, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 76718164 e o código CRC 1FA5043B.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.002882/2026-98 SEI nº 76718164
-
-Lei N° 6.522, DE 23 DE SETEMBRO DE 2026. (76718164) SEI 0035.002882/2026-98 / pg. 2

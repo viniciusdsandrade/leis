@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.158, de 01 de abril de 2026
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 8.158, DE 1º DE ABRIL DE 2026.
 
 AUTORIZA o Poder Executivo Estadual doar o imóvel que especifica à Igreja Evangélica Assembleia de Deus do Brasil no Amazonas, e dá outras providências.
@@ -30,5 +28,3 @@ Anexo Único desta Lei.
 **Art. 2º** A autorização de que trata esta Lei fica condicionada ao cumprimento de todos os demais requisitos do artigo 45 da Lei Estadual nº 2.754, de 29 de outubro de 2002.
 
 **Art. 3º** Revogadas as disposições em contrário, esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

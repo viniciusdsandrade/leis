@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.247, de 21 de outubro de 2015
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 4247 de 21/10/2015
 
 INSTITUI, no âmbito do Estado do Amazonas; o Dia dos Agentes de Controle e Combate a Endemias, na forma que especifica, e dá outras providências.
@@ -24,5 +22,3 @@ INSTITUI, no âmbito do Estado do Amazonas; o Dia dos Agentes de Controle e Comb
 **Parágrafo único.** O Dia dos Agentes de Controle e Combate a Endemias será incluído no calendário oficial de eventos do Estado.
 
 **Art. 2.º** Esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

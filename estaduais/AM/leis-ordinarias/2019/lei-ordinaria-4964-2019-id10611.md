@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.964, de 15 de outubro de 2019
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 4.964, DE 15 DE OUTUBRO DE 2019.
 
 INSTITUI, no âmbito do Estado do Amazonas, o Dia Estadual da Conscientização e Combate às Fake News - disseminação de notícias falsas.
@@ -32,5 +30,3 @@ DECRETA:
 **Art. 4.º** O Poder Executivo regulamentará a presente Lei.
 
 **Art. 5.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

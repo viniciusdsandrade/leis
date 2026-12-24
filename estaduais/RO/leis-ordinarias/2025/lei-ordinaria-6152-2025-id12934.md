@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 172 Disponibilização: 11/09/2025 Publicação: 10/09/2025
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI N° 6.152, DE 10 DE SETEMBRO DE 2025.
 
 Institui a Semana de Mobilização Nacional para Doação de Medula Óssea no Estado de Rondônia e dá outras providências.
@@ -47,14 +45,6 @@ III - eventos e palestras com especialistas, pacientes e doadores, compartilhand
 
 Rondônia, 10 de setembro de 2025; 204° da Independência e 137° da República.
 
-Lei N° 6.152, DE 10 DE SETEMBRO DE 2025. (0063829534) SEI 0005.005511/2025-34 / pg. 1
-
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 10/09/2025, às 17:26, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0063829534 e o código CRC C25FE188.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.005511/2025-34 SEI nº 0063829534
-
-Lei N° 6.152, DE 10 DE SETEMBRO DE 2025. (0063829534) SEI 0005.005511/2025-34 / pg. 2

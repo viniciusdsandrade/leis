@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.829, de 03 de outubro de 2003
 
-PODER LEGISLATIVO
-
 LEI Nº 2829 de 03/10/2003
 
 MODIFICA o artigo 2.º e os Anexos I e II da Lei n.º 2.652, de 25 de junho de 2.001, e dá outras providências.

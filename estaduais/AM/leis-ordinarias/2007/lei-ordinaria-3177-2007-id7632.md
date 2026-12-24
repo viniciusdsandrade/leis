@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.177, de 11 de outubro de 2007
 
-PODER LEGISLATIVO
-
 LEI Nº 3177 de 11/10/2007
 
 DISPÕE sobre a promoção, prevenção, atenção e reabilitação do cidadão portador de dano e sofrimento psíquico, e dá outras providências.

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 252 Disponibilização: 27/12/2021 Publicação: 23/12/2021
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.233, DE 23 DE DEZEMBRO DE 2021. Altera Anexo da Lei n° 3.678, de 27 de novembro de 2015.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -43,9 +41,7 @@ Meta 4 - Criar, implantar e consolidar o Sistema Estadual de Informações e Ind
 
 Meta 5 - Implantar programas de Editais ou Leis de fomento, produção e circulação, de forma diversificada e democrática, com o aumento dos recursos financeiros, que contemplem todos os setores artísticos e criativos em suas diferentes linguagens.
 
-Meta 6 - Constituir programas de Editais específicos ou Leis, para ampliar e democratizar a infraestrutura tecnológica, bem como fomentar a criação e circulação de conteúdos independentes, como https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25474532&in… 1/4
-
-sítios, rádios, mídia impressa e audiovisual, telecentros, televisões, mídias públicas e comunitárias, laboratórios em rede, núcleos de arte, tecnologia e inovação, museus, internet e SMS.
+Meta 6 - Constituir programas de Editais específicos ou Leis, para ampliar e democratizar a infraestrutura tecnológica, bem como fomentar a criação e circulação de conteúdos independentes, como sítios, rádios, mídia impressa e audiovisual, telecentros, televisões, mídias públicas e comunitárias, laboratórios em rede, núcleos de arte, tecnologia e inovação, museus, internet e SMS.
 
 Meta 7 - Implantar programas de Editais para patrimônio, memória, museus, arquivos, bibliotecas e leitura.
 
@@ -83,7 +79,7 @@ Meta 23 - Instituir o Programa Estadual de Formação.
 
 Meta 24 - Realizar a capacitação do gestor estadual, dos dirigentes, funcionários e técnicos das unidades vinculadas, do Órgão gestor de cultura.
 
-Meta 25 - Realizar a capacitação de gestores municipais, colaboradores e profissionais lotados na rede de espaços culturais em todos os Municípios de Rondônia. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25474532&in… 2/4
+Meta 25 - Realizar a capacitação de gestores municipais, colaboradores e profissionais lotados na rede de espaços culturais em todos os Municípios de Rondônia.
 
 Meta 26 - Capacitar os integrantes do Conselho Estadual de Política Cultural - CEPC.
 
@@ -119,8 +115,6 @@ Meta 41 - Incentivar a criação de legislação específica para registro e tom
 
 Meta 42 - Implantar em cooperação com o Ministério do Turismo, espaços culturais integrados ao esporte e lazer, em funcionamento nos Municípios com sistemas de cultura.
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25474532&in… 3/4
-
 Meta 43 - Adquirir equipamentos culturais modernos para teatros, espaços cênicos, bibliotecas públicas, museus e outros.
 
 Meta 44 - Criar programas de apoio à sustentabilidade econômica da produção cultural local.
@@ -130,9 +124,3 @@ Meta 45 - Implantar, em cooperação com o Ministério do Turismo, política de 
 Meta 46 - Aumentar gradativamente os recursos destinados à cultura, com crédito no FEDEC-RO, provenientes do orçamento do estado de Rondônia, transferência do Fundo Nacional de Cultura e do Ministério do Turismo, compensações e outras formas de financiamento previstas na legislação, em observância às Leis n° 2.745 e n° 2.747, ambas de 18 de maio de 2012.” (NR)
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 23/12/2021, às 17:27, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0022972897 e o código CRC 429E5F42.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0032.188740/2021-24 SEI nº 0022972897
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25474532&in… 4/4

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.657, de 03 de agosto de 2006
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 1657, DE 3 DE AGOSTO DE 2006.
 
 Declara de utilidade pública o Lions Clube de Cerejeiras, com sede em Cerejeiras.

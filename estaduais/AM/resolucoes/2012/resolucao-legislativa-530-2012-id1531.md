@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 530, de 21 de setembro de 2012
 
-PODER LEGISLATIVO
-
 RESOLUÇÃO LEGISLATIVA Nº 530/2012 de 21/09/2012
 
 Ementa: REGULAMENTA o pagamento de gratificação pela execução de trabalhos especiais com risco de vida ou de saúde no âmbito da Assembleia Legislativa e dá outras providências.

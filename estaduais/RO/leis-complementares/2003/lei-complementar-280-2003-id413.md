@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 280, de 09 de junho de 2003
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI COMPLEMENTAR N° 280 , DE 9 DE JUNHO DE 2003.
 
 Acrescenta, revoga e dá nova redação a dispositivos da Lei Complementar n° 92, de 03 de novembro de 1993, reestruturando as carreiras dos servidores do Poder Judiciário.

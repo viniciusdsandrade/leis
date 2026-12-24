@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.427, de 31 de março de 2025
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.427, DE 31 DE MARÇO DE 2025.
 
 ALTERA, na forma que especifica, a Lei nº 5.121, de 15 de janeiro de 2020, que “Institui a Semana Estadual da Tireoide”.
@@ -40,5 +38,3 @@ VI – estimular a realização de palestras, bem como a postagem nas redes soci
 **Art. 1º-B.** As ações de conscientização, incentivo ao cuidado e promoção do tema objeto desta Lei poderão ser desenvolvidas através de reuniões, palestras, cursos, oficinas, seminários, rodas de conversa, mutirões de atendimento, distribuição de material informativo, entre outras, sempre priorizando a conscientização e o apoio à população.”
 
 **Art. 2º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

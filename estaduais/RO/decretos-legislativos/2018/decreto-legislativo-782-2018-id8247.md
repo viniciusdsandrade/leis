@@ -16,8 +16,6 @@ baixado_em: 2026-10-15
 
 ÃutO~'I4!-.:ft112~'gllW~~(1J' D. O. nO
 
-Assembleia Legislativa do Estado de Rondônia
-
 DECRETO LEGISLATIVO N° 782, DE 6 DE MARÇO DE 2018.
 
 Concede a Medalha do Mérito Legislativo in memorian ao Senhor Alex Martinelli.

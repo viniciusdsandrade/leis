@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.250, de 28 de abril de 2008
 
-PODER LEGISLATIVO
-
 LEI Nº 3250 de 28/04/2008
 
 ALTERA, na forma que especifica, a Lei nº 2.383, de 18 de março de 1996, que ORGANIZA os Quadros de Pessoal dos Órgãos do Sistema Estadual de Saúde e dá outras providências.

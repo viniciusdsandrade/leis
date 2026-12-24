@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.611, de 08 de junho de 2018
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.611, DE 8 DE JUNHO DE 2018.
 
 ALTERA a Lei n. 3.787, de 25 de julho de 2012.
@@ -26,5 +24,3 @@ DECRETA:
 **Art. 1.º** A Lei n. 3.787, de 25 de julho de 2012, passa a vigora com a seguinte redação: “Art. 1.º Fica declarada de utilidade pública, a FUNDAÇÃO LAR DO AMOR DE MARIA BETÂNIA, com sede na Rua Manicoré n. 1101, Bairro da União, no Município de Manacapuru/Amazonas.
 
 **Art. 2.º** Esta Lei entra em vigor na data de sua publicação
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444 www.ale.am.gov.br

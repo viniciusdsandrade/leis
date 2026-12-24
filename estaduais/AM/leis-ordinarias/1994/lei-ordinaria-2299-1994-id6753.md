@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.299, de 14 de outubro de 1994
 
-PODER LEGISLATIVO
-
 LEI Nº 2299 de 14/10/1994
 
 DISPÕE sobre a transformação do Departamento de Pesos e Medidas do Amazonas DPM/AM em Instituto de pesos e Medidas do Estado do Amazonas e dá outras providências. (Retificação no D. Of. nº 28.189 de 11.05.95).

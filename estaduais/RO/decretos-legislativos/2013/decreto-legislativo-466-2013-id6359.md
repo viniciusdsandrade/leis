@@ -15,8 +15,6 @@ baixado_em: 2026-10-15
 
 ---
 
-Assembleia Legislativa do Estado de Rondônia.
-
 DECRETO LEGISLATIVO N° 466, DE· 29 DE MAIO DE 2013
 
 Susta o andamento de Ação Penal contra o Deputado Zequinha Araújo.

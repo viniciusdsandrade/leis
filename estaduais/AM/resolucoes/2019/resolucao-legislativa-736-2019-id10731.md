@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 736, de 19 de dezembro de 2019
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 RESOLUÇÃO LEGISLATIVA N. 736, DE 18 DE DEZEMBRO DE 2019.
 
 INSTITUI a Tribuna da Mulher nas sessões plenárias da Assembleia Legislativa do Estado do Amazonas.
@@ -38,5 +36,3 @@ II – assunto a ser tratado.
 **Parágrafo único.** A representante da entidade que subir à Tribuna deverá integrar a diretoria, preferencialmente, ou seu quadro de associadas, e deverá comparecer à sessão plenária, em trajo passeio completo.
 
 **Art. 3.º** Esta Resolução Legislativa entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

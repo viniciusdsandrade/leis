@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ASSEMBLEIA LEGISLATIVA
-
 LEI N° 1192, DE 3 DE ABRIL DE 2003 Matéria vetada pelo Governador do Estado e mantido o texto pela Assembléia Legislativa, do Projeto de Lei que "Institui o Programa Estadual de Apoio Financeiro à Escola Família Agrícola do Estado de Rondônia - PROEFAROồi A Assembléia Legislativa do Estado de Rondônia manteve, e eu, Carlão de Oliveira, Presidente da Assembléia Legislativa, nos termos do § 7° do art. 42 da Constituição Estadual, promulgo a seguinte Lei:
 
 **Art. 1°** Fica instituído o Programa Estadual de Apoio Financeiro à Escola Família Agrícola do Estado de Rondônia - PROEFARO.

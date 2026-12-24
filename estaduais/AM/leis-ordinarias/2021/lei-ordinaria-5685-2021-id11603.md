@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.685, de 12 de novembro de 2021
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.685, DE 12 DE NOVEMBRO DE 2021.
 
 DISPÕE sobre a inclusão de noções de primeiros socorros no programa curricular de ciências ou disciplina similar nas escolas públicas do Estado do Amazonas.
@@ -32,5 +30,3 @@ DECRETA:
 **Parágrafo único.** Será priorizado como conteúdo da matéria específica no caput, o estudo de primeiros socorros.
 
 **Art. 3º** Esta Lei entra em vigor no ano letivo posterior ao ano de sua aprovação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 244, de 09 de novembro de 1989
 
-GOVERNADORIA
-
 LEI N^ 244 , DE 09 DE NOVEMBRO DE 1989.
 
 Altera Tabela de Vencimentos do

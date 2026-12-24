@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 786, de 08 de julho de 1998
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 786 ,DE 08 DE JULHO DE 1998.
 
 Autoriza o Poder Executivo a conceder pensão a herdeiros de vítimas fatal do confronto de Corumbiara, e dá outras providências.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.025, de 19 de novembro de 2019
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.025, DE 19 DE NOVEMBRO DE 2019.
 
 INSTITUI a Semana Laranja, no mês de agosto, para campanha de Conscientização e Prevenção às Deficiências no Estado do Amazonas, e dá outras providências.
@@ -34,5 +32,3 @@ DECRETA:
 **Art. 4.º** Poderão participar toda sociedade, escolas, igrejas, instituições e entidades não governamentais, desenvolvendo as programações com a realização de palestras e atividades práticas de incentivos à Conscientização e Prevenção às Deficiências no Estado do Amazonas.
 
 **Art. 5.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

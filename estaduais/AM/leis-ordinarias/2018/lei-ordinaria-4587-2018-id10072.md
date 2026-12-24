@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.587, de 19 de abril de 2018
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.587, DE 19 DE ABRIL DE 2018.
 
 CONCEDE o Título de Cidadão do Amazonas ao Deputado ABDALA HABIB FRAXE.
@@ -28,5 +26,3 @@ DECRETA:
 **Parágrafo único.** A entrega do Título de que trata o caput deste artigo será entregue em reunião especial da Assembleia Legislativa, que ocorrerá em dia e hora a serem definidos pela Mesa Diretora deste Poder.
 
 **Art. 2.º** Esta Lei entra em vigor na data da sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444 www.ale.am.gov.br

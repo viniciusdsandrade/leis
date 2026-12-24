@@ -14,8 +14,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 1.083, de 26 de junho de 2024
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO Nº 1.083, DE 26 DE JUNHO DE 2024.
 
 APROVA a recondução dos nomes que especifica para composição do Conselho Estadual de Regulação e Controle dos Serviços Públicos Concedidos do Estado do Amazonas – CERCON.
@@ -29,5 +27,3 @@ DECRETO LEGISLATIVO:
 **Parágrafo único.** As indicações de que trata o caput visam ao cumprimento do mandato de dois anos, correspondente ao período de 17 de abril de 2024 a 16 de abril de 2026.
 
 **Art. 2º** Este Decreto Legislativo entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

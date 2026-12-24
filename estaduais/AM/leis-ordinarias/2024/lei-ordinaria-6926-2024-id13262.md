@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.926, de 06 de junho de 2024
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.926, DE 6 DE JUNHO DE 2024.
 
 INSTITUI protocolo de proteção ao consumidor nos casos de pagamento de produto ou serviço em duplicidade.
@@ -46,5 +44,3 @@ DECRETA:
 **Art. 8º** A inobservância das disposições previstas na presente Lei importará no que for cabível, a aplicação do art. 56 da Lei nº 8.078, de 11 de setembro de 1990, devendo a aplicação de multa ser revertida ao Fundo Estadual de Defesa do Consumidor – FUNDECON.
 
 **Art. 9º** Esta Lei entra em vigor após decorridos 60 (sessenta) dias de sua publicação oficial.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

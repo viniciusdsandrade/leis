@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.516, de 08 de junho de 2010
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3516 de 08/06/2010
 
 CONCEDE o Título de Cidadão do Amazonas ao Dr. Antônio Carlos Benetti pelos relevantes serviços prestados ao desenvolvimento do Estado, e dá outras providências. (De autoria do Deputado Walzenir Falcão)
@@ -24,5 +22,3 @@ CONCEDE o Título de Cidadão do Amazonas ao Dr. Antônio Carlos Benetti pelos r
 **Parágrafo único.** O Título a que se refere o caput deste artigo será entregue em reunião especial da Assembleia Legislativa do Estado do Amazonas, em dia e hora a serem definidos pela Mesa Diretora.
 
 **Art. 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

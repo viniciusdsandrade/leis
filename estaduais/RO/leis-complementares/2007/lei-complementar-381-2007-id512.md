@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 381, de 29 de junho de 2007
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI COMPLEMENTAR N° 381, DE 29 DE JUNHO DE 2007.
 
 Altera, acrescenta e revoga dispositivos da Lei Complementar n° 369, de 22 de fevereiro de 2007.

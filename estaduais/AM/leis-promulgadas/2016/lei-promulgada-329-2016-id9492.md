@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 329, de 20 de abril de 2016
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI PROMULGADA Nº 329 de 20/04/2016
 
 DISPÕE sobre a interrupção ou restrição de prestação de serviços públicos em razão da inadimplência, no âmbito do Estado do Amazonas.
@@ -42,5 +40,3 @@ LEI PROMULGADA:
 **Art. 6.º** Revoga-se a Lei Ordinária n. 2.968, de 2 de agosto de 2005.
 
 **Art. 7.º** Esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

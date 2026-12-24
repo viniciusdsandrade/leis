@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.781, de 09 de abril de 1987
 
-PODER LEGISLATIVO
-
 LEI Nº 1781 de 09/04/1987
 
 REAJUSTA os vencimentos, salários, soldos e proventos dos servidores públicos civis e militares e dá outras providências.

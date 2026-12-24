@@ -15,8 +15,6 @@ baixado_em: 2026-10-15
 
 \_\_ \_ Aulor J:l§"ITOR \_. •. Co5TA...-..-- .lfno\_Q.~...de I ~ I 9..'2\_ / 19.~~\_
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 DECRETO LEGISLA TIVO N° 139, DE 03 DE JULHO DE 1998.
 
 Concede o Título Honorifico de Honra ao Mérito ao Sr. Cel. PM Walnir Ferro de Souza.

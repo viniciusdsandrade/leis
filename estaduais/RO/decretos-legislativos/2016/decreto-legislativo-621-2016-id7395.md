@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 621, de 02 de março de 2016
 
-Assembleia Legislativa do Estado de Rondônia
-
 DECRETO LEGISLATIVO N° 621, DE 2 DE MARÇO DE 2016
 
 Concede Título Honorífico de Honra ao Mérito ao Promotor de Justiça Dr. Shalimar Christian Priester Marques.

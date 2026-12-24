@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 220 Disponibilização: 09/11/2021 Publicação: 08/11/2021
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.142, DE 8 DE NOVEMBRO DE 2021. Estabelece o procedimento virtual de informações e de acolhimento dos familiares de pessoas internadas com doenças infectocontagiosas, durante endemias, epidemias ou pandemias, em hospitais públicos, privados ou de campanha sediados no Estado de Rondônia.
 
 O VICE-GOVERNADOR, no exercício do cargo de GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -39,8 +37,6 @@ O VICE-GOVERNADOR, no exercício do cargo de GOVERNADOR DO ESTADO DE RONDÔNIA: 
 
 **§ 5°** Em caso de óbito, devem ser fornecidas ao familiar, ou à pessoa próxima, informações sobre a causa mortis e os procedimentos necessários para a liberação do corpo.
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=24084005&in… 1/2
-
 **Art. 4°** Ficam vedados aos familiares e às pessoas próximas cadastradas o encaminhamento e a disseminação das mensagens recebidas por aplicativo.
 
 **Art. 5°** Esta Lei entra em vigor na data de sua publicação.
@@ -50,9 +46,3 @@ Palácio do Governo do Estado de Rondônia, em 8 de novembro de 2021, 133° da R
 JOSÉ ATÍLIO SALAZAR MARTINS Governador em exercício
 
 Documento assinado eletronicamente por JOSÉ ATÍLIO SALAZAR MARTINS, Vice-Governador, em 08/11/2021, às 18:43, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0021694868 e o código CRC 988B25EB.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.479754/2021-81 SEI nº 0021694868
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=24084005&in… 2/2

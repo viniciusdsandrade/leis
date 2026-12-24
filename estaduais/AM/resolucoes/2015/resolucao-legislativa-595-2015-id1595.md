@@ -30,5 +30,3 @@ RESOLUÇÃO LEGISLATIVA:
 **§1.º** O Deputado não pode se ausentar do Plenário durante o rito da votação, nem se recusar a participar do processo decisório, salvo motivo de força maior.”
 
 **Art. 2.º** Esta Resolução entra em vigor a partir da data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

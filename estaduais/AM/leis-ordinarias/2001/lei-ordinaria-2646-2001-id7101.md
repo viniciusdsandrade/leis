@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.646, de 22 de maio de 2001
 
-PODER LEGISLATIVO
-
 LEI Nº 2646 de 22/05/2001
 
 ALTERA os limites do Parque Estadual do Rio Negro, Setores Norte e Sul, e das Áreas de Proteção Ambiental, das Margens Esquerda e Direita do Rio Negro, criados pelos Decretos n.0 16.497 e n.0 16.498, de 2 de abril de 1995, e dá outras providências. (Decreto nº 16.497 e nº 16.498, de 2 de abril de 1995).

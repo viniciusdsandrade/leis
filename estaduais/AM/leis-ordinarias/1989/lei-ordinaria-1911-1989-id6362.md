@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.911, de 10 de julho de 1989
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 1911 de 10/07/1989
 
 INTRODUZ modificações no Quadro de Pessoal da Sejus.
@@ -41,4 +39,4 @@ Parágrafo Único – Os cargos de Assistentes Jurídico ora transformados em s�
 
 **§ 4º** - Após o enquadramento o preenchimento dos cargos de Técnico vagos, dar-se-á na forma do estatuto dos Funcionários Públicos Civis do Estado.
 
-**Art. 6º** - Esta lei entrará em vigor na data de sua publicação. ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br
+**Art. 6º** - Esta lei entrará em vigor na data de sua publicação.

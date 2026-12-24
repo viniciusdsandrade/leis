@@ -16,8 +16,6 @@ baixado_em: 2026-10-15
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE RONDONIA
-
 Assembléia Legislativa ,-~ \ .: '1'11'1 \..~~ . •••.
 
 ~ (I •.•.•.••. 1 .;; " ••••••••. •... ,... 1 ....•••..•. 1 RESOLUÇÃO N9 19/87 (.~ •• .s.>:

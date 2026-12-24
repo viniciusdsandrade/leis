@@ -15,8 +15,6 @@ baixado_em: 2026-10-15
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DO PIAUI ASSEMBLEIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 531 DE 15 DE JULHO DE 2019 Aprova indicação do nome de OSÓRIO BARBOSA TEIXEIRA NETO, para compor o Colendo Conselho Estadual de Educação, para mandato complementar do conselheiro, com término previsto para 06 de junho de 2022.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUI, Faço saber que o Poder Legislativo, na conformidade do disposto no art. 39, da

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 2.403, de 03 de fevereiro de 2011
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 2403, DE 3 DE FEVEREIRO DE 2011.
 
 Declara de utilidade pública a APAE - Associação de Pais e Amigos dos Excepcionais de Jaru.

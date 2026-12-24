@@ -16,8 +16,6 @@ baixado_em: 2026-10-15
 
 Autor'~\é$~~~~~...!1 D.O.n o ~i-~ d~ ~IAO loWl
 
-Assembleia Legislativa do Estado de Rondônia
-
 DECRETO LEGISLATIVO N° 735, DE 23 DE OUTUBRO DE 2017.
 
 Concede a Medalha do Mérito Legislativo a Senhora Maria Alzira Ribeiro Cavalcante.

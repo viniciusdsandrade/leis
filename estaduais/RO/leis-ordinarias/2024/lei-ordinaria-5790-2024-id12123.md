@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 101 Disponibilização: 06/06/2024 Publicação: 05/06/2024
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.790, DE 5 DE JUNHO DE 2024. Autoriza o Poder Executivo a abrir crédito adicional suplementar por superávit financeiro, até o valor de R$ 54.909.000,00, e crédito adicional suplementar por anulação, até o valor de R$ 121.909.000,00.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -78,7 +76,3 @@ FUNDO ESTADUAL DE 42.000.000,00 SAÚDE - FES ASSEGURAR ATENDIMENTO EM 17.012.10.
 339030 1.500.0 400.000,00 ASSISTÊNCIA 17.032.10.302.2105.2145 HEMOTERÁPICA E 339030 1.500.0 2.055.703,28 HEMATOLÓGICA 339039 1.500.0 781.549,38 MODERNIZAR A INFRAESTRUTURA 17.032.10.302.2105.4031 339040 1.500.0 569.008,58 TECNOLÓGICA DA HEMORREDE TOTAL R$ 121.909.000,00
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 05/06/2024, às 16:15, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0049314223 e o código CRC 85D01A3B.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.002189/2024-53 SEI nº 0049314223

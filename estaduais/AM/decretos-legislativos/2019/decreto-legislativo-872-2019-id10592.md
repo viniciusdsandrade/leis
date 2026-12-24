@@ -14,8 +14,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 872, de 10 de outubro de 2019
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO N. 872, DE 10 DE OUTUBRO DE 2019.
 
 ALTERA o Decreto Legislativo n. 801, de 22 de março de 2017 que “APROVA os nomes indicados para compor o Conselho Estadual dos Direitos da Mulher - CEDIM/AM”, na forma que especifica.
@@ -27,5 +25,3 @@ DECRETO LEGISLATIVO:
 **Art. 1.º** O art. 1.º do Decreto Legislativo n. 801, de 22 de março de 2017, passa a vigorar com a seguinte redação: “Art. 1.º Ficam aprovados os nomes a seguir, indicados para compor o Conselho Estadual dos Direitos da Mulher - CEDIM/AM pelos Órgãos e Entidades com representatividade no Colegiado pelo período de 27 de julho de 2015 a 1.º de janeiro de 2019.” (NR)
 
 **Art. 2.º** Este Decreto Legislativo entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

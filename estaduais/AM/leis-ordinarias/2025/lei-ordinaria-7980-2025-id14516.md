@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.980, de 17 de dezembro de 2025
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.980 DE 17 DE DEZEMBRO DE 2025.
 
 CONCEDE o Título de Cidadã do Amazonas a FABIANA SILVA AZEVEDO CARIOCA.
@@ -26,5 +24,3 @@ DECRETA:
 **Art. 1º** Fica concedido o Título de Cidadã do Amazonas a Fabiana Silva Azevedo Carioca, nascida em Recife, Pernambuco, conforme Resolução Legislativa nº 71, de 10 de dezembro de 1977.
 
 **Parágrafo único.** A entrega do Título será realizada no Plenário Ruy Araújo em Reunião Especial da Assembleia Legislativa, em data e horário a serem definidos pela Mesa Diretora.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

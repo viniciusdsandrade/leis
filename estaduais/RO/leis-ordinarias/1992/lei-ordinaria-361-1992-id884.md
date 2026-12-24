@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA
-
-GOVERNADORIA
-
 LEI NQ 361 DE 06 DE JANEIRO DE 1992.
 
 Institui gratificação prêmio de produtividade em favor dos oficiais de justiça e avaliadores do Poder Judiciário.

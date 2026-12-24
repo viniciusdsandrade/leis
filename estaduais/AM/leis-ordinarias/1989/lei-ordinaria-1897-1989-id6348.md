@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.897, de 06 de janeiro de 1989
 
-PODER LEGISLATIVO
-
 LEI Nº 1897 de 06/01/1989
 
 DISPÕE sobre a concessão do décimo terceiro salário e das férias anuais remuneradas aos funcionários civis e militares, do Estado.

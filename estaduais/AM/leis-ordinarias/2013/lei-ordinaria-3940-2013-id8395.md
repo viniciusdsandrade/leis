@@ -13,10 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.940, de 09 de outubro de 2013
 
-PODER LEGISLATIVO
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3940 de 09/10/2013
 
 ALTERA, na forma que especifica, a Lei n. 3.060, de 26 de maio de 2006, que “INSTITUI na organização administrativa do Poder Executivo, a UNIDADE GERENCIADORA DO PROJETO SOCIAL E AMBIENTAL DOS IGARAPÉS DE MANAUS sob execução da Secretaria de Estado de Infraestrutura”

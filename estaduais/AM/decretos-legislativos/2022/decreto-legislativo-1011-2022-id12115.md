@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 1.011, de 01 de novembro de 2022
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO Nº 1011, DE 1º DE NOVEMBRO DE 2022.
 
 APROVA o nome indicado para a composição do Conselho Estadual de Cultura - CONEC/AM.
@@ -30,5 +28,3 @@ Decreto nº 44.163, de 6 de julho de 2021.
 **Parágrafo único.** A indicação a que se refere o caput visa ao cumprimento do restante de mandato correspondente ao biênio 2021/2023.
 
 **Art. 2º** Este Decreto Legislativo entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

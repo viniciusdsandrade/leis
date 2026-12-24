@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.370, de 16 de abril de 2009
 
-PODER LEGISLATIVO
-
 LEI Nº 3370 de 16/04/2009
 
 ALTERA, na forma que especifica, a Lei nº 2.875, de 25 de março de 2004 que “INSTITUI o PLANO DE CLASSIFICAÇÃO DE CARGOS, CARREIRAS E REMUNERAÇÃO dos servidores da Polícia Civil do Estado do Amazonas”, e estabelece outras providências.

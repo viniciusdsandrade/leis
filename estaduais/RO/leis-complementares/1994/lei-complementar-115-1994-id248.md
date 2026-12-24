@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 X
 
-GOVERNO DO ESTADO DE RONDÔNIA
-
 LEI COMPLEMENTAR NQ 115 DE 14 DE JUNHO DE 1994
 
 Disciplina a distribuição das parcelas do Imposto sobre Operações Relativas à Circula ção de Mercadorias e sobre Prestação de Serviços de Trans porte Interestadual e Inter municipal e de Comunicação - -ICMS, destinadas aos municí V pios.

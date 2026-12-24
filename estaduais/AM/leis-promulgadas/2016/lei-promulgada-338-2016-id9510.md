@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 338, de 25 de maio de 2016
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI PROMULGADA Nº 338 de 25/05/2016
 
 DISPÕE sobre a fabricação e a comercialização de joias e afins, que apresentem, em sua composição, elevada concentração de cádmio, na forma que especifica, no âmbito do Estado do Amazonas.
@@ -44,5 +42,3 @@ V - cassação da Licença de Funcionamento.
 **Art. 5.º** O Poder Executivo regulamentará esta Lei.
 
 **Art. 6.º** Esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

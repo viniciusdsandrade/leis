@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNADORIA
-
 LEI NQ 329 DE 03 DE OUTUBRO DE 1991.
 
 Dispõe sobre a abertura de Crédito Adicional Especial, e dá outras providências.

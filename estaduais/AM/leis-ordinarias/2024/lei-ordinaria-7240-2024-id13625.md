@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.240, de 17 de dezembro de 2024
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.240, DE 17 DE DEZEMBRO DE 2024.
 
 INSTITUI a Campanha de Conscientização do Daltonismo.
@@ -46,5 +44,3 @@ VI – contribuir para a redução do estigma associado ao Daltonismo.
 **Art. 4º** O Poder Executivo, por meio dos órgãos competentes, poderá promover parcerias com instituições de saúde, organizações não governamentais, associações médicas e demais entidades ligadas à saúde e conscientização para o desenvolvimento das ações previstas na Campanha.
 
 **Art. 5º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

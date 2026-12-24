@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.862, de 17 de dezembro de 2003
 
-PODER LEGISLATIVO
-
 LEI Nº 2862 de 17/12/2003
 
 MODIFICA dispositivos da Lei n.º 2.826, de 29 de setembro de 2.003, que regulamenta a Política Estadual de Incentivos Fiscais e Extrafiscais e dá outras providências.

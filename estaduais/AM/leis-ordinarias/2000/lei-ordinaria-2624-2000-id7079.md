@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.624, de 22 de dezembro de 2000
 
-PODER LEGISLATIVO
-
 LEI Nº 2624 de 22/12/2000
 
 DISPÕE sobre a integração de servidores em Quadro Suplementar e dá outras providências.

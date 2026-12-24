@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.283, de 14 de maio de 2026
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 8.283, DE 14 DE MAIO DE 2026.
 
 DISPÕE sobre o direito preferencial para as pessoas com deficiência ou com mobilidade reduzida e para as pessoas idosas na aquisição de apartamentos localizados nos andares térreos de edifícios multifamiliares construídos por programas habitacionais.
@@ -40,5 +38,3 @@ II – pessoa com deficiência ou com mobilidade reduzida temporária ou permane
 **Art. 6º** O Poder Executivo poderá regulamentar esta Lei, estabelecendo normas necessárias para a sua fiel execução.
 
 **Art. 7º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

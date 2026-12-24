@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 168, de 30 de agosto de 2013
 
-PODER LEGISLATIVO
-
 LEI PROMULGADA Nº 168 de 30/08/2013
 
 INSTITUI o Programa de Prevenção, Controle e Orientação da Osteoporose no Estado do Amazonas.

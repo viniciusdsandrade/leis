@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.929, de 11 de setembro de 2013
 
-PODER LEGISLATIVO
-
 LEI Nº 3929 de 11/09/2013
 
 CRIA o Fundo de Apoio ao Registro Civil das Pessoas Naturais do Estado do Amazonas - FARPAM, em substituição ao Fundo de Apoio ao Registro de Nascimento das Pessoas Naturais do Estado do Amazonas - FARPEM, criado pela Lei n. 82/2010, esta que fica revogada, e dá outras providências.

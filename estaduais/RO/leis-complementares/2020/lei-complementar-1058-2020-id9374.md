@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 1.058, de 14 de abril de 2020
 
-Lei Complementar 1.058 - PROMULGADA PELA ALE (0011244715) SEI 0005.130353/2020-45 / pg. 1
-
 Nº 065 10ª LEGISLATURA DO-e-ALE/RO 14 DE ABRIL DE 2020 Pág. 777
 
 LEI COMPLEMENTAR Nº 1.058, DE 14 DE ABRIL DE 2020
@@ -54,5 +52,3 @@ ASSEMBLEIA LEGISLATIVA, 8 de abril de 2020.
 Deputado LAERTE GOMES Presidente – ALE/RO
 
 Diário assinado digitalmente conforme Resolução nº 211 de 9/05/2012. O respectivo arquivo digital com certificação encontra-se no sítio da Assembleia Legislativa de Rondônia http://www.al.ro.leg.br
-
-Lei Complementar 1.058 - PUBLICADA PELA ALE (0011140181) SEI 0005.130353/2020-45 / pg. 2

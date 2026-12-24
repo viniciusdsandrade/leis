@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Emenda a CE nº 11, de 28 de maio de 1992
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 EMENDA A CE Nº 11 de 28/05/1992
 
 MODIFICA o inciso I do artigo 25 da Constituição do Estado do Amazonas.
@@ -30,5 +28,3 @@ EMENDA CONSTITUCIONAL
 I - investido no Cargo de Ministro de Estado, Secretário de Estado, Secretário do Distrito Federal, Secretário Geral da Presidência da República, Secretários de Ministérios, Secretário Municipal da Capital, Reitor de Universidade, Superintendente de órgão de Desenvolvimento Regional, Diretor-Presidente de Autarquia ou Chefe de Missão Diplomática Temporária.”
 
 **Art. 2º.** Esta Emenda Constitucional entrará em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

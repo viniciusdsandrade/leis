@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.737, de 18 de dezembro de 1985
 
-PODER LEGISLATIVO
-
 LEI Nº 1737 de 18/12/1985
 
 ESTIMA a Receita e Fixa a Despesa do Estado para o Exercício Financeiro de 1986.

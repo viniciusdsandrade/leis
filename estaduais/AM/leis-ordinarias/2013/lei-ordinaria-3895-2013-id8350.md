@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.895, de 20 de junho de 2013
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3895 de 20/06/2013
 
 ALTERA, na forma que especifica, o §3.º do artigo 3.º da Lei n. 3.510, de 21 de maio de 2010, que “INSTITUI o PLANO DE CARGOS, CARREIRAS E REMUNERAÇÃO dos Servidores da Administração Direta, Fundações e Autarquias do Governo do Estado do Amazonas.”
@@ -26,5 +24,3 @@ ALTERA, na forma que especifica, o §3.º do artigo 3.º da Lei n. 3.510, de 21 
 **Art. 2.º** O Poder Executivo promoverá, por meio da Casa Civil, no prazo de 180 (cento e oitenta) dias, a republicação da Lei n. 3.510, de 21 de maio de 2010, com texto consolidado em face das disposições desta Lei.
 
 **Art. 3.º** Revogadas as disposições em contrário, esta Lei entra em vigor na data de sua publicação, com efeitos retroativos a 21 de maio de 2010.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.750, de 23 de setembro de 2002
 
-PODER LEGISLATIVO
-
 LEI Nº 2750 de 23/09/2002
 
 DISPÕE sobre o Plano de Cargos, Carreiras e Remuneração da Secretaria de Estado da Fazenda e dá outras providências.

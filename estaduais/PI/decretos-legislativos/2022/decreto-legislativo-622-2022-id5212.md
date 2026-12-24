@@ -15,8 +15,6 @@ baixado_em: 2026-10-15
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DO PIAUÍ ASSEMBLEIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 622 DE 30 DE MARÇO DE 2022 Dispõe sobre a concessão do Título de Honorário Piauiense ao Cidadão do Desembargador Excelentíssimo Tribunal de Justiça do estado do Piauí, Dr. José Wilson Ferreira de Araújo Júnior.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUI, Faço saber que, em obediência ao disposto no art. 102, XIII, da Constituição do estado do Piauí, o Poder Legislativo, nos termos dos artigos 27, V "g" do Regimento Interno, aprovou e eu, em obediência ao disposto no art. 19, VI, i do mesmo Regimento, promulgo o seguinte:

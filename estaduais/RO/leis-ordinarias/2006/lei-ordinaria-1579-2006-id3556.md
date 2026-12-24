@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.579, de 20 de janeiro de 2006
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 1579 ,DE 20 DE JANEIRO DE 2006.
 
 Declara de utilidade pública a Associação dos Moradores do Bairro Cidade Alta - ABCA, em Alvorada D'Oeste.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 480, de 20 de setembro de 1999
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO Nº 480 de 20/09/1999
 
 Ementa:
@@ -38,5 +36,3 @@ NOME INDICADO PARA INTEGRAR O CONSELHO ESTADUAL DE DEFESA DO CONSUMIDOR – COND
 Membro Titular
 
 MARIA HELENA JUREMA CAMPOS Representante da Ouvidoria e Controladoria Geral do Estado
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

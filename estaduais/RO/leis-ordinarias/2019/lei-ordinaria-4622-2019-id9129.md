@@ -39,8 +39,6 @@ DESENVOLVIMENTO SOCIAL - SEAS ASSEGURAR A MANUTENÇÃO 23.001.04.122.1015.2087
 
 ADMINISTRATIVA DA UNIDADE
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=9679575&infr... 1/2
-
 29/10/2019
 
 23.016.08.244.1291.2267 FORTALECIMENTO DA
@@ -59,4 +57,4 @@ MÉDIA E ALTA COMPLEXIDADE
 
 FORTALECIMENTO DA 23.016.08.244.1291.2267 POLITICA ESTADUAL DOS 4490
 
-DIREITOS DA MULHER TOTAL R$ 636.400,00 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em sei! 25/10/2019, às 15:12, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e assinatura eletrônica seus §§ 1° e 2º, do Decreto nº 21.794, de 5 Abril de 2017. MATO : A autenticidade deste documento pode ser conferida no site portal do SEL, informando o código \* verificador 8531176 e o código CRC B1FE6EB5. Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0035.424748/2019-15 SEl n° 853117ćł https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=9679575&infr... 2/2
+DIREITOS DA MULHER TOTAL R$ 636.400,00 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em sei! 25/10/2019, às 15:12, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e assinatura eletrônica seus §§ 1° e 2º, do Decreto nº 21.794, de 5 Abril de 2017. MATO : código \* Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0035.424748/2019-15 SEl n° 853117ćł

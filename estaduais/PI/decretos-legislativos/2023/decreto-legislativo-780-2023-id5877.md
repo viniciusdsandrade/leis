@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 780, de 24 de outubro de 2023
 
-PROPOSIÇÃO 2023/SEGOV-PI/SGI/PROTO-ALEPI-SEGOV Teresina/PI, 27 de
-
 DECRETO LEGISLATIVO Nº 780 DE 24 DE OUTUBRO DE 2023 Dispõe sobre a concessão do Título de Cidadania Piauiense a Sra. Fernanda Lemos de Melo Lôbo Lopes.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ, Faço saber que o Poder Legislativo, nos termos dos artigos 27, V “g” do Regimento Interno, aprovou e eu, em obediência ao disposto no art. 19, VI, “j” do mesmo Regimento, promulgo o seguinte:
@@ -26,14 +24,6 @@ DECRETO LEGISLATIVO
 **Art. 2º** Fica assegurado a entrega do Título que será realizada na Assembleia Legislativa do estado do Piauí.
 
 **Art. 3º** Este Decreto Legislativo entre em vigor na data da sua publicação. PALÁCIO PETRÔNIO PORTELLA, em Teresina (PI), 24 de outubro de 2023.
-
-código verificador 9752300 e o código CRC 6AE14392.
-
-SEI nº 9752300
-
-SEGOV\_Proposição SEGOV-PI/SGI/PROTO-ALEPI-SEGOV 9752300 SEI 00010.010042/2023-34 / pg. 1
-
-EXPEDIENTE 2023/SEGOV-PI/SGI/PROTO-ALEPI-SEGOV Teresina/PI, 31 de
 
 OFÍCIO PRES. SGM Nº 253/2023
 
@@ -50,11 +40,3 @@ Assim, a fim de que possa o Cerimonial desta Casa Legislativa agendar a solenida
 Atenciosamente
 
 (Assinado eletronicamente)
-
-código verificador 9793068 e o código CRC 331D697C.
-
-SEGOV\_Expediente SEGOV-PI/SGI/PROTO-ALEPI-SEGOV 9793068 SEI 00010.010042/2023-34 / pg. 2
-
-SEI nº 9793068
-
-SEGOV\_Expediente SEGOV-PI/SGI/PROTO-ALEPI-SEGOV 9793068 SEI 00010.010042/2023-34 / pg. 3

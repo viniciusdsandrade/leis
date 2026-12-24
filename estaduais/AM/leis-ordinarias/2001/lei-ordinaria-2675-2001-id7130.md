@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.675, de 30 de agosto de 2001
 
-PODER LEGISLATIVO
-
 LEI Nº 2675 de 30/08/2001
 
 DISPÕE sobre as diretrizes para a elaboração da lei orçamentária de 2.002 e dá outras providências. (Reproduzida no D.Of. n] 29.766 de 05.11.01).

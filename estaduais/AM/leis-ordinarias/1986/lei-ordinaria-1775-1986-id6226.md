@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.775, de 29 de dezembro de 1986
 
-PODER LEGISLATIVO
-
 LEI Nº 1775 de 29/12/1986
 
 AUTORIZA o Poder Executivo a incorporar os bens do Estado ao patrimônio da Sociedade de Habitação do Amazonas - SHAM.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 55, de 27 de julho de 2007
 
-PODER LEGISLATIVO
-
 LEI COMPLEMENTAR Nº 55/2007 de 27/07/2007
 
 Ementa: INTRODUZ as alterações que especifica nas Leis Complementares nº 11, de 17 de dezembro de 1993 e 49, de 06 de setembro de 2006, e dá outras providências.

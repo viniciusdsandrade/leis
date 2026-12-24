@@ -32,5 +32,3 @@ Parágrafo Único - Os ocupantes dos Cargos Comissionados acima, serão lotados:
 **Art. 3º** - As despesas decorrentes da execução desta Resolução Legislativa correrão à conta das dotações orçamentárias próprias da Assembléia Legislativa do Estado do Amazonas.
 
 **Art. 4º** - Revogadas as disposições em contrario, esta Resolução Legislativa, entrará em vigor na data de sua publicação, com efeitos financeiros a partir de 1º.12.94.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

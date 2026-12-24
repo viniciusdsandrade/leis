@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.389, de 23 de agosto de 2023
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.389, DE 23 DE AGOSTO DE 2023.
 
 ASSEGURA aos profissionais da saúde, do sistema público e privado de saúde do Amazonas, o direito à meia-entrada na aquisição de ingressos para eventos artísticos, culturais, cinematográficos e desportivos realizados no Amazonas.
@@ -33,5 +31,3 @@ LEI:
 **Art. 3º** O descumprimento do disposto nesta Lei sujeita o infrator às sanções de advertência ou multa, em conformidade com a regulamentação a ser expedida pelo Poder Executivo em até 90 (noventa) dias, a contar da publicação desta Lei.
 
 **Art. 4º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

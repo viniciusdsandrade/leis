@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.367, de 14 de dezembro de 1995
 
-PODER LEGISLATIVO
-
 LEI Nº 2367 de 14/12/1995
 
 ALTERA dispositivos da Lei nº 2.330, de 29 de maio de 1995, e dá outras providências.

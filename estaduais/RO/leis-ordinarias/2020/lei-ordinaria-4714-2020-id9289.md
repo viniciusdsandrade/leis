@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-12/03/2020 SEI/ABC - 0010546599 - Lei Diário Oficial do Estado de Rondônia n° 46 Disponibilização: 11/03/2020 Publicação: 11/03/2020 Governo do Estado de RONDÔNIA GOVERNADORIA - CASA CIVIL
+Diário Oficial do Estado de Rondônia n° 46 Disponibilização: 11/03/2020 Publicação: 11/03/2020 Governo do Estado de RONDÔNIA GOVERNADORIA - CASA CIVIL
 
 LEI N° 4.714, DE 10 DE MARÇO DE 2020. Dispõe sobre a recomposição salarial dos públicos estaduais do Poder servidores Judiciário do Estado de Rondônia.
 
@@ -31,4 +31,4 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa de
 
 **Art. 2º** As despesas resultantes da execução desta Lei correrão à conta das dotações orçamentárias consignadas ao Poder Judiciário.
 
-**Art. 3°** Esta Lei entra em vigor na data de sua publicação, com efeitos financeiros a partir de 1° de março de 2020. Palácio do Governo do Estado de Rondônia, em 10 de março de 2020, 132° da República. MARCOS JOSÉ ROCHA DOS SANTOS Governador sei! Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 10/03/2020, às 13:32, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e assinatura seus §§ 1° e 2°, do Decreto n° 21.794, de 5 Abril de 2017. eletrônica A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0010546599 e o código CRC 1805088C. SEl n° 0010546599 Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0005.099844/2020-10 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=11897542&inf... 1/1
+**Art. 3°** Esta Lei entra em vigor na data de sua publicação, com efeitos financeiros a partir de 1° de março de 2020. Palácio do Governo do Estado de Rondônia, em 10 de março de 2020, 132° da República. MARCOS JOSÉ ROCHA DOS SANTOS Governador sei! Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 10/03/2020, às 13:32, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e assinatura seus §§ 1° e 2°, do Decreto n° 21.794, de 5 Abril de 2017. eletrônica  SEl n° 0010546599 Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0005.099844/2020-10

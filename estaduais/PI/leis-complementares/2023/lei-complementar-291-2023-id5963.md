@@ -37,8 +37,6 @@ f) Bom Jesus com 03 (três) Varas e um Juizado Especial Cível, Criminal e da Fa
 
 **Art. 5º** Alterar o artigo 100, da Lei Complementar nº 266, de 20 de setembro de 2022, que passa a vigorar com a seguinte redação:
 
-LEI COMPLEMENTAR 291 (010495647) SEI 00010.011939/2023-85 / pg. 1
-
 "Art. 100. Na Comarca de Bom Jesus haverá três Varas e um Juizado Especial Cível, Criminal e da Fazenda Pública agregado, tendo as Varas a seguinte competência:
 
 I - 1ª Vara, com competência para processar e julgar as ações criminais, execução penal, atos infracionais, sendo-lhe agregado o Juizado Especial Cível e Criminal e da Fazenda Pública;
@@ -71,14 +69,6 @@ PALÁCIO DE KARNAK, em Teresina (PI), 20 de dezembro de 2023.
 
 RAFAEL TAJRA FONTELES Governador do Estado do Piauí
 
-LEI COMPLEMENTAR 291 (010495647) SEI 00010.011939/2023-85 / pg. 2
-
 MARCELO NUNES NOLLETO Secretário de Governo
 
 Documento assinado eletronicamente por RAFAEL TAJRA FONTELES, Governador do Estado do Piauí, em 27/12/2023, às 10:34, conforme horário oficial de Brasília, com fundamento no Cap. III, Art. 14 do Decreto Estadual nº 18.142, de 28 de fevereiro de 2019. Documento assinado eletronicamente por MARCELO NUNES NOLLETO - Matr.0371313-0, Secretário de Governo do Estado do Piauí, em 27/12/2023, às 10:33, conforme horário oficial de Brasília, com fundamento no Cap. III, Art. 14 do Decreto Estadual nº 18.142, de 28 de fevereiro de 2019.
-
-A autenticidade deste documento pode ser conferida no site https://sei.pi.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código verificador 010495647 e o código CRC 8BE19654.
-
-Referência: Caso responda este Documento, indicar expressamente o Processo nº SEI nº 010495647 00010.011939/2023-85
-
-LEI COMPLEMENTAR 291 (010495647) SEI 00010.011939/2023-85 / pg. 3

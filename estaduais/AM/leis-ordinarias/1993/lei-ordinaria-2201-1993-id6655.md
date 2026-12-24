@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.201, de 04 de maio de 1993
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2201 de 04/05/1993
 
 AUTORIZA o Chefe do Poder Executivo a contratar operação de crédito com a financiadora de estudos e projetos-FINEP na forma que indica.
@@ -28,5 +26,3 @@ AUTORIZA o Chefe do Poder Executivo a contratar operação de crédito com a fin
 **Art. 2º** - A Lei Orçamentária Anual consignará dotação para pagamento dos encargos e da amortização da dívida contratada, de acordo com a legislação em vigor.
 
 **Art. 3º** - Esta Lei entram em vigor na data de sua publicação, ficando revogadas as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

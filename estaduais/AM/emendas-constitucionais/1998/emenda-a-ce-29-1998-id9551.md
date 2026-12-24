@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Emenda a CE nº 29, de 06 de janeiro de 1998
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 EMENDA A CE Nº 29 de 06/01/1998
 
 MODIFICA a redação do inciso I, do artigo 28, da Constituição do Estado do Amazonas.
@@ -32,5 +30,3 @@ I - dispor sobre sua organização, funcionamento, polícia, criação, transfor
 **Art. 2º.** Revogam-se as disposições em contrário.
 
 **Art. 3º.** Esta emenda entrará em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

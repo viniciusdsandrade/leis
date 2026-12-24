@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.585, de 29 de dezembro de 2010
 
-PODER LEGISLATIVO
-
 LEI Nº 3585 de 29/12/2010
 
 INSTITUI o Fundo Estadual de Cultura - FEC, e dá outras providências.

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 131 Disponibilização: 01/07/2021 Publicação: 30/06/2021
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.035, DE 30 DE JUNHO DE 2021. Institui o “Programa Sorriso Saudável na 3ª idade” para pessoas idosas residentes em clínicas e residências geriátricas, instituições de longa permanência, casas-lares ou similares.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -80,7 +78,3 @@ Palácio do Governo do Estado de Rondônia, em 30 de junho de 2021, 133° da Rep
 MARCOS JOSÉ ROCHA DO SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 30/06/2021, às 17:45, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0018779456 e o código CRC EEAC118D.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.250256/2021-59 SEI nº 0018779456

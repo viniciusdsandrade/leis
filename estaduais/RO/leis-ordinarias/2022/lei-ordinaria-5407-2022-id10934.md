@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 137 Disponibilização: 21/07/2022 Publicação: 20/07/2022
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.407, DE 20 DE JULHO DE 2022. Dispõe sobre a proibição de instalação de bombas de autosserviço em self- service em todos os postos de combustíveis no âmbito do Estado de Rondônia.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -40,7 +38,3 @@ Palácio do Governo do Estado de Rondônia, em 20 de julho de 2022, 134° da Rep
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 20/07/2022, às 16:30, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0030335217 e o código CRC D8E01F70.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.070443/2022-31 SEI nº 0030335217

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.179, de 28 de maio de 2015
 
-PODER LEGISLATIVO
-
 LEI Nº 4179 de 28/05/2015
 
 ALTERA, na forma que especifica, a Lei n. 3.279, de 22 de julho de 2008, que DISPÕE sobre o Programa de Incentivo ao Cumprimento de Metas da Educação Básica, CRIA o Fundo Estadual de Incentivo ao Cumprimento de Metas da Educação Básica, e dá outras providências.”

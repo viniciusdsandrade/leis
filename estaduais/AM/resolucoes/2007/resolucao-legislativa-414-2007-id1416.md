@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 414, de 27 de abril de 2007
 
-PODER LEGISLATIVO
-
 RESOLUÇÃO LEGISLATIVA Nº 414/2007 de 27/04/2007
 
 Ementa: ALTERA o anexo único da Resolução Legislativa n° 376, de 24 de novembro de 2005 e dá outras providências. (Reajuste de Cargos Comissionados).

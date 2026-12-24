@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.237, de 20 de agosto de 1993
 
-PODER LEGISLATIVO
-
 LEI Nº 2237 de 20/08/1993
 
 CORRIGE as Tabelas de Vencimentos dos Servidores da Procuradoria Geral da Justiça. (\*) Reproduzida no D. Of. nº 21.781, de 03.09.93).

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 245, de 31 de março de 2015
 
-PODER LEGISLATIVO
-
 LEI PROMULGADA Nº 245 de 31/03/2015
 
 DISPÕE sobre a admissão, no Estado do Amazonas, de diplomas de pós-graduação strictu sensu (mestrado e doutorado) originários de cursos ofertados de forma integralmente presencial nos países do Mercado Comum do Sul - Mercosul, e em Portugal.

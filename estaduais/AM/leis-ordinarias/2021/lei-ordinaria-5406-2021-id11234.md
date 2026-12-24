@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.406, de 24 de fevereiro de 2021
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.406, DE 24 DE FEVEREIRO DE 2021.
 
 DISPÕE sobre a inclusão de informações sobre os sintomas do Transtorno do Espectro Autista (TEA) na carteira de vacinação.
@@ -31,5 +29,3 @@ O PRESIDENTE DA MESA DIRETORA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS, n
 **Art. 3.º** As despesas, decorrentes da execução desta Lei, correrão por conta das dotações orçamentárias próprias, suplementadas se necessário.
 
 **Art. 4.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.326, de 27 de abril de 2016
 
-PODER LEGISLATIVO
-
 LEI Nº 4326 de 17/05/2016
 
 INSTITUI o “Dia Estadual das Crianças e dos Adolescentes Desaparecidos”, cria o Programa “Amazonas em Busca das Crianças e dos Adolescentes Desaparecidos”, e dá outras providências.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 2.192, de 25 de novembro de 2009
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 2192, DE 25 DE NOVEMBRO DE 2009.
 
 Altera redação do artigo T da Lei n° 1.053, de 22 de fevereiro de 2002.

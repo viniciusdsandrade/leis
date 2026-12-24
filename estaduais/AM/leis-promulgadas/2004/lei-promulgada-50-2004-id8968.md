@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 50, de 02 de junho de 2004
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI PROMULGADA Nº 50 de 02/06/2004
 
 DISPÕE sobre a realização gratuita do exame do ácido desoxirribonucléico - DNA ou teste de paternidade, e dá outras providências.
@@ -40,5 +38,3 @@ IV - Será de dez dias o prazo para o cumprimento da decisão judicial que manda
 **Parágrafo único** - Fica credenciado um Órgão Público para o efetivo cumprimento do objeto desta Lei, mediante dotação orçamentária governamental.
 
 **Art. 4º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI COMPLEMENTAR N. DE 13 DE DEZEMBRO DE 2011.
 
 Altera redação do parágrafo único do artigo 5°, da Lei Complementar n° 283, de 14 de agosto de 2003.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 955, de 22 de dezembro de 2000
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 955 , DE 22 DE DEZEMBRO DE 2000.
 
 Declara de Utilidade Pública a Associação das Escolas Família Agrícola de Rondônia - AEFARO.

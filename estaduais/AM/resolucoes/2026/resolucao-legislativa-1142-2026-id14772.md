@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 1.142, de 16 de abril de 2026
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 RESOLUÇÃO LEGISLATIVA Nº 1.142, DE 14 DE ABRIL DE 2026.
 
 CONCEDE a Medalha do Mérito Legislativo Ruy Araújo à Senhora SILVANA RAMOS CAVALCANTI.
@@ -28,5 +26,3 @@ RESOLUÇÃO LEGISLATIVA:
 **Parágrafo único.** A outorga da Medalha, prevista no caput, será solenemente realizada em Sessão Especial no Plenário Ruy Araújo da Assembleia Legislativa do Estado do Amazonas, em data e horário definidos oportunamente pela Mesa Diretora.
 
 **Art. 2º** Esta Resolução Legislativa entra em vigor na data da sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

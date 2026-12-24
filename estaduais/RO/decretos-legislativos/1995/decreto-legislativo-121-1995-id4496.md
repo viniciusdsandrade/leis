@@ -13,10 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 121, de 26 de maio de 1995
 
-ESTADO DE RONDONIA
-
-ASSEMBLÉIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 121 DE 26 DE MAIO DE 1995.
 
 Aprova o nome do Senhor Xisto 0,- 1andini para o cargo de Administrador do Município de Vale do Anari.

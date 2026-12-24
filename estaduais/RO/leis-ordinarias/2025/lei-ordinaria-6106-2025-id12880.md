@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 155 Disponibilização: 18/08/2025 Publicação: 18/08/2025
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI N° 6.106, DE 18 DE AGOSTO DE 2025. Altera, acresce e revoga dispositivos da Lei n° 5.229, de 23 de dezembro de 2021.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -44,8 +42,6 @@ a) QPBMT - Quadro de Praças Combatentes Bombeiro Militar Temporário.
 **Art. 2°** .........................................................................................
 
 ......................................................................................................
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=65233865&inf… 1/4
 
 **§ 3°** Os Oficiais e Praças Temporários poderão participar dos Cursos de Especialização ou Estágios com duração de até trinta dias na modalidade de Educação Presencial, com exceção dos Cursos que geram o pagamento de adicional de Compensação Orgânica após suas respectivas qualificações, não havendo limitação de período se o curso for na modalidade de Educação a Distância.
 
@@ -91,8 +87,6 @@ III - Curso de Formação de Soldado Bombeiro Militar Temporário - CFSDBMT: mil
 
 ......................................................................................................
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=65233865&inf… 2/4
-
 **§ 4°** O disposto no § 3° deste artigo aplica-se somente aos militares que possuam, na data dos Cursos de Especialização ou Estágios, tempo de serviço militar e serviço público inferior ou igual a seis anos.
 
 **Art. 3°** ........................................................................................
@@ -136,11 +130,3 @@ Rondônia, 18 de agosto de 2025; 204° da Independência e 137° da República.
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 18/08/2025, às 15:04, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0063027696 e o código CRC 39AAE4F2.
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=65233865&inf… 3/4
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0004.013775/2024-91 SEI nº 0063027696
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=65233865&inf… 4/4

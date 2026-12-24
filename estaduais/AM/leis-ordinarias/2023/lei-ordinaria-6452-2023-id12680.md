@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.452, de 22 de setembro de 2023
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.452, DE 22 DE SETEMBRO DE 2023.
 
 CONFERE o Título de Capital Estadual da Ciranda ao Município de Manacapuru no Estado do Amazonas.
@@ -26,5 +24,3 @@ DECRETA:
 **Art. 1º** Fica conferido o Título de Capital Estadual da Ciranda ao Município de Manacapuru no Estado do Amazonas.
 
 **Art. 2º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

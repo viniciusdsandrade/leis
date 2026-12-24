@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 2.714, de 16 de abril de 2012
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEIN. 2.714 ,DE 16 DE ABRIL DE 2012.
 
 Declara de utilidade pública a Associação Rural Renascer no Campo, no Município de Porto Velho.

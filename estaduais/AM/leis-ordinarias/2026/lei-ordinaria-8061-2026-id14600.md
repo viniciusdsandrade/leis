@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.061, de 06 de janeiro de 2026
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 8.061, DE 6 DE JANEIRO DE 2026.
 
 DISPÕE sobre diretrizes para implementação da Política Estadual de Prevenção e Controle da Doença Mão-Pé-Boca (DMPB) nas instituições de educação infantil e ensino fundamental no Estado do Amazonas.
@@ -58,5 +56,3 @@ IV – notificação compulsória de surtos às autoridades sanitárias estaduai
 **Art. 5º** Esta Lei poderá ser regulamentada pelo Poder Executivo.
 
 **Art. 6º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

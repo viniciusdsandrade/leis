@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.168, de 06 de novembro de 1992
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2168 de 06/11/1992
 
 CONCEDE gratificação que especifica aos Cabos e Soldados da Polícia Militar do Amazonas.
@@ -26,5 +24,3 @@ CONCEDE gratificação que especifica aos Cabos e Soldados da Polícia Militar d
 **Art. 3º** - Esta Lei entrara em vigor na data de sua publica-ção, retroagindo seus efeitos a 1º de outubro de 1992.
 
 **Art. 4º** - Revogadas as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

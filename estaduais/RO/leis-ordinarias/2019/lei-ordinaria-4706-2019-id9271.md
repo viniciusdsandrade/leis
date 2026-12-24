@@ -37,7 +37,7 @@ I - os membros dos Comitês Estratégico e Permanente, serão nomeados por meio 
 
 **Art. 4°.** Para o recebimento dos recursos financeiros, é indispensável que a Unidade Executora esteja adimplente junto à SEDUC.
 
-**Art. 5°.** Os processos administrativos correspondentes à concessão dos recursos financeiros às Unidades Executoras, serão instruídos com os documentos relacionados em Portaria do Programa de Melhoria na Qualidade de Ensino-Excelência, expedida pela SEDUC, devendo ser comprovada conforme o Plano de Execução Financeira, aprovado pelo Comitê Permanente da SEDUC. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=10582566&in... 1/3
+**Art. 5°.** Os processos administrativos correspondentes à concessão dos recursos financeiros às Unidades Executoras, serão instruídos com os documentos relacionados em Portaria do Programa de Melhoria na Qualidade de Ensino-Excelência, expedida pela SEDUC, devendo ser comprovada conforme o Plano de Execução Financeira, aprovado pelo Comitê Permanente da SEDUC.
 
 **Art. 6º.** O recurso do Programa de Melhoria na Qualidade de Ensino-Excelência será repassado anualmente, em parcela única à Unidade Executora, que terá o prazo de 6 (seis) meses para execução e prestação de contas.
 
@@ -77,6 +77,6 @@ V - identificação do Programa.
 
 **Art. 14.** Fica revogada a Lei n° 3.432, de 9 de setembro de 2014.
 
-**Art. 15.** Esta Lei entra em vigor na data de sua publicação. Palácio do Governo do Estado de Rondônia, em 12 de dezembro de 2019, 132° da República. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=10582566&in... 2/3
+**Art. 15.** Esta Lei entra em vigor na data de sua publicação. Palácio do Governo do Estado de Rondônia, em 12 de dezembro de 2019, 132° da República.
 
-MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em sei! 12/12/2019, às 15:57, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e assinatura seus §§ 1° e 2º, do Decreto nº 21.794, de 5 Abril de 2017. eletrônica A autenticidade deste documento pode ser conferida no site portal do SEL, informando o código verificador 9354923 e o código CRC 49871208. Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0029.364081/2019-73 SEl n° 9354923 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=10582566&in... 3/3
+MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em sei! 12/12/2019, às 15:57, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e assinatura seus §§ 1° e 2º, do Decreto nº 21.794, de 5 Abril de 2017. eletrônica  Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0029.364081/2019-73 SEl n° 9354923

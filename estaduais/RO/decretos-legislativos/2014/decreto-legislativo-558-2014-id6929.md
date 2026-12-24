@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 558, de 29 de outubro de 2014
 
-Assembléia Legislativa do Estado de Rondônia
-
 .DECRETO LEGISLATIVO N° 558, DE 29 DE OUTUBRO DE 2014.
 
 Concede o Título Honorífico de Cidadão do Estado de Rondônia ao Senhor Darei Agostinho Cerutti.

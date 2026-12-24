@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 140, de 15 de julho de 1986
 
-PODER LEGISLATIVO
-
 RESOLUÇÃO LEGISLATIVA Nº 140/1986 de 15/07/1986
 
 Ementa: ALTERA a redação dos artigos 3º, 4º e 5º da Resolução Legislativa nº 110, de 26 de novembro de 1981, que aprova o Regulamento para concessão da Medalha do Mérito Legislativo e dá outras providências.

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 237 Disponibilização: 17/12/2024 Publicação: 17/12/2024
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.942, DE 17 DE DEZEMBRO DE 2024. Autoriza o Poder Executivo a abrir crédito adicional suplementar por superávit financeiro, até o valor de R$ 120.000.000,00, crédito adicional suplementar por excesso de arrecadação, até o valor de R$ 10.964.146,61 e crédito adicional suplementar por anulação, até o valor de R$ 126.764.146,61.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -84,7 +82,3 @@ REMUNERAÇÃO DE 17.012.10.122.1015.2234 319011 2.500.0 14.196.684,00 PESSOAL AT
 REMUNERAÇÃO DE 21.001.14.122.1015.2234 319011 1.501.0 5.100.000,00 PESSOAL ATIVO E ENCARGOS SOCIAIS TOTAL R$ 126.764.146,61
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 17/12/2024, às 15:43, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0055816447 e o código CRC F5606717.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.007410/2024-60 SEI nº 0055816447

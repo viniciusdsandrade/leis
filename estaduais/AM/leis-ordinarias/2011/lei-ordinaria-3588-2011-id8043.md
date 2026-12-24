@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.588, de 18 de fevereiro de 2011
 
-PODER LEGISLATIVO
-
 LEI Nº 3588 de 18/02/2011
 
 DISPÕE sobre a transferência do FUNDO DE PROMOÇÃO SOCIAL – FPS para a Secretaria de Governo, e dá outras providências.

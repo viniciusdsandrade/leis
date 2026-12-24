@@ -41,7 +41,7 @@ Recurso FUNDO PENITENCIÁRIO - FUPEN 4.344.546,30 PROMOVER A PROFISSIONALIZAÇÃ
 
 940.355,82
 
-R$ 4.344.546,30 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem documento=8503823&infr. 1/2
+R$ 4.344.546,30 documento=8503823&infr. 1/2
 
 ANEXO II CRÉDITO ADICIONAL ESPECIAL POR SUPERAVIT FINANCEIRO
 
@@ -51,4 +51,4 @@ FUNDO PENITENCIÁRIO - 96989 FUPEN CONSTRUIR E AMPLIAR 21.011.03.421.1242.1372
 
 16.861.159,56 UNIDADES PRISIONAIS R$ 16.861.159,56
 
-sei: 8 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 23/08/2019, às 13:06, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1° e 2°, do Decreto nº 21.794, de 5 Abril de 2017. eletrônica A autenticidade deste documento pode ser conferida no site portal do SEL, informando o código verificador 7479337 e o código CRC A49EBF66. ente o Processo n° 0035.216437/2019-84 Referência: Caso responda esta Lei, indicar expressam SEl n° 7479337 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=8503823&infr... 2/2
+sei: 8 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 23/08/2019, às 13:06, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1° e 2°, do Decreto nº 21.794, de 5 Abril de 2017. eletrônica  ente o Processo n° 0035.216437/2019-84 Referência: Caso responda esta Lei, indicar expressam SEl n° 7479337

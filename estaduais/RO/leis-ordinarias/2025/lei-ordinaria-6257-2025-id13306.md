@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 220 Disponibilização: 24/11/2025 Publicação: 19/11/2025
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI N° 6.257, DE 19 DE NOVEMBRO DE 2025.
 
 Institui a Campanha Permanente de Conscientização, Orientação e Prevenção à Febre Maculosa no âmbito do estado de Rondônia.
@@ -45,8 +43,6 @@ III - incentivar a busca pela prevenção, diagnóstico e tratamento dos pacient
 
 **Art. 5°** Poderão ser celebrados convênios e parcerias para a garantia do cumprimento da presente Lei.
 
-Lei Nº 6.257, DE 19 DE NOVEMBRO DE 2025. (0066434671) SEI 0005.007214/2025-23 / pg. 1
-
 **Art. 6°** As despesas com a execução desta Lei correrão por conta das dotações orçamentárias próprias, podendo ser suplementadas, se necessário.
 
 **Art. 7°** O Poder Executivo regulamentará esta Lei, notadamente a divulgação de informações sobre a doença e as ações de prevenção e combate.
@@ -58,9 +54,3 @@ Rondônia, 19 de novembro de 2025; 204° da Independência e 137° da República
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 19/11/2025, às 20:31, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0066434671 e o código CRC E4BB3CC9.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.007214/2025-23 SEI nº 0066434671
-
-Lei Nº 6.257, DE 19 DE NOVEMBRO DE 2025. (0066434671) SEI 0005.007214/2025-23 / pg. 2

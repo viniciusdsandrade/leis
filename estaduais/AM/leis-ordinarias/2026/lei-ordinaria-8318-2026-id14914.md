@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.318, de 25 de maio de 2026
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 8.318, DE 25 DE MAIO DE 2026.
 
 ALTERA, na forma que especifica, a Lei nº 6.458, de 22 de setembro de 2023, que: “CONSOLIDA a legislação relativa à pessoa com o Transtorno do Espectro do Autismo – TEA e dá outras providências.”
@@ -34,5 +32,3 @@ DECRETA:
 **§ 4º** O cadastro poderá ser consultado pelas instituições de ensino e demais órgãos envolvidos na inclusão educacional da pessoa com TEA.” (NR)
 
 **Art. 2º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.020, de 04 de abril de 1991
 
-PODER LEGISLATIVO
-
 LEI Nº 2020 de 04/04/1991
 
 DISPÕE sobre o Sistema Estadual de Segurança Pública do Amazonas, Cria a Secretaria da Segurança Pública, a Polícia Civil e dá outras providências. (\*) Reproduzida no D.Of. nº 27.190 de 12.04.91.

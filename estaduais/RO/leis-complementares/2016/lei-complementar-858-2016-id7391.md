@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI COMPLEMENTAR N. 858 , DE 12 DE JANEIRO DE 2016. Acrescenta dispositivo à Lei Complementar n. 773, de 20 de maio de 2014, que "Dispõe sobre a criação da Fundação Palácio das Artes de Rondônia - FUNPAR e dá outras providênciasạẠại
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei Complementar:

@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 753, de 22 de agosto de 2023
 
-PROPOSIÇÃO 2023/SEGOV-PI/SGI/PROTO-ALEPI-SEGOV Teresina/PI, 25 de
-
 DECRETO LEGISLATIVO Nº 753 DE 22 DE AGOSTO DE 2023 Dispõe sobre a atribuição de Título de Cidadania Piauiense ao Sr. Flávio Boson Gambogi.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ, Faço saber que o Poder Legislativo, nos termos dos artigos 27, V “g” do Regimento Interno, aprovou e eu, em obediência ao disposto no art. 19, VI, “j” do mesmo Regimento, promulgo o seguinte:
@@ -28,14 +26,6 @@ DECRETO LEGISLATIVO
 **Art. 3º** Este Decreto Legislativo entra em vigor na data de sua publicação. PALÁCIO PETRÔNIO PORTELLA, em Teresina (PI), 22 de agosto de 2023.
 
 28/08/2023, às 10:08, conforme horário oficial de Brasília, com fundamento
-
-código verificador 8928681 e o código CRC A7A438D5.
-
-SEI nº 8928681
-
-SEGOV\_Proposição SEGOV-PI/SGI/PROTO-ALEPI-SEGOV 8928681 SEI 00010.008237/2023-14 / pg. 1
-
-EXPEDIENTE 2023/SEGOV-PI/SGI/PROTO-ALEPI-SEGOV Teresina/PI, 28 de
 
 OFÍCIO PRES. SGM Nº 183/2023
 
@@ -54,11 +44,3 @@ Atenciosamente
 (Documento assinado eletronicamente)
 
 28/08/2023, às 10:09, conforme horário oficial de Brasília, com fundamento
-
-código verificador 8950424 e o código CRC D3EBDCC2.
-
-SEGOV\_Expediente SEGOV-PI/SGI/PROTO-ALEPI-SEGOV 8950424 SEI 00010.008237/2023-14 / pg. 2
-
-SEI nº 8950424
-
-SEGOV\_Expediente SEGOV-PI/SGI/PROTO-ALEPI-SEGOV 8950424 SEI 00010.008237/2023-14 / pg. 3

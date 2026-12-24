@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 274, de 11 de março de 2009
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 274, DE 11 DE MARÇO DE 2009.
 
 Altera e acrescenta dispositivo ao Decreto Legislativo n° 155, de 27 de setembro de 2001, que cria a Medalha de Mérito Legislativo, e dá outras providências.

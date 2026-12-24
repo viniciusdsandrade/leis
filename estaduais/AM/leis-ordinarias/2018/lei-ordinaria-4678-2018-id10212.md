@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.678, de 31 de outubro de 2018
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.678, DE 31 DE OUTUBRO DE 2018.
 
 ALTERA, na forma que especifica, a
@@ -30,5 +28,3 @@ LEI:
 **Art. 2.º** As despesas decorrentes desta Lei correrão por conta do orçamento da Assembleia Legislativa do Estado do Amazonas.
 
 **Art. 3.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444 www.ale.am.gov.br

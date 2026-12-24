@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.673, de 23 de julho de 2001
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2673 de 23/07/2001
 
 MODIFICA o inciso II do artigo 2º da Lei nº 2.607, de 28 de junho de 2.000, que dispõe sobre a contratação de pessoal por tempo determinado para atender a necessidade temporária de excepcional interesse público, sob regime de Direito Administrativo, nos termos do artigo 37, IX, da Constituição Federal e do artigo 108, § 1.º, da Constituição do Estado.
@@ -28,5 +26,3 @@ II - contratação de professor substituto, professor visitante, professor e pes
 **Art. 2.º** - Revogam-se as disposições em contrário.
 
 **Art. 3.º** - Esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

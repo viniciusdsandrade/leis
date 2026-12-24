@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 278, de 14 de abril de 1997
 
-PODER LEGISLATIVO
-
 RESOLUÇÃO LEGISLATIVA Nº 278/1997 de 14/04/1997
 
 Ementa: MODIFICA a estrutura orgânico-funcional os Gabinetes dos Deputados, e dá outras providências.

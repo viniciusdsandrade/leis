@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.950, de 27 de junho de 2022
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.950, DE 27 DE JUNHO DE 2022.
 
 CONCEDE o Título de Cidadã do Amazonas, à Senhora SÍLVIA CARVALHO NASCIMENTO E SILVA, Presidente do Grupo Ferroeste, proprietária da empresa Aço Verde do Brasil - AVB.
@@ -28,5 +26,3 @@ DECRETA:
 **Parágrafo único.** O referido Título será outorgado em Reunião Especial, a ser realizada no Plenário Ruy Araújo, convocada pela Presidência da Assembleia Legislativa do Estado, em dia e hora a serem definidos pela Mesa Diretora deste Poder.
 
 **Art. 2º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

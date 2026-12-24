@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.037, de 02 de dezembro de 2019
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.037, DE 2 DE DEZEMBRO DE 2019.
 
 INSTITUI a Semana de Incentivo à Participação da Mulher no Processo Eleitoral, no âmbito do Estado do Amazonas.
@@ -32,5 +30,3 @@ DECRETA:
 **Art. 3.º** A Semana de Incentivo à Participação da Mulher no Processo Eleitoral, passa a integrar o Calendário Oficial de Eventos do Estado do Amazonas.
 
 **Art. 4.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

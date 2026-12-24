@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 80, de 26 de outubro de 2010
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI COMPLEMENTAR Nº 80/2010 de 26/10/2010
 
 Ementa: ALTERA, na forma que especifica, a Lei n.º 1.778, de 08 de janeiro de 1987.
@@ -28,5 +26,3 @@ Texto:
 **Art. 3.º** O Poder Executivo promoverá, por meio da Casa Civil, com o auxílio da Secretaria de Estado de Educação e Qualidade do Ensino, no prazo de sessenta dias, a republicação da Lei n.º 1.778, de 08 de janeiro de 1987, com texto consolidado em face das disposições desta Lei.
 
 **Art. 4.º** Revogadas as disposições em contrário, esta Lei Complementar entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

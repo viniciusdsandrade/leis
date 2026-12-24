@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.184, de 26 de junho de 2015
 
-PODER LEGISLATIVO
-
 LEI Nº 4184 de 26/06/2015
 
 INSTITUI o Programa Todos Pela Vida - Educação na estrutura organizacional da Secretaria de Estado de Educação e Qualidade do Ensino, define suas finalidades, diretrizes e estabelece outras providências.

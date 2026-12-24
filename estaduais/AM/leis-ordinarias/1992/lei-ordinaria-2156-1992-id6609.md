@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.156, de 17 de julho de 1992
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2156 de 17/07/1992
 
 MODIFICA a Lei nº 1.402 de 29 de julho de 1980.
@@ -30,5 +28,3 @@ Parágrafo Único - Para os efeitos deste artigo, é revogado o artigo 3º da le
 **Art. 3º** - Revogam-se as disposições em contrário.
 
 **Art. 4º** - Esta Lei entrará em vigor na data de sua publicação, retroagindo seus efeitos financeiros a 1º de maio de 1.992.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

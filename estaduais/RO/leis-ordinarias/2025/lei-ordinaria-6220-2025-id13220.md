@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 215 Disponibilização: 13/11/2025 Publicação: 12/11/2025
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI N° 6.220, DE 12 DE NOVEMBRO DE 2025.
 
 Dispõe sobre a implantação do Programa de Orientação Psicológica Voluntária nas escolas públicas do estado de Rondônia e dá outras providências.
@@ -47,8 +45,6 @@ III - incentivar a convivência saudável e a resolução de conflitos no ambien
 
 **Art. 7°** Cabe ao Poder Executivo dar a devida publicidade à referida Lei, por meio de seus órgãos oficiais de comunicação, dando conhecimento da norma para a população rondoniense.
 
-Lei N° 6.220, DE 12 DE NOVEMBRO DE 2025. (0066133127) SEI 0005.007064/2025-58 / pg. 1
-
 **Art. 8°** Esta Lei entra em vigor na data de sua publicação.
 
 Rondônia, 12 de novembro de 2025; 204° da Independência e 137° da República.
@@ -56,9 +52,3 @@ Rondônia, 12 de novembro de 2025; 204° da Independência e 137° da República
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 12/11/2025, às 22:18, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0066133127 e o código CRC 0D13437B.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.007064/2025-58 SEI nº 0066133127
-
-Lei N° 6.220, DE 12 DE NOVEMBRO DE 2025. (0066133127) SEI 0005.007064/2025-58 / pg. 2

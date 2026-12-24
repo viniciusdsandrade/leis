@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 2.231, de 30 de dezembro de 2009
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 2231, DE 30 DE DEZEMBRO DE 2009.
 
 Dispõe sobre a obrigatoriedade das orquestras oficiais do Estado, ou aquelas que realizarem os seus concertos em qualquer espaço público, executarem composições de autores rondonienses.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 78, de 17 de março de 2010
 
-PODER LEGISLATIVO
-
 LEI PROMULGADA Nº 78 de 17/03/2010
 
 ALTERA a Lei nº 3.013, de 13 de dezembro de 2005, que dispõe sobre a estrutura orgânico-funcional da Assembleia Legislativa do Estado do Amazonas, e dá outras providências.

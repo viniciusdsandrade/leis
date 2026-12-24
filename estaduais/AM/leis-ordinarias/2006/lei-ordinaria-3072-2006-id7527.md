@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.072, de 19 de julho de 2006
 
-PODER LEGISLATIVO
-
 LEI Nº 3072 de 19/07/2006
 
 ESTABELECE períodos para a realização de concursos ou processos seletivos destinados a provimento de cargos públicos e de exames vestibulares no âmbito do Estado do Amazonas e dá outras providências.

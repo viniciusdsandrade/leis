@@ -38,7 +38,7 @@ Governador
 
 CRÉDITO ADICIONAL SUPLEMENTAR POR ANULAÇÃO REDUZ
 
-FUNDO ESTADUAL DE 2.000.000,00 COMBATE E ERRADICAÇÃO DA POBREZA DE RONDÔNIA - FECOEP/RO https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=3595786&infr… 1/2
+FUNDO ESTADUAL DE 2.000.000,00 COMBATE E ERRADICAÇÃO DA POBREZA DE RONDÔNIA - FECOEP/RO
 
 PROMOVER ACESSO AOS 23.011.08.244.1121.2197 3390 0117 2.000.000,00 SERVIÇOS PÚBLICOS
 
@@ -55,9 +55,3 @@ ASSEGURAR A MANUTENÇÃO 15.001.06.181.2236.2154 3390 0117 2.000.000,00 OPERACIO
 TOTAL R$ 2.000.000,00
 
 Documento assinado eletronicamente por Daniel Pereira, Governador, em 24/09/2018, às 19:07, conforme horário oficial de Brasília, com fundamento no caput III, art. 12 do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site h p://sei.sistemas.ro.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código verificador 3121800 e o código CRC E836BC3C.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.342005/2018-47 SEI nº 3121800
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=3595786&infr… 2/2

@@ -13,10 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução nº 52, de 16 de dezembro de 1992
 
-ESTADO DE RONDONIA
-
-ASSEMBLÉIA LEGISLATIVA
-
 RESOLUÇÃO Nº 052
 
 Revoga a Resolução nº 046, de 18 de dezembro de 1991.

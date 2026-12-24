@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.897, de 09 de junho de 2004
 
-PODER LEGISLATIVO
-
 LEI Nº 2897 de 09/06/2004
 
 DISPÕE sobre o Sistema Estadual de Epidemiologia, saúde ambiental, sanitária e controle de doenças, e dá outras providências.

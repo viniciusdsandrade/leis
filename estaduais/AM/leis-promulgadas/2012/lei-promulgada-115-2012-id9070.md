@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 115, de 22 de junho de 2012
 
-PODER LEGISLATIVO
-
 LEI PROMULGADA Nº 115 de 22/06/2012
 
 PROÍBE no âmbito do Estado do Amazonas, a comercialização, a distribuição, o fornecimento, a oferta a entrega e a permissão de consumo de bebida alcoólica, ainda que gratuitamente, às crianças e adolescentes definidos na forma da lei, pelos mercados, supermercados, bares, restaurantes, lanchonetes, padarias, casas noturnas, lojas de conveniência, ambulantes e estabelecimentos

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.742, de 09 de julho de 2002
 
-PODER LEGISLATIVO
-
 LEI Nº 2742 de 09/07/2002
 
 DISPÕE sobre as diretrizes para a elaboração da lei orçamentária de 2.003 e dá outras providências. (Reproduzido no D.O. nº 29.935, de 19.07.02.)

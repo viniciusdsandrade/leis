@@ -31,8 +31,6 @@ O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ , Faço saber que o P
 
 **Art. 4º** Alterar o § 1º e acrescer o §3º, todos no art. 71 da Lei Complementar nº 266, de 2022, que passam a vigorar com a seguinte redação: "Art. 71............................................................................................................
 
-LEI COMPLEMENTAR 305 (014333793) SEI 00010.007292/2024-78 / pg. 1
-
 .........................................................................................................................
 
 **§ 1º** A competência definida no caput prevalecerá sobre a das demais unidades judiciárias previstas nesta Lei de Organização Judiciária, ressalvada a competência para os crimes previstos na Lei nº 11.343/2006 (Delitos de Tráfico de Drogas) e os de competência constitucionalmente atribuída ao Juízo da Infância e Juventude e ao Tribunal do Júri. ......................................................................................................................... .........................................................................................................................
@@ -61,8 +59,6 @@ VI - os agravos internos contra decisões monocráticas do relator." (NR)
 
 **Art. 7º** Alterar o artigo 79 da Lei Complementar nº 266, de 2022, que passa a vigorar com a
 
-LEI COMPLEMENTAR 305 (014333793) SEI 00010.007292/2024-78 / pg. 2
-
 seguinte redação: "Art. 79. A Turma de Uniformização de Jurisprudência do Sistema Estadual dos Juizados Especiais, com competência para processar e decidir sobre os pedidos de uniformização de interpretação de lei, quando houver divergência entre decisões proferidas por Turmas Recursais em questões de direito material e demais competências fixadas em Resolução do Tribunal, é integrada por todos os membros titulares das Turmas Recursais em funcionamento, sob a Presidência do Desembargador Supervisor dos Juizados Especiais, competindo a direção dos trabalhos, o exercício do juízo de admissibilidade e a distribuição dos autos, proferindo voto em caso de empate.
 
 **Parágrafo único.** A Turma de Uniformização de Jurisprudência poderá, na forma prevista no seu Regimento Interno, responder consultas formuladas pelos magistrados integrantes do Sistema Estadual dos Juizados Especiais sobre direito processual, bem como processar e julgar divergências em questões de direito material e processual, sem efeito vinculante, editando-se a respectiva súmula." (NR)
@@ -82,8 +78,6 @@ Parágrafo único: Resolução do Tribunal poderá dispor acerca da distribuiç�
 **§ 2º** As unidades de origem, existentes antes da vigência desta lei, terão a denominação de 2ª Vara, sem alteração de sua composição e com a competência definida pelo artigo 57 da Lei Complementar nº 266, de 20 de setembro de 2022.
 
 **Art. 11.** Transformar os cargos de Juízo Auxiliar das Comarcas de Altos, São João do Piauí,
-
-LEI COMPLEMENTAR 305 (014333793) SEI 00010.007292/2024-78 / pg. 3
 
 Simplício Mendes, Uruçuí e União, existentes antes da vigência desta lei, em 1ªs Varas, sem alteração de suas composições e com as competências definidas pelo artigo 57 da Lei Complementar nº 266, de 20 de setembro de 2022.
 
@@ -111,8 +105,6 @@ e) Água Branca, Amarante, Avelino Lopes, Buriti dos Lopes, Canto do Buriti, Cas
 
 **§ 1º** A alteração prevista na alínea h do inciso I e alínea b do inciso II, ambas deste artigo, somente terá vigência após a vacância dos atuais Juízes titulares dos Juizados Especiais Cível, Criminal e da Fazenda Pública das Comarcas de Corrente e Piracuruca.
 
-LEI COMPLEMENTAR 305 (014333793) SEI 00010.007292/2024-78 / pg. 4
-
 **§2º** Até que sejam instaladas as novas unidades previstas na alínea h do inciso I e alínea b do inciso II, ambas deste artigo, a competência das Varas Únicas permanecerá inalterada." (NR)
 
 **Art. 16.** A 2ª Vara Criminal da Comarca de Teresina, existente antes da vigência desta lei, passa a denominar-se Vara de Execuções Penais, sem alteração de sua composição e competência.
@@ -135,11 +127,7 @@ e) Vara de Crimes contra a Dignidade Sexual e Vulneráveis, privativa dos crimes
 
 f) Vara de Delitos de Tráfico de Drogas, com competência exclusiva para processar e julgar os delitos sobre tráfico ilícito de drogas;
 
-g) Vara de Execuções Penais, de competência exclusiva para as execuções penais, corregedoria de presídios e o processo e julgamento de ações populares e ações civis
-
-LEI COMPLEMENTAR 305 (014333793) SEI 00010.007292/2024-78 / pg. 5
-
-públicas relativas ao sistema prisional, ressalvada a competência do 2º Juizado de Violência Doméstica e Familiar contra a Mulher;
+g) Vara de Execuções Penais, de competência exclusiva para as execuções penais, corregedoria de presídios e o processo e julgamento de ações populares e ações civis públicas relativas ao sistema prisional, ressalvada a competência do 2º Juizado de Violência Doméstica e Familiar contra a Mulher;
 
 h) Vara Militar, com competência para o julgamento dos crimes militares definidos em lei e as ações judiciais contra atos disciplinares militares, ressalvada a competência do júri quando a vítima for civil, bem como para os inquéritos militares e cumprimento de cartas precatórias, rogatórias e de ordem relativas à matéria desta competência específica;
 
@@ -163,8 +151,6 @@ j) Vara de Delitos de Organização Criminosa, com competência exclusiva para p
 
 **Art. 25.** Alterar o artigo 97, caput da Lei Complementar nº 266, de 20 de setembro de
 
-LEI COMPLEMENTAR 305 (014333793) SEI 00010.007292/2024-78 / pg. 6
-
 2022, que passa a vigorar com a seguinte redação: "Art. 97. Na Comarca de Parnaíba haverá seis Varas e um Juizado Especial Cível, Criminal e da Fazenda Pública, tendo as Varas a seguinte competência:" (NR)
 
 **Art. 26.** A 4ª Vara da Comarca de Picos, existente antes da vigência desta lei, passa a ser denominada 1ª Vara Criminal da Comarca de Picos e a 5ª Vara da Comarca de Picos, existente antes da vigência desta lei, passa a ser denominada 2ª Vara Criminal da Comarca de Picos, sem alteração de sua composição e com a competência definida nesta Lei.
@@ -183,11 +169,7 @@ III - 1ª e 2ª Varas Criminais, de competência, por distribuição, para todos
 
 **Art. 31.** Alterar o §3º do artigo 122 da Lei Complementar nº 266, de 20 de setembro de 2022, que passa a vigorar com a seguinte redação: “Art. 122 .......................................................................................................... ..........................................................................................................................
 
-**§ 3º** Fica permitida a conversão em pecúnia das licenças-prêmios, já concedidas e não gozadas pelo magistrado em atividade, com efeitos financeiros retroativos à data da
-
-LEI COMPLEMENTAR 305 (014333793) SEI 00010.007292/2024-78 / pg. 7
-
-edição da Lei Complementar nº 12, de 18 de dezembro de 1993, respeitada a disponibilidade orçamentária e financeira." (NR)
+**§ 3º** Fica permitida a conversão em pecúnia das licenças-prêmios, já concedidas e não gozadas pelo magistrado em atividade, com efeitos financeiros retroativos à data da edição da Lei Complementar nº 12, de 18 de dezembro de 1993, respeitada a disponibilidade orçamentária e financeira." (NR)
 
 **Art. 32.** Alterar o artigo 142 da Lei Complementar nº 266, de 20 de setembro de 2022, que passa a vigorar com a seguinte redação: "Art. 142. Aplicam-se as disposições contidas nos artigos 182, 184 e 187 da Lei Estadual nº 3.716, de 12 de dezembro de 1979, naquilo que for compatível, enquanto não regulamentado pelo Tribunal a forma de pagamento dos direitos e vantagens previstos no artigo 121 desta lei." (NR)
 
@@ -209,42 +191,22 @@ edição da Lei Complementar nº 12, de 18 de dezembro de 1993, respeitada a dis
 
 ANEXO I – POSTOS AVANÇADOS DE ATENDIMENTO E TERMOS JUDICIÁRIOS Posto Termo(s) ENTRÂNCIA COMARCA Avançado de Normativos Judiciário(s) Atendimento Jatobá do Piauí Nossa Senhora Campo 1 - de Nazaré Maior Sigefredo
 
-LEI COMPLEMENTAR 305 (014333793) SEI 00010.007292/2024-78 / pg. 8
-
 Pacheco Cristalândia 2 Corrente - Sebastião Barros Arraial Francisco Aires 3 Floriano Portaria (Presidência) Nº 1004/2018 Nazaré do Piauí São José do Peixe Cajazeiras do Piauí Colônia do Piauí Santa Rosa do Piauí 4 Oeiras - São Francisco do Piauí São João da Varjota São Miguel do Fidalgo FINAL 5 Parnaíba - Ilha Grande Aroeiras do Itaim Bocaina Dom Expedito Lopes Geminiano Monsenhor Hipólito Paquetá Francisco Santos Santana do 6 Picos Santa Cruz do Piauí Portaria nº 2449/2017; Piauí Santo Antônio de Lisboa São João da Canabrava São José do Piauí São Luís do Piauí Sussuapara Wall Ferraz
-
-LEI COMPLEMENTAR 305 (014333793) SEI 00010.007292/2024-78 / pg. 9
 
 7 Piripiri - Brasileira 8 Teresina - Nazária Hugo Napoleão Água Lagoinha do 1 - Branca Piauí Olho D'Água do Piauí Coivaras Novo Santo Antônio Portaria (Presidência) Nº Alto Longá 2 Altos Pau D'arco do 1524/2017; Portaria (Presidência) Beneditinos Piauí Nº 2048/2017 São João da Serra 3 Amarante Palmeirais - Júlio Borges Avelino 4 Curimatá Morro Cabeça Lopes do Tempo Cabeceiras do 5 Barras Piauí Boa Hora 6 Batalha - - Redenção do 7 Bom Jesus Currais Gurguéia Bom Princípio do Piauí Caraúbas do Buriti dos 8 - Piauí Res. 116/2018 Lopes Caxingó Murici dos Portelas Brejo do Piauí Pajeú do Piauí Canto do Tamboril do 9 - Buriti Piauí Ribeira do Piauí Buriti dos Castelo do Montes, 10 - Piauí Juazeiro do
 
-LEI COMPLEMENTAR 305 (014333793) SEI 00010.007292/2024-78 / pg. 10
-
 Piauí Cocal dos 11 Cocal - Alves Alvorada do Gurguéia Cristino 12 - Palmeira do Castro Piauí Santa Luz Demerval 13 - Lagoa do Piauí Lobão Barra D'Alcântara Elesbão Portaria Nº 2891/2017; 14 Várzea Grande Francinópolis Veloso Portaria (Presidência) Nº 981/2018 Tanque do Piauí Morro do Chapéu do 15 Esperantina Res.191/2020 Piauí Joaquim Pires Alegrete do 16 Fronteiras - Piauí São Julião Barreira do Piauí Monte Alegre 17 Gilbués - do Piauí São Gonçalo do Gurguéia 18 Guadalupe - Ipiranga do 19 Inhuma - Piauí Flores do Piauí Pavussu 20 Itaueira - Rio Grande do Piauí Massapé do Piauí 21 Jaicós - Patos do Piauí Campo Grande do Piauí José de 22 - - Freitas
-
-LEI COMPLEMENTAR 305 (014333793) SEI 00010.007292/2024-78 / pg. 11
 
 22 - - INTERMEDIÁRIA Freitas Cajueiro da 23 Luís Correia - Praia Joca Marques 24 Luzilândia - Madeiro Acauã Betânia do Piauí 25 Paulistana - Jacobina do Piauí Queimada Nova Domingos Mourão Lagoa de São 26 Pedro II - Francisco Milton Brandão Alagoinha do 27 Pio IX - Piauí São João da Fronteira 28 Piracuruca - São José do Divino Campo Largo do Piauí 29 Porto - Nossa Senhora dos Remédios Campo Alegre do Fidalgo Capitão Gervásio Oliveira São João do João Costa 30 - Piauí Lagoa do Barro do Piauí Nova Santa Rita Pedro Laurentino São Miguel Assunção do 31 - do Tapuio Piauí
 
-LEI COMPLEMENTAR 305 (014333793) SEI 00010.007292/2024-78 / pg. 12
-
 Agricolândia Santo Antônio São Pedro 32 - dos Milagres Portaria Nº 2180/2017 picos do Piauí São Gonçalo do Piauí Bonfim do Piauí Coronel José Dias Dirceu Arcoverde São Dom Inocêncio 33 Raimundo - Fartura do Nonato Piauí São Braz do Piauí São Lourenço do Piauí Várzea Branca Caldeirão Grande do Piauí 34 Simões Marcolândia Caridade do Piauí Curral Novo do Piauí Bela Vista do Piauí Campinas do Floresta do Piauí Piauí Simplício Conceição do 35 Santo Inácio Portaria (Presidência) Nº 717/2020; Mendes Canindé do Piauí Paes Landim São Francisco Socorro do Piauí de Assis do Piauí 36 União - Lagoa Alegre 37 Uruçuí - - Lagoa do Sítio Valença do Pimenteiras Portaria (Presidência) Nº 38 Novo Oriente Piauí Aroazes 1320/2021; Portaria Nº 2554/2017 do Piauí Passagem Franca do
-
-LEI COMPLEMENTAR 305 (014333793) SEI 00010.007292/2024-78 / pg. 13
 
 Piauí São Félix do Prata do Piauí 1 Barro Duro Piauí São Miguel da Baixa Grande Santa Cruz dos Milagres Boqueirão do Capitão de 2 - Piauí Campos Cocal de Telha Anísio de Abreu 3 Caracol - Res.187/2020 Guaribas Jurema Isaías Coelho 4 Itainópolis - Res.187/2020 Vera Mendes 5 Jerumenha - Canavieira Bertolínia Colônia do Manoel 6 Gurguéia Portaria (Presidência) Nº 1464/2017 Emídio Eliseu Martins Sebastião Leal INICIAL Antônio Res.116/2018; Marcos Porto Alegre 7 Almeida Portaria (Presidência) Nº2348/2017; Parente do Piauí Landri Sales Portaria (Presidência) Nº 3324/2019 Matias São João do 8 - Olímpio Arraial Miguel 9 - - Alves Monsenhor Curralinhos 10 - Gil Miguel Leão Belém do Piauí Francisco Padre 11 - Macedo Marcos Vila Nova do Piauí 12 Parnaguá - Riacho Frio Jardim do 13 Regeneração Angical do Piauí Portaria (Presidência) Nº 3356/2019 Mulato Ribeiro Baixa Grande
 
 Gonçalves do Ribeiro Santa 15 - - Filomena
-
-LEI COMPLEMENTAR 305 (014333793) SEI 00010.007292/2024-78 / pg. 14
 
 **Art. 38.** Esta Lei Complementar entra em vigor na data de sua publicação.
 
 PALÁCIO PETRÔNIO PORTELLA, em Teresina (PI), 04 de setembro de 2024.
 
 Dep. FRANZÉ SILVA Presidente Documento assinado eletronicamente por Francisco José Alves da Silva - RG.641761-SSP-PI, Presidente da Assembleia Legislativa, em 04/09/2024, às 17:28, conforme horário oficial de Brasília, com fundamento no Cap. III, Art. 14 do Decreto Estadual nº 18.142, de 28 de fevereiro de 2019.
-
-A autenticidade deste documento pode ser conferida no site https://sei.pi.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código verificador 014333793 e o código CRC E0DAD599.
-
-Referência: Caso responda este Documento, indicar expressamente o Processo nº SEI nº 014333793 00010.007292/2024-78
-
-LEI COMPLEMENTAR 305 (014333793) SEI 00010.007292/2024-78 / pg. 15

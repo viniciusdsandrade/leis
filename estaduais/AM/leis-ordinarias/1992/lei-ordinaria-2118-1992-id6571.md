@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.118, de 23 de abril de 1992
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2118 de 23/04/1992
 
 TRANSFERE a competência da execução da Política Fundiária do Estado do Amazonas
@@ -28,5 +26,3 @@ Parágrafo Único - Considera-se Política Fundiária os atos MLMF:. que visem a
 **Art. 3º** - Revogam-se as disposições em contrário.
 
 **Art. 4º** - Esta Lei entrara em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

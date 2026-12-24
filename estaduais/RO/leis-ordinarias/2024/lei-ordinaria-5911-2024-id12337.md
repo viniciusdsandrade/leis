@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 212 Disponibilização: 11/11/2024 Publicação: 11/11/2024
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.911, DE 11 DE NOVEMBRO DE 2024. Autoriza o Poder Executivo a abrir crédito adicional suplementar por excesso de arrecadação, até o valor de R$ 18.079.829,12, em favor da unidade orçamentária Fundo de Investimento e Desenvolvimento Industrial do Estado de Rondônia - Fider.
 
 O VICE-GOVERNADOR, no exercício do cargo de GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -39,14 +37,6 @@ CRÉDITO ADICIONAL SUPLEMENTAR POR EXCESSO DE ARRECADAÇÃO SUPLEMENTA Fonte Có
 
 CRÉDITO POR EXCESSO DE ARRECADAÇÃO EXCESSO Fonte Código Especificação Tipo de Valor Recurso
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=56259283&inf… 1/2
-
 OUTRAS RECEITAS DE 29999901 A 1.899.0 16.000.000,00 CAPITAL - PRINCIPAL OUTRAS RECEITAS NÃO ARRECADADAS E NÃO 19999921 A 1.899.0 2.079.829,12 PROJETADAS PELA RFB - PRIMÁRIAS - PRINCIPAL
 
 Documento assinado eletronicamente por Sérgio Gonçalves da Silva, Vice Governador, em 11/11/2024, às 16:44, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0054513541 e o código CRC 4AF71E97.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.006298/2024-40 SEI nº 0054513541
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=56259283&inf… 2/2

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.581, de 23 de dezembro de 1999
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2581 de 23/12/1999
 
 PROÍBE, no território do Estado do Amazonas, a venda, revenda, troca ou distribuição gratuitas dos produtos que especifica, causadores de dependência química e de efeito maléfico, a menores de dezoito anos de idade, e dá outras providências.
@@ -36,5 +34,3 @@ III – Éter, Teener, gasolina, acetona e produtos similares utilizados como ma
 **Art. 5º** - A presente Lei será regulamentada pelo Poder Executivo 90 (noventa) dias a partir da data de sua publicação.
 
 **Art. 6º** - Revogadas as disposições em contrário, a presente Lei entrará em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 16, de 11 de junho de 1996
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI COMPLEMENTAR Nº 16/1996 de 11/06/1996
 
 Ementa: ALTERA o item II e o parágrafo 1º do art. 90 da Lei nº 1154, de 09 de dezembro de 1975.
@@ -52,5 +50,3 @@ VIII - .........................................................................
 **§ 1º** - A transferência para a reserva remunerada prevista no item II, quando atingir Políciais-Militares que estejam no exercício de cargos de Secretário de Estado , Subsecretário de Estado ou correspondentes, será efetivada imediatamente e em conjnto com suas exonerações desses cargos.”
 
 **Art. 2º** - Revogadas as disposições em contrário, esta Lei entrará em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

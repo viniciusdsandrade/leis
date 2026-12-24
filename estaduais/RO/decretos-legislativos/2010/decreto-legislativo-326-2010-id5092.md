@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 326, de 29 de junho de 2010
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 326,29 DE JUNHO DE 2010.
 
 Concede a Medalha do Mérito Legislativo ao Senhor Cabo da Polícia Militar João Torquato de Souza.

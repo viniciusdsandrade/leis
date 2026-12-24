@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 787, de 25 de maio de 2016
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 DECRETO LEGISLATIVO N. 787, DE 25/5/2016
 
 APROVA os nomes indicados para comporem o Conselho Estadual de Regulação e Controle dos Serviços Públicos Concedidos do Estado do Amazonas - CERCON, por representação do Programa Estadual de Proteção e Orientação ao Consumidor - PROCON/AM.
@@ -28,5 +26,3 @@ DECRETO LEGISLATIVO:
 TITULAR REPRESENTAÇÃO ROSELY DE ASSIS FERNANDES Programa Estadual de Proteção e SUPLENTE Orientação ao Consumidor - AUDRYN HIRAN CALDAS DE OLIVEIRA LUZ PROCON/AM.
 
 **Art. 2.º** Este Decreto Legislativo entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444, CNPJ: 04.530.820/0001-46 www.aleam.gov.br

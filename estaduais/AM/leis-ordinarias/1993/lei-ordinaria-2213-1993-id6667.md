@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.213, de 27 de maio de 1993
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2213 de 27/05/1993
 
 CONSIDERA de Utilidade Pública a CUC - Central Única das Comunidades do Estado do Amazonas.
@@ -26,5 +24,3 @@ CONSIDERA de Utilidade Pública a CUC - Central Única das Comunidades do Estado
 **Art. 2º** - Revogam-se às disposições em contrário.
 
 **Art. 3º** - Esta Lei entrará em vigor na data de sua publicação
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

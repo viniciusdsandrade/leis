@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.017, de 04 de janeiro de 1991
 
-PODER LEGISLATIVO
-
 LEI Nº 2017 de 04/01/1991
 
 ALTERA dispositivo da Lei nº 1543, de 16 de agosto de 1982, que “Dispõe sobre as normas de previdência social dos servidores estaduais, a cargo do Estado através do IPASEA”.

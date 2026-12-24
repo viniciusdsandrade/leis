@@ -15,8 +15,6 @@ baixado_em: 2026-10-15
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DO PIAUÍ ASSEMBLEIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 405 DE 07 DE MAIO DE 2015 Aprova a indicação do Sr. RAIMUNDO NONATO FARIAS TRIGO, para o cargo de Presidente da Aguas e Esgotos do Piauí S/A - AGESPISA.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUI, Faço saber que o Poder Legislativo, na conformidade do disposto no inciso VIII, do

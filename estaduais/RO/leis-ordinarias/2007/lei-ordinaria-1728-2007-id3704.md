@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.728, de 10 de abril de 2007
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEIN°1728 ,DE 10 DE ABRIL DE 2007
 
 Revoga o artigo 36 da Lei n° 1659, de 8 de agosto de 2006, que "Dispõe sobre as diretrizes para a elabora ção da lei orçamentária de 2007".

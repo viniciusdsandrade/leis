@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 2.735, de 04 de maio de 2012
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEIN. 2.735 , DE 04 DE MAIO DE2012.
 
 Declara de utilidade pública a Associação Rural Pontal da Amazônia - ARPA, com sede no Município de Caçoai.

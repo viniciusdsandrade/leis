@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.730, de 27 de março de 2012
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3730 de 27/03/2012
 
 CONSIDERA como de utilidade pública a ASSOCIAÇÃO SARUPAR DO ESTADO DO AMAZONAS - ASEA.
@@ -24,5 +22,3 @@ CONSIDERA como de utilidade pública a ASSOCIAÇÃO SARUPAR DO ESTADO DO AMAZONA
 **Parágrafo único.** Incumbe a Secretaria de Estado de Justiça e Direitos Humanos, o exame da regularidade da documentação a que se refere a Lei n. 86, de 4 de dezembro de 1963, alterada pela Lei Promulgada n. 15, de 1º de agosto de 1966, por ocasião do respectivo registro.
 
 **Art. 2º** - Esta lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

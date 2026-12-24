@@ -30,5 +30,3 @@ I - ............................................................................
 II - proceder exame preliminar nas proposituras, exceto requerimentos, protocoladas junto à Mesa Diretora, a fim de evitar coincidência de matérias em tramitação e/ou aprovadas, observando que as proposições incluídas em Pauta e Ordem do Dia obedeçam as normas regimentais”.
 
 **Art. 2.º** Esta Resolução Legislativa entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

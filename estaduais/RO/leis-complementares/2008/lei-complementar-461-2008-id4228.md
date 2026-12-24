@@ -16,8 +16,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI COMPLEMENTAR N° 461, DE 11 DE JULHO DE 2008. Cria na estrutura do Departamento de Estradas de Rodagem e Transportes do Estado de Rondônia - DER/RO, Cargos de Direção Superior.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei Complementar:

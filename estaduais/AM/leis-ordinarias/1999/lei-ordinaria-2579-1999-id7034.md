@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.579, de 23 de dezembro de 1999
 
-PODER LEGISLATIVO
-
 LEI Nº 2579 de 23/12/1999
 
 DISPÕE sobre as relações entre as instituições estaduais de ensino superior, de pesquisa científica e tecnológica e as fundações de apoio e dá outras providências.

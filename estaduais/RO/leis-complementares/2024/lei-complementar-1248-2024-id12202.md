@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 146 Disponibilização: 07/08/2024 Publicação: 07/08/2024
 
-GOVERNADORIA - CASA CIVIL
-
 LEI COMPLEMENTAR N° 1.248, DE 7 DE AGOSTO DE 2024. Dispõe sobre a Política de Educação na Saúde Pública do Estado de Rondônia e sobre o Instituto Estadual de Educação em Saúde Pública de Rondônia - Iespro, altera dispositivos da Lei Complementar n° 965, de 20 de dezembro de 2017, revoga a Lei n° 1.339, de 20 de maio de 2004 e Lei n° 2.912, de 3 de dezembro de 2012, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei Complementar:
@@ -46,8 +44,6 @@ II - estímulo à participação e ao controle social;
 III - estímulo à intersecção com os demais Sistemas Operacionais do Estado de Rondônia;
 
 IV - articulação com órgãos e entidades da União e entes subnacionais;
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=53154844&i… 1/11
 
 V - definição de instrumentos aptos à adequada governança e accountability, bem como à avaliação dos resultados, com ênfase na eficiência, eficácia e efetividade;
 
@@ -91,8 +87,6 @@ IX - realizar processos seletivos para provimento de seus cargos temporários, i
 
 X - realizar processos seletivos para o provimento das necessidades dos programas referidos no inciso XI do art. 7° desta Lei Complementar;
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=53154844&i… 2/11
-
 XI - realizar processos seletivos para seleção de discentes e outros beneficiários dos seus programas e ações;
 
 XII - estimular a fixação de seus egressos na saúde pública do Estado, mediante aproveitamento remunerado em serviço, inclusive sob a forma de contratação temporária para atendimento de necessidade de excepcional interesse público e outras modalidades previstas em ato específico do Conselho de Governança;
@@ -135,8 +129,6 @@ IX - Escola Técnica de Saúde Pública.
 
 ###### Subseção I Do Conselho de Governança
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=53154844&i… 3/11
-
 **Art. 7°** Ao Conselho de Governança, instância máxima de orientação, supervisão, deliberação e controle da Iespro, compete:
 
 I - deliberar sobre seu regimento interno;
@@ -175,9 +167,7 @@ XVII - deliberar, anualmente, sobre a fixação e consolidação do Quadro de Pe
 
 XVIII - disciplinar a instituição e funcionamento do Comitê Fiscal, ou instância equivalente, se instalado, bem como da Auditoria Interna;
 
-XIX - disciplinar a instituição e funcionamento de órgãos colegiados auxiliares, de caráter transitório ou permanente, prestigiando a representatividade social, facultada a instituição de colegiado no âmbito das unidades https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=53154844&i… 4/11
-
-referidas no incisos VIII e IX do art. 6° desta Lei Complementar, estabelecendo no respectivo ato as correspondentes competências;
+XIX - disciplinar a instituição e funcionamento de órgãos colegiados auxiliares, de caráter transitório ou permanente, prestigiando a representatividade social, facultada a instituição de colegiado no âmbito das unidades referidas no incisos VIII e IX do art. 6° desta Lei Complementar, estabelecendo no respectivo ato as correspondentes competências;
 
 XX - disciplinar a contraprestação pecuniária aos colaboradores referidos no inciso IV do art. 15 desta
 
@@ -225,7 +215,7 @@ II - nos termos do Regimento Interno, para os integrantes referidos nos incisos 
 
 **§ 5°** As sessões do Conselho de Governança serão realizadas em dia e horário que não acarretem prejuízos à atuação dos membros em seus vínculos funcionais ou representativos originários, observado o disposto no
 
-**§ 9°** deste artigo. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=53154844&i… 5/11
+**§ 9°** deste artigo.
 
 **§ 6°** Todos os membros gozam de equivalente direito à manifestação, a funcionarem como relatores e revisores, a terem vista dos autos e ao voto, nos termos do Regimento Interno.
 
@@ -259,7 +249,7 @@ III - Unidade Setorial da Procuradoria Geral do Estado, a qual incumbe a represe
 
 I - expedir resoluções, nos termos deliberados pelo Conselho de Governança, como também instruções normativas, portarias, ordens de serviço e demais atos administrativos necessários ao adequado funcionamento do Iespro, ressalvada a competência constitucional e legal do Governador do Estado;
 
-II - promover a lotação e movimentação de servidores públicos do Iespro e atribuir-lhes tarefas funcionais executivas, respeitada a legislação pertinente; https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=53154844&i… 6/11
+II - promover a lotação e movimentação de servidores públicos do Iespro e atribuir-lhes tarefas funcionais executivas, respeitada a legislação pertinente;
 
 III - ordenar, fiscalizar e impugnar as despesas do Iespro;
 
@@ -295,7 +285,7 @@ X - exercer outras atividades situadas na área de abrangência da respectiva en
 
 **Art. 13.** A Escola Superior de Saúde Pública e a Escola Técnica de Saúde Pública, subordinadas diretamente à Coordenação de Ensino, Pesquisa e Extensão, exercerão as competências estabelecidas no estatuto da autarquia, observados os respectivos níveis educacionais.
 
-##### Seção III https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento_imprimir_web&acao_origem=arvore_visualizar&id_documento=53154844&i… 7/11
+##### Seção III
 
 Do quadro de pessoal e do quadro de colaboradores
 
@@ -341,8 +331,6 @@ V - os bens que venha adquirir ou incorporar a qualquer título.
 
 ##### Seção V
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=53154844&i… 8/11
-
 Da receita e da despesa
 
 **Art. 17.** Constituem receitas do Iespro:
@@ -379,8 +367,6 @@ VII - outros recursos de qualquer natureza que lhe forem destinados, compatívei
 
 **Art. 23.** O disposto no art. 19 da Lei n° 5.243, de 28 de dezembro de 2021, que dispõe sobre o “Plano de Carreira, Cargos e Remuneração do Grupo Ocupacional Saúde, diretamente ligado à Secretaria de Estado da Saúde - SESAU.”, não se aplica ao Iespro, facultada, todavia, a respectiva cedência.
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=53154844&i… 9/11
-
 **Art. 24.** O Conselho de Governança será instalado no prazo de até 30 (trinta) dias.
 
 **Parágrafo único.** A proposta de Regimento Interno será encaminhada ao Governador do Estado no prazo de até 30 (trinta) dias após a instalação do Conselho de Governança, prorrogável uma vez, por igual período, mediante decisão do seu Presidente.
@@ -416,11 +402,3 @@ II - a Lei n° 2.912, de 3 de dezembro de 2012.
 Palácio do Governo do Estado de Rondônia, em 7 de agosto de 2024, 136° da República.
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 07/08/2024, às 16:28, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=53154844&… 10/11
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0051569487 e o código CRC A8F24E0A.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0020.018200/2023-85 SEI nº 0051569487
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=53154844&… 11/11

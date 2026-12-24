@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.154, de 26 de julho de 2007
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3154 de 26/07/2007
 
 AUTORIZA o Poder Executivo a contratar financiamento com a Caixa Economica Federal no valor de R$ 159.600.000,00 (Cento e cinquenta e nove milhões e seiscentos mil reais), para os fins que especifica e dá outras providências.
@@ -28,5 +26,3 @@ AUTORIZA o Poder Executivo a contratar financiamento com a Caixa Economica Feder
 **Art. 4.º** O orçamento do Estado consignará, anualmente, os recursos necessários ao atendimento da contrapartida financeira do Estado e das despesas relativas à amortização do principal, juros e demais encargos decorrentes da operação de crédito autorizada por esta lei.
 
 **Art. 5.º** Esta lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

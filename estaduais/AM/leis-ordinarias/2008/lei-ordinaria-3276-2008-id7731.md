@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.276, de 16 de julho de 2008
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3276 de 16/07/2008
 
 CONCEDE pensão especial ao poeta LUIZ BACELLAR.
@@ -30,5 +28,3 @@ CONCEDE pensão especial ao poeta LUIZ BACELLAR.
 **Art. 3.°** As despesas decorrentes da execução desta lei correrão à conta das dotações específicas consignadas no Orçamento do Poder Executivo Estadual.
 
 **Art. 4.°** Esta lei entra em vigor na data de sua publicação. PAÇO DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DO AMAZONAS, em Manaus, 09 de julho de 2008.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

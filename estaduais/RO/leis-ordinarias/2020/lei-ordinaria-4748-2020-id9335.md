@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 84 Disponibilização: 06/05/2020 Publicação: 05/05/2020
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 4.748, DE 5 DE MAIO DE 2020.
 
 Autoriza o Poder Executivo a abrir Crédito Adicional Suplementar por Excesso de Arrecadação, até o valor de R$ 19.523.491,00, em favor da Unidade Orçamentária Fundo Especial de Proteção Ambiental - FEPRAM.
@@ -41,8 +39,6 @@ FUNDO ESPECIAL DE PROTEÇÃO AMBIENTAL - 19.523.491,00 FEPRAM
 
 PROMOVER A REGULARIZAÇÃO 18.011.18.542.2098.2229 3390 0258 8.500.000,00 AMBIENTAL DOS IMÓVEIS RURAIS
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=12808595&in… 1/2
-
 18.011.18.542.2098.2583 REALIZAR EDUCAÇÃO E 3390 0258 352.000,00 DIFUSÃO DA PRESERVAÇÃO AMBIENTAL
 
 4490 0258 148.000,00
@@ -63,10 +59,4 @@ OUTRAS TRANSFERÊNCIAS DA UNIÃO - 17189911 A 0258 19.523.491,00 PRINCIPAL
 
 TOTAL R$ 19.523.491,00
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 05/05/2020, às 17:08, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0011383461 e o código CRC 11407C24.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.143022/2020-18 SEI nº 0011383461
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=12808595&in… 2/2
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 05/05/2020, às 17:08, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.

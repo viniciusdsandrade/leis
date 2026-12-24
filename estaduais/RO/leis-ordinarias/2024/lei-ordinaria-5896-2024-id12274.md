@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 196 Disponibilização: 17/10/2024 Publicação: 17/10/2024
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.896, DE 17 DE OUTUBRO DE 2024. Autoriza o Poder Executivo a abrir crédito adicional suplementar por excesso de arrecadação, até o valor de R$ 16.232.404,12, em favor da unidade orçamentária Fundo Estadual de Saúde - FES.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -50,7 +48,3 @@ Código Especificação Tipo de Valor
 TRANSFERÊNCIAS DE RECURSOS DO BLOCO DE MANUTENÇÃO DAS AÇÕES E 17135051 A 1.605.0 16.232.404,12 SERVIÇOS PÚBLICOS DE SAÚDE - GESTÃO DO SUS - PRINCIPAL TOTAL R$ 16.232.404,12
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 17/10/2024, às 15:19, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0053847769 e o código CRC 4895B221.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.005594/2024-23 SEI nº 0053847769

@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 504, de 14 de dezembro de 2011
 
-PODER LEGISLATIVO
-
 RESOLUÇÃO LEGISLATIVA Nº 504/2011 de 14/12/2011
 
 Ementa: APROVA a apresentação de Propostas de Emenda à Constituição Federal.

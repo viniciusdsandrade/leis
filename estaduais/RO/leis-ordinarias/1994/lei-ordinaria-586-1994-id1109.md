@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 LEI NO 586, DE 06 DE SETEMBRO DE 1994. pelo Governador do Matéria vetada Estado e pela Assembléia Legislativa, do Projeto de Lei que mantida "Dispõe sobre a ascensão de servidores estaveis que hajam concluido curso de nivel medio e de graduação superior". A Assembléia Legislativa do Estado de Rondônia manteve e eu, Silvernani Santos, Presidente da Assembléia, da Constituição Estadual,
 
 art. 42 79, do nos termos do S promulgo a seguinte Lei: - Os servidores públicos estáveis,

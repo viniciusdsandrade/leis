@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 659, de 18 de maio de 2012
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO Nº 659 de 18/05/2012 Ementa:
 
 APROVA os nomes indicados para comporem o Conselho Gestor do Programa Estadual de Parcerias Público-Privadas do Estado do Amazonas.
@@ -30,5 +28,3 @@ DECRETO LEGISLATIVO:
 N. DE ORDEM REPRESENTAÇÃO TITULAR 01 Casa Civil Raul Armonia Zaidan 02 Secretário de Estado de Planejamento e Desenvolvimento Econômico Airton Ângelo Claudino 03 Secretário de Estado da Fazenda Isper Abrahim Lima 04 Secretário de Estado de Ciência e Tecnologia Odenildo Teixeira Sena 05 Procurador Geral do Estado Clóvis Smith Frota Júnior 06 Secretaria de Governo George Tasso Lucena Sampaio Calado 07 Secretaria de Estado de Saúde Wilson Duarte Alecrim 08 Comissão Geral de Licitação do Poder Executivo Epitácio de Alencar e Silva Neto
 
 **Art. 2º** - Este Decreto Legislativo entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

@@ -15,8 +15,6 @@ baixado_em: 2026-10-15
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DO PIAUÍ ASSEMBLEIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 568 DE 08 DE DEZEMBRO DE 2020 Concede Título de Cidadania Piauiense ao Senhor Rogério Simonetti Marinho.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ, Faço saber que o Poder Legislativo, nos termos dos artigos 27, Vigi do Regimento Interno, aprovou e eu, em obediência ao disposto no art. 19, VI, "j" do mesmo Regimento, promulgo o seguinte:

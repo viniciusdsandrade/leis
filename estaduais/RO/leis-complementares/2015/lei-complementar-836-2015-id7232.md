@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI COMPLEMENTAR N. 836 , DE 21 DE OUTUBRO DE 2015. Acrescenta e altera dispositivos a Lei Complementar n. 731, de 30 de setembro de 2013, que "Reestrutura o Plano de Carreira, Cargos e Remuneração e o Quadro de Pessoal da Assembleia Legislativa do Estado de Rondônia".
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei Complementar:

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.180, de 16 de outubro de 2007
 
-PODER LEGISLATIVO
-
 LEI Nº 3180 de 16/10/2007
 
 AUTORIZA o Chefe do Poder Executivo a criar no Plano Plurianual - PPA 2004/2007 os programas e ações da Superintendência Estadual de Navegação, Portos e Hidrovias - SNPH e abrir crédito especial no Orçamento Fiscal do Estado, que especifica.

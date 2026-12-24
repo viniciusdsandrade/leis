@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.958, de 18 de junho de 1990
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 1958 de 18/06/1990
 
 DISPÕE sobre o vencimento e gratificação de representação dos Secretários e Subsecretários de Estado e dá outras providências.
@@ -26,5 +24,3 @@ Parágrafo Único - O Subsecretário de Estado e o Diretor Geral MLMF:. da Assem
 **Art. 2º** - Esta Lei entra em vigor na data de sua publicação, retroagindo seus efeitos a 1º de maio de 1990.
 
 **Art. 3°** - Revogam-se as disposições em contrário
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

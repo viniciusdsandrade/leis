@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.404, de 18 de setembro de 2023
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.404, DE 18 DE SETEMBRO DE 2023.
 
 DISPÕE sobre a necessidade de aplicação de formulários para apuração e acompanhamento de depressão perinatal em gestantes e puérperas na rede pública de saúde, no âmbito do Estado do Amazonas.
@@ -34,5 +32,3 @@ DECRETA:
 **Art. 5º** Esta Lei deverá ser regulamentada pelo Poder Executivo.
 
 **Art. 6º** Esta Lei entra em vigor decorrida na data da sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

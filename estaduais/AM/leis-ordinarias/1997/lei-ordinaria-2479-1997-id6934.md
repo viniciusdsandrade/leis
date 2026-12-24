@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.479, de 23 de dezembro de 1997
 
-PODER LEGISLATIVO
-
 LEI Nº 2479 de 23/12/1997
 
 ALTERA dispositivos, que especifica, da Lei nº 2.453, de 21 de julho de 1997, e dá outras providências.

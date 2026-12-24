@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.262, de 30 de maio de 2008
 
-PODER LEGISLATIVO
-
 LEI Nº 3262 de 30/05/2008
 
 INSTITUI o Grupo Estratégico de Combate a Crimes Ambientais - GECAM, definindo suas finalidades, estrutura organizacional, fixando o quadro de cargos comissionados e estabelecendo outras providências.

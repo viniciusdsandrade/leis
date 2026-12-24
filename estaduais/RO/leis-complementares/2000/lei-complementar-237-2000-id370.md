@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 „
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI COMPLEMENTAR N° 237 , DE 20 DE DEZEMBRO DE 2000.
 
 Dispõe sobre função de natureza policial-militar.

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 \
 
-Assembleia Legislativa do Estado de Rondônia
-
 EMENDA CONSTITUCIONAL N° 116/2016
 
 Acrescenta o § 14 ao art. 20 da Constituição Estadual de Rondônia que dispõe sobre os serviços públicos do Estado de Rondônia.

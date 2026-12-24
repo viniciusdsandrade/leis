@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 495, de 15 de setembro de 2011
 
-PODER LEGISLATIVO
-
 RESOLUÇÃO LEGISLATIVA Nº 495/2011 de 15/09/2011
 
 Ementa: CRIA, no âmbito da Assembleia Legislativa do Estado do Amazonas a Universidade do Legislativo Amazonense - UNIALEAM, e dá outras providências.

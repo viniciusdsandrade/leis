@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 2143, DE 31 DE AGOSTO DE 2009. Concede isenção do Imposto de Transmissão Causa Mortis e Doações de Quaisquer Bens ou Direitos - ITCD nas doações de lotes pelo Poder Público implantação Estadual destinados de à empreendimento industrial nos termos da Lei n° 1.375, de 17 de agosto de 2004, nas condições que especifica.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:

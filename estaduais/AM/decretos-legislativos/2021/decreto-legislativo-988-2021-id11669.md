@@ -14,8 +14,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 988, de 15 de dezembro de 2021
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO N. 988, DE 15 DE DEZEMBRO DE 2021.
 
 APROVA os nomes indicados para composição dos Conselhos Permanentes de Disciplina da Polícia Militar do Amazonas da Corregedoria do Sistema de Segurança Pública.
@@ -31,5 +29,3 @@ DECRETO LEGISLATIVO:
 ## ANEXO I
 
 DISPENSAR Órgão Nome Função Data de Validade 1º Conselho Permanente Tenente QOPM Adauto Gama da 2º Membro de Disciplina (PMAM) Silva. A contar de 22 de 5º Conselho Permanente Tenente QOPM Mileide Cunha dos outubro de 2021 Presidente de Disciplina (PMAM) Santos DESIGNAR 1º Conselho Permanente Tenente QOPM Mileide Cunha dos A contar de 22 de 2º Membro de Disciplina (PMAM) Santos outubro de 2021 A contar de 08 de Major QOAPM Paulo Araújo Maia Presidente outubro de 2021 5º Conselho Permanente Major QOAPM Maria Nilzilene de A contar de 27 de 1º Membro de Disciplina (PMAM) Leão Pereira Pinto setembro de 2021 Major QOAPM Emanuel Dias do A contar de 23 de 2º Membro Carmo setembro de 2021
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

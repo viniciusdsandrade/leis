@@ -15,8 +15,6 @@ baixado_em: 2026-10-15
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DO PIAUÍ ASSEMBLEIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 690 DE 27 DE DEZEMBRO DE 2022 Dispõe sobre a aprovação do nome de MARCELINO DE OLIVEIRA FONTELES, para compor o Colendo Conselho Estadual de Educação.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ, Faço saber que o Poder Legislativo, na conformidade do disposto no art. 39, da

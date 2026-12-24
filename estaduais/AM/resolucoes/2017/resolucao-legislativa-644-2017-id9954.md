@@ -14,8 +14,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 644, de 18 de outubro de 2017
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 RESOLUÇÃO LEGISLATIVA N. 644, DE 18 DE OUTUBRO DE 2017.
 
 DISPÕE sobre a inclusão do grupo sanguíneo e do fator RH nos documentos funcionais, admissionais e nos crachás dos servidores da Assembleia Legislativa do Estado do Amazonas.
@@ -41,5 +39,3 @@ RESOLUÇÃO LEGISLATIVA:
 **Art. 5.º** A ALEAM adotará estratégias para realizar o levantamento das informações necessárias para dar efetividade a esta Resolução.
 
 **Art. 6.º** Esta Resolução entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444, CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

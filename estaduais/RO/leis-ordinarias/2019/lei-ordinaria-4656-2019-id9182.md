@@ -31,6 +31,6 @@ II - relatório de atendimento prestado, contendo a espécie, raça e caracterí
 
 III - quando possível, juntar documentos que comprovem a situação, tais como fotos ou vídeos gravados em meio físico ou eletrônico.
 
-**Art. 2°.** Esta Lei entra em vigor na data de sua publicação. Palácio do Governo do Estado de Rondônia, em 20 de novembro de 2019, 132° da República. MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em sei! 20/11/2019, às 16:27, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e assinatura seus §§ 1° e 2º, do Decreto n° 21.794, de 5 Abril de 2017. eletronica A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 8986558 e o código CRC D582791B. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=10179364&in... 1/2
+**Art. 2°.** Esta Lei entra em vigor na data de sua publicação. Palácio do Governo do Estado de Rondônia, em 20 de novembro de 2019, 132° da República. MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em sei! 20/11/2019, às 16:27, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e assinatura seus §§ 1° e 2º, do Decreto n° 21.794, de 5 Abril de 2017. eletronica
 
-Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0005.486922/2019-71 SEl n° 8986558 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=10179364&in... 2/2
+Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0005.486922/2019-71 SEl n° 8986558

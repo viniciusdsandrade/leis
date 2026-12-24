@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 1943 »A / 1981
 
-Assembléia Legislativa do Estado de Rondônia.
-
 LEI N° 2.541, DE 16 DE AGOSTO 2011.
 
 Acrescenta parágrafos ao artigo Io da Lei n° 890, de abril de 2000, que trata dos procedimentos vinculados à elaboração, análise e aprovação de Estudo de Impacto Ambiental - EIA e Relatório de Impacto Ambiental - RIMA.

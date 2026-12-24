@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.851, de 12 de abril de 2022
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.851, DE 12 DE ABRIL DE 2022.
 
 INSTITUI a Campanha de Programa Estadual de Incentivo à Investigação e Prevenção da Sífilis Congênita.

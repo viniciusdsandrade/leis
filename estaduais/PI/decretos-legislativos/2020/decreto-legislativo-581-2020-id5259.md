@@ -19,8 +19,6 @@ Assembleia Legislativa AL-P-(SGM) N° 352/2020 - Covid-19 (Piau/ Teresina (PI), 
 
 05101/ 3011 Recebi String fe Assembleia Legislativa do Estado do Piauí Av. Marechal Castelo Branco, 201 CEP.: 64.000-810 - Fone: (86) 3221-7214
 
-ASSEMBLEIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 581 DE 08 DE DEZEMBRO DE 2020 Dispõe sobre a atribuição do Título de Cidadão Honorário Piauiense ao Senhor Gregory Sanders.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUI, Faço saber que o Poder Legislativo, nos termos dos artigos 27, V "g" do Regimento Interno, aprovou e eu, em obediência ao disposto no art. 19, VI, ij" do mesmo Regimento, promulgo o seguinte:

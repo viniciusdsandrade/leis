@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 76, de 02 de agosto de 2010
 
-PODER LEGISLATIVO
-
 LEI COMPLEMENTAR Nº 76/2010 de 02/08/2010
 
 Ementa: DISPÕE sobre a organização e funcionamento da Escola de Aperfeiçoamento do Servidor do Tribunal de Justiça do Estado do Amazonas.

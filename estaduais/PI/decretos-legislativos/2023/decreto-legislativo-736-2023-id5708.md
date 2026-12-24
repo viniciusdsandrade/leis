@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 736, de 04 de julho de 2023
 
-PROPOSIÇÃO 2023/SEGOV-PI/SGI/PROTO-ALEPI-SEGOV Teresina/PI, 05 de
-
 DECRETO LEGISLATIVO Nº 736 DE 04 DE JULHO DE 2023 Dispõe sobre a concessão do Título de Cidadania Piauiense a Sra. Viviane Fernandes Faria.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ, Faço saber que o Poder Legislativo, nos termos dos artigos 27, V “g” do Regimento Interno, aprovou e eu, em obediência ao disposto no art. 19, VI, “j” do mesmo Regimento, promulgo o seguinte:
@@ -28,14 +26,6 @@ DECRETO LEGISLATIVO
 **Art. 3º** Este Decreto Legislativo entra em vigor na data de sua publicação. PALÁCIO PETRÔNIO PORTELLA, em Teresina (PI), 04 de julho de 2023.
 
 06/07/2023, às 09:53, conforme horário oficial de Brasília, com fundamento
-
-código verificador 8265785 e o código CRC 08DE1EBC.
-
-SEI nº 8265785
-
-SEGOV\_Proposição SEGOV-PI/SGI/PROTO-ALEPI-SEGOV 8265785 SEI 00010.006372/2023-25 / pg. 1
-
-EXPEDIENTE 2023/SEGOV-PI/SGI/PROTO-ALEPI-SEGOV Teresina/PI, 05 de
 
 OFÍCIO PRES. SGM Nº 154/2023
 
@@ -54,11 +44,3 @@ Atenciosamente
 (Assinado eletronicamente)
 
 06/07/2023, às 09:54, conforme horário oficial de Brasília, com fundamento
-
-código verificador 8267710 e o código CRC D11F1C4F.
-
-SEGOV\_Expediente SEGOV-PI/SGI/PROTO-ALEPI-SEGOV 8267710 SEI 00010.006372/2023-25 / pg. 2
-
-SEI nº 8267710
-
-SEGOV\_Expediente SEGOV-PI/SGI/PROTO-ALEPI-SEGOV 8267710 SEI 00010.006372/2023-25 / pg. 3

@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.661, de 12 de setembro de 2018
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.661, DE 12 DE SETEMBRO DE 2018.
 
 DISPÕE sobre a proibição de qualquer tipo de indução ou apelo pornográfico visando à exploração sexual, em todos os meios de comunicação, que submetam homens e mulheres à exposição de sua fotografia e uso da sua imagem, visando à promoção ou comercialização de produtos ou serviços.
@@ -41,5 +39,3 @@ IV - realiza, em lugar público ou acessível ao público ou pelo rádio, televi
 **Art. 3º** O Poder Executivo baixará os atos necessários à execução e regulamentará esta lei a contar de sua publicação.
 
 **Art. 4º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444 www.ale.am.gov.br

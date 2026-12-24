@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 199 Disponibilização: 09/10/2020 Publicação: 09/10/2020
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 4.871, DE 8 DE OUTUBRO DE 2020.
 
 Autoriza o Poder Executivo a abrir Crédito Adicional Suplementar por Superavit Financeiro, até o valor de R$ 195.621,76, em favor da Unidade Orçamentária Superintendência Estadual de Turismo - SETUR.
@@ -37,14 +35,8 @@ ANEXO ÚNICO
 
 CRÉDITO ADICIONAL SUPLEMENTAR POR SUPERAVIT FINANCEIRO SUPLEMENTA
 
-Fonte Código Especificação Despesa de Valor Recurso SUPERINTENDÊNCIA ESTADUAL DE TURISMO - 195.621,76 SETUR 11.004.23.695.2108.1215 PROMOVER A OFERTA DE 3390 1300 18.717,82 TURISMO https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=15652870&in… 1/2
+Fonte Código Especificação Despesa de Valor Recurso SUPERINTENDÊNCIA ESTADUAL DE TURISMO - 195.621,76 SETUR 11.004.23.695.2108.1215 PROMOVER A OFERTA DE 3390 1300 18.717,82 TURISMO
 
 3390 0616 176.903,94 TOTAL R$ 195.621,76
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 09/10/2020, às 09:22, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0013975594 e o código CRC 47F870AE.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.367193/2020-31 SEI nº 0013975594
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=15652870&in… 2/2
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 09/10/2020, às 09:22, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.

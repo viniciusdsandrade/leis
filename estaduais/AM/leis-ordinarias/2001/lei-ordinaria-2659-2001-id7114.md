@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.659, de 12 de julho de 2001
 
-PODER LEGISLATIVO
-
 LEI Nº 2659 de 12/07/2001
 
 REESTRUTURA a carreira de Delegado de Polícia do Quadro Permanente da Policia Civil do Estado do Amazonas e dá outras providências.

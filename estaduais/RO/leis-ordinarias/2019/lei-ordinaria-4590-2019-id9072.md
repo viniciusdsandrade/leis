@@ -41,7 +41,7 @@ VI - dotações e créditos adicionais que lhe sejam destinados;
 
 VII - subvenções e auxílios de entidades de qualquer natureza, inclusive de organismos internacionais; e
 
-VIII - quaisquer outros ingressos pecuniários. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=9005423&infr... 1/2
+VIII - quaisquer outros ingressos pecuniários.
 
 **§ 1º.** Os Municípios do Estado de Rondônia podem destinar ao FUNPROFAZ recursos orçamentários e financeiros de acordo com a sua capacidade econômico-financeira.
 
@@ -55,4 +55,4 @@ VIII - quaisquer outros ingressos pecuniários. https://sei.sistemas.ro.gov.br/s
 
 **Art. 7°.** Esta Lei entra em vigor na data de sua publicação. Palácio do Governo do Estado de Rondônia, em 18 de setembro de 2019, 131° da República. MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 18/09/2019, sei! às 13:17, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1° e 29, do assinatura
 
-Decreto n° 21.794, de 5 Abril de 2017. eletrônica A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 7927789 e o código CRC 0F21A41C. Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0005.259604/2019-39 SEl n° 7927789 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=9005423&infr... 212
+Decreto n° 21.794, de 5 Abril de 2017. eletrônica  Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0005.259604/2019-39 SEl n° 7927789 212

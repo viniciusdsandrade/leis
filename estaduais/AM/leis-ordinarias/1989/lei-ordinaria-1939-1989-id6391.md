@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.939, de 27 de dezembro de 1989
 
-PODER LEGISLATIVO
-
 LEI Nº 1939 de 27/12/1989
 
 REGULAMENTA a Política de Incentivos Fiscais e Extra Fiscais nos termos da Constituição do Estado do Amazonas e Institui o Fundo de Fomento ás Micro e Pequenas Empresas.

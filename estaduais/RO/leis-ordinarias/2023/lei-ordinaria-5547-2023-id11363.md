@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 73 Disponibilização: 18/04/2023 Publicação: 18/04/2023
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.547, DE 18 DE ABRIL DE 2023. Autoriza o Poder Executivo a abrir crédito adicional suplementar por anulação, até o valor de R$ 16.276.512,39, em favor da unidade orçamentária Departamento Estadual de Estradas de Rodagem e Transportes - DER.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -44,7 +42,3 @@ CRÉDITO ADICIONAL SUPLEMENTAR POR ANULAÇÃO SUPLEMENTA
 11.025.26.122.1015.1490 DE PROFISSIONAIS 339004 15000 16.276.512,39
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 18/04/2023, às 13:31, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0037521842 e o código CRC 5FB3BF2B.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.000564/2023-40 SEI nº 0037521842

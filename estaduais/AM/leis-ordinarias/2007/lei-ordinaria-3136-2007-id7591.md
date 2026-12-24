@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.136, de 14 de junho de 2007
 
-PODER LEGISLATIVO
-
 LEI Nº 3136 de 14/06/2007
 
 DISPÕE sobre a criação de cargos, alterando o Plano de Cargos e Salários dos Órgãos do Poder Judiciário, mediante alteração da Lei 2.289, de 04 de julho de 1994, e dá outras providências.

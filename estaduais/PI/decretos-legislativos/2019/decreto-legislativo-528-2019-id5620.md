@@ -17,8 +17,6 @@ baixado_em: 2026-10-15
 
 Assembleia Legislativa AL-P-(SGM) N° 315 Teresina (PI), 01 de julho de 2019. Excelentíssimo Senhor JOSE ANTONIO DIAS TOFFOLI Ministro do Supremo Tribunal Federal Praça dos Três Poderes - CEP 70175-900 BRASÍLIA - DISTRITO FEDERAL Senhor Ministro, Tenho a satisfação de dirigir-me a Vossa Excelência para informá-lo de Honorário Piauiense, materializado através do Decreto Legislativo n° 528, de 11 de junho de 2019, desta Casa Legislativa, via original anexa. Assim, a fim de que possa o Cerimonial desta Casa Legislativa agendar a solenidade de entrega do respectivo documento, solicito se digne de informar a esta Assembleia Legislativa, a data em que, a seu critério, poderá receber aquela homenagem. Atenciosamente Dep. HAEMISTOCLES FILHO Assembleia Legislativa do Estado do Piauí Av. Marechal Castelo Branco, 201 CEP.: 64.000-810 - Fone: (86) 3221-7214
 
-ASSEMBLEIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 528 DE 11 DE JUNHO DE 2019 Dispõe sobre a concessão de Título de Cidadão Piauiense ao Ministro José Antônio Dias Toffoli.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ, Faço saber que o Poder Legislativo, nos termos dos artigos 27, V "g" do Regimento Interno, aprovou e eu, em obediência ao disposto no art. 19, VI, "'" do mesmo Regimento, promulgo o seguinte:

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.807, de 24 de setembro de 2012
 
-PODER LEGISLATIVO
-
 LEI Nº 3807 de 24/09/2012
 
 ALTERA, na forma que especifica a Lei n. 3.740, de 12 de abril de 2012, que “DISPÕE sobre o Plano de Cargos, Carreiras e Remuneração do Instituto de Pesos e Medidas do Estado do Amazonas, ESTABELECE as diretrizes básicas para a administração de pessoal, e dá outras providências.”

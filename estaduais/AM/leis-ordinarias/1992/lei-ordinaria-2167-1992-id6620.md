@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.167, de 08 de outubro de 1992
 
-PODER LEGISLATIVO
-
 LEI Nº 2167 de 08/10/1992
 
 REORGANIZA o Quadro de Pessoal do Tribunal de Contas dos Municípios do Estado do Amazonas. (ERRATA publicada no D.Of. nº 27.564 de 15.10.92)

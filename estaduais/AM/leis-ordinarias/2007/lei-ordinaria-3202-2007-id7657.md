@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.202, de 21 de dezembro de 2007
 
-PODER LEGISLATIVO
-
 LEI Nº 3202 de 21/12/2007
 
 ESTIMA a receita e fixa a despesa do Estado para o exercício financeiro de 2008.

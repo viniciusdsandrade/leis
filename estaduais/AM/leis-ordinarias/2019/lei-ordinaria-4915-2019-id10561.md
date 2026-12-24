@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.915, de 12 de setembro de 2019
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 4.915, DE 12 DE SETEMBRO DE 2019.
 
 OBRIGA hipermercados, supermercados e estabelecimentos similares a disporem de local específico para a venda de produtos provenientes da agricultura familiar.
@@ -35,5 +33,3 @@ I – advertência;
 II – multa de 2000 (duas mil) Unidades Fiscais de Referência do Estado do Amazonas (Ufir/AM).
 
 **Art. 3.º** Esta Lei entra em vigor 90 (noventa) dias após sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

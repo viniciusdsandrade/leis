@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 416, de 10 de agosto de 2017
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI PROMULGADA N. 416, DE 13 DE JULHO DE 2017.
 
 DISPÕE sobre a criação do Programa “Depois do Abrigo” no âmbito do Estado do Amazonas.
@@ -42,5 +40,3 @@ III - incentivar a participação em iniciativas públicas ou privadas com rela�
 **Art. 6.º** As despesas resultantes da execução deste Programa correrão à conta das dotações orçamentárias vigentes, suplementadas se necessário.
 
 **Art. 7.º** Esta Lei entra em vigor na data da sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444, CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

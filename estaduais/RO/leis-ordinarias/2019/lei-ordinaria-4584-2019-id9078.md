@@ -43,7 +43,7 @@ II - as Unidades Familiares de Processamento Agroindustrial - UFPA ou as Unidade
 
 a) a UFPA e ou AFPA familiar, de utilização única e da família, deverá, salvo exceções expressas em regulamento, ter o mínimo de 30% da matéria prima processada oriunda da propriedade e deverá apresentar quando do seu cadastro, relação de quantidade de área e expectativa de produção, que servirá para fins de fiscalização; e
 
-b) a UFPA e ou AFPA coletivo, de utilização familiar, associativo e ou cooperativa, deverá ter o mínimo de 60% da matéria prima processada oriunda da comunidade e ou região, sendo que para este, https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=8994674&infr.…. 1/6
+b) a UFPA e ou AFPA coletivo, de utilização familiar, associativo e ou cooperativa, deverá ter o mínimo de 60% da matéria prima processada oriunda da comunidade e ou região, sendo que para este,
 
 • deverá apresentar quando do seu cadastro a relação de produtores fornecedores com os respectivos produtos a serem processados.
 
@@ -73,7 +73,7 @@ VII - condições especiais para acesso ao crédito e a programa de fomento ao d
 
 VIII - utilização de "Selo do PROVE/RO", que atestará o cumprimento das normas fiscais, sanitárias e trabalhistas no âmbito familiar, expedido pelo órgão competente, possibilitando o mesmo a ser comercializado.
 
-CAPÍTULO II DA UNIDADE FAMILIAR DE PROCESSAMENTO AGROINDUSTRIAL - UFPA https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=8994674&infr... 2/6
+CAPÍTULO II DA UNIDADE FAMILIAR DE PROCESSAMENTO AGROINDUSTRIAL - UFPA
 
 **Art. 4°.** Para os fins desta Lei, Unidade Familiar de Processamento Agroindustrial - UFPA é a estrutura física de até 250 m?, , licenciada pela autoridade sanitária competente e dotada de equipamentos adequados e/ou adaptados para as atividades indicadas no artigo 1° desta Lei.
 
@@ -113,7 +113,7 @@ f) Agência Estadual de Vigilância em Saúde de Rondônia - AGEVISA; e
 
 g) Secretaria de Estado da Educação - SEDUC.
 
-##### Seção II Das Atribuições https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento_imprimir_web&acao_origem=arvore_visualizar&id_documento=8994674&infr... 3/6
+##### Seção II Das Atribuições
 
 **Art. 7°.** À Secretaria de Estado da Agricultura - SEAGRI compete:
 
@@ -153,7 +153,7 @@ VI - emitir Anotação de de Responsabilidade Técnica (ART) pelas UFPAS e AFPAS
 
 VII - a EMATER fica obrigada a publicar no prazo de até 120 dias, regulamentação, com detalhamento e ações a serem desempenhadas pela Autarquia para o alcance das atribuições previstas neste artigo.
 
-**Art. 9°.** À Secretaria de Estado de Finanças - SEFIN compete: https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=8994674&infr.…. 4/6
+**Art. 9°.** À Secretaria de Estado de Finanças - SEFIN compete:
 
 I - indicar aos cadastrados no PROVE/RO as normas fiscais e tributárias mais vantajosas às suas atividades; e
 
@@ -191,7 +191,7 @@ IV - realizar a análise físico-química e microbiológica da água a ser utili
 
 **Art. 14.** À Secretaria de Estado da Educação - SEDUC compete realizar atos de incentivos à produção e comercialização dos produtos oriundos do PROVE/RO e fazer a divulgação desse programa nas escolas estaduais em meio rural e urbano.
 
-#### CAPÍTULO V https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento_imprimir_webåacao_origem=arvore_visualizar&id_documento=8994674&infr... 5/6
+#### CAPÍTULO V
 
 DAS DISPOSIÇÕES FINAIS
 
@@ -209,4 +209,4 @@ DAS DISPOSIÇÕES FINAIS
 
 **Art. 20.** Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 21.** Fica revogada a Lei n° 2.412, de 18 de fevereiro de 2011. Palácio do Governo do Estado de Rondônia, em de setembro de 2019, 131° da República. MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em sei! 18/09/2019, às 13:17, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e assinatura seus §§ 1° e 2°, do Decreto n° 21.794, de 5 Abril de 2017. eletrônica A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 7917790 e o código CRC 03358D52. Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0025.077084/2019-18 SEl n° 7917790 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=8994674&infr.…. 6/6
+**Art. 21.** Fica revogada a Lei n° 2.412, de 18 de fevereiro de 2011. Palácio do Governo do Estado de Rondônia, em de setembro de 2019, 131° da República. MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em sei! 18/09/2019, às 13:17, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e assinatura seus §§ 1° e 2°, do Decreto n° 21.794, de 5 Abril de 2017. eletrônica  Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0025.077084/2019-18 SEl n° 7917790

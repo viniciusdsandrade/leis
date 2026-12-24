@@ -17,8 +17,6 @@ Comissão F.•E. Ficu...:::l1 'utcr X~.D.ªn.lI. Qx.ç.ªm.e.nt~L
 
 j) r,. nj íS' ) de t)'? I ....Q.L. I .~
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 204, DE 30 DE DEZEMBRO DE 2004.
 
 Aprova as contas do Governador do Estado, referen .. te ao exercício financeiro"de 1990.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.632, de 28 de junho de 2011
 
-PODER LEGISLATIVO
-
 LEI Nº 3632 de 28/06/2011
 
 DISPÕE sobre as atividades das empresas que trabalham ou prestam serviços no segmento de segurança eletrônica e estabelece outras providências.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.608, de 29 de junho de 2000
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2608 de 29/06/2000
 
 FIXA o efetivo do Corpo de Bombeiros Militar do Amazonas e dá outras providências.
@@ -24,5 +22,3 @@ FIXA o efetivo do Corpo de Bombeiros Militar do Amazonas e dá outras providênc
 **Art. 2º** - O efetivo de que trata o artigo 1º da presente Lei será distribuído por decreto do Chefe do Poder Executivo, pelos Postos e Graduações que constituem a hierarquia do Corpo de Bombeiros Militar do Amazonas.
 
 **Art. 3º** - Revogadas as disposições em contrário, esta Lei entrará em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

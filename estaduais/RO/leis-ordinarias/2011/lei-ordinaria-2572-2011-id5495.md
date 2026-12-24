@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 2.572, de 10 de outubro de 2011
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEIN. 2.572,DE 10 DE OUTUBRO DE2011.
 
 Determina que todos os programas de asfaltamento e recapeamento das rodovias estaduais priorizem a utilização do chamado asfalto-borracha, também conhecido como asfalto ecológico.

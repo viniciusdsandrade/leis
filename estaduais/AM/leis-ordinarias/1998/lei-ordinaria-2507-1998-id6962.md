@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.507, de 24 de novembro de 1998
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2507 de 24/11/1998
 
 ALTERA dispositivos, que específica, da Lei nº. 2.423, de 10 de dezembro de 1996, e dá outras providências.
@@ -30,5 +28,3 @@ ALTERA dispositivos, que específica, da Lei nº. 2.423, de 10 de dezembro de 19
 **§ 1º** - Em caso de vacância, ou em sua ausência e impedimento, por motivo de licença, férias ou outro afastamento legal, o Procurador-Geral será substituído por Procurador de Contas de 1ª Classe e na ausência deste, por Procurador de Contas de 2ª Classe, observada em ambos os casos, a ordem de antiguidade no cargo, ou a maior idade, no caso de idêntica antiguidade, fazendo jus, nessas substituições, aos vencimentos do cargo exercido”.
 
 **Art. 3º** - Revogadas as disposições em contrário, esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

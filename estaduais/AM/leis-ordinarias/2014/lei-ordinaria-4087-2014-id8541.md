@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.087, de 17 de novembro de 2014
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 4087 de 17/11/2014
 
 INSTITUI, no Calendário Oficial do Estado do Amazonas, o evento denominado “SETEMBRO VERDE” e dá outras providências.
@@ -24,5 +22,3 @@ INSTITUI, no Calendário Oficial do Estado do Amazonas, o evento denominado “S
 **Art. 2.º** O Poder Executivo Estadual, por intermédio de proposta encaminhada pela Secretaria de Estado de Saúde - SUSAM, regulamentará a presente Lei.
 
 **Art. 3.º** Revogadas as disposições em contrário, esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 826, de 07 de julho de 1999
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 826 ,DE 07 DE JULHO DE 1999.
 
 Declara de Utilidade Pública a Associação de Pais e Amigos dos Excepcionais - APAE, de Cerejeiras.

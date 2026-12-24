@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 377, de 31 de maio de 2017
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI PROMULGADA N. 377, DE 31 DE MAIO DE 2017.
 
 DISPÕE sobre a instalação de banheiros químicos, adaptados às necessidades de pessoas com mobilidade reduzida ou que utilizem cadeira de rodas, em espaço público no âmbito do Estado do Amazonas, cedido a terceiros para realização de eventos de qualquer natureza.
@@ -31,5 +29,3 @@ LEI PROMULGADA:
 **Art. 2.º** O não cumprimento desta Lei acarretará ao infrator a aplicação de multa, no valor de R$ 2.000,00 (dois mil reais), a ser cobrada pelo Poder Público, através do órgão da Administração direta ou indireta local.
 
 **Art. 3.º** Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444, CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

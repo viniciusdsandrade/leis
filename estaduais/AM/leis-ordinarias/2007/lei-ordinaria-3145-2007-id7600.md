@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.145, de 02 de julho de 2007
 
-PODER LEGISLATIVO
-
 LEI Nº 3145 de 02/07/2007
 
 INSTITUI o Projeto Jovem Cidadão, estabelecendo o seu objetivo geral, a disciplina da sua execução e outras providências.

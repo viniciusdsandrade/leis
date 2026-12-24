@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 2372, DE 28 DE DEZEMBRO DE 2010. Autoriza o Poder Executivo a transferir, mediante doação, a edificação pertencente ao Estado de Rondônia, onde se encontra instalada a Prefeitura Municipal de Colorado D'Oeste.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:

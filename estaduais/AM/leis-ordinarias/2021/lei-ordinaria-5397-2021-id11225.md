@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.397, de 24 de fevereiro de 2021
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.397, DE 24 DE FEVEREIRO DE 2021.
 
 DISPÕE sobre a remoção de agente de segurança pública durante o período de gestação ou de aleitamento materno, no âmbito do Estado do Amazonas.
@@ -37,5 +35,3 @@ LEI:
 **Art. 4.º** Fica assegurado o direito à mudança de função quando as condições de saúde da agente de segurança gestante o exigir, bem como o retorno à função anteriormente exercida, logo após o término da licença do período de gestação e aleitamento materno.
 
 **Art. 5.º** Esta Lei entra em vigor após decorridos 30 (trinta) dias de sua publicação oficial.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

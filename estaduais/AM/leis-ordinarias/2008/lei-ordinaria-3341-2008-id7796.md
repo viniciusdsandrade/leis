@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.341, de 30 de dezembro de 2008
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3341 de 30/12/2008
 
 INSTITUI a semana estadual de conscientização do “PLANEJAMENTO FAMILIAR” e dá outras providências.
@@ -34,5 +32,3 @@ INSTITUI a semana estadual de conscientização do “PLANEJAMENTO FAMILIAR” e
 **Art. 4º** - As despesas provenientes da aplicação desta lei correrão à conta de dotações próprias, ficando o Poder Executivo autorizado, caso haja necessidade, a abrir crédito suplementar.
 
 **Art. 5º** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.200, de 22 de abril de 2026
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 8.200, DE 22 DE ABRIL DE 2026. DISPÕE sobre o reconhecimento do Jaraqui como Patrimônio Cultural de Natureza Imaterial do Estado do Amazonas.
 
 O PRESIDENTE DA MESA DIRETORA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS, na forma da alínea e, I, do artigo 17, da Resolução Legislativa nº 469, de 19 de março de 2010, Regimento Interno, faz saber a todos que a presente virem que promulga a seguinte
@@ -41,5 +39,3 @@ II – apoiar pesquisas, eventos e festivais que tenham o jaraqui como tema cent
 III – incentivar parcerias com instituições de ensino, pesquisa e organizações culturais para o fortalecimento da memória e da tradição relacionadas ao jaraqui.
 
 **Art. 4º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

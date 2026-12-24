@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 573, de 27 de agosto de 2009
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO Nº 573 de 27/08/2009
 
 Ementa:
@@ -34,5 +32,3 @@ PODER PÚBLICO ESTADUAL Representação Titulares Suplentes Nome Validade Nome V
 ORGANIZAÇÕES NÃO GOVERNAMENTAIS Representação Titulares Suplentes Nome Validade Nome Validade Grupo de Apoio à Criança com Câncer do Amazonas - GACC Fernando Tomozo Arakaki a contar de 14/12/2007 Associação para o Desenvolvimento Coesivo da Amazônia - ADCAM Susan Sami Ramos a contar de 24/06/2008 Fundação Boas Novas Eliab Câmara Lima a contar de 08/07/2008
 
 **Art. 2º** - Este Decreto Legislativo entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

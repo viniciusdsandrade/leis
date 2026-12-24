@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 522, de 24 de agosto de 2007
 
-PODER LEGISLATIVO
-
 DECRETO LEGISLATIVO Nº 522 de 24/08/2007
 
 Ementa:

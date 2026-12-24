@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.149, de 16 de dezembro de 2002
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEIN° 1149 ,DE 16 DE DEZEMBRO DE 2002.
 
 Declara de Utilidade Pública a Associação das Senhoras de Rotarianos de Caçoai - ASR.

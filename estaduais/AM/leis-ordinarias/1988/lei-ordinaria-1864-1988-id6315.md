@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.864, de 06 de setembro de 1988
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 1864 de 06/09/1988
 
 AUTORIZA o Poder Executivo a contrair empréstimo que menciona.
@@ -24,5 +22,3 @@ AUTORIZA o Poder Executivo a contrair empréstimo que menciona.
 **Art. 2º** - Fica o Governo do Estado autorizado a vincular parte da receita do Fundo de Participação dos Estados (FPE), ou outros recursos que vierem a substituir, para garantia da referida operação.
 
 **Art. 3º** - Revogadas as disposições ao contrário, esta Lei entrará em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

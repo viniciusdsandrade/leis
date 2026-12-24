@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 186 Disponibilização: 28/09/2022 Publicação: 28/09/2022
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.435, DE 27 DE SETEMBRO DE 2022. Altera e acresce dispositivos à Lei n° 5.245, de 7 de janeiro de 2022 e revoga dispositivos do
 
 Decreto-Lei n° 9-A, de 9 de março de 1982 e da Lei n° 1.063, de 10 de abril de 2002.
@@ -43,8 +41,6 @@ II - de ofício.
 
 **Parágrafo único.** No caso de o Militar do Estado haver realizado qualquer curso ou estágio, de duração superior a 6 (seis) meses, por conta do Estado, no exterior ou no país fora das instituições militares, sem haver decorrido 3 (três) anos de seu término, a transferência para a Reserva Remunerada a pedido só será concedida mediante indenização de todas as despesas correspondentes à realização do referido curso ou estágio, inclusive as diferenças de vencimentos, sendo o cálculo da indenização efetuado pelo órgão competente da Corporação.
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=32788210&in… 1/7
-
 **Art. 10.** .....................................................................................................................
 
 II - seja julgado incapaz, definitivamente, para o serviço ativo das Corporações Militares do Estado;
@@ -68,8 +64,6 @@ d) menor sob guarda ou tutela até 21 (vinte e um) anos de idade ou, se estudant
 III - terceira ordem de prioridade, o irmão órfão, até 21 (vinte e um) anos de idade ou, se estudante, até 24 (vinte e quatro) anos de idade, e o inválido, enquanto durar a invalidez, comprovada a dependência econômica do Militar.
 
 **§ 3°** A quota destinada ao ex-cônjuge separado, inclusive de fato, ou divorciado, e o ex-companheiro a que se refere a alínea “b” do inciso I do caput do art. 19, corresponderá ao percentual fixado judicialmente ou por escritura pública de separação consensual, divórcio consensual ou dissolução de união estável, enquanto permanecer a condição.
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=32788210&in… 2/7
 
 #### CAPÍTULO IV DO PLANO DE CUSTEIO
 
@@ -97,11 +91,7 @@ II - o tempo mínimo de 25 (vinte e cinco) anos de exercício de atividade de na
 
 **§ 1°** No caso dos cursos de formação concluídos anteriormente à vigência desta Lei, os Militares poderão solicitar a contribuição do tempo não contabilizado, com o recolhimento dos valores nos percentuais definidos no art. 30, com base no vencimento do aluno Oficial ou aluno soldado na data da solicitação, ou solicitar averbação do período de curso de formação em que comprovadamente tenha havido pagamento de contribuição, com todos os efeitos da lei à época do curso.
 
-**Art. 44.** O Militar do Estado fará jus aos proventos de inatividade calculados sobre a remuneração do grau hierárquico imediatamente superior ao ocupado ou, se inexistente na carreira, com acréscimo de 20% (vinte por cento) incidentes sobre a remuneração do último grau hierárquico existente, se houver contribuído sobre a remuneração do grau hierárquico imediatamente superior ao ocupado ou, se
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=32788210&in… 3/7
-
-inexistente na carreira, sobre a remuneração do último grau hierárquico existente com acréscimo de 20% (vinte por cento) incidentes sobre essa mesma remuneração, nos últimos 5 (cinco) anos que antecederem a passagem para a inatividade, cabendo:
+**Art. 44.** O Militar do Estado fará jus aos proventos de inatividade calculados sobre a remuneração do grau hierárquico imediatamente superior ao ocupado ou, se inexistente na carreira, com acréscimo de 20% (vinte por cento) incidentes sobre a remuneração do último grau hierárquico existente, se houver contribuído sobre a remuneração do grau hierárquico imediatamente superior ao ocupado ou, se inexistente na carreira, sobre a remuneração do último grau hierárquico existente com acréscimo de 20% (vinte por cento) incidentes sobre essa mesma remuneração, nos últimos 5 (cinco) anos que antecederem a passagem para a inatividade, cabendo:
 
 **§ 1°** A contribuição a que se refere o caput deste artigo será adimplida com a versão de 65 (sessenta e cinco) parcelas, cujo montante poderá ser diluído em quantidade inferior de parcelas ou mesmo em cota única, a critério do militar, e cuja comprovação, em qualquer caso, deverá ocorrer até o mês subsequente ao de quitação da totalidade do montante devido, desde que em momento anterior à publicação do ato concessório ou do decreto de transferência do militar no Diário Oficial.
 
@@ -126,8 +116,6 @@ inexistente na carreira, sobre a remuneração do último grau hierárquico exis
 **Art. 16-C.** Compete à Gerência do Sistema de Proteção Social dos Militares do Estado de Rondônia da Secretaria de Segurança, Defesa e Cidadania - GESPM-SESDEC a emissão de Certidão de Tempo de Contribuição - CTC para os ex-militares do Estado e a averbação de tempo de contribuição do Militar do Estado, após o requerimento do interessado e instrução dos autos pelas instituições militares.
 
 **Parágrafo único.** As instituições militares estaduais ficam responsáveis pelos atos administrativos posteriores e anotações dos períodos averbados nos assentamentos funcionais do requerente.
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=32788210&in… 4/7
 
 **Art. 16-D.** O Militar terá direito de averbar, para a concessão da inatividade de que trata esta Lei, observado o disposto no art. 8° e no art. 38, o tempo de contribuição na administração pública direta e indireta da União, dos estados, do Distrito Federal e dos municípios, bem como na iniciativa privada, mediante a apresentação da Certidão de Tempo de Contribuição - CTC original, quando for física, ou por meio eletrônico, emitida nos termos da legislação aplicável.
 
@@ -159,8 +147,6 @@ V - outros bens, recursos e direitos que lhe forem destinados e incorporados.
 
 **Art. 40.** .......................................................................................................................
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=32788210&in… 5/7
-
 **Parágrafo único.** É vedada a desaverbação de tempo de contribuição, quando o tempo averbado tiver gerado a concessão de direitos ou vantagens remuneratórias ao militar do Estado.
 
 **Art. 44.** .......................................................................................................................
@@ -189,14 +175,8 @@ ANEXO ÚNICO
 
 PARÁGRAFO ÚNICO DO ART. 37
 
-PERÍODO COMPUTO DE TEMPO DE SERVIÇO MILITAR MASCULINO FEMININO 31/12/2022 25 anos 20 anos 01/01/2023 a 31/12/2023 25 anos e 4 meses 20 anos e 4 meses 01/01/2024 a 31/12/2024 25 anos e 8 meses 20 anos e 8 meses 01/01/2025 a 31/12/2025 26 anos 21 anos 01/01/2026 a 31/12/2026 26 anos e 4 meses 21 anos e 4 meses 01/01/2027 a 31/12/2027 26 anos e 8 meses 21 anos e 8 meses https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=32788210&in… 6/7
+PERÍODO COMPUTO DE TEMPO DE SERVIÇO MILITAR MASCULINO FEMININO 31/12/2022 25 anos 20 anos 01/01/2023 a 31/12/2023 25 anos e 4 meses 20 anos e 4 meses 01/01/2024 a 31/12/2024 25 anos e 8 meses 20 anos e 8 meses 01/01/2025 a 31/12/2025 26 anos 21 anos 01/01/2026 a 31/12/2026 26 anos e 4 meses 21 anos e 4 meses 01/01/2027 a 31/12/2027 26 anos e 8 meses 21 anos e 8 meses
 
 01/01/2028 a 31/12/2028 27 anos 22 anos 01/01/2029 a 31/12/2029 27 anos e 4 meses 22 aos e 4 meses 01/01/2030 a 31/12/2030 27 anos e 8 meses 22 anos e 8 meses 01/01/2031 a 31/12/2031 28 anos 23 anos 01/01/2032 a 31/12/2032 28 anos e 4 meses 23 anos e 4 meses 01/01/2033 a 31/12/2033 28 anos e 8 meses 23 aos e 8 meses 01/01/2034 a 31/12/2034 29 anos 24 anos 01/01/2035 a 31/12/2035 29 aos e 4 meses 24 anos e 4 meses 01/01/2036 a 31/12/2036 29 anos e 8 meses 24 anos e 8 meses 01/01/2037 a 31/12/2037 30 anos 25 anos
 
 ”(NR) Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 28/09/2022, às 13:54, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0032434338 e o código CRC B70E8DF0.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0037.070511/2022-95 SEI nº 0032434338
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=32788210&in… 7/7

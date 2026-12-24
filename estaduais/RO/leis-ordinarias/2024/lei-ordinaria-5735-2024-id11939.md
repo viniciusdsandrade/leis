@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 14 Disponibilização: 22/01/2024 Publicação: 22/01/2024
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.735, DE 22 DE JANEIRO DE 2024.
 
 Institui o Programa de Alfabetização do Estado de Rondônia - PROALFA Rondônia, e dá outras providências.
@@ -50,8 +48,6 @@ II - do 3° ao 5° ano ainda não alfabetizados de forma plena.
 I - garantir a alfabetização de todos os estudantes das redes públicas estadual e municipal do Estado até o final do 2° ano do Ensino Fundamental;
 
 II - fortalecer a alfabetização dos estudantes do 3°, 4° e 5° ano;
-
-Lei Nº 5.735, DE 22 DE JANEIRO DE 2024. (0045306139) SEI 0029.069771/2023-06 / pg. 1
 
 III - elevar os índices de alfabetização, letramento e matemática em todas as etapas da Educação Básica;
 
@@ -87,8 +83,6 @@ III - avaliação externa: envolve a aplicação de testes padronizados que inte
 
 #### CAPÍTULO III
 
-Lei Nº 5.735, DE 22 DE JANEIRO DE 2024. (0045306139) SEI 0029.069771/2023-06 / pg. 2
-
 DA GOVERNANÇA MULTINÍVEL DO PROALFA RONDÔNIA
 
 **Art. 8°** A governança do PROALFA Rondônia será instituída para avaliar, direcionar e monitorar os resultados da alfabetização em nível regional e local, com compartilhamento de metas e responsabilidades, de acordo com o arranjo a ser definido por ato do Poder Executivo Estadual.
@@ -123,8 +117,6 @@ DA GOVERNANÇA MULTINÍVEL DO PROALFA RONDÔNIA
 
 **§ 2°** A participação nas capacitações é de suma importância para a eficácia do programa e
 
-Lei Nº 5.735, DE 22 DE JANEIRO DE 2024. (0045306139) SEI 0029.069771/2023-06 / pg. 3
-
 deverá ser priorizada pelas redes aderentes.
 
 ##### Seção II Do Sistema Permanente de Avaliação da Educação Básica de Rondônia
@@ -157,8 +149,6 @@ II - ofertar às avaliações para todos os estudantes das redes municipal e est
 
 #### CAPÍTULO V DO APOIO PEDAGÓGICO
 
-Lei Nº 5.735, DE 22 DE JANEIRO DE 2024. (0045306139) SEI 0029.069771/2023-06 / pg. 4
-
 ##### Seção I Do Material Didático Complementar
 
 **Art. 21.** O Estado disponibilizará material didático complementar específico para alfabetização, promoverá ações de formação continuada e estabelecerá um programa de bolsas às equipes técnicas responsáveis pela coordenação, formação e acompanhamento pedagógico de alfabetização das unidades de ensino, nos âmbitos estadual, regional e municipal.
@@ -184,8 +174,6 @@ Lei Nº 5.735, DE 22 DE JANEIRO DE 2024. (0045306139) SEI 0029.069771/2023-06 / 
 **Art. 26.** Fica instituído no âmbito do Programa de Alfabetização de Rondônia - PROALFA Rondônia o Programa de Formação Continuada, com o objetivo de promover o aprimoramento profissional de coordenadores, articuladores, formadores, gestores escolares e professores que atuam nos anos iniciais do Ensino Fundamental, (1° ao 5° ano), visando ao fortalecimento das práticas pedagógicas e ao alinhamento com as diretrizes do programa.
 
 **§ 1°** As formações oferecidas pelo Programa de Formação Continuada serão desenvolvidas de acordo com a proposta curricular do PROALFA Rondônia, abrangendo não apenas os conteúdos curriculares, mas também os processos de avaliação, o acompanhamento dos contextos educativos e o progresso das aprendizagens dos estudantes em Rondônia.
-
-Lei Nº 5.735, DE 22 DE JANEIRO DE 2024. (0045306139) SEI 0029.069771/2023-06 / pg. 5
 
 **§ 2°** As equipes estaduais, regionais e municipais responsáveis pela implementação do PROALFA Rondônia ficarão encarregadas de conduzir as ações de formação continuada, adaptando-as à realidade específica de cada município, a fim de garantir a pertinência e eficácia das estratégias de desenvolvimento profissional.
 
@@ -220,8 +208,6 @@ IV - professores que atuam nos anos iniciais do Ensino Fundamental (1° ao 5° a
 **§ 2°** As bolsas de que trata o caput deste artigo serão concedidas e pagas, mensalmente, pela SEDUC, por meio de crédito, diretamente em conta bancária em nome do bolsista.
 
 **§ 3°** A concessão das bolsas do PROALFA Rondônia está condicionada à assinatura de Termo de Compromisso firmado entre o bolsista e a SEDUC, nos termos da regulamentação aprovada por ato administrativo.
-
-Lei Nº 5.735, DE 22 DE JANEIRO DE 2024. (0045306139) SEI 0029.069771/2023-06 / pg. 6
 
 **§ 4°** A SEDUC poderá cancelar ou suspender o pagamento da bolsa a qualquer momento, caso seja constatado o não cumprimento, por parte do bolsista, das obrigações constantes no Termo de Compromisso.
 
@@ -267,8 +253,6 @@ d) Formador Municipal em Matemática.
 
 **§ 2°** Nesses casos, cabe ao Coordenador Regional do Programa e ao Formador Regional, lotados na Coordenadoria Regional de Educação, realizar o acompanhamento e monitoramento das escolas da Rede Estadual localizadas no respectivo município, além de promover as ações de formação continuada do programa.
 
-Lei Nº 5.735, DE 22 DE JANEIRO DE 2024. (0045306139) SEI 0029.069771/2023-06 / pg. 7
-
 **§ 3°** A metodologia de alocação das bolsas, segmentada por nível e função, em todo o território, será estabelecida por meio de atos do Poder Executivo Estadual, levando em conta critérios territoriais e a quantidade de estudantes e profissionais engajados.
 
 **Art. 32.** As bolsas poderão ser concedidas pela SEDUC a qualquer época do ano, como forma de assegurar o fluxo contínuo dos projetos e das ações implementadas no PROALFA Rondônia, tendo prazo de vigência definido em edital.
@@ -300,8 +284,6 @@ III - fomento de até R$ 30.000,00 (trinta mil reais) às 50 (cinquenta) escolas
 **Art. 38.** Para receber o prêmio, as escolas deverão atender cumulativamente aos seguintes critérios:
 
 I - ser jurisdicionada da rede estadual ou integrar a rede de ensino do município que tenha aderido ao PROALFA Rondônia;
-
-Lei Nº 5.735, DE 22 DE JANEIRO DE 2024. (0045306139) SEI 0029.069771/2023-06 / pg. 8
 
 II - ter no mínimo 80% (oitenta por cento) de alunos matriculados no 2° ano do Ensino Fundamental avaliados pelo Sistema Permanente de Avaliação da Educação do Estado de Rondônia - SAERO; e
 
@@ -335,11 +317,7 @@ IV - ter o maior percentual de alunos avaliados no 2° ano do Ensino Fundamental
 
 **Art. 41.** Para receber o incentivo na gradação fomento, as escolas deverão atender aos seguintes critérios:
 
-I - ser jurisdicionada da rede estadual ou integrar a rede de ensino do município que tenha
-
-Lei Nº 5.735, DE 22 DE JANEIRO DE 2024. (0045306139) SEI 0029.069771/2023-06 / pg. 9
-
-aderido ao PROALFA Rondônia;
+I - ser jurisdicionada da rede estadual ou integrar a rede de ensino do município que tenha aderido ao PROALFA Rondônia;
 
 II - ter no mínimo 80% (oitenta por cento) de alunos matriculados no 2° ano do Ensino Fundamental avaliados pelo Sistema Permanente de Avaliação da Educação do Estado de Rondônia - SAERO; e
 
@@ -373,8 +351,6 @@ IV - ter o maior percentual de estudantes avaliados no 2° ano do Ensino Fundame
 
 #### CAPÍTULO VII
 
-Lei Nº 5.735, DE 22 DE JANEIRO DE 2024. (0045306139) SEI 0029.069771/2023-06 / pg. 10
-
 DAS DISPOSIÇÕES FINAIS
 
 **Art. 44.** Os recursos financeiros recebidos pelas escolas na gradação prêmio ou fomento serão utilizados exclusivamente em ações para melhoria dos resultados de aprendizagem de seus alunos.
@@ -407,8 +383,6 @@ Intervalo de número de alunos do 2° ano do Ensino Faixa Montante do prêmio em
 
 2 De 51 a 100 alunos R$ 40.000,00 3 De 21 a 50 alunos R$ 20.000,00 4 De 10 a 20 alunos R$ 10.000,00
 
-Lei Nº 5.735, DE 22 DE JANEIRO DE 2024. (0045306139) SEI 0029.069771/2023-06 / pg. 11
-
 ANEXO II VALOR DO FOMENTO
 
 Intervalo de número de alunos do 2° ano do Ensino Montante do prêmio em dinheiro Faixa Fundamental avaliados pelo SAERO
@@ -431,14 +405,6 @@ Formador Estadual em Estadual 1 R$ 1.500,00 12 R$ 18.000,00 Matemática Formador
 
 Articuladores Municipal Municipais do 18 R$ 1.000,00 12 R$ 216.000,00 Programa
 
-Lei Nº 5.735, DE 22 DE JANEIRO DE 2024. (0045306139) SEI 0029.069771/2023-06 / pg. 12
-
 Formadores Municipal Municipais em 57 R$ 1.000,00 12 R$ 684.000,00 Alfabetização Formadores Municipal Municipais em 57 R$ 1.000,00 12 R$ 684.000,00 Matemática R$ 3.096.000,00
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 22/01/2024, às 15:27, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0045306139 e o código CRC 09117ED9.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0029.069771/2023-06 SEI nº 0045306139
-
-Lei Nº 5.735, DE 22 DE JANEIRO DE 2024. (0045306139) SEI 0029.069771/2023-06 / pg. 13

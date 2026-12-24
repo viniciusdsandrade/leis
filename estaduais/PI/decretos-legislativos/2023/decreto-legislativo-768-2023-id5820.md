@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 768, de 19 de setembro de 2023
 
-PROPOSIÇÃO 2023/SEGOV-PI/SGI/PROTO-ALEPI-SEGOV Teresina/PI, 25 de
-
 DECRETO LEGISLATIVO Nº 768 DE 19 DE SETEMBRO DE 2023 Dispõe sobre a concessão do Título de Cidadão Piauiense ao Senhor Aécio Prado Dantas Júnior.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ, Faço saber que o Poder Legislativo, nos termos dos artigos 27, V “g” do Regimento Interno, aprovou e eu, em obediência ao disposto no art. 19, VI, “j” do mesmo Regimento, promulgo o seguinte:
@@ -28,14 +26,6 @@ DECRETO LEGISLATIVO
 **Art. 3º** Este Decreto Legislativo entra em vigor na data de sua publicação. PALÁCIO PETRÔNIO PORTELLA, em Teresina (PI), 19 de
 
 25/09/2023, às 11:18, conforme horário oficial de Brasília, com fundamento
-
-código verificador 9306784 e o código CRC E255A8A9.
-
-SEI nº 9306784
-
-SEGOV\_Proposição SEGOV-PI/SGI/PROTO-ALEPI-SEGOV 9306784 SEI 00010.009124/2023-36 / pg. 1
-
-EXPEDIENTE 2023/SEGOV-PI/SGI/PROTO-ALEPI-SEGOV Teresina/PI, 25 de
 
 OFÍCIO PRES. SGM Nº 214/2023
 
@@ -52,11 +42,3 @@ Atenciosamente
 (Documento assinado eletronicamente)
 
 25/09/2023, às 11:19, conforme horário oficial de Brasília, com fundamento
-
-código verificador 9313831 e o código CRC 81F67176.
-
-SEGOV\_Expediente SEGOV-PI/SGI/PROTO-ALEPI-SEGOV 9313831 SEI 00010.009124/2023-36 / pg. 2
-
-SEI nº 9313831
-
-SEGOV\_Expediente SEGOV-PI/SGI/PROTO-ALEPI-SEGOV 9313831 SEI 00010.009124/2023-36 / pg. 3

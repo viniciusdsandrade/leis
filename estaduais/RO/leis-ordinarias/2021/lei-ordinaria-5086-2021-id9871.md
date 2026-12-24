@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 170 Disponibilização: 24/08/2021 Publicação: 24/08/2021
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.086, DE 24 DE AGOSTO DE 2021. Autoriza o Poder Executivo a abrir Crédito Adicional Suplementar por Anulação, até o valor de R$ 1.117.374,38.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -43,8 +41,6 @@ SECRETARIA DE ESTADO DO PLANEJAMENTO,
 
 ORÇAMENTO E GESTÃO - SEPOG
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=22374226&in… 1/3
-
 13.001.04.122.1015.2091 ATENDER A SERVIDORES 339093 0100 739.512,58
 
 ENTIDADE AUTÁRQUICA DE ASSISTÊNCIA TÉCNICA E EXTENSÃO 297.861,80 RURAL DO ESTADO DE RONDÔNIA - EMATER ASSEGURAR A REMUNERAÇÃO DE 19.025.04.122.1015.2234 319011 0661 297.861,80 PESSOAL ATIVO E ENCARGOS SOCIAIS TOTAL R$ 1.117.374,38
@@ -67,10 +63,4 @@ TOTAL R$ 1.117.374,38
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 24/08/2021, às 11:31, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=22374226&in… 2/3
-
-verificador 0020124559 e o código CRC 7D01132C.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.256515/2021-06 SEI nº 0020124559
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=22374226&in… 3/3
+código

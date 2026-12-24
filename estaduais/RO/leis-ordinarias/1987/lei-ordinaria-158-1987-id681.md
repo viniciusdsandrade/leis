@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 158, de 07 de setembro de 1987
 
-GOVERNO DO ESTADO DE RONDÔNIA
-
 f GOVERNADORIA
 
 LEI N2 158 DE 01 DE SETEMBRO DE 1987.

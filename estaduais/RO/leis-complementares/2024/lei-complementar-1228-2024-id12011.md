@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 74 Disponibilização: 23/04/2024 Publicação: 23/04/2024
 
-GOVERNADORIA - CASA CIVIL
-
 LEI COMPLEMENTAR N° 1.228, DE 23 DE ABRIL DE 2024. Altera e acrescenta dispositivos da Lei Complementar n° 785, de 9 de julho de 2014, que “Dispõe sobre a Lei Orgânica da Advocacia-Geral da Assembleia Legislativa do Estado de Rondônia.”, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei Complementar:
@@ -40,8 +38,6 @@ IX - representar judicial e extrajudicialmente os Deputados e os servidores da C
 **§ 5°** A autorização da Mesa Diretora para a representação de que trata o inciso IX deste artigo considerará exame preliminar quanto ao interesse público envolvido e a pertinência entre a ação praticada e o cargo ou função exercida, em até 30 (trinta) dias, salvo no caso de recesso, oportunidade em que o prazo restará automaticamente suspenso.
 
 **§ 6°** O direito à representação judicial e extrajudicial previsto nesta Lei não exclui outras hipóteses contidas em legislações específicas.
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=49314906&in… 1/4
 
 **§ 7°** Não se aplica o disposto no inciso IX deste artigo quando houver provas de atos ilícitos dolosos constantes em autos de processo administrativo ou judicial, dissonância com orientação jurídica existente na Casa, que tenha apontado expressamente a inconstitucionalidade ou ilegalidade do ato, salvo se possuir outro fundamento jurídico razoável e legítimo, patrocínio concomitante com advogado privado, não houve relação entre o fato ocorrido e o estrito exercício das atribuições constitucionais, legais ou regulamentares e incompatibilidade, devidamente motivada, com o interesse público no caso concreto.
 
@@ -77,7 +73,7 @@ https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web
 
 **Art. 2°** Ficam alterados o caput do artigo 17 e o caput e os §§ 1°, 2° e 3° do artigo 145 da
 
-Lei Complementar n° 785, de 2014, que passam a vigorar com as seguintes redações: https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=49314906&in… 2/4
+Lei Complementar n° 785, de 2014, que passam a vigorar com as seguintes redações:
 
 “Art. 17. Os cargos de Advogados da Assembleia Legislativa do Estado serão organizados em carreira, em Quadro Especial, com 5 (cinco) vagas, iniciando na Classe I e terminando na Classe II.
 
@@ -110,11 +106,3 @@ Palácio do Governo do Estado de Rondônia, em 23 de abril de 2024, 136° da Rep
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 23/04/2024, às 14:08, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=49314906&in… 3/4
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0047956066 e o código CRC AFD85086.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0005.001628/2024-68 SEI nº 0047956066
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=49314906&in… 4/4

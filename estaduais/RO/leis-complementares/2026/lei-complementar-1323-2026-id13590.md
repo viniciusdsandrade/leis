@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 61 Disponibilização: 01/04/2026 Publicação: 31/03/2026
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI COMPLEMENTAR N° 1.323, DE 31 DE MARÇO DE 2026.
 
 Altera e acresce dispositivos à Lei Complementar n° 731, de 30 de setembro de 2013, que “Reestrutura o Plano de Carreira, Cargos e Remuneração e o Quadro de Pessoal da Assembleia Legislativa do Estado de Rondônia.” e dá outras providências.
@@ -45,8 +43,6 @@ II - 2 anos na referência 2 da Classe I e nas referências 3 e 4 da Classe II; 
 
 III - 1 ano nas referências das Classes III e IV;
 
-Lei Complementar N° 1.323, DE 31 DE MARÇO DE 2026. (70668656) SEI 0005.001682/2026-75 / pg. 1
-
 **Art. 33.** .....................................................................................
 
 I - ..............................................................................................
@@ -73,11 +69,7 @@ Nível Ref. 1 2 3 4 5 6 7 8 Ativi Superior dades com Legisla Registro Vlrs 35.00
 
 ”(NR)
 
-**Art. 2°** A implementação desta Lei Complementar somente ocorrerá se, nos termos das
-
-Lei Complementar N° 1.323, DE 31 DE MARÇO DE 2026. (70668656) SEI 0005.001682/2026-75 / pg. 2
-
-projeções oficiais, o acréscimo não provocar violação ao limite prudencial de despesas com pessoal da Assembleia Legislativa do Estado de Rondônia no exercício vigente, qual seja 1,86% (um vírgula oitenta e seis por cento) da Receita Corrente Líquida do Estado.
+**Art. 2°** A implementação desta Lei Complementar somente ocorrerá se, nos termos das projeções oficiais, o acréscimo não provocar violação ao limite prudencial de despesas com pessoal da Assembleia Legislativa do Estado de Rondônia no exercício vigente, qual seja 1,86% (um vírgula oitenta e seis por cento) da Receita Corrente Líquida do Estado.
 
 **§ 1°** Se houver a perspectiva de ofensa ao limite mencionado no caput deste artigo, os ensaios deverão ser repetidos, reduzindo-se um ponto percentual do previsto no caput deste artigo, sucessivamente a cada ensaio, até que se obtenha um montante a ser incorporado em conformidade com o limite prudencial.
 
@@ -94,9 +86,3 @@ Rondônia, 31 de março de 2026; 205° da Independência e 138° da República.
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 31/03/2026, às 17:57, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 70668656 e o código CRC C4620558.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0005.001682/2026-75 SEI nº 70668656
-
-Lei Complementar N° 1.323, DE 31 DE MARÇO DE 2026. (70668656) SEI 0005.001682/2026-75 / pg. 3

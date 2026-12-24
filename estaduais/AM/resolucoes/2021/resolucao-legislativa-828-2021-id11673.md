@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 828, de 16 de dezembro de 2021
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 RESOLUÇÃO LEGISLATIVA N. 828, DE 15 DE DEZEMBRO DE 2021.
 
 DISPÕE sobre a criação, no âmbito da Assembleia Legislativa, do Programa Conhecendo o Legislativo.
@@ -40,5 +38,3 @@ IV – criar canais de relacionamento do Poder Legislativo Estadual com a socied
 **Art. 4º** As despesas decorrentes de aplicação desta Resolução correrão à conta do Orçamento Fiscal da Assembleia Legislativa, podendo celebrar convênios com outras instituições conforme a necessidade para a consecução deste Programa.
 
 **Art. 5º** Esta Resolução Legislativa entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

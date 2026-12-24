@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 328, de 20 de abril de 2016
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI PROMULGADA Nº 328 de 20/04/2016
 
 DISPÕE sobre os documentos oficiais aceitos para comprovação de identidade no Sistema de Regulação e de Identificação do Usuário - SISREG, no âmbito do Sistema Único de Saúde.
@@ -40,5 +38,3 @@ V - passaporte.
 **Art. 3.º** As despesas decorrentes da publicação desta Lei correrão à conta das dotações orçamentárias vigentes.
 
 **Art. 4.º** Esta Lei entra em vigor 30 (trinta) dias após a data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

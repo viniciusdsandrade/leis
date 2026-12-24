@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.989, de 15 de outubro de 1990
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 1989 de 15/10/1990
 
 DISPÕE sobre as eleições para os cargos de direção dos Estabelecimentos Públicos de Ensino, que trata a alínea B, do inciso II, do artigo 199, da Constituição Estadual (VETO PARCIAL – Vetado o art. 3º as letras B e C desta Lei).
@@ -48,5 +46,3 @@ Parágrafo Único - Nas eleições para o preenchimento dos cargos de direção 
 **Art. 9º** - Caberá ao Secretário do Estado da Educação e Cultura, mediante portaria, homologar o resultado das eleições e dar posse aos eleitos em solenidade conjunta.
 
 **Art. 10** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 7 Disponibilização: 13/01/2022 Publicação: 12/01/2022
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.275, DE 12 DE JANEIRO DE 2022.
 
 Dispõe sobre o cumprimento de ordem econômica por ocasião da vigência de situações de emergência ou de calamidade pública decretadas no âmbito do estado de Rondônia.
@@ -38,9 +36,3 @@ Palácio do Governo do Estado de Rondônia, em 12 de janeiro de 2022, 134° da R
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 12/01/2022, às 23:23, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0023258142 e o código CRC 20C79052.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.607003/2021-61 SEI nº 0023258142 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25791199&inf… 1/2
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25791199&inf… 2/2

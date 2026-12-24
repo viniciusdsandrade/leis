@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.578, de 13 de janeiro de 2006
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 LEI N° 1578, DE 13 DE JANEIRO DE 2006.
 
 Institui a obrigatoriedade da prescrição dos medicamentos genéricos.

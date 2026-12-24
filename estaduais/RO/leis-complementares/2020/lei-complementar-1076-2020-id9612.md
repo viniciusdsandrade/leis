@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 246 Disponibilização: 18/12/2020 Publicação: 17/12/2020
 
-GOVERNADORIA - CASA CIVIL
-
 LEI COMPLEMENTAR N° 1.076, DE 17 DE DEZEMBRO DE 2020. Altera e acresce dispositivos da Lei Complementar n° 767, de 4 de abril de 2014, que “Dispõe sobre a Carreira de Apoio às Atividades da Procuradoria Geral do Estado de Rondônia”.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte Lei Complementar:
@@ -43,8 +41,6 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa de
 
 **§ 1°** Aplica-se ao disposto no caput, o regime previsto nos artigos 85 a 147 da Lei Complementar n° 620, de 2011.
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17117128&infra\_si… 1/2
-
 **§ 2°** O Procurador Geral do Estado regulamentará o disposto neste artigo mediante Portaria conjunta com a Corregedoria da Procuradoria Geral do Estado.”
 
 **Art. 3°** Esta Lei Complementar entra em vigor na data de sua publicação, produzindo efeitos financeiros após o encerramento do Estado de Calamidade Pública.
@@ -53,12 +49,6 @@ Palácio do Governo do Estado de Rondônia, em 17 de dezembro de 2020, 133° da 
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 17/12/2020, às 15:26, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 17/12/2020, às 15:26, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do
 
 Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0015293579 e o código CRC 2CF736E9.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0020.472319/2019-13 SEI nº 0015293579
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17117128&infra\_si… 2/2

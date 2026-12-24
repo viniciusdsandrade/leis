@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 706, de 27 de dezembro de 1996
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 706, DE 27 DE DEZEMBRO DE 1996.
 
 Autoriza a Companhia de Águas e Esgotos de Rondônia-CAERD a contrair empréstimos, oferecendo garantias, e dá outras providências.

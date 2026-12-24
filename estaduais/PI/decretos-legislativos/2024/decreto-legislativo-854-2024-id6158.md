@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 854, de 14 de maio de 2024
 
-PROPOSIÇÃO 2024/SEGOV-PI/GAB/PROTO-ALEPI Teresina/PI, 15 de maio de
-
 DECRETO LEGISLATIVO Nº 854 DE 14 DE MAIO DE 2024 Dispõe sobre a concessão da Medalha do Mérito Legislativo ao Instituto Dom Barreto, por relevantes serviços prestados ao estado do Piauí.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ, Faço saber que a Assembleia Legislativa do Estado do Piauí, nos termos da Resolução nº 175, de 04 de dezembro de 1991, aprovou e eu promulgo o seguinte:
@@ -28,14 +26,6 @@ DECRETO LEGISLATIVO
 **Art. 3º** Este Decreto Legislativo entra em vigor na data de sua publicação. PALÁCIO PETRÔNIO PORTELLA, em Teresina (PI), 14 de maio de
 
 16/05/2024, às 10:03, conforme horário oficial de Brasília, com fundamento
-
-código verificador 012530210 e o código CRC F17812FB.
-
-SEI nº 012530210
-
-SEGOV\_Proposição SEGOV-PI/GAB/PROTO-ALEPI 012530210 SEI 00010.005415/2024-36 / pg. 1
-
-EXPEDIENTE 2024/SEGOV-PI/GAB/PROTO-ALEPI Teresina/PI, 15 de maio de
 
 OFÍCIO PRES. SGM Nº 128/2024
 
@@ -52,11 +42,3 @@ Assim, a fim de que possa o Cerimonial desta Casa Legislativa agendar a solenida
 Atenciosamente
 
 16/05/2024, às 10:08, conforme horário oficial de Brasília, com fundamento
-
-código verificador 012539215 e o código CRC A2915901.
-
-SEGOV\_Expediente SEGOV-PI/GAB/PROTO-ALEPI 012539215 SEI 00010.005415/2024-36 / pg. 2
-
-SEI nº 012539215
-
-SEGOV\_Expediente SEGOV-PI/GAB/PROTO-ALEPI 012539215 SEI 00010.005415/2024-36 / pg. 3

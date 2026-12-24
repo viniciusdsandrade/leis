@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 200, de 31 de outubro de 2019
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI COMPLEMENTAR N. 200, DE 31 DE OUTUBRO DE 2019.
 
 ALTERA o art. 415 e revoga o art. 420- G da Lei Complementar n. 17, de 23 de janeiro de 1997, para organizar as atribuições dos Cartórios de 1.º e 2.º Ofícios das Comarcas de Coari, Iranduba, Itacoatiara, Manacapuru e Parintins.
@@ -34,5 +32,3 @@ II – o 2.º Ofício das Comarcas referidas no caput acumulará as atribuiçõe
 **Art. 2.º** Fica revogado o art. 420-G da Lei Complementar n. 17, de 23 de janeiro de 1997.
 
 **Art. 3.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

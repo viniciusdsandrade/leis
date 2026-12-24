@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 70 Disponibilização: 18/04/2024 Publicação: 17/04/2024
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.756, DE 17 DE ABRIL DE 2024. Autoriza o Poder Executivo a abrir crédito adicional suplementar por superávit financeiro, até o valor de R$ 2.374.709,67, em favor da unidade orçamentária Fundo Estadual de Segurança Pública - Funesp.
 
 O VICE-GOVERNADOR, no exercício do cargo de GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -37,14 +35,8 @@ CRÉDITO ADICIONAL SUPLEMENTAR POR SUPERÁVIT FINANCEIRO SUPLEMENTA Fonte Códig
 
 15.017.06.181.2166.2176 PROMOVER AÇÕES 339014 2.899.0 94.166,15 OPERACIONAIS DE
 
-Ú https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=49223167&in… 1/2
+Ú
 
 339015 2.899.0 1.000.000,00 ASSEGURAR A MANUTENÇÃO 15.017.06.181.2166.2269 339030 2.749.0 93.543,52 OPERACIONAL DA UNIDADE 339039 2.749.0 250.000,00 TOTAL R$ 2.374.709,67
 
 Documento assinado eletronicamente por Sérgio Gonçalves da Silva, Vice Governador, em 17/04/2024, às 18:40, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0047869617 e o código CRC 485698E6.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.000706/2024-50 SEI nº 0047869617
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=49223167&in… 2/2

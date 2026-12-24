@@ -16,8 +16,6 @@ baixado_em: 2026-10-15
 
 Autor~~~~~~~~~-;;- D. ~n°--=:.~\_
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 269, DE 9 DE DEZEMBRO DE 2008.
 
 Concede Título Honorífico de Honra ao Mérito a advogada Dirlaine Jaqueline Cassol de Souza.

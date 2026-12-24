@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.095, de 17 de novembro de 2006
 
-PODER LEGISLATIVO
-
 LEI Nº 3095 de 17/11/2006
 
 DISPÕE sobre incentivos à inovação e à pesquisa científica e tecnológica no ambiente produtivo no âmbito do Estado do Amazonas, e dá outras providências.

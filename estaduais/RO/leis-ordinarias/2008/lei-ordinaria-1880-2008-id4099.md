@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 1880, DE 14 DE ABRIL DE 2008. Altera a Lei n° 688, de 27 de dezembro de 1996, para dispensar da exigência da Certidão Negativa de Débitos a inscrição na CAD-ICMS/RO de filial de empresa já inscrita no Cadastro de Contribuintes do imposto.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:

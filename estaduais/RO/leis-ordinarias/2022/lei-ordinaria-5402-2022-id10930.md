@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 136 Disponibilização: 19/07/2022 Publicação: 19/07/2022
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.402, DE 18 DE JULHO DE 2022. Ratifica o Protocolo de Intenções do Consórcio Interfederativo de Desenvolvimento de Rondônia - CINDERONDÔNIA, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -44,8 +42,6 @@ Protocolo de Intenções do Consórcio Interfederativo de Desenvolvimento de Ron
 Lei Federal n° 11.107/05, de seu regulamento (Decreto Federal n° 6.017/07) e das demais disciplinas legais aplicáveis à matéria, observadas as condições abaixo estabelecidas:
 
 PREÂMBULO:
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=30786865&i… 1/28
 
 CONSIDERANDO os termos do artigo 241 da Constituição Federal, assim definido: “A União, os Estados, o Distrito Federal e os Municípios disciplinarão por meio de lei os consórcios públicos e os convênios de cooperação entre os entes federados, autorizando a gestão associada de serviços públicos, bem como a transferência total ou parcial de encargos, serviços, pessoal e bens essenciais à continuidade dos serviços transferidos.”;
 
@@ -75,7 +71,7 @@ CONSIDERANDO que o consórcio público interfederativo, de finalidade multifinal
 
 **Art. 1°** Fica definida a denominação dos entes como Consórcio Interfederativo de Desenvolvimento de Rondônia - CINDERONDÔNIA, de funcionalidade multifinalatária, com personalidade de direito público e natureza autárquica interfederativa, com a participação pública, tendo por objetivo estabelecer relações de cooperação federativa, por meio de ações de interesse comum, para promover, sobre tudo, avanço no estado de Rondônia, regendo-se pelas normas da Constituição da República Federativa do Brasil, Lei n° 11.107, de 6 de abril de 2005, e demais normas pertinentes, pelo presente Protocolo de Intenções e pela regulamentação que vier a ser adotada pelos seus órgãos competentes.
 
-Ô https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=30786865&i… 2/28
+Ô
 
 **Parágrafo único.** O CINDERONDÔNIA adquirirá personalidade jurídica mediante a convenção do protocolo em lei por pelo menos 3 (três) dos entes da federação, o Protocolo de Intenção.
 
@@ -111,8 +107,6 @@ XIII - Município de Guajará-Mirim, inscrito no CNPJ de n° 05.893.631/0001-09 
 
 XIV - Município de Jaru, inscrito no CNPJ de n° 04.279.238/0001-59 com endereço na Rua Florianópolis n° 3063 - Centro, representado pelo senhor prefeito Jeverson Luiz de Lima, inscrito no RG: 692488 SSP/RO e CPF de n° 682.900.472-15, residente no Município de Jaru;
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=30786865&i… 3/28
-
 XV - Município de Ji-Paraná, inscrito no CNPJ de n° 04.092.672/0001-25 com endereço na Avenida Dois de Abril, n° 1701 - Urupá, representado pelo senhor prefeito Isaú Raimundo da Fonseca, inscrito no RG: 325208 SSP/RO e CPF de n° 286.283.732-68, residente no Município de Ji-Paraná;
 
 XVI - Município de Mirante da Serra, inscrito no CNPJ de n° 63.878.071/0001-04 com endereço na Rua Dom Pedro I, centro, representado senhor prefeito Evaldo Duarte Antonio, inscrito no RG: 632.922 SSP/RO e CPF de n° 649.514.272-87, residente no Município de Mirante da Serra;
@@ -144,8 +138,6 @@ XXVIII -Município de Vale Do Paraíso, inscrito no CNPJ de n° 63.786.990/0001-
 XXIX - Município de Vilhena, inscrito no CNPJ de n° 04.092.706.0001/81 com endereço na Centro Adm. Sem. Dr. Teotônio Vilela, s/n° Jardim América, representado pelo senhor prefeito Eduardo Toshiya Tsuru, inscrito no RG: 140682971 SSP/RO e CPF de n° 147.500.038-32, residente no Município de Vilhena.
 
 **§ 1°** Para participar dos programas, projetos, atividades e operações especiais do consórcio público, o ente da federação deverá providenciar a inclusão da dotação orçamentária para transferência ao consorcio público de rateio ou aplicação direta, observadas as disposições legais, regulamentares e este Protocolo de Intenções.
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=30786865&i… 4/28
 
 **§ 2°** O início das atividades e a entrega de recursos financeiros ao consórcio público ocorrerão após a efetivação de contratos de programas, contratos de rateio, contrato administrativos ou outros instrumentos congêneres.
 
@@ -185,9 +177,7 @@ https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web
 
 **Art. 7°** Constitui objeto do CINDERONDÔNIA a atuação no Desenvolvimento Regional, Desenvolvimento Sustentável, Agricultura, Planejamento Urbano, Infraestrutura Urbana e Rural, Eficiência Energética, Gestão Associada e Estado Gerencial, Compras Públicas, Segurança Pública, Assistência Social, Previdência Social e Trabalho, Educação, Saúde, Cultura, Urbanismo, Habitação, Gestão Ambiental, Administração Tributária, Regularização Fundiária, Engenharia e Arquitetura, Desenvolvimento Socioeconômico e Turístico, Capacitação e Aperfeiçoamento, Assistência Jurídica e Tecnologia da Informação. Para tanto, observará os limites constitucionais e legais, bem como o uso racional dos recursos naturais e a proteção do meio ambiente e a vida do patrimônio urbanístico comum dos entes consorciados.
 
-**Parágrafo único.** Integra, ainda, seu objeto primordial a união entre municípios e o estado de Rondônia para o desenvolvimento regional, por meio da formulação de projetos estruturantes, execuções em conjunto, buscando formas https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=30786865&i… 5/28
-
-de articulação intermunicipais com governança, objetivando integração, visando ao fortalecimento de ações compartilhadas nos municípios rondonienses, captação de recursos financeiros para investimentos, ampliação de redes socais, otimização, racionalização e transparência na aplicação dos recursos públicos, regionalização de políticas públicas e a criação de parcerias institucionais sustentáveis.
+**Parágrafo único.** Integra, ainda, seu objeto primordial a união entre municípios e o estado de Rondônia para o desenvolvimento regional, por meio da formulação de projetos estruturantes, execuções em conjunto, buscando formas de articulação intermunicipais com governança, objetivando integração, visando ao fortalecimento de ações compartilhadas nos municípios rondonienses, captação de recursos financeiros para investimentos, ampliação de redes socais, otimização, racionalização e transparência na aplicação dos recursos públicos, regionalização de políticas públicas e a criação de parcerias institucionais sustentáveis.
 
 **Art. 8°** O CINDERONDÔNIA tem sua natureza multifinalitária, destinado a cumprir as seguintes finalidades:
 
@@ -220,8 +210,6 @@ XII - compartilhar recursos financeiros, tecnológicos e de gestão de pessoas e
 XIII - estabelecer vínculo de governança e cooperação e articular esforços com vistas a criar condições de viabilidade, eficiência, efetividade e eficácia nos resultados dos serviços públicos nos entes consorciados;
 
 XIV - realizar licitações compartilhadas, cujo editais prevejam contratos a serem celebrados pelas administrações diretas ou indiretas dos entes consorciados;
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=30786865&i… 6/28
 
 XV - proporcionar infraestrutura e desenvolvimento da região, buscando a realização de serviços regionalizados nas mais diversas áreas de atuação;
 
@@ -273,7 +261,7 @@ XXXII - fornecer assistência técnica, extensão, treinamento, pesquisa e desen
 
 XXXIII - cumprir as ações e políticas de desenvolvimento urbano, socioeconômico local e regional;
 
-XXXIV - exercer as competências pertencentes aos municípios consorciados, nos termos de autorização ou delegação, exceto as de ordem privativa, em observância dos limites constitucionais e legais; https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=30786865&i… 7/28
+XXXIV - exercer as competências pertencentes aos municípios consorciados, nos termos de autorização ou delegação, exceto as de ordem privativa, em observância dos limites constitucionais e legais;
 
 XXXV - contratar e/ou executar serviços de infraestrutura rodoviárias, urbana e rural pra os entes consorciados;
 
@@ -315,7 +303,7 @@ LIII - gerir e controlar as contratações de serviços de telefonia, passagens 
 
 LIV - realizar ações de integração dos entes da federação consorciados para formar equipes em diversas modalidade e categorias para disputar competições esportivas, inclusive profissionais;
 
-LV - representar entes da federação consorciados perante outras esferas de governo, quando se tratar de assuntos de interesse comum, observados os limites constitucionais de cada ente; https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=30786865&i… 8/28
+LV - representar entes da federação consorciados perante outras esferas de governo, quando se tratar de assuntos de interesse comum, observados os limites constitucionais de cada ente;
 
 LVI - desenvolver relações de cooperação institucional do consórcio público com entidades públicas e privadas, em especial CNM, SEBRAE, PROFAZ, associações e demais organizações da sociedade civil.
 
@@ -357,7 +345,7 @@ XIII - contratar operação de crédito observados os limites e condições esta
 
 **Art. 10.** Constituem direitos dos consorciados:
 
-I - participar das Assembleias Gerais e discutir os assuntos submetidos à apreciação dos consorciados; https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=30786865&i… 9/28
+I - participar das Assembleias Gerais e discutir os assuntos submetidos à apreciação dos consorciados;
 
 II - votar e ser votado para os cargos de Presidente e Vice-Presidente do Conselho de Administração e do Conselho Fiscal;
 
@@ -405,9 +393,7 @@ V - Diretoria Executiva.
 
 **Parágrafo único.** Independentemente de alteração do Protocolo de Intenções, poderão ser criados outros órgãos temporários ou permanentes, singulares ou colegiados, grupos de trabalho, câmaras técnicas, instâncias de governança e núcleos regionais de atuação.
 
-**Art. 15.** O consórcio público será organizado por estatuto e regimento interno, que disporá sobre a organização e funcionamento de cada um de seus órgãos constitutivos, bem como normas relativas ao regime jurídico dos https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=30786865&… 10/28
-
-empregados públicos do consórcio público, observando todas as cláusulas do Protocolo de Intenções.
+**Art. 15.** O consórcio público será organizado por estatuto e regimento interno, que disporá sobre a organização e funcionamento de cada um de seus órgãos constitutivos, bem como normas relativas ao regime jurídico dos empregados públicos do consórcio público, observando todas as cláusulas do Protocolo de Intenções.
 
 #### CAPÍTULO X DA ASSEMBLEIA GERAL
 
@@ -449,7 +435,7 @@ VI - aprovar o estatuto do consórcio público e suas alterações;
 
 VII - eleger ou destituir o Presidente, o Vice-Presidente e o Diretor Executivo do consórcio público, cujos mandatos serão de 3 (três) anos;
 
-VIII - ratificar a exoneração ou destituição de membros da Diretoria Executiva, como requisito essencial de validade do ato, salvo se for a pedido do interessado; https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=30786865&… 11/28
+VIII - ratificar a exoneração ou destituição de membros da Diretoria Executiva, como requisito essencial de validade do ato, salvo se for a pedido do interessado;
 
 IX - aprovar:
 
@@ -501,8 +487,6 @@ XV - dissolver o consórcio público, na forma prevista no Protocolo de Intenç�
 
 **§ 1°** Apresentada a moção de censura, as discussões serão interrompidas e será ela imediatamente apreciada, sobrestando-se os demais itens da pauta.
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=30786865&… 12/28
-
 **§ 2°** A votação da moção de censura será efetuada após facultada a palavra, por 15 (quinze) minutos, ao seu primeiro subscritor e, caso presente, ao Presidente ou a membro que se pretenda destituir.
 
 **§ 3°** Será considerada aprovada a moção de censura se obter voto favorável de 2/3 (dois terços) dos representantes presentes na Assembleia Geral, em votação pública.
@@ -544,8 +528,6 @@ III - a integra de cada uma das propostas votadas na Assembleia Geral, bem como 
 **§ 2°** No período de férias do cargo de Chefe do Poder Executivo, o Presidente do consórcio público poderá ser substituído pelo Vice-Presidente.
 
 **§ 3°** O afastamento do cargo de Chefe do Poder Executivo é impedimento para exercer os cargos da Presidência, enquanto perdurar a situação.
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=30786865&… 13/28
 
 **§ 4°** O Vice-Presidente, quando assumir o cargo de Presidente, será considerado como Presidente em exercício.
 
@@ -593,8 +575,6 @@ XII - promover todos os atos administrativos e operacionais necessários para o 
 
 #### CAPÍTULO XIII DO CONSELHO FISCAL
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=30786865&… 14/28
-
 **Art. 36.** O Conselho fiscal é composto por 3 (três) conselheiros titulares e 3 (três) suplentes, sendo Chefes dos Poderes Executivos eleitos pela assembleia geral, com mandato de 3 (três) anos.
 
 **§ 1°** Os membros do Conselho Fiscal somente poderão ser afastados de seus cargos mediante moção de censura aprovada por 2/3 (dois terços) de votos dos participantes da Assembleia Geral.
@@ -639,7 +619,7 @@ III - promover todos os atos administrativos e operacionais necessários para o 
 
 **Art. 40.** Para exercício das funções de Diretor Executivo, Diretor Administrativo e Diretor Financeiro serão exigidas formação profissional de nível superior e inscrição no órgão ou conselho regular da profissão, quando exigido, além de possuir conhecimento e experiência na área de atuação nos termos do Anexo I, do Protocolo de Intenções.
 
-Í https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=30786865&… 15/28
+Í
 
 #### CAPÍTULO XV DOS AGENTE PÚBLICOS
 
@@ -678,8 +658,6 @@ títulos, exceto os empregos de provimento em comissão, que serão de livre nom
 **§ 5°** Os empregados públicos do consórcio público, excetuados os empregos em comissão, poderão perceber, por ordem do Presidente do consórcio, adicionais e gratificações pelo exercício da função que esteja nos cargos de chefia, direção ou assessoramento, cujos valores serão estabelecidos por resoluções.
 
 **§ 6°** A gratificação pelo exercício de funções que sejam consideradas de chefia, direção ou assessoramento, no valor mensal de R$ 4.000,00 (quatro mil reais), poderá ser concedida aos empregados públicos do consórcio público ou agentes públicos cedidos, excetuados os empregos em comissão.
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=30786865&… 16/28
 
 **§ 7°** A gratificação pela mudança do local de trabalho, no valor mensal de R$ 1.000,00 (mil reais), de caráter indenizatório, poderá ser concedida aos empregados públicos do consórcio público ou agentes públicos cedidos, excetuados os empregos em comissão, que venham a residir em outra cidade daquela que originalmente desempenhavam suas funções, a pedido do consórcio público.
 
@@ -731,8 +709,6 @@ VIII - vale transporte.
 
 **§ 1°** O auxílio alimentação previsto no inciso VII deste artigo poderá ser concedido na forma de vale-alimentação ou vale-refeição, de acordo com a opção do empregado público, no valor máximo mensal de R$ 970,00
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=30786865&… 17/28
-
 (novecentos e setenta reais), reajustados anualmente na mesma data e no mesmo índice previsto no artigo 43, § 3°, do Protocolo de Intenções.
 
 **§ 2°** O estatuto preverá as formas de concessão e outras vantagens a serem concedidas aos empregados públicos, sejam indenizações ou auxílios pecuniários.
@@ -776,8 +752,6 @@ XII - o foro e o modo amigável de solução das controvérsias contratuais; e
 XIII - demais cláusulas previstas na Lei Federal n. 11.107/2005 e seu regulamento.
 
 **§ 4°** No caso de a prestação de serviços ser operada por transferência total ou parcial de encargos, serviços, pessoal e bens essenciais à continuidade dos serviços transferidos, também são necessárias as cláusulas que estabeleçam:
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=30786865&… 18/28
 
 I - os encargos transferidos e a responsabilidade subsidiária da entidade que os transferiu;
 
@@ -827,7 +801,7 @@ VIII - os direitos e obrigações das partes;
 
 IX - a garantia do direito do exercício de fiscalização da execução do contrato de rateio pelas partes, pelos entes consorciados pelos órgãos de controle interno e externo e pela sociedade civil;
 
-X - o direito do consórcio público e dos entes consorciados, isolados ou conjuntamente, como partes legítimas, de exigir o cumprimento das obrigações previstas no contrato de rateio; e https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=30786865&… 19/28
+X - o direito do consórcio público e dos entes consorciados, isolados ou conjuntamente, como partes legítimas, de exigir o cumprimento das obrigações previstas no contrato de rateio; e
 
 XI - demais condições previstas na Lei Federal n. 11.107/2005 e seu regulamento.
 
@@ -869,9 +843,7 @@ II - pelos bens e direitos que lhe forem transferidos por entidades públicas ou
 
 **Art. 57.** A gestão pública compartilhada poderá ser administrativa, financeira, operacional e jurídica de outros consórcios públicos, por meio de cooperação técnica.
 
-**Parágrafo único.** Na gestão pública compartilhada, é permitida a atuação conjunta para realização de programas, projetos e serviços com outros consórcios públicos, bem como compartilhamento de bens móveis e imóveis, estruturas, mobiliários, cessão ou disponibilização de agentes públicos, assessoramentos técnicos, administrativos, https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=30786865&… 20/28
-
-financeiros, operacionais e jurídicos, como também para a realização e custeio de eventos, congressos, cursos, palestras, treinamentos, entre outros.
+**Parágrafo único.** Na gestão pública compartilhada, é permitida a atuação conjunta para realização de programas, projetos e serviços com outros consórcios públicos, bem como compartilhamento de bens móveis e imóveis, estruturas, mobiliários, cessão ou disponibilização de agentes públicos, assessoramentos técnicos, administrativos, financeiros, operacionais e jurídicos, como também para a realização e custeio de eventos, congressos, cursos, palestras, treinamentos, entre outros.
 
 #### CAPÍTULO XVIII DA EXECUÇÃO DAS RECEITAS E DAS DESPESAS
 
@@ -921,9 +893,7 @@ IV - na forma do respectivo contrato de rateio.
 
 **§ 3°** Os entes públicos incumbidos da gestão do consórcio público não responderão pessoalmente pelas obrigações contraídas pelo consórcio público, mas responderão pelos atos praticados em desconformidade com a lei ou com as disposições do estatuto.
 
-**§ 4°** O consórcio público estará sujeito à fiscalização contábil, operacional e patrimonial pelo Tribunal de Contas competente a fim de apreciar as contas do Chefe do Poder Executivo representante legal do consórcio público, inclusive quanto à legalidade, legitimidade e economicidade das despesas, atos, contratos e renúncia de receitas, sem https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=30786865&… 21/28
-
-prejuízo do controle externo a ser exercido em razão de cada um dos contratos que os entes da federação consorciados vierem a celebrar com o consórcio público.
+**§ 4°** O consórcio público estará sujeito à fiscalização contábil, operacional e patrimonial pelo Tribunal de Contas competente a fim de apreciar as contas do Chefe do Poder Executivo representante legal do consórcio público, inclusive quanto à legalidade, legitimidade e economicidade das despesas, atos, contratos e renúncia de receitas, sem prejuízo do controle externo a ser exercido em razão de cada um dos contratos que os entes da federação consorciados vierem a celebrar com o consórcio público.
 
 **§ 5°** Com o objetivo de receber transferência de recursos ou realizar atividades e serviços de interesse público, o consórcio público fica autorizado a celebrar convênios com entidades governamentais ou privadas, nacionais ou estrangeiras.
 
@@ -967,8 +937,6 @@ IV - a não ratificação por lei de alterações do protocolo de intenções no
 
 #### CAPÍTULO XX DA ALTERAÇÃO E DA EXTINÇÃO DO CONSÓRCIO PÚBLICO
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=30786865&… 22/28
-
 **Art. 62.** A extinção de contrato de consórcio público dependerá de instrumento aprovado pela Assembleia Geral, autorizado ou ratificado mediante lei por todos os entes consorciados.
 
 **§ 1°** Os bens, direitos, encargos e obrigações decorrentes da gestão associada de serviços públicos serão atribuídos aos titulares dos respectivos serviços, sendo que os demais bens, mediante deliberação da Assembleia Geral, serão alienados, se possível, e seus produtos rateados em cotas partes iguais aos consorciados.
@@ -1011,7 +979,7 @@ IV - eficiência, o que exigirá que todas as decisões do consórcio público t
 
 **§ 4°** As vantagens, os salários e os adicionais previstos aos empregados públicos no Protocolo de Intenções serão devidos a partir do mês subsequente a conversão deste em contrato de consórcio público.
 
-**§ 5°** Não será aplicada a revisão geral anual prevista no §3º do artigo 43 do Protocolo de Intenções no ano de 2022. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=30786865&… 23/28
+**§ 5°** Não será aplicada a revisão geral anual prevista no §3º do artigo 43 do Protocolo de Intenções no ano de 2022.
 
 **Art. 70.** Os casos omissos serão resolvidos pela Assembleia Geral, observando-se os princípios da legislação aplicável aos consórcios públicos e a administração pública em geral.
 
@@ -1072,8 +1040,6 @@ Município de São Francisco do Guaporé
 Prefeito Cornelio Duarte de Carvalho
 
 Município de São Miguel do Guaporé
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=30786865&… 24/28
 
 Prefeito Armando Bernardo Da Silva
 
@@ -1137,7 +1103,7 @@ Município de Vale do Paraíso
 
 ANEXO II QUADRO DE EMPREGADOS PÚBLICOS E OUTRAS PROVIDÊNCIAS
 
-**Art. 1°** Os empregados públicos do CINDERONDÔNIA serão sujeitos ao regime jurídico da Consolidação das Leis do Trabalho - CLT, em consonância ao art. 4°, inciso IX, da Lei n° 11.107/05, e deverão atender a todas as demandas previstas no Protocolo de Intenções; https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=30786865&… 25/28
+**Art. 1°** Os empregados públicos do CINDERONDÔNIA serão sujeitos ao regime jurídico da Consolidação das Leis do Trabalho - CLT, em consonância ao art. 4°, inciso IX, da Lei n° 11.107/05, e deverão atender a todas as demandas previstas no Protocolo de Intenções;
 
 **§ 1°** O quadro de pessoal do CINDERONDÔNIA será integrado pelos empregados públicos lotados na Diretoria Executiva, coordenações, gerências e apoio, com atuação em nível de gerência e execução programática, tendo o perfil, as atribuições, os direitos e os deveres definidos em estatuto social e regimento interno.
 
@@ -1167,22 +1133,12 @@ ANEXO II QUADRO DE EMPREGADOS PÚBLICOS E OUTRAS PROVIDÊNCIAS
 
 I - Cargo em Comissão Denominação/cargo Quant. Jornada Valor Provimento escolaridade Superior Diretor Executivo 1 40h 21.000,00 Comissão Completo Diretor Superior 1 40h 16.000,00 Comissão Administrativo Completo Superior Diretor Financeiro 1 40h 16.000,00 Comissão Completo
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=30786865&… 26/28
-
 Diretor Jurídico 1 40h 16.000,00 Comissão Superior Completo Superior Procurador Chefe 1 40h 16.000,00 Comissão Completo Superior Controlador Geral 1 40h 16.000,00 Comissão Completo Coordenador de Superior 1 40h 14.000,00 Comissão Compras Completo Coordenador de Superior Comunicação e 1 40h 14.000,00 Comissão Completo Imprensa Coordenador de Superior 1 40h 14.000,00 Comissão Infraestrutura Completo Coordenador de Superior 1 40h 14.000,00 Comissão Arquitetura Completo Coordenador de Superior 1 40h 14.000,00 Comissão Engenharia Civil Completo Coordenador de Superior Eficiência 1 40h 14.000,00 Comissão Completo Energética Coordenador de Superior Desenvolvimento 1 40h 14.000,00 Comissão Completo Local Coordenador de Superior 1 40h 14.000,00 Comissão Tecnologia Completo Coordenador de Superior 2 40h 14.000,00 Comissão Projetos Completo Gerente Administrativo e 1 40h 8.000,00 Comissão Médio Financeiro Gerente de Infraestrutura 1 40h 8.000,00 Comissão Médio Asfáltica Gerente de Compras 1 40h 8.000,00 Comissão Médio Gerente de Captação 1 40h 8.000,00 Comissão Médio de Recurso Gerente Operacional 1 40h 8.000,00 Comissão Médio Superior Gerente Contábil 1 40h 8.000,00 Comissão Completo Chefe de Superior 6 40h 6.000,00 Comissão Departamento Completo Superior Assessor Jurídico 3 40h 5.000,00 Comissão Completo Assessor de Superior 10 40h 4.500,00 Comissão Assuntos Estratégico Completo Técnico Superior 10 40h 4.000,00 Comissão Administrativo Completo Auxiliar Serviços Superior 4 40h 3.000,00 Comissão Gerais Completo
 
 II - Cargos de Emprego Público
 
 Denominação/cargo quant. jornada valor provimento escolaridade Emprego Superior Contador 2 40h 8.000,00 Público Completo Emprego Superior Controlador 2 40h 8.000,00 Público Completo
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=30786865&… 27/28
-
 Engenheiro Civil 15 40h 10.908,00 Emprego Superior Público Completo Emprego Superior Engenheiro Mecânico 2 40h 10.908,00 Público Completo Emprego Superior Arquiteto Urbanista 15 40h 10.908,00 Público Completo Emprego Superior Engenheiro Eletricista 5 40h 10.908,00 Público Completo Emprego Superior Geólogo 2 40h 10.908,00 Público Completo Emprego Eletrotécnico 3 40h 4.600,00 Técnico Público Emprego Superior Analista Processual 4 40h 5.000,00 Público Completo Emprego Superior Desenhista 30 40h 4.500,00 Público Incompleto Emprego Agente Operacional 10 40h 4.500,00 ensino médio Público Emprego Superior Técnico Administrativo 10 40h 4.000,00 Público Incompleto Emprego Motorista 3 40h 3.000,00 ensino médio Público Auxiliar de Serviços Emprego 5 40h 3.500,00 ensino médio Gerais Público Emprego Recepcionista/Secretária 3 40h 3.000,00 ensino médio Público
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 19/07/2022, às 11:04, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0030557641 e o código CRC D2856FD3.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.070035/2022-80 SEI nº 0030557641
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=30786865&… 28/28

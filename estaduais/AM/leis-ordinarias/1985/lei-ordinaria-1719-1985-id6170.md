@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.719, de 07 de novembro de 1985
 
-PODER LEGISLATIVO
-
 LEI Nº 1719 de 07/11/1985
 
 DISPÕE sobre o Quadro de Pessoal Estatutário do Gabinete do Vice-Governador e dá outras providências.

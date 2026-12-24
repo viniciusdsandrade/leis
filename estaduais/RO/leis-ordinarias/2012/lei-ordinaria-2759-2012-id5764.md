@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 2.759, de 05 de junho de 2012
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEIN. 2.759 , DE 05 DE JUNHO DE 2012.
 
 Altera a denominação dos Jogos Escolares no Estado de Rondônia - JOER instituídos pela Lei n° 2.028, de 10 de março de 2009.

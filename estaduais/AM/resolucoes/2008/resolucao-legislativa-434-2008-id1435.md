@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 434, de 14 de maio de 2008
 
-PODER LEGISLATIVO
-
 RESOLUÇÃO LEGISLATIVA Nº 434/2008 de 14/05/2008
 
 Ementa: MODIFICA os dispositivos que especifica da Resolução Legislativa nº 312, de 31 de outubro de 2001 - Regimento Interno da Assembléia Legislativa - e dá outras providências.

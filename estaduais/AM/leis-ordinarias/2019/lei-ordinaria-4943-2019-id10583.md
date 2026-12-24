@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.943, de 04 de outubro de 2019
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 4.943, DE 4 DE OUTUBRO DE 2019.
 
 DISPÕE sobre a Semana do Empreendedorismo ao Cooperativismo nas escolas da rede pública do Estado do Amazonas.
@@ -30,5 +28,3 @@ DECRETA:
 **Art. 2.º** A Semana do Empreendedorismo Cooperativista nas escolas fará parte do calendário escolar anual, com duração de uma semana e poderá ser aberta para os pais dos alunos, comunidade e empresas locais.
 
 **Art. 3.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

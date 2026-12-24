@@ -15,8 +15,6 @@ baixado_em: 2026-10-15
 
 ----
 
-Assembleia Legislativa do Estado de Rondônia.
-
 DECRETO LEGISLATIVO N° 448, DE 7 DE NOVEMBRO DE 2012.
 
 Concede Título Honorífico de Cidadão do Estado de Rondônia ao Senhor Edson Modro.

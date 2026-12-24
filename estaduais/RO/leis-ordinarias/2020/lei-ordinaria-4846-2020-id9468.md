@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 171 Disponibilização: 03/09/2020 Publicação: 02/09/2020
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 4.846, DE 2 DE SETEMBRO DE 2020.
 
 Dispõe sobre a destinação de contribuições a Serviços Sociais Autônomos, Organizações Sociais, Organizações Sociais de Interesse Público, Organizações da Sociedade Civil e Fundações Privadas.
@@ -43,8 +41,6 @@ II - termo: qualquer ajuste convergente de interesses realizado, por exemplo, at
 
 **Parágrafo único.** É considerada adimplente a entidade beneficiada que tenha certidão positiva com efeito de negativa.
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=14900122&in… 1/2
-
 **Art. 6°.** As entidades privadas beneficiadas com recursos públicos, a qualquer título, submeter-se-ão à fiscalização do Poder concedente através do envio de prestação de contas ao Órgão competente, com a finalidade de verificar o cumprimento de metas e objetivos constantes no Plano de Aplicação dos recursos.
 
 **Parágrafo único.** O prazo para prestação de contas dos recurso recebidos será tratado no respectivo termo.
@@ -55,10 +51,4 @@ Palácio do Governo do Estado de Rondônia, em 2 de setembro de 2020, 132° da R
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 02/09/2020, às 18:51, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0013305828 e o código CRC CD745D63.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0026.211390/2020-13 SEI nº 0013305828
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=14900122&in… 2/2
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 02/09/2020, às 18:51, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.

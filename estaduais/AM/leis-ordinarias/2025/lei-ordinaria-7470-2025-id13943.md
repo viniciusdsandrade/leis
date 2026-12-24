@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.470, de 28 de abril de 2025
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.470, DE 28 DE ABRIL DE 2025.
 
 ALTERA, na forma que especifica, a Lei n.º 4.748 de 2019, que “DISPÕE sobre a vacinação domiciliar às pessoas com deficiência motora, multideficiência profunda com dificuldade de locomoção, doenças incapacitantes e degenerativas, e dá outras providências.” para que as pessoas com Transtorno do Espectro Autista sejam incluídas.
@@ -28,5 +26,3 @@ DECRETA:
 **Art. 2º** Fica acrescido o inciso III ao art. 1º, com a seguinte redação: “III – pessoa com Transtorno do Espectro Autista: distúrbio do neurodesenvolvimento caracterizado por desenvolvimento atípico, manifestações comportamentais, déficits na comunicação e interação social, padrões de comportamentos repetitivos e estereotipados, podendo variar entre vários graus de intensidade.”
 
 **Art. 3º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

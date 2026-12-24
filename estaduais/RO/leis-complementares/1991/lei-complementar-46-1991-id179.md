@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 fe- \*•
 
-GOVERNADORIA
-
 LEI COMPLEMENTAR NQ 46 DE 12 DE JULHO DE 1991.
 
 Dispõe sobre a transformação da Superintendência de Desenvolvi mento Regional - SUDERON, em au tarquia, e dá outras providên cias.
@@ -84,8 +82,6 @@ DA ORGANIZAÇÃO E ESTRUTURA
 **Art. 3°** - A estrutura organizacional bá
 
 •/ - >
-
-GOVERNADORIA
 
 sica da Superintendência de Desenvolvimento Regional - SUDERON compreende:
 

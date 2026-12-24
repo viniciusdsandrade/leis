@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE RONDÔNIA ASSEMBLEIA LEGISLATIVA
-
 LEI N° 1642, DE 29 DE JUNHO DE 2006. Matéria vetada pelo Governador do Estado e mantido o texto pela Assembléia Legislativa, do Projeto de Lei que "Dispõe sobre a revisão geral da remuneração dos Servidores do Quadro Administrativo de Pessoal do Ministério Público do Estado de Rondônia, em observância ao disposto no artigo 22, da Lei Complementar n° 303, de 26 de julho de 2004i A Assembléia Legislativa do Estado de Rondônia manteve, e eu, Carlão de Oliveira, Presidente da Assembléia Legislativa, nos termos do § 7° do art. 42 da Constituição Estadual, promulgo a seguinte Lei:
 
 **Art. 1°.** Ficam reajustados em 5% (cinco por cento) o vencimento-básico e a vantagem pessoal que compõem a remuneração dos Servidores do Ministério Público do Estado de Rondônia, em razão do disposto no artigo 22 da Lei Complementar n° 303, de 26 de julho de 2004.

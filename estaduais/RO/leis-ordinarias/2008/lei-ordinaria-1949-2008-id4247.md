@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 1949, DE 28 DE AGOSTO DE 2008. Autoriza o Departamento Estadual de Trânsito - DETRAN, a realizar, através de convênio, transferência financeira para a Secretaria de Estado da Segurança, Defesa e Cidadania - SESDEC, até o montante de R$ 1.500.000,00, no corrente exercício, e o Poder Executivo a abrir crédito suplementar, no valor da transferência efetivada.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:

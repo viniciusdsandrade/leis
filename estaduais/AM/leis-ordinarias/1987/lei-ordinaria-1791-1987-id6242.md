@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.791, de 21 de agosto de 1987
 
-PODER LEGISLATIVO
-
 LEI Nº 1791 de 21/08/1987
 
 INTRODUZ alterações a Lei nº 1717, de 29 de outubro de 1985, que “REESTRUTURA o Quadro de Pessoal da Assembléia Legislativa do Estado”, e dá outras providências. (ERRATA - D.Of. nº 26.313 de 02.09.87).

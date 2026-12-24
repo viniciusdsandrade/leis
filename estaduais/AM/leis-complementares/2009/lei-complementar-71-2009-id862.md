@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 71, de 24 de dezembro de 2009
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI COMPLEMENTAR Nº 71/2009 de 24/12/2009
 
 Ementa: DISPÕE sobre a revisão de subsídio dos Magistrados do Estado do Amazonas.
@@ -32,5 +30,3 @@ II - 3,88% (três inteiros e oitenta e oito centésimos por cento), a partir de 
 **Art. 3º** - A implementação do disposto nesta lei observará o previsto no art. 169 da Constituição Federal e as normas pertinentes da Lei Complementar nº 101, de 04 de maio de 2000.
 
 **Art. 4º** - Esta lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

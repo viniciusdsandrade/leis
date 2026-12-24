@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.483, de 15 de julho de 2026
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 Lei nº 8.483, DE 15 DE JULHO DE 2026.
 
 DISPÕE sobre o atendimento prioritário para usuários com suspeita de infecção pelo vírus Monkeypox (Mpox) nas unidades prestadoras de serviços de saúde no âmbito do Estado do Amazonas e dá outras providências.
@@ -46,5 +44,3 @@ III – encaminhamento rápido para unidades de referência, se for o caso.
 **Art. 7º** O Poder Executivo poderá regulamentar a presente Lei em todos os aspectos necessários à sua efetiva aplicação.
 
 **Art. 8º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

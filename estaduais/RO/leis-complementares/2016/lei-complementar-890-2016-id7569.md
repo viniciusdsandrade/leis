@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI COMPLEMENTAR N. 890 , DE 4 DE JULHO DE 2016. Acrescenta a Área de Apoio na descrição das atividades do cargo de Auxiliar de Serviços Gerais, constante da Lei Complementar n° 529, de 10 de novembro de 2009, que "Institui o Plano de Carreira, Cargos e Remuneração dos Servidores do Departamento de Estradas de Rodagem do Estado de Rondônia - DER/ROại
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei Complementar:

@@ -15,8 +15,6 @@ baixado_em: 2026-10-15
 
 "
 
-Assembleia Legislativa do Estado de Rondônia
-
 DECRETO LEGISLATIVO N° 650, DE 4 DE OUTUBRO DE 2016.
 
 Concede Medalha do Mérito Legislativo ao 1° Tenente da Polícia Militar do Estado do Mato Grosso, Wesley Lojor da Costa.

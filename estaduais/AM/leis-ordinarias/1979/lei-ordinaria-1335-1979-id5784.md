@@ -13,10 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.335, de 16 de julho de 1979
 
-PODER LEGISLATIVO
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 1335 de 13/07/1979
 
 CRIA o INSTITUTO DE TERRAS DO AMAZONAS – ITERAM – e dá outras providências.

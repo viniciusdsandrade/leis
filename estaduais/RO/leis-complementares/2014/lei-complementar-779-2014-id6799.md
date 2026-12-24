@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI COMPLEMENTAR N. 779 , DE 16 DE JUNHO DE 2014. Altera o artigo 35 da Lei Complementar n° 578, de 1º de junho de 2010, que "Dispõe sobre a criação do Quadro de Magistério Público Indígena do Estado de Rondônia, da carreira de Professor Indígena e da carreira de Técnico Administrativo Educacional Nível 1 e Técnico Administrativo Educacional Nível 3, na forma que indicaiằ
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei Complementar:

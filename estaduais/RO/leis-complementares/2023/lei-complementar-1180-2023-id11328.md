@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 49 Disponibilização: 15/03/2023 Publicação: 15/03/2023
 
-GOVERNADORIA - CASA CIVIL
-
 LEI COMPLEMENTAR N° 1.180, DE 14 DE MARÇO DE 2023. Altera, acresce e revoga dispositivos da Lei Complementar n° 965, de 20 de dezembro de 2017, revoga dispositivos das Lei Complementares n° 215, de 19 de julho de 1999, n° 826, de 9 de julho de 2015, n° 908, de 6 de dezembro de 2016 e revoga a Lei Complementar n° 1.013, de 28 de janeiro de 2019, e dá outras providências.
 
 O VICE-GOVERNADOR, no exercício do cargo de GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei Complementar:
@@ -788,7 +786,3 @@ Seção de Arquivo; Eletricista; Mecânico de Veículo Leve; Motorista de Veícu
 Fiscal de Transporte; Chefe Regional de Posto de Pesagem; Agente em Atividades Administrativas; Agente de Serviços R$ 11 Técnicos; Desenhista; 30% a 100% 1.318,96 Técnico em Informática; Técnico em Contabilidade; Chefe de Equipe Administrativa e Chefe de Pátio. Auxiliar Administrativo e 12 Auxiliar de Serviços 30% a 100% R$ 900,00 Técnicos. Auxiliar de Serviços Gerais; Agente de Portaria 13 30% a 100% R$ 850,00 (vigilante); Vigilante e Faxineiro. ” (NR)
 
 Documento assinado eletronicamente por Sérgio Gonçalves da Silva, Vice Governador, em 15/03/2023, às 00:58, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0036565007 e o código CRC 0BCB7F7B.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0005.000816/2023-98 SEI nº 0036565007

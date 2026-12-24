@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.217, de 11 de setembro de 2003
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 1217 ,DE 11 DE SETEMBRO DE 2003.
 
 Altera e acrescenta dispositivos ao artigo 5o, da Lei n° 729, de 14 de julho de 1997.

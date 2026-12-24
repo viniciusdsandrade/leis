@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 233, de 01 de dezembro de 2022
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI COMPLEMENTAR N. 233, DE 1º DE DEZEMBRO DE 2022.
 
 ALTERA o § 3º do artigo 127 da Lei Complementar nº 17, de 23 de janeiro de 1997, para adequá-lo à redação do § 1º do art. 253 da
@@ -30,5 +28,3 @@ DECRETA:
 **§ 3º** O Presidente e os demais membros da Turma fazem jus a uma gratificação de 20% (vinte por cento) sobre o subsídio.
 
 **Art. 2º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.477, de 27 de maio de 2021
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.477, DE 27 DE MAIO DE 2021.
 
 DISPÕE sobre a prestação de auxílio às pessoas com deficiência ou mobilidade reduzida nos estabelecimentos comerciais.
@@ -44,5 +42,3 @@ VI – empacotar as mercadorias e colocá-las à disposição para condução po
 **Art. 4.º** O não atendimento do previsto nesta Lei sujeitará o responsável ao pagamento de multa nos termos do Código de Defesa do Consumidor.
 
 **Art. 5.º** Esta Lei entra em vigor após decorridos 60 (sessenta) dias da data de sua publicação oficial.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

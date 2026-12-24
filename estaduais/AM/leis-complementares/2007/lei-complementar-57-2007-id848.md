@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 57, de 13 de novembro de 2007
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI COMPLEMENTAR Nº 57/2007 de 13/11/2007
 
 Ementa: ALTERA, na forma que especifica, a Lei Complementar n.° 53, de 05 de junho de 2007, e dá outras providências.
@@ -28,5 +26,3 @@ Texto:
 **§ 3.°** Havendo inequívoca constatação de excedente dos recursos previstos no caput deste artigo, estes poderão ser aplicados em outras Unidades e em suas respectivas áreas de entorno e na gestão do SEUC."
 
 **Art. 2.°** Revogado o artigo 69 da Lei Complementar n.° 53, de 05 de junho de 2007 e as demais disposições em contrário, esta lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

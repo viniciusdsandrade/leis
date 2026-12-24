@@ -16,8 +16,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI COMPLEMENTAR N° 569, DE 29 DE MARÇO DE 2010. Torna sem efeito incorporações aos vencimentos básicos dos servidores efetivos da Assembleia Legislativa, repristina e altera dispositivos da Lei Complementar n° 326, de 2005, e revoga dispositivo da Lei Complementar n° 531, de 2009.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei Complementar:

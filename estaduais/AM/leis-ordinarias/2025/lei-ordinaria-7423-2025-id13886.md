@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.423, de 24 de março de 2025
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.423, DE 24 DE MARÇO DE 2025.
 
 INSTITUI o Dia S de valorização e reconhecimento do Sistema Fecomércio/SESC/SENAC e Sindicatos Filiados à Federação do Comércio de Bens, Serviços e Turismo.
@@ -31,5 +29,3 @@ DECRETA:
 **Art. 3º** O Poder Público Estadual poderá promover atividades, eventos e campanhas educativas alusivas ao Dia S, em parceria com o Sistema Fecomércio/SESC/SENAC e Sindicatos Filiados à Federação do Comércio de Bens, Serviços e Turismo do Estado do Amazonas (Fecomércio-AM)”, visando ampliar o conhecimento sobre a atuação dessas instituições e sua relevância para a comunidade.
 
 **Art. 4º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

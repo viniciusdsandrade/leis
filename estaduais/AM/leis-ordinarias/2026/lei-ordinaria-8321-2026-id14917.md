@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.321, de 25 de maio de 2026
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 8.321, DE 25 DE MAIO DE 2026.
 
 CONCEDE ao servidor efetivo ou comissionado dos órgãos do Poder Judiciário do Estado do Amazonas o direito ao afastamento do serviço por 01 (um) dia durante o ano, na data de seu aniversário natalício.
@@ -30,5 +28,3 @@ DECRETA:
 **Art. 2º** A concessão do afastamento previsto nesta Lei ocorrerá, na forma regulamentar, mediante requerimento prévio do servidor, sem qualquer prejuízo de remuneração ou necessidade de compensação de jornada.
 
 **Art. 3º** Esta Lei entra em vigor na data de sua publicação, produzindo efeitos a contar de 1º de janeiro de 2026.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

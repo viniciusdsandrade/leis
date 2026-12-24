@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.691, de 15 de julho de 1985
 
-PODER LEGISLATIVO
-
 LEI Nº 1691 de 15/07/1985
 
 DISPÕE sobre o Sistema de Saúde do Estado do Amazonas e aprova a Legislação básica sobre promoção proteção e recuperação da Saúde. (ERRATA – D.Of. nº 25. 831de 17.09.85). (ERRATA – D.Of. nº 25.837 de 25.09.85).

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 196 Disponibilização: 17/10/2024 Publicação: 17/10/2024
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.890, DE 17 DE OUTUBRO DE 2024. Autoriza o Poder Executivo a abrir crédito adicional especial por anulação, até o valor de R$ 1.355.140,00, e cria ações em favor da unidade orçamentária Secretaria de Estado de Patrimônio e Regularização Fundiária - Sepat.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -50,7 +48,3 @@ Cria Ações na Lei n° 5.733, de 9 de janeiro de 2024 , e no Plano Plurianual d
 31.000 - Secretaria de Estado de Patrimônio e Regularização Fundiária - Unidade Orçamentária Sepat Programa 2119 - Meu Imóvel Legal Ação 2421 - Promover o Processo de Regularização Fundiária Rural Tipo de Ação Atividade Promover o processo de regularização fundiária em áreas rurais do Estado de Finalidade Rondônia Modo de Execução Regularizar e titular os imóveis rurais no Estado de Rondônia Função 16 - Habitação Subfunção 481 - Habitação Rural Forma de Direta Implementação Esfera Fiscal Glebas federais após liberação para o estado e áreas rurais no estado de Descrição do Produto Rondônia Unidade de Medida Unidade Tipo de Meta Física Acumulativo Programa 2160 - Georreferenciamento Ação 4064 - Promover o Georreferenciamento de Imóveis Rurais Tipo da Ação Atividade Promover o processo de Georreferenciamento em áreas rurais do Estado de Finalidade Rondônia Conforme Lei Federal n° 10.267, de 28 de agosto de 2001, e Manual Modo de Execução Técnico para o Georreferenciamento de Imóveis Rurais. Função 16 - Habitação Subfunção 481 - Habitação Rural Forma Direta de Implementação Esfera Fiscal Descrição do Produto Georreferenciamento de Imóveis Rurais e Unidades de Conservação Unidade de Medida Unidade Tipo de Meta Física Acumulativo
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 17/10/2024, às 15:19, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0053850989 e o código CRC E75152BA.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.000237/2024-79 SEI nº 0053850989

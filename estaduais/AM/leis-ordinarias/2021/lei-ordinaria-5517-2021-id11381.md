@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.517, de 30 de junho de 2021
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.517, DE 30 DE JUNHO DE 2021.
 
 OBRIGA os estabelecimentos bancários, situados no âmbito do Estado do Amazonas, a divulgar aos consumidores o direito de contratação das contas dos tipos corrente, poupança e digital sem a cobrança de tarifa e com rol de serviços essenciais.
@@ -32,5 +30,3 @@ DECRETA:
 **Parágrafo único.** A multa deverá ser revestida ao Fundo Estadual de Defesa do Consumidor - FUNDECON.
 
 **Art. 3.º** Esta Lei entra em vigor após decorridos 60 (sessenta) dias de sua publicação oficial.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.376, de 06 de janeiro de 2021
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.376, DE 6 DE JANEIRO DE 2021.
 
 DISPÕE sobre o incentivo à doação de plasma sanguíneo por cidadãos curados do novo coronavírus, Covid- 19, no âmbito do Estado do Amazonas.
@@ -30,5 +28,3 @@ DECRETA:
 **Art. 2.º** Deverão ser observados os requisitos necessários, determinados pela Agência Nacional de Vigilância Sanitária – ANVISA, para a realização da doação de plasma sanguíneo.
 
 **Art. 3.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

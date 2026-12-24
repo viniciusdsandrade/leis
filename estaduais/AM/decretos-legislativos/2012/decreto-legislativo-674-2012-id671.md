@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 674, de 26 de novembro de 2012
 
-PODER LEGISLATIVO
-
 DECRETO LEGISLATIVO Nº 674 de 26/11/2012 Ementa:
 
 APROVA os nomes indicados para comporem o Conselho Estadual das Cidades do Amazonas - CONCIDADES/AM, pelos Órgãos e Entidades com representação no Colegiado.

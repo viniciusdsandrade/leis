@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 1520, DE 31 DE AGOSTO DE 2005. Autoriza o Poder Executivo a abrir crédito suplementar até o montante de R$ 1.253.000,00 e criar elementos de despesas, em favor da Fundação de Assistência Social do Estado de Rondônia - FASER, da Secretaria de Estado da Segurança, Defesa e Cidadania - SESDEC e da Agência de Defesa Sanitária Agrosilvopastoril do Estado de Rondônia - IDARON.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:

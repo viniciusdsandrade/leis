@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.032, de 02 de maio de 1991
 
-PODER LEGISLATIVO
-
 LEI Nº 2032 de 02/05/1991
 
 DISPÕE sobre a reorganização da Administração do Estado e dá outras providências (\*) Reproduzida no D.Of. nº 27.224 de 03.06.91.

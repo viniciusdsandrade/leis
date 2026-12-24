@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.267, de 02 de dezembro de 2015
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 4267 de 02/12/2015
 
 ALTERA, na forma que especifica, a Lei n. 3.584, de 29 de dezembro de 2010.
@@ -28,5 +26,3 @@ ALTERA, na forma que especifica, a Lei n. 3.584, de 29 de dezembro de 2010.
 **Art. 2.º** A Casa Civil promoverá a republicação da Lei n. 3.584, de 29 de dezembro de 2010, em face das alterações promovidas pelo presente diploma legal.
 
 **Art. 3.º** Revogadas as disposições em contrário, esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

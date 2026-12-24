@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.700, de 19 de dezembro de 2001
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2700 de 19/12/2001
 
 AUTORIZA o Poder Executivo a utilizar os recursos provenientes de royalties e participação especial na capitalização de fundo de natureza previdenciária e/ou no pagamento de dívidas para com a União, bem como alienar ou ceder os respectivos direitos creditórios, e dá outras providências.
@@ -30,5 +28,3 @@ DECRETA:
 **Parágrafo único.** Os recursos originários da alienação ou cessão dos direitos creditórios serão destinados exclusivamente para atender os objetivos previstos no art. 1º desta Lei.
 
 **Art. 3.º** Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

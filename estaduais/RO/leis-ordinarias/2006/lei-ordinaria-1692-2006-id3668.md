@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 1692, DE 27 DE DEZEMBRO DE 2006. Autoriza o Poder Executivo a abrir crédito adicional suplementar para atender, exclusivamente, despesas com pessoal e encargos sociais, auxílios transporte, fardamento, alimentação e saúde, até o montante de R$ 135.706.683,00, bem como às despesas com transferências aos Municípios, pagamento da amortização da dívida fundada interna e a formação do patrimônio do servidor público - PASEP, até o montante de R$ 70.162.030,00.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:

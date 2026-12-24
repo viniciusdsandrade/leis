@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.824, de 22 de março de 2022
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.824, DE 22 DE MARÇO DE 2022.
 
 DISPÕE sobre a obrigatoriedade de inserção da informação do tipo sanguíneo e do fator Rh na emissão da Declaração de Nascido Vivo (DNV) expedida por hospitais e maternidades públicas e particulares do Estado do Amazonas.

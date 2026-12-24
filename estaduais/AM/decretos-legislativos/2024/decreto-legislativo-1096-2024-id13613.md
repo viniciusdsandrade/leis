@@ -14,8 +14,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 1.096, de 28 de novembro de 2024
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO Nº 1.096, DE 28 DE NOVEMBRO DE 2024.
 
 APROVA a recondução do nome que especifica para composição do Conselho Permanente de Justificação do Corpo de Bombeiros Militar do Estado do Amazonas.
@@ -27,5 +25,3 @@ DECRETO LEGISLATIVO:
 **Art. 1º** Fica aprovada a recondução do nome do Capitão QOABM Edino dos Santos Correa, na função de 1º membro do Conselho Permanente de Justificação do Corpo de Bombeiros Militar do Estado do Amazonas.
 
 **Art. 2º** Este Decreto Legislativo entra em vigor na data de sua publicação, retroagindo seus efeitos a 13 de julho de 2024.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

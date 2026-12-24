@@ -16,8 +16,6 @@ baixado_em: 2026-10-15
 
 A\ltor2':iJ2.~~~~ML!l~O o.o.e JolQ
 
-Assembleia Legislativa do Estado de Rondônia
-
 DECRETO LEGISLATIVO N° 712, 31 DE AGOSTO DE 2017.
 
 Concede a Medalha do Mérito Legislativo a Irmã Lina Maria Am biel.

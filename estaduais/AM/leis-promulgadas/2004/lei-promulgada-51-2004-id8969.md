@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 51, de 23 de julho de 2004
 
-PODER LEGISLATIVO
-
 LEI PROMULGADA Nº 51 de 23/07/2004
 
 MODIFICA a Lei Complementar nº 01, de 30 de março de 1.990 (Lei Orgânica da Defensoria Pública do Estado) e dá outras providências.

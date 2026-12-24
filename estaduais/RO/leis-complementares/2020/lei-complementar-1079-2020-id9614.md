@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 250 Disponibilização: 28/12/2020 Publicação: 23/12/2020
 
-GOVERNADORIA - CASA CIVIL
-
 LEI COMPLEMENTAR N° 1.079, DE 23 DE DEZEMBRO DE 2020.
 
 Altera, acresce e revoga dispositivos da Lei Complementar n° 688, de 14 de novembro de 2012.
@@ -46,8 +44,6 @@ II - o interesse dos partícipes, em que seja preservada a qualidade dos serviç
 **Art. 5°** Terão direito a Gratificação de Bônus de Desempenho todos os servidores lotados e que executem os trabalhos no IPEM/RO, desde que:
 
 .......................................................................................................................................................................
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17225845&infra\_… 1/77
 
 **Art. 6°** A concessão de Gratificação de Bônus de Desempenho terá por base:
 
@@ -89,9 +85,7 @@ II - o resultado da avaliação de desempenho de cada servidor, aferido pela par
 
 **§ 1°** A gratificação que trata esta Lei Complementar objetiva o incentivo à melhoria de resultados dos trabalhos executados, à eficiência na prestação dos serviços de controle, execução das atividades de fiscalização e na eficácia das ações institucionais das políticas públicas no Estado de Rondônia.
 
-**§ 2°** A nomenclatura Gratificação de Bônus de Desempenho poderá ser substituída por outras terminologia similar, conforme a nomenclatura que o convênio estabeleça, sem prejuízo aos benefícios elencados https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17225845&infra\_… 2/77
-
-nesta Lei Complementar.
+**§ 2°** A nomenclatura Gratificação de Bônus de Desempenho poderá ser substituída por outras terminologia similar, conforme a nomenclatura que o convênio estabeleça, sem prejuízo aos benefícios elencados nesta Lei Complementar.
 
 **Art. 2°** .......................................................................................................................................................
 
@@ -137,9 +131,7 @@ Anexo Único.
 
 **§ 1°** A avaliação será processada na Ficha de Avaliação de Desempenho, que prevê os critérios de avaliação.
 
-**§ 2°** Concluída a avaliação, será encaminhada a pontuação da Gratificação de Bônus de Desempenho diretamente ao setor de Gestão de Pessoas do IPEM/RO, impreterivelmente até o segundo dia do mês https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17225845&infra\_… 3/77
-
-subsequente.
+**§ 2°** Concluída a avaliação, será encaminhada a pontuação da Gratificação de Bônus de Desempenho diretamente ao setor de Gestão de Pessoas do IPEM/RO, impreterivelmente até o segundo dia do mês subsequente.
 
 **§ 3°** A avaliação será realizada pela chefia imediata, a qual dará ciência do resultado ao servidor avaliado, para apresentação de eventual recurso, que será apreciado pelo Presidente do IPEM/RO.
 
@@ -177,8 +169,6 @@ IV - no período em que o servidor estiver de licença, elencadas na Lei Complem
 
 .......................................................................................................................................................................
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17225845&infra\_… 4/77
-
 **Art. 12.** .....................................................................................................................................................
 
 **Parágrafo único.** O servidor não fará jus à incorporação da Gratificação de Bônus de Desempenho para a aposentadoria, nem à percepção proporcional após aposentado.
@@ -211,7 +201,7 @@ https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web
 
 **Art. 6°** Ficam revogados os §§ 1°, 2° e 3° do art. 3°; os §§ 1°, 2° e 3° do art. 5°; §§ 1° e 2° do art. 7° e
 
-parágrafo único do art. 11 da Lei Complementar n° 688, de 2012. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17225845&infra\_… 5/77
+parágrafo único do art. 11 da Lei Complementar n° 688, de 2012.
 
 **Art. 7°** Esta Lei Complementar entra em vigor a partir de 1° de janeiro de 2021.
 
@@ -237,8 +227,6 @@ Desempenhar outras atividades compatíveis com o cargo e 07 2 as determinadas pe
 
 Promover assessoramento e assistência ao Presidente Geral, no desempenho de suas atribuições: e Transmitir, verbalmente ou por escrito, as ordens de despachos do 08 2 Presidente Geral, ou informações, aos demais setores do IPEM/RO; acompanhar nas reuniões, conferências e palestras;
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17225845&infra\_… 6/77
-
 10 Representar o Presidente Geral, quando for designado; 3
 
 Conduzir tarefas de caráter reservado e/ou confidencial 12 3 determinadas pela Presidência;
@@ -263,7 +251,7 @@ decretos, resoluções e outros atos que afetem o IPEM/RO;
 
 Na Ausência do Presidente: Requisitar a cessão ou devolver ao órgão de origem, funcionários estaduais e federais não integrantes do seu Quadro Próprio, observadas as diretrizes e normas do sistema de recursos humanos do Estado e complementadas pelas diretrizes e 22 normas da Autarquia quando da necessidade de 3 padronização de procedimentos, a critério do IPEM/RO;
 
-23 Na Ausência do Presidente: Determinar a instauração de 3 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17225845&infra\_… 7/77
+23 Na Ausência do Presidente: Determinar a instauração de 3
 
 processos administrativos disciplinares e sindicâncias;
 
@@ -287,9 +275,7 @@ Assinatura do Chefe Imediato
 
 Assinatura do Servidor
 
-FORMULÁRIO DE AVALIAÇÃO DE DESEMPENHO PESSOAL SERVIDOR: MATRÍCULA: CARGO: PROCURADOR AUTÁRQUICO LOTAÇÃO: IPEM/RO MÊS/ANO: DETALHAMENTO DAS ATIVIDADES Qtd. Procurador Nº Pontos Total EXERCIDAS PELO SERVIDOR Mensal (a) Autárquico 01 1 (a) Acompanhamento/Supervisão: SEI/SGI/SIAFEM; consulta de processos aptos a inscrição em dívida ativa;e consulta de empresa no site da Receita Federal; processos administrativos de multas,elaboração de pareceres, contrarrazões e reconsideração junto a Receita Federal; devedores; Conferências de autos de infrações realizados pelos Metrologistas; supervisão, escanear processo no sistema SIAFEM; Inscrever em divida ativa os créditos pendentes do INMETRO; Acompanhamento e supervisão https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17225845&infra\_… 8/77
-
-em consulta no SGI, de empresas com débito; dos dados do devedor, ciência, notificação, negativação e recobrança. memória de cálculos, parcelamento, em pareceres de auto de infração; reparcelamento e conversão em renda; devedores após pagamento de dívida ativa, para encaminhar ao cartório de protestos; orientação ou supervisão de Notificações, atos de retificações e/ou ratificações.
+FORMULÁRIO DE AVALIAÇÃO DE DESEMPENHO PESSOAL SERVIDOR: MATRÍCULA: CARGO: PROCURADOR AUTÁRQUICO LOTAÇÃO: IPEM/RO MÊS/ANO: DETALHAMENTO DAS ATIVIDADES Qtd. Procurador Nº Pontos Total EXERCIDAS PELO SERVIDOR Mensal (a) Autárquico 01 1 (a) Acompanhamento/Supervisão: SEI/SGI/SIAFEM; consulta de processos aptos a inscrição em dívida ativa;e consulta de empresa no site da Receita Federal; processos administrativos de multas,elaboração de pareceres, contrarrazões e reconsideração junto a Receita Federal; devedores; Conferências de autos de infrações realizados pelos Metrologistas; supervisão, escanear processo no sistema SIAFEM; Inscrever em divida ativa os créditos pendentes do INMETRO; Acompanhamento e supervisão em consulta no SGI, de empresas com débito; dos dados do devedor, ciência, notificação, negativação e recobrança. memória de cálculos, parcelamento, em pareceres de auto de infração; reparcelamento e conversão em renda; devedores após pagamento de dívida ativa, para encaminhar ao cartório de protestos; orientação ou supervisão de Notificações, atos de retificações e/ou ratificações.
 
 Elaboração: Minutas, convenio, contratos, pareceres, oficio, despachos, decretos, resoluções, instruções normativas e portarias projetos e anteprojetos de normas de interesse da Procuradoria Jurídica e da Autarquia; Despacho manifestação fundamental em processos administrativos para elaboração de pareceres ou adoção de outras providências e os expedientes para a propositura ou defesa de ações e feitos; mandando de segurança contra ato do Presidente Geral e Vice-Presidente; Formulação de Consultas ao TCE-RO ou órgão especializado, e Razões de 02 1 justificativas perante o TCE- RO; análise, supervisão ou orientação em atos referentes a editais e minutas de contratos para remessa à SUPEL-RO e CPL-IPEM; Elaborar respostas, manifestações, esclarecimentos e defesas ao Ministério Público Estadual e Federal; Emitir informações ou pareceres sobre matéria fiscal; e pareceres e aprovar as minutas dos contratos, convênios, termos aditivos, termos de denúncia, termos de rescisão, distratos, termos de acordo, termos de cooperação, termos de cessão de uso e outros instrumentos congêneres de interesse;
 
@@ -298,8 +284,6 @@ Recebimento: citações, intimações e notificações judiciais e extrajudiciai
 Organizar distribuir, supervisionar e coordenar os 04 Assessores na atuação nos diversos procedimentos 1 administrativos e judiciais SGI/SEI;
 
 Representar a Autarquia em juízo como autor, réu, assistente ou opoente, nas ações civis, criminais, na ação civil pública e nos processos especiais; em reuniões ou audiências quando designado ou convocado pelo Presidente Geral e Participação em Cursos, Seminários, Simpósios, Palestras, Conferências e Reuniões; em 05 2 Audiências Públicas; judiciais; Resposta à Consulta e Diligências Externas; Assessoria preventiva, orientação e auxílio aos setores do IPEM/RO sem manifestação expressa, auxilio formais ao INMETRO; Deslocamento para outra comarca ou Viagens a serviço para fora do Estado;
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17225845&infra\_… 9/77
 
 06 Coordenar: cobranças de créditos junto ao INMETRO; 3 Trabalhos Jurídicos - instrumentação de lei estadual; Execução Fiscal;
 
@@ -319,7 +303,7 @@ Petição Inicial em processos judiciais; Pedido de Revisão de Processo; Propos
 
 Supervisionar as laudas para publicação no Diário Oficial 14 do Estado, cuja realização e conferência da respectiva 2 publicação será de responsabilidade de servidor designado;
 
-15 Desempenhar outras atividades e correlatos e Prestar 2 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17225845&infra… 10/77
+15 Desempenhar outras atividades e correlatos e Prestar 2
 
 assistência aos Presidentes nos assuntos relacionados ao IPEM/RO e INMETRO/RO;
 
@@ -340,8 +324,6 @@ Assinatura do Chefe Imediato
 Assinatura do Servidor
 
 FORMULÁRIO DE AVALIAÇÃO DE DESEMPENHO PESSOAL SERVIDOR: MATRÍCULA: CARGO: ASSISTENTE JURÍDICO LOTAÇÃO: IPEM/RO MÊS/ANO: DETALHAMENTO DAS ATIVIDADES Assistente Qtd. Nº EXERCIDAS PELO Pontos Total Jurídico Mensal SERVIDOR 01 Atividades rotineiras: Prestar atendimento ao público 1 presencial ou remota; Elaborar, redigir, revisar, encaminhar e digitar documentos oficiais;Realizar atividade de digitação em geral; Cadastrar, recepcionar e tramitar processos e documentos nos sistemas, e fazer uso do SEI, SGI e suas variações,naquilo que seja necessário à execução de suas atividades; Proferir despachos nos processos submetidos a sua apreciação, quando for o caso; Manter planilhas de controles atualizadas e realizar arquivamentos de processos e
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17225845&infra… 11/77
 
 documentos em geral; Responder e-mails, Executar serviços de assistência aos coordenadores, gerentes, diretores e chefes; Auxiliar os metrologistas e Motoristas nas atividades administrativas se necessário;
 
@@ -367,8 +349,6 @@ Elaboração de Minutas de Relatórios periódicos para Controladoria Geral do E
 
 Viagens à serviço para outros Municípios ou Estados 11 3 quando necessário;
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17225845&infra… 12/77
-
 12 Exercer outras atividades correlatas; 2
 
 Cumprimentos do artigo 154 da Lei Complementar n° 68, de 9 de dezembro 1992, Regime Jurídico dos 13 Servidores Públicos Civis do Estado de Rondônia, das 1 Autarquias e das Fundações Públicas;
@@ -391,11 +371,7 @@ Transmitir, verbalmente ou por escrito, as ordens de 02 despachos dos Presidente
 
 Propor estratégias de atuação, acompanhar e buscar a 03 2 resolução dos assuntos de urgência;
 
-04 Supervisionar as atividades das Assessorias de Imprensa e Técnica e/ou Comunicólogo, quanto à relação pública,
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17225845&infra… 13/77
-
-assessoria de comunicação e publicidade, bem como assuntos técnicos do IPEM/RO;
+04 Supervisionar as atividades das Assessorias de Imprensa e Técnica e/ou Comunicólogo, quanto à relação pública, assessoria de comunicação e publicidade, bem como assuntos técnicos do IPEM/RO;
 
 Assistir ao Presidente Geral e Vice-Presidente nos andamentos da autarquia, reuniões, conferências e palestra, e auxiliar diretamente todos os setores administrativas do 05 1 IPEM/RO nos assuntos correlatos;
 
@@ -423,7 +399,7 @@ Subsidiar Presidência: Acompanhamento das GRU’s, 12 parcelamentos de cobranç
 
 Cumprimentos do Artigo 154 da Lei Complementar n° 68 de 09 de Dezembro 1992- Regime Jurídico dos Servidores Públicos Civis do Estado de Rondônia, das Autarquias e das 14 1 Fundações Públicas;
 
-15 Cumprimentos do Artigo 155 da Lei Complementar n° 68 de 09 de Dezembro 1992- Regime Jurídico dos Servidores Públicos Civis do Estado de Rondônia, das Autarquias e das 1 Fundações Públicas; https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17225845&infra… 14/77
+15 Cumprimentos do Artigo 155 da Lei Complementar n° 68 de 09 de Dezembro 1992- Regime Jurídico dos Servidores Públicos Civis do Estado de Rondônia, das Autarquias e das 1 Fundações Públicas;
 
 TOTAL:
 
@@ -443,7 +419,7 @@ Assistir, organizar e zelar pela segurança das 03 correspondências da Presidê
 
 Promover medidas necessárias ao fornecimento de transporte 04 1 ao Presidente;
 
-05 Conduzir tarefas de caráter reservado e/ou confidencial 3 determinadas pela Presidência; https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17225845&infra… 15/77
+05 Conduzir tarefas de caráter reservado e/ou confidencial 3 determinadas pela Presidência;
 
 Manter atualizado o cadastro de autoridades e 06 personalidades, bem como os arquivos e fichários referentes 1 a atividades do IPEM/RO e INMETRO;
 
@@ -469,11 +445,7 @@ Assinatura do Servidor
 
 FORMULÁRIO DE AVALIAÇÃO DE DESEMPENHO PESSOAL SERVIDOR: MATRÍCULA: CARGO: ASSESSOR TÉCNICO LOTAÇÃO: IPEM/RO MÊS/ANO: DETALHAMENTO DAS ATIVIDADES EXERCIDAS Qtd. Assessor Nº Pontos Total PELO SERVIDOR Mensal Técnico
 
-Atividades rotineiras: Prestar atendimento ao público
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17225845&infra… 16/77
-
-presencial ou remota; Elaborar, redigir, revisar, encaminhar e digitar documentos oficiais;Realizar atividade de digitação em geral; Cadastrar, recepcionar e tramitar processos e documentos nos sistemas, e fazer uso do SEI, SGI e suas variações,naquilo que seja necessário à execução de suas atividades; Proferir despachos nos processos submetidos a 01 sua apreciação, quando for o caso; Manter planilhas de 1 controles atualizadas e realizar arquivamentos de processos e documentos em geral; Responder e-mails, Executar serviços de assistência aos coordenadores, gerentes, diretores e chefes; Auxiliar os metrologistas e Motoristas nas atividades administrativas se necessário;
+Atividades rotineiras: Prestar atendimento ao público presencial ou remota; Elaborar, redigir, revisar, encaminhar e digitar documentos oficiais;Realizar atividade de digitação em geral; Cadastrar, recepcionar e tramitar processos e documentos nos sistemas, e fazer uso do SEI, SGI e suas variações,naquilo que seja necessário à execução de suas atividades; Proferir despachos nos processos submetidos a 01 sua apreciação, quando for o caso; Manter planilhas de 1 controles atualizadas e realizar arquivamentos de processos e documentos em geral; Responder e-mails, Executar serviços de assistência aos coordenadores, gerentes, diretores e chefes; Auxiliar os metrologistas e Motoristas nas atividades administrativas se necessário;
 
 Acompanhar e supervisionar o desenvolvimento dos projetos pertinentes ao Instituto assessorando o Chefe Imediato e 02 propor estratégias na tomada de decisões; 3
 
@@ -493,7 +465,7 @@ Cumprimentos do artigo 155 da Lei Complementar n° 68, de 9 de dezembro 1992, Re
 
 TOTAL:
 
-OBSERVAÇÃO E JUSTIFICATIVA: https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17225845&infra… 17/77
+OBSERVAÇÃO E JUSTIFICATIVA:
 
 Responsável pela conferência
 
@@ -514,8 +486,6 @@ auxiliar nos setores DIRAF, GECON, NDIAS, 03 CONTRATOS, NRH, NRM, PROJUR, CPL, G
 Aplicar sob supervisão e orientação, leis, regulamentos 05 referentes à administração geral e específica, em assuntos de pequena complexidade; 3
 
 Estudar processo de complexidade média relacionada com assuntos de caráter geral ou específico do órgão, preparando 06 expedientes que se fizerem necessários, sob orientação superior;
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17225845&infra… 18/77
 
 Acompanhar a legislação geral e específica e a jurisprudência administrativa ou judiciária, que se relacionam com 07 desempenho das atividades;
 
@@ -539,11 +509,7 @@ Assinatura do Chefe Imediato
 
 Assinatura do Servidor
 
-SERVIDOR: MATRÍCULA: CARGO: ASSISTENTE TÉCNICO II LOTAÇÃO: IPEM/RO MÊS/ANO: DETALHAMENTO DAS ATIVIDADES EXERCIDAS Qtd. Assistente Nº Pontos Total PELO SERVIDOR Mensal Técnico II 01 1 Atividades rotineiras: Prestar atendimento ao público presencial ou remota; Elaborar, redigir, revisar, encaminhar e digitar documentos oficiais;Realizar atividade de digitação em
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17225845&infra… 19/77
-
-geral; Cadastrar, recepcionar e tramitar processos e documentos nos sistemas, e fazer uso do SEI, SGI e suas variações,naquilo que seja necessário à execução de suas atividades; Proferir despachos nos processos submetidos a sua apreciação, quando for o caso; Manter planilhas de controles atualizadas e realizar arquivamentos de processos e documentos em geral; Responder e-mails; Executar serviços de assistência aos coordenadores, gerentes, diretores e chefes; Auxiliar os metrologistas e Motoristas nas atividades administrativas se necessário;
+SERVIDOR: MATRÍCULA: CARGO: ASSISTENTE TÉCNICO II LOTAÇÃO: IPEM/RO MÊS/ANO: DETALHAMENTO DAS ATIVIDADES EXERCIDAS Qtd. Assistente Nº Pontos Total PELO SERVIDOR Mensal Técnico II 01 1 Atividades rotineiras: Prestar atendimento ao público presencial ou remota; Elaborar, redigir, revisar, encaminhar e digitar documentos oficiais;Realizar atividade de digitação em geral; Cadastrar, recepcionar e tramitar processos e documentos nos sistemas, e fazer uso do SEI, SGI e suas variações,naquilo que seja necessário à execução de suas atividades; Proferir despachos nos processos submetidos a sua apreciação, quando for o caso; Manter planilhas de controles atualizadas e realizar arquivamentos de processos e documentos em geral; Responder e-mails; Executar serviços de assistência aos coordenadores, gerentes, diretores e chefes; Auxiliar os metrologistas e Motoristas nas atividades administrativas se necessário;
 
 Cadastrar, recepcionar e tramitar processos e documentos nos sistemas, e fazer uso do SEI, SGI e suas variações, naquilo 02 que seja necessário à execução de suas atividades;
 
@@ -565,7 +531,7 @@ Emitir relatórios mensal, com detalhamento necessário e
 
 suficiente, de suas atividades realizadas; 1
 
-Cumprimentos do artigo 154 da Lei Complementar n°68, de 9 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17225845&infra… 20/77
+Cumprimentos do artigo 154 da Lei Complementar n°68, de 9
 
 10 de dezembro 1992, Regime Jurídico dos Servidores Públicos 1 Civis do Estado de Rondônia, das Autarquias e das Fundações Públicas;
 
@@ -589,7 +555,7 @@ Criar mecanismos dentro de sua competência que visem a 03 inserção competitiv
 
 Participar de cursos de preparação, treinamento e 04 3 reciclagem para formação e aperfeiçoamento técnico;
 
-Emitir relatórios diários, com detalhamento necessário e https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17225845&infra… 21/77
+Emitir relatórios diários, com detalhamento necessário e
 
 05 suficiente, de suas atividades realizadas; e realizar 1 diariamente sincronização dos equipamentos;
 
@@ -605,7 +571,7 @@ Realizar os procedimentos obrigatórios Cronotacógrafo: Sigilo das informaçõe
 
 Fazer baixa/retirada de ensaios de cronotacógrafo para empresas permissionárias sempre que as mesmas solicitarem e Fazer leitura de fita/disco de ensaio de 11 cronotacógrafo para emissão de certificado definitivo de 1 cronotacógrafo;
 
-Realizar os procedimentos obrigatórios Instrumento de Pesagem Não Automático: Sigilo das informações e fiscalizações; preencher corretamente os dados do https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17225845&infra… 22/77
+Realizar os procedimentos obrigatórios Instrumento de Pesagem Não Automático: Sigilo das informações e fiscalizações; preencher corretamente os dados do
 
 12 instrumento IPNA. (código, classe do instrumento, modelo, 1 número de série, marca, peso máximo, e demais informações), para que não ocorram erros máximos e valor da taxa metrológica e outros; realizar ensaios; nivelar instrumento na posição de referência de acordo com o exigido pelo INMETRO e ordem de serviço diária do IPEM/RO;
 
@@ -621,7 +587,7 @@ Realizar operações especiais condizentes com o produto em evidência no mercad
 
 Realizar fiscalizações técnicas na área de avaliação da 18 3 conformidade e Sigilo das informações e fiscalizações;
 
-19 1 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17225845&infra… 23/77
+19 1
 
 Realizar os procedimentos obrigatórios de Registro de Empresas Permissionárias: Sigilo das informações e fiscalizações; Analisar a conformidade da documentação para registro ou renovação das empresas enquadradas no mecanismo de avaliação da conformidade "Declaração de Conformidade do Fornecedor", e realizar as visitas de acompanhamento inicial e de acompanhamento de manutenção, em conformidade com os prazos estabelecidos pela legislação específica;
 
@@ -637,7 +603,7 @@ Cumprimentos do artigo 154 da Lei Complementar n° 68, de 9 de dezembro 1992, Re
 
 Cumprimentos do artigo 155 da Lei Complementar n° 68, de 9 de dezembro 1992, Regime Jurídico dos Servidores 25 1 Públicos Civis do Estado de Rondônia, das Autarquias e das Fundações Públicas;
 
-TOTAL: https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17225845&infra… 24/77
+TOTAL:
 
 OBSERVAÇÃO E JUSTIFICATIVA:
 
@@ -653,9 +619,7 @@ Assistir o setor de transportes na emissão de notificações e infrações; ela
 
 Efetuar registro das manutenções a fim de criar histórico de cada veículo e equipamento; Manter em sua guarda todos os processos pertinentes a manutenção dos veículos e 03 1 equipamentos do IPEM/RO;
 
-Acompanhar as ações das oficinas mecânicas informadas pela FROTA, onde os veículos do IPEM/RO realizam as manutenções, fornecendo apoio necessários para promover o bom andamento dos serviços; Acompanhar e verificar 04 orçamentos e lançamento de peças a serem utilizadas na 1 manutenção dos equipamentos e veículos; Verificar se foi https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17225845&infra… 25/77
-
-realizada as trocas de peças descriminada nas Ordens de Serviços e gerir os relatórios que serão validados pela SUGESPE;
+Acompanhar as ações das oficinas mecânicas informadas pela FROTA, onde os veículos do IPEM/RO realizam as manutenções, fornecendo apoio necessários para promover o bom andamento dos serviços; Acompanhar e verificar 04 orçamentos e lançamento de peças a serem utilizadas na 1 manutenção dos equipamentos e veículos; Verificar se foi realizada as trocas de peças descriminada nas Ordens de Serviços e gerir os relatórios que serão validados pela SUGESPE;
 
 Efetuar levantamento técnico e especificação de peças para aquisição, fornecendo dados, inclusive relatório técnico detalhado para manutenções preventivas, preditivas e corretivas; Elaborar plano de manutenção preventiva, preditiva 05 e estimativa para manutenção corretiva; 1
 
@@ -674,8 +638,6 @@ Acompanhar e supervisionar a comissão de recebimento de materiais; Participar d
 Cumprimentos do artigo 154 da Lei Complementar n° 68, de 9 de Dezembro 1992, Regime Jurídico dos Servidores Públicos 13 1 Civis do Estado de Rondônia, das Autarquias e das Fundações Públicas;
 
 Cumprimentos do artigo 155 da Lei Complementar n° 68, de 9 de Dezembro 1992, Regime Jurídico dos Servidores Públicos 14 1 Civis do Estado de Rondônia, das Autarquias e das Fundações Públicas;
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17225845&infra… 26/77
 
 TOTAL:
 
@@ -699,7 +661,7 @@ Administrar as Concessões de Diárias e conferir os valores 03 1 de acordo com 
 
 04 Emissão de relatórios mensais e trimestrais; 2
 
-05 Assistir e encaminhar para pagamento os processos de 1 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17225845&infra… 27/77
+05 Assistir e encaminhar para pagamento os processos de 1
 
 Diárias quando os Tomadores não estiverem com pendências de Prestação de Contas;
 
@@ -725,7 +687,7 @@ Assinatura do Servidor
 
 FORMULÁRIO DE AVALIAÇÃO DE DESEMPENHO PESSOAL
 
-SERVIDOR: MATRÍCULA: CARGO: ASSISTENTE TÉCNICO II – ÁREA ADMINISTRATIVA E FINANCEIRA-CONTRATOS LOTAÇÃO: IPEM/RO MÊS/ANO: DETALHAMENTO DAS ATIVIDADES EXERCIDAS Qtd. Assistente Técnico II Nº Pontos Total PELO SERVIDOR Mensal - ÁREA ADMINISTRATIVA E FINANCEIRA - Atividades rotineiras: Prestar atendimento ao público CONTRATOS presencial ou remota; Elaborar, redigir, revisar, encaminhar e https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17225845&infra… 28/77
+SERVIDOR: MATRÍCULA: CARGO: ASSISTENTE TÉCNICO II – ÁREA ADMINISTRATIVA E FINANCEIRA-CONTRATOS LOTAÇÃO: IPEM/RO MÊS/ANO: DETALHAMENTO DAS ATIVIDADES EXERCIDAS Qtd. Assistente Técnico II Nº Pontos Total PELO SERVIDOR Mensal - ÁREA ADMINISTRATIVA E FINANCEIRA - Atividades rotineiras: Prestar atendimento ao público CONTRATOS presencial ou remota; Elaborar, redigir, revisar, encaminhar e
 
 digitar documentos oficiais; Realizar atividade de digitação em geral; Cadastrar, recepcionar e tramitar processos e documentos nos sistemas, e fazer uso do SEI, SGI e suas variações,naquilo que seja necessário à execução de suas atividades; Proferir despachos nos processos submetidos a sua apreciação, quando for o caso; Manter planilhas de 01 controles atualizadas e realizar arquivamentos de processos e 1 documentos em geral; Responder e-mails, Executar serviços de assistência aos coordenadores, gerentes, diretores e chefes; Auxiliar os metrologistas e Motoristas nas atividades administrativas se necessário; Sigilo das informações e fiscalizações;
 
@@ -743,7 +705,7 @@ Manter-se atualizado sobre todas as alterações (termos aditivos) dos contratos
 
 Análise e Conferência de Contratos, Termos Aditivos, 08 Avaliação de Propostas, Contratos, Convênios e Termos de 1 Referência diversos;
 
-Acompanhar todas as atividades para o fim de execução contratual, Elaboração da Ordem de serviço, e notificações 09 1 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17225845&infra… 29/77
+Acompanhar todas as atividades para o fim de execução contratual, Elaboração da Ordem de serviço, e notificações 09 1
 
 para cumprimentos de contratos, paralisação ou reinício dos contratos;
 
@@ -765,9 +727,7 @@ Assinatura do Chefe Imediato
 
 Assinatura do Servidor
 
-FORMULÁRIO DE AVALIAÇÃO DE DESEMPENHO PESSOAL SERVIDOR: MATRÍCULA: CARGO: ASSISTENTE TÉCNICO II – ÁREA JURÍDICA LOTAÇÃO: IPEM/RO MÊS/ANO: DETALHAMENTO DAS ATIVIDADES EXERCIDAS Qtd. Assistente Nº Pontos Total PELO SERVIDOR Mensal Técnico II - ÁREA Atividades rotineiras: Prestar atendimento ao público JURÍDICA presencial ou remota; Elaborar, redigir, revisar, encaminhar e digitar documentos oficiais;Realizar atividade de digitação em geral; Cadastrar, recepcionar e tramitar processos e documentos nos sistemas, e fazer uso do SEI, SGI e suas variações,naquilo que seja necessário à execução de suas atividades; Proferir despachos nos processos submetidos a sua apreciação, quando for o caso; Manter planilhas de controles 01 atualizadas e realizar arquivamentos de processos e 1 documentos em geral; Responder e-mails, Executar serviços https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17225845&infra… 30/77
-
-de assistência aos coordenadores, gerentes, diretores e chefes; Auxiliar os metrologistas e Motoristas nas atividades administrativas se necessário; Sigilo das informações;
+FORMULÁRIO DE AVALIAÇÃO DE DESEMPENHO PESSOAL SERVIDOR: MATRÍCULA: CARGO: ASSISTENTE TÉCNICO II – ÁREA JURÍDICA LOTAÇÃO: IPEM/RO MÊS/ANO: DETALHAMENTO DAS ATIVIDADES EXERCIDAS Qtd. Assistente Nº Pontos Total PELO SERVIDOR Mensal Técnico II - ÁREA Atividades rotineiras: Prestar atendimento ao público JURÍDICA presencial ou remota; Elaborar, redigir, revisar, encaminhar e digitar documentos oficiais;Realizar atividade de digitação em geral; Cadastrar, recepcionar e tramitar processos e documentos nos sistemas, e fazer uso do SEI, SGI e suas variações,naquilo que seja necessário à execução de suas atividades; Proferir despachos nos processos submetidos a sua apreciação, quando for o caso; Manter planilhas de controles 01 atualizadas e realizar arquivamentos de processos e 1 documentos em geral; Responder e-mails, Executar serviços de assistência aos coordenadores, gerentes, diretores e chefes; Auxiliar os metrologistas e Motoristas nas atividades administrativas se necessário; Sigilo das informações;
 
 Assistir e orientar os serviços no âmbito de competência dos diversos órgão do IPEM/RO; Transmitir e disseminar e dar 02 publicidade as instruções emanadas dos seus superiores 1 hierárquicos, orientar e acompanhar o seu cumprimento;
 
@@ -787,7 +747,7 @@ Cumprimentos do artigo 154 da Lei Complementar n° 68, de 9 de dezembro 1992, Re
 
 Cumprimentos do artigo 155 da Lei Complementar n° 68, de 9 de dezembro 1992, Regime Jurídico dos Servidores Públicos Civis do Estado de Rondônia, das Autarquias e das 10 1 Fundações Públicas;
 
-TOTAL: OBSERVAÇÕES E JUSTIFICATIVAS: https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17225845&infra… 31/77
+TOTAL: OBSERVAÇÕES E JUSTIFICATIVAS:
 
 Responsável pela conferência
 
@@ -805,9 +765,7 @@ Assistir, revisar, rever e propor minutas de atos de interesse das unidades do I
 
 Assistir e acompanhar projetos, normas, sistemas para programas de segurança e higiene do trabalho, desenvolvimento estudos que assegurem maior proteção do servidor nos serviços de saúde, estabelecendo métodos e 04 técnicas para prevenir acidentes e doenças ocupacionais; 1
 
-05 Assistir e acompanhar as visitas e diligências realizadas por 1 fiscais, engenheiros, técnicos , peritos nas dependências do https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17225845&infra… 32/77
-
-órgão;
+05 Assistir e acompanhar as visitas e diligências realizadas por 1 fiscais, engenheiros, técnicos , peritos nas dependências do órgão;
 
 Assistir e acompanhar condições de funcionamento das unidades administrativas, com objetivo de verificar se poderão ser utilizadas para o bom desenvolvimento dos trabalhos e 06 1 atividades relacionadas à segurança e saúde do trabalhador;
 
@@ -833,8 +791,6 @@ Assinatura do Servidor
 
 FORMULÁRIO DE AVALIAÇÃO DE DESEMPENHO PESSOAL
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17225845&infra… 33/77
-
 SERVIDOR: MATRÍCULA: CARGO: ESPECIALISTA EM METROLÓGIA E/OU METROLOGISTA LOTAÇÃO: IPEM/RO MÊS/ANO: DETALHAMENTO DAS ATIVIDADES EXERCIDAS Qtd. Especialista Nº Pontos Total PELO SERVIDOR Mensal em Metrologia Assistir diretamente todas as unidades administrativas e técnicas do IPEM/RO na elaboração de manuais, relatórios e procedimentos e rotina; Fazer uso do Sistema SEI naquilo que 01 3 seja necessário à execução de suas atividades;
 
 Assistir e orientar os serviços no âmbito de competência dos diversos órgão do IPEM/RO; Transmitir e disseminar e dar publicidade as instruções emanadas dos seus superiores 02 hierárquicos, orientar e acompanhar o seu cumprimento; 2
@@ -849,7 +805,7 @@ Realizar os procedimentos obrigatórios de Bombas Medidoras: Sigilo das informa�
 
 Preencher o Quadro Demonstrativo em caso de reprovação dos ensaios; Utilizar marcas de selagens e etiquetas de verificação 07 em conformidade com o resultado da verificação e prestar 1 contas do mesmo;
 
-Realizar os procedimentos obrigatórios de Veículo Tanques Rodoviários: Sigilo das informações e fiscalizações;Proceder aos exames e verificações iniciais, periódicas e eventuais, em veículos tanques rodoviários, expedindo os certificados 08 1 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17225845&infra… 34/77
+Realizar os procedimentos obrigatórios de Veículo Tanques Rodoviários: Sigilo das informações e fiscalizações;Proceder aos exames e verificações iniciais, periódicas e eventuais, em veículos tanques rodoviários, expedindo os certificados 08 1
 
 correspondentes de acordo com o exigido pelo INMETRO e ordem de serviço diária do IPEM/RO;
 
@@ -865,7 +821,7 @@ Realizar os procedimentos obrigatórios Taxímetro: Sigilo das informações e f
 
 Realizar os procedimentos obrigatórios da Avaliação de Conformidade: Sigilo das informações e fiscalizações; Exercer a atividade de fiscalização em produtos com conformidade avaliada conforme o Procedimento de Fiscalização aplicável ao 14 1 objeto estabelecido pelo INMETRO, respeitando os prazos de adequação de indústria, importador e comércio de acordo com o exigido pelo INMETRO e ordem de serviço diária do IPEM/RO;
 
-15 Preencher, quando aplicável, de forma clara e completa, no SGI- 1 Móvel os seguintes documentos: Registro de Visita, Termo de Coleta de Produtos, Termo Único de Fiscalização e Relatório de Verificação de Produto - Área Alfandegada; https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17225845&infra… 35/77
+15 Preencher, quando aplicável, de forma clara e completa, no SGI- 1 Móvel os seguintes documentos: Registro de Visita, Termo de Coleta de Produtos, Termo Único de Fiscalização e Relatório de Verificação de Produto - Área Alfandegada;
 
 Realizar os procedimentos obrigatórios de Apreensão e Coleta de Produtos: Sigilo das informações e fiscalizações;Identificar o objeto apreendido para assegurar sua rastreabilidade; Segregar o produto apreendido pode por meio de embalagem do produto 16 com material plástico resistente e transparente ou outro meio 1 que assegure a rastreabilidade e garanta a integridade física do objeto; lacrar o objeto apreendido na presença do fiscalizado, com lacre numerado e controlado; inserir o número do lacre no Termo Único de Fiscalização;
 
@@ -879,7 +835,7 @@ Realizar os procedimentos obrigatórios de Medidores de Energia Elétrica: Sigil
 
 Realizar os procedimentos obrigatórios de Pré-embalados: Sigilo das informações e fiscalizações;Fiscalização em estabelecimentos comerciais em produtos pré-embalados pelas 21 industrias e pelos estabelecimentos considerando portaria 1 vigente, coletas de produtos, exames periciais quantitativo nas industrias e no laboratório de acordo com o exigido pelo INMETRO e ordem de serviço diária do IPEM/RO;
 
-22 Realizar os procedimentos obrigatórios de Medidores de 1 Velocidade: Sigilo das informações e fiscalizações; Proceder aos exames e verificações iniciais, periódicas e eventuais, em medidores de velocidades fixos e móveis, expedindo os certificados correspondentes de acordo com o exigido pelo INMETRO e ordem de serviço diária do IPEM/RO; https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17225845&infra… 36/77
+22 Realizar os procedimentos obrigatórios de Medidores de 1 Velocidade: Sigilo das informações e fiscalizações; Proceder aos exames e verificações iniciais, periódicas e eventuais, em medidores de velocidades fixos e móveis, expedindo os certificados correspondentes de acordo com o exigido pelo INMETRO e ordem de serviço diária do IPEM/RO;
 
 Realizar viagens para verificação e fiscalização nos Municípios 23 de Rondônia e apresentar comprovação de diária e relatório no 1 prazo previsto em Lei;
 
@@ -898,8 +854,6 @@ Assinatura do Chefe Imediato
 Assinatura do Servidor
 
 FORMULÁRIO DE AVALIAÇÃO DE DESEMPENHO PESSOAL SERVIDOR: MATRÍCULA: CARGO: INSPETOR DE ATIVIDADES DE CAMPO LOTAÇÃO: IPEM/RO MÊS/ANO: Inspetor DETALHAMENTO DAS ATIVIDADES Qtd. Nº Pontos Total de EXERCIDAS PELO SERVIDOR Mensal Atividade de Campo Rotinas administrativas: Prestar atendimento ao público; Elaborar, redigir, revisar, encaminhar e digitar 01 documentos oficiais;Realizar atividade de digitação 1 em geral; Cadastrar processos e documentos nos sistemas, e fazer uso do SEI, SGI e suas variações,naquilo que seja necessário à execução de suas atividades; Proferir despachos nos processos submetidos a sua apreciação, quando for o caso; Manter planilhas de controles atualizadas e realizar arquivamentos de processos e documentos em geral; Responder e-mails, Executar serviços de assistência aos coordenadores, gerentes, diretores e chefes; Auxiliar os metrologistas e Motoristas nas atividades administrativas se necessário; Sigilo das informações e fiscalizações;
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17225845&infra… 37/77
 
 Atender as requisições de seu superior imediato e 02 Planejar, juntamente com o Diretor Técnico as ações 1 de fiscalização;
 
@@ -925,8 +879,6 @@ OBSERVAÇÕES E JUSTIFICATIVAS:
 
 Responsável pela conferência
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17225845&infra… 38/77
-
 Assinatura do Chefe Imediato
 
 Assinatura do Servidor
@@ -942,8 +894,6 @@ Elaborar Relatórios Bimestrais e Anuais acerca dos procedimentos licitatórios,
 Criar condições para a melhoria contínua e mensurável da 05 2 qualidade e produtividade do serviço público;
 
 Promover os trabalhos em equipe e o desenvolvimento 06 3 continuado de seus membros;
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17225845&infra… 39/77
 
 07 Desempenhar outras atribuições correlatas e comuns a 2 cada Chefe, face à determinação superior;
 
@@ -969,7 +919,7 @@ Assinatura do Chefe Imediato
 
 Assinatura do Servidor
 
-FORMULÁRIO DE AVALIAÇÃO DE DESEMPENHO PESSOAL SERVIDOR: MATRÍCULA: CARGO: DIRETOR TÉCNICO OPERACIONAL LOTAÇÃO: IPEM/RO MÊS/ANO: DETALHAMENTO DAS ATIVIDADES EXERCIDAS Qtd. Diretor Nº Pontos Total PELO SERVIDOR Mensal Técnico Operacional Rotinas administrativas: Prestar atendimento ao público; Elaborar, redigir, revisar, encaminhar e digitar documentos https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17225845&infra… 40/77
+FORMULÁRIO DE AVALIAÇÃO DE DESEMPENHO PESSOAL SERVIDOR: MATRÍCULA: CARGO: DIRETOR TÉCNICO OPERACIONAL LOTAÇÃO: IPEM/RO MÊS/ANO: DETALHAMENTO DAS ATIVIDADES EXERCIDAS Qtd. Diretor Nº Pontos Total PELO SERVIDOR Mensal Técnico Operacional Rotinas administrativas: Prestar atendimento ao público; Elaborar, redigir, revisar, encaminhar e digitar documentos
 
 01 oficiais;Realizar atividade de digitação em geral; Cadastrar 1 processos e documentos nos sistemas, e fazer uso do SEI, SGI e suas variações, naquilo que seja necessário à execução de suas atividades; Proferir despachos nos processos submetidos a sua apreciação, quando for o caso; Manter planilhas de controles atualizadas e realizar arquivamentos de processos e documentos em geral; Responder e-mails, Executar serviços de assistência aos coordenadores, gerentes, diretores e chefes; Auxiliar os metrologistas e Motoristas nas atividades administrativas se necessário; Sigilo das informações e processos; Sigilo das Informações e processos;
 
@@ -992,8 +942,6 @@ Emitir relatórios diários, com detalhamento necessário e 08 suficiente, de su
 Cumprimentos do artigo 154 da Lei Complementar n° 68, de 9 de dezembro 1992, Regime Jurídico dos Servidores Públicos Civis do Estado de Rondônia, das Autarquias e das 10 1 Fundações Públicas;
 
 Cumprimentos do artigo 155 da Lei Complementar n° 68, de 9 de dezembro 1992, Regime Jurídico dos Servidores 11 Públicos Civis do Estado de Rondônia, das Autarquias e das 1 Fundações Públicas;
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17225845&infra… 41/77
 
 TOTAL:
 
@@ -1019,8 +967,6 @@ Atender todas as Diretorias do INMETRO e do IPEM/RO 05 3 visando a análise e at
 
 06 Emitir parecer nos processos submetidos a sua apreciação; 3
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17225845&infra… 42/77
-
 Realizar outas atividades correlatas; 2
 
 08 Avaliar a produtividade dos subordinados; 1
@@ -1043,8 +989,6 @@ FORMULÁRIO DE AVALIAÇÃO DE DESEMPENHO PESSOAL SERVIDOR: MATRÍCULA: CARGO: CH
 
 Coordenar e orientar na execução dos serviços, distribuir 1
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17225845&infra… 43/77
-
 tarefas e fiscalizar os trabalhos realizados pelo subordinados;
 
 Emitir relatórios semanais e mensais, com detalhamento 03 necessário e suficiente, das atividades desenvolvidas pela 1 equipe;
@@ -1065,9 +1009,7 @@ Executar atividades referentes a estudo, análise, programação, processamento 
 
 gerenciamento dos recursos de Hardware e de Suporte Técnico Operacional e submetê-los à Presidência;
 
-Orientar os diversos setores do IPEM/RO a respeito dos 1 problemas de processamento, compatibilizando os diversos https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17225845&infra… 44/77
-
-serviços;
+Orientar os diversos setores do IPEM/RO a respeito dos 1 problemas de processamento, compatibilizando os diversos serviços;
 
 Atender todas as Diretorias do INMETRO e do IPEM/RO visando a análise e atualização dos Sistemas Administrativos 12 a serem implantados por processamento eletrônico de dados; 1
 
@@ -1095,7 +1037,7 @@ Assinatura do Servidor
 
 FORMULÁRIO DE AVALIAÇÃO DE DESEMPENHO PESSOAL SERVIDOR: MATRÍCULA: CARGO: MOTORISTA AUXILIAR
 
-Ê https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17225845&infra… 45/77
+Ê
 
 LOTAÇÃO: IPEM/RO MÊS/ANO: DETALHAMENTO DAS ATIVIDADES EXERCIDAS Qtd. Nº Pontos Total PELO SERVIDOR Mensal
 
@@ -1116,8 +1058,6 @@ Zelar pela guarda, conservação e limpeza do veículo para que seja mantido em 
 Cumprimentos do artigo 154 da Lei Complementar n° 68, de 9 de dezembro 1992, Regime Jurídico dos Servidores Públicos Civis do Estado de Rondônia, das Autarquias e das Fundações 08 1 Públicas;
 
 Cumprimentos do artigo 155 da Lei Complementar n° 68, de 9 de dezembro 1992, Regime Jurídico dos Servidores Públicos 09 1 Civis do Estado de Rondônia, das Autarquias e das Fundações Públicas;
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17225845&infra… 46/77
 
 TOTAL:
 
@@ -1144,8 +1084,6 @@ arquivamento em fichários ou arquivos próprios;
 Participar na execução de campanhas promocionais e programar a execução de material informativo, visando a melhores resultados na 04 concepção de objetivos prioritários;
 
 Selecionar os veículos de divulgação adequados e a cada mensagem, considerados o assunto e a área geográfica;Executar campanhas de relações públicas, abrangendo desde o estudo da 05 opinião pública, de auscultação social, do diagnóstico até as terapêuticas do aconselhamento; 1
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17225845&infra… 47/77
 
 Efetuar contatos com autoridades públicas, federais, estaduais e municipais, representantes de empresas, órgãos da Imprensa 06 Nacional e estrangeira dando e colhendo informes sobre assuntos específicos do órgão;
 
@@ -1177,8 +1115,6 @@ Proporcionar total integração com os Órgãos de comunicação do 14 1 Estado;
 
 Cumprimentos do artigo 154 da Lei Complementar n° 68, de 9 de dezembro 1992, Regime Jurídico dos Servidores Públicos Civis do 16 Estado de Rondônia, das Autarquias e das Fundações Públicas;
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17225845&infra… 48/77
-
 Cumprimentos do artigo 155 da Lei Complementar n° 68, de 9 de dezembro 1992, Regime Jurídico dos Servidores Públicos Civis do 17 Estado de Rondônia, das Autarquias e das Fundações Públicas;
 
 TOTAL:
@@ -1198,8 +1134,6 @@ chefes; Auxiliar os metrologistas e Motoristas nas atividades administrativas se
 Auxiliar nos setores DIRAF, GECON, NDIAS, CONTRATOS, NRH, NRM, PROJUR, CPL, GETEC, 02 GETRAN, OUVIDORIA, ARQUIVO;
 
 Cadastrar, recepcionar e tramitar processos e documentos nos sistemas, e fazer uso do SEI, SGI e suas variações, 03 naquilo que seja necessário à execução de suas atividades;
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17225845&infra… 49/77
 
 Elaborar relatórios quando solicitado pelo chefe imediato; 3
 
@@ -1231,8 +1165,6 @@ Assinatura do Chefe Imediato
 
 Assinatura do Servidor
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17225845&infra… 50/77
-
 FORMULÁRIO DE AVALIAÇÃO DE DESEMPENHO PESSOAL
 
 SERVIDOR: MATRÍCULA: CARGO: AGENTE EM ATIVIDADES ADMINISTRATIVAS - ÁREA DE PROTOCOLO LOTAÇÃO: IPEM-RO MÊS/ANO: DETALHAMENTO DAS ATIVIDADES EXERCIDAS PELO Qtd. Agente em Nº Pontos Total SERVIDOR Mensal Atividades Administrativas Atividades administrativas: Prestar atendimento ao público - ÁREA DE presencial ou remota; Elaborar, redigir, revisar, encaminhar e PROTOCOLO digitar documentos oficiais; Realizar atividade de digitação em geral; Proferir despachos nos processos submetidos a sua apreciação, quando for o caso; Manter planilhas de controles atualizadas e realizar arquivamentos de processos e documentos em 01 1 geral; Responder e-mails; Executar serviços de assistência aos coordenadores, gerentes, diretores e chefes; Auxiliar os metrologistas e Motoristas nas atividades administrativas se necessário;
@@ -1253,8 +1185,6 @@ Emitir relatórios mensais, com detalhamento necessário e
 
 suficiente, de suas atividades realizadas;
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17225845&infra… 51/77
-
 09 Recepcionar documentos, redistribuição para os setores competentes; envios de documentos externos, devolução de correspondências e malotes; 1
 
 Cumprimentos do artigo 154 da Lei Complementar n° 68, de 9 de dezembro 1992, Regime Jurídico dos Servidores Públicos Civis do 10 Estado de Rondônia, das Autarquias e das Fundações Públicas;
@@ -1274,8 +1204,6 @@ Assinatura do Servidor
 SERVIDOR: MATRÍCULA: CARGO: AGENTE EM ATIVIDADES ADMINISTRATIVAS - ÁREA DE ARQUIVO LOTAÇÃO: IPEM/RO MÊS/ANO: DETALHAMENTO DAS ATIVIDADES EXERCIDAS PELO Qtd. Agente em Nº Pontos Total SERVIDOR Mensal Atividades Administrativas Atividades administrativas: Prestar atendimento ao público - ÁREA DE presencial ou remota; Elaborar, redigir, revisar, encaminhar e ARQUIVO digitar documentos oficiais; Realizar atividade de digitação em geral; Cadastrar, recepcionar e tramitar processos e documentos nos sistemas, e fazer uso do SEI, SGI e suas variações, naquilo que seja necessário à execução de suas atividades; Proferir despachos nos processos submetidos a sua apreciação, quando for o caso; Manter 01 planilhas de controles atualizadas e realizar arquivamentos de processos e documentos em geral; Responder e-mails, Executar
 
 serviços de assistência aos coordenadores, gerentes, diretores e chefes; Auxiliar os metrologistas e Motoristas nas atividades administrativas se necessário;
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17225845&infra… 52/77
 
 02 Elaborar relatórios quando solicitado pelo chefe imediato; 3
 
@@ -1307,8 +1235,6 @@ Cumprimentos do artigo 154 da Lei Complementar n° 68, de 9 de dezembro 1992, Re
 
 Cumprimentos do artigo 155 da Lei Complementar n° 68, de 9 de dezembro 1992, Regime Jurídico dos Servidores Públicos Civis do 12 Estado de Rondônia, das Autarquias e das Fundações Públicas;
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17225845&infra… 53/77
-
 TOTAL:
 
 OBSERVAÇÃO E JUSTIFICATIVA:
@@ -1332,8 +1258,6 @@ desenvolvidos por técnicos na área administrativa;
 Aplicar sob supervisão e orientação, leis, regulamentos referentes 05 à administração geral e específica, em assuntos de pequena complexidade; 3
 
 Estudar processo de complexidade média relacionada com assuntos de caráter geral ou específico da repartição, preparando 06 expedientes que se fizerem necessários, sob orientação superior;
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17225845&infra… 54/77
 
 Acompanhar a legislação geral e específica e a jurisprudência 07 administrativa ou judiciária, que se relacionam com desempenho das atividades; 2
 
@@ -1361,7 +1285,7 @@ TOTAL:
 
 OBSERVAÇÃO E JUSTIFICATIVA:
 
-Responsável pela conferência https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17225845&infra… 55/77
+Responsável pela conferência
 
 Assinatura do Chefe Imediato
 
@@ -1380,8 +1304,6 @@ Estudar processo de complexidade média relacionada com assuntos de caráter ger
 Acompanhar a legislação geral e específica e a jurisprudência 06 administrativa ou judiciária, que se relacionam com desempenho das atividades; 2
 
 desempenhar outras atribuições correlatas, face à determinação 07 2 superior;
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17225845&infra… 56/77
 
 08 Manter planilhas de controles atualizadas e realizar arquivamentos de processos e documentos em geral;
 
@@ -1413,7 +1335,7 @@ Assinatura do Chefe Imediato
 
 Assinatura do Servidor
 
-FORMULÁRIO DE AVALIAÇÃO DE DESEMPENHO PESSOAL SERVIDOR: MATRÍCULA: CARGO: CHEFE DO NÚCLEO DE MATERIAIS-ALMOXARIFADO E PATRIMÔNIO Ê https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17225845&infra… 57/77
+FORMULÁRIO DE AVALIAÇÃO DE DESEMPENHO PESSOAL SERVIDOR: MATRÍCULA: CARGO: CHEFE DO NÚCLEO DE MATERIAIS-ALMOXARIFADO E PATRIMÔNIO Ê
 
 LOTAÇÃO: MÊS/ANO: DETALHAMENTO DAS ATIVIDADES EXERCIDAS Qtd. CHEFE DO Nº Pontos Total PELO SERVIDOR Mensal NÚCLEO DE MATERIAIS - Atividades administrativas: Prestar atendimento ao público; ALMOXARIFADO Elaborar, redigir, revisar, encaminhar e digitar documentos E PATRIMÔNIO oficiais; Realizar atividade de digitação em geral; Cadastrar processos e documentos nos sistemas, e fazer uso do SEI, SGI, SIAFEM e suas variações, naquilo que seja necessário à execução de suas atividades; Proferir abertura de processos e despachos nos submetidos a sua apreciação, quando for o caso; 01 Manter planilhas de controles atualizadas e realizar 1 arquivamentos de processos e documentos em geral; Responder e-mails, Executar serviços de assistência aos coordenadores, gerentes, diretores e chefes;
 
@@ -1428,8 +1350,6 @@ Supervisionar o recebimento e conferência dos materiais de consumo e os bens pa
 Fornecer dados para a elaboração da proposta orçamentária, no que se refere o material; estabelecer a previsão e o controle do 05 estoque mínimo do material permanente e de consumo;
 
 Executar tarefas complexas pertinentes a serviços de classificação, tombamento e organização de peças e acessórios;
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17225845&infra… 58/77
 
 Escriturar livros, fichas e quaisquer outros processos destinados ao controle do almoxarifado; equipamento, patrimônio. Fazer a triagem de materiais e propor quando for ocaso, a alienação do material em desuso e inservível; preparar os termos da sessão, 07 transferência e utilização de material, bem como danos e avarias;
 
@@ -1451,8 +1371,6 @@ Cumprimentos do artigo 154 da Lei Complementar n° 68, de 9 de dezembro 1992, Re
 
 Cumprimentos do artigo 155 da Lei Complementar n° 68, de 9 de dezembro 1992, Regime Jurídico dos Servidores Públicos 15 1 Civis do Estado de Rondônia, das Autarquias e das Fundações Públicas;
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17225845&infra… 59/77
-
 TOTAL:
 
 OBSERVAÇÃO E JUSTIFICATIVA:
@@ -1473,7 +1391,7 @@ Supervisionar e acompanhar o trabalho de recebimento, distribuição, movimenta�
 
 Avaliar resultados de programas na área de recursos humanos, 04 identificando os devidos registros, para estabelecer ou propor as correções necessárias; 3
 
-Estudar e propor diretrizes para registro de controle de lotação, desenvolvimento, métodos e técnicas de criação, alterações, fusão e https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17225845&infra… 60/77
+Estudar e propor diretrizes para registro de controle de lotação, desenvolvimento, métodos e técnicas de criação, alterações, fusão e
 
 05 supressão de cargos e funções;
 
@@ -1491,7 +1409,7 @@ Analisar as características da instituição, colhendo informações de pessoas
 
 Elaborar relatórios periódicos, para demonstrar de forma qualitativa e quantitativo o desempenho e os resultados das atividades/ projetos/ planejamentos sob sua competência; Estabelecer padrões de desempenho para o cumprimento de prazos e qualidade dos trabalhos desenvolvidos; Elaborar planos de classificação e 11 reclassificação de cargos, propondo políticas e diretrizes referentes à avaliação de desempenho dos servidores da instituição;
 
-Fazer uso do SEI e SGI e suas variações, naquilo que seja https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17225845&infra… 61/77
+Fazer uso do SEI e SGI e suas variações, naquilo que seja
 
 12 necessário à execução de suas atividades: Proferir despachos nos processos submetidos a sua apreciação, quando for o caso; Executar serviços de assistência aos coordenadores, gerentes, diretores e 1 chefes
 
@@ -1513,7 +1431,7 @@ Assinatura do Chefe Imediato
 
 Assinatura do Servidor
 
-FORMULÁRIO DE AVALIAÇÃO DE DESEMPENHO PESSOAL SERVIDOR: MATRÍCULA: CARGO: COORDENADOR ADMINISTRATIVO E FINANCEIRO LOTAÇÃO: IPEM/RO MÊS/ANO: DETALHAMENTO DAS ATIVIDADES Qtd. COORDENADOR Nº EXERCIDAS PELO SERVIDOR Pontos Mensal Total ADMINISTRATIVO E FINANCEIRO Atividades administrativas: Prestar atendimento ao público; Elaborar, redigir, revisar, encaminhar e digitar documentos oficiais; Realizar atividade de digitação em geral; Cadastrar processos e documentos nos sistemas, e fazer uso do SEI, SGI, SIAFEM e suas variações, naquilo que seja necessário à execução de suas atividades; Proferir abertura de processos, despachos, relatórios e parecer submetidos a sua apreciação, quando for o caso; Manter 01 1 planilhas de controles atualizadas e realizar arquivamentos de processos e documentos em geral; Responder e-mails, https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17225845&infra… 62/77
+FORMULÁRIO DE AVALIAÇÃO DE DESEMPENHO PESSOAL SERVIDOR: MATRÍCULA: CARGO: COORDENADOR ADMINISTRATIVO E FINANCEIRO LOTAÇÃO: IPEM/RO MÊS/ANO: DETALHAMENTO DAS ATIVIDADES Qtd. COORDENADOR Nº EXERCIDAS PELO SERVIDOR Pontos Mensal Total ADMINISTRATIVO E FINANCEIRO Atividades administrativas: Prestar atendimento ao público; Elaborar, redigir, revisar, encaminhar e digitar documentos oficiais; Realizar atividade de digitação em geral; Cadastrar processos e documentos nos sistemas, e fazer uso do SEI, SGI, SIAFEM e suas variações, naquilo que seja necessário à execução de suas atividades; Proferir abertura de processos, despachos, relatórios e parecer submetidos a sua apreciação, quando for o caso; Manter 01 1 planilhas de controles atualizadas e realizar arquivamentos de processos e documentos em geral; Responder e-mails,
 
 Executar serviços de assistência aos Presidentes, gerentes, diretores e chefes;
 
@@ -1538,8 +1456,6 @@ Realizar o acompanhamento estratégico do 10 comportamento da receita e da despe
 Promover o cumprimento das diretrizes e orientações 11 emanadas da Superintendência de Contabilidade do 2 Estado;
 
 Gerenciar e elaborar Parecer nas despesas com inconsistência no sistema do SGI. Efetuar o lançamento de 12 despesa do mês no sistema SGI; 3
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17225845&infra… 63/77
 
 Acompanhar a execução orçamentária, liquidar e pagar as despesas programadas; baixa de prestação de contas de 13 diárias e suprimento de fundos; 1
 
@@ -1567,8 +1483,6 @@ Assinatura do Chefe Imediato
 
 Assinatura do Servidor
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17225845&infra… 64/77
-
 FORMULÁRIO DE AVALIAÇÃO DE DESEMPENHO PESSOAL SERVIDOR: MATRÍCULA: CARGO: CONTADOR LOTAÇÃO: IPEM/RO MÊS/ANO: DETALHAMENTO DAS ATIVIDADES EXERCIDAS PELO Qtd. Contador Nº Pontos Total SERVIDOR Mensal
 
 Planejar e Supervisionar os trabalhos de compatibilizarão dos documentos analisando-os e orientando seu processamento, para assegurar a observação do plano de contabilidade adotada; e registro e operações, atendendo as necessidades administrativas e 01 as exigências legais, para possibilitar o controle contábil e orçamentário; 1
@@ -1591,8 +1505,6 @@ Elaborar relatório sobre a situação patrimonial, econômica e financeira da i
 
 Assessorar a Presidência do IPEM/RO nos assuntos relacionados ao financeiro, contábeis, administrativos e orçamentários, dando pareceres à luz da ciência e das práticas contábeis, a fim de 07 contribuir para a correta elaboração de políticas e instrumentos de ação; 3
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17225845&infra… 65/77
-
 08 Verificar os registros de classificação de materiais adquiridos, orientando quanto aos procedimentos para baixa e alienação de bens; 1
 
 Examinar a documentação referente à execução do orçamento, verificando a contabilidade dos documentos de comprovação de despesas e se os gastos com investimento ou custeio se comportam
@@ -1614,8 +1526,6 @@ Desempenhar outras atividades correlatas, face à determinação 14 2 superior;
 Cumprimentos do artigo 154 da Lei Complementar n° 68, de 9 de dezembro 1992, Regime Jurídico dos Servidores Públicos Civis do 15 Estado de Rondônia, das Autarquias e das Fundações Públicas;
 
 Cumprimentos do artigo 155 da Lei Complementar n° 68, de 9 de 16 dezembro 1992, Regime Jurídico dos Servidores Públicos Civis do 1 Estado de Rondônia, das Autarquias e das Fundações Públicas;
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17225845&infra… 66/77
 
 TOTAL:
 
@@ -1643,9 +1553,7 @@ Manter planilhas de controles atualizadas e realizar arquivamentos 04 1 de proce
 
 Atividades de nível médio, de relativa complexidade, envolvendo a execução de trabalhos relativos aos registros inerentes à área de 05 contabilidade da Repartição; 2
 
-06 Executar o lançamento de documentos e os procedimentos de https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17225845&infra… 67/77
-
-execução da despesa no SIAFEM (empenho, liquidação e 1 pagamento);
+06 Executar o lançamento de documentos e os procedimentos de execução da despesa no SIAFEM (empenho, liquidação e 1 pagamento);
 
 Auxiliar processos de prestações de contas e exercer tarefas, sob
 
@@ -1671,9 +1579,7 @@ Assinatura do Servidor
 
 FORMULÁRIO DE AVALIAÇÃO DE DESEMPENHO PESSOAL
 
-SERVIDOR: MATRÍCULA: CARGO: CONTROLE INTERNO LOTAÇÃO: IPEM/RO MÊS/ANO: DETALHAMENTO DAS ATIVIDADES EXERCIDAS Qtd. Controle Nº Pontos Total PELO SERVIDOR Mensal Interno Supervisionar a analisar: o cumprimento de contratos, convênios, termos, documentos, processos e emitir Parecer, em conformidade com as Cláusulas Contratuais e em consonância aos princípios basilares previstos nas legislações https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17225845&infra… 68/77
-
-vigentes; Documentações apresentadas pelas contratadas para os pagamentos dos serviços executados; termo Aditivo de 01 Prazo e de Valor dos contratos firmados com IPEM/RO; 01 Avaliar a integridade e autenticidade das documentações que compõem a gestão administrativa, regularidades fiscais, trabalhistas e Garantia Contratual;
+SERVIDOR: MATRÍCULA: CARGO: CONTROLE INTERNO LOTAÇÃO: IPEM/RO MÊS/ANO: DETALHAMENTO DAS ATIVIDADES EXERCIDAS Qtd. Controle Nº Pontos Total PELO SERVIDOR Mensal Interno Supervisionar a analisar: o cumprimento de contratos, convênios, termos, documentos, processos e emitir Parecer, em conformidade com as Cláusulas Contratuais e em consonância aos princípios basilares previstos nas legislações vigentes; Documentações apresentadas pelas contratadas para os pagamentos dos serviços executados; termo Aditivo de 01 Prazo e de Valor dos contratos firmados com IPEM/RO; 01 Avaliar a integridade e autenticidade das documentações que compõem a gestão administrativa, regularidades fiscais, trabalhistas e Garantia Contratual;
 
 Coordenar, orientar e executar plano geral de inspeção e Estabelecer métodos para correção das falhas detectadas 02 quando da realização de auditoria; 02
 
@@ -1695,7 +1601,7 @@ Desempenhar outras atividades correlatas, face à 09 2 determinação superior;
 
 10 Avaliar produtividade de seus subordinados; 01
 
-Cumprimentos do Artigo 154 da Lei Complementar n° 68, de https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17225845&infra… 69/77
+Cumprimentos do Artigo 154 da Lei Complementar n° 68, de
 
 11 9 de Dezembro 1992, Regime Jurídico dos Servidores 01 Públicos Civis do Estado de Rondônia, das Autarquias e das Fundações Públicas;
 
@@ -1725,7 +1631,7 @@ Efetuar vistorias, avaliação de equipamentos e programas, emitir laudos e pare
 
 segura segundo a natureza do fato gerador; 3
 
-Realizar estudos para a plena execução das atividades de https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17225845&infra… 70/77
+Realizar estudos para a plena execução das atividades de
 
 05 processamento eletrônico de dados, verificando as necessidades do sistemas de informações, e gerenciamento dos recursos de Hardware e de Suporte Técnico Operacional e submetê-los à 2 Direção Geral;
 
@@ -1755,7 +1661,7 @@ Cumprimentos do artigo 155 da Lei Complementar n° 68, de 9 de dezembro 1992, Re
 
 TOTAL:
 
-OBSERVAÇÃO https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17225845&infra… 71/77
+OBSERVAÇÃO
 
 E JUSTIFICATIVA:
 
@@ -1777,8 +1683,6 @@ Supervisionar as atividades relacionadas à execução 04 orçamentaria e financ
 
 Orientar as unidades administrativas do IPEM/RO e os servidores sobre direitos e deveres, bem como sobre outras questões pertinentes à legislação e à política de pessoal; 05 Gerenciar programas de treinamento e capacitação relativos 1 ao desenvolvimento de pessoas;
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17225845&infra… 72/77
-
 06 Programar e executar atividades relativas a concurso 3 públicos;
 
 Coordenar a realocação, movimentação e registro de pessoal, execução de cálculos folha de pagamento e emissão de 07 certidões e declarações relativas a sua área de competência; 1
@@ -1797,9 +1701,7 @@ Coordenar a recepção e organização dos mapas de produtividade encaminhada pe
 
 Analisar e identificar os servidores que estão em idade para aposentadoria compulsória; Promover a organização dos 14 1 processos para encaminhamento a aposentadoria, licença e etc;
 
-15 1 Gerenciar o controle de frequência e lotação dos servidores lotados neste IPEM/RO; Acompanhar e supervisionar os lançamentos das frequências, observando e tomando as https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17225845&infra… 73/77
-
-providências necessárias quanto a pontualidade e assiduidade no Sistema de Folha de Pagamento; Organizar a recepção e encaminhamento das frequências dos servidores deste IPEM/RO para os órgãos de origem; Supervisionar pela segurança das informações e da base de dados no Sistema de Controle de Frequência por meio do Ponto Eletrônico; Coordenar o registro quanto a justificativas e faltas das informações no sistema de folha de pagamento;
+15 1 Gerenciar o controle de frequência e lotação dos servidores lotados neste IPEM/RO; Acompanhar e supervisionar os lançamentos das frequências, observando e tomando as providências necessárias quanto a pontualidade e assiduidade no Sistema de Folha de Pagamento; Organizar a recepção e encaminhamento das frequências dos servidores deste IPEM/RO para os órgãos de origem; Supervisionar pela segurança das informações e da base de dados no Sistema de Controle de Frequência por meio do Ponto Eletrônico; Coordenar o registro quanto a justificativas e faltas das informações no sistema de folha de pagamento;
 
 Gerenciar as informações quanto aos adicionais noturnos, horas extraordinárias para fins de controle e posterior 16 encaminhamento ao sistema de folha de pagamento; 2 Gerenciar o controle quanto a situação diária do servidor em relação ao cumprimento de sua jornada de trabalho;
 
@@ -1823,8 +1725,6 @@ Assinatura do Chefe Imediato
 
 Assinatura do Servidor
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17225845&infra… 74/77
-
 FORMULÁRIO DE AVALIAÇÃO DE DESEMPENHO PESSOAL SERVIDOR: MATRÍCULA: CARGO: GESTOR DE RECURSOS HUMANOS LOTAÇÃO: IPEM/RO MÊS/ANO: DETALHAMENTO DAS ATIVIDADES Qtd. GESTOR Nº Pontos Total EXERCIDAS PELO SERVIDOR Mensal DE RECURSO Rotinas administrativas: Prestar atendimento ao público; HUMANOS Elaborar, redigir relatório, pareceres, despachos, revisar, e digitar documentos oficiais; Responder e-mails, Cadastrar processos e documentos e fazer uso do SEI, SGI, SIAFEM e suas variações, naquilo que seja necessário à execução de suas atividades; Manter 01 1 planilhas de controles atualizadas e realizar arquivamentos de processos e documentos em geral; Executar serviços de assistência aos coordenadores, gerentes, diretores e chefes, referente aos assuntos relacionados a licitação, mantendo informados quanto a execução; Sigilo das informações dos Servidores;
 
 Assessorar nas atividades referentes a ingresso de pessoal, recrutamento e seleção, treinamentos, cargos e remuneração, clima organizacional e demais subsistemas 02 da área de Gestão de Pessoas; Acompanhar a elaboração 02 de anúncios de vagas e escolher as melhores formas de divulgação; Realizar estudos e pesquisas relacionadas à política salarial e de recursos humanos;
@@ -1835,7 +1735,7 @@ Mediar os procedimentos relativos à promoção, admissão, desligamento e trans
 
 Coordenar através de ações com sugestões e implementação nas áreas de treinamento, desenvolvimento e educação corporativa; Avaliar os 05 1 resultados dos treinamentos e o retorno para o IPEM/RO e Implementar pesquisas de clima organizacional e organizar ações para incentivar os empregados;
 
-Orientar as unidades administrativas do IPEM/RO e os https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17225845&infra… 75/77
+Orientar as unidades administrativas do IPEM/RO e os
 
 06 servidores quanto a situação funcional, direitos e 1 deveres, bem como sobre outras questões pertinentes à legislação e à política de pessoal; Manter atualizados os sistemas informatizados de gestão de pessoas;
 
@@ -1861,14 +1761,6 @@ Assinatura do Chefe Imediato
 
 Assinatura do Servidor
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 23/12/2020, às 14:38, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17225845&infra… 76/77
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 23/12/2020, às 14:38, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº
 
 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0015394931 e o código CRC D7757ABB.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0017.346365/2020-51 SEI nº 0015394931
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17225845&infra… 77/77

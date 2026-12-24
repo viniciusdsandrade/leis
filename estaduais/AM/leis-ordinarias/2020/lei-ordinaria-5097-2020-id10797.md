@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.097, de 09 de janeiro de 2020
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.097, DE 9 DE JANEIRO DE 2020.
 
 REVOGA a Lei n. 2.990, de 9 de novembro de 2005.
@@ -26,5 +24,3 @@ DECRETA:
 **Art. 1.º** Fica revogada a Lei n. 2.990, de 9 de novembro de 2005.
 
 **Art. 2.º** Esta Lei entra em vigor na data de sua publicação, preservando a coisa julgada, o direito adquirido e o ato jurídico perfeito.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

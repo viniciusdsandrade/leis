@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.164, de 30 de dezembro de 2002
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEIN° 1164 ,DE 30 DE DEZEMBRO DE 2002.
 
 Autoriza o Poder Executivo a alienar, através de doação, bem imóvel do Estado de Rondônia, situado no município de Porto Velho.

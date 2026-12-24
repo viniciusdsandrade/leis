@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.704, de 21 de dezembro de 2001
 
-PODER LEGISLATIVO
-
 LEI Nº 2704 de 21/12/2001
 
 AUTORIZA o Chefe do Poder Executivo a incluir Ação no Plano Plurianual 2.000-2.003 e a abrir crédito adicional especial que especifica, no Orçamento Fiscal vigente da Administração Direta, e dá outras providências.

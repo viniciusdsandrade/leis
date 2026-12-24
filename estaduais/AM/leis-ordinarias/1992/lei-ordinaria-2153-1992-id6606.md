@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.153, de 15 de julho de 1992
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2153 de 15/07/1992
 
 CORRIGE o vencimento dos Cargos de Delegado do Quadro da Polícia Civil do Estado e de Consultoria Especial do Governador e dá outras providências.
@@ -46,5 +44,3 @@ CARGO VENCIMENTO (Cr$ 1,00) CONSULTOR ESPECIAL 4.750,00
 DELEGADO DE POLÍCIA
 
 CARGO VENCIMENTO (Cr$ 1,00) DELEGADO DE POLÍCIA DE 1ª CLASSE DELEGADO DE POLÍCIA DE 2ª CLASSE DELEGADO DE POLÍCIA DE 3ª CLASSE DELEGADO DE POLÍCIA DE 4ª CLASSE 4.750.000 4.275.000 3.847.500 3.462.750
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

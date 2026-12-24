@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.265, de 27 de novembro de 2015
 
-PODER LEGISLATIVO
-
 LEI Nº 4265 de 27/11/2015
 
 DISPÕE sobre a vinculação do Conselho Estadual das Cidades do Amazonas - CONCIDADES/AM, e dá outras providências.

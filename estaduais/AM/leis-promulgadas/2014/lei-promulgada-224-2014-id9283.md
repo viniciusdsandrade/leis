@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 224, de 12 de dezembro de 2014
 
-PODER LEGISLATIVO
-
 LEI PROMULGADA Nº 224 de 12/12/2014
 
 DISPÕE sobre o incentivo à substituição e ao uso racional de sacos e sacolas plásticas disponibilizados por estabelecimentos comerciais, localizados no Estado do Amazonas, e dá outras providências.

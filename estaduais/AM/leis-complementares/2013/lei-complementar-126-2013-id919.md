@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 126, de 07 de novembro de 2013
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI COMPLEMENTAR Nº 126/2013 de 07/11/2013
 
 Ementa: ALTERA, na forma que especifica, a Lei Complementar n. 17, de 15 de abril de 1997, que “DISPÕE sobre a Divisão e a Organização Judiciária do Estado do Amazonas, bem como sobre o Regime Jurídico da Magistratura e a Organização dos Serviços Auxiliares da Justiça.”
@@ -48,5 +46,3 @@ VI - 2.ª Câmara Criminal.”
 **Art. 4.º** As despesas decorrentes da execução desta Lei Complementar correrão à conta das dotações consignadas no Orçamento do Poder Judiciário.
 
 **Art. 5.º** Revogadas as disposições em contrário, esta Lei Complementar entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

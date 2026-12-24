@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 260, de 14 de dezembro de 2023
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI COMPLEMENTAR Nº 260, DE 14 DE DEZEMBRO DE 2023.
 
 ACRESCENTA o artigo 17-A ao Código Tributário do Estado do Amazonas, instituído pela Lei Complementar nº 19, de 29 de dezembro de 1997, INCORPORA à Legislação Tributária os Convênios ICMS nº 81/23 e nº 122/23, e dá outras providências.
@@ -38,5 +36,3 @@ Decreto nº 16.536, de 11 de maio de 1995, pela incorporação à Legislação T
 **Art. 3º** Ficam incorporados à Legislação Tributária do Estado do Amazonas os Convênios ICMS: I - 81, de 22 de junho de 2023; II - 122, de 09 de agosto de 2023.
 
 **Art. 4º** Esta Lei entra em vigor na data de sua publicação, produzindo efeitos a partir de 1º de janeiro de 2024.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.291, de 06 de janeiro de 2025
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.291, DE 6 DE JANEIRO DE 2025.
 
 INSTITUI o Dia Estadual do Social Media.
@@ -38,5 +36,3 @@ IV – estimular o networking e a colaboração entre profissionais da área, fo
 **Art. 3º** No Dia Estadual do Social Media, poderão ser realizadas atividades e eventos, tais como palestras, workshops, seminários e outras ações voltadas para a promoção e valorização dos profissionais de mídia social.
 
 **Art. 4º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

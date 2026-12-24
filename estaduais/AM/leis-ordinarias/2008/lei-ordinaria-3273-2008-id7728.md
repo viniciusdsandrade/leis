@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.273, de 09 de julho de 2008
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3273 de 09/07/2008
 
 DISPÕE sobre a criação de cargos de provimento em comissão que especifica, no Quadro de Pessoal da Unidade de Gerenciamento do Programa Social e Ambiental dos Igarapés de Manaus - UGPI e da Superintendência Estadual de Habitação - SUHAB, e dá outras providências.
@@ -30,5 +28,3 @@ II - Superintendência Estadual de Habitação - SUHAB: 12 (doze) cargos de Asse
 **Art. 2.°** As despesas decorrentes da execução desta Lei correrão à conta das dotações próprias consignadas no orçamento do Poder Executivo para a Unidade de Gerenciamento do Programa Social e Ambiental dos Igarapés de Manaus - UGPI e Superintendência Estadual de Habitação - SUHAB.
 
 **Art. 3.°** Revogadas as disposições em contrário, esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

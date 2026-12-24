@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 76, de 23 de fevereiro de 2010
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI PROMULGADA Nº 76 de 23/02/2010
 
 ESTABELECE que os bares, restaurantes, boates, casas noturnas, ou similares, a divulgar as vinhetas institucionais que versem sobre “direção e bebida alcoólica”.
@@ -36,5 +34,3 @@ LEI PROMULGADA:
 **Art. 4º** - O Estado poderá editar normas para disciplinar esta lei, bem como se encarregará da fiscalização e da arrecadação das multas aplicadas.
 
 **Art. 5º** - Esta lei entra em vigor na data de sua publicação, sendo revogadas as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

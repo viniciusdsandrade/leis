@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.521, de 23 de dezembro de 1998
 
-PODER LEGISLATIVO
-
 LEI Nº 2521 de 23/12/1998
 
 AUTORIZA o Chefe do Poder Executivo a ABRIR Crédito Adicional Especial no Orçamento Fiscal vigente, no valor de R$ 7.420.000,00, no Programa de Trabalho da Secretaria de Estado de Educação e Desportos.

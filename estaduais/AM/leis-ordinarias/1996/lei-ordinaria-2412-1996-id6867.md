@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.412, de 16 de julho de 1996
 
-PODER LEGISLATIVO
-
 LEI Nº 2412 de 16/07/1996
 
 DISPÕE sobre as Diretrizes Orçamentárias para o ano de 1997, e dá outras providências.

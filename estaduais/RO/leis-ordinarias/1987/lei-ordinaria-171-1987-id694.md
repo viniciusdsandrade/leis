@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° DE DEZEMBRO DE 1987.
 
 DE 08 Declara de utilidade pública o Centro de Reabilitação Neurológica Infantil de Cacoal.

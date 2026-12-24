@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 2.279, de 05 de abril de 2010
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 2279DE 5 DE ABRIL DE 2010.
 
 Dá nova redação e acrescenta dispositivo à Lei n° 552, de 14 de janeiro de 1994, considerando suas alterações.

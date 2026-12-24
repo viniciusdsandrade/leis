@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 291, de 03 de dezembro de 2015
 
-PODER LEGISLATIVO
-
 LEI PROMULGADA Nº 291 de 03/12/2015
 
 INSTITUI no âmbito do Estado do Amazonas, a Semana Estadual dos Primeiros Socorros na rede de ensino público e privado.

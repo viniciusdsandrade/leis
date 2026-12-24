@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Emenda Constitucional nº 111, de 15 de junho de 2016
 
-Assembleia Legislativa do Estado de Rondônia
-
 EMENDA CONSTITUCIONAL N° 111/2016
 
 Acrescenta o § 6° ao art. 88, da Constituição do Estado de Rondônia.

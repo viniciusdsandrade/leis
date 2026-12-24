@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 101, de 13 de março de 2012
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI COMPLEMENTAR Nº 101/2012 de 13/03/2012
 
 Ementa: ALTERA, dando-lhes nova redação, dispositivos da Lei Complementar n. 17, de 23 de janeiro de 1997, que disciplina a Divisão e Organização Judiciária do Estado do Amazonas.
@@ -36,5 +34,3 @@ III - o cumprimento de cartas precatórias, rogatórias e de ordem remetidas à 
 **Parágrafo único.** Se da apuração das reclamações ou denúncias resultar sanção disciplinar pelo Corregedor-Geral de Justiça, da decisão caberá recurso para o Tribunal Pleno no prazo de 10 (dez) dias”.
 
 **Art. 5º** - Esta Lei Complementar entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 87 Disponibilização: 13/05/2024 Publicação: 13/05/2024
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.769, DE 13 DE MAIO DE 2024. Autoriza o Poder Executivo a abrir crédito adicional suplementar por superávit financeiro, até o valor de R$ 1.921.492,53, e crédito adicional suplementar por excesso de arrecadação, até o valor de R$ 38.129,33, em favor da unidade orçamentária Secretaria de Estado do Planejamento, Orçamento e Gestão - Sepog.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -39,8 +37,6 @@ MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 CRÉDITO ADICIONAL SUPLEMENTAR POR SUPERÁVIT FINANCEIRO SUPLEMENTA
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=50047306&in… 1/2
-
 SECRETARIA DE ESTADO DO PLANEJAMENTO, 1.921.492,53 ORÇAMENTO E GESTÃO - SEPOG ASSEGURAR A MANUTENÇÃO 13.001.04.122.1015.2087 449093 2.700.0 1.921.492,53 ADMINISTRATIVA DA UNIDADE TOTAL R$ 1.921.492,53
 
 ## ANEXO II
@@ -58,9 +54,3 @@ Código Especificação Tipo de Valor
 REMUNERAÇÃO DE DEPÓSITOS 13210101 A 1.700.0 38.129,33 BANCÁRIOS - PRINCIPAL TOTAL R$ 38.129,33
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 13/05/2024, às 12:01, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0048641327 e o código CRC 237684C0.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.000911/2024-15 SEI nº 0048641327
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=50047306&in… 2/2

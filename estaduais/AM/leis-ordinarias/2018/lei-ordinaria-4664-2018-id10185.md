@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.664, de 18 de setembro de 2018
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.664, DE 18 DE SETEMBRO DE 2018.
 
 INSTITUI o Dia Estadual das Associações Antialcoólicas e de Combate a Outras Drogas, no âmbito do Estado do Amazonas.
@@ -26,5 +24,3 @@ DECRETA:
 **Art. 1.º** Fica instituído, no âmbito do Estado do Amazonas, o Dia Estadual das Associações Antialcoólicas e de Combate a Outras Drogas, a ser celebrado, anualmente, em 9 de junho.
 
 **Art. 2.º** Esta Lei entra em vigor após 60 (sessenta) dias de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444 www.ale.am.gov.br

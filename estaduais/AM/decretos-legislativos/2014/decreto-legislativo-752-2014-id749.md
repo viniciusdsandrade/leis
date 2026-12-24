@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 752, de 03 de dezembro de 2014
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO Nº 752 de 03/12/2014 Ementa:
 
 APROVA as indicações dos nomes de MIMOSA MARIA DE NOGUEIRA PAIVA e MARIA DA CONCEIÇÃO GUERREIRO DA SILVA, como titulares, NATÁLIA DA EIRA MENÊ e DENIS DE OLIVEIRA ROCHA, como suplentes, para recondução e AFRÂNIO DE SÁ e JOSÉ CORREA DE MENEZES, para designação, ao Conselho Fiscal do Serviço Social Autônomo denominado Agência Amazonense de Desenvolvimento Cultural - AADC.
@@ -30,5 +28,3 @@ DECRETO LEGISLATIVO:
 RECONDUZIR Representação Titulares Suplentes Secretaria de Estado de Cultura MIMOSA MARIA DE NOGUEIRA PAIVA NATÁLIA DA EIRA MENÊ Secretaria de Estado da Fazenda MARIA DA CONCEIÇÃO GUERREIRO DA SILVA DENIS MOURA DE OLIVEIRA ROCHA DESIGNAR Sociedade Civil AFRÂNIO DE SÁ JOSÉ CORREA DE MENEZES
 
 **Art. 2.º** Este Decreto Legislativo entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

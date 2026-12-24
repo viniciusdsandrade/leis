@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.590, de 18 de fevereiro de 2011
 
-PODER LEGISLATIVO
-
 LEI Nº 3590 de 18/02/2011
 
 DISPÕE sobre a criação da SECRETARIA DE E S T A D O D E M I N E R A Ç Ã O , GEODIVERSIDADE E RECURSOS HÍDRICOS – SEMGRH, definindo suas finalidades, competências e estrutura organizacional, fixando o seu quadro de cargos comissionados e estabelecendo outras providências.

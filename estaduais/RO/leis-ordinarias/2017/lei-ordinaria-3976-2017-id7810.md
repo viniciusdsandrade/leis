@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 3.976, de 12 de janeiro de 2017
 
-Assembleia Legislativa do Estado de Rondônia
-
 LEI N° 3.976, DE 12 DE JANEIRO DE 2017.
 
 Declara de utilidade pública à Associação Wesleyana de Ação Social - AWAS CENTRAL, com sede no Município de Porto Velho.

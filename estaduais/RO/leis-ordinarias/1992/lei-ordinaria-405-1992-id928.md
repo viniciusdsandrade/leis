@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI NQ 405 , DE 15 DE JUNHO DE 1992.
 
 Dá nova redação ao artigo 39 da Lei nQ 323, de 17 de ju lho de 1991.

@@ -41,8 +41,6 @@ PuWicido no Diário Oficial àíjtfú do di. MUZ> l&\*°
 
 J
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 "jetons" percebidos nos termos dos incisos I e II do artigo 19, ficando vedada, entretanto, a realização de serviços de auditoria e/ou fiscalização.
 
 Ait. 14.
@@ -64,8 +62,6 @@ Art 20.
 I - o Presidente do Tribunal, se o julgador for de primeira instância:
 
 II - a Câmara a que pertencer 07 julgador ou atuar o Representante Fiscal;
-
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
 
 III - a Câmara Plena, caso o impedimento seja argüido contia
 

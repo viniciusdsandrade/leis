@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.798, de 03 de abril de 2019
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.798, DE 3 DE ABRIL DE 2019.
 
 INSTITUI o parcelamento de créditos tributários vencidos referentes ao Imposto sobre Propriedade de Veículo Automotor (IPVA) no Estado do Amazonas.
@@ -37,5 +35,3 @@ LEI:
 **Parágrafo único.** O Poder Executivo fixará percentuais de desconto a serem concedidos nos casos de antecipação do pagamento.
 
 **Art. 5.º** Esta Lei entra em vigor na data de sua publicação e será regulamentada pelo Poder Executivo no prazo de 90 (noventa) dias.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444 www.ale.am.gov.br

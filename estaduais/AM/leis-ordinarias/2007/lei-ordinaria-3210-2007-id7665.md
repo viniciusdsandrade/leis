@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.210, de 28 de dezembro de 2007
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3210 de 28/12/2007
 
 ALTERA, na forma que especifica, a Lei Delegada nº 67, de 18 de maio de 2.007, e estabelece outras providências.
@@ -24,5 +22,3 @@ ALTERA, na forma que especifica, a Lei Delegada nº 67, de 18 de maio de 2.007, 
 **Art. 2.º** Fica incluído no Anexo Único da Lei n.º 2.859, de 12 de dezembro de 2.003 o cargo de Presidente da Comissão de Cooperação e Relações Institucionais do Governo do Estado – CCRIA, em razão da modificação promovida pelo artigo anterior.
 
 **Art. 3.º** Revogadas as disposições em contrário, esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

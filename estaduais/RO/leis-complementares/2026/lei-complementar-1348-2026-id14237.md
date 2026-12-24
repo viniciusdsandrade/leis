@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 181 Disponibilização: 21/09/2026 Publicação: 18/09/2026
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI COMPLEMENTAR N° 1.348, DE 18 DE SETEMBRO DE 2026.
 
 Acresce dispositivo à Lei Complementar n° 680, de 7 de setembro de 2012.
@@ -38,11 +36,3 @@ Rondônia, 18 de setembro de 2026; 205° da Independência e 138° da República
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 18/09/2026, às 19:16, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-Lei Complementar N° 1.348, DE 18 DE SETEMBRO DE 2026. (75958887) SEI 0029.042516/2025-70 / pg. 1
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 75958887 e o código CRC 3734DBDF.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0029.042516/2025-70 SEI nº 75958887
-
-Lei Complementar N° 1.348, DE 18 DE SETEMBRO DE 2026. (75958887) SEI 0029.042516/2025-70 / pg. 2

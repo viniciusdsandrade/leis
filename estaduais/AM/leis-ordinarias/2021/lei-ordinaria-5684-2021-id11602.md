@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.684, de 12 de novembro de 2021
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.684, DE 12 DE NOVEMBRO DE 2021.
 
 DISPÕE sobre a vedação da exigência de experiência prévia na seleção ou contratação de candidatos (as) às vagas de estágios, no âmbito do Estado do Amazonas.
@@ -28,5 +26,3 @@ DECRETA:
 **Art. 2º** O Poder Executivo poderá regulamentar a presente Lei a fim de garantir a sua devida execução.
 
 **Art. 3º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

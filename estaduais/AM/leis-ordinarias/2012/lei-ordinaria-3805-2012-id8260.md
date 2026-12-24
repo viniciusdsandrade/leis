@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.805, de 30 de agosto de 2012
 
-PODER LEGISLATIVO
-
 LEI Nº 3805 de 30/08/2012
 
 INSTITUI o Programa de Incentivo ao Uso de Insumos Agropecuários, Semoventes, Máquinas e Equipamentos Agrícolas e Produtos Extrativos - PROINSUMOS, e dá outras providências.

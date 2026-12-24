@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 134, de 28 de fevereiro de 2013
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI PROMULGADA Nº 134 de 28/02/2013
 
 DISPÕE sobre a garantia de produtos substituídos por motivo de defeito insanável do fabricante.
@@ -26,5 +24,3 @@ LEI PROMULGADA:
 **Art. 1.º** Na substituição de produtos duráveis ou não duráveis por outro da mesma espécie, em razão de vício insanável que o tornou impróprio para o uso ou que lhe diminuiu o valor, será concedido ao consumidor novo termo de garantia equivalente ao mesmo prazo do anterior, sendo vedada a exoneração contratual do fornecedor.
 
 **Art. 2.º** Esta lei entrará em vigor no prazo de 180 (cento e oitenta) dias a contar da data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

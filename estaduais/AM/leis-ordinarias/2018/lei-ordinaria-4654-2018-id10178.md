@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.654, de 29 de agosto de 2018
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.654, DE 29 DE AGOSTO DE 2018.
 
 INSTITUI no âmbito do Estado do Amazonas o Programa de Assistência às Pessoas Portadoras da Doença Celíaca.
@@ -47,5 +45,3 @@ V - organização de seminários e treinamentos, com vistas à capacitação dos
 VI - criação de um cadastro quantitativo para apurar a incidência da doença celíaca no Estado do Amazonas.
 
 **Art. 4.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444 www.ale.am.gov.br

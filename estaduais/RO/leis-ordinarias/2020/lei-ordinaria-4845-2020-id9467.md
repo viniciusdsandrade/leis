@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 170 Disponibilização: 02/09/2020 Publicação: 01/09/2020
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 4.845, DE 1° DE SETEMBRO DE 2020.
 
 Dispõe sobre o benefício do pagamento de meia-entrada para doadores regulares de sangue ou de medula óssea em espetáculos artístico-culturais e esportivos, realizados no âmbito do Estado de Rondônia, e dá outras providências.
@@ -41,7 +39,7 @@ Lei Federal nº 12.933, de 2013, não podendo haver restrições de horário ou 
 
 **Art. 4°.** Os estabelecimentos abrangidos por esta Lei afixarão em locais visíveis da bilheteria e da portaria cartazes contendo informações sobre as condições para gozo do benefício da meia-entrada e os telefones dos órgãos de fiscalização.
 
-**Art. 5°.** O descumprimento do disposto nesta Lei sujeitará o infrator às seguintes penalidades: https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=14734055&in… 1/2
+**Art. 5°.** O descumprimento do disposto nesta Lei sujeitará o infrator às seguintes penalidades:
 
 I - advertência, quando da primeira autuação da infração;
 
@@ -63,10 +61,4 @@ IV - cassação da licença do estabelecimento ou de atividade.
 
 Palácio do Governo do Estado de Rondônia, em 1° de setembro de 2020, 132° da República.
 
-MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 01/09/2020, às 18:12, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0013152938 e o código CRC 881948D7.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.325695/2020-41 SEI nº 0013152938
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=14734055&in… 2/2
+MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 01/09/2020, às 18:12, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.

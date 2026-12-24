@@ -14,8 +14,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 1.029, de 14 de dezembro de 2022
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO Nº 1.029, DE 14 DE DEZEMBRO DE 2022.
 
 APROVA a Prestação de Contas Anual do Governo do Estado do Amazonas, exercícios de 2019 e 2020.
@@ -39,5 +37,3 @@ Deputado SINÉSIO CAMPOS Deputado FAUSTO JÚNIOR 2º Secretário 3º Secretário
 Deputado FELIPE SOUZA Deputada THEREZINHA RUIZ Ouvidor Corregedor
 
 Visto: WANDER MOTTA Diretor-Geral
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

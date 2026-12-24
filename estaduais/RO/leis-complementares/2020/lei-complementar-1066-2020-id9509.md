@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 199 Disponibilização: 09/10/2020 Publicação: 09/10/2020
 
-GOVERNADORIA - CASA CIVIL
-
 LEI COMPLEMENTAR N° 1.066, DE 8 DE OUTUBRO DE 2020.
 
 Altera, acresce e revoga dispositivos da Lei Complementar n° 1.064, de 21 de agosto de 2020.
@@ -55,14 +53,6 @@ Palácio do Governo do Estado de Rondônia, em 8 de outubro de 2020, 132° da Re
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 09/10/2020, às 09:22, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_visualizar&acao\_origem=protocolo\_pesquisa\_rapida&id\_documento=156543… 1/2
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0013976999 e o código CRC A679766E.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0064.199392/2019-29 SEI nº 0013976999
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 09/10/2020, às 09:22, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
 Criado por 51806088215, versão 4 por 49755811249 em 08/10/2020 10:36:04.
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_visualizar&acao\_origem=protocolo\_pesquisa\_rapida&id\_documento=156543… 2/2

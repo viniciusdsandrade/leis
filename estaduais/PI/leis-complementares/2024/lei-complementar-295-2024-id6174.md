@@ -37,11 +37,7 @@ XV - firmar e homologar Termo de Ajustamento de Conduta Disciplinar quando o acu
 
 "Art. 23................................................................................................................
 
-XIX - homologar Termo de Ajustamento de Conduta Disciplinar firmado nos casos em
-
-LEI COMPLEMENTAR 295 (012607841) SEI 00010.005082/2024-45 / pg. 1
-
-que seria competente para julgar o respectivo processo administrativo disciplinar. (NR) (...)"
+XIX - homologar Termo de Ajustamento de Conduta Disciplinar firmado nos casos em que seria competente para julgar o respectivo processo administrativo disciplinar. (NR) (...)"
 
 "Art. 25................................................................................................................
 
@@ -69,8 +65,6 @@ III - descumprimento de dever funcional ou procedimento incorreto.
 
 **Parágrafo único.** As visitas de inspeção não oferecerão notas, conceitos ou quaisquer outros apontamentos funcionais, mas delas poderão advir recomendações ou quaisquer outras medidas correicionais de atribuição do Corregedor-Geral, inclusive, a determinação de Correição Extraordinária." (NR)
 
-LEI COMPLEMENTAR 295 (012607841) SEI 00010.005082/2024-45 / pg. 2
-
 "Art. 145. A correição ordinária será efetuada pelo Corregedor-Geral, diretamente ou por delegação de competência, inclusive, para seus Assessores, com a finalidade de verificar a regularidade do serviço, a eficiência, pontualidade, assiduidade e integridade dos membros do Ministério Público, no exercício de suas funções, bem como a observância ao cumprimento de seus deveres funcionais e das normas e determinações de caráter obrigatório, advindas do Conselho, da Corregedoria Nacional do Ministério Público, da Procuradoria-Geral de Justiça e da Corregedoria-Geral do Ministério Público do Estado do Piauí. (NR)
 
 **§ 1º** A Corregedoria-Geral realizará, anualmente, correições ordinárias, em no mínimo um terço dos órgãos de execução. (NR)
@@ -90,8 +84,6 @@ LEI COMPLEMENTAR 295 (012607841) SEI 00010.005082/2024-45 / pg. 2
 **§ 2º** As orientações terão caráter específico, não vinculativo e atenderão às consultas gerais efetuadas perante o órgão correicional. (NR)
 
 **§ 3º** As recomendações terão caráter geral, sem vinculação e servirão para indicar aspectos gerais ou específicos da atuação finalística dos membros." (NR)
-
-LEI COMPLEMENTAR 295 (012607841) SEI 00010.005082/2024-45 / pg. 3
 
 "Art. 148. Sempre que, em correição ou visita de inspeção, verificar-se a violação dos deveres impostos aos membros do Ministério Público, o órgão de correição tomará notas reservadas do que coligir o exame dos autos, livros, papéis e das demais informações obtidas de sistema informatizado ou de quaisquer pessoas, desde que colhidas e/ou obtidas por meios lícitos, e, após relatório, estes deverão ser encaminhados ao Corregedor-Geral para análise acerca de instauração do devido procedimento disciplinar adequado à hipótese ou para o seu devido encaminhamento à autoridade competente para promover a instauração da adequada persecução disciplinar. (NR)
 
@@ -115,11 +107,7 @@ II - de 45 (quarenta e cinco) a 90 (noventa) dias, em caso de inobservância das
 
 **§ 1º** Enquanto perdurar, a suspensão acarretará a perda dos direitos e vantagens decorrentes do exercício do cargo e da metade dos vencimentos e das vantagens pecuniárias a este relativa, vedada a sua conversão em multa, não podendo ter início durante período de férias ou de licença. (NR)
 
-**§ 2º** A pena de suspensão impossibilitará a inclusão do membro condenado em lista de promoção por merecimento ou remoção, pelo prazo de dois anos, contados a partir de sua
-
-LEI COMPLEMENTAR 295 (012607841) SEI 00010.005082/2024-45 / pg. 4
-
-imposição. (NR) (...)"
+**§ 2º** A pena de suspensão impossibilitará a inclusão do membro condenado em lista de promoção por merecimento ou remoção, pelo prazo de dois anos, contados a partir de sua imposição. (NR) (...)"
 
 "Art. 157. A pena de demissão será aplicada aos membros não vitaliciados no cargo, nos casos de: (NR)
 
@@ -147,8 +135,6 @@ II - ao Conselho Superior do Ministério Público para a aplicação de quaisque
 
 **§ 6º** As decisões aplicadas de pena disciplinar, constarão do prontuário do infrator, com menção dos fatos que lhe deram causa, devendo o Setor de Recursos Humanos manter cadastro específico e atualizado das penalidades aplicadas aos membros do Ministério
 
-LEI COMPLEMENTAR 295 (012607841) SEI 00010.005082/2024-45 / pg. 5
-
 Público. (NR)
 
 **§ 7º** As decisões condenatórias transitadas em julgado serão comunicadas à Corregedoria Geral, no prazo de até 05(cinco) dias, acompanhadas com cópia da certidão de trânsito em julgado e do ato de aplicação da sanção. (NR)
@@ -170,8 +156,6 @@ III - a reincidência, bem como a existência ou inexistência de outro processo
 I - em dois anos, a falta punível com advertência ou censura; (NR)
 
 II - em quatro anos, a falta punível com suspensão; (NR)
-
-LEI COMPLEMENTAR 295 (012607841) SEI 00010.005082/2024-45 / pg. 6
 
 III - em seis anos, a falta punível com a demissão ou disponibilidade. (NR)
 
@@ -211,8 +195,6 @@ VI - eventual ordem ou decisão judicial que determine a suspensão da tramitaç
 
 **Art. 2º** A SEÇÃO V DO PROCESSO DISCIPLINAR DISPOSIÇÕES
 
-LEI COMPLEMENTAR 295 (012607841) SEI 00010.005082/2024-45 / pg. 7
-
 PRELIMINARES contida no CAPÍTULO X DO REGIME DISCIPLINAR passa a vigorar contendo o
 
 título “DOS PROCEDIMENTOS E DO PROCESSO ADMINISTRATIVO DISCIPLINARES DISPOSIÇÕES GERAIS” com as seguintes subseções contendo alterações, acréscimos e nova organização topográfica de seus dispositivos que passam a vigorar da seguinte forma: "SEÇÃO V DOS PROCEDIMENTOS E DO PROCESSO ADMINISTRATIVO DISCIPLINARES DISPOSIÇÕES GERAIS
@@ -227,8 +209,6 @@ título “DOS PROCEDIMENTOS E DO PROCESSO ADMINISTRATIVO DISCIPLINARES DISPOSI�
 
 **§ 4º** A divulgação, pelo membro investigado, acusado ou na condição de defensor dativo, das informações concernentes aos procedimentos previstos no caput em desacordo com as hipóteses previstas nos parágrafos anteriores, configura a infração disciplinar prevista no art. 157, inciso III, desta Lei, sujeitando-o à pena disciplinar de demissão ou disponibilidade, nos termos do caput do precitado artigo ou do art. 158 da aludida lei orgânica, ressalvada a possibilidade de encaminhamento à Ordem dos Advogados do Brasil para a apuração de infração disciplinar e/ou ética quando a divulgação nessa hipótese for realizada por advogado, sem prejuízo da apuração das responsabilidades civil e criminal na forma da lei. (NR)
 
-LEI COMPLEMENTAR 295 (012607841) SEI 00010.005082/2024-45 / pg. 8
-
 e criminal na forma da lei. (NR)
 
 **§ 5º** Eventual manejo ou oposição, na via administrativa, de meio de impugnação ou exceção, pelo membro investigado ou acusado, bem como pelo seu defensor, durante o curso dos procedimentos previstos no caput, não suspenderá a sua tramitação nem o seu processamento e caso, ao final da instrução do procedimento, haja a comprovação de que o meio de impugnação ou exceção se tratara apenas de um estratagema para criar obstáculos e embaraços com o fim de tumultuar a investigação, como deduzir pretensão ou defesa contra texto expresso de lei ou fato incontroverso, opuser resistência injustificada ao andamento do procedimento, proceder de modo temerário em qualquer incidente ou ato do procedimento, provocar incidente manifestamente infundado e interpuser recurso com intuito manifestamente protelatório, deverá ocorrer a exasperação da pena disciplinar durante o processo de individualização da sanção disciplinar, nos termos do art. 160, §8º, inciso II, desta lei. (NR)
@@ -241,11 +221,7 @@ e criminal na forma da lei. (NR)
 
 **§ 9º** A autoridade mencionada no §7º, mediante despacho fundamentado, considerará suprida a eventual ausência de qualificação ou defeito de representação e dará prosseguimento ao feito, quando a gravidade e/ou a relevância dos fatos noticiados exigirem apuração, caso em que a Corregedoria-Geral ou autoridade ou comissão processante constará como autora. (NR)
 
-**§ 10.** As comunicações, notificações e intimações no âmbito dos procedimentos disciplinares previstos no caput ocorrerão, preferencialmente, via correio eletrônico,
-
-LEI COMPLEMENTAR 295 (012607841) SEI 00010.005082/2024-45 / pg. 9
-
-aplicativo de mensagens instantâneas ou recursos tecnológicos similares, observadas as diretrizes do Conselho Nacional do Ministério Público, bem como as que se encontrarem vigentes no âmbito do Ministério Público do Estado do Piauí.(NR)
+**§ 10.** As comunicações, notificações e intimações no âmbito dos procedimentos disciplinares previstos no caput ocorrerão, preferencialmente, via correio eletrônico, aplicativo de mensagens instantâneas ou recursos tecnológicos similares, observadas as diretrizes do Conselho Nacional do Ministério Público, bem como as que se encontrarem vigentes no âmbito do Ministério Público do Estado do Piauí.(NR)
 
 **§ 11.** As comunicações pelos meios estabelecidos no parágrafo anterior dirigir-se-ão aos envolvidos, aos advogados e às testemunhas. (NR)
 
@@ -275,8 +251,6 @@ II - à juntada aos autos do aviso de recebimento, quando houver;
 
 III - à juntada aos autos do mandado cumprido, quando houver;
 
-LEI COMPLEMENTAR 295 (012607841) SEI 00010.005082/2024-45 / pg. 10
-
 IV - ao fim da dilação assinada pelo Corregedor-Geral ou presidente da Comissão, quando a citação ou a intimação for por edital;
 
 V - à data de juntada do comunicado de realização do ato pela autoridade deprecada ou, não havendo esse, a data de juntada da carta precatória aos autos de origem devidamente cumprida, quando a citação ou a intimação se realizar em cumprimento de carta; e
@@ -301,11 +275,7 @@ VII - à data de publicação no Diário Oficial eletrônico da instituição, q
 
 **Art. 166-C.** Concluindo o Corregedor-Geral ou autoridade competente pela instauração de reclamação disciplinar, sindicância ou processo administrativo disciplinar contra membro do Ministério Público, deverá ser feita, na capa dos autos físicos ou em campo correspondente quando se tratar de autos eletrônicos, a anotação do prazo prescricional aplicável, em tese, à penalidade das infrações disciplinares que tenham motivado a instauração do procedimento. (NR)
 
-**§ 1º** O termo final do prazo de prescrição a ser aposto na capa dos autos e registrado no
-
-LEI COMPLEMENTAR 295 (012607841) SEI 00010.005082/2024-45 / pg. 11
-
-sistema informatizado deverá tomar como base a pena mínima ou correspondente aplicável em tese. (NR)
+**§ 1º** O termo final do prazo de prescrição a ser aposto na capa dos autos e registrado no sistema informatizado deverá tomar como base a pena mínima ou correspondente aplicável em tese. (NR)
 
 **§ 2º** Havendo pluralidade de investigados ou de acusados, ou imputação da prática de mais de uma infração disciplinar, considerar-se-á o menor dos prazos de prescrição. (NR)
 
@@ -326,8 +296,6 @@ sistema informatizado deverá tomar como base a pena mínima ou correspondente a
 **§ 4º** Contra a decisão que não homologa o Termo de Ajustamento de Conduta Disciplinar caberá recurso, no prazo de 05 (cinco) dias, dirigido ao Colégio de Procuradores de Justiça. (NR)
 
 **§ 5º** O descumprimento das condições estipuladas no Termo de Ajustamento de Conduta Disciplinar ou a prática de nova infração disciplinar acarretará a instauração do correspondente processo administrativo disciplinar. (NR)
-
-LEI COMPLEMENTAR 295 (012607841) SEI 00010.005082/2024-45 / pg. 12
 
 **§ 6º** O Termo de Ajustamento de Conduta Disciplinar firmado em desacordo com as disposições regulamentares aplicáveis é nulo, não se aplicando a regra prevista no art. 189, §§1º, 2º e 3º desta lei. (NR)
 
@@ -359,11 +327,7 @@ VI - caso não atenda aos requisitos previstos nas disposições do §§ 6º ao 
 
 I - nos casos de a persecução disciplinar se encontrar inserida na sua competência, determinar a conversão da notícia de fato disciplinar em reclamação disciplinar ou determinar, desde logo, a conversão de notícia de fato disciplinar em sindicância ou processo administrativo disciplinar; ou
 
-II - encaminhar a notícia de fato para a autoridade competente para promover a persecução disciplinar no caso concreto, que analisará a possibilidade de conversão da
-
-LEI COMPLEMENTAR 295 (012607841) SEI 00010.005082/2024-45 / pg. 13
-
-notícia de fato disciplinar em reclamação disciplinar ou determinar, desde logo, a conversão de notícia de fato disciplinar em sindicância ou processo administrativo disciplinar.
+II - encaminhar a notícia de fato para a autoridade competente para promover a persecução disciplinar no caso concreto, que analisará a possibilidade de conversão da notícia de fato disciplinar em reclamação disciplinar ou determinar, desde logo, a conversão de notícia de fato disciplinar em sindicância ou processo administrativo disciplinar.
 
 **Art. 167-B.** A notícia de fato disciplinar deverá ser concluída no prazo de 30 (trinta) dias, prorrogável, fundamentadamente, por até 90 (noventa) dias. (NR)
 
@@ -387,8 +351,6 @@ I - rejeitar, de plano, o pedido, se estiver insuficientemente instruído ou nã
 
 II - negar seguimento à reclamação, por ser manifestamente inadmissível, improcedente ou prejudicada;
 
-LEI COMPLEMENTAR 295 (012607841) SEI 00010.005082/2024-45 / pg. 14
-
 III - instaurar no âmbito de sua competência a sindicância quando ainda houver manifesta necessidade de realização de diligências investigatórias de maior amplitude com o fim de elucidar precisamente o objeto da notícia de falta disciplinar ou encaminhar os autos à autoridade competente no caso concreto para a instauração da sindicância;
 
 IV - instaurar o processo administrativo disciplinar no âmbito da sua competência, se houver indícios suficientes de autoria e materialidade da infração disciplinar.
@@ -407,11 +369,7 @@ IV - instaurar o processo administrativo disciplinar no âmbito da sua competên
 
 **§ 3º** O Corregedor-Geral do Ministério Público presidirá a sindicância quando o sindicado for Promotor ou Procurador de Justiça, podendo solicitar ao Procurador-Geral de Justiça a designação de até dois membros de categoria ou entrância igual ou superior à do acusado para auxiliar nos trabalhos. (NR)
 
-**§ 4º** No caso de o Sindicado ser o Procurador-Geral de Justiça, a sindicância será
-
-LEI COMPLEMENTAR 295 (012607841) SEI 00010.005082/2024-45 / pg. 15
-
-presidida pelo decano do Colégio de Procuradores de Justiça. (NR)
+**§ 4º** No caso de o Sindicado ser o Procurador-Geral de Justiça, a sindicância será presidida pelo decano do Colégio de Procuradores de Justiça. (NR)
 
 **§ 5º** As atribuições do Corregedor-Geral inerentes à condução e à conclusão da sindicância poderão ser exercidas pelo Corregedor-Geral Substituto independentemente de qual seja o motivo do afastamento ou da impossibilidade de atuação daquele. (NR)
 
@@ -437,11 +395,7 @@ VI - encerrada a investigação, a autoridade sindicante elaborará o relatório
 
 **§ 2º** O procurador ou defensor dativo terá vista dos autos durante o prazo para exercício da faculdade processual prevista no inciso II do art. 170. (NR)
 
-**§ 3º** Suspendem o prazo para a conclusão da sindicância, a realização, determinada de
-
-LEI COMPLEMENTAR 295 (012607841) SEI 00010.005082/2024-45 / pg. 16
-
-oficio ou a requerimento do acusado, das seguintes diligências probatórias: (NR)
+**§ 3º** Suspendem o prazo para a conclusão da sindicância, a realização, determinada de oficio ou a requerimento do acusado, das seguintes diligências probatórias: (NR)
 
 I - realização de perícias;
 
@@ -471,8 +425,6 @@ Subseção IV Do Processo Administrativo Disciplinar “Art. 172. O processo adm
 
 **Art. 173.** O processo administrativo disciplinar iniciar-se-á dentro de cinco dias após a constituição da comissão e deverá estar concluído dentro de 180 (cento e oitenta) dias, a contar da instalação dos trabalhos, prorrogável por igual período, por decisão fundamentada de seu presidente, à vista da imprescindibilidade da realização ou conclusão de diligências. (NR)
 
-LEI COMPLEMENTAR 295 (012607841) SEI 00010.005082/2024-45 / pg. 17
-
 **Art. 174.** ........................................................................................................
 
 **§ 3º** As atribuições do Corregedor-Geral inerentes à condução e à conclusão do processo administrativo disciplinar poderão ser exercidas pelo Corregedor-Geral Substituto independentemente de qual seja o motivo do afastamento ou da impossibilidade de atuação daquele. (NR)
@@ -496,8 +448,6 @@ IV - nos casos quando a produção de provas seja complexa ou demande período d
 **§ 2º** Se a citação não for consumada pelo motivo de o acusado não ser encontrado, de estar impondo obstáculo ou se esquivando da citação, far-se-á por Edital, com prazo de cinco dias, publicado uma vez no Diário Oficial eletrônico da instituição. (NR)
 
 **§ 3º** Se o acusado não atender à citação por edital, será declarado revel, designando-se, para promover-lhe a defesa, defensor dativo dentre os membros do Ministério Público, de categoria funcional ou entrância igual ou superior ao do acusado, o qual não poderá se escusar da incumbência, salvo se explicitar justo motivo, sob pena de responder disciplinarmente pela infração ao dever funcional tipificado no art. 82, inciso XIV, desta Lei. (NR)
-
-LEI COMPLEMENTAR 295 (012607841) SEI 00010.005082/2024-45 / pg. 18
 
 **§ 4º** O acusado, depois de citado, não poderá, sob pena de prosseguir o processo à sua revelia, deixar de comparecer ou atender, sem justo motivo, aos atos processuais para os quais tenha sido regularmente intimado. (NR)
 
@@ -525,11 +475,7 @@ LEI COMPLEMENTAR 295 (012607841) SEI 00010.005082/2024-45 / pg. 18
 
 **Art. 179.** Preferencialmente como último ato da instrução, será realizado o interrogatório do acusado sobre os fatos imputados, admitindo-se reperguntas da acusação e da defesa. (NR)
 
-**§ 1º** Na ausência ocasional do defensor do acusado, o presidente da comissão designará um defensor dativo dentre os membros do Ministério Público, de categoria funcional ou entrância igual ou superior ao do acusado, o qual não poderá se escusar da incumbência,
-
-LEI COMPLEMENTAR 295 (012607841) SEI 00010.005082/2024-45 / pg. 19
-
-salvo se explicitar justo motivo, sob pena de responder disciplinarmente pela infração ao dever funcional tipificado no art. 82, inciso XIV, desta lei. (NR)
+**§ 1º** Na ausência ocasional do defensor do acusado, o presidente da comissão designará um defensor dativo dentre os membros do Ministério Público, de categoria funcional ou entrância igual ou superior ao do acusado, o qual não poderá se escusar da incumbência, salvo se explicitar justo motivo, sob pena de responder disciplinarmente pela infração ao dever funcional tipificado no art. 82, inciso XIV, desta lei. (NR)
 
 **§ 2º** Somente em casos excepcionais, em que a necessidade da diligência decorra da própria instrução, é que se procederá à coleta de prova depois do interrogatório do acusado. (NR)
 
@@ -551,8 +497,6 @@ salvo se explicitar justo motivo, sob pena de responder disciplinarmente pela in
 
 **Art. 186.** No prazo de 20 (vinte) dias, contados do recebimento do processo disciplinar, a autoridade ou órgão julgador proferirá, motivadamente, a sua decisão pela absolvição ou condenação do acusado, ressalvada a hipótese de consumação da prescrição ou de outra questão processual de ordem pública que impeça juridicamente a análise do mérito. (NR)
 
-LEI COMPLEMENTAR 295 (012607841) SEI 00010.005082/2024-45 / pg. 20
-
 **§ 1º** Se para formar a sua convicção o julgador considerar necessária a realização de esclarecimentos ou de complementação instrutória, poderá converter o julgamento em diligência, devolvendo os autos à comissão processante para os fins que indicar. (NR)
 
 **§ 2º** Retornando os autos da comissão, após a conclusão das diligências, a autoridade ou órgão julgador proferirá motivadamente, no prazo previsto no caput ou em disposição regimental, a sua decisão pela absolvição ou condenação do acusado, ressalvada a hipótese de consumação da prescrição ou de outra questão processual de ordem pública que impeça juridicamente a análise do mérito. (NR)
@@ -573,11 +517,7 @@ LEI COMPLEMENTAR 295 (012607841) SEI 00010.005082/2024-45 / pg. 20
 
 "Art. 191. São irrecorríveis as decisões que determinarem a instauração de notícia de fato disciplinar, reclamação disciplinar, sindicância ou processo administrativo disciplinar, bem como os despachos ou atos de mero expediente. (NR) (...)"
 
-"Art. 192. O recurso deverá ser interposto, no prazo de 10 (dez) dias, contados da
-
-LEI COMPLEMENTAR 295 (012607841) SEI 00010.005082/2024-45 / pg. 21
-
-intimação, por meio de petição dirigida ao Procurador-Geral de Justiça, contendo, desde logo, as razões de impugnação, cuja legitimidade recursal se restringe ao acusado ou ao seu defensor, bem como ao Corregedor-Geral no caso de absolvição ou desclassificação da pena sugerida pela Comissão Processante. (NR) (...)"
+"Art. 192. O recurso deverá ser interposto, no prazo de 10 (dez) dias, contados da intimação, por meio de petição dirigida ao Procurador-Geral de Justiça, contendo, desde logo, as razões de impugnação, cuja legitimidade recursal se restringe ao acusado ou ao seu defensor, bem como ao Corregedor-Geral no caso de absolvição ou desclassificação da pena sugerida pela Comissão Processante. (NR) (...)"
 
 "Art. 200. A Comissão Revisora, com ou sem alegações do requerente, relatará o processo no prazo de dez dias, e o encaminhará ao Colégio de Procuradores de Justiça que decidirá no prazo de trinta dias, cujo julgamento se dará de acordo com as normas regimentais. (NR) (...)"
 
@@ -609,12 +549,4 @@ PALÁCIO DE KARNAK, em Teresina (PI), 20 de maio de 2024.
 
 (assinado eletronicamente) MARCELO NUNES NOLLETO
 
-LEI COMPLEMENTAR 295 (012607841) SEI 00010.005082/2024-45 / pg. 22
-
 Secretário de Governo Documento assinado eletronicamente por RAFAEL TAJRA FONTELES, Governador do Estado do Piauí, em 29/05/2024, às 08:49, conforme horário oficial de Brasília, com fundamento no Cap. III, Art. 14 do Decreto Estadual nº 18.142, de 28 de fevereiro de 2019. Documento assinado eletronicamente por MARCELO NUNES NOLLETO - Matr.0371313-0, Secretário de Governo do Estado do Piauí, em 29/05/2024, às 08:46, conforme horário oficial de Brasília, com fundamento no Cap. III, Art. 14 do Decreto Estadual nº 18.142, de 28 de fevereiro de 2019.
-
-A autenticidade deste documento pode ser conferida no site https://sei.pi.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código verificador 012607841 e o código CRC C118DCBD.
-
-Referência: Caso responda este Documento, indicar expressamente o Processo nº SEI nº 012607841 00010.005082/2024-45
-
-LEI COMPLEMENTAR 295 (012607841) SEI 00010.005082/2024-45 / pg. 23

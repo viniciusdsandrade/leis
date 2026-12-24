@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.207, de 17 de fevereiro de 2023
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.207, DE 17 DE FEVEREIRO DE 2023.
 
 DISPÕE sobre o acompanhamento e fiscalização, no âmbito interno, da previdência complementar dos membros e servidores do Poder Legislativo, e dá outras providências.
@@ -38,5 +36,3 @@ art. 2º serão definidas no ato normativo que a constituir, devendo dela fazer 
 **Art. 5º** Pelo exercício da função de Presidente da Mesa Diretora e de Comissão Permanente os membros da Casa farão jus a um terço do respectivo subsídio, cujo pagamento observará o teto remuneratório previsto no art. 109, X, da Constituição Estadual.
 
 **Art. 6º** Esta Lei entra em vigor na data da sua publicação, com efeitos financeiros a partir de 1º de fevereiro de 2023.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

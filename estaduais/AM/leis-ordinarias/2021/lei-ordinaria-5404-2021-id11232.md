@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.404, de 24 de fevereiro de 2021
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.404, DE 24 DE FEVEREIRO DE 2021.
 
 ASSEGURA às mulheres com alto risco de desenvolvimento de câncer de mama o acesso gratuito ao teste de mapeamento genético.
@@ -31,5 +29,3 @@ LEI:
 **Art. 3.º** As mulheres que apresentarem a mutação no gene BRCA identificada pelo exame genético poderão optar pela realização da cirurgia de mastectomia profilática e de reconstrução da mama através do Sistema Único de Saúde - SUS, nos termos da Lei Federal n. 9.797, de 1999.
 
 **Art. 4.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

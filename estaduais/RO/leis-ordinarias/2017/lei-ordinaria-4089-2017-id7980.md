@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N. 4.089, DE 20 DE JUNHO DE 2017. Dispõe sobre a reposição salarial aos servidores ativos e inativos do Tribunal de Contas do Estado de Rondônia, com vista a recompor as perdas inflacionárias e dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.063, de 27 de dezembro de 2019
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.063, DE 27 DE DEZEMBRO DE 2019.
 
 ALTERA os incisos V e VI do artigo 3.º da Lei Estadual n. 3.995, de 15 de janeiro de 2014, e dá outras providências.
@@ -30,5 +28,3 @@ V – data e número do contrato administrativo ou processo licitatório corresp
 VI – número de telefone e endereço do órgão ou entidade responsável pela fiscalização da obra; (...).”
 
 **Art. 2.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

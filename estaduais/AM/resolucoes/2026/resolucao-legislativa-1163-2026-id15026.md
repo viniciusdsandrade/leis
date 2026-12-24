@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 1.163, de 23 de junho de 2026
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 RESOLUÇÃO LEGISLATIVA Nº 1.163, DE 22 DE JUNHO DE 2026.
 
 CONCEDE a Medalha de Mérito Jurídico Ministro José Bernardo Cabral ao Senhor FLÁVIO CORDEIRO ANTONY FILHO.
@@ -26,5 +24,3 @@ A MESA DIRETORA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS, nos termos do a
 **Parágrafo único.** A outorga da Medalha será realizada no Plenário Ruy Araújo em Sessão Solene na Assembleia Legislativa, preferencialmente no dia 11 de agosto, como referência ao dia do Jurista e do Advogado, de acordo com a data e horário a serem definidos pela Mesa Diretora.
 
 **Art. 2º** Esta Resolução Legislativa entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

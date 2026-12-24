@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 140 Disponibilização: 14/07/2021 Publicação: 13/07/2021
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.058, DE 13 DE JULHO DE 2021.
 
 Autoriza o Poder Executivo a abrir Crédito Adicional Especial por Anulação, até o valor de R$ 4.000,00, e cria Ações, em favor da Unidade Orçamentária Secretaria de Estado de Segurança, Defesa e Cidadania - SESDEC.
@@ -41,8 +39,6 @@ MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 CRÉDITO POR ANULAÇÃO REDUZ Fonte Código Especificação Despesa de Valor Recurso SECRETARIA DE ESTADO DE SEGURANÇA, DEFESA E 4.000,00 CIDADANIA - SESDEC
 
-https://sei.sistemas.ro.gov.br/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=21355782&infra\_… 1/4
-
 15.001.06.181.2075.2176 PROMOVER AÇÕES OPERACIONAIS 339015 0216 4.000,00 DE SEGURANÇA PÚBLICA TOTAL R$ 4.000,00
 
 ## ANEXO II
@@ -64,8 +60,6 @@ PROGRAMA 2075 - SEGURANÇA PÚBLICA, JUNTOS SOMOS MAIS EFICAZES
 Tipo da Ação: Projeto.
 
 Finalidade: Execução de projetos e planejamento para aquisição de bens permanentes, visando modernizar e Reequipar as Unidades de segurança pública, objetivando garantir a agilidade dos serviços e o atendimento dos usuários com qualidade e economia dos gastos, por meio da celebração de Convênios firmados com a União.
-
-https://sei.sistemas.ro.gov.br/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=21355782&infra\_… 2/4
 
 Modo de Execução: Aquisição de Equipamentos e Material Permanentes.
 
@@ -115,8 +109,6 @@ Tipo da Ação: Projeto.
 
 Finalidade: Aprimorar a infraestrutura a fim de atender todas as unidades de segurança pública que integram esta SESDEC, executando projetos de obras com construção, reformas, manutenções e reparos, visando garantir a agilidade dos serviços e o atendimento dos usuários com qualidade, por meio da celebração de Convênios firmados com a União.
 
-https://sei.sistemas.ro.gov.br/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=21355782&infra\_… 3/4
-
 Modo de Execução: Integrar a operação da área de segurança através da padronização e normatização dos processos de trabalho.
 
 Função: Segurança Pública.
@@ -134,9 +126,3 @@ Unidade de Medida: Metro Quadrado.
 Meta Física: Acumulativa.
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 13/07/2021, às 17:30, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0019193255 e o código CRC E656467D.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.216257/2021-17 SEI nº 0019193255
-
-https://sei.sistemas.ro.gov.br/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=21355782&infra\_… 4/4

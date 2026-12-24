@@ -15,8 +15,6 @@ baixado_em: 2026-10-15
 
 AutorJif·-N:-O~ D. o: nO .3iJ deK/,JQ./ i-
 
-Assembleia Legislativa do Estado de Rondônia
-
 DECRETO LEGISLATIVO N° 727, DE 11 DE OUTUUBRO DE 2017.
 
 Concede o Título Honorífico de Cidadão do Estado de Rondônia ao Senhor João Caetano da Silva.

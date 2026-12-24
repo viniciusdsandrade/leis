@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 112, de 01 de junho de 2012
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI PROMULGADA Nº 112 de 01/06/2012
 
 DISPÕE sobre realização de exame oftalmológico de fundo de olho em recém-nascidos, nas maternidades públicas e privadas do Estado do Amazonas ou por ocasião das vacinas obrigatórias e dá outras providências.
@@ -38,5 +36,3 @@ LEI PROMULGADA:
 **Art. 5º** - Compete a Secretaria de Estado de Saúde, dar o efetivo cumprimento do dispositivo nesta lei.
 
 **Art. 6º** - Esta lei entrará em vigor cento e oitenta (180) dias após a sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

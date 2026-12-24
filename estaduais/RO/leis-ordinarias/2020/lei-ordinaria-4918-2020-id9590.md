@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 246 Disponibilização: 18/12/2020 Publicação: 17/12/2020
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 4.918, DE 17 DE DEZEMBRO DE 2020. Autoriza o Poder Executivo a abrir Crédito Adicional Especial por Anulação, até o valor de R$ 3.470.000,00 e cria Ação, em favor da Unidade Orçamentária Fundo de Aperfeiçoamento dos Serviços Judiciários - FUJU.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte Lei:
@@ -39,8 +37,6 @@ CRÉDITO POR ANULAÇÃO REDUZ
 
 Código especificação Despesa de Valor
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17117290&infra\_si… 1/3
-
 FUNDO DE 3.470.000,00 APERFEIÇOAMENTO DOS SERVIÇOS JUDICIÁRIOS - FUJU MANTER A 03.011.02.122.2073.2223 3390 0601 1.300.000,00 ADMINISTRAÇÃO DO PJRO 3390 0201 2.170.000,00 TOTAL R$ 3.470.000,00
 
 ## ANEXO II
@@ -59,8 +55,6 @@ AÇÃO 1469 - ADQUIRIR AMBIENTE DE DATA CENTER PARA O FÓRUM GERAL DE PORTO VELH
 
 Finalidade: Aquisição de uma Solução de Ambiente para Data Center, a ser instalada no prédio do Fórum Geral de Porto Velho, para complementar a alta disponibilidade da infraestrutura tecnológica que sustenta as aplicações de negócio do Poder Judiciário do Estado de Rondônia.
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17117290&infra\_si… 2/3
-
 Modo de Execução: Fornecimento da Solução de Ambiente para Data Center, conforme os termos do contrato, bem como observando-se o Edital, Termo de Referência e Proposta da Contratada.
 
 Função: Judiciária.
@@ -77,12 +71,6 @@ Unidade de Medida: Porcentagem.
 
 Meta Física: Não acumulativa.
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 17/12/2020, às 15:26, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 17/12/2020, às 15:26, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do
 
 Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0015293728 e o código CRC BBB713D7.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.475762/2020-11 SEI nº 0015293728
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17117290&infra\_si… 3/3

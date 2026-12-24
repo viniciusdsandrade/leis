@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.287, de 23 de outubro de 2020
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.287, DE 23 DE OUTUBRO DE 2020.
 
 DISPÕE sobre a proibição de pessoas que cometerem maus-tratos a animais domésticos de obter novamente a guarda do animal agredido ou de outros animais.
@@ -38,5 +36,3 @@ DECRETA:
 **Art. 3.º** As multas administrativas constantes desta Lei serão destinadas ao Fundo Estadual de Meio Ambiente (FEMA), criado pela Lei Complementar n. 187, de 25 de abril de 2018 e revertidas em favor de uma ONG, fundação, instituição, OSCIP ou afins voltada para a proteção de animais.
 
 **Art. 4.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

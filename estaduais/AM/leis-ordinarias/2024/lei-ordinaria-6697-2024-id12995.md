@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.697, de 04 de janeiro de 2024
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.697, DE 4 DE JANEIRO DE 2024.
 
 INSTITUI a Semana de Mobilização da Juventude.
@@ -34,5 +32,3 @@ DECRETA:
 **Art. 4º** Caberá ao Poder Executivo, por meio dos órgãos competentes, organizar, nortear e publicar as conclusões consequentes de todas as sugestões oferecidas durante a mobilização, além de cuidar de sua aplicação pelas autoridades competentes.
 
 **Art. 5º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

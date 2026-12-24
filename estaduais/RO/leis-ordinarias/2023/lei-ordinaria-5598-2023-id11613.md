@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 163 Disponibilização: 28/08/2023 Publicação: 28/08/2023
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.598, DE 25 DE AGOSTO DE 2023. Dispõe sobre a adesão do Estado de Rondônia ao benefício fiscal previsto na legislação do Estado do Tocantins, conforme a Lei Complementar Federal n° 160, de 7 de agosto de 2017, e o Convênio ICMS n° 190, de 15 de dezembro de 2017.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -120,7 +118,3 @@ II - 5,5 % (cinco inteiros e cinco décimos por cento), nas demais operações.
 Palácio do Governo do Estado de Rondônia, em 25 de agosto de 2023, 135° da República.
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 25/08/2023, às 19:13, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0041056480 e o código CRC 80D33685.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.070266/2022-93 SEI nº 0041056480

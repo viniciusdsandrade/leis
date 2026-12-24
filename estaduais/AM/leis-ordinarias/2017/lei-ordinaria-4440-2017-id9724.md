@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.440, de 24 de fevereiro de 2017
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.440, DE 24/2/2017
 
 REAJUSTA o valor do auxílio instituído pela Lei n. 1.735, de 14 de novembro de 1985, e dá outras providências.
@@ -28,5 +26,3 @@ DECRETA:
 **Art. 2.º** As despesas decorrentes da execução desta Lei correrão à conta das dotações específicas consignadas no Orçamento do Poder Executivo para a Secretaria de Estado de Administração e Gestão - SEAD.
 
 **Art. 3.º** Revogadas as disposições em contrário, esta Lei entra em vigor a contar de 1.º de janeiro de 2017.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444, CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

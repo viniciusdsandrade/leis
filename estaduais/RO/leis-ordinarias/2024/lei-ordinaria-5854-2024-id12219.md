@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 164 Disponibilização: 03/09/2024 Publicação: 02/09/2024
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.854, DE 2 DE SETEMBRO DE 2024.
 
 Institui a Política Estadual de Orientação, Diagnóstico e Tratamento da Endometriose.
@@ -51,8 +49,6 @@ VI - garantir o acompanhamento por uma equipe multidisciplinar especializada;
 
 VII - assegurar orientação psicológica e suporte as pacientes; e
 
-Lei N° 5.854, DE 2 DE SETEMBRO DE 2024. (0052301347) SEI 0005.004247/2024-31 / pg. 1
-
 VIII - garantir tratamento médico adequado na rede pública, juntamente com a capacitação dos profissionais da saúde e instalações físicas adequadas.
 
 **Art. 4°** Política Estadual envolverá ações educativas divulgadas nos meios de comunicação e por meio de afixação de cartazes e folhetos educativos em estabelecimentos de saúde e similares.
@@ -70,9 +66,3 @@ Palácio do Governo do Estado de Rondônia, em 2 de setembro de 2024, 136° da R
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 02/09/2024, às 17:22, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0052301347 e o código CRC 4BA9102D.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.004247/2024-31 SEI nº 0052301347
-
-Lei N° 5.854, DE 2 DE SETEMBRO DE 2024. (0052301347) SEI 0005.004247/2024-31 / pg. 2

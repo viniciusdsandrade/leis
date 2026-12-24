@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N. 3.109 , DE 25 DE JUNHO DE 2013. Reconhece a União de Câmaras e Vereadores de Rondônia - UCAVER, como entidade oficial representativa das Câmaras Municipais de Vereadores e Vereadores do Estado de Rondônia, para todos os efeitos de representatividade.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:

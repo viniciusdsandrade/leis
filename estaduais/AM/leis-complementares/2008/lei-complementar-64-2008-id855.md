@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 64, de 15 de outubro de 2008
 
-PODER LEGISLATIVO
-
 LEI COMPLEMENTAR Nº 64/2008 de 15/10/2008
 
 Ementa: MODIFICA, na forma que especifica, a Lei Complementar n.° 01, de 30 de março de 1990, e dá outras providências.

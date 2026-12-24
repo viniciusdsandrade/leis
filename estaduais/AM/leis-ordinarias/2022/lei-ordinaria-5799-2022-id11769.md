@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.799, de 23 de fevereiro de 2022
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.799, DE 23 DE FEVEREIRO DE 2022.
 
 CONCEDE o Título de Cidadão do Amazonas ao Senhor MARCOS ROGÉRIO DA SILVA BRITO, Senador da República.

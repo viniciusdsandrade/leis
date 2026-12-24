@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.517, de 22 de dezembro de 1998
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2517 de 22/12/1998
 
 AUTORIZA o Poder Executivo a adquirir as Carteiras Imobiliárias do Banco do Estado do Amazonas S.A., da Superintendência de Urbanização e Habitação do Estado do Amazonas e do Instituto de Previdência e Assistência dos Servidores do Estado do Amazonas; a contrair financiamentos que específica; e a alienar os créditos imobiliários de sua titularidade, e dá outras
@@ -38,5 +36,3 @@ III - a alienar para a Caixa Econômica Federal, ou outra instituição financei
 **Art. 5º** - Revogam-se as disposições em contrário
 
 **Art. 6º** - Esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

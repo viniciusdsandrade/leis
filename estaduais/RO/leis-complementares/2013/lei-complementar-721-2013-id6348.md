@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 721, de 03 de julho de 2013
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI COMPLEMENTAR N. 721 , DE 03 DE JULHO DE 2013.
 
 Altera a Lei Complementar n° 220, de 28 de dezembro de 1999.

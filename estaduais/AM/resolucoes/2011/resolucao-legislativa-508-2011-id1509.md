@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 508, de 26 de dezembro de 2011
 
-PODER LEGISLATIVO
-
 RESOLUÇÃO LEGISLATIVA Nº 508/2011 de 26/12/2011
 
 Ementa: CRIA na estrutura orgânica da Assembleia Legislativa o Centro de Cooperação Técnica do Interior - CCOTI e dá outras providências.

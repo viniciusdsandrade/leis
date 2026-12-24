@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 411, de 22 de março de 2007
 
-PODER LEGISLATIVO
-
 RESOLUÇÃO LEGISLATIVA Nº 411/2007 de 22/03/2007
 
 Ementa: DISPÕE sobre a normatização da Junta Médica da Assembléia Legislativa do Estado do Amazonas, e dá outras providências.

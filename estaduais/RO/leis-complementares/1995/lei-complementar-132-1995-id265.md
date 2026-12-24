@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA
-
 LEI COMPLEMENTAR NQ 132 , DE 22 DE JUNHO DE 1995
 
 Institui a gratificação de pro dutividade policial-militar, e dá outras providências.

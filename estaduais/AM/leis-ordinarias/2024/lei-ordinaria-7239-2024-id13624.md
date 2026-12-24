@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.239, de 17 de dezembro de 2024
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.239, DE 17 DE DEZEMBRO DE 2024.
 
 INSTITUI a “Semana Estadual em Prol da Saúde Mental dos Profissionais da Educação”.
@@ -53,5 +51,3 @@ IV – oferta de serviços de apoio psicológico e psiquiátrico; e,
 V – promoção de atividades físicas e recreativas voltadas para o bem-estar emocional.
 
 **Art. 4º** Esta Lei entra em vigor após a data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

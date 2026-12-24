@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.008, de 04 de setembro de 2024
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.008, DE 4 DE SETEMBRO DE 2024.
 
 GARANTE a realização de avaliação de segunda chamada aos alunos de instituição pública e privada de ensino.
@@ -47,5 +45,3 @@ IV – impedimento por motivo de consciência religiosa.
 **Art. 5º** O Poder Executivo do Amazonas regulamentará a execução e a fiscalização da presente Lei.
 
 **Art. 6º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

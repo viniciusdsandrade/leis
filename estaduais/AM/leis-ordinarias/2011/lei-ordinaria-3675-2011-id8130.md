@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.675, de 12 de dezembro de 2011
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3675 de 12/12/2011
 
 DISPÕE sobre segurança, danos materiais, furtos e indenizações, correspondentes a veículos nos estacionamentos de estabelecimentos comerciais, shoppings center’s, edifícios garagem, estacionamentos rotativos, agências bancárias, concessionárias e permissionárias de serviços públicos, a título gratuito ou oneroso e dá outras providências.
@@ -43,4 +41,4 @@ II - em se tratando de serviço oneroso, tabela de preço em local visível por 
 
 **Art. 7º** - Os estabelecimentos referidos nesta lei terão o prazo de 90 (noventa) dias da data de sua publicação, para observar as determinações nela dispostas.
 
-**Art. 8º** - Esta lei entra em vigor na data da sua publicação, revogam-se as disposições em contrário. ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46
+**Art. 8º** - Esta lei entra em vigor na data da sua publicação, revogam-se as disposições em contrário.

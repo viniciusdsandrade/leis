@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.482, de 15 de julho de 2026
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 Lei nº 8.482, DE 15 DE JULHO DE 2026.
 
 DISPÕE sobre a publicidade dos valores arrecadados com inscrições em concursos públicos realizados no âmbito da Administração Pública Estadual.
@@ -38,5 +36,3 @@ IV – a destinação dos valores, especialmente quando aplicados no custeio do 
 **§ 2º** A publicação dessas informações deverá observar a legislação vigente sobre transparência pública e proteção de dados.
 
 **Art. 2º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

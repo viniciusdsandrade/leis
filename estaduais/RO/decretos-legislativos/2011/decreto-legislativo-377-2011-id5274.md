@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 377, de 28 de abril de 2011
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 377, DE 28 DE ABRIL DE 2011.
 
 Concede Título Honorífico de Honra ao Mérito ao Senhor José Aldo Rebelo Figueiredo, Deputado Federal da República Federativa do Brasil.

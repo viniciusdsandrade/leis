@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.836, de 25 de abril de 1988
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 1836 de 25/04/1988
 
 CRIA no DER/AM, Quadro de Pessoal Fluviário, que especifica.
@@ -40,5 +38,3 @@ CRIA no DER/AM, Quadro de Pessoal Fluviário, que especifica.
 QUADRO DE PESSOAL FLUVIÁRIO
 
 QUANTIDADE EMPREGO CLASSE CÓDIGO SALÁRIO Cz$ 1,00 65511 Piloto Fluvial Mestre Fluvial Motorista Fluvial Cozinheiro Fluvial Marinheiro Fluvial Única Única Única Única Única QPF-PF QPF-PF QPF-MoF QPF-CF QPF-Maf 11.210 9.163 9.163 6.624 6.624
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

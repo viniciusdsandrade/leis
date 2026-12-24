@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.721, de 02 de abril de 2002
 
-PODER LEGISLATIVO
-
 LEI Nº 2721 de 02/04/2002
 
 ALTERA as Leis nºs 1.939, de 27 de dezembro de 1989, e 2.390, de 08 de maio de 1.996, com as modificações introduzidas pela Lei n0 2.714, de 28 de dezembro de 2001, que revoga, restabelece a vigência dos dispositivos das Leis n0s 1.939, de 1989, e 2.390, de 1996, que especifica, e dá outras providências.

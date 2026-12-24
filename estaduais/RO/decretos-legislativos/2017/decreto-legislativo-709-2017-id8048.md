@@ -18,8 +18,6 @@ Autor:...../J1d&1~~~..;:;....;;..--1
 
 o.o.e .J8~
 
-Assembleia Legislativa do Estado de Rondônia
-
 DECRETO LEGISLATIVO N° 709, DE 16 DE AGOSTO DE 2017.
 
 Aprova candidato sabatinado para o cargo de membro do Mecanismo Estadual para Prevenção e Combate à Tortura .

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 20 Disponibilização: 29/01/2021 Publicação: 29/01/2021
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 4.955, DE 19 DE JANEIRO DE 2021. Institui a Unidade Regional de Saneamento Básico no Estado de Rondônia.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte Lei:
@@ -49,18 +47,10 @@ II - aprovar Plano Regionalizado de Saneamento Básico, que será elaborado nos 
 
 III - autorizar que os estudos técnicos que fundamentem as eventuais concessões dos serviços possam ser considerados planos de saneamento básico, desde que obtenham os requisitos legais necessários.
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17623458&infra\_si… 1/2
-
 **Art. 4°** Esta Lei entra em vigor na data de sua publicação.
 
 Palácio do Governo do Estado de Rondônia, em 19 de janeiro de 2021, 133° da República.
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 28/01/2021, às 16:49, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0015761283 e o código CRC 46045649.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0041.336494/2020-33 SEI nº 0015761283
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17623458&infra\_si… 2/2
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 28/01/2021, às 16:49, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.

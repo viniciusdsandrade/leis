@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 132 Disponibilização: 01/07/2021 Publicação: 01/07/2021
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.041, DE 1° DE JULHO DE 2021.
 
 Autoriza o Poder Executivo a abrir Crédito Adicional Especial por Superavit Financeiro, até o valor de R$ 15.199.814,97, e cria Programa e Ação, em favor da Unidade Orçamentária Fundo Especial do Poder Judiciário de Rondônia de Ampliação do FUNPRERO - FEPJ.
@@ -37,7 +35,7 @@ MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 ## ANEXO I
 
-CRÉDITO ADICIONAL ESPECIAL POR SUPERAVIT FINANCEIRO SUPLEMENTA Código Especificação Despesa Fonte Valor de https://sei.sistemas.ro.gov.br/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=20921754&infra\_… 1/3
+CRÉDITO ADICIONAL ESPECIAL POR SUPERAVIT FINANCEIRO SUPLEMENTA Código Especificação Despesa Fonte Valor de
 
 Recurso FUNDO ESPECIAL DO PODER JUDICIÁRIO DE RONDÔNIA DE 15.199.814,97 AMPLIAÇÃO DO FUNPRERO - FEPJ COMPLEMENTAR O PLANO PREVIDENCIÁRIO 03.010.02.272.0000.0010 FINANCEIRO DOS 339197 0623 15.199.814,97 SERVIDORES DO PODER JUDICIÁRIO TOTAL R$ 15.199.814,97
 
@@ -73,8 +71,6 @@ Objetivo: Contribuir com a transferência de recursos resultantes de superavit o
 
 Finalidade: Possibilitar a transferência do montante correspondente aos recursos do pré-sal e excesso de duodécimo anual do Poder Judiciário ao Fundo Previdenciário Financeiro do Instituto de Previdência dos
 
-https://sei.sistemas.ro.gov.br/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=20921754&infra\_… 2/3
-
 Servidores Públicos do Estado de Rondônia - FUNPRERO, a título de antecipação de eventual futuro déficit financeiro.
 
 Modo de Execução: Realização de transferência de recursos orçamentários e financeiros ao Fundo Previdenciário Financeiro do Instituto de Previdência dos Servidores Públicos do Estado de Rondônia - FUNPRERO, mediante abertura de crédito adicional suplementar.
@@ -88,9 +84,3 @@ Forma de Implementação: Direta.
 Esfera: Fiscal.
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 01/07/2021, às 09:45, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0018796429 e o código CRC C1C7E402.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.179922/2021-84 SEI nº 0018796429
-
-https://sei.sistemas.ro.gov.br/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=20921754&infra\_… 3/3

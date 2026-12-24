@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.146, de 31 de março de 2020
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.146, DE 31 DE MARÇO DE 2020.
 
 ALTERA, na forma que especifica, a
@@ -34,5 +32,3 @@ II - projetos que desenvolvam ações relacionadas às metas prioritárias do Go
 **§ 2.º** (...) (...) “VIII - administração e em ações do combate a pandemia da COVID - 19 (novo coronavírus);”
 
 **Art. 3.º** Revogadas as disposições em contrário, esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

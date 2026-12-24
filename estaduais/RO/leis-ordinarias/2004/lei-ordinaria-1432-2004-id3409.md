@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.432, de 30 de dezembro de 2004
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 1432, DE 30 DE DEZEMBRO DE 2004.
 
 Reabre o prazo de adesão ao Programa de Recupe ração de Créditos da Fazenda Pública Estadual - REFAZ, instituído pela Lei n° 1226, de 29 de setem bro de 2003, e dá outras providências.

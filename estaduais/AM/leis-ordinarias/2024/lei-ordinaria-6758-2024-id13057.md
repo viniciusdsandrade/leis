@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.758, de 10 de janeiro de 2024
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.758, DE 10 DE JANEIRO DE 2024.
 
 ALTERA a Lei Estadual nº 5.152, de 2 de abril de 2020, que concede meia-entrada em eventos culturais, esportivos e de lazer para doadores de sangue, a fim de incluir os doadores de órgãos que podem ser doados em vida.
@@ -32,5 +30,3 @@ I – doadores regulares de sangue, aqueles registrados no HEMOAM e nos bancos d
 II – doadores de um dos rins e doadores de parte: do pulmão, do fígado ou da medula óssea, aqueles identificados por documento oficial expedido pela Secretaria de Estado de Saúde do Amazonas.”
 
 **Art. 2º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

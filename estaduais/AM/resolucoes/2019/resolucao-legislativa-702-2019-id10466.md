@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 702, de 28 de junho de 2019
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 RESOLUÇÃO LEGISLATIVA N. 702, DE 25 DE JUNHO DE 2019.
 
 MODIFICA a alínea d, inciso II, do
@@ -38,5 +36,3 @@ II – (...)
 d) acompanhamento quadrimestral da execução orçamentária, que deverá ser apresentado até o final dos meses de maio, setembro e fevereiro, analisando o perfil dos dispêndios e a observância dos percentuais legalmente estabelecidos para cada área da gestão pública;” (N.R)
 
 **Art. 2.º** Esta Resolução entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

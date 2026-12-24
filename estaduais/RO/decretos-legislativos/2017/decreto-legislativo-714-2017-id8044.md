@@ -16,8 +16,6 @@ baixado_em: 2026-10-15
 
 ',l)tor. ~ ~~f.a .JtqrA!h " O. rf. j..ljó deQJ.-'stila?:QJ
 
-Assembleia Legislativa do Estado de Rondônia
-
 DECRETO LEGISLATIVO N° 714, 31 DE AGOSTO DE 2017.
 
 Concede a Medalha do Mérito Legislativo ao Cabo PM Erick Gonçalves Bezerra.

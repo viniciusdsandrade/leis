@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.847, de 13 de novembro de 2003
 
-PODER LEGISLATIVO
-
 LEI Nº 2847 de 13/11/2003
 
 AUTORIZA o Poder Executivo a instituir a FUNDAÇÃO HOSPITAL “ADRIANO JORGE” - FHAJ e dá outras providências.

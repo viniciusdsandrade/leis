@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.059, de 26 de maio de 2006
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3059 de 26/05/2006
 
 REGULAMENTA a cobrança de certificados e diplomas de conclusão de cursos universitários e de pós-graduação no Estado do Amazonas e dá outras providências.
@@ -38,5 +36,3 @@ I - multa, graduada de acordo com a gravidade da infração, a vantagem auferida
 **Art. 5°** - A aplicação e fiscalização da referida Lei serão determinadas pelo órgão competente do Poder Executivo e através de Decreto.
 
 **Art. 6°** - Esta Lei entrará em vigor na data de sua publicação, revogando-se as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

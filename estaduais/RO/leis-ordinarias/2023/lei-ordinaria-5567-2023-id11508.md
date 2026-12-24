@@ -1060,7 +1060,3 @@ agrotóxicos e afins objetivando certificar a amostra conformidade do produto. P
 (\*) Republicação da Lei n° 5.567, de 22 de junho de 2023, por ter constado incorreção, quanto ao original, na Edição Suplementar n° 116.1 do Diário Oficial do Estado de Rondônia, de 22 de junho de 2023.
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 23/06/2023, às 11:58, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0039342728 e o código CRC F96AF266.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0015.553686/2019-96 SEI nº 0039342728

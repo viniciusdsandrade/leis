@@ -19,8 +19,6 @@ Assembleia Legislativa VIA DA ALEPI AL-P-(SGM) N° 136/2022 •Teresina (PI), 09
 
 Assembleia Legislativa do Estado do Piauí Av. Marechal Castelo Branco, 201 CEP.: 64.000-810 - Fone: (86) 3221-7214
 
-ASSEMBLEIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 635 DE 04 DE MAIO DE 2022 Dispõe sobre a atribuição do Título de Cidadão Honorário Piauiense ao Sr. Djalma Nogueira Pinheiro Filho.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ, Faço saber que, o Poder Legislativo, nos termos dos artigos 27, V "g" do Regimento Interno, aprovou e eu, em obediência ao disposto no art. 19, VI, "j" do mesmo Regimento, promulgo o seguinte:

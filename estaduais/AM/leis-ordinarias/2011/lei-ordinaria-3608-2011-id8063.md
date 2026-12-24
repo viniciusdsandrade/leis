@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.608, de 20 de maio de 2011
 
-PODER LEGISLATIVO
-
 LEI Nº 3608 de 20/05/2011
 
 AUTORIZA o Chefe do Poder Executivo a incluir no Plano Plurianual - PPA 2008/2011 ação para o Fundo de Promoção Social – FPS e, a abrir crédito adicional especial no Orçamento Fiscal vigente da Administração Indireta, que especifica.

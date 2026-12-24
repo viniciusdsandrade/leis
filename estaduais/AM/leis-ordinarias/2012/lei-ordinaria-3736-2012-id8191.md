@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.736, de 02 de abril de 2012
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3736 de 02/04/2012
 
 CRIA a Política Estadual de Antipichação e dá outras providências.
@@ -52,5 +50,3 @@ IV - inserir socialmente as pessoas envolvidas com pichação em atividades cult
 **Art. 6º** - Esta lei será regulamentada no prazo de cento e vinte dias contados da data de sua publicação.
 
 **Art. 7º** - Esta lei entra em vigor após decorridos cento e vinte dias de sua publicação oficial.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

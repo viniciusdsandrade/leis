@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.859, de 26 de julho de 1988
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 1859 de 26/07/1988
 
 CRIA cargos de Fiscal de Tributos Estaduais e de Assistente Fazendário no Quadro de Pessoal Estatutário da Secretária de Estado da Fazenda.
@@ -36,5 +34,3 @@ II - (As vagas remanescentes serão preenchidas ....... vetado.....) através de
 ## ANEXO
 
 CARGO CLASSE NÍVEL REF. QUANT. Fiscal de Tributos Estaduais Fiscal de Tributos Estaduais Assistente Fazendário 2ª 2ª 4ª AF-09 AF-09 AF-02 II I I 25 125 60
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

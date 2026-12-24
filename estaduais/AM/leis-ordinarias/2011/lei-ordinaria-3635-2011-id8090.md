@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.635, de 06 de julho de 2011
 
-PODER LEGISLATIVO
-
 LEI Nº 3635 de 06/07/2011
 
 CRIA o Programa de Regularização Ambiental dos Imóveis Rurais do Estado do Amazonas, ESTABELECE o Cadastro Ambiental Rural - CAR e DISCIPLINA as etapas do processo de regularização, e dá outras providências.

@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 l... ....-=.--- de\:?3 I o~ I \dOlO<. -- -- --•. :"""- .... ! -.I'·..•!.
 
-Assembleia Legislativa do Estado de Rondônia.
-
 EMENDA CONSTITUCIONAL N° 080/2012
 
 Altera o inciso XI do artigo 65 e o artigo 99 da Constituição do Estado de Rondônia.

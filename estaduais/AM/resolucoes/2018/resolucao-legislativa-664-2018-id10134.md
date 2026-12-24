@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 664, de 05 de julho de 2018
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 RESOLUÇÃO LEGISLATIVA N. 664, DE 27 DE JUNHO DE 2018.
 
 REGULAMENTA a carga horária dos profissionais de saúde com atuação no âmbito da Assembleia Legislativa do Estado do Amazonas.
@@ -26,5 +24,3 @@ RESOLUÇÃO LEGISLATIVA:
 **Art. 1.º** A jornada de trabalho diária dos profissionais de saúde, médicos, odontólogos e psicólogos, que prestam serviço na Assembleia Legislativa do Estado do Amazonas, será de 04 (quatro) horas, com carga horária de 20 (vinte) horas semanais.
 
 **Art. 2.º** Esta Resolução entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444, CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

@@ -26,5 +26,3 @@ RESOLUÇÃO LEGISLATIVA:
 **Art.1º** - O caput do artigo 55 da Resolução Legislativa n° 312/2001, passa a ter a seguinte redação: “Art. 55 - As reuniões das Comissões ocorrerão preferencialmente às 2ª e 6ª feiras, no expediente vespertino, em caráter ordinário ou extraordinário, obedecendo as seguintes condições:”
 
 **Art. 2º** - Esta Resolução entra em vigor na data de sua publicação, revogadas as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

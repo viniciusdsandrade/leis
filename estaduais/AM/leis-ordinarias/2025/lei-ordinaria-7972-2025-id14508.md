@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.972, de 15 de dezembro de 2025
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.972 DE 15 DE DEZEMBRO DE 2025.
 
 ESTABELECE o modo de cálculo da gratificação natalina dos membros e servidores do Ministério Público do Estado do Amazonas e dá outras providências.
@@ -34,5 +32,3 @@ Lei Complementar nº 101/2000 - Lei de Responsabilidade Fiscal.
 **Art. 3º** As demais disposições da Lei nº 1.897, de 05 de janeiro de 1989, que não conflitarem com as disposições desta Lei, permanecerão em pleno vigor.
 
 **Art. 4º** Esta Lei entra em vigor na data de sua publicação, aplicando-se aos cálculos do décimo terceiro salário a partir do exercício financeiro de 2025, inclusive.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

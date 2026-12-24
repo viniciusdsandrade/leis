@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 86, de 08 de julho de 2010
 
-PODER LEGISLATIVO
-
 LEI Nº 86 de 08/07/2010
 
 DISPÕE sobre a obrigatoriedade da presença de Médico Veterinário como responsável técnico nos supermercados, hipermercados e casas atacadistas de carnes onde sejam produzidos, manipulados, fracionados, armazenados e comercializados produtos e subprodutos de origem animal.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 100, de 13 de março de 2012
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI COMPLEMENTAR Nº 100/2012 de 13/03/2012
 
 Ementa: ALTERA a redação do art. 290, da Lei Complementar n. 11, de 17 de dezembro de 1993.
@@ -30,5 +28,3 @@ II - promovido, passar a ter exercício na Entrância Final;
 III - removido, mudar de residência de uma para outra sede de Comarca, desde que cumprido o interstício previsto no art. 264 desta Lei”.
 
 **Art. 2º** - Esta Lei Complementar entra em vigor na data de sua publicação, revogadas as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

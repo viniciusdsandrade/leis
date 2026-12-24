@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Emenda a CE nº 18, de 26 de outubro de 1995
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 EMENDA A CE Nº 18 de 26/10/1995
 
 SUPRIME parte do texto do art. 95 e de seu inciso I e modifica o texto do art. 96, e parte de seu § 2º, todos da Constituição do Estado do Amazonas.
@@ -38,5 +36,3 @@ I - A representação judicial e extrajudicial do Estado.
 **§ 2º.** O Subprocurador-Geral do Estado é o Auxiliar Direto e Substituto Legal do Procurador-Geral do Estado, sendo por este designado.
 
 **Art. 3º.** Esta Emenda Constitucional entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

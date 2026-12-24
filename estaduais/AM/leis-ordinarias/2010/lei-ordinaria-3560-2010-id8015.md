@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.560, de 07 de outubro de 2010
 
-PODER LEGISLATIVO
-
 LEI Nº 3560 de 07/10/2010
 
 AUTORIZA o Chefe do Poder Executivo a criar no Plano Plurianual - PPA 2008/2011 ação para a Assembleia Legislativa do Estado do Amazonas e a abrir crédito adicional especial no Orçamento Fiscal vigente, que especifica. (De autoria do Poder Executivo)

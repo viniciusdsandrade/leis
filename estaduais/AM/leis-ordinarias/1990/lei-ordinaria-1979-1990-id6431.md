@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.979, de 21 de setembro de 1990
 
-PODER LEGISLATIVO
-
 LEI Nº 1979 de 21/09/1990
 
 AUTORIZA o Poder Executivo a instituir a FUNDAÇÃO PARQUE E RESERVAS FLORESTAIS DO AMAZONAS-FUNDEPAR.

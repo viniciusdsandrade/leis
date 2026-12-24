@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.923, de 04 de outubro de 1989
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 1923 de 04/10/1989
 
 CONCEDE pensão especial ao Padre Raimundo Nonato Pinheiro.
@@ -26,5 +24,3 @@ Parágrafo Único – A pensão de que trata este artigo extinguir-se-á com o f
 **Art. 2°** - Às despesas decorrentes desta Lei correrão à conta MLMF:. dos recursos orçamentários da Secretaria de Estado da Administração, a qual caberá o pagamento da pensão.
 
 **Art. 3°** - Revogam-se as disposições em contrário,
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

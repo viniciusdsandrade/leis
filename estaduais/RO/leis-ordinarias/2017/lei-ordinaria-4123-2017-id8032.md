@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 4.123, de 21 de agosto de 2017
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEIN. 4.123 ,DE 21 DE AGOSTO DE 2017.
 
 Autoriza o Poder Executivo a abrir crédito suplementar por excesso de arrecadação, até o montante de R$ 4.256.703,00, em favor da Unidade Orçamentária: Fundo de Desenvolvimento Institucional do Ministério Público de Rondônia - FUNDIMPER.

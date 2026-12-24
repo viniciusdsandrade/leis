@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.897, de 20 de junho de 2013
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3897 de 20/06/2013
 
 ALTERA a Lei n. 3.842, de 20 de dezembro de 2012, que “AUTORIZA o Poder Executivo Estadual a contratar operação de crédito junto ao Banco Interamericano de Desenvolvimento - BID, no âmbito do Programa de Aceleração do Desenvolvimento da Educação no Amazonas - PADEAM, e a oferecer garantias.”
@@ -26,5 +24,3 @@ ALTERA a Lei n. 3.842, de 20 de dezembro de 2012, que “AUTORIZA o Poder Execut
 Lei n. 3.842, de 20 de dezembro de 2012, com texto consolidado em face das alterações promovidas por esta Lei.
 
 **Art. 3.º** Revogadas as disposições em contrário, esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

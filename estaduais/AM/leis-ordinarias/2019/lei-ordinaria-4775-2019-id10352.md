@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.775, de 14 de janeiro de 2019
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.775, DE 14 DE JANEIRO DE 2019.
 
 DISPÕE sobre a criação do Mês de Campanha de Imunização e de Prevenção ao H.P.V. (Papiloma Vírus Humano) nas Escolas Estaduais e Municipais no âmbito do Estado do Amazonas.
@@ -34,5 +32,3 @@ DECRETA:
 **Art. 3.º** As despesas decorrentes da aplicabilidade do disposto nesta Lei correrão por conta de dotação orçamentária específica, prevista na Lei Orçamentária Anual.
 
 **Art. 4.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444 www.ale.am.gov.br

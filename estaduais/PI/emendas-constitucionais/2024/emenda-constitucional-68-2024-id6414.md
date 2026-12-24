@@ -39,14 +39,6 @@ RG.641761-SSP-PI, Presidente da Assembleia Legislativa, em Constitucional nº 64
 
 **Art. 2º** Esta Emenda Constitucional entra em vigor na data de sua
 
-SEGOV\_Proposição SEGOV-PI/GAB/PROTO-ALEPI 015895175 SEI 00010.012999/2024-04 / pg. 1
-
-Diário (015919289) SEI 00010.012999/2024-04 / pg. 1
-
-Diário Nº250, 23/12/2024 (015983990) SEI 00010.012999/2024-04 / pg. 2
-
 **Art. 1º** O art. 179-B da Constituição do Estado do Piauí, promulgada
 
 **Art. 2º** Esta Emenda Constitucional entra em vigor na data de sua
-
-SEGOV\_Proposição SEGOV-PI/GAB/PROTO-ALEPI 015895175 SEI 00010.012999/2024-04 / pg. 3

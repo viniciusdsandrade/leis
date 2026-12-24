@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 137 Disponibilização: 21/07/2022 Publicação: 20/07/2022
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.406, DE 20 DE JULHO DE 2022. Declara de utilidade pública a Associação Shriner Madeira-Mamoré - RO Club.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -30,7 +28,3 @@ Palácio do Governo do Estado de Rondônia, em 20 de julho de 2022, 134° da Rep
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 20/07/2022, às 15:12, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0030181229 e o código CRC 1936098E.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.070444/2022-86 SEI nº 0030181229

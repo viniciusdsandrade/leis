@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.345, de 28 de julho de 1995
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2345 de 28/07/1995
 
 DISPÕE sobre cobrança por parte do Estado do Amazonas, dos serviços prestados por Hospitais e Pronto-Socorros Públicos, às Entidades Privadas, ligadas à área de Seguro de Saúde.
@@ -40,5 +38,3 @@ II - 50% - cinqüenta por cento - aos órgãos que prestarem o efetivo atendimen
 Parágrafo Único - Fica o Poder Executivo autorizado a incluir nos orçamentos dos anos subseqüentes, a receita correspondente ou o crédito remanescente, respeitada a forma e a finalidade definidas no § 1º do artigo anterior.
 
 **Art. 4º** - Esta Lei entrará em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

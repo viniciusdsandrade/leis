@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 j
 
-Assembleia Legislativa do Estado de Rondônia
-
 LEI N° 3.852, DE 5 DE JULHO DE 2016.
 
 Declara de utilidade pública a Federação das Entidades de Tratamento da Dependência Química de Rondônia - FETRAQUIMI, com sede no Município de Porto Velho.

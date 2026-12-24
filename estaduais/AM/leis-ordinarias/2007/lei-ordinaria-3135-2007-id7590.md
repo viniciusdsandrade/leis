@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.135, de 05 de junho de 2007
 
-PODER LEGISLATIVO
-
 LEI Nº 3135 de 05/06/2007
 
 INSTITUI a Política Estadual sobre Mudanças Climáticas, Conservação Ambiental e Desenvolvimento Sustentável do Amazonas, e estabelece outras providências. (Texto consolidado no D. Of. nº 31.228 de 22.11.07) (Texto consolidado reproduzido no D.Of. nº 31.233 de 29.11.07)

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.312, de 10 de janeiro de 2025
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.312, DE 10 DE JANEIRO DE 2025.
 
 INSTITUI a Campanha de Conscientização sobre obesidade em animais domésticos.
@@ -42,5 +40,3 @@ V – incentivo à adoção de medidas de prevenção, como oferecer ração de 
 **Art. 4º** O Poder Executivo poderá regulamentar esta Lei, estabelecendo normas necessárias para a sua fiel execução.
 
 **Art. 5º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

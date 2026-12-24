@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.741, de 27 de dezembro de 2018
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.741, DE 27 DE DEZEMBRO DE 2018.
 
 FIXA o subsídio dos Secretários de Estado, e dá outras providências.
@@ -28,5 +26,3 @@ DECRETA:
 **Art. 2.º** As despesas decorrentes da execução desta Lei correrão à conta de rubrica própria do orçamento do Estado.
 
 **Art. 3.º** Revogadas as disposições em contrário, esta Lei entra vigor na data de sua publicação, com efeitos financeiros a partir de 1.º de janeiro de 2019.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444 www.ale.am.gov.br

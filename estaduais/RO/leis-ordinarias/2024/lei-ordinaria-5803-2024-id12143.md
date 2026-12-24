@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 112 Disponibilização: 20/06/2024 Publicação: 20/06/2024
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.803, DE 20 DE JUNHO DE 2024. Institui, em caráter temporário, o Plano de Aposentadoria Incentivada - PAI, por meio de benefícios financeiros para os servidores efetivos e celetistas da Assembleia Legislativa do Estado de Rondônia, aptos à aposentadoria, com adesão a contar do dia 1° janeiro de 2024. O VICE-GOVERNADOR, no exercício do cargo de GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
 
 **Art. 1°** Fica instituído em caráter temporário o Plano de Aposentadoria Incentivada - PAI, por meio de benefícios financeiros para os servidores efetivos e celetistas da Assembleia Legislativa do Estado de Rondônia, aptos a aposentadoria, com a adesão a contar do dia 1° janeiro de 2024.
@@ -42,7 +40,3 @@ Palácio do Governo do Estado de Rondônia, em de 20 junho de 2024, 136° da Rep
 SÉRGIO GONÇALVES DA SILVA Governador em exercício
 
 Documento assinado eletronicamente por Sérgio Gonçalves da Silva, Vice Governador, em 20/06/2024, às 12:44, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0049937860 e o código CRC 93111CD6.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.003289/2024-54 SEI nº 0049937860

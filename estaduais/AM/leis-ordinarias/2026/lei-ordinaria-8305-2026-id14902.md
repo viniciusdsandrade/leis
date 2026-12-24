@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.305, de 20 de maio de 2026
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 8.305, DE 20 DE MAIO DE 2026.
 
 ACRESCENTA os artigos 2-A e 2-B, na forma que especifica, a Lei Estadual nº 4.801, de 12 de abril de 2019, que “INSTITUI a Semana de Orientação sobre Uso Responsável da Internet por Crianças e Adolescentes no Estado do Amazonas.”
@@ -44,5 +42,3 @@ II – organizar feiras de tecnologia voltadas para a segurança online;
 III – promover debates e rodas de conversa com alunos, pais e especialistas da área.” (NR)
 
 **Art. 2º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

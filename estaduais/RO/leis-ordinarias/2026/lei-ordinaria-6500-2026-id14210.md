@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 146 Disponibilização: 30/07/2026 Publicação: 30/07/2026
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI N° 6.500, DE 29 DE JULHO DE 2026.
 
 Institui a Política Estadual de Valorização de Artistas Locais, Vozes de Rondônia, e dá outras providências.
@@ -42,8 +40,6 @@ III - evento público: toda manifestação cultural, artística ou festiva promo
 **Art. 5°** VETADO.
 
 IV - VETADO.
-
-Lei N° 6.500, DE 29 DE JULHO DE 2026. (74671095) SEI 0005.004121/2026-28 / pg. 1
 
 **Art. 6°** VETADO.
 
@@ -83,8 +79,6 @@ IV - regulamentar e fiscalizar esta Lei.
 
 **Art. 13.** VETADO.
 
-Lei N° 6.500, DE 29 DE JULHO DE 2026. (74671095) SEI 0005.004121/2026-28 / pg. 2
-
 **Art. 14.** Esta Lei entra em vigor na data de sua publicação.
 
 Rondônia, 29 de julho de 2026; 205° da Independência e 138° da República.
@@ -92,9 +86,3 @@ Rondônia, 29 de julho de 2026; 205° da Independência e 138° da República.
 ALEXANDRE MIGUEL Governador em Exercício
 
 Documento assinado eletronicamente por ALEXANDRE MIGUEL, Governador em Exercício, em 29/07/2026, às 14:30, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 74671095 e o código CRC 7273A107.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.004121/2026-28 SEI nº 74671095
-
-Lei N° 6.500, DE 29 DE JULHO DE 2026. (74671095) SEI 0005.004121/2026-28 / pg. 3

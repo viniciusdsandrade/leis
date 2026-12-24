@@ -13,11 +13,7 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 5.494, de 20 de dezembro de 2022
 
-22/12/2022 08:41 SEI/ABC - 0034384700 - Lei
-
 Diário Oficial do Estado de Rondônia nº 243 Disponibilização: 22/12/2022 Publicação: 21/12/2022
-
-GOVERNADORIA - CASA CIVIL
 
 LEI N° 5.494, DE 20 DE DEZEMBRO DE 2022. Institui o Dia de Atirador Desportivo no Calendário Oficial de Eventos do Estado de Rondônia.
 
@@ -34,9 +30,3 @@ Palácio do Governo do Estado de Rondônia, em 20 de dezembro de 2022, 135° da 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 21/12/2022, às 19:01, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0034384700 e o código CRC 423D6E81.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.072183/2022-39 SEI nº 0034384700
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=34868776&in… 1/1

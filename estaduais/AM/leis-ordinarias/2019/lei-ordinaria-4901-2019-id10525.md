@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.901, de 02 de agosto de 2019
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 4.901, DE 2 DE AGOSTO DE 2019.
 
 INSTITUI, no Estado do Amazonas, a Semana da Conscientização da Guarda Responsável e Bem-estar Animal a ser realizada na primeira semana do mês de outubro.
@@ -32,5 +30,3 @@ DECRETA:
 **Art. 3.º** Toda sociedade, escolas, igrejas, instituições estaduais e organizações não governamentais, poderão desenvolver programações com a realização de palestras e atividades práticas de incentivos à conscientização da guarda responsável e bem-estar animal no Estado do Amazonas.
 
 **Art. 4.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.526, de 22 de julho de 2010
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3526 de 22/07/2010
 
 AUTORIZA o Poder Executivo a doar à INSPETORIA SALESIANA MISSIONÁRIA DA AMAZÔNIA- ISMA o imóvel que especifica. (De autoria do Poder Executivo)
@@ -46,5 +44,3 @@ V - desvio de finalidade; e
 VI - alienação, por qualquer meio, do bem doado.
 
 **Art. 4º** - Revogadas as disposições em contrário, esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

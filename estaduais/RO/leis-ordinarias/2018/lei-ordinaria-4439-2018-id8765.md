@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 4.439, de 17 de dezembro de 2018
 
-17/12/2018 SEI/ABC - 4071751 - Lei
-
 CASA CIVIL - CASA CIVIL
 
 LEI N. 4.439, DE 17 DE DEZEMBRO DE 2018.
@@ -36,9 +34,3 @@ Palácio do Governo do Estado de Rondônia, em 17 de dezembro de 2018, 131º da 
 DANIEL PEREIRA Governador
 
 Documento assinado eletronicamente por Daniel Pereira, Governador, em 17/12/2018, às 11:08, conforme horário oficial de Brasília, com fundamento no caput III, art. 12 do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site h p://sei.sistemas.ro.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código verificador 4071751 e o código CRC 8FB97125.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.466443/2018-57 SEI nº 4071751
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=4670938&infr… 1/1

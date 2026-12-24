@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 98 Disponibilização: 27/05/2025 Publicação: 27/05/2025
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 6.034, DE 26 DE MAIO DE 2025.
 
 Altera, acresce e revoga dispositivos da Lei n° 1.052, de 19 de fevereiro de 2002.
@@ -49,8 +47,6 @@ e) Análise de Sistemas, Ciências da Computação, Ciência de Dados, Sistemas 
 
 ......................................................................................................................................
 
-Lei N° 6.034, DE 26 DE MAIO DE 2025. (0059963679) SEI 0030.009883/2024-41 / pg. 1
-
 ##### Seção VII Da Gratificação por Acumulação de Acervo
 
 **Art. 39-D.** Fica instituída a Gratificação por Acumulação de Acervo aos Auditores Fiscais de Tributos Estaduais e em efetivo exercício na Sefin, nos termos e condições previstos em Decreto do Poder Executivo o qual deverá contemplar critérios objetivos que assegurem a atribuição de atividades somente a servidores com alto padrão de desempenho na execução de suas atividades regulares.
@@ -78,9 +74,3 @@ Rondônia, 26 de maio de 2025; 204° da Independência e 137° da República.
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 27/05/2025, às 11:35, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0059963679 e o código CRC D7F79198.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0030.009883/2024-41 SEI nº 0059963679
-
-Lei N° 6.034, DE 26 DE MAIO DE 2025. (0059963679) SEI 0030.009883/2024-41 / pg. 2

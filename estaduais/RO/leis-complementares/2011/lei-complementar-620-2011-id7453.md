@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 620, de 20 de junho de 2011
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI COMPLEMENTAR N. 620, DE 20 DE JUNHODE 2011.
 
 Dispõe sobre a Lei Orgânica da Procuradoria Geral do Estado de Rondônia.

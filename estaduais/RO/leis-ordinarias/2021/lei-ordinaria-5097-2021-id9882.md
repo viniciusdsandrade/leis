@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 173 Disponibilização: 27/08/2021 Publicação: 27/08/2021
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.097, DE 27 DE AGOSTO DE 2021.
 
 Autoriza o Poder Executivo a abrir Crédito Adicional Suplementar por Superavit Financeiro, até o valor de R$ R$ 28.676.600,00, em favor da Unidade Orçamentária Agência de Defesa Sanitária Agrosilvopastoril do Estado de Rondônia - IDARON.
@@ -37,7 +35,7 @@ ANEXO ÚNICO
 
 CRÉDITO ADICIONAL SUPLEMENTAR POR SUPERAVIT FINANCEIRO SUPLEMENTA Fonte Código Especificação Despesa de Valor Recurso
 
-AGÊNCIA DE DEFESA SANITÁRIA AGROSILVOPASTORIL DO 28.676.600,00 ESTADO DE RONDÔNIA - IDARON ATENDER A SERVIDORES COM 19.023.20.122.1015.2091 339046 0640 25.000,00 AUXÍLIOS https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=22536488&in… 1/2
+AGÊNCIA DE DEFESA SANITÁRIA AGROSILVOPASTORIL DO 28.676.600,00 ESTADO DE RONDÔNIA - IDARON ATENDER A SERVIDORES COM 19.023.20.122.1015.2091 339046 0640 25.000,00 AUXÍLIOS
 
 339049 0640 100.000,00 ASSEGURAR A 19.023.20.122.1015.2234 REMUNERAÇÃO DE PESSOAL 319011 0640 23.102.000,00 ATIVO E ENCARGOS SOCIAIS 319013 0640 636.000,00
 
@@ -46,9 +44,3 @@ AGÊNCIA DE DEFESA SANITÁRIA AGROSILVOPASTORIL DO 28.676.600,00 ESTADO DE ROND�
 319113 0640 4.523.000,00 TOTAL R$ 28.676.600,00
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 27/08/2021, às 12:15, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0020274263 e o código CRC AAFA0D7D.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.330071/2021-70 SEI nº 0020274263
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=22536488&in… 2/2

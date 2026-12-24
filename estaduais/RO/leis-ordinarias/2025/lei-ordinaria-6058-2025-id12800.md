@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 117 Disponibilização: 25/06/2025 Publicação: 25/06/2025
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI N° 6.058, DE 24 DE JUNHO DE 2025.
 
 Autoriza o Poder Executivo a abrir crédito adicional especial por anulação, até o valor de R$ 3.000.000,00, e cria ação em favor da unidade orçamentária Secretaria de Estado da Educação - Seduc.
@@ -39,8 +37,6 @@ MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 CRÉDITO POR ANULAÇÃO REDUZ
 
-Lei N° 6.058, DE 24 DE JUNHO DE 2025. (0061440770) SEI 0035.002304/2025-71 / pg. 1
-
 SECRETARIA DE ESTADO DA EDUCAÇÃO - SEDUC 3.000.000,00
 
 PREMIAR ESCOLAS DA 16.001.12.361.2176.4098 445042 1.500.0 3.000.000,00 REDE MUNICIPAL TOTAL R$ 3.000.000,00
@@ -55,14 +51,6 @@ SECRETARIA DE ESTADO 3.000.000,00 DA EDUCAÇÃO - SEDUC PREMIAR E FOMENTAR 16.00
 
 Cria Ação na Lei Orçamentária Anual - Lei n° 5.982, de 29 de janeiro de 2025, bem como no Plano Plurianual do estado de Rondônia, para o período de 2024-2027, Lei n° 5.718, de 3 de janeiro de 2024. Programa: 2176 - Leitura para o Futuro: Parceria pela Alfabetização Ação: 4185 - Premiar e Fomentar Escolas Tipo de Ação: Atividade Premiar e fomentar escolas da rede estadual e municipal de ensino buscando Finalidade da Ação: incentivar a obtenção de melhores resultados nos índices de alfabetização na idade adequada. Pagamento de premiação para às 30 (trinta) escolas da rede estadual e municipal do Estado que obtiverem os resultados mais promissores no índice de qualidade de Alfabetização da Escola e às vinte escolas da rede estadual e municipal do Estado que apresentarem as maiores evoluções no Índice de Qualidade de Modo de Execução: Alfabetização da Escola em relação aos resultados anteriores. Fomento em forma de repasse financeiro às 50 (cinquenta) escolas da rede estadual e municipal que obtiverem os resultados menos promissores no Índice de Qualidade de Alfabetização da Escola. Função: 12 - Educação Sub-função: 361 - Ensino Fundamental Esfera: Fiscal Descrição do Escolas Premiadas e Fomentadas produto: Unidade de medida: Unidade
 
-Lei N° 6.058, DE 24 DE JUNHO DE 2025. (0061440770) SEI 0035.002304/2025-71 / pg. 2
-
 Forma de Direta Implementação: O produto da ação em relação aos totais Não Cumulativo de meta física, é:
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 25/06/2025, às 12:23, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0061440770 e o código CRC EAC5BE09.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.002304/2025-71 SEI nº 0061440770
-
-Lei N° 6.058, DE 24 DE JUNHO DE 2025. (0061440770) SEI 0035.002304/2025-71 / pg. 3

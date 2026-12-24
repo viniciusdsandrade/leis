@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.439, de 13 de abril de 2021
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.439, DE 13 DE ABRIL DE 2021.
 
 INSTITUI a Semana Estadual de Conscientização, Prevenção e Combate à Prática de Queimadas Urbanas.
@@ -48,5 +46,3 @@ VIII – notificar os proprietários de grandes áreas não construídas a adota
 **Art. 3.º** O Poder Executivo regulamentará esta Lei em que couber.
 
 **Art. 4.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

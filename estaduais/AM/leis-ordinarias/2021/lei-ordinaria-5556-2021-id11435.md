@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.556, de 04 de agosto de 2021
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.556, DE 4 DE AGOSTO DE 2021.
 
 ALTERA a ementa, o artigo 1.º e o § 3.º do artigo 1.º e revoga os incisos I e V do § 1.º da Lei Ordinária n. 5.198, de 29 de maio de 2020, que “ESTABELECE as igrejas e os templos de qualquer culto como atividade essencial em períodos de calamidade pública”.
@@ -34,5 +32,3 @@ DECRETA:
 **§ 3.º** Entre uma pessoa e outra haverá espaçamento.” (NR)
 
 **Art. 5.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

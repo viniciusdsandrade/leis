@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 4.132, de 05 de setembro de 2017
 
-Assembleia Legislativa do Estado de Rondônia
-
 LEI N° 4.132, DE 5 DE SETEMBRO DE 2017.
 
 Institui no âmbito do Estado de Rondônia as Patrulhas Maria da Penha com o objetivo de prevenir e combater a violência doméstica contra a mulher.

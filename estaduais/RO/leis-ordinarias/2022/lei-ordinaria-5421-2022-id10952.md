@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 183 Disponibilização: 26/09/2022 Publicação: 23/09/2022
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.421, DE 23 DE SETEMBRO DE 2022. Autoriza o Poder Executivo a abrir crédito adicional especial por anulação, até o valor de R$ 30.062.872,66, e cria Ação em favor da unidade orçamentária Procuradoria-Geral do Estado - PGE.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -38,8 +36,6 @@ MARCOS JOSÉ ROCHA DOS SANTOS Governador
 CRÉDITO POR ANULAÇÃO REDUZ
 
 ASSEGURAR OS RECURSOS 14.002.28.846.0000.0132 PARA PAGAMENTO DE 319091 0100 24.413.247,52
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=32729386&in… 1/3
 
 TOTAL R$ 30.062.872,66
 
@@ -77,12 +73,6 @@ Esfera: Fiscal.
 
 Programa PDES: Apoio à Modernização da Gestão Pública (Diretriz IV - Modernização da Gestão Pública).
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=32729386&in… 2/3
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em
 
 23/09/2022, às 14:31, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0032379241 e o código CRC AFDA405A.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.069407/2022-78 SEI nº 0032379241
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=32729386&in… 3/3

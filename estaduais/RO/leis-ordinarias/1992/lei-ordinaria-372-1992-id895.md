@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 .-. "\*
 
-GOVERNADORIA
-
 LEI NQ 372 , DE 13 DE FEVEREIRO DE 1992.
 
 Cria o município de Ministro Andreazza, desmembrado do mu nicípio de Caçoai.

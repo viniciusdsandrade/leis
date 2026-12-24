@@ -85,8 +85,6 @@ IV - na categoria funcional de Assistente Técnico Tributário, código: TAP-103
 
 \~ .j
 
-GOVERNADORIA
-
 **Parágrafo único** - 0 Governo do Estado de Rondônia, através da Secretaria de Estado da Administração, após o enquadramento dos servidores estaduais, expedira edital concedendo prazo aos servidores referidos no "caput" deste artigo, para que ma nlfiestem, por escrito, sua opção pelo Quadro Permanente do Estado.
 
 Art. 99-0 enquadramento dos optantes da Tabela Especial pelo Quadro Permanente do Estado obedecerá aos mesmos critérios de enquadramento dos servidores do Estado, prevls\_ tos na Seção 1, Capitulo 11, desta Lei Complementar.

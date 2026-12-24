@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 731, de 16 de setembro de 2014
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO Nº 731 de 16/09/2014 Ementa:
 
 APROVA os nomes indicados para compor o Conselho Penitenciário do Estado do Amazonas.
@@ -30,5 +28,3 @@ DECRETO LEGISLATIVO:
 REPRESENTAÇÃO TITULAR SUPLENTE Profissional Atuante na Área de Direito Processual Penal Renata Albuquerque Gomes de Oliveira Camila de Aquino Bertolini Profissional Atuante na Área de Direito Constitucional Patrícia Raquel Bezerra Delgado Camila Barbosa Rosas Profissional Atuante na Área de Direito Penitenciário ou Ciência Correlata André Marques Cunha Marcelo Gonzaga Carvalho Arquidiocese de Manaus Marluce da Costa Souza Maria do Rozário de Andrade Silva
 
 **Art. 2.º** Este Decreto Legislativo entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

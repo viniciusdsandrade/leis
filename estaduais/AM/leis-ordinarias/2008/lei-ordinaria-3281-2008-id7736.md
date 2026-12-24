@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.281, de 30 de julho de 2008
 
-PODER LEGISLATIVO
-
 LEI Nº 3281 de 30/07/2008
 
 INSTITUI o FUNDO DE RESERVA PARA AS AÇÕES DE INTELIGÊNCIA, CRIA cargos de provimento em comissão na Secretaria de Estado de Segurança Pública, ALTERA a Lei Delegada n.º 63, de 04 de maio de 2007, e a Lei Delegada n.º 79, de 18 de maio de 2007, e dá outras providências.

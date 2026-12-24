@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 4.325, de 06 de julho de 2018
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEIN. 4.325, DE 6 DE JULHO DE 2018.
 
 Revoga a Lei n° 4.225 de 18 de dezembro de 2017.

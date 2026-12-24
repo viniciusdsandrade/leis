@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 &4y
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 LEI N° 1133, DE 10 DE DEZEMBRO DE 2002.
 
 Matéria vetada pelo Governador do Estado e mantido o texto pela Assembléia Legislativa, do Pro- W jeto de Lei que "Dispõe sobre o atendimento prioritário às pessoas que menciona e dá outras providências".

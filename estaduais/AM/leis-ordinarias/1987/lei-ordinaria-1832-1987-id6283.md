@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.832, de 30 de dezembro de 1987
 
-PODER LEGISLATIVO
-
 LEI Nº 1832 de 30/12/1987
 
 AUTORIZA o Poder Executivo a constituir a sociedade de economia mista – AMAZONPAR - Amazonas Participações S/A, e altera a política de Incentivos Fiscais do Estado do Amazonas do Estado do Amazonas, para os fins que especifica.

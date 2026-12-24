@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 832, de 16 de dezembro de 2021
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 RESOLUÇÃO LEGISLATIVA N. 832, DE 15 DE DEZEMBRO DE 2021.
 
 INSTITUI a Medalha de Mérito Dr.ª Rosemary Costa Pinto, para os profissionais com relevantes trabalhos em prol da saúde no Amazonas.
@@ -28,5 +26,3 @@ A MESA DIRETORA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS, nos termos do a
 **Art. 3º** As despesas decorrentes do evento para a entrega da Medalha de Mérito Dr.ª Rosemary Costa Pinto correrão por rubrica consignada no orçamento do Poder Legislativo.
 
 **Art. 4º** Esta Resolução Legislativa entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

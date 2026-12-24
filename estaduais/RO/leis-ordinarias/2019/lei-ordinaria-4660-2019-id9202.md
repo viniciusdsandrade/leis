@@ -43,9 +43,7 @@ II - em domicílio habitado por pessoa portadora de doença cujo tratamento requ
 
 **Art. 7º.** A empresa de concessão do serviço de energia elétrica fica proibida de cortar o fornecimento de energia elétrica residencial, por falta de pagamento de conta, às sextas-feiras, sábados, domingos, feriados e no último dia útil anterior a feriado.
 
-**Art. 8º.** Fica proibida a cobrança da taxa de religação por parte das empresas concessionárias de fornecimento de energia elétrica, quando o corte ou interrupção do fornecimento tiver sido realizado em https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_visualizar&acao\_origem=protocolo\_pesquisa\_rapida&id\_documento=101004... 1/2
-
-razão de atraso no pagamento.
+**Art. 8º.** Fica proibida a cobrança da taxa de religação por parte das empresas concessionárias de fornecimento de energia elétrica, quando o corte ou interrupção do fornecimento tiver sido realizado em razão de atraso no pagamento.
 
 **Parágrafo único.** O fornecimento deverá ser restabelecido no prazo de 24 horas da realização do pagamento.
 
@@ -63,4 +61,4 @@ razão de atraso no pagamento.
 
 **Art. 11.** Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 12.** Fica revogada a Lei n. 4.224, de 18 de dezembro de 2017. Palácio do Governo do Estado de Rondônia, em 26 de novembro de 2019, 132° da República. MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em sei! 26/11/2019, às 14:58, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e assinatura seus §§ 1° e 29, do Decreto nº 21.794, de 5 Abril de 2017. eletrônica A autenticidade deste documento pode ser conferida no site portal do SEL, informando o código verificador 8914631 e o código CRC B84CCOEO. Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0005.487461/2019-53 SEl n° 8914631 Criado por 02253373206, versão 13 por 49755811249 em 26/11/2019 13:17:54. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_visualizar&acao\_origem=protocolo\_pesquisa\_rapida&id\_documento=101004... 2/2
+**Art. 12.** Fica revogada a Lei n. 4.224, de 18 de dezembro de 2017. Palácio do Governo do Estado de Rondônia, em 26 de novembro de 2019, 132° da República. MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em sei! 26/11/2019, às 14:58, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e assinatura seus §§ 1° e 29, do Decreto nº 21.794, de 5 Abril de 2017. eletrônica  Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0005.487461/2019-53 SEl n° 8914631 Criado por 02253373206, versão 13 por 49755811249 em 26/11/2019 13:17:54.

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 156 Disponibilização: 13/08/2020 Publicação: 12/08/2020
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 4.822, DE 12 DE AGOSTO DE 2020. Autoriza o Poder Executivo a abrir Crédito Adicional Suplementar por Superavit Financeiro, até o valor de R$ 1.215.648,00, em favor da Unidade Orçamentária Fundo Estadual de Assistência Social - FEAS.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte Lei:
@@ -41,7 +39,7 @@ Fonte Código Especificação Despesa Valor de Recurso
 
 FUNDO ESTADUAL DE 1.215.648,00 ASSISTÊNCIA SOCIAL - FEAS
 
-23.012.08.244.2114.2061 SISTEMA ÚNICO DE 4490 0622 62.884,45 ASSISTÊNCIA SOCIAL - SUAS https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=14470528&inf… 1/2
+23.012.08.244.2114.2061 SISTEMA ÚNICO DE 4490 0622 62.884,45 ASSISTÊNCIA SOCIAL - SUAS
 
 3390 0622 399.452,90
 
@@ -49,10 +47,4 @@ TRABALHO DO SISTEMA 23.012.08.244.2114.2074 3390 0622 675.194,82 ÚNICO DE ASSIS
 
 TOTAL R$ 1.215.648,00
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Chefe de Unidade, em 12/08/2020, às 13:26, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0012909964 e o código CRC 3D7FB322.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.224170/2020-32 SEI nº 0012909964
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=14470528&inf… 2/2
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Chefe de Unidade, em 12/08/2020, às 13:26, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.

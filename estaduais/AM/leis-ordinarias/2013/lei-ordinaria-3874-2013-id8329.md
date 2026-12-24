@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.874, de 15 de abril de 2013
 
-PODER LEGISLATIVO
-
 LEI Nº 3874 de 15/04/2013
 
 DISPÕE sobre procedimentos de fiscalização das compensações e participações financeiras decorrentes das concessões, permissões e cessões e outras modalidades administrativas para exploração de, entre outros, recursos hídricos e minerais, inclusive petróleo e gás natural, e dá providências correlatas.

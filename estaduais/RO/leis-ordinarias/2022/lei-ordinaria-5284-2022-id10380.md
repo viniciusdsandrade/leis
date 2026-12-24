@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 7 Disponibilização: 13/01/2022 Publicação: 12/01/2022
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.284, DE 12 DE JANEIRO DE 2022.
 
 Dispõe sobre a Notificação Compulsória de casos de violência contra a mulher, a criança e o adolescente e violência autoprovocada, incluindo tentativas de suicídio e automutilação no âmbito do estado de Rondônia.
@@ -49,7 +47,7 @@ II - o Centro de Assistência Psicossocial - CAPS;
 
 III - o Ministério da Saúde, em formulário próprio fornecido pela Secretaria de Vigilância em Saúde.
 
-**§ 1°** Nos casos de automutilação, aplicam-se apenas as disposições contidas nos incisos II e III deste artigo; https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25868598&in… 1/2
+**§ 1°** Nos casos de automutilação, aplicam-se apenas as disposições contidas nos incisos II e III deste artigo;
 
 **§ 2°** Quando existirem indícios de violência contra a mulher, preferencialmente deverá ser notificada a Delegacia da Mulher, se esta existir no município.
 
@@ -62,9 +60,3 @@ Palácio do Governo do Estado de Rondônia, em 12 de janeiro de 2022, 134° da R
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 12/01/2022, às 23:23, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0023328801 e o código CRC 4508F6EA.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.605174/2021-56 SEI nº 0023328801
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25868598&in… 2/2

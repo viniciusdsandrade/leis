@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 486, de 08 de maio de 2000
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO Nº 486 de 08/05/2000
 
 Ementa:
@@ -34,5 +32,3 @@ DECRETO LEGISLATIVO:
 **Art. 2º** - Revogam-se as disposições em contrário.
 
 **Art. 3º** - Este Decreto Legislativo entrará em vigor na data de sua publicação, com efeitos financeiros a contar de 3 de abril de 2000.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

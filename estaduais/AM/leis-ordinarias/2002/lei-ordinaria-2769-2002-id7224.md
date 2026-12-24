@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.769, de 23 de dezembro de 2002
 
-PODER LEGISLATIVO
-
 LEI Nº 2769 de 23/12/2002
 
 Estima a Receita e Fixa a Despesa do Estado para o exercício financeiro de 2003.

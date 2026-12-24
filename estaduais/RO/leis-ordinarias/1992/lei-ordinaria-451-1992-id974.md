@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI NQ 451 , DE 23 DE DEZEMBRO DE 1992.
 
 Dispõe sobre a alteração das ali quotas da Taxa Florestal, constan tes da Tabela I, da Lei nQ 194, de 28 de dezembro de 1987.

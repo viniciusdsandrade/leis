@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 263, de 26 de junho de 2024
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI COMPLEMENTAR Nº 263, DE 26 DE JUNHO DE 2024.
 
 ALTERA dispositivo da Lei Complementar nº 261, de 18 de dezembro de 2023.
@@ -30,5 +28,3 @@ DECRETA:
 **§ 2º** Os Corregedores-Auxiliares poderão se afastar da jurisdição de suas respectivas unidades durante o período de convocação.”
 
 **Art. 2º** Esta Lei Complementar entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

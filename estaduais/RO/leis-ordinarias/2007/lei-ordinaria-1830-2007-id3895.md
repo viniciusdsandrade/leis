@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 1830, DE 20 DE DEZEMBRO DE 2007. Denomina de Rodovia Pastor Severo Antonio de Araújo a RO 135, que liga a cidade de Ji-Paraná ao Distrito de Nova Londrina.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:

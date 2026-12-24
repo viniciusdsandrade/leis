@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 667, de 30 de novembro de 2016
 
-Assembleia Legislativa do Estado de Rondônia
-
 DECRETO LEGISLATIVO N° 667, DE 30 DE NOVEMBRO DE 2016.
 
 Suspende a execução do Decreto Legislativo n" 507, de 19 de fevereiro de 2014.

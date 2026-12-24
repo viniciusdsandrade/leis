@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.148, de 16 de janeiro de 2015
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 4148 de 16/01/2015
 
 DETERMINA que os hospitais públicos ou privados enviem comunicação ao Juizado da Infância e da Juventude e ao Ministério Público Estadual dos atendimentos médicos às crianças e adolescentes vítimas de violências físicas e sexuais e dá outras providências.
@@ -34,5 +32,3 @@ DETERMINA que os hospitais públicos ou privados enviem comunicação ao Juizado
 **Art. 5.º** As despesas decorrentes da aplicação desta Lei correrão à conta das dotações orçamentárias próprias do Estado.
 
 **Art. 6.º** Esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Emenda a CE nº 45, de 02 de abril de 2004
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 EMENDA A CE Nº 45 de 02/04/2004
 
 DÁ nova redação aos incisos XVII e XVIII da Constituição do Estado do Amazonas.
@@ -36,5 +34,3 @@ a) Conselheiros do Tribunal de Contas indicados pelo Governador do Estado, após
 b) Membros do Conselho Estadual de Educação, de Cultura, Ciência, de Tecnologia e Meio Ambiente, de Defesa do Consumidor, de Desporto e outros que virem a ser criados; ......................................................................................................................................”
 
 **Art. 2º** Esta Emenda Constitucional entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

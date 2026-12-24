@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.053, de 23 de junho de 2014
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 4053 de 23/06/2014
 
 ALTERA, na forma que especifica, a remuneração dos Procuradores Autárquicos das Entidades que compõem a Administração Indireta do Poder Executivo, e dá outras providências.
@@ -34,5 +32,3 @@ ANEXO ÚNICO (ALTERAÇÃO DO ANEXO ÚNICO DA LEI N. 3.505/2010)
 TABELA DE REMUNERAÇÃO - PROCURADORES AUTÁRQUICOS
 
 CARGO CLASSE REFERÊNCIAS A B C D E VENCIMENTO GRAPA REMUN. VENCIMENTO GRAPA REMUN. VENCIMENTO GRAPA REMUN. VENCIMENTO GRAPA REMUN. VENCIMENTO GRAPA REMUN. NÍVEL SUPERIOR Procurador Autárquico ÚNICA 1.285,90 12.858,95 14.144,85 1.298,75 12.987,55 14.286,30 1 . 3 1 1 , 7 4 13.099,68 14.411,42 1.324,86 13.300,01 14.624,87 1.338,11 13.431,18 14.769,29
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

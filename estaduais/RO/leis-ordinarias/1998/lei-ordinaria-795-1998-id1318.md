@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 795, de 04 de dezembro de 1998
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 795 ,DE 04 DE dezembro DE 1998.
 
 Declara de Utilidade Pública a Associação de Pais e Amigos dos Excepcionais - APAE, de Espigão do Oeste.

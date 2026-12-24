@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 17, de 29 de dezembro de 1986
 
-GOVERNADORIA
-
 LEI COMPLEMENTAR N2 17 DE 29 DE DEZEMBRO DE 1986
 
 Institui o Estatuto do Magis tério do Estado.
@@ -137,8 +135,6 @@ Classe B - área de atuação de 1^ a 8§ sé ries do ensino de l2 grau;
 
 Classe C - área de atuação de 1^ a 8^ sé ries de l2 grau e lã a 3^ séries do ensino de 22 grau;
 
-GOVERNADORIA
-
 Classe D - área de atuação de 1§ a 8^ se
 
 ries de ensino de l2 grau e ia a 3^ séries do ensino de 22 grau;
@@ -185,11 +181,7 @@ Art. 13-0 Quadro do Magistério com põe-se de série de classe codificada nesta
 
 #### CAPÍTULO I Das Disposições Gerais
 
-**Art. 17** - Os cargos do Magistério
-
-GOVERNADORIA
-
-são acessíveis a todos os brasileiros, respeitadas as exigências fixadas em lei.
+**Art. 17** - Os cargos do Magistério são acessíveis a todos os brasileiros, respeitadas as exigências fixadas em lei.
 
 § l2 - SÓ pode ser promovido em cargos de magistério, quem satifazer os seguintes requisitos:
 

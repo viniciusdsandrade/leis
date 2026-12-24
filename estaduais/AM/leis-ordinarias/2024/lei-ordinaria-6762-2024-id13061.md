@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.762, de 10 de janeiro de 2024
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.762, DE 10 DE JANEIRO DE 2024.
 
 ALTERA a Lei Ordinária nº 3.337, de 30 de dezembro de 2008, que “DISPÕE sobre a obrigatoriedade dos estabelecimentos empresariais do Estado disponibilizarem 01 (um) exemplar do Código de Defesa do Consumidor para o fim que especifica”.
@@ -30,5 +28,3 @@ DECRETA:
 **§ 2º** O Código de Defesa do Consumidor poderá ser disponibilizado por meio eletrônico ou digital por conta e responsabilidade dos estabelecimentos empresariais para os efeitos desta Lei.” (NR)
 
 **Art. 2º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

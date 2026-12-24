@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 372, de 19 de julho de 1989
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO Nº 372 de 19/07/1989
 
 Ementa:
@@ -30,5 +28,3 @@ DECRETO LEGISLATIVO:
 **Art. 1º** - Fica concedida licença ao Deputado ÁTILA SIDNEY LINS DE ALBUQUERQUE, Presidente da Assembléia Legislativa do Estado para ausentar-se do País, no período de 07 a 25 de julho de 1989, a fim de viajar com destino ao Japão, sem ônus para o Poder Legislativo.
 
 **Art. 2º** - Respeitado o disposto no artigo anterior, este Decreto Legislativo entrará em vigor na data de sua promulgação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

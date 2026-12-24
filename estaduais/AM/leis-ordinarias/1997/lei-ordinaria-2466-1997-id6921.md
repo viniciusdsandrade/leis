@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.466, de 15 de outubro de 1997
 
-PODER LEGISLATIVO
-
 LEI Nº 2466 de 15/10/1997
 
 AUTORIZA o Poder Executivo a contratar, com a União, o refinanciamento da divida fundada do Estado, e dá outras providências.

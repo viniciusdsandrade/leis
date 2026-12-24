@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.443, de 15 de abril de 2025
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.443, DE 15 DE ABRIL DE 2025.
 
 INSTITUI o Dia do Profissional de Logística no Estado do Amazonas.
@@ -26,5 +24,3 @@ DECRETA:
 **Art. 1º** Fica instituído o Dia do Profissional de Logística no Estado do Amazonas, a ser comemorado anualmente, no dia 6 de junho.
 
 **Art. 2º** Esta Lei entra em vigor na data da sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

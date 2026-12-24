@@ -35,7 +35,7 @@ ANEXO I CRÉDITO SUPLEMENTAR POR SUPERAVIT FINANCEIRO SUPLEMENTA Fonte Código E
 
 2.892.869,92
 
-ESCOLA NOVO TEMPO https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=8503363&infr... 1/3
+ESCOLA NOVO TEMPO
 
 3190
 
@@ -67,6 +67,6 @@ ESPORTES E CULTURA ESCOLAR
 
 66891 EDUCANDOS TOTAL R$ 11.207.991,16 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 23/08/2019, sei! às 13:06, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do assinatura
 
-Decreto n° 21.794, de 5 Abril de 2017. eletrônica : A autenticidade deste documento pode ser conferida no site portal do SEL, informando o código verificador 7478913 e o código CRC C14378F2. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=8503363&infr.…. 2/3
+Decreto n° 21.794, de 5 Abril de 2017. eletrônica :
 
-Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0035.208178/2019-18 SEl n° 7478913 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=8503363&infr... 3/3
+Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0035.208178/2019-18 SEl n° 7478913

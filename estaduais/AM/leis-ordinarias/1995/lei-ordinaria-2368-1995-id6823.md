@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.368, de 14 de dezembro de 1995
 
-PODER LEGISLATIVO
-
 LEI Nº 2368 de 14/12/1995
 
 CONCEDE o Título de Cidadão do Amazonas ao Doutor MUSSA DE JESUS DEMES.

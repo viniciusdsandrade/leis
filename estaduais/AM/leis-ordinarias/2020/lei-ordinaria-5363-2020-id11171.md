@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.363, de 29 de dezembro de 2020
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.363, DE 29 DE DEZEMBRO DE 2020.
 
 DECLARA a Festa da Soltura de Quelônios do Município de Itamarati/AM Patrimônio Cultural de Natureza Imaterial do Estado do Amazonas.
@@ -28,5 +26,3 @@ DECRETA:
 **Art. 2.º** Para fins do disposto nesta Lei, o Poder Executivo do Estado do Amazonas procederá aos registros necessários em livros próprios do órgão competente e nos termos da legislação pertinente.
 
 **Art. 3.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

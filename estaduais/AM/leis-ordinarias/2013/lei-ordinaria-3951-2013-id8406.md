@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.951, de 04 de novembro de 2013
 
-PODER LEGISLATIVO
-
 LEI Nº 3951 de 04/11/2013
 
 INSTITUI o PLANO DE CARGOS, CARREIRAS E REMUNERAÇÃO dos servidores da Secretaria de Estado de Educação e Qualidade do Ensino - SEDUC, e dá outras providências.

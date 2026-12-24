@@ -14,8 +14,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 318, de 07 de abril de 2010
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 318, DE 7 DE ABRIL DE 2010.
 
 Concede Título de Honra ao Mérito à Entidade GLOMARON, Grande Loja Maçônica do Estado de Rondônia.

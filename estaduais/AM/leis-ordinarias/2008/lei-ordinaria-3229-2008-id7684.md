@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.229, de 27 de março de 2008
 
-PODER LEGISLATIVO
-
 LEI Nº 3229 de 27/03/2008
 
 DISPÕE sobre alterações na Lei nº 3.138, de 28 de junho de 2007, que altera o Quadro de Pessoal e a Estrutura Organizacional do Tribunal de Contas do Estado do Amazonas, e dá outras providências.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.377, de 17 de julho de 2016
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.377 DE 19/8/2016
 
 ALTERA, na forma que especifica, a Lei n. 3.505, de 13 de maio de 2010, que “FIXA a remuneração dos Procuradores Autárquicos das entidades que compõem a Administração Indireta do Poder Executivo, e dá outras providências. ”, e dá outras providências.
@@ -30,5 +28,3 @@ A ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS DECRETA:
 **Art. 3.º** As despesas decorrentes da execução desta Lei correrão à conta das dotações orçamentárias específicas consignadas no Orçamento do Poder Executivo para as entidades da Administração Indireta do Poder Executivo Estadual onde se encontram lotados os Procuradores cuja remuneração é objeto da presente Lei.
 
 **Art. 4.º** Revogadas as disposições em contrário, esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444, CNPJ: 04.530.820/0001-46 www.aleam.gov.br

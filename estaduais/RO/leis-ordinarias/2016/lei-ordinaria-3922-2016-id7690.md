@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N. 3.922 , DE 17 DE OUTUBRO DE 2016. Dá nova redação ao artigo 1°, da Lei ni 865, de 22 de dezembro de 1999, que "Dispõe sobre a concessão de folga a servidor público estadual civil e militar que efetuar doações de sangue.".
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:

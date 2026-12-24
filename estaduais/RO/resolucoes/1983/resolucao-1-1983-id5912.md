@@ -13,10 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução nº 1, de 09 de agosto de 1983
 
-ESTADO DE RONDONIA
-
-ASSEMBLÉIA LEGISLATIVA
-
 RESOLUÇÃO NQ 01/83
 
 Institui a Comissão Esp~ eial para o fim que men eiona.

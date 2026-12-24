@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.281, de 30 de maio de 1994
 
-PODER LEGISLATIVO
-
 LEI Nº 2281 de 30/05/1994
 
 DISPÕE sobre o Quadro de Pessoal da Secretaria de Estado de Governo - SEGOV, Órgão do Gabinete do Governador - GAGOV e dá outras providências. (\*) Reproduzido - D. Of. nº 27.966 de 10.06.94.

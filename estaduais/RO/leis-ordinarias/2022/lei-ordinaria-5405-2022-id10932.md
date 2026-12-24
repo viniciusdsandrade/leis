@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 137 Disponibilização: 21/07/2022 Publicação: 20/07/2022
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.405, DE 20 DE JULHO DE 2022. Institui, no Calendário Oficial do Estado de Rondônia, a Semana Estadual da Cultura Hip-hop, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -42,7 +40,3 @@ Palácio do Governo do Estado de Rondônia, em 20 de julho de 2022, 134° da Rep
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 20/07/2022, às 15:12, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0030243305 e o código CRC 24E53831.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.070449/2022-17 SEI nº 0030243305

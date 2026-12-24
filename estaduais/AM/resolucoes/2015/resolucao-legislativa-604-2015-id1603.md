@@ -28,5 +28,3 @@ RESOLUÇÃO LEGISLATIVA:
 I - planejar, executar, supervisionar, controlar a assistência médica, odontológica e psicológica aos deputados, servidores ativos e inativos, bem como seus dependentes legalmente reconhecidos na condição de beneficiários do Programa de Previdência, considerando o que dispõe o inciso II, alíneas a e b e §1.º do artigo 2.º da Lei Complementar Estadual n. 30, de 27 de dezembro de 2001”;
 
 **Art. 2.º** Esta Resolução Legislativa entra em vigor na data de sua publicação, revogadas as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

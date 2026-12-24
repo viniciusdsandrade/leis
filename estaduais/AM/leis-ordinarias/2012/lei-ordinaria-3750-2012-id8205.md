@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.750, de 09 de maio de 2012
 
-PODER LEGISLATIVO
-
 LEI Nº 3750 de 09/05/2012
 
 ESTABELECE alterações na tabela de vencimentos dos Servidores Administrativos do Ministério Público do Estado do Amazonas, e dá outras providências. (Republicada D.O.E. 314 de 14.05.12)

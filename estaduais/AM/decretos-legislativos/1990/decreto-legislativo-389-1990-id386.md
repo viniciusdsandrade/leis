@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 389, de 28 de maio de 1990
 
-PODER LEGISLATIVO
-
 DECRETO LEGISLATIVO Nº 389 de 28/05/1990
 
 Ementa:

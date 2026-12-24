@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.852, de 08 de janeiro de 2008
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 1852, DE 8 DE JANEIRO DE 2008.
 
 Declara de utilidade pública a Associação dos Produtores Rurais da Linha 03 - APR3 em Caçoai.

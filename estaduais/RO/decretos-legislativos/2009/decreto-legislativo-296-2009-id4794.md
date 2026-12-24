@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 296, de 27 de outubro de 2009
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 296, DE 27 DE OUTUBRO DE 2009.
 
 Concede Título Honorífico de Honra ao Mérito à Organização Não Governamental AMISRAEL.

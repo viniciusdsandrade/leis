@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.021, de 02 de abril de 2014
 
-PODER LEGISLATIVO
-
 LEI Nº 4021 de 02/04/2014
 
 TORNA obrigatória a implantação e manutenção adequada de sistema de coleta seletiva de resíduos nos locais que especifica, no âmbito do Estado do Amazonas, e dá outras providências.

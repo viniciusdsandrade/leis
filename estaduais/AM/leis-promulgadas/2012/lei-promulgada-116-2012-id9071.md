@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 116, de 22 de junho de 2012
 
-PODER LEGISLATIVO
-
 LEI PROMULGADA Nº 116 de 22/06/2012
 
 INSTITUI no âmbito do Estado do Amazonas, o Programa de Coleta Seletiva de Lixo nas Escolas da rede pública estadual.

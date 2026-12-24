@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 562, de 02 de abril de 2009
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO Nº 562 de 02/04/2009
 
 Ementa:
@@ -30,5 +28,3 @@ DECRETO LEGISLATIVO:
 **Art. 1º** - Ficam aprovados os nomes dos Senhores LUIZ AUGUSTO DA VEIGA SOARES (Titular), OSWALDO SAID JÚNIOR (Suplente), EULÁLIA MARIA BICHARA RODRIGUES (Titular) e MÁRIA DE FÁTIMA GUIMARÃES SOARES (Suplente), para comporem o Conselho Estadual de Regulação e Controle dos Serviços Públicos Concedidos do Estado do Amazonas – CERCON, a indicação foi formalizada pelo Excelentíssimo Senhor Diretor-Presidente da Agência Reguladora dos Serviços Públicos Concedidos do Estado do Amazonas – ARSAM, FÁBIO AUGUSTO ALHO DA COSTA.
 
 **Art. 2º** - Este Decreto Legislativo entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

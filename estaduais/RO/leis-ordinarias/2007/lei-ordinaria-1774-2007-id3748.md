@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.774, de 08 de agosto de 2007
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEIN° 1774 ,DE8 DE AGOSTO DE 2007.
 
 Extingue o Instituto de Pesquisa Tecnológica, Científica e Cultural da Assembléia Legislativa.

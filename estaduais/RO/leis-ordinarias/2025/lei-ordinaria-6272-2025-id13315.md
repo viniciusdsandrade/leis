@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 223 Disponibilização: 27/11/2025 Publicação: 26/11/2025
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI N° 6.272, DE 26 DE NOVEMBRO DE 2025.
 
 Altera o Anexo I “Anexo de Metas Fiscais” da
@@ -34,14 +32,6 @@ Rondônia, 26 de novembro de 2025; 204° da Independência e 137° da República
 RADUAN MIGUEL FILHO Governador em exercício
 
 Documento assinado eletronicamente por Raduan Miguel Filho, Governador em Exercício, em 26/11/2025, às 16:02, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0066797840 e o código CRC D5BB263B.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.000368/2024-56 SEI nº 0066797840
-
-Lei N° 6.272, DE 26 DE NOVEMBRO DE 2025. (0066797840) SEI 0035.000368/2024-56 / pg. 1
-
-Diário Oficial do Estado de Rondônia nº 223 Disponibilização: 27/11/2025 Publicação: 26/11/2025
 
 GOVERNO DO ESTADO DE RONDÔNIA Casa Civil - CASA CIVIL Diretoria Técnica Legislativa - CASACIVIL-DITELGAB
 
@@ -118,7 +108,3 @@ Nota 14. Renúncia de Receita. processo SEI 0030.006878/2025-68. Incorporação 
 .........................................................................................................................................................................” (NR)
 
 Documento assinado eletronicamente por Raduan Miguel Filho, Governador em Exercício, em 26/11/2025, às 16:02, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0066805475 e o código CRC A8024483.
-
-Referência: Caso responda este(a) Adendo, indicar expressamente o Processo nº 0035.000368/2024-56 SEI nº 0066805475

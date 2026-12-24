@@ -28,5 +28,3 @@ RESOLUÇÃO LEGISLATIVA:
 **Art. 2º.** Os demais integrantes da Mesa Diretora não farão jus à percepção da gratificação de representação.
 
 **Art. 3º.** Revogando-se as disposições em contrário, esta Resolução entra em vigor a contar de 1º de janeiro de 2010.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

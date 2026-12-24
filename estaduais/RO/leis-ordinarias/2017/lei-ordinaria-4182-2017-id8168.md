@@ -18,8 +18,6 @@ baixado_em: 2026-10-13
 
 Autor-1.:J.~~~~~~k9 D. O. nO
 
-Assembleia Legislativa do Estado de Rondônia
-
 LEI N° 4.182, DE 16 DE NOVEMBRO DE 2017.
 
 Declara de utilidade pública o Instituto Kaleo, com sede no Município de Porto Velho.

@@ -40,8 +40,6 @@ Código Especificação Despesa de Valor
 
 FUNDAÇÃO DE AMPARO AO 86.930,03 DESENVOLVIMENTO DAS AÇÕES CIENTÍFICAS E TECNOLÓGICAS E À
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=3650719&infr… 1/2
-
 PESQUISA DO ESTADO DE RONDÔNIA - FAPERO
 
 FOMENTO ÀS AÇÕES DE 11.033.19.572.1119.2086 DESENVOLVIMENTO CIENTÍFICO, 4490 0216 86.930,03 TECNOLÓGICO E DE INOVAÇÃO
@@ -59,9 +57,3 @@ OUTRAS TRANSFERÊNCIAS DE 17181091 A 0216 86.930,03 CONVÊNIOS DA UNIÃO - PRINC
 TOTAL R$ 86.930,03
 
 Documento assinado eletronicamente por Daniel Pereira, Governador, em 27/09/2018, às 14:06, conforme horário oficial de Brasília, com fundamento no caput III, art. 12 do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site h p://sei.sistemas.ro.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código verificador 3170437 e o código CRC B4C3E2FB.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.350825/2018-11 SEI nº 3170437
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=3650719&infr… 2/2

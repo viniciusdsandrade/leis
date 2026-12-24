@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.104, de 20 de dezembro de 2006
 
-PODER LEGISLATIVO
-
 LEI Nº 3104 de 20/12/2006
 
 DISPÕE sobre a criação de cargos de provimento em comissão que especifica, no Quadro de Pessoal da Secretaria de Estado de Saúde - SUSAM.

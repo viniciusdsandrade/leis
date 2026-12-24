@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.184, de 13 de novembro de 2007
 
-PODER LEGISLATIVO
-
 LEI Nº 3184 de 13/11/2007
 
 ALTERA, na forma que especifica, a Lei n.° 3.135, de 05 de junho de 2007, e dá outras providências. (Texto consolidado no D.Of. nº 31.228 de 22.11.07)

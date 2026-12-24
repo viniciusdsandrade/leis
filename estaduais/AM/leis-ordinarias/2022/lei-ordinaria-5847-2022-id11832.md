@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.847, de 05 de abril de 2022
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.847, DE 5 DE ABRIL DE 2022.
 
 DECLARA de Utilidade Pública o Instituto de Apoio e Desenvolvimento Social Pró Vida Amazônia – INSTITUTO PRÓ-VIDA AMAZÔNIA.

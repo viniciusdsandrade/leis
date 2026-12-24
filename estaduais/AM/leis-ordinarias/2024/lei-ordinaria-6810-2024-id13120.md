@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.810, de 26 de março de 2024
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.810, DE 26 DE MARÇO DE 2024.
 
 ESTABELECE que os Conselhos Estaduais disponibilizem seus regimentos internos em braile ou outros formatos acessíveis.
@@ -34,5 +32,3 @@ DECRETA:
 **Art. 2º** O descumprimento do disposto nesta Lei ensejará a responsabilização administrativa dos dirigentes dos órgãos públicos, em conformidade com a legislação aplicável.
 
 **Art. 3º** Esta Lei entra em vigor após decorridos 180 (cento e oitenta) dias de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

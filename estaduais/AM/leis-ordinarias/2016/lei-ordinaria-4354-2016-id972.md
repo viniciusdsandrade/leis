@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.354, de 09 de junho de 2016
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.354 DE 05/07/2016
 
 DETERMINA a abertura imediata de matrículas para alunos dos ensinos fundamental e médio que estejam em conclusão de tratamento da dependência química no Estado do Amazonas.
@@ -38,5 +36,3 @@ DETERMINA a abertura imediata de matrículas para alunos dos ensinos fundamental
 **Parágrafo único.** Quando o aluno obtiver alta do tratamento, basta apresentar o laudo médico da alta.
 
 **Art. 5.º** Esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444, CNPJ: 04.530.820/0001-46 www.aleam.gov.br

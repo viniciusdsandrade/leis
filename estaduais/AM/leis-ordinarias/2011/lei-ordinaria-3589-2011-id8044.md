@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.589, de 18 de fevereiro de 2011
 
-PODER LEGISLATIVO
-
 LEI Nº 3589 de 18/02/2011
 
 ALTERA, na forma que especifica, a Lei n.o 3.583, de 29 de dezembro de 2010, que “AUTORIZA o Poder Executivo a instituir Serviço Social Autônomo denominado Agência Amazonense de Desenvolvimento Econômico e Social – AADES ”, e dá outras providências.

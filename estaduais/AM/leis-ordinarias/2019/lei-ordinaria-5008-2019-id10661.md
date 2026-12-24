@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.008, de 11 de novembro de 2019
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.008, DE 11 DE NOVEMBRO DE 2019.
 
 INSTITUI a Semana Estadual de Esclarecimento sobre a Exploração, o Abuso e a Violência Sexual contra Crianças e Adolescentes.
@@ -33,5 +31,3 @@ DECRETA:
 **§ 2.º** O Poder Executivo, por meio da Secretaria de Estado de Assistência Social - SEAS, poderá desenvolver a programação e a promoção dos debates sobre o tema, bem como desenvolver ações específicas voltadas para o enfrentamento da exploração sexual infanto-juvenil.
 
 **Art. 3.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

@@ -26,5 +26,3 @@ RESOLUÇÃO LEGISLATIVA
 **Art. 1º** - Ficam criados no Quadro de Pessoal da Assembléia Legislativa 01 (um) cargo de Redator do Gabinete da Presidência Símbolo ALC-5, 03 (três) cargos de Chefe de Gabinete de Liderança, Símbolo ALC-4, 09 (nove) cargos de Secretário de Liderança, Símbolo ALC-3, 03 (três) cargos de Assessor de Bancada, Símbolo ALC-3 e 03 (três) Funções Gratificadas de Auxiliar de Gabinete de Liderança, Símbolo FG-2.
 
 **Art. 2º** - Esta Resolução Legislativa entrará em vigor na data de sua promulgação, retroagindo seus efeitos financeiros a partir de 1º de abril de 1991.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

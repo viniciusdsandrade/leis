@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.030, de 31 de agosto de 2022
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.030, DE 31 DE AGOSTO DE 2022.
 
 ALTERA o art. 3º, da Lei Ordinária nº 5.617, de 29 de setembro de 2021, que “DISPÕE sobre a Isenção do Imposto sobre Transmissão Causa Mortis e Doação – ITCMD, enquanto durar o período de calamidade pública, em decorrência da pandemia de COVID-19.
@@ -25,5 +23,3 @@ O PRESIDENTE DA MESA DIRETORA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS, n
 **Art. 1º** O artigo 3º da Lei Ordinária nº 5.617, de 29 de setembro de 2021, passa a vigorar com a seguinte redação: “Art. 3º Esta Lei entra em vigor na data de sua publicação, com efeitos retroativos a contar de 23 de março de 2020, data do Decreto Estadual nº 42.100/2020, que declarou o Estado de Calamidade Pública no Estado do Amazonas.”(NR).
 
 **Art. 2º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

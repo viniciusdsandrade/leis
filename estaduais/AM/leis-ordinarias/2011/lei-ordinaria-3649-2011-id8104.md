@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.649, de 22 de agosto de 2011
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3649 de 22/08/2011
 
 ALTERA, na forma que especifica, a remuneração dos Procuradores Autárquicos das Entidades que compõem a Administração Indireta do Poder Executivo, e dá outras providências.
@@ -40,5 +38,3 @@ TABELA DE REMUNERAÇÃO DOS PROCURADORES AUTÁRQUICOS
 CARGO CLASSE REFERÊNCIA A B C D E VENCIMENTO GRAPA REMUN. VENCIMENTO GRAPA REMUN. V E N C I M E N T O GRAPA REMUN. VENCIMENTO GRAPA REMUN. VENCIMENTO GRAPA REMUN.
 
 PROCURADOR AUTÁRQUICO ÚNICA 1.080,00 10.800,00 11.880,00 1.090,80 10.908,00 11.998,80 1.101,71 11.002,18 12.103,88 1.112,72 11.170,44 12.283,16 1.123,85 11.280,60 12.404,45
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

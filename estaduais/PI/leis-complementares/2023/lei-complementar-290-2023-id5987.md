@@ -40,8 +40,6 @@ II - ...........................................................................
 
 b) Altos, Barras, Bom Jesus, Esperantina, Pedro II, Piracuruca, São João do Piauí, Simplício Mendes, União, Uruçuí e Valença do Piauí, com 02 (duas) Promotorias de Justiça cada; (NR)
 
-LEI COMPLEMENTAR 290 (010495481) SEI 00010.011938/2023-31 / pg. 1
-
 c) Água Branca, Amarante, Avelino Lopes, Batalha, Beneditinos, Buriti dos Lopes, Canto do Buriti, Castelo do Piauí, Cocal, Cristino Castro, Demerval Lobão, Elesbão Veloso, Fronteiras, Gilbués, Guadalupe, Inhuma, Itainópolis, Itaueira, Jaicós, Jerumenha, Luiz Correia, Luzilândia, Miguel Alves, Padre Marcos, Palmeirais, Paulistana, Pio IX, Porto, Regeneração, São Miguel do Tapuio, São Pedro do Piauí e Simões, cada uma com 01 (uma) Promotoria de Justiça;” (NR)
 
 **Art. 2º** Revoga-se o § 1º do art. 8º da Lei Complementar nº 12, de 18 de dezembro de 1993.
@@ -68,8 +66,6 @@ IV - 1 (uma) Assessoria de Planejamento e Gestão, desempenhada por um Assessor,
 
 **Art. 5º** Altera-se a alínea “b” do inciso XIV do art. 12 da Lei Complementar nº 12, de 18 de dezembro de 1993, bem como acrescenta-se o inciso XXXIV ao referido artigo, passando a vigorar com a
 
-LEI COMPLEMENTAR 290 (010495481) SEI 00010.011938/2023-31 / pg. 2
-
 seguinte redação: “Art.12........................................................................... .......................................................................................
 
 XIV - ............................................................................. .......................................................................................
@@ -89,8 +85,6 @@ I - decidir, deliberar e opinar, por solicitação do Procurador Geral de Justi�
 **Art. 9º** Acrescenta-se o inciso XII ao art. 25 da Lei Complementar nº 12, de 18 de dezembro de 1993, que passa a vigorar com a seguinte redação: “Art. 25.................................................................... .................................................................................
 
 XII - expedir normas administrativas visando à celeridade, à racionalização, à
-
-LEI COMPLEMENTAR 290 (010495481) SEI 00010.011938/2023-31 / pg. 3
 
 proatividade, à efetividade, à regularidade, ao aperfeiçoamento e à resolutividade das atividades funcionais dos membros do Ministério Público, resguardada a incolumidade da independência funcional.” (AC)
 
@@ -112,8 +106,6 @@ XI - exercer, quando eleito, as funções e encargos de Corregedor-Geral, de mem
 
 **Art. 14.** Altera-se o caput do art. 86-B da Lei Complementar nº 12, de 18 de dezembro de
 
-LEI COMPLEMENTAR 290 (010495481) SEI 00010.011938/2023-31 / pg. 4
-
 **Art. 14.** Altera-se o caput do art. 86-B da Lei Complementar nº 12, de 18 de dezembro de 1993, que passa a vigorar com a seguinte redação: “Art.86-B. O membro do Ministério Público que, cumulativamente com o exercício das atribuições de seu cargo, for designado para atuar perante Turma Recursal de Juizado Especial ou para integrar a Junta Recursal do Programa de Proteção e Defesa do Consumidor do Ministério Público do Estado do Piauí - PROCON/MP-PI fará jus à indenização equivalente a 5% (cinco por cento) do seu subsídio.” (NR)
 
 **Art. 15.** Altera-se o caput do art. 88 da Lei Complementar nº 12, de 18 de dezembro de 1993, e acrescentam-se os incisos I, II, III, IV e V ao caput do referido artigo, passando a vigorar com a seguinte redação: “Art. 88. É devida indenização no valor equivalente a percentual do subsídio percebido pelo membro da ativa em razão do exercício de funções, encargo ou atividades extraordinárias de natureza judicial, administrativa e/ou de representação, de caráter temporário e/ou precário e/ou eventual, bem como investido em mandato no âmbito deste Ministério Público, nas hipóteses discriminadas taxativamente a seguir: (NR)
@@ -131,8 +123,6 @@ V - 5 % (cinco por cento) aos Diretores de Sede de órgão de execução e aos S
 **Art. 16.** Revogam-se os §§ 1º, 2º e 3º do art. 88 e o Anexo Único da Lei Complementar nº 12, de 18 de dezembro de 1993.
 
 **Art. 17.** Acrescenta-se o art. 88-A à Lei Complementar nº 12, de 18 de dezembro de 1993, que passa a vigorar com a seguinte redação: “Art. 88-A. O Procurador-Geral de Justiça estabelecerá, mediante ato próprio, quais grupos de atuação e sedes de órgão de execução ensejarão a concessão da indenização estipulada para o exercício das funções ou atividades previstas nos incisos IV e V do art. 88.” (AC)
-
-LEI COMPLEMENTAR 290 (010495481) SEI 00010.011938/2023-31 / pg. 5
 
 **Art. 18.** Altera-se o art. 89 da Lei Complementar estadual nº 12, de 18 de dezembro de 1993, que passa a vigorar com a seguinte redação: “Art. 89. Ao membro do Ministério Público nomeado, promovido ou removido, para sede de exercício que importe em alteração do domicílio legal, será paga uma ajuda de custo correspondente a 20 % (vinte por cento) do subsídio mensal do cargo que deva assumir, para indenização das despesas de mudanças, transporte e instalação na nova sede de exercício.” (NR)
 
@@ -153,8 +143,6 @@ Lei Federal nº 11.770, de 9 de setembro de 2008, é garantida no âmbito do Min
 **Art. 21.** Altera-se o caput do art. 112 da Lei Complementar nº 12, de 18 de dezembro de 1993, que passa a vigorar com a seguinte redação: “Art. 112. A licença, como prêmio por assiduidade, será devida após cada triênio ininterrupto de efetivo exercício, pelo prazo de 60 (sessenta) dias consecutivos.” (NR)
 
 **Art. 22.** Altera-se a alínea “c” do inciso VI do art. 116 da Lei Complementar nº 12, de 18 de dezembro de 1993, que passa a vigorar com a seguinte redação: “Art. 116....................................................................
-
-LEI COMPLEMENTAR 290 (010495481) SEI 00010.011938/2023-31 / pg. 6
 
 ................................................................................... VI............................................................................... ...................................................................................
 
@@ -178,14 +166,6 @@ PALÁCIO DE KARNAK, em Teresina (PI), 20 de dezembro de 2023.
 
 (assinado eletronicamente) RAFAEL TAJRA FONTELES Governador do Estado do Piauí
 
-LEI COMPLEMENTAR 290 (010495481) SEI 00010.011938/2023-31 / pg. 7
-
 (assinado eletronicamente) MARCELO NUNES NOLLETO Secretário de Governo
 
 Documento assinado eletronicamente por RAFAEL TAJRA FONTELES, Governador do Estado do Piauí, em 28/12/2023, às 12:09, conforme horário oficial de Brasília, com fundamento no Cap. III, Art. 14 do Decreto Estadual nº 18.142, de 28 de fevereiro de 2019. Documento assinado eletronicamente por MARCELO NUNES NOLLETO - Matr.0371313-0, Secretário de Governo do Estado do Piauí, em 28/12/2023, às 12:10, conforme horário oficial de Brasília, com fundamento no Cap. III, Art. 14 do Decreto Estadual nº 18.142, de 28 de fevereiro de 2019.
-
-A autenticidade deste documento pode ser conferida no site https://sei.pi.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código verificador 010495481 e o código CRC 8450DFFB.
-
-Referência: Caso responda este Documento, indicar expressamente o Processo nº SEI nº 010495481 00010.011938/2023-31
-
-LEI COMPLEMENTAR 290 (010495481) SEI 00010.011938/2023-31 / pg. 8

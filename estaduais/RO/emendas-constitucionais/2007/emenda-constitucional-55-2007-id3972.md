@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 ~"-r.l./1" .- j)I cx. I~~ À tiM """!f/:f.:.... o 4 I .l(p~~ -.-.----- ------ '\ (13 d· z 5 ,\_---------- . .. DO, ti~""..... e..------... - \ .:=Z 1'1 I~/O~/O~ . }.~ n~ ~I I
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 EMENDA CONSTITUCIONAL N° 055/2007
 
 Dá nova redação ao artigo 20-A da Constituição Estadual.

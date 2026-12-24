@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.707, de 01 de novembro de 1985
 
-PODER LEGISLATIVO
-
 LEI Nº 1707 de 01/11/1985
 
 ESTABELECE a Divisão territorial do Estado. (ERRATA no D. Of. nº 26.196 de 11.03.87).

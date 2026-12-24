@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.723, de 05 de janeiro de 2024
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.723, DE 5 DE JANEIRO DE 2024.
 
 DISPÕE sobre a prevenção, detecção e encaminhamento para tratamento da escoliose em crianças e adolescentes.
@@ -48,5 +46,3 @@ IV – fomentar o tratamento nos estágios iniciais.
 **Art. 6º** O Poder Executivo poderá regulamentar esta Lei no que for necessário à sua aplicação.
 
 **Art. 7º** Esta Lei entra em vigor na data da sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

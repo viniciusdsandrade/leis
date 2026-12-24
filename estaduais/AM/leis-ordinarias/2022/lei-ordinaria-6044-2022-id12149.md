@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.044, de 24 de novembro de 2022
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.044, DE 24 DE NOVEMBRO DE 2022.
 
 DISPÕE sobre a reparação de danos e aplicação de multa nos casos de pichação, destruição, depredação e outros meios de danificação ao patrimônio público estadual.
@@ -40,5 +38,3 @@ DECRETA:
 **Art. 7º** O Poder Executivo regulamentará a presente Lei no prazo de 60 (sessenta) dias, contados da data de sua publicação.
 
 **Art. 8º** Esta Lei entra em vigor após decorridos 90 (noventa) dias da data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

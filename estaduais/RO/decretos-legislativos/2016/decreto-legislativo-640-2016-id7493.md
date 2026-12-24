@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 640, de 11 de maio de 2016
 
-Assembleia Legislativa do Estado de Rondônia
-
 DECRETO LEGISLATIVO N° 640, DE 11 DE MAIO DE 2016.
 
 Concede Medalha do Mérito Legislativo ao Coronel da Polícia Militar do Estado de Rondônia, Senhor Carlos Roberto Santos de Oliveira.

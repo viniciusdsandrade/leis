@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 56 Disponibilização: 28/03/2022 Publicação: 28/03/2022
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.316, DE 24 DE MARÇO DE 2022.
 
 Autoriza o Poder Executivo a abrir Crédito Adicional Especial por Anulação, até o valor de R$ 50.000,00, e cria Ação, em favor da Unidade Orçamentária Departamento Estadual de Estradas de Rodagem e Transportes - DER.
@@ -80,7 +78,3 @@ Meta Física: Não acumulativo.
 Programa PDES: Diretriz - Competitividade Sustentável (03) Programa - Infraestrutura Logística de Transporte (016)
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 25/03/2022, às 09:56, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0027588051 e o código CRC 8863FB10.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.067666/2022-64 SEI nº 0027588051

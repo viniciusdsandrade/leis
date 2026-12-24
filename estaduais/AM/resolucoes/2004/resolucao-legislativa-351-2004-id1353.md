@@ -40,5 +40,3 @@ II - o Deputado que se opuser à aprovação da ata poderá pedir a sua leitura 
 III - na hipótese do inciso II deste artigo, retificada ou mantida a redação original, a ata será submetida à apreciação e votação do Plenário”; “Art. 97 De cada reunião da Assembléia Legislativa lavrar-se-á ata resumida, contendo os principais fatos e decisões nela ocorridos, bem como o nome dos Deputados presentes e ausentes”.
 
 **Art. 2°** Esta Resolução Legislativa entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

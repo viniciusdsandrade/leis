@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 70 Disponibilização: 13/04/2026 Publicação: 13/04/2026
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI N° 6.359, DE 13 DE ABRIL DE 2026.
 
 Autoriza o Poder Executivo a abrir crédito adicional suplementar por excesso de arrecadação, até o valor de R$ 19.100.000,00, em favor da unidade orçamentária Secretaria de Estado de Obras e Serviços Públicos - Seosp.
@@ -41,8 +39,6 @@ CRÉDITO ADICIONAL SUPLEMENTAR POR EXCESSO DE ARRECADAÇÃO SUPLEMENTA
 
 Código Especificação Despesa de Valor
 
-Lei N° 6.359, DE 13 DE ABRIL DE 2026. (71089944) SEI 0035.000752/2026-11 / pg. 1
-
 SECRETARIA DE ESTADO DE OBRAS E SERVIÇOS 19.100.000,00 PÚBLICOS - SEOSP REALIZAR A CONSTRUÇÃO 27.001.15.451.2183.1638 449051 1.700.0 19.100.000,00 DE OBRAS PÚBLICAS TOTAL R$ 19.100.000,00
 
 ## ANEXO II
@@ -54,9 +50,3 @@ Código Especificação Tipo de Valor
 OUTRAS TRANSFERÊNCIAS DE 24199901 RECURSOS DA UNIÃO E DE A 1.700.0 19.100.000,00 SUAS ENTIDADES - PRINCIPAL TOTAL R$ 19.100.000,00
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 13/04/2026, às 13:19, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 71089944 e o código CRC 07B7C16F.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.000752/2026-11 SEI nº 71089944
-
-Lei N° 6.359, DE 13 DE ABRIL DE 2026. (71089944) SEI 0035.000752/2026-11 / pg. 2

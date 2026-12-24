@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.852, de 13 de julho de 1988
 
-PODER LEGISLATIVO
-
 LEI Nº 1852 de 13/07/1988
 
 AUTORIZA a lançamento de Obrigações do Tesouro Estado do Amazonas.

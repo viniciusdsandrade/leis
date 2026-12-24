@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 246 Disponibilização: 31/12/2024 Publicação: 30/12/2024
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.943, DE 30 DE DEZEMBRO DE 2024. Autoriza o Poder Executivo a abrir crédito adicional suplementar por anulação e crédito adicional suplementar por excesso de arrecadação para atender despesas correntes e de capital das atividades administrativas e finalísticas com educação e saúde.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -38,11 +36,3 @@ Palácio do Governo do Estado de Rondônia, em 30 de dezembro de 2024, 137° da 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 30/12/2024, às 21:27, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=57912719&inf… 1/2
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0056090052 e o código CRC 8BE8ADE4.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.006870/2024-71 SEI nº 0056090052
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=57912719&inf… 2/2

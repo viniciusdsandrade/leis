@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.142, de 06 de julho de 1992
 
-PODER LEGISLATIVO
-
 LEI Nº 2142 de 06/07/1992
 
 REAJUSTA os vencimentos e proventos dos Magistrados Amazonenses, na forma prevista no

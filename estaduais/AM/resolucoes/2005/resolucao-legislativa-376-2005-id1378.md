@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 376, de 30 de novembro de 2005
 
-PODER LEGISLATIVO
-
 RESOLUÇÃO LEGISLATIVA Nº 376/2005 de 30/11/2005
 
 Ementa: ALTERA o anexo único do art. 4º da Resolução Legislativa nº 310, de 09 de maio de 2001 e dá outras providências.

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 1 Disponibilização: 02/01/2025 Publicação: 02/01/2025
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.947, DE 1° DE JANEIRO DE 2025. Institui o Programa de Incentivo à Habilitação, denominado CNH Social, e revoga as Leis n° 3.017, de 15 de abril de 2013 e n° 4.886, de 24 de novembro de 2020.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -60,8 +58,6 @@ IV - dispensa de pagamento das demais despesas que se façam necessárias para a
 **§ 1°** O Detran-RO pode executar diretamente ou mediante contratação, por meio de licitação, o credenciamento de clínicas e centros de formação de condutores para a realização das atividades previstas nesta Lei.
 
 **§ 2°** Fica assegurado às clínicas e centros de formação de condutores já credenciados e regulares junto ao Detran- RO, que atendam às especificações dispostas em regulamento, o direito de celebrar contratos, na forma prevista no art. 156 do
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=57963999&inf… 1/3
 
 Código de Trânsito Brasileiro, para a execução das atividades previstas nesta Lei, desde que respeitadas as exigências constantes na legislação.
 
@@ -117,12 +113,4 @@ Palácio do Governo do Estado de Rondônia, em 1° de janeiro de 2025, 137° da 
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=57963999&inf… 2/3
-
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 01/01/2025, às 16:39, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0056139005 e o código CRC 0A1A4AE2.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0010.062305/2023-91 SEI nº 0056139005
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=57963999&inf… 3/3

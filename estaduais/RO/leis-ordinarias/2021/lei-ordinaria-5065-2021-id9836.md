@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 140 Disponibilização: 14/07/2021 Publicação: 13/07/2021
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.065, DE 13 DE JULHO DE 2021.
 
 Autoriza o Poder Executivo a abrir Crédito Adicional Especial por Anulação, até o valor de R$ 6.624.090,00, e cria Ação, em favor da Unidade Orçamentária Instituto Estadual de Desenvolvimento da Educação Profissional - IDEP.
@@ -43,8 +41,6 @@ CRÉDITO POR ANULAÇÃO REDUZ
 
 INSTITUTO ESTADUAL 6.624.090,00
 
-https://sei.sistemas.ro.gov.br/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=21350064&infra\_… 1/3
-
 DA EDUCAÇÃO PROFISSIONAL - IDEP ATENDER A SERVIDORES 16.020.12.122.1015.2091 339004 0112 900.495,00 COM AUXÍLIOS 339004 0100 22.000,00 ASSEGURAR A REMUNERAÇÃO DE 16.020.12.122.1015.2234 319004 0112 436.700,00 PESSOAL ATIVO E ENCARGOS SOCIAIS REMUNERAR PROFISSIONAIS DO 16.020.12.363.1015.2352 MAGISTÉRIO - 319004 0100 960.000,00 EDUCAÇÃO PROFISSIONAL 319004 0112 3.214.328,00 REMUNERAR PROFISSIONAIS DA 16.020.12.363.1015.2353 EDUCAÇÃO - APOIO 319004 0112 1.090.567,00 EDUCAÇÃO PROFISSIONAL TOTAL R$ 6.624.090,00
 
 ## ANEXO II
@@ -54,8 +50,6 @@ CRÉDITO ADICIONAL ESPECIAL POR ANULAÇÃO SUPLEMENTA
 INSTITUTO ESTADUAL
 
 6.624.090,00 DA EDUCAÇÃO PROFISSIONAL - IDEP REALIZAR PAGAMENTOS 16.020.12.122.1015.2490 DE PROFISSIONAIS 339004 0112 900.495,00 TEMPORÁRIOS 339004 0100 22.000,00 319004 0112 4.741.595,00 319004 0100 960.000,00 TOTAL R$ 6.624.090,00
-
-https://sei.sistemas.ro.gov.br/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=21350064&infra\_… 2/3
 
 ## ANEXO III
 
@@ -90,9 +84,3 @@ Meta Física: Não cumulativo.
 Programa PDES: Diretriz 04 e Programa 001 - Apoio à Modernização da Gestão Pública.
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 13/07/2021, às 17:29, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0019187882 e o código CRC 7C655219.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.207206/2021-02 SEI nº 0019187882
-
-https://sei.sistemas.ro.gov.br/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=21350064&infra\_… 3/3

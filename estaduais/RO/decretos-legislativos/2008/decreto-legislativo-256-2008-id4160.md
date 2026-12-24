@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 256, de 28 de maio de 2008
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 256, DE 28 DE MAIO DE 2008.
 
 Concede Título de Honra ao Mérito ao Sargento Policial Militar Gilvan Cordeiro Ferro.

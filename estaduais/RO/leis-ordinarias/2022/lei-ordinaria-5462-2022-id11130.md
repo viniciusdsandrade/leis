@@ -16,8 +16,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 230 Disponibilização: 02/12/2022 Publicação: 02/12/2022
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.462, DE 25 DE NOVEMBRO DE 2022.
 
 Institui, no âmbito da Defensoria Pública do Estado de Rondônia, o Programa de Aposentadoria Incentivada - PAI, destinado aos membros e servidores de seu quadro efetivo que preencham os requisitos para a aposentadoria voluntária, e dá outras providências.
@@ -52,8 +50,6 @@ II - a irreversibilidade da aposentadoria concedida nos termos desta Lei.
 
 I - à vista, em até 90 (noventa) dias, contados da publicação do ato de aposentadoria; e
 
-Lei N° 5.462 DE 25 DE NOVEMBRO DE 2022. (0033909149) SEI 0005.071984/2022-87 / pg. 1
-
 II - em parcelas mensais, segundo cronograma de desembolso definido no regulamento, atendida a programação orçamentária e financeira, caso a quantidade de servidores que aderirem ao programa implique comprometimento dos recursos financeiros disponíveis.
 
 **§ 2°** Os valores correspondentes ao benefício de que trata esta Lei não se incorporam, para nenhum efeito, aos proventos de aposentadoria, nem compõem margem de cálculo consignável.
@@ -75,9 +71,3 @@ Palácio do Governo do Estado de Rondônia, em 25 de novembro de 2022, 135º da 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 02/12/2022, às 12:33, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0033909149 e o código CRC 6CFC68A3.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.071984/2022-87 SEI nº 0033909149
-
-Lei N° 5.462 DE 25 DE NOVEMBRO DE 2022. (0033909149) SEI 0005.071984/2022-87 / pg. 2

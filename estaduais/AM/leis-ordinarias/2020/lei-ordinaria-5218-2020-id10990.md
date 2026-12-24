@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.218, de 31 de agosto de 2020
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.218, DE 31 DE AGOSTO DE 2020.
 
 DETERMINA a disponibilização de relatórios contendo informações acerca da entrega de EPIs para as unidades de saúde da capital e do interior do Estado do Amazonas.
@@ -30,5 +28,3 @@ DECRETA:
 **Art. 3.º** As despesas para a execução desta Lei correrão por dotações orçamentárias próprias, suplementadas se necessário.
 
 **Art. 4.º** Esta Lei entra em vigor na data da sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

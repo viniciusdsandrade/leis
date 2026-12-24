@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 98, de 20 de outubro de 2011
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI PROMULGADA Nº 98 de 20/10/2011
 
 CONCEDE o Título de Cidadão do Amazonas ao Koutakussei Senhor Mamoru Chiba.
@@ -28,5 +26,3 @@ LEI PROMULGADA:
 **Parágrafo único.** O Título referido no caput deste artigo será entregue em reunião especial no Plenário Ruy Araújo, destinada à celebração dos 80 anos da chegada dos Koutakusseis no Amazonas.
 
 **Art. 2** º - Esta lei entrará em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

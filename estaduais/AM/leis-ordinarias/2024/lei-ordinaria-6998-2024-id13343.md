@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.998, de 11 de julho de 2024
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.998, DE 11 DE JULHO DE 2024.
 
 ACRESCENTA os arts. 34-A, 34-B e 34-C à
@@ -32,5 +30,3 @@ DECRETA:
 **Art. 34-C.** Aos hospitais públicos e particulares, clínicas, postos de saúde e de coleta credenciados a Rede Estadual de Saúde incubem-se a responsabilidade de identificar, no ato do atendimento, os requisitos do artigo 34-B, para fiel cumprimento desta Lei.” (N.R)
 
 **Art. 2º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

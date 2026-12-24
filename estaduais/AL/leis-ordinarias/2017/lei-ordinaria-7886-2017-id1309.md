@@ -19,8 +19,6 @@ ocr_modelo_sha256: "711de9dbb8052067bd42f16b9119967f30bada80d57e2ef24f65d09f531a
 
 LEI PROMULGADA. PUBLICADA NO DOE DE 07/06/2017.
 
-ESTADO DE ALAGOAS ASSEMBLEIA LEGISLATIVA ESTADUAL
-
 O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE ALAGOAS, no uso das atribuições que lhe confere o parágrafo 6º do artigo 89 da Constituição Estadual, promulga a seguinte Lei:
 
 LEI Nº 7.886, DE 06 DE JUNHO DE 2017.

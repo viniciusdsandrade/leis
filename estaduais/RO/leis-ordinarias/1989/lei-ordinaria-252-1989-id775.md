@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 252, de 14 de dezembro de 1989
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N2 252 , DE 14 DE DEZEMBRO DE 1989.
 
 Declara de Utilidade Publica a

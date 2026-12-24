@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Emenda a CE nº 27, de 10 de dezembro de 1997
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 EMENDA A CE Nº 27 de 10/12/1997
 
 DÁ nova redação ao inciso I, do § 5º, do artigo 157 da Constituição do Estado do Amazonas.
@@ -32,5 +30,3 @@ EMENDA CONSTITUCIONAL
 I - o orçamento fiscal referente aos Poderes do Estado e dos Municípios, seus fundos, órgãos e entidades da administração direta, indireta e fundacional.”
 
 **Art. 2º.** Esta Emenda Constitucional entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

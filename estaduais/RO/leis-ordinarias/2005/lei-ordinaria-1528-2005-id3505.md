@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 LEI N° 1528, DE 19 DE SETEMBRO DE 2005. Matéria vetada pelo Governador do Estado e mantido o texto pela Assembléia Legislativa. do Projeto de Lei que "Torna obrigatório às instituições bancárias, estatais e particulares, a instalação de banheiros e assentos para uso dos clientesằ\_ A Assembléia Legislativa do Estado de Rondônia manteve, e eu, Carlão de Oliveira, Presidente da Assembléia Legislativa, nos termos do § 7° do art. 42 da Constituição Estadual, promulgo a seguinte Lei.:
 
 **Art. 1°.** Fica determinado aos estabelecimentos bancários, públicos e privados, localizados no Estado de Rondônia, instalações de banheiros, inclusive para deficientes, e cadeiras na área interna de atendimento para utilização dos clientes e usuários dos serviços ali prestados.

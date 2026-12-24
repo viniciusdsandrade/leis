@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.028, de 28 de dezembro de 2005
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3028 de 28/12/2005
 
 DISPÕE sobre a cobrança da taxa de estacionamento cobrada por Shopping Center, Supermercado e Hipermercado.
@@ -51,4 +49,4 @@ II - multa diária de mil vezes o valor da taxa de estacionamento, decorrente da
 
 **Art. 7°** - Os recursos arrecadados na forma do art. 6° serão destinados ao reaparelhamento técnico do PROCON.
 
-**Art. 8°** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br
+**Art. 8°** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.

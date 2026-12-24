@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 572, de 12 de agosto de 2009
 
-PODER LEGISLATIVO
-
 DECRETO LEGISLATIVO Nº 572 de 12/08/2009
 
 Ementa:

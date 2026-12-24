@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.623, de 01 de junho de 2011
 
-PODER LEGISLATIVO
-
 LEI Nº 3623 de 01/06/2011
 
 ALTERA, na forma que especifica, a remuneração dos policiais e bombeiros militares do Estado do Amazonas, constante do Anexo Único da Lei n. 2.986, de 25 de outubro de 2005.

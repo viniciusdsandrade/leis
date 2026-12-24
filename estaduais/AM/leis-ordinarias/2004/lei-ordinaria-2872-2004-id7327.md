@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.872, de 06 de janeiro de 2004
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2872 de 06/01/2004
 
 ESTABELECE obrigatoriedade para membros dos Três Poderes do Estado, do Ministério Público, do Tribunal de Contas e ocupantes de outros cargos de alta direção, apresentarem declaração anual de bens perante as respectivas Comissões de Ética e dá outras providências.
@@ -36,5 +34,3 @@ ESTABELECE obrigatoriedade para membros dos Três Poderes do Estado, do Ministé
 **Art. 3°** A presente Lei será regulamentada, no âmbito dos Poderes ou dos Órgãos a que se refere, no prazo de 90 (noventa dias).
 
 **Art. 4°** - Está Lei entrará em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

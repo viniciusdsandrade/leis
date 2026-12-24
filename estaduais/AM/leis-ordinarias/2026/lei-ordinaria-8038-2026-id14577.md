@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.038, de 06 de janeiro de 2026
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 8.038, DE 6 DE JANEIRO DE 2026.
 
 DISPÕE sobre a obrigatoriedade de comunicação imediata à autoridade policial pelos profissionais de saúde dos hospitais do Amazonas nos casos de suspeita de envenenamento.
@@ -42,5 +40,3 @@ V – outras informações relevantes que possam auxiliar na investigação.
 **Art. 4º** O Poder Executivo regulamentará esta Lei no prazo de 90 (noventa) dias a contar de sua publicação.
 
 **Art. 5º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

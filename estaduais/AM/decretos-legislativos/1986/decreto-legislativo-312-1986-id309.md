@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 312, de 14 de abril de 1986
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO Nº 312 de 14/04/1986
 
 Ementa:
@@ -30,5 +28,3 @@ DECRETO LEGISLATIVO:
 **Art. 1º** - Fica referendado o Decreto Legislativo nº 310, de 06 de janeiro de 1986, que concedeu licença ao Senhor Deputado DAMIÃO ALVES RIBEIRO para exercer, no período de 07 de janeiro a 14 de maio de 1986, o cargo de Secretário de Estado do Interior e Justiça.
 
 **Art. 2º** - Este Decreto Legislativo entrará em vigor na data de sua publicação, retroagindo seus efeitos a 06 de janeiro de 1986.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

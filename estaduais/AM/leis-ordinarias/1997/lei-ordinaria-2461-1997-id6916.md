@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.461, de 17 de setembro de 1997
 
-PODER LEGISLATIVO
-
 LEI Nº 2461 de 17/09/1997
 
 ALTERA a Lei nº 1639, de 30 de dezembro de 1983, e dá outras providências. :

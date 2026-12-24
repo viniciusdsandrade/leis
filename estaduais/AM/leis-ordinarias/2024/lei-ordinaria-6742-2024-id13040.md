@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.742, de 08 de janeiro de 2024
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.742, DE 8 DE JANEIRO DE 2024.
 
 DISPÕE sobre a isenção, para atletas de baixa renda, do pagamento de taxa de inscrição em corridas, caminhadas e provas de ciclismo, realizadas em vias públicas.
@@ -34,5 +32,3 @@ DECRETA:
 **Art. 2º** A multa de infração será fixada entre R$ 5.000 (cinco mil reais) de acordo com o porte do evento esportivo e deverá ser revertida em favor do Fundo Estadual de Esporte e Lazer – FEEL.
 
 **Art. 3º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

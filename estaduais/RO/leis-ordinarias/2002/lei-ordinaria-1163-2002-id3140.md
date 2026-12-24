@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.163, de 30 de dezembro de 2002
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEIN° 1163 ,DE 30 DE DEZEMBRO DE 2002.
 
 Dispõe sobre doação de bens móveis para a Prefeitu ra do Município de Novo Horizonte, na forma que especifica.

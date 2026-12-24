@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 319, de 26 de agosto de 2002
 
-PODER LEGISLATIVO
-
 RESOLUÇÃO LEGISLATIVA Nº 319/2002 de 26/08/2002
 
 Ementa: INSTITUI a ORDEM DO MÉRITO LEGISLATIVO DO AMAZONAS e dá outras providências.

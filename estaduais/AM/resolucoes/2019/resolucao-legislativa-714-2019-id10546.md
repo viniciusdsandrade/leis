@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 714, de 16 de setembro de 2019
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 RESOLUÇÃO LEGISLATIVA N. 714, DE 12 DE SETEMBRO DE 2019.
 
 INSERE dispositivo à Resolução Legislativa n. 588, de 14 de julho de 2015, que “Institui a Frente Parlamentar para acompanhar a construção e reforma de aeroportos e portos nos municípios amazonenses; a construção de novas hidrovias e a privatização da hidrovia do Rio Madeira”.
@@ -28,5 +26,3 @@ RESOLUÇÃO LEGISLATIVA:
 VII – acompanhar a regulamentação da navegação no Amazonas, bem como discutir, analisar e acompanhar a regulação do transporte hidroviário intermunicipal de passageiros, de cargas e de abastecimento, nos rios do Estado do Amazonas.”
 
 **Art. 2.º** Esta Resolução entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

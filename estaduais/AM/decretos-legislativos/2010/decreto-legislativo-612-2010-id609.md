@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 612, de 19 de novembro de 2010
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO Nº 612 de 19/11/2010
 
 Ementa:
@@ -32,5 +30,3 @@ DECRETO LEGISLATIVO:
 CONSELHO SUPERIOR Presidência Odenildo Teixeira Sena - Secretário de Estado de Ciência e Tecnologia Membros Indicação do Governo do Estado Ulisses Tapajós Neto Mário Neto Borges Entidades de Pesquisa e Instituições de Ensino Superior Adele Schwartz Benzaken Carlos Eduardo de Souza Gonçalves Institutos de Pesquisas e Instituições de Ensino Superior Ernesto Renan Melo de Freitas Pinto Niro Higuchi José Maurício do Rego Feitosa Roberto Sena Rocha
 
 **Art. 2º** - Este Decreto Legislativo entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

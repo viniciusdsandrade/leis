@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.309, de 18 de novembro de 2020
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.309, DE 18 DE NOVEMBRO DE 2020.
 
 DISPÕE sobre o acesso a agências bancárias e casas lotéricas durante o estado de calamidade pública por ocasião da COVID-19.
@@ -35,5 +33,3 @@ LEI:
 **Art. 3.º** O atendimento presencial priorizado será a aposentados e pensionistas e as agências devem reforçar os protocolos de limpeza e uso de antissépticos adequados dentro das agências, devendo ser disponibilizado álcool em gel para uso dos clientes e o uso de canais digitais e por telefone deverão ser regra.
 
 **Art. 4.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

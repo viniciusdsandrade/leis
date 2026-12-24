@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Assembleia Legislativa do Estado de Rondônia
-
 LEI N° 3.975, DE 12 DE JANEIRO DE 2017.
 
 Declara de utilidade pública à Associação Thai Fighters Muaythai Rondoniense, com sede no Município de Ariquemes.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 701, de 17 de maio de 2017
 
-Assembleia Legislativa do Estado de Rondônia
-
 DECRETO LEGISLATIVO N° 701, DE 17 DE MAIO DE 2017.
 
 Concede Título Honorífico de Cidadão do Estado de Rondônia ao Reverendíssimo Senhor Luciano de Souza Santos, Frei de Pimenta Bueno.

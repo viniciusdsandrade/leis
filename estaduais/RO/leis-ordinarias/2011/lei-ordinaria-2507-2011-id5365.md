@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 2.507, de 04 de julho de 2011
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 LEI N° 2.507, DE 4 DE JULHO DE 2011.
 
 Partes Vetadas pelo Governador do Estado e mantidas ao texto pela Assembléia Le gislativa do Projeto transformado na Lei n° 2.507, de 4 de julho de 2011, que "Dispõe sobre as diretrizes para a elaboração da lei orçamentária de 2012":

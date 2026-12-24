@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.585, de 01 de setembro de 2021
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.585, DE 1.º DE SETEMBRO DE 2021.
 
 ACRESCENTA dispositivo na Lei n. 2.826, de 29 de setembro de 2003, que regulamenta a Política Estadual de Incentivos Fiscais e Extrafiscais nos termos da Constituição do Estado e dá outras providências.
@@ -30,5 +28,3 @@ DECRETA:
 **Art. 2.º** Fica o Poder Executivo autorizado a expedir normas regulamentares para a execução desta Lei.
 
 **Art. 3.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

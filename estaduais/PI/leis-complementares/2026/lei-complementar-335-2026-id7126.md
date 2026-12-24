@@ -43,8 +43,6 @@ I - nas áreas de apoio indireto à atividade judicante (apoio administrativo), 
 
 II - nas áreas de apoio direto à atividade judicante, a quantidade de servidores lotados deve corresponder a, no mínimo, 70% (setenta por cento) do total de servidores(as); (NR)
 
-LEI COMPLEMENTAR 335 (0025089936) SEI 00010.007879/2026-49 / pg. 1
-
 III - a quantidade de servidores lotados nas áreas de apoio direto à atividade judicante no primeiro e no segundo grau de jurisdição deverá guardar proporcionalidade com a média de processos (casos novos) distribuídos em cada grau de jurisdição no último triênio; (NR)
 
 IV - as unidades judiciárias de primeiro e de segundo graus serão agrupadas por critérios de semelhança relacionados à competência material, base territorial, volume processual, entrância ou outros parâmetros objetivos a serem estabelecidos pela Corregedoria Geral de Justiça e pela Presidência do Tribunal de Justiça, para fins de definição da lotação paradigma de seus servidores. (NR)
@@ -67,11 +65,7 @@ IV - as unidades judiciárias de primeiro e de segundo graus serão agrupadas po
 
 **Art. 5º** O art. 47 da Lei Complementar nº 230, de 29 de novembro de 2017, passa a vigorar com a seguinte redação: “Art. 47. As disposições previstas nesta Lei Complementar, em especial neste Título, aplicam-se, de forma subsidiária e no que couber, aos servidores "lato sensu" do Poder Judiciário, incluindo-se os agentes que exerçam múnus público ou que atuem como colaboradores da Administração, vinculados ou não, independentemente da natureza jurídica.
 
-**Parágrafo único.** Aplicam-se, ainda, no que couber, as disposições constantes da Lei Complementar nº 13, de 03 de janeiro de 1994 – Estatuto dos Servidores Públicos Civis do Estado, da Resolução Nº 525/2026, que institui o Código de Ética, Integridade e Boas Práticas dos Servidores no âmbito do Poder Judiciário do Estado do Piauí e,
-
-LEI COMPLEMENTAR 335 (0025089936) SEI 00010.007879/2026-49 / pg. 2
-
-subsidiariamente, a Lei Federal nº 9.784, de 29 de janeiro de 1999".” (NR)
+**Parágrafo único.** Aplicam-se, ainda, no que couber, as disposições constantes da Lei Complementar nº 13, de 03 de janeiro de 1994 – Estatuto dos Servidores Públicos Civis do Estado, da Resolução Nº 525/2026, que institui o Código de Ética, Integridade e Boas Práticas dos Servidores no âmbito do Poder Judiciário do Estado do Piauí e, subsidiariamente, a Lei Federal nº 9.784, de 29 de janeiro de 1999".” (NR)
 
 **Art. 6º** O art. 56 da Lei Complementar nº 230, de 29 de novembro de 2017, passa a vigorar com a seguinte redação: "Art. 56. Os serviços do Poder Judiciário são realizados pelas unidades integrantes da área de apoio direto e de apoio indireto à atividade judicante, incluindo-se as unidades judiciárias de primeiro e segundo graus, cujas atribuições principais são estabelecidas na Constituição Federal, na Lei de Organização Judiciária, no Regimento Interno do Tribunal de Justiça, no Código de Ética, Integridade e Boas Práticas, nesta Lei, nas Resoluções do Tribunal de Justiça e nos demais atos normativos aplicáveis. (NR)
 
@@ -122,8 +116,6 @@ XV - Unidade de Auditoria Interna. (AC)
 **§ 6º** São unidades vinculadas à Secretaria de Orçamento e Finanças a Coordenação de Execução Orçamentária, a Coordenação de Contabilidade e Controle, a Coordenação de Execução Financeira e a Coordenação de Tesouraria. (AC)
 
 **§ 7º** São unidades vinculadas à Secretaria de Tecnologias da Informação e Comunicação a
-
-LEI COMPLEMENTAR 335 (0025089936) SEI 00010.007879/2026-49 / pg. 3
 
 Coordenadoria de Governança de Tecnologia da Informação, a Coordenadoria de Software, Coordenadoria de Infraestrutura de Tecnologia da Informação e Comunicação e Coordenadoria de Segurança da Informação. (AC)
 
@@ -179,8 +171,6 @@ XI - 1 (um) cargo de Coordenador, símbolo CC/04, para o Fórum dos Juizados Esp
 
 XII - 3 (três) cargos de Oficial de Secretaria, símbolo CC/06, para a Secretaria Unificada dos
 
-LEI COMPLEMENTAR 335 (0025089936) SEI 00010.007879/2026-49 / pg. 4
-
 Juizados Especiais de Teresina;
 
 XIII - 2 (dois) cargos de Oficial de Secretaria, símbolo CC/06, para a Central de Cumprimento de Sentenças;
@@ -229,8 +219,6 @@ OUVIDORIA DA MULHER Cargo/Função Símbolo Quantidade Assistente de Apoio Judic
 
 Quadro LII (AC)
 
-LEI COMPLEMENTAR 335 (0025089936) SEI 00010.007879/2026-49 / pg. 5
-
 NÚCLEO DE ATENDIMENTO ÀS UNIDADES DE APOIO DIRETO E INDIRETO Cargo/Função Símbolo Quantidade Assistente de Apoio Judiciário CC/04 10 (AC)
 
 TOTAL
@@ -257,8 +245,6 @@ Quadro IX (NR)
 
 COORDENADORIA ESPECIAL DE SUSTENTABILIDADE E ACESSIBILIDADE Cargo/Função Símbolo Quantidade Coordenador do Núcleo Socioambiental CC/04 1 Secretário Executivo CC/05 1 Auxiliar Administrativo CC/05 1
 
-LEI COMPLEMENTAR 335 (0025089936) SEI 00010.007879/2026-49 / pg. 6
-
 TOTAL 3
 
 Quadro XII (NR)
@@ -275,8 +261,6 @@ SECRETARIA GERAL Cargo/Função Símbolo Quantidade Secretário Geral CC/01 1 As
 
 Quadro XXVI (NR)
 
-LEI COMPLEMENTAR 335 (0025089936) SEI 00010.007879/2026-49 / pg. 7
-
 SUPERINTENDÊNCIA DE ENGENHARIA E ARQUITETURA Cargo/Função Símbolo Quantidade Superintendente de Engenharia e Arquitetura CC/02 1 Chefe de Seção de Fiscalização de Obras e Projetos CC/06 1 Chefe de Seção de Manutenção Predial CC/06 1 Chefe de Seção de Orçamentos de Construção e Reforma CC/06 1 Gerente de Núcleo FC/02 2 TOTAL 6
 
 Quadro XXVII (NR)
@@ -286,8 +270,6 @@ SECRETARIA DE GESTÃO DE PESSOAS Cargo/Função Símbolo Quantidade Secretário 
 Quadro XXXIV (NR)
 
 ESCOLA JUDICIÁRIA DO ESTADO DO PIAUÍ (EJUD-PI) Cargo/Função Símbolo Quantidade Secretário da EJUD CC/01 1 Assessor Administrativo CC/03 2 Assessor de Comunicação Social CC/03 1 Assistente Administrativo CC/04 2 Coordenador Pedagógico CC/04 1 Auxiliar Administrativo CC/05 2 Chefe da Seção da Biblioteca CC/06 1 Chefe da Seção de Ensino à Distância CC/06 1 Chefe da Seção de Formação e Aperfeiçoamento CC/06 1 Chefe da Seção de Registro e Controle Acadêmico CC/06 1 Oficial de Gabinete CC/06 1
-
-LEI COMPLEMENTAR 335 (0025089936) SEI 00010.007879/2026-49 / pg. 8
 
 TOTAL 14
 
@@ -302,8 +284,6 @@ JUSTIÇA ITINERANTE (VICE-CORREGEDORIA) (JI) Cargo/Função Símbolo Quantidade 
 Quadro XLIII (NR)
 
 CENTRAL DE INQUÉRITOS Cargo/Função Símbolo Quantidade Assessor de Magistrado CC/03 1 Assistente de Magistrado CC/04 2 Oficial de Audiência de Custódia CC/06 1 Secretário de Central de Inquéritos FC/02 1
-
-LEI COMPLEMENTAR 335 (0025089936) SEI 00010.007879/2026-49 / pg. 9
 
 TOTAL 5
 
@@ -320,8 +300,6 @@ Quadro XLVIII (NR)
 JUIZADOS ESPECIAIS Cargo/Função Símbolo Quantidade Assessor de Magistrado CC/03 19 Assistente de Magistrado CC/04 19 Diretor de Secretaria CC/04 45 Coordenador CC/04 1 Oficial de Gabinete de Magistrado CC/06 23 Oficial de Secretaria CC/06 12 Secretário Coordenador de Secretaria Unificada FC/01 1 Gerente de Núcleo FC/02 3 Secretário Assistente de Diretoria de Fórum FC/03 1 TOTAL 124
 
 **Art. 15.** As atribuições do cargo de Assistente de Apoio Judiciário, símbolo CC/04, que constam do Anexo IX da Lei Complementar nº 230, de 29 de novembro de 2017, passam a vigorar com a seguinte redação:
-
-LEI COMPLEMENTAR 335 (0025089936) SEI 00010.007879/2026-49 / pg. 10
 
 a) organizar autos, papeis e sistemas;
 
@@ -341,39 +319,27 @@ QUANT. QUANT. REQUISITO CC/FC CARGO/FUNÇÃO UNIDADE LOTAÇÃO GERAL UNID. Bacha
 
 Qualquer curso Secretaria da de nível SECPRE 1 Presidência superior Qualquer curso Secretaria de Gestão de nível SEGES 1 Estratégica superior Secretaria de Bacharelado Tecnologia da nas áreas de STIC 1 Tecnologia da Informação e Informação Comunicação Bacharelado Secretaria de Gestão em Direito ou SGP 1 CC/01 Secretário 12 de Pessoas Administração Bacharelado em Direito, Ciências Secretaria de Contábeis, SOF 1 Orçamento e Finanças Economia ou Administração Bacharelado Secretaria da em Direito ou SECCOR 1 Corregedoria Administração
 
-LEI COMPLEMENTAR 335 (0025089936) SEI 00010.007879/2026-49 / pg. 11
-
 Qualquer VICEPRE 1 Vice-Presidência curso de nível superior Bacharelado Corregedoria do Foro em Direito ou GABCOREXTRA 1 Extrajudicial Administração Qualquer EJUD 1 Escola Judiciária curso de nível superior GABPRE 1 Gabinete da Presidência Secretaria da SECPRE 4 Presidência Gabinete da Vice- Bacharelado VICEPRE 4 em Direito e 02 Consultor Jurídico 92 Presidência (dois) anos de GABCOR 5 Gabinete do Corregedor prática jurídica Gabinete do Vice GABVICOR 5 Corregedor SEJU 73 Secretaria Judiciária Bacharelado em Direito, Ciências Contábeis, Economia, Ciências Atuariais, Auditoria e Controle Engenharia SCI 1 Interno Civil, Administração ou Curso de Nível Superior na área de Tecnologia da Informação.
 
 Bacharelado em Direito, Ciências FERMOJUPI 1 FERMOJUPI Contábeis, Economia ou Administração Bacharelado Engenharia e em Engenharia SENA 1 Arquitetura ou Arquitetura Bacharelado Superintendente 8 em Direito, Ciências SLC 1 Licitações e Contratos Contábeis, Economia ou Administração Bacharelado em Direito, Gestão de Contratos e Ciências SGC 1 Contábeis, Convênios Economia ou Administração CC/02
-
-LEI COMPLEMENTAR 335 (0025089936) SEI 00010.007879/2026-49 / pg. 12
 
 Bacharelado em Medicina, Gestão de Saúde e Psicologia, SUGESQ 1 Qualidade de Vida Enfermagem e Odontologia Oficial Superior SUSEG 1 Segurança PM Qualquer curso Secretaria da de nível SECCOR 1 Corregedoria superior Bacharelado em Direito, Ciências Contábeis, Economia, Ciências Atuariais, GABPRE 5 Gabinete da Presidência Engenharia Civil, Administração ou Curso de Nível Superior na área de Tecnologia da Gestor Especial Informação. de Áreas 6 Bacharelado Estratégicas em Direito, Ciências Contábeis, Economia, Ciências Atuariais, Engenharia GABCOR 1 Gabinete do Corregedor Civil, Administração ou Curso de Nível Superior na área de Tecnologia da Informação.
 
 1 Pleno Bacharelado Gestor Judiciário 3 SEJU 1 Cível em Direito 1 Criminal Gabinete de GABDES 72 Desembargador Secretaria da SECPRE 4 Presidência Vice-Presidência do VICEPRE 4 Tribunal de Justiça GABCOR 4 Gabinete do Corregedor Assessor de Bacharelado 276 Gabinete do Vice em Direito Magistrado GABVICOR 4 Corregedor NUPEMEC 1 NUPEMEC VARAS - 1ª 151 Varas de 1ª Instância INST. CI 1 Central de Inquérito TURREC 16 Turmas Recursais
 
-LEI COMPLEMENTAR 335 (0025089936) SEI 00010.007879/2026-49 / pg. 13
-
 JECCs 19 Juizados Especiais VICEPRE 1 Vice-presidência Gabinetes dos Juízes GABJAPRE 2 Auxiliares da Presidência Gabinete do Juiz GABJAVICEPRE 1 Auxiliar da Vice- Presidência SEJU 1 Secretaria Judiciária Secretaria Jurídica da SJP 1 Presidência Secretaria de Gestão SEGES 1 Estratégica SECGER 3 Secretaria Geral FERMOJUPI 2 FERMOJUPI Assessor Bacharelado 21 Superintendência de em Direito Judiciário SLC 1 Licitações e Contratos Secretaria de Administração e Gestão SGP 2 de Pessoas
 
 Gabinete da GABCOR 1 Corregedoria Gabinete da Vice GABVICOR 2 Corregedoria Gabinetes dos Juízes GABJACOR 2 Auxiliares da Corregedoria Superintendência da JI 1 Justiça Itinerante Superintendência de SLC 1 Licitações e Contratos FERMOJUPI 1 FERMOJUPI VICEPRE 1 Vice-presidência Secretaria de Gestão SEGES 1 Estratégica Secretaria da SECPRE 2 Presidência CC/03 Secretaria Jurídica da SJP 2 Presidência Superintendência de SCI 1 Controle Interno SECGER 4 Secretaria Geral Secretaria de SGP 3 Administração Secretaria de Tecnologia da STIC 2 Informação e Comunicação
 
-LEI COMPLEMENTAR 335 (0025089936) SEI 00010.007879/2026-49 / pg. 14
-
 Secretaria de SOF 3 Orçamento e Finanças Qualquer curso Assessor de nível 41 Gabinete da Vice Administrativo GABVICOR 1 superior Corregedoria Secretaria da SECCOR 3 Corregedoria Núcleo de Apoio às Unidades Judiciárias do NAUJ 3 2º grau Núcleo de Apoio às Unidades Judiciárias do NAUJ 3 1º grau Conselho de Segurança CSI 1 Institucional OUV 1 Ouvidoria Judiciária Superintendência de SGC 2 Gestão de Contratos
 
 Supervisão dos SUJECCs 2 Juizados Especiais EJUD - PI 2 Escola Judiciária TURREC 1 Turmas Recursais GABPRE 1 Gabinete da Presidência Bacharelado em Direito, Ciências Contábeis, Economia, Ciências Titular da Unidade Atuariais, Unidade de Auditoria Engenharia de Auditoria 1 UAI 1 Interna Civil, Interna Administração ou Curso de Nível Superior na área de Tecnologia da Informação EJUD - PI 1 EJUD Bacharelado Assessor de em Jornalismo Comunicação 2 Coordenadoria ou Social CECOM 1 Especial de Comunicação Comunicação Social Social Assessor de Qualquer Assessoria de curso de nível Cerimonial e 1 CER 1 Cerimonial e Eventos superior Eventos Secretaria de STIC 5 Tecnologia e Informação Gabinete dos Juízes GABJAPRE 2 Auxiliares da Presidência
-
-LEI COMPLEMENTAR 335 (0025089936) SEI 00010.007879/2026-49 / pg. 15
 
 Gabinete dos Juízes GABJACOR 2 Auxiliares da Corregedoria Gabinete da Vice GABVICOR 1 Corregedoria Qualquer curso Assistente de nível 26 Secretaria da Administrativo SECPRE 3 superior Presidência GABPRE 1 Gabinete da Presidência Fundo Especial de Reaparelhamento e FERMOJUPI 6 Modernização do Poder Judiciário do Estado do Piauí EJUD - PI 2 Escola Judiciária TURREC 1 Turmas Recursais Secretaria da SECCOR 1 Corregedoria DIRGER 2 Diretoria Geral NAUJ 20 NAUJ CI 2 Central de Inquéritos Assistente de VARAS - 1ª Bacharelado 343 298 Varas de 1ª Instância em Direito Magistrado INST. PROREG 4 Programa Regularizar JECCS 19 Juizados Especiais Qualquer curso Coordenadoria de nível EJUD - PI 1 Pedagógica superior Coordenadoria do Núcleo de Bacharelado NUGEP 1 em Direito Gerenciamento de Precedentes Qualquer curso Coordenadoria de de nível CPREC 1 Precatórios superior
 
 Coordenadoria do Grupo de Bacharelado GMF 1 Monitoramento e em Direito Fiscalização do Sistema Carcerário Coordenadoria do CSA 1 Núcleo Socioambiental Coordenadoria do Qualquer curso NMJ 1 Núcleo de Memória de nível Judicial superior
 
 Coordenadoria da OUV 1 Ouvidoria Coordenadoria de 1 Políticas Judiciárias de Cidadania Bacharelado NUPEMEC em Direito
-
-LEI COMPLEMENTAR 335 (0025089936) SEI 00010.007879/2026-49 / pg. 16
 
 Coordenadoria de 1 Modalidades Autocompositivas Conselho de Segurança CSI 1 Institucional Qualquer curso 1 Coordenadoria de nível superior SLC Coordenadoria de
 
@@ -397,8 +363,6 @@ Serviços Gerais Coordenadoria de SGP 1 Gestão de Pessoal Coordenadoria de
 
 Pagamento de Pessoal
 
-LEI COMPLEMENTAR 335 (0025089936) SEI 00010.007879/2026-49 / pg. 17
-
 Coordenadoria de SUSEG 1 Transportes Coordenadoria de
 
 Contratos SGC Coordenadoria de Qualquer curso 1 de nível Convênios superior Coordenadoria de
@@ -413,8 +377,6 @@ Administrativa Coordenadoria de 1 Planejamento e Modernização Coordenadoria de
 
 Tramitação Processual Coordenadoria de 1 Orçamento e Finanças SECCOR da CGJ Coordenador de 1 Tecnologia e Informação da CGJ Coordenador da Gestão 1 de Contratos e Convênios da CGJ Coordenador de 1 Licitações e Contratos da CGJ Coordenador do Bacharelado SECUNIJECC 1 Fórum dos Juizados em Direito Especiais de Teresina Assistente de Superintendência de Nível Médio 28 SUSEG 28 Segurança Segurança Secretaria da SECCOR 2 Assistente de Corregedoria Imprensa e 4 Coordenadoria Qualquer curso Divulgação CECOM 2 Especial de de nível Comunicação Social superior Assistente de Assessoria de 2 CER 2 Cerimonial Cerimonial e Eventos
 
-LEI COMPLEMENTAR 335 (0025089936) SEI 00010.007879/2026-49 / pg. 18
-
 NAUJ 22 NAUJ - Vice-Presidência Núcleo de Atendimento às Qualquer Assistente de Unidades de Apoio curso de nível 33 NADI 10 apoio judiciário Direto e Indireto superior
 
 OUV 1 Ouvidoria da Mulher TURREC 1 Turmas Recursais Diretor de Bacharelado 48 JECCs 45 Juizados Especiais em Direito Secretaria JI 2 Justiça Itinerante Sessões das Câmaras Cíveis, Câmaras
@@ -424,8 +386,6 @@ Reunidas e de Direito Público Sessões das Câmaras Secretário de SEJU Crimina
 Grupo de Monitoramento e Bacharelado Secretário GMF 1 em Direito 5 Fiscalização do Sistema Executivo Carcerário Coordenadoria Qualquer Especial de curso de nível CSA 1 Sustentabilidade e superior Acessibilidade Qualquer Núcleo de Justiça curso de nível NUJUR 1 Restaurativa superior
 
 Secretaria da SECPRE 4 Presidência SECGER 2 Secretaria Geral Secretaria de Gestão SEGES 3 Estratégica Secretaria Jurídica da SJP 2 Presidência Secretaria de SGP 2 Administração
-
-LEI COMPLEMENTAR 335 (0025089936) SEI 00010.007879/2026-49 / pg. 19
 
 CC/05 SEJU 2 Secretaria Judiciária Secretaria de SOF 2 Orçamento e Finanças Secretaria da SECCOR 5 Corregedoria Superintendência de SLC 2 Licitações e Contratos Superintendência de SGC 2 Gestão de Contratos Qualquer curso Auxiliar Gestão de Saúde e de nível 57 SUGESQ 9 Administrativo Qualidade de Vida superior Fundo Especial de Reaparelhamento e FERMOJUPI 4 Modernização do Poder Judiciário do Estado do Piauí Coordenadoria Especial CSA 1 de Sustentabilidade e Acessibilidade Núcleo de Memória NMJ 1 Judicial GABPRE 1 Gabinete da Presidência Superintendência de SUSEG 1 Segurança Coordenadoria de CPREC 5 Precatórios VICEPRE 2 Vice-presidência EJUD - PI 2 Escola Judiciária Gabinete da Vice GABVICOR 5 Corregedoria Qualquer curso
 
@@ -446,8 +406,6 @@ Seção de Controle de em Ciências
 Contas Contábeis CPREC
 
 Seção de Controle Bacharelado 1 em Direito Processual Qualquer curso 1 Seção de Governança de nível superior
-
-LEI COMPLEMENTAR 335 (0025089936) SEI 00010.007879/2026-49 / pg. 20
 
 SEGES Qualquer curso 1 Chefe de Seção de nível superior
 
@@ -480,8 +438,6 @@ Seção de Sistemas nas áreas de 1 Tecnologia da Administrativos Informação B
 Seção de Sistema nas áreas de 1 Tecnologia da Extrajudiciais Informação STIC Bacharelado nas áreas de
 
 Seção de Banco de Tecnologia da 1 Dados Informação
-
-LEI COMPLEMENTAR 335 (0025089936) SEI 00010.007879/2026-49 / pg. 21
 
 Bacharelado
 
@@ -537,8 +493,6 @@ Seção do Depósito
 
 Judicial CC/06 1 Seção de Transportes 1 Seção de Expedientes
 
-LEI COMPLEMENTAR 335 (0025089936) SEI 00010.007879/2026-49 / pg. 22
-
 SECCOR Seção de Contabilidade
 
 e Controle da CGJ Chefe da Seção de
@@ -581,8 +535,6 @@ Distribuição - Parnaíba superior DIRFINT Qualquer curso (PARNAÍBA Central de
 
 Parnaíba superior
 
-LEI COMPLEMENTAR 335 (0025089936) SEI 00010.007879/2026-49 / pg. 23
-
 Qualquer curso
 
 Seção de Protocolo e de nível
@@ -605,13 +557,9 @@ Gabinete Gabinete do Secretário SOF 1 de Orçamento e Finanças
 
 Gabinete do Secretário de Tecnologia da STIC 1 Informação e Comunicação EJUD - PI 1 Escola Judiciária Gabinete do Secretário SEJU 1 Judiciário TURREC 3 Turmas Recursais JECCs 9 Juizados Especiais
 
-LEI COMPLEMENTAR 335 (0025089936) SEI 00010.007879/2026-49 / pg. 24
-
 Secretaria Unificada Qualquer curso Oficial de de nível 17 dos Juizados Secretaria superior JECCs 3 Especiais Cíveis, Criminais e da Fazenda Pública Central de CENTRASE 2 Cumprimento de Sentenças Oficial da Bacharelado VARAS - 1ª Varas de Execução Corregedoria de 10 10 em Direito INST. Penal Presídios Oficial da Bacharelado Audiência de 1 CI 1 Central de Inquéritos em Direito Custódia Distribuidor Bacharelado Distribuição do 1º Grau - Judiciário de 1º 1 DIRFCET 1 em Direito Teresina Grau - Teresina Distribuidor Bacharelado Judiciário de 2º 1 SEJU 1 Distribuição do 2º Grau em Direito Grau Qualquer curso Secretaria da de nível Gestor de Núcleo 2 SECCOR 2 FC/01 Corregedoria superior Bacharelado VARAS - 1ª em Direito ou 6 Secretaria Unificada INST. Administração Secretário Secretaria Unificada
 
 Coordenador dos Juizados Bacharelado JECCs 1 Especiais Cíveis, em Direito ou Criminais e da Administração Fazenda Pública Gabinete dos Bacharelado GABDES 22 em Direito Desembargadores Bacharelado em Direito ou Curso de Nível Gabinetes da Superior na GABPRE 6 Presidência área de Tecnologia da Informação Bacharelado em Direito ou Curso de Nível SECGER 1 Secretaria Geral Superior na área de Tecnologia da Informação FC/01- Bacharelado Assessor Especial 34 A em Direito ou Curso de Nível Secretaria de Superior na SOF 1 área de Orçamento e Finanças Tecnologia da Informação ou Contabilidade
-
-LEI COMPLEMENTAR 335 (0025089936) SEI 00010.007879/2026-49 / pg. 25
 
 Bacharelado em Direito ou Curso de Nível OPALA LAB 4 Laboratório de Inovação Superior na área de Tecnologia da Informação FC/01- Consultor Gabinete dos Bacharelado 22 GABDES 22 em Direito C Especial Desembargadores Superintendência de SGC 3 Gestão de Contratos e Convênios Secretaria de Gestão SEGES 2 Estratégica Secretaria Jurídica da SJP 3 Presidência Superintendência de SCI 1 Controle Interno Superintendência de SLC 1 Licitações e Contratos Superintendência de SENA 2 Engenharia e Arquitetura Secretaria de Tecnologia da STIC 2 Informação e Comunicação SEJU 2 Secretaria Judiciária Unidade de Auditoria UAI 1 Interna Qualquer curso Gerente de Núcleo de Apoio as de nível
 
@@ -629,8 +577,6 @@ INST. da Fazenda Pública Secretaria Unificada
 
 Criminal Secretaria Unificada FC/02 2 das Varas de Sucessões e Ausentes
 
-LEI COMPLEMENTAR 335 (0025089936) SEI 00010.007879/2026-49 / pg. 26
-
 Superintendência de SLC 6 Licitações e Contratos Qualquer curso Agente de de nível 8 Coordenação de Contratação superior SECCOR 2 Licitações e Contratos da CGJ Qualquer curso Agente de de nível 3 FERMOJUPI 3 FERMOJUPI Fiscalização superior
 
 Presidente de Superintendência de SLC 2 Comissão de Licitações e Contratos Licitação (será extinto nos termos Qualquer curso do prazo que trata 3 Coordenação de de nível o art. 193, inc. II superior SECCOR 1 Licitações e Contratos da Lei Nacional nº da CGJ 14.333 de 01/04/2021) Comissão de Processo CPPAD - 1º 1 Administrativo - GRAU Servidores/Extrajudiciais Bacharelado Presidente de em Direito Comissão de Processo Comissão de 3 1 Administrativo - Processo CPPAD - 2º Servidores Administrativo GRAU Comissão de Processo Qualquer curso 1 Administrativo - de nível Contratual superior
@@ -638,8 +584,6 @@ Presidente de Superintendência de SLC 2 Comissão de Licitações e Contratos L
 Secretario da Central de CI 1 Central de Inquéritos Inquéritos Secretario de VARAS - 1ª 103 Varas de 1ª Instância Vara INST. Secretario do CEJUSC - 2º Centro Judiciário de Bacharelado CEJUSC GRAU Solução de Conflitos e em Direito ou 118 1 Administração Cidadania - 2º grau
 
 Secretario do NUPEMEC 1 NUPEMEC NUPEMEC Centro Judiciário de Secretario do CEJUSC – 1º 12 Solução de Conflitos e CEJUSC GRAU Cidadania - 1º Pregoeiro (será Superintendência de SLC 2 extinto nos termos Licitações e Contratos do prazo que trata o art. 193, inc. II 3 Coordenação de da Lei Nacional nº SECCOR 1 Licitações e Contratos 14.333 de da CGJ 01/04/2021) Fórum Central de DIRFCET 1 Teresina Diretoria do Fórum dos JECC de Fórum dos JECC 1 Teresina de Teresina
-
-LEI COMPLEMENTAR 335 (0025089936) SEI 00010.007879/2026-49 / pg. 27
 
 DIRFINT Diretoria de Fórum de (CAMPO 1 Secretário Campo Maior MAIOR) Assistente de 8 Fórum DIRFINT Diretoria de Fórum de
 
@@ -652,8 +596,6 @@ DIRFINT Diretoria de Fórum de (CAMPO 1 Secretário Campo Maior MAIOR) Assistent
 JESUS) Bom Jesus Comissão de Processo CPPAD - 1º 2 Administrativo - GRAU Servidores/Extrajudiciais Comissão de Processo Membros da 6 2 Administrativo - CCPAD CPPAD - 2º Servidores GRAU Comissão de Processo 2 Administrativo - Contratual FC/03 Oficial de Secretaria de Tecnologia da 5 STIC 5 Tecnologia e Informação Informação Secretaria da Oficial da CEJAI 1 SECCOR 1 Corregedoria Bacharelado em Direito, Ciências Contábeis, Economia, Ciências Atuariais, Gabinete da Engenharia GABCOR 4 Corregedoria Civil, Administração ou Curso de Nível Superior Assistente de na área de Avaliação de Tecnologia da Informação Governança,
 
 Controles internos Bacharelado e Gerenciamento em Direito, de risco Ciências Contábeis, Economia, Ciências Atuariais, Superintendência de Engenharia SCI 1 Controle Interno Civil, Administração ou Curso de Nível Superior na área de Tecnologia da Informação SECGER 1 Secretaria Geral
-
-LEI COMPLEMENTAR 335 (0025089936) SEI 00010.007879/2026-49 / pg. 28
 
 Secretaria de Assistente de Administração e Gestão Qualquer curso 8 SGP 2 de nível Gestão de superior Pessoas Secretaria da SECCOR 5 Corregedoria Oficial (Coronel, Major, Ten. Coronel, Capitão, FC/PM- Tenentes) - Superintendência de 9 SUSEG 9 Militar I 01 Companhia da Segurança Guarda do Tribunal de Justiça Subtenente e Sargentos (1º, 2º FC/PM- e 3º) - Companhia Superintendência de 35 SUSEG 35 Militar II 02 da Guarda do Segurança Tribunal de Justiça Cabo e Soldado - Companhia da FC/PM- Superintendência de Guarda do 109 SUSEG 109 Militar III 03 Segurança Tribunal de Justiça
 
@@ -668,9 +610,3 @@ PALÁCIO DE KARNAK, em Teresina (PI), 02 de julho de 2026.
 (assinado eletronicamente) IVANOVICK FEITOSA DIAS PINHEIRO Secretário de Governo
 
 Documento assinado eletronicamente por RAFAEL TAJRA FONTELES, Governador do Estado do Piauí, em 03/07/2026, às 20:19, conforme horário oficial de Brasília, com fundamento no Cap. III, Art. 14 do Decreto Estadual nº 18.142, de 28 de fevereiro de 2019.
-
-A autenticidade deste documento pode ser conferida no site https://sei.pi.gov.br/sei/controlador\_externo.php?acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código verificador 0025089936 e o código CRC 319D0B8E.
-
-Referência: Caso responda este Documento, indicar expressamente o Processo nº 00010.007879/2026-49 SEI nº 0025089936
-
-LEI COMPLEMENTAR 335 (0025089936) SEI 00010.007879/2026-49 / pg. 29

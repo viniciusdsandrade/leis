@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.943, de 09 de outubro de 2013
 
-PODER LEGISLATIVO
-
 LEI Nº 3943 de 09/10/2013
 
 ALTERA, na forma que especifica, a Lei Delegada n. 73, de 18 de maio 2007, que “DISPÕE sobre a SECRETARIA DE ESTADO DA FAZENDA - SEFAZ, definindo suas finalidades, competências e estrutura organizacional, fixando o seu quadro de cargos comissionados e estabelecendo outras providências.”

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.780, de 31 de dezembro de 2002
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2780 de 31/12/2002
 
 MODIFICA o § 5º do artigo 30 da Lei nº 2.377, e dá outras providências.
@@ -30,5 +28,3 @@ DECRETA:
 **Parágrafo único** - A modificação determinada por este artigo tem efeitos retroativos a 1º de janeiro de 1.996.
 
 **Art. 2º** - Revogadas as disposições em contrário e respeitado o disposto no parágrafo único do artigo 1º, esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

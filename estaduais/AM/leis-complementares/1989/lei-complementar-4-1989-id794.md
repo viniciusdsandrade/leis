@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 4, de 29 de maio de 1989
 
-PODER LEGISLATIVO
-
 LEI COMPLEMENTAR Nº 4/1989 de 29/05/1989
 
 Ementa: ALTERA dispositivos da Lei Complementar nº 02, de 01 de fevereiro de 1983, e dá outras providências.

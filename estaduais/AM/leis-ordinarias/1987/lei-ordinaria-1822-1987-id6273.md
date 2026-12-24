@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.822, de 28 de dezembro de 1987
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 1822 de 28/12/1987
 
 ESTIMA a Receita e Fixa a Despesa do Estado para o Exercício Financeira de 1988. (ERRATA D.Of. nº 26.402, de 18.01.88) (ERRATA D.Of. nº 26.415, de 04.02.88).
@@ -32,5 +30,3 @@ ESTIMA a Receita e Fixa a Despesa do Estado para o Exercício Financeira de 1988
 ## ANEXO
 
 CARGO REPRESENTAÇÃO (Cz$) Motorista da Presidência 4.000,00 Motorista que serve aos demais integrantes da Mesa Diretora 3.800,00
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 2.514, de 11 de julho de 2011
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 2.514, DE 11 DE JULHO DE 2011.
 
 Autoriza o Poder Executivo a transferir, mediante doação, imóvel pertencente ao Estado de Rondônia, para o Município de Ji-Paraná.

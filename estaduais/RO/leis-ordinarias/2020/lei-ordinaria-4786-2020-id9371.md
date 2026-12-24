@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 106 Disponibilização: 04/06/2020 Publicação: 04/06/2020
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 4.786, DE 3 DE JUNHO DE 2020.
 
 Autoriza o Poder Executivo a abrir Crédito Adicional Suplementar por Superavit Financeiro, até o valor de R$ 3.514.514,82, em favor da Unidade Orçamentária Fundo Especial de Modernização e Reaparelhamento da Polícia Militar do Estado - FUMRESPOM.
@@ -41,8 +39,6 @@ Fonte de Código Especificação Despesa Valor Recurso
 
 FUNDO ESPECIAL DE MODERNIZAÇÃO E REAPARELHAMENTO 3.514.514,82 DA POLÍCIA MILITAR DO ESTADO - FUMRESPOM
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=13304347&in… 1/2
-
 15.015.06.122.2020.1119 REALIZAR OBRAS E 3390 0643 240.000,00 MELHORIAS DE INFRAESTRUTURA
 
 ASSEGURAR A MANUTENÇÃO 15.015.06.122.2020.2087 3390 0649 74.000,00 ADMINISTRATIVA DA UNIDADE
@@ -63,10 +59,4 @@ ADQUIRIR BENS 15.015.06.181.2020.2852 4490 0649 85.313,08 PERMANENTES
 
 TOTAL R$ 3.514.514,82
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 03/06/2020, às 17:14, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0011837935 e o código CRC 6C763EBB.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.178675/2020-18 SEI nº 0011837935
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=13304347&in… 2/2
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 03/06/2020, às 17:14, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.

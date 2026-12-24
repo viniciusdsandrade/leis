@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.493, de 29 de março de 2010
 
-PODER LEGISLATIVO
-
 LEI Nº 3493 de 29/03/2010
 
 DISPÕE sobre a criação do INSTITUTO DA MULHER, na estrutura organizacional da Secretaria de Estado de Saúde (SUSAM), e ALTERA a Lei Delegada nº 77, de 18 de maio de 2007, republicada em 06 de junho de 2007, e dá outras providências. (De autoria do Poder Executivo)

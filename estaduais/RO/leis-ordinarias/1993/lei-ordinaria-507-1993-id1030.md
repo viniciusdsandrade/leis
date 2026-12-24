@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE RONDÔNIA ASSEMBLEIA LEGISLATIVA
-
 LEI Nº 507, DE 03 DE AGOSTO DE 1993. Autoriza o Poder Executivo a criar o Centro de Treinamento de Professores.
 
 O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RONDÔNIA, Faço saber que a Assembléia Legislativa do Rondônia decretou, o Governador do Estado de Ron- Estado de dônia sancionou, e eu, Silvernani Santos, Presidente da Assembléia, nos termos dos $$ 3º e 79 do Art, 42 da Constituição Estadual, promulgo a seguinte Lei: - Fica o Poder Executivo autorizado a

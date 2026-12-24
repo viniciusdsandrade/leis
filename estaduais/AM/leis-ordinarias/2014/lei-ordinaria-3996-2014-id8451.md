@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.996, de 15 de janeiro de 2014
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3996 de 15/01/2014
 
 DISPÕE sobre a proibição de colocação de películas, adesivos e outros objetos nas fachadas, portas e janelas das lan houses, cybers cafés e similares, que impeçam a visualização do interior de suas dependências, no âmbito do Estado do Amazonas, e dá outras providências.
@@ -26,5 +24,3 @@ DISPÕE sobre a proibição de colocação de películas, adesivos e outros obje
 **Art. 3.º** Os estabelecimentos de que trata o artigo 1.º deverão adequar suas instalações no prazo máximo de 90 (noventa) dias.
 
 **Art. 4.º** Esta lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.506, de 19 de maio de 2025
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.506, DE 19 DE MAIO DE 2025.
 
 DISPÕE sobre a notificação compulsória de casos de insegurança alimentar grave.
@@ -28,5 +26,3 @@ DECRETA:
 **Art. 2º** As notificações integrarão um banco de dados mantido pela SEJUSC, para o mapeamento e identificação de áreas e populações em situação de vulnerabilidade alimentar no Estado, fortalecendo as ações, estratégias e programas, otimizando a assistência a esses indivíduos.
 
 **Art. 3º** Esta Lei entra em vigor na data da sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

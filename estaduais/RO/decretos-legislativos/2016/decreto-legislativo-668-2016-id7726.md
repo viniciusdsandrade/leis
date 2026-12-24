@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 668, de 30 de novembro de 2016
 
-Assembleia Legislativa do Estado de Rondônia
-
 DECRETO LEGISLATIVO N° 668, DE 30 DE NOVEMBRO DE 2016.
 
 Suspende a execução do Decreto Legislativo n° 506, de 11 de fevereiro de 2014.

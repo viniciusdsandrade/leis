@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 121 Disponibilização: 26/06/2026 Publicação: 25/06/2026
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI N° 6.452, DE 25 DE JUNHO DE 2026.
 
 Autoriza o Poder Executivo a abrir crédito adicional suplementar por superávit financeiro, em favor do Departamento Estadual de Trânsito - Detran/RO, desvincular receita e abrir crédito adicional suplementar por anulação, até o valor de R$ 11.667.035,29, em favor das unidades orçamentárias Secretaria de Estado da Mulher, da Família, da Assistência e do Desenvolvimento Social - Seas e Fundo Estadual de Assistência Social - Feas.
@@ -33,11 +31,7 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa de
 
 **Parágrafo único.** O recurso necessário à execução do disposto no caput decorrerá de anulação parcial de dotação orçamentária, indicada no Anexo II e no valor especificado.
 
-**Art. 4°** Fica o Poder Executivo autorizado a regulamentar por meio de Decreto o disposto
-
-Lei N° 6.452, DE 25 DE JUNHO DE 2026. (73730883) SEI 0035.001316/2026-69 / pg. 1
-
-nesta Lei.
+**Art. 4°** Fica o Poder Executivo autorizado a regulamentar por meio de Decreto o disposto nesta Lei.
 
 **Art. 5°** Esta Lei entra em vigor na data de sua publicação.
 
@@ -57,18 +51,8 @@ CRÉDITO POR DESVINCULAÇÃO/ANULAÇÃO DESVINCULA/REDUZ Fonte Código Especific
 
 CRÉDITO ADICIONAL SUPLEMENTAR POR ANULAÇÃO SUPLEMENTA Fonte Código Especificação Despesa de Valor Recurso
 
-Lei N° 6.452, DE 25 DE JUNHO DE 2026. (73730883) SEI 0035.001316/2026-69 / pg. 2
-
 Fonte Código Especificação Despesa de Valor Recurso SECRETARIA DE ESTADO DA MULHER, DA FAMÍLIA, DA ASSISTÊNCIA E DO 11.037.523,10 DESENVOLVIMENTO SOCIAL - SEAS
 
 ASSEGURAR A MANUTENÇÃO 23.001.08.122.1015.2087 449052 2.501.0 1.355.600,00 ADMINISTRATIVA DA UNIDADE ATENDER A SERVIDORES 23.001.08.122.1015.2091 339046 2.501.0 700.565,60 COM AUXÍLIOS PROMOVER E FORTALECER O 23.001.08.244.2112.2509 DESENVOLVIMENTO DO 339048 2.501.0 1.749.600,00 PROGRAMA MULHER PROTEGIDA FORTALECER O 23.001.08.244.2162.4068 DESENVOLVIMENTO 339032 2.501.0 1.846.325,00 SOCIECONÔMICO 339048 2.501.0 1.350.844,62 339039 2.501.0 3.815.844,63 339014 2.501.0 218.743,25 FUNDO ESTADUAL DE ASSISTÊNCIA SOCIAL - 629.512,19 FEAS MANUTENÇÃO DE UNIDADE DE ACOLHIMENTO 23.012.08.245.2168.2510 INSTITUCIONAL PARA A 339030 2.501.0 25.899,30 PESSOA IDOSA - PROTEÇÃO DE ALTA COMPLEXIDADE 339039 2.501.0 603.612,89 TOTAL R$ 11.667.035,29
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 25/06/2026, às 20:41, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-Lei N° 6.452, DE 25 DE JUNHO DE 2026. (73730883) SEI 0035.001316/2026-69 / pg. 3
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 73730883 e o código CRC 25500D89.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.001316/2026-69 SEI nº 73730883
-
-Lei N° 6.452, DE 25 DE JUNHO DE 2026. (73730883) SEI 0035.001316/2026-69 / pg. 4

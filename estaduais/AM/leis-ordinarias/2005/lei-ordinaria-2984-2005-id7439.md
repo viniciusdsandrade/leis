@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.984, de 18 de outubro de 2005
 
-PODER LEGISLATIVO
-
 LEI Nº 2984 de 18/10/2005
 
 ALTERA, na forma que especifica a Lei nº 1.532, de 06 de julho de 1982, relativa à Política da Prevenção e Controle da Poluição, Melhoria e Recuperação do Meio Ambiente e da Proteção aos Recursos Naturais e dá outras providências.

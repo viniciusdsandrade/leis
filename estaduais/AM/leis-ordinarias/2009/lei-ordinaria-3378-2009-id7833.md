@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.378, de 04 de junho de 2009
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3378 de 04/06/2009
 
 REAJUSTA o valor do auxílio instituído pela Lei nº 1.735, de 14 de novembro de 1985, e dá outras providências.
@@ -24,5 +22,3 @@ REAJUSTA o valor do auxílio instituído pela Lei nº 1.735, de 14 de novembro d
 **Art. 2º** - As despesas decorrentes da execução desta Lei correrão à conta das dotações específicas consignadas no Orçamento do Poder Executivo para a Secretaria de Estado de Administração e Gestão – SEAD.
 
 **Art. 3º** - Revogadas as disposições em contrário, esta Lei entra em vigor na data de sua publicação, retroagindo seus efeitos a 1º de fevereiro de 2009.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

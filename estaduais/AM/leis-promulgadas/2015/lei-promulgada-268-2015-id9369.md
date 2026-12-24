@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 268, de 13 de julho de 2015
 
-PODER LEGISLATIVO
-
 LEI PROMULGADA Nº 268 de 13/07/2015
 
 INSTITUI a “Semana Estadual de Prevenção às Queimaduras” e dá outras providências.

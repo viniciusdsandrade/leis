@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 í .v'
 
-GOVERNADORIA
-
 LEI NQ 317 , DE 03 DE JULHO DE 1991.
 
 Altera dispositivos da Lei nQ 96, de 11 de abril de

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.896, de 19 de maio de 2022
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.896, DE 19 DE MAIO DE 2022.
 
 REVOGA a Lei n. 5.785, de 12 de janeiro de 2022, que "Dispõe sobre a obrigatoriedade de informação dos valores cobrados pelo litro de combustível pelos revendedores varejistas de combustíveis automotivos, no âmbito do Estado do Amazonas".

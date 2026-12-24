@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.223, de 28 de junho de 1993
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2223 de 28/06/1993
 
 AUTORIZA o Poder Executivo a alienar ao Sr. Francisco Lopes Bezerra, o imóvel que menciona para fins que especifica e dá outras providências.
@@ -26,5 +24,3 @@ NORTE: - Com Antônio Alves Sarube, por uma linha entre os Marcos M4/M1, na dist
 **Art. 2º** - O Preço do imóvel objeto da alienação de que trata esta Lei obedecerá à tabela em vigor.
 
 **Art. 3º** - Ressalvadas as disposições em contrário, esta lei entrará em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

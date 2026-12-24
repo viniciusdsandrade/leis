@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 659, de 25 de junho de 1996
 
-GOVERNO DO ESTADO DE RONDÔNIA
-
 LEI N2 65 9 , DE 25 DE JUNHO DE 199 6
 
 Declara de utilidade pública a Fundação Beneficente Espírita Eurípedes Barsanulfo com sede na Cidade de Porto Velho.

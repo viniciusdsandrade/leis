@@ -16,7 +16,7 @@ baixado_em: 2026-10-15
 
 PORTARIA CGAUT/SUSEP nº 139, de 13 de AGOSTO de 2026
 
-O COORDENADOR-GERAL DA COORDENAÇÃO-GERAL DE AUTORIZAÇÕES DA SUPERINTENDÊNCIA DE SEGUROS PRIVADOS - CGAUT, no uso da competência delegada pelo Superintendente da Susep, por meio da Portaria nº 8.186, de 21 de julho de 2023, tendo em vista o disposto no inciso I do ar go 36 do Decreto-Lei nº 73, de 21 de novembro de 1966, com base no inciso V do ar go 5º da Resolução CNSP nº 422, de 11 de novembro de 2021, e o que consta do processo Susep nº 15414.624224/2026-64, resolve:
+O COORDENADOR-GERAL DA COORDENAÇÃO-GERAL DE AUTORIZAÇÕES DA SUPERINTENDÊNCIA DE SEGUROS PRIVADOS - CGAUT, no uso da competência delegada pelo Superintendente da Susep, por meio da Portaria nº 8.186, de 21 de julho de 2023, tendo em vista o disposto no inciso I do artigo 36 do Decreto-Lei nº 73, de 21 de novembro de 1966, com base no inciso V do artigo 5º da Resolução CNSP nº 422, de 11 de novembro de 2021, e o que consta do processo Susep nº 15414.624224/2026-64, resolve:
 
 **Art. 1º** Ficam homologadas as seguintes deliberações tomadas pelos membros do conselho de administração de CARDIF DO BRASIL VIDA E PREVIDÊNCIA S.A., CNPJ nº 03.546.261/0001-08, com sede na cidade de São Paulo - SP, na reunião do conselho de administração realizada em 8 de abril de 2026:
 

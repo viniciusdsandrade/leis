@@ -26,5 +26,3 @@ RESOLUÇÃO LEGISLATIVA:
 **Art. 1º** - Fica prorrogado, de 1º a 20 de maio de 2007, o prazo estabelecido no art. 2° da Resolução Legislativa nº 408, de 28 de dezembro de 2006, que Delega ao Governador do Estado do Amazonas atribuição para elaborar leis voltadas a alterar a estrutura da administração direta e indireta do Poder Executivo.
 
 **Art. 2°** - Esta Resolução entrará em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.415, de 16 de agosto de 1996
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2415 de 16/08/1996
 
 CONSIDERA de utilidade pública a Fundação Hemir Harishat.
@@ -24,5 +22,3 @@ CONSIDERA de utilidade pública a Fundação Hemir Harishat.
 Parágrafo Único - Incumbe à Secretária de Estado da Justiça, Segurança Pública e Cidadania, nos termos da Lei nº 86, de 4 de dezembro de 1963, o exame da documentação a que se refere aquele diploma legal, em seu artigo 1º., alterado pela Lei nº 15, de 1º. de agosto de 1996.
 
 **Art. 2º** - Revogadas as disposições em contrário, esta lei entrará em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

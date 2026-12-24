@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.511, de 25 de maio de 2010
 
-PODER LEGISLATIVO
-
 LEI Nº 3511 de 25/05/2010
 
 DISPÕE sobre os subsídios de Conselheiros, Auditores e dos membros do Ministério Público, junto ao Tribunal de Contas do Estado do Amazonas e dá outras providências. (De autoria do Tribunal de Contas do Estado)

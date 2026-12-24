@@ -133,8 +133,6 @@ Dep. SEVERO EULÁLIO
 
 Presidente
 
-SEI nº 018388234
-
 (Transcrição da nota EMENDA CONSTITUCIONAL de Nº 13536, datada de 6 de junho de 2025.)
 
 \_NOMEAÇÕES E/OU EXONERAÇÕES\_
@@ -150,10 +148,6 @@ PALÁCIO DE KARNAK, em Teresina(PI), 06/06/2025.
 (Assinado digitalmente)
 
 Diário nº 107/2025, 6 de junho de 2025. \*\*\* Iniciado: 06/06/2025 08:11:50 \*\*\* Página 15/209 contPageBreak
-
-GOVERNO DO ESTADO DO PIAUÍ SECRETARIA DE GOVERNO DO ESTADO DO PIAUÍ - SEGOV-PI SETOR DE PROTOCOLO ALEPI - SEGOV-PI Av. Antonino Freire, 1450 Palácio de Karnak - Bairro Centro, Teresina/PI, CEP 64001-140 Telefone: - http://www.pi.gov.br
-
-PROPOSIÇÃO 2025/SEGOV-PI/GAB/PROTO-ALEPI Teresina/PI, 28 de maio de 2025.
 
 EMENDA CONSTITUCIONAL Nº 69 DE 28 DE MAIO DE 2025 Altera os arts. 37, 38 e 40 e acrescenta os arts 38-A e 39-A do Ato das Disposições Constitucionais Transitórias da Constituição do Estado do Piauí.
 
@@ -173,11 +167,7 @@ art. 37 da Constituição Federal;
 
 d) a contratação de estagiários ou aprendizes, nos termos da Lei nº 11.788, de 25 de setembro de 2008 e da Lei nº 10.097, de 19 de dezembro de 2000, respectivamente; ................................................................................................................................................................"
 
-VI - criação ou majoração de auxílios, vantagens, bônus, abonos, verbas de representação ou benefícios de qualquer natureza, inclusive os de natureza indenizatória, em favor de membros de poder e órgãos autônomos do Estado do Piauí, servidores, empregados públicos, militares ou seus dependentes, exceto os decorrentes de sentença judicial transitada em julgado ou de
-
-SEGOV\_Proposição SEGOV-PI/GAB/PROTO-ALEPI 018388234 SEI 00115.000282/2025-14 / pg. 1
-
-determinação legal anterior ao início da aplicação das medidas previstas neste artigo; ................................................................................................................................................................"
+VI - criação ou majoração de auxílios, vantagens, bônus, abonos, verbas de representação ou benefícios de qualquer natureza, inclusive os de natureza indenizatória, em favor de membros de poder e órgãos autônomos do Estado do Piauí, servidores, empregados públicos, militares ou seus dependentes, exceto os decorrentes de sentença judicial transitada em julgado ou de determinação legal anterior ao início da aplicação das medidas previstas neste artigo; ................................................................................................................................................................"
 
 IX - criação ou expansão de programas e linhas de financiamento, bem como remissão, renegociação ou refinanciamento de dívidas que impliquem ampliação de despesas com subsídios e subvenções;
 
@@ -221,8 +211,6 @@ III - as despesas com o pagamento de precatórios judiciais inscritos no exercí
 
 IV - as despesas relativas às ações e serviços públicos de saúde;
 
-SEGOV\_Proposição SEGOV-PI/GAB/PROTO-ALEPI 018388234 SEI 00115.000282/2025-14 / pg. 2
-
 V - as despesas relativas à manutenção e ao desenvolvimento do ensino; e
 
 VI - as despesas custeadas com receitas decorrentes de arrecadação própria dos Poderes Legislativo e Judiciário, do Ministério Público, do Tribunal de Contas e da Defensoria Pública do Estado, destinadas ao financiamento de suas atividades finalísticas, excluídas, em qualquer hipótese, os recursos repassados na forma do art. 181 desta Constituição e 168 da Constituição Federal.
@@ -235,21 +223,11 @@ VI - as despesas custeadas com receitas decorrentes de arrecadação própria do
 
 Decreto Estadual nº 18.142, de 28 de fevereiro de 2019.
 
-A autenticidade deste documento pode ser conferida no site https://sei.pi.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código verificador 018388234 e o código CRC D6BD5E86.
-
-Referência: Caso responda este Documento, indicar expressamente o Processo nº SEI nº 018388234 00115.000282/2025-14
-
-SEGOV\_Proposição SEGOV-PI/GAB/PROTO-ALEPI 018388234 SEI 00115.000282/2025-14 / pg. 3
-
 ESTADO DO PIAUÍ PODER LEGISLATIVO
 
 ANO XVII - N° 103 - Teresina(PI), 06 de junho de 2025. Diário da Assembleia 3
 
 EMENDAS CONSTITUCIONAIS
-
-GOVERNO DO ESTADO DO PIAUÍ SECRETARIA DE GOVERNO DO ESTADO DO PIAUÍ - SEGOV-PI SETOR DE PROTOCOLO ALEPI - SEGOV-PI Av. Antonino Freire, 1450 Palácio de Karnak - Bairro Centro, Teresina/PI, CEP 64001-140 Telefone: - http://www.pi.gov.br
-
-PROPOSIÇÃO 2025/SEGOV-PI/GAB/PROTO-ALEPI Teresina/PI, 28 de maio de 2025.
 
 EMENDA CONSTITUCIONAL Nº 69 DE 28 DE MAIO DE 2025 Altera os arts. 37, 38 e 40 e acrescenta os arts 38-A e 39-A do Ato das Disposições Constitucionais Transitórias da Constituição do Estado do Piauí.
 
@@ -270,8 +248,6 @@ art. 37 da Constituição Federal;
 d) a contratação de estagiários ou aprendizes, nos termos da Lei nº 11.788, de 25 de setembro de 2008 e da Lei nº 10.097, de 19 de dezembro de 2000, respectivamente; ................................................................................................................................................................"
 
 VI - criação ou majoração de auxílios, vantagens, bônus, abonos, verbas de representação ou benefícios de qualqu er natureza, inclusive os de natureza indenizatória, em favor de membros de poder e órgãos autônomos do Estado do Piauí, servidores, empregados públicos, militares ou seus dependentes, exceto os decorrentes de sentença judicial transitada em julgado ou de
-
-SEGOV\_Proposição SEGOV-PI/GAB/PROTO-ALEPI 018388234 SEI 00115.000282/2025-14 / pg. 1
 
 ESTADO DO PIAUÍ
 
@@ -323,8 +299,6 @@ III - as despesas com o pagamento de precatórios judiciais inscritos no exercí
 
 IV - as despesas relativas às ações e serviços públicos de saúde;
 
-SEGOV\_Proposição SEGOV-PI/GAB/PROTO-ALEPI 018388234 SEI 00115.000282/2025-14 / pg. 2
-
 ESTADO DO PIAUÍ PODER LEGISLATIVO
 
 ANO XVII - N° 103 - Teresina(PI), 06 de junho de 2025. Diário da Assembleia 5
@@ -340,9 +314,3 @@ VI - as despesas custeadas com receitas decorrentes de arrecadação própria do
 **Art. 4º** Esta Emenda Constitucional entra em vigor na data de sua publicação. MESA DIRETORA DA ASSEMBLEIA LEGISLATIVA, em Teresina. (PI), 28 de maio de 2025. Dep. SEVERO EULÁLIO Presidente Documento assinado eletronicamente por SEVERO MARIA EULALIO NETO - Matr.0000000-0, Presidente da ALEPI, em 06/06/2025, às 09:54, conforme horário oficial de Brasília, com fundamento no Cap. III, Art. 14 do
 
 Decreto Estadual nº 18.142, de 28 de fevereiro de 2019.
-
-A autenticidade deste documento pode ser conferida no site https://sei.pi.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código verificador 018388234 e o código CRC D6BD5E86.
-
-Referência: Caso responda este Documento, indicar expressamente o Processo nº SEI nº 018388234 00115.000282/2025-14
-
-SEGOV\_Proposição SEGOV-PI/GAB/PROTO-ALEPI 018388234 SEI 00115.000282/2025-14 / pg. 3

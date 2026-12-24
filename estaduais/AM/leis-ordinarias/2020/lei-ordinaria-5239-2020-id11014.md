@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.239, de 09 de setembro de 2020
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.239, DE 9 DE SETEMBRO DE 2020.
 
 MODIFICA dispositivos da Lei n. 4.655, de 29 de agosto de 2018, na forma que especifica.
@@ -30,5 +28,3 @@ O PRESIDENTE DA MESA DIRETORA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS, n
 **§ 3.º** A partir da data de publicação desta Lei, assume a responsabilidade pela organização do evento a Comissão Carnavalesca de Educandos, representada pelo Presidente em vigência, cabendo a ele a prerrogativa de indicar a localização do palco, camarotes e barracas de comercialização de bebidas e alimentos.” (NR).
 
 **Art. 2.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

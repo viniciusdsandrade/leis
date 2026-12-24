@@ -17,8 +17,6 @@ baixado_em: 2026-10-15
 
 ESTADO DO PIAVÍ
 
-ASSEMBLEIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 556 DE 02 DE OUTUBRO DE 2019 Dispõe sobre a concessão de Título de Cidadão Piauiense ao Dr. Celso Carvalho Lima.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ, Faço saber que o Poder Legislativo, nos termos dos artigos 27, V "g" do Regimento Interno, aprovou e eu, em obediência ao disposto no art. 19, VI, "j" do mesmo Regimento, promulgo o seguinte:

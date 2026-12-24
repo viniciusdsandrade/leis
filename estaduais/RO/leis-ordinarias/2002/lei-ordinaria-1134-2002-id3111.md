@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.134, de 10 de dezembro de 2002
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 LEI N° 1134, DE 10 DE DEZEMBRO DE 2002.
 
 , Matéria vetada pelo Governador do Estado e mantido o texto pela Assembléia Legislativa, do Pro- ^ jeto de Lei que "Dispõe sobre aisenção da taxa de inscrição em concurso na esfera estadual, aos doadores de sangue que tenham carteirade identificação".

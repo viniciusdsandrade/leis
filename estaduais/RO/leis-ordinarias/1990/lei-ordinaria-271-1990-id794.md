@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 DE ABRIL DE 1990. • DE
 
 LEI N° Declara de utilidade públi ca a Colônia de Pescadores "Z-1" TEN. SANTANA, com de em Porto Velho.

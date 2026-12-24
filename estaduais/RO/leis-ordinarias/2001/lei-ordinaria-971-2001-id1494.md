@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 971, DE 30 DE MARÇO DE 2001. Autoriza o Poder Executivo a criar elemento de despesa, com a correspondente fonte de recursos, no Orçamento-Programa do exercício financeiro de 2001.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.744, de 11 de julho de 2002
 
-PODER LEGISLATIVO
-
 LEI Nº 2744 de 11/07/2002
 
 ALTERA dispositivos das Leis n.º 2.390, de 08 de maio de 1.996, 1.939, de 27 de dezembro de 1.989, 2.721, de 02 de abril de 2.002, 2.723, de 04 de abril de 2.002, e dá outras providências.

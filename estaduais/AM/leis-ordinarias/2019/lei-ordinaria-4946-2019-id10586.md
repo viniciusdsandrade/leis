@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.946, de 04 de outubro de 2019
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 4.946, DE 4 DE OUTUBRO DE 2019.
 
 DISPÕE sobre a inclusão e o uso do nome social por pessoas travestis e transexuais nos órgãos e entidades da administração pública direta, indireta, autárquica e fundacional do Estado do Amazonas.
@@ -42,5 +40,3 @@ DECRETA:
 **Art. 4.º** Para cumprimento desta Lei, a administração pública poderá instituir formas de instrução e capacitação de seus servidores para o tratamento adequado de pessoas travestis e transexuais.
 
 **Art. 5.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

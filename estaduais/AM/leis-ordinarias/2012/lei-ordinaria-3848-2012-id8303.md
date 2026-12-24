@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.848, de 27 de dezembro de 2012
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3848 de 27/12/2012
 
 ALTERA, na forma que especifica, a Lei n. 2.271, de 10 de janeiro de 1994, CRIA funções gratificadas no âmbito da Polícia Civil do Estado do Amazonas e dá outras providências.
@@ -36,5 +34,3 @@ Lei Delegada n. 87, de 18 de maio de 2007, com texto consolidado em face das alt
 **Art. 4.º** As despesas decorrentes da execução desta Lei correrão à conta das dotações próprias consignadas no orçamento do Poder Executivo para a Polícia Civil do Estado Amazonas.
 
 **Art. 5.º** Revogadas as disposições em contrário, esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

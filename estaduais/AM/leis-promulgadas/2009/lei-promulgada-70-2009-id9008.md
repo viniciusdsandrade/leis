@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 70, de 16 de julho de 2009
 
-PODER LEGISLATIVO
-
 LEI PROMULGADA Nº 70 de 16/07/2009
 
 INSTITUI o PLANO DE CARGOS, CARREIRAS E REMUNERAÇÃO dos Servidores Médicos do Sistema Estadual de Saúde, e dá outras providências.

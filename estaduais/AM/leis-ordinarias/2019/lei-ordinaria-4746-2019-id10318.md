@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.746, de 03 de janeiro de 2019
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.746, DE 3 DE JANEIRO DE 2019.
 
 DISPÕE sobre a obrigação de os petshops, clínicas e consultórios veterinários, e estabelecimentos similares afixarem cartazes que incentivem a adoção responsável de animais.
@@ -34,5 +32,3 @@ II - telefone e e-mail para contato com a entidade responsável;
 III - informações de conscientização sobre a importância da adoção responsável de animais, bem como seus benefícios.
 
 **Art. 2.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444 www.ale.am.gov.br

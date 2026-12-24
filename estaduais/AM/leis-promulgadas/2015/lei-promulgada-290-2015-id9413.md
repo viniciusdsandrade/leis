@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 290, de 03 de dezembro de 2015
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI PROMULGADA Nº 290 de 03/12/2015
 
 DETERMINA o fornecimento de três refeições básicas diárias em embarcações de transporte intermunicipal e interestadual de passageiros no âmbito do Estado do Amazonas, e dá outras providências.
@@ -50,5 +48,3 @@ II - suspensão temporária das atividades pelo prazo de 7 (sete) dias, em caso 
 **Art. 6.º** O Poder Executivo regulamentará a aplicação das penalidades versadas nesta Lei.
 
 **Art. 7.º** Esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

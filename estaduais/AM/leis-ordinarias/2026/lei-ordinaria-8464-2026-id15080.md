@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.464, de 10 de julho de 2026
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 8.464, DE 10 DE JULHO DE 2026. RECONHECE a produção de açaí no Município de Carauari como atividade de relevante interesse social e econômico para o Estado do Amazonas.
 
 A ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
@@ -60,5 +58,3 @@ III – acesso a linhas de crédito e incentivos existentes;
 IV – apoio logístico e à infraestrutura de produção e escoamento.
 
 **Art. 5º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

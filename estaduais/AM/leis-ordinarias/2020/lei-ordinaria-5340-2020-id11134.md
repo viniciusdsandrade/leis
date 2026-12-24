@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.340, de 14 de dezembro de 2020
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.340, DE 14 DE DEZEMBRO DE 2020.
 
 DISPÕE sobre a permanência e obrigatoriedade do profissional fisioterapeuta nas Unidades de Terapia Intensiva (UTIs) adulto, pediátrica e neonatal do Estado do Amazonas.
@@ -28,5 +26,3 @@ DECRETA:
 **Art. 2.º** É condição precípua e obrigatória aos profissionais Fisioterapeutas para atuação nestas unidades, apresentar título de especialista em Fisioterapia Terapia Intensiva adulto, pediátrica e neonatal, que se dará a exigência do setor específico, expedido pela ASSOBRAFIR (Associação Brasileira de Fisioterapia Cardiorrespiratória e Fisioterapia em Terapia Intensiva), bem como outorgado pelo COFFITO (Conselho Federal de Fisioterapia e Terapia Ocupacional) devendo estar disponíveis em tempo integral para assistência aos pacientes internados nas UTIs, durante o horário em que estiverem escalados para atuação.
 
 **Art. 3.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

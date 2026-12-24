@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.062, de 24 de novembro de 2022
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.062, DE 24 DE NOVEMBRO DE 2022.
 
 DISPÕE sobre a obrigatoriedade da presença de profissional habilitado em reanimação neonatal na sala de parto em hospitais, clínicas e unidades integrantes do Sistema Único de Saúde - SUS.
@@ -36,5 +34,3 @@ II – multa, a partir da segunda autuação.
 **Art. 3º** O Poder Executivo poderá regulamentar a presente Lei em todos os aspectos necessários para a sua efetiva aplicação.
 
 **Art. 4º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

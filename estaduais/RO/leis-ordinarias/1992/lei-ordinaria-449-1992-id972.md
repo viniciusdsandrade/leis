@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA
-
 LEI NQ 449 f DE 23 DE DEZEMBRO DE 1992
 
 Autoriza o Poder Executivo a alienar, mediante doação, bem imóvel do Estado de Rondônia, situado na zona urbana de Porto Velho, e dá outras pro vidências.

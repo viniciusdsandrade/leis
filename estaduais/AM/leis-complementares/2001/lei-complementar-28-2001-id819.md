@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 28, de 23 de outubro de 2001
 
-PODER LEGISLATIVO
-
 LEI COMPLEMENTAR Nº 28/2001 de 23/10/2001
 
 Ementa: ACRESCENTA à jurisdição civil da Organização Judiciária do Estado o Juízo de Direito da Vara da Dívida Ativa Estadual, e dá outras providências.

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 128 Disponibilização: 06/07/2026 Publicação: 06/07/2026
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI N° 6.457, DE 2 DE JULHO DE 2026.
 
 Institui a Semana Estadual da Cultura Gospel no âmbito do estado de Rondônia, a ser realizada anualmente na segunda semana do mês de outubro, integrando o Calendário Oficial de Eventos do Estado, e dá outras providências.
@@ -47,8 +45,6 @@ II - palestras, seminários, congressos e workshops;
 
 III - feiras culturais, exposições e mostras;
 
-Lei N° 6.457, DE 2 DE JULHO DE 2026. (73681526) SEI 0005.003678/2026-41 / pg. 1
-
 IV - ações sociais, educativas e de cidadania, inclusive voltadas à promoção e defesa da vida humana desde a concepção; e
 
 V - concursos, premiações e homenagens a personalidades que contribuam para o desenvolvimento da cultura gospel no Estado.
@@ -64,9 +60,3 @@ Rondônia, 2 de julho de 2026; 205° da Independência e 138° da República.
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 02/07/2026, às 15:59, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 73681526 e o código CRC 9BEA1F41.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.003678/2026-41 SEI nº 73681526
-
-Lei N° 6.457, DE 2 DE JULHO DE 2026. (73681526) SEI 0005.003678/2026-41 / pg. 2

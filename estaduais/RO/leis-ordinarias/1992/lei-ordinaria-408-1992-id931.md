@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 408, de 16 de junho de 1992
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 408 , DE 16 DE JUNHO DE 1992.
 
 Declara de Utilidade Pública

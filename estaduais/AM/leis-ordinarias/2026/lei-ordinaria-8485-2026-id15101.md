@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.485, de 15 de julho de 2026
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 Lei nº 8.485, DE 15 DE JULHO DE 2026.
 
 RECONHECE a bioeconomia ética como identidade do Amazonas e declara o Estado como berço de inovação ética em bioeconomia.
@@ -52,5 +50,3 @@ II – plataformas digitais e campanhas de fomento à bioeconomia;
 III – selos de conformidade ou certificações voluntárias já operadas pelo Estado.
 
 **Art. 5º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 142 Disponibilização: 24/07/2020 Publicação: 23/07/2020
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 4.808, DE 23 DE JULHO DE 2020.
 
 Autoriza o Poder Executivo a abrir Crédito Adicional Especial por Anulação, até o valor de R$ 3.619.539,96, e criação de ação em favor da Unidade Orçamentária Secretaria de Estado de Segurança, Defesa e Cidadania - SESDEC.
@@ -41,8 +39,6 @@ CRÉDITO POR ANULAÇÃO REDUZ
 
 SECRETARIA DE 3.619.539,96 ESTADO DE
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=14149937&in… 1/3
-
 SEGURANÇA, DEFESA E CIDADANIA - SESDEC
 
 FORMAR, QUALIFICAR E 15.001.06.128.2075.2096 CAPACITAR RECURSOS 3390 0100 3.619.539,96 HUMANOS
@@ -57,14 +53,6 @@ SECRETARIA DE ESTADO DE SEGURANÇA, DEFESA 3.619.539,96 E CIDADANIA - SESDEC MAN
 
 ANEXO III Cria Ação na Lei Orçamentária Anual - Lei n° 4.709, de 30 de dezembro de 2019 e no Plano Plurianual do Estado de Rondônia, para o período de 2020-2023 - Lei n° 4.647, de 18 de novembro de 2019. 1 - AÇÃO 1446 - MANTER PRESTADORES VOLUNTÁRIOS E SERVIÇOS ADMINISTRATIVOS Finalidade: Incentivar e garantir a participação da sociedade nos órgãos ou entidades públicas de qualquer natureza, integrantes da estrutura administrativa do Poder Executivo do Estado de Rondônia, selecionando cidadãos para serviços voluntários sociais, profissionais e Prestação voluntária de serviços administrativos. Modo de Execução: Os prestadores atuarão em ações de apoio necessárias à execução de atividades de auxiliar administrativo, de serviços gerais, de atendimento ao público, de serviços de tecnologia da informação, nas áreas de saúde, educação, esporte, lazer, cultura, recreação ou meio ambiente, assistência, promoção, defesa social e jurídica, segurança pública e demais áreas afetas às políticas públicas locais. Função: Segurança Pública. Sub-Função: Administração Geral. Forma de implementação: Direta. Esfera: Fiscal. Descrição do Produto: Prestadores Voluntários. Unidade de Medida: Unidade. Meta Física: Não Acumulativa.
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 23/07/2020, às 17:48, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=14149937&in… 2/3
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 23/07/2020, às 17:48, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e
 
 seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0012615507 e o código CRC 5D3A5FD2.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.095989/2020-86 SEI nº 0012615507
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=14149937&in… 3/3

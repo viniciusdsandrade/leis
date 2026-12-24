@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.422, de 07 de agosto de 2009
 
-PODER LEGISLATIVO
-
 LEI Nº 3422 de 07/08/2009
 
 DISPÕE sobre as diretrizes para a elaboração e execução da Lei Orçamentária de 2010 e dá outras providências.

@@ -16,8 +16,6 @@ baixado_em: 2026-10-15
 
 Auto~'~~~~~~~'/-VV~ Ô. O. no~de~lJ2/~ :}.
 
-Assembleia Legislativa do Estado de Rondônia
-
 DECRETO LEGISLATIVO N° 760, DE 23 DE OUTUBRO DE2017.
 
 Concede a Medalha do Mérito Legislativo in memoriam ao Dr. Juiz Federal Herculano Martins Nacif.

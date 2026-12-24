@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Emenda a CE nº 13, de 05 de janeiro de 1994
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 EMENDA A CE Nº 13 de 05/01/1994
 
 MODIFICA a redação do inciso IV do artigo 159 da Constituição do Estado do Amazonas.
@@ -30,5 +28,3 @@ EMENDA CONSTITUCIONAL
 IV - a vinculação de receitas de impostos a órgão, fundo ou despesas, ressalvadas a repartição do produto da arrecadação dos impostos a que se referem os artigos 158 e 159, da Constituição da República, a destinação de recursos para a manutenção e desenvolvimento do ensino, como determinado pelo art. 212 da Constituição da República, e a prestação de garantias às operações de crédito por antecipação da receita, nos termos do art. 157, § 8º, desta Constituição bem como para fins de renegociação das dívidas internas e externa.
 
 **Art. 2º.** Esta Emenda Constitucional entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

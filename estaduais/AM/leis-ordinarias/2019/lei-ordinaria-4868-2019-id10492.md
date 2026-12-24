@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.868, de 15 de julho de 2019
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 4.868, DE 15 DE JULHO DE 2019.
 
 INSTITUI, no âmbito do Estado do Amazonas, o Junho Vermelho, mês dedicado à realização de ações e campanhas de incentivo e conscientização à importância da doação de sangue.
@@ -39,5 +37,3 @@ Lei será realizada por meio de ações e campanhas a cada mês de junho e ficar
 **Art. 6.º** O encerramento da campanha ocorrerá no último dia do mês de junho.
 
 **Art. 7.º** Esta Lei entra em vigor após decorridos 180 (cento e oitenta) dias de sua publicação oficial.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

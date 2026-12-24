@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.492, de 03 de julho de 2017
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.492, DE 3 DE JULHO DE 2017.
 
 CONCEDE o Título de Cidadão do Amazonas ao médico, professor, empresário, pesquisador e esportista, Dr. ANTÔNIO CARLOS DUARTE CARDOSO.
@@ -28,5 +26,3 @@ DECRETA:
 **Parágrafo único.** O Título referido no caput deste artigo será entregue em reunião especial da Assembleia Legislativa, que ocorrerá em dia e hora a serem definidos pela Mesa Diretora.
 
 **Art. 2.º** Esta Lei entra em vigor na data da sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444 www.ale.am.gov.br

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 106 Disponibilização: 08/06/2026 Publicação: 03/06/2026
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI N° 6.430, DE 3 DE JUNHO DE 2026.
 
 Autoriza o Poder Executivo a abrir crédito adicional suplementar por superávit financeiro, até o valor de R$ 910.565,83, em favor da unidade orçamentária Fundação Cultural do Estado de Rondônia - Funcer.
@@ -37,16 +35,8 @@ ANEXO ÚNICO
 
 CRÉDITO ADICIONAL SUPLEMENTAR POR SUPERÁVIT FINANCEIRO SUPLEMENTA Fonte Código Especificação Despesa de Valor Recurso FUNDAÇÃO CULTURAL DO ESTADO DE RONDÔNIA - 910.565,83 FUNCER
 
-Lei N° 6.430, DE 3 DE JUNHO DE 2026. (72997079) SEI 0035.001669/2026-69 / pg. 1
-
 ASSEGURAR A MANUTENÇÃO 16.031.13.122.1015.2087 ADMINISTRATIVA DA 339037 2.899.0 250.000,00 UNIDADE
 
 339039 2.899.0 300.000,00 339047 2.899.0 40.000,00 339036 2.899.0 160.000,00 339014 2.899.0 110.565,83 449052 2.899.0 50.000,00 TOTAL R$ 910.565,83
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 03/06/2026, às 20:22, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 72997079 e o código CRC 250DA850.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.001669/2026-69 SEI nº 72997079
-
-Lei N° 6.430, DE 3 DE JUNHO DE 2026. (72997079) SEI 0035.001669/2026-69 / pg. 2

@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 1.105, de 25 de junho de 2025
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 RESOLUÇÃO LEGISLATIVA Nº 1.105, DE 18 DE JUNHO DE 2025.
 
 CONCEDE a Medalha Ruy Araújo à Professora MARIA DO SOCORRO NOGUEIRA FONTINELE.
@@ -30,5 +28,3 @@ RESOLUÇÃO LEGISLATIVA:
 **Art. 2º** A entrega da Medalha será realizada no Plenário Ruy Araújo em Reunião Especial da Assembleia Legislativa, em data e horário a serem definidos pela Mesa Diretora.
 
 **Art. 3º** Esta Resolução Legislativa entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

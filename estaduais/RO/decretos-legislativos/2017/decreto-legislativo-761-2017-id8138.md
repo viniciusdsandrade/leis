@@ -16,8 +16,6 @@ baixado_em: 2026-10-15
 
 Autor'~\~pm~it!l.~w~r D. Ó. nO ,Jg~
 
-Assembleia Legislativa do Estado de Rondônia
-
 DECRETO LEGISLATIVO N° 761, DE 1° DE NOVEMBRO DE 2017.
 
 Concede o Título de Cidadão Honorífico do Estado de Rondônia ao Senhor Francisco José Fernandes Arruda.

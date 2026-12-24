@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.551, de 20 de agosto de 2010
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3551 de 20/08/2010
 
 OBRIGA os clubes de futebol, que tenham menores de 18 anos praticando esporte de forma legal, a assegurar sua matrícula na rede de ensino pública ou privada do Estado do Amazonas e dá outras providências. (De autoria do Deputado Carlos Alberto)
@@ -28,5 +26,3 @@ OBRIGA os clubes de futebol, que tenham menores de 18 anos praticando esporte de
 **Parágrafo único.** Consideram-se como oficiais, para os fins desta lei, as competições promovidas, administradas, organizadas e dirigidas pela Federação Amazonense de Futebol (FAF).
 
 **Art. 3º** - Esta lei entrará em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

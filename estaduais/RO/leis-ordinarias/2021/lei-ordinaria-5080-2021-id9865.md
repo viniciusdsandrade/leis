@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 170 Disponibilização: 24/08/2021 Publicação: 24/08/2021
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.080, DE 24 DE AGOSTO DE 2021. Autoriza o Poder Executivo a abrir Crédito Adicional Suplementar por Superavit Financeiro, até o valor de R$ 2.093.508,73, em favor da Unidade Orçamentária Fundo de Investimento e Desenvolvimento Industrial do Estado de Rondônia - FIDER.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -40,11 +38,3 @@ Fonte Código Especificação Despesa de Valor Recurso FUNDO DE INVESTIMENTO E D
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 24/08/2021, às 11:31, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do
 
 Decreto nº 21.794, de 5 Abril de 2017.
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=22372111&inf… 1/2
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0020122605 e o código CRC 2FCEDE99.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.193378/2021-83 SEI nº 0020122605
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=22372111&inf… 2/2

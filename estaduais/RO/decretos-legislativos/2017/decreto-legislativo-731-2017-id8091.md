@@ -20,8 +20,6 @@ Autor:~~~::::.\.!.!:!L.L!:~i.!tl.Liv
 
 D. O. nO \_JU
 
-Assembleia Legislativa do Estado de Rondônia
-
 DECRETO LEGISLATIVO N° 731, DE 11 DE OUTUBRO DE 2017.
 
 Susta os efeitos de dispositivos do Decreto Governamental n° 22.303, de 29 de setembro de 2017, que "Dispõe sobre a realização de atualização de dados cadastrais dos servidores civis e militares ativos emergenciais e comissionados, pertencentes ao Quadro da Administração Direta e Indireta do Poder Executivo Estadual, revoga os Decretos n" 19.604, de 24 de março de 2015 e 19.792, de 28 de abril de 2015, e dá outras providências.

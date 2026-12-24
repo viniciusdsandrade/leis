@@ -17,8 +17,6 @@ r=e -- •• .\r\_ ••••
 
 1[ecrela Wíegl~i~íj~an~\_"\_1~~3~~~~ \_\_-Q~\_\_I.\_.Q\_6.j 19'19 J:&.O. t ~.9.3: .J.e......o~... /93- .......! i~\_.qº-.\_.. .' - - ESTADO DE RONDONIA
 
-ASSEMBLÉIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 123 DE 09 DE JUNHO DE 1995.
 
 Aprova o nome do Senhor Devanir Antônio da Silva para o cargo de Administrador do Município de Alto Alegre dos Parecis.

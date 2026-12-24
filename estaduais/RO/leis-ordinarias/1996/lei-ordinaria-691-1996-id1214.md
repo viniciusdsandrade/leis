@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 691, de 27 de dezembro de 1996
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 691 ,DE 27 DE DEZEMBRO DE 1996.
 
 Assegura a livre organização dos estudantes na forma que menciona.

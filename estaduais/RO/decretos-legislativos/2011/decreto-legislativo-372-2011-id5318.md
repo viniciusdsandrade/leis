@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 372, de 16 de março de 2011
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 372, DE 16 DE MARÇO DE 2011.
 
 Concede a Medalha do Mérito Legislativo à Senhora Tenente PM Eunice Alexandre de Lima

@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 380, de 29 de abril de 2011
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 380, DE 29 DE ABRIL DE 2011.
 
 Concede Título Honorífico de Honra ao Mérito ao Senhor José Machado Sobrinho.

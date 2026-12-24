@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 2.110, de 07 de julho de 2009
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 2110. DE 7 DE JULHO DE 2009.
 
 Autoriza a Secretaria de Estado da Educação - SEDUC a participar do Conselho Nacional de Secretários de Educação - CONSED.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.896, de 20 de maio de 2024
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.896, DE 20 DE MAIO DE 2024.
 
 ALTERA o artigo 7º da Lei nº 4.774, de 14 de janeiro de 2019, que “DISPÕE sobre a atividade primária no Estado do Amazonas.”.
@@ -26,5 +24,3 @@ DECRETA:
 **Art. 1º** O artigo 7º da Lei nº 4.774, de 14 de janeiro de 2019, passa a vigorar com a seguinte redação: “Art. 7º Deverá o produtor rural pessoa física, a cada 4 (quatro anos, proceder à renovação do seu Cartão do Produtor Primário, junto ao órgão estadual oficial de ATER, sob pena de cancelamento.”
 
 **Art. 2º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

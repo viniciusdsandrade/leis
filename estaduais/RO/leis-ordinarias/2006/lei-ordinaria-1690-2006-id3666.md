@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 1690, DE 20 DE DEZEMBRO DE 2006. Autoriza Poder Executivo a realizar o remanejamento de dotações, até o limite de 10% (dez por cento) do montante de suas dotações orçamentárias para o exercício de 2006.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:

@@ -51,8 +51,6 @@ art. 7º, XVII, da Constituição Federal.
 
 **Art. 75-B.** As férias dos membros da Defensoria Pública do Estado serão concedidas pelo Defensor Público-Geral ou a quem este delegar.
 
-LEI COMPLEMENTAR 317 (018836532) SEI 00010.006877/2025-51 / pg. 1
-
 **Art. 75-C.** Observada a imperiosa necessidade do serviço e a disponibilidade orçamentária e financeira, é facultada a conversão em abono pecuniário de até 1/3 (um terço) das férias não gozadas dos membros da Defensoria Pública, para cada período de 30 (trinta) dias, nos termos do ato normativo regulamentador expedido pelo Defensor Público Geral.
 
 **Art. 75-D.** O Defensor Público-Geral poderá, por necessidade imperiosa do serviço, suspender as férias do membro da Defensoria Pública, ressalvado o gozo oportuno do saldo remanescente.
@@ -92,8 +90,6 @@ Percentual sobre o subsídio do cargo DENOMINAÇÃO QUANTIDADE Símbolo Defensor
 FCDPE- Assessor Jurídico 05 20%
 
 FCDPE- Diretor da Defensoria Pública Cível da Capital 01 20%
-
-LEI COMPLEMENTAR 317 (018836532) SEI 00010.006877/2025-51 / pg. 2
 
 Diretor da Defensoria Pública Cível da Capital 01 20%
 
@@ -141,16 +137,8 @@ Lei Complementar nº 59, de 30 de novembro de 2005.
 
 **Art. 8º** Esta Lei Complementar entra em vigor na data de sua publicação.
 
-LEI COMPLEMENTAR 317 (018836532) SEI 00010.006877/2025-51 / pg. 3
-
 PALÁCIO PETRÔNIO PORTELLA, em Teresina (PI), 24 de junho de 2025.
 
 Dep. SEVERO EULÁLIO Presidente Documento assinado eletronicamente por SEVERO MARIA EULALIO NETO - Matr.0000000-0, Presidente da ALEPI, em 24/06/2025, às 15:15, conforme horário oficial de Brasília, com fundamento no Cap. III, Art. 14 do
 
 Decreto Estadual nº 18.142, de 28 de fevereiro de 2019.
-
-A autenticidade deste documento pode ser conferida no site https://sei.pi.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código verificador 018836532 e o código CRC E3A0AD86.
-
-Referência: Caso responda este Documento, indicar expressamente o Processo nº SEI nº 018836532 00010.006877/2025-51
-
-LEI COMPLEMENTAR 317 (018836532) SEI 00010.006877/2025-51 / pg. 4

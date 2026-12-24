@@ -14,8 +14,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 1.077, de 29 de abril de 2024
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO Nº 1077, DE 29 DE ABRIL DE 2024.
 
 APROVA a indicação do nome que especifica para composição do Conselho Estadual de Regulação e Controle dos Serviços Públicos.
@@ -29,5 +27,3 @@ DECRETO LEGISLATIVO:
 **Parágrafo único.** A indicação de que trata o caput visa ao cumprimento do restante de mandato correspondente ao biênio 2022/2024.
 
 **Art. 2º** Este Decreto Legislativo entra em vigor na data de sua publicação, retroagindo seus efeitos a 17 de outubro de 2023.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

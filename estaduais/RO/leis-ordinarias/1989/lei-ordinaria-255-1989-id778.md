@@ -19,8 +19,6 @@ baixado_em: 2026-10-13
 
 V
 
-ESTADO DE RONDÔNIA
-
 Assembléia Legislativa Lei'nQ 255 de 15 de dezembro de 1989
 
 Dispõe sobre as remunera ções dos membros do Mjl nistério Público do Esta. do, cria fórmula de rea juste e dá outras prov^L dências.

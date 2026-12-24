@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 33 Disponibilização: 19/02/2025 Publicação: 18/02/2025
 
-GOVERNADORIA - CASA CIVIL
-
 LEI COMPLEMENTAR N° 1.267, DE 18 DE FEVEREIRO DE 2025. Altera a Lei Complementar n° 1.056, de 26 de fevereiro de 2020, que “Estabelece a Estrutura Organizacional Político-Administrativa da Assembleia Legislativa do Estado de Rondônia”.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei Complementar:
@@ -1460,7 +1458,3 @@ Nome da Comissão Função Valor (R$) Comissão de Acompanhamento, Fiscalizaçã
 Comissão Permanente de Avaliação de Presidente 2.500,00 Desempenho (CPAD) Membros 2.000,00
 
 ”(NR) Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 18/02/2025, às 19:06, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0057519796 e o código CRC 6A3EDFF2.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0005.000595/2025-10 SEI nº 0057519796

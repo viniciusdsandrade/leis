@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.524, de 06 de julho de 2010
 
-PODER LEGISLATIVO
-
 LEI Nº 3524 de 06/07/2010
 
 AUTORIZA o Chefe do Poder Executivo a abrir crédito adicional especial em favor do Fundo Estadual do Meio Ambiente – FEMA, no Orçamento Fiscal vigente, e dá outras providências. (De autoria do Poder Executivo)

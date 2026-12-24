@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.023, de 03 de agosto de 2022
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 6023, DE 3 DE AGOSTO DE 2022.
 
 INSTITUI o Dia Estadual de Conscientização e Combate à Gordofobia no Estado do Amazonas.
@@ -30,5 +28,3 @@ DECRETA:
 **Art. 2º** O Dia Estadual de que trata esta Lei passa a integrar o Calendário Oficial de Eventos do Estado do Amazonas.
 
 **Art. 3º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

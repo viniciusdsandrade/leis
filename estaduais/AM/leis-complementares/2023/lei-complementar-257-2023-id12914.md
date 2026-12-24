@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 257, de 14 de dezembro de 2023
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI COMPLEMENTAR Nº 257, DE 14 DE DEZEMBRO DE 2023.
 
 ALTERA dispositivos do Código Tributário do Estado do Amazonas, instituído pela Lei Complementar nº 19, de 29 de dezembro de 1997, e INCORPORA à Legislação Tributária do estado do Amazonas os Convênios ICMS nº 172/23 e nº 173/23.
@@ -38,5 +36,3 @@ I – CONVÊNIO ICMS 172/23, que altera o Convênio ICMS nº 199/22, que dispõe
 II – CONVÊNIO ICMS 173/23, que altera o Convênio ICMS nº 15/23, que dispõe sobre o regime de tributação monofásica do ICMS a ser aplicado nas operações com gasolina e etanol anidro combustível, nos termos da Lei Complementar nº 192, de 11 de março de 2022, e estabelece procedimentos para o controle, apuração, repasse e dedução do imposto.
 
 **Art. 3º** Esta Lei entra em vigor 90 dias depois de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

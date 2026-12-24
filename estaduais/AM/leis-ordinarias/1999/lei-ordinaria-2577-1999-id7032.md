@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.577, de 21 de dezembro de 1999
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2577 de 21/12/1999
 
 CONSIDERA de Utilidade Pública a ASSOCIAÇÃO DOS MORADORES DO BAIRRO DE EDUCANDOS – AMBE, com sede em Manaus/AM., para fins educativos, culturais e filantrópicos.
@@ -24,5 +22,3 @@ CONSIDERA de Utilidade Pública a ASSOCIAÇÃO DOS MORADORES DO BAIRRO DE EDUCAN
 **Parágrafo único** – Incumbe a Secretaria de Estado da Justiça e Cidadania, nos termos da Lei nº 86, de 04.12.1963, o exame da documentação a que se refere o citado Diploma Legal, no seu Art. 1º, alterado pela Lei nº 15, de 01.09.1966.
 
 **Art. 2º** - Revogadas as disposições em contrário, esta Lei entrará em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

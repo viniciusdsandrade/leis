@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 153, de 21 de maio de 2013
 
-PODER LEGISLATIVO
-
 LEI PROMULGADA Nº 153 de 21/05/2013
 
 ESTABELECE normas que asseguram o pleno exercício dos direitos individuais das pessoas com necessidades especiais com reconhecimento de seus direitos nas escolas no Estado do Amazonas.

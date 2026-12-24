@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 184, de 25 de maio de 1992
 
-PODER LEGISLATIVO
-
 RESOLUÇÃO LEGISLATIVA Nº 184/1992 de 25/05/1992
 
 Ementa: REAJUSTA os vencimentos, gratificações e proventos dos servidores da Assembléia Legislativa.

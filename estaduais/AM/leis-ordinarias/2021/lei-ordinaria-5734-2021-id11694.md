@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.734, de 22 de dezembro de 2021
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.734, DE 22 DE DEZEMBRO DE 2021.
 
 INSTITUI o Programa de Humanização Permanente de Apoio Psicológico às Mulheres que Sofreram Aborto Espontâneo ou Óbito Fetal, no âmbito da rede de saúde do Estado do Amazonas.
@@ -34,5 +32,3 @@ DECRETA:
 **Art. 4º** As despesas decorrentes da execução desta Lei correrão à conta das dotações orçamentárias próprias ou já existentes, consignadas no orçamento vigente, sujeita à suplementação, se necessário.
 
 **Art. 5º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

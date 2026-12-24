@@ -17,8 +17,6 @@ baixado_em: 2026-10-15
 
 SENDO « PA ESTADO DO PIAUÍ
 
-ASSEMBLEIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 317 DE 13 DE SETEMBRO DE 2011 Dispõe sobre a atribuição de Título de Cidadão Piauiense ao Dr. Solimar Oliveira Lima.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ Faço saber que o Poder Legislativo, nos termos dos artigos 27, V "¿" do Regimento Interno, aprovou e eu, em obediência ao disposto no art. 19, VI,ạ¿ỗạ do mesmo Regimento, promulgo o seguinte

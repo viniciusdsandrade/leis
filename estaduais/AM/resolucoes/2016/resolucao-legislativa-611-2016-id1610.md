@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 611, de 10 de junho de 2016
 
-PODER LEGISLATIVO
-
 RESOLUÇÃO LEGISLATIVA Nº 611/2016 de 10/06/2016
 
 Ementa: CRIA a Frente Parlamentar Mista de Enfrentamento e Defesa dos Direitos da Pessoa com DST/HIV/AIDS e Tuberculose, e dá outras providências.

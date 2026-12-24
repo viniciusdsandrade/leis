@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 88 Disponibilização: 08/05/2026 Publicação: 08/05/2026
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI N° 6.400, DE 7 DE MAIO DE 2026.
 
 Dispõe sobre a descentralização de créditos entre órgãos e entidades da administração pública estadual integrantes dos Orçamentos Fiscal e da Seguridade Social do estado de Rondônia, por meio da celebração de Termo de Cooperação de Execução Descentralizada e revoga a Lei n° 3.989, de 3 de março de 2017.
@@ -40,8 +38,6 @@ I - Termo de Cooperação de Execução Descentralizada - TCED - instrumento por
 II - denúncia do TCED - manifestação de desinteresse ou desistência por um dos partícipes;
 
 III - rescisão - extinção do TCED em decorrência:
-
-Lei N° 6.400, DE 7 DE MAIO DE 2026. (71718642) SEI 0035.000486/2023-83 / pg. 1
 
 a) do inadimplemento das cláusulas pactuadas;
 
@@ -83,11 +79,7 @@ III - ressarcimento de despesas.
 
 **Art. 4°** A descentralização de crédito orçamentário será operacionalizada por meio da emissão da Nota de Descentralização de Crédito a serem confeccionadas e registradas no Sigef, ou outro que lhe vier substituir.
 
-**Parágrafo único.** As informações referentes à execução dos créditos recebidos integrarão as
-
-Lei N° 6.400, DE 7 DE MAIO DE 2026. (71718642) SEI 0035.000486/2023-83 / pg. 2
-
-contas anuais da Unidade Gerenciadora a serem apresentadas aos órgãos de controle, nos termos da legislação.
+**Parágrafo único.** As informações referentes à execução dos créditos recebidos integrarão as contas anuais da Unidade Gerenciadora a serem apresentadas aos órgãos de controle, nos termos da legislação.
 
 #### CAPÍTULO II DO TERMO DE COOPERAÇÃO DE EXECUÇÃO DESCENTRALIZADA
 
@@ -133,8 +125,6 @@ VI - publicar o TCED e os termos aditivos no Diário Oficial do Estado, bem como
 
 VII - encaminhar à Unidade Descentralizadora:
 
-Lei N° 6.400, DE 7 DE MAIO DE 2026. (71718642) SEI 0035.000486/2023-83 / pg. 3
-
 a) Relatórios Parciais de Cumprimento do Objeto, quando solicitado; e
 
 b) o Relatório Final de Cumprimento do Objeto;
@@ -176,8 +166,6 @@ IX - a identificação dos signatários.
 **§ 2°** Na análise de custos de que trata o § 1°, se entender necessário, a Unidade Descentralizadora poderá solicitar à Unidade Gerenciadora informações adicionais para justificar os valores dos bens ou dos serviços que compõem o plano de trabalho.
 
 ##### Seção III
-
-Lei N° 6.400, DE 7 DE MAIO DE 2026. (71718642) SEI 0035.000486/2023-83 / pg. 4
 
 Das cláusulas necessárias
 
@@ -221,8 +209,6 @@ c) em razão de caso fortuito, força maior ou interferências imprevistas.
 
 ##### Seção V
 
-Lei N° 6.400, DE 7 DE MAIO DE 2026. (71718642) SEI 0035.000486/2023-83 / pg. 5
-
 Da celebração
 
 **Art. 10.** São condições para a celebração do TCED:
@@ -258,8 +244,6 @@ V - apresentação da declaração de capacidade técnica da Unidade Gerenciador
 **§ 2°** As alterações no plano de trabalho que não impliquem alterações do valor global e da vigência do TCED poderão ser realizadas por meio de apostila ao termo original, sem necessidade de celebração de termo aditivo, vedada a alteração do objeto aprovado, desde que sejam previamente aprovados pelas Unidades Descentralizadora e Descentralizada.
 
 ##### Seção VIII Da execução
-
-Lei N° 6.400, DE 7 DE MAIO DE 2026. (71718642) SEI 0035.000486/2023-83 / pg. 6
 
 **Art. 15.** A execução de programas, de projetos e de atividades será realizada nos termos estabelecidos no TCED, observado o plano de trabalho e a classificação funcional programática.
 
@@ -301,8 +285,6 @@ II - a rescisão do TCED.
 
 I - o inadimplemento de cláusulas pactuadas;
 
-Lei N° 6.400, DE 7 DE MAIO DE 2026. (71718642) SEI 0035.000486/2023-83 / pg. 7
-
 II - a constatação, a qualquer tempo, de irregularidades em sua execução;
 
 III - a verificação de circunstâncias que enseje a instauração de tomada de contas especial; ou
@@ -336,8 +318,6 @@ II - solicitar documentos complementares referentes à execução do objeto pact
 **§ 1°** A análise de que trata o caput ocorrerá no prazo de 180 (cento e oitenta) dias, contados da data do recebimento do Relatório de Cumprimento do Objeto.
 
 **§ 2°** Nas hipóteses em que o Relatório de Cumprimento do Objeto não seja aprovado ou caso seja identificado desvio de recursos, a Unidade Descentralizadora solicitará que a Unidade Gerenciadora instaure, imediatamente, a tomada de contas especial para apurar os responsáveis e eventuais danos ao erário.
-
-Lei N° 6.400, DE 7 DE MAIO DE 2026. (71718642) SEI 0035.000486/2023-83 / pg. 8
 
 **Art. 24.** Os órgãos ou entidades gerenciadoras ficam obrigados a devolver os recursos financeiros que não estejam comprometidos com as obrigações da Unidade.
 
@@ -377,16 +357,8 @@ II - as informações da Unidade Gerenciadora contemplarão os aspectos referent
 
 **Art. 31.** Esta Lei entra em vigor na data de sua publicação.
 
-Lei N° 6.400, DE 7 DE MAIO DE 2026. (71718642) SEI 0035.000486/2023-83 / pg. 9
-
 Rondônia, 7 de maio de 2026; 205° da Independência e 138° da República.
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 07/05/2026, às 17:41, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 71718642 e o código CRC A2D994BA.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.000486/2023-83 SEI nº 71718642
-
-Lei N° 6.400, DE 7 DE MAIO DE 2026. (71718642) SEI 0035.000486/2023-83 / pg. 10

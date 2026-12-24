@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.128, de 26 de novembro de 2002
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 LEI N° 1128, DE 26 DE NOVEMBRO DE 2002
 
 Matéria vetada pelo Governador do Estado e mantido o texto pela Assembléia Legislativa, do Projeto de Lei que "Determina a obrigatoriedade da realização de testes vocacionais para todos os alunos das escolas públicas estaduais e particulares,\

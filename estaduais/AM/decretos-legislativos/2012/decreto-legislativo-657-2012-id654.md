@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 657, de 07 de março de 2012
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO Nº 657 de 07/03/2012 Ementa:
 
 APROVA a indicação do nome do Senhor ULISSES SILVA FALCÃO, pela Secretaria de Estado de Segurança Pública, para compor o Conselho Estadual de Defesa dos Direitos da Pessoa Humana - CEDDPH.
@@ -28,5 +26,3 @@ DECRETO LEGISLATIVO:
 **Art. 1º** - Fica aprovada a indicação do nome do Senhor ULISSES SILVA FALCÃO, pela Secretaria de Estado de Segurança Pública, para compor o Conselho Estadual de Defesa dos Direitos da Pessoa Humana - CEDDPH, na qualidade de membro titular, em substituição a ANA REGINA SOUZA, na vaga destinada à representação da Defensoria Pública do Estado do Amazonas.
 
 **Art. 2º** - Este Decreto Legislativo entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

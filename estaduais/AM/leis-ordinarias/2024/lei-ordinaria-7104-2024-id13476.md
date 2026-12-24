@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.104, de 03 de outubro de 2024
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.104, DE 3 DE OUTUBRO DE 2024.
 
 INSTITUI a Semana da Agricultura e Sustentabilidade no Estado do Amazonas.
@@ -32,5 +30,3 @@ DECRETA:
 **Art. 4º** O Poder Executivo, por meio de seus órgãos competentes, poderá regulamentar a programação a ser desenvolvida durante as duas últimas semanas no mês de julho (incluso o dia 28 de julho), instituída por esta Lei como palestras, seminários, rodas de conversas, campanhas educativas em redes sociais, cursos técnicos e em outros meios de comunicação, promovendo todas as ações de reconhecimento aos nossos agricultores locais da zona urbana e rural.
 
 **Art. 5º** Esta Lei entra em vigor na data de sua publicação
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

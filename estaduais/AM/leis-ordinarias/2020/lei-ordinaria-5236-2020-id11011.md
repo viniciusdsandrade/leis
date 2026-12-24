@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.236, de 09 de setembro de 2020
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.236, DE 9 DE SETEMBRO DE 2020.
 
 PROÍBE a cobrança de qualquer valor ou taxa, por parte das operadoras de planos ou seguros privados de assistência à saúde, pela disponibilidade do médico que atendeu a gestante durante o pré-natal para ser o responsável pelo parto.
@@ -28,5 +26,3 @@ O PRESIDENTE DA MESA DIRETORA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS, n
 **Art. 2.º** Fica estabelecida multa no dobro do valor cobrado indevidamente por parte das operadoras de planos ou seguros de assistência à saúde e dos executores.
 
 **Art. 3.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

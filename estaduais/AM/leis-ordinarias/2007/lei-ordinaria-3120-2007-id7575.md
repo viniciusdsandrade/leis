@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.120, de 14 de fevereiro de 2007
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3120 de 14/02/2007
 
 ALTERA a Lei nº 3.013, de 13 de dezembro de 2005, que dispõe sobre a estrutura orgânico-funcional da Assembléia Legislativa do Estado do Amazonas e dá outras providências.
@@ -28,5 +26,3 @@ ALTERA a Lei nº 3.013, de 13 de dezembro de 2005, que dispõe sobre a estrutura
 **Art. 3º** - Ficam acrescidos 2 (dois) cargos de Assessor de Diretoria 3, símbolo CC6, ao Anexo II da Lei n° 3.013, de 13 de dezembro de 2005.
 
 **Art. 4º** - Com efeitos financeiros a contar de 1º de fevereiro de 2007, esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

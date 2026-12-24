@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 540, de 28 de maio de 2008
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO Nº 540 de 28/05/2008
 
 Ementa:
@@ -32,5 +30,3 @@ DECRETO LEGISLATIVO:
 PODER PÚBLICO, PRESTADORES DE SERVIÇOS E PROFISSIONAIS DA SAÚDE Representação Membro Efetivo Membros Suplentes Conselho de Secretários Municipais de Saúde Maria Adriana Moreira Romina Alves de Brito Antônio Ramos de Carvalho Secretaria Municipal de Saúde de Manaus ------- Eunice Alves Mascarenhas
 
 **Art. 2º** - Este Decreto Legislativo entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

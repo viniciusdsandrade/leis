@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.782, de 26 de setembro de 2007
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 LEI N° 1782, DE 26 DE SETEMBRO DE 2007.
 
 Matéria vetada pelo Governador do Estado e mantido o texto pela Assembléia Le gislativa, do Projeto de Lei que "Revoga as alíneas "a" e "b" inciso I da Tabela I, da Lei n° 301, de 21 de dezembro de 1990".

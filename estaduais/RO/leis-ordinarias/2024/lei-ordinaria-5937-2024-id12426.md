@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 237 Disponibilização: 17/12/2024 Publicação: 17/12/2024
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.937, DE 17 DE DEZEMBRO DE 2024. Autoriza o Poder Executivo a abrir crédito adicional suplementar por anulação, até o valor de R$ 10.000.000,00, em favor da unidade orçamentária Secretaria de Estado de Obras e Serviços Públicos - Seosp.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -44,7 +42,3 @@ CRÉDITO ADICIONAL SUPLEMENTAR POR ANULAÇÃO SUPLEMENTA
 PROMOVER O 27.001.17.512.2130.1497 DESENVOLVIMENTO DO 339039 1.501.0 50.000,00 PAC 1 E 2 339039 1.501.1 49.291,40 449051 1.501.1 2.802.500,01 449051 1.501.0 7.098.208,59
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 17/12/2024, às 15:43, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0055732805 e o código CRC 36303C26.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.007423/2024-39 SEI nº 0055732805

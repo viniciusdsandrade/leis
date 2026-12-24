@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 485, de 15 de abril de 2011
 
-PODER LEGISLATIVO
-
 RESOLUÇÃO LEGISLATIVA Nº 485/2011 de 15/04/2011
 
 Ementa: INSTITUI a Frente Parlamentar Estadual de Apoio às Micro e Pequenas Empresas e aos Empreendedores Individuais do Amazonas - FREMPEEI/AM.

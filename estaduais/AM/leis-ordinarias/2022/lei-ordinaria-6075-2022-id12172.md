@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.075, de 01 de dezembro de 2022
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.075, DE 1º DE DEZEMBRO DE 2022.
 
 CRIA cargos nas assessorias dos Juízes Auxiliares da Presidência, Vice-presidência e da Corregedoria-Geral de Justiça, na estrutura de cargos, carreira e salários dos servidores e serventuários do Poder Judiciário do Estado do Amazonas.
@@ -46,5 +44,3 @@ Lei nº 3.226, de 4 de março de 2008.
 **Art. 4º** As despesas decorrentes da aplicação desta Lei correrão à conta das dotações orçamentárias do Tribunal de Justiça do Estado do Amazonas.
 
 **Art. 5º** Esta Lei entra em vigor na data de sua publicação, com efeitos a contar em 1º de janeiro de 2023.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

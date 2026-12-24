@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 231 Disponibilização: 30/11/2020 Publicação: 27/11/2020
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 4.890, DE 27 DE NOVEMBRO DE 2020. Altera e acresce dispositivos à Lei n° 4.535, de 17 de julho de 2019.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte Lei:
@@ -53,18 +51,10 @@ Rondônia - FETERO
 
 **Art. 3°.** Esta Lei entra em vigor na data de sua publicação.
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=16693660&infra\_s… 1/2
-
 Palácio do Governo do Estado de Rondônia, em 27 de novembro de 2020, 133° da República.
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 27/11/2020, às 16:43, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 27/11/2020, às 16:43, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do
 
 Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0014902219 e o código CRC FE8E9A5C.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.398849/2020-67 SEI nº 0014902219
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=16693660&infra\_s… 2/2

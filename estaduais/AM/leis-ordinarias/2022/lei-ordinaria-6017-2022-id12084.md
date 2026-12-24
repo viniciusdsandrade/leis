@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.017, de 28 de julho de 2022
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.017, DE 28 DE JULHO DE 2022.
 
 DISPÕE sobre a capacitação em noções básicas de primeiros socorros de professores e funcionários de estabelecimentos de ensino público de educação básica.
@@ -38,5 +36,3 @@ DECRETA:
 **Art. 4º** O Poder Executivo poderá regulamentar os critérios para a implementação dos cursos de primeiros socorros previstos nesta Lei.
 
 **Art. 5º** Esta Lei entra em vigor após decorridos 180 (cento e oitenta) dias de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

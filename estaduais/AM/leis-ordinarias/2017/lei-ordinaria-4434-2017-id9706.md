@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.434, de 12 de janeiro de 2017
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.434, DE 12/1/2017
 
 DISPÕE sobre a possibilidade da doação para as Prefeituras Municipais e às entidades beneficentes, dos veículos de propriedade do Executivo que estão sendo substituídos por outros, ou aqueles que não são mais utilizados.
@@ -30,5 +28,3 @@ D E C R ET A :
 **Art. 2.º** O Poder Executivo regulamentará a presente Lei no que couber.
 
 **Art. 3.º** Esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444, CNPJ: 04.530.820/0001-46 www.aleam.gov.br

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.790, de 27 de julho de 2012
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3790 de 27/07/2012
 
 DISPÕE sobre a implantação, em todos os espaços públicos e privados, de placa indicativa com a seguinte informação: “Antes da prática de qualquer atividade física consulte um profissional de educação física. CREF 8."
@@ -26,5 +24,3 @@ DISPÕE sobre a implantação, em todos os espaços públicos e privados, de pla
 **Art. 2º** - Os responsáveis pelos espaços terão um prazo de 60 dias da data da publicação desta lei para afixar as placas, sob pena de multa de 100 UFIR's.
 
 **Art. 3º** - Esta lei entrará em vigor na data da sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

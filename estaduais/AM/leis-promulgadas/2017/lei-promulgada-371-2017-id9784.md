@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 371, de 05 de maio de 2017
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI PROMULGADA N. 371, DE 5 DE MAIO DE 2017.
 
 DISPÕE da obrigatoriedade na identificação funcional do policial civil e militar para seu ingresso nas dependências bancárias no Estado do Amazonas.
@@ -28,5 +26,3 @@ LEI PROMULGADA:
 **Art. 2.º** Esta obrigatoriedade se dará quando o policial estiver portando arma de fogo, mesmo quando fardado ou uniformizado.
 
 **Art. 3.º** Esta Lei entra em vigor 30 (trinta) dias após sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444, CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

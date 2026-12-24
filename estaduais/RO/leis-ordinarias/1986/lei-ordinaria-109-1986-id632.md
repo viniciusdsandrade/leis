@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 JUNHO DE 1986.
 
 LEI Nº DE 13 DE Institui o "Dia Estadual do Cacau' e a "Festa do Cacau'

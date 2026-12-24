@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.014, de 24 de março de 2014
 
-PODER LEGISLATIVO
-
 LEI Nº 4014 de 24/03/2014
 
 DISPÕE sobre a consolidação do Plano de Cargos, Carreiras e Remuneração dos servidores da Procuradoria-Geral do Estado do Amazonas, e dá outras providências.

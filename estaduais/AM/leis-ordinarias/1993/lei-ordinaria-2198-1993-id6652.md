@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.198, de 26 de abril de 1993
 
-PODER LEGISLATIVO
-
 LEI Nº 2198 de 26/04/1993
 
 DISPÕE sobre o Sistema Estadual de Defesa

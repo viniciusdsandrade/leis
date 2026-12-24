@@ -35,8 +35,6 @@ O GOVERNADOR DO ESTADO DO PIAUÍ , Faço saber que o Poder Legislativo decreta e
 
 **§ 2º** Em relação às demais funções do Anexo X desta Lei, não listadas no §1º, em que haja servidor em exercício na data de 14 de maio de 2025 sem comprovação do requisito de escolaridade exigido, fica prorrogado o prazo para sua apresentação até 1º de janeiro
 
-LEI COMPLEMENTAR 314 (018457297) SEI 00010.006874/2025-18 / pg. 1
-
 **Art. 2º** Esta Lei Complementar entra em vigor na data de sua publicação.
 
 PALÁCIO DE KARNAK, em Teresina (PI), 02 de junho de 2025.
@@ -44,9 +42,3 @@ PALÁCIO DE KARNAK, em Teresina (PI), 02 de junho de 2025.
 (assinado eletronicamente) RAFAEL TAJRA FONTELES Governador do Estado do Piauí
 
 (assinado eletronicamente) IVANOVICK FEITOSA DIAS PINHEIRO Secretário de Governo Documento assinado eletronicamente por RAFAEL TAJRA FONTELES, Governador do Estado do Piauí, em 07/06/2025, às 08:54, conforme horário oficial de Brasília, com fundamento no Cap. III, Art. 14 do Decreto Estadual nº 18.142, de 28 de fevereiro de 2019.
-
-A autenticidade deste documento pode ser conferida no site https://sei.pi.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código verificador 018457297 e o código CRC 830C0929.
-
-Referência: Caso responda este Documento, indicar expressamente o Processo nº SEI nº 018457297 00010.006874/2025-18
-
-LEI COMPLEMENTAR 314 (018457297) SEI 00010.006874/2025-18 / pg. 2

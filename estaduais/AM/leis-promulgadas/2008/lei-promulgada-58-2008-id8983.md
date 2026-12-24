@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 58, de 19 de dezembro de 2008
 
-PODER LEGISLATIVO
-
 LEI PROMULGADA Nº 58 de 19/12/2008
 
 INSTITUI no Estado do Amazonas a obrigatoriedade de cobertura de seguro de acidentes pessoais coletivos em eventos artísticos, desportivos, culturais e recreativos com renda resultante de cobrança de ingressos e dá outras providências.

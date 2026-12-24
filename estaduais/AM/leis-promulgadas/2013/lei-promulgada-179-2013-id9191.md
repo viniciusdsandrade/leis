@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 179, de 26 de dezembro de 2013
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI PROMULGADA Nº 179 de 26/12/2013
 
 DISPÕE sobre a contratação de homens e mulheres com idade superior a trinta e cinco anos pelas empresas instaladas no Estado do Amazonas.
@@ -32,5 +30,3 @@ LEI PROMULGADA:
 **Art. 3.º** As empresas terão prazo de 01 (um) ano para se adequarem a esta Lei.
 
 **Art. 4.º** Esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

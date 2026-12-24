@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.865, de 09 de setembro de 1988
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 1865 de 09/09/1988
 
 AUTORIZA o Poder Executivo a contrair financiamento junto a Fundo de Apoio ao Desenvolvimento Social-FAS, organismo da Caixa Econômica Federal.
@@ -34,5 +32,3 @@ II - Incluir, nos orçamentos dos exercícios seguintes as dotações que se fa�
 III - Firmar os contratos, aditivos e outros instrumentos públicos e particulares, necessários à obtenção do empréstimo e as outorgadas garantias de que trata a presente Lei.
 
 **Art. 5º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

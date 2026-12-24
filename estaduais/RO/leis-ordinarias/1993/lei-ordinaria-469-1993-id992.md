@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 469, de 12 de abril de 1993
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 LEI NQ 469, DE 12 DE ABRIL DE 1993.
 
 Matéria vetada pelo Governador do Estado e mantida pela Assembléia Legislativa, do Projeto de Lei que Assegura,\_aos Professores Hora-Aula do Estado, o direito previdenciario, pelo Instituto de Previdência dos Servidores Públicos do Estado de Rondônia - IPERON".

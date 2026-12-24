@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.035, de 09 de janeiro de 2002
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEIN0 1035, DE 9 DE JANEIRO DE 2002.
 
 Extingue a Área de Proteção Ambiental do Lago do Cuniã, criada no Município de Porto Velho, através do Decreto n° 4251, de 24 de junho de 1989.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.727, de 07 de novembro de 1985
 
-PODER LEGISLATIVO
-
 LEI Nº 1727 de 07/11/1985
 
 DISPÕE sobre o Quadro de Pessoal Administrativo Estatutário da Procuradoria Geral de Justiça e dá outras providências.

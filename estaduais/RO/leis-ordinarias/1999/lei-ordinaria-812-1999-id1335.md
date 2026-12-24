@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 812, de 25 de junho de 1999
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 812 , DE 25 DE junho DE 1999.
 
 Denomina Delegado JOSÉ ELIAS SANTOS DE SOUZA, o prédio da Quinta Delegacia de Polícia em Porto Velho.

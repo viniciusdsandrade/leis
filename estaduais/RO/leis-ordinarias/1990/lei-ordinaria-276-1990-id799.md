@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 276, de 18 de abril de 1990
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI NQ 276 , DE 18 DE ABRIL DE 1990
 
 Dá nova redação aos arti\_ gos 1° e 2° da Lei n° 50, de 31 de julho de 1985, e dá outras provjL dências.

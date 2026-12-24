@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 82, de 13 de maio de 2010
 
-PODER LEGISLATIVO
-
 LEI PROMULGADA Nº 82 de 13/05/2010
 
 CRIA o Fundo de apoio ao Registro Civil das Pessoas Naturais do Amazonas, dispõe sobre a forma de indenização dos atos gratuitos e dá outras providências. Revogada pela Lei n. 3.929, publicada no D.O.E. n. 32.637 de 11.09.13.

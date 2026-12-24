@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 310, de 23 de dezembro de 2015
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI PROMULGADA Nº 310 de 23/12/2015
 
 ACRESCENTA parágrafos ao artigo 19 da Lei n. 2.923, de 27 de outubro de 2004, e dá outras providências.
@@ -30,5 +28,3 @@ LEI PROMULGADA:
 **§2.º** A isenção de que trata o §1.º aplica-se somente quando ocorrer a realização de transferência ao mesmo proprietário dos animais transportados, ou oriundo de arrendamento.”
 
 **Art. 2.º** Esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

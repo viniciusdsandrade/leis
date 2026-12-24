@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.806, de 24 de setembro de 2012
 
-PODER LEGISLATIVO
-
 LEI Nº 3806 de 24/09/2012
 
 ALTERA, na forma que especifica, a remuneração dos Servidores da Administração Direta, Fundações e Autarquias do Governo do Estado do Amazonas, integrantes do Plano de Cargos, Carreiras e Remuneração objeto da Lei n. 3.510, de 21 de maio de 2010.

@@ -58,7 +58,3 @@ QUADRO DE CARGOS COMISSIONADOS DO PJRO CONSOLIDADO ALTERA O ANEXO V, QUADRO II, 
 (\*) Republicação da Lei Complementar n° 1.256, de 29 de novembro de 2024, por ter constado incorreção, quanto ao original, na Edição n° 225.1 do Diário Oficial do Estado, de 2 de dezembro de 2024.
 
 Documento assinado eletronicamente por Sérgio Gonçalves da Silva, Vice Governador, em 05/12/2024, às 14:54, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0055373087 e o código CRC CEA08A3B.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0005.005920/2024-50 SEI nº 0055373087

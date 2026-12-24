@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 208 Disponibilização: 06/11/2023 Publicação: 06/11/2023
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.637, DE 6 DE NOVEMBRO DE 2023. Proíbe a telemedicina para questões envolvendo o aborto (teleaborto), no estado de Rondônia, e dá outras providências.
 
 O VICE-GOVERNADOR, no exercício do cargo de GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -50,7 +48,3 @@ SÉRGIO GONÇALVES DA SILVA
 Governador em exercício
 
 Documento assinado eletronicamente por Sérgio Gonçalves da Silva, Vice Governador, em 06/11/2023, às 14:46, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0043148106 e o código CRC 4CB6462A.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.005104/2023-65 SEI nº 0043148106

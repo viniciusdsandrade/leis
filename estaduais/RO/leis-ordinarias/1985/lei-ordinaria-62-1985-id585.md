@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° DE 14 DE NOVEMBRO DE 1.985.
 
 Autoriza o Poder Executivo a criar uma Escola Técnica de Mi neração, no Município de Arique mes.

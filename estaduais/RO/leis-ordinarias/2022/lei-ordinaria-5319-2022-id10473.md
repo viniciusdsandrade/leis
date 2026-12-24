@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 59 Disponibilização: 01/04/2022 Publicação: 31/03/2022
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.319, DE 31 DE MARÇO DE 2022.
 
 Dispõe sobre a reposição salarial aos servidores ativos e inativos do Tribunal de Contas do Estado de Rondônia, com vista a recompor as perdas inflacionárias e dá outras providências.
@@ -40,11 +38,3 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa de
 Palácio do Governo do Estado de Rondônia, em 31 de março de 2022, 134° da República.
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 31/03/2022, às 17:52, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=27772802&in… 1/2
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0027738882 e o código CRC FFF4AA0D.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.068369/2022-93 SEI nº 0027738882
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=27772802&in… 2/2

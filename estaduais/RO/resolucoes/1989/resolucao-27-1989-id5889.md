@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução nº 27, de 27 de junho de 1989
 
-ESTADO DE RONDÔNIA
-
 Assembléia Legislativa
 
 RESOLUÇÃO NQ 27

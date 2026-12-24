@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 12 Disponibilização: 19/01/2024 Publicação: 18/01/2024
 
-GOVERNADORIA - CASA CIVIL
-
 LEI COMPLEMENTAR N° 1.218, DE 18 DE JANEIRO DE 2024. Altera a Lei Complementar n° 1.023, de 6 de junho de 2019, que “Dispõe sobre o Plano de Carreiras, Cargos e Remunerações, o Quadro de Pessoal dos Servidores do Tribunal de Contas do Estado de Rondônia e dá outras providências”, a Lei Complementar n° 1.024, de 6 de junho de 2019, que “Dispõe sobre a Estrutura Organizacional do Tribunal de Contas do Estado de Rondônia e dá outras providências”.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei Complementar:
@@ -1516,7 +1514,3 @@ BASE DE DENOMINAÇÃO DEFINIÇÃO OBSERVAÇÕES CONCESSÃO
 Concedido na forma Visa subsidiar despesas Auxílio-Creche e da Lei Complementar Depende de assistenciais na primeira infância Educação n. 912, de 12 de Regulamentação e com educação. dezembro de 2016 Concedido na forma Destinado a subsidiar despesas e da Lei Complementar Depende de Auxílio-Funeral gastos com o funeral de agentes n. 912, de 12 de Regulamentação públicos ativos. dezembro de 2016 Devida ao servidor não ocupante Reajustável na mesma de cargo em comissão ou função data e índices Gratificação de gratificada, lotado e em exercício concedidos aos Atividade em Folha exclusivo na unidade competente R$ 2.000,00 servidores do Tribunal. de Pagamento pelo processamento e gerenciamento das folhas de Dispensa pagamento do Tribunal de Contas. regulamentação ”(NR)
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 18/01/2024, às 18:36, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0045266212 e o código CRC 7A2374EC.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0005.000193/2024-34 SEI nº 0045266212

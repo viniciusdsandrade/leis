@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 4C "•••
 
-GOVERNO DO ESTADO DE RONDÔNIA
-
 LEI N2 660 , DE 25 DE JUNHO DE 1996
 
 Declara de utilidade pública a Associação Beneficente J.R. Aragão, com sede na cidade de Porto Velho.

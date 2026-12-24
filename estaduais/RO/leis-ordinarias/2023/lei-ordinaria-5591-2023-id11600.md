@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 5.591, de 04 de agosto de 2023
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.591, DE 4 DE AGOSTO DE 2023.
 
 Acresce dispositivo à Lei n° 5.527, de 6 de janeiro de 2023.
@@ -28,12 +26,6 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa de
 Palácio do Governo do Estado de Rondônia, em 4 de agosto de 2023, 135° da República.
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
-
-verificador 0040306590 e o código CRC 8FEF1EC4.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.069164/2022-78 SEI nº 0040306590
-
-Lei N° 5.591, DE 4 DE AGOSTO DE 2023. (0040306590) SEI 0035.069164/2022-78 / pg. 1
 
 GOVERNO DO ESTADO DE RONDÔNIA Casa Civil - CASA CIVIL
 
@@ -61,8 +53,6 @@ Edvaldo Neves PATRIOTA
 
 BANCADA DO Ribeiro do Sinpol PATRIOTA PARTIDO (Membro) R$ 15.383.508,32
 
-Adendo 0040595497 SEI 0035.069164/2022-78 / pg. 2
-
 PATRIOTA Marcelo Cruz PATRIOTA (Membro)
 
 Luizinho Goebel PSC
@@ -76,9 +66,3 @@ Alex Redano REPUBLICANOS
 Luis do Hospital MDB
 
 BLOCO PARLAMENTAR Jean MDB R$ 15.383.508,32 "UNIDOS POR Oliveira(Membro) RONDÔNIA" Alan Queiroz(Vice- PODEMOS líder) ”(NR)
-
-verificador 0040595497 e o código CRC 544A02F7.
-
-Referência: Caso responda este(a) Adendo, indicar expressamente o Processo nº 0035.069164/2022-78 SEI nº 0040595497
-
-Adendo 0040595497 SEI 0035.069164/2022-78 / pg. 3

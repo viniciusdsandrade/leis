@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.773, de 21 de junho de 2012
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3773 de 21/06/2012
 
 CONCEDE dispensa do pagamento da diferença do ICMS e das contribuições financeiras devidos pelas indústrias que optarem pelo tratamento tributário da
@@ -28,5 +26,3 @@ art. 50 da Lei n. 2.826, de 29 de setembro de 2003, devidos pelas sociedades emp
 **Art. 2º** - Fica o Poder Executivo autorizado a expedir normas regulamentares para a obtenção do benefício de que trata esta Lei.
 
 **Art. 3º** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 96 Disponibilização: 22/05/2020 Publicação: 21/05/2020
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 4.778 DE 21 DE MAIO DE 2020.
 
 Autoriza o Poder Executivo a abrir Crédito Adicional Suplementar por Anulação, até o valor de R$ 10.000.000,00, em favor da Unidade Orçamentária Fundo Estadual de Saúde - FES.
@@ -45,8 +43,6 @@ FORTALECER A ESTRUTURA DO PODER 01.001.01.122.1006.2406 4490 0100 6.500.000,00 L
 
 POTENCIALIZAR A GESTÃO DE TECNOLOGIA 01.001.01.126.1006.2405 3390 0100 2.500.000,00 DA INFORMAÇÃO E COMUNICAÇÃO
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=13109652&in… 1/2
-
 ## ANEXO II
 
 CRÉDITO ADICIONAL SUPLEMENTAR POR ANULAÇÃO SUPLEMENTA
@@ -59,10 +55,4 @@ APOIAR ENTIDADES PÚBLICAS E PRIVADAS 17.012.10.301.2084.0253 3350 0100 5.000.00
 
 4450 0100 2.000.000,00
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 21/05/2020, às 20:22, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0011660137 e o código CRC EE88C0C8.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.197476/2020-17 SEI nº 0011660137
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=13109652&in… 2/2
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 21/05/2020, às 20:22, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.

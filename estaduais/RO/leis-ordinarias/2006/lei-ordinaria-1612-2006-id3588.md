@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.612, de 24 de abril de 2006
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 LEI N° 1612, DE 24 DE ABRIL DE 2006.
 
 Matéria vetada pelo Governador do Estado e mantido o texto pelaAssembléia Legislativa, do Proje to de Lei que "Dispõe sobre a obrigatoriedade de disponibilizar na internet, informações relativas aos atos, contratos e licitações, no âmbito do Poder Público do Estado de Rondônia".

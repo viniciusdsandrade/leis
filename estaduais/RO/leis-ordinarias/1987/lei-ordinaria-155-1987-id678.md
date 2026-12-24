@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 155, de 03 de julho de 1987
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 IEE N2 155 DE 03 DE JUNHO DE 1987
 
 Altera o Art. 2^ da Lei n^ 67 de 14.11.1985, que dispõe sobre a criação de Delegacias Regionais de Ensino.

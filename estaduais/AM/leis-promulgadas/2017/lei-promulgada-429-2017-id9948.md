@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 429, de 28 de agosto de 2017
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI PROMULGADA N. 429, DE 27 DE SETEMBRO DE 2017.
 
 DISPÕE sobre a dispensa de pagamento das despesas com a realização de funeral à pessoa que tiver doado seus órgãos ou tecidos corporais para fins de transplante médico, e dá outras providências.
@@ -42,5 +40,3 @@ LEI PROMULGADA:
 **Art. 5.º** O Poder Executivo Estadual disponibilizará na Secretaria de Estado da Assistência Social e Cidadania - SEAS, através do Fundo de Assistência Social do Estado do Amazonas os recursos necessários ao cumprimento desta Lei, a qual produzirá seus efeitos financeiros a partir do exercício subsequente ao de sua publicação.
 
 **Art. 6.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444, CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.028, de 02 de setembro de 2024
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.028, DE 2 DE SETEMBRO DE 2024.
 
 DECLARA a Utilidade Pública da Associação dos Moradores do Bairro do Morro da Liberdade – A.M.B.M.I.
@@ -28,5 +26,3 @@ DECRETA:
 **Parágrafo único.** A Utilidade Pública prevista no caput deste artigo aplica-se, no que couber, no âmbito do Estado do Amazonas, ficando o Poder Executivo responsável pelas providências necessárias ao cumprimento da presente Lei.
 
 **Art. 2º** Esta Lei entra em vigor na data da sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

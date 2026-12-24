@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 237, de 14 de junho de 1995
 
-PODER LEGISLATIVO
-
 RESOLUÇÃO LEGISLATIVA Nº 237/1995 de 14/06/1995
 
 Ementa: CONCEDE abono aos servidores da Assembléia Legislativa do Estado do Amazonas e dá outras providências. (Referente ao mês de maio)

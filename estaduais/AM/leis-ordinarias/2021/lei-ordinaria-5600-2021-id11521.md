@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.600, de 29 de setembro de 2021
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.600, DE 29 DE SETEMBRO DE 2021.
 
 DISPÕE sobre o ajuste das faturas de energia elétrica durante o Plano de Contingência da Secretaria de Estado da Saúde (SUSAM) relacionado ao novo coronavírus (COVID-l9).
@@ -33,5 +31,3 @@ II – para contas de água que não ultrapassem 25 metros cúbicos.
 **Art. 2º** O descumprimento do disposto na presente Lei ensejará a aplicação de multas, nos termos do Código de Defesa do Consumidor, pelos órgãos responsáveis pela fiscalização, em especial, o Programa de Proteção e Defesa do Consumidor do Estado do Amazonas (PROCON/AM).
 
 **Art. 3º** Esta Lei entra em vigor na data de sua publicação, com vigência vinculada à duração do Plano de Contingência adotado pela Secretaria de Estado da Saúde do Estado do Amazonas em decorrência da pandemia do coronavírus (COVID-19).
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.277, de 26 de dezembro de 2024
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.277, DE 26 DE DEZEMBRO DE 2024. INSTITUI, no Calendário Oficial de Eventos do Estado do Amazonas, o Dia Estadual de Enfrentamento à Violência Política contra as Mulheres.
 
 A ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
@@ -24,5 +22,3 @@ DECRETA:
 **Art. 1º** Fica instituído, no Estado do Amazonas, o Dia Estadual de Enfrentamento à Violência Política contra as Mulheres, a ser comemorado, anualmente, no dia 14 de março.
 
 **Art. 2º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

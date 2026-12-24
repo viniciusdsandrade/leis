@@ -42,7 +42,7 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa de
 
 **Art. 8º.** O Governo do Estado de Rondônia poderá reverter o percentual do valor arrecadado com multas para o custeio de programas e ações de prevenção e conscientização sobre este tema.
 
-**Art. 9º.** O Poder Executivo regulamentará esta Lei no prazo de 60 (sessenta) dias, contados da data de sua publicação. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=4725916&infr… 1/2
+**Art. 9º.** O Poder Executivo regulamentará esta Lei no prazo de 60 (sessenta) dias, contados da data de sua publicação.
 
 **Art. 10.** Esta Lei entra em vigor na data de sua publicação.
 
@@ -51,9 +51,3 @@ Palácio do Governo do Estado de Rondônia, em 19 de dezembro de 2018, 131º da 
 DANIEL PEREIRA Governador
 
 Documento assinado eletronicamente por Daniel Pereira, Governador, em 19/12/2018, às 14:05, conforme horário oficial de Brasília, com fundamento no caput III, art. 12 do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site h p://sei.sistemas.ro.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código verificador 4121913 e o código CRC 3752E93C.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.466419/2018-18 SEI nº 4121913
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=4725916&infr… 2/2

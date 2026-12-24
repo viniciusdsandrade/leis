@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.665, de 22 de dezembro de 2023
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.665, DE 22 DE DEZEMBRO DE 2023.
 
 DISPÕE sobre a exibição ostensiva de informação ao consumidor cliente de instituição financeira para a prevenção de fraude em caixa eletrônico no âmbito do Estado do Amazonas.
@@ -38,5 +36,3 @@ DECRETA:
 **§ 3º** Caberão aos órgãos de proteção e orientação do consumidor do Estado do Amazonas a fiscalização para o cumprimento das disposições e a aplicação da penalidade de multa prevista neste artigo.
 
 **Art. 4º** Os estabelecimentos referidos nesta Lei terão o prazo de 90 (noventa) dias da data de sua publicação, para observar as determinações nela dispostas.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 234, de 08 de maio de 1995
 
-PODER LEGISLATIVO
-
 RESOLUÇÃO LEGISLATIVA Nº 234/1995 de 08/05/1995
 
 Ementa: ACRESCE o inciso XI ao artigo 36, e um inciso ao parágrafo único do mesmo artigo da Resolução Legislativa nº 181, de 13 de dezembro de 1991, que dispõe sobre o Regimento Interno da Assembléia Legislativa do Estado do Amazonas e dá outras providências.

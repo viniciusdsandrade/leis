@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.749, de 09 de maio de 2012
 
-PODER LEGISLATIVO
-
 LEI Nº 3749 de 09/05/2012
 
 AUTORIZA o Chefe do Poder Executivo a incluir no Plano Plurianual - PPA 2012/2015, programa e ação para o Fundo Especial da Defensoria Pública do Estado do Amazonas e a abrir crédito adicional especial no Orçamento Fiscal vigente da Administração Indireta, que especifica.

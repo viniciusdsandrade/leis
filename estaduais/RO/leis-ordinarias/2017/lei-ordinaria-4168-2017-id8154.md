@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 4.168, de 07 de novembro de 2017
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEIN. 4.168, DE 7 DE NOVEMBRO DE 2017.
 
 Altera o artigo 3° da Lei n° 3.961, de 21 de dezembro de 2016.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 26, de 29 de dezembro de 2000
 
-PODER LEGISLATIVO
-
 LEI COMPLEMENTAR Nº 26/2000 de 29/12/2000
 
 Ementa: ALTERA dispositivos da Lei Complementar nº 19, de 29 de dezembro de 1997 (Código Tributário do Estado do Amazonas), e dá outras providências.

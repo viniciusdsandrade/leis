@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.062, de 05 de agosto de 1991
 
-PODER LEGISLATIVO
-
 LEI Nº 2062 de 05/08/1991
 
 DISPÕE sobre as Diretrizes Orçamentárias para os exercícios de 1992, 1993 e 1994.

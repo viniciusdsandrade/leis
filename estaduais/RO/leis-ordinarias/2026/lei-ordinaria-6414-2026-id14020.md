@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 97 Disponibilização: 22/05/2026 Publicação: 21/05/2026
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI N° 6.414, DE 21 DE MAIO DE 2026.
 
 Institui a Política Estadual para Desenvolvimento do Paradesporto.
@@ -49,11 +47,7 @@ VIII - investir em instalações, equipamentos e equipe multidisciplinar de trei
 
 IX - realizar conferências estaduais voltadas à discussão do paradesporto; e
 
-X - desenvolver planos decenais para o paradesporto, com audiências públicas da
-
-Lei N° 6.414, DE 21 DE MAIO DE 2026. (72297418) SEI 0005.002516/2026-96 / pg. 1
-
-comunidade.
+X - desenvolver planos decenais para o paradesporto, com audiências públicas da comunidade.
 
 **Art. 5°** Tem-se como público alvo toda e qualquer pessoa com deficiência, assim considerada, competindo ao Poder Executivo regulamentar e estabelecer, anualmente, os projetos e atividades esportivas, paralímpicas ou não paralímpicas, a serem desenvolvidos no ano corrente.
 
@@ -70,9 +64,3 @@ Rondônia, 21 de maio de 2026; 205° da Independência e 138° da República.
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 21/05/2026, às 21:49, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 72297418 e o código CRC E8E823AC.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.002516/2026-96 SEI nº 72297418
-
-Lei N° 6.414, DE 21 DE MAIO DE 2026. (72297418) SEI 0005.002516/2026-96 / pg. 2

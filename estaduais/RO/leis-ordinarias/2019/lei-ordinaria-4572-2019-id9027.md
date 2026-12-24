@@ -39,8 +39,6 @@ DEFENSORIA PÚBLICA 4.177.149,0¾ęŚš DO ESTADO DE RONDÔNIA - FUNDEP MANTER A
 
 30.011.03.122.2046.2182 DEFENSORIA PÚBLICA 100.000,00 3391
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=8650854&infr.…. 1/2
-
 177.149,04
 
 CAPACITAR DE FORMA 30.-11.03.128.2046.2108 CONTINUADA OS MEMBROS, OS SERVIDORES E OS ESTAGIARIOS DA DEFENSORIA PUBLICA APARELHAR AS UNIDADES DA
@@ -59,4 +57,4 @@ SUPLEMENTA Fonte de
 
 DEFENSORIA PÚBLICA DO 4.177.149,04 ESTADO DE RONDÔNIA - FUNDEP IMPLANTAR NÚCLEOS DE 30.011.03.422.2046.1098 4591
 
-4.177.149,04 ATENDIMENTO R$ 4.177.149,04 TOTAL Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em sei! 30/08/2019, às 14:34, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto n° 21.794, de 5 Abril de 2017. A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 7604796 e o código CRC 47603468. SEl n° 7604796 Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0035.346252/2019-01 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=8650854&infr... 2/2
+4.177.149,04 ATENDIMENTO R$ 4.177.149,04 TOTAL Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em sei! 30/08/2019, às 14:34, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto n° 21.794, de 5 Abril de 2017.  SEl n° 7604796 Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0035.346252/2019-01

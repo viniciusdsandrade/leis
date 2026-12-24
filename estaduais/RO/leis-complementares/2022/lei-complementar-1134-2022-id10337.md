@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 7 Disponibilização: 13/01/2022 Publicação: 12/01/2022
 
-GOVERNADORIA - CASA CIVIL
-
 LEI COMPLEMENTAR N° 1.134, DE 12 DE JANEIRO DE 2022.
 
 Institui, no âmbito do estado de Rondônia, a Estância Turística Guaporé, formada pelos municípios de Cabixi e de Pimenteiras do Oeste.
@@ -53,8 +51,6 @@ IV - obras inclusas no Patrimônio Histórico e Cultural de âmbito municipal, e
 
 V - museus e fortificações.
 
-https://sei.sistemas.ro.gov.br/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25884155&infra\_… 1/2
-
 **Art. 4°** Fica o Poder Executivo autorizado a firmar parcerias com universidades, entidades do terceiro setor e com a iniciativa privada a fim de apoiar as atividades da Estância Turística Guaporé.
 
 **Parágrafo único.** Ficam reconhecidas como atividades integrantes do disposto no caput deste artigo, todas aquelas de cunho turístico que envolvam um ou mais municípios relacionados na presente Lei Complementar e que atendam ao disposto em seu artigo 2°.
@@ -68,9 +64,3 @@ Palácio do Governo do Estado de Rondônia, em 12 de janeiro de 2022, 134° da R
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 12/01/2022, às 23:23, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0023343113 e o código CRC 5558AB83.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0005.606067/2021-45 SEI nº 0023343113
-
-https://sei.sistemas.ro.gov.br/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25884155&infra\_… 2/2

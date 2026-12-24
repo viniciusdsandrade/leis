@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.109, de 27 de dezembro de 2006
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3109 de 27/12/2006
 
 ALTERA o Anexo II da Lei n° 3.013, de 14 de dezembro de 2005, e dá outras providências.
@@ -26,5 +24,3 @@ ALTERA o Anexo II da Lei n° 3.013, de 14 de dezembro de 2005, e dá outras prov
 **§ 2º** - Ficam mantidas as referências e os quantitativos dos cargos citados no § 1º deste artigo.
 
 **Art. 2º** - Esta lei entrará em vigor a partir de 1º de janeiro de 2007, revogadas as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

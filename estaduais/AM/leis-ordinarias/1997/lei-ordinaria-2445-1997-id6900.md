@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.445, de 09 de julho de 1997
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2445 de 09/07/1997
 
 AUTORIZA o Chefe do Poder Executivo a ABRIR Crédito Adicional Especial, no valor de R$ 2.670.000,00 no Programa de Trabalho da Superintendência de Urbanização e Habitação do Estado do Amazonas.
@@ -26,5 +24,3 @@ AUTORIZA o Chefe do Poder Executivo a ABRIR Crédito Adicional Especial, no valo
 **Art. 2º** - O crédito de que trata o artigo anterior é compensado pela Fonte -01- Diretamente Arrecadados, à conta do Excesso de Arrecadação Presumível.
 
 **Art. 3º** - Esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 658, de 11 de junho de 1996
 
-GOVERNO DO ESTADO DE RONDÔNIA
-
 LEIN0 658, DE 11 DE JUNHO DE 1996.
 
 Autoriza o Poder Executivo a prorrogar o prazo para pagamento do Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre Prestação de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação - ICMS, como também a reduzir a alíquota de juros e multas sobre aqueles que se encontram inscritos na dívida ativa do Estado.

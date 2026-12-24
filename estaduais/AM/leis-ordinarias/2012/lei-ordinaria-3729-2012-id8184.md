@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.729, de 27 de março de 2012
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3729 de 27/03/2012
 
 DECLARA o Município de Parintins “Capital da Cultura e do Folclore” no Estado do Amazonas.
@@ -24,5 +22,3 @@ DECLARA o Município de Parintins “Capital da Cultura e do Folclore” no Esta
 **Art. 2°** - O Governador do Estado do Amazonas através de suas ações, fomentará a divulgação, promoção e apoio à realização do FESTIVAL FOLCLORE DE PARINTINS, bem como a divulgação e difusão da cultura local, constantes do calendário oficial de eventos do Estado do Amazonas.
 
 **Art. 3°** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrario.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

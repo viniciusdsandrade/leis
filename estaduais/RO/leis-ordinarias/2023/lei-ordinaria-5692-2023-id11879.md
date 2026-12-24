@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 237 Disponibilização: 19/12/2023 Publicação: 18/12/2023
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.692, DE 18 DE DEZEMBRO DE 2023. Autoriza o Poder Executivo a abrir crédito adicional suplementar por superávit financeiro, até o valor de R$ 73.115.656,55, em favor da unidade orçamentária Fundo Estadual de Saúde - FES.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -38,7 +36,3 @@ CRÉDITO ADICIONAL SUPLEMENTAR POR SUPERÁVIT FINANCEIRO SUPLEMENTA Fonte Códig
 CONVÊNIOS E CONTRATO COM A REDE PRIVADA TOTAL R$ 73.115.656,55
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 18/12/2023, às 16:51, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0044555945 e o código CRC 99B865E9.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.002873/2023-54 SEI nº 0044555945

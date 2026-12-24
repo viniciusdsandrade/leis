@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.934, de 26 de setembro de 2013
 
-PODER LEGISLATIVO
-
 LEI Nº 3934 de 26/09/2013
 
 DISPÕE sobre a Política Estadual de Atenção Integral à Saúde do Homem no Estado do Amazonas.

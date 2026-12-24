@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 246 Disponibilização: 18/12/2020 Publicação: 17/12/2020
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 1.077, DE 17 DE DEZEMBRO DE 2020. Cria temporariamente Cargos de Direção Superior, no âmbito da Secretaria de Estado da Saúde - SESAU.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte Lei:
@@ -43,20 +41,12 @@ TOTAL 17 -
 
 ANEXO II Assistência Médica Intensiva - AMI - subordinada a Secretaria de Estado da Saúde - SESAU
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17116733&infra\_si… 1/2
-
 Assessor Especial II 3 CDS-08
 
 Assessor 5 CDS-07
 
 TOTAL 8 -
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 17/12/2020, às 15:26, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 17/12/2020, às 15:26, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do
 
 Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0015293204 e o código CRC 955A1166.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0036.493692/2020-72 SEI nº 0015293204
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17116733&infra\_si… 2/2

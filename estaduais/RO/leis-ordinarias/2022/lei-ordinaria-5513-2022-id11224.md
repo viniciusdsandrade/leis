@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 243 Disponibilização: 22/12/2022 Publicação: 21/12/2022
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.513, DE 21 DE DEZEMBRO DE 2022. Dispõe sobre a obrigatoriedade dos hospitais, clínicas ou consultórios fornecerem extrato de todos os procedimentos realizados por paciente, no estado de Rondônia, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -42,11 +40,3 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa de
 Palácio do Governo do Estado de Rondônia, em 21 de dezembro de 2022, 135° da República.
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 21/12/2022, às 19:59, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=35092370&in… 1/2
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0034596407 e o código CRC C8982E98.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.072216/2022-41 SEI nº 0034596407
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=35092370&in… 2/2

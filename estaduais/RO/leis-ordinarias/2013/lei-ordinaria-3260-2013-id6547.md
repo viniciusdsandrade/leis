@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 3.260, de 28 de novembro de 2013
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEIN. 3.260 , DE28 DE NOVEMBRO DE 2013.
 
 Institui a Semana do Relacionamento Saudável nas Escolas Estaduais do Estado de Rondônia.

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ASSEMBLEIA LEGISLATIVA
-
 LEI N° 673, DE 22 DE OUTUBRO DE 1996. Dá nova redação a dispositivos da Lei 101, de 14 de maio de 1986, e dá outras providências.
 
 O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RONDÔNIA, Faço saber que a Assembléia Legislativa do Estado de Rondônia decretou, o Governo do Estado de Rondônia sancionou, e eu, Marcos Donadon, Presidente da Assembléia, nos termos do § 7°, do Art. 42, da Constituição Estadual, promulgo a seguinte Lei:

@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 479, de 20 de setembro de 1999
 
-PODER LEGISLATIVO
-
 DECRETO LEGISLATIVO Nº 479 de 20/09/1999
 
 Ementa:

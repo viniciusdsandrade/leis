@@ -16,8 +16,6 @@ baixado_em: 2026-10-15
 
 '10<. de..!fL!~/~ 'M· •••••..••
 
-Assembléia Legislativa do Estado de Rondônia
-
 DECRETO LEGISLATIVO N° 562, DE 5 DE NOVEMBRO DE 2014.
 
 Concede o Título Honorífico de Cidadão do Estado de Rondônia, in memorian, ao Senhor Francisco Chagas de Assis.

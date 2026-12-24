@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 217, de 12 de janeiro de 1994
 
-PODER LEGISLATIVO
-
 RESOLUÇÃO LEGISLATIVA Nº 217/1994 de 12/01/1994
 
 Ementa: REAJUSTA vencimentos e proventos dos Servidores ativos e inativos do Poder Legislativo e dá outras providências.

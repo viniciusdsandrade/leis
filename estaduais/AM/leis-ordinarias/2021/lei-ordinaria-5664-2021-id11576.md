@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.664, de 03 de novembro de 2021
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.664, DE 3 DE NOVEMBRO DE 2021.
 
 DISPÕE sobre a possibilidade do uso de cartões de débito e crédito como meio de pagamento nos Cartórios Extrajudiciais do Estado do Amazonas.
@@ -36,5 +34,3 @@ DECRETA:
 **Art. 3º** A fiscalização do previsto nesta Lei será realizada pelos órgãos públicos nos respectivos âmbitos de atribuições.
 
 **Art. 4º** Esta Lei entra em vigor 90 (noventa) dias após a data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

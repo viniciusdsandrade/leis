@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.935, de 18 de novembro de 2025
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.935 DE 18 DE NOVEMBRO DE 2025. ALTERA, na forma que especifica, a Lei nº 6.458, de 22 de setembro de 2023, que CONSOLIDA a legislação relativa à pessoa com o Transtorno do Espectro do Autismo – TEA e dá outras providências.
 
 A ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
@@ -34,5 +32,3 @@ DECRETA:
 **Parágrafo único.** As campanhas de sensibilização e conscientização sobre o autismo devem ser realizadas regularmente para promover o entendimento e a aceitação da comunidade hospitalar em relação às necessidades das pessoas autistas e suas famílias.” (NR)
 
 **Art. 2º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

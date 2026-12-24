@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 2268, DE 24 DE MARÇO DE 2010. Dá nova redação à ementa e ao artigo 1° da Lei n° 2.226, de 23 de dezembro de 2009, que transfere dotação orçamentária da Assembléia Legislativa para o Poder Executivo.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:

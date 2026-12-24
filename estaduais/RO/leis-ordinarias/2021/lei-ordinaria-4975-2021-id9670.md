@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 78 Disponibilização: 16/04/2021 Publicação: 15/04/2021
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 4.975, DE 15 DE ABRIL DE 2021.
 
 Autoriza o Poder Executivo a abrir Crédito Adicional Suplementar por Superavit Financeiro, até o valor de R$ 67.232.484,63, em favor da Unidade Orçamentária Recursos Sob a Supervisão da SEFIN - RS-SEFIN.
@@ -47,12 +45,4 @@ REALIZAR PAGAMENTO DE 14.002.28.846.0000.0221 SENTENÇAS 319091 0347 53.785.987,
 
 TOTAL R$ 67.232.484,63
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=19390845&in… 1/2
-
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 15/04/2021, às 15:49, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0017379724 e o código CRC E7FF0850.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.116968/2021-92 SEI nº 0017379724
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=19390845&in… 2/2
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 15/04/2021, às 15:49, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.

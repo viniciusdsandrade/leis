@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.564, de 22 de outubro de 2010
 
-PODER LEGISLATIVO
-
 LEI Nº 3564 de 22/10/2010
 
 INSTITUI o Plano de Controle de Poluição Veicular – PCPV, e o Programa de Inspeção e Manutenção de Veículos em Uso – I/M, e dá outras providências. (De autoria do Poder Executivo)

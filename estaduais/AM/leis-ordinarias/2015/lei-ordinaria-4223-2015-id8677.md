@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.223, de 08 de outubro de 2015
 
-PODER LEGISLATIVO
-
 LEI Nº 4223 de 08/10/2015
 
 DISPÕE sobre a Inspeção Industrial e Sanitária de Produtos de Origem Animal no Estado do Amazonas, e dá outras providências.

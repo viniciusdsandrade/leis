@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.522, de 10 de novembro de 2017
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.522, DE 10 DE NOVEMBRO DE 2017.
 
 DISPÕE sobre a veiculação de propagandas contra a violência à mulher e ao abuso e exploração sexual de crianças e adolescentes, nos shows que forem realizados no Estado do Amazonas.
@@ -38,5 +36,3 @@ III - não ultrapassar o limite de um minuto.
 **Art. 3.º** O Poder Executivo regulamentará esta Lei, no prazo de 60 (sessenta) dias.
 
 **Art. 4.º** Esta Lei entra em vigor 90 (noventa) dias após sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444 www.ale.am.gov.br

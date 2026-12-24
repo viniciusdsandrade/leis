@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.893, de 26 de julho de 2019
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 4.893, DE 26 DE JULHO DE 2019.
 
 INSTITUI a Caminhada ao Combate à Violência Obstétrica no Estado do Amazonas.
@@ -34,5 +32,3 @@ I – difundir informações sobre o tema a toda população;
 II – combater a violência obstétrica através da disseminação de conhecimento.
 
 **Art. 4.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

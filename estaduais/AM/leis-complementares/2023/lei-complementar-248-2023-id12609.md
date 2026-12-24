@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 248, de 28 de agosto de 2023
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI COMPLEMENTAR Nº 248, DE 28 DE AGOSTO DE 2023.
 
 ALTERA o art. 161-H da Lei Complementar nº 17/97 (Transforma o Projeto Justiça Itinerante em Núcleo de Justiça Itinerante vinculado à 10ª Vara do Juizado Especial Cível da Comarca de Manaus).
@@ -28,5 +26,3 @@ DECRETA:
 **Parágrafo único.** A Justiça Itinerante será dirigida por um Juiz designado pelo Tribunal de Justiça em resolução.” (N.R.)
 
 **Art. 2º** Esta Lei Complementar entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

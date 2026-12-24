@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA
-
 , DE 22 DE JUNHO DE 1993.
 
 LEI COMPLEMENTAR N° 079 Estabelece horário de planejamento para professores de 1º e 20 graus e concurso público para ascensão do magistério, e dá outras provi dencias.

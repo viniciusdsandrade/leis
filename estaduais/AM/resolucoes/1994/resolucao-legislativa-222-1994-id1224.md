@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 222, de 20 de setembro de 1994
 
-PODER LEGISLATIVO
-
 RESOLUÇÃO LEGISLATIVA Nº 222/1994 de 20/09/1994
 
 Ementa: DESVINCULA o Vencimento e a Representação dos Cargos e Auditor Chefe e Auditor Interno, dos vencimentos do Diretor de Departamento e dá outras providências.

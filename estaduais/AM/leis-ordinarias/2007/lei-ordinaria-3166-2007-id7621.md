@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.166, de 24 de agosto de 2007
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3166 de 24/08/2007
 
 ACRESCENTA parágrafos únicos aos artigos 18 e 21 da Lei n° 3.127, de 10 de maio de 2007, que "DISPÕE sobre a transformação da empresa SOCIEDADE DE NAVEGAÇÃO, PORTOS E HIDROVIAS - SNPH em autarquia e dá outras providências".
@@ -26,5 +24,3 @@ ACRESCENTA parágrafos únicos aos artigos 18 e 21 da Lei n° 3.127, de 10 de ma
 **Parágrafo único.** O concurso público realizado pela empresa pública Sociedade de Navegação, Portos e Hidrovias poderá ser aproveitado pela Superintendência Estadual de Navegação, Portos e Hidrovias, a qual ao convocar os candidatos aprovados remanescentes, concederá o direito de opção previsto no caput deste artigo, a ser exercido de forma imediata quando da entrega da documentação exigida."
 
 **Art. 2.°** - Esta Lei entra em vigor na data de sua publicação, retroagindo seus efeitos a 10 de maio de 2007.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

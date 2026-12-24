@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.392, de 08 de maio de 1996
 
-PODER LEGISLATIVO
-
 LEI Nº 2392 de 08/05/1996
 
 DISPÕE sobre a remuneração dos policiais militares e dá outras providências.

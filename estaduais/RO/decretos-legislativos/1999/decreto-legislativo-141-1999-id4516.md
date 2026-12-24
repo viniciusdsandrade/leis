@@ -15,8 +15,6 @@ baixado_em: 2026-10-15
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 141, DE 08 DE ABRIL DE 1999.
 
 Concede o título de Cidadã do Estado de Rondônia à Senhora Margarida Maria de Paula Rocha.

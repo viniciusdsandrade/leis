@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 84, de 29 de dezembro de 2010
 
-PODER LEGISLATIVO
-
 LEI COMPLEMENTAR Nº 84/2010 de 29/12/2010
 
 Ementa: MODIFICA dispositivos da Lei Complementar n.º 19, de 29 de dezembro de 1997, que institui o Código Tributário do Estado do Amazonas, e dá outras providências.

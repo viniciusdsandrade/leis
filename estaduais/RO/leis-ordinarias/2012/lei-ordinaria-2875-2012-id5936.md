@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N.2.875 , DE 09 DE NOVEMBRO DE 2012. Autoriza o Poder Executivo a proceder à cessão de uso dos bens móveis - veículos, tipo ônibus escolares da Secretaria de Estado da Educação às Prefeituras Municipais do Estado de Rondônia e dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:

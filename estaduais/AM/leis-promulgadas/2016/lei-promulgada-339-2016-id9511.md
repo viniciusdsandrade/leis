@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 339, de 25 de maio de 2016
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI PROMULGADA Nº 339 de 25/05/2016
 
 DISPÕE sobre a regulamentação de inclusão e exclusão dos nomes dos consumidores nos cadastros de proteção de crédito.
@@ -38,5 +36,3 @@ LEI PROMULGADA:
 **Parágrafo único.** Havendo comprovação por parte do consumidor sobre a existência de erro ou inexatidão sobre o fato informado, fica a empresa obrigada a retirar, independentemente de manifestação dos credores ou informantes, os dados cadastrais indevidos, no prazo máximo de 2 (dois) dias úteis.
 
 **Art. 5.º** Esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

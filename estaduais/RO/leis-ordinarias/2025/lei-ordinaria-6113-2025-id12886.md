@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 160 Disponibilização: 26/08/2025 Publicação: 25/08/2025
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI N° 6.113, DE 25 DE AGOSTO DE 2025. Autoriza o Poder Executivo a abrir crédito adicional suplementar por superávit financeiro, em favor da unidade orçamentária Secretaria de Estado de Finanças - Sefin, e crédito adicional suplementar por anulação, em favor da unidade orçamentária Agência de Regulação de Serviços Públicos Delegados do Estado de Rondônia - Agero, até o valor de R$ 600.000,00.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -39,8 +37,6 @@ MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 CRÉDITO ADICIONAL SUPLEMENTAR POR SUPERÁVIT FINANCEIRO SUPLEMENTA
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=65793630&inf… 1/3
-
 Fonte Código Especificação Despesa de Valor Recurso SECRETARIA DE ESTADO DE 600.000,00 FINANÇAS - SEFIN ASSEGURAR A MANUTENÇÃO 14.001.04.122.1015.2087 ADMINISTRATIVA DA 339039 2.899.0 600.000,00 UNIDADE TOTAL R$ 600.000,00
 
 ## ANEXO II
@@ -52,11 +48,3 @@ CRÉDITO POR ANULAÇÃO REDUZ Fonte Código Especificação Despesa de Valor Rec
 CRÉDITO ADICIONAL SUPLEMENTAR POR ANULAÇÃO SUPLEMENTA Fonte Código Especificação Despesa de Valor Recurso AGÊNCIA DE REGULAÇÃO DE SERVIÇOS PÚBLICOS 600.000,00 DELEGADOS DO ESTADO DE RONDÔNIA - AGERO ASSEGURAR A MANUTENÇÃO 11.026.04.122.1015.2087 ADMINISTRATIVA DA 339039 2.899.0 600.000,00 UNIDADE TOTAL R$ 600.000,00
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 25/08/2025, às 17:47, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0063559590 e o código CRC F1D7B53C.
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=65793630&inf… 2/3
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.002184/2025-10 SEI nº 0063559590
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=65793630&inf… 3/3

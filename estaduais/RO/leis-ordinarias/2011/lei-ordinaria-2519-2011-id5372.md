@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 2.519, de 11 de julho de 2011
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 2.519, DE 11 DE JULHO DE 2011.
 
 Declara de utilidade pública a Associação dos Produtores Rurais Porto Velho Progresso, com sede no Município de Porto Velho.

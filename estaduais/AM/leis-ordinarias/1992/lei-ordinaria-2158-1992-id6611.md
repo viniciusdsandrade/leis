@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.158, de 10 de setembro de 1992
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2158 de 10/09/1992
 
 CONCEDE abono aos Servidores da Assembléia Legislativa do Estado.
@@ -30,5 +28,3 @@ Parágrafo Único - Do abono de que trata o caput do artigo 1º ficam excluídos
 **Art. 4º** - As despesas decorrentes desta Lei correrão à conta de dotação orçamentárias específica.
 
 **Art. 5º** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

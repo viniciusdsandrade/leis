@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 277, de 19 de abril de 1997
 
-PODER LEGISLATIVO
-
 RESOLUÇÃO LEGISLATIVA Nº 277/1997 de 19/04/1997
 
 Ementa: MODIFICA a estrutura orgânico-funcional da Assembléia Legislativa, e dá outras providências.

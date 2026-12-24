@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # LEI ORDINARIA nº 9.419, de 02 de dezembro de 2024
 
-ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
-
 LEI Nº 9.419, DE 2 DE DEZEMBRO DE 2024. CONSIDERA DE UTILIDADE PÚBICA ESTADUAL O INSTITUTO LUIZ TAVERES.
 
 O GOVERNADOR DO ESTADO DE ALAGOAS Faço saber que o Poder Legislativo Estadual decreta e eu sanciono a seguinte Lei:

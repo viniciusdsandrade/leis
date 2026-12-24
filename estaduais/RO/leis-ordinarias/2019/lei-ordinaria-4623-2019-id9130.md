@@ -63,6 +63,6 @@ E SERVIÇOS PÚBLICOS - DER ASSEGURAR A MANUTENÇÃO 11.025.04.122.1015.2087 2.5
 
 4490 1.900.000,00 11.025.26.781.1249.1318 0148 DOS AEROPORTOS E AERÓDROMOS REALIZAR 3390 11.025.26.782.1249.1386
 
-574.899,41 0148 DA MALHA VIARIA R$ 14.000.000,00 TOTAL Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em sei! 25/10/2019, às 15:12, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e assinatura eletrônica seus §§ 1° e 2º, do Decreto nº 21.794, de 5 Abril de 2017. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=9680349&infr... 2/3
+574.899,41 0148 DA MALHA VIARIA R$ 14.000.000,00 TOTAL Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em sei! 25/10/2019, às 15:12, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e assinatura eletrônica seus §§ 1° e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
-A autenticidade deste documento pode ser conferida no site portal do SEL, informando o código • verificador 8531895 e o código CRC B9FCE916. Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0035.445574/2019-24 SEl n° 8531895 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=9680349&infr... 3/3
+código • Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0035.445574/2019-24 SEl n° 8531895

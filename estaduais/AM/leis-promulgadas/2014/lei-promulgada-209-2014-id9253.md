@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 209, de 28 de novembro de 2014
 
-PODER LEGISLATIVO
-
 LEI PROMULGADA Nº 209 de 28/11/2014
 
 AUTORIZA o Poder Executivo a instituir “Campanha Permanente de Combate ao Bullying”, de ação interdisciplinar e de participação comunitária, nas escolas públicas e privadas do Estado do Amazonas.

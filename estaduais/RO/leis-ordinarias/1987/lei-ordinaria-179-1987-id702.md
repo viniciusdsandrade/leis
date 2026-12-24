@@ -43,8 +43,6 @@ v\ .'•• »
 
 f •%
 
-GOVERNADORIA
-
 .2
 
 Art. 6- - Para integralizaçao do capital ini ciai, o Estado poderá utilizar bens móveis, imóveis e direitos, bem como abrir no orçamento vigente, crédito adicional especial até o valor de Cz$ 2.000.000,00 (dois milhões de cruzados) para atender as despesas de instalações e integralizaçao do pagamento das ações que o Estado subscrever.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.722, de 14 de dezembro de 2018
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.722, DE 14 DE DEZEMBRO DE 2018.
 
 DECLARA de utilidade pública a Associação de Serviço Social e Amparo ao Cidadão - ASSAC, e dá outras providências.
@@ -32,5 +30,3 @@ DECRETA:
 **Art. 3.º** Os direitos assegurados à Associação de Serviço Social e Amparo ao Cidadão - ASSAC, neste Dispositivo Legal, serão mantidos durante e enquanto perdurarem as atividades constantes em seu Estatuto Social, cessando-os quando as finalidades para a qual foi instituída forem desvirtuadas.
 
 **Art. 4.º** Esta Lei entra em vigor após decorridos 180 (cento e oitenta) dias de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444 www.ale.am.gov.br

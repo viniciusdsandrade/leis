@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 103, de 14 de dezembro de 2011
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI PROMULGADA Nº 103 de 14/12/2011
 
 PROPÕE a mudança de nome do Presídio do Puraquequara para Júlio Fabbrini Mirabete e dá outras providências.
@@ -28,5 +26,3 @@ LEI PROMULGADA:
 **Parágrafo único.** A alteração de denominação do respectivo Presídio dar-se-á por ato administrativo, cuja cópia deverá ser encaminhada ao órgão competente para fins de Parecer de Homologação de registro cadastral da instituição.
 
 **Art. 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

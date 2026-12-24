@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-06/01/2020 SEI/ABC - 9470405 - Lei Complementar Diário Oficial do Estado de Rondônia n° 243 Disponibilização: 01/01/2020 Publicação: 30/12/2019 Governo do Estado de RONDÔNIA GOVERNADORIA - CASA CIVIL
+Diário Oficial do Estado de Rondônia n° 243 Disponibilização: 01/01/2020 Publicação: 30/12/2019 Governo do Estado de RONDÔNIA GOVERNADORIA - CASA CIVIL
 
 LEI COMPLEMENTAR N° 1.054, DE 30 DE DEZEMBRO DE 2019.
 
@@ -27,4 +27,4 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa de
 
 **Art. 2°** Esta Lei Complementar entra em vigor na data de sua publicação. Palácio do Governo do Estado de Rondônia, em 30 de dezembro de 2019, 132° da República. MARCOS JOSÉ ROCHA DOS SANTOS Governador seil Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em
 
-30/12/2019, às 17:26, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e assinatura seus §§ 19 e 2°, do Decreto n° 21.794, de 5 Abril de 2017. eletrônica A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 9470405 e o código CRC 9979933B. Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo n° 0005.545732/2019-01 SEl n° 9470405 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=10707742&in... 1/1
+30/12/2019, às 17:26, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e assinatura seus §§ 19 e 2°, do Decreto n° 21.794, de 5 Abril de 2017. eletrônica  Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo n° 0005.545732/2019-01 SEl n° 9470405

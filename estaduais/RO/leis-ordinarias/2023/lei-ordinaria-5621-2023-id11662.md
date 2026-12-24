@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 178 Disponibilização: 20/09/2023 Publicação: 19/09/2023
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.621, DE 18 DE SETEMBRO DE 2023.
 
 Institui o Programa de Recuperação de Créditos de ICMS da Fazenda Pública Estadual - REFAZ ICMS, e dá outras providências.
@@ -44,8 +42,6 @@ II - pagamento à vista ou parcelado do crédito tributário, em moeda corrente.
 art. 5°, para pagamento da multa punitiva, fica condicionada ao pagamento do imposto lançado.
 
 **§ 2°** A parcela do crédito tributário referente ao imposto deverá ser recolhida, conforme a modalidade do benefício escolhida entre os incisos I a VII do art. 5°, por meio de Documento de Arrecadação de Receitas Estaduais - DARE, pago antecipadamente a parcela referente à multa pecuniária, a qual somente será disponibilizada para pagamento na mesma modalidade escolhida para o pagamento do imposto.
-
-Lei N° 5.621, DE 18 DE SETEMBRO DE 2023. (0041881277) SEI 0030.513686/2020-07 / pg. 1
 
 **§ 3°** Caso o decurso do prazo previsto no caput ocorra em dia não útil ou sem expediente bancário, o pagamento da parcela única ou da primeira parcela deverá ser antecipado para o dia útil e com expediente bancário anterior àquele.
 
@@ -79,8 +75,6 @@ I - R$ 600,00 (seiscentos reais), para os contribuintes enquadrados no regime no
 
 II - R$ 400,00 (quatrocentos reais), para os contribuintes optantes pelo Regime Especial Unificado de Arrecadação de Tributos e Contribuições devidos pelas Microempresas e Empresas de
 
-Lei N° 5.621, DE 18 DE SETEMBRO DE 2023. (0041881277) SEI 0030.513686/2020-07 / pg. 2
-
 Pequeno Porte - Simples Nacional; e
 
 III - R$ 200,00 (duzentos reais), para o Microempreendedor Individual - MEI, Produtor Rural e Pessoas Físicas.
@@ -113,8 +107,6 @@ III - a ausência do pagamento do mesmo tributo beneficiado, por prazo superior 
 
 IV - o atraso no pagamento de mais de 3 (três) parcelas, sucessivas ou não; e
 
-Lei N° 5.621, DE 18 DE SETEMBRO DE 2023. (0041881277) SEI 0030.513686/2020-07 / pg. 3
-
 V - a inclusão de qualquer débito, anteriormente incluído no programa de parcelamento previsto nas Leis n° 2.840, de 3 de setembro de 2012, n° 3.835, de 27 de junho de 2016, n° 4.214, de 18 de dezembro de 2017, n° 4.703, de 12 de dezembro de 2019, e n° 4.953, de 19 de janeiro de 2021, sem a observância dos requisitos previstos no art. 9°.
 
 **Parágrafo único.** Ocorrida a rescisão nos termos do caput deverão ser restabelecidos em relação ao saldo devedor, os valores originários das multas e dos juros dispensados, prosseguindo-se na cobrança do débito remanescente.
@@ -140,9 +132,3 @@ Palácio do Governo do Estado de Rondônia, em 18 de setembro de 2023, 135° da 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 18/09/2023, às 20:01, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0041881277 e o código CRC 462DC0BE.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0030.513686/2020-07 SEI nº 0041881277
-
-Lei N° 5.621, DE 18 DE SETEMBRO DE 2023. (0041881277) SEI 0030.513686/2020-07 / pg. 4

@@ -17,8 +17,6 @@ baixado_em: 2026-10-15
 
 Autor Dep. Rosângela Donadon DO-e-ALE nº115 de 27/06
 
-Assembleia Legislativa do Estado de Rondônia.
-
 DECRETO LEGISLATIVO N° 2.583, DE 26 DE JUNHO DE 2024. Concede a Medalha do Mérito Legislativo ao Senhor Gerson Martins.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do inciso IX do § 1º do artigo 14, do Regimento Interno e do Decreto Legislativo nº 591, de 20 de maio de 2015, alterado pelos Decretos Legislativos n° 627, de 30 de março de 2016, n° 647, de 24 de agosto de 2016, n° 1.124, de 23 de outubro de 2019 e n° 1.503, de 23 de novembro de 2021, promulga o seguinte Decreto Legislativo:

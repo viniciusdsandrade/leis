@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.859, de 12 de dezembro de 2003
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2859 de 12/12/2003
 
 FIXA o subsídio dos Secretários de Estado do Estado do Amazonas, de acordo com o § 2° do art. 28 e § 4° do art. 39 da Constituição da República Federativa do Brasil.
@@ -26,5 +24,3 @@ FIXA o subsídio dos Secretários de Estado do Estado do Amazonas, de acordo com
 **Art. 3°** As despesas decorrentes desta Lei correrão à conta das dotações orçamentárias especificas consignadas no Orçamento do Poder Executivo.
 
 **Art. 4º** Respeitados os efeitos retroativos do artigo 1º, esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

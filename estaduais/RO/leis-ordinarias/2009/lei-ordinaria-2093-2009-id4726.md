@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 2093, DE 22 DE JUNHO DE 2009. Altera as denominações das Ações n°s 0232, 2004 e 2006 da Secretaria de Estado de Assistência Social - SEAS. constantes das Leis n°s 2.009 e 2.010, de 29 de dezembro de 2008, respectivamente.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:

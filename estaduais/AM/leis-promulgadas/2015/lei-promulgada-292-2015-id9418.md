@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 292, de 03 de dezembro de 2015
 
-PODER LEGISLATIVO
-
 LEI PROMULGADA Nº 292 de 03/12/2015
 
 DISPÕE sobre a criação do Fórum Estadual de Ciência, Tecnologia e Inovação - FECTI, de caráter permanente, para coordenar a conferência estadual de ciência, tecnologia e inovação, direcionando suas deliberações, pesquisas e programas em atenção às demandas efetivas da sociedade civil que promovam o desenvolvimento local, e dá outras providências.

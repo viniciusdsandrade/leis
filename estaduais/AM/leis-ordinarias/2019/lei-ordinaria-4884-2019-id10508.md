@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.884, de 19 de julho de 2019
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 4.884, DE 19 DE JULHO DE 2019.
 
 DISPÕE sobre a proibição de mutilação e procedimentos cirúrgicos desnecessários em animais para fins estéticos no Estado do Amazonas, e dá outras providências.
@@ -40,5 +38,3 @@ III – a multa será o triplo se ocorrer morte do animal.
 **§ 2.º** A multa aplicada não exime a aplicação das sanções civis, penais e administrativas, que poderão cumular-se, sendo independentes entre si.
 
 **Art. 3.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

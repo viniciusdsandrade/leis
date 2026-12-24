@@ -18,8 +18,6 @@ baixado_em: 2026-10-13
 
 -,
 
-Assembleia Legislativa do Estado de Rondônia
-
 EMENDA CONSTITUCIONAL N° 114/2016
 
 Acrescenta dispositivo ao art. 136-A da Constituição Estadual tornando obrigatória a execução orçamentária das emendas individuais.

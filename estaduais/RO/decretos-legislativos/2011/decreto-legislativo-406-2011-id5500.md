@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 406, de 20 de outubro de 2011
 
-Assembleia Legislativa do Estado de Rondônia.
-
 DECRETO LEGISLATIVO N° 406, DE 20 DE OUTUBRO DE 2011.
 
 Concede Título Honorífico de Honra ao Mérito ao Senhor Maurílio Otávio Lopes.

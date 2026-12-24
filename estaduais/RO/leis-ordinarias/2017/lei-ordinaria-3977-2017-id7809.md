@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 3.977, de 12 de janeiro de 2017
 
-Assembleia Legislativa do Estado de Rondônia
-
 LEI N° 3.977, DE 12 DE JANEIRO DE 2017.
 
 Declara de utilidade pública a Associação Beneficente Acreditar - ACREDITAR, com sede no Município de Candeias do Jamari.

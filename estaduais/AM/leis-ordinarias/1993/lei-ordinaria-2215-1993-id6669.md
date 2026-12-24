@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.215, de 04 de junho de 1993
 
-PODER LEGISLATIVO
-
 LEI Nº 2215 de 04/06/1993
 
 CORRIGE as Tabelas de Vencimentos dos Servidores da Procuradoria Geral de Justiça . (VETO PARCIAL - Vetado o Art. 3º desta Lei )

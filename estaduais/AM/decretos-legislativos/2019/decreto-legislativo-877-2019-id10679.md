@@ -14,8 +14,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 877, de 13 de novembro de 2019
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO N. 877, DE 13 DE NOVEMBRO DE 2019.
 
 APROVA a indicação dos nomes para a composição do Conselho Estadual de Saúde - CES.
@@ -31,5 +29,3 @@ Secretarias Executivas Adjuntas de Atenção Especializadas da Dayana Priscila N
 Representantes de Entidades de Pessoas Marinês Braga de Oliveira com Patologia Representantes de Organizações de Jameson Nabarro do Nascimento Moradores
 
 **Art. 2.º** Este Decreto Legislativo entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

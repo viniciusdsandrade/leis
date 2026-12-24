@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.381, de 16 de junho de 2009
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3381 de 16/06/2009
 
 AUTORIZA o Chefe do Poder Executivo a abrir crédito adicional especial que especifica, no Orçamento Fiscal vigente, e dá outras providências.
@@ -38,5 +36,3 @@ ANEXO ÚNICO (Artigo 1°) - SUPLEMENTAÇÃO
 TOTAL 3.000.000,00
 
 TOTAL POR SECRETARIA 3.000.000,00
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

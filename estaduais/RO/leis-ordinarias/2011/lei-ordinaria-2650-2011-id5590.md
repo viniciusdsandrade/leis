@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 2.650, de 19 de dezembro de 2011
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEIN. 2.650 .DE 19 DE DEZEMBRO DE 2011.
 
 Concede abono pecuniário excepcional no mês de dezembro de 2011 para servidores nomeados em cargos de provimento em comissão da Assembléia Legislativa do Estado.

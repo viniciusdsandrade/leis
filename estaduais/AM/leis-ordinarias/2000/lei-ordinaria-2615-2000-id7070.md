@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.615, de 20 de setembro de 2000
 
-PODER LEGISLATIVO
-
 LEI Nº 2615 de 20/09/2000
 
 DISPÕE sobre as diretrizes para a elaboração da lei orçamentária de 2001 e dá outras providências. (Republicada no D.Of. nº 29.557 de 22.12.00).

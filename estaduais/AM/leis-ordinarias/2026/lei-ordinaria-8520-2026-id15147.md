@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.520, de 31 de agosto de 2026
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 Lei nº 8.520, DE 31 DE AGOSTO DE 2026.
 
 DISPÕE sobre a criação da Semana Estadual de Conscientização sobre a Prevenção do Diabetes Gestacional.
@@ -34,5 +32,3 @@ II – conscientizar sobre os ricos do diabetes gestacional para a mãe e para o
 III – promover campanhas educativas em escolas, unidades de saúde e meios de comunicação;
 
 **Art. 3º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

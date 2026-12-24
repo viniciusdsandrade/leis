@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI COMPLEMENTAR N^ 32 DE 16 DE JANEIRO DE 1.990.
 
 Dispõe sobre a Lei Orgânica do Tribunal de Contas do Es tado de Rondônia e da ou trás providências.

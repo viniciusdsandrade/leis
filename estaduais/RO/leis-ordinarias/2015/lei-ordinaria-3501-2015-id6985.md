@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 I Autor SSA J}1R<5tO€A I D.O. 2. (;,2/1 de!::QJQLj?EJ§.. n°
 
-Assembléia Legislativa do Estado de Rondônia
-
 LEI N° 3.501, DE 19 DE JANEIRO DE 2015.
 
 Fixa o subsídio dos Deputados Estaduais, nos termos do § 2° do artigo 27 da Constituição Federal.

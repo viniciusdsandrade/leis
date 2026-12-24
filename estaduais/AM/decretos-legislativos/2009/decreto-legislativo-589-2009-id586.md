@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 589, de 21 de outubro de 2009
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO Nº 589 de 21/10/2009
 
 Ementa:
@@ -32,5 +30,3 @@ DECRETO LEGISLATIVO:
 CORREGEDORIA GERAL DO SISTEMA DE SEGURANÇA PÚBLICA Representação Dispensar Designar Presidente do Conselho Permanente de Justificação (CBMAM) Mário Jorge de Souza Belota Coronel QOBM Raimundo Rodrigues da Silva Tenente Coronel QOBM 1.º Membro do Conselho Permanente de Justificação (CBMAM) Raimundo Rodrigues da Silva Tenente Coronel QOBM Fernando Paiva Pires Junior Tenente Coronel QOBM
 
 **Art. 2º** - Este Decreto Legislativo entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

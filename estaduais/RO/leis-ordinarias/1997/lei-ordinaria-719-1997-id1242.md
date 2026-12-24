@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 719, de 30 de junho de 1997
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 719 DE 30 DE junho DE 1997.
 
 Declara de utilidade pública a Associação de Pais dos Excepcionais de Alvorada do Oeste - SEMANUASE.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 61, de 29 de abril de 2008
 
-PODER LEGISLATIVO
-
 LEI COMPLEMENTAR Nº 61/2008 de 29/04/2008
 
 Ementa: ALTERA os artigos 9º, 10 e 13 e o Anexo Único da Lei Complementar n.º 60, de 29 de fevereiro de 2008.

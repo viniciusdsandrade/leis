@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 224 Disponibilização: 30/11/2023 Publicação: 29/11/2023
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.659, DE 29 DE NOVEMBRO DE 2023. Autoriza o Poder Executivo a abrir crédito adicional suplementar por anulação, até o valor de R$ 1.610.000,00, em favor da unidade orçamentária Fundação Estadual de Atendimento Socioeducativo - FEASE. O VICE-GOVERNADOR, no exercício do cargo de GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
 
 **Art. 1°** Fica o Poder Executivo autorizado a abrir crédito adicional suplementar por anulação, até o valor de R$ 1.610.000,00 (um milhão seiscentos e dez mil reais), em favor da unidade orçamentária Fundação Estadual de Atendimento Socioeducativo - FEASE, para dar cobertura orçamentária às despesas correntes, no presente exercício, a serem alocadas conforme Anexo II.
@@ -46,7 +44,3 @@ FUNDAÇÃO ESTADUAL DE ATENDIMENTO 1.610.000,00 SOCIOEDUCATIVO - FEASE
 23.030.08.122.1015.2234 319011 1.500.0 878.030,96 PESSOAL ATIVO E ENCARGOS SOCIAIS 319113 1.500.0 512.565,38 319016 1.500.0 219.403,66
 
 Documento assinado eletronicamente por Sérgio Gonçalves da Silva, Vice Governador, em 29/11/2023, às 21:27, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0043985915 e o código CRC BE381201.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.003421/2023-90 SEI nº 0043985915

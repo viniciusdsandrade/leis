@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 165, de 21 de agosto de 2013
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI PROMULGADA Nº 165 de 21/08/2013
 
 ALTERA dispositivos da Lei Promulgada n. 154, de 05 de junho de 2013, e dá outras providências.
@@ -28,5 +26,3 @@ LEI PROMULGADA:
 **Art. 2.º** Ficam acrescidas duas vagas e reajustado em 1,6% (um vírgula seis por cento) o valor da verba atual destinada a atender as atividades parlamentares constantes na Resolução Legislativa n. 278, de 14 de abril de 1997.
 
 **Art. 3.º** Esta Lei entra em vigor na data de sua publicação, sendo os efeitos financeiros do artigo 2.º retroagidos a 1.º de agosto de 2013.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

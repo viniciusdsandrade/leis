@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 433, de 14 de maio de 2008
 
-PODER LEGISLATIVO
-
 RESOLUÇÃO LEGISLATIVA Nº 433/2008 de 14/05/2008
 
 Ementa: ALTERA a estrutura organizacional da Diretoria de Serviços Gerais e dá outras providências.

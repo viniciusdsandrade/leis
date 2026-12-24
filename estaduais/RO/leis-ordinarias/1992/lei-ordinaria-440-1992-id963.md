@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDONIA GOVERNADORIA
-
 LEI N° 440, DE 30 DE DE 1992. NOVEMBRO Revoga o artigo 2° da Lei nº 280, de 30 de abril de 1990, alterado pelo artigo 40 da Lei n° 331, de 03 de outubro de 1991.
 
 O GOVERNADOR DO ESTADO DE RONDONIA, faço sa ber que a Assembléia Legislativa decreta e eu sanciono a seguin te Lei:

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 204, de 12 de junho de 2014
 
-PODER LEGISLATIVO
-
 LEI PROMULGADA Nº 204 de 12/06/2014
 
 INSERE o §2.º ao artigo 5.º da Lei Promulgada n. 66, de 16 de julho de 2009 e ACRESCENTA §2.º ao artigo 24 da Lei n. 3.013, de 14 de dezembro de 2005.

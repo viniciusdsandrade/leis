@@ -19,8 +19,6 @@ baixado_em: 2026-10-13
 
 -- = Autor J)éf>. ICf>NE.t {:}ee6LI [).O.n° t-tqeS de..?!?-!~.3!!!?:
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 EMENDA CONSTITUCIONAL N° 023/2001
 
 Acrescenta dispositivos à Constituição Estadual.

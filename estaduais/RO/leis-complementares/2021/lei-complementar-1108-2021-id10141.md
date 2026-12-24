@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 224 Disponibilização: 12/11/2021 Publicação: 12/11/2021
 
-GOVERNADORIA - CASA CIVIL
-
 LEI COMPLEMENTAR N° 1.108, DE 12 DE NOVEMBRO DE 2021. Altera dispositivos da Lei n° 972, de 15 de maio de 2001 e Anexos da Lei Complementar n° 965, de 20 de dezembro de 2017.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei Complementar:
@@ -49,8 +47,6 @@ Palácio do Governo do Estado de Rondônia, em 12 de novembro de 2021, 133º da 
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=24432790&in… 1/3
-
 ## ANEXO I
 
 “ANEXO II
@@ -66,11 +62,3 @@ Cargos de natureza militar CARGO QUANT SÍMBOLO Chefe da Casa Militar 1 SUBSÍDI
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 12/11/2021, às 12:23, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do
 
 Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0022017069 e o código CRC A852E8AA.
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=24432790&in… 2/3
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0006.365864/2021-57 SEI nº 0022017069
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=24432790&in… 3/3

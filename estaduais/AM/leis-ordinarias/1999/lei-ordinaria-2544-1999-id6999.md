@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.544, de 25 de junho de 1999
 
-PODER LEGISLATIVO
-
 LEI Nº 2544 de 25/06/1999
 
 ALTERA dispositivos da Lei nº 2528, de 30 de dezembro de 1998 e dá outras providências.

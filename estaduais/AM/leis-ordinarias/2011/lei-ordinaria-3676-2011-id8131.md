@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.676, de 12 de dezembro de 2011
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3676 de 12/12/2011
 
 CRIA o Programa Estadual de Coleta de Medicamentos Vencidos ou Estragados, e fixa outras providências correlatas.
@@ -36,5 +34,3 @@ CRIA o Programa Estadual de Coleta de Medicamentos Vencidos ou Estragados, e fix
 **Art. 7º** - O Poder Executivo regulamentará esta lei no prazo de 120 (cento e vinte) dias, contados a partir da data de sua publicação.
 
 **Art. 8º** - Esta lei entra em vigor na data de sua publicação
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

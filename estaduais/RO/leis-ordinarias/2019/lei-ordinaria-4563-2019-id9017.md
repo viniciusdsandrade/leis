@@ -48,7 +48,7 @@ Recurso FUNDAÇÃO RONDÔNIA DE AMPARO AO DESENVOLVIMENTO DAS AÇÕES CIENTÍFIC
 
 RONDÔNIA - FAPERO FOMENTO ÀS AÇÕES DE DESENVOLVIMENTO 11.033.19.572.1119.2086 3390
 
-CIENTÍFICO, TECNOLÓGICO E DE INOVAÇÃO https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_visualizar&acao\_origem=protocolo\_pesquisa\_rapida&id\_documento=850444... 1/2
+CIENTÍFICO, TECNOLÓGICO E DE INOVAÇÃO
 
 R$ 1.260.900,00
 
@@ -60,4 +60,4 @@ Fonte de Recurso Tipo
 
 19229911 OUTRAS RESTITUIÇÕES - PRINCIPAL A
 
-R$ 1.260.900,00 sei: Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 23/08/2019, às 13:06, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1° e 2º, do Decreto nº 21.794, de 5 Abril de 2017. A autenticidade deste documento pode ser conferida no site portal do SEL, informando o código verificador 7479920 e o código CRC 835065E1. Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0035.187097/2019-77 SEl n° 7479920 Criado por 64252485215, versão 8 por 02833271204 em 22/08/2019 15:52:09. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_visualizar&acao\_origem=protocolo\_pesquisa\_rapida&id\_documento=850444... 2/2
+R$ 1.260.900,00 sei: Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 23/08/2019, às 13:06, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1° e 2º, do Decreto nº 21.794, de 5 Abril de 2017.  Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0035.187097/2019-77 SEl n° 7479920 Criado por 64252485215, versão 8 por 02833271204 em 22/08/2019 15:52:09.

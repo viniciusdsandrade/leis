@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 233 Disponibilização: 10/12/2025 Publicação: 10/12/2025
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI N° 6.295, DE 10 DE DEZEMBRO DE 2025.
 
 Autoriza o Poder Executivo a abrir crédito adicional suplementar por superávit financeiro, até o valor de R$ 11.271.963,93, e crédito adicional suplementar por excesso de arrecadação, até o valor de R$ 17.474.138,23, em favor da unidade orçamentária Fundo Estadual de Saúde - FES.
@@ -37,8 +35,6 @@ Rondônia, 10 de dezembro de 2025; 204° da Independência e 137° da República
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
-Lei N° 6.295, DE 10 DE DEZEMBRO DE 2025. (0067329693) SEI 0035.005018/2025-67 / pg. 1
-
 ## ANEXO I
 
 CRÉDITO ADICIONAL SUPLEMENTAR POR SUPERÁVIT FINANCEIRO SUPLEMENTA Fonte Código Especificação Despesa de Valor Recurso FUNDO ESTADUAL DE 11.271.963,93 SAÚDE - FES REALIZAR PAGAMENTOS 17.012.10.122.1015.1490 DE PROFISSIONAIS 319004 2.659.0 5.000.000,00 TEMPORÁRIOS ASSEGURAR A
@@ -57,16 +53,8 @@ CRÉDITO POR EXCESSO DE ARRECADAÇÃO EXCESSO Fonte Código Especificação Tipo
 
 MULTAS E JUROS PREVISTOS 19110901 A 1.500.0 117.982,76 EM CONTRATOS - PRINCIPAL
 
-Lei N° 6.295, DE 10 DE DEZEMBRO DE 2025. (0067329693) SEI 0035.005018/2025-67 / pg. 2
-
 13210101 DEPÓSITOS BANCÁRIOS - A 1.500.0 8.583.915,97
 
 ALUGUÉIS E 13110111 ARRENDAMENTOS - A 1.500.0 58.503,58
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 10/12/2025, às 15:12, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0067329693 e o código CRC ACCB246F.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.005018/2025-67 SEI nº 0067329693
-
-Lei N° 6.295, DE 10 DE DEZEMBRO DE 2025. (0067329693) SEI 0035.005018/2025-67 / pg. 3

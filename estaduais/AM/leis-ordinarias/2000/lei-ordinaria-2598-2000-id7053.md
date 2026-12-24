@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.598, de 31 de janeiro de 2000
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2598 de 31/01/2000
 
 MODIFICA a redação de normas pertinentes ao Abono de Permanência em Atividade instituído pela
@@ -32,5 +30,3 @@ III - submetidos a processos seletivo, nos termos do inciso anterior, firmem o c
 “Art. 5º - Ao servidor investido em cargo ou emprego público mediante concurso público, aposentado voluntariamente, que reverter ao serviço ativo, na forma da legislação específica, será concedido o Abono de Permanência, cumpridas as condições estabelecidas nesta Lei.”
 
 **Art. 2º** - Revogadas as disposições em contrário, esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

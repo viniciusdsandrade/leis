@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 811, de 25 de junho de 1999
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 811 , DE 25 DE junho DE 1999.
 
 Dispõe sobre a criação dos Serviços do Cartório de Registros de Imóveis e Anexos dos Registros de Protestos, Títulos e Documentos e de Pessoas Jurídicas da Comarca de Machadinho D'Oeste-RO.

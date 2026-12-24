@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 758, DE 29 DE DEZEMBRO DE 1997 . Declara de Utilidade Pública a Fundação Cultural, Ciência e Tecnologia da Mulher do Estado de Rondônia ANA NERY, com sede na cidade de Porto Velho.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.015, de 24 de março de 2014
 
-PODER LEGISLATIVO
-
 LEI Nº 4015 de 24/03/2014
 
 ALTERA os limites do Parque Estadual do Rio Negro Setor Sul, da Área de Proteção Ambiental, Margem Esquerda do Rio Negro, Setor Aturiá/Apuauzinho e CRIA a Reserva de Desenvolvimento Sustentável Puranga Conquista, e dá outras providências.

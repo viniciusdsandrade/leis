@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N. 4.002 , DE 23 DE MARÇO DE 2017. Autoriza o Poder Executivo a transferir para o Município de Nova União, mediante doação, edificação pertencente ao Estado de Rondônia. O VICE-GOVERNADOR DO ESTADO DE RONDÔNIA, no exercício do cargo de Governador do Estado de Rondônia: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
 
 **Art. 1°.** Fica o Poder Executivo autorizado a transferir para o Município de Nova União, mediante doação, a edificação localizada no lado impar da Rua Dom Pedro 1, a 98,45m da esquina com a rua Duque de Caxias, Lote Urbano 144, Quadra 03, Setor 02, Bairro Nacional, a qual apresenta 13,83m de frente; 15,06m de fundos, limitando-se com o Lote 320; 28,71m do lado direito, com o Lote 159; e 28,96m do lado esquerdo, com o Lote 129, perfazendo perímetro de 86,56m, conforme matrícula n°

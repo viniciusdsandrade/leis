@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.779, de 18 de setembro de 2025
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.779, DE 18 DE SETEMBRO DE 2025.
 
 CRIA a Rota Turística dos Saberes Amazônicos.
@@ -36,5 +34,3 @@ III – conceder oportunidades de geração de emprego e renda para a populaçã
 **Art. 3º** A estruturação, a gestão e a promoção dos atrativos turísticos consubstanciados na Rota Turística dos Saberes Amazônicos receberão o apoio dos programas oficiais voltados para o fortalecimento da regionalização do turismo.
 
 **Art. 4º** Esta Lei entra em vigor na data da sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

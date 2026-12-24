@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.801, de 29 de agosto de 2012
 
-PODER LEGISLATIVO
-
 LEI Nº 3801 de 29/08/2012
 
 DISPÕE sobre a criação da AGÊNCIA DE DEFESA AGROPECUÁRIA E FLORESTAL DO ESTADO DO AMAZONAS - ADAF, e dá outras providências.

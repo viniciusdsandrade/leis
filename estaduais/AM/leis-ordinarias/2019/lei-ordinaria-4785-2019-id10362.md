@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.785, de 18 de janeiro de 2019
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.785, DE 18 DE JANEIRO DE 2019.
 
 DETERMINA a afixação de cartazes para divulgação da Lei Federal n. 12.984, de 2 de junho de 2014, nos órgãos públicos e empresas privadas, no âmbito do Estado do Amazonas.
@@ -26,5 +24,3 @@ DECRETA:
 **Art. 1.º** Fica obrigatória a permanente afixação de cartazes nos setores de atendimento ao público, em local visível, contendo o inteiro teor da Lei Federal n. 12.984, de 2 de junho de 2014, nos órgãos públicos e privados, no âmbito do Estado do Amazonas.
 
 **Art. 2.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444 www.ale.am.gov.br

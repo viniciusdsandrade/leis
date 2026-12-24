@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 495, de 19 de novembro de 2001
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO Nº 495 de 19/11/2001
 
 Ementa:
@@ -36,5 +34,3 @@ DECRETO LEGISLATIVO
 **Art. 2º** - Fica autorizado o Presidente deste Poder a proceder a remessa deste Decreto Legislativo e de seu anexo às demais Assembléias Legislativas Estaduais do Brasil, em atenção ao que prescreve o art. 146, § 2º, da Resolução Legislativa nº 312, de 23 de outubro de 2001.
 
 **Art. 3º** - Este Decreto entrará em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

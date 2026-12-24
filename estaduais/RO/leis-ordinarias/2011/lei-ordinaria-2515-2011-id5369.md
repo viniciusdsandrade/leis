@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 2.515, DE 11 DE JULHO DE 2011. Altera a Lei n° 2.386, de 28 de dezembro de 2010, que dispõe sobre a redução de base de cálculo do Imposto sobre Circulação de Mercadorias e Serviços - ICMS incidente nas operações internas com querosene de aviação (QAV) destinado à empresa de serviço de transporte aéreo de passageiros
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei Complementar:

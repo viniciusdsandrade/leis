@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.741, de 08 de julho de 2002
 
-PODER LEGISLATIVO
-
 LEI Nº 2741 de 08/07/2002
 
 ALTERA o Quadro de Cargos disposto no Anexo IX da Lei n.º 2.708, de 26 de dezembro de 2001, que instituiu o Plano de Carreiras e Vencimentos dos Servidores Administrativos do Ministério Público do Amazonas, revoga o artigo 3.º da Lei n.º 2.256, de 17 de dezembro de 1993, e dá outras providências. Reproduzida no Diário Oficial nº 29.935 de

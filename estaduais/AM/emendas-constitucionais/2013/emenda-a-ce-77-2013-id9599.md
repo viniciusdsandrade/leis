@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Emenda a CE nº 77, de 12 de julho de 2013
 
-PODER LEGISLATIVO
-
 EMENDA A CE Nº 77 de 12/07/2013
 
 ALTERA a Constituição do Estado do Amazonas e dá outras providências.

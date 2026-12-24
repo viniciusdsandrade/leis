@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.758, de 23 de dezembro de 2021
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.758, DE 23 DE DEZEMBRO DE 2021.
 
 ESTIMA a receita e fixa a despesa do Estado para o exercício financeiro de 2022.
@@ -41,10 +39,6 @@ III – o Orçamento de Investimento das Empresas em que o Estado, direta ou ind
 ##### Seção I Da Estimativa da Receita
 
 **Art. 2º** A receita líquida estimada nos Orçamentos Fiscal e da Seguridade Social é de R$ 24.066.026.000,00 (Vinte e quatro bilhões, sessenta e seis milhões e vinte e seis mil reais), discriminada na forma do Anexo I desta Lei.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030
-
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 
 ##### Seção II Da Fixação da Despesa
 
@@ -74,10 +68,6 @@ IV – superávit financeiro, até o limite apurado no balanço patrimonial do e
 
 **Art. 6º** A receita total estimada no Orçamento de Investimento das Empresas em que o
 
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030
-
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 Estado, direta ou indiretamente, detém a maioria do capital social com direito a voto, é de R$ 312.197.000,00 (Trezentos e doze milhões, cento e noventa e sete mil reais), especificada no
 
 Anexo III desta Lei.
@@ -106,9 +96,7 @@ II – os quadros do orçamento de investimento das Empresas em que o Estado, di
 
 III – a discriminação da legislação da receita e da despesa dos Orçamentos Fiscal e da Seguridade Social;
 
-IV – as medidas de compensação a renúncias de receita, conforme preconiza o inciso II do artigo 5º da Lei de Responsabilidade Fiscal; Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030
-
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
+IV – as medidas de compensação a renúncias de receita, conforme preconiza o inciso II do artigo 5º da Lei de Responsabilidade Fiscal;
 
 V – o demonstrativo da Compatibilidade do Orçamento com o anexo de metas fiscais da
 
@@ -133,8 +121,6 @@ Lei de Diretrizes Orçamentárias, conforme preconiza o inciso I do artigo 5º d
 Emenda Constitucional n. 45, de 30 de dezembro de 2004, e, no que for pertinente, o disposto na Constituição da República e Lei Federal ou Estadual que dispuser sobre a gestão orçamentária e financeira complementarmente.
 
 **Art. 18.** Esta Lei entra em vigor a partir de 1º de janeiro de 2022.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030
 
 VOLUME I
 

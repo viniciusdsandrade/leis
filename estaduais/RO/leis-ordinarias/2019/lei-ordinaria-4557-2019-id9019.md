@@ -31,7 +31,7 @@ ANEXO I CRÉDITO SUPLEMENTAR POR SUPERAVIT FINANCEIRO
 
 153.714,31
 
-PROMOVER A INTERMEDIAÇÃO DE 23.001.08.244.1290.2009 MÃO DE OBRA 39.104,56 3320 0616 3320 114.609,75 1300 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=8504232&infr... 1/2
+PROMOVER A INTERMEDIAÇÃO DE 23.001.08.244.1290.2009 MÃO DE OBRA 39.104,56 3320 0616 3320 114.609,75 1300
 
 TOTAL R$ 153.714,31
 
@@ -45,4 +45,4 @@ ANEXO III CRÉDITO SUPLEMENTAR POR EXCESSO DE ARRECADAÇÃO EXCESSO Fonte de
 
 Tipo
 
-13210011 REMUNERAÇÃO DE DEPÓSITOS BANCÁRIOS - PRINCIPAL 0216 1.878,02 A TOTAL R$ 1.878,02 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 23/08/2019, às sei! 13:06, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1° e 2°, do Decreto nº assinatura 21.794, de 5 Abril de 2017. eletrônica : A autenticidade deste documento pode ser conferida no site portal do SEL, informando o código verificador 7479717 e o código CRC 59AF3FDD. Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0035.263085/2019-56 SEl n° 7479717 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=8504232&infr... 2/2
+13210011 REMUNERAÇÃO DE DEPÓSITOS BANCÁRIOS - PRINCIPAL 0216 1.878,02 A TOTAL R$ 1.878,02 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 23/08/2019, às sei! 13:06, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1° e 2°, do Decreto nº assinatura 21.794, de 5 Abril de 2017. eletrônica :  Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0035.263085/2019-56 SEl n° 7479717

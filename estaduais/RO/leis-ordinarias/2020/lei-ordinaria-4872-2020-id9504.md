@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 199 Disponibilização: 09/10/2020 Publicação: 09/10/2020
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 4.872, DE 8 DE OUTUBRO DE 2020.
 
 Autoriza o Poder Executivo a abrir Crédito Adicional Suplementar por Superavit Financeiro, até o valor de R$ 6.614,40, em favor da Unidade Orçamentária Superintendência Estadual da Juventude, Cultura, Esporte e Lazer - SEJUCEL.
@@ -37,14 +35,8 @@ ANEXO ÚNICO
 
 CRÉDITO ADICIONAL SUPLEMENTAR POR SUPERAVIT FINANCEIRO SUPLEMENTA
 
-Fonte Código Especificação Despesa de Valor Recurso SUPERINTENDÊNCIA ESTADUAL DA JUVENTUDE, 6.614,40 CULTURA, ESPORTE E LAZER - SEJUCEL 16.004.27.122.1015.2087 ASSEGURAR A MANUTENÇÃO 3390 0300 6.614,40 ADMINISTRATIVA DA https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=15639455&in… 1/2
+Fonte Código Especificação Despesa de Valor Recurso SUPERINTENDÊNCIA ESTADUAL DA JUVENTUDE, 6.614,40 CULTURA, ESPORTE E LAZER - SEJUCEL 16.004.27.122.1015.2087 ASSEGURAR A MANUTENÇÃO 3390 0300 6.614,40 ADMINISTRATIVA DA
 
 UNIDADE TOTAL R$ 6.614,40
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 09/10/2020, às 09:22, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0013963162 e o código CRC 89751974.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.330503/2020-61 SEI nº 0013963162
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=15639455&in… 2/2
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 09/10/2020, às 09:22, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.

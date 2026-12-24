@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 49 Disponibilização: 16/03/2023 Publicação: 15/03/2023
 
-GOVERNADORIA - CASA CIVIL
-
 LEI COMPLEMENTAR N° 1.183, DE 15 DE MARÇO DE 2023. Dispõe sobre a criação de cargos efetivos e comissionados para o Poder Judiciário do Estado de Rondônia e altera dispositivos da Lei Complementar n° 568, de 29 de março de 2010. O VICE-GOVERNADOR, no exercício do cargo de GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei Complementar:
 
 **Art. 1°** O Quadro de Pessoal do Poder Judiciário do Estado de Rondônia fica alterado com a criação dos cargos efetivos e comissionados constantes do Anexo I desta Lei Complementar.
@@ -48,7 +46,3 @@ QUADRO DE CARGOS EFETIVOS DO PJRO CONSOLIDADO ALTERA O ANEXO V, QUADRO I, DA LEI
 QUADRO DE CARGOS COMISSIONADOS DO PJRO CONSOLIDADO ALTERA O ANEXO V, QUADRO II, DA LEI COMPLEMENTAR Nº 568/2010 CARGO NÍVEL QUANT. PJ-DAS S (SECRETÁRIOS) SUPERIOR 10 PJ-DAS 5 SUPERIOR 109 PJ-DAS 4 SUPERIOR 18 PJ-DAS 3 SUPERIOR 294 PJ-DAS 2 SUPERIOR 70 PJ-DAS 1 SUPERIOR 604 TOTAL DE CARGOS COMISSIONADOS 1105
 
 Documento assinado eletronicamente por Sérgio Gonçalves da Silva, Vice Governador, em 15/03/2023, às 19:20, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0036588898 e o código CRC 393A8A68.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0005.000988/2023-61 SEI nº 0036588898

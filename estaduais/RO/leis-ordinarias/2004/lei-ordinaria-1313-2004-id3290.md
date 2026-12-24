@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ASSEMBLÉIA LEGISLATIVA
-
 LEI N° 1313, DE 01 DE ABRIL DE 2004. Matéria vetada pelo Governador do Estado e mantido o texto pela Assembléia Legislativa, do Projeto de Lei que "Altera e revoga dispositivos da Lei n° 1063, de 10 de abril de 2002" A Assembléia Legislativa do Estado de Rondônia manteve, e eu, Carlão de Oliveira, Presidente da Assembléia Legislativa, nos termos do § 7º do art. 42 da Constituição Estadual, promulgo a seguinte Lei:.
 
 **Art. 1°.** Os dispositivos da Lei n° 1063, de 10 de abril de 2002, que "Dispõe sobre a remuneração dos integrantes da carreira de Militares do Estado e dá outras providências" :, abaixo enumerados, passam a vigorar com a seguinte redação: "Art. 2°

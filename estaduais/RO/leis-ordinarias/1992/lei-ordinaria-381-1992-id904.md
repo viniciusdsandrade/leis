@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N9 381 DE 12 DE MARÇO DE 1992.
 
 Altera Tabelas de Vencimentos do
@@ -59,8 +57,6 @@ OSWALDO P\IANA FILHO
 
 Governador
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 ## ANEXO I
 
 TABELA DE VENCIMENTOS NÍVEL SUPERIOR
@@ -72,8 +68,6 @@ NS - 1 270.000,00 NS - 2 275.400,00 NS - 3 280.908,00 NS - 4 286.526,00 NS - 5 2
 m l l l l l I l I l l l I I I l l l l l l l l l I I I I l I l l l l l O i o < o^oísioiw^wwHO^rovj^ui^towHo^rasjmuiit.wwHo^cosjaiuiifc.wioH o m H 112 ZX3 > ^L lltd O
 
 z IIX íl O o no o CO G) O D < m H MM m c/> WMMNJMMMMHMHMHMMMMHMHMI-,l-,l-,l-'h-lh-Jl-ll--'l-Jl--'h-'l-'l--J M M H M MM MM ;o -í H H O O k D V O V D C O ( X ) C D N j v j v j m W ( T i U l U l U l ^ i e . 1 t . i C » W W U ) N J W N ) N ) l - , H I - l H h-1 O O O o o z ^ > mWraW^ff\MOD^Hvlit»OsJÍ>Os)JiHa)UlN)Ovl1fc.HlD(^1t.h|lí)vJ1t.M O CO (Ti 0^. WO > o i n o \*\* to O vo V£> O to 45. - J H Ul O Oi CO o 00 a \ Ul Ul Ln O» 00 o to Ul «x> CO 00 CO 00 Ul M 00 c^ •Js» to H o o o o o ^J to CP> CO COO^ to Ul un CO CO vo CO CO Ln 4S. CO i o o^ VD -~J tO to ^J CO 45. Ul to CO VX3 o <T> <y> M o 4i. to 45. o o TO O <T\ (|S» Ul Ul 45. o M o> CO M VD Ul CO •^J o <r> 4i. CO H CO to to -\*J Ul o <o CO CT> 00 CO Ul CO c^ 00 co H o o o \*—« t^ CO > m oooooooooooooooooooooooooooooooooooooo o o oooooooooooooooooooooooooooooooooooooo o o D H xi o O 7^ r-j o>
-
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
 
 k B I I Q ííí
 
@@ -98,8 +92,6 @@ V
 ., t. ,..-.r. - --•. .- ....••
 
 GOVERNO DO ESTADO DE RONDÔNIA
-
-GOVERNADORIA
 
 ## ANEXO IV
 
@@ -126,8 +118,6 @@ o CD z w H CJ LO totototototototo tO tO H• H' 1—' I—' I—'|-'l-Jr-,r-,r-J
 Ln Ln Ln cn CO o to Ln KD LO CO LO CO Ln H CO cn •!>. to h-1 O o o o VD cn »£> 00 to to -J 00 •fc. CTi to LO <x> o cn o\ H o .£> IO •fc» o o ^J CTl 4^ H tfc> 4^. CO cr> -J O •Ê. -J V£> ^D Ln CO cr» CO LO O o o o O CO TZ O o o o o o o o o o o o o o o o o o o o o o o a O o o o o o o o o o o o o o o o o o o o o o o o>
 
 '-í?
-
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
 
 ## ANEXO VIII
 

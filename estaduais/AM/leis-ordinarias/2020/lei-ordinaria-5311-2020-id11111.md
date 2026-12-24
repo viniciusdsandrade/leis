@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.311, de 18 de novembro de 2020
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.311, DE 18 DE NOVEMBRO DE 2020.
 
 DISPÕE sobre a proibição da contratação de cônjuge, companheiro, ou qualquer parente consanguíneo ou afim, em linha reta até o segundo grau, de Secretário de Estado do Amazonas, como prestador de serviços ou produtos.
@@ -35,5 +33,3 @@ O PRESIDENTE DA MESA DIRETORA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS, n
 **Parágrafo único.** Não se enquadra na definição do caput deste artigo os acionistas de Sociedades Anônimas de Capital Aberto.
 
 **Art. 5.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

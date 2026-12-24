@@ -40,7 +40,7 @@ ASSEMBLEIA LEGISLATIVA -
 
 ALE
 
-01.001.01.031.1027.2665 REALIZAR AÇÕES DE 3390 0100 1.130.000,00 COMUNICAÇÃO E PUBLICIDADE https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=5537755&infr… 1/2
+01.001.01.031.1027.2665 REALIZAR AÇÕES DE 3390 0100 1.130.000,00 COMUNICAÇÃO E PUBLICIDADE
 
 INSTITUCIONAL
 
@@ -61,9 +61,3 @@ TOTAL R$ 1.130.000,00
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 25/02/2019, às 16:58, conforme horário oficial de Brasília, com fundamento no caput III, art. 12 do
 
 Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site h p://sei.sistemas.ro.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código verificador 4819437 e o código CRC 71F6DD36.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.020146/2019-92 SEI nº 4819437
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=5537755&infr… 2/2

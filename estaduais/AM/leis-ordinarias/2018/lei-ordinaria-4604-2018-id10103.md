@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.604, de 28 de maio de 2018
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.604, DE 28 DE MAIO DE 2018.
 
 CONCEDE o Título de Cidadã do Amazonas à conceituada Jornalista e Radialista Senhora CELES CALPÚRNIA BORGES MELO.
@@ -28,5 +26,3 @@ DECRETA:
 **Parágrafo único.** O Título referido no caput será entregue em Reunião Especial da Assembleia Legislativa, que ocorrerá em dia e hora a serem definidos pela Mesa Diretora.
 
 **Art. 2.º** Esta Lei entra em vigor na data da sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444 www.ale.am.gov.br

@@ -17,8 +17,6 @@ baixado_em: 2026-10-15
 
 LD.~ OQ3 d~~ tf ""~~~
 
-Assembleia Legislativa do Estado de Rondônia.
-
 DECRETO LEGISLATIVO N° 449, DE.' DE NOVEMBRO DE 2012~
 
 Concede Medalha do Mérito Legislativo ao Major PM Luiz Cesar Vivi.

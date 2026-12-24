@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.894, de 26 de julho de 2019
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 4.894, DE 26 DE JULHO DE 2019.
 
 INSTITUI a Caminhada em Defesa da Vida dos Animais no Estado do Amazonas.
@@ -34,5 +32,3 @@ II – conscientizar as pessoas que maus-tratos e abandono de animais são crime
 **Art. 3.º** Toda a sociedade, as escolas, as igrejas e as entidades sociais poderão participar da Caminhada.
 
 **Art. 4.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

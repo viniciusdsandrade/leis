@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 135 Disponibilização: 23/07/2024 Publicação: 23/07/2024
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.836, DE 23 DE JULHO DE 2024. Autoriza o Poder Executivo a abrir crédito adicional suplementar por excesso de arrecadação e crédito adicional suplementar por anulação, até o valor de R$ 5.096.792,00.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -60,7 +58,3 @@ E CIDADANIA - SESDEC MODERNIZAR O APARATO 15.001.06.181.2166.1276 449052 1.706.0
 APOIAR MANIFESTAÇÕES 32.001.13.392.2093.1049 CULTURAIS TRADICIONAIS 339039 1.706.0 150.000,00 E FESTAS POPULARES PRESERVAR AÇÕES DE 32.001.13.392.2143.2512 DESENVOLVIMENTO 339039 1.706.0 250.000,00 HISTÓRICO E CULTURAL IMPLEMENTAR O DESENVOLVIMENTO DO 32.001.27.811.2094.1064 449052 1.706.0 396.792,00 DESPORTO DE RENDIMENTO - PRODER 339039 1.706.0 800.000,00 TOTAL R$ 5.096.792,00
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 23/07/2024, às 11:39, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0051021570 e o código CRC 082B132C.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.004193/2024-56 SEI nº 0051021570

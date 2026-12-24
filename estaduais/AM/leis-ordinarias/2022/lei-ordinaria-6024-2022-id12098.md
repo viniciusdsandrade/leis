@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.024, de 03 de agosto de 2022
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 6024, DE 3 DE AGOSTO DE 2022.
 
 INSTITUI a realização do exame Teste do Olhinho para detecção do câncer nos olhos em recém-nascidos.
@@ -38,5 +36,3 @@ Parágrafo único: O Teste do Olhinho a que alude o caput deste artigo deverá s
 **Art. 6º** As despesas decorrentes da execução desta Lei correrão à conta de dotações orçamentárias próprias.
 
 **Art. 7º** Esta Lei entra em vigor após 90 (noventa) dias de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

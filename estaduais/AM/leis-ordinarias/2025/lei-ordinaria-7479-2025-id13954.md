@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.479, de 05 de maio de 2025
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.479, DE 5 DE MAIO DE 2025.
 
 CONCEDE o Título de Cidadã do Amazonas à Senhora RITA CRISTIANE DOS SANTOS ALMEIDA VASCONCELOS.
@@ -28,5 +26,3 @@ DECRETA:
 **Parágrafo único.** A entrega do Título que trata o caput será realizada em Reunião Especial da Assembleia Legislativa do Amazonas, que ocorrerá em dia e hora definidos pela Mesa Diretora deste Poder.
 
 **Art. 2º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

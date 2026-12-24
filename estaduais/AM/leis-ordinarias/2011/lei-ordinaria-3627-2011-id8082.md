@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.627, de 15 de junho de 2011
 
-PODER LEGISLATIVO
-
 LEI Nº 3627 de 15/06/2011
 
 DISPÕE sobre a consolidação do Plano de Cargos, Carreira e Remuneração do Quadro de Pessoal do Tribunal de Contas do Estado do Amazonas e dá outras providências.

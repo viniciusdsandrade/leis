@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI COMPLEMENTAR N° 179, DE 09 DE JULHO DE Altera o Art. 52, da Lei Complementar n° 97, de 08 de dezembro de 1993 e o da Lei II,
 
 Anexo Complementar n° 88, de 26 de agosto de 1993.

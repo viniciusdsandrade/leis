@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.849, de 12 de abril de 2022
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.849, DE 12 DE ABRIL DE 2022.
 
 INSTITUI a Campanha Lei do Minuto Seguinte, no Estado do Amazonas.

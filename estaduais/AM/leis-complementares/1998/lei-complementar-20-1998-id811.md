@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 20, de 08 de setembro de 1998
 
-PODER LEGISLATIVO
-
 LEI COMPLEMENTAR Nº 20/1998 de 08/09/1998
 
 Ementa: ALTERA a Lei Complementar nº 01, de 30 de março de 1990, e dá outras providências.

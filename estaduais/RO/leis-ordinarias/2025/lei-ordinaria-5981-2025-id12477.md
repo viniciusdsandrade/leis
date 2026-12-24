@@ -13,10 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 5.981, de 29 de janeiro de 2025
 
-30/01/2025 09:46 SEI/RO - 0056854861 - Lei
-
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.981, DE 29 DE JANEIRO DE 2025. Altera os Anexos I e II da Lei n° 5.718, de 3 de janeiro de 2024.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -34,12 +30,6 @@ Palácio do Governo do Estado de Rondônia, em 29 de janeiro de 2025, 137° da R
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 29/01/2025, às 18:39, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0056854861 e o código CRC AE8B2F8A.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.006027/2024-94 SEI nº 0056854861
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=58725270&inf… 1/1
 
 GOVERNO DO ESTADO DE RONDÔNIA Casa Civil - CASA CIVIL ADENDO GOVERNO DO ESTADO DE RONDÔNIA Secretaria de Estado do Planejamento, Orçamento e Gestão - SEPOG Plano Plurianual - 2024-2027 - Ano 2025
 
@@ -5502,10 +5492,6 @@ Total Unidade 2.824.032,00 3.181.470,00 3.183.967,00 3.372.804,00 12.562.273,00
 Total Orçamento Investimento 0,00 36.765.800,00 0,00 0,00 0,00 Total Orçamento Fiscal e 0,00 17.216.164.765,00 0,00 0,00 17.216.164.765,00 Seguridade Social Total Geral 16.077.435.997,00 17.252.930.565,00 18.383.097.475,00 19.272.116.392,00 70.987.580.429,00
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 29/01/2025, às 18:39, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0056883541 e o código CRC F1E16D91.
-
-Referência: Caso responda este(a) Adendo, indicar expressamente o Processo nº 0035.006027/2024-94 SEI nº 0056883541
 
 GOVERNO DO ESTADO DE RONDÔNIA Casa Civil - CASA CIVIL ADENDO GOVERNO DO ESTADO DE RONDÔNIA Secretaria de Estado do Planejamento, Orçamento e Gestão - SEPOG Plano Plurianual - 2024-2027 - Ano 2025
 
@@ -24462,7 +24448,3 @@ Total da Unidade: 2.824.032,00 3.181.470,00 3.183.967,00 3.372.804,00 12.562.273
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 29/01/2025, às 18:39, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do
 
 Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0056883659 e o código CRC CF527AD5.
-
-Referência: Caso responda este(a) Adendo, indicar expressamente o Processo nº 0035.006027/2024-94 SEI nº 0056883659

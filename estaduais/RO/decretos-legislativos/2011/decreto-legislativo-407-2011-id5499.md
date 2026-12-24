@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 407, de 20 de outubro de 2011
 
-Assembleia Legislativa do Estado de Rondônia.
-
 DECRETO LEGISLATIVO N° 407, DE 20 DE OUTUBRO DE 2011.
 
 Concede Título Honorífico de Honra ao Mérito ao Senhor Francisco Cumpian Chanches.

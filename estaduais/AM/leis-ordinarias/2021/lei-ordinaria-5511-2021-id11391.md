@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.511, de 01 de julho de 2021
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.511, DE 1.º DE JULHO DE 2021.
 
 MODIFICA, nos termos que especifica, a Lei n. 4.719, de 12 de dezembro de 2018.
@@ -25,5 +23,3 @@ O PRESIDENTE DA MESA DIRETORA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS, n
 **Art. 1.º** Fica acrescido o art. 10-A à Lei n. 4.719, de 12 de dezembro de 2018, com a seguinte redação: “Art. 10-A. Ficam isentos do Imposto sobre a Propriedade de Veículos Automotores - IPVA, os veículos de propriedade de pessoa responsável por pessoa com deficiência física, visual, mental severa ou profunda, ou autista.” (NR).
 
 **Art. 2.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

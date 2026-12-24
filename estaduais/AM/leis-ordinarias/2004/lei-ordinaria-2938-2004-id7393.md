@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.938, de 30 de dezembro de 2004
 
-PODER LEGISLATIVO
-
 LEI Nº 2938 de 30/12/2004
 
 AUTORIZA o Poder Executivo a promover a incorporação da CIAMAPAR Investimentos e Participações S.A., cuja criação foi autorizada pela

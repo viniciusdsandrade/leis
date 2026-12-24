@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNADORIA
-
 LEI N° 403 08 DE JUNHO DE 1992.
 
 Cria cargos efetivos, cargos em comissão e funções gratificadas com os vencimentos mensais cor
@@ -46,8 +44,6 @@ Governador
 i\\* 1^ lO\*
 
 \*\*\*\*\*\*
-
-GOVERNADORIA
 
 AO | Q I
 

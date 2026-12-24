@@ -41,8 +41,6 @@ II - por proposta individual, de iniciativa do devedor ou da Procuradoria-Geral 
 
 **Art. 4º** A proposta de transação, por qualquer modalidade, não suspende a exigibilidade dos débitos a serem transacionados nem o andamento das respectivas execuções fiscais.
 
-LEI COMPLEMENTAR 297 (012754183) SEI 00003.001814/2024-17 / pg. 1
-
 **§ 1º** O disposto no caput deste artigo não afasta a possibilidade de suspensão do processo por convenção das partes, conforme o disposto no inciso II do caput do art. 313 da Lei Federal nº 13.105, de 16 de março de 2015 (Código de Processo Civil).
 
 **§ 2º** A transação deferida não implica em novação dos débitos por ela abrangidos, nem autoriza a restituição ou a compensação, a qualquer título, de valores pagos, compensados ou incluídos em parcelamentos anteriores.
@@ -72,8 +70,6 @@ IV - renunciar aos direitos sobre os quais se fundem ações judiciais, inclusiv
 I - envolva débitos não inscritos em dívida ativa;
 
 II - envolva créditos inscritos em dívida ativa pela Procuradoria-Geral do Estado em período estranho àquele definido por ato do Procurador-Geral do Estado;
-
-LEI COMPLEMENTAR 297 (012754183) SEI 00003.001814/2024-17 / pg. 2
 
 III - tenha por objeto a redução de multa penal e seus encargos;
 
@@ -109,8 +105,6 @@ IV - utilização de créditos líquidos, certos e exigíveis, próprios ou adqu
 
 **§ 3º** O diferimento e a moratória de que trata o inciso II do caput deste artigo devem obedecer ao prazo de até 60 (sessenta meses) meses, conforme regulamentado por ato do Procurador-Geral do Estado.
 
-LEI COMPLEMENTAR 297 (012754183) SEI 00003.001814/2024-17 / pg. 3
-
 **§ 4º** As transigências de que trata este artigo devem ser aplicadas ao caso concreto a critério da Procuradoria-Geral do Estado, observado o disposto no art. 10 desta Lei.
 
 **§ 5º** Os descontos devem ser fixados em razão inversamente proporcional ao grau de recuperabilidade das dívidas, de forma que as mais bem classificadas tenham descontos menores relativamente às dívidas com pouca probabilidade de recuperação, conforme regulamentado por ato do Procurador-Geral do Estado.
@@ -145,11 +139,7 @@ VIII - qualquer questionamento judicial sobre a matéria transacionada e a próp
 
 **§ 3º** Com a rescisão da transação, os débitos nela contemplados devem retornar aos valores e termos originais a eles aplicáveis, inclusive os consectários legais e honorários advocatícios.
 
-**§ 4º** Os valores pagos na vigência da transação rescindida devem ser imputados nos débitos originais, nos termos da lei, como se transação não tivesse havido, incluindo os acréscimos legais e processuais cabíveis, sem prejuízo de outras consequências previstas no termo individual ou no edital para
-
-LEI COMPLEMENTAR 297 (012754183) SEI 00003.001814/2024-17 / pg. 4
-
-adesão.
+**§ 4º** Os valores pagos na vigência da transação rescindida devem ser imputados nos débitos originais, nos termos da lei, como se transação não tivesse havido, incluindo os acréscimos legais e processuais cabíveis, sem prejuízo de outras consequências previstas no termo individual ou no edital para adesão.
 
 **§ 5º** Aos contribuintes com transação rescindida é vedada, pelo prazo de 02 (dois) anos, contado da data de rescisão, a formalização de nova transação, ainda que relativa a débitos distintos.
 
@@ -183,8 +173,6 @@ IX - o valor do débito consolidado considerado de pequeno valor para fins de tr
 
 **§ 4º** A recuperabilidade da dívida, por aplicação dos critérios de que trata o inciso V do caput deste artigo, deve ser classificada em quatro categorias.
 
-LEI COMPLEMENTAR 297 (012754183) SEI 00003.001814/2024-17 / pg. 5
-
 **Art. 12.** Em relação aos débitos quitados com os benefícios previstos nesta Lei, os honorários advocatícios decorrentes da cobrança da dívida ativa tributária serão reduzidos na proporção da redução do crédito tributário total.
 
 **Art. 13.** Os agentes públicos que participarem do processo de composição do conflito, judicial ou extrajudicialmente, com o objetivo de celebração de transação nos termos desta Lei, somente podem ser responsabilizados, inclusive perante os órgãos públicos de controle interno e externo, quando agirem com dolo ou fraude para obter vantagem indevida para si ou para outrem.
@@ -198,9 +186,3 @@ PALÁCIO DE KARNAK, em Teresina (PI), 29 de maio de 2024.
 (assinado eletronicamente) MARCELO NUNES NOLLETO Secretário de Governo
 
 Documento assinado eletronicamente por MARCELO NUNES NOLLETO - Matr.0371313-0, Secretário de Governo do Estado do Piauí, em 29/05/2024, às 17:14, conforme horário oficial de Brasília, com fundamento no Cap. III, Art. 14 do Decreto Estadual nº 18.142, de 28 de fevereiro de 2019. Documento assinado eletronicamente por RAFAEL TAJRA FONTELES, Governador do Estado do Piauí, em 29/05/2024, às 17:16, conforme horário oficial de Brasília, com fundamento no Cap. III, Art. 14 do Decreto Estadual nº 18.142, de 28 de fevereiro de 2019.
-
-A autenticidade deste documento pode ser conferida no site https://sei.pi.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código verificador 012754183 e o código CRC 44FEDEBA.
-
-Referência: Caso responda este Documento, indicar expressamente o Processo nº SEI nº 012754183 00003.001814/2024-17
-
-LEI COMPLEMENTAR 297 (012754183) SEI 00003.001814/2024-17 / pg. 6

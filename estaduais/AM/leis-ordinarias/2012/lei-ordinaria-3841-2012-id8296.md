@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.841, de 20 de dezembro de 2012
 
-PODER LEGISLATIVO
-
 LEI Nº 3841 de 20/12/2012
 
 DISPÕE sobre a UNIDADE DE GERENCIAMENTO DO PROGRAMA DE ACELERAÇÃO DO DESENVOLVIMENTO DA EDUCAÇÃO DO AMAZONAS - UGP - PADEAM, definindo suas finalidades, competências e estrutura organizacional, fixando o seu quadro de cargos comissionados e estabelecendo outras providências.

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 130 Disponibilização: 12/07/2022 Publicação: 11/07/2022
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.385, DE 11 DE JULHO DE 2022. Dispõe sobre a regulamentação da prática esportiva eletrônica no âmbito do Estado de Rondônia.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -50,9 +48,3 @@ Palácio do Governo do Estado de Rondônia, em 11 de julho de 2022, 134° da Rep
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 11/07/2022, às 15:13, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0030272262 e o código CRC 9F795DBF. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=30482704&inf… 1/2
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.070225/2022-05 SEI nº 0030272262
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=30482704&inf… 2/2

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 100 Disponibilização: 04/06/2024 Publicação: 04/06/2024
 
-GOVERNADORIA - CASA CIVIL
-
 LEI COMPLEMENTAR N° 1.233, DE 4 DE JUNHO DE 2024.
 
 Disciplina a eficácia da Lei Complementar Estadual n° 1.218, de 18 de janeiro de 2024, e dá outras providências.
@@ -34,9 +32,3 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa de
 Palácio do Governo do Estado de Rondônia, em 4 de junho de 2024, 136° da República.
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 04/06/2024, às 15:39, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0049364449 e o código CRC AA4F5CC1.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0005.002877/2024-71 SEI nº 0049364449
-
-Lei Complementar N° 1.233 , DE 4 DE JUNHO DE 2024. (0049364449) SEI 0005.002877/2024-71 / pg. 1

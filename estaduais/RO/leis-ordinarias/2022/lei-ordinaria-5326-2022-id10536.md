@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 62 Disponibilização: 05/04/2022 Publicação: 04/04/2022
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.326, DE 4 DE ABRIL DE 2022.
 
 Altera e acresce dispositivos na Lei n° 5.245, de 7 de janeiro de 2022, e acresce dispositivo ao Decreto-Lei n° 11, de 9 de março de 1982.
@@ -82,9 +80,5 @@ Palácio do Governo do Estado de Rondônia, em 4 de abril de 2022, 134° da Rep�
 MARCOS JOSÉ ROCHA DO SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 04/04/2022, às 21:43, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0027839647 e o código CRC A8DB6254.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.068409/2022-05 SEI nº 0027839647
 
 Criado por 00767113233, versão 12 por 49755811249 em 04/04/2022 21:27:10.

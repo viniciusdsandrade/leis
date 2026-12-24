@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 4 Disponibilização: 07/01/2026 Publicação: 07/01/2026
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI COMPLEMENTAR N° 1.315, DE 6 DE JANEIRO DE 2026.
 
 Acrescenta o § 3°-A ao artigo 13 da Lei Complementar n° 1.056, de 26 de fevereiro de 2020, que “Estabelece a Estrutura Organizacional Político-Administrativa da Assembleia Legislativa do Estado de Rondônia.”, e dá outras providências.
@@ -40,11 +38,3 @@ Rondônia, 6 de janeiro de 2026; 205° da Independência e 138° da República.
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 06/01/2026, às 20:21, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-Lei Complementar N° 1.315, DE 6 DE JANEIRO DE 2026. (67810790) SEI 0005.008187/2025-14 / pg. 1
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 67810790 e o código CRC 4344237E.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0005.008187/2025-14 SEI nº 67810790
-
-Lei Complementar N° 1.315, DE 6 DE JANEIRO DE 2026. (67810790) SEI 0005.008187/2025-14 / pg. 2

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.001, de 11 de novembro de 2019
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.001, DE 11 DE NOVEMBRO DE 2019.
 
 ESTABELECE a obrigatoriedade de afixação de placa nos postos de atendimento do Sistema Público de Saúde do Estado do Amazonas, informando sobre o direito a tratamento digno, humanizado, acolhedor e livre de qualquer discriminação.
@@ -36,5 +34,3 @@ II – possibilitar atendimento digno.
 **Art. 3.º** As despesas decorrentes da execução da presente Lei correrão por conta das verbas próprias do orçamento, suplementadas se necessário.
 
 **Art. 4.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

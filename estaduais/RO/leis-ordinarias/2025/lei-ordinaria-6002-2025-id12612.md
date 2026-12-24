@@ -13,11 +13,7 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 6.002, de 23 de abril de 2025
 
-25/04/2025, 08:26 SEI/RO - 0059451993 - Lei
-
 Diário Oficial do Estado de Rondônia nº 77 Disponibilização: 24/04/2025 Publicação: 24/04/2025
-
-GOVERNADORIA - CASA CIVIL
 
 LEI N° 6.002, DE 23 DE ABRIL DE 2025. Altera e acresce dispositivos à Lei n° 5.832, de 16 de julho de 2024, que “Dispõe sobre as diretrizes para a elaboração da Lei Orçamentária de 2025.”.
 
@@ -47,18 +43,6 @@ MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 24/04/2025, às 13:35, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=61469642&inf… 1/2
-
-25/04/2025, 08:26 SEI/RO - 0059451993 - Lei
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0059451993 e o código CRC 244DD2BC.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.000368/2024-56 SEI nº 0059451993
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=61469642&inf… 2/2
-
-Diário Oficial do Estado de Rondônia nº 77 Disponibilização: 24/04/2025 Publicação: 24/04/2025
-
 GOVERNO DO ESTADO DE RONDÔNIA Casa Civil - CASA CIVIL ADENDO
 
 ANEXO ÚNICO
@@ -86,7 +70,3 @@ Notas: 1. A origem de recursos indicado pela Sefin para a fonte 540 foi o total 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 24/04/2025, às 13:35, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do
 
 Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0059457471 e o código CRC 3F79096D.
-
-Referência: Caso responda este(a) Adendo, indicar expressamente o Processo nº 0035.000368/2024-56 SEI nº 0059457471

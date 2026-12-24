@@ -35,9 +35,7 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa de
 
 #### CAPÍTULO II DOS DOCUMENTOS PÚBLICOS ESTADUAIS
 
-**Art. 6º.** Para os fins desta Lei, são arquivos públicos os conjuntos de documentos produzidos e recebidos, por órgãos e entidades públicas do Poder Executivo Estadual, em decorrência de suas https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=4560050&infr… 1/7
-
-competências.
+**Art. 6º.** Para os fins desta Lei, são arquivos públicos os conjuntos de documentos produzidos e recebidos, por órgãos e entidades públicas do Poder Executivo Estadual, em decorrência de suas competências.
 
 **Parágrafo único.** Considera-se também público o conjunto de documentos produzidos e recebidos por agentes do Poder Público, no exercício de seu cargo e/ou função; por pessoas físicas e jurídicas que, embora se submetam a regime jurídico de direito privado, desenvolvam atividades públicas, por força de lei; pelas empresas públicas, sociedades de economia mista, fundações privadas instituídas por entes políticos e territoriais e pelas concessionárias e permissionárias de serviços públicos referentes a atos praticados no exercício das funções delegadas pelo Poder Público Estadual.
 
@@ -66,8 +64,6 @@ competências.
 #### CAPÍTULO III DOS ARQUIVOS PRIVADOS DE INTERESSE PÚBLICO E SOCIAL
 
 **Art. 13.** Consideram-se arquivos privados os conjuntos de documentos produzidos ou recebidos por pessoas físicas ou jurídicas em decorrência de suas atividades.
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=4560050&infr… 2/7
 
 **Art. 14.** Os arquivos privados de pessoas físicas ou jurídicas poderão ser declarados de interesse público e social, por decreto do Governador, desde que contenham conjuntos de documentos relevantes para a história, a cultura e o desenvolvimento científico e tecnológico do Estado de Rondônia.
 
@@ -103,8 +99,6 @@ V - articular-se com os demais sistemas que atuam direta ou indiretamente na ges
 
 **Art. 19.** Integram o SEARQ:
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=4560050&infr… 3/7
-
 I - como órgão central, o Arquivo Público Estadual;
 
 II - como órgãos setoriais, as unidades responsáveis pela coordenação das atividades de gestão de documentos de arquivo nas secretarias estaduais e demais entidades do Poder Executivo Estadual;
@@ -135,7 +129,7 @@ VI - auxiliar os trabalhos de classificação e avaliação de documentos públi
 
 VII - estimular e promover a capacitação, o aperfeiçoamento, a reciclagem, o treinamento e a orientação técnica dos profissionais responsáveis pelas atividades arquivísticas das unidades integrantes do SEARQ;
 
-VIII - promover e incentivar a cooperação entre os órgãos e entidades da Administração Pública Estadual, com vistas à integração e articulação das atividades arquivísticas; https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=4560050&infr… 4/7
+VIII - promover e incentivar a cooperação entre os órgãos e entidades da Administração Pública Estadual, com vistas à integração e articulação das atividades arquivísticas;
 
 IX - promover a difusão de informações sobre o órgão, bem como garantir o acesso aos documentos públicos estaduais, observadas as restrições previstas em lei;
 
@@ -166,8 +160,6 @@ V - participar, com o órgão gestor, da formulação das diretrizes e metas do 
 #### CAPÍTULO VII DAS COMISSÕES PERMANENTES DE AVALIAÇÃO DE DOCUMENTOS
 
 **Art. 23.** Em cada órgão e entidade do Poder Executivo Estadual será constituída uma Comissão Permanente de Avaliação de Documentos (COPAD), que terá a responsabilidade de realizar o processo de análise dos documentos produzidos e acumulados no seu âmbito de atuação, com vistas a estabelecer prazos para sua guarda nas fases corrente e intermediária e sua destinação final, ou seja, eliminação ou recolhimento para guarda permanente, conforme Tabela de Temporalidade e Destinação de Documentos de Arquivo desse órgão ou entidade.
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=4560050&infr… 5/7
 
 **§ 1º.** As Comissões Permanentes de Avaliação de Documentos - COPAD são equipes permanentes e multidisciplinares instituídas nos órgãos do Poder Executivo Estadual, responsáveis pela elaboração e aplicação de Planos de Classificação e de Tabelas de Temporalidade de Documentos.
 
@@ -203,8 +195,6 @@ V - autorizar a eliminação dos documentos públicos desprovidos de valor perma
 
 **Art. 28.** Para garantir a efetiva aplicação dos Planos de Classificação e das Tabelas de Temporalidade de Documentos, as Comissões de Avaliação de Documentos de Arquivo poderão solicitar as providências necessárias para sua inclusão nos sistemas informatizados utilizados nos protocolos e arquivos de seus respectivos órgãos.
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=4560050&infr… 6/7
-
 **Art. 29.** A execução das determinações fixadas na Tabela de Temporalidade caberá às unidades setoriais de cada órgão ou entidade.
 
 **Art. 30.** Caberá ao Arquivo Público Estadual, na condição de órgão central do SEARQ, a fiscalização, a qualquer tempo, das tabelas de temporalidade.
@@ -222,9 +212,3 @@ Palácio do Governo do Estado de Rondônia, em 10 de dezembro de 2018, 131º da 
 DANIEL PEREIRA Governador
 
 Documento assinado eletronicamente por Daniel Pereira, Governador, em 10/12/2018, às 10:46, conforme horário oficial de Brasília, com fundamento no caput III, art. 12 do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site h p://sei.sistemas.ro.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código verificador 3971149 e o código CRC 0C91831B.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0024.417515/2018-12 SEI nº 3971149
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=4560050&infr… 7/7

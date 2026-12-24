@@ -16,8 +16,6 @@ baixado_em: 2026-10-15
 
 Autor'!.!.,l ~~~~~~ . D, O. nO ji~
 
-Assembleia Legislativa do Estado de Rondônia
-
 DECRETO LEGISLATIVO N° 758, DE 23 DE OUTUBRO DE 2017.
 
 Acrescenta o Parágrafo único ao art. 4°, do

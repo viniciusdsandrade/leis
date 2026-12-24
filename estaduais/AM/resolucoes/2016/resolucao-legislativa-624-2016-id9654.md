@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 624, de 28 de dezembro de 2016
 
-PODER LEGISLATIVO
-
 RESOLUÇÃO LEGISLATIVA Nº 624 de 21/12/2016
 
 MODIFICA na forma que especifica a Resolução Legislativa n. 469, de 19 de março de 2010, e dá outras providências.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 584, de 12 de fevereiro de 2015
 
-PODER LEGISLATIVO
-
 RESOLUÇÃO LEGISLATIVA Nº 584/2015 de 12/02/2015
 
 Ementa: ALTERA dispositivos da Resolução Legislativa n. 469, de 19 de março de 2010, Regimento Interno da Assembleia Legislativa do Estado do Amazonas, e dá outras providências.

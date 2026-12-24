@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 603, de 04 de abril de 1995
 
-GOVERNO DO ESTADO DE RONDÔNIA
-
 LEI NO 603 , DE 04 DE ABRIL DE 1995.
 
 Dispõe sobre a criação de Projetos e Elementos de Despesa no Orçamen to-Programa do Departamento de Es tradas de Rodagem-DER/RO, para o exercício de 1995, e dá outras pre vidências.

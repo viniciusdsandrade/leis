@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI COMPLEMENTAR N. 677 , DE 22 DE AGOSTO DE 2012. Dispõe sobre os subsídios dos Membros da Defensoria Pública do Estado de Rondônia, de que trata art. 39, § 4°, art. 134, § 2°, e art. 135, todos da Constituição da República Federativa do Brasil e dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei Complementar:

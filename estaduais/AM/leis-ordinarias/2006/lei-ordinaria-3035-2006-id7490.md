@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.035, de 22 de fevereiro de 2006
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3035 de 22/02/2006
 
 CONCEDE o Título de Cidadã do Amazonas, à Irmã Maria Ângela Alcalde Torrecilla.
@@ -28,5 +26,3 @@ CONCEDE o Título de Cidadã do Amazonas, à Irmã Maria Ângela Alcalde Torreci
 **Art. 3°** - O Poder Executivo regulamentará a presente Lei, para todos os efeitos legais.
 
 **Art. 4º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

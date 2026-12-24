@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.787, de 27 de fevereiro de 2019
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.787, DE 27 DE FEVEREIRO DE 2019.
 
 DISPÕE sobre a obrigatoriedade da exposição e venda de obras literárias de autores amazonenses, de qualquer área de conhecimento, nas estantes das livrarias e bibliotecas do Estado do Amazonas.
@@ -37,5 +35,3 @@ LEI:
 **Art. 5.º** O descumprimento ao disposto nesta Lei acarretará ao infrator, sanção administrativa na forma de multa pecuniária de 2 (dois) salários mínimos a serem destinados ao Fundo Estadual de Cultura - FEC, criado pela Lei n. 3.585, de 29 de dezembro de 2010, a partir da data do auto de infração.
 
 **Art. 6.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444 www.ale.am.gov.br

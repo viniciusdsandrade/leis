@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 r. '••'.\*t O
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 LEI N° 1394, DE 16 DE SETEMBRO DE 2004.
 
 Matéria vetada pelo Governador do Estado e mantido o texto pela Assembléia Legislativa, do Proje to de Lei que "Assegura a realização do Teste da Orelhinha' a todos os recém-nascidos no Estado de Rondônia".

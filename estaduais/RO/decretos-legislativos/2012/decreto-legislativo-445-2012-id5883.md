@@ -23,8 +23,6 @@ baixado_em: 2026-10-15
 
 ~
 
-Assembleia Legislativa do Estado de Rondônia.
-
 DECRETO LEGISLATIVO N° 445, DE 12 DE SETEMBRO DE 2012.
 
 Concede Título Honorífico de Cidadão do Estado de Rondônia ao Senhor Wilson Evaristo.

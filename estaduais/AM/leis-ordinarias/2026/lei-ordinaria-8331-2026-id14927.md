@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.331, de 26 de maio de 2026
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 8.331, DE 26 DE MAIO DE 2026.
 
 DISPÕE sobre a proibição de concessão de medalhas, honrarias, prêmios ou títulos honoríficos de reconhecimento público para pessoas condenadas pelos crimes que especifica.
@@ -42,5 +40,3 @@ V – violação dos direitos da pessoa com deficiência, nos termos da Lei Bras
 **Art. 3º** Descoberta, a qualquer tempo, a existência de condenação definitiva por qualquer dos crimes listados nesta Lei, a homenagem deverá ser revogada ou anulada.
 
 **Art. 4º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

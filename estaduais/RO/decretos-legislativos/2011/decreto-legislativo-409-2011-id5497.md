@@ -15,8 +15,6 @@ baixado_em: 2026-10-15
 
 =
 
-Assembleia Legislativa do Estado de Rondônia.
-
 DECRETO LEGISLATIVO N° 409, DE 20 DE OUTUBRO DE 2011.
 
 Concede Título Honorífico de Honra ao Mérito ao Senhor José Roberto de Maio Godoi.

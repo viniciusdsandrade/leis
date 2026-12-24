@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 196 Disponibilização: 17/10/2024 Publicação: 17/10/2024
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.893, DE 17 DE OUTUBRO DE 2024. Autoriza o Poder Executivo a abrir crédito adicional suplementar por superávit financeiro, até o valor de R$ 27.641.111,59, em favor da unidade orçamentária Fundo Estadual de Saúde - FES.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -40,7 +38,3 @@ FUNDO ESTADUAL DE 27.641.111,59 SAÚDE - FES ASSEGURAR A MANUTENÇÃO 17.012.10.
 POLÍTICAS PÚBLICAS SOBRE DROGAS ATENDER USUÁRIOS DO 17.012.10.302.2034.4005 SUS EM SITUAÇÕES 339091 2.500.0 4.874.168,67 EXCEPCIONAIS ASSEGURAR ATENDIMENTO 17.012.10.302.2034.4009 EM SAÚDE NAS UNIDADES 339034 2.501.0 16.586.036,50 HOSPITALARES MANTER SERVIÇOS DE 17.012.10.302.2034.4011 339014 2.500.0 750.000,00 SAÚDE ESPECIALIZADOS TOTAL R$ 27.641.111,59
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 17/10/2024, às 15:19, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0053847180 e o código CRC 1E6BA71B.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.001414/2024-34 SEI nº 0053847180

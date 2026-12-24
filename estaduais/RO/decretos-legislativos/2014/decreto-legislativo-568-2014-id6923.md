@@ -15,8 +15,6 @@ baixado_em: 2026-10-15
 
 ' AutoriPJZ:y; flhVnu.fn0 ~dl:O -1 I ! D. ~ Ai-' deL/AA loâJ/l -"..\_.~~
 
-Assembléia Legislativa do Estado de Rondônia
-
 DECRETO LEGISLATIVO N° 568, DE 12 DE NOVEMBRO DE 2014.
 
 Concede a Medalha do Mérito Legislativo ao Senhor Genivaldo Gonçalves Pereira de Campos.

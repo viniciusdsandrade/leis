@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.740, de 22 de dezembro de 2021
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.740, DE 22 DE DEZEMBRO DE 2021.
 
 DISPÕE sobre o direito à presença um intérprete da Língua Brasileira de Sinais - LIBRAS, para acompanhar a consulta de pré-natal e o trabalho de parto da gestante com deficiência auditiva.
@@ -34,5 +32,3 @@ DECRETA:
 **Art. 3º** O Poder Executivo poderá regulamentar esta Lei estabelecendo as normas necessárias ao seu fiel cumprimento.
 
 **Art. 4º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

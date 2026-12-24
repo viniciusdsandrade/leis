@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.754, de 29 de outubro de 2002
 
-PODER LEGISLATIVO
-
 LEI Nº 2754 de 29/10/2002
 
 REGULAMENTA o artigo 134 da Constituição do Estado do Amazonas, dispondo sobre a aquisição, destinação, utilização, regularização e alienação dos bens imóveis do Estado do Amazonas e dá outras providências. (Decreto nº 25.579 – D.Of. nº 30.767 de 26.12.05, Regulamenta esta Lei)

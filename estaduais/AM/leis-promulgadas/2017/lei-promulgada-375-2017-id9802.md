@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 375, de 17 de maio de 2017
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI PROMULGADA N. 375, DE 17 DE MAIO DE 2017.
 
 CONSIDERA o Festival Folclórico de Parintins como Patrimônio Cultural e Imaterial do Estado do Amazonas.
@@ -27,5 +25,3 @@ LEI PROMULGADA:
 **Art. 1.º** O Festival Folclórico de Parintins fica considerado como Patrimônio Cultural e Imaterial do Estado do Amazonas.
 
 **Art. 2.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444, CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

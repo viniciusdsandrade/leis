@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.665, de 15 de julho de 2025
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.665, DE 15 DE JULHO DE 2025.
 
 INSTITUI o Dia da Agricultura Irrigada no Calendário Oficial do Estado do Amazonas.
@@ -28,5 +26,3 @@ DECRETA:
 **Parágrafo único.** O Dia Estadual da Agricultura Irrigada também será destinado ao incentivo para a realização de seminários, palestras, debates, concursos culturais, exposições e outros eventos relacionados ao tema, visando à conscientização da população sobre a importância da agricultura irrigada para o desenvolvimento sustentável do Estado.
 
 **Art. 2º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

@@ -40,5 +40,3 @@ III - oferecer, através da Escola do Legislativo, treinamento e capacitação d
 **Art. 4º** - As despesas decorrentes da aplicação desta Resolução correrão à conta do Orçamento Fiscal da Assembleia Legislativa, podendo esta celebrar convênios com outras instituições conforme a necessidade para a consecução deste Programa.
 
 **Art. 5º** - Esta Resolução entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

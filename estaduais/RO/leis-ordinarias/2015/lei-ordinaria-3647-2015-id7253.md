@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 3.647, de 06 de novembro de 2015
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEIN. 3.647 , DE 6 DE NOVEMBRO DE 2015.
 
 Dispõe sobre o Plano Plurianual do Estado de Rondônia, para o período de 2016-2019, nos termos do caput do artigo 134 da constituição Estadual. 0 GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saberque a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:

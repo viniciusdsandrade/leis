@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 221 Disponibilização: 21/11/2022 Publicação: 21/11/2022
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.454, DE 21 DE NOVEMBRO DE 2022. Autoriza o Poder Executivo a abrir crédito adicional suplementar por anulação, até o valor de R$ 6.896.000,00.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -35,7 +33,7 @@ MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 CRÉDITO POR ANULAÇÃO REDUZ
 
-DO PLANEJAMENTO, 6.776.000,00 ORÇAMENTO E GESTÃO - SEPOG RESERVA DE 13.001.99.999.0000.9999 999999 0100 6.776.000,00 CONTINGÊNCIA SECRETARIA DE ESTADO 120.000,00 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=34199528&in… 1/3
+DO PLANEJAMENTO, 6.776.000,00 ORÇAMENTO E GESTÃO - SEPOG RESERVA DE 13.001.99.999.0000.9999 999999 0100 6.776.000,00 CONTINGÊNCIA SECRETARIA DE ESTADO 120.000,00
 
 DA EDUCAÇÃO - SEDUC
 
@@ -57,8 +55,6 @@ CONTROLADORIA- GERAL DO ESTADO - 100.000,00 CGE
 
 DE SEGURANÇA, DEFESA 3.800.000,00 E CIDADANIA - SESDEC 15.001.06.181.2075.2154 ASSEGURAR A 339039 0100 3.800.000,00
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=34199528&in… 2/3
-
 OPERACIONAL DA
 
 FUNDO ESPECIAL DE MODERNIZAÇÃO E REAPARELHAMENTO DA 480.000,00 POLÍCIA MILITAR DO ESTADO DE RONDÔNIA - FUMRESPOM REALIZAR OBRAS E 15.015.06.122.2020.1119 MELHORIAS DE 449051 0100 150.000,00 INFRAESTRUTURA ADQUIRIR BENS 15.015.06.181.2020.2852 449052 0100 330.000,00 PERMANENTES FUNDAÇÃO CULTURAL DO ESTADO DE 306.000,00 RONDÔNIA - FUNCER
@@ -68,9 +64,3 @@ FUNDO ESPECIAL DE MODERNIZAÇÃO E REAPARELHAMENTO DA 480.000,00 POLÍCIA MILITA
 FUNDO ESTADUAL DE 1.000.000,00 SAÚDE - FES APOIAR PREFEITURAS E ENTIDADES COM 17.012.10.302.2084.4007 334141 0100 1.000.000,00 ATUAÇÃO NA ÁREA DE SAÚDE FUNDO ESTADUAL DE ASSISTÊNCIA SOCIAL - 120.000,00 FEAS FORTALECER A GESTÃO DO SISTEMA ÚNICO DE 23.012.08.244.2114.2061 449052 0100 120.000,00 ASSISTÊNCIA SOCIAL - SUAS
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 21/11/2022, às 13:50, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0033755382 e o código CRC FDADA47B.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.069583/2022-18 SEI nº 0033755382
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=34199528&in… 3/3

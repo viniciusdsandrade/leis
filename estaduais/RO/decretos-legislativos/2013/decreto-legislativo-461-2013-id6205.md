@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 461, de 10 de abril de 2013
 
-Assembleia Legislativa do Estado de Rondônia.
-
 DECRETO LEGISLATIVO N° 461, DE 10 DE ABRIL DE 2013 .
 
 Susta o andamento de ação penal contra a Deputada Ana da 8.

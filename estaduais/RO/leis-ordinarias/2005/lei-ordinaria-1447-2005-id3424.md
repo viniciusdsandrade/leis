@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.447, de 02 de fevereiro de 2005
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 1447, DE 2 DE FEVEREIRO DE 2005.
 
 Declara de utilidade pública a Associação Metodista de Ação Social - AMAS, em Vilhena.

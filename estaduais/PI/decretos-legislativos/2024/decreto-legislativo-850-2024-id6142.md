@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 850, de 30 de abril de 2024
 
-PROPOSIÇÃO 2024/SEGOV-PI/GAB/PROTO-ALEPI Teresina/PI, 03 de maio de
-
 DECRETO LEGISLATIVO Nº 850 DE 30 DE ABRIL DE 2024 Outorga a Medalha “Petrônio Portela” ao Político Piauiense Francisco de Assis de Moraes Souza - MÃO SANTA.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ, Faço saber que o Poder Legislativo, nos termos da Resolução nº 386, de 14 de junho de 2006, aprovou e eu, promulgo o seguinte:
@@ -28,14 +26,6 @@ DECRETO LEGISLATIVO
 **Art. 3º** Este Decreto Legislativo entra em vigor na data de sua publicação. PALÁCIO PETRÔNIO PORTELLA, em Teresina (PI), 30 de abril de
 
 08/05/2024, às 10:55, conforme horário oficial de Brasília, com fundamento
-
-código verificador 012330629 e o código CRC F7283A24.
-
-SEI nº 012330629
-
-SEGOV\_Proposição SEGOV-PI/GAB/PROTO-ALEPI 012330629 SEI 00010.004820/2024-37 / pg. 1
-
-EXPEDIENTE 2024/SEGOV-PI/GAB/PROTO-ALEPI Teresina/PI, 07 de maio de
 
 OFÍCIO PRES. SGM Nº 112/2024
 
@@ -52,11 +42,3 @@ Assim, a fim de que possa o Cerimonial desta Casa Legislativa agendar a solenida
 Atenciosamente
 
 08/05/2024, às 10:56, conforme horário oficial de Brasília, com fundamento
-
-código verificador 012394565 e o código CRC BA087F51.
-
-SEGOV\_Expediente SEGOV-PI/GAB/PROTO-ALEPI 012394565 SEI 00010.004820/2024-37 / pg. 2
-
-SEI nº 012394565
-
-SEGOV\_Expediente SEGOV-PI/GAB/PROTO-ALEPI 012394565 SEI 00010.004820/2024-37 / pg. 3

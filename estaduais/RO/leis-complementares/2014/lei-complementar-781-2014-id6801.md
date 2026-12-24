@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI COMPLEMENTAR N. , DE 16 DE JUNHO DE 2014.
 
 Altera dispositivo da Lei Complementar n. 701, de 5 de março de 2013.

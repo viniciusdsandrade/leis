@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 863, de 20 de dezembro de 1999
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 863 , DE 20 DE DEZEMBRO DE 1999.
 
 Normatiza a utilização do sistema de código de barras pelos estabelecimentos comerciais e congêneres e dá outras providências.

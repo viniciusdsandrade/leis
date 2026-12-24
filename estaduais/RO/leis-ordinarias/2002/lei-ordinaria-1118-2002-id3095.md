@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.118, de 02 de setembro de 2002
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEIN0 1118 ,DE 2 DE SETEMBRO DE 2002.
 
 Declara de Utilidade Pública a Associação dos Usuários de Plantas Medicinais e Terapias Alternativas - ASSUPLAMTA, em Ariquemes.

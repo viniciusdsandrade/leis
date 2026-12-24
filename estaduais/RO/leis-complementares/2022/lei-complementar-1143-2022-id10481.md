@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 60 Disponibilização: 04/04/2022 Publicação: 01/04/2022
 
-GOVERNADORIA - CASA CIVIL
-
 LEI COMPLEMENTAR N° 1.143, DE 1° DE ABRIL DE 2022.
 
 Altera e acresce dispositivos da Lei Complementar n° 758, de 2 de janeiro de 2014.
@@ -55,7 +53,7 @@ III - ..........................................................................
 
 a) trinta e seis meses de efetivo exercício na Classe III;
 
-........................................................................................................................................................... https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_visualizar&acao\_origem=protocolo\_pesquisa\_rapida&id\_documento=277644… 1/4
+...........................................................................................................................................................
 
 **Art. 40** ............................................................................................................................................
 
@@ -97,8 +95,6 @@ III - pós-graduação, 20% (vinte por cento) sobre o vencimento básico do serv
 
 ...........................................................................................................................................................
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_visualizar&acao\_origem=protocolo\_pesquisa\_rapida&id\_documento=277644… 2/4
-
 IV - mestrado, 30% (trinta por cento) sobre o vencimento básico do servidor; e
 
 V - doutorado, 35% (trinta e cinco por cento) sobre o vencimento básico do servidor.
@@ -129,14 +125,6 @@ REFERÊNCIAS GRUPO OCUPACIONAL CLASSE A B C I R$ 7.023,63 R$ 7.374,80 R$ 7.743,5
 
 ” (NR)
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_visualizar&acao\_origem=protocolo\_pesquisa\_rapida&id\_documento=277644… 3/4
-
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 01/04/2022, às 21:03, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0027731074 e o código CRC 3175481B.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0007.534568/2021-01 SEI nº 0027731074
-
 Criado por 02253373206, versão 13 por 49755811249 em 01/04/2022 12:42:24.
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_visualizar&acao\_origem=protocolo\_pesquisa\_rapida&id\_documento=277644… 4/4

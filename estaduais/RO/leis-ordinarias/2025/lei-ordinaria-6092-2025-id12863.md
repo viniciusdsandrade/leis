@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 150 Disponibilização: 11/08/2025 Publicação: 11/08/2025
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI N° 6.092, DE 11 DE AGOSTO DE 2025.
 
 Autoriza o Poder Executivo a permutar imóvel com o município de Espigão do Oeste e dá outras providências.
@@ -34,11 +32,3 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa de
 Rondônia, 11 de agosto de 2025; 204° da Independência e 137° da República.
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 11/08/2025, às 15:04, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-Lei N° 6.092, DE 11 DE AGOSTO DE 2025. (0063032599) SEI 0064.003821/2023-58 / pg. 1
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0063032599 e o código CRC 5D79F253.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0064.003821/2023-58 SEI nº 0063032599
-
-Lei N° 6.092, DE 11 DE AGOSTO DE 2025. (0063032599) SEI 0064.003821/2023-58 / pg. 2

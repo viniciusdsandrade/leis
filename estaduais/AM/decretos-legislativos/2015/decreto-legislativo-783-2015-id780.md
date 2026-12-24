@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 783, de 29 de dezembro de 2015
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 DECRETO LEGISLATIVO N. 783, DE 29/12/2015
 
 APROVA a indicação do nome da 2.º Ten. QOAPM Elida Nazaré Gibbs dos Santos, para compor o 4.º Conselho Permanente de Disciplina (PMAM).
@@ -32,5 +30,3 @@ DESIGNAR
 4.º Conselho 2.º Ten. QOAPM Elida Nazaré a contar de Permanente de 1.º Membro Gibbs dos Santos 16/09/2015 Disciplina (PMAM)
 
 **Art. 2.º** Este Decreto Legislativo entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444, CNPJ: 04.530.820/0001-46 www.aleam.gov.br

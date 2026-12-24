@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 237 Disponibilização: 07/12/2020 Publicação: 04/12/2020
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 4.895, DE 4 DE DEZEMBRO DE 2020. Autoriza o Poder Executivo a abrir Crédito Adicional Suplementar por Anulação, até o valor de R$ 4.693.237,55, em favor da Unidade Orçamentária Fundo Estadual de Assistência Social - FEAS.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte Lei:
@@ -36,8 +34,6 @@ MARCOS JOSÉ ROCHA DOS SANTOS Governador
 CRÉDITO POR ANULAÇÃO REDUZ
 
 Fonte Código Especificação Despesa de Valor Recurso SECRETARIA DE ESTADO DA ASSISTÊNCIA E DO 3.400.807,96 DESENVOLVIMENTO SOCIAL - SEAS ASSEGURAR A MANUTENÇÃO 23.001.04.122.1015.2087 3390 0100 861.603,45 ADMINISTRATIVA DA UNIDADE
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=16824440&infra\_s… 1/4
 
 4490 0100 138.396,55
 
@@ -65,7 +61,7 @@ FORTALECIMENTO DA 23.012.08.243.2114.2303 3390 0100 971.912,04 PRIMEIRA INFÂNCI
 
 4490 0100 60.000,00
 
-FORTALECER A GESTÃO DO 140.421,90 Ú https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=16824440&infra\_s… 2/4
+FORTALECER A GESTÃO DO 140.421,90 Ú
 
 23.012.08.244.2114.2061 SISTEMA ÚNICO DE 3390 0100 ASSISTÊNCIA SOCIAL - SUAS
 
@@ -89,14 +85,6 @@ Fonte Código Especificação Despesa de Valor Recurso
 
 FUNDO ESTADUAL DE 4.693.237,55 ASSISTÊNCIA SOCIAL - FEAS DESENVOLVER AÇÕES SOCIAIS 23.012.08.244.2114.1457 REFERENTES À CALAMIDADE 3341 0100 4.693.237,55 PÚBLICA CAUSADA PELO CORONAVÍRUS (COVID-19) TOTAL R$ 4.693.237,55
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 04/12/2020, às 13:46, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 04/12/2020, às 13:46, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do
 
 Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0015022065 e o código CRC 209FD9EA.
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=16824440&infra\_s… 3/4
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.463304/2020-39 SEI nº 0015022065
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=16824440&infra\_s… 4/4

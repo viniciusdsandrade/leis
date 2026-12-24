@@ -75,7 +75,7 @@ IV - pagamento de despesas com o funcionamento e manutenção do respectivo Cons
 
 V - pagamento pela prestação de serviços às entidades conveniadas, públicas ou privadas, para a execução de programas e projetos específicos na área do trabalho;
 
-VI - aquisição de material permanente e do consumo e de outros insumos e serviços necessários ao desenvolvimento dos programas e projetos relacionados à Política Estadual de Trabalho, Emprego e Renda; https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=10504618&in... 2/7
+VI - aquisição de material permanente e do consumo e de outros insumos e serviços necessários ao desenvolvimento dos programas e projetos relacionados à Política Estadual de Trabalho, Emprego e Renda;
 
 VII - reforma, ampliação, aquisição ou locação de imóveis para prestação de serviços de atendimento ao trabalhador;
 
@@ -109,7 +109,7 @@ III - Plano de Ações e Serviços do SINE, aprovado na forma estabelecida pelo 
 
 I - exercer a função de ordenador de despesas;
 
-II - autorizar a instauração e homologação de licitação e demais procedimentos correlatos à contratação pública, nos termos da legislação aplicável à matéria; https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=10504618&in... 3/7
+II - autorizar a instauração e homologação de licitação e demais procedimentos correlatos à contratação pública, nos termos da legislação aplicável à matéria;
 
 III - assinar contratos, convênios e outros instrumentos congêneres de natureza jurídica;
 
@@ -137,7 +137,7 @@ VI - encaminhar a prestação de contas anual do FETERO aos órgãos competentes
 
 I - deliberar acerca da Política Estadual do Trabalho, Emprego e Renda, em consonância com a Política Nacional do Trabalho, Emprego e Renda;
 
-II - apreciar e aprovar o Plano de Ações e Serviços do SINE, a ser encaminhado pela Superintendência Estadual de Desenvolvimento Econômico e Infraestrutura - SEDI; https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=10504618&in... 4/7
+II - apreciar e aprovar o Plano de Ações e Serviços do SINE, a ser encaminhado pela Superintendência Estadual de Desenvolvimento Econômico e Infraestrutura - SEDI;
 
 III - acompanhar, controlar e fiscalizar a execução da Política Estadual do Trabalho, Emprego e Renda, conforme normas e regulamentos estabelecidos pelo CODEFAT, pelo Ministério da Economia e pela Coordenação Nacional do SINE;
 
@@ -171,7 +171,7 @@ XVII - a homologação do Regimento Interno dos Conselhos ou Comissões Municipa
 
 XVIII - o cumprimento das determinações e recomendações constantes da Resolução n° 831, de 2019, e suas alterações, do CODEFAT, e outras correlatas.
 
-**Art. 9°** O CETERO, constituído de forma tripartite e paritária, será composto por, no mínimo 9 (nove) e, no máximo, 18 (dezoito) membros titulares, em igual número de representantes dos trabalhadores, empregadores e do Executivo, sendo: https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=10504618&in... 5/7
+**Art. 9°** O CETERO, constituído de forma tripartite e paritária, será composto por, no mínimo 9 (nove) e, no máximo, 18 (dezoito) membros titulares, em igual número de representantes dos trabalhadores, empregadores e do Executivo, sendo:
 
 I - no mínimo 3 (três) e no máximo 6 (seis) membros titulares, mais os respectivos suplentes, indicados por entidades oficiais, representativas dos Trabalhadores;
 
@@ -205,8 +205,8 @@ III - no mínimo 3 (três) e no máximo 6 (seis) membros titulares, mais os resp
 
 **Art. 14.** O Poder Executivo Estadual regulamentará esta Lei no prazo de até 90 (noventa) dias, a partir de sua publicação.
 
-**Art. 15.** O Conselho Estadual criado pela presente Lei, permanecerá exercendo suas funções até sua regulamentação, pelo Poder Executivo Estadual. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_webåacao\_origem=arvore\_visualizar&id\_documento=105046188in... 6/7
+**Art. 15.** O Conselho Estadual criado pela presente Lei, permanecerá exercendo suas funções até sua regulamentação, pelo Poder Executivo Estadual.
 
 11/12/2019ął
 
-**Art. 16.** Esta Lei entra em vigor na data de sua publicação. Palácio do Governo do Estado de Rondônia, em 9 de dezembro de 2019, 132° da República. MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em sei! 09/12/2019, às 17:44, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e assinatura eletrônica seus §§ 19 e 2º, do Decreto nº 21.794, de 5 Abril de 2017. A autenticidade deste documento pode ser conferida no site portal do SEL, informando o código verificador 9283447 e o código CRC A1E2C131. Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0026.109730/2019-03 SEl n° 9283447 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=10504618&in... 7/7
+**Art. 16.** Esta Lei entra em vigor na data de sua publicação. Palácio do Governo do Estado de Rondônia, em 9 de dezembro de 2019, 132° da República. MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em sei! 09/12/2019, às 17:44, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e assinatura eletrônica seus §§ 19 e 2º, do Decreto nº 21.794, de 5 Abril de 2017.  Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0026.109730/2019-03 SEl n° 9283447

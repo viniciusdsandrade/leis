@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.044, de 09 de junho de 2014
 
-PODER LEGISLATIVO
-
 LEI Nº 4044 de 09/06/2014
 
 DISPÕE sobre a reestruturação da Carreira de Praças Militares do Estado do Amazonas, e dá outras providências.

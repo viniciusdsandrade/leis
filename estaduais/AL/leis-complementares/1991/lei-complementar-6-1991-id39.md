@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE ALAGOAS
-
 LEI COMPLEMENTAR NO 06/91 ALTERA DISPOSITIVOS DA LEI COMPLEMENTAR NO 01, de 27.03.90 E ADOTA OUTRAS PROVIDÊNCIAS .
 
 O GOVERNADOR DO ESTADO DE ALAGOAS Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei Complementar

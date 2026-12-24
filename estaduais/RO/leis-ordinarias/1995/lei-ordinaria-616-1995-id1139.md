@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA
-
 LEI NQ 616 , DE 04 DE AGOSTO DE 1995.
 
 Fixa os valores da remuneração dos cargos símbolos CGS-1 e CGS-2, da Ad ministração Direta do Poder Execu tivo.

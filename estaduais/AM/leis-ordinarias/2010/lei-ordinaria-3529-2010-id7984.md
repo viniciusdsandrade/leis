@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.529, de 12 de agosto de 2010
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3529 de 12/08/2010
 
 INSTITUI o Dia da Família nas Escolas do Estado do Amazonas e dá outras providências.
@@ -36,5 +34,3 @@ I - palestras e debates sobre temas atuais relacionados à cada faixa etária co
 II - exposição dos trabalhos dos alunos, com incentivo a assuntos de interesse da comunidade escolar.
 
 **Art. 4º** - Esta lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

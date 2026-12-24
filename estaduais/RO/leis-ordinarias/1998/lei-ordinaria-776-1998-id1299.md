@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 À
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 776, DE 14 DE MAIO DE 1998.
 
 Acrescenta § 2o, ao Art. Io, da Lei n° 710, de 13 de março de 1997.

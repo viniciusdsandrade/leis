@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.664, de 14 de julho de 2025
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.664, DE 14 DE JULHO DE 2025.
 
 INSTITUI diretrizes para colocação de telas de proteção em espaço aéreo nas unidades prisionais do Estado do Amazonas.
@@ -46,5 +44,3 @@ VII – as unidades prisionais poderão elaborar relatórios periódicos para av
 **Art. 4º** O Poder Executivo regulamentará esta Lei, no que for necessário à sua aplicação.
 
 **Art. 5º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

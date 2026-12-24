@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.428, de 13 de dezembro de 1996
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2428 de 13/12/1996
 
 ALTERA a redação do artigo 39 da Lei nº 2.412, de 16 de julho de 1996.
@@ -26,5 +24,3 @@ ALTERA a redação do artigo 39 da Lei nº 2.412, de 16 de julho de 1996.
 **Art. 2º** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 P
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

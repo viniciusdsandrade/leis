@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 publicado nü diário uf1c1a1 ^O6&dodia1Z/JÜL/104
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 1351, DE 9 DE JULHO DE 2004.
 
 Autoriza o Poder Executivo a alienai", através de doação, bem imóvel do Estado de Rondônia localizado no Município de Alta Floresta D'Oestc.

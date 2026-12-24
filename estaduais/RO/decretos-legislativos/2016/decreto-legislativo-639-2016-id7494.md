@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 639, de 11 de maio de 2016
 
-Assembleia Legislativa do Estado de Rondônia
-
 DECRETO LEGISLATIVO N° 639, DE 11 DE MAIO DE 2016.
 
 Concede o Título de Cidadão do Estado de Rondônia ao Desembargador Dr. Gilberto Barbosa Batista dos Santos.

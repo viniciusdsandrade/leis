@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.891, de 24 de julho de 2019
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 4.891, DE 24 DE JULHO DE 2019.
 
 TORNA obrigatória a realização do exame denominado Emissões Otoacústicas Evocadas (Teste da Orelhinha) em todos os hospitais e maternidades, no âmbito do Estado do Amazonas.
@@ -36,5 +34,3 @@ DECRETA:
 **Art. 4.º** As despesas decorrentes da execução desta Lei correrão à conta das dotações orçamentárias próprias, suplementadas se necessário.
 
 **Art. 5.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

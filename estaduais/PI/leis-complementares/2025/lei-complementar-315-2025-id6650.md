@@ -37,11 +37,7 @@ II - não dispensa a observância das normas estabelecidas na Lei de Responsabil
 
 **§ 1º** As metas de que trata o caput deverão ser fixadas de modo a assegurar que a relação entre despesas correntes e receitas correntes não supere 95% em cada exercício.
 
-**§ 2º** A elaboração e a aprovação do projeto de lei orçamentária anual, bem como a execução
-
-LEI COMPLEMENTAR 315 (018556438) SEI 00115.000283/2025-69 / pg. 1
-
-da respectiva lei, deverão ser compatíveis com a obtenção da meta de resultado corrente estabelecida na lei de diretrizes orçamentárias.
+**§ 2º** A elaboração e a aprovação do projeto de lei orçamentária anual, bem como a execução da respectiva lei, deverão ser compatíveis com a obtenção da meta de resultado corrente estabelecida na lei de diretrizes orçamentárias.
 
 **§ 3º** Em caso de descumprimento da meta de resultado corrente a que se refere o caput, os Poderes Executivo, Legislativo e Judiciário, o Ministério Público, o Tribunal de Contas e a Defensoria Pública, enquanto perdurar a situação, deverão aplicar as seguintes vedações:
 
@@ -78,8 +74,6 @@ X - concessão ou ampliação de incentivo ou benefício de natureza tributária
 **Art. 3º** Ficam estabelecidos, para cada exercício a partir de 2026, limites individualizados para o montante global das dotações orçamentárias relativas às despesas primárias correntes:
 
 I - do Poder Executivo;
-
-LEI COMPLEMENTAR 315 (018556438) SEI 00115.000283/2025-69 / pg. 2
 
 II - do Poder Judiciário;
 
@@ -119,11 +113,7 @@ VI - as despesas custeadas com receitas decorrentes de arrecadação própria do
 
 **§ 4º** A mensagem que encaminhar o projeto de lei orçamentária demonstrará a compatibilidade da programação com os limites individualizados calculados na forma prevista no § 1º deste artigo.
 
-**§ 5º** As despesas primárias correntes autorizadas na lei orçamentária anual e os respectivos créditos suplementares e especiais, inclusive reabertos, sujeitos aos limites de que trata este artigo, não
-
-LEI COMPLEMENTAR 315 (018556438) SEI 00115.000283/2025-69 / pg. 3
-
-poderão exceder aos valores máximos demonstrados nos termos do § 4º deste artigo.
+**§ 5º** As despesas primárias correntes autorizadas na lei orçamentária anual e os respectivos créditos suplementares e especiais, inclusive reabertos, sujeitos aos limites de que trata este artigo, não poderão exceder aos valores máximos demonstrados nos termos do § 4º deste artigo.
 
 **§ 6°** No caso de descumprimento de limite individualizado, aplicam-se, até o final do exercício de retorno das despesas aos respectivos limites, ao Poder ou a órgão, elencado nos incisos I a VI do caput deste artigo, que o descumpriu, sem prejuízo de outras medidas, as vedações previstas no § 3º do
 
@@ -155,8 +145,6 @@ IV - a estimativa do impacto fiscal, quando couber, das recomendações decorren
 
 **Art. 6º** Com fundamento no § 14 do art. 165 da Constituição Federal, o projeto de lei orçamentária anual deverá incorporar um marco orçamentário de médio prazo, compatível com os cenários e metas fiscais estabelecidos na lei de diretrizes orçamentárias, com o objetivo de assegurar a coerência entre o planejamento fiscal e a alocação de recursos no orçamento.
 
-LEI COMPLEMENTAR 315 (018556438) SEI 00115.000283/2025-69 / pg. 4
-
 **§ 1º** Para fins da elaboração do projeto de lei orçamentária, as despesas primárias serão desdobradas em limites setoriais plurianuais, por órgão ou unidade orçamentária, para o exercício a que se referir a proposta orçamentária e para os três seguintes, observada a compatibilidade com os limites de despesas primárias correntes estabelecidos no art. 3º desta Lei Complementar.
 
 **§ 2º** As projeções de despesas do marco orçamentário de médio prazo deverão distinguir as obrigatórias das discricionárias, observado o nível de detalhamento definido na lei de diretrizes orçamentárias.
@@ -187,11 +175,7 @@ IV - os critérios para seleção das políticas ou programas a serem avaliados;
 
 V - a forma de incorporação dos resultados das avaliações ao processo de elaboração da Lei Orçamentária Anual e à gestão orçamentária e fiscal de médio prazo.
 
-**§ 3º** O Poder Executivo poderá definir etapas de implementação da política de revisão de gastos, consideradas a capacidade institucional, a disponibilidade de dados e a complexidade dos
-
-LEI COMPLEMENTAR 315 (018556438) SEI 00115.000283/2025-69 / pg. 5
-
-programas avaliados.
+**§ 3º** O Poder Executivo poderá definir etapas de implementação da política de revisão de gastos, consideradas a capacidade institucional, a disponibilidade de dados e a complexidade dos programas avaliados.
 
 **Art. 9º** Ato do Poder Executivo disporá sobre as regras e os procedimentos para a elaboração, análise e encaminhamento de demandas que impliquem acréscimo de despesa com pessoal e encargos sociais no âmbito da administração direta, autárquica, fundacional e das empresas estatais dependentes, com o objetivo de contribuir para o controle das despesas com pessoal previsto na Lei de Responsabilidade Fiscal.
 
@@ -227,8 +211,6 @@ I - sobre os procedimentos de identificação, análise, avaliação, mitigaçã
 
 II - sobre as competências e os mecanismos de coordenação entre os órgãos e entidades da administração estadual envolvidos na gestão de riscos fiscais;
 
-LEI COMPLEMENTAR 315 (018556438) SEI 00115.000283/2025-69 / pg. 6
-
 III - sobre a consideração dos riscos ambientais e climáticos como parte integrante da política de gestão de riscos fiscais.
 
 **Art. 12.** A abertura de sociedades de economia mista ou de empresas públicas deve-se orientar pela demonstração objetiva, no respectivo projeto de lei que autorizar a criação, de que não depende do Tesouro Estadual para arcar com despesas com pessoal ou de custeio em geral ou de capital, excluídos, no último caso, aqueles provenientes de aumento de participação acionária.
@@ -256,8 +238,6 @@ II - as sociedades de economia mista e empresas públicas não dependentes exist
 I - o resultado corrente de que trata o art. 2º desta Lei Complementar será apurado e demonstrado no Relatório Resumido de Execução Orçamentária de que trata o art. 52 da Lei de Responsabilidade Fiscal;
 
 II - as despesas primárias correntes sujeitas aos limites de crescimento de que trata o art. 3º desta Lei Complementar, bem como aquelas não sujeitas, serão acompanhadas no Relatório de Gestão
-
-LEI COMPLEMENTAR 315 (018556438) SEI 00115.000283/2025-69 / pg. 7
 
 Fiscal de que trata o art. 54 da Lei de Responsabilidade Fiscal.
 
@@ -297,8 +277,6 @@ II - o plano de retorno à trajetória de convergência com as metas e limites d
 
 I - a situação fiscal do Estado;
 
-LEI COMPLEMENTAR 315 (018556438) SEI 00115.000283/2025-69 / pg. 8
-
 II - os efeitos da suspensão sobre as finanças públicas;
 
 III - a atualização do plano de retorno à trajetória fiscal compatível com esta Lei Complementar.
@@ -324,9 +302,3 @@ PALÁCIO DE KARNAK, em Teresina (PI), 06 de junho de 2025.
 (assinado eletronicamente) IVANOVICK FEITOSA DIAS PINHEIRO Secretário de Governo
 
 Documento assinado eletronicamente por RAFAEL TAJRA FONTELES, Governador do Estado do Piauí, em 06/06/2025, às 15:11, conforme horário oficial de Brasília, com fundamento no Cap. III, Art. 14 do Decreto Estadual nº 18.142, de 28 de fevereiro de 2019.
-
-A autenticidade deste documento pode ser conferida no site https://sei.pi.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código verificador 018556438 e o código CRC 38322135.
-
-Referência: Caso responda este Documento, indicar expressamente o Processo nº SEI nº 018556438 00115.000283/2025-69
-
-LEI COMPLEMENTAR 315 (018556438) SEI 00115.000283/2025-69 / pg. 9

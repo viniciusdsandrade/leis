@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 178 Disponibilização: 03/09/2021 Publicação: 03/09/2021
 
-GOVERNADORIA - CASA CIVIL
-
 LEI COMPLEMENTAR N° 1.097, DE 2 DE SETEMBRO DE 2021. Altera dispositivos da Lei Complementar n° 1.086, de 8 de março de 2021.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei Complementar:
@@ -52,9 +50,5 @@ reconhecido pelo MEC. Jornada de trabalho de 40h (quarenta horas) semanais, em r
 Palácio do Governo do Estado de Rondônia, em 2 de setembro de 2021, 133° da República.
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 03/09/2021, às 12:34, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0020418292 e o código CRC 098FB0D9.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0022.206747/2021-54 SEI nº 0020418292
 
 Criado por 87812681220, versão 2 por 02833271204 em 02/09/2021 12:39:43.

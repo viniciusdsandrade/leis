@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 2.131, de 17 de julho de 2009
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 2131, DE 17 DE JULHO DE 2009.
 
 Dispõe sobre o Dia do Taxista.

@@ -41,4 +41,4 @@ IV - o estímulo aos profissionais da saúde a realizarem o diagnóstico precoce
 
 **Art. 6°.** Esta Lei entra em vigor na data de sua publicação. Palácio do Governo do Estado de Rondônia, em 22 de julho de 2019, 131° da República. MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 23/07/2019, às 16:34, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e
 
-\* 26/07/2019 seus §§ 1º e 2º, do Decreto n° 21.794, de 5 Abril de 2017. sei! assinatura eletrônica A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 6941487 e o código CRC A57CE1DD. Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.288346/2019-06 SEl n° 6941487
+\* 26/07/2019 seus §§ 1º e 2º, do Decreto n° 21.794, de 5 Abril de 2017. sei! assinatura eletrônica  Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.288346/2019-06 SEl n° 6941487

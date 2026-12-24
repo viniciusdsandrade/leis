@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.956, de 25 de maio de 2005
 
-PODER LEGISLATIVO
-
 LEI Nº 2956 de 25/05/2005
 
 ALTERA artigo e o Anexo I da Lei nº 2.750, de 23 de setembro de 2002 (DISPÕE sobre o Plano de Cargos da SEFAZ) e o artigo 3º da Lei nº 2419, de 23 de outubro de 1996 ( CRIA o Programa de Incentivo à Ação Fiscal) e dá outras providências. (Reproduzida pelo D.O. nº 30.650 de 01.07.05)

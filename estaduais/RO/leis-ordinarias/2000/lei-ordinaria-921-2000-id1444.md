@@ -13,10 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 921, de 10 de outubro de 2000
 
-ESTADO DE RONDÔNIA
-
-ASSEMBLÉIA LEGISLATIVA
-
 LEI N° 921, DE 10 OUTUBRO DE 2000.
 
 Matéria vetada pelo Governador do Estado e mantido o íexío pela oowiliuiWiu x-.w^jl.jjí\*. ti Vn, wnj i av/jviu \.»w jLj-wí vjwv /\.U.\*OlAi-« U a Wwva jUAwUUvu ti wiJUi-i w

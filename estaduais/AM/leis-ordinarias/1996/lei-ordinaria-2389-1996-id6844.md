@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.389, de 02 de maio de 1996
 
-PODER LEGISLATIVO
-
 LEI Nº 2389 de 02/05/1996
 
 CRIA a Sociedade de Navegação, Portos e Hidrovias do Estado do Amazonas - SNPH e dá outras providências.

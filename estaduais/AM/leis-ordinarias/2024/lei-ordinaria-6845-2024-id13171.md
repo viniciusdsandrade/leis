@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.845, de 29 de abril de 2024
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.845, DE 29 DE ABRIL DE 2024.
 
 INSTITUI, no programa escolar da rede pública, a Semana de Conscientização sobre a Doação de Órgãos, Tecidos e Transplantes.
@@ -36,5 +34,3 @@ DECRETA:
 **Art. 4º** Fica revogada a Lei nº 2.915, de 27 de setembro de 2004.
 
 **Art. 5º** Esta Lei entra em vigor na da data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

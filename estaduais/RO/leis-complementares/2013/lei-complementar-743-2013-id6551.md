@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 743, de 05 de dezembro de 2013
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI COMPLEMENTAR N. 743 , DE 05 DE DEZEMBRO DE 2013.
 
 Altera e revoga dispositivos do Decreto-Lei n. 11, de 9 demarco de 1982.

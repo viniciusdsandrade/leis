@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.946, de 09 de outubro de 2013
 
-PODER LEGISLATIVO
-
 LEI Nº 3946 de 09/10/2013
 
 CRIA a SECRETARIA EXECUTIVA ADJUNTA DE SEGURANÇA INTEGRADA PARA GRANDES EVENTOS - SEASGE na estrutura da SSP/AM, DEFINE suas finalidades, competências e estrutura organizacional, FIXA o seu quadro funcional e ALTERA a Lei Delegada n. 79, de 18 de maio de 2007, e dá outras providências.

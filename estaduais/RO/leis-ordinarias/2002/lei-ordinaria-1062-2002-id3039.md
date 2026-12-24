@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE RONDONIA
-
 LEI N° 1062, 05 DE ABRIL DE 2002. Matéria vetada pelo Governador do Estado e mantido o texto pela Assembléia Legislativa, do Projeto de Lei que "Dispõe sobre diretrizes para uma política de atenção integral à saúde das pessoas portadoras de diabetes no âmbito do Sistema Único de Saúde - SUS e dá outras providências". A Assembléia Legislativa do Estado de Rondônia manteve, e eu, Natanael Silva, Presidente da Assembléia Legislativa, nos termos do § 7° do Art. 42 da Constituição Estadual, promulgo a seguinte Lei :
 
 **Art. 1°.** É responsabilidade do Estado atender as pessoas portadoras de diabetes, em todas as suas formas, assim como dos problemas de saúde relacionados à doença, devendo:

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDONIA
-
 LEI Nº
 
 DE MAIO DE 1996. • DE Dá nova redação aos artigos 3º e 5º da Lei n° 355, de 27 de dezem bro de 1991.

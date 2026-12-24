@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.307, de 11 de novembro de 2008
 
-PODER LEGISLATIVO
-
 LEI Nº 3307 de 11/11/2008
 
 CRIA o Programa de Incentivo à Primeira Habilitação, de forma gratuita, aos cidadãos a serem atendidos, inicialmente, no interior do Estado, podendo ser ampliado para a capital e dá outras providências.

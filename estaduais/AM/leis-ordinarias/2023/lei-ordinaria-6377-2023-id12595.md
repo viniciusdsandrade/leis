@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.377, de 02 de agosto de 2023
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.377, DE 2 DE AGOSTO DE 2023.
 
 PRIORIZA o atendimento de doadores de sangue raro e fenotipados convocados pelos bancos de sangue no âmbito do Estado do Amazonas.
@@ -30,5 +28,3 @@ DECRETA:
 **Parágrafo único.** Ficam definidos como doador de sangue fenotipado aquele doador que, após a doação convencional, teve seu sangue classificado por antígenos do sistema ABO, visando à maior similaridade possível com o sangue do eventual paciente receptor da transfusão, evitando a sensibilização e o desenvolvimento de anticorpos irregulares no receptor do sangue.
 
 **Art. 3º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

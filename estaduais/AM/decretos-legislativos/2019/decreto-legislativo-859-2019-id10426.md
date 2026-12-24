@@ -14,8 +14,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 859, de 15 de maio de 2019
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO N. 859, DE 15 DE MAIO DE 2019.
 
 APROVA os nomes indicados para compor o Conselho Fiscal da Agência Amazonense de Desenvolvimento Cultural - AADC.
@@ -29,5 +27,3 @@ DECRETO LEGISLATIVO:
 REPRESENTANTES DO PODER EXECUTIVO Representação Membros Titulares Membros Suplentes Secretaria de Estado da Rodrigo Belém Lima Bianca Falcão de Azêdo Fazenda - SEFAZ Secretaria de Estado de Rosineida Lima Pimentel Maronilço Moraes das Chagas Cultura - SEC REPRESENTANTES DA SOCIEDADE CIVIL Representação Membros Titulares Membros Suplentes Antônio Raimundo Barros de Sociedade Civil Afrânio de Sá Carvalho
 
 **Art. 2.º** Este Decreto Legislativo entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

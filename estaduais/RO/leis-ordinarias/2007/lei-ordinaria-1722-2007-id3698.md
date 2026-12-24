@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.722, de 16 de março de 2007
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 1722, DE 16 DE MARÇO DE 2007.
 
 Altera e acrescenta dispositivos da Lei n° 1.184, de 27 de março de 2003, e dá outras providências.

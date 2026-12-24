@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 27 Disponibilização: 09/02/2026 Publicação: 09/02/2026
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI COMPLEMENTAR N° 1.318, DE 9 DE FEVEREIRO DE 2026.
 
 Dispõe sobre o regime de transição na área denominada Estação Ecológica Soldado da Borracha, no estado de Rondônia, e dá outras providências.
@@ -38,8 +36,6 @@ I - comprovação da posse;
 II - termo de compromisso de não desmatamento, conforme código florestal;
 
 III - termo de compromisso de não utilização de queimadas na propriedade;
-
-Lei Complementar N° 1.318, DE 9 DE FEVEREIRO DE 2026. (69036762) SEI 0005.000431/2026-73 / pg. 1
 
 **§ 2°** A posse será comprovada por:
 
@@ -73,8 +69,6 @@ V - decisão judicial provisória ou definitiva.
 
 **Art. 7°** Durante o período do PERT, fica autorizada a abertura de novos cadastros de produtores junto à Sefin e ao Idaron e manejo florestal sustentável.
 
-Lei Complementar N° 1.318, DE 9 DE FEVEREIRO DE 2026. (69036762) SEI 0005.000431/2026-73 / pg. 2
-
 **Art. 8°** O PERT estabelecido por esta Lei Complementar possui caráter cautelar e não implica anistia, perdão ou convalidação de infrações ambientais já apuradas ou a apurar, permanecendo aplicáveis as sanções previstas na legislação vigente.
 
 **Art. 9°** A fiscalização do Programa será exercida pela Sedam, com apoio de outros órgãos competentes, assegurada a participação social.
@@ -92,9 +86,3 @@ Rondônia, 9 de fevereiro de 2026; 205° da Independência e 138° da República
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 09/02/2026, às 21:32, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 69036762 e o código CRC 026B662D.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0005.000431/2026-73 SEI nº 69036762
-
-Lei Complementar N° 1.318, DE 9 DE FEVEREIRO DE 2026. (69036762) SEI 0005.000431/2026-73 / pg. 3

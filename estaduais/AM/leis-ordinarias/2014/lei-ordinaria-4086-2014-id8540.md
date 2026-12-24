@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.086, de 17 de novembro de 2014
 
-PODER LEGISLATIVO
-
 LEI Nº 4086 de 17/11/2014
 
 ALTERA, na forma que especifica, a Lei Delegada n. 107, de 18 de maio de 2007, e dá outras providências.

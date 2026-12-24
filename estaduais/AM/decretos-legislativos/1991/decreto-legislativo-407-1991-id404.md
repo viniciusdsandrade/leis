@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 407, de 06 de novembro de 1991
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO Nº 407 de 06/11/1991
 
 Ementa:
@@ -30,5 +28,3 @@ DECRETO LEGISLATIVO
 **Art. 1º** - fica concedida licença ao Deputado RONALDO TIRADENTES, para ausentar-se do País, no período de 25 a 31 de outubro do corrente ano, com destino a Ciudad Del Leste no Paraguai.
 
 **Art. 2º** - Respeitado o disposto no artigo anterior, este Decreto Legislativo entrará em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N. 3.953 , DE 19 DE DEZEMBRO DE 2016. Dá nova redação ao artigo 1° da Lei n° 3.940, de 6 de dezembro de 2016, que "Autoriza o Poder Executivo a abrir crédito adicional suplementar por anulação, respeitando as fontes de recursos para atender despesas correntes com pessoal e encargos sociais, juros e encargos da dívida e amortização da dívida.i.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:

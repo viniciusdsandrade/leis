@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.291, de 14 de julho de 2023
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.291, DE 14 DE JULHO DE 2023.
 
 DISPÕE sobre a instituição do Serviço de Denúncia de Violência contra Pessoas Idosas através do número de WhatsApp.
@@ -52,5 +50,3 @@ V – a violência financeira ou material.
 **Art. 7º** O Poder Executivo poderá celebrar convênios a fim de instituir políticas conjuntas para apurar as denúncias de violência contra a pessoa idosa e encaminhar estas denúncias aos órgãos competentes, tendo em vista a existência de redes de atenção locais e regionais.
 
 **Art. 8º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

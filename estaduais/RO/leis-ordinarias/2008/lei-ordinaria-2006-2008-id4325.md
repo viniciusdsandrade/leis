@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 2.006, de 16 de dezembro de 2
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEIN°2006.DE 16 DE DEZEMBRO DE 2008.
 
 Declara de utilidade pública a Associação Comunitária dos Moradores do Bairro Nova Esperança, localizada na cidade de Porto Velho.

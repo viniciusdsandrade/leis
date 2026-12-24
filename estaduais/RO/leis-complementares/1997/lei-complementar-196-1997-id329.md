@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 196, de 22 de dezembro de 1997
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI COMPLEMENTAR N° 196,DE 22 DE DEZEMBRO DE 1997.
 
 Dispõe sobre o Centro de Medicina Tropical de Rondônia, e dá outras providências.

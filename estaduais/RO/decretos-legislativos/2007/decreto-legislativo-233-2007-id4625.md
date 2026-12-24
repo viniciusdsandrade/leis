@@ -15,8 +15,6 @@ baixado_em: 2026-10-15
 
 G T
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 233, DE 21 DE NOVEMBRO DE 2007.
 
 Concede a Medalha do Mérito Legislativo ao Tenente PM Augusto Prudente de Almeida.

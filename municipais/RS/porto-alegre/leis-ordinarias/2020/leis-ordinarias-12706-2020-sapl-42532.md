@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 0438/2019 http
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/42532"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/2020/42532/3317_cl_288225_1.pdf"
 sha256_fonte: "a276eb3f544e2a4384177730f9ec3e484bc3c94c9a81e32da4ce8f066734a7db"
-sha256_texto: "dd6ddb1f83f47875d70a6846461a00b216d7ee690a68cb65d6f06eb54a717d13"
+sha256_texto: "a2f22f61bdf6ab66b4d0b8dd78a1f93698f2157f305ab6cb394e9d9215a32005"
 baixado_em: "2026-12-22"
 data_no_cadastro: "2020-04-07"
 observacao_data: "A ficha do SAPL traz 07/04/2020; a epígrafe do texto traz 01/04/2020, que cabe na ordem dos números das leis."
@@ -25,31 +25,31 @@ PROC. Nº 0438/19 PLL Nº 203/19
 
 LEI Nº 12.706, DE 1º DE ABRIL DE 2020.
 
-Altera a ementa, o art. 1º, o caput do art. 2º, o art. 3º e o art. 4º da Lei nº 10.986, de 6 de dezembro de 2010, modificando para Museu da História e da Cultura do Povo Negro - Vereador Tarciso Flecha Negra a denominação do equipamento cujas diretrizes para a construção foram ins tuídas por aquela Lei.
+Altera a ementa, o art. 1º, o caput do art. 2º, o art. 3º e o art. 4º da Lei nº 10.986, de 6 de dezembro de 2010, modificando para Museu da História e da Cultura do Povo Negro - Vereador Tarciso Flecha Negra a denominação do equipamento cujas diretrizes para a construção foram instituídas por aquela Lei.
 
 O PRESIDENTE DA CÂMARA MUNICIPAL DE PORTO ALEGRE Faço saber, no uso das atribuições que me obrigam os §§ 3º e 7° do art. 77 da Lei Orgânica do Município de Porto Alegre, que a Câmara Municipal aprovou e eu promulgo a Lei nº 12.706, de 1º de abril de 2020, como segue:
 
 **Art. 1º** Fica alterada a ementa da Lei nº 10.986, de 6 de dezembro de 2010, conforme segue:
 
-"ins tui diretrizes para a construção do Museu da História e da Cultura do Povo Negro Vereador - Tarciso Flecha Negra e dá outras providências." (NR)
+"institui diretrizes para a construção do Museu da História e da Cultura do Povo Negro Vereador - Tarciso Flecha Negra e dá outras providências." (NR)
 
 **Art. 2º** Fica alterado o art. 1º da Lei nº 10.986, de 2010, conforme segue:
 
-"Art. 1º Ficam ins tuídas diretrizes para a construção do Museu da História e da Cultura do Povo Negro - Vereador Tarciso Flecha Negra." (NR)
+"Art. 1º Ficam instituídas diretrizes para a construção do Museu da História e da Cultura do Povo Negro - Vereador Tarciso Flecha Negra." (NR)
 
 **Art. 3º** Fica alterado o caput do art. 2º da Lei nº 10.986, de 2010: conforme segue:
 
-"Art. 2º O Museu da História e da Cultura do Povo Negro - Vereador Tarciso Flecha Negra terá os seguintes obje vos:
+"Art. 2º O Museu da História e da Cultura do Povo Negro - Vereador Tarciso Flecha Negra terá os seguintes objetivos:
 
 ........................................................................................................................................" (NR)
 
 **Art. 4º** Fica alterado o art. 3º da Lei nº 10.986, de 2010, conforme segue:
 
-"Art. 3º O Museu da História e da Cultura do Povo Negro - Vereador Tarciso Flecha Negra terá, em seu acervo, fotografias, pinturas, livros, móveis e utensílios, além de outros objetos que possam recons tuir a contribuição cultural e histórica dos afrodescendentes no Município de Porto Alegre, no Estado do Rio Grande do Sul e no País." (NR)
+"Art. 3º O Museu da História e da Cultura do Povo Negro - Vereador Tarciso Flecha Negra terá, em seu acervo, fotografias, pinturas, livros, móveis e utensílios, além de outros objetos que possam reconstituir a contribuição cultural e histórica dos afrodescendentes no Município de Porto Alegre, no Estado do Rio Grande do Sul e no País." (NR)
 
 **Art. 5º** Fica alterado o art. 4º da Lei nº 10.986, de 201 0, conforme segue:
 
-"Art. 4º Para a construção do Museu da História e da Cultura do Povo Negro - Vereador Tarciso Flecha Negra, o Execu vo Municipal poderá des nar próprios municipais e celebrar convênios com órgãos públicos federais e estaduais e com en dades sem fins lucra vos da sociedade civil.'' (NR)
+"Art. 4º Para a construção do Museu da História e da Cultura do Povo Negro - Vereador Tarciso Flecha Negra, o Executivo Municipal poderá destinar próprios municipais e celebrar convênios com órgãos públicos federais e estaduais e com entidades sem fins lucrativos da sociedade civil.'' (NR)
 
 **Art. 6º** Esta Lei entra em vigor na data de sua publicação.
 
@@ -65,7 +65,7 @@ Documento assinado eletronicamente por João Carlos Cavalheiro Nedel, Vereador, 
 
 Documento assinado eletronicamente por Reginaldo da Luz Pujol, Presidente, em 20/04/2020, às 15:04, conforme horário oficial de Brasília, com fundamento no Art. 10, § 2º da Medida Provisória nº 2200-2/2001 e nas Resoluções de Mesa nºs 491/15, 495/15 e 504/15 da Câmara Municipal de Porto Alegre.
 
-A auten cidade deste documento pode ser conferida no site h ps://sei.camarapoa.rs.gov.br, informando o código verificador 0137947 e o código CRC 4603FADB.
+A auten cidade deste documento pode ser conferida no site https://sei.camarapoa.rs.gov.br, informando o código verificador 0137947 e o código CRC 4603FADB.
 
 Referência: Processo nº 161.00025/2019-51 SEI nº 0137947
 

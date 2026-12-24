@@ -15,8 +15,6 @@ baixado_em: 2026-10-15
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE RONDONIA ASSEMBLÉIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 351, DE 23 DE NOVEMBRO DE 2010.
 
 Concede a Medalha do Mérito Legislativo ao Senhor 2° Sargento PM Daniel Amorim.

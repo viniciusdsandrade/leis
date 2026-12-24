@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 70 Disponibilização: 13/04/2026 Publicação: 13/04/2026
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI N° 6.360, DE 13 DE ABRIL DE 2026.
 
 Autoriza o Poder Executivo a abrir crédito adicional suplementar por superávit financeiro, em favor da unidade orçamentária Secretaria de Estado de Finanças - Sefin, e crédito adicional suplementar por anulação, em favor da unidade orçamentária Secretaria de Estado da Juventude, Cultura, Esporte e Lazer - Sejucel, até o valor de R$ 6.144.000,00.
@@ -39,8 +37,6 @@ MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 ## ANEXO I
 
-Lei N° 6.360, DE 13 DE ABRIL DE 2026. (71090192) SEI 0035.001009/2026-88 / pg. 1
-
 CRÉDITO ADICIONAL SUPLEMENTAR POR SUPERÁVIT FINANCEIRO SUPLEMENTA Fonte Código Especificação Despesa de Valor Recurso SECRETARIA DE ESTADO 6.144.000,00 DE FINANÇAS - SEFIN ASSEGURAR A MANUTENÇÃO 14.001.04.122.1015.2087 339039 2.501.0 4.872.711,91 ADMINISTRATIVA DA UNIDADE 339039 2.753.0 1.271.288,09
 
 ## ANEXO II
@@ -53,14 +49,6 @@ CRÉDITO ADICIONAL SUPLEMENTAR POR ANULAÇÃO SUPLEMENTA Fonte Código Especific
 
 334041 2.753.0 1.250.000,00
 
-Lei N° 6.360, DE 13 DE ABRIL DE 2026. (71090192) SEI 0035.001009/2026-88 / pg. 2
-
 PROJETO DE 32.001.27.813.2094.1008 DESENVOLVIMENTO DO 334041 2.501.0 78.711,91 LAZER - PRODEL 334041 2.753.0 21.288,09
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 13/04/2026, às 13:19, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 71090192 e o código CRC B10162F5.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.001009/2026-88 SEI nº 71090192
-
-Lei N° 6.360, DE 13 DE ABRIL DE 2026. (71090192) SEI 0035.001009/2026-88 / pg. 3

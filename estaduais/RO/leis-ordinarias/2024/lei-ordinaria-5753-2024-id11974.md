@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 5.753, de 11 de abril de 2024
 
-Assembleia Legislativa do Estado de Rondônia.
-
 MENSAGEM N° 101/2024-ALE
 
 RECEBIDO NA DITEL Em W,oc42/zà& Horas On Pcirdauctat\_
@@ -83,11 +81,7 @@ Depu ad ELO CRUZ Pr — ALE/RO
 
 HARMONIA E DEFESA DO RONDONIENSE
 
-12/04/2024 08:47 SEI/ABC - 0047630774 - Lei
-
 Diário Oficial do Estado de Rondônia nº 66 Disponibilização: 12/04/2024 Publicação: 11/04/2024
-
-GOVERNADORIA - CASA CIVIL
 
 LEI N° 5.753, DE 11 DE ABRIL DE 2024. Altera e acrescenta dispositivos à Lei n° 3.830, de 27 de junho de 2016, que “Regula o processo administrativo no âmbito da Administração Pública do Estado de Rondônia”.
 
@@ -123,10 +117,6 @@ III - VETADO;
 
 IV - não ser submetido à revista pessoal, salvo se todas as demais autoridades sejam igualmente submetidas; e
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=48969514&in… 1/4
-
-12/04/2024 08:47 SEI/ABC - 0047630774 - Lei
-
 V - não ser submetido a qualquer tratamento desumano, degradante ou humilhante.
 
 **Parágrafo único.** As prerrogativas previstas aplicam-se, no que couber, aos estagiários de direito.
@@ -159,9 +149,7 @@ V - não ser submetido a qualquer tratamento desumano, degradante ou humilhante.
 
 **Parágrafo único.** VETADO.
 
-**Art. 36-J.** O advogado tem direito de se retirar, juntamente com o interessado, do recinto onde se encontre aguardando para o ato processual, após 30 (trinta) minutos do horário designado, sem ter iniciado ou ausência da autoridade que deva presidir a ele, mediante simples comunicação, sendo obrigatório expedição de certidão por parte do órgão. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=48969514&in… 2/4
-
-12/04/2024 08:47 SEI/ABC - 0047630774 - Lei
+**Art. 36-J.** O advogado tem direito de se retirar, juntamente com o interessado, do recinto onde se encontre aguardando para o ato processual, após 30 (trinta) minutos do horário designado, sem ter iniciado ou ausência da autoridade que deva presidir a ele, mediante simples comunicação, sendo obrigatório expedição de certidão por parte do órgão.
 
 **Art. 36-K.** VETADO.
 
@@ -199,10 +187,6 @@ V - permanecer sentado ou em pé e retirar-se de quaisquer locais indicados nos 
 
 **Art. 36-U.** Os órgãos de toda a administração pública direta e indireta são obrigados a manter, nos locais de atendimentos ao público e gabinetes, em local visível e de fácil acesso ao público, 1 (um) exemplar em formato físico ou a disponibilizar meios de acesso instantâneo ao seu formato digital, do Estatuto da Advocacia e a Ordem dos Advogados do Brasil - OAB e desta Lei de Processo Administrativo no âmbito da Administração Pública do Estado de Rondônia, para consulta sempre que ocorrer dúvidas processuais e sobre as prerrogativas do Advogado junto a estes órgãos, podendo o exemplar do Estatuto da
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=48969514&in… 3/4
-
-12/04/2024 08:47 SEI/ABC - 0047630774 - Lei
-
 Advocacia e a Ordem dos Advogados do Brasil OAB ser disponibilizado pela própria Ordem dos Advogados do Brasil - OAB por doação ou outro meio admitido.
 
 ##### Seção III Das Penalidades
@@ -222,9 +206,3 @@ Palácio do Governo do Estado de Rondônia, em 11 de abril de 2024, 136° da Rep
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 11/04/2024, às 21:49, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0047630774 e o código CRC 0FC9B5AD.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.001362/2024-53 SEI nº 0047630774
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=48969514&in… 4/4

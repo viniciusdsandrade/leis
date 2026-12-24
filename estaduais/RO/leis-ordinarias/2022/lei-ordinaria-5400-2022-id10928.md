@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 136 Disponibilização: 19/07/2022 Publicação: 19/07/2022
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.400, DE 18 DE JULHO DE 2022. Dispõe sobre a transferência de recursos para aumento de capital em favor da Sociedade de Portos e Hidrovias do Estado de Rondônia - SOPH, dispõe sobre a abertura do crédito adicional suplementar por superavit financeiro e crédito adicional suplementar por anulação na Secretaria de Estado do Desenvolvimento Econômico - SEDEC e dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -41,7 +39,7 @@ III - impedir ou mitigar os riscos iminentes na prestação dos serviços portu�
 
 **Art. 4°** O valor do aporte de capital de que trata esta Lei é de R$ 7.000.000,00 (sete milhões de reais), conforme planilha detalhada no Processo Sei n° 0040.033071/2022-36 dos investimentos necessários à realização dos serviços enviada pela empresa.
 
-**Parágrafo único.** O valor mencionado no caput deste artigo será liberado em uma única parcela, sendo transferida para a SOPH, na conta movimento indicada pela empresa, que deverá efetivar os registros devidos para o https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=30732538&inf… 1/2
+**Parágrafo único.** O valor mencionado no caput deste artigo será liberado em uma única parcela, sendo transferida para a SOPH, na conta movimento indicada pela empresa, que deverá efetivar os registros devidos para o
 
 aumento de capital.
 
@@ -66,9 +64,3 @@ Palácio do Governo do Estado de Rondônia, em 18 de julho de 2022, 134° da Rep
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 18/07/2022, às 14:40, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0030507005 e o código CRC C59F531D.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0040.033071/2022-36 SEI nº 0030507005
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=30732538&inf… 2/2

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 101 Disponibilização: 18/05/2021 Publicação: 17/05/2021
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 4.989, DE 17 DE MAIO DE 2021.
 
 Altera, acresce e revoga dispositivos da Lei n° 3.571, de 23 de junho de 2015.
@@ -47,16 +45,10 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa de
 
 **Art. 3°** Fica revogado o § 1° do art. 1° da Lei n° 3.571, de 23 de junho de 2015.
 
-**Art. 4°** Esta Lei entra em vigor na data de sua publicação. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=20048372&in… 1/2
+**Art. 4°** Esta Lei entra em vigor na data de sua publicação.
 
 Palácio do Governo do Estado de Rondônia, em 17 de maio de 2021, 133° da República.
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 17/05/2021, às 20:06, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0017990778 e o código CRC 34118EB5.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0030.170106/2021-55 SEI nº 0017990778
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=20048372&in… 2/2
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 17/05/2021, às 20:06, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.

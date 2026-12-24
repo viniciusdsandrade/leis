@@ -43,7 +43,7 @@ VIII - Cartão do Programa de Integração Social - PIS ou do Programa de Assist
 
 IX - Cópia da Declaração de Imposto de Renda encaminhada à Receita Federal relativa ao último exercício fiscal, ou declaração de bens e valores que constituam patrimônio (modelo ALE/RO);
 
-X - Certificado de Reservista ou de dispensa, 1 (uma) fotocópia; https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=10090309&i... 1/21
+X - Certificado de Reservista ou de dispensa, 1 (uma) fotocópia;
 
 XI - declaração de não acúmulo de cargo, emprego ou função pública (modelo ALE);
 
@@ -79,7 +79,7 @@ IV - aviso de férias - último.
 
 **§ 6º.** Toda alteração salarial, no período em que estiver exercendo suas funções junto à Assembleia Legislativa do Estado de Rondônia, deverá ser apresentada à Superintendência de Recursos Humanos pelo próprio servidor cedido, por meio de documento oficial do órgão de origem, a fim de que, a partir de então, produza os efeitos jurídicos respectivos."
 
-**Art. 3°.** Fica alterado o Parágrafo único do artigo 18 da Lei Complementar n° 967, de 2018, que passa a vigorar com a seguinte redação: ẠạồArt. 18. 2/21 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=10090309&i...
+**Art. 3°.** Fica alterado o Parágrafo único do artigo 18 da Lei Complementar n° 967, de 2018, que passa a vigorar com a seguinte redação: ẠạồArt. 18. 2/21
 
 **Parágrafo único.** Tanto a Cota descrita no inciso I, quanto o valor mensal descrito no inciso II, não poderão ser superiores a 75% (setenta e cinco por cento) do valor da cota de gabinete fixada para o Deputado FederaliẠạ
 
@@ -95,7 +95,7 @@ AT 01-30 Assessor Técnico
 
 Assistente Parlamentar ASP 01-30
 
-AST 01-30 Assistente Técnico TABELA 16 SECRETARIA ADMINISTRATIVA Código Unidade Quant. Cargo Remuneração Administrativa IRDS-2 Secretário Administrativo DGS-2 Chefe de Gabinete AT 01-30 Assessor Técnico AST 01-30 Assistente Técnico GABINETE DO Chefe de Divisão SECRETÁRIO DGS-3 Elaboração De Termo De Referência AT 01-30 Assessor Técnico AST 01-30 Assistente Técnico https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=10090309&i... 3/21
+AST 01-30 Assistente Técnico TABELA 16 SECRETARIA ADMINISTRATIVA Código Unidade Quant. Cargo Remuneração Administrativa IRDS-2 Secretário Administrativo DGS-2 Chefe de Gabinete AT 01-30 Assessor Técnico AST 01-30 Assistente Técnico GABINETE DO Chefe de Divisão SECRETÁRIO DGS-3 Elaboração De Termo De Referência AT 01-30 Assessor Técnico AST 01-30 Assistente Técnico
 
 TABELA 29 SECRETARIA DE ENGENHARIA E ARQUITETURA Código Quant. Unidade Administrativa Cargo Remuneração Secretário de Engenharia e RDS-2 Arquitetura GABINETE DO Secretária de Gabinete DGS-6 SECRETÁRIO AT 01-30 Assessor Técnico
 
@@ -103,11 +103,11 @@ AST 01-30 Assistente Técnico Diretor de Departamento de DGS-2 Engenharia AT 01-
 
 AT 01-30 Assessor Técnico AST 01-30 Assistente Técnico DEPARTAMENTO DE Diretor de Departamento de ARQUITETURA E DGS-2 Arquitetura e Urbanismo URBANISMO AT 01-30 Assessor Técnico AST 01-30 Assistente Técnico Gerente de Assessoramento e DGS-1 Acompanhamento de Emendas Parlamentares GERÊNCIA DE ASSESSORAMENTO E ACOMPANHAMENTO DE
 
-EMENDAS PARLAMENTARES AT 01-30 Assessor Técnico AST 01-30 Assistente Técnico https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=10090309&i... 4/21
+EMENDAS PARLAMENTARES AT 01-30 Assessor Técnico AST 01-30 Assistente Técnico
 
-**Art. 6°.** Ficam alterados os itens II, X.1, X.6, X.7, X.9, X.10, X.14, X. 17, X.18, X.19, X.20, do Anexo VII da Lei Complementar n° 967, de 2018, que passam a vigorar com a seguinte redação: "II. GABINETE DA PRESIDÊNCIA 1. Chefia de Gabinete da Presidência 2. Assessor Executivo 3. Assessor Especial da Presidência X.1. SUPERINTENDÊNCIA DE COMPRAS E LICITAÇÕES 1. Gabinete do Superintendente 2. Departamento de Compras 2.1. Diretor Departamento de Compras 2.2. Presidente da Comissão Permanente de Licitação 2.3. Presidente da Comissão Permanente de Pregão 2.4. Membros das Comissões X.6. DEPARTAMENTO DE RÁDIO E TV/ALE 1. Diretor do Departamento 2. Divisão de Áudio e Vídeo X.7. SECRETARIA ADMINISTRATIVA 1. Gabinete da Secretaria 1.2 Chefe de Gabinete 1.3. Divisão de Elaboração de Termo de Referência X.9. SUPERINTENDÊNCIA DE LOGÍSTICA 1. Gabinete do Superintendente 2. Departamento de Almoxarifado e Patrimônio 2.1. Divisão de Documentação e Arquivo 2.2. Divisão de Transporte X.10. DEPARTAMENTO DE COMUNICAÇÃO INTERNA E EXTERNA 1. Diretor do Departamento https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=100903098i... 5/21
+**Art. 6°.** Ficam alterados os itens II, X.1, X.6, X.7, X.9, X.10, X.14, X. 17, X.18, X.19, X.20, do Anexo VII da Lei Complementar n° 967, de 2018, que passam a vigorar com a seguinte redação: "II. GABINETE DA PRESIDÊNCIA 1. Chefia de Gabinete da Presidência 2. Assessor Executivo 3. Assessor Especial da Presidência X.1. SUPERINTENDÊNCIA DE COMPRAS E LICITAÇÕES 1. Gabinete do Superintendente 2. Departamento de Compras 2.1. Diretor Departamento de Compras 2.2. Presidente da Comissão Permanente de Licitação 2.3. Presidente da Comissão Permanente de Pregão 2.4. Membros das Comissões X.6. DEPARTAMENTO DE RÁDIO E TV/ALE 1. Diretor do Departamento 2. Divisão de Áudio e Vídeo X.7. SECRETARIA ADMINISTRATIVA 1. Gabinete da Secretaria 1.2 Chefe de Gabinete 1.3. Divisão de Elaboração de Termo de Referência X.9. SUPERINTENDÊNCIA DE LOGÍSTICA 1. Gabinete do Superintendente 2. Departamento de Almoxarifado e Patrimônio 2.1. Divisão de Documentação e Arquivo 2.2. Divisão de Transporte X.10. DEPARTAMENTO DE COMUNICAÇÃO INTERNA E EXTERNA 1. Diretor do Departamento
 
-2. Divisão de Autuação Processual Interna 3. Divisão de Protocolo Geral X.14. CONTROLADORIA GERAL 1. Gabinete da Controladoria 2. Consultoria Técnica 3. Departamento de Gestão Orçamentária, Financeira e Patrimonial 3.1. Diretor do Departamento 3.2. Divisão de Aplicação das Normas Técnicas e Contábeis X.17. SECRETARIA DE SEGURANÇA INSTITUCIONAL 1. Gabinete do Secretário 2. Assessoria Militar Especial 3. Assessoria Militar 4. Departamento de Polícia Legislativa 4.1. Diretor do Departamento 4.2. Divisão de Monitoramento e Segurança Patrimonial 4.3. Divisão de Policiamento, Informação e Controle Operacional 5. Departamento de Polícia Legislativa do Interior 5.1. Diretor do Departamento de Segurança Legislativa do Interior 6. Superintendência de Assuntos Estratégicos 6.1. Gabinete do Superintendente X.18. SECRETARIA DE PLANEJAMENTO E ORÇAMENTO 1. Gabinete do Secretário 2. Departamento de Planejamento e Acompanhamento Orçamentário 2.1. Diretor do Departamento 2.2. Divisão de Acompanhamento Orçamentário e Informações Gerenciais 2.3. Divisão de Execução Orçamentária X.19. SECRETARIA DE MODERNIZAÇÃO DA GESTÃO https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=10090309&i... 6/21
+2. Divisão de Autuação Processual Interna 3. Divisão de Protocolo Geral X.14. CONTROLADORIA GERAL 1. Gabinete da Controladoria 2. Consultoria Técnica 3. Departamento de Gestão Orçamentária, Financeira e Patrimonial 3.1. Diretor do Departamento 3.2. Divisão de Aplicação das Normas Técnicas e Contábeis X.17. SECRETARIA DE SEGURANÇA INSTITUCIONAL 1. Gabinete do Secretário 2. Assessoria Militar Especial 3. Assessoria Militar 4. Departamento de Polícia Legislativa 4.1. Diretor do Departamento 4.2. Divisão de Monitoramento e Segurança Patrimonial 4.3. Divisão de Policiamento, Informação e Controle Operacional 5. Departamento de Polícia Legislativa do Interior 5.1. Diretor do Departamento de Segurança Legislativa do Interior 6. Superintendência de Assuntos Estratégicos 6.1. Gabinete do Superintendente X.18. SECRETARIA DE PLANEJAMENTO E ORÇAMENTO 1. Gabinete do Secretário 2. Departamento de Planejamento e Acompanhamento Orçamentário 2.1. Diretor do Departamento 2.2. Divisão de Acompanhamento Orçamentário e Informações Gerenciais 2.3. Divisão de Execução Orçamentária X.19. SECRETARIA DE MODERNIZAÇÃO DA GESTÃO
 
 1. Gabinete do Secretário 2. Divisão de Qualidade da Gestão X.20. SECRETARIA DE ENGENHARIA E ARQUITETURA 1. Gabinete do Secretário 2. Departamento de Engenharia 2.1. Diretor de Departamento 2.1.1. Divisão de Manutenção Predial 3. Departamento de Arquitetura e Urbanismo 3.1 Diretor do Departamento 4. Gerência de Assessoramento e Acompanhamento de Emendas Parlamentares 4.1 Gabinete do Gerente."
 
@@ -165,7 +165,7 @@ XIII - controlar os prazos de vigência das atas, notificando os setores requisi
 
 XIV - propor adequações nas atas, para melhor adequação às finalidades de interesse público;
 
-XV - receber os pedidos de adesão às atas de registro de preços, controlar o saldo e demais atos inerentes à carona; https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=10090309&i... 8/21
+XV - receber os pedidos de adesão às atas de registro de preços, controlar o saldo e demais atos inerentes à carona;
 
 XVI - realizar análise dos termos de referências elaborados pela Secretaria Administrativa e demais órgãos;
 
@@ -199,9 +199,7 @@ IV - disciplinar tecnicamente as licitações em sua fase interna, a ser levada 
 
 V - diligenciar para que seus atos, registros, cadastros e bancos de dados tenham a publicação necessária e a mais ampla divulgação, inclusive por meio da sua disponibilização na página da Assembleia na rede mundial de computadores, na forma da legislação específica; e
 
-VI - exercer outras competências compatíveis com as atividades da Comissão Permanente de Pregão, inclusive quanto ao credenciamento dos interessados, o recebimento dos envelopes das propostas https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=10090309&i... 9/21
-
-de preços e da documentação de habilitação, a abertura dos envelopes das propostas de preços, o seu exame e a classificação dos proponentes, a condução dos procedimentos relativos aos lances e à escolha da proposta ou do lance de menor preço, a adjudicação da proposta de menor preço, a elaboração de ata, a condução dos trabalhos da equipe de apoio, o recebimento, o exame e a decisão sobre recursos; e o encaminhamento do processo devidamente instruído, após a adjudicação, à autoridade superior, visando a homologação e a contratação. X.2. SUPERINTENDÊNCIA DE RECURSOS HUMANOS 2. Gerência de Gestão de Pessoas e Folha de Pagamento: A Gerência de Gestão de Pessoas compete auxiliar a Superintendência de Recursos Humanos no planejamento, coordenação e supervisão de toda política administrativa, acompanhando detalhadamente a execução e elaboração da folha de pagamento dos servidores da Assembleia Legislativa, tendo as seguintes atribuições:
+VI - exercer outras competências compatíveis com as atividades da Comissão Permanente de Pregão, inclusive quanto ao credenciamento dos interessados, o recebimento dos envelopes das propostas de preços e da documentação de habilitação, a abertura dos envelopes das propostas de preços, o seu exame e a classificação dos proponentes, a condução dos procedimentos relativos aos lances e à escolha da proposta ou do lance de menor preço, a adjudicação da proposta de menor preço, a elaboração de ata, a condução dos trabalhos da equipe de apoio, o recebimento, o exame e a decisão sobre recursos; e o encaminhamento do processo devidamente instruído, após a adjudicação, à autoridade superior, visando a homologação e a contratação. X.2. SUPERINTENDÊNCIA DE RECURSOS HUMANOS 2. Gerência de Gestão de Pessoas e Folha de Pagamento: A Gerência de Gestão de Pessoas compete auxiliar a Superintendência de Recursos Humanos no planejamento, coordenação e supervisão de toda política administrativa, acompanhando detalhadamente a execução e elaboração da folha de pagamento dos servidores da Assembleia Legislativa, tendo as seguintes atribuições:
 
 I - supervisionar, acompanhar e controlar os trabalhos das unidades da Gerência, identificando a metodologia adequada e estratégias gerenciais, propiciando suporte para um desenvolvimento dos exercícios das competências;
 
@@ -219,7 +217,7 @@ VII - coordenar e orientar a elaboração de estudos, visando a formulação e a
 
 VIII - elaborar relatório mensal de acompanhamento de acréscimo da folha de pagamento, desmembrando-o por natureza da despesa e comparando o quantitativo de servidores beneficiados e o valor total gasto; e
 
-IX - exercer outras atribuições compatíveis com a natureza da Gerência, ou que forem designado pelo superior. 2.1. Departamento de Cadastro, Informações e Suporte Previdenciário: X.9. SUPERINTENDÊNCIA DE LOGÍSTICA: Compete a coordenação, fiscalização e controle dos trabalhos de manutenção, limpeza, conservação dos bens, e o funcionamento das instalações hidráulicas e elétricas da Assembleia Legislativa, vinculado e subordinado às Secretarias Administrativa e Geral, possuindo as seguintes atribuições: https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=10090309... 10/21
+IX - exercer outras atribuições compatíveis com a natureza da Gerência, ou que forem designado pelo superior. 2.1. Departamento de Cadastro, Informações e Suporte Previdenciário: X.9. SUPERINTENDÊNCIA DE LOGÍSTICA: Compete a coordenação, fiscalização e controle dos trabalhos de manutenção, limpeza, conservação dos bens, e o funcionamento das instalações hidráulicas e elétricas da Assembleia Legislativa, vinculado e subordinado às Secretarias Administrativa e Geral, possuindo as seguintes atribuições:
 
 I - supervisionar o funcionamento das instalações hidráulicas e elétricas, bem como de seus respectivos aparelhos;
 
@@ -259,7 +257,7 @@ II - proceder ao recebimento e guarda dos documentos legislativos e administrati
 
 III - processar tecnicamente os documentos legislativos e administrativos, para fins de recuperação;
 
-IV - aplicar a tecnologia de miniaturização de documentos, em microfilme ou computador, com vistas à segurança do acervo e à economia do espaço físico no seu armazenamento; https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=10090309&... 11/21
+IV - aplicar a tecnologia de miniaturização de documentos, em microfilme ou computador, com vistas à segurança do acervo e à economia do espaço físico no seu armazenamento;
 
 V - manter sigilo e discrição sobre as informações reservadas, arquivadas na Divisão;
 
@@ -287,7 +285,7 @@ X - atender a requisição de veículos feita por membros da Mesa e Deputados, d
 
 XI - executar quaisquer outras atividades correlatas ao serviço. X.10. DEPARTAMENTO DE COMUNICAÇÃO INTERNA E EXTERNA: Ao Departamento de comunicação Interna e Externa, órgão vinculado e subordinado às Secretarias Administrativa e Secretaria Geral, tem como competência: X.17. SECRETARIA DE SEGURANÇA INSTITUCIONAL 6.1. Superintendente de Assuntos Estratégicos compete:
 
-IV - assessorar, atender demanda investigatória e/ou apoiar a Corregedoria, a Ouvidoria e as Comissões Parlamentares de Inquérito, quando solicitado; https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=10090309... 12/2łł
+IV - assessorar, atender demanda investigatória e/ou apoiar a Corregedoria, a Ouvidoria e as Comissões Parlamentares de Inquérito, quando solicitado; 12/2łł
 
 X.19. SECRETARIA DE MODERNIZAÇÃO DA GESTÃO A Secretaria de Modernização da Gestão compete orientar, coordenar e supervisionar a execução das atividades específicas do Departamento e Divisões a ela subordinados; órgão vinculado e subordinado diretamente a Secretaria Geral, contendo as seguintes atribuições: 1. Secretário de Modernização da Gestão tem as seguintes atribuições:
 
@@ -321,7 +319,7 @@ XIV - elaborar e executar os projetos técnicos de modernização da Assembleia 
 
 XV - propor alterações e modificações nos projetos de modernização da Assembleia Legislativa;
 
-XVI - acompanhar, a implementação das ações dos projetos de modernização de forma articulada e integrada com os demais setores da Assembleia Legislativa; e https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=10090309... 13/21
+XVI - acompanhar, a implementação das ações dos projetos de modernização de forma articulada e integrada com os demais setores da Assembleia Legislativa; e
 
 XVII - executar quaisquer outras atividades correlatas ao serviço. 2. Divisão de Qualidade da Gestão:
 
@@ -357,7 +355,7 @@ XII - executar quaisquer outras atividades correlatas ao serviço ou que lhe for
 
 I - planejar, coordenar, supervisionar, fiscalizar e executar os trabalhos relativos à engenharia no âmbito da Assembleia Legislativa;
 
-II - coordenar a equipe de engenharia; https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=10090309... 14/21
+II - coordenar a equipe de engenharia;
 
 III - elaborar especificações técnicas para aquisição e contratação de serviços e equipamentos;
 
@@ -395,7 +393,7 @@ VII - garantir a manutenção e conservação das edificações e instalações 
 
 VIII - realizar serviços em geral de baixa complexidade relacionados a pequenos reparos de obra civil;
 
-IX - participar na elaboração de dados e instrumentos necessários às licitações, para a contratação de empresas de serviços de manutenção; 15/21 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=10090309...
+IX - participar na elaboração de dados e instrumentos necessários às licitações, para a contratação de empresas de serviços de manutenção; 15/21
 
 X - acompanhar a equipe de fiscalização dos serviços de manutenção nos imóveis do Poder Legislativo quando forem contratados terceiros; e
 
@@ -437,7 +435,7 @@ VIII - comissionar o recebimento de obras e serviços de arquitetura atestando o
 
 IX - emitir parecer e emitir laudos técnicos quando solicitado;
 
-X - assessorar o Secretário de Engenharia e Arquitetura; https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=10090309... 16/21
+X - assessorar o Secretário de Engenharia e Arquitetura;
 
 XI - cumprir as determinações do Secretário de Engenharia e Arquitetura;
 
@@ -463,7 +461,7 @@ III - coordenar, supervisionar, monitorar e avaliar permanentemente, as ações 
 
 V - assessorar os Municípios e entidades para a solicitação de alteração, revisões e ajustes no Plano de Trabalho e Projetos, auxiliando na preparação, para posterior encaminhamento as Secretarias de Estado; e
 
-VI - outras atribuições inerentes ao cargo e que lhe forem designadas pelo seu superior. X.21. ESCOLA DO LEGISLATIVO 3. Diretoria Pedagógica A Diretoria Pedagógica é uma unidade da Diretoria responsável pela organização e apoio às atividades de planejamento dos serviços educacionais oferecidos pela Escola do Legislativo e pela supervisão de sua execução, oferecendo orientação técnica e administrativa aos processos de organização e https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=10090309... 17/21
+VI - outras atribuições inerentes ao cargo e que lhe forem designadas pelo seu superior. X.21. ESCOLA DO LEGISLATIVO 3. Diretoria Pedagógica A Diretoria Pedagógica é uma unidade da Diretoria responsável pela organização e apoio às atividades de planejamento dos serviços educacionais oferecidos pela Escola do Legislativo e pela supervisão de sua execução, oferecendo orientação técnica e administrativa aos processos de organização e
 
 da oferta dos serviços educacionais. O quadro de pessoal da Diretoria Pedagógica será composto por servidores designados pelo Diretor-Geral, em funções especificamente criadas e regulamentadas por ato normativo complementar, com caráter permanente ou temporário.
 
@@ -501,7 +499,7 @@ XVI - assessorar a Diretoria-Geral no desenvolvimento de projetos especiais;
 
 XVII - desempenhar todas as funções próprias ou correlatas à programação e à gestão das atividades finalísticas da Escola que lhe estejam afetas, além de outras que sejam delegadas pela Direção Geral;
 
-XVIII - desenvolver ações voltadas para interação maior da ALE/Escola com a comunidade, promovendo a inclusão social, promovendo a elevação da autoestima, inserção social, compreensão e prática da cidadania; https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=10090309... 18/21
+XVIII - desenvolver ações voltadas para interação maior da ALE/Escola com a comunidade, promovendo a inclusão social, promovendo a elevação da autoestima, inserção social, compreensão e prática da cidadania;
 
 XIX - promover ações em parceria com entidades públicas e privadas, atividades sociais, culturais e recreativas voltadas ao desenvolvimento da cidadania estreitando assim a relação entre o Poder Legislativo Estadual/RO - Família - Comunidade;
 
@@ -529,7 +527,7 @@ XXXI - elaborar a grade de cursos conforme a necessidade de capacitação e reci
 
 XXXII - desempenhar todas as funções próprias ou correlatas à programação e à gestão das atividades finalísticas da Escola que lhe estejam afetas, além de outras que sejam delegadas pela Direção Geral;
 
-XXXIII- oferecer cursos online gratuitos, por meio do programa Interlegis do Senado Federal, com tutoria da Escola do Legislativo, interligando os demais Estados do país, favorecendo a troca de experiências e consolidando conhecimentos; https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=10090309.. 19/21
+XXXIII- oferecer cursos online gratuitos, por meio do programa Interlegis do Senado Federal, com tutoria da Escola do Legislativo, interligando os demais Estados do país, favorecendo a troca de experiências e consolidando conhecimentos;
 
 10/11/2013
 
@@ -553,6 +551,6 @@ XLII - desempenhar todas as funções próprias ou correlatas à programação e
 
 XLIII - outras atribuições inerentes ao cargo ou que lhe forem designadas pelo superior. ATRIBUIÇÕES ESPECÍFICAS E GERAIS DOS OCUPANTES DOS CARGOS DE ASSESSOR TECNICO, ASSISTENTE TÉCNICO, ASSESSOR PARLAMENTAR, ASSISTENTE PARLAMENTAR, SECRETÁRIO DE GABINETE, SECRETÁRIO DE APOIO, ASSESSOR ESPECIAL DE GABINETE E ASSISTENTE ESPECIAL DE GABINETE.
 
-**Art. 8°.** Esta Lei Complementar entra em vigor na data de sua publicação. Palácio do Governo do Estado de Rondônia, em 14 de novembro de 2019, 131° da República. MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em sei! 14/11/2019, às 17:49, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e assinatura eletrônica seus §§ 19 e 2º, do Decreto n° 21.794, de 5 Abril de 2017. A autenticidade deste documento pode ser conferida no site portal do SEL, informando o código • verificador 8905435 e o código CRC 2136DD17. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=10090309... 20/21
+**Art. 8°.** Esta Lei Complementar entra em vigor na data de sua publicação. Palácio do Governo do Estado de Rondônia, em 14 de novembro de 2019, 131° da República. MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em sei! 14/11/2019, às 17:49, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e assinatura eletrônica seus §§ 19 e 2º, do Decreto n° 21.794, de 5 Abril de 2017. código •
 
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo n° 0005.491483/2019-18 SEl n° 8905435 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=10090309... 21/21
+Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo n° 0005.491483/2019-18 SEl n° 8905435

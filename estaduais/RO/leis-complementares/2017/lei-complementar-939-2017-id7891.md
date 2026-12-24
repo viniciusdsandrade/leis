@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI COMPLEMENTAR N. 939 , DE 10 DE ABRIL DE 2017. Altera dispositivos da Lei Complementar n° 366, de 6 fevereiro de 2007, que "Dispõe sobre os serviços de transporte rodoviário intermunicipal de passageiros do Estado de Rondônia, o regime de concessão e autorização dos serviços a concessão de terminais rodoviários e dá outras providênciasạẠại
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei Complementar:

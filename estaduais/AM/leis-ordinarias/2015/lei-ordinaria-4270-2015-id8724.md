@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.270, de 21 de dezembro de 2015
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 4270 de 21/12/2015
 
 ALTERA o Plano de Cargos, Carreira e Remuneração do Quadro de Pessoal do Tribunal de Contas do Estado do Amazonas, e dá outras providências.
@@ -44,5 +42,3 @@ VII - modifica-se, no item 6.14, a quantidade para 2.
 **Art. 5.º** Fica acrescido o seguinte parágrafo ao artigo 16 da Lei n. 3.627, de 15 de junho de 2011: “§3.º A partir de 1.º de janeiro de 2017, só será concedida a progressão funcional ao servidor que demonstrar que no exercício imediatamente anterior tenha participado, com aproveitamento, de no mínimo 40 (quarenta) horas de atividades de treinamento, estudos, qualificação profissional ou acadêmica, patrocinados ou reconhecidos previamente pela Escola de Contas Públicas do Tribunal de Contas do Estado do Amazonas.”
 
 **Art. 6.º** Esta Lei entra em vigor no dia 1.º de janeiro de 2016, revogadas as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

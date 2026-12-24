@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.977, de 10 de setembro de 1990
 
-PODER LEGISLATIVO
-
 LEI Nº 1977 de 10/09/1990
 
 DISPÕE sobre o Quadro de Pessoal do Instituto de Dermatologia Tropical e Venereologia Alfredo da Matta.

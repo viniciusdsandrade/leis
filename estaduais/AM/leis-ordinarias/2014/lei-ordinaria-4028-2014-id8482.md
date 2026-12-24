@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.028, de 06 de maio de 2014
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 4028 de 06/05/2014
 
 DISPÕE sobre a criação da Delegacia Especializada em Combate ao Furto de Energia, Água, Gás e Serviços de Telecomunicações, e dá outras providências.
@@ -32,5 +30,3 @@ b) .............................................................................
 Lei Delegada n. 87, de 18 de maio de 2007, republicada no Diário Oficial do Estado, edição do dia 1.º do junho de 2007, com texto consolidado em face das disposições desta Lei.
 
 **Art. 4.º** Revogadas as disposições em contrário, esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

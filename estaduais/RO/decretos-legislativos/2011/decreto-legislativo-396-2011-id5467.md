@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 396, de 15 de setembro de 2011
 
-Assembleia Legislativa do Estado de Rondônia.
-
 DECRETO LEGISLATIVO N° 396, DE 15 DE SETEMBRO DE 2011.
 
 Concede a Medalha do Mérito Legislativo ao Senhor Fábio José Vieira de Morais.

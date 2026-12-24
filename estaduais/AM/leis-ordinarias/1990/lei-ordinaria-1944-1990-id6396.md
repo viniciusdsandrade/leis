@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.944, de 31 de janeiro de 1990
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 1944 de 31/01/1990
 
 AUTORIZA o Poder Executivo a dispensar multa juros de mora e reduzir a correção monetária de débitos fiscais. (VETO PARCIAL – Vetado os arts. 2º e 3º desta Lei.).
@@ -46,5 +44,3 @@ Parágrafo Único - O reconhecimento da dispensa de que trata o art. 1º, dar-se
 **Art. 9º** - Revogam-se as disposições em contrário.
 
 **Art. 10** - Esta Lei entrará em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

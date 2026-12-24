@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Emenda Constitucional nº 110, de 04 de maio de 2016
 
-Assembleia Legislativa do Estado de Rondônia
-
 EMENDA CONSTITUCIONAL N° 110/2016
 
 Dá nova redação aos incisos XIX e XXXVII do artigo 29 da Constituição Estadual.

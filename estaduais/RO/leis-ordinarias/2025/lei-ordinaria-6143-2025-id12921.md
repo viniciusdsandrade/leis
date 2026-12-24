@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 164 Disponibilização: 29/08/2025 Publicação: 29/08/2025
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI N° 6.143, DE 29 DE AGOSTO DE 2025. Concede reajuste salarial aos servidores do quadro de pessoal permanente do Departamento Estadual de Trânsito - Detran/RO, modifica nomenclaturas de cargos em extinção, altera, acresce e revoga dispositivos da Lei n° 1.638, de 8 de junho de 2006.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -54,8 +52,6 @@ I - Agente de Trânsito Auxiliar.
 **Art. 19.** VETADO.
 
 **Parágrafo único.** VETADO.
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=65924722&i… 1/12
 
 I - VETADO.
 
@@ -119,7 +115,7 @@ II - VETADO.
 
 ........................................................................................................................
 
-III - VETADO.” (NR) https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=65924722&i… 2/12
+III - VETADO.” (NR)
 
 **Art. 4°** Ficam acrescidos ao art. 14, § 2°, o inciso VIII, ao § 4°, o inciso VIII; o art. 14-A e seus parágrafos; o art. 14-B; o art. 14-C; o art. 14-D e seu parágrafo único; ao art. 43, caput, os incisos I e II, à Lei n° 1.638, de 2006, com as seguintes alterações:
 
@@ -158,8 +154,6 @@ VIII - Agente de Trânsito Operacional.
 **§ 6°** Será ministrado curso de formação em legislação de trânsito, técnicas de abordagem e educação de trânsito aos servidores anteriormente pertencentes aos cargos descritos nos § 1° ao § 4°.
 
 **§ 7°** A atuação no operacional relacionada às atividades de fiscalização e educação de trânsito somente poderá ser exercida pelo servidor anteriormente ocupante dos cargos descritos nos § 1° ao § 4° que tenham finalizado o curso específico, exigido pela legislação.
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=65924722&i… 3/12
 
 **§ 8°** A participação no curso mencionado no § 6° não é obrigatória, bem como sua aprovação ou reprovação não servirá para qualquer cunho avaliatório em progressão funcional ou para efeito de exoneração ou demissão do cargo ocupado.
 
@@ -211,7 +205,7 @@ II - VETADO.
 
 **§ 7°** VETADO.” (NR)
 
-**Art. 6°** Os “Grupo II - Grupo Ocupacional Técnico Administrativo”, “Grupo III - Grupo Ocupacional Administrativo”, “Grupo IV - Grupo Ocupacional de Serviços Operacionais” e “Grupo V - Grupo Ocupacional de Serviços Gerais”, do Anexo I da Lei n° 1.638, de 8 de junho de 2006, passam a vigorar conforme o Anexo I desta Lei. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=65924722&i… 4/12
+**Art. 6°** Os “Grupo II - Grupo Ocupacional Técnico Administrativo”, “Grupo III - Grupo Ocupacional Administrativo”, “Grupo IV - Grupo Ocupacional de Serviços Operacionais” e “Grupo V - Grupo Ocupacional de Serviços Gerais”, do Anexo I da Lei n° 1.638, de 8 de junho de 2006, passam a vigorar conforme o Anexo I desta Lei.
 
 **Art. 7°** As Tabelas de Vencimentos dos Servidores do Departamento Estadual de Trânsito de Rondônia - Detran/RO, constante nos Anexos II e III da Lei n° 1.638, de 2006, passam a vigorar conforme o Anexo II desta Lei.
 
@@ -257,8 +251,6 @@ GRUPO III
 
 GRUPO OCUPACIONAL ADMINISTRATIVO CARGO QTD. ATUAL QTD. AGENTE DE TRÂNSITO 358 620
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=65924722&i… 5/12
-
 GRUPO IV
 
 GRUPO OCUPACIONAL DE SERVIÇOS OPERACIONAIS CARGO QTD. ATUAL QTD. AGENTE DE TRÂNSITO OPERACIONAL 382 691
@@ -279,8 +271,6 @@ GRUPO II - GRUPO OCUPACIONAL TÉCNICO ADMINISTRATIVO REFERÊNCIAS CLASSES A B C 
 
 GRUPO III - GRUPO OCUPACIONAL ADMINISTRATIVO REFERÊNCIAS CLASSES A B C D 1ª 3.062,84 3.200,67 3.344,70 3.495,21 2ª 3.652,49 3.816,85 3.988,61 4.168,10 3ª 4.355,66 4.551,66 4.756,48 4.970,52 ESPECIAL 5.194,19 5.427,93 5.672,19 5.927,44
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=65924722&i… 6/12
-
 GRUPO IV - GRUPO OCUPACIONAL DE SERVIÇOS OPERACIONAIS REFERÊNCIAS CLASSES A B C D 1ª 2.819,99 2.946,89 3.079,50 3.218,08 2ª 3.362,89 3.514,22 3.672,36 3.837,62 3ª 4.010,31 4.190,77 4.379,35 4.576,42 ESPECIAL 4.782,36 4.997,57 5.222,46 5.457,47
 
 GRUPO V - GRUPO OCUPACIONAL DE SERVIÇOS GERAIS REFERÊNCIAS CLASSES A B C D 1ª 2.629,29 2.747,61 2.871,25 3.000,46 2ª 3.135,48 3.276,58 3.424,03 3.578,11 3ª 3.739,12 3.907,38 4.083,21 4.266,95 ESPECIAL 4.458,96 4.659,61 4.869,29 5.088,41
@@ -291,7 +281,7 @@ GRUPO I - GRUPO OCUPACIONAL TÉCNICO SUPERIOR REFERÊNCIAS CLASSES A B C D 1ª 6
 
 GRUPO II - GRUPO OCUPACIONAL TÉCNICO ADMINISTRATIVO REFERÊNCIAS CLASSES A B C D 1ª 3.445,33 3.665,83 3.900,44 4.150,07 2ª 4.415,67 4.698,27 4.998,96 5.318,89 3ª 5.659,30 6.021,50 6.406,88 6.816,92 ESPECIAL 7.253,20 7.717,40 8.211,31 8.736,83
 
-GRUPO III - GRUPO OCUPACIONAL ADMINISTRATIVO REFERÊNCIAS CLASSES A B C D 1ª 3.062,84 3.258,86 3.467,43 3.689,35 2ª 3.925,47 4.176,70 4.444,01 4.728,43 3ª 5.031,05 5.353,04 5.695,63 6.060,15 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=65924722&i… 7/12
+GRUPO III - GRUPO OCUPACIONAL ADMINISTRATIVO REFERÊNCIAS CLASSES A B C D 1ª 3.062,84 3.258,86 3.467,43 3.689,35 2ª 3.925,47 4.176,70 4.444,01 4.728,43 3ª 5.031,05 5.353,04 5.695,63 6.060,15
 
 ESPECIAL 6.448,00 6.860,67 7.299,75 7.766,93
 
@@ -315,8 +305,6 @@ DESCRIÇÃO E ATRIBUIÇÃO DOS CARGOS
 
 .......................................................................................................................................................................
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=65924722&i… 8/12
-
 GRUPO II - GRUPO OCUPACIONAL TÉCNICO ADMINISTRATIVO
 
 .......................................................................................................................................................................
@@ -335,7 +323,7 @@ GRUPO III - GRUPO OCUPACIONAL ADMINISTRATIVO
 
 2 - DENOMINAÇÃO DO CARGO: Agente de Trânsito
 
-HABILITAÇÃO PROFISSIONAL: ensino médio completo, curso de digitação e noções de Legislação de Trânsito. JORNADA DE TRABALHO: 40 horas semanais. DESCRIÇÃO DAS ATRIBUIÇÕES: https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=65924722&i… 9/12
+HABILITAÇÃO PROFISSIONAL: ensino médio completo, curso de digitação e noções de Legislação de Trânsito. JORNADA DE TRABALHO: 40 horas semanais. DESCRIÇÃO DAS ATRIBUIÇÕES:
 
 · atividades de Nível Médio, de grande e média complexidade, cujo desempenho envolve com muita frequência a necessidade de solução para situações novas, bem como constantes contatos com autoridades de média hierarquia, com técnicos de nível superior, ou eventualmente, com autoridade de alta hierarquia, abrangendo: planejamento em grau auxiliar e pesquisas preliminares sob supervisão indireta, predominantemente técnica, com vistas à implantação das leis, regulamentos e normas referentes à administração geral e específica, supervisão de trabalhos que envolvam a aplicação de técnicas de pessoal, orçamento, organização e métodos, e material executados por equipes auxiliares, chefia de Secretaria de unidade; · análise de documentação e vistoria veicular, assegurando que o veículo trafegue de acordo com a Legislação de Trânsito, podendo para tanto lavrar auto de infração; · controlar veículos removidos, sua entrada e saída no órgão de Trânsito; · conduzir veículos oficiais; · manter controle de todo o arquivo e a guarda do documental existente; · realizar relatórios circunstanciados contendo toda a movimentação mensal; · atender com presteza e objetividade os usuários em busca de informações de procedimentos; · realizar inventário dos veículos no momento de sua entrega no pátio, anotando as condições gerais de pintura, lataria, estofamentos, som, demais objetos; · decalcar o número do chassi e do motor dos veículos submetidos à vistoria, verificando se a numeração é original de fábrica, utilizando os meios tecnológicos disponíveis; · emplacar os veículos, promovendo o lacre das placas e a colocação de tarjetas; · acompanhar as blitz de fiscalização de trânsito, e outras atividades similares; · supervisão dos trabalhos administrativos desenvolvidos por equipamentos; · orientar e proceder à tramitação de processos, orçamentos, contratos e demais assuntos administrativos, consultando documentos em arquivos e fichários, levantando dados, para efetuar cálculos e prestando informações quando necessário; · elaborar, redigir, revisar, encaminhar e digitar cartas, ofícios, circulares, tabelas, gráficos, instruções, normas, memorandos e outros; · elaborar, analisar e atualizar quadros demonstrativos, tabelas, gráficos, efetuando cálculos, conversão de medidas, ajustamento, porcentagens e outros para efeitos comparativos; · participar de estudos e projetos a serem elaborados e desenvolvidos por técnicos na área administrativa; · elaborar relatórios de atividades com base em informações de arquivos, fichários e outros; · aplicar sob supervisão e orientação, leis, regulamentos e as referentes à administração geral e específica, em assuntos de pequena complexidade; · estudar processo de complexidade média relacionada com assuntos de caráter geral ou específicos da repartição, preparando expedientes que se fizerem necessários, sob orientação superior; · acompanhar a legislação geral ou específica e a jurisprudência administrativa ou judiciária, que se relacionam com desempenho das atividades; · chefiar, em nível de orientação, unidade de pequeno porte, como turmas, grupos de trabalho, que envolvam atividades administrativas em geral; · efetuar serviços de controle de pessoal, tais como: preparo de documentação para administração e demissão, registro de empregados, registro de progressões, transferência, férias, acidentes de trabalho, etc.; · preparar os informes para a confecção da folha de pagamento, procedendo os cálculos de desconto, e informando ao setor de computação; · efetuar serviços na área de finanças, tais como: redação e emissão de notas de empenho, documento de arrecadação da Receita Federal, enviando-se várias unidades para processamentos; · supervisionar, setorialmente, uso e estado do material permanente; · examinar e providenciar o atendimento dos pedidos de material e respectiva documentação; · determinar e aprovar a previsão do estoque de material permanente e de consumo, e promover quando autorizado, a cessão, troca ou venda de material em desuso, atendidas às exigências legais; · orientar e prestar informações sobre especificações e padronização de material; e · realizar quaisquer outras atividades que lhe sejam solicitadas e devidamente autorizadas pelo chefe imediato, desde que compatíveis com suas habilidades e conhecimentos.
 
@@ -347,8 +335,6 @@ GRUPO IV - GRUPO OCUPACIONAL DE SERVIÇOS OPERACIONAIS
 
 8 - DENOMINAÇÃO DO CARGO: Agente de Trânsito Operacional
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=65924722&… 10/12
-
 HABILITAÇÃO PROFISSIONAL: ensino fundamental completo, curso de digitação e noções de Legislação de Trânsito. JORNADA DE TRABALHO: 40 horas semanais. DESCRIÇÃO DAS ATRIBUIÇÕES:
 
 · realizar tarefas operacionais, sob supervisão da chefia imediata, de classificação, arquivamento e registro de documentos e fichas, bem como receber, estocar e fornecer materiais, operando equipamentos de reprodução de documentos em geral, digitando cartas, minutas e outros textos, inclusive os pertinentes ao sistema operacional; · atividades de nível operacional, envolvendo conhecimentos e análise da documentação e do estado geral do veículo, assegurando que o veículo trafegue de acordo com a Legislação de Trânsito; · analisar a documentação do veículo de forma a constatar se os dados ali registrados conferem com o veículo apresentado, tais como: propriedade, espécie/tipo, categoria, cor, número da placa, entre outros; · controlar veículos removidos, sua entrada e saída no órgão de Trânsito; · manter controle de todo o arquivo e a guarda do documental existente; · realizar relatórios circunstanciados contendo toda a movimentação mensal; · atender com presteza e objetividade os usuários em busca de informações de procedimentos; · realizar inventário dos veículos no momento de sua entrega no pátio, anotando as condições gerais de pintura, lataria, estofamentos, som, e demais objetos; · realizar a vistoria de veículos de acordo com a legislação vigente e se os números identificadores do chassi e motor são originais de fábrica, devendo realizar os devidos cadastros em sistema adequado; · emplacar os veículos, promovendo o lacre das placas e a colocação de tarjetas; · participar e executar atividades nas ações de fiscalização e educação de trânsito, utilizando-se de meios tecnológicos necessários à realização da atividade e outras atividades similares; · lavrar autos de infração; · ministrar palestras e oficinas mediante prévia capacitação; · apoio às equipes de implantação e manutenção de projetos e engenharia de tráfego; · apoio às atividades administrativas do órgão; · conduzir veículos oficiais; · exercer atribuições específicas de recepção, atendimento e prestação de informações ao público; · anotar e registrar, em fichas funcionais, rescisões, exonerações, aposentadorias, férias, dispensas, falecimentos e outros dados relativos aos servidores; · elaboração e conferência de folhas de pagamento; · lançar em fichas próprias os empenhos por ordem de verbas; · fornecer material de consumo quando requisitado por pessoas e órgãos competentes; · receber e arrumar material em prateleiras ou armários apropriados, de acordo com as normas e os procedimentos estabelecidos; · registrar a entrega de material em livros próprios, fazendo conta do registro, a natureza e a quantidade do material entregue, bem como a data e a assinatura dos responsáveis; · efetuar levantamentos periódicos para atualização das fichas de controle do material em estoque no almoxarifado; · classificar, organizar e preparar expedientes, protocolando, distribuindo, fazendo anotações em fichas de controle; · manter arquivos atualizados, dispondo documentos diversos em pastas próprias, com base em codificação pré-estabelecida; · protocolar documentos mediante registro em livros próprios e encaminhá-los aos setores competentes; · recepcionar pessoas em antessalas de gabinete, fornecendo-lhes informações, orientando-as e encaminhando-as aos setores competentes ou as pessoas indicadas; · executar e receber ligações telefônicas, registrando os telefonemas atendidos e anotando recados, quando for o caso; · registrar as visitas, anotando dados pessoais do visitante, para possibilitar o controle dos atendimentos diários; · digitar expedientes simples como memorandos, formulários, cartas, minutas e outros textos; e · executar outras tarefas correlatas.
@@ -357,14 +343,8 @@ GRUPO V - GRUPO OCUPACIONAL DE SERVIÇOS GERAIS
 
 1 - DENOMINAÇÃO DO CARGO: Agente de Trânsito Auxiliar.
 
-HABILITAÇÃO PROFISSIONAL: ensino fundamental completo, preferencialmente. JORNADA DE TRABALHO: 40 horas semanais. DESCRIÇÃO DAS ATRIBUIÇÕES: https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=65924722&… 11/12
+HABILITAÇÃO PROFISSIONAL: ensino fundamental completo, preferencialmente. JORNADA DE TRABALHO: 40 horas semanais. DESCRIÇÃO DAS ATRIBUIÇÕES:
 
 · auxiliar na tramitação de processos administrativos, consultando documentos em arquivos e fichários, levantando dados e prestando informações, quando necessário; · elaborar, redigir, revisar, encaminhar e digitar cartas, ofícios, circulares, tabelas e gráficos; · conduzir veículos oficiais; · manter controle de todo o arquivo e a guarda do documental existente; · realizar relatórios circunstanciados, contendo toda a movimentação mensal dos materiais de expediente e permanente; · atender com presteza e objetividade os usuários em busca de informações de procedimentos; · auxiliar operações de educação e fiscalização de trânsito; · auxiliar no preenchimento de documentos relativos à fiscalização, a serem assinados pelo agente da autoridade de trânsito; e · analisar laudos de vistoria e identificar se o mesmo atende aos requisitos necessários para sua regular tramitação.” (NR)
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 29/08/2025, às 14:05, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0063683918 e o código CRC 467FFB5D.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0010.025772/2025-00 SEI nº 0063683918
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=65924722&… 12/12

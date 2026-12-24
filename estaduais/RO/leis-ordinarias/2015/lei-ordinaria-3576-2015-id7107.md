@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N. 3.576, DE 30 DE JUNHO DE 2015. Altera dispositivos da Lei n° 2.840, de 3 de setembro de 2012, que institui o Programa de Recuperação de Créditos da Fazenda Pública Estadual, REFAZ - V.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:

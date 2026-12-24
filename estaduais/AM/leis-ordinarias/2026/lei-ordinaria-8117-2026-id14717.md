@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.117, de 18 de março de 2026
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 8.117, DE 18 DE MARÇO DE 2026.
 
 INSTITUI o Dia da Família Cristã, no calendário oficial do Estado do Amazonas.
@@ -26,5 +24,3 @@ LEI:
 **Art. 1º** Fica instituído o Dia da Família Cristã, a ser comemorado anualmente no dia 28 de setembro.
 
 **Art. 2º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

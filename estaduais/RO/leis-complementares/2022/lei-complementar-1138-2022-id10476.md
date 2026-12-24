@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 58 Disponibilização: 31/03/2022 Publicação: 30/03/2022
 
-GOVERNADORIA - CASA CIVIL
-
 LEI COMPLEMENTAR N° 1.138, DE 30 DE MARÇO DE 2022. Dispõe sobre a concessão de reajuste de vencimento básico aos Técnicos Educacionais e Analistas Educacionais e altera dispositivos da Lei Complementar n° 680, de 7 de setembro de 2012.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei Complementar:
@@ -60,9 +58,5 @@ Analista 3.266,05 3.331,37 3.397,99 3.465,95 3.535,27 3.605,98 3.678,10 3.751,66
 ”(NR)
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 30/03/2022, às 19:11, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0027713058 e o código CRC 338496C4.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0029.073266/2022-77 SEI nº 0027713058
 
 Criado por 64252485215, versão 12 por 49755811249 em 30/03/2022 16:32:19.

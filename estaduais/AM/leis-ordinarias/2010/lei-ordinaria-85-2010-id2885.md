@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 85, de 08 de julho de 2010
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 85 de 08/07/2010
 
 DISPÕE sobre o fornecimento de alimentação especial da merenda escolar adaptada para alunos portadores de Diabetes Mellitus - DM 1 e dá outras providências.
@@ -44,5 +42,3 @@ d) e responsabilizadas por eventuais danos.
 **Art. 5º** - O Poder Executivo regulamentará esta lei no prazo de 90 (noventa) dias.
 
 **Art. 6º** - Esta lei entra em vigor na data de sua publicação, revogando-se as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

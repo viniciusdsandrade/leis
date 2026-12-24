@@ -39,7 +39,7 @@ I - à vista, em até 90 (noventa) dias contados da publicação do ato de apose
 
 II - em parcelas mensais, segundo o cronograma de desembolso definido pela Secretaria Geral da ALE/RO, de acordo com a Resolução n° 393/2018, iniciadas após 60 (sessenta) dias da publicação do ato de aposentadoria.
 
-**§ 3º** Os valores correspondentes ao benefício de que trata esta Lei não se incorporam, para nenhum efeito, aos proventos de aposentadoria, nem compõem margem de cálculo consignável. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=10093296&in... 1/2
+**§ 3º** Os valores correspondentes ao benefício de que trata esta Lei não se incorporam, para nenhum efeito, aos proventos de aposentadoria, nem compõem margem de cálculo consignável.
 
 → 18/11/2019
 
@@ -57,4 +57,4 @@ II - em parcelas mensais, segundo o cronograma de desembolso definido pela Secre
 
 **Art. 10.** A presente Lei terá o prazo de vigência de até 30 dias após a sua publicação.
 
-**Art. 11.** Esta Lei entra em vigor na data de sua publicação. Palácio do Governo do Estado de Rondônia, em 14 de novembro de 2019, 131º da República. MARCOS JOSÉ ROCHA DO SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em sei! 14/11/2019, às 17:51, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e assinatura eletrônica seus §§ 1° e 29, do Decreto n° 21.794, de 5 Abril de 2017. A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 8908207 e o código CRC 73ACB41E. Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0005.491466/2019-81 SEl n° 8908207 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=10093296&in... 2/2
+**Art. 11.** Esta Lei entra em vigor na data de sua publicação. Palácio do Governo do Estado de Rondônia, em 14 de novembro de 2019, 131º da República. MARCOS JOSÉ ROCHA DO SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em sei! 14/11/2019, às 17:51, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e assinatura eletrônica seus §§ 1° e 29, do Decreto n° 21.794, de 5 Abril de 2017.  Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0005.491466/2019-81 SEl n° 8908207

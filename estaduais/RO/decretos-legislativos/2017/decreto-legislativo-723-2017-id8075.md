@@ -15,8 +15,6 @@ baixado_em: 2026-10-15
 
 Autor..•.• ,~~~~~'J!il) ..~ D. O. 0°-36\ dCf!:1:IS!J-'JJl]}~
 
-Assembleia Legislativa do Estado de Rondônia
-
 DECRETO LEGISLATIVO N° 723, 27 DE SETEMBRO DE 2017.
 
 Concede a Medalha do Mérito Legislativo a Senhora Rosemeire da Silva Araújo.

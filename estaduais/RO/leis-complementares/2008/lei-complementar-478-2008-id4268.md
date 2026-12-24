@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 478, de 29 de setembro de 2008
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI COMPLEMENTAR N° 478 DE 29 DE SETEMBRO DE 2008.
 
 Altera e acrescenta dispositivos à Lei Complementar n° 292, de 29 de dezembro de 2003.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução nº 85, de 14 de novembro de 2001
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 RESOLUÇÃO N° 085/01
 
 Acrescenta dispositivo ao artigo 33 da Resolução n° 32, de 21 de agosto de 1990.

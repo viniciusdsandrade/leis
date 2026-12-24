@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.786, de 12 de janeiro de 2022
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 Lei n. 5.786, DE 12 DE JANEIRO DE 2022.
 
 DISPÕE sobre o Cadastro Estadual de Informações para Proteção da Infância e da Juventude.

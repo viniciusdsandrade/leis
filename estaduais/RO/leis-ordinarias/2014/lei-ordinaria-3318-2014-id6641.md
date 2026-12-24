@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 3.318, de 06 de março de 2014
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N. 3.318 ,DE 6 DE MARÇO DE 2014.
 
 Declara de utilidade pública a Associação Beneficente Resgatando Vidas, com sede no Município de Porto Velho.

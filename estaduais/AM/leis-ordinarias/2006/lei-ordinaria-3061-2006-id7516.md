@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.061, de 29 de junho de 2006
 
-PODER LEGISLATIVO
-
 LEI Nº 3061 de 29/06/2006
 
 DISPÕE sobre a criação dos cargos de provimento efetivo de Analista Ambiental, no Quadro de Pessoal do Instituto de Proteção Ambiental do Estado do Amazonas - IPAAM, e dá outras providências.

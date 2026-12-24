@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.649, de 22 de dezembro de 2023
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.649, DE 22 DE DEZEMBRO DE 2023.
 
 DETERMINA a cassação da inscrição no cadastro de contribuintes das empresas que utilizarem trabalho infantil.
@@ -38,5 +36,3 @@ II – a proibição de entrarem com pedido de inscrição de nova empresa no me
 **Parágrafo único.** As restrições previstas neste artigo perdurarão pelo prazo de 05 (cinco) anos, a partir da data da cassação da inscrição da empresa no Cadastro de Contribuintes do ICMS.
 
 **Art. 4º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

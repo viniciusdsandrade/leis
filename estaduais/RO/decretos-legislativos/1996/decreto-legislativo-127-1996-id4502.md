@@ -15,8 +15,6 @@ baixado_em: 2026-10-15
 
 ~"~'---'"' I . /19 . . / Iq .
 
-ESTADO DE RONDONIA ASSEMBLÉIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 127, DE 12 DE ABRIL DE 1996.
 
 Concede o título de Cidadão do Estado de Rondônia ao Senhor Ministro José Eduardo de Andrade Vieira.

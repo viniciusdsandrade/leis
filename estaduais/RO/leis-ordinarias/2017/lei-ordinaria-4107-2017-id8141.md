@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 4.107, de 04 de julho de 2017
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N. 4.107 ,DE4 DE JULHO DE 2017.
 
 Acrescenta dispositivos e altera Anexos da Lei n° 3.864, de 21 de julho de 2016, que "Dispõe sobre as Diretrizes para a elaboração da Lei Orçamentária de 2017."

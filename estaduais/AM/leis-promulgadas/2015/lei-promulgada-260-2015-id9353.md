@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 260, de 25 de junho de 2015
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI PROMULGADA Nº 260 de 25/06/2015
 
 DISPÕE sobre a obrigatoriedade de disponibilização aparelho desfibrilador cardíaco nos locais, veículos e estabelecimentos que menciona.
@@ -42,5 +40,3 @@ VI - empresas com mais de 50 (cinquenta) funcionários.
 **Art. 3.º** Esta Lei poderá ser regulamentada para garantir sua fiel execução.
 
 **Art. 4.º** Esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

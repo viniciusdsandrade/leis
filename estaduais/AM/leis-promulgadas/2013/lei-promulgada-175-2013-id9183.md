@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 175, de 26 de dezembro de 2013
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI PROMULGADA Nº 175 de 26/12/2013
 
 DISPÕE sobre a obrigatoriedade da destinação de espaço e assentos reservados aos portadores de deficiência física em cinemas e teatros do Estado do Amazonas.
@@ -40,5 +38,3 @@ III - interdição.
 **Art. 4.º** Esta Lei entra em vigor na data da sua publicação.
 
 **Art. 5.º** Ficam revogadas as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

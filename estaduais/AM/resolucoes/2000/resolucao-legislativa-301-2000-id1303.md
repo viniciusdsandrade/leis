@@ -34,5 +34,3 @@ ANEXO A RESOLUÇÃO N.º 301 DE 30/11/2000
 RELAÇÃO DOS NOTEBOOK DE PROPRIEDADE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DO AMAZONAS A SEREM DOADOS AO TRIBUNAL DE CONTAS DO ESTADO
 
 ITEM DISCRIMINAÇÃO PL 01 06 – Notebook compacto armado 4120 Pentium, 120 mhz/16 MB/10-6BHD, DSCAM, color II/800x600/IMB video ram/32 – BIT PC I/144 drive/512 kb cache/bateria removivel com PCMCIA F MODEM 28.8 BPS/trouch pad mouse. 7482 – 7484 – 7485 – 7486 – 7487 e 7489
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 560, de 08 de abril de 1994
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 LEI N9 560, DE 08 DE ABRIL DE 1994.
 
 Matéria vetada pelo Governador do Estado e mantida pela Assembléia Legislativa, do Projeto de Lei que "Estabelece a inclusão nos currículos escolares dos Cursos de 19 e 29 Graus da rede Pública e Particular a Disciplina de Meio Ambiente".

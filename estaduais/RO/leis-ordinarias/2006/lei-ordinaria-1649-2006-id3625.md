@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 LEI N° 1649, DE JULHO DE 2006. Matéria vetada pelo Governador do Estado e mantido o texto pela Assembléia Legislativa, do Projeto de Lei que "Autoriza o Poder Executivo a alienar, através de doação, bem imóvel do Estado de Rondônia, situado no município de Porto Velhoằ A Assembléia Legislativa do Estado de Rondônia manteve, e eu, Carlão de Oliveira, Presidente da Assembléia Legislativa, nos termos do § 7º do art. 42 da Constituição Estadual, promulgo a seguinte Lei:
 
 **Art. 1°.** Fica o Poder Executivo autorizado a alienar, através de doação, em favor da Associação dos Artesãos do Estado de Rondônia - AAERON, o imóvel urbano conhecido como Casa do Artesão, localizado no lote n° 05 da quadra 040, setor n° 03, na Avenida 7 de setembro, n° 488, com área de 156,45m', no município de Porto Velho.

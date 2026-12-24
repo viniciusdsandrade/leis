@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.794, de 27 de agosto de 2012
 
-PODER LEGISLATIVO
-
 LEI Nº 3794 de 27/08/2012
 
 AUTORIZA o Chefe do Poder Executivo a incluir no Plano Plurianual - PPA 2012/2015, programa e ação para o Departamento Estadual de Trânsito do Amazonas e a abrir crédito adicional especial no Orçamento Fiscal vigente da Administração Indireta, que especifica.

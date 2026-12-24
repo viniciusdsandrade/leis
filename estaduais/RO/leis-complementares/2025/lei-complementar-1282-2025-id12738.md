@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 98 Disponibilização: 27/05/2025 Publicação: 27/05/2025
 
-GOVERNADORIA - CASA CIVIL
-
 LEI COMPLEMENTAR N° 1.282, DE 26 DE MAIO DE 2025.
 
 Altera, acresce e revoga dispositivos da Lei Complementar n° 647, de 20 de dezembro de 2011.
@@ -50,8 +48,6 @@ I - 60 (sessenta) meses de efetivo exercício em cada classe;
 **§ 3°** O interstício temporal mínimo a ser considerado para fins de progressão dos servidores na 1ª Classe será da seguinte forma:
 
 I - 3 (três) anos de efetivo exercício na referência A para cumprimento do período do estágio probatório;
-
-Lei Complementar N° 1.282, DE 26 DE MAIO DE 2025. (0059963329) SEI 0028.008394/2023-31 / pg. 1
 
 II - 1 (um) ano de efetivo exercício na referência B;
 
@@ -89,8 +85,6 @@ II - os arts. 14 e 15.
 
 Rondônia, 26 de maio de 2025; 204° da Independência e 137° da República.
 
-Lei Complementar N° 1.282, DE 26 DE MAIO DE 2025. (0059963329) SEI 0028.008394/2023-31 / pg. 2
-
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 ANEXO ÚNICO
@@ -121,8 +115,6 @@ Minas Minas Engenheiro Engenharia
 
 Químico Química
 
-Lei Complementar N° 1.282, DE 26 DE MAIO DE 2025. (0059963329) SEI 0028.008394/2023-31 / pg. 3
-
 Engenheiro Engenharia 9 Sanitarista Sanitarista
 
 Bacharelado em Geógrafo 15 Geografia Geólogo Geologia 12 Médico Medicina
@@ -132,9 +124,3 @@ Veterinário Veterinária Meteorologista Meteorologia 4 Químico Química 5 Zoot
 ......................................................................................................................................” (NR)
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 27/05/2025, às 11:35, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0059963329 e o código CRC 0119B16F.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0028.008394/2023-31 SEI nº 0059963329
-
-Lei Complementar N° 1.282, DE 26 DE MAIO DE 2025. (0059963329) SEI 0028.008394/2023-31 / pg. 4

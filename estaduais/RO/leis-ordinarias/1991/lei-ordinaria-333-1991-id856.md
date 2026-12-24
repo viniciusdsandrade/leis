@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 LEI N° 333, de 18 DE OUTUBRO DE 1991. Dispõe sobre reajuste de venci mentos, salários, cargos em co missão, funções de confiança, fun çoes gratificadas, soldos, pro ventos e pensoes dos servidores civis e militares da Administra ção Direta do Poder Executivo, e dá outras providências.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RON DÔNIA, Faço saber que a Assembléia Legislativa do Estado de Ron dônia decretou, o Governador do Estado de Rondônia sancionou, e eu, Silver nani Santos, Presidente da Assembléia, nos termos do § 79 do Art. 42 da Constituiçao Estadual, promulgo a seguinte Lei:

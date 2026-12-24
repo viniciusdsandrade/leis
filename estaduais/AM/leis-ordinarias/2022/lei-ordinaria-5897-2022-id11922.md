@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.897, de 19 de maio de 2022
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.897, DE 19 DE MAIO DE 2022.
 
 TORNA obrigatório o Plano de Evacuação de Unidades Hospitalares em Situação de Risco.

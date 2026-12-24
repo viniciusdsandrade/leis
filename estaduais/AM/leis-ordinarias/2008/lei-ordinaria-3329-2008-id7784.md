@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.329, de 23 de dezembro de 2008
 
-PODER LEGISLATIVO
-
 LEI Nº 3329 de 23/12/2008
 
 CRIA os cargos de provimento efetivo que especifica, promove alterações na Lei n.º 2.875, de 25 de março de 2004, que “INSTITUI o PLANO DE CLASSIFICAÇÃO DE CARGOS, CARREIRAS E REMUNERAÇÃO dos servidores da Polícia Civil do Estado do Amazonas”, e dá outras providências.

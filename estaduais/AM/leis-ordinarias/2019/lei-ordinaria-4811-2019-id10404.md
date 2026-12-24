@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.811, de 17 de abril de 2019
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.811, DE 17 DE ABRIL DE 2019.
 
 INSTITUI, nas escolas públicas e privadas do Estado do Amazonas, o Programa Estadual de Incentivo à Leitura de Livros de Autores Amazonenses.
@@ -40,5 +38,3 @@ II - firmar convênios com organizações não governamentais de caráter cultur
 **Art. 3.º** Caberá ao Poder Executivo regulamentar e estabelecer os devidos critérios para atender a presente Lei em todos os aspectos necessários para a sua efetivação.
 
 **Art. 4.º** Esta Lei entra em vigor na data de sua publicação oficial.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444 www.ale.am.gov.br

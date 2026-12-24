@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 \*-^
 
-GOVERNO DO ESTADO DE RONDÔNIA
-
 LEI NQ 346 DE 12 DE DEZEMBRO DE 1991.
 
 Autoriza o Poder Executivo a conce

@@ -33,8 +33,6 @@ Despesa
 
 FUNDO ESPECIAL DE MODERNIZAÇÃO E REAPARELHAMENTO DA POLÍCIA MILITAR DO ESTADO FUMRESPOM
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_webåacao\_origem=arvore\_visualizar&id\_documento=8503359&iinfr.... 1/2
-
 ASSEGURAR A AQUISIÇÃO DE BEM PERMANENTE DA UNIDADE 15.015.06.181.2020.2144 0214 4490
 
 TOTAL R$ 367.100,00
@@ -45,4 +43,4 @@ Tipo
 
 ALIENAÇÃO DE BENS 22130011 MÓVEIS 0214
 
-TOTAL R$ 367.100,0ął Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em sei! 23/08/2019, às 13:06, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e eletrônica seus §§ 1° e 2°, do Decreto n° 21.794, de 5 Abril de 2017. A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 7478909 e o código CRC 41247CBC. Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0035.303124/2019-65 SEl n° 7478909 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=8503359&infr... 2/2
+TOTAL R$ 367.100,0ął Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em sei! 23/08/2019, às 13:06, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e eletrônica seus §§ 1° e 2°, do Decreto n° 21.794, de 5 Abril de 2017.  Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0035.303124/2019-65 SEl n° 7478909

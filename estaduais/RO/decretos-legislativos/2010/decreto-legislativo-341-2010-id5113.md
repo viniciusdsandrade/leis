@@ -17,8 +17,6 @@ baixado_em: 2026-10-15
 
 é T ESTADO DE RONDÔNIA Auto~. D. o: n tJ..su:xJ.L 010 de 61- I J~ ft:1010
 
-ASSEMBLÉIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 341, DE 23 DE NOVEMBRO DE 2010.
 
 Concede a Medalha do Mérito Legislativo ao Senhor Cabo PM Antônio Henrique Barbosa da Silva.

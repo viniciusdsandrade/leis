@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.455, de 22 de setembro de 2023
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.455, DE 22 DE SETEMBRO DE 2023.
 
 ACRESCENTA os artigos 62-A e 81-B na Lei nº 241, de 31 de março de 2015, que consolida a legislação relativa à pessoa com deficiência.
@@ -36,5 +34,3 @@ DECRETA:
 **§ 3º** A tramitação prioritária independe de deferimento pela autoridade administrativa competente para decidir o feito e deverá ser imediatamente concedida diante da prova da condição de beneficiário.”
 
 **Art. 2º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

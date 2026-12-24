@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.585, de 30 de dezembro de 1999
 
-PODER LEGISLATIVO
-
 LEI Nº 2585 de 30/12/1999
 
 Estima a Receita e Fixa a Despesa do Estado para o exercício financeiro de 2000.

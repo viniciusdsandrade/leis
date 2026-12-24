@@ -29,8 +29,6 @@ O GOVERNADOR DO ESTADO DO PIAUÍ, Faço saber que o Poder Legislativo decreta e 
 
 **Art. 5º** O quadro I do Anexo VII da LCE n° 230/2017, de 29 de novembro de 2017, passará a vigorar com a seguinte redação: "Quadro I Quadro Geral de cargos em comissão e funções de confiança do Poder Judiciário Símbolo CARGOS EM COMISSÃO CC/01 SECRETÁRIOS CONSULTOR JURÍDICO SUPERINTENDENTE CC/02 GESTOR ESPECIAL DE ÁREAS ESTRATÉGICAS GESTOR JUDICIÁRIO ASSESSOR ADMINISTRATIVO ASSESSOR DE COMUNICAÇÃO SOCIAL CC/03 ASSESSOR DE MAGISTRADO ASSESSOR JUDICIÁRIO ASSISTENTE ADMINISTRATIVO ASSISTENTE DE APOIO JUDICIÁRIO ASSISTENTE DE CERIMONIAL ASSISTENTE DE IMPRENSA E DIVULGAÇÃO CC/04 ASSISTENTE DE MAGISTRADO ASSISTENTE DE SEGURANÇA COORDENADOR DIRETOR DE SECRETARIA
 
-LEI COMPLEMENTAR 284 (8635676) SEI 00010.006670/2023-15 / pg. 1
-
 SECRETÁRIO DE SESSÃO AJUDANTE DE ORDEM ASSISTENTE DE INTELIGÊNCIA CC/05 AUXILIAR ADMINISTRATIVO SECRETÁRIO EXECUTIVO CHEFE DE SEÇÃO OFICIAL DA AUDIÊNCIA DE CUSTÓDIA CC/06 OFICIAL DA CORREGEDORIA DE PRESÍDIOS OFICIAL DE GABINETE DE MAGISTRADO OFICIAL DE SECRETARIA
 
 Símbolo FUNÇÃO DE CONFIANÇA DISTRIBUIDOR JUDICIÁRIO DE 1º GRAU - TERESINA FC/01 DISTRIBUIDOR JUDICIÁRIO DE 2º GRAU GESTOR DE NÚCLEO FC/01-C CONSULTOR ESPECIAL FC/01-A ASSESSOR ESPECIAL AGENTE DE CONTRATAÇÃO GERENTE DE NÚCLEO PRESIDENTE DE COMISSÃO DE LICITAÇÃO PRESIDENTE DE COMISSÃO DE PROCESSO ADMINISTRATIVO FC/02 SECRETÁRIO DE VARA SECRETÁRIO DA CENTRAL DE INQUÉRITOS SECRETÁRIO DO NUPEMEC SECRETÁRIO DO CENTRO JUDICIÁRIO (CEJUSC) AGENTE DE FISCALIZAÇÃO ASSISTENTE DE AVALIAÇÃO DE GOVERNANÇA, CONTROLES INTERNOS E GERENCIAMENTO DE RISCO OFICIAL DE TECNOLOGIA DA INFORMAÇÕES FC/03 MEMBROS DA CPPAD OFICIAL DA CEJAI PREGOEIRO SECRETÁRIO ASSISTENTE DE DIRETORIA DE FÓRUM ASSISTENTE DE GESTÃO MILITAR I – CORONEL FC/PM- MILITAR I – TENENTE CORONEL 01 MILITAR I – MAJOR MILITAR I – CAPITÃO MILITAR I – TENENTE MILITAR II – SUBTENTENTE FC/PM- MILITAR II – SARGENTO 02 MILITAR II – CABO MILITAR II – SOLDADO
@@ -40,8 +38,6 @@ Símbolo FUNÇÃO DE CONFIANÇA DISTRIBUIDOR JUDICIÁRIO DE 1º GRAU - TERESINA 
 **Art. 6º** O quadro II do Anexo VII da LCE n° 230/2017, de 29 de novembro de 2017, passará a vigorar com a seguinte redação: "Quadro II Retribuição pelo exercício de cargo de direção, chefia e assessoramento CARGO EM COMISSÃO\* SÍMBOLO VENCIMENTO (10%) REPRESENTAÇÃO (90%) VALOR (Cargo/Função) CC/01 1.686,01 15.174,09 16.860,10 CC/02 1.067,80 9.610,20 10.678,00 CC/03 544,95 4.904,53 5.449,48 CC/04 324,05 2.916,45 3.240,50 CC/05 211,69 1.905,20 2.116,89 CC/06 143,38 1.290,47 1.433,85
 
 FUNÇÃO DE CONFIANÇA\*
-
-LEI COMPLEMENTAR 284 (8635676) SEI 00010.006670/2023-15 / pg. 2
 
 FUNÇÃO DE CONFIANÇA\* SÍMBOLO VALOR FC/01 6.591,16 FC/01-C 9.610,20 FC/01-A 4.922,92 FC/02 3.240,50 FC/03 1.290,46 FC-PM/01 1.634,25 FC-PM/02 1.382,83 FC-PM/03 1.131,42 \*Os valores estão atualizados até maio de 2023.
 
@@ -61,8 +57,6 @@ FUNÇÃO DE CONFIANÇA\* SÍMBOLO VALOR FC/01 6.591,16 FC/01-C 9.610,20 FC/01-A 
 
 **Art. 10.** O quadro XLVIII do Anexo VIII da LCE n° 230/2017, de 29 de novembro de 2017, passará a vigorar com a seguinte redação:
 
-LEI COMPLEMENTAR 284 (8635676) SEI 00010.006670/2023-15 / pg. 3
-
 " JUIZADOS ESPECIAIS (JECCS) Cargo/Função Símbolo Quantidade Assessor de CC/03 19 Magistrado Assistente de CC/04 19 Magistrado Oficial de Gabinete CC/06 32 Diretor de CC/04 68 Secretaria TOTAL 138
 
 " (NR)
@@ -81,11 +75,7 @@ d) promover e facilitar a sinergia entre as unidades administrativas do TJPI, po
 
 e) controlar e orientar as ações das unidades administrativas sob sua direção, determinando objetivos em consonância com a política e as diretrizes do Poder Judiciário, para possibilitar o desempenho correto das funções pertinentes à unidade que dirige;
 
-f) validar as normas de serviço e os procedimentos de ação, examinando e determinando as rotinas de trabalho e as formas de execução, para obter melhor SECRETÁRIOS CC/01 produtividade dos recursos
-
-LEI COMPLEMENTAR 284 (8635676) SEI 00010.006670/2023-15 / pg. 4
-
-disponíveis;
+f) validar as normas de serviço e os procedimentos de ação, examinando e determinando as rotinas de trabalho e as formas de execução, para obter melhor SECRETÁRIOS CC/01 produtividade dos recursos disponíveis;
 
 g) fazer cumprir decisões tomadas em assuntos de sua competência legal ou regimental, baixando instruções de serviço, expedindo ordens e controlando o cumprimento das mesmas, para possibilitar a plena realização dos objetivos previstos;
 
@@ -103,11 +93,7 @@ b) elaborar minutas de atos judiciais e administrativos de ordem monocrática no
 
 CONSULTOR JURÍDICO CC/02 c) elaborar minutas de atos judiciais e administrativos relacionados à competência dos órgãos fracionários e plenário, tais como: votos, revisões, acórdãos, portarias, resoluções, provimentos e instruções normativas;
 
-d) exercer, durante as sessões colegiadas e plenária, atividades de
-
-LEI COMPLEMENTAR 284 (8635676) SEI 00010.006670/2023-15 / pg. 5
-
-apoio aos seus integrantes;
+d) exercer, durante as sessões colegiadas e plenária, atividades de apoio aos seus integrantes;
 
 e) executar outras atribuições pertinentes ao cargo, conforme determinação superior.
 
@@ -123,11 +109,7 @@ e) estabelecer ou aprovar métodos e procedimentos, horários e percursos, basea
 
 f) organizar as atividades programadas, distribuindo-as pelos setores da unidade que supervisiona, através do estabelecimento de normas e processos a serem seguidos, para assegurar o fluxo normal dessas atividades, os resultados previstos e padrões regulamentares uniformes na área sob sua responsabilidade;
 
-g) representar o TJPI nas SUPERINTEDENTES CC/02 negociações com outros poderes públicos e/ou instituições, formulando propostas de acordos, contratos e outras formas de cooperação, dentro dos poderes que lhe foram conferidos, para possibilitar soluções que atendam às
-
-LEI COMPLEMENTAR 284 (8635676) SEI 00010.006670/2023-15 / pg. 6
-
-necessidades e objetivos deste Poder, no que se relaciona com os serviços prestados, para verificar possíveis falhas e determinar ou propor modificações necessárias;
+g) representar o TJPI nas SUPERINTEDENTES CC/02 negociações com outros poderes públicos e/ou instituições, formulando propostas de acordos, contratos e outras formas de cooperação, dentro dos poderes que lhe foram conferidos, para possibilitar soluções que atendam às necessidades e objetivos deste Poder, no que se relaciona com os serviços prestados, para verificar possíveis falhas e determinar ou propor modificações necessárias;
 
 h) informar à administração superior sobre as atividades executadas e os resultados alcançados, elaborando relatórios ou memoriais, ou através de reuniões e outros meios, para possibilitar a avaliação das diretrizes adotadas e sua conjugação com a política geral do TJPI;
 
@@ -151,8 +133,6 @@ c) promover estudos e medidas que conduzam à constante melhoria das técnicas e
 
 d) zelar pela guarda, uso e conservação dos materiais e bens GESTOR ESPECIAL DE CC/02 patrimoniais da área designado, ÁREAS ESTRATÉGICAS comunicando ao setor competente qualquer irregularidade;
 
-LEI COMPLEMENTAR 284 (8635676) SEI 00010.006670/2023-15 / pg. 7
-
 e) controlar os prazos de vigência dos contratos relativos à unidade, providenciando, tempestivamente, as renovações e aditivos;
 
 d) elaborar o relatório semestral das atividades da área designado;
@@ -171,11 +151,7 @@ a) proceder estudos específicos, coletando e analisando dados e examinando ativ
 
 b) participar da elaboração da Política Administrativa do TJPI, colaborando com informações, sugestões e experiências, a fim de contribuir para a definição de objetivos e para a articulação da área administrativa com as demais;
 
-c) elaborar relatórios periódicos, fazendo as exposições, para informar sobre o andamento dos
-
-LEI COMPLEMENTAR 284 (8635676) SEI 00010.006670/2023-15 / pg. 8
-
-trabalhos;
+c) elaborar relatórios periódicos, fazendo as exposições, para informar sobre o andamento dos trabalhos;
 
 d) acompanhar o desenvolvimento ASSESSOR CC/03 dos programas administrativos, ADMINISTRATIVO orientando os gestores na solução de dúvidas e problemas, sugerindo estudos para possibilitar melhor desempenho dos trabalhos e avaliação dos efeitos;
 
@@ -199,11 +175,7 @@ e) participar da definição das estratégias de comunicação;
 
 f) realizar outras atividades
 
-a) pesquisar textos jurídicos em
-
-LEI COMPLEMENTAR 284 (8635676) SEI 00010.006670/2023-15 / pg. 9
-
-doutrinas e jurisprudências;
+a) pesquisar textos jurídicos em doutrinas e jurisprudências;
 
 b) analisar os fundamentos dos recursos ou das ações originárias, analisando seus conteúdos, com base em textos legais, de modo a oferecer subsídios para a elaboração do voto pelo Desembargador;
 
@@ -225,8 +197,6 @@ c) redigir ou elaborar documentos jurídicos, pronunciamentos, minutas e informa
 
 d) desenvolver análises e auxiliar o gestor na supervisão e conferência das ações exaradas, velando pelo cumprimento dos prazos estabelecidos em leis e
 
-LEI COMPLEMENTAR 284 (8635676) SEI 00010.006670/2023-15 / pg. 10
-
 regulamentos;
 
 e) analisar processos enviados à unidade, averiguando o conteúdo, partes interessadas, propósitos e demais condicionantes para proceder os devidos encaminhamentos;
@@ -247,11 +217,7 @@ e) indicar o substituto para as hipóteses de afastamento legal do titular da un
 
 f) supervisionar os trabalhos de auditoria e consultoria interna, designando auditor interno responsável pela auditoria ou indicando o servidor responsável pela execução dos trabalhos, assegurando que os padrões de auditoria sejam seguidos;
 
-g) requisitar providências junto à Presidência do Tribunal quando
-
-LEI COMPLEMENTAR 284 (8635676) SEI 00010.006670/2023-15 / pg. 11
-
-necessário para continuidade e execução dos trabalhos de auditoria;
+g) requisitar providências junto à Presidência do Tribunal quando necessário para continuidade e execução dos trabalhos de auditoria;
 
 h) consultar o Presidente do Tribunal TITULAR DA UNIDADE sobre a necessidade de tratar o DE AUDITORIA CC/03 processo como sigiloso quando os INTERNA trabalhos de auditoria resultarem em informações sensíveis ou de natureza confidencial, sobretudo se a publicação dessas informações puder comprometer investigações ou procedimentos legais em curso ou que possam ser realizados.
 
@@ -267,11 +233,7 @@ m) realizar o acompanhamento e controle do cumprimento das determinações exped
 
 n) realizar outras atividades pertinentes à sua área de atuação que a legislação venha a lhe atribuir.
 
-a) Assessorar o gestor da unidade nas atividades de gerenciamento dos procedimentos referentes à emissão e controle de documentos e relatórios da unidade para assegurar o funcionamento eficaz do sistema
-
-LEI COMPLEMENTAR 284 (8635676) SEI 00010.006670/2023-15 / pg. 12
-
-de comunicação formal;
+a) Assessorar o gestor da unidade nas atividades de gerenciamento dos procedimentos referentes à emissão e controle de documentos e relatórios da unidade para assegurar o funcionamento eficaz do sistema de comunicação formal;
 
 b) Assessorar o gestor nas rotinas desenvolvidas no setor, observando o desenvolvimento, efetuando ponderações e atuando como facilitador na implantação de ASSISTENTE medidas de simplificação e CC/04 ADMINISTRATIVO melhoria;
 
@@ -294,8 +256,6 @@ a) organizar e coordenar as solenidades e as visitas protocolares, observando as
 b) organizar festividades internas do Tribunal de Justiça, visando o congraçamento dos servidores, bem como sua participação em eventos externos;
 
 c) assessorar a Presidência em questões de cerimonial, bem como ao Presidente ou seu representante oficial, quando do seu comparecimento em solenidades, comemorações e recepções, e aos demais membros do Tribunal, quando solicitados;
-
-LEI COMPLEMENTAR 284 (8635676) SEI 00010.006670/2023-15 / pg. 13
 
 d) preparar e expedir convites para ASSISTENTE DE cerimoniais e festividades CC/04 promovidas pelo Tribunal de Justiça; CERIMONIAL
 
@@ -323,8 +283,6 @@ g) realizar outras atividades
 
 a) auxiliar na supervisão das atividades dos gabinetes, pertinentes ao controle de processos, visando a manter o julgador informado sobre as fases dos feitos conclusos;
 
-LEI COMPLEMENTAR 284 (8635676) SEI 00010.006670/2023-15 / pg. 14
-
 b) realizar pesquisa de jurisprudências, doutrinas, diários oficiais e outras fontes, e apurar informações pertinentes aos casos em julgamento, para melhor subsidiar o magistrado nas suas decisões;
 
 c) analisar os fundamentos das ações e seus conteúdos, com base em textos legais, emitindo relatórios ASSISTENTE DE de modo a oferecer subsídios para a CC/04 elaboração do despacho e decisão MAGISTRADO do magistrado;
@@ -345,11 +303,7 @@ a) coordenar no seu âmbito de atuação a implementação dos programas e proje
 
 b) acompanhar o desenvolvimento das atividades realizadas, participando diretamente na estruturação das mesmas, para garantir a máxima fidelidade às políticas internas da Instituição;
 
-c) elaborar relatórios periódicos acerca dos resultados obtidos com os programas, projetos específicos de ação e atividades executadas
-
-LEI COMPLEMENTAR 284 (8635676) SEI 00010.006670/2023-15 / pg. 15
-
-para informar à administração COORDENADOR CC/04 superior.
+c) elaborar relatórios periódicos acerca dos resultados obtidos com os programas, projetos específicos de ação e atividades executadas para informar à administração COORDENADOR CC/04 superior.
 
 d) acompanhar os lançamentos nos sistemas eletrônicos em uso para permitir o controle da documentação e consulta;
 
@@ -368,8 +322,6 @@ c) informar papéis e processos, instruindo sobre o andamento dos mesmos para da
 d) fazer cumprir as normas e ordens de serviço, organizando, distribuindo e orientando os trabalhos a serem executados, para assegurar a produtividade da unidade a que está vinculado;
 
 e) relatar o andamento dos trabalhos, apresentando periodicamente relatórios e justificativas, para informar sobre a execução das atividades que lhe competem; DIRETOR DE CC/04 f) lavrar os termos de abertura e SECRETARIA encerramento dos livros referentes as atividades cartorárias, empregando redação específica para liberá-lo à escrituração das atividades processadas;
-
-LEI COMPLEMENTAR 284 (8635676) SEI 00010.006670/2023-15 / pg. 16
 
 g) atender advogados e partes interessadas no processo, prestando informações verbais do estado e andamento dos feitos, salvo em assunto tratado em segredo de justiça, para cientificá-los da situação do mesmo;
 
@@ -399,8 +351,6 @@ h) auxiliar na direção e coordenação da respectiva Coordenadoria Judiciária
 
 i) proceder com a convocação de
 
-LEI COMPLEMENTAR 284 (8635676) SEI 00010.006670/2023-15 / pg. 17
-
 Desembargadores para compor o quórum de julgamento nas faltas, ausências e impedimentos;
 
 j) realizar outras atividades
@@ -427,8 +377,6 @@ c) Acompanhar e colaborar com os Órgãos competentes na elucidação de fatos e
 
 d) Promover coleta e análise de dados referentes às atividades do
 
-LEI COMPLEMENTAR 284 (8635676) SEI 00010.006670/2023-15 / pg. 18
-
 Judiciário;
 
 e) Assessorar o Conselho de Segurança Institucional em assuntos referentes à inteligência no âmbito da segurança interna;
@@ -447,11 +395,7 @@ e) Elaborar documentos diversos, consultando fontes de informação disponíveis
 
 f) Pode coletar informações e preparar projetos com propostas de criação de novos serviços ou modificações dos já existentes;
 
-g) Desempenhar outras atividades relativas à sua área de atuação,
-
-LEI COMPLEMENTAR 284 (8635676) SEI 00010.006670/2023-15 / pg. 19
-
-típicas da unidade de lotação.
+g) Desempenhar outras atividades relativas à sua área de atuação, típicas da unidade de lotação.
 
 a) organizar os serviços de pessoal sob sua responsabilidade, distribuindo tarefas, fixando horário e substituições para possibilitar o desenvolvimento harmônico dos trabalhos;
 
@@ -469,11 +413,7 @@ h) elaborar relatórios periódicos, fazendo exposições pertinentes, para info
 
 i) realizar outras atividades
 
-a) analisar o funcionamento das diversas rotinas, observando o desenvolvimento e efetuando
-
-LEI COMPLEMENTAR 284 (8635676) SEI 00010.006670/2023-15 / pg. 20
-
-estudos e ponderações a respeito, para propor medidas de simplificação e melhoria dos trabalhos;
+a) analisar o funcionamento das diversas rotinas, observando o desenvolvimento e efetuando estudos e ponderações a respeito, para propor medidas de simplificação e melhoria dos trabalhos;
 
 b) distribuir o serviço, fornecendo informações e implantando as rotinas de trabalho para assegurar e orientar a sua execução;
 
@@ -493,11 +433,7 @@ i) treinar o pessoal por quem responde, orientando-os e fazendo demonstrações 
 
 j) realizar outras atividades
 
-a) lavrar os termos e atas, fazendo constar o que na audiência de custódia houver ocorrido, lendo e expondo para aprovação dos
-
-LEI COMPLEMENTAR 284 (8635676) SEI 00010.006670/2023-15 / pg. 21
-
-presentes, ao final coletando a assinatura do magistrado que presidiu o ato e dos demais presentes;
+a) lavrar os termos e atas, fazendo constar o que na audiência de custódia houver ocorrido, lendo e expondo para aprovação dos presentes, ao final coletando a assinatura do magistrado que presidiu o ato e dos demais presentes;
 
 b) secretariar as audiências de custódia conforme o procedimento previsto; OFICIAL DA AUDIÊNCIA DE CC/06 c) consignar de modo sucinto, o que CUSTÓDIA se passar nas audiências de custódia;
 
@@ -521,8 +457,6 @@ e) realizar outras atividades
 
 a) executar as atividades de apoio administrativo junto ao gabinete do Titular da Unidade Administrativa, dando suporte no desenvolvimento de tarefas inerentes a este, tais como receber e devolver processos, exercendo controle de chegada e saída deles;
 
-LEI COMPLEMENTAR 284 (8635676) SEI 00010.006670/2023-15 / pg. 22
-
 b) responsabilizar-se pelo recebimento da correspondência dirigida ao Titular da Unidade Administrativa e, sob ordem dele, dar o encaminhamento necessário;
 
 OFICIAL DE GABINETE CC/06 c) organizar os processos no gabinete, de forma a facilitar a atuação do Titular das Unidade Administrativa, podendo, inclusive, elaborar minuta de documentos, mediante prévia orientação daqueles;
@@ -543,8 +477,6 @@ e) realizar outras atividades
 
 a) executar as atividades de apoio administrativo e processual junto à secretaria da unidade judiciária, dando suporte no desenvolvimento de tarefas inerentes a este, tais como receber e devolver processos, exercendo controle de chegada e
 
-LEI COMPLEMENTAR 284 (8635676) SEI 00010.006670/2023-15 / pg. 23
-
 saída deles;
 
 b) responsabilizar-se pelo recebimento da correspondência dirigida à unidade judiciária e, sob ordem do gestor imediato, dar o encaminhamento necessário; OFICIAL DE CC/06 SECRETARIA c) organizar os processos na secretaria, de forma a facilitar a atuação dos servidores, podendo, inclusive, elaborar atos ordinatórios, mediante prévia orientação do secretário de vara ou diretor de secretaria;
@@ -564,8 +496,6 @@ e) certificar o recolhimento de guias de custas processuais;
 f) prestar informação nos autos, sempre que solicitado, dirimindo dúvidas quanto à distribuição;
 
 g) estabelecer padrões e propor a normatização dos serviços de distribuição;
-
-LEI COMPLEMENTAR 284 (8635676) SEI 00010.006670/2023-15 / pg. 24
 
 h) manter o sistema de registro, protocolo, acompanhamento e tramitação de processos sempre atualizados;
 
@@ -591,8 +521,6 @@ h) Monitorar a produtividade e o cumprimento das metas das Unidades Judiciárias
 
 i) Delimitar o objeto de cada atuação, realizar triagem de processos, distribuição de tarefas, estabelecer metas, supervisionar e
 
-LEI COMPLEMENTAR 284 (8635676) SEI 00010.006670/2023-15 / pg. 25
-
 avaliar a equipe de trabalho;
 
 j) Manter contato com as Unidades Judiciárias atendidas antes e durante a atuação das equipes, solicitar e avaliar triagem de processos e envio de modelos, encaminhar questionários e dúvidas a respeito do entendimento do Magistrado;
@@ -613,11 +541,7 @@ d) realizar o acompanhamento de processos e transmitir os entendimentos sediment
 
 e) fornecer as informações necessárias nas diversas matérias aos órgãos da administração superior do Poder Judiciário quando requisitado, para manutenção e bom andamento das atividades;
 
-f) zelar pelo cumprimento das normas internas do Poder Judiciário
-
-LEI COMPLEMENTAR 284 (8635676) SEI 00010.006670/2023-15 / pg. 26
-
-estadual, sua adequada atualização e conformidade com a legislação aplicável, bem como pela uniformização dos precedentes;
+f) zelar pelo cumprimento das normas internas do Poder Judiciário estadual, sua adequada atualização e conformidade com a legislação aplicável, bem como pela uniformização dos precedentes;
 
 g) auxiliar na formulação de políticas e estratégias que visem conferir eficiência à atuação do órgão e ao aperfeiçoamento da atuação do Poder Judiciário, colaborando com seus conhecimentos para a implantação destas, bem como para a supervisão das atividades do setor e informar a autoridade superior das mudanças legislativas e jurídicas pertinentes que impactem no fluxo ou estrutura organizacional;
 
@@ -635,11 +559,7 @@ m) coordenar no seu âmbito de atuação a implementação dos programas e proje
 
 n) controlar o cumprimento das funções dos diferentes serviços da instituição, acompanhando o desenvolvimento das atividades, para assegurar a realização dos programas em execução;
 
-o) responder pela definição de soluções nas atividades que
-
-LEI COMPLEMENTAR 284 (8635676) SEI 00010.006670/2023-15 / pg. 27
-
-envolvam sua área de atuação, analisando com seus colaboradores e demais unidades envolvidas, todos os aspectos da operação, para garantir segurança e confiabilidade na tomada de decisão;
+o) responder pela definição de soluções nas atividades que envolvam sua área de atuação, analisando com seus colaboradores e demais unidades envolvidas, todos os aspectos da operação, para garantir segurança e confiabilidade na tomada de decisão;
 
 p) elaborar quadros, gráficos, planilhas e relatórios, das atividades executadas e controladas pela unidade, fazendo as exposições pertinentes, para avaliação periódica das atividades;
 
@@ -659,11 +579,7 @@ b) elaborar os documentos necessários à perfeita instrução dos procedimentos
 
 c) providenciar as publicações necessárias referente aos procedimentos licitatórios e às contratações diretas;
 
-d) realizar os cadastros necessários
-
-LEI COMPLEMENTAR 284 (8635676) SEI 00010.006670/2023-15 / pg. 28
-
-relativos aos procedimentos licitatórios e às contratações diretas;
+d) realizar os cadastros necessários relativos aos procedimentos licitatórios e às contratações diretas;
 
 e) receber, examinar e decidir as impugnações e consultas ao edital, encaminhando para o setor demandante, ou setor técnico especializado na matéria quando se tratar de questões eminentemente técnicas;
 
@@ -693,8 +609,6 @@ b) elaborar os documentos necessários à perfeita instrução dos procedimentos
 
 c) providenciar as notificações e
 
-LEI COMPLEMENTAR 284 (8635676) SEI 00010.006670/2023-15 / pg. 29
-
 c) providenciar as notificações e publicações necessárias referente aos procedimentos de fiscalização;
 
 d) instruir ações de cobrança por meio da abertura de Procedimentos Administrativos de Cobrança e Procedimentos Administrativos Fiscais;
@@ -723,8 +637,6 @@ o) realizar outras atividades
 
 a) assessorar os trabalhos da unidade, organizando dados e
 
-LEI COMPLEMENTAR 284 (8635676) SEI 00010.006670/2023-15 / pg. 30
-
 produzindo documentos e informações de sua competência;
 
 b) auxiliar o Secretário/Superintendente na formulação de políticas e estratégias que visam ao aperfeiçoamento contínuo do Poder Judiciário, colaborando com seus conhecimentos para a implementação destas;
@@ -741,11 +653,7 @@ g) viabilizar o cumprimento dos despachos exarados e a execução das ordens adm
 
 h) proceder estudos específicos, coletando e analisando dados e examinando atividades especializadas em sua área de atuação, para colaborar nos trabalhos técnicos relativos e projetos básicos de ação, quando necessário, atualizando-se em questões relativas à aplicação de leis e regulamentos;
 
-i) elaborar documentos diversos, consultando fontes de informação
-
-LEI COMPLEMENTAR 284 (8635676) SEI 00010.006670/2023-15 / pg. 31
-
-disponíveis, para possibilitar a apresentação dos dados solicitados;
+i) elaborar documentos diversos, consultando fontes de informação disponíveis, para possibilitar a apresentação dos dados solicitados;
 
 j) realizar outras atividades
 
@@ -765,8 +673,6 @@ c) fazer cumprir as normas e ordens de serviço, organizando, distribuindo e ori
 
 d) relatar o andamento dos trabalhos, apresentando periodicamente relatórios e justificativas, para informar sobre a SECRETÁRIO DE VARA execução das atividades que lhe SECRETÁRIO DA competem; CENTRAL DE INQUÉRITOS e) lavrar os termos de abertura e FC/02 SECRETÁRIO DO encerramento dos livros referentes NUPEMEC as atividades cartorárias, SECRETÁRIO DO empregando redação específica CEJUSC para liberá-lo à escrituração das atividades processadas;
 
-LEI COMPLEMENTAR 284 (8635676) SEI 00010.006670/2023-15 / pg. 32
-
 f) atender advogados e partes interessadas no processo, prestando informações verbais do estado e andamento dos feitos, salvo em assunto tratado em segredo de justiça, para cientificá-los da situação do mesmo;
 
 g) controlar todas as fases dos processos judiciais, mantendo atualizadas as informações pertinentes ao mesmo;
@@ -785,11 +691,7 @@ c) fazer cumprir as normas e ordens de serviço, organizando, distribuindo SECRE
 
 d) relatar o andamento dos trabalhos, apresentando periodicamente relatórios e justificativas, para informar sobre a execução das atividades que lhe competem;
 
-e) atender advogados e partes interessadas no processo, prestando informações verbais do estado e andamento dos feitos, salvo em
-
-LEI COMPLEMENTAR 284 (8635676) SEI 00010.006670/2023-15 / pg. 33
-
-assunto tratado em segredo de justiça, para cientificá-los da situação do mesmo;
+e) atender advogados e partes interessadas no processo, prestando informações verbais do estado e andamento dos feitos, salvo em assunto tratado em segredo de justiça, para cientificá-los da situação do mesmo;
 
 f) realizar outras atividades
 
@@ -817,11 +719,7 @@ d) expedir recomendações no tocante as avaliações dos controles internos rea
 
 e) fornecer relatórios que possam subsidiar a melhoria dos processos de governança e gerenciamento de riscos;
 
-a) receber os atos decisórios da autoridade instauradora, tomando conhecimento do teor da
-
-LEI COMPLEMENTAR 284 (8635676) SEI 00010.006670/2023-15 / pg. 34
-
-conhecimento do teor da reclamação e ciência da sua designação, por escrito;
+a) receber os atos decisórios da autoridade instauradora, tomando conhecimento do teor da conhecimento do teor da reclamação e ciência da sua designação, por escrito;
 
 b) providenciar o local dos trabalhos e a instalação da comissão;
 
@@ -853,8 +751,6 @@ o) zelar pela correta formalização dos procedimentos;
 
 p) reportar suas solicitações à autoridade superior;
 
-LEI COMPLEMENTAR 284 (8635676) SEI 00010.006670/2023-15 / pg. 35
-
 q) realizar outras atividades
 
 a) instruir e secretariar os processos de adoção internacional;
@@ -883,8 +779,6 @@ c) examinar as ofertas subsequentes e a qualificação dos licitantes, na ordem 
 
 d) negociar diretamente com o
 
-LEI COMPLEMENTAR 284 (8635676) SEI 00010.006670/2023-15 / pg. 36
-
 d) negociar diretamente com o proponente para que seja obtido preço melhor;
 
 e) realizar outras atividades
@@ -903,27 +797,17 @@ d) realizar outras atividades
 
 "ANEXO X Detalhamento dos cargos em comissão e das funções de confiança e requisitos de escolaridade CARGO QUANT. QUANT. CC/FC UNIDADE LOTAÇÃO REQUISITO /FUNÇÃO GERAL UNID. Bacharelado SECGER 1 Secretaria Geral em Direito ou Administração Bacharelado SEJU 1 Secretaria Judiciária em Direito Secretaria Jurídica da Bacharelado SJP 1 Presidência em Direito Qualquer curso Secretaria da SECPRE 1 de nível Presidência superior Qualquer curso Secretaria de Gestão SEGES 1 de nível Estratégica superior Secretaria de Bacharelado CC/01 Secretário 9 Tecnologia da nas áreas de STIC 1 Informação e Tecnologia da Comunicação Informação Secretaria de Bacharelado SEAD 1 Administração e Gestão em Direito ou de Pessoas Administração Bacharelado em Direito, Ciências Secretaria de SOF 1 Contábeis, Orçamento e Finanças Economia ou Administração Bacharelado Secretaria da SECCOR 1 em Direito ou Corregedoria Administração
 
-LEI COMPLEMENTAR 284 (8635676) SEI 00010.006670/2023-15 / pg. 37
-
 GABPRE 1 Gabinete da Presidência Secretaria da SECPRE 4 Presidência Bacharelado Gabinete da Vice- Consultor VICEPRE 5 em Direito e 02 93 Presidência Jurídico (dois) anos de GABCOR 5 Gabinete do Corregedor prática jurídica Gabinete do Vice GABVICOR 5 Corregedor SEJU 73 Secretaria Judiciária Bacharelado JI 1 Justiça Itinerante em Direito Bacharelado em Direito, Ciências Contábeis, Economia, Ciências Atuariais, Auditoria e Controle SCI 1 Engenharia Interno Civil, Administração ou Curso de Nível Superior na área de Tecnologia da Informação. Bacharelado em Direito, Ciências FERMOJUPI 1 FERMOJUPI Contábeis, Economia ou Administração Bacharelado Engenharia e SENA 1 em Engenharia Arquitetura Superintendente 10 ou Arquitetura Bacharelado em Direito, Ciências SLC 1 Licitações e Contratos Contábeis, Economia ou Administração Bacharelado em Direito, Gestão de Contratos e Ciências SGC 1 Convênios Contábeis, CC/02 Economia ou Administração Bacharelado em Medicina, Gestão de Saúde e SUGESQ 1 Psicologia, Qualidade de Vida Enfermagem e Odontologia Qualquer curso EJUD - PI 1 Escola Judiciária de nível superior Oficial Superior SUSEG 1 Segurança PM Qualquer curso Secretaria da SECCOR 1 de nível Corregedoria superior Bacharelado em Direito, Ciências Contábeis, Economia, Ciências Atuariais,
-
-LEI COMPLEMENTAR 284 (8635676) SEI 00010.006670/2023-15 / pg. 38
 
 GABPRE 5 Gabinete da Presidência Engenharia Civil, Administração ou Curso de Nível Superior na área de Tecnologia da Gestor Especial Informação. de Áreas 6 Estratégicas Bacharelado em Direito, Ciências Contábeis, Economia, Ciências Atuariais, GABCOR 1 Gabinete do Corregedor Engenharia Civil, Administração ou Curso de Nível Superior na área de Tecnologia da Informação. 1 Pleno 1 Cível Bacharelado Gestor Judiciário 3 SEJU em Direito 1 Criminal Gabinete de GABDES 72 Desembargador Secretaria da SECPRE 4 Presidência Vice-Presidência do VICEPRE 4 Tribunal de Justiça GABCOR 4 Gabinete do Corregedor Assessor de Bacharelado 275 Gabinete do Vice Magistrado GABVICOR 4 em Direito Corregedor NUPEMEC 1 NUPEMEC VARAS - 1ª 138 Varas de 1ª Instância INST. 150 CI 1 Central de Inquérito TURREC 16 Turmas Recursais JECCs 19 Juizados Especiais VICEPRE 1 Vice-presidência Gabinetes dos Juízes GABJAPRE 2 Auxiliares da Presidência Gabinete do Juiz Auxiliar GABJAVICEPRE 1 da Vice-Presidência SEJU 1 Secretaria Judiciária Secretaria Jurídica da SJP 1 Presidência Secretaria de Gestão SEGES 1 Estratégica SECGER 3 Secretaria Geral Assessor FERMOJUPI 2 FERMOJUPI Bacharelado 21 Superintendência de Judiciário SLC 1 em Direito Licitações e Contratos Secretaria de SEAD 2 Administração e Gestão de Pessoas Gabinete da GABCOR 1 Corregedoria Gabinete da Vice GABVICOR 2 Corregedoria Gabinetes dos Juízes GABJACOR 2 Auxiliares da
 
-LEI COMPLEMENTAR 284 (8635676) SEI 00010.006670/2023-15 / pg. 39
-
 Corregedoria Superintendência da JI 1 Justiça Itinerante Superintendência de SLC 1 Licitações e Contratos FERMOJUPI 1 FERMOJUPI VICEPRE 1 Vice-presidência Secretaria de Gestão SEGES 1 Estratégica Secretaria da SECPRE 2 Presidência CC/03 Secretaria Jurídica da SJP 2 Presidência Superintendência de SCI 1 Controle Interno SECGER 4 Secretaria Geral Secretaria de SEAD 3 Administração Secretaria de Tecnologia da STIC 2 Informação e Comunicação Secretaria de Qualquer curso Assessor SOF 3 41 Orçamento e Finanças de nível Administrativo Gabinete da Vice superior GABVICOR 1 Corregedoria Secretaria da SECCOR 3 Corregedoria Núcleo de Apoio às NAUJ 3 Unidades Judiciárias do 2º grau Núcleo de Apoio às NAUJ 3 Unidades Judiciárias do 1º grau Conselho de Segurança CSI 1 Institucional OUV 1 Ouvidoria Judiciária Superintendência de SGC 2 Gestão de Contratos Supervisão dos Juizados SUJECCs 2 Especiais EJUD - PI 2 Escola Judiciária TURREC 1 Turmas Recursais GABPRE 1 Gabinete da Presidência Bacharelado em Direito, Ciências Contábeis, Economia, Ciências Titular da Atuariais, Unidade de Auditoria Unidade de 1 UAI 1 Engenharia Interna Auditoria Interna Civil, Administração ou Curso de Nível Superior na área de Tecnologia da Informação EJUD - PI 1 EJUD Bacharelado Assessor de em Jornalismo Assessoria de Comunicação 3 ou ASCOM 2 Comunicação da Social Comunicação Presidência Social Secretaria de STIC 5
-
-LEI COMPLEMENTAR 284 (8635676) SEI 00010.006670/2023-15 / pg. 40
 
 STIC 5 Tecnologia e Informação Gabinete dos Juízes GABJAPRE 2 Auxiliares da Presidência Gabinete dos Juízes GABJACOR 2 Auxiliares da Corregedoria Gabinete da Vice GABVICOR 1 Corregedoria Secretaria da SECPRE 3 Presidência Qualquer curso Assistente 25 GABPRE 1 Gabinete da Presidência de nível Administrativo Fundo Especial de superior Reaparelhamento e FERMOJUPI 6 Modernização do Poder Judiciário do Estado do Piauí Assessoria de ASCOM 1 Comunicação da Presidência EJUD - PI 2 Escola Judiciária TURREC 1 Turmas Recursais Secretaria da SECCOR 1 Corregedoria NAUJ 20 NAUJ
 
 CI Central de Inquéritos Assistente de 2 183 Bacharelado Magistrado VARAS - 1ª 158 341 Varas de 1ª Instância em Direito INST. 296 PROREG 4 Programa Regularizar JECCS 19 Juizados Especiais Qualquer curso Coordenadoria EJUD - PI 1 de nível Pedagógica superior Coordenadoria do Núcleo de Bacharelado NUGEP 1 Gerenciamento de em Direito Precedentes Qualquer curso Coordenadoria de CPREC 1 de nível Precatórios superior Coordenadoria do Grupo de Bacharelado GMF 1 Monitoramento e em Direito Fiscalização do Sistema Carcerário Coordenadoria do NUSA 1 Núcleo Socioambiental Coordenadoria do Qualquer curso NMJ 1 Núcleo de Memória de nível Judicial superior Coordenadoria da OUV 1 Ouvidoria Coordenadoria de 1 Políticas Judiciárias de Cidadania Bacharelado NUPEMEC Coordenadoria de em Direito 1 Modalidades Autocompositivas Conselho de Segurança CSI 1 Qualquer curso Institucional de nível 1 Coordenadoria SLC superior Coordenadoria de
 
 Compras e Serviços Qualquer curso Coordenadoria de UAI 1 de nível
-
-LEI COMPLEMENTAR 284 (8635676) SEI 00010.006670/2023-15 / pg. 41
 
 UAI 1 de nível Auditorias superior SEJU Bacharelado em Direito 1 Coordenadoria Qualquer curso Coordenadoria 1 de nível Administrativa SJP superior Bacharelado 1 Coordenadoria Judiciária em Direito Qualquer curso Coordenadoria de 2 de nível Auditoria superior SCI Coordenadoria de Qualquer curso 1 Acompanhamento da de nível Gestão superior
 
@@ -953,8 +837,6 @@ Disciplinar Coordenadoria GABVICOR 2 Administrativa Coordenadoria
 
 Administrativa Coordenadoria de 1 Planejamento e Modernização
 
-LEI COMPLEMENTAR 284 (8635676) SEI 00010.006670/2023-15 / pg. 42
-
 Coordenadoria de
 
 Tramitação Processual Coordenadoria de 1 Orçamento e Finanças SECCOR da CGJ Coordenador de 1 Tecnologia e Informação da CGJ Coordenador da Gestão 1 de Contratos e Convênios da CGJ Coordenador de 1 Licitações e Contratos da CGJ Assistente de Superintendência de 28 SUSEG 28 Nível Médio Segurança Segurança Secretaria da SECCOR 2 Assistente de Corregedoria Imprensa e 4 Assessoria de Qualquer curso Divulgação ASCOM 2 Comunicação da de nível Presidência superior Assessoria de Assistente de 1 ASCOM 1 Comunicação da Cerimonial Presidência Qualquer curso Assistente de 20 NAUJ 20 NAUJ - Vice-Presidência de nível apoio judiciário superior TURREC 1 Turmas Recursais Diretor de Bacharelado 71 JECCs 68 Juizados Especiais Secretaria em Direito JI 2 Justiça Itinerante Sessões das Câmaras Cíveis, Câmaras
@@ -962,8 +844,6 @@ Tramitação Processual Coordenadoria de 1 Orçamento e Finanças SECCOR da CGJ 
 Reunidas e de Direito Público Sessões das Câmaras Secretário de SEJU Bacharelado 10 Criminais, Câmaras Sessão 2 em Direito Reunidas e de Direito Público 2 Sessões 1 Sessões do Pleno TURREC 1 Turmas Recursais Ajudante de Superintendência de 2 SUSEG 2 Oficial PM Ordem Segurança Assistente de Conselho de Segurança Delegado de 1 CSI 1 Inteligência Institucional Polícia Civil Qualquer curso Coord. Est. da Infância e CEJIJ 1 de nível Juventude superior Qualquer curso Secretário CEM 1 Coord. Est. da Mulher de nível
 
 Executivo superior Grupo de Monitoramento e Bacharelado GMF 1 Fiscalização do Sistema em Direito Carcerário Secretaria da SECPRE 4 Presidência SECGER 2 Secretaria Geral Secretaria de Gestão SEGES 3 Estratégica Secretaria Jurídica da SJP 2 Presidência Secretaria de SEAD 2 Administração SEJU 2 Secretaria Judiciária
-
-LEI COMPLEMENTAR 284 (8635676) SEI 00010.006670/2023-15 / pg. 43
 
 Secretaria de SOF 2 CC/05 Orçamento e Finanças Secretaria da SECCOR 5 Corregedoria Superintendência de SLC 2 Licitações e Contratos Superintendência de SGC 2 Gestão de Contratos Qualquer curso Auxiliar 57 Gestão de Saúde e de nível Administrativo SUGESQ 9 Qualidade de Vida superior Fundo Especial de Reaparelhamento e FERMOJUPI 4 Modernização do Poder Judiciário do Estado do Piauí NUSA 1 Núcleo Socioambiental Núcleo de Memória NMJ 1 Judicial GABPRE 1 Gabinete da Presidência Superintendência de SUSEG 1 Segurança Coordenadoria de CPREC 5 Precatórios VICEPRE 2 Vice-presidência EJUD - PI 2 Escola Judiciária Gabinete da Vice GABVICOR 5 Corregedoria Qualquer curso
 
@@ -988,8 +868,6 @@ Seção de Qualquer curso Acompanhamento e 1 de nível Controle de Contratos e s
 Seção de Fiscalização Qualquer curso 1 de Contratos e de nível Convênios superior
 
 Seção de Gestão de Qualquer curso 1 Saúde e Qualidade de de nível Vida no Trabalho superior SUGESQ
-
-LEI COMPLEMENTAR 284 (8635676) SEI 00010.006670/2023-15 / pg. 44
 
 SUGESQ Qualquer curso 1 Seção Administrativa de nível superior
 
@@ -1065,8 +943,6 @@ Seção de Acompanhamento e
 
 Avaliação de
 
-LEI COMPLEMENTAR 284 (8635676) SEI 00010.006670/2023-15 / pg. 45
-
 Desempenho
 
 Seção de Apoio aos
@@ -1121,21 +997,13 @@ Seção de Protocolo e Qualquer curso 1 Distribuição – Campo de nível DIRFI
 
 Seção de Protocolo e 1 de nível
 
-LEI COMPLEMENTAR 284 (8635676) SEI 00010.006670/2023-15 / pg. 46
-
 1 de nível Distribuição - Floriano DIRFINT superior (FLORIANO) Qualquer curso Central de Mandados - 1 de nível Floriano superior Qualquer curso
 
 Seção de Protocolo e 1 de nível Distribuição - Parnaíba DIRFINT superior (PARNAÍBA Qualquer curso Central de Mandados - 1 de nível Parnaíba superior Qualquer curso
 
 Seção de Protocolo e 1 de nível Distribuição - Picos DIRFINT superior (PICOS) Qualquer curso Central de Mandados - 1 de nível Picos superior Qualquer curso
 
-Seção de Protocolo e 1 de nível Distribuição - Piripiri DIRFINT superior (PIRIPIRI) Qualquer curso Central de Mandados - 1 de nível Piripiri superior Gabinete de Magistrado JECCs 32 - Juizados Especiais VARAS - 1ª 139 Gabinete de Magistrado INST. 151 - Varas NUPEMEC 1 NUPEMEC Secretaria da Oficial de SECPRE 1 193 Presidência Gabinete de 206 Gabinete da Vice- Magistrado VICEPRE 1 Presidência GABCOR 1 Gabinete do Corregedor Gabinete do Vice GABVICOR 1 Corregedor Gabinetes dos GABDES 18 Desembargadores Gabinete do Secretário SEGES 1 de Gestão Estratégica Gabinete do Secretário Qualquer curso SJP 1 de nível Jurídico da Presidência Gabinete do Secretário superior SECCOR 1 da Corregedoria Gabinete do Secretário SECGER 1 Geral Gabinete do Secretário SEAD 1 de Administração e Oficial de 9 Gestão de Pessoas Gabinete Gabinete do Secretário SOF 1 de Orçamento e Finanças Gabinete do Secretário de Tecnologia da STIC 1 Informação e Comunicação EJUD - PI 1 Escola Judiciária Gabinete do Secretário SEJU 1 Judiciário Qualquer curso Oficial de 3 TURREC 3 Turmas Recursais de nível Secretaria superior Oficial da VARAS - 1ª Varas de Execução Bacharelado Corregedoria de 10 10 INST. Penal em Direito Presídios Oficial da Bacharelado Audiência de 1 CI 1 Central de Inquéritos em Direito
-
-LEI COMPLEMENTAR 284 (8635676) SEI 00010.006670/2023-15 / pg. 47
-
-em Direito Custódia Distribuidor Distribuição do 1º Grau Bacharelado Judiciário de 1º 1 DIRFCET 1 - Teresina em Direito Grau - Teresina Distribuidor Bacharelado FC/01 Judiciário de 2º 1 SEJU 1 Distribuição do 2º Grau em Direito Grau Qualquer curso Gestor de Secretaria da 2 SECCOR 2 de nível Núcleo Corregedoria superior Gabinete dos Bacharelado GABDES 22 Desembargadores em Direito Bacharelado em Direito ou Curso de Nível Gabinetes da GABPRE 6 Superior na Presidência área de Tecnologia da Informação Bacharelado em Direito ou Curso de Nível SECGER 1 Secretaria Geral Superior na área de FC/01- Assessor Tecnologia da A Especial 30 Informação Bacharelado em Direito ou Curso de Nível Secretaria de Superior na SOF 1 Orçamento e Finanças área de Tecnologia da Informação ou Contabilidade Bacharelado em Direito ou Curso de Nível OPALA LAB 4 Laboratório de Inovação Superior na área de Tecnologia da Informação FC/01- Consultor Gabinete dos Bacharelado 22 GABDES 22 C Especial Desembargadores em Direito Superintendência de SGC 3 Gestão de Contratos e Convênios Secretaria de Gestão SEGES 2 Estratégica Secretaria Jurídica da SJP 3 Presidência Superintendência de SCI 1 Controle Interno Superintendência de SLC 1 Licitações e Contratos Superintendência de Qualquer curso Gerente de SENA 2 Engenharia e 17 de nível Núcleo Arquitetura superior Secretaria de Tecnologia da STIC 2 Informação e Comunicação SEJU 2 Secretaria Judiciária Unidade de Auditoria UAI 1 Interna Núcleo de Apoio as NAUJ 1 Unidades Judiciárias de
-
-LEI COMPLEMENTAR 284 (8635676) SEI 00010.006670/2023-15 / pg. 48
+Seção de Protocolo e 1 de nível Distribuição - Piripiri DIRFINT superior (PIRIPIRI) Qualquer curso Central de Mandados - 1 de nível Piripiri superior Gabinete de Magistrado JECCs 32 - Juizados Especiais VARAS - 1ª 139 Gabinete de Magistrado INST. 151 - Varas NUPEMEC 1 NUPEMEC Secretaria da Oficial de SECPRE 1 193 Presidência Gabinete de 206 Gabinete da Vice- Magistrado VICEPRE 1 Presidência GABCOR 1 Gabinete do Corregedor Gabinete do Vice GABVICOR 1 Corregedor Gabinetes dos GABDES 18 Desembargadores Gabinete do Secretário SEGES 1 de Gestão Estratégica Gabinete do Secretário Qualquer curso SJP 1 de nível Jurídico da Presidência Gabinete do Secretário superior SECCOR 1 da Corregedoria Gabinete do Secretário SECGER 1 Geral Gabinete do Secretário SEAD 1 de Administração e Oficial de 9 Gestão de Pessoas Gabinete Gabinete do Secretário SOF 1 de Orçamento e Finanças Gabinete do Secretário de Tecnologia da STIC 1 Informação e Comunicação EJUD - PI 1 Escola Judiciária Gabinete do Secretário SEJU 1 Judiciário Qualquer curso Oficial de 3 TURREC 3 Turmas Recursais de nível Secretaria superior Oficial da VARAS - 1ª Varas de Execução Bacharelado Corregedoria de 10 10 INST. Penal em Direito Presídios Oficial da Bacharelado Audiência de 1 CI 1 Central de Inquéritos em Direito em Direito Custódia Distribuidor Distribuição do 1º Grau Bacharelado Judiciário de 1º 1 DIRFCET 1 - Teresina em Direito Grau - Teresina Distribuidor Bacharelado FC/01 Judiciário de 2º 1 SEJU 1 Distribuição do 2º Grau em Direito Grau Qualquer curso Gestor de Secretaria da 2 SECCOR 2 de nível Núcleo Corregedoria superior Gabinete dos Bacharelado GABDES 22 Desembargadores em Direito Bacharelado em Direito ou Curso de Nível Gabinetes da GABPRE 6 Superior na Presidência área de Tecnologia da Informação Bacharelado em Direito ou Curso de Nível SECGER 1 Secretaria Geral Superior na área de FC/01- Assessor Tecnologia da A Especial 30 Informação Bacharelado em Direito ou Curso de Nível Secretaria de Superior na SOF 1 Orçamento e Finanças área de Tecnologia da Informação ou Contabilidade Bacharelado em Direito ou Curso de Nível OPALA LAB 4 Laboratório de Inovação Superior na área de Tecnologia da Informação FC/01- Consultor Gabinete dos Bacharelado 22 GABDES 22 C Especial Desembargadores em Direito Superintendência de SGC 3 Gestão de Contratos e Convênios Secretaria de Gestão SEGES 2 Estratégica Secretaria Jurídica da SJP 3 Presidência Superintendência de SCI 1 Controle Interno Superintendência de SLC 1 Licitações e Contratos Superintendência de Qualquer curso Gerente de SENA 2 Engenharia e 17 de nível Núcleo Arquitetura superior Secretaria de Tecnologia da STIC 2 Informação e Comunicação SEJU 2 Secretaria Judiciária Unidade de Auditoria UAI 1 Interna Núcleo de Apoio as NAUJ 1 Unidades Judiciárias de
 
 1º e 2º Graus Núcleo de NUGEP 1 Gerenciamento de Precedentes Superintendência de SLC 6 Licitações e Contratos Qualquer curso Agente de 8 Coordenação de de nível Contratação SECCOR 2 Licitações e Contratos superior da CGJ Qualquer curso FC/02 Agente de 3 FERMOJUPI 3 FERMOJUPI de nível Fiscalização superior Presidente de Superintendência de SLC 2 Comissão de Licitações e Contratos Licitação (será extinto nos Qualquer curso termos do prazo 3 Coordenação de de nível que trata o art. SECCOR 1 Licitações e Contratos superior 193, inc. II da da CGJ
 
@@ -1151,11 +1019,7 @@ Assistente de 6 (FLORIANO) Floriano Fórum DIRFINT Diretoria de Fórum de
 
 (PIRIPIRI) Piripiri Comissão de Processo CPPAD - 1º
 
-LEI COMPLEMENTAR 284 (8635676) SEI 00010.006670/2023-15 / pg. 49
-
 CPPAD - 1º 2 Administrativo - GRAU Servidores/Extrajudiciais Comissão de Processo Membros da 6 2 Administrativo - CCPAD CPPAD - 2º Servidores GRAU Comissão de Processo 2 Administrativo - Contratual Oficial de Secretaria de Tecnologia da 5 STIC 5 Tecnologia e Informação FC/03 Informação Secretaria da Oficial da CEJAI 1 SECCOR 1 Corregedoria Bacharelado em Direito, Ciências Contábeis, Economia, Ciências Atuariais, Gabinete da GABCOR 4 Engenharia Corregedoria Civil, Administração ou Curso de Assistente de Nível Superior Avaliação de na área de Governança, Tecnologia da Controles 5 Informação internos e Bacharelado Gerenciamento em Direito, de risco Ciências Contábeis, Economia, Ciências Atuariais, Superintendência de SCI 1 Engenharia Controle Interno Civil, Administração ou Curso de Nível Superior na área de Tecnologia da Informação SECGER 1 Secretaria Geral Assistente de Qualquer curso Gestão 2 Secretaria de de nível SEAD 1 Administração e Gestão superior de Pessoas Oficial (Coronel, Major, Ten. Coronel, Capitão, FC/PM- Superintendência de Tenentes) - 9 SUSEG 9 Militar I 01 Segurança Companhia da Guarda do Tribunal de Justiça Subtenente e Sargentos (1º, 2º e 3º)- FC/PM- Superintendência de Companhia da 35 SUSEG 35 Militar II 02 Segurança Guarda do Tribunal de Justiça Cabo e Soldado - Companhia da FC/PM- Superintendência de Guarda do 109 SUSEG 109 Militar III 03 Segurança Tribunal de
-
-LEI COMPLEMENTAR 284 (8635676) SEI 00010.006670/2023-15 / pg. 50
 
 Justiça
 
@@ -1168,9 +1032,3 @@ Justiça
 (assinado digitalmente) MARCELO NUNES NOLLETO Secretário de Governo
 
 Documento assinado eletronicamente por MARCELO NUNES NOLLETO - Matr.0371313-0, Secretário de Governo do Estado do Piauí, em 02/08/2023, às 15:40, conforme horário oficial de Brasília, com fundamento no Cap. III, Art. 14 do Decreto Estadual nº 18.142, de 28 de fevereiro de 2019. Documento assinado eletronicamente por RAFAEL TAJRA FONTELES, Governador do Estado do Piauí, em 02/08/2023, às 15:40, conforme horário oficial de Brasília, com fundamento no Cap. III, Art. 14 do Decreto Estadual nº 18.142, de 28 de fevereiro de 2019.
-
-A autenticidade deste documento pode ser conferida no site https://sei.pi.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código verificador 8635676 e o código CRC C2877414.
-
-Referência: Caso responda este Documento, indicar expressamente o Processo nº SEI nº 8635676 00010.006670/2023-15
-
-LEI COMPLEMENTAR 284 (8635676) SEI 00010.006670/2023-15 / pg. 51

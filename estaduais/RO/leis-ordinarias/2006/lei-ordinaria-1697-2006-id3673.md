@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.697, de 27 de dezembro de 2006
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 1697, DE 27 DE DEZEMBRO DE 2006.
 
 Autoriza o Departamento Estadual de Trânsito - DETRAN/RO, a efetuar transferência financeira pa ra a Secretaria de Estado de Finanças - SEFIN, até o montante de R$ 12.000.000,00.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 723, de 03 de julho de 2013
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI COMPLEMENTAR N. 723 , DE 03 DE JULHO DE 2013.
 
 Altera dispositivo da Lei Complementar n° 230, de 10 de abril de 2000.

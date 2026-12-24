@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI NQ 318 DE 03 DE JULHO DE 1991
 
 Revoga as Leis n°s 67, de 14 de novembro de 1985 e 155, de 03 de junho de 1987.

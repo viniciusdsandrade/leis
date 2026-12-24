@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 2168, DE 9 DE NOVEMBRO DE 2009. Altera e dá nova redação ao § 2º do artigo 1º da Lei n° 552, de 14 de janeiro de 1994, que assegura aos estudantes o pagamento de meia-entrada em espetáculos esportivos, culturais e de lazer.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.169, de 18 de novembro de 1992
 
-PODER LEGISLATIVO
-
 LEI Nº 2169 de 18/11/1992
 
 .ALTERA Lei Promulgada nº 34, de 03.02.92 . (\*) Reproduzida no D.Of. nº 27.592 de 26.11.92).

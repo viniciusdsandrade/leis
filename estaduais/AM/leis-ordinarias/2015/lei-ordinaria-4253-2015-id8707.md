@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.253, de 16 de novembro de 2015
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 4253 de 16/11/2015
 
 DISPÕE sobre punições ao atendimento realizado ao consumidor através de telefone, denominado telemarketing, especialmente a vontade do consumidor de realizar o cancelamento no Estado do Amazonas.
@@ -38,5 +36,3 @@ II - no atendimento eletrônico ou gravação, deve constar como 1.ª (primeira)
 **Parágrafo único.** O consumidor que fizer a mesma reclamação por mais de uma vez, a empresa será considerada reincidente, devendo ser aplicada uma nova multa por cada reincidência, até o teto de 10 (dez) salários-mínimos.
 
 **Art. 6.º** Esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

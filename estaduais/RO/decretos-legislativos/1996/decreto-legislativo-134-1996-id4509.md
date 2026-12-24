@@ -15,8 +15,6 @@ baixado_em: 2026-10-15
 
 --~--\_.....a ESTADO DE RONDÓNIA
 
-ASSEMBLÉIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 134, DE 30 DE OUTUBRO DE 1996.
 
 Susta os efeitos do Decreto Governamental n" 7537, de 12 de agosto de 1996.

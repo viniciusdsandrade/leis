@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.599, de 17 de maio de 2018
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.599, DE 17 DE MAIO DE 2018.
 
 ALTERA, na forma que especifica, a
@@ -34,5 +32,3 @@ IV - possuir a altura mínima de 1,60 m. para homens e 1,55 m. para mulheres.”
 V - possuir a altura mínima de 1,60 m. para homens e 1,55 m. para mulheres.”
 
 **Art. 3.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444 www.ale.am.gov.br

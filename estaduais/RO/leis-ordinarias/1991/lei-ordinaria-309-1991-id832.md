@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 —. -»y%
 
-GOVERNADORIA
-
 LEI N9 309 , DE 22 DE ABRIL DE 1991.
 
 Autoriza o Poder Executivo a contratar empréstimos junto ao Banco do Brasil S/A, de\_s tinados a financiar e a re

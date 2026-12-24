@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 218, de 28 de novembro de 2014
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI PROMULGADA Nº 218 de 28/11/2014
 
 DISPÕE sobre a obrigatoriedade da oferta de assentos adaptados à população obesa nos locais que especifica, e dá outras providências.
@@ -34,5 +32,3 @@ LEI PROMULGADA:
 **Art. 4.º** Os estabelecimentos comerciais e empresas públicas e privadas terão o prazo de 180 (cento e oitenta) dias, a partir da regulamentação da presente Lei, para promoverem as adequações necessárias.
 
 **Art. 5.º** Esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

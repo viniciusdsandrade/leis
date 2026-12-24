@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.847, de 20 de junho de 1988
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 1847 de 20/06/1988
 
 ALTERA dispositivos da Lei Complementar nº 02, de 01.02.83. (ERRATA D.Of. nº 26.520, de 12.07.88).
@@ -48,5 +46,3 @@ CARGOS QUANTIDADE Advogado de Ofício da Justiça Militar Advogado Substituto da
 ## ANEXO II
 
 CARGOS Vencimento (Cz$ 1,00) Representação (Cz$ 1 ,00) TOTAL (Cz$ 1,00) Advogado Substituto da Justiça Militar 45.280 65.660 110.940
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

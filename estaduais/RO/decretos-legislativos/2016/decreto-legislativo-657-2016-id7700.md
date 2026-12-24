@@ -17,8 +17,6 @@ baixado_em: 2026-10-15
 
 i uvi Dep. De Neidbone VE 20 110 1201 61
 
-Assembleia Legislativa do Estado de Rondônia
-
 DECRETO LEGISLATIVO N° 657, DE 19 DE OUTUBRO DE 2016. Concede Medalha do Mérito Legislativo ao 1° Sargento BM Salvador Santos Silva Júnior.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do inciso IX do § 1º do artigo 14 do Regimento Interno e do

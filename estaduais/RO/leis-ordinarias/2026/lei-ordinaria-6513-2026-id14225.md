@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 167 Disponibilização: 28/08/2026 Publicação: 28/08/2026
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI N° 6.513, DE 27 DE AGOSTO DE 2026.
 
 Autoriza o Poder Executivo a abrir crédito adicional suplementar por superávit financeiro, até o valor de R$ 376.360,66, em favor da unidade orçamentária Entidade Autárquica de Assistência Técnica e Extensão Rural do Estado de Rondônia - Emater/RO.
@@ -37,14 +35,6 @@ ANEXO ÚNICO
 
 CRÉDITO ADICIONAL SUPLEMENTAR POR SUPERÁVIT FINANCEIRO SUPLEMENTA Fonte Código Especificação Despesa de Valor Recurso
 
-Lei N° 6.513, DE 27 DE AGOSTO DE 2026. (75961986) SEI 0035.002459/2026-98 / pg. 1
-
 ENTIDADE AUTÁRQUICA DE ASSISTÊNCIA TÉCNICA E EXTENSÃO RURAL DO 376.360,66 ESTADO DE RONDÔNIA - EMATER/RO PROMOVER ASSISTÊNCIA 19.025.20.606.2024.2019 339093 2.700.0 376.247,55 TÉCNICA E EXTENSÃO RURAL 339093 2.899.1 113,11 TOTAL R$ 376.360,66
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 28/08/2026, às 09:13, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 75961986 e o código CRC 0831A5DC.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.002459/2026-98 SEI nº 75961986
-
-Lei N° 6.513, DE 27 DE AGOSTO DE 2026. (75961986) SEI 0035.002459/2026-98 / pg. 2

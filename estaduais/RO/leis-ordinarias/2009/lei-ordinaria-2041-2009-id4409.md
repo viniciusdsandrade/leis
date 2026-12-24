@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 2041 , DE 31 DE MARÇO DE 2009. Dispõe sobre a disponibilização na rede mundial de computadores - internet, nos seus sítios eletrônicos oficiais, os dados relativos à licitações públicas dos Poderes do Estado, Ministério Público, Tribunal de Contas e Defensoria Pública.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:

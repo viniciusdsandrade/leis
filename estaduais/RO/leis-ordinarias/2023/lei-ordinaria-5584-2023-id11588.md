@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 143 Disponibilização: 01/08/2023 Publicação: 31/07/2023
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.584, DE 31 DE JULHO DE 2023. Dispõe sobre as diretrizes para a elaboração da Lei Orçamentária de 2024.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -963,10 +961,6 @@ MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 31/07/2023, às 12:00, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0040165900 e o código CRC 302E205A.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.001427/2023-22 SEI nº 0040165900
-
 GOVERNO DO ESTADO DE RONDÔNIA Casa Civil - CASA CIVIL ADENDO
 
 LEI DE DIRETRIZES ORÇAMENTÁRIAS 2024
@@ -1364,7 +1358,3 @@ Outros Riscos Fiscais 1.000,00 Limitação de empenho 1.000,00 17012 - FUNDO EST
 Restituição de Tributos a Maior/ Outras Provisões RH 7.806.845,72 Abertura de créditos adicionais a partir da Reserva de Contingência 7.806.845,72 TOTAL PODER EXECUTIVO 111.670.289,46 TOTAL PODER EXECUTIVO 111.670.289,46 SUBTOTAL 111.670.289,46 SUBTOTAL 111.670.289,46 TOTAL GERAL 296.557.005,21 TOTAL GERAL 296.557.005,21
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 31/07/2023, às 12:00, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0040410585 e o código CRC 2F40C9C8.
-
-Referência: Caso responda este(a) Adendo, indicar expressamente o Processo nº 0035.001427/2023-22 SEI nº 0040410585

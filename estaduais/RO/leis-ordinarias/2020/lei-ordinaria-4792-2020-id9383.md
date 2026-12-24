@@ -13,11 +13,7 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 4.792, de 16 de junho de 2020
 
-17/06/2020 SEI/ABC - 0012022466 - Lei
-
 Diário Oficial do Estado de Rondônia nº 115 Disponibilização: 17/06/2020 Publicação: 16/06/2020
-
-GOVERNADORIA - CASA CIVIL
 
 LEI N°. 4.792, DE 16 DE JUNHO DE 2020.
 
@@ -39,10 +35,4 @@ Palácio do Governo do Estado de Rondônia, em 16 de junho de 2020, 132° da Rep
 
 MARCOS JOSÉ ROCHA DO SANTOS Governador
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 16/06/2020, às 20:27, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0012022466 e o código CRC 0E7E1043.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.208572/2020-47 SEI nº 0012022466
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=13504856&in… 1/1
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 16/06/2020, às 20:27, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.

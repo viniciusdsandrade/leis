@@ -15,8 +15,6 @@ baixado_em: 2026-10-15
 
 s.....----- .... ~\_~~14
 
-Assembléia Legislativa do Estado de Rondônia
-
 DECRETO LEGISLATIVO N° 575, DE 3 DE DEZEMBRO DE 2014.
 
 Concede a Medalha do Mérito Legislativo ao Senhor Sérgio Sussumu Suganuma.

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 250 Disponibilização: 22/12/2021 Publicação: 21/12/2021
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.223, DE 21 DE DEZEMBRO DE 2021.
 
 Autoriza o Poder Executivo a abrir Crédito Adicional Suplementar por Anulação, até o valor de R$ 42.833,33, em favor da Unidade Orçamentária Superintendência Estadual da Juventude, Cultura, Esporte e Lazer - SEJUCEL.
@@ -41,7 +39,7 @@ CRÉDITO POR ANULAÇÃO REDUZ
 
 SECRETARIA DE ESTADO DO PLANEJAMENTO,
 
-ORÇAMENTO E GESTÃO - SEPOG 13.001.28.846.0000.0112 REALIZAR PAGAMENTO DE 339091 0100 42.833,33 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25468640&in… 1/2
+ORÇAMENTO E GESTÃO - SEPOG 13.001.28.846.0000.0112 REALIZAR PAGAMENTO DE 339091 0100 42.833,33
 
 SENTENÇA JUDICIAL E ADMINISTRATIVA TOTAL R$ 42.833,33
 
@@ -54,9 +52,3 @@ SUPERINTENDÊNCIA ESTADUAL DA JUVENTUDE,
 CULTURA, ESPORTE E LAZER - SEJUCEL APOIAR MANIFESTAÇÕES 16.004.13.392.2093.1049 CULTURAIS TRADICIONAIS E 334041 0100 42.833,33 FESTAS POPULARES TOTAL R$ 42.833,33
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 21/12/2021, às 17:08, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0022967281 e o código CRC 58DA16E7.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.589261/2021-00 SEI nº 0022967281
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25468640&in… 2/2

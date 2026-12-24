@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.791, de 21 de março de 2024
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.791, DE 21 DE MARÇO DE 2024.
 
 INSTITUI o Dia Estadual de Combate aos Crimes contra a Mulher na Internet.
@@ -28,5 +26,3 @@ DECRETA:
 **Parágrafo único.** O Dia Estadual de Combate a Crimes Contra a Mulher na Internet .
 
 **Art. 2º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

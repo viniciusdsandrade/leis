@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 189, de 26 de dezembro de 2013
 
-PODER LEGISLATIVO
-
 LEI PROMULGADA Nº 189 de 26/12/2013
 
 DISPÕE sobre a segurança dos equipamentos de diversão instalados em parques de diversões, parques aquáticos e bufês, no âmbito do Estado do Amazonas.

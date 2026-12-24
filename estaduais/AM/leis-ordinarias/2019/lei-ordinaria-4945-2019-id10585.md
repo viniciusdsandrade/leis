@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.945, de 04 de outubro de 2019
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 4.945, DE 4 DE OUTUBRO DE 2019.
 
 INSTITUI a Semana da Mulher Rural no âmbito do Estado do Amazonas.
@@ -36,5 +34,3 @@ DECRETA:
 **Art. 5.º** O Poder Executivo poderá regulamentar esta Lei no que couber.
 
 **Art. 6.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

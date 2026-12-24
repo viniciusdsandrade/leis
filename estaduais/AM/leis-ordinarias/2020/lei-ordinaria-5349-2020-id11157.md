@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.349, de 22 de dezembro de 2020
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.349, DE 22 DE DEZEMBRO DE 2020.
 
 AUTORIZA o Poder Executivo Estadual a celebrar Termo Aditivo ao Contrato firmado com a União, ao amparo da Lei n. 9.496, de 11 de setembro de 1997/Medida Provisória n. 2.192-70, de 24 de agosto de 2001, para estabelecimento das alterações autorizadas pela Lei Complementar n. 173, de 27 de maio de 2020.
@@ -36,5 +34,3 @@ Lei n. 2.466. de 15 de outubro de 1997.
 **Art. 5.º** Os orçamentos ou os créditos adicionais deverão consignar as dotações necessárias às amortizações e aos pagamentos dos encargos anuais, relativos ao Contrato n. 005/98 STN/COAFI, aque se refere o artigo 1.º.
 
 **Art. 6.º** Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

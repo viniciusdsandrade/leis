@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.142, de 18 de março de 2026
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 8.142, DE 18 DE MARÇO DE 2026.
 
 ALTERA e acrescenta dispositivos à Lei nº 4.457, de 12 de abril de 2017, que “INSTITUI a Política Estadual de Resíduos Sólidos do Amazonas – PERS/AM, e dá outras providências”.
@@ -32,5 +30,3 @@ II – realizar a limpeza de todos os resíduos sólidos oriundos da obra, inclu
 III – adotar medidas preventivas e contenção de resíduos para que não haja dispersão de detritos ou impactos ambientais negativos nos locais adjacentes ao canteiro de obras”. (NR)
 
 **Art. 2º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 367, de 13 de janeiro de 1989
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO Nº 367 de 13/01/1989
 
 Ementa:
@@ -38,5 +36,3 @@ Parágrafo Único - Os valores fixados na Tabela Anexa, terão validade a partir
 **Art. 4º** - Revogadas as disposições em contrário.
 
 **Art. 5º** - Respeitando o disposto no artigo lº e seu Parágrafo Único, este Decreto Legislativo entrará em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

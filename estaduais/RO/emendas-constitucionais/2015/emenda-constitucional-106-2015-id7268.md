@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 Avior Wep. Mauras de Cavallio D. Of 198 de 26 / 11/2015
 
-Assembleia Legislativa do Estado de Rondônia
-
 EMENDA CONSTITUCIONAL N° 106/2015 Revoga o artigo 64 da Constituição do Estado de Rondônia.
 
 A MESA DIRETORA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do § 3º do artigo 38 da Constituição do Estado, promulga a seguinte Emenda ao texto Constitucional:

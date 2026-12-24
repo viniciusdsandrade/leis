@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 164 Disponibilização: 29/08/2025 Publicação: 29/08/2025
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI N° 6.146, DE 29 DE AGOSTO DE 2025. Institui a Política Estadual de Alternativas Penais de Rondônia e dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -42,8 +40,6 @@ VI - realizar o treinamento do corpo técnico, bem como o acompanhamento e monit
 VII - desenvolver instrumentos de coleta de dados e realizar a consolidação das informações transmitidas pelas Centrais Integradas de Alternativas Penais e inclusão social; e
 
 VIII - buscar recursos do Fundo Penitenciário Nacional para desenvolver as ações, projetos e estratégias da Política Estadual de Alternativas Penais, mediante convênio com o Ministério da Justiça, por intermédio da Secretaria Nacional de Políticas Penais.
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=65895590&inf… 1/7
 
 #### CAPÍTULO II DOS CONCEITOS E PRINCÍPIOS
 
@@ -83,8 +79,6 @@ VI - a restauração das relações sociais, a reparação dos danos e a promoç
 
 VII - o respeito à equidade, a atenção às diversidades e o enfrentamento às discriminações de raça, faixa etária, gênero, orientação sexual, deficiência, origem étnica, social e regional;
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=65895590&inf… 2/7
-
 VIII - a articulação entre os órgãos responsáveis pela execução, aplicação e acompanhamento das alternativas penais;
 
 IX - a defesa da dignidade da pessoa humana;
@@ -119,8 +113,6 @@ VI - estimular a integração federal, estadual e municipal, no que se refere à
 
 VII - incentivar a integração entre as redes de prevenção social à criminalidade e as instituições públicas e privadas que atuem nos níveis municipal, estadual e federal nas áreas de segurança, saúde, educação, cultura, esporte e em outras áreas afins à política de que trata esta Lei.
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=65895590&inf… 3/7
-
 **Art. 7°** As Centrais Integradas de Alternativas Penais são equipamentos públicos constituídos por equipe multidisciplinar, de nível local ou regional, com a finalidade de acompanhar o cumprimento das alternativas penais previstas no art. 3° desta Lei, com atribuição para:
 
 I - atuar antes e depois das audiências de custódia, por meio do serviço de Atendimento à Pessoa Custodiada - Apec, conforme o Manual de Proteção Social na Audiência de Custódia: parâmetros para o Serviço de Atendimento à Pessoa Custodiada, do Conselho Nacional de Justiça;
@@ -150,8 +142,6 @@ XII - facilitar encaminhamentos relativos à atenção à saúde, inclusive à s
 XIII - constituir e participar de redes de proteção social para a garantia de direitos das pessoas nos campos da assistência social, assistência jurídica, atenção à saúde, atendimento para uso abusivo de álcool e outras drogas, atenção à saúde mental, educação, trabalho, renda e qualificação profissional;
 
 XIV - construir fluxos e procedimentos com as varas criminais, varas de execução penal, varas especializadas em alternativas penais e varas ou núcleos competentes para realização da audiência de custódia, quanto às alternativas penais atendidas pela Central Integrada de Alternativas Penais e às dinâmicas de trabalho, de forma a não sobrepor atividades com o Poder Judiciário;
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=65895590&inf… 4/7
 
 XV - promover capacitações, palestras, seminários e cursos sobre alternativas penais, a fim de disseminá-las junto à sociedade e a órgãos governamentais e da sociedade civil;
 
@@ -183,8 +173,6 @@ III - agrupamento de comarcas do interior do estado ou mesorregiões, referencia
 
 **Art. 11.** O atendimento e acompanhamento do cumprimento das alternativas penais deverão observar as metodologias previstas no Manual de Gestão para as Alternativas Penais e, no âmbito do atendimento social na audiência de custódia, observar o disposto no Manual de Proteção Social na Audiência de Custódia, ambos publicados pelo Conselho Nacional de Justiça em 2020.
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=65895590&inf… 5/7
-
 **Art. 12.** A Política Estadual de Alternativas Penais de Rondônia será incluída na legislação orçamentária do Estado, com recursos específicos destinados à sua implementação.
 
 **§ 1°** O Poder Executivo fomentará a criação de Fundos Municipais destinados ao financiamento de serviços de alternativas penais.
@@ -215,7 +203,7 @@ VIII - destinar os valores decorrentes dos acordos de não persecução penal pa
 
 **Art. 14.** Será constituído Grupo Gestor Estadual, ou outra instância interinstitucional de caráter consultivo, para o acompanhamento da Política Estadual de Alternativas Penais, do qual participarão órgãos do Poder Judiciário, Ministério Público, Defensoria Pública, Seccional da Ordem dos Advogados do Brasil - OAB, Poder Executivo e da Sociedade Civil, tendo atribuição para:
 
-I - sensibilizar a sociedade e o sistema de justiça criminal sobre a necessidade de aplicação das alternativas penais, a fim de contribuir para a paz social; https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=65895590&inf… 6/7
+I - sensibilizar a sociedade e o sistema de justiça criminal sobre a necessidade de aplicação das alternativas penais, a fim de contribuir para a paz social;
 
 II - acompanhar a implantação dos serviços especializados no atendimento e acompanhamento de pessoas desde a porta de entrada na audiência de custódia até a fase de execução das alternativas penais;
 
@@ -232,9 +220,3 @@ VI - acompanhar a gestão da informação, a produção de dados e o aprimoramen
 Rondônia, 29 de agosto de 2025; 204° da Independência e 137° da República.
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 29/08/2025, às 14:05, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0063656240 e o código CRC 77DE098B.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0033.088033/2022-18 SEI nº 0063656240
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=65895590&inf… 7/7

@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 740, de 11 de julho de 2023
 
-PROPOSIÇÃO 2023/SEGOV-PI/SGI/PROTO-ALEPI-SEGOV Teresina/PI, 01 de
-
 DECRETO LEGISLATIVO Nº 740 DE 11 DE JULHO DE 2023 Dispõe sobre a concessão do Título de Cidadania Piauiense ao médico Joaquim Carvalho Neto.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ, Faço saber que o Poder Legislativo, nos termos dos artigos 27, V “g” do Regimento Interno, aprovou e eu, em obediência ao disposto no art. 19, VI, “j” do mesmo Regimento, promulgo o seguinte:
@@ -26,14 +24,6 @@ DECRETO LEGISLATIVO
 **Art. 2º** A entrega da honraria será feita em Sessão Solene a ser agendada pela Mesa Diretora.
 
 **Art. 3º** Este Decreto Legislativo entra em vigor na data de sua publicação. PALÁCIO PETRÔNIO PORTELLA, em Teresina (PI), 11 de julho de 2023.
-
-código verificador 8607637 e o código CRC 9A0A35DC.
-
-SEI nº 8607637
-
-SEGOV\_Proposição SEGOV-PI/SGI/PROTO-ALEPI-SEGOV 8607637 SEI 00010.007260/2023-91 / pg. 1
-
-EXPEDIENTE 2023/SEGOV-PI/SGI/PROTO-ALEPI-SEGOV Teresina/PI, 01 de
 
 OFÍCIO PRES. SGM Nº 170/2023
 
@@ -50,11 +40,3 @@ Assim, a fim de que possa o Cerimonial desta Casa Legislativa agendar a solenida
 Atenciosamente
 
 (Assinado eletronicamente)
-
-código verificador 8611453 e o código CRC F4E11040.
-
-SEGOV\_Expediente SEGOV-PI/SGI/PROTO-ALEPI-SEGOV 8611453 SEI 00010.007260/2023-91 / pg. 2
-
-SEI nº 8611453
-
-SEGOV\_Expediente SEGOV-PI/SGI/PROTO-ALEPI-SEGOV 8611453 SEI 00010.007260/2023-91 / pg. 3

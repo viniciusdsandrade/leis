@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.995, de 11 de novembro de 2005
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2995 de 11/11/2005
 
 DISPÕE sobre a obrigatoriedade das casas de espetáculos e diversões noturnas instalarem câmeras de vídeo, como MEDIDA DE SEGURANÇA, que especifica. (Reproduzida D.Of. nº 30.740 de 16.11.05) (Decreto Governamental nº 25.923 – D.Of. nº 30.877 de 06.06.06 regulamenta esta Lei)
@@ -26,5 +24,3 @@ DISPÕE sobre a obrigatoriedade das casas de espetáculos e diversões noturnas 
 **§ 2º** - O disposto no caput não terá aplicação nas cidades com população inferior a 30.000 (trinta mil) habitantes.
 
 **Art. 2º** - A presente Lei será regulamentada no prazo de 4 (quatro) meses e entrará em vigor no prazo de 1 (um) ano, ambos o prazo a contar de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.905, de 18 de julho de 2013
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3905 de 18/07/2013
 
 DISPÕE sobre a Semana do Relacionamento Saudável nas Escolas Estaduais do Amazonas.
@@ -26,5 +24,3 @@ DISPÕE sobre a Semana do Relacionamento Saudável nas Escolas Estaduais do Amaz
 **Art. 2º** - A data comemorativa da Semana do Relacionamento Saudável será toda segunda semana do mês de agosto.
 
 **Art. 3º** - A presente lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

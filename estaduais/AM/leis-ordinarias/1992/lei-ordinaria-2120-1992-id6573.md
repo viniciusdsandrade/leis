@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.120, de 07 de maio de 1992
 
-PODER LEGISLATIVO
-
 LEI Nº 2120 de 07/05/1992
 
 DISPÕE sobre o Quadro de Pessoal da Secretaria de Estado da Economia, Fazenda e Turismo e dá outras providências.

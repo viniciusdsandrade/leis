@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 » ^
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 Lei nQ 282 de 03 de maio de 1990
 
 Reajusta os vencimentos dos membros do Ministério PÚbl^L co do Estado.

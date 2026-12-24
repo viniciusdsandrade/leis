@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.467, de 20 de outubro de 1997
 
-PODER LEGISLATIVO
-
 LEI Nº 2467 de 20/10/1997
 
 MODIFICA dispositivos, que especifica das Leis nº 2.435, de 17 de março de 1997, e 2. 460, de 09 de setembro de 1997.

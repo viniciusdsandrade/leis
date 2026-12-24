@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.032, de 04 de dezembro de 2019
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.032, DE 4 DE DEZEMBRO DE 2019.
 
 VEDA, no Estado do Amazonas, a nomeação para cargos em comissão de pessoas que tenham sido condenadas com base na Lei Federal n. 11.340, de 7 de agosto de 2006.
@@ -27,5 +25,3 @@ O PRESIDENTE DA MESA DIRETORA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS, n
 **Parágrafo único.** Essa vedação tem início com a condenação em decisão transitada em julgado.
 
 **Art. 2.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

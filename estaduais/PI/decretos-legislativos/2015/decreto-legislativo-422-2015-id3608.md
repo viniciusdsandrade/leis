@@ -16,8 +16,6 @@ baixado_em: 2026-10-15
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DO PIAUÍ ASSEMBLEIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 422 DE 14 DE JULHO DE 2015 Dispõe sobre a aprovação do nome de Maria Pereira da Silva Xavier, para compor o Colendo Conselho Estadual de Educação, na qualidade de Titular.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ Faço saber que o Poder Legislativo, na conformidade do disposto na Lei n° 3.273, de 10 de maio de 1974, com redação que lhe foi dada pelo art. 1° da Lei n° 4.600, de 30 de junho de 1993, combinado com o § 2° do art. 8° da Lei n° 5.101, de 23 de novembro de 1999 e nos termos do art. 230, ai, da Constituição Estadual, combinado com o art. 27, V e art. 221, do Regimento Interno da Assembleia Legislativa do Estado do Piauí aprovou e eu, em obediência ao contido no art. 19, VI, j" do mesmo Regimento promulgo o seguinte

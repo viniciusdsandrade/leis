@@ -48,5 +48,3 @@ II - aumentar o conhecimento sobre o trabalho parlamentar no Estado Democrático
 III - receber sugestões da população.
 
 **Art. 4º** - Esta Resolução entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.081, de 08 de janeiro de 2020
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.081, DE 8 DE JANEIRO DE 2020.
 
 INSTITUI, no âmbito do Estado do Amazonas, o Agosto Dourado, mês dedicado ao incentivo do aleitamento materno.
@@ -40,5 +38,3 @@ IV – criar ações de divulgação do símbolo do Agosto Dourado que é o Laç
 **Parágrafo único.** Durante o mês de agosto, serão estimuladas ações de promoção do aleitamento materno, conforme incisos deste artigo, evidenciando a sua exclusividade nos seis primeiros meses de vida das crianças e a sua continuação até os dois anos de idade ou mais.
 
 **Art. 4.º** Esta Lei entra em vigor na data da sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

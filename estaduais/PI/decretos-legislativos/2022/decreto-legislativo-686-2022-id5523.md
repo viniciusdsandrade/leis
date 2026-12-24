@@ -13,10 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 686, de 07 de dezembro de 2022
 
-GOVERNO DO ESTADO DO PIAUÍ SECRETARIA DE GOVERNO DO ESTADO DO PIAUÍ - SEGOV-PI SETOR DE PROTOCOLO ALEPI - SEGOV-PI Av. Mal. Castelo Branco, 201 - Bairro Cabral, Teresina/PI, CEP 64001-923 Telefone: (86) 3133-3022 - http://www.pi.gov.br
-
-EXPEDIENTE 2023/SEGOV-PI/SGI/PROTO-ALEPI-SEGOV Teresina/PI, 13 de fevereiro de 2023.
-
 OFÍCIO PRES. SGM Nº 029/2023
 
 Ilustríssima Senhora Madjan Pereira dos Santos
@@ -37,19 +33,7 @@ Atenciosamente
 
 Dep. FRANZÉ SILVA Presidente Documento assinado eletronicamente por Francisco José Alves da Silva - RG.641761-SSP-PI, Presidente da Assembleia Legislativa, em 15/02/2023, às 11:19, conforme horário oficial de Brasília, com fundamento no Cap. III, Art. 14 do Decreto Estadual nº 18.142, de 28 de fevereiro de 2019.
 
-A autenticidade deste documento pode ser conferida no site
-
-SEGOV\_Expediente SEGOV-PI/SGI/PROTO-ALEPI-SEGOV 6625897 SEI 00010.000971/2023-35 / pg. 1
-
-https://sei.pi.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código verificador 6625897 e o código CRC 780A050F.
-
-Referência: Caso responda este Documento, indicar expressamente o Processo nº SEI nº 6625897 00010.000971/2023-35
-
-SEGOV\_Expediente SEGOV-PI/SGI/PROTO-ALEPI-SEGOV 6625897 SEI 00010.000971/2023-35 / pg. 2
-
-GOVERNO DO ESTADO DO PIAUÍ SECRETARIA DE GOVERNO DO ESTADO DO PIAUÍ - SEGOV-PI SETOR DE PROTOCOLO ALEPI - SEGOV-PI Av. Mal. Castelo Branco, 201 - Bairro Cabral, Teresina/PI, CEP 64001-923 Telefone: (86) 3133-3022 - http://www.pi.gov.br
-
-PROPOSIÇÃO 2023/SEGOV-PI/SGI/PROTO-ALEPI-SEGOV Teresina/PI, 14 de fevereiro de 2023.
+A autenticidade deste documento pode ser conferida no site https://sei.pi.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o
 
 DECRETO LEGISLATIVO Nº 686 DE 07 DE DEZEMBRO DE 2022
 
@@ -71,14 +55,4 @@ PALÁCIO PETRÔNIO PORTELA, em Teresina (PI), 07 de dezembro de 2022.
 
 Dep. FRANZÉ SILVA Presidente
 
-Documento assinado eletronicamente por Francisco José Alves da Silva - RG.641761-SSP-PI, Presidente da Assembleia Legislativa, em 15/02/2023, às 11:20, conforme horário oficial de Brasília, com fundamento
-
-SEGOV\_Proposição SEGOV-PI/SGI/PROTO-ALEPI-SEGOV 6639946 SEI 00010.000971/2023-35 / pg. 3
-
-no Cap. III, Art. 14 do Decreto Estadual nº 18.142, de 28 de fevereiro de 2019.
-
-A autenticidade deste documento pode ser conferida no site https://sei.pi.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código verificador 6639946 e o código CRC DB28233A.
-
-Referência: Caso responda este Documento, indicar expressamente o Processo nº SEI nº 6639946 00010.000971/2023-35
-
-SEGOV\_Proposição SEGOV-PI/SGI/PROTO-ALEPI-SEGOV 6639946 SEI 00010.000971/2023-35 / pg. 4
+Documento assinado eletronicamente por Francisco José Alves da Silva - RG.641761-SSP-PI, Presidente da Assembleia Legislativa, em 15/02/2023, às 11:20, conforme horário oficial de Brasília, com fundamento no Cap. III, Art. 14 do Decreto Estadual nº 18.142, de 28 de fevereiro de 2019.

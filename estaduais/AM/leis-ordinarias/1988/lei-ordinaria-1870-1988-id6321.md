@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.870, de 24 de novembro de 1988
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 1870 de 24/11/1988
 
 ALTERA dispositivo da Lei nº 1869 de 07 de outubro de 1988; autoriza o Poder Executivo a abrir créditos adicionais do orçamento vigente e dá outras providências.
@@ -40,5 +38,3 @@ Lei nº 1.869, de 7 de outubro de 1988, passa a vigorar com a seguinte redação
 **Art. 8º** - Revogam-se as disposições em contrário.
 
 **Art. 9º** - Ressalvada a retroação a que se refere o art. 7º, esta Lei entrara em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

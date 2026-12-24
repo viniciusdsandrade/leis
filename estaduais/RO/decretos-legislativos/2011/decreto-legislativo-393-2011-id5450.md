@@ -17,8 +17,6 @@ baixado_em: 2026-10-15
 
 I I AutorJE~. e c-~~ D. d.7fO ~J~ de ~ ~ / 0'1 /~l( \_
 
-Assembleia Legislativa do Estado de Rondônia.
-
 DECRETO LEGISLATIVO N° 393, DE 31 DE AGOSTO DE 2011.
 
 Concede Título Honorífico de Cidadão do Estado de Rondônia ao Senhor José Pinto da Silva.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 648, de 06 de novembro de 2017
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 RESOLUÇÃO LEGISLATIVA N. 648, DE 1.º DE NOVEMBRO DE 2017.
 
 CONFERE a Medalha do Mérito Legislativo Ruy Araújo ao médico e professor, Dr. ERNANI DE AGUIAR CORRÊA, por relevantes serviços prestados ao Estado do Amazonas.
@@ -28,5 +26,3 @@ RESOLUÇÃO LEGISLATIVA:
 **Parágrafo único.** A Comenda a que se refere este artigo será entregue em Sessão Solene, a ser realizada no Plenário Ruy Araújo, em dia e hora a serem estabelecidos pela Presidência da Assembleia Legislativa do Estado.
 
 **Art. 2.º** Esta Resolução entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444, CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

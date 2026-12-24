@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° DE DEZEMBRO DE 1997. 757, DE 29 Dá nova redação ao artigo 1°, da
 
 Lei n° 722, de 09 de julho de 1997.

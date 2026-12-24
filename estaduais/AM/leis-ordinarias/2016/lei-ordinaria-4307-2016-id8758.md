@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.307, de 17 de dezembro de 2015
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 4307 de 18/01/2016
 
 DISPÕE sobre a obrigatoriedade do encaminhamento imediato de informações ao Centro Integrado de Operações de Segurança - CIOPS, quanto aos registros de homicídios, lesões corporais e acidentes com armas, de vítimas atendidas nas redes hospitalares de saúde pública e privada do Estado do Amazonas, bem como de relatório à Secretaria de Estado da Segurança
@@ -42,5 +40,3 @@ IV - instrumentos contundentes.
 **Art. 6º** - As despesas com a execução da presente lei correrão por conta de dotação orçamentária do Estado.
 
 **Art. 7º** - Esta lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

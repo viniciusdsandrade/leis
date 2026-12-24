@@ -15,8 +15,6 @@ baixado_em: 2026-10-15
 
 I'...\_' ---=:::::::::===~:::::::':::::.J Autor7'~~' ~~~~!1:::{},~~~::ufJIJ.fV , D. oH:r )3 <>t de~\_I\_o \_'\_112\_0 (\_,
 
-Assembleia Legislativa do Estado de Rondônia.
-
 DECRETO LEGISLATIVO N° 405, DE 20 DE OUTUBRO DE 2011.
 
 Concede Título Honorífico de Honra ao Mérito ao Senhor Eurides dos Santos Batista.

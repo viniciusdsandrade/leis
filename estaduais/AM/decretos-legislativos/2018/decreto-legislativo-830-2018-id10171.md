@@ -14,8 +14,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 830, de 29 de agosto de 2018
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 DECRETO LEGISLATIVO N. 830, DE 29 DE AGOSTO DE 2018.
 
 APROVA os nomes indicados para compor o Conselho Fiscal da Fundação Televisão e Rádio Cultura do Amazonas - FUNTEC.
@@ -29,5 +27,3 @@ DECRETO LEGISLATIVO:
 ÓRGÃO/ENTIDADE NOME MEMBRO Secretaria de Estado da NÍCIAS GORETH BASTOS VARJÃO Titular Fazenda ANA PAULA BARBOSA CEREJA Suplente CLEBER BERNARDES FERREIRA FILHO Titular Secretaria de Estado da Casa Civil ILNAH MARIA LIMA MONTEIRO DE Suplente CASTRO KLINGER DA SILVA FIGUEIREDO Titular Secretaria de Administração e Gestão MARIA NILMA DE SOUSA SILVA Suplente
 
 **Art. 2.º** Este Decreto Legislativo entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444, CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

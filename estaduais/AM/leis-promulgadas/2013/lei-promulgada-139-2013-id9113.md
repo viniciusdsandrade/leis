@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 139, de 21 de maio de 2013
 
-PODER LEGISLATIVO
-
 LEI PROMULGADA Nº 139 de 21/05/2013
 
 DISPÕE sobre o atendimento aos consumidores em estabelecimentos bancários no Estado do Amazonas

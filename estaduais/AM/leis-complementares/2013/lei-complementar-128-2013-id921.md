@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 128, de 21 de novembro de 2013
 
-PODER LEGISLATIVO
-
 LEI COMPLEMENTAR Nº 128/2013 de 21/11/2013
 
 Ementa: DÁ nova redação ao artigo 61 da Lei Complementar n. 11, de 21 de dezembro de 1993.

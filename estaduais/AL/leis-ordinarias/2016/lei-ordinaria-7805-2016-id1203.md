@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # LEI ORDINARIA nº 7.805, de 21 de junho de 2016
 
-ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
-
 LEI Nº 7.805, DE 21 DE JUNHO DE 2016.
 
 DISPÕE SOBRE AS DIRETRIZES PARA A ELABORAÇÃO E A EXECUÇÃO DA LEI ORÇAMENTÁRIA ANUAL DE 2017, NOS TERMOS DO § 2º DO ART. 176 DA CONSTITUIÇÃO ESTADUAL, E DÁ OUTRAS PROVIDÊNCIAS.
@@ -43,8 +41,6 @@ VII – as disposições gerais.
 
 **Art. 2º** A elaboração e a aprovação do Projeto de Lei Orçamentária para o exercício de 2017, bem como a execução da respectiva Lei, deverão ser compatíveis com a obtenção das metas constantes dos Anexos desta Lei.
 
-ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
-
 **§ 1º** As Metas Fiscais para o exercício de 2017 são as constantes dos Anexos desta
 
 Lei e poderão ser ajustadas no Projeto de Lei Orçamentária para 2017, se verificado, quando da sua elaboração, as alterações da conjuntura nacional e estadual e dos parâmetros macroeconômicos utilizados na estimativa das receitas e despesas, do comportamento da execução dos orçamentos de 2016, além de modificações na legislação que venham a afetar estes parâmetros.
@@ -71,8 +67,6 @@ IV – demonstrativos e informações complementares.
 
 **§ 1º** O anexo dos Orçamentos Fiscal e Seguridade Social será composto de quadros ou demonstrativos, com dados consolidados e isolados, contendo:
 
-ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
-
 I – a estimativa da receita e a fixação da despesa, segundo as categorias econômicas, de forma a evidenciar o déficit ou superávit corrente, na forma do Anexo I previsto na Lei Federal nº 4.320, de 17 de março de 1964;
 
 II – a estimativa da receita, por categoria econômica, fonte de recursos e outros desdobramentos pertinentes, na forma do Anexo II previsto na Lei Federal nº 4.320, de 1964; e,
@@ -92,8 +86,6 @@ III – a síntese da programação, por grupo de despesas, das entidades integr
 **Art. 7º** Para fins de integração do planejamento e orçamento, assim como de elaboração e execução dos orçamentos e dos seus créditos adicionais, a despesa orçamentária será especificada mediante a identificação do tipo de orçamento, das classificações institucional, funcional e segundo a natureza da despesa até a modalidade de aplicação, discriminadas em programa e ações (projeto, atividade e operação especial), de forma a dar transparência aos recursos alocados e aplicados para consecução dos objetivos governamentais correspondentes.
 
 **Art. 8º** A Lei Orçamentária Anual para o exercício de 2017 apresentará, conjuntamente, a programação do Orçamento Fiscal e da Seguridade Social, com a discriminação da despesa feita por unidade orçamentária, e a programação do Orçamento de Investimento, com a discriminação da despesa feita por cada empresa estatal, que serão classificadas na forma do disposto no art. 7º desta Lei.
-
-ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
 
 **Parágrafo único.** As unidades orçamentárias de que trata o caput deste artigo serão definidas de acordo com a legislação vigente.
 
@@ -118,8 +110,6 @@ I – categoria de programação, a denominação genérica que engloba programa
 II – ação, a denominação que compreende atividade, projeto e operação especial.
 
 **§ 2º** Os programas da Administração Pública Estadual a serem contemplados no Projeto da Lei Orçamentária são aqueles instituídos no Plano Plurianual do Estado ou nele incorporados mediante Lei, sendo compostos, no mínimo, de identificação, objetivo, ações, produtos e recursos financeiros.
-
-ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
 
 **§ 3º** Cada projeto, atividade e operação especial será associado a uma função e subfunção e detalhará sua estrutura de custo por categoria econômica, grupo de despesa e modalidade de aplicação, conforme especificações estabelecidas no art. 10 desta Lei.
 
@@ -153,8 +143,6 @@ VI – Reserva de Contingência, identificado pelo código 9.
 
 I – diretamente pela unidade detentora do crédito orçamentário ou por outro órgão ou entidade dos Orçamentos Fiscal e da Seguridade Social, mediante descentralização de crédito orçamentário; ou
 
-ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
-
 II – indiretamente, mediante transferência para órgãos e entidades de outras esferas de governo ou para instituições privadas.
 
 **§ 5º** As modalidade de aplicação são as seguintes:
@@ -181,8 +169,6 @@ V – Aplicação Direta decorrente de Operação entre Órgãos, Fundos e Entid
 
 **Art. 14.** Ao Projeto de Lei Orçamentária aplicam-se todas as normas estabelecidas neste Capítulo.
 
-ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
-
 #### CAPÍTULO IV DAS DIRETRIZES PARA A ELABORAÇÃO E EXECUÇÃO DOS ORÇAMENTOS E SUAS ALTERAÇÕES
 
 ##### Seção I Diretrizes Gerais
@@ -203,8 +189,6 @@ ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
 
 **Art. 22.** A proposta orçamentária obedecerá ao equilíbrio entre a receita e despesa, conforme alínea a do inciso I do art. 4º da Lei Complementar Federal nº 101, de 2000.
 
-ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
-
 **Art. 23.** As emendas ao Projeto da Lei Orçamentária Anual não podem anular dotações orçamentárias referentes a projetos estruturadores financiados por organismos internacionais, por operações de crédito ou por convênios, além de ter que observar o disposto no § 3º do art. 177 da Constituição do Estado de Alagoas.
 
 **Art. 24.** A Lei Orçamentária Anual poderá conter dispositivos que autorizem o Poder Executivo a proceder à abertura de créditos suplementares, definindo limite e base de cálculo para efeito de observância do disposto no art. 7º, inciso I, da Lei Federal nº 4.320, de 1964.
@@ -216,8 +200,6 @@ ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
 **Art. 26.** As receitas próprias das autarquias, fundações públicas, fundos que tenham estruturas administrativas e/ou operacionais próprias, empresas públicas, sociedades de economia mista e demais entidades controladas, direta ou indiretamente, pelo Estado serão programadas para atender prioritariamente aos gastos com pessoal e encargos sociais, serviço da dívida, contrapartida de financiamentos e de convênios, contratos de repasse, termos de cooperação, termo de fomento, acordo de cooperação e outros instrumentos congêneres com entidades federais, e outras despesas com custeio administrativo e operacional.
 
 **Art. 27.** Os recursos destinados ao Estado oriundos de convênios, contratos de repasse, termos de cooperação, termo de fomento, acordo de cooperação e outros instrumentos congêneres firmados com entidades públicas ou privadas do país ou do exterior, bem como os firmados dentro da mesma esfera de governo, terão que ser registrados como receitas orçamentárias ou intraorçamentárias e suas aplicações incluídas como despesas do órgão celebrante do instrumento contratual na Lei Orçamentária ou em seus créditos adicionais.
-
-ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
 
 **§ 1º** Os recursos provenientes de convênios, contratos de repasse, termos de cooperação, termo de fomento, acordo de cooperação e outros instrumentos congêneres obedecerão ao que determina a Lei Federal nº 8.666, de 21 de junho de 1993, e suas alterações, a Lei Complementar Federal nº 101, de 2000, e suas alterações, e, supletivamente, naquilo que não for incompatível com as normas estaduais, aplica-se a legislação federal de regência, em especial o Decreto Federal nº 6.170, de 25 de julho de 2007, a Instrução Normativa STN nº 01, de 15 de janeiro de 1997, e a Portaria Interministerial CGU/MF/MP nº 507, de 24 de novembro de 2011, e suas respectivas alterações.
 
@@ -245,8 +227,6 @@ VIII – termos aditivos, se existentes.
 
 I – diretamente vinculados às prioridades estabelecidas; ou
 
-ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
-
 II – financiados por organismos internacionais, operações de crédito ou de convênios, contratos de repasse, termos de cooperação, termo de fomento, acordo de cooperação e outros instrumentos congêneres com entidades federais ou com agências e organismos internacionais quando os prazos de validade dos instrumentos correspondentes se encerrarem até o final do exercício de 2017 e desde que justificado pelo ordenador de despesas competente e autorizado pelos Chefes dos Poderes Executivo, Legislativo e Judiciário, pelo Presidente do Tribunal de Contas, pelo Procurador Geral do Ministério Público ou pelo Defensor-Público Geral do Estado, conforme o órgão onde a despesa for programada.
 
 **Parágrafo único.** Não se incluem entre os projetos em andamento de que trata este artigo aqueles cuja execução estiver paralisada em virtude de decisão do Tribunal de Contas do Estado ou do Tribunal de Contas da União.
@@ -271,8 +251,6 @@ III – para as despesas decorrentes da reestruturação de órgãos da Administ
 
 **§ 1º** Na hipótese de não utilização da reserva de contingência prevista no caput deste artigo até o último dia útil de outubro de 2017, os recursos correspondentes poderão ser destinados à cobertura de créditos adicionais que necessitem ser abertos para reforço ou inclusão de dotações orçamentárias.
 
-ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
-
 **§ 2º** Não será considerada, para efeitos deste artigo, a reserva à conta de receitas vinculadas, as diretamente arrecadadas pelos fundos e as das entidades da administração indireta.
 
 **Art. 32.** A alocação dos recursos na Lei Orçamentária Anual, em seus créditos adicionais e na respectiva execução, observadas as demais diretrizes desta Lei e, tendo em vista propiciar o controle de custos, o acompanhamento e a avaliação dos resultados das ações de governo, será feita:
@@ -295,8 +273,6 @@ III – como contrapartida a recursos de fontes alternativas ao Tesouro Estadual
 
 **Art. 34.** A inclusão de recursos na Lei Orçamentária de 2017 para o pagamento de precatórios será realizada, em conformidade com o que preceitua o art. 97 do Ato das Disposições Constitucionais Transitórias da Constituição Federal e o art. 1º, § 1º, do Decreto Estadual nº 5.160, de 05 de março de 2010, que dispõe sobre a instituição do Regime Especial de Pagamento de Precatórios.
 
-ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
-
 ##### Seção III Da Destinação de Recursos ao Setor Privado e a Pessoas Físicas
 
 **Art. 35.** As subvenções sociais só poderão constar do Orçamento Anual quando destinadas a entidades de assistência social, sem fins lucrativos, reconhecidas como de utilidade pública ou qualificadas como Organização Social ou Organização da Sociedade Civil de Interesse Público, pela União ou pelo Estado, com objetivos institucionais voltados à educação, à saúde, ao amparo à infância, ao adolescente, ao idoso, à maternidade e ao portador de deficiência, à proteção ao meio ambiente e ao incentivo ao esporte e ao lazer, observadas ainda as regras próprias para celebração do respectivo convênio, contrato de repasse, termo de cooperação, termo de fomento, acordo de cooperação, termo de parceria, contrato de gestão ou outro instrumento congênere, na forma da legislação aplicável às parcerias entre a Administração Pública e as entidades da sociedade civil, em suas diversas modalidades.
@@ -312,8 +288,6 @@ títulos submeter-se-ão à fiscalização do Poder concedente, para verificaç�
 **§ 1º** A transferência dos recursos na forma do caput deste artigo dar-se-á mediante a celebração de convênio, contrato de repasse, termo de cooperação ou outro instrumento congênere, que devem obedecer ao que determina a Lei Federal nº 8.666, de 1993, e suas alterações, a Lei Complementar Federal nº 101, de 2000, e suas alterações, e, supletivamente, naquilo que não for incompatível com as normas estaduais, aplica-se a legislação federal de regência, em especial o Decreto Federal nº 6.170, de 2007, a Instrução Normativa STN nº 01, de 1997, e a Portaria Interministerial CGU/MF/MP nº 507, de 2011, e suas respectivas alterações.
 
 **§ 2º** Deverá constar na lei orçamentária dos municípios créditos orçamentários correspondentes à contrapartida das transferências voluntárias.
-
-ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
 
 ##### Seção V Dos Empréstimos e Financiamentos
 
@@ -335,8 +309,6 @@ II – pagamento pelo fornecimento de bens e pela prestação de serviços.
 
 **Art. 40.** O Orçamento Fiscal e da Seguridade Social obedecerá ao disposto na Constituição Estadual e contará, dentre outros, com recursos provenientes de receitas próprias dos órgãos, fundos e demais entidades que integram exclusivamente este orçamento, e destacará a alocação dos recursos necessários:
 
-ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
-
 I – a aplicação mínima em ações e serviços públicos de saúde, para cumprimento do disposto na Lei Complementar Federal nº 141, de 13 de janeiro de 2012;
 
 II – a aplicação mínima na manutenção e desenvolvimento do ensino, para cumprimento do disposto no art. 212 da Constituição Federal, destacando as dotações do Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais de Educação – FUNDEB, nos termos da Lei Federal nº 11.494, de 20 de junho de 2007, que o instituiu;
@@ -357,8 +329,6 @@ IV – a Fundação de Amparo à Pesquisa de Alagoas – FAPEAL, conforme estabe
 
 **Art. 42.** Após a publicação da Lei Orçamentária Anual e dos seus créditos adicionais, o registro, a implantação e o detalhamento das dotações orçamentárias, inclusive dos Poderes Legislativo e Judiciário, Tribunal de Contas, Ministério Público e Defensoria Pública Estadual, serão efetuados diretamente nos programas de computador, mantidos e administrados pelo Poder Executivo, por meio dos quais são exercidos o controle das dotações orçamentárias e das aberturas dos seus créditos adicionais e o controle da execução das receitas e despesas públicas realizadas pelos órgãos, entidades ou Poderes do Estado de Alagoas.
 
-ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
-
 **§ 1º** Os ajustes do detalhamento da despesa durante o exercício financeiro serão efetuados na forma prevista neste artigo, respeitados os limites financeiros dos grupos de despesa especificados em cada ação, assim como o comportamento da arrecadação da receita.
 
 **§ 2º** Os Poderes Legislativo e Judiciário, o Ministério Público e o Tribunal de Contas poderão manter e utilizar programas de computador próprios para o controle da realização das receitas e despesas públicas e para registro e controle das dotações orçamentárias e da abertura dos seus créditos adicionais, decorrentes dos duodécimos que receberem, desde que estes tenham e mantenham plena interoperabilidade com os programas de computador mantidos pelo Poder Executivo.
@@ -372,8 +342,6 @@ ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
 **Art. 45.** Durante a execução orçamentária, poderão ser incorporados ao orçamento anual, mediante abertura de crédito suplementar, por ato do Poder Executivo, os programas e ações do Plano Plurianual 2016-2019, os quais não foram incluídos no Projeto de Lei do Orçamento 2017.
 
 **Art. 46.** Observando o disposto nos arts. 40 a 46 da Lei Federal nº 4.320, de 1964, se não feitos por crédito suplementar, poderão ser modificados programas de trabalho, planos internos, modalidades de aplicação, fonte de recursos e regiões em projeto, atividade ou operação especial constantes da Lei Orçamentária Anual e de seus créditos adicionais, por se constituírem informações gerenciais, para atender às necessidades de execução, mediante a publicação de ato do Secretário de Estado do Planejamento, Gestão e Patrimônio, desde que verificada a inviabilidade técnica, operacional ou econômica da execução da despesa nos critérios previstos inicialmente.
-
-ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
 
 **Art. 47.** O Poder Executivo poderá, mediante ato próprio, transpor, remanejar ou transferir, total ou parcialmente, as dotações orçamentárias aprovadas na Lei Orçamentária Anual e em seus créditos adicionais, em decorrência da extinção, transformação, transferência, incorporação ou desmembramento de órgãos e entidades, bem como de alterações de suas competências ou atribuições, mantida a estrutura programática e respectivo produto, assim como o correspondente detalhamento por categoria econômica, grupo de natureza da despesa e modalidade de aplicação.
 
@@ -394,8 +362,6 @@ III – realização de despesas previstas em contratos que já estiverem em exe
 **§ 2º** Salvo as despesas que se enquadrem na hipótese do inciso IV do § 1º deste artigo, é vedada a realização de qualquer despesa classificada como “Investimento” ou “Inversão Financeira”, respondendo o ordenador de despesa que descumprir esta regra pelas penalidades legalmente previstas.
 
 **§ 3º** A liberação das cotas financeiras para as Unidades Gestoras ou órgãos executantes dos créditos orçamentários dependerá da prévia demonstração de a despesa estar enquadrada em alguma das hipóteses previstas no § 1º deste artigo.
-
-ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
 
 **§ 4º** As liberações de recursos vinculados e das contrapartidas dos contratos, convênios e demais ajustes vigentes obedecerá ao fluxo do Tesouro Estadual, que manterá o devido controle sobre suas aplicações, conforme programação financeira a ser divulgada pelo Poder Executivo, obedecida a regra do caput deste artigo.
 
@@ -421,8 +387,6 @@ V – à Defensoria Pública do Estado de Alagoas, o valor mensal correspondente
 
 **§ 1º** Entende-se por descentralização de créditos orçamentários o regime de execução da despesa orçamentária em que o órgão, entidade do Estado ou unidade administrativa, integrante do orçamento fiscal e da seguridade social, delega a outro órgão, entidade pública ou unidade administrativa do mesmo órgão, a atribuição para realização de ação constante da sua programação anual de trabalho.
 
-ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
-
 **§ 2º** Fica o Poder Executivo autorizado a atribuir a outras unidades administrativas mediante descentralização, diretamente ou por meio de destaque, as dotações consignadas em unidades orçamentárias do próprio Poder Executivo, desde que aquelas unidades descentralizadas estejam capacitadas a desempenhar os atos de gestão, e regularmente cadastradas como unidades gestoras.
 
 **§ 4º** A adoção do regime de descentralização somente será permitida para cumprimento, pela unidade executora, da finalidade da ação objeto da descentralização, conforme expressa na Lei Orçamentária Anual, e a despesa a ser realizada esteja efetivamente prevista ou se enquadre na respectiva dotação.
@@ -443,8 +407,6 @@ II – Descentralização externa ou destaque orçamentário, aquela efetuada en
 
 **§ 10.** O Poder Executivo regulamentará a descentralização de crédito orçamentário.
 
-ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
-
 **Art. 51.** As despesas de órgãos, fundos, autarquias, empresas estatais dependentes e outras entidades integrantes do orçamento fiscal e da seguridade social, decorrentes da aquisição de materiais, bens e serviços, pagamento de impostos, taxas e contribuições, quando o recebedor dos recursos também for órgão, fundo, autarquia, fundação, empresa estatal dependente ou outra entidade constante desse orçamento, no âmbito da mesma esfera de governo, serão classificadas na modalidade de aplicação identificada pelo código “91”, de que trata o inciso V do § 5º do art. 10 desta Lei, não implicando essa classificação no restabelecimento das extintas transferências intragovernamentais.
 
 ##### Seção XI Das Disposições sobre a Programação da Execução Orçamentária e Financeira e sua Limitação
@@ -463,8 +425,6 @@ IV – as dotações referentes a projetos estruturadores financiados por organi
 
 **§ 1º** Na hipótese da ocorrência do disposto no caput deste artigo, constitui responsabilidade do Chefe do Poder Executivo a divulgação e a comunicação aos demais Poderes, ao Tribunal de Contas, ao Ministério Público Estadual e à Defensoria Pública Estadual do percentual de limitação de empenho e movimentação financeira a ser aplicado.
 
-ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
-
 **§ 2º** Os Poderes, o Tribunal de Contas, o Ministério Público Estadual e a Defensoria Pública Estadual, com base na comunicação de que trata o § 1º deste artigo, publicarão ato, até o final do mês subsequente ao encerramento do respectivo bimestre, estabelecendo os montantes disponíveis para empenho e movimentação financeira em cada um dos conjuntos de despesas mencionados no caput deste artigo.
 
 ##### Seção XII Das Normas Relativas ao Controle de Custos e à Avaliação dos Resultados dos Programas Financiados com Recursos dos Orçamentos
@@ -482,8 +442,6 @@ ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
 **Parágrafo único.** A concessão de qualquer vantagem ou aumento de remuneração aos servidores públicos e a transformação ou criação de cargos ou empregos em virtude da implantação de planos de cargo e carreira ou de reorganização administrativa dos órgãos da administração direta, das autarquias e das fundações públicas, sem prejuízo do atendimento ao disposto no caput deste artigo, somente poderão ocorrer mediante prévia autorização legislativa e se disponível a dotação orçamentária correspondente.
 
 **Art. 56.** O Poder Executivo publicará, até 31 de agosto de 2016, a tabela de cargos efetivos e comissionados integrantes do Quadro Geral de Pessoal Civil e Militar, conforme o caso, demonstrando os quantitativos de cargos ocupados por servidores estáveis e não estáveis e de cargos vagos.
-
-ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
 
 **Parágrafo único.** Os cargos transformados após a publicação da tabela referida neste artigo, em decorrência de processo de racionalização de plano de carreira dos servidores públicos, serão incorporados à mesma.
 
@@ -513,8 +471,6 @@ II – não sejam inerentes a categorias funcionais abrangidas por plano de carg
 
 **§ 2º** Durante a execução orçamentária do exercício de 2017, não poderão ser canceladas ou anuladas as dotações previstas para pessoal e encargos sociais, visando atender créditos adicionais com outras finalidades.
 
-ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
-
 **§ 3º** O Governador do Estado poderá, excepcionando a regra do § 2º deste artigo, autorizar a abertura de créditos adicionais utilizando como fonte dotações orçamentárias aludidas no caput deste artigo, mediante justificativa fundamentada da unidade orçamentária solicitante perante a Secretaria de Estado do Planejamento, Gestão e Patrimônio, e desde que não implique deficiência da dotação parcial ou integralmente anulada.
 
 ##### Seção II Das Diretrizes Específicas para os Poderes Legislativo e Judiciário, o Ministério Público, a Defensoria Pública e seus órgãos
@@ -534,8 +490,6 @@ II – as despesas com as ações de expansão limitar-se-ão às prioridades es
 #### CAPÍTULO VI DA POLÍTICA DE APLICAÇÃO DOS RECURSOS DA AGÊNCIA DE FOMENTO DE ALAGOAS S/A
 
 **Art. 64.** A Agência de Fomento de Alagoas S/A, na concessão de financiamentos, observará as seguintes diretrizes:
-
-ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
 
 I – realização de estudos, pesquisas e projetos técnicos destinados à identificação de novas oportunidades de investimento e desenvolvimento;
 
@@ -565,8 +519,6 @@ XII – operacionalização da política de taxas de juros de acordo com a fonte
 
 I – apoiar financeiramente a execução de projetos de inserção produtiva em Alagoas;
 
-ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
-
 II – reduzir a pobreza, capitalizando grupos formais e informais, através do desenvolvimento de micro empreendimentos ou da habilitação para o mercado de trabalho, com reflexos positivos na retomada da autoestima da população;
 
 III – capitalizar as cooperativas de produção;
@@ -595,8 +547,6 @@ X – apoiar com projetos de fomento e crédito, empreendedorismo, inclusão dig
 
 **Parágrafo único.** Para os efeitos deste artigo, o Poder Executivo encaminhará à Assembleia Legislativa o Projeto de Lei específico dispondo sobre incentivo ou benefício fiscal ou financeiro.
 
-ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
-
 #### CAPÍTULO VIII DAS DISPOSIÇÕES FINAIS
 
 **Art. 68.** No prazo de até 30 (trinta) dias úteis, contados da data da publicação da Lei Orçamentária Anual, serão divulgados, por unidade orçamentária de cada órgão, fundo e entidade que integram o orçamento fiscal e da seguridade social, os Quadros de Detalhamento da Despesa, especificando para cada categoria de programação a fonte, a categoria econômica, o grupo e modalidade de aplicação, cabendo a responsabilidade pela sistematização dos Quadros de Detalhamento de Despesa à Secretaria de Estado do Planejamento, Gestão e Patrimônio.
@@ -610,8 +560,6 @@ ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
 **Art. 71.** O Poder Executivo, por meio da Secretaria de Estado do Planejamento, Gestão e Patrimônio, acompanhará as ações de governo constantes do Plano Plurianual de 2016-2019 programadas para o exercício de 2017 e que constarão da Lei Orçamentária Anual e, para tanto, utilizará o programa de computador, mantido e administrado pelo Poder Executivo, por meio do qual é exercido o controle das dotações orçamentárias e das aberturas dos seus créditos adicionais, além de contar com o apoio dos órgãos da Administração Pública direta, indireta, fundações e empresas estatais.
 
 **Art. 72.** A reabertura dos créditos especiais e extraordinários obedecerá ao disposto no art. 178, § 2º, da Constituição do Estado.
-
-ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
 
 **Art. 73.** Os remanejamentos orçamentários que não alterem o aprovado na Lei Orçamentária Anual, relativos aos Poderes Judiciário e Legislativo, ao Tribunal de Contas, ao Ministério Público e à Defensoria Pública do Estado, serão autorizados mediante atos de seus respectivos titulares e publicados no Diário Oficial do Estado, dando-se ciência ao Governador do Estado, que os encaminhará à Secretaria de Estado do Planejamento, Gestão e Patrimônio para registro e implantação nos programas de computador, mantidos e administrados pelo Poder Executivo, por meio dos quais são exercidos o controle das dotações orçamentárias e das aberturas dos seus créditos adicionais e o controle da execução das receitas e despesas públicas realizadas pelos órgãos, entidades ou Poderes do Estado de Alagoas.
 
@@ -636,8 +584,6 @@ a) parecer da Comissão de Orçamento, Finanças, Planejamento e Economia, com s
 b) as emendas apresentadas ao Projeto de Lei Orçamentária.
 
 **Art. 76.** A Meta Fiscal para o exercício de 2016, fixada na Lei Estadual nº 7.728, de 10 de setembro de 2015, passa a ser a definida no Anexo de Metas Fiscais desta Lei.
-
-ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
 
 **Parágrafo único.** A Meta de Resultado Primário fixada para o exercício de 2016 deverá ser deduzida no igual valor dos efeitos financeiros decorrentes da renegociação da dívida do Estado com a União e suas instituições financeiras, com base em lei nacional e∕ou decisão judicial.
 

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 90 Disponibilização: 12/05/2026 Publicação: 12/05/2026
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI COMPLEMENTAR N° 1.336, DE 7 DE MAIO DE 2026.
 
 Dispõe sobre a exploração do serviço público de loteria no estado de Rondônia, institui a Agência de Regulação de Serviços Públicos Delegados do Estado de Rondônia - Agero como órgão gestor, regulador e fiscalizador da atividade, e revoga as Leis n° 121, de 21 de julho de 1986, e n° 315, de 3 de julho de 1991.
@@ -39,11 +37,7 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa de
 
 #### CAPÍTULO II DO ÓRGÃO GESTOR, REGULAÇÃO E FISCALIZAÇÃO
 
-**Art. 3°** Fica designada a Agência de Regulação de Serviços Públicos Delegados do Estado
-
-Lei Complementar N° 1.336, DE 7 DE MAIO DE 2026. (71727822) SEI 0005.005445/2025-01 / pg. 1
-
-de Rondônia - Agero como órgão gestor, regulador, normatizador e fiscalizador do serviço público de loteria estadual.
+**Art. 3°** Fica designada a Agência de Regulação de Serviços Públicos Delegados do Estado de Rondônia - Agero como órgão gestor, regulador, normatizador e fiscalizador do serviço público de loteria estadual.
 
 **§ 1°** Compete à Agero exercer a gestão plena da atividade lotérica estadual, inclusive quanto à regulamentação, controle, monitoramento, fiscalização e aplicação de sanções.
 
@@ -82,8 +76,6 @@ VI - apresentação de regulamentos operacionais para aprovação da Agero.
 **Parágrafo único.** A integração poderá ocorrer por meio de convênios ou instrumentos congêneres.
 
 **Art. 8°** Compete ainda à Agero:
-
-Lei Complementar N° 1.336, DE 7 DE MAIO DE 2026. (71727822) SEI 0005.005445/2025-01 / pg. 2
 
 I - regular, fiscalizar e controlar a exploração da atividade;
 
@@ -129,8 +121,6 @@ IV - proteção de dados pessoais.
 
 **Art. 13.** O produto da arrecadação será destinado prioritariamente ao pagamento de prêmios e tributos incidentes.
 
-Lei Complementar N° 1.336, DE 7 DE MAIO DE 2026. (71727822) SEI 0005.005445/2025-01 / pg. 3
-
 **Art. 14.** Até 10% (dez por cento) do produto líquido arrecadado poderá constituir receita do Estado.
 
 **Art. 15.** O produto líquido será destinado a políticas públicas nas áreas de assistência social, saúde, segurança pública, esporte, cultura, tecnologia, administração tributária e custeio da regulação.
@@ -154,9 +144,3 @@ Rondônia, 7 de maio de 2026; 205° da Independência e 138° da República
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 12/05/2026, às 10:25, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 71727822 e o código CRC 684B3EB2.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0005.005445/2025-01 SEI nº 71727822
-
-Lei Complementar N° 1.336, DE 7 DE MAIO DE 2026. (71727822) SEI 0005.005445/2025-01 / pg. 4

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 1554, DE 26 DE DEZEMBRO DE 2005. Autoriza o Poder Executivo a abrir crédito adicional suplementar para atender, exclusivamente, as despesas com pessoal e encargos sociais, auxílio saúde, auxílio transporte, transferências aos Municípios e despesas destinadas ao serviço da dívida e dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 126 Disponibilização: 24/06/2021 Publicação: 23/06/2021
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.030, DE 23 DE JUNHO DE 2021. Autoriza o Poder Executivo a abrir Crédito Adicional Suplementar por Superavit Financeiro, até o valor de R$ 3.705.653,90 e Crédito Adicional Suplementar por Anulação, até o valor de R$ 2.705.653,90.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -39,7 +37,7 @@ MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 ## ANEXO I
 
-CRÉDITO ADICIONAL SUPLEMENTAR POR SUPERAVIT FINANCEIRO SUPLEMENTA https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=20921625&in… 1/3
+CRÉDITO ADICIONAL SUPLEMENTAR POR SUPERAVIT FINANCEIRO SUPLEMENTA
 
 Fonte Código Especificação Despesa de Valor Recurso SECRETARIA DE ESTADO DE SEGURANÇA, DEFESA 3.705.653,90 E CIDADANIA - SESDEC ASSEGURAR A AQUISIÇÃO 15.001.06.181.2075.1276 449052 0300 3.705.653,90 DE BENS PERMANENTE TOTAL R$ 3.705.653,90
 
@@ -61,10 +59,4 @@ TOTAL R$ 2.705.653,90
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 23/06/2021, às 19:44, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=20921625&in… 2/3
-
-verificador 0018796309 e o código CRC EC263701.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.202105/2021-37 SEI nº 0018796309
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=20921625&in… 3/3
+código

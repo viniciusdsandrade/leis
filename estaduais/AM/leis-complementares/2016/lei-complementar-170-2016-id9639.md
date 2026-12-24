@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 170, de 07 de dezembro de 2016
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI COMPLEMENTAR N. 170 DE 7/12/2016
 
 ALTERA o artigo 244 e o §1.º do artigo 253, da LC n. 17/97, diminuindo a diferença de subsídio entre entrâncias de 10% para 5%, assim reduz o valor da acumulação pelo exercício de mais de uma comarca de 1/3 (33,33%) para 20% do subsídio.
@@ -30,5 +28,3 @@ DECRETA:
 **Art. 3.º** Ficam revogadas as disposições em contrário.
 
 **Art. 4.º** Esta Lei Complementar entra em vigor na data de sua publicação com efeitos a partir de 1.º de janeiro de 2017.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444, CNPJ: 04.530.820/0001-46 www.aleam.gov.br

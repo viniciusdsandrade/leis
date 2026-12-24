@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.089, de 09 de janeiro de 2020
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.089, DE 9 DE JANEIRO DE 2020.
 
 INSTITUI o Dia Estadual do Tosador, Banhista e Esteticista de Animal Doméstico.
@@ -26,5 +24,3 @@ DECRETA:
 **Art. 1.º** Fica instituído, no Calendário Oficial do Estado do Amazonas, o Dia Estadual do Tosador, Banhista e Esteticista de Animal Doméstico, a ser comemorado, anualmente, no dia 13 de janeiro.
 
 **Art. 2.º** Esta Lei entra em vigor na data da sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

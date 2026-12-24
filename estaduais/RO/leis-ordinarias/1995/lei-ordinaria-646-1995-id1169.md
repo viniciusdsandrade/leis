@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA
-
 LEI N° 646 , DE 27 DE DEZEMBRO DE 1995
 
 Autoriza o Poder Executivo a prorrogar o prazo dos contratos celebrados por força das Leis nQs 605, de 02 de maio de 1995 e 617, de 08 de agosto de 1995, e dá outras providências.

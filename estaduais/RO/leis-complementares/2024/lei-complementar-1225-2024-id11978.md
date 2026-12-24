@@ -13,11 +13,7 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 1.225, de 15 de abril de 2024
 
-16/04/2024 08:58 SEI/ABC - 0047783388 - Lei Complementar
-
 Diário Oficial do Estado de Rondônia nº 68 Disponibilização: 16/04/2024 Publicação: 15/04/2024
-
-GOVERNADORIA - CASA CIVIL
 
 LEI COMPLEMENTAR N° 1.225, DE 15 DE ABRIL DE 2024. Dispõe sobre a concessão de reajuste de vencimento básico aos Técnicos Educacionais e Analistas Educacionais e altera dispositivos da Lei Complementar n° 680, de 7 de setembro de 2012.
 
@@ -50,9 +46,3 @@ Quadro Demonstrativo de Classes e Referências da Carreira dos Analistas Educaci
 ” (NR)
 
 Documento assinado eletronicamente por Sérgio Gonçalves da Silva, Vice Governador, em 15/04/2024, às 19:34, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0047783388 e o código CRC 050CD0A9.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0029.023382/2023-26 SEI nº 0047783388
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=49131900&in… 1/1

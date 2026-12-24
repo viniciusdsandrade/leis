@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.949, de 20 de abril de 2005
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2949 de 20/04/2005
 
 MODIFICA os artigos 3º, 6º, §1º e 11 da Lei nº 2.798, de 21 de maio de 2003, que institui o Programa de Renda Mínima, ação social integrante do Projeto Cidadão.
@@ -28,5 +26,3 @@ MODIFICA os artigos 3º, 6º, §1º e 11 da Lei nº 2.798, de 21 de maio de 2003
 **Art. 11** - Compete à Secretaria de Estado de Assistência Social - SEAS transferir o benefício monetário para as famílias inseridas no Programa”.
 
 **Art. 2º** - Revogadas as disposições em contrário, esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

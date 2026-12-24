@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 945, de 16 de dezembro de 2020
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO N. 945, DE 16 DE DEZEMBRO DE 2020.
 
 APROVA a indicação do Deputado JOSUÉ CLÁUDIO DE SOUZA NETO, para ocupar o cargo de Conselheiro do Tribunal de Contas do Estado do Amazonas.
@@ -26,5 +24,3 @@ DECRETO LEGISLATIVO:
 **Art. 1.º** Fica aprovada a indicação do Deputado JOSUÉ CLÁUDIO DE SOUZA NETO, para ocupar o cargo de Conselheiro do Tribunal de Contas do Estado do Amazonas, na forma estabelecida no art. 43, § 2.º, II, da Constituição do Estado do Amazonas, com nomeação a contar do dia posterior à ocorrência da vacância do cargo.
 
 **Art. 2.º** Este Decreto Legislativo entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

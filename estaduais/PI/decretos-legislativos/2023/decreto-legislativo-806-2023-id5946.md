@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 806, de 28 de novembro de 2023
 
-PROPOSIÇÃO 2023/SEGOV-PI/GAB/PROTO-ALEPI Teresina/PI, 01 de dezembro de 2023.
-
 DECRETO LEGISLATIVO Nº 806 DE 28 DE NOVEMBRO DE 2023 Dispõe sobre a concessão da Medalha “Petrônio Portella”, ao Excelentíssimo Senhor José Wellington Barroso de Araújo Dias.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ, Faço saber que o Poder Legislativo, nos termos do art. 27, V "g" do Regimento Interno, aprovou e eu em obediência ao disposto no art. 19, VI, "j" do mesmo Regimento, promulgo o seguinte:
@@ -28,14 +26,6 @@ DECRETO LEGISLATIVO
 **Art. 3º** Este Decreto Legislativo entra em vigor na data de sua publicação. PALÁCIO PETRÔNIO PORTELA, em Teresina (PI), 28 de novembro de 2023.
 
 06/12/2023, às 09:58, conforme horário oficial de Brasília, com fundamento
-
-código verificador 010235128 e o código CRC 6CF3B536.
-
-SEI nº 010235128
-
-SEGOV\_Proposição SEGOV-PI/GAB/PROTO-ALEPI 010235128 SEI 00010.011254/2023-39 / pg. 1
-
-EXPEDIENTE 2023/SEGOV-PI/GAB/PROTO-ALEPI Teresina/PI, 05 de dezembro de 2023.
 
 OFÍCIO PRES. SGM Nº 295/2023
 
@@ -52,11 +42,3 @@ Assim, a fim de que possa o Cerimonial desta Casa Legislativa agendar a solenida
 Atenciosamente
 
 06/12/2023, às 09:59, conforme horário oficial de Brasília, com fundamento
-
-código verificador 010295348 e o código CRC E6DADB67.
-
-SEGOV\_Expediente SEGOV-PI/GAB/PROTO-ALEPI 010295348 SEI 00010.011254/2023-39 / pg. 2
-
-SEI nº 010295348
-
-SEGOV\_Expediente SEGOV-PI/GAB/PROTO-ALEPI 010295348 SEI 00010.011254/2023-39 / pg. 3

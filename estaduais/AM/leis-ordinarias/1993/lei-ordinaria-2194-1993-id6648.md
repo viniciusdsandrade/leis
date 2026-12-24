@@ -13,12 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.194, de 07 de abril de 1993
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2194 de 07/04/1993
 
 AUTORIZA o Poder Executivo a alienar o imóvel que menciona para fins que especifica ao Sr. Antonio Alves Freire. (Reproduzida com o nº 2.228 - correto no D.Of. nº 27.732 de 28.06.93).
 
 MLMF:.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

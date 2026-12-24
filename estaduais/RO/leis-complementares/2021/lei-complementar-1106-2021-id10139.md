@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 224 Disponibilização: 12/11/2021 Publicação: 12/11/2021
 
-GOVERNADORIA - CASA CIVIL
-
 LEI COMPLEMENTAR N° 1.106, DE 12 DE NOVEMBRO DE 2021. Altera, acresce e revoga dispositivos da Lei Complementar n° 620, de 20 de junho de 2011.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -57,8 +55,6 @@ III - Procurador Corregedor-Geral, Procurador Diretor e Procurador Assessor Espe
 
 **§ 1°** Cada Procuradoria ou Unidade de mesmo nível será apoiada diretamente por um Núcleo de Apoio Administrativo e Núcleo de Apoio Técnico e Estagiários e dirigida por um Procurador Diretor, designado pelo Procurador-Geral do Estado.
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=24433150&in… 1/5
-
 **Art. 7°** Os Procuradores do Estado exercerão suas funções, ordinariamente, nas Unidades da Procuradoria-Geral do Estado, e, quando autorizados pelo Procurador-Geral do Estado, em outros Poderes e Órgãos Autônomos.
 
 ### TÍTULO III DAS COMPETÊNCIAS ESPECÍFICAS
@@ -89,7 +85,7 @@ IV - encaminhar ao Tribunal de Contas cópia dos atos discriminados no inciso I,
 
 **Art. 28.** Compete à Procuradoria de Ativos Financeiros:
 
-I - receber, analisar e inscrever em Dívida Ativa, os créditos fiscais; https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=24433150&in… 2/5
+I - receber, analisar e inscrever em Dívida Ativa, os créditos fiscais;
 
 II - efetuar a cobrança judicial e extrajudicial da Dívida Ativa da Administração Pública Estadual;
 
@@ -120,8 +116,6 @@ e) Secretário-Geral;
 **Art. 16.** ..................................................................................................................
 
 **§ 4°** O Procurador-Geral do Estado poderá dispor sobre a organização e o funcionamento das Unidades de execução e auxiliares da Procuradoria-Geral do Estado, fundindo, cindindo ou redistribuindo as unidades e suas respectivas atribuições, bem como alterando a nomenclatura, desde que não implique aumento de despesa; não crie novas atribuições não previstas em Lei, nem extinga atribuições já previstas nesta Lei Complementar e a alteração proposta seja aprovada, por maioria absoluta dos presentes, pelo Conselho Superior da Procuradoria-Geral do Estado.
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=24433150&in… 3/5
 
 ##### Seção VI Da Secretaria-Geral
 
@@ -159,12 +153,6 @@ Lei Complementar n° 620, de 2011.
 
 Palácio do Governo do Estado de Rondônia, em 12 de novembro de 2021, 133° da República.
 
-MARCOS JOSÉ ROCHA DOS SANTOS Governador https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=24433150&in… 4/5
+MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 12/11/2021, às 12:23, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0022017407 e o código CRC FE50386F.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0005.020171/2021-48 SEI nº 0022017407
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=24433150&in… 5/5

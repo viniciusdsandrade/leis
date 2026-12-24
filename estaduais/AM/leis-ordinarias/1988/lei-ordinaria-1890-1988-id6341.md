@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.890, de 30 de dezembro de 1988
 
-PODER LEGISLATIVO
-
 LEI Nº 1890 de 30/12/1988
 
 AUTORIZA o Poder Executivo a transferir o controle da Companhia Pescado da Amazônia S.A.

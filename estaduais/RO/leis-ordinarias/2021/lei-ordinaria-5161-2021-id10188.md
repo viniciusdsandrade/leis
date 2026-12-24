@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 233 Disponibilização: 26/11/2021 Publicação: 26/11/2021
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.161, DE 25 DE NOVEMBRO DE 2021. Autoriza o Poder Executivo a abrir Crédito Adicional Suplementar por Excesso de Arrecadação e Crédito Adicional Suplementar por Anulação, até o valor de R$ 145.860.801,06.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -39,7 +37,7 @@ MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 CRÉDITO ADICIONAL SUPLEMENTAR POR EXCESSO DE ARRECADAÇÃO SUPLEMENTA
 
-SECRETARIA DE 145.860.801,06 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=24779633&in… 1/4
+SECRETARIA DE 145.860.801,06
 
 ESTADO DE FINANÇAS - SEFIN
 
@@ -57,7 +55,7 @@ COTA-PARTE DO FUNDO DE 17180111 PARTICIPAÇÃO DOS ESTADOS E DO A 0100 59.504.21
 
 CRÉDITO POR ANULAÇÃO REDUZ
 
-SECRETARIA DE ESTADO DE FINANÇAS - 145.860.801,06 SEFIN https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=24779633&in… 2/4
+SECRETARIA DE ESTADO DE FINANÇAS - 145.860.801,06 SEFIN
 
 14.001.04.122.1015.2087 ASSEGURAR A 339039 0100 145.860.801,06 MANUTENÇÃO ADMINISTRATIVA DA UNIDADE
 
@@ -69,16 +67,10 @@ FUNDO ESTADUAL DE 145.860.801,06 SAÚDE - FES
 
 MANUTENÇÃO 17.012.10.122.1015.2087 339030 0100 199.876,96 ADMINISTRATIVA DA UNIDADE 339039 0100 3.917.233,07 339092 0100 2.608.604,00 EQUIPAR AS UNIDADES 17.012.10.122.2070.1615 449052 0100 1.580.000,00 DE SAÚDE APOIAR ENTIDADES PÚBLICAS E PRIVADAS 17.012.10.301.2084.0253 444041 0100 450.000,00 COM ATUAÇÃO NA ÁREA DA SAÚDE ASSEGURAR ATENDIMENTO EM SAÚDE POR MEIO DE 17.012.10.302.2034.4004 339030 0100 707.225,00 CONVÊNIOS E CONTRATO COM A REDE PRIVADA 339034 0100 25.275.863,28 339039 0100 27.255.854,82 ASSEGURAR ATENDIMENTO EM 17.012.10.302.2034.4009 339030 0100 31.790.488,79 SAÚDE NAS UNIDADES HOSPITALARES 339039 0100 28.473.018,26 MANTER SERVIÇOS DE 17.012.10.302.2034.4011 SAÚDE 339030 0100 15.168,15 ESPECIALIZADOS 339039 0100 1.753.668,73
 
-Ê https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=24779633&in… 3/4
+Ê
 
 17.012.10.302.2069.4008 MANTER ASSISTÊNCIA 339030 0100 15.000.000,00 FARMACÊUTICA NAS UNIDADES HOSPITALARES
 
 ASSISTÊNCIA 17.012.10.303.2069.2129 339030 0100 6.000.000,00 FARMACÊUTICA ESPECIALIZADA APOIAR MEDIDAS DE ACOLHIMENTO E DE 17.012.14.422.2049.4542 339039 0100 833.800,00 POLÍTICAS PÚBLICAS SOBRE DROGAS
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 25/11/2021, às 14:40, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0022338738 e o código CRC B8A89A6F.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.498401/2021-23 SEI nº 0022338738
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=24779633&in… 4/4

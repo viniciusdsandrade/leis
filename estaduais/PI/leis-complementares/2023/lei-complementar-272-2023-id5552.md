@@ -122,7 +122,3 @@ Documento assinado eletronicamente por RAFAEL TAJRA FONTELES, Governador do Esta
 Documento assinado eletronicamente por MARCELO NUNES NOLLETO - Matr.0371313-0, Secretário de Governo do Estado do Piauí, em 03/03/2023, às 17:27, conforme horário oficial de Brasília, com fundamento no Cap. III, Art. 14 do
 
 Decreto Estadual nº 18.142, de 28 de fevereiro de 2019.
-
-A autenticidade deste documento pode ser conferida no site https://sei.pi.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código verificador 6805622 e o código CRC E307DFD4.
-
-Referência: Caso responda este Documento, indicar expressamente o Processo nº 00010.001406/2023-95 SEI nº 6805622

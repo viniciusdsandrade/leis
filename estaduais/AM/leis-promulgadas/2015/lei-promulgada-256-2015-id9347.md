@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 256, de 15 de abril de 2015
 
-PODER LEGISLATIVO
-
 LEI PROMULGADA Nº 256 de 15/04/2015
 
 REAJUSTA o vencimento dos servidores efetivos, ativos e aposentados da Assembleia Legislativa do Estado do Amazonas. (Reproduzida no e-DOALEAM, Edição n. 584 de 23.4.2015)

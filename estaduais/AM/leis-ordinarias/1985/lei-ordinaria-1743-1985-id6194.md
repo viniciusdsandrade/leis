@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.743, de 30 de dezembro de 1985
 
-PODER LEGISLATIVO
-
 LEI Nº 1743 de 30/12/1985
 
 INSTITUI o imposto sobre a propriedade de veículos automotores.

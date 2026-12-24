@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 937, de 13 de dezembro de 2000
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEIN0 937 , DE 13 DE DEZEMBRO DE 2000.
 
 Autoriza o Poder Executivo a conceder auxílio aos professores estaduais que cursam nível superior na área de educação.

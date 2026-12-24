@@ -15,8 +15,6 @@ baixado_em: 2026-10-15
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DO PIAUÍ ASSEMBLEIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 693 DE 10 DE JANEIRO DE 2023 Dispõe sobre a aprovação do nome de REJANE RIBEIRO SOUSA DIAS para ocupar o corgo de Conselheira do Tribunal de Contas do estado do Piauí - TCE-PI
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUI, Faço saber que o Poder Legislativo, na conformidade dos dispostos, nos arts. 63, VI e 88, §2°, 1, bỗ®, ambos da Constituição do Estado do Piauí, combinado com o

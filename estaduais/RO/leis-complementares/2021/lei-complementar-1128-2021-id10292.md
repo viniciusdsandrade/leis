@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 255 Disponibilização: 29/12/2021 Publicação: 29/12/2021
 
-GOVERNADORIA - CASA CIVIL
-
 LEI COMPLEMENTAR N° 1.128, DE 28 DE DEZEMBRO DE 2021. Altera dispositivo das Leis Complementares n° 1.061, de 27 de maio de 2020, 1.076, de 17 de dezembro de 2020 e 1.102, de 26 de outubro de 2021.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei Complementar:
@@ -43,8 +41,6 @@ Anexo II desta Lei Complementar.
 
 **Art. 6°** Esta Lei Complementar entra em vigor na data de sua publicação.
 
-https://sei.sistemas.ro.gov.br/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25645917&infra\_… 1/2
-
 Palácio do Governo do Estado de Rondônia, em 28 de dezembro de 2021, 134° da República.
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
@@ -58,9 +54,3 @@ MARCOS JOSÉ ROCHA DOS SANTOS Governador
 “ANEXO II-A Cargo Grupos Classe Vencimento Policial Penal ATIPEN Agente 2.358,22 Policial Penal ATIPEN Comissário 2.618,32 Policial Penal ATIPEN Inspetor 2.825,55 Policial Penal ATIPEN Oficial 3.062,80 ” (NR)
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 28/12/2021, às 14:50, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0023123782 e o código CRC D137B834.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0005.579273/2021-75 SEI nº 0023123782
-
-https://sei.sistemas.ro.gov.br/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25645917&infra\_… 2/2

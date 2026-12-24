@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 376, de 22 de setembro de 1989
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO Nº 376 de 22/09/1989
 
 Ementa:
@@ -42,5 +40,3 @@ Parágrafo Único - Os valores fixados na Tabela Anexa, terão validade a partir
 TABELA ANEXA
 
 MANDATÁRIO (NCz$) SUBSÍDIOS (NCz$) REPRESENTAÇÕES (NCz$) DIÁRIA (NCz$) GOVERNADOR DO ESTADO 6.825,00 6.825,00 450,00 VICE-GOVERNADOR 4.780,00 4.780,00 330,00
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

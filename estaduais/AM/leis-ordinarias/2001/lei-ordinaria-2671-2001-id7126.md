@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.671, de 23 de julho de 2001
 
-PODER LEGISLATIVO
-
 LEI Nº 2671 de 23/07/2001
 
 ESTABELECE normas de funcionamento do Fundo Estadual de Saúde, modifica dispositivos da Lei n.0 2.364, de 11 de dezembro de 1.995, que especifica, e dá outras providências.

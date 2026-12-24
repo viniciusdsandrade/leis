@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 934, de 29 de novembro de 2000
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 934 , DE 29 DE NOVEMBRO DE 2000.
 
 Autoriza o Poder Executivo a proceder a regularização de áreas de tenas da zona mral de propriedade do Estado.

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 70 Disponibilização: 18/04/2024 Publicação: 17/04/2024
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.755, DE 17 DE ABRIL DE 2024. Autoriza o Poder Executivo a abrir crédito adicional suplementar por anulação, até o valor de R$ 4.000.000,00, em favor da unidade orçamentária Secretaria de Estado da Agricultura - Seagri.
 
 O VICE-GOVERNADOR, no exercício do cargo de GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -37,8 +35,6 @@ CRÉDITO POR ANULAÇÃO REDUZ
 
 DA ASSISTÊNCIA E DO 4.000.000,00 DESENVOLVIMENTO SOCIAL - SEAS PROMOVER E FORTALECER O DESENVOLVIMENTO DO 23.001.08.243.2112.2837 339039 1.500.0 912.500,00 PROGRAMA CRIANÇA PROTEGIDA 444042 1.500.0 1.800.000,00
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=49223251&in… 1/2
-
 EXECUTAR PROJETOS DE 23.001.08.482.2175.1348 339039 1.500.0 1.287.500,00 TRABALHO SOCIAL TOTAL R$ 4.000.000,00
 
 ## ANEXO II
@@ -48,9 +44,3 @@ CRÉDITO ADICIONAL SUPLEMENTAR POR ANULAÇÃO SUPLEMENTA
 DA AGRICULTURA - 4.000.000,00 SEAGRI INCENTIVAR A CADEIA 19.001.20.608.2003.2023 PRODUTIVA 339039 1.500.0 4.000.000,00 AGROPECUÁRIA TOTAL R$ 4.000.000,00
 
 Documento assinado eletronicamente por Sérgio Gonçalves da Silva, Vice Governador, em 17/04/2024, às 18:40, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0047869695 e o código CRC 6B725A51.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.000594/2024-37 SEI nº 0047869695
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=49223251&in… 2/2

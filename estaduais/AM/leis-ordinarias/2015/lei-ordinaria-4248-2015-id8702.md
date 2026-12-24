@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.248, de 03 de novembro de 2015
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 4248 de 03/11/2015
 
 DISPÕE sobre a redução da remuneração do Governador, do Vice-Governador e dos Secretários de Estado, nos termos que especifica, e dá outras providências.
@@ -26,5 +24,3 @@ DISPÕE sobre a redução da remuneração do Governador, do Vice-Governador e d
 ## ANEXO
 
 CARGO VENCIMENTO (R$) REPRESENTAÇÃO (R$) TOTAL (R$) Governador 7.194,10 8.221,86 15.415,92 Vice-Governador 6.476,00 7.398,17 13.874,17 Secretário de Estado 2.700,00 10.800,00 13.500,00
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

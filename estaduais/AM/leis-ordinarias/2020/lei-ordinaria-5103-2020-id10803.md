@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.103, de 14 de janeiro de 2020
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.103, DE 14 DE JANEIRO DE 2020.
 
 PROÍBE supermercados, hipermercados e similares de realizarem, após o pagamento no caixa, a conferência dos produtos adquiridos pelo consumidor.
@@ -32,5 +30,3 @@ DECRETA:
 **Art. 4.º** Os estabelecimentos de que trata o art. 1.º terão o prazo de 90 (noventa) dias, a contar da data de publicação, para se adaptarem ao disposto nesta Lei.
 
 **Art. 5.º** Esta Lei entra em vigor 90 (noventa) dias após a data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

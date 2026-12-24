@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 52, de 30 de maio de 2007
 
-PODER LEGISLATIVO
-
 LEI COMPLEMENTAR Nº 52/2007 de 30/05/2007
 
 Ementa: INSTITUI a Região Metropolitana de Manaus e dá outras providências.

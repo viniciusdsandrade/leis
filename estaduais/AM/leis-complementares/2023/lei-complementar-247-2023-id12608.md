@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 247, de 28 de agosto de 2023
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI COMPLEMENTAR Nº 247, DE 28 DE AGOSTO DE 2023.
 
 ALTERA a redação do art. 156-A, da Lei Complementar nº 17, de 23 de janeiro de 1997.
@@ -28,5 +26,3 @@ DECRETA:
 **Parágrafo único.** A conexão ou a continência com os crimes de competência da Vara Especializada de que trata o caput importará em unidade de processo e julgamento, sendo certo que a competência será fixada perante o juízo competente para o julgamento do crime ao qual for cominada a pena mais grave.” (NR)
 
 **Art. 2º** Esta Lei Complementar entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

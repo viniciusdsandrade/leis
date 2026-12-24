@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.533, de 16 de setembro de 2026
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 8.533, DE 16 DE SETEMBRO DE 2026.
 
 DISPÕE sobre sanções administrativas para a prática de crimes de divulgação de conteúdo íntimo sem o consentimento da mulher.
@@ -46,5 +44,3 @@ II – em caso de reincidência, 20 (vinte) a 50 (cinquenta) salários-mínimos 
 **Art. 7º** O descumprimento das obrigações impostas pelo órgão competente acarretará a inscrição do infrator em dívida ativa estadual, além da comunicação ao Ministério Público para adoção das medidas judiciais cabíveis.
 
 **Art. 8º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

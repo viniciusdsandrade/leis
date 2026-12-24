@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 893, de 19 de julho de 2016
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI COMPLEMENTAR N. 893 , DE 19 DE JULHO DE 2016.
 
 Dispõe sobre competência administrativa para apuração de infrações disciplinares cometidas por peritos criminais cedidos à Polícia Técnico- Científica do Estado de Rondônia - POLITEC.

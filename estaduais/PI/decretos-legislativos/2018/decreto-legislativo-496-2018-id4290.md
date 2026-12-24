@@ -15,8 +15,6 @@ baixado_em: 2026-10-15
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DO PIAUÍ ASSEMBLEIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 496 DE 10 DE ABRIL DE 2018 Dispõe sobre a concessão da Medalha "Dr. Dirceu Arcoverde" ao Dr. Raimundo Pereira da Silva Neto, por relevantes serviços prestados à saúde no Estado do Piauí.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ Faço saber que a Assembleia Legislativa do Estado do Piauí, nos termos da Resolução n° 384, de 14 de junho de 2006, aprovou e eu, promulgo o seguinte

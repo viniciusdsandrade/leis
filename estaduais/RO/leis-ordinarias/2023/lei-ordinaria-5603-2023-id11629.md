@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 167 Disponibilização: 04/09/2023 Publicação: 01/09/2023
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.603, DE 1° DE SETEMBRO DE 2023. Autoriza o Poder Executivo a abrir crédito adicional suplementar por superávit financeiro, em favor da unidade orçamentária Secretaria de Estado de Finanças - SEFIN e crédito adicional especial por anulação, até o valor de R$ 10.000.000,00, e cria ação no orçamento-programa do Estado de Rondônia, para o exercício de 2023, em favor da unidade orçamentária Corpo de Bombeiro Militar - CBM.
 
 O VICE-GOVERNADOR, no exercício do cargo de GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -60,7 +58,3 @@ Finalidade: Proporcionar à sociedade um atendimento mais rápido e eficiente po
 Documento assinado eletronicamente por Sérgio Gonçalves da Silva, Vice Governador, em 01/09/2023, às 16:35, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do
 
 Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0040300845 e o código CRC C348001E.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.001516/2023-79 SEI nº 0040300845

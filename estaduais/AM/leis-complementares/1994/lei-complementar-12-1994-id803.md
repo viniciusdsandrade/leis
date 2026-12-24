@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 12, de 25 de agosto de 1994
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI COMPLEMENTAR Nº 12/1994 de 25/08/1994
 
 Ementa: Dispõe sobre a transformção de cargos no Quadro da Carreira do Ministério Público do Estado do Amazonas e dá outras providências.
@@ -30,5 +28,3 @@ II - PROMOTOR DE JUSTIÇA JUNTO AO 2º TRIBUNAL DO JÚRI, para PROMOTOR DE JUSTI
 **Art. 2º** - As despesas decorrentes da execução desta Lei correrão à conta das dotações orçamentárias próprias do Ministério Público, na Lei de Diretrizes Orçamentárias do Estado.
 
 **Art. 3º** - Revogadas as disposições em contrário, esta Lei entrará em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

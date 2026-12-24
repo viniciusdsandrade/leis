@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 675, de 25 de outubro de 2018
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 RESOLUÇÃO LEGISLATIVA N. 675, DE 23 DE OUTUBRO DE 2018.
 
 ALTERA os valores do vale-alimentação aos servidores efetivos e comissionados e do vale-medicamento aos servidores aposentados da Assembleia Legislativa do Estado do Amazonas.
@@ -32,5 +30,3 @@ RESOLUÇÃO LEGISLATIVA:
 **Art. 4.º** As despesas decorrentes da execução desta Resolução correrão à conta do orçamento da Assembleia Legislativa do Estado do Amazonas.
 
 **Art. 5.º** Esta Resolução entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444, CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

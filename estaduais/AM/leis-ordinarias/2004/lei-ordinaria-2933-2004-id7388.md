@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.933, de 27 de dezembro de 2004
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2933 de 27/12/2004
 
 OBRIGA empresas e entidades da administração direta e indireta do Estado e dos Municípios a fornecerem dados sobre as creches que mantêm e dá outras providências.
@@ -40,5 +38,3 @@ VI - no caso de serviço terceirizado ou conveniado, informar a espécie e o val
 **Art. 3°** - Caberá ao Poder Executivo, na forma da Lei, determinar o órgão controlador dos incentivos e benefícios fiscais e financeiros, a imposição de sanções cabíveis pela inobservância da presente Lei.
 
 **Art. 4°** - Esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

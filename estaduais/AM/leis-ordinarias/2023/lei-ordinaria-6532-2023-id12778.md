@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.532, de 20 de outubro de 2023
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.532, DE 20 DE OUTUBRO DE 2023.
 
 DISPÕE sobre a profissionalização e reinserção no mercado de trabalho de pais ou responsáveis cujas pessoas com deficiência, sob sua guarda ou tutela, venham a falecer.
@@ -36,5 +34,3 @@ DECRETA:
 **Art. 4º** O Poder Executivo poderá regulamentar esta Lei, estabelecendo normas necessárias para a sua fiel execução.
 
 **Art. 5º** Esta Lei entra em vigor na data da sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

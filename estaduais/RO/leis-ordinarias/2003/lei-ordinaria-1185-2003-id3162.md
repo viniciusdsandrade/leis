@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.185, de 03 de abril de 2003
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 LEI N° 1185, DE 3 DE ABRIL DE 2003
 
 Matéria vetada pelo Governador do Estado e mantido o texto pela Assembléia Legislativa, do Pro jeto de Lei que "Acrescenta dispositivos à Lei n° 749, de 04 de novembro de 1997". A Assembléia Legislativa do Estado de Rondônia manteve, e eu, Carlão de Oliveira, Presidente da Assembléia Legislativa, nos termos do § 7o do art. 42 da Constituição Estadual, promulgo a seguinte Lei: Art. Io Fica acrescido o § 3o ao artigo 3o da Lei n° 749, de 04 de novembro de 1997 com a seguinte redação:

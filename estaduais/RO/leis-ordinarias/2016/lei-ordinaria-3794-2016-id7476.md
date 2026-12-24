@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N. 3.794, DE 03 DE MAIO DE 2016. Acrescenta § 4° ao artigo 53, da Lei n° 3.000, de 25 de março de 2013, que "Cria o Plano de Carreira, Cargos e Remuneração dos servidores da Junta Comercial do Estado de Rondônia - JUCER.".
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:

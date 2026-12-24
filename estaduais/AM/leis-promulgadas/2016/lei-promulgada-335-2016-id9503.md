@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 335, de 10 de maio de 2016
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI PROMULGADA Nº 335 de 10/05/2016
 
 DISPÕE sobre a obrigatoriedade de os estabelecimentos da rede de ensino disponibilizarem carteiras escolares aos estudantes canhotos.
@@ -32,5 +30,3 @@ LEI PROMULGADA:
 **Art. 3.º** O Poder Executivo regulamentará esta Lei, no que lhe couber.
 
 **Art. 4.º** Esta Lei entra em vigor 365 (trezentos e sessenta e cinco) dias da data da sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

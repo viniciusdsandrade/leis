@@ -16,8 +16,6 @@ baixado_em: 2026-10-15
 
 · Autor •.•l~~~~~:""---I D. O. nO o3C1 de!:!1.l.Q3)
 
-Assembleia Legislativa do Estado de Rondônia
-
 DECRETO LEGISLATIVO N° 780, DE 6 DE MARÇO DE 2018.
 
 Concede a Medalha do Mérito Legislativo ao Capitão PM Glenervan Roberto dos Santos.

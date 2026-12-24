@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNADORIA
-
 LEI NQ 340 DE 27 DE NOVEMBRO DE 1991.
 
 Altera dispositivos da Lei nQ 57, de 25 de outubro de 1985, e dá outras providências.

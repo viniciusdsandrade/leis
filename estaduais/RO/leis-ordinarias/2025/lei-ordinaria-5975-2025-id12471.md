@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 5 Disponibilização: 09/01/2025 Publicação: 08/01/2025
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.975, DE 8 DE JANEIRO DE 2025. Estabelece a obrigatoriedade de academias, estabelecimentos prestadores de atividades físicas e afins a adotarem medidas de auxílio e segurança à mulher em situação de risco, assédio e/ou importunação sexual em suas dependências.
 
 O VICE-GOVERNADOR, no exercício do cargo de GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -42,7 +40,3 @@ Palácio do Governo do Estado de Rondônia, em 8 de janeiro de 2025, 137° da Re
 SÉRGIO GONÇALVES DA SILVA Governador em exercício
 
 Documento assinado eletronicamente por Sérgio Gonçalves da Silva, Vice Governador, em 08/01/2025, às 14:06, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0056113568 e o código CRC 0FE9AE4B.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.006446/2024-83 SEI nº 0056113568

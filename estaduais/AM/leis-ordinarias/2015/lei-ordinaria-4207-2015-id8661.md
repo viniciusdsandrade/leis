@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.207, de 28 de julho de 2015
 
-PODER LEGISLATIVO
-
 LEI Nº 4207 de 28/07/2015
 
 ALTERA na forma que especifica a Lei n. 2.812, de 17 de julho de 2003, que “INSTITUI o Sistema de Segurança contra Incêndio e Pânico em Edificações e Áreas de Risco, e dá outras providências”.

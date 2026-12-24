@@ -16,8 +16,6 @@ baixado_em: 2026-10-15
 
 Autor~\~!":":c~~~~-I o.o.e J~8
 
-Assembleia Legislativa do Estado de Rondônia
-
 DECRETO LEGISLATIVO N° 740, DE 23 DE OUTUBRO DE 2017.
 
 Concede o Título de Cidadão Honorífico do Estado de Rondônia ao Senhor Edson Afonso Rodrigues.

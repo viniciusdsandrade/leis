@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.746, de 10 de janeiro de 2024
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.746, DE 10 DE JANEIRO DE 2024.
 
 INSTITUI, no âmbito do Estado do Amazonas, o dever de o Motorista de aplicativo de encaminhar passageiros em estado de incapacidade às autoridades competentes.
@@ -40,5 +38,3 @@ DECRETA:
 **Art. 5º** O Poder Executivo poderá regulamentar a presente lei para garantir a sua fiel execução.
 
 **Art. 6º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

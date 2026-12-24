@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.867, de 19 de março de 2013
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3867 de 19/03/2013
 
 ALTERA a Lei n. 3.780, de 19 de julho de 2012, que “AUTORIZA o Poder Executivo a contratar operação de crédito junto ao Kreditanstalt für Wiederaufbau IPEX-Bank e dá outras providências”.
@@ -24,5 +22,3 @@ ALTERA a Lei n. 3.780, de 19 de julho de 2012, que “AUTORIZA o Poder Executivo
 **Parágrafo único.** Os recursos decorrentes da operação serão aplicados no Projeto de Construção da Arena da Amazônia, mais especificamente, aquisição e construção da respectiva cobertura.”
 
 **Art. 2.º** Revogadas as disposições em contrário, esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 114 Disponibilização: 07/06/2021 Publicação: 07/06/2021
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.014, DE 4 DE JUNHO DE 2021. Autoriza o Poder Executivo a abrir Crédito Adicional Suplementar por Anulação, até o valor de R$ 4.140.313,00, em favor da Unidade Orçamentária Superintendência Estadual da Juventude, Cultura, Esporte e Lazer - SEJUCEL.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -36,8 +34,6 @@ ANEXO I CRÉDITO POR ANULAÇÃO REDUZ
 Fonte Código Especificação Despesa de Valor Recurso SECRETARIA DE ESTADO DO PLANEJAMENTO, 4.140.313,00 ORÇAMENTO E GESTÃO - SEPOG IMPLANTAR O NÚCLEO DE 13.001.04.122.2137.2470 339039 0100 4.140.313,00 PLANEJAMENTO DO ESTADO TOTAL R$ 4.140.313,00
 
 ## ANEXO II
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=20461569&in… 1/5
 
 CRÉDITO ADICIONAL SUPLEMENTAR POR ANULAÇÃO SUPLEMENTA
 
@@ -71,7 +67,7 @@ Fonte Código Especificação Despesa de Valor Recurso SUPERINTENDÊNCIA ESTADUA
 
 339030 0100 22.774,00
 
-339031 0100 6.090,00 2.520,00 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=20461569&in… 2/5
+339031 0100 6.090,00 2.520,00
 
 339032 0100
 
@@ -111,7 +107,7 @@ Fonte Código Especificação Despesa de Valor Recurso SUPERINTENDÊNCIA ESTADUA
 
 339030 0100 13.500,00
 
-339033 0100 9.000,00 13.500,00 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=20461569&in… 3/5
+339033 0100 9.000,00 13.500,00
 
 339039 0100 PROJETO DE 16.004.27.812.2094.1008 DESENVOLVIMENTO DO 339014 0100 13.500,00 LAZER - PRODEL 339015 0100 2.700,00
 
@@ -138,11 +134,3 @@ Fonte Código Especificação Despesa de Valor Recurso SUPERINTENDÊNCIA ESTADUA
 449052 0100 112.500,00 GERENCIAR O FUNDO ESTADUAL DE 16.004.27.812.2094.2896 334041 0100 4.500,00 DESENVOLVIMENTO DO DESPORTO - FUNDER 335041 0100 4.500,00 TOTAL R$ 4.140.313,00
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 07/06/2021, às 12:33, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0018371907 e o código CRC 4E203B24.
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=20461569&in… 4/5
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.127122/2021-88 SEI nº 0018371907
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=20461569&in… 5/5

@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 322, de 11 de maio de 2010
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 322, DE 11 DE MAIO DE 2010.
 
 Aprova o nome do Senhor Wilber Carlos dos Santos Coimbra para ocupar o cargo de Conselheiro do Tribunal de Contas do Estado de Rondônia.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.503, de 16 de maio de 2025
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.503, DE 16 DE MAIO DE 2025.
 
 INSTITUI diretrizes para a realização de campanhas de conscientização para prevenir a prática de justiça com as próprias mãos e linchamentos.
@@ -34,5 +32,3 @@ II – realização de atividades educativas em escolas, centros comunitários e
 III – parcerias com organizações não governamentais, empresas privadas e outras entidades que possam colaborar para a ampliação do alcance das ações.
 
 **Art. 3º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

@@ -34,11 +34,3 @@ PALÁCIO PETRÔNIO PORTELLA, em Teresina (PI), 11 de maio de 2026.
 (asssinado eletronicamente) Dep. SEVERO EULÁLIO Presidente
 
 Documento assinado eletronicamente por SEVERO MARIA EULALIO NETO - Matr.0000000- 0, Presidente da ALEPI, em 13/05/2026, às 15:48, conforme horário oficial de Brasília, com fundamento no Cap. III, Art. 14 do Decreto Estadual nº 18.142, de 28 de fevereiro de 2019.
-
-LEI COMPLEMENTAR 334 (0024034516) SEI 00010.003298/2026-38 / pg. 1
-
-A autenticidade deste documento pode ser conferida no site https://sei.pi.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código verificador 0024034516 e o código CRC 835E582B.
-
-Referência: Caso responda este Documento, indicar expressamente o Processo nº SEI nº 0024034516 00010.003298/2026-38
-
-LEI COMPLEMENTAR 334 (0024034516) SEI 00010.003298/2026-38 / pg. 2

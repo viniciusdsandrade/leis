@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.954, de 24 de maio de 2005
 
-PODER LEGISLATIVO
-
 LEI Nº 2954 de 24/05/2005
 
 INSTITUI o FUNDO PARA FINANCIAMENTO DA MODERNIZAÇÃO FAZENDÁRIA DO ESTADO DO AMAZONAS e dá outras providências. (Decreto nº 25.578 – D.Of. nº 30.767 de 26.12.05 – Regulamenta esta Lei) (TEXTO CONSOLIDADO, na forma do art. 2º da

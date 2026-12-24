@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 421, de 30 de junho de 1992
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI NQ 421 DE 30 DE JUNHO DE 1992.
 
 Estabelece a obrigatoriedade de cantar o Hino de Rondônia, nas Escolas Públicas Estaduais.

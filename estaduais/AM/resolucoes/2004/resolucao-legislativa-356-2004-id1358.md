@@ -26,5 +26,3 @@ RESOLUÇÃO LEGISLATIVA:
 **Art. 1º** - O caput do artigo 2º da Resolução Legislativa nº 205, de 23 de junho de 1993, passa a vigorar com a seguinte redação: “Art. 2° - Os cargos constantes do artigo 1º desta Resolução Legislativa serão ocupados por servidores efetivos deste Poder, portadores de curso superior em Economia, Administração de Empresas ou Contabilidade”.
 
 **Art. 2º** - Esta Resolução Legislativa entrará em vigor na data de sua publicação, revogadas as disposições em contrário,
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

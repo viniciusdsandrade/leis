@@ -14,8 +14,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 689, de 29 de maio de 2013
 
-PODER LEGISLATIVO
-
 DECRETO LEGISLATIVO Nº 689 de 05/06/2013 Ementa:
 
 APROVA os nomes para comporem o Conselho Estadual de Acompanhamento e Controle Social do Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação - Conselho do FUNDEB.

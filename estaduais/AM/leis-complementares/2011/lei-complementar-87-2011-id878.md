@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 87, de 01 de agosto de 2011
 
-PODER LEGISLATIVO
-
 LEI COMPLEMENTAR Nº 87/2011 de 01/08/2011
 
 Ementa: DISPÕE sobre a remuneração dos ocupantes do cargo de provimento efetivo de Procurador do Estado, e dá outras providências.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.804, de 23 de fevereiro de 2022
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.804, DE 23 DE FEVEREIRO DE 2022.
 
 INSTITUI o Dia Estadual de Prevenção à Pré-eclâmpsia.

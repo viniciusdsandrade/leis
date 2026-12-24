@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 88 Disponibilização: 08/05/2026 Publicação: 08/05/2026
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI COMPLEMENTAR N° 1.335, DE 7 DE MAIO DE 2026.
 
 Dispõe sobre a revisão geral dos vencimentos dos servidores do Ministério Público do Estado de Rondônia.
@@ -41,8 +39,6 @@ Rondônia, 7 de maio de 2026; 205° da Independência e 138° da República.
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
-Lei Complementar N° 1.335, DE 7 DE MAIO DE 2026. (71991222) SEI 0005.002533/2026-23 / pg. 1
-
 ## ANEXO I
 
 “ANEXO III
@@ -63,8 +59,6 @@ CARGOS DE PROVIMENTO EFETIVO
 
 Atividades de Nível Intermediário
 
-Lei Complementar N° 1.335, DE 7 DE MAIO DE 2026. (71991222) SEI 0005.002533/2026-23 / pg. 2
-
 REFERÊNCIA VENCIMENTO BÁSICO
 
 MP-NI-01 R$ 4.253,06 MP-NI-02 R$ 4.359,40 MP-NI-03 R$ 4.468,39 MP-NI-04 R$ 4.580,07 MP-NI-05 R$ 4.694,60 MP-NI-06 R$ 4.811,96 MP-NI-07 R$ 4.932,26 MP-NI-08 R$ 5.055,57 MP-NI-09 R$ 5.181,95 MP-NI-10 R$ 5.311,49 MP-NI-11 R$ 5.444,29 MP-NI-12 R$ 5.580,40 MP-NI-13 R$ 5.719,91 MP-NI-14 R$ 5.862,91 MP-NI-15 R$ 6.009,47 MP-NI-16 R$ 6.159,71 MP-NI-17 R$ 6.313,71 MP-NI-18 R$ 6.471,54 MP-NI-19 R$ 6.633,33 MP-NI-20 R$ 6.799,17 MP-NI-21 R$ 6.969,15 MP-NI-22 R$ 7.143,38 MP-NI-23 R$ 7.321,97 MP-NI-24 R$ 7.505,01 MP-NI-25 R$ 7.692,64 MP-NI-26 R$ 7.884,95 MP-NI-27 R$ 8.082,05 MP-NI-28 R$ 8.284,12 MP-NI-29 R$ 8.491,22 MP-NI-30 R$ 8.703,50
@@ -76,8 +70,6 @@ TABELA DE VENCIMENTO BÁSICO
 CARGOS DE PROVIMENTO EFETIVO
 
 Atividades de Nível Auxiliar REFERÊNCIA VENCIMENTO BÁSICO MP-NA-01 R$ 2.835,40 MP-NA-02 R$ 2.906,28 MP-NA-03 R$ 2.978,94 MP-NA-04 R$ 3.053,40 MP-NA-05 R$ 3.129,75 MP-NA-06 R$ 3.207,99 MP-NA-07 R$ 3.288,18 MP-NA-08 R$ 3.370,40 MP-NA-09 R$ 3.454,64 MP-NA-10 R$ 3.541,01 MP-NA-11 R$ 3.629,55 MP-NA-12 R$ 3.720,29
-
-Lei Complementar N° 1.335, DE 7 DE MAIO DE 2026. (71991222) SEI 0005.002533/2026-23 / pg. 3
 
 MP-NA-13 R$ 3.813,29
 
@@ -99,16 +91,8 @@ TABELA DE VENCIMENTO DOS CARGOS EM COMISSÃO E DE GRATIFICAÇÕES DAS FUNÇÕES 
 
 Atividades de Função Gratificada REFERÊNCIA VENCIMENTO
 
-Lei Complementar N° 1.335, DE 7 DE MAIO DE 2026. (71991222) SEI 0005.002533/2026-23 / pg. 4
-
 MP-FG-03 R$ 3.860,66
 
 MP-FG-02 R$ 1.942,29 MP-FG-01 R$ 1.463,22 ” (NR)
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 07/05/2026, às 20:55, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 71991222 e o código CRC CF35BF47.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0005.002533/2026-23 SEI nº 71991222
-
-Lei Complementar N° 1.335, DE 7 DE MAIO DE 2026. (71991222) SEI 0005.002533/2026-23 / pg. 5

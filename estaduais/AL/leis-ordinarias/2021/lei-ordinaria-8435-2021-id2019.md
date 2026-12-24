@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # LEI ORDINARIA nº 8.435, de 15 de junho de 2021
 
-ESTADO DE ALAGOAS PODER LEGISLATIVO GABINETE DA PRESIDÊNCIA
-
 LEI Nº 8.435, DE 15 DE JUNHO DE 2021.
 
 Autor: Deputado Yvan Beltrão.

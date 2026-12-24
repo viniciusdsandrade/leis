@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.766, de 16 de dezembro de 1986
 
-PODER LEGISLATIVO
-
 LEI Nº 1766 de 16/12/1986
 
 REESTRUTURA o Quadro de Pessoal Estatutário do Departamento de Estradas de Rodagem do Amazonas - DER-Am

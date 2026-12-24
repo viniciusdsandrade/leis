@@ -15,8 +15,6 @@ baixado_em: 2026-10-15
 
 " Autor by:: i\Àwc1Á. . D. o!1{o 09 O de~ R-k.J9.!2
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 350, DE 23 DE NOVEMBRO DE 2010.
 
 Concede a Medalha do Mérito Legislativo ao Senhor 2° Sargento PM Antônio Alves da Silva.

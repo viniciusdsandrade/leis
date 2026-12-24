@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA
-
 LEI NO
 
 , DE 16 DE DE 1995. OUTUBRO Declara de Utilidade Pública a União dos Escoteiros do Brasil, região de Rondônia.

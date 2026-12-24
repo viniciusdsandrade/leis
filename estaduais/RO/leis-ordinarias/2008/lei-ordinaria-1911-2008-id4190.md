@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 1911 DE 16 DE JUNHO DE 2008 Autoriza o Poder Executivo a realocar a ação n° 1408 - Construir o Centro Político e Administrativo, da unidade Secretaria de Estado do Planejamento e Coordenação Geral para o Departamento de Obras e Serviços Públicos - DEOSP.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:

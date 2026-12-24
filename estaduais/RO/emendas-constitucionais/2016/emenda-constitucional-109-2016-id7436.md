@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Emenda Constitucional nº 109, de 06 de abril de 2016
 
-Assembleia Legislativa do Estado de Rondônia
-
 EMENDA CONSTITUCIONAL N° 109/2016
 
 Altera o caput do art. 20-A da Constituição do Estado de Rondônia.

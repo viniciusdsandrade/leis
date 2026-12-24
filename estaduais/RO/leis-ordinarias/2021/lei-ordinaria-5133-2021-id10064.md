@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 216 Disponibilização: 29/10/2021 Publicação: 29/10/2021
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.133, DE 28 DE OUTUBRO DE 2021. Autoriza o Poder Executivo a abrir Crédito Adicional Suplementar por Superavit Financeiro até o valor de R$ 13.004.989,00 e Crédito Adicional Suplementar por Anulação, até o valor de R$ 40.855.305,47.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -37,7 +35,7 @@ MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 ## ANEXO I
 
-CRÉDITO ADICIONAL SUPLEMENTAR POR SUPERAVIT FINANCEIRO SUPLEMENTA https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=24087231&in… 1/7
+CRÉDITO ADICIONAL SUPLEMENTAR POR SUPERAVIT FINANCEIRO SUPLEMENTA
 
 Fonte Código Especificação Despesa de Valor Recurso
 
@@ -69,8 +67,6 @@ DO PLANEJAMENTO, 3.000.000,00 ORÇAMENTO E GESTÃO - SEPOG ATENDER A SERVIDORES 
 
 14.001.04.122.1015.2087 ASSEGURAR A 339039 0300 13.004.989,00 MANUTENÇÃO
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=24087231&in… 2/7
-
 REMUNERAÇÃO DE 14.001.04.122.1015.2234 319011 0100 150.000,00 PESSOAL ATIVO E ENCARGOS SOCIAIS RECURSOS SOB A SUPERVISAO DA SEFIN - 16.798.263,00 RS-SEFIN ASSEGURAR OS RECURSOS 14.002.28.843.0000.0128 PARA PAGAMENTO DA 329021 0100 15.000.000,00 DÍVIDA FUNDADA ASSEGURAR OS RECURSOS 14.002.28.846.0000.0132 PARA PAGAMENTO DE 319091 0100 1.798.263,00 SENTENÇAS JUDICIAIS
 
 DE SEGURANÇA, DEFESA 4.400.000,00 E CIDADANIA - SESDEC
@@ -87,7 +83,7 @@ CRÉDITO ADICIONAL SUPLEMENTAR POR ANULAÇÃO SUPLEMENTA
 
 Fonte Código Especificação Despesa de Valor Recurso
 
-SUPERINTENDÊNCIA ESTADUAL DE TURISMO - 559.986,00 SETUR PROMOVER ATIVIDADES DE 11.004.23.695.2108.2194 APOIO E DIVULGAÇÃO DO 339039 0100 559.986,00 TURISMO DE RO SUPERINTENDÊNCIA 190.000,00 ESTADUAL DE DESENVOLVIMENTO ECONÔMICO E INFRAESTRUTURA - SEDI https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=24087231&in… 3/7
+SUPERINTENDÊNCIA ESTADUAL DE TURISMO - 559.986,00 SETUR PROMOVER ATIVIDADES DE 11.004.23.695.2108.2194 APOIO E DIVULGAÇÃO DO 339039 0100 559.986,00 TURISMO DE RO SUPERINTENDÊNCIA 190.000,00 ESTADUAL DE DESENVOLVIMENTO ECONÔMICO E INFRAESTRUTURA - SEDI
 
 MANUTENÇÃO 11.006.23.122.1015.2087 339035 0100 190.000,00
 
@@ -111,7 +107,7 @@ DE SEGURANÇA, DEFESA E 4.400.000,00 CIDADANIA - SESDEC ATENDER A SERVIDORES 15.
 
 339019 0100 1.800.000,00
 
-ATENDER A SERVIDORES Í https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=24087231&in… 4/7
+ATENDER A SERVIDORES Í
 
 15.001.06.183.1015.2149 COM AUXÍLIOS - PC 339046 0100 500.000,00
 
@@ -129,7 +125,7 @@ MANUTENÇÃO 17.032.10.122.1015.2087 449051 0100 150.000,00
 
 339039 0100 50.000,00
 
-SECRETARIA DE ESTADO 1.087.000,00 DA AGRICULTURA - https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=24087231&in… 5/7
+SECRETARIA DE ESTADO 1.087.000,00 DA AGRICULTURA -
 
 SEAGRI APOIO AO DESENVOLVIMENTO DAS 19.001.20.608.2011.2341 444042 0100 850.000,00 COMUNIDADES TRADICIONAIS
 
@@ -154,11 +150,3 @@ TOTAL R$ 40.855.305,47
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 28/10/2021, às 15:18, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do
 
 Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0021697844 e o código CRC 3499E57F.
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=24087231&in… 6/7
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.501479/2021-32 SEI nº 0021697844
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=24087231&in… 7/7

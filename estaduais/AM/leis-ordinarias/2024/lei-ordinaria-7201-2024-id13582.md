@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.201, de 28 de novembro de 2024
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.201, DE 28 DE NOVEMBRO DE 2024.
 
 INSTITUI o Mês de Conscientização pela Paz – Novembro Branco, como política para fortalecimento da Cultura de Paz e mobilização pela Paz.
@@ -42,5 +40,3 @@ V – incentivo à implementação de programas e projetos de mediação de conf
 **Art. 4º** As despesas decorrentes da execução desta Lei correrão por conta de dotações orçamentárias próprias, suplementadas se necessário.
 
 **Art. 5º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

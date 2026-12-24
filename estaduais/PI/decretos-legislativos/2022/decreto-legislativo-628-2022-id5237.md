@@ -15,8 +15,6 @@ baixado_em: 2026-10-15
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ASSEMBLEIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 628 DE 04 DE MAIO DE 2022 Atribui o Título de Cidadão Honorário Piauiense ao Senhor Eny Marcos Vieiro Pontes.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ, Faço saber que, o Poder Legislativo, com fulcro no art. 27, inciso V, alínea "g" do Regimento Interno da Assembleia Legislativa do estado do Piauí, aprovou e eu, promulgo o seguinte:

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.933, de 18 de novembro de 2025
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.933 DE 18 DE NOVEMBRO DE 2025. ALTERA, na forma que especifica, a Lei nº 6.494, de 11 de outubro de 2023, que DISPÕE sobre a obrigatoriedade para empresas que utilizam cabeamento aéreo a procederem com alinhamento e retirada de fios e equipamento inutilizados.
 
 A ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
@@ -32,5 +30,3 @@ DECRETA:
 **§ 4º** Consideram-se postes de serviços públicos aqueles utilizados para a distribuição de energia elétrica, telecomunicações, iluminação pública, e outros serviços de utilidade pública.” (NR)
 
 **Art. 2º** Esta Lei entra em vigor após decorridos 45 (quarenta e cinco) dias da data de sua publicação oficial.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 212 Disponibilização: 11/11/2024 Publicação: 11/11/2024
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.913, DE 11 DE NOVEMBRO DE 2024. Autoriza o Poder Executivo a abrir crédito adicional suplementar por anulação, até o valor de R$ 873.410,43, em favor da unidade orçamentária Controladoria-Geral do Estado - CGE.
 
 O VICE-GOVERNADOR, no exercício do cargo de GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -39,14 +37,6 @@ CRÉDITO POR ANULAÇÃO REDUZ Fonte Código Especificação Despesa de Valor Rec
 
 CRÉDITO ADICIONAL SUPLEMENTAR POR ANULAÇÃO SUPLEMENTA Fonte Código Especificação Despesa de Valor Recurso CONTROLADORIA-GERAL 873.410,43 DO ESTADO - CGE ATENDER A SERVIDORES 11.005.04.122.1015.2091 339008 1.501.0 1.350,00 COM AUXÍLIOS ASSEGURAR A REMUNERAÇÃO DE 11.005.04.122.1015.2234 319011 1.501.0 679.879,56 PESSOAL ATIVO E ENCARGOS SOCIAIS
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=56403411&inf… 1/2
-
 319013 1.501.0 66.888,69 319113 1.501.0 125.292,18
 
 Documento assinado eletronicamente por Sérgio Gonçalves da Silva, Vice Governador, em 11/11/2024, às 16:44, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0054650979 e o código CRC F89B557C.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.006126/2024-76 SEI nº 0054650979
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=56403411&inf… 2/2

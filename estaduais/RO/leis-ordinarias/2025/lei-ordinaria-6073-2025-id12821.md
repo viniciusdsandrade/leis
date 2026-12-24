@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 123 Disponibilização: 04/07/2025 Publicação: 03/07/2025
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI N° 6.073, DE 3 DE JULHO DE 2025.
 
 Autoriza o Poder Executivo a abrir crédito adicional suplementar por excesso de arrecadação, até o valor de R$ 297.979,00, em favor da unidade orçamentária Fundação Estadual de Atendimento Socioeducativo - Fease.
@@ -41,8 +39,6 @@ Código Especificação Despesa de Valor
 
 FUNDAÇÃO ESTADUAL DE ATENDIMENTO 297.979,00 SOCIOEDUCATIVO - FEASE
 
-Lei N° 6.073, DE 3 DE JULHO DE 2025. (0061820077) SEI 0035.002661/2025-39 / pg. 1
-
 DESENVOLVER O ATENDIMENTO 23.030.08.122.2006.4072 SOCIOEDUCATIVO DO 449052 1.700.0 297.979,00 ESTADO RONDÔNIA
 
 TOTAL R$ 297.979,00
@@ -56,9 +52,3 @@ Código Especificação Tipo de Valor
 OUTRAS TRANSFERÊNCIAS DE 24149901 CONVÊNIOS DA UNIÃO E DE A 1.700.0 297.979,00 SUAS ENTIDADES - PRINCIPAL TOTAL R$ 297.979,00
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 03/07/2025, às 19:45, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0061820077 e o código CRC 27568637.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.002661/2025-39 SEI nº 0061820077
-
-Lei N° 6.073, DE 3 DE JULHO DE 2025. (0061820077) SEI 0035.002661/2025-39 / pg. 2

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.710, de 23 de janeiro de 2007
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 1710, DE 23 DE JANEIRO DE 2007.
 
 Dá nova redação a dispositivos da Lei n° 1.041, de 28 de janeiro de 2002.

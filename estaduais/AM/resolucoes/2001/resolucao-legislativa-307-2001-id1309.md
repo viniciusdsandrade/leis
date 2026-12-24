@@ -28,5 +28,3 @@ CONSIDERANDO, finalmente, decisão da Mesa Diretora na reunião de 30 de março 
 **Art. 1.º** - Fica transferido o local da reunião plenária da Assembléia Legislativa do Estado do Amazonas para o Município de Tabatinga, a fim de atender a assuntos de relevante interesse desse Município e dos demais Municípios daquela região, a serem realizadas nos dias 05 e 06.04.01.
 
 **Art. 2.º** - Esta Resolução entrará em vigor na data de sua promulgação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

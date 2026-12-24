@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.036, de 03 de setembro de 2024
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.036, DE 3 DE SETEMBRO DE 2024.
 
 DISPÕE sobre medidas educativas acerca de acidentes envolvendo caminhões e carretas.
@@ -36,5 +34,3 @@ III – elaborar e distribuir cartilhas e panfletos, com o objetivo de disponibi
 **Art. 3º** O Poder Executivo regulamentará a presente Lei para assegurar a sua devida execução.
 
 **Art. 4º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

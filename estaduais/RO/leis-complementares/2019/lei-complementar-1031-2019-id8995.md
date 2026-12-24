@@ -53,7 +53,7 @@ X - Superintendência de Estado da Segurança, Defesa e Cidadania - SESDEC;
 
 XI - Secretaria Estadual do Planejamento, Orçamento e Gestão - SEPOG;
 
-XII - Fundação Universidade Federal de Rondônia - UNIR; https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=8496913&infr... 1/8
+XII - Fundação Universidade Federal de Rondônia - UNIR;
 
 XIII - Banco do Brasil - BB;
 
@@ -105,7 +105,7 @@ I - novos membros: órgãos, entidades e demais associações interessadas, com 
 
 II - convidados: representantes de órgãos e entidades com atuação na área de turismo que participem, eventualmente, das reuniões.
 
-**§ 1º.** Perderá o direito à nomeação de Conselheiro a entidade ou associação que não indicar ao CONSETUR, seus titulares e suplentes, no prazo máximo de 60 (sessenta) dias, a contar da data do protocolo de recebimento. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=8496913&infr... 218
+**§ 1º.** Perderá o direito à nomeação de Conselheiro a entidade ou associação que não indicar ao CONSETUR, seus titulares e suplentes, no prazo máximo de 60 (sessenta) dias, a contar da data do protocolo de recebimento. 218
 
 **§ 2º.** A participação dos representantes das instituições fica condicionada à legalidade e à comprovação de que as instituições estejam organizadas e reconhecidas por suas Entidades superiores, permitindo uma reavaliação a cada 2 (dois) anos, ou quando surgirem fatos novos que impliquem na perda de representação.
 
@@ -145,9 +145,7 @@ V - sugerir medidas ou atos regulamentares referentes à exploração de serviç
 
 VI - buscar, sempre que necessário, apoio técnico e consultivo junto à Organização Mundial de Turismo - OMT, Ministério do Turismo - MTur e o Instituto Brasileiro de Turismo --EMBRATUR;
 
-VII - contribuir na formação dos Conselhos Municipais de Turismo nos municípios do Estado, ajudando na sua formação, orientando-os e estimulando-os e assim buscando a municipalização do https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=8496913&infr... 3/8
-
-turismo e a capacitação dos segmentos locais; e
+VII - contribuir na formação dos Conselhos Municipais de Turismo nos municípios do Estado, ajudando na sua formação, orientando-os e estimulando-os e assim buscando a municipalização do turismo e a capacitação dos segmentos locais; e
 
 VIII - divulgar, adequadamente, os assuntos aprovados em reunião.
 
@@ -191,7 +189,7 @@ II - apoiar técnica e administrativamente as reuniões e demais atividades do C
 
 III - cuidar do recebimento e expedição de correspondências;
 
-IV - manter sistema organizado de protocolo e arquivamento de documentos relacionados ao Conselho; https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=8496913&infr... 4/8
+IV - manter sistema organizado de protocolo e arquivamento de documentos relacionados ao Conselho;
 
 V - assessorar o Presidente do CONSETUR, na fixação de diretrizes administrativas e nos assuntos de sua competência;
 
@@ -239,7 +237,7 @@ VIII - colaborar com o Secretário-Executivo, sempre que solicitado; e
 
 IX - cumprir as demais funções inerentes ao cargo.
 
-**Art. 11.** Compete aos Conselheiros Titulares: https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=8496913&infr... 5/8
+**Art. 11.** Compete aos Conselheiros Titulares:
 
 I - comunicar os Suplentes escolhidos pelos órgãos ou entidades, no caso de vacância do cargo;
 
@@ -277,7 +275,7 @@ IX - acompanhar a aprovação e implementação do Plano Estadual de Turismo, qu
 
 **§ 3º.** Perderá o mandato, o Conselheiro que faltar a 3 (três) reuniões consecutivas ou 5 (cinco) alternadas, no mesmo exercício, salvo por motivo devidamente justificado, cabendo ao Presidente solicitar à Instituição respectiva, a indicação de um novo representante, assegurado o contraditório e ampla defesa.
 
-**§ 4º.** Em caso de vacância, por qualquer motivo do qual decorra o afastamento definitivo dos Conselheiros Titulares e Suplentes do CONSETUR, o preenchimento da vaga se dará, no máximo, em 30 (trinta) dias corridos, após a oficialização da vacância. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=8496913&infr... 6/8
+**§ 4º.** Em caso de vacância, por qualquer motivo do qual decorra o afastamento definitivo dos Conselheiros Titulares e Suplentes do CONSETUR, o preenchimento da vaga se dará, no máximo, em 30 (trinta) dias corridos, após a oficialização da vacância.
 
 **Art. 14.** As reuniões do CONSETUR serão instaladas e conduzidas pelo Presidente, assessorado pelo Secretário-Executivo, seguindo assim a pauta pré-estabelecida.
 
@@ -315,6 +313,6 @@ VI - apresentação de assuntos de ordem geral.
 
 **Art. 19.** Compete à Superintendência Estadual de Turismo - SETUR proporcionar ao Conselho o suporte técnico e administrativo para o pleno desenvolvimento de suas atividades.
 
-**Art. 20.** Esta Lei Complementar entra em vigor na data de sua publicação. Palácio do Governo do Estado de Rondônia, em 22 de agosto de 2019, 131° da República. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=8496913&infr... 7/8
+**Art. 20.** Esta Lei Complementar entra em vigor na data de sua publicação. Palácio do Governo do Estado de Rondônia, em 22 de agosto de 2019, 131° da República.
 
-MARCOS JOSÉ ROCHA DOS SANTOS Governador assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em Documento se 22/08/2019, às 14:51, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1° e 2º, do Decreto nº 21.794, de 5 Abril de 2017. eletrônica A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 7473053 e o código CRC DE26D990 Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo n° 0038.028284/2019-90 SEl n° 7473053 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=8496913&infr... 8/8
+MARCOS JOSÉ ROCHA DOS SANTOS Governador assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em Documento se 22/08/2019, às 14:51, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1° e 2º, do Decreto nº 21.794, de 5 Abril de 2017. eletrônica  Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo n° 0038.028284/2019-90 SEl n° 7473053

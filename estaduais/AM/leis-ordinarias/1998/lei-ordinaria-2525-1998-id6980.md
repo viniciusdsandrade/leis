@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.525, de 30 de dezembro de 1998
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2525 de 30/12/1998
 
 AUTORIZA o Poder Executivo a contrair empréstimo que especifica, e dá outras providências.
@@ -28,5 +26,3 @@ AUTORIZA o Poder Executivo a contrair empréstimo que especifica, e dá outras p
 **Art. 3º** - O Poder Executivo consignará nos orçamentos anual e plurianual do Estado, durante o prazo que vier a ser estabelecido para o aludido empréstimo, dotações suficientes para amortização do principal e acessórios resultante do cumprimento desta Lei.
 
 **Art. 4º** - Revogadas as disposições em contrário, esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

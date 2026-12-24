@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 451, de 20 de dezembro de 2012
 
-Assembleia Legislativa do Estado de Rondônia.
-
 DECRETO LEGISLATIVO N° 451, DE 20 DE DEZEMBRO DE 2012.
 
 Concede Medalha de Mérito Legislativo ao 2° Tenente PM QOA Marcos Gonçalves.

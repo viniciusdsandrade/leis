@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.950, de 16 de abril de 1990
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 1950 de 16/04/1990
 
 AUTORIZA o Poder Executivo a dispensar pagamento de débitos fiscais vencidos relativos a fatos geradores ocorridos até 31.12.89 de responsabilidade de cooperativas de Produtores localizados no interior do Estado.
@@ -34,5 +32,3 @@ Parágrafo Único - O disposto neste artigo somente se aplicaMLMF:.aos débitos 
 **Art. 4º** - Fica a Secretaria da Fazenda autorizada a baixar as normas complementares para fiel execução desta Lei.
 
 **Art. 5º** - Revogam-se as disposições em contrário, esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

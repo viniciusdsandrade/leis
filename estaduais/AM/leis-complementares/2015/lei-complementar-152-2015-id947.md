@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 152, de 09 de março de 2015
 
-PODER LEGISLATIVO
-
 LEI COMPLEMENTAR Nº 152/2015 de 09/03/2015
 
 Ementa: ALTERA, na forma que especifica, a Lei n. 1.762, de 14 de novembro de 1986, e dá outras providências.

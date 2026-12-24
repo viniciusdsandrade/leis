@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.219, de 31 de dezembro de 2007
 
-PODER LEGISLATIVO
-
 LEI Nº 3219 de 31/12/2007
 
 DISPÕE sobre o licenciamento ambiental no Estado do Amazonas e dá outras providências.

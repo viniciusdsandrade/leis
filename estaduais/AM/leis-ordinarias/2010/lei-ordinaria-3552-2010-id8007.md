@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.552, de 20 de agosto de 2010
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3552 de 20/08/2010
 
 DISPÕE sobre a obrigatoriedade de instalação e manutenção de brinquedos adaptados para crianças com deficiências nos parques e áreas de lazer, e dá outras providências. (De autoria da Deputada Conceição Sampaio)
@@ -26,5 +24,3 @@ DISPÕE sobre a obrigatoriedade de instalação e manutenção de brinquedos ada
 **Art. 2º** - Esta lei poderá ser regulamentada para sua aplicação, especialmente quanto ao estabelecimento de sanções.
 
 **Art. 3º** - Esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

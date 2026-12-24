@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 793, de 21 de novembro de 2023
 
-PROPOSIÇÃO 2023/SEGOV-PI/SGI/PROTO-ALEPI-SEGOV Teresina/PI, 24 de
-
 DECRETO LEGISLATIVO Nº 793 DE 21 DE NOVEMBRO DE 2023 Dispõe sobre a concessão do Título de Cidadania Piauiense ao Sr. Darcet Costa Souza.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ, Faço saber que o Poder Legislativo, nos termos dos artigos 27, V “g” do Regimento Interno, aprovou e eu, em obediência ao disposto no art. 19, VI, “j” do mesmo Regimento, promulgo o seguinte:
@@ -28,14 +26,6 @@ DECRETO LEGISLATIVO
 **Art. 3º** Este Decreto Legislativo entre em vigor na data da sua publicação. PALÁCIO PETRÔNIO PORTELLA, em Teresina (PI), 21 de
 
 28/11/2023, às 10:16, conforme horário oficial de Brasília, com fundamento
-
-código verificador 10133496 e o código CRC 827FACCB.
-
-SEI nº 10133496
-
-SEGOV\_Proposição SEGOV-PI/SGI/PROTO-ALEPI-SEGOV 10133496 SEI 00010.010993/2023-11 / pg. 1
-
-EXPEDIENTE 2023/SEGOV-PI/SGI/PROTO-ALEPI-SEGOV Teresina/PI, 27 de
 
 OFÍCIO PRES. SGM Nº 282/2023
 
@@ -52,11 +42,3 @@ Assim, a fim de que possa o Cerimonial desta Casa Legislativa agendar a solenida
 Atenciosamente
 
 28/11/2023, às 10:17, conforme horário oficial de Brasília, com fundamento
-
-código verificador 10154705 e o código CRC 569689FC.
-
-SEGOV\_Expediente SEGOV-PI/SGI/PROTO-ALEPI-SEGOV 10154705 SEI 00010.010993/2023-11 / pg. 2
-
-SEI nº 10154705
-
-SEGOV\_Expediente SEGOV-PI/SGI/PROTO-ALEPI-SEGOV 10154705 SEI 00010.010993/2023-11 / pg. 3

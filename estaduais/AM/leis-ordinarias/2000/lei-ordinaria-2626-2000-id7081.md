@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.626, de 27 de dezembro de 2000
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2626 de 27/12/2000
 
 MODIFICA o artigo 2.º da Lei n.º 2.325, de 08 de maio de 1.995, transformando seu parágrafo único em § 1.º e acrescentando o § 2.º, na forma que especifica.
@@ -28,5 +26,3 @@ MODIFICA o artigo 2.º da Lei n.º 2.325, de 08 de maio de 1.995, transformando 
 **§ 2.º** - A Companhia será responsável, ainda, pela aquisição e revenda desse gás a todos os segmentos de mercado, respeitada a legislação vigente.”
 
 **Art. 2.º** - Revogadas as disposições em contrário, esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

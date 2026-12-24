@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.848, de 18 de novembro de 2003
 
-PODER LEGISLATIVO
-
 LEI Nº 2848 de 18/11/2003
 
 ALTERA, na forma que especifica, os artigos 2° e 5° da Lei n° 2.783, de 31 de janeiro de 2.003, que dispõe sobre a organização administrativa do Poder Executivo do Estado do Amazonas.

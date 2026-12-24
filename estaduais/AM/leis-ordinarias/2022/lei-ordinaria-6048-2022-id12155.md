@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.048, de 24 de novembro de 2022
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.048, DE 24 DE NOVEMBRO DE 2022.
 
 INSTITUI o Selo Empresa Incentivadora da Aprendizagem e Aplicação de LIBRAS (Língua Brasileira de Sinais).
@@ -40,5 +38,3 @@ I – a inscrição das empresas será voluntária, por meio de termo de adesão
 II – as empresas participantes deverão apresentar metas e diagnósticos, bem como o programa de incentivo à aprendizagem de LIBRAS.
 
 **Art. 4º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

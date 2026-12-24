@@ -18,8 +18,6 @@ Auto~~1 &42~~!J:t!..l.J...!:::~~
 
 D. O. nO J:t~de~ÚQ
 
-Assembleia Legislativa do Estado de Rondônia
-
 DECRETO LEGISLATIVO N° 733, DE 24 DE OUTUBRO DE 2017.
 
 Cria a Medalha do Mérito Cultural Professor Amizael Gomes da Silva, e dá outras providências.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.159, de 02 de abril de 2020
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.159, DE 2 DE ABRIL DE 2020.
 
 INSTITUI o Dia Estadual da Síndrome de Rett.
@@ -28,5 +26,3 @@ DECRETA:
 **Art. 2.º** A sociedade, as entidades civis organizadas, bem como as instituições de ensino, poderão promover campanhas, debates, seminários, palestras, panfletagem, entre outras atividades, para estimular ações educativas de conscientização e informação, visando melhorar o conhecimento da população sobre a Síndrome de Rett e seus sinais.
 
 **Art. 3.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

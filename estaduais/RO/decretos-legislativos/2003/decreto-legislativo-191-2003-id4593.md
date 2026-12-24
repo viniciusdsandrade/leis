@@ -15,8 +15,6 @@ baixado_em: 2026-10-15
 
 Autor ..D.e .p, .. Leudo ...Buri.t.i ~~nn.J..4 co 2-<1. 'JIj. I
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 191, DE 12 DE SETEMBRO DE 2003.
 
 Concede a Medalha do Mérito Legislativo ao Professor Ene Glória da Silveira, Magnífico Reitor da Fundação Universidade Federal de Rondônia - UNIR.

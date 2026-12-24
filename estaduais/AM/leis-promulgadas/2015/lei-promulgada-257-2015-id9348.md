@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 257, de 06 de maio de 2015
 
-PODER LEGISLATIVO
-
 LEI PROMULGADA Nº 257 de 06/05/2015
 
 DISPÕE sobre o número máximo de alunos em salas de aula da Rede Pública e Privada de Ensino do Estado do Amazonas e dá outras providências.

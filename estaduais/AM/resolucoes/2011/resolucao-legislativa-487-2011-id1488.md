@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 487, de 16 de junho de 2011
 
-PODER LEGISLATIVO
-
 RESOLUÇÃO LEGISLATIVA Nº 487/2011 de 16/06/2011
 
 Ementa: MODIFICA o inciso I do art. 64, caput do art. 66 e o § 3º do art. 69, todos da Resolução Legislativa n. 469, de 19 de março de 2010 - REGIMENTO INTERNO, e ACRESCENTA alínea “e” ao inciso III, do art. 83 do mesmo diploma.

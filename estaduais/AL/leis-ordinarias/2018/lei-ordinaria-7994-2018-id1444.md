@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE ALAGOAS ASSEMBLÉIA LEGISLATIVA ESTADUAL
-
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE ALAGOAS, no uso das atribuições que lhe confere o parágrafo 6° do artigo 89 da Constituição Estadual, promulga a seguinte Lei:
 
 LEI N° 7.994, DE 08 DE MARÇO DE 2018. Autor: Tribunal de Justiça. AUTORIZA O PODER JUDICIÁRIO DE ALAGOAS A DOAR IMÓVEL DO SEU PATRIMÔNIO AO MUNICÍPIO DE OLHO D'ÁGUA DAS FLORES.

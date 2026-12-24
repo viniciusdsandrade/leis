@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.550, de 25 de junho de 1999
 
-PODER LEGISLATIVO
-
 LEI Nº 2550 de 25/06/1999
 
 DISPÕE sobre a Defesa Sanitária Animal e dá outras providências..

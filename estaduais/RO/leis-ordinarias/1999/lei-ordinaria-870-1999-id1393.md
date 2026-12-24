@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 870, de 28 de dezembro de 1999
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 870 , DE 28 DE DEZEMBRO DE 1999.
 
 Autoriza o Poder Executivo a doar imóvel urbano ao município de Pimenta Bueno.

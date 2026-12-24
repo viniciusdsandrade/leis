@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.068, de 02 de janeiro de 2020
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.068, DE 2 DE JANEIRO DE 2020.
 
 INSTITUI o mês “Dezembro Laranja”, dedicado às ações preventivas e diagnóstico precoce do câncer de pele no Estado do Amazonas.
@@ -36,5 +34,3 @@ III – o estímulo à visita periódica ao médico para realização de exames 
 **Art. 3.º** No mês de dezembro de cada ano, os gestores públicos e privados, em cooperação com entidades civis e organizações profissionais e científicas, realizarão campanhas de esclarecimentos, exames e outras ações educativas e preventivas visando ao esclarecimento e incentivo à realização de exames preventivos para a detecção do câncer de pele.
 
 **Art. 4.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

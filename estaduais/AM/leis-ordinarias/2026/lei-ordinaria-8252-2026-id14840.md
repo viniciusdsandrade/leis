@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.252, de 07 de maio de 2026
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 8.252, DE 7 DE MAIO DE 2026.
 
 ALTERA a Lei nº 5.069, de 2 de janeiro de 2020 que: “DISPÕE sobre a disponibilização por locadoras de veículos, de cadeirinha auxiliar e assento elevado”.
@@ -38,5 +36,3 @@ art. 1º A com a seguinte redação: “Art. 1º A. As locadoras de veículos de
 **Parágrafo único.** Em caso de cobrança adicional pela disponibilização do dispositivo de que trata o caput, a informação deve constar do comunicado. (NR)
 
 **Art. 4º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

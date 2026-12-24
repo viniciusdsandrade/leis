@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.920, de 20 de outubro de 2004
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2920 de 20/10/2004
 
 MODIFICA a Lei nº2.869 de 22 de dezembro de 2003, a Lei nº2.850, de 19 de novembro de 2003 e dá outras providências (Institui o Código de Ética dos Titulares de Cargos de Alta Direção do Poder Executivo).
@@ -32,5 +30,3 @@ IV - atuação dos membros sem qualquer remuneração proveniente do erário pú
 **Parágrafo único** - Os membros da Comissão-Geral de Ética, no efetivo exercício de seus mandatos, terão “status” de Secretário de Estado”.
 
 **Art. 2°** - Esta Lei entra em vigor na data de sua publicação, revogadas disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

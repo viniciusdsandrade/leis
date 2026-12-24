@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.503, de 12 de maio de 2010
 
-PODER LEGISLATIVO
-
 LEI Nº 3503 de 12/05/2010
 
 INSTITUI o PLANO DE CARGOS, CARREIRAS E REMUNERAÇÃO dos Servidores da Secretaria de Estado de Produção Rural – SEPROR e do Instituto de Desenvolvimento Agropecuário e Florestal Sustentável – IDAM. (De autoria do Poder Executivo)

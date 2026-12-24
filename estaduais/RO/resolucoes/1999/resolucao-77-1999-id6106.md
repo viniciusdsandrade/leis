@@ -15,8 +15,6 @@ baixado_em: 2026-10-15
 
 TI~- '"
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 RESOLUÇÃO N° 77/99
 
 Acrescenta dispositivos ao § 1° do

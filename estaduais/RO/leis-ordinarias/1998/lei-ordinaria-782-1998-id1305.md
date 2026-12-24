@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 782, de 03 de julho de 1998
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 782 , DE 03 DE JULHO DE 1998.
 
 Dispõe sobre abertura de Crédito Adicional Especial, no valor de R$ 3.555.600,00 (Três milhões, quinhentos e cinqüenta e cinco mil e seiscentos reais), destinado à Administração do Fundo de Desenvolvimento Institucional do Tribunal de Contas, bem como para implantar e equipar Bibliotecas Públicas no Estado de Rondônia, e dá outras providências.

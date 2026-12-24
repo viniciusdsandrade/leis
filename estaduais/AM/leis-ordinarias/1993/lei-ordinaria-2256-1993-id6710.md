@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.256, de 17 de dezembro de 1993
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2256 de 17/12/1993
 
 CRIA na Estrutura da Procuradoria Geral de Justiça Função de Confiança, fixa a respectiva gratificação de representação.
@@ -30,5 +28,3 @@ Parágrafo Único - A função de Assistente Militar, subordinada diretamente ao
 **Art. 4º** - A Procuradoria-Geral de Justiça, por Ato de seu Procurador-Geral, regulamentará as atribuições da Assistência Militar
 
 **Art. 5º** - As despesas decorrentes desta lei correrão à conta das dotações orçamentárias próprias da Procuradoria Geral de Justiça.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

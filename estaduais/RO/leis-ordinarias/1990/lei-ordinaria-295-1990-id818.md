@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDONIA
-
 LEI N°
 
 DE 1990. DE 06 DE NOVEMBRO Altera os vencimentos dos servi dores ocupantes de Cargo em Co missão ou Função de Confiança dos Grupos de Direção e Assesso ramento Superiores e de Direção e Assistência Intermediárias, do Poder Judiciário.

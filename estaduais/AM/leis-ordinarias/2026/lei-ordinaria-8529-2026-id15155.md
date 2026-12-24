@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.529, de 14 de setembro de 2026
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 8.529, DE 14 DE SETEMBRO DE 2026.
 
 INSTITUI o Dia Estadual de Conscientização do Linfedema.
@@ -34,5 +32,3 @@ II – a realização de debates e de palestras sobre as políticas públicas de
 III – o apoio às atividades organizadas e desenvolvidas pela comunidade civil, em prol dos portadores da doença.
 
 **Art. 3º** Esta Lei entra em vigor na data da sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

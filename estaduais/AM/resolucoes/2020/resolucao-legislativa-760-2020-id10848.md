@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 760, de 11 de março de 2020
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 RESOLUÇÃO LEGISLATIVA N. 760, DE 11 DE MARÇO DE 2020.
 
 DISPÕE sobre criação de vagas para pessoas gestantes e com criança de colo, no estacionamento da Assembleia Legislativa do Estado do Amazonas.
@@ -30,5 +28,3 @@ RESOLUÇÃO LEGISLATIVA:
 **Art. 2.º** A Assembleia Legislativa adotará estratégias para realizar o cumprimento e dar efetividade a esta Resolução.
 
 **Art. 3.º** Esta Resolução Legislativa entra em vigor na data da sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

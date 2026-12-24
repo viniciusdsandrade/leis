@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.010, de 11 de novembro de 2019
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.010, DE 11 DE NOVEMBRO DE 2019.
 
 OBRIGA os hospitais públicos e privados a comunicarem às delegacias de polícia, quando do atendimento em suas unidades de pronto atendimento, os casos de idosos, mulheres, crianças e adolescentes vítimas de agressões físicas e sexuais no Estado do Amazonas.
@@ -37,5 +35,3 @@ III – descrição dos sintomas e das lesões;
 IV – encaminhamentos realizados.
 
 **Art. 3.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

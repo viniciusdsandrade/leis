@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.788, de 27 de julho de 2012
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3788 de 27/07/2012
 
 CONCEDE o Título de Cidadã do Amazonas à Senhora DELPHINA RINALD ABDEL AZIZ.
@@ -24,5 +22,3 @@ CONCEDE o Título de Cidadã do Amazonas à Senhora DELPHINA RINALD ABDEL AZIZ.
 **Art. 2º** - A entrega do referido Título será efetuado em Sessão Solene a ser previamente convocada pelo Presidente as Assembleia Legislativa do Estado do Amazonas.
 
 **Art. 3º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

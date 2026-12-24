@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.719, de 06 de dezembro de 2021
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.719, DE 6 DE DEZEMBRO DE 2021.
 
 TRANSFORMA cargos efetivos vagos de Analista Judiciário em Assistente Judiciário, e dá outras providências.
@@ -38,5 +36,3 @@ Anexo II da Lei n. 3.226, de 4 de março de 2008.
 ANEXO ÚNICO (QUADRO ANEXO II DA LEI N. 3.226, DE 4 DE MARÇO DE 2008)
 
 CARREIRA CARGO QUANTITATIVO NÍVEL BÁSICO AUXILIAR JUDICIÁRIO 531 NÍVEL MÉDIO ASSISTENTE JUDICIÁRIO 1.041 NÍVEL SUPERIOR ANALISTA JUDICIÁRIO 590 TOTAL 2.162
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

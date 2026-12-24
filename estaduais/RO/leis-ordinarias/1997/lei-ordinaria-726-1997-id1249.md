@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 726, de 09 de julho de 1997
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 726 DE 09 DE JULHO DE 1997.
 
 Cria o Cartório Extrajudicial de Notas cumulado com Registro Civil de Pessoas Naturais no Município de São Francisco do Guaporé

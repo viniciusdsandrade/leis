@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI COMPLEMENTAR N. 650 DE 17 DE FEVEREIRO DE 2012. Dá nova redação ao artigo 2º-A da Lei Complementar n° 326, de 10 de novembro de 2005, que instituiu o Gabinete da Liderança do Governo na estrutura da Assembleia Legislativa.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei Complementar:

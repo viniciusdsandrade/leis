@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 183, de 28 de dezembro de 2017
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI COMPLEMENTAR N. 183, DE 28 DE DEZEMBRO DE 2017.
 
 ALTERA, na forma que especifica, a alínea a do inciso I do artigo 90 da Lei n. 1.154, de 9 de dezembro de 1975, que “DISPÕE sobre o Estatuto dos Policiais Militares do Estado do Amazonas, e dá outras providências. ”
@@ -30,5 +28,3 @@ I – [...]
 a) para o Quadro de Oficiais PM Combatentes, independente do Posto: 59 (cinquenta e nove) anos. ”
 
 **Art. 2.º** Revogadas as disposições em contrário, esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444 www.ale.am.gov.br

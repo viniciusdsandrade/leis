@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Emenda a CE nº 86, de 16 de setembro de 2014
 
-PODER LEGISLATIVO
-
 EMENDA A CE Nº 86 de 16/09/2014
 
 ALTERA o Título V, Capítulo II, da Constituição do Estado do Amazonas, na forma que especifica, e dá outras providências.

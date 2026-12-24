@@ -13,11 +13,7 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 1.141, de 31 de março de 2022
 
-01/04/2022 10:18 SEI/ABC - 0027753396 - Lei Complementar
-
 Diário Oficial do Estado de Rondônia nº 59 Disponibilização: 01/04/2022 Publicação: 31/03/2022
-
-GOVERNADORIA - CASA CIVIL
 
 LEI COMPLEMENTAR N° 1.141, DE 31 DE MARÇO DE 2022.
 
@@ -36,9 +32,3 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa de
 Palácio do Governo do Estado de Rondônia, em 31 de março de 2022, 134° da República.
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 31/03/2022, às 17:52, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0027753396 e o código CRC 4A43681F.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0005.068368/2022-49 SEI nº 0027753396
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=27788348&in… 1/1

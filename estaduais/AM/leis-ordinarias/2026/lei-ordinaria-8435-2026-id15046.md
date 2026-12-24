@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.435, de 01 de julho de 2026
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 8.435, DE 1º DE JULHO DE 2026.
 
 ALTERA a Lei nº 2.422, de 19 de novembro de 1996, que “DISPÕE sobre a Política Estadual do Idoso, cria o Conselho Estadual e dá outras providências,” e a
@@ -30,5 +28,3 @@ DECRETA:
 **Art. 2º** O Conselho Estadual do Idoso, criado pela Lei nº 2.422, de 19 de novembro de 1996, passa a denominar-se Conselho Estadual dos Direitos da Pessoa Idosa, mantidas suas competências, composição, estrutura, funcionamento e vinculação administrativa, bem como todas as referências feitas sob a denominação anterior nas Leis nº 2.422, de 19 de novembro de 1996, e nº 2.887, de 4 de maio de 2004.
 
 **Art. 3º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.619, de 01 de dezembro de 2000
 
-PODER LEGISLATIVO
-
 LEI Nº 2619 de 01/12/2000
 
 CRIA cargos de provimento em comissão que especifica, no Quadro de Pessoal da Secretaria de Estado da Saúde - SUSAM.

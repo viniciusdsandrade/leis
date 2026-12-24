@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.921, de 01 de agosto de 2013
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3921 de 01/08/2013
 
 DISPÕE sobre o Dia da Proteção Animal.
@@ -26,5 +24,3 @@ DISPÕE sobre o Dia da Proteção Animal.
 **Parágrafo único.** Como parte da comemoração do Dia da Proteção Animal serão abordados assuntos voltados a maus tratos, abandono, animais em risco de extinção, bem como sobre proteção, preservação no meio ambiente, cuidados, criadouros e saúde animal.
 
 **Art. 3º** - Esta lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

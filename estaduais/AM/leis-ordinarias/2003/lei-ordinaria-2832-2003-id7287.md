@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.832, de 07 de outubro de 2003
 
-PODER LEGISLATIVO
-
 LEI Nº 2832 de 07/10/2003
 
 INSTITUI o Programa de Recuperação Fiscal do Estado do Amazonas – REFAZ/AM e dá outras providências. (Decreto nº 23.873 - D. Of. nº 30.245 de 21.10.03 - Regulamenta os procedimentos relativos à esta Lei). (Decreto nº 24.255 – D.Of. nº 30.392 de 03.06.04 – Regulamenta o art. 9º, II desta Lei) (Decreto nº 24.438 – D.Of. 30.434 de 04.08.04 –

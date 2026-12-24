@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.953, de 04 de novembro de 2013
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3953 de 04/11/2013
 
 ALTERA, na forma que especifica, a Lei n. 3.890, de 06 de junho de 2013, que “ESTABELECE normas para concessão de subvenções sociais, na área da Assistência Social, pelo Estado do Amazonas e dá outras providências.”
@@ -36,5 +34,3 @@ III - até 40% (quarenta por cento), nos demais casos.
 Lei n. 3.890, de 06 de junho de 2013, com texto consolidado em face das alterações promovidas por esta Lei.
 
 **Art. 3.º** Revogadas as disposições em contrário, esta Lei entra em vigor na data de sua publicação, retroagindo seus efeitos a 06 de junho de 2013.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

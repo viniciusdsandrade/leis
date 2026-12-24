@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI COMPLEMENTAR N. 956 , DE 31 DE OUTUBRO DE 2017. Revoga a Lei Complementar n° 186, de 21 de julho de 1997, que "Institui Programa de Incentivos Tributários para implantação e ampliação ou modernização de empreendimentos industriais no Estado de Rondônia e altera dispositivos da Lei Complementar n° 061, de 21 de julho de 1992, alterada pela Lei Complementar n° 085, de 20 de julho de 1993Ạồ
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei Complementar:

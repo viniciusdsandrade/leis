@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.398, de 01 de novembro de 2016
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.398, DE 1.º/12/2016
 
 INSTITUI a Semana de Combate ao Aedes aegypti no Estado do Amazonas.
@@ -36,5 +34,3 @@ III - promover ações como campanhas educativas sobre os perigos e a transmiss�
 IV - promover encontros periódicos em espaços públicos com a finalidade de debater sobre estratégias para eliminar os focos do mosquito.
 
 **Art. 3.º** Esta Lei entra em vigor na da de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444, CNPJ: 04.530.820/0001-46 www.aleam.gov.br

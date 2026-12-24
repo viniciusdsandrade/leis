@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 212 Disponibilização: 11/11/2024 Publicação: 11/11/2024
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.915, DE 11 DE NOVEMBRO DE 2024. Autoriza o Poder Executivo a abrir crédito adicional suplementar por excesso de arrecadação, até o valor de R$ 756.449,00, em favor da unidade orçamentária Defensoria Pública do Estado de Rondônia - DPE.
 
 O VICE-GOVERNADOR, no exercício do cargo de GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -39,12 +37,4 @@ CRÉDITO ADICIONAL SUPLEMENTAR POR EXCESSO DE ARRECADAÇÃO SUPLEMENTA Fonte Có
 
 CRÉDITO POR EXCESSO DE ARRECADAÇÃO EXCESSO Fonte Código Especificação Tipo de Valor Recurso OUTRAS TRANSFERÊNCIAS DE 17179901 CONVÊNIOS DA UNIÃO E DE A 1.700.0 756.449,00 SUAS ENTIDADES - PRINCIPAL TOTAL R$ 756.449,00
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=56402418&inf… 1/2
-
 Documento assinado eletronicamente por Sérgio Gonçalves da Silva, Vice Governador, em 11/11/2024, às 16:44, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0054650028 e o código CRC 839BEC64.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.005044/2024-12 SEI nº 0054650028
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=56402418&inf… 2/2

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 2436, DE 23 DE MARÇO DE 2011. Declara de utilidade pública a Associação Morada em Betel para todos - AMOBETO, com sede na cidade de Porto Velho.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei: 1º. Fica declarada de utilidade pública a Associação Morada em Betel para todos - AMOBETO, com sede na cidade de Porto Velho.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 898, de 31 de março de 2020
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO N. 898, DE 31 DE MARÇO DE 2020.
 
 RECONHECE, para os fins do art. 65 da Lei Complementar n. 101, de 4 de maio de 2000, a ocorrência do estado de calamidade pública no Estado do Amazonas, com efeitos até o dia 31/12/2020, nos termos da solicitação do Governador do Estado do Amazonas, encaminhada por meio da Mensagem n. 38, de 26 de março de 2020, em razão da pandemia de COVID-19.
@@ -38,5 +36,3 @@ DECRETO LEGISLATIVO:
 **§ 5.º** As informações obtidas pela Comissão deverão ser compartilhadas com a Presidência e com o plenário virtual dos deputados.
 
 **Art. 3.º** Este Decreto Legislativo entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

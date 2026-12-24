@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 871, de 28 de dezembro de 1999
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 871 , DE 28 DE DEZEMBRO DE 1999.
 
 Autoriza o Poder Executivo a investir na implantação de assentamento agrícola na Fazenda Urupá.

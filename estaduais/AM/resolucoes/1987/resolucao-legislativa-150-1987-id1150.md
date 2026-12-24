@@ -26,5 +26,3 @@ RESOLUÇÃO LEGISLATIVA:
 **Art. 1º** - Fica concedida a Medalha RUY ARAÚJO, instituída através da Resolução Legislativa nº 105, de 13.05.81 ao Dr. AMAZONINO ARMANDO MENDES, Governador do Estado do Amazonas, em reconhecimento aos relevantes serviços prestados no campo da administração pública.
 
 **Art. 2º** - Esta Resolução Legislativa entrará em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

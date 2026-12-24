@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI COMPLEMENTAR N. 934 , DE 28 DE MARÇO DE 2017. Acrescenta dispositivo e altera o Anexo VI da Lei Complementar n° 730, de 13 de setembro de 2013. O VICE-GOVERNADOR DO ESTADO DE RONDÔNIA, no exercício do cargo de Governador do Estado de Rondônia: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei Complementar:
 
 **Art. 1°.** Fica acrescentado o artigo 22-A a Lei Complementar n° 730, de 13 de setembro de 2013, que ẠạEstabelece a Estrutura Organizacional Administrativa e o Quadro Gerencial da Assembleia Legislativa do Estado de Rondônia, com a seguinte redação: "Art. 22-A. O Assessor Militar Especial e o Assessor Militar, que integram o quadro de pessoal da Assessoria Militar, nos termos do artigo 3°-A, desta Lei Complementar, perceberão o valor de R$ 200,00 (duzentos reais) à título de auxílio de transporte." °. O Anexo VI, da Lei Complementar n° 730, de 13 de setembro de 2013, passa a vigorar da

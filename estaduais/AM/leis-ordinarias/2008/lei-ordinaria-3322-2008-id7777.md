@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.322, de 22 de dezembro de 2008
 
-PODER LEGISLATIVO
-
 LEI Nº 3322 de 22/12/2008
 
 CRIA o Fundo de Parcerias Público-Privadas do Estado do Amazonas, e estabelece outras providências.

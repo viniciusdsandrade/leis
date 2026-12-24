@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.674, de 30 de outubro de 2018
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.674, DE 30 DE OUTUBRO DE 2018.
 
 CONCEDE o Título de Cidadão do Amazonas ao Senhor CÍCERO CUSTÓDIO DA SILVA, Vereador do Município de Manaus.
@@ -28,5 +26,3 @@ DECRETA:
 **Parágrafo único.** A entrega do Título será realizada em Reunião Especial da Assembleia Legislativa, que ocorrerá em dia e hora definidos pela Mesa Diretora deste Poder.
 
 **Art. 2.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444 www.ale.am.gov.br

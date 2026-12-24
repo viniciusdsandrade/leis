@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.488, de 23 de junho de 2017
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.488, DE 23 DE JUNHO DE 2017.
 
 DISPÕE sobre a obrigatoriedade do registro do grupo sanguíneo e do fator RH nos documentos funcionais, admissionais e nos crachás dos trabalhadores do Estado do Amazonas.
@@ -30,5 +28,3 @@ LEI:
 **Art. 3.º** O não cumprimento desta norma acarreta as penalidades cabíveis.
 
 **Art. 4.º** Esta Lei entra em vigor a partir de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444 www.ale.am.gov.br

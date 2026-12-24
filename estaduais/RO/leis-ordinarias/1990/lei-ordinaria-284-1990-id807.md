@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 Lei no 284 de 30'de maio de 1990.
 
 Matéria vetada pelo Governador do Estado e man tida pela Assembléia Legislativa, do Projeto de Lei que "Dispõe sobre a instituição de passe escolar para o discente da Zona Ru ral, considerado menor na forma da Lei".

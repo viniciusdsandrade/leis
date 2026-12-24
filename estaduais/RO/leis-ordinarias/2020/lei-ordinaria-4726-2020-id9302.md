@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 66 Disponibilização: 07/04/2020 Publicação: 07/04/2020
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 4.726, DE 6 DE ABRIL DE 2020.
 
 Proíbe a comercialização, o uso, o porte e a posse da substância constituída de vidro moído e cola (cerol), além da linha encerada com quartzo moído, algodão e óxido de alumínio (linha chilena), e de qualquer produto utilizado na prática de soltar pipas que possua elementos cortantes, e dá outras providências.
@@ -41,7 +39,7 @@ b) em caso de reincidência, o valor da multa será dobrado, não podendo ultrap
 
 II - multa de 10 UPFs em caso de pessoa física ou estabelecimento denunciado ou flagrado, em fiscalização de órgão competente, comercializando, tendo em estoque, depósito, guarda ou fabricação dos materiais elencados no caput desta Lei:
 
-a) em caso de reincidência, o valor da multa será dobrado, não podendo ultrapassar o limite de 20 UPFs. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=12289477&in… 1/2
+a) em caso de reincidência, o valor da multa será dobrado, não podendo ultrapassar o limite de 20 UPFs.
 
 **Art. 3º** Esta Lei entra em vigor na data de sua publicação.
 
@@ -49,10 +47,4 @@ Palácio do Governo do Estado de Rondônia, em 6 de abril de 2020, 132º da Rep�
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 06/04/2020, às 13:23, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0010905460 e o código CRC 7C3D515A.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.130462/2020-62 SEI nº 0010905460
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=12289477&in… 2/2
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 06/04/2020, às 13:23, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.

@@ -177,8 +177,6 @@ rs
 
 A í Deputado Natanael Silva Presidente
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 MENSAGEM N° 042 , DE 16 DE OUTUBRO DE 2001.
 
 EXCELENTÍSSIMOS SENHORES MEMBROS DA ASSEMBLÉIA LEGISLATIVA:
@@ -210,8 +208,6 @@ I- ..
 VII - dispor sobre a organização e o funcionamento da adíriijfofração do Estado, na forma da lei.'
 
 « -K 'a </«?/<^.»í» .ti i\*"'.
-
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
 
 Igualmente, o Poder Legislativo, ao autorizar o Chefe do Governo Estadual a criar essa Agência, está legislando em assunto alheio a sua competência, já que a matéria gera despesa para o Estado, vedado pelo artigo 63, inciso I da Constituição Federal, que assim dispõe:
 

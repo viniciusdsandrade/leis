@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.128, de 10 de maio de 2007
 
-PODER LEGISLATIVO
-
 LEI Nº 3128 de 10/05/2007
 
 CRIA cargos de provimento efetivo de Agente de Combate às Endemias, nas quantidades que especifica, e estabelece outras providências. (Decreto nº 26.991 - D.Of. 31.187, de 19.09.07 – Regulamenta esta Lei).

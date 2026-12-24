@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.472, de 14 de maio de 2021
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.472, DE 14 DE MAIO DE 2021.
 
 FICA, o Governo do Estado, por meio da PMAM, autorizado a celebrar com as Prefeituras Municipais, convênios para capacitação, formação e treinamento das Guardas Municipais.
@@ -36,5 +34,3 @@ DECRETA:
 **Art. 3.º** Os projetos de capacitação e treinamento serão elaborados pela Polícia Militar do Amazonas – PMAM, através do seu Departamento de Capacitação e Treinamento.
 
 **Art. 4.º** Esta Lei entra em vigor na data da sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

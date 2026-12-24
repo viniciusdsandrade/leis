@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 716, de 04 de outubro de 2019
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 RESOLUÇÃO LEGISLATIVA N. 716, DE 3 DE OUTUBRO DE 2019.
 
 DELEGA ao Governador do Estado do Amazonas atribuição para elaborar leis voltadas a alterar a estrutura da administração direta e indireta do Poder Executivo, nos termos que especifica.
@@ -34,5 +32,3 @@ II – criar, transformar e extinguir cargos em comissão e funções de confian
 **Art. 3.º** Fica dispensado o Poder Executivo de submeter o projeto de lei delegada ao parlamento, nos termos do art. 37, § 3.º, da Constituição Estadual, sem prejuízo do disposto no art. 28, VIII, também da Constituição amazonense.
 
 **Art. 4.º** Esta Resolução Legislativa entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

@@ -16,8 +16,6 @@ baixado_em: 2026-10-13
 
 Autor.(J.I1:42-~~~~P~ D.O.noQjO
 
-Assembléia Legislativa do Estado de Rondônia
-
 LEI N° 4.175, DE 8 DE NOVEMBRODE 2017.
 
 Dispõe sobre o pagamento prévio de taxas ou valores pecuniários vinculados à instalação, ativação ou manutenção de serviços prestados de forma contínua, e dá outras providências.

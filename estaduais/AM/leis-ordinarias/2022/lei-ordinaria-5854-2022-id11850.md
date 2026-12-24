@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.854, de 13 de abril de 2022
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.854, DE 13 DE ABRIL DE 2022.
 
 INSTITUI a Campanha Permanente de Combate ao Desperdício de Água no Estado do Amazonas.

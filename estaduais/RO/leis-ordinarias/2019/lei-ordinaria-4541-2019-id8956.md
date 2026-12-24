@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 4.541, de 23 de julho de 2019
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N. 4.541, DE 23 DE JULHO DE 2019.
 
 Autoriza o Poder Executivo a instituir Política Estadual de Educação Empreendedora, a ser desenvolvida no âmbito das escolas estaduais de nível médio do Estado de Rondônia.
@@ -47,7 +45,7 @@ V - desenvolver as competências empreendedoras nos alunos.
 
 I - criar incubadoras empresariais dentro das escolas integradas;
 
-II - capacitar o corpo docente das escolas mencionadas; https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=7948803&infr… 1/2
+II - capacitar o corpo docente das escolas mencionadas;
 
 III - orientar o ensino para acompanhar novas tendências tecnológicas;
 
@@ -73,10 +71,4 @@ Palácio do Governo do Estado de Rondônia, em 23 de julho de 2019, 131º da Rep
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 23/07/2019, às 16:34, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 6976542 e o código CRC 5EF9F1D9.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.288359/2019-77 SEI nº 6976542
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=7948803&infr… 2/2
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 23/07/2019, às 16:34, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.052, de 23 de junho de 2014
 
-PODER LEGISLATIVO
-
 LEI Nº 4052 de 23/06/2014
 
 ALTERA, na forma que especifica, a remuneração dos servidores do Quadro de Pessoal da Fundação Televisão Rádio e Cultura do Amazonas - FUNTEC, e dá outras providências.

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 334 DE 19 DE 1991. DE NOVEMBRO Determina à Companhia de Águas e Esgo tos de Rondônia S/A - CAERD, o abaste cimento obrigatório de água nas esco las, unidades da rede de saúde e pri sões .
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, fa ço saber que a Assembléia Legislativa decreta e eu sanciono a se guinte Lei:

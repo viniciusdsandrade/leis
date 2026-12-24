@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.432, de 27 de dezembro de 1996
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2432 de 27/12/1996
 
 AUTORIZA o Chefe do Poder Executivo a ABRIR Crédito Adicional Suplementar, no valor de R$ 262.000.000,00, no Programa de Trabalho da Secretária de Estado da Fazenda.
@@ -24,5 +22,3 @@ AUTORIZA o Chefe do Poder Executivo a ABRIR Crédito Adicional Suplementar, no v
 **Art. 2º** - O crédito de que trata o artigo anterior, fica automaticamente registrado no Tribunal de Contas do Estado e será compensado, com importância de igual valor, à conta do Excesso de Arrecadação de Recursos Próprios do Estado, (Fonte 00- Recursos Ordinários).
 
 **Art. 3º** - Esta Lei entrará em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

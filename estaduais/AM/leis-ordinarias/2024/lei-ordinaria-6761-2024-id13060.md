@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.761, de 10 de janeiro de 2024
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.761, DE 10 DE JANEIRO DE 2024.
 
 ESTABELECE medidas preventivas de segurança nos ambientes que atuem na prestação, a crianças ou adolescentes, de cuidado, assistência, guarda ou serviços educacionais, religiosos, esportivos, de transporte ou de acolhimento, no Estado do Amazonas.
@@ -40,5 +38,3 @@ II – declaração sobre o uso de álcool, drogas ou medicamentos psicoativos e
 **Art. 4º** Compete ao Poder Executivo regulamentar esta Lei, no que couber.
 
 **Art. 5º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

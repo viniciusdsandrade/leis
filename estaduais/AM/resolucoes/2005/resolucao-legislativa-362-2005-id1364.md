@@ -42,5 +42,3 @@ RESOLUÇÃO LEGISLATIVA:
 **Art. 6°** - As despesas decorrentes da aplicação desta Resolução correrão à conta do orçamento da Assembléia Legislativa.
 
 **Art. 7°** - Revogadas as disposições em contrário, e em especial a Resolução Legislativa nº 23, de 24 de janeiro de 205, renumerada para Resolução Legislativa nº 361, conforme errata publicada no D. O. E. de 28 de fevereiro de 2005, esta Resolução entrará em vigor na data de sua publicação, com efeitos financeiros retroativo a 1º de fevereiro de 2005.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

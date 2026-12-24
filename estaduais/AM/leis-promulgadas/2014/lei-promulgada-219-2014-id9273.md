@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 219, de 28 de novembro de 2014
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI PROMULGADA Nº 219 de 28/11/2014
 
 DISPÕE sobre a proibição da entrada e circulação de pessoas alheias ao âmbito escolar nas instituições de ensino, sem o acompanhamento de funcionário e identificação, e dá outras providências.
@@ -32,5 +30,3 @@ LEI PROMULGADA:
 **Art. 2.º** Os termos constantes no artigo 1.º desta Lei deverão ficar expostos em local visível, na entrada dos respectivos estabelecimentos de ensino.
 
 **Art. 3.º** Esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

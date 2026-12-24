@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.131, de 12 de janeiro de 2015
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 4131 de 12/01/2015
 
 INSTITUI a Semana de Conscientização e Proteção dos Direitos dos Animais no Estado do Amazonas e dá outras providências.
@@ -28,5 +26,3 @@ INSTITUI a Semana de Conscientização e Proteção dos Direitos dos Animais no 
 **Parágrafo único.** O Estado poderá fazer parceria com a iniciativa privada para promover as comemorações previstas no caput deste artigo.
 
 **Art. 4.º** Esta Lei entra em vigor na data desta publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

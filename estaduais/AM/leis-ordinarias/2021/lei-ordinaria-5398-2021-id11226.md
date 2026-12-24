@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.398, de 24 de fevereiro de 2021
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.398, DE 24 DE FEVEREIRO DE 2021.
 
 DISPÕE sobre plano de emergência para a entrega regular de remédios aos doentes crônicos durante a pandemia (COVID-19).
@@ -37,5 +35,3 @@ IV – abolição da distribuição mensal, passando a entregar o quantitativo d
 **Art. 3.º** A distribuição dos medicamentos nas unidades públicas será feita através de agendamento por meios virtuais como telefone, whatsapp, e-mail ou presencial com intervalo de tempo para evitar aglomerações.
 
 **Art. 4.º** Esta Lei entra em vigor na data da sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

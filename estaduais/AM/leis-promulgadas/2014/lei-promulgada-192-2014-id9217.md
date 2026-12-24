@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 192, de 27 de março de 2014
 
-PODER LEGISLATIVO
-
 LEI PROMULGADA Nº 192 de 27/03/2014
 
 DISPÕE sobre a presença de bombeiro civil nas edificações, áreas de risco ou eventos de grande concentração pública, no âmbito do Estado do Amazonas, e dá outras providências. Reproduzida no e-DOALEAM, Edição n. 433 de 06 de maio de 2014.

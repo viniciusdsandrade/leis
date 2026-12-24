@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.686, de 12 de novembro de 2021
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.686, DE 12 DE NOVEMBRO DE 2021.
 
 DISPÕE sobre a importância dos pais ou responsáveis serem informados sobre a ausência do aluno na escola.
@@ -44,5 +42,3 @@ III – número de contato com whatsapp.
 **Art. 5º** Cabe à Secretaria de Estado de Educação e Qualidade do Ensino (SEDUC) fiscalizar o andamento e a efetivação do quanto pretendido por esta Lei.
 
 **Art. 6º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

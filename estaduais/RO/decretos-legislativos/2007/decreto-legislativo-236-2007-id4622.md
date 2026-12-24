@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 236, de 12 de dezembro de 2007
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 236, DE 12 DE DEZEBRO DE 2007.
 
 Concede o Título Honorífico de Cidadã do Estado de Rondônia à Senhora Maria da Penha Fernandes.

@@ -17,8 +17,6 @@ Aulor ~-, ~{L~ 0J2.®- 0.0. n~54.(GC ():J- I O':}. !19..qG..
 
 ESTADO DE RONDÓNIA
 
-ASSEMBLÉIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 131, DE 13 DE JUNHO DE 1996.
 
 Concede o título de Cidadão do Estado de Rondônia ao Senhor Ministro Adib Domingos Jatene.

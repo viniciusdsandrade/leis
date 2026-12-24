@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.167, de 10 de abril de 2026
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 8.167, DE 10 DE ABRIL DE 2026.
 
 CRIA o Selo Juventude Rural Sustentável.
@@ -46,5 +44,3 @@ VII – divulgar e fomentar políticas públicas de permanência do jovem no cam
 **Art. 3º** O regulamento da presente Lei definirá os critérios de comprovação, os procedimentos de avaliação, concessão, renovação e eventual cancelamento do selo, bem como os órgãos responsáveis pela sua gestão.
 
 **Art. 4º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

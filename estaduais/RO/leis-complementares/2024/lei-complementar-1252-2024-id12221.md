@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 164 Disponibilização: 03/09/2024 Publicação: 02/09/2024
 
-GOVERNADORIA - CASA CIVIL
-
 LEI COMPLEMENTAR N° 1.252, DE 2 DE SETEMBRO DE 2024.
 
 Cria a Comissão Permanente de Inventário e Desfazimento de Bens Móveis e Imóveis e de Bens de Consumo no âmbito da Assembleia Legislativa do Estado de Rondônia e altera dispositivos da Lei Complementar n° 1.056, de 26 de fevereiro de 2020, que “Estabelece a Estrutura Organizacional Político- Administrativa da Assembleia Legislativa do Estado de Rondônia.”.
@@ -45,8 +43,6 @@ VI - a Comissão Permanente de Inventário e Desfazimento de Bens Móveis e Imó
 
 GRATIFICAÇÃO DAS COMISSÕES ADMINISTRATIVAS
 
-Lei Complementar N° 1.252, DE 2 DE SETEMBRO DE 2024. (0052047210) SEI 0005.004246/2024-96 / pg. 1
-
 Nome da Comissão Função Valor (R$)
 
 Comissão de Presidente 1.000,00 Acompanhamento, Fiscalização e Recebimento de Engenharia Membros 800,00
@@ -68,9 +64,3 @@ Palácio do Governo do Estado de Rondônia, em 2 de setembro de 2024, 136° da R
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 02/09/2024, às 17:22, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0052047210 e o código CRC 4AB9134F.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0005.004246/2024-96 SEI nº 0052047210
-
-Lei Complementar N° 1.252, DE 2 DE SETEMBRO DE 2024. (0052047210) SEI 0005.004246/2024-96 / pg. 2

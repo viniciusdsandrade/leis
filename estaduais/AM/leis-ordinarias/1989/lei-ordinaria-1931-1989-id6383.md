@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.931, de 30 de novembro de 1989
 
-PODER LEGISLATIVO
-
 LEI Nº 1931 de 30/11/1989
 
 AUTORIZA o Poder Executivo a instituir a Fundação Rondon do Estado do Amazonas.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 2.020, de 19 de janeiro de 2009
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 2020 .DE 19 DE JANEIRO DE 2009.
 
 Declara de utilidade pública a Associação Educacional Comunitária Missionários Jesuítas, em Poito Velho.

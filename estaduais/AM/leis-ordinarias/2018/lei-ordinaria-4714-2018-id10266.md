@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.714, de 10 de dezembro de 2018
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.714, DE 10 DE DEZEMBRO DE 2018.
 
 DISPÕE sobre a reserva de vagas laborais para o primeiro emprego, nas empresas prestadoras de serviços públicos, bem como nas concessionárias e permissionárias de serviços públicos estaduais.
@@ -44,5 +42,3 @@ DECRETA:
 **Art. 6.º** A presente Lei não se aplica à Administração Pública Direta, assim como às Autarquias, Fundações, Sociedades de Economia Mista ou qualquer outro órgão de natureza pública.
 
 **Art. 7.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444 www.ale.am.gov.br

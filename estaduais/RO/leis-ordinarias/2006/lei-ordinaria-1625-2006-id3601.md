@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.625, de 18 de maio de 2006
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEIN°1625 ,DE18 DE MAIO DE 2006.
 
 Declara de utilidade pública o Núcleo de Articulação e Fomento ao Associativismo Coração de Rondônia - NAFA, em Ji-Paraná.

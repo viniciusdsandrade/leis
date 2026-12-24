@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.379, de 04 de junho de 2009
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3379 de 04/06/2009
 
 DISPÕE sobre a criação dos cargos de provimento efetivo que especifica, no Quadro de Pessoal da Secretaria de Estado de Saúde, e dá outras providências.
@@ -30,5 +28,3 @@ DISPÕE sobre a criação dos cargos de provimento efetivo que especifica, no Qu
 **Art. 5º** - O Poder Executivo promoverá, por intermédio da Casa Civil, sob responsabilidade da Secretaria de Estado de Saúde, no prazo de sessenta dias, a republicação da Lei nº 2.383, de 18 de março de 1996, com texto consolidado em face das disposições desta Lei.
 
 **Art. 6º** - Revogadas as disposições em contrário, esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

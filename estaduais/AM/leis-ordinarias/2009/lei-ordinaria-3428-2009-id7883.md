@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.428, de 31 de agosto de 2009
 
-PODER LEGISLATIVO
-
 LEI Nº 3428 de 31/08/2009
 
 AUTORIZA o Poder Executivo a dispensar créditos tributários, inclusive multas e juros, incluídas as de mora, e a conceder parcelamentos de débitos fiscais, na forma e condições que especifica.

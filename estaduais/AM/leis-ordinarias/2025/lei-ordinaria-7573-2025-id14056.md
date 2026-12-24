@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.573, de 11 de junho de 2025
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.573, DE 11 DE JUNHO DE 2025. ACRESCENTA dispositivos à Lei nº 5.081, de 8 de janeiro de 2020, que INSTITUI, no âmbito do Estado do Amazonas, o Agosto Dourado, mês dedicado ao incentivo do aleitamento materno.
 
 A ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
@@ -34,5 +32,3 @@ IV – estabelecer parcerias com entidades não governamentais, instituições d
 V – garantir a criação de espaços adequados para a coleta e armazenamento de leite humano nas maternidades públicas e privadas do Estado.”
 
 **Art. 2º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

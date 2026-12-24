@@ -159,8 +159,6 @@ I - a abrir créditos suplementares, dentro de uma mesma categoria, de uma categ
 
 5 Lei n° 1042/2002.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 ]] - realizar o remanejamento e o transporte de dotações orÇ:11l1CI1[;m:1S dentro de urna 1111..':-;m;1 cltc.~()ri;L ou de 11111<1 categoria 11<11':1 outra. 11<1 mesma
 
 unidade orçamentária. Parágrafo uruco. A abertura de crédito suplementar a projeto/atividade dependerá de constar, na unidade orçamentária a que se refere, o grupo de despesa necessário a sua classificação.

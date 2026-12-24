@@ -39,7 +39,7 @@ ANEXO II CRÉDITO ADICIONAL SUPLEMENTAR POR ANULAÇÃO SUPLEMENTA ENTIDADE AUTAR
 
 760.500,00 33904łął
 
-339047 45.000,00 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=18582689&inf... 1/2
+339047 45.000,00
 
 339147 121.500,00
 
@@ -53,4 +53,4 @@ TÉCNICA PROMOVER ASSISTÊNCIA 19.025.20.606.2024.2019 33903łął
 
 514.353,00
 
-sei! Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 08/03/2021, às 16:15, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1° e 2º, do Decreto nº 21.794, de 5 Abril de 2017. assinatura eletrônica • A autenticidade deste documento pode ser conferida no site portal do SEL, informando o código verificador 0016633282 e o código CRC 4ED7FD45. Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0035.059607/2021-31 SEI n° 0016633282 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=18582689&inf... 2/2
+sei! Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 08/03/2021, às 16:15, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1° e 2º, do Decreto nº 21.794, de 5 Abril de 2017. assinatura eletrônica •

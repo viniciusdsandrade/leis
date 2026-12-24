@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 1553, DE 26 DE DEZEMBRO DE 2005. Autoriza o Departamento Estadual de Trânsito - DETRAN, a formalizar, mediante Convênio, transferência financeira para o Departamento de Viação e Obras Públicas - DEVOP, até o montante de R$ 4.004.640,47 (quatro milhões, quatro mil, seiscentos e quarenta reais e quarenta e sete centavos).
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:

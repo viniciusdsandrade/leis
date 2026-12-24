@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.388, de 22 de junho de 2009
 
-PODER LEGISLATIVO
-
 LEI Nº 3388 de 22/06/2009
 
 DISPÕE sobre a obrigatoriedade de destinação de vagas para o idoso nos estacionamentos públicos e privados no Estado do Amazonas.

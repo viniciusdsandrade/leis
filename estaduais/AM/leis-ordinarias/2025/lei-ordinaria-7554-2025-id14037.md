@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.554, de 10 de junho de 2025
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.554, DE 10 DE JUNHO DE 2025.
 
 ALTERA, na forma que especifica, a Lei nº 4.879, de 16 de julho de 2019, que: “Dispõe sobre a obrigatoriedade, no âmbito do Estado do Amazonas, de as empresas prestadoras de serviço informarem, previamente, ao consumidor, dados do funcionário que executará o serviço demandado em sua residência ou sede”.
@@ -40,5 +38,3 @@ IV – telefone de contato do funcionário; e,
 V – descrição do serviço a ser realizado.” (NR)
 
 **Art. 3º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

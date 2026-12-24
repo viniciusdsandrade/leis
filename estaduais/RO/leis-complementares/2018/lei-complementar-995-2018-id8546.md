@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 995, de 17 de setembro de 2018
 
-17/09/2018 SEI/ABC - 3027102 - Lei
-
 CASA CIVIL - CASA CIVIL
 
 LEI COMPLEMENTAR N. 995, DE 17 DE SETEMBRO DE 2018. Dispõe sobre a criação de cargos comissionados para o Poder Judiciário do Estado de Rondônia e altera dispositivos da Lei Complementar nº 568, de 29 de março de 2010.
@@ -42,9 +40,3 @@ PJ-DAS-5 Coordenador I Superior 3
 TOTAL DE CARGOS 4
 
 Documento assinado eletronicamente por Daniel Pereira, Governador, em 17/09/2018, às 13:33, conforme horário oficial de Brasília, com fundamento no caput III, art. 12 do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site h p://sei.sistemas.ro.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código verificador 3027102 e o código CRC F71B0E46.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.338783/2018-99 SEI nº 3027102
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=3489181&infr… 1/1

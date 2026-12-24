@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.228, de 13 de março de 2008
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3228 de 13/03/2008
 
 AUTORIZA o Poder Executivo a ceder o uso do imóvel que especifica ao Centro de Educação Tecnológica do Amazonas - CETAM.
@@ -34,5 +32,3 @@ IV - OESTE: com a rua 3, por um segmento de reta, entre os marcos M-3 ao M-4/1, 
 **Art. 3.º** A cessão deverá ser formalizada por Termo de Cessão de Uso.
 
 **Art. 4.º** Revogadas as disposições em contrário, esta lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

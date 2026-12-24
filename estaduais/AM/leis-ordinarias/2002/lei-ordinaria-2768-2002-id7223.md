@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.768, de 20 de dezembro de 2002
 
-PODER LEGISLATIVO
-
 LEI Nº 2768 de 20/12/2002
 
 DETERMINA que os meios de transporte fluvial e terrestre de passageiros no Estado do Amazonas possuam espaço reservado para a afixação de material informativo da área de saúde pública.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.128, de 02 de março de 2020
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.128, DE 2 DE MARÇO DE 2020.
 
 INSTITUI, no Calendário Oficial do Estado Amazonas, o Dia do Nascituro.
@@ -34,5 +32,3 @@ DECRETA:
 **Art. 4.º** A Assembleia Legislativa promoverá, ao menos uma audiência pública anual, a fim de debater, junto à população, os direitos do nascituro.
 
 **Art. 5.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

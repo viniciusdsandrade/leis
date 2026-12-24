@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.026, de 06 de maio de 2014
 
-PODER LEGISLATIVO
-
 LEI Nº 4026 de 06/05/2014
 
 DISPÕE sobre a criação da FUNDAÇÃO HOSPITAL DO CORAÇÃO FRANCISCA MENDES, vinculada à Secretaria de Estado de Saúde - SUSAM, ALTERA as Leis Delegadas de n.os 67 e 77, ambas de 18 de maio de 2007 e suas alterações, e dá outras providências.

@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.253, de 16 de setembro de 2020
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.253, DE 16 DE SETEMBRO DE 2020.
 
 AUTORIZA o Poder Executivo a realizar convênios com as Prefeituras do Estado do Amazonas para execução da atividade de remoção de cadáveres em residências particulares, enquanto perdurar o estado de calamidade pública, em decorrência da pandemia de Covid-19.
@@ -33,5 +31,3 @@ O PRESIDENTE DA MESA DIRETORA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS, n
 **Art. 3.º** O exercício da atividade decorrente do convênio de que trata esta Lei ficará sujeito aos padrões, normas e fiscalização da Secretaria de Estado de Saúde.
 
 **Art. 4.º** Esta Lei entra em vigor na data de sua publicação e produzirá efeitos enquanto perdurar o estado de calamidade na área da saúde em decorrência do novo coronavírus (Covid-19).
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

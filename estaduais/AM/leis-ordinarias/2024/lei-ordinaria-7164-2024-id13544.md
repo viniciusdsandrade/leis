@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.164, de 12 de novembro de 2024
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.164, DE 12 DE NOVEMBRO DE 2024.
 
 DISPÕE sobre a prioridade à pessoa com deficiência e à Pessoa com Transtorno do Espectro Autista (TEA) no Sistema de Marcação de Consultas de Exames (SISREG).
@@ -32,5 +30,3 @@ DECRETA:
 **Art. 2º** Compete ao Poder Executivo do Estado, por intermédio do órgão competente (SES/AM), regulamentar a aplicação desta Lei.
 
 **Art. 3º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

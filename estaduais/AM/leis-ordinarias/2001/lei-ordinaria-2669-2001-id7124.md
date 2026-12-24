@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.669, de 20 de julho de 2001
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2669 de 20/07/2001
 
 ALTERA a redação do artigo 3º da Lei nº 2.624, de 22 de dezembro de 2.000.
@@ -28,5 +26,3 @@ DECRETA:
 **Art. 2.º** - Revogam-se as disposições em contrário.
 
 **Art. 3.º** - Esta Lei entra em vigor na data de sua publicação, retroagindo seus efeitos a 1º de janeiro de 2001.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

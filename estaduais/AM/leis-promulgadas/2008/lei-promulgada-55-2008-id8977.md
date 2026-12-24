@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 55, de 19 de dezembro de 2008
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI PROMULGADA Nº 55 de 19/12/2008
 
 DISPÕE sobre: Autoriza, o Poder Executivo ampliar a licença maternidade para 180 dias às funcionárias públicas Estaduais e dá outras providências.
@@ -30,5 +28,3 @@ I - veda-se à beneficiada exercer qualquer outra atividade remunerada ou manter
 II - em caso de descumprimento deste requisito implicará automaticamente a perda do benefício.
 
 **Art. 2º** - Esta lei entrará em vigor 90 (noventa) dias após sua publicação, revogadas as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

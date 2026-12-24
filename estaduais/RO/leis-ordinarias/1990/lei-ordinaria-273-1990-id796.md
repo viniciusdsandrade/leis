@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° , DE 16 DE ABRIL DE 1990.
 
 Altera a denominação da Empresa de Informática do Estado de Ron dônia-RONDATA.

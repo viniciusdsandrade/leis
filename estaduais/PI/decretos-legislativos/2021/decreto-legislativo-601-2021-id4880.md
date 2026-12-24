@@ -15,10 +15,6 @@ baixado_em: 2026-10-15
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DO PIAUÍ
-
-ASSEMBLEIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 601 DE 14 DE SETEMBRO DE 2021 Dispõe sobre a concessão do Título de Cidadão Piauiense ao Excelentíssimo Sr. Yossi Avraham Shelley, Embaixador de Israel no Brasil.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ, Faço saber que o Poder Legislativo, nos termos dos artigos 27, V "g" do Regimento Interno, aprovou e eu, em obediência ao disposto no art. 19, VI, "j" do mesmo Regimento, promulgo o seguinte:

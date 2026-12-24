@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.279, de 28 de dezembro de 2015
 
-PODER LEGISLATIVO
-
 LEI Nº 4279 de 28/12/2015
 
 INSTITUI o Fundo Estadual de Esporte e Lazer - FEEL, e dá outras providências.

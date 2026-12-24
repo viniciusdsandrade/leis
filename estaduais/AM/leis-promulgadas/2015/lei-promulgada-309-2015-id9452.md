@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 309, de 23 de dezembro de 2015
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI PROMULGADA Nº 309 de 23/12/2015
 
 DISPÕE sobre a obrigatoriedade de vagas nas escolas para crianças e adolescentes, cujas mães encontram-se em situação de violência doméstica e/ou familiar no Estado do Amazonas.
@@ -38,5 +36,3 @@ III - comprovante de residência na Comarca em que foi deferida a medida proteti
 **Art. 4.º** Será mantido em total sigilo qualquer dado referente à criança e ao adolescente em questão sendo divulgado somente apenas com ordem judicial.
 
 **Art. 5.º** Esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

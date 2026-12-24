@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE RONDÔNIA ASSEMBLEIA LEGISLATIVA
-
 LEI N° 1061, DE 05 DE ABRIL DE 2002. Matéria vetada pelo Governador do Estado e mantido o texto pela Assembléia Legislativa, do Projeto de Lei que "Altera e acrescenta dispositivos à Lei n° 991, de 23 de julho de 2001". A Assembléia Legislativa do Estado de Rondônia manteve, e eu, Natanael Silva, Presidente da Assembléia Legislativa, nos termos do § 7° do Art, 42 da Constituição Estadual, promulgo a seguinte Lei :
 
 **Art. 1°** Dá nova redação ao artigo 35 da Lei n° 991, de 23 de julho de 2001 e acrescenta parágralo único. "Art. 35 No exercício financeiro de 2002, as despesas com pessoal, ativo e inativo, dos Poderos Legislativo, incluindo Tribunal de Contas, Executivo e Judiciário e do Ministério Público do Estado, observarão os limites estabelecidos na forma da Lei Complementar Federal n° 101, de 04 de maio de 2000.

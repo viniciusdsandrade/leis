@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.088, de 27 de outubro de 2006
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3088 de 27/10/2006
 
 ISENTA do pagamento de taxas de inscrição para os Concursos Públicos estaduais os trabalhadores em geral que perfaçam renda mensal não superior a três salários mínimos e aqueles que estejam desempregados.
@@ -32,5 +30,3 @@ Art. l° - Ficam isentos do pagamento das taxas de inscrição dos Concursos Pú
 **Art. 3°** - As comissões encarregadas da realização, da elaboração e da organização de cada Concurso Público divulgarão, obrigatoriamente, nos Editais a existência de tal dispositivo Legal.
 
 **Art. 4°** - Esta Lei entrará em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

@@ -108,7 +108,3 @@ Palácio do Governo do Estado de Rondônia, em 22 de janeiro de 2024, 136° da R
 SÉRGIO GONÇALVES DA SILVA Governador em exercício
 
 (\*) Republicação da Lei nº 5.737, de 22 de janeiro de 2024, por ter constado incorreção, quanto ao original, na Edição nº 14 do Diário Oficial do Estado, de 22 de janeiro de 2024. Documento assinado eletronicamente por Sérgio Gonçalves da Silva, Vice Governador, em 01/02/2024, às 14:12, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0045471784 e o código CRC E1A0357D.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0029.064417/2023-87 SEI nº 0045471784

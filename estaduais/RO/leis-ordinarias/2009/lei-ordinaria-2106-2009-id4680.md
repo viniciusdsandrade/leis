@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 2106, DE 7 DE JULHO DE 2009. Autoriza o Poder Executivo a abrir crédito adicional suplementar até o montante de R$ 17.000.000,00 para o atendimento de despesas correntes e de capital do Departamento de Estradas e Rodagem do Estado de Rondônia - DER/RO.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:

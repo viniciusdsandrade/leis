@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 405, de 02 de agosto de 2017
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI PROMULGADA N. 405, DE 12 DE JULHO DE 2017.
 
 DISPÕE sobre a destinação de percentual mínimo de unidades habitacionais dos Programas do Estado do Amazonas para famílias indígenas.
@@ -42,5 +40,3 @@ II - sejam proprietárias, cessionárias, arrendatárias dos programas do Poder 
 **Art. 4.º** O Poder Executivo regulamentará esta Lei.
 
 **Art. 5.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444, CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

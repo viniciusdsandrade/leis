@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 1365, DE 26 DE JULHO DE 2004. Autoriza o Departamento Estadual de Trânsito - DETRAN, a formalizar através de convênio, transferência financeira para a Secretaria de Estado da Segurança, Defesa e Cidadania - SESDEC, até o montante de R$ 4.000.000,00 no presente exercício.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:

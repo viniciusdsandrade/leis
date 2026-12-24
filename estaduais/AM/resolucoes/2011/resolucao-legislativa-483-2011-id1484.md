@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 483, de 07 de abril de 2011
 
-PODER LEGISLATIVO
-
 RESOLUÇÃO LEGISLATIVA Nº 483/2011 de 07/04/2011
 
 Ementa: REGULAMENTA o uso e administração dos Auditórios pertencentes à estrutura da Assembleia Legislativa do Estado do Amazonas e dá outras providências.

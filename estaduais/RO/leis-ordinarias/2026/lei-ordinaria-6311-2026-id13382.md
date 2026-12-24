@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 6 Disponibilização: 12/01/2026 Publicação: 09/01/2026
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI N° 6.311, DE 9 DE JANEIRO DE 2026.
 
 Dispõe sobre o reconhecimento, a proteção e a garantia de bem-estar ao animal comunitário no âmbito do estado de Rondônia.
@@ -42,8 +40,6 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa de
 **§ 4°** A instalação de abrigos, comedouros e bebedouros não implicará ônus ou responsabilidade ao Poder Público, salvo quando este for diretamente responsável por sua execução ou manutenção.
 
 **Art. 5°** Os tutores poderão providenciar a identificação dos animais comunitários, mediante o uso de coleira com placa contendo:
-
-Lei N° 6.311, DE 9 DE JANEIRO DE 2026. (67691190) SEI 0005.008082/2025-57 / pg. 1
 
 I - nome do animal;
 
@@ -72,9 +68,3 @@ Rondônia, 9 de janeiro de 2026; 205° da Independência e 138° da República.
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 09/01/2026, às 21:05, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 67691190 e o código CRC C6A01FC7.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.008082/2025-57 SEI nº 67691190
-
-Lei N° 6.311, DE 9 DE JANEIRO DE 2026. (67691190) SEI 0005.008082/2025-57 / pg. 2

@@ -15,8 +15,6 @@ baixado_em: 2026-10-15
 
 IAutorD;P. e~ de!!l.J~ D.~ )30 ;l
 
-Assembleia Legislativa do Estado de Rondônia.
-
 DECRETO LEGISLATIVO N° 398, DE 5 DE OUTUBRO DE 2011.
 
 Concede Título Honorífico de Honra ao Mérito a Presidente da República do Brasil Dilma Vana Rousseff.

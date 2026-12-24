@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 365 DE 1992. , DE 13 DE FEVEREIRO Cria o município de Cacaieiros, município de RO desmembrado do lim de Moura.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembleia Legislativa decreta e eu sanciono a se guinte Lei:

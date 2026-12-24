@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 1984.
 
 LEI N° DE DEZEMBRO DE , DE Institui o dia 6 de agosto como o 'Dia do Poder Le gislativoồi.

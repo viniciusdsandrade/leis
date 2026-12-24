@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 487, de 27 de junho de 2000
 
-PODER LEGISLATIVO
-
 DECRETO LEGISLATIVO Nº 487 de 27/06/2000
 
 Ementa:

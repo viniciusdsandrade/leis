@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 729, de 14 de junho de 2023
 
-PROPOSIÇÃO 2023/SEGOV-PI/SGI/PROTO-ALEPI-SEGOV Teresina/PI, 16 de
-
 DECRETO LEGISLATIVO Nº 729 DE 14 DE JUNHO DE 2023 Dispõe sobre a concessão do Título de Cidadão Piauiense ao Sr. Abílio Alves da Silva Neto.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ, Faço saber que o Poder Legislativo, nos termos dos artigos 27, V “g” do Regimento Interno, aprovou e eu, em obediência ao disposto no art. 19, VI, “j” do mesmo Regimento, promulgo o seguinte:
@@ -28,14 +26,6 @@ DECRETO LEGISLATIVO
 **Art. 3º** Este Decreto entra em vigor na data de sua publicação. PALÁCIO PETRÔNIO PORTELA, em Teresina (PI), 14 de junho de 2023.
 
 20/06/2023, às 09:16, conforme horário oficial de Brasília, com fundamento
-
-código verificador 8011111 e o código CRC F794D4ED.
-
-SEI nº 8011111
-
-SEGOV\_Proposição SEGOV-PI/SGI/PROTO-ALEPI-SEGOV 8011111 SEI 00010.005687/2023-55 / pg. 1
-
-EXPEDIENTE 2023/SEGOV-PI/SGI/PROTO-ALEPI-SEGOV Teresina/PI, 16 de
 
 OFÍCIO PRES. SGM Nº 142/2023
 
@@ -54,11 +44,3 @@ Atenciosamente
 (Assinado eletronicamente)
 
 20/06/2023, às 09:17, conforme horário oficial de Brasília, com fundamento
-
-SEGOV\_Expediente SEGOV-PI/SGI/PROTO-ALEPI-SEGOV 8014654 SEI 00010.005687/2023-55 / pg. 2
-
-código verificador 8014654 e o código CRC 51252518.
-
-SEI nº 8014654
-
-SEGOV\_Expediente SEGOV-PI/SGI/PROTO-ALEPI-SEGOV 8014654 SEI 00010.005687/2023-55 / pg. 3

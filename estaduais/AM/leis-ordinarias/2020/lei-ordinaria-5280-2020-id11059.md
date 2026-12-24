@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.280, de 21 de outubro de 2020
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.280, DE 21 DE OUTUBRO DE 2020.
 
 ESTABELECE protocolos de proteção e segurança a serem adotados pelas operadoras de transportes por aplicativos, taxistas e demais cooperativas durante o plano de contingência do novo coronavírus (COVID-19).
@@ -34,5 +32,3 @@ II – transporte de passageiros portando e fazendo uso de máscara ou o forneci
 **Art. 3.º** O Poder Executivo poderá regulamentar a fiscalização do disposto na presente Lei, a fim de garantir a sua fiel execução.
 
 **Art. 4.º** Esta Lei entra em vigor na data da sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

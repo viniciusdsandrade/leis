@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 132 Disponibilização: 16/07/2025 Publicação: 16/07/2025
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI COMPLEMENTAR N° 1.289, DE 16 DE JULHO DE 2025.
 
 Altera o item 21 do inciso II do artigo 2°, o
@@ -55,8 +53,6 @@ II - ...........................................................................
 
 ANEXO I-A
 
-Lei Complementar Nº 1.289, DE 16 DE JULHO DE 2025. (0062029929) SEI 0005.004221/2025-73 / pg. 1
-
 ÓRGÃOS DE NATUREZA POLÍTICA
 
 TABELA 02
@@ -75,8 +71,6 @@ SECRETARIA LEGISLATIVA
 
 Unidade Cargo Código Quant. Administrativa Secretário DAS-01 1 Legislativo GABINETE DO Secretário SECRETÁRIO DAS-02 1 Legislativo Adjunto LEGISLATIVO Assessor de Direção AS 01-07 2 Assessor Especial AE 01-05 8 Superintendente de DAS-02 1 Processo Legislativo SUPERINTENDÊNCIA Superintendente de DE PROCESSO Processo Legislativo DAS-03 1 LEGISLATIVO Adjunto
 
-Lei Complementar Nº 1.289, DE 16 DE JULHO DE 2025. (0062029929) SEI 0005.004221/2025-73 / pg. 2
-
 Assessor Especial AE 01-05 2
 
 Gerente de Apoio GERÊNCIA DE APOIO ao Processo DAS-04 1 AO PROCESSO Legislativo LEGISLATIVO Assessor Especial AE 01-05 2 Diretor de DEPARTAMENTO Departamento DAS-05 1 LEGISLATIVO Legislativo Assessor de Direção AS 01-07 1 Chefe de Divisão de DIVISÃO DE Controle DAS-06 1 CONTROLE Legislativo LEGISLATIVO Assessor de Direção AS 01-07 1 Chefe de Divisão de DIVISÃO Elaboração e DAS-06 1 ELABORAÇÃO E Revisão de Atos REVISÃO DE ATOS Normativos NORMATIVOS Assessor de Direção AS 01-07 1
@@ -84,8 +78,6 @@ Gerente de Apoio GERÊNCIA DE APOIO ao Processo DAS-04 1 AO PROCESSO Legislativo
 Chefe de Divisão DIVISÃO DAS DAS-06 1 das Comissões COMISSÕES Assessor de Direção AS 01-07 1 Chefe de Divisão de DIVISÃO DE DAS-06 1 Taquigrafia TAQUIGRAFIA Assessor de Direção AS 01-07 1
 
 DIVISÃO DE Chefe de Divisão de DAS-06 1 PUBLICAÇÃO E Publicações e Anais ANAIS Assessor de Direção AS 01-07 1 Diretor de DEPARTAMENTO DE Departamento de DAS-05 1 APOIO À PRODUÇÃO Apoio à Produção PARLAMENTAR Parlamentar Assessor de Direção AS 01-07 1 Chefe de Divisão de DIVISÃO DE APOIO Apoio às Atividades DAS-06 1 ÀS ATIVIDADES Parlamentares PARLAMENTARES Assessor de Direção AS 01-07 1 Coordenador de Estudos, Pesquisas COORDENADORIA DAS-04- B 1 e Informações DE ESTUDOS, Legislativas PESQUISAS E INFORMAÇÕES Assessor de Direção AS 01-07 1 LEGISLATIVAS
-
-Lei Complementar Nº 1.289, DE 16 DE JULHO DE 2025. (0062029929) SEI 0005.004221/2025-73 / pg. 3
 
 DIVISÃO DE APOIO À Chefe de Divisão de COORDENADORIA Estudos, Pesquisas DAS-06 1 DE ESTUDOS, e Informações PESQUISAS E Legislativas INFORMAÇÕES LEGISLATIVAS Assessor de Direção AS 01-07 1
 
@@ -104,8 +96,6 @@ TABELA 16
 SUPERINTENDÊNCIA DE TECNOLOGIA DA INFORMAÇÃO
 
 Unidade Administrativa Cargo Código Quant.
-
-Lei Complementar Nº 1.289, DE 16 DE JULHO DE 2025. (0062029929) SEI 0005.004221/2025-73 / pg. 4
 
 Superintendente de Tecnologia da DAS-02 1 Informação
 
@@ -127,8 +117,6 @@ SUPERINTENDÊNCIA DE COMUNICAÇÃO SOCIAL
 
 Unidade Administrativa Cargo Código Quant. Superintendente de Comunicação DAS-02 1 Social GABINETE DO SUPERINTENDENTE Superintendente de DE COMUNICAÇÃO Comunicação Social DAS-03 1 SOCIAL Adjunto Assessor de Direção AS 01-07 3 Assessor Especial AE 01-05 8 Chefe de Divisão de DAS-06 1 Jornalismo DIVISÃO DE JORNALISMO
 
-Lei Complementar Nº 1.289, DE 16 DE JULHO DE 2025. (0062029929) SEI 0005.004221/2025-73 / pg. 5
-
 Assessor de Direção AS 01-07 1 Chefe de Divisão de DIVISÃO DE Publicidade e DAS-06 1 PUBLICIDADE E Propaganda PROPAGANDA Assessor de Direção AS 01-07 1 Chefe de Divisão de DIVISÃO DE DAS-06 1 Fotografia FOTOGRAFIA Assessor de Direção AS 01-07 1 Chefe de Divisão de DIVISÃO DE MÍDIA DAS-06 1 Mídia Eletrônica ELETRÔNICA Assessor de Direção AS 01-07 1 Chefe de Divisão de DIVISÃO DE REDES DAS-06 1 Redes Sociais SOCIAIS Assessor de Direção AS 01-07 1 Gerente de Rádio e DAS-04 1 Imagem GERÊNCIA DE RÁDIO Subgerente de Rádio DAS-04- E IMAGEM 1 e Imagem A Assessor de Direção AS 01-07 3 Diretor de Rádio e DAS-05 1 TV DEPARTAMENTO DE RÁDIO E TV Assessor de Direção AS 01-07 3 Assessor Especial AE 01-05 6 DIVISÃO DE ÁUDIO E Chefe de Divisão de DAS-06 1 VÍDEO Áudio e Vídeo
 
 ## ANEXO VII
@@ -146,8 +134,6 @@ A Gerência Financeira é responsável pelo acompanhamento e controle da execuç
 .......................................................................................................................................” (NR)
 
 **Art. 2°** Ficam acrescentados o § 6° ao artigo 12-A, os itens 14-A e 14-B ao inciso XIV-A do
-
-Lei Complementar Nº 1.289, DE 16 DE JULHO DE 2025. (0062029929) SEI 0005.004221/2025-73 / pg. 6
 
 Anexo VII e os itens 8 e 9 ao inciso XXIX do Anexo VII, todos da Lei Complementar n° 1.056, de 2020, com as seguintes alterações:
 
@@ -191,8 +177,6 @@ XI - zelar pela qualidade, atualidade e confiabilidade das informações legisla
 
 XII - zelar pelo cumprimento das normas de técnica legislativa aplicáveis às atividades da Coordenadoria;
 
-Lei Complementar Nº 1.289, DE 16 DE JULHO DE 2025. (0062029929) SEI 0005.004221/2025-73 / pg. 7
-
 XIII - cumprir as determinações da administração superior e demais normativas institucionais aplicáveis;
 
 XIV - desempenhar outras atividades correlatas ou delegadas pelo Secretário Legislativo; e
@@ -235,8 +219,6 @@ VI - propor melhorias técnicas, operacionais e tecnológicas nos processos de c
 
 VII - garantir o arquivamento e a preservação do acervo audiovisual institucional; e
 
-Lei Complementar Nº 1.289, DE 16 DE JULHO DE 2025. (0062029929) SEI 0005.004221/2025-73 / pg. 8
-
 VIII - executar outras atividades relacionadas à área audiovisual e que forem designadas pelo Superintendente de Comunicação Social.
 
 9. Departamento de Rádio e TV/ALE
@@ -270,11 +252,3 @@ Rondônia, 16 de julho de 2025; 204° da Independência e 137° da República.
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 16/07/2025, às 14:47, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-Lei Complementar Nº 1.289, DE 16 DE JULHO DE 2025. (0062029929) SEI 0005.004221/2025-73 / pg. 9
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0062029929 e o código CRC E5B6DDF4.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0005.004221/2025-73 SEI nº 0062029929
-
-Lei Complementar Nº 1.289, DE 16 DE JULHO DE 2025. (0062029929) SEI 0005.004221/2025-73 / pg. 10

@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.401, de 24 de fevereiro de 2021
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.401, DE 24 DE FEVEREIRO DE 2021.
 
 DECLARA Patrimônio Cultural Imaterial do Estado do Amazonas a Feira de Artesanato da Avenida Eduardo Ribeiro.
@@ -27,5 +25,3 @@ O PRESIDENTE DA MESA DIRETORA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS, n
 **Art. 2.º** Cabe ao Poder Executivo a adoção das medidas cabíveis para o registro do bem material e imaterial, nos termos da legislação pertinente.
 
 **Art. 3.º** Esta Lei entra em vigor na data da sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

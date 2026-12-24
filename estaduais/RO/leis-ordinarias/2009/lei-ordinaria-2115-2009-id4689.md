@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 2.115, de 07 de julho de 2009
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 2115. DE 7 DE JULHO DE 2009.
 
 Autoriza o Poder Executivo Estadual proceder a cessão de uso gratuito de área urbana de propriedade do Estado de Rondônia.

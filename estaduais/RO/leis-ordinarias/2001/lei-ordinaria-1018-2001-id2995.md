@@ -57,8 +57,6 @@ ooZ-fVT I Ç hk&h -•••.:.
 
 v
 
-GOVERNADORIA
-
 IV - doações e contribuições de Organismos não Governamentais nacionais e internacionais.
 
 **Art. 5o** Para viabilizar as doações mediante acréscimo nas contas de energia elétrica, fica o Poder Executivo autorizado a celebrar convênio com a empresa concessionária dos serviços de energia elétrica.

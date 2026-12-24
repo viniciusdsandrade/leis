@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 284, de 18 de março de 1998
 
-PODER LEGISLATIVO
-
 RESOLUÇÃO LEGISLATIVA Nº 284/1998 de 18/03/1998
 
 Ementa:

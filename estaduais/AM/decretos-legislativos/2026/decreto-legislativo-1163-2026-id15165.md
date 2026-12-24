@@ -14,8 +14,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 1.163, de 16 de setembro de 2026
 
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO Nº 1.163, DE 16 DE SETEMBRO DE 2026.
 
 APROVA a indicação dos nomes que especifica para a composição do Conselho Superior da Fundação de Amparo à Pesquisa do Estado do Amazonas - FAPEAM.

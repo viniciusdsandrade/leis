@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 446, de 20 de fevereiro de 1995
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO Nº 446 de 20/02/1995
 
 Ementa:
@@ -30,5 +28,3 @@ DECRETO LEGISLATIVO:
 **Art. 1º** - Fica convocada a Assembléia Legislativa do Estado do Amazonas, em caráter extraordinário, no período de 06 à 14 de fevereiro de 1995, a fim de proceder diagnóstico da conjuntura circunscrita à Zona Franca de Manaus.
 
 **Art. 2º** - Este Decreto entrará em vigor na data de sua publicação, sem qualquer gravame econômico-financeiro ao Estado.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

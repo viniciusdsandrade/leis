@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.335, de 10 de dezembro de 2020
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.335, DE 10 DE DEZEMBRO DE 2020.
 
 PROÍBE as instituições bancárias de usarem os valores do auxílio emergencial federal, estadual e de eventuais benefícios municipais instituídos em razão da pandemia do novo coronavírus (COVID-19) para descontar dívidas dos beneficiários.
@@ -28,5 +26,3 @@ DECRETA:
 **Parágrafo único.** A vedação prevista no caput se estende ao valor do benefício concedido pelo Estado do Amazonas, por meio do Decreto n. 42.176, de 8 de abril de 2020, bem como a eventuais benefícios concedidos pelos Municípios em razão da pandemia do novo Coronavírus (COVID-19)
 
 **Art. 2.º** Esta Lei entra em vigor na data da sua publicação, com vigência enquanto perdurar o estado de calamidade pública do Estado reconhecido pelo Decreto n. 42.100, de 23 de março de 2020.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

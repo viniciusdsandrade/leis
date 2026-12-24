@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.378, de 05 de janeiro de 1996
 
-PODER LEGISLATIVO
-
 LEI Nº 2378 de 05/01/1996
 
 DA nova redação ao artigo 2º da Lei nº 2.271, de 10 de janeiro de 1994.

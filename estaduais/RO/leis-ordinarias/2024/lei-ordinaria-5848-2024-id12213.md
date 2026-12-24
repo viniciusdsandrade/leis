@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 163 Disponibilização: 30/08/2024 Publicação: 30/08/2024
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.848, DE 30 DE AGOSTO DE 2024. Autoriza o Poder Executivo a abrir crédito adicional suplementar por superávit financeiro, até o valor de R$ 1.200.000,00, e crédito adicional suplementar por anulação, até o valor de R$ 583.000,00, em favor da unidade orçamentária Fundo Especial de Modernização Procuradoria-Geral do Estado de Rondônia - Fumorpge.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -58,7 +56,3 @@ Fonte Código Especificação Despesa de Valor Recurso FUNDO ESPECIAL DE MODERNI
 339030 1.759.0 78.000,00
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 30/08/2024, às 14:36, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0052350579 e o código CRC DFF97940.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.005279/2024-04 SEI nº 0052350579

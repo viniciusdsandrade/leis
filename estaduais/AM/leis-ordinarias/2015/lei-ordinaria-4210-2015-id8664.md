@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.210, de 14 de agosto de 2015
 
-PODER LEGISLATIVO
-
 LEI Nº 4210 de 14/08/2015
 
 AUTORIZA o Chefe do Poder Executivo a criar no Plano Plurianual - PPA 2012/2015, ação para a Secretaria de Estado da Fazenda e a abrir crédito adicional especial no Orçamento Fiscal vigente da Administração Direta, que especifica. Reproduzida no D.O.E. Edição n. 33.105 de 17.8.15.

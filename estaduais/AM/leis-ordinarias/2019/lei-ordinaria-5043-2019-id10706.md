@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.043, de 03 de dezembro de 2019
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.043, DE 3 DE DEZEMBRO DE 2019.
 
 INSTITUI a Semana Estadual de Ações Integradas Sobre o Uso Consciente de Água e Preservação dos Rios.

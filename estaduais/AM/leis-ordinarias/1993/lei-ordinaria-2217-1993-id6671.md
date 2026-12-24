@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.217, de 15 de junho de 1993
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2217 de 15/06/1993
 
 ESTABELECE normas e prazos no procedimento da instrução de processos nos Tribunais de contas do Estado e dos Municípios.
@@ -34,5 +32,3 @@ ESTABELECE normas e prazos no procedimento da instrução de processos nos Tribu
 Parágrafo Único - Quando do não cumprimento dos prazos, determinados nos artigos anteriores, deverá o Conselheiro Corregedor Geral, propor ao Presidente do Tribunal, adoção de providências, podendo inclusive, avocar o processo, com visitas a redistribuição, concedendo novo prazo, que não excederá de 45 (quarenta e cinco) dias.
 
 **Art. 7º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

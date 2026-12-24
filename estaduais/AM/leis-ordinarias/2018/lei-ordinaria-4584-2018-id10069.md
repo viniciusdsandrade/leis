@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.584, de 19 de abril de 2018
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.584, DE 19 DE ABRIL DE 2018.
 
 INSTITUI o Dia dos Conciliadores e Mediadores Judicias e Extrajudiciais.
@@ -26,5 +24,3 @@ DECRETA:
 **Art. 1.º** Fica instituído, no âmbito do Estado do Amazonas, o Dia dos Conciliadores e Mediadores Judiciais e Extrajudiciais, a ser comemorado, anualmente, em 23 de novembro.
 
 **Art. 2.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444 www.ale.am.gov.br

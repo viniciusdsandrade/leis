@@ -13,10 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 966, de 15 de janeiro de 2001
 
-ESTADO DE RONDÔNIA
-
-ASSEMBLÉIA LEGISLATIVA
-
 LEI N° 966. DE 15 DE JANEIRO DE 2001.
 
 Partes vetadas pelo Governador do Estado e mantidas ao texto pela Assembléia Legislativa, do Projeto transformado na Lei n° 966, de 15 de janeiro de 2001, que "Estima a receita e fixa a despesa do Estado de Rondônia para o exercício de 2001", referentes às emendas n°s. 415, 416, 417, 418, 419, 597, 598, 629, 648, 653, 659 e 664, distribuídas nos quadros de DESPESA POR CATEGORIA ECONÔMICA E DESPESA FIXADA POR PODER E UNIDADE ORÇAMENTARIA, constantes do artigo 6o:

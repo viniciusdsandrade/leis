@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 1429, DE 30 DE DEZEMBRO DE 2004. Autoriza o Poder Executivo a alienar, através de doação, bem imóvel do Estado de Rondônia, ao Tribunal Regional do Trabalho da 14ª Região.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:

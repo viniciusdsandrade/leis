@@ -16,8 +16,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 193 Disponibilização: 10/10/2025 Publicação: 10/10/2025
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI N° 6.199, DE 10 DE OUTUBRO DE 2025.
 
 Autoriza o poder executivo a abrir crédito adicional suplementar por operação de crédito, até o valor de R$ 252.536.159,59, em favor da unidade orçamentária Departamento Estadual de Estradas de Rodagem e Transportes - DER.
@@ -40,8 +38,6 @@ CRÉDITO ADICIONAL SUPLEMENTAR POR OPERAÇÃO DE CRÉDITO SUPLEMENTA
 
 Código Especificação Despesa de Valor
 
-Lei N° 6.199, DE 10 DE OUTUBRO DE 2025. (0065306618) SEI 0035.004521/2025-03 / pg. 1
-
 DEPARTAMENTO ESTADUAL DE ESTRADAS DE 252.536.159,59 RODAGEM E TRANSPORTES - DER
 
 GERENCIAR RECURSOS 11.025.26.122.2179.2350 449051 1.754.0 10.400.547,20 DE CONVÊNIOS REALIZAR 11.025.26.782.2106.1386 INFRAESTRUTURA DA 449051 1.754.0 192.046.874,58 MALHA VIÁRIA REALIZAR INFRAESTRUTURA 11.025.26.782.2106.1515 ATRAVÉS DE OBRAS DE 449051 1.754.0 50.088.737,81 ARTE NA MALHA VIÁRIA TOTAL R$ 252.536.159,59
@@ -55,9 +51,3 @@ Código Especificação Tipo de Valor
 OPERAÇÕES DE CRÉDITO 21120101 CONTRATUAIS - MERCADO A 1.754.0 252.536.159,59 INTERNO PRINCIPAL TOTAL R$ 252.536.159,59
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 10/10/2025, às 17:14, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0065306618 e o código CRC 2A751D4A.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.004521/2025-03 SEI nº 0065306618
-
-Lei N° 6.199, DE 10 DE OUTUBRO DE 2025. (0065306618) SEI 0035.004521/2025-03 / pg. 2

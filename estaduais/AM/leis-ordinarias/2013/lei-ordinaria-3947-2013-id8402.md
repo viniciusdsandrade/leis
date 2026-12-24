@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.947, de 09 de outubro de 2013
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3947 de 09/10/2013
 
 ALTERA, na forma que especifica, a Lei Delegada n. 112, de 18 de maio de 2007, que “DISPÕE sobre a FUNDAÇÃO TELEVISÃO E RÁDIO CULTURA DO AMAZONAS - FUNTEC, definindo sua estrutura organizacional, fixando o seu quadro de cargos comissionados e estabelecendo outras providências.” e estabelece outras providências.
@@ -41,4 +39,4 @@ Lei Delegada n. 112, de 18 de maio de 2007, com texto consolidado em face das al
 
 ANEXO ÚNICO ALTERAÇÃO DO ANEXO ÚNICO DA LEI DELEGADA N. 112/2007
 
-QUANT. CARGO SIMBOLOGIA 01 Diretor-Presidente 01 Diretor Administrativo-Financeiro 01 Diretor de Produção e Programação 01 Diretor Técnico - 01 Chefe de Gabinete 06 Chefe de Departamento 04 Assessor I 01 Procurador-Chefe AD-1 08 Gerente 07 Assessor II AD-2 03 Assessor III AD-3 34 Total - ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46
+QUANT. CARGO SIMBOLOGIA 01 Diretor-Presidente 01 Diretor Administrativo-Financeiro 01 Diretor de Produção e Programação 01 Diretor Técnico - 01 Chefe de Gabinete 06 Chefe de Departamento 04 Assessor I 01 Procurador-Chefe AD-1 08 Gerente 07 Assessor II AD-2 03 Assessor III AD-3 34 Total -

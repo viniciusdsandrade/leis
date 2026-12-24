@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 163 Disponibilização: 24/08/2020 Publicação: 21/08/2020
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 4.837, DE 21 DE AGOSTO DE 2020. Autoriza o Poder Executivo a abrir Crédito Adicional Especial por Anulação, até o valor de R$ 8.500.000,00, e insere Programa e Ações, em favor da Unidade Orçamentária Fundo Especial de Proteção Ambiental - FEPRAM.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte Lei:
@@ -37,7 +35,7 @@ MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 CRÉDITO POR ANULAÇÃO REDUZ
 
-18.011.18.542.2098.2229 PROMOVER A 3390 0258 8.500.000,00 REGULARIZAÇÃO https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=14685457&inf… 1/2
+18.011.18.542.2098.2229 PROMOVER A 3390 0258 8.500.000,00 REGULARIZAÇÃO
 
 AMBIENTAL DOS IMÓVEIS RURAIS
 
@@ -53,10 +51,4 @@ ASSEGURAR A REMUNERAÇÃO DE 18.011.18.122.1015.2234 3190 0258 7.924.000,00 PESS
 
 TOTAL R$ 8.500.000,00
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 21/08/2020, às 14:35, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0013108183 e o código CRC 0E636D4B.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.211477/2020-73 SEI nº 0013108183
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=14685457&inf… 2/2
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 21/08/2020, às 14:35, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.

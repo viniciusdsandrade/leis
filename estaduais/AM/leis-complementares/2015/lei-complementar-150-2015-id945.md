@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 150, de 19 de fevereiro de 2015
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI COMPLEMENTAR Nº 150/2015 de 19/02/2015
 
 Ementa: CRIA os cargos que especifica, pertencentes ao quadro funcional do Ministério Público do Estado do Amazonas, e dá outras providências. (Reproduzida por ter sido incorretamente publicada com epígrafe de Lei Complementar n. 152, no D.O.E. Edição n. 32.983 de 13.2.15)
@@ -36,5 +34,3 @@ IV - estará condicionada a efetiva designação de novos Promotores para preenc
 **Art. 3.º** O desrespeito aos procedimentos previstos neste Diploma ensejará a apuração e a propositura das medidas cabíveis contra o ordenador da despesa infundada ou temerária, sem prejuízo do direito à representação para a destituição do cargo, perante o Colégio de Procuradores de Justiça ou à Assembleia Legislativa do Estado, nos termos e fins designados em lei.
 
 **Art.4.º** Esta Lei entra em vigor na data de sua publicação, revogando-se as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

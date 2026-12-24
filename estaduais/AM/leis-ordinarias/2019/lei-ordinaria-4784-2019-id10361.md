@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.784, de 18 de janeiro de 2019
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.784, DE 18 DE JANEIRO DE 2019.
 
 DISPÕE sobre medidas de prevenção e combate ao abuso sexual de mulheres nos meios de transportes coletivo do Estado do Amazonas, e dá outras providências.
@@ -38,5 +36,3 @@ DECRETA:
 **Art. 5.º** As multas provenientes do não cumprimento desta Lei serão destinadas a Rede de Atenção em Defesa dos Direitos da Mulher - coordenada pela Secretaria de Estado da Assistência Social e Cidadania (SEAS).
 
 **Art. 6.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444 www.ale.am.gov.br

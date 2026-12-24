@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 2.534, de 11 de agosto de 2011
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N.2.534 , DE 11 DE AGOSTO DE 2011.
 
 Declara de utilidade pública a Associação de Assistência Social e Profissionalizante Unida em Cristo, com sede no Município de Ariquemes.

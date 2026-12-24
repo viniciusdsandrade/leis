@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 2.037, de 10 de março de 2009
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 2037 . DE 10 DE MARÇO DE 2009.
 
 Altera e acrescenta dispositivo à Lei n° 1.065. de 18 de abril de 2002.

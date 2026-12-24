@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.013, de 24 de dezembro de 2025
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 8.013, DE 24 DE DEZEMBRO DE 2025.
 
 ACRESCENTA o inciso VII ao § 2º do artigo 43-A da Lei nº 2.826, de 29 de setembro de 2003, que regulamenta a Política Estadual de Incentivos Fiscais e Extrafiscais nos Termos da Constituição do Estado e dá outras providências.
@@ -32,5 +30,3 @@ VII – saúde no interior do Estado, por Transferências Fundo a Fundo.”
 **Art. 2º** Fica o Poder Executivo autorizado a expedir normas regulamentares para a execução desta Lei.
 
 **Art. 3º** Esta Lei entra em vigor a partir de 1º de janeiro de 2026.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

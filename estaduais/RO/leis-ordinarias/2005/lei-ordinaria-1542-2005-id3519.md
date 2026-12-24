@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.542, de 22 de novembro de 2005
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 1542, DE 22 DE NOVEMBRO DE 2005.
 
 Declara de utilidade pública o Instituto de Assistência ao Menor de Ji-Paraná.

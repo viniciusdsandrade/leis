@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.474, de 14 de julho de 2026
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 Lei nº 8.474, DE 14 DE JULHO DE 2026.
 
 ALTERA, na forma que especifica, a Lei nº 4.679, de 5 de novembro de 2018, que institui o Estatuto da Pessoa com Câncer no Estado do Amazonas.
@@ -42,5 +40,3 @@ V – capacitação contínua dos profissionais de saúde que atuam no interior 
 VI – priorização de regiões com maior vulnerabilidade social e maior dificuldade de acesso aos serviços especializados.” (NR)
 
 **Art. 2º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

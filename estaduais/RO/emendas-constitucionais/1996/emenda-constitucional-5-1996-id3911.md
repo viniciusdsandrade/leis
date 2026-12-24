@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 · Aulor D~e:..~~ Bffj.~.$.T.P.! . .. !t 1..03./ l~.qk. : D.O. n°.?~~}ú~
 
-ESTADO DE RONDONIA ASSEMBLÉIA LEGISLATIVA
-
 EMENDA CONSTITUCIONAL N° 05
 
 Dá nova redação a dispositivo do artigo 28 da Constituição Estadual.

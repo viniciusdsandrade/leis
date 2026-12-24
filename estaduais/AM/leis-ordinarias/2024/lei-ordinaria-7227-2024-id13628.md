@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.227, de 13 de dezembro de 2024
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.227, DE 13 DE DEZEMBRO DE 2024.
 
 DISPÕE sobre medidas de ensino remoto às estudantes universitárias gestantes e lactantes.
@@ -33,5 +31,3 @@ LEI:
 **Art. 3º** O Poder Executivo poderá regulamentar esta Lei, estabelecendo as normas necessárias ao seu fiel cumprimento.
 
 **Art. 4º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

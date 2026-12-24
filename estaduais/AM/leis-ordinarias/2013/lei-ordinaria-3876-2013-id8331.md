@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.876, de 15 de abril de 2013
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3876 de 15/04/2013
 
 AUTORIZA o Estado do Amazonas a ceder à Associação dos Defensores Públicos do Estado do Amazonas a área que especifica.
@@ -32,5 +30,3 @@ IV - OESTE - Com diversos moradores, por duas linhas entre os pontos P-17/P-18/P
 **Art. 2.º** O imóvel descrito no artigo anterior destina-se à realização de atividades de interesse social, relacionadas à Assistência Jurídica e Gratuita de hipossuficientes.
 
 **Art. 3.o** Esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

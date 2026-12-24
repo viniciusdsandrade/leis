@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 430, de 21 de fevereiro de 2008
 
-PODER LEGISLATIVO
-
 RESOLUÇÃO LEGISLATIVA Nº 430/2008 de 21/02/2008
 
 Ementa: REGULAMENTA na forma dos artigos 12 a 16 da Lei nº 3.013, de 14 de dezembro de 2005, a avaliação do desempenho funcional dos servidores da Assembléia Legislativa do Estado do Amazonas. Reproduzida no D. Of. nº 31.295 de 03 de março de 2008.

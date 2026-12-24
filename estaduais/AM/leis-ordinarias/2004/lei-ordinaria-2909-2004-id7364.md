@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.909, de 15 de julho de 2004
 
-PODER LEGISLATIVO
-
 LEI Nº 2909 de 15/07/2004
 
 FICA o Poder Executivo autorizado a instituir, no âmbito da Rede Estadual de Ensino do Estado do Amazonas, “o Programa de Apoio à Mãe Estudante”.

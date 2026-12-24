@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 311, de 05 de fevereiro de 2016
 
-PODER LEGISLATIVO
-
 LEI PROMULGADA Nº 311 de 05/02/2016
 
 ALTERA a redação do caput do artigo 1.º e seus §§ 1.º e 2.º, e do caput do artigo 2.º, e do artigo 3.º e seus §§1.º, 2.º, 4.º e 5.º aditando-se os §§6.º e 7.º ao artigo 3.º, modifica e renumera o parágrafo único do artigo 4.º, aditando-se o §2.º no mesmo artigo, e alterando o caput do artigo 5.º da Lei n. 3.076, de 1.º de agosto de 2006.

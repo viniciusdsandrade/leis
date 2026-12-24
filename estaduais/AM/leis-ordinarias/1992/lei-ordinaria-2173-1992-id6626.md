@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.173, de 15 de dezembro de 1992
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2173 de 15/12/1992
 
 AUTORIZA o Chefe do Poder Executivo a Abrir crédito especial no valor de Cr$ 139.935.000,00 (cento e trinta e nove milhões e novecentos e trinta e cinco mil cruzeiros)
@@ -28,5 +26,3 @@ AUTORIZA o Chefe do Poder Executivo a Abrir crédito especial no valor de Cr$ 13
 **Art. 2º** - O crédito de que trata o artigo anterior será compensado com Cr$ 115.335.000,00 à conta do Excesso de Arrecadação da fonte -00- Recursos Ordinários a se verificar no decorrer do presente exercício financeiro e Cr$ 24.600.000,00 à conta da Fonte -00- Recursos Ordinários, mediante anulação das dotações abaixo discriminados, vinculados a seguinte Programação: 04100 - Tribunal de Justiça 0204013.4027 - Manutenção do Tribunal do Júri 4120 - Equipamentos e Material Permanente -00- Cr$ 17.000.000,00 05100 - Corregedoria Geral de Justiça 0204014.4030 - Manutenção da Corregedoria Geral de Justiça 4120 - Equipamentos e Material Permanente -00- Cr$ 7.600.000,00
 
 **Art. 3º** - Esta Lei entrará em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

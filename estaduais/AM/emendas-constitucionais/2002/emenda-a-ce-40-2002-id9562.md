@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Emenda a CE nº 40, de 12 de dezembro de 2002
 
-PODER LEGISLATIVO
-
 EMENDA A CE Nº 40 de 12/12/2002
 
 MODIFICA os artigos 28, 105, 153, 217 e 220, e acrescenta os artigos 288 e 289 da Constituição do Estado do Amazonas.

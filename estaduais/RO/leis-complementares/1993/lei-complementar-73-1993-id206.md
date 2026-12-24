@@ -19,8 +19,6 @@ baixado_em: 2026-10-13
 
 ••\* -
 
-GOVERNADORIA
-
 LEI COMPLEMENTAR NQ 73 , DE 17 DE MARÇO DE 1993.
 
 Dispõe sobre a Lei Complementar n° 42, de 19 de março de 1991.

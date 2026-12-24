@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 34, de 17 de agosto de 2004
 
-PODER LEGISLATIVO
-
 LEI COMPLEMENTAR Nº 34/2004 de 17/08/2004
 
 Ementa: ALTERA a Lei n.º 1.639, de 30 de dezembro de 1983 (Lei Orgânica da Procuradoria Geral do Estado), e dá outras providências.

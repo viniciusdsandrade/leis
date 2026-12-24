@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° DE 13 DE 426. JULHO DE 1992. Altera o inciso II, do art. 23, da Lei n° 135, de 23 de outu bro de 1986.
 
 O GOVERNADOR DO ESTADO DE RONDONIA, fa go saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:

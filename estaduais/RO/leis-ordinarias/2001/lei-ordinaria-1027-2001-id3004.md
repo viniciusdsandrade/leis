@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.027, de 20 de dezembro de 2001
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEIN0 1027 ,DE 20 DE DEZEMBRO DE 2001.
 
 Cria o Programa de Incentivo à Formação de Bombeiros Voluntários.

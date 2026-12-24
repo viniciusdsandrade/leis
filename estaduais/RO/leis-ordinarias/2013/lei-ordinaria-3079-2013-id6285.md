@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 3.079, de 04 de junho de 2013
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEIN. 3.079, DE 04 DE JUNHO DE 2013.
 
 Altera dispositivos da Lei n. 2.996, de 15 de março de 2013.

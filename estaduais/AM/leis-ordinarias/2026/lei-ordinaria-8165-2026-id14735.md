@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.165, de 10 de abril de 2026
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 8.165, DE 10 DE ABRIL DE 2026.
 
 ESTABELECE diretrizes para a adoção de medidas preventivas no combate à fome, durante os períodos de estiagem e cheia dos rios no Estado do Amazonas.
@@ -44,5 +42,3 @@ II – a criação de estoques reguladores de alimentos, água potável, medicam
 **Art. 5º** As despesas com a execução desta Lei correrão por conta das dotações orçamentárias próprias.
 
 **Art. 6º** Esta Lei entra em vigor após decorridos 30 (trinta) dias de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

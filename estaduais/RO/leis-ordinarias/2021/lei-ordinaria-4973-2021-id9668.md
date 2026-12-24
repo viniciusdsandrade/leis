@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 78 Disponibilização: 16/04/2021 Publicação: 15/04/2021
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 4.973, DE 15 DE ABRIL DE 2021.
 
 Autoriza o Poder Executivo a abrir Crédito Adicional Suplementar por Anulação, até o valor de R$ 17.250.000,00, em favor da Unidade Orçamentária Secretaria de Estado da Justiça - SEJUS.
@@ -41,18 +39,10 @@ DO PLANEJAMENTO,
 
 ORÇAMENTO E GESTÃO - SEPOG ASSEGURAR A MANUTENÇÃO 13.001.04.122.1015.2087 339039 0213 17.250.000,00 ADMINISTRATIVA DA UNIDADE
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=19390006&in… 1/2
-
 ## ANEXO II
 
 CRÉDITO ADICIONAL SUPLEMENTAR POR ANULAÇÃO SUPLEMENTA
 
 DA JUSTIÇA - SEJUS FORNECER ALIMENTAÇÃO PARA 21.001.14.421.2102.2893 339030 0213 17.250.000,00 POPULAÇÃO CARCERÁRIA
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 15/04/2021, às 15:49, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0017378946 e o código CRC 8F526F99.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.111395/2021-19 SEI nº 0017378946
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=19390006&in… 2/2
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 15/04/2021, às 15:49, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.

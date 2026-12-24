@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N. 3.312 DE 20 DE DEZEMBRO DE 2013 . Dispõe sobre a alteração dos Anexos 1 e II, que trata o artigo 3° da Lei n° 2.623, de 04 de novembro de 2011 - Plano Plurianual para o período de 2012-2015.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:

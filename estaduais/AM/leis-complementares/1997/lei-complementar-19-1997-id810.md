@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 19, de 29 de dezembro de 1997
 
-PODER LEGISLATIVO
-
 LEI COMPLEMENTAR Nº 19/1997 de 29/12/1997
 
 Ementa: INSTITUI o Código Tributário do Estado do Amazonas e dá outras providências.

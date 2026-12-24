@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 101, de 14 de dezembro de 2011
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI PROMULGADA Nº 101 de 14/12/2011
 
 DISPÕE sobre a divulgação do direito à gratuidade de serviços bancários considerados essenciais na forma do art. 2º da Resolução do Conselho Monetário Nacional n. 3.518, de 6 de dezembro de 2007, no âmbito das repartições públicas estaduais do Amazonas.
@@ -32,5 +30,3 @@ LEI PROMULGADA:
 **Art. 3º** - O Poder Executivo regulamentará esta lei no prazo de 60 (sessenta) dias contados da data de sua publicação.
 
 **Art. 4º** - Esta lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

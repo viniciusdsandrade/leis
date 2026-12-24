@@ -36,5 +36,3 @@ RESOLUÇÃO LEGISLATIVA:
 **Art. 6º** - O saldo remanescente do exercício de 2009 referente a quota transporte do exercício parlamentar poderá ser utilizado até o término da 16ª legislatura, devendo sua utilização seguir as regras do que determina a Resolução Legislativa nº 460, de 20 de outubro de 2009.
 
 **Art. 7º** - Revogadas as disposições em contrário esta Resolução entrará em vigor a partir de 02 de janeiro de 2010.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

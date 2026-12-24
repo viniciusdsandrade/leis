@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.022, de 02 de abril de 2014
 
-PODER LEGISLATIVO
-
 LEI Nº 4022 de 02/04/2014
 
 OBRIGA as empresas que produzem e distribuem embalagens de politereftalato de etileno (PET) ou plásticas em geral e as que utilizam essas embalagens na comercialização de seus produtos, no Estado, a estruturar e implementar, em conjunto, sistema de coleta e destinação final ambientalmente adequada as mesmas, e dá outras providências.

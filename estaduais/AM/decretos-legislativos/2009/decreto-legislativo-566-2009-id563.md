@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 566, de 02 de abril de 2009
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO Nº 566 de 02/04/2009
 
 Ementa:
@@ -36,5 +34,3 @@ Membro Suplente Éden Albuquerque da Silva - Presidente David Farias Soledade El
 CONSELHO FISCAL Membro Suplente Maria da Paz Nunes - Presidente Elcimar Caldas da Motta João Pereira Campus Maria do Perpétuo Socorro Lins da Silva José Marcelo de Castro Lima Filho Armando Ennes do Valle Junior
 
 **Art. 2º** - Este Decreto Legislativo entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

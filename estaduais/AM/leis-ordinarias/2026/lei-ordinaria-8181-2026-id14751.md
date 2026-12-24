@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.181, de 10 de abril de 2026
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 8.181, DE 10 DE ABRIL DE 2026.
 
 DISPÕE sobre o direito de ingresso de pais e responsáveis legais de crianças com diabetes mellitus em instituições de ensino públicas e privadas para fins de acompanhamento das suas necessidades de saúde.
@@ -38,5 +36,3 @@ IV – demais necessidades específicas comprovadas por laudo médico.
 **Art. 3º** Os responsáveis das crianças com diabetes mellitus deverão apresentar à instituição de ensino laudo médico comprobatório da condição de saúde e da necessidade de acompanhamento e cuidados especializados.
 
 **Art. 4º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

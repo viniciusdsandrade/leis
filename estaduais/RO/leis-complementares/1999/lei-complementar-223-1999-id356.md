@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 223, de 28 de dezembro de 1999
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI COMPLEMENTAR N° 223 , DE 28 DE DEZEMBRO DE 1999.
 
 Cria o Fundo de Aval do Estado de Rondônia.

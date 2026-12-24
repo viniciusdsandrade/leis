@@ -15,8 +15,6 @@ baixado_em: 2026-10-15
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DO PIAUÍ ASSEMBLEIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 503 DE 17 DE JULHO DE 2018 Dispõe sobre a concessão da Medalha do Merito Legislotivo ao Senhor General de Exército Artur Costa Moura, por relevantes serviços prestados ao Estado do Piauí.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUI Faço saber que a Assembleia Legislativa do Estado do Piauí, nos termos da Resolução n° 175, de 04 de dezembro de 1991, aprovou e eu, promulgo o seguinte

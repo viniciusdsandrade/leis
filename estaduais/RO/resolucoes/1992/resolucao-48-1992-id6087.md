@@ -15,8 +15,6 @@ baixado_em: 2026-10-15
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE RONDÔNIA
-
 Resolução nQ 048-A
 
 Ajusta o vencimento básico e gra tificação de representação dos T Procuradores e Consultores Técni cos Legislativo da Assembléia Le gislativa do Estado.

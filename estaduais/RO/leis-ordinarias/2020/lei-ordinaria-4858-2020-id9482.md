@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 179 Disponibilização: 14/09/2020 Publicação: 14/09/2020
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 4.858, DE 11 DE SETEMBRO DE 2020.
 
 Altera, acresce e revoga dispositivos da Lei n° 1.052, de 19 de fevereiro de 2002 e dá outras providências.
@@ -62,8 +60,6 @@ II - de Técnico Tributário: 540 (quinhentas e quarenta) vagas.
 ..............................................................................................................................................................................................
 
 **Art. 10.** As progressões das Referências 2 e 3, bem como todas as demais referências, ocorrerão a cada 2 (dois) anos, observando-se os critérios de antiguidade e merecimento, desde que, no período aquisitivo, o servidor não tenha sofrido qualquer pena de suspensão e/ou nota aquém da mínima necessária no Boletim de Avaliação respeitadas as vagas existentes em cada classe.
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=14959480&in… 1/8
 
 **§ 1°.** Deverá ser criada Comissão de avaliação, nomeada pelo Secretário de Estado de Finanças para avaliação comportamental e de eficiência dos servidores.
 
@@ -124,8 +120,6 @@ AUDITOR FISCAL DE TRIBUTOS ESTADUAIS
 1,30 Referência 8
 
 1,35 Referência 9
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=14959480&in… 2/8
 
 1,40 Referência 10
 
@@ -193,7 +187,7 @@ AUXILIAR DE SERVIÇOS FISCAIS
 
 1,50 Referência 12
 
-ANEXO II TABELA I GRUPO OCUPACIONAL: Tributação, Arrecadação e Fiscalização TAF-400 Cargo Auditor Fiscal de Tributos Estaduais TAF-40l https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=14959480&in… 3/8
+ANEXO II TABELA I GRUPO OCUPACIONAL: Tributação, Arrecadação e Fiscalização TAF-400 Cargo Auditor Fiscal de Tributos Estaduais TAF-40l
 
 Referência Salário Base
 
@@ -259,8 +253,6 @@ Referência 12 477,54
 
 **Art. 39-B.** A Gratificação de Atividade tributária é vantagem permanente devida aos Auditores Fiscais de Tributos Estaduais, Técnicos Tributários e Auxiliar de Serviços Fiscais pelas atividades executadas dentro das atribuições previstas para cada cargo autônomo da carreira de Tributação, Arrecadação e Fiscalização - TAF.
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=14959480&in… 4/8
-
 **§ 1°.** A Gratificação de Atividade Tributária dos Auditores Fiscais de Tributos Estaduais, Técnicos Tributários e Auxiliares de Serviços Fiscais, fixadas nesta Lei, corresponderá ao valor dos pontos obtidos no mês, até o limite máximo de:
 
 I - aos Auditores Fiscais de Tributos Estaduais, 3.600 (três mil e seiscentos) pontos;
@@ -306,8 +298,6 @@ III - imposto sobre operações relativas à circulação de mercadorias e sobre
 **§ 4°.** O valor do Prêmio de Produtividade não integrará o vencimento básico, não servirá de base de cálculo para adicionais, gratificações ou qualquer outra vantagem pecuniária e não constituirá base de cálculo de contribuição previdenciária.
 
 **§ 5°.** O valor do Prêmio de Produtividade corresponderá à multiplicação dos pontos auferidos pela meta constante no Anexo III, com o índice da Referência 12 de cada cargo previsto no Anexo I, multiplicado por 0,08 (oito centésimos) da Unidade Padrão Fiscal do Estado de Rondônia - UPF/RO.
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=14959480&in… 5/8
 
 **§ 6°.** A quantidade de pontos prevista no Anexo III poderá ser fracionada em razão do cumprimento de fração da meta, na forma estabelecida em ato do Poder Executivo.
 
@@ -363,8 +353,6 @@ II - para o ano de 2021, 0,90 (noventa centésimos); e
 
 III - para o ano de 2022, 0,95 (noventa e cinco centésimos).
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=14959480&in… 6/8
-
 **§ 1°.** A implementação de cada escalonamento anual previsto nos incisos do caput, somente ocorrerá caso o aumento da arrecadação dos tributos administrados pela CRE seja superior a soma da variação do IPCA e do PIB nacional, ou outro índice que vierem a substitui-los, em relação ao ano imediatamente anterior, acompanhado pelo comitê estipulado no § 2° do artigo 39-C da Lei n° 1.052, de 2002.
 
 **§ 2°.** Na hipótese da não ocorrência da variação prevista no § 1°, o escalonamento será implementado progressivamente nos anos seguintes até atingir o fator previsto no inciso III do caput.
@@ -413,8 +401,6 @@ REFERÊNCIA 2020 2021 2022
 
 11 47,73% 41,82% 30,91%
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=14959480&in… 7/8
-
 12 45,00% 40,00% 30,00%
 
 TÉCNICO TRIBUTÁRIO E AUXILIAR DE SERVIÇOS FISCAIS TABELA II - PRÊMIO DE PRODUTIVIDADE REDUZIDO 2020 A 2022
@@ -445,10 +431,4 @@ REFERÊNCIA 2020 2021 2022
 
 12 40,00% 30,00% 20,00%
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 11/09/2020, às 19:18, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0013360262 e o código CRC E274A77A.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0030.514245/2019-81 SEI nº 0013360262
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=14959480&in… 8/8
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 11/09/2020, às 19:18, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.

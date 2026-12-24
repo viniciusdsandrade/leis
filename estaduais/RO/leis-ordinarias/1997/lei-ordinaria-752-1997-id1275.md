@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 -
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 752 , DE 01 DE dezembro DE 1997
 
 Autoriza a contratação de pessoal em caráter excepcional, por tempo determinado, atendendo necessidades inadiáveis e temporárias de excepcional interesse público, no âmbito da Secretaria de Estado da Saúde, para exercício junto à Unidade Mista de Saúde JOÃO DE SOUZA BARBOSA, na localidade de Extrema, Município de Porto Velho.

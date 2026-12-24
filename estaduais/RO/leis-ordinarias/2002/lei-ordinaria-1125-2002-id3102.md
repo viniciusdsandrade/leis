@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ASSEMBLEIA LEGISLATIVA
-
 LEI N° 1125, DE 26 DE NOVEMBRO DE 2002. Matéria vetada pelo Governador do Estado e mantido o texto pela Assembléia Legislativa, do Projeto de Lei que "Dispõe sobre a criação e instalação do Centro Estadual de Prevenção e Tratamento da Obesidade - CEPTO". A Assembléia Legislativa do Estado de Rondônia manteve, e eu, Natanael Silva, Presidente da Assembléia Legislativa, nos termos do § 7° do Art. 42 da Constituição Estadual, promulgo a seguinte Lei:
 
 **Art. 1°** Fica o Poder Executivo autorizado a criar e instalar o Centro Estadual de Prevenção e Tratamento da Obesidade - CEPTO, com a finalidade de prevenir e tratar as doenças decorrentes da obesida- de.

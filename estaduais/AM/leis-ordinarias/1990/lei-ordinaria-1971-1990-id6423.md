@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.971, de 10 de agosto de 1990
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 1971 de 10/08/1990
 
 FIXA a remuneração do Pessoal da Polícia Militar do Estado do Amazonas .
@@ -36,5 +34,3 @@ FIXA a remuneração do Pessoal da Polícia Militar do Estado do Amazonas .
 ## ANEXO
 
 POSTO / GRADUAÇÃO VENCIMENTO (Cr$ 1,00) Coronel Tenente Coronel Major Capitão 1º Tenente 2º Tenente Aspirante Sub-Tenente 1º Sargento 2º Sargento 3º Sargento Cabo Soldado 1 Soldado 2 Soldado 3 Aluno Soldado 99.750 89.775 80.797 72.717 65.445 58.900 53.010 47.709 42.938 38.644 34.779 33.040 29.736 26.762 24.085 21.676
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

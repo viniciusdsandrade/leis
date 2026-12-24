@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 963, de 28 de dezembro de 2000
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 963 , DE 28 DE DEZEMBRO DE 2000.
 
 Cria o Tabelionato de Protesto de Títulos, o Ofício de Registros de Imóveis e o Ofício de Registro de Títulos e Documentos e Civis das Pessoas Jurídicas, na comarca de Nova Brasilância D'Oeste.

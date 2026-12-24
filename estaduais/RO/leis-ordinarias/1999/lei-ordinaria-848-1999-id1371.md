@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° NOVEMBRO DE
 
 , DE 12 DE 1999. Altera a Tabela "Ba, da Lei n° 222, de 25 de janeiro de 1989, alterada pelas Leis n°s 642, de 27 de dezembro de 1995, 701, de 27 de dezembro de 1996 e 766, de 29 de dezembro de 1997.

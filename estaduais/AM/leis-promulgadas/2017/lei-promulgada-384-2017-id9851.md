@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 384, de 22 de junho de 2017
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI PROMULGADA N. 384, DE 22 DE JUNHO DE 2017.
 
 FICA assegurada aos condutores de veículos a possibilidade de protocolo do recurso diretamente pela rede mundial de computadores - internet, e dá outras providências.
@@ -35,5 +33,3 @@ LEI PROMULGADA:
 **Art. 5.º** As despesas decorrentes da execução desta Lei correrão à conta de dotações orçamentárias próprias.
 
 **Art. 6.º** Esta Lei entra em vigor após decorridos 90 (noventa) dias de sua publicação oficial.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444, CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

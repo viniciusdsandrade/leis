@@ -311,4 +311,4 @@ A REDE PRIVADA ASSEGURAR ATENDIMENTO 17.012.10.302.2034.4009 EM SAUDE NAS UNIDAD
 
 HOSPITALARES TOTAL R$ 213.000.000,00 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 05/06/2019, sei! às 17:18, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1° e 2º, do assinatura eletrônica
 
-Decreto n° 21.794, de 5 Abril de 2017. A autenticidade deste documento pode ser conferida no site portal do SEL, informando o código verificador 6200429 e o código CRC 30766BZD. Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0035.185652/2019-26 SEl n° 6200429
+Decreto n° 21.794, de 5 Abril de 2017. código verificador 6200429 e o código CRC 30766BZD. Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0035.185652/2019-26 SEl n° 6200429

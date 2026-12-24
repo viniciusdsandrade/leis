@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 472, de 23 de junho de 1999
 
-PODER LEGISLATIVO
-
 DECRETO LEGISLATIVO Nº 472 de 23/06/1999
 
 Ementa:

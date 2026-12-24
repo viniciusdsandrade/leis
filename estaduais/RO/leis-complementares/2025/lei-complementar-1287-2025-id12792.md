@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 116 Disponibilização: 24/06/2025 Publicação: 24/06/2025
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI COMPLEMENTAR N° 1.287, DE 24 DE JUNHO DE 2025.
 
 Acrescenta dispositivos à Lei Complementar n° 1.193, de 22 de junho de 2023, que “Implanta o Programa Permanente de Regularização Ambiental - PPRA, com o objetivo de promover a regularização ambiental dos imóveis rurais com passivos ambientais relativos às Áreas de Preservação Permanente, de Reserva Legal e de Uso Restrito.”.
@@ -41,11 +39,7 @@ VI - áreas destinadas a cultivo agrícola ou pastagens implantadas e manejadas 
 
 VII - configura o uso consolidado da área:
 
-a) a ocorrência de queimada ou exploração florestal eventual, conforme classificação utilizada pelo Instituto Nacional de Pesquisas Espaciais - INPE, com a existência de edificações,
-
-Lei Complementar N° 1.287, DE 24 DE JUNHO DE 2025 (0061177855) SEI 0005.003367/2025-00 / pg. 1
-
-benfeitorias, ou exercício de atividade agrossilvipastoril, existentes até 22 de julho de 2008;
+a) a ocorrência de queimada ou exploração florestal eventual, conforme classificação utilizada pelo Instituto Nacional de Pesquisas Espaciais - INPE, com a existência de edificações, benfeitorias, ou exercício de atividade agrossilvipastoril, existentes até 22 de julho de 2008;
 
 b) outras estruturas ou benfeitorias destinadas à atividade produtiva rural existente até a data de referência;
 
@@ -87,8 +81,6 @@ XI - a conversão de pastagem natural remanescente em uso pecuário com a finali
 
 **§ 2°** VETADO.” (NR)
 
-Lei Complementar N° 1.287, DE 24 DE JUNHO DE 2025 (0061177855) SEI 0005.003367/2025-00 / pg. 2
-
 **Art. 2°** Esta Lei Complementar entra em vigor na data de sua publicação.
 
 Rondônia, 24 de junho de 2025; 204° da Independência e 137° da República.
@@ -96,9 +88,3 @@ Rondônia, 24 de junho de 2025; 204° da Independência e 137° da República.
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 24/06/2025, às 18:45, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0061177855 e o código CRC 76792B51.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0005.003367/2025-00 SEI nº 0061177855
-
-Lei Complementar N° 1.287, DE 24 DE JUNHO DE 2025 (0061177855) SEI 0005.003367/2025-00 / pg. 3

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.193, de 25 de maio de 2020
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.193, DE 25 DE MAIO DE 2020.
 
 DECLARA como Patrimônio Cultural Imaterial do Estado do Amazonas o Zoológico CIGS.
@@ -28,5 +26,3 @@ DECRETA:
 **Art. 2.º** Cabe ao Poder Executivo a adoção das medidas cabíveis para o registro do bem imaterial, nos termos da legislação pertinente.
 
 **Art. 3.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

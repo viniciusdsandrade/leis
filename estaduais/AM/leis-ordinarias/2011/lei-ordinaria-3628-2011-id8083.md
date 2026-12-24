@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.628, de 27 de junho de 2011
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3628 de 27/06/2011
 
 ESTABELECE regras para a manutenção do fornecimento de serviços pelas Concessionárias de serviços públicos concedidos a quem faz reclamação de erro na cobrança da fatura.
@@ -34,5 +32,3 @@ ESTABELECE regras para a manutenção do fornecimento de serviços pelas Concess
 **Art. 5º** - Em caso de não cumprimento do disposto nesta lei a Concessionária responsável pelo serviço será multada em 50 vezes o valor da fatura reclamada.
 
 **Art. 6º** - Esta lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

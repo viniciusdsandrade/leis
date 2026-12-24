@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.390, de 11 de janeiro de 2021
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.390, DE 11 DE JANEIRO DE 2021.
 
 INSTITUI a Semana Estadual de Combate à Pirataria e à Biopirataria no Estado do Amazonas.
@@ -38,5 +36,3 @@ III – demonstrar à população amazonense as ações realizadas relacionadas 
 **Art. 3.º** Os Poderes Legislativo e Executivo do Estado do Amazonas poderão firmar convênios e parcerias entre si, com a sociedade civil e com instituições de ensino públicas e privadas, a fim de promover os eventos inerentes à Semana Estadual de Combate à Pirataria e à Biopirataria.
 
 **Art. 4.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

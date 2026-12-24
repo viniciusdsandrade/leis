@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.777, de 06 de março de 2024
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.777, DE 6 DE MARÇO DE 2024.
 
 REVOGA a Lei nº 5.888, de 18 de maio de 2022, que DECLARA Patrimônio Cultural Material e Imaterial do Estado do Amazonas, o Santuário onde acontecem as aparições de Nossa Senhora Rainha do Rosário e da Paz no Município de Itapiranga.
@@ -27,5 +25,3 @@ LEI:
 **Art. 1º** Fica revogada a Lei nº 5.888, de 18 de maio de 2022, que DECLARA Patrimônio Cultural Material e Imaterial do Estado do Amazonas, o Santuário onde acontecem as aparições de Nossa Senhora Rainha do Rosário e da Paz no Município de Itapiranga.
 
 **Art. 2º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

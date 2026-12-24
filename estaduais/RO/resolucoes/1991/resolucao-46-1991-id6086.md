@@ -13,10 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução nº 46, de 18 de dezembro de 1991
 
-ESTADO DE RONDÔNIA
-
-ASSEMBLÉIA LEGISLATIVA
-
 Resolução nº 046
 
 Concede "ticket restaurant" aos servidores 'e funcioná rios desta Casa.

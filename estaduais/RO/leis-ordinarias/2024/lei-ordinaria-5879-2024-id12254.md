@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 179 Disponibilização: 23/09/2024 Publicação: 23/09/2024
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.879, DE 23 DE SETEMBRO DE 2024. Altera e revoga dispositivos da Lei n° 3.843, de 27 de junho de 2016.
 
 O VICE-GOVERNADOR, no exercício do cargo de GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -63,8 +61,6 @@ a) possuir idade mínima de 15 (quinze) e máxima de 29 (vinte e nove) anos, nos
 
 ......................................................................................................................................
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=54782107&inf… 1/2
-
 IV - ..............................................................................................................................
 
 a) possuir idade mínima de 15 (quinze) e máxima de 29 (vinte e nove) anos, nos termos do inciso IV do § 2° do art.
@@ -80,9 +76,3 @@ Palácio do Governo do Estado de Rondônia, em 23 de setembro de 2024, 136° da 
 SÉRGIO GONÇALVES DA SILVA Governador em exercício
 
 Documento assinado eletronicamente por Sérgio Gonçalves da Silva, Vice Governador, em 23/09/2024, às 17:19, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0053111807 e o código CRC 0FC8609A.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0032.002663/2023-96 SEI nº 0053111807
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=54782107&inf… 2/2

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.486, de 21 de junho de 2005
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 LEI N° 1486, DE 21 DEJUNHO DE 2005.
 
 Revoga as Leis n° 387, de 09 de abril de 1992, n° 844, de 08 de novembro de 1999 e, n° 1.000, de 27 de junho de 2001, que "Dispõe sobre a regulamentação das atividades dos despachantes no Estado de Rondônia, e dá outras providências".

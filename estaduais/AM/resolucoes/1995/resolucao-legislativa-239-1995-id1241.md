@@ -26,5 +26,3 @@ RESOLUÇÃO LEGISLATIVA :
 **Art. 1º** - Fica doado ao 7º COMANDO AÉREO REGIONAL uma Tela, conforme Processo nº 1235/95-DG.
 
 **Art. 2º** - Revogadas as disposições em contrário, esta Resolução Legislativa entrará em vigor, na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

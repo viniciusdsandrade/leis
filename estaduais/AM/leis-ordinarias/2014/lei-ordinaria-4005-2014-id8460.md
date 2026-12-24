@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.005, de 18 de fevereiro de 2014
 
-PODER LEGISLATIVO
-
 LEI Nº 4005 de 18/02/2014
 
 ALTERA, na forma que especifica, a Lei n. 3.975, de 23 de dezembro de 2013, que “DISPÕE sobre a extinção da Secretaria de Governo - SEGOV e sua absorção pela Casa Civil, e dá outras providências”.

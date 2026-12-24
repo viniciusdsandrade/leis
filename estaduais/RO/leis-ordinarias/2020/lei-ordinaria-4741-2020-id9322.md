@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 80 Disponibilização: 28/04/2020 Publicação: 28/04/2020
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 4.741, DE 27 DE ABRIL DE 2020.
 
 Altera a Lei nº 4.203, de 12 de dezembro de 2017, que criou o Serviço Registro Civil das Pessoas Naturais e Tabelionato de Notas de União Bandeirantes, Município e Comarca de Porto Velho.
@@ -33,12 +31,4 @@ Palácio do Governo do Estado de Rondônia, em 27 de abril de 2020, 132° da Rep
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 27/04/2020, às 20:30, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0011286452 e o código CRC 734FD879.
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=12702503&in… 1/2
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.151578/2020-35 SEI nº 0011286452
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=12702503&in… 2/2
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 27/04/2020, às 20:30, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.

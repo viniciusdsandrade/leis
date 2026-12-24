@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 166 Disponibilização: 03/09/2025 Publicação: 02/09/2025
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI COMPLEMENTAR N° 1.294, DE 2 DE SETEMBRO DE 2025. Altera o caput dos artigos 14 e 16, o parágrafo único e o caput do artigo 17, o caput e o § 2° do artigo 27, as tabelas 02 e 10 do Anexo I-A, as tabelas 01, 05, 07, 09, 15, 17, 18 e 19 do
 
 Anexo II-A, a tabela 01 do Anexo III-A, a tabela 04 do Anexo IV e a tabela do Anexo V, acrescenta o § 3° ao artigo 16, a tabela 12 ao
@@ -37,8 +35,6 @@ Anexo II-A, a tabela 01 do Anexo III-A, a tabela 04 do Anexo IV e a tabela do An
 
 **Parágrafo único.** O Secretário-Geral poderá relotar servidores ocupantes de cargos de assessoramento para desempenhar atividades em outras unidades administrativas ou nos Órgãos de Natureza Política, ainda que nomeados originalmente em unidade diversa, mediante justificativa fundamentada, observadas as atribuições do cargo e o interesse público.
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=66049527&i… 1/12
-
 **Art. 27.** A hora-aula ministrada na Escola do Legislativo será remunerada nos termos estabelecidos nesta Lei Complementar, conforme o valor constante do Anexo V desta Lei Complementar.
 
 **§ 2°** A remuneração da hora-aula será devida aos servidores mencionados no inciso I do § 1° deste artigo apenas pelo período ministrado fora do horário de expediente regular da Casa, observado o disposto em normativas internas, vedado o pagamento, em qualquer hipótese, aos servidores lotados ou formalmente à disposição da Escola do Legislativo.
@@ -54,8 +50,6 @@ TABELA 10 GABINETE DE EMENDAS PARLAMENTARES
 Unidade Política Cargo Código Quant. GABINETE DE EMENDAS Chefe de Gabinete de DAG-01 1 PARLAMENTARES Emendas Parlamentares Subchefe de Gabinete de DAH-01 1
 
 Emendas Parlamentares
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=66049527&i… 2/12
 
 Coordenador de Articulação Municipal de DAG-02-A1 1
 
@@ -73,8 +67,6 @@ TABELA 05 SECRETARIA ADMINISTRATIVA
 
 Unidade Administrativa Cargo Código Quant. Secretário DAS-01 1 Administrativo Secretário DAS-02 1 GABINETE DO SECRETÁRIO Administrativo Adjunto ADMINISTRATIVO Chefe de Gabinete DAS-04- B 1 Assessor de Direção AS 01-07 2 Assessor Especial AE 01-05 7 DEPARTAMENTO DE Diretor de Departamento ELABORAÇÃO DE TERMO DE de Elaboração de Termo DAS-05 1 REFERÊNCIA de Referência
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=66049527&i… 3/12
-
 Assessor de Direção AS 01-07 1
 
 TABELA 07 SECRETARIA DE MODERNIZAÇÃO DA GESTÃO
@@ -85,8 +77,6 @@ TABELA 09 SECRETARIA DE SEGURANÇA INSTITUCIONAL
 
 Unidade Administrativa Cargo Código Quant. Secretário de Segurança DAS-01 1 GABINETE DO Institucional SECRETÁRIO DE Chefe de Gabinete DAS-04-B 1 SEGURANÇA INSTITUCIONAL Assessor de Direção AS 01-07 2 Assessor Especial AE 01-05 5 Secretário Adjunto de GABINETE DO DAS-02 1 Segurança Institucional SECRETÁRIO ADJUNTO DE SEGURANÇA Assessor de Direção AS 01-07 2 INSTITUCIONAL Assessor Especial AE 01-05 3 Diretor de Departamento de DAS-05 1 Polícia Legislativa DEPARTAMENTO DE POLÍCIA LEGISLATIVA Assessor Especial AE 01-05 2 Assessor de Direção AS 01-07 1
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=66049527&i… 4/12
-
 DIVISÃO DE Chefe de Divisão de MONITORAMENTO E Monitoramento e Segurança DAS-06 1 SEGURANÇA Patrimonial PATRIMONIAL Assessor de Direção AS 01-07 1 Chefe de Divisão de DIVISÃO DE Policiamento, Informação e DAS-06 1 POLICIAMENTO, Controle Operacional INFORMAÇÃO E CONTROLE Coordenador Fiscal AS-04 6 OPERACIONAL Assessor de Direção AS 01-07 1
 
 DEPARTAMENTO DE Diretor de Departamento de SEGURANÇA Segurança Legislativa do DAS-05 1 LEGISLATIVA DO Interior INTERIOR Assessor de Direção AS 01-07 1 Superintendente de Assuntos DAS-02 1 Estratégicos SUPERINTENDÊNCIA DE ASSUNTOS Superintendente de Assuntos DAS-03 1 ESTRATÉGICOS Estratégicos Adjunto Assessor de Direção AS 01-07 1
@@ -96,8 +86,6 @@ TABELA 15 SECRETARIA DE FINANÇAS
 Unidade Administrativa Cargo Código Quant. Secretário de Finanças DAS-01 1 GABINETE DO SECRETÁRIO Secretário de Finanças DAS-02 1 DE FINANÇAS Adjunto Assessor Especial AE 01-05 4 Gerente Financeiro DAS-04 1
 
 GERÊNCIA Subgerente Financeiro DAS-04-A 1 FINANCEIRA Assessor Especial AE 01-05 2 Assessor de Direção AS 01-07 4 Chefe de Divisão de DIVISÃO DE EXECUÇÃO DAS-06 1 Execução Financeira FINANCEIRA Assessor de Direção AS 01-07 1 Chefe de Divisão de DIVISÃO DE CONTROLE DE DAS-06 1 Controle de Diárias DIÁRIAS Assessor de Direção AS 01-07 1 DIVISÃO DE EXECUÇÃO Chefe de Divisão de FINANCEIRA DE DESPESA Execução Financeira de DAS-06 1 COM PESSOAL Despesa com Pessoal
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=66049527&i… 5/12
 
 Assessor de Direção AS 01-07 2
 
@@ -111,15 +99,11 @@ Unidade Administrativa Cargo Código Quant. Superintendente de DAS-02 1 Comunica
 
 GABINETE DO Superintendente de SUPERINTENDENTE DE Comunicação Social DAS-03 1 COMUNICAÇÃO SOCIAL Adjunto Assessor de Direção AS 01-07 4 Assessor Especial AE 01-05 8 Chefe de Divisão de DAS-06 1 DIVISÃO DE JORNALISMO Jornalismo Assessor de Direção AS 01-07 1
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=66049527&i… 6/12
-
 Chefe de Divisão de DIVISÃO DE PUBLICIDADE E Publicidade e DAS-06 1 PROPAGANDA Propaganda Assessor de Direção AS 01-07 1 Chefe de Divisão de DAS-06 1 DIVISÃO DE FOTOGRAFIA Fotografia Assessor de Direção AS 01-07 1 Chefe de Divisão de DAS-06 1 DIVISÃO DE MÍDIA ELETRÔNICA Mídia Eletrônica Assessor de Direção AS 01-07 1 Chefe de Divisão de DAS-06 1 DIVISÃO DE REDES SOCIAIS Redes Sociais Assessor de Direção AS 01-07 1 Gerente de Rádio e DAS-04 1 Imagem GERÊNCIA DE RÁDIO E IMAGEM Subgerente de Rádio DAS-04-A 1 e Imagem Assessor de Direção AS 01-07 3 Diretor de Rádio e DAS-05 1 TV DEPARTAMENTO DE RÁDIO E TV Assessor de Direção AS 01-07 3 Assessor Especial AE 01-05 6 Chefe de Divisão de DIVISÃO DE ÁUDIO E VÍDEO DAS-06 1 Áudio e Vídeo
 
 TABELA 19 COORDENAÇÃO-GERAL DE CERIMONIAL
 
 Unidade Administrativa Cargo Código Quant. Coordenador-Geral de DAS-04- B 1 Cerimonial COORDENAÇÃO- GERAL DE Assessor de Direção AS 01-07 1 CERIMONIAL Assessor Especial AE 01-05 6 Chefe de Divisão de DIVISÃO DE SESSÕES Sessões Solenes e DAS-06 1 SOLENES E ESPECIAIS Especiais Assessor de Direção AS 01-07 1 Chefe de Divisão do DAS-06 1 DIVISÃO DE CORAL Coral Assessor de Direção AS 01-07 1
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=66049527&i… 7/12
 
 Chefe de Divisão de DIVISÃO DE EVENTOS E DAS-06 1 Eventos e Agendas AGENDA Assessor de Direção AS 01-07 1 Chefe de Divisão de DAS-06 1 DIVISÃO DE RECEPÇÃO Recepção Assessor de Direção AS 01-07 1 Chefe de Divisão de DIVISÃO DE LÍNGUAS Línguas Estrangeiras e DAS-06 1 ESTRANGEIRAS E ESPECIAIS Especiais Assessor de Direção AS 01-07 1 Chefe de Divisão de DAS-06 1 DIVISÃO DE MEMORIAL Memorial Assessor de Direção AS 01-07 1
 
@@ -131,8 +115,6 @@ TABELA 01 REMUNERAÇÃO DE CARGOS DE DIREÇÃO, CHEFIA E ASSESSORAMENTO SUPERIOR
 
 ESTRUTURA REMUNERATÓRIA DE CARGOS DE PROVIMENTO EM COMISSÃO DE LIVRE NOMEAÇÃO E EXONERAÇÃO DE NATUREZA ADMINISTRATIVA
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=66049527&i… 8/12
-
 TABELA 04 CLASSIFICAÇÃO E CRITÉRIOS DE CONCESSÃO DE FUNÇÕES GRATIFICADAS (FGs)
 
 Descrição da Código Critérios de Concessão Valor Quant. Função 100% do Nomeação para o Função de Direção valor do Vinculada FG-1 exercício de cargo de ou Chefia cargo em ao cargo direção ou chefia. comissão Nomeação para o 90% do valor Função de Vinculada FG-2 exercício de cargo de do cargo em Assessoramento ao cargo assessoramento. comissão Nível superior; experiência mínima de 5 anos no setor público ou privado na área de Função Técnica de FG-3 atuação; R$ 3.000,00 20 Alta Complexidade atuação em projetos estratégicos, normativos ou tecnológicos de alta relevância. Nível superior ou técnico especializado; experiência mínima de 3 Função Técnica de anos na área de atuação; FG-4 Média R$ 2.000,00 40 atuação em atividades Complexidade operacionais estratégicas, suporte técnico ou planejamento. Nível fundamental, médio ou superior; experiência mínima de 2 Função Técnica de anos em funções FG-5 Baixa correlatas; R$ 1.500,00 60 Complexidade atuação em atividades de suporte administrativo ou técnico de menor complexidade.
@@ -142,8 +124,6 @@ ANEXO V HORA-AULA
 Descrição Valor (R$)
 
 HORA-AULA 150,00 ” (NR)
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=66049527&i… 9/12
 
 **Art. 2°** Ficam acrescentados o § 3° ao artigo 16, a tabela 12 do Anexo I-A e o item IX-C ao
 
@@ -168,8 +148,6 @@ A Procuradoria Especial da Mulher da Assembleia Legislativa do Estado de Rondôn
 I - receber, examinar e encaminhar, aos órgãos competentes, denúncias de violência e discriminação contra a mulher;
 
 II - fiscalizar e acompanhar a execução de programas do Governo Federal e Estadual voltados à promoção da igualdade de gênero e implementação de campanhas educativas e antidiscriminatórias;
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=66049527&… 10/12
 
 III - cooperar com organismos nacionais e internacionais, públicos e privados, voltados à implementação de políticas de proteção e promoção da mulher;
 
@@ -211,12 +189,4 @@ Rondônia, 2 de setembro de 2025; 204° da Independência e 137° da República.
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=66049527&… 11/12
-
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 02/09/2025, às 17:56, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0063802631 e o código CRC 968F74BA.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0005.005508/2025-11 SEI nº 0063802631
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=66049527&… 12/12

@@ -27,12 +27,6 @@ DECRETO LEGISLATIVO
 
 **Art. 3º** Este Decreto entra em vigor na data de sua publicação PALÁCIO PETRÔNIO PORTELLA, em Teresina (PI), 11 de fevereiro de 2025.
 
-código verificador 016648848 e o código CRC 725AA61F.
-
-SEI nº 016648848
-
-SEGOV\_Proposição SEGOV-PI/GAB/PROTO-ALEPI 016648848 SEI 00010.001858/2025-39 / pg. 1
-
 EXPEDIENTE 2025/SEGOV-PI/GAB/PROTO-ALEPI Teresina/PI, 14 de fevereiro
 
 OFÍCIO PRES. SGM Nº 019/2025
@@ -48,11 +42,3 @@ Tenho a satisfação de comunicar a Vossa Excelência, que acolhendo proposiçã
 Assim, a fim de que possa o Cerimonial desta Casa Legislativa agendar a solenidade de entrega do respectivo documento, solicito se digne de informar a esta Assembleia Legislativa, a data em que, a seu critério, poderá receber aquela homenagem.
 
 Atenciosamente
-
-SEGOV\_Expediente SEGOV-PI/GAB/PROTO-ALEPI 016659114 SEI 00010.001858/2025-39 / pg. 2
-
-código verificador 016659114 e o código CRC 8C92A729.
-
-SEI nº 016659114
-
-SEGOV\_Expediente SEGOV-PI/GAB/PROTO-ALEPI 016659114 SEI 00010.001858/2025-39 / pg. 3

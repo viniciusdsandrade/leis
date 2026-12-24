@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 LEI COMPLEMENTAR NO 121 DE 28 DE NOVEMBRO DE 1994
 
 Matéria vetada pelo Governador do Estado e man tida pela Assembléia Legislativa, do Projeto de Lei Complemen tar que "Estende os benefícios da Lei Complementar nQ 67, dê 09 de dezembro de 1992, alterada pela Lei Complementar nQ 91, de 03 de novembro de 1993, no que se refere a Gratificação de Produtividade^Fiscal, aos servidores lotados nos setores que menciona, e dá outras providências".

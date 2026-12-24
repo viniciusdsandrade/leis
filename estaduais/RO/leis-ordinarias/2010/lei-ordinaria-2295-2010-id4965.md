@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 2.295, de 06 de maio de 2010
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 2295, DE 6 DE MAIO DE 2010.
 
 Denomina Juventina Brasil Cahulla, a Unidade Mista de Saúde do Município de São Francisco do Guaporé.

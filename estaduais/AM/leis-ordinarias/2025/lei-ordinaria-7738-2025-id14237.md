@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.738, de 21 de agosto de 2025
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.738, DE 21 DE AGOSTO DE 2025.
 
 ASSEGURA ao consumidor do Estado do Amazonas, o direito de retirar encomendas, em centros de logísticas ou distribuição, nos casos de tentativas frustradas de entrega.
@@ -50,5 +48,3 @@ IV – documentos necessários para retirada.
 **Art. 4º** O descumprimento das disposições desta Lei sujeitará o infrator às sanções previstas no Código de Defesa do Consumidor e demais normas aplicáveis.
 
 **Art. 5º** Esta Lei entra em vigor da data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

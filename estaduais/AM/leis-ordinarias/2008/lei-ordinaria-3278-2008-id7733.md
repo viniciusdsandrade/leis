@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.278, de 21 de julho de 2008
 
-PODER LEGISLATIVO
-
 LEI Nº 3278 de 21/07/2008
 
 INSTITUI o regime disciplinar dos servidores do Sistema de Segurança Pública do Estado do Amazonas, revoga dispositivos da Lei nº. 2.271, de 10 de janeiro de 1994, unifica procedimentos aplicáveis à Polícia Civil e ao Departamento de Trânsito, assimila as regras de procedimentos disciplinares na Polícia Militar e no Corpo de Bombeiros Militar e dá outras providências.

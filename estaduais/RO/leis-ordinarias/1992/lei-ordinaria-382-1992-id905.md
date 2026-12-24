@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE RONDÔNIA
-
-ASSEMBLÉIA LEGISLATIVA
-
 LEI NQ 382, DE 23 DE MARÇO DE 1992.
 
 Matéria vetada pelo Governador do Estado e man tida pela Assembléia Legislativa, do Projeto de Lei que "Ins titui o cheque-consulta para pagamento dos atendimentos medi cos, por parte do Instituto de Previdência dos Servidores Pu blicos do Estado de Rondônia - IPERON". ~ A Assembléia Legislativa do Estado de Rondônia manteve, e eu, Silvernani Santos, Presidente da Assembléia, nos termos do § 7°, do Art. 42 da Constituição do Estado, pro mulgo a seguinte Lei:

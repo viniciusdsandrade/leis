@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 245 Disponibilização: 01/01/2024 Publicação: 29/12/2023
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.712, DE 29 DE DEZEMBRO DE 2023. Altera dispositivos e o Anexo Único da Lei n° 5.111, de 1° de outubro de 2021.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -50,7 +48,3 @@ DÉFICIT DÉFICIT APORTES ANO ATUARIAL ATUARIAL ALE DPE EXE MP TC TJ (R$) INICIA
 ” (NR)
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 29/12/2023, às 17:03, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0044839899 e o código CRC 1E04E2D3.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0016.003143/2023-07 SEI nº 0044839899

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.141, de 06 de julho de 1992
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2141 de 06/07/1992
 
 ESTABELECE o valor do salário-família dos servidores estaduais. (\*) Reproduzida no D. Of. nº 27.495 de 08.07.92.
@@ -26,5 +24,3 @@ ESTABELECE o valor do salário-família dos servidores estaduais. (\*) Reproduzi
 **Art. 3º** - Revogam-se as disposições em contrário.
 
 **Art. 4º** - Esta Lei entrará em vigor na data de sua publicação, operando efeitos financeiros a partir de 1º de Junho de 1992.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

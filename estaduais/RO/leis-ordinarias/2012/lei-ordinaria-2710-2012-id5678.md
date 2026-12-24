@@ -35,8 +35,6 @@ Palácio do Governo do Estado de Rondônia, em 09 de abri 1 de 2012. 1240 da Rep
 
 -, y~ v:'~·~ "',J~~
 
-GOVERNADORIA
-
 ## ANEXO I
 
 CRÉDITO ADICIONAL POR SUPERÁVIT FINANCEIRO SUPlEMENTA

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # LEI ORDINARIA nº 7.612, de 16 de abril de 2014
 
-ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
-
 LEI Nº 7.612 DE 16 DE ABRIL DE 2014.
 
 O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE ALAGOAS, no uso das atribuições que lhe confere o parágrafo 6º do artigo 89 da Constituição Estadual, promulga a seguinte Lei:

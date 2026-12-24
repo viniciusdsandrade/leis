@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 151, de 21 de maio de 2013
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI PROMULGADA Nº 151 de 21/05/2013
 
 DISPÕE sobre a proibição do tratamento discriminatório às gestantes que participam de concursos públicos, de provas ou de provas e
@@ -30,5 +28,3 @@ LEI PROMULGADA:
 **Parágrafo único.** Os processos seletivos em que exigirem a avaliação por meio de exame de capacitação física não poderão excluir a candidata que comprovar gravidez.
 
 **Art. 2.º** Esta Lei entrará em vigor na data da sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

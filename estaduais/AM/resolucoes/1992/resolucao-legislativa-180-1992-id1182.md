@@ -52,5 +52,3 @@ IV - exercer, quanto ao Projeto de Lei de iniciativa popular, a competência do 
 V - cooperar com os demais Poderes para a observância das Constituições e das Leis da República e do Estado.
 
 **Art. 4º** - Revogam-se as disposições em contrário, entrando em vigor esta resolução na data de sua promulgação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

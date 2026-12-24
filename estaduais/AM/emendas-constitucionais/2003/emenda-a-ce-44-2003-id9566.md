@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Emenda a CE nº 44, de 15 de dezembro de 2003
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 EMENDA A CE Nº 44 de 15/12/2003
 
 ACRESCENTA ao Ato das Disposições Constitucionais Transitórias o artigo 60, que dispõe sobre os prazos de encaminhamento do Plano Plurianual, da Lei de Diretrizes Orçamentárias e da
@@ -34,5 +32,3 @@ II- o projeto de lei de diretrizes orçamentárias será encaminhado até sete m
 III - o projeto de lei orçamentária do Estado será encaminhado até dois meses do encerramento do exercício financeiro e devolvido para sanção até o encerramento da sessão legislativa”.
 
 **Art. 2º** - Esta Emenda Constitucional entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

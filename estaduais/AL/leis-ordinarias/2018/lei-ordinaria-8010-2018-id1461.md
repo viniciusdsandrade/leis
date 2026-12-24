@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 PUBLICADA NO DIÁRIO OFICIAL PODER LEGISLATIVO EM 19/04/2018
 
-ESTADO DE ALAGOAS ASSEMBLÉIA LEGISLATIVA ESTADUAL
-
 O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE ALAGOAS, no uso das atribuições que lhe confere o parágrafo 6º do artigo 89 da Constituição Estadual, promulga a seguinte Lei:
 
 LEI Nº 8.010, DE 18 DE ABRIL DE 2018.

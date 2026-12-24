@@ -35,7 +35,7 @@ ANEXO I CRÉDITO POR ANULAÇÃO REDUZ
 
 DEPARTAMENTO ESTADUAL DE ESTRADAS DE RODAGEM,
 
-INFRAESTRUTURA E SERVIÇOS PÚBLICOS - DER https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=10504080&in... 1/3
+INFRAESTRUTURA E SERVIÇOS PÚBLICOS - DER
 
 11/12/201ął
 
@@ -47,6 +47,6 @@ PROCURADORIA-GERAL 210.000,00 DO ESTADO - PGE ASSEGURAR A 11.003.04.122.1015.208
 
 RS-SEFIN ASSEGURAR RECURSOS 14.002.28.843.0000.0130 PARA PAGAMENTO DO 0239 3390
 
-PASEP R$ 260.000,00 TOTAL Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=105040808in... 2/3
+PASEP R$ 260.000,00 TOTAL Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em
 
-11/12/2019 09/12/2019, às 17:44, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e sei! seus §§ 1° e 2º, do Decreto nº 21.794, de 5 Abril de 2017. assinatura eletrônica A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 9282954 e o código CRC 3E5E48C7. Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0035.501500/2019-85 SEl n° 9282954 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=10504080&in... 3/3
+11/12/2019 09/12/2019, às 17:44, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e sei! seus §§ 1° e 2º, do Decreto nº 21.794, de 5 Abril de 2017. assinatura eletrônica  Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0035.501500/2019-85 SEl n° 9282954

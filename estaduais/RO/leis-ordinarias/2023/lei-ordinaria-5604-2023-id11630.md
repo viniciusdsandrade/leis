@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 167 Disponibilização: 04/09/2023 Publicação: 01/09/2023
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.604, DE 1° DE SETEMBRO DE 2023. Autoriza o Poder Executivo a abrir crédito adicional suplementar por anulação, até o valor de R$ 231.815.360,00, em favor da unidade orçamentária Fundo Estadual de Saúde - FES.
 
 O VICE-GOVERNADOR, no exercício do cargo de GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -54,7 +52,3 @@ CRÉDITO ADICIONAL SUPLEMENTAR POR ANULAÇÃO SUPLEMENTA Fonte Código Especific
 339030 1.500.0 5.000.000,00 339092 1.500.0 700.000,00 MANTER SERVIÇOS DE 17.012.10.302.2034.4011 339014 1.500.0 175.000,00 SAÚDE ESPECIALIZADOS APOIAR PREFEITURAS E 17.012.10.302.2084.4007 ENTIDADES COM ATUAÇÃO 334141 1.500.0 33.250.000,00 NA ÁREA DE SAÚDE INCENTIVAR A FARMÁCIA 17.012.10.303.2069.2764 334141 1.500.0 3.000.000,00 BÁSICA DOS MUNICÍPIOS TOTAL R$ 231.815.360,00
 
 Documento assinado eletronicamente por Sérgio Gonçalves da Silva, Vice Governador, em 01/09/2023, às 16:35, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0041407909 e o código CRC C9129084.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.002230/2023-19 SEI nº 0041407909

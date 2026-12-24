@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.758, de 30 de maio de 2012
 
-PODER LEGISLATIVO
-
 LEI Nº 3758 de 30/05/2012
 
 DISPÕE sobre a Política de Combate ao Abuso e à Exploração Sexual de Crianças e Adolescentes no Estado do Amazonas e dá outras providências.

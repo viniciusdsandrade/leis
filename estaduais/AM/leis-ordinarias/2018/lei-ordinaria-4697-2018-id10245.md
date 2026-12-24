@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.697, de 28 de novembro de 2018
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.697, DE 28 DE NOVEMBRO DE 2018.
 
 CRIA o Programa de Fisioterapia para Idosos (Fisioterapia Geriátrica) em toda rede pública estadual de saúde, e dá outras providências.
@@ -31,5 +29,3 @@ LEI:
 **Art. 2.º** A regulamentação e execução do Programa de Fisioterapia para Idosos (Fisioterapia Geriátrica) ficará a cargo da Secretaria de Estado de Saúde do Estado do Amazonas.
 
 **Art. 3.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444 www.ale.am.gov.br

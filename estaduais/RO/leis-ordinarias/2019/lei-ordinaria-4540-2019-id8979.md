@@ -27,11 +27,11 @@ Altera a ementa e os artigos 1° e 3°, da Lei n. 4.458, de 22 de fevereiro de 2
 
 **Art. 2º.** Esta Lei entra em vigor na data de sua publicação.
 
-Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017. A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 6942482 e o código CRC 9BF299DD. ° 0005.288364/2019-80 SEl n° 6942482
+Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.  ° 0005.288364/2019-80 SEl n° 6942482
 
 DIÁRIO diof.ro.gov.br Atos do executivo OFICIAL Página - 14 imprensaoficial@diof.ro.gov.br Estado de Rondônia
 
-Brasília, com fundamento no artigo 18 caput e seus §§ 1° e 2°, do Decreto n° 21.794, de 5 Abril de 2017. A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 6941098 e o código CRC 95CE734C
+Brasília, com fundamento no artigo 18 caput e seus §§ 1° e 2°, do Decreto n° 21.794, de 5 Abril de 2017.
 
 Altera a ementa e os artigos 1° e 3°, da Lei n. 4.458, de 22 de fevereiro de 2019, que "Autoriza o Poder Executivo a estabelecer parceria com a Prefeitura Municipal de Vilhena, por meio, respectivamente, da Polícia Militar e da Secretaria Municipal de Educação, para implantação de Militarização na Escola Municipal de Ensino Fundamental Cristo Rei e cede militares da Polícia Militar do Estado de Rondôniaiồi
 
@@ -43,7 +43,7 @@ Altera a ementa e os artigos 1° e 3°, da Lei n. 4.458, de 22 de fevereiro de 2
 
 **Art. 2°.** Esta Lei entra em vigor na data de sua publicação.
 
-Brasília, com fundamento no artigo 18 caput e seus §§ 1° e 2°, do Decreto n° 21.794, de 5 Abril de 2017. A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 6942482 e o código CRC 9BF299DD
+Brasília, com fundamento no artigo 18 caput e seus §§ 1° e 2°, do Decreto n° 21.794, de 5 Abril de 2017.
 
 LEI N. 4.541, DE 23 DE JULHO DE 2019. Autoriza o Poder Executivo a instituir Política Estadual de Educação Empreendedora, a ser desenvolvida no âmbito das escolas estaduais de nível médio do Estado de Rondônia.
 

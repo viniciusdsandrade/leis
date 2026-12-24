@@ -14,10 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.284, de 12 de janeiro de 2016
 
-PODER LEGISLATIVO
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 4284 de 12/01/2016
 
 DECLARA de utilidade pública a Associação Comunitária de Cultura e Informação Pauiniense.

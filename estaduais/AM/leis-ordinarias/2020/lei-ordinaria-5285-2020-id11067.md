@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.285, de 23 de outubro de 2020
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.285, DE 23 DE OUTUBRO DE 2020.
 
 PREVÊ a disponibilização, na internet, da lista de pessoas condenadas por crime de violência contra a mulher.
@@ -32,5 +30,3 @@ I – qualquer cidadão poderá ter acesso ao cadastro relativo à identificaç�
 II – às policias civis e militares, conselhos tutelares, membros do Ministério Público e do Poder Judiciário, e demais autoridades, a critério da Secretaria de Segurança Pública e Penitenciária do Estado do Amazonas.
 
 **Art. 3.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

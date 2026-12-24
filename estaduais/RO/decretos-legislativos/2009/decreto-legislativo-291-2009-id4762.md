@@ -15,8 +15,6 @@ baixado_em: 2026-10-15
 
 Autor J9n'l;N~;).9--\j1(:f'(/I~/(PA/{t<J D. dto () i-1: de W 05 I Z()l)1
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 291, DE 8 DE SETEMBRO DE 2009.
 
 Aprova as contas do Governador do Estado, referente ao exercício financeiro de 2007.

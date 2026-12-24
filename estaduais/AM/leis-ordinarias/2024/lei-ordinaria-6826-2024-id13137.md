@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.826, de 27 de março de 2024
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.826, DE 27 DE MARÇO DE 2024.
 
 DISPÕE sobre a garantia da dignidade humana para pessoas com obesidade severa permitindo acesso à saúde.
@@ -42,5 +40,3 @@ DECRETA:
 **Art. 6º** As despesas decorrentes da execução desta Lei correrão à conta de dotações orçamentárias próprias.
 
 **Art. 7º** Esta Lei entra em vigor após decorridos 180 (cento e oitenta dias) da sua publicação oficial.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.414, de 15 de março de 2021
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.414, DE 15 DE MARÇO DE 2021.
 
 INSTITUI a Semana Lixo Zero.
@@ -52,5 +50,3 @@ XI – incentivar o consumo consciente; e
 XII – incentivar e promover mutirões de limpeza em parques, praças, ruas, praias, canais e pontos turísticos, entre outros pontos da cidade.
 
 **Art. 3.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

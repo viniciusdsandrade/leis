@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.094, de 16 de novembro de 2006
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3094 de 16/11/2006
 
 ACRESCENTA o parágrafo único ao artigo 15-A da Lei n° 1.532, de 08 de julho de 1982, alterada pela Lei n° 2.984, de 18 de outubro de 2005.
@@ -24,5 +22,3 @@ Art. l° - O artigo 15-A da Lei n° 1.532, de 08 de julho de 1982, que “DISCIP
 **Parágrafo único.** Ficam isentos da taxa de licenciamento ambiental, os órgãos e entidades do Poder Executivo Estadual que desenvolvam atividades voltadas para a prevenção e controle da poluição, melhoria e recuperação do meio ambiente e da proteção aos recursos naturais”.
 
 **Art. 2°** - Revogadas as disposições em contrário, esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

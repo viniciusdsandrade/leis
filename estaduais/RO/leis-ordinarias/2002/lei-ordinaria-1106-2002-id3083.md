@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.106, de 06 de agosto de 2002
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEIN° 1106 ,DE 6 DE AGOSTO DE 2002.
 
 Autoriza o Poder Executivo a conceder Passe Livre às pessoas maiores de 65 (sessenta e cinco) anos no sistema de transporte coletivo intermunicipal, no Estado de Rondônia.

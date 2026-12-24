@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N.2.539 , DE 16 DE AGOSTO DE 2011. Autoriza o Poder Executivo Estadual proceder a cessão de uso gratuito de bem imóvel de propriedade do Estado de Rondônia.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei: . Fica o Executivo Estadual autorizado a proceder a cessão de uso gratuito para a Fundação Pio

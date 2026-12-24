@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 6 Disponibilização: 12/01/2026 Publicação: 09/01/2026
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI N° 6.316, DE 9 DE JANEIRO DE 2026.
 
 Dispõe sobre a promoção de alimentação saudável e determina a exclusão de alimentos ultraprocessados e açucarados das escolas públicas e privadas no âmbito do estado de Rondônia.
@@ -45,8 +43,6 @@ III - o estímulo à criação de hortas escolares e às boas práticas de manip
 
 **Art. 4°** A rede de ensino pública e privada obedecerá aos padrões estabelecidos nesta Lei.
 
-Lei N° 6.316, DE 9 DE JANEIRO DE 2026. (67739230) SEI 0005.008088/2025-24 / pg. 1
-
 **Art. 5°** Fica proibido fornecimento, comercialização e publicidade, no ambiente escolar, dos alimentos ultraprocessados e açucarados descritos no inciso III do art. 2° desta Lei.
 
 **§ 1°** A proibição prevista no caput estende-se ao comércio ambulante nos passeios da via pública na extensão da quadra em que estiver localizado o estabelecimento de ensino.
@@ -70,9 +66,3 @@ Rondônia, 9 de janeiro de 2026; 205° da Independência e 138° da República.
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 09/01/2026, às 21:05, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 67739230 e o código CRC 64AF3214.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.008088/2025-24 SEI nº 67739230
-
-Lei N° 6.316, DE 9 DE JANEIRO DE 2026. (67739230) SEI 0005.008088/2025-24 / pg. 2

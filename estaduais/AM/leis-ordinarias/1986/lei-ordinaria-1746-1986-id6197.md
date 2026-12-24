@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.746, de 24 de abril de 1986
 
-PODER LEGISLATIVO
-
 LEI Nº 1746 de 24/04/1986
 
 .DISPÕE sobre a conversão em cruzados e atualização dos vencimentos, salários, soldos proventos, representações e gratificações dos servidores públicos civis e militares e dá outras providências. --------------------------------------------------------------- ---------------x----------------------------------------------- -------------------------------

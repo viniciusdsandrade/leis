@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.034, de 14 de maio de 1991
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2034 de 14/05/1991
 
 AUTORIZA o Poder Executivo a criar elemento de Despesa no Programa de Trabalho da Assembléia Legislativa e abre no orçamento vigente crédito especial de Cr$ 16.000.000,00 (milhões)
@@ -26,5 +24,3 @@ AUTORIZA o Poder Executivo a criar elemento de Despesa no Programa de Trabalho d
 **Art. 3º** - O crédito de que trata o artigo anterior, será compensado com importância de igual valor à conta da Fonte – 00- Recursos Ordinários mediante anulação da própria Assembléia Legislativa.
 
 **Art. 4°** - Revogadas as disposições em contrário, esta Lei entrará em vigor na data de sua publicação
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

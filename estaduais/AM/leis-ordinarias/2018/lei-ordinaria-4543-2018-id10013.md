@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.543, de 04 de janeiro de 2018
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.543, DE 4 DE JANEIRO DE 2018.
 
 INSTITUI o dia 9 de abril como o Dia Estadual de Combate e Prevenção à Lobomicose no âmbito do Estado do Amazonas.
@@ -32,5 +30,3 @@ DECRETA:
 **Art. 3.º** As despesas decorrentes da execução desta Lei correrão à conta de dotações orçamentárias próprias, suplementadas se necessário.
 
 **Art. 4.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444 www.ale.am.gov.br

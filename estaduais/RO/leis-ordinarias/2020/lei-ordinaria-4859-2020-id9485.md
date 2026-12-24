@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 179 Disponibilização: 14/09/2020 Publicação: 14/09/2020
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 4.859, DE 11 DE SETEMBRO DE 2020.
 
 Autoriza o Poder Executivo a abrir Crédito Adicional Especial por Anulação, até o valor de R$ 1.849.996,45, e cria Programa e Ação, em favor da Unidade Orçamentária Fundo Estadual de Saúde - FES.
@@ -45,8 +43,6 @@ CRÉDITO POR ANULAÇÃO REDUZ
 
 17.012.10.302.2034.2442 COMBATE À CALAMIDADE 3390 0209 1.849.996,45 PÚBLICA - CORONAVÍRUS
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=15063854&in… 1/3
-
 (COVID-19) TOTAL R$ 1.849.996,45
 
 ## ANEXO II
@@ -61,14 +57,8 @@ EXECUTAR AÇÕES DE VIGILÂNCIA EM SAÚDE 17.012.10.305.2023.1455 REFERENTES À 
 
 ## ANEXO IV
 
-Â Ú https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=15063854&in… 2/3
+Â Ú
 
 2 - AÇÃO: 1455 - EXECUTAR AÇÕES DE VIGILÂNCIA EM SAÚDE REFERENTES À CALAMIDADE PÚBLICA, CAUSADA PELO CORONAVÍRUS (COVID-19). Finalidade: Promover ações de Vigilância em Saúde no combate ao coronavírus (covid-19). Modo de Execução: Realização das atividades de combate ao coronavírus (covid-19). Função: 10 - Saúde. Sub-Função: 305 - VIGILÂNCIA EPIDEMIOLÓGICA. Forma de Implementação: Direta. Esfera: Seguridade.
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 11/09/2020, às 19:18, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0013456837 e o código CRC 77630C53.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.336008/2020-66 SEI nº 0013456837
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=15063854&in… 3/3
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 11/09/2020, às 19:18, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.

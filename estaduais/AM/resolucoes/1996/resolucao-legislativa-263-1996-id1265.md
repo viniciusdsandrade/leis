@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 263, de 12 de abril de 1996
 
-PODER LEGISLATIVO
-
 RESOLUÇÃO LEGISLATIVA Nº 263/1996 de 12/04/1996
 
 Ementa: CRIA o cargo de Secretário Executivo da Mesa Diretora da Assembléia Legislativa do Estádo do Amazonas e dá outras providências.

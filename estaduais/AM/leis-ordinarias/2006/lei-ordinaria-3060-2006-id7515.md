@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.060, de 26 de maio de 2006
 
-PODER LEGISLATIVO
-
 LEI Nº 3060 de 26/05/2006
 
 INSTITUI, na organização administrativa do Poder Executivo, a UNIDADE GERENCIADORA DO PROJETO SOCIAL E AMBIENTAL DOS IGARAPÉS DE MANAUS sob execução da Secretaria de Estado de Infra-estrutura.

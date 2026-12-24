@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 916, de 31 de agosto de 2000
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 916 , DE 31 DE AGOSTO DE 2000.
 
 Declara de Utilidade Pública a Federação das Associações de Pais e Amigos dos Excepcionais do Estado de Rondônia - APAE' s/RO.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 210, de 20 de setembro de 1993
 
-PODER LEGISLATIVO
-
 RESOLUÇÃO LEGISLATIVA Nº 210/1993 de 20/09/1993
 
 Ementa: REAJUSTA vencimentos e proventos dos Servidores ativos e inativos do Poder Legislativo e dá outras providências.

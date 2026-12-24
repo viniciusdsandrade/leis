@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.743, de 06 de julho de 2007
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 1743, DE 6 DE JULHO DE 2007.
 
 Dispõe sobre a aplicação do disposto na Lei n° 1.572, de 13 de janeiro de 2006.

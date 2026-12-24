@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.484, de 17 de abril de 1998
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2484 de 17/04/1998
 
 CONSIDERA de utilidade pública a “ASSOCIAÇÃO COMUNITÁRIA DOS PRODUTORES RURAIS DA COMUNIDADE JULIÃO” e dá outras providências.
@@ -24,5 +22,3 @@ CONSIDERA de utilidade pública a “ASSOCIAÇÃO COMUNITÁRIA DOS PRODUTORES RU
 **Parágrafo único** - Incumbe à Secretaria de Estado da Justiça, nos ternos da Lei nº 86, de 04 de dezembro de 1963, o exame da documentação a que se refere o citado Diploma Legal, no seu artigo 1º, alterado pela Lei nº 15, de 01 de agosto de 1966.
 
 **Art. 2º** - Revoga-se as disposições em contrário, esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

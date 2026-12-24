@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N.3.054 , DE 02 DE MAIO DE 2013. Declara de utilidade publica a Associação de Desenvolvimento Agrícola e Ambiental de Produtores Rurais da Linha quatro e entorno - ASPROL-4, com sede na cidade de Porto Velho.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:

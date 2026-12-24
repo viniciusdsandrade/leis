@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.186, de 25 de maio de 2020
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.186, DE 25 DE MAIO DE 2020.
 
 ALTERA dispositivos da Lei 4.790, de 27 de fevereiro de 2019, que “Dispõe sobre medidas a serem adotadas para identificar, acompanhar e auxiliar o aluno com o Transtorno do Déficit de Atenção e Hiperatividade TDAH ou dislexia na Rede Pública e Privada de Ensino do Estado”.
@@ -34,5 +32,3 @@ I – capacitação e orientação prioritária aos orientadores educacionais ou
 VI – capacitação e orientação aos serviços terapêuticos, fonoaudiólogos, psicopedagogos e psicólogos, a fim de favorecer não só diagnóstico e tratamento correto do TDAH.”
 
 **Art. 3.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

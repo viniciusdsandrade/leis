@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 193, de 12 de setembro de 2003
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 DECRETO LEGISLA TIVO N° 193, DE 12 DE SETEMBRO DE 2003.
 
 Concede a Medalha do Mérito Legislativo ao ex- Deputado Tomás Guilherme Correia.

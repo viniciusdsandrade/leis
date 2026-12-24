@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 99 Disponibilização: 13/05/2021 Publicação: 13/05/2021
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 4.988, DE 13 DE MAIO DE 2021.
 
 Permite a contratação excepcional e temporária de médicos brasileiros e estrangeiros formados no exterior, que não tenham prestado o Exame Nacional de Revalidação de Diplomas - Revalida, considerando ainda a atuação no Programa Mais Médicos, enquanto perdurar o Estado de Calamidade Pública, para fins de contribuição ao enfrentamento da pandemia causada pelo Covid-19.
@@ -41,7 +39,7 @@ IV - contratação temporária de excepcional interesse público de médicos est
 
 a) médicos brasileiros formados no exterior, que não prestaram o Exame Nacional de Revalidação de Diplomas - Revalida, e que possuem experiência comprovada no Programa Mais Médicos, conforme a Lei
 
-b) médicos estrangeiros formados no exterior, que não realizaram o Exame Nacional de Revalidação de Diplomas - Revalida, e que possuem experiência comprovada no Programa Mais Médicos, conforme a Lei https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=19986584&inf… 1/3
+b) médicos estrangeiros formados no exterior, que não realizaram o Exame Nacional de Revalidação de Diplomas - Revalida, e que possuem experiência comprovada no Programa Mais Médicos, conforme a Lei
 
 c) médicos brasileiros formados no exterior, que não realizaram o Exame Nacional de Revalidação de Diplomas - Revalida; e
 
@@ -79,18 +77,10 @@ IV - médicos estrangeiros formados no exterior sem revalida.
 
 **Art. 11.** As contratações, com base nesta Lei, deverão observar os critérios de lotação de profissionais nas localidades mais afetadas pelos índices de contaminação pela Covid-19.
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=19986584&inf… 2/3
-
 **Art. 12.** Além dos critérios contidos nesta Lei, os demais ditames de contratação realizado pelo poder público será regulamentado por edital próprio.
 
 **Art. 13.** Esta Lei entra em vigor na data de sua publicação.
 
 Palácio do Governo do Estado de Rondônia, em 13 de maio de 2021, 133° da República.
 
-MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 13/05/2021, às 12:24, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0017933315 e o código CRC 364C7D6C.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0014.174674/2021-23 SEI nº 0017933315
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=19986584&inf… 3/3
+MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 13/05/2021, às 12:24, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.

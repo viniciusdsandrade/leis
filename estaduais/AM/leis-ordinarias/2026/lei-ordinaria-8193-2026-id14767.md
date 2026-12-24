@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.193, de 14 de abril de 2026
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 8.193, DE 14 DE ABRIL DE 2026.
 
 REVOGA a Lei nº 6.173, de 29 de dezembro de 2022, que dispõe sobre as Taxas dos Serviços de Defesa Animal e Vegetal, Inspeção Animal, Agrotóxicos, Insumos Veterinários, Organismos Aquáticos, Taxa de Defesa Animal, Taxa de Defesa Sanitária e Taxa de Indenização, no Estado do Amazonas, e dá outras providências.
@@ -31,5 +29,3 @@ LEI:
 **Art. 3º** Ficam anistiadas as multas por infração à legislação relativa às taxas de que trata a Lei nº 6.173, de 29 de dezembro de 2022, aplicadas até a entrada em vigor desta Lei.
 
 **Art. 4º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

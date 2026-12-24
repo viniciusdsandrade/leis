@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA
-
 LEI NQ 638 , DE 15 DE DEZEMBRO DE 1995.
 
 Altera o inciso V, do art. 2°, da Lei nQ 355, de 27 de dezem bro de 1991, alterada pela Lei nQ 490, de 02 de julho de 1993.

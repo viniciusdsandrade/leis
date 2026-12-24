@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 239 Disponibilização: 20/12/2023 Publicação: 20/12/2023
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.706, DE 20 DE DEZEMBRO DE 2023. Altera, acresce e revoga dispositivos da Lei n° 950, de 22 de dezembro de 2000.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -49,7 +47,7 @@ II - arbitrado pela autoridade administrativa na inviabilidade da aplicação da
 
 ..................................................................................................................................................
 
-É https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=45693907&in… 1/5
+É
 
 **Art. 10.** É pessoalmente responsável pelo pagamento do IPVA o adquirente ou o remitente do veículo, em relação a fato gerador anterior ao tempo de sua aquisição, ainda que o veículo tenha sido arrematado em hasta pública.
 
@@ -89,8 +87,6 @@ IV - de 100% (cem por cento) do valor do imposto devido:
 
 **Art. 2°** Ficam acrescidos os seguintes dispositivos à Lei n° 950, de 2000, com a seguinte redação:
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=45693907&in… 2/5
-
 “Art. 3° .................................................................................................................................
 
 ...............................................................................................................................................
@@ -129,7 +125,7 @@ XI - de serviço remunerado de transporte de passageiros para a realização de 
 
 **§ 1°** Na hipótese de arrematação em hasta pública, a responsabilidade do arrematante, referente a fato gerador anterior ao tempo do leilão, limitar-se-á ao valor ofertado à arrematação, deduzido deste os custos de realização do processo licitatório, as despesas de remoção e estada, respondendo o anterior proprietário pelo crédito tributário remanescente.
 
-**§ 2°** O valor do crédito tributário remanescente previsto no § 1° será direcionado para o proprietário anterior, desde que não esteja prescrito, contando-se o prazo prescricional para a execução fiscal, cinco anos a partir do dia seguinte à data estipulada para o vencimento da exação. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=45693907&in… 3/5
+**§ 2°** O valor do crédito tributário remanescente previsto no § 1° será direcionado para o proprietário anterior, desde que não esteja prescrito, contando-se o prazo prescricional para a execução fiscal, cinco anos a partir do dia seguinte à data estipulada para o vencimento da exação.
 
 **Art. 12-A.** O IPVA em atraso, inscrito ou não em dívida ativa, que não se referir ao exercício corrente, poderá ser parcelado em até 9 (nove) parcelas mensais e consecutivas, nas condições, critérios e prazos estabelecidos em regulamento.
 
@@ -169,10 +165,4 @@ II - da data da publicação, em relação aos demais dispositivos.
 
 Palácio do Governo do Estado de Rondônia, em 20 de dezembro de 2023, 136° da República.
 
-MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 20/12/2023, às 15:07, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=45693907&in… 4/5
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0044557378 e o código CRC 9E99A03D.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0030.075205/2022-13 SEI nº 0044557378
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=45693907&in… 5/5
+MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 20/12/2023, às 15:07, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.

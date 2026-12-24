@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.050, de 23 de junho de 2014
 
-PODER LEGISLATIVO
-
 LEI Nº 4050 de 23/06/2014
 
 ALTERA, na forma que especifica, a remuneração dos docentes, proc u r a d o r e s e técnicos administrativos da Universidade do Estado do Amazonas, constantes dos Anexos VI e VII da Lei n. 3.656, de 1.º de setembro de 2011.

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 LEI N° 1255, DE 20 DE NOVEMBRO DE 2003. Assegura ao idoso o direito ao pagamento de meia-entrada para assistir espetáculos esportivos, teatrais, culturais, cinematográficos, musicais e circenses.
 
 O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RONDÔNIA, Faço saber que a Assembléia Legislativa do Estado de Rondônia decretou, o Governador do Estado de Rondônia sancionou, e eu Carlão de Oliveira, Presidente da Assembléia, nos termos dos §§ 3° e 7º, do art. 42 da Constituição Estadual, promulgo a seguinte Lei:

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N. 3.672, DE27 DE NOVEMBRO DE 2015. Altera a redação da Ementa e do artigo 1°, da Lei n. 3.653, de 9 de novembro de 2015, que "Institui a liberdade religiosa da Hoasca no Estado de Rondônia."
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:

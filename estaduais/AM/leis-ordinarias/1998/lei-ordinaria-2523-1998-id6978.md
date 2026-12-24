@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.523, de 30 de dezembro de 1998
 
-PODER LEGISLATIVO
-
 LEI Nº 2523 de 30/12/1998
 
 DISCIPLINA a desvinculação do Corpo de Bombeiros Militar da Polícia Militar do Estado do Amazonas, e dá outras providências.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.703, de 03 de janeiro de 2012
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3703 de 03/01/2012
 
 OBRIGA os estabelecimentos que comercializam refeições rápidas no modelo de franquia ou congênere informar aos consumidores o valor calórico e nutricional das refeições e dá outras providências.
@@ -36,5 +34,3 @@ OBRIGA os estabelecimentos que comercializam refeições rápidas no modelo de f
 **Art. 4º** - Para regulamentação e fiscalização desta lei, o Poder Executivo poderá formalizar convênio e parceria com a Agência Nacional de Vigilância Sanitária (ANVISA), Ministério Público do Estado do Amazonas (MPAM), Conselho Regional de Nutricionistas 7ª Região (CRN7), Conselho Federal de Nutricionistas (CFN) e Programa Estadual de Proteção e Orientação ao Consumidor no Amazonas (PROCON-AM).
 
 Art. 5ª - Esta lei entrará em vigor 120 (cento e vinte) dias após sua publicação, revogadas as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

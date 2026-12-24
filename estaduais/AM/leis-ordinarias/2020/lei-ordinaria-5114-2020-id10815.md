@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.114, de 15 de janeiro de 2020
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.114, DE 15 DE JANEIRO DE 2020.
 
 DISPÕE sobre a obrigatoriedade de as Unidades de Saúde do Estado, Serviços de Pronto Atendimento (SPAs) e Policlínicas disponibilizarem informações referentes à quantidade de medicamentos existentes em seu respectivo estoque e no de outras unidades mais próximas.
@@ -34,5 +32,3 @@ DECRETA:
 **Art. 4.º** As referidas unidades terão 120 (cento e vinte) dias para se adequarem ao disposto nesta legislação.
 
 **Art. 5.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

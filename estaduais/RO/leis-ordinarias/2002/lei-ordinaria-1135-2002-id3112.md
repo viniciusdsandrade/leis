@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.135, de 10 de dezembro de 2002
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 LEI N° 1135, DE 10 DE DEZEMBRO DE 2002.
 
 Matéria vetada pelo Governador do Estado e mantido o texto pela Assembléia Legislativa, do Pro jeto de Lei que "Dispõe sobre a emissão de talão de notas para o pequeno produtor rural que não possui o

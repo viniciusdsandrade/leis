@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 390, de 22 de junho de 2011
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 390, DE 22 DE JUNHO DE 2011.
 
 Concede Título Honorífico de Honra ao Mérito ao Pastor Egon Eidam.

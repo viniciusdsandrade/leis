@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 225 Disponibilização: 30/11/2023 Publicação: 30/11/2023
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.661, DE 30 DE NOVEMBRO DE 2023. Autoriza o Poder Executivo a abrir crédito adicional suplementar por superávit financeiro e crédito adicional suplementar por anulação, até o valor de R$ 5.000.000,00.
 
 O VICE-GOVERNADOR, no exercício do cargo de GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -60,7 +58,3 @@ POLÍCIA MILITAR - PM 5.000.000,00 ASSEGURAR A
 15.005.06.181.2020.2154 339015 2.899.0 2.150.000,00 OPERACIONAL DA UNIDADE 339030 2.899.0 1.837.843,75 339036 2.899.0 8.323,51 339039 2.899.0 956.315,67 339047 2.899.0 47.517,07 TOTAL R$ 5.000.000,00
 
 Documento assinado eletronicamente por Sérgio Gonçalves da Silva, Vice Governador, em 30/11/2023, às 12:59, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0044000752 e o código CRC 437A5C42.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.003139/2023-11 SEI nº 0044000752

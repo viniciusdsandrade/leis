@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.254, de 16 de setembro de 2020
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.254, DE 16 DE SETEMBRO DE 2020.
 
 ALTERA a Lei Delegada n. 87, de 18 de maio de 2007, que “DISPÕE sobre a POLÍCIA CIVIL DO ESTADO DO AMAZONAS, definindo suas finalidades, competências e estrutura organizacional, fixando o seu quadro de cargos comissionados e estabelecendo outras providências.”.
@@ -29,5 +27,3 @@ O PRESIDENTE DA MESA DIRETORA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS, n
 **§ 2.º** A concessão do benefício aos servidores públicos a que se refere o caput deste artigo fica condicionada ao exercício da função pelo período mínimo de 06 (seis) meses, ininterruptos, a exceção dos titulares do cargo de Delegado-Geral de Polícia Civil do Estado do Amazonas.” (NR).
 
 **Art. 2.º** Esta Lei entra em vigor na data da sua publicação, com efeitos retroativos a 1.º de janeiro de 2020.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

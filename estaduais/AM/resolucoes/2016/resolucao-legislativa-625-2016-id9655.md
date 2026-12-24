@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 625, de 28 de dezembro de 2016
 
-PODER LEGISLATIVO
-
 RESOLUÇÃO LEGISLATIVA Nº 625 de 21/12/2016
 
 DISPÕE sobre a criação da Frente Parlamentar em Defesa da Cruz Vermelha Brasileira - Filial Amazonas, e dá outras providências.

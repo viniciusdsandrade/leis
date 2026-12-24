@@ -15,8 +15,6 @@ baixado_em: 2026-10-15
 
 Autor~j.&42~(QL....,.Ll..~~1 0.0. nO .j0~
 
-Assembleia Legislativa do Estado de Rondônia
-
 DECRETO LEGISLATIVO N° 721, 27 DE SETEMBRO DE 2017.
 
 Concede a Medalha do Mérito Legislativo a Senhora Rossilena Marcolino de Souza.

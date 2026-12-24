@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 150 Disponibilização: 11/08/2025 Publicação: 11/08/2025
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI N° 6.100, DE 11 DE AGOSTO DE 2025.
 
 Autoriza o Poder Executivo a abrir crédito adicional suplementar por superávit financeiro, em favor da unidade orçamentária Secretaria de Estado de Finanças - Sefin, e crédito adicional suplementar por anulação, em favor da unidade orçamentária Fundo Estadual de Prevenção, Fiscalização e Repressão de Entorpecentes - Fespren, até o valor de R$ 500.000,00.
@@ -38,8 +36,6 @@ Rondônia, 11 de agosto de 2025; 204° da Independência e 137° da República.
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 ## ANEXO I
-
-Lei N° 6.100, DE 11 DE AGOSTO DE 2025. (0063034368) SEI 0035.002371/2025-95 / pg. 1
 
 CRÉDITO ADICIONAL SUPLEMENTAR POR SUPERÁVIT FINANCEIRO SUPLEMENTA Fonte Código Especificação Despesa de Valor Recurso
 
@@ -65,12 +61,4 @@ CRÉDITO ADICIONAL SUPLEMENTAR POR ANULAÇÃO SUPLEMENTA Fonte Código Especific
 
 TOTAL R$ 500.000,00
 
-Lei N° 6.100, DE 11 DE AGOSTO DE 2025. (0063034368) SEI 0035.002371/2025-95 / pg. 2
-
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 11/08/2025, às 15:04, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0063034368 e o código CRC BE2EEF3A.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.002371/2025-95 SEI nº 0063034368
-
-Lei N° 6.100, DE 11 DE AGOSTO DE 2025. (0063034368) SEI 0035.002371/2025-95 / pg. 3

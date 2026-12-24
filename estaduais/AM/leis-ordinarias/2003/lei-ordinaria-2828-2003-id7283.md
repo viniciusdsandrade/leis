@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.828, de 02 de outubro de 2003
 
-PODER LEGISLATIVO
-
 LEI Nº 2828 de 02/10/2003
 
 REORGANIZA a SOCIEDADE DE NAVEGAÇÃO, PORTOS E HIDROVIAS DO ESTADO DO AMAZONAS – SNPH e dá outras providências. (Lei nº 3127, D.Of. nº 31.098 de 10.05.07 - Revoga esta Lei).

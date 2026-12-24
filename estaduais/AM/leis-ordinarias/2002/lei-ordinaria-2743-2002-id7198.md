@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.743, de 10 de julho de 2002
 
-PODER LEGISLATIVO
-
 LEI Nº 2743 de 10/07/2002
 
 AUTORIZA o Poder Executivo a instituir a FUNDAÇÃO DE AMPARO À PESQUISA DO ESTADO DO AMAZONAS – FAPEAM, e dá outras providências.

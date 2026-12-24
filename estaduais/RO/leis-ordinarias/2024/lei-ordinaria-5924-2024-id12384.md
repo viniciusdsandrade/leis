@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 232 Disponibilização: 11/12/2024 Publicação: 11/12/2024
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.924, DE 11 DE DEZEMBRO DE 2024. Dispõe sobre o pagamento de Auxílio Extraordinário aos Servidores ativos da Defensoria Pública do Estado de Rondônia para 2024.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -36,7 +34,3 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa de
 Palácio do Governo do Estado de Rondônia, em 11 de dezembro de 2024, 137° da República.
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 11/12/2024, às 14:20, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0055175599 e o código CRC 0365DC35.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.005917/2024-36 SEI nº 0055175599

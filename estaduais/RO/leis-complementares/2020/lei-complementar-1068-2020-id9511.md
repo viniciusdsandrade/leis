@@ -13,11 +13,7 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 1.068, de 08 de outubro de 2020
 
-13/10/2020 SEI/ABC - 0013976102 - Lei Complementar
-
 Diário Oficial do Estado de Rondônia nº 199 Disponibilização: 09/10/2020 Publicação: 09/10/2020
-
-GOVERNADORIA - CASA CIVIL
 
 LEI COMPLEMENTAR N° 1.068, DE 8 DE OUTUBRO DE 2020.
 
@@ -41,10 +37,4 @@ Palácio do Governo do Estado de Rondônia, em 8 de outubro de 2020, 132° da Re
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 09/10/2020, às 09:22, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0013976102 e o código CRC 3FCBCE86.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0016.555016/2019-02 SEI nº 0013976102
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=15653408&in… 1/1
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 09/10/2020, às 09:22, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.

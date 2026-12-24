@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 5.321, de 01 de abril de 2022
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.321, DE 1° DE ABRIL DE 2022.
 
 Altera, acresce e revoga dispositivos da Lei n° 3.000, de 25 de março de 2013.
@@ -206,7 +204,3 @@ Descrição Sintética das Atribuições: Atividades rotineiras, de nível auxil
 - Supervisionar e executar os serviços de limpeza e conservação das instalações do prédio; - organizar pedidos de material necessários ao funcionamento dos serviços sob sua responsabilidade; - executar os serviços de limpeza e conservação; - realizar serviços relacionados à cozinha e copa do Órgão; - executar outras atividades compatíveis com o cargo.
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 01/04/2022, às 21:03, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0027731179 e o código CRC 67BFA805.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0018.526686/2021-16 SEI nº 0027731179

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 2.587, de 27 de outubro de 2011
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEIN.2.587 , DE 27 DE OUTUBRO DE 2011.
 
 Dispõe sobre a obrigatoriedade da rede de hospedagem, manter unidade habitacional para pessoa portadora de necessidade especial.

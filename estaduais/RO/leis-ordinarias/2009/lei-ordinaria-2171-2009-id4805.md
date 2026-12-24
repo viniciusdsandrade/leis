@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 2171, DE 13 DE NOVEMBRO DE 2009. Dispõe sobre a obrigatoriedade do uso de veículos registrados e emplacados no Estado de Rondônia para execução de obras e serviços custeados com recursos públicos.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 337, de 10 de maio de 2016
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI PROMULGADA Nº 337 de 10/05/2016
 
 DISPÕE sobre o Turismo Pedagógico nas escolas da rede pública estadual do Amazonas.
@@ -34,5 +32,3 @@ LEI PROMULGADA:
 **Art. 4.º** Esta Lei poderá ser regulamentada para assegurar a sua fiel execução.
 
 **Art. 5.º** Esta Lei entra em vigor na data da sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

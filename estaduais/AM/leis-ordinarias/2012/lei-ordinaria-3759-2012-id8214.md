@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.759, de 30 de maio de 2012
 
-PODER LEGISLATIVO
-
 LEI Nº 3759 de 30/05/2012
 
 ESTABELECE a notificação compulsória no âmbito estadual, para os casos de violência contra crianças e adolescentes, mulheres e idosos, atendidos em serviços de saúde pública.

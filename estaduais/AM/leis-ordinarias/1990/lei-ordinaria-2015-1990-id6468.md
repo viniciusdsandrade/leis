@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.015, de 28 de dezembro de 1990
 
-PODER LEGISLATIVO
-
 LEI Nº 2015 de 28/12/1990
 
 ESTIMA a Receita e Fixa a Despesa do Estado do Amazonas para o exercício financeiro de 1991.

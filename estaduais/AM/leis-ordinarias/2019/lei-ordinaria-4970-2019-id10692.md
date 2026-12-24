@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.970, de 18 de outubro de 2019
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 4.970, DE 13 DE NOVEMBRO DE 2019.
 
 DISPÕE sobre o uso de espaços públicos de publicidade para campanhas educativas de combate a atos de maus-tratos e abandono de animais.
@@ -28,5 +26,3 @@ LEI:
 **Art. 2.º** A campanha educativa será feita por meio das formas já adotadas pelo Estado, mediante palestras e materiais de publicidade que serão afixados nos locais de melhor visibilidade e de grande circulação de pessoas.
 
 **Art. 3.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

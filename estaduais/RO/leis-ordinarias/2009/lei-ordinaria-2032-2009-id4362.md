@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 2032 , DE 10 DE MARÇO DE 2009. Autoriza o Poder Executivo a abrir crédito adicional suplementar para adequar as modalidades constantes da Lei n° 2.009, de 29 de dezembro de 2008, que estão em desacordo com o disposto no Manual de Despesa Nacional, aprovado pela Portaria Conjunta n° 3, de 14 de outubro 2008.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:

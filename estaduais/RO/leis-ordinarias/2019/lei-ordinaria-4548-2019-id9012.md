@@ -39,7 +39,7 @@ ANEXO I CRÉDITO SUPLEMENTAR POR SUPERAVIT FINANCEIRO
 
 1300 69.338,09
 
-R$ 628.782,80 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=8503244&infr... 1/3
+R$ 628.782,80
 
 ANEXO II CRÉDITO SUPLEMENTAR POR EXCESSO DE ARRECADAÇÃO
 
@@ -69,6 +69,6 @@ Tipo
 
 OUTRAS TRANSFERÊNCIAS 17589911 A 0216 MULTIGOVERNAMENTAIS 17.956.137,39
 
-R$ 17.956.137,39 sei Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 23/08/2019, às 13:06, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1° e 2°, do Decreto n° 21.794, de 5 Abril de 2017. A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 7478800 e o código CRC 94D963D8. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=8503244&infr... 2/3
+R$ 17.956.137,39 sei Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 23/08/2019, às 13:06, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1° e 2°, do Decreto n° 21.794, de 5 Abril de 2017.
 
-Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0035.258692/2019-02 SEl n° 7478800 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=8503244&infr... 3/3
+Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0035.258692/2019-02 SEl n° 7478800

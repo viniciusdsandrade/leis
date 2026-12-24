@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 132 Disponibilização: 01/07/2021 Publicação: 01/07/2021
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.040, DE 1° DE JULHO DE 2021.
 
 Autoriza o Poder Executivo a abrir Crédito Adicional Suplementar por Superavit Financeiro, até o valor de R$ 97.783.862,16.
@@ -35,7 +33,7 @@ MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 ANEXO ÚNICO
 
-CRÉDITO ADICIONAL SUPLEMENTAR POR SUPERAVIT FINANCEIRO SUPLEMENTA Fonte Código Especificação Despesa de Valor Recurso TRIBUNAL DE JUSTIÇA DO ESTADO DE RONDÔNIA - 50.358.258,38 TJRO ASSEGURAR O PAGAMENTO DE BENEFÍCIOS E DESPESAS 03.001.02.122.2073.2088 339092 0300 50.358.258,38 DE CARÁTER INDENIZATÓRIO FUNDO DE 47.425.603,78 https://sei.sistemas.ro.gov.br/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=20922453&infra\_… 1/3
+CRÉDITO ADICIONAL SUPLEMENTAR POR SUPERAVIT FINANCEIRO SUPLEMENTA Fonte Código Especificação Despesa de Valor Recurso TRIBUNAL DE JUSTIÇA DO ESTADO DE RONDÔNIA - 50.358.258,38 TJRO ASSEGURAR O PAGAMENTO DE BENEFÍCIOS E DESPESAS 03.001.02.122.2073.2088 339092 0300 50.358.258,38 DE CARÁTER INDENIZATÓRIO FUNDO DE 47.425.603,78
 
 INFORMATIZAÇÃO, EDIFICAÇÃO E APERFEIÇOAMENTO DOS SERVIÇOS JUDICIÁRIOS - FUJU PROMOVER A ESPECIALIZAÇÃO, O APERFEIÇOAMENTO E O FOMENTO À PESQUISA PARA 03.011.02.061.2062.1461 MAGISTRADOS E 339014 0601 52.500,00 SERVIDORES DO PODER JUDICIÁRIO E DA ADMINISTRAÇÃO PÚBLICA DO ESTADO DE RONDÔNIA
 
@@ -69,8 +67,6 @@ MANTER OS SERVIÇOS 03.011.02.122.2073.2265 339039 0601 1.176.713,18 EXTRAJUDICI
 
 449040 0601 75.100,00
 
-https://sei.sistemas.ro.gov.br/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=20922453&infra\_… 2/3
-
 449052 0601 1.630.000,00
 
 ATUALIZAR SOLUÇÃO DE TECNOLOGIA DA 03.011.02.126.2079.1169 339014 0601 51.480,00 INFORMAÇÃO E
@@ -88,9 +84,3 @@ ATUALIZAR SOLUÇÃO DE TECNOLOGIA DA 03.011.02.126.2079.1169 339014 0601 51.480,
 TOTAL R$ 97.783.862,16
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 01/07/2021, às 09:45, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0018797077 e o código CRC FB3E8D13.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.180571/2021-54 SEI nº 0018797077
-
-https://sei.sistemas.ro.gov.br/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=20922453&infra\_… 3/3

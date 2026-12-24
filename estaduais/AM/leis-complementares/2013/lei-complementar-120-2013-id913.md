@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 120, de 13 de junho de 2013
 
-PODER LEGISLATIVO
-
 LEI COMPLEMENTAR Nº 120/2013 de 13/06/2013
 
 Ementa: ACRESCENTA dispositivos à Lei Orgânica do Tribunal de Contas do Estado do Amazonas.

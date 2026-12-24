@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 174, de 26 de dezembro de 2013
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI PROMULGADA Nº 174 de 26/12/2013
 
 DISPÕE sobre a obrigatoriedade das Unidades Hospitalares e Profissionais da Área Médica a fornecer ao paciente o prontuário de atendimento médico no ato da comunicação de alta e dá outras providências.
@@ -36,5 +34,3 @@ LEI PROMULGADA:
 **Art. 6.º** Sem prejuízo das demais sanções cabíveis, em caso de descumprimento do que preceitua esta Lei, ficam ainda as instituições particulares passíveis de multa no valor de 1.000 UFIR/AM a serem revertidas para o Fundo Estadual de Saúde.
 
 **Art. 7.º** Esta Lei entra em vigor na data de sua publicação, tendo as instituições o prazo de 30 (trinta) dias para se adequarem o que se refere esta norma.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 2348, DE 10 DE NOVEMBRO DE 2010. Autoriza o Poder Executivo Estadual proceder a cessão de uso gratuito de área rural de propriedade do Estado de Rondônia para o Município de Colorado D'Oeste, nas condições que especifica.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:

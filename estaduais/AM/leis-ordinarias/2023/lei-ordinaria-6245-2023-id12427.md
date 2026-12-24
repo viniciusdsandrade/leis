@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.245, de 02 de junho de 2023
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.245, DE 2 DE JUNHO DE 2023.
 
 RECONHECE a saudação “A Paz do Senhor Jesus” como Patrimônio Cultural de Natureza Imaterial do Estado do Amazonas.
@@ -28,5 +26,3 @@ DECRETA:
 **Art. 2º** Para fins do exposto nesta Lei, o Poder Executivo do Estado do Amazonas procederá aos registros necessários nos livros do órgão competente, nos termos da legislação pertinente.
 
 **Art. 3º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

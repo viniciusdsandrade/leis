@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 199 Disponibilização: 09/10/2020 Publicação: 09/10/2020
 
-GOVERNADORIA - CASA CIVIL
-
 LEI Nº 4.870, DE 8 DE OUTUBRO DE 2020.
 
 Autoriza o Poder Executivo a abrir Crédito Adicional Especial e Crédito Adicional Suplementar, ambos por Excesso de Arrecadação, até o valor de R$ 18.390.555,58, e cria Ação, em favor da Unidade Orçamentária Fundo Estadual de Desenvolvimento da Cultura - FEDEC/RO.
@@ -43,8 +41,6 @@ MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 CRÉDITO ADICIONAL ESPECIAL POR EXCESSO DE ARRECADAÇÃO
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=15653690&in… 1/3
-
 Código Especificação Despesa Fonte Valor de Recurso FUNDO ESTADUAL DE DESENVOLVIMENTO DA 3.880.000,00 CULTURA - FEDEC/RO APOIO AOS 16.013.13.392.2093.0007 TRABALHADORES DO 3390 0223 3.880.000,00 SETOR CULTURAL TOTAL R$ 3.880.000,00
 
 ## ANEXO II
@@ -58,8 +54,6 @@ Fonte Código Especificação Despesa de Valor Recurso FUNDO ESTADUAL DE DESENVO
 CRÉDITO POR EXCESSO DE ARRECADAÇÃO EXCESSO
 
 Fonte Código Especificação Tipo de Valor Recurso OUTRAS TRANSFERÊNCIAS DA UNIÃO - 17189911 A 0223 18.390.555,58 PRINCIPAL TOTAL R$ 18.390.555,58
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=15653690&in… 2/3
 
 ## ANEXO IV
 
@@ -83,10 +77,4 @@ Unidade de Medida: Unidade.
 
 Meta Física: Não acumulativa.
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 09/10/2020, às 09:22, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0013976367 e o código CRC 630966B7.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.372030/2020-70 SEI nº 0013976367
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=15653690&in… 3/3
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 09/10/2020, às 09:22, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.

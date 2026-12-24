@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.051, de 23 de junho de 2014
 
-PODER LEGISLATIVO
-
 LEI Nº 4051 de 23/06/2014
 
 ALTERA, na forma que especifica, a remuneração dos servidores do Instituto de Pesos e Medidas do Estado do Amazonas - IPEM, e dá outras providências.

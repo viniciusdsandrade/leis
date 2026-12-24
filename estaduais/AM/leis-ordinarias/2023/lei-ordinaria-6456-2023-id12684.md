@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.456, de 22 de setembro de 2023
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 INCLUI todo procedimento cirúrgico, solicitação de consultas e exames destinados a pacientes diagnosticados com descolamento de retina na fila de Urgência do Sistema Nacional de Regulação (SISREG).
 
 A ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
@@ -36,5 +34,3 @@ DECRETA:
 **Art. 4º** Esta Lei entra em vigor na data de sua publicação. PAÇO DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS, em Manaus, 30 de agosto de 2023.
 
 Deputado Carlinhos Bessa Presidente, em exercício
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

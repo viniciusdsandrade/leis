@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.931, de 21 de junho de 2022
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.931, DE 21 DE JUNHO DE 2022.
 
 DISPÕE sobre a obrigatoriedade das concessionárias dos serviços públicos de água e energia a disponibilizar o pagamento via cartão de crédito ou débito no momento do corte do serviço por fatura vencida.
@@ -34,5 +32,3 @@ DECRETA:
 **§ 3º** Em não havendo quitação total dos débitos, existentes, o corte no serviço poderá ser executado.
 
 **Art. 3º** Esta Lei entra em vigor 90 (noventa) dias após a data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

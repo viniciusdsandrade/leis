@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 2.224, de 21 de dezembro de 2009
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 2224, DE 21 DE DEZEMBRO DE 2009.
 
 Declara de utilidade pública a Associação de Assistência e Recuperação de Vítimas de Álcool e das Drogas Resgate Vidas - AARV, do Município de Pimenta Bueno.

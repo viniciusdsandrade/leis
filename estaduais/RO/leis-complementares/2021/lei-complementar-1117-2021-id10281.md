@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 252 Disponibilização: 27/12/2021 Publicação: 23/12/2021
 
-GOVERNADORIA - CASA CIVIL
-
 LEI COMPLEMENTAR N° 1.117, DE 22 DE DEZEMBRO DE 2021. Incorpora cargos à Secretaria de Estado de Planejamento, Orçamento e Gestão - SEPOG, altera Anexo da Lei Complementar n° 965, de 20 de dezembro de 2017, altera Anexo da Lei n° 1.948, de 28 de agosto de 2008 e dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei Complementar:
@@ -42,8 +40,6 @@ art. 117 da Lei Complementar n° 965, de 2017, o direito concedido nos termos do
 **§ 2°** A Gratificação de Atividades Específica - GAE não será devida aos servidores que forem cedidos ou removidos a outros Poderes, das esferas Federal, Distritais e Municipais.
 
 **Art. 6°** Os atuais servidores públicos ocupantes de Cargos de Direção Superior - CDS que forem exonerados e nomeados em função da presente reestruturação, sem descontinuidade do vínculo, excepcionalmente, ficam dispensados da apresentação da documentação exigida no ato da nomeação.
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25475048&in… 1/7
 
 **§ 1°** Aplica-se a regra do caput deste artigo na hipótese de decorrer prazo inferior a 30 (trinta) dias, contado entre a nomeação e a exoneração do servidor público em Cargos de Direção Superior - CDS.
 
@@ -84,8 +80,6 @@ I - gerir todo patrimônio mobiliário do Estado envolvendo a incorporação e a
 II - receber todo material permanente e fiscalizar todo material de consumo adquirido pelas Secretarias de Estado, com exceção da SESAU e SEDUC;
 
 III - incorporar, tombar e dar baixa de todos os bens permanentes do Estado;
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25475048&in… 2/7
 
 IV - formular planos e programas em sua área de competência, observadas as diretrizes governamentais e estratégicas;
 
@@ -133,8 +127,6 @@ II - promover o desenvolvimento de programas de aperfeiçoamento gerencial e de 
 
 III - promover congressos, simpósios, seminários e encontros sobre temas de interesse específico de Entidades representativas da comunidade, facilitando a discussão dos temas e as proposições da política relacionadas com a gestão de pessoas da Administração Estadual;
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25475048&in… 3/7
-
 IV - promover pesquisas teóricas e aplicadas no campo da Ciência da Administração, com vista ao incremento do conhecimento na área;
 
 V - elaborar e executar programas de formação inicial, aperfeiçoamento de carreiras, desenvolvimento técnico-gerencial e de capacitação permanente de agentes públicos;
@@ -163,7 +155,7 @@ MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 “ANEXO II CARGOS DE DIREÇÃO SUPERIOR - ADMINISTRAÇÃO PÚBLICA ESTADUAL DIRETA E INDIRETA
 
-Secretaria de Estado do Planejamento, Orçamento e Gestão - SEPOG CARGO QUANT SÍMBOLO Secretário de Estado do Planejamento, Orçamento e Gestão 1 SUBSÍDIO Secretário Adjunto SEPOG 1 CDS-16 Diretor Executivo SEPOG 1 CDS-15 Coordenador Estadual de Planejamento Governamental 1 CDS-14 Coordenador de Políticas Públicas 1 CDS-14 Coordenador de Desenvolvimento de Pessoas 1 CDS-14 Coordenador Administrativo e Financeiro 1 CDS-14 Coordenador do Núcleo de Apoio à PGE 1 CDS-14 Assessor Especial V SEPOG 1 CDS-13 Assessor Especial IV SEPOG 2 CDS-12 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25475048&in… 4/7
+Secretaria de Estado do Planejamento, Orçamento e Gestão - SEPOG CARGO QUANT SÍMBOLO Secretário de Estado do Planejamento, Orçamento e Gestão 1 SUBSÍDIO Secretário Adjunto SEPOG 1 CDS-16 Diretor Executivo SEPOG 1 CDS-15 Coordenador Estadual de Planejamento Governamental 1 CDS-14 Coordenador de Políticas Públicas 1 CDS-14 Coordenador de Desenvolvimento de Pessoas 1 CDS-14 Coordenador Administrativo e Financeiro 1 CDS-14 Coordenador do Núcleo de Apoio à PGE 1 CDS-14 Assessor Especial V SEPOG 1 CDS-13 Assessor Especial IV SEPOG 2 CDS-12
 
 Assessor Especial III SEPOG 4 CDS-11 Assessor Especial II SEPOG 7 CDS-10 Assessor Especial I SEPOG 27 CDS-09 Ouvidor da SEPOG 1 CDS-08 Assessor SEPOG VIII 18 CDS-08 Assessor SEPOG VII 13 CDS-07 Assessor SEPOG VI 15 CDS-06 Assessor SEPOG V 35 CDS-05 Assessor SEPOG IV 09 CDS-04 Assessor SEPOG III 12 CDS-03 Assessor SEPOG II 2 CDS-02 Assessor SEPOG I 10 CDS-01 TOTAL 164 -
 
@@ -171,7 +163,7 @@ Assessor Especial III SEPOG 4 CDS-11 Assessor Especial II SEPOG 7 CDS-10 Assesso
 
 Superintendência Estadual de Gestão de Pessoas - SEGEP
 
-CARGO QUANT. SÍMBOLO Superintendente Estadual de Gestão de Pessoas 1 CDS-16 Assessor Especial do Gabinete 2 CDS-12 Assessor de Gabinete 1 CDS-09 Assessor Técnico I 1 CDS-07 Assessor Técnico II 2 CDS-05 Chefe de Redação Oficial 1 CDS-09 Controlador Interno 1 CDS-09 Assessor de Controle Interno 1 CDS-06 Assistente de Sistema de Controle Interno 2 CDS-04 Coordenador da Assessoria Técnica 1 CDS-12 Coordenador Administrativo e Financeiro 1 CDS-12 Chefe do Setor Financeiro 1 CDS-05 Gerente de Concursos e Posses 1 CDS-08 Gerente de Proventos 1 CDS-08 Assessor Técnico de Proventos 1 CDS-07 Gerente do Centro de Perícias Médicas 1 CDS-09 Assessor de Perícias Médicas 1 CDS-04 Chefe do Núcleo de Arquivo Oficial 1 CDS-07 Coordenador de Gestão de Recursos Humanos 1 CDS-12 Chefe de Núcleo 1 CDS-05 Chefe Especial de Núcleo 2 CDS-06 Chefe de Equipe 3 CDS-03 Diretor Executivo de Pagamento 1 CDS-14 Assessor Especial de Pagamento 1 CDS-10 Assessor de Conformidade de Pagamento I 2 CDS-08 Assessor de Conformidade de Pagamento II 1 CDS-07 Assessor de Conformidade de Pagamento III 2 CDS-07 Chefe do Protocolo de Pagamento 1 CDS-05 Gerente do Sistema de Pagamento 1 CDS-08 Assessor de Liberação Bancária 1 CDS-06 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25475048&in… 5/7
+CARGO QUANT. SÍMBOLO Superintendente Estadual de Gestão de Pessoas 1 CDS-16 Assessor Especial do Gabinete 2 CDS-12 Assessor de Gabinete 1 CDS-09 Assessor Técnico I 1 CDS-07 Assessor Técnico II 2 CDS-05 Chefe de Redação Oficial 1 CDS-09 Controlador Interno 1 CDS-09 Assessor de Controle Interno 1 CDS-06 Assistente de Sistema de Controle Interno 2 CDS-04 Coordenador da Assessoria Técnica 1 CDS-12 Coordenador Administrativo e Financeiro 1 CDS-12 Chefe do Setor Financeiro 1 CDS-05 Gerente de Concursos e Posses 1 CDS-08 Gerente de Proventos 1 CDS-08 Assessor Técnico de Proventos 1 CDS-07 Gerente do Centro de Perícias Médicas 1 CDS-09 Assessor de Perícias Médicas 1 CDS-04 Chefe do Núcleo de Arquivo Oficial 1 CDS-07 Coordenador de Gestão de Recursos Humanos 1 CDS-12 Chefe de Núcleo 1 CDS-05 Chefe Especial de Núcleo 2 CDS-06 Chefe de Equipe 3 CDS-03 Diretor Executivo de Pagamento 1 CDS-14 Assessor Especial de Pagamento 1 CDS-10 Assessor de Conformidade de Pagamento I 2 CDS-08 Assessor de Conformidade de Pagamento II 1 CDS-07 Assessor de Conformidade de Pagamento III 2 CDS-07 Chefe do Protocolo de Pagamento 1 CDS-05 Gerente do Sistema de Pagamento 1 CDS-08 Assessor de Liberação Bancária 1 CDS-06
 
 Chefe do Núcleo de Pagamento 1 CDS-06 Chefe do Núcleo de Cálculo 1 CDS-06 Gerente de Supervisão de Pagamento 1 CDS-08 Assessor de Obrigações Sociais e Fiscais 1 CDS-06 Chefe do Núcleo de Supervisão de Pagamento 1 CDS-06 Chefe do Núcleo de Regras de Negócio 1 CDS-06 Assessor 1 CDS-01 Corregedor-Geral 1 CDS-13 Chefe de Cartório da Corregedoria 1 CDS-07 Assessor Técnico da Corregedoria 6 CDS-06 Assistente da Corregedoria 7 CDS-04 TOTAL 60 -
 
@@ -188,11 +180,3 @@ CARGO/CARREIRA CLASSE VENCIMENTO CARGOS I R$ 1.580,10 II R$ 1.999,65 III R$ 2.49
 CARGO/CARREIRA CLASSE VENCIMENTO CARGOS I R$ 1.690,11 II R$ 2.001,69 III R$ 2.550,81 AGENTE DE ATIVIDADE ADMINISTRATIVA EM EXTINÇÃO IV R$ 2.952,75 V R$ 3.698,09 ESPECIAL R$ 4.008,55
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 23/12/2021, às 16:32, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0022973376 e o código CRC CE46112D.
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25475048&in… 6/7
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0035.533027/2021-10 SEI nº 0022973376
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25475048&in… 7/7

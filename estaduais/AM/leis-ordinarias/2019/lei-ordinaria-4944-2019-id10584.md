@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.944, de 04 de outubro de 2019
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 4.944, DE 4 DE OUTUBRO DE 2019.
 
 DISPÕE sobre a Semana Estadual de Educação, Conscientização e Orientação sobre a Síndrome de Berardinelli no âmbito do Estado do Amazonas.
@@ -44,5 +42,3 @@ II – profissionalizar e aperfeiçoar profissionais da saúde, da educação e 
 **Art. 4.º** As unidades de educação, sendo públicas ou privadas, assim como as organizações não governamentais, associações e entidades para implementação dos objetivos pretendidos pela Semana Estadual de Educação, Conscientização e Orientação sobre a Síndrome de Berardinelli poderão celebrar parcerias com unidades de saúde do Estado.
 
 **Art. 5.º** Esta Lei entra em vigor na data de sua publicação
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

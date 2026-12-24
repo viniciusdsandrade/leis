@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 1.002, de 19 de novembro de 2018
 
-20/11/2018 SEI/ABC - 3721291 - Lei Complementar
-
 CASA CIVIL - CASA CIVIL
 
 LEI COMPLEMENTAR N. 1.002, DE 19 DE NOVEMBRO DE 2018. Acrescenta o inciso IX ao artigo 1º e o artigo 13-A à Lei Complementar nº 996, de 27 de setembro de 2018, que “Institui o Fundo de Amparo e Proteção a Vítimas e Testemunhas Ameaçadas. ”.
@@ -43,9 +41,3 @@ Palácio do Governo do Estado de Rondônia, em 19 de novembro de 2018, 131º da 
 DANIEL PEREIRA Governador
 
 Documento assinado eletronicamente por Daniel Pereira, Governador, em 20/11/2018, às 10:38, conforme horário oficial de Brasília, com fundamento no caput III, art. 12 do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site h p://sei.sistemas.ro.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código verificador 3721291 e o código CRC B637355A.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0037.065907/2018-34 SEI nº 3721291
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=4282113&infr… 1/1

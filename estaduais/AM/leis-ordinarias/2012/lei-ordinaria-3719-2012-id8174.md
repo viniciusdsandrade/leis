@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.719, de 12 de março de 2012
 
-PODER LEGISLATIVO
-
 LEI Nº 3719 de 12/03/2012
 
 CRIA o Sistema Integrado das Ações de Segurança Pública do Programa Ronda no Bairro, estabelecendo normas para a sua organização e manutenção, CRIA cargos de provimento em comissão na Secretaria de Estado de Segurança Pública, ALTERA a Lei Delegada n. 79, de 18 de maio de 2007 e dá outras providências.

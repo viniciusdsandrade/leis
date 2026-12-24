@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
-
 LEI N.° 6.127 DE 16 DE DEZEMBRODE 1999. CRIA A SECRETARIA DE ESTADO DA SECSTRIA, COMERCIO E RSOVIDENCIAS SEICS PROVIDENCIAS CORRELATAS. Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei: TITULO I Da Caracterização e da Competência
 
 **Art. 1.°** - Fica criada a Secretaria de Estado da Indústria, Comércio e Serviços - SEICS, órgão integrante da Administração Direta do Poder Executivo do Estado de Alagoas, à qual compete organizar, dirigir, controlar e executar a política de desenvolvimento da economia alagoana, nos setores secundário e terciário do Estado, cabendo-lhe:
@@ -180,8 +178,6 @@ TITULO IV Dos Programas e Projetos Especiais
 **Art. 25** - Para execução desta Lei fica o Poder Executivo autorizado a abrir ao orçamento vigente crédito especial, utilizando para tanto os recursos previstos no artigo 43, inciso III, da Lei n.° 4.320, de 17 de março de 1964.
 
 **Art. 26** - Esta Lei entra em vigor na data de sua publicação. PALÁCIO MARECHAL FLORIANO PEIXOTO, EM MACEIÓ, 16 DE dezembro DE 1999, 111° DA REPÚBLICA. RONALDO LESSA GOVERNADOR Publicado ra pia Contarido os Hosponsá!
-
-ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
 
 ANEXO I A que se refere o art. 18 da Lei n.° 6 1C7. de Jl/12/94 SECRETARIA DE ESTADO DE INDUSTRIA, COMÉRCIO E SERVIÇOS - SEICS PARTE I - ÓRGÃOS DE DIREÇÃO E ASSESSORAMENTO ORGÃO SIMBOLO QTD. CARGO/FUNÇÃO SECRETARIO DE ESTADO SE
 

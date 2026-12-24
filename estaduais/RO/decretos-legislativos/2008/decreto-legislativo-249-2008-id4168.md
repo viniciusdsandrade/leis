@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 249, de 27 de março de 2008
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 249, DE 27 DE MARÇO DE 2008.
 
 Concede a Medalha do Mérito Legislativo ao Subtenente PM Carlos Antonio Santos Estima.

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N. 3.817, DE 14DE JUNHO DE 2016. Autoriza o Poder Executivo a transferir, mediante doação, imóvel pertencente ao Estado de Rondônia ao Instituto Federal de Educação, Ciência e Tecnologia de Rondônia - IFRO.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:

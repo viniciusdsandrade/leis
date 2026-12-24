@@ -54,5 +54,3 @@ V - efetuar qualquer outra atividade que achar pertinente para que as empresas i
 **Parágrafo único.** A subcomissão será composta por: coordenadoria técnica, secretaria, assessoria técnica, assessoria jurídica e assessoria de imprensa.
 
 **Art. 3.º** Esta Resolução entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

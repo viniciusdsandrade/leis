@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.756, de 04 de janeiro de 2019
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.756, DE 4 DE JANEIRO DE 2019.
 
 ALTERA, na forma que especifica, a
@@ -30,5 +28,3 @@ DECRETA:
 **§1.º** A Presidência do Conselho Gestor do FEHIS será exercida pelo Titular da Superintendência Estadual de Habitação - SUHAB, como Órgão Central do Sistema.”
 
 **Art. 2.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444 www.ale.am.gov.br

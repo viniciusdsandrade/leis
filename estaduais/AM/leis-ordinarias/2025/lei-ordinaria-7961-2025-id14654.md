@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.961, de 10 de dezembro de 2025
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.961, DE 10 DE DEZEMBRO DE 2025.
 
 VEDA às operadoras de planos de assistência médico-hospitalar a recusa da contratação de plano de saúde por consumidor negativado nos órgãos de proteção ao crédito.
@@ -30,5 +28,3 @@ LEI:
 **Art. 3º** O Poder Executivo regulamentará a presente Lei, a fim de assegurar a sua fiscalização e execução.
 
 **Art. 4º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

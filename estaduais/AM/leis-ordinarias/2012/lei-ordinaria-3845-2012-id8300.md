@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.845, de 26 de dezembro de 2012
 
-PODER LEGISLATIVO
-
 LEI Nº 3845 de 26/12/2012
 
 ESTIMA a receita e fixa a despesa do Estado para o exercício financeiro de 2013.

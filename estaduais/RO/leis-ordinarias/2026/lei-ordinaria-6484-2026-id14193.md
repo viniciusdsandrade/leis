@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 135 Disponibilização: 15/07/2026 Publicação: 15/07/2026
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI N° 6.484, DE 14 DE JULHO DE 2026.
 
 Dispõe sobre a criação da honraria “Selo Empresa Aliada no Combate à Violência contra a Mulher” no âmbito do estado de Rondônia e dá outras providências.
@@ -42,8 +40,6 @@ IV - garantir a equiparação salarial entre mulheres e homens que desempenhem a
 **Art. 3°** Além dos requisitos do artigo 2°, as empresas também poderão ser avaliadas por:
 
 I - implementarem projetos ou tecnologias que contribuam efetivamente para a proteção e segurança das mulheres, como aplicativos de denúncia, sistemas de monitoramento ou redes de apoio;
-
-Lei N° 6.484, DE 14 DE JULHO DE 2026. (74004741) SEI 0005.003848/2026-98 / pg. 1
 
 II - desenvolverem campanhas internas de conscientização para colaboradores e a comunidade em geral sobre a violência de gênero;
 
@@ -76,11 +72,3 @@ Rondônia, 14 de julho de 2026; 205° da Independência e 138° da República.
 ALEXANDRE MIGUEL Governador em exercício
 
 Documento assinado eletronicamente por ALEXANDRE MIGUEL, Governador em Exercício, em 15/07/2026, às 09:57, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-Lei N° 6.484, DE 14 DE JULHO DE 2026. (74004741) SEI 0005.003848/2026-98 / pg. 2
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 74004741 e o código CRC 95D1B358.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.003848/2026-98 SEI nº 74004741
-
-Lei N° 6.484, DE 14 DE JULHO DE 2026. (74004741) SEI 0005.003848/2026-98 / pg. 3

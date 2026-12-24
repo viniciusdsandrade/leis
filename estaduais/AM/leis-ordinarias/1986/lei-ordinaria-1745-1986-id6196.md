@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.745, de 08 de janeiro de 1986
 
-PODER LEGISLATIVO
-
 LEI Nº 1745 de 08/01/1986
 
 DISPÕE supletivamente ao que determina a Legislação Federal sobre o controle de agrotóxicos e outros biocidas no território do Estado do Amazonas e dá outras providências.

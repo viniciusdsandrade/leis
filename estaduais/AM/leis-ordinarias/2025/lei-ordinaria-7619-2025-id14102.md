@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.619, de 02 de julho de 2025
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.619, DE 2 DE JULHO DE 2025.
 
 INSTITUI o Dia Estadual do Fiscal Agropecuário e do Fiscal Assistente Agropecuário.
@@ -26,5 +24,3 @@ DECRETA:
 **Art. 1º** Fica instituído o Dia Estadual do Fiscal Agropecuário e do Fiscal Assistente Agropecuário, a ser comemorado anualmente, no dia 30 de junho, no Estado do Amazonas.
 
 **Art. 2º** Esta Lei entra em vigor da data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

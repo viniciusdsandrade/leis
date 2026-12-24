@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI COMPLEMENTAR N. 885 , DE 27 DE JUNHO DE 2016. Altera a redação de dispositivo e do Anexo II da Lei Complementar n° 841, de 27 de novembro de 2015, que "Altera e acrescenta dispositivos das Leis Complementares n° 827, de 15 de julho de 2015; n° 622, de 11 de julho de 2011; n° 447, de 2 de junho de 2008; n° 68, de 9 de dezembro de 1992, e Lei n° 2.981, de 5 de março de 2013; revoga a Lei Complementar n° 706, de 10 de abril de 2013, e o artigo 47, da Lei Complementar n° 827, de 15 de julho de 2015, e altera a denominação da Superintendência de Gestão de Suprimentos, Logística e Gastos Públicos Essenciais - SUGESPE e dá outras providênciasiạẠạ
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei Complementar:

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.514, de 15 de setembro de 2017
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.514, DE 15 DE SETEMBRO DE 2017.
 
 CONCEDE o Título de Cidadão do Amazonas ao Senhor ALFREDO WAGNER BERNO DE ALMEIDA.
@@ -28,5 +26,3 @@ DECRETA:
 **Parágrafo único.** O Título, referido no caput deste artigo, será entregue em Sessão Especial da Assembleia Legislativa, que ocorrerá em dia e hora a serem definidos pela Mesa Diretora.
 
 **Art. 2.º** Esta Lei entra em vigor na data da sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444 www.ale.am.gov.br

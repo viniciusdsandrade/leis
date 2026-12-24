@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 22, de 25 de junho de 1999
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI COMPLEMENTAR Nº 22/1999 de 25/06/1999
 
 Ementa: MODIFICA regras da Lei Complementar nº 01, de 30 de março de 1990, e dá outras providências.
@@ -32,5 +30,3 @@ Art. 1º- O caput do art. 74 da Lei Complementar nº 01, de 30 de março de 1990
 **Parágrafo único** - Os processos de aposentadoria dos Defensores Públicos do Estado serão instruídos pela Defensoria Pública do Estado e submetidos à Secretaria de Estado da Administração, Coordenação e Planejamento, para exame e posterior encaminhamento ao Governador do Estado.
 
 **Art. 5º** - Revogadas as disposições em contrário, esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

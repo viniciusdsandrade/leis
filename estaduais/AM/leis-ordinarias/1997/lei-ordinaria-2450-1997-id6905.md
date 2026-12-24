@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.450, de 16 de julho de 1997
 
-PODER LEGISLATIVO
-
 LEI Nº 2450 de 16/07/1997
 
 DISPÕE sobre as Diretrizes Orçamentárias para o exercício de 1998, e dá outras providências.

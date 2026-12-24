@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.262, de 19 de dezembro de 2024
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.262, DE 19 DE DEZEMBRO DE 2024.
 
 DISPÕE sobre o direito à micropigmentação paramédica nas hipóteses de serviços de cirurgia plástica reconstrutiva de mama prestados pelo Sistema Único de Saúde.
@@ -30,5 +28,3 @@ DECRETA:
 **Parágrafo único.** Aos entes privados que celebrarem convênio com o Poder Executivo, poderão ser concedidos meios compensatórios de incentivos fiscais.
 
 **Art. 3º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

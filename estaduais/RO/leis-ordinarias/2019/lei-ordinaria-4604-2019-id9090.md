@@ -55,7 +55,7 @@ V - autoajuda;
 
 VI - infanto-juvenil; e
 
-VII - outras expressões culturais, desde que aprovadas por órgão a ser definido pelo Poder Executivo. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=9187185&infr... 1/2
+VII - outras expressões culturais, desde que aprovadas por órgão a ser definido pelo Poder Executivo.
 
 01/10/2019
 
@@ -71,4 +71,4 @@ IV - outras instituições de incentivo à leitura e cultura, ficará a critéri
 
 **Art. 5º.** Fica o Poder executivo autorizado a abrir créditos orçamentários para atender a presente Lei.
 
-**Art. 6°.** Esta Lei entra em vigor na data de sua publicação. Palácio do Governo do Estado de Rondônia, em 27 de setembro de 2019, 131° da República. MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em sei! 27/09/2019, às 12:37, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 19 e 2°, do Decreto n° 21.794, de 5 Abril de 2017. eletronica A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 8093014 e o código CRC EB9A7F61. Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0005.397585/2019-48 SEl n° 8093014 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=9187185&infr.…. 2/2
+**Art. 6°.** Esta Lei entra em vigor na data de sua publicação. Palácio do Governo do Estado de Rondônia, em 27 de setembro de 2019, 131° da República. MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em sei! 27/09/2019, às 12:37, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 19 e 2°, do Decreto n° 21.794, de 5 Abril de 2017. eletronica  Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0005.397585/2019-48 SEl n° 8093014

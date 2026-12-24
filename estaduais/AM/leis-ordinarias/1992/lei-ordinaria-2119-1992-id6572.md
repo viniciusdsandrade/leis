@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.119, de 05 de maio de 1992
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2119 de 05/05/1992
 
 AUTORIZA a Companhia de Saneamento do Amazonas - COSAMA, a conceder um desconto de 40% sobre as contas atrasadas e dá outras providências.
@@ -30,5 +28,3 @@ Parágrafo Único - O usuário que por razões econômicas não possa ser benefi
 **Art. 4º** - Fica a Companhia de Saneamento do Amazonas – COSAMA autorizada a baixar instruções para a fiel execução desta Lei.
 
 **Art. 5º** - Revogadas as disposições em contrário, esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

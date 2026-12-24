@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 171 Disponibilização: 11/09/2023 Publicação: 08/09/2023
 
-GOVERNADORIA - CASA CIVIL
-
 LEI COMPLEMENTAR N° 1.199, DE 8 DE SETEMBRO DE 2023. Fixa o subsídio dos membros da Defensoria Pública do Estado de Rondônia, na forma do artigo 39, § 4° e do artigo 134, §§ 2° e 4°, ambos da Constituição Federal, altera a Lei Complementar n° 117, de 4 de novembro de 1994, e a Lei Complementar n° 553, de 31 de dezembro de 2009, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei Complementar:
@@ -128,7 +126,3 @@ Corregedor-Auxiliar 1 DPE-VR-03 35%
 Coordenador de Núcleo de Comarca ou 38 DPE-VR-04 10% Especializado ”(NR)
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 08/09/2023, às 17:59, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0041477596 e o código CRC E7F1E629.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0005.004183/2023-97 SEI nº 0041477596

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 2206, DE 18 DE DEZEMBRO DE 2009. Autoriza o Poder Executivo a conceder direito real de uso de edificação de imóvel, bens e equipamentos, da Escola Estadual de Ensino Fundamental Tancredo de Almeida Neves, de forma gratuita.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:

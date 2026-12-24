@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 280, de 30 de junho de 2009
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 280, DE 30 DE JUNHO DE 2009.
 
 Concede Título Honorífico de Cidadã do Estado de Rondônia à Bispa Franciléia de Castro Gomes Oliveira, da Igreja Mundial do Poder de Deus.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 152, de 21 de maio de 2013
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI PROMULGADA Nº 152 de 21/05/2013
 
 DISPÕE sobre a materialização das normas relativas aos direitos individuais e difusos da categoria de professores de língua espanhola do Estado do Amazonas considerando as disposições pertinentes da Lei Federal n. 11.161/2005.
@@ -32,5 +30,3 @@ LEI PROMULGADA:
 **Art. 3.º** O descumprimento ao disposto na presente Lei constitui improbidade administrativa nos termos do artigo 11, I, da Lei Federal n. 8.429/1992.
 
 **Art. 4.º** Esta Lei entrará em vigor na data de sua publicação, revogando-se as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

@@ -16,8 +16,6 @@ baixado_em: 2026-10-15
 
 O.O.nO
 
-Assembleia Legislativa do Estado de Rondônia
-
 DECRETO LEGISLATIVO N° 738, DE 23 DE OUTUBRO DE 2017.
 
 Concede o Título de Cidadão do Estado de Rondônia ao Pr. Roberto Ferreira de Carvalho.

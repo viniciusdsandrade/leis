@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 108 Disponibilização: 17/06/2024 Publicação: 14/06/2024
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.794, DE 14 DE JUNHO DE 2024. Autoriza o Poder Executivo a abrir crédito adicional suplementar por superávit financeiro, em favor da unidade orçamentária Secretaria de Estado de Finanças - Sefin e crédito adicional suplementar por anulação, em favor da unidade orçamentária Superintendência de Gestão dos Gastos Públicos Administrativos - Sugesp, até o valor de R$ 12.000.000,00.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -56,7 +54,3 @@ SUPERINTENDÊNCIA DE GESTÃO DOS GASTOS PÚBLICOS 12.000.000,00 ADMINISTRATIVOS 
 PROMOVER A 11.009.04.131.2128.2557 339039 2.711.0 490.000,00 PUBLICIDADE LEGAL
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 14/06/2024, às 17:26, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0049783830 e o código CRC EE8F0AB0.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.001488/2024-71 SEI nº 0049783830

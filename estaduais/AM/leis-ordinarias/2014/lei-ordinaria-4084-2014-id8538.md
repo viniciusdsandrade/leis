@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.084, de 17 de novembro de 2014
 
-PODER LEGISLATIVO
-
 LEI Nº 4084 de 17/11/2014
 
 DISPÕE sobre a extinção da Unidade Gestora do Projeto Copa – UGP COPA e sua absorção pela Fundação Vila Olímpica “Danilo Duarte de Mattos Areosa”, e dá outras providências.

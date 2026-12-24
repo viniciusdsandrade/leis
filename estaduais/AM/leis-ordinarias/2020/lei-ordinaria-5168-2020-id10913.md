@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.168, de 06 de abril de 2020
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.168, DE 6 DE ABRIL DE 2020.
 
 OBRIGA os estabelecimentos públicos e privados que utilizem emissão de senha a disponibilizar senhas em Braille e a instituir chamada de voz.
@@ -30,5 +28,3 @@ DECRETA:
 **Art. 3.º** As multas aplicadas serão revertidas para o Fundo Estadual de Defesa do Consumidor - FUNDECOM.
 
 **Art. 4.º** Esta Lei entra em vigor 120 (cento e vinte) dias após a sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

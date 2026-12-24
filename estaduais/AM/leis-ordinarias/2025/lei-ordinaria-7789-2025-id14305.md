@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.789, de 18 de setembro de 2025
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.789, DE 18 DE SETEMBRO DE 2025.
 
 DISPÕE sobre o treinamento dos colaboradores das empresas que operam na rede de transporte público estadual para assegurar o direito ao transporte e à mobilidade da pessoa com deficiência ou com mobilidade reduzida.
@@ -40,5 +38,3 @@ DECRETA:
 **Art. 5º** O Poder Executivo expedirá os regulamentos necessários para a fiel execução desta Lei.
 
 **Art. 6º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.112, de 06 de agosto de 2002
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEIN° 1112 , DE 6 DE AGOSTO DE 2002. Institui o cadastro de instrutores de escolinhas, clubes esportivos e centros culturais e recreativos, para o exercício das atividades com menores de 16 (dezesseis) anos no âmbito do Estado.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei: Art. Io Fica instituído no âmbito dos Conselhos Municipais Tutelares da Criança e do Adolescen tes o cadastro de instrutores de escolinhas, clubes esportivos e centros culturais e recreativos.

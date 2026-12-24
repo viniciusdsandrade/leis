@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.975, de 31 de agosto de 1990
 
-PODER LEGISLATIVO
-
 LEI Nº 1975 de 31/08/1990
 
 INSTITUI e Regulamenta o Fundo Especial do Meio Ambiente e de Apoio ao Desenvolvimento Científico e Tecnológico FUNCITEC/AM e dá outras providências.

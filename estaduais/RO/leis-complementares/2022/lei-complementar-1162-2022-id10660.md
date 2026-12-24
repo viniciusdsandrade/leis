@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 87 Disponibilização: 12/05/2022 Publicação: 11/05/2022
 
-GOVERNADORIA - CASA CIVIL
-
 LEI COMPLEMENTAR N° 1.162, DE 11 DE MAIO DE 2022.
 
 Altera e acresce dispositivos à Lei Complementar n° 1.100, de 18 de outubro de 2021.
@@ -51,14 +49,6 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa de
 
 Palácio do Governo do Estado de Rondônia, em 11 de maio de 2022, 134° da República.
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=28850294&in… 1/2
-
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 11/05/2022, às 17:57, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0028743979 e o código CRC B989CB99.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0005.069009/2022-17 SEI nº 0028743979
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=28850294&in… 2/2

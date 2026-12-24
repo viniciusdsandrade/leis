@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.041, de 08 de março de 2006
 
-PODER LEGISLATIVO
-
 LEI Nº 3041 de 08/03/2006
 
 ALTERA, na forma que especifica a Lei n° 2.814, de 21 de julho de 2003. (Estabelece critérios para evolução na Carreira dos Praças da Polícia Militar) REVOGADA PELA LEI N. 4.044, D.O.E. N. 32.819 DE 09.06.14.

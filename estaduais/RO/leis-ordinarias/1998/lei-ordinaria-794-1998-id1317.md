@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 794, de 23 de novembro de 1998
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 LEI N° 794, DE 23 DE NOVEMBRO DE 1998.
 
 Matériavetada pelo Governador do Estado e mantido o texto pela Assembléia Legislativa, do Projeto de Lei que "Estende o benefício da Lei n° 770, de 31 de dezembro de 1997, aos servidores públicos da Administração Direta, Autarquias e Fundações do Estado de Rondônia".

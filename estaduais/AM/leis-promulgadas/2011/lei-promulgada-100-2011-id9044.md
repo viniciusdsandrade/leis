@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 100, de 14 de dezembro de 2011
 
-PODER LEGISLATIVO
-
 LEI PROMULGADA Nº 100 de 14/12/2011
 
 INCLUI o autista como portador de deficiência, para fins de fruição dos direitos assegurados nos artigos 244, X e 248 da Constituição do Estado do Amazonas e dá outras providências.

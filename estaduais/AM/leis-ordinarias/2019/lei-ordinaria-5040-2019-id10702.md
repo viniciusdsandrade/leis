@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.040, de 02 de dezembro de 2019
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.040, DE 2 DE DEZEMBRO DE 2019.
 
 INSTITUI o Dia dos Cuidados com a Voz no Estado do Amazonas.
@@ -28,5 +26,3 @@ DECRETA:
 **Art. 2.º** Para promoção do Dia dos Cuidados com a Voz, deverão ocorrer ações de divulgação em escolas, órgãos e espaços públicos, por meio de campanhas, palestras, materiais gráficos educativos, tais como folders, cartazes, panfletos e outros.
 
 **Art. 3.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 253 Disponibilização: 05/01/2021 Publicação: 30/12/2020
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 4.937, DE 30 DE DEZEMBRO DE 2020. Altera a Lei nº 2.936 de 26 de dezembro de 2012, que “Dispõe sobre a fixação de emolumentos relativos aos atos praticados pelos serviços notariais e de registro, em face das disposições da
 
 Lei Federal n° 10.169, de 29 de dezembro de 2000, e dá outras providências” alterada pela Lei Federal n° 13.986/2020 (Lei do Agro).
@@ -39,7 +37,7 @@ Código Discriminação 302, “j” Registros de cédulas ou nota de crédito e
 
 2. Acima do valor de referência de (R$ 45.006,67), serão devidos os valores abaixo descritos:
 
-R$128,59 Não incide - R$ Não incide - R$ R$ Não incide - Lei Lei https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17313576&infra\_s… 1/2
+R$128,59 Não incide - R$ Não incide - R$ R$ Não incide - Lei Lei
 
 5,31 13.986/2020 13.986/2020 Lei 1,12 135,02 13.986/2020
 
@@ -51,12 +49,6 @@ Não incide - Não incide - Não incide - R$ R$ R$ R$
 
 Lei Lei Lei 237,50 11,38 1,12 250,00 13.986/2020 13.986/2020 13.986/2020
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 30/12/2020, às 18:24, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 30/12/2020, às 18:24, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do
 
 Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0015477173 e o código CRC C4E94951.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.510265/2020-23 SEI nº 0015477173
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17313576&infra\_s… 2/2

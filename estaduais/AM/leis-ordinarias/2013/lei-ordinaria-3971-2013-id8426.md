@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.971, de 23 de dezembro de 2013
 
-PODER LEGISLATIVO
-
 LEI Nº 3971 de 23/12/2013
 
 ALTERA a Lei n. 2.826, de 29 de setembro de 2003, e a Lei n. 3.830, de 3 de dezembro 2012, que concedem incentivos fiscais às atividades industrial e comercial, respectivamente, no Estado do Amazonas.

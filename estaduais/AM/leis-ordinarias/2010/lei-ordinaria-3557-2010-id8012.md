@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.557, de 07 de outubro de 2010
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3557 de 07/10/2010
 
 ALTERA os artigos 1º, caput, incisos I, II, III do art. 2º, art. 3º e SUPRIME o art. 4º, da Lei nº 2.885, de 27 de abril de 2004, que “DISPÕE sobre a licença gestante, a licença à adotante e a licença a paternidade e dá outras providências”. (De autoria do Deputado Vicente Lopes)
@@ -34,5 +32,3 @@ III - por 60 (sessenta) dias consecutivos no caso de adoção ou guarda judicial
 **Art. 2º** - Suprime-se da referida Lei o artigo 4º.
 
 **Art. 3º** - Esta lei entra em vigor na data de sua publicação, revogam-se as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.990, de 19 de dezembro de 2025
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.990 DE 19 DE DEZEMBRO DE 2025.
 
 AUTORIZA o Poder Executivo a contratar operação de crédito externo com o Banco Internacional para Reconstrução e Desenvolvimento (BIRD), com garantia da União, no valor de até US$ 60.000.000,00 (sessenta milhões de dólares dos Estados Unidos da América), para o Programa PROGESTÃO-AM, e dá outras providências.
@@ -34,5 +32,3 @@ DECRETA:
 **Art. 5º** Fica o Chefe do Poder Executivo autorizado a abrir créditos adicionais destinados a fazer face aos pagamentos de obrigações decorrentes das operações de crédito ora autorizadas.
 
 **Art. 6º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

@@ -14,8 +14,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 889, de 12 de fevereiro de 2020
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO N. 889, DE 12 DE FEVEREIRO DE 2020.
 
 APROVA os nomes indicados para compor o Comitê Estadual de Transparência Pública.
@@ -33,5 +31,3 @@ REPRESENTAÇÃO MEMBROS TITULARES MEMBROS SUPLENTES
 Controladoria-Geral do Rogério Siqueira de Sá Robson Carvalho da Silva Estado Nogueira Thelcyanne Carvalho Nunes Rodrigo Cavalcante dos Casa Civil Dias Santos Secretaria de Estado de Daniela Lemos Assayag Maura Rafael da Lapa Comunicação Social Secretaria de Estado da Maria da Conceição Guerreiro da Luiz Otávio da Silva Fazenda Silva Processamento de Dados do Afonso Fonseca Fernandes Bruno dos Santos Ferreira Amazonas S/A Secretaria de Estado de Planejamento, Júlio Ramon Marchiore Ivo Jorge Garcez Teixeira Desenvolvimento, Ciência, Teixeira Tecnologia e Inovação Secretaria de Administração de Gestão Tarcio Costa Amorim Lia Lima de Abreu Ayub
 
 **Art. 2.º** Este Decreto Legislativo entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

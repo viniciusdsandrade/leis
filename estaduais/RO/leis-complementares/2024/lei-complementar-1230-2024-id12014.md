@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 84 Disponibilização: 08/05/2024 Publicação: 08/05/2024
 
-GOVERNADORIA - CASA CIVIL
-
 LEI COMPLEMENTAR N° 1.230, DE 8 DE MAIO DE 2024. Altera dispositivos da Lei Complementar n° 303, de 26 de julho de 2004, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei Complementar:
@@ -240,7 +238,3 @@ Secretário do Conselho Superior - Redigir as atas das sessões solenes, ordiná
 Secretário do Colégio de Procuradores de Justiça - Redigir as atas das sessões solenes, ordinárias e extraordinárias do Colégio, assinando-as e colhendo as assinaturas dos demais Procuradores de Justiça, após sua aprovação; organizar todo o material necessário para a realização das sessões, bem como assegurar a realização dos ritos necessários, na forma do Regimento Interno do Colégio de Procuradores de Justiça; manter a guarda dos documentos, correspondências, expedientes e procedimentos afetos ao Colégio; fazer publicar o extrato da sessão na Intranet e, por determinação do Colégio de Procuradores, no Diário Oficial Eletrônico do Ministério Público; supervisionar e controlar os trabalhos administrativos dos servidores auxiliares; encaminhar à Corregedoria-Geral os extratos de atas que versem sobre a vida funcional de membro da Instituição; exercer outras funções que lhe forem atribuídas pelo Regimento Interno ou que lhe sejam inerentes. ” (NR)
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 08/05/2024, às 13:36, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0048086462 e o código CRC 4D926E5A.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0005.001815/2024-41 SEI nº 0048086462

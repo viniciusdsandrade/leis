@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.255, de 16 de setembro de 2020
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.255, DE 16 DE SETEMBRO DE 2020.
 
 DISPÕE sobre a colocação do número de telefone da Ouvidoria da Polícia nas viaturas das Polícias Civil, Militar e de Bombeiros no âmbito do Estado do Amazonas.
@@ -36,5 +34,3 @@ II – multa de UFIR;
 **Art. 4.º** As despesas com a execução desta Lei correrão por conta das dotações orçamentárias próprias.
 
 **Art. 5.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

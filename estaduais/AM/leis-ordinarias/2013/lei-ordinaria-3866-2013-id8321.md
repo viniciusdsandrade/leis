@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.866, de 19 de março de 2013
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3866 de 19/03/2013
 
 AUTORIZA o Poder Executivo a contratar operação de crédito interno junto ao Banco do Brasil S.A. e dá outras providências.
@@ -34,5 +32,3 @@ Lei Complementar n. 101, de 04 de maio de 2000, e das normas e condições fixad
 **Art. 4.º** O orçamento do Estado consignará, anualmente, os recursos necessários ao atendimento das despesas relativas à amortização do principal, juros e demais encargos decorrentes da operação de crédito autorizada por esta Lei.
 
 **Art. 5.º** Revogadas as disposições em contrário, esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

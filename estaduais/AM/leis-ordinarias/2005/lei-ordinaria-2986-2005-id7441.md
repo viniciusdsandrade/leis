@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.986, de 25 de outubro de 2005
 
-PODER LEGISLATIVO
-
 LEI Nº 2986 de 25/10/2005
 
 FIXA a remuneração dos policiais militares e bombeiros militares do Estado do Amazonas e dá outras providências.

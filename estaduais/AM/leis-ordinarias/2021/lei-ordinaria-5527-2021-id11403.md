@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.527, de 07 de julho de 2021
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.527, DE 7 DE JULHO DE 2021.
 
 INSTITUI, no Calendário Oficial do Estado do Amazonas, o dia 24 de fevereiro como o Dia Estadual da Mulher na Política.
@@ -30,5 +28,3 @@ DECRETA:
 **Parágrafo único.** Na data descrita no caput do art. 1.º, poderão ser promovidas atividades de formação pedagógica nas escolas do Estado visando conscientizar sobre a importância da luta social e da incidência política das Organizações de Mulheres para a ampliação da participação política e eleitoral das mulheres no Amazonas.
 
 **Art. 3.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

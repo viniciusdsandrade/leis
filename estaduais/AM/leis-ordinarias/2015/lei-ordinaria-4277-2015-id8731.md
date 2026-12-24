@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.277, de 28 de dezembro de 2015
 
-PODER LEGISLATIVO
-
 LEI Nº 4277 de 28/12/2015
 
 ALTERA a Meta Fiscal de Resultado Primário para o exercício de 2015, prevista na Lei n. 4.064 que dispõe sobre as diretrizes para a elaboração e a execução da Lei Orçamentária de 2015. Reproduzida no D.O.E. Edição n. 33.193 de 30 de dezembro de 2015.

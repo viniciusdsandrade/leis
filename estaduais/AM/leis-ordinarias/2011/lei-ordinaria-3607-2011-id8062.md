@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.607, de 20 de maio de 2011
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3607 de 20/05/2011
 
 AUTORIZA o Chefe do Poder Executivo a abrir crédito adicional especial que especifica, no Orçamento Fiscal vigente da Administração Direta, e dá outras providências.
@@ -37,4 +35,4 @@ ANEXO I (Artigo 1º) – SUPLEMENTAÇÃO
 
 TOTAL 60.274,26 695.476,34
 
-TOTAL POR SECRETARIA 755.750,60 ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46
+TOTAL POR SECRETARIA 755.750,60

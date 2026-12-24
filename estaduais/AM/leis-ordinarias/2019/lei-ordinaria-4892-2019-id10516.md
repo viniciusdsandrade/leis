@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.892, de 24 de julho de 2019
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 4.892, DE 24 DE JULHO DE 2019.
 
 DISPÕE sobre a obrigatoriedade da realização de sessão de cinema adaptada a crianças e adolescentes com Transtorno do Espectro Autista (TEA) e suas famílias no âmbito do Estado do Amazonas.
@@ -48,5 +46,3 @@ DECRETA:
 **Art. 7.º** O PROCON (Programa Estadual de Proteção e Orientação ao Consumidor do Estado do Amazonas) acompanhará e fiscalizará o cumprimento desta Lei. (Promulgado em 30.9.2019, publicado no D.O.E. n. 34.095 de 30.9.19)
 
 **Art. 8.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

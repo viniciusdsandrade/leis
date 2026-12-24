@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.717, de 02 de dezembro de 2021
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.717, DE 2 DE DEZEMBRO DE 2021.
 
 AUTORIZA o Ministério Público do Estado do Amazonas a proceder à permuta de imóvel com a Prefeitura Municipal de Manacapuru/AM.
@@ -34,5 +32,3 @@ DECRETA:
 **Art. 5º** As despesas com escritura e registro de imóvel serão regidas pelas disposições da Lei Estadual nº 2.754/2002.
 
 **Art. 6º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

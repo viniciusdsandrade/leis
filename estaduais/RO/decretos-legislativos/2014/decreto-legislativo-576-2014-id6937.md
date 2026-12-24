@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 576, de 03 de dezembro de 2014
 
-Assembléia Legislativa do Estado de Rondônia
-
 DECRETO LEGISLATIVO N° 576, DE 3 DE DEZEMBRO DE 2014.
 
 Concede a Medalha do Mérito Legislativo ao Senhor Santo José Lyra.

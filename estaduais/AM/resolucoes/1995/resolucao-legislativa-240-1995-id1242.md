@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 240, de 30 de junho de 1995
 
-PODER LEGISLATIVO
-
 RESOLUÇÃO LEGISLATIVA Nº 240/1995 de 30/06/1995
 
 Ementa: DISCIPLINA a concessão do Benefício-Alimentação instituído pela Resolução Legislativa nº 225, de 15.12.94 e dá outras providências

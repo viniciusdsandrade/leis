@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 3.344, de 01 de abril de 2014
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEIN. 3.344 , DE 19 DE ABRIL DE2014.
 
 Declara de utilidade pública a Associação dos Visitantes Voluntários Semeando Amor da Cidade de Jarú - AVV.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 690, de 05 de junho de 2013
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO Nº 690 de 05/06/2013 Ementa:
 
 APROVA os nomes relacionados para comporem o Conselho de Administração da Fundação AMAZONPREV - Fundo Previdenciário do Estado do Amazonas.
@@ -51,4 +49,4 @@ XII - MARCELO MORAES CASTELLO BRANCO, na qualidade de Membro Suplente, represent
 
 XIII - MIRTIL FERNANDES DO VALE, na qualidade de Membro Titular, representante dos segurados ativos e inativos do Ministério Público do Estado do Amazonas.
 
-**Art. 2.º** Este Decreto Legislativo entra em vigor na data de sua publicação. ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46
+**Art. 2.º** Este Decreto Legislativo entra em vigor na data de sua publicação.

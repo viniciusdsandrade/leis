@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.092, de 13 de novembro de 2006
 
-PODER LEGISLATIVO
-
 LEI Nº 3092 de 13/11/2006
 
 CRIA o Conselho Estadual dos Direitos da Mulher, e dá outras providências.

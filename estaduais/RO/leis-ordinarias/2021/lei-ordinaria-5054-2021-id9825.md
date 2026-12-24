@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 135 Disponibilização: 07/07/2021 Publicação: 06/07/2021
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.054, DE 6 DE JULHO DE 2021. Autoriza o Poder Judiciário do Estado de Rondônia a permutar imóvel com o Município de Colorado do Oeste, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -37,16 +35,10 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa de
 
 **Art. 4°** Após a sanção e promulgação desta Lei, o negócio jurídico deverá ser formalizado mediante a lavratura de escrituras públicas, com posteriores registros nas matrículas dos imóveis.
 
-**Parágrafo único.** As despesas com a escritura pública e registro da presente permuta ficarão por conta e responsabilidade das partes permutantes, no que lhes couberem. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=21250323&in… 1/2
+**Parágrafo único.** As despesas com a escritura pública e registro da presente permuta ficarão por conta e responsabilidade das partes permutantes, no que lhes couberem.
 
 **Art. 5°** Esta Lei entra em vigor na data de sua publicação.
 
 Palácio do Governo do Estado de Rondônia, em 6 de julho de 2021, 133° da República.
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 06/07/2021, às 17:55, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0019095735 e o código CRC 80036EE0.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.272230/2021-61 SEI nº 0019095735
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=21250323&in… 2/2

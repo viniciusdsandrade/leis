@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 171 Disponibilização: 11/09/2024 Publicação: 11/09/2024
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.864, DE 11 DE SETEMBRO DE 2024. Autoriza o Poder Executivo a abrir crédito adicional suplementar por superávit financeiro, em favor da Secretaria de Estado de Finanças - Sefin e crédito adicional suplementar por anulação, em favor da unidade orçamentária Recursos Sob a Supervisão da Sefin - RS- Sefin, até o valor de R$ 22.691.399,49.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -43,8 +41,6 @@ CRÉDITO ADICIONAL SUPLEMENTAR POR SUPERÁVIT FINANCEIRO SUPLEMENTA
 
 CRÉDITO POR ANULAÇÃO REDUZ Código Especificação Despesa Fonte Valor de
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=54392948&inf… 1/2
-
 ## ANEXO III
 
 CRÉDITO ADICIONAL SUPLEMENTAR POR ANULAÇÃO SUPLEMENTA
@@ -52,9 +48,3 @@ CRÉDITO ADICIONAL SUPLEMENTAR POR ANULAÇÃO SUPLEMENTA
 RECURSOS SOB A SUPERVISAO DA SEFIN - 22.691.399,49 RS - SEFIN ASSEGURAR OS RECURSOS PARA 14.002.28.843.0000.0012 469077 2.502.0 22.691.399,49 PAGAMENTO DA DÍVIDA FUNDADA INTERNA
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 11/09/2024, às 14:21, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0052741926 e o código CRC 84D63BC1.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.001787/2024-13 SEI nº 0052741926
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=54392948&inf… 2/2

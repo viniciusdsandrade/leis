@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 225, de 10 de maio de 2007
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 225, DE 10 DE MAIO DE 2007.
 
 Concede a Medalha do Mérito Legislativo aJuíza Sandra Aparecida Silvestre de Frias

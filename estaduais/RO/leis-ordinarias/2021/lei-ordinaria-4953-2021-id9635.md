@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 12 Disponibilização: 20/01/2021 Publicação: 19/01/2021
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 4.953, DE 19 DE JANEIRO DE 2021. Institui o Programa de Recuperação de Créditos de ICMS da Fazenda Pública Estadual - REFAZ ICMS, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte Lei:
@@ -42,8 +40,6 @@ art. 5° para pagamento da multa punitiva fica condicionada ao pagamento do impo
 **§ 2°** A parcela do crédito tributário referente ao imposto deverá ser recolhida, conforme a modalidade do benefício escolhida entre as alíneas “a” a “g” dos incisos I a III do art. 5°, por meio de DARE, pago antecipadamente a parcela referente à multa pecuniária, a qual somente será disponibilizada para pagamento na mesma modalidade escolhida ao pagamento do imposto.
 
 **§ 3°** Caso o decurso do prazo previsto no caput ocorra em dia não útil ou sem expediente bancário, o pagamento da parcela única ou da primeira parcela deverá ser antecipada para o dia útil e com expediente bancário anterior àquele.
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17622782&infra\_s… 1/5
 
 **§ 4°** A adesão ao Programa de Recuperação de Créditos de ICMS da Fazenda Pública Estadual - REFAZ ICMS, ficará limitada a débitos consolidados de forma individualizada, por CNPJ ou Inscrição Estadual, em valores de até R$ 200.000.000,00 (duzentos milhões de reais).
 
@@ -76,8 +72,6 @@ a) em parcela única, com redução de até 90% (noventa por cento) das multas p
 b) em até 12 (doze) parcelas mensais e sucessivas, com redução de até 80% (oitenta por cento) das multas punitivas e moratórias e dos juros de mora;
 
 c) em até 24 (vinte e quatro) parcelas mensais e sucessivas, com redução de até 75% (setenta e cinco por cento) das multas punitivas e moratórias e dos juros de mora;
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17622782&infra\_s… 2/5
 
 d) em até 36 (trinta e seis) parcelas mensais e sucessivas, com redução de até 70% (setenta por cento) das multas punitivas e moratórias e dos juros de mora;
 
@@ -115,8 +109,6 @@ III - R$ 200,00 (duzentos reais), em relação às alíneas “b” a “g” do
 
 **§ 3°** Para Pessoa Jurídica não inscrita no Estado de Rondônia aplicar-se-ão os percentuais constantes no inciso I do art. 5°.
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17622782&infra\_s… 3/5
-
 **Art. 6°** Em relação aos débitos quitados com os benefícios previstos nesta Lei, os honorários advocatícios decorrentes de cobrança da dívida ativa serão aplicados no percentual de 5% (cinco por cento) sobre o valor final do débito consolidado, após a aplicação das reduções previstas.
 
 **Parágrafo único.** O valor da parcela mensal referente a honorários advocatícios, a ser recolhido separadamente, não poderá ser inferior a R$ 100,00 (cem reais).
@@ -145,8 +137,6 @@ V - a inclusão de qualquer débito, anteriormente incluído no programa de parc
 
 **Art. 9°** Tratando-se de parcelamento ou reparcelamento em curso ou já rescindido efetuado com os benefícios decorrentes dos programas de parcelamento previstos nas Leis n° 2.840, de 3 de setembro de 2012, n° 3.835, de 27 de junho de 2016, n° 4.214, de 18 de dezembro de 2017 e n° 4.703, de 12 de dezembro de 2019, somente será permitida a adesão ao REFAZ ICMS para pagamento à vista ou parcelado, nos termos das alíneas “b” a “g” dos incisos I a III do art. 5°, desde que a primeira parcela seja de no mínimo 20% (vinte por cento) do valor do saldo devedor.
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17622782&infra\_s… 4/5
-
 **Parágrafo único.** O limite mínimo de que trata o caput não se aplica aos contribuintes que aderiram ao Programa COMPENSA-RO, por meio de pedido administrativo dirigido à Procuradoria-Geral do Estado, nos termos do art. 4° da Lei n° 4.200, de 12 de dezembro de 2017.
 
 **Art. 10.** O benefício de que trata esta Lei:
@@ -167,12 +157,6 @@ Palácio do Governo do Estado de Rondônia, em 19 de janeiro de 2021, 133° da R
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 19/01/2021, às 16:59, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 19/01/2021, às 16:59, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do
 
 Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0015760652 e o código CRC 5D3EB97C.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0030.513686/2020-07 SEI nº 0015760652
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17622782&infra\_s… 5/5

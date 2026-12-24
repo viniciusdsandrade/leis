@@ -31,7 +31,7 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa de
 
 ANEXO I CRÉDITO SUPLEMENTAR POR SUPERAVIT FINANCEIRO SUPLEMENTA Fonte de Código Recurso Valor Despesa Especificação AGÊNCIA ESTADUAL DE VIGILÂNCIA EM SAÚDE DE 699.267,7šłŚł RONDÔNIA- AGEVISA ASSEGURAR A MANUTENÇÃO 17.034.10.122.1015.2087 90.000,00
 
-ADMINISTRATIVA DA UNIDADE https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=8503261 &infr... 1/2
+ADMINISTRATIVA DA UNIDADE &infr... 1/2
 
 - 26/08/2019ł
 
@@ -45,4 +45,4 @@ EXECUTAR AÇÕES DE 17.034.10.305.2023.2263 VIGILÂNCIA EM 73.388,0oął
 
 SAÚDE 0607
 
-156.988,64 4490 0607 150.000,00 TOTAL R$ 699.267,77 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em sei! 23/08/2019, às 13:06, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e assinatura seus §§ 1° e 2°, do Decreto n° 21.794, de 5 Abril de 2017. eletrónica A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 7478815 e o código CRC 0F4D68CC. Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0035.282540/2019-12 SEl n° 7478815 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=8503261&infr... 2/2
+156.988,64 4490 0607 150.000,00 TOTAL R$ 699.267,77 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em sei! 23/08/2019, às 13:06, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e assinatura seus §§ 1° e 2°, do Decreto n° 21.794, de 5 Abril de 2017. eletrónica  Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0035.282540/2019-12 SEl n° 7478815

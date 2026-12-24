@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.006, de 18 de fevereiro de 2014
 
-PODER LEGISLATIVO
-
 LEI Nº 4006 de 18/02/2014
 
 AUTORIZA o Chefe do Poder Executivo a incluir no Plano Plurianual - PPA 2012/2015, programas e ações para a FUNTEC e a abrir crédito adicional especial no Orçamento Fiscal vigente da Administração Indireta, que especifica, e dá outras providências.

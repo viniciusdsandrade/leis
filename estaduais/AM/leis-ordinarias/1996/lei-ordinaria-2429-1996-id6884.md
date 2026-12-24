@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.429, de 16 de dezembro de 1996
 
-PODER LEGISLATIVO
-
 LEI Nº 2429 de 16/12/1996
 
 ALTERA o Regimento de Custas Judiciarias do Estado do Amazonas, Cria o Fundo de Reaparelhamento do Poder Judiciário - FUNREJ - e estabelece percentual para cobrança da taxa Judiciária.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 294, de 18 de dezembro de 2015
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI PROMULGADA Nº 294 de 18/12/2015
 
 PROÍBE a compra, venda, fornecimento e consumo de bebidas alcoólicas em qualquer dos estabelecimentos de ensino mantidos pela administração estadual.
@@ -34,5 +32,3 @@ LEI PROMULGADA:
 **Art. 4º.** As despesas decorrentes da execução desta Lei correrão à conta das dotações orçamentárias próprias.
 
 **Art. 5º.** Esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

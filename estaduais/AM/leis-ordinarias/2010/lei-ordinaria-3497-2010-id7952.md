@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.497, de 07 de abril de 2010
 
-PODER LEGISLATIVO
-
 LEI Nº 3497 de 07/04/2010
 
 AUTORIZA o Poder Executivo Estadual a doar áreas de terras de sua propriedade ao Fundo de Arrendamento Residencial - FAR, representado pela Caixa Econômica Federal. (De autoria do Poder Executivo)

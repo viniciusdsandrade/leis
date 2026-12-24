@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI COMPLEMENTAR N. 821 ,DE 12 DE MAIO DE 2015. Altera a redação dos §§ 2° e 7º do artigo 6º e do
 
 **Parágrafo único** do artigo 16, da Lei Complementar n. 622, de 11 de julho de 2011 e dá outras providências.

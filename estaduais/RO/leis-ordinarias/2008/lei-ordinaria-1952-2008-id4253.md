@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 1952, DE 17 DE SETEMBRO DE 2008. Autoriza o Poder Executivo a realocar as dotações orçamentárias destinadas à construção do Teatro Estadual, orçadas na ação n° 1198 - Construir, restaurar, reformar e ampliar monumentos e espaços culturais da unidade Secretaria de Estado do dos Esportes, da Cultura e do Lazer - SECEL para o Departamento de Obras e Serviços Públicos - DEOSP, ação n° 1390 - Construção, ampliação e reforma de prédios públicos.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:

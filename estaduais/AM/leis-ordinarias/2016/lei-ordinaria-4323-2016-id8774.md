@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.323, de 13 de abril de 2016
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 4323 de 05/05/2016
 
 PROÍBE o uso de símbolos, logomarcas ou cores que personalizem a Administrarão Pública Direta e Indireta no âmbito do Estado do Amazonas e dá outras providências.
@@ -38,5 +36,3 @@ II - Administrações Públicas Diretas e Indiretas dos 62 municípios do Estado
 **Art. 6.º** Revogam-se as disposições em contrário.
 
 **Art. 7.º** Esta Lei entra em vigor noventa (90) dias após sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

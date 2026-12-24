@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.445, de 02 de fevereiro de 2005
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 1445, DE 2 DE FEVEREIRO DE 2005.
 
 Declara de utilidade pública a Associação dos Pro dutores Rurais Cassiano de Castro - APROSCAR, do Município de Teixeirópolis.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 490, de 15 de dezembro de 2008
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI COMPLEMENTAR N° 490 . DE 15 DE DEZEMBRO DE 2008.
 
 Altera simbologia de Cargo de Direção Superior da Secretaria de Estado do Planejamento e Coordenação Geral - SEPLAN.

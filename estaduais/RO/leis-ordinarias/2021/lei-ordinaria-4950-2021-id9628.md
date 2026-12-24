@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 6 Disponibilização: 12/01/2021 Publicação: 12/01/2021
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 4.950, DE 11 DE JANEIRO DE 2021. Dispõe sobre parâmetros específicos sobre inovação tecnológica para microempresas e para as empresas de pequeno porte no Estado de Rondônia. O VICE-GOVERNADOR, no exercício do cargo de GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte Lei:
 
 **Art. 1°** As agências de fomento, as Instituições Científicas e Tecnológicas (ICTs), os núcleos de inovação tecnológica e as instituições de apoio do Governo do Estado de Rondônia manterão programas específicos para as microempresas e para as empresas de pequeno porte, observando-se o seguinte:
@@ -41,7 +39,7 @@ I - inovação: a concepção de um novo produto ou processo de fabricação, be
 
 II - agência de fomento: órgão ou instituição de natureza pública ou privada que tenha entre os seus objetivos o financiamento de ações que visem a estimular e promover o desenvolvimento da ciência, tecnologia e da inovação;
 
-III - Instituição Científica e Tecnológica (ICT): órgão ou entidade da administração pública que tenha por missão institucional, entre outras, executar atividades de pesquisa básica ou aplicada de caráter científico ou tecnológico; https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17472295&infra\_s… 1/2
+III - Instituição Científica e Tecnológica (ICT): órgão ou entidade da administração pública que tenha por missão institucional, entre outras, executar atividades de pesquisa básica ou aplicada de caráter científico ou tecnológico;
 
 IV - núcleo de inovação tecnológica: núcleo ou órgão constituído por uma ou mais ICTs com a finalidade de gerir sua política de inovação;
 
@@ -55,10 +53,4 @@ V - instituição de apoio: instituições criadas sob o amparo da Lei no 8.958,
 
 Palácio do Governo do Estado de Rondônia, em 11 de janeiro de 2021, 133° da República.
 
-JOSÉ ATÍLIO SALAZAR MARTINS Governador em exercício Documento assinado eletronicamente por JOSÉ ATÍLIO SALAZAR MARTINS, Vice-Governador, em 12/01/2021, às 12:52, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0015622361 e o código CRC 35F550A3.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.514530/2020-42 SEI nº 0015622361
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17472295&infra\_s… 2/2
+JOSÉ ATÍLIO SALAZAR MARTINS Governador em exercício Documento assinado eletronicamente por JOSÉ ATÍLIO SALAZAR MARTINS, Vice-Governador, em 12/01/2021, às 12:52, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.

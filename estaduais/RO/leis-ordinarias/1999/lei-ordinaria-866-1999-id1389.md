@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 SI
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 866 , DE 23 DE DEZEMBRO DE 1999.
 
 Introduz alterações na Lei n° 688, de 27 de dezembro de 1996, alterada pelas Leis n°s 765, de 29 de dezembro de 1997, 787, de 08 de julho de 1998 e 828, de 07 de julho de 1999, que instituiu o Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação - ICMS, e dá outras providências.

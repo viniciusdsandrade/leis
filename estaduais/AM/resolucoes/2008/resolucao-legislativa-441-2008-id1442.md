@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 441, de 09 de setembro de 2008
 
-PODER LEGISLATIVO
-
 RESOLUÇÃO LEGISLATIVA Nº 441/2008 de 09/09/2008
 
 Ementa: DISPÕE sobre a criação da Frente Parlamentar em Defesa dos Direitos da Criança, do Adolescente e do Idoso, e dá outras providências.

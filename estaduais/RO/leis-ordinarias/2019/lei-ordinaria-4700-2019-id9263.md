@@ -39,7 +39,7 @@ II - o Programa Estadual Mamãe Cheguei.
 
 **Art. 4°.** Fica estabelecido o benefício no valor fixo de R$ 100,00 (cem reais) mensais em pecúnia, a ser concedido pelo Poder Executivo Estadual, à família beneficiária do Programa Criança Feliz
 
-**§ 1º.** A distribuição do benefício observará as metas, os critérios de elegibilidade e priorização de concessão e as condicionalidades a serem definidas em ato do Poder Executivo. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=10579344&in... 1/3
+**§ 1º.** A distribuição do benefício observará as metas, os critérios de elegibilidade e priorização de concessão e as condicionalidades a serem definidas em ato do Poder Executivo.
 
 **§ 2º.** O valor em pecúnia de que trata o caput deste artigo, será depositado em conta bancária dos beneficiários, criada pelo agente financeiro e exclusiva a este fim, para saque por meio de cartão magnético específico, pessoal e intransferível.
 
@@ -67,6 +67,6 @@ Art 6°. O Kit Enxoval mencionado no artigo 5°, compreenderá itens relevantes 
 
 **Art. 10.** A execução dos Programas constantes no Plano de Proteção da Primeira Infância, intitulado "Crescendo Bem", será realizada em observância à disponibilidade financeira e orçamentária do Estado.
 
-**Art. 11.** Esta Lei entra em vigor na data de sua publicação. Palácio do Governo do Estado de Rondônia, em 12 de dezembro de 2019, 132° da República. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=105793448in... 2/3
+**Art. 11.** Esta Lei entra em vigor na data de sua publicação. Palácio do Governo do Estado de Rondônia, em 12 de dezembro de 2019, 132° da República.
 
-MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em sei! 12/12/2019, às 15:57, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e assinatura eletrônica seus §§ 19 e 2°, do Decreto nº 21.794, de 5 Abril de 2017. A autenticidade deste documento pode ser conferida no site portal do SEL, informando o código verificador 9351946 e o código CRC D595766B. Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0026.531609/2019-56 SEl n° 9351946 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=10579344&in... 3/3
+MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em sei! 12/12/2019, às 15:57, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e assinatura eletrônica seus §§ 19 e 2°, do Decreto nº 21.794, de 5 Abril de 2017.  Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0026.531609/2019-56 SEl n° 9351946

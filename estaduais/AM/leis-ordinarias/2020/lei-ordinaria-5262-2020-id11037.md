@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.262, de 24 de setembro de 2020
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.262, DE 24 DE SETEMBRO DE 2020.
 
 GARANTE aos pacientes das redes pública e privada de saúde do Estado o direito de acesso ao prontuário médico por meio eletrônico.
@@ -44,5 +42,3 @@ DECRETA:
 **Art. 7.º** O Poder Executivo poderá regulamentar esta Lei estabelecendo as normas necessárias ao seu fiel cumprimento.
 
 **Art. 8.º** Esta Lei entra em vigor na data da sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

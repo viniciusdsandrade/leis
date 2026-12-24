@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 243 Disponibilização: 22/12/2022 Publicação: 21/12/2022
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.495, DE 20 DE DEZEMBRO DE 2022. Institui a campanha Juventude Protagonista do Estado de Rondônia.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -47,16 +45,8 @@ IX - contribuir com o empoderamento do jovem, o desenvolvimento de ideias inovad
 
 **Art. 4°** Esta Lei entra em vigor na data de sua publicação.
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=34963533&in… 1/2
-
 Palácio do Governo do Estado de Rondônia, em 20 de dezembro de 2022, 135° da República.
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 21/12/2022, às 19:17, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0034474526 e o código CRC 7B413093.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.072190/2022-31 SEI nº 0034474526
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=34963533&in… 2/2

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 140, de 16 de dezembro de 1986
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N2 140 , DE 16 DE DEZEMBRO DE 1986.
 
 Declara de Utilidade Pública o Cruzeiro Esporte Clube.

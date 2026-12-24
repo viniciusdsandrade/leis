@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.437, de 16 de setembro de 2009
 
-PODER LEGISLATIVO
-
 LEI Nº 3437 de 16/09/2009
 
 CRIA o SUBCOMANDO DE PRONTO ATENDIMENTO E RESGATE – SUBPAR, estabelece normas para a sua organização e manutenção, e dá outras providências.

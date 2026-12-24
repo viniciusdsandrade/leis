@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 6.310, de 09 de janeiro de 2026
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI N° 6.310, DE 9 DE JANEIRO DE 2026.
 
 Dispõe sobre a política de luta contra a discriminação à criança, ao adolescente e ao adulto com deficiência nas instituições públicas ou privadas de qualquer modalidade de ensino no estado de Rondônia e dá outras providências.

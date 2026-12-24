@@ -14,8 +14,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 958, de 24 de março de 2021
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO N. 958, DE 24 DE MARÇO DE 2021.
 
 APROVA os nomes indicados para compor o Conselho Fiscal da Fundação de Amparo à Pesquisa do Estado do Amazonas – FAPEAM.
@@ -29,5 +27,3 @@ DECRETO LEGISLATIVO:
 RECONDUZIR NOME FUNÇÃO MARIOMAR DE SALES LIMA Presidente FRANCISCO MOREIRA FILHO Membro CLILSON CASTRO VIANA Suplente MÁRCIA RIBEIRO MADURO Suplente DESIGNAR LUCILENE FLORÊNCIO VIANA Membro
 
 **Art. 2.º** Este Decreto Legislativo entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

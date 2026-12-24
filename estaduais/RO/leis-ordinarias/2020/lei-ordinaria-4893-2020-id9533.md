@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 235 Disponibilização: 02/12/2020 Publicação: 02/12/2020
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 4.893, DE 2 DE DEZEMBRO DE 2020. Autoriza o Poder Executivo a abrir Crédito Adicional Suplementar por Excesso de Arrecadação, até o valor de R$ 335.202.786,56, em favor da Unidade Orçamentária Secretaria de Estado de Finanças - SEFIN e Crédito Adicional Suplementar por Anulação e altera o título do código do quadro da Fonte/Destinação de Recursos “61”, disposto no § 3º do artigo 10 da Lei nº 4.535, de 17 de julho de 2019.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte Lei:
@@ -39,7 +37,7 @@ Anexos I e IV.
 
 § 3°...............................................................................................................................
 
-ESPECIFICAÇÃO DAS FONTES/DESTINAÇÕES DE RECURSOS https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=16798674&infra\_… 1/10
+ESPECIFICAÇÃO DAS FONTES/DESTINAÇÕES DE RECURSOS
 
 61 Recursos Destinados ao Combate da Covid-19, Ações de enfrentamentos e Mitigação dos seus efeitos financeiros - inciso II, do art. 5º da Lei Complementar Federal nº 173, de 27 de maio de 2020.
 
@@ -58,8 +56,6 @@ CRÉDITO SUPLEMENTAR POR EXCESSO DE ARRECADAÇÃO SUPLEMENTA Fonte Código Espec
 ## ANEXO II
 
 CRÉDITO POR EXCESSO DE ARRECADAÇÃO EXCESSO Fonte Código Especificação Tipo de Valor Recurso OUTRAS TRANSFERÊNCIAS DA UNIÃO - 17189911 A 0261 335.202.786,56 PRINCIPAL TOTAL R$ 335.202.786,56
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=16798674&infra\_… 2/10
 
 ## ANEXO III
 
@@ -87,7 +83,7 @@ CRÉDITO ADICIONAL SUPLEMENTAR POR ANULAÇÃO SUPLEMENTA Fonte Código Especific
 
 3191 0261 87.000,00 SUPERINTENDÊNCIA ESTADUAL 921.185,00 DE DESENVOLVIMENTO
 
-Ô https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=16798674&infra\_… 3/10
+Ô
 
 ECONÔMICO E INFRAESTRUTURA - SEDI
 
@@ -123,7 +119,7 @@ SUPERINTENDÊNCIA DE GESTÃO DOS GASTOS PÚBLICOS 5.424.575,00 ADMINISTRATIVOS -
 
 11.025.26.122.1015.2234 PESSOAL ATIVO E ENCARGOS 3190 0261 8.223.000,00
 
-3191 0261 465.000,00 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=16798674&infra\_… 4/10
+3191 0261 465.000,00
 
 FUNDAÇÃO DE AMPARO AO 168.200,00 DESENVOLVIMENTO DAS AÇÕES CIENTÍFICAS E TECNOLÓGICAS E À PESQUISA DO ESTADO DE RONDÔNIA - FAPERO
 
@@ -155,7 +151,7 @@ SECRETARIA DE ESTADO DO PLANEJAMENTO, ORÇAMENTO E 19.264.893,44 GESTÃO - SEPOG
 
 13.009.04.122.1015.2234 PESSOAL ATIVO E ENCARGOS 3190 0261 237.900,00
 
-3191 0261 3.100,00 SECRETARIA DE ESTADO DE 18.870.265,00 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=16798674&infra\_… 5/10
+3191 0261 3.100,00 SECRETARIA DE ESTADO DE 18.870.265,00
 
 FINANÇAS - SEFIN
 
@@ -189,7 +185,7 @@ ASSEGURAR AUXÍLIOS DE PESSOAL 15.001.06.181.1015.2415 3390 0261 1.600,00 INATIV
 
 15.001.06.183.1015.2149 3390 0261 1.439.000,00 AUXÍLIOS - PC
 
-15.001.06.183.1015.2411 PESSOAL ATIVO E ENCARGOS 3190 0261 3.923.550,00 SOCIAIS - POLITEC 3191 0261 661.000,00 15.001.06.331.1025.2435 REALIZAR PAGAMENTOS DO 3190 0261 17.650.000,00 SISTEMA DE PROTEÇÃO SOCIAL E https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=16798674&infra\_… 6/10
+15.001.06.183.1015.2411 PESSOAL ATIVO E ENCARGOS 3190 0261 3.923.550,00 SOCIAIS - POLITEC 3191 0261 661.000,00 15.001.06.331.1025.2435 REALIZAR PAGAMENTOS DO 3190 0261 17.650.000,00 SISTEMA DE PROTEÇÃO SOCIAL E
 
 PENSIONISTAS - PM REALIZAR PAGAMENTOS DO 15.001.06.331.1025.2437 SISTEMA DE PROTEÇÃO SOCIAL E 3190 0261 1.085.000,00 PENSIONISTAS - BM SECRETARIA DE ESTADO DA 50.000.000,00 EDUCAÇÃO - SEDUC DESENVOLVER ATIVIDADES DE 16.001.12.368.2124.2378 3390 0261 13.440.000,00 APOIO À EDUCAÇÃO BÁSICA MODERNIZAR A INFRAESTRUTURA 16.001.12.126.2125.2387 4490 0261 36.560.000,00 TECNOLÓGICA DE TI SUPERINTENDÊNCIA ESTADUAL DA JUVENTUDE, CULTURA, 345.750,00 ESPORTE E LAZER - SEJUCEL
 
@@ -214,8 +210,6 @@ PENSIONISTAS - PM REALIZAR PAGAMENTOS DO 15.001.06.331.1025.2437 SISTEMA DE PROT
 17.033.10.122.1015.2091 3390 0261 14.000,00
 
 17.033.10.122.1015.2234 PESSOAL ATIVO E ENCARGOS 3190 0261 154.500,00
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=16798674&infra\_… 7/10
 
 3191 0261 15.600,00 AGÊNCIA ESTADUAL DE VIGILÂNCIA EM SAÚDE DE 1.231.600,00 RONDÔNIA - AGEVISA
 
@@ -249,8 +243,6 @@ https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web
 
 SECRETARIA DE ESTADO DA 21.882.115,00 JUSTIÇA - SEJUS 21.001.14.122.1015.2091 ATENDER A SERVIDORES COM 3390 0261 1.188.615,00
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=16798674&infra\_… 8/10
-
 21.001.14.122.1015.2234 PESSOAL ATIVO E ENCARGOS 3190 0261 15.878.500,00
 
 3191 0261 2.300.000,00 3190 0216 15.000,00 ASSEGURAR ASSISTÊNCIA MÉDICA 21.001.14.421.2102.2950 3390 0261 2.500.000,00 AOS APENADOS SECRETARIA DE ESTADO DA ASSISTÊNCIA E DO 1.932.083,40 DESENVOLVIMENTO SOCIAL - SEAS ASSEGURAR A MANUTENÇÃO 23.001.04.122.1015.2087 3390 0261 3.908,40 ADMINISTRATIVA DA UNIDADE
@@ -275,14 +267,6 @@ https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web
 
 R$ TOTAL 335.202.786,56
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=16798674&infra\_… 9/10
-
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 02/12/2020, às 12:56, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 02/12/2020, às 12:56, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do
 
 Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0014998535 e o código CRC EB58CBCB.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.481369/2020-66 SEI nº 0014998535
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=16798674&infra… 10/10

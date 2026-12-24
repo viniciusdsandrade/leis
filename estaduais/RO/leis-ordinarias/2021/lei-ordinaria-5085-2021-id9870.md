@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 170 Disponibilização: 24/08/2021 Publicação: 24/08/2021
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N°5.085, DE 24 DE AGOSTO DE 2021. Autoriza o Poder Executivo a abrir Crédito Adicional Suplementar por Superavit Financeiro, Crédito Adicional Suplementar por Anulação e Crédito Adicional Suplementar por Excesso de Arrecadação, até o valor de R$ 2.652.934,64, em favor da Unidade Orçamentária Fundação Rondônia de Amparo ao Desenvolvimento das Ações Científicas e Tecnológicas e à Pesquisa do Estado de Rondônia - FAPERO.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -39,7 +37,7 @@ Anexo I.
 
 Palácio do Governo do Estado de Rondônia, em 24 de agosto de 2021, 133° da República.
 
-MARCOS JOSÉ ROCHA DOS SANTOS https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=22375567&in… 1/4
+MARCOS JOSÉ ROCHA DOS SANTOS
 
 Governador
 
@@ -61,8 +59,6 @@ SECRETARIA DE ESTADO DO PLANEJAMENTO, 361.389,96 ORÇAMENTO E GESTÃO - SEPOG IM
 
 ## ANEXO III
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=22375567&in… 2/4
-
 CRÉDITO ADICIONAL SUPLEMENTAR POR ANULAÇÃO SUPLEMENTA
 
 Código Especificação Despesa de Valor
@@ -81,8 +77,6 @@ TOTAL R$ 69.440,00
 
 ## ANEXO V
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=22375567&in… 3/4
-
 CRÉDITO POR EXCESSO DE ARRECADAÇÃO EXCESSO
 
 Código Especificação Tipo de Valor
@@ -90,9 +84,3 @@ Código Especificação Tipo de Valor
 OUTRAS TRANSFERÊNCIAS DE PESSOAS 24780191 FÍSICAS NÃO ESPECIFICADAS A 0240 69.440,00 ANTERIORMENTE - PRINCIPAL TOTAL R$ 69.440,00
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 24/08/2021, às 11:31, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0020125808 e o código CRC 15930E46.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.234704/2021-10 SEI nº 0020125808
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=22375567&in… 4/4

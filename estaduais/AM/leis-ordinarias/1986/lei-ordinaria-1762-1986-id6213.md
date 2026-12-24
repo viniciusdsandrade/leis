@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.762, de 17 de novembro de 1986
 
-PODER LEGISLATIVO
-
 LEI Nº 1762 de 17/11/1986
 
 DISPÕE sobre o Estatuto dos Funcionários Públicos Civis do Estado do Amazonas. (ERRATA D.Of. nº 26.126, de 25.11.86

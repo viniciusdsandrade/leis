@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.969, de 13 de dezembro de 2013
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3969 de 13/12/2013
 
 DISPÕE sobre a criação de cargos de provimento em comissão no Quadro de Cargos da Casa Civil, constante da Lei Delegada n. 120, de 18 de maio de 2007, e dá outras providências.
@@ -28,5 +26,3 @@ DISPÕE sobre a criação de cargos de provimento em comissão no Quadro de Carg
 **Art. 4.º** As despesas decorrentes da execução desta Lei correrão à conta das dotações próprias consignadas no orçamento do Poder Executivo para a Casa Civil.
 
 **Art. 5.º** Revogadas as disposições em contrário, esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.459, de 10 de julho de 2026
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 8.459, DE 10 DE JULHO DE 2026.
 
 DISPÕE sobre a denominação do Centro Integrado de Atendimento a Crianças e Adolescentes Vítimas ou Testemunhas de Violência do Amazonas.
@@ -28,5 +26,3 @@ DECRETA:
 **Parágrafo único.** A denominação ora instituída tem por objetivo preservar a memória da criança Lorena Ferreira Rodrigues, vítima de violência, representando a luta contínua da sociedade e do Estado do Amazonas contra toda forma de violação de direitos da infância e da adolescência.
 
 **Art. 2º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

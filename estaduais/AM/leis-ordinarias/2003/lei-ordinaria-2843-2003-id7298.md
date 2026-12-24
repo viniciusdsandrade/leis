@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.843, de 31 de outubro de 2003
 
-PODER LEGISLATIVO
-
 LEI Nº 2843 de 31/10/2003
 
 Cria o Certificado de Responsabilidade Social para empresas estabelecidas no âmbito do Estado do Amazonas e dá outras providências.

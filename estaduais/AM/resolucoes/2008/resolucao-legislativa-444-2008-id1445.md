@@ -32,5 +32,3 @@ II - o projeto de Lei de Diretrizes Orçamentárias será encaminhado até sete 
 III - o projeto de Lei Orçamentária do Estado será encaminhado até dois meses do encerramento do exercício financeiro e devolvido para sanção até o encerramento da sessão legislativa”.
 
 **Art. 2º** - Esta Resolução entrará em vigor na data de sua publicação, revogam-se as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

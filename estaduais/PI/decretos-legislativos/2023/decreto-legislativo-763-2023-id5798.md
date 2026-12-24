@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 763, de 05 de setembro de 2023
 
-PROPOSIÇÃO 2023/SEGOV-PI/SGI/PROTO-ALEPI-SEGOV Teresina/PI, 11 de
-
 DECRETO LEGISLATIVO Nº 763 DE 05 DE SETEMBRO DE 2023 Dispõe sobre a concessão de Título de Cidadão Piauiense ao Senhor Luiz Felipe Baleia Tenuto Rossi.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ, Faço saber que o Poder Legislativo, nos termos dos artigos 27, V “g” do Regimento Interno, aprovou e eu, em obediência ao disposto no art. 19, VI, “j” do mesmo Regimento, promulgo o seguinte:
@@ -28,14 +26,6 @@ DECRETO LEGISLATIVO
 **Art. 3º** Este Decreto Legislativo entra em vigor na data de sua publicação. PALÁCIO PETRÔNIO PORTELLA, em Teresina (PI), 05 de
 
 18/09/2023, às 09:27, conforme horário oficial de Brasília, com fundamento
-
-código verificador 9133674 e o código CRC 31113EA5.
-
-SEI nº 9133674
-
-SEGOV\_Proposição SEGOV-PI/SGI/PROTO-ALEPI-SEGOV 9133674 SEI 00010.008762/2023-30 / pg. 1
-
-EXPEDIENTE 2023/SEGOV-PI/SGI/PROTO-ALEPI-SEGOV Teresina/PI, 15 de
 
 OFÍCIO PRES. SGM Nº 206/2023
 
@@ -54,11 +44,3 @@ Atenciosamente
 (Assinado eletronicamente)
 
 18/09/2023, às 09:29, conforme horário oficial de Brasília, com fundamento
-
-SEGOV\_Expediente SEGOV-PI/SGI/PROTO-ALEPI-SEGOV 9211919 SEI 00010.008762/2023-30 / pg. 2
-
-código verificador 9211919 e o código CRC 873664A4.
-
-SEI nº 9211919
-
-SEGOV\_Expediente SEGOV-PI/SGI/PROTO-ALEPI-SEGOV 9211919 SEI 00010.008762/2023-30 / pg. 3

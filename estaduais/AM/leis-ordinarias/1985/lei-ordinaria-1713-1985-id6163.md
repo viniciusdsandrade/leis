@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.713, de 06 de novembro de 1985
 
-PODER LEGISLATIVO
-
 LEI Nº 1713 de 06/11/1985
 
 DISPÕE sobre o Quadro de Pessoal Estatutário da Secretaria de Estado de Administração e dá outras providências.

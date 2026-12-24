@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.921, de 18 de novembro de 2025
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.921 DE 18 DE NOVEMBRO DE 2025. ALTERA, na forma que especifica, a Lei Ordinária nº 7.127, de 17 de outubro de 2024, que “DISPÕE sobre a proibição da reprodução em mídias digitais, televisivas e apresentações culturais e artísticas de conteúdo sexual vinculado às crianças em todo o Estado do Amazonas”.
 
 A ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
@@ -42,5 +40,3 @@ II – a aplicação das sanções contratuais cabíveis.
 **§ 2º** Incumbe preferencialmente à SEJUSC – Secretaria de Estado de Justiça, Direitos Humanos e Cidadania, em parceria com os órgãos de segurança pública e outras instituições relevantes, ou outro órgão público indicado pelo Poder Executivo para realizar, de maneira regional, ações integradas voltadas ao combate de exposição de crianças e adolescentes a conteúdos sexuais.” (NR).
 
 **Art. 3º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

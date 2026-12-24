@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.584, de 18 de junho de 2025
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.584, DE 18 DE JUNHO DE 2025. DECLARA a Utilidade Pública do INSTITUTO ICM – INTEGRAL CLÍNICA MÉDICA.
 
 A ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
@@ -26,5 +24,3 @@ DECRETA:
 **Parágrafo único.** A Utilidade Pública prevista no caput aplica-se, no que couber, no âmbito do Estado do Amazonas, responsabilizando-se o Poder Executivo pelas providências necessárias ao cumprimento da presente Lei.
 
 **Art. 2º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

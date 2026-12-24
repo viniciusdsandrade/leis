@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Emenda a CE nº 58, de 15 de março de 2007
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 EMENDA A CE Nº 58 de 15/03/2007
 
 MODIFICA o inciso II do artigo 102 da Constituição do Estado do Amazonas. (Concernente ao Mandato de Defensor Público Geral do Estado).
@@ -28,5 +26,3 @@ EMENDA CONSTITUCIONAL:
 II - O Defensor Público Geral será nomeado pelo Governador, dentre integrantes da categoria de Defensor Público Estadual, em atividade ou inativos, maiores de trinta e cinco anos, para mandato de dois anos, permitida uma recondução e a diminuição do período, com vistas à obrigatória coincidência com o término do mandato do Chefe do Poder Executivo; ..............................................................................................................................”
 
 **Art. 2.°** - Esta Emenda Constitucional entra em vigor na data de sua publicarão.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

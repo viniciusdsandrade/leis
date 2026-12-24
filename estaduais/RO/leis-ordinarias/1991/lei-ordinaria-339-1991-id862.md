@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 V LU \* \*• -^
 
-GOVERNADORIA
-
 LEI NQ 339 DE 26 DE NOVEMBRO DE 1991.
 
 Autoriza o Poder Executivo a con

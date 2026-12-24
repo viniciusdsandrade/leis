@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 Autor Wep. Louiz Clamaro D. O.nº2421 de 17/ 03/2014
 
-Assembleia Legislativa do Estado de Rondônia.
-
 LEI N° 3.325, DE 17 DE MARÇO DE 2014. Reconhece a música gospel e os eventos a ela relacionados como manifestação cultural.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO, Faço saber que a Assembleia Legislativa do Estado de Rondônia decretou, e eu, nos termos do § 7° do artigo 42 da Constituição Estadual, promulgo a seguinte Lei:

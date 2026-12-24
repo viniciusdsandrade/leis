@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 104, de 14 de dezembro de 2011
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI PROMULGADA Nº 104 de 14/12/2011
 
 DISPÕE sobre a afixação de cartazes, nas dependências de hospitais e postos de saúde no âmbito do Estado do Amazonas, informações acerca das vacinas infantis obrigatórias e dá outras providências.
@@ -30,5 +28,3 @@ LEI PROMULGADA:
 **Art. 3º** - O Poder Executivo Estadual regulamentará a presente lei no prazo de 90 (noventa) dias, a partir da data de sua publicação.
 
 **Art. 4º** - Esta lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

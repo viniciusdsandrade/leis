@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 662, de 25 de maio de 2018
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 RESOLUÇÃO LEGISLATIVA N. 662, DE 23 DE MAIO DE 2018.
 
 CONCEDE a Medalha Ruy Araújo ao Ex-Deputado JOSÉ CARDOSO DUTRA.
@@ -28,5 +26,3 @@ RESOLUÇÃO LEGISLATIVA:
 **Art. 2.º** A medalha será outorgada em sessão solene convocada pela Presidência da Assembleia Legislativa do Estado, a ser realizada no Plenário Ruy Araújo.
 
 **Art. 3.º** Esta Resolução entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444, CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

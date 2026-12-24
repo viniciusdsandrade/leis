@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.734, de 07 de junho de 2002
 
-PODER LEGISLATIVO
-
 LEI Nº 2734 de 07/06/2002
 
 DISPÕE sobre o Plano de Cargos, Carreiras e Vencimentos dos Servidores da Assembléia Legislativa do Estado do Amazonas e dá outras providências.

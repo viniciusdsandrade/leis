@@ -47,7 +47,7 @@ a) a UFPA ou AFPA coletivo, de utilização familiar, associativo e ou cooperati
 
 **§ 1º.** Os que deixarem de atender a um dos requisitos indicados neste artigo, serão automaticamente retirados do cadastro do PROVE/RO.
 
-**§ 2º.** As Agroindústrias que se desenquadrarem por ultrapassar o teto disposto na alínea "a" do inciso II deste artigo, terão o prazo máximo de 180 (cento e oitenta) dias, para realizarem o processo de transição, bem como a regularização da Agroindústria na sua nova modalidade de pessoa jurídica.". https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=9437559&infr... 1/3
+**§ 2º.** As Agroindústrias que se desenquadrarem por ultrapassar o teto disposto na alínea "a" do inciso II deste artigo, terão o prazo máximo de 180 (cento e oitenta) dias, para realizarem o processo de transição, bem como a regularização da Agroindústria na sua nova modalidade de pessoa jurídica.".
 
 **Art. 3°.** Ficam alterados os incisos I, IV e V do artigo 3° e os incisos VI e VII do artigo 7° da Lei n° 4.584, de 2019, conforme segue: "Art. 3°
 
@@ -79,6 +79,6 @@ IV - elaborar Manual Técnico de Construção e Padronização de Procedimentos 
 
 **Art. 6°.** O artigo 18 da Lei n° 4.584, de 2019, entra em vigor nos seguintes termos: "Art. 18. As previsões desta Lei possuem aplicabilidade imediata, e o Poder Executivo regulamentará no prazo de 120 (cento e vinte) dias as demais matérias naquilo que for necessário para melhor execução de suas disposiçõesiạ
 
-**Art. 7°.** Esta Lei entra em vigor na data da sua publicação. Palácio do Governo do Estado de Rondônia, em 15 de outubro de 2019, 131° da República. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=9437559&infr... 2/3
+**Art. 7°.** Esta Lei entra em vigor na data da sua publicação. Palácio do Governo do Estado de Rondônia, em 15 de outubro de 2019, 131° da República.
 
-MARCOS JOSÉ ROCHA DOS SANTOS Governador sei! Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 15/10/2019, às 13:37, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 19 e 2º, do Decreto nº 21.794, de 5 Abril de 2017. A autenticidade deste documento pode ser conferida no site portal do SEL, informando o código verificador 8311258 e o código CRC 8D546087. Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0005.415939/2019-43 • SEI n° 8311258 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=9437559&infr... 3/3
+MARCOS JOSÉ ROCHA DOS SANTOS Governador sei! Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 15/10/2019, às 13:37, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 19 e 2º, do Decreto nº 21.794, de 5 Abril de 2017.  Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0005.415939/2019-43 • SEI n° 8311258

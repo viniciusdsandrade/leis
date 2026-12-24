@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.708, de 04 de novembro de 1985
 
-PODER LEGISLATIVO
-
 LEI Nº 1708 de 04/11/1985
 
 ALTERA disposições da Lei nº 1503, 30 de dezembro de 1981, (Dispõe sobre a Organização e Divisão Judiciária do Estado do Amazonas).

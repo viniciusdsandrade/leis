@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 209 Disponibilização: 07/11/2023 Publicação: 07/11/2023
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.647, DE 7 DE NOVEMBRO DE 2023. Autoriza o Poder Executivo a abrir crédito adicional suplementar por superávit financeiro, até o valor de R$ 7.054.239,75, em favor da unidade orçamentária Instituto de Previdência dos Servidores Públicos - IPERON.
 
 O VICE-GOVERNADOR, no exercício do cargo de GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -38,7 +36,3 @@ CRÉDITO ADICIONAL SUPLEMENTAR POR SUPERÁVIT FINANCEIRO SUPLEMENTA Fonte Códig
 449052 2.802.0 246.116,65 TOTAL R$ 7.054.239,75
 
 Documento assinado eletronicamente por Sérgio Gonçalves da Silva, Vice Governador, em 07/11/2023, às 12:51, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0043279325 e o código CRC F599E2D6.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.002876/2023-98 SEI nº 0043279325

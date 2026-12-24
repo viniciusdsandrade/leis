@@ -14,8 +14,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 1.085, de 04 de setembro de 2024
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO Nº 1.085, DE 4 DE SETEMBRO DE 2024.
 
 APROVA a indicação do nome que especifica para composição do Conselho Penitenciário do Estado do Amazonas – COPEN.
@@ -27,5 +25,3 @@ DECRETO LEGISLATIVO:
 **Art. 1º** Fica aprovada a indicação do nome da senhora Renata Santos de Souza, membro suplente, para o Conselho Penitenciário do Estado do Amazonas – COPEN.
 
 **Art. 2º** Este Decreto Legislativo entra em vigor na data de sua publicação, retroagindo seus efeitos a 10 de julho de 2024.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

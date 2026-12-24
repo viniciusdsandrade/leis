@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Emenda a CE nº 85, de 03 de julho de 2014
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 EMENDA A CE Nº 85 de 03/07/2014
 
 ALTERA, na forma que especifica, a redação dos §
@@ -40,5 +38,3 @@ I - para os fins previstos no artigo 40, §4.º, incisos II e III da Constituiç
 II - o tempo estabelecido no inciso anterior deverá ser ininterrupto e prestado exclusivamente à Polícia Militar ou Bombeiro Militar do Amazonas, onde servir o Militar Estadual.
 
 **Art. 3.º** Esta Emenda Constitucional entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

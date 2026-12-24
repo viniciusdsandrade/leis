@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI Nº 202, DE 15 DE JUNHO DE 1988. Cria o Município de Vila Nova do Mamore, desmembrado do Município de Guajará-Mirim.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, faço \_aber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei. Art. lº - Fica criado o Município de Vila No: do Mamoré, com sede na cidade do mesmo nome, desmembrado da área territorial do Município de Guajará-Mirim.

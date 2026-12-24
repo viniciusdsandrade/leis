@@ -48,7 +48,3 @@ IV - o tempo de estágio será considerado serviço público relevante e prova d
 PALÁCIO PETRÔNIO PORTELA, em Teresina (PI), 06 de março de 2023
 
 (assinado eletronicamente) Dep. FRANZÉ SILVA Presidente Documento assinado eletronicamente por ANDERSON VIEIRA DA COSTA - Matr.0298747-3, Diretor da Unidade de Assuntos Jurídicos, em 06/03/2023, às 14:16, conforme horário oficial de Brasília, com fundamento no Cap. III, Art. 14 do Decreto Estadual nº 18.142, de 28 de fevereiro de 2019.
-
-A autenticidade deste documento pode ser conferida no site https://sei.pi.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código verificador 6817618 e o código CRC DA5E47E4.
-
-Referência: Caso responda este Documento, indicar expressamente o Processo nº 00010.001506/2023-11 SEI nº 6817618

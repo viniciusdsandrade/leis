@@ -15,8 +15,6 @@ baixado_em: 2026-10-15
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-Assembleia Legislativa do Estado de Rondônia.
-
 DECRETO LEGISLATIVO N° 1.162, DE 20 DE MAIO DE 2020. Reconhece, para os fins do artigo 65 da Lei Complementar Federal n° 101, de 4 de maio de 2000, a ocorrência do estado de calamidade pública no município de Ouro Preto do Oeste, conforme solicitação da Prefeitura da Estância Turística.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do inciso IX do § 1º do artigo 14, combinado com o artigo 166 do Regimento Interno, promulga o seguinte Decreto Legislativo:

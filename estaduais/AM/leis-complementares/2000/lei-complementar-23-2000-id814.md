@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 23, de 31 de janeiro de 2000
 
-PODER LEGISLATIVO
-
 LEI COMPLEMENTAR Nº 23/2000 de 31/01/2000
 
 Ementa: ALTERA dispositivos da Lei Complementar nº 19, de 29 de dezembro de 1997 (Código Tributário do Estado do Amazonas), e dá outras providências.

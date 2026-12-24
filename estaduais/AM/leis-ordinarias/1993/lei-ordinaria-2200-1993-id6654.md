@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.200, de 30 de abril de 1993
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2200 de 30/04/1993
 
 AUTORIZA o Poder Executivo a dispensar os acréscimos moratórios incidentes sobre débitos fiscais que especifica
@@ -34,5 +32,3 @@ II - a multa e os juros de mora sobre débitos fiscais em geral, vencidos ate 31
 **Art. 4°** - Os benefícios desta Lei somente se aplicam a débitos ainda não inscritos na divida ativa ou que ainda não tenham sido objeto de Auto de Infração e Notificação..
 
 **Art. 5º** - Revogadas as disposições em contrário esta Lei entrará em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

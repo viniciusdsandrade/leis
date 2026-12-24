@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 60, de 29 de fevereiro de 2008
 
-PODER LEGISLATIVO
-
 LEI COMPLEMENTAR Nº 60/2008 de 29/02/2008
 
 Ementa: CRIA a Secretaria Executiva do Conselho de Desenvolvimento Sustentável da Região Metropolitana de Manaus - SRMM e INSTITUI o Fundo Especial da Região Metropolitana de Manaus, e dá outras providências.

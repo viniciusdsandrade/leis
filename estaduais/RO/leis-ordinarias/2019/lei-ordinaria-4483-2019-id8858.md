@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 4.483, de 15 de maio de 2019
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N. 4.483, DE 15 DE MAIO DE 2019.
 
 Autoriza o Poder Executivo a abrir crédito adicional especial por superavit financeiro e crédito adicional suplementar por anulação, até o valor R$ 10.632.240,52, em favor das Unidades Orçamentárias: Superintendência Estadual de Desenvolvimento Econômico e Infraestrutura - SEDI e da Superintendência Estadual de Patrimônio e Regularização Fundiária - SEPAT.
@@ -76,8 +74,4 @@ PATRIMÔNIO E REGULARIZAÇÃO FUNDIÁRIA - SEPAT
 
 13.009.21.631.1234.2132 TITULAR ÁREAS 3390 0616 4.989.205,39
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 15/05/2019, às 18:01, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 5935697 e o código CRC 509C22F2.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.149542/2019-09 SEI nº 5935697
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 15/05/2019, às 18:01, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI NO 127 DE 02 DE OUTUBRO 1986. DE Autoriza o Poder Executivo a contrair emprestimos junto a Re de Bancária Privada Nacional.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, no uso das atribuições que lhe são conferidas em Lei, com base nos arts. 45, § 20 e 70, no III, da Constituição do Estado, faço sáber que a us sembléia Legislativa decreta e eu sanciono a seguinte Lei:

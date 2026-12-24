@@ -19,8 +19,6 @@ ESTADO DO PIAUI Assembleia Legislativa VIA DA ALEPI AL-P-(SGM) N° 324/2022 Tere
 
 APOIO DO GAB. DO SOVERNADOR RECEBiem 26/10/ 2as Responsável Assembleia Legislativa do Estado do Piauí Av. Marechal Castelo Branco, 201 CEP.: 64:000-810 - Fone: (86) 3221-7214
 
-ESTADO DO PIAUÍ ASSEMBLEIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 676 DE 25 DE OUTUBRO DE 2022 Dispõe sobre a aprovação do nome de MARCELO RODRIGUES DE SIQUEIRA, para compor o Colendo Conselho Estadual de Educação.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ, Faço saber que o Poder Legislativo, na conformidade do disposto no art. 39, da

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 1.026, de 14 de junho de 2019
 
-GOVERNADORIA - CASA CIVIL
-
 LEI COMPLEMENTAR N. 1.026, DE 14 DE JUNHO DE 2019.
 
 Altera e acrescenta dispositivos à Lei Complementar nº 842, de 27 de novembro de 2015, que “Instituiu o Fundo Estadual de Combate e Erradicação da Pobreza de Rondônia - FECOEP/RO, conforme disposto no artigo 82, do Ato das Disposições Constitucionais Transitórias - ADCT, da Constituição Federal, e dá outras providências.”.
@@ -81,8 +79,4 @@ Palácio do Governo do Estado de Rondônia, em 14 de junho de 2019, 131º da Rep
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 14/06/2019, às 13:41, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 6340131 e o código CRC F2FE0945.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0026.091752/2018-11 SEI nº 6340131
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 14/06/2019, às 13:41, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.244, de 07 de abril de 2008
 
-PODER LEGISLATIVO
-
 LEI Nº 3244 de 07/04/2008
 
 DISPÕE sobre a criação da Unidade Gestora do Centro Estadual de Mudanças Climáticas e do Centro Estadual de Unidades de Conservação - UGMUC, definindo suas finalidades, competências e estrutura organizacional, fixando o seu quadro de cargos comissionados e estabelecendo outras providências.

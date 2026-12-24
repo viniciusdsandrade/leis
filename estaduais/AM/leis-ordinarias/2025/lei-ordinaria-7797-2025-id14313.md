@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.797, de 30 de setembro de 2025
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.797, DE 30 DE SETEMBRO DE 2025.
 
 CONCEDE o Título de Cidadão do Amazonas ao Senhor RUI MANUEL PROENÇA DE CAMPOS GARCIA.
@@ -28,5 +26,3 @@ DECRETA:
 **Parágrafo único.** A entrega do Título será realizada em Reunião Especial da Assembleia Legislativa, que ocorrerá em dia e hora agendados pela Mesa Diretora.
 
 **Art. 2º** Esta Lei entra o em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

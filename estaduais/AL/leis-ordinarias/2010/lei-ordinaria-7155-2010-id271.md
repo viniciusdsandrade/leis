@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # LEI ORDINARIA nº 7.155, de 07 de junho de 2010
 
-ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
-
 LEI Nº 7.155, DE 7 DE JUNHO DE 2010.
 
 NOTA: Fica a Lei nº 7.154, datada de 7 de junho de 2010, publicada no Diário Oficial do dia subsequente, renumerada para 7.155 , de 7 de junho de 2010, conforme Errata publicada no DOE do dia 9.06.2010.

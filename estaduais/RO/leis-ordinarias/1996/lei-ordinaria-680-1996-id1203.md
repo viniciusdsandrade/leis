@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 680, de 27 de novembro de 1996
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEIN° 680 ,DE 27 DE NOVEMBRO DE 1996.
 
 Declara de Utilidade Pública a Asso ciação Evangélica de Assistência So cial da Assembléia de Deus de Miran te da Serra, com sede na cidade de Mirante da Serra-RO.

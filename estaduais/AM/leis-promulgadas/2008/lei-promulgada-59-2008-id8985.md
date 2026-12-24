@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 59, de 19 de dezembro de 2008
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI PROMULGADA Nº 59 de 19/12/2008
 
 DISPÕE sobre a proibição da cobrança de valores destinados a transferir ao consumidor os custos de expedição, envio e manuseio de carnês ou boletos e dá outras providências.
@@ -38,5 +36,3 @@ parágrafo único.
 **Parágrafo único.** O valor da multa prevista no art. 2º e parágrafo único desta lei será revertido ao Fundo Estadual de Defesa do Consumidor, criado pela Lei n° 2.228, de 29 de junho de 1994.
 
 **Art. 4º** - Esta Lei entrará em vigor na data de sua publicação, revogando-se as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

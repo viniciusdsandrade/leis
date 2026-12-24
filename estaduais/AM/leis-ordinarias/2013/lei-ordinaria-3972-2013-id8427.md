@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.972, de 23 de dezembro de 2013
 
-PODER LEGISLATIVO
-
 LEI Nº 3972 de 23/12/2013
 
 ALTERA a Lei n. 2.894, de 31 de maio de 2004, que “DISPÕE sobre as vagas oferecidas em concursos vestibulares pela Universidade do Estado do Amazonas e dá outras providências”.

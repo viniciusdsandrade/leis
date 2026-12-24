@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 -.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI COMPLEMENTARN° 259 , DE Z| DE ABRIL DE 2002.
 
 Altera o capuí do artigo 17 da Lei Complementar n° 229, de 31 de março de 2000, alterado pela Lei Complementar n° 240, de 28 de dezembro de 2000.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.645, de 11 de maio de 2001
 
-PODER LEGISLATIVO
-
 LEI Nº 2645 de 11/05/2001
 
 AUTORIZA, na forma que especifica, a compra de vagas em instituições privadas de ensino superior pelo Poder Público Estadual, e dá outras providências. (Decreto Governamental nº 21.899, D.Of. nº 29.649 de 14.05.01 – Regulamenta esta Lei).

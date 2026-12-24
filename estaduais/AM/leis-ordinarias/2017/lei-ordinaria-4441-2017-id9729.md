@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.441, de 10 de março de 2017
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.441, DE 10/3/2017
 
 AUTORIZA o Chefe do Poder Executivo a criar no Plano Plurianual - PPA 2016/2019, programa e ações para o Fundo Penitenciário do Estado do Amazonas e a abrir crédito adicional especial no Orçamento Fiscal vigente da Administração Indireta, que especifica.
@@ -30,5 +28,3 @@ D E C R E T A:
 **Art. 3.º** O crédito de que trata o artigo anterior poderá ser suplementado, nos termos do artigo 43, §1.º, inciso I, e §2.º da Lei n. 4.320, de 17 de março de 1964.
 
 **Art. 4.º** Revogadas as disposições em contrário, esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444, CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

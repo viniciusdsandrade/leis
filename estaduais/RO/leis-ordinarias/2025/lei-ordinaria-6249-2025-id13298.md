@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 220 Disponibilização: 24/11/2025 Publicação: 19/11/2025
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI N° 6.249, DE 19 DE NOVEMBRO DE 2025.
 
 Altera dispositivos da Lei n° 4.672, de 6 de dezembro de 2019, que dispõe sobre o Dia de Conscientização Contra a Prática do Aborto no Estado de Rondônia.
@@ -43,12 +41,4 @@ Rondônia, 19 de novembro de 2025; 204° da Independência e 137° da República
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
-Lei N° 6.249, DE 19 DE NOVEMBRO DE 2025. (0066072126) SEI 0005.007224/2025-69 / pg. 1
-
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 19/11/2025, às 20:31, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0066072126 e o código CRC 332E078C.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.007224/2025-69 SEI nº 0066072126
-
-Lei N° 6.249, DE 19 DE NOVEMBRO DE 2025. (0066072126) SEI 0005.007224/2025-69 / pg. 2

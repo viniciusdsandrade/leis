@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 2.839, de 31 de agosto de 2012
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N. 2.839, DE 31 DE AGOSTO DE 2012.
 
 Autoriza o Poder Executivo a utilizar os recursos dos fundos especiais na forma que especifica.

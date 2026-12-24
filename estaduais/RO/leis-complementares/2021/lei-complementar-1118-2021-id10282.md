@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 252 Disponibilização: 27/12/2021 Publicação: 23/12/2021
 
-GOVERNADORIA - CASA CIVIL
-
 LEI COMPLEMENTAR N° 1.118, DE 22 DE DEZEMBRO DE 2021. Altera, acresce, revoga dispositivos da Lei Complementar n° 965, de 20 de dezembro de 2017, altera, revoga dispositivos da Lei Complementar n° 1.032, de 22 de agosto de 2019 e dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei Complementar:
@@ -48,8 +46,6 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa de
 XV - promover a gestão de projetos e orçamentos relacionados ao PAC, nos termos do Regulamento.
 
 ....................................................................................................................................................
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25526587&i… 1/15
 
 **Art. 98-D.** A Secretaria de Estado de Obras e Serviços Públicos - SEOSP, sub-roga-se quanto aos Contratos, Convênios e demais instrumentos jurídicos congêneres em vigor, firmados pelo Departamento Estadual de Estradas de Rodagem, Infraestrutura e Serviços Públicos - DER, em relação àquelas atividades previstas no art. 98-A, desta Lei Complementar.” (NR)
 
@@ -88,8 +84,6 @@ I - a manutenção do valor percebido no âmbito da SEOSP ou DER na data da efet
 II - vedação à incorporação para quaisquer fins, integrando, todavia, a base de cálculo para férias e gratificação natalina; e
 
 III - cessação da percepção em caso de alteração da designação do servidor para exercício, em âmbito diverso da SEOSP.
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25526587&i… 2/15
 
 **Art. 9°** Ficam remanejados os Cargos de Direção Superior do DER referente ao Programa de Aceleração do Crescimento - PAC e Gerência de Ações Urbanísticas - GAU, instituídos pela Lei Complementar n° 1.060, de 21 de maio de 2020 à Secretaria de Estado de Obras e Serviços Públicos - SEOSP.
 
@@ -130,8 +124,6 @@ Diretor-Geral Adjunto 1 CDS-15
 Diretor Executivo 1 CDS-14
 
 Chefe de Gabinete 1 CDS-10
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25526587&i… 3/15
 
 Assessor Técnico do Diretor-Geral I 2 CDS-08
 
@@ -187,7 +179,7 @@ Chefe de Análise de Prestação de Contas e Convênios 1 CDS-05
 
 Gerente de Convênios de Obras Rodoviárias 1 CDS-08
 
-Chefe de Controle e de Acompanhamento de Convênios 1 CDS-03 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25526587&i… 4/15
+Chefe de Controle e de Acompanhamento de Convênios 1 CDS-03
 
 Chefe de Gestão de Pré-Análise de Prestação de Contas de Convênios 1 CDS-03
 
@@ -243,8 +235,6 @@ Gerente de Manutenção e Abastecimento 1 CDS-08
 
 Chefe de Seção de Abastecimento 1 CDS-05
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25526587&i… 5/15
-
 Chefe de Fiscalização, Vistoria e Regularização de Veículos 1 CDS-05
 
 Chefe de Supervisão e Manutenção de Mecânica 4 CDS-03
@@ -297,7 +287,7 @@ Assessor Técnico da CPPOO 5 CDS-08
 
 Gerente de Contratos e Fiscalização 1 CDS-08
 
-Assessor Técnico de Gerência 7 CDS-05 Gerente de Análise e Acompanhamento Técnico de Convênios 1 CDS-08 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25526587&i… 6/15
+Assessor Técnico de Gerência 7 CDS-05 Gerente de Análise e Acompanhamento Técnico de Convênios 1 CDS-08
 
 Gerente de Orçamento de Obras 1 CDS-08
 
@@ -353,8 +343,6 @@ Chefe de Grupo de Engenharia 8 CDS-02
 
 Coordenador Aeroportuária 1 CDS-13
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25526587&i… 7/15
-
 Gerente de Operações Aeroportuária 1 CDS-08
 
 TOTAL 465
@@ -405,7 +393,7 @@ Gerente de Cálculos 1 CDS-10
 
 Gerente de Contabilidade 1 CDS-10
 
-Gerente Financeiro 1 CDS-10 Gerente Administrativo https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25526587&i… 8/15
+Gerente Financeiro 1 CDS-10 Gerente Administrativo
 
 1 CDS-10
 
@@ -454,8 +442,6 @@ Chefe de Núcleo de Cálculos 1 CDS-05
 Chefe de Núcleo de Contabilidade e Tesouraria 1 CDS-05
 
 Chefe de Núcleo de Pagamento e Liquidação 1 CDS-05
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25526587&i… 9/15
 
 Chefe de Núcleo de Diárias e Suprimentos 1 CDS-05
 
@@ -511,19 +497,17 @@ FUNÇÃO GRATIFICADA - ADMINISTRAÇÃO DIRETA E INDIRETA
 
 Secretaria de Estado de Obras e Serviços Públicos - SEOSP
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25526587… 10/15
-
 Nomenclatura Quant. FG Presidente de Comissão de Produtividade 1 7 Membros de Comissão de Produtividade 3 4 TOTAL 4 ” (NR)
 
 ## ANEXO IV
 
 “ANEXO V
 
-TABELA DE PRODUTIVIDADE DEPARTAMENTO ESTADUAL DE ESTRADAS DE RODAGEM E TRANSPORTES - DER VALOR DA CÓDIGO CARGOS GRATIFICAÇÃO PERCENTUAL VALOR 01 Arquitetos; Engenheiros; Geólogos e Geógrafos. 30% a 100% R$ 3.412,19 Diretor-Geral Adjunto; Diretor Executivo; Assessores das Áreas de Engenharia, Arquitetura e afins; Gerente das Áreas de Engenharia, Arquitetura e afins, Chefe das Áreas de Engenharia, Arquitetura e Áreas afins; Corregedor Geral; Controlador Interno; Coordenador Administrativo e Financeiro; Coordenador de Gestão de Pessoas; Coordenador de Planejamento, Projetos e Orçamento de 02 Obras; Coordenador de Operações e Fiscalização; 30% a 100% R$ 3.312,19 Coordenador de Logística; Coordenador de Usina; Coordenador Aeroportuária; Residente; Assessor Técnico do Diretor-Geral I; Assessor de Procurador; Assessor Jurídico da Corregedoria; Assessor Técnico da CPPOO; Assessor Técnico Nutricionista; Chefe de Segurança do Trabalho; Gerente da Usina CBUQ; Gerente Regional; Laboratorista de Solos e Topógrafo. Presidente de Comissão de PAD; Presidente de Comissão de Sindicância; Presidente de Comissão de Tomada de Contas Especial; Presidente de Comissão de Produtividade. 03 Presidente da Comissão de Avaliação Permanente de 30% a 100% R$ 2.900,00 Avaliação de Desempenho; Presidente de Comissão de Avaliação de Desempenho do Grupo Ocupacional Nível Médio-NMP/NMA e Nível Fundamental - NFA. Chefe de Campo; Chefe de Oficina; Chefe de Supervisão e Manutenção de Mecânica; Operador de Máquinas Pesadas; Motorista de Veículos Pesados (Tipo Prancha, Ônibus, 04 30% a 100% R$ 2.553,15 Caminhões e afins); Mecânico de Máquinas Pesadas; Eletricista Corrente Contínua (autos); Eletricista de Alta e Baixa Tensão; Soldador e Torneiro Mecânico. 05 Gerente de Gestão de Pessoas; Gerente Administrativo; 30% a 100% R$ 2.420,00 Gerente de Folha de Pagamento; Gerente de Contabilidade; Gerente de Grupo de Cálculos; Gerente de Tecnologia da Informação; Gerente de Áreas Administrativa, Financeira e de Pessoas; Gerente de Planejamento Orçamentário; Gerente de Licitação; Gerente Financeiro; Gerente de Manutenção e Abastecimento; Gerente de Patrimônio e Almoxarifado; Gerente de Operações Aeroportuária; Assessor Especial de Gestão de Pessoas; Assessor Técnico da Controladoria Interna; Assessor Técnico da Coordenadoria Administrativa e Financeira; Assessor https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25526587&… 11/15
+TABELA DE PRODUTIVIDADE DEPARTAMENTO ESTADUAL DE ESTRADAS DE RODAGEM E TRANSPORTES - DER VALOR DA CÓDIGO CARGOS GRATIFICAÇÃO PERCENTUAL VALOR 01 Arquitetos; Engenheiros; Geólogos e Geógrafos. 30% a 100% R$ 3.412,19 Diretor-Geral Adjunto; Diretor Executivo; Assessores das Áreas de Engenharia, Arquitetura e afins; Gerente das Áreas de Engenharia, Arquitetura e afins, Chefe das Áreas de Engenharia, Arquitetura e Áreas afins; Corregedor Geral; Controlador Interno; Coordenador Administrativo e Financeiro; Coordenador de Gestão de Pessoas; Coordenador de Planejamento, Projetos e Orçamento de 02 Obras; Coordenador de Operações e Fiscalização; 30% a 100% R$ 3.312,19 Coordenador de Logística; Coordenador de Usina; Coordenador Aeroportuária; Residente; Assessor Técnico do Diretor-Geral I; Assessor de Procurador; Assessor Jurídico da Corregedoria; Assessor Técnico da CPPOO; Assessor Técnico Nutricionista; Chefe de Segurança do Trabalho; Gerente da Usina CBUQ; Gerente Regional; Laboratorista de Solos e Topógrafo. Presidente de Comissão de PAD; Presidente de Comissão de Sindicância; Presidente de Comissão de Tomada de Contas Especial; Presidente de Comissão de Produtividade. 03 Presidente da Comissão de Avaliação Permanente de 30% a 100% R$ 2.900,00 Avaliação de Desempenho; Presidente de Comissão de Avaliação de Desempenho do Grupo Ocupacional Nível Médio-NMP/NMA e Nível Fundamental - NFA. Chefe de Campo; Chefe de Oficina; Chefe de Supervisão e Manutenção de Mecânica; Operador de Máquinas Pesadas; Motorista de Veículos Pesados (Tipo Prancha, Ônibus, 04 30% a 100% R$ 2.553,15 Caminhões e afins); Mecânico de Máquinas Pesadas; Eletricista Corrente Contínua (autos); Eletricista de Alta e Baixa Tensão; Soldador e Torneiro Mecânico. 05 Gerente de Gestão de Pessoas; Gerente Administrativo; 30% a 100% R$ 2.420,00 Gerente de Folha de Pagamento; Gerente de Contabilidade; Gerente de Grupo de Cálculos; Gerente de Tecnologia da Informação; Gerente de Áreas Administrativa, Financeira e de Pessoas; Gerente de Planejamento Orçamentário; Gerente de Licitação; Gerente Financeiro; Gerente de Manutenção e Abastecimento; Gerente de Patrimônio e Almoxarifado; Gerente de Operações Aeroportuária; Assessor Especial de Gestão de Pessoas; Assessor Técnico da Controladoria Interna; Assessor Técnico da Coordenadoria Administrativa e Financeira; Assessor
 
 Técnico de Gerência; Assessor X; Assessor IX; Assessor Técnico II; Assessor VIII; Assessor XI; Assessor XII; Assessor XIII; Chefe de Análise de Licitação; Chefe de Análise de Pagamento; Chefe de Análise de Prestação de Contas e Convênios; Chefe de Assessoria de Imprensa; Chefe de Desenvolvimento de Sistemas; Chefe de Gabinete; Chefe de Prestação de Contas de Diárias e de Suprimento de Fundos; Chefe do Setor de Contabilidade; Ouvidor; Assistente Social; Auditor Financeiro e Contábil; Administrador; Psicólogo; Analista de Sistema; Contador; Economista; Jornalista; Técnico em Legislação; Técnico em Planejamento; Técnico em Redação; Tecnólogo; Bibliotecário; Gerente Ambiental; Gerente da Usina de Microrrevestimento; Gerente de Convênios de Obras Rodoviárias; Gerente da Usina de PMF; Gerente de Planejamento de Projetos; Gerente de Análise e Acompanhamento Técnico de Convênios; Gerente de Contratos e Fiscalização; Gerente de Orçamento de Obras; Gerente VIII; Gerente de Topografia e Laboratório; Biólogos; Chefe de Seção de Frequência; Chefe de Cadastro; Chefe da Carteira de Produtividade; Chefe da Carteira de Progressão; Chefe de Cálculos; Chefe de Seção de Informação e Conferência de Folha de Pagamento. Chefe de Equipe de Obras de Arte; Motorista de Veículos Leves; Mecânico de Veículo Leve; Chefe de Núcleo de 06 30% a 100% R$ 2.000,00 Laboratório; Chefe de Núcleo de Topografia e Chefe de Operações da Usina. Pintor Lanterneiro; Técnico em Agrimensura; Borracheiro; Lubrificador; Membros de Comissão de PAD; Membro de Comissão de Tomada de Contas Especial; Membro da Comissão de Avaliação Permanente de Avaliação de Desempenho; Membro de Comissão de Avaliação de 07 30% a 100% R$ 1.800,00 Desempenho do Grupo Ocupacional Nível Médio NMP/NMA e Nível Fundamental - NFA; Membro de Comissão de Produtividade; Membros de Sindicância; Membro de Comissão de Progressão Funcional e Membro de Comissão de Estágio Probatório. Assessor de Gabinete; Assessor do Gabinete da Direção Adjunta; Assessor Técnico do Coordenador de Usina; Assessor da Coordenadoria Administrativa e Financeira; Assessor do Coordenador de Operações e Fiscalização; Assessor da Gerência de Controle Interno; Assessor de Segurança do Trabalho; Assessor VII; Assessor VI; Assessor V; Chefe de Atendimento Psicossocial; Chefe de
 
-Seção de Controle de Fornecedores e Protocolo; Chefe de Controle e de Acompanhamento de Convênios; Chefe de Núcleo de Planejamento; Chefe de Núcleo de Orçamento; 08 Chefe do Núcleo de Compras; Chefe do Núcleo de 30% a 100% R$ 1.529,59 Licitação; Chefe de Fiscalização, Vistoria e Regularização de Veículos; Chefe de Gestão de Pré-Análise de Prestação de Contas de Convênios; Chefe de Orçamento e Finanças; Chefe de Seção de Abastecimento; Chefe de Seção de Patrimônio; Chefe de Seleção, Provimento e Desenvolvimento de Pessoal; Chefe de Setor de Diárias; Chefe de Setor de Prestação de Contas; Chefe de Suporte Técnico; Chefe de Tesouraria; Chefe de Cartório da Procuradoria; Chefe do Contencioso e Administrativo e Chefe do Setor Jurídico. 09 Chefe de Equipe I; Auxiliar de Laboratório; Auxiliar de 30% a 100% R$ 1.500,00 Topografia; Técnico em Serviços de Engenharia e Chefe de https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25526587… 12/15
+Seção de Controle de Fornecedores e Protocolo; Chefe de Controle e de Acompanhamento de Convênios; Chefe de Núcleo de Planejamento; Chefe de Núcleo de Orçamento; 08 Chefe do Núcleo de Compras; Chefe do Núcleo de 30% a 100% R$ 1.529,59 Licitação; Chefe de Fiscalização, Vistoria e Regularização de Veículos; Chefe de Gestão de Pré-Análise de Prestação de Contas de Convênios; Chefe de Orçamento e Finanças; Chefe de Seção de Abastecimento; Chefe de Seção de Patrimônio; Chefe de Seleção, Provimento e Desenvolvimento de Pessoal; Chefe de Setor de Diárias; Chefe de Setor de Prestação de Contas; Chefe de Suporte Técnico; Chefe de Tesouraria; Chefe de Cartório da Procuradoria; Chefe do Contencioso e Administrativo e Chefe do Setor Jurídico. 09 Chefe de Equipe I; Auxiliar de Laboratório; Auxiliar de 30% a 100% R$ 1.500,00 Topografia; Técnico em Serviços de Engenharia e Chefe de
 
 Equipe Administrativa. Chefe de Seção de Almoxarifado; Chefe de Seção de Arquivo; Chefe de Setor de Almoxarifado de Ji-Paraná; Assessor Técnico I; Assessor IV; Assessor III; Assessor I; Secretário da Corregedoria; Oficial de Manutenção; Auxiliar Oficial de Manutenção; Eletricista; Operário 10 30% a 100% R$ 1.403,08 (Atividade de Campo); Almoxarife; Apontador; Pedreiro; Carpinteiro; Cozinheiro; Pintor de Obras (letreiro); Auxiliar de Serviços Gerais na Área de Operário (Atividade de Campo) e Auxiliar de Serviços Gerais na Área de Cozinheiro. Chefe de Pátio; Técnico em Contabilidade; Técnico em Informática; Agente de Serviços Técnicos; Agente em 11 30% a 100% R$ 1.318,96 Atividades Administrativas; Desenhista e Fiscal de Transporte. Auxiliar em Atividades Administrativas e Auxiliar de 12 30% a 100% R$ 900,00 Serviços Técnicos. Auxiliar de Serviços Gerais; Agente de Portaria (Vigilante) 13 30% a 100% R$ 850,00 e Faxineiro.
 
@@ -539,13 +523,11 @@ SECRETARIA DE ESTADO DE OBRAS E SERVIÇOS PÚBLICOS - SEOSP
 
 VALOR DA CÓDIGO CARGOS GRATIFICAÇÃO PERCENTUAL VALOR 01 Arquitetos; Engenheiros; Geólogos e Geógrafos. 30% a 100% R$ 3.412,19 Secretário de Estado; Secretário Adjunto; Diretores; Diretor Executivo; Biólogos; Economista; Assessores - Áreas Engenharia e Arquitetura e afins; Chefe de Análise Técnica; Analista de Procuradoria e Técnico de Procuradoria; Corregedor Geral; Controlador Interno; 02 30% a 100% R$ 3.312,19 Coordenadores; Gerente das Áreas de Engenharia, Arquitetura, Chefe das Áreas de Engenharia, Arquitetura; Chefe de Grupo - GAU; Chefe de Núcleo de Segurança do Trabalho e Presidente de Comissão de Tomada de Contas Especial. Presidente de Comissão de PAD e Presidente de Comissão 03 30% a 100% R$ 2.900,00 de Sindicância. Operador de Máquinas Pesadas; Mecânico de Máquinas Pesadas; Residentes; Torneiro Mecânico; Eletricista Corrente Contínua (autos); Motorista de Veículos Pesados 04 (Tipo Prancha); Soldador; Chefe de Seção de Manutenção 30% a 100% R$ 2.553,15 de Equipamentos e Veículos; Chefe de Campo; Chefe de Supervisão e Manutenção de Mecânica; Chefe de Operações da Usina e Chefe de Oficina. 05 Administrador; Analista de Sistema; Assistente Social; 30% a 100% R$ 2.420,00 Auditor Financeiro e Contábil; Bibliotecário; Contador; Jornalista; Psicólogo; Técnico em Planejamento; Técnico em Redação; Tecnólogo; Chefe de Gabinete; de Comissão de Tomada de Contas Especial; Gerentes das Áreas de
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25526587… 13/15
-
 Planejamento, Orçamento, Gestão, Administrativa, Pessoal, Recursos Humanos, Informática, Contabilidade, Logística e afins; Assessor Especial de Gestão de Pessoas; Chefe de Assessoria de Imprensa; Auditor de Controle Interno, Assessor Técnico de Controle Interno; Chefe de Análise de Licitação; Chefe de Análise de Pagamento; Chefe de Análise de Prestação de Contas de Convênios; Chefe de Prestação de Contas de Diárias e de Suprimento de Fundos; Chefe de Desenvolvimento de Sistema; Técnico em Legislação; Membro; Assessor XIV; Assessor XIII; Assessor XII; Assessor XI; Assessor X; Assessor IX; Assessor VIII e Ouvidor. Motorista de Veículos Pesados (Tipo Ônibus, Caminhões e 06 30% a 100% R$ 2.000,00 afins) e Chefe de Obras de Arte. Borracheiro; Lubrificador; Pintor Lanterneiro; Técnico em Agrimensura; Presidente de Comissão de Produtividade; 07 30% a 100% R$ 1.800,00 Membros de Comissão de PAD e Membros de Sindicância. Assessor de Gabinete; Assessor de Coordenadoria Aeroportuária; Assessor da Coordenadoria Administrativa e Financeira; Assessor de Segurança do Trabalho; Assistente de Controle Interno, Assessor da Gerência de Controle Interno; Chefe da Carteira de Produtividade; Chefe de Atendimento Psicossocial; Chefe de Cadastro; Chefe de Cálculos; Chefe de Execução de Pagamento; Chefe de Fiscalização e Vistoria de Manutenção de Veículos; Chefe de Orçamento e Finanças; Chefe de Seção de Informação e Conferência de Folha de Pagamento; Chefe de Seção de Abastecimento; Chefe de Controle de Fornecedores; Chefe de Seção de Frequência; Chefe de
 
 Seção de Regularização Veicular; Chefe de Seção de Patrimônio; Chefe de Seleção Provimento e Desenvolvimento de Pessoal; Chefe de Setor de Diária; Chefe de Setor de Suprimento de Fundos; Chefe de Suporte Técnico; Chefe de Tesouraria; Chefe do Setor de 08 30% a 100% R$ 1.529,59 Contabilidade; Assessor do Coordenador de Operações e Fiscalização; Assessor Técnico do Coordenador de Usina; Chefe de Cadastro e de Prestação de Contas de Convênios Federais; Chefe de Controle e de Acompanhamento de Convênios; Chefe de Fiscalização de Transporte; Chefe de Gestão de Análise de Projetos e Convênios; Chefe de Gestão de Pré-Análise de Prestação de Contas de Convênios; Chefe de Gestão de Controle de Convênios Federais; Chefe de Prestação de Contas de Convênios como Concedente; Chefe de Setor de Prestação de Contas; Chefe da Carteira de Progressão; Membro de Comissão de Progressão Funcional; Membro de Comissão de Produtividade; Membro de Comissão de Estágio Probatório; Chefes das Áreas de Planejamento, Orçamento, Gestão, Administrativa, Pessoal, Recursos Humanos, Informática, Contabilidade, Logística e afins; Assessor VII; Assessor VI e Assessor V. Chefe de Equipe II; Chefe de Equipe I; Laboratorista de Solo; Auxiliar de Laboratório; Chefe de Protocolo; 09 30% a 100% R$ 1.500,00 Técnico em Serviços de Engenharia; Topógrafo e Auxiliar de Topografia. 10 Almoxarife; Apontador; Assessor Técnico I; Carpinteiro; 30% a 100% R$ 1.403,08 Chefe de Setor de Almoxarifado de Ji-Paraná; Chefe de
 
-Seção de Almoxarifado; Chefe de Seção de Arquivo; Eletricista; Mecânico de Veículo Leve; Motorista de https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25526587… 14/15
+Seção de Almoxarifado; Chefe de Seção de Arquivo; Eletricista; Mecânico de Veículo Leve; Motorista de
 
 Veículos Leves; Oficial de Manutenção; Auxiliar Oficial de Manutenção; Auxiliar de Serviços Gerais na Área de Operário (Atividade de Campo); Operário (Atividade de Campo); Pedreiro; Pintor de Obras; Cozinheiro; Secretário da Corregedoria; Assessor IV; Assessor III; Assessor II; e Assessor I. Fiscal de Transporte; Chefe Regional de Posto de Pesagem; Agente em Atividades Administrativas; Agente 11 de Serviços Técnicos; Desenhista; Técnico em 30% a 100% R$ 1.318,96 Informática; Técnico em Contabilidade; Chefe de Equipe Administrativa e Chefe de Pátio. 12 Auxiliar Administrativo e Auxiliar de Serviços Técnicos. 30% a 100% R$ 900,00 Auxiliar de Serviços Gerais; Agente de Portaria 13 30% a 100% R$ 850,00 (vigilante); Vigilante e Faxineiro.
 
@@ -554,9 +536,3 @@ Veículos Leves; Oficial de Manutenção; Auxiliar Oficial de Manutenção; Auxi
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 23/12/2021, às 16:32, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do
 
 Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0023021007 e o código CRC 5115902B.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0009.500645/2020-10 SEI nº 0023021007
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25526587… 15/15

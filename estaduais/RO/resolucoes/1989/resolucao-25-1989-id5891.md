@@ -19,8 +19,6 @@ I & " .. "''{ô Y!l' /
 
 2f" I "'!>
 
-ESTADO DE RONDONIA
-
 RESOLUÇÃO NQ 25
 
 Reajusta os vencimentos, s~ lários e gratificações dos servidores e funcionários da Assembléia Legislativa do Estado de Rondônia e dá outras providências.

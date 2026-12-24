@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE ALAGOAS
-
 LEI COMPLEMENTAR Nº 09 /91 DÁ NOVA REDAÇÃO AO ART. 89 DA LEI COM CLEMENTAR NO 01, DE 27 DE MARÇO 1 990 E ADOTA PROVIDÊNCIAS CORRELATAS.
 
 O GOVERNADOR DO ESTADO DE ALAGOAS Faço saber que o Poder Legislativo decreta e eu promulgo a seguinte LEI COMPLEMENTAR:

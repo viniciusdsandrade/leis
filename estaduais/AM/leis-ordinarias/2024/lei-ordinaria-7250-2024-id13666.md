@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.250, de 19 de dezembro de 2024
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.250, DE 19 DE DEZEMBRO DE 2024.
 
 INSTITUI o Selo Pet Friendly.
@@ -34,5 +32,3 @@ DECRETA:
 **Art. 4º** Esta Lei poderá ser regulamentada, podendo o Poder Executivo, firmar parcerias com o Conselho Regional de Medicina Veterinária e entidades representativas do setor de Turismo e congêneres para exercer o acompanhamento da manutenção e dos requisitos hábeis à concessão inicial.
 
 **Art. 5º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 237 Disponibilização: 19/12/2023 Publicação: 18/12/2023
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.696, DE 18 DE DEZEMBRO DE 2023. Concede reajuste de vencimentos a servidores da carreira Policial Civil, altera e acresce dispositivos e altera Anexos da Lei n° 1.041, de 28 de janeiro de 2002.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -98,7 +96,3 @@ TABELA DE VENCIMENTO DO CARGO TRANSFORMADO
 AGENTE DE 2ª R$ 6.024,34 R$ 6.312,26 R$ 6.600,00 TELECOMUNICAÇÕES 3ª R$ 8.201,56 R$ 9.701,21 R$ 11.200,00
 
 ”(NR) Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 18/12/2023, às 19:22, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0044557530 e o código CRC B6C7CD4B.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0037.008883/2023-83 SEI nº 0044557530

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 217 Disponibilização: 17/11/2025 Publicação: 14/11/2025
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI N° 6.226, DE 13 DE NOVEMBRO DE 2025.
 
 Autoriza o Poder Executivo a abrir crédito adicional suplementar por superávit financeiro, até o valor de R$ 20.000.000,00, em favor da unidade orçamentária Agência de Defesa Sanitária Agrosilvopastoril do Estado de Rondônia - Idaron.
@@ -37,14 +35,6 @@ ANEXO ÚNICO
 
 CRÉDITO ADICIONAL SUPLEMENTAR POR SUPERÁVIT FINANCEIRO SUPLEMENTA Fonte Código Especificação Despesa de Valor Recurso
 
-Lei N° 6.226, DE 13 DE NOVEMBRO DE 2025. (0066445676) SEI 0035.004575/2025-61 / pg. 1
-
 AGÊNCIA DE DEFESA SANITÁRIA AGROSILVOPASTORIL DO 20.000.000,00 ESTADO DE RONDÔNIA - IDARON ASSEGURAR A REMUNERAÇÃO DE 19.023.20.122.1015.2234 319011 2.753.0 5.000.000,00 PESSOAL ATIVO E ENCARGOS SOCIAIS ASSEGURAR A REMUNERAÇÃO DE 19.023.20.609.2096.4234 PESSOAL ATIVO E 319011 2.753.0 15.000.000,00 ENCARGOS SOCIAIS EM ATIVIDADES FINALÍSTICAS TOTAL R$ 20.000.000,00
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 14/11/2025, às 20:43, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0066445676 e o código CRC 7FC7BA4C.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.004575/2025-61 SEI nº 0066445676
-
-Lei N° 6.226, DE 13 DE NOVEMBRO DE 2025. (0066445676) SEI 0035.004575/2025-61 / pg. 2

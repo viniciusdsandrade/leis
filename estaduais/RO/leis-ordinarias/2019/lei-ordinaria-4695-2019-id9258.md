@@ -39,7 +39,7 @@ SECRETARIA DE ESTADO 41.056.156,34 DA EDUCAÇÃO - SEDUC MANTER E MELHORAR O 16.
 
 4490
 
-12.041.370,63 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=10571265&in... 1/2
+12.041.370,63
 
 TOTAL R$ 41.056.156,34
 
@@ -55,4 +55,4 @@ TRANSFERÊNCIAS DE RECURSOS DO FUNDO DE MANUTENÇÃO E DESENVOLVIMENTO DA 175801
 
 ANTERIORES - PRINCIPAL INDENIZAÇÕES POR DANOS CAUSADOS AO 19210111/ PATRIMÔNIO PÚBLICO - 231.735,94
 
-PRINCIPAL TOTAL R$ 41.056.156,34 sei! a Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 12/12/2019, às 15:57, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1° e 2°, do Decreto assinatura nº 21.794, de 5 Abril de 2017. eletronica A autenticidade deste documento pode ser conferida no site portal do SEL, informando o código verificador 9344495 e o código CRC 77463A19. Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0035.539269/2019-01 SEl n° 9344495 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=10571265&in... 2/2
+PRINCIPAL TOTAL R$ 41.056.156,34 sei! a Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 12/12/2019, às 15:57, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1° e 2°, do Decreto assinatura nº 21.794, de 5 Abril de 2017. eletronica  Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0035.539269/2019-01 SEl n° 9344495

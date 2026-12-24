@@ -17,8 +17,6 @@ baixado_em: 2026-10-15
 
 T
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 234, DE 21 DE NOVEMBRO DE 2007.
 
 Concede o Título Honorífico de Cidadão do Estado de Rondônia ao Padre Inoccenzo Mangano.

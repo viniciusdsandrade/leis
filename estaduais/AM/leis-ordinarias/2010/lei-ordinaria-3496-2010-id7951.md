@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.496, de 31 de março de 2010
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3496 de 31/03/2010
 
 AUTORIZA o Poder Executivo a contratar operação de crédito junto ao Banco Nacional de Desenvolvimento Econômico e Social - BNDES e dá outras providências. (De autoria do Poder Executivo)
@@ -34,5 +32,3 @@ AUTORIZA o Poder Executivo a contratar operação de crédito junto ao Banco Nac
 **Art. 5.º** Esta Lei entra em vigor na data de sua publicação.
 
 **Art. 6.º** Revogam-se as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

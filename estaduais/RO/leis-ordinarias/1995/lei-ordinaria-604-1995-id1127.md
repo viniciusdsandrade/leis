@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA
-
 LEI NQ 604 , DE 10 DE ABRIL DE 1995.
 
 Dá nova redação ao art. 2° da Lei nQ 372, de 13 de fevereiro de 1992, que criou o Município de Mi\_ nistro Andreazza.

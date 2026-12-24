@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.990, de 15 de janeiro de 2014
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3990 de 15/01/2014
 
 DISPÕE sobre o exame médico gratuito na renovação da Carteira Nacional de Habilitação para idosos a partir de 65 anos de idade.
@@ -26,5 +24,3 @@ DISPÕE sobre o exame médico gratuito na renovação da Carteira Nacional de Ha
 **Art. 3º** - Esta lei entra em vigor na data da sua publicação.
 
 **Art. 4º** - Revogam-se as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

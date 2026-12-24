@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.626, de 01 de junho de 2011
 
-PODER LEGISLATIVO
-
 LEI Nº 3626 de 01/06/2011
 
 RATIFICA o Protocolo de Intenções, celebrado entre o Estado do Amazonas e os Municípios de Amaturá, Atalaia do Norte, Benjamin Constant, Fonte Boa, Jutaí, Santo Antônio do Içá, São Paulo de Olivença, Tabatinga e Tonantins, e dá outras providências.

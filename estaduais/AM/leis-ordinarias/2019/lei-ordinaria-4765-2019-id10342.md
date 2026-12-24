@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.765, de 08 de janeiro de 2019
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.765, DE 8 DE JANEIRO DE 2019.
 
 INSTITUI, no Calendário Oficial do Estado do Amazonas, o Dia Estadual do Meio Ambiente.
@@ -30,5 +28,3 @@ DECRETA:
 **Art. 2.º** As despesas decorrentes da execução da presente Lei correrão por conta de dotações orçamentárias próprias, suplementadas se necessário.
 
 **Art. 3.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444 www.ale.am.gov.br

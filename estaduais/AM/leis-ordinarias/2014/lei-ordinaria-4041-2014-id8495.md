@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.041, de 26 de maio de 2014
 
-PODER LEGISLATIVO
-
 LEI Nº 4041 de 26/05/2014
 
 ALTERA, na forma que especifica, a remuneração dos Servidores da Secretaria de Estado de Educação e Qualidade do Ensino, e dá outras providências.

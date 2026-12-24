@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 225 Disponibilização: 03/12/2024 Publicação: 02/12/2024
 
-GOVERNADORIA - CASA CIVIL
-
 LEI COMPLEMENTAR N° 1.257, DE 29 DE NOVEMBRO DE 2024. Dispõe sobre a Carreira dos Servidores do Poder Judiciário do Estado de Rondônia.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei Complementar:
@@ -412,7 +410,3 @@ QUADRO II Atribuições dos Cargos Comissionados
 Cargo Nível Atribuições Cargos Assessoramento, Direção e Chefia de órgãos e unidades do Superior Comissionados Poder Judiciário.
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 29/11/2024, às 18:01, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0055212115 e o código CRC 0B1FB615.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0005.005921/2024-02 SEI nº 0055212115

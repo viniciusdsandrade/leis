@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N. 3.842 , DE 27 DE JUNHO DE 2016. Dispõe sobre a transferência de recursos financeiros do Fundo Estadual de Assistência Social vinculado à Política Pública de Assistência Social aos Fundos Municipais correspondentes e dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.163, de 09 de março de 2015
 
-PODER LEGISLATIVO
-
 LEI Nº 4163 de 09/03/2015
 
 DISPÕE sobre a estrutura administrativa do Poder Executivo, define os órgãos e entidades que o integram, o seu quadro de cargos de provimento em comissão e funções gratificadas, e dá outras providências.

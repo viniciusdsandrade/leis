@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 V
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 LEI NQ 464, DE 22 DE JANEIRO DE 1993.
 
 Autoriza o Poder Executivo a con ceder reajuste aos Servidores da Administração Direta e Indireta do Poder Executivo, Autarquias, e dá outras providências.

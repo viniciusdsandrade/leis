@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 366, de 28 de abril de 2017
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI PROMULGADA N. 366, DE 28 DE ABRIL DE 2017.
 
 DISPÕE sobre a implantação da coleta seletiva de óleo vegetal usado nas escolas públicas e privadas de ensino fundamental do Estado do Amazonas.
@@ -44,5 +42,3 @@ LEI PROMULGADA:
 **Art. 6.º** As despesas decorrentes desta Lei correrão por conta das dotações consignadas no orçamento, suplementadas se necessário.
 
 **Art. 7.º** Esta Lei entra em vigor 180 (cento e oitenta) dias após sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444, CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

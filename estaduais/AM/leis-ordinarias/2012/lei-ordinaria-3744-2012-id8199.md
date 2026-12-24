@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.744, de 27 de abril de 2012
 
-PODER LEGISLATIVO
-
 LEI Nº 3744 de 27/04/2012
 
 ALTERA, na forma que especifica, a Lei Delegada n. 80, de 18 de maio de 2007, que “DISPÕE sobre a SECRETARIA DE ESTADO DE CIÊNCIA E TECNOLOGIA - SECT, definindo suas finalidades, competências e estrutura organizacional, fixando o seu quadro de cargos comissionados e estabelecendo outras providências.”.

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 82 Disponibilização: 04/05/2026 Publicação: 30/04/2026
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI N° 6.372, DE 30 DE ABRIL DE 2026.
 
 Institui o Programa Estadual de Inclusão Social Produtiva para Catadores de Materiais Recicláveis, no âmbito do estado de Rondônia.
@@ -48,8 +46,6 @@ II - fortalecer a infraestrutura de triagem e processamento de recicláveis no E
 III - garantir acesso a equipamentos essenciais, capacitação técnica, jurídica, contábil e de gestão para catadores e suas organizações;
 
 IV - reduzir a quantidade de resíduos sólidos destinados a aterros sanitários e lixões;
-
-Lei N° 6.372, DE 30 DE ABRIL DE 2026. (71245316) SEI 0026.008237/2025-15 / pg. 1
 
 V - promover a conscientização da sociedade sobre a importância da separação dos resíduos e sua destinação correta; e
 
@@ -84,11 +80,3 @@ Rondônia, 30 de abril de 2026; 205° da Independência e 138° da República.
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 30/04/2026, às 22:08, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-Lei N° 6.372, DE 30 DE ABRIL DE 2026. (71245316) SEI 0026.008237/2025-15 / pg. 2
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 71245316 e o código CRC 8DDB0832.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0026.008237/2025-15 SEI nº 71245316
-
-Lei N° 6.372, DE 30 DE ABRIL DE 2026. (71245316) SEI 0026.008237/2025-15 / pg. 3

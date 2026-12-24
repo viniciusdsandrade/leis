@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 391, de 30 de junho de 2011
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 391, DE 30 DE JUNHO DE 2011.
 
 Aprova a nomeação do Senhor José Francisco Cândido no cargo de Defensor Público-Geral do Estado.

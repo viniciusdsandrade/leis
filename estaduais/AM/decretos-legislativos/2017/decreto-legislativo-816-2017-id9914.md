@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 816, de 30 de agosto de 2017
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 DECRETO LEGISLATIVO N. 816, DE 30 DE AGOSTO DE 2017.
 
 APROVA os nomes indicados para compor o Conselho Superior da Fundação de Amparo à Pesquisa do Estado do Amazonas - FAPEAM, no biênio 2017-2019 a contar de 1.º de fevereiro de 2017.
@@ -28,5 +26,3 @@ DECRETO LEGISLATIVO:
 CONSELHO SUPERIOR JOSÉ JORGE DO NASCIMENTO JÚNIOR SEPLANCTI PRESIDENTE ESTEVÃO VICENTE CAVALCANTI SECTI MONTEIRO DE PAULA WILSON LUIS BUZATO PÉRICO CIEAM MUNI LOURENÇO SILVA JÚNIOR FAEA VICENTE DE PAULO QUEIROZ NOGUEIRA UEA ARLINDO PIRES LOPES UEA MEMBROS MARIA DAS GRAÇAS COSTA ALECRIM FMT-HVD CELSO PAULO DE AZEVEDO EMBRAPA JOSÉ PINHEIRO DE QUEROZ NETO IFAM ADABERTO LUIS VAL INPA SPARTACO ASTOLFI FILHO UFAM
 
 **Art. 2.º** Este Decreto Legislativo entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444, CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

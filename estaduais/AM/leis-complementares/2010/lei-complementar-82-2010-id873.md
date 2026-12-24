@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 82, de 23 de dezembro de 2010
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI COMPLEMENTAR Nº 82/2010 de 23/12/2010
 
 Ementa: ALTERA, na forma que especifica, a Lei Complementar nº 30, de 27 de dezembro de 2001, e dá outras providências.
@@ -28,5 +26,3 @@ Texto:
 **Art. 2º** - A Casa Civil promoverá, com o auxílio do Fundo Previdenciário do Estado do Amazonas - AMAZONPREV, no prazo de 30 (trinta) dias, a republicação da Lei Complementar n.º 30, de 27 de dezembro de 2001, com a alteração promovida pela presente Lei Complementar.
 
 **Art. 3º** - Revogadas as disposições em contrário, esta Lei Complementar entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.054, de 10 de julho de 1991
 
-PODER LEGISLATIVO
-
 LEI Nº 2054 de 10/07/1991
 
 CORRIGE Tabelas de vencimentos e salários dos servidores públicos estaduais civis e militares da Administração Direta e Fundações do Poder Executivo. (VETO PARCIAL – Vetado o anexo III desta Lei)

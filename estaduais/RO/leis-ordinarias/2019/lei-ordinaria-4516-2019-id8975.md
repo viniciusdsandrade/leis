@@ -33,4 +33,4 @@ ANEXO I CRÉDITO SUPLEMENTAR POR SUPERAVIT FINANCEIRO SUPLEMENTA Fonte Especific
 
 1.267.661,45 4490 3320 1.891.181,11
 
-R$ TOTAL 5.403.699,87ł Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em sei! 14/06/2019, às 13:41, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e assinatura seus §§ 19 e 2º, do Decreto n° 21.794, de 5 Abril de 2017. eletrônica : A autenticidade deste documento pode ser conferida no site portal do SEL, informando o código verificador 6333649 e o código CRC FCABD00C. Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0035.212607/2019-51 SEl n° 6333649
+R$ TOTAL 5.403.699,87ł Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em sei! 14/06/2019, às 13:41, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e assinatura seus §§ 19 e 2º, do Decreto n° 21.794, de 5 Abril de 2017. eletrônica :  Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0035.212607/2019-51 SEl n° 6333649

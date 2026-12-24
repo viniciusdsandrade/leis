@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.600, de 04 de fevereiro de 2000
 
-PODER LEGISLATIVO
-
 LEI Nº 2600 de 04/02/2000
 
 DISPÕE sobre a reestruturação organizacional do Poder Executivo do Estado do Amazonas, e dá outras providências. (Lei nº 2.783 D.Of. nº 30.067 de 31.01.03 – Revoga esta Lei)

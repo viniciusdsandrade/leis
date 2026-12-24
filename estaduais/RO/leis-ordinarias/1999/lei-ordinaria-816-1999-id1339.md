@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 816, de 25 de junho de 1999
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N°816 , DE 25 DE junho DE 1999.
 
 Denomina DELEGADO MAURO SANTOS, o prédio da Delegacia Regional de Polícia em Espigão D'Oeste.

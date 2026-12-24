@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 784, de 31 de outubro de 2023
 
-PROPOSIÇÃO 2023/SEGOV-PI/SGI/PROTO-ALEPI-SEGOV Teresina/PI, 13 de
-
 DECRETO LEGISLATIVO Nº 784 DE 31 DE OUTUBRO DE 2023 Dispõe sobre a concessão da Medalha do Mérito Legislativo "Dr. Dirceu Arcoverde" ao Dr. Aurus Dourado Meneses.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ, Faço saber que o Poder Legislativo, nos termos da Resolução nº 384, de 14 de junho de 2006, aprovou e eu, promulgo o seguinte:
@@ -26,14 +24,6 @@ DECRETO LEGISLATIVO
 **Art. 2º** A entrega da Medalha e respectivo diploma será realizada em solenidade a ser agendada pela Mesa Diretora.
 
 **Art. 3º** Este Decreto Legislativo entre em vigor na data da sua publicação. PALÁCIO PETRÔNIO PORTELLA, em Teresina (PI), 31 de outubro de 2023.
-
-código verificador 9968731 e o código CRC 61A6EBD3.
-
-SEI nº 9968731
-
-SEGOV\_Proposição SEGOV-PI/SGI/PROTO-ALEPI-SEGOV 9968731 SEI 00010.010601/2023-14 / pg. 1
-
-EXPEDIENTE 2023/SEGOV-PI/SGI/PROTO-ALEPI-SEGOV Teresina/PI, 13 de
 
 OFÍCIO PRES. SGM Nº 263/2023
 
@@ -50,11 +40,3 @@ Assim, a fim de que possa o Cerimonial desta Casa Legislativa agendar a solenida
 Atenciosamente
 
 (Documento assinado eletronicamente)
-
-código verificador 9973875 e o código CRC 49C09FEC.
-
-SEGOV\_Expediente SEGOV-PI/SGI/PROTO-ALEPI-SEGOV 9973875 SEI 00010.010601/2023-14 / pg. 2
-
-SEI nº 9973875
-
-SEGOV\_Expediente SEGOV-PI/SGI/PROTO-ALEPI-SEGOV 9973875 SEI 00010.010601/2023-14 / pg. 3

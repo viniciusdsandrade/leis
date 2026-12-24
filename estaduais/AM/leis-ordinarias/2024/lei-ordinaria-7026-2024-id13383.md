@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.026, de 30 de agosto de 2024
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.026, DE 30 DE AGOSTO DE 2024.
 
 INSTITUI o Dia Estadual do Técnico e Auxiliar em Saúde Bucal.
@@ -28,5 +26,3 @@ DECRETA:
 **Parágrafo único.** O Dia Estadual do Técnico e Auxiliar em Saúde Bucal deverá constar no Calendário Oficial de Eventos do Estado.
 
 **Art. 2º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

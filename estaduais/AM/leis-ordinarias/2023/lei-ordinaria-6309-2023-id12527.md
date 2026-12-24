@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.309, de 19 de julho de 2023
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.309, DE 19 DE JULHO DE 2023.
 
 INSTITUI Boas Práticas de Transparência em Contratações Públicas no Estado do Amazonas.
@@ -50,5 +48,3 @@ II – criada especificamente pelo poder contratante para o fim da divulgação.
 **Art. 5º** O Poder Executivo poderá regulamentar esta Lei no que couber.
 
 **Art. 6º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

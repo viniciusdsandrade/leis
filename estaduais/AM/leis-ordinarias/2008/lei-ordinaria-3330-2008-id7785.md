@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.330, de 23 de dezembro de 2008
 
-PODER LEGISLATIVO
-
 LEI Nº 3330 de 23/12/2008
 
 CRIA o SUBCOMANDO DE AÇÕES DE DEFESA CIVIL, estabelece normas para a sua organização e manutenção, e dá outras providências.

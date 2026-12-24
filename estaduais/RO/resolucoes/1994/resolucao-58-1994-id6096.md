@@ -13,10 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução nº 58, de 14 de dezembro de 1994
 
-ESTADO DE RONDONIA
-
-ASSEMBLÉIA LEGISLATIVA
-
 RESOLUçAo NQ 58
 
 Transfere, eventualmente, a sede do Poder Legislativo para o fim que menciona.

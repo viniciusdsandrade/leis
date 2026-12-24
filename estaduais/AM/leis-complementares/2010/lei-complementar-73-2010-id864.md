@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 73, de 22 de abril de 2010
 
-PODER LEGISLATIVO
-
 LEI COMPLEMENTAR Nº 73/2010 de 22/04/2010
 
 Ementa: ALTERA, na forma que especifica, a Lei Complementar n.º 30, de 27 de dezembro de 2001, e dá outras providências. (Reproduzida no D.Of. nº 31.819 de 27.04.10)

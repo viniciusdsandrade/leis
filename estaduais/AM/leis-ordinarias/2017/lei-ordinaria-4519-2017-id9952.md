@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.519, de 02 de outubro de 2017
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.519, DE 2 DE OUTUBRO DE 2017.
 
 REVOGA dispositivos da Lei n. 4.454, de 31 de março de 2017, que institui adicional nas alíquotas do ICMS, nos termos do artigo 82 do Ato das Disposições Constitucionais Transitórias da Constituição Federal.
@@ -34,5 +32,3 @@ III - o inciso V do § 3.º.
 **Art. 2.º** As disposições constantes desta Lei não autorizam a restituição ou compensação de importâncias já pagas.
 
 **Art. 3.º** Esta Lei entra em vigor na data de sua publicação, produzindo efeitos a partir de 1.º de outubro de 2017.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444 www.ale.am.gov.br

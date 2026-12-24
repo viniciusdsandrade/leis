@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 216 Disponibilização: 17/11/2023 Publicação: 17/11/2023
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.651, DE 17 DE NOVEMBRO DE 2023. Autoriza o Poder Executivo a abrir crédito adicional suplementar por excesso de arrecadação, até o valor de R$ 3.022.339,67, em favor da unidade orçamentária Departamento Estadual de Estradas de Rodagem e Transportes - DER.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -52,7 +50,3 @@ Código Especificação Tipo de Valor
 RESTITUIÇÃO DE CONVÊNIOS - 19220111 A 1.899.0 3.022.339,67 PRIMÁRIAS - PRINCIPAL TOTAL R$ 3.022.339,67
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 17/11/2023, às 13:14, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0043624395 e o código CRC AAC62242.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.003089/2023-63 SEI nº 0043624395

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 230 Disponibilização: 05/12/2025 Publicação: 05/12/2025
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI COMPLEMENTAR N° 1.310, DE 5 DE DEZEMBRO DE 2025.
 
 Altera a Lei Complementar n° 94, de 3 de novembro de 1993 (Código de Organização e Divisão Judiciária do Estado de Rondônia - Coje).
@@ -45,11 +43,7 @@ VII - Tabelionato e Ofício de Registro de Contratos Marítimos do Estado de Ron
 
 **Art. 116.** Aos serviços notariais e de registro incumbe a lavratura dos atos notariais, os serviços concernentes aos registros públicos, na forma da lei, assim como o cumprimento de atos de comunicação em processo judicial e da administração pública, mediante resolução do Tribunal Pleno e subscrição de convênio.
 
-**Art. 117.** Considerando a qualidade dos serviços, o interesse público e a conveniência da administração, os serviços notariais e de registro serão criados, desdobrados, acumulados, desacumulados,
-
-Lei Complementar N° 1.310, DE 5 DE DEZEMBRO DE 2025. (0066705676) SEI 0005.007519/2025-35 / pg. 1
-
-anexados, desanexados, desmembrados e extintos por lei ordinária de iniciativa do Tribunal de Justiça.
+**Art. 117.** Considerando a qualidade dos serviços, o interesse público e a conveniência da administração, os serviços notariais e de registro serão criados, desdobrados, acumulados, desacumulados, anexados, desanexados, desmembrados e extintos por lei ordinária de iniciativa do Tribunal de Justiça.
 
 **Art. 118.** Os titulares das serventias extrajudiciais serão remunerados pelos emolumentos cobrados e resultantes dos serviços prestados, competindo-lhes arcar com os ônus decorrentes da atividade, inclusive previdenciários e trabalhistas, próprios e dos seus empregados.
 
@@ -66,9 +60,3 @@ Rondônia, 5 de dezembro de 2025; 204° da Independência e 137° da República.
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 05/12/2025, às 11:38, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0066705676 e o código CRC 9F0468B7.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0005.007519/2025-35 SEI nº 0066705676
-
-Lei Complementar N° 1.310, DE 5 DE DEZEMBRO DE 2025. (0066705676) SEI 0005.007519/2025-35 / pg. 2

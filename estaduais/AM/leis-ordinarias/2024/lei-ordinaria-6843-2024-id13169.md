@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.843, de 29 de abril de 2024
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.843, DE 29 DE ABRIL DE 2024.
 
 INCLUI, no Calendário Oficial de Eventos do Estado do Amazonas, o Aniversário da Cidade de Beruri, comemorado anualmente, no dia 10 de dezembro.
@@ -26,5 +24,3 @@ DECRETA:
 **Art. 1º** Fica incluído, no Calendário Oficial de Eventos do Estado do Amazonas, o Aniversário da Cidade de Beruri, comemorado anualmente, no dia 10 de dezembro.
 
 **Art. 2º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

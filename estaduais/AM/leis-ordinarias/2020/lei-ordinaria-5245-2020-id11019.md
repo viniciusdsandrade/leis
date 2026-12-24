@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.245, de 11 de setembro de 2020
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.245, DE 11 DE SETEMBRO DE 2020.
 
 DISPÕE sobre a obrigatoriedade de incluir álcool em gel como item na cesta básica de alimentos dos empregados público, privado e correlatos no âmbito do Estado do Amazonas.
@@ -40,5 +38,3 @@ III – multa de R$ 10.000,00 (dez mil reais) e suspensão do alvará de funcion
 **§ 2.º** A penalidade prevista no inciso III deste artigo será aplicada na hipótese de o infrator já ter sofrido a pena prevista no inciso II.
 
 **Art. 4.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

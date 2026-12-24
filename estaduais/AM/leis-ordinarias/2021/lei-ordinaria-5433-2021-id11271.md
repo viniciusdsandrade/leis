@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.433, de 14 de abril de 2021
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.433, DE 14 DE ABRIL DE 2021.
 
 DISPÕE sobre as condições de trabalho das policiais militares, bombeiros militares e policiais civis quando gestantes e lactantes, na forma que menciona.
@@ -31,5 +29,3 @@ O PRESIDENTE DA MESA DIRETORA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS, n
 **Art. 3.º** Durante o período de afastamento de que trata esta Lei, as militares e policiais civis a que se refere o art. 1.º cumprirão suas atividades em locais salubres, exercendo funções que guardem pertinência com as competências ou atribuições de seu posto ou graduação, sem prejuízo da contagem de tempo para fins de promoções nas respectivas carreiras.
 
 **Art. 4.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

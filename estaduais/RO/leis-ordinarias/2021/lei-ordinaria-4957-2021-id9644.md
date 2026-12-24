@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 49 Disponibilização: 08/03/2021 Publicação: 07/03/2021
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 4.957, DE 7 DE MARÇO DE 2021.
 
 Institui o Programa Estadual de Vacinação contra a covid-19, denominado Programa “Imuniza Rondônia”.
@@ -47,11 +45,7 @@ art. 3°, inciso VIII e respectivo § 7°-A, da Lei Federal n° 13.979, de 6 de 
 
 **§ 2°** Na hipótese do parágrafo precedente, fica vedada a realização de qualquer pagamento antecipado.
 
-**Art. 3°** Fica o Poder Executivo autorizado à criação de Fontes de recursos na Lei n° 4.916, de 15 de dezembro de 2020, assim como estrutura programática com ação específica na Lei n° 4.936, de 23 de
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=18557199&infra\_sistem… 1/3
-
-dezembro de 2020 e Lei n° 4.938, de 30 de dezembro de 2020, para recebimento de:
+**Art. 3°** Fica o Poder Executivo autorizado à criação de Fontes de recursos na Lei n° 4.916, de 15 de dezembro de 2020, assim como estrutura programática com ação específica na Lei n° 4.936, de 23 de dezembro de 2020 e Lei n° 4.938, de 30 de dezembro de 2020, para recebimento de:
 
 I - créditos adicionais do Poder Legislativo, Poder Judiciário, Defensoria Pública, Ministério Público e Tribunal de Contas, nos termos do art. 43 da Lei Federal n° 4.320, de 17 de março de 1964;
 
@@ -83,12 +77,6 @@ Palácio do Governo do Estado de Rondônia, em 7 de março de 2021, 133° da Rep
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=18557199&infra\_sistem… 2/3
-
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 07/03/2021, às 22:53, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0016609790 e o código CRC 89D6A437.
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 07/03/2021, às 22:53, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
 Referência: Ca s o res ponda es ta Lei , i ndi ca r expres s a mente o Proces s o nº 0020.099733/2021-98 SEI nº 0016609790
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=18557199&infra\_sistem… 3/3

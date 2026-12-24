@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 722, de 16 de setembro de 2014
 
-PODER LEGISLATIVO
-
 DECRETO LEGISLATIVO Nº 722 de 16/09/2014 Ementa:
 
 APROVA os nomes indicados por Órgãos e Entidades para compor o Conselho Estadual do Idoso.

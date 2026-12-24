@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 756, de 22 de agosto de 2023
 
-PROPOSIÇÃO 2023/SEGOV-PI/SGI/PROTO-ALEPI-SEGOV Teresina/PI, 24 de
-
 DECRETO LEGISLATIVO Nº 756 DE 22 DE AGOSTO DE 2023 Outorga a “Medalha do Mérito Legislativo do Piauí” ao empresário piauiense Francisco Valdeci de Sousa Cavalcante pelos relevantes serviços prestados ao estado do Piauí.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ, faço saber que o Poder Legislativo, nos termos da Resolução nº 175, de 04 de dezembro de 1991, aprovou e eu, promulgo o seguinte:
@@ -28,14 +26,6 @@ DECRETO LEGISLATIVO
 **Art. 3º** Este Decreto Legislativo entre em vigor na data de sua publicação. PALÁCIO PETRÔNIO PORTELLA, em Teresina (PI), 22 de agosto de 2023.
 
 24/08/2023, às 12:17, conforme horário oficial de Brasília, com fundamento
-
-código verificador 8910721 e o código CRC 4DFD22B1.
-
-SEI nº 8910721
-
-SEGOV\_Proposição SEGOV-PI/SGI/PROTO-ALEPI-SEGOV 8910721 SEI 00010.008202/2023-85 / pg. 1
-
-EXPEDIENTE 2023/SEGOV-PI/SGI/PROTO-ALEPI-SEGOV Teresina/PI, 24 de
 
 OFÍCIO PRES. SGM Nº 180/2023
 
@@ -54,11 +44,3 @@ Atenciosamente
 (Assinado eletronicamente)
 
 24/08/2023, às 12:18, conforme horário oficial de Brasília, com fundamento
-
-código verificador 8917287 e o código CRC BF7464F1.
-
-SEGOV\_Expediente SEGOV-PI/SGI/PROTO-ALEPI-SEGOV 8917287 SEI 00010.008202/2023-85 / pg. 2
-
-SEI nº 8917287
-
-SEGOV\_Expediente SEGOV-PI/SGI/PROTO-ALEPI-SEGOV 8917287 SEI 00010.008202/2023-85 / pg. 3

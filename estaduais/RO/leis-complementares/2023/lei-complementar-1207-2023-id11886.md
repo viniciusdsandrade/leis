@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 237 Disponibilização: 19/12/2023 Publicação: 18/12/2023
 
-GOVERNADORIA - CASA CIVIL
-
 LEI COMPLEMENTAR N° 1.207, DE 18 DE DEZEMBRO DE 2023. Concede reajuste de vencimentos a servidores da Superintendência de Polícia Técnico- Científica - POLITEC, altera Anexo e acresce dispositivo à Lei Complementar n° 1.086, de 8 de março de 2021, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei Complementar:
@@ -54,7 +52,3 @@ Vencimento Vencimento Vencimento Cargo Símbolo Classe Nível em janeiro em jane
 ”(NR)
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 18/12/2023, às 19:22, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0044557645 e o código CRC C8F40C7A.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0037.008883/2023-83 SEI nº 0044557645

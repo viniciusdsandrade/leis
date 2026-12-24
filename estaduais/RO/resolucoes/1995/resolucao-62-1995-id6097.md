@@ -13,10 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução nº 62, de 31 de maio de 1995
 
-ESTADO DE RONDONIA
-
-ASSEMBLÉIA LEGISLATIVA
-
 R E S O L U ç Ã O N' 062
 
 Cria o Projeto Assembléia Novo Tempo.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.710, de 04 de dezembro de 2018
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.710, DE 4 DE DEZEMBRO DE 2018.
 
 CRIA a Semana de Conscientização da Reciclagem do Óleo Vegetal Comestível no âmbito do Estado do Amazonas.
@@ -44,5 +42,3 @@ V - mobilizar as empresas para aderir à campanha com foco a nova ética ambient
 **Art. 5.º** Caberá ao Poder Executivo regulamentar a presente Lei em todos os aspectos necessários para a sua efetiva aplicação.
 
 **Art. 6.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444 www.ale.am.gov.br

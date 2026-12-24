@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 962, de 08 de fevereiro de 2023
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 RESOLUÇÃO LEGISLATIVA Nº 962, DE 8 DE FEVEREIRO DE 2023.
 
 ALTERA a Resolução Legislativa nº 823, de 10 de dezembro de 2021, na forma que especifica e dá outras providências.
@@ -34,5 +32,3 @@ Emendas Parlamentares ao Orçamento Estadual, subscrito pelo membro designante. 
 **§ 3º** Aplica-se o disposto no caput às alterações nas emendas individuais de autoria de Deputados não reeleitos e de bancadas extintas ao final da legislatura, ficando a cargo da Diretoria de Emendas Parlamentares e Orçamento Estadual a implementação das alterações autorizadas pela Mesa Diretora na forma deste parágrafo.” (NR)
 
 **Art. 2º** Esta Resolução Legislativa entra em vigor na data da sua publicação, revogadas as disposições em contrário.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

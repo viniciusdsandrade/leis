@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.216, de 28 de dezembro de 2007
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3216 de 28/12/2007
 
 DISPÕE sobre a reserva de vagas para Pessoas Portadoras de Necessidades Especiais na contratação de serviço terceirizado pelo Poder Público Estadual, bem como para estagiários oferecidos pelos Órgãos Públicos Estaduais.
@@ -38,5 +36,3 @@ DISPÕE sobre a reserva de vagas para Pessoas Portadoras de Necessidades Especia
 **Art. 6º** - Esta lei entra em vigor na data de sua publicação.
 
 **Art. 7º** - Revogam-se as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

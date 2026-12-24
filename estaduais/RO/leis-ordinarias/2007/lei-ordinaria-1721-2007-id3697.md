@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 1721, DE 16 DE MARÇO DE 2007. Revoga o artigo 14, da Lei n° 950, de 22 de dezembro de 2000, que "Instituiu o Imposto sobre a Propriedade de Veículos Automotores - IPVAại
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:

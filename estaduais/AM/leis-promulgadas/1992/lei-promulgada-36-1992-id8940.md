@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 36, de 24 de junho de 1992
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI PROMULGADA Nº 36 de 24/06/1992
 
 REGULAMENTA a utilização da pista de Atletismo da Vila Olímpica “Humberto Calderaro Filho”, (Veto Governamental nº 06)
@@ -34,5 +32,3 @@ Lei e nas mesmas condições do parágrafo único do artigo anterior.
 **Art. 3º** - Revogam-se as disposições em contrario.
 
 **Art. 4º** - Esta Lei entrara em vigor na da de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

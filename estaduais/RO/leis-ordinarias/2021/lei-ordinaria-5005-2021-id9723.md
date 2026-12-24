@@ -17,8 +17,6 @@ Diário Oficial do Estado de Rondônia nº
 
 Disponibilização: 21/05/2021 Publicação: 20/05/2021
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.005, DE 20 DE MAIO DE 2021.
 
 Autoriza o Poder Executivo a abrir Crédito Adicional Suplementar por Superavit Financeiro e Crédito Adicional Especial por Anulação, até o valor de R$ 14.632.500,00, e cria Ação.
@@ -39,8 +37,6 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa de
 
 Palácio do Governo do Estado de Rondônia, em 20 de maio de 2021, 133° da República.
 
-Lei N° 5.005, DE 20 DE MAIO DE 2021. (0018079394) SEI 0035.177705/2021-50 / pg. 1
-
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 ## ANEXO I
@@ -56,8 +52,6 @@ CRÉDITO POR ANULAÇÃO REDUZ
 Fonte Código Especificação Despesa de Valor Recurso SECRETARIA DE ESTADO DE FINANÇAS - 14.632.500,00 SEFIN ASSEGURAR A MANUTENÇÃO 14.001.04.122.1015.2087 339039 0346 14.632.500,00 ADMINISTRATIVA DA UNIDADE TOTAL R$ 14.632.500,00
 
 ## ANEXO III
-
-Lei N° 5.005, DE 20 DE MAIO DE 2021. (0018079394) SEI 0035.177705/2021-50 / pg. 2
 
 CRÉDITO ADICIONAL ESPECIAL POR ANULAÇÃO SUPLEMENTA
 
@@ -91,14 +85,6 @@ Descrição do Produto: Auxílios concedidos.
 
 Unidade de medida: Unidade.
 
-Lei N° 5.005, DE 20 DE MAIO DE 2021. (0018079394) SEI 0035.177705/2021-50 / pg. 3
-
 Meta física: Acumulativo.
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 20/05/2021, às 15:10, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0018079394 e o código CRC 4BBC956F.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº SEI nº 0018079394 0035.177705/2021-50
-
-Lei N° 5.005, DE 20 DE MAIO DE 2021. (0018079394) SEI 0035.177705/2021-50 / pg. 4

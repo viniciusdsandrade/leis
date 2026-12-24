@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.653, de 21 de outubro de 2021
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.653, DE 21 DE OUTUBRO DE 2021.
 
 OBRIGA as empresas concessionárias do serviço de Transporte Rodoviário lntermunicipal de Passageiros a instalar dispensadores abastecidos de álcool em gel 70% no interior dos veículos desse serviço.
@@ -44,5 +42,3 @@ IV – multa de R$ 15.000,00 (quinze mil reais) a partir da terceira reincidênc
 **Art. 4º** O Poder Executivo regulamentará esta Lei no que lhe couber.
 
 **Art. 5º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

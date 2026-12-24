@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 952, de 08 de abril de 2025
 
-PROPOSIÇÃO 2025/SEGOV-PI/GAB/PROTO-ALEPI Teresina/PI, 10 de abril de
-
 DECRETO LEGISLATIVO Nº 952 DE 8 DE ABRIL DE 2025 Dispõe sobre a atribuição do Título de Cidadã Honorária Piauiense a Sra. Lidya Tolstenko Nogueira.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ, Faço saber que o Poder Legislativo, nos termos do artigo 27, inciso V, alínea “g” do Regimento Interno, aprovou e eu, em obediência ao contido no art. 19, do mesmo Regimento, promulgo o seguinte:
@@ -28,14 +26,6 @@ DECRETO LEGISLATIVO
 **Art. 3º** Este Decreto Legislativo entre em vigor na data da sua publicação. PALÁCIO PETRÔNIO PORTELLA, em Teresina (PI), 8 de abril de
 
 - Matr.0000000-0, Presidente da ALEPI, em 14/04/2025, às 09:21,
-
-código verificador 017616432 e o código CRC 059D0462.
-
-SEI nº 017616432
-
-SEGOV\_Proposição SEGOV-PI/GAB/PROTO-ALEPI 017616432 SEI 00010.004614/2025-16 / pg. 1
-
-EXPEDIENTE 2025/SEGOV-PI/GAB/PROTO-ALEPI Teresina/PI, 11 de abril de
 
 OFÍCIO PRES. SGM Nº 084/2025
 
@@ -52,11 +42,3 @@ Assim, a fim de que possa o Cerimonial desta Casa Legislativa agendar a solenida
 Atenciosamente,
 
 - Matr.0000000-0, Presidente da ALEPI, em 14/04/2025, às 09:23,
-
-SEGOV\_Expediente SEGOV-PI/GAB/PROTO-ALEPI 017649621 SEI 00010.004614/2025-16 / pg. 2
-
-código verificador 017649621 e o código CRC 0CD92D2F.
-
-SEI nº 017649621
-
-SEGOV\_Expediente SEGOV-PI/GAB/PROTO-ALEPI 017649621 SEI 00010.004614/2025-16 / pg. 3

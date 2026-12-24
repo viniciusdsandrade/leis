@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 242, de 31 de março de 2015
 
-PODER LEGISLATIVO
-
 LEI PROMULGADA Nº 242 de 31/03/2015
 
 INSTITUI o Programa Estadual de Inclusão Socioeconômica no âmbito do Estado do Amazonas.

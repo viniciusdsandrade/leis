@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.200, de 23 de julho de 2015
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 4200 de 23/07/2015
 
 PROÍBE o uso de nome de pessoas vivas em prédios públicos no âmbito do Estado do Amazonas.
@@ -28,5 +26,3 @@ PROÍBE o uso de nome de pessoas vivas em prédios públicos no âmbito do Estad
 **Art. 4.º** O descumprimento desta Lei implica aos responsáveis a perda do cargo ou função pública que exercer e, no caso previsto no artigo 3.º, a suspensão da subvenção ou auxílio.
 
 **Art. 5.º** Esta Lei entra em vigor na data da sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 126 Disponibilização: 02/07/2020 Publicação: 01/07/2020
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 4.800, DE 1° DE JULHO DE 2020.
 
 Autoriza o Poder Executivo a abrir Crédito Adicional Suplementar por Superavit Financeiro, até o valor de R$ 3.570.214,02, em favor da Unidade Orçamentária Secretaria de Estado de Finanças - SEFIN.
@@ -41,8 +39,6 @@ Fonte Código Especificação Despesa de Valor Recurso
 
 SECRETARIA DE ESTADO DE 3.570.214,02 FINANÇAS - SEFIN
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=13735261&in… 1/2
-
 14.001.04.122.2131.3020 PROMOVER A GESTÃO 3390 0615 361.902,65 ESTRATÉGICA COM FOCO EM RESULTADOS
 
 FORTALECER A TOMADA DE DECISÃO POR MEIO DE 14.001.04.123.2008.3018 3390 0348 211.886,01 INFORMAÇÕES CONTÁBEIS CONFIÁVEIS
@@ -53,10 +49,4 @@ FORTALECER A TOMADA DE DECISÃO POR MEIO DE 14.001.04.123.2008.3018 3390 0348 21
 
 TOTAL R$ 3.570.214,02
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 01/07/2020, às 16:45, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0012234037 e o código CRC 2E8A2E5E.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.212697/2020-14 SEI nº 0012234037
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=13735261&in… 2/2
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 01/07/2020, às 16:45, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.

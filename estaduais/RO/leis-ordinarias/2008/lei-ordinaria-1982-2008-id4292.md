@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 1982, DE 11 DE NOVEMBRO DE 2008. Autoriza o Poder Executivo a abrir créditos adicionais suplementares na forma do artigo 43, da
 
 Lei n° 4.320, de 17 de março de 1964, para atender, exclusivamente, as despesas decorrentes do Sistema Prisional do Estado, em virtude da situação de emergência decretada.

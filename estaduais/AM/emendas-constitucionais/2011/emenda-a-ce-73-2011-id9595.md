@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Emenda a CE nº 73, de 16 de junho de 2011
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 EMENDA A CE Nº 73 de 16/06/2011
 
 ALTERA o inciso IX, do artigo 27 da Constituição do Estado do Amazonas, e dá outras providências.
@@ -28,5 +26,3 @@ EMENDA CONSTITUCIONAL:
 IX - exploração direta, ou mediante concessão, dos serviços locais de distribuição de gás canalizado.”
 
 **Art. 2°** - Esta Emenda entrará em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

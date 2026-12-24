@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 418, de 17 de fevereiro de 1993
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO Nº 418 de 17/02/1993
 
 Ementa:
@@ -36,5 +34,3 @@ Decreto Legislativo nº 415, de 10 de setembro de 1992.
 ## ANEXO
 
 CARGO SUBSÍDIO REPRESENTAÇÃO GOVERNADOR VICE-GOVERNADOR Cr$ 20.000.000,00 Cr$ 18.000.000,00 Cr$ 40.000.000,00 Cr$ 36.000.000,00
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI COMPLEMENTAR N. 880 , DE 27 DE JUNHO DE 2016. Revoga os anexos referentes à Memória de Cálculo I, Memória de Cálculo II e Memória de Cálculo III, da Lei Complementar n° 867, de 12 de abril de 2016, que "Altera a redação e acrescenta dispositivos à Lei Complementar n° 680, de 7 de setembro de 2012, que 'Dispõe sobre o Plano de Carreira, Cargos e Remuneração dos Profissionais da Educação Básica do Estado de Rondônia e dá outras providências.ại
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei Complementar:

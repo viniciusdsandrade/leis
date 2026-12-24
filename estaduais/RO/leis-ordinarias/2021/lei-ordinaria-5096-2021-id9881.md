@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 173 Disponibilização: 27/08/2021 Publicação: 27/08/2021
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.096, DE 27 DE AGOSTO DE 2021.
 
 Autoriza o Poder Executivo a abrir Crédito Adicional Suplementar por Superavit Financeiro, até o valor de R$ 1.439.371,93, em favor da Unidade Orçamentária Fundação de Hematologia e Hemoterapia de Rondônia - FHEMERON.
@@ -37,14 +35,8 @@ ANEXO ÚNICO
 
 CRÉDITO ADICIONAL SUPLEMENTAR POR SUPERAVIT FINANCEIRO SUPLEMENTA
 
-Fonte Código Especificação Despesa de Valor Recurso FUNDAÇÃO DE HEMATOLOGIA E 1.439.371,93 HEMOTERAPIA DE RONDÔNIA - FHEMERON 17.032.10.122.1015.2087 ASSEGURAR A 339039 0310 189.132,00 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=22533979&in… 1/2
+Fonte Código Especificação Despesa de Valor Recurso FUNDAÇÃO DE HEMATOLOGIA E 1.439.371,93 HEMOTERAPIA DE RONDÔNIA - FHEMERON 17.032.10.122.1015.2087 ASSEGURAR A 339039 0310 189.132,00
 
 MANUTENÇÃO ADMINISTRATIVA DA UNIDADE 339092 0310 90.000,00 ASSISTÊNCIA 17.032.10.302.2105.2145 HEMOTERÁPICA E 339030 0609 744.768,93 HEMATOLÓGICA 339030 0640 415.471,00 TOTAL R$ 1.439.371,93
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 27/08/2021, às 12:15, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0020271898 e o código CRC 31DCDEB7.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.296197/2021-16 SEI nº 0020271898
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=22533979&in… 2/2

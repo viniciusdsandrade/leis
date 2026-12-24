@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 354, de 13 de julho de 1988
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO Nº 354 de 13/07/1988
 
 Ementa:
@@ -30,5 +28,3 @@ DECRETO LEGISLATIVO:
 **Art. 1°** - Fica aprovado o Decreto n° 11,176 de 09 de Junho de 1988, que exonerou, a pedido o Sr. FERNANDO VITALINO DA SILVA, do Cargo de Interventor Estadual no Município de Urucurituba, e nomeou o Sr. JOSÉ IVAN FERNANDES RODRIGUES, para o mesmo cargo,
 
 **Art. 2º** - Este Decreto Legislativo entrará em vigor na data de sua pro-mulgação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

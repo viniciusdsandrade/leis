@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 84 Disponibilização: 06/05/2020 Publicação: 05/05/2020
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 4.751, DE 5 DE MAIO DE 2020.
 
 Autoriza a transferência de recursos financeiros por meio de crédito, aos estudantes em situação de vulnerabilidade social matriculados na Rede Pública de Ensino do Estado de Rondônia, a abertura de Crédito Adicional Especial por Superavit Financeiro, até o valor de R$ 7.200.000,00, e cria Ação em favor da Unidade Orçamentária Secretaria de Estado da Educação - SEDUC.
@@ -40,8 +38,6 @@ Lei n° 4.647, de 18 de novembro de 2019, a Ação 1448 - “CONCEDER AUXÍLIO P
 Palácio do Governo do Estado de Rondônia, em 5 de maio de 2020, 132° da República.
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_visualizar&acao\_origem=protocolo\_pesquisa\_rapida&id\_documento=128090… 1/3
 
 ANEXO ÚNICO
 
@@ -67,12 +63,6 @@ Unidade de Medida: Unidade.
 
 Meta Física: Não acumulativa.
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 05/05/2020, às 17:08, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0011383853 e o código CRC 5E30F9EB.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0029.132703/2020-30 SEI nº 0011383853 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_visualizar&acao\_origem=protocolo\_pesquisa\_rapida&id\_documento=128090… 2/3
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 05/05/2020, às 17:08, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
 Criado por 02253373206, versão 4 por 49755811249 em 05/05/2020 16:45:01.
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_visualizar&acao\_origem=protocolo\_pesquisa\_rapida&id\_documento=128090… 3/3

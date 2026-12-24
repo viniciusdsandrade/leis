@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 mm.
 
-ESTADO DE RONDÔNIA
-
 Assembléia Legislativa
 
 LEI N2 95 DE 11 DE ABRIL DE 1986.

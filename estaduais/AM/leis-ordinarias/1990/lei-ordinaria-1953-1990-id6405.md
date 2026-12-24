@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.953, de 25 de maio de 1990
 
-PODER LEGISLATIVO
-
 LEI Nº 1953 de 25/05/1990
 
 AUTORIZA o Poder Executivo a criar a Fundação Teatro Amazonas.

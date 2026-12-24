@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.755, de 02 de julho de 1986
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 1755 de 02/07/1986
 
 AUTORIZA o Chefe do Poder Executivo a contrair empréstimo externo, com entidades creditícias nacionais e internacionais, até o limite de US$ 17.200.000,00 (dezessete Milhões e Duzentos Mil Dólares) ou o equivalente em cruzados.
@@ -34,5 +32,3 @@ II – Incluir, nos orçamentos dos exercícios seguintes, as dotações que se 
 III – Firmar contratos, aditivos e outros instrumentos públicos e particulares, necessários à obtenção do empréstimo e à outorga das garantias de que trata a presente Lei. 5º - Fica o Poder Executivo Estadual autorizado a prestar ao Governo Federal as contragarantias previstas na Portaria Interministerial nº 039, de 08 de março de 1984.
 
 **Art. 6º** - Revogadas as disposições em contrário, esta Lei entrará em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

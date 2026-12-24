@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.244, de 11 de setembro de 2020
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.244, DE 11 DE SETEMBRO DE 2020.
 
 DISPÕE sobre a proibição da cobrança de ingresso adicional para pessoas que, por sua deficiência, mobilidade reduzida ou necessidade especial, precisem ocupar mais de um assento ou espaço individual em eventos promovidos no Estado do Amazonas.
@@ -36,5 +34,3 @@ art. 56 da Lei Federal n. 8.078, de 11 de setembro de 1990 - Código de Defesa d
 **Art. 4.º** Os estabelecimentos referidos no art. 1.º terão o prazo de 30 (trinta) dias, após a publicação, para se adequarem a esta Lei.
 
 **Art. 5.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

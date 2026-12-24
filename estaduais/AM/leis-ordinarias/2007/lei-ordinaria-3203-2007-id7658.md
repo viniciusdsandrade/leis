@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.203, de 20 de dezembro de 2007
 
-PODER LEGISLATIVO
-
 LEI Nº 3203 de 20/12/2007
 
 DISPÕE sobre a criação da UNIDADE DE GESTÃO METROPOLITANA DE MANAUS - UGM, definindo suas finalidades, competências e estrutura organizacional, fixando o seu quadro de cargos comissionados e estabelecendo outras providências.

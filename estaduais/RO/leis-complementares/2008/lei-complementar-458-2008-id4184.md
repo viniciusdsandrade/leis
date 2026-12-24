@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 458, de 16 de junho de 2008
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI COMPLEMENTAR N° 458 DE 16 DE JUNHO DE 2008
 
 Altera redação do parágrafo único do artigo 62, da

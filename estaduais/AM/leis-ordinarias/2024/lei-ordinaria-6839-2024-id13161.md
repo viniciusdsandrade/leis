@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.839, de 24 de abril de 2024
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.839, DE 24 DE ABRIL DE 2024.
 
 INSTITUI o Dia Estadual da Agricultura, a ser comemorado anualmente, em 20 de março, a ser inserido no Calendário Oficial de Eventos do Estado do Amazonas.
@@ -28,5 +26,3 @@ DECRETA:
 **Parágrafo único.** A data instituída no caput deste artigo passa a constar no Calendário Oficial de Eventos do Estado do Amazonas.
 
 **Art. 2º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.198, de 28 de novembro de 2024
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.198, DE 28 DE NOVEMBRO DE 2024.
 
 DISPÕE sobre a instituição da Semana Estadual de Mobilização e Conscientização sobre Brincadeiras Perigosas.
@@ -38,5 +36,3 @@ II – treinamento de professores e educadores para identificar sinais de envolv
 III – campanhas educativas nas escolas sobre os riscos de brincadeiras nocivas e desafios perigosos.
 
 **Art. 4º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

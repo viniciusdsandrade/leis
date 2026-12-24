@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 162 Disponibilização: 27/08/2025 Publicação: 27/08/2025
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI N° 6.137, DE 27 DE AGOSTO DE 2025.
 
 Autoriza o Poder Executivo a abrir crédito adicional suplementar por superávit financeiro, até o valor de R$ 4.695.000,00, em favor da unidade orçamentária Fundo Especial de Reequipamento Policial - Funrespol.
@@ -39,16 +37,8 @@ ANEXO ÚNICO
 
 CRÉDITO ADICIONAL SUPLEMENTAR POR SUPERÁVIT FINANCEIRO SUPLEMENTA Fonte Código Especificação Despesa de Valor Recurso FUNDO ESPECIAL DE REEQUIPAMENTO 4.695.000,00 POLICIAL - FUNRESPOL
 
-Lei N° 6.137, DE 27 DE AGOSTO DE 2025. (0063642431) SEI 0035.003904/2025-56 / pg. 1
-
 ASSEGURAR A MANUTENÇÃO 15.011.06.122.1015.2087 ADMINISTRATIVA DA 339039 2.759.0 1.098.000,00 UNIDADE
 
 MODERNIZAR A 15.011.06.126.2110.2387 INFRAESTRUTURA 339040 2.759.0 1.253.000,00 TECNOLÓGICA DE TI 449052 2.759.0 1.789.000,00 15.011.06.183.2110.1487 ADQUIRIR BENS MÓVEIS 449052 2.759.0 555.000,00 TOTAL R$ 4.695.000,00
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 27/08/2025, às 16:41, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0063642431 e o código CRC CF04753B.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.003904/2025-56 SEI nº 0063642431
-
-Lei N° 6.137, DE 27 DE AGOSTO DE 2025. (0063642431) SEI 0035.003904/2025-56 / pg. 2

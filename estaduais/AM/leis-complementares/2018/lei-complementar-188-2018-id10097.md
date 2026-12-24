@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 188, de 24 de maio de 2018
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI COMPLEMENTAR N. 188, DE 24 DE MAIO DE 2018.
 
 ALTERA, na forma que específica, dispositivos da Lei Complementar n. 17, de 23 de janeiro de 1997, e dá outras providências.
@@ -36,5 +34,3 @@ Seção I Da Eleição e Posse dos Cargos de Direção “Art. 66. O Tribunal de
 **Art. 2.º** Fica revogado o artigo 420-H das Disposições Transitórias da Lei Complementar n. 17, de 23 de janeiro de 1997.
 
 **Art. 3.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444 www.ale.am.gov.br

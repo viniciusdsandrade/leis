@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.895, de 30 de dezembro de 1988
 
-PODER LEGISLATIVO
-
 LEI Nº 1895 de 30/12/1988
 
 INSTITUI a Contribuição de Melhoria prevista no artigo 145, III, da Constituição Federal e estabelece providências correlatas.

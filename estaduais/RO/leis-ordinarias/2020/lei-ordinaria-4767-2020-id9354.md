@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 96 Disponibilização: 21/05/2020 Publicação: 21/05/2020
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 4.767, DE 20 DE MAIO DE 2020.
 
 Oficializa o Hino da Polícia Civil do Estado de Rondônia.
@@ -45,16 +43,8 @@ Somos incansáveis guerreiros Contra o crime e contra o mal A busca da Ordem e d
 
 Avante, avante Avante polícia civil Paladinos da ordem e do bem De Rondônia e do nosso Brasil (BIS)
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=12980178&in… 1/2
-
 Aos nossos heróis do presente Do passado com suas histórias Engrandecem a nossa gente Exalta-nos com suas glórias
 
 Aos nossos heróis que tombaram Cumprindo o seu dever Seus nomes estão gravados No livro do eterno Ser.
 
-Música: Elias José da Silva Neves Letra: Pedro Marinho Arranjo: Waldecir Celestino Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 21/05/2020, às 09:11, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0011540957 e o código CRC 5AE75E96.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.178768/2020-08 SEI nº 0011540957
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=12980178&in… 2/2
+Música: Elias José da Silva Neves Letra: Pedro Marinho Arranjo: Waldecir Celestino Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 21/05/2020, às 09:11, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.

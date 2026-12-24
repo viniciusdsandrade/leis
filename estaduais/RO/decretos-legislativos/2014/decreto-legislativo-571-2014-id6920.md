@@ -15,8 +15,6 @@ baixado_em: 2026-10-15
 
 J 1- G de -1.i./ fi A fclo ( --
 
-Assembléia Legislativa do Estado de Rondônia
-
 DECRETO LEGISLATIVO N° 571, DE 12 DE NOVEMBRO DE 2014.
 
 Concede a Medalha do Mérito Legislativo ao Senhor Walter Rack.

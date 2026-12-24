@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 164 Disponibilização: 02/09/2024 Publicação: 02/09/2024
 
-GOVERNADORIA - CASA CIVIL
-
 LEI COMPLEMENTAR N° 1.251, DE 30 DE AGOSTO DE 2024.
 
 Altera e acrescenta dispositivos à Lei Complementar n° 1.056, de 26 de fevereiro de 2020, que “Estabelece a Estrutura Organizacional Político-Administrativa da Assembleia Legislativa do Estado de Rondônia”.
@@ -34,8 +32,6 @@ TABELA 21
 SUPERINTENDÊNCIA DE CONTABILIDADE E ACCOUNTABILITY
 
 Unidade Administrativa Cargo Código Quant. Superintendente de Contabilidade e DAS-02 1 Accountability GABINETE DO SUPERINTENDENTE DE Superintendente de CONTABILIDADE Contabilidade Accountability DAS-03 1 E ACCOUNTABILITY Adjunto Assessor de Direção AS 01-07 2 Assessor Especial AE 01-05 2 Diretor de Departamento DAS-05 1 DEPARTAMENTO DE CONTABILIDADE Assessor de Direção AS 01-07 2 E ACCOUNTABILITY
-
-Lei Complementar N° 1.251, DE 30 DE AGOSTO DE 2024. (0051893023) SEI 0005.004251/2024-07 / pg. 1
 
 Chefe de Divisão de DIVISÃO DE Contabilidade DAS-06 1 CONTABILIDADE Assessor de Direção AS 01-07 1 Chefe de Divisão de DAS-06 1 DIVISÃO DE LIQUIDAÇÃO Liquidação Assessor de Direção AS 01-07 1 Chefe de Divisão Fiscal DAS-06 1 DIVISÃO FISCAL Assessor de Direção AS 01-07 1
 
@@ -59,11 +55,7 @@ I - dirigir, planejar, orientar e coordenar as atividades necessárias à consec
 
 III - representar a ALE/RO perante as instituições congêneres nas esferas municipal, estadual e federal, com o objetivo de aprimoramento da gestão setorial;
 
-**Parágrafo único.** Compete ao Superintendente Adjunto de Contabilidade e Accountability da Assembleia Legislativa de Rondônia auxiliar o Superintendente de Contabilidade em todas as suas tarefas internas e externas e substituir o titular em todos os assuntos quando este estiver ausente, ou quando por ele
-
-Lei Complementar N° 1.251, DE 30 DE AGOSTO DE 2024. (0051893023) SEI 0005.004251/2024-07 / pg. 2
-
-designado.
+**Parágrafo único.** Compete ao Superintendente Adjunto de Contabilidade e Accountability da Assembleia Legislativa de Rondônia auxiliar o Superintendente de Contabilidade em todas as suas tarefas internas e externas e substituir o titular em todos os assuntos quando este estiver ausente, ou quando por ele designado.
 
 2. Do Departamento de Contabilidade e Accountability
 
@@ -95,11 +87,7 @@ VI - elaborar sob demanda da Secretaria Geral, com apoio técnico do Departament
 
 VII - prestar assessoria aos órgãos administrativos com informações contábeis, gerenciais e demais atividades correlatas;
 
-VIII - dirigir, elaborar, e acompanhar os relatórios gerenciais de atividades no âmbito da
-
-Lei Complementar N° 1.251, DE 30 DE AGOSTO DE 2024. (0051893023) SEI 0005.004251/2024-07 / pg. 3
-
-unidade e demais atividades correlatas;
+VIII - dirigir, elaborar, e acompanhar os relatórios gerenciais de atividades no âmbito da unidade e demais atividades correlatas;
 
 IX - acompanhar se as informações sobre as atividades setoriais da ALE/RO estão sendo disponibilizadas ao público de forma clara e acessível; e
 
@@ -112,9 +100,3 @@ Palácio do Governo do Estado de Rondônia, em 30 de agosto de 2024, 136° da Re
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 30/08/2024, às 17:26, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0051893023 e o código CRC 63E3195F.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0005.004251/2024-07 SEI nº 0051893023
-
-Lei Complementar N° 1.251, DE 30 DE AGOSTO DE 2024. (0051893023) SEI 0005.004251/2024-07 / pg. 4

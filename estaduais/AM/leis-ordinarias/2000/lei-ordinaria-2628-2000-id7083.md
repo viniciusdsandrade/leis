@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.628, de 28 de dezembro de 2000
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2628 de 28/12/2000
 
 ALTERA dispositivos da Lei nº 2.390, de 8 de maio de 1996, que institui regimes especiais de tributação para interiorizar o desenvolvimento, incrementar as atividades industriais e revitalizar o comércio.
@@ -34,5 +32,3 @@ I – de encaminhar, previamente, programas e projetos para aprovação do Comit
 II – a responsabilidade pela prestação de contas junto ao Tribunal de Contas do Estado.”
 
 **Art. 2º** - Esta Lei entra em vigor na data de sua publicação, produzindo seus efeitos a partir de 1º de janeiro de 2001.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

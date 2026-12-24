@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.606, de 28 de junho de 2000
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2606 de 28/06/2000
 
 AUTORIZA o Chefe do Poder Executivo a doar para o Serviço Social da Indústria do Amazonas – SESI-AM o imóvel que específica.
@@ -24,5 +22,3 @@ AUTORIZA o Chefe do Poder Executivo a doar para o Serviço Social da Indústria 
 **Art. 2º** - A doação em apreço será formalizada através de Escritura Pública de Doação, que será levada a registro no competente Cartório Imobiliário da Comarca de Manaus.
 
 **Art. 3º** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário, especialmente a Lei nº 2.516, de 18 de dezembro de 1998.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

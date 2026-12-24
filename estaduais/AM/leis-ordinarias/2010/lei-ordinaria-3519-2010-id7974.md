@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.519, de 09 de junho de 2010
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3519 de 09/06/2010
 
 ALTERA, na forma que especifica, a Lei nº 2.709, de 27 de dezembro de 2001, que “DISPÕE sobre o afastamento de servidor público para desempenho de mandato de classista.” (De autoria do Poder Executivo)
@@ -28,5 +26,3 @@ II - a licença terá duração igual a do mandato, podendo ser prorrogada, no c
 **Art. 2º** - O Poder Executivo promoverá, por intermédio da Casa Civil, no prazo de 30 (trinta) dias, a republicação da Lei nº 2.709, de 27 de dezembro de 2001, com texto consolidado em face das disposições desta Lei.
 
 **Art. 3º** - Revogadas as disposições em contrário, esta Lei entra em vigor na data de sua publicação, retroagindo seus efeitos a 1º de janeiro de 2009.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

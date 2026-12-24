@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 2218, DE 21 DE DEZEMBRO DE 2009. Dispõe sobre a isonomia tributária nos processos licitatórios da administração pública estadual.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei: . Fica a Administração Pública Estadual Direta e Indireta obrigada a mencionar nos editais de

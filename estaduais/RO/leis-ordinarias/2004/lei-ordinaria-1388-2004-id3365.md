@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.388, de 15 de setembro de 2004
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 1388, DE 15 DE SETEMBRO DE 2004.
 
 Declara de utilidade pública o Lar do Idoso Aurélio Bernardi, na cidade de Ji-Paraná.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 740, de 10 de novembro de 2014
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO Nº 740 de 10/11/2014 Ementa:
 
 APROVA o nome da 2.º Ten. QOAPM WALDEMARINA MESQUITA, como 2º membro, para compor o 3.º Conselho Permanente de Disciplina (PMAM), a contar de 28.04.2014.
@@ -28,5 +26,3 @@ DECRETO LEGISLATIVO:
 **Art. 1.º** Fica aprovada a indicação do nome da 2.º Ten. QOAPM WALDEMARINA MESQUITA, como 2.º membro, para compor o 3.º Conselho Permanente de Disciplina (PMAM), a contar de 28.04.2014, em substituição ao 1.º Ten. QOAPM Edilson Rodrigues Monteiro.
 
 **Art. 2.º** Este Decreto Legislativo entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

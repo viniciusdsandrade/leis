@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.936, de 20 de dezembro de 1989
 
-PODER LEGISLATIVO
-
 LEI Nº 1936 de 20/12/1989
 
 REAJUSTA os vencimentos, salários, soldos e proventos dos servidores públicos civis e militares. (VETO PARCIAL - Vetado os arts 9º, 11 e 16 desta Lei)

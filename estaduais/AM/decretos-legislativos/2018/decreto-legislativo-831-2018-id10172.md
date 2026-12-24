@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 831, de 12 de setembro de 2018
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 DECRETO LEGISLATIVO N. 831, DE 12 DE SETEMBRO DE 2018.
 
 APROVA os nomes indicados para compor o Comitê Gestor do Fundo Estadual de Incentivo ao Cumprimento de Metas da Educação Básica.
@@ -28,5 +26,3 @@ DECRETO LEGISLATIVO:
 REPRESENTAÇÃO MEMBROS Secretaria de Estado de Educação e Lourenço dos Santos Pereira Qualidade do Ensino - SEDUC Braga Secretaria de Administração e Gestão - Sigrid Maria Lopes Freire SEAD Secretaria de Estado de Planejamento e Maria das Graças Brandão dos Desenvolvimento Econômico - SEPLAN Reis Secretaria de Estado da Fazenda - SEFAZ Érico Futemma Ushikoshi Sindicato dos Trabalhadores em Educação Edson Vieira Brelaz do Estado do Amazonas - SINTEAM
 
 **Art. 2.º** Este Decreto Legislativo entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444, CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

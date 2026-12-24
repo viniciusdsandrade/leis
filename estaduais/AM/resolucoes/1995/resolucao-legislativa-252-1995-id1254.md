@@ -26,5 +26,3 @@ RESOLUÇÃO LEGISLATIVA :
 **Art. 1º** - Fica transferido o local da reunião plenária da Assembléia Legislativa do Estado do Amazonas para o Município de Manacapuru, a fim de atender a assuntos de relevância daquele Município, em sessão especial a ser realizada no dia 23.06.95.
 
 **Art. 2º** - Esta Resolução entrará em vigor na data de sua promulgação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

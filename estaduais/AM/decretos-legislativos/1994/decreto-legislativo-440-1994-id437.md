@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 440, de 12 de setembro de 1994
 
-PODER LEGISLATIVO
-
 DECRETO LEGISLATIVO Nº 440 de 12/09/1994
 
 Ementa:

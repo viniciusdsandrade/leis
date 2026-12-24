@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.267, de 09 de dezembro de 2003
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEIN° 1267,DE 9 DE DEZEMBRO DE2003.
 
 Declara de utilidade pública a Assistência Social Betei, em Ji-Paraná.

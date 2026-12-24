@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 98 Disponibilização: 27/05/2025 Publicação: 27/05/2025
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI N° 6.033, DE 26 DE MAIO DE 2025.
 
 Altera, acresce e revoga dispositivos da Lei n° 5.243, de 28 de dezembro de 2021.
@@ -44,8 +42,6 @@ IV - curso de Graduação e habilitação legal para o exercício da profissão,
 **§ 6°** Será admitida a alteração da especialidade médica que obtiver no decorrer do tempo de serviço, desde que cumpridas as seguintes condições:
 
 ....................................................................................................................................
-
-Lei N° 6.033, DE 26 DE MAIO DE 2025. (0060494536) SEI 0036.042573/2023-06 / pg. 1
 
 II - possuir o título de especialista concedido pelas sociedades de especialidades, por meio da Associação Médica Brasileira - AMB, ou pelos programas de residência médica credenciados pela Comissão Nacional de Residência Médica - CNRM ou nos termos das resoluções do Conselho Federal de Medicina - CFM;
 
@@ -75,11 +71,7 @@ VII - jornada especial - é aquela cujo exercício exija regime de plantão de s
 
 VIII - regime de plantão presencial - é aquele por meio do qual o servidor cumpre presencialmente sua jornada de trabalho por turnos ininterruptos de 6 (seis) horas, 12 (doze) horas ou 24 (vinte e quatro) horas; e
 
-IX - regime de plantão de sobreaviso - é aquele por meio do qual o servidor não segue o seu
-
-Lei N° 6.033, DE 26 DE MAIO DE 2025. (0060494536) SEI 0036.042573/2023-06 / pg. 2
-
-período normal de trabalho, ficando à disposição, nos termos do art. 10 ao art. 18.
+IX - regime de plantão de sobreaviso - é aquele por meio do qual o servidor não segue o seu período normal de trabalho, ficando à disposição, nos termos do art. 10 ao art. 18.
 
 **Art. 9°** A escala organizada sob o regime de plantão, no âmbito da Sesau, será feita pela chefia imediata e validada pela Direção de cada Unidade de Saúde, obedecendo aos princípios de assistência ininterrupta ao usuário, à primazia do interesse público, respeitando os períodos de descanso do servidor de acordo com a legislação vigente.
 
@@ -102,8 +94,6 @@ art. 23.
 II - não ter sofrido punição disciplinar transitada em julgado, cuja pena seja de suspensão ou de destituição de cargo em comissão durante o interstício previsto no inciso I do caput;
 
 III - encontrar-se no exercício das atribuições do seu cargo ou em cargo de direção superior no âmbito da Sesau na data em que cumprir o requisito previsto no inciso I do caput; e
-
-Lei N° 6.033, DE 26 DE MAIO DE 2025. (0060494536) SEI 0036.042573/2023-06 / pg. 3
 
 **§ 2°** Os efeitos financeiros decorrentes da obtenção da progressão horizontal serão devidos a partir do 1° dia subsequente ao cumprimento do prazo de que trata o inciso I do caput.
 
@@ -133,11 +123,7 @@ VII - houver disponibilidade de vaga da especialidade pretendida no quadro de es
 
 I - para carga horária semanal de 40 (quarenta) horas:
 
-a) considera-se cumprida a carga horária admissional de 40 (quarenta) horas semanais o cumprimento de 36 (trinta e seis) horas semanais compensatórias, não podendo ultrapassar 13 (treze) plantões ao mês, para servidores em atividades das áreas assistenciais e de apoio à área da saúde no âmbito
-
-Lei N° 6.033, DE 26 DE MAIO DE 2025. (0060494536) SEI 0036.042573/2023-06 / pg. 4
-
-do Sistema Único de Saúde Estadual; e
+a) considera-se cumprida a carga horária admissional de 40 (quarenta) horas semanais o cumprimento de 36 (trinta e seis) horas semanais compensatórias, não podendo ultrapassar 13 (treze) plantões ao mês, para servidores em atividades das áreas assistenciais e de apoio à área da saúde no âmbito do Sistema Único de Saúde Estadual; e
 
 b) considera-se cumprida a carga horária admissional de 40 (quarenta) horas semanais o cumprimento de 30 (trinta) horas semanais para servidores em atividades assistenciais, ambulatoriais ordinárias e administrativas, cujas atividades poderão sofrer descontinuidade sem prejuízo do funcionamento público, sendo realizada por meio de jornadas de trabalho;
 
@@ -168,8 +154,6 @@ IV - para carga horária semanal de 20 (vinte) horas, considera-se cumprida a ef
 **Art. 18.** .......................................................................................................................
 
 **Parágrafo único.** As escalas ordinárias e extraordinárias de todos os profissionais plantonistas deverão compreender, no mínimo:
-
-Lei N° 6.033, DE 26 DE MAIO DE 2025. (0060494536) SEI 0036.042573/2023-06 / pg. 5
 
 I - dados de identificação do profissional (nome, matrícula, cargo/especialidade);
 
@@ -206,11 +190,3 @@ Rondônia, 26 de maio de 2025; 204° da Independência e 137° da República.
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 27/05/2025, às 11:35, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-Lei N° 6.033, DE 26 DE MAIO DE 2025. (0060494536) SEI 0036.042573/2023-06 / pg. 6
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0060494536 e o código CRC BA62ACEF.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0036.042573/2023-06 SEI nº 0060494536
-
-Lei N° 6.033, DE 26 DE MAIO DE 2025. (0060494536) SEI 0036.042573/2023-06 / pg. 7

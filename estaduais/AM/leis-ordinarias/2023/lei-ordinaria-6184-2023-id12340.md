@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.184, de 03 de janeiro de 2023
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.184, DE 3 DE JANEIRO DE 2023.
 
 INSTITUI o Selo Instituição Jovem no âmbito do Estado do Amazonas.
@@ -32,5 +30,3 @@ DECRETA:
 **Art. 3º** As entidades contribuintes do ICMS que receberem o Selo Instituição Jovem poderão obter incentivo fiscal, na forma a ser fixada pelo Poder Executivo, até o limite de doze por cento do valor dessa contribuição.
 
 **Art. 4º** Esta Lei entra em vigor após decorridos 45 (quarenta e cinco) dias da data de sua publicação oficial.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

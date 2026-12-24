@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 5 Disponibilização: 09/01/2025 Publicação: 08/01/2025
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.952, DE 8 DE JANEIRO DE 2025. Institui o Programa Estadual Jovem Empreendedor Rural e dá outras providências.
 
 O VICE-GOVERNADOR, no exercício do cargo de GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -57,8 +55,6 @@ VII - ampliar a compreensão sobre desenvolvimento rural sustentável, práticas
 
 VIII - incentivar o uso de conhecimentos tradicionais, associado às inovações tecnológicas e às ferramentas de gestão associativa das atividades rurais; e
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=57677241&inf… 1/2
-
 IX - despertar no jovem o interesse pelo negócio cooperativo e destacar seus benefícios para competitividade dos produtos.
 
 **Art. 4°** O Poder Executivo atuará de forma coordenada, nos níveis federal, estadual e municipal, para apoiar o jovem empreendedor do campo por meio de quatro eixos:
@@ -80,9 +76,3 @@ Palácio do Governo do Estado de Rondônia, em 8 de janeiro de 2025, 137° da Re
 SÉRGIO GONÇALVES DA SILVA Governador em exercício
 
 Documento assinado eletronicamente por Sérgio Gonçalves da Silva, Vice Governador, em 08/01/2025, às 14:06, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0055864144 e o código CRC 49A85739.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.006452/2024-31 SEI nº 0055864144
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=57677241&inf… 2/2

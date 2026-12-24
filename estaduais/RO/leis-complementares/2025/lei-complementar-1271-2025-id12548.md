@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 66 Disponibilização: 08/04/2025 Publicação: 08/04/2025
 
-GOVERNADORIA - CASA CIVIL
-
 LEI COMPLEMENTAR N° 1.271, DE 7 DE ABRIL DE 2025. Altera dispositivos da Lei Complementar n° 1.267, de 18 de fevereiro de 2025, e revoga dispositivos da Lei Complementar n° 1.056, de 26 de fevereiro de 2020, que “Estabelece a Estrutura Organizacional Político- Administrativa da Assembleia Legislativa do Estado de Rondônia.”.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei Complementar:
@@ -38,8 +36,6 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa de
 **§ 10.** As disposições deste artigo não se aplicam aos servidores ocupantes dos cargos de assessoria de segurança previstos no artigo 7° desta Lei Complementar, os quais fazem jus exclusivamente à gratificação constante na Tabela 03 do Anexo III-A desta Lei Complementar, vedada a opção pela Função Gratificada estabelecida neste artigo.
 
 **Art. 3°** Fica alterado o caput do artigo 17 da Lei Complementar n° 1.267, de 2025, que passa a vigorar com a seguinte redação:
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=60859590&inf… 1/3
 
 “Art. 17. Fica alterado o subitem 1 do item X - ASSESSORIA DE SEGURANÇA do Anexo VII da Lei Complementar n° 1.056, de 2020, que passa a vigorar com a seguinte redação:
 
@@ -87,8 +83,6 @@ II - controlar e fiscalizar as atividades de apoio administrativo e de pessoal l
 
 III - executar outras atribuições inerentes ao cargo ou as que lhe forem designadas pelo superior;
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=60859590&inf… 2/3
-
 .....................................................................................................................................”(NR)
 
 **Art. 7°** Fica revogado o § 4° do artigo 13 da Lei Complementar n° 1.056, de 2020, acrescentado pelo artigo 4° da Lei Complementar n° 1.267, de 2025.
@@ -100,9 +94,3 @@ Rondônia, 7 de abril de 2025; 204° da Independência e 137° da República.
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 08/04/2025, às 10:43, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0058873875 e o código CRC 4A151234.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0005.001220/2025-77 SEI nº 0058873875
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=60859590&inf… 3/3

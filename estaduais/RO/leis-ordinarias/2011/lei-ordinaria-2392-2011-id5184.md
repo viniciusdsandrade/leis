@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE RONDÔNIA ASSEMBLEIA LEGISLATIVA
-
 LEI N° 2.392, DE 2 DE FEVEREIRO DE 2011. Dispõe sobre o subsídio dos Advogados da Assembléia Legislativa.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO, Faço saber que a Assembleia Legislativa decretou, e eu, nos termos do § 7º do artigo 42 da Constituição do Estadual, promulgo a seguinte Lei:

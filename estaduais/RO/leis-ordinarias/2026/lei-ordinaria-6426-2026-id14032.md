@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 106 Disponibilização: 08/06/2026 Publicação: 03/06/2026
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI N° 6.426, DE 2 DE JUNHO DE 2026.
 
 Dispõe sobre o Cadastro Estadual e a regulamentação da atividade de compra e venda de sucatas, ferros-velhos e congêneres no Estado de Rondônia, visando coibir a receptação de materiais furtados e proteger o patrimônio público e privado.
@@ -47,8 +45,6 @@ IV - equipamentos ou peças de concessionárias de serviços públicos.
 
 **Art. 4°** Fica proibida a compra de materiais provenientes de concessionárias de serviços públicos de energia, água, telefonia, saneamento ou transporte, sem a apresentação de nota fiscal de autorização formal da empresa proprietária.
 
-Lei N° 6.426, DE 2 DE JUNHO DE 2026. (72668541) SEI 0005.002922/2026-59 / pg. 1
-
 **Art. 5°** Os dados coletados pelos estabelecimentos serão integrados ao Banco de Dados da Secretaria de Estado de Segurança Pública, para fins de cruzamento com registros de ocorrências de furto, receptação e roubo.
 
 **Art. 6°** O descumprimento desta Lei sujeitará o infrator às seguintes penalidades administrativas, sem prejuízo das sanções penais cabíveis:
@@ -70,9 +66,3 @@ Rondônia, 2 de junho de 2026; 205° da Independência e 138° da República.
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 03/06/2026, às 20:22, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 72668541 e o código CRC 7E67CA4E.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.002922/2026-59 SEI nº 72668541
-
-Lei N° 6.426, DE 2 DE JUNHO DE 2026. (72668541) SEI 0005.002922/2026-59 / pg. 2

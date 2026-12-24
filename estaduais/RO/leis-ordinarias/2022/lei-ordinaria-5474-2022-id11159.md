@@ -13,11 +13,7 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 5.474, de 14 de dezembro de 2022
 
-15/12/2022 08:18 SEI/ABC - 0034366791 - Lei
-
 Diário Oficial do Estado de Rondônia nº 238 Disponibilização: 15/12/2022 Publicação: 14/12/2022
-
-GOVERNADORIA - CASA CIVIL
 
 LEI N° 5.474, DE 14 DE DEZEMBRO DE 2022. Concede Auxílio Extraordinário para os servidores do quadro de pessoal da Assembleia Legislativa do Estado de Rondônia.
 
@@ -38,9 +34,3 @@ Palácio do Governo do Estado de Rondônia, em 14 de dezembro de 2022, 135° da 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 14/12/2022, às 17:28, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0034366791 e o código CRC EA7E2813.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.072287/2022-43 SEI nº 0034366791
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=34849797&in… 1/1

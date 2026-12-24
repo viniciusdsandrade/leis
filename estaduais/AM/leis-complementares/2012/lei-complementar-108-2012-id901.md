@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 108, de 30 de agosto de 2012
 
-PODER LEGISLATIVO
-
 LEI COMPLEMENTAR Nº 108/2012 de 30/08/2012
 
 Ementa: MODIFICA dispositivos da Lei Complementar n.19, de 29 de dezembro de 1997, que institui o Código Tributário do Estado do Amazonas, e dá outras providências.

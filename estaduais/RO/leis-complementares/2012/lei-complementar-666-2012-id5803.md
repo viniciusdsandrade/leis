@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 666, de 05 de junho de 2012
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI COMPLEMENTAR N. 666 , DE 05 DE JUNHO DE 2012.
 
 Altera os percentuais constantes do Anexo IV da Lei Complementar n. 420, de 9 de janeiro de 2008.

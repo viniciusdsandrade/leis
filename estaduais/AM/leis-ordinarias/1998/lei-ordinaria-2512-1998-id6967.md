@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.512, de 10 de dezembro de 1998
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2512 de 10/12/1998
 
 CONSIDERA de Utilidade Pública o Instituto de Desenvolvimento Integrado dos Surdos da Amazônia - IDISAM, fundado em 24.01.98, instituição civil, de natureza beneficente, educacional, cultural, recreativa, social e desportiva, sem fins lucrativos, com sede em Manaus, Estado do Amazonas.
@@ -26,5 +24,3 @@ Art. 1º- Fica considerado de Utilidade Pública o Instituto de Desenvolvimento 
 **Art. 2º** - Revogam-se as disposições em contrário.
 
 **Art. 3º** - Esta Lei entrará em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

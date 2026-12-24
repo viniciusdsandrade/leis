@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 2.919, de 04 de dezembro de 2012
 
-Assembléia Legislativa do Estado de Rondônia.
-
 LEI N° 2.919, DE 4 DE DEZEMBRO DE 2012
 
 Institui o mês "Novembro Azul", dedicado ao desenvolvimento de ações que visem à integralidade da saúde do homem.

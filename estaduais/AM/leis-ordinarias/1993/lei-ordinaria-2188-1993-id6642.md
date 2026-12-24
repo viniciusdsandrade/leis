@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.188, de 05 de abril de 1993
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2188 de 05/04/1993
 
 AUTORIZA o Poder Executivo a doar à Arquidiocese de Manaus uma área do imóvel pertencente ao patrimônio dominical do Estado do Amazonas, localizado a Rua Bernardo Michiles Bairro de Petropólis.
@@ -34,5 +32,3 @@ OESTE; Com a rua Aristóteles Bonfim, por duas linhas entre os Marcos M-35/M-37,
 **Art. 3º** - A doação em apreço será formalizada através de escritura pública de doação, que será levada a registro no competente Cartório Imobiliário da Comarca de Manaus.
 
 **Art. 4º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

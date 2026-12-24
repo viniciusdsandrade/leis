@@ -14,8 +14,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 1.001, de 27 de abril de 2022
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO N. 1001, DE 27 DE ABRIL DE 2022.
 
 APROVA as indicações dos nomes para comporem, o Conselho Fiscal da Agência Amazonense de Desenvolvimento Econômico, Social e Ambiental - AADESAM.
@@ -27,5 +25,3 @@ DECRETO LEGISLATIVO:
 **Art. 1º** Fica aprovado os nomes para a composição do Conselho Fiscal da Agência Amazonense de Desenvolvimento Econômico, Social e Ambiental - AADESAM, como representantes da sociedade civil, na forma a seguir: DESIGNAR MEMBRO TITULAR MEMBRO SUPLENTE MARDEN BRAYN LIMA PERES STANLEY GOMES CARDOSO JUNIOR
 
 **Art. 2º** Este Decreto Legislativo entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

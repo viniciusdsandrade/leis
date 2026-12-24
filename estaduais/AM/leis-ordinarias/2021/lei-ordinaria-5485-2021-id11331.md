@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.485, de 02 de junho de 2021
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.485, DE 2 DE MAIO DE 2021.
 
 ESTABELECE critérios de transparência para a cobrança de dívidas dos consumidores no Estado do Amazonas.
@@ -38,5 +36,3 @@ DECRETA:
 **§ 2.º** O consumidor deve ser informado, em todos os contatos para cobrança, da obrigatoriedade da gravação das ligações e da disponibilidade do cobrador em fornecê-la, quando por ele solicitado, em até sete dias úteis.
 
 **Art. 4.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

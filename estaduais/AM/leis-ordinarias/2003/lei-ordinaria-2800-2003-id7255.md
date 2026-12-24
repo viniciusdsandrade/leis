@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.800, de 10 de junho de 2003
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2800 de 10/06/2003
 
 RECONHECE como de utilidade pública o Instituto Agrotécnico & Ambiental do Amazonas - IGROAM, e dá outras providências.
@@ -26,5 +24,3 @@ RECONHECE como de utilidade pública o Instituto Agrotécnico & Ambiental do Ama
 **Art. 2º** - Revogam-se às disposições em contrário, especialmente a Lei nº 2.613, de 05 de julho de 2.000.
 
 **Art. 3º** - Esta Lei entrará em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

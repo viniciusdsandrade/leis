@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.715, de 03 de janeiro de 2002
 
-PODER LEGISLATIVO
-
 LEI Nº 2715 de 03/01/2002
 
 MODIFICA dispositivos da Lei n.º 2.568, de 25 de novembro de 1.999, e dá outras providências.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.631, de 18 de maio de 2006
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 1631 DE 18 DE MAIO DE 2006.
 
 Estabelece períodos para a realização de provas de concursos públicos, exames vestibulares e dá outras providências.

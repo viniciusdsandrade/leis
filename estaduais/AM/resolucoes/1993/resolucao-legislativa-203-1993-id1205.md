@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 203, de 28 de maio de 1993
 
-PODER LEGISLATIVO
-
 RESOLUÇÃO LEGISLATIVA Nº 203/1993 de 28/05/1993
 
 Ementa: REAJUSTA vencimentos e proventos dos servidores ativos e inativos do Poder Legislativo.

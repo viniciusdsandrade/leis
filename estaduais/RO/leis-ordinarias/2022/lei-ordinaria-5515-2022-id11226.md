@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 243 Disponibilização: 22/12/2022 Publicação: 21/12/2022
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.515, DE 21 DE DEZEMBRO DE 2022. Dispõe sobre o parcelamento de Imposto sobre Propriedades de Veículos Automotores - IPVA em até 5 (cinco) vezes no âmbito do estado de Rondônia.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -45,8 +43,6 @@ VI - a formalização do parcelamento deverá ser realizada no sítio da Secreta
 
 I - o inadimplemento de 3 (três) parcelas, consecutivas ou não, ou de valor equivalente a 3 (três) parcelas;
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=35084371&in… 1/2
-
 II - o inadimplemento de quaisquer das 2 (duas) últimas parcelas ou do saldo residual, por prazo superior a 60 (sessenta) dias.
 
 **Parágrafo único.** A homologação do parcelamento ocorrerá mediante o pagamento da primeira parcela.
@@ -56,9 +52,3 @@ II - o inadimplemento de quaisquer das 2 (duas) últimas parcelas ou do saldo re
 Palácio do Governo do Estado de Rondônia, em 21 de dezembro de 2022, 135° da República.
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 21/12/2022, às 19:19, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0034588821 e o código CRC EB7882C1.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.072224/2022-97 SEI nº 0034588821
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=35084371&in… 2/2

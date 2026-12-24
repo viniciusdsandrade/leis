@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.937, de 24 de junho de 2024
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.937, DE 24 DE JUNHO DE 2024.
 
 ALTERA, na forma que especifica, a Lei nº 2.826, de 29 de setembro de 2003, que regulamenta a Política Estadual de Incentivos Fiscais e Extrafiscais nos termos da Constituição do Estado e dá outras providências.
@@ -36,5 +34,3 @@ III – o inciso I do art. 14: “Y – farinha de trigo.”
 **Art. 2º** Fica revogado o artigo 6º-A da Lei nº 2.826, de 29 de setembro de 2003.
 
 **Art. 3º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 246 Disponibilização: 18/12/2020 Publicação: 17/12/2020
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 4.923, DE 17 DE DEZEMBRO DE 2020. Autoriza o Poder Executivo a abrir Crédito Adicional Suplementar por Excesso de Arrecadação, até o valor de R$ 68.374.891,15, em favor da Unidade Orçamentária Secretaria de Estado da Educação - SEDUC.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte Lei:
@@ -41,7 +39,7 @@ SECRETARIA DE ESTADO 68.374.891,15 DA EDUCAÇÃO - SEDUC
 
 16.001.12.126.2125.2387 INFRAESTRUTURA 4490 0118 15.755.000,00 TECNOLÓGICA DE TI APOIAR AÇÕES PARA O
 
-16.001.12.366.2124.2375 3390 0118 5.480.000,00 EDUCAÇÃO DE JOVENS E ADULTOS https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17116833&infra\_si… 1/2
+16.001.12.366.2124.2375 3390 0118 5.480.000,00 EDUCAÇÃO DE JOVENS E ADULTOS
 
 16.001.12.368.2124.2378 DESENVOLVER ATIVIDADES 4490 0118 14.547.396,15 DE APOIO À EDUCAÇÃO BÁSICA
 
@@ -57,12 +55,6 @@ TRANSFERÊNCIAS DE RECURSOS DO FUNDO DE MANUTENÇÃO E
 
 17580111 EDUCAÇÃO BÁSICA E DE A 0118 68.374.891,15 VALORIZAÇÃO DOS PROFISSIONAIS DA EDUCAÇÃO FUNDEB PRINCIPAL TOTAL R$ 68.374.891,15
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 17/12/2020, às 15:26, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 17/12/2020, às 15:26, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do
 
 Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0015293300 e o código CRC 4E3A0487.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.493311/2020-65 SEI nº 0015293300
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17116833&infra\_si… 2/2

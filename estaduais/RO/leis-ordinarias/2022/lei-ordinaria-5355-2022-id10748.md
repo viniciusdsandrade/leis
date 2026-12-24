@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-Assembleia Legislativa do Estado de Rondônia.
-
 Autoriza o Poder Executivo do Estado de Rondônia a aplicar o valor de R$ 5.000.000,00 do orçamento estadual no Plano de Cargos e Carreiras e Remuneração - PCCR da Agência de Defesa Sanitária Agrosilvopastoril do Estado de Rondônia - IDARON.
 
 Faço saber que a Assembleia Legislativa do Estado de Rondônia decretou, e eu, nos termos do § 7º do artigo 42 da Constituição Estadual, promulgo a seguinte Lei:

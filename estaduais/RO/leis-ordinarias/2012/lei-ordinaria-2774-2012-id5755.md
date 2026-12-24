@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 1943 vA / 1981 RONDÔNIA
 
-Assembléia Legislativa do Estado de Rondônia.
-
 LEI N° 2.774, DE 11 DE JUNHO DE 2012.
 
 Institui o mês "Outubro Rosa", dedicado a ações preventivas à integridade da saúde da mulher.

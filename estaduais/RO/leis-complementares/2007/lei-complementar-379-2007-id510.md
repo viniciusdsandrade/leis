@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI COMPLEMENTAR N° 379, DE 30 DE MAIO DE 2007. da Lei Altera dispositivos do artigo 16, Complementar n° 224, de 4 de janeiro de 2000, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei Complementar: janeiro de 20, quosiodie a bair ganização Admia sai 6o do der Executem Estadual e de 4 das providênciasồi passam a vigorar com a seguinte redação: "Art. 16..

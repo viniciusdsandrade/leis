@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.367, de 13 de março de 2009
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3367 de 13/03/2009
 
 ALTERA, na forma que especifica, a Lei nº 3.330, de 23 de dezembro de 2008, que “CRIA o SUBCOMANDO DE AÇÕES DE DEFESA CIVIL, estabelece normas para a sua organização e manutenção, e dá outras providências”.
@@ -36,5 +34,3 @@ ANEXO ÚNICO (ALTERAÇÃO DO ANEXO II DA LEI Nº 3.330, DE 23 DE DEZEMBRO DE 200
 ANEXO II QUADRO DE FUNÇÕES GRATIFICADAS
 
 QUANTIDADE FUNÇÃO SIMBOLOGIA VALOR 05 Chefe de Seções FG – 1 R$ 2.400,00 08 Gerente Técnico FG – 2 R$ 1.900,00 01 Arquivista FG – 3 R$ 1.240,00
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

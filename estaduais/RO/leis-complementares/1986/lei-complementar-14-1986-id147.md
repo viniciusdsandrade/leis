@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI COMPLAMENTAR N° 14 DE 16 DE ABRIL DE 1986. Acrescenta o Art. 29 à Lei Complementar n° 04, de 23 de julho de 1985, renumerando seus demais artigos.
 
 O GOVERNADOR DO ESTADO DE RONDONIA, faço saber que a Assembléia Legislativa decreta e eu sanciono a se guinte Lei Complementar:

@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 635, de 06 de abril de 2017
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 RESOLUÇÃO LEGISLATIVA N. 635, DE 6/4/2017.
 
 INSTITUI Programa de Incentivo à Doação de Leite Materno a ser realizado na Assembleia Legislativa do Estado do Amazonas.
@@ -40,5 +38,3 @@ III - esclarecer que a doadora está colaborando para o crescimento e desenvolvi
 **Parágrafo único.** Caberá ao setor de Comunicação da Assembleia Legislativa, estabelecer período de divulgação em comum acordo com o Banco de Leite Materno.
 
 **Art. 4.º** Esta Resolução entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444, CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

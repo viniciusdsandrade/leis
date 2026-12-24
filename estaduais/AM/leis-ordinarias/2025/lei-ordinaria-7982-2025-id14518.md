@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.982, de 17 de dezembro de 2025
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.982 DE 17 DE DEZEMBRO DE 2025.
 
 CONCEDE o Título de Cidadão do Amazonas ao Senhor ANDRÉ LUIZ MENDONÇA DE SENA.
@@ -28,5 +26,3 @@ DECRETA:
 **Parágrafo único.** A entrega do Título será realizada em Reunião Especial da Assembleia Legislativa, que ocorrerá no Plenário Ruy Araújo, em data e horário a ser definidos posteriormente pela Mesa Diretora deste Poder.
 
 **Art. 2º** Esta Lei entra em vigor na data da sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

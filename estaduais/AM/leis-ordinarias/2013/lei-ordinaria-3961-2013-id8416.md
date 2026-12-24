@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.961, de 21 de novembro de 2013
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3961 de 21/11/2013
 
 ALTERA, na forma que especifica, a Lei n. 3.719, de 12 de março de 2012, que “CRIA o Sistema Integrado das Ações de Segurança Pública do Programa Ronda no Bairro, estabelecendo normas para a sua organização e manutenção, CRIA cargos de provimento em comissão na Secretaria de Estado de Segurança Pública, ALTERA a Lei Delegada n. 79, de 18 de maio de 2007 e dá outras
@@ -30,5 +28,3 @@ ALTERA, na forma que especifica, a Lei n. 3.719, de 12 de março de 2012, que �
 Lei n. 3.719, de 12 de março de 2012, com texto consolidado em face das alterações promovidas por esta Lei.
 
 **Art. 4.º** Revogadas as disposições em contrário, as alterações de que trata esta Lei, retroagem seus efeitos a agosto de 2013.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

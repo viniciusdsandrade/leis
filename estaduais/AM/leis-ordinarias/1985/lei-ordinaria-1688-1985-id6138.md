@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.688, de 12 de julho de 1985
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 1688 de 12/07/1985
 
 MODIFICA a redação do artigo 2º e acrescenta o § 4º ao artigo 5º da Lei nº 1496, de 29 de dezembro de 1981 - Lei Orgânica dos Municípios do Estado do Amazonas.
@@ -28,5 +26,3 @@ MODIFICA a redação do artigo 2º e acrescenta o § 4º ao artigo 5º da Lei n�
 **Art. 3º** - Revogam-se as disposições em contrário.
 
 **Art. 4º** - Esta Lei entrará em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

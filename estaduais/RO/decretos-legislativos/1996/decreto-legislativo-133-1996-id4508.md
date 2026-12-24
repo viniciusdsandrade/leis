@@ -15,8 +15,6 @@ baixado_em: 2026-10-15
 
 \_---.--'---F --;o iftulor OCl~~B ;D\_~\_@~tQ-~A: .-. 'D.O.nOI~je z:t. /06. /199± ..\_
 
-ESTADO DE RONDONIA ASSEMBLÉIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 133, DE 14 DE AGOSTO DE 1996.
 
 Concede o título de Cidadão do Estado de Rondônia ao Desembargador Dimas Ribeiro da Fonseca.

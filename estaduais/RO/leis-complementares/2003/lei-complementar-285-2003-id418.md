@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 285, de 22 de setembro de 2003
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI COMPLEMENTAR N° 285 , DE 22 DE SETEMBRO DE 20CX
 
 Revoga dispositivos da Lei Complementar n° 92, de 3 de novembro de 1993, alterada pela Lei Complemen tar n° 280, de 9 de junho de 2003, e dá outras providências.

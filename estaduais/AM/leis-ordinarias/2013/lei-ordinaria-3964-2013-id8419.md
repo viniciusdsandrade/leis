@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.964, de 28 de novembro de 2013
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3964 de 28/11/2013
 
 MODIFICA dispositivos da Lei n. 3.430, de 03 de setembro de 2009, que “ESTABELECE a alíquota do ICMS incidente nas operações internas com querosene de aviação (QAV), gasolina de aviação (GAV) e veículos automotores, e dá outras providências”.
@@ -26,5 +24,3 @@ MODIFICA dispositivos da Lei n. 3.430, de 03 de setembro de 2009, que “ESTABEL
 **Art. 3.º** Fica renumerado o parágrafo único do artigo 1.º da Lei n. 3.430, de 03 de setembro de 2009, para §1.º.
 
 **Art. 4.º** Esta Lei entra em vigor na data de sua publicação, produzindo seus efeitos, em relação ao artigo 1.º, a partir de 1.º de janeiro de 2014.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

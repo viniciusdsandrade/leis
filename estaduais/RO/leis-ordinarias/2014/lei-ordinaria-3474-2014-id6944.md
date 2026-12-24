@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Autor..cl~ ~~ D. O. n° 256e de2:.ij~/~
 
-Assembléia Legislativa do Estado de Rondônia
-
 LEI N°3.474, DE 21 DE NOVEMBRO DE 2014.
 
 Institui o pagamento de 13° salário a Deputados Estaduais da Assembleia Legislativa do Estado de Rondônia.

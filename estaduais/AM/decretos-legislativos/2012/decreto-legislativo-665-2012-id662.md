@@ -14,8 +14,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 665, de 12 de julho de 2012
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO Nº 665 de 18/07/2012 Ementa:
 
 DECRETO LEGISLATIVO N. 665, DE 12 DE JULHO DE 2012.APROVA a indicação do nome pela Corregedoria Geral do Sistema de Segurança Pública, o Cel. QOPM RR JOAQUIM DE MATOS FILHO, na função de Presidente da Comissão Permanente de Justificação (PMAM), em substituição ao Cel. QOPM RR JOSÉ FRANCISCO BONATES CORRÊA.
@@ -29,5 +27,3 @@ DECRETO LEGISLATIVO:
 **Art. 1º** Fica aprovada a indicação do nome pela Corregedoria Geral do Sistema de Segurança Pública, o Cel. QOPM RR JOAQUIM DE MATOS FILHO, na função de Presidente da Comissão Permanente de Justificação (PMAM), em substituição ao Cel. QOPM RR JOSÉ FRANCISCO BONATES CORRÊA.
 
 **Art. 2º** Este Decreto Legislativo entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

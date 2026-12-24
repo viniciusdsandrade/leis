@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 •
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 LEI N° 852, DE 26 DE NOVEMBRO DE 1999.
 
 Toma obrigatório o forneci mento de armas e outros equipamentos de segurança aos policiais civis e militares.

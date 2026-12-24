@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.408, de 11 de julho de 1996
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2408 de 11/07/1996
 
 AUTORIZA o Poder Executivo a utilizar créditos e/ou recursos que específica nos aumentos do capital social do Banco do Estado do Amazonas S.A., e dá outras providências.
@@ -28,5 +26,3 @@ AUTORIZA o Poder Executivo a utilizar créditos e/ou recursos que específica no
 **Art. 4º** - Revogam-se as disposições em contrário.
 
 **Art. 5º** - Esta Lei entrará em vigor na data de sua publicação, retroagindo seus efeitos a partir de 1º de outubro de 1995. P
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

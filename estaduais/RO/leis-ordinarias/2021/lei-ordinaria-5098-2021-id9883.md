@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 173 Disponibilização: 27/08/2021 Publicação: 27/08/2021
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.098, DE 27 DE AGOSTO DE 2021.
 
 Autoriza o Poder Executivo a abrir Crédito Adicional Especial por Anulação, até o valor de R$ 369.500,00, e cria Ação, em favor da Unidade Orçamentária Secretaria de Estado do Planejamento, Orçamento e Gestão - SEPOG.
@@ -42,8 +40,6 @@ MARCOS JOSÉ ROCHA DOS SANTOS Governador
 CRÉDITO POR ANULAÇÃO REDUZ
 
 SECRETARIA DE ESTADO 369.500,00
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=22534027&in… 1/3
 
 DO PLANEJAMENTO, ORÇAMENTO E GESTÃO - SEPOG ATENDER EMENDAS 13.001.28.845.0000.0256 444042 0300 369.500,00 PARLAMENTARES TOTAL R$ 369.500,00
 
@@ -73,8 +69,6 @@ Subfunção: Administração Geral.
 
 Forma de Implementação: Direta.
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=22534027&in… 2/3
-
 Esfera: Fiscal.
 
 Descrição do Produto: Convênios celebrados.
@@ -84,9 +78,3 @@ Unidade de medida: Unidade.
 Meta Física: Não acumulativo.
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 27/08/2021, às 12:15, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0020271945 e o código CRC 7D64B9A5.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.350912/2021-65 SEI nº 0020271945
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=22534027&in… 3/3

@@ -13,10 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 942, de 25 de março de 2025
 
-GOVERNO DO ESTADO DO PIAUÍ SECRETARIA DE GOVERNO DO ESTADO DO PIAUÍ - SEGOV-PI SETOR DE PROTOCOLO ALEPI - SEGOV-PI Av. Antonino Freire, 1450 Palácio de Karnak - Bairro Centro, Teresina/PI, CEP 64001-140 Telefone: - http://www.pi.gov.br
-
-PROPOSIÇÃO 2025/SEGOV-PI/GAB/PROTO-ALEPI Teresina/PI, 26 de março de 2025.
-
 DECRETO LEGISLATIVO Nº 942 DE 25 DE MARÇO DE 2025 Atribui o Título de Cidadão Honorário Piauiense ao Juiz de Direito do Tribunal de Justiça do estado do Piauí Senhor Markus Calado Schultz.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ, Faço saber que o Poder Legislativo, nos termos do artigo 27, inciso V, alínea “g” do Regimento Interno, aprovou e eu, em obediência ao contido no art. 19, do mesmo Regimento, promulgo o seguinte:
@@ -30,18 +26,6 @@ DECRETO LEGISLATIVO
 **Art. 3º** Este Decreto entra em vigor na data de sua publicação PALÁCIO PETRÔNIO PORTELLA, em Teresina (PI), 25 de março de 2025. Dep. SEVERO EULÁLIO Presidente Documento assinado eletronicamente por SEVERO MARIA EULALIO NETO - Matr.0000000-0, Presidente da ALEPI, em 26/03/2025, às 11:37, conforme horário oficial de Brasília, com fundamento no Cap. III, Art. 14 do
 
 Decreto Estadual nº 18.142, de 28 de fevereiro de 2019.
-
-A autenticidade deste documento pode ser conferida no site https://sei.pi.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código verificador 017338127 e o código CRC 41AD64C0.
-
-Referência: Caso responda este Documento, indicar expressamente o Processo nº SEI nº 017338127 00010.003682/2025-50
-
-SEGOV\_Proposição SEGOV-PI/GAB/PROTO-ALEPI 017338127 SEI 00010.003682/2025-50 / pg. 1
-
-SEGOV\_Proposição SEGOV-PI/GAB/PROTO-ALEPI 017338127 SEI 00010.003682/2025-50 / pg. 2
-
-GOVERNO DO ESTADO DO PIAUÍ SECRETARIA DE GOVERNO DO ESTADO DO PIAUÍ - SEGOV-PI SETOR DE PROTOCOLO ALEPI - SEGOV-PI Av. Antonino Freire, 1450 Palácio de Karnak - Bairro Centro, Teresina/PI, CEP 64001-140 Telefone: - http://www.pi.gov.br
-
-EXPEDIENTE 2025/SEGOV-PI/GAB/PROTO-ALEPI Teresina/PI, 26 de março de 2025.
 
 OFÍCIO PRES. SGM Nº 052/2025
 
@@ -59,14 +43,6 @@ Atenciosamente
 
 Dep. SEVERO EULÁLIO Presidente (Documento assinado eletronicamente)
 
-SEGOV\_Expediente SEGOV-PI/GAB/PROTO-ALEPI 017340978 SEI 00010.003682/2025-50 / pg. 3
-
 Documento assinado eletronicamente por SEVERO MARIA EULALIO NETO - Matr.0000000-0, Presidente da ALEPI, em 26/03/2025, às 11:38, conforme horário oficial de Brasília, com fundamento no Cap. III, Art. 14 do
 
 Decreto Estadual nº 18.142, de 28 de fevereiro de 2019.
-
-A autenticidade deste documento pode ser conferida no site https://sei.pi.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código verificador 017340978 e o código CRC F0B19D95.
-
-Referência: Caso responda este Documento, indicar expressamente o Processo nº SEI nº 017340978 00010.003682/2025-50
-
-SEGOV\_Expediente SEGOV-PI/GAB/PROTO-ALEPI 017340978 SEI 00010.003682/2025-50 / pg. 4

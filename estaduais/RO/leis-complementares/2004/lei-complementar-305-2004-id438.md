@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 305, de 14 de setembro de 2004
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI COMPLEMENTAR N° 305, DE 14 DE SETEMBRO DE 2004.
 
 Altera, acrescenta e revoga dispositivos da Lei Complementar n° 224, de 4 de janeiro de 2000.

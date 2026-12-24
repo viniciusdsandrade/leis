@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.166, de 12 de novembro de 2024
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.166, DE 12 DE NOVEMBRO DE 2024.
 
 CRIA o Selo Lilás de reconhecimento às empresas atuantes no combate à violência contra a mulher.
@@ -44,5 +42,3 @@ V – medidas de igualdade de gênero e promoção da equidade nas relações de
 **Art. 5º** O órgão competente poderá estabelecer diretrizes complementares e critérios para a concessão e renovação do Selo Lilás.
 
 **Art. 6º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

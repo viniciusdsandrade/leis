@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 223 Disponibilização: 26/11/2025 Publicação: 26/11/2025
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI N° 6.276, DE 26 DE NOVEMBRO DE 2025.
 
 Autoriza o Poder Executivo a abrir crédito adicional suplementar por excesso de arrecadação, até o valor de R$ 41.386.364,64, em favor da unidade orçamentária Tribunal de Justiça do Estado de Rondônia - TJRO, e crédito adicional suplementar por anulação, até o valor de R$ 18.803.326,00, em favor da unidade orçamentária Fundo de Aperfeiçoamento dos Serviços Judiciários - Fuju.
@@ -36,8 +34,6 @@ O PRESIDENTE DO TRIBUNAL DE JUSTIÇA DO ESTADO DE RONDÔNIA, no exercício do ca
 Rondônia, 26 de novembro de 2025; 204° da Independência e 137° da República.
 
 RADUAN MIGUEL FILHO Governador em exercício
-
-Lei N° 6.276, DE 26 DE NOVEMBRO DE 2025. (0066799297) SEI 0035.004834/2025-53 / pg. 1
 
 ## ANEXO I
 
@@ -63,8 +59,6 @@ TOTAL R$ 41.386.364,64
 
 CRÉDITO POR EXCESSO DE ARRECADAÇÃO EXCESSO Fonte Código Especificação Tipo de Valor Recurso RESTITUIÇÃO DE 19220631 DESPESAS PRIMÁRIAS DE A 1.500.0 9.131.366,06 EXERCÍCIOS ANTERIORES
 
-Lei N° 6.276, DE 26 DE NOVEMBRO DE 2025. (0066799297) SEI 0035.004834/2025-53 / pg. 2
-
 REMUNERAÇÃO DE 13210101 DEPÓSITOS BANCÁRIOS - A 1.501.0 32.254.998,58 PRINCIPAL
 
 TOTAL R$ 41.386.364,64
@@ -77,16 +71,8 @@ CRÉDITO POR ANULAÇÃO REDUZ Fonte Código Especificação Despesa de Valor Rec
 
 CRÉDITO ADICIONAL SUPLEMENTAR POR ANULAÇÃO SUPLEMENTA Fonte Código Especificação Despesa de Valor Recurso
 
-Lei N° 6.276, DE 26 DE NOVEMBRO DE 2025. (0066799297) SEI 0035.004834/2025-53 / pg. 3
-
 FUNDO DE APERFEIÇOAMENTO DOS SERVIÇOS 18.803.326,00 JUDICIÁRIOS - FUJU MANTER A TECNOLOGIA 03.011.02.126.1013.2189 DA INFORMAÇÃO E 449052 1.759.0 18.803.326,00 COMUNICAÇÃO DO PJRO
 
 TOTAL R$ 18.803.326,00
 
 Documento assinado eletronicamente por Raduan Miguel Filho, Governador em Exercício, em 26/11/2025, às 16:02, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0066799297 e o código CRC D0147AE6.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.004834/2025-53 SEI nº 0066799297
-
-Lei N° 6.276, DE 26 DE NOVEMBRO DE 2025. (0066799297) SEI 0035.004834/2025-53 / pg. 4

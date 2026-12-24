@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 249 Disponibilização: 29/12/2022 Publicação: 29/12/2022
 
-GOVERNADORIA - CASA CIVIL
-
 LEI COMPLEMENTAR N° 1.176, DE 28 DE DEZEMBRO DE 2022. Altera a Lei Complementar n° 1.023, de 6 de junho de 2019, que “Dispõe sobre o Plano de Carreiras, Cargos e Remunerações, o Quadro de Pessoal dos Servidores do Tribunal de Contas do Estado de Rondônia e dá outras providências”, a Lei Complementar n° 1.024, de 6 de junho de 2019, que “Dispõe sobre a Estrutura Organizacional do Tribunal de Contas do Estado de Rondônia e dá outras providências ”, a Lei Complementar n° 154, de 26 de julho de 1996, que “Dispõe sobre a Lei Orgânica do Tribunal de Contas do Estado de Rondônia, e dá outras providências” e Institui o Programa de Aposentadoria Incentivada - PAI, destinado aos servidores do quadro efetivo em extinção do Tribunal de Contas do Estado de Rondônia, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei Complementar:
@@ -37,7 +35,7 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa de
 
 1083/2021) Auxiliar Administrativo – em extinção 13 Fundamental e Alfabetização Digitador – em extinção 3 TOTAL 158
 
-............................................................................................................................ https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=35278256&i… 1/26
+............................................................................................................................
 
 Quadro IV – Total Geral de Cargos TOTAL GERAL DE CARGOS Nível de Escolaridade do Cargo Quantitativo Superior 203 Médio 128 Fundamental 26 TOTAL 357 ” (NR)
 
@@ -60,8 +58,6 @@ Assessor Chefe TC/CDS- da Assessoria 1
 Técnica
 
 Assessor Técnico TC/CDS- 7
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=35278256&i… 2/26
 
 TC/CDS- Assessor IV 1
 
@@ -101,8 +97,6 @@ Assessor Chefe TC/CDS- Jurídico da 1
 
 Presidência
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=35278256&i… 3/26
-
 TC/CDS- Controlador 1
 
 CONTROLADORIA DE ANÁLISE E ACOMPANHAMENTO DA DESPESA DOS Assessor de TC/CDS- CONTROLES 1 Controlador 3 INTERNOS
@@ -121,13 +115,9 @@ Estratégica
 
 TC/CDS- Assessor Técnico 3
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=35278256&i… 4/26
-
 SECRETARIA DE PROCESSAMENTO E Secretário de JULGAMENTO TC/CDS- Processamento e 1
 
 Julgamento
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=35278256&i… 5/26
 
 TC/CDS- Assessor Técnico 1
 
@@ -163,8 +153,6 @@ Acompanhamento 5 de Decisões
 
 Diretor de TC/CDS- 1 Departamento de 5 Gestão da Documentação
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=35278256&i… 6/26
-
 Chefe da Divisão TC/CDS- de Protocolo e 1
 
 Digitalização
@@ -191,8 +179,6 @@ Informação
 
 Coordenador de TC/CDS- 1 Infraestrutura de 5
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=35278256&i… 7/26
-
 Tecnologia da Informação e Comunicação
 
 Chefe da Divisão Administração de TC/CDS-
@@ -218,8 +204,6 @@ de Informação 3
 Chefe da Divisão TC/CDS- de Análise de 1
 
 Negócios
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=35278256&i… 8/26
 
 Chefe de TC/CDS-
 
@@ -279,8 +263,6 @@ Assistente de TC/CDS-
 
 Gabinete 2
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=35278256&i… 9/26
-
 Chefe de TC/CDS-
 
 Gabinete 6
@@ -321,8 +303,6 @@ TC/CDS- Assessor Técnico 5
 
 Gerente de FG-3 15 Projetos e
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=35278256… 10/26
-
 Atividades
 
 Coordenador de TC/CDS-
@@ -359,7 +339,7 @@ Chefe da Divisão TC/CDS- de Planejamento e 1
 
 Licitações
 
-Secretário de TC/CDS- 1 Gestão de Pessoas 6 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=35278256&… 11/26
+Secretário de TC/CDS- 1 Gestão de Pessoas 6
 
 TC/CDS- Assessor II 2
 
@@ -391,8 +371,6 @@ Diretor do Departamento de TC/CDS-
 
 Serviços Gerais e 5 Patrimônio
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=35278256… 12/26
-
 Chefe da Divisão TC/CDS- de Serviços e 1
 
 Transporte
@@ -423,19 +401,11 @@ de Contabilidade 3
 
 295 16 SUBTOTAL: CARGOS DE CHEFIA, DIREÇÃO E 311 ASSESSORAMENTO E FUNÇÕES GRATIFICADAS
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=35278256… 13/26
-
 CÓDIGO TOTAL CÓDIGO TOTAL UNIDADE CARGO CDS 01: FG 02: Secretário Executivo da TC/CDS-8 1 Presidência Assessor Chefe da TC/CDS-6 1 Assessoria Técnica Assessor Técnico TC/CDS-5 7 Assessor IV TC/CDS-4 1 Assessor III TC/CDS-3 3 Assessor II TC/CDS-2 15 Assessor I TC/CDS-1 15 Assistente de Gabinete TC/CDS-2 2 Assessor Jurídico TC/CDS-5 2 GABINETE DA Assessor Chefe de TC/CDS-5 1 PRESIDÊNCIA Cerimonial Assessor Chefe de TC/CDS-6 1 Comunicação Social Assessor de Comunicação TC/CDS-3 2 Social Assessor Chefe de TC/CDS-5 1 Segurança Institucional Assessor de Relações TC/CDS-3 1 Institucionais Assessor Chefe Jurídico da TC/CDS-6 1 Presidência CONTROLADORIA Controlador TC/CDS-6 1 DE ANÁLISE E ACOMPANHAMENTO Assessor de Controlador TC/CDS-3 1 DA DESPESA DOS CONTROLES Assistente de Controlador FG-3 1 INTERNOS Secretário-Geral de TC/CDS-8 1 Planejamento Secretário de Desenvolvimento TC/CDS-6 1 SECRETARIA-GERAL Institucional DE PLANEJAMENTO Secretário de Gestão TC/CDS-6 1 Estratégica Assessor Técnico TC/CDS-5 3
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=35278256… 14/26
 
 Secretário de Processamento TC/CDS-8 1 e Julgamento Assessor Técnico TC/CDS-5 1 Assessor II TC/CDS-2 2 Chefe da Seção de TC/CDS-2 1 Estatística Chefe da Seção de Revisão TC/CDS-2 1 Redacional Diretor do Departamento de Uniformização da TC/CDS-5 1 SECRETARIA DE Jurisprudência PROCESSAMENTO E Diretor do Departamento do TC/CDS-5 1 JULGAMENTO Pleno Diretor do Departamento da TC/CDS-5 1 1ª Câmara Diretor do Departamento da TC/CDS-5 1 2ª Câmara Diretor do Departamento de Acompanhamento de TC/CDS-5 1 Decisões Diretor de Departamento de TC/CDS-5 1 Gestão da Documentação Chefe da Divisão de TC/CDS-3 1 Protocolo e Digitalização Secretário Estratégico de Tecnologia da Informação e TC/CDS-8 1 Comunicação Assessor de Tecnologia da TC/CDS-4 4 Informação Chefe da Seção de Serviços e Atendimento em TC/CDS-2 1 Tecnologia da Informação Assessor de Governança TC/CDS-2 1 Assistente de Tecnologia da TC/CDS-2 8 Informação Coordenador de SECRETARIA Infraestrutura de Tecnologia TC/CDS-5 1 ESTRATÉGICA DE da Informação e TECNOLOGIA DA Comunicação INFORMAÇÃO E Chefe da Divisão COMUNICAÇÃO Administração de Redes e TC/CDS-3 1 Comunicação Chefe da Divisão de Hardware e Suporte TC/CDS-3 1 Operacional Coordenador de Sistemas de TC/CDS-5 1 Informação Chefe da Divisão de Desenvolvimento de TC/CDS-3 1 Sistemas Chefe da Divisão de TC/CDS-3 1 Informação Chefe da Divisão de Análise TC/CDS-3 1 de Negócios Chefe de Gabinete TC/CDS-6 1 GABINETE DA Assessor de Corregedor TC/CDS-5 3 CORREGEDORIA Assistente de Gabinete TC/CDS-2 1 Chefe de Gabinete TC/CDS-6 1 GABINETE DA Assessor de Ouvidor TC/CDS-5 1 OUVIDORIA Assessor III TC/CDS-3 1 Assistente de Gabinete TC/CDS-2 1
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=35278256… 15/26
-
 ESCOLA SUPERIOR Diretor-Geral TC/CDS-8 1 DE CONTAS Assessor Técnico TC/CDS-5 4 CONSELHEIRO JOSÉ Diretor Setorial TC/CDS-3 3 RENATO DA FROTA Assessor de Diretor TC/CDS-3 1 UCHÔA Assistente de Gabinete TC/CDS-2 3 Chefe de Gabinete TC/CDS-6 7 GABINETES DOS Assessor de Conselheiro TC/CDS-5 56 CONSELHEIROS Assistente de Gabinete TC/CDS-2 14 Chefe de Gabinete TC/CDS-6 3 GABINETES DOS Assessor de Conselheiro TC/CDS-5 3 CONSELHEIROS - Substituto SUBSTITUTOS Assistente de Gabinete TC/CDS-2 3 GABINETE DA Chefe de Gabinete TC/CDS-6 1 PROCURADORIA-GERAL DO Assessor de Procurador- TC/CDS-5 8 MINISTÉRIO Geral PÚBLICO DE CONTAS Assistente de Gabinete TC/CDS-2 2 Chefe de Gabinete TC/CDS-6 6 GABINETES DOS Assessor de Procurador TC/CDS-5 6 PROCURADORES Assistente de Gabinete TC/CDS-2 6 Secretário-Geral de Controle TC/CDS-8 1 Externo Secretário-Geral Adjunto de TC/CDS-7 1 Controle Externo Chefe de Gabinete TC/CDS-6 1 Assessor Técnico TC/CDS-5 5 Gerente de Projetos e FG-3 15 Atividades Coordenador de Controlador TC/CDS-5 10 SECRETARIA-GERAL DE CONTROLE Secretário-Geral de TC/CDS-8 1 EXTERNO Administração Assessor de Gestão TC/CDS-5 1 Assessor Técnico TC/CDS-5 4 Assessor III TC/CDS-3 3 Assessor II TC/CDS-2 2 Assessor I TC/CDS-1 10 Secretário Executivo de TC/CDS-6 1 Licitações e Contratos Assessor II TC/CDS-2 2 Chefe da Divisão de Gestão de Convênio, Contratos e TC/CDS-3 1 Registros de Preços
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=35278256… 16/26
 
 Chefe da Divisão de TC/CDS-3 1 Planejamento e Licitações Secretário de Gestão de TC/CDS-6 1 Pessoas Assessor II TC/CDS-2 2 Chefe da Divisão de Seleção e Desenvolvimento de TC/CDS-3 1 Pessoas Chefe da Divisão de TC/CDS-3 1 Administração de Pessoal Chefe da Divisão de Gestão TC/CDS-3 1 de Desempenho Chefe da Divisão de Bem- TC/CDS-3 1 Estar no Trabalho Secretário de Infraestrutura e TC/CDS-6 1 Logística Assessor II TC/CDS-2 2 Diretor do Departamento de SECRETARIA-GERAL TC/CDS-5 1 DE Serviços Gerais e Patrimônio ADMINISTRAÇÃO Chefe da Divisão de TC/CDS-3 1 Serviços e Transporte Chefe da Divisão de TC/CDS-3 1 Patrimônio Diretor do Departamento de TC/CDS-5 1 Engenharia e Arquitetura Chefe da Seção de TC/CDS-2 1 Manutenção e Reparos Diretor do Departamento de Finanças, Contabilidade e TC/CDS-5 1 Execução Orçamentária Chefe da Divisão de Finanças e Execução TC/CDS-3 1 Orçamentária Chefe da Divisão de TC/CDS-3 1 Contabilidade 295 16 SUBTOTAL: CARGOS DE CHEFIA, DIREÇÃO E ASSESSORAMENTO E FUNÇÕES GRATIFICADAS 311 ” (NR)
 
@@ -454,8 +424,6 @@ VII - execução de outros trabalhos compatíveis com as atribuições, que fore
 **Art. 7°** Os incisos VI e VII do Parágrafo único do artigo 5° da Lei Complementar n° 1.024, de 2019, passam a vigorar com as seguintes redações:
 
 “Art. 5° ........................................................................................................................
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=35278256… 17/26
 
 ......................................................................................................................................
 
@@ -505,7 +473,7 @@ V - promover o relacionamento e a colaboração interinstitucional entre o Tribu
 
 **§ 1°** Compete ao Secretário-Geral de Planejamento, além de outras atribuições definidas em ato próprio:
 
-I - avaliar, direcionar, monitorar, planejar, executar e controlar as ações da Secretaria-Geral de Planejamento; https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=35278256… 18/26
+I - avaliar, direcionar, monitorar, planejar, executar e controlar as ações da Secretaria-Geral de Planejamento;
 
 II - coordenar o processo de elaboração e revisão do Plano Plurianual, orientar o desdobramento das metas nos Planos Setoriais e controlar o alcance dos resultados estratégicos e setoriais;
 
@@ -553,9 +521,7 @@ IV - propor, desenvolver e executar, com base em evidências, em articulação e
 
 V - promover ações de articulação interinstitucional e a atuação em rede para a fomentar a disseminação de boas práticas e soluções nas políticas públicas priorizadas.
 
-**Parágrafo único.** Compete ao Secretário de Gestão Estratégica, além de outras atribuições definidas em ato próprio, executar as atribuições inerentes à atuação da Secretaria, bem como provê-la de orientação e dos meios https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=35278256… 19/26
-
-necessários à eficácia e alcance das metas.” (NR)
+**Parágrafo único.** Compete ao Secretário de Gestão Estratégica, além de outras atribuições definidas em ato próprio, executar as atribuições inerentes à atuação da Secretaria, bem como provê-la de orientação e dos meios necessários à eficácia e alcance das metas.” (NR)
 
 **Art. 13.** O artigo 20 da Lei Complementar n° 1.024, de 2019, passa a vigorar com a seguinte redação:
 
@@ -601,8 +567,6 @@ IV - para os casos de equipes que atuem com dedicação exclusiva a Programas po
 
 .........................................................................................................................................
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=35278256… 20/26
-
 III - coordenar e acompanhar sistematicamente todas as atividades desenvolvidas pelos Departamentos das Câmaras, do Pleno, de Acompanhamento de Decisões, de Uniformização da Jurisprudência e de Gestão da Documentação;” (NR)
 
 **Art. 17.** Ficam acrescidos os artigos 29-A e 29-B à Lei Complementar n° 1.024, de 2019:
@@ -645,8 +609,6 @@ III - Coordenadorias Especializadas de Controle Externo, com competências defin
 
 “Art. 70-A. Compete ao Secretário-Geral Adjunto de Controle Externo, além de outras atribuições definidas em ato próprio:
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=35278256… 21/26
-
 I - planejar, coordenar, supervisionar e orientar as atividades das unidades da Secretaria-Geral de Controle Externo, promovendo articulação técnico-operacional entre elas por meio da assessoria técnica, desenvolvendo outras atividades inerentes ao seu cargo;
 
 II - substituir o titular da Secretaria-Geral de Controle Externo em seus impedimentos e/ou na ausência deste; e
@@ -688,8 +650,6 @@ VI - planejar, orientar, coordenar, consolidar e supervisionar o processo de ela
 “Art. 94. .....................................................................................................................
 
 I - planejar, organizar, dirigir, controlar, executar atividades, ações, projetos e programas relacionados com a gestão das finanças e contabilidade, dos serviços gerais, da gestão patrimonial, logística, engenharia, manutenção e reparos;” (NR)
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=35278256… 22/26
 
 **Art. 29.** O Anexo I, itens 13 e 17, da Lei Complementar n° 1.024, de 2019, passam a vigorar com a seguinte redação:
 
@@ -751,7 +711,7 @@ Estrutura Executiva da Presidência
 
 17.3. Secretaria de Desenvolvimento Institucional
 
-...................................................................................................................................... https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=35278256… 23/26
+......................................................................................................................................
 
 19. Secretaria-Geral de Controle Externo
 
@@ -815,7 +775,7 @@ Anexo I desta Lei.
 
 **Art. 32.** Poderá aderir ao PAI o servidor efetivo, de cargo em extinção, do Quadro de Pessoal do Tribunal de Contas que, até 31 de dezembro de 2024, preencha os seguintes requisitos:
 
-I - não esteja respondendo a processo disciplinar; https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=35278256… 24/26
+I - não esteja respondendo a processo disciplinar;
 
 II - não esteja respondendo a processo judicial pela imputação de ato ou fato criminoso, ímprobo ou outro que implique a perda do cargo ou a restituição de valores ao erário; e
 
@@ -865,7 +825,7 @@ II - assinar o ato constitutivo de aposentadoria em conjunto com o Instituto de 
 
 “Art. 3° ...............................................................................................................
 
-............................................................................................................................. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=35278256… 25/26
+.............................................................................................................................
 
 **§ 8°** Para fim de cumprimento do limite do § 1º, devem ser considerados os servidores cedidos ocupantes de cargo em comissão e os servidores efetivos ocupantes de função gratificada.” (NR)
 
@@ -880,9 +840,3 @@ MARCOS JOSÉ ROCHA DOS SANTOS Governador
 ## Anexo I
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 29/12/2022, às 15:22, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0034773065 e o código CRC 95868090.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0005.072387/2022-70 SEI nº 0034773065
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=35278256… 26/26

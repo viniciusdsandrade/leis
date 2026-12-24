@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI COMPLEMENTAR N. 886 , DE 4 DE JULHO DE 2016. Altera e revoga dispositivos da Lei Complementar n° 714, de 17 de maio de 2013, que "Institui a Política Estadual de Apoio ao Associativismo e Cooperativismo - POLECOOP e revoga a Lei n° 1.462, de 2005.i
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei Complementar:

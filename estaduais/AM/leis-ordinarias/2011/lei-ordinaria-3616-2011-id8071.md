@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.616, de 31 de maio de 2011
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3616 de 31/05/2011
 
 INSTITUI a “Semana Estadual de Esporte para a Pessoa Idosa” e dá outras providências.
@@ -32,5 +30,3 @@ II - articular ações de socialização e qualidade de vida aos idosos, no âmb
 **Art. 4º** - Poderão ser firmadas parcerias com entidades privadas para a realização da semana a que se refere esta lei.
 
 **Art. 5º** - Esta lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

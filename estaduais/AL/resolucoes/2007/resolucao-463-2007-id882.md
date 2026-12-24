@@ -30,8 +30,6 @@ art. 8°, da Resolução n° 369/93 (Regimento Interno), com as redações a seg
 
 I- registro individual das candidaturas, junto à direção dos trabalhos, através do Protocolo Geral, até 02 (duas) horas antes do horário previsto no caput do art. 2° ou à Mesa Diretora, no caso do caput do art. 8°, sendo, neste caso, até 48 (quarenta e oito) horas antes do horário estabelecido naquele dispositivo; PALÁCIO TAVARES BASTOS Praça D. Pedro II s/n - Centro - CEP - 57.020-908 - Maceió - Alagoas
 
-ESTADO DE ALAGOAS ASSEMBLÉIA LEGISLATIVA ESTADUAL
-
 II- cédulas impressas ou datilografadas, contendo os nomes dos candidatos da chapa, com respectivos cargos, providenciada pelo Departamento de Apoio Legislativo;
 
 III- chamada nominal dos Deputados para votação;
@@ -61,8 +59,6 @@ I- uso de cédula fora das especificações do inciso Il do artigo anterior;
 II- uso de envelope rasurado, assinalado ou não rubricado;
 
 III- infringência de normas que resguardem o sigilo do voto PALÁCIO TAVARES BASTOS Praça D. Pedro II s/n - Centro - CEP - 57.020-908 - Maceió - Alagoas
-
-ESTADO DE ALAGOAS ASSEMBLEIA LEGISLATIVA ESTADUAL
 
 § 3°- A nulidade será suscitada em qualquer tase da sessão e decidida antes do encerramento dos trabalhos, podendo a Mesa Diretora de ofício ou requerimento de algum Deputado, suspender os trabalhos para o exame do caso.
 

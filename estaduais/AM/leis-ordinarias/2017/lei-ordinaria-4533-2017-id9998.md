@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.533, de 28 de dezembro de 2017
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.533, DE 28 DE DEZEMBRO DE 2017.
 
 AUTORIZA o Poder Executivo a renegociar as operações de crédito firmadas com recursos do Banco Nacional de Desenvolvimento Econômico e Social - BNDES, ao amparo do artigo 2.º da Lei Complementar Federal n. 156, de 28 de dezembro de 2016.
@@ -36,5 +34,3 @@ DECRETA:
 **Art. 4.º** O orçamento do Estado do Amazonas consignará, anualmente, os recursos necessários ao atendimento da parte não financiada do programa e das despesas relativas à amortização de principal, juros, demais encargos e as tarifas bancárias decorrentes da operação de crédito autorizada por esta Lei.
 
 **Art. 5.º** Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444 www.ale.am.gov.br

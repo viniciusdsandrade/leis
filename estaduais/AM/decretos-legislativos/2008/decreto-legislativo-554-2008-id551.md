@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 554, de 10 de dezembro de 2008
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO Nº 554 de 10/12/2008
 
 Ementa:
@@ -32,5 +30,3 @@ DECRETO LEGISLATIVO:
 Membro Mandato Representação Recondução Maria das Dores Oliveira da Silva (Titular) 24 meses Central Única das Comunicações - CUC Rosa da Silva Oliveira (Suplente) Nomeação José Roberto Tadros (Titular) 24 meses Federação das Indústrias do Estado do Amazonas - FIEAM Antônio Carlos da Silva (Suplente) Edson Nusdeo (Titular) 24 meses Concessionária Águas do Amazonas S/A José Francivito Diniz (Suplente)
 
 **Art. 2°** - Este Decreto Legislativo entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

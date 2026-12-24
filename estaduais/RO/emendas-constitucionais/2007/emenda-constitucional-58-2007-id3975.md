@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Emenda Constitucional nº 58, de 19 de julho de 2007
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 EMENDA CONSTITUCIONAL N° 058/2007
 
 Revoga o parágrafo único do artigo 249 da Constituição do Estado e o artigo 44 e seus parágrafos das Disposições Constitucionais Transitórias da Constituição Estadual.

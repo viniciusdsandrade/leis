@@ -67,8 +67,6 @@ Art. 6- - Acrescentam-se ao Art.99, os pa rágrafos 52, 62, 72 e 82, com a segui
 
 \*
 
-GOVERNADORIA
-
 **Art. 8º** - Esta Lei entrará em vigor em 12 de janeiro de 1987.
 
 **Art. 9º** - Ficam revogadas as disposiç o e s em contrario. Y /f ycA ÂNGEIÍO Governador

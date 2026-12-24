@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.652, de 26 de junho de 2001
 
-PODER LEGISLATIVO
-
 LEI Nº 2652 de 26/06/2001
 
 DISPÕE sobre as organizações básicas da Polícia Militar e do Corpo de Bombeiros Militar do Estado do Amazonas e dá outras providencias.

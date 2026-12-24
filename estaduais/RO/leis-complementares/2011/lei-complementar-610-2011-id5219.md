@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI COMPLEMENTAR N° 610, DE 10 DE MARÇO DE 2011. Reajusta a tabela de vencimentos básicos dos Cargos de Provimento Efetivo dos Servidores da Assembleia Legislativa do Estado e dá nova redação ao artigo 74 da Lei Complementar n° 326, de novembro de 2005.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei Complementar:

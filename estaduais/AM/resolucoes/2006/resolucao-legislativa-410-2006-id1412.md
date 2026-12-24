@@ -32,5 +32,3 @@ II - as atribuições do cargo ora criado serão definidas por Ato da Mesa Diret
 **Art. 2º** - O parágrafo único do artigo 30 do Regimento Interno da Assembléia Legislativa passa a ter a seguinte redação: “Parágrafo único. Nenhum Deputado poderá ser titular em mais de cinco Comissões Permanentes”.
 
 **Art. 3º** - Revogadas as disposições em contrário esta Resolução entra em vigor na data de 1° de fevereiro de 2007.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

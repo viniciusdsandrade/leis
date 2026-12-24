@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.808, de 23 de novembro de 1987
 
-PODER LEGISLATIVO
-
 LEI Nº 1808 de 23/11/1987
 
 INTRODUZ alterações a Lei nº 1402, de 02.09.80, que criou o FEPPAM e dá outras providências.

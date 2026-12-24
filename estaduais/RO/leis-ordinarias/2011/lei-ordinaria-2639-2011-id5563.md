@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 2.639, de 28 de novembro de 2011
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N.2.639 , DE 28DE NOVEMBRO DE 20:
 
 Institui a obrigatoriedade de mensagem aos portadores de deficiência auditiva na propaganda oficial.

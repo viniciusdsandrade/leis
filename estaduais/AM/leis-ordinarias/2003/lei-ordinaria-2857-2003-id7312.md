@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.857, de 10 de dezembro de 2003
 
-PODER LEGISLATIVO
-
 LEI Nº 2857 de 10/12/2003
 
 DISPÕE sobre as formas de afixação de preços de produtos ou serviços em estabelecimentos varejistas.

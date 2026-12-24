@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 365, de 07 de abril de 2005
 
-PODER LEGISLATIVO
-
 RESOLUÇÃO LEGISLATIVA Nº 365/2005 de 07/04/2005
 
 Ementa: DISPÕE sobre o processo administrativo no Poder Legislativo, de interesse dos servidores ativos e inativos que contém idade igual ou superior a 60 (sessenta) anos.

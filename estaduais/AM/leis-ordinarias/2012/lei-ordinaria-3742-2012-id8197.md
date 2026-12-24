@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.742, de 26 de abril de 2012
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3742 de 26/04/2012
 
 TORNA obrigatório o envio de cópia do Contrato de Adesão aos consumidores, por carta registrada na modalidade de aviso de recebimento - AR.
@@ -28,5 +26,3 @@ TORNA obrigatório o envio de cópia do Contrato de Adesão aos consumidores, po
 **Art. 4º** - Aos órgãos de defesa do consumidor do Poder Executivo e do Poder Legislativo, dentro de suas competências legais, cabe a adoção das medidas necessárias para fiel cumprimento das disposições contidas na presente lei.
 
 **Art. 5º** - Esta lei entrará em vigor no prazo de 180 (cento e oitenta) dias a contar da data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

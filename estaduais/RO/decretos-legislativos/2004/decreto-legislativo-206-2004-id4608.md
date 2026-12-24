@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 206, de 30 de dezembro de 2004
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 206, DE 30 DE DEZEMBRO DE 2004.
 
 Aprova as contas do Governador do Estado, referente ao exercício financeiro de 1992.

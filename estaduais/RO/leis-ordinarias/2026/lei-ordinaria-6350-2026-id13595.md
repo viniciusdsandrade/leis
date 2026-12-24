@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 60 Disponibilização: 30/03/2026 Publicação: 30/03/2026
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI N° 6.350, DE 27 DE MARÇO DE 2026.
 
 Altera o Anexo Único da Lei n° 1.044, de 29 de janeiro de 2002.
@@ -41,8 +39,6 @@ Especial 66 3ª Classe 92 Delegado de Polícia PC 305 2ª Classe 138
 
 TOTAL 460 Especial 15 3ª Classe 28 2ª Classe 44 Médico Legista PC 306 1ª Classe Remanescente TOTAL 140
 
-Lei N° 6.350, DE 27 DE MARÇO DE 2026. (70604575) SEI 0037.004640/2025-38 / pg. 1
-
 Psiquiatra Legal PC 312 2ª Classe 06
 
 Odontólogo Legal PC 313 2ª Classe 06
@@ -63,8 +59,6 @@ QUADRO 2
 
 CARGOS EM EXTINÇÃO
 
-Lei N° 6.350, DE 27 DE MARÇO DE 2026. (70604575) SEI 0037.004640/2025-38 / pg. 2
-
 Especial 37 3ª Classe 52 Perito Criminal PC 309 2ª Classe 78
 
 TOTAL 260 Especial 19 3ª Classe 24 Agente de Criminalística PC 318 2ª Classe 36
@@ -78,9 +72,3 @@ Auxiliar Operacional de Perito Criminal PC 303 2ª Classe 06 1ª Classe 08
 ........................................................................................................................................” (NR)
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 30/03/2026, às 10:53, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 70604575 e o código CRC A0E06EB9.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0037.004640/2025-38 SEI nº 70604575
-
-Lei N° 6.350, DE 27 DE MARÇO DE 2026. (70604575) SEI 0037.004640/2025-38 / pg. 3

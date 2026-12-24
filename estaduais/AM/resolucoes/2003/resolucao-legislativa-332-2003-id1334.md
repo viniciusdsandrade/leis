@@ -44,5 +44,3 @@ RESOLUÇÃO LEGISLATIVA:
 ANEXO ÚNICO
 
 Quantidade Cargo Vencimento (R$) Representação (R$) 01 Chefe da Casa Militar 591,71 1.775,13 02 Assistentes Militares 493,03 1.232,58 02 Assistentes Militares Adjuntos 349,85 1.049,55
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

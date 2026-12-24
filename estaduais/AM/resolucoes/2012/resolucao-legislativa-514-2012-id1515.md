@@ -50,5 +50,3 @@ b) estímulo, apoio e desenvolvimento de estudos, debates, propostas e promoçã
 c) fiscalização do cumprimento das leis relativas a sua competência, recebendo e processando representação contra ato abusivo ou lesivo a direito visando a apuração das responsabilidades;”
 
 **Art. 3º** - Esta Resolução entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

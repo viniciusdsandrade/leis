@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.489, de 20 de maio de 1998
 
-PODER LEGISLATIVO
-
 LEI Nº 2489 de 20/05/1998
 
 EXTINGUE o FEPPAM - Fundo Estadual de Previdência Parlamentar do Estado do Amazonas, e dá outras providências.

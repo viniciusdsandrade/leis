@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 160 Disponibilização: 26/08/2025 Publicação: 25/08/2025
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI N° 6.109, DE 25 DE AGOSTO DE 2025. Altera e acresce dispositivos à Lei n° 6.084, de 21 de julho de 2025.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -36,8 +34,6 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa de
 I-A - para a Assembleia Legislativa: 4,77% (quatro inteiros e setenta e sete centésimos por cento);
 
 II-A - para o Poder Executivo: 74,89% (setenta e quatro inteiros e oitenta e nove centésimos por cento);
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=65795762&inf… 1/3
 
 VI-A - para a Defensoria Pública: 1,53% (um inteiro e ciquenta e três centésimos por cento).
 
@@ -67,14 +63,6 @@ VI-A - 0,5% (cinco décimos por cento) da receita corrente líquida apurada no e
 
 Rondônia, 25 de agosto de 2025; 204° da Independência e 137° da República.
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=65795762&inf… 2/3
-
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 25/08/2025, às 17:47, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0063561604 e o código CRC 195852B3.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.001035/2025-25 SEI nº 0063561604
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=65795762&inf… 3/3

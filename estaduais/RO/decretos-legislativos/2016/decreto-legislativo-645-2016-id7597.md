@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 645, de 03 de agosto de 2016
 
-Assembleia Legislativa do Estado de Rondônia
-
 DECRETO LEGISLATIVO N° 645, DE 3 DE AGOSTO DE 2016.
 
 Concede Medalha do Mérito Legislativo ao Senhor Giocondo Vale, pelos relevantes serviços prestados ao Estado de Rondônia.

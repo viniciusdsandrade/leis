@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.424, de 27 de agosto de 2009
 
-PODER LEGISLATIVO
-
 LEI Nº 3424 de 27/08/2009
 
 ALTERA, na forma que especifica, a Lei n.º 3.012, de 12 de dezembro de 2005, que “DISPÕE SOBRE A ESTRUTURA ORGANIZACIONAL DA FUNDAÇÃO TELEVISÃO E RÁDIO CULTURA DO AMAZONAS-FUNTEC, e dá outras providências”.

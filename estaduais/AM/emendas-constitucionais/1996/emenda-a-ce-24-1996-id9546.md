@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Emenda a CE nº 24, de 19 de dezembro de 1996
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 EMENDA A CE Nº 24 de 19/12/1996
 
 DÁ nova redação ao § 1º, do art. 108, da Constituição do Estado do Amazonas.
@@ -32,5 +30,3 @@ EMENDA CONSTITUCIONAL
 **Art. 2º** - Esta emenda entrará em vigor na data de sua publicação.
 
 **Art. 3º.** Revogam-se as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

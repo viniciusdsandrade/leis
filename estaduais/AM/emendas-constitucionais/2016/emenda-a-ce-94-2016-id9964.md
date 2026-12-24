@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Emenda a CE nº 94, de 10 de junho de 2016
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 EMENDA CONSTITUCIONAL N. 94, DE 9 DE JUNHO DE 2016.
 
 ASSEGURA ao ocupante do cargo de Escrivão do Judicial e Anexos do Estado do Amazonas o direito de escolha entre a serventia extrajudicial que ocupavam em 1.º de janeiro de 2015, ou o cargo de Analista do Poder Judiciário na respectiva Comarca.
@@ -34,5 +32,3 @@ EMENDA CONSTITUCIONAL:
 **Art. 62.** Ficam vedados novos atos de provimento em serventias mistas. Caso ocorram vacâncias no curso do prazo de seis meses assinalado no artigo anterior, os novos atos de provimento deverão ser individualizados e indicar agentes diversos para a escrivania judicial e para a serventia extrajudicial.”
 
 **Art. 2.º** Esta Emenda Constitucional entra em vigor na data da sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444, CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.099, de 14 de dezembro de 2006
 
-PODER LEGISLATIVO
-
 LEI Nº 3099 de 14/12/2006
 
 ALTERA, na forma que especifica, a Lei n° 3.037, de 02 de março de 2006, que instituiu o Programa de Recuperação de Crédito Ampliado - PRCA, junto à Agência de Fomento do Estado do Amazonas S.A – AFEAM.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.792, de 29 de abril de 2003
 
-PODER LEGISLATIVO
-
 LEI Nº 2792 de 29/04/2003
 
 DISPÕE, no âmbito estadual, sobre a utilização dos depósitos judiciais e extrajudiciais de tributos, nos termos da Lei nº 10.482, de 3 de julho de 2.002, e dá outras providências. (Errata: Publicada no D. OF. nº 30.133 de 11.05.03)

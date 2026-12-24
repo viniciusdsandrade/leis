@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.240, de 09 de setembro de 2020
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.240, DE 9 DE SETEMBRO DE 2020.
 
 DISPÕE sobre a colocação de cartazes informativos sobre a alienação parental nas dependências das escolas estaduais, dos prédios do Poder Judiciário e Delegacias de Polícia do Estado do Amazonas.
@@ -28,5 +26,3 @@ O PRESIDENTE DA MESA DIRETORA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS, n
 **Art. 2.º** As despesas com a execução desta Lei correrão por conta de dotações orçamentárias próprias.
 
 **Art. 3.º** Esta Lei entra em vigor após decorridos 30 (trinta) dias da sua publicação oficial.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

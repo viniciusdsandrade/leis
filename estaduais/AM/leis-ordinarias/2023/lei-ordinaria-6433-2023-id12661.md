@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.433, de 18 de setembro de 2023
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.433, DE 18 DE SETEMBRO DE 2023.
 
 AUTORIZA a prescrição da Ozonioterapia como tratamento médico de caráter complementar.
@@ -38,5 +36,3 @@ III – o médico responsável deve informar ao paciente que a ozonioterapia ser
 **Art. 3º** Considera-se de relevância pública o procedimento médico da ozonioterapia.
 
 **Art. 4º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.848, de 27 de abril de 2022
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.848, DE 27 DE ABRIL DE 2022.
 
 ALTERA a Lei n. 309, de 23 de dezembro de 2015, que “DISPÕE sobre a obrigatoriedade de vagas nas escolas para crianças e adolescentes, cujas mães encontram-se em situação de violência doméstica e/ou familiar no Estado do Amazonas”.

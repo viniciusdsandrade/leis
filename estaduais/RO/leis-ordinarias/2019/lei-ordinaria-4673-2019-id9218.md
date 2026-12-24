@@ -45,7 +45,7 @@ VII - preparar as novas gerações para fazer uso inteligente e responsável do 
 
 VIII - introduzir o que são tributações e sua importância para o Estado e a vida financeira pessoal e familiar dos cidadãos;
 
-IX - introduzir o que é Imposto de Renda e como fazer a Declaração do Imposto de Renda; e https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=10479141&in... 1/2
+IX - introduzir o que é Imposto de Renda e como fazer a Declaração do Imposto de Renda; e
 
 X - outros temas pertinentes.
 
@@ -55,4 +55,4 @@ X - outros temas pertinentes.
 
 **Art. 6°** Esta Lei deverá ser regulamentada pelo Poder Executivo.
 
-**Art. 7°** Esta Lei entra em vigor no ano subsequente à regulamentação pelo Poder Executivo. Palácio do Governo do Estado de Rondônia, em 6 de dezembro de 2019, 132° da República. MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em sei! 06/12/2019, às 17:40, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e assinatura seus §§ 1° e 2º, do Decreto nº 21.794, de 5 Abril de 2017. eletrônica A autenticidade deste documento pode ser conferida no site portal do SEL, informando o código verificador 9260247 e o código CRC 56ED7BOC. Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0005.508838/2019-15 SEl n° 9260247 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=10479141&in... 2/2
+**Art. 7°** Esta Lei entra em vigor no ano subsequente à regulamentação pelo Poder Executivo. Palácio do Governo do Estado de Rondônia, em 6 de dezembro de 2019, 132° da República. MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em sei! 06/12/2019, às 17:40, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e assinatura seus §§ 1° e 2º, do Decreto nº 21.794, de 5 Abril de 2017. eletrônica  Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0005.508838/2019-15 SEl n° 9260247

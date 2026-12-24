@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 122 Disponibilização: 05/07/2024 Publicação: 04/07/2024
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.819, DE 4 DE JULHO DE 2024. Dispõe sobre a adoção de procedimento de segurança em contratos de operação de crédito contratados por meio eletrônico ou telefônico, firmados por pessoas idosas.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -37,8 +35,6 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa de
 
 **Art. 3°** O descumprimento ao disposto nesta Lei sujeitará as instituições financeiras e de crédito às seguintes penalidades, sem prejuízo de outras previstas em legislação vigente:
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=51733353&in… 1/2
-
 I - primeira infração: advertência;
 
 II - segunda infração: multa de 600 (seiscentas) UPFs/R0 (Unidades Padrão Fiscal do Estado de Rondônia);
@@ -58,9 +54,3 @@ Palácio do Governo do Estado de Rondônia, em 4 de julho de 2024, 136° da Rep�
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 04/07/2024, às 15:34, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0050227136 e o código CRC 14BA4728.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.003253/2024-71 SEI nº 0050227136
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=51733353&in… 2/2

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.353, de 12 de julho de 2004
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 1353, DE 12 DE JULHO DE 2004.
 
 Fixa a altura e idade para ingresso na Polícia Militar e Corpo de Bombeiros Militar do Estado de Rondô- rua.

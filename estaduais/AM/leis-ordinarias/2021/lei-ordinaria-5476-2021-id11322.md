@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.476, de 27 de maio de 2021
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.476, DE 27 DE MAIO DE 2021.
 
 DISPÕE sobre a regulamentação do transporte de bicicletas nos ônibus rodoviários intermunicipais.
@@ -46,5 +44,3 @@ DECRETA:
 **§ 2.º** As restrições dispostas no caput deste artigo somente poderão ocorrer mediante prévio aviso da concessionária, devidamente veiculado em meios de comunicação, com a antecedência mínima de 24 (vinte e quatro) horas para o seu início.
 
 **Art. 5.º** Esta Lei entra em vigor após decorridos 120 (cento e vinte) dias de sua publicação oficial.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

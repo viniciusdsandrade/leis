@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.743, de 08 de janeiro de 2024
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.743, DE 8 DE JANEIRO DE 2024.
 
 INSTITUI o estímulo à realização de teste rápido de HIV/AIDS, sífilis e hepatites para todos os usuários de hospitais, maternidades, unidades de saúde públicas e privadas do Estado do Amazonas.
@@ -34,5 +32,3 @@ DECRETA:
 **Parágrafo único.** Os profissionais de saúde deverão ser supervisionados por um profissional qualificado de nível superior.
 
 **Art. 4º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

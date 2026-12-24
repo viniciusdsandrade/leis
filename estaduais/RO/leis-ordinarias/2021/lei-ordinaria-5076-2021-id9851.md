@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 152 Disponibilização: 30/07/2021 Publicação: 29/07/2021
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.076, DE 29 DE JULHO DE 2021. Altera, acresce e revoga dispositivos da Lei n° 2.449, de 28 de abril de 2011, revoga a Lei n° 3.114, de 28 de junho de 2013 e dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -38,8 +36,6 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa de
 **Art. 2°** Ficam acrescidos os arts. 1°-A, o art. 5°-A e o art. 10-A à Lei n° 2.449, de 2011, com a seguinte redação:
 
 “Art. 1°-A O acesso de Soldado PM/BM à graduação de Cabo PM/BM, pela via ordinária, observará o disposto nesta Lei e no Regulamento de Promoção de Praças.
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=21795156&in… 1/3
 
 **Parágrafo único.** Os acessos diversos do referido no caput deste artigo permanecerão regidos pelas normas aplicáveis, inclusive por esta Lei.
 
@@ -74,11 +70,3 @@ Palácio do Governo do Estado de Rondônia, em 29 de julho de 2021, 133° da Rep
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 29/07/2021, às 20:08, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=21795156&in… 2/3
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0019599463 e o código CRC BE7F1202.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.259143/2021-19 SEI nº 0019599463
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=21795156&in… 3/3

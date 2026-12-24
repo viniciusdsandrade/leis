@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.527, de 30 de dezembro de 1998
 
-PODER LEGISLATIVO
-
 LEI Nº 2527 de 30/12/1998
 
 ALTERA dispositivos que especifica, da Lei nº 2.519, 22 de dezembro de 1998.

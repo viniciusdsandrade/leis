@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 2.213, de 21 de dezembro de 2009
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 2213, DE 21 DE DEZEMBRO DE 2009.
 
 Retifica e altera dispositivos da Lei n° 1.939, de 31 dejulhode2008.

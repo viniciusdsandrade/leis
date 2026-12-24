@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 250 Disponibilização: 23/12/2020 Publicação: 23/12/2020
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N°4.934, DE 22 DE DEZEMBRO DE 2020. Institui o programa de recuperação de crédito tributário e concede moratória.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte Lei:
@@ -40,8 +38,6 @@ II - não confere qualquer direito à restituição ou compensação das import�
 **Art. 3°.** A adesão ao programa de recuperação de créditos de ICMS, nos termos desta Lei, limitar-se-á aos contribuintes, cujos débitos fiscais totais junto à Fazenda Pública Estadual não ultrapasse o montante de R$ 200.000.000,00 (duzentos milhões de reais), incluídos os vencidos, a vencer, os ajuizados e os suspensos.
 
 **Art. 4°.** A adesão à concessão ao parcelamento constante nesta Lei, contemplará:
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17116768&infra\_si… 1/4
 
 I - redução da multa e dos juros de mora; e
 
@@ -73,7 +69,7 @@ III - até 60 (sessenta) parcelas mensais, iguais e sucessivas, com redução de
 
 **Art. 8°.** Em relação aos débitos quitados com os benefícios, os honorários advocatícios decorrentes de cobrança da dívida ativa, serão aplicados no percentual de 5% (cinco por cento) sobre o valor final do débito consolidado, após a aplicação das reduções previstas.
 
-**Parágrafo único.** O valor da parcela mensal referente a honorários advocatícios, a ser recolhido separadamente, não poderá ser inferior a R$ 100,00 (cem) reais. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17116768&infra\_si… 2/4
+**Parágrafo único.** O valor da parcela mensal referente a honorários advocatícios, a ser recolhido separadamente, não poderá ser inferior a R$ 100,00 (cem) reais.
 
 **Art. 9°.** O contrato celebrado em decorrência do parcelamento de que trata esta Lei, será considerado descumprido e automaticamente rescindido, independentemente de qualquer ato da autoridade fazendária, quando ocorrer:
 
@@ -101,14 +97,8 @@ Palácio do Governo do Estado de Rondônia, em 22 de dezembro de 2020, 133° da 
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 22/12/2020, às 19:01, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 22/12/2020, às 19:01, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do
 
 Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17116768&infra\_si… 3/4
-
-verificador 0015293237 e o código CRC 62697AF7.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0030.130093/2020-09 SEI nº 0015293237
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17116768&infra\_si… 4/4
+código

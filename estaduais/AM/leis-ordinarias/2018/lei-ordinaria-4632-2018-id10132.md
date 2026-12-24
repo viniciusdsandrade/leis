@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.632, de 18 de julho de 2018
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.632, DE 18 DE JULHO DE 2018.
 
 INSTITUI o Dia Estadual do Combate ao Preconceito contra as Pessoas com Nanismo.
@@ -26,5 +24,3 @@ DECRETA:
 **Art. 1.º** Fica instituído o Dia Estadual do Combate ao Preconceito às Pessoas com Nanismo, a ser celebrado anualmente no dia 25 de outubro.
 
 **Art. 2.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444 www.ale.am.gov.br

@@ -49,8 +49,8 @@ II - solicitação materna ou paterna, ou de outro responsável legal, relativam
 
 **Art. 6º.** As despesas decorrentes da execução desta Lei correrão à conta das dotações orçamentárias próprias.
 
-**Art. 7°.** Esta Lei entra em vigor na data de sua publicação. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=9186724&infr.…. 1/2
+**Art. 7°.** Esta Lei entra em vigor na data de sua publicação.
 
 01/10/2019
 
-Palácio do Governo do Estado de Rondônia, em 27 de setembro de 2019, 131° da República. MARCOS JOSÉ ROCHA DOS SANTOS Governador sei! Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 27/09/2019, as 12:37, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e assinatura seus §§ 1° e 2°, do Decreto nº 21.794, de 5 Abril de 2017. A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 8092596 e o código CRC 35A6292F. Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0005.397503/2019-65 SEl n° 8092596 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=9186724&infr... 2/2
+Palácio do Governo do Estado de Rondônia, em 27 de setembro de 2019, 131° da República. MARCOS JOSÉ ROCHA DOS SANTOS Governador sei! Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 27/09/2019, as 12:37, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e assinatura seus §§ 1° e 2°, do Decreto nº 21.794, de 5 Abril de 2017.  Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0005.397503/2019-65 SEl n° 8092596

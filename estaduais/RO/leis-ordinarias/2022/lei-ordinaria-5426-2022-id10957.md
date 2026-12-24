@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 184 Disponibilização: 26/09/2022 Publicação: 26/09/2022
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.426, DE 26 DE SETEMBRO DE 2022. Autoriza o Poder Executivo a abrir crédito adicional suplementar por anulação, até o valor de R$ 1.800.000,00, em favor da unidade orçamentária Fundo Previdenciário Capitalizado do Iperon - FUNPRECAP.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -37,8 +35,6 @@ CRÉDITO POR ANULAÇÃO REDUZ
 
 14.025.09.272.1019.2030 DE APOSENTADORIA E 319001 0241 1.800.000,00
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=32726394&in… 1/2
-
 ## ANEXO II
 
 CRÉDITO ADICIONAL SUPLEMENTAR POR ANULAÇÃO SUPLEMENTA
@@ -46,9 +42,3 @@ CRÉDITO ADICIONAL SUPLEMENTAR POR ANULAÇÃO SUPLEMENTA
 14.025.09.272.1019.2030 DE APOSENTADORIA E 339047 0241 1.800.000,00
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 26/09/2022, às 11:32, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0032376411 e o código CRC EEE4095A.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.068938/2022-43 SEI nº 0032376411
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=32726394&in… 2/2

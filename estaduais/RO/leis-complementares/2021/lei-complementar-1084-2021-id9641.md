@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 27 Disponibilização: 09/02/2021 Publicação: 08/02/2021
 
-GOVERNADORIA - CASA CIVIL
-
 LEI COMPLEMENTAR N° 1.084, DE 8 DE FEVEREIRO DE 2021. Cria o Fundo Especial do Poder Judiciário de Rondônia de Ampliação do Fundo Previdenciário Financeiro do Instituto de Previdência dos Servidores Públicos do Estado de Rondônia.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte Lei Complementar:
@@ -41,18 +39,10 @@ II - facultativamente, as provenientes de alienação de bens imóveis e outras 
 
 **Art. 6°** As demais normas de direito financeiro serão harmonicamente aplicadas ao Fundo Especial do Poder Judiciário de Rondônia de Ampliação do FUNPRERO.
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17886213&infra\_s… 1/2
-
 **Art. 7°** Esta Lei Complementar entra em vigor na data de sua publicação.
 
 Palácio do Governo do Estado de Rondônia, em 8 de fevereiro de 2021, 133° da República.
 
-MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 08/02/2021, às 16:51, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do
+MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 08/02/2021, às 16:51, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do
 
 Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0016002382 e o código CRC 09996C52.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0005.024424/2021-52 SEI nº 0016002382
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17886213&infra\_s… 2/2

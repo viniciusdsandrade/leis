@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 126 Disponibilização: 24/06/2021 Publicação: 23/06/2021
 
-GOVERNADORIA - CASA CIVIL
-
 LEI Nº 5.028, DE 23 DE JUNHO DE 2021. Autoriza o Poder Executivo a abrir Crédito Adicional Suplementar por Superavit Financeiro, até o valor de R$ 36.490.128,48, em favor da Unidade Orçamentária Fundo Estadual de Segurança Pública - FUNESP.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -38,11 +36,3 @@ CRÉDITO ADICIONAL SUPLEMENTAR POR SUPERAVIT FINANCEIRO SUPLEMENTA Fonte Código
 449040 0654 6.700.000,00 REALIZAR OBRAS E 15.017.06.181.2075.1381 MELHORIAS À 449051 0654 5.320.955,13 INFRAESTRUTURA ASSEGURAR A 15.017.06.181.2075.2269 MANUTENÇÃO 339030 0654 272.250,00 OPERACIONAL DA UNIDADE 339039 0654 3.900.000,00 339040 0654 1.000.000,00 TOTAL R$ 36.490.128,48
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 23/06/2021, às 19:44, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=20922605&inf… 1/2
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0018797214 e o código CRC AE42D1A6.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.148497/2021-81 SEI nº 0018797214
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=20922605&inf… 2/2

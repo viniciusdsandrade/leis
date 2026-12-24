@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 1283/18/ http:
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/42887"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/2020/42887/3692_cl_305401_1.pdf"
 sha256_fonte: "6e3adb976537ebb3ece36ea0baa6929d02b71b8fe51178843b2cde9daece5d89"
-sha256_texto: "8f9db1ac3d26c62365cec4acbed3a10e00c04dfdefc8c6433a26a1794951bb6b"
+sha256_texto: "8c03606b9d2bc664cd9d9385d8bcccee8bee0f1dbb1505d53249f838407ff0c5"
 baixado_em: "2026-12-22"
 ---
 
@@ -32,7 +32,7 @@ PRESIDENTE DA CÂMARA MUNICIPAL DE PORTO ALEGRE Faço saber, no uso das atribui�
 
 .........................................................................................................................................................
 
-**§ 1º** Com exceção do disposto nos incs. X e XI do art. 10 desta Lei, as tabuletas, placas e painéis terão, no máximo, 30m2 (trinta metros quadrados), não podendo ter o comprimento superior a 10m (dez metros), salvo os instalados junto às rodovias estaduais ou federais, os quais poderão ter o comprimento de até 16m (dezesseis metros), podendo a ngir até 80m2 (oitenta metros quadrados) de super cie, sendo que as tabuletas, placas e painéis instalados nas faixas de domínio serão regidos por legislação específica.
+**§ 1º** Com exceção do disposto nos incs. X e XI do art. 10 desta Lei, as tabuletas, placas e painéis terão, no máximo, 30m2 (trinta metros quadrados), não podendo ter o comprimento superior a 10m (dez metros), salvo os instalados junto às rodovias estaduais ou federais, os quais poderão ter o comprimento de até 16m (dezesseis metros), podendo atingir até 80m2 (oitenta metros quadrados) de superfície, sendo que as tabuletas, placas e painéis instalados nas faixas de domínio serão regidos por legislação específica.
 
 ..............................................................................................................................................” (NR)
 
@@ -50,7 +50,7 @@ Ver. João Carlos Nedel, 1º Secretário. Documento assinado eletronicamente por
 
 Documento assinado eletronicamente por João Carlos Cavalheiro Nedel, Vereador, em 17/11/2020, às 14:52, conforme horário oficial de Brasília, com fundamento no Art. 10, § 2º da Medida Provisória nº 2200-2/2001 e nas Resoluções de Mesa nºs 491/15, 495/15 e 504/15 da Câmara Municipal de Porto Alegre.
 
-A auten cidade deste documento pode ser conferida no site h ps://sei.camarapoa.rs.gov.br, informando o código verificador 0179885 e o código CRC E367DCF4.
+A auten cidade deste documento pode ser conferida no site https://sei.camarapoa.rs.gov.br, informando o código verificador 0179885 e o código CRC E367DCF4.
 
 Referência: Processo nº 087.00033/2019-00 SEI nº 0179885
 

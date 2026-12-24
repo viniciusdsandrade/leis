@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução nº 33, de 23 de agosto de 1990
 
-ASSEMBLÉIA LEGISLATIVA
-
 RESOLUÇÃO Nº 33
 
 Dispõe sobre a estrutura organi zacional e administrativa da Pro curadoria Geral da Assembléia Le gislativa do Estado de Rondônia e dá outras providéncias.

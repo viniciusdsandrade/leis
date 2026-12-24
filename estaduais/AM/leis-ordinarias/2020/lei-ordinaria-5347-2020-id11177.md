@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.347, de 16 de dezembro de 2020
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.347, DE 16 DE DEZEMBRO DE 2020.
 
 FICA vedado o reajuste que majore tarifas de serviço público concedido, durante a vigência de estado de emergência da saúde ou calamidade pública que incorra na necessidade de isolamento social.
@@ -27,5 +25,3 @@ LEI:
 **Art. 1.º** Fica vedado o reajuste que majore tarifas de serviço público concedido, durante a vigência de estado de emergência da saúde ou calamidade pública que incorra na necessidade de isolamento social, no Estado do Amazonas.
 
 **Art. 2.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

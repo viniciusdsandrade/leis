@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA
-
 LEI NQ 465 , DE 03 DE MARÇO DE 1993
 
 Concede aumento de vencimento bá sico aos servidores públicos civis e militares, cargos em comissão e funções gratificadas da Administra ção Direta e Indireta do Poder Exe cutivo do Estado de Rondônia, e dá outras providências.

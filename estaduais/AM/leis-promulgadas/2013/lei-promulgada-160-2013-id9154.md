@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 160, de 12 de julho de 2013
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI PROMULGADA Nº 160 de 12/07/2013
 
 DISPÕE sobre a obrigatoriedade das farmácias e drogarias em manter em seus estabelecimentos e à disposição dos consumidores, listas de medicamentos genéricos em caracteres Braille.
@@ -38,5 +36,3 @@ Lei n. 2.228, de 29 de junho de 1994.
 **Art. 3.º** Os estabelecimentos terão um prazo de 180 (cento e oitenta) dias, para se adequarem a esta legislação, a contar da data da publicação.
 
 **Art. 4.º** Esta Lei entrará em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

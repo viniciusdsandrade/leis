@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI COMPLEMENTAR N° 416, DE 9 DE JANEIRO DE 2008. Cria na estrutura da Agência de Defesa Sanitária Agrosilvopastoril do Estado de Rondônia - IDARON, Cargos de Direção Superior, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei Complementar: dArt. 1º. Ficam criados 10 (dez) Cargos de Direção Superior, de Gerente de Defesa Agrosilvopastoril I, símbolo CDS-14, no quadro do Anexo II, da Lei Complementar n° 224, de 4 de janeiro de 2000, que Dispõe sobre os Cargos de Direção, Superior da Agência de Defesa Sanitária Agrosilvopastoril do Estado de Rondônia - IDARON. V

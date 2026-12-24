@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 208, de 28 de agosto de 2020
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI COMPLEMENTAR N. 208, DE 28 DE AGOSTO DE 2020.
 
 ACRESCENTA parágrafo único ao artigo 152 da Lei Complementar n. 17, de 23 de janeiro de 1997 (Lei de Divisão e Organização Judiciárias do Estado do Amazonas).
@@ -30,5 +28,3 @@ DECRETA:
 **Art. 2.º** Os processos que tratem de demandas de saúde pública, em tramitação nas Varas da Fazenda Pública, na data da publicação desta Lei Complementar, não serão redistribuídos.
 
 **Art. 3.º** Esta Lei Complementar entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

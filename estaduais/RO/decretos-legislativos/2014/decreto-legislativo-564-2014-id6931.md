@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 564, de 05 de novembro de 2014
 
-Assembléia Legislativa do Estado de Rondônia
-
 DECRETO LEGISLATIVO N° 564, DE 5 DE NOVEMBRO DE 2014.
 
 Concede o Título Honorífico de Cidadão do Estado de Rondônia ao Senhor Hugo Lopes de Araujo.

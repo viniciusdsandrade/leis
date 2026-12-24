@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 >»
 
-GOVERNADORIA - CASA CIVIL
-
 LEI NQ 444 , DE 17 DE DEZEMBRO DE 1992.
 
 Dispõe sobre a abertura de créditos, e dá outras pre vidências.

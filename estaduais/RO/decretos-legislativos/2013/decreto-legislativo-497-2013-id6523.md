@@ -15,8 +15,6 @@ baixado_em: 2026-10-15
 
 A:t + \_de AIL/ AL/0:Jl3 -------\_ ..~.\_~-=~,-~----~
 
-Assembleia Legislativa do Estado de Rondônia.
-
 DECRETO LEGISLATIVO N° 497, DE 07 DE NOVEMBRO DE 2013.
 
 Concede Título Honorífico de Cidadão do Estado de Rondônia ao Pastor Antônio Carlos Campos.

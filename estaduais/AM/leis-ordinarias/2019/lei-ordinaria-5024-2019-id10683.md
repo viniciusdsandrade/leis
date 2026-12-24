@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.024, de 19 de novembro de 2019
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.024, DE 19 DE NOVEMBRO DE 2019.
 
 INSTITUI o selo Empresa Inclusiva.
@@ -46,5 +44,3 @@ V – demais ações de inclusão.
 **Art. 4.º** A pessoa jurídica receberá o selo do Governador do Estado ou seu representante.
 
 **Art. 5.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

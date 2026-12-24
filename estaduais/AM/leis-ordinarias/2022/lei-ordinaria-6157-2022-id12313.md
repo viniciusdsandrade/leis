@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.157, de 28 de dezembro de 2022
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.157, DE 28 DE DEZEMBRO DE 2022.
 
 DISPÕE sobre a divulgação da destinação dos insumos e equipamentos adquiridos por meio de doações ou de forma onerosa para enfretamento da pandemia no âmbito da Administração Pública Estadual.
@@ -28,5 +26,3 @@ DECRETA:
 **Parágrafo único.** Na hipótese de destinação dos bens, equipamentos e insumos de saúde a Municípios e Entidades de saúde, a Administração Pública Estadual, previamente à destinação, divulgará na imprensa oficial e disponibilizará no site oficial, a relação dos itens disponíveis e os critérios utilizados para a seleção dos destinatários.
 
 **Art. 2º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

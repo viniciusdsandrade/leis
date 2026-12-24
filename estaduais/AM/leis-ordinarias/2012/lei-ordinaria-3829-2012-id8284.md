@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.829, de 03 de dezembro de 2012
 
-PODER LEGISLATIVO
-
 LEI Nº 3829 de 03/12/2012
 
 AUTORIZA o Poder Executivo a contratar operação de crédito junto ao Banco do Brasil S.A. e dá outras providências.

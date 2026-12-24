@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.452, de 10 de dezembro de 2009
 
-PODER LEGISLATIVO
-
 LEI Nº 3452 de 10/12/2009
 
 CRIA a Escola de Contas Públicas do Tribunal de Contas do Estado do Amazonas e dá outras providências.

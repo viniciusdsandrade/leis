@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 68, de 03 de novembro de 2009
 
-PODER LEGISLATIVO
-
 LEI COMPLEMENTAR Nº 68/2009 de 03/11/2009
 
 Ementa: DISPÕE sobre a criação da Secretaria de Controle Interno da Gestão Administrativa e Financeira do Tribunal de Justiça do Estado do Amazonas, ALTERA dispositivos da Lei Complementar Estadual nº 17, de 23 de janeiro de 1997, e dá outras providências.

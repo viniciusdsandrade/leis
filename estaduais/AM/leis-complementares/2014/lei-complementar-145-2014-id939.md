@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 145, de 13 de novembro de 2014
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI COMPLEMENTAR Nº 145/2014 de 13/11/2014
 
 Ementa: ALTERA a Lei Complementar n. 011, de 17 dezembro de 1993, que dispõe sobre a Lei Orgânica do Ministério Público do Estado do Amazonas e dá outras providências.
@@ -32,5 +30,3 @@ II - promovido, passar a ter exercício na Entrância Final;
 III - removido, mudar de residência de uma para outra sede de Comarca, desde que cumprido o interstício previsto no artigo 264, desta Lei.”.
 
 **Art. 3.º** Esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.853, de 18 de julho de 1988
 
-PODER LEGISLATIVO
-
 LEI Nº 1853 de 18/07/1988
 
 RESTRUTURA o Quadro de Pessoal das Secretarias do Tribunal de Justiça, Corregedoria Geral de Justiça e Vara Especializada de Menores.

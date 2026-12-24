@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.732, de 27 de março de 2012
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3732 de 27/03/2012
 
 ALTERA, na forma que especifica, a Lei n. 3.498, de 19 de abril de 2010, que “DISPÕE sobre o ingresso na Polícia Militar do Amazonas, e dá outras providências.”, e dá outras providências.
@@ -39,4 +37,4 @@ ALTERA, na forma que especifica, a Lei n. 3.498, de 19 de abril de 2010, que “
 
 **Art. 4.º** O Poder Executivo promoverá, por meio da Casa Civil, com auxílio da Polícia Militar do Estado do Amazonas, no prazo de 60 (sessenta) dias, a republicação da Lei n. 3.498, de 19 de abril de 2010, com texto consolidado em face das disposições desta Lei.
 
-**Art. 5.º** Revogadas as disposições em contrário, esta Lei entra em vigor na data de sua publicação, retroagindo seus efeitos a 1.º de janeiro de 2011. ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46
+**Art. 5.º** Revogadas as disposições em contrário, esta Lei entra em vigor na data de sua publicação, retroagindo seus efeitos a 1.º de janeiro de 2011.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.720, de 06 de dezembro de 2021
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.720, DE 6 DE DEZEMBRO DE 2021.
 
 ALTERA a redação do inciso II do § 4º do art. 32 da Lei Ordinária n. 3.226, de 4 de março de 2008.
@@ -32,5 +30,3 @@ II – Auxílio-Saúde - concedido a todos os servidores ativos, levando em cons
 **Art. 2º** As despesas decorrentes da execução desta Lei permanecerão à conta das dotações específicas consignadas na Lei Orçamentária Anual para o Tribunal de Justiça do Estado do Amazonas.
 
 **Art. 3º** Esta Lei entra em vigor a contar de 1º de janeiro de 2022.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

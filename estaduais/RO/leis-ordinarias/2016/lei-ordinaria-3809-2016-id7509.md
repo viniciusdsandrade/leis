@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N. 3.809 , DE 19 DE MAIO DE 2016. Acrescenta § 4° ao artigo 12, da Lei n° 3.307, de 19 de dezembro de 2013, que "Regulamenta as transferências de recursos da Administração Direta e Indireta do Estado de Rondônia, mediante convênios financeiros, contratos de repasse e termos de cooperação e dá outras providências.".
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:

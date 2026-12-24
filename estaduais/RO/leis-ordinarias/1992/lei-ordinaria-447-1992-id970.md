@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA
-
 LEI NQ 447 , DE 23 DE DEZEMBRO DE 1992
 
 Autoriza o Poder Executivo a contratar financiamentos jun to à União para liquidação da dívida contraída pela Com panhia de Águas e Esgotos de Rondônia - CAERD junto a cre dores estrangeiros, e dá ou trás providências.

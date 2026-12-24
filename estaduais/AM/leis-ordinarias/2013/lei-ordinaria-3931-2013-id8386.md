@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.931, de 26 de setembro de 2013
 
-PODER LEGISLATIVO
-
 LEI Nº 3931 de 26/09/2013
 
 AUTORIZA a Superintendência Estadual de Habitação - SUHAB a doar à União, o imóvel que especifica.

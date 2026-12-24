@@ -13,12 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.676, de 18 de dezembro de 1984
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 1676 de 18/12/1984
 
 ESTIMA a Receita e Fixa a Despesa do Estado para o exercício financeiro de 1985. --------------------------------------------------------------- -----------x--------------------------------------------------- -----------------------------------
 
 Lei nº 1676-A, D.Of. nº 25.648, de 14.12.84. AUTORIZA o Chefe do Poder Executivo a alienar o imóvel que menciona para fins que especifica e dá
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

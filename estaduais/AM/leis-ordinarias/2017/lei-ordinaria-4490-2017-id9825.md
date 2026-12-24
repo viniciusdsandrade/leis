@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.490, de 23 de junho de 2017
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.490, DE 23 DE JUNHO DE 2017.
 
 ALTERA, na forma que especifica, a Lei n. 2.368-C, de 22 de dezembro de 1995, que “DISPÕE sobre a reorganização do Conselho Estadual dos Direitos da Criança e do Adolescente e dá outras providências. ”
@@ -34,5 +32,3 @@ I - 7 (sete) representantes do Poder Público Estadual, na pessoa dos dirigentes
 **Art. 2.º** O Poder Executivo promoverá, por intermédio da Casa Civil, no prazo de 30 (trinta) dias, a republicação da Lei n. 2.368-C, de 22 de dezembro de 1995, com texto consolidado, em face das alterações promovidas por esta Lei.
 
 **Art. 3.º** Revogadas as disposições em contrário, esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444 www.ale.am.gov.br

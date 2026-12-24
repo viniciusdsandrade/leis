@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.500, de 28 de abril de 2010
 
-PODER LEGISLATIVO
-
 LEI Nº 3500 de 28/04/2010
 
 ALTERA, na forma que especifica, a Lei n.º 2.750, de 23 de setembro de 2002 e estabelece outras providências. (De autoria do Poder Executivo)

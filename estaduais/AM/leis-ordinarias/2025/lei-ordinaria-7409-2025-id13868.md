@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.409, de 11 de março de 2025
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.409, DE 11 DE MARÇO DE 2025.
 
 INSTITUI Medidas de Conscientização sobre o Xeroderma Pigmentoso, e dá outras providências.
@@ -46,5 +44,3 @@ V – realizar estudos e pesquisas para aprimorar o conhecimento científico sob
 **Art. 5º** As despesas decorrentes da execução desta Lei correrão por conta de dotações orçamentárias próprias.
 
 **Art. 6º** Esta Lei entra em vigor da data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

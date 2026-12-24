@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.001, de 23 de dezembro de 2025
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 8.001 DE 23 DE DEZEMBRO DE 2025.
 
 INCLUI, no Calendário Oficial de Eventos do Estado do Amazonas, o Festival da Sardinha realizado no Município de Jutaí.
@@ -28,5 +26,3 @@ DECRETA:
 **Art. 2º** O Festival da Sardinha tem como objetivo fomentar a cultura local, valorizar os pescadores e produtores de sardinha de Jutaí e, principalmente, contribuir para a comercialização e valorização de um dos principais produtos pesqueiros da região.
 
 **Art. 3º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

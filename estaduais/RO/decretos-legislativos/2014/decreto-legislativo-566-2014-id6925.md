@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 566, de 12 de novembro de 2014
 
-Assembléia Legislativa do Estado de Rondônia
-
 DECRETO LEGISLATIVO N° 566, DE 12 DE NOVEMBRO DE 2014.
 
 Concede a Medalha do Mérito Legislativo ao Senhor Osmar Farinácio.

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 167 Disponibilização: 28/08/2026 Publicação: 28/08/2026
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI N° 6.506, DE 27 DE AGOSTO DE 2026.
 
 Autoriza o Poder Executivo a abrir crédito adicional especial por anulação, até o valor de R$ 500.000,00, e cria programa e ação, em favor da unidade orçamentária Departamento Estadual de Estradas de Rodagem e Transportes - DER/RO.
@@ -39,8 +37,6 @@ MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 CRÉDITO POR ANULAÇÃO REDUZ
 
-Lei N° 6.506, DE 27 DE AGOSTO DE 2026. (75950028) SEI 0035.002335/2026-11 / pg. 1
-
 DEPARTAMENTO ESTADUAL DE ESTRADAS DE RODAGEM E 500.000,00 TRANSPORTES - DER/RO EFETUAR TRANSFERÊNCIAS 11.025.26.122.2179.2428 444042 1.500.0 500.000,00 VOLUNTÁRIAS TOTAL R$ 500.000,00
 
 ## ANEXO II
@@ -55,14 +51,6 @@ Unidade 11.025 - Departamento Estadual de Estradas de Rodagem e Transportes - DE
 
 Elaboração de projeto, construção, ampliação e melhoria da infraestrutura urbana, Justificativa: realizando obras com serviços de pavimentação em Ruas, Avenidas e Rodovias no perímetro urbano, drenagem, arborização, urbanização de cursos d'água e outros. Horizonte Contínuo. Temporal:
 
-Lei N° 6.506, DE 27 DE AGOSTO DE 2026. (75950028) SEI 0035.002335/2026-11 / pg. 2
-
 Público Alvo: População urbana dos municípios. Ação: 1384 - DESENVOLVER A INFRAESTRUTURA MUNICIPAL Tipo de Ação: Projeto. Promover a ampliação da infraestrutura municipal através de elaboração de projetos e Finalidade da execução de obras vislumbrando a melhoria da qualidade de vida da população dos Ação: municípios. Modo de Execução de drenagem e pavimentação asfáltica de vias urbanas de forma direta e Execução: indireta. Função: 26 - Transporte. Subfunção: 451 - Infra-Estrutura Urbana. Esfera: Fiscal. Descrição do Instrumentos celebrados. produto: Unidade de Unidade. medida: Forma de Direta. Implementação:
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 28/08/2026, às 09:13, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 75950028 e o código CRC 83E29643.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.002335/2026-11 SEI nº 75950028
-
-Lei N° 6.506, DE 27 DE AGOSTO DE 2026. (75950028) SEI 0035.002335/2026-11 / pg. 3

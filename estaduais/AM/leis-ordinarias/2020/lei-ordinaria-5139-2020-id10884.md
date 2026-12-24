@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.139, de 10 de março de 2020
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 5.139, DE 10 DE MARÇO DE 2020.
 
 INSTITUI o Setembro Azul - Campanha de Conscientização aos Direitos das Pessoas Surdas, a ser realizada, anualmente, no mês referido.
@@ -30,5 +28,3 @@ DECRETA:
 **Art. 2.º** A Campanha a que se refere o artigo anterior poderá ser promovida anualmente com reuniões, palestras, seminários, apresentações, audiências públicas, exposições, ou outros eventos, a serem planejadas e desenvolvidas em conjunto com este Poder e com os órgãos e entes públicos e privados relacionados.
 
 **Art. 3.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

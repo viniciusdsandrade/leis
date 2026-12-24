@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 638, de 04 de maio de 2016
 
-Assembleia Legislativa do Estado de Rondônia
-
 DECRETO LEGISLATIVO N° 638, DE 4 DE MAIO DE 2016.
 
 Altera o Decreto Legislativo n° 611, de 21 de outubro de 2015.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 651, de 26 de dezembro de 2011
 
-PODER LEGISLATIVO
-
 DECRETO LEGISLATIVO Nº 651 de 26/12/2011
 
 Ementa:

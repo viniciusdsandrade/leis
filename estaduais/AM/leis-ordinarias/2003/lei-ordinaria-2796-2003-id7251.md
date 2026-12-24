@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.796, de 07 de maio de 2003
 
-PODER LEGISLATIVO
-
 LEI Nº 2796 de 07/05/2003
 
 DISPÕE sobre a remuneração dos membros do Ministério Público do Estado do Amazonas.

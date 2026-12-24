@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.429, de 23 de abril de 2025
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.429, DE 23 DE ABRIL DE 2025.
 
 ALTERA o parágrafo único do art. 1º da
@@ -29,5 +27,3 @@ LEI:
 **Art. 1º** Fica alterado o parágrafo único do art. 1º da Lei Ordinária nº 5.617, de 29 de setembro de 2021, que passa a vigorar com a seguinte redação: “Parágrafo único. A isenção de que trata o caput fica limitada aos inventários ou arrolamentos cujo espólio some o total máximo de até R$ 1.000.000,00 (um milhão de reais).”
 
 **Art. 2º** Esta Lei entra em vigor na data de sua publicação, com efeitos retroativos a contar de 23 de março de 2020, data do Decreto Estadual nº 42.100/2020, que declarou o Estado de Calamidade Pública no Estado do Amazonas.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

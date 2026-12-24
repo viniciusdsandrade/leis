@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 91, de 21 de setembro de 2011
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI COMPLEMENTAR Nº 91/2011 de 21/09/2011
 
 Ementa: ALTERA a redação do artigo 280, inciso I e do artigo 283 da Lei Complementar n. 11/93.
@@ -28,5 +26,3 @@ I - gratificação pelo exercício cumulativo de atribuições, bem como pela at
 **Art. 2°** - O art. 283 da Lei Complementar n. 11/93, de 17 de dezembro de 1993, passa a vigorar com a seguinte redação: “Art. 283. A gratificação prevista no artigo 280, inciso I, corresponderá a 10% (dez por cento) do subsídio mensal do membro do Ministério Público que a ela faça jus, devendo ser calculada proporcionalmente aos dias de efetivo exercício”.
 
 **Art. 3°** - Esta Lei entra em vigor na data da sua publicação, revogadas as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

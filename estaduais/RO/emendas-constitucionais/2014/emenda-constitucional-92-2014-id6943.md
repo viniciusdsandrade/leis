@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Emenda Constitucional nº 92, de 03 de dezembro de 2014
 
-Assembléia Legislativa do Estado de Rondônia
-
 EMENDA CONSTITUCIONAL N° 092/2014
 
 Acrescenta o artigo 10l-A ao texto da Constituição do Estado de Rondônia.

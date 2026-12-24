@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-Assembleia Legislativa do Estado de Rondônia.
-
 LEI N° 4.740, DE 23 DE ABRIL DE 2020 Dispõe sobre a proibição das concessionárias de de essenciais serviços suspenderem fornecimento de energia elétrica e água das empresas que estiverem inadimplentes durante a vigência do Decreto n° 24.871 de março de 2020, que decretou situação de emergência no âmbito da Saúde Pública no Estado de Rondônia, em razão da pandemia do novo Coronavírus, COVID-19). A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA decreta: Faço saber que a Assembleia Legislativa do Estado de Rondônia decretou, e eu, nos termos do § 3º do artigo 42 da Constituição Estadual, promulgo a seguinte Lei.
 
 **Art. 1°** Ficam proibidas no Estado de Rondônia as concessionárias de serviços públicos de suspenderem o fornecimento de serviços essenciais de energia elétrica e água das empresas que estiverem inadimplentes durante a vigência do Decreto n.24.871 de março de 2020, que

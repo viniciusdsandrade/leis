@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.470, de 01 de dezembro de 1997
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2470 de 01/12/1997
 
 ALTERA a redação do § 4º do artigo 19 da Lei nº 1.116, de 18 de abril de 1974.
@@ -28,5 +26,3 @@ I - Casa Militar do Gabinete do Governador do Estado;
 II - Secretaria de Estado de Segurança Pública.”
 
 **Art. 2º** - Revogadas as disposições em contrário, esta Lei entra em vigor na data de sua publicação, retroagindo seus efeitos a 15 de abril de 1997.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

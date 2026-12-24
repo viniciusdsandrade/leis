@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.375, de 02 de agosto de 2023
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.375, DE 2 DE AGOSTO DE 2023.
 
 ALTERA a Lei nº 5.505, de 17 de junho de 2021, que “DISPÕE sobre as placas comemorativas da inauguração de obras públicas estaduais de qualquer natureza”.
@@ -28,5 +26,3 @@ DECRETA:
 VII – o nome do Deputado Estadual que viabilizou, por meio de emenda, a realização da obra”. (NR)
 
 **Art. 2º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 448, de 26 de maio de 2009
 
-PODER LEGISLATIVO
-
 RESOLUÇÃO LEGISLATIVA Nº 448/2009 de 26/05/2009
 
 Ementa: ALTERA os arts. 27-A e 27-B e acrescenta os arts. 27-C e 27-D ao Regimento Interno da Assembleia Legislativa do Estado do Amazonas e dá outras providências.

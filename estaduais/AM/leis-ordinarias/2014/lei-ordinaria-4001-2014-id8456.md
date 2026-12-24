@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.001, de 18 de fevereiro de 2014
 
-PODER LEGISLATIVO
-
 LEI Nº 4001 de 18/02/2014
 
 ALTERA, na forma que especifica, a Lei n. 3.952, de 04 de novembro de 2013, que “DISPÕE sobre a criação da Unidade de Pronto Atendimento - UPA 24h e Maternidade Enfermeira Celina Villacrez Ruiz, na estrutura organizacional da Secretaria de Estado de Saúde - SUSAM, e dá outras providências.”

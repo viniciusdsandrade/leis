@@ -53,7 +53,7 @@ V - quadro permanente: o conjunto de carreiras da Superintendência de Polícia 
 
 VI - progressão vertical: passagem progressiva entre as classes 1ª, 2ª, 3ª e especial;
 
-VII - progressão horizontal: mudança do servidor de um nível para o nível seguinte, dentro da mesma classe; e https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=18584197&infra\_si... 1/
+VII - progressão horizontal: mudança do servidor de um nível para o nível seguinte, dentro da mesma classe; e 1/
 
 VIII - vencimento ou vencimento-base: retribuição pecuniária paga pelo exercício do cargo público, com valor fixado em Lei e de acordo com a classe, sendo vedada a sua vinculação ou equiparação.
 
@@ -97,7 +97,7 @@ IV - auxilio-saúde; e
 
 V - auxílio-alimentação.
 
-##### Seção IV https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento_imprimir_web&acao_origem=arvore_visualizar&id_documento=18584197&infra_si... 2/
+##### Seção IV 2/
 
 Da Jornada de Trabalho
 
@@ -139,7 +139,7 @@ III - de frequência e aprovação no curso específico de formação.
 
 **Art. 15.** A lotação dos servidores ocupantes dos cargos de Perito Criminal e Agente de Criminalística poderá ocorrer em qualquer Órgão Interno, na Capital ou no Interior do Estado, da POLITEC, observado o interesse da Administração Pública e a necessidade do serviço.
 
-##### Seção IV Do Estágio Probatório https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento_imprimir_web&acao_origem=arvore_visualizar&id_documento=18584197&infra_si... 3/
+##### Seção IV Do Estágio Probatório 3/
 
 **Art. 16.** Os servidores nomeados para os cargos de provimento efetivo de Perito Criminal e Agente de Criminalística farão estágio probatório de 3 (três) anos, com o objetivo de avaliar seu desempenho, visando a sua confirmação ou não no cargo para o qual foi nomeado.
 
@@ -181,7 +181,7 @@ V - não estar afastado em virtude de licença para tratar de interesses particu
 
 **Art. 19.** A progressão dos Peritos Criminais e Agentes de Criminalística do Quadro da POLITEC ocorrerá horizontalmente a cada interstício de 2 (dois) anos e verticalmente a cada interstício de 6 (seis) anos, devendo a primeira progressão se efetivar após aprovação em estágio probatório, computando-se o tempo de estágio probatório.
 
-#### CAPÍTULO V DISPOSIÇÕES FINAIS E TRANSITÓRIAS https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento_imprimir_webåacao_origem=arvore_visualizar&id_documento=18584197 &infra_si... 4/
+#### CAPÍTULO V DISPOSIÇÕES FINAIS E TRANSITÓRIAS &infra_si... 4/
 
 **Art. 20.** Os servidores da carreira de Perito Criminal e Agente de Criminalística terão regime especial de trabalho, com dedicação exclusiva, levando-se em conta a natureza específica das funções e condições para o exercício, os riscos a ela inerentes, a irregularidade dos horários de trabalho, sujeitos a plantões noturnos, chamados a qualquer hora e atendimento a qualquer local de crime, sendo vedado o exercício de outras atividades profissionais remuneradas, exceto as previstas em Lei.
 
@@ -201,16 +201,16 @@ V - não estar afastado em virtude de licença para tratar de interesses particu
 
 **Art. 27.** Esta Lei Complementar entra em vigor na data de sua publicação. Palácio do Governo do Estado de Rondônia, em 8 de março de 2021, 133° da República. MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
-ANEXO I DESCRIÇÃO DOS CARGOS DA SUPERINTENDÊNCIA DE POLÍCIA TÉCNICO-CIENTÍFICA PARTE I NÍVEL SUPERIOR Perito Criminal: compete atividades de nível superior, envolvendo direção, gestão, planejamento, coordenação, controle e realização de perícia criminalística laboratorial e em locais de crimes de qualquer natureza, envolvendo análise, pesquisa, interpretação e coleta de vestígios, além da elaboração de laudos e relatórios técnicos, entre outras atividades afins. Trata-se de cargo de nível superior, cujo requisito é possuir Diploma de conclusão do curso de graduação, devidamente reconhecidos pelo MEC, em: Ciências da Computação/ Informática/Análise de Sistemas, Ciências Biológicas, Biomedicina, Ciências Contábeis, Ciências Econômicas, Farmácia/Farmácia-Bioquímica, Fonoaudiologia, Geologia, Geografia, Engenharia Agronômica, Engenharia https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=18584197&infra\_si... 5/
+ANEXO I DESCRIÇÃO DOS CARGOS DA SUPERINTENDÊNCIA DE POLÍCIA TÉCNICO-CIENTÍFICA PARTE I NÍVEL SUPERIOR Perito Criminal: compete atividades de nível superior, envolvendo direção, gestão, planejamento, coordenação, controle e realização de perícia criminalística laboratorial e em locais de crimes de qualquer natureza, envolvendo análise, pesquisa, interpretação e coleta de vestígios, além da elaboração de laudos e relatórios técnicos, entre outras atividades afins. Trata-se de cargo de nível superior, cujo requisito é possuir Diploma de conclusão do curso de graduação, devidamente reconhecidos pelo MEC, em: Ciências da Computação/ Informática/Análise de Sistemas, Ciências Biológicas, Biomedicina, Ciências Contábeis, Ciências Econômicas, Farmácia/Farmácia-Bioquímica, Fonoaudiologia, Geologia, Geografia, Engenharia Agronômica, Engenharia 5/
 
 da Computação, Engenharia Civil, Engenharia Elétrica, Engenharia Eletrônica, Engenharia de Telecomunicações, Engenharia de Redes de Comunicação, Engenharia Florestal, Engenharia Mecânica, Engenharia de Minas, Engenharia Química, Química Industrial ou Química e Medicina Veterinária, conforme a necessidade Institucional. Jornada de trabalho de 40h (quarenta horas) semanais, em regime de tempo integral e dedicação exclusiva, podendo ser convocado a qualquer tempo, a critério da administração. PARTE II NÍVEL SUPERIOR Agente de Criminalística: compete auxiliar o perito criminal nas atividades periciais externas e internas, de âmbito geral e específico, visando subsidiar os trabalhos de Polícia Técnico-Científica, dar suporte técnico-administrativo nas áreas de recursos humanos, administração, orçamento, finanças e logística, conduzir veículo oficial, entre outras atividades de interesse institucional. Trata-se de cargo de nível superior, cujo requisito é possuir Diploma de conclusão do curso de graduação, devidamente reconhecidos pelo MEC, em: Administraçao, Analises de Sistemas de Intormatica/ Computaçao, Ciencias Biologicas, Biomedicina, Ciências Contábeis, Direito, Farmácia/Farmácia-Bioquímica, Química, Engenharia da Computação, Engenharia Civil, Engenharia Elétrica, Engenharia Eletrônica, Engenharia Florestal e Engenharia Mecânica, conforme a necessidade Institucional. Jornada de trabalho de 40h (quarenta horas) semanais, em regime de tempo integral e dedicação exclusiva, podendo ser convocado a qualquer tempo, a critério da administração.
 
 ANEXO II QUADRO FUNCIONAL PARTE I TABELA DE NIVEL SUPERIOR Escolaridade Exigida Quantidade Total Cargo Nível Classe Símbolo 1ª 1, II e III I, II e III 2ª PTC - Perito Perito 60 (sessenta) Nível Superior Criminal Técnico-Científico I, II e III I, II e III Especial PARTE II TABELA DE NIVEL SUPERIOR Classe Escolaridade Exigida Nível Quantidade Total Símbolo Cargo 1ª I, II e III 2ª ATC - Agente de Agente de Nível Superior 60 (sessenta) Criminalística Criminalística I, II e III I, II e III Especial
 
-ANEXO III TABELA DE VENCIMENTOS PARTE I TABELA DE NIVEL SUPERIOR Nível Valor Classe Símbolo Cargo Perito Criminal PTC - Perito 1ª R$ 14.267,80 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=18584197&infra\_si... 6/
+ANEXO III TABELA DE VENCIMENTOS PARTE I TABELA DE NIVEL SUPERIOR Nível Valor Classe Símbolo Cargo Perito Criminal PTC - Perito 1ª R$ 14.267,80 6/
 
 10/03/2021/
 
-| Técnico-Científico R$ 14.624,50 R$ 14.981,19 III I R$ 15.497,09 2ª R$ 15.884,52 II R$ 16.909,42 III R$ 17.342,9ęł I R$ 17.867,76 3ª II R$ 18.408,40 III R$ 18.965,41 R$ 19.539,27 Especial II R$ 20.130,4 III PARTE II TABELA DE NÍVEL SUPERIOR Símbolo Cargo Valor Nível Classe R$ 4.235,90 1ª R$ 4.447,70 II R$ 4.670,08 III R$ 4.903,59 2ª R$ 5.148,77 II R$ 5.406,21 ATC Agente de Criminalística - Agente de Criminalística R$ 5.676,52 R$ 5.960,34 3ª II R$ 6.258,36 III R$ 6.571,28 R$ 6.899,84 Especial R$ 7.244,83 III sei! g Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 08/03/2021, às 16:15, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1° e 2º, do Decreto nº 21.794, de 5 Abril de 2017. assinatura eletrônica A autenticidade deste documento pode ser conferida no site portal do SEL, informando o código verificador 0016634678 e o código CRC AF1A6F2C. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=18584197&infra\_si... 71
+| Técnico-Científico R$ 14.624,50 R$ 14.981,19 III I R$ 15.497,09 2ª R$ 15.884,52 II R$ 16.909,42 III R$ 17.342,9ęł I R$ 17.867,76 3ª II R$ 18.408,40 III R$ 18.965,41 R$ 19.539,27 Especial II R$ 20.130,4 III PARTE II TABELA DE NÍVEL SUPERIOR Símbolo Cargo Valor Nível Classe R$ 4.235,90 1ª R$ 4.447,70 II R$ 4.670,08 III R$ 4.903,59 2ª R$ 5.148,77 II R$ 5.406,21 ATC Agente de Criminalística - Agente de Criminalística R$ 5.676,52 R$ 5.960,34 3ª II R$ 6.258,36 III R$ 6.571,28 R$ 6.899,84 Especial R$ 7.244,83 III sei! g Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 08/03/2021, às 16:15, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1° e 2º, do Decreto nº 21.794, de 5 Abril de 2017. assinatura eletrônica   71
 
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo n° 0037.527024/2019-11 SEl n° 0016634678 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=18584197&infra\_si... 8/
+Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo n° 0037.527024/2019-11 SEl n° 0016634678 8/

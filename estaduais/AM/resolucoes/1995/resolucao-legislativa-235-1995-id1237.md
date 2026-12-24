@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 235, de 08 de maio de 1995
 
-PODER LEGISLATIVO
-
 RESOLUÇÃO LEGISLATIVA Nº 235/1995 de 08/05/1995
 
 Ementa: ACRESCE o inciso XII ao artigo 36 e o inciso XII ao Parágrafo Único do respectivo artigo do Regimento Interno, Instituído a comissão da Zona de Manaus.

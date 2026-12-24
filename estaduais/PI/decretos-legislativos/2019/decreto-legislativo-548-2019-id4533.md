@@ -17,8 +17,6 @@ baixado_em: 2026-10-15
 
 ESTADO DO PIAVI
 
-ASSEMBLEIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 548 DE 02 DE OUTUBRO DE 2019 Concede Título de Cidadania Piauiense a Senhora Maria Adriana Mota Lavôr do Rêgo Lobão.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUI, Faço saber que o Poder Legislativo, nos termos dos artigos 27, V "g" do Regimento Interno, aprovou e eu, em obediência ao disposto no art. 19, VI, j" do mesmo Regimento, promulgo o seguinte:

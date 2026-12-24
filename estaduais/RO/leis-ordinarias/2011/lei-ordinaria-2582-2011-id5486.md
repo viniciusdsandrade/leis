@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 2.582, de 18 de outubro de 2011
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEIN. 2.582 ,DE 18 DE OUTUBRO DE2011.
 
 Estabelece a obrigatoriedade dos hospitais do Estado de Rondônia a fixarem em lugar visível, lista dos médicos plantonistas e do responsável pelo plantão.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.005, de 28 de novembro de 2005
 
-PODER LEGISLATIVO
-
 LEI Nº 3005 de 28/11/2005
 
 INSTITUI o Selo de Fiscalização e Controle dos atos Notariais de Registros Públicos e Judiciais, quando for caso, regulamenta sua aplicação nos atos e documentos emanados das serventias extrajudiciais e judiciais do Estado do Amazonas e dá outras providências.

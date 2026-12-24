@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.315, de 23 de fevereiro de 2016
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 4315 de 18/03/2016
 
 DISPÕE sobre a obrigação de os laboratórios farmacêuticos, situados no Estado do Amazonas, inserirem nas embalagens dos medicamentos um alerta, de maneira destacada e em linguagem simplificada, sobre a presença de substâncias derivadas do leite, proteínas do leite ou traços de proteínas do leite em sua composição.
@@ -32,5 +30,3 @@ II - multa dobrada em caso de reincidência, sem prejuízo das sanções adminis
 **Art. 3.º** As empresas abrangidas por esta Lei terão 90 (noventa) dias para se adequarem à mesma.
 
 **Art. 4.º** Esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

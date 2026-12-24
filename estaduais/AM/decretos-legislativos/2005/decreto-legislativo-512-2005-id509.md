@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 512, de 14 de junho de 2005
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO Nº 512 de 14/06/2005
 
 Ementa:
@@ -32,5 +30,3 @@ DECRETA:
 Membros Titulares Membros Suplentes Representação Walmir Albuquerque Barbosa Maria Amélia de Alcântara Freire Universidade do Estado do Amazonas Eliana Maria Teixeira de Assis Manoel Paixão Freitas da Costa SINTEAM Nelly Falcão de Souza Martha de Aguiar Falcão Escolas Particulares Carlos Zacarias de Paula Neto Ana Maria Leal Ribeiro Escolas Particulares Ruth Prestes Gonçalves Ednelza Alencar Arruda d’Assunção SEDUC
 
 **Art. 2º** - Este Decreto Legislativo entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

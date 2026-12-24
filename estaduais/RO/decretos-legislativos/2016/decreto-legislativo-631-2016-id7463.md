@@ -17,8 +17,6 @@ baixado_em: 2026-10-15
 
 iAutor~~ 1 ~ D. O. n"--.6Q de--2.5J\_.04 1:<'016 Lo:;oL- ~.-.:.l~.-:a.&..-'--"'~t· "\-..,.,.~ ~.'"I!'"""''';' ''""1r. \_\_ 1:' Y:l~L
 
-Assembleia Legislativa do Estado de Rondônia
-
 DECRETO LEGISLATIVO N° 631, DE 20 DE ABRIL DE 2016.
 
 Concede Medalha do Mérito Legislativo a Senhora Hindira de Meio Mendes.

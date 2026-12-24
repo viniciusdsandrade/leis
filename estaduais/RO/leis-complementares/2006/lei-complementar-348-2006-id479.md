@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE RONDÔNIA ASSEMBLEIA LEGISLATIVA
-
 LEI COMPLEMENTAR N° 348, DE 13 DE JUNHO DE 2006. Matéria vetada pelo Governador do Estado e mantido o texto pela Assembléia Legislativa, do Projeto de Lei que "Dispõe sobre o reajuste salarial dos servidores do Tribunal de Contas do Estado de Rondôniai. A Assembléia Legislativa do Estado de Rondônia manteve, e eu, Carlão de Oliveira, Presidente da Assembléia Legislativa, nos termos do § 7° do art. 42 da Constituição Estadual, promulgo a seguinte Lei:
 
 **Art. 1°.** Fica concedido reajuste salarial no percentual de 5% (cinco por cento), a incidir sobre a remuneração dos Servidores do Tribunal de Contas do Estado de Rondônia, nos termos do inciso X, do artigo 37 da Constituição Federal e do artigo 50 da Constituição Estadual.

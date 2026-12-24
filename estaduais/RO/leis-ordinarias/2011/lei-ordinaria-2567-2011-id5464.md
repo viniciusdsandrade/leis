@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 2.567, de 27 de setembro de 2011
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEIN.2.567, DE 27 DE SETEMBRO DE 2011.
 
 Institui o Dia Estadual do DeMolay no âmbito do Estado de Rondônia.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.102, de 14 de janeiro de 2020
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.102, DE 14 DE JANEIRO DE 2020.
 
 DISPÕE sobre a execução do Hino do Amazonas em todos os eventos esportivos realizados no Estado do Amazonas.
@@ -30,5 +28,3 @@ DECRETA:
 **Art. 2.º** O Poder Executivo regulamentará a presente Lei no prazo de 60 (sessenta) dias.
 
 **Art. 3.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

@@ -13,10 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.543, de 16 de agosto de 1982
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 1543 de 16/08/1982
 
 DISPÕE sobre as normas da Previdência Social dos Servidores Estaduais a cargo do Estado através do IPASEA, e dá outras providências. (Lei nº 1.568, D.Of. nº 25.154 de 15.12.82 – Dá nova redação ao art. 1º e 68 desta Lei). (Lei nº 1.584, D.Of. nº 25.162 de 28.12.82-Dá nova redação ao dispositivo desta Lei). (Lei nº 1.601, D.Of. nº 25.300 de 20.07.83 –
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

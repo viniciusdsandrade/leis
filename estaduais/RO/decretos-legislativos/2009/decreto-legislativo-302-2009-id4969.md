@@ -17,8 +17,6 @@ Autor .• ~ flJJJJc)..{· :
 
 &.h .HA o D. --- deviA I I~ 1~9
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 302, DE 7 DE DEZEMBRO DE 2009.
 
 Concede Título Honorífico de Cidadão do Estado de Rondônia ao Delegado de Polícia Federal Dr. Ney Ferreira de Souza.'

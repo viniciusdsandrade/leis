@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.573, de 28 de dezembro de 2010
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3573 de 28/12/2010
 
 DISPÕE da obrigatoriedade de os estabelecimentos como os Shoppings, com estacionamento pago, afixarem de forma legível, no interior de suas dependências, dizeres quanto aos direitos dos consumidores que utilizam as vagas destinadas aos clientes. De autoria da Deputada Vera Castelo Branco
@@ -40,5 +38,3 @@ II - multa de R$ 3.000 (três mil reais), reajustada com base no Índice de Pre�
 **Art. 4°.** Os estabelecimentos, em que incide esta lei, deverão se adequar às exigências nela estabelecidas, no prazo de até 60 (sessenta) dias a contar da data de sua publicação.
 
 **Art. 5º** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

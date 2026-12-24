@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.260, de 19 de dezembro de 2024
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.260, DE 19 DE DEZEMBRO DE 2024.
 
 DISPÕE sobre o monitoramento eletrônico de agressores em contexto de violência doméstica e familiar contra a mulher, no âmbito do Estado do Amazonas.
@@ -38,5 +36,3 @@ art. 319 do Código de Processo Penal, na redação dada pela Lei Federal nº 12
 **Art. 6º** O Poder Executivo regulamentará esta lei, no que couber.
 
 **Art. 7º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

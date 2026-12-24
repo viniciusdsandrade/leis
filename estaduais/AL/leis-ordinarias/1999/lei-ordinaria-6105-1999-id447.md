@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE ALAGOAS ASSEMBLÉIA LEGISLATIVA ESTADUAL
-
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE ALAGOAS, no uso das atribuições que lhe confere o parágrafo 69 do ar tigo 89 da Constituição Estadual, Promulga a seguinte Lei:
 
 LEI Nº 6105 de 22 de junho de 1999 DISPÕE SOBRE A CRIAÇÃO DA COMARCA DE CAMPESTRE E DA PROVIDENCIAS CORRELATAS.

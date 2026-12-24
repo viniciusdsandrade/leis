@@ -43,8 +43,6 @@ o^\ W ,r" ^5 ^v-
 
 '
 
-GOVERNADORIA
-
 c) Grupo Ocupacional Polícia Civil;
 
 d) Agente Penitenciário:
@@ -74,8 +72,6 @@ I - 40% (quarenta por cento) no primeiro ano;
 II - 40% (quarenta por cento) no segundo
 
 I
-
-GOVERNADORIA
 
 III - 40% (quarenta por cento) no terceiro ano.
 

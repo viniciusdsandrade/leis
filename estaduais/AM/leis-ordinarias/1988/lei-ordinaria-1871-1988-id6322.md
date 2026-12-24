@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.871, de 24 de novembro de 1988
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 1871 de 24/11/1988
 
 RETIFICA a ementa, os artigos 1º,2º e 3º Lei nº 1793 de 24 de agosto de 1987, e dá outras providências.
@@ -24,5 +22,3 @@ RETIFICA a ementa, os artigos 1º,2º e 3º Lei nº 1793 de 24 de agosto de 1987
 **Parágrafo único** - Os poderes previstos neste artigo só poderão ser exercidos pela CAIXA ECONÔMICA FEDERAL - CEF e pela FINANCIADORA DE ESTUDOS E PROJETOS - FINEP, na hipótese de o Estado não ter efetuado, no vencimento, os pagamentos das obrigações assumidas nos contratos de empréstimos celebrados entre as partes.” “Art. 3º - O Poder Executivo consignará nos orçamentos anual e plurianual, durante os prazos que vierem ser estabelecidos para os empréstimos por ele contraídos, dotações suficientes à amortização do principal e acessórios resultantes do cumprimento desta Lei.”
 
 **Art. 2º** - Revogadas as disposições em contrário, esta Lei entrará em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

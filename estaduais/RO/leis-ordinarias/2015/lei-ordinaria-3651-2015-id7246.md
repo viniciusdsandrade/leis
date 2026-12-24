@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N. 3.651 , DE 6 DE NOVEMBRO DE 2015. Dispõe sobre a autorização de repasse de recurso financeiro ao Convênio n° 141/PGE-2014, firmado entre a Fundação Rondônia de Amparo ao Desenvolvimento das Ações Científicas e Tecnológicas e a Pesquisa do Estado de Rondônia - FAPERO e a Associação de Assistência à Cultura na Amazônia Moacyr Grechi - AASCAM.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:

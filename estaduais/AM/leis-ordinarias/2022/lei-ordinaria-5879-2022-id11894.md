@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.879, de 13 de maio de 2022
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.879, DE 13 DE MAIO DE 2022.
 
 CONCEDE o Título de Cidadã do Amazonas à Senhora ORIONA MARIA FERREIRA OHSE.

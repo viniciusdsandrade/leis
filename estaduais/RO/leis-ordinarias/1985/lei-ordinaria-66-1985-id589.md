@@ -13,10 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 66, de 14 de novembro de 1985
 
-GOVERNO DO ESTADO DE RONDÔNIA
-
-GOVERNADORIA
-
 LEI NQ 66 PE 14 PE WOI/EMBRO PE 79S5
 
 Veclana de utilidade. pá bllca o Clube, de. Mães de Vilã Rondônia, com sede em 3l-?ana na.

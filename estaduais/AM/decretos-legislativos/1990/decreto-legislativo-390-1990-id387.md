@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 390, de 03 de julho de 1990
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO Nº 390 de 03/07/1990
 
 Ementa:
@@ -36,5 +34,3 @@ Parágrafo Único - Ausentando-se do Estado, a serviço o Governador do Estado p
 **Art. 3º** - Revogam-se as disposições em contrário.
 
 **Art. 4º** - Este Decreto Legislativo entrará em vigor na data de sua publicação, retroagindo seus efeitos a 1º de Maio de 1990.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

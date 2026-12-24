@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.363, de 11 de dezembro de 1995
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2363 de 11/12/1995
 
 DISPÕE sobre a substituição de titular de cargo em comissão ou de função gratitifcada.
@@ -24,5 +22,3 @@ DISPÕE sobre a substituição de titular de cargo em comissão ou de função g
 **Art. 2º** - Em nenhuma hipótese haverá remuneração por substituição automática, entendida esta como a que integra a função própria do cargo de que o servidor for titular.
 
 **Art. 3º** - Revogadas as disposições em contrário, especialmente o parágrafo único do artigo 51 da Lei nº 1762, de 14 de novembro de 1986, esta Lei entrará em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

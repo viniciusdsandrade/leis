@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.599, de 02 de fevereiro de 2000
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2599 de 02/02/2000
 
 AUTORIZA a concessão de remissão total e anistia parcial de débitos fiscais que especifica, de contribuinte do Estado, e dá outras providências. (Decreto Governamental nº 20.779, D.Of. nº 20.779 de 22.02.00 – Regulamenta esta Lei).
@@ -38,5 +36,3 @@ Parágrafo Único – O benefício previsto nesta Lei alcança os débitos fisca
 **Art. 4º** - A Aplicação das disposições desta Lei não autoriza a restituição ou compensação de importâncias já pagas.
 
 **Art. 5º** - Esta Lei entrará em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

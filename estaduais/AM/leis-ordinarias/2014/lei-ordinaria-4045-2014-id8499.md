@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.045, de 13 de junho de 2014
 
-PODER LEGISLATIVO
-
 LEI Nº 4045 de 13/06/2014
 
 DISPÕE sobre medidas relativas à Copa do Mundo FIFA de 2014, e dá outras providências.

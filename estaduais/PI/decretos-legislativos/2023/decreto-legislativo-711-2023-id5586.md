@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 711, de 21 de março de 2023
 
-PROPOSIÇÃO 2023/SEGOV-PI/SGI/PROTO-ALEPI-SEGOV Teresina/PI, 22 de
-
 DECRETO LEGISLATIVO Nº 711 DE 21 DE MARÇO DE 2023 Dispõe sobre a atribuição de Título de Cidadão Piauiense ao Sr. Leonardo Brasileiro.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ, Faço saber que o Poder Legislativo, nos termos dos artigos 27, V “g” do Regimento Interno, aprovou e eu, em obediência ao disposto no art. 19, VI, “j” do mesmo Regimento, promulgo o seguinte:
@@ -26,14 +24,6 @@ DECRETO LEGISLATIVO
 **Art. 2°** A entrega da honraria será feita em Sessão Solene na Assembleia Legislativa do estado do Piauí.
 
 **Art. 3°** Este Decreto Legislativo entra em vigor na data de sua publicação. PALÁCIO PETRÔNIO PORTELA, em Teresina (PI), 21 de março de 2023.
-
-código verificador 7009835 e o código CRC E29943FE.
-
-SEI nº 7009835
-
-SEGOV\_Proposição SEGOV-PI/SGI/PROTO-ALEPI-SEGOV 7009835 SEI 00010.002129/2023-38 / pg. 1
-
-EXPEDIENTE 2023/SEGOV-PI/SGI/PROTO-ALEPI-SEGOV Teresina/PI, 22 de
 
 OFÍCIO PRES. SGM Nº 061/2023
 
@@ -50,11 +40,3 @@ Assim, a fim de que possa o Cerimonial desta Casa Legislativa agendar a solenida
 Atenciosamente
 
 (Assinado eletronicamente)
-
-SEGOV\_Expediente SEGOV-PI/SGI/PROTO-ALEPI-SEGOV 7013551 SEI 00010.002129/2023-38 / pg. 2
-
-código verificador 7013551 e o código CRC 399EF9F0.
-
-SEI nº 7013551
-
-SEGOV\_Expediente SEGOV-PI/SGI/PROTO-ALEPI-SEGOV 7013551 SEI 00010.002129/2023-38 / pg. 3

@@ -101,8 +101,6 @@ Secretaria de Estado da Agricultura,
 
 490.000,00 44.90.52.00 2700 Produção e Desenvolvimento Econômico e Social 490.000,00
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 **§ 1°.** Para a cobertura do crédito autorizado neste artigo, fica o Poder Executivo autorizado a processar a anulação parcial de dotações orçamentárias de emendas parlamentares ao Orçamento Geral do Estado no corrente exercício, conforme discriminado a seguir: R$ 1,00 ELEMENTO VALOR A N° DA UNIDADE ORÇAMENTÁRIA FT - P/A
 
 EMENDA

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.810, de 17 de abril de 2019
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.810, DE 17 DE ABRIL DE 2019.
 
 DISPÕE sobre a permissão da circulação nas faixas exclusivas do transporte público individual, denominada FAIXA AZUL, dos veículos, tipo táxi, dos municípios que integram a Região Metropolitana de Manaus, e dá outras providências.
@@ -30,5 +28,3 @@ DECRETA:
 **Art. 3.º** Fica garantida a não aplicação de multa pelos agentes de trânsito da cidade de Manaus aos táxis dos Municípios integrantes da Região Metropolitana, que atuam na modalidade interestadual.
 
 **Art. 4.º** Esta Lei entra em vigor 60 (sessenta) dias após a data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444 www.ale.am.gov.br

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.309, de 17 de dezembro de 2015
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 4309 de 18/01/2016
 
 DISPÕE sobre a obrigatoriedade do fornecimento de certidão aos usuários dos serviços públicos de saúde quando não atendidos pela rede assistencial pública do Sistema Estadual de Saúde.
@@ -24,5 +22,3 @@ DISPÕE sobre a obrigatoriedade do fornecimento de certidão aos usuários dos s
 **Parágrafo único.** VETADO.
 
 **Art. 2.º** Esta Lei entra em vigor 60 (sessenta) dias após a data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

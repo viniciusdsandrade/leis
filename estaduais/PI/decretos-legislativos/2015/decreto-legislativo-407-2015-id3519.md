@@ -15,8 +15,6 @@ baixado_em: 2026-10-15
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DO PIAUÍ ASSEMBLEIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 407 DE 12 DE MAIO DE 2015 Dispõe sobre a aprovação do nome de José Itamar Guimarães Silva, para compor o Colendo Conselho Estadual de Cultura.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUI Faço saber que o Poder Legislativo, na conformidade do disposto na Lei n° 4.668, de 3 de janeiro de 1994, e nos termos do art. 230, ibi, da Constituição Estadual, combinado com o art. 27, V e art. 221, do Regimento Interno da Assembleia Legislativa do Estado do Piauí, aprovou e eu, promulgo o seguinte

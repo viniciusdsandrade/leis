@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.718, de 12 de dezembro de 2018
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.718, DE 12 DE DEZEMBRO DE 2018.
 
 ALTERA o § 5.º do artigo 1.º da Lei n. 3.691, de 21 de dezembro de 2011.
@@ -28,5 +26,3 @@ DECRETA:
 **§5.º** É permitida a nomeação, excepcionalmente, de servidor efetivo aprovado para cargo destinado ao interior do Estado a cargo comissionado ou exercício de função de confiança na Capital ou em qualquer outra unidade do Poder Judiciário, a critério da Presidência do Tribunal de Justiça, por conveniência e/ou oportunidade, condicionado à preservação dos princípios constitucionais administrativos e mediante aprovação no estágio probatório. [...]”
 
 **Art. 2.º** Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444 www.ale.am.gov.br

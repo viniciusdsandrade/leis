@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 330, de 20 de abril de 2016
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI PROMULGADA Nº 330 de 20/04/2016
 
 DETERMINA a obrigatoriedade de tratamento acústico para o funcionamento dos estabelecimentos que especifica.
@@ -38,5 +36,3 @@ LEI PROMULGADA:
 **Art. 4.º** O Poder Executivo baixará os Atos que se fizerem necessários à regulamentação da presente lei, inclusive quanto à forma de fiscalização da mesma, sendo que as despesas decorrentes da execução da presente Lei correrão por conta das dotações orçamentárias próprias, suplementadas se necessário.
 
 **Art. 5.º** Esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.822, de 27 de março de 2024
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.822, DE 27 DE MARÇO DE 2024.
 
 DISPÕE sobre diretrizes para a criação do Cadastro Estadual de Informações para o Combate à Violência contra a Mulher.
@@ -42,5 +40,3 @@ IV – endereço do agente.
 **Art. 4º** Esta Lei poderá ser regulamentada pelo Poder Executivo.
 
 **Art. 5º** Esta Lei entra em vigor após decorridos 90 (noventa) dias da data de sua publicação oficial.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 138 Disponibilização: 29/07/2024 Publicação: 26/07/2024
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.837, DE 26 DE JULHO DE 2024.
 
 Estabelece critérios para a concessão de incentivos fiscais e concessão de terrenos públicos para empresas do setor agroindustrial, com o objetivo de promover a livre iniciativa, o desenvolvimento dos municípios e a redução das desigualdades sociais e regionais, e dá outras providências.
@@ -43,12 +41,4 @@ Palácio do Governo do Estado de Rondônia, em 26 de julho de 2024, 136° da Rep
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
-Lei N° 5.837, DE 26 DE JULHO DE 2024. (0051173037) SEI 0005.003841/2024-12 / pg. 1
-
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 26/07/2024, às 15:28, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0051173037 e o código CRC 23EAC300.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.003841/2024-12 SEI nº 0051173037
-
-Lei N° 5.837, DE 26 DE JULHO DE 2024. (0051173037) SEI 0005.003841/2024-12 / pg. 2

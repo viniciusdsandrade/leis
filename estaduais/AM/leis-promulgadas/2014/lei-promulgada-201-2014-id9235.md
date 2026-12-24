@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 201, de 01 de julho de 2014
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI PROMULGADA Nº 201 de 01/07/2014
 
 DISPÕE sobre o direito a licença paternidade nos moldes da licença maternidade, nos casos de falecimento da mãe, em decorrência de complicações no parto ou nos casos de invalidez permanente ou temporária da genitora, declarada por junta médica no âmbito do Estado Amazonas e dá outras providências.
@@ -30,5 +28,3 @@ LEI PROMULGADA:
 **§2.º** O período da licença será de 180 (cento e oitenta) dias, debitando, se for o caso, o número de dias decorrido do nascimento até a data do óbito da genitora ou da invalidez.
 
 **Art. 2.º** Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

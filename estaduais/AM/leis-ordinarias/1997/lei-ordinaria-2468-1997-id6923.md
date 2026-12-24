@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.468, de 23 de outubro de 1997
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2468 de 23/10/1997
 
 CRIA o Conselho Estadual de Acompanhamento e Controle Social do Fundo de Manutenção e Desenvolvimento do Ensino Fundamental e de Valorização do Magistério e dá outras providências.
@@ -58,5 +56,3 @@ III - examinar os registros contábeis e os demonstrativos gerenciais mensais at
 **Art. 4º** - As reuniões ordinárias do Conselho serão realizadas mensalmente, podendo haver convocação extraordinária, através de comunicação escrita de qualquer de seus membros ou pelo governador.
 
 **Art. 5º** - Revogadas as disposições em contrário, esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

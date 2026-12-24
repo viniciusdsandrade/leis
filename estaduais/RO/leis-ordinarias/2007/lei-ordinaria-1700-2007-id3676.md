@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.700, de 09 de janeiro de 2007
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEIN°1700 .DE 9 DE JANEIRO DE 2007.
 
 Declara de utilidade pública o Centro de Assistência e Desenvolvimento Integral - CADI, em Ji-Paraná.

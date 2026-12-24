@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 222 Disponibilização: 25/11/2025 Publicação: 25/11/2025
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI N° 6.261, DE 24 DE NOVEMBRO DE 2025.
 
 Institui o Dia do Mecânico no Calendário Oficial do Estado de Rondônia.
@@ -32,9 +30,3 @@ Rondônia, 24 de novembro de 2025; 204° da Independência e 137° da República
 RADUAN MIGUEL FILHO Governador em exercício
 
 Documento assinado eletronicamente por Raduan Miguel Filho, Governador em Exercício, em 25/11/2025, às 16:49, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0066363923 e o código CRC 5ED56FBB.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.007383/2025-63 SEI nº 0066363923
-
-Lei N° 6.261, DE 24 DE NOVEMBRO DE 2025. (0066363923) SEI 0005.007383/2025-63 / pg. 1

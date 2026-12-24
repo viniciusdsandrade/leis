@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.132, de 26 de novembro de 2002
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 1132 ,DE 26 DE NOVEMBRO DE 2002.
 
 Revoga a Lei n° 1104, de 6 de agosto de 2002.

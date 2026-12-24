@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.135, de 10 de março de 2020
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.135, DE 10 DE MARÇO DE 2020.
 
 DISPÕE sobre a criação da Semana Laranja - Semana Estadual de Conscientização sobre Transtorno de Déficit de Atenção com Hiperatividade (TDAH).
@@ -36,5 +34,3 @@ II – orientar a respeito do diagnóstico e do tratamento adequado.
 **Art. 4.º** O Poder Executivo regulamentará esta Lei no que couber.
 
 **Art. 5.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

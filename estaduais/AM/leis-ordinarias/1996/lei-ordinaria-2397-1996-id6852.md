@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.397, de 29 de maio de 1996
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2397 de 29/05/1996
 
 AUTORIZA o Poder Executivo a firmar Acordo de Parcelamento de Dívida com a Caixa Econômica Federal relativo à dívida junto ao Fundo de Garantia do Tempo de Serviço e dá outras providências. (Reproduzida no D.Of. nº 28.450 de 31.05.96).
@@ -28,5 +26,3 @@ AUTORIZA o Poder Executivo a firmar Acordo de Parcelamento de Dívida com a Caix
 **Art. 4º** - Revogam-se as disposições em contrário.
 
 **Art. 5º** - Esta Lei entrará em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

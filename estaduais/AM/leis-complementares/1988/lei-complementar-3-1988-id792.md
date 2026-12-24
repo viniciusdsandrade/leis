@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 3, de 20 de junho de 1988
 
-PODER LEGISLATIVO
-
 LEI COMPLEMENTAR Nº 3/1988 de 20/06/1988
 
 Ementa: Altera dispositivo da Lei Complementar nº 02, de 01 de fevereiro de 1983, e dá outras providências.

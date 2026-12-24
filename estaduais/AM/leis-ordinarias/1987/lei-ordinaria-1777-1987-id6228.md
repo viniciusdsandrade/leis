@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.777, de 09 de janeiro de 1987
 
-PODER LEGISLATIVO
-
 LEI Nº 1777 de 09/01/1987
 
 INTRODUZ alterações a Lei nº 1402, de 29 de julho de 1980, que cria o Fundo Estadual da Previdência do Parlamentar do Amazonas-FEPPAM. (RETIFICAÇÃO D.Of. nº 26.165 de 27.01.87)

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.172, de 23 de abril de 2020
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 5.172, DE 23 DE ABRIL DE 2020.
 
 SUSPENDE os prazos de validade dos concursos públicos já homologados, durante o período de calamidade pública, em decorrência do surto de coronavírus - COVID- 19.
@@ -28,5 +26,3 @@ DECRETA:
 **Parágrafo único.** Os prazos terão continuidade na sua contagem após o encerramento do estado de calamidade pública decretado pelo Estado do Amazonas.
 
 **Art. 2º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

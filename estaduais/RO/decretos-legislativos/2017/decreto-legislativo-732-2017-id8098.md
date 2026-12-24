@@ -14,8 +14,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 732, de 23 de outubro de 2017
 
-Assembleia Legislativa do Estado de Rondônia
-
 DECRETO LEGISLATIVO N° 732, DE 23 DE OUTUBRO DE 2017.
 
 Concede a Medalha do Mérito Legislativo ao Senhor Vitor José Furini.

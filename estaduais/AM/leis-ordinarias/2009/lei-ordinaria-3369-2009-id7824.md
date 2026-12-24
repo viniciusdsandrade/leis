@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.369, de 16 de abril de 2009
 
-PODER LEGISLATIVO
-
 LEI Nº 3369 de 16/04/2009
 
 DISPÕE sobre a criação dos cargos de provimento efetivo que especifica, no Quadro de Pessoal da Secretaria de Estado de Saúde, e dá outras providências.

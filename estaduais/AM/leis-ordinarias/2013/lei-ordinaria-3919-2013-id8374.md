@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.919, de 01 de agosto de 2013
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3919 de 01/08/2013
 
 DISPÕE sobre a obrigatoriedade das concessionárias e permissionárias de serviços públicos a prestarem informações a respeito da interrupção no fornecimento de seus serviços prestados dentro do Estado do Amazonas.
@@ -38,5 +36,3 @@ III - exposição de motivos que ocasionaram a interrupção, bem como as provid
 **Art. 4º** - Caberá ao PROCON/AM (Programa de Proteção e Orientação ao Consumidor do Estado do Amazonas) a fiscalização para o cumprimento das disposições e a aplicação da penalidade de multa prevista no artigo anterior.
 
 **Art. 5º** - Esta lei entrará em vigor na data de sua publicação, revogando todas as disposições contrárias.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

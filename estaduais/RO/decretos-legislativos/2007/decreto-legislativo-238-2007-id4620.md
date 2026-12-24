@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 238, de 17 de dezembro de 2007
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 238, DE 17 DE DEZEMBRO DE 2007.
 
 Concede Título Honorífico de Honra ao Mérito ào Senhor Fernando José Soares Pinto.

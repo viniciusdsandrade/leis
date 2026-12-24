@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 109 Disponibilização: 17/06/2024 Publicação: 17/06/2024
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.797, DE 17 DE JUNHO DE 2024. Autoriza o Poder Executivo a abrir crédito adicional suplementar por excesso de arrecadação, em favor da unidade orçamentária Secretaria de Estado de Finanças - Sefin e crédito adicional suplementar por anulação, em favor da unidade orçamentária Secretaria de Estado da Juventude, Cultura, Esporte e Lazer - Sejucel, até o valor de R$ 3.135.549,29.
 
 O VICE-GOVERNADOR, no exercício do cargo de GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -64,7 +62,3 @@ SECRETARIA DE ESTADO DA JUVENTUDE, CULTURA, 3.135.549,29 ESPORTE E LAZER - SEJUC
 IMPLEMENTAR O DESENVOLVIMENTO DO 32.001.27.811.2094.1064 339032 1.711.0 3.000.000,00 DESPORTO DE RENDIMENTO - PRODER
 
 Documento assinado eletronicamente por Sérgio Gonçalves da Silva, Vice Governador, em 17/06/2024, às 14:03, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0049786767 e o código CRC 53165F93.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.003032/2024-45 SEI nº 0049786767

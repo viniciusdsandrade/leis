@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 3.059, de 15 de maio de 2013
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEIN. 3.059 ,DEl5 DE MAIO DE 2013.
 
 Declara utilidade pública a Associação Beneficente Madeira Mamoré - ASBMM, com sede no Município Guajará-Mirim.

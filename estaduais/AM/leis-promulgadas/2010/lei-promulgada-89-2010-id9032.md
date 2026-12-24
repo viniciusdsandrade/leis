@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 89, de 22 de outubro de 2010
 
-PODER LEGISLATIVO
-
 LEI PROMULGADA Nº 89 de 22/10/2010
 
 ALTERA as disposições sobre a jornada básica dos servidores da Procuradoria Geral de Justiça do Estado do Amazonas, bem como altera o horário de expediente.

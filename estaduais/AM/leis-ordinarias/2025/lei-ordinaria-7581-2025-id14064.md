@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.581, de 11 de junho de 2025
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.581, DE 11 DE JUNHO DE 2025. ALTERA, na forma que especifica, a Lei nº 3.072, de 19 de julho 2006, que “Estabelece períodos para a realização de concursos ou processos seletivos destinados a provimento de cargos públicos e de exames vestibulares no âmbito do Estado do Amazonas e dá outras providências.”.
 
 A ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
@@ -46,5 +44,3 @@ II – cópia da Certidão de Batismo.” (NR)
 **Art. 3º** VETADO.
 
 **Art. 4º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

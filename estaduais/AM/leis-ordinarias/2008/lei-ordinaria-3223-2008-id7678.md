@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.223, de 16 de janeiro de 2008
 
-PODER LEGISLATIVO
-
 LEI Nº 3223 de 16/01/2008
 
 DISPÕE sobre a criação da UNIDADE GESTORA DO PROGRAMA DE DESENVOLVIMENTO E INTEGRAÇÃO DA REGIÃO SUL DA CIDADE DE MANAUS - UGPSUL e estabelecendo outras providências. (Reproduzida no Diário Oficial nº 31.271 de 25/01/2008)

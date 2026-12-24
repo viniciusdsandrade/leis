@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.012, de 12 de dezembro de 2005
 
-PODER LEGISLATIVO
-
 LEI Nº 3012 de 12/12/2005
 
 DISPÕE sobre a estrutura organizacional da Fundação Televisão e Rádio Cultura do Amazonas – FUNTEC, e dá outras providências. (Texto Consolidado públicado no D.Of. nº 31.667 de 04.09.09)

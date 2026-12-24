@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 734, de 19 de dezembro de 2019
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 RESOLUÇÃO LEGISLATIVA N. 734, DE 18 DE DEZEMBRO DE 2019.
 
 DISPÕE sobre o uso do nome social por pessoas travestis e transexuais no âmbito da Assembleia Legislativa do Estado do Amazonas.
@@ -40,5 +38,3 @@ RESOLUÇÃO LEGISLATIVA:
 **Art. 6.º** Todos os setores da Assembleia Legislativa do Estado do Amazonas promoverão, no prazo de 60 (sessenta) dias, as adaptações necessárias para a aplicação do disposto nesta Resolução.
 
 **Art. 7.º** Esta Resolução Legislativa entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

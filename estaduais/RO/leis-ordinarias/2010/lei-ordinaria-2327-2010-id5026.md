@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 2.327, de 14 de julho de 2010
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 2327, DE 14 DE JULHO DE 2010.
 
 Cria no âmbito do Estado de Rondônia o Dia Estadual da Criança Desaparecida.

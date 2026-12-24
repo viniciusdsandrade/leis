@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.706, de 26 de dezembro de 2001
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2706 de 26/12/2001
 
 DISPÕE sobre a desvinculação do Estado do Amazonas do Programa de Formação do Patrimônio do Servidor Público - PASEP.
@@ -30,5 +28,3 @@ DECRETA:
 **Art. 3.º** As sociedades de economia mista e as empresas públicas controladas pelo Estado, continuarão a contribuir para o Programa de Integração Social – PIS, na forma da legislação específica.
 
 **Art. 4.º** Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário, em especial a Lei nº 1.018, de 13 de julho de 1971.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

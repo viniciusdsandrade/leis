@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.799, de 29 de outubro de 1987
 
-PODER LEGISLATIVO
-
 LEI Nº 1799 de 29/10/1987
 
 AUTORIZA o Poder Executivo a recriar a Loteria do Estado do Amazonas e dá outras providências. (Lei nº 1.834/A, D.Of. nº 26.394 de 30.12.87 - Altera os art. 1º e 3º desta Lei). (REPRODUZIDO no D.Of. nº 26.366 de 2011.87).

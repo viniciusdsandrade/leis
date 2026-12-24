@@ -41,7 +41,7 @@ d) técnicas especializadas necessárias à implantação de órgãos, entidades
 
 e) técnicas especializadas de tecnologia da informação, comunicação e revisão dos processos de trabalho, não alcançadas pela alínea "d' e que não se caracterizem como atividades permanentes do Orgão ou Entidade, especialmente, as que envolvam repasse de conhecimento; e
 
-f) didático-pedagógicas nas escolas de governo; https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=9649353&infr.…. 1/4
+f) didático-pedagógicas nas escolas de governo;
 
 IV - realização de recenseamentos;
 
@@ -81,7 +81,7 @@ I - no caso do inciso I do caput do artigo 2° desta Lei, pelo prazo necessário
 
 II - nos casos do inciso II, das alíneas "c" e "+' do inciso III e do inciso IV do artigo 2° desta Lei, desde que o prazo total não exceda a 3 (três) anos;
 
-III - nos casos incisos V, VI e VII do artigo 2° desta Lei, desde que o prazo total não exceda a 4 (quatro) anos; e https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=9649353&infr... 214
+III - nos casos incisos V, VI e VII do artigo 2° desta Lei, desde que o prazo total não exceda a 4 (quatro) anos; e 214
 
 IV - nos casos das alíneas "a", "b", "d" e "e" do inciso III do artigo 2° desta Lei, desde que o prazo total não exceda a 6 (seis) anos.
 
@@ -115,7 +115,7 @@ III - ser novamente contratado, com fundamento nesta Lei, antes de decorridos 24
 
 I - pelo término do prazo contratual;
 
-II - por iniciativa do contratado; https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=9649353&infr... 3/4
+II - por iniciativa do contratado;
 
 III - pelo fim da causa excepcional que justificou a contratação; e
 
@@ -133,4 +133,4 @@ IV - quando o contrato for considerado nulo.
 
 **Art. 15.** Revoga-se a Lei Estadual n° 1.184, de 27 de março de 2003, e suas alterações.
 
-**Art. 16.** Esta Lei entra em vigor na data de sua publicação. Palácio do Governo do Estado de Rondônia, em 22 de outubro de 2019, 131° da República. MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em sei! 23/10/2019, às 13:08, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e assinatura seus §§ 1° e 2º, do Decreto n° 21.794, de 5 Abril de 2017. eletrônica A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 8503515 e o código CRC 365889A4. Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0024.350528/2019-77 SEl n° 8503515 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=9649353&infr.…. 4/4
+**Art. 16.** Esta Lei entra em vigor na data de sua publicação. Palácio do Governo do Estado de Rondônia, em 22 de outubro de 2019, 131° da República. MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em sei! 23/10/2019, às 13:08, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e assinatura seus §§ 1° e 2º, do Decreto n° 21.794, de 5 Abril de 2017. eletrônica  Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0024.350528/2019-77 SEl n° 8503515

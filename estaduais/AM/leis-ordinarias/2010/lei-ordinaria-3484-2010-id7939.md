@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.484, de 22 de fevereiro de 2010
 
-PODER LEGISLATIVO
-
 LEI Nº 3484 de 22/02/2010
 
 ALTERA, na forma que especifica a Lei n° 2.814, de 21 de julho de 2003, que “ESTABELECE critérios para evolução na carreira dos Praças da Polícia Militar do Estado do Amazonas, e dá outras providências”. REVOGADA PELA LEI N. 4.044, D.O.E. N. 32.819 DE 09.06.14.

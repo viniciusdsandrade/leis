@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 158, de 12 de julho de 2013
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI PROMULGADA Nº 158 de 12/07/2013
 
 DISPÕE sobre a obrigatoriedade do uso de elevadores em edificações de uso hospitalar.
@@ -34,5 +32,3 @@ II - uma Comissão Interna de Infecção Hospitalar que fiscalize a aplicação 
 **Art. 3.º** A inobservância ou o descumprimento das normas aprovadas por esta Lei sujeitará o infrator ao processo e às penalidades previstas na Lei n. 6.437, de 20 de agosto de 1977, ou outra que a substitua com o encaminhamento dos casos ou ocorrência ao Ministério Público e órgãos de defesa do consumidor para a aplicação da legislação pertinente.
 
 **Art. 4.º** Esta Lei entrará em vigor 120 dias a partir da data de sua publicação, revogadas as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

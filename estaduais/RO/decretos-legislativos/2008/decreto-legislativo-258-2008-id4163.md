@@ -15,8 +15,6 @@ baixado_em: 2026-10-15
 
 •T
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 258, DE 28 DE MAIO DE 2008.
 
 Concede a Medalha do Mérito Legislativo ao Senhor 3° Sargento PM Paulo Sergio da Silva.

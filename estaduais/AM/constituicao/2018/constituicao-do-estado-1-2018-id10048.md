@@ -14,8 +14,6 @@ limitacao_compilacao: "Edição compilada até EC 137/2024; há EC 144/2026 no a
 ---
 # Constituição do Estado nº 1, de 05 de outubro de 1989
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 CONSTITUIÇÃO DO ESTADO DO AMAZONAS Texto constitucional promulgado em 5 de outubro de 1989, compilado até a Emenda Constitucional nº 137, de 2024.
 
 10ª edição MANAUS 2024
@@ -119,8 +117,6 @@ Seção II .....................................................................
 ##### Seção I Disposição Geral .............................................. 217
 
 ##### Seção II Da Habitação .................................................. 217
-
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 
 CONSTITUIÇÃO DO ESTADO DO AMAZONAS
 

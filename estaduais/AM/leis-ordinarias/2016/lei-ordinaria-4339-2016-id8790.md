@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.339, de 24 de maio de 2016
 
-PODER LEGISLATIVO
-
 LEI Nº 4339 de 02/06/2016
 
 INSTITUI o Programa de Aposentadoria Incentivada para Membros e Servidores da Defensoria Pública do Estado do Amazonas.

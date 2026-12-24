@@ -16,8 +16,6 @@ baixado_em: 2026-10-15
 
 Autor'J:/ a2:.~!:&y!J:ILJS;~~ 0:0. n°.).50
 
-Assembleia Legislativa do Estado de Rondônia
-
 DECRETO LEGISLATIVO N° 718,13 DE SETEMBRO DE 2017.
 
 Concede a Medalha do Mérito Legislativo ao Senhor André Luis Sousa Campos de Oliveira.

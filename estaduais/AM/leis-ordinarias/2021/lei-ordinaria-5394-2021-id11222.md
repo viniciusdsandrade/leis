@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.394, de 24 de fevereiro de 2021
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.394, DE 24 DE FEVEREIRO DE 2021.
 
 ASSEGURA às pessoas a partir de 60 anos de idade e àquelas com deficiência a escolha do local de atendimento nos serviços de saúde do Estado, conforme os critérios que especifica.
@@ -35,5 +33,3 @@ III – excepcionalmente, maior facilidade de acesso ou maior proximidade com a 
 **Art. 2.º** Para fins desta Lei, os serviços de saúde referidos no art. 1.º compreendem todas as unidades de saúde estadual.
 
 **Art. 3.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

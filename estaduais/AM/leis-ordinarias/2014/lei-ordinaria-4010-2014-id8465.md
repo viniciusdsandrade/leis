@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.010, de 20 de março de 2014
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 4010 de 20/03/2014
 
 FIXA os subsídios dos membros do Ministério Público do Estado do Amazonas.
@@ -36,5 +34,3 @@ CARGOS VALOR Procurador-Geral de Justiça e Procurador de Justiça R$26.589,68 P
 TABELA DE SUBSÍDIOS - a partir de Março/2014 (LC n. 137/2014)
 
 CARGOS VALOR Procurador-Geral de Justiça e Procurador de Justiça R$26.589,68 Promotor de Justiça de Entrância Final R$25.260,20 Promotor de Justiça de Entrância Inicial e Promotor de Justiça Substituto R$23.997,19
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

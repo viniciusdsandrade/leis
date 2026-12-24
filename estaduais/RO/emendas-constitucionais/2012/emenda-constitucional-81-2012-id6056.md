@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Emenda Constitucional nº 81, de 13 de dezembro de 2012
 
-Assembleia Legislativa do Estado de Rondônia.
-
 EMENDA CONSTITUCIONAL N° 081/2012
 
 Acrescenta dispositivo na Constituição Estadual.

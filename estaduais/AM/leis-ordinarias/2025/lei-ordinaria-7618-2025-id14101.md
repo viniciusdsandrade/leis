@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.618, de 02 de julho de 2025
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.618, DE 2 DE JULHO DE 2025.
 
 INSTITUI o Dia Estadual do Cardiologista Pediátrico.
@@ -38,5 +36,3 @@ IV – incentivar a formação, capacitação e valorização dos cardiologistas
 **Art. 3º** As entidades públicas e privadas poderão, na data instituída por esta Lei, promover ações relacionadas à saúde cardiovascular infantil, como mutirões de atendimento, orientações e atividades de conscientização.
 
 **Art. 4º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 552, de 12 de julho de 2013
 
-PODER LEGISLATIVO
-
 RESOLUÇÃO LEGISLATIVA Nº 552/2013 de 12/07/2013
 
 Ementa: DISPÕE sobre o acréscimo do inciso XXI ao artigo 27 do Regimento Interno da Assembleia Legislativa do Estado do Amazonas, criando a Comissão de Revisão Territorial dos Municípios do Estado do Amazonas no âmbito deste Poder Legislativo.

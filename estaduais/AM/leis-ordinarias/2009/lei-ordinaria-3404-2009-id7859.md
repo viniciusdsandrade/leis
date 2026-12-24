@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.404, de 07 de julho de 2009
 
-PODER LEGISLATIVO
-
 LEI Nº 3404 de 07/07/2009
 
 INSTITUI a prestação voluntária de serviços administrativos e de serviços auxiliares na Polícia Militar do Estado do Amazonas e dá outras providências.

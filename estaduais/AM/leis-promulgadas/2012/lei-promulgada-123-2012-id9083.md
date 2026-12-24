@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 123, de 28 de setembro de 2012
 
-PODER LEGISLATIVO
-
 LEI PROMULGADA Nº 123 de 28/09/2012
 
 INSTITUI o PEE, Programa Educação Empreendedora nas escolas públicas estaduais do Estado do Amazonas.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 2.068, de 23 de abril de 2009
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 2068 . DE 23 DE ABRIL DE 2009.
 
 Proíbe a utilização de animais em espetáculos circenses ou de qualquer natureza, salvo em exceções previstas nesta Lei, bem como a entrada no Estado de Rondônia de companhia circense ou similar estrangeira, caso tenha animais incluídos em suas apresentações.

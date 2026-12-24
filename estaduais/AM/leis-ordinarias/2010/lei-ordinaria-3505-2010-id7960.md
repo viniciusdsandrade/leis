@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.505, de 13 de maio de 2010
 
-PODER LEGISLATIVO
-
 LEI Nº 3505 de 13/05/2010
 
 FIXA a remuneração dos Procuradores Autárquicos das entidades que compõem a Administração Indireta do Poder Executivo, e dá outras providências. (De autoria do Poder Executivo)

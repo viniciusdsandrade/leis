@@ -13,10 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 59, de 13 de julho de 1992
 
-GOVERNO DO ESTADO DE RONDÔNIA
-
-GOVERNADORIA
-
 LEI COMPLEMENTAR NQ 59 , DE 13 DE JULHO DE 1992.
 
 Cria o Fundo Estadual de Saú

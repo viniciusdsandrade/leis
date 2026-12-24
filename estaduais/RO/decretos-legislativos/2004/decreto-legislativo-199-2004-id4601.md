@@ -15,8 +15,6 @@ baixado_em: 2026-10-15
 
 ...•
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 199, DE 08 DE OUTUBRO DE 2004.
 
 Concede o título honorífico de Honra ao Mérito ao Embaixador José Maurício Bustani.

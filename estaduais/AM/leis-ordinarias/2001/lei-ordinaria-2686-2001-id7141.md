@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.686, de 18 de outubro de 2001
 
-PODER LEGISLATIVO
-
 LEI Nº 2686 de 18/10/2001
 
 DISPÕE sobre a criação da Campanha Anual de Combate à Violência e Exportação Contra Crianças e Adolescentes no Estado do Amazonas.

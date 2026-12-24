@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 92, de 26 de outubro de 2010
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI PROMULGADA Nº 92 de 26/10/2010
 
 DISPÕE sobre a isenção de taxas recolhidas pelo ECAD para as associações, fundações ou instituições filantrópicas e para as oficialmente declaradas de Utilidade Pública Estadual.
@@ -26,5 +24,3 @@ LEI PROMULGADA:
 **Art. 1º** - As associações, fundações ou instituições filantrópicas e as oficialmente declaradas de Utilidade Pública Estadual, sem fins lucrativos, em todos os eventos que realizarem com a finalidade de angariar renda destinada à manutenção, funcionamento e melhoramento de suas instalações e desenvolvimento de suas atividades, segundo as finalidades dispostas em seus estatutos e atos constitutivos, excluídas as empresas com fins lucrativos que destinam parte de seus lucros às referidas instituições, ficam isentas de recolher as taxas de retribuição autoral arrecadas pelo Escritório Central de Arrecadação e Distribuição (ECAD).
 
 **Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogando-se as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

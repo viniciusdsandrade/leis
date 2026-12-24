@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 252 Disponibilização: 27/12/2021 Publicação: 23/12/2021
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.228, DE 23 DE DEZEMBRO DE 2021.
 
 Altera e acresce dispositivos à Lei n° 728, de 14 de julho de 1997.
@@ -45,8 +43,6 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa de
 
 **§ 2°** A movimentação de gás natural em instalações internas e gasodutos de transferência de uso exclusivo de um único agente econômico ou grupo societário não se enquadra como serviço de
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25544133&in… 1/2
-
 **§ 3°** O transporte, distribuição e comercialização de gás natural por modais alternativos ao dutoviário, sejam por meio rodoviário, ferroviário e aquaviário, não se caracterizam como serviço de
 
 **Art. 4°** Esta Lei entra em vigor na data de sua publicação.
@@ -56,9 +52,3 @@ Palácio do Governo do Estado de Rondônia, em 23 de dezembro de 2021, 134° da 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 23/12/2021, às 16:32, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0023037602 e o código CRC 32464923.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0041.437324/2021-56 SEI nº 0023037602
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25544133&in… 2/2

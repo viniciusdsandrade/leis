@@ -27,9 +27,9 @@ Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei Co
 
 **Art. 3°.** Esta Lei Complementar entra em vigor na data da sua publicação.
 
-sei! a Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 15/07/2019, às 16:07, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e eletrônica seus §§ 1º e 2º, do Decreto n° 21.794, de 5 Abril de 2017. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=7792751&infr... 1/2
+sei! a Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 15/07/2019, às 16:07, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e eletrônica seus §§ 1º e 2º, do Decreto n° 21.794, de 5 Abril de 2017.
 
-A autenticidade deste documento pode ser conferida no site portal do SEL, informando o código verificador 6833879 e o código CRC 55BB62FE. Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo n° 0005.290512/2019-26 SEl n° 6833879 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=7792751&infr... 212
+Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo n° 0005.290512/2019-26 SEl n° 6833879 212
 
 DIARIC diof.ro.gov.br Atos do executivo OFICIAL imprensaoficial@diof.ro.gov.br Estado de Rondônia Página - 1 Edição 128 - 15 de julho de 2019 - Porto Velho/RO
 
@@ -47,4 +47,4 @@ Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei Co
 
 **Art. 3°.** Esta Lei Complementar entra em vigor na data da sua publicação.
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 15/07/2019, às 16:07, conforme horário oficia de Brasília, com fundamento no artigo 18 caput e seus $$ 1° e 2°, do Decreto n° 21.794, de 5 Abril de 2017. A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 6833879 e o código CRC 55BB62FE. Diário Oficial do Estado de Rondônia - Edição 128 - 15 de julho de 2019 - Porto Velho/RO Autenticidade pode ser verificada em: http://spe.sistemas.ro.gov.br/Diario/Autenticar/2214 Diário assinado eletronicamente por Gilson Barbosa, Diretor, em 15/07/2019, às 10:06
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 15/07/2019, às 16:07, conforme horário oficia de Brasília, com fundamento no artigo 18 caput e seus $$ 1° e 2°, do Decreto n° 21.794, de 5 Abril de 2017.  Diário Oficial do Estado de Rondônia - Edição 128 - 15 de julho de 2019 - Porto Velho/RO Autenticidade pode ser verificada em: http://spe.sistemas.ro.gov.br/Diario/Autenticar/2214 Diário assinado eletronicamente por Gilson Barbosa, Diretor, em 15/07/2019, às 10:06

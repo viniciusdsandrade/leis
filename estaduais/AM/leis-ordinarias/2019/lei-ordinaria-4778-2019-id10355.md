@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.778, de 18 de janeiro de 2019
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.778, DE 18 DE JANEIRO DE 2019.
 
 DISPÕE sobre a concessão de “Selo Verde” às empresas cujos produtos sejam acondicionados em recipientes plásticos, e dá outras providências.
@@ -30,5 +28,3 @@ D E C R E T A:
 **Art. 3.º** É prerrogativa da empresa que atender os requisitos previstos nesta Lei, fazer uso publicitário do Título “Selo Verde” que lhe for conferido.
 
 **Art. 4.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444 www.ale.am.gov.br

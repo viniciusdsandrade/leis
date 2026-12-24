@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 79 Disponibilização: 29/04/2022 Publicação: 29/04/2022
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.338, DE 28 DE ABRIL DE 2022.
 
 Autoriza o Poder Executivo a abrir Crédito Adicional Especial por Anulação, até o valor de R$ 29.450.333,00 e cria Ação, em favor da Unidade Orçamentária Secretaria de Estado de Obras e Serviços Públicos - SEOSP.
@@ -41,19 +39,13 @@ MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 CRÉDITO POR ANULAÇÃO REDUZ
 
-Código Especificação Despesa Fonte Valor
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_visualizar&acao\_origem=protocolo\_pesquisa\_rapida&id\_documento=284848… 1/4
-
-de Recurso DEPARTAMENTO ESTADUAL DE ESTRADAS DE 29.450.333,00 RODAGEM E TRANSPORTES - DER DESENVOLVIMENTO DO 11.025.17.512.2130.1497 339014 0100 250.000,00 PAC 1 E 2 339039 0100 55.112,00 339039 0216 500.000,00 449051 0100 7.200.000,00 449051 0216 14.500.000,00 449051 1100 6.145.221,00 339039 1100 800.000,00 TOTAL R$ 29.450.333,00
+Código Especificação Despesa Fonte Valor de Recurso DEPARTAMENTO ESTADUAL DE ESTRADAS DE 29.450.333,00 RODAGEM E TRANSPORTES - DER DESENVOLVIMENTO DO 11.025.17.512.2130.1497 339014 0100 250.000,00 PAC 1 E 2 339039 0100 55.112,00 339039 0216 500.000,00 449051 0100 7.200.000,00 449051 0216 14.500.000,00 449051 1100 6.145.221,00 339039 1100 800.000,00 TOTAL R$ 29.450.333,00
 
 ## ANEXO II
 
 CRÉDITO ADICIONAL ESPECIAL POR ANULAÇÃO SUPLEMENTA
 
 Fonte Código Especificação Despesa de Valor Recurso SECRETARIA DE ESTADO DE OBRAS E 29.450.333,00 SERVIÇOS PÚBLICOS - SEOSP DESENVOLVIMENTO DO 27.001.17.512.2130.1497 339014 0100 250.000,00 PAC 1 E 2 339039 0100 55.112,00 339039 0216 500.000,00 339039 1100 800.000,00 449051 0100 7.200.000,00 449051 0216 14.500.000,00 449051 1100 6.145.221,00 TOTAL R$ 29.450.333,00
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_visualizar&acao\_origem=protocolo\_pesquisa\_rapida&id\_documento=284848… 2/4
 
 ## ANEXO III
 
@@ -89,12 +81,4 @@ Vinculação ao PDES: Diretrizes: Bem estar social (02). Programa: Saneamento (0
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 29/04/2022, às 10:49, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0028403347 e o código CRC 49F1B71D.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.047436/2022-89 SEI nº 0028403347
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_visualizar&acao\_origem=protocolo\_pesquisa\_rapida&id\_documento=284848… 3/4
-
 Criado por 50913824291, versão 5 por 49755811249 em 28/04/2022 16:13:23.
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_visualizar&acao\_origem=protocolo\_pesquisa\_rapida&id\_documento=284848… 4/4

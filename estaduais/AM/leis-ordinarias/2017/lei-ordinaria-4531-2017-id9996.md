@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.531, de 28 de dezembro de 2017
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.531, DE 28 DE DEZEMBRO DE 2017.
 
 ALTERA o Plano Plurianual para o período 2016-2019.
@@ -30,5 +28,3 @@ Anexo I, na forma anexa a esta Lei, de acordo com as Orientações Estratégicas
 **Art. 2.º** A inclusão, exclusão e alteração de programas e ações, bem como de seus respectivos atributos, tem como finalidade ajustá-los às circunstâncias e à reavaliação da realidade social, econômica e financeira do Estado e, também, ao processo gradual de reestruturação do gasto público, em cumprimento à Lei Complementar n. 101, de 4 de maio de 2000 (Lei de Responsabilidade Fiscal).
 
 **Art. 3.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444 www.ale.am.gov.br

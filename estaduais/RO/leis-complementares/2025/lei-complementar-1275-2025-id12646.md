@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 81 Disponibilização: 30/04/2025 Publicação: 30/04/2025
 
-GOVERNADORIA - CASA CIVIL
-
 LEI COMPLEMENTAR N° 1.275, DE 30 DE ABRIL DE 2025. Dispõe sobre a concessão de reajuste de vencimento básico aos Técnicos Educacionais e Analistas Educacionais e altera dispositivos da
 
 Lei Complementar n° 680, de 7 de setembro de 2012.
@@ -48,7 +46,3 @@ Quadro Demonstrativo de Classes e Referências da Carreira dos Analistas Educaci
 ” (NR)
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 30/04/2025, às 16:08, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0059750678 e o código CRC 4FBEACF1.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0029.023382/2023-26 SEI nº 0059750678

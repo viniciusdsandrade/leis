@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 155, de 12 de julho de 2013
 
-PODER LEGISLATIVO
-
 LEI PROMULGADA Nº 155 de 12/07/2013
 
 DISPÕE sobre a responsabilidade de as indústrias farmacêuticas e de as empresas de distribuição de medicamentos darem destinação adequada a medicamentos com prazos de validade vencidos e adota outras providências.

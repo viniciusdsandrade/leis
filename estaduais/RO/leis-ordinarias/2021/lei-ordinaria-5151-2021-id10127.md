@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 224 Disponibilização: 12/11/2021 Publicação: 12/11/2021
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.151, DE 12 DE NOVEMBRO DE 2021. Autoriza o Poder Executivo a abrir Crédito Adicional Especial por Anulação, até o valor de R$ 2.694.724,60, e cria Ação, em favor da Unidade Orçamentária Recursos Sob a Supervisão da SEFIN - RS-SEFIN.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -38,8 +36,6 @@ MARCOS JOSÉ ROCHA DOS SANTOS Governador
 CRÉDITO POR ANULAÇÃO REDUZ
 
 14.002.28.843.0000.0128 PAGAMENTO DA DÍVIDA 329021 0100 598.863,19 FUNDADA
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=24433476&in… 1/3
 
 469071 0100 2.093.261,41 TOTAL R$ 2.694.724,60
 
@@ -74,11 +70,3 @@ Forma de implementação: Direta.
 Esfera: Fiscal.
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 12/11/2021, às 12:23, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0022017709 e o código CRC 82E8C6CA.
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=24433476&in… 2/3
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.303262/2021-69 SEI nº 0022017709
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=24433476&in… 3/3

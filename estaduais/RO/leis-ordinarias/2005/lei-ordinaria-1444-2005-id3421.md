@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 '
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 1444, DE 2 DE FEVEREIRO DE 2005.
 
 Declara de utilidade pública a Associação dos Produ tores Rurais Nova Esperança - ASPRONE, do muni cípio de Mirante da Serra.

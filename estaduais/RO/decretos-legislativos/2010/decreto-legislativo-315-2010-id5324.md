@@ -15,8 +15,6 @@ baixado_em: 2026-10-15
 
 ----- ~
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 315, DE 17 DE MARÇO DE 2010.
 
 Concede Título Honorífico de Honra ao Mérito ao Senhor Alexandre Árabe Martins de Oliveira.

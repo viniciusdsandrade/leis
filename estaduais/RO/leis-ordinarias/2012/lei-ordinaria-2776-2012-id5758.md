@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 2.776, de 11 de junho de 2012
 
-Assembléia Legislativa do Estado de Rondônia.
-
 LEI N° 2.776, DE 11 DE JUNHO DE 2012.
 
 Dispõe sobre informações da vida escolar, na forma que menciona.

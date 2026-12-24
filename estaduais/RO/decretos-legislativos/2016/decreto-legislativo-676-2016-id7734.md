@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 676, de 30 de novembro de 2016
 
-Assembleia Legislativa do Estado de Rondônia
-
 DECRETO LEGISLATIVO N° 676, DE 30 DE NOVEMBRO DE 2016.
 
 Concede a Medalha do Mérito Legislativo ao Cabo PM Edson Marques Zebalos de Souza.

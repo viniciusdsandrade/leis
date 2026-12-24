@@ -13,10 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 404, de 08 de junho de 1992
 
-GOVERNO DO ESTADO DE RONDÔNIA
-
-GOVERNADORIA
-
 LEI N9 404 DE 08 DE JUNHO DE 1992
 
 Denomina o Centro Poliesportivo de Porto Velho de Centro Polies^ portivo Deroche Pequeno Franco.

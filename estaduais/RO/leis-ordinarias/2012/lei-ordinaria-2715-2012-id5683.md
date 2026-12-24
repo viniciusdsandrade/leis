@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 2.715, de 16 de abril de 2012
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N. 2.715 ,DE 16 DEABRIL DE2012.
 
 Declara de utilidade pública a Associação dos Agricultores da Gleba Aliança - AGRILANÇA, no Município de Porto Velho.

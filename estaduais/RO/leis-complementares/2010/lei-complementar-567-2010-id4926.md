@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI COMPLEMENTAR N° 567, DE 16 DE MARÇO DE 2010. Cria cargos de provimento efetivo de Taquígrafo I no Quadro de Carreira de Pessoal da Assembleia Legislativa e altera as quantidades de
 
 Anexo VI da Lei cargos constantes no Complementar n° 326, 10 de novembro de 2005.

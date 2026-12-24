@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 445, de 28 de maio de 2008
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI COMPLEMENTAR N° 445, DE 28 DE MAIO DE 2008.
 
 Acrescenta parágrafo único ao artigo Io da Lei Complementar n° 322, de 31 de agosto de 2005.

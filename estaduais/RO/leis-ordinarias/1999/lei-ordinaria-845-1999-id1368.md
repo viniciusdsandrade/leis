@@ -19,8 +19,6 @@ im
 
 wm, ®w&
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 LEI N° 845, DE 10 DE NOVEMBRO DE 1999.
 
 Autoriza o Poder Executivo a forne cer vacinas contra a febre aftosa e dá outras providências.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 166, de 07 de julho de 2016
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI COMPLEMENTAR N. 166 DE 7/7/2016
 
 DISPÕE sobre as alterações que especifica na Lei Complementar n. 11, de 17 de dezembro de 1993.
@@ -26,5 +24,3 @@ DISPÕE sobre as alterações que especifica na Lei Complementar n. 11, de 17 de
 **Art. 3.º** O §2.º, do artigo 287 da Lei Complementar n. 11, de 17 de dezembro de 1993, passa a vigorar com a seguinte redação: “§2.º O valor da diária será calculado com base na quantidade de pernoites na localidade de destino, cuja necessidade deve ser comprovada e será destinado ao custeio das despesas com alimentação, hospedagem e locomoção urbana do membro.”
 
 **Art. 4.º** Esta Lei Complementar entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444, CNPJ: 04.530.820/0001-46 www.aleam.gov.br

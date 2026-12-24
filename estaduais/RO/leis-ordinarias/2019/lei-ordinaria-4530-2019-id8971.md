@@ -33,8 +33,6 @@ Despesa
 
 DEPARTAMENTO ESTADUAL DE ESTRADAS DE RODAGEM, 4.442.951,42ł INFRAESTRUTURA E SERVIÇOS PÚBLICOS - DER GERENCIAR TRANSFERÊNCIAS 11.025.26.782.1249.2936 O6+t 9IZ0 4.442.951.42 DE RECURSOS TVLOI
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=7703415&infr... 1/2
-
 ANEXO II CREDITO SUPLEMENTAR POR EXCESSO DE ARRECADAÇÃO EXCESSO
 
 Tipo
@@ -43,4 +41,4 @@ TRANSFERÊNCIAS DE CONVÊNIOS DA UNIÃO 24181071 DESTINADAS A PROGRAMAS DE 0216 
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 11/07/2019, sel. às 16:19, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do
 
-Decreto n° 21.794, de 5 Abril de 2017. A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 6752272 e o código CRC 11D7CFA9. Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0035.229355/2019-08 SEl n° 6752272 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=7703415&infr... 212
+Decreto n° 21.794, de 5 Abril de 2017.  Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0035.229355/2019-08 SEl n° 6752272 212

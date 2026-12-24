@@ -45,7 +45,7 @@ IV - a garantia de que as ações de assistência social tenham centralidade na 
 
 V - a contribuição para a inclusão e a equidade de cidadãos e de grupos específicos, ampliando o acesso aos bens e serviços socioassistenciais.
 
-**Parágrafo único.** Para o enfrentamento da pobreza, a assistência social realiza-se de forma integrada às políticas setoriais, garantindo mínimos sociais e provimento de condições para atender às contingências sociais e promovendo a universalização dos direitos sociais. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=10572859&i... 1/18
+**Parágrafo único.** Para o enfrentamento da pobreza, a assistência social realiza-se de forma integrada às políticas setoriais, garantindo mínimos sociais e provimento de condições para atender às contingências sociais e promovendo a universalização dos direitos sociais.
 
 #### CAPÍTULO II DOS PRINCÍPIOS E DAS DIRETRIZES
 
@@ -85,7 +85,7 @@ VII - participação popular e controle social, por meio de organizações repre
 
 ##### Seção I Da Gestão
 
-**Art. 5°** A gestão das ações na área de assistência social é organizada sob a forma de sistema descentralizado e participativo, denominado Sistema Único de Assistência Social - SUAS, com os seguintes objetivos: https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=10572859&i... 2/18
+**Art. 5°** A gestão das ações na área de assistência social é organizada sob a forma de sistema descentralizado e participativo, denominado Sistema Único de Assistência Social - SUAS, com os seguintes objetivos:
 
 I - consolidar a gestão compartilhada, o cofinanciamento e a cooperação técnica entre os Entes Federativos que, de modo articulado, operam a proteção social não contributiva;
 
@@ -125,7 +125,7 @@ IV - Fundo Estadual da Assistência Social - FEAS.
 
 Lei n° 8.742, de 1993, atualizada pela Lei n° 12.435, de 2011.
 
-**Art. 8°** Fica criado o Sistema Estadual de Gestão da Informação do Sistema Unico de Assistência Social - SUAS, que visa dar suporte à operacionalização, financiamento e controle social do SUAS em Rondônia, conforme regulamento. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=10572859&i... 3/18
+**Art. 8°** Fica criado o Sistema Estadual de Gestão da Informação do Sistema Unico de Assistência Social - SUAS, que visa dar suporte à operacionalização, financiamento e controle social do SUAS em Rondônia, conforme regulamento.
 
 **Parágrafo único.** O sistema de que trata o caput deste artigo é constituído por uma rede composta de ferramentas que realizam o registro e divulgação de dados sobre recursos repassados, acompanhamento e processamento de informações sobre programas, projetos, serviços e beneficios socioassistenciais, gerenciamento de Convênios, suporte à gestão orçamentária, entre outras ações relacionadas à Gestão da Informação do SUAS.
 
@@ -151,7 +151,7 @@ II - serviços de alta complexidade: aqueles que garantem proteção integral à
 
 **§ 1º** Rede socioassistencial privada é um conjunto integrado da oferta de serviços, programas, projetos e benefícios socioassistenciais, mediante a articulação entre todas as Unidades do SUAS.
 
-**§ 2º** A vinculação ao SUAS é o reconhecimento pelo Estado, em colaboração com o Município, de que a Entidade de assistência social integra a rede socioassistencial e para o seu reconhecimento, a Entidade deverá cumprir os seguintes requisitos: https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=10572859&i... 4/18
+**§ 2º** A vinculação ao SUAS é o reconhecimento pelo Estado, em colaboração com o Município, de que a Entidade de assistência social integra a rede socioassistencial e para o seu reconhecimento, a Entidade deverá cumprir os seguintes requisitos:
 
 I - constituir-se em conformidade com o disposto na Legislação;
 
@@ -219,7 +219,7 @@ XXII - instituir Plano Estadual Educação Permanente do Sistema Único de Assis
 
 XXIII - implementar a gestão do trabalho e educação permanente;
 
-XXIV - instituir e garantir capacitação para gestores, trabalhadores, dirigentes de entidades e organizações da rede socioassistencial, usuários e conselheiros de assistência social; https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=10572859&i... 6/18
+XXIV - instituir e garantir capacitação para gestores, trabalhadores, dirigentes de entidades e organizações da rede socioassistencial, usuários e conselheiros de assistência social;
 
 XXV - atender aos requisitos previstos no artigo 30 e parágrafo único da Lei n° 8.742, de 1993;
 
@@ -251,7 +251,7 @@ III - os Conselhos Municipais de Assistência Social - CMAS.
 
 **Art. 14.** Cabe ao Órgão Gestor da Política Estadual de Assistência Social fornecer apoio técnico e financeiro ao Conselho Estadual de Assistência Social e às Conferências de Assistência Social e à participação social dos usuários no SUAS.
 
-**Parágrafo único.** O Órgão Gestor da Assistência Social deve prover ao CEAS infraestrutura necessária ao seu funcionamento, garantindo recursos materiais, humanos e financeiros, inclusive com despesas referentes a passagens e diárias de conselheiros, representantes do governo ou da sociedade civil, quando estiverem no exercício de suas atribuições. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=10572859&i... 7/18
+**Parágrafo único.** O Órgão Gestor da Assistência Social deve prover ao CEAS infraestrutura necessária ao seu funcionamento, garantindo recursos materiais, humanos e financeiros, inclusive com despesas referentes a passagens e diárias de conselheiros, representantes do governo ou da sociedade civil, quando estiverem no exercício de suas atribuições.
 
 ##### Seção II Da Instância de Pactuação do Sistema Único de Assistência Social
 
@@ -283,7 +283,7 @@ II - estabelecer acordos acerca de questões operacionais relativas à implanta�
 
 IV - pactuar medidas para o aperfeiçoamento da organização e do funcionamento do SUAS, no âmbito regional;
 
-V - pactuar a estruturação e a organização da oferta de serviços de caráter regional; https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=10572859&i... 8/18
+V - pactuar a estruturação e a organização da oferta de serviços de caráter regional;
 
 SEVABC - 9345959 - Lei Complementar
 
@@ -323,7 +323,7 @@ XVIII - encaminhar ao Conselho Estadual de Assistência Social os assuntos de su
 
 **Parágrafo único.** Não se incluem na modalidade de benefícios eventuais da assistência social; as provisões relativas a programas, projetos, serviços e benefícios vinculados ao campo da saúde, da educaçao, da integração nacional, da habitação, da segurança alimentar e das demais políticas públicas setoriais.
 
-##### Seção II Dos Programas de Assistência Social https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento_imprimir_web&acao_origem=arvore_visualizar&id_documento=10572859&i... 9/18
+##### Seção II Dos Programas de Assistência Social
 
 **Art. 21.** Os programas de assistência social compreendem ações integradas e complementares com objetivos, tempo e área de abrangência definidos para qualificar, incentivar e melhorar os benefícios e os serviços socioassistenciais.
 
@@ -345,7 +345,7 @@ XVIII - encaminhar ao Conselho Estadual de Assistência Social os assuntos de su
 
 **§ 2º** São de assessoramento aquelas entidades que, de forma continuada, permanente e planejada, prestam serviços e executam programas ou projetos voltados, prioritariamente para o fortalecimento dos movimentos sociais e das organizações de usuários, formação e capacitação de lideranças, dirigidos ao público da política de assistência social, nos termos desta Lei Complementar, e respeitadas as deliberações do Conselho Nacional e Estadual de Assistência Social. São de defesa e garantia de direitos aquelas entidades que, de forma continuada, permanente e planejada, prestam serviços e executam programas e projetos voltados, prioritariamente para a defesa e efetivação dos direitos socioassistenciais, construção de novos direitos, promoção da cidadania, enfrentamento das desigualdades sociais, articulação com órgãos públicos de defesa de direitos, dirigidos ao público de assistência social, nos termos desta Lei Complementar e, respeitadas as deliberações do Conselho Nacional e Estadual de Assistência Social.
 
-**Art. 25.** Para a celebração de parcerias entre o Órgão gestor estadual da assistência social e a Entidade ou Organização de Assistência Social, esta deverá cumprir, especialmente, os seguintes requisitos: https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=10572859... 10/18
+**Art. 25.** Para a celebração de parcerias entre o Órgão gestor estadual da assistência social e a Entidade ou Organização de Assistência Social, esta deverá cumprir, especialmente, os seguintes requisitos:
 
 I - ser constituída em conformidade com o disposto no artigo 3° da Lei n° 8.742, de 7 de dezembro de 1993 e artigo 26 desta Lei Complementar;
 
@@ -373,7 +373,7 @@ IV - Estar cadastrada no Sistema Integrado de Parcerias e Descentralização de 
 
 **Art. 27.** O financiamento da Politica Estadual de Assistência Social no SUAS é compartilhado entre União, Estado e Municípios e viabilizado por meio de transferências regulares e automáticas entre os Fundos de assistência social, observando-se a obrigatoriedade da destinação e alocação de recursos próprios pelo respectivo Ente.
 
-**§ 1º** Os recursos alocados no Fundo Estadual de Assistência Social - FEAS, destinados ao cofinanciamento dos serviços, programas, projetos e benefícios socioassistenciais e de gestão, serão transferidos de forma regular e automática para os Fundos Municipais de Assistência Social - FMAS. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=10572859&... 11/18
+**§ 1º** Os recursos alocados no Fundo Estadual de Assistência Social - FEAS, destinados ao cofinanciamento dos serviços, programas, projetos e benefícios socioassistenciais e de gestão, serão transferidos de forma regular e automática para os Fundos Municipais de Assistência Social - FMAS.
 
 **§ 2º** O orçamento da assistência social deverá ser previsto e executado através dos instrumentos de planejamento-orçamentário estadual.
 
@@ -433,7 +433,7 @@ X- apreciar e aconselhar ajustes e diretrizes nos programas anuais e plurianuais
 
 XI - elaborar e aprovar seu regimento interno;
 
-XII - divulgar, no Diário Oficial do Estado, todas as suas decisões e os respectivos pareceres emitidos; e https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=10572859... 13/18
+XII - divulgar, no Diário Oficial do Estado, todas as suas decisões e os respectivos pareceres emitidos; e
 
 XIII - apreciar as pautas requeridas pelo Órgão Gestor da Política Estadual de Assistência Social, obrigatoriamente, na sessão plenária subsequente, ordinária ou extraordinária, sob pena de o silêncio ser tido como aprovação.
 
@@ -503,7 +503,7 @@ XI - outros recursos destinados ao FEAS.
 
 **§ 3º** A proposta orçamentária do FEAS, constará das políticas e programas anuais e plurianuais do Governo Estadual e será submetida à apreciação e aconselhamento do CEAS.
 
-**Art. 10..** https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_webåacao\_origem=arvore\_visualizar&id\_documento=10572859... 15/18
+**Art. 10..**
 
 VII - cofinanciamento fundo a fundo dos serviços de caráter continuado, de benefícios e de programas e projetos de assistência social, destinado ao custeio de ações e ao investimento em equipamentos públicos da rede socioassistencial dos Municípios;
 
@@ -535,7 +535,7 @@ II - o apoio técnico e financeiro para a prestação de serviços, programas e 
 
 III - o atendimento, as situações emergenciais e de calamidade pública de competência da assistência social;
 
-IV - a prestação de serviços regionalizados de proteção social - especial de média e de alta complexidade, quando os custos e a demanda local não justificarem a implantação de serviços municipais; e https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=10572859... 16/18
+IV - a prestação de serviços regionalizados de proteção social - especial de média e de alta complexidade, quando os custos e a demanda local não justificarem a implantação de serviços municipais; e
 
 V - o provimento da infraestrutura ao funcionamento regular do Conselho Estadual de Assistência Social - CEAS.
 
@@ -563,6 +563,6 @@ IV - a comprovação orçamentária de recursos próprios destinados à assistê
 
 **Parágrafo único.** Consideram-se blocos de financiamento, o conjunto de recursos destinados aos serviços, benefícios, programas e projetos, devidamente tipificados e agrupados, e à sua gestão, na forma a ser definida em legislação específicaiẠại
 
-**Art. 37.** Esta Lei Complementar entra em vigor na data de sua publicação. Palácio do Governo do Estado de Rondônia, em 12 de dezembro de 2019, 132° da República MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em sei! 12/12/2019, às 15:57, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e assinatura seus §§ 1° e 2°, do Decreto nº 21.794, de 5 Abril de 2017. eletrónica A autenticidade deste documento pode ser conferida no site portal do SEL, informando o código https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=10572859... 17/18
+**Art. 37.** Esta Lei Complementar entra em vigor na data de sua publicação. Palácio do Governo do Estado de Rondônia, em 12 de dezembro de 2019, 132° da República MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em sei! 12/12/2019, às 15:57, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e assinatura seus §§ 1° e 2°, do Decreto nº 21.794, de 5 Abril de 2017. eletrónica código
 
-• verificador 9345959 e o código CRC B80C738A. Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo n° 0026.457885/2019-45 SEI n° 9345959 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=10572859... 18/18
+•

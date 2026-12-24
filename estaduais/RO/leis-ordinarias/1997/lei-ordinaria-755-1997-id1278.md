@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 755, de 29 de dezembro de 1997
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 755, DE 29 DE DEZEMBRO DE 1997 .
 
 Autoriza o Poder Executivo a incluir nos orçamentos anuais, subvenções econômicas às entidades que especifica, e dá outras providências.

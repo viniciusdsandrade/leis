@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.266, de 30 de dezembro de 1993
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2266 de 30/12/1993
 
 AUTORIZA o Poder Executivo a refinanciar os saldos devedores de operações de crédito interno de responsabilidade da Administração Direta e Indireta do Estado junto a órgãos e entidades controladas direta e indiretamente pela União e dá outras providências
@@ -39,4 +37,4 @@ Parágrafo Único – Caso os valores dos compromissos mensais não se comportem
 
 **§ 3º** - Para cumprimento das obrigações assumidas, o Estado e suas entidades controladas ficam autorizados a anuir com a inclusão de cláusula contratual que autoriza a União promover o débito, em contas de depósitos, das importâncias não pagas nos vencimentos, inclusive decorrentes de garantias prestadas nos contratos de refinanciamento.
 
-**Art. 5º** - Revogadas as disposições em contrário, esta Lei entrará em vigor na data de sua publicação. ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br
+**Art. 5º** - Revogadas as disposições em contrário, esta Lei entrará em vigor na data de sua publicação.

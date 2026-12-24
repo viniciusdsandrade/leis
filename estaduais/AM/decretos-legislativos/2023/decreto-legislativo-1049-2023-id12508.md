@@ -14,8 +14,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 1.049, de 11 de julho de 2023
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO Nº 1.049, DE 11 DE JULHO DE 2023.
 
 APROVA a recondução dos nomes que especifica para composição do Conselho Permanente de Disciplina do Corpo de Bombeiros Militar do Estado do Amazonas.
@@ -31,5 +29,3 @@ DECRETO LEGISLATIVO:
 Deputado ROBERTO CIDADE Deputado CARLOS BESSA Presidente 1º Vice-Presidente Deputada ALESSANDRA CAMPÊLO Deputado FELIPE SOUZA 2º Vice-Presidente 3º Vice-Presidente Deputado JOÃO LUIZ Deputado ABDALA FRAXE Secretário-Geral 1º Secretário Deputada JOANA DARC Deputado CABO MACIEL 2º Secretário 3º Secretário Deputado SINÉSIO CAMPOS Deputado DR. GOMES Ouvidor Corregedor
 
 Visto: WANDER MOTTA Diretor-Geral
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

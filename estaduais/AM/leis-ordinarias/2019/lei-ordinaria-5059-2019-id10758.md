@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.059, de 27 de dezembro de 2019
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.059, DE 27 DE DEZEMBRO DE 2019.
 
 CRIA a Semana de Conscientização sobre a Reciclagem e Valorização do Meio Ambiente nas escolas públicas do Estado do Amazonas.
@@ -34,5 +32,3 @@ DECRETA:
 **Art. 4.º** Para ministrar o conteúdo pertinente durante a Semana de Conscientização sobre a Reciclagem e Valorização do Meio Ambiente, poderão ser convidados, por intermédio da Secretaria Estadual de Educação, profissionais compatíveis com os assuntos a serem abordados.
 
 **Art. 5.º** Esta Lei entra em vigor na data da sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

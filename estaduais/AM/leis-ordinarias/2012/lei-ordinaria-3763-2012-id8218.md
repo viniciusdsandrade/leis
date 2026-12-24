@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.763, de 12 de junho de 2012
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3763 de 12/06/2012
 
 DISPÕE sobre a divulgação do número de leitos credenciados, ocupados e livres, nas unidades de saúde credenciadas no Sistema Único de Saúde - SUS, no âmbito do Estado do Amazonas, e dá outras providências.
@@ -26,5 +24,3 @@ DISPÕE sobre a divulgação do número de leitos credenciados, ocupados e livre
 **Art. 2º** - Para fins de execução, o Poder Executivo, através da Secretaria de Estado de Saúde, regulamentará esta lei.
 
 **Art. 3º** - Esta lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

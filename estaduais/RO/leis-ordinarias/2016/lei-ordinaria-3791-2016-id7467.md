@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N.3.791 , DE 25 DE ABRIL DE 2016. Altera as redações dos arts. 1°, 4° e 5° da Lei n° 2.482, que "Torna obrigatória a instalação de banheiros e bebedouros de água nas Casas Lotéricasằ\_
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:

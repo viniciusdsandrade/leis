@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.894, de 31 de maio de 2004
 
-PODER LEGISLATIVO
-
 LEI Nº 2894 de 31/05/2004
 
 DISPÕE sobre as vagas oferecidas em concursos vestibulares pela Universidade do Estado do Amazonas e dá outras providências.

@@ -33,7 +33,7 @@ ANEXO I CRÉDITO ADICIONAL SUPLEMENTAR POR SUPERAVIT FINANCEIRO SUPLEMENTA Fonte
 
 ESCOLARES PROMOVER 16.001.12.368.1076.2207
 
-6.556,6sł https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=9766070&infr... 1/2
+6.556,6sł
 
 ATIVIDADES DE ESPORTES E CULTURA ESCOLAR MANTER AS
 
@@ -41,4 +41,4 @@ ATIVIDADES DE ESPORTES E CULTURA ESCOLAR MANTER AS
 
 4440 ESCOLARES E 16.001.12.368.1076.2213 ASSISTÊNCIA AOS EDUCANDOS 277.207,11
 
-7.276,10 TOTAL R$ 3.000.989,69 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em sei! e 30/10/2019, às 16:59, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e assinatura seus §§ 1° e 2°, do Decreto n° 21.794, de 5 Abril de 2017. eletrônica A autenticidade deste documento pode ser conferida no site portal do SEL, informando o código verificador 8609969 e o código CRC CAA1C840. Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0035.439722/2019-71 SEl n° 8609969 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=9766070&infr... 2/2
+7.276,10 TOTAL R$ 3.000.989,69 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em sei! e 30/10/2019, às 16:59, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e assinatura seus §§ 1° e 2°, do Decreto n° 21.794, de 5 Abril de 2017. eletrônica  Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0035.439722/2019-71 SEl n° 8609969

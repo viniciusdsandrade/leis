@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 10 Disponibilização: 16/01/2020 Publicação: 15/01/2020
 
-GOVERNADORIA - CASA CIVIL
-
 LEI Nº 4.713, DE 15 DE JANEIRO DE 2020.
 
 Autoriza o Poder Executivo a abrir Crédito Adicional Especial por Anulação, até o valor de R$ 3.117.417,18, em favor da Unidade Orçamentária Secretaria de Estado da Educação - SEDUC. O VICE-GOVERNADOR, no exercício do cargo de GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte Lei:
@@ -51,8 +49,6 @@ DISTRIBUIR MERENDA ESCOLAR AOS 16.001.12.368.2125.2386 3.3.50 0100 3.117.417,18 
 
 ## ANEXO II
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=11004645&inf… 1/3
-
 CRÉDITO ADICIONAL ESPECIAL POR ANULAÇÃO SUPLEMENTA
 
 Fonte Código Especificação Despesa de Valor
@@ -83,8 +79,6 @@ Descrição do Produto: Militares da reserva convocados atendidos;
 
 Unidade de Medida: Unidade (Não Acumulativa);
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=11004645&inf… 2/3
-
 2 - AÇÃO 2432 - ATENDER MILITARES DA RESERVA REMUNERADA CONVOCADOS COM AUXÍLIOS E INDENIZAÇÕES
 
 Finalidade: Realizar pagamentos de auxílios e indenizações a militares da reserva remunerada convocados, que desenvolverão atividades de apoio pedagógico e/ou na gestão escolar das escolas modelo CTPM - Escolas Militares ou Cívico-Militar;
@@ -97,10 +91,4 @@ Descrição do Produto: Militares da reserva remunerada convocados atendidos;
 
 Unidade de Medida: Unidade (Não Acumulativa).
 
-Documento assinado eletronicamente por JOSÉ ATÍLIO SALAZAR MARTINS, Vice-Governador, em 15/01/2020, às 13:18, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 9741387 e o código CRC 13553875.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.013673/2020-84 SEI nº 9741387
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=11004645&inf… 3/3
+Documento assinado eletronicamente por JOSÉ ATÍLIO SALAZAR MARTINS, Vice-Governador, em 15/01/2020, às 13:18, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.

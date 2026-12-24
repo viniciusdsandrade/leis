@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.538, de 08 de junho de 1999
 
-PODER LEGISLATIVO
-
 LEI Nº 2538 de 08/06/1999
 
 DISPÕE sobre a organização básica do Corpo de Bombeiros Militar do Estado do Amazonas e dá outras providências.

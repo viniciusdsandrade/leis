@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 2.364, de 29 de novembro de 2010
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 2364, DE29 DE NOVEMBRO DE 2010.
 
 Declara de utilidade pública a Associação Folclórica Boi-Bumbá Diamante Negro, com sede no Município de Porto Velho.

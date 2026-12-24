@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.103, de 10 de dezembro de 2014
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 4103 de 10/12/2014
 
 DISPÕE sobre a proibição da venda de produtos e instrumentais odontológicos para pessoas não habilitadas que não exerçam a profissão no Estado do Amazonas, e dá outras providências.
@@ -26,5 +24,3 @@ DISPÕE sobre a proibição da venda de produtos e instrumentais odontológicos 
 **Art. 3.º** Fica obrigatória a apresentação de registro do Conselho Regional de Odontologia dos profissionais Cirurgiões-Dentistas e Técnicos em Prótese Dentária para efetuarem a compra de qualquer produto ou instrumentais odontológicos.
 
 **Art. 4.º** Esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

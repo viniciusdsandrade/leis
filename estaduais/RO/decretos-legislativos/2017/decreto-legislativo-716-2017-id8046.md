@@ -16,8 +16,6 @@ baixado_em: 2026-10-15
 
 Autor~~~~~~WM D. O. nO ,J.q,5 de~/~/Q?OJ1-
 
-Assembleia Legislativa do Estado de Rondônia
-
 DECRETO LEGISLATIVO N° 716, 31 DE AGOSTO DE 2017.
 
 Concede a Medalha do Mérito Legislativo ao Subtenente PM Veraldino Marinho da Silva.

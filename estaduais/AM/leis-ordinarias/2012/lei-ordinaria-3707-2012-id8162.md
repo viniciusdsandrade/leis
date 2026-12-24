@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.707, de 12 de janeiro de 2012
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3707 de 12/01/2012
 
 DISPÕE sobre a obrigatoriedade da instalação de banheiros masculinos e femininos, bem como de bebedouros de água potável, na rede bancária do Estado do Amazonas.
@@ -32,5 +30,3 @@ DISPÕE sobre a obrigatoriedade da instalação de banheiros masculinos e femini
 **Art. 3º** - As despesas decorrentes da aplicação das normas contidas nesta lei serão realizadas com recursos próprios das instituições bancárias e ou financeiras.
 
 **Art. 4º** - Esta lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

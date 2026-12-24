@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 238 Disponibilização: 17/12/2025 Publicação: 17/12/2025
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI COMPLEMENTAR N° 1.313, DE 17 DE DEZEMBRO DE 2025.
 
 Dispõe sobre a concessão de abono excepcional aos servidores ativos da Secretaria de Estado da Educação - Seduc.
@@ -46,8 +44,6 @@ b) com cedência de profissionais da educação, nos termos da Lei Federal n° 1
 Lei Complementar Estadual n° 680, de 7 de setembro de 2012, e nos Decretos Estaduais n° 21.431, de 29 de novembro de 2016, e n° 26.165, de 24 de junho de 2021; e
 
 c) nas unidades escolares dos Municípios abrangidos pelo reordenamento das redes públicas de ensino instituído pelo Decreto Estadual n° 20.070, de 24 de agosto de 2015, quando servidores estaduais estiverem colocados à disposição do Município, conforme Termo de Cooperação Técnica previsto nos art.
-
-Lei Complementar N° 1.313, DE 17 DE DEZEMBRO DE 2025. (67587982) SEI 0029.064509/2025-29 / pg. 1
 
 3° e art. 4° do referido Decreto;
 
@@ -87,12 +83,4 @@ Rondônia, 17 de dezembro de 2025; 204° da Independência e 137° da República
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
-Lei Complementar N° 1.313, DE 17 DE DEZEMBRO DE 2025. (67587982) SEI 0029.064509/2025-29 / pg. 2
-
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 17/12/2025, às 15:10, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 67587982 e o código CRC 338B0910.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0029.064509/2025-29 SEI nº 67587982
-
-Lei Complementar N° 1.313, DE 17 DE DEZEMBRO DE 2025. (67587982) SEI 0029.064509/2025-29 / pg. 3

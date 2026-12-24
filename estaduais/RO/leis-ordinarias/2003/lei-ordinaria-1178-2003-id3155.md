@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ASSEMBLÉIA LEGISLATIVA
-
 LEI N° 1178, DE 23 DE JANEIRO DE 2003. Autoriza o Poder Executivo a abrir crédito adicional suplementar até o montante de R$ 24.396.000,00 (vinte e quatro milhões. trezentos e noventa e seis mil reais), em favor do Tribunal de Justiça e do Tribunal de Contas do Estado.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decretou, o Governador do Estado sancionou, e eu, Natanael Silva, Presidente da Assembléia, nos termos dos §§ 3° e 7°, do Art. 42 da Constituição Estadual, promulgo a seguinte Lei:

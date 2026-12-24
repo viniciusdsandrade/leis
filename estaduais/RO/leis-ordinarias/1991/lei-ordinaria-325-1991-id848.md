@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE RONDÔNIA ASSEMBLEIA LEGISLATIVA
-
 LEI Nº 325, DE 15 DE AGOSTO DE 1991. Barbeiro, Institui o dia do Cabeleireiro e Artes. Afins.
 
 O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RON DÔNIA, Faço saber que a Assembléia Legislativa do Estado de Ron dônia decretou, o Governador do Estado de Rondônia sancionou, e eu, Silver Presidente da Assembléia, nos termos do § 7º do Art. 42 da Santos, nani Constituição Estadual, promulgo a seguinte Lei:

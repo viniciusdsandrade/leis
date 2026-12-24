@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 ----\_-.-~--: 'I;' DEP.HAIWLDO/CHICO PARA1BA DC ll~O ,", l~ W 't«!Z
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 EMENDA CONSTITUCIONAL N° 027/2002
 
 Acrescenta parágrafos ao artigo 136 da Constituição Estadual.

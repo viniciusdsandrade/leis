@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 55 Disponibilização: 26/03/2024 Publicação: 25/03/2024
 
-GOVERNADORIA - CASA CIVIL
-
 LEI COMPLEMENTAR N° 1.220, DE 25 DE MARÇO DE 2024. Altera dispositivos da Lei Complementar n° 775, de 2 de junho de 2014; altera e acresce dispositivos à Lei Complementar n° 965, de 20 de dezembro de 2017; revoga dispositivos das Leis Complementares n° 468, de 21 de julho de 2008, n° 622, de 11 de julho de 2011, n° 741, de 21 de novembro de 2013, n° 828, de 15 de julho de 2015, e n° 846, de 8 de dezembro de 2015; revoga as Leis Complementares n° 1.008, de 20 de dezembro de 2018, e n° 1.078, de 22 de dezembro de 2020; e revoga dispositivos das Leis n° 2.528, de 25 de julho de 2011, e n° 3.122, de 1° de julho de 2013.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei Complementar:
@@ -51,7 +49,7 @@ VI - um representante da Secretaria de Estado de Assistência e Desenvolvimento 
 
 ### TÍTULO IV
 
-Ú https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=48454083&in… 1/4
+Ú
 
 DA ESTRUTURA DA ADMINISTRAÇÃO PÚBLICA ESTADUAL
 
@@ -72,8 +70,6 @@ IV - prestar assistência técnica e financeira aos municípios no desenvolvimen
 ###### Subseção IV Do Instituto de Pesos e Medidas do Estado de Rondônia - Ipem/RO
 
 ###### Subseção VI Da Fundação de Amparo ao Desenvolvimento das Ações Científicas e Tecnológicas e à Pesquisa do Estado de Rondônia - Fapero
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=48454083&in… 2/4
 
 ###### Subseção VII Da Agência de Regulação de Serviços Públicos Delegados do Estado de Rondônia - Agero
 
@@ -105,8 +101,6 @@ I - o Anexo Único da Lei Complementar n° 468, de 21 de julho de 2008, que “C
 
 II - o Anexo Único da Lei Complementar n° 622, de 11 de julho de 2011, que “Estabelece normas para consignações em folha de pagamento dos servidores públicos ativos, inativos, pensionistas e empregados públicos da Administração Direta, Autárquica e Fundacional do Poder Executivo do Estado de Rondônia e cria a estrutura da Comissão Especial de Consignações - Cecon.”;
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=48454083&in… 3/4
-
 III - o Anexo I da Lei Complementar n° 741, de 21 de novembro de 2013, que “Altera, acrescenta e revoga dispositivos da Lei Complementar n. 369, de 22 de fevereiro de 2007 e da Lei Complementar n. 381, de 29 de junho de 2007, promovendo adequação nos termos da Lei Complementar n. 733, de 10 de outubro de 2013 e dá outras providências.”;
 
 IV - os Quadros de Cargo de Direção Superior - CDS e Função Gratificada, constantes no Anexo Único da
@@ -128,9 +122,3 @@ IX - o Anexo Único da Lei n° 3.122, de 1° de julho de 2013, que “Dispõe so
 Palácio do Governo do Estado de Rondônia, em 25 de março de 2024, 136° da República.
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 25/03/2024, às 16:07, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0047146387 e o código CRC 92263B70.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0032.001128/2023-18 SEI nº 0047146387
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=48454083&in… 4/4

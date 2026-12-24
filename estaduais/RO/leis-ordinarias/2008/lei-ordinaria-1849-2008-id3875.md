@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.849, de 08 de janeiro de 2008
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 1849, DE 8 DE JANEIRO DE 2008.
 
 Declara de utilidade pública a Associação dos Produtores Rurais da Linha 05 - ASPROL 05, em Caçoai.

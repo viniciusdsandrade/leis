@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 •\*Y
 
-GOVERNADORIA
-
 LEI NQ 429 DE 21 DE JULHO DE 1992.
 
 Dispõe sobre normatização, fiscalização, padronização e classificação de produtos de origem vegetal, seus subprodutos e resíduos de valor econômico, e dá outras providências.
@@ -80,8 +78,6 @@ o valor da Unidade Fiscal de Referência - UFIR, ou outro índice que venha a su
 § 2Q - O ônus pertinente ao procedimento pa ra a destruição do produto condenado será de inteira responsa
 
 V i
-
-GOVERNADORIA
 
 bilidade e ãs custas do infrator, sem direito ã indenização.
 

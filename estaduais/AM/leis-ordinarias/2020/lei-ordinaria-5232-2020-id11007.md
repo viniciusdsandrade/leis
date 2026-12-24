@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.232, de 09 de setembro de 2020
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.232, DE 9 DE SETEMBRO DE 2020.
 
 ALTERA a Lei Ordinária n. 5.143, de 26 de março de 2020, que “PROÍBE que as concessionárias de serviços públicos de água e energia elétrica realizem o corte do fornecimento residencial de seus serviços por falta de pagamento, em situações de extrema gravidade social, incluindo pandemias”.
@@ -30,5 +28,3 @@ LEI:
 **§ 2.º** Fica suspensa a incidência de multas e juros por atraso de pagamento das faturas de serviços públicos concedidos enquanto perdurar o estado de emergência.”
 
 **Art. 2.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

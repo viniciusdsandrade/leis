@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 214 Disponibilização: 09/11/2022 Publicação: 09/11/2022
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.443, DE 8 DE NOVEMBRO DE 2022. Autoriza o Poder Executivo a abrir crédito adicional suplementar por excesso de arrecadação, até o valor de R$ 6.718.166,28, e crédito adicional suplementar por anulação, até o valor de R$ 3.550.000,00, em favor da unidade orçamentária Assembleia Legislativa do Estado de Rondônia - ALE.
 
 O VICE-GOVERNADOR, no exercício do cargo de GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -45,8 +43,6 @@ LEGISLATIVA DO ESTADO 6.718.166,28
 
 MANTER A 01.001.01.122.1020.2062 ADMINISTRAÇÃO DA 339039 0100 3.006.009,72 UNIDADE 339039 0133 3.583.464,10 339039 0240 128.692,46
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=33904068&inf… 1/3
-
 TOTAL R$ 6.718.166,28
 
 ## ANEXO II
@@ -71,12 +67,6 @@ CRÉDITO ADICIONAL SUPLEMENTAR POR ANULAÇÃO SUPLEMENTA
 
 LEGISLATIVA DO 3.550.000,00 ESTADO DE RONDÔNIA - ALE ASSEGURAR A REMUNERAÇÃO, 01.001.01.031.2126.2417 BENEFÍCIOS E ENCARGOS 339093 0100 2.862.000,00
 
-FINALÍSTICA 01.001.01.122.1020.2418 ASSEGURAR A 339093 0100 688.000,00 REMUNERAÇÃO, BENEFÍCIOS E ENCARGOS Á https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=33904068&inf… 2/3
+FINALÍSTICA 01.001.01.122.1020.2418 ASSEGURAR A 339093 0100 688.000,00 REMUNERAÇÃO, BENEFÍCIOS E ENCARGOS Á
 
 Documento assinado eletronicamente por JOSÉ ATÍLIO SALAZAR MARTINS, Vice-Governador, em 09/11/2022, às 12:47, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0033478808 e o código CRC 29FB0DB3.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.069903/2022-21 SEI nº 0033478808
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=33904068&inf… 3/3

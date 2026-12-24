@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 634, de 06 de abril de 2017
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 RESOLUÇÃO LEGISLATIVA N. 634, DE 6/4/2017.
 
 DISPÕE sobre a inclusão de informações educativas na programação da TV e Rádio Assembleia sobre os cuidados e precauções contra a pedofilia, na forma que especifica, e dá outras providências.
@@ -32,5 +30,3 @@ RESOLUÇÃO LEGISLATIVA:
 **Art. 3.º** A Mesa Diretora regulamentará esta Resolução.
 
 **Art. 4.º** Esta Resolução entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444, CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

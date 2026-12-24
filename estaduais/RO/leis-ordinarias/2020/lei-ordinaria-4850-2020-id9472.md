@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 173 Disponibilização: 04/09/2020 Publicação: 04/09/2020
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 4.850, DE 3 DE SETEMBRO DE 2020.
 
 Autoriza o Poder Executivo a abrir Crédito Adicional Suplementar por Superavit Financeiro, até o valor de R$ 2.151.543,00, em favor da Unidade Orçamentária Fundo Estadual de Segurança Pública - FUNESP.
@@ -39,14 +37,6 @@ CRÉDITO ADICIONAL SUPLEMENTAR POR SUPERAVIT FINANCEIRO SUPLEMENTA
 
 Fonte Código Especificação Despesa de Valor Recurso FUNDO ESTADUAL DE SEGURANÇA PÚBLICA - 2.151.543,00 FUNESP PROMOVER A MELHORIA DE QUALIDADE DE VIDA DOS 15.017.06.128.2075.2270 3390 0654 645.462,00 PROFISSIONAIS DE SEGURANÇA PÚBLICA 15.017.06.181.2075.1381 REALIZAR OBRAS E 1.506.081,00 4490 0654 MELHORIAS À
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=14950104&in… 1/2
-
 INFRAESTRUTURA TOTAL R$ 2.151.543,00
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 03/09/2020, às 16:39, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0013351633 e o código CRC CE00F64E.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.321728/2020-27 SEI nº 0013351633
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=14950104&in… 2/2
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 03/09/2020, às 16:39, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.

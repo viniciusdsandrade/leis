@@ -18,8 +18,6 @@ baixado_em: 2026-10-13
 
 Autor~~~~~~~1 D. O. nO .J~o2.J
 
-Assembleia Legislativa do Estado de Rondônia
-
 LEI N° 4.133, DE 6 DE SETEMBRO DE 2017.
 
 Declara de utilidade pública a Associação Voluntário Animal, com sede no Município de Porto Velho.

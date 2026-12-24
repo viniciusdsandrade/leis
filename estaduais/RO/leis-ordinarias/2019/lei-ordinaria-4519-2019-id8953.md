@@ -67,4 +67,4 @@ RISCO ESPECIAL \* A multa será aplicada conforme o cálculo a seguir: 1° passo
 
 **Art. 4°** . Esta Lei entra em vigor na data de sua publicação. Palácio do Governo do Estado de Rondônia, em 14 de junho de 2019, 131° da República. MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 14/06/2019, às 13:41, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto n° 21.794, de 5 Abril de 2017.
 
-sei! eletrônica A autenticidade deste documento pode ser conferida no site portal do SEL, informando o código verificador 6337613 e o código CRC 6C1D4D27. Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0004.026100/2019-44 SEl n° 6337613
+sei! eletrônica  Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0004.026100/2019-44 SEl n° 6337613

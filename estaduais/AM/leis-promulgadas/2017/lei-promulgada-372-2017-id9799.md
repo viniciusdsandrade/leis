@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 372, de 18 de fevereiro de 2017
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI PROMULGADA N. 372, DE 17 DE MAIO DE 2017.
 
 DISPÕE sobre a prática de Educação Física no horário que especifica, entre outras providências.
@@ -34,5 +32,3 @@ LEI PROMULGADA:
 **Parágrafo único.** Sendo a família a maior interessada na preservação da saúde do aluno, cabe a qualquer de seus membros comunicar à SEDUC qualquer ocorrência no sentido do que aqui é exposto.
 
 **Art. 3.º** Esta Lei entra em vigor no ano letivo seguinte à data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444, CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.587, de 18 de fevereiro de 2011
 
-PODER LEGISLATIVO
-
 LEI Nº 3587 de 18/02/2011
 
 ALTERA, na forma que especifica, a Lei n.º 3.503, de 12 de maio de 2010, que “INSTITUI o PLANO DE CARGOS, CARREIRAS E REMUNERAÇÃO dos Servidores da Secretaria de Estado de Produção Rural – SEPROR e do Instituto de Desenvolvimento Agropecuário e Florestal Sustentável – IDAM.”

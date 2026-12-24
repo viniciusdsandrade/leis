@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.106, de 09 de janeiro de 1992
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2106 de 09/01/1992
 
 AUTORIZA o Poder Executivo a dispensar pagamento de débitos fiscais vencidos relativos a fatos geradores ocorridos até 31.08.91 de responsabilidade de Cooperativas de Produtores Rurais localizadas no interior do Estado e da Companhia de Desenvolvimento Agropecuário do Estado do Amazonas – CODEAGRO. (VETO PARCIAL nº 05 – Vetado no art. 2º e § 1º
@@ -34,5 +32,3 @@ Parágrafo Único - O disposto neste artigo somente se aplica aos débitos fisca
 **Art. 4º** - Fica a Secretaria de Estado da Economia, Fazenda e Turismo autorizada a baixar as normas complementares para fiel execução desta Lei.
 
 **Art. 5º** - Revogam-se as disposições em contrário, esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

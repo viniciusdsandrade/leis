@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI COMPLEMENTAR N. 809 , DE 23 DE DEZEMBRO DE 2014. Altera a Lei Complementar n. 432, de 3 de março de 2008, que "Dispõe sobre a Nova Organização do Regime Próprio de Previdência Social dos Servidores Públicos Civis e Militares do Estado de Rondônia e dá outras providênciasằ
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei Complementar:

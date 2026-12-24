@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 87 Disponibilização: 12/05/2022 Publicação: 11/05/2022
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.341, DE 11 DE MAIO DE 2022.
 
 Altera dispositivos da Lei nº 5.073, de 22 de julho de 2021 e cria Ação nas Leis n° 5.246, de 10 de janeiro de 2022 e n° 4.647, de 18 de novembro de 2019.
@@ -62,7 +60,3 @@ Palácio do Governo do Estado de Rondônia, em 11 de maio de 2022, 134° da Rep�
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 11/05/2022, às 18:40, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0028743483 e o código CRC 6A21EDFB.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.144962/2021-13 SEI nº 0028743483

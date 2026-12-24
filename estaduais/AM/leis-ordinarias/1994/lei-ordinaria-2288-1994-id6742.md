@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.288, de 30 de junho de 1994
 
-PODER LEGISLATIVO
-
 LEI Nº 2288 de 30/06/1994
 
 CRIA o Fundo Estadual de Defesa do Consumidor - FUNDECON de que trata o art. 57 da Lei Federal nº 8078, de 11 de setembro de 1990 e art. 9º parágrafo 2º da Constituição do Estado do Amazonas, de 05 de outubro de 1989 e dá outras providências

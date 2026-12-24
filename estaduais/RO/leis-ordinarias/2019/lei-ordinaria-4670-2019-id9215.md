@@ -47,7 +47,7 @@ VI - VETADO.
 
 VII - VETADO.
 
-VIII - VETADO. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=10419400&in... 1/3
+VIII - VETADO.
 
 IX - VETADO.
 
@@ -75,6 +75,6 @@ VI - atividades de agroindústrias desenvolvidas por agricultor familiar e empre
 
 **Art. 8°** Fica o Chefe do Poder Executivo autorizado a editar os atos normativos que se fizerem necessários à fiel execução desta Lei.
 
-**Art. 9°** Esta Lei entra em vigor na data de sua publicação. Palácio do Governo do Estado de Rondônia, em 6 de dezembro de 2019, 132° da República. MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em sei! 06/12/2019, às 17:40, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e assinatura seus §§ 1º e 2º, do Decreto n° 21.794, de 5 Abril de 2017. eletrônica A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 9205703 e o código CRC EC29500A. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=10419400&in... 2/3
+**Art. 9°** Esta Lei entra em vigor na data de sua publicação. Palácio do Governo do Estado de Rondônia, em 6 de dezembro de 2019, 132° da República. MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em sei! 06/12/2019, às 17:40, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e assinatura seus §§ 1º e 2º, do Decreto n° 21.794, de 5 Abril de 2017. eletrônica
 
-Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0005.508238/2019-57 SEl n° 9205703 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=10419400&in... 3/3
+Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0005.508238/2019-57 SEl n° 9205703

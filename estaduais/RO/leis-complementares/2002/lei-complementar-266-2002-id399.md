@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 266, de 10 de julho de 2002
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI COMPLEMENTAR N° 266 , DE 10 DE JULHO DE 2002.
 
 Dispõe sobre concessão de Adicional de Produtivi dade.

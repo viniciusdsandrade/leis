@@ -45,8 +45,6 @@ II - 57 (cinquenta e sete) cargos de Promotor de Justiça de Entrância Intermed
 
 III - 9 (nove) cargos de Promotor de Entrância Inicial; IV - ................................................................................................................................................................................” (NR)
 
-LEI COMPLEMENTAR 310 (017483944) SEI 00010.004048/2025-34 / pg. 1
-
 **Art. 3º** Revoga-se a alínea “f” do inciso I do § 1º do art. 6º da Lei Complementar nº 12, de 18 de dezembro de 1993.
 
 **Parágrafo único.** A Promotoria de Justiça de Bom Jesus, descrita no dispositivo revogado pelo caput, passará a ser sediada em Teresina, integrando o grupo das Promotorias de Justiça Finais de Teresina, disposto na alínea “a” do inciso I do § 1º do art. 6º desta Lei Complementar.
@@ -68,9 +66,3 @@ PALÁCIO DE KARNAK, em Teresina (PI), 02 de abril de 2025.
 (assinado eletronicamente) IVANOVICK FEITOSA DIAS PINHEIRO Secretário de Governo
 
 Documento assinado eletronicamente por RAFAEL TAJRA FONTELES, Governador do Estado do Piauí, em 16/04/2025, às 20:57, conforme horário oficial de Brasília, com fundamento no Cap. III, Art. 14 do Decreto Estadual nº 18.142, de 28 de fevereiro de 2019. Documento assinado eletronicamente por IVANOVICK FEITOSA DIAS PINHEIRO - Matr.0380907-2, Secretário de Estado, em 17/04/2025, às 22:08, conforme horário oficial de Brasília, com fundamento no Cap. III, Art. 14 do Decreto Estadual nº 18.142, de 28 de fevereiro de 2019.
-
-A autenticidade deste documento pode ser conferida no site https://sei.pi.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código verificador 017483944 e o código CRC A409C647.
-
-Referência: Caso responda este Documento, indicar expressamente o Processo nº SEI nº 017483944 00010.004048/2025-34
-
-LEI COMPLEMENTAR 310 (017483944) SEI 00010.004048/2025-34 / pg. 2

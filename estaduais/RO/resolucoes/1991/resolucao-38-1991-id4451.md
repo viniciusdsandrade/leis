@@ -15,8 +15,6 @@ baixado_em: 2026-10-15
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE RONDÔNIA
-
 RESOLUçAo Nº 38
 
 Institui o Recadastramento de Pessoal do Poder Legislativo do Estado de Rondônia, e dá outras providências.

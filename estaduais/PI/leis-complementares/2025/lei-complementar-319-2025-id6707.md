@@ -37,12 +37,4 @@ PALÁCIO DE KARNAK, em Teresina (PI), 16 de julho de 2025.
 
 (assinado eletronicamente) IVANOVICK FEITOSA DIAS PINHEIRO Secretário de Governo
 
-LEI COMPLEMENTAR 319 (0019207514) SEI 00115.000466/2025-84 / pg. 1
-
 Documento assinado eletronicamente por RAFAEL TAJRA FONTELES, Governador do Estado do Piauí, em 18/07/2025, às 13:08, conforme horário oficial de Brasília, com fundamento no Cap. III, Art. 14 do Decreto Estadual nº 18.142, de 28 de fevereiro de 2019.
-
-A autenticidade deste documento pode ser conferida no site https://sei.pi.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código verificador 0019207514 e o código CRC 6BB40CFF.
-
-Referência: Caso responda este Documento, indicar expressamente o Processo nº SEI nº 0019207514 00115.000466/2025-84
-
-LEI COMPLEMENTAR 319 (0019207514) SEI 00115.000466/2025-84 / pg. 2

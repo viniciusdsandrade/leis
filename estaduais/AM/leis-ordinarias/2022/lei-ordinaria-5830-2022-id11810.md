@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.830, de 29 de março de 2022
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.830, DE 29 DE MARÇO DE 2022.
 
 CONCEDE o Título de Cidadão do Amazonas ao Padre Felipe Bauzière (PHILIPPE ROBERT JEAN BAUZIÈRE), Vice- Inspetor da Inspetoria Salesiana Missionária da Amazônia.

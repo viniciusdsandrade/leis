@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 87, de 08 de julho de 2010
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI PROMULGADA Nº 87 de 08/07/2010
 
 INSTITUI o Dia Estadual do Profissional de Educação Física no Estado do Amazonas e dá outras providências.
@@ -28,5 +26,3 @@ LEI PROMULGADA:
 **Art. 2º** - O Poder Executivo, por meio da Secretaria de Estado da Educação e Qualidade do Ensino - SEDUC, estabelecerá em seu calendário escolar as comemorações alusivas à data e promoverá ações de reconhecimento aos profissionais da rede de ensino estadual.
 
 **Art. 3º** - Esta lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

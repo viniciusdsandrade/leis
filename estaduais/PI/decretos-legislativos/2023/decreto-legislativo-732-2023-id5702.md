@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 732, de 20 de junho de 2023
 
-PROPOSIÇÃO 2023/SEGOV-PI/SGI/PROTO-ALEPI-SEGOV Teresina/PI, 22 de
-
 DECRETO LEGISLATIVO Nº 732 DE 20 DE JUNHO DE 2023 Dispõe sobre a concessão do Título de Cidadania Piauiense ao Sr. Francisco Wagner Neres Freitas.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ, Faço saber que o Poder Legislativo, nos termos dos artigos 27, V “g” do Regimento Interno, aprovou e eu, em obediência ao disposto no art. 19, VI, “j” do mesmo Regimento, promulgo o seguinte:
@@ -28,14 +26,6 @@ DECRETO LEGISLATIVO
 **Art. 3º** Este Decreto entra em vigor na data de sua publicação. PALÁCIO PETRÔNIO PORTELLA, em Teresina (PI), 20 de junho de 2023.
 
 26/06/2023, às 11:10, conforme horário oficial de Brasília, com fundamento
-
-código verificador 8096257 e o código CRC 70D11DAD.
-
-SEI nº 8096257
-
-SEGOV\_Proposição SEGOV-PI/SGI/PROTO-ALEPI-SEGOV 8096257 SEI 00010.005924/2023-88 / pg. 1
-
-EXPEDIENTE 2023/SEGOV-PI/SGI/PROTO-ALEPI-SEGOV Teresina/PI, 26 de
 
 OFÍCIO PRES. SGM Nº 151/2023
 
@@ -54,11 +44,3 @@ Atenciosamente
 (Assinado eletronicamente)
 
 27/06/2023, às 10:30, conforme horário oficial de Brasília, com fundamento
-
-código verificador 8139422 e o código CRC 07A8B22F.
-
-SEGOV\_Expediente SEGOV-PI/SGI/PROTO-ALEPI-SEGOV 8139422 SEI 00010.005924/2023-88 / pg. 2
-
-SEI nº 8139422
-
-SEGOV\_Expediente SEGOV-PI/SGI/PROTO-ALEPI-SEGOV 8139422 SEI 00010.005924/2023-88 / pg. 3

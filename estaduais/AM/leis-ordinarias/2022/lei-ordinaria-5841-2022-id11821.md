@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.841, de 30 de março de 2022
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.841, DE 30 DE MARÇO DE 2022.
 
 DECLARA de Utilidade Pública o Instituto PCD Juntos Somos Mais Fortes - IJSMF.

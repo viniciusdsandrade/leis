@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.567, de 25 de novembro de 1999
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2567 de 25/11/1999
 
 AUTORIZA o Poder Executivo a criar a Sociedade Anônima de Economia Mista denominada Transportadora de Gás do Amazonas S.A – TGA e dá outras providências.
@@ -38,5 +36,3 @@ AUTORIZA o Poder Executivo a criar a Sociedade Anônima de Economia Mista denomi
 **Art. 8º** - Fica o Poder Executivo autorizado a abrir crédito especial no valor de R$ 100.000,00 (cem mil reais) para as obrigações de que trata o artigo 3º desta Lei, por conta da fonte de recursos próprios resultantes da anulação total ou parcial de dotações ou de créditos adicionais autorizados em Lei.
 
 **Art. 9º** - Revogadas as disposições em contrário, esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

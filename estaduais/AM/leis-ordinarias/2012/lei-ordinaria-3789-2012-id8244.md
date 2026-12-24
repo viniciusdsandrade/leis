@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.789, de 27 de julho de 2012
 
-PODER LEGISLATIVO
-
 LEI Nº 3789 de 27/07/2012
 
 DISPÕE sobre a reposição florestal no Estado do Amazonas e dá outras providências.

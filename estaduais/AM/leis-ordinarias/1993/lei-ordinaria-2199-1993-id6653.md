@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.199, de 26 de abril de 1993
 
-PODER LEGISLATIVO
-
 LEI Nº 2199 de 26/04/1993
 
 .MODIFICA dispositivos da Lei nº 1154, de 09.12.75. (Retificado no D.Of. nº 27.697 de 07.05.93)

@@ -140,8 +140,6 @@ DE-AJBREU BIANCO 'X. Governador
 
 '
 
-GOVERNADORIA
-
 ANEXO I GRUPOS REFERENCIAS OCUPACIONAIS 01 02 03 04 fK 06 07 08 09
 
 Apoio Operacional e 250,00 255,00 260,10 265,60 270,60 276,02 281,56 287,17 292,91
@@ -158,8 +156,6 @@ Atividades de Nível 455,00 464,10 473,38 482,84 492,50 502,35 512,40 522,65 533
 
 543,37 554,64 565,73 577,04 588,59 600,36 612,37 624,61 637,10
 
-GOVERNADORIA
-
 CONT. ANEXO I
 
 GRUPO OCUPACIONAL: Atividades Penitenciárias - AP 600
@@ -170,8 +166,6 @@ Agente Penitenciário Especial 1.056,81 960,74
 
 Ia
 
-GOVERNADORIA
-
 ## ANEXO II
 
 TABELA DOS VALORES DA GRATIFICAÇÃO DE ATIVIDADE ESPECÍFICA
@@ -179,8 +173,6 @@ TABELA DOS VALORES DA GRATIFICAÇÃO DE ATIVIDADE ESPECÍFICA
 VALORES POR CARGO VALORES DA GRATIFICAÇÃO
 
 Assistente Jurídico. 1.176,00 Assistente Social em exercício nas Unidades de 888,00 Saúde Pública Estadual Apoio Administrativo e Apoio Operacional e Serviços Diversos, lotados e em efetivo ,„\* exercício na Coordenadoria Geral de Recursos Humanos e Procuradoria Geral do Estado.
-
-GOVERNADORIA
 
 ANEXO m
 

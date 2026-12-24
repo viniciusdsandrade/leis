@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.789, de 15 de abril de 2003
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2789 de 15/04/2003
 
 ESTABELECE o subsídio dos membros da Assembléia Legislativa para a 15ª Legislatura e dá outras providências.
@@ -26,5 +24,3 @@ ESTABELECE o subsídio dos membros da Assembléia Legislativa para a 15ª Legisl
 Lei sobre o valor correspondente ao total dos subsídios devidos aos membros da Câmara Federal.
 
 **Art. 3º** - Revogadas as disposições em contrário, esta Lei entra em vigor na data de sua publicação com efeitos financeiros a contar da vigência da 15ª Legislatura.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

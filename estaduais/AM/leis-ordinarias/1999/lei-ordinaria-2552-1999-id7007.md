@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.552, de 02 de setembro de 1999
 
-PODER LEGISLATIVO
-
 LEI Nº 2552 de 02/09/1999
 
 DISPÕE sobre a Defesa Sanitária Vegetal e dá outras providências.

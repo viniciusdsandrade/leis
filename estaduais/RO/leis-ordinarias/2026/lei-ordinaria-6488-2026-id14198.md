@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 141 Disponibilização: 23/07/2026 Publicação: 23/07/2026
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI N° 6.488, DE 23 DE JULHO DE 2026.
 
 Autoriza o Poder Executivo a abrir crédito adicional especial por anulação, até o valor de R$ 3.308.247,49, e cria ação em favor da unidade orçamentária Fundo Estadual de Sanidade Animal - Fesa.
@@ -41,8 +39,6 @@ MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 CRÉDITO POR ANULAÇÃO REDUZ Fonte Código Especificação Despesa de Valor Recurso
 
-Lei N° 6.488, DE 23 DE JULHO DE 2026. (74702213) SEI 0035.001501/2026-53 / pg. 1
-
 Fonte Código Especificação Despesa de Valor Recurso FUNDO ESTADUAL DE 3.308.247,49 SANIDADE ANIMAL - FESA RESERVA DE 19.014.20.609.0000.9999 339014 1.759.0 880.000,00 CONTINGÊNCIA 339030 1.759.0 235.000,00 339033 1.759.0 470.000,00 339036 1.759.0 12.000,00 339039 1.759.0 490.000,00 339092 1.759.0 15.000,00 339093 1.759.0 382.847,49 449052 1.759.0 823.400,00 TOTAL R$ 3.308.247,49
 
 ## ANEXO II
@@ -55,8 +51,6 @@ UNIDADE ORÇAMENTÁRIA 19014 - FUNDO ESTADUAL DE SANIDADE ANIMAL - FESA
 
 Programa 2095 - PROGRAMA ESTADUAL DE SANIDADE ANIMAL
 
-Lei N° 6.488, DE 23 DE JULHO DE 2026. (74702213) SEI 0035.001501/2026-53 / pg. 2
-
 Tipo de Programa: Finalístico. Nome do Programa: 2095 - PROGRAMA ESTADUAL DE SANIDADE ANIMAL. Assegurar a disponibilidade imediata de recursos orçamentários e financeiros com vistas a proporcionar pronta resposta a situações de risco e a emergências sanitárias animais, viabilizando a prevenção, a contenção rápida, o controle e a erradicação de doenças exóticas ou emergentes que representem ameaça ao Objetivo: rebanho e à economia agropecuária do estado de Rondônia. O programa destina-se, ainda, a garantir aos produtores rurais o direito à indenização tempestiva pelos animais sacrificados, bem como a compensação por prejuízos econômicos decorrentes das medidas oficiais de defesa sanitária. O Fundo Estadual de Sanidade Animal - Fesa atua de maneira suplementar, proporcionando o fortalecimento das ações de inspeção e defesa sanitária Justificativa: animal, a cargo da Agência de Defesa Sanitária Agrosilvopastoril do Estado de Rondônia - Idaron, contribuindo para o desenvolvimento socioeconômico da pecuária rondoniense.
 
 Horizonte Temporal: Contínuo. Eixo Estratégico: Não Vinculado ao PE do Executivo. Produtores rurais que atuam no agronegócio e a sociedade do estado de Público-Alvo: Rondônia.
@@ -65,12 +59,4 @@ Ação pertencente ao Programa 2095 - PROGRAMA ESTADUAL DE SANIDADE ANIMAL 4220 
 
 Forma de Direta. Implementação:
 
-Lei N° 6.488, DE 23 DE JULHO DE 2026. (74702213) SEI 0035.001501/2026-53 / pg. 3
-
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 23/07/2026, às 16:21, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 74702213 e o código CRC C1CEADEB.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.001501/2026-53 SEI nº 74702213
-
-Lei N° 6.488, DE 23 DE JULHO DE 2026. (74702213) SEI 0035.001501/2026-53 / pg. 4

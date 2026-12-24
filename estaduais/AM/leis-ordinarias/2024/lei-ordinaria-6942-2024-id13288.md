@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.942, de 26 de junho de 2024
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.942, DE 26 DE JUNHO DE 2024.
 
 INSTITUI o Dia Estadual da Ciência, Tecnologia, Comunicação, Informática e Inovação.
@@ -42,5 +40,3 @@ V – incentivem a produção de projetos de pesquisa, no que se refere à Ciên
 VI – promovam eventos para a produção de projetos de pesquisa no que tange a Ciência, Tecnologia, Comunicação, Informática e Inovação, com a finalidade na criação de aplicativos, publicações e editoração de livros e artigos científicos.
 
 **Art. 4º** Esta Lei entra em vigor na data da sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

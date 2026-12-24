@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 78 Disponibilização: 25/04/2025 Publicação: 25/04/2025
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 6.013, DE 25 DE ABRIL DE 2025. Dispõe sobre a concessão de subvenção econômica à Companhia de Águas e Esgotos de Rondônia - Caerd e autoriza o Poder Executivo a abrir crédito adicional suplementar por superávit financeiro, em favor da unidade orçamentária Secretaria de Estado de Finanças - Sefin, e crédito adicional suplementar por anulação, em favor da unidade orçamentária Secretaria de Estado do Desenvolvimento Econômico - Sedec, até o valor de R$ 34.517.091,36, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -68,7 +66,3 @@ CRÉDITO ADICIONAL SUPLEMENTAR POR ANULAÇÃO SUPLEMENTA
 SECRETARIA DE ESTADO DO DESENVOLVIMENTO 34.517.091,36 ECONÔMICO - SEDEC REALIZAR APORTE DE 11.006.23.122.2187.4150 336045 2.500.0 34.517.091,36 CAPITAL
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 25/04/2025, às 12:43, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0059551412 e o código CRC DDC0ED18.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.001861/2025-74 SEI nº 0059551412

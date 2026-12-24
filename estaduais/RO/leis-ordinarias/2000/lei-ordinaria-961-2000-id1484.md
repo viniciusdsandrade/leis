@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 961, de 28 de dezembro de 2000
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEIN° 961 ,DE 28 DE DEZEMBRO DE 2000.
 
 Dispõe sobre a venda de ações do Governo do Estado de Rondônia junto a empresas de telecomunicações.

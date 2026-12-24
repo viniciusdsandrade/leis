@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 220 Disponibilização: 24/11/2025 Publicação: 19/11/2025
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI N° 6.251, DE 19 DE NOVEMBRO DE 2025.
 
 Dispõe sobre a criação do Protocolo Mulher Segura - Chame Noeli, no âmbito dos espaços públicos e privados de lazer do estado de Rondônia.
@@ -48,8 +46,6 @@ IX - outros espaços destinados, ainda que provisória e temporariamente, para a
 **§ 1°** O protocolo será de adesão obrigatória e terá como objetivo reservar aos estabelecimentos de lazer e entretenimento o papel ativo de identificar situações de riscos à integridade das mulheres que frequentam suas dependências, bem como assegurar a adoção dos devidos procedimentos nos casos de risco, constrangimento, ameaças ou agressão sexual.
 
 **§ 2°** O descumprimento desta Lei implicará na multa de 10 (dez) Unidade Padrão Fiscal UPFs, aplicável em dobro a cada nova reincidência ao proprietário do estabelecimento.
-
-Lei Nº 6.251, DE 19 DE NOVEMBRO DE 2025. (0066442287) SEI 0005.007211/2025-90 / pg. 1
 
 **Art. 3°** O Protocolo Mulher Segura - chame Noeli terá como princípios a celeridade, a saúde, o conforto, o respeito, a dignidade, a honra, a preservação da integridade física e psicológica e a intimidade da vítima.
 
@@ -91,8 +87,6 @@ III - procurar por familiares ou acompanhantes da denunciante e encaminhá-los p
 
 IV - garantir e viabilizar os direitos da denunciante, conforme o artigo 4° desta Lei, de acordo com a sua vontade;
 
-Lei Nº 6.251, DE 19 DE NOVEMBRO DE 2025. (0066442287) SEI 0005.007211/2025-90 / pg. 2
-
 V - preservar as eventuais e potenciais provas ou evidencias da violência cometida; e
 
 VI - adotar outras providências que julgar necessárias à preservação da dignidade da denunciante.
@@ -108,9 +102,3 @@ Rondônia, 19 de novembro de 2025; 204° da Independência e 137° da República
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 19/11/2025, às 20:31, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0066442287 e o código CRC 3E3551E1.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.007211/2025-90 SEI nº 0066442287
-
-Lei Nº 6.251, DE 19 DE NOVEMBRO DE 2025. (0066442287) SEI 0005.007211/2025-90 / pg. 3

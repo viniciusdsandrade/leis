@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 691, de 27 de dezembro de 2018
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 RESOLUÇÃO LEGISLATIVA N. 691, DE 20 DE DEZEMBRO DE 2018.
 
 ALTERA o artigo 70, da Resolução Legislativa n. 469, de 19 de março de 2010, Regimento Interno.
@@ -28,5 +26,3 @@ RESOLUÇÃO LEGISLATIVA:
 **§6.º** É admitida a cessão de tempo durante o Grande Expediente, no tempo do orador ou do bloco partidário, desde que acordada pelos líderes dos partidos do referido bloco, não excedendo a duração de 30 minutos. ”
 
 **Art. 2.º** Esta Resolução entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444, CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

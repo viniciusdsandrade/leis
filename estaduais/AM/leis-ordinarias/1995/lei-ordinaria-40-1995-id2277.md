@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 40, de 24 de novembro de 1995
 
-PODER LEGISLATIVO
-
 LEI Nº 40 de 24/11/1995
 
 ESTRUTURA os serviços auxiliares do Ministério Público do Estado do Amazonas (art. 127, § 2º, da Constituição Federal) e dá outras providências.

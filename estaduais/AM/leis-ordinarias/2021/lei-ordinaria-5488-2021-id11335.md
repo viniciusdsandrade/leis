@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.488, de 9 de junho de 2021
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.488, DE 9 DE JUNHO DE 2021.
 
 ALTERA, na forma que especifica, a Lei n. 4.990, de 5 de novembro de 2019, que “DECLARA as cachoeiras e as grutas do Município de Presidente Figueiredo, patrimônio material, histórico e cultural do Estado do Amazonas.”.
@@ -33,5 +31,3 @@ LEI:
 **Parágrafo único.** A autorização conferida pelo presente artigo abrange também o Poder Executivo Municipal, na forma do artigo 125, IX da Constituição Estadual.”
 
 **Art. 3.º** Esta Lei entra em vigor na data da sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

@@ -14,8 +14,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 561, de 5 de novembro de 2014
 
-Assembléia Legislativa do Estado de Rondônia
-
 DECRETO LEGISLATIVO N° 561, DE 5 DE NOVEMBRO DE 2014.
 
 Concede a Medalha do Mérito Legislativo ao Coronel Bombeiro Militar Lioberto Ubirajara Caetano de Souza.

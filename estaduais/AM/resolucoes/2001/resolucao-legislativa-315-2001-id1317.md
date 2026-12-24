@@ -32,5 +32,3 @@ RESOLUÇÃO LEGISLATIVA:
 **Art. 3º** - A Mesa Diretora editará ato regulamentado a execução desta Resolução, mormente quanto a critérios técnicos, participantes, escolha e julgamento.
 
 Art. 4º- Essa resolução entrará em vigor na data de sua publicação
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

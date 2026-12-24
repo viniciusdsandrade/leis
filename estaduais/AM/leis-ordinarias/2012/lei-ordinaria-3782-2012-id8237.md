@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.782, de 20 de julho de 2012
 
-PODER LEGISLATIVO
-
 LEI Nº 3782 de 20/07/2012
 
 CRIA o CONSELHO ESTADUAL DE ENERGIA, na estrutura organizacional da Secretaria de Estado de Meio Ambiente e Desenvolvimento Sustentável, ALTERA a Lei Delegada n. 66, de 09 de maio de 2007, republicada em 18 de maio de 2007 e dá outras providências.

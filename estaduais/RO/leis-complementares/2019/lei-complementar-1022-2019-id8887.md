@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 1.022, de 15 de maio de 2019
 
-GOVERNADORIA - CASA CIVIL
-
 LEI COMPLEMENTAR N. 1.022, DE 15 DE MAIO DE 2019. Acrescenta o § 4º ao artigo 2º, extingue o Departamento Médico e altera o Anexo I e Anexo VII da Lei Complementar nº 967, de 10 de janeiro de 2018, que “Estabelece a Estrutura Organizacional Administrativa e o Quadro Gerencial e de Assessoramento da Assembleia Legislativa do Estado de Rondônia.”
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei Complementar:
@@ -436,8 +434,4 @@ Palácio do Governo do Estado de Rondônia, em 15 de maio de 2019, 131º da Rep�
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 15/05/2019, às 18:01, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 5936977 e o código CRC 49E6AE67.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0005.193854/2019-07 SEI nº 5936977
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 15/05/2019, às 18:01, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.

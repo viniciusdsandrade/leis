@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 825, de 01 de julho de 1999
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 825 , DE 01 DE JULHO DE 1999.
 
 Dispõe sobre o direito à informação e dá outras providências.

@@ -46,8 +46,6 @@ VI - os recursos decorrentes de indenização por danos ao patrimônio público 
 
 VII - as doações, auxílios, repasses, subvenções e outras receitas provenientes de pessoas naturais ou jurídicas, públicas ou privadas, nacionais ou estrangeiras;
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=4647968&infr… 1/7
-
 VIII - os recursos oriundos de sanções judiciais destinados à SESDEC;
 
 IX - as multas contratuais aplicadas no âmbito administrativo da SESDEC e dos Órgãos e Entidades que a integram;
@@ -88,8 +86,6 @@ d) tributos.
 
 I - programas e projetos de prevenção e combate à criminalidade e à violência, e do exercício de polícia administrativa;
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=4647968&infr… 2/7
-
 II - modernização e reequipamento da SESDEC, mediante a aquisição de material permanente e de consumo indispensáveis à constituição, ao funcionamento e à operacionalidade de todos os seus programas e ações finalísticas;
 
 III - implantação de ações e programas relacionados à gestão de pessoas das áreas finalísticas e das áreas instrumentais;
@@ -129,8 +125,6 @@ I - Secretário de Estado da Segurança, Defesa e Cidadania;
 II - Comandante-Geral da Polícia Militar;
 
 III - Delegado-Geral da Polícia Civil;
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=4647968&infr… 3/7
 
 IV - Comandante-Geral do Corpo de Bombeiros;
 
@@ -178,7 +172,7 @@ II - instalar e presidir as reuniões do Conselho Deliberativo;
 
 III - conduzir a votação dos assuntos da pauta;
 
-IV - nomear o responsável pela elaboração do Projeto de Viabilidade Econômica e Financeira, nos termos do artigo 6º desta Lei Complementar; https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=4647968&infr… 4/7
+IV - nomear o responsável pela elaboração do Projeto de Viabilidade Econômica e Financeira, nos termos do artigo 6º desta Lei Complementar;
 
 V - decidir monocraticamente acerca da aprovação das despesas que não estiverem enquadradas nos limites previstos no artigo 6º desta Lei Complementar; e
 
@@ -220,7 +214,7 @@ XIII - desenvolver outras atividades indispensáveis à consecução das finalid
 
 **Parágrafo único.** Nos casos em que não compreenda os limites previstos no artigo 6º desta
 
-Lei Complementar, fica facultada a apresentação do Projeto de Viabilidade Econômica e Financeira. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=4647968&infr… 5/7
+Lei Complementar, fica facultada a apresentação do Projeto de Viabilidade Econômica e Financeira.
 
 **Art. 14.** A escolha para a elaboração do Projeto de Viabilidade Econômica e Financeira, referida no inciso V do artigo 10 desta Lei Complementar, recairá em servidor de notório conhecimento e com habilitação profissional nas áreas relacionadas à demanda.
 
@@ -248,12 +242,6 @@ Palácio do Governo do Estado de Rondônia, em 13 de dezembro de 2018, 131º da 
 
 DANIEL PEREIRA Governador
 
-Documento assinado eletronicamente por Daniel Pereira, Governador, em 13/12/2018, às 14:57, conforme horário oficial de Brasília, com fundamento no caput III, art. 12 do Decreto nº 21.794, de 5 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=4647968&infr… 6/7
+Documento assinado eletronicamente por Daniel Pereira, Governador, em 13/12/2018, às 14:57, conforme horário oficial de Brasília, com fundamento no caput III, art. 12 do Decreto nº 21.794, de 5
 
 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site h p://sei.sistemas.ro.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código verificador 4050816 e o código CRC 4E1186FD.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0037.345589/2018-92 SEI nº 4050816
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=4647968&infr… 7/7

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 199 Disponibilização: 09/10/2020 Publicação: 09/10/2020
 
-GOVERNADORIA - CASA CIVIL
-
 LEI COMPLEMENTAR N° 1.067, DE 8 DE OUTUBRO DE 2020.
 
 Altera dispositivos da Lei Complementar n° 524, de 28 de setembro de 2009.
@@ -41,9 +39,7 @@ c) 18% (dezoito por cento) no exercício de 2022;
 
 **Art. 4°.** Entende-se como base de cálculo para a incidência de contribuição previdenciária o subsídio ou vencimento do cargo efetivo, acrescido das vantagens pecuniárias permanentes estabelecidas em Lei, as gratificações incorporadas, as demais vantagens de caráter pessoal ou quaisquer outras vantagens recebidas por servidores públicos estaduais ativos ocupantes de cargo efetivo, dos Poderes Executivo, Legislativo e Judiciário, Ministério Público, Tribunal de Contas, Defensoria Pública, Autarquias, Fundações, Universidades, bem como os membros do Tribunal de Justiça, Ministério Público, Tribunal de Contas e Defensoria Pública, analisados os critérios estabelecidos nos §§1º ao 7º do artigo 3º desta Lei Complementar.
 
-**Art. 5°.** A alíquota de contribuição dos segurados, em atividade, para o custeio do Regime Próprio de Previdência dos Servidores Civis do Estado de Rondônia, corresponderá aos percentuais previstos no inciso II do artigo 3°, e será descontada e recolhida pelo Órgão ou Entidade a que se vincule o servidor, inclusive em caso de https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=15653882&in… 1/3
-
-cessão, hipótese em que o respectivo termo deverá estabelecer o regime de transferência dos valores de responsabilidade do servidor e do Órgão ou Entidade cessionária.
+**Art. 5°.** A alíquota de contribuição dos segurados, em atividade, para o custeio do Regime Próprio de Previdência dos Servidores Civis do Estado de Rondônia, corresponderá aos percentuais previstos no inciso II do artigo 3°, e será descontada e recolhida pelo Órgão ou Entidade a que se vincule o servidor, inclusive em caso de cessão, hipótese em que o respectivo termo deverá estabelecer o regime de transferência dos valores de responsabilidade do servidor e do Órgão ou Entidade cessionária.
 
 **Art. 6°.** Incidirá contribuição sobre a parcela dos proventos de aposentadorias e pensões concedidas pelo Regime Próprio de Previdência Social que supere o limite máximo estabelecido para os benefícios do Regime Geral de Previdência Social, com percentual igual ao determinado para os segurados em atividade, dispostos no inciso II do artigo 3°.
 
@@ -75,18 +71,10 @@ III - contribuição do Estado, através dos Órgãos dos Poderes Executivo, Leg
 
 **Art. 4°.** Fica revogado o artigo 3°-A, da Lei Complementar n° 524, de 28 de setembro de 2009.
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=15653882&in… 2/3
-
 **Art. 5º.** Esta Lei Complementar entra em vigor na data de sua publicação.
 
 Palácio do Governo do Estado de Rondônia, em 8 de outubro de 2020, 132° da República.
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 09/10/2020, às 09:22, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0013976547 e o código CRC 2800CFD9.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0016.555016/2019-02 SEI nº 0013976547
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=15653882&in… 3/3
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 09/10/2020, às 09:22, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.

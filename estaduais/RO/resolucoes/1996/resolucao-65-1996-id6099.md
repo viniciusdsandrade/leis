@@ -13,10 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução nº 65, de 04 de dezembro de 1996
 
-ESTADO DE RONDONIA
-
-ASSEMBLÉIA LEGISLATIVA
-
 RESOLUÇÃO N° 065
 
 Altera dispositivos da Resolução n° 043, de 12 de dezembro de 1991.

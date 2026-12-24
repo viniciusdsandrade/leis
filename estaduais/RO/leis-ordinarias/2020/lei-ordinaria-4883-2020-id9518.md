@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 214 Disponibilização: 04/11/2020 Publicação: 04/11/2020
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 4.883, DE 3 DE NOVEMBRO DE 2020. Institui o Programa de Educação Fiscal do Estado de Rondônia - PEF/RO e revoga a Lei n° 2.589, de 28 de outubro de 2011.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte Lei:
@@ -40,8 +38,6 @@ III - educação financeira;
 IV - direito do consumidor;
 
 V - controle social; e
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=15918872&infra\_… 1/10
 
 VI - conhecimento da Administração Pública.
 
@@ -80,8 +76,6 @@ XV - levar aos cidadãos o conhecimento sobre a Gestão Fiscal, o Sistema Tribut
 **Art. 4°.** O PEF/RO, constitui política pública sob a coordenação, o planejamento, a articulação e a execução dos seguintes órgãos:
 
 I - Secretaria de Estado de Finanças - SEFIN;
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=15918872&infra\_… 2/10
 
 II - Secretaria de Estado do Planejamento, Orçamento e Gestão - SEPOG;
 
@@ -123,8 +117,6 @@ XII - estruturar e fomentar a rede de capacitadores, disseminadores e professore
 
 XIII - subsidiar pedagogicamente as ações relativas ao PEF/RO, nas escolas públicas estaduais, considerando as especificidades do Programa para educação básica, profissional, especial, a distância, educação continuada e alfabetização;
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=15918872&infra\_… 3/10
-
 XIV - sensibilizar e envolver os servidores da Secretaria de Estado da Educação, na participação de ações desenvolvidas pelo PEF/RO;
 
 XV - dar ampla divulgação sobre as ações do Programa entre os professores e demais servidores das escolas públicas do Estado;
@@ -159,7 +151,7 @@ II - transferências e doações de recursos financeiros e bens oriundos de outr
 
 III - emendas parlamentares dos legislativos Municipal, Estadual e Federal;
 
-IV - juros bancários de seus depósitos ou aplicações financeiras; https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=15918872&infra\_… 4/10
+IV - juros bancários de seus depósitos ou aplicações financeiras;
 
 V - aportes oriundos de convênios, acordos ou ajustes celebrados com organismos nacionais e internacionais;
 
@@ -197,7 +189,7 @@ IV - prestar contas da utilização dos recursos recebidos.
 
 **§ 1°.** As condições para sua inscrição, ingresso, permanência, utilização dos recursos, prestação de contas, exclusão do Programa serão disciplinadas em Decreto.
 
-**§ 2°.** É condição imprescindível para ingresso e permanência no Programa, a regularidade do cadastramento da Entidade no Sistema Integrado de Parcerias e Descentralização da Execução das Políticas Públicas e Serviços Públicos não Exclusivos do Estado - SISPAR. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=15918872&infra\_… 5/10
+**§ 2°.** É condição imprescindível para ingresso e permanência no Programa, a regularidade do cadastramento da Entidade no Sistema Integrado de Parcerias e Descentralização da Execução das Políticas Públicas e Serviços Públicos não Exclusivos do Estado - SISPAR.
 
 ##### Seção IV Dos Valores Distribuídos às Entidades
 
@@ -230,8 +222,6 @@ IV - se o fornecedor não se encontrar na condição de ativo no cadastro de con
 **§ 1°.** O crédito a que se refere o caput deste artigo será depositado em conta corrente ou poupança, mantidos em instituição do Sistema Financeiro Nacional, cujo titular seja a própria entidade beneficiária.
 
 **§ 2°.** Não poderão utilizar os créditos, os inadimplentes em relação às obrigações pecuniárias, de natureza tributária ou não-tributária, do Estado de Rondônia.
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=15918872&infra\_… 6/10
 
 **§ 3°.** Os créditos que as entidades têm direito serão apurados trimestralmente, respeitados os limites estabelecidos no § 4°, e poderão ser utilizados, transferidos, depositados ou creditados a partir:
 
@@ -273,8 +263,6 @@ I - valor mínimo de R$ 50,00 (cinquenta reais) e máximo de R$ 500,00 (quinhent
 
 II - sorteio instantâneo, com a leitura do QR-Code, constante no documento fiscal, utilizando o aplicativo fornecido pela SEFIN.
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=15918872&infra\_… 7/10
-
 **§ 1°.** Cada documento fiscal emitido na forma desta Lei dará direito a 1 (uma) tentativa de prêmio instantâneo.
 
 **§ 2°.** O resultado do sorteio instantâneo será mostrado na mesma hora, na interface do aplicativo.
@@ -313,7 +301,7 @@ III - instituições cadastradas;
 
 IV - ganhadores dos prêmios;
 
-V - montante distribuído; https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=15918872&infra\_… 8/10
+V - montante distribuído;
 
 VI - cronograma de desembolso;
 
@@ -355,14 +343,6 @@ Palácio do Governo do Estado de Rondônia, em 3 de novembro de 2020, 132° da R
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 03/11/2020, às 15:15, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 03/11/2020, às 15:15, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do
 
 Decreto nº 21.794, de 5 Abril de 2017.
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=15918872&infra\_… 9/10
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0014221775 e o código CRC F2CFD2CF.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0030.467914/2019-18 SEI nº 0014221775
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=15918872&infra… 10/10

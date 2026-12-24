@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 162 Disponibilização: 27/08/2025 Publicação: 27/08/2025
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI N° 6.136, DE 27 DE AGOSTO DE 2025.
 
 Autoriza o Poder Executivo a abrir crédito adicional especial por anulação, até o valor de R$ 3.500.000,00, e cria ação em favor da unidade orçamentária Fundo de Desenvolvimento e Aperfeiçoamento da Administração Tributária - Fundat.
@@ -39,8 +37,6 @@ MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 CRÉDITO POR ANULAÇÃO REDUZ
 
-Lei N° 6.136, DE 27 DE AGOSTO DE 2025. (0063654776) SEI 0035.002912/2025-85 / pg. 1
-
 FUNDO DE DESENVOLVIMENTO E APERFEIÇOAMENTO DA 3.500.000,00 ADMINISTRAÇÃO TRIBUTÁRIA - FUNDAT OBRAS E REFORMAS NAS 14.012.04.122.2139.1489 449051 1.759.0 1.000.000,00 INSTALAÇÕES DA SEFIN ASSEGURAR 14.012.04.122.2139.2488 CONTRATAÇÕES 339039 1.759.0 2.500.000,00 ESTRATÉGICAS TOTAL R$ 3.500.000,00
 
 ## ANEXO II
@@ -53,14 +49,6 @@ FUNDO DE DESENVOLVIMENTO E APERFEIÇOAMENTO DA 3.500.000,00 ADMINISTRAÇÃO TRIB
 
 Cria Ação na Lei Orçamentária Anual - Lei n° 5.982, de 29 de janeiro de 2025, bem como no Plano Plurianual do estado de Rondônia, para o período de 2024-2027 - Lei n° 5.718, de 3 de janeiro de 2024. Programa: 2139 - MODERNIZAÇÃO DA GESTÃO FISCAL Ação: 1488 - ADQUIRIR BENS IMÓVEIS Tipo da Ação: Projeto Finalidade da Adquirir bens imóveis em atendimento aos recursos vinculados pela LDO para a Ação: Modernização da administração fazendária. Modo de Aquisição de unidades prediais de forma regionalizada de acordo com a estratégia Execução: da SEFIN. Função: 04 - Administração Subfunção: 122 - Administração Geral Esfera: Fiscal Descrição do Bens imóveis adquiridos. produto:
 
-Lei N° 6.136, DE 27 DE AGOSTO DE 2025. (0063654776) SEI 0035.002912/2025-85 / pg. 2
-
 Unidade de Unidade medida: Forma de Direta Implementação:
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 27/08/2025, às 16:41, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0063654776 e o código CRC 5B9469B6.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.002912/2025-85 SEI nº 0063654776
-
-Lei N° 6.136, DE 27 DE AGOSTO DE 2025. (0063654776) SEI 0035.002912/2025-85 / pg. 3

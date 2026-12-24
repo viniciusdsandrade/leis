@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.545, de 25 de junho de 1999
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2545 de 25/06/1999
 
 INSTITUI Abono de Permanência em Atividade para servidores do Poder Executivo e dá outras providências.
@@ -38,5 +36,3 @@ III - firmem o compromisso de permanecer em exercício por pelo menos cinco anos
 **Art. 6º** - O disposto nesta Lei será regulamentado por Decreto do Chefe do Poder Executivo, no prazo de sessenta dias.
 
 **Art. 7º** - Revogadas as disposições em contrário, esta Lei entrará em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

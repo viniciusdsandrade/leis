@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.776, de 10 de janeiro de 2022
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 Lei n. 5.776, DE 10 DE JANEIRO DE 2022.
 
 DISPÕE sobre a obrigatoriedade de empresas que fornecem serviços de TV por assinatura e Internet a compensar por meio de abatimento ou de ressarcimento ao assinante que tiver o serviço interrompido.

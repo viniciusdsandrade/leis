@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.161, de 02 de agosto de 2007
 
-PODER LEGISLATIVO
-
 LEI Nº 3161 de 02/08/2007
 
 DISPÕE sobre as diretrizes para a elaboração da Lei Orçamentária de 2.008 e dá outras providências. Reproduzida Integralmente em função do restabelecimento do Inciso III e alínea "a" do artigo 5.°, nos termos da Lei Promulgada n° 52, de 21 de agosto de 2.007, no D.Of. nº 31.198 de 04.10.2007.

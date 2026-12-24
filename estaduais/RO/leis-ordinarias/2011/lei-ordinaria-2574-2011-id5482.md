@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 2.574, de 10 de outubro de 2011
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N. 2.574, DE 10 DE OUTUBRO DE 2011.
 
 Torna obrigatória a contratação de seguro de garantia pelos frigoríficos na comercialização de animais vivos para o abate.

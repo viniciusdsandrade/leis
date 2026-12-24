@@ -32,5 +32,3 @@ Parágrafo Único - Os empregos a que se refere o "caput" deste artigo terão o 
 ## ANEXO I
 
 QUANT. EMPREGOS SALÁRIO (REF) Cr$ 1.000 24 ASSISTENTE PARLAMENTAR 1.530.900,00
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.816, de 24 de julho de 2003
 
-PODER LEGISLATIVO
-
 LEI Nº 2816 de 24/07/2003
 
 DISPÕE sobre a criação e instituição da Autarquia CENTRO DE EDUCAÇÃO TECNOLÓGICA DO AMAZONAS – CETAM, e dá outras providências.

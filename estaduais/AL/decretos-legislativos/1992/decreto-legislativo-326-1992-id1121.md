@@ -15,8 +15,6 @@ baixado_em: 2026-10-15
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE ALAGOAS ASSEMBLÉIA LEGISLATIVA ESTADUAL
-
 DECRETO LEGISLATIVO N: 326 de 17 de novembro de 19 CRIA COMISSÃO PARLAMENTAR DE INQUERITO.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA FAZ SABER QUE O PODER LEGISLATIVO decreta e promulga o seguinte Decreto Legislativo: Art. lº - Fica criada, de acordo com o § 3º do artigo 83 da Cons tituição do Estado de Alagoas e com o artigo 3l do Regimento Internc da Assembléia Legislativa, uma Comissão Parlamentar de Inquérito con posta de 05 (cinco) Senhores Deputados, para no prazo de 90 (noventa dias, conforme, Requerimento nº 419/92 de autoria do Senhor Deputado Cícero Amélio e Outros, para apurar possíveis irregularidades no DE TRAN-AL. denunciadas pela imprensa local.

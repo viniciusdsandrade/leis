@@ -29,8 +29,6 @@ Palácio do Governo do Estado de Rondônia, em 8 de agosto de 2018, 130º da Rep
 
 DANIEL PEREIRA Governador
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=2983337&infr… 1/3
-
 ## ANEXO I
 
 CRÉDITO SUPLEMENTAR POR EXCESSO DE ARRECADAÇÃO SUPLEMENTA
@@ -57,10 +55,4 @@ Documento assinado eletronicamente por Daniel Pereira, Governador, em 08/08/2018
 
 A auten cidade deste documento pode ser conferida no site h p://sei.sistemas.ro.gov.br/sei/controlador\_externo.php?
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=2983337&infr… 2/3
-
-acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código verificador 2582313 e o código CRC 24E2782B.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.273866/2018-78 SEI nº 2582313
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=2983337&infr… 3/3
+acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o

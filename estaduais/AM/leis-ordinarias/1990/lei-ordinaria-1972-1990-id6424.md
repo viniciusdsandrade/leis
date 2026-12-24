@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.972, de 20 de agosto de 1990
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 1972 de 20/08/1990
 
 FIXA valores de vencimentos, representação e gratificação policial dos cargos que especifica, do Quadro de Pessoal da Superintendência Geral de Policia Judiciária.
@@ -30,5 +28,3 @@ Anexo desta Lei. MLMF:.
 ## ANEXO
 
 CARGO CLASSE VENC. (Cr$ 1,00) REPRES. (Cr$ 1,00) GRAT. POL. (Cr$ 1,00) Perito Legista 1ª 2ª 3ª 42.000 39.900 37.905 21.000 19.950 18.952 54.600 51.870 42.276 Perito Criminal 1ª 2ª 3ª 42.000 39.900 37.905 21.000 19.950 18.952 54.600 51.870 42.276 Oficial Escrevente 1ª 2ª 3ª 4ª 34.114 32.408 30.788 29.248 13.646 12.963 12.315 11.699 17.057 16.204 15.394 14.624 Investigador de Polícia 1ª 2ª 3ª 4ª 34.114 32.408 30.788 29.248 13.646 12.963 12.315 11.699 17.057 16.204 15.394 14.624
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.542, de 25 de junho de 1999
 
-PODER LEGISLATIVO
-
 LEI Nº 2542 de 25/06/1999
 
 DISPÕE sobre as Diretrizes Orçamentárias para o exercício de 2000, e dá outras providências.

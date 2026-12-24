@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.705, de 07 de outubro de 1985
 
-PODER LEGISLATIVO
-
 LEI Nº 1705 de 07/10/1985
 
 ALTERA dispositivo da Lei nº 1543, de 16 de agosto de 1982.

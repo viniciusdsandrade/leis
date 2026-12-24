@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.450, de 05 de maio de 2021
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.450, DE 5 DE MAIO DE 2021.
 
 DISPÕE sobre regra de limitação de dia e horário para utilização de telemarketing pelas empresas de telefonia móvel ou fixa, instituições financeiras, concessionárias de serviços de TV a cabo, seguradoras, planos de saúde ou afins.
@@ -36,5 +34,3 @@ DECRETA:
 **Art. 5.º** Aqueles que infringirem o disposto nesta Lei ficam sujeitos à apresentação de reclamação, por parte do consumidor, junto ao órgão administrativo competente que trate da proteção e defesa do consumidor ou medida judicial.
 
 **Art. 6.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

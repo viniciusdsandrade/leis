@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.597, de 19 de abril de 2011
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3597 de 19/04/2011
 
 INSTITUI o Diário Oficial Eletrônico do Ministério Público como instrumento oficial de comunicação dos atos do Ministério Público do Estado do Amazonas.
@@ -38,5 +36,3 @@ II - o prazo será automaticamente suspenso quando, por motivos técnicos, o Di�
 **Art. 4º** - Esta Lei entra em vigor na data de sua publicação.
 
 **Art. 5º** - Revogam-se as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

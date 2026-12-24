@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 214 Disponibilização: 13/11/2024 Publicação: 13/11/2024
 
-GOVERNADORIA - CASA CIVIL
-
 LEI COMPLEMENTAR N° 1.254, DE 13 DE NOVEMBRO DE 2024. Altera as Leis Complementares n° 1.023 e n° 1.024, de 6 de junho de 2019, revoga dispositivo da Lei Complementar n° 1.218, de 18 de janeiro de 2024, e dá outras providências.
 
 O VICE-GOVERNADOR, no exercício do cargo de GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei Complementar:
@@ -798,7 +796,3 @@ Direção Superior
 19.3.1.3 Divisão de Folha de Pagamento 19.3.1.3.1 Seção de Escrituração, Obrigações Fiscais e Trabalhistas 19.3.1.4 Divisão de Cadastro Funcional 19.3.1.5 Divisão de Bem-Estar no Trabalho 19.3.1.5.1 Seção da Saúde e Segurança do Trabalho 19.3.1.6 Assessoria Operacional 19.4 Secretaria Executiva de Infraestrutura e Logística 19.4.1 Departamento de Serviços Gerais e Patrimônio 19.4.1.1 Divisão de Serviços e Transporte 19.4.1.2 Divisão de Patrimônio 19.4.1.3 Assessoria Operacional 19.4.2 Departamento de Engenharia e Arquitetura 19.4.2.1 Divisão de Manutenção e Reparos 19.4.2.3 Assessoria Operacional 19.5 Secretaria Executiva de Finanças, Contabilidade e Execução Orçamentária 19.5.1 Assessoria Operacional 19.5.2 Divisão de Finanças e Execução Orçamentária 19.5.3 Divisão de Contabilidade” (NR)
 
 Documento assinado eletronicamente por Sérgio Gonçalves da Silva, Vice Governador, em 13/11/2024, às 15:23, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0054752574 e o código CRC FBA625AD.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0005.005755/2024-36 SEI nº 0054752574

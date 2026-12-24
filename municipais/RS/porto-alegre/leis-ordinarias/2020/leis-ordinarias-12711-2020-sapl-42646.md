@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 0081/19/ http:
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/42646"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/2020/42646/3473_cl_295162_1.pdf"
 sha256_fonte: "d21d7ed1f017fb35d94557bece7fcc310ac17c7c5abe2666d583c0adca98e9a6"
-sha256_texto: "63fb7c4a783f28b0a134e9c0c4df2c2f233e468bea86c308644e5245c67c53f5"
+sha256_texto: "1e640247d6abf3ca0d73e7bdd99f4e3db31c9df6ca10e94ec0bb6517c3e61615"
 baixado_em: "2026-12-22"
 ---
 
@@ -28,9 +28,9 @@ O PRESIDENTE DA CÂMARA MUNICIPAL DE PORTO ALEGRE Faço saber, no uso das atribu
 
 **Art. 1º** Ficam as empresas públicas e as empresas concessionárias de serviços públicos obrigadas a dispensar, durante todo o horário de expediente, atendimento preferencial às pessoas com fibromialgia.
 
-**Art. 2º** A iden ficação das pessoas de que trata esta Lei se dará por meio de cartão e de adesivo expedidos pelo Execu vo Municipal, mediante comprovação médica.
+**Art. 2º** A identificação das pessoas de que trata esta Lei se dará por meio de cartão e de adesivo expedidos pelo Executivo Municipal, mediante comprovação médica.
 
-**Art. 3º** O Execu vo Municipal envidará esforços, por meio de suas secretarias, para a realização de palestras, debates, aulas e seminários de discussão que contribuam para a conscien zação e a divulgação de informações acerca da fibromialgia, bem como para promover o disposto na Lei nº 11.801, de 6 de março de 2015, que incluiu a efeméride Dia de Conscien zação sobre a Fibromialgia no Calendário de Datas Comemora vas e de Conscien zação do Município de Porto Alegre.
+**Art. 3º** O Executivo Municipal envidará esforços, por meio de suas secretarias, para a realização de palestras, debates, aulas e seminários de discussão que contribuam para a conscientização e a divulgação de informações acerca da fibromialgia, bem como para promover o disposto na Lei nº 11.801, de 6 de março de 2015, que incluiu a efeméride Dia de Conscientização sobre a Fibromialgia no Calendário de Datas Comemorativas e de Conscientização do Município de Porto Alegre.
 
 **Art. 4º** Esta Lei entra em vigor na data de sua publicação.
 
@@ -46,7 +46,7 @@ Documento assinado eletronicamente por João Carlos Cavalheiro Nedel, Vereador, 
 
 Documento assinado eletronicamente por Reginaldo da Luz Pujol, Presidente, em 15/07/2020, às 18:08, conforme horário oficial de Brasília, com fundamento no Art. 10, § 2º da Medida Provisória nº 2200-2/2001 e nas Resoluções de Mesa nºs 491/15, 495/15 e 504/15 da Câmara Municipal de Porto Alegre.
 
-A auten cidade deste documento pode ser conferida no site h ps://sei.camarapoa.rs.gov.br, informando o código verificador 0152284 e o código CRC EF6EB549.
+A auten cidade deste documento pode ser conferida no site https://sei.camarapoa.rs.gov.br, informando o código verificador 0152284 e o código CRC EF6EB549.
 
 Referência: Processo nº 087.00106/2019-55 SEI nº 0152284
 

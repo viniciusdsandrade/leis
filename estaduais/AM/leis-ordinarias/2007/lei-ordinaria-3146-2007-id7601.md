@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.146, de 06 de julho de 2007
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3146 de 06/07/2007
 
 DISPÕE sobre a instituição do “Dia do Boi Bumbá”, com a finalidade de enaltecer a cultura regional amazônica e a formação folclórica da região.
@@ -26,5 +24,3 @@ DISPÕE sobre a instituição do “Dia do Boi Bumbá”, com a finalidade de en
 **Art. 3º** - As despesas decorrentes da execução desta lei correrão à conta de verbas próprias, consignadas no orçamento e suplementadas se necessário.
 
 **Art. 4º** - Esta lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 475, de 01 de agosto de 2013
 
-Assembleia Legislativa do Estado de Rondônia.
-
 DECRETO LEGISLATIVO N° 475, DE 1° DE AGOSTO DE 2013
 
 Aprova o nome do Senhor Benedito Antônio Alves para ocupar o cargo de Conselheiro do Tribunal de Contas do Estado de Rondônia.

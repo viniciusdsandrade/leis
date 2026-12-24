@@ -30,5 +30,3 @@ RESOLUÇÃO LEGISLATIVA:
 **Art. 3º** - As despesas decorrentes da aplicação desta Resolução correrão à conta das dotações orçamentárias consignadas, podendo ser suplementadas se necessárias.
 
 **Art. 4º** - Esta lei entra em vigor na data da sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

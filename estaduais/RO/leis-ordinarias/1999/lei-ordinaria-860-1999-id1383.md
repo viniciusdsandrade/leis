@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 •
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 860 ,DE 16 DE DEZEMBRO DE 1999.
 
 Autoriza o Poder Executivo a instituir o Programa de Educação Tributária - PET.

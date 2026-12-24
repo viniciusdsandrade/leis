@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 297, de 27 de outubro de 2009
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 297,27 DE OUTUBRO DE 2009.
 
 Concede a Medalha do Mérito Legislativo ao Senhor Major PM Antônio Matias de Alcântara.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.559, de 07 de outubro de 2010
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3559 de 07/10/2010
 
 OBRIGA os cartórios do Estado do Amazonas a recepcionar para protesto os créditos condominiais, decorrentes de quotas de rateio de despesas e os decorrentes de quotas extras, com os seus respectivos encargos moratórios e dá outras providências. (De autoria do Deputado Luiz Castro)
@@ -46,5 +44,3 @@ c) endereço profissional;
 d) endereço eletrônico.
 
 **Art. 5º** - Esta lei entrará em rigor na data de sua publicação, revogando todas as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

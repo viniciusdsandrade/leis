@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 2.920, de 04 de dezembro de 2012
 
-Assembleia Legislativa do Estado de Rondônia.
-
 ,' LEI N° 2.920, DE 4 DE DEZEMBRO DE 2012
 
 Dispõe sobre a instituição da segunda semana de junho de cada ano, a Semana de Combate à Exploração do Trabalho da Criança e do Adolescente.

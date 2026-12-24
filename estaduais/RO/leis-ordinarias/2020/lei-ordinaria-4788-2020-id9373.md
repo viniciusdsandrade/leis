@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 108 Disponibilização: 08/06/2020 Publicação: 06/06/2020
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 4.788, DE 4 DE JUNHO DE 2020.
 
 Dispõe sobre as penalidades ao descumprimento das medidas de saúde para o enfrentamento do novo Coronavírus - COVID- 19 e dá outras providências.
@@ -47,8 +45,6 @@ II - para as infrações de natureza gravíssima, o valor da multa será de R$ 6
 
 **Parágrafo único.** Em caso de reincidência os valores poderão ser dobrados, com a devida interdição do local, sem prejuízo de outras sanções constantes em normas específicas.
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=13321673&in… 1/2
-
 **Art. 4º.** A aplicação das multas dar-se-á sem prejuízo da adoção de medidas administrativas como a apreensão, interdição, cassação de alvará e o emprego de força policial, bem como da responsabilização penal, pela caracterização de crime contra a saúde pública, tipificado no artigo 268 do Código Penal.
 
 **Art. 5°.** Para a aplicação das multas, a responsabilidade da pessoa jurídica não exclui a da pessoa física, na medida de sua culpabilidade.
@@ -73,10 +69,4 @@ Palácio do Governo do Estado de Rondônia, em 4 de junho de 2020, 132° da Rep�
 
 MARCOS JOSÉ ROCHA DO SANTOS Governador
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 05/06/2020, às 16:53, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0011853801 e o código CRC BD657D36.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.182338/2020-82 SEI nº 0011853801
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=13321673&in… 2/2
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 05/06/2020, às 16:53, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.

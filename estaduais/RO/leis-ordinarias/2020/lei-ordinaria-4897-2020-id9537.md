@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 237 Disponibilização: 07/12/2020 Publicação: 04/12/2020
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 4.897, DE 4 DE DEZEMBRO DE 2020. Autoriza o Poder Executivo a celebrar Termo Aditivo ao contrato firmado com a União com amparo da Lei Federal n° 9.496, de 11 de setembro de 1997, para estabelecimento das alterações autorizadas pela Lei Complementar Federal n° 173, de 27 de maio de 2020.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte Lei:
@@ -37,14 +35,6 @@ Palácio do Governo do Estado de Rondônia, em 4 de dezembro de 2020, 133° da R
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=16824308&infra\_s… 1/2
-
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 04/12/2020, às 13:46, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 04/12/2020, às 13:46, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do
 
 Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0015021946 e o código CRC 6ADA396E.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0030.379675/2020-83 SEI nº 0015021946
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=16824308&infra\_s… 2/2

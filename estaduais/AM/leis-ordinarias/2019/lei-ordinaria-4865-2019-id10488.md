@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.865, de 15 de julho de 2019
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 4.865, DE 15 DE JULHO DE 2019.
 
 REAJUSTA, na forma que especifica, a remuneração dos Policiais Militares e Bombeiros Militares do Estado do Amazonas, prevista na Lei n. 3.725, de 19 de março de 2012.
@@ -30,5 +28,3 @@ DECRETA:
 **Art. 2.º** As despesas decorrentes da execução desta Lei correrão à conta da dotação orçamentária específica, consignada no orçamento do Poder Executivo para a Polícia Militar e Corpo de Bombeiros Militar do Estado do Amazonas.
 
 **Art. 3.º** Revogadas as disposições em contrário, esta Lei entra em vigor na data de sua publicação, respeitado o disposto no artigo 1.º desta Lei.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

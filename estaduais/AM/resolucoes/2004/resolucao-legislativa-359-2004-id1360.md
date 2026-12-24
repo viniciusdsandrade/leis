@@ -32,5 +32,3 @@ II - os servidores do Poder Legislativo do Estado do Amazonas que perceberem ven
 **Parágrafo único** - os servidores que perceberem vencimentos acima de 06 (seis) Salários Mínimos terão direito à bolsa de estudo de 50% (cinqüenta por cento) do valor da mensalidade, obedecido o seguinte critério: se o que exceder o disposto no inciso II não for suficiente para pagar os outros 50% (cinqüenta por cento) da mensalidade, fica o Poder Legislativo obrigado a complementar a parte restante de modo que o salário final do servidor bolsista nunca seja inferior a seis salários mínimos.
 
 **Art. 2º** - Revogadas as disposições em contrário esta Resolução entrará em vigor na data de sua publicação, com efeitos financeiros a contar de 1º de novembro de 2004. P
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

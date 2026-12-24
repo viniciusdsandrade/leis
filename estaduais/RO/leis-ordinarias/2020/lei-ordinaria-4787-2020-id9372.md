@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 106 Disponibilização: 04/06/2020 Publicação: 04/06/2020
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 4.787, DE 3 DE JUNHO DE 2020.
 
 Autoriza o Poder Executivo a alterar a classificação funcional e abrir Crédito Adicional Suplementar por Anulação, até o valor de R$ 290.259.811,00, em favor da Unidade Orçamentária Fundo Previdenciário Capitalizado do IPERON - FUNPRECAP.
@@ -41,18 +39,10 @@ CRÉDITO POR ANULAÇÃO REDUZ
 
 13.012.09.999.1019.9999 RESERVA DE CONTINGÊNCIA 3390 0241 290.259.811,00
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=13299253&in… 1/2
-
 ## ANEXO II
 
 CRÉDITO ADICIONAL SUPLEMENTAR POR ANULAÇÃO SUPLEMENTA
 
 13.012.99.997.1019.9999 RESERVA DE CONTINGÊNCIA 9999 0241 290.259.811,00
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 03/06/2020, às 17:14, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0011833271 e o código CRC CE9F919A.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.158674/2020-57 SEI nº 0011833271
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=13299253&in… 2/2
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 03/06/2020, às 17:14, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.

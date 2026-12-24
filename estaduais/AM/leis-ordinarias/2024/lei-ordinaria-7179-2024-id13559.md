@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.179, de 13 de novembro de 2024
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.179, DE 13 DE NOVEMBRO DE 2024.
 
 INSTITUI o Dia dos Heróis Militares.
@@ -28,5 +26,3 @@ DECRETA:
 **Parágrafo único.** A data, ora instituída por esta Lei, passa a integrar o Calendário Oficial de Eventos do Estado do Amazonas.
 
 **Art. 2º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

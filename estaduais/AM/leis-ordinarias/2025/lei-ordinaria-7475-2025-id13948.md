@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.475, de 28 de abril de 2025
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.475, DE 28 DE ABRIL DE 2025.
 
 INSTITUI a Campanha Novembro Verde com o objetivo de trazer conscientização e sensibilização sobre a ostomia.
@@ -36,5 +34,3 @@ II – realização de atos lícitos e úteis para a consecução dos objetivos 
 **Art. 3º** Durante o referido mês, em atenção à campanha Novembro Verde - Mês de conscientização e sensibilização da ostomia, a Assembleia Legislativa do Estado do Amazonas deverá priorizar a discussão e a votação de proposições legislativas que, de forma direta ou indireta, beneficiem pessoas com ostomia.
 
 **Art. 4º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

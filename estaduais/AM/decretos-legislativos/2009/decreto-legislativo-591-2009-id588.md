@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 591, de 26 de novembro de 2009
 
-PODER LEGISLATIVO
-
 DECRETO LEGISLATIVO Nº 591 de 26/11/2009
 
 Ementa:

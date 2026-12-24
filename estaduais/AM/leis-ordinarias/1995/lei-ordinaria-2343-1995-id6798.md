@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.343, de 19 de julho de 1995
 
-PODER LEGISLATIVO
-
 LEI Nº 2343 de 19/07/1995
 
 DISPÕE sobre o Plano de Cargos e Salários dos servidores da Secretaria de Estado da Fazenda e dá outras providências.

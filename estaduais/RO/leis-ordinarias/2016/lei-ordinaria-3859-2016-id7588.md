@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N. 3.859 , DE 19 DE JULHO DE 2016. Retifica o Anexo II, da Lei n° 3.811, de 19 de maio de 2016, que autorizou o Poder Executivo a abrir crédito adicional por anulação no Orçamento- Programa do Estado de Rondônia para o exercício de 2016.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei: Art. I°. O Anexo II, da Lei n° 3.811, de 19 de maio de 2016, que autorizou o Poder Executivo a abrir crédito adicional por anulação no Orçamento-Programa do Estado de Rondônia para o exercício de 2016, passa a vigora com a seguinte retificação: Onde se lê:

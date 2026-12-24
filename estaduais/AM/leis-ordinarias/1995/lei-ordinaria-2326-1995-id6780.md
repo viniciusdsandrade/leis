@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.326, de 08 de maio de 1995
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2326 de 08/05/1995
 
 CRIA A SOCIEDADE DE ECONOMIA MISTA DENOMINADA COMPANHIA DE DESENVOLVIMENTO DO ESTADO DO AMAZONAS - CIAMA E DÁ OUTRAS PROVIDÊNCIAS.
@@ -38,5 +36,3 @@ CRIA A SOCIEDADE DE ECONOMIA MISTA DENOMINADA COMPANHIA DE DESENVOLVIMENTO DO ES
 **Art. 9º** - Fica o Poder Executivo autorizado a abrir crédito especial no valor de R$ 36.000.000,00 (TRINTA E SEIS MILHÕES DE REAIS) para as obrigações de que trata o art. 4º desta lei.
 
 **Art. 10** - Revogadas as disposições em contrário, esta Lei entrará em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

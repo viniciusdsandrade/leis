@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.554, de 20 de agosto de 2010
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3554 de 20/08/2010
 
 INSTITUI o Programa de Incentivo à Expansão e Modernização do Transporte Público sobre Trilhos no Estado do Amazonas e dispõe sobre a isenção do ICMS nas operações com bens e mercadorias a ele destinado. (De autoria do Poder Executivo)
@@ -44,5 +42,3 @@ IV - integrados ao ativo permanente do adquirente no caso de bens e que permane�
 **Parágrafo único.** Fica o Poder Executivo autorizado a estabelecer outras formas e condições que se fizerem necessárias à execução da presente Lei.
 
 **Art. 4.°** Revogadas as disposições em contrário, esta Lei entra em vigor na data de sua publicação no Diário Oficial do Estado.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

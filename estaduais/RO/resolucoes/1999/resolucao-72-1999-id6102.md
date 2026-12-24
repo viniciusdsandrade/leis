@@ -15,10 +15,6 @@ baixado_em: 2026-10-15
 
 tr 8.0. IItI 1 n° -- d~ / •. -..•. O" / 19 .
 
-ESTADO DE RONDONIA
-
-ASSEMBLÉIA LEGISLATIVA
-
 ~ E S o L U ç Ã o N° 072/99
 
 Institui no âmbito da Assembléia Legislativa do Estado de Rondônia, Programa Especial de Demissão Voluntária - PEDV, destinado aos servidores do Quadro regidos pela Consolidação das Leis do Trabalho -CLT.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.700, de 04 de janeiro de 2024
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.700, DE 4 DE JANEIRO DE 2024.
 
 INSTITUI a Semana da Ciência, Tecnologia e Inovação nas escolas do ensino fundamental e médio das redes de ensino Público e Privado do Estado do Amazonas.
@@ -44,5 +42,3 @@ IV – distribuição de material informativo acessível e didático para ampla 
 **Art. 4º** Para os fins previstos, o Poder Executivo poderá, mediante decreto, disciplinar normas complementares para o fiel cumprimento desta Lei.
 
 **Art. 5º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

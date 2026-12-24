@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.040, de 06 de janeiro de 2026
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 8.040, DE 6 DE JANEIRO DE 2026.
 
 DISPÕE sobre a garantia de acesso prioritário a programas de doação e distribuição de sangue para pacientes com talassemia.
@@ -40,5 +38,3 @@ DECRETA:
 **§ 2º** Poderão ser estabelecidos incentivos fiscais ou benefícios para empresas que promoverem programas internos de doação de sangue direcionados às necessidades de pacientes com talassemia.
 
 **Art. 5º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

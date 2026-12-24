@@ -15,8 +15,6 @@ baixado_em: 2026-10-15
 
 ESTADO DE RONOONIA
 
-ASSEMBLÉIA LEGISLATIVA
-
 RESOLUÇÃO Nº 01 /84
 
 Dispõe sobre a concessao de IIGratificação de Atividade de T r a n s p o r t e O f i c i a 1 II •

@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 573, de 12 de novembro de 2014
 
-Assembléia Legislativa do Estado de Rondônia
-
 DECRETO LEGISLATIVO N° 573, DE 12 DE NOVEMBRO DE 2014.
 
 Concede o Título Honorífico de Cidadão do Estado de Rondônia, in memorian, ao Senhor Vandeci Rack.

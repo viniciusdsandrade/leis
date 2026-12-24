@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.201, de 05 de junho de 2020
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.201, DE 5 DE JUNHO DE 2020.
 
 INSTITUI a Semana Estadual do Brincar.
@@ -26,5 +24,3 @@ DECRETA:
 **Art. 1.º** Fica instituída a Semana Estadual do Brincar, a ser realizada, anualmente, de 23 a 28 de maio, passando a integrar o Calendário de Eventos Oficiais do Estado do Amazonas.
 
 **Art. 2.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 3.259, de 28 de novembro de 2013
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEIN. 3.259 , DE 28 DE NOVEMBRO DE 2013.
 
 Determina a comunicação, por parte dos hospitais, clínicas e postos de saúde que integram as redes pública e privada de saúde, das ocorrências envolvendo embriaguez e ou consumo de drogas por crianças ou adolescentes, na forma que especifica.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.057, de 27 de dezembro de 2019
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.057, DE 27 DE DEZEMBRO DE 2019.
 
 DISPÕE sobre a colocação de código QR em todas as placas de obras públicas estaduais para leitura e fiscalização eletrônica por dispositivos móveis.
@@ -54,5 +52,3 @@ X – nome do agente público responsável pela fiscalização da obra.
 **Art. 3.º** O Poder Executivo disponibilizará em sítio eletrônico próprio, todas as informações referentes aos procedimentos licitatórios, tais como laudos, relatórios, recibos e todos os documentos pertinentes ao processo de licitação e execução das obras no Estado, com uma interface simples para acesso de todos os munícipes.
 
 **Art. 4.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

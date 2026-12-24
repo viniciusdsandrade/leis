@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.101, de 15 de dezembro de 2006
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3101 de 15/12/2006
 
 MODIFICA o artigo 2° da Lei n° 3.060, de 26 de maio de 2006.
@@ -54,5 +52,3 @@ a) promoção do relacionamento institucional;
 b) organização e publicação de relatórios periódicos das atividades desenvolvidas pelo PROSAMIM".
 
 **Art. 2.°** Esta Lei entra em vigor na data de sua publicação, retroagindo seus efeitos a 1° de março de 2006.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

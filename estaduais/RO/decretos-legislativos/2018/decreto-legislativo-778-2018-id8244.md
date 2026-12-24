@@ -16,8 +16,6 @@ baixado_em: 2026-10-15
 
 AutO'\"~tc-L~~..,L.J.aIl~~rbrb D. O. nO
 
-Assembleia Legislativa do Estado de Rondônia
-
 DECRETO LEGISLATIVO N° 778, DE 6 DE MARÇO DE 2018.
 
 Concede o Título de Cidadão Honorífico do Estado de Rondônia ao Dr. Walter E. Aguiar.

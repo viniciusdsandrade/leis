@@ -26,8 +26,6 @@ d· •• 1943 \\ II \ ~ :"
 
 1.,' 1981 RONDÓNIA
 
-Assembleia Legislativa do Estado de Rondônia.
-
 DECRETO LEGISLATIVO N° 404, DE 20 DE OUTUBRO DE 2011.
 
 Concede Título Honorífico de Cidadã do Estado de Rondônia a Senhora Lúcia Tereza Rodrigues dos Santos.

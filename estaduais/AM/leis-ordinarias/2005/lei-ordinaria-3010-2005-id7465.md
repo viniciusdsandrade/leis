@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.010, de 07 de dezembro de 2005
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3010 de 07/12/2005
 
 AUTORIZA o Poder Executivo a contratar financiamento externo com instituição financeira estrangeira, e dá outras providências.
@@ -28,5 +26,3 @@ AUTORIZA o Poder Executivo a contratar financiamento externo com instituição f
 **Art. 4°** - O orçamento do Estado consignará, anualmente, os recursos necessários ao atendimento da contrapartida financeira do Estado e das despesas relativas à amortização do principal, juros e demais encargos decorrentes da operação de crédito autorizada por esta Lei.
 
 **Art. 5°** - Esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

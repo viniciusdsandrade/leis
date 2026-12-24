@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.155, de 26 de julho de 2007
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3155 de 26/07/2007
 
 AUTORIZA o Poder Executivo a conceder o direito real de uso do imóvel que especifica, para fins de implantação de empreendimentos industriais, beneficiários de incentivos fiscais.
@@ -30,5 +28,3 @@ Livro 2 de Registro Geral do 2º Ofício de Registro de Imóveis de Manaus, situ
 **Art. 4.º** O imóvel objeto da concessão poderá ser alienado, preenchidos os requisitos constantes do artigo 45 da Lei nº 2.754, de 29 de outubro de 2002, assegurando-se ao concessionário o direito de preferência na aquisição.
 
 **Art. 5.º** Esta lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

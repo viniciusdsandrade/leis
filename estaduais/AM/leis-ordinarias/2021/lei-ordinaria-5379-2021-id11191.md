@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.379, de 06 de janeiro de 2021
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.379, DE 6 DE JANEIRO DE 2021.
 
 ALTERA a Lei Promulgada n. 4.546, de 4 de janeiro de 2018, que “INSTITUI a Semana Estadual do Rim e dá outras providências”.
@@ -32,5 +30,3 @@ VI - sensibilizar a sociedade e o Poder Público sobre o seu papel na melhoria d
 VII - estabelecer que a creatinina sérica e a pesquisa de proteína na urina façam parte dos exames médicos anuais. ...........................................................................................................”(NR)
 
 **Art. 2.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

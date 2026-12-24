@@ -47,7 +47,7 @@ V - os valores arrecadados com a venda dos lotes pertencentes à SEFIN, serão d
 
 VI - os valores arrecadados com a venda dos lotes pertencentes à SUGESP, serão depositados em conta corrente ÚNICA DO ESTADO.
 
-**Art. 4°.** Esta Lei entra em vigor na data de sua publicação. Palácio do Governo do Estado de Rondônia, em 7 de novembro de 2019, 131° da República. MARCOS JOSÉ ROCHA DOS SANTOS Governador https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=9952117&infr... 1/7
+**Art. 4°.** Esta Lei entra em vigor na data de sua publicação. Palácio do Governo do Estado de Rondônia, em 7 de novembro de 2019, 131° da República. MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 CEP: 76.801-189 - Fone: (69) 3218-5605 - 5645 www.al.ro.leg.br
 
@@ -833,7 +833,7 @@ BM-1804
 
 BM-1963 | 219
 
-BANDEIRANTE 1993 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=9952117&infr.. 4/7
+BANDEIRANTE 1993
 
 SEI/ABC - 8779394
 
@@ -1451,4 +1451,4 @@ YAMAHA NBX-0136 748156615 E308E-018616 YBR 125 CC E 9C6KE0100Y0017989Śł
 
 HONDA R$10,00 CG 125 FAN JC30E77095578
 
-R$1.163.945,00 sei! e Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 08/11/2019, às 13:59, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 19 e 2º, do Decreto n° 21.794, de 5 Abril de 2017. A autenticidade deste documento pode ser conferida no site portal do SEL, informando o código verificador 8779394 e o código CRC 22DF2F58. mente o Processo n° 0064.403550/2019-51 SEl n° 8779394 Referência: Caso responda esta Lei, indicar expre https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=9952117&infr... 7/7
+R$1.163.945,00 sei! e Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 08/11/2019, às 13:59, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 19 e 2º, do Decreto n° 21.794, de 5 Abril de 2017.  mente o Processo n° 0064.403550/2019-51 SEl n° 8779394 Referência: Caso responda esta Lei, indicar expre

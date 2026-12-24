@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 3.174, de 06 de setembro de 2013
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N. 3.174 ,DE06 DE SETEMBRO DE 2013.
 
 Institui o Dia Estadual do Mototaxista c Motoboy. no âmbito do Estado de Rondônia.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.390, de 08 de maio de 1996
 
-PODER LEGISLATIVO
-
 LEI Nº 2390 de 08/05/1996
 
 (Lei Hanan) INSTITUI regimes especiais de tributação como mecanismos para interiorizar o desenvolvimento, incrementar as atividades industriais e revitalizar o comércio, e dá outras providências.

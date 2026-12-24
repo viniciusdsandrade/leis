@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 525, de 14 de dezembro de 2007
 
-PODER LEGISLATIVO
-
 DECRETO LEGISLATIVO Nº 525 de 14/12/2007
 
 Ementa:

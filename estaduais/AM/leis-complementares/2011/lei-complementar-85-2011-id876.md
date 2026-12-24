@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 85, de 01 de junho de 2011
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI COMPLEMENTAR Nº 85/2011 de 01/06/2011
 
 Ementa: ALTERA dispositivos da Lei Complementar n. 11, de 17 de dezembro de 1993, e dá outras providências.
@@ -34,5 +32,3 @@ Texto:
 **Parágrafo único.** Aplicam-se ao GAECO as normas regulamentares do GECOC até ulterior disposição em contrário,
 
 **Art. 4º** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

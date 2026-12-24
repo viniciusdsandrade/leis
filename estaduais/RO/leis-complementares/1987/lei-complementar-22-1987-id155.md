@@ -159,8 +159,6 @@ II - a de demissão, além dos casos expres sos, se exercer atividades remunerad
 
 **Art. 19** - Para cada Comissão Processante da Assessoria Jurídica desta Secretaria, Permanente, haverá um membro e um membro temporario ou especial da categoria funcional do sindica to ou processado, ambos escolhidos pelo Secretário de Estado da Saúde.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 ### TÍTULO IV DAS DISPOSIÇÕES FINAIS E TRANSITÓRIAS
 
 #### CAPÍTULO I DAS DISPOSIÇÕES FINAIS

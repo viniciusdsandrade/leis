@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.641, de 26 de julho de 2011
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3641 de 26/07/2011
 
 ALTERA, na forma que especifica a Lei n. 3.279, de 22 de julho de 2008.
@@ -34,5 +32,3 @@ II - pagamento do 15.º (décimo quinto) salário, quando atingidas as metas.”
 Decreto n. 27.040, de 05 de outubro de 2007.” “Art. 12. Os recursos financeiros do Fundo Estadual de Incentivo ao Cumprimento de Metas da Educação Básica serão destinados ao pagamento do Prêmio de Incentivo previsto nos artigos 7.º e 8.º desta Lei e do Prêmio Escola de Valor, instituído pelo Decreto n.° 27.040, de 05 de outubro de 2007.”
 
 **Art. 3.º** Revogadas as disposições em contrário, esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

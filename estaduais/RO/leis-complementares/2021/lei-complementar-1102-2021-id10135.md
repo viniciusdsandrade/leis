@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 213 Disponibilização: 27/10/2021 Publicação: 26/10/2021
 
-GOVERNADORIA - CASA CIVIL
-
 LEI COMPLEMENTAR Nº 1.102, DE 26 DE OUTUBRO DE 2021. Organiza a Polícia Penal Estadual, nos termos do artigo 144 e § 5º-A da Constituição Federal, e altera as Leis Complementares n° 728, de 27 de agosto de 2013 e n° 965, de 20 de dezembro de 2017.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei Complementar:
@@ -45,7 +43,7 @@ V - planejar operações de segurança aos policiais penais, supervisionar e exe
 
 VI - promover e participar de integração com órgãos nacionais e internacionais relacionados à segurança pública;
 
-VII - realizar a escolta e transporte de pessoas privadas de liberdade no âmbito do sistema penitenciário; https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23930455&i… 1/24
+VII - realizar a escolta e transporte de pessoas privadas de liberdade no âmbito do sistema penitenciário;
 
 VIII - exercer ações de prevenção e repressão ao crime organizado nos estabelecimentos penais ou a eles relacionados, ressalvadas as competências da Polícia Judiciária; e
 
@@ -97,8 +95,6 @@ VI - a Insígnia; e
 
 VII - a Identidade Funcional.
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23930455&i… 2/24
-
 **Parágrafo único.** Compete ao Secretário de Estado da Justiça estabelecer ou modificar o conteúdo, a forma, utilização ou outras regulamentações acerca dos símbolos, vestes ou outros elementos de identificação da instituição e seus servidores.
 
 ### TÍTULO II DAS DISPOSIÇÕES ESTATUTÁRIAS
@@ -128,8 +124,6 @@ https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web
 **Art. 10.** Ato do Poder Executivo regulará os critérios de desenvolvimento da carreira.
 
 #### CAPÍTULO III DA FORMAÇÃO
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23930455&i… 3/24
 
 **Art. 11.** O curso de formação inicial será presencial e ministrado pelo órgão de ensino da SEJUS e terá:
 
@@ -177,7 +171,7 @@ III - tratamento compatível com o nível do cargo desempenhado;
 
 IV - uso das insígnias, distintivos, vestes e documentos de identidade funcional, conforme modelos oficiais e válidos em todo território nacional;
 
-V - portar arma, ainda que fora de serviço ou aposentado, nos termos da legislação específica; https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23930455&i… 4/24
+V - portar arma, ainda que fora de serviço ou aposentado, nos termos da legislação específica;
 
 VI - arma de fogo, colete balístico e algemas, na modalidade de cautela permanente ou provisória;
 
@@ -213,7 +207,7 @@ XI - durante o curso de formação técnico-profissional, observada a finalidade
 
 I - identificar, inspecionar e controlar a entrada e a saída de pessoas, de veículos e de materiais nos estabelecimentos penais;
 
-II - identificar, inspecionar e fiscalizar pessoas em cumprimento de penas restritivas de direito, de penas privativas de liberdade executadas em regime semiaberto ou aberto e de medidas cautelares diversas da prisão, bem como orientá-las quanto às normas disciplinares, seus direitos e seus deveres previstos em Lei; https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23930455&i… 5/24
+II - identificar, inspecionar e fiscalizar pessoas em cumprimento de penas restritivas de direito, de penas privativas de liberdade executadas em regime semiaberto ou aberto e de medidas cautelares diversas da prisão, bem como orientá-las quanto às normas disciplinares, seus direitos e seus deveres previstos em Lei;
 
 III - identificar, gerenciar e aplicar os recursos necessários à antecipação, prevenção, negociação e atuação na resolução de crises e eventos danosos no âmbito do sistema prisional;
 
@@ -249,7 +243,7 @@ XVIII - apoiar na coleta de dados biométricos, bem como na coleta e preservaç�
 
 XIX - executar, quando solicitadas ou determinadas, medidas assecuratórias da incolumidade física das autoridades e servidores da execução penal, policiais penais, dignitários e de seus familiares, quando se encontrem em situação de risco em razão do cargo;
 
-XX - realizar, na forma do regulamento específico, o policiamento ostensivo em todo o perímetro externo dos estabelecimentos prisionais, através de rondas periódicas e abordagem de suspeitos; https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23930455&i… 6/24
+XX - realizar, na forma do regulamento específico, o policiamento ostensivo em todo o perímetro externo dos estabelecimentos prisionais, através de rondas periódicas e abordagem de suspeitos;
 
 XXI - realizar busca e revista pessoal, nos termos do regulamento específico;
 
@@ -301,8 +295,6 @@ I - dirigir, planejar, coordenar, supervisionar, sistematizar e padronizar as a�
 
 II - dirigir e ordenar as atividades referentes à administração pessoal, financeiro, material, serviços complementares e de apoio administrativo;
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23930455&i… 7/24
-
 III - lotar e remover policiais penais, técnicos administrativos do órgão e outros servidores que exerçam suas atividades na Polícia Penal;
 
 IV - expedir instruções normativas de caráter policial ou administrativo;
@@ -341,7 +333,7 @@ XVI - garantir e proporcionar condições para a harmônica integração social 
 
 I - elaborar, desenvolver, implementar, coordenar, acompanhar, supervisionar e avaliar o planejamento e o orçamento, bem como as atividades de estatística da Polícia Penal;
 
-II - dirigir, orientar e articular a elaboração de programas e planos de ação dos órgãos que compõem a instituição de Polícia Penal; https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23930455&i… 8/24
+II - dirigir, orientar e articular a elaboração de programas e planos de ação dos órgãos que compõem a instituição de Polícia Penal;
 
 III - estudar e propor soluções de criação e modificação de caráter estrutural e funcional existentes no Sistema Penal;
 
@@ -379,8 +371,6 @@ V - dirigir, orientar e articular a elaboração de programas, projetos e planos
 
 VI - analisar e sistematizar os dados policiais colhidos em todos os estabelecimentos penais da respectiva regional e Divisões Policiais Especializadas vinculadas a atividade fim;
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23930455&i… 9/24
-
 VII - dirigir as ações de prevenção e repressão ao crime organizado nos estabelecimentos penais ou a eles relacionados, ressalvadas as competências da Polícia Judiciária;
 
 VIII - fiscalizar periodicamente o controle do acervo de munições, explosivos, produtos controlados e armas de fogo enquanto componentes bélicos pertencentes à Polícia Penal, nas respectivas regionais; e
@@ -417,7 +407,7 @@ X - garantir e proporcionar condições para a harmônica integração social do
 
 **Art. 29.** A Chefia de Núcleo Administrativo, escolhida pelo Diretor Geral da Polícia Penal, será exercida exclusivamente por Policial Penal de carreira da classe Comissário ou acima, e será diretamente subordinada à Diretoria do estabelecimento penal.
 
-**Art. 30.** Ao Chefe de Núcleo Administrativo do estabelecimento penal compete: https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23930455… 10/24
+**Art. 30.** Ao Chefe de Núcleo Administrativo do estabelecimento penal compete:
 
 I - organizar e manter atualizado o cadastro funcional dos servidores lotados no estabelecimento;
 
@@ -459,7 +449,7 @@ XIV - elaborar projetos para participação da população custodiada em ativida
 
 XX - classificar, distribuir, controlar e arquivar todos os documentos que derem entrada e tramitarem no estabelecimento penal;
 
-XXI - encaminhar semanalmente, por meio de sistema eletrônico, ou via e-mail, a relação geral de presos (as) ao Diretor Regional; https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23930455&… 11/24
+XXI - encaminhar semanalmente, por meio de sistema eletrônico, ou via e-mail, a relação geral de presos (as) ao Diretor Regional;
 
 XXII - solicitar e controlar o mapa de alimentação dos presos (as);
 
@@ -501,7 +491,7 @@ XIII - ouvir e atender, sempre que possível, as reclamações e pedidos e suges
 
 XIV - registrar em formulário próprio os incidentes disciplinares e recompensas das pessoas presas, anexando-o aos prontuários dos envolvidos;
 
-XV - encaminhar relatório ao Diretor do estabelecimento penal sobre eventuais incidentes disciplinares e recompensas aos presos(as); https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23930455… 12/24
+XV - encaminhar relatório ao Diretor do estabelecimento penal sobre eventuais incidentes disciplinares e recompensas aos presos(as);
 
 XVI - promover e coordenar as atividades laborais de conservação, restauração, limpeza e melhoramento das dependências internas da unidade penal e seus equipamentos;
 
@@ -540,8 +530,6 @@ V - supervisionar e controlar as atividades de segurança interna do estabelecim
 VI - atuar preventivamente, observando os ditames legais e Constitucionais;
 
 VII - comunicar aos presos (as) as normas disciplinares e suas alterações e adverti-los quando de sua violação;
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23930455… 13/24
 
 VIII - oportunizar, sempre que solicitado, a entrevista da pessoa presa com a Diretoria e Chefias de núcleos do estabelecimento penal;
 
@@ -589,8 +577,6 @@ VI - o Assessor Especial III da Assessoria Técnica da SEJUS;
 
 VII - o Diretor Administrativo da Polícia Penal;
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23930455… 14/24
-
 VIII - os Diretores Regionais da Polícia Penal;
 
 IX - o Diretor da Escola Estadual de Serviços Penais; e
@@ -635,8 +621,6 @@ XIII - deliberar sobre matéria relevante que lhe for submetida pelo Diretor-Ger
 
 **Art. 37.** O Conselho Superior da Polícia Penal contará com um(a) secretário(a) para seus expedientes, reunir-se-á ordinariamente, uma vez a cada três meses e, extraordinariamente, sempre que convocado pelo presidente ou vice presidente.
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23930455… 15/24
-
 **§ 1°** Serão toleradas duas faltas do membro do Conselho, durante o ano, em reuniões ordinárias, quando então dar-se-á sua exclusão, a menos que tais faltas se justifiquem por afastamento regular e legal, por motivo de saúde ou relevante, conforme avaliação do próprio Conselho Superior.
 
 **§ 2°** As funções de membro do Conselho da Polícia Penal serão irrecusáveis e exercidas sem prejuízo das funções próprias do cargo.
@@ -670,8 +654,6 @@ II - prestar assessoria à Diretoria Geral da Polícia Penal e aos Diretores Reg
 III - atuar em operações de intervenção tática nas unidades penais em casos de motins e rebeliões, bem como nas ações de interesse da SEJUS e Polícia Penal, quando solicitado;
 
 IV - decidir nas ações de intervenção tática em execução, buscando orientar os servidores da unidade penal em crise quanto a eventuais participações e apoio nas ocorrências, inclusive quanto ao acesso ao perímetro interno, de forma a resguardar a segurança da operação;
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23930455… 16/24
 
 V - atuar em missões nacionais, conforme ato do Poder Executivo;
 
@@ -715,7 +697,7 @@ XII - intervir, direta ou indiretamente, em situações de emergência que compr
 
 I - praticar ato definido como infração penal que, por sua natureza e configuração, o incompatibilize para o exercício da função de Policial Penal, quer seja por meio de abuso de poder, quer seja se valendo da condição de Policial Penal;
 
-II - praticar qualquer ato de discriminação, tais como de gênero, raça, crença, religião ou orientação sexual; https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23930455… 17/24
+II - praticar qualquer ato de discriminação, tais como de gênero, raça, crença, religião ou orientação sexual;
 
 III - revelar fato, senha ou informação de natureza reservada, sigilosa ou que possa fragilizar a segurança de estabelecimento penal ou da Secretaria de Estado da Justiça de que tenha ciência em razão do cargo ou função;
 
@@ -745,7 +727,7 @@ XV - conceder ou receber indevidamente diárias;
 
 XVI - recusar-se injustificadamente a ser submetido à inspeção médica determinada por autoridade competente;
 
-XVII - deixar de comunicar ao superior imediato, ou equivalente, informações de que tiver conhecimento quanto à segurança nas unidades prisionais que possam causar comoção ou repercussão negativa para a administração prisional; https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23930455… 18/24
+XVII - deixar de comunicar ao superior imediato, ou equivalente, informações de que tiver conhecimento quanto à segurança nas unidades prisionais que possam causar comoção ou repercussão negativa para a administração prisional;
 
 XVIII - publicar, divulgar ou concorrer para a publicação, sem a devida autorização da autoridade competente, nos meios de comunicação existentes, de documentos oficiais, imagens ou fatos ocorridos em estabelecimentos penais, que possa causar comoção ou repercussão negativa para a administração prisional;
 
@@ -781,9 +763,7 @@ c) havendo recusa do policial penal ao tratamento, a dependência química não 
 
 d) as penalidades a que se refere a alínea anterior deverão resultar de procedimento administrativo disciplinar que assegure o contraditório e a ampla defesa;
 
-e) a recusa ao tratamento será objeto de apuração em procedimento administrativo disciplinar no qual, atestada a inaptidão do Policial Penal ao serviço e assegurados os princípios do contraditório e da https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23930455… 19/24
-
-ampla defesa, poderá resultar a demissão a bem do serviço público;
+e) a recusa ao tratamento será objeto de apuração em procedimento administrativo disciplinar no qual, atestada a inaptidão do Policial Penal ao serviço e assegurados os princípios do contraditório e da ampla defesa, poderá resultar a demissão a bem do serviço público;
 
 f) este inciso não se aplica ao caso de policial penal ter sido flagrado efetivamente no exercício de suas funções fazendo uso da substância entorpecente, caso em que transcorrerá o devido Procedimento Administrativo Disciplinar para apurar a conduta; e
 
@@ -816,8 +796,6 @@ VI - quando o fato objeto da ação punitiva da administração também constitu
 VII - Os atos e processos administrativos no âmbito da Secretaria de Justiça, que visa à proteção dos direitos dos administrados e ao melhor cumprimento dos fins das atividades administrativas, serão regidos pela Lei 3.830/2016;
 
 VIII - Deverá, por analogia, ser aplicada a Lei 8.112/90, a Legislação Estadual quando nestas houver omissão no tocante ao direito de cunho constitucional autoaplicável, quando será necessário suprir a omissão da legislação estadual.
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23930455… 20/24
 
 **Art. 52.** O disposto nesta lei não afasta a aplicação, de forma complementar, da Lei Complementar n° 728, de 27 de agosto de 2013 e de outros Atos Normativos da Secretaria de Estado da Justiça.
 
@@ -857,8 +835,6 @@ Palácio do Governo do Estado de Rondônia, em 26 de outubro de 2021, 133º da R
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23930455… 21/24
-
 ## ANEXO I
 
 “ANEXO II
@@ -875,7 +851,7 @@ Secretaria de Estado da Justiça - SEJUS Cargo Quant. Símbolo Secretário de Es
 
 FUNÇÃO GRATIFICADA - ADMINISTRAÇÃO DIRETA E INDIRETA
 
-Secretaria de Estado da Justiça - SEJUS Cargo Quant. Símbolo Assistente de Classificação para Individualização da Pena 5 FG-3 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23930455… 22/24
+Secretaria de Estado da Justiça - SEJUS Cargo Quant. Símbolo Assistente de Classificação para Individualização da Pena 5 FG-3
 
 Chefe de Escolta Penitenciária 1 FG-3 Chefe de Núcleo V 11 FG-5 Chefe de Núcleo de Inteligência e Planejamento Operacional 2 FG-5 Chefe de Núcleo III 3 FG-3 Chefe de Segurança de Plantão de Estabelecimento Penal 100 FG-1 Chefe de Núcleo Administrativo de Casa de Detenção 9 FG-3 Chefe de Núcleo Administrativo de Colônia Agrícola 2 FG-3 Chefe de Núcleo Administrativo de Penitenciária 7 FG-5 Chefe de Núcleo Administrativo de Penitenciária III 5 FG-3 Diretor de Albergue 13 FG-3 Diretor de Cadeia Pública 12 FG-3 Chefe de Núcleo de Segurança de Casa de Detenção 12 FG-4 Chefe de Núcleo de Segurança de Colônia Agrícola 2 FG-4 Chefe de Núcleo de Segurança de Penitenciária 8 FG-5 Chefe de Núcleo de Segurança de Estabelecimento Penal IV 9 FG-4 Chefe de Núcleo Administrativo de Estabelecimento Penal 4 FG-5 Chefe de Núcleo de Individualização da Pena 1 FG-4 Assessor de Projetos para Individualização da Pena 1 FG-3 Chefe de Núcleo de Segurança de Penitenciária 4 FG-5 Diretor de Semiaberto 9 FG-5 Diretor do Grupo de Ações Penitenciárias Especiais 1 FG-5 Diretor da Casa de Detenção 1 FG-7 Diretor da Casa de Detenção V 8 FG-5 Diretor de Colônia Agrícola 2 FG-5 Diretor de Penitenciária 11 FG-7 Diretor de Penitenciária V 7 FG-5 Assessor de Núcleo Administrativo 10 FG-2 Chefe de Núcleo de Gestão de Pessoas 1 FG-6 Chefe do Núcleo de Folha de Pagamento 1 FG-6 Diretor da Escola Estadual de Serviços Penais 1 FG-7 TOTAL 263
 
@@ -893,14 +869,6 @@ GRUPO OCUPACIONAL EM ATIVIDADE PENITENCIÁRIA
 
 “ANEXO II-A Código Cargo Grupos Classe Vencimento
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23930455… 23/24
-
 918 Agente Policial Penal ATIPEN 1 2.358,22 918 Comissário Policial Penal ATIPEN 2 2.618,32 918 Inspetor Policial Penal ATIPEN 3 2.825,55 918 Oficial Policial Penal ATIPEN ESP 3.062,80 ” (NR)
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 26/10/2021, às 17:08, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0021553795 e o código CRC FBF8A445.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0033.146996/2021-54 SEI nº 0021553795
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23930455… 24/24

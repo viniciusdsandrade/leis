@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 2.132, de 17 de julho de 2009
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 2132. DE 17 DE JULHO DE 2009.
 
 Institui o dia do Auditor Fiscal Tributário.

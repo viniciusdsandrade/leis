@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.787, de 17 de julho de 1987
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 1787 de 17/07/1987
 
 AUTORIZA o Poder Executivo Estadual assinar e/ou intervir na operação financiamento a ser formalizado entre o Departamento de Estradas de Rodagem do Amazonas – DER-AM e o Banco Nacional de Desenvolvimento Econômico e Social - BNDES. (ERRATA D.Of. nº 26.298, de 12.08.87)
@@ -24,5 +22,3 @@ AUTORIZA o Poder Executivo Estadual assinar e/ou intervir na operação financia
 **Art. 2º** - Autoriza o Governo do Estado a vincular parte da receita do Fundo Rodoviário Nacional ou outros recursos que vierem a substituí-lo, para garantia da referida operação.
 
 **Art. 3º** - Revogam-se as disposições em contrário, esta Lei entrará em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

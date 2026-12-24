@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.056, de 27 de dezembro de 2019
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.056, DE 27 DE DEZEMBRO DE 2019.
 
 INSTITUI a Semana Estadual de Incentivo às Práticas de Medicinas Tradicionais no Estado do Amazonas.
@@ -58,5 +56,3 @@ VII – a promoção de palestras e cursos de Medicinas Tradicionais.
 **Art.6.º** As atividades da Semana Estadual de Incentivo às Práticas de Medicinas Tradicionais serão amplamente divulgadas pelo Poder Executivo.
 
 **Art. 7.º** Esta Lei entra em vigor na data de sua publicação oficial.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 "T
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 LEI N° 2.418, DE 3 DE MARÇO DE 2011
 
 Dispõe sobre a publicação gratuita no Diário Oficial do Estado de fotografias e dados referentes a pessoas desaparecidas.

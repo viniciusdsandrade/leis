@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.292, de 29 de outubro de 2020
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.292, DE 29 DE OUTUBRO DE 2020.
 
 CRIA garantias adicionais ao direito de moradia pelo tempo em que durar o Plano de Contingência do Novo Coronavírus da Secretaria de Saúde do Estado do Amazonas.
@@ -38,5 +36,3 @@ DECRETA:
 **Art. 6.º** Fica suspenso o parcelamento dos financiamentos concedidos pela Superintendência Estadual de Habitação - SUHAB pelo prazo que durar o Plano de Contingência do Novo Coronavírus da Secretaria de Estado de Saúde.
 
 **Art. 7.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

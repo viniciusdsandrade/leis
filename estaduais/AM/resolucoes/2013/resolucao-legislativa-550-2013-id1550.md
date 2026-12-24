@@ -50,5 +50,3 @@ j) a necessidade de dotações orçamentárias permanentes e específicas; e
 k) municipalização das ações antidrogas com a efetiva participação da sociedade”. RESOLUÇÃO LEGISLATIVA N. 550, DE 10 DE JULHO DE 2013.
 
 **Art. 2.º** Esta Resolução Legislativa entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

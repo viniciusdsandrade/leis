@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 293, de 16 de dezembro de 1983
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO Nº 293 de 16/12/1983
 
 Ementa:
@@ -22,5 +20,3 @@ Ementa:
 AUTORIZA o Governador do Estado, GILBERTO MESTRINHO DE MEDEIROS RAPOSO, a ausentar-se do País, por prazo não superior a 15 (quinze) dias.
 
 Texto:
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

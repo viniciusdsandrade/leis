@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.868, de 19 de março de 2013
 
-PODER LEGISLATIVO
-
 LEI Nº 3868 de 19/03/2013
 
 AUTORIZA o Chefe do Poder Executivo a abrir crédito adicional especial que especifica, no Orçamento Fiscal vigente da Administração Direta, e dá outras providências.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.598, de 17 de maio de 2018
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.598, DE 17 DE MAIO DE 2018.
 
 ALTERA, na forma que especifica, a Lei n. 4.534, de 28 de dezembro de 2017, que “AUTORIZA o Poder Executivo a celebrar termos aditivos aos contratos firmados com a União, com base na Lei Federal n. 9.496, de 11 de setembro de 1997, e na Medida Provisória n. 2.192-70, de 24 de agosto de 2001, para adoção das condições estabelecidas pela Lei Complementar Federal n. 156, de 28 de dezembro de 2016. ”
@@ -34,5 +32,3 @@ II - a modificação no Programa de Reestruturação e de Ajuste Fiscal de que t
 **Art. 2.º** A Lei n. 4.534, de 28 de dezembro de 2017, passa a vigorar com a inclusão do artigo 3.º, com a seguinte redação: “Art. 3.º Revogadas as disposições em contrário, esta Lei entra em vigor na data de sua publicação. ”
 
 **Art. 3.º** Revogadas as disposições em contrário, esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444 www.ale.am.gov.br

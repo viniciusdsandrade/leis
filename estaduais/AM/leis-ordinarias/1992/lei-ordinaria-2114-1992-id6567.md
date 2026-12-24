@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.114, de 10 de abril de 1992
 
-PODER LEGISLATIVO
-
 LEI Nº 2114 de 10/04/1992
 
 REAJUSTA os vencimentos e os proventos dos Servidores e dos Serventuários de Justiça do Poder Judiciário do Amazonas e dá outras providências. (VETO PARCIAL – Vetado o art. 4º desta Lei).

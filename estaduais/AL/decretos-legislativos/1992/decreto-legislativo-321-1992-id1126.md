@@ -15,8 +15,6 @@ baixado_em: 2026-10-15
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE ALAGOAS ASSEMBLEIA LEGISLATIVA ESTADUAL
-
 DECRETO LEGISLATIVO N.° 321 de 04 de de 1992. agosto CRIA COMISSÃO PARLAMENTAR DE INQUÉRITO.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA FAZ SABER QUE O PODER LEGISLATIVO decreta e promulga o seguinte Decreto Legislativo: Art. lº - Fica criada, de acordo com o § 3º do artigo 83 da Constituição do Estado de Alagoas e com o artigo 3l do Regi - mento Interno da Assembléia Legislativa, uma Comissão Parlamen - tar de Inquérito composta de 05 (cinco) Senhores Deputados, para no prazo de 90 (noventa) dias, conforme, Requerimento n° 364/92' de autoria do Senhor Deputado Francisco Porcino e outros, com a finalidade de apurar as graves denúncias formuladas pelo Juiz de Infância e da Adolescência do município de Arapiraca e pelo Supe rintendente da Polícia Federal de Alagoas Drs. James Magalhãès e Jairo Kulmman respectivamente, a respeito do tráfico de meno - res em Alagoas, inclusive para o exterior.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.516, de 31 de agosto de 2026
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 Lei nº 8.516, DE 31 DE AGOSTO DE 2026.
 
 INSTITUI a Semana Estadual de Conscientização e Orientação sobre o Vitiligo.
@@ -44,5 +42,3 @@ V – preparar profissionais da área da educação para a recepção adequada e
 **Art. 5º** O Poder Executivo expedirá os regulamentos necessários para a fiel execução desta Lei.
 
 **Art. 6º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

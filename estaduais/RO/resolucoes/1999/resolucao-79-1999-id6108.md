@@ -15,8 +15,6 @@ baixado_em: 2026-10-15
 
 j
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 RESOLUÇÃO N° 79/99
 
 Modifica a redação do art. 2° da Resolução n" 044/91, que "Concede auxílio creche aos funcionários efetivos desta Casa e dá outras providências", alterado pela Resolução n" 050/92.

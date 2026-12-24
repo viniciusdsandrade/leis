@@ -31,8 +31,6 @@ Palácio do Governo do Estado de Rondônia, em 6 de agosto de 2018, 130º da Rep
 
 DANIEL PEREIRA Governador
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=2935254&infr… 1/2
-
 ## ANEXO I
 
 CRÉDITO ADICIONAL SUPLEMENTAR POR ANULAÇÃO REDUZ
@@ -58,9 +56,3 @@ REALIZAR OBRAS E 15.014.06.182.1243.1275 MELHORIAS DE 4490 0216 5.537.417,43 INF
 TOTAL R$ 5.537.417,43
 
 Documento assinado eletronicamente por Daniel Pereira, Governador, em 06/08/2018, às 12:00, conforme horário oficial de Brasília, com fundamento no caput III, art. 12 do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site h p://sei.sistemas.ro.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código verificador 2540007 e o código CRC 30E9A878.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.259855/2018-85 SEI nº 2540007
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=2935254&infr… 2/2

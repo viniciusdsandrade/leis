@@ -15,8 +15,6 @@ baixado_em: 2026-10-15
 
 ---
 
-Assembleia Legislativa do Estado de Rondônia.
-
 DECRETO LEGISLATIVO N° 410, DE 9 NOVEMBRO DE 2011.
 
 Concede a Medalha do Mérito Legislativo ao Senhor Major da Polícia Militar Arióstenes Viana de Azevedo.

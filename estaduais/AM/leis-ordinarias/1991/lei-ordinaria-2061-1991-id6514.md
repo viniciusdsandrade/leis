@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.061, de 30 de julho de 1991
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2061 de 30/07/1991
 
 DÁ nova redação ao parágrafo segundo do artigo oitavo da Lei nº 1.320/78, e dá outras providências. (\*) Reproduzida no D.Of. nº 27.265 de 30.07.91.
@@ -24,5 +22,3 @@ DÁ nova redação ao parágrafo segundo do artigo oitavo da Lei nº 1.320/78, e
 **Art. 2º** - Fica o Poder Executivo autorizado a baixar as normas complementares para a fiel execução desta Lei.
 
 **Art. 3º** - Revogadas as disposições em contrário, esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

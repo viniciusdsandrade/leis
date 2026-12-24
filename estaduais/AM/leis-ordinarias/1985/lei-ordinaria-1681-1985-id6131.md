@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.681, de 10 de maio de 1985
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 1681 de 10/05/1985
 
 AUTORIZA o Poder Executivo a contrair operação de crédito que menciona e dá outras providências.
@@ -28,5 +26,3 @@ AUTORIZA o Poder Executivo a contrair operação de crédito que menciona e dá 
 **Art. 4º** - Os Orçamentos do Estado dos Exercícios subseqüentes conterão as dotações necessárias à liquidação das obrigações decorrentes desta Lei.
 
 **Art. 5º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

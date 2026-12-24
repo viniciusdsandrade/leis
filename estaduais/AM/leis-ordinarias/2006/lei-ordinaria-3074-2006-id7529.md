@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.074, de 31 de julho de 2006
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3074 de 31/07/2006
 
 DISPÕE sobre a cobrança pela instalação e utilização dos pontos adicionais de TV a cabo, instalados nas residências, no Estado do Amazonas.
@@ -34,5 +32,3 @@ II - multa, graduada de acordo com a gravidade da infração, a vantagem auferid
 **Art. 4º** - A aplicação e fiscalização da referida Lei serão determinadas pelo órgão competente do Poder Executivo.
 
 **Art. 5º** - Esta Lei entrará em vigor na data de sua publicação, revogando-se as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

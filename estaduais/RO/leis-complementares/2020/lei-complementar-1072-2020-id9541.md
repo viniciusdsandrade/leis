@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 237 Disponibilização: 07/12/2020 Publicação: 04/12/2020
 
-GOVERNADORIA - CASA CIVIL
-
 LEI COMPLEMENTAR N° 1.072, DE 4 DE DEZEMBRO DE 2020. Cria temporariamente os Hospitais de Campanha do Centro e da Zona Leste, no âmbito da Secretaria de Estado da Saúde - SESAU.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte Lei Complementar:
@@ -37,7 +35,7 @@ MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Diretor Geral 1 CDS-14 Diretor-Adjunto 1 CDS-12 Chefe de Gabinete 1 CDS-07 Assessoria de Comunicação 1 CDS-05 Diretor Assistencial 1 CDS-10 Assessor Especial II 1 CDS-08
 
-Gerente Administrativo e Financeiro 1 CDS-08 Chefe de Núcleo 1 CDS-05 Chefe de Núcleo de Recursos Humanos 1 CDS-05 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=16851214&infra\_s… 1/3
+Gerente Administrativo e Financeiro 1 CDS-08 Chefe de Núcleo 1 CDS-05 Chefe de Núcleo de Recursos Humanos 1 CDS-05
 
 Diretor Clínico 1 CDS-12
 
@@ -53,14 +51,6 @@ Hospital de Campanha da Zona Leste - Subordinado à SESAU
 
 Diretor-Geral 1 CDS-09 Assessor 1 CDS-06 Assessor da Diretoria da Clínica 1 CDS-07 Chefe do Núcleo de Enfermagem 1 CDS-05 Chefe de Núcleo de Receb. de Medicamentos e Material Penso 1 CDS-03 TOTAL 05 -
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 04/12/2020, às 13:46, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 04/12/2020, às 13:46, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do
 
 Decreto nº 21.794, de 5 Abril de 2017.
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=16851214&infra\_s… 2/3
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0015046904 e o código CRC 096F7A46.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0036.248955/2020-91 SEI nº 0015046904
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=16851214&infra\_s… 3/3

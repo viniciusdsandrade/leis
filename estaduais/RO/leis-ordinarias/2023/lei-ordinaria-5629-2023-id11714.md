@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 194 Disponibilização: 16/10/2023 Publicação: 14/10/2023
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.629, DE 13 DE OUTUBRO DE 2023. Altera, acresce e revoga dispositivos da Lei n° 688, de 27 de dezembro de 1996.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -142,7 +140,3 @@ Palácio do Governo do Estado de Rondônia, em 13 de outubro de 2023, 135° da R
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 14/10/2023, às 10:41, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0042628965 e o código CRC 50445F8C.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0030.075825/2022-44 SEI nº 0042628965

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.886, de 23 de dezembro de 1988
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 1886 de 23/12/1988
 
 PROÍBE o uso de cigarros em locais públicos fechados.
@@ -30,5 +28,3 @@ PROÍBE o uso de cigarros em locais públicos fechados.
 **Art. 3º** - Caberá às Delegacias Especializadas da Secretaria da Segurança Pública, postos das policias civil e militar, e ao Juizado de Pequenas Causas, averiguar e arbitrar sobre a infração prevista nesta Lei, identificando o infrator, e intimando-o a recolher aos cofres do Poder Público, o valor a que se refere o Artigo 2º do referido diploma legal.
 
 **Art. 11.** Esta Lei entrará em vigor na data sua publicação, revogadas as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

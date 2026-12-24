@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.490, de 29 de março de 2010
 
-PODER LEGISLATIVO
-
 LEI Nº 3490 de 29/03/2010
 
 AUTORIZA o Poder Executivo Estadual a criar a sociedade de economia mista AMAZONAS COPA 2014 S/A e dá outras providências. (De autoria do Poder Executivo)

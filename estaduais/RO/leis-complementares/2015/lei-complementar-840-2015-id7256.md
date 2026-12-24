@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 840, de 13 de novembro de 2015
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI COMPLEMENTAR N. 840 , DE 13 DE NOVEMBRO DE 2015.
 
 Dispõe sobre a criação de Cargo de Direção Superior na estrutura da Secretaria de Estado da Saúde - SESAU.

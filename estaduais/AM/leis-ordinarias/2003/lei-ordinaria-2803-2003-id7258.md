@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.803, de 23 de junho de 2003
 
-PODER LEGISLATIVO
-
 LEI Nº 2803 de 23/06/2003
 
 INSTITUI o PROGRAMA DE INCENTIVO AO USO DE CALCÁRIO NA CORREÇÃO DE SOLOS, autoriza o Poder Executivo a conceder financiamento subvencionado a produtores rurais com vistas à sua operacionalização, e dá outras providências.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 664, de 09 de julho de 2012
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO Nº 664 de 09/07/2012 Ementa:
 
 APROVA a Prestação de Contas do Governo do Estado do Amazonas, referente ao exercício de 2011.
@@ -28,5 +26,3 @@ DECRETO LEGISLATIVO:
 **Art. 1º** - Fica aprovada a Prestação de Contas do Governo do Estado ao Amazonas, referente ao exercício de 2011.
 
 **Art. 2º** - Este Decreto Legislativo entrará em vigor na data de sua promulgação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

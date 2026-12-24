@@ -13,10 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.538, de 27 de julho de 1982
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 1538 de 27/07/1982
 
 DISPÕE sobre o Quadro Permanente de Pessoal da Assembléia Legislativa do Estado do Amazonas, estabelece normas para a reclassificação dos servidores. (Lei nº 1.588, D.Of. nº 25.172 de 12.01.83 – Altera esta Lei). (Lei nº 1.592, D.Of. nº 25.256 de 18.05.83 –Altera redação do art. 8º desta Lei).
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.345, de 31 de julho de 2023
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.345, DE 31 DE JULHO DE 2023.
 
 INSTITUI o dia 17 de junho como Dia do Comunicador.
@@ -28,5 +26,3 @@ DECRETA:
 **Parágrafo único.** Considera-se comunicador o profissional das áreas de jornalismo, publicidade e propaganda, relações públicas, radialistas, profissionais de marketing, assessoria de comunicação organizacional, repórter e apresentador de TV e rádio, social mídias e influenciadores digitais.
 
 **Art. 2º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

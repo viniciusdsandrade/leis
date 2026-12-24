@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Autor ~ t:ut:t.;A e ~ " . D. <fijo 0+.1 de 15 I 05 MJI4 - ~ :.t'!õJ$
 
-Assembleia Legislativa do Estado de Rondônia.
-
 EMENDA CONSTITUCIONAL N° 089/2014
 
 Acrescenta o § 13 ao artigo 20 da Constituição do Estado de Rondônia.

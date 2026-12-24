@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.860, de 25 de fevereiro de 2013
 
-PODER LEGISLATIVO
-
 LEI Nº 3860 de 25/02/2013
 
 ESTABELECE alterações na tabela de vencimentos dos Servidores Administrativos do Ministério Público do Estado do Amazonas, e dá outras providências.

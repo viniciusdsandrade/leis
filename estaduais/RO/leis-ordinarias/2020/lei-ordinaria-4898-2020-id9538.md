@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 237 Disponibilização: 07/12/2020 Publicação: 04/12/2020
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 4.898, DE 4 DE DEZEMBRO DE 2020. Altera e acresce dispositivos à Lei n° 4.590, de 18 de setembro de 2019.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte Lei:
@@ -49,7 +47,7 @@ IV - Presidente da Federação das Associações Comerciais e Empresariais de Ro
 
 **Parágrafo único.** Os membros do Conselho Administrativo não recebem remuneração pelo exercício da atividade de conselheiro do Fundo.
 
-Art. 5°- A. Compete ao Conselho de Administração do Fundo atender às seguintes exigências: https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=16829611&infra\_si… 1/2
+Art. 5°- A. Compete ao Conselho de Administração do Fundo atender às seguintes exigências:
 
 I - manter arquivos, com informações claras e específicas, das ações, programas e projetos desenvolvidos, conservando em boa guarda os documentos correspondentes;
 
@@ -63,12 +61,6 @@ IV - elaborar no prazo de 90 (noventa) dias da instalação do Fundo, o respecti
 
 Palácio do Governo do Estado de Rondônia, em 4 de dezembro de 2020, 133° da República.
 
-MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 04/12/2020, às 13:46, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do
+MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 04/12/2020, às 13:46, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do
 
 Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0015026827 e o código CRC 65A5A514.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0030.383410/2020-80 SEI nº 0015026827
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=16829611&infra\_si… 2/2

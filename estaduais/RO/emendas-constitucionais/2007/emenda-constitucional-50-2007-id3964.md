@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Emenda Constitucional nº 50, de 22 de dezembro de 2006
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 EMENDA CONSTITUCIONAL N° 050/2006
 
 Acrescenta o § 4° e inciso I ao artigo 104 da Constituição do Estado de Rondônia

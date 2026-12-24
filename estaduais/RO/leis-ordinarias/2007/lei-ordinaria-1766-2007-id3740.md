@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 1766 , DE 31 DE JULHO DE 2007. Propõe que a SERASA, o SPC e quaisquer outros órgãos de cadastro negativos sejam obrigados a comunicar ao consumidor, por carta registrada na modalidade de aviso de recebimento (AR), quando da negativação de seu nome.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.869, de 19 de março de 2013
 
-PODER LEGISLATIVO
-
 LEI Nº 3869 de 19/03/2013
 
 INSTITUI, no âmbito da Procuradoria-Geral do Estado, o Programa de Residência Jurídica.

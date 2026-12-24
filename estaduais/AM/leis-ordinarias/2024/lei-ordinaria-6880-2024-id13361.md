@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.880, de 19 de junho de 2024
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.880, DE 19 DE JUNHO DE 2024.
 
 ESTABELECE o sexo biológico como o único critério para definição do gênero de competidores em partidas esportivas oficiais no Estado do Amazonas.
@@ -39,5 +37,3 @@ LEI:
 **Parágrafo único.** Os clubes de desporto deverão adequar-se às normas da presente Lei no prazo máximo de 90 (noventa) dias, após a promulgação da Lei pelo Poder Executivo.
 
 **Art. 5º** Esta Lei entra em vigor na data da sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

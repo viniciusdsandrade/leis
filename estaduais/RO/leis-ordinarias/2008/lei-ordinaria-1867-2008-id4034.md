@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.867, de 13 de fevereiro de 2008
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 1867, DE 13 DE FEVEREIRO DE 2008.
 
 Altera e acrescenta parágrafos ao artigo 1° da Lei n° 972, de 15 de maio de 2001.

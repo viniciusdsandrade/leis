@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.660, de 13 de julho de 2001
 
-PODER LEGISLATIVO
-
 LEI Nº 2660 de 13/07/2001
 
 DISPÕE sobre cargos em comissão e as funções de confiança da Universidade do Estado do Amazonas e dá outras providências. ( Reproduzida no D.Of. nº 29.693 de 17.01.01).

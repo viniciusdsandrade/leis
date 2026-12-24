@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 600, de 29 de dezembro de 2015
 
-PODER LEGISLATIVO
-
 RESOLUÇÃO LEGISLATIVA Nº 600/2015 de 29/12/2015
 
 Ementa: CRIA a Frente Parlamentar em Defesa da Infraestrutura Petroquímica do Amazonas.

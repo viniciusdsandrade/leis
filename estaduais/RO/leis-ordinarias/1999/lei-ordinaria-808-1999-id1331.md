@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 808, de 01 de junho de 1999
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 808 , DE 01 DE JUNHO DE 1999.
 
 Denomina Escrivão Antônio Brito dos Santos, o prédio da Primeira Delegacia de Polícia, em Porto Velho.

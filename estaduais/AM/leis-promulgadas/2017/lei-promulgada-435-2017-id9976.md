@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 435, de 06 de dezembro de 2017
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI PROMULGADA N. 435, DE 6 DE DEZEMBRO DE 2017.
 
 DISPÕE sobre a obrigatoriedade de implantação de banheiros sanitários em estabelecimentos comerciais de departamentos no Estado do Amazonas e dá outras providências.
@@ -37,5 +35,3 @@ LEI PROMULGADA:
 **Art. 5.º** A prioridade de uso dos sistemas sanitários será de crianças até 10 (dez) anos, idosos a partir de 60 (sessenta) anos de idade e pessoas portadoras de necessidades especiais, gestantes e lactantes.
 
 **Art. 6.º** Esta Lei entra em vigor 120 (cento e vinte) dias após a data da sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444, CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

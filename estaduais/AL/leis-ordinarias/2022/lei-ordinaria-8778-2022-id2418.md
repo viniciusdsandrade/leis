@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # LEI ORDINARIA nº 8.778, de 20 de dezembro de 2022
 
-ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
-
 LEI Nº 8.778, DE 20 DE DEZEMBRO DE 2022. DECLARA DE UTILIDADE PÚBLICA O INSTITUTO FLÁVIA CAVALCANTE – IFC.
 
 O GOVERNADOR DO ESTADO DE ALAGOAS Faço saber que o Poder Legislativo Estadual decreta e eu sanciono a seguinte Lei:

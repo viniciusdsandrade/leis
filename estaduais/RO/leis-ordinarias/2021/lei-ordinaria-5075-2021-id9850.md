@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 152 Disponibilização: 30/07/2021 Publicação: 29/07/2021
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.075, DE 29 DE JULHO DE 2021. Acresce dispositivos à Lei n° 1.041, de 28 de janeiro de 2002.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -42,8 +40,6 @@ Especial 14,99% 25.000,00
 ANEXO V TABELA DE VENCIMENTO
 
 Reajuste em fevereiro de Cargo Classe 2022 Vencimento %
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=21795418&in… 1/4
 
 PERITO CRIMINAL 1ª 0,59% 15.500,00
 
@@ -83,8 +79,6 @@ Reajuste em Cargo Classe fevereiro Vencimento de 2022 %
 
 Especial 18,25% 8.000,00
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=21795418&in… 2/4
-
 1ª 0,00% 5.083,08
 
 2ª 0,00% 5.591,44 AGENTE DE CRIMINALÍSTICA 3ª 9,77% 6.750,00
@@ -119,7 +113,7 @@ TÉCNICO EM 1ª 0,00% 5.083,08 LABORATÓRIO 2ª 0,00% 5.591,44
 
 3ª 9,77% 6.750,00
 
-Especial 18,25% 8.000,00 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=21795418&in… 3/4
+Especial 18,25% 8.000,00
 
 1ª 12,32% 4.591,42
 
@@ -136,9 +130,3 @@ Especial 12,32% 6.111,19
 ”(NR)
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 29/07/2021, às 20:08, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0019599712 e o código CRC B06A6A48.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.291758/2021-30 SEI nº 0019599712
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=21795418&in… 4/4

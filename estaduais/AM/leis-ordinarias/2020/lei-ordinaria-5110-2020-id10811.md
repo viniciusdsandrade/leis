@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.110, de 15 de janeiro de 2020
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.110, DE 15 DE JANEIRO DE 2020.
 
 DISPÕE sobre a divulgação dos custos e base para a formulação da tarifa do sistema de transporte coletivo público rodoviário intermunicipal no âmbito do Estado do Amazonas.
@@ -32,5 +30,3 @@ DECRETA:
 **Art. 2.º** Fica o Poder Público obrigado a afixar cartaz, em local visível e de fácil acesso ao público, nos terminais rodoviários instalados no Estado do Amazonas, informando os consumidores sobre o teor da presente norma jurídica.
 
 **Art. 3.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

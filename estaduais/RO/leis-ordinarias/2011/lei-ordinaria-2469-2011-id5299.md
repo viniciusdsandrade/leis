@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 2.469, de 18 de maio de 2011
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 2469, DE 18 DE MAIO DE 2011.
 
 Altera redação do inciso II do § Io do artigo 10 do

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 122 Disponibilização: 17/06/2021 Publicação: 17/06/2021
 
-GOVERNADORIA - CASA CIVIL
-
 LEI COMPLEMENTAR N° 1.090, DE 16 DE JUNHO DE 2021. Altera a Lei Complementar nº 1.056, de 26 de fevereiro de 2020, que “Estabelece a Estrutura Organizacional Político-Administrativa da Assembleia Legislativa do Estado de Rondônia”, revoga dispositivos da
 
 Lei Complementar nº 785, de 09 de julho de 2014, e dá outras providências”.
@@ -65,8 +63,6 @@ XX - declaração de cumprimento da Lei Complementar Federal nº 135, 4 de junho
 
 **Art. 3°** Fica acrescentado ao item XXI, do Anexo VII da Lei Complementar nº 1.056, de 26 de fevereiro de 2020, o subitem 6, com a seguinte redação:
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_visualizar&acao\_origem=protocolo\_pesquisa\_rapida&id\_documento=205555… 1/9
-
 XXI - CORREGEDORIA GERAL
 
 ................................................................................................................................................
@@ -99,7 +95,7 @@ Secretário Geral DAS-01 1 GABINETE DO
 
 SECRETÁRIO GERAL Assessor Especial AE 01-05 4 GABINETE DO Secretário Geral Adjunto DAS-02 1 SECRETÁRIO GERAL Assessor AS 01-07 1 ADJUNTO Assessor Especial AE 01-05 3 Chefe de Gabinete DAS-05 1 CHEFIA DE GABINETE
 
-TABELA 02 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_visualizar&acao\_origem=protocolo\_pesquisa\_rapida&id\_documento=205555… 2/9
+TABELA 02
 
 ADVOCACIA GERAL
 
@@ -121,8 +117,6 @@ DEPARTAMENTO DE Diretor de Departamento de Apoio
 
 APOIO À PRODUÇÃO à Produção Parlamentar PARLAMENTAR Assessor AS 01-07 4 DIVISÃO DE ESTUDOS, Chefe de Divisão de Estudos, PESQUISAS E Pesquisas e Informações DAS-06 1 INFORMAÇÕES Legislativas LEGISLATIVA Assessor AS 01-07 1 DIVISÃO DE APOIO ÀS Chefe de Divisão de Apoio as DAS-06 1 ATIVIDADES Atividades Parlamentares PARLAMENTARES Assessor AS 01-07 1 ASSESSORIA DA MESA Assessor da Mesa Diretora DAS-05 2 DIRETORA Assessor AS 01-07 3
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_visualizar&acao\_origem=protocolo\_pesquisa\_rapida&id\_documento=205555… 3/9
-
 TABELA 06 SECRETARIA ADMINISTRATIVA
 
 Secretário Administrativo DAS-02 1 GABINETE DO Chefe de Gabinete DAS-05 1 SECRETÁRIO ADMINISTRATIVO Assessor AS 01-07 3 Assessor Especial AE 01-05 5 DIVISÃO DE Chefe de Divisão Elaboração de DAS-06 1 ELABORAÇÃO DE TERMO Termo de Referência DE REFERÊNCIA Assessor AS 01-07 1
@@ -139,7 +133,7 @@ TABELA 09 SECRETARIA DE ENGENHARIA E ARQUITETURA
 
 GABINETE DO Secretário de Engenharia e DAS-02 1 SECRETÁRIO DE Arquitetura ENGENHARIA E Assessor AS 01-07 4 ARQUITETURA Assessor Especial AE 01-05 4 Diretor de Departamento de DEPARTAMENTO DE DAS-05 1 Engenharia ENGENHARIA Assessor AS 01-07 4 DIVISÃO DE Chefe de Divisão de Manutenção DAS-06 1 MANUTENÇÃO PREDIAL Predial DEPARTAMENTO DE Diretor de Departamento de
 
-ARQUITETURA E Arquitetura e Urbanismo https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_visualizar&acao\_origem=protocolo\_pesquisa\_rapida&id\_documento=205555… 4/9
+ARQUITETURA E Arquitetura e Urbanismo
 
 URBANISMO Assessor AS 01-07 4 GERÊNCIA DE Gerente de Assessoramento e ASSESSORAMENTO E Acompanhamento de Emendas DAS-04 1 ACOMPANHAMENTO DE Parlamentares
 
@@ -158,8 +152,6 @@ Corregedor Geral DAS-02 1 GABINETE DO
 CORREGEDOR GERAL Assessor Especial AE 01-05 3 GABINETE DO CORREGEDOR GERAL Corregedor Geral Adjunto DAS-03 1 ADJUNTO Chefe do Cartório DAS-06 1 CARTÓRIO Escrivão AS-04 1 Presidente de Comissão COMISSÃO PERMANENTE Permanente de Sindicância e de DAS-07 2 DE SINDICÂNCIA E DE Processo Administrativo PROCESSO Disciplinar ADMINISTRATIVO Membro de Comissão Permanente de DISCIPLINAR Sindicância e de Processo AS-04 4 Administrativo Disciplinar
 
 TABELA 12 OUVIDORIA ADMINISTRATIVA
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_visualizar&acao\_origem=protocolo\_pesquisa\_rapida&id\_documento=205555… 5/9
 
 Ouvidor Chefe DAS-03 1 GABINETE DO OUVIDOR Assessor AS 01-07 6 Assessor Especial AE 01-05 6
 
@@ -180,8 +172,6 @@ Permanente de Pregão Membro de Comissão de Compras e DAS-06 4 Licitações
 TABELA 15 SUPERINTENDÊNCIA DE RECURSOS HUMANOS
 
 Superintendente de Recursos GABINETE DO DAS-03 1 Humanos SUPERINTENDENTE DE Assessor AS 01-07 3 RECURSOS HUMANOS Assessor Especial AE 01-05 6 GERÊNCIA DE GESTÃO Gerente de Gestão de Pessoas e DAS-04 1 DE PESSOAS E FOLHA DE Folha de Pagamento PAGAMENTO Assessor AS 01-07 2 DEPARTAMENTO DE Diretor de Cadastros, Informações DAS-05 1
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_visualizar&acao\_origem=protocolo\_pesquisa\_rapida&id\_documento=205555… 6/9
 
 CADASTRO, e Suporte Previdenciário INFORMAÇÕES E SUPORTE Assessor AS 01-07 2 PREVIDENCIÁRIO Chefe de Divisão de Gestão de DIVISÃO DE GESTÃO DE Pessoal Estatutário e DAS-06 1 PESSOAL ESTATUTÁRIO E Comissionado COMISSIONADO
 
@@ -207,7 +197,7 @@ DIVISÃO DE ARTE E Chefe de Divisão de Arte e Criação DAS-06 1 CRIAÇÃO Asse
 
 TABELA 18 SUPERINTENDÊNCIA DE LOGÍSTICA
 
-GABINETE DO Superintendente de Logística DAS-03 1 SUPERINTENDENTE DE Í https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_visualizar&acao\_origem=protocolo\_pesquisa\_rapida&id\_documento=205555… 7/9
+GABINETE DO Superintendente de Logística DAS-03 1 SUPERINTENDENTE DE Í
 
 LOGÍSTICA Assessor AS 01-07 2 Assessor Especial AE 01-05 6 DEPARTAMENTO DE Diretor de Departamento de
 
@@ -233,8 +223,6 @@ Chefe de Divisão de Recepção DAS-06 1 DIVISÃO DE RECEPÇÃO
 
 DIVISÃO DE LÍNGUAS Chefe de Divisão de Línguas DAS-06 1 ESTRANGEIRAS E Estrangeiras e Especiais ESPECIAIS Assessor AS 01-07 1 Chefe de Divisão de Memorial DAS-06 1 DIVISÃO DE MEMORIAL
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_visualizar&acao\_origem=protocolo\_pesquisa\_rapida&id\_documento=205555… 8/9
-
 TABELA 21 DEPARTAMENTO DE COMUNICAÇÃO INTERNA E EXTERNA
 
 Diretor de Departamento DEPARTAMENTO DE Comunicação Interna e Externa DAS-05 1 COMUNICAÇÃO Assessor AS 01-07 2 INTERNA E EXTERNA Assessor Especial AE 01-05 3 Chefe de Divisão de Autuação DIVISÃO DE AUTUAÇÃO Processual Interna DAS-06 1 PROCESSUAL INTERNA
@@ -243,10 +231,4 @@ Chefe de Divisão de Protocolo DIVISÃO DE PROTOCOLO Geral DAS-06 1 GERAL
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 16/06/2021, às 14:44, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0018458261 e o código CRC 2E226975.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0005.226841/2021-38 SEI nº 0018458261
-
 Criado por 02253373206, versão 21 por 49755811249 em 16/06/2021 13:58:14.
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_visualizar&acao\_origem=protocolo\_pesquisa\_rapida&id\_documento=205555… 9/9

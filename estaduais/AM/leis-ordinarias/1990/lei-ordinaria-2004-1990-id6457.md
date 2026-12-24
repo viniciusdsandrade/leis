@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.004, de 13 de dezembro de 1990
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2004 de 13/12/1990
 
 AUTORIZA o Poder Executivo a doar ao Instituto de Tecnologia da Amazônia – UTAM o imóvel pertencente ao Patrimônio Dominial do Estado do Amazonas, localizado na Av. Darcy Vargas s/n, e sem denominação.
@@ -28,5 +26,3 @@ NORTE: Com a avenida Darcy Vargas, para onde faz frente, por 04 ( quatro) linhas
 **Art. 3º** - Revogam-se as disposições em contrário.
 
 **Art. 4º** - Esta Lei entrará em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

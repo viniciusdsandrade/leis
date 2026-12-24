@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.430, de 27 de dezembro de 1996
 
-PODER LEGISLATIVO
-
 LEI Nº 2430 de 27/12/1996
 
 ALTERA dispositivos da Lei No. 1.320, de 28 de dezembro de 1978 - Código Tributário do Estado do Amazonas e dá outras providências.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 703, de 16 de março de 2023
 
-PROPOSIÇÃO 2023/SEGOV-PI/SGI/PROTO-ALEPI-SEGOV Teresina/PI, 16 de
-
 DECRETO LEGISLATIVO Nº 703 DE 16 DE MARÇO DE 2023 Dispõe sobre atribuição de Título de Cidadão Honorário Piauiense ao Sr. Francisco de Oliveira Barros Junior.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ, Faço saber que o Poder Legislativo, nos termos dos artigos 27, V “g” do Regimento Interno, aprovou e eu, em obediência ao disposto no art. 19, VI, “j” do mesmo Regimento, promulgo o seguinte:
@@ -28,14 +26,6 @@ DECRETO LEGISLATIVO
 **Art. 3°** Este Decreto Legislativo entra em vigor na data de sua publicação. PALÁCIO PETRÔNIO PORTELA, em Teresina (PI), 16 de março de 2023.
 
 21/03/2023, às 08:59, conforme horário oficial de Brasília, com fundamento
-
-código verificador 6944007 e o código CRC F8CF0E47.
-
-SEI nº 6944007
-
-SEGOV\_Proposição SEGOV-PI/SGI/PROTO-ALEPI-SEGOV 6944007 SEI 00010.001962/2023-61 / pg. 1
-
-EXPEDIENTE 2023/SEGOV-PI/SGI/PROTO-ALEPI-SEGOV Teresina/PI, 20 de
 
 OFÍCIO PRES. SGM Nº 050/2023
 
@@ -54,11 +44,3 @@ Atenciosamente
 (Assinado eletronicamente)
 
 21/03/2023, às 09:00, conforme horário oficial de Brasília, com fundamento
-
-SEGOV\_Expediente SEGOV-PI/SGI/PROTO-ALEPI-SEGOV 6971621 SEI 00010.001962/2023-61 / pg. 2
-
-código verificador 6971621 e o código CRC E19E62C3.
-
-SEI nº 6971621
-
-SEGOV\_Expediente SEGOV-PI/SGI/PROTO-ALEPI-SEGOV 6971621 SEI 00010.001962/2023-61 / pg. 3

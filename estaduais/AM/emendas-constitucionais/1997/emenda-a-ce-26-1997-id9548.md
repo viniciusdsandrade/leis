@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Emenda a CE nº 26, de 10 de dezembro de 1997
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 EMENDA A CE Nº 26 de 10/12/1997
 
 MODIFICA a redação do § 2º do artigo 33 da Constituição do Estado do Amazonas.
@@ -32,5 +30,3 @@ EMENDA CONSTITUCIONAL
 **§ 2º.** A iniciativa popular pode ser exercida pela apresentação à Assembléia Legislativa de projeto de lei subscrito por, no mínimo, um por cento do eleitorado estadual, distribuído pelo menos em vinte e cinco por cento dos Municípios existentes no Estado, com não menos de três décimos por cento dos eleitores de cada um deles, respeitada a iniciativa privativa estabelecida nesta Constituição.
 
 **Art. 2º.** Esta Emenda Constitucional entrará em vigor na data de sua publicação, revogadas as disposições em contrário
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

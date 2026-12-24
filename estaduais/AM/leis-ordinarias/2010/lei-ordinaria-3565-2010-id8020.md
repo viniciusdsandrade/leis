@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.565, de 22 de outubro de 2010
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3565 de 22/10/2010
 
 AUTORIZA o Poder Executivo a conceder a prestação dos serviços de inspeção veicular destinados ao controle de emissão de gases poluentes e ruído, e dá outras providências. (De autoria do Poder Executivo)
@@ -32,5 +30,3 @@ AUTORIZA o Poder Executivo a conceder a prestação dos serviços de inspeção 
 **Parágrafo único.** A determinação do valor da tarifa deverá fazer-se á luz do princípio da modicidade tarifária.
 
 **Art. 5.º** Esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

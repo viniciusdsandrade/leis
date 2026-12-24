@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.411, de 24 de fevereiro de 2021
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.411, DE 24 DE FEVEREIRO DE 2021.
 
 DISPÕE sobre a notificação compulsória de todos os casos confirmados de esporotricose no âmbito do Estado do Amazonas.
@@ -49,5 +47,3 @@ III – local ou bairro onde possivelmente ocorreu a contaminação, tanto nos c
 **Art. 5.º** O Poder Executivo poderá regulamentar esta Lei estabelecendo as normas necessárias ao seu fiel cumprimento.
 
 **Art. 6.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

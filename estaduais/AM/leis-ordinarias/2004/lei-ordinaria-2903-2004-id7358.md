@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.903, de 25 de junho de 2004
 
-PODER LEGISLATIVO
-
 LEI Nº 2903 de 25/06/2004
 
 REFORMULA o PROGRAMA DE INCENTIVO AO USO DE CALCÁRIO NA CORREÇÃO DE SOLOS, instituído pela Lei n.º 2.803, de 23 de junho de 2.003, e dá outras providências.

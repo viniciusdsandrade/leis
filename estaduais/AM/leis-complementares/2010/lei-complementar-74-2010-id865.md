@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 74, de 18 de maio de 2010
 
-PODER LEGISLATIVO
-
 LEI COMPLEMENTAR Nº 74/2010 de 18/05/2010
 
 Ementa: ALTERA, na forma que especifica, a Lei n.º 1.639, de 30 de dezembro de 1983 – Lei Orgânica da Procuradoria Geral do Estado –, e dá outras providências.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.523, de 22 de junho de 2010
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3523 de 22/06/2010
 
 AUTORIZA o Poder Executivo a doar o imóvel que especifica ao Município de Manaus. (De autoria do Poder Executivo)
@@ -24,5 +22,3 @@ AUTORIZA o Poder Executivo a doar o imóvel que especifica ao Município de Mana
 **Art. 2º** - O imóvel descrito no artigo anterior destina-se à regularização fundiária em favor do Município de Manaus.
 
 **Art. 3º** - Revogadas as disposições em contrário, esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

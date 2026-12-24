@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 216 Disponibilização: 17/11/2023 Publicação: 17/11/2023
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.653, DE 17 DE NOVEMBRO DE 2023. Autoriza o Poder Executivo a abrir crédito adicional suplementar por anulação, até o valor de R$ 4.382.444,00, em favor da unidade orçamentária Secretaria de Estado de Obras e Serviços Públicos - SEOSP.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -46,7 +44,3 @@ CRÉDITO ADICIONAL SUPLEMENTAR POR ANULAÇÃO SUPLEMENTA
 DESENVOLVIMENTO DO PAC 27.001.17.512.2130.1497 449051 1.709.0 3.375.096,25 1E2 449051 1.500.1 172.096,25 449051 1.501.0 835.251,50 TOTAL R$ 4.382.444,00
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 17/11/2023, às 13:14, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0043627345 e o código CRC 9666D15C.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.003289/2023-16 SEI nº 0043627345

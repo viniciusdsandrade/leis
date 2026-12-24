@@ -14,8 +14,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 828, de 29 de agosto de 2018
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 DECRETO LEGISLATIVO N. 828, DE 29 DE AGOSTO DE 2018.
 
 APROVA os nomes indicados para compor o Conselho Estadual de Regulação e Controle dos Serviços Públicos Concedidos do Estado do Amazonas como representantes do Instituto de Pesos e Medidas.
@@ -29,5 +27,3 @@ DECRETO LEGISLATIVO:
 RECONDUÇÃO Representação Membro Titular Membro Suplente Instituto de Pesos e José Itamar de Souto - Medidas - IPEM/AM DESIGNAÇÃO Representação Membro Titular Membro Suplente Instituto de Pesos e Oswaldo Wanderley da - Medidas -IPEM/AM Silva Neto
 
 **Art. 2.º** Este Decreto Legislativo entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444, CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

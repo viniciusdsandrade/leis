@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.777, de 10 de julho de 2012
 
-PODER LEGISLATIVO
-
 LEI Nº 3777 de 10/07/2012
 
 ALTERA a remuneração dos servidores da Polícia Civil do Estado do Amazonas, constante do Anexo II da Lei n. 2.875, de 25 de março de 2004, que "INSTITUI o PLANO DE CLASSIFICAÇÃO DE CARGOS, CARREIRAS E REMUNERAÇÃO dos servidores da Polícia Civil do Estado do Amazonas".

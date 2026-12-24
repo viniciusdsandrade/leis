@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.962, de 29 de junho de 1990
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 1962 de 29/06/1990
 
 AUTORIZA o Poder Executivo a contratar empréstimos que menciona e dá outras providências. (\*) REPRODUZIDO D.Of. nº 27.002, de 29.06.90.
@@ -32,5 +30,3 @@ II – Empréstimos destinados ao refinanciamento de operações de crédito int
 **Art. 4°** - Esta Lei entrará em vigor na data de sua publicação
 
 **Art. 5º** - Revogam-se as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

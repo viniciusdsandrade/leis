@@ -39,8 +39,6 @@ I - os Municípios são representados pelos seus respectivos prefeitos ou, na au
 
 II - o Estado do Piauí é representado pelo seu Governador e, na sua ausência ou impedimento, pelo Secretário de Estado do Planejamento.” (NR)
 
-LEI COMPLEMENTAR 288 (10006171) SEI 00002.011165/2023-91 / pg. 1
-
 “Art. 7º ...................................................................................................
 
 VII - delegar a prestação dos serviços públicos de abastecimento de água e de esgotamento sanitário, ou atividade deles integrante, em áreas urbanas ou rurais, inclusive mediante contrato originado de procedimento licitatório promovido, em cumprimento à deliberação do Colegiado Microrregional, por órgão ou entidade do Estado do Piauí ou de Município integrado à Microrregião; .................................................................................................................
@@ -63,11 +61,7 @@ III - na hipótese do inciso XIV do caput deste artigo, mediante lei ou ato admi
 
 **§ 8º** Na hipótese prevista no inciso VII do caput deste artigo, o Colegiado Microrregional deverá aprovar as minutas de editais e contratos que tenham por objeto a delegação de serviços, podendo dispor complementarmente sobre:
 
-I - a manutenção ou a alteração dos contratos atualmente existentes, sem prejuízo do
-
-LEI COMPLEMENTAR 288 (10006171) SEI 00002.011165/2023-91 / pg. 2
-
-pagamento das indenizações eventualmente devidas aos atuais operadores; e
+I - a manutenção ou a alteração dos contratos atualmente existentes, sem prejuízo do pagamento das indenizações eventualmente devidas aos atuais operadores; e
 
 II - os critérios de repartição dos valores obtidos a título de outorga pela delegação dos serviços.
 
@@ -95,16 +89,8 @@ III - exercer as competências necessárias à gestão da Microrregião de Água
 
 PALÁCIO DE KARNAK, em Teresina (PI), 14 de novembro de 2023.
 
-LEI COMPLEMENTAR 288 (10006171) SEI 00002.011165/2023-91 / pg. 3
-
 PALÁCIO DE KARNAK, em Teresina (PI), 14 de novembro de 2023.
 
 (assinado eletronicamente) RAFAEL TAJRA FONTELES Governador do Estado do Piauí
 
 (assinado eletronicamente) MARCELO NUNES NOLLETO Secretário de Governo Documento assinado eletronicamente por RAFAEL TAJRA FONTELES, Governador do Estado do Piauí, em 14/11/2023, às 16:12, conforme horário oficial de Brasília, com fundamento no Cap. III, Art. 14 do Decreto Estadual nº 18.142, de 28 de fevereiro de 2019. Documento assinado eletronicamente por MARCELO NUNES NOLLETO - Matr.0371313-0, Secretário de Governo do Estado do Piauí, em 14/11/2023, às 16:12, conforme horário oficial de Brasília, com fundamento no Cap. III, Art. 14 do Decreto Estadual nº 18.142, de 28 de fevereiro de 2019.
-
-A autenticidade deste documento pode ser conferida no site https://sei.pi.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código verificador 10006171 e o código CRC 508670E5.
-
-Referência: Caso responda este Documento, indicar expressamente o Processo nº SEI nº 10006171 00002.011165/2023-91
-
-LEI COMPLEMENTAR 288 (10006171) SEI 00002.011165/2023-91 / pg. 4

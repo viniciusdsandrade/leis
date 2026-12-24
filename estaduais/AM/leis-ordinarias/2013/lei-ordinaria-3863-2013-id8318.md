@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.863, de 28 de fevereiro de 2013
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3863 de 28/02/2013
 
 ALTERA, na forma que especifica, a Lei n. 2.887, de 04 de maio de 2004, que “DISPÕE sobre a Política Estadual do Idoso e dá outras providências”.
@@ -24,5 +22,3 @@ ALTERA, na forma que especifica, a Lei n. 2.887, de 04 de maio de 2004, que “D
 **Art. 2.º** A Casa Civil promoverá, com o auxílio da Secretaria de Estado da Assistência Social e Cidadania - SEAS, a republicação da Lei n. 2.887, de 04 de maio de 2004, com texto consolidado em face das alterações promovidas pelo presente diploma legal.
 
 **Art. 3.º** Revogadas as disposições em contrário, esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

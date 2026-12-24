@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.042, de 24 de novembro de 2022
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.042, DE 24 DE NOVEMBRO DE 2022.
 
 DISPÕE sobre o prazo de validade dos laudos médico-pericial que atestam Síndrome de Down, Paralisia Cerebral, Transtorno do Déficit de Atenção com Hiperatividade – TDHA, e outras doenças e transtornos de natureza permanentes, para os fins que especifica.
@@ -32,5 +30,3 @@ DECRETA:
 **§ 3º** A apresentação do laudo de que trata esta Lei não exclui o cumprimento dos demais requisitos para a obtenção dos benefícios a que se refere o caput.
 
 **Art. 2º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

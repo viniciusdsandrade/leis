@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.392, de 17 de fevereiro de 2021
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.392, DE 17 DE FEVEREIRO DE 2021.
 
 INSTITUI a Semana Estadual do Turismo Sustentável no Estado do Amazonas.
@@ -42,5 +40,3 @@ V – criação e melhoria da infraestrutura para o desenvolvimento do ecoturism
 **Art. 3.º** O Poder Executivo regulamentará a presente Lei no que couber.
 
 **Art. 4.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

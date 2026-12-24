@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 89 Disponibilização: 13/05/2020 Publicação: 12/05/2020
 
-GOVERNADORIA - CASA CIVIL
-
 LEI COMPLEMENTAR N° 1.059, DE 12 DE MAIO DE 2020. Dispõe sobre a descrição das atribuições dos cargos de provimento de Auxiliar Administrativo, Técnico Administrativo e oficial de Diligências, do quadro do Ministério Público do Estado de Rondônia; altera e revoga dispositivos da Lei Complementar n° 93, de 3 de novembro de 1993 e da Lei Complementar n° 790, de 28 de agosto de 2014; altera, acresce e extingue dispositivos da
 
 Lei Complementar n° 303, de 26 de julho de 2004.
@@ -56,8 +54,6 @@ k) Grupos de Atuação Especial.”
 **§ 5°.** A Secretaria-Geral do Ministério Público é composta das seguintes unidades administrativas:
 
 I - Gabinete;
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=12929706&in… 1/8
 
 II - Assessoria de Planejamento;
 
@@ -117,7 +113,7 @@ I. Seção de Biblioteca e Documentação;
 
 6. Seção de Infraestrutura;
 
-VIII - Coordenadoria de Controle Interno.” https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=12929706&in… 2/8
+VIII - Coordenadoria de Controle Interno.”
 
 **Art. 4°.** O art. 8° da Lei Complementar n° 303, de 26 de julho de 2004, passa a vigorar acrescido da seguinte redação:
 
@@ -163,7 +159,7 @@ o) colaborar com as atividades do setor sempre que solicitado.
 
 “Art. 20 ...........................................................................................................................................
 
-........................................................................................................................................................... https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=12929706&in… 3/8
+...........................................................................................................................................................
 
 **§ 3°** ....................................................................................................................................................
 
@@ -186,8 +182,6 @@ Lei Complementar n° 303, de 26 de julho de 2004, doravante denominados Técnico
 **Art. 10.** Ficam alterados os cabeçalhos das Partes I e II dos Anexos VI e VII da Lei Complementar n° 303, de 26 de julho de 2004, para fazer constar o seguinte:
 
 “ANEXO VI ATRIBUIÇÕES BÁSICAS DOS CARGOS DE PROVIMENTO EFETIVO
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=12929706&in… 4/8
 
 ................................................................................................................................................
 
@@ -221,18 +215,6 @@ Palácio do Governo do Estado de Rondônia, em 12 de maio de 2020, 132° da Rep�
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=12929706&in… 5/8
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=12929706&in… 6/8
-
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 12/05/2020, às 19:02, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 12/05/2020, às 19:02, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do
 
 Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0011494408 e o código CRC B54199BF.
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=12929706&in… 7/8
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0005.182635/2020-28 SEI nº 0011494408
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=12929706&in… 8/8

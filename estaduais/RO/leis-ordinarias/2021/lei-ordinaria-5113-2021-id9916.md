@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 200 Disponibilização: 06/10/2021 Publicação: 06/10/2021
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.113, DE 5 DE OUTUBRO DE 2021. Autoriza o Poder Executivo a abrir Crédito Adicional Suplementar por Excesso de Arrecadação, até o valor de R$ 305.050,03, em favor da Unidade Orçamentária Secretaria de Estado de Obras e Serviços Públicos - SEOSP.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -41,8 +39,6 @@ SECRETARIA DE ESTADO DE OBRAS E SERVIÇOS 305.050,03 PÚBLICOS - SEOSP CONSTRUÇ
 
 ## ANEXO II
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23488542&in… 1/2
-
 CRÉDITO POR EXCESSO DE ARRECADAÇÃO EXCESSO
 
 Código Especificação Tipo de Valor
@@ -50,9 +46,3 @@ Código Especificação Tipo de Valor
 OUTRAS TRANSFERÊNCIAS DE CONVÊNIOS 24181091 A 0216 305.050,03 DA UNIÃO - PRINCIPAL
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 05/10/2021, às 16:20, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0021144790 e o código CRC 5FC0E57B.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.403285/2021-72 SEI nº 0021144790
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23488542&in… 2/2

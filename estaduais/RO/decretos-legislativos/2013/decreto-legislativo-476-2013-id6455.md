@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 476, de 21 de agosto de 2013
 
-Assembleia Legislativa do Estado de Rondônia.
-
 DECRETO LEGISLATIVO N° 476, DE 21 DE AGOSTO DE 2013
 
 Concede o Título Honorífico de Honra ao Mérito ao Senhor 1° SGT BM Carlos César dos Santos Ramos Coimbra.

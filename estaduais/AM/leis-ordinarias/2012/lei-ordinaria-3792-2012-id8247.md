@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.792, de 27 de julho de 2012
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3792 de 27/07/2012
 
 DISPÕE sobre a obrigatoriedade da fixação de cartazes ou placas em hospitais, postos de saúde, ambulatórios e funerárias, com informações sobre o DPVAT.
@@ -28,5 +26,3 @@ DISPÕE sobre a obrigatoriedade da fixação de cartazes ou placas em hospitais,
 **Art. 3º** - As despesas decorrentes com a execução da presente lei ocorrerão à conta de dotação orçamentária própria, suplementadas se necessário.
 
 **Art. 4º** - Esta lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

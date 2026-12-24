@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.643, de 05 de outubro de 2021
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.643, DE 5 DE OUTUBRO DE 2021.
 
 ESTABELECE o ressarcimento pelas operadoras de planos de saúde ao sistema estadual de saúde na forma em que menciona.
@@ -30,5 +28,3 @@ DECRETA:
 **Art. 2º** A indenização será devida quando o paciente conveniado não for transferido da unidade pública para unidade de saúde privada, dentro do período máximo de 6 (seis) horas.
 
 **Art. 3º** Esta Lei entra em vigor após decorridos 60 (sessenta) dias da data de sua publicação oficial.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

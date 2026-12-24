@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 80, de 30 de abril de 2010
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI PROMULGADA Nº 80 de 30/04/2010
 
 CONCEDE pensão especial ao Sr. MOISÉS PANTOJA DE LIMA, ex-vereador do Município de Boca do Acre/AM.
@@ -30,5 +28,3 @@ CONCEDE pensão especial ao Sr. MOISÉS PANTOJA DE LIMA, ex-vereador do Municíp
 **Art. 3º.** As despesas decorrentes da execução desta lei correrão à conta das dotações específicas consignadas no Orçamento do Poder Executivo Estadual.
 
 **Art. 4º.** A presente lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

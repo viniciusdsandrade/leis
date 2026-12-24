@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.845, de 10 de junho de 1988
 
-PODER LEGISLATIVO
-
 LEI Nº 1845 de 10/06/1988
 
 AUTORIZA o Poder Executivo a doar o imóvel que menciona, para fins que especifica.

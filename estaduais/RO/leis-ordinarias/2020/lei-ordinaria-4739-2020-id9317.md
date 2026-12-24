@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 76 Disponibilização: 23/04/2020 Publicação: 22/04/2020
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 4.739, DE 22 DE ABRIL DE 2020.
 
 Dispõe sobre medidas de proteção à população de Rondônia durante o Plano de Contingência da Secretaria de Estado de Saúde relacionado ao Coronavírus - COVID-19.
@@ -45,7 +43,7 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa de
 
 **Art. 4°** Ficam suspensos a incidência de multas e juros por atraso de pagamento das faturas de serviços públicos concedidos enquanto perdurar o Plano de Contingência da Secretaria de Estado de Saúde.
 
-**Art. 5°** O descumprimento ao disposto na presente Lei ensejará a aplicação de multas nos termos do Código de Defesa do Consumidor, pelos órgãos responsáveis pela fiscalização, em especial, o https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=12644899&in… 1/2
+**Art. 5°** O descumprimento ao disposto na presente Lei ensejará a aplicação de multas nos termos do Código de Defesa do Consumidor, pelos órgãos responsáveis pela fiscalização, em especial, o
 
 Programa de Proteção e Defesa do Consumidor do Estado de Rondônia (PROCON-RO).
 
@@ -55,10 +53,4 @@ Palácio do Governo do Estado de Rondônia, em 22 de abril de 2020, 132° da Rep
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 22/04/2020, às 20:12, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0011233050 e o código CRC B8E72014.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.140039/2020-71 SEI nº 0011233050
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=12644899&in… 2/2
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 22/04/2020, às 20:12, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.

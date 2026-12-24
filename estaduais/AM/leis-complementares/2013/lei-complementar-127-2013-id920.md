@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 127, de 13 de novembro de 2013
 
-PODER LEGISLATIVO
-
 LEI COMPLEMENTAR Nº 127/2013 de 13/11/2013
 
 Ementa: ACRESCE os §§1.º, 2.º, 3.º e 4.º, ao artigo 98 da Lei Complementar n. 17, de 15 de abril de 1997.

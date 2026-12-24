@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 632, de 20 de abril de 2016
 
-Assembleia Legislativa do Estado de Rondônia
-
 DECRETO LEGISLATIVO N° 632, DE 20 DE ABRIL DE 2016.
 
 Concede Título Honorífico de Cidadão do Estado de Rondônia ao Senhor Luciano Alves de Souza Neto, Procurador do Estado de Rondônia - PGE.

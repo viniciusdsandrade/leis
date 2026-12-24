@@ -14,8 +14,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 1.009, de 10 de agosto de 2022
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO Nº 1009, DE 10 DE AGOSTO DE 2022.
 
 APROVA os nomes indicados para a composição do Conselho Estadual de Cultura - CONEC/AM.
@@ -27,5 +25,3 @@ DECRETO LEGISLATIVO:
 **Art. 1º** Ficam aprovadas as indicações dos nomes dos Senhores ZENILTON DE SOUZA FERREIRA e SÉRGIO RICARDO MONTEIRO DE ALMEIDA, para compor, na qualidade de Membro Titular e Membro Suplente, respectivamente, o Conselho Estadual de Cultura - CONEC/AM, como representantes da Fundação Estadual do Índio do Poder Público, para cumprir o restante do mandato correspondente ao biênio 2021/2023, nos termos dos artigos 2º, I, f, 3º e 4º da Lei nº 5.418, de 17 de março de 2021, combinado com os artigos 5º e 6º do Decreto nº 44.163, de 6 de julho de 2021.
 
 **Art. 2º** Este Decreto Legislativo entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

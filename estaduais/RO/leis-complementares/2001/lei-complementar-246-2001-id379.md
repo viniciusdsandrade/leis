@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 LEI COMPLEMENTAR N° 246, DE 26 DE JUNHO DE 2001. Revoga o artigo 20 da Lei Complementar n° 236, de 20 de dezembro de 2000.
 
 O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RONDÔNIA, Faço saber que a Assembléia Legislativa do Estado de Rondônia decretou, o Governador do Estado de Rondônia sancionou, e eu, Natanael Silva, Presidente da Assembléia, nos termos dos §§ 3° e 7º, do artigo 42 da Constituição Estadual, promulgo a seguinte Lei Complementar: . Fica revogado o artigo 20 da Lei Complementar n° 236, de 20 de dezembro de 2000.

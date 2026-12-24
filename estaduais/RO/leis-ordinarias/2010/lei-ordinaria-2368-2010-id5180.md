@@ -4085,8 +4085,6 @@ Propocionar melhores condições de locomoção e contribuir para melhoria de vi
 
 Programa de Trabalho R$1,00
 
-GOVERNADORIA
-
 COORDENADORIA GERAL DE APOIO A GOVERNADORIA - CGAG
 
 Especificação Esfera Pessoal e Encargos Jurose Encargos da Outras Despesas Investimentos Inversões Amortização da Divida Reservada Total Sociais Divida Correntes Financeiras Contingência
@@ -4182,8 +4180,6 @@ O DE ORGANISMOS DE CONTROLE SOCIAL
 Apoiar a implantação e implementação de organismos de controle social vinculados às políticas de assistência e desenvolvimento social no âmbito do Estado.
 
 Lei n" 2.368, de 22 de dezembro de 2010 Programa de Trabalho R$ 1,00
-
-GOVERNADORIA
 
 FUNDO ESTADUAL DE PREVID. FISCAL E REPREENSSÃO A ENTORPECENTES - FESPREN
 

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.340, de 13 de janeiro de 2025
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.340, DE 13 DE JANEIRO DE 2025.
 
 DISPÕE sobre a transparência e o acesso público aos dados sobre a qualidade ambiental e informações existentes do monitoramento da qualidade do ar, das águas, do solo e dos vetores destes.
@@ -48,5 +46,3 @@ VII – análise e riscos de vetores.
 **Art. 4º** Os órgãos ambientais e sanitários deverão elaborar e divulgar relatórios trimestrais relativos à qualidade do ar e da água, bem como sua relação com outros elementos relativos à saúde.
 
 **Art. 5º** Esta Lei entra em vigor 60 (sessenta) dias após a data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

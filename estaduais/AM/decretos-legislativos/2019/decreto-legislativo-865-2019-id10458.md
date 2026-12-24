@@ -14,8 +14,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 865, de 12 de junho de 2019
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO N. 865, DE 12 DE JUNHO DE 2019.
 
 APROVA os nomes para compor o Conselho de Recursos Fiscais.
@@ -29,5 +27,3 @@ DECRETO LEGISLATIVO:
 Entidade Titular Suplente Americo Augusto do Souto Federação das Indústrias do Antonio Carlos da Silva Rodrigues Esteves Estado do Amazonas - Roberto de Lima Caminha FIEAM Nelson Azevedo dos Santos Filho Federação da Agricultura e Muni Lourenço Silva Junior Rejane de Souza Peres Pecuária e Pecuária do Estado Marcos Anderson Pinheiro Carlos Onofre de Bessa do Amazonas Nogueira Federação do Comércio do Enock Luniére Alves José Roberto Tadros Junior Estado do Amazonas - Teófilo Gomes da Silva Neto Renato Aguiar Dias FECOMERCIO
 
 **Art. 2.º** Este Decreto Legislativo entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

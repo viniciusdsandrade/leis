@@ -32,9 +32,3 @@ PALÁCIO DE KARNAK, em Teresina (PI), 27 de março de 2025.
 (assinado eletronicamente) RAFAEL TAJRA FONTELES Governador do Estado do Piauí
 
 (assinado eletronicamente) MARCELO NUNES NOLLETO Secretário de Governo Documento assinado eletronicamente por RAFAEL TAJRA FONTELES, Governador do Estado do Piauí, em 08/04/2025, às 17:07, conforme horário oficial de Brasília, com fundamento no Cap. III, Art. 14 do Decreto Estadual nº 18.142, de 28 de fevereiro de 2019.
-
-A autenticidade deste documento pode ser conferida no site https://sei.pi.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código verificador 017379645 e o código CRC CD5F7610.
-
-Referência: Caso responda este Documento, indicar expressamente o Processo nº SEI nº 017379645 00011.007139/2025-11
-
-LEI COMPLEMENTAR 309 (017379645) SEI 00011.007139/2025-11 / pg. 1

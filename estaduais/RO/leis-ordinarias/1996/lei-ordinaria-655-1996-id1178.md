@@ -19,8 +19,6 @@ baixado_em: 2026-10-13
 
 585 ftfU&»
 
-GOVERNO DO ESTADO DE RONDÔNIA
-
 LEI N2 655 , DE 20 DE MAIO DE 199 6.
 
 Institui o programa especial de incentivo às exonerações e res cisões voluntárias, autoriza o pagamento das verbas que indi ca, e dá outras providências.

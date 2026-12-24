@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução nº 83, de 04 de outubro de 2001
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 RESOLUÇÃO N° 83/01
 
 Transfere, eventualmente, a sede do Poder Legislativo para o fim que menciona.

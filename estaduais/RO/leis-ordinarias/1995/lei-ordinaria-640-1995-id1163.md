@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 , - - •» -
 
-GOVERNO DO ESTADO DE RONDÔNIA
-
 LEI N° 640, DE 27 DE DEZEMBRO DE 1995.
 
 Altera e acrescenta dispositivos â Lei nQ 215, de 30 de dezembro de 1988, modi ficada pelas Leis 452, de 23 de de zembro de 1992, 537, de 27 de dezem bro de 1993 e 607, de 05 de junho de 1995, e dá outras providências.

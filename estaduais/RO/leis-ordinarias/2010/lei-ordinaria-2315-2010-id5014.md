@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 2315, DE 30 DE JUNHO DE 2010. Acrescenta parágrafo único ao artigo 2° do
 
 Decreto-Lei n° 17, de 25 de maio de 1982.

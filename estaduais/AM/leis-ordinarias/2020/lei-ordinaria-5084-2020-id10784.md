@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.084, de 09 de janeiro de 2020
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.084, DE 9 DE JANEIRO DE 2020.
 
 INSTITUI o Dia Estadual do Celíaco.
@@ -38,5 +36,3 @@ III – estimular divulgação de entidades e empresas com histórico reconhecid
 IV – estimular ações desenvolvidas pela sociedade civil organizada no diagnóstico, tratamento e convivência com a doença celíaca.
 
 **Art. 4.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

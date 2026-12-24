@@ -16,8 +16,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 7 Disponibilização: 13/01/2022 Publicação: 12/01/2022
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.247, DE 11 DE JANEIRO DE 2022.
 
 Dispõe sobre obras públicas estaduais paralisadas, inacabadas, desativadas e dá outras providências.
@@ -52,8 +50,6 @@ IV - as providências adotadas pelo Estado com relação à obra paralisada ou i
 
 **Art. 9°** Fica vedada na administração pública estadual a inauguração de qualquer obra inacabada.
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25899069&in… 1/2
-
 **Art. 10.** O Poder Executivo regulamentará esta Lei no que couber.
 
 **Art. 11.** Esta Lei entra em vigor na data de sua publicação.
@@ -61,9 +57,3 @@ https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web
 Palácio do Governo do Estado de Rondônia, em 11 de janeiro de 2022, 134° da República.
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 12/01/2022, às 23:23, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0023356980 e o código CRC F6F1F67B.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.606365/2021-35 SEI nº 0023356980
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25899069&in… 2/2

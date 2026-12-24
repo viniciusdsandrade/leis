@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.794, de 24 de agosto de 1987
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 1794 de 24/08/1987
 
 AUTORIZA o Poder Executivo Estadual a assinar Contratos junto ao Sistema Financeiro do Banco Nacional de Desenvolvimento Econômico e Social – BNDES, financiadora de estudos e projetos.
@@ -24,5 +22,3 @@ AUTORIZA o Poder Executivo Estadual a assinar Contratos junto ao Sistema Finance
 **Art. 2º** - Autoriza o Governo do Estado a vincular até 40% (quarenta por cento) da receita do Fundo de Participação dos Estados – FPE, para garantia da referida operação.
 
 **Art. 3º** - Revogam-se as disposições em contrário, esta Lei entrará em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

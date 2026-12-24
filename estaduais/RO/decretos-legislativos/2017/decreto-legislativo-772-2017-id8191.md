@@ -14,8 +14,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 772, de 06 de dezembro de 2017
 
-Assembleia Legislativa do Estado de Rondônia
-
 DECRETO LEGISLATIVO N° 772, DE 6 DE DEZEMBRO DE 2017.
 
 Concede a Medalha do Mérito Legislativo ao Senhor Elson Ferreira de Souza.

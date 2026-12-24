@@ -33,8 +33,6 @@ VI - adaptação ao cargo, aferida por, no mínimo, 3 (três) avaliações psiqu
 
 III - características de personalidade restritivas ou impeditivas ao desempenho das atribuições inerentes ao cargo, quais sejam:
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=7792243&infr... 1/2
-
 g) demais critérios que sejam, eventualmente, indicados pela equipe técniciằ
 
 **§ 4º.** Ocorrendo a hipótese da alínea "g" do parágrafo anterior, o Conselho Superior do Ministério Público reunir-se-á para deliberar quanto à necessidade de complementação do laudo, ou para outras providências cabíveisằ\_
@@ -43,7 +41,7 @@ g) demais critérios que sejam, eventualmente, indicados pela equipe técniciằ
 
 **Art. 3º.** Esta Lei Complementar entra em vigor na data de sua publicação.
 
-assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em sei! Documento 15/07/2019, às 16:07, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e assinatura seus §§ 1° e 2°, do Decreto n° 21.794, de 5 Abril de 2017. A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 6833410 e o código CRC 235A61C3. Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo n° 0005.290583/2019-29 SEl n° 6833410 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=7792243&infr... 2/2
+assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em sei! Documento 15/07/2019, às 16:07, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e assinatura seus §§ 1° e 2°, do Decreto n° 21.794, de 5 Abril de 2017.  Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo n° 0005.290583/2019-29 SEl n° 6833410
 
 DIÁRIO diof.ro.gov.br Atos do executivo OFICIAL imprensaoficial@diof.ro.gov.br Página - 2 Estado de Rondônia
 
