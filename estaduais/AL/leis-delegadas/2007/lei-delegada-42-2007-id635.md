@@ -29,13 +29,13 @@ REDAÇÃO DADA PELO DECRETO N° 11.226, DE 13.04.2011: “Art. 2º O Conselho Es
 
 REDAÇÃO DADA PELO DECRETO AUTÔNOMO N° 4.140, DE 22 DE MAIO DE 2009: “Art. 2º O Conselho Estadual de Segurança Pública, órgão vinculado ao Poder Executivo e integrante do Gabinete do Governador, é composto por treze membros, com mandato de dois anos, admitida uma recondução, sendo:”
 
-“Art. 2º O Conselho Estadual de Segurança Pública, órgão vinculado ao Poder Executivo e integrante do Gabinete do Governador, é composto por onze membros, com mandato de dois anos, admitida uma recondução, sendo:
+REDAÇÃO ORIGINAL: “Art. 2º O Conselho Estadual de Segurança Pública, órgão vinculado ao Poder Executivo e integrante do Gabinete do Governador, é composto por onze membros, com mandato de dois anos, admitida uma recondução, sendo:
 
 I – um Juiz de Direito, indicado pelo Tribunal de Justiça;
 
 II – um membro do Ministério Público, indicado pelo Colégio de Procuradores de Justiça; (Redação dada pelo Decreto n° 14.708, de 21.07.2011).
 
-“II – um Promotor de Justiça, indicado pelo Colégio de Procuradores de Justiça;”
+REDAÇÃO ORIGINAL: “II – um Promotor de Justiça, indicado pelo Colégio de Procuradores de Justiça;”
 
 III – um Procurador do Estado, indicado pelo Conselho da Advocacia-Geral do Estado;
 
@@ -51,7 +51,7 @@ VIII – um representante indicado pela Assembléia Legislativa, com formação 
 
 Decreto n° 11.226, de 13.04.2011).
 
-“VIII – um representante indicado pela Assembléia Legislativa, com formação em direito; e,”
+REDAÇÃO ORIGINAL: “VIII – um representante indicado pela Assembléia Legislativa, com formação em direito; e,”
 
 IX – três representantes indicados pelo Governador do Estado, com formação em direito, de reconhecida capacidade jurídica e moral ilibada;
 
@@ -69,7 +69,7 @@ Decreto n° 14.708, de 21.07.2011).
 
 REDAÇÃO DADA PELO DECRETO N° 11.226, DE 13.04.2011: “§ 1º Os membros do Conselho serão indicados em lista tríplice pelas respectivas instituições e autoridades, sendo nomeados pelo Governador do Estado, após escolha, exceto os indicados na forma dos incisos I, II, VII, VIII e IX deste artigo.”
 
-“§ 1º Os membros do Conselho serão indicados em lista tríplice pelas respectivas instituições e autoridades, sendo nomeados pelo Governador do Estado, após escolha, exceto os indicados na forma dos incisos I, II, VII, VIII, IX e X deste artigo.”
+REDAÇÃO ORIGINAL: “§ 1º Os membros do Conselho serão indicados em lista tríplice pelas respectivas instituições e autoridades, sendo nomeados pelo Governador do Estado, após escolha, exceto os indicados na forma dos incisos I, II, VII, VIII, IX e X deste artigo.”
 
 **§ 2º** A Presidência do Conselho será exercida por membro escolhido pelo Governador do Estado, tendo direito a voto nas decisões do órgão.
 
@@ -89,13 +89,13 @@ III – promover a Conferência Estadual de Segurança Pública;
 
 IV – apreciar, de ofício ou mediante provocação, a legalidade dos atos administrativos praticados por integrantes dos Quadros da Secretaria de Estado da Defesa Social e da Secretaria de Estado de Ressocialização e Inclusão Social, podendo recomendar a sua desconstituição e revisão para que sejam adotadas as providências necessárias ao exato cumprimento da lei; (Redação dada pelo Decreto n° 33.327, de 19.05.2014).
 
-“IV – apreciar, de ofício ou mediante provocação, a legalidade dos atos administrativos praticados por integrantes do Quadro da Secretaria de Estado da Defesa Social, podendo recomendar a sua desconstituição e revisão para que sejam adotadas as providências necessárias ao exato cumprimento da lei.”
+REDAÇÃO ORIGINAL: “IV – apreciar, de ofício ou mediante provocação, a legalidade dos atos administrativos praticados por integrantes do Quadro da Secretaria de Estado da Defesa Social, podendo recomendar a sua desconstituição e revisão para que sejam adotadas as providências necessárias ao exato cumprimento da lei.”
 
 V – zelar pelo cumprimento das leis, podendo expedir atos regulamentares, no âmbito de sua competência, ou recomendar providências;
 
 VI – zelar pelo cumprimento dos deveres funcionais dos servidores integrantes da Secretaria de Estado da Defesa Social e da Secretaria de Estado de Ressocialização e Inclusão Social podendo agir, de ofício, ou por provocação, quando tiver conhecimento de fatos passíveis de sanções disciplinares, garantidos os princípios constitucionais do contraditório e da ampla defesa; (Redação dada pelo Decreto n° 33.327, de 19.05.2014).
 
-“VI – zelar pelo cumprimento dos deveres funcionais dos servidores integrantes da Secretaria de Estado da Defesa Social, podendo agir, de ofício, ou por provocação, quando tiver conhecimento de fatos passíveis de sanções disciplinares, garantidos os princípios constitucionais do contraditório e da ampla defesa.”
+REDAÇÃO ORIGINAL: “VI – zelar pelo cumprimento dos deveres funcionais dos servidores integrantes da Secretaria de Estado da Defesa Social, podendo agir, de ofício, ou por provocação, quando tiver conhecimento de fatos passíveis de sanções disciplinares, garantidos os princípios constitucionais do contraditório e da ampla defesa.”
 
 VII – receber e conhecer das reclamações contra membros integrantes dos órgãos da Secretaria de Estado da Defesa Social, sem prejuízo da competência disciplinar e correcional das Corregedorias próprias, podendo avocar processos administrativos e disciplinares em curso, determinar o afastamento temporário da função e aplicar sanções disciplinares previstas na legislação dos servidores civis e dos militares, exceto as penas de demissão e a perda de patente do oficial militar, que serão recomendadas ao Governador do Estado, assegurando-se, sempre, os princípios constitucionais da ampla defesa e do contraditório.
 
@@ -119,7 +119,7 @@ X – elaborar relatório anual, propondo as providências que julgar necessári
 
 **Parágrafo único.** O Conselho solicitará ao Governador do Estado, por prazo determinado, a convocação de servidores públicos civis e militares, para o desempenho de atividades de natureza técnica e operacional, para atuar de forma individual, ou integrar comissão ou grupo de trabalho, com objetivo definido e sem prejuízo das vantagens da sua carreira. (Redação dada pelo Decreto nº 11.226, de 13.04.2011).
 
-“Parágrafo único. O Conselho solicitará ao Governador do Estado, por prazo determinado, a convocação de servidores públicos, militares, para o desempenho de atividades de natureza técnica e operacional, para atuar de forma individual, ou integrar comissão ou grupo de trabalho, com objetivo definido e sem prejuízo das vantagens da sua carreira.”
+REDAÇÃO ORIGINAL: “Parágrafo único. O Conselho solicitará ao Governador do Estado, por prazo determinado, a convocação de servidores públicos, militares, para o desempenho de atividades de natureza técnica e operacional, para atuar de forma individual, ou integrar comissão ou grupo de trabalho, com objetivo definido e sem prejuízo das vantagens da sua carreira.”
 
 **Art. 6º** O Poder Executivo viabilizará os recursos necessários ao funcionamento do Conselho, que estarão consignados no orçamento do Gabinete Civil, sendo um dos ordenadores de despesas o Diretor Executivo do Conselho.
 

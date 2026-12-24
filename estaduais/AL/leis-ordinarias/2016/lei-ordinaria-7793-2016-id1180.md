@@ -33,6 +33,8 @@ II – o caput e o inciso IV do § 2º do art. 2º:
 
 “Art. 2º A pessoa natural que adquirir mercadorias, bens ou serviços de transporte interestadual e intermunicipal de estabelecimento fornecedor que seja contribuinte do Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação – ICMS, fará jus ao recebimento de créditos do Tesouro do Estado.
 
+(...)
+
 **§ 2º** Os créditos previstos no caput deste artigo não serão concedidos:
 
 IV – em outras hipóteses previstas em disciplina da Secretaria de Estado da Fazenda;
@@ -43,11 +45,19 @@ III – o caput e os §§ 1º e 3º do art. 3º:
 
 “Art. 3º O valor correspondente a até 10% (dez por cento) do ICMS que cada estabelecimento tenha efetivamente recolhido será distribuído como crédito entre os respectivos adquirentes de mercadorias, bens e serviços de transporte interestadual e intermunicipal, favorecidos na forma do art. 2º, e do inciso IV do art. 4º, na proporção do valor de suas aquisições, observados os critérios a serem definidos pelo Poder Executivo.
 
+(...)
+
 **§ 1º** Para fins de cálculo do valor do crédito a ser concedido aos adquirentes, deverão ser observados os critérios estabelecidos pelo Poder Executivo.
+
+(...)
 
 **§ 3º** O crédito calculado na forma deste artigo fica limitado a 1,7% (um vírgula sete por cento) do valor do documento fiscal.” (NR)
 
 IV – o inciso IV do art. 4º:
+
+“Art. 4º A Secretaria de Estado da Fazenda, atendidas as demais condições previstas nesta Lei:
+
+(...)
 
 IV – poderá permitir que entidades alagoanas de assistência social, sem fins lucrativos, participem da campanha, nos termos que dispuser.” (NR)
 
@@ -60,6 +70,10 @@ V – o caput e o § 3º do art. 5º:
 (...)” (NR)
 
 **Art. 3º** O art. 4º da Lei Estadual nº 6.991, de 24 de outubro de 2008, passa a vigorar acrescido do inciso V, com a seguinte redação:
+
+“Art. 4º A Secretaria de Estado da Fazenda, atendidas as demais condições previstas nesta Lei:
+
+(...)
 
 V – efetuará sua regulamentação.” (AC)
 

@@ -17,7 +17,7 @@ EMENDA CONSTITUCIONAL Nº 30/2003
 
 ALTERA O ART. 95, § 1º, I, II, III E IV, § 2º, I E II E § 4º DA CONSTITUIÇÃO ESTADUAL E ADOTA OUTRAS PROVIDÊNCIAS.
 
-Houve dois erros materiais. Devem existir vírgulas após as expressões “§2º, I E II” e “§4º”
+NOTA: Houve dois erros materiais. Devem existir vírgulas após as expressões “§2º, I E II” e “§4º”
 
 A MESA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE ALAGOAS, no uso da atribuição que lhe outorga o inciso XIII do art. 79 da Constituição Estadual, promulga a seguinte Emenda ao Texto Constitucional:
 
@@ -25,7 +25,7 @@ A MESA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE ALAGOAS, no uso da atribuição qu
 
 “Art. 95. O Tribunal de Contas do Estado, integrado por sete Conselheiros, sendo um membro do Ministério Público junto ao Tribunal de Contas e um Auditor, tem sede na Capital do Estado, quadro próprio de pessoal e jurisdição em todo território alagoano, inclusive sobre órgãos ou repartições do Estado, sediadas fora do seu território, exercendo, no que couber, as atribuições previstas no artigo 133 desta Constituição. (NR)
 
-Houve dois erros materiais. Deve existir o artigo “o” antes da expressão “território alagoano”, bem como não deve existir vírgula após a expressão “repartições do Estado”.
+NOTA: Houve dois erros materiais. Deve existir o artigo “o” antes da expressão “território alagoano”, bem como não deve existir vírgula após a expressão “repartições do Estado”.
 
 **§ 1º** . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
@@ -47,7 +47,7 @@ II - três pelo Governador do Estado, com a aprovação da Assembleia Legislativ
 
 **§ 4º** O nome do escolhido para Conselheiro na forma do inciso I, será encaminhado ao Chefe do Poder Executivo para a correspondente nomeação. (NR)
 
-Houve um erro material. Não deve existir a vírgula após a expressão “inciso I”.
+NOTA: Houve um erro material. Não deve existir a vírgula após a expressão “inciso I”.
 
 **§ 5º** . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 

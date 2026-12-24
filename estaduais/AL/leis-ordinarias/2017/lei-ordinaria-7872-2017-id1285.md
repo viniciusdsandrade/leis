@@ -25,11 +25,21 @@ O GOVERNADOR DO ESTADO DE ALAGOAS Faço saber que o Poder Legislativo Estadual d
 
 **Art. 2º** Os arts. 1º e 2º da Lei Estadual nº 7.389, de 2012, passam a vigorar com a seguinte redação:
 
+“Art. 1º Ao responsável pelo acionamento indevido dos serviços telefônicos de atendimento a emergências envolvendo remoções ou resgates, combate a incêndios ou ocorrências policiais será aplicada multa, mediante cobranças na fatura de serviços telefônicos da linha utilizada para a chamada.
+
+(...)
+
 **Art. 2º** Os órgãos e instituições públicas, responsáveis pela prestação dos serviços de emergência aqui tratados, deverão adotar as medidas administrativas e operacionais necessárias à identificação dos responsáveis pelo acionamento e posterior cobrança, junto às operadoras dos serviços de telefonia, nas faturas de serviços de linhas fixas e móveis, dos valores da multa que trata esta Lei.” (NR)
 
 **Art. 3º** A Lei Estadual nº 7.389, de 2012, passa a vigorar acrescida do § 3º ao art. 1º e dos arts. 4º, 5º e 6º, com a seguinte redação:
 
+“Art. 1º Ao responsável pelo acionamento indevido dos serviços telefônicos de atendimento a emergências envolvendo remoções ou resgates, combate a incêndios ou ocorrências policiais será aplicada multa, mediante cobranças na fatura de serviços telefônicos da linha utilizada para a chamada.
+
+(...)
+
 **§ 3º** A multa a que se refere o caput deste artigo será de 01 (uma) Unidades Padrão Fiscal do Estado de Alagoas – UPFAL, e será aplicada em dobro em caso de reincidência.
+
+(...)
 
 **Art. 4º** Fica instituído, no âmbito do Estado de Alagoas, o Cadastro de Confiabilidade para o Recebimento de Ligações em Serviços de Urgência, denominado “DIGA NÃO AO TROTE”.
 

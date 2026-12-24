@@ -21,7 +21,9 @@ O GOVERNADOR DO ESTADO DE ALAGOAS Faço saber que o Poder Legislativo Estadual d
 
 **Art. 1º** O § 2º do art. 1º da Lei Estadual nº 5.981, de 19 de dezembro de 1997, passa a vigorar com a seguinte redação:
 
-arrecadação do Imposto Sobre Operações Relativas à Circulação de Mercadorias e Sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação – ICMS, farão jus às parcelas apuradas e creditadas segundo os critérios e prazos estabelecidos na Lei Complementar nº 63, de 11 de janeiro de 1990, consolidados nesta Lei.
+“Art. 1º Os municípios alagoanos, para efeito de repartição do produto de arrecadação do Imposto Sobre Operações Relativas à Circulação de Mercadorias e Sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação – ICMS, farão jus às parcelas apuradas e creditadas segundo os critérios e prazos estabelecidos na Lei Complementar nº 63, de 11 de janeiro de 1990, consolidados nesta Lei.
+
+(...)
 
 **§ 2º** A parcela de 25% (vinte e cinco por cento) do produto da arrecadação do ICMS pertencente aos Municípios será apurada e distribuída observados os seguintes critérios:
 
@@ -37,9 +39,13 @@ V – 18% (dezoito por cento), distribuídos com base no índice Municipal de Qu
 
 **Art. 2º** O § 3º do art. 1º da Lei Estadual nº 5.981, de 19 de dezembro de 1997, passa a vigorar acrescido do inciso IV, com a seguinte redação:
 
-arrecadação do ICMS, farão jus às parcelas apuradas e creditadas segundo os critérios e prazos estabelecidos na Lei Complementar nº 63, de 11 de janeiro de 1990, consolidados nesta Lei.
+“Art. 1º Os municípios alagoanos, para efeito de repartição do produto de arrecadação do ICMS, farão jus às parcelas apuradas e creditadas segundo os critérios e prazos estabelecidos na Lei Complementar nº 63, de 11 de janeiro de 1990, consolidados nesta Lei.
+
+(...)
 
 **§ 3º** O valor adicionado corresponderá, para cada Município:
+
+(...)
 
 IV – para fins de apuração do valor adicionado nas atividades do setor primário, o valor adicionado será apurado com base na média da produção dos 2 (dois) últimos anos imediatamente anteriores, utilizando-se o Índice Nacional de Preços ao Consumidor Amplo – IPCA ou outro índice oficial que venha a substituí-lo, visando mitigar perdas inflacionárias.” (AC)
 

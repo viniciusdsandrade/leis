@@ -1,9 +1,10 @@
 ---
-titulo: "LEI ORDINARIA nº 8.083, de 27 de dezembro de 2018"
+titulo: "LEI ORDINARIA nº 8.083, de 26 de dezembro de 2018"
 uf: "AL"
 tipo: "Lei Ordinária"
 numero: "8083"
-data: 2018-12-27
+data: 2018-12-26
+data_da_ficha: 2018-12-27
 ementa: "AUTORIZA O PODER EXECUTIVO A ABRIR, AO ORÇAMENTO VIGENTE,CRÉDITO SUPLEMENTAR EM FAVOR DO TRIBUNAL DE JUSTIÇA DE ALAGOAS, NO VALOR QUE MENCIONA, E DÁ OUTRAS PROVIDÊNCIAS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE-AL"
@@ -11,7 +12,9 @@ fonte: "https://sapl.al.al.leg.br/norma/1543"
 arquivo: "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2018/1543/lei_no_8.083_de_26_de_dezembro_de_2018.pdf"
 baixado_em: 2026-10-13
 ---
-# LEI ORDINARIA nº 8.083, de 27 de dezembro de 2018
+# LEI ORDINARIA nº 8.083, de 26 de dezembro de 2018
+
+LEI Nº 8.083, DE 26 DE DEZEMBRO DE 2018.
 
 AUTORIZA O PODER EXECUTIVO A ABRIR, AO ORÇAMENTO VIGENTE, CRÉDITO SUPLEMENTAR EM FAVOR DO TRIBUNAL DE JUSTIÇA DE ALAGOAS, NO VALOR QUE MENCIONA, E DÁ OUTRAS PROVIDÊNCIAS.
 

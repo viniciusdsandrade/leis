@@ -21,7 +21,13 @@ O GOVERNADOR DO ESTADO DE ALAGOAS Faço saber que o Poder Legislativo Estadual d
 
 **Art. 1º** Os incisos II a V do § 2º do art. 1º da Lei Estadual nº 5.981, de 1997, passam a vigorar com a seguinte redação:
 
+“Art. 1º Os municípios alagoanos, para efeito de repartição do produto de arrecadação dos Impostos Sobre Operações Relativas à Circulação de Mercadorias sobre a Prestação de Serviços de Transportes, Interestadual e Intermunicipal, de Comunicação – ICMS, farão jus às parcelas apuradas e creditadas segundo os critérios e prazos estabelecidos na Lei Complementar nº 63, de 11 de janeiro de 1990, consolidados nesta Lei.
+
+(...)
+
 **§ 2º** Um quarto (1/4) do produto da arrecadação do ICMS será apurado, observados os seguintes critérios:
+
+(...)
 
 II – 2% (dois por cento), mediante aplicação do índice resultante da relação percentual entre a população do município e a população total do Estado;
 
@@ -34,6 +40,10 @@ V – 5% (cinco por cento), mediante aplicação da relação percentual entre o
 VI – 3% (três por cento), a título de ICMS Verde, mediante critérios de conservação ambiental relacionados ao nível organizacional de gestão ambiental, aos padrões de desenvolvimento sustentável , à conservação da biodiversidade, à proteção dos recursos naturais e à preservação do meio ambiente. (...)” (NR)
 
 **Art. 2º** O art. 1º da Lei Estadual nº 5.981, de 1997, passa a vigorar acrescido dos §§ 10 a 15, com a seguinte redação:
+
+“Art. 1º Os municípios alagoanos, para efeito de repartição do produto de arrecadação dos Impostos Sobre Operações Relativas à Circulação de Mercadorias sobre a Prestação de Serviços de Transportes, Interestadual e Intermunicipal, de Comunicação – ICMS, farão jus às parcelas apuradas e creditadas segundo os critérios e prazos estabelecidos na Lei Complementar nº 63, de 11 de janeiro de 1990, consolidados nesta Lei.
+
+(...)
 
 **§ 10.** Será considerado para composição de IQEAL o Índice de Desenvolvimento da Educação Básica –IDEB dos anos iniciais do ensino fundamental de cada município e a variação no últimos 2 (dois) anos do indicador do IDEB publicados até o último dia do ano base de apuração.
 

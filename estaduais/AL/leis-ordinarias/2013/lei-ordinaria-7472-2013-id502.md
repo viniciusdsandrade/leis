@@ -43,17 +43,15 @@ VIII – Secretário de Estado da Saúde.
 
 **Art. 3º** Fica criada a Comissão Executiva do Programa Amigo Trabalhador composta por representantes dos órgãos estaduais, cujos titulares estão indicados no artigo anterior, que será coordenada pelo representante da Secretaria de Estado do Trabalho, Emprego e Qualificação Profissional. (Redação dada pela Lei n° 7.547, de 1°de outubro de 2013).
 
-“Art. 3º Fica criada a Comissão Executiva do Programa Amigo Trabalhador composta por representantes dos órgãos estaduais, cujos titulares estão indicados no artigo anterior, que será coordenada pelo representante da Secretaria de Estado do Planejamento e do Desenvolvimento Econômico.”
+REDAÇÃO ORIGINAL: “Art. 3º Fica criada a Comissão Executiva do Programa Amigo Trabalhador composta por representantes dos órgãos estaduais, cujos titulares estão indicados no artigo anterior, que será coordenada pelo representante da Secretaria de Estado do Planejamento e do Desenvolvimento Econômico.”
 
 **Art. 4º** Constitui benefício financeiro deste Programa o pagamento de bolsa, durante 4 (quatro) parcelas por ano, cujo limite é de R$ 130,00 (cento e trinta reais), aos que atenderem aos requisitos do cadastramento, a ser regulamentado por Decreto, conforme art. 9° desta Lei. (Redação dada pela Lei n° 7.547, de 1°de outubro de 2013).
 
-“Art. 4º Constitui benefício financeiro deste Programa o pagamento de bolsa, durante 4 (quatro) meses por ano, cujo limite é de R$ 130,00 (cento e trinta reais), aos que atenderem aos requisitos do cadastramento, a ser regulamentado por Decreto, conforme art. 9° desta Lei.”
+REDAÇÃO ORIGINAL: “Art. 4º Constitui benefício financeiro deste Programa o pagamento de bolsa, durante 4 (quatro) meses por ano, cujo limite é de R$ 130,00 (cento e trinta reais), aos que atenderem aos requisitos do cadastramento, a ser regulamentado por Decreto, conforme art. 9° desta Lei.”
 
 **§ 1º** A Comissão Gestora instituída pelo art. 2º desta Lei disciplinará os requisitos do cadastramento e o valor da bolsa, de que trata o caput deste artigo.
 
-**§ 2º** Para ter direito ao benefício de que trata o caput deste artigo é exigida, além dos requisitos de cadastramento, obrigatoriamente, a participação do beneficiário ou de algum membro de sua família por ele indicado em cursos de capacitação profissional, a título de contrapartida. (Redação dada pela Lei n° 7.547, de 1°de outubro de 2013).
-
-“§ 2º Para ser destinatário do benefício de que trata o caput deste artigo é exigida, obrigatoriamente, a título de contrapartida, a participação em cursos de capacitação profissional.”
+**§ 2º** Para ter direito ao benefício de que trata o caput deste artigo é exigida, além dos requisitos de cadastramento, obrigatoriamente, a participação do beneficiário ou de algum membro de sua família por ele indicado em cursos de capacitação profissional, a título de contrapartida. (Redação dada pela Lei n° 7.547, de 1°de outubro de 2013). REDAÇÃO ORIGINAL: “§ 2º Para ser destinatário do benefício de que trata o caput deste artigo é exigida, obrigatoriamente, a título de contrapartida, a participação em cursos de capacitação profissional.”
 
 **Art. 5º** Aos destinatários do Programa serão oferecidos cursos de alfabetização alternativa e de capacitação nas áreas de saúde preventiva, meio ambiente, geração de renda, cidadania e reforço alimentar, bem como a participação em atividades relacionadas à preservação do meio ambiente, a serem disciplinados pela Comissão Executiva.
 
@@ -61,15 +59,13 @@ VIII – Secretário de Estado da Saúde.
 
 **Art. 6º** Os destinatários do Programa devem observar as exigências definidas nesta
 
-Lei e as estabelecidas pela Comissão Gestora, sobretudo assiduidade mínima nos cursos de capacitação profissional referido no § 2º do art. 4º, sob pena de desvinculação do Programa. (Redação dada pela Lei n° 7.547, de 1°de outubro de 2013).
-
-“Art. 6º Os destinatários do Programa devem, a título de contrapartida, observar as exigências definidas nesta Lei e as estabelecidas pela Comissão Gestora, que deverão, necessariamente, guardar harmonia com os objetivos do Programa, devendo pelo menos um membro da família cadastrada participar das capacitações oferecidas ou das atividades relacionadas à preservação do meio ambiente.”
+Lei e as estabelecidas pela Comissão Gestora, sobretudo assiduidade mínima nos cursos de capacitação profissional referido no § 2º do art. 4º, sob pena de desvinculação do Programa. (Redação dada pela Lei n° 7.547, de 1°de outubro de 2013). REDAÇÃO ORIGINAL: “Art. 6º Os destinatários do Programa devem, a título de contrapartida, observar as exigências definidas nesta Lei e as estabelecidas pela Comissão Gestora, que deverão, necessariamente, guardar harmonia com os objetivos do Programa, devendo pelo menos um membro da família cadastrada participar das capacitações oferecidas ou das atividades relacionadas à preservação do meio ambiente.”
 
 **Art. 7º** O Estado de Alagoas poderá estabelecer parcerias com a União, Municípios, Autarquias, Fundações, organizações não governamentais e outros parceiros potenciais, a fim de assegurar os objetivos do Programa.
 
 **Art. 8º** (Revogado pela Lei n° 7.547, de 1°de outubro de 2013).
 
-“Art. 8º Os benefícios que não tenham natureza financeira, previstos na presente Lei, podem ter sua duração estendida além do período da entressafra da cana-de-açúcar.”
+REDAÇÃO ORIGINAL: “Art. 8º Os benefícios que não tenham natureza financeira, previstos na presente Lei, podem ter sua duração estendida além do período da entressafra da cana-de-açúcar.”
 
 **Art. 9º** Esta Lei será regulamentada, por Decreto, no prazo de 30 (trinta) dias, a contar da sua publicação, especialmente no que diz respeito ao detalhamento das competências, bem como às normas de funcionamento e atuação da Comissão Gestora e da Comissão Executiva do Programa Amigo Trabalhador.
 

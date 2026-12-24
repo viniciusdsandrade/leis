@@ -25,15 +25,15 @@ O GOVERNADOR DO ESTADO DE ALAGOAS Faço saber que, no uso da delegação conferi
 
 **Art. 1º** A Secretaria Especializada de Defesa e Proteção das Minorias – SEDEM – é órgão da administração direta, integrante da Célula de Articulação, que tem por finalidade a formação, articulação, coordenação e monitoramento, concernentes ao direito das minorias, no intuito de assegurar a integração destas na vida política, econômica, social e cultural, como cidadãs, sob a perspectiva de raça, gênero e classe nas políticas estaduais, na forma definida no seu Regimento Interno. (Redação dada pela Lei n° 6.427, de 17.12.2003).
 
-“Art. 1° A Secretaria Especializada de Defesa e Proteção das Minorias – SEDEM - é órgão da Administração Direta, integrante da Célula de Articulação Governamental, que tem por finalidade a formação, articulação, coordenação e monitoramento, concorrente aos direitos das minorias, ao intuito de assegurar a integração destas na vida política, econômica, social e cultural, como cidadãs, sob a perspectiva de raça, gênero, e classe nas políticas públicas estaduais, na forma definida no seu Regimento Interno.”
+REDAÇÃO ORIGINAL: “Art. 1° A Secretaria Especializada de Defesa e Proteção das Minorias – SEDEM - é órgão da Administração Direta, integrante da Célula de Articulação Governamental, que tem por finalidade a formação, articulação, coordenação e monitoramento, concorrente aos direitos das minorias, ao intuito de assegurar a integração destas na vida política, econômica, social e cultural, como cidadãs, sob a perspectiva de raça, gênero, e classe nas políticas públicas estaduais, na forma definida no seu Regimento Interno.”
 
 **Art. 2º** A Direção Superior da Secretaria Especializada de Defesa e Proteção das Minorias será exercida por um Secretário Especializado, nomeado, em comissão, pelo Governador do Estado. (Redação dada pela Lei n° 6.427, de 17.12.2003).
 
-“Art. 2º A Direção Superior da Secretaria Executiva de Defesa e Proteção das Minorias será exercida por um Secretário Executivo, nomeado, em comissão, pelo Governador do Estado.”
+REDAÇÃO ORIGINAL: “Art. 2º A Direção Superior da Secretaria Executiva de Defesa e Proteção das Minorias será exercida por um Secretário Executivo, nomeado, em comissão, pelo Governador do Estado.”
 
 **Parágrafo único.** Além das atribuições relacionadas no art. 114 da Constituição Estadual, compete ao Secretário Especializado de Defesa e Proteção das Minorias: (Redação dada pela Lei n° 6.427, de 17.12.2003).
 
-“Parágrafo único. Além das atribuições relacionadas no art. 114 da Constituição Estadual compete ao Secretário Executivo de Defesa e Proteção das Minorias:”
+REDAÇÃO ORIGINAL: “Parágrafo único. Além das atribuições relacionadas no art. 114 da Constituição Estadual compete ao Secretário Executivo de Defesa e Proteção das Minorias:”
 
 I – auxiliar o Governador do Estado em assuntos relacionados com a área de atuação da Secretaria;
 
@@ -47,7 +47,7 @@ V – aplicar penas disciplinares de sua alçada;
 
 VI – (Revogado pela Lei n° 6.427, de 17.12.2003).
 
-“VI – autorizar despesas, nos limites de sua competência;”
+REDAÇÃO ORIGINAL: “VI – autorizar despesas, nos limites de sua competência;”
 
 VII – delegar, no âmbito de sua competência, atribuições previstas neste artigo, por ato expresso e formal, aos seus subordinados, sempre que necessário; e
 
@@ -55,7 +55,7 @@ VIII – desempenhar outras atividades pertinentes aos objetivos e atribuições
 
 **Art. 3º** A Secretaria Especializada de Defesa e Proteção das Minorias terá um cargo de Assessor de Comunicação, provido, em comissão, cujas atribuições estão definidas no artigo 10 desta Lei. (Redação dada pela Lei n° 6.427, de 17.12.2003).
 
-“Art. 3º A Secretaria Executiva de Defesa e Proteção das Minorias terá um cargo de Assessor de Comunicação, provido, em comissão, cujas atribuições estão definidas no artigo 10 desta Lei.”
+REDAÇÃO ORIGINAL: “Art. 3º A Secretaria Executiva de Defesa e Proteção das Minorias terá um cargo de Assessor de Comunicação, provido, em comissão, cujas atribuições estão definidas no artigo 10 desta Lei.”
 
 TITULO II DA ESTRUTURA E DAS ATRIBUIÇÕES
 
@@ -63,7 +63,7 @@ CAPITULO I DA ESTRUTURA BÁSICA
 
 **Art. 4º** A estrutura básica organizacional da Secretaria Especializada de Defesa e Proteção das Minorias é constituída por: (Redação dada pela Lei n° 6.427, de 17.12.2003).
 
-“Art. 4º A estrutura básica organizacional da Secretaria Executiva de Defesa e Proteção das Minorias é constituída por:”
+REDAÇÃO ORIGINAL: “Art. 4º A estrutura básica organizacional da Secretaria Executiva de Defesa e Proteção das Minorias é constituída por:”
 
 I – Órgão de Direção Superior:
 
@@ -73,7 +73,7 @@ a) Gabinete do Secretário, integrado por:
 
 2. Gerência de Execução e Controle Financeiro; (Redação dada pela Lei n° 6.427, de 17.12.2003).
 
-“2. Assessoria de Planejamento e Orçamento;”
+REDAÇÃO ORIGINAL: “2. Assessoria de Planejamento e Orçamento;”
 
 3. Assessoria Técnica;
 
@@ -87,13 +87,13 @@ II – Órgão de Apoio Administrativo:
 
 a) Departamento de Administração, integrado por: (Redação dada pela Lei n° 6.427, de 17.12.2003).
 
-“a) Departamento de Administração e Finanças, integrado por:”
+REDAÇÃO ORIGINAL: “a) Departamento de Administração e Finanças, integrado por:”
 
 1. Divisão de Recursos Humanos;
 
 2. (Revogado pela Lei n° 6.427, de 17.12.2003).
 
-“2. Divisão de Serviços Gerais;”
+REDAÇÃO ORIGINAL: “2. Divisão de Serviços Gerais;”
 
 III – Órgãos de Execução:
 
@@ -119,7 +119,7 @@ CAPITULO II DAS ATRIBUIÇÕES
 
 **Art. 5º** Ao Gabinete do Secretário, Órgão de Direção Superior da Secretaria Especializada de Defesa e Proteção das Minorias, compete assistir ao titular da Pasta na prática de atos de gestão e na execução das demais atividades de sua esfera de competência. (Redação dada pela Lei n° 6.427, de 17.12.2003).
 
-“Art. 5º Ao Gabinete do Secretário, Órgão de Direção Superior da Secretaria Executiva de Defesa e Proteção das Minorias, compete assistir ao titular da Pasta na prática de atos de gestão e na execução das demais atividades de sua esfera de competência.”
+REDAÇÃO ORIGINAL: “Art. 5º Ao Gabinete do Secretário, Órgão de Direção Superior da Secretaria Executiva de Defesa e Proteção das Minorias, compete assistir ao titular da Pasta na prática de atos de gestão e na execução das demais atividades de sua esfera de competência.”
 
 ###### Subseção I Da Chefia de Gabinete
 
@@ -127,11 +127,11 @@ CAPITULO II DAS ATRIBUIÇÕES
 
 ###### Subseção II Da Gerência de Execução e Controle Financeiro (Redação dada pela Lei n° 6.427, de 17.12.2003).
 
-“Subseção II Da Assessoria de Planejamento e Orçamento”
+REDAÇÃO ORIGINAL: “Subseção II Da Assessoria de Planejamento e Orçamento”
 
 **Art. 7º** À Gerência de Execução e Controle Financeiro da Secretaria, compete assistir o Secretário nas questões pertinentes à gestão orçamentária, contábil e financeira, interagindo com a Diretoria Administrativo-Financeira da Secretaria Coordenadora de Articulação, observados os procedimentos estabelecidos no Sistema Integrado de Administração Financeira de Estados e Municípios – SIAFEM. (Redação dada pela Lei n° 6.427, de 17.12.2003).
 
-“Art. 7º À assessoria de Planejamento e Orçamento cumpre prestar assessoramento no que concerne às atividades de planejamento, de orçamento, controle e avaliação, articulando e acompanhando as atividades, programas e projetos que se desenvolvem, no âmbito da Secretaria, para a execução orçamentária.”
+REDAÇÃO ORIGINAL: “Art. 7º À assessoria de Planejamento e Orçamento cumpre prestar assessoramento no que concerne às atividades de planejamento, de orçamento, controle e avaliação, articulando e acompanhando as atividades, programas e projetos que se desenvolvem, no âmbito da Secretaria, para a execução orçamentária.”
 
 ###### Subseção III Da Assessoria Técnica
 
@@ -153,15 +153,15 @@ CAPITULO II DAS ATRIBUIÇÕES
 
 ##### Seção II Do Departamento de Administração (Redação dada pela Lei n° 6.427, de 17.12.2003).
 
-“Seção II Do Departamento de Administração e Finanças”
+REDAÇÃO ORIGINAL: “Seção II Do Departamento de Administração e Finanças”
 
 **Art. 12.** Ao Departamento de Administração compete planejar, orientar e coordenar as atividades administrativas da Secretaria, observando a política de gestão administrativa, as normas e as diretrizes estabelecidas. (Redação dada pela Lei n° 6.427, de 17.12.2003).
 
-“Art. 12. Ao Departamento de Administração e Finanças compete planejar, orientar e coordenar as atividades administrativas, finanças e contábeis da Secretaria, observando a política de gestão administrativa, as normas e as diretrizes estabelecidas.”
+REDAÇÃO ORIGINAL: “Art. 12. Ao Departamento de Administração e Finanças compete planejar, orientar e coordenar as atividades administrativas, finanças e contábeis da Secretaria, observando a política de gestão administrativa, as normas e as diretrizes estabelecidas.”
 
 **Parágrafo único.** As atribuições do Departamento de Administração e das divisões que o compõem serão estabelecidas no Regimento Interno da Secretaria. (Redação dada pela Lei n° 6.427, de 17.12.2003).
 
-“Parágrafo único. As atribuições do Departamento de Administração e Finanças e das divisões que o compõem serão estabelecidas no Regimento Interno da Secretaria.”
+REDAÇÃO ORIGINAL: “Parágrafo único. As atribuições do Departamento de Administração e Finanças e das divisões que o compõem serão estabelecidas no Regimento Interno da Secretaria.”
 
 ##### Seção III Da Gerência de Programas
 
@@ -175,15 +175,15 @@ TITULO III DAS DISPOSIÇÕES GERAIS E FINAIS
 
 **Art. 15.** Além do cargo de Secretário Especializado de Defesa e Proteção das Minorias, de que trata a Lei Delegada nº 1, de 2003 são criados os cargos de provimento em comissão e as funções gratificadas, previstos no Anexo Único. (Redação dada pela Lei n° 6.427, de 17.12.2003).
 
-“Art. 15. Além do cargo de Secretário Executivo de Defesa e Proteção das Minorias, de que trata a Lei Delegada nº 1, de 2003 (Anexo I), são criados os cargos de provimento em comissão e as funções gratificadas, relacionados no Anexo II desta Lei.”
+REDAÇÃO ORIGINAL: “Art. 15. Além do cargo de Secretário Executivo de Defesa e Proteção das Minorias, de que trata a Lei Delegada nº 1, de 2003 (Anexo I), são criados os cargos de provimento em comissão e as funções gratificadas, relacionados no Anexo II desta Lei.”
 
 **Art. 16.** O Chefe do Poder Executivo aprovará o Regimento Interno da Secretaria, mediante proposta do Secretário Especializado de Defesa e Proteção das Minorias, no prazo de 180 (cento e oitenta) dias, contados a partir da vigência desta Lei. (Redação dada pela Lei n° 6.427, de 17.12.2003).
 
-“Art. 16. O Chefe do Poder Executivo aprovará o Regimento Interno da Secretaria, mediante proposta do Secretário Executivo de Defesa e Proteção das Minorias, no prazo de 180 (cento e oitenta) dias, contados a partir da vigência desta Lei.”
+REDAÇÃO ORIGINAL: “Art. 16. O Chefe do Poder Executivo aprovará o Regimento Interno da Secretaria, mediante proposta do Secretário Executivo de Defesa e Proteção das Minorias, no prazo de 180 (cento e oitenta) dias, contados a partir da vigência desta Lei.”
 
 **Art. 17.** A lotação genérica e específica dos cargos da Secretaria Especializada de Defesa e Proteção das Minorias será definida por decreto do Poder Executivo, mediante proposta do titular da Pasta, encaminhada à Secretaria Executiva de Administração, Recursos Humanos e Patrimônio, observado o quantitativo geral dos cargos do Quadro do Serviço Civil do Poder Executivo. (Redação dada pela Lei n° 6.427, de 17.12.2003).
 
-“Art. 17. A lotação genérica e específica dos cargos da Secretaria Executiva de Defesa e Proteção das Minorias será definida por decreto do Poder Executivo, mediante proposta do titular da Pasta, encaminhada à Secretaria Executiva de Administração, Recursos Humanos e Patrimônio, observado o quantitativo geral dos cargos do Quadro do Serviço Civil do Poder Executivo.”
+REDAÇÃO ORIGINAL: “Art. 17. A lotação genérica e específica dos cargos da Secretaria Executiva de Defesa e Proteção das Minorias será definida por decreto do Poder Executivo, mediante proposta do titular da Pasta, encaminhada à Secretaria Executiva de Administração, Recursos Humanos e Patrimônio, observado o quantitativo geral dos cargos do Quadro do Serviço Civil do Poder Executivo.”
 
 **Art. 18.** As despesas resultantes da aplicação desta Lei correrão à conta dos recursos constantes do Orçamento Geral do Estado para o exercício de 2003, que serão alocados em favor da Secretaria Executiva de Defesa e Proteção das Minorias, através de Lei Ordinária.
 

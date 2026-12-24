@@ -35,17 +35,25 @@ IV – pelo Titular da Secretaria de Estado do Desenvolvimento Econômico e Turi
 
 V – um representante da Assembleia Legislativa Estadual, escolhido entre os seus membros.
 
+(...)
+
 **§ 3º** Nos impedimentos, ausências e afastamentos do Titular, atuará como seu suplente o Secretário Executivo ou Especial da respectiva Secretaria.
 
 **§ 4º** O Poder Executivo regulamentará a forma de funcionamento do Conselho Gestor do Programa PPP/AL – CGPPP/AL.”
+
+(NR)
 
 II – o § 2º do art. 7º:
 
 “Art. 7º Ao Conselho Gestor do Programa PPP/AL compete:
 
+(...)
+
 **§ 2º** Caberá à Secretaria de Estado do Planejamento, Gestão e Patrimônio – SEPLAG, nos termos do regulamento, executar as atividades operacionais e de coordenação dos projetos de Parceria Público-Privada.
 
 (...)”
+
+(NR)
 
 III – o art. 10:
 

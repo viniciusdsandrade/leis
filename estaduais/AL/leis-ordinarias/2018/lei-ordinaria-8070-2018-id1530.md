@@ -39,6 +39,8 @@ Situação Atual
 
 Órgão: 13548 - AGÊNCIA DE MODERNIZAÇÃO DA GESTÃO DE Valor (R$) PROCESSOS
 
+Ação 2018 2019
+
 3460 Implantação do Sistema de Controle e Gestão Informatizados de Frotas 10.000 10.000
 
 IMPLANTAR SISTEMA INFORMATIZADO WEB PARA GERENCIAR OS GASTOS DO GOVERNO COM MAIOR AGILIDADE E Finalidade TRANSPARÊNCIA, ADOTANDO POLÍTICAS DE REDUÇÃO DE GASTOS, VISANDO À OTIMIZAÇÃO DOS RECURSOS PÚBLICOS
@@ -49,9 +51,9 @@ Produto Sistema Implantado
 
 Unidade de Medida Percentual 80% 20%
 
-Órgão: 13530 - COMPANHIA DE EDIÇÃO, IMPRESSÃO E
+Órgão: 13530 - COMPANHIA DE EDIÇÃO, IMPRESSÃO E Valor PUBLICAÇÃO
 
-PUBLICAÇÃO
+Ação 2018 2019
 
 3460 Implantação de Museu Graciliano Ramos 200.000 200.000
 
@@ -65,9 +67,9 @@ Unidade de Medida Unidade 1 1
 
 Situação Proposta
 
-Órgão: 35032 - SECRETARIA DE ESTADO DE TRANSPORTE
+Órgão: 35032 - SECRETARIA DE ESTADO DE TRANSPORTE Valor E DESENVOLVIMENTO URBANO
 
-E DESENVOLVIMENTO URBANO
+Ação 2018 2019
 
 3460 Programa Conecta Alagoas I 21.000.000 -
 
@@ -79,9 +81,7 @@ Produto Projeto realizado -
 
 Unidade de Medida Percentual 100% -
 
-Órgão: 35032 - SECRETARIA DE ESTADO DE TRANSPORTE
-
-E DESENVOLVIMENTO URBANO
+Órgão: 35032 - SECRETARIA DE ESTADO DE TRANSPORTE Valor E DESENVOLVIMENTO URBANO
 
 Ação
 
@@ -95,9 +95,7 @@ Produto Projeto realizado
 
 Unidade de Medida Percentual 100% -
 
-Órgão: 35538 - DEPARTAMENTO DE ESTRADAS DE
-
-RODAGEM
+Órgão: 35538 - DEPARTAMENTO DE ESTRADAS DE Valor RODAGEM
 
 Ação
 
@@ -113,9 +111,7 @@ Produto Projeto realizado
 
 Unidade de Medida Percentual 100% -
 
-Órgão: 13548 - AGÊNCIA DE MODERNIZAÇÃO DA GESTÃO
-
-DE PROCESSOS
+Órgão: 13548 - AGÊNCIA DE MODERNIZAÇÃO DA GESTÃO Valor DE PROCESSOS
 
 Ação
 
@@ -129,9 +125,9 @@ Produto Sistema Implantado
 
 Unidade de Medida Percentual 80% 20%
 
-Órgão: 13530 - COMPANHIA DE EDIÇÃO, IMPRESSÃO E
+Órgão: 13530 - COMPANHIA DE EDIÇÃO, IMPRESSÃO E Valor PUBLICAÇÃO
 
-PUBLICAÇÃO
+Ação 2018 2019
 
 3492 Implantação de Museu Graciliano Ramos 200.000 200.000
 

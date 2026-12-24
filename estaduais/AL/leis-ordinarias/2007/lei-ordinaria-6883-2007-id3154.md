@@ -23,9 +23,13 @@ DISPÕE SOBRE OS CARGOS EM COMISSÃO DE SECRETARIADO PARLAMENTAR DO QUADRO DE PE
 
 **Art. 1º** Os cargos de comissão de Secretário Parlamentar tem por finalidade a prestação de serviços de secretaria, assistência e assessoramento direto dos Deputados para atendimento das atividades parlamentares específicas de cada gabinete. (Redação dada pela Lei nº 7.411, de 04.09.2012).
 
+REDAÇÃO ORIGINAL:
+
 “Art. 1º Os cargos em comissão de secretariado parlamentar tem por finalidade a prestação de serviços de secretaria, assistência e assessoramento direto e exclusivo nos gabinetes dos deputados para atendimento das atividades parlamentares especificas de cada gabinete.”
 
 **Art. 2º** Os ocupantes dos cargos em comissão de secretário parlamentar serão lotados nos gabinetes parlamentares respectivos e reger-se-ão pelas normas estatutárias e disciplinares aplicáveis aos demais servidores da Assembleia Legislativa. (Redação dada pela Lei nº 7.411, de 04.09.2012).
+
+REDAÇÃO ORIGINAL:
 
 “Art. 2º Os ocupantes dos cargos em comissão de secretário parlamentar terão exercício exclusivamente nos gabinetes parlamentares, e reger-se-ão pelas normas estatutárias e disciplinares aplicáveis aos demais servidores da Assembléia Legislativa.”
 
@@ -63,6 +67,8 @@ art. 10 da presente Lei.
 
 **Art. 9º** A jornada de trabalho dos servidores de que trata esta Lei obedecerá ao que estipula o art. 23 de Lei 7.112/2009, cumpridas em local e de acordo com o determinado pelo Titular do gabinete, nos termos do disposto no art. 1º desta Lei. (Redação dada pela Lei nº 7.411, de 04.09.2012).
 
+REDAÇÃO ORIGINAL:
+
 “Art. 9º A jornada de trabalho dos servidores de que trata esta lei, vedada a prestação de serviços extraordinários, será de quarenta horas semanais, cumpridas em local e de acordo com o determinado pelo titular do gabinete, nos termos do disposto no art. 1º desta Lei.”
 
 **Parágrafo único.** A comunicação da freqüência será encaminhada mensalmente ao Departamento da Pessoal até o 5º dia útil do mês subseqüente.
@@ -73,13 +79,19 @@ art. 10 da presente Lei.
 
 **Art. 12.** A exoneração do servidor, se por iniciativa do Deputado, produzirá efeitos a partir da data do registro do ato no protocolo. (Redação dada pela Lei nº 7.411, de 04.09.2012).
 
+REDAÇÃO ORIGINAL:
+
 “Art. 12. A exoneração do servidor, se por iniciativa do deputado, produzirá efeitos:”
 
 I – (Revogado pela Lei nº 7.411, de 04.09.2012).
 
+REDAÇÃO ORIGINAL:
+
 “I – a partir da data de registro do ato no protocolo; ou
 
 II– (Revogado pela Lei nº 7.411, de 04.09.2012).
+
+REDAÇÃO ORIGINAL:
 
 II – a partir do primeiro dia do mês subseqüente, na hipótese de haver débito com a Câmara dos Deputados.”
 
@@ -100,6 +112,8 @@ LEI Nº 6.807 DE 08 DE MAIO DE 2007.
 ANEXO I (Redação dada pela Lei nº 7.411, de 04.09.2012).
 
 NÍVEL VENCIMENTO SP-01 R$ 721,03 SP-02 R$ 841,05 SP-03 R$ 961,72 SP-04 R$ 1.081,94 SP-05 R$ 1.202,16 SP-06 R$ 1.322,36 SP-07 R$ 1.442,58 SP-08 R$ 1.562,80 SP-09 R$ 1.683,02 SP-10 R$ 1.803,22 SP-11 R$ 1.923,44 SP-12 R$ 2.043,66 SP-13 R$ 2.163,88 SP-14 R$ 2.284,08 SP-15 R$ 2.404,30 SP-16 R$ 2.644,74 SP-17 R$ 3.005,38 SP-18 R$ 3.606,40 SP-19 R$ 3.846,88 SP-20 R$ 4.207,52 SP-21 R$ 4.447,98 SP-22 R$ 4.808,62 SP-23 R$ 6.010,78 SP-24 R$ 7.080,00 SP-25 R$ 8.080,00 TOTAL DA VERBA R$ 76.223,43
+
+REDAÇÃO ORIGINAL:
 
 ## ANEXO I
 

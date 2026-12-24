@@ -39,14 +39,14 @@ TEOTONIO VILELA FILHO Governador
 
 Este texto não substitui o publicado no DOE do dia 16.07.2010.
 
+LEI Nº 7.175, 15 DE JULHO DE 2010.
+
 ANEXO I INCLUSÃO DE AÇÃO
 
-Meta Fonte/Categoria Valor Área de Resultado/Ação/Finalidade/ PT Quant./Und.Medida Econômica ( Em R$ 1,00) Meta/Região. 2010 2011 2010 2011 U.O.: MINISTÉRIO PÚBLICO AÇÃO: IMPLANTAÇÃO DE NÚCLEO DE JUSTIÇA COMUNITÁRIA 03.091.0113.1716.0000 187.397,00 96.538,00 FINALIDADE: Contribuir para a democratização de acesso à justiça, por meio da mobilização e capacitação de agentes comunitários em mediação de conflitos, conforme as diretrizes do Programa Nacional de Segurança Pública com Cidadania (PRONASCI). REGIÃO:Metropolitana de Maceió META: Núcleo de Justiça Implantado 66% 34% 0110-Convênio 184.558,00 96.538,00 3-Desp. Correntes 156.178,00 96.538,00 - 4- Desp. de Capital 28.380,00 -
-
-TOTAL 187.397,00 96.538,00
+Meta Fonte/Categoria Valor Área de Resultado/Ação/Finalidade/ PT Quant./Und.Medida Econômica ( Em R$ 1,00) Meta/Região. 2010 2011 2010 2011 U.O.: MINISTÉRIO PÚBLICO AÇÃO: IMPLANTAÇÃO DE NÚCLEO DE JUSTIÇA COMUNITÁRIA 03.091.0113.1716.0000 187.397,00 96.538,00 FINALIDADE: Contribuir para a democratização de acesso à justiça, por meio da mobilização e capacitação de agentes comunitários em mediação de conflitos, conforme as diretrizes do Programa Nacional de Segurança Pública com Cidadania (PRONASCI). REGIÃO:Metropolitana de Maceió META: Núcleo de Justiça Implantado 66% 34% 0110-Convênio 184.558,00 96.538,00 3-Desp. Correntes 156.178,00 96.538,00 - 4- Desp. de Capital 28.380,00 - 0100-Rec. Ordinários 2.839,00 - 3-Desp. Correntes 2.839,00 - 4-Desp. de Capital - - TOTAL 187.397,00 96.538,00
 
 ANEXO II Anulação
 
 FONTE/ UO PROGRAMA DE CATEGORIA VALOR Em R$ 1,00 TRABALHO ECONÔMICA 2010 2011 MINISTÉRIO PÚBLICO 03.122.0003.2127.0000 TOTAL 2.839,00 -
 
-TOTAL GERAL 2.839,00 -
+0100-Rec. Ordinários 2.839,00 - 3-Desp. Correntes 2.839,00 - 4-Desp. de Capital - - TOTAL GERAL 2.839,00 -

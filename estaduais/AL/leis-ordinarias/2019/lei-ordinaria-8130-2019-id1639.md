@@ -19,7 +19,7 @@ ALTERA A LEI ESTADUAL Nº 7.873, DE 21 DE MARÇO DE 2017, E DÁ OUTRAS PROVIDÊN
 
 O GOVERNADOR DO ESTADO DE ALAGOAS Faço saber que o Poder Legislativo Estadual decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** O do art. 1º da Lei Estadual nº 7.873, de 2017, passa a vigorar com a seguinte
+**Art. 1º** O do art. 1º da Lei Estadual nº 7.873, de 2017, passa a vigorar com a seguinte redação:
 
 “Art. 1º Toda gestante tem direito a receber assistência humanizada durante o parto e nascimento, nos serviços de saúde do Sistema Público de Saúde – SUS, da rede própria ou conveniada, e privada”. (NR)
 
@@ -77,11 +77,9 @@ VI – liberdade para ingestão de líquidos e comer comidas leves.” (NR)
 
 **Parágrafo único.** Durante a elaboração do Plano Individual de Parto e Nascimento, a gestante poderá ser assistida por um profissional de saúde ou doula, que deverá esclarecê-la de forma clara, precisa e objetiva sobre as implicações de cada uma das suas disposições de vontade.” (NR)
 
-**Art. 6º** O art. 6º da Lei Estadual nº 7.873, de 2017, passa a vigorar com a seguinte
+**Art. 6º** O art. 6º da Lei Estadual nº 7.873, de 2017, passa a vigorar com a seguinte redação: “Art. 6º Toda gestante atendida pelo Sistema Único de Saúde – SUS no Estado de Alagoas, pela rede própria ou conveniada e pela rede privada, terá direito a ser informada, de forma clara, precisa e objetiva, sobre todas as rotinas e procedimentos eletivos de assistência ao parto, assim como as implicações de cada um deles para o bem-estar físico e emocional da gestante e do recém-nascido.” (NR)
 
-“Art. 6º Toda gestante atendida pelo Sistema Único de Saúde – SUS no Estado de Alagoas, pela rede própria ou conveniada e pela rede privada, terá direito a ser informada, de forma clara, precisa e objetiva, sobre todas as rotinas e procedimentos eletivos de assistência ao parto, assim como as implicações de cada um deles para o bem-estar físico e emocional da gestante e do recém-nascido.” (NR)
-
-**Art. 7º** O art. 7º da Lei Estadual nº 7.873, de 2017, passa a vigorar com a seguinte
+**Art. 7º** O art. 7º da Lei Estadual nº 7.873, de 2017, passa a vigorar com a seguinte redação:
 
 “Art. 7º As disposições de vontade constantes do Plano Individual de Parto e Nascimento só poderão ser contrariadas quando assim o exigirem a segurança do parto ou a saúde da mãe ou do recém-nascido, descritas por escrito pelo profissional que efetuou a recusa, e entregues à mulher ou acompanhante, ou registradas em prontuário, com base em evidências científicas atualizadas e asseguradas pelas legislação atual na área.” (NR)
 
@@ -91,7 +89,7 @@ VI – liberdade para ingestão de líquidos e comer comidas leves.” (NR)
 
 **Parágrafo único.** Os protocolos tratados neste artigo serão informados a todos os médicos, enfermeiros e demais funcionários dos estabelecimentos habilitados pelo SUS no Estado e da rede própria ou conveniada, e privada para a assistência de partos e ao atendimento à gestante, assim como às escolas que mantenham cursos de medicina, enfermagem ou administração hospitalar.” (NR)
 
-**Art. 9º** O art. 9º da Lei Estadual nº 7.873, de 2017, passa a vigorar com a seguinte
+**Art. 9º** O art. 9º da Lei Estadual nº 7.873, de 2017, passa a vigorar com a seguinte redação:
 
 “Art. 9º A Administração Estadual publicará periodicamente boletim com dados estatísticos atualizados, referentes aos indicadores da Rede Cegonha segundo a Portaria nº 650 de 5 de outubro de 2011, Anexo 5, sobre as modalidades de parto e os procedimentos adotados por opção da gestante.” (NR)
 
@@ -119,7 +117,7 @@ IX – uso rotineiro de amniotomia; e
 
 X – entre outros procedimentos que não tenham respaldo com as evidências científicas atuais.” (NR)
 
-**Art. 11.** O art. 11 da Lei Estadual nº 7.873, de 2017, passa a vigorar com a seguinte
+**Art. 11.** O art. 11 da Lei Estadual nº 7.873, de 2017, passa a vigorar com a seguinte redação:
 
 “Art. 11. A equipe responsável pela assistência ao parto e nascimento deverá seguir as recomendações de segurança do paciente constante na Portaria nº 529, de 1º de abril de 2013, do Ministério da Saúde:
 
@@ -157,7 +155,7 @@ V – postergar o banho, no mínimo, após seis horas de nascido; e
 
 VI – proceder o clampeamento do cordão umbilical após sessadas com suas pulsações “aproxidamente de 1 a 3 minutos, exceto em casos de mães isoimunizadas ou HIV/ HTLV positivas, nesses casos o clampeamento deve ser imediato.” (NR)
 
-**Art. 13.** O art. 13 da Lei Estadual nº 7.873, de 2017, passa a vigorar com a seguinte
+**Art. 13.** O art. 13 da Lei Estadual nº 7.873, de 2017, passa a vigorar com a seguinte redação:
 
 “Art. 13. São profissionais legalmente habilitados para a assistência ao parto: o médico, o especialista obstetra, a enfermeira obstetra e a obstetriz.” (NR)
 
@@ -169,7 +167,7 @@ VI – proceder o clampeamento do cordão umbilical após sessadas com suas puls
 
 **§ 2º** A parturiente não sofrerá qualquer constrangimento ou retaliação por parte do profissional ou equipe, caso solicite a utilização do referido Termo de Recusa.” (NR)
 
-**Art. 15.** O art. 15 da Lei Estadual nº 7.873, de 2017, passa a vigorar com a seguinte
+**Art. 15.** O art. 15 da Lei Estadual nº 7.873, de 2017, passa a vigorar com a seguinte redação:
 
 “Art. 15. As despesas decorrentes da execução desta Lei correrão à conta de dotações orçamentárias próprias, suplementadas se necessário.” (NR)
 

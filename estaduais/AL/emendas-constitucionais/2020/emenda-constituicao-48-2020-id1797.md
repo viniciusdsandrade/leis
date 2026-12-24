@@ -21,7 +21,7 @@ ART. 276 DA CONSTITUIÇÃO DO ESTADO DE ALAGOAS.
 
 A MESA DIRETORA DA ASSSEMBLEIA LEGISLATIVA DO ESTADO DE ALAGOAS, no uso das atribuições que lhe são conferidas pelos artigos 79, inciso XIII, e 85, § 3º da Constituição do Estado de Alagoas, promulga a seguinte Emenda Constitucional:
 
-**Art. 1º** O § 1º do art. 244 da Constituição do Estado de Alagoas passa a vigorar com a
+**Art. 1º** O § 1º do art. 244 da Constituição do Estado de Alagoas passa a vigorar com a seguinte redação:
 
 " Art. 244..................................................................................................
 
@@ -47,7 +47,7 @@ IV - a Polícia Penal
 
 **§ 9º** São cargos isolados para fins de transformação e aproveitamento na Polícia Penal, os servidores do Estado de Alagoas estabilizados pela Constituição Federal de 1988, que estão lotados e desempenhando atividades de apoio operacional do sistema penitenciário alagoano há pelo menos 15 anos continuados e efetivos na data da promulgação desta Emenda.
 
-**Art. 3º** Fica acrescentado o 3º § no Art. 245 da Constituição do Estado de Alagoas com a
+**Art. 3º** Fica acrescentado o 3º § no Art. 245 da Constituição do Estado de Alagoas com a seguinte redação:
 
 **§ 3º** A Lei organizará, a carreira, atribuições e competências da Polícia Penal.
 

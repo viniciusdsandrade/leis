@@ -31,7 +31,7 @@ IV – a arrecadação em pelo menos 01 (um) dos 05 (cinco) dos últimos exercí
 
 **Art. 2º** Ficam supressos os §§ 2º do art. 1º e 2º do art. 3º.
 
-**Art. 3º** O art. 5º da Lei Complementar nº 01, de 27 de março de 1990, passa a viger
+**Art. 3º** O art. 5º da Lei Complementar nº 01, de 27 de março de 1990, passa a viger com a seguinte redação:
 
 “Art. 5º A eleição para Prefeito, Vice-Prefeito e Vereadores do novo Município, deverá ocorrer até 180 (cento e oitenta) dias após a promulgação da
 
@@ -59,13 +59,13 @@ III – Por representação popular, assinada por 1/3 (um terço) dos eleitores 
 
 **§ 8º** Caso seja destituído o Administrador Municipal, o Presidente da Assembléia Legislativa na mesma sessão convocará Sessão Extraordinária para 30 (trinta) minutos após o encerramento da anterior para que seja procedida nova eleição de acordo com o que determina a presente Lei.”
 
-**Art. 4º** O art. 8º da Lei Complementar nº 01, de 27 de março de 1990, passa a viger
+**Art. 4º** O art. 8º da Lei Complementar nº 01, de 27 de março de 1990, passa a viger com a seguinte redação:
 
 “Art. 8º Os encargos, bem como todas as obrigações sociais e trabalhistas, inclusive quaisquer indenização dos servidores Municipais que prestam seus serviços na área do novo Município, continuarão a ser de responsabilidade do novo Município somente a partir da data que o mesmo receber a primeira parcela dos Tributos Estaduais ou Federais, a ele devido.
 
 **Parágrafo único.** O Administrador Municipal poderá requisitar perante o Prefeito do Município ou dos Prefeitos dos Municípios de origem, para serviços imediatos no novo Município, quaisquer dos funcionários do Município ou dos Municípios de origem que estiverem prestando serviço na área do novo Município.”
 
-**Art. 5º** O art. 9º da Lei Complementar nº 01, de 27 de março de 1990, passa a viger
+**Art. 5º** O art. 9º da Lei Complementar nº 01, de 27 de março de 1990, passa a viger com a seguinte redação:
 
 “Art. 9º Os prédios, utensílios e mobiliários de uso público do município ou dos municípios de origem que se situarem no novo município, passarão a pertencer sem ônus ou indenização devida ao novo município, a partir da data da sanção da Lei criando o mesmo.”
 

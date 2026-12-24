@@ -21,11 +21,11 @@ O GOVERNADOR DO ESTADO DE ALAGOAS Faço saber que o Poder Legislativo Estadual d
 
 **Art. 1º** É instituído, para vigorar por 20 (vinte) anos, no âmbito do Poder Executivo Estadual, o “Fundo Estadual de Combate ao Câncer”, com o objetivo de garantir maior qualidade de vida e da saúde pública para população do Estado de Alagoas, que sejam diagnosticadas com câncer, cujo recursos serão exclusivamente aplicados em ações destinadas ao diagnóstico e tratamento adequado da doença.
 
-**Parágrafo único.** O Fundo previsto neste artigo terá Conselho Consultivo, Deliberativo e de Acompanhamento que contará com a participação de representantes da sociedade civil, Poder Executivo Estadual e Poder Legislativo Estadual, com mesmo número de representantes entre os representantes da sociedade civil e do Poder Público, de maneira que o torne paritário. (Promulgado pelo Presidente da Assembleia Legislativa Estadual e
+**Parágrafo único.** O Fundo previsto neste artigo terá Conselho Consultivo, Deliberativo e de Acompanhamento que contará com a participação de representantes da sociedade civil, Poder Executivo Estadual e Poder Legislativo Estadual, com mesmo número de representantes entre os representantes da sociedade civil e do Poder Público, de maneira que o torne paritário. (Promulgado pelo Presidente da Assembleia Legislativa Estadual e publicado no DOE do Poder Legislativo nº 818 do dia 29.04.2021)
 
 **Art. 2º** Compõem a receita do Fundo Estadual de Combate ao Câncer:
 
-I – a parcela do produto da arrecadação correspondente a 5,0% (cinco por cento) da receita bruta do imposto sobre operações relativas à circulação de mercadorias e sobre prestações de serviços de transporte interestadual, intermunicipal e de comunicação – ICMS, incidentes sobre cigarros, cigarrilhas, charutos, demais derivados do tabaco; (Promulgado
+I – a parcela do produto da arrecadação correspondente a 5,0% (cinco por cento) da receita bruta do imposto sobre operações relativas à circulação de mercadorias e sobre prestações de serviços de transporte interestadual, intermunicipal e de comunicação – ICMS, incidentes sobre cigarros, cigarrilhas, charutos, demais derivados do tabaco; (Promulgado pelo Presidente da Assembleia Legislativa Estadual e publicado no DOE do Poder Legislativo nº 818 do dia 29.04.2021)
 
 II – a parcela do produto da arrecadação correspondente a 5,0% (cinco por cento) da receita bruta do imposto sobre operações relativas à circulação de mercadorias e sobre prestações de serviços de transporte interestadual, intermunicipal e de comunicação – ICMS, incidentes sobre bebidas alcoólicas; (Promulgado pelo Presidente da Assembleia Legislativa Estadual e publicado no DOE do Poder Legislativo nº 818 do dia 29.04.2021)
 
@@ -47,7 +47,7 @@ VII – outras receitas, a serem definidas na regulamentação do referido Fundo
 
 **Art. 4º** Os recursos do Fundo são rotativos, não se revertendo os saldos do exercício financeiro aos cofres da Fazenda Estadual.
 
-**Art. 5º** Os recursos desse fundo não compõem os 12% (doze por cento) do orçamento da saúde especificado no artigo 6º da Lei Complementar 141/2012. (Promulgado
+**Art. 5º** Os recursos desse fundo não compõem os 12% (doze por cento) do orçamento da saúde especificado no artigo 6º da Lei Complementar 141/2012. (Promulgado pelo Presidente da Assembleia Legislativa Estadual e publicado no DOE do Poder Legislativo nº 818 do dia 29.04.2021)
 
 **Art. 6º** Fica autorizado o Poder Executivo a criar na Lei Orçamentária do Estado de Alagoas para o exercício financeiro de 2021, o Programa de Trabalho e Ação Orçamentária “Fundo Estadual de Combate ao Câncer” na Secretaria de Estado da Saúde para consignar dotação no orçamento.
 
@@ -57,7 +57,7 @@ Lei Orçamentária Anual – LOA e no Plano Plurianual – PPA, o Poder Executiv
 
 **Art. 7º** O Poder Executivo tem o prazo de 120 (cento e vinte) dias para regulamentar o Fundo Estadual de Combate ao Câncer, e só poderá utilizar os recursos após a aprovação da
 
-Lei que o regulamenta. (Promulgado pelo Presidente da Assembleia Legislativa Estadual e
+Lei que o regulamenta. (Promulgado pelo Presidente da Assembleia Legislativa Estadual e publicado no DOE do Poder Legislativo nº 818 do dia 29.04.2021)
 
 **Art. 8º** Esta Lei entra em vigor na data de sua publicação.
 

@@ -27,7 +27,7 @@ a) o valor fixo de R$ 108,99 (cento e oito reais e noventa e nove centavos) para
 
 b) o valor fixo de R$ 245,23 (duzentos e quarenta e cinco reais e vinte e três centavos) para insalubridade de grau médio; e
 
-c) o valor fixo de R$ 381,47 (trezentos e oitenta e um reais e quarenta e sete
+c) o valor fixo de R$ 381,47 (trezentos e oitenta e um reais e quarenta e sete centavos) para insalubridade de grau máximo.
 
 II – para aqueles que cumprem jornada de 24 (vinte e quatro) horas semanais:
 
@@ -35,7 +35,7 @@ a) o valor fixo de R$ 130,79 (cento e trinta reais e setenta e nove centavos) pa
 
 b) o valor fixo de R$ 294,28 (duzentos e noventa e quatro reais e vinte e oito centavos) para insalubridade de grau médio; e
 
-c) o valor fixo de R$ 457,76 (quatrocentos e cinquenta e sete reais e setenta e seis
+c) o valor fixo de R$ 457,76 (quatrocentos e cinquenta e sete reais e setenta e seis centavos) para insalubridade de grau máximo.
 
 III – para aqueles que cumprem jornada de 30 (trinta) horas semanais:
 
@@ -43,7 +43,7 @@ a) o valor fixo de R$ 163,54 (cento e sessenta e três reais e cinquenta e quatr
 
 b) o valor fixo de R$ 367,97 (trezentos e sessenta e sete reais e noventa e sete centavos) para insalubridade de grau médio; e
 
-c) o valor fixo de R$ 572,39 (quinhentos e setenta e dois reais e trinta e nove
+c) o valor fixo de R$ 572,39 (quinhentos e setenta e dois reais e trinta e nove centavos) para insalubridade de grau máximo.
 
 IV – para aqueles que cumprem jornada de 40 (quarenta) horas semanais:
 
@@ -51,7 +51,7 @@ a) o valor fixo de R$ 217,98 (duzentos e dezessete reais e noventa e oito centav
 
 b) o valor fixo de R$ 490,46 (quatrocentos e noventa reais e quarenta e seis centavos) para insalubridade de grau médio; e
 
-c) o valor fixo de R$ 762,94 (setecentos e sessenta e dois reais e noventa e quatro
+c) o valor fixo de R$ 762,94 (setecentos e sessenta e dois reais e noventa e quatro centavos) para insalubridade de grau máximo.
 
 **Parágrafo único.** Enquanto não advinda legislação estadual específica, adotar-se-ão, para os fins de apuração do grau de insalubridade em locais de trabalho e seus efeitos, as normas jurídicas previstas na legislação trabalhista, notadamente as normas regulamentares aprovadas pelo Ministério do Trabalho e Previdência Social, consideradas as peculiaridades das diferentes categorias profissionais.
 

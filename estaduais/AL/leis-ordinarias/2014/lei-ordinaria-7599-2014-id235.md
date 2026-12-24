@@ -33,6 +33,8 @@ II – 40 (quarenta) horas semanais;
 
 III – Dedicação Exclusiva, com 40 (quarenta) horas semanais.
 
+(...)” (NR)
+
 II – O art. 14:
 
 “Art. 14. A progressão na Carreira do Magistério dar-se-á de forma Vertical e Horizontal sendo:
@@ -56,6 +58,8 @@ III – O art. 19:
 **§ 2º** A progressão horizontal, Classe, dos Profissionais de Nível Superior, Médio e Elementar, da Universidade Estadual de Alagoas - UNEAL, obedecerá exclusivamente à titulação exigida neste artigo, mais o interstício de 5 (cinco) anos contados a partir do último posicionamento na Classe imediatamente anterior.
 
 **§ 3º** O não oferecimento de cursos de capacitação pela Escola de Governo Germano Santos, implica na progressão horizontal, Classe, automaticamente, obedecendo-se o interstício de 5 (cinco) anos contados a partir do último posicionamento na Classe imediatamente anterior.
+
+(...)” (NR)
 
 **Art. 3º** Os pré-requisitos para a concessão da carga horária em regime de dedicação exclusiva do Quadro do Magistério, bem como os critérios da progressão funcional por Classe da Carreira do Magistério Superior e por Nível da Carreira dos Profissionais de Nível Superior,
 

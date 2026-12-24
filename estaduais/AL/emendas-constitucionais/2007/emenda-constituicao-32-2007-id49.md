@@ -19,9 +19,7 @@ DISPÕE SOBRE A AUTONOMIA DA DEFENSORIA PÚBLICA DO ESTADO DE ALAGOAS.
 
 A MESA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE ALAGOAS, no uso da atribuição que lhe outorga os artigos 79, inciso XIII, e 85, § 3º, da Constituição Estadual, promulga a seguinte Emenda ao Texto Constitucional:
 
-**Art. 1º** Os artigos 86, 87, 91, 107, 109, 133, 134 e 159 da Constituição do Estado de Alagoas, passam a vigorar com a seguinte redação:
-
-Houve um erro material. Não deve existir vírgula após a palavra “Alagoas”.
+**Art. 1º** Os artigos 86, 87, 91, 107, 109, 133, 134 e 159 da Constituição do Estado de Alagoas, passam a vigorar com a seguinte redação: NOTA: Houve um erro material. Não deve existir vírgula após a palavra “Alagoas”.
 
 “Art. 86. A iniciativa das leis complementares e ordinárias cabe a qualquer membro ou comissão da Assembleia Legislativa, ao Governador do Estado, ao Tribunal de Justiça, ao Tribunal de Contas, ao Procurador-Geral de Justiça, ao Defensor Público-Geral do Estado e aos cidadãos, na forma prevista nesta Constituição.
 
@@ -65,7 +63,7 @@ IX - o Defensor Público-Geral do Estado.
 
 **Art. 159.** A Defensoria Pública é instituição permanente e essencial à função jurisdicional do Estado, incumbindo-lhe prestar assistência jurídica integral e gratuita aos necessitados, no âmbito judicial e extrajudicial, compreendendo a postulação e defesa de seus direitos em todos os graus e instâncias, na forma do art. 5°, inciso LXXIV da Constituição Federal.
 
-Houve um erro material. Deve existir vírgula após a expressão “inciso LXXIV
+NOTA: Houve um erro material. Deve existir vírgula após a expressão “inciso LXXIV
 
 **Parágrafo único.** São princípios institucionais da Defensoria Pública a unidade, a indivisibilidade e a independência funcional.”
 
@@ -91,13 +89,13 @@ VIII - organizar os serviços de apoio institucional e administrativo das Defens
 
 IX - elaborar e aprovar seu regimento interno e dos seus órgãos colegiados;
 
-Houve um erro material. Deve a expressão “regimento interno e dos seus órgãos” ser lida como “regimento interno e o de seus órgãos”.
+NOTA: Houve um erro material. Deve a expressão “regimento interno e dos seus órgãos” ser lida como “regimento interno e o de seus órgãos”.
 
 X - elaborar sua proposta orçamentária dentro dos limites estabelecidos na lei de diretrizes orçamentárias, subordinada ao disposto no artigo 99,
 
 **§2º** da Constituição Federal, e encaminha-la ao chefe do Poder Executivo estadual;
 
-Houve dois erros materiais. Devem as expressões “lei de diretrizes orçamentárias” e “encaminha-la” ser lidas, respectivamente, como “Lei de Diretrizes Orçamentárias”e “encaminhá-la”.
+NOTA: Houve dois erros materiais. Devem as expressões “lei de diretrizes orçamentárias” e “encaminha-la” ser lidas, respectivamente, como “Lei de Diretrizes Orçamentárias”e “encaminhá-la”.
 
 XI - exercer outras atribuições que forem definidas em lei.
 
@@ -111,7 +109,7 @@ XI - exercer outras atribuições que forem definidas em lei.
 
 “159-C. A Defensoria Pública será organizada por Lei Complementar de iniciativa do Defensor Público-Geral do Estado, que disporá sobre sua organização e funcionamento, assegurado aos seus membros:
 
-Houve um erro material. Deve existir vírgula após a palavra “Complementar”.
+NOTA: Houve um erro material. Deve existir vírgula após a palavra “Complementar”.
 
 I - inamovibilidade, salvo por motivo de interesse público fundado em decisão adotada por voto de dois terços dos membros do Conselho Superior da Defensoria Pública, assegurada a ampla defesa;
 
@@ -125,7 +123,7 @@ V - promoção voluntária de classe para classe, alternadamente, por antiguidad
 
 VI - aposentadoria e pensão de seus dependentes de conformidade com o disposto no art. 40 da Constituição Federal;
 
-Houve um erro material. Deve a expressão “dependentes de conformidade” ser lida como “dependentes, em conformidade”.
+NOTA: Houve um erro material. Deve a expressão “dependentes de conformidade” ser lida como “dependentes, em conformidade”.
 
 VII - férias anuais de 60 (sessenta) dias.
 

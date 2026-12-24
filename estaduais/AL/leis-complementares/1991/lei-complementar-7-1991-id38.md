@@ -27,7 +27,7 @@ O GOVERNADOR DO ESTADO DE ALAGOAS Faço saber que o Poder Legislativo decreta e 
 
 **Art. 1º** A Advocacia-Geral do Estado, instituição permanente e essencial à administração da justiça, exercida pela Procuradoria Geral do Estado, tem por finalidade a preservação dos interesses públicos, o resguardo e o controle da legalidade, da moralidade, da impessoalidade e demais princípios da Administração Pública e o exercício da advocacia pública do Estado. (Redação dada pela Lei Complementar n° 22, de 30.04.2002).
 
-“Art. 1° A Advocacia-Geral do Estado, instituição permanente e essencial à justiça, tem por finalidade a preservação dos interesses públicos e o resguardo da legalidade e da moralidade administrativas.”
+REDAÇÃO ORIGINAL: “Art. 1° A Advocacia-Geral do Estado, instituição permanente e essencial à justiça, tem por finalidade a preservação dos interesses públicos e o resguardo da legalidade e da moralidade administrativas.”
 
 **Art. 2º** São princípios institucionais da Advocacia-Geral do Estado a unidade e a indivisibilidade.
 
@@ -51,7 +51,7 @@ CAPITULO III DA COMPETENCIA
 
 **Art. 4º** Compete à Procuradoria Geral do Estado: (Redação dada pela Lei Complementar n° 22, de 30.04.2002).
 
-“Art. 4° Compete à Advocacia-Geral do Estado:”
+REDAÇÃO ORIGINAL: “Art. 4° Compete à Advocacia-Geral do Estado:”
 
 I – a representação judicial e extrajudicial do Estado e de suas autarquias e fundações públicas, exceto daquelas que possuam serviço jurídico próprio; (Redação dada pela Lei Complementar n° 26, de 24.07.2009).
 
@@ -59,7 +59,7 @@ REDAÇÃO DADA PELA LEI COMPLEMENTAR N° 22, DE 30.04.2002: “I – a represent
 
 REDAÇÃO DADA PELA LEI COMPLEMENTAR N° 17, DE 10.11.1997: “I - a representação em juízo, com exclusividade, do Poder Executivo e sua Fazenda;”
 
-“I - a representação em juízo, com exclusividade, do Estado de Alagoas e sua Fazenda;”.
+REDAÇÃO ORIGINAL: “I - a representação em juízo, com exclusividade, do Estado de Alagoas e sua Fazenda;”.
 
 II – promover a inscrição, o controle e a cobrança da Dívida Ativa do Estado, de suas autarquias e fundações públicas; (Redação dada pela Lei Complementar n° 26, de 24.07.2009).
 
@@ -67,27 +67,25 @@ REDAÇÃO DADA PELA LEI COMPLEMENTAR N° 22, DE 30.04.2002: “II – a promoç�
 
 REDAÇÃO DADA PELA LEI COMPLEMENTAR N° 17, DE 10.11.1997: “II - a promoção da inscrição e cobrança da dívida ativa do Estado e das autarquias estaduais;”
 
-“II - a promoção da cobrança da dívida ativa do Estado e das autarquias estaduais;”
+REDAÇÃO ORIGINAL: “II - a promoção da cobrança da dívida ativa do Estado e das autarquias estaduais;”
 
 III – a execução das atividades de consultoria jurídica e de assessoramento jurídico ao Governador do Estado e aos órgãos da administração direta, às entidades autárquicas e
 
-fundacionais a que se refere o inciso I e a aprovação de pareceres dos serviços jurídicos das demais autarquias e fundações públicas; (Redação dada pela Lei Complementar n° 26, de 24.07.2009). REDAÇÃO DADA PELA LEI COMPLEMENTAR N° 22, DE 30.04.2002: “III – a execução das atividades de consultoria jurídica e de assessoramento jurídico ao Chefe do Poder Executivo e aos órgãos da administração direta, e a aprovação de pareceres dos serviços jurídicos das autarquias e das fundações públicas;”
-
-“III - a execução das atividades de consultoria e de assessoramento jurídico ao Poder Executivo e demais órgãos da administração estadual;”
+fundacionais a que se refere o inciso I e a aprovação de pareceres dos serviços jurídicos das demais autarquias e fundações públicas; (Redação dada pela Lei Complementar n° 26, de 24.07.2009). REDAÇÃO DADA PELA LEI COMPLEMENTAR N° 22, DE 30.04.2002: “III – a execução das atividades de consultoria jurídica e de assessoramento jurídico ao Chefe do Poder Executivo e aos órgãos da administração direta, e a aprovação de pareceres dos serviços jurídicos das autarquias e das fundações públicas;” REDAÇÃO ORIGINAL: “III - a execução das atividades de consultoria e de assessoramento jurídico ao Poder Executivo e demais órgãos da administração estadual;”
 
 IV – a representação judicial do Governador do Estado nas ações diretas de inconstitucionalidade intentadas por sua iniciativa;
 
 IV – patrocinar as ações diretas de inconstitucionalidade, ações declaratórias de constitucionalidade e as arguições de descumprimento de preceito fundamental propostas pelo Governador, acompanhando e intervindo naquelas que envolvam interesse do Estado; (Redação dada pela Lei Complementar n° 26, de 24.07.2009).
 
-“V – a representação contra a inconstitucionalidade de lei ou ato normativo, ou ainda contra a ilegalidade de ato administrativo de qualquer natureza;”
+REDAÇÃO ORIGINAL: “V – a representação contra a inconstitucionalidade de lei ou ato normativo, ou ainda contra a ilegalidade de ato administrativo de qualquer natureza;”
 
 VI – a defesa do patrimônio estadual; (Redação dada pela Lei Complementar n° 22, de 30.04.2002).
 
-“VI - a defesa do patrimônio imobiliário do Estado, administrando-o, fiscalizando-o e promovendo todos os meios administrativos e judiciais necessários à sua preservação e correta utilização;”
+REDAÇÃO ORIGINAL: “VI - a defesa do patrimônio imobiliário do Estado, administrando-o, fiscalizando-o e promovendo todos os meios administrativos e judiciais necessários à sua preservação e correta utilização;”
 
 VII – o ajuizamento, o acompanhamento e o controle das desapropriações; (Redação dada pela Lei Complementar n° 22, de 30.04.2002).
 
-“VII - a execução das desapropriações de interesses da administração pública estadual;”
+REDAÇÃO ORIGINAL: “VII - a execução das desapropriações de interesses da administração pública estadual;”
 
 VIII – a promoção da uniformização da jurisprudência administrativa estadual, a ser observada pelos órgãos e entidades da administração estadual;
 
@@ -109,7 +107,7 @@ REDAÇÂO ORIGINAL: “XIII - elaborar informações em Mandados de Segurança e
 
 XIV – a supervisão técnica dos órgãos jurídicos das fundações públicas, empresas públicas e sociedades de economia mista do Estado. (Redação dada pela Lei Complementar n° 22, de 30.04.2002).
 
-“XIV - executar a coordenação e a supervisão técnico-jurídicas dos órgãos de representação judicial e assessoramento jurídico das empresas públicas e sociedades de economia mista integradas na administração indireta estadual”
+REDAÇÃO ORIGINAL: “XIV - executar a coordenação e a supervisão técnico-jurídicas dos órgãos de representação judicial e assessoramento jurídico das empresas públicas e sociedades de economia mista integradas na administração indireta estadual”
 
 XV – prestar assessoramento jurídico e técnico-legislativo ao Governador;
 
@@ -167,27 +165,27 @@ V – Procuradorias de Estado.
 
 ##### SEÇÃO I DO CONSELHO SUPERIOR DA PROCURADORIA GERAL DO ESTADO (Redação dada pela Lei Complementar n° 22, de 30.04.2002).
 
-“Secão I - Do Conselho Superior da Advocacia-Geral do Estado”.
+REDAÇÃO ORIGINAL: “Secão I - Do Conselho Superior da Advocacia-Geral do Estado”.
 
 **Art. 6º** O Conselho Superior da Procuradoria Geral do Estado, órgão superior de deliberação coletiva, tem por finalidade o controle da observância dos princípios institucionais da Advocacia-Geral do Estado e a supervisão das atividades da Procuradoria Geral do Estado. (Redação dada pela Lei Complementar n° 22, de 30.04.2002).
 
-“Art. 6° O Conselho Superior da Advocacia-Geral do Estado, órgão superior de deliberação coletiva, tem por finalidade o controle da observância dos princípios institucionais da Advocacia-Geral do Estado e a supervisão das atividades da Procuradoria Geral do Estado.”
+REDAÇÃO ORIGINAL: “Art. 6° O Conselho Superior da Advocacia-Geral do Estado, órgão superior de deliberação coletiva, tem por finalidade o controle da observância dos princípios institucionais da Advocacia-Geral do Estado e a supervisão das atividades da Procuradoria Geral do Estado.”
 
 **Art. 7º** São atribuições do Conselho Superior: (Redação dada pela Lei Complementar n° 22, de 30.04.2002).
 
-“Art 7° São atribuições do Conselho Superior da Advocacia-Geral do Estado”.
+REDAÇÃO ORIGINAL: “Art 7° São atribuições do Conselho Superior da Advocacia-Geral do Estado”.
 
 I – propor ao Procurador-Geral do Estado, a adoção de providências reclamadas pelo interesse público e concernentes ao aperfeiçoamento das atividades operativas da Advocacia- Geral do Estado;
 
 II – pronunciar-se sobre matéria de interesse da instituição e de grande relevância, dentre as finalidades da Procuradoria Geral do Estado, mediante proposição do Procurador- Geral; (Redação dada pela Lei Complementar n° 22, de 30.04.2002).
 
-“II - pronunciar-se sobre matéria de caráter institucional, mediante proposição do Procurador-Geral do Estado;”.
+REDAÇÃO ORIGINAL: “II - pronunciar-se sobre matéria de caráter institucional, mediante proposição do Procurador-Geral do Estado;”.
 
 III – apreciar processos referentes a promoção, remoção, permuta, reintegração, reversão, aproveitamento e demissão de Procurador de Estado, dirimindo dúvidas ou controvérsias quanto a conflitos de interesses;
 
 IV – deliberar sobre a instauração de sindicâncias e processos administrativos disciplinares, no âmbito da Procuradoria Geral do Estado; (Redação dada pela Lei Complementar n° 22, de 30.04.2002).
 
-“IV - deliberar sobre a instauração de sindicâncias e processos administrativos disciplinares, no âmbito da Advocacia- Geral do Estado;”.
+REDAÇÃO ORIGINAL: “IV - deliberar sobre a instauração de sindicâncias e processos administrativos disciplinares, no âmbito da Advocacia- Geral do Estado;”.
 
 V – determinar correições extraordinárias;
 
@@ -199,11 +197,11 @@ VIII – elaborar listas para promoção por merecimento e homologar as relativa
 
 IX – apreciar e julgar recursos de Procurador de Estado contra atos do Procurador- Geral ou do Corregedor-Geral, a ele relacionados; (Redação dada pela Lei Complementar n° 22, de 30.04.2002).
 
-“IX - apreciar e julgar, em grau de recurso, pedidos de reconsideração de atos praticados pelo Procurador-Geral e pelo Subprocurador- Geral do Estado, pelo Corregedor–Geral e pelos Coordenadores de Procuradorias;”.
+REDAÇÃO ORIGINAL: “IX - apreciar e julgar, em grau de recurso, pedidos de reconsideração de atos praticados pelo Procurador-Geral e pelo Subprocurador- Geral do Estado, pelo Corregedor–Geral e pelos Coordenadores de Procuradorias;”.
 
 X – recomendar ao Procurador-Geral do Estado o afastamento de Procurador de Estado, Procurador Autárquico e Advogado Fundacional do exercício de suas funções, quando submetido à sindicância ou processo administrativo disciplinar, entendendo oportuna a medida por conveniência da instrução; (Redação dada pela Lei Complementar n° 26, de 24.07.2009).
 
-“X – recomendar ao Procurador-Geral do Estado o afastamento de Procurador de Estado do exercício de suas funções, quanto submetido a sindicância ou processo administrativo disciplinar, entendendo oportuna a medida por conveniência da instrução;”
+REDAÇÃO ORIGINAL: “X – recomendar ao Procurador-Geral do Estado o afastamento de Procurador de Estado do exercício de suas funções, quanto submetido a sindicância ou processo administrativo disciplinar, entendendo oportuna a medida por conveniência da instrução;”
 
 XI – deliberar sobre casos omissos na legislação regente das atividades da Procuradoria Geral do Estado; (Redação dada pela Lei Complementar n° 22, de 30.04.2002).
 
@@ -211,11 +209,11 @@ XII – (Revogado pela Lei Complementar n° 23, de 03.07.2002).
 
 REDAÇÃO DADA PELA LEI COMPLEMENTAR N° 22, DE 30.04.2002: “XII - organizar e dirigir as eleições para sua própria composição;”
 
-“XII - organizar e dirigir as eleições para formação de lista visando ao provimento do cargo de Procurador-Geral e para a sua própria composição;”
+REDAÇÃO ORIGINAL: “XII - organizar e dirigir as eleições para formação de lista visando ao provimento do cargo de Procurador-Geral e para a sua própria composição;”
 
 XIII – propor ao Procurador-Geral a elaboração e o reexame de súmulas de jurisprudência administrativa. (Redação dada pela Lei Complementar n° 22, de 30.04.2002).
 
-“XIII - sumular a jurisprudência administrativa;”.
+REDAÇÃO ORIGINAL: “XIII - sumular a jurisprudência administrativa;”.
 
 XIV – promover os concursos para ingresso na carreira de Procurador de Estado.
 
@@ -233,7 +231,7 @@ REDAÇÃO DADA PELA LEI COMPLEMENTAR N° 23, DE 03.07.2002: “Parágrafo único
 
 REDAÇÃO DADA PELA LEI COMPLEMENTAR N° 22, DE 30.04.2002: “Parágrafo único. O Conselho Superior escolherá um de seus membros para exercer sua secretaria”.
 
-“Parágrafo único. O Conselho escolherá um de seus membros para exercer a chefia de sua Secretaria”.
+REDAÇÃO ORIGINAL: “Parágrafo único. O Conselho escolherá um de seus membros para exercer a chefia de sua Secretaria”.
 
 **§ 2º** Os Procuradores de Estado em estágio confirmatório são inelegíveis. (Redação acrescentada pela Lei Complementar n° 26, de 24.07.2009).
 
@@ -245,7 +243,7 @@ REDAÇÃO DADA PELA LEI COMPLEMENTAR N° 22, DE 30.04.2002: “Parágrafo único
 
 **Parágrafo único.** Ao Procurador-Geral do Estado, chefe da Procuradoria Geral do Estado, são conferidas as mesmas prerrogativas e vantagens asseguradas aos Secretários de Estado. (Redação dada pela Lei Complementar n° 22, de 30.04.2002).
 
-“Parágrafo único. Ao Procurador-Geral do Estado, chefe da Advocacia-Geral do Estado, são conferidas as mesmas prerrogativas e vantagens asseguradas aos Secretários de Estado.”
+REDAÇÃO ORIGINAL: “Parágrafo único. Ao Procurador-Geral do Estado, chefe da Advocacia-Geral do Estado, são conferidas as mesmas prerrogativas e vantagens asseguradas aos Secretários de Estado.”
 
 **Art. 11.** Compete ao Procurador-Geral do Estado:
 
@@ -257,13 +255,13 @@ III – representar contra a inconstitucionalidade de leis ou atos normativos, b
 
 IV – receber citações e notificações nas ações propostas contra o Estado; (Redação dada pela Lei Complementar n° 26, de 24.07.2009).
 
-“IV – receber citações, notificações e intimações nos processos judiciais de interesse do Estado e de sua Fazenda;”
+REDAÇÃO ORIGINAL: “IV – receber citações, notificações e intimações nos processos judiciais de interesse do Estado e de sua Fazenda;”
 
 V – promover a intervenção do Estado e de sua Fazenda, em qualquer ação, instância, foro ou tribunal;
 
 VI – decidir, mediante autorização do Governador do Estado, sobre o não ajuizamento, desistência, transação, compromisso e confissão nas ações judiciais de interesse do Estado e das autarquias e fundações públicas, bem como para a dispensa de inscrição na Dívida Ativa; (Redação dada pela Lei Complementar n° 26, de 24.07.2009).
 
-“VI – desistir, transigir, firmar compromisso e confessar, nos feitos de interesse do Estado, mediante autorização do Governador do Estado, salvo nos feitos trabalhistas e fiscais;”
+REDAÇÃO ORIGINAL: “VI – desistir, transigir, firmar compromisso e confessar, nos feitos de interesse do Estado, mediante autorização do Governador do Estado, salvo nos feitos trabalhistas e fiscais;”
 
 VII – prestar assessoria jurídica e técnico-legislativa ao Governador do Estado;
 
@@ -271,11 +269,11 @@ VIII – representar o Estado nos atos de aquisição e alienação de bens imó
 
 IX – propor a estrutura, a organização e as atribuições da Procuradoria Geral do Estado, bem como a criação e a extinção de seus cargos e funções; (Redação dada pela Lei Complementar n° 26, de 24.07.2009).
 
-“IX – propor ao Governador a criação e a extinção de cargos e serviços auxiliares da Procuradoria Geral do Estado;”
+REDAÇÃO ORIGINAL: “IX – propor ao Governador a criação e a extinção de cargos e serviços auxiliares da Procuradoria Geral do Estado;”
 
 X – promover a lotação dos cargos da Procuradoria Geral do Estado, a classificação de seus ocupantes, bem como conceder-lhes afastamento, permuta, direitos e vantagens; (Redação dada pela Lei Complementar n° 26, de 24.07.2009).
 
-“X – proceder a distribuição dos Procuradores de Estado e de servidores lotados na Procuradoria Geral do Estado;”
+REDAÇÃO ORIGINAL: “X – proceder a distribuição dos Procuradores de Estado e de servidores lotados na Procuradoria Geral do Estado;”
 
 XI – aplicar penas disciplinares a Procuradores de Estado, salvo as de demissão e cassação de aposentadoria;
 
@@ -283,19 +281,19 @@ XII – aprovar pareceres e informações dos Procuradores de Estado;
 
 XIII – dar cumprimento às decisões do Conselho Superior da Procuradoria Geral do Estado; (Redação dada pela Lei Complementar n° 22, de 30.04.2002).
 
-“XIII - dar cumprimento às decisões do Conselho Superior da Advocacia-Geral do Estado;”.
+REDAÇÃO ORIGINAL: “XIII - dar cumprimento às decisões do Conselho Superior da Advocacia-Geral do Estado;”.
 
 XIV – homologar concursos para ingresso na Carreira de Procurador de Estado;
 
 XV – presidir o Conselho Superior da Procuradoria Geral do Estado, dar cumprimento às suas deliberações e divulgar as Súmulas de Jurisprudência administrativa por ele estabelecidas; (Redação dada pela Lei Complementar n° 22, de 30.04.2002).
 
-“XV - presidir o Conselho Superior da Advocacia-Geral do Estado, dar cumprimento às suas deliberações e divulgar as Súmulas de Jurisprudência administrativa por ele estabelecidas;”.
+REDAÇÃO ORIGINAL: “XV - presidir o Conselho Superior da Advocacia-Geral do Estado, dar cumprimento às suas deliberações e divulgar as Súmulas de Jurisprudência administrativa por ele estabelecidas;”.
 
 XVI – autorizar afastamentos, conceder licença e férias, fixar, outorgar e suspender vantagens funcionais, na forma da lei;
 
 XVII – editar atos normativos que se relacionem à Procuradoria Geral do Estado. (Redação dada pela Lei Complementar n° 26, de 24.07.2009).
 
-“XVII – delegar ao Subprocurador-Geral do Estado, bem assim a Coordenador de Procuradoria Especializada, atribuição a ele originalmente conferida;”
+REDAÇÃO ORIGINAL: “XVII – delegar ao Subprocurador-Geral do Estado, bem assim a Coordenador de Procuradoria Especializada, atribuição a ele originalmente conferida;”
 
 XVIII – referendar atos e decretos autônomos ou regulamentares expedidos pelo Governador do Estado relativos a matérias relacionadas à Advocacia-Geral do Estado.
 
@@ -347,7 +345,7 @@ IV – ÓRGÃOS OPERATIVOS:
 
 3. Coordenadorias do Interior. (Redação dada pela Lei Complementar n° 22, de 30.04.2002).
 
-“3. São órgãos componentes de estrutura organizacional da Procuradoria Geral do Estado:
+REDAÇÃO ORIGINAL: “3. São órgãos componentes de estrutura organizacional da Procuradoria Geral do Estado:
 
 I – Gabinete do Procurador Geral do Estado;
 
@@ -371,7 +369,7 @@ VI – Departamento de Administração-Geral.”
 
 **Art. 16.** As atividades da Subprocuradoria-Geral do Estado serão coordenadas e supervisionadas pelo Subprocurador-Geral do Estado, escolhidos dentre os integrantes ativos da carreira de Procurador de Estado e, mediante indicação do Procurador-Geral do Estado, nomeado em cargo de provimento em comissão pelo Chefe do Poder Executivo Estadual. (Redação dada pela Lei Complementar n° 26, de 24.07.2009).
 
-“Art. 16. As atividades da Subprocuradoria Geral do Estado serão coordenadas e supervisionadas pelo Subprocurador Geral do Estado escolhido dentre os integrantes ativos da carreira Procurador de Estado e designado pelo Chefe do Poder Executivo estadual, mediante indicação do Procurador-Geral do Estado.”
+REDAÇÃO ORIGINAL: “Art. 16. As atividades da Subprocuradoria Geral do Estado serão coordenadas e supervisionadas pelo Subprocurador Geral do Estado escolhido dentre os integrantes ativos da carreira Procurador de Estado e designado pelo Chefe do Poder Executivo estadual, mediante indicação do Procurador-Geral do Estado.”
 
 **Parágrafo único.** Ao Subprocurador-Geral do Estado é conferida as mesmas prerrogativas e vantagens asseguradas ao Procurador-Geral de Estado, quando no exercício da Procuradoria Geral do Estado. (Redação acrescentada pela Lei Complementar n° 26, de 24.07.2009).
 
@@ -395,27 +393,25 @@ VI – exercer, por delegação do Procurador-Geral do Estado, outras atribuiç�
 
 **Art. 18.** A Corregedoria-Geral é órgão de fiscalização, disciplinamento e orientação das atividades da Procuradoria Geral do Estado. (Redação dada pela Lei Complementar n° 22, de 30.04.2002).
 
-“Art. 18. A Corregedoria-Geral é órgão de fiscalização, disciplinamento e orientação das atividades da Advocacia-Geral do Estado.”
+REDAÇÃO ORIGINAL: “Art. 18. A Corregedoria-Geral é órgão de fiscalização, disciplinamento e orientação das atividades da Advocacia-Geral do Estado.”
 
 **Art. 19.** As atividades da Corregedoria Geral serão exercidas pelo Corregedor-Geral, e na sua ausência e impedimentos pelo Subcorregedor-Geral, eleitos pelo Conselho Superior para um mandato de dois anos, dentre os integrantes da última classe da carreira, e designados pelo Procurador-Geral do Estado. (Redação acrescentada pela Lei Complementar n° 26, de 24.07.2009).
 
 REDAÇÃO DADA PELA LEI COMPLEMENTAR N° 23, DE 03.07.2002: “Art. 19. As atividades da Corregedoria Geral serão exercidas pelo Corregedor-Geral, eleito para um mandato de dois anos, dentre os integrantes da última classe da carreira, pelo Conselho Superior e designado pelo Procurador-Geral do Estado.”
 
-REDAÇÃO DADA PELA LEI COMPLEMENTAR N° 22, DE 30.04.2002: “Art. 19. As atividades da Corregedoria Geral serão exercidas pelo Corregedor-Geral, eleito, dentre os integrantes da última classe da carreira, pelo Conselho Superior e designado pelo Procurador-Geral do Estado.”
-
-“Art. 19. As atividades da Corregedoria-Geral serão exercidas pelo Corregedor-Geral, eleito para um mandato de dois anos, dentre os integrantes da última classe da carreira, pelo Conselho Superior e designado pelo Procurador-Geral do Estado.”
+REDAÇÃO DADA PELA LEI COMPLEMENTAR N° 22, DE 30.04.2002: “Art. 19. As atividades da Corregedoria Geral serão exercidas pelo Corregedor-Geral, eleito, dentre os integrantes da última classe da carreira, pelo Conselho Superior e designado pelo Procurador-Geral do Estado.” REDAÇÃO ORIGINAL: “Art. 19. As atividades da Corregedoria-Geral serão exercidas pelo Corregedor-Geral, eleito para um mandato de dois anos, dentre os integrantes da última classe da carreira, pelo Conselho Superior e designado pelo Procurador-Geral do Estado.”
 
 **Parágrafo único.** O mandato do Corregedor-Geral coincidirá com o mandato dos integrantes do Conselho Superior. (Redação acrescentada pela Lei Complementar n° 23, de 03.07.2002).
 
 REDAÇÃO DADA PELA LEI COMPLEMENTAR N° 22, 30.04.2002: “Parágrafo único. As atividades da Corregedoria Geral serão exercidas pelo Corregedor-Geral, eleito, dentre os integrantes da última classe da carreira, pelo Conselho Superior e designado pelo Procurador-Geral do Estado”.
 
-“Parágrafo único As atividades da Corregedoria-Geral serão exercitadas pelo Corregedor-Geral, eleito dentre seus membros, pelo Conselho Superior da Advocacia-Geral do Estado.”
+REDAÇÃO ORIGINAL: “Parágrafo único As atividades da Corregedoria-Geral serão exercitadas pelo Corregedor-Geral, eleito dentre seus membros, pelo Conselho Superior da Advocacia-Geral do Estado.”
 
 **Art. 20.** São atribuições do Corregedor-Geral:
 
 I – fiscalizar as atividades dos Procuradores de Estado, Procuradores Autárquicos e Advogados Fundacionais; (Redação dada pela Lei Complementar n° 26, de 24.07.2009).
 
-“I – fiscalizar as atividades dos Procuradores de Estado;”
+REDAÇÃO ORIGINAL: “I – fiscalizar as atividades dos Procuradores de Estado;”
 
 II – realizar, ao menos uma vez por ano, correição ordinária em cada uma das Coordenadorias Especializadas;
 
@@ -425,11 +421,11 @@ IV – expedir instruções, nos limites de suas atribuições, visando à regul
 
 V – receber e processar queixas contra Procuradores de Estado, Procuradores Autárquicos e Advogados Fundacionais, apurar-lhes preliminarmente a procedência e encaminhar as conclusões ao Conselho Superior da Procuradoria Geral do Estado; (Redação dada pela Lei Complementar n° 26, de 24.07.2009).
 
-“V – receber e processar queixas contra Procuradores de Estado, apurar-lhes preliminarmente a procedência e encaminhar as conclusões ao Conselho Superior da Advocacia-Geral do Estado;”
+REDAÇÃO ORIGINAL: “V – receber e processar queixas contra Procuradores de Estado, apurar-lhes preliminarmente a procedência e encaminhar as conclusões ao Conselho Superior da Advocacia-Geral do Estado;”
 
 VI – propor ao Conselho Superior o afastamento de Procurador de Estado, Procurador Autárquico e Advogado Fundacional de suas funções, em razão de indiciamento em sindicância, ou de processo administrativo disciplinar, quando a medida for conveniente à instrução; (Redação dada pela Lei Complementar n° 26, de 24.07.2009).
 
-“VI – propor ao Conselho Superior o afastamento de Procurador de Estado de suas funções, em razão de indiciamento em sindicância ou processo administrativo disciplinar, quando medida conveniente à instrução;”
+REDAÇÃO ORIGINAL: “VI – propor ao Conselho Superior o afastamento de Procurador de Estado de suas funções, em razão de indiciamento em sindicância ou processo administrativo disciplinar, quando medida conveniente à instrução;”
 
 VII – elaborar o Regimento Interno da Corregedoria-Geral, submetendo-o ao Conselho Superior para apreciação e homologação;
 
@@ -437,11 +433,11 @@ VIII – participar das sessões do Conselho Superior, podendo opinar e esclarec
 
 Lei Complementar n° 26, de 24.07.2009).
 
-“VIII – participar das sessões do Conselho Superior, com direito a voto, salvo em julgamento de processos em que tenha funcionado;”
+REDAÇÃO ORIGINAL: “VIII – participar das sessões do Conselho Superior, com direito a voto, salvo em julgamento de processos em que tenha funcionado;”
 
 IX – realizar inspeções periódicas nas diversas dependências da Procuradoria-Geral e dos Setores Jurídicos da Administração Indireta, identificando eventuais carências de pessoal, equipamento e material de expediente, de tudo dando conhecimento ao Procurador-Geral e propondo as medidas que reputar oportunas; (Redação dada pela Lei Complementar n° 26, de 24.07.2009).
 
-“IX – realizar inspeções periódicas nas diversas dependências da Procuradoria Geral, identificando eventuais carências de pessoal, equipamento e material de expediente, de tudo dando conhecimento ao Procurador-Geral e propondo as medidas que reputar oportunas;”
+REDAÇÃO ORIGINAL: “IX – realizar inspeções periódicas nas diversas dependências da Procuradoria Geral, identificando eventuais carências de pessoal, equipamento e material de expediente, de tudo dando conhecimento ao Procurador-Geral e propondo as medidas que reputar oportunas;”
 
 X – supervisionar a apuração da freqüência dos Procuradores de Estado aos locais de trabalho, registrando as faltas não justificadas e determinando as anotações cabíveis no prontuário do servidor;
 
@@ -449,7 +445,7 @@ XI – apresentar ao Procurador-Geral, até o dia dez (10) de janeiro de cada an
 
 XII – desempenhar outras atribuições compatíveis, por determinação do Conselho Superior da Procuradoria Geral do Estado, inclusive supervisionar e promover correições nos serviços jurídicos das entidades da Administração Indireta; e (Redação dada pela Lei Complementar n° 26, de 24.07.2009). REDAÇÃO DADA PELA LEI COMPLEMENTAR N° 22, DE 30.04.2002: “XII – desempenhar outras atribuições compatíveis, por determinação do Conselho Superior da Procuradoria Geral do Estado.”
 
-“XII - desempenhar outras atribuições compatíveis, por determinação do Conselho-Superior da Advocacia-Geral do Estado”.
+REDAÇÃO ORIGINAL: “XII - desempenhar outras atribuições compatíveis, por determinação do Conselho-Superior da Advocacia-Geral do Estado”.
 
 XIII – avaliar o desempenho profissional de cada Procurador de Estado, inclusive de Procurador Autárquico e Advogado Fundacional. (Redação dada pela Lei Complementar n° 26, de 24.07.2009).
 
@@ -479,7 +475,7 @@ IV – Procuradoria Judicial;
 
 V – Procuradoria do Patrimônio
 
-“Art. 22. São Procuradorias de Estado, integrantes da Advocacia-Geral do Estado:
+REDAÇÃO ORIGINAL: “Art. 22. São Procuradorias de Estado, integrantes da Advocacia-Geral do Estado:
 
 I - Procuradoria Administrativa;
 
@@ -497,7 +493,7 @@ V – Procuradoria do Patrimônio Imobiliário”.
 
 I – orientar, coordenar e superintender a atuação dos Procuradores de Estado lotados na respectiva unidade e os serviços administrativos; (Redação dada pela Lei Complementar n° 26, de 24.07.2009).
 
-“I – orientar e coordenar o funcionamento da unidade;”
+REDAÇÃO ORIGINAL: “I – orientar e coordenar o funcionamento da unidade;”
 
 II – distribuir os processos administrativos e ou ações judiciais que lhe forem encaminhadas;
 
@@ -529,7 +525,7 @@ REDAÇÃO RESTABELECIDA PELA LEI COMPLEMENTAR N° 23, DE 03.07.2002: “Art. 24.
 
 REVOGADO PELA LEI COMPLEMENTAR N° 22, DE 30.04.2002.
 
-“Art. 24. Junto a cada órgão operativo funcionará um Assistente de Procuradoria, graduado em Direito e nomeado em comissão, encarregado de prestar apoio técnico-administrativo e de relacionamento com os demais órgãos da Procuradoria”.
+REDAÇÃO ORIGINAL: “Art. 24. Junto a cada órgão operativo funcionará um Assistente de Procuradoria, graduado em Direito e nomeado em comissão, encarregado de prestar apoio técnico-administrativo e de relacionamento com os demais órgãos da Procuradoria”.
 
 **Art. 25.** As disposições desta seção aplicam-se, no que couber, às Coordenadorias Setoriais da Procuradoria Administrativa. (Redação revogada pela Lei Complementar n° 22, de 30.04.2002 e restabelecida pela Lei Complementar n° 23, de 03.07.2002).
 
@@ -587,7 +583,7 @@ III – Procurador de Estado de 3ª Classe, símbolo PE-3; (Redação dada pela 
 
 IV – Procurador de Estado de 4ª Classe, símbolo PE-4. (Redação dada pela Lei Complementar n° 23, de 03.07.2002).
 
-“Art. 26. O Quadro de Pessoal dos Serviços de Advocacia-Geral do Estado de Alagoas, organizado em carreira, é integrado pelos seguintes cargos:
+REDAÇÃO ORIGINAL: “Art. 26. O Quadro de Pessoal dos Serviços de Advocacia-Geral do Estado de Alagoas, organizado em carreira, é integrado pelos seguintes cargos:
 
 I – Procurador de Estado de 1ª Classe, símbolo SJPE–A;
 
@@ -613,13 +609,13 @@ Anexo II desta Lei. (Redação acrescentada pela Lei Complementar n° 23, de 03.
 
 REDAÇÃO DADA PELA LEI COMPLEMENTAR N° 22, DE 30.04.2002: “Art. 28. O concurso para ingresso na carreira será realizado obrigatoriamente, quando o número de vagas existentes exercer a dez (10), e facultativamente, quando o interesse público exigir, a critério do Conselho Superior da Procuradoria Geral do Estado.”
 
-“Art. 28. O concurso para ingresso na carreira será realizado obrigatoriamente, quando o número de vagas existentes exercer a dez (10), e facultativamente, quando o interesse público exigir, a critério do Conselho Superior da Advocacia-Geral do Estado”.
+REDAÇÃO ORIGINAL: “Art. 28. O concurso para ingresso na carreira será realizado obrigatoriamente, quando o número de vagas existentes exercer a dez (10), e facultativamente, quando o interesse público exigir, a critério do Conselho Superior da Advocacia-Geral do Estado”.
 
 **Art. 29.** O edital do concurso indicará o número de vagas a serem preenchidas e conterá o elenco de matérias sobre que versarão as provas, os respectivos programas e os critérios objetivos de avaliação dos títulos.
 
 **Art. 30.** São pré-requisitos para inscrição de candidato a concurso público para ingresso na carreira de Procurador de Estado, executado por instituição especializada externa e sem fins lucrativos, a comprovação de ser brasileiro nato ou naturalizado e de ser graduado em direito. (Redação dada pela Lei Complementar n° 22, de 30.04.2002).
 
-“Art. 30. São pré-requisitos para inscrição a concurso público para ingresso na carreira de Procurador de Estado, seja o candidato brasileiro nato ou naturalizado, possua graduação em direito e esteja inscrito, VETADO, na Ordem dos Advogados do Brasil.”
+REDAÇÃO ORIGINAL: “Art. 30. São pré-requisitos para inscrição a concurso público para ingresso na carreira de Procurador de Estado, seja o candidato brasileiro nato ou naturalizado, possua graduação em direito e esteja inscrito, VETADO, na Ordem dos Advogados do Brasil.”
 
 #### CAPÍTULO III DA NOMEAÇÃO, DA POSSE E DO COMPROMISSO
 
@@ -627,7 +623,7 @@ REDAÇÃO DADA PELA LEI COMPLEMENTAR N° 22, DE 30.04.2002: “Art. 28. O concur
 
 **Art. 32.** Os Procuradores de Estado tomarão posse perante o Procurador-Geral, em sessão solene do Conselho Superior da Procuradoria Geral do Estado, mediante compromisso formal de estrita observância das leis, respeito às instituições democráticas e diligente cumprimento dos deveres inerentes ao cargo. (Redação dada pela Lei Complementar n° 22, de 30.04.2002).
 
-“Art. 32. Os Procuradores de Estado tomarão posse perante o Procurador-Geral, em sessão solene do Conselho Superior da Advocacia- Geral do Estado, mediante compromisso formal de estrita observância das leis, respeito às instituições democráticas e diligente cumprimento dos deveres inerentes ao cargo”.
+REDAÇÃO ORIGINAL: “Art. 32. Os Procuradores de Estado tomarão posse perante o Procurador-Geral, em sessão solene do Conselho Superior da Advocacia- Geral do Estado, mediante compromisso formal de estrita observância das leis, respeito às instituições democráticas e diligente cumprimento dos deveres inerentes ao cargo”.
 
 **Art. 33.** É de trinta (30) dias, contados a partir da data de publicação do ato de nomeação, o prazo para a posse do Procurador de Estado, prorrogável por igual período a requerimento do interessado.
 
@@ -649,7 +645,7 @@ V – ser inscrito na OAB. (Redação acrescentada pela Lei Complementar n° 22,
 
 **Art. 36.** (Revogada pela Lei Complementar n° 22, de 30.04.2002).
 
-“Art. 36. O exercício inicial, por período nunca inferior a dois (2) anos, ocorrerá no âmbito da Coordenadoria-Geral do Interior”.
+REDAÇÃO ORIGINAL: “Art. 36. O exercício inicial, por período nunca inferior a dois (2) anos, ocorrerá no âmbito da Coordenadoria-Geral do Interior”.
 
 #### CAPÍTULO V DO ESTÁGIO CONFIRMATÓRIO
 
@@ -671,7 +667,7 @@ REDAÇÃO REVOGADA PELA LEI COMPLEMENTAR N° 22, DE 30.04.2002: “V - Durante o
 
 **§ 1º** Até cento e vinte (120) dias antes do término do estágio confirmatório, o Corregedor-Geral encaminhará relatório circunstanciado ao Conselho Superior da Procuradoria Geral do Estado, opinando conclusivamente quanto ao desempenho do estagiário e sobre a conveniência ou não de sua confirmação. (Redação dada pela Lei Complementar n° 22, de 30.04.2002).
 
-“§ 1º Até cento e vinte (120) dias antes do término do estágio confirmatório, o Corregedor-Geral encaminhará relatório circunstanciado ao Conselho Superior da Advocacia-Geral do Estado, opinando conclusivamente quanto ao desempenho do estagiário e sobre a conveniência ou não de sua confirmação”.
+REDAÇÃO ORIGINAL: “§ 1º Até cento e vinte (120) dias antes do término do estágio confirmatório, o Corregedor-Geral encaminhará relatório circunstanciado ao Conselho Superior da Advocacia-Geral do Estado, opinando conclusivamente quanto ao desempenho do estagiário e sobre a conveniência ou não de sua confirmação”.
 
 **§ 2º** No caso de parecer contrário, o Conselho abrirá prazo de dez (10) dias para que o interessado manifeste sua defesa.
 
@@ -693,7 +689,7 @@ REDAÇÃO REVOGADA PELA LEI COMPLEMENTAR N° 22, DE 30.04.2002: “V - Durante o
 
 **Art. 44.** As promoções serão processadas semestralmente pelo Conselho Superior da Procuradoria Geral do Estado, para as vagas ocorridas até 30 de junho e 31 de dezembro de cada ano, em todas as classes da carreira segundo os critérios alternados de antiguidade e de merecimento. (Redação dada pela Lei Complementar n° 22, de 30.04.2002).
 
-“Art.44. As promoções serão processadas semestralmente pelo Conselho Superior da Advocacia-Geral do Estado, para as vagas ocorridas até 30 de junho e 31 de dezembro de cada ano, em todas as classes da carreira segundo os critérios alternados de antigüidade e de merecimento”.
+REDAÇÃO ORIGINAL: “Art.44. As promoções serão processadas semestralmente pelo Conselho Superior da Advocacia-Geral do Estado, para as vagas ocorridas até 30 de junho e 31 de dezembro de cada ano, em todas as classes da carreira segundo os critérios alternados de antigüidade e de merecimento”.
 
 **Parágrafo único.** Incluem-se dentre as vagas, para efeito deste artigo, as decorrentes das promoções nele previstas e abertas sucessivamente nas respectivas classes.
 
@@ -729,7 +725,7 @@ d) for mais idoso.
 
 **Art. 49.** O merecimento, para efeitos de promoção, será aferido por comissão composta de Procuradores do Estado de última classe, segundo critérios e pontuações exclusivamente objetivos, fixados no regimento interno. (Redação dada pela Lei Complementar n° 22, de 30.04.2002).
 
-“Art.49. O mérito para efeito de promoção será aferido pelo Conselho Superior da Advocacia-Geral do Estado, atendendo à competência profissional demonstrada, à eficiência no exercício da função, à dedicação e à pontualidade no cumprimento das obrigações funcionais e ao aprimoramento da cultura jurídica, conforme dispuser o regimento.”
+REDAÇÃO ORIGINAL: “Art.49. O mérito para efeito de promoção será aferido pelo Conselho Superior da Advocacia-Geral do Estado, atendendo à competência profissional demonstrada, à eficiência no exercício da função, à dedicação e à pontualidade no cumprimento das obrigações funcionais e ao aprimoramento da cultura jurídica, conforme dispuser o regimento.”
 
 **Art. 50.** O merecimento é progressivo, sendo vedada a computação por mais de uma vez do mesmo título para promoção por esse critério.
 
@@ -769,11 +765,11 @@ III – se o cargo anteriormente ocupado estiver provido, a reintegração dar-s
 
 #### CAPÍTULO IX (Revogado pela Lei Complementar n° 22, de 30.04.2002).
 
-“DA REMOÇÃO”
+REDAÇÃO ORIGINAL: “DA REMOÇÃO”
 
 **Art. 56.** (Revogado pela Lei Complementar n° 22, de 30.04.2002).
 
-“Art.56. Os Procuradores de Estado poderão ser removidos a pedido ou de ofício.
+REDAÇÃO ORIGINAL: “Art.56. Os Procuradores de Estado poderão ser removidos a pedido ou de ofício.
 
 **§ 1º** A remoção a pedido far-se-á a requerimento do interessado, havendo vaga e desde que, a critério do Conselho Superior da Advocacia- Geral, não acarrete prejuízo para o serviço.
 
@@ -781,11 +777,11 @@ III – se o cargo anteriormente ocupado estiver provido, a reintegração dar-s
 
 **Art. 57.** (Revogado pela Lei Complementar n° 22, de 30.04.2002).
 
-“Art.57. Ocorrendo vaga em uma das sedes regionais da Coordenadoria-Geral do Interior, o Procurador Geral fará publicar edital com prazo mínimo de oito (8) dias, para que se habilitem os candidatos à remoção”.
+REDAÇÃO ORIGINAL: “Art.57. Ocorrendo vaga em uma das sedes regionais da Coordenadoria-Geral do Interior, o Procurador Geral fará publicar edital com prazo mínimo de oito (8) dias, para que se habilitem os candidatos à remoção”.
 
 **Art. 58.** (Redação dada pela Lei Complementar n° 22, de 30.04.2002).
 
-“Art.58. O Procurador de Estado que requerer remoção instruirá sei pedido com título e documentos que demonstrem sua capacidade profissional.
+REDAÇÃO ORIGINAL: “Art.58. O Procurador de Estado que requerer remoção instruirá sei pedido com título e documentos que demonstrem sua capacidade profissional.
 
 **§ 1º** Na análise dos pedidos de remoção serão considerados os seguintes elementos:
 
@@ -803,11 +799,11 @@ IV – tempo de serviço público estadual.
 
 **Art. 59.** (Redação dada pela Lei Complementar n° 22, de 30.04.2002).
 
-“Art.59. Não havendo pedido de remoção para preenchimento de cargo existente na 1ª classe nem Procurador de Estado em disponibilidade, a vaga será preenchida por nomeação dentre os candidatos aprovados em concurso público”.
+REDAÇÃO ORIGINAL: “Art.59. Não havendo pedido de remoção para preenchimento de cargo existente na 1ª classe nem Procurador de Estado em disponibilidade, a vaga será preenchida por nomeação dentre os candidatos aprovados em concurso público”.
 
 **Art. 60.** (Redação dada pela Lei Complementar n° 22, de 30.04.2002).
 
-“Art.60. O processo de remoção antecederá necessariamente a abertura de concurso para provimento de cargos de classe inicial da carreira Procurador de Estado”.
+REDAÇÃO ORIGINAL: “Art.60. O processo de remoção antecederá necessariamente a abertura de concurso para provimento de cargos de classe inicial da carreira Procurador de Estado”.
 
 #### CAPÍTULO X DA EXONERAÇÃO, DA DEMISSÃO E DA APOSENTADORIA
 
@@ -821,7 +817,7 @@ IV – tempo de serviço público estadual.
 
 **Art. 64.** (Redação dada pela Lei Complementar n° 22, de 30.04.2002).
 
-“Art.64. O Procurador de Estado que, por quatro (4) anos consecutivos ou oito (8) alternados, reduzidos estes prazos pela metade caso tenha reconhecidos relevantes serviços prestados ao Estado, tenha exercido cargos comissionados, ainda que interinamente, na Administração Pública, será aposentado com proventos calculados com base naquele a que, integrante da estrutura do Poder Executivo Estadual, corresponder maior remuneração, sem prejuízo das vantagens de natureza pessoal a que faça jus”.
+REDAÇÃO ORIGINAL: “Art.64. O Procurador de Estado que, por quatro (4) anos consecutivos ou oito (8) alternados, reduzidos estes prazos pela metade caso tenha reconhecidos relevantes serviços prestados ao Estado, tenha exercido cargos comissionados, ainda que interinamente, na Administração Pública, será aposentado com proventos calculados com base naquele a que, integrante da estrutura do Poder Executivo Estadual, corresponder maior remuneração, sem prejuízo das vantagens de natureza pessoal a que faça jus”.
 
 **Art. 65.** Uma vez aposentado, não perderá o Procurador de Estado os direitos e prerrogativas inerentes ao cargo, salvo aqueles incompatíveis com a condição de inativo.
 
@@ -843,7 +839,7 @@ V – sugerir ao Procurador-Geral a adoção de medidas para o aperfeiçoamento 
 
 I – (Revogado pela Lei Complementar n° 23, de 3.07.2002).
 
-“I- exercer a advocacia contra os interesses de pessoa jurídica de direito público, ou ainda, em qualquer hipótese, quando submetido a regime de trabalho de dedicação exclusiva;”
+REDAÇÃO ORIGINAL: “I- exercer a advocacia contra os interesses de pessoa jurídica de direito público, ou ainda, em qualquer hipótese, quando submetido a regime de trabalho de dedicação exclusiva;”
 
 II – ocupar, ainda que em disponibilidade, qualquer outro cargo público, salvo um de magistério, quando comprovada a compatibilidade de horário;
 
@@ -901,7 +897,7 @@ REDAÇÃO ORIGINAL “Da Retribuição Pecuniária”.
 
 **Art. 73.** O Procurador do Estado, observado o disposto no artigo 135 da Constituição Federal, será remunerado exclusivamente por subsídio, fixado mediante lei ordinária. (Redação dada pela Lei Complementar n° 22, de 30.04.2002).
 
-“Art. 73. A retribuição pecuniária dos cargos de Procurador de Estado e dos cargos de provimento em comissão privativos de Procurador de Estado, compreende vencimento e vantagens pecuniárias, observando o disposto nas seções seguintes”.
+REDAÇÃO ORIGINAL: “Art. 73. A retribuição pecuniária dos cargos de Procurador de Estado e dos cargos de provimento em comissão privativos de Procurador de Estado, compreende vencimento e vantagens pecuniárias, observando o disposto nas seções seguintes”.
 
 **Parágrafo único.** Enquanto a lei ordinária prevista no caput não fixar o subsídio, a retribuição pecuniária dos cargos de Procurador de Estado e dos cargos de provimento em comissão privativos de Procurador de Estado compreende vencimento e vantagens pecuniárias, observado o disposto nas seções seguintes. (Redação acrescentada pela Lei Complementar n° 23, de 3.07.2002).
 
@@ -915,15 +911,13 @@ REDAÇÃO ORIGINAL REVOGADA PELA LEI COMPLEMENTAR N° 22, DE 30.04.2002 “Art.7
 
 **Art. 75.** Os cargos de Procurador de Estado terão subsídios fixados com diferença não superior a 10% (dez por cento) e nem inferior a 5% (cinco por cento) de uma para outra classe da carreira. (Redação dada pela Lei Complementar n° 26, de 24.07.2009).
 
-REDAÇÃO DADA PELA LEI COMPLEMENTAR N° 23, DE 3.07.2002: “Art. 75. Os cargos de Procurador de Estado terão vencimentos fixados com diferença não superior a 10% (dez por cento) de uma para outra classe da carreira.”
-
-“Art. 75.Os cargos de Procurador de Estado terão vencimentos fixados com diferença não superior a dez (10) por cento de uma para outra classe da carreira, não podendo os de Procurador de 4ª classe ser diferentes dos atribuídos ao cargo de Procurador-Geral do Estado”.
+REDAÇÃO DADA PELA LEI COMPLEMENTAR N° 23, DE 3.07.2002: “Art. 75. Os cargos de Procurador de Estado terão vencimentos fixados com diferença não superior a 10% (dez por cento) de uma para outra classe da carreira.” REDAÇÃO ORIGINAL: “Art. 75.Os cargos de Procurador de Estado terão vencimentos fixados com diferença não superior a dez (10) por cento de uma para outra classe da carreira, não podendo os de Procurador de 4ª classe ser diferentes dos atribuídos ao cargo de Procurador-Geral do Estado”.
 
 ##### SEÇÃO II DAS VANTAGENS
 
 **Art. 76.** Além da retribuição pelo efetivo exercício do cargo correspondente ao padrão fixado em lei, ao Procurador de Estado são deferidas as seguintes vantagens: (Redação dada pela Lei Complementar n° 26, de 24.07.2009).
 
-“Art. 76. Além da retribuição pelo efetivo exercício de cargo correspondente ao padrão fixado em lei, ao Procurador de Estado são deferidas as seguintes vantagens:”
+REDAÇÃO ORIGINAL: “Art. 76. Além da retribuição pelo efetivo exercício de cargo correspondente ao padrão fixado em lei, ao Procurador de Estado são deferidas as seguintes vantagens:”
 
 I – Gratificação de representação;
 
@@ -947,7 +941,7 @@ a) de encargo de auxiliar ou membro de banca e comissão instituída;
 
 b) de magistério, por hora/aula proferida, definida em regulamento, em cursos ou seminários destinados ao aperfeiçoamento dos Procuradores de Estado e servidores da Administração Pública Estadual. (Redação dada pela Lei Complementar n° 26, de 24.07.2009).
 
-“b) de encargo de auxiliar ou professor em curso legalmente instituído.”
+REDAÇÃO ORIGINAL: “b) de encargo de auxiliar ou professor em curso legalmente instituído.”
 
 **§ 1º** A gratificação de representação, de que trata o inciso I deste artigo, integra os vencimentos para todos os efeitos legais, salvo para o de sua própria fixação.
 
@@ -965,7 +959,7 @@ REDAÇÃO REVOGADA PELA LEI COMPLEMENTAR N° 22, DE 30.04.2002 E RESTABELECIDA P
 
 **Art. 79.** Aplicam-se aos Procuradores de Estado as normas do Estatuto dos Funcionários Públicos Estaduais referentes a licenças, salvo no que for contrário a esta Lei Complementar. (Redação dada pela Lei Complementar n° 26, de 24.07.2009).
 
-“Art. 79. Aplicam-se aos Procuradores de Estado as normas do Estatuto dos Funcionários Públicos Estaduais referentes a licenças.”
+REDAÇÃO ORIGINAL: “Art. 79. Aplicam-se aos Procuradores de Estado as normas do Estatuto dos Funcionários Públicos Estaduais referentes a licenças.”
 
 **Art. 80.** São considerados como de efetivo exercício para todos os efeitos legais, exceto para estágio confirmatório, os dias em que o Procurador de Estado estiver afastado de suas funções em razão de:
 
@@ -981,7 +975,7 @@ V – designação pelo Procurador-Geral do Estado para realização de atividad
 
 VI – exercício do cargo de Presidente de associação ou de entidade da categoria, de âmbito local ou nacional, permitida a prorrogação do afastamento, em caso de reeleição, por um único período consecutivo e em todos os casos após a autorização do Conselho Superior; (Redação dada pela Lei Complementar n° 26, de 24.07.2009).
 
-“VI – exercício de cargos ou funções de direção de associação ou sindicato de classe, ou no âmbito da Procuradoria Geral do Estado;”
+REDAÇÃO ORIGINAL: “VI – exercício de cargos ou funções de direção de associação ou sindicato de classe, ou no âmbito da Procuradoria Geral do Estado;”
 
 VII – atividades exercidas em organismos estatais afetos à área de atuação da Procuradoria Geral do Estado;
 
@@ -989,7 +983,7 @@ VIII – candidatura ou exercício de cargo público eletivo;
 
 IX – exercício de cargo de provimento em comissão ou o desempenho de atribuições vinculadas às atividades jurídicas. (Redação dada pela Lei Complementar n° 26, de 24.07.2009).
 
-“IX – exercício de cargo de Ministro, Secretário de Estado, Secretário ou Procurador-Geral do Município da Capital.”
+REDAÇÃO ORIGINAL: “IX – exercício de cargo de Ministro, Secretário de Estado, Secretário ou Procurador-Geral do Município da Capital.”
 
 #### CAPÍTULO III DAS PRERROGATIVAS E DAS GARANTIAS
 
@@ -1033,9 +1027,7 @@ c) em qualquer local onde funcione repartição ou serviço público onde deva p
 
 #### CAPÍTULO I DAS DISPOSIÇÕES TRANSITÓRIAS
 
-**Art. 83.** (Revogado pela Lei Complementar n° 22, de 30.04.2002).
-
-“Art.83. A Divisão do Patrimônio do Estado, de que trata o item 03 do artigo 25 da Lei 4.233, de 30 de dezembro de 1980, passa a denominar-se Divisão de Patrimônio Imobiliário do Estado, integrando a estrutura da Coordenadoria da Procuradoria do Patrimônio Imobiliário”.
+**Art. 83.** (Revogado pela Lei Complementar n° 22, de 30.04.2002). REDAÇÃO ORIGINAL: “Art.83. A Divisão do Patrimônio do Estado, de que trata o item 03 do artigo 25 da Lei 4.233, de 30 de dezembro de 1980, passa a denominar-se Divisão de Patrimônio Imobiliário do Estado, integrando a estrutura da Coordenadoria da Procuradoria do Patrimônio Imobiliário”.
 
 **Parágrafo único.** Compõem a Divisão do Patrimônio Imobiliário do Estado as Seções de Topografia e Desenho, de Cadastro Imobiliário e de Fiscalização, cujas atribuições serão fixadas no regimento interno”.
 
@@ -1043,9 +1035,7 @@ c) em qualquer local onde funcione repartição ou serviço público onde deva p
 
 **Art. 85.** Fica extinto o Quadro Suplementar da Procuradoria Geral do Estado, criado pelo artigo 6º da Lei nº 5.004, de 21 de junho de 1988, passando os seus integrantes a compor o Quadro de Pessoal de que trata o artigo anterior, cujos quantitativos ficam acrescidos classe a classe, em quantos cargos necessários a absorção, respeitados o símbolo e a classe dos cargos ora ocupados.
 
-**Art. 86.** A primeira eleição para composição do Conselho Superior da Procuradoria Geral do Estado dar-se-á nos trinta dias que sucederem à promulgação desta lei. (Redação dada pela Lei Complementar n° 22, de 30.04.2002).
-
-“Art. 86. A primeira eleição para composição do Conselho Superior da Advocacia-Geral do Estado dar-se-á nos trinta dias que sucederem à promulgação desta lei”.
+**Art. 86.** A primeira eleição para composição do Conselho Superior da Procuradoria Geral do Estado dar-se-á nos trinta dias que sucederem à promulgação desta lei. (Redação dada pela Lei Complementar n° 22, de 30.04.2002). REDAÇÃO ORIGINAL: “Art. 86. A primeira eleição para composição do Conselho Superior da Advocacia-Geral do Estado dar-se-á nos trinta dias que sucederem à promulgação desta lei”.
 
 **Parágrafo único.** Cabe ao Procurador-Geral do Estado convocar a eleição e promover os meios necessários à sua realização, inclusive, expedir instruções para seu disciplinamento.
 
@@ -1053,11 +1043,11 @@ c) em qualquer local onde funcione repartição ou serviço público onde deva p
 
 **Art. 88.** (Revogado pela Lei Complementar n° 22, de 30.04.2002).
 
-“Art.88. Até que organizada a Defensoria Pública, consoante dispuser Lei Complementar Federal específica, será mantida a Procuradoria de Defensoria Pública, e exercidas, por Procuradores de Estado para tal fim designados, as atividades de orientação jurídica e de representação judicial de que trata o art. 5º, inciso LVXIV da Constituição Federal”.
+REDAÇÃO ORIGINAL: “Art.88. Até que organizada a Defensoria Pública, consoante dispuser Lei Complementar Federal específica, será mantida a Procuradoria de Defensoria Pública, e exercidas, por Procuradores de Estado para tal fim designados, as atividades de orientação jurídica e de representação judicial de que trata o art. 5º, inciso LVXIV da Constituição Federal”.
 
 **Art. 89.** (Revogado pela Lei Complementar n° 22, de 30.04.2002).
 
-“Art. 89. Os cargos de provimento em comissão e as funções gratificadas da estrutura da Procuradoria Geral do Estado são os previstos no
+REDAÇÃO ORIGINAL: “Art. 89. Os cargos de provimento em comissão e as funções gratificadas da estrutura da Procuradoria Geral do Estado são os previstos no
 
 Anexo I a esta lei, ficando extintos aqueles relacionados no Anexo II”.
 

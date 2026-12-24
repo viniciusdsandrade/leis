@@ -15,15 +15,17 @@ baixado_em: 2026-10-13
 
 EMENDA CONSTITUCIONAL Nº 28/2003 MODIFICA OS ARTS. 49 E 52 DA CONSTITUIÇÃO ESTADUAL.
 
-A MESA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE ALAGOAS, no uso da atribuição que lhe confere os arts. 79, XIII e 85, § 3.º da Constituição Estadual, promulga a seguinte Emenda ao Texto Constitucional:
-
-Houve um erro material. Deve existir vírgula após a expressão “§3º”
+A MESA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE ALAGOAS, no uso da atribuição que lhe confere os arts. 79, XIII e 85, § 3.º da Constituição Estadual, promulga a seguinte Emenda ao Texto Constitucional: NOTA: Houve um erro material. Deve existir vírgula após a expressão “§3º”
 
 **Art. 1º** Os arts. 49 e 52 da Constituição Estadual passam a vigorar com as seguintes alterações: “Art. 49. (...)
 
 II - piso vencimental nunca inferior a 1/40 (um quarenta avos) da maior remuneração estadual fixada em lei; (NR)
 
+(...)
+
 XVI - o valor bruto da remuneração e do subsídio dos ocupantes de cargos, funções e empregos públicos da administração direta, indireta e fundacional pública e dos proventos ou qualquer outra espécie remuneratória, excluídas as vantagens de caráter individual, observarão como limite máximo, em cada Poder, o valor devido, em espécie, a título de remuneração mensal, ao Secretário de Estado, ao Deputado Estadual e ao Desembargador do Tribunal de Justiça. (AC)
+
+(...)
 
 **§3.º** Para os fins do inciso XVI deste artigo, consideram-se vantagens de caráter individual exclusivamente os adicionais por tempo de serviço, até o limite total de 35% (trinta e cinco por cento) sobre a remuneração do servidor. (AC)
 
@@ -37,9 +39,11 @@ IV - o valor devido, ao servidor efetivo, pelo exercício de função gratificad
 
 **§5.º** Consideradas individualmente ou somadas, as vantagens mencionadas no inciso IV do parágrafo anterior e no §3.º deste artigo, não poderão exceder a 35% (trinta e cinco por cento) do limite máximo fixado para cada Poder. (AC)
 
-Houve um erro material. Não deve existir vírgula após a palavra “artigo”.
+NOTA: Houve um erro material. Não deve existir vírgula após a palavra “artigo”.
 
 **§6.º** As vantagens a que se referem os incisos I e II do §4.º não poderão ser calculadas com base em valor superior ao limite máximo previsto no inciso XVI deste artigo, excetuando-se, para os fins de base de cálculo, a aplicação dos adicionais por tempo de serviço a que fizer jus o servidor, na forma e limites do §3.º. (AC)
+
+(...)
 
 **Art. 52.** As pensões pagas pelo Instituto de Previdência e Assistência dos Servidores do Estado de Alagoas – IPASEAL – serão iguais ao valor dos proventos do servidor falecido ou ao valor dos proventos a que teria direito o servidor em atividade na data de seu falecimento, observando-se, como limite máximo o estabelecido para o Poder Executivo, previsto no inciso XVI do artigo 49 desta Constituição. (NR)
 

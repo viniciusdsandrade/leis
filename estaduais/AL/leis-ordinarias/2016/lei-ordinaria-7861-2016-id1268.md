@@ -25,11 +25,15 @@ I – o § 3º ao art. 162:
 
 “Art. 162. O imposto sobre transmissão causa mortis e doação de quaisquer bens ou direitos (ITCD), incide sobre as aquisições desses bens ou direitos por títulos de sucessão legitima ou testamentária ou por doação.
 
+(...)
+
 **§ 3º** Para os efeitos deste artigo, considera-se doação o ato ou fato em que o doador, por liberalidade, transmitir bem, vantagem ou direito de seu patrimônio ao donatário, que o aceitará expressa, tácita ou presumidamente, incluindo a doação efetuada com encargo ou ônus e o adiantamento da legítima.” (AC)
 
 II – os incisos VI e VII ao caput do art. 166:
 
 “Art. 166. São isentos do imposto:
+
+(...)
 
 VI – a transmissão causa mortis de imóvel residencial urbano, desde que, cumulativamente:
 
@@ -42,6 +46,10 @@ c) não receba mais do que um imóvel por ocasião da transmissão.
 VII – a transmissão por doação de bem imóvel por pessoa jurídica de direito público, empresa pública ou sociedade de economia mista em decorrência de calamidade pública.” (AC)
 
 III – o inciso III ao art. 177:
+
+“Art. 177. Ficam sujeitos às multas de:
+
+(...)
 
 III – 100% (cem por cento) do valor do imposto devido, no caso de ação fiscal, observadas as seguintes reduções:
 
@@ -70,6 +78,10 @@ I – 4,0 (quatro por cento) nas transmissões causa mortis; e
 II – 2,0 (dois por cento) nas transmissões por doação.” (NR)
 
 II – o inciso II do caput e o § 1º, ambos do art. 177:
+
+“Art. 177. Ficam sujeitos às multas de:
+
+(...)
 
 II – 0,33% (trinta e três centésimos por cento) por dia de atraso, limitado a 20% (vinte por cento) do imposto devido, quem o recolher espontaneamente após os prazos estabelecidos na legislação.
 
