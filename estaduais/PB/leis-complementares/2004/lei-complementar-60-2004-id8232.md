@@ -1,27 +1,22 @@
 ---
-titulo: "Lei Complementar nº 60, de 26 de maio de 2004"
+titulo: "Lei Complementar nº 60, de 03 de maio de 2004"
 uf: "PB"
 tipo: "Lei Complementar"
 numero: "60"
-data: 2004-05-26
+data: 2004-05-03
 ementa: "MODIFICA E ACRESCENTA DISPOSITIVOS A LEI DE ORGANIZAÇÃO JURÍDICA DO ESTADO E DÁ OUTRAS PROVIDÊNCIAS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.pb.leg.br/norma/8232"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2004/8232/8232_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "A fonte dá a data 2004-05-26; a epígrafe e o fecho do texto dão 2004-05-03. O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
-# Lei Complementar nº 60, de 26 de maio de 2004
+# Lei Complementar nº 60, de 03 de maio de 2004
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO DIARIO OflCIAL NESTA DATA
-
-LEICOMPLEMENTARN9 60 \*
-
-' DE 03 DE MAIO EM= a 'f 1 o L I Cau Civil do Gover~
-
-DE2004 cf/
+LEI COMPLEMENTAR Nº 60, DE 03 DE MAIO DE 2004.
 
 Modifica e acrescenta dispositivos à Lei de Organi7.ação Judiciária do Estado e dá outras providências.
 

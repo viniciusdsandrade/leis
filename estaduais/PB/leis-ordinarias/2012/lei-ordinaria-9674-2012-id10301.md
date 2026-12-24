@@ -10,16 +10,15 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/10301"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2012/10301/10301_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 9.674, de 18 de abril de 2012
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-'d fins que esta Ce rtifico ' para osI'devI ~..os,.. no'O O E -.
+LEI Nº 9.674, DE 18 DE ABRIL DE 2012.
 
-LEI foi pub ,cau~ j~ J 0.-L@/:J Nesta Data, -" /' ,.- . \_-: 7] C:J\ 'Y-.A L/' (7' -' 0\_ . -;/J. Registro de Atos e Gerência ExecutIVa ~~1I do Governador ESTADO DA PARAiBA LegiSlação da Casa ASSEMBLEIA LEGISLAnv.4. CIIM de EpiI4cW P \_
-
-LEIN" 9.674 ,DElsDEABRILDE 2012 AUTORIA: PODER EXECUTIVO
+AUTORIA: PODER EXECUTIVO
 
 Define reajuste no subsídio dos Defensores Públicos do Estado da Paraíba e dá outras providências.
 

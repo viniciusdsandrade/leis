@@ -10,18 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/9056"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2008/9056/9056_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.634, de 07 de agosto de 2008
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, \_que esta
-
-LEI !oi rublicada~OE. nesta Data
-
-~~0 5~.s.~-- Gerf~nr•..1 E:·,e:::iJll/2 ('lf" R~gi I '>de Atos e Li'c.r-;laçt\0 du C as;! Ci Jil do Governador
-
-LEI No 8 . 634 ,DE 07 DE AGOS'T'O DE 2008
+LEI Nº 8.634, DE 07 DE AGOSTO DE 2008.
 
 Institui o Plano de Cargos, Carreira e Remuneração do Grupo Ocupacional Outras Atividades de Nível Superior, ANS - 900, criado pela Lei no 4.021, de 30 de novembro de 1978, e define normas para sua consolidação.
 

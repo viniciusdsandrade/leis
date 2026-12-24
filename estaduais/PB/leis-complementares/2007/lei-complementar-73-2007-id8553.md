@@ -10,14 +10,13 @@ publicacao: ""
 fonte: "https://sapl.al.pb.leg.br/norma/8553"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2007/8553/8553_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Complementar nº 73, de 16 de março de 2007
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-'PUBLICADO NO DIÃRIO OACIAL NESTA DATA EM:... Á.'/.\_/ . . tJ..3..../.~ Casa Civil êfõ Gover'lt>~
-
--LEI COMPLEMENTAR Nº -73 , DE l6 DE MARço DE 2007
+LEI COMPLEMENTAR Nº 73, DE 16 DE MARÇO DE 2007.
 
 Acrescenta e modifica dispositivos da
 

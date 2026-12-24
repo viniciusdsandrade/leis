@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO DIARlü Of Q(lNESTAOATA EM, ()/ô / \ {) /~ o- GABINETE CIVIL DO GOV!'RNA~
-
-LEINº 7.835 \* ESTADO DA PARAíBA
-
-'DE 27 DE OUTUBRO DE2005
+LEI Nº 7.835, DE 27 DE OUTUBRO DE 2005.
 
 Reconhece de Utilidade Pública a Associação dos Trabalhadores Rurais da Fazenda Campos, no Município de Salgado de São Félix, e dá outras providências.
 

@@ -10,18 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/8545"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2007/8545/8545_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.182, de 07 de fevereiro de 2007
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO OIARIO OFICIAl. NESTA DÁTA
-
-• ESTADO DA PARAÍBA EJk./2.L ().ç\_ I Q!{\_ Casa Civil do Governador
-
-7!-
-
-LEI N° 8.182 ,DE 01 DE FEVEREIRO DE2007
+LEI Nº 8.182, DE 07 DE FEVEREIRO DE 2007.
 
 Insere o Encontro da Família Católica I CRESCER, no calendário de eventos da Paraíba.
 

@@ -10,14 +10,13 @@ publicacao: "DIARIO OFICIAL"
 fonte: "https://sapl.al.pb.leg.br/norma/7580"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2005/7580/7580_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 7.720, de 27 de abril de 2005
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO DIARlO OFICIAL .~ . NESTA DATA bit~ l.t11,;,.'..;..·:'· Em, GR1\_d\_\_1 OJ~ :,ti.~L GABINETE CIVIL DO GOVERNADOR! ESTADO OA PARAÍBA .-\SSEMBLJ::IA LEGISLATIVA Casa de Epitácio Pessoa
-
-7. 720 , DE 27 DE abril DE 2005
+LEI Nº 7.720, DE 27 DE ABRIL DE 2005.
 
 Institui a Secretaria de Planejamento e Gestão - SEPLAG e dá outras providências.
 

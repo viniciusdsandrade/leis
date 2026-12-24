@@ -10,14 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/7979"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2005/7979/7979_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 7.831, de 27 de outubro de 2005
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO DIÁRIO OFICIAL A a NESTA DATA Q, EM.~1 \O 105 GABINETE CIVIL DO GOVE~
-
-LEI Nº 1. 831 \* ESTADO DA PARAÍBA ,DE 21 DE OUTUBRO DE2005
+LEI Nº 7.831, DE 27 DE OUTUBRO DE 2005.
 
 Inclui, no Calendário Turístico do Estado da Paraiba, a Festa de Setembro ou de Nossa Senhora da Guia, Padroeira da cidade de Patos.
 

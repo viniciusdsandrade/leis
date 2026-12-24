@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO DIA RIO OACIp,L NESTA DATA . ~~' .; ~ --wr .. '. • .ji-:' -~ fj ..o.4. 0.6..\_ EM:.. .. .J :~...~/r' ...;:. . :. . ., Cósf("Civll do Govornador
-
-ESTADO DA PARAÍBA
-
-LEI N° 7.986 ,DE 18 DE ABRIL DE 2006
+LEI Nº 7.986, DE 18 DE ABRIL DE 2006.
 
 Institui o "Dia dos Grupos de Dança Folclórica" no âmbito do Estado da Paraíba e dá outras providências.
 
