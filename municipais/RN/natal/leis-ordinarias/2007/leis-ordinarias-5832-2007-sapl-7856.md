@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/7856"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2007/7856/lei05832-07.pdf"
 sha256_fonte: "048f9688ffa7ccc329af4d24b79118397db6b353a2354da2ab65995740f3109c"
-sha256_texto: "5cc2ed0c0a11a9b9df59b3279d8ea74ce6710d0be76ec456c2c7f92cb8b0840b"
+sha256_texto: "91fdf20b1a7c6e71791c7b8acb8b57a8699004037d2a8a1ac4385ebdb9afebf4"
 baixado_em: "2026-12-22"
 ---
 
@@ -52,9 +52,7 @@ II - Serviço de Terapia: reabilitação e medicina física e fisioterapia;
 
 III - Centro de Especialidades Odontológicas;
 
-IV - Consultas Especializadas: mastologia, cardiologia, cirurgia geral, oftalmologia, ortopedia, psiquiatria, pré-anestésica, alergia e imunologia, angiologia, cirurgia de cabeça e pescoço, cirurgia pediátrica,
-
-cirurgia plástica, cirurgia torácica, cirurgia vascular, dermatologia, endocrinologia e metabologia, fisiatria, gastroenterologia, genética clinica, geriatria, hematologia, homeopatia, infectologia, medicina do trabalho, nefrologia, neurocirurgia, neurologia, oncologia sem quimioterapia, otorrinolaringologia, pneumologia, proctologia, reumatologia, tisiologia, urologia, medicina em acupuntura, hanseníase, e outras especialidades definidas em conformidade com a Política Nacional de Saúde;
+IV - Consultas Especializadas: mastologia, cardiologia, cirurgia geral, oftalmologia, ortopedia, psiquiatria, pré-anestésica, alergia e imunologia, angiologia, cirurgia de cabeça e pescoço, cirurgia pediátrica, cirurgia plástica, cirurgia torácica, cirurgia vascular, dermatologia, endocrinologia e metabologia, fisiatria, gastroenterologia, genética clinica, geriatria, hematologia, homeopatia, infectologia, medicina do trabalho, nefrologia, neurocirurgia, neurologia, oncologia sem quimioterapia, otorrinolaringologia, pneumologia, proctologia, reumatologia, tisiologia, urologia, medicina em acupuntura, hanseníase, e outras especialidades definidas em conformidade com a Política Nacional de Saúde;
 
 V - Ambulatório de Prevenção e Tratamento de Tabagismo, Alcoolismo e outras Drogadições;
 

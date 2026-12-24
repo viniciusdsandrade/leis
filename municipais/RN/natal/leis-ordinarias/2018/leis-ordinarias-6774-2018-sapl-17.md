@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/17"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2018/17/lei_no_6774.18.pdf"
 sha256_fonte: "8ca4b6427c689ba10b613e833821d30b2d4f3bd7cfc5dfee9a6bcc241977cceb"
-sha256_texto: "7fe0cb2e01eebf22da9289b513b952e6c8dbb8d3f0c2c0ca583880146bc8fcb9"
+sha256_texto: "263f12c306ded63264544d59a0e7fd3dabe63f6286a8317f0b801eb4493424bf"
 baixado_em: "2026-12-22"
 ---
 
@@ -52,9 +52,7 @@ III - às multas de trânsito aplicadas pela STTU.
 
 **§ 4º** - Apenas serão objeto do parcelamento os débitos previamente registrados pelo órgão responsável por sua exigibilidade no sistema informatizado da Secretaria Municipal de Tributação.
 
-**Art. 3º** - Somente produzirão efeitos os pedidos de parcelamentos formulados com o
-
-correspondente pagamento tempestivo da primeira parcela.
+**Art. 3º** - Somente produzirão efeitos os pedidos de parcelamentos formulados com o correspondente pagamento tempestivo da primeira parcela.
 
 #### CAPÍTULO III DA CONSOLIDAÇÃO
 

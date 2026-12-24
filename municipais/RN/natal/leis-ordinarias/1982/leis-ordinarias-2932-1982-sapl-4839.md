@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/4839"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1982/4839/lei02932-82.pdf"
 sha256_fonte: "5cd0531f591225f29bbd28ef930d44942f70d06b25bc89f85c4f8527fb71b7a7"
-sha256_texto: "92fbb13c4e48fff9010c7b9c266024fd5d84e6b06fd754a4d40de0042ed8dac1"
+sha256_texto: "e9b59d85c18e62e7f52672a8156dd4b11c8f1f7d6822b4972f97fec384b78873"
 baixado_em: "2026-12-22"
 ---
 
@@ -48,9 +48,7 @@ III- JOÃO GOMES RODRIGUES, o terreno situado no bairro de Mae Luiza, com os seg
 
 NORTE- Terreno Foreiro Municipal c/ 13,00m mais........20,00m SUL- Terreno Foreiro Municipal.......................c/ 33,00m LESTE- Rua Florestal.................................c/ 6,20m OESTE- Terreno Foreiro Municipal.....................c/ 6,50m
 
-IV- MARIA NAZARÉ DO NASCIMENTO, o terreno situado no bairro de Mãe Luiza, com os seguintes
-
-limites e dimensões:
+IV- MARIA NAZARÉ DO NASCIMENTO, o terreno situado no bairro de Mãe Luiza, com os seguintes limites e dimensões:
 
 Àrea 81,20m2
 

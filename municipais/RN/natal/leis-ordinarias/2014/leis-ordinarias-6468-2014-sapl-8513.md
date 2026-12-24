@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/8513"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2014/8513/lei06468-14.pdf"
 sha256_fonte: "4e2066f807163f69f22ab427cfbad0d4fd4cd238001266e630302e25d9640ca6"
-sha256_texto: "908c1fe93644d3d6d2160e47b44bb0fbc951c1e488deb0e7b2aebe46d8c3855f"
+sha256_texto: "ca21d6e94fd9fb2656383d7d90389a75c195e081013c500b954c50342776138e"
 baixado_em: "2026-12-22"
 ---
 
@@ -46,9 +46,7 @@ III - Identidade, CPF (para maiores de 18 anos), local de trabalho, endereço e 
 
 **Art. 4º** - Cada escola da rede pública municipal de ensino, deverá encaminhar, no início de cada ano letivo à Secretaria Municipal de Mobilidade Urbana a relação completa dos estudantes regularmente matriculados e cadastrados no SCGE, para fins de recebimento do Cartão de Gratuidade Estudantil.
 
-**§1º** - As unidades de ensino da rede municipal que mantenham curso anual devem encaminhar à Secretaria Municipal de Mobilidade Urbana ao final de cada semestre letivo a relação atualizada de
-
-alunos, desconsideradas as transferências, as evasões e os abandonos;
+**§1º** - As unidades de ensino da rede municipal que mantenham curso anual devem encaminhar à Secretaria Municipal de Mobilidade Urbana ao final de cada semestre letivo a relação atualizada de alunos, desconsideradas as transferências, as evasões e os abandonos;
 
 **§2º** - As unidades de ensino da rede municipal que mantenham cursos semestrais devem encaminhar à Secretaria Municipal de Mobilidade Urbana ao final de cada trimestre letivo a relação atualizada de alunos, desconsideradas as transferências, as evasões e os abandonos;
 

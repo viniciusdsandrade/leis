@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/6681"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1996/6681/lei04749-96.pdf"
 sha256_fonte: "eed38ad67677fce87e0a825943d0d3f947624f4fffc99e3aae40735cff48b131"
-sha256_texto: "256f4c30df8f7cae113d318ab5cc9ff41131bcf4ae7eb9b9d7e0c1a95fb60305"
+sha256_texto: "6a6ea5d1f64a2f6ee29d0eb0e82e65e2afeff56c270aa68eba25c1f8082e0ec7"
 baixado_em: "2026-12-22"
 ---
 
@@ -68,9 +68,7 @@ XIII - Representante do Sindicato dos Economistas do Rio Grande do Norte;
 
 XIV - Representante do Sindicato dos Bancários do Rio Grande do Norte;
 
-XV - Representante do Sindicato dos Trabalhadores na Indústria da Construção Civil do Rio Grande
-
-do Norte".
+XV - Representante do Sindicato dos Trabalhadores na Indústria da Construção Civil do Rio Grande do Norte".
 
 **Art. 2°** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 

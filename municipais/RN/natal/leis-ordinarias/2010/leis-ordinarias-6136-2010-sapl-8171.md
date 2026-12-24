@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/8171"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2010/8171/lei06136-10.pdf"
 sha256_fonte: "46f64b938ce9df5292294bb0a43c691b33f6d7ff5b077b62ff88944a430b07d3"
-sha256_texto: "8aaf9faf4b7c1a8d1c937cd3d63c6d02a741c602fa6ca40ebf3ff63d9d89dabd"
+sha256_texto: "8623daecc4e363da1ed350bc72974967bea5cd2d954005af9d5bb324181dcd0d"
 baixado_em: "2026-12-22"
 numero_no_cadastro: "6135"
 observacao_numero: "Número da epígrafe e do nome do arquivo no SAPL; a ficha traz 6135. A Lei 6207/2011 cita as diretrizes orçamentárias de 2011 como Lei 6.136, de 04 de agosto de 2010; a ficha da 6.136 tem a ementa e a data de outra lei."
@@ -284,9 +284,7 @@ Parágrafo Único - Sem prejuízo da observância das condições estabelecidas 
 
 **Art. 32** - As entidades privadas beneficiadas com recursos públicos a qualquer título submeter-se-ão à fiscalização do poder concedente com a finalidade de verificar o cumprimento de metas e objetivos para os quais receberam os recursos.
 
-Parágrafo Único - É vedada a transferência de recursos públicos a entidades privadas que estejam com
-
-prestações de contas irregulares ou inadimplentes com o município do Natal. .
+Parágrafo Único - É vedada a transferência de recursos públicos a entidades privadas que estejam com prestações de contas irregulares ou inadimplentes com o município do Natal. .
 
 #### CAPÍTULO VI DAS DIRETRIZES ESPE CÍFICAS DO ORÇAMENTO DE INVESTIMENTO
 

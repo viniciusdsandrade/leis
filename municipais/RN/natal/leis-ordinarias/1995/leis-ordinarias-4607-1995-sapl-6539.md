@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/6539"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1995/6539/lei04607-95.pdf"
 sha256_fonte: "a5182f3d03c0c65b914d33cd6d89d8568575bb9bb911a47ae7c64be61b5e7d21"
-sha256_texto: "ea2dedd4e2ca360afe22c13b3e931f5972f0580e7cb09fc4e5afeae14b34333d"
+sha256_texto: "639398e9fe1b2dfbc5768a51dab58e21d1819a9873ab276fec9286e1ea816b7b"
 baixado_em: "2026-12-22"
 ---
 
@@ -50,9 +50,7 @@ Parágrafo Único - Para manter a homogeneidade dos órgãos jurídicos estadual
 
 **Art. 6°** - Competirá à SEMAP rever a lotação dos Assessores Jurídicos Municipais, relotando-os de acordo com as necessidades das diversas unidades administrativas da Prefeitura, sem prejuízo da vinculação técnica e normativa à Procuradoria Geral do Município, nos termos do art. 64, da Lei Orgânica do Município.
 
-**Art. 7°** - Caberá à SEMAP, a adoção das providências necessárias à execução da presente Lei, inclusive a competência para enquadrar na nova situação funcional, somente os Assessores Jurídicos
-
-quando no exercício de suas atividades no âmbito do Serviço Público Municipal, Estadual e Federal.
+**Art. 7°** - Caberá à SEMAP, a adoção das providências necessárias à execução da presente Lei, inclusive a competência para enquadrar na nova situação funcional, somente os Assessores Jurídicos quando no exercício de suas atividades no âmbito do Serviço Público Municipal, Estadual e Federal.
 
 **Art. 8°** - As despesas decorrentes da execução da presente Lei, correrão à conta do Orçamento Geral do Município para o corrente exercício.
 

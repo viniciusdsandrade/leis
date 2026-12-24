@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/8334"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2011/8334/lei06298-11.pdf"
 sha256_fonte: "72568a4b4a6d49d1270990f12f0a8ae7a741f07be37e80e4aa859bf0c25ee622"
-sha256_texto: "4915229e7ee18267277c60efc427ece80c66c084c8e925b8c2bee5e31f450df3"
+sha256_texto: "9132a4dab99c89717ec1eb9250783efd6846129a91e124fefb50091967c34b43"
 baixado_em: "2026-12-22"
 ---
 
@@ -48,9 +48,7 @@ II - cumprir todas as normas aplicáveis para o processamento do material reutil
 
 III - ter local apropriado para acondicionar e processar a matéria-prima, ou seja, o entulho.
 
-**Art. 5º** - Fica estabelecido que o Município, a fim de incentivar o uso de materiais reciclados, deve, a partir da sanção desta Lei, constituir suas obras com pelo menos 20% (vinte por cento) de material reciclado. Estendendo essa obrigação a empresas terceirizadas, que por ventura,
-
-empreendam obras em parceria com o Município ou a seu serviço.
+**Art. 5º** - Fica estabelecido que o Município, a fim de incentivar o uso de materiais reciclados, deve, a partir da sanção desta Lei, constituir suas obras com pelo menos 20% (vinte por cento) de material reciclado. Estendendo essa obrigação a empresas terceirizadas, que por ventura, empreendam obras em parceria com o Município ou a seu serviço.
 
 **Art. 6º** - As empresas geradoras de entulho, a exemplo do Município, como forma de compensação ambiental, devem, a partir da sanção desta Lei, constituir suas obras de pelo menos 20% (vinte por cento) de material reciclado.
 

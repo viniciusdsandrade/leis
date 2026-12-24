@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/3469"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1967/3469/lei01693-67.pdf"
 sha256_fonte: "ba165372c631d5e6e2a49fc603ce7d8ffd5802d56ae16416d7b601b67a674b47"
-sha256_texto: "87c24759e5bdd9c6b033421cc0c6d8519e81082a79ca5b8f31be1c6fc0469ee0"
+sha256_texto: "d56980bdedb87a4fc64f7a2921141e1227a2de2aa8c0f0f241e7c5f64ac26622"
 baixado_em: "2026-12-22"
 data_no_cadastro: "1967-11-25"
 observacao_data: "Data do fecho do Prefeito no texto integral; a ficha do SAPL traz a da publicação."
@@ -91,9 +91,7 @@ Art. 2o.- Constitui recurso para abertura do crédito suplementar de que trata o
 
 105.209,61
 
-Art. 3o.- Esta Lei entrará em vigor na data de sua Públicaação, revogadas as
-
-disposições em contrário.
+Art. 3o.- Esta Lei entrará em vigor na data de sua Públicaação, revogadas as disposições em contrário.
 
 Prefeitura Municipal de Natal, em 24 de Novembro de 1967.
 

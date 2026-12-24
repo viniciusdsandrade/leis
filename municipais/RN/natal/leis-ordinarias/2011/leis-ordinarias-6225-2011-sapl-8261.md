@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/8261"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2011/8261/lei06225-11.pdf"
 sha256_fonte: "17216b1fe05370d1f5d3a86fba128e44cd3e1027ec31efe69fcb5e25d0a4ed6d"
-sha256_texto: "3286993461e2bced6ed9d23703d151c8a9c339f97699c08e3cf47df9a0521265"
+sha256_texto: "d42df182b17243489d809cd6c9c3e78871111cb2e803b00339656269d26781d3"
 baixado_em: "2026-12-22"
 ---
 
@@ -70,9 +70,7 @@ d) Inclusão da mensagem incentivadora da proteção ambiental;
 
 e) Informações a respeito de proibições aplicáveis ao local, inclusive de visitação pública, se for o caso.
 
-Parágrafo Único - É de responsabilidade da Secretaria Municipal do Meio Ambiente a
-
-elaboração e implantação do projeto de sinalização para as unidades de conservação sob sua responsabilidade.
+Parágrafo Único - É de responsabilidade da Secretaria Municipal do Meio Ambiente a elaboração e implantação do projeto de sinalização para as unidades de conservação sob sua responsabilidade.
 
 **Art. 3º** - Ao Poder Executivo caberá expedir as normas regulamentares desta Lei, bem como providenciar o que for necessário ao seu cumprimento.
 

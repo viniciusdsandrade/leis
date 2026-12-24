@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/5963"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1991/5963/lei04041-91.pdf"
 sha256_fonte: "b203d95cb7db123e2e5f4060a94b385b8806a795c373b390184f6e2162d055d3"
-sha256_texto: "97879b3640bce122c952707e4cf2bb06bb89e5e20be7e35c727103e014bbe760"
+sha256_texto: "740bdac01076085b07944392c3a61bd1f65f336ebc6e0de1e94af9e8becca5b4"
 baixado_em: "2026-12-22"
 ---
 
@@ -80,9 +80,7 @@ Parágrafo Único - Nenhuma medida será adotada em relação ao contingenciamen
 
 #### CAPÍTULO V Da Odontologia Sanitária
 
-**Art. 12** - A Secretaria Municipal de Saúde participará, conforme os meios disponíveis e as
-
-peculiaridades locais, das atividades em que integrem as funções de promoção, de proteção da saúde oral da coletividade, especialmente na idade escolar.
+**Art. 12** - A Secretaria Municipal de Saúde participará, conforme os meios disponíveis e as peculiaridades locais, das atividades em que integrem as funções de promoção, de proteção da saúde oral da coletividade, especialmente na idade escolar.
 
 ### TÍTULO II Das Doenças Transmissíveis
 
@@ -128,9 +126,7 @@ j) assistência médico-hospitalar.
 
 **Art. 19** - O isolamento e a quarentena serão sempre motivo justificativo de faltas ao trabalho ou a estabelecimentos de ensino, cabendo à autoridade sanitária a emissão de documentos comprobatórios da medida adotada.
 
-**Art. 20** - A autoridade sanitária deverá adotar medidas de vigilância sanitária, por intervalo de tempo igual ao período máximo de incubação da doença, sobre os seus portadores, e indivíduos
-
-procedentes de áreas onde a doença existe em caráter endêmico ou epidêmico.
+**Art. 20** - A autoridade sanitária deverá adotar medidas de vigilância sanitária, por intervalo de tempo igual ao período máximo de incubação da doença, sobre os seus portadores, e indivíduos procedentes de áreas onde a doença existe em caráter endêmico ou epidêmico.
 
 Parágrafo Único - As doenças transmissíveis que impliquem na aplicação das medidas referidas no corpo deste artigo, constarão de Normas Técnicas Especiais emitidas, periodicamente, pelo Ministério da Saúde.
 
@@ -170,9 +166,7 @@ e) criação de mecanismos de tratamento e utilização adequada de informaçõe
 
 **Art. 31** - É dever de todo cidadão comunicar à autoridade sanitária local a ocorrência de caso de doença transmissível, comprovada ou presumível.
 
-**Art. 32** - São obrigados a fazer notificação a autoridade sanitária, os médicos e outros
-
-profissionais de saúde no exercício da profissão, os responsáveis por organizações e estabelecimentos públicos e particulares de saúde, ensino e trabalho e os responsáveis por habitações coletivas.
+**Art. 32** - São obrigados a fazer notificação a autoridade sanitária, os médicos e outros profissionais de saúde no exercício da profissão, os responsáveis por organizações e estabelecimentos públicos e particulares de saúde, ensino e trabalho e os responsáveis por habitações coletivas.
 
 **Art. 33** - Notificado um caso de doença transmissível ou observada, de qualquer modo, a necessidade de uma investigação epidemiológica, compete à autoridade a adoção das medidas adequadas.
 
@@ -202,9 +196,7 @@ Parágrafo Único - Nos óbitos por doenças constantes nas Normas Técnicas Esp
 
 **Art. 42** - A notificação compulsória de casos de doenças tem caráter confidencial, e obriga nesse sentido ao pessoal do serviço de saúde que delas tenham conhecimento, e às entidades notificantes.
 
-Parágrafo Único - É proibida a divulgação da identidade do paciente portador de doença de notificação compulsória, fora do âmbito médico-sanitário, exceto quando se verifiquem circunstâncias excepcionais de grande risco para a comunidade, conforme juízo da autoridade sanitária e com prévio
-
-conhecimento do doente ou seu representante.
+Parágrafo Único - É proibida a divulgação da identidade do paciente portador de doença de notificação compulsória, fora do âmbito médico-sanitário, exceto quando se verifiquem circunstâncias excepcionais de grande risco para a comunidade, conforme juízo da autoridade sanitária e com prévio conhecimento do doente ou seu representante.
 
 #### CAPÍTULO III Das Vacinações Obrigatórias
 
@@ -244,9 +236,7 @@ Parágrafo Único - Rejeitar-se-á doação de sangue de doador cujo estado de s
 
 Parágrafo Único - Para efeito deste artigo, considera-se água contaminada a que contenha elementos em concentração nociva à saúde humana, tais como organismos patogênicos, substâncias tóxicas ou radioativas.
 
-**Art. 53** - A autoridade sanitária poderá determinar outras medidas sobre saneamento do meio para assegurar proteção à saúde, prevenindo a disseminação de doenças transmissíveis e incomodo a
-
-terceiros.
+**Art. 53** - A autoridade sanitária poderá determinar outras medidas sobre saneamento do meio para assegurar proteção à saúde, prevenindo a disseminação de doenças transmissíveis e incomodo a terceiros.
 
 **Art. 54** - O sepultamento de cadáveres de pessoas e animais vitimados por doenças transmissíveis, somente poderá ser feito com observância das medidas e cautelas determinadas pela autoridade sanitária.
 
@@ -290,9 +280,7 @@ Parágrafo Único - Ficam adotadas as definições constantes da Legislação Fe
 
 **Art. 60** - À autoridade sanitária competente da Coordenadoria de Vigilância Sanitária da Secretaria Municipal de Saúde, cabe licenciar e fiscalizar a produção, manipulação, armazenamento, distribuição e a dispensação de drogas, produtos químico-farmacêuticos, plantas medicinais, preparação oficinais ou magistrais, especialidades farmacêuticas, antissépticos, desinfetantes, inseticidas, raticidas, produtos biológicos, produtos dietéticos, de higiene, de toucador e de quaisquer outros que interessem à saúde pública.
 
-**Art. 61** - No desempenho da ação fiscalizadora, a autoridade sanitária competente exercerá o
-
-controle e a fiscalização dos estabelecimentos em que se produzem, manipulem, armazenem e dispensem a final e a qualquer título, os produtos e substâncias citados no artigo anterior, podendo colher amostras para análises, realizar apreensão daqueles que não satisfizerem as exigências regulamentares de segurança, eficácia, qualidade e iniquidade, ou forem utilizados inadequadamente ou dispensados ilegalmente, como também, poderá interditar e inutilizar aqueles comprovantes por risco ou causar danos à saúde da população.
+**Art. 61** - No desempenho da ação fiscalizadora, a autoridade sanitária competente exercerá o controle e a fiscalização dos estabelecimentos em que se produzem, manipulem, armazenem e dispensem a final e a qualquer título, os produtos e substâncias citados no artigo anterior, podendo colher amostras para análises, realizar apreensão daqueles que não satisfizerem as exigências regulamentares de segurança, eficácia, qualidade e iniquidade, ou forem utilizados inadequadamente ou dispensados ilegalmente, como também, poderá interditar e inutilizar aqueles comprovantes por risco ou causar danos à saúde da população.
 
 Art 62 - De igual modo fiscalizará os dizeres dos rótulos, bulas, prospectos de quaisquer drogas, produtos ou preparações farmacêuticas, de especialidades farmacêuticas, saneantes domissanitários, produtos para uso odontológico, toucador e outros congêneres, bem como os de propaganda, qualquer que seja o meio de divulgação.
 
@@ -378,9 +366,7 @@ Parágrafo Único - Ficam adotadas as definições constantes na Legislação Fe
 
 **Art. 76** - A Secretaria Municipal de Saúde participará da aprovação de projetos de loteamento de terrenos com o fim de extensão ou formação de núcleos urbanos, com vistas a preservar os requisitos higiênico-sanitários indispensáveis à proteção da saúde e do bem-estar individual e coletivo.
 
-Parágrafo Único - É vedado o parcelamento do solo em terrenos que tenham sido aterrados com
-
-material nocivo a saúde, sem que tenham sido saneados e em áreas de preservação ecológica ou naquelas onde a poluição impeça condições sanitárias suportáveis, até a sua correção.
+Parágrafo Único - É vedado o parcelamento do solo em terrenos que tenham sido aterrados com material nocivo a saúde, sem que tenham sido saneados e em áreas de preservação ecológica ou naquelas onde a poluição impeça condições sanitárias suportáveis, até a sua correção.
 
 **Art. 77** - A autoridade sanitária municipal no exercício de suas atribuições regulares, nos limites de sua jurisdição territorial, no que respeita aos aspectos sanitários e da poluição ambiental, prejudiciais à saúde, observará e fará observar as Leis Federais, Estaduais e Municipais, aplicáveis, em especial àquelas sobre o parcelamento do solo urbano, sobre a Política Nacional do Meio Ambiente, e saneamento básico.
 
@@ -506,9 +492,7 @@ III- conduzir, sem precauções devidas, quaisquer materiais que possam comprome
 
 IV- promover a retirada de materiais ou entulhos provenientes de construção ou demolição de prédios sem o uso de instrumentos adequados que evitem a queda dos referidos materiais nos logradouros ou nas vias públicas;
 
-V- lançar nas vias públicas, nos terrenos sem edificação, várzeas, valas, bacias, bueiros, sarjetas, lixo de qualquer origem, entulhos, cadáveres de animais, fragmentos pontiagudos ou qualquer outro material que possa ocasionar danos à saúde da população ou prejudicar a estética da cidade, bem como, queimar dentro do perímetro urbano qualquer substância que possa contaminar ou corromper a
-
-atmosfera.
+V- lançar nas vias públicas, nos terrenos sem edificação, várzeas, valas, bacias, bueiros, sarjetas, lixo de qualquer origem, entulhos, cadáveres de animais, fragmentos pontiagudos ou qualquer outro material que possa ocasionar danos à saúde da população ou prejudicar a estética da cidade, bem como, queimar dentro do perímetro urbano qualquer substância que possa contaminar ou corromper a atmosfera.
 
 #### CAPÍTULO IV Dos Abrigos Destinados a Animais
 

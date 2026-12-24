@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/6022"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1992/6022/lei04100-92.pdf"
 sha256_fonte: "348ec5837c0bb81ea29e3d42d736f7e35d50d98674ab2224d15924ca1f4bacbf"
-sha256_texto: "247a38821507d34a754646da1db59c12a28fcf542aabfa6154f6e9fab19445a4"
+sha256_texto: "d3d992151f8d6feca017c41fccc4eb8898a12e1141df8e400c69f1cdcf77129a"
 baixado_em: "2026-12-22"
 ---
 
@@ -222,9 +222,7 @@ IV- identificará, implantará e administrará unidades de conservação e outra
 
 V- coordenará, em consonância com as atribuições de outros órgãos e entidades da administração local, estadual e federal, um programa de gerenciamento do patrimônio genético visando preservar a sua diversidade e integridade e fiscalizar as entidades dedicadas a pesquisa e manipulação de material genético;
 
-VI- estabelecerá diretrizes específicas para a proteção dos mananciais e participara da
-
-elaboração de planos de ocupação de áreas de drenagem de bacias hidrográficas:
+VI- estabelecerá diretrizes específicas para a proteção dos mananciais e participara da elaboração de planos de ocupação de áreas de drenagem de bacias hidrográficas:
 
 VII- participará do macrozoneamento do Município e de outras atividades de uso e ocupação do solo;
 
@@ -264,9 +262,7 @@ Art. 15- Ficam sob o controle do IPLANAT as atividades industriais, comerciais, 
 
 Parágrafo Único- Serão objetos de regulamentação especial as atividades de uso, manipulação, transporte, guarda e disposição final de material radioativo e irradiado, observada a legislação federal.
 
-Art. 16- Os estabelecimentos a todos os responsáveis pelas atividades efetivas ou potencialmente poluidoras são obrigados a implantar sistemas de tratamento de efluentes e a
-
-promover todas as demais medidas necessárias para prevenir ou corrigir os inconvenientes e danos decorrentes da poluição.
+Art. 16- Os estabelecimentos a todos os responsáveis pelas atividades efetivas ou potencialmente poluidoras são obrigados a implantar sistemas de tratamento de efluentes e a promover todas as demais medidas necessárias para prevenir ou corrigir os inconvenientes e danos decorrentes da poluição.
 
 #### CAPÍTULO III Do Saneamento Básico e Domiciliar
 
@@ -298,9 +294,7 @@ Parágrafo Único- Fica sujeito à aprovação do CONPLAM a instalação da rede
 
 Art. 25- É obrigatória a existência de instalações sanitárias adequadas nas edificações e a sua ligação à rede pública coletora.
 
-Parágrafo Único- Quando não existir rede coletora de esgotos, as medidas adequadas ficam
-
-sujeitas à aprovação do IPLANAT sem prejuízo de outros órgãos, que fiscalizará a sua execução e manutenção, sendo vedado o lançamento de esgotos "in natura" a céu aberto ou na rede de águas pluviais.
+Parágrafo Único- Quando não existir rede coletora de esgotos, as medidas adequadas ficam sujeitas à aprovação do IPLANAT sem prejuízo de outros órgãos, que fiscalizará a sua execução e manutenção, sendo vedado o lançamento de esgotos "in natura" a céu aberto ou na rede de águas pluviais.
 
 ##### SEÇÃO IV Dos Esgotos Industriais
 
@@ -388,9 +382,7 @@ Art. 40- Para os efeitos deste Código. entende-se por paisagem o entorno geogr�
 
 Art. 41- O CONPLAM estabelecerá as proibições ou limitações de caráter geral quanto ao uso ou à atividade de construção nas áreas do território municipal que possuam notável valor paisagístico.
 
-Art. 42- As áreas do território municipal constituídas por elementos paisagísticos de elevado valor
-
-cientifico, histórico, arqueológico ou cultural fazem parte do patrimônio histórico Municipal.
+Art. 42- As áreas do território municipal constituídas por elementos paisagísticos de elevado valor cientifico, histórico, arqueológico ou cultural fazem parte do patrimônio histórico Municipal.
 
 Art. 43- As construções que se realizarem nas áreas do território municipal com relevante valor paisagístico, terão que harmonizar-se obrigatoriamente em sua concepção e desenho, com o valor estético da área circundante.
 
@@ -434,9 +426,7 @@ III- manutenção da higiene e balneabilidade das praias:
 
 IV- incentivo ao turismo ecológico em parques, bosques e unidade da conservação no território municipal.
 
-Art. 52- O Poder Público Municipal criará áreas especiais de interesse turístico e fomentará a
-
-implantação de seus equipamentos urbanísticos.
+Art. 52- O Poder Público Municipal criará áreas especiais de interesse turístico e fomentará a implantação de seus equipamentos urbanísticos.
 
 Parágrafo Único- As áreas Especiais de Interesse Turístico, criadas por Lei Municipal, são destinadas a:
 
@@ -490,9 +480,7 @@ VI- as áreas que abriguem exemplares raros, ameaçados de extinção ou insufic
 
 VII- estuários do Rio Potengi, vertentes dos rios Pitimbu e Doce, cordões dunares de Capim Macio, de Pitimbu, da Cidade da Esperança, de Guarapes, da Redinha e da Praia do Forte;
 
-VIII- aqueles assim declaradas por lei ou ato do Poder Público Federal, Estadual ou Municipal,
-
-ou ainda, de seus órgãos ambientais especializados.
+VIII- aqueles assim declaradas por lei ou ato do Poder Público Federal, Estadual ou Municipal, ou ainda, de seus órgãos ambientais especializados.
 
 Parágrafo Único- O Município procederá, no prazo até 360 dias ao levantamento territorial e ambiental das áreas de preservação permanente relacionadas no inciso VIII deste artigo, indicando com sinais visíveis os seus limites.
 
@@ -596,9 +584,7 @@ II- as artificiais, entre as quais se encontram:
 
 a) as fixas, incluindo fábricas ou oficinas em geral, instalações nucleares, termoeléctricas, refinarias de petróleo, fabricas de cimento, de fertilizantes, fundição de ferro e aço, siderúrgicas, incineradores industriais, comerciais, domésticos e do serviço público e qualquer fonte análoga às anteriores;
 
-b) os móveis, como geradores de energia elétrica quando não fixados ao solo, máquinas de
-
-fabricar concreto, automóveis, aviões, ônibus, barcos, trens, motocicletas e similares: e
+b) os móveis, como geradores de energia elétrica quando não fixados ao solo, máquinas de fabricar concreto, automóveis, aviões, ônibus, barcos, trens, motocicletas e similares: e
 
 c) diversas, como equipamentos e sistemas emissores de radioatividade, a incineração ou queima a céu aberto de lixo e resíduos efetiva ou potencialmente perigosos, uso de explosivos ou qualquer tipo de combustão que produza ou possa produzir contaminação, queima de cigarros e congêneres.
 
@@ -666,9 +652,7 @@ Art. 87- Os alimentos e bebidas alcóolicas ou não, oferecidos pelo mercado a p
 
 **§ 3º** - No caso de produto industrializado no município cabe ao fabricante prestar as informações aos consumidores mediante impresso apropriado que acompanhará o produto.
 
-**Art. 88** - Conforme as disposições deste Código, a Secretaria de Saúde do Município aplicará as
-
-normas técnicas e operativas correspondentes e, se for o caso, previsto no Código Estadual de Saúde, para vigiar e evitar que os alimentos e bebidas naturais ou processados se contaminem ou sua qualidade seja alterada por poluição, tornando-os nocivos para a saúde.
+**Art. 88** - Conforme as disposições deste Código, a Secretaria de Saúde do Município aplicará as normas técnicas e operativas correspondentes e, se for o caso, previsto no Código Estadual de Saúde, para vigiar e evitar que os alimentos e bebidas naturais ou processados se contaminem ou sua qualidade seja alterada por poluição, tornando-os nocivos para a saúde.
 
 Art. 89- À Secretaria de Saúde do Município, em harmonia com as diretrizes do COMPLAM, compete:
 

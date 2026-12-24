@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.caconde.sp.leg.br/norma/1702"
 fonte_texto: "https://sapl.caconde.sp.leg.br/media/sapl/public/normajuridica/2025/1702/emenda_lom_001-2025.pdf"
 sha256_fonte: "0d83e8cebc3354e1f87ed871412e05fbab292edb22a8ebd9d33ed0e21316c95d"
-sha256_texto: "1d7e92be0c4ab3e971e409686099f1f255200a6c6d09a9ca06b1c4e583905900"
+sha256_texto: "1df30c26c6100615998f8e40254470a07d7cc04a1c94e7896bf1f769721d1e3d"
 baixado_em: "2026-10-15"
 ---
 
@@ -29,7 +29,7 @@ emendas parlamentares individuais.
 
 **Art. 1º** O artigo 103 da Lei Orgânica do Município de Caconde passa a vigorar acrescido dos §§ 4º ao 12, com a seguinte redação: “Art. 103. (...)
 
-**§ 4º** É obrigatória a execução orçamentária e financeira da programação incluída por emendas individuais dos membros do Poder Legislativo Municipal na lei orçamentária anual, conforme previsto no § 11 do artigo 166 da
+**§ 4º** É obrigatória a execução orçamentária e financeira da programação incluída por emendas individuais dos membros do Poder Legislativo Municipal na lei orçamentária anual, conforme previsto no § 11 do artigo 166 da Constituição Federal.
 
 **§ 5º** As emendas individuais ao projeto de lei orçamentária serão aprovadas no limite de 1,2% (um inteiro e dois décimos por cento) da receita corrente líquida realizada no exercício anterior, sendo que a metade desse percentual será destinado às ações e serviços públicos de saúde, conforme previsto no § 9º do artigo 166 da Constituição Federal.
 
@@ -41,7 +41,7 @@ emendas parlamentares individuais.
 
 **§ 9º** Quando o município for o destinatário de transferências obrigatórias da União para a execução de programação de emendas parlamentares, estas não integrarão a base de cálculo da receita corrente líquida para fins de
 
-aplicação dos limites de despesas de pessoal de que trata o caput do artigo 169 da
+aplicação dos limites de despesas de pessoal de que trata o caput do artigo 169 da Constituição Federal.
 
 **§ 10.** Nos casos de impedimento de ordem técnica, no empenho de despesas que integre a programação, na forma do § 4º, serão as seguintes medidas:
 
@@ -60,4 +60,3 @@ Sala das Sessões, em 28 de abril de 2025
 David Antonio Teixeira Júnior Presidente
 
 Edson do Nascimento Elizabete Biondi 1º Secretário 2ª Secretária
-

@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/6949"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1998/6949/lei05017-98.pdf"
 sha256_fonte: "a86d2e2de7f48b80d299730b02a59185ab398af197b305116727864d9e491b04"
-sha256_texto: "81039edefb8df210982cbbdf374f065b8f2c5595f11cab889b130cf60d530ab0"
+sha256_texto: "9e8be2524ff77bb95d7b9b9c6c2b888bfb8231c05b71973d2df96d46f324127f"
 baixado_em: "2026-12-22"
 ---
 
@@ -46,9 +46,7 @@ ART. 5º- O liquidante, os membros do Conselho Fiscal e o pessoal de apoio requi
 
 ART. 6º - Inexistindo servidor municipal efetivo que preencha as condições específicas no artigo terceiro desta Lei e que aceite o encargo, admitir-se-á a nomeação de profissional liberal de reconhecida idoneidade e que preencha as referidas condições, com o fim de desempenhar em comissão a função de liquidante.
 
-ART. 7º- O liquidante nomeado na forma do artigo anterior fará jus a remuneração
-
-correspondente ao cargo comissionado símbolo CC-2, a menos que seja ocupante de outro cargo público, hipótese em que perceberá a gratificação prevista no art. 5º, desta lei.
+ART. 7º- O liquidante nomeado na forma do artigo anterior fará jus a remuneração correspondente ao cargo comissionado símbolo CC-2, a menos que seja ocupante de outro cargo público, hipótese em que perceberá a gratificação prevista no art. 5º, desta lei.
 
 ART. 8º - As despesas necessárias à execução da presente Lei estão previstas no Orçamento Geral do Município, para o exercício de 1998 - Lei nº 4.933, de 30 de dezembro de 1997.
 

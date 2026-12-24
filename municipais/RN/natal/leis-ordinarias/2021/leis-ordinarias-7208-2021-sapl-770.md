@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/770"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2021/770/pl_363.2021-convertido_1.pdf"
 sha256_fonte: "99b141cdb53deb9954d9d20f706bd6bdae5090716e4620ce94ad4fef4c0617c1"
-sha256_texto: "8c3673a3c4ccf77f05b0f439547115c4616b1215ebbf6df078fd2311bec65944"
+sha256_texto: "ea69cc7ce3551ed338a6d539e4ae01cf0fe2b08642875bc6c7d31bcf74a88601"
 baixado_em: "2026-12-22"
 ---
 
@@ -88,9 +88,7 @@ XXIV - garantir o respeito ao nome social e à identidade de gênero nos prontu�
 
 I -garantia do acesso integral aos serviços, da assistência à saúde e da continuidade do cuidado pela população LGBTI, de acordo com suas necessidades, esem nenhuma forma de preconceito ou discriminação;
 
-II - integralidade no cuidado em saúde para a população LGBTI, a partir do desenvolvimento e da inserção destas populações nas ações de cuidado, redução
-
-dedanos, prevenção aos agravos, promoção à saúde, e cuidados especializados desenvolvidos no âmbito do SUS, considerando suas singularidades e necessidades ecompreendendo a orientação sexual e a identidade de gênero enquanto determinantes da saúde desta população sem, no entanto, perder a dimensão de seu cuidado integral;
+II - integralidade no cuidado em saúde para a população LGBTI, a partir do desenvolvimento e da inserção destas populações nas ações de cuidado, redução dedanos, prevenção aos agravos, promoção à saúde, e cuidados especializados desenvolvidos no âmbito do SUS, considerando suas singularidades e necessidades ecompreendendo a orientação sexual e a identidade de gênero enquanto determinantes da saúde desta população sem, no entanto, perder a dimensão de seu cuidado integral;
 
 III - intersetorialidade a partir desenvolvimento de ações e trabalho intersetorial entre o Sistema Único de Saúde e as demais políticas públicas que atuamem prol da promoção da cidadania e dos direitos da população LGBTI, considerando oconceito ampliado de saúde e os impactos que diferentes vulnerabilidades as quais essapopulação está sujeita em sua inserção no universo da educação, do trabalho e renda,cultura, segurança pública, assistência social, da comunidade, etc., têm sobre suasformas de adoecimento e formas de produzir saúde;
 

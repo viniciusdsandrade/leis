@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/7666"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2005/7666/lei05655-05.pdf"
 sha256_fonte: "299c142e5345a968dc448f43073a9e495020223e2909f69525f20da6f63f110a"
-sha256_texto: "9fd2481745ce6ae8b796cee20156607bd23c440f1ee14fa22a73138460b97a60"
+sha256_texto: "8c37def21597956636f1ccb5f0e19f5a0134195d55ecafbd5b2290b42521017f"
 baixado_em: "2026-12-22"
 ---
 
@@ -54,9 +54,7 @@ V - Outros serviços de saúde pública, que exijam atividades em regime de plan
 
 Decreto do Poder Executivo, atendendo aos requisitos apresentados pelo Conselho Municipal de Saúde do Natal;"
 
-"§ 2º - As Unidades de Saúde classificadas como sendo de NÍVEL II, são aquelas de referência para
-
-assistência às urgências com observação de abrangência distrital;"
+"§ 2º - As Unidades de Saúde classificadas como sendo de NÍVEL II, são aquelas de referência para assistência às urgências com observação de abrangência distrital;"
 
 **Art. 3°** O artigo 4° da Lei n° 4.741, de 13 de fevereiro de 1996, passa a ter a seguinte redação:
 

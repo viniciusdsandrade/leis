@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/3568"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1968/3568/lei01793-68.pdf"
 sha256_fonte: "daddf2d31da4b2ace3128de782e31eb130abfa6af35382a9044e918d80ca7dc5"
-sha256_texto: "342d20ddf0acc63b79c9016e2e223a385dd216daff884df2fb76030cd648fa0b"
+sha256_texto: "f897fe175455a493a28a573d643ea33f792389a44d1cc6a55a5e79b0d6271222"
 baixado_em: "2026-12-22"
 ---
 
@@ -42,9 +42,7 @@ parágrafo Único - Os contribuintes, em favor dos quais for reconhecida isenç�
 
 **Art. 5o** - O Sorteio, de pReferência, Será realizado em carater específico para as pessoas obrigadas aos impostos predial e territorial urbano, mediante a elaboraçãoo de sistema especial, calcado nos números de inscricao dos contribuintes dos mesmos tributos.
 
-parágrafo Único - Podera o Prefeito, entretanto, escolher outra modalidade de
-
-sorteio, inclusive atraves dos resultados da extração da Loteria Federal, observando, sempre, o disposto no art. 6o desta Lei.
+parágrafo Único - Podera o Prefeito, entretanto, escolher outra modalidade de sorteio, inclusive atraves dos resultados da extração da Loteria Federal, observando, sempre, o disposto no art. 6o desta Lei.
 
 **Art. 6o** - Estabeelcida a realização de um sorteio, o premio correspondente Será obrigatoriamente distribuido.
 

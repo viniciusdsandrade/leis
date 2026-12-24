@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/6386"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1993/6386/lei04464-93.pdf"
 sha256_fonte: "1be17d4a95fc734f286a654268399b008fe4fac6519991457828c51bf0335acc"
-sha256_texto: "32d8c5aec60818c537fe08188defbfbf37a636dc5e6c6e44845a8416afa6b6de"
+sha256_texto: "b828a295b2e2c6c730a47dde286933943a1ec1d1fbbf24c1994d86bb688e7ef9"
 baixado_em: "2026-12-22"
 ---
 
@@ -124,9 +124,7 @@ DAS DIRETRIZES COMUNS
 
 Parágrafo Único - Os investimentos das empresas públicas e das sociedades de economia mista em que o Município detenha, direta ou indiretamente, a maioria do capital com direito a voto, referidos neste artigo, também constarão do orçamento de investimento.
 
-**Art. 16º** - Na elaboração do Projeto de Lei Orçamentária, as despesas com pessoal e encargos sociais serão calculadas tomando-se por base os quantitativos de servidores no dia 1º de julho de 1993,
-
-e os valores dos vencimentos, vantagens de qualquer natureza e gratificações, vigentes no mês de julho de 1993.
+**Art. 16º** - Na elaboração do Projeto de Lei Orçamentária, as despesas com pessoal e encargos sociais serão calculadas tomando-se por base os quantitativos de servidores no dia 1º de julho de 1993, e os valores dos vencimentos, vantagens de qualquer natureza e gratificações, vigentes no mês de julho de 1993.
 
 **Art. 17º** - É vedada a inclusão no Orçamento Geral do Município, ou em suas alterações, de recursos dos orçamentos fiscal e da seguridade social destinados a entidades de providências privada ou congêneres.
 
@@ -166,9 +164,7 @@ III - recursos próprios do Município, destinados ao Sistema de Saúde e a assi
 
 IV - de convênios celebrados com vista a sua execução;
 
-V - de receitas próprias dos órgãos, fundos e entidades que integram, exclusivamente, o
-
-orçamento de que trata este artigo.
+V - de receitas próprias dos órgãos, fundos e entidades que integram, exclusivamente, o orçamento de que trata este artigo.
 
 **Art. 22º** - A receita resultante da contribuição previdenciaria referida no artigo 21, inciso I, será aplicada na manutenção e funcionamento do sistema gerido pelo Instituto de Previdência dos Servidores do Município do Natal - IPREVINAT.
 

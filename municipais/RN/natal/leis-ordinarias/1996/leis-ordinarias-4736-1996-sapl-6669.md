@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/6669"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1996/6669/lei04736-96.pdf"
 sha256_fonte: "78abb2105b9d81836f24cbfc0e4d58674f7b826d60ff1ff3ffdb1486d029b977"
-sha256_texto: "1ee0c531ba52b0df23b1b33c13b5bf64a1e8081bd51426189af95c0b3a4c0b0b"
+sha256_texto: "29b3dc44ec8934b5a7597ece64cbcd4a3ddd27aac95f036599ecb51d60a1ea32"
 baixado_em: "2026-12-22"
 ---
 
@@ -54,9 +54,7 @@ DOS ATIVOS
 
 I- Disponibilidade monetária em bancos ou em caixa especial oriundas das receitas especificadas no Art. 2° desta Lei.
 
-II - Direitos de qualquer natureza que porventura vier o Conselho Municipal dos Direitos das Pessoas Portadoras de Deficiência adquirir sobre bens móveis e imóveis doados sem ônus ou
-
-destinados ao seu funcionamento.
+II - Direitos de qualquer natureza que porventura vier o Conselho Municipal dos Direitos das Pessoas Portadoras de Deficiência adquirir sobre bens móveis e imóveis doados sem ônus ou destinados ao seu funcionamento.
 
 Parágrafo Único - O inventário dos bens e direitos será processado regularmente ao final de cada exercício financeiro e devidamente registrado para fins de controle, em livro próprio.
 

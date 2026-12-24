@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/8447"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2013/8447/lei06402-13.pdf"
 sha256_fonte: "5265080779f706142b4ac78184fccdf4a3b35f77b691192000b123bb24156fd2"
-sha256_texto: "cade3f6dac1b7608f6b49f8322f33370e0c473858fa359f809c96571a1901866"
+sha256_texto: "62b1d0894d52dc25c77589ebbbd6f2f9cea16e61e4c208e3138ade9f9561460b"
 baixado_em: "2026-12-22"
 ---
 
@@ -154,9 +154,7 @@ VII - prestar assessoramento e consultoria jurídica, quando determinado pela Pr
 
 VIII - o preparo de informações a serem enviadas ao Poder Judiciário nos casos de mandado de segurança, mandado de injunção, habeas data, ação civil pública, ação popular, ação direta de inconstitucionalidade ou de qualquer outra medida judicial, quando solicitada, bem como qualquer medida no âmbito administrativo junto ao Ministério Público ou Tribunal de Contas;
 
-IX - a proposição à Mesa Diretora da edição de normas legais ou regulamentares de natureza
-
-geral;
+IX - a proposição à Mesa Diretora da edição de normas legais ou regulamentares de natureza geral;
 
 X - o pronunciamento sobre providências de natureza jurídica de interesse público e aconselhadas pela legislação;
 
@@ -234,9 +232,7 @@ X - dar cumprimento a outras atribuições atinentes a sua área de competência
 
 "Art. 12-A - Integra a remuneração dos Procuradores Legislativos Municipais, incorporando-se para todos os efeitos, inclusive previdenciários, as vantagens percebidas em razão do exercício de cargo de provimento em comissão ou do exercício de função gratificada por 60 (sessenta) meses, ininterruptos ou não, a partir do 72° (septuagésimo segundo) mês de sua percepção, à razão de 1/5 (um quinto) por 12 (doze) meses, até o limite de 5/5 (cinco quintos).
 
-**§ 1°** - A remuneração a ser incorporada é do cargo comissionado ou função gratificada a que seja
-
-atribuído maior nível de remuneração, desde que exercido por período de tempo não inferior a 12 (doze) meses continuados.
+**§ 1°** - A remuneração a ser incorporada é do cargo comissionado ou função gratificada a que seja atribuído maior nível de remuneração, desde que exercido por período de tempo não inferior a 12 (doze) meses continuados.
 
 **§ 2°** - Para fins do presente artigo, aproveita-se integralmente o tempo de exercício de cargo em comissão ou função gratificada anterior à vigência deste dispositivo."
 

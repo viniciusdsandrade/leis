@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/8130"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2010/8130/lei06094-10.pdf"
 sha256_fonte: "b2bfe53acf068ed95b0dc062024760e8a8b30d8a5f3f4abf72e3a5de17bea4c3"
-sha256_texto: "776c380b8422d0b4cf18aa07d712ad8aa4e81ecfe91aced0e88850d9707b5d16"
+sha256_texto: "9e3db624089575cad9ccdfb29d593dd7ab97eae53b7e53a147033a274638217e"
 baixado_em: "2026-12-22"
 ---
 
@@ -136,9 +136,7 @@ VII - Conduza o processo de seleção de acervo e elaboração de listas de tít
 
 **Parágrafo único.** A Rede de Escolas Leitoras deve atuar em conjunto com o Comitê Gestor do Plano Municipal de Leitura Literária nas Escolas (PMLLE) e, sempre que possível, com organizações da sociedade civil, empresas e outros agentes interessados em promoverem a leitura literária.
 
-Art. 12°- Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em
-
-contrário. . Sala das Sessões, em Natal, 24 de março de 2010.
+Art. 12°- Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. . Sala das Sessões, em Natal, 24 de março de 2010.
 
 Dickson Nasser - Presidente
 

@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/8484"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2014/8484/lei06439-14.pdf"
 sha256_fonte: "20927cacb69789da539488e0f43620750399b5937d243b2dfb999f6d70d76e3c"
-sha256_texto: "9921f5276591094d4f2e6cb6e51eb5980a4d0ecf0b7e5472f15b2b076f2a131b"
+sha256_texto: "6abd2279c04313852b72c630f58549125ea13495ff855744908bc82dac017a64"
 baixado_em: "2026-12-22"
 ---
 
@@ -42,9 +42,7 @@ II- implantação e execução de programas sociais, prioritários de governo e 
 
 III- atividades da Secretaria Municipal de Trabalho e Assistência Social - SEMTAS, envolvendo profissionais de nível superior, nível médio e nível fundamental respeitada definições do Anexo I e do Anexo II desta Lei:
 
-**Art. 3º** - As contratações regulamentadas nesta Lei, serão precedidas de autorização Legislativa, de iniciativa exclusiva do Chefe do Poder Executivo, constando a quantidade de contratos, funções, vencimentos e o órgão contratante, bem como o processo simplificado de seleção, onde se observe ampla divulgação na imprensa oficial, obedecidos os princípios de legalidade, impessoalidade, moralidade, publicidade e eficiência, conforme Anexos I e II, sendo autorizada contratação máxima de 752 (setecentos
-
-e cinquenta e dois) servidores, para preenchimento dos respectivos cargos, sendo estes destinados pela SEMTAS, de acordo com a necessidade.
+**Art. 3º** - As contratações regulamentadas nesta Lei, serão precedidas de autorização Legislativa, de iniciativa exclusiva do Chefe do Poder Executivo, constando a quantidade de contratos, funções, vencimentos e o órgão contratante, bem como o processo simplificado de seleção, onde se observe ampla divulgação na imprensa oficial, obedecidos os princípios de legalidade, impessoalidade, moralidade, publicidade e eficiência, conforme Anexos I e II, sendo autorizada contratação máxima de 752 (setecentos e cinquenta e dois) servidores, para preenchimento dos respectivos cargos, sendo estes destinados pela SEMTAS, de acordo com a necessidade.
 
 **Art. 4º** - As contratações previstas nesta Lei serão feitas através de contrato administrativo temporário de prestação de serviço, por até 06 (seis) meses, podendo ser prorrogadas uma única vez, por mais 06 (seis) meses, com a obrigação do Poder Executivo Municipal de realizar concurso público até dezembro de 2014 e a nomeação dos aprovados ocorrendo até abril de 2015.
 

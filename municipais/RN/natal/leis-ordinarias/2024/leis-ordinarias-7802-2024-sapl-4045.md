@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/4045"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2024/4045/lei_no_7.802_2024.pdf"
 sha256_fonte: "44818704bdc6b7e9dee834cd18c1173f34564c42bd6e5a148847c820e9c9c2c5"
-sha256_texto: "865315b379891ca546bd0fd4597c9a2ae337fbf3b737e4475a2e4708b35b5b8c"
+sha256_texto: "8fb96e6dbf8fa491ac01c7891dde4171d4cc250114bcdec3b7e55c6c2d426cf6"
 baixado_em: "2026-12-22"
 ---
 
@@ -46,9 +46,7 @@ VI – impulso de ofício sem prejuízo da atuação dos interessados.
 
 #### Capítulo II DO PROCESSO ADMINISTRATIVO SANITÁRIO
 
-**Art. 3º** O Processo Administrativo Sanitário – PAS terá início com a lavratura do Auto de Infração quando constatadas irregularidades, configuradas nesta Lei ou
-
-demais legislações sanitárias vigentes, em inspeção sanitária decorrente das seguintes situações:
+**Art. 3º** O Processo Administrativo Sanitário – PAS terá início com a lavratura do Auto de Infração quando constatadas irregularidades, configuradas nesta Lei ou demais legislações sanitárias vigentes, em inspeção sanitária decorrente das seguintes situações:
 
 I – pedido de concessão do alvará sanitário;
 
@@ -368,9 +366,7 @@ V – reaproveitar produtos que foram descartados, descumprindo normas legais e 
 
 VI – construir, instalar ou fazer funcionar estabelecimentos de produção, embalagem, manipulação e comércio de alimentos, produtos alimentares, e de bens e produtos de interesse para a saúde, sem registro, licença do órgão sanitário competente ou contrariando as normas legais pertinentes. Sanção: advertência, interdição, apreensão, inutilização, suspensão ou cancelamento de alvará sanitário e/ou multa;
 
-VII – construir, instalar ou fazer funcionar estabelecimentos de prestação de serviços de saúde e de interesse para a saúde, sem licença do órgão sanitário
-
-competente ou contrariando as normas legais pertinentes. Sanção: advertência, interdição, suspensão ou cancelamento de alvará sanitário e/ou multa;
+VII – construir, instalar ou fazer funcionar estabelecimentos de prestação de serviços de saúde e de interesse para a saúde, sem licença do órgão sanitário competente ou contrariando as normas legais pertinentes. Sanção: advertência, interdição, suspensão ou cancelamento de alvará sanitário e/ou multa;
 
 VIII – fraudar, falsificar ou adulterar bens e produtos que interessem a saúde pública. Sanção: interdição, apreensão, inutilização, suspensão ou cancelamento de alvará sanitário e/ou multa;
 

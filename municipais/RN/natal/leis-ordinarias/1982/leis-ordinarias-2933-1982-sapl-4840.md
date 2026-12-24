@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/4840"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1982/4840/lei02933-82.pdf"
 sha256_fonte: "7619504c04ef9df00bc326f8d12b1ae405ae6fb2cfa721fe01946d5ce827c9df"
-sha256_texto: "65663067d6af3c865db09cd9c25a72ea9d6468489fd9bd4445dad16fef9522fa"
+sha256_texto: "a5d7a61b4bedd7fe392af772ea78da479c1bb331db1add21dc83bdae3b993e31"
 baixado_em: "2026-12-22"
 ---
 
@@ -48,9 +48,7 @@ III- MARIA DAS GRAÇAS DAVID, o terreno situado no bairro de Morro Branco, com o
 
 NORTE - Terreno Foreiro Municipal.............c/ 38,00m SUL - Terreno Foreiro Municipal.............c/ 38,00m LESTE - Terreno Foreiro Municipal.............c/ 7,50m OESTE - Rua Vicente Farache...................c/ 7,50m
 
-IV- FRANCISCA ADÉLIA PEREIRA, o terreno situado no bairro de Morro Branco, com os seguintes
-
-limites e dimensões:
+IV- FRANCISCA ADÉLIA PEREIRA, o terreno situado no bairro de Morro Branco, com os seguintes limites e dimensões:
 
 Àrea 82,95m2
 

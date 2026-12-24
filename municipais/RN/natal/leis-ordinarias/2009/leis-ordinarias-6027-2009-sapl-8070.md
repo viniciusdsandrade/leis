@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/8070"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2009/8070/lei06027-09.pdf"
 sha256_fonte: "fa687032b1cda5f9ce56eff4786ae059b24409fca68e2837dd8eb15de1b15afb"
-sha256_texto: "0e5c06f9fbef2223d201b4447c490815b9625cd26e424346622e4c6fad9a132a"
+sha256_texto: "cc7c6047f51f6e7fbd441ccbbf5895da1eaf8009befa79215a714ad86c3000fd"
 baixado_em: "2026-12-22"
 ---
 
@@ -114,9 +114,7 @@ IX - exercer outras atividades no interesse da organização e do desenvolviment
 
 **§ 1°** - O Conselho funcionará em instalações cedidas pela SETURDE, cabendo a esta oferecer recursos humanos e materiais necessários ao funcionamento do Conselho.
 
-**§ 2°** - As despesas porventura exigidas para o comparecimento às reuniões do Conselho constituirão
-
-ônus dos respectivos membros ou entidades representadas.
+**§ 2°** - As despesas porventura exigidas para o comparecimento às reuniões do Conselho constituirão ônus dos respectivos membros ou entidades representadas.
 
 **Art. 6°** - A todas as decisões proferidas no âmbito do Conselho Municipal de Turismo deve ser dada publicidade, através da publicação de atas no Diário Oficial do Município.
 

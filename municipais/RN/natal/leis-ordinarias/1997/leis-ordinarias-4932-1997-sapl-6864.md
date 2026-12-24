@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/6864"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1997/6864/lei04932-97.pdf"
 sha256_fonte: "39145e408e0c9b1065bdf096f56709356f49de985441c2b98c06f2d35b141fde"
-sha256_texto: "e6577941b45b80caa6d95ccc3ccf80b8dc8766865de5e88b8e848c7e67d42b32"
+sha256_texto: "a42a6ca354335516790db513d5bd8e9c0ef980fd336ee9f9fed20ab8f7ab4261"
 baixado_em: "2026-12-22"
 ---
 
@@ -48,9 +48,7 @@ V - fornecer diretrizes urbanísticas para a ocupação futura, considerando as 
 
 **Art. 5°** - A Área de Intervenção da Operação Urbana Ribeira tem como Diretrizes Urbanísticas:
 
-I - a revisão do Plano Viário para a área de modo a agilizar o fluxo de veículos e disciplinar as áreas de
-
-estacionamento;
+I - a revisão do Plano Viário para a área de modo a agilizar o fluxo de veículos e disciplinar as áreas de estacionamento;
 
 II - o incentivo à diversificação dós diferentes usos do solo na área, priorizando os usos residenciais institucional, turístico, cultural, de lazer e a criação de áreas de estacionamento;
 
@@ -88,9 +86,7 @@ II - Área 2 - Área de Renovação Urbana, entendida esta como sendo o setor do
 
 **§ 4°** - Os interessados poderão apresentar solicitações para regularização de: construções existentes em desacordo com a legislação vigente.
 
-**Art. 8°** - Para as propostas que envolvam áreas onde existam habitações de interesse social, os
-
-proponentes deverão incluir em seu escopo a solução do problema habitacional dos seus moradores a ser realizada em conjunto com a Prefeitura e sob sua orientação e submetida à aprovação do Conselho Municipal de Habitação e Desenvolvimento Social - CONHABIM.
+**Art. 8°** - Para as propostas que envolvam áreas onde existam habitações de interesse social, os proponentes deverão incluir em seu escopo a solução do problema habitacional dos seus moradores a ser realizada em conjunto com a Prefeitura e sob sua orientação e submetida à aprovação do Conselho Municipal de Habitação e Desenvolvimento Social - CONHABIM.
 
 **Art. 9°** - O total de área dos bens de uso comum dominiais e de uso especial preexistentes na área envolvida na proposta de Operação Urbana, poderá ser remanejado dentro da própria área, objetivando sua melhor utilização, vedada a redução deste total.
 
@@ -230,9 +226,7 @@ VIII - desenvolvimentos de programas pára operação com equipamentos eletro-el
 
 **Art. 25** - Para os fins desta Lei, entende-se por:
 
-I - restauração total de imóvel - a intervenção de natureza corretiva que consiste na reconstituição das
-
-características originais do imóvel de valor histórico, no que diz respeito a fachadas e cobertas, mediante a recuperação total do mesmo, compreendendo as estruturas afetadas, os elementos destruídos, danificados ou descaracterizados, as instalações internas ou ainda de expurgo de elementos estranhos;
+I - restauração total de imóvel - a intervenção de natureza corretiva que consiste na reconstituição das características originais do imóvel de valor histórico, no que diz respeito a fachadas e cobertas, mediante a recuperação total do mesmo, compreendendo as estruturas afetadas, os elementos destruídos, danificados ou descaracterizados, as instalações internas ou ainda de expurgo de elementos estranhos;
 
 II - restauração parcial de imóvel - compreendendo toda fachada e coberta - a intervenção de natureza corretiva, que consiste na reconstituição das características originais do imóvel de valor histórico, mediante a recuperação total da fachada e da coberta, compreendendo as estruturas afetadas, os elementos destruídos danificados ou descaracterizados, ou ainda, de expurgo de elementos estranhos;
 
@@ -272,9 +266,7 @@ II - Escritório Técnico da Operação Urbana Ribeira, formado por equipe multi
 
 I - Para aprovação de propostas de obras a que se refere o art. 7° , a contrapartida será de 1% do valor do empreendimento, calculado conforme o art. 16 do Plano Diretor de Natal
 
-II - Para a legalização de edificações existentes a valor da contrapartida será de 4% do valor do
-
-empreendimento, calculado conforme o art. 64 do Plano Diretor de Natal
+II - Para a legalização de edificações existentes a valor da contrapartida será de 4% do valor do empreendimento, calculado conforme o art. 64 do Plano Diretor de Natal
 
 **Parágrafo único** Para as solicitações propostas durante o primeiro ano de vigência desta Lei, será concedido um desconto de 40% (quarenta por cento) da contrapartida a que se referem os incisos I e II desta artigo.
 

@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/9045"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2026/9045/lei_no_8.055_2026.pdf"
 sha256_fonte: "5da63fe85833bc79457092781238f71123e035ecb91aee7e371c783745b7005c"
-sha256_texto: "6bba9f5e1d4e776e8567c9c42008bc96face155e5ff71d0c73957ae461d9ffa1"
+sha256_texto: "a2c544faffe444e351584a2331efc0eb2d3a6ec990cb942c1e45d5188ba4588b"
 baixado_em: "2026-12-22"
 ---
 
@@ -90,9 +90,7 @@ II – VETADO
 
 **§ 4º** O cadastro poderá ser compartilhado entre os organizadores das competições de que trata esta Lei, exclusivamente para prevenir a reincidência das infrações nela previstas.
 
-**§ 5º** O tratamento dos dados pessoais constantes do Cadastro de Infratores de Eventos Desportivos - CIEDE deverá observar integralmente as disposições da Lei Geral de Proteção de Dados Pessoais – LGPD (Lei nº 13.709/2018),
-
-assegurando a preservação da privacidade, a segurança da informação e os direitos dos titulares dos dados.
+**§ 5º** O tratamento dos dados pessoais constantes do Cadastro de Infratores de Eventos Desportivos - CIEDE deverá observar integralmente as disposições da Lei Geral de Proteção de Dados Pessoais – LGPD (Lei nº 13.709/2018), assegurando a preservação da privacidade, a segurança da informação e os direitos dos titulares dos dados.
 
 **Art. 9º** VETADO
 

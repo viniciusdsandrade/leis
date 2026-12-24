@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/9338"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2026/9338/lei_no_8.161_2026.pdf"
 sha256_fonte: "514c5959fe8bd328a8d48ef506e332de0a06b4906f917468efdfb5ea91812dbd"
-sha256_texto: "53312442002625a57914634386aba3cdc374e8e07c69771507b45d8ca99403dc"
+sha256_texto: "ccfa569266825c849c6c34409e17013e71efe19fd53306cce03a3f2f63611363"
 baixado_em: "2026-12-22"
 ---
 
@@ -122,9 +122,7 @@ XVI – outras receitas criadas por lei, destinadas ao setor turístico.
 
 **§ 2º** A gestão do fundo observará as normas de direito financeiro, contabilidade pública, controle interno e demais normas aplicáveis à execução orçamentária, financeira e contábil.
 
-**Art. 6º** O Conselho Municipal de Turismo será responsável por acompanhar e fiscalizar o objeto desta Lei, especialmente quanto à aplicação dos recursos e à celebração de acordos e parcerias, sem prejuízo de suas demais atribuições, atuando de forma complementar aos órgãos de controle interno e externo e sem
-
-interferência na execução administrativa e financeira do Fundo Municipal do Turismo – FUMTUR.
+**Art. 6º** O Conselho Municipal de Turismo será responsável por acompanhar e fiscalizar o objeto desta Lei, especialmente quanto à aplicação dos recursos e à celebração de acordos e parcerias, sem prejuízo de suas demais atribuições, atuando de forma complementar aos órgãos de controle interno e externo e sem interferência na execução administrativa e financeira do Fundo Municipal do Turismo – FUMTUR.
 
 **Art. 7º** A presente Lei será regulamentada, por decreto do Poder Executivo, quanto aos aspectos operacionais e procedimentais necessários à sua execução, no prazo de 90 (noventa) dias a contar de sua publicação.
 

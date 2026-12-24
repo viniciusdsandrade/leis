@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/8524"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2014/8524/lei06479-14.pdf"
 sha256_fonte: "c66f1a5120e2dcf2c74895974bb96beaa797eb41190fc52bfb7fd1147fa7ce42"
-sha256_texto: "9c18e7526e91f733dae34237b14fc29792e2242ac7173dba3665f5e9a8004481"
+sha256_texto: "2bba72c5be4b30181e4ef82e979d67d692514af076acbec0f272123540db997e"
 baixado_em: "2026-12-22"
 ---
 
@@ -44,9 +44,7 @@ II - por parte do Poder Executivo - o cadastramento dos idosos carentes e a coor
 
 **Art. 6º** - Caberá à Secretaria Municipal de Saúde a implantação do Programa e à Secretaria Municipal de Comunicação a divulgação do Projeto.
 
-**Art. 7º** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em
-
-contrário.
+**Art. 7º** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Sala das Sessões, em Natal, 10 de junho de 2014.
 

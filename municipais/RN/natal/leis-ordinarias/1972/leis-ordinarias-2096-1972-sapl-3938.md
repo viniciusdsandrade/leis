@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/3938"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1972/3938/lei02096-72.pdf"
 sha256_fonte: "18598243f0d76d068bb30304122c52504df934ae60a11d323a66ae866e5e8d27"
-sha256_texto: "6f73d6007eb96db0ad1acc7ae922d74eb038140f9a47fffe5f0d5ed022ff7f2e"
+sha256_texto: "86df79fa4cc4aacdba015fffd78a7bf2d9b852e11c5e5434602d9983ee24b42b"
 baixado_em: "2026-12-22"
 ---
 
@@ -44,9 +44,7 @@ parágrafo Único - No recinto dos cemitérios Particulares, alem das áreas des
 
 a) estarem legalmente construidos;
 
-b) terem estrutura administrativa comprovadamente capaz, atestado por (5) cinco
-
-pessoas ou empresas de renome;
+b) terem estrutura administrativa comprovadamente capaz, atestado por (5) cinco pessoas ou empresas de renome;
 
 c) terem idoneidade financeira atestada por (3) tres estabelecimentos de crédito;
 

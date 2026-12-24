@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/5211"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1984/5211/lei03297-84.pdf"
 sha256_fonte: "0abe44e68da58845ed4796f957e9062929327333bf1ed82b19b805106e6eb0f0"
-sha256_texto: "b195ef893d9728ace47fd21bddd77f2253c5ae55ee62ab530c21910ecc7abfcc"
+sha256_texto: "fcc61ac81acf564a452ef5676da98b0e99e0942486a1a294435f60df160cdfcf"
 baixado_em: "2026-12-22"
 ---
 
@@ -42,9 +42,7 @@ III- ALMIRA FRANCISCA BARBOSA, o terreno situado no bairro de Mae Luiza, com os 
 
 NORTE- Terreno Foreiro Municipal c/ 17,90m SUL- Terreno Foreiro Municipal c/ 17,90m LESTE- Terreno Foreiro Municipal c/ 3,60m OESTE- Rua Atalaia c/ 3,60m.
 
-IV- ANTONIO INACIO FILHO, o terreno situado no bairro de Mae Luiza, com os seguintes
-
-limites e dimensoes: Area 120,28m2.
+IV- ANTONIO INACIO FILHO, o terreno situado no bairro de Mae Luiza, com os seguintes limites e dimensoes: Area 120,28m2.
 
 NORTE- Terreno Foreiro Municipal c/ 19,40m SUL- Terreno Foreiro Municipal c/ 19,40m LESTE- Terreno Foreiro Municipal c/ 6,20m OESTE- Rua Camaragibe c/ 6,20m
 

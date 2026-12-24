@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; CULTURA"
 fonte: "https://sapl.natal.rn.leg.br/norma/1"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2018/1/lei_no_6758.18.pdf"
 sha256_fonte: "caa34e8ae30cb2c2389b735f48f083ce8101f93c7143e4a437958f385d10c4a5"
-sha256_texto: "eb22d01e2b76893c94aed0413179db7fc6bf61786c7bc41a6290d6d91358060c"
+sha256_texto: "a122528e7e0918c7dd87d7a357f6163551c55d12dad9ce7d98a39e27569cd993"
 baixado_em: "2026-12-22"
 ---
 
@@ -62,9 +62,7 @@ I - Implementar o Plano Municipal de Cultura da Cidade do Natal, válido para os
 
 II - Ser o instrumento de planejamento das políticas culturais do Município, fazendo cumprir as diretrizes estratégicas, ações e metas do Plano Nacional de Cultura como instrumento municipal de sua aplicação;
 
-III - Ampliar o acesso e fruição aos bens, serviços e equipamentos culturais da cidade por toda a população natalense de maneira democrática e irrestrita, identificando,
-
-divulgando, preservando e protegendo o patrimônio histórico, artístico, cultural, material e imaterial do município;
+III - Ampliar o acesso e fruição aos bens, serviços e equipamentos culturais da cidade por toda a população natalense de maneira democrática e irrestrita, identificando, divulgando, preservando e protegendo o patrimônio histórico, artístico, cultural, material e imaterial do município;
 
 IV - Promover o direito à memória por meio de museus, arquivos e coleções de todas as linguagens artísticas;
 

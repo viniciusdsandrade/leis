@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/1333"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2023/1333/lei_ordinaria_no_7526_2023.pdf"
 sha256_fonte: "4c603fdfbaf952490c14c3b3dcff0d7c0fc1bdbdb6b950a4c3239aeebc9d0c77"
-sha256_texto: "abf3be15a81c404972ee0ed993879f7d5155b349a7ef4dd16a4cebe0d4c78729"
+sha256_texto: "62b1d218461fee2eaad39f303598e077d9a7586f466a112b447715500105b304"
 baixado_em: "2026-12-22"
 ---
 
@@ -74,9 +74,7 @@ VIII – estimular a divulgação de dados abertos sobre os serviços públicos,
 
 I – custo para obtenção do serviço: custo financeiro direto ou indireto para obtenção do serviço pelos usuários e usuárias;
 
-II – esforço para obtenção do serviço e disponibilidade do serviço: esforço de deslocamento, disponibilidade de equipamentos e praças de atendimento de fácil acesso e, em se tratando de serviços públicos digitais, performance, estabilidade e
-
-acesso contínuo ao serviço, independentemente da forma ou dispositivo de conexão;
+II – esforço para obtenção do serviço e disponibilidade do serviço: esforço de deslocamento, disponibilidade de equipamentos e praças de atendimento de fácil acesso e, em se tratando de serviços públicos digitais, performance, estabilidade e acesso contínuo ao serviço, independentemente da forma ou dispositivo de conexão;
 
 III – razoabilidade dos requisitos: volume de documentos solicitados aos usuários e usuárias e possibilidade de autodeclaração das informações;
 

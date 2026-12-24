@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/8303"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2011/8303/lei06267-11.pdf"
 sha256_fonte: "0a1d903aec14377d9dd1cd7abe155a35704bf8e5576a954f6b1f081c3a28fab7"
-sha256_texto: "93edd16fdab36aae5c76266a8415aec0f58f943e4005859da1c437651516858a"
+sha256_texto: "101125e2f2f4ca6629c19401fa7108086025108ca01f69a8a31cba2930b1872b"
 baixado_em: "2026-12-22"
 ---
 
@@ -54,9 +54,7 @@ III - 1 (um) representante da Direção da Escola.
 
 **§ 2º** - Na composição da Comissão ao menos uma pessoa deverá representar diretamente os pais ou alunos.
 
-**Art. 5º** - Caberá a direção da escola arrolar as necessidades da unidade escolar e estabelecer as prioridades para aplicação dos recursos auferidos com a venda do material reciclável
-
-recolhido, observando-se o que estiver determinado no Projeto Político Pedagógico.
+**Art. 5º** - Caberá a direção da escola arrolar as necessidades da unidade escolar e estabelecer as prioridades para aplicação dos recursos auferidos com a venda do material reciclável recolhido, observando-se o que estiver determinado no Projeto Político Pedagógico.
 
 **Art. 6º** - A Secretaria Municipal de Educação poderá celebrar acordos ou convênios com entidades públicas, organizações não-governamentais ou cooperativas de catadores para a implantação e implementação das disposições constantes nesta Lei.
 

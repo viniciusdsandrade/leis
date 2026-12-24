@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/8241"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2011/8241/lei06205-11.pdf"
 sha256_fonte: "769c2327aeed8180ae3bd9db1629b5dfaeb12d9ac9545959ff13a5a6fe82e866"
-sha256_texto: "c9cf1a487e9813d282168270ba920696b7dcb1aef554a423652929cd3b0d18ca"
+sha256_texto: "64c8825615de08bb8bc4c8c2a289b2b42f66eb50d461b95d12ea1040bd78d96c"
 baixado_em: "2026-12-22"
 ---
 
@@ -50,9 +50,7 @@ V - desenvolver atividades por meio da Companhia Municipal de Abastecimento Alim
 
 **Art. 5º** - As atividades a que alude esta Lei serão coordenadas pelo Poder Executivo por intermédio da Companhia Municipal de Abastecimento Alimentar, a quem compete propiciar toda a infra-estrutura de apoio para ações e atividades desenvolvidas durante o evento.
 
-**Art. 6º** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em
-
-contrário.
+**Art. 6º** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Sala das Sessões, em Natal, 21 de dezembro de 2010.
 

@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/5491"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1987/5491/lei03586-87.pdf"
 sha256_fonte: "f419bc046e9b86097ada82b6af8b9b20b399af48499e98fbe3a0052088498447"
-sha256_texto: "c27b1d89c9e01a6bfb40e6162ff9ace2ee206882d1c0146c1721f41cd8b6ed32"
+sha256_texto: "ec9114e72ed83404cf6c925e72e6db4d49c18a891e00af782a410453b1efe55e"
 baixado_em: "2026-12-22"
 ---
 
@@ -132,9 +132,7 @@ IV- Administrador Escolar:
 
 a) classe 5 (AE-5): habilitação específica obtida em curso superior de graduação correspondente a licenciatura plena, com título de pós-graduação a nível de mestrado;
 
-b) classe 4 (AE-4): habilitação específica obtida em curso superior de graduação
-
-correspondente a licenciatura plena;
+b) classe 4 (AE-4): habilitação específica obtida em curso superior de graduação correspondente a licenciatura plena;
 
 c) classe 3 (AE-3) habilitação específica obtida em curso superior de graduação correspondente a licenciatura curta;
 
@@ -214,9 +212,7 @@ Art. 38- Promoção é a elevação de um para outro nível superior, em cargos 
 
 Art. 39- A promoção dar-se-á alternadamente, por merecimento e antigüidade, em números iguais.
 
-Art. 40- Na apuração do merecimento, através do qual comprova-se do educador o fiel cumprimento dos seus deveres e da eficiência do exercício do cargo, seu permanente aperfeiçoamento e
-
-atualização, tem-se em vista os seguintes fatores:
+Art. 40- Na apuração do merecimento, através do qual comprova-se do educador o fiel cumprimento dos seus deveres e da eficiência do exercício do cargo, seu permanente aperfeiçoamento e atualização, tem-se em vista os seguintes fatores:
 
 I- extensão ou aprofundamento do nível de formação obtido em curso ou estágio de atualização, aperfeiçoamento ou especialização;
 
@@ -258,9 +254,7 @@ Art. 48- A transferência pressupõe o diploma de habilitação específica exig
 
 **§ 2º** - O processo de transferência é permanente e atenderá sempre às necessidades e conveniências da educação.
 
-**Art. 49** - Por insuficiência temporária de vagas no Quadro de Pessoal do Magistério Municipal, os candidatos ao processo de transferência, submeter-se-ão a seleção interna, observados os seguintes
-
-critérios:
+**Art. 49** - Por insuficiência temporária de vagas no Quadro de Pessoal do Magistério Municipal, os candidatos ao processo de transferência, submeter-se-ão a seleção interna, observados os seguintes critérios:
 
 I - precedência na data de formação pedagógica, exigida no cargo pleiteado;
 
@@ -422,9 +416,7 @@ b) dos certificados dos cursos devem constar a carga horária e a freqüência, 
 
 § 2º- Somente são válidos os cursos relacionados à educação.
 
-§ 3º- Para efeito de concessão da vantagem pecuniária não serão considerados os cursos
-
-exigidos no processo de nomeação e de acesso.
+§ 3º- Para efeito de concessão da vantagem pecuniária não serão considerados os cursos exigidos no processo de nomeação e de acesso.
 
 Art. 64- O período de realização de cursos e estágios, promovidos pela Secretaria Municipal de Educação, coincidira com o recesso escolar.
 

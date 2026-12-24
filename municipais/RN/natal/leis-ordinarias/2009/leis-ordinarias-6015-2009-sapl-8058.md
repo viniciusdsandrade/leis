@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/8058"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2009/8058/lei06015-09.pdf"
 sha256_fonte: "6226e8cee5528733cb01dcce9fe749a14131f84830a85893fe85483bb5dc3a0f"
-sha256_texto: "8727fab1a300a01c0e6a4c08c73517126435c50a989439c9433519a19e822bea"
+sha256_texto: "b36dff0fd97990589a62a51161e32c6782240e3a789cda1e89ecf9eb6853255d"
 baixado_em: "2026-12-22"
 ---
 
@@ -96,9 +96,7 @@ IV - Iniciada a comercialização na feira, é vedado o ingresso ao local de ve�
 
 V - É vedado nos locais das feiras o tráfego de motos, bicicletas, e outros similares, salvo aqueles carrinhos para transporte de mercadorias, conduzidos pelos consumidores;
 
-VI - Encerrado o horário previsto para o fim das atividades comerciais, os veículos poderão
-
-ingressar no local para a retirada das mercadorias não comercializadas e equipamentos, demorando-se somente o tempo necessário para fazê-lo, tudo dentro da ordem e disciplina;
+VI - Encerrado o horário previsto para o fim das atividades comerciais, os veículos poderão ingressar no local para a retirada das mercadorias não comercializadas e equipamentos, demorando-se somente o tempo necessário para fazê-lo, tudo dentro da ordem e disciplina;
 
 **Parágrafo único** - Considera-se equipamento qualquer bem móvel utilizado para a consecução do exercício da atividade de feirante, tais como bancas, tendas, refrigeradores, freezers, balanças, entre outros, inclusive Equipamentos de Proteção Individuais e Coletivos - EPI's e EPC's.
 
@@ -222,9 +220,7 @@ XIV - recusar injustificadamente a fornecer os bens e serviços para os quais fo
 
 **§ 1º** - o valor da multa a ser aplicada nas hipóteses previstas neste artigo será de R$ 250,00 (duzentos e cinqüenta reais), e de R$ 500,00 (quinhentos reais), no caso de reincidência, considerando, ainda, o INPC (Índice Nacional de Preço ao Consumidor), como índice referencial e corretivo de valor monetário.
 
-**§ 2º** - Quando prevista a penalidade suspensão temporária da autorização, isoladamente ou
-
-não, em caso de reincidência na mesma infração, poderá ser aplicada a penalidade de cassação da autorização.
+**§ 2º** - Quando prevista a penalidade suspensão temporária da autorização, isoladamente ou não, em caso de reincidência na mesma infração, poderá ser aplicada a penalidade de cassação da autorização.
 
 **§ 3º** - Poderá ainda ser aplicada a suspensão da autorização quando houver reincidência no descumprimento da mesma infração.
 

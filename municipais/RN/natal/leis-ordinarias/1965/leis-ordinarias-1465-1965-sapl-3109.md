@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/3109"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1965/3109/lei01465-65.pdf"
 sha256_fonte: "79705baa73b6ed94c416c92716b614d0bfb89d8025b690ff7e035f0bfe8f3368"
-sha256_texto: "b7a7282e15332f50c6ac773da2f0bbce46e61a776916bbabd0107e67aa645e05"
+sha256_texto: "7d85d4bf96cc42365dcc651dfbc78cd7b8626d41c8dcb836a358411d29fb087f"
 baixado_em: "2026-12-22"
 ---
 
@@ -46,9 +46,7 @@ III - cargo de provimento mediante contrato de Direito Público, a seguir relaci
 
 parágrafo Único - Alem dos cargos de "Regente de Classe" acima mencionados, havera ainda, temporariamente na prefeitura os cargos isolados, a seguir relacionados, que ficarao estintos e automaticamente supressos quando vagarem: - Assistente Administrativo I - 2 cargos. - Assistente Administrativo II - 13 cargos.
 
-**Art. 3º** - Alem do pessoal fixo de que trata esta Lei admitira a Prefeitura, para a execução e conservaçãoo de obras e Serviços de obras e Serviços, trabalhadores comuns ou
-
-especializados, em número variavel, na medida das necessidades e dentro das verbas globais Próprias, consignadas no orçamento.
+**Art. 3º** - Alem do pessoal fixo de que trata esta Lei admitira a Prefeitura, para a execução e conservaçãoo de obras e Serviços de obras e Serviços, trabalhadores comuns ou especializados, em número variavel, na medida das necessidades e dentro das verbas globais Próprias, consignadas no orçamento.
 
 **§ 1º** - O pessoal de obras fica sujeito, na qualidade de diarista, ao regime de emprego previsto na Consolidação das Leis do Trabalho, observado o disposto na Lei Federal nº 1.890 de 13 de Julho de 1953.
 
@@ -80,9 +78,7 @@ Das Funcoes Gratificadas
 
 **§ 1º** - A função gratificada corresponde a uma vantagem acessoria ao vencimento pelo encargo de ghefia ou assessoramento.
 
-**§ 2º** - Salvo nos casos previstos no estatuto dos funcionários, gratificaçãoo de que trata este artigo não Será devida durante os afastamentos, a qualquer titulo, do funcionário em
-
-exercício de função gratificada.
+**§ 2º** - Salvo nos casos previstos no estatuto dos funcionários, gratificaçãoo de que trata este artigo não Será devida durante os afastamentos, a qualquer titulo, do funcionário em exercício de função gratificada.
 
 Art. 11º- Somente poderao ser designados para desempenhar funcoes gratificadas funcionários efetivos da Prefeitura ou servidor estaduais ou Federais, quando postos a disposicao do município.
 
@@ -196,9 +192,7 @@ disposições Gerais e Transitorias
 
 **Art. 32º** - Toda vez que ocorrem duas vagás na classe de "Regente de Classe", ficara automaticamente criado um cargo de Professora Primaria, com curso pedagogico.
 
-**Art. 33º** - Aos ocupantes dos cargos de Engenheiro e Arquiteto Será facultada, a
-
-critério do Prefeito, a prestação de Serviços sob a forma de tempo integral de trabalho.
+**Art. 33º** - Aos ocupantes dos cargos de Engenheiro e Arquiteto Será facultada, a critério do Prefeito, a prestação de Serviços sob a forma de tempo integral de trabalho.
 
 parágrafo Único - Por tenmpo integral de trabalho entende-se a dedicação integral e exclusiva a Prefeitura, com direito a percepcao de gratificaçãoo de valor igual ao vencimento do cargo.
 

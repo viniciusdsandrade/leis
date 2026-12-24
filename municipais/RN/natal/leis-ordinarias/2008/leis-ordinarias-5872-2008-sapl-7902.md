@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/7902"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2008/7902/lei05872-08.pdf"
 sha256_fonte: "967e68543afdb4a49b14c887890324e0588be8e60f8bd901cfe0c56c36004b68"
-sha256_texto: "647578d12d849bde1c02e968cea8c9bb81885a8f9bf162b2d79a20cd388a0fc1"
+sha256_texto: "c6ba684c3cdce38b855caec9a5eece38064ccdf30e76c1f5bd856f56e8797140"
 baixado_em: "2026-12-22"
 ---
 
@@ -194,9 +194,7 @@ III - esteja litigando judicial ou administrativamente com o interessado ou resp
 
 **Art. 23.** Os atos do processo devem realizar-se em dias úteis, no horário normal de funcionamento da repartição na qual tramitar o processo.
 
-**Parágrafo único.** Serão concluídos depois do horário normal os atos já iniciados, cujo adiamento prejudique o curso
-
-regular do procedimento ou cause dano ao interessado ou à Administração.
+**Parágrafo único.** Serão concluídos depois do horário normal os atos já iniciados, cujo adiamento prejudique o curso regular do procedimento ou cause dano ao interessado ou à Administração.
 
 **Art. 24.** Inexistindo disposição específica, os atos do órgão ou autoridade responsável pelo processo e dos administrados que dele participem devem ser praticados no prazo de cinco dias, salvo motivo de força maior.
 
@@ -294,9 +292,7 @@ VI - indicação dos fatos e fundamentos legais pertinentes.
 
 **Art. 46.** Os interessados têm direito à vista do processo e a obter certidões ou cópias reprográficas dos dados e documentos que o integram, ressalvados os dados e documentos de terceiros protegidos por sigilo ou pelo direito à privacidade, à honra e à imagem.
 
-**Art. 47.** O órgão de instrução que não for competente para emitir a decisão final elaborará relatório indicando o
-
-pedido inicial, o conteúdo das fases do procedimento e formulará proposta de decisão, objetivamente justificada, encaminhando o processo à autoridade competente.
+**Art. 47.** O órgão de instrução que não for competente para emitir a decisão final elaborará relatório indicando o pedido inicial, o conteúdo das fases do procedimento e formulará proposta de decisão, objetivamente justificada, encaminhando o processo à autoridade competente.
 
 #### CAPÍTULO XI DO DEVER DE DECIDIR
 
@@ -532,9 +528,7 @@ e) as categorias de destinatários habilitados a receber comunicação desses re
 
 f) se tais registros são transmitidos a outros órgãos estaduais, e quais são esses órgãos.
 
-**Art. 85.** Os dados existentes, cujo conhecimento houver sido ocultado ao interessado, quando de sua solicitação de informações, não poderão, em hipótese alguma, ser utilizados em quaisquer procedimentos que vierem a ser contra
-
-o mesmo instaurados.
+**Art. 85.** Os dados existentes, cujo conhecimento houver sido ocultado ao interessado, quando de sua solicitação de informações, não poderão, em hipótese alguma, ser utilizados em quaisquer procedimentos que vierem a ser contra o mesmo instaurados.
 
 **Art. 86.** Os órgãos ou entidades da Administração, ao coletar informações, devem esclarecer aos interessados:
 

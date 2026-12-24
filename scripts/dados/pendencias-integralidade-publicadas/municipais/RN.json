@@ -443,7 +443,7 @@
     },
     {
       "path": "municipais/RN/natal/leis-ordinarias/2021/leis-ordinarias-7254-2021-sapl-882.md",
-      "sha256_md": "e1f6a5d15a77b4d1ab13ffde415fea5dc6b6b2200186c59061d9028627bcfece",
+      "sha256_md": "485171436827c02c84bc3c4c3d2b181db06986ad04547dbd2d40e8ddfd8d37e0",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "O PDF da Câmara traz como imagem, na página 36, parte do texto ou do anexo: o arquivo traz só o texto em volta.",
       "evidencia": {
@@ -479,7 +479,7 @@
     },
     {
       "path": "municipais/RN/natal/leis-ordinarias/2024/leis-ordinarias-7649-2024-sapl-1620.md",
-      "sha256_md": "012077410171db71b8e89ee1815d8182617d5a7ab274a77df8131dc7ac296f9f",
+      "sha256_md": "3f34b6470e88913241c089d0312e3b137a4e699b17e326605c0489871082e45e",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "O PDF da Câmara traz como imagem, nas páginas 2 e 3, parte do texto ou do anexo: o arquivo traz só o texto em volta.",
       "evidencia": {
@@ -531,7 +531,7 @@
     },
     {
       "path": "municipais/RN/natal/leis-ordinarias/2024/leis-ordinarias-7801-2024-sapl-4032.md",
-      "sha256_md": "37481352332b6fb8d7ed265144f49c5393d8dc1b8194db40dd58bf4b0e2022a5",
+      "sha256_md": "cb5e5146c41073919595da15ed69ed271bf6641e3618b092b2fcdee9b3cd00ae",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "O PDF da Câmara traz como imagem, nas páginas 4 a 9, parte do texto ou do anexo: o arquivo traz só o texto em volta.",
       "evidencia": {

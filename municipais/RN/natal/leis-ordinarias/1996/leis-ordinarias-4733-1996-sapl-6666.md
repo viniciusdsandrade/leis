@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/6666"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1996/6666/lei04733-96.pdf"
 sha256_fonte: "3293e6bc9511d8b809c115a435bfc16e9046d0c28c12ac0dd926eff49fedd2c3"
-sha256_texto: "7e49762906316b6e25f596957510a4d289566bfa8891474cf80b2e46848cb7c6"
+sha256_texto: "991813a9dfca42216604d8a77dede446e5a51d0663905118a4e06729258f7d12"
 baixado_em: "2026-12-22"
 ---
 
@@ -46,9 +46,7 @@ Parágrafo Único - Os valores expressos em UFIR's têm no máximo três casas d
 
 I - do Secretário Municipal de Finanças ou do Procurador Geral do Município, conforme o caso, quando o valor do desconto for igual ou inferior a sete mil e trezentas UFIR's;
 
-II - do Conselho de Desenvolvimento Municipal, ao nível de coordenação
-
-administrativo-financeiro, nos demais casos.
+II - do Conselho de Desenvolvimento Municipal, ao nível de coordenação administrativo-financeiro, nos demais casos.
 
 **§ 1º** - Em qualquer hipótese o desconto de que trata este artigo só se aplica quando o contribuinte efetuar o pagamento mediante procedimento amigável até o dia 30 de março de 1996 e nas condições de liquidação de crédito tributário definidos pela Fazenda Municipal.
 

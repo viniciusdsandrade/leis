@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/7357"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2002/7357/lei05386-02.pdf"
 sha256_fonte: "52001b5efdc2c5fdb92059169cb48f53c52840ed6c110b08fcd2a5626c3c4822"
-sha256_texto: "95ffcaeaa756bf9fe2ddeec4ef4f7d69480d1363e203336c3549909d08ad3249"
+sha256_texto: "e3d43379e5348b1921b3988494a626f6c082257b16997934b505d2365dba0b3c"
 baixado_em: "2026-12-22"
 ---
 
@@ -48,9 +48,7 @@ III - violência doméstica, a agressão praticada por pessoa da mesma família 
 
 **Art. 4º** - Os dados de preenchimento obrigatório e que devem constar do formulário de Notificação Compulsória da Violência contra a Mulher são:
 
-I - Dados de identificação pessoal, com Nome, Idade, Cor, Profissão, número de algum documento de
-
-identificação civil e endereço;
+I - Dados de identificação pessoal, com Nome, Idade, Cor, Profissão, número de algum documento de identificação civil e endereço;
 
 II - motivo de atendimento;
 

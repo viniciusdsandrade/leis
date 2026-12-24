@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/8118"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2010/8118/lei06075-10.pdf"
 sha256_fonte: "0d2ea9f5f72cd4d3322ee7fe74e63127fe6673d6be13b97bfe59e3f17c02910e"
-sha256_texto: "dbacdbb02257df74c71d93bcea152703088af1c81c54996f8e8cfd3ea200d134"
+sha256_texto: "fffa980a0160306a063c2ef4e7ba2bfad175b318e8bb2c6663878212e4882fcf"
 baixado_em: "2026-12-22"
 ---
 
@@ -106,9 +106,7 @@ VIII - 1 (um) representante da Funcarte (Fundação Cultural Capitania das Artes
 
 IX - 1(um) representante da Secretaria da Juventude, Esporte e Lazer, indicado pelo secretário.
 
-**§ 1°** - A função de membro do Conselho será considerada como relevante atividade pública, vedada a sua
-
-remuneração.
+**§ 1°** - A função de membro do Conselho será considerada como relevante atividade pública, vedada a sua remuneração.
 
 **§ 2°** - Os membros integrantes do Conselho a que se refere o caput deste artigo deverão ser composto, majoritariamente, por jovens entre 14 e 30 anos de idade, envolvidos com trabalhos diretamente relacionados ao segmento ao qual pertence.
 

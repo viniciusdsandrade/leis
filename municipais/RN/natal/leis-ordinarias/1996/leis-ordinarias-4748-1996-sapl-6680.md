@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/6680"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1996/6680/lei04748-96.pdf"
 sha256_fonte: "a654179212278bd67f74cae873ff95dd4dede9f32eef3c0b864e4f1a0863576b"
-sha256_texto: "1c7c9d6622afa0e5b52fda026b801aa179ab0c1d10ce7ab6b60ac63c7bbe494c"
+sha256_texto: "b6faa65cb989507b8e96c62f064f172fa223bab8ba1e4628e772354ae733c13b"
 baixado_em: "2026-12-22"
 ---
 
@@ -170,9 +170,7 @@ Parágrafo Único - Os recipientes e contenedores que se apresentarem em desacor
 
 ##### SEÇÃO IV Da Disposição Final do Lixo
 
-**Art. 25** - A destinação e a Disposição Final do Lixo domiciliar, do lixo público e dos resíduos sólidos
-
-especiais, somente poderão ser realizados, respectivamente, em locais e por métodos aprovados pela Companhia de Serviços Urbanos.
+**Art. 25** - A destinação e a Disposição Final do Lixo domiciliar, do lixo público e dos resíduos sólidos especiais, somente poderão ser realizados, respectivamente, em locais e por métodos aprovados pela Companhia de Serviços Urbanos.
 
 #### CAPÍTULO IV Da Coleta, do Transporte e da Disposição Final do Lixo e Resíduos Sólido Especiais Realizadas por Particulares.
 
@@ -208,9 +206,7 @@ III - providenciar a limpeza dos locais públicos. utilizados recolhendo conveni
 
 I- resíduos sólidos declaradamente contaminados, considerados contagiosos ou suspeitos de contaminação, provenientes de estabelecimentos hospitalares, laboratórios, farmácias, drogarias, clínicas, maternidades, ambulatórios, casas de saúde, necrotérios, prontos-socorros, sanitários, consultórios e congêneres;
 
-II - materiais biológicos, assim considerados: restos de tecidos orgânicos, restos de órgãos
-
-humanos ou animais, restos de laboratórios de análises clínicas e de anatomia patológica, animais de experimentação e outros materiais similares.
+II - materiais biológicos, assim considerados: restos de tecidos orgânicos, restos de órgãos humanos ou animais, restos de laboratórios de análises clínicas e de anatomia patológica, animais de experimentação e outros materiais similares.
 
 III - os resíduos sólidos e materiais provenientes de unidades médico-hospitalares, de isolamento, de áreas infectadas ou com pacientes portadores de moléstias infecto-contagiosas, inclusive restos de alimentos, lavagem e o produto de varredura resultante dessas áreas.
 
@@ -376,9 +372,7 @@ Parágrafo Único - Ocorrido a hipótese do artigo, o síndico e o munícipe res
 
 #### CAPÍTULO VII Dos Estabelecimentos Hospitalares e Congêneres
 
-**Art. 66** - Nos hospitais, casas de saúde, prontos-socorros, ambulatórios, centros de saúde sanatórios,
-
-necrotérios, clínicas, laboratórios e estabelecimentos congêneres é obrigatório o uso de incineradores de lixo, fabricados, instalados e operados em consonância com as Normas Técnicas da Companhia de Serviços Urbanos e dotados de capacidade de absorção total dos resíduos produzidos.
+**Art. 66** - Nos hospitais, casas de saúde, prontos-socorros, ambulatórios, centros de saúde sanatórios, necrotérios, clínicas, laboratórios e estabelecimentos congêneres é obrigatório o uso de incineradores de lixo, fabricados, instalados e operados em consonância com as Normas Técnicas da Companhia de Serviços Urbanos e dotados de capacidade de absorção total dos resíduos produzidos.
 
 **§ 1°** - A Companhia de Serviços Urbanos, dependendo das características do estabelecimento definidas em relatório de inspeção, apresentado por Comissão Especial, poderá isentá-lo, total ou parcialmente da obrigação de que trata o artigo anterior, indicando, em cada caso, as soluções que deverão ser adotadas.
 
@@ -590,9 +584,7 @@ XXXVIII - Artigo 56 486,60 UFIR
 
 XXXIV - Artigo 57 Por não atender à notificação da Companhia de Serviços Urbanos dentro do prazo previsto. 486,60 UFIR
 
-XL - Por proceder a qualquer obra de reforma de equipamento de coleta interna e de redução de lixo
-
-sem dispor de licenciamento expedido pela Companhia de Serviços Urbanos; Por manter em funcionamento os referidos equipamentos sem dispor da respectiva licença, Artigo 62 e 63. 243,30 UFIR
+XL - Por proceder a qualquer obra de reforma de equipamento de coleta interna e de redução de lixo sem dispor de licenciamento expedido pela Companhia de Serviços Urbanos; Por manter em funcionamento os referidos equipamentos sem dispor da respectiva licença, Artigo 62 e 63. 243,30 UFIR
 
 XLI - Por manter equipamento de redução de lixo em operação deficiente ou inoperante. 243,30 UFIR
 

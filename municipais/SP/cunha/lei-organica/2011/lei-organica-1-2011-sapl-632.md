@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.cunha.sp.leg.br/norma/632"
 fonte_texto: "https://sapl.cunha.sp.leg.br/media/sapl/public/normajuridica/2011/632/lei_organica_atualizada_07042025.pdf"
 sha256_fonte: "b4527ee5094301e52f6c56abc28e6c9c665ba80e164b1a31532fde021f1fc790"
-sha256_texto: "346ccb353b80cff0eadf44b801cccf4210970680768b9ecfba32b3e105706811"
+sha256_texto: "5e9efb05ce60aa97ba8b5341f4150afe457d6570731558864de3c515157b309e"
 baixado_em: "2026-10-15"
 ---
 
@@ -257,7 +257,7 @@ CAPÍTULO ÚNICO – DA DIVISÃO ADMINISTRATIVA DO MUNICÍPIO
 
 **§1º.** A criação do Distrito poderá efetuar-se mediante fusão de dois ou mais Distritos, que serão suprimidos, sendo dispensada, nesta hipótese, a verificação dos requisitos do art. 8º-E desta Lei Orgânica. (Parágrafo acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
-**§2º.** A lei que aprovar a supressão de Distrito redefinirá o perímetro do Distrito do qual se originou o Distrito suprimido. (Parágrafo acrescentado por Emenda da Resolução nº. 002/2011 de
+**§2º.** A lei que aprovar a supressão de Distrito redefinirá o perímetro do Distrito do qual se originou o Distrito suprimido. (Parágrafo acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
 LEI ORGÂNICA DA ESTÂNCIA CLIMÁTICA DE CUNHA – SP Página 6 de 142
 
@@ -265,7 +265,7 @@ LEI ORGÂNICA DA ESTÂNCIA CLIMÁTICA DE CUNHA – SP Página 6 de 142
 
 **§4º.** A Sede do Município não será objeto de fusão, extinção ou desmembramento. (Parágrafo acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
-**Art. 2º-D.** A lei de criação de Distritos somente será aprovada se obtiver o voto favorável de 2/3 (dois terços) dos membros da Câmara Municipal. (Artigo acrescentado por Emenda da Resolução nº. 002/2011 de
+**Art. 2º-D.** A lei de criação de Distritos somente será aprovada se obtiver o voto favorável de 2/3 (dois terços) dos membros da Câmara Municipal. (Artigo acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
 **Parágrafo único.** A votação obrigatoriamente será em 2 (dois) turnos, com interstício de 10 (dez) dias. (Parágrafo acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
@@ -277,17 +277,17 @@ II - existência de, pelo menos, cinqüenta moradias, escola pública, posto de 
 
 III - a comprovação do atendimento às exigências enumeradas neste artigo far-se-á mediante: (Inciso acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
-a) declaração emitida pela Fundação Instituto Brasileiro de Geografia e Estatística - IBGE de estimativa de população; (Alínea acrescentada por Emenda da Resolução nº. 002/2011 de
+a) declaração emitida pela Fundação Instituto Brasileiro de Geografia e Estatística - IBGE de estimativa de população; (Alínea acrescentada por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
 b) certidão, emitida pelo Tribunal Regional Eleitoral, certificando o número de eleitores; (Alínea acrescentada por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
 c) certidão, emitida pelo Agente Municipal de estatística ou pela repartição fiscal do Município, certificando o número de moradias; (Alínea acrescentada por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
-d) certidão do órgão fazendário Estadual e do Municipal, certificando a arrecadação na respectiva área territorial; (Alínea acrescentada por Emenda da Resolução nº. 002/2011 de
+d) certidão do órgão fazendário Estadual e do Municipal, certificando a arrecadação na respectiva área territorial; (Alínea acrescentada por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
 LEI ORGÂNICA DA ESTÂNCIA CLIMÁTICA DE CUNHA – SP Página 7 de 142
 
-e) certidão emitida pela Prefeitura ou pelas Secretarias de Educação, de Saúde e de Segurança Pública do Estado, certificando a existência de escola pública e de postos de saúde e policial na povoação-sede. (Alínea acrescentada por Emenda da Resolução nº. 002/2011 de
+e) certidão emitida pela Prefeitura ou pelas Secretarias de Educação, de Saúde e de Segurança Pública do Estado, certificando a existência de escola pública e de postos de saúde e policial na povoação-sede. (Alínea acrescentada por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
 **Art. 2º-F.** Na fixação das divisas distritais serão observadas as seguintes normas, além daquelas previstas em lei estadual: (Artigo acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
@@ -303,7 +303,7 @@ IV - é vedada a interrupção de continuidade territorial do Município ou Dist
 
 Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
-**Art. 2º-G.** A alteração da divisão administrativa do Município far-se-á anualmente, através de lei municipal, garantida a participação popular. (Artigo acrescentado por Emenda da Resolução nº. 002/2011 de
+**Art. 2º-G.** A alteração da divisão administrativa do Município far-se-á anualmente, através de lei municipal, garantida a participação popular. (Artigo acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
 **Art. 2º-H.** A instalação do Distrito se fará perante o Juiz de Direito da Comarca, na sede do Distrito. (Artigo acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
@@ -333,11 +333,9 @@ VIII - organizar e prestar os serviços públicos, prioritariamente de forma cen
 
 a) outorga às suas autarquias, entidades para estatais ou fundações;
 
-b) organizar ou prestar, diretamente ou sob regime, concessão ou permissão entre outros, os seguintes serviços: (Alínea modificada por Emenda da Resolução nº. 002/2011 de
+b) organizar ou prestar, diretamente ou sob regime, concessão ou permissão entre outros, os seguintes serviços: (Alínea modificada por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
-1) transporte coletivo, que terá caráter essencial; (Item modificado por Emenda da Resolução nº. 002/2011 de 05/09/2011). 2) abastecimento de água e esgotos sanitários; (Item acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011). 3) mercados, feiras e matadouros locais; (Item acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011). 4) cemitérios e serviços funerários; (Item acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011). 5) iluminação pública; (Item acrescentado por Emenda da Resolução nº. 002/2011 de
-
-6) limpeza pública, coleta domiciliar e destinação final do lixo. (Item acrescentado por
+1) transporte coletivo, que terá caráter essencial; (Item modificado por Emenda da Resolução nº. 002/2011 de 05/09/2011). 2) abastecimento de água e esgotos sanitários; (Item acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011). 3) mercados, feiras e matadouros locais; (Item acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011). 4) cemitérios e serviços funerários; (Item acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011). 5) iluminação pública; (Item acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011). 6) limpeza pública, coleta domiciliar e destinação final do lixo. (Item acrescentado por
 
 Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
@@ -429,13 +427,13 @@ XV - promover e incentivar o turismo como fator de desenvolvimento social econô
 
 XVI - manter, com a cooperação técnica e financeira do Estado e da União, programas de educação pré–escola e do ensino fundamental; (Inciso acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
-XVII - prestar, com a cooperação técnica e financeira do Estado e da União, serviços de atendimento à saúde da população. (Inciso acrescentado por Emenda da Resolução nº. 002/2011 de
+XVII - prestar, com a cooperação técnica e financeira do Estado e da União, serviços de atendimento à saúde da população. (Inciso acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
 ### TÍTULO III – DOS PODERES MUNICIPAIS
 
 **Art. 4º-A.** O Governo Municipal é constituído pelos Poderes Legislativo e Executivo, independentes e harmônicos entre si. (Artigo acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
-**Parágrafo único.** É vedada aos Poderes Municipais a delegação recíproca de atribuições, salvo nos casos previstos nesta Lei Orgânica. (Parágrafo acrescentado por Emenda da Resolução nº. 002/2011 de
+**Parágrafo único.** É vedada aos Poderes Municipais a delegação recíproca de atribuições, salvo nos casos previstos nesta Lei Orgânica. (Parágrafo acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
 LEI ORGÂNICA DA ESTÂNCIA CLIMÁTICA DE CUNHA – SP Página 12 de 142
 
@@ -447,7 +445,7 @@ LEI ORGÂNICA DA ESTÂNCIA CLIMÁTICA DE CUNHA – SP Página 12 de 142
 
 **§1º.** O número de habitantes a ser utilizada como base de cálculo do número de Vereadores será aquele fornecido mediante Certidão, pela Fundação Instituto Brasileiro de Geografia e Estatística – IBGE. (Parágrafo modificado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
-**§2º.** Sempre que for alterado o número de Vereadores na Lei Orgânica, o Presidente da Câmara comunicará ao Tribunal regional Eleitoral. (Parágrafo modificado por Emenda da Resolução nº. 002/2011 de
+**§2º.** Sempre que for alterado o número de Vereadores na Lei Orgânica, o Presidente da Câmara comunicará ao Tribunal regional Eleitoral. (Parágrafo modificado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
 **Art. 6º.** As deliberações da Câmara, salvo disposição em contrário nesta Lei Orgânica, serão tomadas por maioria dos votos, presente a maioria absoluta de seus membros.
 
@@ -511,7 +509,7 @@ f) proteção e integração social das pessoas portadoras de deficiências;
 
 g) proteção ao patrimônio histórico, cultural, artístico, turístico, paisagístico, arquitetônico.
 
-XX – assuntos de interesse local, inclusive suplementando a legislação federal e a estadual, notadamente no que diz respeito: (Inciso acrescentado por Emenda da Resolução nº. 002/2011 de
+XX – assuntos de interesse local, inclusive suplementando a legislação federal e a estadual, notadamente no que diz respeito: (Inciso acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
 LEI ORGÂNICA DA ESTÂNCIA CLIMÁTICA DE CUNHA – SP Página 14 de 142
 
@@ -529,7 +527,7 @@ e) à proteção ao meio ambiente e ao combate à poluição; (Alínea acrescent
 
 f) ao incentivo à indústria e ao comércio; (Alínea acrescentada por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
-g) a criação de distritos industriais; (Alínea acrescentada por Emenda da Resolução nº. 002/2011 de
+g) a criação de distritos industriais; (Alínea acrescentada por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
 h) ao fomento da produção agropecuária e à organização do abastecimento alimentar; (Alínea acrescentada por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
@@ -561,7 +559,7 @@ III - dispor sobre sua organização, funcionamento, política, criação e exti
 
 IV - dar posse ao Prefeito, ao Vice-Prefeito e aos Vereadores;
 
-V - conhecer da renuncia do Prefeito, Vice - Prefeito e Vereadores e afastá-los definitivamente do cargo, nos termos previstos em Lei; (Inciso modificado por Emenda da Resolução nº. 002/2011 de
+V - conhecer da renuncia do Prefeito, Vice - Prefeito e Vereadores e afastá-los definitivamente do cargo, nos termos previstos em Lei; (Inciso modificado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
 VI - conceder licença ao Prefeito, ao Vice - Prefeito e Vereadores para afastamento do cargo, nos termos desta Lei Orgânica; (Inciso modificado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
@@ -571,11 +569,11 @@ LEI ORGÂNICA DA ESTÂNCIA CLIMÁTICA DE CUNHA – SP Página 16 de 142
 
 dias a partir de seu recebimento, observando os seguintes preceitos: (Inciso modificado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
-a) o Parecer do Tribunal somente deixará de prevalecer por decisão de dois terços dos membros da Câmara; (Alínea acrescentada por Emenda da Resolução nº. 002/2011 de
+a) o Parecer do Tribunal somente deixará de prevalecer por decisão de dois terços dos membros da Câmara; (Alínea acrescentada por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
 b) decorrido o prazo de sessenta dias sem deliberação pela Câmara, o Parecer será incluído na Ordem do Dia, sobrestando-se as demais deliberações, até que se ultime a votação; (Alínea acrescentada por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
-c) rejeitadas as contas, serão estas, imediatamente, remetidas ao Ministério Público para os fins de direito. (Alínea acrescentada por Emenda da Resolução nº. 002/2011 de
+c) rejeitadas as contas, serão estas, imediatamente, remetidas ao Ministério Público para os fins de direito. (Alínea acrescentada por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
 VIII – fixar, até 30 (trinta dias) antes da eleição, em uma legislatura para vigorar durante toda a subseqüente, o subsídio do Prefeito, do Vice-Prefeito, dos Vereadores e dos Secretários Municipais, em parcela única e em moeda corrente, vedado o acréscimo de qualquer gratificação, adicional, abono ou prêmio, verba de representação ou outra espécie remuneratória, admitida a atualização monetária a que se refere o inciso X do artigo 37 da Constituição Federal, atendidos os limites constitucionais; (Inciso modificado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
@@ -609,7 +607,7 @@ XX - apreciar os vetos; (Inciso acrescentado por Emenda da Resolução nº. 002/
 
 XXI - decretar a perda do mandato do Prefeito e dos Vereadores, nos casos indicados na Constituição Federal, nesta Lei Orgânica e nas demais legislações pertinentes; (Inciso acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
-XXII - autorizar a realização de empréstimos, aplicações ou acordos externos de qualquer natureza, de interesse do Município. (Inciso acrescentado por Emenda da Resolução nº. 002/2011 de
+XXII - autorizar a realização de empréstimos, aplicações ou acordos externos de qualquer natureza, de interesse do Município. (Inciso acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
 **§1º.** É fixado em trinta dias, prorrogáveis por igual período, desde que a prorrogação seja solicitada e devidamente justificada, o prazo para que os responsáveis pelos órgãos da administração direta e indireta, autárquica e fundacional do Município prestem as informações solicitadas pela Câmara. (Parágrafo acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
@@ -679,7 +677,7 @@ I - Prestado o compromisso pelo Presidente, o Secretário que for designado para
 
 LEI ORGÂNICA DA ESTÂNCIA CLIMÁTICA DE CUNHA – SP Página 20 de 142
 
-**§6º.** O declarante, a seu critério, poderá entregar cópia da declaração anual de bens apresentada a Delegacia da Receita Federal na conformidade da legislação do Imposto sobre a Renda e proventos de qualquer natureza, com as necessárias atualizações, para suprir a exigência contida no caput e nos §§ 4º e 6º deste artigo. (Parágrafo acrescentado por Emenda da Resolução nº. 002/2011 de
+**§6º.** O declarante, a seu critério, poderá entregar cópia da declaração anual de bens apresentada a Delegacia da Receita Federal na conformidade da legislação do Imposto sobre a Renda e proventos de qualquer natureza, com as necessárias atualizações, para suprir a exigência contida no caput e nos §§ 4º e 6º deste artigo. (Parágrafo acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
 **§7º.** O Prefeito que deixar de cumprir o previsto nos §§ 3º e 4º ficará impedido de tomar posse. (Parágrafo acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
@@ -735,7 +733,7 @@ Presidente da Câmara comunicará o fato, dentro de 48 horas, ao Tribunal Region
 
 ###### SUBSEÇÃO IV - DOS DIREITOS E DEVERES DO VEREADOR
 
-**Art. 14.** São direitos dos Vereadores, entre outros: (Artigo alterado por Emenda da Resolução nº. 002/2011 de
+**Art. 14.** São direitos dos Vereadores, entre outros: (Artigo alterado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
 I - inviolabilidade; (Inciso acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
@@ -787,9 +785,9 @@ II - cujo procedimento for declarado incompatível com o decoro parlamentar;
 
 III - sofrer condenação criminal em sentença transitada em julgado; (Inciso modificado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
-IV - faltar, em cada Seção Legislativa Anual, à terça parte ou mais das seções ordinárias da Câmara, salvo licença ou missão por esta autorizada; ou ainda, que deixar de comparecer a 04 (quatro) sessões ordinárias consecutivas; (Inciso modificado por Emenda da Resolução nº. 002/2011 de
+IV - faltar, em cada Seção Legislativa Anual, à terça parte ou mais das seções ordinárias da Câmara, salvo licença ou missão por esta autorizada; ou ainda, que deixar de comparecer a 04 (quatro) sessões ordinárias consecutivas; (Inciso modificado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
-V - não exercer atividade no Município; (Inciso modificado por Emenda da Resolução nº. 002/2011 de
+V - não exercer atividade no Município; (Inciso modificado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
 LEI ORGÂNICA DA ESTÂNCIA CLIMÁTICA DE CUNHA – SP Página 24 de 142
 
@@ -805,11 +803,11 @@ Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
 IX - que utilizar o mandato para a prática de atos de corrupção ou de improbidade administrativa; (Inciso acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
-X - ocorrer falecimento do Vereador. (Inciso acrescentado por Emenda da Resolução nº. 002/2011 de
+X - ocorrer falecimento do Vereador. (Inciso acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
-**§1º.** Considera-se formalizada a renúncia e produzidos todos os seus efeitos para os fins deste artigo, quando protocolada nos serviços administrativos da Câmara Municipal, salvo o disposto no § 4º do artigo 42 desta Lei. (Parágrafo acrescentado por Emenda da Resolução nº. 002/2011 de
+**§1º.** Considera-se formalizada a renúncia e produzidos todos os seus efeitos para os fins deste artigo, quando protocolada nos serviços administrativos da Câmara Municipal, salvo o disposto no § 4º do artigo 42 desta Lei. (Parágrafo acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
-**§2º.** Ocorrido e comprovado o ato ou o fato extintivo, o Presidente da Câmara, logo na primeira sessão, o comunicará ao Plenário, fazendo constar da ata a declaração de extinção do mandato, e convocará o respectivo suplente. (Parágrafo acrescentado por Emenda da Resolução nº. 002/2011 de
+**§2º.** Ocorrido e comprovado o ato ou o fato extintivo, o Presidente da Câmara, logo na primeira sessão, o comunicará ao Plenário, fazendo constar da ata a declaração de extinção do mandato, e convocará o respectivo suplente. (Parágrafo acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
 **§3º.** Se o Presidente da Câmara se omitir na adoção das providências consignadas no parágrafo anterior, o suplente de vereador interessado poderá requerer a declaração de extinção de mandato. (Parágrafo acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
@@ -923,7 +921,7 @@ LEI ORGÂNICA DA ESTÂNCIA CLIMÁTICA DE CUNHA – SP Página 29 de 142
 
 pretende produzir, inclusive o rol de testemunhas que deseja sejam ouvidas no processo, até três; (Alínea acrescentada por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
-e) decorrido o prazo de dez dias, com defesa prévia ou sem ela, a Comissão Processante emitirá parecer dentro de cinco dias, opinando pelo prosseguimento ou pelo arquivamento da denúncia; (Alínea acrescentada por Emenda da Resolução nº. 002/2011 de
+e) decorrido o prazo de dez dias, com defesa prévia ou sem ela, a Comissão Processante emitirá parecer dentro de cinco dias, opinando pelo prosseguimento ou pelo arquivamento da denúncia; (Alínea acrescentada por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
 f) se o parecer opinar pelo arquivamento, será submetido a Plenário, que, pela maioria dos presentes, poderá aprová-lo, caso em que será arquivado, ou rejeitá-lo, hipótese em que o processo terá prosseguimento; (Alínea acrescentada por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
@@ -937,9 +935,9 @@ X - na sessão de julgamento, que só poderá ser aberta com a presença de, no 
 
 LEI ORGÂNICA DA ESTÂNCIA CLIMÁTICA DE CUNHA – SP Página 30 de 142
 
-duas horas para produzir sua defesa oral; (Inciso acrescentado por Emenda da Resolução nº. 002/2011 de
+duas horas para produzir sua defesa oral; (Inciso acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
-XI - concluída a defesa, proceder-se-á a tantas votações quantas forem as infrações articuladas na denúncia, considerando-se afastado definitivamente do cargo o denunciado que for declarado incurso em qualquer das infrações especificadas na denúncia, pelo voto de dois terços, no mínimo, dos membros da Câmara; (Inciso acrescentado por Emenda da Resolução nº. 002/2011 de
+XI - concluída a defesa, proceder-se-á a tantas votações quantas forem as infrações articuladas na denúncia, considerando-se afastado definitivamente do cargo o denunciado que for declarado incurso em qualquer das infrações especificadas na denúncia, pelo voto de dois terços, no mínimo, dos membros da Câmara; (Inciso acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
 XII - concluído o julgamento, o Presidente da Câmara proclamará, imediatamente, o resultado e fará lavrar a ata na qual se consignará a votação sobre cada infração; (Inciso acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
@@ -983,7 +981,7 @@ emenda nº. 03 de 14 de agosto de 1998).
 
 **Art. 23.** Qualquer componente da Mesa poderá ser destituído pelo voto de dois terços dos membros da Câmara, quando faltoso, omisso ou ineficiente no desempenho de suas atribuições regimentais, elegendo-se outro Vereador para completar o mandato.
 
-**Parágrafo único.** O Regimento Interno disporá sobre o processo de destituição e sobre a substituição dos seus membros. (Parágrafo modificado por Emenda da Resolução nº. 002/2011 de
+**Parágrafo único.** O Regimento Interno disporá sobre o processo de destituição e sobre a substituição dos seus membros. (Parágrafo modificado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
 LEI ORGÂNICA DA ESTÂNCIA CLIMÁTICA DE CUNHA – SP Página 32 de 142
 
@@ -1009,7 +1007,7 @@ V - devolver à Prefeitura, no último dia do ano, o saldo da caixa existente;
 
 VI - enviar ao Prefeito, até o dia quinze de março, as contas do exercício anterior; (Inciso modificado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
-VII - declarar a perda do mandato de Vereador, de oficio ou por provocação de qualquer de seus membros ou ainda de partido político representado na Câmara, nas hipóteses previstas, nos incisos VI e VII do artigo 16 desta Lei. (Inciso modificado por Emenda da Resolução nº. 002/2011 de
+VII - declarar a perda do mandato de Vereador, de oficio ou por provocação de qualquer de seus membros ou ainda de partido político representado na Câmara, nas hipóteses previstas, nos incisos VI e VII do artigo 16 desta Lei. (Inciso modificado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
 VIII - propor ação direta de inconstitucionalidade.
 
@@ -1079,7 +1077,7 @@ LEI ORGÂNICA DA ESTÂNCIA CLIMÁTICA DE CUNHA – SP Página 34 de 142
 
 Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
-**Art. 29-B.** As sessões somente poderão ser abertas pelo Presidente da Câmara ou por quem o esteja substituindo, com a presença de, no mínimo, a maioria absoluta de seus membros, sendo as deliberações tomadas pela maioria de votos. (Artigo acrescentado por Emenda da Resolução nº. 002/2011 de
+**Art. 29-B.** As sessões somente poderão ser abertas pelo Presidente da Câmara ou por quem o esteja substituindo, com a presença de, no mínimo, a maioria absoluta de seus membros, sendo as deliberações tomadas pela maioria de votos. (Artigo acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
 **Parágrafo único.** Considerar-se-á presente à sessão o Vereador que assinar o livro ou as folhas de presença até o início da Ordem do Dia e participar de todas as votações. (Parágrafo acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
@@ -1167,7 +1165,7 @@ I - de um terço, no mínimo dos Vereadores;
 
 II - do Prefeito;
 
-III - de cinco por cento, no mínimo, do eleitorado municipal – por meio de iniciativa popular – (Art. 29, XIII da Constituição Federal). (Inciso modificado por Emenda da Resolução nº. 002/2011 de
+III - de cinco por cento, no mínimo, do eleitorado municipal – por meio de iniciativa popular – (Art. 29, XIII da Constituição Federal). (Inciso modificado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
 **§1º.** A proposta será discutida e votada em dois turnos com interstício mínimo de dez dias, considerando-se aprovada se obtiver, em ambas as votações, dois terços dos votos dos membros da Câmara Municipal.
 
@@ -1187,13 +1185,13 @@ II - o voto direto, secreto, universal e periódico; (Inciso acrescentado por Em
 
 III - a separação dos Poderes; (Inciso acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
-IV - os direitos e garantias individuais. (Inciso acrescentado por Emenda da Resolução nº. 002/2011 de
+IV - os direitos e garantias individuais. (Inciso acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
 ##### SEÇÃO III - DAS LEIS COMPLEMENTARES
 
 **Art. 36.** As leis complementares exigem, para sua aprovação, o voto favorável da maioria absoluta dos membros da Câmara.
 
-**Parágrafo único.** São Leis complementares, dentre outras previstas nesta Lei Orgânica as concernentes às seguintes matérias: (Parágrafo modificado por Emenda da Resolução nº. 002/2011 de
+**Parágrafo único.** São Leis complementares, dentre outras previstas nesta Lei Orgânica as concernentes às seguintes matérias: (Parágrafo modificado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
 I - código tributário do Município;
 
@@ -1237,7 +1235,7 @@ III – disponham sobre matéria orçamentária, e a que autorize a abertura de 
 
 **§2º.** A iniciativa popular de leis de interesse especifico do Município, da cidade ou de bairros realiza-se mediante a apresentação de proposta subscrita por, no mínimo, cinco por cento do eleitorado municipal.
 
-**§3°.** A iniciativa popular será exercida pela apresentação, à Câmara Municipal, de projeto de lei subscrito por, no mínimo 5% (cinco por cento) do eleitorado do Município, contendo assunto de interesse específico do Município. (Parágrafo acrescentado por Emenda da Resolução nº. 002/2011 de
+**§3°.** A iniciativa popular será exercida pela apresentação, à Câmara Municipal, de projeto de lei subscrito por, no mínimo 5% (cinco por cento) do eleitorado do Município, contendo assunto de interesse específico do Município. (Parágrafo acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
 LEI ORGÂNICA DA ESTÂNCIA CLIMÁTICA DE CUNHA – SP Página 40 de 142
 
@@ -1245,7 +1243,7 @@ LEI ORGÂNICA DA ESTÂNCIA CLIMÁTICA DE CUNHA – SP Página 40 de 142
 
 **§5°.** A tramitação dos projetos de lei de iniciativa popular obedecerá às normas relativas ao processo legislativo. (Parágrafo acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
-**§6°.** Caberá ao Regimento Interno da Câmara Municipal dispor sobre o modo pelo qual os projetos de iniciativa popular serão defendidos na Tribuna da Câmara Municipal, assegurando-se o efetivo exercício desse direito. (Parágrafo acrescentado por Emenda da Resolução nº. 002/2011 de
+**§6°.** Caberá ao Regimento Interno da Câmara Municipal dispor sobre o modo pelo qual os projetos de iniciativa popular serão defendidos na Tribuna da Câmara Municipal, assegurando-se o efetivo exercício desse direito. (Parágrafo acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
 **Art. 38-A.** É de competência exclusiva da Mesa da Câmara a iniciativa de leis que disponham sobre: (Artigo acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
@@ -1385,7 +1383,7 @@ LEI ORGÂNICA DA ESTÂNCIA CLIMÁTICA DE CUNHA – SP Página 46 de 142
 
 **§7º.** O balancete do Município, relativo à receita e despesa do mês anterior, será encaminhado à Câmara e publicado mensalmente até o dia 20 (vinte) mediante edital afixado, em local de fácil acesso, na sede da Prefeitura e da Câmara, bem como no site oficial das respectivas instituições. (Parágrafo acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
-**§8º.** As contas do Prefeito, prestadas anualmente, serão julgadas pela Câmara Municipal dentro de 60 (sessenta) dias após o recebimento do parecer prévio do Tribunal de Contas do Estado de São Paulo, podendo esse prazo ser prorrogado, por igual período, a requerimento fundamentado da Comissão de Finanças e orçamentos. (Parágrafo acrescentado por Emenda da Resolução nº. 002/2011 de
+**§8º.** As contas do Prefeito, prestadas anualmente, serão julgadas pela Câmara Municipal dentro de 60 (sessenta) dias após o recebimento do parecer prévio do Tribunal de Contas do Estado de São Paulo, podendo esse prazo ser prorrogado, por igual período, a requerimento fundamentado da Comissão de Finanças e orçamentos. (Parágrafo acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
 **§9º.** No processo de julgamento das contas, com apontamento do Tribunal de Contas, deverá ser observado os princípios constitucionais do contraditório e da ampla defesa, sob pena nulidade. (Parágrafo acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
@@ -1401,7 +1399,7 @@ III - exercer o controle das operações de crédito, avais e garantias, bem com
 
 IV - apoiar o controle externo no exercício de sua missão institucional.
 
-V – Verificar a execução dos contratos. (Inciso acrescentado por Emenda da Resolução nº. 002/2011 de
+V – Verificar a execução dos contratos. (Inciso acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
 **§1º.** Os responsáveis pelo controle interno, ao tomarem conhecimento de qualquer irregularidade, dela darão ciência ao Tribunal de Contas do Estado, sob pena de responsabilidade solidária. (Parágrafo modificado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
@@ -1443,11 +1441,11 @@ Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
 **§4º.** Se o cargo for declarado vago proceder-se-á, nos termos do art. 59 deste dispositivo legal. (Parágrafo acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
-**Art. 51-A.** O exercício do mandato dar-se-á, automaticamente, com a posse, assumindo o Prefeito todos os direitos e obrigações inerentes ao cargo. (Artigo acrescentado por Emenda da Resolução nº. 002/2011 de
+**Art. 51-A.** O exercício do mandato dar-se-á, automaticamente, com a posse, assumindo o Prefeito todos os direitos e obrigações inerentes ao cargo. (Artigo acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
 ###### SUBSEÇÃO III - DAS INCOMPATIBILIDADES
 
-**Art. 52.** O Prefeito e o Vice-Prefeito não poderão: (Artigo modificado por Emenda da Resolução nº. 002/2011 de
+**Art. 52.** O Prefeito e o Vice-Prefeito não poderão: (Artigo modificado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
 I – desde a expedição do diploma: (Inciso modificado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
@@ -1459,7 +1457,7 @@ b) patrocinar causas de qualquer natureza contra o Município ou suas entidades 
 
 LEI ORGÂNICA DA ESTÂNCIA CLIMÁTICA DE CUNHA – SP Página 49 de 142
 
-c) ser diretor, proprietário ou sócio de empresa contratada pelo Município ou que dela receba privilégios ou favores. (Alínea acrescentada por Emenda da Resolução nº. 002/2011 de
+c) ser diretor, proprietário ou sócio de empresa contratada pelo Município ou que dela receba privilégios ou favores. (Alínea acrescentada por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
 II – Desde a posse: (Inciso modificado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
@@ -1483,7 +1481,7 @@ Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
 **Art. 54.** Para concorrer a outro cargo eletivo, o Prefeito e o Vice-Prefeito devem renunciar ao mandato até 06 (seis) meses antes do pleito. (art. 14, § 6º da Constituição Federal). (Artigo modificado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
-**Art. 55.** A idade eleitoral mínima dos candidatos a Prefeito e a Vice-Prefeito é de 21 (vinte e um) anos. (art. 14, § 3º, VI, “c” da Constituição Federal). (Artigo modificado por Emenda da Resolução nº. 002/2011 de
+**Art. 55.** A idade eleitoral mínima dos candidatos a Prefeito e a Vice-Prefeito é de 21 (vinte e um) anos. (art. 14, § 3º, VI, “c” da Constituição Federal). (Artigo modificado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
 ###### SUBSEÇÃO IV - DA INELEGIBILIDADE
 
@@ -1587,7 +1585,7 @@ XVIII - delegar, por decreto, a autoridade do executivo, funções administrativ
 
 LEI ORGÂNICA DA ESTÂNCIA CLIMÁTICA DE CUNHA – SP Página 53 de 142
 
-observada legislação federal e estadual; (Inciso modificado por Emenda da Resolução nº. 002/2011 de
+observada legislação federal e estadual; (Inciso modificado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
 XIX - prestar à Câmara, dentro de 15 (dias), as informações solicitadas, salvo prorrogação, a seu pedido e por prazo determinado, em face de complexidade da matéria ou dificuldade inerente às respectivas fontes de informação; (Inciso modificado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
@@ -1621,7 +1619,7 @@ XXXII - comunicar ao Cartório de Registro de Imóveis as denominações e as al
 
 LEI ORGÂNICA DA ESTÂNCIA CLIMÁTICA DE CUNHA – SP Página 54 de 142
 
-XXXIII - aprovar projetos de edificação para ruas e planos de loteamento, arruamento e zoneamento urbano ou para fins urbanos; (Inciso modificado por Emenda da Resolução nº. 002/2011 de
+XXXIII - aprovar projetos de edificação para ruas e planos de loteamento, arruamento e zoneamento urbano ou para fins urbanos; (Inciso modificado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
 XXXIV - apresentar à Câmara, ao fim de cada sessão legislativa, mensagem sobre a situação do Município, solicitando medidas de interesse público;
 
@@ -1659,9 +1657,9 @@ LEI ORGÂNICA DA ESTÂNCIA CLIMÁTICA DE CUNHA – SP Página 55 de 142
 
 patrimonial e orçamentário, e demonstração das variações patrimoniais em forma sintética; (Alínea acrescentada por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
-f) a cada dois meses, os gastos com manutenção e desenvolvimento do ensino, indicando o percentual em relação à receita. (Alínea acrescentada por Emenda da Resolução nº. 002/2011 de
+f) a cada dois meses, os gastos com manutenção e desenvolvimento do ensino, indicando o percentual em relação à receita. (Alínea acrescentada por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
-g) as publicações previstas neste inciso serão encaminhadas, concomitantemente, à Câmara Municipal, em cópias. (Alínea acrescentada por Emenda da Resolução nº. 002/2011 de
+g) as publicações previstas neste inciso serão encaminhadas, concomitantemente, à Câmara Municipal, em cópias. (Alínea acrescentada por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
 XXXVI - exercer outras atribuições previstas nesta Lei Orgânica. (Inciso acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
@@ -1735,9 +1733,9 @@ VI – a lei orçamentária; (Art. 48, VI, da Constituição do Estado). (Inciso
 
 VII – o cumprimento das leis e decisões judiciais; (Art. 48, VII, da Constituição do Estado). (Inciso acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
-Parágrafo Único. As normas de processo e julgamento bem como a definição desses crimes, são as estabelecidas pela legislação federal. (Parágrafo acrescentado por Emenda da Resolução nº. 002/2011 de
+Parágrafo Único. As normas de processo e julgamento bem como a definição desses crimes, são as estabelecidas pela legislação federal. (Parágrafo acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
-**Art. 73-B.** Admitida a acusação contra o Prefeito por dois terços da Câmara Municipal, será ele submetido a julgamento pelo Tribunal de Justiça do Estado nas infrações penais comuns, e nos crimes de responsabilidade perante a Câmara Municipal. (Artigo acrescentado por Emenda da Resolução nº. 002/2011 de
+**Art. 73-B.** Admitida a acusação contra o Prefeito por dois terços da Câmara Municipal, será ele submetido a julgamento pelo Tribunal de Justiça do Estado nas infrações penais comuns, e nos crimes de responsabilidade perante a Câmara Municipal. (Artigo acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
 (art. 49 da Constituição do Estado). (art. 29, X, da C.F.). (Decreto-lei 201, de 27 de fevereiro de 1967).
 
@@ -1751,7 +1749,7 @@ LEI ORGÂNICA DA ESTÂNCIA CLIMÁTICA DE CUNHA – SP Página 58 de 142
 
 (Art. 49, §4º da Constituição do Estado). (Art. 86, §2º da Constituição Federal).
 
-**Art. 73-C.** A Câmara Municipal poderá cassar o mandato do Prefeito quando, em processo regular, observando os princípios do artigo seguinte, com os meios e recursos a ela inerentes, concluir-se pela prática de infração político-administrativa. (Artigo acrescentado por Emenda da Resolução nº. 002/2011 de
+**Art. 73-C.** A Câmara Municipal poderá cassar o mandato do Prefeito quando, em processo regular, observando os princípios do artigo seguinte, com os meios e recursos a ela inerentes, concluir-se pela prática de infração político-administrativa. (Artigo acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
 **Art. 73-D.** O processo de cassação do mandato do Prefeito pela Câmara será regulado pelo Regimento Interno da Câmara Municipal e legislação federal específica, observados os seguintes princípios e procedimentos: (Artigo acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
@@ -1881,7 +1879,7 @@ XI – a lei fixará o limite máximo e a relação de valores entre a maior e a
 
 XII – os vencimentos dos cargos do Poder Legislativo não poderão ser superiores aos pagos pelo Poder Executivo. (Inciso acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
-XIII – é vedada a vinculação ou equiparação de vencimentos para efeito de remuneração de pessoal do serviço público, ressalvado o disposto no inciso anterior e permitida isonomia de vencimentos para cargos e atribuições iguais ou assemelhados do mesmo poder ou entre servidores do Poder Executivo e Legislativo, ressalvadas as vantagens de caráter individuais ou por natureza ou local de trabalho; (Inciso acrescentado por Emenda da Resolução nº. 002/2011 de
+XIII – é vedada a vinculação ou equiparação de vencimentos para efeito de remuneração de pessoal do serviço público, ressalvado o disposto no inciso anterior e permitida isonomia de vencimentos para cargos e atribuições iguais ou assemelhados do mesmo poder ou entre servidores do Poder Executivo e Legislativo, ressalvadas as vantagens de caráter individuais ou por natureza ou local de trabalho; (Inciso acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
 XIV – os acréscimos pecuniários percebidos por servidor público não serão computados nem acumulados para fins de concessão de acréscimos ulteriores, sob o mesmo título ou idêntico fundamento; (Inciso acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
@@ -1903,13 +1901,13 @@ XVII – a proibição de acumular estende-se a empregos e funções e abrange a
 
 XVIII – a administração fazendária e seus servidores fiscais terão, dentro de suas áreas de competência e jurisdição, precedência sobre os demais setores administrativos, na forma da lei. (Inciso acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
-XIX – A administração tributária essencial ao funcionamento do Município, exercida por servidores de carreira específica, terá recursos prioritários para a realização de suas atividades e atuará de forma integrada com administrações tributárias da União e dos Estados, inclusive com compartilhamento de cadastros e informações fiscais, na forma da lei ou convênio (E. Constitucional Estadual 21, de 14/02/2006). (Inciso acrescentado por Emenda da Resolução nº. 002/2011 de
+XIX – A administração tributária essencial ao funcionamento do Município, exercida por servidores de carreira específica, terá recursos prioritários para a realização de suas atividades e atuará de forma integrada com administrações tributárias da União e dos Estados, inclusive com compartilhamento de cadastros e informações fiscais, na forma da lei ou convênio (E. Constitucional Estadual 21, de 14/02/2006). (Inciso acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
-XX – somente por lei específica poderão ser criadas empresa pública, sociedade de economia mista, autarquia ou fundações públicas. (Inciso acrescentado por Emenda da Resolução nº. 002/2011 de
+XX – somente por lei específica poderão ser criadas empresa pública, sociedade de economia mista, autarquia ou fundações públicas. (Inciso acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
 XXI – depende de autorização legislativa, em cada caso, a criação de subsidiárias das entidades mencionadas no inciso anterior, assim como a participação de qualquer delas em empresa privada; (Inciso acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
-XXII – fica instituída a obrigatoriedade de um Diretor Representante e de um Conselho de Representantes eleitos pelos servidores e empregados públicos, nas autarquias, sociedades de economia mista e fundações instituídas ou mantidas pelo Poder Público, cabendo à lei definir os limites de sua competência e atuação; (Inciso acrescentado por Emenda da Resolução nº. 002/2011 de
+XXII – fica instituída a obrigatoriedade de um Diretor Representante e de um Conselho de Representantes eleitos pelos servidores e empregados públicos, nas autarquias, sociedades de economia mista e fundações instituídas ou mantidas pelo Poder Público, cabendo à lei definir os limites de sua competência e atuação; (Inciso acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
 (Decreto-Lei Complementar Estadual 07, de 06/11/1969). (Lei Complementar Estadual 417, de 22/10/1985).
 
@@ -1923,7 +1921,7 @@ XXIV – os órgãos da Administração direta e indireta ficam obrigados a cons
 
 XXV – ressalvados os casos especificados na legislação, as obras, serviços, compras e alienações serão contratados mediante processo de licitação pública que assegure igualdade de condições a todos os concorrentes, com cláusulas que estabeleçam obrigações de pagamento, mantidas as condições efetivas da proposta, nos termos da lei, exigindo-se a qualificação técnico-econômica indispensável à garantia do cumprimento das obrigações; (Inciso acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
-XXVI – ao servidor público que tiver sua capacidade de trabalho reduzida em decorrência de acidente de trabalho ou doença do trabalho, será garantida a transferência para locais ou atividades compatíveis com sua situação; (Inciso acrescentado por Emenda da Resolução nº. 002/2011 de
+XXVI – ao servidor público que tiver sua capacidade de trabalho reduzida em decorrência de acidente de trabalho ou doença do trabalho, será garantida a transferência para locais ou atividades compatíveis com sua situação; (Inciso acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
 XXVII – é vedada a estipulação de limite de idade para ingresso por concurso público na administração direta, empresa pública, sociedade de economia mista, autarquias e fundações públicas; (Inciso acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
@@ -1967,7 +1965,7 @@ LEI ORGÂNICA DA ESTÂNCIA CLIMÁTICA DE CUNHA – SP Página 66 de 142
 
 **Art. 83-A.** O Município manterá os livros que forem necessários ao registro de seus serviços e obrigatoriamente os de: (Artigo acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
-I – termo de compromisso e posse; (Inciso acrescentado por Emenda da Resolução nº. 002/2011 de
+I – termo de compromisso e posse; (Inciso acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
 II – declaração de bens; (Inciso acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
@@ -1975,7 +1973,7 @@ III – ata das sessões da Câmara; (Inciso acrescentado por Emenda da Resoluç
 
 IV – registro de leis, decretos, resoluções, regulamentos, instruções e portarias; (Inciso acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
-V - cópias de correspondências oficiais; (Inciso acrescentado por Emenda da Resolução nº. 002/2011 de
+V - cópias de correspondências oficiais; (Inciso acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
 VI – protocolo, índice de papéis e livros arquivados; (Inciso acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
@@ -1991,13 +1989,13 @@ XI – concessões e permissões de bens imóveis e de serviços; (Inciso acresc
 
 LEI ORGÂNICA DA ESTÂNCIA CLIMÁTICA DE CUNHA – SP Página 67 de 142
 
-XII – tombamento de bens imóveis; (Inciso acrescentado por Emenda da Resolução nº. 002/2011 de
+XII – tombamento de bens imóveis; (Inciso acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
-XIII – registro de loteamentos aprovados. (Inciso acrescentado por Emenda da Resolução nº. 002/2011 de
+XIII – registro de loteamentos aprovados. (Inciso acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
 **§1º.** Os livros serão abertos, rubricados e encerrados pelo Prefeito, pelo Presidente da Câmara, conforme o caso, ou por funcionário designado para tal fim. (Parágrafo acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
-**§2º.** Os livros referidos neste artigo poderão ser substituídos por fichas ou outro sistema, convenientemente autenticado. (Parágrafo acrescentado por Emenda da Resolução nº. 002/2011 de
+**§2º.** Os livros referidos neste artigo poderão ser substituídos por fichas ou outro sistema, convenientemente autenticado. (Parágrafo acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
 **§3º.** Sempre que possível, os Poderes Municipais farão seus registros pelos meios de informática. (Parágrafo acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
@@ -2073,7 +2071,7 @@ III – os recursos para atendimento das respectivas despesas; (Inciso acrescent
 
 IV – os prazos para seu início e conclusão, acompanhados da respectiva justificação; (Inciso acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
-**§1º.** Nenhuma obra, serviço ou melhoramento, salvo casos de extrema urgência, será executada sem prévio orçamento de seu custo; (Parágrafo acrescentado por Emenda da Resolução nº. 002/2011 de
+**§1º.** Nenhuma obra, serviço ou melhoramento, salvo casos de extrema urgência, será executada sem prévio orçamento de seu custo; (Parágrafo acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
 **§2º.** As obras públicas poderão ser executadas pela Prefeitura, por suas autarquias e demais entidades da administração indireta, e por terceiros, mediante licitação; (Parágrafo acrescentado por
 
@@ -2095,7 +2093,7 @@ Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
 **Art. 100-C.** Todas as obras realizadas pelo Poder Público, bem como pelo particular, deverão observar a legislação municipal e só poderão ser iniciadas se previamente aprovadas pelos órgãos competentes do Município. (Artigo acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
-**Art. 100-D.** Cabe ao Poder Executivo, sob pena de responsabilidade, embargar qualquer obra pública ou particular que esteja sendo construída sem o devido alvará de construção ou em desacordo com ele, ou, ainda, em desacordo com a legislação vigente. (Artigo acrescentado por Emenda da Resolução nº. 002/2011 de
+**Art. 100-D.** Cabe ao Poder Executivo, sob pena de responsabilidade, embargar qualquer obra pública ou particular que esteja sendo construída sem o devido alvará de construção ou em desacordo com ele, ou, ainda, em desacordo com a legislação vigente. (Artigo acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
 **Parágrafo único.** Desrespeitado o embargo, o Executivo deverá promover imediatamente o embargo judicial. (Parágrafo acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
@@ -2193,11 +2191,11 @@ LEI ORGÂNICA DA ESTÂNCIA CLIMÁTICA DE CUNHA – SP Página 74 de 142
 
 responsabilidade pela guarda, conservação, dano e devolução do bem recebido e por qualquer diferença remuneratória que vier ser apurada, conforme regulado em lei. (Artigo acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
-**Parágrafo único.** A taxa será calculada levando-se em conta, entre outros, os seguintes fatores: horas trabalhadas, gastos de combustível, percentual de depreciação do bem, valor das horas trabalhadas e outros possam vir incidir. (Parágrafo acrescentado por Emenda da Resolução nº. 002/2011 de
+**Parágrafo único.** A taxa será calculada levando-se em conta, entre outros, os seguintes fatores: horas trabalhadas, gastos de combustível, percentual de depreciação do bem, valor das horas trabalhadas e outros possam vir incidir. (Parágrafo acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
 **Art. 110-B.** Os bens municipais podem ser utilizados, tomadas as cautelas devidas, para a publicidade particular, desde que remuneradas. (Artigo acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
-**Parágrafo único.** A remuneração poderá ser dispensada quando a publicidade veicular informações de interesse público. (Parágrafo acrescentado por Emenda da Resolução nº. 002/2011 de
+**Parágrafo único.** A remuneração poderá ser dispensada quando a publicidade veicular informações de interesse público. (Parágrafo acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
 **Art. 110-C.** O parcelamento de áreas municipais sé é permitido para fins industriais e para habitações de interesse social, vedada em qualquer hipótese a doação de lote. (Artigo acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
@@ -2205,7 +2203,7 @@ responsabilidade pela guarda, conservação, dano e devolução do bem recebido 
 
 **Art. 110-E.** O meio ambiente ecologicamente equilibrado constitui bem público de uso comum do povo, impondo-se ao Governo municipal o dever de defendê-lo e preservá-lo. (Artigo acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
-**Art. 110-F.** Os bens municipais são imprescritíveis. (Artigo acrescentado por Emenda da Resolução nº. 002/2011 de
+**Art. 110-F.** Os bens municipais são imprescritíveis. (Artigo acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
 **Art. 110-G.** Qualquer cidadão, observada a legislação específica, é parte legítima para propor ação popular para anular ato lesivo ao patrimônio municipal ou de entidade da qual o Município participe. (Artigo acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
@@ -2473,7 +2471,7 @@ Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
 **Art. 141-D.** A concessão ou ampliação do incentivo ou benefício de natureza tributária da qual decorra renúncia de receita deverá estar acompanhada de estimativa de impacto orçamentário-financeiro no exercício em que de3va iniciar a sua vigência e nos dois seguintes, atender ao disposto na Lei de Diretrizes Orçamentárias e a pelo menos uma das seguintes condições: (Artigo acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
-I – demonstrações, pelo proponente, de que a renúncia foi considerada na estimativa de receita da lei orçamentária e de que não afetará as metas de resultados fiscais previstas no anexo próprio da lei de diretrizes orçamentárias. (Inciso acrescentado por Emenda da Resolução nº. 002/2011 de
+I – demonstrações, pelo proponente, de que a renúncia foi considerada na estimativa de receita da lei orçamentária e de que não afetará as metas de resultados fiscais previstas no anexo próprio da lei de diretrizes orçamentárias. (Inciso acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
 II – estar acompanhada de medidas de compensação, como aumento de receita proveniente de elevação de alíquotas, ampliação na base de cálculo, majoração ou criação de tributo ou contribuição. (Inciso acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
@@ -2545,7 +2543,7 @@ b) ter alíquotas diferenciadas de acordo com a localização e uso do imóvel. 
 
 **Parágrafo único.** A transferência das tributações previstas neste artigo compreende as garantias e os privilégios processuais que competem ao município e, por ato unilateral seu, pode ser revogada a qualquer tempo. (Parágrafo modificado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
-**Art. 145.** Não constitui delegação de competência o consentimento para a iniciativa privada do encargo de arrecadação de tributos e taxas municipais. (Artigo modificado por Emenda da Resolução nº. 002/2011 de
+**Art. 145.** Não constitui delegação de competência o consentimento para a iniciativa privada do encargo de arrecadação de tributos e taxas municipais. (Artigo modificado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
 **Art. 146.** Sempre que possível, os impostos terão caráter pessoal e sempre serão graduados segundo a capacidade econômica do contribuinte, facultado à administração tributária especialmente para conferir efetivamente a esses objetivos, identificar, respeitados os direitos individuais e nos termos da lei, o patrimônio, os rendimentos e as atividades econômicas do contribuinte. (Artigo modificado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
@@ -2581,7 +2579,7 @@ c) patrimônio, renda ou serviços dos partidos políticos, inclusive suas funda
 
 d) livros, jornais, periódicos e papel destinado à sua impressão.
 
-VII - conceder qualquer anistia ou remissão que envolva matéria tributária ou previdenciária, senão mediante edição de lei específica; (Inciso acrescentado por Emenda da Resolução nº. 002/2011 de
+VII - conceder qualquer anistia ou remissão que envolva matéria tributária ou previdenciária, senão mediante edição de lei específica; (Inciso acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
 LEI ORGÂNICA DA ESTÂNCIA CLIMÁTICA DE CUNHA – SP Página 88 de 142
 
@@ -2625,7 +2623,7 @@ Lei complementar Federal. (Inciso modificado por Emenda da Resolução nº. 002/
 
 **Parágrafo único.** O imposto previsto no inciso I deverá ser progressivo nos termos da Lei Municipal, deforma a assegurar o cumprimento da função social da propriedade.
 
-**Art. 153.** Lei Municipal estabelecerá critérios objetivos para a edição e atualização da planta genérica de valores de imóveis, de dois em dois anos, tendo em vista a incidência do imposto previsto no inciso I do artigo anterior e no inciso II do artigo 152 desta Lei. (Artigo modificado por Emenda da Resolução nº. 002/2011 de
+**Art. 153.** Lei Municipal estabelecerá critérios objetivos para a edição e atualização da planta genérica de valores de imóveis, de dois em dois anos, tendo em vista a incidência do imposto previsto no inciso I do artigo anterior e no inciso II do artigo 152 desta Lei. (Artigo modificado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
 **Art. 154.** O Executivo fica obrigado a apurar o valor venal dos imóveis, de acordo com os valores imobiliários vigentes mensalmente (bimestral, trimestral, ou á data de cada transação), para fins, de cobrança do imposto a que se refere o inciso II do artigo 152 desta Lei. (Artigo suprimido por Emenda da Resolução nº. 002/2011 de 05/09/2011). (matéria já contemplada no artigo anterior).
 
@@ -2673,7 +2671,7 @@ LEI ORGÂNICA DA ESTÂNCIA CLIMÁTICA DE CUNHA – SP Página 91 de 142
 
 § 5º, inciso II do artigo 153 da Constituição Federal. (Inciso modificado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
-VIII - 25% (vinte e cinco) por cento dos recursos que o Estado receber nos termos do artigo 167, inciso III da Constituição Estadual. (Inciso acrescentado por Emenda da Resolução nº. 002/2011 de
+VIII - 25% (vinte e cinco) por cento dos recursos que o Estado receber nos termos do artigo 167, inciso III da Constituição Estadual. (Inciso acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
 **§1º.** As parcelas da receita pertencentes aos Municípios mencionadas no inciso IV serão creditadas conforme os seguintes critérios:
 
@@ -2705,11 +2703,11 @@ III - os orçamentos anuais.
 
 LEI ORGÂNICA DA ESTÂNCIA CLIMÁTICA DE CUNHA – SP Página 92 de 142
 
-I - O orçamento fiscal referente aos poderes locais, seus fundos, órgãos e entidades da administração direta e indireta, autárquica e fundacional, inclusive autarquias e fundações instituídas e mantidas pelo Poder Público; (Inciso modificado por Emenda da Resolução nº. 002/2011 de
+I - O orçamento fiscal referente aos poderes locais, seus fundos, órgãos e entidades da administração direta e indireta, autárquica e fundacional, inclusive autarquias e fundações instituídas e mantidas pelo Poder Público; (Inciso modificado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
 II - O orçamento da seguridade social, abrangendo todas as entidades vinculadas à Administração Municipal;
 
-III - o orçamento das empresas em que o Município, direta ou indiretamente, detenha a maioria do capital social com direito a voto; (Inciso acrescentado por Emenda da Resolução nº. 002/2011 de
+III - o orçamento das empresas em que o Município, direta ou indiretamente, detenha a maioria do capital social com direito a voto; (Inciso acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
 IV - as prioridades dos órgãos da administração direta e indireta e suas respectivas metas, incluindo a despesa do capital para o exercício subseqüente. (Inciso acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
@@ -2759,7 +2757,7 @@ b) com os dispositivos do texto do Projeto de Lei.
 
 **Art. 160-A.** O Prefeito enviará a Câmara Municipal: (Artigo acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
-I - até o dia 15 de agosto do primeiro ano do mandato do Prefeito eleito, o projeto de lei dispondo sobre o Plano Plurianual; (Inciso acrescentado por Emenda da Resolução nº. 002/2011 de
+I - até o dia 15 de agosto do primeiro ano do mandato do Prefeito eleito, o projeto de lei dispondo sobre o Plano Plurianual; (Inciso acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
 LEI ORGÂNICA DA ESTÂNCIA CLIMÁTICA DE CUNHA – SP Página 94 de 142
 
@@ -2777,7 +2775,7 @@ Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
 II - antes do recesso de julho, a Lei de Diretrizes Orçamentárias; e (Inciso acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
-III - antes do recesso de julho, a Lei de Diretrizes Orçamentárias, não podendo a sessão legislativa ser interrompida sem a sua aprovação. (Inciso acrescentado por Emenda da Resolução nº. 002/2011 de
+III - antes do recesso de julho, a Lei de Diretrizes Orçamentárias, não podendo a sessão legislativa ser interrompida sem a sua aprovação. (Inciso acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
 IV - até o final do exercício a Lei do Orçamento anual. (Inciso acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
@@ -2793,7 +2791,7 @@ LEI ORGÂNICA DA ESTÂNCIA CLIMÁTICA DE CUNHA – SP Página 95 de 142
 
 **Parágrafo único.** As dotações anuais dos planos plurianuais deverão ser incluídas no orçamento de cada exercício, para utilização do respectivo crédito. (Parágrafo acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
-**Artigo 160-G.** O orçamento será uno, incorporando-se, obrigatoriamente na receita, todos os tributos, rendas e suprimentos de fundos e incluindo-se discriminadamente, na despesa, as dotações necessárias ao custeio de todos os serviços municipais. (Artigo acrescentado por Emenda da Resolução nº. 002/2011 de
+**Artigo 160-G.** O orçamento será uno, incorporando-se, obrigatoriamente na receita, todos os tributos, rendas e suprimentos de fundos e incluindo-se discriminadamente, na despesa, as dotações necessárias ao custeio de todos os serviços municipais. (Artigo acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
 **Artigo 160-H.** Os recursos correspondentes às dotações orçamentárias, compreendidos os créditos suplementares e especiais, destinados à Câmara Municipal, ser-lhe-ão entregues até o dia 20 de cada mês. (Artigo acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011). Artigo 160-I. A despesa com pessoal ativo e inativo do Município não poderá exceder os limites estabelecidos na lei complementar 101/00, e na forma prevista no artigo 169 da Constituição Federal. (Artigo acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
@@ -2807,7 +2805,7 @@ Lei Complementar 101, de 05 de maio de 2000). (Parágrafo acrescentado por Emend
 
 **Art. 160-K.** Os recursos correspondentes às dotações orçamentárias, inclusive créditos suplementares e especiais, destinados ao Poder Legislativo, ser-lhe-ão entregues até o dia vinte de cada mês, na forma da lei. (Artigo acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
-**Art. 160-L.** A despesa com o pessoal ativo e inativo do Município não poderá exceder os limites estabelecidos em lei complementar federal. (Artigo acrescentado por Emenda da Resolução nº. 002/2011 de
+**Art. 160-L.** A despesa com o pessoal ativo e inativo do Município não poderá exceder os limites estabelecidos em lei complementar federal. (Artigo acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
 LEI ORGÂNICA DA ESTÂNCIA CLIMÁTICA DE CUNHA – SP Página 96 de 142
 
@@ -2879,7 +2877,7 @@ V - acompanhamento e avaliação de serviços pelos órgãos cedentes.
 
 **§1º.** A permissão será delegada a título precário, sem prazo, e por Lei, onde todas as condições de delegação e os direitos e obrigações dos partícipes estarão estabelecidos, consoante previsto em lei, no edital e na proposta vencedora. (Parágrafo acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
-**§2º.** A concessão será delegada por contrato, onde todas as condições da delegação e os direitos e obrigações das partes estarão estabelecidos, conforme estiver previsto na lei autorizadora, no edital e na proposta vencedora. (Parágrafo acrescentado por Emenda da Resolução nº. 002/2011 de
+**§2º.** A concessão será delegada por contrato, onde todas as condições da delegação e os direitos e obrigações das partes estarão estabelecidos, conforme estiver previsto na lei autorizadora, no edital e na proposta vencedora. (Parágrafo acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
 **§3º.** A inobservância dos princípios e vedações previstos neste artigo, assim como no anterior, ou ainda em qualquer outro previsto em legislação federal ou estadual acarretará a nulidade da delegação e a responsabilização do agente causador da nulidade. (Parágrafo acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
@@ -2935,7 +2933,7 @@ LEI ORGÂNICA DA ESTÂNCIA CLIMÁTICA DE CUNHA – SP Página 101 de 142
 
 **Art. 164-G.** O executivo deverá, em relação a serviços industriais, implantar e manter atualizada a competente contabilidade industrial. (Artigo acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
-**Art. 164-H.** O sistema municipal de defesa do consumidor, com atribuições de tutelar e proteger o consumidor de bens e serviços, será composto pelo Serviço Municipal de Defesa do Consumidor, cujas atribuições e composição serão definidas em lei. (Artigo acrescentado por Emenda da Resolução nº. 002/2011 de
+**Art. 164-H.** O sistema municipal de defesa do consumidor, com atribuições de tutelar e proteger o consumidor de bens e serviços, será composto pelo Serviço Municipal de Defesa do Consumidor, cujas atribuições e composição serão definidas em lei. (Artigo acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
 **Art. 165.** O município dispensará às microempresas, às empresas de pequeno porte, aos micro e pequenos produtores rurais, assim definidos em Lei, tratamento jurídico diferenciado, visando incentivá-los pela simplificação de suas obrigações administrativas, tributária e crediticias, ou pela eliminação ou redução destas, por meio de Lei.
 
@@ -2955,7 +2953,7 @@ II - integração urbano-rural;
 
 III - prevenção e correção das distorções do crescimento urbano;
 
-IV - proteção, prevenção e recuperação do patrimônio histórico, turístico, artísticos, cultural, arquitetônico, meio ambiente e paisagístico; (Inciso modificado por Emenda da Resolução nº. 002/2011 de
+IV - proteção, prevenção e recuperação do patrimônio histórico, turístico, artísticos, cultural, arquitetônico, meio ambiente e paisagístico; (Inciso modificado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
 LEI ORGÂNICA DA ESTÂNCIA CLIMÁTICA DE CUNHA – SP Página 102 de 142
 
@@ -2977,7 +2975,7 @@ III - Leis e plano de controle do uso, do parcelamento e da ocupação do solo u
 
 IV - Código de obras e edificações;
 
-V - Código de posturas municipais. (Inciso acrescentado por Emenda da Resolução nº. 002/2011 de
+V - Código de posturas municipais. (Inciso acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
 **§2º.** Na política de desenvolvimento urbano do Município ficará resguardado o direito de participação permanente dos Vereadores.
 
@@ -2997,7 +2995,7 @@ LEI ORGÂNICA DA ESTÂNCIA CLIMÁTICA DE CUNHA – SP Página 103 de 142
 
 III - leis e planos de controle do uso, do parcelamento e da ocupação do solo urbano; (Inciso acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
-IV - códigos de obras e edificações. (Inciso acrescentado por Emenda da Resolução nº. 002/2011 de
+IV - códigos de obras e edificações. (Inciso acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
 **Art. 168-A.** O direito à propriedade é inerente à natureza do homem, dependendo seus limites e seu uso da conveniência social. (Artigo acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
@@ -3007,7 +3005,7 @@ I – parcelamento ou edificação compulsória; (Inciso acrescentado por Emenda
 
 II – imposto sobre propriedade predial e territorial urbana progressivo no tempo. (Inciso acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
-**§2º.** Poderá também o Município organizar áreas, através de parcerias, para produção agrícola especialmente, o cultivo de hortas e pomares comunitários, destinadas à formação de munícipes aptos às atividades agrícolas. (Parágrafo acrescentado por Emenda da Resolução nº. 002/2011 de
+**§2º.** Poderá também o Município organizar áreas, através de parcerias, para produção agrícola especialmente, o cultivo de hortas e pomares comunitários, destinadas à formação de munícipes aptos às atividades agrícolas. (Parágrafo acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
 **Art. 169.** A Lei de Diretrizes Urbanísticas do Município compreenderá os princípios gerais, os objetivos, a definição de áreas de ordenamento prioritário e as de ordenamento prioritário e as de ordenamento diferido e normas gerais de orientação do plano diretor e de controle de uso, parcelamento e ocupação do solo.
 
@@ -3033,9 +3031,9 @@ IV - estabelecimento de prescrição, usos, reservas e destinos de imóveis, ág
 
 ##### SEÇÃO II - DO PLANO DIRETOR
 
-**Art. 172-A.** O Plano Diretor, aprovado pela Câmara Municipal, é o instrumento básico da política de desenvolvimento e de expansão urbana. (Artigo acrescentado por Emenda da Resolução nº. 002/2011 de
+**Art. 172-A.** O Plano Diretor, aprovado pela Câmara Municipal, é o instrumento básico da política de desenvolvimento e de expansão urbana. (Artigo acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
-**Art. 172-B.** O Plano Diretor, a ser aprovado pela Câmara Municipal, observando as diretrizes da Constituição Federal, é o instrumento básico da política urbana a ser executada pelo Município. (Lei Federal 10.257 de 10 de julho de 2001.). (Artigo acrescentado por Emenda da Resolução nº. 002/2011 de
+**Art. 172-B.** O Plano Diretor, a ser aprovado pela Câmara Municipal, observando as diretrizes da Constituição Federal, é o instrumento básico da política urbana a ser executada pelo Município. (Lei Federal 10.257 de 10 de julho de 2001.). (Artigo acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
 **§1°.** O Plano Diretor fixará os critérios que assegurem a função social da propriedade, cujo uso e ocupação deverão respeitar a legislação urbanística, a proteção do patrimônio histórico, cultural, artístico, paisagístico, arqueológico, ambiental, natural e construído, e o interesse da coletividade. (Parágrafo acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
@@ -3055,7 +3053,7 @@ II - diagnóstico: (Inciso acrescentado por Emenda da Resolução nº. 002/2011 
 
 a) do desenvolvimento econômico e social; (Alínea acrescentada por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
-b) da organização territorial; (Alínea acrescentada por Emenda da Resolução nº. 002/2011 de
+b) da organização territorial; (Alínea acrescentada por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
 c) das atividades-fim da Prefeitura; (Alínea acrescentada por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
@@ -3065,7 +3063,7 @@ III - definição das diretrizes, compreendendo a política do desenvolvimento, 
 
 Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
-IV - instrumentação, incluindo: (Inciso acrescentado por Emenda da Resolução nº. 002/2011 de
+IV - instrumentação, incluindo: (Inciso acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
 a) instrumento legal do plano; (Alínea acrescentada por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
@@ -3079,7 +3077,7 @@ d) programas dependentes de cooperação de outras entidades públicas. (Alínea
 
 LEI ORGÂNICA DA ESTÂNCIA CLIMÁTICA DE CUNHA – SP Página 106 de 142
 
-moradia da população carente do Município. (Artigo acrescentado por Emenda da Resolução nº. 002/2011 de
+moradia da população carente do Município. (Artigo acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
 **§1°.** A ação do Município deverá orientar-se para: (Parágrafo acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
@@ -3087,9 +3085,9 @@ I - ampliar o acesso a lotes mínimos dotados de infra-estrutura básica; (Incis
 
 II - estimular e assistir, tecnicamente, projetos comunitários e associativos de construção de habitação e serviços; (Inciso acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
-III - urbanizar, regularizar e titular as áreas ocupadas por população de baixa renda, passíveis de urbanização. (Inciso acrescentado por Emenda da Resolução nº. 002/2011 de
+III - urbanizar, regularizar e titular as áreas ocupadas por população de baixa renda, passíveis de urbanização. (Inciso acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
-**§2°.** Na promoção de seus programas de habitação popular, o Município poderá articular-se com os órgãos regionais, estaduais e federais competentes e, quando couber, estimular a iniciativa privada a contribuir para aumentar a oferta de moradias adequadas e compatíveis com a capacidade econômica da população. (Parágrafo acrescentado por Emenda da Resolução nº. 002/2011 de
+**§2°.** Na promoção de seus programas de habitação popular, o Município poderá articular-se com os órgãos regionais, estaduais e federais competentes e, quando couber, estimular a iniciativa privada a contribuir para aumentar a oferta de moradias adequadas e compatíveis com a capacidade econômica da população. (Parágrafo acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
 **Art. 172-D.** O Município, em consonância com a sua política urbana e segundo o disposto em seu Plano Diretor, deverá promover programas de saneamento básico, destinados a melhorar as condições sanitárias e ambientais das áreas urbanas e os níveis de saúde da população. (Artigo acrescentado por
 
@@ -3105,7 +3103,7 @@ III - executar programas de educação sanitária e melhorar o nível de partici
 
 LEI ORGÂNICA DA ESTÂNCIA CLIMÁTICA DE CUNHA – SP Página 107 de 142
 
-**Art. 172-E.** O Município deverá manter articulação permanente com os demais Municípios de sua região e com o Estado, visando à racionalização da utilização dos recursos hídricos e das bacias hidrográficas, respeitadas as diretrizes estabelecidas pela União. (Artigo acrescentado por Emenda da Resolução nº. 002/2011 de
+**Art. 172-E.** O Município deverá manter articulação permanente com os demais Municípios de sua região e com o Estado, visando à racionalização da utilização dos recursos hídricos e das bacias hidrográficas, respeitadas as diretrizes estabelecidas pela União. (Artigo acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
 **Art. 172-F.** O Município, em consonância com sua política urbana e segundo o disposto em seu Plano Diretor, deverá promover planos e programas setoriais destinados a melhorar as condições do transporte público, da circulação de veículos e da segurança do trânsito. (Artigo acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
@@ -3197,7 +3195,7 @@ VIII - promover a educação ambiental na sua rede de ensino e a conscientizaç�
 
 **§4º.** Aquele que explorar recursos minerais, inclusive extração de areia, cascalho ou pedras, fica obrigado a recuperar o meio ambiente degradado de acordo com a norma técnica exigida pelo órgão público competente, na forma da lei. (Parágrafo acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
-**Art. 175.** Fica vedada a instalação ou o uso de solo que qualquer processo ou instrumento que use de substância poluidora, em todo Território Municipal. (Artigo modificado por Emenda da Resolução nº. 002/2011 de
+**Art. 175.** Fica vedada a instalação ou o uso de solo que qualquer processo ou instrumento que use de substância poluidora, em todo Território Municipal. (Artigo modificado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
 **Art. 175-A.** O Município articular-se-á com os órgãos estaduais, regionais ou federais competentes e, ainda, quando for o caso, com outros municípios objetivando conferir maior eficácia à proteção ambiental. (Artigo acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
@@ -3209,9 +3207,9 @@ LEI ORGÂNICA DA ESTÂNCIA CLIMÁTICA DE CUNHA – SP Página 111 de 142
 
 **Art. 175-D.** A política de desenvolvimento e de expansão urbana do Município deverá ser compatível com a proteção do meio ambiente, para preservá-lo de alterações que, direta ou indiretamente, sejam prejudiciais à saúde, à segurança e ao bem-estar da comunidade ou ocasionem danos ao ecossistema em geral. (Artigo acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
-**Art. 175-E.** O Poder Público instituirá Plano de Proteção ao Meio Ambiente, prescrevendo as medidas necessárias para assegurar o equilíbrio ecológico. (Artigo acrescentado por Emenda da Resolução nº. 002/2011 de
+**Art. 175-E.** O Poder Público instituirá Plano de Proteção ao Meio Ambiente, prescrevendo as medidas necessárias para assegurar o equilíbrio ecológico. (Artigo acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
-**§1º.** Inclui-se no Plano de Proteção ao Meio Ambiente a descrição detalhada das áreas de preservação ambiental no Município. (Parágrafo acrescentado por Emenda da Resolução nº. 002/2011 de
+**§1º.** Inclui-se no Plano de Proteção ao Meio Ambiente a descrição detalhada das áreas de preservação ambiental no Município. (Parágrafo acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
 **§2º.** O Plano de Proteção ao Meio Ambiente mencionado no caput deste artigo será elaborado e supervisionado pelo Conselho Municipal de Defesa do Meio Ambiente, cuja criação, atribuições e composição serão definidas em lei, de iniciativa do Prefeito, garantida a participação da comunidade, como órgão consultivo no planejamento da política ambiental do Município. (Parágrafo acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
@@ -3267,11 +3265,11 @@ VIII - promover a adequada disposição de resíduos sólidos, de modo a evitar 
 
 IX - disciplinar os movimentos da terra e a retirada da cobertura vegetal, para prevenir a erosão do solo, o assoreamento e a poluição dos corpos de água; (Inciso acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
-X - condicionar os atos de outorga de direitos que possam influir na qualidade ou quantidade de águas superficiais e subterrâneas, em especial a extração de areia, à aprovação prévia dos organismos estaduais de controle ambiental e de gestão de recursos hídricos, fiscalizando e controlando as atividades decorrentes; (Inciso acrescentado por Emenda da Resolução nº. 002/2011 de
+X - condicionar os atos de outorga de direitos que possam influir na qualidade ou quantidade de águas superficiais e subterrâneas, em especial a extração de areia, à aprovação prévia dos organismos estaduais de controle ambiental e de gestão de recursos hídricos, fiscalizando e controlando as atividades decorrentes; (Inciso acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
 XI - exigir, quando da aprovação dos loteamentos, completa infra-estrutura urbana, correta drenagem das águas pluviais, proteção do solo superficial e reserva de áreas destinadas ao escoamento de águas pluviais e as canalizações de esgotos, em especial nos fundos de vale; (Inciso acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
-XII - controlar as águas pluviais, de forma a mitigar e compensar os efeitos da urbanização no escoamento das águas e na erosão do solo; (Inciso acrescentado por Emenda da Resolução nº. 002/2011 de
+XII - controlar as águas pluviais, de forma a mitigar e compensar os efeitos da urbanização no escoamento das águas e na erosão do solo; (Inciso acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
 LEI ORGÂNICA DA ESTÂNCIA CLIMÁTICA DE CUNHA – SP Página 114 de 142
 
@@ -3283,7 +3281,7 @@ XIV - capacitar sua estrutura técnico-administrativa para o conhecimento de mei
 
 XV - compatibilizar as licenças municipais de parcelamento do solo, de edificações e de funcionamento de estabelecimentos comerciais e industriais com as exigências quantitativas e qualitativas dos recursos hídricos existentes; (Inciso acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
-XVI - adotar, sempre que possível, soluções não-estruturais, quando da execução de obras de canalização e drenagem de água; (Inciso acrescentado por Emenda da Resolução nº. 002/2011 de
+XVI - adotar, sempre que possível, soluções não-estruturais, quando da execução de obras de canalização e drenagem de água; (Inciso acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
 XVII - registrar, acompanhar e fiscalizar as concessões de direito de pesquisa e exploração de recursos hídricos e minerais no território municipal; (Inciso acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
@@ -3309,7 +3307,7 @@ Parágrafo Único - Será incentivada a formação de associações e consórcio
 
 **Art. 181-C.** No estabelecimento das diretrizes e normas sobre desenvolvimento urbano e na elaboração do Plano Diretor, serão asseguradas: (Artigo acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
-I - a compatibilização do desenvolvimento urbano e das atividades econômicas e sociais com as características, potencialidade e vulnerabilidade do meio físico, em especial dos recursos hídricos, superficiais e subterrâneos; (Inciso acrescentado por Emenda da Resolução nº. 002/2011 de
+I - a compatibilização do desenvolvimento urbano e das atividades econômicas e sociais com as características, potencialidade e vulnerabilidade do meio físico, em especial dos recursos hídricos, superficiais e subterrâneos; (Inciso acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
 II - a coerência das normas dos planos e programas municipais com os planos e programas estaduais da bacia ou região hidrográfica que o Município integra; (Inciso acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
@@ -3401,7 +3399,7 @@ VI – os locais que servem de pouso e reprodução de espécies migratórias.
 
 **Art. 190-A.** Compete ao Município: (Artigo acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
-I - organizar e gerir o tráfego local; (Inciso acrescentado por Emenda da Resolução nº. 002/2011 de
+I - organizar e gerir o tráfego local; (Inciso acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
 LEI ORGÂNICA DA ESTÂNCIA CLIMÁTICA DE CUNHA – SP Página 119 de 142
 
@@ -3427,7 +3425,7 @@ X – manter as vias públicas em perfeito estado de conservação e uso. (Incis
 
 **Art. 190-C.** A prestação dos serviços de transporte público atenderá aos seguintes princípios: (Artigo acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
-I - Segurança e conforto dos passageiros, garantindo, em especial, o acesso às pessoas portadoras de necessidades especiais; (Inciso acrescentado por Emenda da Resolução nº. 002/2011 de
+I - Segurança e conforto dos passageiros, garantindo, em especial, o acesso às pessoas portadoras de necessidades especiais; (Inciso acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
 II - prioridade a pedestres e usuários dos serviços; (Inciso acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
@@ -3439,7 +3437,7 @@ IV - proteção ambiental contra a poluição atmosférica e sonora; (Inciso acr
 
 V - integração entre os sistemas e os meios de transporte e racionalização de itinerários; (Inciso acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
-VI - participação das entidades representativas das comunidades e dos usuários, no planejamento e na fiscalização dos serviços. (Inciso acrescentado por Emenda da Resolução nº. 002/2011 de
+VI - participação das entidades representativas das comunidades e dos usuários, no planejamento e na fiscalização dos serviços. (Inciso acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
 **Parágrafo único.** A lei regulamentará a prestação de serviço de táxi e assemelhados. (Parágrafo acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
@@ -3505,11 +3503,11 @@ V – gratuidade dos serviços prestados, vedada a cobrança de despesas e taxas
 
 título.
 
-VI - gerenciamento do Município; (Inciso acrescentado por Emenda da Resolução nº. 002/2011 de
+VI - gerenciamento do Município; (Inciso acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
 VII - atendimento integral, com prioridades para as atividades preventivas, sem prejuízo dos serviços assistenciais; (Inciso acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
-VIII - participação da comunidade. (Inciso acrescentado por Emenda da Resolução nº. 002/2011 de
+VIII - participação da comunidade. (Inciso acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
 **§1º** - Visando a primazia do direito a vida, para assegurar o real direito à saúde, garantido na Constituição Federal, o Município, no âmbito de sua competência, assegurará: (Parágrafo acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
@@ -3533,9 +3531,9 @@ III - a triagem e encaminhamento de insanos mentais e doentes desvalidos, quando
 
 Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
-IV - a elaboração de planos e programas locais de saúde em harmonia com os sistemas nacional e estadual de saúde; (Inciso acrescentado por Emenda da Resolução nº. 002/2011 de
+IV - a elaboração de planos e programas locais de saúde em harmonia com os sistemas nacional e estadual de saúde; (Inciso acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
-V - o controle e a fiscalização de procedimentos, produtos e substâncias de interesse para a saúde e participar da produção de medicamentos, equipamentos imunológicos, hemoderivados e outros insumos; (Inciso acrescentado por Emenda da Resolução nº. 002/2011 de
+V - o controle e a fiscalização de procedimentos, produtos e substâncias de interesse para a saúde e participar da produção de medicamentos, equipamentos imunológicos, hemoderivados e outros insumos; (Inciso acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
 VI - a fiscalização e a inspeção de alimentos, compreendido o controle de seu teor nutricional, bem como bebidas e águas para consumo humano; (Inciso acrescentado por
 
@@ -3571,7 +3569,7 @@ indivíduo e da coletividade e à redução do risco de doenças e outros agravo
 
 **§6º.** As instituições privadas poderão participar de forma complementar, do sistema único de saúde, segundo diretrizes deste, mediante contrato de direito público ou convênio tendo preferência as entidades filantrópicas e as sem fins lucrativos. (Parágrafo acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
-**§7º.** É vedada ao Município a destinação de recursos públicos para auxílios e subvenções às instituições privadas com fins lucrativos. (Parágrafo acrescentado por Emenda da Resolução nº. 002/2011 de
+**§7º.** É vedada ao Município a destinação de recursos públicos para auxílios e subvenções às instituições privadas com fins lucrativos. (Parágrafo acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
 **§8º.** Até que seja editada a lei complementar que se refere o § 3º do artigo 198 da Constituição Federal, o Município aplicará, anualmente, em ações e serviços públicos de saúde, quinze por cento do produto da arrecadação dos impostos de sua competência e dos recursos que lhe pertencem por repasse da União e do Estado, na forma dos arts. 158 e 159, da Constituição da República. (Parágrafo acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
@@ -3711,7 +3709,7 @@ IV - a valorização dos profissionais de ensino, exigindo-se da receita municip
 
 V - a gestão democrática do ensino, na forma da Lei, garantindo os princípios de participação de representantes da comunidade interna e da sociedade. (Inciso modificado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
-VI - a garantia do padrão de qualidade; (Inciso modificado por Emenda da Resolução nº. 002/2011 de
+VI - a garantia do padrão de qualidade; (Inciso modificado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
 VII - a compreensão dos direitos e deveres da pessoa humana, do cidadão, do Município, da família e dos demais grupos que compõem a comunidade; (Inciso acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
@@ -3803,7 +3801,7 @@ CAPITULO XVII - DA CULTURA
 
 **Art. 219.** O Município promoverá o desenvolvimento cultural local, nos termos da Constituição Federal e com a participação da comunidade, especialmente mediante: (Artigo modificado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
-I - criação, manutenção e abertura de núcleos culturais distritais e de espaços públicos devidamente equipados e capazes de garantir a produção, divulgação e apresentação das manifestações culturais e artísticas; (Inciso modificado por Emenda da Resolução nº. 002/2011 de
+I - criação, manutenção e abertura de núcleos culturais distritais e de espaços públicos devidamente equipados e capazes de garantir a produção, divulgação e apresentação das manifestações culturais e artísticas; (Inciso modificado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
 LEI ORGÂNICA DA ESTÂNCIA CLIMÁTICA DE CUNHA – SP Página 134 de 142
 
@@ -3823,7 +3821,7 @@ VIII - conservação das obras, objetos, documentos, edificações e demais espa
 
 IX - descentralização das atividades culturais, estendendo-as aos bairros.
 
-X - apoio a todas as formas de expressão cultural e oferecimento de estímulos concretos ao cultivo das ciências, artes e letras; (Inciso acrescentado por Emenda da Resolução nº. 002/2011 de
+X - apoio a todas as formas de expressão cultural e oferecimento de estímulos concretos ao cultivo das ciências, artes e letras; (Inciso acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
 XI - incentivo à promoção e divulgação da história, dos valores humanos e das tradições locais. (Inciso acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
@@ -3851,13 +3849,13 @@ V – o acervo histórico, arqueológico, arquitetônico, artístico, documental
 
 **Art. 224.** Os danos e ameaças ao patrimônio cultural e arquitetônico serão punidos na forma de Lei.
 
-**Art. 224-A.** Lei municipal, de iniciativa do Poder Executivo, disporá sobre a composição, atribuições e funcionamento do Conselho Municipal de Cultura. (Artigo acrescentado por Emenda da Resolução nº. 002/2011 de
+**Art. 224-A.** Lei municipal, de iniciativa do Poder Executivo, disporá sobre a composição, atribuições e funcionamento do Conselho Municipal de Cultura. (Artigo acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
 **Art. 224-B.** O Município estimulará o pluralismo cultural, incentivando as manifestações artístico-culturais individuais e coletivas, de modo a garantir a participação de todos na vida cultural. (Artigo acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
 #### CAPÍTULO XVIII - DOS ESPORTES, DO LAZER E DO TURISMO.
 
-**Art. 225.** O Município incentivará as práticas esportivas formais e não formais, como direito de todos, mediante estímulos especiais e auxílios materiais ao esporte educacional e às agremiações amadoras organizadas pela população de forma regular. (Artigo modificado por Emenda da Resolução nº. 002/2011 de
+**Art. 225.** O Município incentivará as práticas esportivas formais e não formais, como direito de todos, mediante estímulos especiais e auxílios materiais ao esporte educacional e às agremiações amadoras organizadas pela população de forma regular. (Artigo modificado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
 **Art. 226.** No que se refere ao esporte, turismo e lazer o Município proporcionará meios de recreação sadia e construtiva à comunidade e terá como prioridades na aplicação de recursos financeiros: (Artigo modificado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
@@ -3947,17 +3945,17 @@ I – um representante do prefeito Municipal; (Inciso suprimido por Emenda da Re
 
 II - um representante da Sociedade Amigos de Bairro; (Inciso suprimido por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
-III – um produtor agro pecuarista; (Inciso suprimido por Emenda da Resolução nº. 002/2011 de
+III – um produtor agro pecuarista; (Inciso suprimido por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
 IV - um representante da Associação de Pais e Mestres; (Inciso suprimido por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
-V – um representante do comércio. (Inciso suprimido por Emenda da Resolução nº. 002/2011 de
+V – um representante do comércio. (Inciso suprimido por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
-**§4º.** Os Conselheiros terão mandato de 2 (dois) anos, tomarão posse e prestarão compromisso perante a Câmara Municipal e elegerão, na primeira reunião em seguida à posse, um Presidente, um Vice-Presidente e um secretário. (Parágrafo suprimido por Emenda da Resolução nº. 002/2011 de
+**§4º.** Os Conselheiros terão mandato de 2 (dois) anos, tomarão posse e prestarão compromisso perante a Câmara Municipal e elegerão, na primeira reunião em seguida à posse, um Presidente, um Vice-Presidente e um secretário. (Parágrafo suprimido por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
 **§5º.** Cabe ao Conselho Comunitário, dentre outras previstas em Lei Municipal, as seguintes atribuições: (Parágrafo suprimido por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
-I – ser porta-voz da comunidade distrital junto à Câmara Municipal, cabendo-lhe usar a tribuna desta nos termos regimentais; (Inciso suprimido por Emenda da Resolução nº. 002/2011 de
+I – ser porta-voz da comunidade distrital junto à Câmara Municipal, cabendo-lhe usar a tribuna desta nos termos regimentais; (Inciso suprimido por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
 II – participar do planejamento e controle dos serviços e atividades do executivo no Distrito; (Inciso suprimido por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
@@ -3975,7 +3973,7 @@ c) serviço de limpeza pública, iluminação e coleta de lixo; (Alínea suprimi
 
 d) manutenção dos equipamentos urbanos; (Alínea suprimida por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
-e) restrição ao uso do solo; (Alínea suprimida por Emenda da Resolução nº. 002/2011 de
+e) restrição ao uso do solo; (Alínea suprimida por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
 f) criação, manutenção e operação de parques e jardins; (Alínea suprimida por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
@@ -4032,4 +4030,3 @@ Emenda da Resolução nº. 002/2011 de 05/09/2011).
 **Art. 8º.** O prazo para a elaboração e a conclusão do plano de carreira do Servidor Público, disposto no artigo 111 da presente Lei, será de 24 (vinte e quatro) meses, a contar da promulgação desta lei. (Artigo acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
 LEI ORGÂNICA DA ESTÂNCIA CLIMÁTICA DE CUNHA – SP Página 142 de 142
-

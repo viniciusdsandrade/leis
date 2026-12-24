@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/4868"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1982/4868/lei02960-82.pdf"
 sha256_fonte: "4056e74265523e37a83dd3a9187535743ebc8a3f894f606d9bd5a242a99f6c3f"
-sha256_texto: "5da1dd7fb4b20f35dcde1d7de97ac128762c888e9db55298c398184830f03e0f"
+sha256_texto: "066a05ea5d1f25f1ca32f8dcb4bfe0121c143c8194c43ef70a5c921730251af6"
 baixado_em: "2026-12-22"
 ---
 
@@ -100,9 +100,7 @@ XVII - CICERA PEREIRA DA SILVA, o terreno situado no bairro de Mãe Luiza, com o
 
 NORTE - Terreno Foreiro Municipal.......c/ 6,00m SUL - Travessa Florestal..............c/ 6,00m LESTE - Terreno Foreiro Municipal.......c/ 15,20m OESTE - Terreno Foreiro Municipal.......c/ 15,20m
 
-XVIII - JOSE MARIA DA SILVA, o terreno situado no bairro de Mãe Luiza, com os seguintes limites e
-
-dimensões: Área 121,50m2
+XVIII - JOSE MARIA DA SILVA, o terreno situado no bairro de Mãe Luiza, com os seguintes limites e dimensões: Área 121,50m2
 
 NORTE - Rua São José....................c/ 5,00m SUL - Terreno Foreiro Municipal.......c/ 5,00m LESTE - Rua São José....................c/ 24,30m OESTE - Terreno Foreiro Municipal.......c/ 24,30m
 

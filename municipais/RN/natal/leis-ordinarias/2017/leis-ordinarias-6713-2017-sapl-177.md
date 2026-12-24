@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/177"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2017/177/lei_no_6713.17.pdf"
 sha256_fonte: "d4b00b94849454797c4466d01cb459ff3e5210ed7f8a385ce3d0093d5597d622"
-sha256_texto: "c260de90dbc3df49e546e42dd8644280252da304b8f0c5289e2355378d37f20a"
+sha256_texto: "c325b4dc2ff7351f5ac7796d3174f509a92bb09216b1da8b697120ada4fafdca"
 baixado_em: "2026-12-22"
 ---
 
@@ -50,9 +50,7 @@ VI - Outras iniciativas que visem à promoção e valorização do idoso na soci
 
 **Art. 6º** - O Poder Executivo, por meio de seus órgãos competentes, promoverá atividades como palestras, cursos, "shows", atividades médicas e exames laboratoriais para a promoção dos idosos, bem como campanhas a fim de incentivar doações para as instituições filantrópicas que cuidam de idosos.
 
-Parágrafo Único - As doações arrecadadas serão distribuídas de acordo com o porte e necessidade de cada instituição, a serem definidas de acordo com comissão formada por membros das secretarias envolvidas, do Conselho Municipal do Idoso e das próprias instituições. A solenidade de entrega por ser realizada, a cada ano, em uma instituição
-
-diferente a ser escolhida pela mesma comissão.
+Parágrafo Único - As doações arrecadadas serão distribuídas de acordo com o porte e necessidade de cada instituição, a serem definidas de acordo com comissão formada por membros das secretarias envolvidas, do Conselho Municipal do Idoso e das próprias instituições. A solenidade de entrega por ser realizada, a cada ano, em uma instituição diferente a ser escolhida pela mesma comissão.
 
 **Art. 7º** - As despesas oriundas da presente Lei correrão por conta de dotação orçamentária do Executivo Municipal, por meio das secretarias envolvidas, complementadas se necessárias.
 

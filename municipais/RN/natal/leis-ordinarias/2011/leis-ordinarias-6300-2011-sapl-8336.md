@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/8336"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2011/8336/lei06300-11.pdf"
 sha256_fonte: "c6ced368aa5876d82872823f8639df306c752726d2a13b359d70a7758d5bd2d8"
-sha256_texto: "7fabd87232a0388ee711306e3168e2573e8bb3372f705f2e8d5db63ec232b719"
+sha256_texto: "0522d67c3b332c238073448df405f58a2b54086cf75d48fdc04ae943d4dce6a2"
 baixado_em: "2026-12-22"
 ---
 
@@ -40,9 +40,7 @@ A PREFEITA MUNICIPAL DE NATAL; Faço saber que a Câmara Municipal aprovou e eu 
 
 **Art. 4º** - Caberá à instituição financeira apresentar à Secretaria Municipal de Planejamento, Fazenda e Tecnologia da Informação, até o dia 15 (quinze) de cada mês, demonstrativo indicando os saques efetuados na quinzena anterior, relativos aos depósitos mencionados no "caput" e no § 1º do art. 1º desta Lei, bem como o saldo do fundo de reserva, apontando eventual excesso ou insuficiência.
 
-**Parágrafo único** - Para fins de apuração de excesso ou insuficiência, o fundo de reserva de que trata o
-
-art. 2º desta Lei terá sempre o correspondente a 30% (trinta por cento) do total dos depósitos referidos no "caput" e no § 1º do art. 1º.
+**Parágrafo único** - Para fins de apuração de excesso ou insuficiência, o fundo de reserva de que trata o art. 2º desta Lei terá sempre o correspondente a 30% (trinta por cento) do total dos depósitos referidos no "caput" e no § 1º do art. 1º.
 
 **Art. 5º** - Verificada eventual insuficiência, a Secretaria Municipal de Planejamento, Fazenda e Tecnologia da Informação deverá recompor o fundo de reserva no prazo de até 48 (quarenta e oito) horas após a comunicação da instituição financeira.
 

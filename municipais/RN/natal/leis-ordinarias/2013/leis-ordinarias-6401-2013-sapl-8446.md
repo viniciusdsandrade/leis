@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/8446"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2013/8446/lei06401-13.pdf"
 sha256_fonte: "e534a7891d1dd0248f5499e6d302c9f473465bfd5a52fdf482fa54d61394fbbe"
-sha256_texto: "564d9799bc55d02c1a7172d78a8968ea0913d75f02dd967e3ddf0f2649585769"
+sha256_texto: "871c3fcf4f2d2f4c17c1db70dcdce580f816ae486740ffb58228884ab8ef7a38"
 baixado_em: "2026-12-22"
 ---
 
@@ -40,9 +40,7 @@ II - os débitos oriundos de contribuições descontadas dos servidores, segurad
 
 **Art. 3º** - Fica autorizado o parcelamento dos débitos oriundos das contribuições patronais devidas e não repassadas pelo Município ao Regime Próprio de Previdência Social - RPPS, referentes aos meses de maio a 31 de dezembro de 2012, incluído o 13º salário, em até 240 (duzentos e quarenta) prestações mensais, iguais e consecutivas, nos termos do artigo 5º da Portaria MPS nº 402/2008, na redação da Portaria MPS nº 21/2013 e da Portaria 307 MPS/2013.
 
-**Art. 4º** - Fica autorizado o parcelamento dos débitos oriundos das contribuições dos servidores,
-
-devidas e não repassadas pelo Município ao Regime Próprio de Previdência Social - RPPS, referentes aos meses de maio a 31 de dezembro de 2012, incluído o 13º salário, em até 60 (sessenta) prestações mensais, iguais e consecutivas, nos termos do artigo 5º da Portaria MPS nº 402/2008, na redação da Portaria MPS nº 21/2013 e da Portaria 307 MPS/2013.
+**Art. 4º** - Fica autorizado o parcelamento dos débitos oriundos das contribuições dos servidores, devidas e não repassadas pelo Município ao Regime Próprio de Previdência Social - RPPS, referentes aos meses de maio a 31 de dezembro de 2012, incluído o 13º salário, em até 60 (sessenta) prestações mensais, iguais e consecutivas, nos termos do artigo 5º da Portaria MPS nº 402/2008, na redação da Portaria MPS nº 21/2013 e da Portaria 307 MPS/2013.
 
 **Art. 5º** - Para apuração do montante devido os valores originais serão atualizados pelo Índice de Preços ao Consumidor Amplo - IPCA/IBGE acrescido de juros simples de 0,5% (meio por cento) ao mês e multa de 1º (um por cento) acumulados desde a data de vencimento até a data da assinatura do termo de acordo de reparcelamento ou parcelamento.
 

@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/190"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2017/190/lei_no_6700.17.pdf"
 sha256_fonte: "6397ec2140904afc285a8e0106701011b7a4f316baaabcd0d06d37b6251baf6b"
-sha256_texto: "c44331948622d59c59a67987cfacf71c81976a7dd1b12534f87b7a347276886e"
+sha256_texto: "31ff22ad5345a27c971cbc353180045b2313992863b726cb369b35e538eb8e45"
 baixado_em: "2026-12-22"
 ---
 
@@ -56,9 +56,7 @@ V - receber, avaliar e manifestar-se sobre projetos e propostas de atividades da
 
 VI - a promoção de atividades educativas, de Conscientização e Orientação sobre a Fissura Lábiopalatina.
 
-**Art. 6º** - O Executivo Municipal deverá incorporar os estabelecimentos de ensino,
-
-associações e conselhos representativos das categorias profissionais afetas ao tema na Comissão Organizadora da Semana Municipal de Educação, Conscientização e Orientação sobre a Fissura Lábiopalatina.
+**Art. 6º** - O Executivo Municipal deverá incorporar os estabelecimentos de ensino, associações e conselhos representativos das categorias profissionais afetas ao tema na Comissão Organizadora da Semana Municipal de Educação, Conscientização e Orientação sobre a Fissura Lábiopalatina.
 
 **Art.7º** - As atividades da Semana Municipal de Educação, Conscientização e Orientação sobre a Fissura Lábiopalatina serão amplamente divulgadas pelo Poder Executivo Municipal.
 

@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/767"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2021/767/pl_493.21-convertido.pdf"
 sha256_fonte: "4ada86e0d6a2bb04a027585ebeb855d8a8fa6b07760b6aab5e9ba7de425627ef"
-sha256_texto: "6a05f1a34131b58c3a18710c00193b3d1c5b94223645d8391e7ad6d4e3778988"
+sha256_texto: "a7aadc1caefe7906b663cb774a80b8892a539469b6811ed386493e50512215a8"
 baixado_em: "2026-12-22"
 ---
 
@@ -52,9 +52,7 @@ IV – realização de atos lícitos e úteis para a consecução dos objetivos 
 
 **§2°** Os alunos com faixa etária entre 12 (doze) e 14 (catorze) anos ficarão obrigados a fazerem apresentações próprias, após estudo, de temas relacionados à conscientização do uso saudável das redes sociais e combate ao cyberbullyng, podendo o seu modelo e formato ser definidos pela coordenação de cada instituição de ensino.
 
-**Art. 4°** - As emissoras de Rádios e Televisão que gozarem de isenções, patrocínios e/ou benefícios análogos ficam obrigadas a divulgarem, em sua
-
-programação campanhas de mídia a serem publicadas, pelo menos, 03 (três) vezes ao dia, com chamadas não inferiores a 30 (trinta) segundos.
+**Art. 4°** - As emissoras de Rádios e Televisão que gozarem de isenções, patrocínios e/ou benefícios análogos ficam obrigadas a divulgarem, em sua programação campanhas de mídia a serem publicadas, pelo menos, 03 (três) vezes ao dia, com chamadas não inferiores a 30 (trinta) segundos.
 
 **Art. 5°** - A presente lei denominar-se-á “Lei Lucas Santos”.
 

@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/9069"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2026/9069/lei_no_8.069_2026.pdf"
 sha256_fonte: "335e98d3b07f66f5cfb4b484f052a9ad2b96fa04cbcfec28c53bc3669566d8f4"
-sha256_texto: "ef66f90ef7ff58b06d0ccb42f2b6b2dd5685bbb9a9179dae8f46446864ed6356"
+sha256_texto: "62dc7553c5aa03e95e01762ad458afdc589d84b837a1e26a272ed90afa5f0af9"
 baixado_em: "2026-12-22"
 ---
 
@@ -50,9 +50,7 @@ III – eventos públicos ou privados de grande porte;
 
 IV – casas de shows, centros de convenções e espaços similares.
 
-**Art. 6º** Os espaços que aderirem ao Programa Sala Lilás deverão observar,
-
-preferencialmente, os seguintes requisitos:
+**Art. 6º** Os espaços que aderirem ao Programa Sala Lilás deverão observar, preferencialmente, os seguintes requisitos:
 
 I – dispor de ambiente físico reservado, identificado e acessível;
 

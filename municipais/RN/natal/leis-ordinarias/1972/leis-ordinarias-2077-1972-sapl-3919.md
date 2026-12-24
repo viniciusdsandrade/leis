@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/3919"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1972/3919/lei02077-72.pdf"
 sha256_fonte: "8131b5d8087f3ab9effbdc5df39f4459fc80e027b4530f8fd3621c59046bbcba"
-sha256_texto: "855dfd92f06fca4cb5e0b3bf499c6e602f512b7e846315fa274b51227e4fcccd"
+sha256_texto: "becdc1cd3fcc91843f9e02d538964d8fd6b7c062f4c2ff9c2ffea7e7f2ea8f5d"
 baixado_em: "2026-12-22"
 ---
 
@@ -48,9 +48,7 @@ parágrafo Único - O cargo de Consultor Juridico, despadronizado, Terá os venc
 
 **Art.5o.** - Os cargos de Diretor de Secretaria e Diretor Legislativo, simbolo CM-2, passam a ser despadronizados e Teráo os vencimentos constantes do ANEXO II.
 
-**Art.6o.** - Ficam mantidas as situações dos atuais ocupantes dos cargos padronizados
-
-constantes do ANEXO III, ate que Lei Especial venham dispor sobre o assunto.
+**Art.6o.** - Ficam mantidas as situações dos atuais ocupantes dos cargos padronizados constantes do ANEXO III, ate que Lei Especial venham dispor sobre o assunto.
 
 **Art.7o.** - As despesas decorrentes das disposições constantes da presente Lei correráo a conta da dotaçãoo Própria do orçamento vigente.
 

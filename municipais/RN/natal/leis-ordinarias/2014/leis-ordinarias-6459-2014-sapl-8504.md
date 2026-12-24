@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/8504"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2014/8504/lei06459-14.pdf"
 sha256_fonte: "355f29e4f4125100134070c9e36439c5a6990f03953f0b4c6db6b2556055d110"
-sha256_texto: "b76b58684b860d85c463ffaa447868a553e2a9ab78f21fba29bff6837c8752c6"
+sha256_texto: "9f4aef3006d39b0f22cce69cce783b2b791749f4f993c7a04741fb8ea739e584"
 baixado_em: "2026-12-22"
 ---
 
@@ -44,9 +44,7 @@ IV - Livro de Registro dos Lugares, onde serão inscritos mercados, feiras, sant
 
 **§ 3º** - Outros livros de registro poderão ser abertos para a inscrição de bens culturais de natureza imaterial que constituam Patrimônio Cultural Natalense e não se enquadrem nos livros definidos no parágrafo primeiro deste artigo.
 
-**Art. 2º** - Para os efeitos desta Lei, são considerados como Patrimônio Cultural Imaterial do Município de Natal, todas as práticas, representações, expressões, conhecimentos e técnicas junto com os instrumentos, objetos, artefatos e lugares culturais que lhes são associados e que as comunidades, os grupos e indivíduos reconhecem como parte integrante de seu patrimônio
-
-cultural e que são transmitidos de geração em geração.
+**Art. 2º** - Para os efeitos desta Lei, são considerados como Patrimônio Cultural Imaterial do Município de Natal, todas as práticas, representações, expressões, conhecimentos e técnicas junto com os instrumentos, objetos, artefatos e lugares culturais que lhes são associados e que as comunidades, os grupos e indivíduos reconhecem como parte integrante de seu patrimônio cultural e que são transmitidos de geração em geração.
 
 **Art. 3º** - São partes legítimas para provocar a instauração do processo de registro:
 

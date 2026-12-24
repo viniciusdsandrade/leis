@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/6955"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1998/6955/lei05023-98.pdf"
 sha256_fonte: "2b7fd74d14d5e84ef5e694cf7008aba11d915a710e80895b49796b6e49a5584e"
-sha256_texto: "10f287598eb37006062a31d711ea974fee6be44906c5476d967593b163f1b867"
+sha256_texto: "6f51c0706f2a3407080b3b71e7467f15969910b19c82b2dc02e010d69bb15890"
 baixado_em: "2026-12-22"
 ---
 
@@ -198,9 +198,7 @@ III - obras de grande porte, sem comprovada a clara necessidade social, capaz de
 
 I - 15% (quinze por cento) das receitas tributárias, visando garantir a política de promoção de vigilância e saúde;
 
-II - 25% (vinte e cinco por cento) das receitas dos impostos, compreendida, inclusive as
-
-provenientes de transferências de impostos de outras esferas governamentais, na manutenção e no desenvolvimento do ensino fundamental e da educação pré-escolar.
+II - 25% (vinte e cinco por cento) das receitas dos impostos, compreendida, inclusive as provenientes de transferências de impostos de outras esferas governamentais, na manutenção e no desenvolvimento do ensino fundamental e da educação pré-escolar.
 
 #### Capítulo IV Das Diretrizes Específicas do Orçamento Fiscal e da Seguridade Social
 
@@ -268,9 +266,7 @@ II - Individualmente, por beneficiário, pessoa física ou jurídica a R$ 30.000
 
 **Art. 30** - A programação constante do orçamento para o exercício de 1999, obedecerá as prioridades de que trata o anexo desta Lei.
 
-**Art. 31** - No prazo de 30 (trinta) dias, após a publicação da Lei Orçamentária Anual, o Poder Executivo publicará o Quadro de Detalhamento de Despesas - QDD de 1999, por unidade orçamentária, especificando para cada categoria de programação, a natureza de despesa por categoria econômica, grupo de despesa, modalidade de aplicação e elemento de
-
-despesa.
+**Art. 31** - No prazo de 30 (trinta) dias, após a publicação da Lei Orçamentária Anual, o Poder Executivo publicará o Quadro de Detalhamento de Despesas - QDD de 1999, por unidade orçamentária, especificando para cada categoria de programação, a natureza de despesa por categoria econômica, grupo de despesa, modalidade de aplicação e elemento de despesa.
 
 Parágrafo Único - As alterações decorrentes da abertura ou reabertura de créditos adicionais, serão integradas ao Quadro de Detalhamento de Despesas por Decreto do Chefe do Executivo Municipal.
 
@@ -298,9 +294,7 @@ Informática - Recuperação das receitas municipais - Fortalecimento e criaçã
 
 ANEXO ÚNICO DIRETRIZES ORÇAMENTÁRIAS - 1999
 
-função diretrizes Educação e Cultura - Manutenção do Programa da Merenda Escolar - Ampliação do atendimento na pré-escola, no ensino fundamental, no ensino especial e na educação de jovens e adultos. - Programas de redução da repetência e da evasão escolar. - Programas educativos sobre meio ambiente, associativismo, trânsito, sexualidade, saúde e higiene. - Ampliação de vagas escolares através de métodos não convencionais. - Estímulo à prática esportiva nas escolas. - Implantação e ampliação de bibliotecas nas escolas e nas regiões administrativas. - Programas de capacitação, treinamento e reciclagem profissional da educação. - Desenvolvimento de experiências no envolvimento da comunidade na gestão escolar. - Desenvolvimento de pesquisa para o acompanhamento e avaliação do ensino fundamental. - Construção e recuperação de quadras poliesportivas. - Desenvolvimento de política preventiva da marginalização da criança através do Projeto Tributo a Criança. - Integração ao sistema municipal de ensino às creches e pré-escolas. - Restauração e recuperação de logradouros e monumentos históricos. - Apoio à pesquisa de interesse cultural. - Programa de intercâmbio cultural com outros centros. - Implantação de Pólos Culturais - Resgate e preservação do patrimônio histórico e cultural do Município. - Ampliação e reequipamento da FUNCART. - Criação do espaço cultural destinado a cultura e ao lazer. - Promoções de eventos alusivos a IV Centenário da Fundação da Cidade do Natal e da passagem do segundo milênio.. - Promoção de concursos literários, concertos musicais e
-
-exposição de arte. - Formação de mão-de-obra especializada em artes plásticas e artes cênicas. - Apoio à prática esportiva comunitária. - Aproveitamento democrático dos espaços esportivos e culturais. - Construção e recuperação de quadras de esportes. - Implantação e manutenção de unidades poliesportivas nas regiões administrativas. - Construção de complexo esportivo. - Urbanização da área externa do estádio João Machado e Ginásio de Esporte Humberto Nesi
+função diretrizes Educação e Cultura - Manutenção do Programa da Merenda Escolar - Ampliação do atendimento na pré-escola, no ensino fundamental, no ensino especial e na educação de jovens e adultos. - Programas de redução da repetência e da evasão escolar. - Programas educativos sobre meio ambiente, associativismo, trânsito, sexualidade, saúde e higiene. - Ampliação de vagas escolares através de métodos não convencionais. - Estímulo à prática esportiva nas escolas. - Implantação e ampliação de bibliotecas nas escolas e nas regiões administrativas. - Programas de capacitação, treinamento e reciclagem profissional da educação. - Desenvolvimento de experiências no envolvimento da comunidade na gestão escolar. - Desenvolvimento de pesquisa para o acompanhamento e avaliação do ensino fundamental. - Construção e recuperação de quadras poliesportivas. - Desenvolvimento de política preventiva da marginalização da criança através do Projeto Tributo a Criança. - Integração ao sistema municipal de ensino às creches e pré-escolas. - Restauração e recuperação de logradouros e monumentos históricos. - Apoio à pesquisa de interesse cultural. - Programa de intercâmbio cultural com outros centros. - Implantação de Pólos Culturais - Resgate e preservação do patrimônio histórico e cultural do Município. - Ampliação e reequipamento da FUNCART. - Criação do espaço cultural destinado a cultura e ao lazer. - Promoções de eventos alusivos a IV Centenário da Fundação da Cidade do Natal e da passagem do segundo milênio.. - Promoção de concursos literários, concertos musicais e exposição de arte. - Formação de mão-de-obra especializada em artes plásticas e artes cênicas. - Apoio à prática esportiva comunitária. - Aproveitamento democrático dos espaços esportivos e culturais. - Construção e recuperação de quadras de esportes. - Implantação e manutenção de unidades poliesportivas nas regiões administrativas. - Construção de complexo esportivo. - Urbanização da área externa do estádio João Machado e Ginásio de Esporte Humberto Nesi
 
 ANEXO ÚNICO DIRETRIZES ORÇAMENTÁRIAS - 1999
 

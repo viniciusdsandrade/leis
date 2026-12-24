@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/4817"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1982/4817/lei02910-82.pdf"
 sha256_fonte: "989bc168bfe536004d8a544c68e6dadbc7f396f521f752c89878d661c694d4cb"
-sha256_texto: "63be21cec2f5dc9b42a6aa001518d3ec53899a78a1e896e3dfc5591c0147a192"
+sha256_texto: "c7d9632b1f5231394f1cdb1d23b758d1f3e8b66edc2f2c980273b29b37524a6e"
 baixado_em: "2026-12-22"
 ---
 
@@ -48,9 +48,7 @@ III- MANOEL BERNARDINO DOS SANTOS, o terreno situado no bairro das Rocas, com os
 
 NORTE- Terreno Foreiro Municipal............c/ 5,65m SUL- Rua Santo Antônio......................c/ 5,65m LESTE- Travessa Santo Antônio...............c/ 20,65m OESTE- Terreno Foreiro Municipal............c/ 20,65m
 
-IV- SEVERINA MARIA DANTAS, o terreno situado no bairro das Rocas, com os seguintes
-
-limites e dimensões:
+IV- SEVERINA MARIA DANTAS, o terreno situado no bairro das Rocas, com os seguintes limites e dimensões:
 
 Área 146,25m2
 

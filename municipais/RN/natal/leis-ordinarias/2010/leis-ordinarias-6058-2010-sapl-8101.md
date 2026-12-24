@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/8101"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2010/8101/lei06058-10.pdf"
 sha256_fonte: "b7f6e38e04923407c93b11622f3bd6a5c5f9271aa49a0455fe7949ee58b020ce"
-sha256_texto: "fd31ee19955e453e7fac7eb710d6460948d768c21d1c37b15a332457e8615692"
+sha256_texto: "c47790228385775217359bb1ed101893f1ac372c0c823886807c66349694febd"
 baixado_em: "2026-12-22"
 ---
 
@@ -124,9 +124,7 @@ c) projeto das instalações hidrossanitárias.
 
 **§ 7º** - Os trabalhos relacionados com os equipamentos de infra-estrutura e com a execução das obras não poderão ser conduzidos de forma a prejudicar os vegetais a preservar, mediante a proteção através de tapumes ou outros recursos.
 
-**Art. 8º** - Os projetos de iluminação pública ou particular, em áreas arborizadas, deverão
-
-compatibilizar-se com a vegetação arbórea existente, de modo a evitar futura poda.
+**Art. 8º** - Os projetos de iluminação pública ou particular, em áreas arborizadas, deverão compatibilizar-se com a vegetação arbórea existente, de modo a evitar futura poda.
 
 #### CAPÍTULO II Da Supressão e da Poda da Vegetação de Porte Arbóreo
 
@@ -204,9 +202,7 @@ I - multa no valor de 3 (três) Unidades de Valor Fiscal do Município - UFM por
 
 II - multa no valor de 6 (seis) Unidades de Valor Fiscal do Município - UFM por árvore abatida com DAP - Diâmetro do Caule à Altura do Peito de 0,10 a 0,30 m (dez a trinta centímetros);
 
-III - multa no valor de 12 (doze) Unidades de Valor Fiscal do Município - UFM por árvore
-
-abatida, com DAP - Diâmetro do Caule à Altura do Peito superior a 0,30 m (trinta centímetros).
+III - multa no valor de 12 (doze) Unidades de Valor Fiscal do Município - UFM por árvore abatida, com DAP - Diâmetro do Caule à Altura do Peito superior a 0,30 m (trinta centímetros).
 
 **Art. 19** - Ao infrator, tanto pessoa física como jurídica, das disposições desta Lei e de seu regulamento, no tocante à poda de vegetação de porte arbóreo, será aplicada multa de 5 (cinco) Unidades de Valor Fiscal do Município - UFM.
 

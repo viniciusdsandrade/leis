@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/7183"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2025/7183/lei_no_7.834_2025.pdf"
 sha256_fonte: "6cc96d85106133cba64d2e3bde5334a19a0c2dedfd184afbbb190bd08ef602ce"
-sha256_texto: "8128f13878d4d0a82adba0ff89d0a690c96606337aa199f12be6c099ac1024de"
+sha256_texto: "4f95c64a065c0408cae94e0d764e99ef10ec74a8b0da5c9495c7d376174d7e19"
 baixado_em: "2026-12-22"
 ---
 
@@ -64,9 +64,7 @@ IV – exame de corpo de delito, quando couber.
 
 **§ 2º** O responsável pela guarda e análise da documentação apresentada na empresa, deverá manter a mesma sob sigilo, sob pena de responsabilidade.
 
-**Art. 7º** O Poder Público deverá disponibilizar acompanhamento psicológico e assistência social para as mulheres em situação de violência doméstica e familiar,
-
-tendo em vista que será de suma importância para a evolução das mesmas na empresa.
+**Art. 7º** O Poder Público deverá disponibilizar acompanhamento psicológico e assistência social para as mulheres em situação de violência doméstica e familiar, tendo em vista que será de suma importância para a evolução das mesmas na empresa.
 
 **Art. 8º** Para fins de estímulo e participação, as pessoas jurídicas que preencherem, no mínimo, 5% (cinco por cento) de suas vagas de trabalho com as mulheres cadastradas no Programa Tem Saída receberão honraria anual, a ser concedida pela Câmara Municipal de Natal.
 

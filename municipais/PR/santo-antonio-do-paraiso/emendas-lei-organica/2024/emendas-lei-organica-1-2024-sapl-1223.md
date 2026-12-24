@@ -10,7 +10,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.santoantoniodoparaiso.pr.leg.br/norma/1223"
 fonte_texto: "https://sapl.santoantoniodoparaiso.pr.leg.br/media/sapl/public/normajuridica/2024/1223/emenda_01.pdf"
 sha256_fonte: "30d54b960a66ce6fcf1b3989c9848c4c6c5bcc6dbd007b5456593f9d79b83706"
-sha256_texto: "79adf5dd39ed5b357122d5b79d29823dc2aba8d397402279a56ce79482ef931c"
+sha256_texto: "5dbed76fb8e96ea57fa4b4c7477ad6e63dd177c679090977d58cbdefa31ba065"
 baixado_em: "2026-10-15"
 ---
 
@@ -34,7 +34,7 @@ EMENDA A LEI ORGÂNICA:
 
 **§3º** O agente político que tiver o seu mandato extinto perceberá de imediato o décimo terceiro subsídio proporcional aos meses de exercício, calculado sobre o subsídio do mês correspondente.
 
-**§4º** Aplica-se o disposto neste artigo, no que couber, ao vereador
+**§4º** Aplica-se o disposto neste artigo, no que couber, ao vereador suplente.
 
 **Art. 17-B** – Fica assegurado ao Prefeito, Vice-Prefeito e aos Vereadores o direito ao gozo de férias anuais remuneradas com 1/3 a mais do que o salário normal.
 
@@ -53,4 +53,3 @@ EMENDA A LEI ORGÂNICA:
 Santo Antonio do Paraíso, em 30 de dezembro de 2024.
 
 Luiz de Moura Presidente
-

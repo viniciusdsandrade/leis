@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/8555"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2014/8555/lei06510-14.pdf"
 sha256_fonte: "d9730078831247d56a8faf1184f6a99d6c321c1452350b8b42843ad3c2b2e0ee"
-sha256_texto: "eaaedefc5d162965b79bce51ba3cf4be3067c48d724b50b6dc298742f2cc7582"
+sha256_texto: "c6227c178c05e7cd59b9359936fc0a8b03aa3eacb859e82894aa567889142fda"
 baixado_em: "2026-12-22"
 ---
 
@@ -52,9 +52,7 @@ VIII - O reconhecimento e o respeito à pluralidade e à diversidade individual 
 
 **Art. 4º** - O Poder Público na execução desta Lei levará em conta os seguintes objetivos:
 
-I - O desenvolvimento de uma compreensão integrada do meio ambiente em suas múltiplas e complexas relações, envolvendo aspectos ecológicos, psicológicos, legais, políticos, sociais,
-
-econômicos, científicos, culturais e éticos;
+I - O desenvolvimento de uma compreensão integrada do meio ambiente em suas múltiplas e complexas relações, envolvendo aspectos ecológicos, psicológicos, legais, políticos, sociais, econômicos, científicos, culturais e éticos;
 
 II - A garantia de democratização das informações ambientais;
 

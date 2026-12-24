@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/2862"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1961/2862/lei01215-61.pdf"
 sha256_fonte: "3b3530c9a22c037a250f3efc69ffa254c274eca797176d24f6af1b21ba858ecf"
-sha256_texto: "99c44a1565ced0580b7b67156055924b88556013953f75422ba689018f498fef"
+sha256_texto: "209423e10f5741cc149895b139cb5b3e363fe67cb090ca66bd02c460f91a1fb9"
 baixado_em: "2026-12-22"
 data_no_cadastro: "1961-12-28"
 observacao_data: "Data do fecho no texto integral, que cabe na sequência das leis vizinhas; a ficha do SAPL traz 28/12/1961."
@@ -49,9 +49,7 @@ c) - depositos de quaisquer natureza.
 
 § 1o - Todo e qualquer aumento de capital que por ventura venha a ser feito, a Prefeitura subscrevera obrigatoriamente 51% (cinquenta e hum por cento) do aumento a ser realizado;
 
-§ 2o - Para a realização do Capital entregue a subscricao Pública, Teráo pReferência
-
-a Uniao dos Servidores Públicos Civis do Rio Grande do Norte, associaçãoo de Professores do Rio Grande do Norte, associaçãoo dos Sub-Tenentes e Sargentos do Exercito em Natal, Sociedade Beneficente dos Subtenentes e Sargentos da Policia Militar do Estado, Academia Norte-Riograndense de Letras, Casa do Estudante do Rio Grande do Norte, Casa da Estudante do Rio Grande do Norte, entidades autarquicas do Estado, entidades estudantis, entidades de beneficiencia e assistência social, reconhecidas de utilidade Pública municipal e os servidores da Prefeitura e câmara Municipal de Natal, sem que isso impeca a subscricao por parte da industria e do comércio.
+§ 2o - Para a realização do Capital entregue a subscricao Pública, Teráo pReferência a Uniao dos Servidores Públicos Civis do Rio Grande do Norte, associaçãoo de Professores do Rio Grande do Norte, associaçãoo dos Sub-Tenentes e Sargentos do Exercito em Natal, Sociedade Beneficente dos Subtenentes e Sargentos da Policia Militar do Estado, Academia Norte-Riograndense de Letras, Casa do Estudante do Rio Grande do Norte, Casa da Estudante do Rio Grande do Norte, entidades autarquicas do Estado, entidades estudantis, entidades de beneficiencia e assistência social, reconhecidas de utilidade Pública municipal e os servidores da Prefeitura e câmara Municipal de Natal, sem que isso impeca a subscricao por parte da industria e do comércio.
 
 **Art. 5o** - O Banco Municipal do Natal Será administrado por um (1) Diretor-Presidente, (1), um Diretor - Gerente e um (1) Diretor Superintendente , cujas atribuicoes Seráo definidas nos Estatutos do Banco, tendo em vista as linhas de crédito adotadas e as atribuicoes administrativas.
 
@@ -73,9 +71,7 @@ parágrafo Único - Das deliberações do Conselho de administraçãoo que Terá
 
 5) - desconto e cobrança de cupoes de juros de titulos da Prefeitura do Natal;
 
-6) - empréstimos a Prefeitura do Natal, quer a titulo de antecipação de receita, quer
-
-para financiamento de obras Públicas, de carater reprodutivo;
+6) - empréstimos a Prefeitura do Natal, quer a titulo de antecipação de receita, quer para financiamento de obras Públicas, de carater reprodutivo;
 
 7) - empréstimos garantidos por caucao de letras hipotecarias;
 
@@ -119,9 +115,7 @@ parágrafo Único - Para exercício de função tecnica, em comissao, poderao se
 
 parágrafo Único - Os funcionários do Banco não sao servidores Públicos e nesta condicao a eles, Será aplicada a legislaçãoo que regula o trabalho privado.
 
-**Art. 19** - As deliberações da Assembléia Geral Seráo tomadas por maioria
-
-absoluta de votos dos acionistas, ficando esclarecido que cada ação da direito a um voto.
+**Art. 19** - As deliberações da Assembléia Geral Seráo tomadas por maioria absoluta de votos dos acionistas, ficando esclarecido que cada ação da direito a um voto.
 
 **Art. 20** - A distribuicao dos resultados obedecera as seguintes normas:
 

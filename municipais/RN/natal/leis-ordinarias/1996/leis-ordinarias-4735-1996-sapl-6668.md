@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/6668"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1996/6668/lei04735-96.pdf"
 sha256_fonte: "61bd403166cf75d19ec7b801f2bec060a20beee2142e6d4045f30218fadb0b6d"
-sha256_texto: "5f0b76e4d4e41c5ca8d8fb5ebe14b6ad7093fcc502c9c7af4c14c44b6a7a0cf4"
+sha256_texto: "2c4c440003f36989d213f61640210c50113e3879a9d8adf0e6a911b8fdab25de"
 baixado_em: "2026-12-22"
 ---
 
@@ -60,9 +60,7 @@ VI - Preservação do meio ambiente.
 
 I- Financiamento de investimentos fixos necessários à execução dos projetos;
 
-II - Financiamento de capital de giro associado, assim definido o dimensionamento para atendimento de
-
-necessidades adicionais de giro, geradas pela execução do projeto;
+II - Financiamento de capital de giro associado, assim definido o dimensionamento para atendimento de necessidades adicionais de giro, geradas pela execução do projeto;
 
 III - Concessão de aval para obtenção de recursos junto ao Banco do Brasil S.A., pelos beneficiários;
 

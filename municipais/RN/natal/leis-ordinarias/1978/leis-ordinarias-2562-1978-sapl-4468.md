@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/4468"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1978/4468/lei02562-78.pdf"
 sha256_fonte: "6664a9b917fa62741629d671ebdeff8143104c56a0a0d4f7279ffbacb65c9a23"
-sha256_texto: "772b3973ca2da7e1b708181c46761a392cb5545e571d4586871c93067d667d4d"
+sha256_texto: "359aa29b9f9dad0843d233762d75f7c93ae972379acde76aa67e76bc4d357be7"
 baixado_em: "2026-12-22"
 ---
 
@@ -44,9 +44,7 @@ II - Parte margeando o Canal do Baldo, formando um retângulo com área de 9.360
 
 NORTE - Rua Rafael Fernandes com 26,00m S U L - Limite com terreno anterior 26,00m LESTE - Terreno da COSERN com 360,00m OESTE - Canal do Baldo com 360,00m
 
-**Art. 4º** - O terreno da Prefeitura foi avaliado em CR$ 1.973.020,00(um milhão novecentos e
-
-setenta e três mil e vinte cruzeiros) e o da COSERN em CR$ 1.289.445,00 (um milhão, duzentos e oitenta e nove mil quatrocentos e quarenta e cinco cruzeiros), conforme laudo de avaliação constante do processo nº 0598/78-PM, devendo a ultima, assim, cofres da primeira a quantia de CR$ 683.575,00 (seiscentos e oitenta e três mil quinhentos e setenta e cinco cruzeiros), importância que será aplicadas em encontro de contas com a COSERN ou em serviços de eletrificação do Município.
+**Art. 4º** - O terreno da Prefeitura foi avaliado em CR$ 1.973.020,00(um milhão novecentos e setenta e três mil e vinte cruzeiros) e o da COSERN em CR$ 1.289.445,00 (um milhão, duzentos e oitenta e nove mil quatrocentos e quarenta e cinco cruzeiros), conforme laudo de avaliação constante do processo nº 0598/78-PM, devendo a ultima, assim, cofres da primeira a quantia de CR$ 683.575,00 (seiscentos e oitenta e três mil quinhentos e setenta e cinco cruzeiros), importância que será aplicadas em encontro de contas com a COSERN ou em serviços de eletrificação do Município.
 
 **Art. 5º** - A escritura pública de permuta será assinada pelo Procurador Geral do Município.
 

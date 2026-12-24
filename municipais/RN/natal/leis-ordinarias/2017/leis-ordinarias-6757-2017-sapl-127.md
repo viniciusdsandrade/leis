@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/127"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2017/127/lei_no_6757.17.pdf"
 sha256_fonte: "fb1945c099ebb533c109e07b7cde544bc3acbf905ef16d6150a96ccb91b7272e"
-sha256_texto: "86821b5cee4d762fac44bb66944c9836073d4240424a870486ec5c469686a60f"
+sha256_texto: "93eb6c1e039927faee58ad827d4f2b1f49bde1e8a33a89fa8b254d2b84ff510a"
 baixado_em: "2026-12-22"
 ---
 
@@ -108,9 +108,7 @@ IV – incorporar os saldos financeiros apurados em 31 de dezembro de 2017.
 
 CAPÍTULO ÚNICO
 
-**Art. 8º** - Determina que os valores constantes na Lei Orçamentária Anual – exercício 2018, devem ser tomados como referenciais e interpretados como resultado de instrumento de planejamento, comprometidos com os programas e ações elencadas, em perfeita harmonia
-
-com a programação das despesas expressas na Lei orçamentária vigente e seus créditos adicionais.
+**Art. 8º** - Determina que os valores constantes na Lei Orçamentária Anual – exercício 2018, devem ser tomados como referenciais e interpretados como resultado de instrumento de planejamento, comprometidos com os programas e ações elencadas, em perfeita harmonia com a programação das despesas expressas na Lei orçamentária vigente e seus créditos adicionais.
 
 **Art. 9º** – Fica autorizado o Poder Executivo, através da Secretaria Municipal de Planejamento, implantar e executar um sistema de informação, controle e avaliação, destinado a monitorar o desempenho das metas físicas e financeiras da Lei Orçamentária Anual, com sazonalidade quadrimestral, preconizando o controle social.
 

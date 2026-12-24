@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/4057"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1973/4057/lei02145-73.pdf"
 sha256_fonte: "3e503ace59531ed0d328aef38b500cae8cba85dc75d63ca6db00b2d73efb940c"
-sha256_texto: "655d093ea4cd2da7929f95131ffb776dc05c46ca4c2ef95651f8978477c843e4"
+sha256_texto: "6bf0c5c804136197bfcbfbefdcf019b80062e88291e601a34c88749f665d372a"
 baixado_em: "2026-12-22"
 ---
 
@@ -50,9 +50,7 @@ III - todos os inativos do município, com direito a proventos.
 
 **§ 1º** - As pessoas referidas neste artigo, exercentes de outro emprego ou atividade acumuláveis, que as submetam ao regime desta Lei, são obrigatoriamente seguradas, no que concerne aos referidos empregos ou atividades.
 
-**§ 2º** - O aposentado, que voltar a trabalhar em atividade sujeira ao regime desta Lei, será novamente filiado ao sistema, sendo-lhe assegurado, em caso de afastamento definitivo da atividade, ou, por morte, aos seus dependentes, em pecúlio em correspondência com as contribuições revertidas nesse período, na forma em que se dispuser em
-
-regulamento, não fazendo jus a quaisquer outras prestações, além das que decorrerem de sua condição de aposentado.
+**§ 2º** - O aposentado, que voltar a trabalhar em atividade sujeira ao regime desta Lei, será novamente filiado ao sistema, sendo-lhe assegurado, em caso de afastamento definitivo da atividade, ou, por morte, aos seus dependentes, em pecúlio em correspondência com as contribuições revertidas nesse período, na forma em que se dispuser em regulamento, não fazendo jus a quaisquer outras prestações, além das que decorrerem de sua condição de aposentado.
 
 **§ 3º** - Incluem-se, ainda, como segurados do IPREVINAT, o Prefeito Municipal, os Vereadores e os ocupantes de cargos em comissão.
 
@@ -190,9 +188,7 @@ II - empréstimo para construção ou aquisição de imóvel destinado exclusiva
 
 **§ 2º** - Para a concessão do empréstimo de que trata este artigo, levar-se-á em consideração o vencimento base do servidor, na conformidade do disposto em regulamento.
 
-**Art. 27** - O empréstimo de que trata o item II, do Art. 24, de valor nunca superior a 30 (trinta) salários mínimos
-
-regionais, é realizado à taxa de juros mensais de 1% (hum por cento) e amortizado em prazo nunca superior a 48 (quarenta e oito) meses, não podendo ser reformado, obedecidos os princípios e normas federais pertinentes à matéria.
+**Art. 27** - O empréstimo de que trata o item II, do Art. 24, de valor nunca superior a 30 (trinta) salários mínimos regionais, é realizado à taxa de juros mensais de 1% (hum por cento) e amortizado em prazo nunca superior a 48 (quarenta e oito) meses, não podendo ser reformado, obedecidos os princípios e normas federais pertinentes à matéria.
 
 Parágrafo Único - A prestação amortizante do débito hipotecário não poderá ultrapassar aos 30% (trinta por cento) do vencimento-base do segurado na época da concessão do empréstimo, mediante consignação em folha de pagamento, e será aumentada, sem que disso decorra retração do prazo, nas épocas e proporções em que se verificarem reajustamentos nos vencimentos dos servidores do Município do Natal.
 
@@ -224,9 +220,7 @@ Parágrafo Único - O benefício de que trata este artigo será pago diretamente
 
 **Art. 35** - A pensão garantirá ao conjunto de dependentes do segurado, que falecer após haver integralizado 2 (duas) contribuições mensais, uma renda mensal de 50% (cinqüenta por cento) do seu último vencimento-base, acrescida de tantas cotas iguais, cada uma de 10% (dez por cento), do mesmo vencimento-base, quantos forem os dependentes do segurado, até o máximo de 5 (cinco) cotas. VETADO.
 
-Parágrafo Único - A importância assim obtida será constituída de uma parcela familiar de 50% (cinqüenta por cento) e o restante distribuído em partes iguais os dependentes com direito a pensão, existentes ao tempo da morte
-
-do segurado.
+Parágrafo Único - A importância assim obtida será constituída de uma parcela familiar de 50% (cinqüenta por cento) e o restante distribuído em partes iguais os dependentes com direito a pensão, existentes ao tempo da morte do segurado.
 
 **Art. 36** - Para efeito de rateio da pensão, considerar-se-ão, apenas, os dependentes habilitados, ou que venham a regularizar a habilitação antes da decisão do pedido, não se adiando a concessão pela falta de habilitação de outros possíveis dependentes, ou pela insuficiência da inscrição.
 

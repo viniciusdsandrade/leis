@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/3512"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1968/3512/lei01737-68.pdf"
 sha256_fonte: "dd5159b1bde2ffdb7e1d40767153b8a475e18b4ef159d448e35e7de7df79f12d"
-sha256_texto: "4e8019b8d89008c8c62a018b9ab25bdfc1ab0e2b20eeb2e7232be9a450ef83de"
+sha256_texto: "7896afd42c7f8c8df703b0b185f1577ebb8d2d57dece04ab5655fbff01d28307"
 baixado_em: "2026-12-22"
 data_no_cadastro: "1968-01-31"
 observacao_data: "Data do fecho do Prefeito no texto integral; a ficha do SAPL traz a da publicação."
@@ -41,9 +41,7 @@ Art. 1o- Fica instituida a "Bolsa de Incentivo aos Estudantes", abrangendo os ni
 
 **Art. 4o** - As empresas concessionarias de Serviço Público municipal ou proprietarias de casas de diversoes ou congeneres restringirao, com exclusividade, aos estudantes portadores da "Carteira de Abatimento" da que trata o Art. 2o, a reducao no preco dos seus Serviços.
 
-**Art. 5o** - Os estabelecimentos de ensino, para efeito de expedicao da Carteira de Abatimento deverao remeter, cada ano, a Secretaria Municipal de educaçãoo e Cultura, os
-
-seguintes documentos:
+**Art. 5o** - Os estabelecimentos de ensino, para efeito de expedicao da Carteira de Abatimento deverao remeter, cada ano, a Secretaria Municipal de educaçãoo e Cultura, os seguintes documentos:
 
 a) - relação completa dos alunos matriculados, contendo, no mínimo, as seguintes informações: nome do aluno, data de nascimento, filiação, endereço, ciclo e, no caso de transferencia ou de repetencia, a informaçãoo.
 
@@ -67,9 +65,7 @@ a) - para os estabelecimentos de nível superior, ate 15 de março de cada ano, 
 
 **Art. 8o** - No caso de constatado vicio ou irregularidade nos documentos estipulados pelo art. 5o, os estabelecimentos faltosos ficarao sujeitos as seguintes penalidades:
 
-a) - suspensão por parte do município do pagamento de subvencao orçamentária a que
-
-porventura tinham direito;
+a) - suspensão por parte do município do pagamento de subvencao orçamentária a que porventura tinham direito;
 
 b) - cancelamento das "Carteiras de Abatimento" dos alunos neles matriculados, ate que cessada a irregularidade;
 
@@ -95,9 +91,7 @@ parágrafo Único - Entende-se por Salário mínimo para efeito desta Lei o vige
 
 **Art. 12** - O recolhimento da "Taxa de Serviços Diversos" Será realizado de uma so vez, por cada estabelecimento de ensino, a Tesouraria Geral da Secretaria Municipal de Financas, ate 15 (quinze) dias depois de esgotados os prazos estipulados pelo parágrafo terceiro do art. 5o da presente Lei, ficando a liberação das "Carteiras de Abatimento" condicionada a apresentação da competente guia de recolhimento.
 
-**Art. 13** - Os estabelecimentos de ensino, em nenhuma hipotese, poderao cobrar dos seus
-
-alunos importâncias superior a disciplina nesta Lei para a entrega das "Carteiras de Abatimento", sob pena das cominações fixadas no seu
+**Art. 13** - Os estabelecimentos de ensino, em nenhuma hipotese, poderao cobrar dos seus alunos importâncias superior a disciplina nesta Lei para a entrega das "Carteiras de Abatimento", sob pena das cominações fixadas no seu
 
 Art. 5o.
 
@@ -123,9 +117,7 @@ parágrafo Único - As atribuicoes administrativas de Serviço de Atividade Extr
 
 **Art. 20** - Constituirá fonte de recurso para a abertura do crédito de que trata o artigo anterior a anulação de igual importância de verba orçamentária do corrente exercício, a critério do Poder Executivo.
 
-**Art. 21** - Esta Lei entrará em vigor na data de sua Públicaação, independentemente de sua
-
-regulamentação, no que couber, devendo o Poder Executivo regulamenta-la no prazo de 90 (noventa) dias, a partir de sua Públicaação.
+**Art. 21** - Esta Lei entrará em vigor na data de sua Públicaação, independentemente de sua regulamentação, no que couber, devendo o Poder Executivo regulamenta-la no prazo de 90 (noventa) dias, a partir de sua Públicaação.
 
 Palacio Felipe câmarao, em Natal, 30 de janeiro de 1968.
 

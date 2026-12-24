@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/7061"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1999/7061/lei05129-99.pdf"
 sha256_fonte: "bf2fb52175447ece78b5b5ced410cbb748f64696883ccfcc171b3f05a237f515"
-sha256_texto: "7c7e36362e02abc750c37c87548c18bc465c120701c3c106d73673b23eb0a3d2"
+sha256_texto: "86dca6af52cc14f37b479b3125940416be3191c7f048a71a2196e11df42543a9"
 baixado_em: "2026-12-22"
 ---
 
@@ -82,9 +82,7 @@ I- implantar a Política Municipal do Idoso no Município, observando as proposi
 
 II - avaliar e elaborar propostas que possibilitem aperfeiçoar a legislação pertinente à Política Municipal do Idoso nos tópicos da Lei Orgânica do Município, através de emendas que a atualizem;
 
-III - assessorar e apoiar instituições públicas ou privadas que promovem eventos
-
-educativos, informativos e de lazer voltados para o público idoso, na conformidade desta Lei;
+III - assessorar e apoiar instituições públicas ou privadas que promovem eventos educativos, informativos e de lazer voltados para o público idoso, na conformidade desta Lei;
 
 IV - colaborar para a melhor integração dos órgãos e instituições públicas ou privadas no âmbito local, em todas as ações voltadas para a terceira idade.
 

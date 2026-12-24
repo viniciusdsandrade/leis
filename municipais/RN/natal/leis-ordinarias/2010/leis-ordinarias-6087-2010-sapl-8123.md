@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/8123"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2010/8123/lei06087-10.pdf"
 sha256_fonte: "f7ded9bee3124ffb476a5e94ec4872039bdc2d7190a67e04168455c85a367ef3"
-sha256_texto: "72811a50712cad8188ef17ef5b45b7098636d66ebbcd251f7c6d2eb7eac2bcd9"
+sha256_texto: "891c25519ffc76d7d782d01e8c95405cde7e22427038737a6733daf95f0a840c"
 baixado_em: "2026-12-22"
 ---
 
@@ -46,9 +46,7 @@ VI - proporcionar a participação de estudantes de música interessados em atua
 
 VII - implementar, na sua área, as diretrizes do Plano de Ação Cultural da Prefeitura Municipal de Natal.
 
-**Art.3º** - A Banda Sinfônica da Cidade do Natal - BSCN terá uma Direção Artístico-Administrativa, com atribuições
-
-específicas definidas em seu Regimento Interno.
+**Art.3º** - A Banda Sinfônica da Cidade do Natal - BSCN terá uma Direção Artístico-Administrativa, com atribuições específicas definidas em seu Regimento Interno.
 
 **§ 1º** - A Direção Artístico-Administrativa será exercida pelo Regente Titular, auxiliado pelo regente Adjunto e assessorado pelo Conselho Artístico da BSCN, constituído por todos os Chefes de Naipes e pelo Spalla.
 

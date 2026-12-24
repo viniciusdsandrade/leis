@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/8590"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2015/8590/lei06541-15.pdf"
 sha256_fonte: "d5a848e5f29b23150820ac01e972bcc6c67e30c73bbcb17bf63d639a4269f5ab"
-sha256_texto: "8f498b9cfab743e1c654e3a479032a47f6242ac5b8796ff4412b7b3703a77f44"
+sha256_texto: "20585cba038d86f2bb8a433ef91f20d8a22eddd46cdcca3588f2ede2ad9f24ca"
 baixado_em: "2026-12-22"
 ---
 
@@ -156,9 +156,7 @@ VI - A criação de comissões ou grupos de trabalho em caráter permanente ou t
 
 I- para manutenção dos órgãos públicos encarregados da promoção, proteção e atendimento de crianças e adolescentes, aí compreendidos o Conselho Tutelar e o próprio Conselho de Direitos da Criança e do Adolescente, o que deverá ficar a cargo do orçamento da Secretaria Municipal de Trabalho e Assistência Social aos quais aqueles estão administrativamente vinculados;
 
-II - para manutenção das entidades não-governamentais de atendimento às crianças e adolescentes, por força do disposto no art. 90, caput da Lei n° 8.069/90, podendo ser destinados apenas aos programas,
-
-serviços e projetos por elas desenvolvidos e aprovados em assembleia. ….......................
+II - para manutenção das entidades não-governamentais de atendimento às crianças e adolescentes, por força do disposto no art. 90, caput da Lei n° 8.069/90, podendo ser destinados apenas aos programas, serviços e projetos por elas desenvolvidos e aprovados em assembleia. ….......................
 
 **§ 2°** - Em cumprimento ao disposto no art. 48 e parágrafo único, da Lei Complementar nº 101/2000 - Lei e Responsabilidade Fiscal, a SEMTAS apresentará relatórios mensais acerca do saldo e da movimentação de recursos do Fundo para a Infância e Adolescência, de preferência via internet, em página própria da SEMTAS ou em outra pertencente ao ente público ao qual estiver vinculado, caso disponível." (NR)
 

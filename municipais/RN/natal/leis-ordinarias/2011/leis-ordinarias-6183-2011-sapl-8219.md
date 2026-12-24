@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/8219"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2011/8219/lei06183-11.pdf"
 sha256_fonte: "1b6056872474fcd996dae0df20fbda3d04f15a94c897524d1fb830f169ae9977"
-sha256_texto: "7db4dc05179acf04b5d81a61a044b095a7f54b1cb27bb3e6c11cc063af675f5c"
+sha256_texto: "3b45c9c523761a5d1cfffc1f2ce48c39caf50915433a0ad895ecc07e4623f8b8"
 baixado_em: "2026-12-22"
 ---
 
@@ -42,9 +42,7 @@ III - As denúncias contra alunos de estabelecimentos de ensino deverão ter sua
 
 IV - Nos casos de que trata o inciso III deste parágrafo o estabelecimento de ensino prestará apoio ao aluno, através dos departamentos competentes, para buscar a reabilitação e a ressocialização dentro da comunidade escolar.
 
-**§ 2º** - As denúncias que tratem apenas de procedimentos administrativos escolares, deverão ser analisadas exclusivamente pela direção da escola e se necessário encaminhadas ao órgão
-
-do Executivo responsável pela unidade de ensino.
+**§ 2º** - As denúncias que tratem apenas de procedimentos administrativos escolares, deverão ser analisadas exclusivamente pela direção da escola e se necessário encaminhadas ao órgão do Executivo responsável pela unidade de ensino.
 
 **Art. 3º** - A prestação de serviço terá como objetivo a diminuição de ações abusivas e/ou criminosas nas dependências ou entorno do estabelecimento de ensino, assim como preservar a identidade do denunciante seja ele estudante, funcionário ou professor.
 

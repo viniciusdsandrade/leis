@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/5903"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1991/5903/lei03981-91.pdf"
 sha256_fonte: "c74d0f4b13f833748377752b0d7358d150dc33c0bd824d3d692c78f91b4ac0ee"
-sha256_texto: "d47733d783681b8adbc613f7b4af7a435da47d19ab1fa7db23a839b0678ab410"
+sha256_texto: "8876fb682cd6d5a959590f808badbc1808c174f2f49cf6883e92526a334f181b"
 baixado_em: "2026-12-22"
 ---
 
@@ -46,9 +46,7 @@ IV- nos cargos que integram a categoria funcional Auditor da Fazenda Municipal, 
 
 **§ 1º** - O enquadramento inicial de que trata este artigo, dar-se em razão de requerimento do interessado, ao Secretário Municipal de Finanças no prazo de trinta dias, do inicio da vigência desta Lei.
 
-**§ 2º** - Os ocupantes de cargos do Grupo Ocupacional de Tributação e Fiscalização e de Técnico
-
-de Controle Municipal que não optarem pelo aproveitamento desta Lei, Constituirão quadro especial, sendo-lhes asseguradas as vantagens atualmente percebidas, que são reajustadas nas mesmas bases e datas dos demais servidores municipais.
+**§ 2º** - Os ocupantes de cargos do Grupo Ocupacional de Tributação e Fiscalização e de Técnico de Controle Municipal que não optarem pelo aproveitamento desta Lei, Constituirão quadro especial, sendo-lhes asseguradas as vantagens atualmente percebidas, que são reajustadas nas mesmas bases e datas dos demais servidores municipais.
 
 **§ 3º** - Na implantação desta Lei, o Poder Executivo, obriga-se a abrir todas as vagas necessárias ao enquadramento dos ocupantes do Grupo Ocupacional Tributação e Fiscalização, que optarem pelo enquadramento no Grupo Ocupacional Fisco, nos termos dos incisos I, II, III e IV.
 
@@ -146,9 +144,7 @@ II- ascensão funcional, a elevação do funcionário do nível final de carreir
 
 **§ 1º** - O merecimento é aferido através de prova de conhecimento e de avaliação de desempenho.
 
-**§ 2º** - A progressão por merecimento obedece rigorosamente a ordem de classificação, sendo que
-
-a avaliação de desempenho deve ser apurada, por comissão, através de pontos positivos e negativos, segundo o preenchimento das condições essenciais e complementares definidos em ato específico do Poder Executivo.
+**§ 2º** - A progressão por merecimento obedece rigorosamente a ordem de classificação, sendo que a avaliação de desempenho deve ser apurada, por comissão, através de pontos positivos e negativos, segundo o preenchimento das condições essenciais e complementares definidos em ato específico do Poder Executivo.
 
 **§ 3º** - A antigüidade é apurada na carreira e o tempo de serviço indicados em dias.
 

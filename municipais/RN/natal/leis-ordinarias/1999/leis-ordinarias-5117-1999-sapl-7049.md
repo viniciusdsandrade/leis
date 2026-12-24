@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/7049"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1999/7049/lei05117-99.pdf"
 sha256_fonte: "3ca0443e7296944574d71e92acf760911b34cf103e968300a9af171c534437ca"
-sha256_texto: "1a497bfdd8dfce4758cbcaa2d2f01f5139bafcbd28ab9e4523cc9600cb01016b"
+sha256_texto: "9b94f41cd84a51f99669509daba8a25484b311075af2dbf16f2aa68b7cd551f1"
 baixado_em: "2026-12-22"
 ---
 
@@ -280,9 +280,7 @@ V - de receitas próprias dos órgãos, fundos e entidades que integram exclusiv
 
 **Art. 30** - O Município poderá encaminhar Projetos de Lei, no sentido de rever e atualizar a legislação tributária, objetivando a modernização e administração fazendária.
 
-**Art. 31** - Ocorrendo alterações na legislação tributária, em conseqüência de Projeto de Lei encaminhado à Câmara Municipal, após 30 de setembro de 1999, e que implique em
-
-acréscimo relativo a estimativa da receita constante do Projeto de Lie Orçamentária para 2000, os recursos correspondentes servirão para abertura de créditos adicionais.
+**Art. 31** - Ocorrendo alterações na legislação tributária, em conseqüência de Projeto de Lei encaminhado à Câmara Municipal, após 30 de setembro de 1999, e que implique em acréscimo relativo a estimativa da receita constante do Projeto de Lie Orçamentária para 2000, os recursos correspondentes servirão para abertura de créditos adicionais.
 
 **Art. 32** - Para o exercício de 2000 a renúncia fiscal decorrente de incentivos está limitada:
 

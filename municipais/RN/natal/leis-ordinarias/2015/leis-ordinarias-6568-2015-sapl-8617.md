@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/8617"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2015/8617/lei06568-15.pdf"
 sha256_fonte: "4064fbc268772ac0f698300b61a6e9e86d607f2d6b083885cde1636e5154a2d9"
-sha256_texto: "943650386e1197f4afb8984f7f2bf4a4c39e22a2b022e56ea14d118a0b4a23df"
+sha256_texto: "9645d85af6c97dc0ea1323962d9a6553450b0a9bd79cba64138d5a1842b91a8e"
 baixado_em: "2026-12-22"
 ---
 
@@ -44,9 +44,7 @@ O PREFEITO MUNICIPAL DE NATAL; Faço saber que a Câmara Municipal aprovou e eu 
 
 **§ 3º** - A Secretaria Municipal de Saúde disponibilizará para a vacinação de que trata esta Lei, no mínimo, uma equipe de apoio e um veículo para a plena consecução dos objetivos nela visados, todos devidamente habilitados."
 
-**Art. 2º** - Fica acrescido o Art. 4º, à Lei nº 5.684/05, de 26 de setembro de 2005, com a seguinte redação: "Art. 4º - O Programa instituído nesta Lei poderá ocorrer durante todo o ano, mas sua realização
-
-será executada prioritariamente no período de campanha de vacinação de idosos fixado pelo Poder Público."
+**Art. 2º** - Fica acrescido o Art. 4º, à Lei nº 5.684/05, de 26 de setembro de 2005, com a seguinte redação: "Art. 4º - O Programa instituído nesta Lei poderá ocorrer durante todo o ano, mas sua realização será executada prioritariamente no período de campanha de vacinação de idosos fixado pelo Poder Público."
 
 **Art. 3º** - As despesas oriundas da presente Lei correrão por conta de dotação orçamentária da Secretaria de Saúde, complementadas se necessário.
 

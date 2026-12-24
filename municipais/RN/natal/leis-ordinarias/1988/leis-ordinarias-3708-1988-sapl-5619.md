@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/5619"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1988/5619/lei03708-88.pdf"
 sha256_fonte: "1c888fae0bcd837db510b13063ca153e26351b82e02e1a261e179c7e00d330b8"
-sha256_texto: "7fc96854012ac811f2ce06e9f32a5b05e33fff48e361412e2c52dab262d1a79f"
+sha256_texto: "e32bc43826e0eecdf755a5b8fbde28cdbea8036105c060c1b990536cb820cb8d"
 baixado_em: "2026-12-22"
 ---
 
@@ -52,9 +52,7 @@ Art. 7º- Os cargos de que trata o artigo anterior, serão preenchidos mediante 
 
 Art. 8º- O Secretário Municipal de Cultura para satisfazer as necessidades do Corpo Docente e do Ballet Municipal poderá requisitar servidores com formação especifica de Magistério, já pertencentes ao Quadro de Pessoal da Prefeitura Municipal.
 
-Art. 9º- Fica o Secretário Municipal de Cultura autorizado a contratar para serviços de natureza
-
-eventual, quando da montagem de espetáculos, pelo período de duração destes, pessoal especializados nas áreas de coreografia, produção executiva, massagem, iluminação e outro encargos imprescindíveis.
+Art. 9º- Fica o Secretário Municipal de Cultura autorizado a contratar para serviços de natureza eventual, quando da montagem de espetáculos, pelo período de duração destes, pessoal especializados nas áreas de coreografia, produção executiva, massagem, iluminação e outro encargos imprescindíveis.
 
 Art. 10- O Órgão criado por esta Lei, poderá utilizar servidores municipais disponíveis em outras Secretarias ou órgãos da Administração Indireta, solicitando suas relações, com anuência dos respectivos titulares, objetivando a redução de despesas do Erário Municipal.
 

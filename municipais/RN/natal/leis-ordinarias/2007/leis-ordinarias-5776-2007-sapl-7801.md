@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/7801"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2007/7801/lei05776-07.pdf"
 sha256_fonte: "95bf4fb269f4a8e7ffcf17f6d5fb5b3a9e7c0a59be53f3c46e124732363b8b04"
-sha256_texto: "3ddc699ac891cfb69c12b7531177f49a171ec7fc86a106d80fe35aa66088b248"
+sha256_texto: "f74e3f5780f3f0fff8e74dca67cd466633e16a0c4853990f999a0b030db66237"
 baixado_em: "2026-12-22"
 ---
 
@@ -42,9 +42,7 @@ Parágrafo Único - Os recursos resultantes do financiamento autorizado neste ar
 
 **Art. 3º** - Os recursos provenientes da operação de crédito objeto do financiamento serão consignados como receita no orçamento ou em créditos adicionais.
 
-**Art. 4º** - O Poder Executivo consignará nos orçamentos anuais e plurianuais do Município do Natal, durante os prazos que vierem ser estabelecidos para empréstimos, financiamentos ou operações de crédito por ele contraídos, dotações suficientes à amortização do principal encargo e acessórios resultantes, inclusive os recursos necessários ao atendimento a contrapartida do Município do Natal no projeto financiado pela Caixa Econômica Federal, conforme
-
-autorizado por esta Lei.
+**Art. 4º** - O Poder Executivo consignará nos orçamentos anuais e plurianuais do Município do Natal, durante os prazos que vierem ser estabelecidos para empréstimos, financiamentos ou operações de crédito por ele contraídos, dotações suficientes à amortização do principal encargo e acessórios resultantes, inclusive os recursos necessários ao atendimento a contrapartida do Município do Natal no projeto financiado pela Caixa Econômica Federal, conforme autorizado por esta Lei.
 
 **Art. 5º** - O Pode Executivo baixará os atos próprios para a regulamentação da presente Lei.
 

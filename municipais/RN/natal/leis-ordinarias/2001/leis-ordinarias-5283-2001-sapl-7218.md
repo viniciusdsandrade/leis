@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/7218"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2001/7218/lei05283-01.pdf"
 sha256_fonte: "fdd4fad1d3dd37c9083f74378f4accd208fd71da6ee565a070745b4f0a71a5bc"
-sha256_texto: "7b8d1a31295139a3c298e52990cc3a1ba38b092b0a63e2223cc6b31f724e2f89"
+sha256_texto: "b31039cef91db52a652ff322036ef84a58bc69dd2309a7a0ee2d45cc1916ea3c"
 baixado_em: "2026-12-22"
 ---
 
@@ -64,9 +64,7 @@ II - Toda negociação de espaços publicitários fixos ou móveis do Machadão,
 
 #### Capítulo IV - DAS DESPESAS COM FOLHA DE CAMPO
 
-**Art. 8º** - Os custos com alimentação e eventual remuneração despendidos com pessoal que venha prestar
-
-serviços nos dias de jogos, será de inteira e absoluta responsabilidade do promotor, cabendo tão-somente à Secretaria Especial de Esporte e Lazer - SEL, as eventuais despesas com seus funcionários, quando recrutados para prestarem serviços nos dias de evento.
+**Art. 8º** - Os custos com alimentação e eventual remuneração despendidos com pessoal que venha prestar serviços nos dias de jogos, será de inteira e absoluta responsabilidade do promotor, cabendo tão-somente à Secretaria Especial de Esporte e Lazer - SEL, as eventuais despesas com seus funcionários, quando recrutados para prestarem serviços nos dias de evento.
 
 **Art. 9º** - É de responsabilidade do promotor do evento, a contratação de bilheteiros e porteiros e qualquer outro profissional envolvido com as atividades administrativas, inerente aos eventos, como também todos os custos atinentes a impostos ou taxas públicas de quaisquer natureza, que exista ou venha existir, seja Federal, Estadual ou Municipal.
 

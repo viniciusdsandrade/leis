@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/8310"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2011/8310/lei06274-11.pdf"
 sha256_fonte: "db8537358d18cbbe7701ca2744e29b7e2e317106b396452281c5176f1e75cd40"
-sha256_texto: "15a53c20feba013feb51a478f2cecccfb0fcbd65e4522ff139011a9d08181635"
+sha256_texto: "68f8de50a05895c188413467e1bee0c587d2c791415081449da9a0d262931a59"
 baixado_em: "2026-12-22"
 ---
 
@@ -104,9 +104,7 @@ VIII - demonstrativo de receitas e despesas do orçamento fiscal e da seguridade
 
 IX - recursos destinados a investimentos por poder e órgão;
 
-X - programação referente à manutenção e ao desenvolvimento do ensino (art. 212, da Constituição Federal e art. 158 da Lei Orgânica do Município), detalhando fonte e valores por
-
-categoria de programação;
+X - programação referente à manutenção e ao desenvolvimento do ensino (art. 212, da Constituição Federal e art. 158 da Lei Orgânica do Município), detalhando fonte e valores por categoria de programação;
 
 XI - programa de trabalho dos orçamentos fiscal e da seguridade social, por funções, subfunções, programas e agrupamentos de despesas;
 
@@ -180,9 +178,7 @@ VII - repasse financeiro correspondente ao valor do duodécimo do Poder Legislat
 
 **Art. 13** - É obrigatória a destinação de recursos para compor a contrapartida de transferências voluntárias de, no mínimo, 1% (um por cento) do valor previsto para os convênios a serem firmados.
 
-**Art. 14** - A Lei Orçamentária conterá dotações relativas a projetos a serem desenvolvidos por meio de parcerias público-privadas reguladas pela Lei Federal Nº 11.079, de 30 de dezembro
-
-de 2004.
+**Art. 14** - A Lei Orçamentária conterá dotações relativas a projetos a serem desenvolvidos por meio de parcerias público-privadas reguladas pela Lei Federal Nº 11.079, de 30 de dezembro de 2004.
 
 **Art. 15** - A Lei Orçamentária conterá dotações relativas a projetos a serem desenvolvidos por meio de consórcios públicos regulados pela Lei Federal Nº 11.107, de 06 de abril de 2005.
 
@@ -364,9 +360,7 @@ VI - valor do precatório a ser pago.
 
 **Art. 42** - O Poder Executivo poderá encaminhar ao Poder Legislativo Projeto de Lei propondo alterações na legislação tributária municipal, se necessárias à preservação do equilíbrio das contas publicas.
 
-Parágrafo Único - A concessão ou ampliação de incentivos, de isenção ou benefícios de natureza tributária ou financeira, deverá obedecer ao disposto no Art. 14 da Lei Complementar
-
-nº. 101, de 04 de maio de 2000 (Lei de Responsabilidade Fiscal).
+Parágrafo Único - A concessão ou ampliação de incentivos, de isenção ou benefícios de natureza tributária ou financeira, deverá obedecer ao disposto no Art. 14 da Lei Complementar nº. 101, de 04 de maio de 2000 (Lei de Responsabilidade Fiscal).
 
 **Art. 43** - As alterações nas políticas de isenção, incentivo fiscal ou de outros benefícios serão objeto de apreciação legislativa, e visarão:
 
@@ -406,9 +400,7 @@ VI - adequar à legislação municipal à legislação complementar federal.
 
 **§ 3º** - As dotações destinadas a Pessoal e Encargos Sociais, Dívida Pública e Sentenças Judiciais, não poderão ser remanejados para atender despesas de Investimentos ou manutenção da máquina administrativa
 
-**Art. 47** - Com vista ao cumprimento das metas fiscais, no prazo de 30 (trinta) dias a contar da data da publicação da Lei Orçamentária Anual para 2012, o Poder Executivo publicará Decreto da Programação Financeira, estabelecendo os limites mensais de despesas e desembolso
-
-financeiro por órgão e por categoria de despesa, discriminados em anexos.
+**Art. 47** - Com vista ao cumprimento das metas fiscais, no prazo de 30 (trinta) dias a contar da data da publicação da Lei Orçamentária Anual para 2012, o Poder Executivo publicará Decreto da Programação Financeira, estabelecendo os limites mensais de despesas e desembolso financeiro por órgão e por categoria de despesa, discriminados em anexos.
 
 Parágrafo Único - O desembolso mensal estabelecido na Programação Financeira será determinado pela previsão de arrecadação da receita para 2012, que terá como base a média mensal da arrecadação nos anos de 2010 e 2011 e/ou outro condicionante de natureza econômico-financeiro que recomende sua reestimativa para valores inferiores ao previsto na Lei Orçamentária Anual.
 

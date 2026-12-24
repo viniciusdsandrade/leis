@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/7094"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2000/7094/lei05162-00.pdf"
 sha256_fonte: "e5e58e18b87a09a769d7439b679fd5ef036f7a02713d55a9f1febd373c2c3f6c"
-sha256_texto: "cf041e743b351cbdbf86329e217a31a51d9293bce206369e9387e62820c63d74"
+sha256_texto: "ff5d922abdc6b7a2baf02826549d148df2d10e3de228cb9eec260e802524d3d6"
 baixado_em: "2026-12-22"
 ---
 
@@ -38,9 +38,7 @@ O PREFEITO MUNICIPAL DO NATAL, Faço saber que a Câmara Municipal aprovou e eu 
 
 **Art. 5º** - Caberá também a Assessoria de Assuntos Comunitários -AAC, garantir as condições de infra-estrutura e publicidade para realização dos concertos , como: - Iluminação Pública, - Cadeiras para os músicos; - Lanche; - Carros de som e publicidade em emissoras de rádio.
 
-**Art. 6º** - Caberá a Assessoria de Assuntos Comunitários - AAC, articulação com as lideranças comunitárias, para definição dos locais onde serão realizados os concertos, e dar ampla divulgação nas instituições das comunidades, escolas municipais e estaduais, creches, clubes de mães, conselhos comunitários, associações de moradores grupos de jovens , centros
-
-desportivos, para que o Programa MÚSICA PARA O POVO alcance o maior número de pessoas da comunidade, divulgando a cultura musical brasileira.
+**Art. 6º** - Caberá a Assessoria de Assuntos Comunitários - AAC, articulação com as lideranças comunitárias, para definição dos locais onde serão realizados os concertos, e dar ampla divulgação nas instituições das comunidades, escolas municipais e estaduais, creches, clubes de mães, conselhos comunitários, associações de moradores grupos de jovens , centros desportivos, para que o Programa MÚSICA PARA O POVO alcance o maior número de pessoas da comunidade, divulgando a cultura musical brasileira.
 
 **Art. 7º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 

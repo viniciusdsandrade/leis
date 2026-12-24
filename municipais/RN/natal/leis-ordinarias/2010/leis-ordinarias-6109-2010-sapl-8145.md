@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/8145"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2010/8145/lei06109-10.pdf"
 sha256_fonte: "a9ae9f3895756e8eb9be5f5e1c25de62b386d26729e6dfaec949da3a3d7df335"
-sha256_texto: "f98f94c8f34a3bea206cc7787901d5cbba6e460bef445cefd38d14b673230197"
+sha256_texto: "3aad0812aa0f4c87c4e0d670204e624aa4022b8962724bb725373c4df1e834b8"
 baixado_em: "2026-12-22"
 ---
 
@@ -46,9 +46,7 @@ I - supremacia do atendimento às necessidades sociais sobre as exigências de r
 
 II - universalização dos direitos sociais, a fim de tornar o destinatário da ação assistencial alcançável pelas demais políticas públicas;
 
-III - respeito à dignidade do cidadão, à sua autonomia e ao seu direito a benefícios e serviços
-
-de qualidade, bem como à convivência familiar e comunitária, vedando-se qualquer comprovação vexatória de necessidade;
+III - respeito à dignidade do cidadão, à sua autonomia e ao seu direito a benefícios e serviços de qualidade, bem como à convivência familiar e comunitária, vedando-se qualquer comprovação vexatória de necessidade;
 
 IV - igualdade de direitos no acesso ao atendimento, sem discriminação de qualquer natureza, garantindo-se equivalência às populações urbanas e rurais;
 
@@ -82,9 +80,7 @@ III - desenvolvimento de projetos e atividades de competência da SEMTAS e de co
 
 **Art. 7º** - As associações civis sem fins econômicos a serem conveniadas devem contemplar os seguintes requisitos mínimos:
 
-I - ser devidamente registrada no Conselho Municipal de Assistência Social, de acordo com o
-
-disposto no art. 9º da Lei Federal 8.742/93, devendo o órgão municipal responsável manter sistema de cadastro com acesso público às informações através do Diário Oficial do Município de Natal;
+I - ser devidamente registrada no Conselho Municipal de Assistência Social, de acordo com o disposto no art. 9º da Lei Federal 8.742/93, devendo o órgão municipal responsável manter sistema de cadastro com acesso público às informações através do Diário Oficial do Município de Natal;
 
 II - exercer atenções de assistência social sem fins econômicos;
 

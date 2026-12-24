@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/7864"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2025/7864/lei_no_7.847_2025.pdf"
 sha256_fonte: "2ea388926d2841f8ec810ecb71c8c2769169437ed40c8c93ffaf5a5f1e18ac22"
-sha256_texto: "537da0b591ac7e8067e9f396134af9e87dbb8e79874fb38dc231d1c5078065d0"
+sha256_texto: "345892248c8d1423f767d59faedbeb7915651c26348f416501ecf5b767226ca7"
 baixado_em: "2026-12-22"
 ---
 
@@ -44,9 +44,7 @@ Parágrafo Único. O atendimento deverá observar, analisar e entender os motivo
 
 **Art. 3º** O Programa Municipal de que trata esta Lei, consiste nas seguintes diretrizes:
 
-I – desenvolvimento de protocolos com medidas emergenciais e contingenciais a serem realizadas em caso de alagamentos, inundações, enchentes
-
-e deslizamentos causados pelas chuvas, para auxílio imediato à população afetada e para minimização de danos;
+I – desenvolvimento de protocolos com medidas emergenciais e contingenciais a serem realizadas em caso de alagamentos, inundações, enchentes e deslizamentos causados pelas chuvas, para auxílio imediato à população afetada e para minimização de danos;
 
 II – plano de resposta à emergência em saúde pública por inundação, considerando-se os impactos negativos desses eventos sobre a saúde humana e sobre a infraestrutura dos serviços de saúde;
 

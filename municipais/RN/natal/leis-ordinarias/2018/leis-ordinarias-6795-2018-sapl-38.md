@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/38"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2018/38/lei_no_6795.18.pdf"
 sha256_fonte: "d7fdaf1730d24b7bba2bc8e10fc9ef726cb432c2caaaf16b47de61351b4d43a3"
-sha256_texto: "c268ca8a9053b2d4e880b076626a4589aad22c5eaad833f7dd183a7b5297ad6b"
+sha256_texto: "d5b5b4fedae0a392abfe0df0840433a3fb3e71fccbf451b6f8a83499b4694938"
 baixado_em: "2026-12-22"
 ---
 
@@ -38,9 +38,7 @@ Parágrafo Único - A presente Lei foi idealizada a partir da análise dos dados
 
 I - Haver avaliação para conhecimento prévio da área de abrangência de atuação onde a unidade de saúde está inserida, pois desta forma é mais fácil planejar as ações;
 
-II - É fundamental que as unidades de saúde orientem sobre o que é, e qual a importância do exame preventivo, pois sua realização periódica permite que o diagnóstico
-
-seja feito cedo e reduza a mortalidade por câncer do colo do útero;
+II - É fundamental que as unidades de saúde orientem sobre o que é, e qual a importância do exame preventivo, pois sua realização periódica permite que o diagnóstico seja feito cedo e reduza a mortalidade por câncer do colo do útero;
 
 III - O funcionamento aos sábados não deverá ser visto como o único dia para realizar o exame de Papanicolau;
 

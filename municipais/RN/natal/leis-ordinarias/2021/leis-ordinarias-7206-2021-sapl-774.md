@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/774"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2021/774/pl_319.21-convertido.pdf"
 sha256_fonte: "0a589c9eb1c6dbd05de95b42e47cfc983156fb767f2075aebdfcf3a0fd638e09"
-sha256_texto: "2f7c96a9ec6cdebedafc525b0cba18f36a2ca899443553b37f09be29dec40dbf"
+sha256_texto: "a087d95bf7959d826f1e86a3e0281bf29a19360f9737e5b3ef165ea8d6f14d99"
 baixado_em: "2026-12-22"
 ---
 
@@ -34,9 +34,7 @@ O PRESIDENTE DA CÂMARA MUNICIPAL DO NATAL, FAÇO SABER que a Câmara Municipal 
 
 Parágrafo único: Tendo como objetivo a preservação do meio ambiente e do desenvolvimento sustentável, esta Lei atenderá aos seguintes princípios:
 
-I – Afirmação do compromisso da cidade com a preservação do meio ambiente, da vegetação nativa, bem como da biodiversidade, do solo, dos recursos hídricos e
-
-da integridade do sistema climática, das zonas de proteção ambiental, para o bem estar das gerações presentes e futuras;
+I – Afirmação do compromisso da cidade com a preservação do meio ambiente, da vegetação nativa, bem como da biodiversidade, do solo, dos recursos hídricos e da integridade do sistema climática, das zonas de proteção ambiental, para o bem estar das gerações presentes e futuras;
 
 II – Responsabilidade do Município em colaboração com a sociedade civil, na criação de políticas para a preservação do meio ambiente e de suas funções ecológicas e sociais nas áreas urbanas e rurais;
 

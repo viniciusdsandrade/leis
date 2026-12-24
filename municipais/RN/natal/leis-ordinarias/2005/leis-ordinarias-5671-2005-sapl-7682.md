@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/7682"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2005/7682/lei05671-05.pdf"
 sha256_fonte: "846b37a23f69a8d71624cc1890a8cf002ac6c161f55cb9c801061a96a8517751"
-sha256_texto: "1a533622b1f8f7ab0252afb977a8f56dd4ca54790d27f4b628d1115ffc8686c3"
+sha256_texto: "cfb5cd2bd7f0def6d45ed2a6beb0ce6b31db77e7d8c4315b692653909c7f5ce9"
 baixado_em: "2026-12-22"
 ---
 
@@ -54,9 +54,7 @@ VI - Suspensão do alvará de funcionamento por 10 (dez) dias úteis; "VII - Rev
 
 **Art. 4º** - O Art. 7º da Lei Ordinária nº. 5054/98, passa a ter a seguinte redação:
 
-"Art. 7º - O PROCON Municipal deve disponibilizar um número de linha telefônica para
-
-receber reclamações decorrentes da aplicabilidade da presente Lei". "Parágrafo Único - As agências bancárias devem colocar em local visível ao público os tópicos principais desta Lei, como: número da Lei, os tempos previstos no art. 2º, nome do órgão fiscalizador e número do telefone do PROCON."
+"Art. 7º - O PROCON Municipal deve disponibilizar um número de linha telefônica para receber reclamações decorrentes da aplicabilidade da presente Lei". "Parágrafo Único - As agências bancárias devem colocar em local visível ao público os tópicos principais desta Lei, como: número da Lei, os tempos previstos no art. 2º, nome do órgão fiscalizador e número do telefone do PROCON."
 
 **Art. 5º** - O Art. 8º da Lei ordinária nº. 5054/98, passa a ter a seguinte redação:
 

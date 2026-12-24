@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/191"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2017/191/lei_no_6699.17.pdf"
 sha256_fonte: "022d18fcaf65ca0d4eb8af18e631293c8ca284efc8119913b764d3d80107799b"
-sha256_texto: "2e00599bd46fa6d6831188e7be6121b90894fcd590dd255a3a29ce7b7a57b65b"
+sha256_texto: "edefde202106b7a0a9a5503aca28e3a9a31c74f424ba23997f9c3d3936dd11e5"
 baixado_em: "2026-12-22"
 ---
 
@@ -214,9 +214,7 @@ Parágrafo Único - Nas alocações de recursos mencionados no caput deste artig
 
 **Art. 14** - O Poder Legislativo e os órgãos que compõem o Poder Executivo remeterão à Secretaria Municipal de Administração suas respectivas propostas orçamentárias em data a ser fixada, para fins de ajustamento e consolidação dentro do prazo legalmente estabelecido para o respectivo envio à Câmara Municipal do Natal.
 
-**§ 1º** - O Poder Executivo disponibilizará à Câmara Municipal do Natal por meio eletrônico
-
-e fará publicar no Diário Oficial do Município, até trinta dias antes do prazo final para encaminhamento de suas propostas orçamentárias, os estudos e as estimativas das Receitas para o exercício subsequente, inclusive da receita corrente líquida e as respectivas memórias de cálculo na forma do que dispõe o § 3º do art. 12 da Lei Complementar nº 101, de 04 de maio de 2000 (Lei de Responsabilidade Fiscal - LRF).
+**§ 1º** - O Poder Executivo disponibilizará à Câmara Municipal do Natal por meio eletrônico e fará publicar no Diário Oficial do Município, até trinta dias antes do prazo final para encaminhamento de suas propostas orçamentárias, os estudos e as estimativas das Receitas para o exercício subsequente, inclusive da receita corrente líquida e as respectivas memórias de cálculo na forma do que dispõe o § 3º do art. 12 da Lei Complementar nº 101, de 04 de maio de 2000 (Lei de Responsabilidade Fiscal - LRF).
 
 **§ 2º** - A elaboração do Projeto de Lei e a execução da Lei Orçamentária Anual, previstos neste artigo, serão efetuadas de modo descentralizado, sujeito ao cumprimento das técnicas e normas legais pertencentes às áreas de orçamento, contabilidade, programação e administração financeira.
 
@@ -370,9 +368,7 @@ III - detalhamento dos investimentos por empresa e fonte de financiamento;
 
 IV - detalhamento dos investimentos por empresa e projeto.
 
-**Art. 39** - O detalhamento das fontes de financiamento do orçamento de investimento será
-
-feito por empresa de modo a identificar as receitas oriundas da própria empresa, dos recursos do tesouro municipal, de operações de crédito e outras fontes.
+**Art. 39** - O detalhamento das fontes de financiamento do orçamento de investimento será feito por empresa de modo a identificar as receitas oriundas da própria empresa, dos recursos do tesouro municipal, de operações de crédito e outras fontes.
 
 **Art. 40** - No processo de elaboração e execução do orçamento de investimento, serão observadas, no que couber, as diretrizes específicas do orçamento fiscal e da seguridade social.
 
@@ -560,9 +556,7 @@ III - referirem-se a convênio ou instrumento congênere, cuja efetivação depe
 
 Parágrafo Único - Os recursos orçamentários para fazer face a esta despesa correrão por conta do disposto na Lei Orçamentária Anual.
 
-**Art. 58** - Para os fins desta Lei, ficam estabelecidos a observância e a integridade do
-
-equilíbrio orçamentário e financeiro, compatibilizados entre receitas e despesas previamente estimadas.
+**Art. 58** - Para os fins desta Lei, ficam estabelecidos a observância e a integridade do equilíbrio orçamentário e financeiro, compatibilizados entre receitas e despesas previamente estimadas.
 
 **Art. 59** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 

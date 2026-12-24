@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/4032"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2024/4032/lei_no_7.801_2024.pdf"
 sha256_fonte: "c54b2c6defffd24a6c559dbbd9a93af1a5ff719d5b6c4704c53812a37fca476d"
-sha256_texto: "ebd4ec87cf3437d106c07cba827f5ceb6e877b1fcab2732565934824a0d268da"
+sha256_texto: "dee760ca099f223e58559731387cf1fb2bb85cd2874c4bbf9e7941f82d2c2cfe"
 baixado_em: "2026-12-22"
 ---
 
@@ -34,9 +34,7 @@ O PRESIDENTE DA CÂMARA MUNICIPAL DO NATAL, FAÇO SABER que a Câmara Municipal 
 
 **Parágrafo único.** Aplicam-se as normas de uso e ocupação do solo estabelecidas para as Zonas de Proteção Ambiental, na hipótese de sobreposição destas com as Áreas Especiais de Interesse Turístico e Paisagístico – AEITPs.
 
-**Art. 3º** O gabarito das edificações será medido a partir do ponto de cota topográfica mais alta do meio-fio, conforme definição posta na Lei Complementar nº 208/2022, admitindo-se construções no subsolo, desde que o pavimento inferior
-
-aflore até 1,25m (um metro e vinte e cinco centímetro) em relação ao nível médio do meio-fio, na testada correspondente do lote.
+**Art. 3º** O gabarito das edificações será medido a partir do ponto de cota topográfica mais alta do meio-fio, conforme definição posta na Lei Complementar nº 208/2022, admitindo-se construções no subsolo, desde que o pavimento inferior aflore até 1,25m (um metro e vinte e cinco centímetro) em relação ao nível médio do meio-fio, na testada correspondente do lote.
 
 **Art. 4º** Aplicam-se as prescrições do lote mínimo padrão, estabelecida no Art. 73 da Lei Complementar nº 208/2022 nas Áreas Especiais de Interesse Turístico e Paisagístico, à exceção da AEITP-2, cujo parâmetro está definido pelo Art. 25, § 8º, da Lei Complementar nº 208/2022.
 

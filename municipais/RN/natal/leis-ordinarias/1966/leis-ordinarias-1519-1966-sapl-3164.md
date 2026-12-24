@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/3164"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1966/3164/lei01519-66.pdf"
 sha256_fonte: "9b13e69b98b850f6fb5a8b27eb7773200d744ba6958aa1c1b98cb1461d255824"
-sha256_texto: "878d44fea0a4753273d814d4dbeb3b877acb768ba2c1d717a6195209b08e0319"
+sha256_texto: "1c2db5bd6d82e8fbd1bbd85c81e85599982da70521c979e8cdf319ce3636adbb"
 baixado_em: "2026-12-22"
 data_no_cadastro: "1966-02-16"
 observacao_data: "Data do fecho do Prefeito no texto integral; a ficha do SAPL traz a da publicação."
@@ -113,9 +113,7 @@ Dos cargos de Assessor Juridico e Procurador Fiscal.
 
 **Art.15** - Fica assegurado aos antigos ocupantes efetivos dos cargos de Assessor Juridico e Procurador Fiscal que forem enquadrados nos novos cargos de Procurador, criados por esta Lei, o direito de perceber vencimentos correspondentes ao nível 15.
 
-$ Único - Nos novos provimentos para os cargos de Procurador obedecer-se-a a
-
-classificação prevista para os cargos ora transformados no anexo 2 e a tabela constante do anexo 6, da Lei nº 1.465 de 21 de maio de 1965.
+$ Único - Nos novos provimentos para os cargos de Procurador obedecer-se-a a classificação prevista para os cargos ora transformados no anexo 2 e a tabela constante do anexo 6, da Lei nº 1.465 de 21 de maio de 1965.
 
 TITULO III
 

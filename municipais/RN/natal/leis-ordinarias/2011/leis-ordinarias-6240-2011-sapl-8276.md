@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/8276"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2011/8276/lei06240-11.pdf"
 sha256_fonte: "f52580945363780ab0f9b21933ca5fabd6335a69ae41b5141ff92e6f2d0c3168"
-sha256_texto: "5440ec5dd1744d06b231d6312411a62e85783019a4e1121e8796437c248d70a9"
+sha256_texto: "10d1606a5581a9ca8d99770b36b4b987a0d22b90d218f876529181a7786a6388"
 baixado_em: "2026-12-22"
 ---
 
@@ -64,9 +64,7 @@ i) finalidade da coleta de material para exame; e
 
 j) alternativas de diagnósticos e terapêuticas existentes, no serviço de atendimento ou em outros serviços;
 
-VI - consentimento ou recusa, de forma livre, voluntária e esclarecida, com adequada informação, a
-
-procedimentos diagnósticos ou terapêuticos, assistência psicológica ou social;
+VI - consentimento ou recusa, de forma livre, voluntária e esclarecida, com adequada informação, a procedimentos diagnósticos ou terapêuticos, assistência psicológica ou social;
 
 VII - consentimento ou recusa a assistência moral ou religiosa;
 

@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/5224"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1985/5224/lei03310-85.pdf"
 sha256_fonte: "340f3f1b3a2028655cafc9761e90bec169d75591cf2453bbc495b87514d93bf3"
-sha256_texto: "85f8abf3b8505c3592f77bfb67708a485f6c0fa366126ee1bfe335db21bb1cef"
+sha256_texto: "fa7d55425bec614d9491f00b2ece5772d22b5948a618ff8e3a3cb3fffeb3a84f"
 baixado_em: "2026-12-22"
 ---
 
@@ -46,9 +46,7 @@ Art. 5º- Qualquer alteração na situação funcional dos servidores municipais
 
 § 1º- O merecimento será aferido através de avaliação de desempenho e antigüidade apurada por dias de serviço na função, condicionados ambos a participação e ao aproveitamento em programas de treinamento especifico.
 
-§ 2º- A alteração referida no "caput" deste artigo processar-se-á sempre de uma para outra
-
-referência imediatamente superior, observados os requisitos constantes dos Anexos I e IV, desta Lei e o interstício mínimo de 02 (dois) anos.
+§ 2º- A alteração referida no "caput" deste artigo processar-se-á sempre de uma para outra referência imediatamente superior, observados os requisitos constantes dos Anexos I e IV, desta Lei e o interstício mínimo de 02 (dois) anos.
 
 § 3º- Quando o servidor estiver na ultima referencia de uma classe, a sua ascensão funcional, dentro do mesmo Grupo, far-se-á para a referencia inicial da classe seguinte.
 

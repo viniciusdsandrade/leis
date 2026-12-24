@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/5255"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1985/5255/lei03341-85.pdf"
 sha256_fonte: "9e2f1ed30e83560efa0aa8ba019240478bb395cb76d4734de1dc90865f8ac6dd"
-sha256_texto: "bb2a6fa8f89a4863dbc4ef97686ed3e83db839b409abc75365e9fb7e8a33dedf"
+sha256_texto: "55f5068296392c4b1f675d6cefbb5791e1e3658cb37a8ce5a701c5a10640bfc0"
 baixado_em: "2026-12-22"
 ---
 
@@ -38,9 +38,7 @@ III- CLEMILSON MARCOS BEZERRA SIPIAO, o terreno situado no bairro de Mae Luiza, 
 
 IV- FRANCISCO DE ASSIS GOMES DA COSTA, o terreno situado no bairro de Mae Luiza, com os seguintes limites e dimensoes: Area 47,56m2 NORTE- Trav. Existente c/ 5,95m SUL- Terreno Foreiro Municipal c/ 5,65m LESTE- Terreno Foreiro Municipal c/ 8,20m OESTE- Terreno Foreiro Municipal c/ 8,20m
 
-V- RAIMUNDA CAETANO DA SILVA, o terreno situado no bairro de Mae Luiza, com os
-
-seguintes limites e dimensoes: Area 170,17m2 NORTE- Terreno Foreiro Municipal c/ 28,60m SUL-Terreno Foreiro Municipal c/ 28,60m LESTE- 2a. Rua Joao XXIII c/ 6,10m OESTE- Terreno Foreiro Municipal c/ 5,80m
+V- RAIMUNDA CAETANO DA SILVA, o terreno situado no bairro de Mae Luiza, com os seguintes limites e dimensoes: Area 170,17m2 NORTE- Terreno Foreiro Municipal c/ 28,60m SUL-Terreno Foreiro Municipal c/ 28,60m LESTE- 2a. Rua Joao XXIII c/ 6,10m OESTE- Terreno Foreiro Municipal c/ 5,80m
 
 VI- JOSE FLORIANO RODRIGUES DE ARAUJO, o terreno situado no bairro de Mae Luiza, com os seguintes limites e dimensoes: Area 146,25m2 NORTE- Terreno Foreiro Municipal c/ 12,50m SUL- 11ª. Travessa Joao XXIII c/ 11,70m LESTE- Rua Joao XXIII c/ 11,70m OESTE- Terreno Foreiro Municipal c/ 11,70m
 

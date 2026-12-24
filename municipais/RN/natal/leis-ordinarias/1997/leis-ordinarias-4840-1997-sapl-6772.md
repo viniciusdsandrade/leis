@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/6772"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1997/6772/lei04840-97.pdf"
 sha256_fonte: "b66cc9bcfa8e3ef61171b94af9d5b04178998358ac4bcd4cb10a6f8f1e8923c5"
-sha256_texto: "2cf9a76949f086c5892ff2b59c9eaabb0bb5ec7efee13db1fd4b814342433498"
+sha256_texto: "bba506c272b18ae928aedec83b48d5c9feeb3525a9f57c5712f1ef9c896102c4"
 baixado_em: "2026-12-22"
 ---
 
@@ -52,9 +52,7 @@ ART. 4º - Gozará dos benefícios da presente Lei os portadores de deficiência
 
 ART. 5º - A carteira de comprovação de deficiência será intransferível e terá o prazo de validade de um (01) ano, renovável nos meses de janeiro e fevereiro, e expedida sempre que necessário.
 
-ART. 6º - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em
-
-contrário. Sala das Sessões, em Natal, 25 de junho de 1997.
+ART. 6º - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Sala das Sessões, em Natal, 25 de junho de 1997.
 
 PAULO FREIRE - PRESIDENTE
 

@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/8831"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2025/8831/lei_no_7.915_2025.pdf"
 sha256_fonte: "aa543826f21062a1f441f12788d40681cbaa2ca483a1f047360e3fab77c12b27"
-sha256_texto: "fac30fcd7c16bd81e869db1e6592819046fe84236934d2e59a32b21de8103c6b"
+sha256_texto: "98e63a16428d1cad4a181afaaf29793cc067e2f75331e12afbaa11de16166fd2"
 baixado_em: "2026-12-22"
 ---
 
@@ -168,9 +168,7 @@ VII – outras despesas de capital.
 
 I – os anexos e termos dispostos no Quadro de Detalhamento de Despesa – QDD, da Administração Direta e Indireta do Município de Natal.
 
-II – as incompatibilidades com o Plano Plurianual, com esta Lei, com a Constituição Federal, com a Lei Orgânica do Município, com a Lei Complementar Nacional nº 101/2000 e com a Lei Nacional nº 4.320/1964, bem como os demais
-
-impedimentos de ordem técnica, procedimentais e de ritos previstos também na Constituição.
+II – as incompatibilidades com o Plano Plurianual, com esta Lei, com a Constituição Federal, com a Lei Orgânica do Município, com a Lei Complementar Nacional nº 101/2000 e com a Lei Nacional nº 4.320/1964, bem como os demais impedimentos de ordem técnica, procedimentais e de ritos previstos também na Constituição.
 
 **§ 1º** A Mesa Diretora da Câmara Municipal decidirá, deliberará e detalhará os investimentos a que se refere o caput deste artigo até o limite estabelecido, elegendo o Vereador Autor suas prioridades, devendo a Mesa produzir um relatório mensal e individualizado para efeito de encaminhamento e posicionamento, observando sempre o Regimento Interno da Câmara e respeitando ainda a Constituição Federal, a Lei Orgânica do Município, a Lei Complementar Nacional nº 101/2000 e a Lei Nacional nº 4.320/1964.
 
@@ -182,9 +180,7 @@ impedimentos de ordem técnica, procedimentais e de ritos previstos também na C
 
 **§ 5º** As emendas impositivas aprovadas ao Projeto de Lei Orçamentária Anual do Município para o exercício de 2026 deverão, obrigatoriamente, possuir uma numeração específica e diversa das emendas parlamentares ordinárias (ou comuns), constando a expressão “Emenda Impositiva nº XY”, indicando o nome do Vereador Autor, seu objeto e seu valor; e serão encaminhadas conjuntamente com o Projeto de Lei Orçamentária Anual aprovada por meio de planilha (e com cópia da aludida emenda impositiva aprovada), a qual totalizará o valor especificado para cada Vereador e limitado ao destacamento igualitário fracionário reservado ao Parlamentar, respeitando ainda a limitação prevista no caput deste artigo para o vindouro Orçamento Impositivo para 2026.
 
-**§ 6º** Fica autorizada a transposição, o remanejamento e a transferência de recursos de uma categoria de programação para outra, bem como de um órgão para outro, quando se tratar de dotações oriundas de emendas parlamentares, por intermédio de expediente formalizado pelo(a) Vereador(a) Autor(a), dirigido ao órgão
-
-central de planejamento orçamentário e financeiro do Município, qual seja, a Secretaria Municipal de Finanças – SEFIN.
+**§ 6º** Fica autorizada a transposição, o remanejamento e a transferência de recursos de uma categoria de programação para outra, bem como de um órgão para outro, quando se tratar de dotações oriundas de emendas parlamentares, por intermédio de expediente formalizado pelo(a) Vereador(a) Autor(a), dirigido ao órgão central de planejamento orçamentário e financeiro do Município, qual seja, a Secretaria Municipal de Finanças – SEFIN.
 
 #### CAPÍTULO VI DAS DIRETRIZES GERAIS PARA ELABORAÇÃO DOS ORÇAMENTOS DO MUNICÍPIO E SUAS ALTERAÇÕES
 

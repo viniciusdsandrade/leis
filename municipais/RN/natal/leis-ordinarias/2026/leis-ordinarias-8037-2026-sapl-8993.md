@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/8993"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2026/8993/lei_no_8.037_2025.pdf"
 sha256_fonte: "f069a0a4abe8e170cd333c925a0535c51a454956c194c725455e07f559ed38e4"
-sha256_texto: "43180b8203f21752046bfd57ec9460190e5b872cc48b7f28bc41f27171a0f002"
+sha256_texto: "f253f6323ba8d2995b917c2cf67e4109be26dc59a0e37f76da2632f2b3c4c5ed"
 baixado_em: "2026-12-22"
 ---
 
@@ -78,9 +78,7 @@ II – incorporar os saldos financeiros apurados em 31 de dezembro de 2025.
 
 #### CAPÍTULO II DA CONTRATAÇÃO DE OPERAÇÕES DE CRÉDITO
 
-**Art. 6º** Fica o Poder Executivo autorizado a contratar operações de crédito para aplicação em investimentos fixados nesta Lei, sem prejuízo do que estabelece o Art. 52, inciso V, da Constituição Federal, no que se refere às operações de crédito
-
-externas, em cumprimento ao disposto no Art. 32, § 1º, inciso I, da Lei nº 101, de 4 de maio de 2000 (Lei de Responsabilidade Fiscal).
+**Art. 6º** Fica o Poder Executivo autorizado a contratar operações de crédito para aplicação em investimentos fixados nesta Lei, sem prejuízo do que estabelece o Art. 52, inciso V, da Constituição Federal, no que se refere às operações de crédito externas, em cumprimento ao disposto no Art. 32, § 1º, inciso I, da Lei nº 101, de 4 de maio de 2000 (Lei de Responsabilidade Fiscal).
 
 **Parágrafo único.** Fica, ainda, o Poder Executivo Municipal autorizado a realizar operações de crédito por antecipação da receita, até o limite previsto no inciso III do Art. 167 da Constituição da República Federativa do Brasil de 1988 e observado o disposto no Art. 38 da Lei Complementar nº 101, de 04 de maio de 2000 (Lei de Responsabilidade Fiscal), podendo oferecer, em garantia, parcelas de Recursos do Tesouro Municipal.
 

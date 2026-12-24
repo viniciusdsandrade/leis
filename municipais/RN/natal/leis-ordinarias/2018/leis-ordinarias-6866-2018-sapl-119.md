@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/119"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2018/119/lei_no_6866.18.pdf"
 sha256_fonte: "62330940f8c204eaec477877b51686d2fd6879e85e87f21f30ee1b0bd7c66608"
-sha256_texto: "4df9af5ed61ef03f27b98a9461b75c36a9254421b1757bade82d9423f01d57db"
+sha256_texto: "f77b0c6c0d7e07a8aee81fc2333f5baf703324d218887250129dfdfb7b0307f3"
 baixado_em: "2026-12-22"
 ---
 
@@ -146,9 +146,7 @@ XVI- Exercer atividades correlatas e outras que lhe forem delegadas.
 
 **Art.4º.** O Conselho Municipal de Turismo será instalado no prazo de até 90 (noventa) dias após a publicação desta Lei.
 
-**Parágrafo único** - As normas de funcionamento do Conselho Municipal de Turismo serão disciplinadas em Regimento Interno, a ser elaborado pelos respectivos membros, devendo ser aprovado na primeira reunião ordinária com o voto da maioria dos seus
-
-membros e submetido à homologação do Poder Executivo Municipal mediante Decreto específico.
+**Parágrafo único** - As normas de funcionamento do Conselho Municipal de Turismo serão disciplinadas em Regimento Interno, a ser elaborado pelos respectivos membros, devendo ser aprovado na primeira reunião ordinária com o voto da maioria dos seus membros e submetido à homologação do Poder Executivo Municipal mediante Decreto específico.
 
 **Art.5º.** O Poder Executivo Municipal assegurará a publicidade e eficácia dos atos e decisões do Conselho Municipal de Turismo através de publicação no Diário Oficial do Município.
 

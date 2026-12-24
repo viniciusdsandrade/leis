@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/7783"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2006/7783/lei05760-06.pdf"
 sha256_fonte: "ce81fd1f083852cf8cb817feb490b2ff3826bf2bef305b862184bfbeb68c4843"
-sha256_texto: "f6f2e61b73e33493a79e068c610d2a42eb65b30dcb4aac5ca5de7f27674a83fe"
+sha256_texto: "1f56bd6d6010c5db859015313be9276ff76418ef908d4d4558c36a58810abcfa"
 baixado_em: "2026-12-22"
 ---
 
@@ -52,9 +52,7 @@ a) 05 (cinco) membros, de notório saber e conduta ilibada, nomeados pelo Chefe 
 
 b) 05 (cinco) membros eleitos pelos representantes culturais, inscritos no Cadastro Municipal de Entidades Culturais - CMEC.
 
-**§ 1º** - O Presidente do Conselho Municipal de Cultura será eleito pela maioria dos seus membros, para
-
-um mandato de 01 (um) ano, podendo ser reeleito por igual período.
+**§ 1º** - O Presidente do Conselho Municipal de Cultura será eleito pela maioria dos seus membros, para um mandato de 01 (um) ano, podendo ser reeleito por igual período.
 
 **§ 2º** - Os membros do Conselho Municipal de Cultura - CMC terão mandatos de um ano, sendo permitida a recondução por igual período.
 

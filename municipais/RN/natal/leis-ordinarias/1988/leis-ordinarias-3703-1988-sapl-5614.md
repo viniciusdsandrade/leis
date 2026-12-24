@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/5614"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1988/5614/lei03703-88.pdf"
 sha256_fonte: "6dc0eb73abc27ecc4e3a6aa87fe6bb6eb833283ecca9a6770f336dee5bff6374"
-sha256_texto: "8f0b77253503c65cdce899f7b472086ad80573ae1d4f60096b8c1e82d5dfcd33"
+sha256_texto: "e8c9d2a53ac180b53cded86980de212c2378187f824941b77424b64cabacbe6a"
 baixado_em: "2026-12-22"
 ---
 
@@ -64,9 +64,7 @@ Parágrafo Único- O Projeto de Obra de Arte obedecerá aos seguintes critérios
 
 I- Desenho em 03 (tres) vias cópias heliográficas ou xerox, na escala de 1:10 ou 1:20 com vista frontal e vista lateral nos projetos de escultura;
 
-II- Desenho com vista apenas frontal nos projetos de mural em pintura, ou em relevo
-
-escultório, sendo o primeiro apresentado em tonalidades colorida.
+II- Desenho com vista apenas frontal nos projetos de mural em pintura, ou em relevo escultório, sendo o primeiro apresentado em tonalidades colorida.
 
 Art. 5º- A concessão do "HABITE-SE somente se efetivará através do órgão municipal competente, após a conclusão da Obra de Arte e sua instalação definitiva no local previamente determinado na planta baixa do projeto arquitetonico da edificação.
 

@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/213"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2017/213/lei_no_6677.17.pdf"
 sha256_fonte: "58c08f2672a3ee9a425afa4924048e646ae2a54c2218ddd430ecd14d43fd59a4"
-sha256_texto: "f154908881fdb8b63af661518734ea910152d39cdfc674e398b1df1893366ee7"
+sha256_texto: "4113c126214a6a5d47e5aa603b9d19c58320ca1d2531f880df586ec076ca9dfb"
 baixado_em: "2026-12-22"
 ---
 
@@ -54,9 +54,7 @@ IV - impedir a deposição de resíduos em locais irregulares.
 
 I - Programa de Inclusão Sócio Produtiva de Interesse Social do Município de Natal, sob a coordenação da Secretaria Municipal de Trabalho e Assistência Social (SEMTAS), o qual abrangerá:
 
-a) Ações que possibilitem o ingresso dos condutores de veículos de tração animal no
-
-mercado de trabalho em atividades voltadas, prioritariamente, ao turismo, lazer, saúde, limpeza, educação, reciclagem de resíduos sólidos ou programas de assistência social e de trabalho para obtenção de outras fontes de renda, de acordo com o perfil identificado em pesquisa; ou
+a) Ações que possibilitem o ingresso dos condutores de veículos de tração animal no mercado de trabalho em atividades voltadas, prioritariamente, ao turismo, lazer, saúde, limpeza, educação, reciclagem de resíduos sólidos ou programas de assistência social e de trabalho para obtenção de outras fontes de renda, de acordo com o perfil identificado em pesquisa; ou
 
 b) Providências para orientar ou intermediar o acesso ao Programa de Microcrédito Produtivo Orientado a fim de viabilizar a criação ou potencialização de pequenos negócios no núcleo familiar, identificados na pesquisa realizada; ou
 
@@ -102,9 +100,7 @@ Parágrafo único: Excetuam-se da proibição prevista no inciso I deste artigo:
 
 I - a utilização de animais pelos órgãos de natureza militar, para o desempenho de suas atividades; e
 
-II - a participação de animais, com prévia autorização do Poder Executivo, em exposições, eventos cívicos, esportivos, atividades de educação, saúde, lazer ou turismo, desde que
-
-comprovada a ausência de risco de maus tratos aos animais.
+II - a participação de animais, com prévia autorização do Poder Executivo, em exposições, eventos cívicos, esportivos, atividades de educação, saúde, lazer ou turismo, desde que comprovada a ausência de risco de maus tratos aos animais.
 
 ##### SEÇÃO II INFRAÇÕES ADMINISTRATIVAS
 

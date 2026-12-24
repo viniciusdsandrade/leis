@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/3705"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2024/3705/lei_no_7.739_2024.pdf"
 sha256_fonte: "8d6d303aa9ae2fc228db9e35ecd87fdd7d59a1fc9295b36bfcd282431581b5bd"
-sha256_texto: "1f859a3917fdfb3f13e0400372a02a7b5b47fdd9e2c790237ddfa804ae669f89"
+sha256_texto: "455c21dd714ff5422ef0322b3ba092458ca40e2421736bef67e2a856764ecf5b"
 baixado_em: "2026-12-22"
 ---
 
@@ -164,7 +164,7 @@ D – Serviço Profissional serviço não estejam D-1 profissional ou incluídas
 
 Agência Agências D-2 bancárias e Baixo 1 2 3 bancária assemelhados
 
-Escolas de primeiro, segundo e terceiro graus, E-1 Escola em geral cursos supletivos Baixo 1 2 3 e préuniversitário e assemelhados Escolas de artes e artesanato, de línguas, de cultura E-2 Escola especial geral, de cultura Baixo 1 2 3 estrangeira, escolas religiosas e assemelhados. Locais de ensino
+Escolas de primeiro, segundo e terceiro graus, E-1 Escola em geral cursos supletivos Baixo 1 2 3 e pré-universitário e assemelhados Escolas de artes e artesanato, de línguas, de cultura E-2 Escola especial geral, de cultura Baixo 1 2 3 estrangeira, escolas religiosas e assemelhados. Locais de ensino
 
 E – Educacional e Cultura Física e/ou práticas de artes marciais, natação, ginástica (artística, dança, musculação e outros) esportes Espaço para coletivos (tênis, E-3 Baixo 1 2 3 cultura física futebol e outros que não estejam incluídos em F- 3), sauna, casas de fisioterapia e assemelhados. Sem arquibancadas.
 

@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/5798"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1989/5798/lei03878-89.pdf"
 sha256_fonte: "5465d8b71c9667bff335ec3a7a477a4f4e51c3cc903ed7954e7c36b7982812bb"
-sha256_texto: "cf563182f04b2305a7c491bb25013bd3ee75fd647ff584b47adb2cb447a41b1f"
+sha256_texto: "422b27a587b78c6be5000df2adf7db5c51cb789933a4b496c29263cb762456e7"
 baixado_em: "2026-12-22"
 ---
 
@@ -232,9 +232,7 @@ Art. 13- Suprime, do art. 10, Título VI, da Lei nº 2.698, de 09 de junho de 19
 
 Art. 14- Suprime, o item 3, inciso V, do art. 10, Título VI, da nº 2.698, de 09 de junho de 1980, os sub-itens 3.4, 3.5 e 3.6.
 
-Art. 15- Inclui no art. 10, título VI, da Lei nº 2.698, de 09 de junho de 1980, o inciso VI - Secretaria Municipal de Promoção Social, criada pela Lei nº 3.366, de 1º de novembro de 1985, que
-
-passa a ter a seguinte redação:
+Art. 15- Inclui no art. 10, título VI, da Lei nº 2.698, de 09 de junho de 1980, o inciso VI - Secretaria Municipal de Promoção Social, criada pela Lei nº 3.366, de 1º de novembro de 1985, que passa a ter a seguinte redação:
 
 "Art. 10 - ...
 

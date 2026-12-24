@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/7702"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2005/7702/lei05691-05.pdf"
 sha256_fonte: "de230ef31bf8bf047e1d37d79cd1897cd28c5b96892cd1bf2623c2893aa72872"
-sha256_texto: "205b0e81259d0ba75f2faf14aeeda2ce977d40538f0253d42fd874f88e347c38"
+sha256_texto: "1bd5ad1671286499c94cff96a648680223d7b530e6a937b74ed26e5ad8ea5370"
 baixado_em: "2026-12-22"
 ---
 
@@ -34,7 +34,7 @@ O PREFEITO MUNICIPAL DO NATAL; Faço saber que a Câmara Municipal aprovou e eu 
 
 Sala das Sessões, em Natal, 20 de outubro de 2005.
 
-Rogério Marinho - Presidente Sargento Siqueira - Primeiro Secretário Edivan Martins - Segundo Secretário
+Rogério Marinho - Presidente Sargento Siqueira - Primeiro Secretário Edivan Martins- Segundo Secretário
 
 Publicada no Diário Oficial do Município de: 29/11/2005
 

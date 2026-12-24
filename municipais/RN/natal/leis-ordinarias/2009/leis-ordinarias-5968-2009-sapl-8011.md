@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/8011"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2009/8011/lei05968-09.pdf"
 sha256_fonte: "e6c401a28614047b775f7797867aca1ba719e5d11112cc2253eca258b04564e3"
-sha256_texto: "c4d85b0835d2863e3764394079355dea9f864128b07286a093b9ebf990454319"
+sha256_texto: "3bac8de8f6fd22a4f689aeff34eb66171e676f6e8c681e76ba8c573561c7b463"
 baixado_em: "2026-12-22"
 ---
 
@@ -40,9 +40,7 @@ I - Será imprescindível que os palestrantes sejam profissionais especializados
 
 II - As atividades e programas oriundos desta área deverão ter coordenação de psicólogos, a fim de orientar os jovens usuários e não-usuários de entorpecentes, bem como a família, sobre esta problemática e também a atuação de psicopedagogos, para avaliar se o comprometimento do jovem com o vício das drogas, não está influenciando no seu rendimento escolar;
 
-III - As palestras e oficinas de prevenção às drogas e entorpecentes, poderão ser inseridas nas aulas das disciplinas de ciências e/ou educação física, onde poderão ser realizados trabalhos e tarefas
-
-complementares referentes ao assunto passíveis de nota.
+III - As palestras e oficinas de prevenção às drogas e entorpecentes, poderão ser inseridas nas aulas das disciplinas de ciências e/ou educação física, onde poderão ser realizados trabalhos e tarefas complementares referentes ao assunto passíveis de nota.
 
 IV - Alternativamente, as disciplinas citadas no inciso anterior poderão sofrer alterações em seu conteúdo programático, porém, sem alterar a essência da disciplina.
 
@@ -64,9 +62,7 @@ Parágrafo Único - Poderão ser envolvidos os Conselhos Escolares, as Associaç
 
 **Art. 11** - Os materiais didáticos a serem utilizados pelas escolas, serão avaliados pela Coordenadoria e Conselhos Municipal e Estadual Anti-drogas, Direção Geral e Departamento Pedagógico da Escola, bem como sua assessoria pedagógica correspondente, para que possam ser distribuídos para alunos, pais, professores e comunidade. No caso de haver no município o Conselho Municipal de Entorpecentes, este terá autonomia para avaliar o conteúdo do material didático em referência.
 
-Parágrafo Único - Faculta a escola, utilizar o material didático elaborado pela Secretaria Nacional Antidrogas - SENAD, o qual é especificamente direcionado, aos pais, alunos, professores e à
-
-comunidade.
+Parágrafo Único - Faculta a escola, utilizar o material didático elaborado pela Secretaria Nacional Antidrogas - SENAD, o qual é especificamente direcionado, aos pais, alunos, professores e à comunidade.
 
 **Art. 12** - Será imprescindível que a escola aplique os princípios de prevenção adequados, que podem abranger os seguintes aspectos:
 

@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/6481"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1994/6481/lei04557-94.pdf"
 sha256_fonte: "1c85b4459b77874b43ff905eab473d9b4744f117a048ac654cc16645b94cfb3f"
-sha256_texto: "edf19c1e70f4b10a53f98778487ce344a8db99809c8fe7b3eca8ce074d05fc09"
+sha256_texto: "c3e5035d25af99953f5921c1ebc521bc61f008c5a32e3b48aafc1b2de3695f22"
 baixado_em: "2026-12-22"
 ---
 
@@ -138,9 +138,7 @@ IV- de convênios celebrados com vista à sua execução;
 
 V- de receitas próprias dos órgãos, fundos e entidades que integram exclusivamente, o orçamento de que trata este artigo.
 
-**Art. 20** - A receita resultante da contribuição previdenciária referida no artigo 19, inciso I, será
-
-aplicada na manutenção e funcionamento do sistema gerido pelo Instituto de Previdência dos Servidores do Município do Natal - IPREVINAT.
+**Art. 20** - A receita resultante da contribuição previdenciária referida no artigo 19, inciso I, será aplicada na manutenção e funcionamento do sistema gerido pelo Instituto de Previdência dos Servidores do Município do Natal - IPREVINAT.
 
 **Art. 21** - Na fixação das despesas serão obedecidas como prioritárias, aquelas elencadas no Anexo desta Lei.
 
@@ -240,9 +238,7 @@ III - Os correspondentes ao Fundo Municípal de Desenvolvimento Urbano - FMDU.
 
 **Art. 29** - A Lei Orçamentária preverá a destinação de recursos para implantação definitiva no exercício de 1995, de instâncias destinada a adoção do orçamento participativo.
 
-**Art. 30** - Quando solicitado pela Câmara Municipal, obriga-se o Poder Executivo a informar no
-
-prazo de 48 (quarenta e oito) horas, Fontes de Receitas e/ou Recursos Disponíveis, necessários a obtenção de Créditos Adicionais, objetivando a suplementação de Dotações Orçamentárias do Poder Legislativo.
+**Art. 30** - Quando solicitado pela Câmara Municipal, obriga-se o Poder Executivo a informar no prazo de 48 (quarenta e oito) horas, Fontes de Receitas e/ou Recursos Disponíveis, necessários a obtenção de Créditos Adicionais, objetivando a suplementação de Dotações Orçamentárias do Poder Legislativo.
 
 Parágrafo Único - Provada a existência de Receitas e/ou de Recursos Disponíveis nos termos do artigo 43, da Lei Federal nº. 4.320/64, o ato de abertura de crédito devera ser baixado pelo Poder Executivo no prazo de 72 (setenta e duas) horas.
 

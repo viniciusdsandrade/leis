@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/5129"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1984/5129/lei03215-84.pdf"
 sha256_fonte: "51a1bc44e166f63d3ec96af4fc504ccf7064302c53959f51e5bdf46183fa6dc5"
-sha256_texto: "8b5b6d57dad3e36352abbb8546ffd291b1166a9d7e456daa8773dc43b41a78e7"
+sha256_texto: "60dd801a6b5de697b76ad6415f69670f5aab70c64aae1c2422ade0f307648508"
 baixado_em: "2026-12-22"
 ---
 
@@ -38,9 +38,7 @@ III- MARIA DO SOCORRO NASCIMENTO, o terreno situado no bairro de Santos Reis, co
 
 IV- SEBASTIANA TEIXEIRA NUNES, o terreno situado no bairro de Santos Reis, com os seguintes limites e dimensoes: Área: 156,97m2 NORTE- Francisco Freire de Franca c/ 18,20m SUL- Terreno Foreiro Municipal c/ 19,85m LESTE- Rua Professor Evaristo de Souza c/ 8,30m OESTE- Terreno Foreiro Municipal c/ 8,20m
 
-V- JOSEFA GUEDES DA SILVA, o terreno situado no bairro de Santos Reis, com os seguintes
-
-limites e dimensoes: Area: 73,97m2 NORTE- Rua Bom Jesus c/ 6,45m SUL- Terreno Foreiro Municipal c/ 7,00m LESTE- Terreno Foreiro Municipal c/ 11,00m OESTE- Terreno Foreiro Municipal c/ 11,00m
+V- JOSEFA GUEDES DA SILVA, o terreno situado no bairro de Santos Reis, com os seguintes limites e dimensoes: Area: 73,97m2 NORTE- Rua Bom Jesus c/ 6,45m SUL- Terreno Foreiro Municipal c/ 7,00m LESTE- Terreno Foreiro Municipal c/ 11,00m OESTE- Terreno Foreiro Municipal c/ 11,00m
 
 VI- ISABEL XAVIER MONTINEGRO, o terreno situado no bairro de Santos Reis, com os seguintes limites e dimensoes: Area: 112,10m2 NORTE- Terreno Foreiro Municipal c/ 19,00m SUL- Rua Hianto de Almeida c/ 19,00m LESTE- Rua Professor Evaristo de Souza c/ 6,05m OESTE- Terreno Foreiro Municipal c/ 5,75m
 
@@ -56,9 +54,7 @@ XI- JOANA FERREIRA DA COSTA, o terreno situado no bairro das Rocas, com seguinte
 
 XII- MARIA JOSE DA SILVA, o terreno situado no bairro das Rocas , com os seguintes limites e dimensoes: Area: 95,76m2 NORTE- Terreno Foreiro Municipal c/ 5,80m SUL- Rua Cafe Filho c/ 5,60m LESTE- Terreno Foreiro Municipal c/ 16,80m OESTE- Terreno Foreiro Municipal c/ 16,80m
 
-XIII- COSME ALVES NOLASCO, o terreno situado no bairro das Rocas, com os seguintes limites
-
-e dimensoes: Area: 108,87m2. NORTE- Terreno Foreiro Municipal c/ 19,10m SUL- Terreno Foreiro Municipal c/ 19,10m LESTE- Rua 4 de Outubro c/ 5,70m OESTE- Terreno Foreiro Municipal c/ 5,70m
+XIII- COSME ALVES NOLASCO, o terreno situado no bairro das Rocas, com os seguintes limites e dimensoes: Area: 108,87m2. NORTE- Terreno Foreiro Municipal c/ 19,10m SUL- Terreno Foreiro Municipal c/ 19,10m LESTE- Rua 4 de Outubro c/ 5,70m OESTE- Terreno Foreiro Municipal c/ 5,70m
 
 XIV- AUGUSTA RAMOS DO AMARAL, o terreno situado no bairro das Rocas, com os seguintes limites e dimensoes: Area: 94,20m2 NORTE- Terreno Foreiro Municipal c/ 23,00m SUL- Terreno Foreiro Municipal c/ 7,50m + 15,50m LESTE- Terreno Foreiro c/0,60m + 3,90m OESTE- Rua 4 de Outubro c/ 4,50m
 

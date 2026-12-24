@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/6032"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1992/6032/lei04110-92.pdf"
 sha256_fonte: "ccf6f5d9179c1bb7781cf1dbaa1cc78f132de7ef398a767dc260937c9d755244"
-sha256_texto: "cb06cfd6d2f3f07db113a8d70972ff35696bca755a1eb1b52f74e89fc841bb59"
+sha256_texto: "d0f8410ce8a74cb6e97831f01e8b090c8c74247fad0ecaa0ec1422896fe6e528"
 baixado_em: "2026-12-22"
 ---
 
@@ -50,9 +50,7 @@ II- de Cr$ 1.500.000.00 (hum milhão e quinhentos mil cruzeiros) para cada eleme
 
 **Art. 5º** - Não poderão ser fixadas as despesas sem que estejam definidas as correspondentes fontes de recursos.
 
-**Art. 6º** - No projeto de Lei Orçamentária somente serão incluídos os fundos que tiverem sido
-
-instituídos e estiverem regulamentados.
+**Art. 6º** - No projeto de Lei Orçamentária somente serão incluídos os fundos que tiverem sido instituídos e estiverem regulamentados.
 
 #### CAPÍTULO II DOS ORÇAMENTOS FISCAL E DE SEGURIDADE SOCIAL
 
@@ -98,9 +96,7 @@ X- Modernização administrativa (continuidade ao processo de informatização, 
 
 XI- Abastecimento (definição de ações que garantam o fornecimento a baixo custo de gêneros de primeira necessidade a população carente); e
 
-XII- Meio ambiente (proteção e controle dos recursos naturais e fiscalização à ocupação predatória
-
-de locais mercadores de especial atenção.)
+XII- Meio ambiente (proteção e controle dos recursos naturais e fiscalização à ocupação predatória de locais mercadores de especial atenção.)
 
 ##### SEÇÃO III DAS DIRETRIZES ESPECIFICAS DO ORÇAMENTO DA SEGURIDADE SOCIAL
 

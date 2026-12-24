@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/5422"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1987/5422/lei03518-87.pdf"
 sha256_fonte: "774bd4e5c4179e22a846eea09f8f3b8132fafc7dd5e3aa717ce85de12764fc8f"
-sha256_texto: "59923d39271cdb172a17417b752f8bdff5ae139c42cdd84de231a97e42709116"
+sha256_texto: "fc0dd2ea38447fb189843b12da4487f30fed56455ebeb940a962ea47a796f706"
 baixado_em: "2026-12-22"
 ---
 
@@ -40,9 +40,7 @@ III - MARIA JACI DA SILVA, o terreno situado no bairro de Mãe Luiza, com os seg
 
 IV - ODILIA BARBOSA MAIA, o terreno situado no bairro de Mãe Luiza, com os seguintes limites e dimensões: Área 196,42m2 NORTE - Rua Augusto Alves.........................c/ 6,70m S U L - Maria Ana Oliveira de Almeida.............c/ 5,50m LESTE - Manoel Venâncio da Silva..................c/32,20m OESTE - Diversos..................................c/32,20m
 
-V - PAULO SEVERIANO DE MELO, o terreno situado no bairro de Mãe Luiza, com os seguintes limites e
-
-dimensões: Área 65,68m2 NORTE - Rua Augusto Alves.........................c/ 4,45m S U L - Aristides Ferreira........................c/ 5,00m LESTE - Odilia Barbosa Maia.......................c/13,90m OESTE - Manoel José Gomes.........................c/13,90m
+V - PAULO SEVERIANO DE MELO, o terreno situado no bairro de Mãe Luiza, com os seguintes limites e dimensões: Área 65,68m2 NORTE - Rua Augusto Alves.........................c/ 4,45m S U L - Aristides Ferreira........................c/ 5,00m LESTE - Odilia Barbosa Maia.......................c/13,90m OESTE - Manoel José Gomes.........................c/13,90m
 
 VI - FERNANDO MARIA, o terreno situado no bairro de Mãe Luiza, com os seguintes limites e dimensões: Área 95,12m2 NORTE - Edith Julia de Lima.......................c/16,40m S U L - Antônio Miiranda e João Faustino da Silva.c/16,40m LESTE - Diversos..................................c/ 5,60m OESTE - Travessos Florestal.......................c/ 6,00m
 
@@ -58,9 +56,7 @@ XI - JOSÉ ALVES DINIZ , o terreno situado no bairro de Mãe Luiza, com os segui
 
 XII - GENÁRIO ANTÔNIO DE OLIVEIRA , o terreno situado no bairro de Mãe Luiza, com os seguintes limites e dimensões: área 83,43m2 NORTE - Rua Heitor Lima..............................c/ 5 , 00m S U L - Francisco Miranda............................c/ 5 , 30m LESTE - Francisco Miranda............................c/16 , 20m OESTE - Olivia Maria da Conceição....................c/16 , 20m
 
-XIII - MARINA PAULA DE MORAIS , o terreno situado no bairro de Mãe Luiza, com os seguintes limites
-
-e dimensões: área 72,05m2 NORTE - Damiao de Souza Reis.........................c/13 , 10m S U L - Manoel Diniz da Silva........................c/13 , 10m LESTE - Terreno Foreiro Municipal....................c/ 5 , 50m OESTE - Travessa Sao Paulo...........................c/ 5 , 50m
+XIII - MARINA PAULA DE MORAIS , o terreno situado no bairro de Mãe Luiza, com os seguintes limites e dimensões: área 72,05m2 NORTE - Damiao de Souza Reis.........................c/13 , 10m S U L - Manoel Diniz da Silva........................c/13 , 10m LESTE - Terreno Foreiro Municipal....................c/ 5 , 50m OESTE - Travessa Sao Paulo...........................c/ 5 , 50m
 
 XIV - LUCAS TENÓRIO DE SOUZA , o terreno situado no bairro de Santos Reis, com os seguintes limites e dimensões: área 60,97m2 NORTE - Walter Henrique da Cruz.....................c/14 , 80m S U L - Francisco Martins de Santana................c/14 , 80m LESTE - Terreno Foreiro Municipal...................c/ 3 , 60m OESTE - Travessa Vietnan............................c/ 4 , 65m
 

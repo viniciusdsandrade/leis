@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/7482"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2003/7482/lei05497-03.pdf"
 sha256_fonte: "7273327cb2ef254bf5aa7f38343b9f5683f38c15fefc0c381e5fd5d0fe0fe16c"
-sha256_texto: "ab9aa2327c2fb80de058ac7d4a9d4075b5188b0fc4d2a757217e828c3e7114a3"
+sha256_texto: "a4989484869cc827d021a953bffb2ce626d266f1122f737e961ceeb0e1b81081"
 baixado_em: "2026-12-22"
 ---
 
@@ -42,9 +42,7 @@ Parágrafo Único - A definição das áreas de estacionamento nas vias pública
 
 Parágrafo Único - A remoção e guarda de veículos pela concessionária somente é procedida em cumprimento às determinações dos órgãos com poder de polícia de trânsito, numa atividade acessória e complementar da fiscalização de trânsito.
 
-**Art. 6º** - Na exploração da concessão autorizada por esta Lei aplicam-se os dispositivos da Lei Federal nº 8.987, de 13 de fevereiro de 1995, que dispõe sobre o regime de concessão e permissão da prestação de
-
-serviços públicos previsto no art. 175 da Constituição Federal.
+**Art. 6º** - Na exploração da concessão autorizada por esta Lei aplicam-se os dispositivos da Lei Federal nº 8.987, de 13 de fevereiro de 1995, que dispõe sobre o regime de concessão e permissão da prestação de serviços públicos previsto no art. 175 da Constituição Federal.
 
 **Art. 7º** - As demais condições para operação dos serviços são estabelecidas no decreto regulamentador da presente Lei, e fica convalidado o contrato de concessão oriundo da Concorrência Pública nº 001/2002 - STTU, que outorgou os serviços de implantação, operação e controle de estacionamento rotativo em vias e logradouros públicos do Município do Natal, através de sistema automatizado com parquímetros eletrônicos multi-vagas, e os serviços de implantação, operação e manutenção de Pátio de Guarda e Depósito e Veículos no Município do Natal, em cumprimento aos artigos 24 e 262 do Código de Trânsito Brasileiro e à Resolução nº 053/98. Do Conselho Nacional de Trânsito - CONTRAN, cujos termos são alcançados pelas disposições da presente Lei.
 

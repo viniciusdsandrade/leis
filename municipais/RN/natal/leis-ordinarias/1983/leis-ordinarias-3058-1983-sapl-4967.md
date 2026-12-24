@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/4967"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1983/4967/lei03058-83.pdf"
 sha256_fonte: "2eed9b10e68fb54ce9c4a0ccda3c8bbd8ca8bb930ac8508ec153cde10f4c5250"
-sha256_texto: "f2c47b6aedb65bb8e0917d60a048bd317f19c42e11d0c568b8719d70a03812ee"
+sha256_texto: "9b5acaa97e5b788734a70667865bb8d2716bc313bc28037fd147cc346dad1ad4"
 baixado_em: "2026-12-22"
 ---
 
@@ -120,9 +120,7 @@ XXII - MARIA SALETE FREIRE MELLO, o terreno situado no bairro de Mãe Luiza, com
 
 NORTE - Terreno Foreiro Municipal c/4,30m SUL - 5a. Travessa João XXIII c/4,30m LESTE - Terreno Foreiro Municipal c/17,50m OESTE - Terreno Foreiro Municipal c/17,50m
 
-XXIII - ROSA TRAJANO DE LIMA, o terreno situado no bairro de Mãe Luiza, com os seguintes limites e
-
-dimensões: Área 231,00m2
+XXIII - ROSA TRAJANO DE LIMA, o terreno situado no bairro de Mãe Luiza, com os seguintes limites e dimensões: Área 231,00m2
 
 NORTE - Terreno Foreiro municipal c/14,40m SUL - Terreno Foreiro municipal c/13,10m LESTE - Terreno Foreiro Municipal c/16,60m OESTE - Rua São Pedro c/17,00m
 

@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/8815"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2025/8815/lei_no_7.909_2025.pdf"
 sha256_fonte: "8bbfa45b26853bae922f2343e549972cddb6f4a14bfba5565d195ae65d7f64be"
-sha256_texto: "c7387311c61b6903525ba9ee25632a8ea5cbb37f92ce02262c24407efa9edcb8"
+sha256_texto: "83cfb541020ccd897174a86ccb9e4b2c3c560ea108e7966afb955a1c5ff94a3e"
 baixado_em: "2026-12-22"
 ---
 
@@ -206,9 +206,7 @@ Descrição: Estruturar 1 Hospital Veterinário com equipamentos médico hospita
 
 Meta 2:
 
-Descrição: Construir 1 Hospital Veterinário
-
-para Cães e Gatos
+Descrição: Construir 1 Hospital Veterinário para Cães e Gatos
 
 Unidade de Medida: Unidade
 
@@ -686,9 +684,7 @@ Parcerias: R$ 1.000.000,00
 
 TOTAL: R$ 5.600.000,00
 
-Justificativa para as alterações: Com o objetivo de adequar as competências e responsabilidades sobre as atividades relacionadas sobre parcerias público-privadas e
-
-empreendedorismo, motivada devido à recém-criação da Secretaria Municipal de Concessões, Parcerias, Empreendedorismo e Inovações (SEPAE), através da Lei Complementar n.º 256, de 26 de dezembro de 2024, houve a necessidade de remanejar Metas (5, 8, 9 e 11) e Recursos Financeiros para a apropriada Pasta.
+Justificativa para as alterações: Com o objetivo de adequar as competências e responsabilidades sobre as atividades relacionadas sobre parcerias público-privadas e empreendedorismo, motivada devido à recém-criação da Secretaria Municipal de Concessões, Parcerias, Empreendedorismo e Inovações (SEPAE), através da Lei Complementar n.º 256, de 26 de dezembro de 2024, houve a necessidade de remanejar Metas (5, 8, 9 e 11) e Recursos Financeiros para a apropriada Pasta.
 
 Dados da Ação (original): Dados gerais:
 
@@ -878,9 +874,7 @@ Programa: 155 - Desenvolvimento Econômico Resiliente e Empreendedor
 
 Produto: Empreendedorismo Fortalecido
 
-Objetivo: Fomentar o empreendedorismo local por meio de Políticas de Desenvolvimento Econômico e Tecnológico
-
-favorável ao desenvolvimento dos que assegurem a criação de um ambiente negócios. favorável ao desenvolvimento dos negócios.
+Objetivo: Fomentar o empreendedorismo local por meio de Políticas de Desenvolvimento Econômico e Tecnológico favorável ao desenvolvimento dos que assegurem a criação de um ambiente negócios. favorável ao desenvolvimento dos negócios.
 
 Abrangência: Município Abrangência: Município
 
@@ -994,9 +988,7 @@ Unidade de Medida: Unidade
 
 Meta 12:
 
-Descrição: Realizar uma parceria visando o
-
-o acesso dos pequenos negócios ao crédito acesso dos pequenos negócios ao crédito e e aos serviços financeiros aos serviços financeiros
+Descrição: Realizar uma parceria visando o o acesso dos pequenos negócios ao crédito acesso dos pequenos negócios ao crédito e e aos serviços financeiros aos serviços financeiros
 
 Unidade de Medida: Unidade Unidade de Medida: Unidade
 
@@ -1026,9 +1018,7 @@ Programa: 161 - Natal Mais Digital Programa: 161 - Natal Mais Digital
 
 Produto: Cadastro Implantado Produto: Cadastro Implantado
 
-Objetivo: Implantar Cadastro Objetivo: Implantar Cadastro Multifinalitário Multifinalitário no Município por meio de no Município por meio de sistema de
-
-sistema de informações georreferenciadas, que subsidie o Planejamento Urbano e Governamental e a geração de dados e informações para a tomada de decisão estratégica
+Objetivo: Implantar Cadastro Objetivo: Implantar Cadastro Multifinalitário Multifinalitário no Município por meio de no Município por meio de sistema de sistema de informações georreferenciadas, que subsidie o Planejamento Urbano e Governamental e a geração de dados e informações para a tomada de decisão estratégica
 
 Abrangência: Município
 
@@ -1242,9 +1232,7 @@ Programa: 155 – Desenvolvimento Econômico Resiliente e Empreendedor
 
 Produto: Política Executada
 
-Objetivo: Implementar o Plano Municipal de Ciência, Tecnologia e Inovação (CTI) com a participação dos setores envolvidos e fortalecer as iniciativas de Parques Tecnológicos
-
-em Natal e na Região Metropolitana, promovendo o empreendedorismo e o desenvolvimento de um ecossistema favorável à atração e criação de novas empresas de tecnologia e inovação no Município.
+Objetivo: Implementar o Plano Municipal de Ciência, Tecnologia e Inovação (CTI) com a participação dos setores envolvidos e fortalecer as iniciativas de Parques Tecnológicos em Natal e na Região Metropolitana, promovendo o empreendedorismo e o desenvolvimento de um ecossistema favorável à atração e criação de novas empresas de tecnologia e inovação no Município.
 
 Abrangência: Município e Região Metropolitana
 
@@ -1358,9 +1346,7 @@ Programa: 155 - Desenvolvimento Econômico Resiliente e Empreendedor
 
 Produto: Programa Fortalecido
 
-Objetivo: Fortalecer as Parcerias Público-Privadas (PPPs) e Concessões como instrumentos estratégicos para a inovação e o desenvolvimento urbano, estimulando a cooperação entre os setores público e privado na implementação de soluções tecnológicas e infraestruturais. Além disso, promover um ambiente favorável para atração de investimentos e para criação de novos negócios em setores estratégicos, garantindo
-
-a sustentabilidade e a eficiência dos serviços públicos em Natal.
+Objetivo: Fortalecer as Parcerias Público-Privadas (PPPs) e Concessões como instrumentos estratégicos para a inovação e o desenvolvimento urbano, estimulando a cooperação entre os setores público e privado na implementação de soluções tecnológicas e infraestruturais. Além disso, promover um ambiente favorável para atração de investimentos e para criação de novos negócios em setores estratégicos, garantindo a sustentabilidade e a eficiência dos serviços públicos em Natal.
 
 Abrangência: Município
 

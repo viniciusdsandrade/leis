@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/8442"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2013/8442/lei06397-13.pdf"
 sha256_fonte: "06b5ba5d5099833f1a117ea46ae40070f4fded07d64a14380c15578d1963a3a3"
-sha256_texto: "41446d43c2bfdbe681b6481129b6ce86537cedc875d50494c387929aaadedf6f"
+sha256_texto: "91c53cab99419cc5d1fa14ad62984b71f0810a66fd5e92eb27ba478ad2239ab9"
 baixado_em: "2026-12-22"
 ---
 
@@ -58,9 +58,7 @@ XII - as disposições finais.
 
 #### CAPÍTULO I DAS PRIORIDADES E METAS DA ADMINISTRAÇÃO MUNICIPAL
 
-**Art. 2º** - As metas e prioridades para na Lei Orçamentária de 2014, obedecerão ao Plano Plurianual - PPA para o quadriênio 2014-2017, que terão prioridades na alocação de recursos, não se constituindo, todavia, em limite à programação das despesas, cujas diretrizes estarão
-
-definidas em programas integrados em eixos estruturais, especificados a seguir:
+**Art. 2º** - As metas e prioridades para na Lei Orçamentária de 2014, obedecerão ao Plano Plurianual - PPA para o quadriênio 2014-2017, que terão prioridades na alocação de recursos, não se constituindo, todavia, em limite à programação das despesas, cujas diretrizes estarão definidas em programas integrados em eixos estruturais, especificados a seguir:
 
 I- Desenvolvimento Humano e da Cidadania
 
@@ -126,9 +124,7 @@ I - o princípio de justiça social implica assegurar, na elaboração e execuç
 
 II - o princípio do controle social implica assegurar a todo cidadão a participação na elaboração e no acompanhamento do orçamento através dos Conselhos Setoriais, dos Fóruns do Orçamento Participativo e o do Conselho da Cidade do Natal - CONCIDADE.
 
-III - o princípio da transparência implica além da observância aos princípios constitucionais da
-
-legalidade, publicidade, eficiência e moralidade, na utilização de todos os meios disponíveis para garantir o efetivo acesso dos munícipes às informações relativas ao orçamento, dando prioridade a campanhas publicitárias em mídias escritas e audiovisuais em tempo hábil.
+III - o princípio da transparência implica além da observância aos princípios constitucionais da legalidade, publicidade, eficiência e moralidade, na utilização de todos os meios disponíveis para garantir o efetivo acesso dos munícipes às informações relativas ao orçamento, dando prioridade a campanhas publicitárias em mídias escritas e audiovisuais em tempo hábil.
 
 **Art. 4º** - O Projeto de Lei Orçamentária Anual, encaminhado ao Poder Legislativo no prazo estabelecido no art. 99, inciso III, da Lei Orgânica, pelo Chefe do Poder Executivo será composto de:
 
@@ -342,9 +338,7 @@ I - na política de manutenção, promoção e vigilância de saúde, o estabele
 
 II - na manutenção e no desenvolvimento do ensino fundamental e da educação infantil o estabelecido no Artigo 212 da Constituição Federal;
 
-III - na política de atendimento às crianças e aos adolescentes com absoluta prioridade ao
-
-estabelecido no Artigo 227 da Constituição Federal;
+III - na política de atendimento às crianças e aos adolescentes com absoluta prioridade ao estabelecido no Artigo 227 da Constituição Federal;
 
 IV - na política da Assistência Social, em especial ao planejamento familiar e àquelas relativas ao atendimento ao idoso.
 
@@ -484,9 +478,7 @@ VI - adequar à legislação municipal à legislação complementar federal.
 
 **Art. 48** - Com vista ao cumprimento das metas fiscais, no prazo de 30 (trinta) dias a contar da data da publicação da Lei Orçamentária Anual para 2014, o Poder Executivo publicará Decreto da Programação Financeira, estabelecendo os limites mensais de despesas e desembolso financeiro por órgão e por categoria de despesa, discriminados em anexos.
 
-Parágrafo Único - O desembolso mensal estabelecido na Programação Financeira será determinado pela previsão de arrecadação da receita para 2014, que terá como base a média
-
-mensal da arrecadação nos anos de 2012 e 2013 e/ou outro condicionante de natureza econômico-financeiro que recomende sua reestimativa para valores inferiores ao previsto na Lei Orçamentária Anual.
+Parágrafo Único - O desembolso mensal estabelecido na Programação Financeira será determinado pela previsão de arrecadação da receita para 2014, que terá como base a média mensal da arrecadação nos anos de 2012 e 2013 e/ou outro condicionante de natureza econômico-financeiro que recomende sua reestimativa para valores inferiores ao previsto na Lei Orçamentária Anual.
 
 **Art. 49** - No caso do cumprimento das metas de resultado primário e nominal, estabelecidas na presente Lei vierem a ser comprometido por uma insuficiente realização de Receita, os Poderes Legislativo e Executivo deverão promover redução nas suas despesas, nos termos do artigo 9º da Lei Complementar Nº 101, de 04 de maio de 2000, fixando por atos próprios, limitações ao empenhamento da despesa e movimentação.
 

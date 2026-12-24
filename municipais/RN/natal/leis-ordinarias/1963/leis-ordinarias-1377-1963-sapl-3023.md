@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/3023"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1963/3023/lei01377-63.pdf"
 sha256_fonte: "4656d422950cdbe361f6ddba62e1972b8a85d0a6570104a622d77e17bc544895"
-sha256_texto: "87ceb167a69eea1dfb371e703a616a797f91c5edf5ae63114eeaced74d18ffa4"
+sha256_texto: "1dde7de68de17dfb9e12e2f2072701c3c00ff4887685812851d9aebf2ec42ac5"
 baixado_em: "2026-12-22"
 data_no_cadastro: "1963-12-15"
 observacao_data: "Data do fecho do Prefeito no texto integral; a ficha do SAPL traz a da publicação."
@@ -43,9 +43,7 @@ O PREFEITO MUNICIPAL DO NATAL, faço saber que a câmara Municipal aprovou e eu 
 
 **Art. 6º** - Ofuncionário escolhido para o cargo por esta Lei criada, podera ser de qualquer categoria funcional. Mensalista, extra-numerario, diarista ou contratado, devendo contar no mínimo, um ano de Serviço prestado a Prefeitura.
 
-**Art. 6º** - Cabera ao Assessor de Recreação, apos sua nomeação, escolher e nomear seus auxiliares, como sejam : Diretor dos Folguedos Tradicionais, por tempo indeterminado; Diretor da Galeria de Arte, por tempo inderteminado; Diretor do Teatrinho do Povo, por tempo
-
-inderteminado; Diretor das Festas do Ciclo Natalino, por umano; Coordenador dos Festejos Canarvalescos, pelo prazo de um ano.
+**Art. 6º** - Cabera ao Assessor de Recreação, apos sua nomeação, escolher e nomear seus auxiliares, como sejam : Diretor dos Folguedos Tradicionais, por tempo indeterminado; Diretor da Galeria de Arte, por tempo inderteminado; Diretor do Teatrinho do Povo, por tempo inderteminado; Diretor das Festas do Ciclo Natalino, por umano; Coordenador dos Festejos Canarvalescos, pelo prazo de um ano.
 
 s Único - Todos os festejos anuais, como sejam: Ciclo Natalino, Festejos Junino e Festejos Carnavalescos, Seráo subvencionados pelas Verbas constantes no orçamento, so podendo as mesmas serem manipuladas pelo responsavel direto de cada setor que fara prestação de contas posterior ao Assessor de Recreação.
 

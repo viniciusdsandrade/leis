@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/7906"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2008/7906/lei05876-08.pdf"
 sha256_fonte: "b8a36480ba466d1a15cc5b1865914deb38f57b4c08a9ab235afab1cb20f9a720"
-sha256_texto: "20702aeca8c83b4be6ed254e3a1e5f41469f10eba1ea81f3651ac17c9e6bc59d"
+sha256_texto: "e7ecb07c00c43f24c6b87c8d0ddffd989f43aa24b3b65528a608172a4316e788"
 baixado_em: "2026-12-22"
 ---
 
@@ -194,9 +194,7 @@ VII - repasse financeiro correspondente ao valor do duodécimo no termo da Emend
 
 **Art. 11** - O Poder Legislativo e os órgãos que compõem o Poder Executivo remeterão à Secretaria Municipal de Planejamento, Orçamento e Finanças suas respectivas propostas orçamentárias, em data a ser fixada, para fins de ajustamento e consolidação, dentro do prazo legalmente estabelecido para o respectivo envio à Câmara Municipal.
 
-**§ 1º** - O Poder Executivo disponibilizará, à Câmara Municipal, até trinta dias antes do prazo final para encaminhamento de suas propostas orçamentárias, os estudos e as estimativas das Receitas para o exercício subseqüente, inclusive, da corrente líquida, e as respectivas memórias de cálculo na forma do que dispõe o § 3º do
-
-art. 12 da Lei Complementar nº 101, de 04 de maio de 2000 (Lei de Responsabilidade Fiscal).
+**§ 1º** - O Poder Executivo disponibilizará, à Câmara Municipal, até trinta dias antes do prazo final para encaminhamento de suas propostas orçamentárias, os estudos e as estimativas das Receitas para o exercício subseqüente, inclusive, da corrente líquida, e as respectivas memórias de cálculo na forma do que dispõe o § 3º do art. 12 da Lei Complementar nº 101, de 04 de maio de 2000 (Lei de Responsabilidade Fiscal).
 
 **§ 2º** - A elaboração do Projeto de Lei e a execução da Lei Orçamentária Anual, previstos neste artigo serão efetuados de modo descentralizado, no entanto sujeito ao cumprimento das técnicas e normas legais pertencente às áreas de orçamento, contabilidade, programação e administração financeira.
 
@@ -388,9 +386,7 @@ VI - adequar à legislação municipal à legislação complementar federal.
 
 **§2º** - O Poder Executivo Municipal só poderá proceder a alterações previstas no parágrafo anterior a partir do 2º bimestre exceto se esta alteração referir-se a dotação de pessoal e incorporação de recursos externos que poderá ser feito em qualquer momento.
 
-**Art. 43** - Com vista ao cumprimento das metas fiscais, no prazo de 30 (trinta) dias a contar da data da publicação da Lei Orçamentária Anual para 2009, o Poder Executivo publicará Decreto da Programação Financeira, estabelecendo
-
-os limites mensais de despesas e desembolso financeiro por órgão e por categoria de despesa, discriminados em anexos.
+**Art. 43** - Com vista ao cumprimento das metas fiscais, no prazo de 30 (trinta) dias a contar da data da publicação da Lei Orçamentária Anual para 2009, o Poder Executivo publicará Decreto da Programação Financeira, estabelecendo os limites mensais de despesas e desembolso financeiro por órgão e por categoria de despesa, discriminados em anexos.
 
 **§ 1º** - O desembolso mensal estabelecido na Programação Financeira será determinado pela previsão de arrecadação da receita para 2009, que terá com base a média mensal da arrecadação nos anos de 2007 e 2008 e/ou outro condicionante de natureza econômico-financeiro que recomende sua reestimativa para valores inferiores ao previsto na Lei Orçamentária Anual.
 

@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/8539"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2014/8539/lei06494-14.pdf"
 sha256_fonte: "9c7ef3e38ede6b3e97457aeff313198db9b084292a1547539dba6424de133066"
-sha256_texto: "12a4b74d1ba6973fcd284fac501529ded24dda74728bb255fcceda17c0eca22e"
+sha256_texto: "d7ca01099de517af5bf01529b5120eba5a489b1960e4aaa663d0b9f2ba53de30"
 baixado_em: "2026-12-22"
 ---
 
@@ -42,9 +42,7 @@ Parágrafo Único - As imagens armazenadas deverão ser aprovisionadas por, pelo
 
 **Art. 6º** - As despesas provenientes dos equipamentos e acessórios necessários à viabilização desta Lei correrão por conta do proprietário do estabelecimento.
 
-**Art. 7º** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em
-
-contrário.
+**Art. 7º** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Sala das Sessões, em Natal, 23 de setembro de 2014.
 

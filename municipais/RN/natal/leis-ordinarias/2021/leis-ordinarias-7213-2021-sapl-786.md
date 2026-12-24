@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/786"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2021/786/pl_251.21-convertido.pdf"
 sha256_fonte: "ff646270e8213cc60861e1e309055b990eccac0c3664d94ca4e0272e7407f83f"
-sha256_texto: "f8e13f8c88a5b04f5f7fca35890e250749bc9764c67d7157230264111ff8c40d"
+sha256_texto: "3f44745611e33b2a4b91aa18f09e63d0a2f45ce4bfa023ae3bc8ca4d5a9bd994"
 baixado_em: "2026-12-22"
 ---
 
@@ -38,9 +38,7 @@ O PRESIDENTE DA CÂMARA MUNICIPAL DO NATAL, FAÇO SABER que a Câmara Municipal 
 
 IX – Gabinete de Segurança Institucional (GSI). .............................................................
 
-**Art. 7-A** O Gabinete de Segurança Institucional, que guarda status de Coordenadoria, é responsável pela organização funcional, criação de normas, planejamento, confecção de projetos e preparação operacional dos guardas legislativos e agentes de segurança, visando a garantia da ordem e do patrimônio da Câmara Municipal de Natal, além de ser responsável pela segurança pessoal do Presidente desta Casa Legislativa, em qualquer área do
-
-território do Estado do Rio Grande do Norte e demais estados brasileiros, cumprindo, em caráter privativo, as demais atividades pertinentes de segurança de autoridades, guarda patrimonial, brigada de incêndio, portaria e recepção. São suas atribuições:
+**Art. 7-A** O Gabinete de Segurança Institucional, que guarda status de Coordenadoria, é responsável pela organização funcional, criação de normas, planejamento, confecção de projetos e preparação operacional dos guardas legislativos e agentes de segurança, visando a garantia da ordem e do patrimônio da Câmara Municipal de Natal, além de ser responsável pela segurança pessoal do Presidente desta Casa Legislativa, em qualquer área do território do Estado do Rio Grande do Norte e demais estados brasileiros, cumprindo, em caráter privativo, as demais atividades pertinentes de segurança de autoridades, guarda patrimonial, brigada de incêndio, portaria e recepção. São suas atribuições:
 
 I - Assistir diretamente o Presidente no desempenho de suas atribuições, principalmente no que se refere a assuntos militares e de segurança;
 

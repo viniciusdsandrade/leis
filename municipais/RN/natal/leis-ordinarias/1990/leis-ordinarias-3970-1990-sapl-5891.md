@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/5891"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1990/5891/lei03970-90.pdf"
 sha256_fonte: "d2ba3fb48aca45ca14d1910dd7307f5225dbff41ba38ca6fdea624e58f6e27cb"
-sha256_texto: "dc424b07cf6001d0f36b119708b8ee73bef9fa59338f09069083985b53ea85eb"
+sha256_texto: "5570fe5d138f60fe14b34e4953f2eff62d3be02e83168be1fb84347f242bfbd3"
 baixado_em: "2026-12-22"
 ---
 
@@ -60,9 +60,7 @@ V- sua percepção cumulativa com gratificação de representação de Diretor o
 
 **Art. 4º** - Fica o Poder Executivo autorizado a baixar os atos necessários a fiel execução desta Lei, em especial a fixação de critérios objetivos da atribuição de Gratificação de Exercício de Atividade de Engenharia.
 
-**Art. 5º** - Esta Lei entrará em vigor na data de sua publicação, retroagindo seus efeitos financeiros
-
-a 1º de outubro do corrente. Sala das Sessões, em Natal, 17 de dezembro de 1990.
+**Art. 5º** - Esta Lei entrará em vigor na data de sua publicação, retroagindo seus efeitos financeiros a 1º de outubro do corrente. Sala das Sessões, em Natal, 17 de dezembro de 1990.
 
 Sid Marques Fonseca - Presidente
 

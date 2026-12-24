@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/8291"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2011/8291/lei06255-11.pdf"
 sha256_fonte: "8de9b54fb9957f24fd70e63bef417a14eca0b2160f3a889274dad72b299a7613"
-sha256_texto: "614393d8ef6293fe5fb4c84cf78dbe5147c25a3d7f52d64402b61663d4f86d39"
+sha256_texto: "4bb5fa763794fb1dafdf6c07e84788dc722b44288c22e138deafb6a8bdc838a1"
 baixado_em: "2026-12-22"
 ---
 
@@ -68,9 +68,7 @@ I - Assessorar em áreas técnicas subsidiando a elaboração das proposições;
 
 II - Organizar eventos promovidos pelo Parlamentar, no exercício do seu mandato;
 
-III - Cuidar da organização, convites e equipe de apoio das audiências públicas promovidas pelos
-
-parlamentares; e
+III - Cuidar da organização, convites e equipe de apoio das audiências públicas promovidas pelos parlamentares; e
 
 IV- Assessorar ações administrativas junto as Comissões Permanentes.
 

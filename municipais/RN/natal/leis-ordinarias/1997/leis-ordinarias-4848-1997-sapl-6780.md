@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/6780"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1997/6780/lei04848-97.pdf"
 sha256_fonte: "4c1412f5138ef9c968065289bf621e46ae6c3a6bf4bca7428d6dd647b264277b"
-sha256_texto: "d786da165438c10296d57e821b813b8932a4eb050af6a2b36bc88275bc97a348"
+sha256_texto: "be525e76d9ed47fab259807b8ebb10c1d6fe220e0ff635a1529f8a632f9c1961"
 baixado_em: "2026-12-22"
 ---
 
@@ -38,9 +38,7 @@ DISPOSIÇÕES PRELIMINARES
 
 **Art. 3º** - As propostas explicitadas no artigo anterior serão obtidas através de um esforço persistente na redução dos custos operacionais, racionalização dos gastos e eliminação de desperdícios.
 
-**Art. 4º** - No estabelecimento dos programas de trabalho e ação dos órgãos e entidades do Município,
-
-constantes da Lei Orçamentária Anual para o exercício de 1998, terão preferências as metas e prioridades identificadas no anexo único desta Lei, respeitados e incluídos os programas prioritários do âmbito do legislativo.
+**Art. 4º** - No estabelecimento dos programas de trabalho e ação dos órgãos e entidades do Município, constantes da Lei Orçamentária Anual para o exercício de 1998, terão preferências as metas e prioridades identificadas no anexo único desta Lei, respeitados e incluídos os programas prioritários do âmbito do legislativo.
 
 #### CAPÍTULO II DA ORGANIZAÇÃO E ESTRUTURA DO ORÇAMENTO
 
@@ -84,9 +82,7 @@ Parágrafo Único - Na elaboração do orçamento serão obedecidos os princípi
 
 a) a conta de anulação parcial ou total de dotações destinadas a projetos em andamento e cuja execução financeira, até o dia 31 de julho de 1997, tenham ultrapassado a 20% (vinte por cento) do seu custo total estimado.
 
-b) que não tenham sua viabilidade técnica, econômica e financeira previamente comprovada através de análise submetida e aprovada pelo CDM/CAF. III. Nenhum investimento cuja execução ultrapasse um exercício financeiro pode ser iniciado sem a prévia
-
-inclusão no Plano Plurianual.
+b) que não tenham sua viabilidade técnica, econômica e financeira previamente comprovada através de análise submetida e aprovada pelo CDM/CAF. III. Nenhum investimento cuja execução ultrapasse um exercício financeiro pode ser iniciado sem a prévia inclusão no Plano Plurianual.
 
 **Art. 15** - As receitas próprias dos órgãos, fundos e fundações instituídos e mantidos pelo Poder Público, bem como das empresas públicas, somente poderão ser programadas para cobrir despesas com investimentos, se atenderem prioritária e integralmente, suas necessidades de custeio administrativo e operacional, incluindo pessoal e encargos sociais, além do pagamento de juros, encargos e amortização de dívidas e a contrapartida de convênios e operações de crédito.
 
@@ -116,9 +112,7 @@ Parágrafo Único - Terão prioridade no atendimento das despesas com investimen
 
 **§ 3º** - O detalhamento de que trata o parágrafo anterior, será objeto de adendos ao orçamento constituindo volumes separados para os projetos e para as atividades sem exceção.
 
-**§ 4º** - Além das prioridades apontadas no caput deste artigo, outras poderão ser elencados em virtude do seu
-
-conteúdo social e do interesse público relevante.
+**§ 4º** - Além das prioridades apontadas no caput deste artigo, outras poderão ser elencados em virtude do seu conteúdo social e do interesse público relevante.
 
 **Art. 24** - Do orçamento da seguridade social constarão, dentre outros, os recursos provenientes: I. das contribuições previdenciárias, II. das transferências recebidas da União relativas ao Sistema Único de Saúde- SUS III. recursos próprios do Município, destinados ao sistema de saúde e à assistência social; IV. de convênios celebrados com vista à sua execução V. de receitas próprias dos órgãos, fundos e entidades que integram exclusivamente, o orçamento de que trata este artigo.
 
@@ -146,9 +140,7 @@ Parágrafo Único - Para efeito de compatibilidade de programação orçamentár
 
 **§ 1º** - Serão destinados recursos para o atendimento de despesas com juros, outros encargos e amortizações da dívida contratada.
 
-**§ 2º** - Para fixação das despesas com serviço da dívida, devem, ser consideradas as operações de crédito
-
-contratadas e as autorizações concedidas até 30 de agosto de 1997.
+**§ 2º** - Para fixação das despesas com serviço da dívida, devem, ser consideradas as operações de crédito contratadas e as autorizações concedidas até 30 de agosto de 1997.
 
 #### CAPÍTULO VIII DAS DISPOSIÇÕES RELATIVAS AS ALTERAÇÕES NA LEGISLAÇÃO TRIBUTÁRIA DO MUNICÍPIO
 
@@ -178,9 +170,7 @@ Parágrafo Único - As alterações decorrentes da abertura ou reabertura de cr�
 
 **Art. 42** - A prestação de contas do Município ao longo do exercício de 1998, incluirá os relatórios de execução, na forma e prazos estipulados na Lei Orgânica do Município.
 
-**Art. 43** - Na hipótese de não aprovação da Lei Orçamentária para 1998 até 31 de dezembro de 1997, fica o Poder Executivo autorizado a utilizar no exercício de 1998, 1/12 (um doze avos) por mês do valor do
-
-orçamento do exercício de 1997, corrigido pelo índice representativo da variação do Índice Geral de Preços de Mercado - IGPM da Fundação Getúlio Vargas, relativo ao período compreendido entre janeiro de 1997 e o mês de utilização, até a aprovação definitiva da Proposta de Lei Orçamentária para 1998, assegurando o disposto no art. 9º, desta Lei.
+**Art. 43** - Na hipótese de não aprovação da Lei Orçamentária para 1998 até 31 de dezembro de 1997, fica o Poder Executivo autorizado a utilizar no exercício de 1998, 1/12 (um doze avos) por mês do valor do orçamento do exercício de 1997, corrigido pelo índice representativo da variação do Índice Geral de Preços de Mercado - IGPM da Fundação Getúlio Vargas, relativo ao período compreendido entre janeiro de 1997 e o mês de utilização, até a aprovação definitiva da Proposta de Lei Orçamentária para 1998, assegurando o disposto no art. 9º, desta Lei.
 
 Parágrafo Único - A autorização prevista no caput deste artigo, não terá validade caso a Lei Orçamentária não seja aprovada em virtude do descumprimento por parte do Poder Executivo de qualquer dispositivo da Lei de Diretrizes Orçamentárias.
 

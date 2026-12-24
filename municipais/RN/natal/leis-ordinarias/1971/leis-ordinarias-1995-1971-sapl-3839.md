@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/3839"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1971/3839/lei01995-71.pdf"
 sha256_fonte: "38c062b55a90d64a91a42ba503abf6306141fd49f8867181482f238aecdab894"
-sha256_texto: "10e576f1ab8ae8efcc285d30b1ee396bfd47286c30379fa2f2d4745ac766ab85"
+sha256_texto: "3062a8df304c1419b84c389b4d5942e368d1399ec7bf0e48aa337ef3d2c47214"
 baixado_em: "2026-12-22"
 ---
 
@@ -40,9 +40,7 @@ O PREFEITO MUNICIPAL DE NATAL, faço saber que a câmara Municipal aprovou e eu 
 
 **Art. 6o.** - As vantagens a que fizer júz o servidor ocupante do cargo de comissao Seráo calculadas com exclusao de gratificaçãoo de representação.
 
-**Art. 7o.** - Os vencimentos e as gratificaçoes de representação Seráo pagos somente aos servidores que estiverem em efetivo exercício dos cargos de que trata esta Lei, vedadas vinculaçoes e equiparaçoes de qualquer natureza, para efeito de remuneração ou retribuiçao do pessoal do Serviço Público Municipal, ativo e inativo, nos termos do Art. 98 e seu parágrafo
-
-único, conbinado com o 108, ambos da Emenda Constitucional no. 1, de 17 de outubro de 1969.
+**Art. 7o.** - Os vencimentos e as gratificaçoes de representação Seráo pagos somente aos servidores que estiverem em efetivo exercício dos cargos de que trata esta Lei, vedadas vinculaçoes e equiparaçoes de qualquer natureza, para efeito de remuneração ou retribuiçao do pessoal do Serviço Público Municipal, ativo e inativo, nos termos do Art. 98 e seu parágrafo único, conbinado com o 108, ambos da Emenda Constitucional no. 1, de 17 de outubro de 1969.
 
 parágrafo Único - Fica expressamente proibido qualquer pagamento a servidor municipal em desacordo com o dispositivo neste artigo, sob pena de responsabilidade de quem o ordenar ou fizer.
 

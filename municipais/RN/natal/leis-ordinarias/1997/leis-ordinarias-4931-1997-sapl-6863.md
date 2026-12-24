@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/6863"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1997/6863/lei04931-97.pdf"
 sha256_fonte: "ccd2ee2f907a3daa88cbd3e42b9bbc851558c6a97d9c9e62082117f420d0135d"
-sha256_texto: "b2f97867fb25d704ecb1c007d27348f91950df4e37b8f9e51ec720c125321cfe"
+sha256_texto: "40e821049a21abeacacfc200e83173a07f9f90179e5f044d7c16b89cf21ccdfb"
 baixado_em: "2026-12-22"
 situacao: "Revogada pela Lei Complementar nº 018, de 29 de dezembro de 1998"
 revogada: true
@@ -46,9 +46,7 @@ Parágrafo Único - A área "A" será calculada como sendo a distância entre do
 
 **Art. 4º** - As informações técnicas necessárias ao lançamento da TIF podem ser obtidas junto à concessionária local do serviço de distribuição de energia elétrica, aos cadastros técnicos-fiscais, aos fornecedores e fabricantes de materiais elétricos ou através de levantamentos técnicos feito in loco.
 
-**Art. 5º** - São contribuintes da TIF o proprietário, o titular de domínio útil ou o possuidor, a qualquer título, de imóvel situado em via pública que disponha de iluminação artificial instalada em poste
-
-de concessionária local de energia elétrica ou da Prefeitura, desde que não diste mais de 30 (trinta) metros do mesmo, considerando-se o limite do imóvel mais próximo do poste.
+**Art. 5º** - São contribuintes da TIF o proprietário, o titular de domínio útil ou o possuidor, a qualquer título, de imóvel situado em via pública que disponha de iluminação artificial instalada em poste de concessionária local de energia elétrica ou da Prefeitura, desde que não diste mais de 30 (trinta) metros do mesmo, considerando-se o limite do imóvel mais próximo do poste.
 
 **Art. 6º** - São isentos da TIF:
 

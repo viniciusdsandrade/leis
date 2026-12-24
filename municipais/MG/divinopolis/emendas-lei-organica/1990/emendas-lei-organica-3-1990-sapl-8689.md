@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.divinopolis.mg.leg.br/norma/8689"
 fonte_texto: "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/1990/8689/8689_texto_integral.pdf"
 sha256_fonte: "c6948e3057e4cefa9b38beeae272946f7a4977bd59c16799e30223bd4d61374f"
-sha256_texto: "0881aa87d789338fce12970dce7c9dc590296ae0197a00c5144edd699aa16e0e"
+sha256_texto: "009a25d3174aa11a192c3251921993a1e983ed8df3bb05fbad44bf86965f46f4"
 baixado_em: "2026-10-15"
 ---
 
@@ -23,11 +23,11 @@ PROCEDE MODIFICAÇÕES Á LEI ORGÂNICA DO MUNCÍPIO DE DIVINÓPOLIS.
 
 “ A Mesa Diretora da Câmara Municipal DE Divinópolis, Estado de Minas Gerais, nos termos do artigo 70, inciso XII da Lei Orgânica Municipal, promulga a seguinte Emenda:-
 
-**Art. 1º** - O Título DA Seção III, do Capítulo I, do Título IV da Lei
+**Art. 1º** - O Título DA Seção III, do Capítulo I, do Título IV da Lei Orgânica Municipal, passa a ter a seguinte redação:
 
 “SEÇAO III Da Assistência Social e dos Direitos da Família, da Criança do Adolescente e do Idoso”.
 
-**Art. 2º** - O Artigo 138, da Seção III, do Capítulo I, do Título IV da Lei
+**Art. 2º** - O Artigo 138, da Seção III, do Capítulo I, do Título IV da Lei Orgânica Municipal, passa a ter a seguinte redação:
 
 “Art. 138 – “a Assistência social será prestada a quem dela necessitar, independentemente de contribuição à seguridade social e tem por objetivos a proteção à família, à maternidade , à infância, à adolescência e à velhice”.
 
@@ -37,7 +37,7 @@ I – Recursos financeiros consignados no orçamento municipal além de outras f
 
 II – Participação da Sociedade Civil na formulação das políticas e no controle das ações em todos os níveis”.
 
-**Art. 3º** - O Artigo 139, da Seção III, do Capítulo I, do Título IV, da Lei
+**Art. 3º** - O Artigo 139, da Seção III, do Capítulo I, do Título IV, da Lei Orgânica Municipal, passa a ter a seguinte redação:
 
 “Art. 139 – “O Município na formulação e na aplicação de suas políticas sociais, visará a dar à família cndições para a realização de suas relevantes funções sociais:
 
@@ -58,4 +58,3 @@ Divinópolis, 13 de dezembro de 1990
 Geraldo Majela Maia do Amaral Presidente da Câmara
 
 Projeto de Emenda à LOM – CM- 003/1990 Publicação no Jornal Participação Edição de 29.12.1990 - Número 115
-

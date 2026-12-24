@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/4910"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1982/4910/lei03002-82.pdf"
 sha256_fonte: "7d4b6715af5746ebd339e65ed0047e41034e8c8c5a3d5cf9896e168f65ea3260"
-sha256_texto: "9e66c5ad446c06d0cc4df9663eea39ac265fbbc0397282aebb3bc32ddb73be92"
+sha256_texto: "74faba7c44950ef96e25b3be0a809ecd08f449600ad948a6f3bcaddc3a1b0d8b"
 baixado_em: "2026-12-22"
 ---
 
@@ -144,9 +144,7 @@ XXVIII - MANOEL OTÁVIO SARAIVA, o terreno situado no bairro de Mãe Luiza, com 
 
 NORTE - Terreno Foreiro Municipal ............................................... c/ 31,00m SUL - Terreno Foreiro Municipal ............................................... c/ 31,00m LESTE - Terreno Foreiro Municipal .............................................. c/ 4,70m OESTE - Rua Guanabara ............................................................ c/ 4,70m
 
-XXIX - ODETE DE LIMA, o terreno situado no bairro de Mãe Luiza, com os seguintes
-
-limites e dimensões: Àrea 195,00m2
+XXIX - ODETE DE LIMA, o terreno situado no bairro de Mãe Luiza, com os seguintes limites e dimensões: Àrea 195,00m2
 
 NORTE - Terreno Foreiro Municipal ............................................... c/ 30,00m SUL - Terreno Foreiro Municipal ............................................... c/ 30,00m .. LESTE - Rua Augusto Alves ........................................................ c/ 6,20m OESTE - Terreno Foreiro Municipal ................................................ c/ 6,80m
 

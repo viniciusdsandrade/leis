@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/6558"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1995/6558/lei04626-95.pdf"
 sha256_fonte: "631ac32294c5b3c0fffe249827b9c9ee1a642b4e54db9f778483cce8f09baa1b"
-sha256_texto: "982e14c2d303ec8349a4414a4e051cb1e2c08488b706632834f13bb44b47f50a"
+sha256_texto: "5f5f984b8100e0494b36ef2968f221b1b4526fb30020d51e2f860a87179cc881"
 baixado_em: "2026-12-22"
 ---
 
@@ -90,9 +90,7 @@ Parágrafo Único - As despesas previstas no Plano de Saúde deverão ser direci
 
 I- programação de execução orçamentária, física e financeira dos projetos, planos e atividades.
 
-II - resultados alcançados quanto a execução e prestação de serviços de saúde e dos
-
-investimentos;
+II - resultados alcançados quanto a execução e prestação de serviços de saúde e dos investimentos;
 
 III - outros que permitam o controle de que trata o § 4º do artigo 33 da Lei nº 8.080, de 1990.
 

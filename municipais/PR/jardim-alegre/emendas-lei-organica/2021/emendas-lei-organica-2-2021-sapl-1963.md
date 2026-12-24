@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.jardimalegre.pr.leg.br/norma/1963"
 fonte_texto: "https://sapl.jardimalegre.pr.leg.br/media/sapl/public/normajuridica/2021/1963/emenda_a_lei_organica_no_02-2021_e_republicacao_por_incorrecao.pdf"
 sha256_fonte: "00e55336511dc3c79f3e46bd525c208569e1377e2feecceabb09e111dfc35737"
-sha256_texto: "19f366d9875e4770c1bcb7e8eb2c6715890ccb448efaff14e4d36fdf85958744"
+sha256_texto: "9e7aa8e6bd9c9d64d037dc9e0ac4fcceca096337e90950e4c1c496aa06fce13b"
 baixado_em: "2026-10-15"
 ---
 
@@ -21,9 +21,7 @@ CÂMARA MUNICIPAL DE JARDIM ALEGRE Rua Getúlio Vargas, a° 100, Jardim AlegrerP
 
 EMENDA À LEI ORGÂNICA N°0212021
 
-Acrescenta dispositivos á Lei Orgânica do Município de Jardim Alegre, Estado do Paraná
-
-O Plenário da Câmara Municipal de Jardim Alegre aprovou e eu, Sonia Aparecida De Campos De Souza, Presidente da Câmara, nos termos do parágrafo único do art. 53 da Lei Orgânica do Município, promulgo a seguinte Emenda à Lei Orgânica:
+Acrescenta dispositivos á Lei Orgânica do Município de Jardim Alegre, Estado do Paraná Republicado por incorreção O Plenário da Câmara Municipal de Jardim Alegre aprovou e eu, Sonia Aparecida De Campos De Souza, Presidente da Câmara, nos termos do parágrafo único do art. 53 da Lei Orgânica do Município, promulgo a seguinte Emenda à Lei Orgânica:
 
 **Art. 1°.** O art. 109 da Lei Orgânica do Municipio de Jardim Alegre passa a vigorar com as seguintes alterações:
 
@@ -33,9 +31,7 @@ O Plenário da Câmara Municipal de Jardim Alegre aprovou e eu, Sonia Aparecida 
 
 új CAMARA MUNICIPAL DE JARDIM ALEGRE zap) Rua Getúlio Vargas, n° 100, Jardim Alegre/PR, CEP: 86860000 Fone: (43) 3475-2590 grimmor C NPJ: 71,774,62810001-19 E-mail: cmja@cmjardimalegre.pr.gov.hr
 
-As transferóncias obrigatórias da União e do Estado para a execução da programação prevista no §11 deste artigo não integrará a base de cálculo da receita corrente líquida para fins de aplicação dos limites de despesa de
-
-Os restos a pagar provenientes das programações orçamentérias previstas no §11 poderão ser considerados paru fins de cumprimento da execução financeira até o limite de 98% (seis décimos por cento) da receita corrente liquida realizada no exercido anterior. Se for verificado que a reestimativa de receita e da despesa poderá resultar no não cumprimento da meta de resultado fiscal estabelecida na lei de diretrizes orçamentárias, os montantes previstos no §11 deste artigo poderão ser reduzidos em até a mesma proporção da limitação incidente sobre o conjunto das demais despesas discricionárias. Considera-se equitativa a execução das programações de caráter obrigatório que observe critérios objetivos e imparciais e que atenda de forma igualitária e impessoal ás emendas apresentadas, independentemente da autoria.
+As transferóncias obrigatórias da União e do Estado para a execução da programação prevista no §11 deste artigo não integrará a base de cálculo da receita corrente líquida para fins de aplicação dos limites de despesa de pessoal de que trata o caput do art. 169 da Constituição Federal de 1988. Os restos a pagar provenientes das programações orçamentérias previstas no §11 poderão ser considerados paru fins de cumprimento da execução financeira até o limite de 98% (seis décimos por cento) da receita corrente liquida realizada no exercido anterior. Se for verificado que a reestimativa de receita e da despesa poderá resultar no não cumprimento da meta de resultado fiscal estabelecida na lei de diretrizes orçamentárias, os montantes previstos no §11 deste artigo poderão ser reduzidos em até a mesma proporção da limitação incidente sobre o conjunto das demais despesas discricionárias. Considera-se equitativa a execução das programações de caráter obrigatório que observe critérios objetivos e imparciais e que atenda de forma igualitária e impessoal ás emendas apresentadas, independentemente da autoria.
 
 **Art. 2°.** Esta Emenda à Lei Orgânica entra em vigor na data de sua publicação.
 
@@ -69,7 +65,7 @@ O Plenário da Câmara Municipal de Jardim Alegre aprovou e eu, Sonia Aparecida 
 
 **§ 13.** Para fins de cumprimento do disposto no §11 deste artigo, os órgãos de execução deverão observar, nos termos da lei de diretrizes orçamentárias, cronograma para análise e verificação de eventuais impedimentos das programações e demais procedimentos necessários à viabilização da execução dos respectivos montantes.
 
-**§ 14.** As transferências obrigatórias da União e do Estado para a execução da programação prevista no §11 deste artigo não integrará a base de cálculo da receita corrente líquida para fins de aplicação dos limites de despesa de
+**§ 14.** As transferências obrigatórias da União e do Estado para a execução da programação prevista no §11 deste artigo não integrará a base de cálculo da receita corrente líquida para fins de aplicação dos limites de despesa de pessoal de que trata o caput do art. 169 da Constituição Federal de 1988.
 
 **§ 15.** Os restos a pagar provenientes das programações orçamentárias previstas no §11 poderão ser considerados para fins de cumprimento da execução financeira até o limite de 0,6% (seis décimos por cento) da receita corrente líquida realizada no exercício anterior.
 
@@ -82,4 +78,3 @@ O Plenário da Câmara Municipal de Jardim Alegre aprovou e eu, Sonia Aparecida 
 Edifício da Câmara Municipal de Jardim Alegre, Estado do Paraná, Plenário Vereador Geraldo Gonçalves, aos vinte e cinco dias do mês de agosto de dois mil e vinte e um (25/08/2021).
 
 SONIA APARECIDA DE CAMPOS DE SOUZA
-

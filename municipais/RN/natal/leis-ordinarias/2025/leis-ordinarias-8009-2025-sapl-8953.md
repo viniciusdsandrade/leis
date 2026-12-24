@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/8953"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2025/8953/lei_no_8.009_2025.pdf"
 sha256_fonte: "32e4e1520195995da2bd8b75cd88c5e01ec74e45ace5facce708dc57a5201522"
-sha256_texto: "09803852faf76a7155855397b01d1ea9753495ef10ddab202c4217573b68ac5e"
+sha256_texto: "01894ea98ae48cebd14aa76a83f427542a9d280ba331005f80ee1bcc823c3729"
 baixado_em: "2026-12-22"
 ---
 
@@ -214,9 +214,7 @@ Mesa Diretora da CMN para apreciação e deliberação, podendo ser determinada 
 
 I – efetuadas com aquisição de material permanente, ou seja, que a vida útil ultrapasse 02 (dois) anos;
 
-II – cujos documentos estejam rasurados, em especial os cupons fiscais emitidos por máquinas registradoras que não contenham todos os elementos que
-
-possam identificar a origem, natureza e descrição de despesa, com o nome e CPF do vereador ou servidor por ele indicado;
+II – cujos documentos estejam rasurados, em especial os cupons fiscais emitidos por máquinas registradoras que não contenham todos os elementos que possam identificar a origem, natureza e descrição de despesa, com o nome e CPF do vereador ou servidor por ele indicado;
 
 III – com obras, manutenção e reparos no gabinete;
 

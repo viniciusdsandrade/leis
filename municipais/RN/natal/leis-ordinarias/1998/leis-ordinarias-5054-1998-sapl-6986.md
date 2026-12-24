@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/6986"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1998/6986/lei05054-98.pdf"
 sha256_fonte: "217f2130873e8535dbe47ef91c7398a71ff088c36f993db86397bacefd772ad0"
-sha256_texto: "31a1856040adaffbfac8e307b81d53c7d07cec463754deb0ccec1f811b19a3e4"
+sha256_texto: "420930f2a76cd947cd04c2d145d38b49730d0727293bec1a9a4d8d62ee09c420"
 baixado_em: "2026-12-22"
 ---
 
@@ -44,9 +44,7 @@ Art. 6º- As denúncias dos clientes e usuários, serão apuradas pela Secretari
 
 § 2º- Serão aceitos os requerimentos elaborados pelos próprios clientes ou usuários, desde que apresentados em 02 (duas) vias e contendo as informações mencionadas no parágrafo anterior.
 
-Art. 7º- A agências e demais estabelecimentos bancários deverão fazer constar em local visível as
-
-disposições contidas nesta Lei, informando acerca do tempo razoável para permanência em fila e dos procedimentos para a efetivação da denúncia, em caso de irregularidade.
+Art. 7º- A agências e demais estabelecimentos bancários deverão fazer constar em local visível as disposições contidas nesta Lei, informando acerca do tempo razoável para permanência em fila e dos procedimentos para a efetivação da denúncia, em caso de irregularidade.
 
 Art. 8º- Esta Lei entra em vigor na data de sua publicação.
 

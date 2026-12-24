@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/7769"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2006/7769/lei05746-06.pdf"
 sha256_fonte: "21c520a44685460f05426452f9698355d166be885f7dea06d7f8f018d61f06e9"
-sha256_texto: "08441d254f67778af7b2d27e0b7d4ae3918d12cd9b0a843c4c5289ac4dc829bb"
+sha256_texto: "7e2e3f8619d43fa556c687ddc68a33ce09ae854aa07e00711ef6e9b02e34ade2"
 baixado_em: "2026-12-22"
 ---
 
@@ -194,9 +194,7 @@ VII - repasse financeiro correspondente ao valor do duodécimo no termo da Emend
 
 **Art. 11** - O Poder Legislativo e os órgãos que compõem o Poder Executivo remeterão à Secretaria Municipal de Planejamento, Orçamento e Finanças suas respectivas propostas orçamentárias, em data a ser fixada, para fins de ajustamento e consolidação, dentro do prazo legalmente estabelecido para o respectivo envio à Câmara Municipal.
 
-**§ 1º** - O Poder Executivo disponibilizará, à Câmara Municipal, até trinta dias antes do prazo final para encaminhamento de suas propostas orçamentárias, os estudos e as estimativas das Receitas para o exercício subseqüente, inclusive, da corrente líquida, e as respectivas memórias de cálculo na forma do que dispõe o § 3º do
-
-art. 12 da Lei Complementar nº 101, de 04 de maio de 2000 (Lei de Responsabilidade Fiscal).
+**§ 1º** - O Poder Executivo disponibilizará, à Câmara Municipal, até trinta dias antes do prazo final para encaminhamento de suas propostas orçamentárias, os estudos e as estimativas das Receitas para o exercício subseqüente, inclusive, da corrente líquida, e as respectivas memórias de cálculo na forma do que dispõe o § 3º do art. 12 da Lei Complementar nº 101, de 04 de maio de 2000 (Lei de Responsabilidade Fiscal).
 
 **§ 2º** - A elaboração do Projeto de Lei e a execução da Lei Orçamentária Anual, previstos neste artigo serão efetuados de modo descentralizado, no entanto sujeito ao cumprimento das técnicas e normas legais pertencente às áreas de orçamento, contabilidade, programação e administração financeira.
 
@@ -390,9 +388,7 @@ VI - adequar à legislação municipal à legislação complementar federal.
 
 **§ 3º** - As alterações decorrentes da abertura ou reabertura de créditos adicionais serão integradas ao Quadro de Detalhamento de Despesas por Decreto do Chefe do Executivo Municipal.
 
-**Art. 43** - Com vista ao cumprimento das metas fiscais, no prazo de 30 (trinta) dias a contar da data da publicação da Lei Orçamentária Anual para 2007, o Poder Executivo publicará Decreto da Programação Financeira, estabelecendo
-
-os limites mensais de despesas e desembolso financeiro por órgão e por categoria de despesa discriminados em anexos.
+**Art. 43** - Com vista ao cumprimento das metas fiscais, no prazo de 30 (trinta) dias a contar da data da publicação da Lei Orçamentária Anual para 2007, o Poder Executivo publicará Decreto da Programação Financeira, estabelecendo os limites mensais de despesas e desembolso financeiro por órgão e por categoria de despesa discriminados em anexos.
 
 **§ 1º** - O desembolso mensal estabelecido na Programação Financeira será determinado pela previsão de arrecadação da receita para 2007, que terá com base a média mensal da arrecadação nos anos de 2005 e 2006 e/ou outro condicionante de natureza econômico-financeiro que recomende sua reestimativa para valores inferiores ao previsto na Lei Orçamentária Anual.
 
@@ -452,9 +448,7 @@ Estes recursos são aportados no Fundo de Previdência Social do RPPS Natal e ap
 
 A avaliação atuarial do RPPS Natal foi procedida pela empresa GLOBALPREV Consultores Associados, contratada, devidamente, através de processo licitatório.
 
-As provisões matemáticas do RPPS Natal foram apuradas a partir da simulação do tratamento adotado junto a base cadastral oportunizada pelo Município; sabendo-se que tal base ainda possui diversas falhas, a citada empresa
-
-utilizou-se de premissas e hipóteses para operar a simulações, conforme parecer atuarial apresentado pelo atuário: Lourival Beneton MIBA:667.
+As provisões matemáticas do RPPS Natal foram apuradas a partir da simulação do tratamento adotado junto a base cadastral oportunizada pelo Município; sabendo-se que tal base ainda possui diversas falhas, a citada empresa utilizou-se de premissas e hipóteses para operar a simulações, conforme parecer atuarial apresentado pelo atuário: Lourival Beneton MIBA:667.
 
 As premissas e hipóteses utilizadas foram as seguintes.
 
@@ -470,9 +464,7 @@ ANEXO DE RISCOS FISCAIS
 
 **Art. 4°** § 3° -Lei Complementar n° 101, de 04 de maio de 2000.
 
-As ações ajuizadas contra o Município do Natal têm natureza principalmente civil ou trabalhista. As ações de natureza civis que redundam em pagamento de indenização, advêm da responsabilidade civil por danos decorrentes da má prestação de serviços públicos, tais como limpeza urbana, manutenção do sistema viário e esgotamento de
-
-águas pluviais. A maior quantidade de ações que podem desencadear o pagamento de despesas atinentes à remuneração dos serviços públicos municipais, decorrentes da reforma administrativa ocorrida em 1999. Destacam-se especialmente os seguintes assuntos: redução do teto remuneratório de 90 para 70% dos vencimentos do Chefe do Poder Executivo, o reconhecimento judicial de direito adquirido em hipótese de extinção de vantagens remuneratórias do pessoal do magistério, dentre outros. Ou seja, não apenas no âmbito trabalhista, onde há absorção das responsabilidades dos órgãos e entidades da Administração Direta, há, ainda, significativa parcela de divida existente face ao desrespeito a direitos dos servidores.
+As ações ajuizadas contra o Município do Natal têm natureza principalmente civil ou trabalhista. As ações de natureza civis que redundam em pagamento de indenização, advêm da responsabilidade civil por danos decorrentes da má prestação de serviços públicos, tais como limpeza urbana, manutenção do sistema viário e esgotamento de águas pluviais. A maior quantidade de ações que podem desencadear o pagamento de despesas atinentes à remuneração dos serviços públicos municipais, decorrentes da reforma administrativa ocorrida em 1999. Destacam-se especialmente os seguintes assuntos: redução do teto remuneratório de 90 para 70% dos vencimentos do Chefe do Poder Executivo, o reconhecimento judicial de direito adquirido em hipótese de extinção de vantagens remuneratórias do pessoal do magistério, dentre outros. Ou seja, não apenas no âmbito trabalhista, onde há absorção das responsabilidades dos órgãos e entidades da Administração Direta, há, ainda, significativa parcela de divida existente face ao desrespeito a direitos dos servidores.
 
 No âmbito fiscal encontram-se ajuizadas ações proposta por diversos contribuintes, objetivando eximir-se do pagamento da taxa de limpeza urbana, em virtude da recomendação do Ministério Público para que o Município do Natal deixasse de recolher o aludido tributo, entendida como inconstitucional. Entretanto o Município tem sustentado a constitucionalidade da aludida cobrança, inexistindo posicionamento judicial definitivo sobre a matéria. O risco, em verdade, não decorre do pagamento de significativas indenizações, mas da impossibilidade de cobrança do tributo.
 

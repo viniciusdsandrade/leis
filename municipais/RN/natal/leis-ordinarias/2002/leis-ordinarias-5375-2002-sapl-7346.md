@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/7346"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2002/7346/lei05375-02.pdf"
 sha256_fonte: "5fdffada3a1762abc7fe1b70bba084f74f3795a43ddcc455e3ad732968942091"
-sha256_texto: "bbb2e6695d6ebd33c4f56d34fff01264d25ba84b065143c5fa17b8102efca42a"
+sha256_texto: "f3b87b8016b0eaf4cda140103d2d49372441bf8bdcf67b386eeec7da55fe61a7"
 baixado_em: "2026-12-22"
 ---
 
@@ -120,9 +120,7 @@ IX - recursos destinados a investimentos por poder e órgão;
 
 X - programação referente a manutenção e ao desenvolvimento do ensino (art. 212, da Constituição Federal e art. 158 da Lei Orgânica do Município);
 
-XI - programa de trabalho dos orçamentos fiscal e da seguridade social, por funções, subfunções,
-
-programas e agrupamentos de despesas;
+XI - programa de trabalho dos orçamentos fiscal e da seguridade social, por funções, subfunções, programas e agrupamentos de despesas;
 
 XII - demonstrativo dos projetos/atividades por órgão e unidade;
 
@@ -344,9 +342,7 @@ Parágrafo Único - As alterações decorrentes da abertura ou reabertura de cr�
 
 **Art. 37** - Os recursos destinados a contratação de Serviços de Terceiros de modo direto ou indireto, obedecerão o art. 22 da Lei Orgânica do Município.
 
-**Art. 38** - Fica a Secretaria Municipal de Administração, Recursos Humanos e Finanças - SEMAF, através
-
-do seu titular autorizado a estabelecer normas complementares ao processo de elaboração e execução orçamentária.
+**Art. 38** - Fica a Secretaria Municipal de Administração, Recursos Humanos e Finanças - SEMAF, através do seu titular autorizado a estabelecer normas complementares ao processo de elaboração e execução orçamentária.
 
 **Art. 39** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 

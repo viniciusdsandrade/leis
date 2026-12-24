@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/7679"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2005/7679/lei05668-05.pdf"
 sha256_fonte: "3955ca4acfcb9cb46be0c05ec6d68f531f8f534a6bf70c1edd827a6e5fc7c62f"
-sha256_texto: "ee814a9c6ebff6ac2671200f240029e9a2ff3e660920b41b71f57235c1b4630d"
+sha256_texto: "783752e097e83673d18349d16048af7d39eb2d65e7caa44c640060bf4213361d"
 baixado_em: "2026-12-22"
 ---
 
@@ -56,9 +56,7 @@ Parágrafo Único - Fica o Executivo Municipal autorizado a firmar parcerias com
 
 **Art. 5°** - Os jovens na faixa etária dos 16 aos 17 anos, receberão treinamento profissional e o "Centro de Amparo as Crianças de Rua" os ajudaram a encontrar um emprego ou estágio em empresas que estabeleceram convênios para o cumprimento desta Lei.
 
-**Art. 6°** - No caso de crianças menores, busca-se um modo de contribuir com as despesas da família, realizando seu
-
-cadastro nos projetos de incentivo a menores já existente.
+**Art. 6°** - No caso de crianças menores, busca-se um modo de contribuir com as despesas da família, realizando seu cadastro nos projetos de incentivo a menores já existente.
 
 **Art. 7°** - O Executivo Municipal regulamentará esta Lei no prazo de sessenta dias a contar da data de sua publicação.
 

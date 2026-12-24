@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/8559"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2014/8559/lei06514-15.pdf"
 sha256_fonte: "a4191a178f904443931c63e0acda50b8560826419fa30babd082390692f1c7fe"
-sha256_texto: "67220698bc923d69b9cac10ea271aed5f9e4ccbb035f5046202b16bd5b5781c1"
+sha256_texto: "fdf0c9ffaaf0e8d98e17e50dc2a8c3bdd0c9c1999fe6509a2ee79f6ca594d5b4"
 baixado_em: "2026-12-22"
 ---
 
@@ -112,9 +112,7 @@ I - realizar Operações de Crédito por Antecipação de Receita até o limite 
 
 II - contratar Operações de Crédito até o valor de R$ 1.006.000,00 (hum milhão e seis mil reais), podendo oferecer como garantia receitas previstas nesta Lei observadas às disposições do Banco Central do Brasil e do Senado Federal.
 
-III - adotar as medidas legais que assegurem às contrapartidas necessárias, no âmbito do Orçamento Fiscal, nos termos do inciso II do Art. 7º, deste diploma legal, respeitadas as
-
-prescrições constitucionais e os termos da LRF pertencentes à matéria, destinadas às obras de mobilidade urbana, e que atendam:
+III - adotar as medidas legais que assegurem às contrapartidas necessárias, no âmbito do Orçamento Fiscal, nos termos do inciso II do Art. 7º, deste diploma legal, respeitadas as prescrições constitucionais e os termos da LRF pertencentes à matéria, destinadas às obras de mobilidade urbana, e que atendam:
 
 a) os termos dos Artigos 3º e 4º desta Lei;
 

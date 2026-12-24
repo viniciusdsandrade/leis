@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/1369"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2023/1369/lei_ordinaria_no_7557_2023.pdf"
 sha256_fonte: "28868a64c33115a5c9b05e9fe4a7c383a91255725f6e3594b0fdf4842b9481bd"
-sha256_texto: "d45b9518ed9f773738abb09fb96f101010e99b9c472041db9451231aadf6418f"
+sha256_texto: "42eaf04723f68fc21608dccb08d02aa85b1510d33fbe8e97bd6ed125c6f58e65"
 baixado_em: "2026-12-22"
 ---
 
@@ -34,9 +34,7 @@ I - as empresas que aderirem ao programa poderão obter do Executivo incentivos 
 
 II - não poderão ser cobrados valores de inscrição, salvo material didático para aplicação do conteúdo, desde que seja um valor irrisório.
 
-§ 2ºOs órgãos do Legislativo, Executivo ou demais pessoas jurídicas de direito público que disponibilizarem em seus departamentos: rádios; apresentações musicais; e afins, deverão disponibilizar espaço aos aprendizes de no mínimo uma
-
-hora diária, a critério do órgão.
+§ 2ºOs órgãos do Legislativo, Executivo ou demais pessoas jurídicas de direito público que disponibilizarem em seus departamentos: rádios; apresentações musicais; e afins, deverão disponibilizar espaço aos aprendizes de no mínimo uma hora diária, a critério do órgão.
 
 **§ 3º** Os concluintes dos cursos de músico, terão seis meses disponíveis para realizar seu estágio, pós conclusão do curso.
 
@@ -84,9 +82,7 @@ g) bateria; entre outros.
 
 X - produção executiva de eventos musicais.
 
-**Art. 5º** O período de conclusão de cada curso será estipulado por seus
-
-idealizadores de acordo com grade horária de cada disciplina curricular.
+**Art. 5º** O período de conclusão de cada curso será estipulado por seus idealizadores de acordo com grade horária de cada disciplina curricular.
 
 **Art. 6º** As despesas decorrentes da presente lei correrão por conta de dotações orçamentárias suplementares próprias se necessário.
 

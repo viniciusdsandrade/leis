@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/9329"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2026/9329/lei_no_8.153_2026.pdf"
 sha256_fonte: "17b7bd44951c31ec5c4a4a7382500e4faf6ae55b1fafb7244630ccadc85abd30"
-sha256_texto: "0c7b4700fd5518c88feecf85d6c5f5ea45f3b7a853feaa60261c063529ed9351"
+sha256_texto: "89ca4bdfe416d32f778f793d2e89f3d607a352ab84938808bcd07198e6bb0a49"
 baixado_em: "2026-12-22"
 ---
 
@@ -86,9 +86,7 @@ a) serviço público de limpeza urbana: serviço que provê o asseio dos espaço
 
 b) serviço público de manejo de resíduos sólidos urbanos: serviço que contribui para o asseio público, por meio do manejo adequado dos resíduos sólidos urbanos gerados por usuários específicos, constituído pelas atividades de coleta, transbordo, transporte, triagem para fins de reutilização ou reciclagem, tratamento e destinação final.
 
-IV – mudanças climáticas e controle de poluição atmosférica: constituído pelas atividades e pela disponibilização e manutenção de infraestruturas e instalações operacionais necessárias a gestão e controle da qualidade do ar fiscalizando as emissões de gases de efeito estufa e materias particulados, incluindo os formaldeídos, na baixa troposfera relacionando os
-
-resultados de fiscalização com a saúde pública no Município de Natal/RN, no combate aos eventos extremos e ao manejo inadequado de resíduos e tratamento de efluentes;
+IV – mudanças climáticas e controle de poluição atmosférica: constituído pelas atividades e pela disponibilização e manutenção de infraestruturas e instalações operacionais necessárias a gestão e controle da qualidade do ar fiscalizando as emissões de gases de efeito estufa e materias particulados, incluindo os formaldeídos, na baixa troposfera relacionando os resultados de fiscalização com a saúde pública no Município de Natal/RN, no combate aos eventos extremos e ao manejo inadequado de resíduos e tratamento de efluentes;
 
 V – drenagem e manejo das águas pluviais urbanas: constituídos pelas atividades, pela infraestrutura e pelas instalações operacionais de drenagem de águas pluviais, transporte, detenção ou retenção para o amortecimento de vazões de cheias, tratamento e disposição final das águas pluviais drenadas, contempladas a limpeza e a fiscalização preventiva das redes definindo-se, ainda, em:
 

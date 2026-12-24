@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/4676"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1980/4676/lei02771-80.pdf"
 sha256_fonte: "ad8ef675bcdd507687b4f3e0ac22b9195d9b8d34aedf965bda24c5870717230b"
-sha256_texto: "df23637e9fef10389701f37085876b2ed8d6ea519232ad163fb92470b4ba94a5"
+sha256_texto: "78141a92bbba1578a392fdc9fef9a337b9b845421479a49c5eb93794676fd7f3"
 baixado_em: "2026-12-22"
 ---
 
@@ -74,9 +74,7 @@ Norte - Terreno Foreiro Municipal ..............................................
 
 Norte - Terreno Foreiro Municipal ............................................... c/ 12,15m S u l - Terreno Foreiro Municipal............................................... c/ 12,55m Leste - Rua São Francisco ...........................................................c/ 5,90m Oeste - Terreno Foreiro Municipal ............................................... c/ 6,10m
 
-12. ANDREA SOARES DO NASCIMENTO, o terreno situado no bairro de Santos Reis com os
-
-seguintes limites e dimensões:
+12. ANDREA SOARES DO NASCIMENTO, o terreno situado no bairro de Santos Reis com os seguintes limites e dimensões:
 
 Norte - Beco Existente ....................... c/ 11,00m S u l - Terreno Foreiro Municipal ..................... c/ 11,00m Leste - Rua São Francisco .................................. c/ 6,10m Oeste - Beco Existente ........................................ c/ 6,50m
 
@@ -104,9 +102,7 @@ Norte - Terreno Foreiro Municipal ....................................... c/ 14,
 
 Norte - Terreno Foreiro Municipal ....................................... c/ 11,00m S u l - Terreno Foreiro Municipal ....................................... c/ 11,70m Leste - Terreno Foreiro Municipal ........................................ c/ 2,40m Oeste - Rua Vietnã ................................................................ c/ 2,40m
 
-19 -HELENA PEREIRA DA SILVA, o terreno situado no bairro de Santos Reis, com os seguintes limites e
-
-dimensões:
+19 -HELENA PEREIRA DA SILVA, o terreno situado no bairro de Santos Reis, com os seguintes limites e dimensões:
 
 Norte - Terreno Foreiro Municipal ....................................... c/ 13,10m S u l - Terreno Foreiro Municipal ....................................... c/ 13,10m Leste - Travessa Bom Jesus .................................................. c/ 7,30m Oeste - Terreno Foreiro Municipal ...................................... c/ 7,10m
 

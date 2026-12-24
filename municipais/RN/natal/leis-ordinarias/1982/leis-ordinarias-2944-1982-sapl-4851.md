@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/4851"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1982/4851/lei02944-82.pdf"
 sha256_fonte: "166587d0a2d69809d41a2805d5b282a7f8cbbbb4b8ded786147456cf9e7389be"
-sha256_texto: "d516bd416d540ce64146f8c14459629993584bece96efa4adcb0a7ba0cd83f6a"
+sha256_texto: "5dff92f29413cd96c919d9e74c41826b18289eb2cf49895bbe2cbc2d41e8cd17"
 baixado_em: "2026-12-22"
 ---
 
@@ -148,9 +148,7 @@ XXVIII - VALDEMIR SALES DO NASCIMENTO, o terreno situado no bairro de Mae Luiza,
 
 NORTE - Terreno Foreiro Municipal..........c/ 21,00m SUL - Terreno Foreiro Municipal..........c/ 21,00m LESTE - Rua Joao XXIII.....................c/ 5,50m OESTE - Terreno Foreiro Municipal..........c/ 6,20m
 
-XXIX - CICERO FERREIRA DE LIMA, o terreno situado no bairro de Mae Luiza, com os seguintes limites
-
-e dimensoes: Area 179,80m2.
+XXIX - CICERO FERREIRA DE LIMA, o terreno situado no bairro de Mae Luiza, com os seguintes limites e dimensoes: Area 179,80m2.
 
 NORTE - Terreno Foreiro Municipal..........c/ 31,00m SUL - Terreno Foreiro Municipal..........c/ 31,00m LESTE - Rua Joao XXIII.....................c/ 5,80m OESTE - Terreno Foreiro Municipal..........c/ 5,80m
 

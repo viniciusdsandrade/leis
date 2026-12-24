@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/1611"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2024/1611/lei_no_7.640_2024.pdf"
 sha256_fonte: "051fa16b3ace985600f67422483224a3324819e47a7b6e2cf1c89e9de7f59b11"
-sha256_texto: "bac68dcef36f493f60ea83043ed84aa51a7173b5e451865d01be96dc1abecaa9"
+sha256_texto: "eae1182bff205401fe1c92f0105acb5a4b88f53ce087fb9eed71bb5b4139fe35"
 baixado_em: "2026-12-22"
 ---
 
@@ -70,9 +70,7 @@ II - croqui contendo a planta descritiva dos imóveis limítrofes, incluindo o o
 
 #### CAPÍTULO V DO DOCUMENTO
 
-**Art. 8º** Após cumprimento do previsto nesta Lei, com o respectivo pagamento por meio de DAM, emitido pela Secretaria Municipal de Tributação - SEMUT, será expedida pela Secretaria Municipal do Meio Ambiente e Urbanismo - SEMURB, no prazo de 30 dias, nova certidão de limites municipais, que poderá ser averbada junto à
-
-matrícula do imóvel privado, acrescentando-se, por consequência, a área objeto da detenção.
+**Art. 8º** Após cumprimento do previsto nesta Lei, com o respectivo pagamento por meio de DAM, emitido pela Secretaria Municipal de Tributação - SEMUT, será expedida pela Secretaria Municipal do Meio Ambiente e Urbanismo - SEMURB, no prazo de 30 dias, nova certidão de limites municipais, que poderá ser averbada junto à matrícula do imóvel privado, acrescentando-se, por consequência, a área objeto da detenção.
 
 **§ 1º** Os coeficientes de aproveitamento que incidem sobre os terrenos serão somados, na proporção de cada zona e área de lote, para efeito de cálculo das áreas máximas de construção.
 

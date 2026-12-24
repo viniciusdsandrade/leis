@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/8029"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2009/8029/lei05986-09.pdf"
 sha256_fonte: "32f1df24cf2cb74ad83cb341502235d7956067455a7c165cb5470eba60414704"
-sha256_texto: "f81489c82c22b46ff797053d038460639911dc0d0cac723f0a78061311b3e921"
+sha256_texto: "91ebfbbde1877a7819a4cbf06974baf93b55d20a2b57aa28cbdee86c4b36ee13"
 baixado_em: "2026-12-22"
 ---
 
@@ -56,9 +56,7 @@ X - relacionar o papel do torcedor na conservação do meio ambiente.
 
 **Art. 3º** - Fica o órgão municipal competente autorizado a celebrar convênios com a iniciativa privada e instituições não governamentais para promover eventos e a divulgação da Semana Municipal Contra a Violência nos Estádios.
 
-Parágrafo Único - A Secretaria Municipal de Educação poderá promover, na forma do caput deste artigo, programas específicos destinados aos alunos da rede municipal de ensino para estimular a
-
-convivência pacífica nos ambientes esportivos.
+Parágrafo Único - A Secretaria Municipal de Educação poderá promover, na forma do caput deste artigo, programas específicos destinados aos alunos da rede municipal de ensino para estimular a convivência pacífica nos ambientes esportivos.
 
 **Art. 4º** - As despesas decorrentes com a execução da presente Lei correrão por conta das dotações orçamentárias próprias, consignadas no Orçamento Municipal.
 

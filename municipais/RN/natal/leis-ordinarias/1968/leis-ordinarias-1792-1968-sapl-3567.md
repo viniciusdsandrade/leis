@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/3567"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1968/3567/lei01792-68.pdf"
 sha256_fonte: "15c95f13dacdf299a19fe0b57dfe054128c35ed49ff12e847fd0d65e0935991e"
-sha256_texto: "20be31d067d93ab8a189cd680b4e311f6824de774cbf9d4460d61d39a6b28b6a"
+sha256_texto: "add20e2fd75895d37e9e19db749ff160bb09b9264386d12c44d96c712973e093"
 baixado_em: "2026-12-22"
 ---
 
@@ -40,9 +40,7 @@ dívida a Terceiros.....................NCR$ 32.484,23
 
 **Art. 2o** - Constitui recurso para fazer face a despesa de que trata o artigo anterior, a anulação da importância de NCr$ 32.484,23 (Trinta tres centavos), nas verbas abaixo enumeradas:
 
-1.4 - SECRETARIA MUNICIPAL DE FINANCAS 1.4.1 - Gabinete 4.0.0.0 - Despesas de Custeio 4.1.3.0 - Material Permanente 4.1.3.1 - Livros e Públicações tecnicas, material bibliografico, filmes,
-
-discos.............................500,00
+1.4 - SECRETARIA MUNICIPAL DE FINANCAS 1.4.1 - Gabinete 4.0.0.0 - Despesas de Custeio 4.1.3.0 - Material Permanente 4.1.3.1 - Livros e Públicações tecnicas, material bibliografico, filmes, discos.............................500,00
 
 4.1.3.2 - Mobiliario em Geral........1.460,00 4.1.3.3 - máquinas e Equipamentos Escritorio......1.000,00 1.4.2 - DEPARTAMENTO DE RENDAS
 

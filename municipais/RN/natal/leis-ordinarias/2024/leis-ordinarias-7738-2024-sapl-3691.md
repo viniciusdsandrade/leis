@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/3691"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2024/3691/lei_no_7.738_2024.pdf"
 sha256_fonte: "901ac4e1c8262e486b8451a2b7930fc750d88fe4d944554c0d958d109eee7071"
-sha256_texto: "cceb53c11b5db121e204b46e1b7a8150c3b28e746700624b89f212cabd0bac0f"
+sha256_texto: "c8a596d7c4f472b7294f79862f33778d9484b8dd16f98f55e2f6adf882fb042c"
 baixado_em: "2026-12-22"
 ---
 
@@ -68,9 +68,7 @@ XII – as disposições finais.
 
 **§ 3º** O princípio da transparência implica – além da observância aos princípios constitucionais da legalidade, publicidade, eficiência e moralidade – na utilização de todos os meios disponíveis para garantir o efetivo acesso dos munícipes às informações relativas ao orçamento, dando prioridade a campanhas publicitárias em mídias escritas e audiovisuais em tempo hábil.
 
-**§ 4º** Os princípios da economicidade e da eficiência orçamentária implicam salvaguardar o equilíbrio orçamentário na execução do Orçamento Geral do Município, observando a receita real (ou efetivamente realizada) para atender às despesas ordinárias, objetivando sempre garantir o equilíbrio financeiro antes de promover os dispêndios necessários e ainda reduzindo os gastos públicos quando
-
-imprescindíveis a este desiderato, nos termos do art. 66 da Lei Nacional nº 4.320/1964 e do art. 4º da Lei Complementar Nacional nº 101/2000.
+**§ 4º** Os princípios da economicidade e da eficiência orçamentária implicam salvaguardar o equilíbrio orçamentário na execução do Orçamento Geral do Município, observando a receita real (ou efetivamente realizada) para atender às despesas ordinárias, objetivando sempre garantir o equilíbrio financeiro antes de promover os dispêndios necessários e ainda reduzindo os gastos públicos quando imprescindíveis a este desiderato, nos termos do art. 66 da Lei Nacional nº 4.320/1964 e do art. 4º da Lei Complementar Nacional nº 101/2000.
 
 **§ 5º** O princípio da sustentabilidade ambiental e urbanística implica a gestação racional dos recursos orçamentários e naturais, protegendo o meio ambiente ecologicamente equilibrado, bem de uso comum do povo e essencial à sadia qualidade de vida das presentes e futuras gerações, enfrentando as mudanças climáticas e a crise climática, além de garantir a função social da cidade, com acesso facilitado aos bens, serviços, equipamentos e espaços públicos, ao sistema de transporte público coletivo e de mobilidade intermodal, ao saneamento básico e às políticas de habitação de interesse social, o respeito ao Plano Diretor vigente e às respectivas leis ordinárias municipais que regulamentem o referido Plano Diretor.
 
@@ -282,9 +280,7 @@ XXXII – VETADO
 
 Parágrafo Único. Nas alocações de recursos mencionados no caput deste artigo, deverão ser levadas em consideração as estratégias de governo com relação à reconstituição e manutenção do equilíbrio financeiro e orçamentário do Município durante o ano de 2025.
 
-**Art. 15.** O Poder Legislativo e os órgãos que compõem o Poder Executivo remeterão à Secretaria Municipal de Administração, suas respectivas propostas orçamentárias em data a ser fixada, para fins de ajustamento e consolidação dentro do prazo legalmente estabelecido, com vistas ao subsequente encaminhamento,
-
-oportunamente, do Projeto de Lei Orçamentária Anual do Município para o exercício de 2025 à Câmara Municipal do Natal.
+**Art. 15.** O Poder Legislativo e os órgãos que compõem o Poder Executivo remeterão à Secretaria Municipal de Administração, suas respectivas propostas orçamentárias em data a ser fixada, para fins de ajustamento e consolidação dentro do prazo legalmente estabelecido, com vistas ao subsequente encaminhamento, oportunamente, do Projeto de Lei Orçamentária Anual do Município para o exercício de 2025 à Câmara Municipal do Natal.
 
 **§ 1º** O Poder Executivo disponibilizará à Câmara Municipal do Natal por meio eletrônico e fará publicar no Diário Oficial do Município, até trinta dias antes do prazo final para encaminhamento de suas propostas orçamentárias, os estudos e as estimativas das Receitas para o exercício subsequente, inclusive da receita corrente líquida e as respectivas memórias de cálculo na forma do que dispõe o § 3º do art. 12 da Lei Complementar Nacional nº 101, de 04 de maio de 2000 (Lei de Responsabilidade Fiscal – LRF).
 
@@ -328,9 +324,7 @@ b) e que não tenham sua viabilidade técnica, econômica e financeira previamen
 
 III – nenhum investimento cuja execução ultrapasse um exercício financeiro poderá ser iniciado sem prévia inclusão no Plano Plurianual – PPA vigente.
 
-**Art. 24.** As receitas diretamente arrecadadas por órgãos, fundos e fundações instituídas e mantidas pelo Poder Público, bem como das empresas públicas, somente poderão ser programadas para cobrir despesas com investimentos se
-
-atenderem, prioritária e integralmente, suas necessidades de custeio administrativo e operacional, incluindo pessoal e encargos sociais, além do pagamento de juros, encargos e amortização de dívidas, contrapartida de convênios e operações de crédito.
+**Art. 24.** As receitas diretamente arrecadadas por órgãos, fundos e fundações instituídas e mantidas pelo Poder Público, bem como das empresas públicas, somente poderão ser programadas para cobrir despesas com investimentos se atenderem, prioritária e integralmente, suas necessidades de custeio administrativo e operacional, incluindo pessoal e encargos sociais, além do pagamento de juros, encargos e amortização de dívidas, contrapartida de convênios e operações de crédito.
 
 **§ 1º** Terão prioridade no atendimento das despesas com investimento de que tratam o caput deste artigo, as contrapartidas de convênios.
 
@@ -490,9 +484,7 @@ Parágrafo Único. Para fixação das despesas com serviços da dívida, devem s
 
 #### CAPÍTULO X DAS DISPOSIÇÕES RELATIVAS AOS PRECATÓRIOS JUDICIÁRIOS
 
-**Art. 46.** As despesas com pagamentos de precatórios judiciários e requisições judiciais de pequeno valor da administração direta e indireta correrão à conta de dotações consignadas no orçamento com esta finalidade, obedecendo ao que determina o art. 100 da Constituição Federal e demais normas legais e constitucionais em vigor, além das determinações, resoluções, portarias e provimentos prescritos pelo Conselho Nacional de Justiça e pelo Tribunal de Justiça
-
-do Rio Grande do Norte, consoante o art. 107-A do Ato das Disposições Constitucionais Transitórias.
+**Art. 46.** As despesas com pagamentos de precatórios judiciários e requisições judiciais de pequeno valor da administração direta e indireta correrão à conta de dotações consignadas no orçamento com esta finalidade, obedecendo ao que determina o art. 100 da Constituição Federal e demais normas legais e constitucionais em vigor, além das determinações, resoluções, portarias e provimentos prescritos pelo Conselho Nacional de Justiça e pelo Tribunal de Justiça do Rio Grande do Norte, consoante o art. 107-A do Ato das Disposições Constitucionais Transitórias.
 
 **§ 1º** VETADO
 
@@ -554,9 +546,7 @@ VII – VETADO
 
 **Art. 50.** O Poder Executivo disponibilizará, por meios eletrônicos, as programações contidas no Plano Plurianual – PPA, na Lei das Diretrizes Orçamentárias – LDO e na Lei Orçamentária Anual – LOA, bem como as prestações de contas consolidadas anualmente, apuradas no respectivo Balanço Geral do Município e os Relatórios Resumidos de Execução Orçamentária (RREO) e de Gestão Fiscal (RGF).
 
-**Art. 51.** No prazo de 30 (trinta) dias após a publicação da Lei Orçamentária Anual, o Poder Executivo divulgará o Quadro de Detalhamento de Despesas – QDD para o exercício de 2025 por unidade orçamentária, especificando para cada
-
-categoria de programação, a natureza de despesa por categoria econômica, grupo de despesa, modalidade de aplicação, elemento de despesa e fonte de recursos.
+**Art. 51.** No prazo de 30 (trinta) dias após a publicação da Lei Orçamentária Anual, o Poder Executivo divulgará o Quadro de Detalhamento de Despesas – QDD para o exercício de 2025 por unidade orçamentária, especificando para cada categoria de programação, a natureza de despesa por categoria econômica, grupo de despesa, modalidade de aplicação, elemento de despesa e fonte de recursos.
 
 **§ 1º** As alterações decorrentes da abertura ou reabertura de créditos adicionais serão integradas ao Quadro de Detalhamento de Despesas por Decreto do Chefe do Executivo Municipal.
 

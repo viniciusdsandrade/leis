@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/5801"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1989/5801/lei03882-89.pdf"
 sha256_fonte: "27f224e278bd503f9dc915608698e35b3487c610ba92d89bc5b5add75e2c63c0"
-sha256_texto: "5670da8894d0ad95eecdc54d36a7a69a3cd97575e9816a1df04e9dc4bd2a6d90"
+sha256_texto: "64d3cc35a94e2f9ee55e198ffd778d22867cd034ccbd22dd850d3f789f26a5df"
 baixado_em: "2026-12-22"
 numero_no_cadastro: "3881"
 observacao_numero: "Número da epígrafe e do nome do arquivo no SAPL; a ficha traz 3881. A ementa da ficha é a de outra lei."
@@ -109,9 +109,7 @@ VI- suspensão e/ou cancelamento da inscrição de contribuinte.
 
 **§ 1º** - A aplicação de penalidade de qualquer natureza, inclusive por inobservância de obrigação tributaria acessória, em caso algum dispensa o pagamento do tributo, dos juros, da atualização monetária, e da reparação do dano resultante da infração, na forma da legislação aplicável.
 
-**§ 2º** - A responsabilidade e excluída pela denuncia espontânea da infração, acompanhada, se for o caso, do
-
-pagamento do tributo devido e dos acréscimos cabíveis, ou o deposito da importância arbitrada pela autoridade administrativa, quando o montante do tributo dependa de apuração.
+**§ 2º** - A responsabilidade e excluída pela denuncia espontânea da infração, acompanhada, se for o caso, do pagamento do tributo devido e dos acréscimos cabíveis, ou o deposito da importância arbitrada pela autoridade administrativa, quando o montante do tributo dependa de apuração.
 
 **§ 3º** - Não se considera espontânea a denuncia apresentada após o inicio de qualquer procedimento fiscal administrativo relacionado com a infração.
 
@@ -781,9 +779,7 @@ I- os construtores, empreiteiros principais e administradores de obras hidráuli
 
 II- os administradores de obras pelo imposto relativo a mão de obra, inclusive de subempreitadas, ainda que o pagamento dos serviços seja feito diretamente pelo dono da obra ou contratante;
 
-III- os construtores e empreiteiros principais de obras de construção civil pelo imposto devido por
-
-subempreiteiros não estabelecidos no Município e empresas não localizadas pela Fazenda Municipal;
+III- os construtores e empreiteiros principais de obras de construção civil pelo imposto devido por subempreiteiros não estabelecidos no Município e empresas não localizadas pela Fazenda Municipal;
 
 IV- os titulares de direitos sobre prédio ou os contratantes de obras e serviços se não identificados os construtores ou os empreiteiros de construção, reforma, reparação ou acréscimos desses bens, pelo imposto devido pelos construtores ou empreiteiros;
 
@@ -835,9 +831,7 @@ V - a quaisquer outras condições.
 
 I- pela repartição fiscal, mediante estimativa dos elementos conhecidos ou apurados;
 
-II- pela aplicação do preço indireto, estimado em função do proveito, utilização ou colocação do objeto da
-
-prestação do serviço.
+II- pela aplicação do preço indireto, estimado em função do proveito, utilização ou colocação do objeto da prestação do serviço.
 
 **§ 4º** - O preço de determinados tipos de serviços pode ser fixado pela autoridade fiscal, em pauta que reflita o preço corrente na praça.
 
@@ -979,9 +973,7 @@ e) publicidade e propaganda;
 
 f) diversões publicas.
 
-VI- que prestem serviços profissionais de médicos, analistas clínicos, dentistas, veterinários, advogados,
-
-economistas, geólogos, administradores de empresas, despachantes, contadores, engenheiros, arquitetos, urbanistas e outros serviços que lhe sejam assemelhados.
+VI- que prestem serviços profissionais de médicos, analistas clínicos, dentistas, veterinários, advogados, economistas, geólogos, administradores de empresas, despachantes, contadores, engenheiros, arquitetos, urbanistas e outros serviços que lhe sejam assemelhados.
 
 Art. 85- Perde definitivamente a isenção concedida a microempresa que:
 
@@ -1095,9 +1087,7 @@ I- de cinqüenta por cento (50%) sobre o imposto devido pela falta de pagamento 
 
 II- de oitenta por cento (80%) do imposto devido quando houver erro na determinação da base de calculo ou identificação da alíquota aplicável; pela falta de recolhimento de tributo por suposta isenção ou imunidade; quando não realizada retenção obrigatória e quando os documentos fiscais que consignem operação sujeita ao imposto não forem escriturados nos livros próprios;
 
-III- de cem por cento (100%) do imposto devido quando não houver emissão de competente documento
-
-fiscal, mesmo para operações isentas e quando os valores forem apurados por arbitramento;
+III- de cem por cento (100%) do imposto devido quando não houver emissão de competente documento fiscal, mesmo para operações isentas e quando os valores forem apurados por arbitramento;
 
 IV- de duzentos por cento (200%) do valor do tributo devido para o imposto retido na fonte e não recolhido; para o contribuinte que exercer atividade sem inscrição no CAM ou quando ficar caracterizado crime de sonegação fiscal nos termos aplicável;
 
@@ -1225,9 +1215,7 @@ III- exercer atividade de maneira a contrariar o interesse publico no que diz re
 
 CAPITULO III Da Taxa de Limpeza Publica
 
-Art. 103- A Taxa de Limpeza Publica - TLP tem como fator gerador a prestação dos serviços municipais de
-
-coleta e remoção de lixo.
+Art. 103- A Taxa de Limpeza Publica - TLP tem como fator gerador a prestação dos serviços municipais de coleta e remoção de lixo.
 
 Art. 104- A Taxa e calculada com base na UFR, de acordo com as seguintes fórmulas:
 
@@ -1391,9 +1379,7 @@ Titulo V Dos Preços Públicos
 
 Art. 124- Os Preços Públicos-PP são cobrados pelos serviços de qualquer natureza prestados pelo Município, pelo uso de bens públicos e pelo fornecimento de utilidades produzidas ou não por ele, e não especificamente incluídas neste Código como taxas, e pela transferencia do domínio útil de imóveis.
 
-Art. 125- Quando não for possível a obtenção do custo unitário para fixação do preço, consideram-se o
-
-custo total do serviço verificado no ultimo exercício, a flutuação nos preços de aquisição dos fatores de produção do serviço e o volume de serviços prestados e a prestar.
+Art. 125- Quando não for possível a obtenção do custo unitário para fixação do preço, consideram-se o custo total do serviço verificado no ultimo exercício, a flutuação nos preços de aquisição dos fatores de produção do serviço e o volume de serviços prestados e a prestar.
 
 § 1º- O volume do serviço e medido, conforme o caso, pelo numero de utilidades produzidas ou fornecidas, pela media de usuários atendidos e por outros elementos pelos quais se possa apura-lo.
 

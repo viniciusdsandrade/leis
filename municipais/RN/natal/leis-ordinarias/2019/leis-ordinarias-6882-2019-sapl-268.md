@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/268"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2019/268/lei_6882.19.pdf"
 sha256_fonte: "82d37a444a06de280d58dcff78bfd4493eebde59d0f457e4ed0b1119043fb745"
-sha256_texto: "2b951fd0fda8b3b1dbf5e7b9e26788e872f16c19c6963ff7d54529432d69b173"
+sha256_texto: "64a5a286968b466ccd17b5b618bd2424b0b7609b5ee8b75a80c4330dba5d3572"
 baixado_em: "2026-12-22"
 ---
 
@@ -168,9 +168,7 @@ II - 20 (vinte) cargos de nível 2, símbolo ATL-2; e
 
 III - 04 (quatro) cargos de nível 3, símbolo ATL-3.
 
-**Art. 15** Os cargos de Assistentes Técnicos são escalonados nos níveis 1 e 2, símbolos AT-1 e AT-2, ficam reservados para os serviços de Assistência Técnica em atividade a ser desenvolvida no âmbito da Administração, com lotação nos diversos
-
-departamentos, coordenadorias ou setores administrativos,sendo o quantitativo de cargos distribuído nos respectivos níveis, na forma como segue:
+**Art. 15** Os cargos de Assistentes Técnicos são escalonados nos níveis 1 e 2, símbolos AT-1 e AT-2, ficam reservados para os serviços de Assistência Técnica em atividade a ser desenvolvida no âmbito da Administração, com lotação nos diversos departamentos, coordenadorias ou setores administrativos,sendo o quantitativo de cargos distribuído nos respectivos níveis, na forma como segue:
 
 I - 07 (sete) cargos de nível 1, símbolo AT-1; e
 

@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/7274"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2001/7274/lei05339-01.pdf"
 sha256_fonte: "ef0d75b9a1147a3b6d786674b903a44d2762c203974589dc23bc5136ebdf5ac1"
-sha256_texto: "0cc8528f0e54f063b535dd04e26d03c7d3f2f9d6bec71f8fc0fc0528866919d7"
+sha256_texto: "8f5aa9da3e18f14e70732feb8a3a2e13c0cc0be1b52a386def47a0a1e646e9cf"
 baixado_em: "2026-12-22"
 ---
 
@@ -110,9 +110,7 @@ i) elaborar e coordenar a execução das políticas e diretrizes educacionais pa
 
 j) elaborar e coordenar a execução do Plano Municipal de Educação;
 
-k) supervisionar e avaliar as instituições de Educação Infantil para assegurar o seu
-
-funcionamento regular;
+k) supervisionar e avaliar as instituições de Educação Infantil para assegurar o seu funcionamento regular;
 
 l) apoiar e incentivar a pesquisa e documentação do patrimônio cultural, histórico e artístico em integração com outros órgãos municipais;
 

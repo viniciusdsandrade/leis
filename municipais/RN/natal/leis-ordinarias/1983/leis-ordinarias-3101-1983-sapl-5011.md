@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/5011"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1983/5011/lei03101-83.pdf"
 sha256_fonte: "2de9da012508994f405d9acb158a90ef1ad281991d9135f8c1489ed07431d684"
-sha256_texto: "84fdace9e9c369b1fb2f30e23655bd6c94599a768749c01934962f7d07744ab4"
+sha256_texto: "d8841c1d6aa5480df7407f477bbbc9f9ab152cf669e7c54c8d1a7b522eabcbcc"
 baixado_em: "2026-12-22"
 ---
 
@@ -44,9 +44,7 @@ O PREFEITO MUNICIPAL DE NATAL, Faço saber que a Câmara Municipal aprovou e eu 
 
 **Art. 7º.** - O cargo de provimento em comissão de Assessor de Promoção Social, integrante da estrutura organizacional do Gabinete do Prefeito, terá nível de remuneração idêntico ao símbolo CC-1.
 
-**Art. 8º.** - Fica Autorizado a Secretaria Municipal de Administração a expedir os atos e a adotar as
-
-medidas necessárias ao fiel cumprimento desta lei.
+**Art. 8º.** - Fica Autorizado a Secretaria Municipal de Administração a expedir os atos e a adotar as medidas necessárias ao fiel cumprimento desta lei.
 
 **Art. 9º.** - Para fazer face as despesas decorrentes da execução desta Lei, fica o Prefeito Municipal autorizado a abrir, no corrente exercício, credito suplementar no valor de ate Cr$ 1.000.000.000,00 (hum bilhão de cruzeiros), utilizando como fonte de recursos as indicadas no Art.43, § 1º, incisos II a IV, da Lei nº 4.320, de 17 de março de 1964.
 

@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/6440"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2025/6440/lei_no_7.826_2025.pdf"
 sha256_fonte: "bad7630f9e254bed9d6cab2ac0faa81f23d18e7d259e8e14665528e38e7b1213"
-sha256_texto: "c5c909790f661a0f2164326d500d2c76cc96942acaf499f382f281c987def8da"
+sha256_texto: "f6e0d298034123ae96869c2c3a24ed62a8e70fb0c563f18896ac07dc48fe039a"
 baixado_em: "2026-12-22"
 ---
 
@@ -28,9 +28,7 @@ Art. 1ºFica instituído no âmbito do município do Natal, estado do Rio Grande
 
 **§ 1º** A alimentação adequada é direito fundamental do ser humano, inerente à dignidade da pessoa humana e indispensável à realização dos direitos consagrados na Constituição Federal, devendo o poder público adotar as políticas e ações que se façam necessárias para promover e garantir a segurança alimentar e nutricional da população.
 
-**§ 2º** A segurança alimentar e nutricional consiste na realização do direito de todos ao acesso regular e permanente a alimentos de qualidade, em quantidade adequada, sem comprometer o acesso a outras necessidades essenciais, tendo como base práticas alimentares promotoras de saúde que respeitem a dignidade e
-
-diversidade cultural, e que sejam ambientais, culturais, econômicas e socialmente sustentáveis.
+**§ 2º** A segurança alimentar e nutricional consiste na realização do direito de todos ao acesso regular e permanente a alimentos de qualidade, em quantidade adequada, sem comprometer o acesso a outras necessidades essenciais, tendo como base práticas alimentares promotoras de saúde que respeitem a dignidade e diversidade cultural, e que sejam ambientais, culturais, econômicas e socialmente sustentáveis.
 
 #### CAPÍTULO I Do Sistema Nacional de Segurança Alimentar e Nutricional - SISAN
 
@@ -138,9 +136,7 @@ Parágrafo único.Compete ao Presidente apenas organizar e convocar as reuniões
 
 **Art. 13.** O Conselho Municipal de Segurança Alimentar e Nutricional (COMSEA), criado pela Lei Complementar Municipal nº 141/2021, possui caráter consultivo e constitui-se em espaço de articulação entre o governo e a sociedade civil para a formulação das diretrizes relacionadas às políticas e ações na área de segurança alimentar e nutricional, a serem desenvolvidas no âmbito do Município de Natal.
 
-**Art. 14.** Cabe ao Conselho Municipal de Segurança Alimentar e Nutricional de Natal – COMSEA estabelecer o diálogo permanente entre governo e as organizações da sociedade civil organizada nele representadas, com o objetivo de contribuir com o órgão gestor municipal na formulação de políticas públicas e na definição de diretrizes e prioridades que visem à garantia do direito humano à alimentação a pessoas em situação de insegurança alimentar. Parágrafo único. O COMSEA fica vinculado à Secretaria Municipal do Trabalho e Assistência Social – SEMTAS que disponibilizará o apoio técnico e administrativo, como recursos
-
-humanos, materiais, financeiros e estrutura para o efetivo desempenho de suas funções.
+**Art. 14.** Cabe ao Conselho Municipal de Segurança Alimentar e Nutricional de Natal – COMSEA estabelecer o diálogo permanente entre governo e as organizações da sociedade civil organizada nele representadas, com o objetivo de contribuir com o órgão gestor municipal na formulação de políticas públicas e na definição de diretrizes e prioridades que visem à garantia do direito humano à alimentação a pessoas em situação de insegurança alimentar. Parágrafo único. O COMSEA fica vinculado à Secretaria Municipal do Trabalho e Assistência Social – SEMTAS que disponibilizará o apoio técnico e administrativo, como recursos humanos, materiais, financeiros e estrutura para o efetivo desempenho de suas funções.
 
 **Art. 15.** Cabe ao Conselho Municipal de Segurança Alimentar e Nutricional – COMSEA:
 
@@ -198,9 +194,7 @@ e) 1 (um) representante de categorias profissionais afins à área de segurança
 
 **§ 5º** As funções dos membros do CONSEA não serão remuneradas e seu exercício é considerado de caráter público relevante.
 
-**§ 6º** Os membros do COMSEA serão nomeados por Decreto do Chefe do Poder Executivo, sendo que os seus mandatos, após a instauração do Conselho,
-
-vigorarão por 2 (dois)anos, podendo os membros serem substituídos, durante o seu mandato, conforme o que estabelecer o regimento interno.
+**§ 6º** Os membros do COMSEA serão nomeados por Decreto do Chefe do Poder Executivo, sendo que os seus mandatos, após a instauração do Conselho, vigorarão por 2 (dois)anos, podendo os membros serem substituídos, durante o seu mandato, conforme o que estabelecer o regimento interno.
 
 **Art. 17.** O COMSEA reunir-se-á em caráter ordinário, mensalmente, na forma estabelecida em seu regimento interno e, em caráter extraordinário, sempre que convocado pelo seu Presidente, por iniciativa própria ou a requerimento de, pelo menos, 50% (cinquenta por cento) de seus membros titulares.
 

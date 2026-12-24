@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/8068"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2009/8068/lei06025-09.pdf"
 sha256_fonte: "08025e6870b647a38d49d742c8ea9653824b46d7d991ea87b246f63c464759f1"
-sha256_texto: "6400314d9df3e450cc608f1ba70c9b27d0c4bde79cb02f48058c1a9ec139e5b4"
+sha256_texto: "51598957b4ea08258c06a279f444c7f2929c2bcf77684e1ad0ef9887fdc375f6"
 baixado_em: "2026-12-22"
 ---
 
@@ -152,9 +152,7 @@ Parágrafo Único. Considera-se reincidência, para fins deste artigo, a prátic
 
 #### CAPÍTULO IV DAS AQUISIÇÕES PÚBLICAS
 
-**Art. 15** - Nas contratações públicas feitas pelo Município, é concedido tratamento diferenciado, simplificado e favorecido às Microempresas - ME e às Empresas de Pequeno Porte - EPP, objetivando a
-
-promoção do desenvolvimento econômico e social local, a ampliação da eficiência das políticas públicas e o incentivo à inovação tecnológica.
+**Art. 15** - Nas contratações públicas feitas pelo Município, é concedido tratamento diferenciado, simplificado e favorecido às Microempresas - ME e às Empresas de Pequeno Porte - EPP, objetivando a promoção do desenvolvimento econômico e social local, a ampliação da eficiência das políticas públicas e o incentivo à inovação tecnológica.
 
 **Art. 16.** Para cumprimento do disposto no artigo anterior, a administração municipal poderá realizar processo licitatório:
 

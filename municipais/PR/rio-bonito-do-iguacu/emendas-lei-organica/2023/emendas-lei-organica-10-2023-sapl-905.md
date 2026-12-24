@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.riobonitodoiguacu.pr.leg.br/norma/905"
 fonte_texto: "https://sapl.riobonitodoiguacu.pr.leg.br/media/sapl/public/normajuridica/2023/905/db602e02ceb915ae056ea28a2da5b91a.pdf"
 sha256_fonte: "0205a14eba22445c5e92585a0c3acd643ac2213bd739986c11713caf03852806"
-sha256_texto: "d61a6237d8ff926478a97b453442ac0e253f8c3aa244bca8c73b65434eaed762"
+sha256_texto: "11cc2cef15ec3d96ef27c264eb1f25a4cd8674e497d31b38388aecac619d261d"
 baixado_em: "2026-10-15"
 ---
 
@@ -115,7 +115,7 @@ sempre que se modificar a remuneração dos servidores em atividade, sendo tamb�
 
 Emenda a Lei Orgânica nº 010/2023-Pag.4/4
 
-“Art. 21-A O rol de benefícios do Regime Próprio de Previdência Social – RPPS do Município de Rio Bonito do Iguaçu fica limitado às aposentadorias e à pensão por morte.”
+ESTADO DO PARANÁ Município de Rio Bonito do Iguaçu Câmara Municipal “Art. 21-A O rol de benefícios do Regime Próprio de Previdência Social – RPPS do Município de Rio Bonito do Iguaçu fica limitado às aposentadorias e à pensão por morte.”
 
 **Art. 3º.** Esta Emenda à Lei Orgânica Municipal entra em vigor na data de sua publicação.
 
@@ -130,4 +130,3 @@ TIAGO DE MORAIS XAVIER Vice-presidente
 OSMAR CAMARGO SCHIMAIDA 1° Secretário
 
 LUIZ ANDRÉ MOREIRA 2° Secretário
-

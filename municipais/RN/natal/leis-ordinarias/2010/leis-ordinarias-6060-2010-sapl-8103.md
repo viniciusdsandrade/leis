@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/8103"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2010/8103/lei06060-10.pdf"
 sha256_fonte: "06e762dcf161ef2083c7b92ab1d10795761d38340d09e8e726147997760aa0a6"
-sha256_texto: "2683530f6b268a9c411eaf7f6174433c038f4653c36bcd6d6d7211baef4f14dd"
+sha256_texto: "56fe7f311b32fa9f1a2676071678d3bd28762aebd4c483303cb4ead4b7f383d7"
 baixado_em: "2026-12-22"
 ---
 
@@ -44,9 +44,7 @@ A PREFEITA MUNICIPAL DE NATAL; Faço saber que a Câmara Municipal aprovou e eu 
 
 **Art. 6º** - A coordenação do Programa Troca Ecológica será exercida pela SEMURB, com a participação da Divisão de Educação.
 
-**Art. 7º** - Para consecução das finalidades desta Lei, fica o Poder Executivo Municipal autorizado a elaborar e distribuir materiais informativos à população, bem como veicular
-
-campanha específica na imprensa local.
+**Art. 7º** - Para consecução das finalidades desta Lei, fica o Poder Executivo Municipal autorizado a elaborar e distribuir materiais informativos à população, bem como veicular campanha específica na imprensa local.
 
 **Art. 8º** - O Poder Executivo Municipal regulamentará a presente Lei no prazo de 30 (trinta) dias, contados da publicação.
 

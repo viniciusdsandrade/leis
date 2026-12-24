@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/4911"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1982/4911/lei03003-82.pdf"
 sha256_fonte: "bb646600b25a556293254d300866b01868a23291673aefe372ee36ff826b9b30"
-sha256_texto: "c321d7a6718da04d07f0632e332bb0eb1c55d5e7956760f5af15cc8386b65211"
+sha256_texto: "480cbbe197f82860ca2dc701ee3361c6b0fbb229cba159f5ac7078e2b98799ed"
 baixado_em: "2026-12-22"
 ---
 
@@ -200,9 +200,7 @@ XL - FRANCISCA DAS CHAGAS GOMES FERREIRA, o terreno situado no bairro de Mãe Lu
 
 NORTE - Terreno Foreiro Municipal ........................................ c/ 4,60m SUL - Rua São José ........................................................ c/ 5,00m LESTE - Terreno Foreiro Municipal ........................................ c/ 14,00m OESTE - Terreno Foreiro Municipal ....................................... c/ 14,00m
 
-**Art. 2º** - A presente Lei entrará em vigor na data de sua publciação, revogadas as disposições
-
-em contrário.
+**Art. 2º** - A presente Lei entrará em vigor na data de sua publciação, revogadas as disposições em contrário.
 
 Sala das Sessões, em Natal, 27 de setembro de 1982.
 

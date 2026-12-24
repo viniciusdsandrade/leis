@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/1765"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2024/1765/lei_no_7.708_2024.pdf"
 sha256_fonte: "d55a579311f8e5fc86dc09864a1d1b34d2301429810ed84548fca2185d17d395"
-sha256_texto: "a5485212315ec798a2073baddf3ff5ab0d9b6f40be028e26a132bda44e8f51e6"
+sha256_texto: "15a97a25aef77cdbb026701ac40dccdd672a25e608db138f63ff93be17eac613"
 baixado_em: "2026-12-22"
 ---
 
@@ -66,9 +66,7 @@ VI – de TAC – Termo de Ajuste de Conduta judicial e subsequente dispensaçã
 
 **§ 1º** A avaliação visual da integridade física, qualidade e das condições de validade dos produtos veterinários doados será realizada por médicos veterinários ou farmacêuticos legalmente habilitados.
 
-**§ 2º** A incorporação e a entrada no estoque, a avaliação visual da integridade física e do prazo de validade tarefas poderão ser realizadas por voluntários,
-
-estagiários estudantes de veterinária ou áreas afins, desde que supervisionadas por profissional responsável técnico.
+**§ 2º** A incorporação e a entrada no estoque, a avaliação visual da integridade física e do prazo de validade tarefas poderão ser realizadas por voluntários, estagiários estudantes de veterinária ou áreas afins, desde que supervisionadas por profissional responsável técnico.
 
 **§ 3º** Deverá ser realizado o descarte do produto em que tenha se constatado qualquer vestígio de violação da embalagem primária.
 

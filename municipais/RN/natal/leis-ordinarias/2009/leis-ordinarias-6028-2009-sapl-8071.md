@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/8071"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2009/8071/lei06028-09.pdf"
 sha256_fonte: "12ca3453728eabc9ba854cfe9b6f84d1d3319a3606530fe415b03e62237fab10"
-sha256_texto: "38a4bc070292983ed052ccf0f8cfc721008a76179c34061f0b94064a2a3667c1"
+sha256_texto: "a2d35866170e758cbd0ae570c699fd1bebb823eae1cad386eec1ab68a69b1274"
 baixado_em: "2026-12-22"
 ---
 
@@ -60,9 +60,7 @@ XI - outras atividades de interesse da organização e do desenvolvimento do tur
 
 **§3°** - Consideram-se empresas pertencentes ao setor turístico as filiadas aos Sindicatos Patronais e Associações de Classe do Setor Turístico, bem como empresas de transporte aéreo, marítimo e rodoviário interestaduais.
 
-**§4°** - No ato do pagamento do tributo pelo contribuinte, os recursos referidos no caput, serão
-
-depositados pela Secretaria Municipal de Finanças diretamente na conta própria do FUNATUR.
+**§4°** - No ato do pagamento do tributo pelo contribuinte, os recursos referidos no caput, serão depositados pela Secretaria Municipal de Finanças diretamente na conta própria do FUNATUR.
 
 **Art. 3°** - A gestão dos recursos do FUNATUR será realizada pela SETURDE, que, nessa qualidade passa a possuir as seguintes atribuições:
 

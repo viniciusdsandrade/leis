@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/7598"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2004/7598/lei05601-04.pdf"
 sha256_fonte: "53ecf313722d15815e13e9c15ede66271cb96fd1ef15e44e083842a7c9d7beeb"
-sha256_texto: "674964cd737a7157eb8fc21ef98631d320c7725e3dce439acbbda62f15b95956"
+sha256_texto: "f4d5b8c614439c39d156bc7c7ab823e0da034049f3515aa0ff32f3a82fedc14c"
 baixado_em: "2026-12-22"
 ---
 
@@ -62,9 +62,7 @@ XI - Manter ou transportar animais com diagnóstico positivo de doenças transmi
 
 ##### Seção I Fauna Nativa
 
-**Art. 3º** - Consideram-se espécies da fauna nativa do Município as que são originárias desta Cidade e
-
-que vivam de forma selvagem, inclusive as que estão em migração, incluindo-se as espécies de peixes e animais marinhos da costa;
+**Art. 3º** - Consideram-se espécies da fauna nativa do Município as que são originárias desta Cidade e que vivam de forma selvagem, inclusive as que estão em migração, incluindo-se as espécies de peixes e animais marinhos da costa;
 
 **Art. 4º** - Os animais silvestres de qualquer espécie, em qualquer fase de seu desenvolvimento, bem como os seus ninhos, ovos e abrigos são considerados bens de interesse comum da Cidade do Natal, exercendo-se este direito respeitando os limites que a legislação estabelece.
 
@@ -148,9 +146,7 @@ Parágrafo Único - Os animais que não forem resgatados pelo proprietário pode
 
 **Art. 23** - Será passível de punição toda a empresa que utilizar o sistema intensivo de economia agropecuária que não cumprir os seguintes requisitos:
 
-I - os animais deverão receber água e alimento, atendendo-se, também, suas necessidades
-
-psicológicas, de acordo com a evolução de ciência, observadas as exigências peculiares de cada espécie;
+I - os animais deverão receber água e alimento, atendendo-se, também, suas necessidades psicológicas, de acordo com a evolução de ciência, observadas as exigências peculiares de cada espécie;
 
 II - Os animais devem ter liberdade de movimento de acordo com as suas características morfológicas e biológicas;
 

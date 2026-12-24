@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/4593"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1979/4593/lei02687-79.pdf"
 sha256_fonte: "d43433b17aa2ddba302278fbae4c62b2bd43000dfd510a7b30c503db66bb8c61"
-sha256_texto: "88c62deb3a1102d94997272c18393100925f51b9853e1bdf85102ab4be059747"
+sha256_texto: "b53e5689b6871acde0360aecc05a686312bc36a31413a5fa1bc03f7590ea66d1"
 baixado_em: "2026-12-22"
 ---
 
@@ -66,9 +66,7 @@ I - Reforçar dotações, especialmente as relativas a encargos com Pessoal, uti
 
 II - Suprir insuficiência nas dotações das Unidades Orçamentárias, utilizando como recursos as disponibilidades caracterizadas no § 1º, do Art. 43, da Lei Federal nº 4.320, de 17 de março de 1964.
 
-**Art. 6º** - Os créditos especiais e extraordinários, autorizados no exercício financeiro de 1979, ao serem reabertos na forma do art. 4º, do Art. 62, da Constituição Federal, serão reclassificados em conformidade com a
-
-classificação adotada na presente Lei.
+**Art. 6º** - Os créditos especiais e extraordinários, autorizados no exercício financeiro de 1979, ao serem reabertos na forma do art. 4º, do Art. 62, da Constituição Federal, serão reclassificados em conformidade com a classificação adotada na presente Lei.
 
 **Art. 7º** - Esta Lei entrará em vigor na data de sua publicação, produzirá seus efeitos a partir de 1º de janeiro de 1980, revogadas as disposições em contrário.
 

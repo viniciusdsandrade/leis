@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/5546"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1987/5546/lei03641-87.pdf"
 sha256_fonte: "0734d532634746af0aa59f10f8ded18b7430fad477c2ad910c96864c2b5d3201"
-sha256_texto: "ba7a34861c028c0ad5aa1a9bf13596e53868d932d8ad1cc020faf3846e75c2f3"
+sha256_texto: "486f6f2b87a02c86b5d300a4b67316d18def48e7ea7096fbcc1c867d9a559e4d"
 baixado_em: "2026-12-22"
 ---
 
@@ -40,9 +40,7 @@ III- Um terreno, medindo 410,25m2 ( quatrocentos e dez, vinte e tres metros quad
 
 **Art. 3º** - Os terrenos reverteráo ao Patrimônio Municipal, caso não sejam utilizados para o fim a que se destinam, decorrido o prazo de 02(dois) anos da data da publicação desta Lei.
 
-**Art. 4º** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em
-
-contrário.
+**Art. 4º** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Sala das Sessões, em Natal, 17 de dezembro de 1987.
 

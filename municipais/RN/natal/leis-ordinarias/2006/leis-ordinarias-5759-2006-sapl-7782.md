@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/7782"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2006/7782/lei05759-06.pdf"
 sha256_fonte: "35a8ef09cc53340853b3805c7043f34f4709b4601be24671f39e6ae220fed7c1"
-sha256_texto: "d1cf49cecba81b107a4414c0c6934cf66fccfc99d9d7650651e9e85b2115cc8d"
+sha256_texto: "6b90f5e7f4c3ddfdfad5fdbe0ffc422f04b016569937f605bd16ea3e0018c0f1"
 baixado_em: "2026-12-22"
 ---
 
@@ -132,9 +132,7 @@ VI - Opinar no planejamento sobre os programas e projetos das políticas sociais
 
 VII - Acompanhar e controlar a aplicação dos percentuais orçamentários estabelecidos no Plano Plurianual, na Lei de Diretrizes Orçamentárias e na Lei Orçamentária Anual do Município, aprovado pelo Poder Legislativo.
 
-VIII - Elaborar o seu Regimento Interno, estabelecendo normas para seu funcionamento, de acordo com que dispõe o Estatuto da Criança e do Adolescente e as Resoluções do Conselho Nacional dos Direitos da Criança e
-
-do Adolescente - CONANDA.
+VIII - Elaborar o seu Regimento Interno, estabelecendo normas para seu funcionamento, de acordo com que dispõe o Estatuto da Criança e do Adolescente e as Resoluções do Conselho Nacional dos Direitos da Criança e do Adolescente - CONANDA.
 
 IX - Disciplinar a gestão do Fundo Municipal da Criança e do Adolescente.
 
@@ -182,9 +180,7 @@ II - 07 (sete) representantes titulares e seus respectivos suplentes de entidade
 
 **§ 2º** - A eventual substituição dos representantes das organizações da sociedade civil no Conselho Municipal dos Direitos da Criança e do Adolescente deverá ser previamente comunicada e justificada, não podendo prejudicar as atividades do Conselho.
 
-**§ 3º** - O mandato dos representantes da sociedade civil junto ao Conselho Municipal dos Direitos da Criança e do Adolescente será de 02 (dois) anos, sendo vedada a prorrogação de mandato ou recondução automática,
-
-podendo ser reconduzido, em processo eletivo, uma única vez por igual período.
+**§ 3º** - O mandato dos representantes da sociedade civil junto ao Conselho Municipal dos Direitos da Criança e do Adolescente será de 02 (dois) anos, sendo vedada a prorrogação de mandato ou recondução automática, podendo ser reconduzido, em processo eletivo, uma única vez por igual período.
 
 **§ 4º** - Os subseqüentes processos de renovação dos conselheiros não-governamentais serão de responsabilidade do próprio Conselho Municipal de Direitos da Criança e do Adolescente e deverão ser desencadeados no mínimo 90 (noventa) dias antes do vencimento dos respectivos mandatos, com a participação de representantes do Fórum dos Direitos da Criança e do Adolescente.
 
@@ -224,9 +220,7 @@ I - for constatada a reiteração de faltas injustificadas às sessões delibera
 
 II - for determinado, em procedimento para apuração de irregularidade em entidade de atendimento (arts. 191 a 193, da Lei nº 8.069/90), a suspensão cautelar dos dirigentes da entidade, conforme art.191, parágrafo único, da Lei nº 8.069/90;
 
-III - for constatada a prática de ato incompatível com a função ou com os princípios que regem a
-
-administração pública, estabelecidos pelo art. 4º, da Lei nº 8.429/92.
+III - for constatada a prática de ato incompatível com a função ou com os princípios que regem a administração pública, estabelecidos pelo art. 4º, da Lei nº 8.429/92.
 
 **§ 1º** - A cassação do mandato dos membros do COMDICA, em qualquer hipótese, demandará a instauração de procedimento administrativo específico, no qual se garanta o contraditório e a ampla defesa, sendo a decisão tomada por maioria absoluta de votos dos componentes do órgão.
 
@@ -274,9 +268,7 @@ III - A provisão de recursos para pagamento de salário do cargo de Secretário
 
 **§ 6º** - O Conselho poderá convidar ou contratar terceiros para prestar serviços de assessoria para determinada matéria específica, após aprovação pelo Plenário.
 
-**Art. 19** - Os conselheiros ou qualquer pessoa designada pelo Conselho Municipal terão acesso a qualquer instalação da Administração Pública Municipal e de entidades não governamentais inscritas no Conselho, para o
-
-exercício de atos de diligências atinentes à garantia Direitos da Criança e do Adolescente.
+**Art. 19** - Os conselheiros ou qualquer pessoa designada pelo Conselho Municipal terão acesso a qualquer instalação da Administração Pública Municipal e de entidades não governamentais inscritas no Conselho, para o exercício de atos de diligências atinentes à garantia Direitos da Criança e do Adolescente.
 
 ##### SEÇÃO V DO FUNCIONAMENTO
 
@@ -314,9 +306,7 @@ VI - A criação de comissões ou grupos temáticos em caráter permanente ou te
 
 **§ 3º** - A pauta contendo as matérias a serem objeto de discussão e deliberação nas reuniões ordinárias e extraordinárias do COMDICA será previamente publicada e comunicada aos conselheiros titulares, Juízo e Promotoria da Infância e Juventude, Conselho Tutelar, bem como à população em geral, nos moldes do previsto no caput deste dispositivo;
 
-**§ 4º** - As deliberações e resoluções do COMDICA serão publicadas nos órgãos oficiais e/ou na imprensa
-
-local, seguindo os mesmos trâmites para publicação dos demais atos do Executivo, porém gozando de absoluta prioridade;
+**§ 4º** - As deliberações e resoluções do COMDICA serão publicadas nos órgãos oficiais e/ou na imprensa local, seguindo os mesmos trâmites para publicação dos demais atos do Executivo, porém gozando de absoluta prioridade;
 
 **§ 5º** - As despesas decorrentes da publicação deverão ser suportadas pela administração pública, através de dotação orçamentária específica;
 
@@ -626,9 +616,7 @@ DOS IMPEDIMENTOS
 
 **Art. 59** - Os Conselhos Tutelares manterão uma secretaria geral, destinada ao suporte administrativo necessário ao seu funcionamento, utilizando instalações e funcionários cedidos pelo Poder Executivo.
 
-**Art. 60** - As requisições de serviços, equipamentos e servidores, efetuadas pelos Conselhos Tutelares,
-
-deverão ser dirigidas aos órgãos públicos responsáveis pelos setores de educação, saúde, assistência social, previdência, trabalho e segurança, devendo ser atendidas com a mais absoluta prioridade, na forma do disposto no art.4º, parágrafo único, alínea "b", da Lei nº 8.069/90.
+**Art. 60** - As requisições de serviços, equipamentos e servidores, efetuadas pelos Conselhos Tutelares, deverão ser dirigidas aos órgãos públicos responsáveis pelos setores de educação, saúde, assistência social, previdência, trabalho e segurança, devendo ser atendidas com a mais absoluta prioridade, na forma do disposto no art.4º, parágrafo único, alínea "b", da Lei nº 8.069/90.
 
 ##### SEÇÃO X DO REGIME JURÍDICO E DA REMUNERAÇÃO
 

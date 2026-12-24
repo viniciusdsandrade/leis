@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/7861"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2025/7861/lei_no_7.844_2025.pdf"
 sha256_fonte: "a709d53a1b5500ea9adc8d247c26a5e74f7a32c6f3efb983ac777b9b2fec556c"
-sha256_texto: "690e5bf31419e890e65dbd1c6e0748be3303d4de342c757688d7d4a3e6dfd1f0"
+sha256_texto: "2936f9102ab8ef24ee58a2656f0f955b136368178f198a21974b513deec83521"
 baixado_em: "2026-12-22"
 ---
 
@@ -64,9 +64,7 @@ XV – instituir comissões ou grupos de trabalhos;
 
 XVI – elaborar e aprovar o seu regimento interno;
 
-XVII – elaborar e apresentar, anualmente, à SEMIDH, relatório circunstanciado de todas as atividades desenvolvidas pelo Conselho no período, dando ampla
-
-divulgação, de forma a prestar contas de suas atividades à sociedade, em linguagem simples e acessível a todas as pessoas.
+XVII – elaborar e apresentar, anualmente, à SEMIDH, relatório circunstanciado de todas as atividades desenvolvidas pelo Conselho no período, dando ampla divulgação, de forma a prestar contas de suas atividades à sociedade, em linguagem simples e acessível a todas as pessoas.
 
 **Art. 4º** Para cumprir suas finalidades institucionais, o CMDHC, no exercício das respectivas atribuições, poderá:
 

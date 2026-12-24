@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/8090"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2010/8090/lei06047-10.pdf"
 sha256_fonte: "2a08bfc80583aa55f38074ee8ec7e504b5ce62740a56199a36a212c727a3624c"
-sha256_texto: "88b6bdf9278817e1f8a6164ce4b5b03a2722a6b632087050e9f2e9537c14af8e"
+sha256_texto: "e1e0c9cbe8de8bcef6bd7137f2782ef830cbd3ce4afde41bcf25d7f3299c73df"
 baixado_em: "2026-12-22"
 ---
 
@@ -48,9 +48,7 @@ II - com maior índice de execução ou que possam ser concluídos no período p
 
 **Art. 3º** - As ações constantes do Plano Plurianual 2010-2013 integram as prioridades da administração pública municipal, sendo constantes do Plano de Desenvolvimento Sustentável e Integrado do Natal.
 
-**Art. 4º** - Determinar que os valores constantes do Plano Plurianual 2010/2013, devem ser tomados como referenciais, mas interpretados como resultado de instrumento de planejamento e, portanto comprometidos com a execução dos programas e ações elencados, estimados com base nos preços de maio de 2009 e não se constituirão em limites à programação das
-
-despesas anuais, expressas nas Leis Orçamentárias e seus respectivos créditos adicionais.
+**Art. 4º** - Determinar que os valores constantes do Plano Plurianual 2010/2013, devem ser tomados como referenciais, mas interpretados como resultado de instrumento de planejamento e, portanto comprometidos com a execução dos programas e ações elencados, estimados com base nos preços de maio de 2009 e não se constituirão em limites à programação das despesas anuais, expressas nas Leis Orçamentárias e seus respectivos créditos adicionais.
 
 **Art. 5º** - Os valores financeiros, metas físicas e períodos de execução para as ações orçamentárias são estimativos, não se constituindo em limites à programação das despesas expressas nas leis orçamentárias e em seus créditos adicionais.
 

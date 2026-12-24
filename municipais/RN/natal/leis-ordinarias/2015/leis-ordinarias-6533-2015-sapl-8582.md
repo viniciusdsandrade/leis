@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/8582"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2015/8582/lei06533-15.pdf"
 sha256_fonte: "2b99c72d64c79db837d50240346a34162073b6e3a89f5ac3dfa2c739c34309cd"
-sha256_texto: "82f609798220c3eeeb1cc7f075737cc6853042939381b6834916d6e4475867d4"
+sha256_texto: "a98a72c6a6d4a2212343b3c1a5208c8fb8c9b5f271a72c35c7bca1d1075a492f"
 baixado_em: "2026-12-22"
 ---
 
@@ -36,9 +36,7 @@ O PREFEITO MUNICIPAL DE NATAL; Faço saber que a Câmara Municipal aprovou e eu 
 
 a) Terreno situado na Rua Maxaranguape, S/N, Bairro Tirol - Natal/RN, medindo 553,00m² (quinhentos e cinqüenta e três metros quadrados), devidamente Registrado no Livro "2", matrícula R.1.18.362, em 09/02/1992, do Cartório do 3º Ofício de Notas desta Capital;
 
-b) Prédio sob o nº 281, situado na Praça Augusto Severo (onde antigamente funcionou a "Escola Doméstica"), no bairro da Ribeira, nas imediações da antiga Rodoviária de Natal, devidamente registrado no 3º Ofício de Notas e 1º RGI desta Capital, medindo o terreno 3.900,00m² (três mil e novecentos metros quadrados) de
-
-superfície, observando-se: além do prédio principal com 02 pavimentos, existe outro edifício isolado de 01 pavimento e outro de 02 pavimentos, ocupado irregularmente pela Secretaria de Saúde do Município.
+b) Prédio sob o nº 281, situado na Praça Augusto Severo (onde antigamente funcionou a "Escola Doméstica"), no bairro da Ribeira, nas imediações da antiga Rodoviária de Natal, devidamente registrado no 3º Ofício de Notas e 1º RGI desta Capital, medindo o terreno 3.900,00m² (três mil e novecentos metros quadrados) de superfície, observando-se: além do prédio principal com 02 pavimentos, existe outro edifício isolado de 01 pavimento e outro de 02 pavimentos, ocupado irregularmente pela Secretaria de Saúde do Município.
 
 **Art. 4º** - A Procuradoria Geral do Município - PGM, fica autorizada a adotar todas as providências necessárias à efetivação da alienação do imóvel que se refere o art. 1º, procedendo às medidas de regularização, contratação e transferência do citado bem imóvel, nos termos da legislação vigente.
 

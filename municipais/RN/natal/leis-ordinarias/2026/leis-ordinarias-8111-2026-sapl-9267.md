@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/9267"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2026/9267/lei_no_8.111_2026.pdf"
 sha256_fonte: "61875b4429637d74a397122c4c83c137ab04600c05a9cde5e798158b0cdeeba8"
-sha256_texto: "04d82c51bbe7cffe23da360fe2c4f25c5f00575f0a6b2efe98ba0121d9079f3d"
+sha256_texto: "4e7121e22385636e1e04ad28ca933534b0f4e533f47a955d81b46b2f8c641b5c"
 baixado_em: "2026-12-22"
 ---
 
@@ -110,9 +110,7 @@ II – participar do Programa quando ocupar cargo, emprego ou função pública 
 
 III – exercer atividades que importem substituição de servidor público ou empregado público no desempenho de atribuições que lhes sejam próprias, especialmente aquelas de natureza pedagógica, técnica, administrativa ou de apoio permanente.
 
-**§ 1º** O descumprimento das vedações previstas neste artigo implicará o imediato desligamento do voluntário, sem prejuízo da apuração de eventuais
-
-responsabilidades administrativas, civis e penais cabíveis.
+**§ 1º** O descumprimento das vedações previstas neste artigo implicará o imediato desligamento do voluntário, sem prejuízo da apuração de eventuais responsabilidades administrativas, civis e penais cabíveis.
 
 **§ 2º** A Secretaria Municipal de Educação poderá estabelecer mecanismos de controle e verificação das condições previstas neste artigo, inclusive mediante declaração formal do voluntário no ato de adesão ao Programa.
 

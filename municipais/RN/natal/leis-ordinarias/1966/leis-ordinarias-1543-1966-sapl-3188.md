@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/3188"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1966/3188/lei01543-66.pdf"
 sha256_fonte: "8f842c89f3771bc3410ca4211e2d5c544829bef9e7acc4aa8d12a87bb7e243fc"
-sha256_texto: "a29e459fa37e44855687f07f70565d1889a93c520499ac23d958c437cc252ae0"
+sha256_texto: "95d401926bdf419271f99897cf5db26b8a9fe529de3aa677e04a5dc6a5fa55e3"
 baixado_em: "2026-12-22"
 data_no_cadastro: "1966-06-08"
 observacao_data: "Data do fecho do Prefeito no texto integral; a ficha do SAPL traz a da publicação."
@@ -49,9 +49,7 @@ $ 1º - Os requisitos das letras a e d so Seráo exigidos, quando for o primeiro
 
 $ 2º - As Escolas particularese organizações de escotismo se habilitarao ao recebimento de subvencoes e auxilios, mediante a apresentação de atestado, comprovando seu regular funcionamento, fornecido pelo Setor competente da Secretaria Municipal de educaçãoo e Cultura;
 
-$ 3º - As agremiações esportivas vinculadas as diversas Federações se habilitarao a percepcao de auxilios e subvencoes, mediante a juntada do alvara de
-
-funcionamento, expedido pelo Conselho Regional de Desportos, dispensando-se as exigencias das alineas b e d deste artigo.
+$ 3º - As agremiações esportivas vinculadas as diversas Federações se habilitarao a percepcao de auxilios e subvencoes, mediante a juntada do alvara de funcionamento, expedido pelo Conselho Regional de Desportos, dispensando-se as exigencias das alineas b e d deste artigo.
 
 **Art. 2º** - E isento de selos o requerimento previsto no artigo 4º desta Lei, bem assim os documentos destinados a sua instrução.
 

@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/8079"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2010/8079/lei06036-10.pdf"
 sha256_fonte: "ccbcd164cba8214c71e788bd7311199e85af93cf57d2215f4a60420547a7e3f6"
-sha256_texto: "cdac7d37b5007ab3433b3c7ba2c76f24455fa0ff14be3dd55c96755ea05a6976"
+sha256_texto: "acd613bad6c1bd0eb32e2f260af9f8403cfb720a8e327eff831b87666ed1374b"
 baixado_em: "2026-12-22"
 ---
 
@@ -38,9 +38,7 @@ Parágrafo Único - Os recursos resultantes do financiamento autorizado neste ar
 
 **§ 2º** - Para a efetivação da cessão e/ou da vinculação em garantia dos recursos previstos no caput deste artigo, fica o Banco autorizado a transferir os recursos cedidos e/ou vinculados à conta da Caixa Econômica Federal, nos montantes necessários à amortização da dívida, nos prazos contratualmente estipulados, em caso de cessão, ou ao pagamento dos débitos vencidos e não pagos, em casos de vinculação.
 
-**§ 3º** - Os poderes previstos neste artigo e nos parágrafos 1º e 2º só poderão ser exercidos pela Caixa Econômica Federal, na hipótese de o Município do Natal não ter efetuado, no vencimento, o pagamento
-
-das obrigações assumidas nos contratos de empréstimos, financiamentos ou operações de créditos celebrados com a Caixa Econômica Federal.
+**§ 3º** - Os poderes previstos neste artigo e nos parágrafos 1º e 2º só poderão ser exercidos pela Caixa Econômica Federal, na hipótese de o Município do Natal não ter efetuado, no vencimento, o pagamento das obrigações assumidas nos contratos de empréstimos, financiamentos ou operações de créditos celebrados com a Caixa Econômica Federal.
 
 **Art. 3º** - Os recursos provenientes da operação de crédito objeto do financiamento serão consignados como receita no orçamento ou em créditos adicionais.
 

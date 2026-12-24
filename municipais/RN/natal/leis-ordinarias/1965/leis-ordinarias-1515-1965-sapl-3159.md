@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/3159"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1965/3159/lei01515-65.pdf"
 sha256_fonte: "103a226783d56beeff3a18ed38aa45be128a95e5f64be5494e9cc565f6ee7388"
-sha256_texto: "be86a3c703b8ed4040eb697d06a0d06382cf754c037551c0fd284d5c6e59d3b8"
+sha256_texto: "81c5f2bf555f0682789d6733112db06a755567b064befd69a69a7ac965e9f733"
 baixado_em: "2026-12-22"
 ---
 
@@ -44,9 +44,7 @@ parágrafo Único - As entidades beneficentes obrigam-se a, no prazo de 90 (nove
 
 **Art. 3º** - Constitui recurso para ocorrer ao crédito Especial de que trata esta Lei, o excesso de arrecadação que se esta verificando no corrente exercício.
 
-**Art. 4º** - O crédito Especial ora aberto Terá vigencia de 2 (dois) exercícios, nos termos
-
-do art. 45 da Lei Federal nº 4.320, de 17 de março de 1964, e entrará em vigor na data de sua Públicaação, revogadas as disposições em contrário.
+**Art. 4º** - O crédito Especial ora aberto Terá vigencia de 2 (dois) exercícios, nos termos do art. 45 da Lei Federal nº 4.320, de 17 de março de 1964, e entrará em vigor na data de sua Públicaação, revogadas as disposições em contrário.
 
 Prefeitura Municipal do Natal, 31 de Dezembro de 1965.
 

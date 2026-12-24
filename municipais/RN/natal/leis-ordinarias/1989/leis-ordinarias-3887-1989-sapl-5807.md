@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/5807"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1989/5807/lei03887-89.pdf"
 sha256_fonte: "5ce921501f7fdf67525f9032457dd362735f1fabecfe8a26f85465311d515f5f"
-sha256_texto: "913671f249bfa940afa149f4bb97739bfb6bb07683e1eeca2e44c58ea00ddd3e"
+sha256_texto: "ed53676ca56902cc297079a2df342285b9aa1608ff1bcdd26677581c0cc0afd6"
 baixado_em: "2026-12-22"
 ---
 
@@ -90,9 +90,7 @@ TOTAL GERAL 1.670.000
 
 Art. 4º- O quadro de Detalhamento da Despesa - QDD, cujas dotações globais são consignadas nesta Lei, e aprovado por Decreto do Poder Executivo, com prévia autorização do Conselho de Desenvolvimento Municipal - CDM.
 
-Art. 5º- O Executivo Municipal fica autorizado a adotar medidas necessárias para ajustar os
-
-dispêndio ao efetivo comportamento da Receita e estabelecer a Programação Financeira, de acordo com a legislação em vigor.
+Art. 5º- O Executivo Municipal fica autorizado a adotar medidas necessárias para ajustar os dispêndio ao efetivo comportamento da Receita e estabelecer a Programação Financeira, de acordo com a legislação em vigor.
 
 Parágrafo Único- Fica ainda, o Executivo Municipal autorizado a realizar durante a execução orçamentária, operações de crédito, por antecipação da Receita, até o limite de 1/3 (um terço) da Receita Total estimada, de acordo com o art. 165, $ 8º da Constituição Federal, oferecendo como garantia Cota-Parte do Imposto sobre Operações Relativas a Circulação de Mercadorias e sobre Prestações de Serviços de Transportes Interestadual e Intermunicipal e de Comunicações (ICMS) e Cota-Parte do Fundo de Participação dos Municípios (FPM).
 

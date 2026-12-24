@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/8331"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2011/8331/lei06295-11.pdf"
 sha256_fonte: "a9d621dae6979d21bcc611f5738e4d0e9bb1e7e9095c68613baf16579131603f"
-sha256_texto: "1a08c049f50d89d4d2229886a8e02279a2a26ac96062b46bdf372875ef6a4dfd"
+sha256_texto: "1d06693db020423b377a5c66277664d87e18f7ea05becbc051d7000a30c6baff"
 baixado_em: "2026-12-22"
 ---
 
@@ -52,9 +52,7 @@ g) no caso de associação civil, a aceitação de novos associados, na forma do
 
 h) proibição de distribuição de bens ou de parcela do patrimônio líquido em qualquer hipótese, inclusive em razão de desligamento, retirada ou falecimento de associado ou membro da entidade;
 
-i) previsão de incorporação integral do patrimônio, dos legados ou das doações que lhe foram
-
-destinados, bem como dos excedentes financeiros decorrentes de suas atividades, em caso de extinção ou desqualificação, ao patrimônio de outra organização social qualificada no âmbito do Município do Natal, da mesma área de atuação, ou ao patrimônio do Município, na proporção dos recursos e bens por ele alocados nos termos do contrato de gestão;
+i) previsão de incorporação integral do patrimônio, dos legados ou das doações que lhe foram destinados, bem como dos excedentes financeiros decorrentes de suas atividades, em caso de extinção ou desqualificação, ao patrimônio de outra organização social qualificada no âmbito do Município do Natal, da mesma área de atuação, ou ao patrimônio do Município, na proporção dos recursos e bens por ele alocados nos termos do contrato de gestão;
 
 II - haver aprovação, quanto ao cumprimento integral dos requisitos para sua qualificação, do Secretário ou Titular do órgão supervisor ou regulador da área de atividade correspondente ao seu objeto social, bem como do Conselho de Desenvolvimento do Município - CDM.
 

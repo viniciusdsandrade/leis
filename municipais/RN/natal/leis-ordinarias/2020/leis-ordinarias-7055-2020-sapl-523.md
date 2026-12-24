@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/523"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2020/523/lei_7.055_2020.pdf"
 sha256_fonte: "cc80698a28654bfbedfcd71213e979bab66664555ebed93e055d44a3d1e49480"
-sha256_texto: "b7b263b3eb8d97b36605c55cd9acbe8988d291ae36e90d87a08d29b69d2219d1"
+sha256_texto: "e4b90bb2e879dd3db920836558f75ad14e5924ef8ebe8bd1cd78809eed10b825"
 baixado_em: "2026-12-22"
 ---
 
@@ -148,9 +148,7 @@ Parágrafo Único – O disposto no caput deste artigo deverá. prioritariamente
 
 Parágrafo Único – As plenárias regionais a serem realizadas, envolvendo temas prioritários, deverão ter a coordenação da Secretaria Municipal de Planejamento, com a participação direta das Secretarias afins aos temas objetos de cada plenária.
 
-**Art. 11** - O acompanhamento da execução das ações programáticas previstas no orçamento 2021 será realizado com a sociedade civil, através dos Delegados eleitos nas
-
-plenárias regionais e temáticas previstas no Parágrafo Único do art. 2º desta Lei, sem prejuízo do acompanhamento previsto pela Lei Federal nº 4.320 e pela Lei Complementar Federal nº 101, de 04 de maio de 2000 (Lei de Responsabilidade Fiscal – LRF).
+**Art. 11** - O acompanhamento da execução das ações programáticas previstas no orçamento 2021 será realizado com a sociedade civil, através dos Delegados eleitos nas plenárias regionais e temáticas previstas no Parágrafo Único do art. 2º desta Lei, sem prejuízo do acompanhamento previsto pela Lei Federal nº 4.320 e pela Lei Complementar Federal nº 101, de 04 de maio de 2000 (Lei de Responsabilidade Fiscal – LRF).
 
 **§ 1º** - É prioritária a execução de obras e/ou serviços eleitos pelas Plenárias do Orçamento Participativo, que tratam do caput deste artigo, salvo os impedimentos de ordem técnica que se entenda como a incompatibilidade do objeto indicado com a finalidade da ação orçamentária, com o programa do órgão ou entidade executora; e as incompatibilidades com o Plano Plurianual, com esta Lei, com a Constituição Federal, com a Lei Orgânica do Município, com a Lei Complementar Federal nº 101/2000 e com a Lei Federal nº 4.320/64.
 
@@ -300,9 +298,7 @@ g) de dirigente de qualquer órgão da administração direta, indireta ou autá
 
 Parágrafo Único – As despesas com publicidade de interesse municipal restringir-se-ão aos gastos necessários à divulgação institucional, de investimento, de serviços públicos, de campanhas de natureza educativa ou preventiva, conforme dispõem os termos do Artigo 75 da Lei Orgânica do Município, excluídas as despesas com publicação de editais e outras publicações legais.
 
-**Art. 25** – Somente poderão ser incluídas, no projeto de lei orçamentária, as receitas e a programação de despesas decorrentes de operações de crédito, cuja realização já tenha sido
-
-autorizada pelo Legislativo Municipal, ou solicitadas ao Poder Legislativo até o final do mês de agosto do corrente ano.
+**Art. 25** – Somente poderão ser incluídas, no projeto de lei orçamentária, as receitas e a programação de despesas decorrentes de operações de crédito, cuja realização já tenha sido autorizada pelo Legislativo Municipal, ou solicitadas ao Poder Legislativo até o final do mês de agosto do corrente ano.
 
 Parágrafo Único – Observados, para consecução e efeito deste artigo, nos termos do § 2º do art. 7º, da Lei Federal nº. 4.320, de 17 de março de 1964, o disposto § 2º do art. 12 e no art. 32, ambos da Lei Complementar Federal nº. 101, de 2000, no inciso III do caput do art. 167 da Constituição Federal, assim como, se for o caso, os limites e condições fixados pelo Senado Federal, ressalvado o disposto na decisão proferida pelo Supremo Tribunal Federal na Ação Direta de Inconstitucionalidade nº 6357.
 
@@ -356,9 +352,7 @@ Parágrafo Único - Sem prejuízo da observância das condições estabelecidas 
 
 Parágrafo Único – É vedada a transferência de recursos públicos a entidades privadas que estejam com prestações de contas irregulares ou inadimplentes com o Município do Natal.
 
-**Art. 35** – No caso da ocorrência de despesa resultante da criação, expansão ou aperfeiçoamento das ações governamentais que demandam alterações orçamentárias, aplicam-
-
-se as disposições do art. 16 da Lei Complementar Federal nº 101, de 04 de maio de 2000, ressalvado o disposto na decisão proferida pelo Supremo Tribunal Federal na Ação Direta de Inconstitucionalidade nº 6357.
+**Art. 35** – No caso da ocorrência de despesa resultante da criação, expansão ou aperfeiçoamento das ações governamentais que demandam alterações orçamentárias, aplicam-se as disposições do art. 16 da Lei Complementar Federal nº 101, de 04 de maio de 2000, ressalvado o disposto na decisão proferida pelo Supremo Tribunal Federal na Ação Direta de Inconstitucionalidade nº 6357.
 
 #### CAPÍTULO VII DAS DIRETRIZES ESPECÍFICAS DO ORÇAMENTO DE INVESTIMENTO
 

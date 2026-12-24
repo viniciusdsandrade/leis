@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/7050"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1999/7050/lei05118-99.pdf"
 sha256_fonte: "50e52a0a0ccbaab458a6e628f2ab6e352c81e713fcc8032eca049d34d1616a78"
-sha256_texto: "ac407a5ba8db68280879a8a521e7a76357e684f7cd4c9e29e9cd1d234f50c253"
+sha256_texto: "5fc27ae7e79bdb6fe5654eeb51edb1861ab1a3d65c970c393dbbd543287b5052"
 baixado_em: "2026-12-22"
 ---
 
@@ -156,9 +156,7 @@ II - deixar de executar, dificultar ou opor-se à execução de medidas que vise
 
 III - deixar, aquele que tiver o dever legal de fazê-lo, de emitir atestado de saúde ocupacional ou de notificar acidentes e doenças do trabalho, zoonoses e doenças transmissíveis ao homem, de acordo com o que disponham as normas legais ou regulamentares vigentes: Pena - advertência, intervenção e/ou multa.
 
-IV - impedir, retardar ou dificultar a aplicação de medidas sanitárias relativas às doenças
-
-transmissíveis e ao controle de animais portadores de zoonoses: Pena - advertência, interdição, apreensão de animais e/ou multa.
+IV - impedir, retardar ou dificultar a aplicação de medidas sanitárias relativas às doenças transmissíveis e ao controle de animais portadores de zoonoses: Pena - advertência, interdição, apreensão de animais e/ou multa.
 
 V- construir, instalar ou fazer funcionar estabelecimentos de produção, embalagem, manipulação e comércio de bens e produtos de interesse para a saúde, sem alvará sanitário ou contrariando normas legais pertinentes: Pena - advertência, interdição, apreensão, inutilização, intervenção, cancelamento de alvará sanitário e/ou multa.
 
@@ -210,9 +208,7 @@ XXVIII - expor a venda em estabelecimento de gêneros alimentícios, tubérculos
 
 XXIX - prescrever em receituário, prontuário e assemelhados de natureza médica, odontológica, agronômica ou veterinária em desacordo com as determinações expressas na legislação em vigor: Pena - advertência e/ou multa.
 
-XXX - instalar serviços de assistência médica hospitalar, serviços médicos e paramédicos
-
-ambulatoriais, laboratório de análises clínicas e congêneres, serviços de saúde para fins diagnósticos por imagem e congêneres, serviços hemoterápicos, serviços de assistência odontológica, laboratório e oficinas de prótese odontológica, instituições e clínicas de beleza sem responsabilidade médica, salões de beleza, cabeleireiros, barbearias e congêneres, saunas e casas de massagens, bancos de leite humano, órgãos e congêneres, institutos e academias de atividades físicas, estabelecimentos que industrializam ou comercializam lentes oftálmicas e de contato, serviços de assistência veterinária, institutos e clínicas de repouso, e outros serviços ou organizações afins onde se desenvolvam atividades com a participação de agentes que exerçam profissões e ocupações relacionadas diretamente com a saúde, ou outros serviços que se dediquem a promoção, proteção e recuperação da saúde sem alvará sanitário ou contrariando o disposto nas normas técnicas legais e regulamentares pertinentes: Pena - advertência, interdição, apreensão, inutilização, cancelamento de alvará sanitário e/ou multa.
+XXX - instalar serviços de assistência médica hospitalar, serviços médicos e paramédicos ambulatoriais, laboratório de análises clínicas e congêneres, serviços de saúde para fins diagnósticos por imagem e congêneres, serviços hemoterápicos, serviços de assistência odontológica, laboratório e oficinas de prótese odontológica, instituições e clínicas de beleza sem responsabilidade médica, salões de beleza, cabeleireiros, barbearias e congêneres, saunas e casas de massagens, bancos de leite humano, órgãos e congêneres, institutos e academias de atividades físicas, estabelecimentos que industrializam ou comercializam lentes oftálmicas e de contato, serviços de assistência veterinária, institutos e clínicas de repouso, e outros serviços ou organizações afins onde se desenvolvam atividades com a participação de agentes que exerçam profissões e ocupações relacionadas diretamente com a saúde, ou outros serviços que se dediquem a promoção, proteção e recuperação da saúde sem alvará sanitário ou contrariando o disposto nas normas técnicas legais e regulamentares pertinentes: Pena - advertência, interdição, apreensão, inutilização, cancelamento de alvará sanitário e/ou multa.
 
 XXXI - retirar ou aplicar sangue, proceder operações de plasmaferese ou desenvolver outras atividades hemoterápicas, contrariando normas legais e regulamentares: Pena - advertência, interdição, apreensão, inutilização, cancelamento de alvará sanitário e/ou multa.
 
@@ -302,9 +298,7 @@ Parágrafo Único - O inciso III deste artigo, será publicado uma única vez, n
 
 **§ 1º** - A apreensão de amostras para efeito de análise fiscal ou de controle, não será acompanhada de interdição do produto.
 
-**§ 2º** - Excetuam-se do disposto no parágrafo anterior os casos em que sejam flagrantes os
-
-indícios de alteração ou adulteração do produto, hipótese em que a interdição terá caráter preventivo ou de medida cautelar.
+**§ 2º** - Excetuam-se do disposto no parágrafo anterior os casos em que sejam flagrantes os indícios de alteração ou adulteração do produto, hipótese em que a interdição terá caráter preventivo ou de medida cautelar.
 
 **§ 3º** - A interdição do produto será obrigatória quando resultarem provadas, em análises laboratoriais ou no exame de processo, ações fraudulentas que impliquem em falsificação ou adulteração.
 
@@ -334,9 +328,7 @@ indícios de alteração ou adulteração do produto, hipótese em que a interdi
 
 **§ 8º** - A discordância entre os resultados da análise fiscal condenatória e da perícia de contraprova ensejará recurso à autoridade superior no prazo de dez (10) dias, o qual determinará novo exame pericial, a ser realizado na segunda amostra em poder do laboratório oficial.
 
-**Art. 27** - Não sendo comprovado através de análise fiscal ou de perícia de contraprova a
-
-infração objeto da apuração, e sendo o produto considerado próprio para o consumo, a autoridade competente efetuará a sua liberação, determinando o arquivamento do processo.
+**Art. 27** - Não sendo comprovado através de análise fiscal ou de perícia de contraprova a infração objeto da apuração, e sendo o produto considerado próprio para o consumo, a autoridade competente efetuará a sua liberação, determinando o arquivamento do processo.
 
 **Art. 28** - nas infrações sanitárias, que independam de análise e perícias, e que o autuado não apresente defesa no prazo de 15 (quinze) dias, o processo obedecerá o rito sumaríssimo.
 

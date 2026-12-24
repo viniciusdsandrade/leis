@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/8892"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2025/8892/lei_no_7.961_2025.pdf"
 sha256_fonte: "b26f72d59f0c282c9d9cb7cd17e631528f96e8f1a2465a162580f69503b44391"
-sha256_texto: "a6334c5c5a9286da08f068d10b80b1961e431a78625bd761e735cc224eecccf3"
+sha256_texto: "1cfc591672fcee24bb31c1812671eb97655642d04f45b1fca7558721c0489f81"
 baixado_em: "2026-12-22"
 ---
 
@@ -38,9 +38,7 @@ II – defender os direitos de organização e manifestação das comunidades re
 
 III – participar na elaboração de políticas públicas municipais de promoção da igualdade racial e demais políticas administrativas do Poder Público Municipal, sob a orientação da SEMIDH;
 
-IV – propugnar pela defesa dos direitos das comunidades representadas, priorizando o direito à vida, à saúde, à cultura, ao esporte, ao lazer, à educação, à qualificação profissional, à liberdade religiosa e à convivência familiar e comunitária,
-
-protegendo-as de qualquer forma de negligência, discriminação, exploração, violência, crueldade e opressão;
+IV – propugnar pela defesa dos direitos das comunidades representadas, priorizando o direito à vida, à saúde, à cultura, ao esporte, ao lazer, à educação, à qualificação profissional, à liberdade religiosa e à convivência familiar e comunitária, protegendo-as de qualquer forma de negligência, discriminação, exploração, violência, crueldade e opressão;
 
 V – promover campanhas de conscientização e programas educativos sobre os direitos e deveres das comunidades representadas, em parceria com instituições de ensino, empresas, veículos de comunicação e outras entidades;
 

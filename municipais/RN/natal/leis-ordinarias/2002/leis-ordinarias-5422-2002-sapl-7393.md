@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/7393"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2002/7393/lei05422-02.pdf"
 sha256_fonte: "4505806f0f2ea0bddd96590a7c6e37306e3f88862d0470164482eb9ed63dd69e"
-sha256_texto: "5ab04d359d11dd36c68d94347fbc164b7cf0ae0a3f801682603c06376e643656"
+sha256_texto: "8dc01a1d59223d5c615982fe9406f0e65f308ac7324ca9d97d3d22ceae77302b"
 baixado_em: "2026-12-22"
 ---
 
@@ -70,9 +70,7 @@ II - realizar Operações de Crédito por Antecipação de Receita até o limite
 
 III - contratar operações de crédito até o valor de R$ 4.894.000,00 (quatro milhões oitocentos e noventa e quatro mil reais) podendo oferecer como garantia receitas previstas nesta lei observadas as disposições do Banco Central do Brasil e do Senado Federal;
 
-IV - incorporar ao Orçamento do Município, podendo ser utilizados como fontes de recursos
-
-para abertura de créditos adicionais, os recursos transferidos ao Município pela União, Estados e outras entidades públicas ou privadas, nacionais ou estrangeiras, decorrentes de acordos, convênios, contratos sem cláusula de desembolso e outras modalidades de transferências voluntárias, sem dedução no limite estabelecido no inciso I, deste artigo;
+IV - incorporar ao Orçamento do Município, podendo ser utilizados como fontes de recursos para abertura de créditos adicionais, os recursos transferidos ao Município pela União, Estados e outras entidades públicas ou privadas, nacionais ou estrangeiras, decorrentes de acordos, convênios, contratos sem cláusula de desembolso e outras modalidades de transferências voluntárias, sem dedução no limite estabelecido no inciso I, deste artigo;
 
 **§ 1º** - As despesas com as ações de Saúde e Educação, não poderão ser anuladas salvo para remanejamento dentro das próprias Secretarias, bem como às entidades a elas vinculadas.
 

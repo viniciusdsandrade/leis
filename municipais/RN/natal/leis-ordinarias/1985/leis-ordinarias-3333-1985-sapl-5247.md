@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/5247"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1985/5247/lei03333-85.pdf"
 sha256_fonte: "f3a46f65f883abe108476ca49ac90e75de5b999130ee9be758b8a63dc3e4a68a"
-sha256_texto: "396057e567698dfdeb132bf60015ada3bfac0449bc9ecdacadc9a2d5c95c9bda"
+sha256_texto: "5d157bbee77b9ba47c7675586db24421e63a747a1bb5d3f096762f170c48911b"
 baixado_em: "2026-12-22"
 ---
 
@@ -58,9 +58,7 @@ VII- Desenvolver programas e projetos relacionados com o esporte, a educação f
 
 VIII- Articular-se com Órgãos do Governo Federal e Estadual em matéria de política e legislação esportiva;
 
-IX- Promover as interalações sociais e comunitárias visando a elevar o nível cultural, esportivo e
-
-associativo da comunidade;
+IX- Promover as interalações sociais e comunitárias visando a elevar o nível cultural, esportivo e associativo da comunidade;
 
 X- Estimular a criação de Centros Desportivos e fortalecer os existentes;
 

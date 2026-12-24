@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/7123"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2000/7123/lei05191-00.pdf"
 sha256_fonte: "1e608921b36a35778749f34db7ff93204dab477b9e22df4e962e27861764c560"
-sha256_texto: "ec49e7a140ed5991e114dd3e4772e9e8092e52759c394c9b48f4eebfd64ae277"
+sha256_texto: "c95d8c77c0aeb953b553ecb688f1fb66e690cf7319e18335c440515663b90f83"
 baixado_em: "2026-12-22"
 ---
 
@@ -148,9 +148,7 @@ Do Bem Tombado
 
 **Art. 26** - A Administração Municipal do Natal poderá pleitear junto às instituição bancárias oficiais, fundações ou instituições, financiamento e aberturas de linhas de créditos ao proprietário do bem tombado a fim de que o mesmo possa executar as obras necessárias.
 
-**Art. 27** - As obras de que trata o artigo anterior poderão ser dispensadas de pagamento se o proprietário não poder
-
-executá-la sem comprometer o próprio sustento ou não tiver outro imóvel além do tombado.
+**Art. 27** - As obras de que trata o artigo anterior poderão ser dispensadas de pagamento se o proprietário não poder executá-la sem comprometer o próprio sustento ou não tiver outro imóvel além do tombado.
 
 **Art. 28** - Os bens tombados serão mantidos sempre em bom estado de conservação e ao abrigo de possíveis danos, por seus proprietários e possuidores, os quais deverão proceder, sem demora, as reparações que de fizerem necessárias após autorização prévia do órgão competente.
 

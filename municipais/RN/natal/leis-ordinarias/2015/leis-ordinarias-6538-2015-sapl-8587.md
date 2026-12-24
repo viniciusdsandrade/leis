@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/8587"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2015/8587/lei06538-15.pdf"
 sha256_fonte: "23988a4ce8ab56200507dc9cc70fe55c3c4aa6178a7d9e634ba7b25c12620a3f"
-sha256_texto: "2891d4216ac69b7754894710c0b82672342d6dec80d6f0348dbf69157d1c703d"
+sha256_texto: "7535d82090449b6426c64b68696f82469ab71759488ca1962dc176034101b20f"
 baixado_em: "2026-12-22"
 ---
 
@@ -48,9 +48,7 @@ IV - conferir visibilidade social às ações pertinentes à questão, em desenv
 
 **Art. 4º** - Caberá às Secretarias Municipais de Saúde, Educação e Assistência Social, coordenar a realização dos eventos na Semana do Bebê, promovendo a sua divulgação, bem como propondo ao Governo Municipal, o estabelecimento de convênios e parcerias a que alude o artigo anterior.
 
-**Art. 5º** - Os órgãos municipais que tenham comprometimento com a questão da primeira infância, em especial as Secretarias Municipais da Educação, Assistência Social e Saúde, deverão desenvolver ações sistemáticas e continuadas ao longo do ano, com vistas à orientação, prevenção e acompanhamento da gravidez, contribuindo, ainda, com a Secretaria Municipal de Saúde, Educação e Assistência Social para a
-
-realização da Semana de que trata esta Lei.
+**Art. 5º** - Os órgãos municipais que tenham comprometimento com a questão da primeira infância, em especial as Secretarias Municipais da Educação, Assistência Social e Saúde, deverão desenvolver ações sistemáticas e continuadas ao longo do ano, com vistas à orientação, prevenção e acompanhamento da gravidez, contribuindo, ainda, com a Secretaria Municipal de Saúde, Educação e Assistência Social para a realização da Semana de que trata esta Lei.
 
 **Art. 6º** - Para a consecução da Semana do Bebê, a Secretaria Municipal de Saúde, Educação e Assistência Social, constituirão uma comissão, composta por cinco membros, podendo contar com a participação de representantes de Secretarias Municipais e outros órgãos envolvidos com a questão.
 

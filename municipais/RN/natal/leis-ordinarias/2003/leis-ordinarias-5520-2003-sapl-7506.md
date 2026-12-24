@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/7506"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2003/7506/lei05520-03.pdf"
 sha256_fonte: "8a6d999150c98187fecb73088b8b75d9a7cc9d801cd32c9707d334e8cd4947b6"
-sha256_texto: "65c52747277fd807eb9396eb4173b9fecefee4c64bd5e1bfc3d1f26d434f1024"
+sha256_texto: "bc4bc5ef7a0cf67c0d427279c0367a699c72e05aeb0756ee07d76effb2549bbe"
 baixado_em: "2026-12-22"
 ---
 
@@ -46,9 +46,7 @@ II - Orçamento Fiscal Receita: 429.185 Despesa: 336.349
 
 III - Orçamento da Seguridade Social Receita: 165.160 Despesa: 257.996
 
-**Art. 3º** - A receita será realizada mediante a arrecadação de tributos, rendas e de outras receitas correntes e de capital, na forma da legislação vigente e discriminada no anexo I, a esta Lei, tendo sido estimada
-
-com o seguinte desdobramento: RECEITA - 2004 ESPECIFICAÇÃO Em R$ 1.000,00 1. RECEITA DO TESOURO 587.449 1.1 Receitas Correntes 585.173 Receita Tributária 123.506 Receita de Contribuições 34.875 Receita Patrimonial 4.565 Receita de Serviços 9.946 Transferências Correntes 387.793 Outras Receitas Correntes 24.488 Deduções da Receita Corrente -29.060 1.2 Receitas de Capital 6.986 Operações de Crédito 6.894 Alienação de Bens 2 Outras receitas de Capital 2. RECEITAS DE OUTRAS FONTES (Entidades da Administração Indireta) 2.276 2.1 Receita Tributária 1.474 2.2 Receita de Serviços 12 2.3 Transferências Correntes 790 TOTAL (1 + 2) 594.345
+**Art. 3º** - A receita será realizada mediante a arrecadação de tributos, rendas e de outras receitas correntes e de capital, na forma da legislação vigente e discriminada no anexo I, a esta Lei, tendo sido estimada com o seguinte desdobramento: RECEITA - 2004 ESPECIFICAÇÃO Em R$ 1.000,00 1. RECEITA DO TESOURO 587.449 1.1 Receitas Correntes 585.173 Receita Tributária 123.506 Receita de Contribuições 34.875 Receita Patrimonial 4.565 Receita de Serviços 9.946 Transferências Correntes 387.793 Outras Receitas Correntes 24.488 Deduções da Receita Corrente -29.060 1.2 Receitas de Capital 6.986 Operações de Crédito 6.894 Alienação de Bens 2 Outras receitas de Capital 2. RECEITAS DE OUTRAS FONTES (Entidades da Administração Indireta) 2.276 2.1 Receita Tributária 1.474 2.2 Receita de Serviços 12 2.3 Transferências Correntes 790 TOTAL (1 + 2) 594.345
 
 CAPITULO II FIXAÇÃO DA DESPESA
 

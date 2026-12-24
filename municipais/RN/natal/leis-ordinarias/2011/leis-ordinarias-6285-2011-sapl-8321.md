@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/8321"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2011/8321/lei06285-11.pdf"
 sha256_fonte: "f8dd7d0784a845071dbc7790b2d5b2ae6eda2212072a174975094cc997d901df"
-sha256_texto: "ed3e97dcb2685168fd28145f9b71ea910bbfcffae4f575423787f01cb311df75"
+sha256_texto: "19aa5ad3ed540ffc30f82164b2bf35a4874a233db1cc49775af53e92de09343a"
 baixado_em: "2026-12-22"
 ---
 
@@ -80,9 +80,7 @@ XIV - Exercer outras atribuições estabelecidas em normas complementares do Min
 
 **Art. 6º** - O Conselho Municipal do Programa Bolsa Família - CMPBF é composto por 10(dez) membros titulares e suplentes em igual número, observada a composição paritária de seus membros do Poder Público e da Sociedade nos termos da Instrução Normativa Nº 01 de 02 de maio de 2005 do Ministério do Desenvolvimento Social e Combate a Fome.
 
-**§ 1º** - Os 05 (cinco) representantes titulares e os suplentes do Poder Público serão indicados
-
-pelos seguintes órgãos: 01 (um) representante da Secretaria Municipal do Trabalho e Assistência Social - SEMTAS; 01 (um) representante da Secretaria Municipal de Saúde - SMS; 01 (um) representante da Secretaria Municipal de Educação - SME; 01 (um) representante dos Conselhos Tutelares; 01 (um) representante da Empresa de Fomento e Segurança Alimentar e Nutricional - ALIMENTAR.
+**§ 1º** - Os 05 (cinco) representantes titulares e os suplentes do Poder Público serão indicados pelos seguintes órgãos: 01 (um) representante da Secretaria Municipal do Trabalho e Assistência Social - SEMTAS; 01 (um) representante da Secretaria Municipal de Saúde - SMS; 01 (um) representante da Secretaria Municipal de Educação - SME; 01 (um) representante dos Conselhos Tutelares; 01 (um) representante da Empresa de Fomento e Segurança Alimentar e Nutricional - ALIMENTAR.
 
 **§ 2º** - Os 05 (cinco) representantes titulares e os suplentes da sociedade civil organizada dos seguintes setores: 01 (um) representante do movimento sindical; 01 (um) representante de associação de classes profissionais e empresariais; 01 (um) representante de instituições religiosas de diferentes expressões de fé, existentes no município; 01 (um) representante de movimentos populares organizados, associações comunitárias e organizações não-governamentais; 01 (um) representante de populações tradicionais existentes no Município.
 
@@ -108,9 +106,7 @@ III - Secretária Executiva
 
 **§ 1º** - O Plenário é a instância de deliberação do Conselho em conformidade com as competências definidas nesta lei.
 
-**§ 2º** - A Presidência do Conselho é composta por um(a) Presidente e um(a) Vice- Presidente
-
-escolhidos entre os membros do Conselho, por eleição direta pelos(as) Conselheiros(as)Titulares.
+**§ 2º** - A Presidência do Conselho é composta por um(a) Presidente e um(a) Vice- Presidente escolhidos entre os membros do Conselho, por eleição direta pelos(as) Conselheiros(as)Titulares.
 
 **§ 3º** - O (A) Secretário (a) Executivo (a) será escolhido (a) entre os demais membros do Conselho.
 

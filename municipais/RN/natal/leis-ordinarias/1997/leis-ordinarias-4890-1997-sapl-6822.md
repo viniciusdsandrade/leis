@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/6822"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1997/6822/lei04890-97.pdf"
 sha256_fonte: "95e360990a4fc6d71637fd53e88163f283367f890531a182d53580a03861bf7b"
-sha256_texto: "b71923934d6ebad7d00d048e30c2f5cfe5d79ce7b883f6777f8462410fbf3c9a"
+sha256_texto: "efacb36508a6b8bd34dbe97fc7003b78f874fb154767abdc898148eaccda98b6"
 baixado_em: "2026-12-22"
 ---
 
@@ -42,9 +42,7 @@ ART. 3º - A GPSF, não se incorporará aos vencimentos para qualquer efeito, e 
 
 ART. 4º - O quantitativo de profissionais por área de atuação, que irão participar do Programa nas Unidades de Saúde constantes do anexo I. definida no artigo 1º desta Lei, será de acordo com o estabelecido na tabela I, do anexo II, deste diploma legal.
 
-ART. 5º - O Referencial para cálculo da GPSF será de acordo com o disposto na tabela II, do
-
-anexo III.
+ART. 5º - O Referencial para cálculo da GPSF será de acordo com o disposto na tabela II, do anexo III.
 
 ART. 6º - As despesas com a execução desta Lei correrão por conta do Orçamento Geral do Município.
 

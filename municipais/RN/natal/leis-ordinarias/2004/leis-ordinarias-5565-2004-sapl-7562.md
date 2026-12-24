@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/7562"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2004/7562/lei05565-04.pdf"
 sha256_fonte: "32af3cbe1b0eb035a952a17ae639a293c27096b3ed158c8a1c1283d98d01e5a7"
-sha256_texto: "6d06883f47e3a326468ded6aa51812b19f0087a24d067aa0b7ffd18cd59db661"
+sha256_texto: "cade67e2fb075d5d2f943ae7663911db7b9bbeeba450f95714b4c32adb0dc9ab"
 baixado_em: "2026-12-22"
 ---
 
@@ -36,9 +36,7 @@ O PREFEITO MUNICIPAL DO NATAL, Faz saber que a Câmara Municipal aprovou e eu sa
 
 I - Subzona de Preservação que compreende os cordões de dunas com função estabilizadora de áreas sujeitas a alagamento ou receptora/infriltradora das águas excedentes da drenagem pluvial da ZPA, Neópolis, Ponta Negra e Capim Macio - SZ1.
 
-II - Subzona de Conservação que compreende as lagoas, as áreas sujeitas a alagamento, tabuleiro costeiro e dunas, com função de reserva estratégica para recepção e infiltração das águas excedentes da drenagem pluvial da ZPA de
-
-que trata esta Lei, e do bairro de Neópolis - SZ2;
+II - Subzona de Conservação que compreende as lagoas, as áreas sujeitas a alagamento, tabuleiro costeiro e dunas, com função de reserva estratégica para recepção e infiltração das águas excedentes da drenagem pluvial da ZPA de que trata esta Lei, e do bairro de Neópolis - SZ2;
 
 III - Subzona que compreende o tabuleiro costeiro intercalado por cordões de dunas isolados, classificados como área potencial da expansão urbana com restrição - SZ-3.
 
@@ -98,9 +96,7 @@ Parágrafo Único - Os usos do solo e as prescrições urbanísticas para a subz
 
 **Art. 10** - Os usos e ocupações permitidos a serem implantados na Zona de Proteção Ambiental de que trata esta Lei deverão ser aprovados pelo órgão ambiental competente em processo próprio de licenciamento, exigindo, no que couber, um dos estudos ambientais previstos na Resolução CONAMA Nº 237, de 19 de dezembro de 1997, sem prejuízo de outras licenças ou autorizações exigíveis
 
-**Art. 11** - Poderão ser objeto de regularização as construções já existentes nas Subzonas SZ3 e SZ4 na data de publicação desta Lei, que não estejam de acordo com as prescrições ora instituídas, desde que o proprietário
-
-comprove o fato mediante documentação idônea exigida pelo órgão ambiental do Município.
+**Art. 11** - Poderão ser objeto de regularização as construções já existentes nas Subzonas SZ3 e SZ4 na data de publicação desta Lei, que não estejam de acordo com as prescrições ora instituídas, desde que o proprietário comprove o fato mediante documentação idônea exigida pelo órgão ambiental do Município.
 
 **Art. 12** - Constituem esta Lei os Anexo abaixo relacionados:
 

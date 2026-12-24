@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/3610"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1969/3610/lei01836-69.pdf"
 sha256_fonte: "63fe2c6f11066b098c4c71795bc1cd34f7bee9b0eb90da0033e58ac74de9e2ae"
-sha256_texto: "77c4bdc226f983a1ed959c225409e06352b446f03b8711722a2df881c52ac990"
+sha256_texto: "5828daee49e845471f92f80aac74eaa2c86719e832e3a73be8ad728128936285"
 baixado_em: "2026-12-22"
 ---
 
@@ -42,9 +42,7 @@ b) planta, com todos os seus detalhes, da obra objeto do favor fiscal, devidamen
 
 c) comprovantes de idoneidade economica e financeira.
 
-parágrafo Único- As pessoas fisicas deverao satisfazer, apenas, os requisitos
-
-contidos nas letras "b" e "c", deste artigo.
+parágrafo Único- As pessoas fisicas deverao satisfazer, apenas, os requisitos contidos nas letras "b" e "c", deste artigo.
 
 Art. 5o- Esta Lei entra em vigor na data de sua Públicaação, revogadas sa disposições em contrário.
 

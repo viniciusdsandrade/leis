@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/6012"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1992/6012/lei04090-92.pdf"
 sha256_fonte: "c655ff6bea0810f0b15c049ad9bd317ecd5cd1a720fb8ee873fa0f5e00355d39"
-sha256_texto: "15ce89ed9425b0f3716daa4415519adb797f14d446fc4edb1afd0ad929dee727"
+sha256_texto: "4243b252401ba57c96c9046102ec81257e199d085869b7b491821260f47ad268"
 baixado_em: "2026-12-22"
 ---
 
@@ -68,9 +68,7 @@ II- nas escadas de acesso, espelho (e) com altura máxima de 18cm, piso (p) cons
 
 **Art. 3º** - As escadas e rampas deverão ter corrimão que possibilite a utilização com segurança as pessoas portadoras de deficiência, observadas as normas de que trata o art. 1º da Lei nº 7.405/85.
 
-Parágrafo Único- As rampas existentes nas vias de deslocamento público deverão ter suas inclinações, reentrâncias ou saliências, consoante as normas aludidas no "caput" deste artigo e
-
-gráficos elucidativos constantes do anexo I. (fig. 1 e 2).
+Parágrafo Único- As rampas existentes nas vias de deslocamento público deverão ter suas inclinações, reentrâncias ou saliências, consoante as normas aludidas no "caput" deste artigo e gráficos elucidativos constantes do anexo I. (fig. 1 e 2).
 
 **Art. 4º** - Será exigida, sempre que se encontrem obstáculos a menos de 2,00m (dois metros) de altura em relação ao piso, nas vias de deslocamento público, sinalização referencial para o deficiente visual por meio de:
 

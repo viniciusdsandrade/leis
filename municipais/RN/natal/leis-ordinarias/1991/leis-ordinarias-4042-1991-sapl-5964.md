@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/5964"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1991/5964/lei04042-91.pdf"
 sha256_fonte: "d3504b1bc77e1e956a4eace625c58208d1c39e941063f2a6ab7ec435f8f4188d"
-sha256_texto: "5df8aa2d3d87a9863b23a97a501d97c958de9d6d5912236a92f8f3ff10e6af64"
+sha256_texto: "8379858473634afe6837e00fd6afdefa910c6194d119ac099002e047e8a9fde9"
 baixado_em: "2026-12-22"
 ---
 
@@ -160,9 +160,7 @@ XV- expor a venda em estabelecimento de gêneros alimentícios, tubérculos, bul
 
 XVI- entregar ao consumo, desviar, alterar ou substituir total ou parcialmente, alimento, medicamentos e demais produtos sujeitos a fiscalização, que tenham sido interditados. Pena- multa e/ou interdição do estabelecimento;
 
-XVII- comercializar, usar, expor ao consumo produtos biológicos, imunoterápicos e outros que exijam cuidados de conservação, preparação, expedição ou transporte sem observância das
-
-condições necessárias a sua preservação: Pena- advertência, apreensão e/ou inutilização, cancelamento da licença de funcionamento do estabelecimento e/ou multa;
+XVII- comercializar, usar, expor ao consumo produtos biológicos, imunoterápicos e outros que exijam cuidados de conservação, preparação, expedição ou transporte sem observância das condições necessárias a sua preservação: Pena- advertência, apreensão e/ou inutilização, cancelamento da licença de funcionamento do estabelecimento e/ou multa;
 
 XVIII- aplicação, por empresas particulares, de radicais cuja ação produza gás ou vapor, em galerias, bueiros, porões, sótãos, ou locais de possível comunicação com residências ou freqüentados por pessoas e animais: Pena- advertência, interdição, cancelamento da licença de funcionamento da empresa e/ou multa;
 
@@ -184,9 +182,7 @@ XXVI- fornecer, vender ou praticar atos de comércio em relação a medicamentos
 
 XXVII- retirar ou aplicar sangue, proceder operações de plasmaferese ou desenvolver outras atividades hemoterápicas, contrariando normas legais e regulamentares: Pena- advertência, interdição, cancelamento da licença, apreensão e/ou inutilização e/ou multa;
 
-XXVIII- exportar sangue e suas derivadas placentas, órgãos, glândulas ou hormônios, bem como quaisquer substâncias ou partes do corpo humano, ou utilizá-las contraindo as normas legais e
-
-regulamentares: Pena- advertência, interdição, cancelamento da licença e/ou multa;
+XXVIII- exportar sangue e suas derivadas placentas, órgãos, glândulas ou hormônios, bem como quaisquer substâncias ou partes do corpo humano, ou utilizá-las contraindo as normas legais e regulamentares: Pena- advertência, interdição, cancelamento da licença e/ou multa;
 
 XXIX- reaproveitar vasilhames de saneantes , seus congêneres e de outros produtos capazes de serem nocivos à saúde, no envasilhamento de alimentos, bebidas, refrigerantes, produtos dietéticos, medicamentos, drogas, produtos de higiene, cosméticos e perfumes: Pena- advertência, apreensão, inutilização, interdição, cancelamento da licença e/ou multa;
 

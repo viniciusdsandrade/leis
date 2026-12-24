@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/8536"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2014/8536/lei06491-14.pdf"
 sha256_fonte: "d2ff3fe5d567c5e3a482fdaea8c1c2fd0a98b1e248d160583c47b25be458f70f"
-sha256_texto: "e62686c4c3ca314e61947931f2fd41c0b244546535ea5138e0c5f0e800217711"
+sha256_texto: "6b0a2baa59f2fc44c25906b10515c9fc4cde6c048d69c7569e5dc6579a7323c0"
 baixado_em: "2026-12-22"
 ---
 
@@ -42,9 +42,7 @@ O PREFEITO MUNICIPAL DE NATAL; Faço saber que a Câmara Municipal aprovou e eu 
 
 **Art. 7º** - As despesas decorrentes da execução desta Lei correrão por conta das dotações orçamentárias próprias, suplementadas se necessário.
 
-**Art. 8º** - Esta Lei entrará em vigor na data de sua publicação, revogando-se todas as disposições
-
-em contrário, porventura existentes.
+**Art. 8º** - Esta Lei entrará em vigor na data de sua publicação, revogando-se todas as disposições em contrário, porventura existentes.
 
 Sala das Sessões, em Natal, 10 de setembro de 2014.
 

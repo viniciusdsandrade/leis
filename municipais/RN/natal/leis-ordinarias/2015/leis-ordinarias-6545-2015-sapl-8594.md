@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/8594"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2015/8594/lei06545-15.pdf"
 sha256_fonte: "9b469f79745461fc4401a17dc6e43df1ab2e4bc1588a52609f5b5e3d65e7feda"
-sha256_texto: "6574722b56f07a1c74777a14cbece94c9ef450df24d7cc3d98897427aab156c1"
+sha256_texto: "3f0a7b6b0ec7330320103137d43e12e82969838a2389fa72b11c6869f11243a1"
 baixado_em: "2026-12-22"
 ---
 
@@ -66,9 +66,7 @@ d) Motivo ou causa da destruição/interdição."
 
 **§ 1º** - O prazo de que trata o caput deste artigo poderá ser excepcionalmente dilatado por decisão do titular da Secretaria Municipal de Habitação, Regularização Fundiária e Projetos Estruturantes - SEHARPE para famílias e/ou pessoas que estiverem no aguardo de recebimento de unidade habitacional - UH, conforme disposto no art. 2º, através do Programa Minha Casa, Minha Vida, ou equivalente em qualquer esfera administrativa (Federal, Estadual e Municipal), até o recebimento da respectiva, bem como nos casos de famílias e/ou pessoas que tenham desocupados suas moradas em virtude de quaisquer obras públicas estruturantes enquanto forem estas impedimento para a reocupação.
 
-**§ 2º** - Autoriza o Executivo Municipal a conceder isenção do pagamento de IPTU e de ITIV, quando for o caso, os imóveis interditados ou perdidos por desmoronamento em função de circunstâncias de emergência provocado por qualquer catástrofe natural ou estrutural de
-
-edificação, pelo prazo que durar a concessão do benefício de que trata esta Lei.
+**§ 2º** - Autoriza o Executivo Municipal a conceder isenção do pagamento de IPTU e de ITIV, quando for o caso, os imóveis interditados ou perdidos por desmoronamento em função de circunstâncias de emergência provocado por qualquer catástrofe natural ou estrutural de edificação, pelo prazo que durar a concessão do benefício de que trata esta Lei.
 
 **§ 3º** - Fica a Prefeitura Municipal autorizada instalar, imediatamente, as famílias e/ou pessoas desabrigadas em pousadas e hotéis do Município de Natal até o recebimento do valor correspondente ao Programa Social de Auxílio Moradia.
 

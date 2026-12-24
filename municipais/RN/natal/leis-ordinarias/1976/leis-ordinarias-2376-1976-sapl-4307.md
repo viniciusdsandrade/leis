@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/4307"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1976/4307/lei02376-76.pdf"
 sha256_fonte: "9e160d5e1ab04b993ab881c76e3b3b8b16d505e57ee32bce3cc470cc29e1f72e"
-sha256_texto: "fdc464f91b7b613a55bc274acdf3e8b87ad2c73451e4d64958b7249d3ea11971"
+sha256_texto: "92f1b745df1230bf5430e14cf130edee433466399136d5c04856d4056325b10c"
 baixado_em: "2026-12-22"
 ---
 
@@ -48,9 +48,7 @@ Parágrafo Único - E facultado aos servidores mencionados neste artigo o direit
 
 **Art. 7º** - Nos cálculos para a fixação dos valores correspondentes ao vencimento, salário ou provento dos servidores municipais, atingidos por esta Lei, Seráo as fraçoes de hum cruzeiro arredondadas para a unidade imediatamente superior.
 
-**Art. 8º** - Os servidores atingidos pela presente Lei perceberao o aumento independentemente de apostila de seus títulos, ficando, entretanto, obrigados a apresentá-los, para esse fim, ao órgão de Pessoal, no prazo
-
-de 90 (noventa) dias, a partir da vigencia desta Lei.
+**Art. 8º** - Os servidores atingidos pela presente Lei perceberao o aumento independentemente de apostila de seus títulos, ficando, entretanto, obrigados a apresentá-los, para esse fim, ao órgão de Pessoal, no prazo de 90 (noventa) dias, a partir da vigencia desta Lei.
 
 **Art. 9º** - Fica o Executivo Municipal autorizado a abrir, no corrente exercício, o crédito adicional necessário ao cumprimento desta Lei.
 

@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/8651"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2016/8651/lei06602-16.pdf"
 sha256_fonte: "9c0d887f16e18d75ef566fdcc61c06d34a0ca7a7463199ed7d7379a54406ba97"
-sha256_texto: "1b4234a75d5d8e88bc8ab45237eb3f8121a7dedb182e592396b749e20cf02609"
+sha256_texto: "accca1dd22ccfc4a7a993bc41d9319bb6b4dcbdc633941485bfd7253433a5766"
 baixado_em: "2026-12-22"
 ---
 
@@ -116,9 +116,7 @@ b) apliquem-se, no que couberem, os dispostos nos Artigos 5º e 6º deste Diplom
 
 CAPÍTULO ÚNICO
 
-**Art. 8º** - Determina que os valores constantes na Lei Orçamentária Anual - exercício 2016, devem ser tomados como referenciais e interpretados como resultado de instrumento de planejamento, comprometidos com os programas e ações elencadas, em perfeita harmonia com a
-
-programação das despesas expressas na Lei orçamentária vigente e seus créditos adicionais.
+**Art. 8º** - Determina que os valores constantes na Lei Orçamentária Anual - exercício 2016, devem ser tomados como referenciais e interpretados como resultado de instrumento de planejamento, comprometidos com os programas e ações elencadas, em perfeita harmonia com a programação das despesas expressas na Lei orçamentária vigente e seus créditos adicionais.
 
 **Art. 9º** - Fica autorizado o Poder Executivo, através da Secretaria Municipal de Planejamento, implantar e executar um sistema de informação, controle e avaliação, destinado a monitorar o desempenho das metas físicas e financeiras da Lei Orçamentária Anual, com sazonalidade quadrimestral, preconizando o controle social.
 

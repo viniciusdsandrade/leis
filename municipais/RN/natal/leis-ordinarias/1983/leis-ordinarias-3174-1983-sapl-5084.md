@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/5084"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1983/5084/lei03174-83.pdf"
 sha256_fonte: "283c26514cb76d93d4a9d570f68dc223baf637e49ce4769812d6f114e8536ba8"
-sha256_texto: "2c6e002bf96f45b612acb768c5e09b987c8a5180aa0b45391ac4ddb91d9a1c21"
+sha256_texto: "4ebdf703dd17bc09e4ad176e077cd15c84d62b10d0cd387830ebc9138408f390"
 baixado_em: "2026-12-22"
 ---
 
@@ -78,9 +78,7 @@ Parágrafo Único - Fica ainda o Poder Executivo autorizado a realizar durante a
 
 I - Reforçar dotações, especialmente as relativas a encargos com Pessoal, utilizando como recurso a Reserva de Contingência.
 
-II - Suprir insuficiência nas dotações das Unidades Orçamentárias, utilizando como recurso as
-
-disponibilidades caracterizadas no § 1º do art. 43, da Lei Federal nº 4.30, de 17 de março de 1964.
+II - Suprir insuficiência nas dotações das Unidades Orçamentárias, utilizando como recurso as disponibilidades caracterizadas no § 1º do art. 43, da Lei Federal nº 4.30, de 17 de março de 1964.
 
 Art 6º - Os créditos especiais e extraordinários, autorizados no exercício financeiro de 1983, ao serem reabertos na forma do § 4º do Art. 62, da Constituição Federal, serão reclassificados em conformidade com a presente Lei.
 

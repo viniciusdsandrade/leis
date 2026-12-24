@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/3162"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1966/3162/lei01517-66.pdf"
 sha256_fonte: "9a32fd57d9c4591900fd68fd569b872da684fddafbaa72f9af78807cd703b527"
-sha256_texto: "d85f68f3685e3b2ca395adb8ca05fe58b568e24fd7f82319e5809a703d68bf44"
+sha256_texto: "fea0e6fdff5b07bd0ad9c8dee1acdf8bf517a72d143842f1b0765f3f2c4fe3b0"
 baixado_em: "2026-12-22"
 data_no_cadastro: "1966-02-16"
 observacao_data: "Data do fecho do Prefeito no texto integral; a ficha do SAPL traz a da publicação."
@@ -65,9 +65,7 @@ e) - auxilios dos Governos Federal e Estadual ou de outras entidades de coopera�
 
 **Art. 5º** - A Assessoria de Planejamento aplicará os recursos em iniciativas enquadradas nas finalidades do FUNDO e que sejam consideradas prioritárias para o desenvolvimento do Município de Natal.
 
-**§ 1º** - Fica o PODER EXECUTIVO autorizado a expedir decreto, contendo os critérios de prioridade elaborados
-
-pela Assessoria de Planejamento, no prazo de 90 (noventa) dias, para efeito de regulamentação da aplicação dos cursos do FUNDO.
+**§ 1º** - Fica o PODER EXECUTIVO autorizado a expedir decreto, contendo os critérios de prioridade elaborados pela Assessoria de Planejamento, no prazo de 90 (noventa) dias, para efeito de regulamentação da aplicação dos cursos do FUNDO.
 
 **§ 2º** - Os critérios de prioridade a que alude o parágrafo anterior orientarão os setores de aplicação dos recursos do FUNDO, até que seja aprovado o Plano Diretor da cidade.
 

@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/6470"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1994/6470/lei04546-94.pdf"
 sha256_fonte: "60d593294d26bf556be0e3a1fc17f2a6a1226f4355c43af1f383af4f5fc25d72"
-sha256_texto: "c888d19d729b5a82b7b6053c813d61f4ec44e2816a1b45750347a86835fbde18"
+sha256_texto: "3e0aabc93d32792a1a0d3d40860cb4393f23175b5c8babc588038ea9d0baa2df"
 baixado_em: "2026-12-22"
 ---
 
@@ -98,9 +98,7 @@ VII - nome e telefone de contato do Técnico responsável pela operação.
 
 **Art. 8º** - Os veículos transportadores de produtos perigosos, quando não carregados, só poderão circular no Município após a devida descontaminação em locais credenciados pela Fundação do Meio Ambiente de Natal/RN -DETRAN/STU.
 
-Parágrafo Único - O credenciamento referido no "caput" será feito a partir do requerimento a ser
-
-encaminhado pelo interessado a Fundação do Meio Ambiente de Natal.
+Parágrafo Único - O credenciamento referido no "caput" será feito a partir do requerimento a ser encaminhado pelo interessado a Fundação do Meio Ambiente de Natal.
 
 **Art. 9º** - Aos infratores da presente Lei e seu regulamento, serão aplicados, conforme gravidade da infração, as seguintes penalidades:
 

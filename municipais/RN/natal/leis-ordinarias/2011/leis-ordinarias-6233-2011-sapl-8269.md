@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/8269"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2011/8269/lei06233-11.pdf"
 sha256_fonte: "44b25bf47ba171cdcaa671e03e9679d20612edaa3f3769da90b8fcc98f3de6a4"
-sha256_texto: "07080174c4d50a428792e28d7e6f8cc833d77ae5a8633db389ce92c614e05ff4"
+sha256_texto: "36c12333faf561af3d5e78a52b3594a1a02dec67a8b7a23449889b9f2bfd47db"
 baixado_em: "2026-12-22"
 ---
 
@@ -44,9 +44,7 @@ III - na terceira vez, interdição do estabelecimento e suspensão do alvará d
 
 **§ 1°** - Na hipótese do inciso III deste artigo será assegurado ao infrator o prazo de 48 (quarenta e oito) horas para apresentar defesa, a partir da sua ciência, devendo a autoridade administrativa decidir incontinenti.
 
-**§ 2°** - Na decisão a que se refere o parágrafo anterior será levada em conta a demonstração inequívoca de força maior, ou caso fortuito, impeditivo do cumprimento no artigo 1°, além de outros fatores argüidos na
-
-defesa.
+**§ 2°** - Na decisão a que se refere o parágrafo anterior será levada em conta a demonstração inequívoca de força maior, ou caso fortuito, impeditivo do cumprimento no artigo 1°, além de outros fatores argüidos na defesa.
 
 **§ 3°** - Acolhido o procedimento administrativo lavrado, o estabelecimento somente voltará a funcionar regularmente com o pagamento, do dobro da multa condenatória, prevista no inciso II, deste artigo.
 

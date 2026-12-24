@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/8087"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2010/8087/lei06044-10.pdf"
 sha256_fonte: "286a03283c3dc822b1fde5a57416bcfbd1aab8c3ab73cc24a59887318bc43700"
-sha256_texto: "ae1e0145c6f1b1c7d6a8be734f268bf67164ad36b243ab116abf76e9da14d01c"
+sha256_texto: "fc8d87aa7221316ebb52fd7d05f4a60df886b3bc882a6516a3fde40ec43bf098"
 baixado_em: "2026-12-22"
 ---
 
@@ -96,9 +96,7 @@ Parágrafo Único - Todo material que exceder à cota fixada neste artigo dever�
 
 **§ 3º** - O valor da taxa de reserva de vaga, a que se refere ao parágrafo 2º, despedida pelo educando no ato da matrícula deverá ser descontada da primeira prestação;
 
-**Art. 9º** - São proibidas a suspensão de provas, a retenção de histórico e demais documentos escolares,
-
-sendo vedada, ainda, a aplicação de quaisquer outras penalidades pedagógicas por motivo de inadimplemento.
+**Art. 9º** - São proibidas a suspensão de provas, a retenção de histórico e demais documentos escolares, sendo vedada, ainda, a aplicação de quaisquer outras penalidades pedagógicas por motivo de inadimplemento.
 
 **Art. 10** - Os descontos concedidos aos educandos, em razão do adimplemento da prestação no prazo convencionado, deverão ser estendidos aos demais, independentemente da data do pagamento.
 

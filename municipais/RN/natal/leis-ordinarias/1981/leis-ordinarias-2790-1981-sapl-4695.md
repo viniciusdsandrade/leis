@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/4695"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1981/4695/lei02790-81.pdf"
 sha256_fonte: "02fc8c138eecc85ca71c6b10926c50322ba49acc9c1977dee5d230a0acf34137"
-sha256_texto: "2c630888a7eab1e191debf2ddb95aaaa9d3316e10526545ca0b0382844ae4c1c"
+sha256_texto: "502d4935aee2d5f15fcfbdc80b25f4d147cf8ea6b781b55434bfcdf622b0cd56"
 baixado_em: "2026-12-22"
 ---
 
@@ -74,9 +74,7 @@ XI LUIZ BEZERRA DA COSTA, o terreno situado no bairro de santos reis com os segu
 
 NORTE - Terreno Municipal não aforado........................... c/ 19,15m S U L - Severino Miguel Anselmo ................................. c/ 19,15m LESTE - Terreno Municipal não aforado ........................... c/ 4,70m OESTE - Rua da Esperança............................................... c/ 6,05m
 
-XII MARIA DIAS MEDEIROS, o terreno situado no bairro de santos reis com os seguintes limites e
-
-dimensões:
+XII MARIA DIAS MEDEIROS, o terreno situado no bairro de santos reis com os seguintes limites e dimensões:
 
 NORTE - Terreno Municipal não aforado.................. c/ 1,80m S U L - Rua da Esperança ...................................... c/ 3,75m LESTE - Terreno Municipal não aforado ................... c/ 10,20m OESTE - Rua Vietnã .......c/ 6,20m mais.................... c/ 3,65m
 

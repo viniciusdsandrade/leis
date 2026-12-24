@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/6479"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1994/6479/lei04555-94.pdf"
 sha256_fonte: "bc4630c2dbeffef3204ff5fc3c847fb91484acc90874a991b29cb60b96db0d18"
-sha256_texto: "32605734d7bc82e457d5b89112a1f5a1c9fce615fb0f3b66cf7a05b680b60d49"
+sha256_texto: "7de166811c590389612470d5a30e799d5386bb0d8849966a75b66b57b62a5124"
 baixado_em: "2026-12-22"
 ---
 
@@ -50,9 +50,7 @@ II - que faltarem injustificadamente.
 
 **Art. 5°** - A presente gratificação, por ser de desempenho, não se estende aos inativos e não esta sujeita a incidência do desconto para o IPREVINAT.
 
-**Art. 6°** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em
-
-contrário.
+**Art. 6°** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Sala das Sessões, em Natal, 05 de julho de 1994.
 

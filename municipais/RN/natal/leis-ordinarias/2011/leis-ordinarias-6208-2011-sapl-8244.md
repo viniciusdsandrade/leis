@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/8244"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2011/8244/lei06208-11.pdf"
 sha256_fonte: "6546e1f10892c1cb6c15acca3ce280e07dfd114d997d8237a421f794724b3d53"
-sha256_texto: "db963cc20eaab1f5fe3d54fddc15428164f7b31e595d619e24ad7f7aeca5a881"
+sha256_texto: "0455c5f9526d93599750de6b6c1395c3edfea41806b5aa8e6ffc4aaf9cee81a1"
 baixado_em: "2026-12-22"
 ---
 
@@ -42,9 +42,7 @@ A PREFEITA MUNICIPAL DE NATAL: FAÇO SABER que a Câmara Municipal aprovou e eu 
 
 **Art. 6º** - O Poder Executivo regulamentará esta Lei no prazo de 120 (cento e vinte dias) dias a contar de sua publicação.
 
-**Art. 7º** - O disposto na presente Lei não fere os Artigos 5° e 55° da Lei Orgânica do Município, e as eventuais despesas decorrentes da execução desta Lei, sob responsabilidade do Poder Executivo do Município do Natal, deverão ser procedentes da Fonte 111, suplementadas se
-
-necessário.
+**Art. 7º** - O disposto na presente Lei não fere os Artigos 5° e 55° da Lei Orgânica do Município, e as eventuais despesas decorrentes da execução desta Lei, sob responsabilidade do Poder Executivo do Município do Natal, deverão ser procedentes da Fonte 111, suplementadas se necessário.
 
 **Art. 8º** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 

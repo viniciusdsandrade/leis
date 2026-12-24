@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/7867"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2008/7867/lei05837-08.pdf"
 sha256_fonte: "2019634132292fca34f68b66d3b1d9cf6e7f762406a1efde8f8edfdd25fb2123"
-sha256_texto: "33fa6649c03802006d2412881adb9e675c69ad3f898b908819953f4cd95e3cbf"
+sha256_texto: "129cbe0c5652abc2e12c9e4dcabaff8810017f39af7a78052ab22795db041833"
 baixado_em: "2026-12-22"
 ---
 
@@ -86,9 +86,7 @@ V - promover a interlocução municipal das instituições que estão diretament
 
 VI - monitorar o sistema de atenção integral às urgências quanto à sua acessibilidade e resolubilidade, em seus componentes da atenção pré-hospitalar fixa, pré-hospitalar móvel, urgências hospitalares e sistema de atenção pós-hospitalar;
 
-V - avaliar sistematicamente os fluxos pactuados e os espontâneos de pacientes em direção aos
-
-serviços de urgência, propondo correções quando necessário, com base no Plano Municipal de Atenção às Urgências e Emergências e na análise das necessidades não atendidas;
+V - avaliar sistematicamente os fluxos pactuados e os espontâneos de pacientes em direção aos serviços de urgência, propondo correções quando necessário, com base no Plano Municipal de Atenção às Urgências e Emergências e na análise das necessidades não atendidas;
 
 VI - compilar, consolidar dados e realizar a análise epidemiológica das demandas direcionadas às Centrais do Serviço de Atendimento Móvel de Urgência, no âmbito municipal, identificando lacunas assistenciais e subsidiando ações de planejamento ou investimento e de controle do Sistema Único de Saúde;
 
@@ -144,9 +142,7 @@ III - ser capaz de refletir a relação entre a oferta disponível e as necessid
 
 IV - subsidiar o planejamento das correções necessárias para adequar a relação acima mencionada, sempre que se observar deficiência de oferta no exercício cotidiano da regulação médica das urgências;
 
-V - articular ações harmonizadoras e ordenadoras buscando a resposta mais eqüitativa possível frente
-
-às necessidades expressas e devidamente hierarquizadas;
+V - articular ações harmonizadoras e ordenadoras buscando a resposta mais eqüitativa possível frente às necessidades expressas e devidamente hierarquizadas;
 
 VI - estar articulada com os serviços de controle, avaliação, auditoria e vigilância em saúde, permitindo a utilização dos recursos do Sistema de forma harmônica, de acordo com uma hierarquia de necessidades;
 
@@ -258,9 +254,7 @@ XI - providenciar os recursos auxiliares de diferentes naturezas necessários pa
 
 XII - notificar as unidades que irão receber pacientes, informando às equipes médicas receptoras as condições clínicas dos pacientes e possíveis recursos necessários;
 
-XIII - permear o ato médico de regular por um conceito ampliado de urgência, acolhendo a necessidade
-
-expressa por cada cidadão, definindo para cada um a melhor resposta, não se limitando apenas a conceitos médicos preestabelecidos ou protocolos disponíveis;
+XIII - permear o ato médico de regular por um conceito ampliado de urgência, acolhendo a necessidade expressa por cada cidadão, definindo para cada um a melhor resposta, não se limitando apenas a conceitos médicos preestabelecidos ou protocolos disponíveis;
 
 XIV - constituir-se em "observatório privilegiado da saúde e do sistema", com capacidade de monitorar de forma dinâmica, sistematizada, e em tempo real, todo o seu funcionamento;
 

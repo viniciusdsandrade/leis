@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/9392"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2026/9392/lei_no_8.192_2026.pdf"
 sha256_fonte: "d5fa415af86dac3a297c3d11a2525ee27bac06204af22d7d37b4837a77ba15b0"
-sha256_texto: "4fcd498fd939f44884059d9218bd487abae1f5cbb899407595b1045c9ad05da4"
+sha256_texto: "6b7d45e7167f3f125f9fde195cb2972fc3f0355241fce219b821eafac39a11f1"
 baixado_em: "2026-12-22"
 ---
 
@@ -38,9 +38,7 @@ O PREFEITO MUNICIPAL DE NATAL FAÇO SABER que a Câmara Municipal de Natal aprov
 
 **Art. 3º** Para fins de aplicação e regulamentação desta Lei serão observados, entre outros, os princípios da isonomia, da capacidade contributiva, da transparência, da moralidade, da publicidade, da razoável duração dos processos e da eficiência, resguardadas as informações protegidas por sigilo.
 
-**Parágrafo único.** A observância do princípio da transparência será efetivada, entre outras ações, pela divulgação, em meio eletrônico, de todos os termos de transação celebrados por contribuintes, com informações que viabilizem o atendimento do
-
-princípio da isonomia, resguardadas as legalmente protegidas por sigilo, especialmente pelo:
+**Parágrafo único.** A observância do princípio da transparência será efetivada, entre outras ações, pela divulgação, em meio eletrônico, de todos os termos de transação celebrados por contribuintes, com informações que viabilizem o atendimento do princípio da isonomia, resguardadas as legalmente protegidas por sigilo, especialmente pelo:
 
 I – extrato de todos os termos de transação tributária, indicando, individualmente:
 
@@ -100,9 +98,7 @@ V – renunciar a quaisquer alegações de direito, atuais ou futuras, sobre as 
 
 VI – peticionar nos processos administrativos tributários que tenham por objeto as dívidas envolvidas na transação, inclusive em fase recursal, para noticiar a celebração do ajuste; e
 
-VII – peticionar nos processos judiciais que tenham por objeto as dívidas envolvidas na transação, inclusive em fase recursal, para noticiar a celebração do ajuste, informando expressamente que arcará com o pagamento da verba honorária devida
-
-a seus patronos e com as custas incidentes sobre a cobrança.
+VII – peticionar nos processos judiciais que tenham por objeto as dívidas envolvidas na transação, inclusive em fase recursal, para noticiar a celebração do ajuste, informando expressamente que arcará com o pagamento da verba honorária devida a seus patronos e com as custas incidentes sobre a cobrança.
 
 **§1º** A proposta de transação deferida importa em aceitação plena e irretratável de todas as condições estabelecidas nesta Lei e em sua regulamentação, de modo a constituir confissão irrevogável e irretratável dos créditos abrangidos pela transação, nos termos dos artigos 389 a 395 do Código de Processo Civil.
 
@@ -166,9 +162,7 @@ VIII – a não observância de quaisquer disposições desta Lei, do termo ou d
 
 **§4º** Aos contribuintes com transação rescindida é vedada, pelo prazo de 02 (dois) anos, contado da ciência da rescisão, a formalização de nova transação, ainda que relativa a débitos distintos.
 
-**§5º** Verificada por qualquer meio a falsidade das declarações ou documentos
-
-apresentados pelo devedor, o acordo deve ser imediatamente rescindido por ato da administração e os fatos serão objeto de representação fiscal para fins penais.
+**§5º** Verificada por qualquer meio a falsidade das declarações ou documentos apresentados pelo devedor, o acordo deve ser imediatamente rescindido por ato da administração e os fatos serão objeto de representação fiscal para fins penais.
 
 **Art. 15.** A apresentação de proposta de transação não produz efeito suspensivo sobre a exigibilidade dos créditos por ela abrangidos nem o andamento das respectivas execuções fiscais.
 
@@ -264,9 +258,7 @@ III – conceder prazo de quitação dos créditos superior a 120 (cento e vinte
 
 **§1º** A proposta de transação e a eventual adesão por parte do sujeito passivo não poderão ser invocadas como fundamento jurídico ou prognose de sucesso da tese sustentada por qualquer das partes e serão compreendidas, exclusivamente, como medida vantajosa diante das concessões recíprocas.
 
-**§2º** A proposta de transação deverá, preferencialmente, versar sobre controvérsia
-
-restrita a segmento econômico ou produtivo, a grupo ou universo de contribuintes ou a responsáveis delimitados, vedada, em qualquer hipótese, a alteração de regime jurídico tributário.
+**§2º** A proposta de transação deverá, preferencialmente, versar sobre controvérsia restrita a segmento econômico ou produtivo, a grupo ou universo de contribuintes ou a responsáveis delimitados, vedada, em qualquer hipótese, a alteração de regime jurídico tributário.
 
 **§3º** Considera-se controvérsia jurídica relevante e disseminada a que trate de questões tributárias que ultrapassem os interesses subjetivos da causa.
 
@@ -300,9 +292,7 @@ II – sujeitar-se, em relação aos fatos geradores futuros ou não consumados,
 
 III – desistir de recursos administrativos tratando do tema.
 
-**§4º** Será indeferida a solicitação de adesão que não importar em extinção do litígio administrativo ou judicial, ressalvadas as hipóteses em que ficar demonstrada a
-
-inequívoca cindibilidade do objeto.
+**§4º** Será indeferida a solicitação de adesão que não importar em extinção do litígio administrativo ou judicial, ressalvadas as hipóteses em que ficar demonstrada a inequívoca cindibilidade do objeto.
 
 **Art. 24.** Conforme as disposições desta Seção são vedadas:
 
@@ -332,9 +322,7 @@ III – o oferecimento, a substituição ou a alienação de garantias e de cons
 
 **Art. 29.** O Núcleo de Transação Tributária será formado por um Procurador efetivo lotado na Procuradoria Fiscal, a ser designado pelo Procurador-Geral do Município, e pelo Procurador-Chefe da Procuradoria Fiscal.
 
-**§1º** Poderão atuar junto ao Núcleo, mediante designação ou cooperação institucional, servidores da Procuradoria-Geral do Município, da Secretaria Municipal de Finanças e de outros órgãos da Administração Municipal, sempre que a natureza
-
-da matéria assim exigir.
+**§1º** Poderão atuar junto ao Núcleo, mediante designação ou cooperação institucional, servidores da Procuradoria-Geral do Município, da Secretaria Municipal de Finanças e de outros órgãos da Administração Municipal, sempre que a natureza da matéria assim exigir.
 
 **§2º** Os membros do Núcleo deverão atuar com independência técnica, observando os princípios da legalidade, impessoalidade, moralidade, eficiência, transparência, isonomia, capacidade contributiva, boa-fé objetiva e preservação do interesse público.
 
@@ -368,9 +356,7 @@ XIII – sugerir a edição de atos normativos, orientações internas e manuais
 
 XIV – exercer outras atribuições relacionadas à implementação e aperfeiçoamento da política municipal de transação tributária.
 
-**Art. 31.** O Procurador-Geral do Município poderá delegar ao Núcleo de Transação Tributária a prática de atos relacionados à instrução, celebração, acompanhamento
-
-e rescisão dos acordos de transação.
+**Art. 31.** O Procurador-Geral do Município poderá delegar ao Núcleo de Transação Tributária a prática de atos relacionados à instrução, celebração, acompanhamento e rescisão dos acordos de transação.
 
 #### CAPÍTULO II DA COBRANÇA DA DÍVIDA ATIVA
 

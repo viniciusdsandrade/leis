@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/3706"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2024/3706/lei_no_7.740_2024.pdf"
 sha256_fonte: "9306ee442f3543433e997e87f22aaab085566ae9933d5497b988f2f150ec5343"
-sha256_texto: "323b55bb0046765f660c6d5a3f9f47781ae20c662715e0e4899f507972a4da39"
+sha256_texto: "45b7778ab3574f2a5044c11b828c0ed47ee21cf7d23feecb90e09bedac7ba667"
 baixado_em: "2026-12-22"
 ---
 
@@ -52,9 +52,7 @@ O PRESIDENTE DA CÂMARA MUNICIPAL DO NATAL, FAÇO SABER que a Câmara Municipal 
 
 **Art. 5º** Os estabelecimentos cujas atividades econômicas sejam classificadas como Nível de Risco I, também denominado Baixo Risco A, ou Risco Leve, Irrelevante ou Inexistente, conforme definido em Legislação específica, poderão iniciar o funcionamento de suas atividades sem a inspeção sanitária prévia, e sem emissão de licenciamento sanitário, ficando sujeitas à fiscalização posterior do funcionamento da empresa e do exercício da atividade econômica.
 
-**Parágrafo único.** Havendo interesse do estabelecimento, definido no caput, na obtenção do alvará, estará ele sujeito à inspeção sanitária, mediante a
-
-comprovação do cumprimento das normas jurídicas e os regulamentos técnicos, sanitários e ambientais específicos, necessárias ao seu funcionamento, conforme o ramo de atividade pretendido.
+**Parágrafo único.** Havendo interesse do estabelecimento, definido no caput, na obtenção do alvará, estará ele sujeito à inspeção sanitária, mediante a comprovação do cumprimento das normas jurídicas e os regulamentos técnicos, sanitários e ambientais específicos, necessárias ao seu funcionamento, conforme o ramo de atividade pretendido.
 
 **Art. 6º** Nos estabelecimentos cujas atividades econômicas sejam classificadas como Nível de Risco II, também denominado Baixo Risco B, Médio Risco, ou Risco Moderado, conforme definido em Legislação específica, a Vigilância sanitária poderá expedir Alvará Sanitário Provisório, permitindo que o estabelecimento possa dar início às suas operações imediatamente após o ato de registro empresarial, sem a necessidade de vistorias prévias, mediante declaração de ciência e responsabilidade, quanto à observância das normas aplicáveis.
 

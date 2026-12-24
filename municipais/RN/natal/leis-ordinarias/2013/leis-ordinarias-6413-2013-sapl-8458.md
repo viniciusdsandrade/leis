@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/8458"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2013/8458/lei06413-13.pdf"
 sha256_fonte: "580706b588c5e78b7b86e45a092367aaa113cfece531c984e3a1544376058946"
-sha256_texto: "ea5f4a8a6c55403a1886fba90bc773c801743db5524b11efdc51a0edae7534e6"
+sha256_texto: "a7a698ee566f195246403661f4360ea9ad4862b18656009235aee4fb97d838dd"
 baixado_em: "2026-12-22"
 ---
 
@@ -48,9 +48,7 @@ II- transferência voluntária e facultativa do professor para outra escola, cas
 
 III- assistência ao professor que sofre ameaças, bem como a todos os membros da comunidade escolar envolvidos..
 
-**Art. 5º** - As medidas orientadoras e preventivas destinadas à inibição da violência contra
-
-professores poderão contar com o apoio de instituições públicas voltadas ao estudo e combate às violências.
+**Art. 5º** - As medidas orientadoras e preventivas destinadas à inibição da violência contra professores poderão contar com o apoio de instituições públicas voltadas ao estudo e combate às violências.
 
 **Art. 6º** - As despesas decorrentes da execução desta Lei correrão a conta de dotações orçamentárias próprias.
 

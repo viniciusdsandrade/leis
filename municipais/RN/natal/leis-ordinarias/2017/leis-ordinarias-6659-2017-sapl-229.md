@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/229"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2017/229/lei_no_6659.17.pdf"
 sha256_fonte: "045196779a0fbc84ea560233baf520455078224b3c6845046a7138398e9b17e6"
-sha256_texto: "8fd7a68cc5b318553aae61b2dd8eaf487193ecf15ab725d8f11060bc69d508ed"
+sha256_texto: "a91681dd285533b6d133ff2933bfdeb9e759ea6f611c2cbdeecef1b057c705af"
 baixado_em: "2026-12-22"
 ---
 
@@ -42,9 +42,7 @@ O PREFEITO MUNICIPAL DE NATAL, Faço saber que a Câmara Municipal aprovou e eu 
 
 a) O estabelecimento que venha a ser instalado para comercialização de produtos farmacêuticos, com área de vendas superior a 100m² (cem metros quadrados), que não disponha de sanitário unissex nos termos do Artigo 1º, será advertido a construir em um prazo de 180 (cento e oitenta) dias, a contar da data da fiscalização e da primeira notificação.
 
-b) Decorrido 180 (cento e oitenta) dias da data da primeira notificação, a COVISA retornará ao estabelecimento e, não constatando o cumprimento
-
-do disposto no caput do Artigo 1º desta Lei, aplicará multa no valor de: R$ 800,00 (oitocentos reais);
+b) Decorrido 180 (cento e oitenta) dias da data da primeira notificação, a COVISA retornará ao estabelecimento e, não constatando o cumprimento do disposto no caput do Artigo 1º desta Lei, aplicará multa no valor de: R$ 800,00 (oitocentos reais);
 
 c) No caso de uma terceira advertência, sem que tenha havido o cumprimento da obrigação prevista no Artigo 1º, o valor da multa corresponderá a R$ 4.000,00 (quatro mil reais). Havendo reincidência, a multa será de R$ 8.000,00 (oito mil reais).
 

@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/9095"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2026/9095/lei_no_8.089_2026.pdf"
 sha256_fonte: "d0c25ee467f7a8353143c2547f23640a326ae2432a5201c43998bf71a37c2227"
-sha256_texto: "f8b8cf6296fc826cf4d70b1fa1f0d964b3328a78d26487c731697c41fd01948d"
+sha256_texto: "7c1a80a01e816a0302f65e97df6da14e4a4447af2668f75814d8efe3fdbf6c07"
 baixado_em: "2026-12-22"
 ---
 
@@ -40,9 +40,7 @@ II – gratuidade, para os estudantes da rede pública municipal e da rede públ
 
 I – à Secretaria Municipal de Mobilidade Urbana – STTU, quanto ao benefício previsto no inciso I deste artigo;
 
-II – à Secretaria Municipal de Educação – SME, quanto ao benefício previsto
-
-no inciso II deste artigo.
+II – à Secretaria Municipal de Educação – SME, quanto ao benefício previsto no inciso II deste artigo.
 
 **Art. 3º** Os benefícios de que trata este Capítulo observarão o limite de 120 (cento e vinte) passagens por mês.
 
@@ -416,9 +414,7 @@ IX – fornecer informações enganosas sobre seus dados, o cancelamento do bene
 
 **Art. 30.** Caso os benefícios previstos nos arts. 14, 22 e 23 conflitem com aqueles previstos nas Seções I, II, III ou IV do Capítulo III desta Lei, será aplicado o benefício mais vantajoso ao passageiro.
 
-**Art. 31.** Os recursos destinados ao pagamento dos benefícios instituídos por esta Lei, quando a assunção dos custos couber ao órgão gestor do benefício, correrão à conta das dotações orçamentárias próprias dos órgãos responsáveis,
-
-notadamente a Secretaria Municipal de Educação (SME) e a Secretaria Municipal de Mobilidade Urbana (STTU), devendo ser utilizados recursos provenientes das respectivas fontes municipais, observadas as normas de direito financeiro e a legislação orçamentária vigente.
+**Art. 31.** Os recursos destinados ao pagamento dos benefícios instituídos por esta Lei, quando a assunção dos custos couber ao órgão gestor do benefício, correrão à conta das dotações orçamentárias próprias dos órgãos responsáveis, notadamente a Secretaria Municipal de Educação (SME) e a Secretaria Municipal de Mobilidade Urbana (STTU), devendo ser utilizados recursos provenientes das respectivas fontes municipais, observadas as normas de direito financeiro e a legislação orçamentária vigente.
 
 **§ 1º** A execução das despesas de que trata o caput deverá observar a disponibilidade orçamentária e financeira, bem como as regras da Lei Complementar Federal nº 101, de 4 de maio de 2000.
 

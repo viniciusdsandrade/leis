@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/4962"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1982/4962/lei03054-82.pdf"
 sha256_fonte: "b066d9c113deb4972be748a8536bb80af5fdc65388d039a996f3fff32902cb34"
-sha256_texto: "a5a26d19fabfd19e6d15281c7b113cae2b86f3619b0f7787694262e4ced9ec2e"
+sha256_texto: "0ef39bfd7aa91768a9fc61d88a2f6d44414e2e46f7d7da1431a1afd76675255e"
 baixado_em: "2026-12-22"
 ---
 
@@ -70,9 +70,7 @@ I - Reforçar dotações, especialmente as relativas a encargos com Pessoal, utl
 
 II - Suprir insuficiência nas dotações das Unidades Orçamentárias, utilizando como recursos as disponibilidades caracterizadas no § 1º do Art. 43, da Lei Federal nº 4.320, de 17 de março de 1964.
 
-**Art. 6º** - Os créditos especiais e extraordinários, autorizados no exercício financeiro de 1982, ao serem
-
-reabertos na forma do § 4º do Art. 62, da Constituição Federal, serão reclassificados em conformidade com a presente Lei.
+**Art. 6º** - Os créditos especiais e extraordinários, autorizados no exercício financeiro de 1982, ao serem reabertos na forma do § 4º do Art. 62, da Constituição Federal, serão reclassificados em conformidade com a presente Lei.
 
 **Art. 7º** - Esta Lei entra em vigor na data de sua publicação e produzirá seus efeitos a partir de 1º de janeiro de 1983, revogadas as disposições em contrário.
 

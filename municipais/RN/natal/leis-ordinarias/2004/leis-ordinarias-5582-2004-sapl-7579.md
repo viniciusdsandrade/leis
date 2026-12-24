@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/7579"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2004/7579/lei05582-04.pdf"
 sha256_fonte: "6d83b9e686f793ce0070f02c3d95f3497bdda6b873a1481059f874782c16830a"
-sha256_texto: "7a648c97504f89852cd7a5de9944b113630d4ffd28f4b997d8ebe7f3aa065c36"
+sha256_texto: "cd2efb8aba5708a7462fa80daeba3eccabcec6f1b7111b74b16b1c21e0594c58"
 baixado_em: "2026-12-22"
 ---
 
@@ -68,9 +68,7 @@ f) 01 (um) representante dos movimentos de lutas pelos direitos humanos;
 
 g) 01 (um) representante das organizações não governamentais que atuam na área de prevenção e tratamento da síndrome da imuno deficiência adquirida."
 
-**Art. 2º** - Fica acrescentado ao art. 3º da Lei nº 4.007, de 22 de julho de 1991, um parágrafo único, com a seguinte redação: "Parágrafo Único - O Conselho Municipal de Saúde é presidido por um dos seus membros, escolhidos
-
-mediante eleição, através do voto direto e secreto, por maioria simples, exigido o comparecimento da maioria absoluta de seus integrantes em primeira reunião e em caso de falta de quorum, convocar uma nova reunião onde prevalecerá a maioria simples dos presentes."
+**Art. 2º** - Fica acrescentado ao art. 3º da Lei nº 4.007, de 22 de julho de 1991, um parágrafo único, com a seguinte redação: "Parágrafo Único - O Conselho Municipal de Saúde é presidido por um dos seus membros, escolhidos mediante eleição, através do voto direto e secreto, por maioria simples, exigido o comparecimento da maioria absoluta de seus integrantes em primeira reunião e em caso de falta de quorum, convocar uma nova reunião onde prevalecerá a maioria simples dos presentes."
 
 **Art. 3º** - Esta Lei entrará em vigor na data da sua publicação, revogadas as disposições em contrário.
 

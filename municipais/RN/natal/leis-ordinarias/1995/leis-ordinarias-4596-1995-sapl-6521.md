@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/6521"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1995/6521/lei04596-95.pdf"
 sha256_fonte: "1ea4680dfb16515ce1379f42f0afb0fcb63d654081b22785f8c2586b65abaf7c"
-sha256_texto: "edce87f9d949f643939d86c0f06765c0eb8576a5f1023fdd271a96039c231a5b"
+sha256_texto: "96fa23c44d99361b701891fec2bd3cbd1a10cb3992731a4fed61ab96a0862f1f"
 baixado_em: "2026-12-22"
 ---
 
@@ -140,9 +140,7 @@ V - Aplicar as penalidades legal e contratualmente previstas.
 
 **Art. 17** - Encampação ou resgate é a rescisão unilateral do contrato com a imediata retomada do serviço pelo Poder Concedente antes do término do prazo para concessão, por motivos de interesse público ou convivência administrativa, devidamente justificados.
 
-Parágrafo Único - O ato de encampação é prévio do Chefe do Executivo e sua efetivação deve ser seguida de justa indenização, sendo obrigatória a antecipação de valores provisórios nos
-
-termos estabelecidos no contrato.
+Parágrafo Único - O ato de encampação é prévio do Chefe do Executivo e sua efetivação deve ser seguida de justa indenização, sendo obrigatória a antecipação de valores provisórios nos termos estabelecidos no contrato.
 
 **Art. 18** - A intervenção será cabível, em caráter excepcional, com o fim exclusivo de assegurar regularidade e adequação na execução do serviço, bem como o fiel cumprimento das normas contratuais, regulamentares e leais pertinentes.
 

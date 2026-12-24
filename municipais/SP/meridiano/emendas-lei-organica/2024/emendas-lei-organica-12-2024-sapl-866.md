@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.meridiano.sp.leg.br/norma/866"
 fonte_texto: "https://sapl.meridiano.sp.leg.br/media/sapl/public/normajuridica/2024/866/elom_12.pdf"
 sha256_fonte: "1dedb460baa91fdd1624d574b02b260cd48e2c3080c0c77a53b100c7d4407ca0"
-sha256_texto: "51dcf5058603ce6ec7d297a14d3057433c6ebed5fcf4c4726bf4b08204dbfa05"
+sha256_texto: "da0c3a84c45bc49bd0f9e7ac1660cb296719cd2b3ad3b882aeeeedb7838368a7"
 baixado_em: "2026-10-15"
 ---
 
@@ -33,17 +33,13 @@ a) 62 (sessenta e dois) anos de idade e 35 (trinta e cinco) anos de contribuiç�
 
 b) 65 (sessenta e cinco) anos de idade, se homem, e 60 (sessenta) anos
 
-de idade, se mulher; e tempo mínimo de 10 (dez) anos de exercício no
-
-no cargo efetivo em que se dará a aposentadoria.
+de idade, se mulher; e tempo mínimo de 10 (dez) anos de exercício no serviço público federal, estadual, distrital e municipal e 5 (cinco) anos no cargo efetivo em que se dará a aposentadoria.
 
 c) O professor segurado que comprove efetivo exercício nas funções de magistério na Educação Infantil, no Ensino Fundamental e no Ensino Médio, terá direito à aposentadoria especial, com proventos integrais referente à última remuneração, desde que preencha, cumulativamente: 57 (cinquenta e sete) anos de idade, se homem, e 52 (cinquenta e dois) anos de idade, se mulher; ou 30 (trinta) anos de contribuição na função de magistério, se homem, e 25 (vinte e cinco) anos de contribuição na função de magistério, se mulher; e 10 (dez) anos, no mínimo, de exercício na função de magistério no serviço público e 5 (cinco) anos no cargo efetivo, na função de magistério, em que se dará a aposentadoria.”
 
 d) O servidor cujas atividades sejam exercidas com efetiva exposição a agentes nocivos químicos, físicos e biológicos prejudiciais à saúde, ou à
 
-associação desses agentes, vedada a caracterização por categoria profissional ou ocupação, será aposentado voluntariamente, desde que observados, cumulativamente os seguintes requisitos: 60 (sessenta) anos de idade; e 25 (vinte e cinco) anos de contribuição e de atividades com efetiva exposição; tempo mínimo de 10 (dez) anos de exercício no
-
-no cargo efetivo em que se dará a aposentadoria..
+associação desses agentes, vedada a caracterização por categoria profissional ou ocupação, será aposentado voluntariamente, desde que observados, cumulativamente os seguintes requisitos: 60 (sessenta) anos de idade; e 25 (vinte e cinco) anos de contribuição e de atividades com efetiva exposição; tempo mínimo de 10 (dez) anos de exercício no serviço público federal, estadual, distrital e municipal e 5 (cinco) anos no cargo efetivo em que se dará a aposentadoria..
 
 **Art. 2º** - Esta Emenda à Lei Orgânica Municipal entra em vigor na data de sua publicação.
 
@@ -53,7 +49,6 @@ A Mesa Diretora,
 
 EDIVAN CÁSSIO TONELOTE BENEDITO FRANCO DA COSTA
 
-Presidente Vice-Presidente
+Hash SHA256 do PDF original 38ff26da25f9f87a91b22e9ad2cf13a463f5be0a505c169070bf92ac1f06f8a2 Presidente Vice-Presidente
 
 RUI DIAS BARBOSA ISMAEL APARECIDO MARÇAL Primeiro Secretário Segundo Secretário
-

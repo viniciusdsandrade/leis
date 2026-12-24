@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/8672"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2016/8672/lei06623-16.pdf"
 sha256_fonte: "146d2a7a4a7a345245284503ead054b96c59285c011950ffc792cfd316aa1218"
-sha256_texto: "7dfe3189c444937cfed54d44fddb010302c893510e39fbf6d049c354c464cda4"
+sha256_texto: "3dbfbc10d074693745cc36aee3b8544bfa1ca5211625313cbc17bb76c0fce9c9"
 baixado_em: "2026-12-22"
 ---
 
@@ -42,9 +42,7 @@ RESOLVE:
 
 Área: 1.464,95m² Norte: Área Verde (Praça) com 83,60m; Sul: Rua Projetada nº 40 com 79,40m; Leste: Área Verde (Praça) com 28,20m; Oeste: Av. Pedro Álvares Cabral, com 8,35m Amarração: Área situada na Av. Pedro Álvares Cabral distando 32,45m da Rua Estrela do Leste.
 
-3) Desafetar a área abaixo caracterizada, referente a parte da Rua Projetada nº 40 do Conjunto Parque dos Coqueiros, Bairro de Nossa Senhora da Apresentação e afetá-la como praça, em quantidade suficiente
-
-para compensar a desafetação procedida no item 2.
+3) Desafetar a área abaixo caracterizada, referente a parte da Rua Projetada nº 40 do Conjunto Parque dos Coqueiros, Bairro de Nossa Senhora da Apresentação e afetá-la como praça, em quantidade suficiente para compensar a desafetação procedida no item 2.
 
 Área: 1.522,45m² Norte: Área Verde (Praça) com 73,40m; Sul: Equipamento Comunitário (Escola) com 72,45m; Leste: Rua Projetada nº 40 com 20,10m; Oeste: Rua Projetada nº 40 com 20,00m. Amarração: Área situada na Rua Projetada nº 40 distando 23,35m da Avenida dos Expedicionários.
 

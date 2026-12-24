@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/8526"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2014/8526/lei06481-14.pdf"
 sha256_fonte: "fcbaf7f5ff2397a21914014c3cb0456010e8c642f65d7279a7368c1d8f67ddd7"
-sha256_texto: "06a60bb6f85e9f688a282310e9c221a834779f88d58a77ca6c3600a5cae8cf2d"
+sha256_texto: "ce93d004382a51aa62c69bf9fd99a96b7a813b68a7d1e1f3b13ac1341dd6617d"
 baixado_em: "2026-12-22"
 ---
 
@@ -58,9 +58,7 @@ XII - as disposições finais.
 
 #### CAPÍTULO I DAS PRIORIDADES E METAS DA ADMINISTRAÇÃO MUNICIPAL
 
-**Art. 2º** - As metas e prioridades para na Lei Orçamentária de 2015, são especificadas no Anexo de Ações integrantes do Plano Plurianual - PPA para o quadriênio 2014-2017, instituído pela Lei nº 6.433, de 15.01.2014, as quais terão prioridades na alocação de recursos, não se constituindo,
-
-todavia, em limite à programação das despesas, cujas diretrizes estarão definidas em programas integrados em eixos estruturais, especificados a seguir:
+**Art. 2º** - As metas e prioridades para na Lei Orçamentária de 2015, são especificadas no Anexo de Ações integrantes do Plano Plurianual - PPA para o quadriênio 2014-2017, instituído pela Lei nº 6.433, de 15.01.2014, as quais terão prioridades na alocação de recursos, não se constituindo, todavia, em limite à programação das despesas, cujas diretrizes estarão definidas em programas integrados em eixos estruturais, especificados a seguir:
 
 I- Desenvolvimento Humano e da Cidadania
 
@@ -128,9 +126,7 @@ VIII - regularização fundiária.
 
 I - o princípio de justiça social implica assegurar, na elaboração e execução do orçamento, projetos e atividades que venham reduzir as desigualdades entre indivíduos e regiões da cidade, bem como combater a exclusão social;
 
-II - o princípio do controle social implica assegurar a todo cidadão a participação na elaboração e
-
-no acompanhamento do orçamento através dos Conselhos Setoriais, dos Fóruns do Orçamento Participativo e o do Conselho da Cidade do Natal - CONCIDADE.
+II - o princípio do controle social implica assegurar a todo cidadão a participação na elaboração e no acompanhamento do orçamento através dos Conselhos Setoriais, dos Fóruns do Orçamento Participativo e o do Conselho da Cidade do Natal - CONCIDADE.
 
 III - o princípio da transparência implica além da observância aos princípios constitucionais da legalidade, publicidade, eficiência e moralidade, na utilização de todos os meios disponíveis para garantir o efetivo acesso dos munícipes às informações relativas ao orçamento, dando prioridade a campanhas publicitárias em mídias escritas e audiovisuais em tempo hábil.
 
@@ -170,9 +166,7 @@ VIII - demonstrativo das receitas e despesas do orçamento fiscal e da seguridad
 
 IX - recursos destinados a investimentos por poder e órgão;
 
-X - programação referente à manutenção e ao desenvolvimento do ensino segundo meta definida
-
-no Plano Municipal de Educação (Lei nº 5.650/05) e observando os limites mínimos constitucionais (art. 212, da Constituição Federal e art. 158 da Lei Orgânica do Município), detalhando fonte e valores por categoria de programação;
+X - programação referente à manutenção e ao desenvolvimento do ensino segundo meta definida no Plano Municipal de Educação (Lei nº 5.650/05) e observando os limites mínimos constitucionais (art. 212, da Constituição Federal e art. 158 da Lei Orgânica do Município), detalhando fonte e valores por categoria de programação;
 
 XI - programa de trabalho dos orçamentos fiscal e da seguridade social, por funções, subfunções, programas e agrupamentos de despesas;
 
@@ -214,9 +208,7 @@ Parágrafo Único - Não fica adstrito ao percentual de 1,5% (um e meio por cent
 
 Parágrafo Único - As plenárias regionais a serem realizadas, envolvendo temas prioritários, deverão ter a coordenação da Secretaria Adjunta de Orçamento e Finanças, com a participação direta das secretarias afins aos temas objetos de cada plenária.
 
-**Art. 10** - O acompanhamento da execução das ações programáticas previstas no orçamento de 2015 será realizado com a sociedade civil, através de comissões eleitas nas plenárias regionais e
-
-temáticas previstas no parágrafo único do art. 2° desta Lei, sem prejuízo do acompanhamento previsto pela Lei nº. 4.320 e pela Lei Complementar nº 101, de 04 de maio de 2000 (Lei de Responsabilidade Fiscal.).
+**Art. 10** - O acompanhamento da execução das ações programáticas previstas no orçamento de 2015 será realizado com a sociedade civil, através de comissões eleitas nas plenárias regionais e temáticas previstas no parágrafo único do art. 2° desta Lei, sem prejuízo do acompanhamento previsto pela Lei nº. 4.320 e pela Lei Complementar nº 101, de 04 de maio de 2000 (Lei de Responsabilidade Fiscal.).
 
 #### CAPÍTULO IV DAS DIRETRIZES ESPECÍFICAS DA PARTICIPAÇÃO DO PODER LEGISLATIVO
 
@@ -274,9 +266,7 @@ Parágrafo Único - Nas alocações de recursos mencionados no caput deste artig
 
 **§ 2º** - A elaboração do Projeto de Lei e a execução da Lei Orçamentária Anual, previstos neste artigo serão efetuadas de modo descentralizado, sujeito ao cumprimento das técnicas e normas legais pertencentes às áreas de orçamento, contabilidade, programação e administração financeira.
 
-**Art. 15** - A Lei Orçamentária conterá dotação para Reserva de Contingência, constituída
-
-exclusivamente com recursos do orçamento fiscal no valor de até dois por cento (2%) da Receita Corrente Líquida prevista para o orçamento de 2015, destinada ao atendimento de Passivos Contingentes e outros riscos e eventos fiscais imprevistos, a cobertura de despesas com pessoal, encargos da dívida pública e casos de calamidade pública legalmente reconhecida, na forma do art. 167, § 3º, da Constituição Federal.
+**Art. 15** - A Lei Orçamentária conterá dotação para Reserva de Contingência, constituída exclusivamente com recursos do orçamento fiscal no valor de até dois por cento (2%) da Receita Corrente Líquida prevista para o orçamento de 2015, destinada ao atendimento de Passivos Contingentes e outros riscos e eventos fiscais imprevistos, a cobertura de despesas com pessoal, encargos da dívida pública e casos de calamidade pública legalmente reconhecida, na forma do art. 167, § 3º, da Constituição Federal.
 
 **Art. 16** - A Lei Orçamentária conterá dotações relativas a projetos a serem desenvolvidos por meio de parcerias público-privadas reguladas pela Lei Federal nº 11.079, de 30 de dezembro de 2004.
 
@@ -382,9 +372,7 @@ I - das contribuições e compensações previdenciárias;
 
 II - das transferências recebidas da União relativas ao Sistema Único de Saúde - SUS;
 
-III - recursos próprios do Município, destinados ao sistema de saúde e à assistência social e
-
-previdência;
+III - recursos próprios do Município, destinados ao sistema de saúde e à assistência social e previdência;
 
 IV - de convênios celebrados com vista à sua execução;
 
@@ -562,9 +550,7 @@ III - referirem-se a convênio, ou instrumento congênere, cuja efetivação dep
 
 **§ 1º** - Durante a execução dos Restos a Pagar não serão admitidas alterações nos valores anteriormente inscritos.
 
-**§ 2º** - Fica vedada no exercício de 2015 a execução de Restos a Pagar inscritos em exercícios
-
-anteriores a 2013 que não tenham sido liquidados até 31 de dezembro de 2014, ressalvado o disposto no inciso II do caput.
+**§ 2º** - Fica vedada no exercício de 2015 a execução de Restos a Pagar inscritos em exercícios anteriores a 2013 que não tenham sido liquidados até 31 de dezembro de 2014, ressalvado o disposto no inciso II do caput.
 
 **§ 3º** - A Controladoria Geral do Município, como órgão de controle interno, verificará o cumprimento do disposto neste artigo.
 

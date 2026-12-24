@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/8787"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2025/8787/lei_no_7.888_2025.pdf"
 sha256_fonte: "51993424cdbe47158ba6505c2d35da58f47d6ee4ac085cfe776d02164e40b416"
-sha256_texto: "af8e5bb927a3b40fe0567006e0fec1ddaa4fd459df4504b4c2626639f0960bef"
+sha256_texto: "45109ea4ec38f296fef9801b35d18d85283f42509201f05f10d6ab333f33338a"
 baixado_em: "2026-12-22"
 ---
 
@@ -138,9 +138,7 @@ XIII – a possibilidade de transferência da concessão para outra pessoa jurí
 
 **§ 1º** As cláusulas contratuais de atualização automática de valores, baseadas em índices e fórmulas matemáticas, quando houver, serão aplicadas sem necessidade de homologação pela Administração Pública, exceto se esta publicar, até o advento do primeiro vencimento de fatura, após a data da atualização, razões fundamentadas em lei ou no contrato para a rejeição da atualização.
 
-**§ 2º** Ao término do contrato de parceria público-privada, ou nos casos de extinção antecipada do contrato, a propriedade das obras públicas e dos bens, móveis e imóveis, necessários à continuidade dos serviços objeto da parceria, reverterá à Administração Pública, independentemente de indenização, salvo disposição contratual em contrário, ou na hipótese da existência de bens não
-
-amortizados ou não depreciados, realizados com o objetivo de garantir a continuidade ou a atualidade dos serviços, desde que os investimentos tenham sido autorizados prévia e expressamente pela Administração Pública.
+**§ 2º** Ao término do contrato de parceria público-privada, ou nos casos de extinção antecipada do contrato, a propriedade das obras públicas e dos bens, móveis e imóveis, necessários à continuidade dos serviços objeto da parceria, reverterá à Administração Pública, independentemente de indenização, salvo disposição contratual em contrário, ou na hipótese da existência de bens não amortizados ou não depreciados, realizados com o objetivo de garantir a continuidade ou a atualidade dos serviços, desde que os investimentos tenham sido autorizados prévia e expressamente pela Administração Pública.
 
 **§ 3º** Os contratos poderão prever adicionalmente:
 

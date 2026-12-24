@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/7812"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2007/7812/lei05787-07.pdf"
 sha256_fonte: "2dcc09d9ba1ecfb710c82475fc993a796b7a81bebe7424160248c4e991494615"
-sha256_texto: "51c925d391129ef4151743c6b18b3bd164079ffabcd65839d5c05e3219e1325e"
+sha256_texto: "b9570fbedd252737de528835611bd890665d5f51b3c066fe268c4fd6aa3f1d96"
 baixado_em: "2026-12-22"
 ---
 
@@ -48,9 +48,7 @@ IV - promover atividades culturais junto aos grupos folclóricos da cidade do Na
 
 **Parágrafo único** - O Museu Municipal de Cultura Popular Djalma Maranhão dará publicidade aos termos de descartes a serem efetuados pela instituição, por meio de publicação no Diário Oficial do Município.
 
-**Art. 5º** - É obrigação do Museu, manter documentação sistematicamente atualizada
-
-sobre os bens culturais que integram seu acervo, na forma de registros e inventários.
+**Art. 5º** - É obrigação do Museu, manter documentação sistematicamente atualizada sobre os bens culturais que integram seu acervo, na forma de registros e inventários.
 
 **§1º** - O registro e o inventário dos bens culturais do Museu devem estruturar-se de forma a assegurar a compatibilização com o inventário nacional dos bens culturais.
 

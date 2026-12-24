@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/7553"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2004/7553/lei05556-04.pdf"
 sha256_fonte: "8f9025b0d0c8cd9f5730db33afb15e3380ca5cec3b1105f2d2bbe1688976c06e"
-sha256_texto: "71243a1bfeedea0125093ef08b715213796965eec93bfb7adcdd3884df42b789"
+sha256_texto: "77cc94664679f42e80d20b7cc1cbfb3ed14fcf6d4ba36d8041b1d108fd4f5ad2"
 baixado_em: "2026-12-22"
 ---
 
@@ -40,9 +40,7 @@ O PREFEITO MUNICIPAL DE NATAL, Faço saber que a Câmara Municipal aprovou e eu 
 
 **Art. 3º** - O estudante que, tendo usufruído ao direito previsto no Art. 1º desta Lei, não comprovar a freqüência de cinqüenta por cento (50%), está sujeito à suspensão do direito de adquirir o passe estudantil, até que sua freqüência esteja regularizada junto à instituição de ensino, garantindo-se o direito à ampla defesa, que é exercida perante a Comissão Municipal de Fiscalização e Acompanhamento da Meia Passagem do Município do Natal, definida nos termos do artigo 11 desta Lei.
 
-**Art. 4º** - Até o dia 01 de Março de cada ano, a Secretaria Municipal de Educação informará a Secretaria Municipal de Trânsito e Transporte Urbano - STTU, e aos órgãos representativos das empresas permissionárias de transporte coletivo, a relação das instituições de ensino, particulares ou públicas, que se enquadram num dos níveis escolares enunciados no §1º do Art. 1º, desta Lei, providenciando, outrossim, a atualização de seus dados perante o órgão de
-
-gestão do sistema de transporte público municipal, informando, obrigatoriamente, a razão social, o ato que autorizou o funcionamento, o alvará de localização e funcionamento emitido pelo Município de Natal, o endereço, o nome do representante legal, as datas do início e término do ano letivo, além da relação de alunos cadastrados que fazem jus ao direito à meia passagem no sistema de transporte público de passageiros no Município de Natal.
+**Art. 4º** - Até o dia 01 de Março de cada ano, a Secretaria Municipal de Educação informará a Secretaria Municipal de Trânsito e Transporte Urbano - STTU, e aos órgãos representativos das empresas permissionárias de transporte coletivo, a relação das instituições de ensino, particulares ou públicas, que se enquadram num dos níveis escolares enunciados no §1º do Art. 1º, desta Lei, providenciando, outrossim, a atualização de seus dados perante o órgão de gestão do sistema de transporte público municipal, informando, obrigatoriamente, a razão social, o ato que autorizou o funcionamento, o alvará de localização e funcionamento emitido pelo Município de Natal, o endereço, o nome do representante legal, as datas do início e término do ano letivo, além da relação de alunos cadastrados que fazem jus ao direito à meia passagem no sistema de transporte público de passageiros no Município de Natal.
 
 #### CAPÍTULO II Do Cadastro Público dos Estudantes do Município de Natal - CENAT
 
@@ -126,9 +124,7 @@ VII - um (01) representante do Ministério Público do Estado do Rio Grande do N
 
 VIII - dois (02) representante da Câmara Municipal do Natal.
 
-**§ 1º** - Os representantes acima terão mandato de um (1) ano, podendo ser renovados na mesma condição por uma única vez. Junto a indicação de cada representante deverá ser indicado um respectivo suplente formalizadas pelas
-
-suas instituições junto ao Gabinete do Prefeito até o dia 15 de março de cada ano.
+**§ 1º** - Os representantes acima terão mandato de um (1) ano, podendo ser renovados na mesma condição por uma única vez. Junto a indicação de cada representante deverá ser indicado um respectivo suplente formalizadas pelas suas instituições junto ao Gabinete do Prefeito até o dia 15 de março de cada ano.
 
 **§ 2º** - A comissão criada no caput deste artigo terá seu funcionamento disciplinado por ato do Poder Executivo, no prazo de trinta (30) dias a contar da data de publicação desta Lei.
 

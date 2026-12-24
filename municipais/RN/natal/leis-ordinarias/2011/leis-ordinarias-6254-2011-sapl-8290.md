@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/8290"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2011/8290/lei06254-11.pdf"
 sha256_fonte: "470b2cdec288cd604aac190933248ed112f078c3c199daff3b9d288413bee1b5"
-sha256_texto: "ddc410227fad682d216c3448e64d22e04ac78b389a2613b9055ffc2bb94b4e2d"
+sha256_texto: "d477451605b9bd3a3fb984b4c3b35462daf6c325d14233c29d8e75b196669c8f"
 baixado_em: "2026-12-22"
 ---
 
@@ -120,9 +120,7 @@ III - Revisar os processos de enquadramento do servidor, no Plano de Cargos, Car
 
 IV - Realizar outras competências que lhe sejam atribuídas, desde que compatíveis com a natureza de suas funções."
 
-**Art. 6º** - Os artigos 21 a 24 da Lei Municipal 5.711, de 18 de janeiro de 2006, passam a vigorar com a
-
-seguinte redação: "Art. 21 - Ao Departamento Legislativo compete:
+**Art. 6º** - Os artigos 21 a 24 da Lei Municipal 5.711, de 18 de janeiro de 2006, passam a vigorar com a seguinte redação: "Art. 21 - Ao Departamento Legislativo compete:
 
 I - Dirigir os trabalhos legislativos;
 
@@ -234,9 +232,7 @@ X - Realizar outras competências que lhe sejam atribuídas, desde que compatív
 
 I - Obter o fluxo contínuo de suprimentos;
 
-II - Proceder ao controle de materiais quanto ao seu uso, guarda, conservação, registro, especificações e
-
-estoques, observando as normas atinentes à espécie;
+II - Proceder ao controle de materiais quanto ao seu uso, guarda, conservação, registro, especificações e estoques, observando as normas atinentes à espécie;
 
 III - Comprar materiais e insumos pelos menores preços, obedecendo a padrões de qualidade definidos;
 
@@ -582,9 +578,7 @@ XIV - Realizar outras competências que lhe sejam atribuídas, desde que compat�
 
 **Art. 11** - A representação gráfica da estrutura organizacional da Câmara Municipal do Natal, a que se refere o parágrafo único do artigo 1.º da Lei Municipal 5.711/06, de 26 de janeiro de 2006, é substituída pelo anexo I da presente lei.
 
-**Art. 12** - Fica estabelecido o anexo II desta Lei como substitutivo do anexo II a que se refere a Lei 5.711,
-
-de 25 de janeiro de 2006, mais especificamente no seu artigo 49, com redação dada pelo artigo 4.º da Lei 6.067, de 11 de março de 2010, sendo expressamente declarados extintos os cargos em comissão em número excedente ao ora estabelecido.
+**Art. 12** - Fica estabelecido o anexo II desta Lei como substitutivo do anexo II a que se refere a Lei 5.711, de 25 de janeiro de 2006, mais especificamente no seu artigo 49, com redação dada pelo artigo 4.º da Lei 6.067, de 11 de março de 2010, sendo expressamente declarados extintos os cargos em comissão em número excedente ao ora estabelecido.
 
 **Art. 13** - São criados os cargos comissionados de Assistente Técnico de Nível Superior (AT-NS) e Assistente Técnico de Nível Médio (AT-NM), com as quantidades, remunerações e distribuição dentre as unidades organizacionais previstas no anexo III desta Lei, possuindo as seguintes competências:
 

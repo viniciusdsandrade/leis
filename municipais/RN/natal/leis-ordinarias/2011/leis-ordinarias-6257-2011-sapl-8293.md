@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/8293"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2011/8293/lei06257-11.pdf"
 sha256_fonte: "1d6e26457a4d3a005a47e5425aff1c476da8d2a8507205a8a0fd67cb4e97e38b"
-sha256_texto: "db1f584871e9eeda9774b5d31fbc6b9be11ae5ccfda5917495e4343d1e8ef585"
+sha256_texto: "cbe7e86e52be1c0b3bbed85aa34d1d15618b3f348b87d4d879974cfacada9b6c"
 baixado_em: "2026-12-22"
 ---
 
@@ -214,9 +214,7 @@ V - Realizar outras competências que lhe sejam atribuídas, desde que compatív
 
 I - Representar a FUNDAÇÃO em juízo ou fora dele, nos assuntos de seu interesse, quando receber delegação;
 
-II - Prestar assessoria à Presidência da FUNDAÇÃO, nos assuntos relativos ao exercício de
-
-suas funções públicas;
+II - Prestar assessoria à Presidência da FUNDAÇÃO, nos assuntos relativos ao exercício de suas funções públicas;
 
 III - Prestar assessoria jurídica às comissões de natureza sindicante ou disciplinar e às comissões previstas nas normas sobre licitação;
 
@@ -402,9 +400,7 @@ b) Implementar uma Intranet e um portal, propiciando meios para divulgação e p
 
 c) Coordenar o monitoramento e suporte permanente para a manutenção das instalações físicas, dos equipamentos, da qualidade dos serviços ofertados e dos meios de acesso a Internet;
 
-d) Promover capacitações para inclusão digital e oficinas temáticas com base nos materiais
-
-didáticos produzidos pelo Senado Federal, demais parceiros da FECAM/RN, destinados aos vereadores, servidores e a população;
+d) Promover capacitações para inclusão digital e oficinas temáticas com base nos materiais didáticos produzidos pelo Senado Federal, demais parceiros da FECAM/RN, destinados aos vereadores, servidores e a população;
 
 e) Interligar Telecentros aos pontos de presença do Programa GESAC existentes, com vistas à dinamização da utilização destes pontos; e
 
@@ -460,9 +456,7 @@ c) Zelar pela qualidade e eficiência dos serviços prestados; e
 
 d) Realizar outras competências que lhe sejam atribuídas, desde que compatíveis com a natureza de suas funções.
 
-**Art. 22** - Os ocupantes de cargos gerenciais e de assessoramento, de provimento em comissão, deverão preencher os requisitos dos cargos constantes do Anexo VII desta Lei, para
-
-que atendam aos requisitos da investidura.
+**Art. 22** - Os ocupantes de cargos gerenciais e de assessoramento, de provimento em comissão, deverão preencher os requisitos dos cargos constantes do Anexo VII desta Lei, para que atendam aos requisitos da investidura.
 
 **Art. 23** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 

@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/7734"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2006/7734/lei05711-06.pdf"
 sha256_fonte: "a412787d748b91182679b50051a46f6a508780be95ba4f9e46c9a7d840405835"
-sha256_texto: "675564ba42a0fe12ba5c3796982ef61adaaa3b6ac3f5a10e34f48e034cbd8f81"
+sha256_texto: "7a36f77783487f266f152b832f77d03aaa7ed56a67fe43badf4c8e44e262690f"
 baixado_em: "2026-12-22"
 ---
 
@@ -312,9 +312,7 @@ XII - Realizar outras competências que lhe sejam atribuídas, desde que compat�
 
 I - Fazer cumprir as disposições legais, regimentais e regulamentares, bem como as determinações da Mesa Diretora e do Presidente;
 
-II - Assistir o Presidente, a Mesa Diretora e os Vereadores da Câmara Municipal no
-
-desempenho de suas atribuições parlamentares;
+II - Assistir o Presidente, a Mesa Diretora e os Vereadores da Câmara Municipal no desempenho de suas atribuições parlamentares;
 
 III - Planejar, coordenar, acompanhar, avaliar e fazer executar com qualidade e presteza as atividades referentes ao orçamento, finanças, materiais, contratações, licitações, compras, patrimônio, recursos humanos, informática, serviços gerais e segurança institucional, enfim todos os serviços de natureza administrativa e financeira no âmbito deste Poder Legislativo, podendo disciplinar através de Portarias e Ordens de Serviço o funcionamento das atividades;
 
@@ -364,9 +362,7 @@ V - Colaborar com a Procuradoria Jurídica no atendimento de diligências oriund
 
 VI - Opinar sobre a abertura de Crédito Suplementar;
 
-VII - Fazer acompanhamento através das publicações oficiais da Câmara no tocante a
-
-execução financeira e orçamentária;
+VII - Fazer acompanhamento através das publicações oficiais da Câmara no tocante a execução financeira e orçamentária;
 
 VIII - Prestar assessoramento e orientação inerente à sua competência no âmbito da Câmara Municipal, quando da elaboração de projetos que resultem em despesas financeiras; e
 
@@ -474,9 +470,7 @@ II - Acompanhar, receber e avaliar as informações administrativas e financeira
 
 III - Elaborar proposta orçamentária da Câmara Municipal para análise da Diretoria Geral obedecendo aos prazos por esta determinados; e
 
-IV - Realizar outras competências que lhe sejam atribuídas, desde que compatíveis com a
-
-natureza de suas funções.
+IV - Realizar outras competências que lhe sejam atribuídas, desde que compatíveis com a natureza de suas funções.
 
 ##### SEÇÃO I DA DIVISÃO ADMINISTRATIVA
 
@@ -524,9 +518,7 @@ I - Receber todo o material adquirido, observadas as características próprias 
 
 II - Desenvolver ações no sentido de que os produtos, sejam devida e convenientemente armazenados;
 
-III - Zelar pela preservação da qualidade dos produtos, principalmente, pelas condições
-
-sanitárias dos alimentos;
+III - Zelar pela preservação da qualidade dos produtos, principalmente, pelas condições sanitárias dos alimentos;
 
 IV - Diligenciar, junto à Divisão Administrativa vinculado, através de expediente, sempre que qualquer ocorrência venha impedi-lo ou cerceá-lo no cumprimento de suas obrigações;
 
@@ -730,9 +722,7 @@ IV - Atestar enfermidades em funcionários, tendo em vista justificação de afa
 
 V - Orientar, a pedido ou sob determinação superior, funcionários e vereadores quando a exames gerais de saúde;
 
-VI - Prestar assistência médica de urgência, em Plenário, a Vereadores, funcionários,
-
-convidados e público presente em geral;
+VI - Prestar assistência médica de urgência, em Plenário, a Vereadores, funcionários, convidados e público presente em geral;
 
 VII - Organizar e coordenar a assistência odontológica aos vereadores, funcionários e seus dependentes no Ambulatório da Câmara;
 
@@ -846,9 +836,7 @@ V - Apresentar alternativas de solução para problemas de pessoal, com base em 
 
 VI - Manter o arquivo e o controle de todos os documentos que envolvam as atividades de recursos humanos de forma que, a qualquer tempo e sempre que exigidos pela autoridade competente;
 
-VII - Providenciar as medidas necessárias para a fiel implantação das promoções de pessoal,
-
-deliberadas pela Comissão Permanente de Gestão de Pessoas;
+VII - Providenciar as medidas necessárias para a fiel implantação das promoções de pessoal, deliberadas pela Comissão Permanente de Gestão de Pessoas;
 
 VIII - Proceder ao processo de recrutamento e seleção de pessoal, quando necessário;
 
@@ -950,9 +938,7 @@ TITULO III DA CRIAÇÃO DOS CARGOS DE PROVIMENTO EM COMISSÃO DA ESTRUTURA ORGAN
 
 **Art. 54.** As unidades funcionais da Estrutura Organizacional são as constantes do Anexo I.
 
-**§ 1°.** As unidades aqui aludidas considerar-se-ão instaladas com a nomeação e posse dos
-
-respectivos titulares.
+**§ 1°.** As unidades aqui aludidas considerar-se-ão instaladas com a nomeação e posse dos respectivos titulares.
 
 **§ 2º.** Quando qualquer uma das unidades constantes da estrutura organizacional do nível referido no caput deste artigo não for instalada, serão exercidas suas competências cumulativamente pela Diretoria Geral, quando a esta subordinada, ressalvadas as competências da Procuradoria Jurídica.
 

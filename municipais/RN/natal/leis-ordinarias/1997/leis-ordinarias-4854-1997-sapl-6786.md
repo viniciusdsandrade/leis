@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/6786"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1997/6786/lei04854-97.pdf"
 sha256_fonte: "d405183d7048f6bb3b47920d3891fa4c4238721db3187af02ccd23c3ed0328b6"
-sha256_texto: "899fe5aad967ec14085cfdaef40ebccb6e1dbcef3393248a9b8694bc5a9c5aca"
+sha256_texto: "c31ed39079fbeb632b38858a2ba08b92c1c4c5b70bbc96fe2a6445985aadeca8"
 baixado_em: "2026-12-22"
 ---
 
@@ -42,9 +42,7 @@ Parágrafo Único - As entidades contratantes deverão encaminhar cópia dos res
 
 ART. 5º - É vedada a contratação, para os casos previstos nesta Lei, de servidores públicos, efetivos ou ocupantes de cargo em comissão, estatutários ou celetistas, vinculados a administração direta ou indireta de qualquer das entidades públicas.
 
-ART. 6º - A remuneração das contratações objeto desta lei devem ter como parâmetro o valor das retribuições contidas no Plano de Cargos e Salários do quadro da Prefeitura do Município do Natal, para servidores em desempenho de funções semelhantes às
-
-contratantes, ou, para os casos em que não haja paradigma, toma-se por base as condições de mercado de trabalho à época do contrato.
+ART. 6º - A remuneração das contratações objeto desta lei devem ter como parâmetro o valor das retribuições contidas no Plano de Cargos e Salários do quadro da Prefeitura do Município do Natal, para servidores em desempenho de funções semelhantes às contratantes, ou, para os casos em que não haja paradigma, toma-se por base as condições de mercado de trabalho à época do contrato.
 
 ART. 7º - Os contratos devem ter por objeto unicamente o desempenho de atribuições referentes aos casos previstos no art. 2º desta Lei.
 

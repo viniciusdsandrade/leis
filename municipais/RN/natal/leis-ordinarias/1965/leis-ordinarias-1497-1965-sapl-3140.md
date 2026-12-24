@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/3140"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1965/3140/lei01497-65.pdf"
 sha256_fonte: "e18ae6ffc78df49339a1e19c5d77695a40094746404ae4b9449c5e6230b838b4"
-sha256_texto: "a869c1086f7bfdb92c4331e48c07f158b1d6d3731bdecac8b4f37abbfdf0f895"
+sha256_texto: "dda87d49d06651df85231595c65ad7cbf26cd0c3916c53a3213065e3268ad98c"
 baixado_em: "2026-12-22"
 data_no_cadastro: "1965-12-15"
 observacao_data: "Data do fecho no texto integral, que cabe na sequência das leis vizinhas; a ficha do SAPL traz 15/12/1965."
@@ -47,9 +47,7 @@ s 2º - As aplicações do disposto neste artigo não acarretara reducao de prov
 
 **Art. 6º** - As vantagens financeiras concedidas por esta lei passam a vigorar a partir de 1º de Dezembro de 1965.
 
-**Art. 7º** - Esta Lei entrará em vigor na data de sua Públicaação, revogadas as
-
-disposições em contrário.
+**Art. 7º** - Esta Lei entrará em vigor na data de sua Públicaação, revogadas as disposições em contrário.
 
 Prefeitura Municipal do Natal, 21 de Dezembro de 1965.
 

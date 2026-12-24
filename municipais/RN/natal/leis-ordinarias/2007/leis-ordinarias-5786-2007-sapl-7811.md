@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/7811"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2007/7811/lei05786-07.pdf"
 sha256_fonte: "794c0a30c27aa3d67736b587eb178c845073f4e6b4715c154e300a67918a1a58"
-sha256_texto: "0b869181a447059da746a5aa33a321c29c615ba3b981a9b659f686f918d49465"
+sha256_texto: "f06efc05636b60c72fa1db0d3d6f0ece548249b3fcfaf64be96d00c38a9d4584"
 baixado_em: "2026-12-22"
 ---
 
@@ -52,9 +52,7 @@ IV - promover atividades culturais junto ao meio acadêmico, à comunidade escol
 
 **§1º** - O registro e o inventário dos bens culturais do Memorial Natal devem e struturar-se de forma a assegurar a compatibilização com o inventário nacional dos bens culturais.
 
-**§2º** - Os bens, inventariados ou registrados, gozam de proteção com vistas a evitar o seu
-
-perecimento ou degradação, a promover sua preservação e segurança e a divulgar a respectiva existência.
+**§2º** - Os bens, inventariados ou registrados, gozam de proteção com vistas a evitar o seu perecimento ou degradação, a promover sua preservação e segurança e a divulgar a respectiva existência.
 
 **Art.6º** - A proteção dos bens culturais do Memorial se completa pelo inventário nacional, sem prejuízo de outras formas de proteção concorrentes.
 

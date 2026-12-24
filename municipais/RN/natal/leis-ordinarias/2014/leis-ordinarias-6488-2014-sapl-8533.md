@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/8533"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2014/8533/lei06488-14.pdf"
 sha256_fonte: "e601f9522b7665cfa5f72cc4db911b82e5c98615f8b37b03bc31593e6c165d0c"
-sha256_texto: "b17914a403d4709067729e1a840295798ae46f6568af6bd9bc5924bd423fc972"
+sha256_texto: "bfbcc1ac5c53f4f6a9b3477378f3431fd24b940cbeaf77f9ee7b4e07e0e55c97"
 baixado_em: "2026-12-22"
 ---
 
@@ -40,9 +40,7 @@ Parágrafo Único - A Procuradoria Geral do Município - PGM fica autorizada a a
 
 Parágrafo Único - Reverterá ao domínio do Município o imóvel descrito no Artigo 1º, desta Lei, se não finalizadas as obras previstas nos artigos 2º e 3º, no prazo máximo de 05 (cinco) anos.
 
-**Art. 4º** - Para fins de atendimento ao contido no Art. 12 da Lei Orgânica do Município, fica
-
-desafetada de sua primitiva condição de bem indisponível, passando a categoria de bem disponível, a área caracterizada no Art. 1º.
+**Art. 4º** - Para fins de atendimento ao contido no Art. 12 da Lei Orgânica do Município, fica desafetada de sua primitiva condição de bem indisponível, passando a categoria de bem disponível, a área caracterizada no Art. 1º.
 
 **Art. 5º** - Esta Lei entra em vigor na data de sua publicação, revogando a Lei nº 5.995 de 04 de novembro de 2009 e as demais disposições em contrário.
 

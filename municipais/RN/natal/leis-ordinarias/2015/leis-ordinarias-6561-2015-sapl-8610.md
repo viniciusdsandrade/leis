@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/8610"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2015/8610/lei06561-15.pdf"
 sha256_fonte: "203e1555aa5355bcd860aba99f9d5a701e9113fbd7933ab22c94f879138beb95"
-sha256_texto: "331dc4ff416e1ae000e0014230fd69a9edc51e29e82ba88728990885b683ca76"
+sha256_texto: "e655ba208df34a45edca91f59a2680ffd626bd071410a0d2edc2d824aaa9917d"
 baixado_em: "2026-12-22"
 ---
 
@@ -54,9 +54,7 @@ VI - formação de banco de dados, específicos e complementares que, dentre out
 
 VII - combate permanente a toda forma de discriminação e exclusão dos alunos com distúrbios e/ou deficiência de aprendizagem;
 
-VIII - abordagem sobre o papel e a importância da família e da sociedade na formação e desenvolvimento
-
-de crianças e adolescentes com distúrbios e /ou dificuldades de aprendizagem com vistas à adoção de medidas assecuratórias de inclusão social;
+VIII - abordagem sobre o papel e a importância da família e da sociedade na formação e desenvolvimento de crianças e adolescentes com distúrbios e /ou dificuldades de aprendizagem com vistas à adoção de medidas assecuratórias de inclusão social;
 
 IX - Participação efetiva da família no processo educacional especial e no acompanhamento dos tratamentos especializados e desenvolvimento de habilidades específicas dos alunos com necessidades especiais, distúrbios e/ou dificuldades de aprendizagem.
 

@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/5209"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1984/5209/lei03295-84.pdf"
 sha256_fonte: "6d85cfe9a8b6327e70829a6cfceffa4cd1cdca4bc213064ff4326dbb87eb8cac"
-sha256_texto: "9c2c225a7b22f44aa0d2ac43461532fc9f943af2dfc8f9fa4ed1b5ac5b58f300"
+sha256_texto: "41572e1abaf4cf3fa80b1507adad4803eacf5061118700e89ee89919f5c47f2c"
 baixado_em: "2026-12-22"
 ---
 
@@ -42,9 +42,7 @@ III- SERGIO ALEXANDRE DE AZEVEDO E OUTRA, o terreno situado no bairro de Mae Lui
 
 NORTE- Terreno Foreiro Municipal c/ 18,00m SUL- Terreno Foreiro Municipal c/ 18,00m LESTE- Rua Antonio Felix c/ 4,90m OESTE- Rua Camaragibe c/ 4,90m
 
-IV- JOSE BARBOSA DA SILVA, o terreno situado no bairro de Mae Luiza, com os seguintes
-
-limites e dimensoes: Area: 179,97m2
+IV- JOSE BARBOSA DA SILVA, o terreno situado no bairro de Mae Luiza, com os seguintes limites e dimensoes: Area: 179,97m2
 
 NORTE- Terreno Foreiro Municipal c/ 31,30m SUL- Terreno Foreiro Municipal c/ 31,30m LESTE- Terreno Foreiro Municipal c/ 4,90m OESTE- 2a Travessa Joao XIII c/ 6,60m
 

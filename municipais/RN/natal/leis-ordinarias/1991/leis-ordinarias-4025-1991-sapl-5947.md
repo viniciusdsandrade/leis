@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/5947"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1991/5947/lei04025-91.pdf"
 sha256_fonte: "e9406cd8eb0e04ae04e53a80c0b18f7d59355924f2fc86ccb106e7ffebf13d5d"
-sha256_texto: "56464bb077365928856c3959fb07cd1231625d96cc0a2ba7810804bdd4d0fe1a"
+sha256_texto: "ee7c8475e164b282bb723036a84c5a7566ac2395fe5fba55033b52c3c42a07ec"
 baixado_em: "2026-12-22"
 ---
 
@@ -52,9 +52,7 @@ IV- contribuir para o fomento da arte musical na comunidade natalense.
 
 **§ 1º** - O pagamento a que se refere o "caput" do artigo não poderá ultrapassar o total de 10 (dez) atividades mensais.
 
-**§ 2º** - O reajuste do valor a que se refere o parágrafo anterior obedecerá aos índices usados para reajustamento dos órgãos colegiados da mesma natureza, no âmbito da administração
-
-direta.
+**§ 2º** - O reajuste do valor a que se refere o parágrafo anterior obedecerá aos índices usados para reajustamento dos órgãos colegiados da mesma natureza, no âmbito da administração direta.
 
 Art. 6º- As despesas decorrentes desta Lei correrão por conta do Orçamento Ordinário desta Edilidade.
 

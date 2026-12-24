@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/9440"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2026/9440/lei_no_8.239_2026.pdf"
 sha256_fonte: "b1ca09864baf6bb8188f11e222879a11c81cf8fbf9c79d34c6f16a51b0e458a2"
-sha256_texto: "2da18896317614d8d0b241b0c9f0c0f93082099a9f4353785822b8f87e0f9ead"
+sha256_texto: "b2f9d3490457acca3f58ece78a426483f9f5f09bfac364406fa773e3040ec53b"
 baixado_em: "2026-12-22"
 ---
 
@@ -46,9 +46,7 @@ e) na Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescen
 
 I – multa no valor de R$ 1.000,00 (mil reais) a R$ 1.000.000,00 (um milhão de reais), a ser aplicada segundo a gravidade da infração e a capacidade econômica do agressor; e
 
-II – proibição de contratar com o Poder Público ou de receber benefícios ou
-
-incentivos fiscais ou creditícios, direta ou indiretamente, ainda que por intermédio de pessoa jurídica da qual seja sócio majoritário, pelo prazo de 5 (cinco) anos, contados do trânsito em julgado da decisão administrativa.
+II – proibição de contratar com o Poder Público ou de receber benefícios ou incentivos fiscais ou creditícios, direta ou indiretamente, ainda que por intermédio de pessoa jurídica da qual seja sócio majoritário, pelo prazo de 5 (cinco) anos, contados do trânsito em julgado da decisão administrativa.
 
 **Parágrafo único.** Em caso de condenação penal, o prazo previsto no inciso II contará a partir do trânsito em julgado no âmbito criminal, se posterior ao administrativo.
 
@@ -84,9 +82,7 @@ VI – o julgamento em segundo grau deve ser realizado pelo superior hierárquic
 
 **Art. 7º** As searas civil, penal e administrativa são independentes, de forma que as disposições desta Lei não interferem nem compensam o direito da mulher a indenizações tampouco agravam ou atenuam a condenação criminal.
 
-**Parágrafo único.** A sentença penal que reconhecer a atipicidade ou a
-
-antijuridicidade do fato impedirá a aplicação das sanções administrativas.
+**Parágrafo único.** A sentença penal que reconhecer a atipicidade ou a antijuridicidade do fato impedirá a aplicação das sanções administrativas.
 
 **Art. 8º** Esta Lei entra em vigor na data de sua publicação.
 

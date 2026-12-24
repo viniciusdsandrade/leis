@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/3387"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1967/3387/lei01607-67.pdf"
 sha256_fonte: "cda4e491746c454a370bff106b81ae258f09d179454005b0cef577f3bbe821d1"
-sha256_texto: "6da77bab0b1f80a55277b3aae967eaf4840bfa94b0604d7e25bc32adb14312cf"
+sha256_texto: "a546bdc6041c7f690f43e5c72583d7acff1b75b92fcb49846ad2ee7a1b7f2490"
 baixado_em: "2026-12-22"
 data_no_cadastro: "1967-01-05"
 observacao_data: "Data do fecho do Prefeito no texto integral; a ficha do SAPL traz a da publicação."
@@ -43,9 +43,7 @@ Art. 3o- As ações poderao ser subcritas por pessoas fisicas ou juridicas, naci
 
 Art. 4o- O saldo dos dividendos que couberem ao município Será obrigatoriamente aplicado em novos investimentos na COMENAT.
 
-Art. 5o- A integralização do capital social podera ser realizada pela cessao e
-
-transferencia a sociedade de bens e equipamentos de propriedade do subscritor, apurados seus valores na forma prevista no Decreto Lei no. 2.627, de 26 de dezembro de 1940 ( Lei das Sociedades por ações ) e na legislaçãoo federal posterior aplicavel a materia, ou pelo pagamento, em dinheiro, no valor das ações, observado o que, quanto a integralização, dispuserem os Estatutos.
+Art. 5o- A integralização do capital social podera ser realizada pela cessao e transferencia a sociedade de bens e equipamentos de propriedade do subscritor, apurados seus valores na forma prevista no Decreto Lei no. 2.627, de 26 de dezembro de 1940 ( Lei das Sociedades por ações ) e na legislaçãoo federal posterior aplicavel a materia, ou pelo pagamento, em dinheiro, no valor das ações, observado o que, quanto a integralização, dispuserem os Estatutos.
 
 parágrafo Único- Se determinada a realização do capital, pela cessao e transferencia de bens do município a sociedade, a esse forem insuficientes, o valor restante do capital Será integralizada em dinheiro.
 
@@ -71,9 +69,7 @@ VI- a proibicao de dar aplicação diversa da que e concedida, salvo se com prev
 
 VII- a manutenção dágua encanada, azulejamento nas paredes e balcoes de atendimento ao Público, para os locais, boxes ou lojas, cujas necessidade dessa exigencias seja imprescindivel para a sua higienie;
 
-VIII - A manutenção da mais absoluta higiene, do local, box ou loja, tanto interna quanto externamente, bem assim a responsabilidade pela limpeza das ruas ou espacos adjacentes
-
-conjuntamente com os confinantes e confrontos, tambem igualmente concessionarios;
+VIII - A manutenção da mais absoluta higiene, do local, box ou loja, tanto interna quanto externamente, bem assim a responsabilidade pela limpeza das ruas ou espacos adjacentes conjuntamente com os confinantes e confrontos, tambem igualmente concessionarios;
 
 IX - A reversao das benfeitorias, sem indenização alguma, em favor da concedente, se inadimplente e concessionario ou não renovada a concessão;
 

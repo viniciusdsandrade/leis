@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/4825"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1982/4825/lei02918-82.pdf"
 sha256_fonte: "deeb81bcb8f82788453970b1c815c29b791483c31acfaf6e9f17e4b4b13a5a3a"
-sha256_texto: "8646c2ce32bd5d13936f16dba8fc399c097b3784f2283874ff9dfa03f24c90ab"
+sha256_texto: "dabe207187667bb5aebb78d48c01cd5cba413a7d3dc2af01d4ed74f070908091"
 baixado_em: "2026-12-22"
 ---
 
@@ -42,9 +42,7 @@ III- GERALDO OTACIO VIEIRA, o terreno situado no bairro de Mãe Luiza, com os se
 
 NORTE- Terreno Foreiro Municipal............c/ 17,60m SUL- Terreno Foreiro Municipal..............c/ 17,60m LESTE- Rua João XXIII.......................c/ 5,05m OESTE- Terreno Foreiro Municipal...........c/ 4,60m
 
-IV- JOSE CARNEIRO DE LIMA, o terreno situado no bairro de Mãe Luiza, com os seguintes limites e
-
-dimensões: Área 121,98m2
+IV- JOSE CARNEIRO DE LIMA, o terreno situado no bairro de Mãe Luiza, com os seguintes limites e dimensões: Área 121,98m2
 
 NORTE- Terreno Foreiro Municipal.............c/ 22,80m SUL- Terreno Foreiro Municipal...............c/ 22,80m LESTE- Terreno Foreiro Municipal.............c/ 5,00m OESTE- Rua João XXIII.....................c/ 5,70m
 
