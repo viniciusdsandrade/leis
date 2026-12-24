@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "764"
 data: 1982-12-27
 ementa: "“ACRESCENTA O § 2º NO ART. 88 DA LEI N. 526, DE 23 DE ABRIL DE 1974.”"
+situacao: "Revogada pela Lei nº 1, de 12 de Março de 1963."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/1206"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1251"

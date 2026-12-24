@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1335"
 data: 2000-06-27
 ementa: "“DISPÕE SOBRE O PROCESSO DE LIQUIDAÇÃO DA COMPANHIA DE DESENVOLVIMENTO AGRÁRIO E COLONIZAÇÃO DO ESTADO DO ACRE – COLONACRE E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Modificada pela Lei nº 2.838, de 08 de Janeiro de 2014."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/1755"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/244"

@@ -5,6 +5,9 @@ tipo: "Lei Complementar"
 numero: "114"
 data: 2002-12-30
 ementa: "“DISPÕE ACERCA DO IMPOSTO SOBRE A PROPRIEDADE DE VEÍCULOS AUTOMOTORES - IPVA.”"
+situacao: "Modificada pelas Leis Complementares nº 294, de 30 de Dezembro de 2014; 298, de 28 de Abril de 2015; 388, de 08 de Julho de 2021; 444, de 27 de Setembro de 2023. Revogada pela Lei Complementar nº 483, de 17 de Dezembro de 2024."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/623"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1705"

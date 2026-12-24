@@ -5,6 +5,9 @@ tipo: "Lei Complementar"
 numero: "19"
 data: 1988-12-09
 ementa: "“REESTRUTURA O QUADRO DE PESSOAL DA SECRETARIA E CORREGEDORIA GERAL DO TRIBUNAL DE JUSTIÇA E DOS SERVIDORES AUXILIARES DA JUSTIÇA DE 1ª INSTÂNCIA.”"
+situacao: "Modificada pelas Leis Complementares nº 44, de 13 de Julho de 1994; 47, de 22 de Novembro de 1995; 123, de 18 de Dezembro de 2003; 181, de 12 de Março de 2008; 242, de 29 de Dezembro de 2011. Revogada pela Lei Complementar nº 247, de 17 de Fevereiro de 2012."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/48"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1827"

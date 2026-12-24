@@ -1,24 +1,36 @@
 ---
-titulo: "Lei Ordinária nº 2.061, de 10 de dezembro de 2008"
+titulo: "Lei nº 2.061, de 10/12/2008"
 uf: "AC"
 tipo: "Lei Ordinária"
 numero: "2061"
 data: 2008-12-10
-ementa: "\"CONCEDE O TÍTULO DE CIDAÃO ACREANO AO SR. YUSIF AWNI YUSIF EL-SHAWWA.\""
-versao_texto: "original (arquivo anexado ao SAPL)"
-publicacao: ""
-fonte: "https://sapl.al.ac.leg.br/norma/3603"
-arquivo: "https://sapl.al.ac.leg.br/media/sapl/public/normajuridica/2008/3603/3603_texto_integral.pdf"
-baixado_em: 2026-10-13
+ementa: "Concede o Título de Cidadão Acreano ao Sr. Yusif Awni Yusif El-Shawwa."
+revogada: null
+publicacao: "DOE de 22/01/2009"
+versao_texto: "LEGIS/AC, modo Padrão"
+fonte: "https://legis.ac.gov.br/detalhar/196"
+id_fonte: "LEGIS-AC:196"
+observacao_fonte: "A Assembleia tem o ato escaneado: https://sapl.al.ac.leg.br/norma/3603"
+baixado_em: 2026-12-24
 ---
-# Lei Ordinária nº 2.061, de 10 de dezembro de 2008
+# Lei nº 2.061, de 10/12/2008
 
-> Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
+**LEI Nº 2.061, DE 10 DE DEZEMBRO DE 2008**
 
-Palico io Branco, em 10 de dezembro de 200 0, 120 da República (00 de Tratado de Petrópolis ASSEMBLÉIA LEGISLATIVA DO ESTADO DO ACRE SUBSECRETARIA DE ATIVIDADES LEGISLATIVAS e 1 do Estado do Ac Governador "Concede o Título de Cidadão Acreano ao Sr. Yusif Awni Yusif El-Shawwa."
+Concede o Título de Cidadão Acreano ao Sr. Yusif Awni Yusif El-Shawwa.
 
-O GOVERNADOR DO ESTADO DO ACRE FAÇO SABER que a Assembléia Legislativa do Estado do Acre decreta e eu sanciono a seguinte Lei:
+**O GOVERNADOR DO ESTADO DO ACRE**
 
-**Art. 1°** Fica concedido o Título de Cidadão Acreano ao Sr. Yusif Awni Yusif El-Shawwa.
+**FAÇO SABER** que a Assembléia Legislativa do Estado do Acre decreta e eu sanciono a seguinte Lei:
 
-**Art. 2°** Esta Lei entra em vigor na data de sua publicação. Sala das Sessões Deputado Francisco Cartaxo, 9 de dezembro de 2008 гои Deputado EDVALDO MAGALHÃES Ваши в Presidente Deputado ELSON SANTIAGO Deputado JUAREZ LEITÃO 2° Secretário 1° Secretário
+**Art. 1º** Fica concedido o Título de Cidadão Acreano ao Sr. Yusif Awni Yusif El-Shawwa.
+
+**Art. 2º** Esta Lei entra em vigor na data de sua publicação.
+
+Rio Branco, 10 de dezembro de 2008, 120º da República, 106º do Tratado de Petrópolis e 47º do Estado do Acre.
+
+**ARNÓBIO MARQUES DE ALMEIDA JÚNIOR**
+
+Governador do Estado do Acre
+
+Este texto não substitui o publicado no DOE de 22/01/2009.

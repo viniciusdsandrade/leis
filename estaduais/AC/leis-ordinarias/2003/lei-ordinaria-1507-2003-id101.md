@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1507"
 data: 2003-08-28
 ementa: "“ALTERA A LEI N. 1.373, DE 2 DE MARÇO DE 2001, QUE CRIOU O INSTITUTO DE TERRAS DO ACRE – ITERACRE.”"
+situacao: "Revogada pela Lei nº 1.960, de 04 de Dezembro de 2007."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/3836"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/101"

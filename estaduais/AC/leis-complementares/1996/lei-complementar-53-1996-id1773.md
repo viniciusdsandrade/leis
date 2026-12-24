@@ -5,6 +5,9 @@ tipo: "Lei Complementar"
 numero: "53"
 data: 1996-10-29
 ementa: "“ALTERA A LEGISLAÇÃO TRIBUTÁRIA ESTADUAL E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Modificada pelas Leis Complementares nº 75, de 07 de Julho de 1999; 142, de 27 de Dezembro de 2004; 150, de 19 de Agosto de 2005; 186, de 18 de Julho de 2008; 232, de 21 de Julho de 2011; 371, de 21 de Julho de 2020."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/189"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1773"

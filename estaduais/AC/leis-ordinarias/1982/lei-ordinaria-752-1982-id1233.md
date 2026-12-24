@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "752"
 data: 1982-03-12
 ementa: "“REAJUSTA OS VALORES DOS VENCIMENTOS, SALÁRIOS E SOLDOS DO FUNCIONALISMO PÚBLICO ESTADUAL.”"
+situacao: "Modificada pela Lei nº 767, de 19 de Agosto de 1983."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/3735"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1233"

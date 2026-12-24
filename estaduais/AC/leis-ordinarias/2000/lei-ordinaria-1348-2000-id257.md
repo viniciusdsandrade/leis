@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1348"
 data: 2000-12-27
 ementa: "\"INSTITUI O REGIMENTO DE CUSTAS DO ESTADO DO ACRE, DISPÕE SOBRE A DESPESA FORENSE E DÁ OUTRAS PROVIDÊNCIAS.\""
+situacao: "Revogada pela Lei nº 1.422, de 18 de Dezembro de 2001."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/1765"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/257"

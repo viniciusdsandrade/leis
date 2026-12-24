@@ -5,6 +5,9 @@ tipo: "Lei Complementar"
 numero: "21"
 data: 1988-12-29
 ementa: "“INSTITUI O IMPOSTO SOBRE A TRANSMISSÃO CAUSA MORTIS E DOAÇÃO DE BENS OU DIREITOS.”"
+situacao: "Revogada pela Lei Complementar nº 112, de 30 de Dezembro de 2002."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/50"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1759"

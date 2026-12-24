@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1202"
 data: 1996-09-06
 ementa: "“ALTERA A LEI N. 1.004, DE 7 DE NOVEMBRO DE 1991.”"
+situacao: "Modificada pela Lei nº 1.310, de 29 de Dezembro de 1999."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/3278"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/349"

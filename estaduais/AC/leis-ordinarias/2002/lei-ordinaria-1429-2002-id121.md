@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1429"
 data: 2002-01-04
 ementa: "“INSTITUI O PLANO DE CARGOS, CARREIRA E REMUNERAÇÃO DOS SERVIDORES DO MINISTÉRIO PÚBLICO DO ESTADO DO ACRE, ALTERA A LEI QUE INSTITUIU O SEU QUADRO DE SERVIDORES DOS SERVIÇOS AUXILIARES, CRIA A ESTRUTURA ORGANIZACIONAL BÁSICA DA PROCURADORIA GERAL DE JUSTIÇA E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Modificada pelas Leis nº 1.703, de 26 de Janeiro de 2006; 2.028, de 31 de Outubro de 2008; 2.029, de 31 de Outubro de 2008; 2.094, de 17 de Dezembro de 2008. Revogada pela Lei nº 2.430, de 21 de Julho de 2011."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/3781"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/121"

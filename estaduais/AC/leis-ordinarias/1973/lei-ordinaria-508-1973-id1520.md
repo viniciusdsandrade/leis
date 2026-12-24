@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "508"
 data: 1973-10-09
 ementa: "“AUTORIZA O DEPARTAMENTO DE ESTRADAS DE RODAGEM DO ACRE - DERACRE, COM A INTERVENIÊNCIA E AVAL DO GOVERNO DO ESTADO A CONTRAIR EMPRÉSTIMO ATÉ O VALOR DE CR$ 18.011.820,00, COM O BANCO NACIONAL DO DESENVOLVIMENTO ECONÔMICO E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Modificada pela Lei nº 587, de 30 de Abril de 1976."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/3240"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1520"

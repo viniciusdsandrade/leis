@@ -1,20 +1,20 @@
 # Progresso
 
-Gerado em 24/12/2026 14:15:52 (America/Recife). Escopo: `scripts/plano.py`.
+Gerado em 24/12/2026 15:09:46 (America/Recife). Escopo: `scripts/plano.py`.
 
 Percentuais usam somente documentos e metas das séries com universo estimado ou contado. Séries sem meta ficam fora do cálculo. Cada série contribui até sua própria meta. Volume não comprova integralidade das fontes ou qualidade das conversões.
 
-**1.674.494 documentos · 1.515.123 / ~12.915.029 nas séries com meta (11.7%) · 29.897 sem meta**
+**1.676.655 documentos · 1.517.284 / ~12.915.029 nas séries com meta (11.7%) · 29.897 sem meta**
 
 ![progresso](progresso.svg)
 
-Há 79.746 pendências de integralidade registradas em [registro auditável](scripts/dados/pendencias-integralidade-publicadas/), um arquivo por pasta do acervo. Esses documentos ficam fora da contagem até validação; seus textos e histórico são preservados.
+Há 79.803 pendências de integralidade registradas em [registro auditável](scripts/dados/pendencias-integralidade-publicadas/), um arquivo por pasta do acervo. Esses documentos ficam fora da contagem até validação; seus textos e histórico são preservados.
 
 ## Fase 1 — legislação federal e leis estaduais
 
 Planalto, Senado, Câmara e assembleias.
 
-545.473 documentos · 539.014 / ~587.430 nas séries com meta (91.8%) · 0 sem meta
+546.106 documentos · 539.647 / ~587.430 nas séries com meta (91.9%) · 0 sem meta
 
 ### Constituição Federal
 
@@ -80,15 +80,15 @@ Decretos de promulgação de tratados: contados por esse índice, porque os arqu
 
 ### Leis estaduais e distritais
 
-330.822 documentos · 324.392 / ~347.467 nas séries com meta (93.4%) · 0 sem meta
+331.455 documentos · 325.025 / ~347.467 nas séries com meta (93.5%) · 0 sem meta
 
 | | Tipo de norma | Tem | Meta | Pasta | Fonte |
 | :-: | --- | ---: | ---: | --- | --- |
 | ✅ | Constituições estaduais e Lei Orgânica do DF | 27 | 27 | `estaduais/*/constituicao`, `estaduais/*/lei-organica` | Assembleias e Casas Civis |
 | 🟦 | Constituições estaduais históricas | 15 | 40 | `estaduais/*/constituicoes-historicas` | Assembleias |
 | ✅ | Emendas constitucionais estaduais | 2.243 | 2.200 | `estaduais/*/emendas-constitucionais` | Assembleias |
-| 🟦 | Leis ordinárias estaduais | 307.902 | 330.000 | `estaduais/*/leis-ordinarias` | 19 scripts, uma fonte por UF |
-| 🟦 | Leis complementares estaduais | 13.048 | 14.000 | `estaduais/*/leis-complementares` | 19 scripts, uma fonte por UF |
+| 🟦 | Leis ordinárias estaduais | 308.392 | 330.000 | `estaduais/*/leis-ordinarias` | 19 scripts, uma fonte por UF |
+| 🟦 | Leis complementares estaduais | 13.191 | 14.000 | `estaduais/*/leis-complementares` | 19 scripts, uma fonte por UF |
 | ✅ | Decretos-leis e leis delegadas estaduais | 5.532 | 600 | `estaduais/*/decretos-lei`, `estaduais/*/leis-delegadas`, `estaduais/*/decretos-lei-complementares` | Assembleias |
 | ✅ | Leis promulgadas, constitucionais e emendas à Lei Orgânica | 2.055 | 600 | `estaduais/*/leis-promulgadas`, `estaduais/*/leis-constitucionais`, `estaduais/*/emendas-lei-organica` | Assembleias |
 
@@ -96,7 +96,7 @@ Decretos de promulgação de tratados: contados por esse índice, porque os arqu
 
 Diários oficiais e portais de órgãos e tribunais.
 
-932.663 documentos · 793.589 / ~1.994.886 nas séries com meta (39.8%) · 16.059 sem meta
+934.191 documentos · 795.117 / ~1.994.886 nas séries com meta (39.9%) · 16.059 sem meta
 
 ### Infralegal — tributário
 
@@ -289,11 +289,11 @@ Diários oficiais e portais de órgãos e tribunais.
 
 ### Decretos dos governadores
 
-486.770 documentos · 481.100 / ~1.519.588 nas séries com meta (31.7%) · 0 sem meta
+488.298 documentos · 482.628 / ~1.519.588 nas séries com meta (31.8%) · 0 sem meta
 
 | | Tipo de norma | Tem | Meta | Pasta | Fonte |
 | :-: | --- | ---: | ---: | --- | --- |
-| ⬜️ | Acre (AC) | 0 | 41.452 | `estaduais/AC/decretos` | LEGIS, da Casa Civil (só os normativos, desde 2020), e Diário Oficial |
+| 🟦 | Acre (AC) | 1.528 | 41.452 | `estaduais/AC/decretos` | LEGIS, da Casa Civil (só os normativos, desde 2020), e Diário Oficial |
 | 🟦 | Alagoas (AL) | 1 | 152.455 | `estaduais/AL/decretos` | Diário Oficial |
 | ⬜️ | Amazonas (AM) | 0 | 56.487 | `estaduais/AM/decretos` | Diário Oficial (por matéria desde 2020) e SILT, da SEFAZ (tributários e concessivos) |
 | ⬜️ | Amapá (AP) | 0 | 150.000 | `estaduais/AP/decretos` | Diário Oficial |

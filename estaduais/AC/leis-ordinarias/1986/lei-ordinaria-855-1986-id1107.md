@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "855"
 data: 1986-11-30
 ementa: "“ESTIMA A RECEITA E FIXA A DESPESA DO ESTADO PARA O EXERCÍCIO FINANCEIRO DE 1987.”"
+situacao: "Modificada pela Lei nº 861, de 30 de Abril de 1987."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/1375"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1107"

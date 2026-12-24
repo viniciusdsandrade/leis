@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1399"
 data: 2001-07-30
 ementa: "“DISPÕE SOBRE AS DIRETRIZES ORÇAMENTÁRIAS PARA O EXERCÍCIO FINANCEIRO DE 2002 E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Revogada pela Lei nº 1.468, de 16 de Julho de 2002."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/1816"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/201"

@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1539"
 data: 2004-01-29
 ementa: "“ALTERA A LEI N. 1.026, DE 28 DE ABRIL DE 1992, QUE CRIOU O MUNICÍPIO DE EPITACIOLÂNDIA.”"
+situacao: "Revogada pela Lei nº 1.581, de 04 de Agosto de 2004."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/1088"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/51"

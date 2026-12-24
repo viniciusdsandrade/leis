@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "842"
 data: 1985-12-05
 ementa: "“DISPÕE SOBRE O TRANSPORTE COLETIVO RODOVIÁRIO INTERMUNICIPAL DE PASSAGEIROS E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Modificada pelas Leis nº 1.403, de 20 de Agosto de 2001; 1.490, de 24 de Janeiro de 2003; 1.801, de 05 de Dezembro de 2006. Revogada pela Lei nº 2.731, de 23 de Agosto de 2013."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/1117"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1525"

@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "906"
 data: 1988-10-05
 ementa: "“ELEVA O LIMITE AUTORIZADO PARA O PODER EXECUTIVO ABRIR CRÉDITOS SUPLEMENTARES AO ORÇAMENTO VIGENTE.”"
+situacao: "Modificada pela Lei nº 907, de 24 de Novembro de 1988."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/1535"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/633"

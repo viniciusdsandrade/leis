@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "560"
 data: 1975-07-10
 ementa: "“AUTORIZA A CONSTITUIÇÃO DA COMPANHIA DO DESENVOLVIMENTO AGRÁRIO E COLONIZAÇÃO DO ACRE - COLONACRE.”"
+situacao: "Modificada pela Lei nº 564, de 26 de Setembro de 1975."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/3362"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1042"

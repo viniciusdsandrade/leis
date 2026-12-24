@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1116"
 data: 1994-01-13
 ementa: "\"DISPÕE SOBRE PRODUÇÃO, ARMAZENAMENTO, COMERCIALIZAÇÃO, TRANSPORTE, CONSUMO, USO, CONTROLE, INSPEÇÃO, FISCALIZAÇÃO E DESTINO FINAL DE AGROTÓXICOS, SEUS COMPONENTES E AFINS NO ESTADO DO ACRE E DÁ OUTRAS PROVIDÊNCIAS.\""
+situacao: "Revogada pela Lei nº 2.843, de 09 de Janeiro de 2014."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/3018"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/455"

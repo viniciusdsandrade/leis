@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "529"
 data: 1974-05-16
 ementa: "“DISPÕE SOBRE O ESTATUTO DO MAGISTÉRIO PÚBLICO ESTADUAL DE 1º E 2º GRAUS.”"
+situacao: "Revogada pela Lei Complementar nº 5, de 16 de Dezembro de 1981."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/3301"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1559"

@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1480"
 data: 2003-01-15
 ementa: "“CRIA A AGÊNCIA REGULADORA DOS SERVIÇOS PÚBLICOS DO ESTADO DO ACRE – AGEAC.”"
+situacao: "Modificada pela Lei nº 1.969, de 04 de Dezembro de 2007 e Lei Complementar nº 151, de 06 de Outubro de 2005. Revogada pela Lei Complementar nº 278, de 14 de Janeiro de 2014."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/3788"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/74"

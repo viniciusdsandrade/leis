@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "838"
 data: 1985-12-05
 ementa: "“ESTIMA A RECEITA E FIXA A DESPESA DO ESTADO PARA O EXERCÍCIO FINANCEIRO DE 1986.”"
+situacao: "Modificada pelas Leis nº 847, de 21 de Março de 1986; 856, de 05 de Dezembro de 1986."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/17"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1463"

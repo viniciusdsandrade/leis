@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "439"
 data: 1971-07-08
 ementa: "“SUSPENDE VIGÊNCIA DA LEI N. 418, DE 30 DE DEZEMBRO DE 1970, RESTITUI VIGÊNCIA À LEI N. 4, DE 26 DE JULHO DE 1963 E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Modificada pela Lei nº 462, de 07 de Dezembro de 1971."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/1978"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1439"

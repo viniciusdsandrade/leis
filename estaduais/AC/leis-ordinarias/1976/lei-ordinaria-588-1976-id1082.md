@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "588"
 data: 1976-05-14
 ementa: "“ALTERA OS LIMITES TERRITORIAIS DOS MUNICÍPIOS QUE MENCIONA.”"
+situacao: "Modificada pelas Leis nº 605, de 06 de Maio de 1977; 1.531, de 22 de Janeiro de 2004; 1.568, de 19 de Julho de 2004; 1.646, de 19 de Maio de 2005."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/3577"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1082"

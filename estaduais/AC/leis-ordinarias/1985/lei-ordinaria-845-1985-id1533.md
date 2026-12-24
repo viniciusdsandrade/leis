@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "845"
 data: 1985-12-12
 ementa: "“INSTITUI NO ESTADO DO ACRE O IMPOSTO SOBRE A PROPRIEDADE DE VEÍCULOS AUTOMOTORES E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Modificada pela Lei nº 1.185, de 26 de Junho de 1996. Revogada pela Lei Complementar nº 114, de 30 de Dezembro de 2002."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/1120"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1533"

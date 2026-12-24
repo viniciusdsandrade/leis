@@ -5,6 +5,9 @@ tipo: "Lei Complementar"
 numero: "58"
 data: 1998-07-17
 ementa: "“DISPÕE SOBRE A CONTRATAÇÃO TEMPORÁRIA DE PESSOAL PARA ATENDER ÀS NECESSIDADES POR TEMPO LIMITADO DE EXCEPCIONAL INTERESSE PÚBLICO, NOS TERMOS DO INCISO X DO ART. 27 DA CONSTITUIÇÃO ESTADUAL.”"
+situacao: "Modificada pelas Leis Complementares nº 155, de 12 de Janeiro de 2006; 168, de 31 de Julho de 2007; 195, de 07 de Maio de 2009; 223, de 14 de Março de 2011; 270, de 27 de Dezembro de 2013; 286, de 15 de Maio de 2014; 356, de 10 de Maio de 2019."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/201"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1823"

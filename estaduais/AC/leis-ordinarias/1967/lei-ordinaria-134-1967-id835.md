@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "134"
 data: 1967-11-29
 ementa: "“DELEGA COMPETÊNCIA PARA A TRANSFERÊNCIA DA EXECUÇÃO DE OBRAS E SERVIÇOS DO ESTADO PARA OS MUNICÍPIOS E PARA A INICIATIVA PRIVADA.”"
+situacao: "Modificada pela Lei nº 169, de 29 de Abril de 1968."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/790"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/835"

@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "603"
 data: 1976-11-30
 ementa: "“ESTIMA A RECEITA E FIXA AS DESPESAS DO ESTADO PARA O EXERCÍCIO FINANCEIRO DE 1977.”"
+situacao: "Modificada pela Lei nº 618, de 13 de Setembro de 1977."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/3594"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1098"

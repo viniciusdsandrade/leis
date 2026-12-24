@@ -5,6 +5,9 @@ tipo: "Lei Complementar"
 numero: "38"
 data: 1993-12-27
 ementa: "“DISPÕE SOBRE A LEI ORGÂNICA DO TRIBUNAL DE CONTAS DO ESTADO DO ACRE E SEU MINISTÉRIO PÚBLICO ESPECIAL, REVOGA A LEI COMPLEMENTAR ESTADUAL N. 25, DE 14 DE SETEMBRO DE 1989, E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Modificada pelas Leis Complementares nº 48, de 13 de Dezembro de 1995; 59, de 15 de Outubro de 1998; 163, de 03 de Julho de 2006; 192, de 31 de Dezembro de 2008; 259, de 29 de Janeiro de 2013; 297, de 30 de Dezembro de 2014; 327, de 29 de Dezembro de 2016; 414, de 01 de Agosto de 2022; 478, de 07 de Novembro de 2024; 484, de 20 de Dezembro de 2024; 485, de 14 de Fevereiro de 2025."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/109"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1764"

@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1301"
 data: 1999-12-17
 ementa: "\"CRIA GRATIFICAÇÃO AOS SERVIDORES CIVIS QUE EXERCEM AS FUNÇÕES DE APOIO À ATIVIDADE- FIM DA POLÍCIA MILITAR DO ACRE E DÁ OUTRAS PROVIDÊNCIAS.\""
+situacao: "Revogada pela Lei nº 1.394, de 28 de Junho de 2001."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/915"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/3499"

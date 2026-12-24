@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1363"
 data: 2001-02-28
 ementa: "“CRIA O PROGRAMA ADJUNTO DA SOLIDARIEDADE E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Modificada pela Lei nº 1.514, de 24 de Novembro de 2003."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/1780"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/165"

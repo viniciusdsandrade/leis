@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "822"
 data: 1985-06-24
 ementa: "“REESTRUTURA O GABINETE MILITAR DO GOVERNADOR E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Modificada pela Lei nº 984, de 04 de Julho de 1991."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/1144"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1344"

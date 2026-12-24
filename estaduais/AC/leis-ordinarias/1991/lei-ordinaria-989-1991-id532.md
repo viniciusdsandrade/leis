@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "989"
 data: 1991-08-27
 ementa: "\"INSTITUI GRATIFICAÇÃO DE REPRESENTAÇÃO DEVIDA AOS SECRETÁRIOS DE ESTADO E DÁ OUTRAS PROVIDÊNCIAS.\""
+situacao: "Modificada pela Lei nº 1.040, de 12 de Maio de 1992."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/2474"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/532"

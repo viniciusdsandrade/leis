@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1426"
 data: 2001-12-27
 ementa: "“DISPÕE SOBRE A PRESERVAÇÃO E CONSERVAÇÃO DAS FLORESTAS DO ESTADO, INSTITUI O SISTEMA ESTADUAL DE ÁREAS NATURAIS PROTEGIDAS, CRIA O CONSELHO FLORESTAL ESTADUAL E O FUNDO ESTADUAL DE FLORESTAS E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Modificada pelas Leis nº 1.548, de 29 de Janeiro de 2004; 2.095, de 17 de Dezembro de 2008; 2.836, de 30 de Dezembro de 2013; 3.595, de 20 de Dezembro de 2019; 3.883, de 17 de Dezembro de 2021 e Lei Complementar nº 300, de 09 de Julho de 2015."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/3777"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/228"

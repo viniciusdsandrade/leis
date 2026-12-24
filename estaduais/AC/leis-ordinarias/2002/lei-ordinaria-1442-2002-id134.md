@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1442"
 data: 2002-03-04
 ementa: "“DÁ NOVA REDAÇÃO AO ART. 1º DA LEI N. 982, DE 4 DE JULHO DE 1991, ACRESCENTANDO-LHE O § 4º, NA FORMA QUE MENCIONA.”"
+situacao: "Revogada pela Lei nº 3.351, de 18 de Dezembro de 2017."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/3808"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/134"

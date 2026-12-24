@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "934"
 data: 1990-01-19
 ementa: "“REAJUSTA OS SALÁRIOS DOS OCUPANTES DE CARGOS DOS GRUPOS I, II, III,IV E V DA NOVA ESTRUTURA SALARIAL DA ADMINISTRAÇÃO DIRETA, GRUPO MAGISTÉRIO E MAJORA O SOLDO DO POLICIAL MILITAR E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Modificada pela Lei nº 989, de 27 de Agosto de 1991."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/1586"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/546"

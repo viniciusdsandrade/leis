@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1045"
 data: 1992-07-07
 ementa: "\"DÁ NOVA REDAÇÃO AOS ARTS. 34 E 35 DA LEI N. 526, DE 21 DE ABRIL DE 1974 E DÁ OUTRAS PROVIDÊNCIAS.\""
+situacao: "Revogada pela Lei nº 1.236, de 12 de Agosto de 1997."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/2711"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/481"

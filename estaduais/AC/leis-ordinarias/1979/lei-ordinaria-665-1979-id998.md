@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "665"
 data: 1979-04-30
 ementa: "“INSTITUI O SISTEMA ESTADUAL DE ENSINO E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Revogada pela Lei Complementar nº 162, de 20 de Junho de 2006."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/3656"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/998"

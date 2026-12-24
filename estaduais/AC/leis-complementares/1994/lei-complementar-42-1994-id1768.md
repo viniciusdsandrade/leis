@@ -5,6 +5,9 @@ tipo: "Lei Complementar"
 numero: "42"
 data: 1994-04-29
 ementa: "\"ALTERA DISPOSITIVOS DA LEI DE ORGANIZAÇÃO E DIVISÃO JUDICIÁRIAS DO ESTADO DO ACRE, E DÁ OUTRAS PROVIDÊNCIAS.\""
+situacao: "Revogada pela Lei Complementar nº 47, de 22 de Novembro de 1995."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/145"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1768"

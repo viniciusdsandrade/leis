@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1685"
 data: 2005-10-07
 ementa: "“ALTERA O ART. 1º E ACRESCE §§ 1º, 2º E 3º AO ART. 3º DA LEI N. 1.359, DE 29 DE DEZEMBRO DE 2000.”"
+situacao: "Modificada pela Lei nº 1.692, de 21 de Dezembro de 2005."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/1723"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1873"

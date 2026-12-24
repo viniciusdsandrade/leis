@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "974"
 data: 1991-01-04
 ementa: "\"ALTERA A REDAÇÃO DOS ARTS. 2º E 9º DA LEI N. 964, DE 5 DE DEZEMBRO DE 1990, QUE DISPÕE SOBRE A CONCESSÃO DA LICENÇA PRÊMIO AOS SERVIDORES PÚBLICOS ESTADUAIS E DÁ OUTRAS PROVIDÊNCIAS.\""
+situacao: "Revogada pela Lei Complementar nº 39, de 29 de Dezembro de 1993."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/253"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/517"

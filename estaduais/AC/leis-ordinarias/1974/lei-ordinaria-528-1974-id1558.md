@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "528"
 data: 1974-05-13
 ementa: "“DISPÕE SOBRE O ESTATUTO DOS POLICIAIS MILITARES DO ESTADO DO ACRE E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Modificada pelas Leis nº 680, de 11 de Setembro de 1979; 686, de 22 de Novembro de 1979; 1.208, de 24 de Outubro de 1996; 1.424, de 26 de Dezembro de 2001; 1.491, de 24 de Janeiro de 2003; 1.778, de 20 de Junho de 2006. Revogada pela Lei Complementar nº 164, de 03 de Julho de 2006."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/3300"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1558"

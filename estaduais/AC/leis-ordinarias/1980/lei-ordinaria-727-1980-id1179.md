@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "727"
 data: 1980-12-19
 ementa: "“ALTERA E CONSOLIDA A COBRANÇA DE TAXAS DE EXPEDIENTE E CRIA A TAXA DE SEGURANÇA PÚBLICA E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Modificada pelas Leis nº 736-A, de 13 de Julho de 1981; 1.072, de 30 de Dezembro de 1992. Revogada pela Lei Complementar nº 7, de 30 de Dezembro de 1982."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/563"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1179"

@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1377"
 data: 2001-03-05
 ementa: "“DISPÕE SOBRE A RESERVA DE RECURSOS PÚBLICOS DESTINADOS À HABITAÇÃO, EM BENEFÍCIO DA MULHER, ARRIMO DE FAMÍLIA E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Modificada pela Lei nº 1.660, de 09 de Agosto de 2005."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/1794"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/179"

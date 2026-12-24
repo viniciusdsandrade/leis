@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1318"
 data: 1999-12-29
 ementa: "“INSTITUI O CONSELHO DO IDOSO NO ÂMBITO DA SECRETARIA DE ESTADO DE CIDADANIA, DO TRABALHO E ASSISTÊNCIA SOCIAL.”"
+situacao: "Revogada pela Lei nº 3.614, de 16 de Março de 2020."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/959"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1609"

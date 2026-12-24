@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1651"
 data: 2005-07-22
 ementa: "“DISPÕE SOBRE AS DIRETRIZES ORÇAMENTÁRIAS PARA O EXERCÍCIO FINANCEIRO DE 2006 E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Revogada pela Lei nº 1.789, de 03 de Julho de 2006."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/1663"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1839"

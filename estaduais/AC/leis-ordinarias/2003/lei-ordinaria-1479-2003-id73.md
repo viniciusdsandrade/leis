@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1479"
 data: 2003-01-15
 ementa: "“CRIA LICENÇA DE SEGURANÇA PARA ESTABELECIMENTOS QUE COMERCIALIZAM BEBIDAS ALCOÓLICAS E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Revogada pela Lei nº 3.280, de 20 de Julho de 2017."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/3786"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/73"

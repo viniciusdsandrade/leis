@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1569"
 data: 2004-07-23
 ementa: "“INSTITUI O PROGRAMA DE AUTONOMIA FINANCEIRA DAS ESCOLAS PÚBLICAS ESTADUAIS.”"
+situacao: "Modificada pelas Leis nº 1.638, de 08 de Abril de 2005; 2.529, de 29 de Dezembro de 2011."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/1357"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/391"

@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1350"
 data: 2000-12-29
 ementa: "“FIXA O EFETIVO DO QUADRO DE SAÚDE DA POLÍCIA MILITAR DO ESTADO DO ACRE E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Revogada pela Lei Complementar nº 182, de 31 de Março de 2008."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/1767"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/259"

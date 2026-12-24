@@ -5,6 +5,9 @@ tipo: "Lei Complementar"
 numero: "84"
 data: 2000-02-28
 ementa: "“INSTITUI O PLANO DE CARREIRA, CARGOS E REMUNERAÇÃO PARA OS SERVIDORES PÚBLICOS DA SECRETARIA DE ESTADO DE SAÚDE E SANEAMENTO DO ESTADO DO ACRE E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Modificada pelas Leis nº 2.270, de 31 de Março de 2010; 4.099, de 27 de Abril de 2023; 4.107, de 25 de Maio de 2023 e Leis Complementares nº 99, de 17 de Dezembro de 2001; 109, de 25 de Junho de 2002; 118, de 09 de Julho de 2003; 136, de 09 de Julho de 2004; 145, de 18 de Março de 2005; 167, de 24 de Julho de 2007; 173, de 24 de Setembro de 2007; 175, de 29 de Outubro de 2007; 189, de 28 de Outubro de 2008; 199, de 23 de Julho de 2009; 250, de 13 de Julho de 2012; 281, de 22 de Janeiro de 2014; 329, de 06 de Março de 2017; 340, de 14 de Setembro de 2017."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/498"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1671"

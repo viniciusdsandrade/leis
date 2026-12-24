@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1137"
 data: 1994-07-29
 ementa: "\"DISPÕE SOBRE A SEGURANÇA CONTRA INCÊNDIO E PÂNICO, CRIA A TAXA DE SERVIÇOS TÉCNICOS E DÁ OUTRAS PROVIDÊNCIAS.\""
+situacao: "Modificada pela Lei nº 2.679, de 27 de Dezembro de 2012."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/3074"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/611"

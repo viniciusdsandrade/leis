@@ -1,32 +1,44 @@
 ---
-titulo: "Lei Ordinária nº 1.981, de 02 de janeiro de 2008"
+titulo: "Lei nº 1.981, de 02/01/2008"
 uf: "AC"
 tipo: "Lei Ordinária"
 numero: "1981"
 data: 2008-01-02
-ementa: "\"TORNA OBRIGATÓRIA A AFIXAÇÃO DE PLACAS EM HOTÉIS, PENSÕES, MOTÉIS E ESTABELECIMENTOS CONGÊNERES, ALERTANDO QUE A EXPLORAÇÃO SEXUAL DE CRIANÇAS E ADOLESCENTES É CRIME.\""
-versao_texto: "original (arquivo anexado ao SAPL)"
-publicacao: ""
-fonte: "https://sapl.al.ac.leg.br/norma/3443"
-arquivo: "https://sapl.al.ac.leg.br/media/sapl/public/normajuridica/2008/3443/3443_texto_integral.pdf"
-baixado_em: 2026-10-13
+ementa: "Torna obrigatória a afixação de placas em hotéis, pensões, motéis e estabelecimentos congêneres, alertando que a exploração sexual de crianças e adolescentes é crime."
+revogada: null
+publicacao: "DOE de 11/01/2008"
+versao_texto: "LEGIS/AC, modo Padrão"
+fonte: "https://legis.ac.gov.br/detalhar/3493"
+id_fonte: "LEGIS-AC:3493"
+observacao_fonte: "A Assembleia tem o ato escaneado: https://sapl.al.ac.leg.br/norma/3443"
+baixado_em: 2026-12-24
 ---
-# Lei Ordinária nº 1.981, de 02 de janeiro de 2008
+# Lei nº 1.981, de 02/01/2008
 
-> Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
+**LEI Nº 1.981, DE 02 DE JANEIRO DE 2008**
 
-ESTADO DO ACRE janeiro LEIN°J. 971 DE 2 DE DE 2008 "Torna obrigatória a afixação de placas em hotéis, pensões, motéis e estabelecimentos congêneres, alertando que a exploração sexual de crianças e adolescentes é crime."
+Torna obrigatória a afixação de placas em hotéis, pensões, motéis e estabelecimentos congêneres, alertando que a exploração sexual de crianças e adolescentes é crime.
 
-O GOVERNADOR DO ESTADO DO ACRE FAÇO SABER que a Assembléia Legislativa do Estado do Acre decreta e eu sanciono à seguinte Lei:
+**O GOVERNADOR DO ESTADO DO ACRE**
 
-**Art. 1°** Torna-se obrigatória a afixação de placas em hotéis, pensões, motéis e estabelecimentos congêneres, alertando que a exploração sexual de crianças e adolescentes é crime.
+**FAÇO SABER** que a Assembléia Legislativa do Estado do Acre decreta e eu sanciono à seguinte Lei:
 
-**Art. 2°** O descumprimento do disposto nesta lei sujeitará o infrator às seguintes penalidades:
+**Art. 1º** Torna-se obrigatória a afixação de placas em hotéis, pensões, motéis e estabelecimentos congêneres, alertando que a exploração sexual de crianças e adolescentes é crime.
 
-I - advertência por escrito; e
+**Art. 2º** O descumprimento do disposto nesta lei sujeitará o infrator às seguintes penalidades:
 
-II - suspensão do funcionamento do estabelecimento pelo período de sessenta dias.
+**I** – advertência por escrito; e
 
-**Art. 3°** Os estabelecimentos a que se refere o art. 1° terão prazo de noventa dias para se adequarem ao disposto nesta lei.
+**II –** suspensão do funcionamento do estabelecimento pelo período de sessenta dias.
 
-**Art. 4°** Esta Lei entra em vigor na data de sua publicação. Rio Branco - Acre, de januno de 2008, 120° da República, 106° do Tratado de Petrópolis, 47° do Estado do Acre. Arnóbio Marques de Almeida Júnior Governador do Estado do Acre
+**Art. 3º** Os estabelecimentos a que se refere o art. 1º terão prazo de noventa dias para se adequarem ao disposto nesta lei.
+
+**Art. 4º** Esta Lei entra em vigor na data de sua publicação.
+
+Rio Branco, 2 de janeiro de 2008, 120º da República, 106º do Tratado de Petrópolis e 47º do Estado do Acre.
+
+**ARNÓBIO MARQUES DE ALMEIDA JÚNIOR**
+
+Governador do Estado do Acre
+
+Este texto não substitui o publicado no DOE de 11/01/2008.

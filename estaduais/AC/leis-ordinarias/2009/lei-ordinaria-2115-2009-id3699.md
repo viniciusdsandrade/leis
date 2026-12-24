@@ -1,28 +1,46 @@
 ---
-titulo: "Lei Ordinária nº 2.115, de 05 de março de 2009"
+titulo: "Lei nº 2.115, de 05/03/2009"
 uf: "AC"
 tipo: "Lei Ordinária"
 numero: "2115"
 data: 2009-03-05
-ementa: "\"ALTERA DISPOSITIVO DA LEI N. 1.312, DE 29 DE DEZEMBRO DE 1999.\""
-versao_texto: "original (arquivo anexado ao SAPL)"
-publicacao: ""
-fonte: "https://sapl.al.ac.leg.br/norma/3699"
-arquivo: "https://sapl.al.ac.leg.br/media/sapl/public/normajuridica/2009/3699/3699_texto_integral.pdf"
-baixado_em: 2026-10-13
+ementa: "Altera dispositivo da Lei n. 1.312, de 29 de dezembro de 1999."
+revogada: null
+publicacao: "DOE de 06/03/2009"
+versao_texto: "LEGIS/AC, modo Padrão"
+fonte: "https://legis.ac.gov.br/detalhar/257"
+id_fonte: "LEGIS-AC:257"
+observacao_fonte: "A Assembleia tem o ato escaneado: https://sapl.al.ac.leg.br/norma/3699"
+baixado_em: 2026-12-24
 ---
-# Lei Ordinária nº 2.115, de 05 de março de 2009
+# Lei nº 2.115, de 05/03/2009
 
-> Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
+**LEI Nº 2.115, DE 05 DE MARÇO DE 2009**
 
-5 de março Palácio Rio Branco, em da República / 07 do Tratado de Petrópolis de 200, 121" ASSEMBLEIA LEGISLATIVA DO ESTADO DO ACRE SUBSECRETARIA DE ATIVIDADES LEGISLATIVAS Governador "Altera dispositivo da Lei n. 1.312, de 29 de dezembro de 1999."
+Altera dispositivo da Lei n. 1.312, de 29 de dezembro de 1999.
 
-O GOVERNADOR DO ESTADO DO ACRE FAÇO SABER que a Assembléia Legislativa do Estado do Acre decreta e eu sanciono a seguinte Lei:
+**O GOVERNADOR DO ESTADO DO ACRE**
 
-**Art. 1°** A alínea "c" do inciso III, do art. 6° da Lei n. 1.312, de 29 de dezembro de 1999, passa a vigorar com a seguinte redação: "Art. 6° ..
+**FAÇO SABER** que a Assembleia Legislativa do Estado do Acre decreta e eu sanciono a seguinte lei:
 
-II - ...
+**Art. 1º** A alínea “c” do inciso III, do art. 6º da Lei n. 1.312, de 29 de dezembro de 1999, passa a vigorar com a seguinte redação:
 
-c) quatro representantes de movimentos por moradia popular." (NR)
+“**Art. 6º ...**
 
-**Art. 2°** Esta Lei entra em vigor na data de sua publicação. Sala das Sessões Deputado Francisco Cartaxo, 4 de março de 2009 рти Deputado EDVALDO MAGALHÃES Вашиа Presidente Deputado ELSON SANTIAGO Deputado TAUMATURGO LIMA 2° Secretário Sopretanto
+...
+
+**III - ...**
+
+...
+
+**c)** quatro representantes de movimentos por moradia popular.” (NR)
+
+**Art. 2º** Esta Lei entra em vigor na data de sua publicação.
+
+Rio Branco, 5 de março de 2009, 121º da República, 107º do Tratado de Petrópolis e 48º do Estado do Acre.
+
+**ARNÓBIO MARQUES DE ALMEIDA JÚNIOR**
+
+Governador do Estado do Acre
+
+Este texto não substitui o publicado no DOE de 06/03/2009.

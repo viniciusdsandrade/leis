@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1096"
 data: 1993-11-04
 ementa: "\"DISPÕE SOBRE O REAJUSTE SALARIAL DOS SERVIDORES PÚBLICOS ESTADUAIS E DÁ OUTRAS PROVIDÊNCIAS.\""
+situacao: "Modificada pela Lei nº 1.207, de 19 de Setembro de 1996."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/2862"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/684"

@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "610"
 data: 1977-05-30
 ementa: "“AUTORIZA O PODER EXECUTIVO A TRANSFERIR À COMPANHIA DE HABITAÇÃO DO ACRE - COHAB/ACRE, O IMÓVEL QUE ESPECIFICA.”"
+situacao: "Modificada pela Lei nº 623, de 31 de Outubro de 1977."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/3601"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/762"

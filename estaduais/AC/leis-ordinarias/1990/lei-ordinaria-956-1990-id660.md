@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "956"
 data: 1990-11-07
 ementa: "“DISPÕE SOBRE A CONCESSÃO DO AUXÍLIO UNIFORME AOS DEPENDENTES DE SERVIDORES DOS GRUPOS I E II DA TABELA SALARIAL DO ESTADO E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Revogada pela Lei Complementar nº 39, de 29 de Dezembro de 1993."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/1685"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/660"

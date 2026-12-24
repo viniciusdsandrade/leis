@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1505"
 data: 2003-08-11
 ementa: "“ALTERA A REDAÇÃO DO PARÁGRAFO ÚNICO DO ART. 1º DA LEI N. 1.396, DE 11 DE JULHO DE 2001, NA FORMA QUE MENCIONA.”"
+situacao: "Revogada pela Lei nº 2.431, de 21 de Julho de 2011."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/3833"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/99"

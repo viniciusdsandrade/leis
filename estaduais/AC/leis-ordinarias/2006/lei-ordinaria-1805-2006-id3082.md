@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1805"
 data: 2006-12-26
 ementa: "\"DISPÕE SOBRE A FIXAÇÃO DE EMOLUMENTOS DEVIDOS PELOS ATOS PRATICADOS PELOS SERVIÇOS NOTARIAIS E DE REGISTROS E DÁ OUTRAS PROVIDÊNCIAS\""
+situacao: "Modificada pelas Leis nº 2.397, de 22 de Dezembro de 2010; 2.534, de 29 de Dezembro de 2011; 2.712, de 23 de Julho de 2013; 2.939, de 29 de Dezembro de 2014; 3.087, de 23 de Dezembro de 2015; 3.093, de 23 de Dezembro de 2015; 3.120, de 02 de Março de 2016; 3.593, de 20 de Dezembro de 2019; 4.178, de 11 de Outubro de 2023; 4.275, de 18 de Dezembro de 2023."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/3750"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E"
 fonte: "https://sapl.al.ac.leg.br/norma/3082"

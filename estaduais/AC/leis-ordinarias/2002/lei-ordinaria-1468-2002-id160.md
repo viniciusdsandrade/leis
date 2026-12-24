@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1468"
 data: 2002-07-16
 ementa: "“DISPÕE SOBRE AS DIRETRIZES ORÇAMENTÁRIAS PARA O EXERCÍCIO FINANCEIRO DE 2003 E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Revogada pela Lei nº 1.504, de 11 de Agosto de 2003."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/3766"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/160"

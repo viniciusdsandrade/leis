@@ -5,6 +5,9 @@ tipo: "Lei Complementar"
 numero: "52"
 data: 1996-10-24
 ementa: "“ALTERA E REVOGA DISPOSITIVOS DA LEI COMPLEMENTAR N. 39, DE 29 DE DEZEMBRO DE 1993, REVOGA A LEI N. 1.115, DE 12 DE JANEIRO DE 1994 E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Revogada pela Lei Complementar nº 154, de 08 de Dezembro de 2005."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/112"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1822"

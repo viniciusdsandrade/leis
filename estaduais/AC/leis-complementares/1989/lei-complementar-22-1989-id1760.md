@@ -5,6 +5,9 @@ tipo: "Lei Complementar"
 numero: "22"
 data: 1989-05-31
 ementa: "“INSTITUI O IMPOSTO SOBRE OPERAÇÕES RELATIVAS À CIRCULAÇÃO DE MERCADORIAS E SOBRE PRESTAÇÃO DE SERVIÇOS DE TRANSPORTE INTERESTADUAL E INTERMUNICIPAL E DE COMUNICAÇÃO-ICMS, E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Modificada pela Lei nº 1.197, de 02 de Julho de 1996 e Leis Complementares nº 37, de 30 de Dezembro de 1992; 49, de 26 de Junho de 1996. Revogada pela Lei Complementar nº 55, de 09 de Julho de 1997."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/51"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1760"

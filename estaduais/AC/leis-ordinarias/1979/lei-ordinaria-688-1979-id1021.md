@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "688"
 data: 1979-11-28
 ementa: "“ESTABELECE NOVOS CRITÉRIOS PARA COBRANÇA DO IMPOSTO SOBRE CIRCULAÇÃO DE MERCADORIAS, APLICAÇÃO DE PENALIDADES, E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Modificada pelas Leis nº 697, de 13 de Dezembro de 1979; 712, de 10 de Outubro de 1980; 723, de 11 de Dezembro de 1980. Revogada pela Lei Complementar nº 7, de 30 de Dezembro de 1982."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/3679"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1021"

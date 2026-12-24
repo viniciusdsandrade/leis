@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "684"
 data: 1979-10-30
 ementa: "“DISPÕE SOBRE A UNIDADE PADRÃO FISCAL DO ESTADO DO ACRE - UPF.”"
+situacao: "Modificada pelas Leis nº 824, de 05 de Julho de 1985; 925, de 11 de Dezembro de 1989. Revogada pela Lei Complementar nº 376, de 31 de Dezembro de 2020."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/3675"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1017"

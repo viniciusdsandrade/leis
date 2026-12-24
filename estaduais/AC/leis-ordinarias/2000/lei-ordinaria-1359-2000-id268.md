@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1359"
 data: 2000-12-29
 ementa: "“AUTORIZA O PODER EXECUTIVO A DISPOR, ATRAVÉS DE SUA ADMINISTRAÇÃO DIRETA E INDIRETA, DE BENS MÓVEIS E IMÓVEIS DE SUA PROPRIEDADE, DE FORMA VINCULADA À APLICABILIDADE DA POLÍTICA DE INCENTIVO ÀS ATIVIDADES INDUSTRIAIS, VISANDO O DESENVOLVIMENTO SUSTENTÁVEL DO ESTADO DO ACRE.”"
+situacao: "Modificada pelas Leis nº 1.537, de 27 de Janeiro de 2004; 1.685, de 07 de Outubro de 2005; 1.784, de 03 de Julho de 2006; 2.403, de 22 de Dezembro de 2010; 2.576, de 13 de Julho de 2012; 2.871, de 17 de Julho de 2014."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/1776"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/268"

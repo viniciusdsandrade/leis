@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1428"
 data: 2002-01-02
 ementa: "“DISPÕE SOBRE A QUALIFICAÇÃO DE PESSOAS JURÍDICAS DE DIREITO PRIVADO SEM FINS LUCRATIVOS COMO ORGANIZAÇÕES DA SOCIEDADE CIVIL DE INTERESSE PÚBLICO DO ESTADO DO ACRE, INSTITUI E DISCIPLINA O TERMO DE PARCERIA E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Modificada pela Lei nº 2.151, de 05 de Novembro de 2009."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/3780"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/120"

@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1460"
 data: 2002-05-03
 ementa: "“INSTITUI O PROGRAMA DE APOIO ÀS POPULAÇÕES TRADICIONAIS E PEQUENOS PRODUTORES – PRÓ-FLORESTANIA E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Modificada pelas Leis nº 1.780, de 20 de Junho de 2006; 2.689, de 14 de Janeiro de 2013."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/3846"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/152"

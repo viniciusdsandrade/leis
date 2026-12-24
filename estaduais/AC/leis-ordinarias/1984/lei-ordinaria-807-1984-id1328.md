@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "807"
 data: 1984-12-05
 ementa: "AUTORIZA O PODER EXECUTIVO CONTRATAR EMPRÉSTIMO COM A CAIXA ECONÔMICA FEDERAL E DÁ OUTRAS PROVIDÊNCIAS CORRELATAS.”"
+situacao: "Modificada pela Lei nº 850, de 01 de Outubro de 1986."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/1159"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1328"

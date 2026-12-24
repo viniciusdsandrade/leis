@@ -5,6 +5,9 @@ tipo: "Lei Complementar"
 numero: "71"
 data: 1999-07-05
 ementa: "“DISPÕE SOBRE A ESTRUTURA BÁSICA, ESCALONAMENTO, CARGOS E SUAS ATRIBUIÇÕES NA DEFENSORIA PÚBLICA E NA PROCURADORIA GERAL DO ESTADO.”"
+situacao: "Modificada pelas Leis Complementares nº 95, de 29 de Junho de 2001; 96, de 24 de Julho de 2001. Revogada pela Lei Complementar nº 158, de 03 de Fevereiro de 2006."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/342"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1789"

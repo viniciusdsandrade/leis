@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1027"
 data: 1992-04-28
 ementa: "\"CRIA O MUNICÍPIO DE CAPIXABA, DESMEMBRADO DOS MUNICÍPIOS DE RIO BRANCO E XAPURI E FIXA SEUS LIMITES.\""
+situacao: "Modificada pelas Leis nº 1.062, de 09 de Dezembro de 1992; 1.546, de 29 de Janeiro de 2004; 1.582, de 04 de Agosto de 2004."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/2669"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/463"

@@ -5,6 +5,9 @@ tipo: "Lei Complementar"
 numero: "47"
 data: 1995-11-22
 ementa: "“INSTITUI O CÓDIGO DE ORGANIZAÇÃO E DIVISÃO JUDICIÁRIAS DO ESTADO DO ACRE E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Modificada pelas Leis Complementares nº 60, de 31 de Dezembro de 1998; 78, de 14 de Outubro de 1999; 121, de 02 de Dezembro de 2003; 122, de 18 de Dezembro de 2003; 134, de 31 de Maio de 2004; 135, de 01 de Junho de 2004; 139, de 16 de Dezembro de 2004; 152, de 01 de Dezembro de 2005; 154, de 08 de Dezembro de 2005; 161, de 12 de Maio de 2006; 181, de 12 de Março de 2008; 203, de 30 de Dezembro de 2009; 217, de 18 de Novembro de 2010; 220, de 27 de Dezembro de 2010. Revogada pela Lei Complementar nº 221, de 30 de Dezembro de 2010."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/185"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1771"

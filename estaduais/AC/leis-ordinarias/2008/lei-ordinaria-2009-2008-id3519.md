@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "2009"
 data: 2008-07-02
 ementa: "\"DISPÕE SOBRE A ORGANIZAÇÃO BÁSICA DO CORPO DE BOMBEIROS MILITAR DO ESTADO DO ACRE -CBMAC.\""
+situacao: "Modificada pelas Leis nº 2.178, de 09 de Dezembro de 2009; 2.706, de 10 de Maio de 2013; 3.105, de 29 de Dezembro de 2015; 4.428, de 29 de Outubro de 2024."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/3521"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/3519"

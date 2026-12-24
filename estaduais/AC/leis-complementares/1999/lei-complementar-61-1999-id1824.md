@@ -5,6 +5,9 @@ tipo: "Lei Complementar"
 numero: "61"
 data: 1999-01-13
 ementa: "“CRIA A FUNDAÇÃO DE CULTURA E COMUNICAÇÃO ELIAS MANSOUR, E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Modificada pela Lei Complementar nº 169, de 31 de Julho de 2007."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/333"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1824"

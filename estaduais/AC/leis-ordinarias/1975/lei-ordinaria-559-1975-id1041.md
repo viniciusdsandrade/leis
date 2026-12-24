@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "559"
 data: 1975-07-02
 ementa: "“AUTORIZA A CONSTITUIÇÃO DA COMPANHIA DE DESENVOLVIMENTO INDUSTRIAL DO ESTADO ACRE – CODISACRE.”"
+situacao: "Modificada pela Lei nº 630, de 30 de Novembro de 1977."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/3361"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1041"

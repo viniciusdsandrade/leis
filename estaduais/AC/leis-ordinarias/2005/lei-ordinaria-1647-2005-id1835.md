@@ -6,6 +6,9 @@ numero: "1647"
 data: 2005-07-14
 data_da_ficha: 2005-06-14
 ementa: "“ALTERA GRATIFICAÇÃO DE PRODUTIVIDADE DOS SERVIDORES DO GRUPO TRIBUTAÇÃO E FISCO DA SECRETARIA DE ESTADO DE FAZENDA E GESTÃO PÚBLICA E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Modificada pela Lei nº 1.955, de 04 de Dezembro de 2007. Revogada pela Lei nº 2.265, de 31 de Março de 2010."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/1654"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1835"

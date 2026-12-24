@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1689"
 data: 2005-12-21
 ementa: "“FIXA OS SUBSÍDIOS DO GOVERNADOR, VICE-GOVERNADOR E DOS SECRETÁRIOS DE ESTADO PARA O EXERCÍCIO DE 2006.”"
+situacao: "Revogada pela Lei nº 1.806, de 04 de Janeiro de 2007."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/1727"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1885"

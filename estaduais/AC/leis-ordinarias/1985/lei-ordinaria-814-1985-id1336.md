@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "814"
 data: 1985-03-20
 ementa: "“REAJUSTA OS VALORES DOS VENCIMENTOS, SALÁRIOS E SOLDOS DO FUNCIONALISMO PÚBLICO ESTADUAL.”"
+situacao: "Modificada pela Lei nº 821, de 07 de Junho de 1985."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/1152"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1336"

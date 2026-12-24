@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "2004"
 data: 2008-06-09
 ementa: "\"INSTITUI O CENTRO INTEGRADO DE ENSINO E PESQUISA EM SEGURANÇA PÚBLICA E JUSTIÇA FRANCISCO MANGABEIRA - CIEPS, NA ESTRUTURA DA SECRETARIA DE ESTADO DE SEGURANÇA PÚBLICA.\""
+situacao: "Modificada pela Lei nº 2.449, de 10 de Outubro de 2011 e Lei Complementar nº 222, de 28 de Fevereiro de 2011."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/3516"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/3515"

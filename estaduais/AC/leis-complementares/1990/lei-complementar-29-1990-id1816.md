@@ -5,6 +5,9 @@ tipo: "Lei Complementar"
 numero: "29"
 data: 1990-12-19
 ementa: "“CRIA O CONSELHO ESTADUAL DE SAÚDE DO ACRE E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Revogada pela Lei Complementar nº 41, de 30 de Dezembro de 1993."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/100"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1816"

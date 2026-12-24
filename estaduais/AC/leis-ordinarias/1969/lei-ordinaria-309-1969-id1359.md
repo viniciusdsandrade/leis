@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "309"
 data: 1969-12-04
 ementa: "“CRIA O QUADRO PROVISÓRIO DE PESSOAL DA FACULDADE DE EDUCAÇÃO DO ACRE E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Revogada pela Lei nº 318-A, de 03 de Março de 1970."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/1133"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1359"

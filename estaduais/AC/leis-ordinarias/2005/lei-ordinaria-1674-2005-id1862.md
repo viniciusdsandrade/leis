@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1674"
 data: 2005-08-22
 ementa: "“DENOMINA ALMIRA ALVES COÊLHO DE FARIAS A ESCOLA DJALMA DA CUNHA BATISTA.”"
+situacao: "Revogada pela Lei nº 2.604, de 28 de Novembro de 2012."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/1712"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1862"

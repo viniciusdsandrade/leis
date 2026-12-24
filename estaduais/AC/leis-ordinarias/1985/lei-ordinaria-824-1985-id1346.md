@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "824"
 data: 1985-07-05
 ementa: "“MODIFICA O § 2º DO ART. 1º DA LEI N. 684/79.”"
+situacao: "Revogada pela Lei nº 925, de 11 de Dezembro de 1989."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/1142"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1346"

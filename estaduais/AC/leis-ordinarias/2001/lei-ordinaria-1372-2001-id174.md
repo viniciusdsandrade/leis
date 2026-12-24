@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1372"
 data: 2001-03-02
 ementa: "“DISPÕE SOBRE A COMERCIALIZAÇÃO EM FARMÁCIAS E/OU DROGARIAS DOS MEDICAMENTOS GENÉRICOS E DISCIPLINA SUA AQUISIÇÃO PELO GOVERNO PARA DISTRIBUIÇÃO NO SISTEMA DE SAÚDE PÚBLICA.”"
+situacao: "Modificada pela Lei nº 1.409, de 30 de Agosto de 2001."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/1789"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/174"

@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1317"
 data: 1999-12-29
 ementa: "“CRIA O PLANO DE RECUPERAÇÃO E RENEGOCIAÇÃO DE CRÉDITOS DAS OPERAÇÕES DA CARTEIRA DE EMPRÉSTIMO DO BANACRE E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Modificada pelas Leis nº 1.338, de 07 de Julho de 2000; 1.364, de 01 de Março de 2001; 2.012, de 18 de Julho de 2008."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/958"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1608"

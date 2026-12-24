@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1567"
 data: 2004-07-15
 ementa: "“DISPÕE SOBRE AS DIRETRIZES ORÇAMENTÁRIAS PARA O EXERCÍCIO FINANCEIRO DE 2005 E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Revogada pela Lei nº 1.651, de 22 de Julho de 2005."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/1116"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/389"

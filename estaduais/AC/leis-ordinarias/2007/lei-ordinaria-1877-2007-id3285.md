@@ -1,24 +1,36 @@
 ---
-titulo: "Lei Ordinária nº 1.877, de 22 de março de 2007"
+titulo: "Lei nº 1.877, de 22/03/2007"
 uf: "AC"
 tipo: "Lei Ordinária"
 numero: "1877"
 data: 2007-03-22
-ementa: "\"CONCEDE TÍTULO DE CIDADÃO ACREANO AO SR. WILSON RODRIGUES BARBOSA.\""
-versao_texto: "original (arquivo anexado ao SAPL)"
-publicacao: ""
-fonte: "https://sapl.al.ac.leg.br/norma/3285"
-arquivo: "https://sapl.al.ac.leg.br/media/sapl/public/normajuridica/2007/3285/3285_texto_integral.pdf"
-baixado_em: 2026-10-13
+ementa: "Concede o Título de Cidadão Acreano ao Sr. Wilson Rodrigues Barbosa"
+revogada: null
+publicacao: "DOE de 05/04/2007"
+versao_texto: "LEGIS/AC, modo Padrão"
+fonte: "https://legis.ac.gov.br/detalhar/3390"
+id_fonte: "LEGIS-AC:3390"
+observacao_fonte: "A Assembleia tem o ato escaneado: https://sapl.al.ac.leg.br/norma/3285"
+baixado_em: 2026-12-24
 ---
-# Lei Ordinária nº 1.877, de 22 de março de 2007
+# Lei nº 1.877, de 22/03/2007
 
-> Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
+**LEI Nº 1.877, DE 22 DE MARÇO DE 2007**
 
-ESTADO DO ACRE LEIN° J.877 DE 22 DE março DE 2007 "Concede Titulo de Cidadão Acreano ao Sr. Wilson Rodrigues Barbosa."
+Concede o Título de Cidadão Acreano ao Sr. Wilson Rodrigues Barbosa
 
-O GOVERNADOR DO ESTADO DO ACRE FAÇO SABER que a Assembléia Legislativa do Estado do Acre decreta e eu sanciono a seguinte Lei:
+**O GOVERNADOR DO ESTADO DO ACRE**
 
-**Art. 1°** Fica concedido Título de Cidadão Acreano ao Sr. Wilson Rodrigues Barbosa.
+**FAÇO SABER** que a Assembléia Legislativa do Estado do Acre decreta e eu sanciono a seguinte Lei:
 
-**Art. 2°** Esta Lei entra em vigor na data de sua publicação. Rio Branco - Acre, 22 de Março de 2007, 119° da República, 105° do Tratado de Petrópolis, 46° do Estado do Acre. ruip ARNÓBIO MARQUES DE ALMEIDA JÚNIOR Governador do Estado do Acre
+**Art. 1º** Fica concedido Título de Cidadão Acreano ao Sr. Wilson Rodrigues Barbosa.
+
+**Art. 2º** Esta Lei entra em vigor na data de sua publicação.
+
+**Rio Branco, 22 de março de 2007, 119º da República, 105º do Tratado de Petrópolis e 46º do Estado do Acre.**
+
+**ARNÓBIO MARQUES DE ALMEIDA JÚNIOR**
+
+Governador do Estado do Acre
+
+Este texto não substitui o publicado no DOE de 05/04/2007.

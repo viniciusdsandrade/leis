@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "944"
 data: 1990-06-27
 ementa: "“TRANSFORMA A JUNTA COMERCIAL DO ESTADO DO ACRE-JUCEAC EM AUTARQUIA E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Modificada pelas Leis nº 1.105, de 17 de Dezembro de 1993; 1.523, de 29 de Dezembro de 2003 e Leis Complementares nº 171, de 31 de Agosto de 2007; 191, de 31 de Dezembro de 2008; 428, de 16 de Fevereiro de 2023."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/1662"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/551"

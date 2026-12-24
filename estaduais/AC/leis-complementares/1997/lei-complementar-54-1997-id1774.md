@@ -5,6 +5,9 @@ tipo: "Lei Complementar"
 numero: "54"
 data: 1997-06-27
 ementa: "“ALTERA DISPOSITIVOS DA LEI COMPLEMENTAR N. 39, DE 29 DE DEZEMBRO DE 1993 E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Revogada pela Lei Complementar nº 106, de 21 de Janeiro de 2002."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/113"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1774"

@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1486"
 data: 2003-01-17
 ementa: "“DISPÕE SOBRE A DEFESA SANITÁRIA ANIMAL NO ESTADO DO ACRE E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Revogada pela Lei nº 3.724, de 13 de Abril de 2021."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/3800"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/80"

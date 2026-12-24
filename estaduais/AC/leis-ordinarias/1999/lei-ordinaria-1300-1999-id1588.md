@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1300"
 data: 1999-12-17
 ementa: "“CRIA O CENTRO DE ESTUDOS JURÍDICOS DA PROCURADORIA GERAL DO ESTADO E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Revogada pela Lei Complementar nº 95, de 29 de Junho de 2001."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/914"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1588"

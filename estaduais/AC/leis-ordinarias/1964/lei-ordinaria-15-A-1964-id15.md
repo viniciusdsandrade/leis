@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "15-A"
 data: 1964-10-26
 ementa: "Dispõe sobre a Lei Orgânica dos Municípios do Estado do Acre."
+situacao: "Revogada pela Lei Complementar nº 1, de 05 de Julho de 1971."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/620"
 versao_texto: "original (arquivo anexado ao SAPL); o ato recortado do arquivo, que traz também outro ato"
 observacao_fonte: "O SAPL publica este ato no arquivo da Lei nº 15, de 08 de setembro de 1964."
 fonte: "https://sapl.al.ac.leg.br/norma/15"

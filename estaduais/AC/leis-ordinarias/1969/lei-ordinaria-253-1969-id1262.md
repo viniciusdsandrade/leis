@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "253"
 data: 1969-04-18
 ementa: "“AUTORIZA O PODER EXECUTIVO DOAR UMA FAIXA DE TERRA AO IPASE E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Revogada pela Lei nº 446, de 16 de Setembro de 1971."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/949"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1262"

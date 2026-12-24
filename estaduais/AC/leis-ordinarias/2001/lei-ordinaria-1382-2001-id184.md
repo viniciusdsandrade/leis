@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1382"
 data: 2001-03-05
 ementa: "“DISPÕE SOBRE AS TERRAS PÚBLICAS DO ESTADO DO ACRE E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Modificada pela Lei nº 1.786, de 03 de Julho de 2006."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/1799"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/184"

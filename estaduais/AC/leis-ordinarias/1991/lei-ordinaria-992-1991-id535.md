@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "992"
 data: 1991-08-27
 ementa: "\"DÁ NOVA REDAÇÃO À LEI N. 41, DE 18 DE NOVEMBRO DE 1965 E DÁ OUTRAS PROVIDÊNCIAS.\""
+situacao: "Revogada pela Lei nº 4.771, de 19 de Janeiro de 2026."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/2497"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/535"

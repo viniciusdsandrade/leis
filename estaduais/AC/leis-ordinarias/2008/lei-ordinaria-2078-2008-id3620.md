@@ -1,24 +1,36 @@
 ---
-titulo: "Lei Ordinária nº 2.078, de 10 de dezembro de 2008"
+titulo: "Lei nº 2.078, de 10/12/2008"
 uf: "AC"
 tipo: "Lei Ordinária"
 numero: "2078"
 data: 2008-12-10
-ementa: "\"CONCEDE O TÍTULO DE CIDADÃO ACREANO AO SR. WELLINGTON MARTINS DO CARMO.\""
-versao_texto: "original (arquivo anexado ao SAPL)"
-publicacao: ""
-fonte: "https://sapl.al.ac.leg.br/norma/3620"
-arquivo: "https://sapl.al.ac.leg.br/media/sapl/public/normajuridica/2008/3620/3620_texto_integral.pdf"
-baixado_em: 2026-10-13
+ementa: "Concede o Título de Cidadão Acreano ao Sr. Wellington Martins do Carmo."
+revogada: null
+publicacao: "DOE de 26/01/2009"
+versao_texto: "LEGIS/AC, modo Padrão"
+fonte: "https://legis.ac.gov.br/detalhar/215"
+id_fonte: "LEGIS-AC:215"
+observacao_fonte: "A Assembleia tem o ato escaneado: https://sapl.al.ac.leg.br/norma/3620"
+baixado_em: 2026-12-24
 ---
-# Lei Ordinária nº 2.078, de 10 de dezembro de 2008
+# Lei nº 2.078, de 10/12/2008
 
-> Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
+**LEI Nº 2.078, DE 10 DE DEZEMBRO DE 2008**
 
-Palacio Rio Branco, em 10 de dezembro de 2008. | 20° da Repúblical 06 do Tratado de Petrópolis ASSEMBLÉIA LEGISLATIVA DO ESTADO DO ACRE • 47° do Estado de A SUBSECRETARIA DE ATIVIDADES LEGISLATIVAS inl, Governador "Concede o Título de Cidadão Acreano ao Sr. Wellington Martins do Carmo."
+Concede o Título de Cidadão Acreano ao Sr. Wellington Martins do Carmo.
 
-O GOVERNADOR DO ESTADO DO ACRE FAÇO SABER que a Assembléia Legislativa do Estado do Acre decreta e eu sanciono a seguinte Lei:
+**O GOVERNADOR DO ESTADO DO ACRE**
 
-**Art. 1°** Fica concedido o Título de Cidadão Acreano ao Sr. Wellington Martins do Carmo.
+**FAÇO SABER** que a Assembléia Legislativa do Estado do Acre decreta e eu sanciono a seguinte Lei:
 
-**Art. 2°** Esta Lei entra em vigor na data de sua publicação. Sala das Sessões Deputado Francisco Cartaxo\*, 9 de dezembro de 2008 Deputado EDVALDO MAGALHÃES Presidente Deputado JUAREZ LEITÃO Deputado ELSON SANTIAGO 1° Secretário 2° Secretário
+**Art. 1º** Fica concedido o Título de Cidadão Acreano ao Sr. Wellington Martins do Carmo.
+
+**Art. 2º** Esta Lei entra em vigor na data de sua publicação.
+
+Rio Branco, 10 de dezembro de 2008, 120º da República, 106º do Tratado de Petrópolis e 47º do Estado do Acre.
+
+**ARNÓBIO MARQUES DE ALMEIDA JÚNIOR**
+
+Governador do Estado do Acre
+
+Este texto não substitui o publicado no DOE de 26/01/2009.

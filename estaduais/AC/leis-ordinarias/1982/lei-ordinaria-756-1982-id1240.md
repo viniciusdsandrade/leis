@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "756"
 data: 1982-08-25
 ementa: "“DÁ NOVA REDAÇÃO AO PARÁGRAFO ÚNICO DO ART. 1º DA LEI N. 732, DE 30 DE DEZEMBRO DE 1980.”"
+situacao: "Revogada pela Lei Complementar nº 39, de 29 de Dezembro de 1993. Revogada pela Lei nº 844, de 12 de Dezembro de 1985."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/3739"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1240"

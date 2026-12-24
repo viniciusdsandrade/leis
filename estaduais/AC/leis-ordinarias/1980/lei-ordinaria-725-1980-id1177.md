@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "725"
 data: 1980-12-13
 ementa: "“INSTITUI O FUNDO AGROPECUÁRIO ESTADUAL - FUNAGRO, E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Modificada pelas Leis nº 3.150, de 27 de Julho de 2016; 3.167, de 21 de Setembro de 2016; 3.379, de 16 de Abril de 2018; 3.938, de 25 de Abril de 2022; 4.295, de 27 de Dezembro de 2023; 4.602, de 01 de Julho de 2025."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/561"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1177"

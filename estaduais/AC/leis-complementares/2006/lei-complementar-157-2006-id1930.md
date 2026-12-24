@@ -5,6 +5,9 @@ tipo: "Lei Complementar"
 numero: "157"
 data: 2006-02-03
 ementa: "“REESTRUTURA A CARREIRA DE DEFENSOR PÚBLICO E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Revogada pela Lei Complementar nº 184, de 30 de Junho de 2008."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/3716"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1930"

@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1266"
 data: 1998-06-08
 ementa: "“CRIA O PROGRAMA CRÉDITO AO ESTUDANTE.”"
+situacao: "Revogada pela Lei nº 1.326, de 09 de Fevereiro de 2000."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/722"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/277"

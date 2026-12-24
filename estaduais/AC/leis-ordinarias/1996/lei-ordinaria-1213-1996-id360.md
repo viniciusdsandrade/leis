@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1213"
 data: 1996-11-22
 ementa: "“DISPÕE SOBRE A CORRESPONDÊNCIA COM AVISO DE RECEBIMENTO - AR, AOS CANDIDATOS APROVADOS EM CONCURSO PÚBLICO.”"
+situacao: "Revogada pela Lei nº 3.251, de 18 de Maio de 2017."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/3305"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/360"

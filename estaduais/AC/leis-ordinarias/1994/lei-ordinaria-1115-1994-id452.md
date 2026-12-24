@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1115"
 data: 1994-01-12
 ementa: "\"DISPÕE SOBRE AS ATIVIDADES DO CONSELHO DIRETOR DO FUNDO DE ASSISTÊNCIA PREVIDENCIÁRIA.\""
+situacao: "Revogada pela Lei Complementar nº 52, de 24 de Outubro de 1996."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/2973"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/452"

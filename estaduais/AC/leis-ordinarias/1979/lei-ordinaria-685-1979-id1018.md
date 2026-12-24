@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "685"
 data: 1979-11-22
 ementa: "“AUTORIZA O PODER EXECUTIVO DOAR À UNIÃO, PARA USO DO MINISTÉRIO DO EXÉRCITO, O IMÓVEL QUE ESPECIFICA E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Modificada pela Lei nº 716, de 14 de Novembro de 1980."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/3676"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1018"

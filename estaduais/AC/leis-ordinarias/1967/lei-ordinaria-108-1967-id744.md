@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "108"
 data: 1967-06-15
 ementa: "“AUTORIZA O PODER EXECUTIVO A ADQUIRIR O SERINGAL PANORAMA E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Modificada pela Lei nº 206, de 15 de Outubro de 1968."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/764"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/744"

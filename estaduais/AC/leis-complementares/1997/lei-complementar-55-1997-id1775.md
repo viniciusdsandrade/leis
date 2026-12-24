@@ -5,6 +5,9 @@ tipo: "Lei Complementar"
 numero: "55"
 data: 1997-07-09
 ementa: "“DISPÕE QUANTO AO IMPOSTO SOBRE OPERAÇÕES RELATIVAS À CIRCULAÇÃO DE MERCADORIAS E SOBRE PRESTAÇÕES DE SERVIÇOS DE TRANSPORTE INTERESTADUAL E INTERMUNICIPAL E DE COMUNICAÇÃO - ICMS E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Modificada pelas Leis Complementares nº 57, de 28 de Maio de 1997; 100, de 18 de Dezembro de 2001; 113, de 30 de Dezembro de 2002; 253, de 27 de Dezembro de 2012; 254, de 27 de Dezembro de 2012; 269, de 27 de Dezembro de 2013; 272, de 30 de Dezembro de 2013; 302, de 22 de Julho de 2015; 304, de 30 de Setembro de 2015; 323, de 26 de Dezembro de 2016; 354, de 26 de Dezembro de 2018; 369, de 26 de Maio de 2020; 374, de 11 de Dezembro de 2020; 417, de 07 de Dezembro de 2022; 422, de 26 de Dezembro de 2022; 423, de 30 de Dezembro de 2022; 453, de 27 de Dezembro de 2023; 460, de 05 de Janeiro de 2024; 481, de 17 de Dezembro de 2024; 510, de 19 de Janeiro de 2026."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/191"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1775"

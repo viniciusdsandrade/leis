@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1269"
 data: 1998-07-17
 ementa: "“DISPÕE SOBRE AS DIRETRIZES ORÇAMENTÁRIAS PARA O EXERCÍCIO FINANCEIRO DE 1999 E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Modificada pelas Leis nº 1.272, de 01 de Setembro de 1998; 1.275, de 13 de Janeiro de 1999."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/725"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/280"

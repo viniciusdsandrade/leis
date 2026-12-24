@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1268"
 data: 1998-07-17
 ementa: "“DISPÕE SOBRE A CRIAÇÃO DE INCENTIVO AOS PROFISSIONAIS MÉDICOS E DEMAIS PROFISSIONAIS DE NÍVEL SUPERIOR DA ÁREA DE SAÚDE PELA SESACRE E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Revogada pela Lei Complementar nº 84, de 28 de Fevereiro de 2000."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/724"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/279"

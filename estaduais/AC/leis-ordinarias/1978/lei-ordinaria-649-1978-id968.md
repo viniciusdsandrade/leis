@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "649"
 data: 1978-07-06
 ementa: "“AUTORIZA O PODER EXECUTIVO DOAR AO MUNICÍPIO DE SENADOR GUIOMARD O IMÓVEL QUE ESPECIFICA.”"
+situacao: "Modificada pela Lei nº 664, de 30 de Abril de 1979."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/3640"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/968"

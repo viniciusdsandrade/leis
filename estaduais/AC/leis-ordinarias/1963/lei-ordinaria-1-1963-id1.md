@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1"
 data: 1963-03-12
 ementa: "“ABRE CRÉDITOS ESPECIAIS DE CR$ 30.000.000,00 (TRINTA MILHÕES DE CRUZEIROS) AO PODER EXECUTIVO E DE CR$ 80.000.000,00 (OITENTA MILHÕES DE CRUZEIROS) AO PODER LEGISLATIVO, PARA OS FINS QUE MENCIONA.”"
+situacao: "Modificada pelas Leis nº 528, de 13 de Maio de 1974; 3.253, de 29 de Maio de 2017."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/605"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1"

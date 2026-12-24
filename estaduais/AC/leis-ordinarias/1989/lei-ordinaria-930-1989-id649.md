@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "930"
 data: 1989-12-19
 ementa: "“CRIA A FUNDAÇÃO HOSPITAL ESTADUAL DO ACRE - FUNDHACRE E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Modificada pelas Leis Complementares nº 133, de 29 de Janeiro de 2004; 428, de 16 de Fevereiro de 2023."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/1577"
 versao_texto: "original (arquivo anexado ao SAPL)"
 imagens_nao_transcritas: "organograma do anexo do .doc da fonte, desenhado com formas e caixas de texto: as palavras das caixas estão no fim deste arquivo, sem o desenho"
 publicacao: ""

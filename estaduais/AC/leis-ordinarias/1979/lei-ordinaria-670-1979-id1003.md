@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "670"
 data: 1979-06-11
 ementa: "“AUTORIZA A CONSTITUIÇÃO DA EMPRESA GRÁFICA ACREANA - EMGRAFAC E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Revogada pela Lei nº 997, de 01 de Outubro de 1991."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/3661"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1003"

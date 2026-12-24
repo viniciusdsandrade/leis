@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1208"
 data: 1996-10-24
 ementa: "“ACRESCENTA OS §§ 3º E 4º AO ART. 59 DA LEI N. 528, DE 13 DE MAIO DE 1974 E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Revogada pela Lei Complementar nº 164, de 03 de Julho de 2006."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/3284"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/355"

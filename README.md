@@ -34,16 +34,16 @@ estado, município e órgão, e os anos sem nenhuma norma.
 
 ## O acervo
 
-Em 24/12/2026 eram **1.674.494 documentos**. As contagens por série, com meta, fonte e pasta,
+Em 24/12/2026 eram **1.676.655 documentos**. As contagens por série, com meta, fonte e pasta,
 são regeneradas a cada commit em **[PROGRESSO.md](PROGRESSO.md)**, a partir do escopo definido em
 [`scripts/plano.py`](scripts/plano.py).
 
 | Fase | Escopo | Documentos | Cobertura da meta |
 | --- | --- | ---: | ---: |
-| 1 | Legislação federal e leis estaduais | 545.473 | 91,8% |
-| 2 | Infralegal e jurisprudência | 932.663 | 39,8% |
+| 1 | Legislação federal e leis estaduais | 546.106 | 91,9% |
+| 2 | Infralegal e jurisprudência | 934.191 | 39,9% |
 | 3 | Direito municipal | 196.358 | 1,8% |
-| | **Total** | **1.674.494** | |
+| | **Total** | **1.676.655** | |
 
 [COBERTURA.md](COBERTURA.md) traz os números por esfera e tipo, com as lacunas.
 [estatisticas.html](estatisticas.html) reúne gráficos sobre o acervo num arquivo único, que abre
@@ -259,7 +259,7 @@ dia, não mostrava mudança nenhuma.
 | --- | --- | --- |
 | Constituição | Planalto | texto compilado; edição e data no cabeçalho |
 | Federal | Dados abertos do Senado (índice), normas.leg.br (texto e relações entre as normas), a página de legislação do Senado (atos institucionais e complementares, atos do Império e o que o normas.leg.br não tem) e Planalto (decretos até 2000 e texto compilado das normas mudadas depois da publicação) | compilado vigente quando existe; senão, a publicação original |
-| AC, AL, AM, PB, PI, RO, RR, TO | SAPL das Assembleias (API REST); no AC, também o Legis (`legis.ac.gov.br`), única fonte de 2010 em diante; no TO, até 2019, o portal da Assembleia (`www.al.to.leg.br`) | PDF anexado, com OCR quando escaneado. Na PB, 11.259 normas têm só o texto que o escâner reconheceu, e agora dizem isso no começo; as 1.646 mais estragadas foram lidas de novo da imagem; em RR são 2.814, com 997 relidas |
+| AC, AL, AM, PB, PI, RO, RR, TO | SAPL das Assembleias (API REST); no AC, também o LEGIS (`legis.ac.gov.br`), única fonte de 2010 em diante e dos decretos; ele traz a redação revogada tachada e a situação de cada norma, e o anexo que só existe em PDF vem transcrito no fim do ato quando a transcrição é fiel; no TO, até 2019, o portal da Assembleia (`www.al.to.leg.br`) | PDF anexado, com OCR quando escaneado. Na PB, 11.259 normas têm só o texto que o escâner reconheceu, e agora dizem isso no começo; as 1.646 mais estragadas foram lidas de novo da imagem; em RR são 2.814, com 997 relidas |
 | AP | e-Legis da Assembleia | HTML do texto integral (em 1.118 atos, o do projeto ou da redação final, único que a fonte traz, como diz `versao_texto`); Constituição consolidada em PDF |
 | BA | Portal de Legislação (Casa Civil) | HTML |
 | CE | BELT (Banco Eletrônico de Leis Temáticas); as leis que ele não lista, anteriores a 1968 ou avulsas, no sítio antigo da Assembleia (`www2.al.ce.gov.br/legislativo`) | HTML; PDF em duas leis cuja página não traz o texto |
@@ -371,6 +371,7 @@ obtido; cada caso tem uma linha, com o motivo, no `_falhas.jsonl` da pasta.
 | **SC**: 10.924 decretos só com a ficha do catálogo | a Assembleia não publica o texto deles, só a data, a publicação no Diário Oficial e a ementa (quase todos são da década de 1990, e muitos são aprovações de convênios): registrados em [`scripts/dados/pendencias-integralidade-publicadas/estaduais/SC.json`](scripts/dados/pendencias-integralidade-publicadas/estaduais/SC.json) (estado `somente_ficha_do_catalogo`) |
 | **SC**: 215 atos publicados com imagem no corpo sem transcrição | registrados em [`scripts/dados/pendencias-integralidade-publicadas/estaduais/SC.json`](scripts/dados/pendencias-integralidade-publicadas/estaduais/SC.json) e listados, com o endereço ou o SHA-256 de cada imagem, em [`estaduais/SC/_anexos_pendentes.jsonl`](estaduais/SC/_anexos_pendentes.jsonl): são quadros, organogramas, medalhas, placas e manuais de identidade; em 69 a página só cita o arquivo do Word que ela não traz |
 | **MS**: 708 atos publicados com anexo ou imagem sem transcrição (350 com imagem no corpo, 222 cujo anexo transcrito traz imagem e 141 com anexo em arquivo não transcrito; um ato pode estar em mais de um grupo) | registrados em [`scripts/dados/pendencias-integralidade-publicadas/estaduais/MS.json`](scripts/dados/pendencias-integralidade-publicadas/estaduais/MS.json) e listados, com o arquivo e o motivo de cada um, em [`estaduais/MS/_anexos_pendentes.jsonl`](estaduais/MS/_anexos_pendentes.jsonl): são mapas, organogramas, modelos de formulário e fórmulas em imagem, e anexos em PDF com imagem, documentos do Word com caixa de texto ou numeração automática e arquivos ZIP |
+| **Acre**: 57 leis e decretos do LEGIS com imagem, página ou anexo em PDF que a transcrição não traz por inteiro | registrados em [`scripts/dados/pendencias-integralidade-publicadas/estaduais/AC.json`](scripts/dados/pendencias-integralidade-publicadas/estaduais/AC.json), cada um com o nome do arquivo, o endereço e o motivo; entre eles há leis orçamentárias, com capas e gráficos |
 | **AC e AL**: 14 leis publicadas com desenho ou imagem do Word sem transcrição (13 do Acre e 1 de Alagoas) | registradas em [`scripts/dados/pendencias-integralidade-publicadas/estaduais/AC.json`](scripts/dados/pendencias-integralidade-publicadas/estaduais/AC.json) e [`scripts/dados/pendencias-integralidade-publicadas/estaduais/AL.json`](scripts/dados/pendencias-integralidade-publicadas/estaduais/AL.json): no Acre são organogramas (12 leis) e o esquema das promotorias por bacia hidrográfica (Lei Complementar 159/2006), de que o arquivo traz as palavras das caixas, no fim, sem as ligações do desenho; em Alagoas, a tabela do crédito da Lei 9.431/2024, que na fonte é uma imagem. O campo `imagens_nao_transcritas` do arquivo diz o que ficou de fora, e elas não contam no progresso |
 | **MA**: a Lei Complementar 13/1991 (Ministério Público) só até o art. 53 | registrada em [`scripts/dados/pendencias-integralidade-publicadas/estaduais/MA.json`](scripts/dados/pendencias-integralidade-publicadas/estaduais/MA.json) (estado `texto_cortado_na_fonte`): o PDF do GED acaba no título da seção seguinte |
 | **CE e MA**: só leis | o BELT do Ceará e o GED do Maranhão não carregam decreto nem ato infralegal; precisam das Casas Civis estaduais |

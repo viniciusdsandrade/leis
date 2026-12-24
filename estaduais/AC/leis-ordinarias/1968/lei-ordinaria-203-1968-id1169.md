@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "203"
 data: 1968-10-08
 ementa: "“AUTORIZA O PODER EXECUTIVO ABRIR CRÉDITO ADICIONAL, ANULAR DOTAÇÃO ORÇAMENTÁRIA E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Revogada pela Lei Complementar nº 76, de 07 de Julho de 1999."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/856"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1169"

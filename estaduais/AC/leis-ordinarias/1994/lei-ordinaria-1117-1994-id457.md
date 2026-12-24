@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1117"
 data: 1994-01-26
 ementa: "\"DISPÕE SOBRE A POLÍTICA AMBIENTAL DO ESTADO DO ACRE E DÁ OUTRAS PROVIDÊNCIAS.\""
+situacao: "Modificada pelas Leis nº 1.698, de 16 de Janeiro de 2006; 2.156, de 01 de Dezembro de 2009; 3.151, de 27 de Julho de 2016; 3.161, de 09 de Agosto de 2016; 3.595, de 20 de Dezembro de 2019; 3.780, de 20 de Setembro de 2021; 4.397, de 19 de Agosto de 2024; 4.508, de 20 de Dezembro de 2024; 4.645, de 11 de Setembro de 2025."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/3020"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/457"

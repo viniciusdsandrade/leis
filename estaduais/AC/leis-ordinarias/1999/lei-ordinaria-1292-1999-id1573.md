@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1292"
 data: 1999-08-31
 ementa: "“DISPÕE SOBRE AS DIRETRIZES ORÇAMENTÁRIAS PARA O EXERCÍCIO FINANCEIRO DE 2000 E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Modificada pela Lei nº 1.384, de 24 de Maio de 2001. Revogada pela Lei nº 1.346, de 20 de Dezembro de 2000."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/899"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1573"

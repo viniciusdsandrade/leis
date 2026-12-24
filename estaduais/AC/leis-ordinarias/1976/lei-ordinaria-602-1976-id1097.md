@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "602"
 data: 1976-11-25
 ementa: "“FIXA OS VALORES DOS VENCIMENTOS E SALÁRIOS DOS GRUPOS INTEGRANTES DO PLANO DE CLASSIFICAÇÃO DE CARGOS DA POLÍCIA MILITAR DO ACRE, DOS DEMAIS CARGOS QUE ESPECIFICA E DISPÕE SOBRE A APLICAÇÃO GRADUAL DOS NOVOS NÍVEIS DE REMUNERAÇÃO.”"
+situacao: "Modificada pelas Leis nº 614, de 07 de Junho de 1977; 704, de 30 de Junho de 1980; 926, de 14 de Dezembro de 1989; 934, de 19 de Janeiro de 1990; 1.151, de 20 de Dezembro de 1994. Revogada pela Lei nº 1.419, de 01 de Novembro de 2001."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/3593"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1097"

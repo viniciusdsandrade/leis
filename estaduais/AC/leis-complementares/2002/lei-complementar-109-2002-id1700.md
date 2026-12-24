@@ -5,6 +5,9 @@ tipo: "Lei Complementar"
 numero: "109"
 data: 2002-06-25
 ementa: "“ALTERA A LEI COMPLEMENTAR N. 84, DE 28 DE FEVEREIRO DE 2000 – PLANO DE CARREIRA, CARGOS E REMUNERAÇÃO PARA OS SERVIDORES PÚBLICOS DA SECRETARIA DE ESTADO DE SAÚDE E SANEAMENTO DO ESTADO DO ACRE E INSTITUI ADICIONAL AOS SERVIDORES DA FUNDAÇÃO HOSPITAL DO ESTADO DO ACRE – FUNDHACRE.”"
+situacao: "Modificada pela Lei Complementar nº 173, de 24 de Setembro de 2007."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/535"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1700"

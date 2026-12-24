@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1424"
 data: 2001-12-26
 ementa: "“ALTERA DISPOSITIVOS DA LEI N. 528, DE 13 DE MAIO DE 1974.”"
+situacao: "Revogada pela Lei Complementar nº 164, de 03 de Julho de 2006."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/3773"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/226"

@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1667"
 data: 2005-08-19
 ementa: "\"AUTORIZA O PODER EXECUTIVO A REALIZAR A LEGITIMAÇÃO DE POSSE DE FRAÇÕES IDEAIS DE IMÓVEL URBANO,DE PROPRIEDADE DO ESTADO DO ACRE, NO MUNICÍPIO DE MARECHAL THAUMATURGO.”"
+situacao: "Modificada pela Lei nº 2.428, de 21 de Julho de 2011."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/1705"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1855"

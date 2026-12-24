@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "898"
 data: 1988-07-28
 ementa: "“ELEVA O LIMITE AUTORIZADO PARA O PODER EXECUTIVO ABRIR CRÉDITOS SUPLEMENTARES AO ORÇAMENTO VIGENTE.”"
+situacao: "Modificada pela Lei nº 906, de 05 de Outubro de 1988."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/1434"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/584"

@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "74"
 data: 1966-10-14
 ementa: "“DOA À UNIÃO DOS PROFESSORES PRIMÁRIOS DO ESTADO DO ACRE UMA FAIXA DE TERRAS.”"
+situacao: "Modificada pela Lei nº 655, de 05 de Dezembro de 1978."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/730"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/945"

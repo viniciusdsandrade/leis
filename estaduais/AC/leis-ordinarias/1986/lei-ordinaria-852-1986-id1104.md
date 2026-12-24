@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "852"
 data: 1986-10-24
 ementa: "“ALTERA A LEI N. 803, DE 3 DE DEZEMBRO DE 1984, QUE DISPÕE SOBRE O EFETIVO DA POLÍCIA MILITAR E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Revogada pela Lei Complementar nº 182, de 31 de Março de 2008."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/1370"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1104"

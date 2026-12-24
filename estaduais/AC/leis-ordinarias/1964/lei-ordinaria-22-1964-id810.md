@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "22"
 data: 1964-12-03
 ementa: "“CRIA A CASA DA VELHICE DESAMPARADA E DÁ-LHE O NOME DE PROFESSORA NAIR ARAÚJO.”"
+situacao: "Modificada pela Lei nº 94, de 13 de Dezembro de 1966."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/645"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/810"

@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1698"
 data: 2006-01-16
 ementa: "“ALTERA E ACRESCE PARÁGRAFOS AO ART. 107 DA LEI 1.117, DE 26 DE JANEIRO DE 1994, QUE DISPÕE SOBRE A POLÍTICA AMBIENTAL DO ESTADO DO ACRE.”"
+situacao: "Revogada pela Lei nº 2.156, de 01 de Dezembro de 2009."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/1737"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1897"

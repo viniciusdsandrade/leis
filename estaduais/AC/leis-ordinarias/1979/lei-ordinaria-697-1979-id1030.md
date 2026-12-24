@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "697"
 data: 1979-12-13
 ementa: "“ALTERA O ART. 5º DA LEI N. 688, DE 28 DE NOVEMBRO DE 1979, QUE “ESTABELECE NOVOS CRITÉRIOS PARA COBRANÇA DO IMPOSTO SOBRE CIRCULAÇÃO DE MERCADORIAS, APLICAÇÃO DE PENALIDADES, E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Revogada pela Lei Complementar nº 7, de 30 de Dezembro de 1982."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/3688"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1030"

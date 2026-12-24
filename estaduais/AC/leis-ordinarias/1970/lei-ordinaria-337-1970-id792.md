@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "337"
 data: 1970-06-18
 ementa: "“AUTORIZA A ABERTURA DE CRÉDITO ESPECIAL DE CR$ 5.000,00 NA SECRETARIA DE AGRICULTURA, INDÚSTRIA E COMÉRCIO E FIXA ANULAÇÃO DE DOTAÇÃO ORÇAMENTÁRIA.”"
+situacao: "Modificada pela Lei nº 444, de 20 de Agosto de 1971."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/1275"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/792"

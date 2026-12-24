@@ -5,6 +5,9 @@ tipo: "Lei Complementar"
 numero: "40"
 data: 1993-12-29
 ementa: "“DISPÕE SOBRE A ORGANIZAÇÃO DA ADMINISTRAÇÃO ESTADUAL, ESTABELECE OS PRINCÍPIOS E DIRETRIZES PARA A REFORMA ADMINISTRATIVA E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Modificada pela Lei Complementar nº 43-A, de 23 de Junho de 1994. Revogada pela Lei Complementar nº 63, de 13 de Janeiro de 1999."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/143"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1766"

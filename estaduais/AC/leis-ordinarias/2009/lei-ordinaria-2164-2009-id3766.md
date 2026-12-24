@@ -1,24 +1,36 @@
 ---
-titulo: "Lei Ordinária nº 2.164, de 07 de dezembro de 2009"
+titulo: "Lei nº 2.164, de 07/12/2009"
 uf: "AC"
 tipo: "Lei Ordinária"
 numero: "2164"
 data: 2009-12-07
-ementa: "\"CONCEDE O TITULO DE CIDADÃO ACREANO AO SR. MANOEL CORACY SABOIA DIAS.\""
-versao_texto: "original (arquivo anexado ao SAPL)"
-publicacao: ""
-fonte: "https://sapl.al.ac.leg.br/norma/3766"
-arquivo: "https://sapl.al.ac.leg.br/media/sapl/public/normajuridica/2009/3766/3766_texto_integral.pdf"
-baixado_em: 2026-10-13
+ementa: "Concede o Título de Cidadão Acreano ao Sr. Manoel Coracy Saboia Dias."
+revogada: null
+publicacao: "DOE de 09/12/2009"
+versao_texto: "LEGIS/AC, modo Padrão"
+fonte: "https://legis.ac.gov.br/detalhar/316"
+id_fonte: "LEGIS-AC:316"
+observacao_fonte: "A Assembleia tem o ato escaneado: https://sapl.al.ac.leg.br/norma/3766"
+baixado_em: 2026-12-24
 ---
-# Lei Ordinária nº 2.164, de 07 de dezembro de 2009
+# Lei nº 2.164, de 07/12/2009
 
-> Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
+**LEI Nº 2.164, DE 07 DE DEZEMBRO DE 2009**
 
-Palácio Rio Branco, em + de Quesemer da República (0) do Tratado de Petrópolis le 2001,121 ASSEMBLÉIA LEGISLATIVA DO ESTADO DO ACRE e49° do Estado do Acre SUBSECRETARIA DE ATIVIDADES LEGISLATIVAS Governador "Concede o Título de Cidadão Acreano ao Sr. Manoel Coracy Saboia Dias."
+Concede o Título de Cidadão Acreano ao Sr. Manoel Coracy Saboia Dias.
 
-O GOVERNADOR DO ESTADO DO ACRE FAÇO SABER que a Assembléia Legislativa do Estado do Acre decreta e eu sanciono a seguinte Lei:
+**O GOVERNADOR DO ESTADO DO ACRE**
 
-**Art. 1°** Fica concedido o Título de Cidadão Acreano ao Sr. Manoel Coracy Saboia Dias.
+**FAÇO SABER** que a Assembleia Legislativa do Estado do Acre decreta e eu sanciono a seguinte Lei:
 
-**Art. 2°** Esta Lei entra em vigor na data de sua publicação. Sala das Sessões "Deputado Francisco Cartaxo", 3 de dezembro de 2009 Deputado EDVALDO MAGALHÃES Presidente Deputado TAUMATURGO LIMA 1° Secterañe 2° Secretário
+**Art. 1º** Fica concedido o Título de Cidadão Acreano ao Sr. Manoel Coracy Saboia Dias.
+
+**Art. 2º** Esta Lei entra em vigor na data de sua publicação.
+
+Rio Branco, 7 de dezembro de 2009, 121º da República, 107º do Tratado de Petrópolis e 48º do Estado do Acre.
+
+**ARNÓBIO MARQUES DE ALMEIDA JÚNIOR**
+
+Governador do Estado do Acre
+
+Este texto não substitui o publicado no DOE de 09/12/2009.

@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "851"
 data: 1986-10-23
 ementa: "“CRIA NO ÂMBITO DA SECRETARIA DE PLANEJAMENTO E COORDENAÇÃO DO GOVERNO DO ESTADO DO ACRE O INSTITUTO DE MEIO AMBIENTE DO ACRE - IMAC E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Modificada pela Lei nº 1.073, de 30 de Dezembro de 1992."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/1368"
 versao_texto: "original (arquivo anexado ao SAPL)"
 imagens_nao_transcritas: "organograma do anexo do .doc da fonte, desenhado com formas e caixas de texto: as palavras das caixas estão no fim deste arquivo, sem o desenho"
 publicacao: ""

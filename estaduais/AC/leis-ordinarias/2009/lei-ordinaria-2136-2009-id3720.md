@@ -1,32 +1,48 @@
 ---
-titulo: "Lei Ordinária nº 2.136, de 23 de julho de 2009"
+titulo: "Lei nº 2.136, de 23/07/2009"
 uf: "AC"
 tipo: "Lei Ordinária"
 numero: "2136"
 data: 2009-07-23
-ementa: "\"ALTERA A LEI N. 1.351, DE 29 DE DEZEMBRO DE 2000.\""
-versao_texto: "original (arquivo anexado ao SAPL)"
-publicacao: ""
-fonte: "https://sapl.al.ac.leg.br/norma/3720"
-arquivo: "https://sapl.al.ac.leg.br/media/sapl/public/normajuridica/2009/3720/3720_texto_integral.pdf"
-baixado_em: 2026-10-13
+ementa: "Altera a Lei n. 1.351, de 29 de dezembro de 2000."
+revogada: null
+publicacao: "DOE de 29/07/2009"
+versao_texto: "LEGIS/AC, modo Padrão"
+fonte: "https://legis.ac.gov.br/detalhar/286"
+id_fonte: "LEGIS-AC:286"
+observacao_fonte: "A Assembleia tem o ato escaneado: https://sapl.al.ac.leg.br/norma/3720"
+baixado_em: 2026-12-24
 ---
-# Lei Ordinária nº 2.136, de 23 de julho de 2009
+# Lei nº 2.136, de 23/07/2009
 
-> Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
+**LEI Nº 2.136, DE 23 DE JULHO DE 2009**
 
-Publicado no D. O. E. n° 10-099 29, 7,09 De\_ Pág. n°\_ ESTADO DO ACRE
+Altera a Lei n. 1.351, de 29 de dezembro de 2000.
 
-LEI N° 2.136 DE 23 DE JULHO DE 2009 Altera a Lei n° 1.351, de 29 de dezembro de 2000.
+**O GOVERNADOR DO ESTADO DO ACRE**
 
-O GOVERNADOR DO ESTADO DO ACRE FAÇO SABER que a Assembléia Legislativa do Estado do Acre decreta e eu sanciono a seguinte Lei:
+**FAÇO SABER** que a Assembleia Legislativa do Estado do Acre decreta e eu sanciono a seguinte Lei:
 
-**Art. 1°** Os arts. 2° e 4° da Lei n° 1.351, de 29 de dezembro de 2000, passam a vigorar com a seguinte redação: "Art. 2° ..
+**Art. 1º** Os arts. 2º e 4º da Lei n. 1.351, de 29 de dezembro de 2000, passam a vigorar com a seguinte redação:
 
-VI - exploração de atividade industrial e comercial.
+“**Art. 2º ...**
 
-Art. 4°
+...
 
-**§ 4°** Fica autorizada a incorporação da Fábrica de Preservativos de Xapuri à Agência de Negócios do Estado do Acre S/A, como acréscimo de capital destaiỊ (NR)
+**VI -** exploração de atividade industrial e comercial.
 
-**Art. 2°** Esta Lei entra em vigor na data de sua publicação. suero de 2009, 121° da Rio Branco-Acre, de República, 107° do Tratado de Petrópolis e 48° do Estado do Acre. Ші 1. Arnóbio Marques de Almeida Júnior Governador do Estado do Acre
+**Art. 4º ...**
+
+...
+
+**§ 4º** Fica autorizada a incorporação da Fábrica de Preservativos de Xapuri à Agência de Negócios do Estado do Acre S/A, como acréscimo de capital desta.”
+
+**Art. 2º** Esta Lei entra em vigor na data de sua publicação.
+
+Rio Branco, 23 de julho de 2009, 121º da República, 107º do Tratado de Petrópolis e 48º do Estado do Acre.
+
+**ARNÓBIO MARQUES DE ALMEIDA JÚNIOR**
+
+Governador do Estado do Acre
+
+Este texto não substitui o publicado no DOE de 29/07/2009.

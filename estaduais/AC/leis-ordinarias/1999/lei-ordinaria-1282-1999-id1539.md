@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1282"
 data: 1999-01-25
 ementa: "“DISPÕE SOBRE A OBRIGATORIEDADE DA PREVENÇÃO E DO COMBATE DA FEBRE AFTOSA, DA BRUCELOSE, DA RAIVA, DA ANEMIA INFECCIOSA EQÜINA E DAS DEMAIS DOENÇAS DE NOTIFICAÇÃO OBRIGATÓRIA E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Revogada pela Lei nº 1.486, de 17 de Janeiro de 2003."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/881"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1539"

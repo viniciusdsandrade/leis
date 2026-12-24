@@ -5,6 +5,9 @@ tipo: "Lei Complementar"
 numero: "4"
 data: 1981-12-16
 ementa: "“DISPÕE SOBRE AS PENSÕES POLICIAIS-MILITARES DA POLÍCIA MILITAR DO ACRE.”"
+situacao: "Modificada pelas Leis Complementares nº 94, de 28 de Junho de 2001; 147, de 14 de Julho de 2005; 324, de 26 de Dezembro de 2016. Revogada pela Lei Complementar nº 391, de 17 de Dezembro de 2021."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/7"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1743"

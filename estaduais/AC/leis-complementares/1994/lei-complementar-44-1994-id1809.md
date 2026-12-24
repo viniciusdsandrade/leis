@@ -5,6 +5,9 @@ tipo: "Lei Complementar"
 numero: "44"
 data: 1994-07-13
 ementa: "\"DÁ NOVA REDAÇÃO AOS ARTIGOS QUE MENCIONA DAS LEIS DE ORGANIZACÃO E DIVISÃO JUDICIÁRIAS E DE REESTRUTURAÇÃO DO QUADRO DE PESSOAL PERMANENTE DO PODER JUDICIÁRIO, DENTRE OUTRAS PROVIDÊNCIAS.\""
+situacao: "Modificada pela Lei Complementar nº 47, de 22 de Novembro de 1995."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/182"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1809"

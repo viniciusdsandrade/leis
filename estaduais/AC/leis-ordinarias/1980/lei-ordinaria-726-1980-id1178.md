@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "726"
 data: 1980-12-19
 ementa: "“CRIA O FUNDO ESTADUAL DE PREVIDÊNCIA DO PARLAMENTAR DO ACRE - FEPPAC.”"
+situacao: "Revogada pela Lei nº 1.158, de 19 de Julho de 1995."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/562"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1178"

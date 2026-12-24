@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1481"
 data: 2003-01-17
 ementa: "“REGULA EM NÍVEL ESTADUAL OS PROCEDIMENTOS PARA PAGAMENTO DE OBRIGAÇÕES DE PEQUENO VALOR, CONFORME O DISPOSTO NO ART. 100, § 3º DA CONSTITUIÇÃO FEDERAL, BEM COMO A POSSIBILIDADE DE ACORDOS OU TRANSAÇÕES PARA TÉRMINO DE LITÍGIOS E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Modificada pelas Leis nº 1.498, de 10 de Julho de 2003; 3.157, de 29 de Julho de 2016 e Leis Complementares nº 186, de 18 de Julho de 2008; 232, de 21 de Julho de 2011; 371, de 21 de Julho de 2020."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/3789"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/75"

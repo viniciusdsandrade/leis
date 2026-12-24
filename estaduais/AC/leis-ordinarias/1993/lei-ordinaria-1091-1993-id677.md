@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1091"
 data: 1993-10-05
 ementa: "\"DISPÕE SOBRE A FIXAÇÃO DA TABELA E DA POLÍTICA SALARIAL DOS SERVIDORES PÚBLICOS ESTADUAIS E DÁ OUTRAS PROVIDÊNCIAS.\""
+situacao: "Revogada pela Lei nº 1.119, de 05 de Abril de 1994."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/2851"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/677"

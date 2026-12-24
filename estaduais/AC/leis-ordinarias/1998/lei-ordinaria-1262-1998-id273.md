@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1262"
 data: 1998-05-27
 ementa: "“ESTRUTURA O QUADRO DE REFERÊNCIAS DOS NÍVEIS DE ESCALONAMENTO DA CARREIRA DE DELEGADO DE POLÍCIA DO ESTADO DO ACRE E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Revogada pela Lei nº 1.384, de 24 de Maio de 2001."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/718"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/273"

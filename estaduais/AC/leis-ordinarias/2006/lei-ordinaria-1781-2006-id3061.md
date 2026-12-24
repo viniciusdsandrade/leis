@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1781"
 data: 2006-07-03
 ementa: "DISPÕE SOBRE A INSTITUIÇÃO DO PLANO DE CARGOS, FUNÇÕES, CARREIRA E REMUNERAÇÃO DOS SERVIDORES DO TRIBUNAL DE CONTAS DO ESTADO DO ACRE, E DÁ OUTRAS PROVIDÊNCIAS."
+situacao: "Modificada pelas Leis nº 1.791, de 01 de Dezembro de 2006; 2.008, de 30 de Junho de 2008; 2.414, de 12 de Maio de 2011; 2.865, de 03 de Abril de 2014; 3.218, de 02 de Janeiro de 2017; 3.285, de 31 de Agosto de 2017; 3.892, de 11 de Janeiro de 2022; 3.926, de 01 de Abril de 2022; 4.055, de 15 de Dezembro de 2022; 4.086, de 16 de Março de 2023; 4.333, de 27 de Fevereiro de 2024; 4.355, de 09 de Maio de 2024; 4.545, de 19 de Março de 2025; 4.595, de 26 de Maio de 2025 e Leis Complementares nº 259, de 29 de Janeiro de 2013; 414, de 01 de Agosto de 2022; 485, de 14 de Fevereiro de 2025. Revogada pela Lei nº 4.744, de 18 de Dezembro de 2025."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/2107"
 observacao_fonte: "A fonte dá a data 2006-06-03; a epígrafe do texto dá 2006-07-03."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E"

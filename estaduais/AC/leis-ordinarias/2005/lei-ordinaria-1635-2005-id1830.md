@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1635"
 data: 2005-03-22
 ementa: "“ALTERA E ACRESCE DISPOSITIVOS DA LEI N. 1.566, DE 4 DE JUNHO DE 2004.”"
+situacao: "Revogada pela Lei nº 1.649, de 14 de Julho de 2005."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/1640"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1830"

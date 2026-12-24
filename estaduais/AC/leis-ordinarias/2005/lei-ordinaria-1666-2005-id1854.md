@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1666"
 data: 2005-08-19
 ementa: "“DISPÕE SOBRE A ESTRUTURAÇÃO DO QUADRO DE PESSOAL DO INSTITUTO DE DEFESA AGROPECUÁRIA E FLORESTAL DO ACRE – IDAF/AC E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Modificada pelas Leis nº 1.962, de 04 de Dezembro de 2007; 2.249, de 21 de Dezembro de 2009 e Lei Complementar nº 428, de 16 de Fevereiro de 2023."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/1704"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1854"

@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "794"
 data: 1984-08-31
 ementa: "“REAJUSTA OS VALORES DOS VENCIMENTOS, SALÁRIOS E SOLDOS DO FUNCIONALISMO PÚBLICO ESTADUAL.”"
+situacao: "Modificada pela Lei nº 816, de 24 de Abril de 1985."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/1172"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1311"

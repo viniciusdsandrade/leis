@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "486"
 data: 1972-12-04
 ementa: "\"CONCEDE MAJORAÇÃO DE VENCIMENTOS À MAGISTRATURA ESTADUAL.\""
+situacao: "Revogada pela Lei nº 506, de 09 de Outubro de 1973. Revogada pela Lei nº 511, de 06 de Novembro de 1973."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/2586"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1497"

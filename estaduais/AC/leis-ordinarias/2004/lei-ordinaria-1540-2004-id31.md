@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1540"
 data: 2004-01-29
 ementa: "“ALTERA A LEI N. 1.029, DE 28 DE ABRIL DE 1992, QUE CRIOU O MUNICÍPIO DE MARECHAL THAUMATURGO.”"
+situacao: "Revogada pela Lei nº 1.571, de 23 de Julho de 2004."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/1089"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/31"

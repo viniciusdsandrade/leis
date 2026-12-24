@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "594"
 data: 1976-07-15
 ementa: "“INSTITUI A TAXA DE SEGURANÇA PÚBLICA E DISPÕE SOBRE O SEU LANÇAMENTO E ARRECADAÇÃO.”"
+situacao: "Revogada pela Lei Complementar nº 7, de 30 de Dezembro de 1982."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/3583"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1089"

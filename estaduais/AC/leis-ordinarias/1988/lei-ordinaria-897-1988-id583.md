@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "897"
 data: 1988-07-01
 ementa: "“AUTORIZA O PODER EXECUTIVO A CONTRAIR EMPRÉSTIMO JUNTO AO BANCO DO ESTADO DO ACRE S.A - BANACRE E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Revogada pela Lei nº 900, de 29 de Julho de 1988."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/1433"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/583"

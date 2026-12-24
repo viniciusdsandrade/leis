@@ -1,154 +1,273 @@
 ---
-titulo: "Lei Ordinária nº 2.000, de 25 de março de 2008"
+titulo: "Lei nº 2.000, de 25/03/2008"
 uf: "AC"
 tipo: "Lei Ordinária"
 numero: "2000"
 data: 2008-03-25
-ementa: "\"ALTERA AS LEIS NS. 1384, DE 24 DE MAIO DE 2001; 1.394, DE 28 DE JUNHO DE 2001; 1.413, DE 19 DE SETEMBRO DE 2001; 1.416, DE 24 DE OUTUBRO 2001; 1.417, DE 24 DE OUTUBRO DE 2001;1.418. DE 24 DE OUTUBRO DE 2001; 1.434, DE 17 DE JANEIRO DE 2002, 1.704, DE 26 DE JANEIRO DE 2006; E AS LEIS COMPLEMENTARES NS.102, DE 26 DE DEZEMBRO DE 2001 E 174, DE 24 DE SETEMBRO DE 2007.\""
-versao_texto: "original (arquivo anexado ao SAPL)"
-publicacao: ""
-fonte: "https://sapl.al.ac.leg.br/norma/3461"
-arquivo: "https://sapl.al.ac.leg.br/media/sapl/public/normajuridica/2008/3461/3461_texto_integral.pdf"
-baixado_em: 2026-10-13
+ementa: "AItera as Leis ns. 1.384, de 24 de maio de 2001; 1.394, de 28 de junho de 2001; 1.413, de 19 de setembro de 2001; 1.416, de 24 de outubro de 2001; 1.417, de 24 de outubro de 2001; 1.418, de 24 de outubro de 2001; 1.434, de 17 de janeiro de 2002; 1.704, de 26 de janeiro de 2006; e as Leis Complementares ns. 102, de 26 de dezembro de 2001 e 174, de 24 de setembro de 2007."
+revogada: null
+publicacao: "DOE de 26/03/2008"
+versao_texto: "LEGIS/AC, modo Padrão"
+fonte: "https://legis.ac.gov.br/detalhar/3512"
+id_fonte: "LEGIS-AC:3512"
+observacao_fonte: "A Assembleia tem o ato escaneado: https://sapl.al.ac.leg.br/norma/3461"
+baixado_em: 2026-12-24
 ---
-# Lei Ordinária nº 2.000, de 25 de março de 2008
+# Lei nº 2.000, de 25/03/2008
 
-> Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
+**LEI Nº 2.000, DE 25 DE MARÇO DE 2008**
 
-Sanciono inteopalmente ASSEMBLÉIA LEGISLATIVA DO ESTADO DO ACRE e 47° SUBSECRETARIA DE ATIVIDADES LEGISLATIVAS do Estado do Acre "Altera as Leis ns. 1.384, de 24 de maio de 2001; 1.394, de 28 de junho de 2001; 1.413, de 19 de setembro de 2001; 1,416, de 24 de outubro de 2001; 1.417, de 24 de outubro de 2001; 1.418, de 24 de outubro de 2001; 1.434, de 17 de janeiro de 2002; 1.704, de 26 de janeiro de 2006; e as Leis Complementares ns. 102, de 26 de dezembro de 2001 e 174, de 24 de setembro de 2007."
+AItera as Leis ns. 1.384, de 24 de maio de 2001; 1.394, de 28 de junho de 2001; 1.413, de 19 de setembro de 2001; 1.416, de 24 de outubro de 2001; 1.417, de 24 de outubro de 2001; 1.418, de 24 de outubro de 2001; 1.434, de 17 de janeiro de 2002; 1.704, de 26 de janeiro de 2006; e as Leis Complementares ns. 102, de 26 de dezembro de 2001 e 174, de 24 de setembro de 2007.
 
-O GOVERNADOR DO ESTADO DO ACRE FAÇO SABER que a Assembléia Legislativa do Estado do Acre decreta e eu sanciono a seguinte Lei:
+**O GOVERNADOR DO ESTADO DO ACRE**
 
-**Art. 1°** O art. 38 da Lei n. 1.384, de 24 de maio de 2001, passa a vigorar com as seguintes alterações: "Art. 38. As disposições desta lei referentes a direitos, vantagens, deveres e provimentos aplicar-se-ão, no que couber, ao pessoal do Quadro de Apoio Administrativo lotado atualmente na Secretaria de Estado de Segurança Pública, cujos vencimentos são os constantes dos Anexos IV, V, VI e VIl desta lei.
+**FAÇO SABER** que a Assembléia Legislativa do Estado do Acre decreta e eu sanciono a seguinte Lei:
 
-**§ 1°** A progressão na carreira dos servidores abrangidos nos Anexos IV, V e VI obedecerá, independente do critério de antiguidade e merecimento, o interstício de trinta e seis meses.
+**Art. 1º** O art. 38 da Lei n. 1.384, de 24 de maio de 2001, passa a vigorar com as seguintes alterações:
 
-**§ 2°** Aos servidores abrangidos no Anexo VIl será observada a diferença de vencimento de cinco por cento e o interstício de dezoito meses entre os padrõesiỊNR) Ватів
+**“Art. 38.** As disposições desta lei referentes a direitos, vantagens, deveres e provimentos aplicar-se-ão, no que couber, ao pessoal do Quadro de Apoio Administrativo lotado atualmente na Secretaria de Estado de Segurança Pública, cujos vencimentos são os constantes dos Anexos IV, V, VI e VII desta lei.
 
-**Art. 2º** Os arts. 1°, 6°, 9° e 10, § 4°, da Lei n. 1.394, de 28 de junho de 2001, passam a vigorar com as seguintes alterações: iArt. 1° Fica instituído o Plano de Cargos, Carreiras e Remuneração - PCCR da Administração Direta do Poder Executivo do Estado do Acre, das Secretarias de Planejamento; de Extensão Agroflorestal e Produção Familiar; do Meio Ambiente; de Comunicação; de Assistência Social; de Agropecuária; de Infra-estrutura e Obras Públicas; de Floresta; de Desenvolvimento, Ciência e Tecnologia; de Justiça e Direitos Humanos; de Articulação Institucional; da Gestão Administrativa; de Esporte, Turismo e Lazer; dos servidores civis lotados na Polícia Militar, Corpo de Bombeiros Militar, Gabinete Militar, Gabinete do Vice-Governador e Gabinete Civil.
+**§ 1º** A progressão na carreira dos servidores abrangidos nos Anexos IV, V e VI obedecerá, independente do critério de antiguidade e merecimento, o interstício de trinta e seis meses.
 
-**Art. 6°** A estrutura de vencimentos do plano é constituída de quatro grupos.
+**§ 2º** Aos servidores abrangidos no Anexo VII será observada a diferença de vencimento de cinco por cento e o interstício de dezoito meses entre os padrões.” (NR)
 
-**§ 3º** Os grupos de vencimento Básico I, Básico Il e Médio serão compostos de dez estágios de vencimento, conforme discriminado no Anexo I desta lei.
+**Art. 2º** Os arts. 1º, 6º, 9º e 10, § 4º, da Lei n. 1.394, de 28 de junho de 2001, passam a vigorar com as seguintes alterações:
+
+“**Art. 1º** Fica instituído o Plano de Cargos, Carreiras e Remuneração – PCCR da Administração Direta do Poder Executivo do Estado do Acre, das Secretarias de Planejamento; de Extensão Agroflorestal e Produção Familiar; do Meio Ambiente; de Comunicação; de Assistência Social; de Agropecuária; de Infra-estrutura e Obras Públicas; de Floresta; de Desenvolvimento, Ciência e Tecnologia; de Justiça e Direitos Humanos; de Articulação Institucional; da Gestão Administrativa; de Esporte, Turismo e Lazer; dos servidores civis lotados na Polícia Militar, Corpo de Bombeiros Militar, Gabinete Militar, Gabinete do Vice-Governador e Gabinete Civil.
+
+...
+
+**Art. 6º** A estrutura de vencimentos do plano é constituída de quatro grupos.
+
+...
+
+**§ 3º** Os grupos de vencimento Básico I, Básico II e Médio serão compostos de dez estágios de vencimento, conforme discriminado no Anexo I desta lei.
 
 **§ 4º** O grupo de vencimento de Nível Superior é composto de vinte e um estágios de vencimento, conforme discriminado no Anexo I desta lei.
 
-**Art. 9°** A progressão na carreira aos servidores obedecerá, independente do critério de antiguidade e merecimento, o interstício de trinta e seis meses, exceto para o grupo de Nível Superior, que obedecerá o interstício de dezoito meses, com diferença de padrão de vencimento de cinco por
+...
 
-**Art. 10.** ...
+**Art. 9º** A progressão na carreira aos servidores obedecerá, independente do critério de antiguidade e merecimento, o interstício de trinta e seis meses, exceto para o grupo de Nível Superior, que obedecerá o interstício de dezoito meses, com diferença de padrão de vencimento de cinco por cento.
 
-ASSEMBLÉIA LEGISLATIVA
+**Art. 10. ...**
 
-**§ 5°** Fica assegurada a titulação percebida nos termos da legislação que serviu de base para a sua concessãoỊNR)
+...
 
-**Art. 3°** Os arts. 6°, 9° e 11, § 3° da Lei n. 1.413, de 19 de setembro de 2001, passam a vigorar com as seguintes alterações: ồiArt. 6° A estrutura de vencimentos do plano é constituída de quatro grupos.
+**§ 5º** Fica assegurada a titulação percebida nos termos da legislação que serviu de base para a sua concessão.”(NR)
 
-**§ 3º** Os grupos de vencimento Básico I, Básico Il e Médio serão compostos de dez estágios de vencimento, conforme discriminado no Anexo Il desta lei.
+**Art. 3º** Os arts. 6º, 9º e 11, § 3º da Lei n. 1.413, de 19 de setembro de 2001, passam a vigorar com as seguintes alterações:
 
-**§ 4º** O grupo de vencimento de Nível Superior é composto de vinte e um estágios de vencimento, conforme discriminado no Anexo Il desta lei.
+“**Art. 6º** A estrutura de vencimentos do plano é constituída de quatro grupos.
 
-**Art. 9°** A progressão na carreira aos servidores obedecerá, independente do critério de antiguidade e merecimento, o interstício de trinta e seis meses, exceto para o Grupo de Nível Superior, que obedecerá o interstício de dezoito meses, com diferença de padrão de vencimento de cinco por
+...
 
-**Art. 11.** ...
+**§ 3º** Os grupos de vencimento Básico I, Básico II e Médio serão compostos de dez estágios de vencimento, conforme discriminado no Anexo II desta lei.
 
-**§ 3°** Fica assegurada a titulação percebida nos termos da legislação que serviu de base para a sua concessão." (NR)
+**§ 4º** O grupo de vencimento de Nível Superior é composto de vinte e um estágios de vencimento, conforme discriminado no Anexo II desta lei.
 
-**Art. 4º** Os arts. 7°, 10 e 11, § 4° da Lei n. 1.416, de 24 de outubro de 2001, passam a vigorar com as seguintes alterações: delo Вали в
+...
 
-ASSEMBLÉIA LEGISLATIVA "Art. 7° A estrutura de vencimentos do Plano é constituída de quatro grupos.
+**Art. 9º** A progressão na carreira aos servidores obedecerá, independente do critério de antiguidade e merecimento, o interstício de trinta e seis meses, exceto para o Grupo de Nível Superior, que obedecerá o interstício de dezoito meses, com diferença de padrão de vencimento de cinco por cento.
 
-**§ 3º** Os grupos de vencimento Básico |, Básico Il e Médio serão compostos de dez estágios de vencimento, conforme discriminado no Anexo Il desta lei.
+...
 
-**§ 4º** O grupo de vencimento de Nível Superior é composto de vinte e um estágios de vencimento, conforme discriminado no Anexo Il desta lei.
+**Art. 11. ...**
 
-**Art. 10.** A progressão na carreira aos servidores obedecerá, independente do critério de antiguidade e merecimento, o interstício de trinta e seis meses, exceto para o Grupo de Nível Superior, que obedecerá o interstício de dezoito meses, com diferença de padrão de vencimento de cinco por
+...
 
-**Art. 11.** ..
+**§ 3º** Fica assegurada a titulação percebida nos termos da legislação que serviu de base para a sua concessão.”(NR)
 
-**§ 5°** Fica assegurada a titulação percebida nos termos da legislação que serviu de base para a sua concessão." (NR)
+**Art. 4º** Os arts. 7º, 10 e 11, § 4º da Lei n. 1.416, de 24 de outubro de 2001, passam a vigorar com as seguintes alterações:
 
-**Art. 5º** Os arts. 7°, 10 e 11, § 4° da Lei n. 1.417, de 24 de outubro de 2001, passam a vigorar com as seguintes alterações: ồArt. 7° A estrutura de vencimentos do Plano é constituída de quatro grupos.
+“**Art. 7º** A estrutura de vencimentos do Plano é constituída de quatro grupos.
 
-**§ 3º** Os grupos de vencimento Básico I, Básico Il e Médio serão compostos de dez estagios de vencimento, conforme discriminado no Anexo Il desta lei.
+...
 
-**§ 4º** O grupo de vencimento Nível Superior é composto de vinte é um estágios de vencimento, conforme discriminado no Anexo Il desta lei. Калори
+**§ 3º** Os grupos de vencimento Básico I, Básico II e Médio serão compostos de dez estágios de vencimento, conforme discriminado no Anexo II desta lei.
 
-**Art. 10.** A progressão na carreira aos servidores obedecerá, independente do critério de antiguidade e merecimento, o interstício de trinta e seis meses, exceto para o Grupo de Nível Superior, que obedecerá o intersticio de dezoito meses, com diferença de padrão de vencimento de cinco por
+**§ 4º** O grupo de vencimento de Nível Superior é composto de vinte e um estágios de vencimento, conforme discriminado no Anexo II desta lei.
 
-**Art. 11.** ...
+**Art. 10. A progressão na carreira aos servidores obedecerá, independente do critério de antiguidade e merecimento, o interstício de trinta e seis meses, exceto para o Grupo de Nível Superior, que obedecerá o interstício de dezoito meses, com diferença de padrão de vencimento de cinco por cento.**
 
-**§ 5°** Fica assegurada a titulação, percebida nos termos da legislação que serviu de base para a sua concessãoỊNR)
+**Art. 11. ...**
 
-**Art. 6°** Os arts. 7°, 10 e 11, § 5° da Lei n. 1.418, de 24 de outubro de 2001, passam a vigorar com as seguintes alterações: ồArt. 7° A estrutura de vencimentos do plano é constituída de quatro grupos.
+...
 
-**§ 3º** Os grupos de vencimento Básico 1, Básico Il e Médio serão compostos de dez estagios de vencimento, conforme discriminado no Anexo III desta lei.
+**§ 5º** Fica assegurada a titulação percebida nos termos da legislação que serviu de base para a sua concessão.”(NR)
+
+**Art. 5º** Os arts. 7º, 10 e 11, § 4º da Lei n. 1.417, de 24 de outubro de 2001, passam a vigorar com as seguintes alterações:
+
+“**Art. 7º** A estrutura de vencimentos do Plano é constituída de quatro grupos.
+
+...
+
+**§ 3º** Os grupos de vencimento Básico I, Básico II e Médio serão compostos de dez estágios de vencimento, conforme discriminado no Anexo II desta lei.
+
+**§ 4º** O grupo de vencimento Nível Superior é composto de vinte e um estágios de vencimento, conforme discriminado no Anexo II desta lei.
+
+**Art. 10. A progressão na carreira aos servidores obedecerá, independente do critério de antiguidade e merecimento, o interstício de trinta e seis meses, exceto para o Grupo de Nível Superior, que obedecerá o interstício de dezoito meses, com diferença de padrão de vencimento de cinco por cento.**
+
+**Art. 11. ...**
+
+...
+
+**§ 5º** Fica assegurada a titulação, percebida nos termos da legislação que serviu de base para a sua concessão.”(NR)
+
+**Art. 6º** Os arts. 7º, 10 e 11, § 5º da Lei n. 1.418, de 24 de outubro de 2001, passam a vigorar com as seguintes alterações:
+
+“**Art. 7º** A estrutura de vencimentos do plano é constituída de quatro grupos.
+
+...
+
+**§ 3º** Os grupos de vencimento Básico I, Básico II e Médio serão compostos de dez estágios de vencimento, conforme discriminado no Anexo III desta lei.
 
 **§ 4º** O grupo de vencimento Nível Superior é composto de vinte e um estágios de vencimento, conforme discriminado no Anexo III desta lei.
 
-**Art. 10.** A progressão na carreira aos servidores obedecerá, independente do critério de antiguidade e merecimento, o interstício de trinta e seis meses, exceto para o Grupo de Nível Superior, que obedecerá o intersticio de dezoito meses, com diferença de padrão de vencimento de cinco por
+**Art. 10. A progressão na carreira aos servidores obedecerá, independente do critério de antiguidade e merecimento, o interstício de trinta e seis meses, exceto para o Grupo de Nível Superior, que obedecerá o interstício de dezoito meses, com diferença de padrão de vencimento de cinco por cento.**
 
-Art. 11....
+**Art. 11. ...**
 
-**§ 5°** Fica assegurada a titulação percebida nos termos da legislação que serviu de base para a sua concessãoiỊNR)
+...
 
-**Art. 7°** Os arts. 7°, 10 e 11, § 5° da Lei n. 1.434, de 17 de janeiro de 2002, passam a vigorar com as seguintes alterações: "Art. 7° A estrutura de vencimentos do Plano é constituída de quatro grupos.
+**§ 5º** Fica assegurada a titulação percebida nos termos da legislação que serviu de base para a sua concessão.”(NR)
 
-**§ 3º** Os grupos de vencimento Básico |, Básico Il e Médio serão compostos de dez estágios de vencimento, conforme discriminado no Anexo Il desta lei.
+**Art. 7º** Os arts. 7º, 10 e 11, § 5º da Lei n. 1.434, de 17 de janeiro de 2002, passam a vigorar com as seguintes alterações:
 
-**§ 4°** O grupo de vencimento Nível Superior é composto de vinte e um estágios de vencimento, conforme discriminado no Anexo Il desta lei.
+“**Art. 7º** A estrutura de vencimentos do Plano é constituída de quatro grupos.
 
-**Art. 10.** A progressão na carreira aos servidores obedecerá, independente do critério de antiguidade e merecimento, o interstício de trinta e seis meses, exceto para o Grupo de Nivel Superior, que obedecerá o interstício de dezoito meses, com diferença de padrão de vencimento de cinco por
+...
 
-**Art. 11.** ..
+**§ 3º** Os grupos de vencimento Básico I, Básico II e Médio serão compostos de dez estágios de vencimento, conforme discriminado no Anexo II desta lei.
 
-**§ 5°** Fica assegurada a titulação, percebida nos termos da legislação que serviu de base para a sua concessãoiỊịNR)
+**§ 4º** O grupo de vencimento Nível Superior é composto de vinte e um estágios de vencimento, conforme discriminado no Anexo II desta lei.
 
-**Art. 8°** Os arts. 6°, 9° e 11, § 3° da Lei Complementar n. 102, de 26 de dezembro de 2001, passam a vigorar com as seguintes alterações: ồArt. 6° A estrutura de vencimentos do Plano é constituída de quatro grupos de cargos.
+**Art. 10. A progressão na carreira aos servidores obedecerá, independente do critério de antiguidade e merecimento, o interstício de trinta e seis meses, exceto para o Grupo de Nível Superior, que obedecerá o interstício de dezoito meses, com diferença de padrão de vencimento de cinco por cento.**
 
-ASSEMBLÉIA LEGISLATIVA
+**Art. 11. ...**
 
-**§ 3º** Os grupos de vencimento Básico l, Básico Il e Médio serão compostos de dez estágios de vencimento, conforme discriminado no Anexo IV desta lei.
+...
+
+**§ 5º** Fica assegurada a titulação, percebida nos termos da legislação que serviu de base para a sua concessão.”(NR)
+
+**Art. 8º** Os arts. 6º, 9º e 11, § 3º da Lei Complementar n. 102, de 26 de dezembro de 2001, passam a vigorar com as seguintes alterações:
+
+“**Art. 6º** A estrutura de vencimentos do Plano é constituída de quatro grupos de cargos.
+
+...
+
+**§ 3º** Os grupos de vencimento Básico I, Básico II e Médio serão compostos de dez estágios de vencimento, conforme discriminado no Anexo IV desta lei.
 
 **§ 4º** O grupo de vencimento Nível Superior é composto de vinte e um estágios de vencimento, conforme discriminado no Anexo IV desta lei.
 
-**Art. 9°** A progressão na carreira aos servidores obedecerá, independente do critério de antiguidade e merecimento, o interstício de trinta e seis meses, exceto para o Grupo de Nível Superior, que obedecerá o interstício de dezoito meses, com diferença de padrão de vencimento de cinco por
+**Art. 9º** A progressão na carreira aos servidores obedecerá, independente do critério de antiguidade e merecimento, o interstício de trinta e seis meses, exceto para o Grupo de Nível Superior, que obedecerá o interstício de dezoito meses, com diferença de padrão de vencimento de cinco por cento.
 
-**Art. 11.** ...
+**Art. 11. ...**
 
-**§ 3°** Fica assegurada a titulação percebida nos termos da legislação que serviu de base para a sua concessão." (NR)
+...
 
-**Art. 9°** O art. 8° da Lei n. 1.704, de 26 de janeiro de 2006, passa a vigorar com as seguintes alterações: ẠỗArt. 8° Ficam instituídos pisos salariais para os novos cargos dos servidores de nível básico, médio e superior da administração direta, fundacional e autárquica do Estado do Acre, de acordo com as tabelas salariais constantes do Anexo XI, já incorporado o reajuste previsto no art. 1° desta lei.
+**§ 3º** Fica assegurada a titulação percebida nos termos da legislação que serviu de base para a sua concessão.” (NR)
 
-**§ 12.** A jornada de trabalho dos servidores relacionados no caput obedecerá o regime de quarenta horas semanais, exceto para os ocupantes dos cargos técnicos, de nível médio, que cumprirão, a partir de 1° de abril de 2008, jornada de trinta horas semanais.
+**Art. 9º** O art. 8º da Lei n. 1.704, de 26 de janeiro de 2006, passa a vigorar com as seguintes alterações:
 
-**§ 13.** Os ocupantes de cargos técnicos, de nível médio, poderão ser convocados para a prestação de serviço em regime de quarenta horas semanais em dois turnos completos, a critério da
+“**Art. 8º** Ficam instituídos pisos salariais para os novos cargos dos servidores de nível básico, médio e superior da administração direta, fundacional e autárquica do Estado do Acre, de acordo com as tabelas salariais constantes do Anexo XI, já incorporado o reajuste previsto no art. 1º desta lei.
 
-administração pública e mediante manifestação expressa da Secretaria de Estado da Gestão Administrativa, observada sua disponibilidade e a necessidade do serviço, e terão seus vencimentos básicos acrescidos de trinta e três por cento, pelo aumento de jornada de trabalho.
+...
 
-**§ 14.** A interrupção da convocação de que trata o § 13 deste artigo ocorrerá:
+**§ 12. A jornada de trabalho dos servidores relacionados no *caput* obedecerá o regime de quarenta horas semanais, exceto para os ocupantes dos cargos técnicos, de nível médio, que cumprirão, a partir de 1º de abril de 2008, jornada de trinta horas semanais.**
 
-I - a pedido do interessado; e
+**§ 13.** Os ocupantes de cargos técnicos, de nível médio, poderão ser convocados para a prestação de serviço em regime de quarenta horas semanais em dois turnos completos, a critério da administração pública e mediante manifestação expressa da Secretaria de Estado da Gestão Administrativa, observada sua disponibilidade e a necessidade do serviço, e terão seus vencimentos básicos acrescidos de trinta e três por cento, pelo aumento de jornada de trabalho.
 
-II - a qualquer tempo, pela administração, quando cessada a razão determinante da convocação.
+**§ 14. A interrupção da convocação de que trata o § 13 deste artigo ocorrerá:**
 
-**§ 15.** Interrompida a convocação, o ocupante do cargo técnico, de nível médio, retornará, automaticamente, à jornada de trabalho de trinta horasiạỊNR)
+**I –** a pedido do interessado; e
 
-**Art. 10.** As Tabelas de Vencimentos do Grupo Básico I, Grupo Básico Il e Grupo Nível Médio, constantes dos Anexos IV, V e VI da Lei n. 1.384, de 2001; do Anexo I da Lei n. 1.394, de 2001; do Anexo Il das Leis ns.1.416, 1.417 e 1.418, de 2001 e da Lei n. 1.434, de 2002; do Anexo III da Lei n. 1.413, de 2001 e do Anexo IV da Lei Complementar n. 102, de 2001, passam a vigorar com as seguintes alterações: TABELA DE VENCIMENTO DO NÍVEL BÁSICO I NIVEL Vencimento 420,00 462,00 504,00 546,00 588,00 630,00 672,00 714,00 756,00 798,00, Prende
+**II –** a qualquer tempo, pela administração, quando cessada a razão determinante da convocação.
 
-TABELA DE VENCIMENTO DO NÍVEL BÁSICO II NIVEL Vencimento 450,00 A 495,00 540,00 585,00 630,00 675,00 720,00 765,00 810,00 855,00 ADICIONAL DE TITULAÇÃO - MÁXIMO 15% CURSO DE FORMAÇÃO NÍVEL MÉDIO 15% CURSO DE FORMAÇÃO NÍVEL SUPERIOR 15% TABELA DE VENCIMENTO DO NÍVEL MÉDIO NIVEL Vencimento 580,00 638,00 696,00 754,00 812,00 870,00 928,00 986,00 H 1.044,00 1.102,00ł ADICIONAL DE TITULAÇÃO - MÁXIMO 20% CURSO DE FORMAÇÃO NÍVEL SUPERIOR 20%
+**§ 15.** Interrompida a convocação, o ocupante do cargo técnico, de nível médio, retornará, automaticamente, à jornada de trabalho de trinta horas.”(NR)
+
+**Art. 10.** As Tabelas de Vencimentos do Grupo Básico I, Grupo Básico II e Grupo Nível Médio, constantes dos Anexos IV, V e VI da Lei n. 1.384, de 2001; do Anexo I da Lei n. 1.394, de 2001; do Anexo II das Leis ns.1.416, 1.417 e 1.418, de 2001 e da Lei n. 1.434, de 2002; do Anexo III da Lei n. 1.413, de 2001 e do Anexo IV da Lei Complementar n. 102, de 2001, passam a vigorar com as seguintes alterações:
+
+<table>
+<tr><td colspan="2"><strong>TABELA DE VENCIMENTO DO NÍVEL BÁSICO I</strong></td></tr>
+<tr><td><strong>NIVEL</strong></td><td><strong>VENCIMENTO</strong></td></tr>
+<tr><td>A</td><td>420,00</td></tr>
+<tr><td>B</td><td>462,00</td></tr>
+<tr><td>C</td><td>504,00</td></tr>
+<tr><td>D</td><td>546,00</td></tr>
+<tr><td>E</td><td>588,00</td></tr>
+<tr><td>F</td><td>630,00</td></tr>
+<tr><td>G</td><td>672,00</td></tr>
+<tr><td>H</td><td>714,00</td></tr>
+<tr><td>I</td><td>756,00</td></tr>
+<tr><td>J</td><td>798,00</td></tr>
+</table>
+
+<table>
+<tr><td colspan="3"><strong>TABELA DE VENCIMENTO DO NÍVEL BÁSICO II</strong></td></tr>
+<tr><td><strong>NIVEL</strong></td><td colspan="2"><strong>VENCIMENTO</strong></td></tr>
+<tr><td>A</td><td colspan="2">450,00</td></tr>
+<tr><td>B</td><td colspan="2">495,00</td></tr>
+<tr><td>C</td><td colspan="2">540,00</td></tr>
+<tr><td>D</td><td colspan="2">585,00</td></tr>
+<tr><td>E</td><td colspan="2">630,00</td></tr>
+<tr><td>F</td><td colspan="2">675,00</td></tr>
+<tr><td>G</td><td colspan="2">720,00</td></tr>
+<tr><td>H</td><td colspan="2">765,00</td></tr>
+<tr><td>I</td><td colspan="2">810,00</td></tr>
+<tr><td>J</td><td colspan="2">855,00</td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3">ADICIONAL DE TITULAÇÃO – MÁXIMO 15%</td></tr>
+<tr><td colspan="2">CURSO DE FORMAÇÃO NÍVEL MÉDIO</td><td>15%</td></tr>
+<tr><td colspan="2">CURSO DE FORMAÇÃO NÍVEL SUPERIOR</td><td>15%</td></tr>
+</table>
+
+<table>
+<tr><td colspan="3"><strong>TABELA DE VENCIMENTO DO NÍVEL MÉDIO</strong></td></tr>
+<tr><td><strong>NIVEL</strong></td><td colspan="2"><strong>VENCIMENTO</strong></td></tr>
+<tr><td>A</td><td colspan="2">580,00</td></tr>
+<tr><td>B</td><td colspan="2">638,00</td></tr>
+<tr><td>C</td><td colspan="2">696,00</td></tr>
+<tr><td>D</td><td colspan="2">754,00</td></tr>
+<tr><td>E</td><td colspan="2">812,00</td></tr>
+<tr><td>F</td><td colspan="2">870,00</td></tr>
+<tr><td>G</td><td colspan="2">928,00</td></tr>
+<tr><td>H</td><td colspan="2">986,00</td></tr>
+<tr><td>I</td><td colspan="2">1.044,00</td></tr>
+<tr><td>J</td><td colspan="2">1.102,00</td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3">ADICIONAL DE TITULAÇÃO – MÁXIMO 20%</td></tr>
+<tr><td colspan="2">CURSO DE FORMAÇÃO NÍVEL SUPERIOR</td><td>20%</td></tr>
+</table>
 
 **Parágrafo único.** Aplica-se o Adicional de Titulação constante das tabelas relacionadas neste artigo ao pessoal de apoio da Polícia Civil referido nos Anexos IV, V e VI da Lei n. 1.384, de 2001.
 
-**Art. 11.** A Tabela de Vencimentos do Grupo Apoio Administrativo Nível I, da Secretaria de Estado de Educação, constante do Anexo XIII da Lei Complementar n. 174, de 24 de setembro de 2007, passa a vigorar com as seguintes alterações:
+**Art. 11. A Tabela de Vencimentos do Grupo Apoio Administrativo Nível I, da Secretaria de Estado de Educação, constante do Anexo XIII da Lei Complementar n. 174, de 24 de setembro de 2007, passa a vigorar com as seguintes alterações:**
 
-ASSEMBLÉIA LEGISLATIVA TABELA DE VENCIMENTO DO APOIO NIVEL I Apoio Nível 1 - 25h NIVEL Apoio Nível I - 36h NIVEL Vencimento Vencimento A 420,00 A 599,29 462,00 659,22 C 504,00 719,15 DI 546,00 D 779,08 588,00 839,01 F 630,00 Fr 898,94 G 672,00 GI 958,86 714,00 H 1.018,79ł 756,00 1.078,72 798,00 1.138,65
+<table>
+<tr><td colspan="5"><strong>TABELA DE VENCIMENTO DO APOIO NIVEL I</strong></td></tr>
+<tr><td rowspan="3"><strong>NIVEL</strong></td><td><strong>Apoio Nível I - 25h</strong></td><td rowspan="13"></td><td rowspan="3"><strong>NIVEL</strong></td><td rowspan="2"><strong>Apoio Nível I - 36h</strong></td></tr>
+<tr><td rowspan="2"><strong>Vencimento</strong></td></tr>
+<tr><td><strong>Vencimento</strong></td></tr>
+<tr><td>A</td><td>420,00</td><td>A</td><td>599,29</td></tr>
+<tr><td>B</td><td>462,00</td><td>B</td><td>659,22</td></tr>
+<tr><td>C</td><td>504,00</td><td>C</td><td>719,15</td></tr>
+<tr><td>D</td><td>546,00</td><td>D</td><td>779,08</td></tr>
+<tr><td>E</td><td>588,00</td><td>E</td><td>839,01</td></tr>
+<tr><td>F</td><td>630,00</td><td>F</td><td>898,94</td></tr>
+<tr><td>G</td><td>672,00</td><td>G</td><td>958,86</td></tr>
+<tr><td>H</td><td>714,00</td><td>H</td><td>1.018,79</td></tr>
+<tr><td>I</td><td>756,00</td><td>I</td><td>1.078,72</td></tr>
+<tr><td>J</td><td>798,00</td><td>J</td><td>1.138,65</td></tr>
+</table>
 
 **Art. 12.** O enquadramento dos servidores tratados nesta lei dar-se-á de acordo com o tempo de efetivo exercício no cargo, enquadrando-se nas letras da carreira a cada trinta e seis meses.
 
-**Art. 13.** Esta Lei entra em vigor na data de sua publicação, com efeitos a contar de 1° de março de 2008. Sala das Sessões \*Deputado Francisco Cartaxo", 19 de março de 2008 Deputado EBVALDO MAGALHÃES салки Presidente Deputado JUAREZ LEITÃO Deputado ELSON SANTIAGO 1° Secretário 2° Secretário
+**Art. 13.** Esta Lei entra em vigor na data de sua publicação, com efeitos a contar de 1º de março de 2008.
 
-TABELA DE VENCIMENTO DO APOIO NIVEL I Apoio Nível I - 25h TAIN Apoio Nível | - 36h NIVEL Vencimento Vencimento 420,00 599,29 462,00 659,22 C 504,00 719,15 D 546,00 D 779,08 588,00 839,01 630,00 898,94 G 672,00 G 958,86 H 714,00 1.018,79ł 756,00 1.078,7zł 798,00 1.138,65
+Rio Branco, 25 de março de 2008, 120º da República, 106º do Tratado de Petrópolis e 47º do Estado do Acre.
 
-**Art. 12.** O enquadramento dos servidores tratados nesta lei dar-se-á de acordo com o tempo de efetivo exercício no cargo, enquadrando-se nas letras da carreira a cada trinta e seis meses.
+**ARNÓBIO MARQUES DE ALMEIDA JÚNIOR**
 
-**Art. 13.** Esta Lei entra em vigor na data de sua publicação, com efeitos a contar de 1° de março de 2008. Sala das Sessões Deputado Francisco Cartaxo, 19 de março de 2008 mer Deputado EBVALDO MAGALHÃES Салтов Presidente Deputado JUAREZ LEITÃO Deputado ELSON SANTIAGO 1° Secretário 2° Secretário
+Governador do Estado do Acre
+
+Este texto não substitui o publicado no DOE de 26/03/2008.

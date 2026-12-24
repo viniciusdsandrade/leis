@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "489"
 data: 1972-12-04
 ementa: "\"INSTITUI A COBRANÇA DA TAXA DE FISCALIZAÇÃO E SERVIÇOS DIVERSOS E DÁ OUTRAS PROVIDÊNCIAS.\""
+situacao: "Revogada pela Lei nº 594, de 15 de Julho de 1976. Revogada pela Lei nº 727, de 19 de Dezembro de 1980."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/2599"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1500"

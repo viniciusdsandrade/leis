@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1032"
 data: 1992-04-28
 ementa: "\"CRIA O MUNICÍPIO DE RODRIGUES ALVES, DESMEMBRADO DO MUNICÍPIO DE CRUZEIRO DO SUL E MÂNCIO LIMA E FIXA SEUS LIMITES.\""
+situacao: "Modificada pelas Leis nº 1.067, de 09 de Dezembro de 1992; 1.543, de 29 de Janeiro de 2004; 1.584, de 04 de Agosto de 2004."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/2676"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/468"

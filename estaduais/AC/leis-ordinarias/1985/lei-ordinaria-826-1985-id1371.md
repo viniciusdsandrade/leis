@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "826"
 data: 1985-07-09
 ementa: "“DÁ NOVA REDAÇÃO À LEI N. 667, DE 23 DE MAIO DE 1979, QUE INSTITUIU A FUNDAÇÃO DE DESENVOLVIMENTO DE RECURSOS HUMANOS DA CULTURA E DO DESPORTO DO ESTADO DO ACRE.”"
+situacao: "Modificada pela Lei nº 1.084, de 01 de Julho de 1993."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/1140"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1371"

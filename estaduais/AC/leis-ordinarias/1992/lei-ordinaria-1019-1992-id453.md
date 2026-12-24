@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1019"
 data: 1992-01-21
 ementa: "\"INSTITUI O FUNDO DE INDUSTRIALIZAÇÃO DO ACRE - FIAC E DÁ OUTRAS PROVIDÊNCIAS\"."
+situacao: "Modificada pela Lei nº 1.141, de 29 de Julho de 1994. Revogada pela Lei nº 1.361, de 29 de Dezembro de 2000."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/2661"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/453"

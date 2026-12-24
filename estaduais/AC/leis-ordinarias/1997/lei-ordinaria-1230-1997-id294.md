@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1230"
 data: 1997-06-27
 ementa: "“ISENTA O CIDADÃO COMPROVADAMENTE DESEMPREGADO DO PAGAMENTO DE TAXAS E ASSEMELHADOS PARA INSCRIÇÃO EM CONCURSO PÚBLICO EM ÂMBITO ESTADUAL.”"
+situacao: "Modificada pela Lei nº 3.251, de 18 de Maio de 2017. Revogada pela Lei Complementar nº 345, de 15 de Março de 2018. Revogada pela Lei Complementar nº 376, de 31 de Dezembro de 2020."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/3327"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/294"

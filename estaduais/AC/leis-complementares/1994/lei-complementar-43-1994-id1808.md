@@ -5,6 +5,9 @@ tipo: "Lei Complementar"
 numero: "43"
 data: 1994-05-23
 ementa: "\"ALTERA DISPOSITIVOS DA LEI COMPLEMENTAR N. 33, DE 19 DE JULHO DE 1991 E DÁ OUTRAS PROVIDÊNCIAS.\""
+situacao: "Revogada pela Lei Complementar nº 50, de 12 de Julho de 1996."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/146"
 versao_texto: "original (arquivo anexado ao SAPL); o ato recortado do arquivo, que traz também outro ato"
 publicacao: ""
 observacao_fonte: "O arquivo da fonte traz também a Lei Complementar nº 43-A, de 23 de junho de 1994."

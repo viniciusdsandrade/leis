@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1296"
 data: 1999-11-08
 ementa: "“REGULAMENTA O REPASSE DE RECURSOS CONSIGNADOS EM FOLHA DE PAGAMENTO DESTINADOS A ASSOCIAÇÕES, COOPERATIVAS E SINDICATOS AOS QUAIS ESTEJAM ASSOCIADOS OS SERVIDORES DO ESTADO DO ACRE E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Modificada pela Lei nº 1.408, de 30 de Agosto de 2001."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/907"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1582"

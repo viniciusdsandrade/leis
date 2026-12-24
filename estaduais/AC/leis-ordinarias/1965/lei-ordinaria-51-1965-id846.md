@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "51"
 data: 1965-12-07
 ementa: "“CRIA O FUNDO DE EXPANSÃO AGROPECUÁRIA DO ESTADO DO ACRE E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Modificada pela Lei nº 437, de 04 de Junho de 1971. Revogada pela Lei nº 565, de 30 de Setembro de 1975."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/682"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/846"

@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1080"
 data: 1993-06-28
 ementa: "\"AUTORIZA O PODER EXECUTIVO A CONTRATAR PARCELAMENTO DE DÍVIDA COM O FUNDO DE GARANTIA DO TEMPO DE SERVIÇO - FGTS E DÁ OUTRAS PROVIDÊNCIAS.\""
+situacao: "Revogada pela Lei nº 1.142, de 15 de Agosto de 1994."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/2824"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/662"

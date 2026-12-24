@@ -1,24 +1,36 @@
 ---
-titulo: "Lei Ordinária nº 1.862, de 22 de março de 2007"
+titulo: "Lei nº 1.862, de 22/03/2007"
 uf: "AC"
 tipo: "Lei Ordinária"
 numero: "1862"
 data: 2007-03-22
-ementa: "\"CONCEDE TÍTULO DE CIDADÃ ACREANA A SRA. MARIE ELIAS ABI KHALIL.\""
-versao_texto: "original (arquivo anexado ao SAPL)"
-publicacao: ""
-fonte: "https://sapl.al.ac.leg.br/norma/3269"
-arquivo: "https://sapl.al.ac.leg.br/media/sapl/public/normajuridica/2007/3269/3269_texto_integral.pdf"
-baixado_em: 2026-10-13
+ementa: "Concede Título de Cidadã Acreana a Sra. Marie Elias Abi Khalil."
+revogada: null
+publicacao: "DOE de 05/04/2007"
+versao_texto: "LEGIS/AC, modo Padrão"
+fonte: "https://legis.ac.gov.br/detalhar/176"
+id_fonte: "LEGIS-AC:176"
+observacao_fonte: "A Assembleia tem o ato escaneado: https://sapl.al.ac.leg.br/norma/3269"
+baixado_em: 2026-12-24
 ---
-# Lei Ordinária nº 1.862, de 22 de março de 2007
+# Lei nº 1.862, de 22/03/2007
 
-> Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
+**LEI Nº 1.862, DE 22 DE MARÇO DE 2007**
 
-ESTADO DO ACRE LEINO 1.862 DE 22 DE Março DE 2007 "Concede Título de Cidadã Acreana à Sra. Marie Elias Abi Khali"
+Concede Título de Cidadã Acreana a Sra. Marie Elias Abi Khalil.
 
-O GOVERNADOR DO ESTADO DO ACRE FAÇO SABER que a Assembléia Legislativa do Estado do Acre decreta e eu sanciono a seguinte Lei:
+**O GOVERNADOR DO ESTADO DO ACRE**
 
-**Art. 1°** Fica concedido Título de Cidadã Acreana à Sra. Marie Elias Abi Khalil.
+**FAÇO SABER** que a Assembléia Legislativa do Estado do Acre decreta e eu sanciono a seguinte Lei:
 
-**Art. 2°** Esta Lei entra em vigor na data de sua publicação. Rio Branco - Acre, 22 de Março de 2007, 119° da República, 105° do Tratado de Petrópolis, 46° do Estado do Acre. ARNÓBIO MARQUES DE ALMEIDA JÚNIOR Governador do Estado do Acre
+**Art. 1º** Fica concedido Título de Cidadã Acreana a Sra. Marie Elias Abi Khalil.
+
+**Art. 2º** Esta Lei entra em vigor na data de sua publicação.
+
+**Rio Branco, 22 de março de 2007, 119º da República, 105º do Tratado de Petrópolis e 46º do Estado do Acre.**
+
+**ARNÓBIO MARQUES DE ALMEIDA JÚNIOR**
+
+Governador do Estado do Acre
+
+Este texto não substitui o publicado no DOE de 05/04/2007.

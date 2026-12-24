@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "927"
 data: 1989-12-14
 ementa: "“CRIA O QUADRO DE OFICIAIS DE ADMINISTRAÇÃO DA POLÍCIA MILITAR DO ACRE - QOAPM.”"
+situacao: "Modificada pela Lei nº 1.136, de 29 de Julho de 1994. Revogada pela Lei Complementar nº 182, de 31 de Março de 2008."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/1570"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/646"

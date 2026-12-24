@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "419"
 data: 1970-12-30
 ementa: "“AUTORIZA O PODER EXECUTIVO A ADQUIRIR UMA ÁREA DE TERRAS DO SR. DOMINGOS JOSÉ DE ALMEIDA E FIXA ANULAÇÕES ORÇAMENTÁRIAS.”"
+situacao: "Modificada pela Lei nº 458, de 27 de Outubro de 1971."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/1644"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1418"

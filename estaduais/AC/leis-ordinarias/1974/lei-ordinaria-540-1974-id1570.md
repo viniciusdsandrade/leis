@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "540"
 data: 1974-09-30
 ementa: "“AUTORIZA O EXECUTIVO A TRANSFERIR AO PATRIMÔNIO DA UNIÃO OS BENS E DIREITOS DA FUNDAÇÃO UNIVERSIDADE DO ACRE E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Revogada pela Lei nº 548, de 01 de Novembro de 1974."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/3336"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1570"

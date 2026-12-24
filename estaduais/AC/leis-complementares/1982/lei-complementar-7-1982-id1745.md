@@ -5,6 +5,9 @@ tipo: "Lei Complementar"
 numero: "7"
 data: 1982-12-30
 ementa: "“INSTITUI O NOVO CÓDIGO TRIBUTÁRIO DO ESTADO DO ACRE E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Modificada pelas Leis Complementares nº 56, de 10 de Julho de 1997; 64, de 19 de Janeiro de 1999; 65, de 19 de Janeiro de 1999; 101, de 20 de Dezembro de 2001; 372, de 11 de Dezembro de 2020; 376, de 31 de Dezembro de 2020; 413, de 25 de Julho de 2022."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/13"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1745"

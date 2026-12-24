@@ -5,6 +5,9 @@ tipo: "Lei Complementar"
 numero: "49"
 data: 1996-06-26
 ementa: "“ALTERA A REDAÇÃO DOS ARTS. 46 E 47 DA LEI COMPLEMENTAR N. 22, DE 31 DE MAIO DE 1989 E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Revogada pela Lei Complementar nº 55, de 09 de Julho de 1997."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/187"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1810"

@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "568"
 data: 1975-11-05
 ementa: "“AUTORIZA A CONSTITUIÇÃO DO FUNDO DE FINANCIAMENTO PARA ÁGUA E ESGOTO DO ESTADO DO ACRE - FAEAC.”"
+situacao: "Revogada pela Lei nº 3.625, de 12 de Maio de 2020."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/3370"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1054"

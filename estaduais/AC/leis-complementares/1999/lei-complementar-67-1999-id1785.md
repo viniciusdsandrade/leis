@@ -5,6 +5,9 @@ tipo: "Lei Complementar"
 numero: "67"
 data: 1999-06-29
 ementa: "\"DISPÕE SOBRE O PLANO DE CARGOS, CARREIRA E REMUNERAÇÃO DOS PROFISSIONAIS DO ENSINO PÚBLICO ESTADUAL E DÁ OUTRAS PROVIDÊNCIAS.\""
+situacao: "Modificada pelas Leis nº 4.099, de 27 de Abril de 2023; 4.288, de 27 de Dezembro de 2023; 4.365, de 13 de Junho de 2024 e Leis Complementares nº 81, de 29 de Dezembro de 1999; 86, de 13 de Julho de 2000; 87, de 25 de Julho de 2000; 91, de 14 de Fevereiro de 2001; 99, de 17 de Dezembro de 2001; 104, de 04 de Janeiro de 2002; 110, de 28 de Junho de 2002; 111, de 04 de Julho de 2002; 119, de 09 de Julho de 2003; 127, de 29 de Dezembro de 2003; 143, de 27 de Dezembro de 2004; 144, de 04 de Março de 2005; 146, de 19 de Abril de 2005; 156, de 26 de Janeiro de 2006; 160, de 09 de Maio de 2006; 185, de 10 de Julho de 2008; 199, de 23 de Julho de 2009; 201, de 04 de Setembro de 2009; 204, de 30 de Dezembro de 2009; 210, de 31 de Março de 2010; 213, de 18 de Junho de 2010; 228, de 19 de Julho de 2011; 266, de 29 de Agosto de 2013; 274, de 09 de Janeiro de 2014; 285, de 11 de Abril de 2014; 330, de 06 de Março de 2017; 383, de 08 de Junho de 2021; 396, de 01 de Abril de 2022; 429, de 16 de Março de 2023."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/338"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1785"

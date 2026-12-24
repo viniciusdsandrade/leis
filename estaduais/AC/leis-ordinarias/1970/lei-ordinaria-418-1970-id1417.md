@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "418"
 data: 1970-12-30
 ementa: "“AUTORIZA O PODER EXECUTIVO A ABRIR CRÉDITOS ADICIONAIS NA ASSEMBLÉIA LEGISLATIVA E NAS SECRETARIAS DE PLANEJAMENTO E AGRICULTURA, NO MONTANTE DE CR$ 11.030,00 E FIXA ANULAÇÕES DE DOTAÇÕES ORÇAMENTÁRIAS.”"
+situacao: "Revogada pela Lei nº 475, de 10 de Julho de 1972."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/1642"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1417"

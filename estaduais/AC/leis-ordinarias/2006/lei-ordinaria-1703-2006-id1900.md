@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1703"
 data: 2006-01-26
 ementa: "“ALTERA AS TABELAS CONSTANTES DOS ANEXOS IV E V DA LEI N. 1.429, DE 4 DE JANEIRO DE 2002.”"
+situacao: "Revogada pela Lei nº 2.029, de 31 de Outubro de 2008."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/1942"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1900"

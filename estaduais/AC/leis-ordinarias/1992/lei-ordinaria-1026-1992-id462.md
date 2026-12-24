@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1026"
 data: 1992-04-28
 ementa: "\"CRIA O MUNICÍPIO DE EPITACIOLÂNDIA, DESMEMBRADO DOS MUNICÍPIOS DE BRASILÉIA E XAPURI E FIXA SEUS LIMITES.\""
+situacao: "Modificada pelas Leis nº 1.061, de 09 de Dezembro de 1992; 1.539, de 29 de Janeiro de 2004; 1.581, de 04 de Agosto de 2004."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/2668"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/462"

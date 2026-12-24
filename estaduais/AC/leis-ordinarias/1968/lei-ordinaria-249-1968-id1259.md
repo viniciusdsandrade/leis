@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "249"
 data: 1968-12-06
 ementa: "“REESTRUTURA O CONSELHO ESTADUAL DE EDUCAÇÃO E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Revogada pela Lei nº 854, de 24 de Outubro de 1986."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/946"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1259"

@@ -1,24 +1,36 @@
 ---
-titulo: "Lei Ordinária nº 1.844, de 21 de março de 2007"
+titulo: "Lei nº 1.844, de 21/03/2007"
 uf: "AC"
 tipo: "Lei Ordinária"
 numero: "1844"
 data: 2007-03-21
-ementa: "\"CONCEDE TÍTULO DE CIDADÃO ACREANO AO SR, FERNANDO JOSÉ PIAZENSKI.\""
-versao_texto: "original (arquivo anexado ao SAPL)"
-publicacao: ""
-fonte: "https://sapl.al.ac.leg.br/norma/3251"
-arquivo: "https://sapl.al.ac.leg.br/media/sapl/public/normajuridica/2007/3251/3251_texto_integral.pdf"
-baixado_em: 2026-10-13
+ementa: "Concede Título de Cidadão Acreano ao Sr. Fernando José Piazenski."
+revogada: null
+publicacao: "DOE de 03/04/2007"
+versao_texto: "LEGIS/AC, modo Padrão"
+fonte: "https://legis.ac.gov.br/detalhar/158"
+id_fonte: "LEGIS-AC:158"
+observacao_fonte: "A Assembleia tem o ato escaneado: https://sapl.al.ac.leg.br/norma/3251"
+baixado_em: 2026-12-24
 ---
-# Lei Ordinária nº 1.844, de 21 de março de 2007
+# Lei nº 1.844, de 21/03/2007
 
-> Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
+**LEI Nº 1.844, DE 21 DE MARÇO DE 2007**
 
-ESTADO DO ACRE LEIN° 1844 DE 21 DE morce DE 2007 "Concede Título de Cidadão Acreano ao Sr. Fernando José PiazenskiiẠạẠi
+Concede Título de Cidadão Acreano ao Sr. Fernando José Piazenski.
 
-O GOVERNADOR DO ESTADO DO ACRE FAÇO SABER que a Assembléia Legislativa do Estado do Acre decreta e eu sanciono a seguinte Lei:
+**O GOVERNADOR DO ESTADO DO ACRE**
 
-**Art. 1°** Fica concedido Titulo de Cidadão Acreano ao Sr. Fernando José Piazenski.
+**FAÇO SABER** que a Assembléia Legislativa do Estado do Acre decreta e eu sanciono a seguinte Lei:
 
-**Art. 2°** Esta Lei entra em vigor na data de sua publicação. Rio Branco - Acre, 21 de moro de 2007, 119° da República, 105° do Tratado de Petrópolis, 46° do Estado do Acre. ARNÓBIO MARQUES DE ALMEIDA JÚNIOR Governador do Estado do Acre
+**Art. 1º** Fica concedido Título de Cidadão Acreano ao Sr. Fernando José Piazenski.
+
+**Art. 2º** Esta Lei entra em vigor na data de sua publicação.
+
+**Rio Branco, 21 de março de 2007, 119º da República, 105º do Tratado de Petrópolis e 46º do Estado do Acre.**
+
+**ARNÓBIO MARQUES DE ALMEIDA JÚNIOR**
+
+Governador do Estado do Acre
+
+Este texto não substitui o publicado no DOE de 03/04/2007.

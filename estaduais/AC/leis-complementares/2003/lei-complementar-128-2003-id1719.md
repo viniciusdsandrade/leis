@@ -5,6 +5,9 @@ tipo: "Lei Complementar"
 numero: "128"
 data: 2003-12-29
 ementa: "“CRIA O FUNDO DE DESENVOLVIMENTO CIENTÍFICO E TECNOLÓGICO–FDCT E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Modificada pela Lei nº 3.387, de 21 de Junho de 2018 e Leis Complementares nº 171, de 31 de Agosto de 2007; 191, de 31 de Dezembro de 2008; 215, de 07 de Julho de 2010; 222, de 28 de Fevereiro de 2011; 246, de 17 de Fevereiro de 2012; 255, de 14 de Janeiro de 2013."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/673"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1719"

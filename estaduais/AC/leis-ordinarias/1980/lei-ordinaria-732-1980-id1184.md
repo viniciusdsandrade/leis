@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "732"
 data: 1980-12-30
 ementa: "“AUTORIZA AO PODER EXECUTIVO A DOAR À SUPERINTENDÊNCIA DA ZONA FRANCA DE MANAUS - SUFRAMA, O IMÓVEL QUE MENCIONA.”"
+situacao: "Modificada pela Lei nº 756, de 25 de Agosto de 1982. Revogada pela Lei nº 844, de 12 de Dezembro de 1985."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/573"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1184"

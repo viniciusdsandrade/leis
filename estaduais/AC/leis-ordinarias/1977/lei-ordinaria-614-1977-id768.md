@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "614"
 data: 1977-06-07
 ementa: "“RETIFICA A LEI N. 602, DE 25 DE NOVEMBRO DE 1976.”"
+situacao: "Modificada pela Lei nº 832, de 12 de Julho de 1985."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/3605"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/768"

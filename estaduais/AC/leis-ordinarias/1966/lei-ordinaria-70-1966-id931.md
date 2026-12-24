@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "70"
 data: 1966-07-08
 ementa: "“DISPÕE SOBRE A CRIAÇÃO DO CONSELHO ESTADUAL DE PROTEÇÃO E ASSISTÊNCIA AOS MENORES E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Modificada pela Lei nº 554, de 06 de Maio de 1975."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/715"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/931"

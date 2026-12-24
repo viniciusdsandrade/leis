@@ -5,6 +5,9 @@ tipo: "Lei Complementar"
 numero: "60"
 data: 1998-12-31
 ementa: "“MODIFICA O CAPUT DO ART. 147 DA LEI DE ORGANIZAÇÃO E DIVISÃO JUDICIÁRIAS DO ESTADO DO ACRE, E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Revogada pela Lei Complementar nº 78, de 14 de Outubro de 1999."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/332"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1779"

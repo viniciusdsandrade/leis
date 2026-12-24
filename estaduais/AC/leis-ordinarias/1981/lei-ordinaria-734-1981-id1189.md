@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "734"
 data: 1981-03-18
 ementa: "“REAJUSTA OS VALORES DOS VENCIMENTOS, SALÁRIOS E SOLDOS DO SERVIÇO PÚBLICO ESTADUAL.”"
+situacao: "Modificada pelas Leis nº 887, de 30 de Junho de 1988; 1.383, de 13 de Março de 2001. Revogada pela Lei nº 1.419, de 01 de Novembro de 2001."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/575"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1189"

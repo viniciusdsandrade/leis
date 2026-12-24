@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1340"
 data: 2000-07-19
 ementa: "“ESTABELECE TRATAMENTO DIFERENCIADO, SIMPLIFICADO E FAVORECIDO ÀS MICROEMPRESAS, EMPRESAS DE PEQUENO PORTE E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Modificada pela Lei nº 1.564, de 26 de Maio de 2004. Revogada pela Lei Complementar nº 302, de 22 de Julho de 2015."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/1758"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/249"

@@ -5,6 +5,9 @@ tipo: "Lei Complementar"
 numero: "90"
 data: 2001-02-07
 ementa: "“ALTERA DISPOSITIVOS DA LEI N. 1.168/95 E REGULAMENTA, NO QUE COUBER, A ESTRUTURA E FUNCIONAMENTO DOS JUIZADOS ESPECIAIS CÍVEIS E CRIMINAIS DO ESTADO DO ACRE E DÁ OUTRAS PROVIDÊNCIAS.” (NR)"
+situacao: "Modificada pelas Leis Complementares nº 123, de 18 de Dezembro de 2003; 161, de 12 de Maio de 2006; 181, de 12 de Março de 2008. Revogada pela Lei Complementar nº 221, de 30 de Dezembro de 2010."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/504"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1681"

@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1566"
 data: 2004-06-04
 ementa: "“CONSOLIDA E REORGANIZA O PLANO DE CARGOS, CARREIRA E REMUNERAÇÃO DO QUADRO DE PESSOAL DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DO ACRE E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Modificada pelas Leis nº 1.627, de 01 de Março de 2005; 1.635, de 22 de Março de 2005; 1.649, de 14 de Julho de 2005; 1.663, de 19 de Agosto de 2005; 1.687, de 11 de Novembro de 2005; 1.790, de 05 de Agosto de 2006; 1.897, de 10 de Abril de 2007; 1.901, de 16 de Maio de 2007; 1.905, de 11 de Junho de 2007; 1.914, de 03 de Agosto de 2007; 1.925, de 24 de Setembro de 2007; 1.998, de 18 de Fevereiro de 2008; 2.003, de 29 de Maio de 2008; 2.107, de 17 de Dezembro de 2008; 2.122, de 02 de Junho de 2009; 2.143, de 28 de Julho de 2009; 2.152, de 05 de Novembro de 2009; 2.257, de 24 de Março de 2010. Revogada pela Lei nº 4.820, de 23 de Julho de 2026."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/1115"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/388"

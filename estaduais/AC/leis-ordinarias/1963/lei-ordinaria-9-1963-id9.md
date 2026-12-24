@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "9"
 data: 1963-12-05
 ementa: "“DISPÕE SOBRE O CÓDIGO TRIBUTÁRIO DO ESTADO DO ACRE.”"
+situacao: "Revogada pela Lei nº 94, de 13 de Dezembro de 1966."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/613"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/9"

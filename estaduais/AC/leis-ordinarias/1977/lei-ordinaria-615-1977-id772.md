@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "615"
 data: 1977-06-10
 ementa: "“AUTORIZA O PODER EXECUTIVO A CONSTITUIR A FUNDAÇÃO INSTITUTO DE DESENVOLVIMENTO DE RECURSOS HUMANOS.”"
+situacao: "Revogada pela Lei nº 667, de 23 de Maio de 1979. Revogada pela Lei nº 826, de 09 de Julho de 1985."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/3606"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/772"

@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "531"
 data: 1974-05-24
 ementa: "“FIXA O EFETIVO DA POLÍCIA MILITAR DO ACRE E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Modificada pela Lei nº 681, de 26 de Setembro de 1979. Revogada pela Lei Complementar nº 182, de 31 de Março de 2008."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/3314"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1561"

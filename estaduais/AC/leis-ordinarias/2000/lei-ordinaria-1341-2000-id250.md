@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1341"
 data: 2000-07-19
 ementa: "“CRIA O SISTEMA DE DEFESA DO CONSUMIDOR DO ESTADO DO ACRE – SIDCEAC; INSTITUI O DEPARTAMENTO ESTADUAL DE PROTEÇÃO E DEFESA DO CONSUMIDOR – PROCON; O CONSELHO ESTADUAL DE DEFESA DO CONSUMIDOR – CONDECON; INSTITUI O FUNDO ESTADUAL DE DEFESA DOS DIREITOS DIFUSOS – FEDDD E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Modificada pelas Leis nº 1.532, de 22 de Janeiro de 2004; 2.297, de 30 de Julho de 2010; 2.304, de 25 de Agosto de 2010; 3.480, de 24 de Maio de 2019 e Leis Complementares nº 171, de 31 de Agosto de 2007; 191, de 31 de Dezembro de 2008; 455, de 27 de Dezembro de 2023."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/1759"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/250"

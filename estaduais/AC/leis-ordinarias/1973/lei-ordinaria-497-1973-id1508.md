@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "497"
 data: 1973-06-01
 ementa: "“AUTORIZA O PODER EXECUTIVO A DOAR TERRENO URBANO AO INSTITUTO NACIONAL DE PREVIDÊNCIA SOCIAL, E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Modificada pela Lei nº 539, de 30 de Setembro de 1974."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/2994"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1508"

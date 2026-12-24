@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1697"
 data: 2006-01-16
 ementa: "“AUTORIZA O PODER EXECUTIVO A ALIENAR E CEDER OS IMÓVEIS ADQUIRIDOS PELO ESTADO DO ACRE DO BANCO DO ESTADO DO ACRE S/A - BANACRE.”"
+situacao: "Modificada pelas Leis nº 1.784, de 03 de Julho de 2006; 2.708, de 05 de Julho de 2013; 3.350, de 18 de Dezembro de 2017; 4.291, de 27 de Dezembro de 2023."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/1736"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1896"

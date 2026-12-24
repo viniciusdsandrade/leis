@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1373"
 data: 2001-03-02
 ementa: "“CRIA O INSTITUTO DE TERRAS DO ACRE – ITERACRE E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Modificada pelas Leis nº 1.507, de 28 de Agosto de 2003; 1.960, de 04 de Dezembro de 2007; 2.695, de 17 de Janeiro de 2013; 3.278, de 20 de Julho de 2017 e Leis Complementares nº 151, de 06 de Outubro de 2005; 428, de 16 de Fevereiro de 2023."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/1790"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/175"

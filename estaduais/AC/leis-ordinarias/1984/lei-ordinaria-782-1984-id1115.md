@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "782"
 data: 1984-03-29
 ementa: "“REAJUSTA OS VALORES DOS VENCIMENTOS, SALÁRIOS E SOLDOS DO FUNCIONALISMO PÚBLICO ESTADUAL.”"
+situacao: "Modificada pela Lei nº 794, de 31 de Agosto de 1984."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/1184"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1115"

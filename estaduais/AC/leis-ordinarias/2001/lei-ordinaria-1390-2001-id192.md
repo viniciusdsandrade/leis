@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1390"
 data: 2001-05-30
 ementa: "“DISPÕE SOBRE A ISENÇÃO DE PAGAMENTO DE TAXAS PARA A EXPEDIÇÃO DA SEGUNDA VIA DE DOCUMENTOS PARA PESSOAS DESEMPREGADAS E DIMINUIÇÃO DE TAXAS PARA AUTÔNOMOS E ESTUDANTES E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Revogada pela Lei Complementar nº 376, de 31 de Dezembro de 2020."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/1807"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/192"

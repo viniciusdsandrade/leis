@@ -5,6 +5,9 @@ tipo: "Lei Complementar"
 numero: "56"
 data: 1997-07-10
 ementa: "“REAJUSTA E DISCIPLINA A APLICABILIDADE DA LEI COMPLEMENTAR N. 7/82, NO QUE SE REFERE AS TAXAS DE EXPEDIENTE E SEGURANÇA PÚBLICA.”"
+situacao: "Modificada pelas Leis Complementares nº 64, de 19 de Janeiro de 1999; 101, de 20 de Dezembro de 2001; 292, de 30 de Dezembro de 2014; 343, de 18 de Dezembro de 2017. Revogada pela Lei Complementar nº 376, de 31 de Dezembro de 2020."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/193"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1776"

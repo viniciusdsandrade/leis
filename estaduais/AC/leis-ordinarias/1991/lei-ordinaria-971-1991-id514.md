@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "971"
 data: 1991-01-04
 ementa: "\"DISPÕE SOBRE ALTERAÇÃO DA LEI N. 918, DE 14 DE SETEMBRO DE 1986 E DÁ OUTRAS PROVIDÊNCIAS.\""
+situacao: "Modificada pela Lei nº 1.384, de 24 de Maio de 2001. Revogada pela Lei nº 1.394, de 28 de Junho de 2001."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/2445"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/514"

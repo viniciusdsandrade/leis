@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1416"
 data: 2001-10-24
 ementa: "“INSTITUI O PLANO DE CARGOS, CARREIRA E REMUNERAÇÃO DOS SERVIDORES DA FUNDAÇÃO DE DESENVOLVIMENTO DE RECURSOS HUMANOS, DA CULTURA E DO DESPORTO DO ESTADO DO ACRE – F.D.R.H.C.D.”"
+situacao: "Modificada pelas Leis nº 2.000, de 25 de Março de 2008; 2.147, de 04 de Setembro de 2009 e Leis Complementares nº 99, de 17 de Dezembro de 2001; 118, de 09 de Julho de 2003. Revogada pela Lei nº 2.269, de 31 de Março de 2010."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/1833"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/218"

@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1034"
 data: 1992-04-28
 ementa: "\"CRIA O MUNICÍPIO DE JORDÃO, DESMEMBRADO DO MUNICÍPIO DE TARAUACÁ E FIXA SEUS LIMITES.\""
+situacao: "Modificada pelas Leis nº 1.069, de 09 de Dezembro de 1992; 1.541, de 29 de Janeiro de 2004; 1.586, de 04 de Agosto de 2004."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/2680"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/470"

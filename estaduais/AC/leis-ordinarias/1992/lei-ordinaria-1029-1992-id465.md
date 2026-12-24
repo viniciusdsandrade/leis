@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1029"
 data: 1992-04-28
 ementa: "\"CRIA O MUNICÍPIO DE MARECHAL THAUMATURGO, DESMEMBRADO DO MUNICÍPIO DE CRUZEIRO DO SUL E FIXA SEUS LIMITES.\""
+situacao: "Modificada pelas Leis nº 1.064, de 09 de Dezembro de 1992; 1.540, de 29 de Janeiro de 2004; 1.571, de 23 de Julho de 2004."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/2672"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/465"

@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "435"
 data: 1971-02-24
 ementa: "“AUTORIZA O PODER EXECUTIVO A ALTERAR O ORÇAMENTO DA SECRETARIA DE AGRICULTURA, INDÚSTRIA E COMÉRCIO.”"
+situacao: "Revogada pela Lei nº 436, de 18 de Maio de 1971."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/1969"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1434"

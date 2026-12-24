@@ -5,6 +5,9 @@ tipo: "Lei Complementar"
 numero: "70"
 data: 1999-07-05
 ementa: "“DISPÕE SOBRE A ESTRUTURA ORGANIZACIONAL BÁSICA, OS CARGOS EM COMISSÃO E FUNÇÕES GRATIFICADAS DO INSTITUTO DE MEIO AMBIENTE DO ACRE, FIXA-LHE A REMUNERAÇÃO CORRESPONDENTE E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Revogada pela Lei Complementar nº 116, de 07 de Julho de 2003."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/341"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1788"

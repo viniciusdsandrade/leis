@@ -5,6 +5,9 @@ tipo: "Lei Complementar"
 numero: "15"
 data: 1987-12-10
 ementa: "“DISPÕE SOBRE A ORGANIZAÇÃO BÁSICA DA POLÍCIA MILITAR DO ESTADO DO ACRE E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Revogada pela Lei nº 2.001, de 31 de Março de 2008."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/35"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1753"

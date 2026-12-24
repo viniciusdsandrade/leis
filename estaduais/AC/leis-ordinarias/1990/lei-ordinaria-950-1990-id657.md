@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "950"
 data: 1990-07-02
 ementa: "“ORGANIZA A ADMINISTRAÇÃO PÚBLICA ESTADUAL, REESTRUTURA PARCIAL O PODER EXECUTIVO E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Modificada pelas Leis nº 1.003, de 01 de Novembro de 1991; 1.010, de 11 de Dezembro de 1991; 1.048, de 07 de Julho de 1992; 1.049, de 07 de Julho de 1992; 1.050, de 10 de Julho de 1992; 1.055, de 01 de Dezembro de 1992 e Lei Complementar nº 32, de 17 de Julho de 1991. Revogada pela Lei Complementar nº 40, de 29 de Dezembro de 1993."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/1673"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/657"

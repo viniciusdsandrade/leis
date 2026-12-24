@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "854"
 data: 1986-10-24
 ementa: "“DÁ NOVA REDAÇÃO A LEI N. 793, DE 18 DE JULHO DE 1984.”"
+situacao: "Revogada pela Lei nº 1.362, de 29 de Dezembro de 2000."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/1373"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1106"

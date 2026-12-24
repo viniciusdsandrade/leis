@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1634"
 data: 2005-03-18
 ementa: "“INSTITUI A GRATIFICAÇÃO POR RISCO DE VIDA AOS INTEGRANTES DE NÍVEL MÉDIO DA CARREIRA POLICIAL CIVIL DO ESTADO DO ACRE.”"
+situacao: "Modificada pela Lei nº 1.639, de 08 de Abril de 2005. Revogada pela Lei nº 2.250, de 21 de Dezembro de 2009."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/1635"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1643"

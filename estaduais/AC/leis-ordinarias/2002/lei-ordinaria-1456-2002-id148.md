@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1456"
 data: 2002-03-07
 ementa: "“TORNA OBRIGATÓRIA A APRESENTAÇÃO DE QUITAÇÃO DE CONTRIBUIÇÃO SINDICAL NAS LICITAÇÕES DE INICIATIVA DO GOVERNO DO ESTADO DO ACRE.”"
+situacao: "Revogada pela Lei nº 2.849, de 14 de Janeiro de 2014."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/3840"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/148"

@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "711"
 data: 1980-10-02
 ementa: "“ELEVA O VALOR DO SALÁRIO-FAMÍLIA DOS SERVIDORES DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DO ACRE E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Modificada pela Lei nº 739, de 20 de Novembro de 1981."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/545"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1151"

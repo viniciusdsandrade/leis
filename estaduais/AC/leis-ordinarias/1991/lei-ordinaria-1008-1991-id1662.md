@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1008"
 data: 1991-12-05
 ementa: "\"ALTERA E DÁ NOVA REDAÇÃO AO § 2º DO ART. 21 DA LEI N. 526, DE 23 DE ABRIL DE 1974.\""
+situacao: "Revogada pela Lei nº 1.236, de 12 de Agosto de 1997."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/2602"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1662"

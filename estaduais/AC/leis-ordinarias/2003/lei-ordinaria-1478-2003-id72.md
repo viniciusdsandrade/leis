@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1478"
 data: 2003-01-15
 ementa: "“CRIA O INSTITUTO DE DEFESA AGROPECUÁRIA E FLORESTAL DO ESTADO DO ACRE – IDAF/AC E DEFINE SUA COMPETÊNCIA E ORGANIZAÇÃO BÁSICA.”"
+situacao: "Modificada pelas Leis nº 1.962, de 04 de Dezembro de 2007; 4.548, de 24 de Março de 2025."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/3784"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/72"

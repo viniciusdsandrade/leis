@@ -5,6 +5,9 @@ tipo: "Lei Complementar"
 numero: "76"
 data: 1999-07-07
 ementa: "“DISPÕE SOBRE A ESTRUTURA BÁSICA E DESDOBRAMENTO ORGANIZACIONAL DO DEPARTAMENTO DE ESTRADAS DE RODAGEM DO ACRE - DERACRE, FIXA REMUNERAÇÃO E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Revogada pela Lei Complementar nº 170, de 31 de Julho de 2007."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/492"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1794"

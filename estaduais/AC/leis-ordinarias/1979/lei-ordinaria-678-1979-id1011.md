@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "678"
 data: 1979-09-10
 ementa: "“AUTORIZA O PODER EXECUTIVO A DOAR À COMPANHIA DE HABITAÇÃO DO ACRE - COHAB/ACRE OS IMÓVEIS QUE ESPECIFICA.”"
+situacao: "Modificada pela Lei nº 706, de 03 de Julho de 1980."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/3669"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1011"

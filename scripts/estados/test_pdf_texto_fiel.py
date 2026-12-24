@@ -8,6 +8,20 @@ from pdf_texto_fiel import (
 )
 
 
+def extrator(inventario, imagens):
+    """(substituto do subprocess.run em que o pdfimages extrai a página pedida, lista das páginas pedidas)."""
+    pedidas, paginas = [], [linha.split()[0] for linha in inventario.decode().splitlines()[2:]]
+
+    def executar(argumentos, **kwargs):
+        if argumentos[1] == '-png':
+            pagina = argumentos[argumentos.index('-f') + 1]
+            pedidas.append(int(pagina))
+            for n, imagem in enumerate(im for im, p in zip(imagens, paginas) if p == pagina):
+                Path(f'{argumentos[-1]}-{n:03}.png').write_bytes(imagem)
+        return SimpleNamespace(returncode=0, stdout=inventario, stderr=b'')
+    return executar, pedidas
+
+
 class CamadaTextualFiel(unittest.TestCase):
     def test_preserva_valores_e_repeticoes(self):
         original = 'Art. 1º Tabela\n  Índice  Valor\n  0       001\n0\n123\nCabeçalho repetido\n\fCabeçalho repetido\n0\n'
@@ -41,28 +55,25 @@ class CamadaTextualFiel(unittest.TestCase):
     def test_imagens_alem_das_conhecidas(self):
         inventario = b'header\n---\n1 0 image 46 64 index 1 4 image no 1 0 71 71 5B 9%\n2 1 image 300 200 rgb 3 8 jpeg no 2 0 71 71 5B 9%\n'
 
-        def executar(argumentos, **kwargs):
-            if argumentos[1] == '-png':
-                Path(argumentos[-1] + '-000.png').write_bytes(b'brasao')
-                Path(argumentos[-1] + '-001.png').write_bytes(b'mapa')
-            return SimpleNamespace(returncode=0, stdout=inventario, stderr=b'')
-
+        executar, _ = extrator(inventario, (b'brasao', b'mapa'))
         with patch('pdf_texto_fiel.subprocess.run', side_effect=executar):
             self.assertEqual(imagens_alem_de(b'%PDF', {hashlib.sha256(b'brasao').hexdigest()}), [(2, '300x200')])
         with patch('pdf_texto_fiel.subprocess.run', return_value=SimpleNamespace(returncode=0, stdout=inventario, stderr=b'')):
             with self.assertRaisesRegex(ValueError, 'inconclusivo'):  # nenhuma imagem extraída
                 imagens_alem_de(b'%PDF', set())
 
+    def test_imagem_repetida_so_e_lida_uma_vez(self):
+        inventario = b'header\n---\n' + b''.join(b'%d %d image 46 64 rgb 3 8 jpeg no %d 0 71 71 5B 9%%\n' % (p, p, 9 if p == 40 else 7) for p in range(1, 60))
+        executar, pedidas = extrator(inventario, [b'mapa' if p == 40 else b'brasao' for p in range(1, 60)])
+        with patch('pdf_texto_fiel.subprocess.run', side_effect=executar):
+            self.assertEqual(imagens_alem_de(b'%PDF', {hashlib.sha256(b'brasao').hexdigest()}), [(40, '46x64')])
+        self.assertEqual(pedidas, [1, 40])
+
     def test_mascara_da_imagem_nao_conta_duas_vezes(self):
         inventario = (b'header\n---\n1 0 image 300 200 rgb 3 8 jpeg no 1 0 71 71 5B 9%\n1 1 smask 300 200 gray 1 8 image no 1 0 71 71 5B 9%\n'
                       b'2 2 image 46 64 rgb 3 8 jpeg no 2 0 71 71 5B 9%\n2 3 smask 46 64 gray 1 8 image no 2 0 71 71 5B 9%\n')
 
-        def executar(argumentos, **kwargs):
-            if argumentos[1] == '-png':
-                for n, imagem in enumerate((b'mapa', b'recorte', b'fundo', b'desenho')):
-                    Path(f'{argumentos[-1]}-{n:03}.png').write_bytes(imagem)
-            return SimpleNamespace(returncode=0, stdout=inventario, stderr=b'')
-
+        executar, _ = extrator(inventario, (b'mapa', b'recorte', b'fundo', b'desenho'))
         with patch('pdf_texto_fiel.subprocess.run', side_effect=executar):  # a máscara nova de uma imagem conhecida conta
             self.assertEqual(imagens_alem_de(b'%PDF', {hashlib.sha256(b'fundo').hexdigest()}), [(1, '300x200'), (2, '46x64')])
 

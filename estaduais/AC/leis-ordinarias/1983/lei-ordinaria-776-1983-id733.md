@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "776"
 data: 1983-11-28
 ementa: "“ALTERA E DÁ NOVA REDAÇÃO AOS ARTS. 19, 22, 24, 25 E 92 DA LEI N. 526, DE 23 ABRIL DE 1974 E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Revogada pela Lei nº 1.236, de 12 de Agosto de 1997."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/1190"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/733"

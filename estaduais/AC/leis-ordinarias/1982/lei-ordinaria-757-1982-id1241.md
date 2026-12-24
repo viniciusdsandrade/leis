@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "757"
 data: 1982-09-23
 ementa: "“DISPÕE SOBRE CONTAGEM DE TEMPO DE SERVIÇO DOS MAGISTRADOS.”"
+situacao: "Revogada pela Lei Complementar nº 47, de 22 de Novembro de 1995."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/3740"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1241"

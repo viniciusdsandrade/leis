@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "953"
 data: 1990-11-07
 ementa: "“DISPÕE SOBRE A CONCESSÃO DA GRATIFICAÇÃO CORRESPONDENTE À SEXTA PARTE DOS VENCIMENTOS AOS SERVIDORES DA ADMINISTRAÇÃO DIRETA ESTADUAL.”"
+situacao: "Revogada pela Lei Complementar nº 39, de 29 de Dezembro de 1993."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/1680"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/659"

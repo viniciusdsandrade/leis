@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "431"
 data: 1971-02-24
 ementa: "“REAJUSTA OS VENCIMENTOS DOS SERVIDORES DO PODER EXECUTIVO E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Revogada pela Lei nº 450, de 17 de Setembro de 1971."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/1962"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1430"

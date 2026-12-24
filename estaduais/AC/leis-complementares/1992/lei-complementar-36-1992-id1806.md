@@ -5,6 +5,9 @@ tipo: "Lei Complementar"
 numero: "36"
 data: 1992-07-07
 ementa: "“ALTERA OS ARTS. 62 E 251 DA LEI ORGANIZAÇÃO E DIVISÃO JUDICIÁRIAS DO ESTADO DO ACRE (LEI COMPLEMENTAR N. 3, DE 12 DE JANEIRO DE L981) E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Revogada pela Lei Complementar nº 47, de 22 de Novembro de 1995."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/107"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1806"

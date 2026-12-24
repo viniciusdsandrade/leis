@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1439"
 data: 2002-03-04
 ementa: "“INSTITUI O PROGRAMA ESTADUAL DE COMBATE À VIOLÊNCIA INTRAFAMILIAR.”"
+situacao: "Modificada pela Lei nº 1.467, de 12 de Julho de 2002."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/3801"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/131"

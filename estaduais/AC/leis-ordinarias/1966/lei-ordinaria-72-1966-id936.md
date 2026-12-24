@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "72"
 data: 1966-09-30
 ementa: "“DISPENSA DE MULTAS TRIBUTÁRIAS O ESTADO.”"
+situacao: "Modificada pelas Leis nº 88, de 07 de Dezembro de 1966; 104, de 26 de Maio de 1967."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/728"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/936"

@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "982"
 data: 1991-07-04
 ementa: "\"ASSEGURA DIREITO ÀS SERVIDORAS PÚBLICAS, MÃES DE EXCEPCIONAIS.\""
+situacao: "Modificada pela Lei nº 1.442, de 04 de Março de 2002. Revogada pela Lei nº 3.351, de 18 de Dezembro de 2017."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/2457"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/525"

@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1201"
 data: 1996-07-23
 ementa: "“REGULAMENTA O INCISO VII DO ART. 190 DA CONSTITUIÇÃO DO ESTADO DO ACRE E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Modificada pelas Leis nº 1.214, de 26 de Novembro de 1996; 1.488, de 24 de Janeiro de 2003. Revogada pela Lei nº 1.513, de 11 de Novembro de 2003. Revogada pela Lei nº 3.141, de 22 de Julho de 2016."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/3277"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/348"

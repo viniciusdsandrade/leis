@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1686"
 data: 2005-10-14
 ementa: "“INSTITUI O AUXÍLIO SAÚDE NO ÂMBITO DO TRIBUNAL DE CONTAS DO ESTADO DO ACRE - TCE E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Revogada pela Lei nº 1.781, de 03 de Julho de 2006."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/1724"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1874"

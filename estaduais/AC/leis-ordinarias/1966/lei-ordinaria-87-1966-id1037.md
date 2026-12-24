@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "87"
 data: 1966-12-05
 ementa: "“DISPÕE SOBRE A AUDITORIA DE CONTAS E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Revogada pela Lei Complementar nº 11, de 10 de Dezembro de 1986."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/743"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1037"

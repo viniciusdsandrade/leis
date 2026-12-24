@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1549"
 data: 2004-01-29
 ementa: "“ALTERA A LEI N. 1.033, DE 28 DE ABRIL DE 1992, QUE CRIOU O MUNICÍPIO DE PORTO WALTER.”"
+situacao: "Revogada pela Lei nº 1.585, de 04 de Agosto de 2004."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/1098"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/40"

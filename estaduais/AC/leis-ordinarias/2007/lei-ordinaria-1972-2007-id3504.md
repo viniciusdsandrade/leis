@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1972"
 data: 2007-12-27
 ementa: "\"DISPÕE SOBRE O PLANO PLURIANUAL PARA O QUADRIÊNIO DE 2008 - 2011.\""
+situacao: "Revogada pela Lei nº 2.524, de 20 de Dezembro de 2011."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/3484"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/3504"

@@ -5,6 +5,9 @@ tipo: "Lei Complementar"
 numero: "164"
 data: 2006-07-03
 ementa: "\"DISPÕE SOBRE O ESTATUTO DOS MILITARES DO ESTADO DO ACRE E DÁ OUTRAS PROVIDÊNCIAS.\""
+situacao: "Modificada pelas Leis Complementares nº 179, de 04 de Dezembro de 2007; 182, de 31 de Março de 2008; 188, de 03 de Setembro de 2008; 197, de 23 de Julho de 2009; 201, de 04 de Setembro de 2009; 206, de 14 de Janeiro de 2010; 209, de 31 de Março de 2010; 237, de 26 de Dezembro de 2011; 262, de 10 de Maio de 2013; 280, de 14 de Janeiro de 2014; 290, de 28 de Julho de 2014; 313, de 29 de Dezembro de 2015; 324, de 26 de Dezembro de 2016; 331, de 06 de Março de 2017; 349, de 26 de Julho de 2018; 363, de 29 de Novembro de 2019; 394, de 15 de Fevereiro de 2022; 397, de 01 de Abril de 2022; 407, de 07 de Abril de 2022."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/3855"
 observacao_fonte: "A fonte não dá a data certa; o texto do ato, conferido com as normas vizinhas e as que o citam, dá 2006-07-03."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E"

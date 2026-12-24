@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "398"
 data: 1970-12-02
 ementa: "“ABRE CRÉDITOS ADICIONAIS NAS SECRETARIAS PARA ASSUNTOS DE GABINETE E OBRAS E SERVIÇOS PÚBLICOS.”"
+situacao: "Modificada pela Lei nº 411, de 16 de Dezembro de 1970."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/1617"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1397"

@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1025"
 data: 1992-04-28
 ementa: "\"CRIA O MUNICÍPIO DE ACRELÂNDIA, DESMEMBRADO DOS MUNICÍPIOS DE PLÁCIDO DE CASTRO E SENADOR GUIOMARD, E FIXA SEUS LIMITES.\""
+situacao: "Modificada pelas Leis nº 1.060, de 09 de Dezembro de 1992; 1.536, de 27 de Janeiro de 2004; 1.580, de 04 de Agosto de 2004."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/2667"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/461"

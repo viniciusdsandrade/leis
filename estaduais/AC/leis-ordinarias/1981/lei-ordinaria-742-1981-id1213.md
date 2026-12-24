@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "742"
 data: 1981-12-07
 ementa: "“ALTERA E DÁ NOVA REDAÇÃO AOS ARTIGOS QUE ESPECIFICA E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Revogada pela Lei nº 1.236, de 12 de Agosto de 1997."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/591"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1213"

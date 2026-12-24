@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1206"
 data: 1996-09-19
 ementa: "“CONCEDE ANTECIPAÇÃO, A TÍTULO DE ABONO SALARIAL, PARA OS SERVIDORES PÚBLICOS DA SECRETARIA DE ESTADO DE EDUCAÇÃO, E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Revogada pela Lei nº 1.210, de 29 de Outubro de 1996."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/3282"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/353"

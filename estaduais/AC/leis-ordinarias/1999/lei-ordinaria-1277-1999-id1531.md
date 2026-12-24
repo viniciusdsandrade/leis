@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1277"
 data: 1999-01-13
 ementa: "“DISPÕE SOBRE CONCESSÃO DE SUBVENÇÃO ECONÔMICA AOS PRODUTORES DE BORRACHA NATURAL BRUTA DO ESTADO DO ACRE E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Modificada pelas Leis nº 1.427, de 27 de Dezembro de 2001; 2.027, de 04 de Novembro de 2008."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/871"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1531"
