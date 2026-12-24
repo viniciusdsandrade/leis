@@ -10,11 +10,9 @@ uf: "BA"
 codigo_ibge: "2927408"
 revogada: null
 versao_texto: "publicação original no Diário Oficial do Município (CMS/Dioly)"
-extrator: "dioly-raw-v2"
-sha256_classificador: "21dff5e46a840bc9d87c9c81a0e8753e03ca0a7e50c98a0393dc479b5644c163"
-sha256_extrator_geometria: "3d954c48700d49328c6d71f3d841cfc40394642e81e338c23d7c27cae175dcd5"
-sha256_pdf: "8c89b35334df5aa4f9764bfe6f250f489ca2778c695869b26971b33925941358"
-sha256_texto: "146189a632e5753cb41527572288e4cca59439c509046d93e9e5d48ab1c6a51d"
+extrator: "dom-salvador-v1"
+sha256_pdf: "834af2357dbc1fed44a2739949170d65ff2fca865cdd7fed6a8cfb0535597fa2"
+sha256_texto: "c3a20d7ee859eb98180ea4ca35513461924bf9fad7ad490e819eb324f9386f08"
 publicacao: "DOM nº 5675 de 17/08/2012"
 data_publicacao: 2012-08-17
 codigo_identificador: "DOM-5675-LO-8311"
@@ -25,8 +23,28 @@ baixado_em: 2026-10-28
 
 # Lei nº 8311, de 16 de agosto de 2012
 
-LEI Nº 8.311/2012 Renova o reconhecimento de Utilidade Pública Municipal do Centro de Educação Infantil Período Integral Daiane Silva. O PREFEITO MUNICIPAL DO SALVADOR, CAPITAL DO ESTADO DA BAHIA, Faço saber que Câmara Municipal decreta e eu sanciono a seguinte Lei:
+LEI Nº 8.311/2012
+
+Renova o reconhecimento de Utilidade Pública Municipal do Centro de Educação Infantil Período Integral Daiane Silva.
+
+O PREFEITO MUNICIPAL DO SALVADOR, CAPITAL DO ESTADO DA BAHIA,
+
+Faço saber que Câmara Municipal decreta e eu sanciono a seguinte Lei:
 
 **Art. 1º** Fica renovado o reconhecimento de Utilidade Pública Municipal do Centro de Educação Infantil Período Integral Daiane Silva, conforme disposto na Lei nº 5.391/98, alterada pela Lei nº 6.246/2002.
 
-**Art. 2º** Esta Lei entra em vigor na data de sua publicação. GABINETE DO PREFEITO MUNICIPAL DO SALVADOR, em 16 de agosto de 2012 . JOÃO HENRIQUE Prefeito GERALDO DIAS ABBEHUSEN Chefe da Casa Civil OSCIMAR ALVES TORRES Secretário Municipal de Planejamento, Tecnologia e Gestão
+**Art. 2º** Esta Lei entra em vigor na data de sua publicação.
+
+GABINETE DO PREFEITO MUNICIPAL DO SALVADOR, em 16 de agosto de 2012.
+
+JOÃO HENRIQUE
+
+Prefeito
+
+GERALDO DIAS ABBEHUSEN
+
+Chefe da Casa Civil
+
+OSCIMAR ALVES TORRES
+
+Secretário Municipal de Planejamento, Tecnologia e Gestão

@@ -10,11 +10,9 @@ uf: "BA"
 codigo_ibge: "2927408"
 revogada: null
 versao_texto: "publicação original no Diário Oficial do Município (CMS/Dioly)"
-extrator: "dioly-raw-v2"
-sha256_classificador: "21dff5e46a840bc9d87c9c81a0e8753e03ca0a7e50c98a0393dc479b5644c163"
-sha256_extrator_geometria: "3d954c48700d49328c6d71f3d841cfc40394642e81e338c23d7c27cae175dcd5"
-sha256_pdf: "88269ce56457f9aa1d345eb92ce895937eadb73c0480299aa88a6fca6bcce88c"
-sha256_texto: "155f005d05d63d029cddd53b4b702b76bf9892380de3147422206a3c8f3714dc"
+extrator: "dom-salvador-v1"
+sha256_pdf: "2e91ac08b0edae41f08b93be6d078d9c2fd918ea7c9857a216be4615f0dbc086"
+sha256_texto: "418ee70009cb871ec3e1f95508096824ec640cb2e365f81d3dd0ca44799accb9"
 publicacao: "DOM nº 5667 de 07/08/2012"
 data_publicacao: 2012-08-07
 codigo_identificador: "DOM-5667-LO-8299"
@@ -25,7 +23,13 @@ baixado_em: 2026-10-28
 
 # Lei nº 8299, de 6 de agosto de 2012
 
-LEI Nº 8.299/2012 Dispõe sobre a obrigatoriedade de estacionamentos divulgarem a Apólice de Seguro para garantia dos usuários, e dá outras providências. O PREFEITO MUNICIPAL DO SALVADOR, CAPITAL DO ESTADO DA BAHIA, Faço saber que a Câmara Municipal decreta e eu sanciono a seguinte Lei:
+LEI Nº 8.299/2012
+
+Dispõe sobre a obrigatoriedade de estacionamentos divulgarem a Apólice de Seguro para garantia dos usuários, e dá outras providências.
+
+O PREFEITO MUNICIPAL DO SALVADOR, CAPITAL DO ESTADO DA BAHIA,
+
+Faço saber que a Câmara Municipal decreta e eu sanciono a seguinte Lei:
 
 **Art. 1º** Todos os estacionamentos de veículos automotores ficam obrigados a informar ao usuário o número da apólice de seguro, o nome da seguradora, a data do término da cobertura do seguro e os riscos compreendidos.
 
@@ -41,4 +45,18 @@ LEI Nº 8.299/2012 Dispõe sobre a obrigatoriedade de estacionamentos divulgarem
 
 **Art. 6º** Os estabelecimentos têm prazo de 30 (trinta) dias, a contar de sua regulamentação, para adaptarem-se ao fiel cumprimento desta Lei.
 
-**Art. 7º** Esta Lei entra em vigor na data de sua publicação. GABINETE DO PREFEITO MUNICIPAL DO SALVADOR, em 06 de agosto de 2012 . JOÃO HENRIQUE Prefeito GERALDO DIAS ABBEHUSEN Chefe da Casa Civil JOSÉ LUIZ SANTOS COSTA Secretário Municipal dos Transportes Urbanos e Infraestrutura, em exercício
+**Art. 7º** Esta Lei entra em vigor na data de sua publicação.
+
+GABINETE DO PREFEITO MUNICIPAL DO SALVADOR, em 06 de agosto de 2012.
+
+JOÃO HENRIQUE
+
+Prefeito
+
+GERALDO DIAS ABBEHUSEN
+
+Chefe da Casa Civil
+
+JOSÉ LUIZ SANTOS COSTA
+
+Secretário Municipal dos Transportes Urbanos e Infraestrutura, em exercício

@@ -1029,11 +1029,14 @@ CONSULTAS_DEC = (
 EPIGRAFE_DEC = re.compile(
     r"^[ \t]*DECRETO[ \t]+N[ \t]*[ºoO°]?[ \t]*\.?[ \t]*(?P<num>\d{1,2}\.\d{3}|\d{1,5})[ \t]*"
     r"(?:/[ \t]*(?P<ano>\d{4})(?:[ \t]*,?[ \t]*(?:DE|de)[ \t]+\d{1,2}/\d{1,2}/\d{4})?"
-    r"|,?[ \t]+(?:DE|de)[ \t]+\d{1,2}[º°]?[ \t]+(?:DE|de)[ \t]+[A-Za-zÇç]+[ \t]+(?:DE|de)[ \t]+(?P<ano2>\d{4}))"
+    # "de13 de agosto de 2012", "de 09 de julhode 2012", "de 29 de maio 2012"
+    r"|,?[ \t]+(?:DE|de)[ \t]*\d{1,2}[º°]?[ \t]*(?:DE|de)[ \t]+[A-Za-zÇç]+[ \t]*(?:(?:DE|de)[ \t]+)?(?P<ano2>\d{4}))"
     r"[ \t.]*$", re.M)
-DECRETA = re.compile(r"\bDECRETA\s*:", re.I)
+DECRETA = re.compile(r"\bD\s?E\s?C\s?R\s?E\s?T\s?A\s*:", re.I)
+# o caput do decreto de crédito é "Artigo 1º-"; no meio da linha, "o artigo 1º do Decreto" é citação
+ARTIGO_DEC = re.compile(r"^\W{0,3}Art(?:igo)?\.?\s*1\s?[º°o]?\b", re.I | re.M)
 PREFEITO_DEC = re.compile(r"O\s+PREFEITO\s+(?:MUNICIPAL\s+)?D[OA]\s+MUNIC[IÍ]PIO|PREFEIT[OA]\s+(?:MUNICIPAL\s+)?"
-                          r"(?:EM\s+EXERC[IÍ]CIO\s+)?D[OA]\s+(?:(?:MUNIC[IÍ]PIO|CIDADE)\s+D[OE]\s+)?SALVADOR", re.I)
+                          r"(?:EM\s+EXERC[IÍ]CIO\s+)?D[OAE]\s+(?:(?:MUNIC[IÍ]PIO|CIDADE)\s+D[OE]\s+)?SALVADOR", re.I)
 # Cabeçalho de página do DOM que pdftotext intercala no meio do ato ("SÁBADO A SEGUNDA-FEIRA",
 # "24 A 26 DE JANEIRO DE 2026", "DIÁRIO OFICIAL DO SALVADOR-BAHIA").
 _DIA_DOM = r"(?:SEGUNDA|TER[ÇC]A|QUARTA|QUINTA|SEXTA|S[ÁA]BADO|DOMINGO)(?:-FEIRA)?"
@@ -1119,11 +1122,9 @@ def eh_dec_sancionado(bloco):
     linhas = [ln for ln in bloco.splitlines() if ln.strip()]
     if not linhas or not EPIGRAFE_DEC.match(linhas[0]):
         return False
-    art = ARTIGO.search(bloco)
-    if not art:
-        return False
-    antes = bloco[:art.start()]
-    if not DECRETA.search(antes) or not PREFEITO_DEC.search(antes):
+    decreta = DECRETA.search(bloco)
+    art = decreta and (ARTIGO_DEC.search(bloco, decreta.end()) or ARTIGO.search(bloco, decreta.end()))
+    if not art or not PREFEITO_DEC.search(bloco[:decreta.start()]):
         return False
     gab = GABINETE_DEC.search(bloco)
     if not gab or gab.start() < art.start():
@@ -1147,7 +1148,7 @@ def blocos_dec(texto):
         bloco = marcar_ilegivel(limpar_bloco_lc(limpar_dom(recortar_dec(texto[ini:fim]))))
         if eh_dec_sancionado(bloco):
             saida.append((num, ano, bloco))
-        elif ARTIGO.search(bloco):
+        elif ARTIGO.search(bloco) or ARTIGO_DEC.search(bloco):
             descartes.append((num, ano, "sem DECRETA + Art. 1º + gabinete/Prefeito no recorte"))
     por = {}
     for num, ano, bloco in saida:

@@ -700,6 +700,501 @@
           "caracteres_no_corpo": 809681
         }
       }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2012/decretos-22887-2012-dom-5615-dec-22887.md",
+      "sha256_md": "880e9e25bd3d5c39798911e3e21114d059e56480c0385fe879b022697373bbdf",
+      "estado": "suplemento_ausente_na_transcricao",
+      "motivo": "O anexo do ato está na edição do Diário Oficial, e a leitura não o reproduz por inteiro: o arquivo avisa que ele falta.",
+      "evidencia": {
+        "fonte": "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSYVR3EM3SXPSS8C9PZFHX/pdf",
+        "sha256_fonte": "143450ecae8e35b8eecffbe0cde9b35402ca4ecdda3f13fc6f2c9a2f31d47761",
+        "regra": "o ato cita um anexo que a leitura não achou ou não fechou",
+        "detectado_por": "scripts/dom_salvador.py, 2026-12-24",
+        "trecho": {
+          "anexo_transcrito": false
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2012/decretos-22917-2012-dom-5624-dec-22917.md",
+      "sha256_md": "d2f6033ac38b510a30a84b1dfe75d094529c9c5c8e2794500740757ba75956fa",
+      "estado": "suplemento_ausente_na_transcricao",
+      "motivo": "O anexo do ato está na edição do Diário Oficial, e a leitura não o reproduz por inteiro: o arquivo avisa que ele falta.",
+      "evidencia": {
+        "fonte": "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSYVX4HYJ3AGVB9B09VG33/pdf",
+        "sha256_fonte": "66a0df45a4f41b607889e013e61e8828fc8572c451fc7d61b842777b96551f13",
+        "regra": "o ato cita um anexo que a leitura não achou ou não fechou",
+        "detectado_por": "scripts/dom_salvador.py, 2026-12-24",
+        "trecho": {
+          "anexo_transcrito": false
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2012/decretos-22939-2012-dom-5630-dec-22939.md",
+      "sha256_md": "63bff57dfbc9bff11ebc3712d8406fadf973e08f6c3a4acb47f30d73858ff36e",
+      "estado": "suplemento_ausente_na_transcricao",
+      "motivo": "O anexo do ato está na edição do Diário Oficial, e a leitura não o reproduz por inteiro: o arquivo avisa que ele falta.",
+      "evidencia": {
+        "fonte": "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSYW08QG06RA213GHHEZ2Z/pdf",
+        "sha256_fonte": "b2bd9921fdcf63de23b90237f20ea0768ec57cfbb676194c6c84528e660426c9",
+        "regra": "o ato cita um anexo que a leitura não achou ou não fechou",
+        "detectado_por": "scripts/dom_salvador.py, 2026-12-24",
+        "trecho": {
+          "anexo_transcrito": false
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2012/decretos-22940-2012-dom-5630-dec-22940.md",
+      "sha256_md": "f556be7bc4149d1b89ddabf731350d3bbd73beb8efb962263471b593e965f1c4",
+      "estado": "suplemento_ausente_na_transcricao",
+      "motivo": "O anexo do ato está na edição do Diário Oficial, e a leitura não o reproduz por inteiro: o arquivo avisa que ele falta.",
+      "evidencia": {
+        "fonte": "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSYW08QG06RA213GHHEZ2Z/pdf",
+        "sha256_fonte": "b2bd9921fdcf63de23b90237f20ea0768ec57cfbb676194c6c84528e660426c9",
+        "regra": "o ato cita um anexo que a leitura não achou ou não fechou",
+        "detectado_por": "scripts/dom_salvador.py, 2026-12-24",
+        "trecho": {
+          "anexo_transcrito": false
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2012/decretos-22941-2012-dom-5630-dec-22941.md",
+      "sha256_md": "d11b97623e7cac9810b3a77f36b0fbc0bc8463d1a2ec3494042def8042f4b7e4",
+      "estado": "suplemento_ausente_na_transcricao",
+      "motivo": "O anexo do ato está na edição do Diário Oficial, e a leitura não o reproduz por inteiro: o arquivo avisa que ele falta.",
+      "evidencia": {
+        "fonte": "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSYW08QG06RA213GHHEZ2Z/pdf",
+        "sha256_fonte": "b2bd9921fdcf63de23b90237f20ea0768ec57cfbb676194c6c84528e660426c9",
+        "regra": "o ato cita um anexo que a leitura não achou ou não fechou",
+        "detectado_por": "scripts/dom_salvador.py, 2026-12-24",
+        "trecho": {
+          "anexo_transcrito": false
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2012/decretos-22942-2012-dom-5630-dec-22942.md",
+      "sha256_md": "370901e6bab510624f2a09f71cb74b1d173ca6181247d978f8124acbd9ee6fec",
+      "estado": "suplemento_ausente_na_transcricao",
+      "motivo": "O anexo do ato está na edição do Diário Oficial, e a leitura não o reproduz por inteiro: o arquivo avisa que ele falta.",
+      "evidencia": {
+        "fonte": "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSYW08QG06RA213GHHEZ2Z/pdf",
+        "sha256_fonte": "b2bd9921fdcf63de23b90237f20ea0768ec57cfbb676194c6c84528e660426c9",
+        "regra": "o ato cita um anexo que a leitura não achou ou não fechou",
+        "detectado_por": "scripts/dom_salvador.py, 2026-12-24",
+        "trecho": {
+          "anexo_transcrito": false
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2012/decretos-22943-2012-dom-5630-dec-22943.md",
+      "sha256_md": "b5fcede4c7fb710a489049c6703100c8d230008c8b712341488802e0d4369767",
+      "estado": "suplemento_ausente_na_transcricao",
+      "motivo": "O anexo do ato está na edição do Diário Oficial, e a leitura não o reproduz por inteiro: o arquivo avisa que ele falta.",
+      "evidencia": {
+        "fonte": "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSYW08QG06RA213GHHEZ2Z/pdf",
+        "sha256_fonte": "b2bd9921fdcf63de23b90237f20ea0768ec57cfbb676194c6c84528e660426c9",
+        "regra": "o ato cita um anexo que a leitura não achou ou não fechou",
+        "detectado_por": "scripts/dom_salvador.py, 2026-12-24",
+        "trecho": {
+          "anexo_transcrito": false
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2012/decretos-22944-2012-dom-5630-dec-22944.md",
+      "sha256_md": "0120ae6a2634bfcc5a81bbdccc754795462c28dcd8ad4d105d73e34042ea200b",
+      "estado": "suplemento_ausente_na_transcricao",
+      "motivo": "O anexo do ato está na edição do Diário Oficial, e a leitura não o reproduz por inteiro: o arquivo avisa que ele falta.",
+      "evidencia": {
+        "fonte": "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSYW08QG06RA213GHHEZ2Z/pdf",
+        "sha256_fonte": "b2bd9921fdcf63de23b90237f20ea0768ec57cfbb676194c6c84528e660426c9",
+        "regra": "o ato cita um anexo que a leitura não achou ou não fechou",
+        "detectado_por": "scripts/dom_salvador.py, 2026-12-24",
+        "trecho": {
+          "anexo_transcrito": false
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2012/decretos-22960-2012-dom-5633-dec-22960.md",
+      "sha256_md": "4cddaeac1bbfce57d3e5624f6cf98df1a1005c44e56ab256dd6c7ca06f969750",
+      "estado": "suplemento_ausente_na_transcricao",
+      "motivo": "O anexo do ato está na edição do Diário Oficial, e a leitura não o reproduz por inteiro: o arquivo avisa que ele falta.",
+      "evidencia": {
+        "fonte": "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSYW1P9Y86ENP50ZWWFKZH/pdf",
+        "sha256_fonte": "cebc095546bd6494feb06f96e5319d466c824fd7dea2af352f7c71b5665b4758",
+        "regra": "o ato cita um anexo que a leitura não achou ou não fechou",
+        "detectado_por": "scripts/dom_salvador.py, 2026-12-24",
+        "trecho": {
+          "anexo_transcrito": false
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2012/decretos-23004-2012-dom-5643-dec-23004.md",
+      "sha256_md": "da023f44c67af199269fc8884d809fb3a6b1d65df23a2761abf7b9e2b96d9e86",
+      "estado": "suplemento_ausente_na_transcricao",
+      "motivo": "O anexo do ato está na edição do Diário Oficial, e a leitura não o reproduz por inteiro: o arquivo avisa que ele falta.",
+      "evidencia": {
+        "fonte": "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSYW6W0Z406E595ZCF973D/pdf",
+        "sha256_fonte": "80cd39c380bcd7f2981e311301087f246b15619cccb003082ea406b4e3811520",
+        "regra": "o ato cita um anexo que a leitura não achou ou não fechou",
+        "detectado_por": "scripts/dom_salvador.py, 2026-12-24",
+        "trecho": {
+          "anexo_transcrito": false
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2012/decretos-23194-2012-dom-5685-dec-23194.md",
+      "sha256_md": "0957303c634678a382385ef973a1a00e47d34cd555bb4321f54e1a19fdb54939",
+      "estado": "suplemento_ausente_na_transcricao",
+      "motivo": "O anexo do ato está na edição do Diário Oficial, e a leitura não o reproduz por inteiro: o arquivo avisa que ele falta.",
+      "evidencia": {
+        "fonte": "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSYWWC4GJ0TA2219RHQ7VS/pdf",
+        "sha256_fonte": "d967aff8a78de420fbe764fa7447c600e01b8cf6dcd40bdcf61b4606367824b6",
+        "regra": "o ato cita um anexo que a leitura não achou ou não fechou",
+        "detectado_por": "scripts/dom_salvador.py, 2026-12-24",
+        "trecho": {
+          "anexo_transcrito": false
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2012/decretos-23219-2012-dom-5690-dec-23219.md",
+      "sha256_md": "83c4cb938d661e69c406addfc45eb5259927a90403da333f3f8ac748f0d3fbe0",
+      "estado": "suplemento_ausente_na_transcricao",
+      "motivo": "O anexo do ato está na edição do Diário Oficial, e a leitura não o reproduz por inteiro: o arquivo avisa que ele falta.",
+      "evidencia": {
+        "fonte": "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSYWZ37CBD62MAM6XP8DAR/pdf",
+        "sha256_fonte": "70a49ba1d22cfa76e67575370fbaf02f6bf13893498b75955d5d27397d056532",
+        "regra": "o ato cita um anexo que a leitura não achou ou não fechou",
+        "detectado_por": "scripts/dom_salvador.py, 2026-12-24",
+        "trecho": {
+          "anexo_transcrito": false
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2012/decretos-23267-2012-dom-5699-dec-23267.md",
+      "sha256_md": "1b0efe4846fad6232f61804817116dcd9832981735aced93ac0556dec3e7efc7",
+      "estado": "suplemento_ausente_na_transcricao",
+      "motivo": "O anexo do ato está na edição do Diário Oficial, e a leitura não o reproduz por inteiro: o arquivo avisa que ele falta.",
+      "evidencia": {
+        "fonte": "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSYX3MJ6D9WM3G1XXEZCBW/pdf",
+        "sha256_fonte": "adc9a732bc6182e78719fda1e5e9fc1abf631dead6bf0aca230b33d4698fc153",
+        "regra": "o ato cita um anexo que a leitura não achou ou não fechou",
+        "detectado_por": "scripts/dom_salvador.py, 2026-12-24",
+        "trecho": {
+          "anexo_transcrito": false
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2012/decretos-23350-2012-dom-5715-dec-23350.md",
+      "sha256_md": "ca58bfd6f77b9ff3c0cc28ca87ff2c47b87e47e897ee0ec3788a33e819786708",
+      "estado": "suplemento_ausente_na_transcricao",
+      "motivo": "O anexo do ato está na edição do Diário Oficial, e a leitura não o reproduz por inteiro: o arquivo avisa que ele falta.",
+      "evidencia": {
+        "fonte": "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSYXCWDNJ9AQ9S40MN3NAB/pdf",
+        "sha256_fonte": "c4c5c660f6d937b4f471d0775bdb74ca1991df97cb3734c1a67cc61db339d95a",
+        "regra": "o ato cita um anexo que a leitura não achou ou não fechou",
+        "detectado_por": "scripts/dom_salvador.py, 2026-12-24",
+        "trecho": {
+          "anexo_transcrito": false
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2012/decretos-23413-2012-dom-5728-dec-23413.md",
+      "sha256_md": "8fac352b33efe40b5c974907e03348465534435d25f66d5db73bc2ce1b8e8349",
+      "estado": "suplemento_ausente_na_transcricao",
+      "motivo": "O anexo do ato está na edição do Diário Oficial, e a leitura não o reproduz por inteiro: o arquivo avisa que ele falta.",
+      "evidencia": {
+        "fonte": "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSYXND1HE1NZD7M70K7VHS/pdf",
+        "sha256_fonte": "a7f4699ee6bf05e6b38e3523c3c10aa1baa80a8fcf094d14da705c485729f627",
+        "regra": "o ato cita um anexo que a leitura não achou ou não fechou",
+        "detectado_por": "scripts/dom_salvador.py, 2026-12-24",
+        "trecho": {
+          "anexo_transcrito": false
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2012/decretos-23414-2012-dom-5728-dec-23414.md",
+      "sha256_md": "b7549ac1c1ba19f3e707503ecbb92e5c5221dd0900bcd924a7bddc5c90834459",
+      "estado": "suplemento_ausente_na_transcricao",
+      "motivo": "O anexo do ato está na edição do Diário Oficial, e a leitura não o reproduz por inteiro: o arquivo avisa que ele falta.",
+      "evidencia": {
+        "fonte": "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSYXND1HE1NZD7M70K7VHS/pdf",
+        "sha256_fonte": "a7f4699ee6bf05e6b38e3523c3c10aa1baa80a8fcf094d14da705c485729f627",
+        "regra": "o ato cita um anexo que a leitura não achou ou não fechou",
+        "detectado_por": "scripts/dom_salvador.py, 2026-12-24",
+        "trecho": {
+          "anexo_transcrito": false
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2012/decretos-23415-2012-dom-5728-dec-23415.md",
+      "sha256_md": "dfe2c126c7053b848a189a07b657b7167aed7b50f9c5f2d9fe0ae2a7cdb5dffd",
+      "estado": "suplemento_ausente_na_transcricao",
+      "motivo": "O anexo do ato está na edição do Diário Oficial, e a leitura não o reproduz por inteiro: o arquivo avisa que ele falta.",
+      "evidencia": {
+        "fonte": "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSYXND1HE1NZD7M70K7VHS/pdf",
+        "sha256_fonte": "a7f4699ee6bf05e6b38e3523c3c10aa1baa80a8fcf094d14da705c485729f627",
+        "regra": "o ato cita um anexo que a leitura não achou ou não fechou",
+        "detectado_por": "scripts/dom_salvador.py, 2026-12-24",
+        "trecho": {
+          "anexo_transcrito": false
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2012/decretos-23416-2012-dom-5728-dec-23416.md",
+      "sha256_md": "774fb308432af8720639ab248f91c88c68183d2a93d56e523e5c0d05f0abd526",
+      "estado": "suplemento_ausente_na_transcricao",
+      "motivo": "O anexo do ato está na edição do Diário Oficial, e a leitura não o reproduz por inteiro: o arquivo avisa que ele falta.",
+      "evidencia": {
+        "fonte": "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSYXND1HE1NZD7M70K7VHS/pdf",
+        "sha256_fonte": "a7f4699ee6bf05e6b38e3523c3c10aa1baa80a8fcf094d14da705c485729f627",
+        "regra": "o ato cita um anexo que a leitura não achou ou não fechou",
+        "detectado_por": "scripts/dom_salvador.py, 2026-12-24",
+        "trecho": {
+          "anexo_transcrito": false
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2012/decretos-23433-2012-dom-5730-dec-23433.md",
+      "sha256_md": "056502397457114254e3bdf34e3a735b4c19493798fe497e71889fddbcbd870d",
+      "estado": "suplemento_ausente_na_transcricao",
+      "motivo": "O anexo do ato está na edição do Diário Oficial, e a leitura não o reproduz por inteiro: o arquivo avisa que ele falta.",
+      "evidencia": {
+        "fonte": "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSYXPTMSWD5Y60S28D0A21/pdf",
+        "sha256_fonte": "c24bfd18804d853cb250f9e62771072aa807c7b772e53a9fbc8ca8a46d585b77",
+        "regra": "o ato cita um anexo que a leitura não achou ou não fechou",
+        "detectado_por": "scripts/dom_salvador.py, 2026-12-24",
+        "trecho": {
+          "anexo_transcrito": false
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2012/decretos-23434-2012-dom-5731-dec-23434.md",
+      "sha256_md": "b75571a26dfe88045f3342ec0c722ed76c10a9b9d0b039b3eaba5063a8066f81",
+      "estado": "suplemento_ausente_na_transcricao",
+      "motivo": "O anexo do ato está na edição do Diário Oficial, e a leitura não o reproduz por inteiro: o arquivo avisa que ele falta.",
+      "evidencia": {
+        "fonte": "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSYXQFM25HPCS6KXB2WPZ8/pdf",
+        "sha256_fonte": "1d013f2659945073a6037a74bfc7dbfa7967b5af7d43339814cbe4fd5c8398cf",
+        "regra": "o ato cita um anexo que a leitura não achou ou não fechou",
+        "detectado_por": "scripts/dom_salvador.py, 2026-12-24",
+        "trecho": {
+          "anexo_transcrito": false
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2012/decretos-23442-2012-dom-5732-dec-23442.md",
+      "sha256_md": "e8f9bc682d9ae613421c7778fe0978fd5d3ef60ce1208e61b31df33115bb3b7b",
+      "estado": "suplemento_ausente_na_transcricao",
+      "motivo": "O anexo do ato está na edição do Diário Oficial, e a leitura não o reproduz por inteiro: o arquivo avisa que ele falta.",
+      "evidencia": {
+        "fonte": "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSYXRHKQQ1W8WPQP4GGT3N/pdf",
+        "sha256_fonte": "0fad4cd5e8864d6fb7b653bf3ebe9699d62b91ef03464ab701c3111b43b66ffe",
+        "regra": "o ato cita um anexo que a leitura não achou ou não fechou",
+        "detectado_por": "scripts/dom_salvador.py, 2026-12-24",
+        "trecho": {
+          "anexo_transcrito": false
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2012/decretos-23443-2012-dom-5732-dec-23443.md",
+      "sha256_md": "cd4f233ec0af6b7e1a1d4962c281666436189d5d3579a7e113cdf7911645a712",
+      "estado": "suplemento_ausente_na_transcricao",
+      "motivo": "O anexo do ato está na edição do Diário Oficial, e a leitura não o reproduz por inteiro: o arquivo avisa que ele falta.",
+      "evidencia": {
+        "fonte": "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSYXRHKQQ1W8WPQP4GGT3N/pdf",
+        "sha256_fonte": "0fad4cd5e8864d6fb7b653bf3ebe9699d62b91ef03464ab701c3111b43b66ffe",
+        "regra": "o ato cita um anexo que a leitura não achou ou não fechou",
+        "detectado_por": "scripts/dom_salvador.py, 2026-12-24",
+        "trecho": {
+          "anexo_transcrito": false
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2012/decretos-23474-2012-dom-5735-dec-23474.md",
+      "sha256_md": "da6a15ad44503046a69511f0e7a24933432c80768602d4601312cf86e51b574b",
+      "estado": "suplemento_ausente_na_transcricao",
+      "motivo": "O anexo do ato está na edição do Diário Oficial, e a leitura não o reproduz por inteiro: o arquivo avisa que ele falta.",
+      "evidencia": {
+        "fonte": "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSYXTEEG3TNHFH4097MJ0V/pdf",
+        "sha256_fonte": "1ee2d688d9b7c8f9f9da5ead30a857ebe8b1e4bc39c0d777021c24886ae14f11",
+        "regra": "o ato cita um anexo que a leitura não achou ou não fechou",
+        "detectado_por": "scripts/dom_salvador.py, 2026-12-24",
+        "trecho": {
+          "anexo_transcrito": false
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2012/decretos-23509-2012-dom-5740-dec-23509.md",
+      "sha256_md": "1e15300d1c61b23b1b217d325f3b6b92d34a468a27a9234768c3e8ef74445fa5",
+      "estado": "suplemento_ausente_na_transcricao",
+      "motivo": "O anexo do ato está na edição do Diário Oficial, e a leitura não o reproduz por inteiro: o arquivo avisa que ele falta.",
+      "evidencia": {
+        "fonte": "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSYXZ9X32Z3H5NZ5FPG85D/pdf",
+        "sha256_fonte": "dfdbd2637b5ef29618d0b8edcd3f8fd9f1b7a368583fc8dfed1271035cd0d1d8",
+        "regra": "o ato cita um anexo que a leitura não achou ou não fechou",
+        "detectado_por": "scripts/dom_salvador.py, 2026-12-24",
+        "trecho": {
+          "anexo_transcrito": false
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2012/decretos-23533-2012-dom-5743-dec-23533.md",
+      "sha256_md": "cf87722c8f7d8a8f98b513d30cee5c01b1399ae9dd01eb7a738fad15915e1785",
+      "estado": "suplemento_ausente_na_transcricao",
+      "motivo": "O anexo do ato está na edição do Diário Oficial, e a leitura não o reproduz por inteiro: o arquivo avisa que ele falta.",
+      "evidencia": {
+        "fonte": "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSYY1MK5VJZDBXBVZRJVC5/pdf",
+        "sha256_fonte": "ed8dbe839941601c904570047ef6ece705cb59116e32182ea38569001f4c2652",
+        "regra": "o ato cita um anexo que a leitura não achou ou não fechou",
+        "detectado_por": "scripts/dom_salvador.py, 2026-12-24",
+        "trecho": {
+          "anexo_transcrito": false
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2012/decretos-23544-2012-dom-5744-dec-23544.md",
+      "sha256_md": "31c7f416fa87051f977e6429aca80dba5df27901a5642758e99a3c8be5066258",
+      "estado": "suplemento_ausente_na_transcricao",
+      "motivo": "O anexo do ato está na edição do Diário Oficial, e a leitura não o reproduz por inteiro: o arquivo avisa que ele falta.",
+      "evidencia": {
+        "fonte": "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSYY2MTYE7G9A5E6PRGHTQ/pdf",
+        "sha256_fonte": "f4ae37282fc27be6fa101e7c0ac44a9d117a1a095ef4767785c43d7c358f20a1",
+        "regra": "o ato cita um anexo que a leitura não achou ou não fechou",
+        "detectado_por": "scripts/dom_salvador.py, 2026-12-24",
+        "trecho": {
+          "anexo_transcrito": false
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2012/decretos-23563-2012-dom-5747-dec-23563.md",
+      "sha256_md": "d467d5517da0caa52f32536997e540d79edb12991a3e3d52f34ce3bac23289a5",
+      "estado": "suplemento_ausente_na_transcricao",
+      "motivo": "O anexo do ato está na edição do Diário Oficial, e a leitura não o reproduz por inteiro: o arquivo avisa que ele falta.",
+      "evidencia": {
+        "fonte": "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSYY4VFH1ESTCKECBQ52MM/pdf",
+        "sha256_fonte": "9bf34f17985921830971c86d1db902b07ae284a840a28e70b0173417634e1cf6",
+        "regra": "o ato cita um anexo que a leitura não achou ou não fechou",
+        "detectado_por": "scripts/dom_salvador.py, 2026-12-24",
+        "trecho": {
+          "anexo_transcrito": false
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2012/decretos-23583-2012-dom-5749-dec-23583.md",
+      "sha256_md": "41a0f4c8b9af2349b1c68e0624489adf8ff7d21538c52beda93ffac9e6cc7944",
+      "estado": "suplemento_ausente_na_transcricao",
+      "motivo": "O anexo do ato está na edição do Diário Oficial, e a leitura não o reproduz por inteiro: o arquivo avisa que ele falta.",
+      "evidencia": {
+        "fonte": "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSYY64SEK3MP1XHSGN14WT/pdf",
+        "sha256_fonte": "16b2c94fe2142e5ff6de3aea608d216cbd469bf3fc4a1190311f63e05a90d627",
+        "regra": "o ato cita um anexo que a leitura não achou ou não fechou",
+        "detectado_por": "scripts/dom_salvador.py, 2026-12-24",
+        "trecho": {
+          "anexo_transcrito": false
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2012/decretos-23656-2012-dom-5757-dec-23656.md",
+      "sha256_md": "07098e1d5465b2d393fa981706a462d378d2770ebb3b5c53654a375128205073",
+      "estado": "suplemento_ausente_na_transcricao",
+      "motivo": "O anexo do ato está na edição do Diário Oficial, e a leitura não o reproduz por inteiro: o arquivo avisa que ele falta.",
+      "evidencia": {
+        "fonte": "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSYYASN1TR1Y9PB88Y17KJ/pdf",
+        "sha256_fonte": "4edf60e038547e1ddc7977175e38ef8482f0619a3e87ee597189e4f3dd442922",
+        "regra": "o ato cita um anexo que a leitura não achou ou não fechou",
+        "detectado_por": "scripts/dom_salvador.py, 2026-12-24",
+        "trecho": {
+          "anexo_transcrito": false
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2012/decretos-23669-2012-dom-5758-dec-23669.md",
+      "sha256_md": "800645f0952aa1dfafb3309943596821efed9cd258d9dfc0af1294035238bbf9",
+      "estado": "suplemento_ausente_na_transcricao",
+      "motivo": "O anexo do ato está na edição do Diário Oficial, e a leitura não o reproduz por inteiro: o arquivo avisa que ele falta.",
+      "evidencia": {
+        "fonte": "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSYYBHFTY6JY415J92EWWE/pdf",
+        "sha256_fonte": "89662a97223e38ade6d93cfd1ec05e4ee5896b7eed8c6aa28cc5193b585abe19",
+        "regra": "o ato cita um anexo que a leitura não achou ou não fechou",
+        "detectado_por": "scripts/dom_salvador.py, 2026-12-24",
+        "trecho": {
+          "anexo_transcrito": false
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2012/decretos-23676-2012-dom-5758-dec-23676.md",
+      "sha256_md": "6f2a70b542a75be6224f73178921b3bc95fe4b66d5457cbdc71286dcce1fba33",
+      "estado": "suplemento_ausente_na_transcricao",
+      "motivo": "O anexo do ato está na edição do Diário Oficial, e a leitura não o reproduz por inteiro: o arquivo avisa que ele falta.",
+      "evidencia": {
+        "fonte": "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSYYBHFTY6JY415J92EWWE/pdf",
+        "sha256_fonte": "89662a97223e38ade6d93cfd1ec05e4ee5896b7eed8c6aa28cc5193b585abe19",
+        "regra": "o ato cita um anexo que a leitura não achou ou não fechou",
+        "detectado_por": "scripts/dom_salvador.py, 2026-12-24",
+        "trecho": {
+          "anexo_transcrito": false
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2012/decretos-23728-2012-dom-5762-dec-23728.md",
+      "sha256_md": "6db7719e2bc6fb90291a20965a6494e5517c193ad667bbdaca3be4a83bfc1df5",
+      "estado": "suplemento_ausente_na_transcricao",
+      "motivo": "O anexo do ato está na edição do Diário Oficial, e a leitura não o reproduz por inteiro: o arquivo avisa que ele falta.",
+      "evidencia": {
+        "fonte": "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSYYE1BRFW4HJXD10H80HY/pdf",
+        "sha256_fonte": "9a1ae763ed348e00427891fa815a4ab11948e7ab060310026da21026a0678f4d",
+        "regra": "o ato cita um anexo que a leitura não achou ou não fechou",
+        "detectado_por": "scripts/dom_salvador.py, 2026-12-24",
+        "trecho": {
+          "anexo_transcrito": false
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2012/decretos-23730-2012-dom-5762-dec-23730.md",
+      "sha256_md": "06219694e4545467dc3963bd3d32cb076a57ed3e9e3a6dd275ffbb2795b5188c",
+      "estado": "suplemento_ausente_na_transcricao",
+      "motivo": "O anexo do ato está na edição do Diário Oficial, e a leitura não o reproduz por inteiro: o arquivo avisa que ele falta.",
+      "evidencia": {
+        "fonte": "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSYYE1BRFW4HJXD10H80HY/pdf",
+        "sha256_fonte": "9a1ae763ed348e00427891fa815a4ab11948e7ab060310026da21026a0678f4d",
+        "regra": "o ato cita um anexo que a leitura não achou ou não fechou",
+        "detectado_por": "scripts/dom_salvador.py, 2026-12-24",
+        "trecho": {
+          "anexo_transcrito": false
+        }
+      }
     }
   ]
 }

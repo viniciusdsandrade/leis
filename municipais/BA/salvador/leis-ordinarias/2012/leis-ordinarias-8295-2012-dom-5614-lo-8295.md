@@ -10,11 +10,9 @@ uf: "BA"
 codigo_ibge: "2927408"
 revogada: null
 versao_texto: "publicação original no Diário Oficial do Município (CMS/Dioly); republicada por incorreção"
-extrator: "dioly-raw-v2"
-sha256_classificador: "21dff5e46a840bc9d87c9c81a0e8753e03ca0a7e50c98a0393dc479b5644c163"
-sha256_extrator_geometria: "3d954c48700d49328c6d71f3d841cfc40394642e81e338c23d7c27cae175dcd5"
-sha256_pdf: "20dc8044796bf0263c8291827973e943a494662d396d7a54a376dc47667720d4"
-sha256_texto: "97d4f91d7402d07f4c4ea4c1ccc65c958a186e50aa0ad6d9b5f88b6eaa7d4097"
+extrator: "dom-salvador-v1"
+sha256_pdf: "3e0553f5642ff25be023df05f5c002510d80699101262680837d52bc530e7c59"
+sha256_texto: "d7c98af97795a64c0546f421cb722135146d48e99595cdf1dea5e6c9d704d7b0"
 publicacao: "DOM nº 5614 de 18/05/2012"
 data_publicacao: 2012-05-18
 codigo_identificador: "DOM-5614-LO-8295"
@@ -25,7 +23,15 @@ baixado_em: 2026-10-28
 
 # Lei nº 8295, de 16 de maio de 2012
 
-LEI Nº 8.295/2012 Publicada no DOM de 17/05/2012. Republicada por ter saído com incorreção. Dispõe sobre a instalação e o funcionamento de lava-jatos. O PREFEITO MUNICIPAL DO SALVADOR, CAPITAL DO ESTADO DA BAHIA, Faço saber que a Câmara Municipal decreta e eu sanciono a seguinte Lei:
+LEI Nº 8.295/2012
+
+Publicada no DOM de 17/05/2012.
+
+Republicada por ter saído com incorreção Dispõe sobre a instalação e o funcionamento de lava-jatos.
+
+O PREFEITO MUNICIPAL DO SALVADOR, CAPITAL DO ESTADO DA BAHIA,
+
+Faço saber que a Câmara Municipal decreta e eu sanciono a seguinte Lei:
 
 #### CAPÍTULO I DAS DISPOSIÇÕES PRELIMINARES
 
@@ -83,12 +89,38 @@ II - disciplinar os acessos de entrada e saída de veículos através de rebaixa
 
 #### CAPÍTULO V DAS PENALIDADES
 
-**Art. 8º** O descumprimento desta Lei e das normas complementares sujeitará o infrator às penalidades seguintes: I. advertência; II. multa; III. embargo; IV.interdição do estabelecimento; V. encerramento da atividade em caráter definitivo.
+**Art. 8º** O descumprimento desta Lei e das normas complementares sujeitará o infrator às penalidades seguintes:
 
-§ 1ºApena de multa prevista no inciso II deste artigo, que será aplicada cumulativamente com quaisquer das demais penalidades, consiste no pagamento de valores de, no mínimo, R$ 1.500,00 (hum mil e quinhentos reais) e no máximo, R$ 50.000,00 (cinqüenta mil reais).
+I. advertência;
+
+II. multa;
+
+III. embargo;
+
+IV. interdição do estabelecimento;
+
+V. encerramento da atividade em caráter definitivo.
+
+**§ 1º** A pena de multa prevista no inciso II deste artigo, que será aplicada cumulativamente com quaisquer das demais penalidades, consiste no pagamento de valores de, no mínimo, R$ 1.500,00 (hum mil e quinhentos reais) e no máximo, R$ 50.000,00 (cinqüenta mil reais).
 
 **§ 2º** A gradação da multa levará em consideração:
 
-MUNICÍPIO ANO XXIV - No 5.614 I. a gravidade da infração; II. os antecedentes do infrator.
+I. a gravidade da infração;
 
-**Art. 9º** Esta Lei entra em vigor na data de sua publicação. GABINETE DO PREFEITO MUNICIPAL DO SALVADOR, em 16 de maio de 2012 . JOÃO HENRIQUE Prefeito GERALDO DIAS ABBEHUSEN Chefe da Casa Civil PAULO SÉRGIO DAMASCENO SILVA Secretário Municipal de Desenvolvimento Urbano, Habitação e Meio Ambiente EXECUTIVO
+II. os antecedentes do infrator.
+
+**Art. 9º** Esta Lei entra em vigor na data de sua publicação.
+
+GABINETE DO PREFEITO MUNICIPAL DO SALVADOR, em 16 de maio de 2012.
+
+JOÃO HENRIQUE
+
+Prefeito
+
+GERALDO DIAS ABBEHUSEN
+
+Chefe da Casa Civil
+
+PAULO SÉRGIO DAMASCENO SILVA
+
+Secretário Municipal de Desenvolvimento Urbano, Habitação e Meio Ambiente
