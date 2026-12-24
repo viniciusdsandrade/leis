@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/8385"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2012/8385/lei06344-12.pdf"
 sha256_fonte: "1c72f45988bcb65744c962212b9e5efbee47f9058d9f1b73501e08790023b16d"
-sha256_texto: "711c45530e9b85813c89f156def83d20a12ef1585b98dfea8582b05ccd46de2c"
+sha256_texto: "c4c22447d43fcc0a5644645500244c7b84262317a34a4f1030c6d38e725af816"
 baixado_em: "2026-12-22"
 ---
 
@@ -252,9 +252,7 @@ CAPITULO X DAS DISPOSIÇÕES FINAIS E TRANSITORIAS
 
 **Art. 35.** Os Guardas Legislativos Municipais aposentados e aqueles cujos processos de aposentadoria estejam em tramitação terão seus vencimentos parametrizados aos dos Guardas em atividade, de acordo com os critérios estabelecidos nesta Lei, até a data da concessão do benefício, obedecendo-se ao disposto no art. 40 da Constituição Federal.
 
-**Art. 36.** Até 30 (trinta) dias após a vigência desta lei, os Guardas Legislativos Municipais ficam
-
-obrigados a apresentar a Declaração de Acumulação de Cargos e recadastramento à Gerência de Gestão de Pessoas, sob pena de terem sua remuneração suspensa.
+**Art. 36.** Até 30 (trinta) dias após a vigência desta lei, os Guardas Legislativos Municipais ficam obrigados a apresentar a Declaração de Acumulação de Cargos e recadastramento à Gerência de Gestão de Pessoas, sob pena de terem sua remuneração suspensa.
 
 **Art. 37.** O sistema de avaliação de desempenho funcional deverá ser regulamentado pela Mesa Diretora da Câmara Municipal, no prazo máximo de 60 (sessenta) dias a contar da publicação desta Lei.
 

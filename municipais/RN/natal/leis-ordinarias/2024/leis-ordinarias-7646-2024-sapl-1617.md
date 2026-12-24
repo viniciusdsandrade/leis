@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/1617"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2024/1617/lei_ordinaria_no_7646_2024.pdf"
 sha256_fonte: "c9c40c58dc9d9ec5eb6aae0df726a5175dd49f7e16bd2a7215056d7b99cf8a76"
-sha256_texto: "858acc62ccc384d604db60215fa4526737705623badada074979d629b7744a88"
+sha256_texto: "780114a842fa84ef851f91a1b3e204b950ac388948241f7504732731d42b1e2f"
 baixado_em: "2026-12-22"
 ---
 
@@ -72,9 +72,7 @@ XVIII - impedir o alojamento conjunto e amamentação por livre demanda, salvo e
 
 XIX - obstar o livre acesso do outro genitor para acompanhar a puérpera e o recém-nascido.
 
-XX – não informar a mulher, com mais de 21 (vinte e um) anos, ou com pelo
-
-menos 2 (dois) filhos vivos, sobre seu direito à laqueadura gratuita nos hospitais públicos e conveniados ao Sistema Único de Saúde (SUS);
+XX – não informar a mulher, com mais de 21 (vinte e um) anos, ou com pelo menos 2 (dois) filhos vivos, sobre seu direito à laqueadura gratuita nos hospitais públicos e conveniados ao Sistema Único de Saúde (SUS);
 
 XXI – deixar de aplicar anestesia na parturiente quando esta assim o requerer.
 

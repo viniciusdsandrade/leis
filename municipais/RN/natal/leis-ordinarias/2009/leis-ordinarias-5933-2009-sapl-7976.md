@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/7976"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2009/7976/lei05933-09.pdf"
 sha256_fonte: "34438b4805cab9efee9cd4a09e2622dcfd49bfddd136a26dc0b41ec475c42fb5"
-sha256_texto: "46c935499063a74051d6e6844a66292fd7db62eac852935dc302522b5cc083b1"
+sha256_texto: "e36ab00a158cb6b076dbc9b8c95e099ec40095191d8731368731e7ad1f77b1d5"
 baixado_em: "2026-12-22"
 ---
 
@@ -100,9 +100,7 @@ V - a declaração de que a obra, o reparo ou o serviço está sendo executado n
 
 **Parágrafo único.** Sempre que possível, a obstrução da via pública não atingirá mais que sua metade, de modo que o trânsito de pedestres e veículos se faça livremente e com segurança, através da parte desimpedida, que deverá ser mantida permanentemente limpa.
 
-**Art. 8°** Toda a sinalização colocada na via pública sem a devida autorização municipal, com vistas a
-
-interditar, reservar parte do leito, bem como a sinalização de trânsito, implantada sem autorização em projeto aprovado, serão apreendidas e permanecerão à disposição do interessado pelo prazo de 30 (trinta) dias, após o qual passarão a ser de propriedade da Prefeitura Municipal do Natal.
+**Art. 8°** Toda a sinalização colocada na via pública sem a devida autorização municipal, com vistas a interditar, reservar parte do leito, bem como a sinalização de trânsito, implantada sem autorização em projeto aprovado, serão apreendidas e permanecerão à disposição do interessado pelo prazo de 30 (trinta) dias, após o qual passarão a ser de propriedade da Prefeitura Municipal do Natal.
 
 **Parágrafo único.** A apreensão de que trata o presente artigo visa unicamente garantir a segurança no trânsito e não exime o autor, das sanções a que estiver sujeito, por força da legislação em vigor, bem como não o exime das responsabilidades civil e criminal dos acidentes que possam vir a ocorrer em função da sinalização inadequada.
 
@@ -166,9 +164,7 @@ VI - pelo descumprimento não justificado de determinações de ordem técnica, 
 
 **Art. 20.** Os infratores que estiverem em débito de multa não poderão receber quaisquer quantias ou créditos que tiverem com a Prefeitura, participar de licitações, celebrar contratos ou convênios de qualquer natureza, ou transacionar a qualquer título com a Administração Municipal, salvo por manifesto interesse público.
 
-**Art. 21.** Os profissionais legalmente responsáveis pela execução das obras, reparos ou serviços
-
-executados em desconformidade com a presente Lei estarão sujeitos à multa variável de R$ 500,00 (quinhentos reais) a R$ 5.000,00 (cinco mil reais) para cada obra, reparo ou serviço irregular.
+**Art. 21.** Os profissionais legalmente responsáveis pela execução das obras, reparos ou serviços executados em desconformidade com a presente Lei estarão sujeitos à multa variável de R$ 500,00 (quinhentos reais) a R$ 5.000,00 (cinco mil reais) para cada obra, reparo ou serviço irregular.
 
 **Art. 22.** Sem prejuízo das penalidades aplicadas, persistindo ainda o descumprimento às disposições da presente Lei, poderá a Prefeitura, a seu critério:
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.itauna.mg.leg.br/norma/11174"
 fonte_texto: "https://sapl.itauna.mg.leg.br/media/sapl/public/normajuridica/2026/11174/emenda_01-2026_promulgada_-_altera_art_78_86_e_87_da_lei_organica.pdf"
 sha256_fonte: "bcd2aff38ea0ac82c22ae8a87598b19a0f422a3f3012ed83a07590924cb9a10a"
-sha256_texto: "7c5b1e5378d00504fc4874b85d1d2353ab2004396717a66f0d5067285f6e52db"
+sha256_texto: "5fb61246eea462abecddc4bb8c2d179ae464dfad6dc8c084942e5ae14d015372"
 baixado_em: "2026-10-15"
 ---
 
@@ -23,7 +23,7 @@ Altera os artigos 78, 86 e 87 da Lei Orgânica do Município de Itaúna e dá ou
 
 A Mesa Diretora da Câmara Municipal de Itaúna, Estado de Minas Gerais, promulgou a seguinte emenda à Lei Orgânica:
 
-**Art. 1º.** O artigo 78 da Lei Orgânica do Município de Itaúna passa a vigorar
+**Art. 1º.** O artigo 78 da Lei Orgânica do Município de Itaúna passa a vigorar com a seguinte redação:
 
 “Art. 78. O Poder Executivo é exercido pelo Prefeito do Município, auxiliado pelos Secretários Municipais, pelo Procurador-Geral, Controlador-Geral, Chefe de Gabinete e Diretores das Autarquias.
 
@@ -37,7 +37,7 @@ A Mesa Diretora da Câmara Municipal de Itaúna, Estado de Minas Gerais, promulg
 
 **§ 5º.** O disposto no §2º deste artigo não prejudicará o funcionamento dos órgãos e entidades da administração pública municipal, nem a continuidade dos serviços públicos essenciais, podendo os atuais ocupantes dos cargos de Procurador-Geral, Controlador-Geral, Chefe de Gabinete e Diretores das Autarquias permanecer em suas funções, adaptando-se, a partir da publicação desta alteração, ao novo regime jurídico estabelecido.”
 
-**Art. 2º.** O artigo 86 da Lei Orgânica do Município de Itaúna passa a vigorar
+**Art. 2º.** O artigo 86 da Lei Orgânica do Município de Itaúna passa a vigorar com a seguinte redação:
 
 “Art. 86 - O Secretário Municipal será escolhido dentre brasileiros maiores de 21 (vinte e um) anos de idade e no exercício dos direitos políticos, achando-se sujeito, desde a posse, aos mesmos impedimentos de Vereador, no que couber.
 
@@ -57,7 +57,7 @@ decretos;
 
 VI - comparecer ao Legislativo, nos casos e para os fins previstos nesta Lei Orgânica.”
 
-**Art. 3º.** O artigo 87 da Lei Orgânica do Município de Itaúna passa a vigorar
+**Art. 3º.** O artigo 87 da Lei Orgânica do Município de Itaúna passa a vigorar com a seguinte redação:
 
 “Art. 87 - Lei específica disporá sobre a criação e extinção de Secretarias e Órgãos da Administração Pública.”
 
@@ -66,4 +66,3 @@ VI - comparecer ao Legislativo, nos casos e para os fins previstos nesta Lei Org
 Itaúna/MG, 18 de março de 2026. ANTONIO DE Assinado de forma digital por ANTONIO DE MIRANDA MIRANDA SILVA:74998552600 Dados: 2026.03.18 12:35:25 SILVA:74998552600 -03'00' Antônio de Miranda Silva Presidente da Mesa Diretora
 
 Gustavo Dornas Barbosa Márcia Cristina Silva Santos Vice-Presidente Secretária
-

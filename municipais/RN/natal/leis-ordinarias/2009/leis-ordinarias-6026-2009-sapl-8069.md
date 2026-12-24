@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/8069"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2009/8069/lei06026-09.pdf"
 sha256_fonte: "41af0a342e8fab713d8889ed51553daaa6cb4fd176d70468498a01bc1aa53532"
-sha256_texto: "9849f6a03418c2086578f4fdef457eab8d8394c0266e00ed971728caee0a5e0c"
+sha256_texto: "f4d1dc7f3ad18f450def0fa731f3bb9ea708719483db0efda143750d7217c17d"
 baixado_em: "2026-12-22"
 ---
 
@@ -56,9 +56,7 @@ V - expedição de certidão negativa de débitos com o Município de Natal.
 
 **Parágrafo único** - O disposto neste artigo perdurará até regularização final das obrigações e deveres objeto do registro no CADIN MUNICIPAL.
 
-**Art. 5º** - A inclusão de pendências no CADIN MUNICIPAL, após ter sido esgotado todos os
-
-prazos pertinentes dados ao inadimplente para a regularização, será de responsabilidade das seguintes autoridades:
+**Art. 5º** - A inclusão de pendências no CADIN MUNICIPAL, após ter sido esgotado todos os prazos pertinentes dados ao inadimplente para a regularização, será de responsabilidade das seguintes autoridades:
 
 I - Secretário Municipal, no caso de inadimplência com relação a deveres subordinados à respectiva Secretaria;
 
@@ -94,9 +92,7 @@ IV - origem da inadimplência objeto da inclusão.
 
 **Parágrafo único** - Os órgãos da Administração Publica Municipal após a certificação do inadimplemento da obrigação nos moldes previstos no § 2° do artigo 5°, deverá encaminhar a SEMUT os dados e informações necessárias a inclusão do devedor no CADIN MUNICIPAL, em conformidade com o que dispõe o artigo 5º.
 
-**Art. 12** - O descumprimento pela autoridade administrativa ou seu representante, dos deveres
-
-impostos pelos artigos 5º, 9º e 10 desta lei, será considerado infração disciplinar nos moldes do artigo 198 e seguintes da Lei 1.517/65 - Estatuto dos Funcionários do Município do Natal, passível de penas disciplinares, as quais serão apuradas mediante a instauração do devido processo administrativo disciplinar nos termos daquele Estatuto.
+**Art. 12** - O descumprimento pela autoridade administrativa ou seu representante, dos deveres impostos pelos artigos 5º, 9º e 10 desta lei, será considerado infração disciplinar nos moldes do artigo 198 e seguintes da Lei 1.517/65 - Estatuto dos Funcionários do Município do Natal, passível de penas disciplinares, as quais serão apuradas mediante a instauração do devido processo administrativo disciplinar nos termos daquele Estatuto.
 
 **Art. 13** - A publicação do CADIN Municipal será realizada através da internet na página oficial da Prefeitura Municipal do Natal, na forma que dispuser o regulamento.
 

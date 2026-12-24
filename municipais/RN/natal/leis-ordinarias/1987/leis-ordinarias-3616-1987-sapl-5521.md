@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/5521"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1987/5521/lei03616-87.pdf"
 sha256_fonte: "fdd4256fdb8b76852e74988bd622a2c9fe59d411d3802fde7f221d926864307d"
-sha256_texto: "664845ff413a0542e4f44a0866cabd975fe143f7b066386d1da5857d3d722752"
+sha256_texto: "17f6ce2031f54e268489454f596047f26421b7473b7065282aba6db17ab67d07"
 baixado_em: "2026-12-22"
 ---
 
@@ -50,9 +50,7 @@ a) O aproveitamento dar-se-a na última classe da carreira:
 
 b) Os que na condição do art. 3º optarem por permanecer submetidos ao regime da Consolidação das Leis do Trabalho serão colocados em Quadros Suplementar, extinguindo-se o respectivo emprego com a vacância.
 
-Parágrafo Único - A fim de possibilitar o aproveitamento determinado nesta Lei, os cargos de Procurador terão a distribuição estabelecida no Quadro SITUAÇÃO PROVISÓRIA, do Anexo I, procedendo-se a redistribuição de conformidade com o Quadro SITUAÇÃO DEFINITIVA, a proporção em
-
-que vagarem.
+Parágrafo Único - A fim de possibilitar o aproveitamento determinado nesta Lei, os cargos de Procurador terão a distribuição estabelecida no Quadro SITUAÇÃO PROVISÓRIA, do Anexo I, procedendo-se a redistribuição de conformidade com o Quadro SITUAÇÃO DEFINITIVA, a proporção em que vagarem.
 
 **Art. 6º** - Os cargos de categoria inicial somente, serão preenchidos quando da ocorrência de vaga no Quadro.
 

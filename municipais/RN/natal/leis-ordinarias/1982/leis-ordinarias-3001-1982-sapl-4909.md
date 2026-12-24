@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/4909"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1982/4909/lei03001-82.pdf"
 sha256_fonte: "e7c33bd06d5e02dd08b7421781d8a57b89ecf27cde902ef26c9f968a3e54e29f"
-sha256_texto: "da768626658a86489eaf2b52f4e5cf40b16d7109ea59c7014acd10d6fabb2901"
+sha256_texto: "adeedfef5f1705d80dd9a5887937ae04c6664f70dea61f4d02610b691886657e"
 baixado_em: "2026-12-22"
 ---
 
@@ -122,9 +122,7 @@ XXII - MARIA GERONCIO DE SOUZA, o terreno situado no bairro de Mãe Luiza, com o
 
 NORTE - Terreno Foreiro Municipal ...................................... c/ 20,70m SUL - Terreno Foreiro Municipal ...................................... c/ 20,70m LESTE - Rua Guanabara .................................................... c/ 3,30m OESTE - Terreno Foreiro Municipal ........................................ c/ 3,30m
 
-XXIII - ELITA ZÉLIA DE SOUSA GORGES, o terreno situado no bairro de Mãe Luiza,
-
-com os seguintes limites e dimensões: Àrea 208,80m2
+XXIII - ELITA ZÉLIA DE SOUSA GORGES, o terreno situado no bairro de Mãe Luiza, com os seguintes limites e dimensões: Àrea 208,80m2
 
 NORTE - Terreno Foreiro Municipal ...................................... c/ 34,80m SUL - Terreno Foreiro Municipal ...................................... c/ 34,80m LESTE - Terreno Foreiro Municipal ...................................... c/ 5,70m OESTE - Rua Guanabara .. .................................................. c/ 6,30m
 

@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/7821"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2007/7821/lei05796-07.pdf"
 sha256_fonte: "e810575af89f32bbfa8fe5420e5ac706fe7f505cf535a3acc37067df3dbc7304"
-sha256_texto: "7b94d33e00554c30d98c7f886ad6c6124fe6c9b39df8857780f8e6f479cba834"
+sha256_texto: "694b228f1d79f6c82970254921685906d42bb3451f8d00977d85e660ed74cd62"
 baixado_em: "2026-12-22"
 ---
 
@@ -166,9 +166,7 @@ g) de dirigente de qualquer órgão da administração direta, indireta ou autá
 
 #### CAPÍTULO IV DAS DIRETRIZES ESPECÍFICAS DOS ORÇAMENTOS FISCAL E DA SEGURIDADE SOCIAL
 
-**Art. 27** - Os orçamentos fiscal e da seguridade social, compreenderão todos os fundos, órgãos, autarquias e fundações instituídas e mantidas pelo Poder Público, bem como das empresas públicas, sociedade de economia
-
-mista em que o Município direta ou indiretamente detenha a maioria do capital social com direito a voto.
+**Art. 27** - Os orçamentos fiscal e da seguridade social, compreenderão todos os fundos, órgãos, autarquias e fundações instituídas e mantidas pelo Poder Público, bem como das empresas públicas, sociedade de economia mista em que o Município direta ou indiretamente detenha a maioria do capital social com direito a voto.
 
 **Art. 28** - As metas e prioridades serão enquadradas em projetos e atividades a serem estabelecidas de acordo com a classificação funcional-programática nos termos da Portaria nº 42, de 14 de abril de 1999, do Ministério de Planejamento, Orçamento e Gestão.
 
@@ -194,9 +192,7 @@ Parágrafo Único - É vedada a transferência de recursos públicos a entidades
 
 #### CAPÍTULO VI DAS DISPOSIÇÕES INERENTES AS DESPESAS COM PESSOAL E ENCARGOS SOCIAIS
 
-**Art. 36** - Na elaboração do Projeto de Lei Orçamentária, as despesas com pessoal ativo, pessoal inativo e
-
-encargos sociais observarão o limite estabelecido na Lei Complementar nº 101, de 04 de maio de 2000 (Lei de Responsabilidade Fiscal).
+**Art. 36** - Na elaboração do Projeto de Lei Orçamentária, as despesas com pessoal ativo, pessoal inativo e encargos sociais observarão o limite estabelecido na Lei Complementar nº 101, de 04 de maio de 2000 (Lei de Responsabilidade Fiscal).
 
 #### CAPÍTULO VII DAS DISPOSIÇÕES RELATIVAS À DÍVIDA PÚBLICA MUNICIPAL
 

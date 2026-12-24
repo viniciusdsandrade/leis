@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/8268"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2011/8268/lei06232-11.pdf"
 sha256_fonte: "2d8f147e09cb21a5a3cb30fa1f6b22cd86a8f8ef06c9df6987ecfbe50dcf0925"
-sha256_texto: "e70b2be2c8a5612153d30808093ae88ea43fa5221f0f49df3d98d5da9fac271b"
+sha256_texto: "7f4ac1fef8922a46d6413cbfb9087319232636bbcba8a63bba77f8b9256e91b8"
 baixado_em: "2026-12-22"
 ---
 
@@ -128,9 +128,7 @@ III - grau alto: multa de 10.001,00 (dez mil e um reais) a R$ 20.000,00 (vinte m
 
 **Art. 10** - No caso de violação ao devido processo legal ou de abuso de poder por parte das autoridades sanitárias, o prejudicado poderá formular representação perante a Secretaria Municipal de Saúde.
 
-**Art. 11** - Confirmada administrativamente a cobrança das multas previstas nesta Lei, o infrator será
-
-notificado para efetuar o pagamento no prazo de 30 (trinta) dias, sob pena de inscrição em dívida ativa.
+**Art. 11** - Confirmada administrativamente a cobrança das multas previstas nesta Lei, o infrator será notificado para efetuar o pagamento no prazo de 30 (trinta) dias, sob pena de inscrição em dívida ativa.
 
 **Art. 12** - O Poder Executivo terá 60 (sessenta) dias para a regulamentação da presente Lei.
 

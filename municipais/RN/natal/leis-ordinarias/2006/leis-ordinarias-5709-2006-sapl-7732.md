@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/7732"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2006/7732/lei05709-06.pdf"
 sha256_fonte: "99e236c8415aa0c9a0648691d33ad5308817778fb88bf1a707e74c0df98026df"
-sha256_texto: "0fc1d5bc9c52af6334e29bd49fe3aff5dfffe27f9677c9fd7f7d362b10a13fe1"
+sha256_texto: "c4c518a18d36d27fab7f8d31fc5eba09aee97cedcb12730c12d27c933258e55c"
 baixado_em: "2026-12-22"
 ---
 
@@ -40,7 +40,7 @@ Parágrafo Único - A não representação personalizada do que trata esta Lei, 
 
 Sala das Sessões, em Natal, 13 de dezembro de 2005.
 
-Rogério Marinho - Presidente Sargento Siqueira - Vice - Presidente Edivan Martins - Membro
+Rogério Marinho - Presidente Sargento Siqueira - Vice - Presidente Edivan Martins- Membro
 
 Publicada no Diário Oficial do Município de: 19/01/2006.
 

@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/7358"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2002/7358/lei05387-02.pdf"
 sha256_fonte: "146b9ab641ab19cf3818e78872ae49fb9ada498133724117542d64b714783b53"
-sha256_texto: "34519c6d1a436506d8590896c450e18dcdf4080753c3a5f05758a13c7bd76b85"
+sha256_texto: "8607a96cafd3cfdb47c848c2d0526ac34770be794fdc21c0472951f369a874a4"
 baixado_em: "2026-12-22"
 ---
 
@@ -44,9 +44,7 @@ Parágrafo Único - Para efeito de cálculo da média de que trata o caput deste
 
 **Art. 5º** - O número de jornais a serem adquiridos, por cada escola pública, deverá obedecer à proporção de um impresso de cada jornal para cada 300 (trezentos) alunos, ou fração superior a 50% (cinqüenta por cento) deste número.
 
-**Art. 6º** - Para aplicação efetiva e eficaz dos dispositivos contidos na presente Lei, a Secretaria Municipal
-
-de Educação fica autorizada a promover capacitação e treinamento para os profissionais da educação, em todos os níveis, para viabilizar a manutenção dos jornais e informar corretamente ao alunado das notícias veiculadas nos periódicos.
+**Art. 6º** - Para aplicação efetiva e eficaz dos dispositivos contidos na presente Lei, a Secretaria Municipal de Educação fica autorizada a promover capacitação e treinamento para os profissionais da educação, em todos os níveis, para viabilizar a manutenção dos jornais e informar corretamente ao alunado das notícias veiculadas nos periódicos.
 
 **Art. 7º** - A presente Lei será regulamentada pelo Poder Executivo no prazo de 90 (noventa) dias, a contar da data de sua publicação.
 

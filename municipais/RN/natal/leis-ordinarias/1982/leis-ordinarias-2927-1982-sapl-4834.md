@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/4834"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1982/4834/lei02927-82.pdf"
 sha256_fonte: "a63a1319bdb6ecbdbc7141e6079870655e921e34af8d7f0f68d567687eefba49"
-sha256_texto: "453c5a21cac9b287657afedd0c12a62d61e54a79b620c2ea2d483f886368729f"
+sha256_texto: "66560df5430dafa826c35c6639c5716ac3e513e984a9f1c272d0da7a0b155ceb"
 baixado_em: "2026-12-22"
 ---
 
@@ -138,9 +138,7 @@ XXVI- RAIMUNDA DE SOUZA LIMA, o terreno situado no bairro de Mãe Luiza, com os 
 
 NORTE- Terreno Foreiro Municipal.....................c/ 24,75m SUL- Terreno Foreiro Municipal.......................c/ 24,75m LESTE- Terreno Foreiro Municipal.....................c/ 3,90m OESTE- 6a. Travessa João XXIII.......................c/ 3,15m
 
-XXVII- EDUARDO BARBOZA DE LIMA, o terreno situado na bairro de Mãe Luiza, com os seguintes
-
-limites e dimensões: Área: 226,69m2
+XXVII- EDUARDO BARBOZA DE LIMA, o terreno situado na bairro de Mãe Luiza, com os seguintes limites e dimensões: Área: 226,69m2
 
 NORTE- Terreno Foreiro Municipal.....................c/ 35,70m SUL- Terreno Foreiro Municipal.......................c/ 35,70m LESTE- Terreno Foreiro Municipal.....................c/ 6,70m OESTE- Rua Bonfim....................................c/ 6,00m
 

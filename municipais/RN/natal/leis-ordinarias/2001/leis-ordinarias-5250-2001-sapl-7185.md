@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/7185"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2001/7185/lei05250-01.pdf"
 sha256_fonte: "d829bed6d0283ccb470a682d4019c8d8f4c0b1b92cacb932231f52f131257c2c"
-sha256_texto: "9f6013e44e7a281b09ec9f88aa7ba9b83a07a6e00436d4fa56afeacbdb8ed1b3"
+sha256_texto: "ca6592e4abba104edd136f1c1777985e3e1d875bbd8f81a113917e6f3d92d9aa"
 baixado_em: "2026-12-22"
 ---
 
@@ -78,9 +78,7 @@ IV - Estabelecer a implementação do saneamento sem agressão ao meio ambiente,
 
 Parágrafo Único - As tarifas serão fixadas em atenção aos princípios da abrangência social do serviço e a universalidade de acesso da população aos seus benefícios, bem como ser fixada em escala progressiva, em função da quantidade e destinação do uso.
 
-**Art. 7º** - A entidade concessionária deverá investir em abastecimento de água e esgotamento sanitário, no mínimo, o equivalente ao percentual de 10% (dez por cento) do faturamento bruto
-
-pertinente à prestação de serviços no âmbito do Município de Natal.
+**Art. 7º** - A entidade concessionária deverá investir em abastecimento de água e esgotamento sanitário, no mínimo, o equivalente ao percentual de 10% (dez por cento) do faturamento bruto pertinente à prestação de serviços no âmbito do Município de Natal.
 
 **Art. 8º** - A concessão prevista nesta Lei efetivar-se-á mediante contrato, do qual, sem prejuízo de outras, constarão como cláusulas essenciais:
 

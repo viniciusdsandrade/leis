@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/7900"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2008/7900/lei05870-08.pdf"
 sha256_fonte: "654c55201fe8ebea46aa4d56ecc94db2f5ba30a4c823f4e78bb0e15650275afb"
-sha256_texto: "82207023d139836994bf3e6c3479831b53eeeae25fa5a079619fc09d16845768"
+sha256_texto: "461a9c39d4f422f4cb9754809d68256559bbf1725786f4a33f670cb71658bace"
 baixado_em: "2026-12-22"
 ---
 
@@ -60,9 +60,7 @@ III - as atividades de gestão, de apoio e logística;
 
 **§ 1º** - Os resultados da avaliação de desempenho do servidor, computados periodicamente em sistema especialmente destinado para tal finalidade, serão convertidos em pontuação, conforme previsto em regulamento, para fins de aferição dos valores individuais do Prêmio de Avaliação de Desempenho.
 
-**§ 2º** - O Prêmio de Avaliação de Desempenho somente será concedido aos servidores que estiverem em exercício
-
-de atividade no âmbito da Secretaria Municipal de Saúde, incluídos os ocupantes de cargo de provimento em comissão, que obtiverem o nível mínimo de desempenho definido na regulamentação da presente Lei.
+**§ 2º** - O Prêmio de Avaliação de Desempenho somente será concedido aos servidores que estiverem em exercício de atividade no âmbito da Secretaria Municipal de Saúde, incluídos os ocupantes de cargo de provimento em comissão, que obtiverem o nível mínimo de desempenho definido na regulamentação da presente Lei.
 
 **§ 3º** - O Prêmio de Avaliação de Desempenho não se integra à remuneração nem aos proventos de aposentadoria ou pensão do servidor e não servirá de base de cálculo para outro benefício ou vantagem nem para a contribuição à seguridade social.
 

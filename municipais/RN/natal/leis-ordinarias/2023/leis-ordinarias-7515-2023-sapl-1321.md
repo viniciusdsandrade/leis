@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/1321"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2023/1321/lei_ordinaria_no_7515_2023.pdf"
 sha256_fonte: "abd0aa359ffbedaceeaeba43095018346d9d85ddea87bc578a63ea5fc320deaf"
-sha256_texto: "874def2cb0cb6c79fe3350c0bc03f0879b409ec4e24612c032487f17a966de61"
+sha256_texto: "beb113046f0117d9a642230643024d3ff984a0da68a37d1e8f2ed59cf37c33f1"
 baixado_em: "2026-12-22"
 ---
 
@@ -32,9 +32,7 @@ O PRESIDENTE DA CÂMARA MUNICIPAL DO NATAL, FAÇO SABER que a Câmara Municipal 
 
 DA POLÍTICA MUNICIPAL DE CULTURA
 
-**Art. 2º** A política municipal de cultura estabelece o papel do Poder Público Municipal na gestão da cultura, explicita os direitos culturais que devem ser assegurados a todos os munícipes e define pressupostos que fundamentam as políticas,
-
-programas, projetos e ações formuladas e executadas pela Prefeitura Municipal do Natal, com a participação da sociedade, no campo da cultura.
+**Art. 2º** A política municipal de cultura estabelece o papel do Poder Público Municipal na gestão da cultura, explicita os direitos culturais que devem ser assegurados a todos os munícipes e define pressupostos que fundamentam as políticas, programas, projetos e ações formuladas e executadas pela Prefeitura Municipal do Natal, com a participação da sociedade, no campo da cultura.
 
 #### CAPÍTULO I
 
@@ -108,9 +106,7 @@ Art. 13.Cabe ao Poder Público Municipal promover e proteger as infinitas possib
 
 **Art. 14.** A política cultural deve contemplar as expressões que caracterizam a diversidade cultural do Município, abrangendo toda a produção nos campos das culturas populares, artísticas e das demais cadeias produtivas culturais
 
-**Art. 15.** Cabe ao Poder Público Municipal promover diálogos interculturais, nos planos local, regional, nacional e internacional, considerando as diferentes concepções de dignidade humana, presentes em todas as culturas, como
-
-instrumento de construção da paz, moldada em padrões de coesão, integração e harmonia entre os cidadãos, as comunidades, os grupos sociais, os povos e nações.
+**Art. 15.** Cabe ao Poder Público Municipal promover diálogos interculturais, nos planos local, regional, nacional e internacional, considerando as diferentes concepções de dignidade humana, presentes em todas as culturas, como instrumento de construção da paz, moldada em padrões de coesão, integração e harmonia entre os cidadãos, as comunidades, os grupos sociais, os povos e nações.
 
 ##### SEÇÃO II
 
@@ -126,9 +122,7 @@ DA DIMENSÃO CIDADÃ DA CULTURA
 
 **Art. 20.** O direito à participação na vida cultural deve ser assegurado igualmente às pessoas com deficiência, que devem ter garantidas condições de acessibilidade e oportunidades de desenvolver e utilizar seu potencial criativo, artístico e intelectual.
 
-**Art. 21.** O estímulo à participação da sociedade nas decisões de política cultural deve ser efetivado por meio da criação e articulação de conselhos paritários, com os
-
-representantes dasociedade democraticamente eleitos pelos respectivos segmentos, bem como, da realização de conferências e da instalação de colegiados, comissões e fóruns.
+**Art. 21.** O estímulo à participação da sociedade nas decisões de política cultural deve ser efetivado por meio da criação e articulação de conselhos paritários, com os representantes dasociedade democraticamente eleitos pelos respectivos segmentos, bem como, da realização de conferências e da instalação de colegiados, comissões e fóruns.
 
 ##### SEÇÃO III
 
@@ -286,9 +280,7 @@ c) Sistema Municipal de Informações e Indicadores Culturais – SMIIC;
 
 d) Programa Municipal de Formação na Área da Cultura – PROMFAC.
 
-**Parágrafo único.** O Sistema Municipal de Cultura – SMC estará articulado com os demais sistemas municipais ou políticas setoriais, em especial, da educação, da comunicação, da ciência e tecnologia, do planejamento urbano, do desenvolvimento
-
-econômico e social, da indústria e comércio, das relações internacionais, do meio ambiente, do turismo, do esporte, da saúde, dos direitos humanos e da segurança, conforme regulamentação.
+**Parágrafo único.** O Sistema Municipal de Cultura – SMC estará articulado com os demais sistemas municipais ou políticas setoriais, em especial, da educação, da comunicação, da ciência e tecnologia, do planejamento urbano, do desenvolvimento econômico e social, da indústria e comércio, das relações internacionais, do meio ambiente, do turismo, do esporte, da saúde, dos direitos humanos e da segurança, conforme regulamentação.
 
 ##### SEÇÃO II
 

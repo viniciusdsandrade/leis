@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/6030"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1992/6030/lei04108-92.pdf"
 sha256_fonte: "4c193554f04b1450ccade6939e8206998ab90befce0d6fe956ca063d8455fcdd"
-sha256_texto: "c94157a3b2a45468a0a572610568801053bee341055d01fbb657b3c18b52adde"
+sha256_texto: "146994031e31be169ddc1d7471bc1df7c74f10859f193caa706f4151d4f9c28d"
 baixado_em: "2026-12-22"
 ---
 
@@ -90,9 +90,7 @@ Art. 11- Em face da implantação do presente Plano, será concedido ao funcion�
 
 **Art. 13** - O Poder Executivo Municipal e autorizado a fixar lotação ideal dos funcionários dos órgãos da Administração Direta e Autárquica, ao regulamentar esta Lei.
 
-Art. 14- Após a implantação do presente Plano e ascensão funcional se fará observando-se
-
-processo seletivo entre os que preencham os mesmos requisitos sempre que houver vaga, na forma estabelecida em regulamento.
+Art. 14- Após a implantação do presente Plano e ascensão funcional se fará observando-se processo seletivo entre os que preencham os mesmos requisitos sempre que houver vaga, na forma estabelecida em regulamento.
 
 Parágrafo Único - O funcionário detentor do curso 1º, 2º e 3º graus, que vêm ocupando cargo não compatível com seu grau de escolaridade, passará integrar o grupo correspondente, ao nível inicial, de acordo com a ocorrência de vaga e o regulamento desta Lei.
 

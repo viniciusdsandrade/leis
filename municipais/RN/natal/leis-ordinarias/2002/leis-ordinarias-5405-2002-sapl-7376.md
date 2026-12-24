@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/7376"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2002/7376/lei05405-02.pdf"
 sha256_fonte: "48a3e4fa23f7b636e9926ef55854ffa34bdfa426413a2384556f8c14dccb2309"
-sha256_texto: "e7ca2b3df8138582cd2995a670f412bb084ca5d49520275b56ad3f78fccbb135"
+sha256_texto: "c480af57c222ea38bd55ffb051f4dc7bfb404ba6c837210484a89bdfdb852cdd"
 baixado_em: "2026-12-22"
 ---
 
@@ -42,9 +42,7 @@ O PREFEITO MUNICIPAL DE NATAL, Faço saber que a Câmara Municipal aprovou e eu 
 
 **Art. 7º** - Ficam os responsáveis por imóveis dotados de piscinas obrigados a manter tratamento adequado da água, de forma a não permitir a instalação ou proliferação do mosquito.
 
-**Art. 8º** - Nas residências, nos estabelecimentos comerciais, em instituições públicas e privadas, bem
-
-como em terrenos, nos quais existam caixas d'água, ficam os responsáveis obrigados a mantê-las permanentemente tampadas, com vedação segura, para impedir a proliferação do mosquito.
+**Art. 8º** - Nas residências, nos estabelecimentos comerciais, em instituições públicas e privadas, bem como em terrenos, nos quais existam caixas d'água, ficam os responsáveis obrigados a mantê-las permanentemente tampadas, com vedação segura, para impedir a proliferação do mosquito.
 
 **Art. 9º** - A Secretaria Municipal de Saúde desenvolverá ação de distribuição de caixas d'água em residências de pessoas de menor poder aquisitivo, quando a situação constatada pela fiscalização assim exigir.
 

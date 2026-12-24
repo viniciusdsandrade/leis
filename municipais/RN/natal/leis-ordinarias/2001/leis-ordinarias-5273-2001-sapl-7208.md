@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/7208"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2001/7208/lei05273-01.pdf"
 sha256_fonte: "ce42519b3c7b5ccf61196549677cabbdbe2a32083116b0d7e31fcfa7dc5d1205"
-sha256_texto: "36842d01b52552435277b173e782146f2a6d14c31374ac9e27bcfc6e6e689571"
+sha256_texto: "3fc4784379ead4447df9f7bc58cfa2a97d424e012a86f916f9d9409417d9114d"
 baixado_em: "2026-12-22"
 ---
 
@@ -50,9 +50,7 @@ IV - Subzona que compreende o terraço fluvial (T2) - SZ4.
 
 **§ 2º** - Os usos do solo, densidade demográfica e demais prescrições urbanísticas para as subzonas de que trata este artigo são os constantes do Anexo III (Quadro de Prescrições Urbanísticas).
 
-**§ 3º** - Com exceção do uso unifamiliar, todos os demais usos serão precedidos de
-
-licenciamento ambiental, aprovado pelo órgão ambiental do município.
+**§ 3º** - Com exceção do uso unifamiliar, todos os demais usos serão precedidos de licenciamento ambiental, aprovado pelo órgão ambiental do município.
 
 **Art. 5º** - Fica estabelecida uma faixa de 20 (vinte) metros, medidos horizontalmente a partir do contato com a Subzona SZ2, em direção a Av. dos Caiapós, constituindo o limite da expansão urbana, conforme Anexo II, mapa de Zoneamento Ambiental e Uso Potencial.
 

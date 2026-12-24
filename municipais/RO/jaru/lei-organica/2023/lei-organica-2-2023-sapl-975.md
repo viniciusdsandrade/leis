@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.jaru.ro.leg.br/norma/975"
 fonte_texto: "https://sapl.jaru.ro.leg.br/media/sapl/public/normajuridica/2023/975/lei_3656.pdf"
 sha256_fonte: "916a77197228dc43aaa308db779fe69b76d0c1f7948022acccda3996ae3cc0fb"
-sha256_texto: "9a9d5353f925bcdd338338c91fe028b8c84cd592676631258c834f168b2baf8a"
+sha256_texto: "55492f5753e1769e7298dbdfe1aed608cd0e38dd161fa638885824f3422e519e"
 baixado_em: "2026-10-15"
 ---
 
@@ -31,9 +31,9 @@ Lei Orçamentária Anual (Lei nº 3.390, de 30 de novembro de 2022) distribuído
 
 Suplementação (+): R$ 1.344.764,51
 
-04.122.0007.1014.0000 - Ampliação e Reforma do Centro Comercial Urbano 4.4.90.51 - Obras e Instalações R$ 1.296.365,55 F.R.: 1.700
+02 - Poder Executivo 02.04.00 - Secretaria Municipal de Administração, Finanças e Orçamento 04.122.0007.1014.0000 - Ampliação e Reforma do Centro Comercial Urbano 4.4.90.51 - Obras e Instalações R$ 1.296.365,55 F.R.: 1.700 1 Recursos do Exercício Corrente
 
-04.122.0007.1014.0000 - Ampliação e Reforma do Centro Comercial Urbano 4.4.90.51 - Obras e Instalações R$ 48.398,96 F.R.: 2.700 2 Recursos de Exercícios Anteriores
+02 - Poder Executivo 02.04.00 - Secretaria Municipal de Administração, Finanças e Orçamento 04.122.0007.1014.0000 - Ampliação e Reforma do Centro Comercial Urbano 4.4.90.51 - Obras e Instalações R$ 48.398,96 F.R.: 2.700 2 Recursos de Exercícios Anteriores
 
 **Art. 2º** O crédito aberto na forma do artigo anterior será coberto com recursos provenientes de superávit financeiro, excesso de arrecadação e anulação de dotação orçamentária, fonte de recursos STN (MSC) 1.700, Recursos do Exercício Corrente - Outras Transferências de Convênios ou Instrumentos Congêneres da União, e fonte de recursos STN (MSC) 2.700, Recursos do Exercício Corrente - Outras Transferências de Convênios ou Instrumentos Congêneres da União.
 
@@ -45,7 +45,7 @@ Anulação (-): R$ 148.951,95
 
 Lei 3656 de 18/12/2023, assinado na forma da Lei Complementar nº 16/2020 (ID: 2049424 e CRC: 54F11DDC). Pág: 1/3
 
-04.122.0007.1030.0000 - Construção, Ampliação ou Reforma de Bens Imóveis 3.3.90.39 - Outros Serviços de Terceiros - Pessoa Jurídica R$ - 148.951,95 F.R.: 1.501
+02 - Poder Executivo 02.04.00 - Secretaria Municipal de Administração, Finanças e Orçamento 04.122.0007.1030.0000 - Construção, Ampliação ou Reforma de Bens Imóveis 3.3.90.39 - Outros Serviços de Terceiros - Pessoa Jurídica R$ - 148.951,95 F.R.: 1.501 1 Recursos do Exercício Corrente
 
 **Art. 3º** Faz parte desta Lei Anexo I - Memória de cálculo.
 
@@ -82,4 +82,3 @@ A autenticidade deste documento pode ser conferida no site transparencia.jaru.ro
 Documento publicado no diário oficial municipal do dia 19/12/2023, edição 491, página 17 e código verificador 15593. Referência: Processo nº 19-14267/2023. Docto ID: 2049424 v1
 
 Lei 3656 de 18/12/2023, assinado na forma da Lei Complementar nº 16/2020 (ID: 2049424 e CRC: 54F11DDC). Pág: 3/3
-

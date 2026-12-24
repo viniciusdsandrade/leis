@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/3850"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1971/3850/lei02006-71.pdf"
 sha256_fonte: "9a8fc31ebe4270226b427fa88f65ced2ea9f4104f3b2e5ceba0066c70b5d140d"
-sha256_texto: "37220be4d2640e58adc4ee23f6c0f594cb99a3dcd135e5daca652a3ada6e000a"
+sha256_texto: "df7c1304544dd62301dd3463569dfed6b94f637ba0bf381c07e03b5c97538467"
 baixado_em: "2026-12-22"
 ---
 
@@ -46,9 +46,7 @@ IV - rede de iluminação pública, com ou sem posteamento para distribuiçao do
 
 V - escola primária ou posto de saúde, a uma distancia máxima de 3 (tres) quilometros do imóvel considerado.
 
-§ 2o. - Consideram-se também zona urbana as áreas urbanas ou em expansao urbana, constantes de loteamento aprovados pelos órgão competentes, destinados à habitação, à
-
-industria ou ao comércio, mesmo localizados fora da zona definida no parágrafo anterior.
+§ 2o. - Consideram-se também zona urbana as áreas urbanas ou em expansao urbana, constantes de loteamento aprovados pelos órgão competentes, destinados à habitação, à industria ou ao comércio, mesmo localizados fora da zona definida no parágrafo anterior.
 
 § 3o. - O Executivo fixará, periodicamente, o perímetro da zona definida neste artigo, podendo ela abranger, desde logo, as áreas a que se refere o parágrafo anterior.
 
@@ -254,9 +252,7 @@ a) a falta de comunicaçãoo da aquisicao do imóvel;
 
 b) a falta de comunicaçãoo de quaisquer atos ou circunstancias que possam afetar a incidencia ou cálculo do imposto.
 
-**Art. 34** - Os tabeliaes e escrivaes, que lavrarem, registrarem ou averbarem, atos, termos, escrituras ou contratos concernentes a bens imóveis, sem a prova de quitação ou isenção dos tributos municipais a eles relativos, ficam sujeitos a multa correspondentes ao valor do
-
-imposto devido pelo imóvel objeto desses atos, termos, escrituras ou contratos.
+**Art. 34** - Os tabeliaes e escrivaes, que lavrarem, registrarem ou averbarem, atos, termos, escrituras ou contratos concernentes a bens imóveis, sem a prova de quitação ou isenção dos tributos municipais a eles relativos, ficam sujeitos a multa correspondentes ao valor do imposto devido pelo imóvel objeto desses atos, termos, escrituras ou contratos.
 
 **Art. 35** - As multas cominadas nesta Lei, não excluem a correcao monetaria do crédito Tributário, e poderao ser cobradas cumulativamente, se diversas forem as infrações.
 
@@ -336,9 +332,7 @@ III - o terreno pertencente a sindicato, cooperativa de classe, círculo operár
 
 **Art. 48** - As certidoes de quitação com a Fazenda Pública Municipal, relativamente a contribuintes sujeitos exclusivamente ao imposto sobre a propriedade predial e territorial urbana, Teráo validade por 6 (seis) meses, se, outro não for o período de pagamento das parcelas a que se refere o Artigo 26, desta Lei.
 
-**Art. 49** - O Executivo Municipal poderá transferir a estabalecimentos bancários, o
-
-recebimento do imposto sobre a propriedade predial e territorial urbana, nos termos em que for fixado em regulamento.
+**Art. 49** - O Executivo Municipal poderá transferir a estabalecimentos bancários, o recebimento do imposto sobre a propriedade predial e territorial urbana, nos termos em que for fixado em regulamento.
 
 **Art. 50** - Ficam revogadas expressamente os artigos 159 a 181 da Lei no. 1.788, de 31 de dezembro de 1968, bem assim todas as disposições que colidam com a presente Lei.
 

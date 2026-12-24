@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/4075"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2024/4075/lei_no_7.803_2024.pdf"
 sha256_fonte: "ff403f851aa991c6298eb21623feca60aef6bddec91105bbe2e73acf10496340"
-sha256_texto: "1f6059d8427e68dde24721e8ffc8cebeccf9211bc67637071be694b7d5343a63"
+sha256_texto: "6befb8060e57671add725a032cc5c08398ce2d6a906814921064e78d90d282fc"
 baixado_em: "2026-12-22"
 ---
 
@@ -36,9 +36,7 @@ Dos Cargos de Natureza Política e Legislativa
 
 **§ 2º** O Grupo Específico de Apoio às Atividades de Representação Político-Parlamentar é constituído de cargos de provimento em comissão, de livre nomeação e exoneração, de recrutamento amplo, e indicação do Vereador titular do respectivo Gabinete, com efeitos a partir da posse e respectivo exercício, proibida a retroação.
 
-**§ 3º** Compete ao Vereador a administração do seu Gabinete, indicando quem deva ser nomeado para assisti-lo ou assessorá-lo, estando os ocupantes dos cargos
-
-previstos neste artigo, lotados nos respectivos Gabinetes Parlamentares, respeitados a qualificação e os demais requisitos legais.
+**§ 3º** Compete ao Vereador a administração do seu Gabinete, indicando quem deva ser nomeado para assisti-lo ou assessorá-lo, estando os ocupantes dos cargos previstos neste artigo, lotados nos respectivos Gabinetes Parlamentares, respeitados a qualificação e os demais requisitos legais.
 
 **§ 4º** Os ocupantes dos cargos referidos neste artigo são subordinados diretamente ao Vereador titular do Gabinete, prestando-lhe assessoramento em questões parlamentares, administrativas e políticas, inclusive em atividades externas no interesse do mandato parlamentar, competindo ao Vereador a responsabilidade pelo controle do serviço e da frequência, cuja forma é estabelecida por Ato da Mesa da Câmara Municipal do Natal.
 
@@ -148,9 +146,7 @@ IV – exercer outras funções que lhe sejam atribuídas, compatíveis com o ca
 
 #### CAPÍTULO II DAS DISPOSIÇÕES GERAIS E FINAIS
 
-**Art. 13.** Os cargos de provimento em comissão são de livre nomeação e exoneração, nos termos do artigo 37, inciso II da Constituição Federal, devendo o seu
-
-provimento ocorrer conforme a sua natureza e peculiaridade, atendidos os requisitos contidos nesta Lei.
+**Art. 13.** Os cargos de provimento em comissão são de livre nomeação e exoneração, nos termos do artigo 37, inciso II da Constituição Federal, devendo o seu provimento ocorrer conforme a sua natureza e peculiaridade, atendidos os requisitos contidos nesta Lei.
 
 **Art. 14.** O quadro de Assessor Parlamentar é constituído do total 377 (trezentos e setenta e sete) cargos, sendo este quantitativo de cargos distribuído nos respectivos níveis, na forma como segue:
 
@@ -186,9 +182,7 @@ VI – 04 (quatro) cargos de nível 6, símbolo AP-6.
 
 **Art. 16.** Os atos de nomeação e exoneração serão baixados pela Mesa da Diretora da Câmara Municipal de Natal e publicados no Diário Oficial do Município.
 
-**Art. 17.** O quantitativo de 377 (trezentos e setenta e sete) cargos em comissão, identificados como sendo da estrutura de assessoramento dos gabinetes dos
-
-vereadores, constituídos a partir da Lei nº 6.882/2019, serão extintos na data da implementação desta Lei.
+**Art. 17.** O quantitativo de 377 (trezentos e setenta e sete) cargos em comissão, identificados como sendo da estrutura de assessoramento dos gabinetes dos vereadores, constituídos a partir da Lei nº 6.882/2019, serão extintos na data da implementação desta Lei.
 
 **Art. 18.** Os cargos previstos nos arts. 14 e 15, da Lei nº 6.882/2019, passam a ser denominados como Assessor Legislativo são escalonados nos níveis de 1 a 5, com os respectivos símbolos, AL-1, AL-2, AL-3, AL-4 e AL-5, e o previsto no Art. 16, passará a ser denominado Assistente Administrativo, símbolo AA, todos fazendo parte da estrutura administrativa, destinados ao assessoramento das Comissões Parlamentares Permanentes ou Transitórias.
 

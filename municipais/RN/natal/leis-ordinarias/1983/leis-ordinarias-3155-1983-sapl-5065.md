@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/5065"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1983/5065/lei03155-83.pdf"
 sha256_fonte: "24a68b7152ec04b0654a5ce464940e7347387bcf59fc1aa86aecba177dc8af71"
-sha256_texto: "f81c2f21c595f6b5483cbc45abd55f2916e8ddd019e1c6038f8e3ca9178a691f"
+sha256_texto: "1e64c9e8c488b6060751c0a5540bc2b8499cffb615dfa3088aecd51b562563f7"
 baixado_em: "2026-12-22"
 ---
 
@@ -38,9 +38,7 @@ III - NOEMIA ALVES DA SILVA, o terreno situado no bairro das Rocas, com os segui
 
 IV - PETSON KEULEN DE SOUZA E OUTROS, o terreno situado no bairro das Rocas, com os seguintes limites e dimensoes: Area 50.09m2 NORTE - Terreno Foreiro Municipal c/1.50m + 1.50m SUL - Rua Francisco Bicalho c/5.00m LESTE - Terreno Foreiro Municipal c/14.10m OESTE - Terreno Foreiro Municipal c/5.20m + 9.00m
 
-V - MARIA DE LOURDES BARBOSA, o terreno situado no bairro das Rocas, com os seguintes limites e
-
-dimensoes: Area 159.00m2 NORTE - Terreno Foreiro Municipal c/30.00m SUL - Terreno Foreiro Municipal c/30.00m LESTE - Travessa Santo Antonio c/5.30m OESTE - Rua Ferreira Itajuba c/5.30m
+V - MARIA DE LOURDES BARBOSA, o terreno situado no bairro das Rocas, com os seguintes limites e dimensoes: Area 159.00m2 NORTE - Terreno Foreiro Municipal c/30.00m SUL - Terreno Foreiro Municipal c/30.00m LESTE - Travessa Santo Antonio c/5.30m OESTE - Rua Ferreira Itajuba c/5.30m
 
 VI - MARIA DE FATIMA SOUZA, o terreno situado no bairro das Rocas, com os seguintes limites e dimensoes: Area 123.17m2 NORTE - Terreno Foreiro Municipal c/21.80m SUL - Terreno Foreiro Municipal c/21.80m LESTE - Rua Dr. Miranda c/5.40m OESTE - Terreno Foreiro Municipal c/5.90m
 

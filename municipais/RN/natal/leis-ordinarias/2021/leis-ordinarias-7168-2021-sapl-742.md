@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/742"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2021/742/pl_249.21.1.pdf"
 sha256_fonte: "b0c31ced8c1b6f595af587cb2e5303a9bb256c25b59dac0e94ccf78949f007c8"
-sha256_texto: "aea72baffcba7aedd1e6b2f0e2539f9b2068af741032dc079a5900a88939ae4a"
+sha256_texto: "313a6813f9e21c810a36c196b485162f48065c13469b05f44462a2a90bdd1f15"
 baixado_em: "2026-12-22"
 ---
 
@@ -498,9 +498,7 @@ VI – adequar à legislação municipal à legislação federal.
 
 Decreto do Chefe do Executivo Municipal.
 
-**Art. 51.** Fica o Poder Executivo autorizado, mediante Decreto, a transpor, remanejar, transferir ou utilizar, total ou parcialmente, as dotações
-
-orçamentárias, programas, projetos e atividades aprovados na Lei Orçamentária do Exercício de 2022, através de créditos adicionais, em decorrência da extinção, transformação, transferência, incorporação, desmembramento de órgãos e entidades, bem como, alterações de suas competências ou atribuições, mantida a estrutura programática, expressa por categoria de programação, metas e objetivos, assim como, respectivo detalhamento por esfera orçamentária, grupos de natureza de despesa, fonte de recursos e modalidade de aplicação em até 10% (dez por cento), do valor total da despesa fixada no orçamento, excetuando -se as despesas com pessoal, saúde e educação.
+**Art. 51.** Fica o Poder Executivo autorizado, mediante Decreto, a transpor, remanejar, transferir ou utilizar, total ou parcialmente, as dotações orçamentárias, programas, projetos e atividades aprovados na Lei Orçamentária do Exercício de 2022, através de créditos adicionais, em decorrência da extinção, transformação, transferência, incorporação, desmembramento de órgãos e entidades, bem como, alterações de suas competências ou atribuições, mantida a estrutura programática, expressa por categoria de programação, metas e objetivos, assim como, respectivo detalhamento por esfera orçamentária, grupos de natureza de despesa, fonte de recursos e modalidade de aplicação em até 10% (dez por cento), do valor total da despesa fixada no orçamento, excetuando -se as despesas com pessoal, saúde e educação.
 
 **Art. 52.** O Poder Executivo deverá elaborar e publicar no Diário Oficial no prazo de 30 (trinta) dias a contar da data da publicação da Lei Orçamentária Anual para 2022, o Decreto da Programação Financeira, estabelecendo os limites mensais de despesas e desembolso financeiro por órgão e por categoria de despesa, os quais serão discriminados em anexos e as Metas Bimestrais de Arrecadação, nos termos dos arts. 8º e 13º da Lei Federal nº 101/2000, em consonância com as disposições dos arts. 47 e 50 da Lei Federal nº 4.320/1964.
 

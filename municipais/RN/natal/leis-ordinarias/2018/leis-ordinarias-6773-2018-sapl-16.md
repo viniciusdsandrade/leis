@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/16"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2018/16/lei_no_6773.18.pdf"
 sha256_fonte: "05593e767f96b579430f77f67ff88328c52bb2fd8616b7693020331ed3f8d64d"
-sha256_texto: "520ca8ed23399dd6e9e1555aad55d5ab5e6c2fb76b3715daae712c318e4d0a1d"
+sha256_texto: "adbe5c3b5131f32d4079da18ed9eabd3de5782a5c96bb55acfab46a5909d9214"
 baixado_em: "2026-12-22"
 ---
 
@@ -36,9 +36,7 @@ O PREFEITO MUNICIPAL DE NATAL, Faço saber que a Câmara Municipal aprovou e eu 
 
 **§ 5°** - implementar medidas e promover política de auxílio às famílias e cuidadores das pessoas com Doença de Alzheimer, para identificar as necessidades individuais de cada paciente e propor um processo assistencial na realização de exames médicos periódicos e específicos e tratamento fisioterápico, de terapia ocupacional, de fonoaudiologia, de terapia ocupacional, psicológico, de estimulação física e comportamental, nutricional, dietético e outros que venham beneficiar o paciente e, principalmente, aqueles que cuidam dos mesmos, para atenuar as dificuldades de ambos.
 
-**Art. 2º** - O Poder Executivo junto ao órgão gestor de saúde poderá realizar convênios e parcerias com entidades de direito público ou privado, clínicas especializadas e rede hospitalar, visando incentivar e propor melhorias no tratamento e no acompanhamento dos pacientes e promover orientação e apoio aos familiares e cuidadores das Pessoas
-
-com Doença de Alzheimer.
+**Art. 2º** - O Poder Executivo junto ao órgão gestor de saúde poderá realizar convênios e parcerias com entidades de direito público ou privado, clínicas especializadas e rede hospitalar, visando incentivar e propor melhorias no tratamento e no acompanhamento dos pacientes e promover orientação e apoio aos familiares e cuidadores das Pessoas com Doença de Alzheimer.
 
 **Art. 3º** - Deverá ser implantado um Banco de Dados para o devido cadastramento de todos os pacientes com Doença de Alzheimer no Município, objetivando diagnosticar os casos já existentes e futuros para o efetivo controle da doença, acompanhamento e levantamento estatístico da mesma.
 

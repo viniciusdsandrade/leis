@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/5937"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1991/5937/lei04015-91.pdf"
 sha256_fonte: "a30e8e9444bab79ec2d830ec5d9fbf60351ba6ff3f464f403418b7410ee331f5"
-sha256_texto: "3fb4bc3e12959670d2220d3e18680ab357e3a9b27b0ecff7a9cc94c63736a6c7"
+sha256_texto: "a89b84794ebf1d37418f62fc0e289e1002d5e8f1aea96d0c1081c68774d5cde9"
 baixado_em: "2026-12-22"
 ---
 
@@ -48,9 +48,7 @@ O Prefeito Municipal de Natal, Faço saber que a Câmara Municipal aprovou e eu 
 
 ##### SEÇÃO I Das Diretrizes Comuns
 
-**Art. 8º** - Os Orçamentos Fiscal e de Seguridade Social compreenderão todos os órgãos e fundos
-
-dos Poderes do Município, abrangendo a administração direta, autarquias, sociedades de economia mista, empresas públicas e fundações, instituídas ou mantidas pelo Município.
+**Art. 8º** - Os Orçamentos Fiscal e de Seguridade Social compreenderão todos os órgãos e fundos dos Poderes do Município, abrangendo a administração direta, autarquias, sociedades de economia mista, empresas públicas e fundações, instituídas ou mantidas pelo Município.
 
 Parágrafo Único- Os investimentos das empresas públicas e das sociedades de economia mista referidas neste artigo constarão, também, do Orçamento de Investimentos, conforme dispõe o art. 93, parágrafo 5º, inciso I, da Lei Orgânica.
 

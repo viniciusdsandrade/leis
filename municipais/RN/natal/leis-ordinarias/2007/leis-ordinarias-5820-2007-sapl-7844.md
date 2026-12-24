@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/7844"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2007/7844/lei05820-07.pdf"
 sha256_fonte: "83757b86a280aae581b21d46416134feb17da131b286f8e8893607201cc48972"
-sha256_texto: "43a3843543657ac0826d0e38ad31414617df38704a5ee4f807052ba297ccc02b"
+sha256_texto: "358c891e87cbabb9df277473da05ae98a27f239e71fcfcd3cf3f0346f340ab21"
 baixado_em: "2026-12-22"
 ---
 
@@ -102,7 +102,7 @@ II - Executar estudos a pedido dos parlamentares, desde que formulados por escri
 
 Sala das Sessões, em Natal, 23 de outubro de 2007.
 
-Dickson Nasser - Presidente Aquino Neto - Primeiro Secretário Geraldo Neto - Segundo Secretário
+Dickson Nasser -Presidente Aquino Neto - Primeiro Secretário Geraldo Neto - Segundo Secretário
 
 Publicada no Diário Oficial do Município de: 01 de novembro de 2007.
 

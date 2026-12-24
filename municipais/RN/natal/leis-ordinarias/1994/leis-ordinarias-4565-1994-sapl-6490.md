@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/6490"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1994/6490/lei04565-94.pdf"
 sha256_fonte: "def10bf0800173a1609a3f532dd06100202fc27125ef9a9dcc12797b37f51151"
-sha256_texto: "9c34282997d61b37ef9d4a3703162ed507fabad2c47a2a5466b27b1d4c96447c"
+sha256_texto: "cb65aa376f7803ac349eb3fb82e960a918176949d0047ed009b6d3037dc67690"
 baixado_em: "2026-12-22"
 ---
 
@@ -94,9 +94,7 @@ Parágrafo Único - Fica autorizado a transferência para a Fundação, das dota
 
 **Art. 16** - Fica o Poder Executivo autorizado a abrir crédito especial de R$ 400.000,00 (quatrocentos mil reais), para fazer face as despesas decorrentes desta Lei.
 
-**Art. 17** - Esta Lei entra em vigor na data de sua publicação, revogando-se as disposições em
-
-contrário.
+**Art. 17** - Esta Lei entra em vigor na data de sua publicação, revogando-se as disposições em contrário.
 
 Sala das Sessões, em Natal, 05 de setembro de 1994
 

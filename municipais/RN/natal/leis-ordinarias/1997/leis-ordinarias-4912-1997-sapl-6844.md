@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/6844"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1997/6844/lei04912-97.pdf"
 sha256_fonte: "aa9d274d87786166e8f973f82d2d53649788b9b45f4d00ca73df94b68e38e781"
-sha256_texto: "86b1baa0cc3f21464bdaedd4366b92bf31235f1d37b6f9e0bfcb571eac3cd3d1"
+sha256_texto: "bb82248ad9b3e78c31c4e4dc5c68647e4dea6bab1a0075c9e2db806becc0517d"
 baixado_em: "2026-12-22"
 ---
 
@@ -34,9 +34,7 @@ ART. 2º - A Zona de Proteção Ambiental de que trata esta Lei limita-se ao nor
 
 ART. 3º - A ZPA-4 a que se refere esta Lei, com base no Zoneamento Ambiental, conforme anexo II, está dividida em 03 (três) subzonas a saber: I. Subzona que compreende as feições de flancos de dunas, os corredores dunares e a associação de dunas e corredores interdunares - SZ1; II. Subzona que corresponde à associação de tabuleiro costeiro e corredores interdunares - SZ2; III. Subzona que corresponde as feições planas ou suavemente onduladas de tabuleiro costeiro - SZ3.
 
-ART. 4º - A SZ1, para os efeitos desta Lei, são as áreas que apresentam condições de fragilidade ambiental, estando subdividida, de acordo com o anexo II, nos seguintes setores: I. As encostas de dunas com relevo oblíquo de declividade entre 20% (vinte por cento) e 40% (quarenta por cento) e os corredores dunares e interdunares com relevo plano e suavemente ondulados - SZ1-A; II. A associação de dunas e corredores interdunares, onde apresenta as feições de relevo e cobertura vegetal mais conservada - SZ1-B; III. Os topos de dunas, com relevo suavemente ondulado, compreendendo as cristas das
-
-dunas com largura de 50m (cinqüenta metros) - SZ1-C.
+ART. 4º - A SZ1, para os efeitos desta Lei, são as áreas que apresentam condições de fragilidade ambiental, estando subdividida, de acordo com o anexo II, nos seguintes setores: I. As encostas de dunas com relevo oblíquo de declividade entre 20% (vinte por cento) e 40% (quarenta por cento) e os corredores dunares e interdunares com relevo plano e suavemente ondulados - SZ1-A; II. A associação de dunas e corredores interdunares, onde apresenta as feições de relevo e cobertura vegetal mais conservada - SZ1-B; III. Os topos de dunas, com relevo suavemente ondulado, compreendendo as cristas das dunas com largura de 50m (cinqüenta metros) - SZ1-C.
 
 **§ 1º** - Visando assegurar suas funções ambientais de valor cênico-paisagístico e de drenagem de águas pluviais, a subzona SZ1-A poderá ser utilizada de acordo com um plano e/ou projeto de recuperação dos compartimentos, com vegetação nativa.
 

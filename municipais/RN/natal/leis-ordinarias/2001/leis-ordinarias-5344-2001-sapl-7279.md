@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/7279"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2001/7279/lei05344-01.pdf"
 sha256_fonte: "f6e01b6106e93c5e471f9175473b6e41f49122e6baecd095fbc2b86959e74f5d"
-sha256_texto: "72abeb0b938e563a230893a6d4e257f56c35a9ae0c51ec5ec8d4f0f4c4676799"
+sha256_texto: "099c520de97327a55db044e40df10a0ba44ceda0fab78f00c3bebec04c09490c"
 baixado_em: "2026-12-22"
 ---
 
@@ -40,9 +40,7 @@ O PREFEITO MUNICIPAL DE NATAL, Faço saber que a Câmara Municipal aprovou e eu 
 
 Parágrafo Único - A referida alienação fica acondicionada ao compromisso firmado pela entidade beneficiária de redirecionar as águas pluviais através das calhas projetadas, de acordo com o croqui de fls. 08, constante do respectivo procedimento administrativo.
 
-**Art. 6º** - Fica a Procuradoria Geral do Município autorizada a adotar as providências necessárias à
-
-efetivação desta alienação de forma amigável, assinando em nome da Prefeitura Municipal do Natal, acordos, termos e escrituras.
+**Art. 6º** - Fica a Procuradoria Geral do Município autorizada a adotar as providências necessárias à efetivação desta alienação de forma amigável, assinando em nome da Prefeitura Municipal do Natal, acordos, termos e escrituras.
 
 **Art. 7º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 

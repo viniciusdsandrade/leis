@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/8653"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2016/8653/lei06604-16.pdf"
 sha256_fonte: "97d2821968154c73127203f7f49982a0d4968f50f7bd9e6434dc7a2b5a47ec5e"
-sha256_texto: "de17493742b0e57526afa6176a3e89e3513a03c873af25ad8e9fb1cc2259a1e0"
+sha256_texto: "7247b908842321e818246a44c763a4a0faf91975163c3449c08d02d65d4490a1"
 baixado_em: "2026-12-22"
 ---
 
@@ -54,9 +54,7 @@ III - a repressão, consubstanciada prioritariamente na atuação de combate à 
 
 **Art. 3º.** São princípios do SISMUD:
 
-I - o respeito aos direitos fundamentais da pessoa humana, especialmente quanto à sua autonomia e à sua
-
-liberdade;
+I - o respeito aos direitos fundamentais da pessoa humana, especialmente quanto à sua autonomia e à sua liberdade;
 
 II - o respeito à diversidade e às particularidades sociais, culturais e comportamentais dos diferentes grupos sociais;
 

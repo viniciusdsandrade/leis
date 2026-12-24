@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/8638"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2015/8638/lei06589-15.pdf"
 sha256_fonte: "c36f3c60cc027207c5a8a1cd5d5445a06414ddcdd28eaccf1e80f33401f6cded"
-sha256_texto: "c54279fadc6cf175fa21ed8cc304b9e604e4f6d4dd05e4adfcf191aebea08101"
+sha256_texto: "9450f78419a1a18ce530ab29a380c0204de206da8fee1e63c76ad9fa5a34f7c2"
 baixado_em: "2026-12-22"
 ---
 
@@ -52,9 +52,7 @@ VI - a previsão de outros programas de cooperação técnica entre ambas as cid
 
 VII - a realização de acordos bilaterais visando à troca de conhecimentos sobre raízes técnicas, folclóricas e musicais de cada um dos municípios constantes desta Lei;
 
-VIII - a busca do incremento do intercâmbio estudantil entre as escolas municipais, com a instituição de
-
-prêmios aos melhores alunos, promoção de viagens de estudo, de turismo popular e criação de comitês de apoio formados por pais e professores;
+VIII - a busca do incremento do intercâmbio estudantil entre as escolas municipais, com a instituição de prêmios aos melhores alunos, promoção de viagens de estudo, de turismo popular e criação de comitês de apoio formados por pais e professores;
 
 IX - programar mecanismos periódicos de intercâmbios entre as agendadas ambientais para compartilhar experiências e adotar políticas públicas compartilhadas que auxiliem na transição para uma economia sustentável;
 

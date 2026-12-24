@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/5179"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1984/5179/lei03265-84.pdf"
 sha256_fonte: "b7a25e53eeed5d916b1dc4225e3f09440d20a60db3c5f725da114ce3d8e95bf9"
-sha256_texto: "42749ebb7fc2547f56e2be5f357a25d2c5e80ee1adfcb0065cabcfbff2acb4c7"
+sha256_texto: "3a6fe152840b86344118b9ceeb5af1367ee935bd69036e2149fe7dcb40bf90fc"
 baixado_em: "2026-12-22"
 ---
 
@@ -42,9 +42,7 @@ III- MANOEL LAURINDO DE SOUZA, o terreno situado no bairro de Dix-Sept Rosado, c
 
 NORTE- Av. Antonio Basilio c/ 4,30m SUL- Terreno Foreiro Municipal c/ 5,20m LESTE- Terreno Foreiro Municipal c/ 23,10m OESTE- Terreno Foreiro Municipal c/ 23,10m
 
-IV- EXPEDITO PEREIRA DA SILVA, o terreno situado no bairro de Dix-Sept Rosado, com os
-
-seguintes limites e dimensoes: Area: 27,24m2
+IV- EXPEDITO PEREIRA DA SILVA, o terreno situado no bairro de Dix-Sept Rosado, com os seguintes limites e dimensoes: Area: 27,24m2
 
 NORTE- Vila Delfino c/ 3,15m SUL- Terreno Foreiro Municipal c/ 3,15m LESTE- Terreno Foreiro Municipal c/ 8,65m OESTE- Terreno Foreiro Municipal c/ 8,65m
 

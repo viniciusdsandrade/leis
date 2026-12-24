@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/7563"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2004/7563/lei05566-04.pdf"
 sha256_fonte: "bc90d5537247d32b1a456d93e6bebfba97b798d89d48d12054f5e3eac3dbb73a"
-sha256_texto: "e067e0b7ccd09bdc92e12ed9cb3a9876a16b8c75da0a5bcabd0caa0b6adc5a02"
+sha256_texto: "28065ff8410cde79e684d5780900d3a7477031fee09f5537f9305701a21b2d46"
 baixado_em: "2026-12-22"
 ---
 
@@ -62,9 +62,7 @@ II - Quanto ao imóvel:
 
 a) ser lindeiro à via pública existente e contar com a infra-estrutura necessária;
 
-b) corresponder a lotes com área mínima de oitenta e seis metros quadrados (86m²), com testada mínima de oito
-
-metros (8m);
+b) corresponder a lotes com área mínima de oitenta e seis metros quadrados (86m²), com testada mínima de oito metros (8m);
 
 c) a área edificada não pode ser inferior a vinte e nove metros quadrados (29m²);
 

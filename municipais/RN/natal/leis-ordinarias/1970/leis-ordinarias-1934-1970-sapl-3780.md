@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/3780"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1970/3780/lei01934-70.pdf"
 sha256_fonte: "aaf209692f088c5bf63dd5d5404a0395b79921997f71f7f4e7c6e004b45c71d3"
-sha256_texto: "b0dffbe9fed4bee9b0bd1934e95de07515ee523bafb5de62fb5a31d5438bb8e8"
+sha256_texto: "d631e17eea2ec0e0d914cdeab429e03a9deb5afe89062f0544fc3982d5ef47ec"
 baixado_em: "2026-12-22"
 ---
 
@@ -42,9 +42,7 @@ IV - Fornecimento regular de água, diariamente, por toda área servida pela res
 
 V - Pagar multa variavel de uma a cem vezes o valor do Salário mínimo mensal vigente a epoca da aplicação da penalidade, por dia, nos casos de falta de cumprimento de qualquer clausula do contrato; salvo casos fortuitos ou motivo de força maior, devidamente comprovados pela Fiscalização, atraves de relatorio circunstanciado ao prefeito e a câmara Municipal.
 
-**Art. 3o** - O Chefe do Poder Executivo, designara um Engenheiro, ja pertencente ao
-
-quadro do pessoal da Prefeitura, para a função de Fiscal do município, junto a Companhia de águass e Esgotos do Rio Grande do Norte.
+**Art. 3o** - O Chefe do Poder Executivo, designara um Engenheiro, ja pertencente ao quadro do pessoal da Prefeitura, para a função de Fiscal do município, junto a Companhia de águass e Esgotos do Rio Grande do Norte.
 
 **Art. 4o** - Somente com a autorização legislativa Seráo concedidos reajustamentos de tarifas, salvo os casos regulados por Lei Federal.
 

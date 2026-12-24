@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/7019"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1999/7019/lei05087-99.pdf"
 sha256_fonte: "4c496fc9e4e5d9fdb101b4369ce573ed36a518487a3685e47c512f815cd468b0"
-sha256_texto: "a49d7d04f71f89872910cfe0090c925d0e94c677fc451c0beddd756550519d0a"
+sha256_texto: "d9478887ba02350d137e71767cca202b51c4ab2072a74d5d2028177c833a8212"
 baixado_em: "2026-12-22"
 ---
 
@@ -50,9 +50,7 @@ a) esta exigência poderá ser suprida mediante convênios com entidades públic
 
 **Art. 4º** - Serão desenvolvidas campanhas sistemáticas, nos diversos meios de comunicação, objetivando o combate ao preconceito, à discriminação e à falta de solidariedade para com os portadores de deficiência.
 
-**Art. 5º** - A prática de atos discriminatórios contra os portadores de deficiência física, mental
-
-ou sensorial, estará sujeita as seguintes penalidades.
+**Art. 5º** - A prática de atos discriminatórios contra os portadores de deficiência física, mental ou sensorial, estará sujeita as seguintes penalidades.
 
 I- advertência;
 

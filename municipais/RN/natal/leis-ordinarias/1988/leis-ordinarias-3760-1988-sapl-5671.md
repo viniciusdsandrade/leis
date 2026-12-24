@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/5671"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1988/5671/lei03760-88.pdf"
 sha256_fonte: "484ae13d0d99a9efb76276a97e3e8089e8d3b49c336c3a6e23412dcd69c3f4c4"
-sha256_texto: "db457a1396c41b60ea13a9ece6a7283c894c864230a00ba0753b1167b4c21624"
+sha256_texto: "ea534a606ec9d4b44f409aedc9ee00e1491721680fcc0c46bdf18d784191b9c0"
 baixado_em: "2026-12-22"
 ---
 
@@ -78,9 +78,7 @@ XX- Violoncelistas - 02
 
 XXI- Contrabassista - 01
 
-Art. 4º- A Banda Sinfônica é dirigida por um regente titular de formação superior específica e de
-
-notório conhecimento na prática de reger, responsável por sua direção técnica e administrativa.
+Art. 4º- A Banda Sinfônica é dirigida por um regente titular de formação superior específica e de notório conhecimento na prática de reger, responsável por sua direção técnica e administrativa.
 
 Art. 5º- Os componentes da Banda Sinfônica da Cidade do Natal, terão a seguinte classificação: A- Excelente nível técnico B- Muito bom nível técnico
 

@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/8417"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2013/8417/lei06372-13.pdf"
 sha256_fonte: "875db0459bb5566ba7bcd36c5286760691b7539862c48da36556f6d5c1fd08e4"
-sha256_texto: "7b408b1fb56146eb428eefb38764f450871d769a099adee38409ad19b2d61c7b"
+sha256_texto: "df6241d74f1c52f2573ec9ba8a8fb605e89ee86534339c7c5ef8388af057f29a"
 baixado_em: "2026-12-22"
 ---
 
@@ -48,9 +48,7 @@ II - Orçamento Fiscal Receita: 1.687.529 Despesa:1.374.320
 
 III - Orçamento da Seguridade Social Receita: 492.871 Despesa: 806.080
 
-**Art. 3º** - A receita será realizada mediante a arrecadação de tributos, rendas e de outras receitas
-
-correntes e de capital, na forma da legislação vigente e discriminada no anexo I, a esta Lei, tendo sido estimada com o seguinte desdobramento: RECEITA - 2013
+**Art. 3º** - A receita será realizada mediante a arrecadação de tributos, rendas e de outras receitas correntes e de capital, na forma da legislação vigente e discriminada no anexo I, a esta Lei, tendo sido estimada com o seguinte desdobramento: RECEITA - 2013
 
 EmR$ 1.000,00 Valor Deduções Total Especificação (a) da Receita (a - b) Corrente (b) 1. RECEITAS CORRENTES 1.828.755 (119.153) 1.947.908 1.1 Receitas do Tesouro 1.795.838 (119.153) 1.914.991 Receita Tributária 398.359 398.359 Receita de Contribuições 89.183 89.183 Receita Patrimonial 27.799 27.799 Receita de Serviços 655 655 Transferências Correntes 1.139.174 (119.153) 1.258.327 Outras Receitas Correntes 65.264 65.264 Receitas Intra-orçamentárias Correntes 75.404 75.404
 

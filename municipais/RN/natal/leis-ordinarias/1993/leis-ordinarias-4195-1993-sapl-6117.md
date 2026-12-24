@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/6117"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1993/6117/lei04195-93.pdf"
 sha256_fonte: "95da15920b270be1f06b9f44e484a8e4356f921c694062ac3ee5eb3190358c9a"
-sha256_texto: "6e20702ab9fe450a78c596c2f798c67569972de2938df6ee9dfb248dbf35e2ad"
+sha256_texto: "9232182810a82b7e7d68979edcb75ec255bfcddc8fc988314dc9e2df6ad9cded"
 baixado_em: "2026-12-22"
 ---
 
@@ -56,9 +56,7 @@ I - não haja débito dos exercício anteriores;
 
 II - não seja cumulativa com outro qualquer benefício.
 
-Parágrafo Único - Ao contribuinte que se enquadrar nas condições deste artigo, fica excluída a
-
-redução prevista no parágrafo Único, do art. 12, da Lei n. 3.882, de 11 de dezembro de 1989.
+Parágrafo Único - Ao contribuinte que se enquadrar nas condições deste artigo, fica excluída a redução prevista no parágrafo Único, do art. 12, da Lei n. 3.882, de 11 de dezembro de 1989.
 
 **Art. 4º** - Esta Lei entra em vigor na data de sua publicação, ervogadas as disposições em contrário e especialmente o parágrafo Único do artigo 44 da Lei n. 3.882, de 11 de dezembro de 1989.
 

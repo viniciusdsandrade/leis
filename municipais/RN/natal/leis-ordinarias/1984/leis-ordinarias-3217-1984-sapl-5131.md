@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/5131"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1984/5131/lei03217-84.pdf"
 sha256_fonte: "a4dc2ee6b3a920699181d3dce29541e23887fb6d1861d6a1a2be5c4d480d837f"
-sha256_texto: "dbe762277ed935f99a454a748b08d6e5ff4d9befb3e0b0f270b51e22f2c0effe"
+sha256_texto: "9d2a4441364c0b5d1993041350ab0f63c97c69150e66b1724780539437b2789f"
 baixado_em: "2026-12-22"
 ---
 
@@ -38,9 +38,7 @@ III- SEVERINO COSME DE FARIAS, o terreno situado no bairro de Mae Luiza, com os 
 
 IV- LUIZ ANTONIO DO NASCIMENTO, o terreno situado no bairro de Mae Luiza, com os seguintes limites e dimensoes: Area: 125,97m2 NORTE- Terreno Foreiro Municipal c/ 22,10m SUL- Terreno Foreiro Municipal c/ 22,10m LESTE- Rua Sao Paulo c/ 5,70m OESTE- Terreno Foreiro Municipal c/ 5,70m
 
-V- ANTONIO BATISTA DE LIMA, o terreno situado no bairro de Mae Luiza, com os seguintes
-
-limites e dimensoes: Area: 137,36m2. NORTE- Terreno Foreiro Municipal c/ 20,35m SUL- Terreno Foreiro Municipal c/20,35m LESTE- Rua Jaboatao c/ 6,10m OESTE- CAERN c/ 7,40m
+V- ANTONIO BATISTA DE LIMA, o terreno situado no bairro de Mae Luiza, com os seguintes limites e dimensoes: Area: 137,36m2. NORTE- Terreno Foreiro Municipal c/ 20,35m SUL- Terreno Foreiro Municipal c/20,35m LESTE- Rua Jaboatao c/ 6,10m OESTE- CAERN c/ 7,40m
 
 VI- ANTONIO FRUTUOSO DA SILVA, o terreno situado no bairro de Mae Luiza, com os seguintes limites e dimensoes: Area: 106,20m2 NORTE- Terreno Foreiro Municipal c/ 6,00m SUL- Trav. Sao Pedro c/ 6,00m LESTE- Terreno Foreiro Municipal c/ 17,70m OESTE- Terreno Foreiro Municipal c/ 17,70m
 

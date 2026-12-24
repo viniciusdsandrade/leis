@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/8043"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2009/8043/lei06000-09.pdf"
 sha256_fonte: "72259d943a8fee95289cdb24a5748014d47de4b106c2af74b769233169c46c7c"
-sha256_texto: "f62fca8858a2e97ffb07344cd3af7101157eedf85606b1bf288d44e160c8992d"
+sha256_texto: "57e862ce60c8af8ef15104a4652df203962ce3ec3c84896aeb2a7fcfddd7f638"
 baixado_em: "2026-12-22"
 ---
 
@@ -40,9 +40,7 @@ A PREFEITA MUNICIPAL DE NATAL; Faço saber que a Câmara Municipal aprovou e eu 
 
 **Art. 6º** - As denúncias dos clientes e usuários serão apuradas pelo PROCON MUNICIPAL, órgão municipal encarregado de zelar pelo cumprimento desta Lei, concedendo-se direito de defesa a empresa denunciada.
 
-**§ 1º** - Os clientes e usuários prejudicados deverão se dirigir ao PROCON, preenchendo o formulário disponível, em 02 (duas) vias, entregando-se uma cópia do recebimento, em que fará constar o seu
-
-nome, a referência à empresa de telefonia, a data e uma sucinta referência ao fato, explicando o tempo de espera na fila.
+**§ 1º** - Os clientes e usuários prejudicados deverão se dirigir ao PROCON, preenchendo o formulário disponível, em 02 (duas) vias, entregando-se uma cópia do recebimento, em que fará constar o seu nome, a referência à empresa de telefonia, a data e uma sucinta referência ao fato, explicando o tempo de espera na fila.
 
 **§ 2º** - Serão aceitos os requerimentos elaborados pelos próprios clientes ou usuários, desde que apresentados em 02 (duas) vias e contendo as informações mencionadas no parágrafo anterior.
 

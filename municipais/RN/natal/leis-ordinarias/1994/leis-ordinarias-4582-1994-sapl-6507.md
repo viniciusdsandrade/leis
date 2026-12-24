@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/6507"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1994/6507/lei04582-94.pdf"
 sha256_fonte: "ab2641c0817820c88db2ec81f022cec6c04f25c46172fd8d13c31704c0439f92"
-sha256_texto: "c47a1959ae880b36da25d5073e464c338fe0b3543ee53975058912de7b3aa2a3"
+sha256_texto: "7abf3c590ffe9d6e028022c523e6521cb8338f866a8905c506a5e1493c8b538e"
 baixado_em: "2026-12-22"
 ---
 
@@ -56,9 +56,7 @@ a) 07 (sete) membros titulares e seus respectivos suplentes, representantes de e
 
 "Art. 12 - ...................
 
-**§ 2º** - As Comissões Especiais ou Setoriais são criadas pelo Conselho, integradas por seus pares e aprovadas por maioria, para o desempenho das tarefas especiais a que forem destinadas,
-
-sempre sob coordenação de 01 (um) Conselheiro Titular ou Suplente, respeitando o principio da paridade.
+**§ 2º** - As Comissões Especiais ou Setoriais são criadas pelo Conselho, integradas por seus pares e aprovadas por maioria, para o desempenho das tarefas especiais a que forem destinadas, sempre sob coordenação de 01 (um) Conselheiro Titular ou Suplente, respeitando o principio da paridade.
 
 **§ 5º** - O Conselho poderá convidar terceiros para prestar serviços de assessoria em matéria especifica, após a aprovação em reunião plenária."
 

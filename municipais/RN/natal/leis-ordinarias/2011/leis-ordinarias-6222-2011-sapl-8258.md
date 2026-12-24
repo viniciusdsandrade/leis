@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/8258"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2011/8258/lei06222-11.pdf"
 sha256_fonte: "8c6eeb609f65ddf545c8d80b1e17c0724b35081c002d03ab95fb97c289742856"
-sha256_texto: "3bb4c1057a7cf61f4606565ddbfa01e5fd17c054cf6af7987bb147e0040bdd9c"
+sha256_texto: "42f61f0583a6713258b11c9e925e4e21baa07750159d6046a8f4df08b8d7eedb"
 baixado_em: "2026-12-22"
 ---
 
@@ -60,9 +60,7 @@ III - Degradação da qualidade ambiental, a alteração adversa das caracterís
 
 **Art. 4º** - A responsabilidade técnica do estabelecimento será comprovada por declaração de firma individual, contrato social ou estatuto de pessoa jurídica ou pelo contrato de trabalho do profissional responsável.
 
-**Art. 5º** - O responsável técnico ambiental deverá produzir programas que garantam, tanto quanto
-
-possível, as condições de segurança ambiental, trabalho na prevenção de acidentes e nas medidas emergenciais nos possíveis acidentes.
+**Art. 5º** - O responsável técnico ambiental deverá produzir programas que garantam, tanto quanto possível, as condições de segurança ambiental, trabalho na prevenção de acidentes e nas medidas emergenciais nos possíveis acidentes.
 
 **§ 1º** - Os programas de que trata o caput, deverão estar à disposição na sede da empresa, nos edifícios, nas plantas industriais e, os casos de transporte deverão estar em posse do motorista, para as autoridades públicas consultarem a qualquer momento;
 

@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/8144"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2010/8144/lei06108-10.pdf"
 sha256_fonte: "baf5db642112f06beb2b24ce50c2a0f7ad0ad744788bffed77629a74127f366f"
-sha256_texto: "c7bf4454193c2bdab5605c44fde16c3b210a96553408efbe20761162b85893d6"
+sha256_texto: "18e5c26705201e84d6f08afa7389db7026be3df3908a769c6d0f7fe856f01e17"
 baixado_em: "2026-12-22"
 ---
 
@@ -52,9 +52,7 @@ g) no caso de associação civil, a aceitação de novos associados, na forma do
 
 h) proibição de distribuição de bens ou de parcela do patrimônio líquido em qualquer hipótese, inclusive em razão de desligamento, retirada ou falecimento de associado ou membro da entidade;
 
-i) previsão de incorporação integral do patrimônio, dos legados ou das doações que lhe foram destinados, bem como dos excedentes financeiros decorrentes de suas atividades, em caso de extinção ou desqualificação, ao patrimônio de outra organização social qualificada no âmbito do Município de Natal,
-
-da mesma área de atuação, ou ao patrimônio do Município, na proporção dos recursos e bens por ele alocados nos termos do contrato de gestão;
+i) previsão de incorporação integral do patrimônio, dos legados ou das doações que lhe foram destinados, bem como dos excedentes financeiros decorrentes de suas atividades, em caso de extinção ou desqualificação, ao patrimônio de outra organização social qualificada no âmbito do Município de Natal, da mesma área de atuação, ou ao patrimônio do Município, na proporção dos recursos e bens por ele alocados nos termos do contrato de gestão;
 
 II - haver aprovação, quanto ao cumprimento integral dos requisitos para sua qualificação, do Secretário ou Titular do órgão supervisor ou regulador da área de atividade correspondente ao seu objeto social, bem como do Conselho de Desenvolvimento do Município - CDM.
 
@@ -170,9 +168,7 @@ DO FOMENTO ÀS ATIVIDADES SOCIAIS
 
 **Art. 15** - Os bens móveis públicos permitidos para uso poderão ser permutados por outros de igual ou maior valor, desde que os novos bens integrem o patrimônio do Município.
 
-**Parágrafo único** - A permuta a que se refere este artigo dependerá de prévia avaliação do bem e expressa
-
-autorização do Poder Público.
+**Parágrafo único** - A permuta a que se refere este artigo dependerá de prévia avaliação do bem e expressa autorização do Poder Público.
 
 **Art. 16** - Fica facultado ao Poder Executivo o afastamento de servidor para as organizações sociais, com ônus para a origem.
 

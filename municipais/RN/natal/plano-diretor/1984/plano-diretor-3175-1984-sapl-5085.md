@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/5085"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1983/5085/lei03175-84.pdf"
 sha256_fonte: "3840fe62dca32748ac9102a0d07505f9f18c83be6610eeff300d07b5604a8f94"
-sha256_texto: "bf001e18efb3337c1c2b4001e392ffa061b34b68ec1f17b856e741de7ed6afec"
+sha256_texto: "b3c238d3a28d205177a17847c52821a4c51bde63b4e0cecd318452d28a28f8f7"
 baixado_em: "2026-12-22"
 data_no_cadastro: "1983-12-05"
 observacao_data: "Data com que as Leis 3607/1987, 3639/1987 e 4157/1992 citam o Plano Diretor (outras o citam pela da publicação, 29/02/1984); a ficha traz 05/12/1983, data do fecho na Câmara."
@@ -65,9 +65,7 @@ Anexo XII;
 
 XIII - Classificação e codificação das zonas de uso do solo - Anexo XIII;
 
-**Art. 2º** - Ficam sujeitos às disposições desta Lei os loteamentos, desmembramentos, remembramentos, arruamentos, edificações públicas e particulares, bem como quaisquer planos, projetos, obras e serviços públicos ou particulares, que afetam, direta ou indiretamente, a urbanização Físico - Territorial do Município, que dependerão, sempre de prévia aprovação do órgão incumbido de
-
-sua fiscalização.
+**Art. 2º** - Ficam sujeitos às disposições desta Lei os loteamentos, desmembramentos, remembramentos, arruamentos, edificações públicas e particulares, bem como quaisquer planos, projetos, obras e serviços públicos ou particulares, que afetam, direta ou indiretamente, a urbanização Físico - Territorial do Município, que dependerão, sempre de prévia aprovação do órgão incumbido de sua fiscalização.
 
 DOS OBJETIVOS E DIRETRIZES GERAIS
 
@@ -113,9 +111,7 @@ c) o planejamento do sistema de áreas verdes, preservando as atuais e promovend
 
 d) a distribuição dos equipamentos da rede escolar, compatibilizando-as com o sistema de áreas verdes e com os centros e setores vieinais;
 
-e) e definir a estrutura viária, hierarquizando-a de forma a otimizar o sistema de
-
-circulação, transporte e estacionamento;
+e) e definir a estrutura viária, hierarquizando-a de forma a otimizar o sistema de circulação, transporte e estacionamento;
 
 f) a expansão dos serviços públicos, fixando as prioridades a serem observadas pelas concessionárias;
 
@@ -385,9 +381,7 @@ Parágrafo Único - A atividade exercida na residência, na forma mantida no cap
 
 **§ 4º** - Os limites de uma zona industrial com qualquer outra são definidos por uma linha que passe pelo eixo da via ou logradouro delimitador, aplicando-se aos imóveis nela existente as prescrições relativas às zonas em que estiverem situados.
 
-**§ 5º** - Para os imóveis situados em vias ou logradouros que delimitem zonas de mesma
-
-densidade demográfico, prevalecerão os usos, prescrições urbanísticas e demais condições que permitam maior quantidade de usos.
+**§ 5º** - Para os imóveis situados em vias ou logradouros que delimitem zonas de mesma densidade demográfico, prevalecerão os usos, prescrições urbanísticas e demais condições que permitam maior quantidade de usos.
 
 **§ 6º** - No lote situado em mais de uma zona opostos e voltados para logradouros público para o qual esteja voltada sua frente.
 
@@ -513,9 +507,7 @@ G = 1,79 (L + R) Onde: G é gabarito ou altura a ser encontrado; L é largura to
 
 **§ 3º** - No caso de que trata o parágrafo anterior, o recreio coberto e os estacionamentos de veículos serão obrigatoriamente situados no andar correspondente ao da cota de soleira, conforme Anexo IX, fls. 7.
 
-**Art. 64** - O gabarito máximo permitido para edificações servidas por um único elevador será de 8 (oito) pavimentos, inclusive térreo, desde que a altura máxima do último pavimento não
-
-ultrapasse a 25,00 m (vinte e cinco metros) acima da cota da soleira de pavimento térreo.
+**Art. 64** - O gabarito máximo permitido para edificações servidas por um único elevador será de 8 (oito) pavimentos, inclusive térreo, desde que a altura máxima do último pavimento não ultrapasse a 25,00 m (vinte e cinco metros) acima da cota da soleira de pavimento térreo.
 
 **Art. 65** - As edificações de mais de 8 (oito) pavimentos ou com altura superior à estabelecida no artigo anterior, serão servidos ao mínimo por dois elevadores de passageiros.
 
@@ -559,9 +551,7 @@ b) índice de utilização - a relação entre a área total de construção e a
 
 c) índice de conforto - o fator de controle da densidade demográfica residencial, resultante da relação entre a área ao terreno e o número de unidades residenciais do prédio;
 
-d) recuo ou afastamento - a menor distância medida entre a divisa do terreno e o limite extenso
-
-da projeção horizontal da edificação, para cada um de seus pavimentos, podendo ser denominado de frente, ou frontal, de fundos e lateral, conforme se refira aos limites com logradouro ou vias públicas ou as divisas com outros lotes. Os limites com logradouros públicos serão sempre considerados como de frente. Na definição dos recuos não será levada em conta a projeção de beirais.
+d) recuo ou afastamento - a menor distância medida entre a divisa do terreno e o limite extenso da projeção horizontal da edificação, para cada um de seus pavimentos, podendo ser denominado de frente, ou frontal, de fundos e lateral, conforme se refira aos limites com logradouro ou vias públicas ou as divisas com outros lotes. Os limites com logradouros públicos serão sempre considerados como de frente. Na definição dos recuos não será levada em conta a projeção de beirais.
 
 **§ 2º** - Para efeito de aplicação dos recuos, os lotes com mais de uma frente voltadas para logradouros públicos, serão considerados como não tendo divisa de fundos, tratando-se como laterais as divisas que não sejam frontais nos termos da letra d do parágrafo anterior.
 
@@ -597,9 +587,7 @@ b) Áreas de sobrelojas nos termos do inciso III do Art. 68.
 
 elevador, além de apartamento para zelador que não tenham área superior a 40,00 m (quarenta metros quadrados).
 
-**Art. 72** - A quantidade de unidades residenciais permitidas em cada lote será obtida de pela
-
-expressão:
+**Art. 72** - A quantidade de unidades residenciais permitidas em cada lote será obtida de pela expressão:
 
 N = AT b onde: N designa o número máximo de unidades residenciais a ser obtido; AT é a área total do lote; b é o índice de conforto.
 
@@ -633,9 +621,7 @@ a) portaria, recepção e casa de força, nos usos industriais;
 
 b) garagem de ônibus e depósitos, nos usos comerciais.
 
-Parágrafo Único - O disposto neste artigo somente poderá ser aplicado quando não houve, para
-
-o logradouro considerado, plano de melhoramento que implique um recuo adicional ou mudança de alinhamento, salvo se levado em conta o novo alinhamento ou recuo.
+Parágrafo Único - O disposto neste artigo somente poderá ser aplicado quando não houve, para o logradouro considerado, plano de melhoramento que implique um recuo adicional ou mudança de alinhamento, salvo se levado em conta o novo alinhamento ou recuo.
 
 **Art. 77** - Os recuos mínimos, laterais e de fundo, prescritos nesta Lei, referem-se ao espaço livre resultante da distância a ser mantida entre a divisa lateral ou de fundo e um plano vertical paralelo às mesmas, denominado alinhamento de recuo lateral ou de fundo, que determina o limite máximo de aproximação da edificação ou qualquer elemento construtivo dela em relação à divisa.
 
@@ -699,9 +685,7 @@ b) saliência - a parte da edificação que avança além da fachada;
 
 c) reentrância - a parte da edificação que adianta a partir do plano do parâmetro: quando a profundidade da reentrância for maior que sua largura será considerada como área fechada para efeito de ventilação iluminação e insolação.
 
-**Art. 83** - Somente serão consideradas iluminados, ventilados e insolados os vãos voltados para áreas fechadas, quando possibilitarem a inscrição de círculo dos diâmetros variáveis em função dos usos e das finalidades dos compartimentos beneficiados e da altura dos pavimentos, de
-
-acordo com as seguintes expressões, aplicáveis para edificações residenciais, comerciais e de prestação de serviços:
+**Art. 83** - Somente serão consideradas iluminados, ventilados e insolados os vãos voltados para áreas fechadas, quando possibilitarem a inscrição de círculo dos diâmetros variáveis em função dos usos e das finalidades dos compartimentos beneficiados e da altura dos pavimentos, de acordo com as seguintes expressões, aplicáveis para edificações residenciais, comerciais e de prestação de serviços:
 
 D6 = 2,00 H > 10,00 m2 - para áreas principais fechadas. 1 =
 
@@ -731,9 +715,7 @@ III - As unidades domiciliares, quando conjugadas, constituir-se-ão em uma úni
 
 Parágrafo Único - O vínculo a que se refere o caput deste artigo somente falecerá em caso de demolição das casas agrupadas e a requerimento dos interessados, voltando o lote a seu estado de conformidade anterior para todos o efeitos.
 
-**Art. 88** - O lote destinado a edificação para uso residencial multifamiliar RM-1 não poderá comportar mais de 2 (duas) unidades domiciliares, cabenda a cada parcela correspondente, em área e testada mínimas, à metade do lote, obedecidas as prescrições do Anexo v em relação a
-
-cada zona.
+**Art. 88** - O lote destinado a edificação para uso residencial multifamiliar RM-1 não poderá comportar mais de 2 (duas) unidades domiciliares, cabenda a cada parcela correspondente, em área e testada mínimas, à metade do lote, obedecidas as prescrições do Anexo v em relação a cada zona.
 
 **Art. 89** - As edificações destinadas ao uso residencial multifamiliar RM-2 somente poderão constar de constar de blocos horizontais, comportando no máximo 6 (seis) unidades domiciliares conjugadas, devendo caber a cada uma parcela de terreno com testada mínima de 6,00 m (seis metros) e área não menor que 150,00 m2 (cento e cinqüenta metros quadrados), aplicando-se-lhes o disposto no art. 87 e seu parágrafo único.
 
@@ -1013,9 +995,7 @@ c) em setor de Vizinhança ... 9,00 m2 (nove metros quadrados) por habitantes.
 
 **§ 3º** - Quando, a juízo da Secretaria Municipal de Planejamento, o espaço necessário para vias de circulação for inferior ao estabelecido no inciso I, deste artigo, a área excedendo deverá ser adicionada à destinada a espaços verdes.
 
-**§ 4º** - As áreas verdes e as destinadas a usos institucionais não poderão ser localizadas em
-
-parcelas do terreno que, por sua configuração topográfica, apresentem declividade superior a 15% (quinze por cento), salvo se o proprietário promover a suas custas as correções necessárias, nem poderão ficar encravadas entre lotes, a juízo da Secretaria Municipal de Planejamento.
+**§ 4º** - As áreas verdes e as destinadas a usos institucionais não poderão ser localizadas em parcelas do terreno que, por sua configuração topográfica, apresentem declividade superior a 15% (quinze por cento), salvo se o proprietário promover a suas custas as correções necessárias, nem poderão ficar encravadas entre lotes, a juízo da Secretaria Municipal de Planejamento.
 
 **Art. 135** - Em virtude do pequeno tamanho da gleba a ser loteado ou em vista da necessidade de melhor localizar as áreas verdes e as destinadas a usos institucionais, deverá a Secretaria Municipal de Planejamento autorizar o proprietário a fazer a reserva dessas áreas fora do loteamento em locais indicados pela Prefeitura.
 
@@ -1081,9 +1061,7 @@ II - Certidão negativa de débitos emitida pela Secretaria Municipal de Finanç
 
 III - Certidão de inexistência de ônus de qualquer natureza sobre o imóvel ou declaração do credor, se houver, concordando com o arruamento ou loteamento;
 
-IV - Mapas plani-altimétricos, em 4 (quatro) vias, de área objeto do pedido, em escala 1:1000 ou 1:2000, com curvas de nível de metro em metro, amarradas à rede de triangulação e a uma
-
-referência de nível fornecidos pela Prefeitura, indicando com exatidão:
+IV - Mapas plani-altimétricos, em 4 (quatro) vias, de área objeto do pedido, em escala 1:1000 ou 1:2000, com curvas de nível de metro em metro, amarradas à rede de triangulação e a uma referência de nível fornecidos pela Prefeitura, indicando com exatidão:
 
 a) a área e seus limites;
 
@@ -1115,9 +1093,7 @@ SUB-SEÇÃOII DA APROVAÇÃO DE PALNO DE ARRUAMENTO E DE LOTEAMENTO
 
 **Art. 149** - Recebidas as diretrizes, o interessado poderá elaborar o plano de arruamento e de loteamento, que deverá ser apresentado em 4 (quatro) cópias, sendo uma em papel vegetal copiativo, todas assinadas pelo proprietário ou representante legal, e por profissional habilitado, com os seguintes documentos:
 
-I - Planta geral do arruamento ou loteamento, escala 1:1000 ou 1:2000, com curvas de nível de metro em metro, com vias de circulação quadras, zonas de uso, áreas verdes e destinadas a
-
-usos institucionais amarradas a um do vértices da triangulação fornecida pela Prefeitura, indicando com precisão as áreas e percentuais de:
+I - Planta geral do arruamento ou loteamento, escala 1:1000 ou 1:2000, com curvas de nível de metro em metro, com vias de circulação quadras, zonas de uso, áreas verdes e destinadas a usos institucionais amarradas a um do vértices da triangulação fornecida pela Prefeitura, indicando com precisão as áreas e percentuais de:
 
 a) terreno a ser submetido a arruamento ou loteamento;
 
@@ -1161,9 +1137,7 @@ a) descrição sucinta do arruamento, com suas características, destinação e 
 
 b) condições urbanísticas do arruamento e as limitações que incidam sobre os lotes e suas construções, além das que constem das diretrizes fornecidas pela Prefeitura.
 
-c) enumeração dos equipamentos urbanos, inclusive serviços públicos ou de utilização pública
-
-disponíveis no loteamento e adjacências e previsão dos que deverão ser implantados;
+c) enumeração dos equipamentos urbanos, inclusive serviços públicos ou de utilização pública disponíveis no loteamento e adjacências e previsão dos que deverão ser implantados;
 
 d) demonstração técnica da viabilidade de execução dos melhoramentos exigidos e dos equipamentos de serviços públicos ou de utilidade pública de responsabilidade do loteador, de concessionários e do Município, com estimativa dos respectivos custos, devendo em relação às concessionárias de serviços públicos de energia elétrica, telefone e água e esgotos anexar carta de compromisso a respeito;
 
@@ -1457,9 +1431,7 @@ III - Classe 3 - de 1 (uma) a 20 (vinte) unidades fiscais de referência.
 
 **§ 4º** - A reincidência, específica ou genérica, são causas de agravação da penalidade que, no caso de reincidência específica dentro do período de 1 (um) ano consistirá na agravação da multa no dobro anteriormente prevista, no mínimo.
 
-**Art. 207** - O embargo da obra consiste na proibição de prosseguir na sua execução enquanto
-
-não sanada a falta que deu lugar á sua aplicação e não paga a multa aplicada.
+**Art. 207** - O embargo da obra consiste na proibição de prosseguir na sua execução enquanto não sanada a falta que deu lugar á sua aplicação e não paga a multa aplicada.
 
 **Art. 208** - A cassação da licença implica no cancelamento do alvará concedido para execução da obra, que somente poderá prosseguir após novo processo de licenciamento.
 
@@ -1627,9 +1599,7 @@ d) Apreciar e opinar sobre os casos que lhe forem submetidos pela Secretaria Mun
 
 e) Apreciar e opinar sobre anteprojetos de alterações do Plano Diretor a serem submetidos ao Poder Legislativo;
 
-f) Elaborar, aprovar e reformar seu próprio Regimento, dispondo sobre a ordem dos trabalhos e
-
-sobre a constituição, grau de competência e funcionamento das Câmaras em que se desdobrar o Conselho Pleno.
+f) Elaborar, aprovar e reformar seu próprio Regimento, dispondo sobre a ordem dos trabalhos e sobre a constituição, grau de competência e funcionamento das Câmaras em que se desdobrar o Conselho Pleno.
 
 #### CAPÍTULO X DISPOSIÇÕES TRANSITÓRIAS
 
@@ -1663,9 +1633,7 @@ Publicado no diário oficial de 29/02/84.
 
 CLASSIFICAÇÃO E CODIFICAÇÃO DOS USOS DO SOLO
 
-À Para os efeitos desta Lei são estabelecidas as categorias de uso, a seguir individualizadas, com as respectivas siglas: 1-R - USO RESIDENCIAL 1.1 RU - Residencial Unifamiliar. 1 (uma) unidade domiciliar permanente por lote; 1.2 RM1 - Residencial Multifamiliar. 2 (duas) unidades domiciliares permanentes por lote, agrupadas
-
-horizontalmente (conjugadas); 1.3 RM2 - Residencial Multifamiliar. Conjunto de até 6 (seis) unidades domiciliares permanentes por lote, agrupadas horizontalmente (em série); 1.4 RM3 - Residencial Multifamiliar. 2 (duas) ou mais unidades domiciliares permanentes por lote, agrupadas verticalmente; 1.5 RM4 - Residencial Multifamiliar. 2 (duas) ou mais unidades domiciliares permanente por lote, agrupadas verticalmente, caracterizadas por apartamentos de apenas 1 (um) dormitório, além das demais dependências, tais como: sala, cozinha ou kitinete, sanitário (s) e dependência de serviço, sendo o mínimo permitido nesta categoria, de área útil igual ou
+À Para os efeitos desta Lei são estabelecidas as categorias de uso, a seguir individualizadas, com as respectivas siglas: 1-R - USO RESIDENCIAL 1.1 RU - Residencial Unifamiliar. 1 (uma) unidade domiciliar permanente por lote; 1.2 RM1 - Residencial Multifamiliar. 2 (duas) unidades domiciliares permanentes por lote, agrupadas horizontalmente (conjugadas); 1.3 RM2 - Residencial Multifamiliar. Conjunto de até 6 (seis) unidades domiciliares permanentes por lote, agrupadas horizontalmente (em série); 1.4 RM3 - Residencial Multifamiliar. 2 (duas) ou mais unidades domiciliares permanentes por lote, agrupadas verticalmente; 1.5 RM4 - Residencial Multifamiliar. 2 (duas) ou mais unidades domiciliares permanente por lote, agrupadas verticalmente, caracterizadas por apartamentos de apenas 1 (um) dormitório, além das demais dependências, tais como: sala, cozinha ou kitinete, sanitário (s) e dependência de serviço, sendo o mínimo permitido nesta categoria, de área útil igual ou
 
 maior de que 28,00 m (vinte e oito metros quadrados) e constituído no mínimo das seguintes dependências: sala, quarto, kitinete e banheiro.
 

@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/4740"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1981/4740/lei02835-81.pdf"
 sha256_fonte: "ceabf4d30558378b4a10d62bffc853e005cf4236120d69da3c21aeed59bec9d3"
-sha256_texto: "8edfe07266914d9d05d0003d9697a133020d5aed3834ed690a4d37e6721be467"
+sha256_texto: "6fd4654fc3f9d67b4ee0ef472dae6134a70311bd7082d0532b7989c3681ff3eb"
 baixado_em: "2026-12-22"
 ---
 
@@ -102,9 +102,7 @@ Norte - Terreno Foreiro Municipal.................... c/ 16,80m S u l - Terreno 
 
 Norte - Terreno Foreiro Municipal ........................... c/ 12,00m + 2,30 S u l - Terreno Foreiro Municipal .......................... c/ 14,30m Leste - Terreno Foreiro Municipal ........................... c/ 4,35m Oeste - Terreno Foreiro Municipal............................ c/ 1,55m e Travessa Areia Branca c/ .... 3,00m
 
-19- SEVERINA LIMA DE ARAÚJO, o terreno situado no bairro das Rocas, com os seguintes limites e
-
-dimensões
+19- SEVERINA LIMA DE ARAÚJO, o terreno situado no bairro das Rocas, com os seguintes limites e dimensões
 
 Norte - Terreno Foreiro Municipal.............................. c/ 3,80m + 3,15m S u l - Travessa Areia Branca................................... c/ 9,80m Leste - Terreno Foreiro Municipal............................... c/ 2,15m + 2,75m Oeste - Terreno Foreiro Municipal ............................... c/ 5,56m + 2,95m
 

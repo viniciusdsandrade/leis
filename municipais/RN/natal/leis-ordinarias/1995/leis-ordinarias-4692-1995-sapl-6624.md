@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/6624"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1995/6624/lei04692-95.pdf"
 sha256_fonte: "ad03faf8dfbe1cc8835dc04863d2ba3f8cb4ce12466f410767119b291d47a0b7"
-sha256_texto: "e8f681339cd483aeb09de3f694a22f69da9c8e0d3199f621e52e69bc9b9f0a5b"
+sha256_texto: "5dc1d749d96e1ab537fa9a2af40810aa4eb2b2e5453fea811fed78a4ff567a41"
 baixado_em: "2026-12-22"
 ---
 
@@ -82,9 +82,7 @@ I- fiscalizar , destinar, controlar e disciplinar a aplicação dos recursos ori
 
 II - intermediar os processos de doação, patrocínio e investimento dos incentivadores que queiram gozar de benefícios fiscais de competência do Município, analisando e aprovando os projetos e atividades esportivas submetidos à sua apreciação, emitindo os Certificados de Incentivo, apoiando e celebrando os convênios e fiscalizando a utilização dos recursos destinados aos Empreendedores;
 
-III - elaborar, em conjunto com as Federações Esportivas, o Calendário de Eventos Esportivos do Município, destinando verbas do Fundo Municipal de Apoio ao Esporte para a promoção das atividades programadas, bem como modificá-lo, sendo somente possível a alteração deste por deliberação da
-
-maioria absoluta de seus membros.
+III - elaborar, em conjunto com as Federações Esportivas, o Calendário de Eventos Esportivos do Município, destinando verbas do Fundo Municipal de Apoio ao Esporte para a promoção das atividades programadas, bem como modificá-lo, sendo somente possível a alteração deste por deliberação da maioria absoluta de seus membros.
 
 IV - elaborar seu Regimento Interno, devendo este ser submetido à aprovação pelo Chefe do Executivo;
 

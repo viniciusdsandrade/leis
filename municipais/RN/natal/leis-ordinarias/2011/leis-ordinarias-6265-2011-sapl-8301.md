@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/8301"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2011/8301/lei06265-11.pdf"
 sha256_fonte: "a6dee964471e00399eeb9bd76bcf971beaa68c9fb0fecb465d032361661a088e"
-sha256_texto: "46c882ff56b8455a42485f28cf55a52bf81e1daba3492172520407fbb1eea7c6"
+sha256_texto: "cb736fe3443153bfb07495972aef8e0811aca39e47fb2ce4e6c200902e60e51c"
 baixado_em: "2026-12-22"
 ---
 
@@ -50,9 +50,7 @@ VII - difundir informações, de forma clara e simplificada, sobre as doenças q
 
 VIII - difundir informações e conceitos, de forma clara e simplificada, sobre planejamento familiar, métodos contraceptivos, inclusive e principalmente sobre a cirurgia de vasectomia, suas características e outras informações que auxiliem na finalidade aqui enunciada;
 
-IX - desenvolver programas de informação e educação para adolescentes, conscientizando acerca do problema da gravidez precoce e doenças sexualmente transmissíveis - DST's/AIDS, a fim de reduzir suas
-
-incidências;
+IX - desenvolver programas de informação e educação para adolescentes, conscientizando acerca do problema da gravidez precoce e doenças sexualmente transmissíveis - DST's/AIDS, a fim de reduzir suas incidências;
 
 X - difundir informações sobre as conseqüências decorrentes do uso de bebidas alcoólicas, da prática do tabagismo, bem como por uso de quaisquer outros tipos de drogas, para a saúde corporal, mental e para as relações familiares, sociais e do trabalho.
 

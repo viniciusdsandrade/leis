@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/8338"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2011/8338/lei06302-11.pdf"
 sha256_fonte: "009ef4569e4cf1908e85bdd24a60418658c533811c6656e6c38216aa158e3806"
-sha256_texto: "459d7ae350b1e04a4dd1131a1b946eff8d6fbe4ae5d2f59f2b16d7395b942add"
+sha256_texto: "12e7689cce4e6d5eebc87e95cf0f52ae6f8c549119b369f8ddc5807b05ecd7ef"
 baixado_em: "2026-12-22"
 ---
 
@@ -38,9 +38,7 @@ Parágrafo Único - A área a ser doada foi avaliada por R$ 324.900,00 (trezento
 
 **§ 2º.** Para alienar o referido bem doado, a Fraternidade Franciscana Secular "Santa Clara" necessitará de autorização legislativa, sob pena de reversão do bem doado ao Patrimônio Municipal, independente de ação judicial.
 
-**§ 3º.** O descumprimento às prescrições constantes na presente Lei poderá ser comunicada por qualquer pessoa, em requerimento escrito, endereçado à Comissão de Constituição e Justiça
-
-da Câmara Municipal do Natal.
+**§ 3º.** O descumprimento às prescrições constantes na presente Lei poderá ser comunicada por qualquer pessoa, em requerimento escrito, endereçado à Comissão de Constituição e Justiça da Câmara Municipal do Natal.
 
 **Art. 3º** - Fica a Procuradoria Geral do Município autorizada a adotar as providências necessárias à efetivação desta alienação, assinando em nome da Prefeitura Municipal do Natal, acordos, termos e escrituras.
 

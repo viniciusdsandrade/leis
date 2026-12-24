@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/4842"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1982/4842/lei02935-82.pdf"
 sha256_fonte: "3ce8eb5b7fa89ec9b2c40d705eec94d815d60660e4ad6ab369b4748cd96e864a"
-sha256_texto: "ec923d13f3dad2002a8afef944404349baa769bf867f769562558b589ee9d760"
+sha256_texto: "b889e2d5e5fa54cb5528ae22ed0c2ea84d0e887d5e8d210490d5a7bc212ae940"
 baixado_em: "2026-12-22"
 ---
 
@@ -48,9 +48,7 @@ III- ANTÔNIO JOSÉ CORDEIRO, o terreno situado no bairro de Nazaré, com os seg
 
 NORTE - Terreno Foreiro Municipal.........c/ 6,30m SUL - Rua Joaquim Nabuco................c/ 6,50m LESTE - Terreno Foreiro Municipal.........c/ 20,30m OESTE - Rua Ferreira Itajubá..............c/ 20,30m
 
-IV - JOSÉ SIMIÃO TEIXEIRA, o terreno situado no bairro de Nazaré, com os seguintes limites e
-
-dimensões:
+IV - JOSÉ SIMIÃO TEIXEIRA, o terreno situado no bairro de Nazaré, com os seguintes limites e dimensões:
 
 Àrea 80,64m2
 

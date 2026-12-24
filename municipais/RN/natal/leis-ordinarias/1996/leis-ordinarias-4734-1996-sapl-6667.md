@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/6667"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1996/6667/lei04734-96.pdf"
 sha256_fonte: "1ad5b26a13114e40fff51b483a4d42a8dbac4344c0e40c1e1b3d3b5c57ee988e"
-sha256_texto: "eabb2eae8ade1354a231cc638c6ef82bc62410741a81f2251715c5f1654d2ffc"
+sha256_texto: "e73707208aaed80938d39733b2ed0950d5651f0cb055b0e14cf493c9e72c3b6e"
 baixado_em: "2026-12-22"
 ---
 
@@ -104,9 +104,7 @@ I- abrir créditos suplementares até o limite de 10% (dez por cento), do total 
 
 CAPÍTULO ÚNICO
 
-**Art. 8°** - Os valores das dotações alocadas a Câmara Municipal serão repassadas com
-
-obediência ao disposto no art. 96, da Lei Orgânica do Município do Natal.
+**Art. 8°** - Os valores das dotações alocadas a Câmara Municipal serão repassadas com obediência ao disposto no art. 96, da Lei Orgânica do Município do Natal.
 
 **Art. 9°** - É vedado o início de projetos que não constem da Lei Orçamentária. Art. 10 - Esta Lei entra em vigor na data de sua publicação tendo os seus efeitos a partir de 1º janeiro de 1996, revogadas as disposições em contrário. Sala das Sessões, em Natal, 0 4 de dezembro de 1995.
 

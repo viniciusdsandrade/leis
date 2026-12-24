@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/5130"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1984/5130/lei03216-84.pdf"
 sha256_fonte: "797c4119bafed60e4e50ade245ee5e8b6dfc12eedbc1311fc4a786a2cfafc30c"
-sha256_texto: "b50b0271e39f0166d81546d24c3aaedff26b0f15d0637d3ab24c8062410938f7"
+sha256_texto: "0c013830e07fe6442c6a31b2260c07814a6968bee2fe9cb02ff8849a7cce3fa6"
 baixado_em: "2026-12-22"
 ---
 
@@ -38,9 +38,7 @@ III- TEREZINHA DE JESUS BEZERRA DE AZEVEDO, o terreno situado no bairro de Dix-S
 
 IV- ANTONIO CLEMENTE DE ANDRADE, o terreno situado no bairro de Mae Luiza, com os seguintes e dimensoes: Area 105,40m2 NORTE- Terreno Foreiro Municipal c/ 5,00m SUL- Rua Nova c/ 6,70m LESTE- Terreno Foreiro Municipal c/ 18,00m OESTE- Terreno Foreiro Municipal c/ 18,00m
 
-V- FRANCISCA TEIXEIRA DE OLIVEIRA, o terreno situado no bairro de Mae Luiza, com os
-
-seguintes limites e dimensoes: Area 86,84m2 NORTE- Terreno Foreiro Municipal c/ 16,70m SUL- Terreno Foreiro Municipal c/ 16,70m LESTE- Terreno Foreiro Municipal c/ 5,50m OESTE- Rua Dr. Joao Soares de Araujo c/ 4,90m
+V- FRANCISCA TEIXEIRA DE OLIVEIRA, o terreno situado no bairro de Mae Luiza, com os seguintes limites e dimensoes: Area 86,84m2 NORTE- Terreno Foreiro Municipal c/ 16,70m SUL- Terreno Foreiro Municipal c/ 16,70m LESTE- Terreno Foreiro Municipal c/ 5,50m OESTE- Rua Dr. Joao Soares de Araujo c/ 4,90m
 
 VI- ANTONIO EVANGELISTA MONTEIRO, o terreno situado no bairro de Mae Luiza, com os seguintes limites e dimensoes: Area 84,70m NORTE- Terreno Foreiro Municipal c/ 22,00m SUL- Terreno Foreiro Municipal c/ 22,00m LESTE- Rua Dr. Joao Soares de Araujo c/ 4,10m OESTE- Terreno Foreiro Municipal c/ 3,60m
 

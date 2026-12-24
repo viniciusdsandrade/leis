@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/6770"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1997/6770/lei04838-97.pdf"
 sha256_fonte: "e0039fa7192af155868d43b611bc134e7c07a2e3c44ff1f02ce44c364228347d"
-sha256_texto: "835b38dc57cbceff31e17b2abb063f8427974505ce8b96f2bee21c49f71f11f6"
+sha256_texto: "a8f605953b3eb62533a055c6796ddf1ac835aa9adc4f37c401202dc9f7c91e3c"
 baixado_em: "2026-12-22"
 ---
 
@@ -94,9 +94,7 @@ Parágrafo Único - A Comissão de Acompanhamento e Fiscalização - CAF, poder�
 
 Parágrafo Único - Os certificados no caput do artigo terão prazo de validade de 01 (um) ano para sua utilização, a contar da data de sua expedição.
 
-**Art. 12** - O prazo estipulado para prestação de contas será de 60 (sessenta) dias a contar da conclusão do
-
-projeto.
+**Art. 12** - O prazo estipulado para prestação de contas será de 60 (sessenta) dias a contar da conclusão do projeto.
 
 **§ 1º** - Em nenhuma hipótese, o prazo de que trata o caput do artigo poderá ultrapassar 60 (sessenta) dias da validade do certificado.
 

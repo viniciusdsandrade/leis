@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/92"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2018/92/lei_no_6842.18.pdf"
 sha256_fonte: "6747c2790f9c397bbea3bced0c7e30b2b64dc31a01486f79630adfdef3d205a4"
-sha256_texto: "84851bf97fd0ab7ebfd6212bb4c00608def9d8ddb77f6fe6e756c6cbbf1335f9"
+sha256_texto: "5d5dac7260bb31b875c3e40b7a26f6dbca9c704ae221ca17ab7567be60159742"
 baixado_em: "2026-12-22"
 ---
 
@@ -142,9 +142,7 @@ VI - amortização da dívida;
 
 VII - outras despesas de capital.
 
-Parágrafo Único - As despesas e as receitas dos orçamentos fiscal e da seguridade social, bem como o conjunto dos dois orçamentos, serão apresentadas de forma sintética e
-
-evidenciando o total de cada um dos orçamentos.
+Parágrafo Único - As despesas e as receitas dos orçamentos fiscal e da seguridade social, bem como o conjunto dos dois orçamentos, serão apresentadas de forma sintética e evidenciando o total de cada um dos orçamentos.
 
 #### CAPÍTULO III DAS DIRETRIZES ESPECÍFICAS DO ORÇAMENTO PARTICIPATIVO
 
@@ -234,9 +232,7 @@ Parágrafo Único - Nas alocações de recursos mencionados no caput deste artig
 
 **§ 2º** - A elaboração do Projeto de Lei e a execução da Lei Orçamentária Anual, previstos neste artigo, serão efetuadas de modo descentralizado, sujeito ao cumprimento das técnicas e normas legais pertencentes às áreas de orçamento, contabilidade, programação e administração financeira.
 
-**Art. 15** - A Lei Orçamentária conterá dotação para Reserva de Contingência, constituída exclusivamente com recursos do orçamento fiscal, no valor de até dois por cento (2%) da Receita Corrente Líquida prevista para o orçamento de 2019, destinada ao atendimento de Passivos Contingentes e outros riscos, eventos fiscais imprevistos e à
-
-cobertura de despesas com pessoal e encargos da dívida pública e casos de calamidade pública legalmente reconhecida, na forma do art. 167, § 3º, da Constituição Federal.
+**Art. 15** - A Lei Orçamentária conterá dotação para Reserva de Contingência, constituída exclusivamente com recursos do orçamento fiscal, no valor de até dois por cento (2%) da Receita Corrente Líquida prevista para o orçamento de 2019, destinada ao atendimento de Passivos Contingentes e outros riscos, eventos fiscais imprevistos e à cobertura de despesas com pessoal e encargos da dívida pública e casos de calamidade pública legalmente reconhecida, na forma do art. 167, § 3º, da Constituição Federal.
 
 **Art. 16** - A Lei Orçamentária conterá dotações relativas a projetos a serem desenvolvidos por meio de parcerias público-privadas, reguladas pela Lei Federal nº 11.079, de 30 de dezembro de 2004, e pelas demais legislações em vigor.
 
@@ -274,9 +270,7 @@ b) que não tenham sua viabilidade técnica, econômica e financeira previamente
 
 c) sem autorização específica do Poder Legislativo.
 
-III - nenhum investimento cuja execução ultrapasse um exercício financeiro poderá ser
-
-iniciado sem prévia inclusão no Plano Plurianual - PPA.
+III - nenhum investimento cuja execução ultrapasse um exercício financeiro poderá ser iniciado sem prévia inclusão no Plano Plurianual - PPA.
 
 **Art. 23** - As receitas diretamente arrecadadas por órgãos, fundos e fundações instituídas e mantidas pelo Poder Público, bem como das empresas públicas, somente poderão ser programadas para cobrir despesas com investimentos se atenderem, prioritária e integralmente, suas necessidades de custeio administrativo e operacional, incluindo pessoal e encargos sociais, além do pagamento de juros, encargos e amortização de dívidas, contrapartida de convênios e operações de crédito.
 
@@ -414,9 +408,7 @@ a) A revisão geral anual de que trata o art. 37, X da Constituição Federal cu
 
 **Art. 41** - Ficam autorizadas as admissões decorrentes dos concursos públicos para preenchimento de cargos abrangidos pelo Plano de Cargos e Vencimentos dos Funcionários da Administração Direta e Autárquica da Prefeitura Municipal do Natal, desde que respeitados Termo de Ajustamento de Gestão nº 002/2017 - TAG (publicado no DOM em 20/07/2017, p. 03-16), firmado entre a Prefeitura Municipal do Natal e o Tribunal de Contas do Estado do Rio Grande do Norte - TCE/RN, e observados ainda os limites impostos nos Arts. 21, 22 e 23 da Lei de Responsabilidade Fiscal - LRF (Lei Complementar Federal nº 101/2000).
 
-Parágrafo Único - Ficam autorizados também os concursos públicos e contratações necessárias ao atendimento das políticas públicas de reafirmação de direitos, incluindo a
-
-mediação comunitária, desde que atendidos os limites estabelecidos pela LRF e TAG, previstos pelo caput desde artigo.
+Parágrafo Único - Ficam autorizados também os concursos públicos e contratações necessárias ao atendimento das políticas públicas de reafirmação de direitos, incluindo a mediação comunitária, desde que atendidos os limites estabelecidos pela LRF e TAG, previstos pelo caput desde artigo.
 
 **Art. 42** - Fica o Município de Natal autorizado a realizar concurso público para o provimento de cargo efetivo de Professor da Rede Pública Municipal de Ensino, visando o preenchimento de vagas relativas a estes cargos existentes no quadro permanente da Secretaria Municipal de Educação.
 
@@ -498,9 +490,7 @@ VI - adequar à legislação municipal à legislação federal.
 
 **Art. 49** - O Poder Executivo disponibilizará, por meios eletrônicos, as programações contidas no Plano Plurianual - PPA, na Lei das Diretrizes Orçamentárias - LDO e na Lei Orçamentária Anual - LOA, bem como as prestações de contas consolidadas anualmente, apuradas no respectivo Balanço Geral do Município e os Relatórios Resumidos de Execução Orçamentária (RREO) e de Gestão Fiscal (RGF).
 
-**Art. 50** - No prazo de 30 (trinta) dias após a publicação da Lei Orçamentária Anual, o Poder Executivo divulgará o Quadro de Detalhamento de Despesas - QDD para o exercício de 2019, por unidade orçamentária, especificando para cada categoria de programação, a
-
-natureza de despesa por categoria econômica, grupo de despesa, modalidade de aplicação, elemento de despesa e fonte de recursos.
+**Art. 50** - No prazo de 30 (trinta) dias após a publicação da Lei Orçamentária Anual, o Poder Executivo divulgará o Quadro de Detalhamento de Despesas - QDD para o exercício de 2019, por unidade orçamentária, especificando para cada categoria de programação, a natureza de despesa por categoria econômica, grupo de despesa, modalidade de aplicação, elemento de despesa e fonte de recursos.
 
 **§ 1º** - As alterações decorrentes da abertura ou reabertura de créditos adicionais serão integradas ao Quadro de Detalhamento de Despesas por Decreto do Chefe do Executivo Municipal.
 
@@ -564,9 +554,7 @@ I - vierem a ser liquidados nesse período, em conformidade com o disposto no Ar
 
 II - referirem-se a convênio, ou instrumento congênere, por meio do qual já tenha sido transferida a primeira parcela de recursos, ressalvado o caso de rescisão; ou
 
-III - referirem-se a convênio ou instrumento congênere, cuja efetivação depende de licença ambiental ou do cumprimento de requisito de ordem técnica estabelecido pelo poder
-
-público concedente.
+III - referirem-se a convênio ou instrumento congênere, cuja efetivação depende de licença ambiental ou do cumprimento de requisito de ordem técnica estabelecido pelo poder público concedente.
 
 **§ 1º** - Durante a execução dos Restos a Pagar, não serão admitidas alterações nos valores anteriormente inscritos.
 

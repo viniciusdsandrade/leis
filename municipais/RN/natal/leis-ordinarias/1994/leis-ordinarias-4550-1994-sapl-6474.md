@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/6474"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1994/6474/lei04550-94.pdf"
 sha256_fonte: "d2bdd1d39cdddf731d9248992a9298b15a0dde4c476f309431b6e847b13bbd94"
-sha256_texto: "3b6707e443ae727fa6f0eb32d69f15edaa6c6c1b028be9eac4b07fa4172cb63a"
+sha256_texto: "c5b2004ca19aa3d21767d47271c8639de37bb3138caaac7598ec7a80fe7ae20f"
 baixado_em: "2026-12-22"
 ---
 
@@ -42,9 +42,7 @@ Parágrafo Único - Na hipótese de assunção de dívidas de que trata o Parág
 
 Parágrafo Único - Caso os compromissos mensais não se comportem nos limites de comprometimento, os valores excedentes poderão ser prorrogados para pagamento em ate 120 (cento e vinte) meses após o termino do prazo inicial do contrato de refinanciamento, de acordo com os critérios estabelecidos pela União.
 
-**Art. 5º** - Em garantia dos contratos de refinanciamento poderão ser oferecidos as receitas próprias do Município e de suas entidades controladas e quotas transferidas pala União, a que se refere
-
-os artigos 156, 158, e 159, inciso I "b" e § 3º, da Constituição Federal, bem como outros bens ou direitos legalmente admitidos.
+**Art. 5º** - Em garantia dos contratos de refinanciamento poderão ser oferecidos as receitas próprias do Município e de suas entidades controladas e quotas transferidas pala União, a que se refere os artigos 156, 158, e 159, inciso I "b" e § 3º, da Constituição Federal, bem como outros bens ou direitos legalmente admitidos.
 
 **§ 1º** - As receitas do Município, próprias ou transferidas pela União ou pelo Governo Estadual, poderão ser vinculadas em caráter complementar, para garantir de refinanciamento contratados diretamente por entidades controladas.
 

@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/8110"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2010/8110/lei06067-10.pdf"
 sha256_fonte: "4b9b9520bc969cdda43513bb0f40289176e29458bbe23cb57f0cb0d2d0541b99"
-sha256_texto: "1651139938a861401c7eb37f75082325214ec35d92ea8ff4768e4e7b849ee2f9"
+sha256_texto: "0a69b86da0360d96191db2f2a25c25abdc79b891f6985cb5335cf5f97a2f07dc"
 baixado_em: "2026-12-22"
 ---
 
@@ -48,9 +48,7 @@ V - Assessoria de Comunicação."
 
 I - Orientar, acompanhar, fiscalizar e avaliar a gestão orçamentária, financeira e patrimonial da Câmara Municipal do Natal, com vistas à racional utilização dos bens públicos da Casa;
 
-II - Cobrar e analisar os relatórios da gestão fiscal, balancetes e quaisquer outros documentos que contemplem temas relacionados às atribuições da Unidade de Controle Financeiro Interno, objetivando
-
-sua avaliação e posterior publicação;
+II - Cobrar e analisar os relatórios da gestão fiscal, balancetes e quaisquer outros documentos que contemplem temas relacionados às atribuições da Unidade de Controle Financeiro Interno, objetivando sua avaliação e posterior publicação;
 
 III - Elaborar, apreciar e submeter ao Presidente da Câmara Municipal do Natal estudos e propostas de diretrizes, programas e ações que objetivem a racionalização da execução da despesa e o aperfeiçoamento da gestão orçamentária, financeira e patrimonial no âmbito do Poder Legislativo Municipal;
 
@@ -138,9 +136,7 @@ III - Impossibilidade de destituição da função, nos últimos cento e vinte d
 
 **§ 5º** - O agente público que, por ação ou omissão direta, causar embaraço ou constrangimento ou obstaculizar as ações do controlador financeiro interno e/ou dos auxiliares e técnicos no desempenho de suas atribuições legais, ficará sujeito a pena de responsabilidade administrativa, civil e penal.
 
-**§ 6º** - O servidor deverá guardar sigilo sobre dados e informações pertinentes aos assuntos a que tiver acesso em decorrência do exercício de suas atribuições, utilizando-os exclusivamente para a elaboração
-
-de pareceres e relatórios à autoridade competente, sob pena de responsabilidade administrativa, civil e criminal."
+**§ 6º** - O servidor deverá guardar sigilo sobre dados e informações pertinentes aos assuntos a que tiver acesso em decorrência do exercício de suas atribuições, utilizando-os exclusivamente para a elaboração de pareceres e relatórios à autoridade competente, sob pena de responsabilidade administrativa, civil e criminal."
 
 "Art. 48-B - Ao Controlador Financeiro Interno Compete:
 

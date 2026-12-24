@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/4965"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1983/4965/lei03056-83.pdf"
 sha256_fonte: "229f54da360d9442880a843d7662778cf04c70ea8bc2a585297b566acc0aa724"
-sha256_texto: "bf7fbd16854f3836313c9be81dc0fa4e7e7a5bcdf6395c75628a0677a505c653"
+sha256_texto: "9bffa33583b9831d73868a505228276fc5f461713f4831341a45cd1d066545c1"
 baixado_em: "2026-12-22"
 ---
 
@@ -120,9 +120,7 @@ XXII - JOAQUIM FRIGUEIRO, o terreno situado no bairro de Mãe Luiza, com os segu
 
 NORTE - Terreno Foreiro Municipal c/4,70m SUL - Travessa Camaragibe c/4,70m LESTE - Terreno Foreiro Municipal 24,70m OESTE - Terreno Foreiro Municipal c/24,70m
 
-XXIII - FRANCISCO ANTONIO DA COSTA, o terreno situado no bairro de Mãe Luiza, com os
-
-seguintes limites e dimensões: Área 77,40m2
+XXIII - FRANCISCO ANTONIO DA COSTA, o terreno situado no bairro de Mãe Luiza, com os seguintes limites e dimensões: Área 77,40m2
 
 NORTE - Terreno Foreiro Municipal c/6,00m SUL - Terreno Foreiro Municipal c/6,00m LESTE - Travessa Existente c/12,90m OESTE - Terreno Foreiro Municipal c/12,90m
 

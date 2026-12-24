@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/6865"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1997/6865/lei04933-97.pdf"
 sha256_fonte: "04f0c7fc01b8ff1f176ca57944769d7e21aa504a94436e79fbd85cce2afdf4b2"
-sha256_texto: "b12cda9b05127beea2a70e3e6c33d58aa51c0f9c03671321f039af0d67d5962b"
+sha256_texto: "a1a006aa3ecab3f712d286373f50c0f83dd12107374d4c49014284ba76a24bcc"
 baixado_em: "2026-12-22"
 ---
 
@@ -86,9 +86,7 @@ TOTAL DESPESA 309.811.000 13.090.000 322.901.000
 
 #### CAPÍTULO III AUTORIZAÇÃO PARA ABERTURA DE CRÉDITO
 
-**Art. 6º** - Fica o Poder Executivo autorizado a: I abrir créditos suplementares até o limite de 5% (cinco por cento), do total da Despesa fixada nesta Lei, utilizando como fonte de recursos qualquer das disponibilidades previstas no parágrafo 1º do artigo 43, da Lei Federal nº 4.320, de 17 de março de 1964. II. realizar operações de crédito por antecipação de Receita até o limite de 5% (cinco por cento) da Receita Total Estimada, oferecendo como garantia Cota-Parte do Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transportes Interestadual e Intermunicipal e de Comunicação (ICMS) e Cota-Parte do Fundo de Participação dos Municípios (FPM); III. incorporar ao Orçamento do Município, podendo ser utilizados como fontes de recursos para abertura de créditos adicionais, os recursos transferidos ao Município pela União, Estados e outras entidades públicas ou privadas nacionais ou estrangeiras, decorrentes de acordos, convênios, contratos sem cláusulas de desembolso e outras modalidades de transferências voluntárias, sem dedução no
-
-limite estabelecido no inciso I, deste artigo.
+**Art. 6º** - Fica o Poder Executivo autorizado a: I abrir créditos suplementares até o limite de 5% (cinco por cento), do total da Despesa fixada nesta Lei, utilizando como fonte de recursos qualquer das disponibilidades previstas no parágrafo 1º do artigo 43, da Lei Federal nº 4.320, de 17 de março de 1964. II. realizar operações de crédito por antecipação de Receita até o limite de 5% (cinco por cento) da Receita Total Estimada, oferecendo como garantia Cota-Parte do Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transportes Interestadual e Intermunicipal e de Comunicação (ICMS) e Cota-Parte do Fundo de Participação dos Municípios (FPM); III. incorporar ao Orçamento do Município, podendo ser utilizados como fontes de recursos para abertura de créditos adicionais, os recursos transferidos ao Município pela União, Estados e outras entidades públicas ou privadas nacionais ou estrangeiras, decorrentes de acordos, convênios, contratos sem cláusulas de desembolso e outras modalidades de transferências voluntárias, sem dedução no limite estabelecido no inciso I, deste artigo.
 
 #### CAPÍTULO IV DA PROGRAMAÇÃO FINANCEIRA
 

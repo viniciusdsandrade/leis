@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/7686"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2005/7686/lei05675-05.pdf"
 sha256_fonte: "eea1a86a07fb9e585478eaa085d5369e0d6c3231a2a2f9de1af8fe05c0bcaabf"
-sha256_texto: "a982a85a500c0130f7abff3a40b404a188af590c97645a9f067f36e86c9ef008"
+sha256_texto: "8149e724e0cb2e20b83f887e91dd34a80b36ca53505104b48f836d621dcecc45"
 baixado_em: "2026-12-22"
 ---
 
@@ -30,7 +30,7 @@ O PREFEITO MUNICIPAL DE NATAL; Faço saber que a Câmara Municipal aprovou e eu 
 
 **Art. 1º** - Fica reconhecida de Utilidade Pública a Associação dos Vendedores Ambulantes da Praia da Redinha, entidade civil, sem fins lucrativos e com o objetivo de defender os interesses da categoria, com sede e foro nesta Capital.
 
-**Art. 2º** - A referida entidade fica assegurada todos os direitos e todas as vantagens previstas em Le i.
+**Art. 2º** - A referida entidade fica assegurada todos os direitos e todas as vantagens previstas em Lei.
 
 **Art. 3º** - Esta Lei entrará em vigor na data da sua publicação, revogadas as disposições em contrário.
 

@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/7362"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2002/7362/lei05391-02.pdf"
 sha256_fonte: "0c6c529cfa2495d6fa311929aaa6ae70f9ae03719e48d904a83b9ed7a6782cc5"
-sha256_texto: "35eb074dd9eed02e85f2bf6149970a64ade3d971953e82cfa8d11d5cef985cab"
+sha256_texto: "5b5b05e325b15cfe4d9a857379b3c9e0c3810c0ef91182edad7e4c86731092fc"
 baixado_em: "2026-12-22"
 ---
 
@@ -42,9 +42,7 @@ a) promover visitas aos locais da Cidade do Natal onde existam ecossistemas suje
 
 b) Adotar medidas de prevenção, inclusive com a utilização do seu poder de polícia, para inibir ou coibir quaisquer ações que comprometam o patrimônio ambiental do Município Natal, mediante a divulgação de informações adequadas à comunidade ou da efetiva identificação de eventuais infratores, para efeito de autuação perante a Secretaria Especial do Meio Ambiente e Urbanismo - SEMURB;
 
-c) Comunicar a Secretaria Especial do Meio Ambiente e Urbanismo - SEMURB, a ocorrência de
-
-quaisquer atividades potencialmente causadoras de danos aos meio ambiente, para a adoção das medidas legais pertinentes;
+c) Comunicar a Secretaria Especial do Meio Ambiente e Urbanismo - SEMURB, a ocorrência de quaisquer atividades potencialmente causadoras de danos aos meio ambiente, para a adoção das medidas legais pertinentes;
 
 d) Acompanhar, quando solicitada, os fiscais da Secretaria Especial do Meio Ambiente e Urbanismo - SEMURB, em apoio ao exercício do poder de polícia ambiental.
 

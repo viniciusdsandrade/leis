@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/5799"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1989/5799/lei03879-89.pdf"
 sha256_fonte: "a81da7f2c647d22497fee183a1f3c8b324895cc330529dfed646a11a18b0ea7d"
-sha256_texto: "22a2c0560a1ff15ae6d91f7ab5c3188be80fc6a277071d91f87ab5a5fd6f291b"
+sha256_texto: "0d71e2bc4197a4345c3b408896f7475f2bb8a46611b753b5f2d8c373252a69ab"
 baixado_em: "2026-12-22"
 ---
 
@@ -42,9 +42,7 @@ Art. 4º- Nos terrenos objeto da doação, serão edificados os prédios que ser
 
 Art. 5º- Os terrenos reverterão oa Patrimônio Municipal, caso não sejam utilizados para o fim a que se destinam, decorrido o prazo de 02 (dois) anos, da data de publicação desta Lei.
 
-**Art. 6º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em
-
-contrário.
+**Art. 6º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Palácio Felipe Camarão, em Natal, 08 de dezembro de 1989.
 

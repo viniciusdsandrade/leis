@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/266"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2019/266/lei_6880.19.pdf"
 sha256_fonte: "a98c9a259207dfd27dae4c23f3df239cfa3c6c81428bbf6f681912959da78da5"
-sha256_texto: "ef252f9be0289f80b369fce594fa120e46293d1373bbe5eeedffb729d4bd8360"
+sha256_texto: "0f880801ed9e07f206761044ff8e8a8800b842ae6c22cb0f53cea5823e820970"
 baixado_em: "2026-12-22"
 ---
 
@@ -44,9 +44,7 @@ d) drenagem e manejo das águas pluviais, limpeza e fiscalização preventiva da
 
 II - universalização: ampliação progressiva do acesso de todos os domicílios ao saneamento básico;
 
-III - controle social: conjunto de mecanismos e procedimentos que garantem à sociedade informações, representações técnicas e participações nos processos de
-
-formulação de políticas, de planejamento e de avaliação relacionados aos serviços públicos de saneamento básico;
+III - controle social: conjunto de mecanismos e procedimentos que garantem à sociedade informações, representações técnicas e participações nos processos de formulação de políticas, de planejamento e de avaliação relacionados aos serviços públicos de saneamento básico;
 
 IV - subsídios: instrumento econômico de política social para garantir a universalização do acesso ao saneamento básico, especialmente para populações e localidades de baixa renda.
 
@@ -256,9 +254,7 @@ VII - adequação normativa conforme a legislação vigente.
 
 **Art. 17** - O Plano Municipal de Saneamento Básico, instituído por esta lei, será avaliado anualmente e revisado a cada 4 (quatro) anos.
 
-**§ 1º** - O Poder Executivo Municipal deverá encaminhar as alterações decorrentes da revisão prevista no caput deste artigo à Câmara dos Vereadores, devendo constar as
-
-alterações, caso necessárias, bem como a atualização e a consolidação do Plano anteriormente vigente.
+**§ 1º** - O Poder Executivo Municipal deverá encaminhar as alterações decorrentes da revisão prevista no caput deste artigo à Câmara dos Vereadores, devendo constar as alterações, caso necessárias, bem como a atualização e a consolidação do Plano anteriormente vigente.
 
 **§ 2º** - A proposta de revisão do Plano Municipal de Saneamento Básico deverá seguir as diretrizes dos planos das bacias hidrográficas em que estiver inserido, bem como elaborada em articulação com a prestadora dos serviços e a agência reguladora.
 
@@ -302,9 +298,7 @@ h) Ouvidoria-Geral do Município.
 
 I - repasses de valores do Orçamento Geral do Município;
 
-II - percentuais da arrecadação relativa a tarifas, além de seus acréscimos e adicionais sucedâneos, decorrentes da prestação dos serviços públicos de abastecimento
-
-de água, esgotamento sanitário, drenagem e manejo de águas pluviais urbanas, limpeza urbana e manejo de resíduos sólidos, a serem definidas pela AGÊNCIA REGULADORA e aprovadas pelo Conselho Municipal de Saneamento Básico;
+II - percentuais da arrecadação relativa a tarifas, além de seus acréscimos e adicionais sucedâneos, decorrentes da prestação dos serviços públicos de abastecimento de água, esgotamento sanitário, drenagem e manejo de águas pluviais urbanas, limpeza urbana e manejo de resíduos sólidos, a serem definidas pela AGÊNCIA REGULADORA e aprovadas pelo Conselho Municipal de Saneamento Básico;
 
 III - valores de financiamentos de instituições financeiras e organismos multilaterais públicos ou privados, nacionais ou estrangeiros;
 
@@ -534,9 +528,7 @@ VI - lançamento de água servida ou esgoto nas vias públicas ou na rede de dre
 
 VII - disposição de recipientes de resíduos sólidos domiciliares na via pública ou em qualquer outro local não autorizado, fora dos dias e horários estabelecidos para coleta pública;
 
-VIII - disposição de resíduos sólidos de qualquer espécie, acondicionados ou não, em qualquer local não autorizado, particularmente, via pública, terrenos públicos ou
-
-privados, cursos d’água, áreas de várzea, poços e cacimbas, mananciais e respectivas áreas de drenagem;
+VIII - disposição de resíduos sólidos de qualquer espécie, acondicionados ou não, em qualquer local não autorizado, particularmente, via pública, terrenos públicos ou privados, cursos d’água, áreas de várzea, poços e cacimbas, mananciais e respectivas áreas de drenagem;
 
 IX - lançamento de esgotos sanitários diretamente na via pública, em terrenos lindeiros ou em qualquer outro local público ou privado, ou a sua disposição inadequada no solo ou em corpos de água sem o devido tratamento;
 
@@ -692,9 +684,7 @@ IV - as multas do Grupo 4 terão valor entre 2,1% (dois e um décimo por cento) 
 
 **Art. 57** - O julgamento final do recurso relativo à infração competirá ao COMSAB, que nos casos de desprovimento notificará o autuado para pagamento da multa aplicada, no prazo de 5 (cinco) dias após a notificação, sob pena de inscrição em dívida ativa e cobrança judicial por execução fiscal.
 
-**Art. 58** - A Agência Reguladora editará Resolução, no prazo de sessenta dias, para disciplinar os procedimentos gerais a serem adotados nas ações de fiscalização e a
-
-aplicação de penalidades por infrações na prestação dos serviços de saneamento básico, definindo, ainda, as questões relativas à autuação, apresentação de defesa e recursos, sempre respeitando as individualidades de cada um dos componentes do saneamento básico.
+**Art. 58** - A Agência Reguladora editará Resolução, no prazo de sessenta dias, para disciplinar os procedimentos gerais a serem adotados nas ações de fiscalização e a aplicação de penalidades por infrações na prestação dos serviços de saneamento básico, definindo, ainda, as questões relativas à autuação, apresentação de defesa e recursos, sempre respeitando as individualidades de cada um dos componentes do saneamento básico.
 
 **Art. 59** - As importâncias pecuniárias resultantes da aplicação das multas serão recolhidas pela Agência Reguladora, em favor do FMSB, que aplicará obrigatoriamente as quantias na Regulação desempenhada pela Agência Reguladora, priorizando as Ações de Educação Ambiental e Sanitária e universalização dos serviços, sendo tais multas passíveis de inscrição e cobrança na dívida ativa do município.
 

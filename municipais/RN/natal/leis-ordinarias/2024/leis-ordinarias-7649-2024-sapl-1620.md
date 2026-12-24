@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/1620"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2024/1620/lei_ordinaria_no_7649_2024.pdf"
 sha256_fonte: "b1ae77530aa776a1273a5b17cf1dd520f5ab571759c6c12ef636d34399be8359"
-sha256_texto: "3722e50164fc72b2fb08703c02dc79e621d6a8539935b12f247ca51c3ee08fb1"
+sha256_texto: "cf859860dfaecc8a22d9e888e55051f4b5e0eb1a50a5b024b920856ec65479f0"
 baixado_em: "2026-12-22"
 ---
 
@@ -82,9 +82,7 @@ II – incorporar os saldos financeiros apurados em 31 de dezembro de 2023.
 
 #### CAPÍTULO III DAS TRANSFERÊNCIAS VOLUNTÁRIAS
 
-**Art.8º** Fica o Poder Executivo autorizado a incorporar ao Orçamento do Município, os recursos transferidos pela União, Estado e outras entidades públicas ou privadas,
-
-nacionais ou estrangeiras, decorrentes de acordos, convênios, contratos e outras modalidades de transferências voluntárias e seus respectivos saldos.
+**Art.8º** Fica o Poder Executivo autorizado a incorporar ao Orçamento do Município, os recursos transferidos pela União, Estado e outras entidades públicas ou privadas, nacionais ou estrangeiras, decorrentes de acordos, convênios, contratos e outras modalidades de transferências voluntárias e seus respectivos saldos.
 
 ### TÍTULO IV DAS DISPOSIÇÕES FINAIS
 

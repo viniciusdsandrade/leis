@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/4841"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1982/4841/lei02934-82.pdf"
 sha256_fonte: "8c8d36ced73f09c4a9a9217890e4806ec6a5e14131df09888356f19b9e61ea14"
-sha256_texto: "0c8ec13ea323551f6f8c47a20bcd7766d145c1a6ceba0561766b0082c6ff8f99"
+sha256_texto: "6d2639683f73feda4a84f6a8b0b812fadb7f8e4e050c4fcab7ededc9900f8dc8"
 baixado_em: "2026-12-22"
 ---
 
@@ -48,9 +48,7 @@ III- ANTONINA SANTIAGO DA SILVA, o terreno situado no bairro das Rocas, com os s
 
 NORTE - Terreno Foreiro Municipal........c/ 6,20m SUL - Rua Ferreira Itajubá.............c/ 6,30m LESTE - Terreno Foreiro Municipal........c/ 10,20m OESTE - Rua Ferreira Itajubá.............c/ 6,80m
 
-IV - ERNESTINA ALFREDO PEREIRA, o terreno situado no bairro das Rocas, com os seguintes limites e
-
-dimensões:
+IV - ERNESTINA ALFREDO PEREIRA, o terreno situado no bairro das Rocas, com os seguintes limites e dimensões:
 
 Àrea 88,20m2
 

@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/6696"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1996/6696/lei04764-96.pdf"
 sha256_fonte: "53842654388db96020b79132d4af385c9529118831d38d52b99201b2768b9472"
-sha256_texto: "897442320c668fd46ecd548b0fc3c2bb6addf26a871d176f524741d19f4cfc96"
+sha256_texto: "9bbe46e6b051ecc3adca4ea34518758eb3e6276fbfaaf01b56a97c5a39e165d4"
 baixado_em: "2026-12-22"
 ---
 
@@ -48,9 +48,7 @@ O PREFEITO MUNICIPAL DE NATAL, Faço saber que a Câmara Municipal aprovou e eu 
 
 I - de R$ 1.000,00 (hum mil reais), para o elemento Despesa de exercícios Anteriores, integrantes dos diversos grupos de despesas, executando-se os referentes a encargos pertinentes ao cumprimento de contratos e legislação específica;
 
-II - de R$ 1.000,00 (hum mil reais), para cada elemento integrante da categoria econômica Despesas de Capital, as atividades que compõe o Anexo I - Manutenção Administração Direta e Indireta
-
-da Programação Financeira.
+II - de R$ 1.000,00 (hum mil reais), para cada elemento integrante da categoria econômica Despesas de Capital, as atividades que compõe o Anexo I - Manutenção Administração Direta e Indireta da Programação Financeira.
 
 **§ 4º** - As propostas orçamentárias setoriais das diferentes unidades, após concluídas e remetidas para inclusão no Projeto de Lei Orçamentária, ficarão à disposição do Poder Legislativo dos Conselhos Municipais e dos sindicatos representativos dos servidores municipais.
 

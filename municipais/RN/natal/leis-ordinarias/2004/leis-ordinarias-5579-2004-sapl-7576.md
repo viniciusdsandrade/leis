@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/7576"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2004/7576/lei05579-04.pdf"
 sha256_fonte: "00969a8f2bd2827d40e7bb07d6b88e61a60a2538478ac79de47726f602b890e1"
-sha256_texto: "3a5e6c73018a9c0e035dc4ab202102407fb5cf93b600041af0de09f11b2fb509"
+sha256_texto: "7c9037f52fbee05c978449e3da4160c9434efbc32e9a1d0306f95ac49229781f"
 baixado_em: "2026-12-22"
 ---
 
@@ -430,9 +430,7 @@ Considerando-se as premissas e hipóteses utilizadas, foram efetuados diversos c
 
 ITEM Valores da avaliação atuarial em R$ Provisões matemáticas 349.690.396,17 Benefícios concedidos 102.026.325,47 Benefícios a conceder 247.664.070,70 Provisões a amortizar 281.758.467,36 Déficit Técnico 67.931.928,81
 
-Diante das mudanças consignadas pela Emenda Constitucional n.º 041/03 e as subseqüentes Medidas Provisórias, Portarias e Orientação Ministeriais, o referido RPPS-Natal sofrerá modificações em sua estrutura de custeio dos benefícios, implementando: a contribuição do beneficiário, a redução das pensões previdenciárias e as novas regras para concessão e cálculos dos benefícios, estando sendo elaboradas as medidas legais para o fim de consolidar tais
-
-modificações.
+Diante das mudanças consignadas pela Emenda Constitucional n.º 041/03 e as subseqüentes Medidas Provisórias, Portarias e Orientação Ministeriais, o referido RPPS-Natal sofrerá modificações em sua estrutura de custeio dos benefícios, implementando: a contribuição do beneficiário, a redução das pensões previdenciárias e as novas regras para concessão e cálculos dos benefícios, estando sendo elaboradas as medidas legais para o fim de consolidar tais modificações.
 
 ANEXO DE RISCOS FISCAIS MEMÓRIA E METODOLOGIA DE CÁLCULO DAS METAS ANUAIS 2005-2007 (Art. 4º § 20 - Lei Complementar nº 101, de 04 de maio de 2000)
 

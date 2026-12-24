@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/8403"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2012/8403/lei06362-12.pdf"
 sha256_fonte: "c04a848a3a03e4a07e02ec696b333f7bd55645e9971ff5bfe26f577898aca482"
-sha256_texto: "99949c488e68b822c6d4cbb257e11b85aaf1a29a577139764f5cc65625685199"
+sha256_texto: "91f00da48d82c0f555913728b4fed24a656eb998281ffe42152ad699727b19de"
 baixado_em: "2026-12-22"
 ---
 
@@ -104,9 +104,7 @@ VIII - demonstrativo de receitas e despesas do orçamento fiscal e da seguridade
 
 IX - recursos destinados a investimentos por poder e órgão;
 
-X - programação referente à manutenção e ao desenvolvimento do ensino (art. 212, da Constituição Federal e art. 158 da Lei Orgânica do Município), detalhando fonte e valores por
-
-categoria de programação;
+X - programação referente à manutenção e ao desenvolvimento do ensino (art. 212, da Constituição Federal e art. 158 da Lei Orgânica do Município), detalhando fonte e valores por categoria de programação;
 
 XI - programa de trabalho dos orçamentos fiscal e da seguridade social, por funções, subfunções, programas e agrupamentos de despesas;
 
@@ -150,9 +148,7 @@ Parágrafo Único - As despesas e as receitas do orçamento fiscal e da segurida
 
 I - Os anexos e termos dispostos no Quadro de Detalhamento de Despesas - Q.D.D., da Administração Direta e Indireta do Município de Natal.
 
-**§ 1º** - A Mesa Diretora da Câmara Municipal detalhará os investimentos a que se refere o caput deste artigo até o limite estabelecido, elegendo suas prioridades, em consonância com a anuência do Vereador Autor, devendo produzir relatório mensal e individualizado, para efeito de
-
-encaminhamento e posicionamento, observado o Regimento Interno.
+**§ 1º** - A Mesa Diretora da Câmara Municipal detalhará os investimentos a que se refere o caput deste artigo até o limite estabelecido, elegendo suas prioridades, em consonância com a anuência do Vereador Autor, devendo produzir relatório mensal e individualizado, para efeito de encaminhamento e posicionamento, observado o Regimento Interno.
 
 **§ 2º** - Caberá a Secretaria Municipal de Planejamento, Fazenda e Tecnologia da Informação - SEMPLA, fornecer mensalmente ao Legislativo Municipal, os valores respectivos para fazer face ao custeio do que trata o Art. 9º, identificando e anexando o status de exequibilidade, por requerimento encaminhando.
 
@@ -410,9 +406,7 @@ VI - adequar à legislação municipal à legislação complementar federal.
 
 **Art. 46** - O Poder Executivo disponibilizará, por meios eletrônicos, as programações contidas no Plano Plurianual - PPA, na Lei das Diretrizes Orçamentárias - LDO e na Lei Orçamentária Anual - LOA.
 
-**Art. 47** - No prazo de 30 (trinta) dias após a publicação da Lei Orçamentária Anual - o Poder Executivo divulgará o Quadro de Detalhamento de Despesas - QDD para o exercício de 2013,
-
-por unidade orçamentária, especificando para cada categoria de programação, a natureza de despesa por categoria econômica, grupo de despesa, modalidade de aplicação, elemento de despesa e fonte de recursos.
+**Art. 47** - No prazo de 30 (trinta) dias após a publicação da Lei Orçamentária Anual - o Poder Executivo divulgará o Quadro de Detalhamento de Despesas - QDD para o exercício de 2013, por unidade orçamentária, especificando para cada categoria de programação, a natureza de despesa por categoria econômica, grupo de despesa, modalidade de aplicação, elemento de despesa e fonte de recursos.
 
 **§ 1º** - As alterações decorrentes da abertura ou reabertura de créditos adicionais serão integradas ao Quadro de Detalhamento de Despesas por Decreto do Chefe do Executivo Municipal.
 
@@ -450,9 +444,7 @@ X - despesas com investimentos, diretas e indiretas, observando-se o princípio 
 
 **§ 2º** - Com o objetivo de dar suporte às medidas preconizadas no caput, o alcance das metas fiscais ali referidas deverá ser monitorado bimestralmente pelo Poder Executivo e Legislativo.
 
-**Art. 50** - Na hipótese da necessidade de limitação de empenho das dotações orçamentárias e
-
-da movimentação financeira, será feita estabelecendo-se percentuais específicos para o conjunto de Projetos e Atividades, buscando-se preservar os gastos com Pessoal, Encargos Sociais e Dívida Pública.
+**Art. 50** - Na hipótese da necessidade de limitação de empenho das dotações orçamentárias e da movimentação financeira, será feita estabelecendo-se percentuais específicos para o conjunto de Projetos e Atividades, buscando-se preservar os gastos com Pessoal, Encargos Sociais e Dívida Pública.
 
 **§ 1º** - Na hipótese da ocorrência no disposto no caput deste artigo o Poder Executivo comunicará ao Poder Legislativo o montante a tornar indisponível para empenho e movimentação financeira.
 

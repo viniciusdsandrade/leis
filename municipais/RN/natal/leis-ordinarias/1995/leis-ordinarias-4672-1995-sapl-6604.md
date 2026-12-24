@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/6604"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1995/6604/lei04672-95.pdf"
 sha256_fonte: "15718446b9cd5c9a5ce15b9d331f584689437c40c1372b663f9c1e334de51517"
-sha256_texto: "d9a072fcb0a918f62c99cecbd3f763c05b16cef84655a4e1f7c49c823d711ffe"
+sha256_texto: "da86c5f6da6ac95e787a8eb295615c0ba8fbf6d2f9a4f4adbf4ebf4be82f5d36"
 baixado_em: "2026-12-22"
 ---
 
@@ -52,9 +52,7 @@ VIII - Opinar sobre a destinação de recursos e espaços públicos, programaç�
 
 IX - Elaborar o seu regimento interno ou estatuto, estabelecendo normas para o seu funcionamento.
 
-**Art. 4º** - O Conselho Municipal dos Direitos das Pessoas Portadoras de Deficiências será composto paritariamente por membros escolhidos dentre representantes da sociedade civil organizada e integrantes do serviço público de qualquer uma das esferas do governo, assim
-
-estabelecidos:
+**Art. 4º** - O Conselho Municipal dos Direitos das Pessoas Portadoras de Deficiências será composto paritariamente por membros escolhidos dentre representantes da sociedade civil organizada e integrantes do serviço público de qualquer uma das esferas do governo, assim estabelecidos:
 
 REPRESENTANTE DE INSTITUIÇÕES GOVERNAMENTAIS:
 

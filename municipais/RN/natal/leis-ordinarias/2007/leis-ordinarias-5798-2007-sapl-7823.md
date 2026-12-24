@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/7823"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2007/7823/lei05798-07.pdf"
 sha256_fonte: "e2616f6e44c21ec80dd8dea5ebc959d638bcb8617e092ed6a4f0f0c4da4b7154"
-sha256_texto: "1116232277109e2d28a3c016de9572ba00351d9296ed5900263e197232fa751a"
+sha256_texto: "d5aa9c50205e0fc72d60541b691d17f6cd2656743cfc553beb41c8078ad4bda1"
 baixado_em: "2026-12-22"
 ---
 
@@ -42,9 +42,7 @@ O PREFEITO MUNICIPAL DE NATAL; Faço saber que a Câmara Municipal aprovou e eu 
 
 **Art. 5º** - O mandato dos membros titulares e suplentes será de um ano, permitida a recondução de no máximo dois membros titulares para o mandato subseqüente.
 
-Parágrafo Único - Os membros das Comissões exercerão suas funções cumulativamente com as de
-
-seus cargos.
+Parágrafo Único - Os membros das Comissões exercerão suas funções cumulativamente com as de seus cargos.
 
 At. 6º - As comissões poderão ter até 16 (dezesseis) sessões remuneradas por mês.
 

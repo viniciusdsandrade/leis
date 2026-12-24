@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/8438"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2013/8438/lei06393-13.pdf"
 sha256_fonte: "1869c58986a346d0a8193b0411a5143f3f2a57f893237a0a033ffe14e2eeb123"
-sha256_texto: "9be3dd3e3e39be690d31b2a7e09c03bcf4f8ec0be8325a2b633f7b935e18480e"
+sha256_texto: "71db71a3d11e45f95d900e9632eb33780d61f04eefc26a9214833221997298b8"
 baixado_em: "2026-12-22"
 ---
 
@@ -42,9 +42,7 @@ I - esclarecer os fatos e as circunstâncias dos casos de graves violações de 
 
 II - promover o esclarecimento circunstanciado dos casos de torturas, mortes, maus tratos, desaparecimentos forçados, ocultação de cadáveres e sua autoria, ainda que ocorridos fora do Município de Natal;
 
-III - identificar e tornar públicos as estruturas, os locais, as instituições e as circunstancias relacionadas à prática de violações de direitos humanos mencionadas no caput do art.1º desta lei,
-
-suas eventuais ramificações nos diversos aparelhos estatais e na sociedade;
+III - identificar e tornar públicos as estruturas, os locais, as instituições e as circunstancias relacionadas à prática de violações de direitos humanos mencionadas no caput do art.1º desta lei, suas eventuais ramificações nos diversos aparelhos estatais e na sociedade;
 
 IV - encaminhar aos órgãos públicos competentes toda e qualquer informação obtida que possa auxiliar na localização e identificação de corpos e restos mortais de desaparecidos políticos, no período de 2 de setembro de 1961 a 5 de outubro de 1988, nos termos do art.1º. Da Lei no 9.140, de 4 de dezembro de 1995;
 

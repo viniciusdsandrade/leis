@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/9266"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2026/9266/lei_no_8.110_2026.pdf"
 sha256_fonte: "08e02c888ef4e1879a2234422d58596ca6e4ff0ce3bd8aa3740ef47f87a8741e"
-sha256_texto: "2dbc46882107995fab98dd3acd26251da2d90cb782dd6e6a8a5d278b8fe911d8"
+sha256_texto: "c77cfd3ef835ab1866930bf4f544eecb5b02136ee8d6332a51226d803de043bf"
 baixado_em: "2026-12-22"
 ---
 
@@ -56,9 +56,7 @@ II – apoiar intervenções estruturais em áreas urbanas prioritárias.
 
 **Art. 4º** Compete ao Conselho Gestor do FDU:
 
-I – aprovar e autorizar os projetos e obras financiados pelo FDU e acompanhar
-
-as suas execuções;
+I – aprovar e autorizar os projetos e obras financiados pelo FDU e acompanhar as suas execuções;
 
 II – administrar e executar a aplicação dos recursos financeiros;
 
@@ -100,9 +98,7 @@ XII – demais receitas que, por lei ou ato administrativo, venham a ser destina
 
 **§ 3º** Fica autorizada a alienação dos imóveis que compõem o patrimônio imobiliário dominial do Município do Natal cadastrados no SIPAT.
 
-**§ 4º** O saldo positivo do FDU, apurado em balanço, em cada exercício
-
-financeiro, será transferido para o exercício seguinte, a crédito do mesmo Fundo.
+**§ 4º** O saldo positivo do FDU, apurado em balanço, em cada exercício financeiro, será transferido para o exercício seguinte, a crédito do mesmo Fundo.
 
 **Art. 6º** A alienação de imóveis destinados ao FDU observará os seguintes requisitos:
 

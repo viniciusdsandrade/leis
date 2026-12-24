@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/6794"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1997/6794/lei04862-97.pdf"
 sha256_fonte: "80611d2c18f71575639eecea60f23d17b5f1707b040bfe1f2266016736a1b542"
-sha256_texto: "4de95ddfce0512cd618b3f30d4c388642b90da378a8358b002f8d19b9bb2dceb"
+sha256_texto: "5e7923d3fde847cf75650d7fe3b7d6127ab271e70c49ef4db040dcfa55fcd223"
 baixado_em: "2026-12-22"
 ---
 
@@ -40,9 +40,7 @@ ART. 4º - São objetivos específicos do Observatório: I. congregar instituiç
 
 ART. 5º - O enfoque dos trabalhos estará centrado na perspectiva de produzir um diagnóstico preciso e amplo dos problemas e questões, visando delinear as tendências de curto, médio e longo prazos e apontar as alternativas e propostas para enfrentá-los.
 
-Parágrafo Único - O Observatório deverá trabalhar, em relação aos problemas e questões, em
-
-tempo real, de tal modo que os seus produtos possam servir e subsidiar, efetivamente, os diferentes atores nas suas tomadas de decisão.
+Parágrafo Único - O Observatório deverá trabalhar, em relação aos problemas e questões, em tempo real, de tal modo que os seus produtos possam servir e subsidiar, efetivamente, os diferentes atores nas suas tomadas de decisão.
 
 ART. 6º - A base política do Observatório deve estar assentada no compromisso das partes em disponibilizar informações e análises e investir na busca de alternativas reais para os problemas ou questões e na sua implementação. O princípio metodológico deverá ser baseado no registro da diversidade de opiniões e enfoques.
 

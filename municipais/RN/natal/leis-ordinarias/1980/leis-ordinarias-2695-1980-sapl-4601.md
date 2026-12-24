@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/4601"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1980/4601/lei02695-80.pdf"
 sha256_fonte: "f3eca2c0f7dcc1eb8f3c0b620b8b752997665684165d8b108de860129b7549f8"
-sha256_texto: "68fc5bb49e8cafd8fc93040912e47b8792f457d3367c79f2d5b1ea7e7dd2ede4"
+sha256_texto: "574b86bf3eecada512d1b6c3464b73e62146e68a181cc2dd2aff6396a1ed6686"
 baixado_em: "2026-12-22"
 ---
 
@@ -52,9 +52,7 @@ II - TABELA II- Pessoal Trabalhista Suplementar.
 
 **Art. 6º** - O Executivo Municipal ... VETADO ... organizará o quadro suplementar de pessoal, e estruturará os cargos e empregos, podendo ou não ter classe, séries de classe em comissão e funções gratificadas, adotando-se, em princípio, os seguintes procedimentos:
 
-I - Considerar os atuais servidores estatutários e contratados nas respectiva e contratados nas respectivas tabelas I e II do quadro suplementar até a implantação do plano de classificação de cargos e
-
-empregos;
+I - Considerar os atuais servidores estatutários e contratados nas respectiva e contratados nas respectivas tabelas I e II do quadro suplementar até a implantação do plano de classificação de cargos e empregos;
 
 II - Estabelecer critérios a fim de transpor os servidores do quadro suplementar para o quadro básico de pessoal.
 

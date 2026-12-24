@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/7711"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2005/7711/lei05700-05.pdf"
 sha256_fonte: "b1e04762dfd65f682fab4c7f204195e120e39810e59cd1e9878a3259711b0f76"
-sha256_texto: "0383d66a8cba028f4c2f010d538260c39a1856e5ad63f7dc9764651be7e2f0d5"
+sha256_texto: "b4fc8fd2f430c91c1bd9d8ceff6d83b3df9dfdbf047a69f6deb419cdc18fc767"
 baixado_em: "2026-12-22"
 ---
 
@@ -88,9 +88,7 @@ Parágrafo Único - Ao constar à infração, o responsável ou preposto referid
 
 **Art. 6°** - Para efeito desta Lei, consideram-se infratores os fumantes, bem como os estabelecimentos que não observarem ou não cuidarem para que se cumpra o disposto nesta Lei.
 
-Parágrafo Único - Os infratores desta Lei qualificados como estabelecimentos serão
-
-autuados considerando o que dispõe o Código Sanitário Municipal relativo ao processo administrativo.
+Parágrafo Único - Os infratores desta Lei qualificados como estabelecimentos serão autuados considerando o que dispõe o Código Sanitário Municipal relativo ao processo administrativo.
 
 **Art. 7°** - Os infratores desta Lei, sem prejuízo das sanções de natureza civil ou penal cabíveis, sujeitar -se-ão, alternativa ou cumulativamente, as seguintes penalidades:
 
@@ -132,9 +130,7 @@ c) nas infrações gravíssi mas - R$ 5.001,00 a R$ 30.000,00.
 
 **§ 3°** - A notificação poderá ser feita mediante registro postal ou por meio de edital publicado na imprensa oficial, se não localizado o infrator.
 
-**§ 4°** - O não recolhi mento da multa dentro do prazo fixado no § 2º deste artigo,
-
-implicará na sua inscrição para cobrança judicial , na forma da legislação pertinente.
+**§ 4°** - O não recolhi mento da multa dentro do prazo fixado no § 2º deste artigo, implicará na sua inscrição para cobrança judicial , na forma da legislação pertinente.
 
 **§ 5°** - No caso de recusa do recebimento de multa a autoridade sanitária usará dos meios de prova disponíveis de investigação para identificação do i nfrator fumante.
 

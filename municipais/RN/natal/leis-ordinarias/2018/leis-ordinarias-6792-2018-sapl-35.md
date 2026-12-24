@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/35"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2018/35/lei_no_6792.18.pdf"
 sha256_fonte: "088842e1942623ba17b7434dd7aa1dea7f70a5b5a1e6ce9a52c757125718dbad"
-sha256_texto: "7bb84d14925699ee072e690bf36b65b0ed27c99f7fc36d6629f0cde60a56525e"
+sha256_texto: "abaefbf61d66214d530a8cdbd87bfac7708fc67783317ec8534f7782c183abce"
 baixado_em: "2026-12-22"
 ---
 
@@ -62,9 +62,7 @@ XV - Outras instituições e serviços que vierem a ser criados.
 
 Parágrafo Único - A relação de que trata este artigo deve conter o endereço, telefone, horário de funcionamento e atribuições de todas as instituições e serviços, exceto das instituições descritas no inciso V, cujas informações devem ser mantidas sob absoluto sigilo, em razão de a natureza institucional.
 
-**Art. 3º** - Esta Lei deverá ser regulamentada no prazo de 90 (noventa) dias, contados de
-
-sua publicação.
+**Art. 3º** - Esta Lei deverá ser regulamentada no prazo de 90 (noventa) dias, contados de sua publicação.
 
 **Art. 4º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 

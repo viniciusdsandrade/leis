@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/7892"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2008/7892/lei05862-08.pdf"
 sha256_fonte: "4d26f54438574490b1060c15a014d48e7b635f71f85a1d48dcc46dd1af1c3b9f"
-sha256_texto: "75424c4a1548aedf8fc4c0ab48a860a5a82957fed2fd7e12e8dba60fabfbb2a1"
+sha256_texto: "ad0001e484162d68264bf8104e0950469decc60c2443e40b31eccd8741711ba1"
 baixado_em: "2026-12-22"
 ---
 
@@ -48,9 +48,7 @@ Parágrafo Único - A STTU através do Programa de Educação para o Trânsito o
 
 **Art. 6º** - O condutor do veículo que praticar maus tratos ao animal, em serviço ou fora dele, não fornecer-lhe adequada e o devido descanso ou impor-lhe um esforço acima do suportado será punido em multa, aplicada pelo Poder Municipal.
 
-**Art. 7º** - A liberação de veículo e/ou animal apreendidos por estarem em desobediência a esta Lei,
-
-somente ocorrerá após o cumprimento de penalidades impostas pela STTU, através de multas e, nas reincidências, a cassação da licença.
+**Art. 7º** - A liberação de veículo e/ou animal apreendidos por estarem em desobediência a esta Lei, somente ocorrerá após o cumprimento de penalidades impostas pela STTU, através de multas e, nas reincidências, a cassação da licença.
 
 **Art. 8º** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 

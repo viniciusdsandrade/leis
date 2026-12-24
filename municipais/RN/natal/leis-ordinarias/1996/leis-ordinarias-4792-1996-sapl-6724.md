@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/6724"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1996/6724/lei04792-96.pdf"
 sha256_fonte: "c04dd0d62a48811faf550e11380fe2158b3ee48a521eabcecb38cd7d5e9cc6fe"
-sha256_texto: "7a376badb7a5ea4e181c3d04a7295dba13582502422c10b4381fffd86ed01e03"
+sha256_texto: "c35c00ffb8bd0336f27c22c77ab29a1470c64156f74cd074b9547aa265f3490a"
 baixado_em: "2026-12-22"
 ---
 
@@ -52,9 +52,7 @@ Parágrafo Único - Na hipótese prevista no caput deste artigo será dispensado
 
 **Art. 6°** - No prazo máximo de 5 (cinco) anos a partir da data de publicação desta lei deverão os que ocupam irregularmente áreas públicas integrantes do domínio deste Município requererem a concessão de aforamento; período ao final do qual poderá ocorrer sumário despejo e perda, sem direito a qualquer indenização, de tudo quanto haja incorporado ao solo, ficando sujeito ainda ao disposto nos artigos 513, 515 e 517 do Código Civil.
 
-Parágrafo Único - Os pedidos de aforamento serão dirigidos ao Instituto de Planejamento de Natal, no
-
-prazo constante do caput deste artigo, acompanhados dos documentos comprobatórios do direito alegado pelo interessado e de planta ou cróqui que identifiquem o terreno.
+Parágrafo Único - Os pedidos de aforamento serão dirigidos ao Instituto de Planejamento de Natal, no prazo constante do caput deste artigo, acompanhados dos documentos comprobatórios do direito alegado pelo interessado e de planta ou cróqui que identifiquem o terreno.
 
 **Art. 7°** - Do pedido de aforamento dar-se-á conhecimento aos interessados e publicidade através de edital, que será publicado, às custas do interessado, uma vez no Diário Oficial do Estado e uma vez em outro jornal de circulação no Estado.
 

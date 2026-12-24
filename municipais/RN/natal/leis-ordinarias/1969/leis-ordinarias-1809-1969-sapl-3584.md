@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/3584"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1969/3584/lei01809-69.pdf"
 sha256_fonte: "3114bdc2e172a68c449dfd9056ee6bb54c11c7382305470ddc81508a5fc08dc6"
-sha256_texto: "f02bac57c209ead12ea0b319fd872d63a0b77ae04fe913ba8652913eec466157"
+sha256_texto: "c452c632d647090d2c12814f990fe75e20d80b2c6462b4ce5ea8fa1cf29e0604"
 baixado_em: "2026-12-22"
 ---
 
@@ -38,9 +38,7 @@ Art. 2o- Da área a lotear Seráo reservados1.188,00m2 (hum mil cento e oitenta 
 
 § 2o- O preco de venda, fixado em NCR$ 891.000,00 (oitocentos e noventa e hum mil cruzeiros novos), a razao de NCR$ 750,00 ( setecentos e cinquenta cruzeiros novos) por metro quadrado, Será liquidado pela forma seguinte:
 
-a) NCR$ 70.000,00 (setenta mil cruzeiros novos), representados por um terreno de propriedade do Banco adquirente, situado a Praça Sete de Setembro, nesta Capital, adquirido a Roberto Bezerra Freire e Luiz Gonzaga de Barros e respectivas mulheres, por escritura Pública
-
-de 10 de Abril de 1964, lavrada no Terceiro Oficio de Notas desta Comarca, as fls. 15v - 22 do livro no. 464, transcrita no Registro de imóveis, sob o no. de ordem 22.340, as fls. 77v a 78v do livro no. 3-CO, em 10 de Abril de 1964, imóvel que referido Banco transferira, no mesmo ato, para o dominio pleno do município, livre e desembaracado de qualquer onus, ressalvadas as restricoes decorrentes de tombamento do Palacio da Esperanca, sede do Governo do estado;
+a) NCR$ 70.000,00 (setenta mil cruzeiros novos), representados por um terreno de propriedade do Banco adquirente, situado a Praça Sete de Setembro, nesta Capital, adquirido a Roberto Bezerra Freire e Luiz Gonzaga de Barros e respectivas mulheres, por escritura Pública de 10 de Abril de 1964, lavrada no Terceiro Oficio de Notas desta Comarca, as fls. 15v - 22 do livro no. 464, transcrita no Registro de imóveis, sob o no. de ordem 22.340, as fls. 77v a 78v do livro no. 3-CO, em 10 de Abril de 1964, imóvel que referido Banco transferira, no mesmo ato, para o dominio pleno do município, livre e desembaracado de qualquer onus, ressalvadas as restricoes decorrentes de tombamento do Palacio da Esperanca, sede do Governo do estado;
 
 b) Quitação integral dos débitos do FRIGONORTE- Frigorifico Industrial Norte-Riograndense S/A, para com o mesmo Banco, pelo valor do principal e acessorios apurados ate a data da assinatura da Escritura de compra e venda;
 

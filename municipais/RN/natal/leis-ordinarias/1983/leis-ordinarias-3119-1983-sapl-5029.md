@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/5029"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1983/5029/lei03119-83.pdf"
 sha256_fonte: "d9b54719cfea121238f592a9d83cdec8b1da9b52ce699166a6e39b5ceaa0abc3"
-sha256_texto: "3882178c6ca4e94343734f78337a6d233f6f677964bb9994da2395caf1b582eb"
+sha256_texto: "80e045379dd5f0281bb8ba7000b1191e9f389c6502fd3abcbde31dddd7325fd6"
 baixado_em: "2026-12-22"
 ---
 
@@ -38,9 +38,7 @@ III - MARIA DE FÁTIMA DA ROCHA, o terreno situado no bairro de Mãe Luiza, com 
 
 IV - CLIDENOR GOMES DE LIMA, o terreno situado no bairro de Mãe Luiza, com os seguintes limites e dimensões: Área 120.40m2 NORTE - Rua Patrício Alves c/14.00m SUL - Terreno Foreiro Municipal c/14.00m LESTE - Terreno Foreiro Municipal c/8.60m OESTE - Travessa Bonfim c/8.60m
 
-V - FRANCISCA DE SOUSA SILVA, o terreno situado no bairro de Mãe Luiza, com os seguintes limites e
-
-dimensões: Área 65.80m2 NORTE - Terreno Foreiro Municipal c/14.70m SUL - Terreno Foreiro Municipal c/14.70m LESTE - Travessa Aluisio Alves c/4.70m OESTE - Terreno Foreiro Municipal c/4.70m
+V - FRANCISCA DE SOUSA SILVA, o terreno situado no bairro de Mãe Luiza, com os seguintes limites e dimensões: Área 65.80m2 NORTE - Terreno Foreiro Municipal c/14.70m SUL - Terreno Foreiro Municipal c/14.70m LESTE - Travessa Aluisio Alves c/4.70m OESTE - Terreno Foreiro Municipal c/4.70m
 
 VI - OLEGARIO FERREIRA DA SILVA, o terreno situado no bairro de Mãe Luiza, com os seguintes limites e dimensões: Área 31.82m2 NORTE - Terreno Foreiro Municipal c/8.60m SUL - Terreno Foreiro Municipal c/8.60m LESTE - Terreno Foreiro Municipal c/3.50m OESTE - Travessa Patrício Alves c/3.90m
 
@@ -56,9 +54,7 @@ XI - LUIZ MANOEL ROBERTO, o terreno situado no bairro de Mãe Luiza, com os segu
 
 XII - JOÃO DOS ANJOS SOBRINHO, o terreno situado no bairro de Mãe Luiza, com os seguintes limites e dimensões: Área 62.40m NORTE - Terreno Foreiro Municipal c/16.00m SUL - Terreno Foreiro Municipal c/16.00m LESTE - Terreno Foreiro Municipal c/3.90m OESTE - Rua Largo João XXIII c/3.90m
 
-XIII - FRANCISCO ROBERTO FREITAS, o terreno situado no bairro de Mãe Luiza, com os seguintes
-
-limites e dimensões: Área 155.44m2 NORTE - Terreno Foreiro Municipal c/5.80m SUL - 7a Travessa João XXIII c/5.80m LESTE - Terreno Foreiro Municipal c/26.80m OESTE - Terreno Foreiro Municipal c/26.80m
+XIII - FRANCISCO ROBERTO FREITAS, o terreno situado no bairro de Mãe Luiza, com os seguintes limites e dimensões: Área 155.44m2 NORTE - Terreno Foreiro Municipal c/5.80m SUL - 7a Travessa João XXIII c/5.80m LESTE - Terreno Foreiro Municipal c/26.80m OESTE - Terreno Foreiro Municipal c/26.80m
 
 XIV - FRANCISCO DE ASSIS DE OLIVEIRA, o terreno situado no bairro de Mãe Luiza, com os seguintes limites e dimensões: Área 42.50m2 NORTE - Travessa Existente c/5.00m SUL - Terreno Foreiro Municipal c/5.00m LESTE - Terreno Foreiro Municipal c/8.50m OESTE - Terreno Foreiro Municipal c/8.50m
 

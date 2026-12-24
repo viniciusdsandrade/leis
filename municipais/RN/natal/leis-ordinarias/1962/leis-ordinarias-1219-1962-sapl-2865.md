@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/2865"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1962/2865/lei01219-62.pdf"
 sha256_fonte: "9d73395c886b8e22dadf2c20c75dca6461e4e55d717741631dfdd9fa43f2af95"
-sha256_texto: "b721a2e8b8c8886292fd6066711db30c5cea837ac9f198be2f76c0e6dafa4470"
+sha256_texto: "b6441db8b5fab28d1132f28cefad71ef3f3dec846b618336a7f10851b98b5841"
 baixado_em: "2026-12-22"
 data_no_cadastro: "1962-05-20"
 observacao_data: "Data do fecho do Prefeito no texto integral; a ficha do SAPL traz a da publicação."
@@ -259,9 +259,7 @@ $ Único - No exercício do direito previsto neste artigo podera a "TUNA", com a
 
 **Art.32º** - A Prefeitura Municipal de Natal podera incubir a "TUNA" da execução de Serviços condizentes com o seu objetivo, inclusive criação de novas linhas ou extensao das existentes, desde que destine recursos financeiros especiais.
 
-**Art.33º** - Dependera de pronunciamento favoravel da "TUNA" a criação e
-
-modificação de linhas de onibus, a autorização a nove permissionarios de transportes e a alTeráação do número de veiculos nos percursos servidos por linhas da "TUNA".
+**Art.33º** - Dependera de pronunciamento favoravel da "TUNA" a criação e modificação de linhas de onibus, a autorização a nove permissionarios de transportes e a alTeráação do número de veiculos nos percursos servidos por linhas da "TUNA".
 
 **Art.34º** - O Prefeito Municipal de Natal fica autorizado a abrir no corrente exercício, créditos especiais ate o total de Cr$ 30.000.000,00 (TRINTA milhões DE CRUZEIROS); no exercício de 1963, ate Cr$ 20.000.000,00 (VINTE milhões DE CRUZEIROS) e no exercício de 1964 a Cr$ 10.000.000,00 (DEZ milhões DE CRUZEIROS), para atender as despesas com a instalaçãoo e operação inicial da "TUNA".
 

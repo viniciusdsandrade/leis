@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/4869"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1982/4869/lei02961-82.pdf"
 sha256_fonte: "068a80cbf5ae6cdf77e3e6c53652d32d5aa422f516349cf6f3232e06c7f71776"
-sha256_texto: "7064d4df157471578dea44934683d9e6c1c16dace07ce97ae2573353821b8663"
+sha256_texto: "7a29edee0f108a7a64d0565b22c9588e774be791b897619c4539b9367d642845"
 baixado_em: "2026-12-22"
 ---
 
@@ -102,9 +102,7 @@ XVII - MARCOS ANTONIO PEREIRA DA SILVA, o terreno situado no bairro de Mãe Luiz
 
 NORTE - Terreno Foreiro Municipal.......c/ 22,70m SUL - Terreno Foreiro Municipal.......c/ 22,70m LESTE - Rua Jaboatao....................c/ 8,20m OESTE - Terreno Foreiro Municipal.......c/ 8,20m
 
-XVIII - MOISES FELICIANO DOS SANTOS, o terreno situado no bairro de Mãe Luiza, com os seguintes
-
-limites e dimensões: Área 55,90m2
+XVIII - MOISES FELICIANO DOS SANTOS, o terreno situado no bairro de Mãe Luiza, com os seguintes limites e dimensões: Área 55,90m2
 
 NORTE - Travessa Jaboatao...............c/ 13,00m SUL - Terreno Foreiro Municipal.......c/ 13,00m LESTE - Rua Jaboatao....................c/ 4,30m OESTE - Terreno Foreiro Municipal.......c/ 4,30m
 

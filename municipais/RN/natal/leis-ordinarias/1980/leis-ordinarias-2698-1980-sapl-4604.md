@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/4604"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1980/4604/lei02698-80.pdf"
 sha256_fonte: "61af526ceed328f2d45abc9a094dbf8207a87ff2da27618d7bcb7a305811d38b"
-sha256_texto: "175dcd583e620250e4f5d34f4f04d4274cd6c16dbc57d7c820020c93634cdc88"
+sha256_texto: "32bc443ee96814c92a85a78d433e3d6246692aeb1d648cbc95cf6b74fbe14224"
 baixado_em: "2026-12-22"
 ---
 
@@ -50,9 +50,7 @@ II - Secretárias Municipais - órgãos destinados ao planejamento, comando, coo
 
 III- Órgãos de Regime Especial - órgãos criados por lei, com relativa autonomia administrativa e financeira, no que a lei estabelecer, para a execução de atividades de ensino, de pesquisa ou de caráter industrial, comercial, cientifico ou técnico, cujo tratamento diverso do aplicável aos demais órgãos da Administração direta posa contribuir para a melhoria operacional dos respectivos serviços.
 
-Parágrafo Único - A autonomia relativa a que se refere o item III, deste artigo, se expressa através da
-
-faculdade de contatar pessoal para atividades temporárias, pelo regime da legislação trabalhista, bem como de manter contabilidade próprias custear a execução de seus programas por meio de dotação orçamentária ou recursos alocados a fundos de natureza contábil a eles vinculados, na hipótese de autonomia financeira.
+Parágrafo Único - A autonomia relativa a que se refere o item III, deste artigo, se expressa através da faculdade de contatar pessoal para atividades temporárias, pelo regime da legislação trabalhista, bem como de manter contabilidade próprias custear a execução de seus programas por meio de dotação orçamentária ou recursos alocados a fundos de natureza contábil a eles vinculados, na hipótese de autonomia financeira.
 
 ### TÍTULO III DA ESTRUTURA ORGANIZACIONAL DA ADMINISTRAÇÃO DIRETA MUNICIPAL
 
@@ -298,9 +296,7 @@ III - Sociedade Econômica Mista - a entidade de personalidade jurídica de Dire
 
 **Art. 12** - O disposto neste artigo aplica-se às fundações instituídas em virtude de lei municipal, quando recebem subvenções ou transferências a conta do orçamento do município.
 
-**Art. 13** - As entidades integrantes da Administração Indireta vinculam - se às Secretarias Municipais nos termos desta lei, para efeito de compatibilização de políticas de ação, não infringindo o teor da
-
-autonomia caracterizada nos seus respectivos atos de criação.
+**Art. 13** - As entidades integrantes da Administração Indireta vinculam - se às Secretarias Municipais nos termos desta lei, para efeito de compatibilização de políticas de ação, não infringindo o teor da autonomia caracterizada nos seus respectivos atos de criação.
 
 **Art. 14** - Os critérios básicos para organização e funcionamento das entidades da Administração Indireta, bem como a definição e abrangência da Vinculação, serão estabelecidas em lei.
 

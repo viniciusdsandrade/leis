@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/1336"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2023/1336/lei_ordinaria_no_7529_2023.pdf"
 sha256_fonte: "086c68830b3f4aca5fc580282dde292c27604d6f128e48558728b4be86c1fd82"
-sha256_texto: "a01f82de678fc472f67b60cb24f416efd46de4b83d479a0dd996d707e1c5c36c"
+sha256_texto: "3dec9afd7510582e442c6e8c7efac0c039cf8989050b551bdf5deca099e77e50"
 baixado_em: "2026-12-22"
 ---
 
@@ -138,9 +138,7 @@ VI – pessoas da comunidade com comprovada experiência em atividades sociais e
 
 **Art. 18.** Ao final de cada mês, o espaço esportivo e/ou de lazer em que o EEVatuar, deverá encaminhar o Relatório e o Recibo de Atividades DesenvolvidasporVoluntárioàSEL.
 
-**Art. 19.** Caso o quantitativo de candidatos do cadastro reserva se esgote,
-
-aSecretaria Municipal de Esporte e Lazer poderá promover um processo seletivosimplificadocomoscandidatosinteressados,nostermosdestalei.
+**Art. 19.** Caso o quantitativo de candidatos do cadastro reserva se esgote, aSecretaria Municipal de Esporte e Lazer poderá promover um processo seletivosimplificadocomoscandidatosinteressados,nostermosdestalei.
 
 Art.20.FicafacultadoàAdministraçãoPúblicacriarincentivosdecunhofinancei ro,acadêmicoe/ouprofissionalaosvoluntáriosparticipantesdoprojeto.
 

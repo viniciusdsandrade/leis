@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/6105"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1992/6105/lei04183-92.pdf"
 sha256_fonte: "0c4a28c259c544d88b09871699f26577d1d072ac3c36a9a828ab27cc0baf98ac"
-sha256_texto: "44c8e0f0ec70ca43841a093f8edb099763106a80ecd4c2fcb03562c68716b307"
+sha256_texto: "626d792d3c7cbd177976cdd758b00c36922403940da0713ddb7b8ca616187e68"
 baixado_em: "2026-12-22"
 ---
 
@@ -52,9 +52,7 @@ Art. 34-...
 
 § 6°- Para a posse deve o interessado comprovar a regulamentação de sua inscrição na Ordem dos Advogados do Brasil.
 
-Art. 37- O vencimento básico do cargo de Procurador é estabelecido com diferença não
-
-excedente a 10% (dez por cento) de uma para outra classe, atendida no que couber, a política salarial adotada pelo Estado do Rio Grande do Norte para os ocupantes de cargos de atribuições semelhantes.
+Art. 37- O vencimento básico do cargo de Procurador é estabelecido com diferença não excedente a 10% (dez por cento) de uma para outra classe, atendida no que couber, a política salarial adotada pelo Estado do Rio Grande do Norte para os ocupantes de cargos de atribuições semelhantes.
 
 Art. 42- O adicional por tempo de serviço correspondente a 1% (um por cento) por cada ano de Serviço Público."
 

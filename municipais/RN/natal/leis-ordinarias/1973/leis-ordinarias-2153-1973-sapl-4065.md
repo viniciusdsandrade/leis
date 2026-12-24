@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/4065"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1973/4065/lei02153-73.pdf"
 sha256_fonte: "c55784b6aaaed3bd587b12a4cfc3b52e34420740a5e0a8cadc0a1b9d97b8ec57"
-sha256_texto: "e73e437d1c6526af336967c0b0c09bb40c542c64bd3f07d6872401d1df627f62"
+sha256_texto: "bb9e6867a3af74d060762cf5b3bdabba61e96be2532ba1b7ec03917bf029dc99"
 baixado_em: "2026-12-22"
 ---
 
@@ -36,9 +36,7 @@ Art. 2o- Os recursos do empréstimo ora autorizado destinam-se:
 
 - Parte, ao pagamento do funcionalismo municipal, no mes de agosto do corrente ano; - Parte, a liquidação do debito resultante de contrato de abertura de crédito celebrado pela Prefeitura com o Banco do Rio Grande do Norte S.A., em 1968, autorizado pela Lei 1.755, de 21.08.68, para correr a despesas de construção do Estadio Municipal "Presidente Castelo Branco".
 
-Art. 3o- Em garantia da operação, o município, cedera, ao Banco do Nordeste do Brasil S.A parcelas das quotas que lhe caibam no Imposto Sobre a Circulação de Mercadorias, que ficarao vinculadas a operação , no montante necessario a amortização das prestações do principal e acessorios, na forma dos Arts. 57 e 72, da Lei n. 4.239, de 27 de junho
-
-de 1963 e Art. 12, § 1o, do Decreto n. 69 775, de 13 de dezembro de 1971.
+Art. 3o- Em garantia da operação, o município, cedera, ao Banco do Nordeste do Brasil S.A parcelas das quotas que lhe caibam no Imposto Sobre a Circulação de Mercadorias, que ficarao vinculadas a operação , no montante necessario a amortização das prestações do principal e acessorios, na forma dos Arts. 57 e 72, da Lei n. 4.239, de 27 de junho de 1963 e Art. 12, § 1o, do Decreto n. 69 775, de 13 de dezembro de 1971.
 
 Art. 4o- O Executivo autorizara o Banco do Nordeste do Brasil S.A., no instrumento em que for celebrada a operação de crédito, a receber diretamente das fontes pagadoras, os recursos vinculados, na forma do Art. 3o desta Lei, podendo utiliza-los para pagamento das parcelas devidas, na forma do contrato.
 

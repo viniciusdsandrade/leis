@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/4031"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2024/4031/lei_no_7.780_2024.pdf"
 sha256_fonte: "c8741fe6ddeabdd0e052c15522980aaeaa0b844335017db1be5f3a4e123aca2e"
-sha256_texto: "9a0e6873589d26b9104c9be88a2b4f93be541cc472ed556621b292e90d3faadd"
+sha256_texto: "24c54f0cb1535dde2526bc6a5ac56339b01fef324e25fa765ee82b36811a6f73"
 baixado_em: "2026-12-22"
 ---
 
@@ -40,9 +40,7 @@ III – a defesa dos direitos humanos, promovendo a inclusão integral e a igual
 
 I – a participação do Município na Política Nacional de Atenção às Pessoas Egressas do Sistema Prisional;
 
-II – a articulação entre órgãos municipais, estaduais e federais de serviços públicos de assistência psicossocial, jurídica, de saúde, alimentação, vestuário, educação, renda, trabalho, qualificação profissional, emissão de documentos,
-
-segurança, habitação, lazer, cultura, acolhimento provisório e outros benefícios, programas e projetos;
+II – a articulação entre órgãos municipais, estaduais e federais de serviços públicos de assistência psicossocial, jurídica, de saúde, alimentação, vestuário, educação, renda, trabalho, qualificação profissional, emissão de documentos, segurança, habitação, lazer, cultura, acolhimento provisório e outros benefícios, programas e projetos;
 
 III – a articulação entre o Poder Judiciário e o Poder Executivo, por meio das políticas públicas da área social, especialmente no âmbito do Sistema Único de Assistência Social e do Sistema Único de Saúde, voltada prioritariamente para a identificação de demandas e proposição de respostas para o público atendido;
 

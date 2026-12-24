@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/4789"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1981/4789/lei02882-81.pdf"
 sha256_fonte: "00bd891ba550df3f275e31dcb4e667765214369fb51c13e1fa711c8a4f02d53b"
-sha256_texto: "5f1bc5dd4799bc28b0eef73b13e740d9d2ff0958cbe0ae2f611fe9c9f3f62623"
+sha256_texto: "252eca2d53c4972b6680d86f8b4fbee578083491232996d2e1ee720d5bcd24d1"
 baixado_em: "2026-12-22"
 ---
 
@@ -46,9 +46,7 @@ Norte - Travessa Soldado Luiz Gonzaga............................. c/ 15,60m S u
 
 Norte - Terreno Foreiro Municipal...................................... c/ 28,40m S u l - Terreno Foreiro Municipal ...................................... c/ 28,80m Leste - Rua Dr. Miranda .................................................... c/ 4,80m Oeste - Terreno Foreiro Municipal .................................... c/ 4,70m
 
-05 AGUINALDO EUFRAZIO DA SILVA, o terreno situado no bairro das Rocas, com os seguintes limites e
-
-dimensões:
+05 AGUINALDO EUFRAZIO DA SILVA, o terreno situado no bairro das Rocas, com os seguintes limites e dimensões:
 
 Norte - Terreno Foreiro Municipal ........................... c/ 12,80m S u l - Terreno Foreiro Municipal ............................ c/ 12,80m Leste - Rua do Areal .................................................. c/ 4,40m Oeste - Terreno Foreiro Municipal ............................. c/ 4,70m
 

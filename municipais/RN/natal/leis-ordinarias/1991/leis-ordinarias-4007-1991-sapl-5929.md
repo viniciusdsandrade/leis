@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/5929"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1991/5929/lei04007-91.pdf"
 sha256_fonte: "4e05a16a7f1f48909b4f1a047e34c942fa2dbcacfda48dd0de592ab9d1a2c7ea"
-sha256_texto: "422ebd51f43215a3fab35a9ed420f9c195ac259126d73a5e0b831f1301a1163a"
+sha256_texto: "71862d77599133b011796c0a2d7bb5500c785db6117f0eaa3780561e5ae69446"
 baixado_em: "2026-12-22"
 ---
 
@@ -114,9 +114,7 @@ Art. 11- O CMS pode constituir comissões técnicas para assessorá-lo em estudo
 
 #### CAPÍTULO V Das Disposições Transitórias
 
-**Art. 12** - O CMS será instalado pelo Secretário Municipal de Saúde, com a presença de no mínimo, 50% (cinquenta
-
-por cento) mais um dos seus representantes, no prazo de 60 (sessenta) dias após a publicação desta Lei.
+**Art. 12** - O CMS será instalado pelo Secretário Municipal de Saúde, com a presença de no mínimo, 50% (cinquenta por cento) mais um dos seus representantes, no prazo de 60 (sessenta) dias após a publicação desta Lei.
 
 Parágrafo Único- Instalado o Conselho, os seus membros definirão as normas complementares a sua organização e funcionamento, consubstanciadas em Regimento Interno, observando o disposto nesta Lei.
 

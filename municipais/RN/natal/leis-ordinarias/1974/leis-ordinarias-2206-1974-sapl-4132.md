@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/4132"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1974/4132/lei02206-74.pdf"
 sha256_fonte: "4dd773ae14bf1df2b6c1dafc87740226d5b94c9d3cfe58e8ef5cfe805dd169a2"
-sha256_texto: "e7eac1cb4c628fde5242aee2f3f941a0787edb617074e00a612c9ac7797ff67b"
+sha256_texto: "1455c0862d091d5054fed1b3df9418b7929bf034115f387ee0f016bf14990c2d"
 baixado_em: "2026-12-22"
 data_no_cadastro: "1974-06-29"
 observacao_data: "Data do fecho do Prefeito no texto integral; a ficha do SAPL traz a da publicação."
@@ -57,9 +57,7 @@ Parágrafo Único - As gratificações de representação, de que trata este art
 
 **Art. 7º** - Fica instituída uma gratificaçãoo especial, de 20% (vinte por cento) do salário ou vencimento básico dos contratados ou funcionários que desempenhem funções de desenhista, mecânico, motorista, operador de máquina rodoviaria, tratorista, eletricista, carpinteiro, feitor, ferreiro, torneiro, soldador, vulcanizador, pintor, encanador, inspetor e fiscal de transporte coletivo, fiscal de obras, pedreiro e calceteiro e, de 30% (trinta por cento), para os administradores do Quadro Único da Prefeitura.
 
-Parágrafo Único - A gratificação de que trata este artigo será concedida, mensalmente, pelo Prefeito, por proposta
-
-do titular da pasta repectiva, levando-se em conta a dedicação, zelo, assiduidade, pontualidade e interesse demonstrados pelo funcionário ou servidor, em efetivo exercício, não se incorporando, para qualquer efeito, ao vencimento ou salário.
+Parágrafo Único - A gratificação de que trata este artigo será concedida, mensalmente, pelo Prefeito, por proposta do titular da pasta repectiva, levando-se em conta a dedicação, zelo, assiduidade, pontualidade e interesse demonstrados pelo funcionário ou servidor, em efetivo exercício, não se incorporando, para qualquer efeito, ao vencimento ou salário.
 
 **Art. 8º.** - Aos titulares de pensões especiais e de montepio, bem como aos pensionistas do Instituto de Previdência dos Servidores do Município do Natal - IPREVINAT, será paga, anualmente, no mês de dezembro, uma gratificação natalina correspondente ao valor mensal de uma pensão.
 

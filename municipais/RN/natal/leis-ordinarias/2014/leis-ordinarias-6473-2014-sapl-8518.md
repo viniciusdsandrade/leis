@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/8518"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2014/8518/lei06473-14.pdf"
 sha256_fonte: "b39c49d26901dc1bf0979132c452ffdd110a0a8e7a1346ed1d17ec2f34e4a093"
-sha256_texto: "313a7130ba8105bbd095e70c9f2d32208c7f55a0a097d0ac443e2d860122cd00"
+sha256_texto: "2944101ff65a5f9be26a8851b2a8501c4837e951199b1ce2c37326ab0547a5df"
 baixado_em: "2026-12-22"
 ---
 
@@ -40,9 +40,7 @@ O PREFEITO MUNICIPAL DE NATAL, Faço saber que a Câmara Municipal aprovou e eu 
 
 **Art. 3º** - Consideram-se habilitadas para a obtenção do benefício de que trata a presente Lei, as famílias ou pessoas qualificadas de acordo com o § 1º, Art. 2º, da presente Lei, com renda familiar de até 05 (cinco) salários mínimos.
 
-**Parágrafo único** - No ato da habilitação para obtenção do Auxílio Moradia as famílias ou
-
-pessoas desabrigadas preencherão um Termo de Compromisso de Uso e Destinação contendo as seguintes informações:
+**Parágrafo único** - No ato da habilitação para obtenção do Auxílio Moradia as famílias ou pessoas desabrigadas preencherão um Termo de Compromisso de Uso e Destinação contendo as seguintes informações:
 
 a) Nome e qualificação do Responsável pelo Beneficio;
 

@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/6817"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1997/6817/lei04885-97.pdf"
 sha256_fonte: "627703a87a7333a0db685083c950b17cb284dbd5198d4aae91398bcace1144e8"
-sha256_texto: "62501d9627b3f6df3871b9f2e8f7b3abfacf74d1ba29a4f82ed31a8cc3a21d49"
+sha256_texto: "f6ea94205d311ddf8e9bff9c05c53cae57455c54384428db057e55c429213cae"
 baixado_em: "2026-12-22"
 ---
 
@@ -78,9 +78,7 @@ e) verificação ou demonstração da disponibilidade de vagas de estacionamento
 
 f) verificação de alterações produzidas pelos empreendimento nas condições de segurança de tráfego tanto de veículos automotores quanto de pedestres, inclusive das soluções técnicas adotadas para o acesso veicular ao lote;
 
-g) descrição de soluções de melhoramento na infra-estrutura viária pública consideradas
-
-como adequadas para minimizar os eventuais impactos negativos do empreendimento sobre a fluidez e a segurança do tráfego.
+g) descrição de soluções de melhoramento na infra-estrutura viária pública consideradas como adequadas para minimizar os eventuais impactos negativos do empreendimento sobre a fluidez e a segurança do tráfego.
 
 ART. 7º - O Executivo Municipal regulamentará esta lei no prazo máximo de 60 (sessenta) dias.
 

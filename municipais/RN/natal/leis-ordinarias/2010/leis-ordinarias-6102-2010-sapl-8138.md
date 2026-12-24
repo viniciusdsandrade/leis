@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/8138"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2010/8138/lei06102-10.pdf"
 sha256_fonte: "de7d9d4cda5f01dd0ff99b137908e6df698fc085bb59497b3a737bb62490120e"
-sha256_texto: "468abbfb0247dea7d5b0d5e0fe589d37cd9151a2519917a9a6888e9661bf88ed"
+sha256_texto: "847c1b7e90741e2f741c4f84f9d6b719670835e58b37eccb865c8c40bdd8802d"
 baixado_em: "2026-12-22"
 ---
 
@@ -42,9 +42,7 @@ A PREFEITA MUNICIPAL DE NATAL; Faço saber que a Câmara Municipal aprovou e eu 
 
 **§ 2°** - O Regulamento desta Lei disporá sobre empréstimo de livros, visita monitorada, apoio à pesquisa escolar e acesso gratuito a Internet, quando instalada na Biblioteca.
 
-**Art. 3°** - Para disponibilizar o sistema de acesso à internet sem fio, a Biblioteca, municipal ou parceira, formalizará parcerias com a Agência de Tecnologia da Informação (ATI) e órgãos da área, a fim de
-
-proporcionar serviço exclusivo ao usuário, lhe garantido o acesso livre e sem nenhuma restrição ao sistema internacional da internet.
+**Art. 3°** - Para disponibilizar o sistema de acesso à internet sem fio, a Biblioteca, municipal ou parceira, formalizará parcerias com a Agência de Tecnologia da Informação (ATI) e órgãos da área, a fim de proporcionar serviço exclusivo ao usuário, lhe garantido o acesso livre e sem nenhuma restrição ao sistema internacional da internet.
 
 **§ 1°** - Nos locais em que a Internet seja disponibilizada deverá haver, no mínimo, um funcionário, com a finalidade de orientar o uso da rede, caso necessário.
 

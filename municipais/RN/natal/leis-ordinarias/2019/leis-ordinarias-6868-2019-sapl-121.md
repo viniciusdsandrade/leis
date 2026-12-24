@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/121"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2019/121/lei_no_6868.19_5aJmM7y.pdf"
 sha256_fonte: "cfc0dd910d0891fe81e5d3ff905cd5e9fa227e8531467261157bd0bb544e36e3"
-sha256_texto: "8bd392fba36e88aa444f6d08553cac1071c74bc9ddf60ab36a2fab5d86130089"
+sha256_texto: "fa4ae43426e948ddde463d6f4fea6aee980d203dc944b759d929f2decaa12072"
 baixado_em: "2026-12-22"
 ---
 
@@ -182,9 +182,7 @@ b) Serviço de Assistência Técnica Administrativa (Serviço de Secretaria).
 
 **Art. 24.** O Gabinete da Presidência representa a transição da Presidência, como Presidência da Mesa Diretora, Instância do Nível de Direção Superior do Sistema de Gestão de Processos e Projetos Parlamentares e Legislativos para a Presidência como Instância de Direção Superior do Sistema de Gestão de Processos e Projetos Administrativos e Comunitários, conforme enunciado no Artigo 12 desta Lei.
 
-**Parágrafo único.** Nos termos definidos nesta Lei, toda a estrutura do Sistema de Gestão de Processos e Projetos Administrativos e Comunitários funciona de forma integrada com a estrutura do Sistema de Gestão de Processos e Projetos Legislativos, servindo-lhe de
-
-suporte administrativo e técnico-legislativo, em observância ao Princípio da Eficiência na Gestão Pública.
+**Parágrafo único.** Nos termos definidos nesta Lei, toda a estrutura do Sistema de Gestão de Processos e Projetos Administrativos e Comunitários funciona de forma integrada com a estrutura do Sistema de Gestão de Processos e Projetos Legislativos, servindo-lhe de suporte administrativo e técnico-legislativo, em observância ao Princípio da Eficiência na Gestão Pública.
 
 ##### SEÇÃO V Dos Órgãos de Direção Estratégica e Direção Tática do Sistema de Processos e Projetos Administrativos e Comunitários
 
@@ -232,9 +230,7 @@ VII - Núcleo de Segurança do Legislativo Municipal – NSLM.
 
 ##### SEÇÃO VI Da Organização Interna da Gestão de Nível Tático: Níveis Técnico e Operacional
 
-**Art. 29.** A estrutura organizativa interna dos Departamentos e demais órgãos de Nível Tático, responsáveis pela gestão e supervisão geral, organiza-se, de forma integrada, em três níveis de gestão: o nível tático propriamente dito, exercido pela diretoria do próprio órgão (os Departamentos, os Núcleos ou a Escola), pelo Nível Técnico, que é exercido
-
-pelas respectivas Coordenadorias e o Nível Operacional, exercido pelos diversos Setores e demais Órgãos Setoriais, cujas Chefias se reportam às Coordenadorias de suas respectivas áreas, além dos serviços que aí sejam tecnicamente requeridos para o seu funcionamento.
+**Art. 29.** A estrutura organizativa interna dos Departamentos e demais órgãos de Nível Tático, responsáveis pela gestão e supervisão geral, organiza-se, de forma integrada, em três níveis de gestão: o nível tático propriamente dito, exercido pela diretoria do próprio órgão (os Departamentos, os Núcleos ou a Escola), pelo Nível Técnico, que é exercido pelas respectivas Coordenadorias e o Nível Operacional, exercido pelos diversos Setores e demais Órgãos Setoriais, cujas Chefias se reportam às Coordenadorias de suas respectivas áreas, além dos serviços que aí sejam tecnicamente requeridos para o seu funcionamento.
 
 **Art. 30.** Os Órgãos do Nível Técnico têm a responsabilidade geral de orientar, distribuir e acompanhar tecnicamente a execução de atividades de rotina, específicas dos diversos setores e coordenar as ações de curto prazo requeridas ao cumprimento das metas estabelecidas de forma integrada com o nível tático a que se reportam.
 
@@ -426,9 +422,7 @@ IV- As Comissões Parlamentares, e
 
 V- Os Gabinetes dos Vereadores.
 
-**Art. 42.** O Sistema de Gestão Administrativa e Comunitária – SGAC de forma integrada com o Sistema de Gestão Administrativa e Parlamentar, permeia toda a estrutura
-
-organizacional da Câmara Municipal, desde a Recepção e Protocolo Geral à Presidência da Casa, tendo como eixos das suas ações as coordenadorias técnicas dos serviços administrativos e comunitários prestados à comunidade interna e externa, os Departamentos como nível tático de condução dos processos e projetos administrativos e comunitários, sendo a Diretoria Geral a instância de Decisão Estratégica, e a Presidência da Câmara Municipal de Natal, a instância de Direção Superior.
+**Art. 42.** O Sistema de Gestão Administrativa e Comunitária – SGAC de forma integrada com o Sistema de Gestão Administrativa e Parlamentar, permeia toda a estrutura organizacional da Câmara Municipal, desde a Recepção e Protocolo Geral à Presidência da Casa, tendo como eixos das suas ações as coordenadorias técnicas dos serviços administrativos e comunitários prestados à comunidade interna e externa, os Departamentos como nível tático de condução dos processos e projetos administrativos e comunitários, sendo a Diretoria Geral a instância de Decisão Estratégica, e a Presidência da Câmara Municipal de Natal, a instância de Direção Superior.
 
 **Parágrafo único.** Os serviços comunitários de que trata o Caput deste Artigo são disponibilizados institucionalmente pela Câmara Municipal à comunidade interna e externa, como expressão da sua responsabilidade social e compromisso com os objetivos e valores institucionais, em especial nas áreas de ouvidoria, comunicação, formação (cursos, treinamentos e atividades de desenvolvimento humano), estágios e outros serviços em prol da sociedade.
 
@@ -448,9 +442,7 @@ TÍTULO II DAS COMPETÊNCIAS DOS ÓRGÃOS DE NÍVEL DE DECISÃO SUPERIOR E DOS D
 
 I- Orientar, acompanhar, fiscalizar e avaliar a gestão orçamentária, financeira e patrimonial da Câmara Municipal de Natal, com vistas à racional utilização dos bens públicos da Casa, em acordo com as disposições legais, regimentais e regulamentares e, em especial, as diretrizes estabelecidas pelos órgãos de controle externo e, particularmente, as Resoluções do Tribunal de Contas do Estado;
 
-II- No exercício do seu papel de órgão orientador, regulamentar, sistematizar e padronizar internamente, através de normas específicas, os procedimentos operacionais
-
-relativos à gestão orçamentária, financeira e patrimonial, visando ao perfeito cumprimento da eficiência no serviço público por parte dos órgãos da Câmara Municipal do Natal;
+II- No exercício do seu papel de órgão orientador, regulamentar, sistematizar e padronizar internamente, através de normas específicas, os procedimentos operacionais relativos à gestão orçamentária, financeira e patrimonial, visando ao perfeito cumprimento da eficiência no serviço público por parte dos órgãos da Câmara Municipal do Natal;
 
 III - Desenvolver, de forma prévia, concomitante ou subsequente, todas as atividades relativas à auditoria, inspeção, fiscalização, controle e acompanhamento dos procedimentos e processos de execução de despesa pública orçamentária, com seleção de amostra baseadas em critérios de materialidade, relevância, criticidade e risco;
 
@@ -564,9 +556,7 @@ X- Executar todos os encargos pertinentes a Assessoria de Relações Pública e 
 
 #### CAPÍTULO V DAS COMPETÊNCIAS DA CHEFIA DE GABINETE DA PRESIDÊNCIA
 
-**Art. 51.** A Chefia de Gabinete é órgão de articulação administrativa e interinstitucional da Presidência com a competência geral de coordenar as atividades de
-
-apoio à Gestão e os relacionamentos internos e externos da Presidência, com as seguintes competências específicas:
+**Art. 51.** A Chefia de Gabinete é órgão de articulação administrativa e interinstitucional da Presidência com a competência geral de coordenar as atividades de apoio à Gestão e os relacionamentos internos e externos da Presidência, com as seguintes competências específicas:
 
 I- Observar e fazer cumprir as disposições legais, regimentais e regulamentares, bem como as resoluções e as determinações superiores;
 
@@ -794,9 +784,7 @@ IV- Registrar e controlar os prazos regimentais dos trabalhos legislativos;
 
 V – Providenciar a formatação da Ordem do Dia e encaminhá-la, com a antecedência devida, ao Diretor do Departamento;
 
-VI - Preparar e encaminhar ao Diretor do Departamento a relação atualizada dos projetos de lei, projetos de indicação, mensagens, requerimentos e audiências públicas e
-
-tudo mais que se encontre em tramitação e o que tenha sido aprovado nas Comissões, antes de cada despacho do Diretor do Departamento com a Mesa Diretora;
+VI - Preparar e encaminhar ao Diretor do Departamento a relação atualizada dos projetos de lei, projetos de indicação, mensagens, requerimentos e audiências públicas e tudo mais que se encontre em tramitação e o que tenha sido aprovado nas Comissões, antes de cada despacho do Diretor do Departamento com a Mesa Diretora;
 
 VII – Elaborar proposta de pauta das matérias e encaminhá-las ao Diretor do Departamento;
 
@@ -872,9 +860,7 @@ IV– Promover Seminários de Desenvolvimento Humano e Organizacional por áreas
 
 V- Assistir a Diretoria Geral na priorização, sistematização, desenvolvimento, monitoramento e harmonização das ações de planejamento e gestão estratégica;
 
-VI – Auxiliar a Diretoria Geral na implementação da sistemática de acompanhamento e avaliação das ações desenvolvidas pelo nível tático e operacional, no
-
-sistema de Aperfeiçoamento Contínuo do Trabalho e sistema PDSA, atuando como catalisador e facilitador da gestão;
+VI – Auxiliar a Diretoria Geral na implementação da sistemática de acompanhamento e avaliação das ações desenvolvidas pelo nível tático e operacional, no sistema de Aperfeiçoamento Contínuo do Trabalho e sistema PDSA, atuando como catalisador e facilitador da gestão;
 
 VII- Exercer e promover o assessoramento aos diversos órgãos do nível tático da Câmara Municipal no planejamento e na elaboração de programas e projetos estratégicos institucionais;
 
@@ -1028,9 +1014,7 @@ XII- Desenvolver outras atividades da área específica ou correlata que sejam a
 
 **Art. 71.** O Departamento de Contabilidade Geral e Programação Orçamentária e Financeira é o órgão de Nível Tático que se reporta à Direção Geral, com a competência geral de elaborar o orçamento, fazer a execução orçamentária e financeira e a contabilidade geral da Câmara Municipal de Natal, tendo, para isso, as seguintes competências específicas:
 
-I- Planejar, acompanhar e executar atividades especializadas concernentes a contabilidade pública, bem como organizar os dados necessários para a elaboração da
-
-proposta orçamentária, cumprindo e fazendo cumprir as disposições legais, regimentais e regulamentares, observando especialmente a legislação, as instruções e normas de controle interno e externo que dizem respeito a contabilidade, finanças e orçamento público;
+I- Planejar, acompanhar e executar atividades especializadas concernentes a contabilidade pública, bem como organizar os dados necessários para a elaboração da proposta orçamentária, cumprindo e fazendo cumprir as disposições legais, regimentais e regulamentares, observando especialmente a legislação, as instruções e normas de controle interno e externo que dizem respeito a contabilidade, finanças e orçamento público;
 
 II- Elaborar a proposta orçamentária observando todos os seus princípios, em especial o princípio da Programação, em consonância com os programas de gestão, desenhados no Planejamento Estratégico da Câmara Municipal de Natal;
 
@@ -1700,9 +1684,7 @@ I– Acompanhar as atividades relacionadas aos estágios supervisionados, em aco
 
 II- Analisar as propostas de estágio, avaliando as condições de viabilização das atividades previstas, na dependência da área e disponibilidade de vagas na Câmara Municipal;
 
-III- Contatar os potenciais supervisores de estágio dentre os profissionais em exercício de atividades na Câmara Municipal, para as informações necessárias sobre o PROESC e a análise da viabilidade do seu engajamento como orientador de estagiário no
-
-programa a posterior planejamento das atividades e os contatos necessários à prática do estágio;
+III- Contatar os potenciais supervisores de estágio dentre os profissionais em exercício de atividades na Câmara Municipal, para as informações necessárias sobre o PROESC e a análise da viabilidade do seu engajamento como orientador de estagiário no programa a posterior planejamento das atividades e os contatos necessários à prática do estágio;
 
 IV- Receber e orientar os estagiários para fornecer as informações que se fizerem necessárias e apresentação do corpo técnico administrativo apto e disponível para orientação de estágio;
 
@@ -2046,9 +2028,7 @@ VIII- Realizar outras atividades específicas ou correlatas que sejam atribuída
 
 **Art. 127.** Os 30 (trinta) cargos de Assistente Técnico, símbolo AT, ficam reservados para os serviços de Assistência Técnica em atividade a ser desenvolvida em departamento, coordenadoria ou setor de natureza técnica conforme indicado no descritivo da estrutura organizativa interna do órgão, nos quais são lotados.
 
-**Parágrafo único.** Os serviços de que trata o caput deste artigo refere-se normalmente a atividades de assistência técnica em área de informática, legislativa,
-
-contábil, de comunicação, desenho, audiovisual, projetos, segurança e outras áreas pertinentes aos órgãos.
+**Parágrafo único.** Os serviços de que trata o caput deste artigo refere-se normalmente a atividades de assistência técnica em área de informática, legislativa, contábil, de comunicação, desenho, audiovisual, projetos, segurança e outras áreas pertinentes aos órgãos.
 
 **Art. 128.** Os cargos de Assistente Técnico nas suas respectivas lotações, com nomenclatura, símbolo, quantidade e valores remuneratórios correspondentes, constam do Quadro Geral de Lotação dos Cargos Comissionados da Câmara Municipal de Natal que constitui o Anexo II desta Lei, sendo dela parte integrante indissociável.
 

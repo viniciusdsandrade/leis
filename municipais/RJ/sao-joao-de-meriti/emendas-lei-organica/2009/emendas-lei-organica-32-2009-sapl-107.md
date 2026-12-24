@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.saojoaodemeriti.rj.leg.br/norma/107"
 fonte_texto: "https://sapl.saojoaodemeriti.rj.leg.br/media/sapl/public/normajuridica/2009/107/emenda_a_l.o.m._n.o_032_de_12__de_maio__de_2009..pdf"
 sha256_fonte: "dfbf855248ea5b887138e5749f9bfaf1be3e409c578188eb57367734798ec929"
-sha256_texto: "0060c283183fc84b8347a37377e8e1aeec34a580870f9d8f6636c2e81f31a5f7"
+sha256_texto: "1590b62fdeeeac5abb75e7ca489d6acf7650f80eae0959f890be0f3122a95dd0"
 baixado_em: "2026-10-15"
 ---
 
@@ -23,7 +23,7 @@ EMENDA À L.O.M. N.º 032 DE 12 DE MAIO DE 2009.
 
 A MESA DIRETORA DA CÂMARA MUNICIPAL DE SÃO JOÃO DE MERITI, nos termos do artigo 34 da Lei Orgânica do Município, aprova e promulga a seguinte E M E N D A Á L E I O R G Â N I C A:
 
-**Art. 1.º** - Os artigos 17, 22, 35, 42 e 68 da Lei Orgânica passam a
+**Art. 1.º** - Os artigos 17, 22, 35, 42 e 68 da Lei Orgânica passam a vigorar com a seguinte redação:
 
 “ Art. 17 - ....................................................... .........................................................................
 
@@ -47,7 +47,7 @@ VI – Instituidora da Guarda Civil Municipal de São João de Meriti; (NR) ....
 
 **Art. 68** – A Guarda Civil Municipal de São João de Meriti destina-se à proteção dos bens, serviços e instalações do Município e terá organização, funcionamento e comando na forma da Lei complementar. (NR)
 
-**Art. 2º** - O título da Seção VII, do Capítulo III, do Título I, passa a
+**Art. 2º** - O título da Seção VII, do Capítulo III, do Título I, passa a vigorar com a seguinte redação:
 
 “ DA GUARDA CIVIL MUNICIPAL DE SÃO JOÃO DE MERITI”
 
@@ -60,4 +60,3 @@ ANTONIO CARLOS TITINHO Presidente
 LUIZ MARCOS DE O. MUILER OTOJANES COUTINHO DE OLIVEIRA 1.º Vice-Presidente 2.º Vice-Presidente
 
 CARLOS ROBERTO RODRIGUES JOEL RODRIGUES SOBRINHO 1.º Secretário 2.º Secretário
-

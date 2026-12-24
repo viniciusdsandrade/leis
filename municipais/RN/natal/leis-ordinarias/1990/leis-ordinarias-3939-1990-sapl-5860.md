@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/5860"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1990/5860/lei03939-90.pdf"
 sha256_fonte: "3ad6f09ae6ff1bda5bcefc3b667f3059d3e33d108bb7052adaafa1b68a52347d"
-sha256_texto: "c1181e87b85a2ffa174dffd4b5c7050d7bc1bb89166dabdcf621cd80d4c7c467"
+sha256_texto: "63254a544d93b1896dbf49f5052313cc2b3ac7163b0538a3976942df3662ae2e"
 baixado_em: "2026-12-22"
 ---
 
@@ -140,9 +140,7 @@ d) integrar-se com a União e Estado na solução dos problemas de favelamento e
 
 e) integração e promoção social do Idoso;
 
-f) concluir a elaboração do Código de Meio Ambiente que definirá a política de preservação e adequação
-
-ecológica do município;
+f) concluir a elaboração do Código de Meio Ambiente que definirá a política de preservação e adequação ecológica do município;
 
 V- ação jurídica e segurança:
 

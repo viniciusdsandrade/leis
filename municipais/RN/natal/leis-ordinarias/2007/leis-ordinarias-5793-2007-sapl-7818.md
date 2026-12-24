@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/7818"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2007/7818/lei05793-07.pdf"
 sha256_fonte: "bb08087e20b8144809627ea4d43bff5447df2e6473d76c1a0f68aa9ff46541c7"
-sha256_texto: "f0ff33fe2039e584721ec700be96afec328789cd6d9184c5ff4466ab3b85c009"
+sha256_texto: "71a27124d7d556b6ef7e1c1d072af82862da4e93f7693587d2ac0cf006034eb3"
 baixado_em: "2026-12-22"
 ---
 
@@ -56,9 +56,7 @@ IX - promover e articular, junto à comunidade escolar, ações educativas que v
 
 Parágrafo Único - A Secretaria Municipal de Educação poderá contar com o apoio e a participação das demais Secretarias Municipais na promoção e na organização dos cursos a que se refere o caput deste artigo.
 
-**Art. 5º** - A Secretaria Municipal de Educação poderá celebrar convênios, contratos e acordos com o Governo Federal, outros entes da Federação, universidades, entidades públicas ou privadas e organizações não
-
-governamentais, respeitadas as normas legalmente estabelecidas, visando ao acompanhamento, execução e avaliação das ações instituídas por esta Lei.
+**Art. 5º** - A Secretaria Municipal de Educação poderá celebrar convênios, contratos e acordos com o Governo Federal, outros entes da Federação, universidades, entidades públicas ou privadas e organizações não governamentais, respeitadas as normas legalmente estabelecidas, visando ao acompanhamento, execução e avaliação das ações instituídas por esta Lei.
 
 **Art. 6º** - O Poder Executivo deverá regulamentar esta Lei no prazo de 60 (sessenta) dias, a contar da data de sua publicação.
 

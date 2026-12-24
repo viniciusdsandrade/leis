@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/8761"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2025/8761/lei_no_7.873_2025.pdf"
 sha256_fonte: "258b71fc8edc1c2f05e9ff6d6fed3f6c81fa49be72bc3040cf3fcbe20f2bb3a7"
-sha256_texto: "679679db166e0b6caca32e92325622f33599cd40e0ef6400ec9f27e1131fd5ac"
+sha256_texto: "965c8b3ba241b59bf81792375c23c410d575e1cb6d7a11c0e1c8b6c9a044f4c7"
 baixado_em: "2026-12-22"
 ---
 
@@ -34,9 +34,7 @@ I – permitir aos munícipes ampla informação acerca dos Objetivos do Desenvo
 
 II – viabilizar mecanismos a permitir que a sociedade civil organizada, o setor privado, as entidades de classe, a mídia e instituições de ensino observem as recomendações da Agenda 2030 e do arcabouço legal dos direitos humanos;
 
-III – que a formulação e implementação de políticas públicas setoriais e de direitos serão orientadas por dados desagregados para identificar as pessoas e
-
-localidades em situação de maior vulnerabilidade, por ações livres de qualquer tipo de discriminação, considerando aspectos de raça, cor, gênero, idade, deficiência, idioma, origem nacional ou social, orientação sexual ou religião;
+III – que a formulação e implementação de políticas públicas setoriais e de direitos serão orientadas por dados desagregados para identificar as pessoas e localidades em situação de maior vulnerabilidade, por ações livres de qualquer tipo de discriminação, considerando aspectos de raça, cor, gênero, idade, deficiência, idioma, origem nacional ou social, orientação sexual ou religião;
 
 IV – firmar o engajamento em todos os níveis de governança na construção de parcerias nacionais e internacionais para acelerar a implementação da Agenda 2030;
 

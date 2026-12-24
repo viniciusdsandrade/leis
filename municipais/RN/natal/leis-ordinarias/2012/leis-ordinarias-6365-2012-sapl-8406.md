@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/8406"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2012/8406/lei06365-12.pdf"
 sha256_fonte: "959c165c09dded555ea7981322affb17cfb7f4b3484f30640c4ca02518827c3f"
-sha256_texto: "67e8440601b40f8ce81d5a74c16f62b179e0a79fab22131ab597d5726cdc9fe4"
+sha256_texto: "11aa36b346db3a45cd35edbf8a9cae292ec19b10df8511fa5ed932bf17ad5728"
 baixado_em: "2026-12-22"
 ---
 
@@ -42,9 +42,7 @@ II - Criar e manter classe hospitalar com intervenção pedagógica - educaciona
 
 **Art. 3º** - As entidades civis sem fins lucrativos, que apóiam crianças e jovens portadores de doenças com tratamento continuado de saúde e que firmem Termo de Cooperação Técnica com a Secretaria Municipal de Educação do Natal, poderão receber profissionais dessa Secretaria em suas classes hospitalares.
 
-**Art. 4º** - As despesas decorrentes com a execução da presente Lei correrão por conta das
-
-dotações orçamentárias próprias suplementadas se necessário.
+**Art. 4º** - As despesas decorrentes com a execução da presente Lei correrão por conta das dotações orçamentárias próprias suplementadas se necessário.
 
 **Art. 5º** - O Poder Executivo regulamentará a presente Lei no prazo de 90 (noventa) dias, a contar de sua publicação.
 

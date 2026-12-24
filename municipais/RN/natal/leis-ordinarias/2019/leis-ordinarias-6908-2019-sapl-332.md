@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/332"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2019/332/lei_6908.19.pdf"
 sha256_fonte: "365ff3d59a9e0f72c4110513b09a226c635c2582a9b8a0a1992c5cacd57f9010"
-sha256_texto: "29c6155f74fe33e7532ceb1b2ce40c22c9a3a2d628d8b47a053831bdacdc530b"
+sha256_texto: "5957c1ce2c5bbeac45f7c666be273c5e5c2ee943af24cfef4405047ead7b4616"
 baixado_em: "2026-12-22"
 ---
 
@@ -34,9 +34,7 @@ O PREFEITO MUNICIPAL DE NATAL, Faço saber que a Câmara Municipal de Natal apro
 
 **Parágrafo único** As referidas contribuições devidas pelos órgãos públicos dos citados Poderes, relativas às competências até março de 2017; poderão ser parcelados em até 200 (duzentas) prestações mensais, iguais e consecutivas, conforme autorizado pela legislação federal em vigor.
 
-**Art. 2°** Fica autorizado o reparcelamento especial dos débitos provenientes dos Termos de Acordo de Parcelamento nº 2034/2013, nº 2035/2013, nº 2063/2013 e nº 931/2015, firmados pelo Município do Natal, junto ao Instituto de Previdência Social dos Servidores do Município de Natal - NATALPREV, concernentes às contribuições previdenciárias, tanto do FUNFIPRE, quanto do FUNCAPRE, englobando tanto a parte dos
-
-segurados, quanto a parte patronal, podendo o reparcelamento ser efetuado em até 200 (duzentas) prestações mensais, iguais e consecutivas, conforme legislação federal em vigor.
+**Art. 2°** Fica autorizado o reparcelamento especial dos débitos provenientes dos Termos de Acordo de Parcelamento nº 2034/2013, nº 2035/2013, nº 2063/2013 e nº 931/2015, firmados pelo Município do Natal, junto ao Instituto de Previdência Social dos Servidores do Município de Natal - NATALPREV, concernentes às contribuições previdenciárias, tanto do FUNFIPRE, quanto do FUNCAPRE, englobando tanto a parte dos segurados, quanto a parte patronal, podendo o reparcelamento ser efetuado em até 200 (duzentas) prestações mensais, iguais e consecutivas, conforme legislação federal em vigor.
 
 **Art. 3°** Fica autorizado o reparcelamento especial dos débitos provenientes dos Termos de Acordo de Parcelamento nº 319/2009, firmado pela Câmara Municipal de Natal, junto ao Instituto de Previdência Social dos Servidores do Município de Natal - NATALPREV, concernentes às contribuições previdenciárias, tanto do FUNFIPRE, quanto do FUNCAPRE, englobando tanto a parte dos segurados, quanto a parte patronal, podendo o reparcelamento ser efetuado em até 200 (duzentas) prestações mensais, iguais e consecutivas, conforme legislação federal em vigor.
 

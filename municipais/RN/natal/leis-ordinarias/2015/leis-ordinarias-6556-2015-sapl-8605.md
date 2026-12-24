@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/8605"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2015/8605/lei06556-15.pdf"
 sha256_fonte: "b33984f2db0407aad678c11be40a725d0add6a9366e276b57e6e80d7ed0dbfd1"
-sha256_texto: "3c80779a2a7057b67ce7711fa61cc0c6ab98d66358a56d4d9d46a36bb3d5587e"
+sha256_texto: "4f92fb5077be38648e55d16e34ac5f2fc0eedc8738a2565958b2b6af90c4ad78"
 baixado_em: "2026-12-22"
 ---
 
@@ -50,9 +50,7 @@ VI - promover o diálogo entre instituições e grupos produtivos da Economia Po
 
 **§ 1º** - A programação contará com a participação da rede escolar pública e privada do Município, além de instituições, grupos e associações de empreendedores.
 
-**§ 2º** - É facultado ao Poder Público convidar instituições, entidades e membros da sociedade civil
-
-organizada para participar da organização e realização do evento de que trata esta Lei.
+**§ 2º** - É facultado ao Poder Público convidar instituições, entidades e membros da sociedade civil organizada para participar da organização e realização do evento de que trata esta Lei.
 
 **Art. 4º** - Na "SEMANA DA INOVAÇÃO E DO EMPREENDEDORISMO " poderão ser realizados estudos, reuniões, seminários, palestras, oficinas, visitas técnicas às empresas do Município, palestras, seminários e outras atividades que promovam e valorizem a difusão do espírito empreendedor entre os jovens, incluindo a valorização das entidades, a capacitação e atualização para os participantes de projetos de empreendedorismo.
 

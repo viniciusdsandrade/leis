@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/8635"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2015/8635/lei06586-15.pdf"
 sha256_fonte: "f6d9a9624bf076c5f197c0920bacf82826131d47ca51489c72f511f53b7f1339"
-sha256_texto: "d8aedda231cf6859897a70bddfca9f004e2cd69646ec847e727e0a5e5dfd641a"
+sha256_texto: "163dea6c49086113e9f7bac89c9bcae78b85310f986a323cb83d80429175e0b6"
 baixado_em: "2026-12-22"
 ---
 
@@ -42,9 +42,7 @@ X - Orientar os envolvidos em situações de "Bullying" e "Cyberbullying", visan
 
 **Art. 5º** - O Poder Executivo regulamentará esta Lei no prazo de 30 (trinta) dias, a contar de sua publicação.
 
-**Art. 6º** - As despesas decorrentes da execução desta Lei correrão por conta das dotações
-
-orçamentárias próprias, suplementas se necessário.
+**Art. 6º** - As despesas decorrentes da execução desta Lei correrão por conta das dotações orçamentárias próprias, suplementas se necessário.
 
 **Art. 7°** - Esta Lei entre em vigor na data de sua publicação, revogadas as disposições em contrário.
 

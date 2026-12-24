@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/7985"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2009/7985/lei05942-09.pdf"
 sha256_fonte: "47b405b1749e9941da0ee55ae9e8915185c313311bf624aea35b9a42fe2fbab3"
-sha256_texto: "55f64333bb6b905ffc305ba56b180e43f3102edddf3a716f77784d7bb9d4876e"
+sha256_texto: "7f6420f94f60e254501b4a71ac73b94b96585f7aeb0d25181e90acaf4de49237"
 baixado_em: "2026-12-22"
 ---
 
@@ -132,9 +132,7 @@ VI - amortização da dívida;
 
 VII - outras despesas de capital.
 
-Parágrafo Único - As despesas e as receitas do orçamento fiscal e da seguridade social, bem como do conjunto dos
-
-dois orçamentos, serão apresentadas de forma sintética e agregada, evidenciando o "déficit" ou "superávit" correntes e o total de cada um dos orçamentos.
+Parágrafo Único - As despesas e as receitas do orçamento fiscal e da seguridade social, bem como do conjunto dos dois orçamentos, serão apresentadas de forma sintética e agregada, evidenciando o "déficit" ou "superávit" correntes e o total de cada um dos orçamentos.
 
 #### CAPÍTULO III DAS DIRETRIZES ESPECÍFICAS DO ORÇAMENTO DEMOCRÁTICO
 
@@ -174,9 +172,7 @@ VII - repasse financeiro correspondente ao valor do duodécimo do Poder Legislat
 
 **Art. 12** - A Lei Orçamentária conterá dotação para Reserva de Contingência, constituída exclusivamente com recursos do orçamento fiscal no valor de até dois por cento (2%) da Receita Corrente Líquida prevista para o orçamento de 2010, destinada ao atendimento de Passivos Contingentes e outros riscos e eventos fiscais imprevistos e a cobertura de despesas com pessoal e encargos da dívida pública.
 
-**Art. 13** - É obrigatória a destinação de recursos para compor a contrapartida de transferências voluntárias de, no
-
-mínimo, 1% (um por cento) do valor previsto para os convênios a serem firmados.
+**Art. 13** - É obrigatória a destinação de recursos para compor a contrapartida de transferências voluntárias de, no mínimo, 1% (um por cento) do valor previsto para os convênios a serem firmados.
 
 **Art. 14** - A Lei Orçamentária conterá dotações relativas a projetos a serem desenvolvidos por meio de parcerias público-privadas reguladas pela Lei Federal Nº 11.079, de 30 de dezembro de 2004.
 
@@ -224,9 +220,7 @@ II - objetivos ou campanhas estranhas às atribuições legais do Poder Executiv
 
 III - obras de grande porte, sem comprovação da clara necessidade social, capaz de comprometer o equilíbrio das finanças municipais;
 
-IV - pagamento, a qualquer título, a servidor da administração pública municipal por serviços de consultoria ou
-
-assistência técnica;
+IV - pagamento, a qualquer título, a servidor da administração pública municipal por serviços de consultoria ou assistência técnica;
 
 V- auxílios a entidades privadas com fins lucrativos.
 
@@ -280,9 +274,7 @@ III - recursos próprios do Município, destinados ao sistema de saúde e à ass
 
 IV - de convênios celebrados com vista à sua execução;
 
-V- de receitas próprias dos órgãos, fundos e entidades que integram exclusivamente, o orçamento de que trata
-
-este artigo.
+V- de receitas próprias dos órgãos, fundos e entidades que integram exclusivamente, o orçamento de que trata este artigo.
 
 **Art. 31** - Observado o disposto no art. 24 da Lei Complementar nº. 101/2000, é vedada na Lei Orçamentária e em seus créditos adicionais, de dotações a título de subvenções sociais e auxílios, ressalvadas aquelas destinadas a entidades privadas sem fins lucrativos, de atividade de natureza continuada, nas áreas de assistência social, saúde e educação.
 
@@ -434,9 +426,7 @@ III - referirem-se a convênio, ou instrumento congênere, cuja efetivação dep
 
 **§ 1º** - Durante a execução dos Restos a Pagar não serão admitidas alterações nos valores anteriormente inscritos.
 
-**§ 2º** - Fica vedada no exercício de 2010 a execução de Restos a Pagar inscritos em exercícios anteriores a 2009 que
-
-não tenham sido liquidados até 31 de dezembro de 2009, ressalvado o disposto no inciso II do caput.
+**§ 2º** - Fica vedada no exercício de 2010 a execução de Restos a Pagar inscritos em exercícios anteriores a 2009 que não tenham sido liquidados até 31 de dezembro de 2009, ressalvado o disposto no inciso II do caput.
 
 **§ 3º** - A Controladoria Geral do Município, como órgão de controle interno, verificará o cumprimento do disposto neste artigo.
 
@@ -578,9 +568,7 @@ TABELA 8 PREFEITURA MUNICIPAL DO NATAL
 
 LEI DE DIRETRIZES ORÇAMENTÁRIAS
 
-ANEXO DE METAS FISCAIS ESTIMATIVA E COMPENSAÇÃO DA RENÚNCIA DE RECEITA 2010 LRF, Art. 4º, §2º, inciso V SETOR/PROGRAMA/BENEFICIÁRIO RENÚNCIA DE RECEITA PREVISTA Tributo/Contribuição Ano 2010 Ano 2011 Contribuintes enquadrados no Art. 17 Lei 3.882/89-Remissão IPTU 85 100 Contribuintes enquadrados no Art. 48 Lei 3.882/89-Isenção IPTU 207 244 Contribuintes enquadrados no Art. 23 Lei 3.882/89-Redução de Base de IPTU 2.933 3.452 Cálculo Contribuintes enquadrados no Inciso I do Art. 2º da Lei Complementar nº IPTU 422 497 24/2000-Isenção Programa PAR da CEF Produtores Culturais - Lei Djalma Maranhão nº 4.838, alterada pela Lei nº IPTU 2 3 5.323/01 Contribuintes enquadrados Lei nº 4.859/97-Isenção para Templos TLL - Taxa de Licença e Localização 16 19 Produtores Culturais - Lei Djalma Maranhão nº 4.838, alterada pela Lei nº ISSQN 1.344 1.582 5.323/01 Hospitais/Clínicas - Saúde-Redução Base de Cálculo- § 8º Art. 64 da Lei ISSQN 5.465 6.431 nº 3.882/89 Contribuintes autônomos-Redução art.180 da Lei nº 3.882/89 ISS-Autônomo 1.266 1.490 Substituintes tributários-Isenções § único, art. 113 Lei nº. 3.882/89. Taxa de S. Diversos - TSD 79 93 Contribuintes enquadrados na Lei nº 79/2007-Projeto Operação Urbana TRIBUTOS (IPTU, ISS e TLL) 829 976 Ribeira-Incentivo Simples Nacional - Lei Complementar Federal nº. 123, de 14/12/2006 que ISS 2.026 2.385 institui o Estatuto Nacional da Microempresa e da Empresa de Pequeno Porte PROEDUC - LEI Incentivo à Educação Universitária - Lei nº. 257/2008 ISS 7.017 8.258 10/06/2008. Contribuintes enqadrados no item 4 do Art. 60 da Lei nº. 5.914, de ISS 11.066 13.023 02/04/2009-Redução da Base de Cálculo, para a Prestação de Serviços de Assistência Médica, fornecidas por meio de Sociedades Cooperativas. TOTAL 32.757 38.553 FONTE: Depto de Informática/SEMUT/SETPLAN Notas: (1) Os valores estimados como renúncia de receita já se encontram contemplados na estimativa da receita dos impostos do Orçamento/2009, não com
-
-redução de Base de Cálculo das Coorperativas Médicas e da Lei de Incentivo PROEDUC, que deverão ser considerados para a Lei Orçamentária/201 mesmas recolhem o ISS forma insiginificante em relação ao arrecadado. (2) Consideramos para o cálculo os índices de inflação e do PIB divulgados pelo Banco Central - Expectativa de Mercado - Mediana. (3) Para calcular o valor da renúnica do PROEDUC de maneira adequada, será necessário um estudo por parte da Secretaria Municipal de Educação, imposto recolhido nas atividades correspodentes a renúncia (graduação e pós-graduação). (4) O cálculo esimado da renúncia do ISS para as sociedades cooperativas de serviços de assistencias médicas, torna-se bastante complicado, no mom Infração lavrados, de forma que o valor considerado como receita o cálculo foi o demonstrativo no mês de outubro/2005 do lançado, no valor de R$ 1 19014.275,61. Para calculo da renúncia, consideramos a redução da base de cálculo em 90% (§ 13 do art. 66 da Lei 5.914/2009), para efeito da base d
+ANEXO DE METAS FISCAIS ESTIMATIVA E COMPENSAÇÃO DA RENÚNCIA DE RECEITA 2010 LRF, Art. 4º, §2º, inciso V SETOR/PROGRAMA/BENEFICIÁRIO RENÚNCIA DE RECEITA PREVISTA Tributo/Contribuição Ano 2010 Ano 2011 Contribuintes enquadrados no Art. 17 Lei 3.882/89-Remissão IPTU 85 100 Contribuintes enquadrados no Art. 48 Lei 3.882/89-Isenção IPTU 207 244 Contribuintes enquadrados no Art. 23 Lei 3.882/89-Redução de Base de IPTU 2.933 3.452 Cálculo Contribuintes enquadrados no Inciso I do Art. 2º da Lei Complementar nº IPTU 422 497 24/2000-Isenção Programa PAR da CEF Produtores Culturais - Lei Djalma Maranhão nº 4.838, alterada pela Lei nº IPTU 2 3 5.323/01 Contribuintes enquadrados Lei nº 4.859/97-Isenção para Templos TLL - Taxa de Licença e Localização 16 19 Produtores Culturais - Lei Djalma Maranhão nº 4.838, alterada pela Lei nº ISSQN 1.344 1.582 5.323/01 Hospitais/Clínicas - Saúde-Redução Base de Cálculo- § 8º Art. 64 da Lei ISSQN 5.465 6.431 nº 3.882/89 Contribuintes autônomos-Redução art.180 da Lei nº 3.882/89 ISS-Autônomo 1.266 1.490 Substituintes tributários-Isenções § único, art. 113 Lei nº. 3.882/89. Taxa de S. Diversos - TSD 79 93 Contribuintes enquadrados na Lei nº 79/2007-Projeto Operação Urbana TRIBUTOS (IPTU, ISS e TLL) 829 976 Ribeira-Incentivo Simples Nacional - Lei Complementar Federal nº. 123, de 14/12/2006 que ISS 2.026 2.385 institui o Estatuto Nacional da Microempresa e da Empresa de Pequeno Porte PROEDUC - LEI Incentivo à Educação Universitária - Lei nº. 257/2008 ISS 7.017 8.258 10/06/2008. Contribuintes enqadrados no item 4 do Art. 60 da Lei nº. 5.914, de ISS 11.066 13.023 02/04/2009-Redução da Base de Cálculo, para a Prestação de Serviços de Assistência Médica, fornecidas por meio de Sociedades Cooperativas. TOTAL 32.757 38.553 FONTE: Depto de Informática/SEMUT/SETPLAN Notas: (1) Os valores estimados como renúncia de receita já se encontram contemplados na estimativa da receita dos impostos do Orçamento/2009, não com redução de Base de Cálculo das Coorperativas Médicas e da Lei de Incentivo PROEDUC, que deverão ser considerados para a Lei Orçamentária/201 mesmas recolhem o ISS forma insiginificante em relação ao arrecadado. (2) Consideramos para o cálculo os índices de inflação e do PIB divulgados pelo Banco Central - Expectativa de Mercado - Mediana. (3) Para calcular o valor da renúnica do PROEDUC de maneira adequada, será necessário um estudo por parte da Secretaria Municipal de Educação, imposto recolhido nas atividades correspodentes a renúncia (graduação e pós-graduação). (4) O cálculo esimado da renúncia do ISS para as sociedades cooperativas de serviços de assistencias médicas, torna-se bastante complicado, no mom Infração lavrados, de forma que o valor considerado como receita o cálculo foi o demonstrativo no mês de outubro/2005 do lançado, no valor de R$ 1 19014.275,61. Para calculo da renúncia, consideramos a redução da base de cálculo em 90% (§ 13 do art. 66 da Lei 5.914/2009), para efeito da base d
 
 TABELA 9 PREFEITURA MUNICIPAL DO NATAL
 

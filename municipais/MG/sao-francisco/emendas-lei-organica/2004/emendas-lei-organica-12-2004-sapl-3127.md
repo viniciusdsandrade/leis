@@ -11,13 +11,13 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.saofrancisco.mg.leg.br/norma/3127"
 fonte_texto: "https://sapl.saofrancisco.mg.leg.br/media/sapl/public/normajuridica/2004/3127/emenda_no_12-2004.pdf"
 sha256_fonte: "9c3b0922fb01fe0e4c02bc683651fce6152571d95844169235256ee3952fd94d"
-sha256_texto: "44ec19002aa6d72fac8590369fd48c700f9489dc829d3fb13383de09cea7d4d3"
+sha256_texto: "3c2cbb199d24d1ea988c5c34f5fdfce61f97216406c61b8a917464f37f8d6162"
 baixado_em: "2026-10-15"
 ---
 
 # Emenda Lei Orgânica nº 12, de 25 de agosto de 2004
 
-ESTADO DE MINAS GERAIS
+ESTADO DE MINAS GERAIS Rua Montes Claros, 229 - Centro - CEP:39.300-000
 
 EMENDA À LEI ORGÂNICA MUNICIPAL N° 12, DE 25 DE AGOSTO DE 2004.
 
@@ -49,7 +49,7 @@ d) quando imóveis dependerá apenas de concorrência pública, dispensada está
 
 § 2o - A concorrência poderá ser dispensada, por lei, quando o uso se destinar à concessionárias de serviço público, a entidades assistenciais, ou quando houver relevante interesse público, devidamente justificado.
 
-ESTADO DE MINAS GERAIS
+ESTADO DE MINAS GERAIS Rua Montes Claros, 229 - Centro - CEP:39.300-000
 
 § 3o - É proibida a venda ou troca de imóvel doado pelo município às pessoas carentes, devendo o mesmo ser transformado em bem de família.
 
@@ -67,9 +67,7 @@ XVI - .........
 
 b) horários de funcionamento dos estabelecimen comerciais e agências de serviços;”
 
-**Art. 5o** - O Parágrafo Único do art. 27 da Lei Orgânica terá a
-
-“Art. 27 - ..................
+**Art. 5o** - O Parágrafo Único do art. 27 da Lei Orgânica terá a seguinte redação: “Art. 27 - ..................
 
 Parágrafo Único - Para possibilitar a apuração do respeito aos princípios enumerados nos incisos deste artigo, todo ato administrativo deverá ser motivado, explicitando o administrador, o embasamento legal, o motivo fático e a finalidade dos atos que emitir.”
 
@@ -83,7 +81,7 @@ Parágrafo Único - As pessoas jurídicas de direito público e as de direito pr
 
 Parágrafo Único - A concessão de vantagens ou o aumento de remuneração, a criação de cargo, emprego ou função ou a alteração de estrutura de carreira bem como a admissão ou contratação de pessoal, a qualquer título, por órgão ou entidade da administração direta ou indireta ficam condicionados a prévia dotação orçamentária e às exigências legais.”
 
-ESTADO DE MINAS GERAIS
+ESTADO DE MINAS GERAIS Rua Montes Claros, 229 - Centro - CEP:39.300-000
 
 **Art. 8o** - O art. 40 da Lei Orgânica terá a seguinte redação: “Art. 40 - A remuneração e o subsídio dos ocupantes de cargos, funções e empregos públicos da administração direta, autárquica e fundações, dos membros do Poder Executivo ou Legislativo Municipal, e proventos, pensões ou outra espécie remuneratória, percebidos cumulativamente ou não, incluídas as vantagens pessoais ou qualquer outra natureza, não poderão exceder o subsídio mensal, em espécie, percebido pelo Prefeito Municipal.”
 
@@ -103,11 +101,9 @@ Parágrafo Único - As entidades deste artigo, distinguem e classificam-se da se
 
 IV - Fundação Pública, a entidade dotada de personalidade jurídica de direito privado, criada em virtude de autorização legislativa para o desenvolvimento de atividades que não exijam execução por órgãos ou entidades de direito público, com autonomia administrativa, patrimônio próprio gerido pelos respectivos órgãos de direito, funcionamento custeado por recursos do município e de outras fontes. “
 
-**Art. 11** — Os incisos I e II do art. 47 passará a ter a seguinte
+**Art. 11** — Os incisos I e II do art. 47 passará a ter a seguinte redação: “Art. 47 - I - Na administração direta de qualquer dos poderes público ocupante de cargo público em caráter efetivo ou em comissão, por empregado público
 
-“Art. 47 - I - Na administração direta de qualquer dos poderes público ocupante de cargo público em caráter efetivo ou em comissão, por empregado público
-
-ESTADO DE MINAS GERAIS
+ESTADO DE MINAS GERAIS Rua Montes Claros, 229 - Centro - CEP:39.300-000
 
 detentor de emprego público ou designado para função de confiança ou por detentor de função pública, na forma do regime jurídico previsto em lei; II - nas autarquias e fundações públicas, por se ocupante de cargo público em caráter efetivo ou em comissão, por empregado público detentor de emprego público ou designado para função de confiança ou por detentor de função pública, sujeito ao regime jurídico próprio de cada entidade, na forma prevista em lei;
 
@@ -115,15 +111,11 @@ detentor de emprego público ou designado para função de confiança ou por det
 
 III - Na sociedades de economia mista, empresas públicas e demais entidades de direito privado sob o controle direto ou indireto do Estado, por empregado público detentor de emprego público ou função de confiança.
 
-**Art. 13** - O § 3o do art. 49 da Lei Orgânica passa a ter a seguinte
-
-“Art. 49 - .................
+**Art. 13** - O § 3o do art. 49 da Lei Orgânica passa a ter a seguinte redação: “Art. 49 - .................
 
 § 3o - Ao servidor público que, por acidente ou doença, tornar-se inapto para exercer as atribuições específicas de seu cargo, será assegurado os direitos e vantagens a ele inerentes, até seu definitivo aproveitamento em outro cargo.”
 
-**Art. 1** 4 - 0 inciso I do art. 50 da Lei Orgânica passará a ter a
-
-“Art. 50 - ............... I - férias-prêmio, com duração de três meses a cada efetivo exercício no serviço público do município, admitida sua conversão em espécie, paga a título de indenização, quando da aposentadoria ou a contagem em dobro das não gozadas para fins de percepção de adicionais por tempo de serviço.”
+**Art. 1** 4 - 0 inciso I do art. 50 da Lei Orgânica passará a ter a seguinte redação: “Art. 50 - ............... I - férias-prêmio, com duração de três meses a cada efetivo exercício no serviço público do município, admitida sua conversão em espécie, paga a título de indenização, quando da aposentadoria ou a contagem em dobro das não gozadas para fins de percepção de adicionais por tempo de serviço.”
 
 **Art. 15** - Dá nova redação aos §§ Io, 2o, 3o e insere os incisos I, II e III ao § Io do art. 54 da Lei Orgânica:
 
@@ -139,7 +131,7 @@ II - mediante processo administração em que lhe seja assegurada ampla defesa; 
 
 Art. 16- Insere o § 4o ao art. 54 da Lei Orgânica:
 
-ESTADO DE MINAS GERAIS
+ESTADO DE MINAS GERAIS Rua Montes Claros, 229 - Centro - CEP:39.300-000
 
 “§ 4o - Como condição para aquisição da estabilidade, é obrigatória a avaliação especial de desempenho por comissão instituída para essa finalidade.”
 
@@ -151,7 +143,7 @@ III - voluntariamente, desde que cumprido tempo mínimo de dez anos de efetivo e
 
 c) sessenta anos de idade e trinta e cinco de co homem, e cinqüenta e cinco anos de idade e trinta de contribuição, se mulher;”
 
-**Art. 18** - Os §§ 7o, 8o e 9o do art.55 da Lei Orgânica terão a
+**Art. 18** - Os §§ 7o, 8o e 9o do art.55 da Lei Orgânica terão a seguinte redação:
 
 “§ 7o - É assegurado ao servidor afastar-se da atividade a partir da data do requerimento de aposentadoria, e sua não-concessão importará o retorno do requerente para o cumprimento do tempo de serviço, que àquela, data, faltava para a aquisição do direito.
 
@@ -159,9 +151,7 @@ c) sessenta anos de idade e trinta e cinco de co homem, e cinqüenta e cinco ano
 
 § 9o - Lei não poderá estabelecer qualquer forma de contagem de tempo de contribuição fictício.”
 
-**Art. 19** - Os §§ Io e 5o do art. 58 da Lei Orgânica terão a seguinte
-
-“Art. 58 - ................
+**Art. 19** - Os §§ Io e 5o do art. 58 da Lei Orgânica terão a seguinte redação: “Art. 58 - ................
 
 § Io - As sanções civis, penais e disciplinares podem acumular-se, sendo umas e outras independentes entre si, bem como as instâncias civil, penal e administrativa.
 
@@ -173,19 +163,15 @@ c) sessenta anos de idade e trinta e cinco de co homem, e cinqüenta e cinco ano
 
 § 5o - Caberá ao Prefeito e ao Presidente da Câmara Municipal, requerer em judicialmente a decretação da prisão administrativa dos servidores que lhes sejam subordinados, omissos ou remissos na prestação de contas de dinheiro público sujeito à guarda ou aplicação.41
 
-**Art. 20** —0 Parágrafo Único do Art. 60 da Lei Orgânica terá a
+**Art. 20** —0 Parágrafo Único do Art. 60 da Lei Orgânica terá a seguinte redação: “Art. 60 -
 
-“Art. 60 -
-
-ESTADO DE MINAS GERAIS
+ESTADO DE MINAS GERAIS Rua Montes Claros, 229 - Centro - CEP:39.300-000
 
 Parágrafo Único - É facultado ao Poder Público municipal ocupar e usar, temporariamente, bens e serviços particulares, nas hipóteses de calamidade ou iminente perigo público, situação em que o município responderá pela indenização em dinheiro e, imediatamente após a cessação do evento, dos danos decorrentes.”
 
-**Art. 2** 1 - 0 Art. 72 da Lei Orgânica passará a ter a seguinte
+**Art. 2** 1 - 0 Art. 72 da Lei Orgânica passará a ter a seguinte redação: “Art. 72 - A concessão e permissão de serviços públicos, bem como a contratação de obras não realizadas pela administração, e os fornecimentos de produtos ou materiais, embora parcelados, bem como a contratação de serviços e alienação, observação as normas e limites de licitação, definidas por lei.”
 
-“Art. 72 - A concessão e permissão de serviços públicos, bem como a contratação de obras não realizadas pela administração, e os fornecimentos de produtos ou materiais, embora parcelados, bem como a contratação de serviços e alienação, observação as normas e limites de licitação, definidas por lei.”
-
-**Art. 22** - Acrescenta § 4o no Art. 76 da Lei Orgânica, com a
+**Art. 22** - Acrescenta § 4o no Art. 76 da Lei Orgânica, com a seguinte redação:
 
 “Art. 76 - ...................................
 
@@ -209,11 +195,9 @@ III - ........................ I V - .......................
 
 V - cooperação das associações representativas municiais, respeito e adequação à realidade local, em consonância com os planos e programas estaduais e federais existentes. “
 
-**Art. 2** 5 - 0 Art. 80 da Lei Orgânica passará a ter a seguinte
+**Art. 2** 5 - 0 Art. 80 da Lei Orgânica passará a ter a seguinte redação: “Art. 80 —A elaboração e execução dos planos e programas do governo municipal obedecerá as diretrizes do plano diretor e terão acompanhamento e avaliação permanentes, de modo a garantir o seu êxito e assegurar a sua continuidade.”
 
-“Art. 80 —A elaboração e execução dos planos e programas do governo municipal obedecerá as diretrizes do plano diretor e terão acompanhamento e avaliação permanentes, de modo a garantir o seu êxito e assegurar a sua continuidade.”
-
-ESTADO DE MINAS GERAIS
+ESTADO DE MINAS GERAIS Rua Montes Claros, 229 - Centro - CEP:39.300-000
 
 **Art. 2** 6 - 0 Art. 85 e o seu Parágrafo Único da Lei Orgânica passará a ter a seguinte redação:
 
@@ -221,23 +205,19 @@ ESTADO DE MINAS GERAIS
 
 Parágrafo Único - São condições de inelegibilidade, as previstas no artigo 14, § 4o da Constituição Federal.”
 
-**Art. 2** 7 - 0 Art. 87 da Lei Orgânica passará a ter a seguinte
-
-“Art. 8 7 - 0 número de vereadores da Câmara Municipal de São Francisco corresponderá ao número de habitantes do município, observada a seguinte proporção:
+**Art. 2** 7 - 0 Art. 87 da Lei Orgânica passará a ter a seguinte redação: “Art. 8 7 - 0 número de vereadores da Câmara Municipal de São Francisco corresponderá ao número de habitantes do município, observada a seguinte proporção:
 
 N° de Habitantes N° de Vereadores Até 47.619 09 (nove) de 47.620 até 95.238 10 (dez) de 95.239 até 142.857 11 (onze) de 142.858 até 190.476 12 (doze) de 190.477 até 238.095 13 (treze) de 238.096 até 285.714 14(quatorze) de 285.715 até 333.333 15 (quinze) de 333.334 até 380.952 16 (dezesseis) de 380.952 até 428.471 17 (dezessete) de 428.472 até 476.190 18 (dezoito) de 476.191 até 523.809 19 (dezenove) de 523.810 até 571.428 20 (vinte) de 571.429 até 1.000.000 21 (vinte e um) de 1.000.000 até 1.121.952 33 (trinta e três) de 1.121.953 até 1.243.903 34 (trinta e quatro) de 1.243.904 até 1.365.854 35 (trinta e cinco) de 1.365.855 até 1.487.805 36 (trinta e seis) de 1.487.806 até 1.609.756 37 (trinta e sete) de 1.609.757até 1.731.707 38 (trinta e oito) de 1.731.708 até 1.853.650 39 (trinta e nove) de 1.853.651 até 1.975.609 40 (quarenta) de 1.975.610 até 4.999.999 41 (quarenta e um) de 5.000.000 ate 5.119.047 42 (quarenta e dois) de 5.119.048 até 5.238.094 43 (quarenta e três) de 5.238.095 até 5.357.141 44 (quarenta e quatro) de 5.357.142 até 5.476.188 45 (quarenta e cinco) de 5.476.189 até 5.595.235 46 (quarenta e seis) de 5.595.236 até 5.714.282 47 (quarenta e sete) de 5.714.283 até 5.833.329 48 (quarenta e oito) de 5.833.330 até 5.952.376 49 (quarenta e nove)
 
-ESTADO DE MINAS GERAIS \_\_
+ESTADO DE MINAS GERAIS \_\_ Rua Montes Claros, 229 - Centro - CEP:39.300-000
 
 de 5.952.377 até 6.071.423 50 (cinqüenta) de 6.071.424 até 6.190.470 51 (cinqüenta e um) de 6.190.471 até 6.309.517 52 (cinqüenta e dois) de 6.309.518 até 6.428.564 53 (cinqüenta e três) de 6.428.565 até 6.547.611 54(cinqüenta e quatro) Acima de 6.547.612 55 (cinqüenta e cinco)’
 
-**Art. 2** 8 - 0 Art. 89 da Lei Orgânica passará a ter a seguinte
+**Art. 2** 8 - 0 Art. 89 da Lei Orgânica passará a ter a seguinte redação:
 
 “Art. 89 - A mesa da Câmara é eleita para um mandato de 02 (dois) anos, vedada a recondução para o mesmo cargo na eleição imediatamente subseqüente.”
 
-**Art. 2** 9 - 0 Art. 91 da Lei Orgânica passará a ter a seguinte
-
-“Art. 91 - A Câmara Municipal adotará Regimento Interno para dispor sobre sua organização, política.”
+**Art. 2** 9 - 0 Art. 91 da Lei Orgânica passará a ter a seguinte redação: “Art. 91 - A Câmara Municipal adotará Regimento Interno para dispor sobre sua organização, política.”
 
 **Art. 30** - Acrescenta Parágrafo Único no Art. 95 da Lei Orgânica, com a seguinte redação:
 
@@ -251,9 +231,7 @@ Parágrafo Único - Nas sessões extraordinárias, a Câmara Municipal somente d
 
 Parágrafo Único - O vereador ao se empossar, sob pena de nulidade do ato, e ao se afastar do cargo, sob pena de responsabilidade, obriga-se a declarar seus bens à Câmara Municipal, declaração esta devidamente registrada no Cartório de Títulos e Documentos. “
 
-**Art. 32** —A alínea “b” do inciso I do Art. 101 passará a ter a
-
-“Art. 101 - ...................................
+**Art. 32** —A alínea “b” do inciso I do Art. 101 passará a ter a seguinte redação: “Art. 101 - ...................................
 
 I - ........................
 
@@ -261,7 +239,7 @@ b) aceitar ou exercer cargo, função ou emprego remunerado inclusive os de que 
 
 At. 33 —As alíneas “a” e “b” do inciso II do Art. 101 passarão a ter a seguinte redação:
 
-ESTADO DE MINAS GERAIS
+ESTADO DE MINAS GERAIS Rua Montes Claros, 229 - Centro - CEP:39.300-000
 
 “Art. 101 - .........................................
 
@@ -271,9 +249,7 @@ a) ser proprietário, controlador ou diretor de empresa que goze de favor decorr
 
 b) ocupar cargo ou função que seja de livre nomeação e exoneração nas entidades indicadas no inciso 1, alínea “a”.”
 
-**Art. 34** - Os incisos III e VII do Art. 102 passará a ter a seguinte
-
-“Art. 102 - ........................................ III - que proceder de modo incompatível com Câmara Municipal ou faltar com decoro na sua conduta pública;
+**Art. 34** - Os incisos III e VII do Art. 102 passará a ter a seguinte redação: “Art. 102 - ........................................ III - que proceder de modo incompatível com Câmara Municipal ou faltar com decoro na sua conduta pública;
 
 VII - que deixar de comparecer a três reuniões ordinárias consecutivas e sete no ano, salvo licença ou remissão autorizada pela Câmara Municipal.”
 
@@ -299,7 +275,7 @@ VII - que deixar de comparecer a três reuniões ordinárias consecutivas e sete
 
 § 7o - Enquanto a vaga a que se refere o § 5o não for preenchida, o quorum será calculado em função dos vereadores remanescentes.”
 
-ESTADO DE MINAS GERAIS
+ESTADO DE MINAS GERAIS Rua Montes Claros, 229 - Centro - CEP:39.300-000
 
 **Art. 37** - Os incisos II e XIV do Art. 105 da Lei Orgânica passará a ter a seguinte redação:
 
@@ -337,7 +313,7 @@ b) decorrido o prazo de 120 (cento e vinte) dias, sem deliberação pela Câmara
 
 **Art. 40** - O § 2o do art. 106 passará a ter a seguinte redação:
 
-ESTADO DE MINAS GERAIS
+ESTADO DE MINAS GERAIS Rua Montes Claros, 229 - Centro - CEP:39.300-000
 
 “§ 2o - O não encaminhamento à Câmara Municipal dos convênios a que se refere o inciso XVI nos dez dias úteis subseqüentes a sua celebração, implica a nulidade dos atos já praticados na execução do convênio.”
 
@@ -351,31 +327,25 @@ ESTADO DE MINAS GERAIS
 
 § 4o - ............................................. ”.
 
-**Art. 42** - O § 2o do Art. 115 da Lei Orgânica passará a ter a
+**Art. 42** - O § 2o do Art. 115 da Lei Orgânica passará a ter a seguinte redação: “§ 2o - O prazo previsto no parágrafo anterior não corre nos períodos de recesso da Câmara, nem se aplica a projeto que depende de quorum especial para aprovação.”
 
-“§ 2o - O prazo previsto no parágrafo anterior não corre nos períodos de recesso da Câmara, nem se aplica a projeto que depende de quorum especial para aprovação.”
-
-**Art. 4** 3 - 0 Art. 116 da Lei Orgânica passará a ter a seguinte
+**Art. 4** 3 - 0 Art. 116 da Lei Orgânica passará a ter a seguinte redação:
 
 “Art. 1 1 6 - 0 projeto de lei aprovado será enviado ao Prefeito que, aquiescendo, o sancionará.”
 
-**Art. 4** 4 - 0 Art. 117 da Lei Orgânica passará a ter a seguinte
+**Art. 4** 4 - 0 Art. 117 da Lei Orgânica passará a ter a seguinte redação: “Art. 117 - A matéria constante de projeto de lei rejeitado somente poderá constituir objeto de novo projeto, na mesma sessão legislativa, mediante proposta da maioria absoluta de seus membros.”
 
-“Art. 117 - A matéria constante de projeto de lei rejeitado somente poderá constituir objeto de novo projeto, na mesma sessão legislativa, mediante proposta da maioria absoluta de seus membros.”
-
-**Art. 45** - O § Io do Art. 120 da Lei Orgânica passará a ter a
+**Art. 45** - O § Io do Art. 120 da Lei Orgânica passará a ter a seguinte redação:
 
 “Art. 1 2 0 - ................................ § Io - A Resolução e o Decreto Legislativo serão objeto de discussão e votação.”
 
-**Art. 46** - O § 2o do Art. 123 da Lei Orgânica passará a ter a
-
-“Art. 123 - ...............................
+**Art. 46** - O § 2o do Art. 123 da Lei Orgânica passará a ter a seguinte redação: “Art. 123 - ...............................
 
 § 2o - Decorrido o prazo de quinze dias, o silêncio do Prefeito importará em sanção tácita.”
 
-ESTADO DE MINAS GERAIS
+ESTADO DE MINAS GERAIS Rua Montes Claros, 229 - Centro - CEP:39.300-000
 
-**Art. 47** - Acrescenta § 5o e 6o ao Art. 124 da Lei Orgânica, com a
+**Art. 47** - Acrescenta § 5o e 6o ao Art. 124 da Lei Orgânica, com a seguinte redação:
 
 “Art. 124 —
 
@@ -383,13 +353,9 @@ ESTADO DE MINAS GERAIS
 
 § 6o - Rejeitadas as contas, seja por deliberação da Câmara ou parecer do Tribunal de Contas, serão as mesmas remetidas, imediatamente, ao Ministério Público para os fins de direito.”
 
-**Art. 4** 8 - 0 art. 127 da Lei Orgânica passará a ter a seguinte
+**Art. 4** 8 - 0 art. 127 da Lei Orgânica passará a ter a seguinte redação: “Art. 1 2 7 - 0 Poder Executivo Municipal é exercido pelo Prefeito Municipal, auxiliado pelos Secretários Municipais, pelo auditor, pelo Consultor Jurídico e pelo Procurador Municipal.”
 
-“Art. 1 2 7 - 0 Poder Executivo Municipal é exercido pelo Prefeito Municipal, auxiliado pelos Secretários Municipais, pelo auditor, pelo Consultor Jurídico e pelo Procurador Municipal.”
-
-**Art. 4** 9 - 0 Art. 128 da Lei Orgânica passará a ter a seguinte
-
-“Art. 128 - A eleição do Prefeito, e do Vice-Prefeito para mandato de quatro anos, permitida reeleição por um único período subseqüente, dar-se-á mediante pleito.”
+**Art. 4** 9 - 0 Art. 128 da Lei Orgânica passará a ter a seguinte redação: “Art. 128 - A eleição do Prefeito, e do Vice-Prefeito para mandato de quatro anos, permitida reeleição por um único período subseqüente, dar-se-á mediante pleito.”
 
 **Art. 50** - Dá nova redação ao Art. 129 e acrescenta parágrafo 2o, com a seguinte redação:
 
@@ -405,7 +371,7 @@ ESTADO DE MINAS GERAIS
 
 § 3o - Vice-Prefeito não poderá se recusar a substituir o Prefeito, sob pena de extinção de seu mandato.”
 
-ESTADO DE MINAS GERAIS
+ESTADO DE MINAS GERAIS Rua Montes Claros, 229 - Centro - CEP:39.300-000
 
 **Art. 52** - Acrescenta incisos XV e XVI ao Art. 136 da Lei Orgânica com a seguinte redação:
 
@@ -425,7 +391,7 @@ XVI - Aplicar multas previstas em lei e contratos, bem como revê-las quando imp
 
 § 5o - Os Secretários Municipais farão declaração de bens no ato da posse e ao término do exercício do cargo.”
 
-**Art. 54** - Acrescenta §§ Io e 2o ao Art. 142 da Lei Orgânica com a
+**Art. 54** - Acrescenta §§ Io e 2o ao Art. 142 da Lei Orgânica com a seguinte redação:
 
 “Art. 142- .......................................
 
@@ -433,17 +399,15 @@ XVI - Aplicar multas previstas em lei e contratos, bem como revê-las quando imp
 
 § 2o - O Procurador do Município fará declaração de bens no ato da posse e ao término do exercício do cargo.”
 
-**Art. 5** 5 - 0 Art. 156 da Lei Orgânica, passará a ter a seguinte
+**Art. 5** 5 - 0 Art. 156 da Lei Orgânica, passará a ter a seguinte redação:
 
 “Art. 156 - As taxas só poderão ser instituídas por lei, em razão do exercício do Poder de Polícia ou pela utilização efetiva ou potencial de serviços públicos específicos e divisíveis, prestados ao contribuinte ou postos a sua disposição pelo Município.”
 
-**Art. 5** 6 - 0 Art. 157 da Lei Orgânica passará a ter a seguinte
-
-“Art. 157 - A contribuição de melhorias poderá ser cobrada dos proprietários de imóveis valorizados por obras públicas municipais, tendo como limite máximo a despesa realizada.”
+**Art. 5** 6 - 0 Art. 157 da Lei Orgânica passará a ter a seguinte redação: “Art. 157 - A contribuição de melhorias poderá ser cobrada dos proprietários de imóveis valorizados por obras públicas municipais, tendo como limite máximo a despesa realizada.”
 
 **Art. 5** 7 - 0 inciso II do § Io do Art. 165 da Lei Orgânica passará a ter a seguinte redação:
 
-ESTADO DE MINAS GERAIS
+ESTADO DE MINAS GERAIS Rua Montes Claros, 229 - Centro - CEP:39.300-000
 
 “Alt. 165- ..........................................
 
@@ -451,7 +415,7 @@ ESTADO DE MINAS GERAIS
 
 II - dois pelo Prefeito Municipal.”
 
-**Art. 58** - Acrescenta § 4o ao Art. 249 da Lei Orgânica, com a
+**Art. 58** - Acrescenta § 4o ao Art. 249 da Lei Orgânica, com a seguinte redação:
 
 “§ 4o - É vedada a concessão de recursos públicos ou incentivos fiscais às atividades que desrespeitem as normas e padrões de proteção ao meio ambiente.”
 
@@ -464,4 +428,3 @@ Armando Gonçalves Presidente
 Antônio Afonso Almeida Vice-Presidente
 
 José Adelson Ferreira Neves Secretário
-

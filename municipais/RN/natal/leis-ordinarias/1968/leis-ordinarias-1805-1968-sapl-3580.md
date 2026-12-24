@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/3580"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1968/3580/lei01805-68.pdf"
 sha256_fonte: "ebbf0e96f79166d6940453ccbcfb4bf8e7526acd11db5c173c8428ed741cc821"
-sha256_texto: "ee79aeac7fe67d17deaae55ae298fa14858c18b1a9e6827b81c5c9e0b678fdf7"
+sha256_texto: "5da0d0e39d27591921c1df733d858d3a8486a585cf4f537be4d33a533da1b543"
 baixado_em: "2026-12-22"
 ---
 
@@ -44,9 +44,7 @@ parágrafo Único - VETADO.
 
 **Art. 6o** - O Chefe do Executivo fica autorizado a abrir crédito ate o montante de NCR$ 1.000,00 (HUM MIL CRUZEIROS NOVOS), para fazer face as despesas com a execução da presente Lei.
 
-parágrafo Único - Constitui recurso para abertura do crédito da que trata este artigo a
-
-verba 1.3 - Secretaria Municipal de administraçãoo - 1.3.5 - Departamento do Pessoal - 3.0.0.0 Despesas Correntes
+parágrafo Único - Constitui recurso para abertura do crédito da que trata este artigo a verba 1.3 - Secretaria Municipal de administraçãoo - 1.3.5 - Departamento do Pessoal - 3.0.0.0 Despesas Correntes
 
 3.1.0.0 - Despesas de Custeio - 3.1.1.0 - Pessoal - 3.1.1.1 Pessoa Civil - 03 - Vencimentos.
 

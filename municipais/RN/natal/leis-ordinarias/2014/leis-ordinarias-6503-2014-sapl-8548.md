@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/8548"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2014/8548/lei06503-14.pdf"
 sha256_fonte: "f52654d7a05a78d520b2fd7838b71b2a0fcbbc523380c1f184d452bb27dde465"
-sha256_texto: "036c73891494addec5a8cf771243411f2220758838557c6325dd6df859693e7c"
+sha256_texto: "e491e23b3f7756776d0c2a31319c763cb6dbd921d872db34ed79fd04accd4980"
 baixado_em: "2026-12-22"
 ---
 
@@ -44,9 +44,7 @@ Parágrafo Único: Caso os artigos desta Lei não sejam cumpridos, as empresas d
 
 **Art. 7º** - O Executivo Municipal tem 90 (noventa) dias para a regulamentação desta Lei, após sua publicação.
 
-**Art. 8°** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em
-
-contrário.
+**Art. 8°** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Sala das Sessões, em Natal, 30 de outubro de 2014.
 

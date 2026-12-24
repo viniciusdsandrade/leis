@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/8591"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2015/8591/lei06542-15.pdf"
 sha256_fonte: "2f3a93cda44bcb0b525cc2facc120b085d9e7a5088c2784027f3ed0afdae73da"
-sha256_texto: "d2962e3b1369e5730eee46db898150dd0a3a917e759b49a8a1b20ff0dfafd8cb"
+sha256_texto: "565fbc34d3eaabea2b93929efd7a27582e00bc495474aeede4cf6ffbfb5f4e13"
 baixado_em: "2026-12-22"
 ---
 
@@ -130,9 +130,7 @@ II - o princípio do controle social implica assegurar a todo cidadão a partici
 
 III - o princípio da transparência implica além da observância aos princípios constitucionais da legalidade, publicidade, eficiência e moralidade, na utilização de todos os meios disponíveis para garantir o efetivo acesso dos munícipes às informações relativas ao orçamento, dando prioridade a campanhas publicitárias em mídias escritas e audiovisuais em tempo hábil.
 
-**Art. 4º** - O Projeto de Lei Orçamentária Anual, encaminhado ao Poder Legislativo no prazo estabelecido
-
-no art. 99, inciso III, da Lei Orgânica, pelo Chefe do Poder Executivo será composto de:
+**Art. 4º** - O Projeto de Lei Orçamentária Anual, encaminhado ao Poder Legislativo no prazo estabelecido no art. 99, inciso III, da Lei Orgânica, pelo Chefe do Poder Executivo será composto de:
 
 I - Mensagem;
 
@@ -224,9 +222,7 @@ I - Os anexo e termos dispostos no Quadro de Detalhamento de Despesa - Q.D.D., d
 
 **§ 2º** - Caberá a Secretaria Municipal de Planejamento- SEMPLA, fornecer mensalmente ao Legislativo Municipal, os valores respectivos para fazer face ao custeio do que trata o caput deste artigo, identificando e anexando o status de exequibilidade, por requerimento encaminhado.
 
-**§ 3º** - Caberá a Secretaria Municipal de Planejamento - SEMPLA, fornecer mensalmente o cumprimento
-
-dos requerimentos aprovados na Câmara Municipal do Natal, devendo enviar ao respectivo Vereador Autor, justificativa na hipótese de atraso na execução.
+**§ 3º** - Caberá a Secretaria Municipal de Planejamento - SEMPLA, fornecer mensalmente o cumprimento dos requerimentos aprovados na Câmara Municipal do Natal, devendo enviar ao respectivo Vereador Autor, justificativa na hipótese de atraso na execução.
 
 **§ 4º** - É obrigatória a execução das obras ou serviços indicados pelos parlamentares através de requerimentos, que tratam o caput deste artigo, salvo impedimentos de ordem técnica, que se entenda como a incompatibilidade do objeto indicado com a finalidade da ação orçamentária, com o programa do órgão ou entidade executora.
 
@@ -270,9 +266,7 @@ Parágrafo Único - Nas alocações de recursos mencionados no caput deste artig
 
 **Art. 13** - O Poder Executivo destinará na Lei Orçamentária Anual para o exercício de 2016, um percentual mínimo de 1% (um por cento) da Receita Tributária do Município para atender as ações com a cultura.
 
-**Art. 14** - O Poder Legislativo e os órgãos que compõem o Poder Executivo remeterão à Secretaria Municipal de Planejamento suas respectivas propostas orçamentárias, em data a ser fixada, para fins de
-
-ajustamento e consolidação, dentro do prazo legalmente estabelecido para o respectivo envio à Câmara Municipal do Natal.
+**Art. 14** - O Poder Legislativo e os órgãos que compõem o Poder Executivo remeterão à Secretaria Municipal de Planejamento suas respectivas propostas orçamentárias, em data a ser fixada, para fins de ajustamento e consolidação, dentro do prazo legalmente estabelecido para o respectivo envio à Câmara Municipal do Natal.
 
 **§ 1º** - O Poder Executivo disponibilizará a Câmara Municipal do Natal, por meio eletrônico, e fará publicar no Diário Oficial do Município, até trinta dias antes do prazo final para encaminhamento de suas propostas orçamentárias, os estudos e as estimativas das Receitas para o exercício subsequente, inclusive, da corrente líquida, e as respectivas memórias de cálculo na forma do que dispõe o § 3º do art. 12 da Lei Complementar nº. 101, de 04 de maio de 2000 (Lei de Responsabilidade Fiscal).
 
@@ -524,9 +518,7 @@ VI - adequar à legislação municipal à legislação complementar federal.
 
 **§ 2º** - O Poder Executivo Municipal só poderá proceder a alterações previstas no parágrafo anterior a partir do 2º bimestre exceto se esta alteração referir-se a dotação de pessoal e incorporação de recursos externos que poderá ser feito em qualquer momento.
 
-**§ 3º** - As dotações destinadas a Pessoal e Encargos Sociais, Dívida Pública e Sentenças Judiciais, não
-
-poderão ser remanejados para atender despesas de Investimentos ou manutenção da máquina administrativa.
+**§ 3º** - As dotações destinadas a Pessoal e Encargos Sociais, Dívida Pública e Sentenças Judiciais, não poderão ser remanejados para atender despesas de Investimentos ou manutenção da máquina administrativa.
 
 **Art. 49** - Com vista ao cumprimento das metas fiscais, no prazo de 30 (trinta) dias a contar da data da publicação da Lei Orçamentária Anual para 2016, o Poder Executivo publicará Decreto da Programação Financeira, estabelecendo os limites mensais de despesas e desembolso financeiro por órgão e por categoria de despesa, discriminados em anexos.
 

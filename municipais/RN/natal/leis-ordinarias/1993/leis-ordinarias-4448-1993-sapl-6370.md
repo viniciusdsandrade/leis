@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/6370"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1993/6370/lei04448-93.pdf"
 sha256_fonte: "bcedf9b1766e64213227d4d33ca45cc12c01e452fa8f86a7780d3cee7f764076"
-sha256_texto: "a4c26f81e8ec5be8f844930cbe448346595561b107006517773f2cb8b4d3e178"
+sha256_texto: "c072ef9af3c75fa73ebc6f612e505a09727b580b8736902cd1bff215996b9178"
 baixado_em: "2026-12-22"
 ---
 
@@ -172,9 +172,7 @@ III - Aprovar os programas habitacionais, de saneamento e outros propostos assim
 
 IV - Estabelecer limites máximos de financiamento para cada programa, assim como as situações em que poderão ser concedidos financiamentos a fundo perdido;
 
-V - Aprovar a política de subsídios, assim como as normas de retorno dos financiamentos
-
-concedidos;
+V - Aprovar a política de subsídios, assim como as normas de retorno dos financiamentos concedidos;
 
 VI - Aprovar a forma de repasse a terceiros dos recursos do FUNHABIN;
 

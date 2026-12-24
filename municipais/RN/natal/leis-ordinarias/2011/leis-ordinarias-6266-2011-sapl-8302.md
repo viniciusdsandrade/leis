@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/8302"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2011/8302/lei06266-11.pdf"
 sha256_fonte: "be148df1044bf91b323f3e9bacaaf8b7890408402d6fc6fe3401185838aba443"
-sha256_texto: "7af30c4c3b2903f3a380f5083fcc6ee0ae42628b211503effb16a1ae9de2c72d"
+sha256_texto: "3b215a8f77fc456068ffeb3ef28f41a0add3137471c681fb03d3a2ee3e8e0ff9"
 baixado_em: "2026-12-22"
 ---
 
@@ -50,9 +50,7 @@ VI - Vulto Educacional post morten.
 
 Parágrafo Único - No Edital deverá constar o nome da comissão que deverá eleger os homenageados em cada uma das categorias.
 
-**Art. 3º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em
-
-contrário, especialmente a Lei nº 6.179, de 05 de janeiro de 2011.
+**Art. 3º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário, especialmente a Lei nº 6.179, de 05 de janeiro de 2011.
 
 Sala das Sessões, em Natal, 07 de abril de 2011.
 

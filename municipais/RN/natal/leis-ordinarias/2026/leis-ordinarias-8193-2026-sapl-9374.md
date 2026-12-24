@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/9374"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2026/9374/lei_no_8.193_2026.pdf"
 sha256_fonte: "4689d8d48cfe5107b2cd17c44d2a5f837ddf28e68c768b28c177edb3b98640ba"
-sha256_texto: "0d2f82d38a75915f3745b830b182bf7c744e4cf567ce25f3f7161c72ac4e5040"
+sha256_texto: "e02fabcb51e8b2e046279c00adf7ed3128cf3b6838c62f53f5018a3109718a00"
 baixado_em: "2026-12-22"
 data_no_cadastro: "2026-09-02"
 observacao_data: "Data da epígrafe no texto integral; a ficha do SAPL traz 02/09/2026."
@@ -85,9 +85,7 @@ X – instruir, acompanhar e coordenar os procedimentos de inscrição, alteraç
 
 **Art. 4º** Fica instituído o Mecanismo de Bloqueio Operacional, a ser exercido pela CACF, nos termos desta Lei.
 
-**Art. 5º** A CACF poderá requisitar à SEFIN, à SEMAD, à SEMPLA, à CGM e aos administradores dos sistemas de gestão pública a implementação de bloqueios
-
-operacionais quando:
+**Art. 5º** A CACF poderá requisitar à SEFIN, à SEMAD, à SEMPLA, à CGM e aos administradores dos sistemas de gestão pública a implementação de bloqueios operacionais quando:
 
 I – houver descumprimento injustificado das requisições ou determinações da CACF;
 

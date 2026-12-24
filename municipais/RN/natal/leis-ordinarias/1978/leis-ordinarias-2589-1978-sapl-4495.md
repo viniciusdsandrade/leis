@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/4495"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1978/4495/lei02589-78.pdf"
 sha256_fonte: "347ec0c09610d9ae309de1c43212f3c12ad63005596ed00576f2f874138ae1f2"
-sha256_texto: "919d45e2bec273c3747bd75155ea29bedcb2d3e2272d38c5728ed58a696794f0"
+sha256_texto: "53ff3387869c34397e18108bf1fb33bc10e53d67e60dfa695d31ca1346413b7b"
 baixado_em: "2026-12-22"
 ---
 
@@ -44,9 +44,7 @@ Parágrafo Único - Os casos que, sua especificidade, não se enquadrem nas disp
 
 **Art. 7º** - O regime de trabalho de pessoal relacionado nos Anexos XII, XIII e XV, a esta lei, é de 40(quarenta) horas semanais, facultada, porém, a critério da Administração Municipal, opção por apenas 30 (trinta) horas, hipótese em que a reunião correspondente será reduzida em 25% (vinte e cinco por cento).
 
-**Art. 8º** - Ao pessoal contratado, por cada período de 5 (cinco anos de serviços) de serviços
-
-público, será concedido adicional quinquenal correspondente a 5% (cinco por cento) sobre o valor do salário a que faz jus.
+**Art. 8º** - Ao pessoal contratado, por cada período de 5 (cinco anos de serviços) de serviços público, será concedido adicional quinquenal correspondente a 5% (cinco por cento) sobre o valor do salário a que faz jus.
 
 **§ 1º** - Para a concessão da Vantagem a que se refere o presente artigo, poderão ser considerados períodos regulamentares de tempo de serviço público anterior a esta lei, cuja vigência iniciar-se-ão os efeitos financeiros da mesma vantagem.
 

@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/7221"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2001/7221/lei05286-01.pdf"
 sha256_fonte: "5e236067eb56a3d65f6fb3139c43b7187fcea941a9778959a3acf5a1c5110290"
-sha256_texto: "ccdceaa86a1a45a510b108ffae225ea4d418b2cedb96dc9ba82538b6144bed4d"
+sha256_texto: "e4c660ad3b2525fa3bacf5e85d91a4cb3a89ad6427967f8cdcaf91bd1a3acc70"
 baixado_em: "2026-12-22"
 ---
 
@@ -268,9 +268,7 @@ IV - outras fontes.
 
 **Art. 26** - Todas as despesas relativas à Dívida Pública Municipal constarão da Lei Orçamentária.
 
-**§ 1º** - Os recursos destinados a atender despesas com a dívida pública poderão ser utilizados como fontes
-
-de recursos de créditos suplementares para reforço de dotações com pessoal e encargos sociais quando for evidenciada a impossibilidade ou tornar desnecessário a sua aplicação original.
+**§ 1º** - Os recursos destinados a atender despesas com a dívida pública poderão ser utilizados como fontes de recursos de créditos suplementares para reforço de dotações com pessoal e encargos sociais quando for evidenciada a impossibilidade ou tornar desnecessário a sua aplicação original.
 
 **§ 2º** - Para fixação das despesas com serviços da dívida, devem ser consideradas as operações de crédito contratadas e as autorizações concedidas até 31 de agosto de 2001.
 
@@ -408,9 +406,7 @@ INF.3 = 4,5% - IPCA/IBGE
 
 O IPCA é o índice oficial do Governo Federal, é o termômetro para medição das metas inflacionarias, contratadas com o FMI, a partir de julho/99.
 
-Obs.: O aumento do núcleo da inflação nos últimos meses (Notas da 57ª Reunião do Comitê de Política Monetária do Banco Central do Brasil - COPOM - 21/03/01), a inflação observada acima das expectativas
-
-e as incerteza quanto ao grau de repasse da depreciação cambial recente, dada a aceleração do ritmo de atividade econômica, quando tomados em conjunto, indica-nos o caminho da extrapolação das previsões de metas, tanto do PIB quanto da inflação para os exercícios de 2003, 2004 para 4,5% (para o PIB) e 5,5 para a inflação.
+Obs.: O aumento do núcleo da inflação nos últimos meses (Notas da 57ª Reunião do Comitê de Política Monetária do Banco Central do Brasil - COPOM - 21/03/01), a inflação observada acima das expectativas e as incerteza quanto ao grau de repasse da depreciação cambial recente, dada a aceleração do ritmo de atividade econômica, quando tomados em conjunto, indica-nos o caminho da extrapolação das previsões de metas, tanto do PIB quanto da inflação para os exercícios de 2003, 2004 para 4,5% (para o PIB) e 5,5 para a inflação.
 
 METODOLOGIA DE ESTIMATIVA DE RECEITA PARA 2002
 

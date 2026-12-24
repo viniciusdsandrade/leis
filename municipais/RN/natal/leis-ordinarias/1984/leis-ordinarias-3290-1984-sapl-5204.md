@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/5204"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1984/5204/lei03290-84.pdf"
 sha256_fonte: "d6c0c1e2c40de640e9a2f108049e3b6917f7f3a2d6b91d27ac45cf9d44d176ce"
-sha256_texto: "2cd6dbb045615b6fee778243d59779724deb419aabb8185fff67e9e29914735b"
+sha256_texto: "697b2eb6ab1f8bc426e7cc1ec8c43e2f92095aa7a41daf67f3a1ac3813eb4859"
 baixado_em: "2026-12-22"
 ---
 
@@ -42,9 +42,7 @@ III- FRANCISCA PEREIRA RIBEIRO, o terreno situado no bairro de Mae Luiza, com os
 
 NORTE- Terreno Foreiro Municipal c/ 6,00m SUL- 2a Travessa Camaragibe c/ 6,50m LESTE- Terreno Foreiro Municipal c/ 20,80m OESTE- Terreno Foreiro Municipal c/ 20,80m
 
-IV- JOSEFA FIDELIX DE OLIVEIRA, o terreno situado no bairro de Mae Luiza, com os
-
-seguintes limites e dimensoes: Area- 81,20m2
+IV- JOSEFA FIDELIX DE OLIVEIRA, o terreno situado no bairro de Mae Luiza, com os seguintes limites e dimensoes: Area- 81,20m2
 
 NORTE- Terreno Foreiro Municipal c/ 14,00m SUL- Terreno Foreiro Municipal c/ 14,00m LESTE- Travessa Sao Pedro c/ 5,80m OESTE- Terreno Foreiro Municipal c/ 5,80m
 

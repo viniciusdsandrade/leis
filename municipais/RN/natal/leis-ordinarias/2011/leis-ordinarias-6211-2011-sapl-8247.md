@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/8247"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2011/8247/lei06211-11.pdf"
 sha256_fonte: "87d0e314d32c58e56296d4ae33b35ae1bfca4d685713c314166c9d17c0f844a6"
-sha256_texto: "a0b64e1299203d1bf920b96314a9002c63bbcec36b677baf53d019ef625db02c"
+sha256_texto: "3e4cfd1832dd5c4a609c160fb6de780b66f13bd81c52a79a05f6522421033ce3"
 baixado_em: "2026-12-22"
 ---
 
@@ -50,9 +50,7 @@ I - Adequar suas funções em face de suas condições de saúde;
 
 II - Se a medida anterior não for possível, mudar sua atividade, função ou setor;
 
-**Art. 5º** - É proibido impedir o ingresso, a matrícula ou a inscrição de portador de vírus HIV ou
-
-pessoa com AIDS em creches, escolas, centros esportivos ou culturais, programas, cursos e demais equipamentos de uso coletivo, públicos ou particulares, em razão desta condição.
+**Art. 5º** - É proibido impedir o ingresso, a matrícula ou a inscrição de portador de vírus HIV ou pessoa com AIDS em creches, escolas, centros esportivos ou culturais, programas, cursos e demais equipamentos de uso coletivo, públicos ou particulares, em razão desta condição.
 
 **Art. 6º** - O descumprimento a esta Lei acarretará ao particular as seguintes penalidades:
 

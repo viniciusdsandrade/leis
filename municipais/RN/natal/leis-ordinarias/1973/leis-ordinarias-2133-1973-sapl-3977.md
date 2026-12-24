@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/3977"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1973/3977/lei02133-73.pdf"
 sha256_fonte: "9393fdb9e9e9c4e31c4cf134553430dcfc7bf1b0efe648109394823a6ca01c05"
-sha256_texto: "5311760cf0b0cb70cd955e3dd2c33a1172a67e8165f102d286dbdebff21944f2"
+sha256_texto: "523fe8be90a3d0d928ae484f2551718027dcdee3a58ba8d8c7c6d3985e2aa852"
 baixado_em: "2026-12-22"
 ---
 
@@ -58,9 +58,7 @@ Art. 13- Fica criado, e incluido no Quadro de funcionários da Prefeitura Munici
 
 parágrafo Único- O cargo de que trata este artigo somente podera ser ocupado por Oficial da Ativa ou da Reserva da Marinha, Exercito, Aeronautica ou da Policia Militar do Estado, posto a disposicao da Prefeitura.
 
-Art. 14- Ficam excluídos da majoração concedida pela Presente Lei os ocupantes do
-
-cargo de Procurador, despadronizado, em atividade ou aposentados, bem como os servidores de qualquer categoria, ativos e inativos, que tenham obtido reajustamento ou aditivo, no decorrer do ano de 1972, superior a unidade da moeda nacional.
+Art. 14- Ficam excluídos da majoração concedida pela Presente Lei os ocupantes do cargo de Procurador, despadronizado, em atividade ou aposentados, bem como os servidores de qualquer categoria, ativos e inativos, que tenham obtido reajustamento ou aditivo, no decorrer do ano de 1972, superior a unidade da moeda nacional.
 
 **Art. 15** - A despesa decorrente da execução desta Lei correrá a conta das dotações Próprias no orçamento em vigor.
 

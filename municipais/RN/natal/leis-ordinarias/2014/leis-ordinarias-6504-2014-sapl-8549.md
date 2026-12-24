@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/8549"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2014/8549/lei06504-14.pdf"
 sha256_fonte: "568ad5539eef4018aa2465b017bc25384a153095c35f44aa2f3091a4b28be109"
-sha256_texto: "3384f44a6263563cdc30ab1827f88ee21416fedb59e404665333b71cc3482bb2"
+sha256_texto: "960a00ce8ea80d12a0b1fd7d42ee19690679b8d455c10e62c2f1706c7a7aedb0"
 baixado_em: "2026-12-22"
 ---
 
@@ -52,9 +52,7 @@ IX - outros locais de uso coletivo, público ou privado, climatizado ou não;
 
 **§ 2º** - O processo de sanitização de que trata esta lei, compreende o tratamento de todos os ambientes, incluindo-se paredes, tetos, pisos, mobiliário e ar-condicionados, a fim de fazer o controle microbiológico comprovado por análises laboratoriais, quando solicitadas pelo órgão público competente.
 
-**Art. 2º** - Todos os locais que vierem a se enquadrar na descrição do Artigo 1º desta Lei deverão providenciar a sanitização de superfície de seus ambientes em até 120 (cento e vinte) dias a contar da publicação desta Lei, por empresa devidamente cadastrada no Órgão Municipal responsável pela Vigilância Sanitária, em conformidade com os padrões técnicos exigidos em
-
-regulamentação própria.
+**Art. 2º** - Todos os locais que vierem a se enquadrar na descrição do Artigo 1º desta Lei deverão providenciar a sanitização de superfície de seus ambientes em até 120 (cento e vinte) dias a contar da publicação desta Lei, por empresa devidamente cadastrada no Órgão Municipal responsável pela Vigilância Sanitária, em conformidade com os padrões técnicos exigidos em regulamentação própria.
 
 § 1º- Somente poderão fazer o serviço de sanitização empresas com produtos devidamente registrados na Agência Nacional de Vigilância Sanitária - ANVISA, com comprovação de que não são nocivos à saúde e ao meio ambiente.
 

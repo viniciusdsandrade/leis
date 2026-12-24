@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/7352"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2002/7352/lei05381-02.pdf"
 sha256_fonte: "aad98626107396206a5d52315fda491ed6c5f3d06bebe17f88696a40ba6eb137"
-sha256_texto: "c26338f9504f23580b241118f1a32588d51974738386023ffc408502d8e463e3"
+sha256_texto: "6ead2b00f5a6fdc1b66c5b4fd1de2d6a7b3573a05cc8f73c9a86b732324d9185"
 baixado_em: "2026-12-22"
 ---
 
@@ -52,9 +52,7 @@ V- apoio financeiro às atividades educativas desenvolvidas pelos grêmios estud
 
 VI- apoio financeiro relativo à impressão e publicação de produções acadêmicas de profissionais de educação e de alunos da rede pública municipal.
 
-**Art. 3º** - Constituem receita do Fundo Municipal de Educação os recursos provenientes das
-
-seguintes fontes:
+**Art. 3º** - Constituem receita do Fundo Municipal de Educação os recursos provenientes das seguintes fontes:
 
 I- quota estadual do salário-educação;
 

@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; texto recortado da cole
 fonte: "https://sapl.natal.rn.leg.br/norma/3161"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1965/3161/lei01517-65.pdf"
 sha256_fonte: "4f8356222555f4bf816d323edfa40486f570a5ed053ff39b077ba7a02a215a61"
-sha256_texto: "b64271331d776608ed040ffbb6f8b0a6bff30ba114b3e98d48f5317294df1415"
+sha256_texto: "7a4b0deeae44037280557bdf5468bdfe7679e408323a6bd8c5c10bd99d7067e9"
 baixado_em: "2026-12-22"
 ---
 
@@ -126,9 +126,7 @@ IV - eficiência.
 
 **Art. 16** - A substituição será automática ou dependerá de ato da Administração..
 
-**§ 1°** - A substituição automática, será gratuita; quando, porém, exceder de trinta dias, será remunerada e por todo o
-
-período.
+**§ 1°** - A substituição automática, será gratuita; quando, porém, exceder de trinta dias, será remunerada e por todo o período.
 
 **§ 2°** - Mesmo que, para determinado cargo ou função não esteja prevista substituição, poderá esta ocorrer, mediante ato de autoridade competente, prová-las a necessidade e conveniência da Administração; neste caso, o substituto perceberá o vencimento correspondente ao do substituído, a partir do primeiro dia de substituição.
 
@@ -286,9 +284,7 @@ Parágrafo Único - Para comprovar as exigências contidas no item II, o funcion
 
 **Art. 44** - O merecimento é adquirido na classe.
 
-**Art. 45** - Publicada a lista de classificação em órgão oficial, o funcionário que se julgar prejudicado poderá recorrer
-
-para o Prefeito, dentro do prazo de 5 (cinco) dias.
+**Art. 45** - Publicada a lista de classificação em órgão oficial, o funcionário que se julgar prejudicado poderá recorrer para o Prefeito, dentro do prazo de 5 (cinco) dias.
 
 **Art. 46** - A promoção deverá ser feita dentro do prazo de 30 (trinta) dias, a contar da publicação da lista de classificação.
 
@@ -838,9 +834,7 @@ Parágrafo Único - Se não viverem em comum será concedido ao que tiver os ben
 
 **§ 2º** - Passará a ser efetuado a viúva do servidor o pagamento do salário-família correspondente ao menor que viva sob a guarda e o sustento daquele, desde que a viúva consiga outra autorização judicial para ser responsável pelo menor e mantê-lo.
 
-**§ 3º** - Caso o servidor não tenha se habilitado e o salário-família relativo aos seus dependentes, poderá ocorrer a
-
-habilitação após a sua morte, até um ano após a data do óbito.
+**§ 3º** - Caso o servidor não tenha se habilitado e o salário-família relativo aos seus dependentes, poderá ocorrer a habilitação após a sua morte, até um ano após a data do óbito.
 
 **Art. 141** - O salário-família será devido ainda se o funcionário não fizer jus, no mês, a nenhuma parcela a título de vencimento, ou provento.
 
@@ -946,9 +940,7 @@ I - Casamento;
 
 II - Falecimento do cônjuge, pais, filhos ou irmãos.
 
-**Art. 159** - Ao funcionário licenciado para tratamento de saúde que tiver de afastar-se do Município, por imposição
-
-de laudo médico oficial, poderá ser concedido transporte.
+**Art. 159** - Ao funcionário licenciado para tratamento de saúde que tiver de afastar-se do Município, por imposição de laudo médico oficial, poderá ser concedido transporte.
 
 **Parágrafo único** - O transporte poderá ser concedido, igualmente, a 1 (uma) pessoa da família do funcionário licenciado, descontando-se despesas assim realizadas em 5 (cinco) prestações mensais.
 
@@ -1052,9 +1044,7 @@ III - Quando acometido de tuberculose ativa, alienação mental, neoplasia malig
 
 **§ 5°** - Ao funcionário em comissão aplicar-se-á o disposto neste artigo, quando invalidado, nos termos dos itens II e III.
 
-**Art. 178** - O funcionário que, por ocasião da aposentadoria, ocupe ou que tenha ocupado o cargo em comissão ou função gratificada ou ambos, pelo prazo mínimo de cinco anos consecutivos ou dez (10) anos interpoladamente, de efetivo exercício no Município, terá os seus proventos calculados com base no vencimento do cargo ou função
-
-exercidos, ressalvada a opção expressa para o vencimento do cargo efetivo. \* - \* Redação dada pela Lei 1615/67.A (Vide legislação anexa)
+**Art. 178** - O funcionário que, por ocasião da aposentadoria, ocupe ou que tenha ocupado o cargo em comissão ou função gratificada ou ambos, pelo prazo mínimo de cinco anos consecutivos ou dez (10) anos interpoladamente, de efetivo exercício no Município, terá os seus proventos calculados com base no vencimento do cargo ou função exercidos, ressalvada a opção expressa para o vencimento do cargo efetivo. \* - \* Redação dada pela Lei 1615/67.A (Vide legislação anexa)
 
 **Art. 179** - Fora dos casos do art. 177, o provento será proporcional ao tempo de serviço, na razão de um trinta avos por ano.
 

@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/8530"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2014/8530/lei06485-14.pdf"
 sha256_fonte: "a88a7e58633b2d861f289938326f297122b3c7df1c90b7274ce992fb4757b9cb"
-sha256_texto: "ddfea223836fd2326d57b05486a818c3dc76a8e32d7120d41b79a324dd735210"
+sha256_texto: "057d29363ed2762259b70538e933c6aa785532e45fd54760f602794c7d98c4df"
 baixado_em: "2026-12-22"
 ---
 
@@ -46,9 +46,7 @@ Parágrafo Único - É de responsabilidade a Comissão Gestora do Diário Oficia
 
 **Art. 6º** - As despesas decorrentes da execução da presente Lei ocorrerão por conta do Orçamento Geral do Município.
 
-**Art. 7º** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em
-
-contrário.
+**Art. 7º** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Sala das Sessões, em Natal, 13 de maio de 2014.
 

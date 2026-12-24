@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.gurupi.to.leg.br/norma/22"
 fonte_texto: "https://sapl.gurupi.to.leg.br/media/sapl/public/normajuridica/2007/22/22_texto_integral.pdf"
 sha256_fonte: "a3a12afa5e2768545998d3206a9d82b34800f99d82efbbe21c816a711024712d"
-sha256_texto: "e898402f303b767f240564461eabb65ad3fff5ee3414cfdd02a256f828f1e503"
+sha256_texto: "a10f19c1eee52956140140af84728ceb0788affdb93ec71c241c39f3f68e2b43"
 baixado_em: "2026-10-15"
 ---
 
@@ -77,7 +77,7 @@ pela Lei 9.394, de 20 de dezembro de 1.996 e alterações ulteriores, sem preju�
 
 "Art. 129. ( ... )
 
-III - proteção aos locais e objetos de interesse histórico-cultural e paisagístico, ao patrimônio material e imaterial do Município que deverá ser mantido e conservado, nos termos do artigo 216 da Constituição Federal vigente, do Plano Diretor e demais leis federais, estaduais e municipais incidentes;
+III - proteção aos locais e objetos de interesse histórico-cultural e paisagístico, ao patrimônio material e imaterial do Município que deverá ser mantido e conservado, nos termos do artigo 216 da Constituição Federal vigente, do Plano Diretor e demais leis federais, estaduais e municipais incidentes; ( ... )
 
 V - criação e manutenção de bibliotecas públicas e demais espaços e equipamentos comunitários e sociais pertinentes."
 
@@ -117,9 +117,9 @@ III - definição e prazo para a concretização de tais demandas, podendo estab
 
 a) imposto progressivo cumulativo sobre a propriedade territorial urbana não edificada, incidindo sobre o número de lotes de um mesmo proprietário;
 
-b) taxas e tarifas diferenciadas por zonas, segundo os serviços públicos oferecidos, bem como em função de projetos de interesse social;
+b) taxas e tarifas diferenciadas por zonas, segundo os serviços públicos oferecidos, bem como em função de projetos de interesse social; ( ... )
 
-f) tributação diferenciada dos vazios urbanos. 11- institutos jurídicos e políticos:
+f) tributação diferenciada dos vazios urbanos. 11- institutos jurídicos e políticos: ( ... )
 
 b) desapropriação, servidão e limitações administrativas; Av. Maranhão 2277-A centro CEP 77402-020 Conefax (63) 3315-1818 3315-1820 Guruni-To
 
@@ -129,9 +129,7 @@ d) inventários, registros, vigilância e tombamentos de imóveis e/ou de mobili
 
 e) instituição de áreas de preservação permanente e de unidades de conservação, definindo, transformando e criando zonas especiais de interesse social ambiental e (ou) social;
 
-f) cessão e concessão de uso, compreendendo a concessão de direito real de uso e a concessão de uso especial para fins de moradia, na forma da Lei;
-
-i)usucapião especial de imóvel urbano;
+f) cessão e concessão de uso, compreendendo a concessão de direito real de uso e a concessão de uso especial para fins de moradia, na forma da Lei; ( ... ) i)usucapião especial de imóvel urbano;
 
 j) direito de superficie e solo criado;
 
@@ -201,17 +199,17 @@ XI - tratar as bacias hidrográficas como unidade de gestão territorial.
 
 **§ 6.°** Em se constando desvio de finalidade ou não-uso durante o lapso temporal previsto em lei específica, deverão tais bens, alienados a qualquer título a particular ou a ente público, reverter automaticamente ao patrimônio municipal, observado o devido processo legal."
 
-"Art. 54. ( ... )
+"Art. 54. ( ... ) ( ... )
 
 VIII - a aprovação, revisão e qualquer alteração introduzida ao Plano Diretor de Desenvolvimento Sustentável de Gurupi."
 
-"Art. 100. ( ... )
+"Art. 100. ( ... ) ( ... )
 
 V - contribuição para o custeio da iluminação pública, nos termos da lei complementar específica.
 
 **§ 7.°** Nenbum tributo será exigido antes de decorrido o prazo previsto na alínea c do inciso 111, do artigo 150, da Constituição Federal vigente.
 
-"Art. 101. ( ... )
+"Art. 101. ( ... ) ( ... )
 
 **§ 5.°** Os orçamentos anuais, as diretrizes orçamentárias e o Plano Plurianual deverão guardar estrita compatibilidade com as diretrizes e metas estabelecidas no Plano Diretor a partir de sua vigência, sob pena de invalidade."
 
@@ -328,4 +326,3 @@ Ver" Rita Andrade Presidente
 ,-.
 
 Av. Maranhão 2277-A centro CEP 77402-020 fouefax (63) 3315-1818 3315-1820 Gurupi-To
-

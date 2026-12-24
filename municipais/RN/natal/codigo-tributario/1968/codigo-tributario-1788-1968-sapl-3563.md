@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/3563"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1968/3563/lei01788-68.pdf"
 sha256_fonte: "dca765c97410bdf0a26dc21b227a641bd7d207edee45b4f5b9aabf2ddaa53a12"
-sha256_texto: "5329c2eb1bb14eb21bd1f0c41341e5066cb578e3b0836a0f9d4e3784bd64905d"
+sha256_texto: "b35ecf15f8d5107c4f72301cd1cf94cae4dd7c3a23e5574164c03a27f59d3f88"
 baixado_em: "2026-12-22"
 ---
 
@@ -114,9 +114,7 @@ I - quando o contribuinte ou responsavel não houver prestado declaração ou a 
 
 II - quando, tendo prestado declaração, o contribuinte ou responsavel deixar de atender satisfatoriamente, no prazo e na forma legais, pedido de esclarecimento formulado pela autoridade administrativa.
 
-**Art. 16** - Com a finalidade de obter elementos que lhe permitam verificar a exatidao das
-
-declarações apresentadas pelos contribuintes e responsaveis, e de determinar, com precisao, a natureza e o montante dos créditos Tributários a Fazenda Municipal podera:
+**Art. 16** - Com a finalidade de obter elementos que lhe permitam verificar a exatidao das declarações apresentadas pelos contribuintes e responsaveis, e de determinar, com precisao, a natureza e o montante dos créditos Tributários a Fazenda Municipal podera:
 
 I - Exigir, a qualquer tempo, a exibicao de livros e comprovantes dos autos e operações que possam constituir fato gerador de obrigaçãoo tributaria;
 
@@ -214,9 +212,7 @@ II - Pelo protesto judicial;
 
 III - por qualquer ato judicial que constitua em mora o devedor;
 
-IV - por qualquer ato inequivoco, ainda que extrajudicial que importe em reconhecimento do
-
-debito pelo contribuinte;
+IV - por qualquer ato inequivoco, ainda que extrajudicial que importe em reconhecimento do debito pelo contribuinte;
 
 V - pela apresentação do documento comprobatorio da dívida em juizo de inventario ou concurso de credores.
 
@@ -318,9 +314,7 @@ TITULO V Das Infrações das Penalidades
 
 **Art. 56** - Considera-se infração toda ação ou omissao, voluntaria ou involuntaria, que importe em inobservancia, por parte do sujeito passivo, de obrigaçãoo tributaria positivo ou negativo, estabelecida ou disciplinada por este código, por seu regulamento ou pelos atos administrativos de carater normativo destinados a complementarios.
 
-parágrafo Único - Salve disposicao expressa em contrário, a responsabilidade por infrações independe da intencao do agente, ou responsavel, da efetividade, natureza e extincao
-
-dos efeitos dos atos.
+parágrafo Único - Salve disposicao expressa em contrário, a responsabilidade por infrações independe da intencao do agente, ou responsavel, da efetividade, natureza e extincao dos efeitos dos atos.
 
 **Art. 57** - não se procedera contra servidor ou contribuinte que tenha agido ou pago tributo de acordo com interpretação fiscais, constante de decisao de qualquer instância administrativa, mesmo que, posteriormente, venha a ser modificada essa interpretação.
 
@@ -342,9 +336,7 @@ a) contradicao evidente entre os livros e documento da escrita fiscal e os eleme
 
 **Art. 69** - Os contribuintes que antes de qualquer procedimento fiscal procurarem expontaneamente a reparticao fazendaria competente para sanar irregularidades Seráo atendidos independentemente de penalidade, salvo se a tratar de falta de lancamento ou recolhimento do tributo, caso em que ficarao sujeitos as multas de 5% (cinco por cento), 10% (dez por cento) e 15% (quinze por cento) do valor de tributo, conforme o recolhimento se efetue, respectivamente ate 10 (dez) dias, ate 30 (trinta) dias e apos 30 (trinta) dias do termino do prazo legal do pagamento
 
-**Art. 70** - A metade das muitas efetivamente recebidas, por infração a este código caberar ao funcionário autuante, exceto, no caso dos parágrafos 1o e 2o do art. 107, em que a multal lhe
-
-pertencera integralmente.
+**Art. 70** - A metade das muitas efetivamente recebidas, por infração a este código caberar ao funcionário autuante, exceto, no caso dos parágrafos 1o e 2o do art. 107, em que a multal lhe pertencera integralmente.
 
 parágrafo Único - Na hipotese do art. 111 deste código, o servidor notificante ou autuante dividira, em partes iguais, com o signatario da representação, a importância, que lhe couber da multa recebida.
 
@@ -376,9 +368,7 @@ capítulo Único
 
 **Art. 76** - A fiscalização Será exercida sobre todas as pessoas naturais ou juridicas, contribuintes ou não, que forem sujeitos passivos de obrigações tributarias previstas neste código e em leis complementares, inclusive sobre os que gozarem de imunidade ou isenção tributaria.
 
-§ 1o - As pessoas a que se refere deste artigo exibirao aos agentes fiscalizadores, sempre que
-
-exibidos, os produtos, mercadorias, livros fiscais e comerciais e todos os documentos ou papeis, em uso ou ja arquivados, que forem julgados necessarios a fiscalização, e lhes franquearao os seus estabelecimentos, depositos, dependencias e móveis, a qualquer hora do dia e da noite se a noite estiverem funcionando.
+§ 1o - As pessoas a que se refere deste artigo exibirao aos agentes fiscalizadores, sempre que exibidos, os produtos, mercadorias, livros fiscais e comerciais e todos os documentos ou papeis, em uso ou ja arquivados, que forem julgados necessarios a fiscalização, e lhes franquearao os seus estabelecimentos, depositos, dependencias e móveis, a qualquer hora do dia e da noite se a noite estiverem funcionando.
 
 § 2o - Para os efeitos deste artigo, não tem aplicação quaisquer disposições legais, excludentes ou limitativas do direito de examinar mercadorias, livros, arquivos, documentos, papeis de efeitos comerciais ou fiscais dos comerciantes, industriais ou produtores, ou da opbrigação destes de exibidos.
 
@@ -568,9 +558,7 @@ parágrafo Único - O auto de apreensao, conTerá a descricao das coisas ou de d
 
 § 1o - Conformando-se o infrator com a notificação, ser-lhe-a aplicada multa correspondente a 20% (vinte por cento) do tributo devido, corrigido monetariamente, alem dos juros de mora.
 
-§ 2o - Esgotado o prazo de que trata este artigo, sem que o contribuinte haja recolhido o debito,
-
-lavrar-se-a auto de infração.
+§ 2o - Esgotado o prazo de que trata este artigo, sem que o contribuinte haja recolhido o debito, lavrar-se-a auto de infração.
 
 § 3o - Lavrar-se a, igualmente, auto da infração quando o contribuinte se recusar a tomar conhecimento da notificação preliminar ou quando, cientificado de solucao referente a consulta formulada, na forma prevista no titulo IV, deste livro, não regularizar sua situação, no prazo de 8 (oito) dias a contar da intimação.
 
@@ -674,9 +662,7 @@ parágrafo Único - O despacho que indefira provas devera ser fundamentado, pros
 
 **Art. 125** - Constando provas testemunhal, dentre as deferidasou ordenadas, autoridade incumbida da instrução, em dia e hora marcados no despacho deferido no artigo 123, procedera a respectiva inquiricao, finda a qual dara, sucessivamente, a palavra ao autuado e ao impugnante para que, se o desejarem, facam perguntas.
 
-**Art. 126** - O autuado e o impugnante poderao participar das diligencias e as alegações que porventura apresentarem deverao ser juntadas ao processo ou consignadas no termo de diligencia
-
-para serem apreciadas ao anseio do julgamento.
+**Art. 126** - O autuado e o impugnante poderao participar das diligencias e as alegações que porventura apresentarem deverao ser juntadas ao processo ou consignadas no termo de diligencia para serem apreciadas ao anseio do julgamento.
 
 **Art. 127** - não se admitira prova fundada em exame de livros ou arquivos das reparticoes Públicas ou em depoimento pessoal de seus representantes ou funcionários.
 
@@ -704,9 +690,7 @@ Do Recurso Voluntario
 
 **Art. 131** - Da decisao do Secretário das Financas cabera recurso voluntario do autuado para Junta de Recursos Fiscais, com efeito suspensivo, interposto no prazo de 15 (quinze) dias, contados da data em que se considerar feita a intimação da decisao de primeira instanca.
 
-§ 1o - Cabera, tambem, recurso voluntario ao autuante quando a decisao for manifestamente a
-
-dispositivo deste código.
+§ 1o - Cabera, tambem, recurso voluntario ao autuante quando a decisao for manifestamente a dispositivo deste código.
 
 § 2o - Esgotado o prazo de que trata este artigo, sem que o autuado tenha exercido o direito de recurso, lavrar-se-a termo de perempcao, para efeito de imediata cobrança de debito fiscal.
 
@@ -794,9 +778,7 @@ Lei no. 1.788A de 1968.
 
 § 2o - Sempre que o Secretário de Financas receber consulta que verse sobre materia ja decidida, limitar-se-a a transmitir ao consulente o texto da resposta dada em hipotese anterior analoga, com necessidade de nova audiencia da Procuradoria Geral. E facultado ao Consulente, no caso a que este parágrafo se refere, solicitar, em peticao fundamentada, o pronunciamento do órgão competente, se entender inaplicavel no seu caso o procedente invocado.
 
-**Art. 154** - Nenhum procedimento fiscal Será promovido, em relação a especie consultada, contra o consulente que, tendo apresentado consulta dentro do prazo previsto para pagamento ou
-
-recolhimento de tributo, agir em escrita conformidade com a solucao dada a sua peticao ou cuja consulta não seja solucionada no prazo previsto no artigo 152, deste código.
+**Art. 154** - Nenhum procedimento fiscal Será promovido, em relação a especie consultada, contra o consulente que, tendo apresentado consulta dentro do prazo previsto para pagamento ou recolhimento de tributo, agir em escrita conformidade com a solucao dada a sua peticao ou cuja consulta não seja solucionada no prazo previsto no artigo 152, deste código.
 
 **Art. 155** - não reproduzirao o efeito previsto no artigo anterior as consultas:
 
@@ -866,9 +848,7 @@ c) - sistema de esgotos sanitarios;
 
 d) - A rede de iluminação Pública, com ou sem posteamento para distribuicao domiciliar.
 
-e) - escola primaria ou posto de Saúde a uma distancia máxima de 3 (tres) quilometros do
-
-imóvel considerado.
+e) - escola primaria ou posto de Saúde a uma distancia máxima de 3 (tres) quilometros do imóvel considerado.
 
 § 2o - Consideram-se tambem urbana as áreas urbanizaveis, ou de expansao urbana constantes de loteamentos aprovados pela Prefeitura, destinados a habilitação, a industria ou ao comércio mesmo que localizados fora das zonas deferidas nos termos do parágrafo anterior.
 
@@ -904,9 +884,7 @@ III - o preco do terreno nas ultimas transações de compra e venda realizadas n
 
 IV - a forma, as dimensões, os acidentes naturais e outras caracteristicas do terreno;
 
-V - quaisquer outros dados informativos obtidos pelas reparticoes competentes, inclusive atraves
-
-da aplicação de formulas matematicas previstas em regulamento.
+V - quaisquer outros dados informativos obtidos pelas reparticoes competentes, inclusive atraves da aplicação de formulas matematicas previstas em regulamento.
 
 **Art. 165** - Na determinação de base de cálculo, não se considera o valor dos bens móveis ou semoventes mantidos, em carater permanente ou temporarios, no imóvel, para efeito de sua utilização ou exploração.
 
@@ -930,9 +908,7 @@ De Lancamento e da Arrecadação
 
 § 5o - O lancamento do terreno pertencente a massa falida ou sociedades em liquidação Será feita em nome das mesmas, sendo os avisos ou notificações enviados aos seus representantes legais, anotando-se os nomes e os endereços nos registros.
 
-§ 6o - No caso de terreno objeto de compromisso de compra e venda o lancamento Será feito em
-
-nome do promitente vendedor ou do compromissario comprador, se este estiver na posse do imóvel.
+§ 6o - No caso de terreno objeto de compromisso de compra e venda o lancamento Será feito em nome do promitente vendedor ou do compromissario comprador, se este estiver na posse do imóvel.
 
 **Art. 169** - O lancamento do imposto Será semestral e o seu recolhimento far-se-a em epocas fixadas em calendario baixado pela Secretaria de Financas, ate o dia 15 de fevereiro de cada ano.
 
@@ -956,9 +932,7 @@ parágrafo Único - Sao isentos do pagamento do imposto predial todos aqueles qu
 
 SECAO 2o Da Aliquota e da Base do cálculo
 
-**Art. 174** - O imposto predial Será cobrado na base de 1% (hum por cento) sobre o valor venal da
-
-edificação ou construção, com o respectivo terreno.
+**Art. 174** - O imposto predial Será cobrado na base de 1% (hum por cento) sobre o valor venal da edificação ou construção, com o respectivo terreno.
 
 parágrafo Único - O imposto predial que incide sobre o valor da edificação Será reduzido de 50% (cinquenta por cento) quando seu proprietario nele residir, desde que não possua outro imóvel no município.
 
@@ -990,9 +964,7 @@ SECAO 3o Do Lancamento e da Arrecadação
 
 § 3o - Aplica-se ao imposto predial o disposto nos § 3o, 4o, 5o e 6o do art. 168 deste código.
 
-**Art. 179** - Em caso de construção nova, o lancamento do imposto predial Será procedido a partir do mes seguinte em que for comunicada a conclusao da obra, observado o disposto no art. 89,
-
-deste código, cassando automaticamente a incidencia do imposto territorial.
+**Art. 179** - Em caso de construção nova, o lancamento do imposto predial Será procedido a partir do mes seguinte em que for comunicada a conclusao da obra, observado o disposto no art. 89, deste código, cassando automaticamente a incidencia do imposto territorial.
 
 **Art. 180** - O valor tributado do imóvel em que estiver sendo executado obra legalmente autorizada de reconstrução, permanecera inalTerádo a partir da epoca em que for feita comunicaçãoo do inicio das obras, ate o termino do exercício em que ocorrer a sua conclusao, desde que tenham duração normal e sejam executadas interuptamente.
 
@@ -1048,9 +1020,7 @@ XVIII - o transporte, exclusivamenteno territorio do município, entendendo- se 
 
 XIX - as comunicações, assim se entendendo a transmissao e o recebimento, por qualquer processo, de mensagens escritas, faladas ou visuais, desde que os pontos de transmissao e do recebimento se situem no territorio de um mesmo município e a mensagem em curso não possa ser captada fora desse territorio;
 
-XX - Os laboratorios de protese odontologicas e analises clinicas e bioquimicas, desde que possuam mais de 2 (dois) empregados; Para efeitos fiscais, ficam considerados de carater
-
-empresarial e, consequetemente sujeitos a declaração do pagamento do imposto sobre Serviços, na conformidade da tabela II n. 8, caso contrário - ate dois empregados ficam sujeitos ao imposto fixo como dispõe o art. 191 e seus itens,
+XX - Os laboratorios de protese odontologicas e analises clinicas e bioquimicas, desde que possuam mais de 2 (dois) empregados; Para efeitos fiscais, ficam considerados de carater empresarial e, consequetemente sujeitos a declaração do pagamento do imposto sobre Serviços, na conformidade da tabela II n. 8, caso contrário - ate dois empregados ficam sujeitos ao imposto fixo como dispõe o art. 191 e seus itens,
 
 XXI - os jogos e diversoes Públicas de qualquer genero, inclusive as realizadas em teatros e auditorios de estações radio-emissoras, festivais, competicoes, disputas atleticas ou desportivas, corridas de cavalo, de trotes e similares, que se realiazem em ambientes fechados ao ao ar livre, e casas noturnas como boates. cabares, bares que funcionam exclusivamente a noite, com musica de qualquer especie, e estabelecimentos assemelhados;
 
@@ -1076,9 +1046,7 @@ I - profissional, no seu proprio domicilio, sem porta aberta para a via Pública
 
 II - o profissional ambulante, e tambem os localizados em feiras livres;
 
-III - o proprietario de uma unica viatura dirigida por ele proprio, sem qualquer auxiliar ou
-
-associado;
+III - o proprietario de uma unica viatura dirigida por ele proprio, sem qualquer auxiliar ou associado;
 
 IV - hospitais e casas de Saúde que mantiverem Serviço para atendimento de indigentes no mínimo de 5 (cinco) leitos;
 
@@ -1224,9 +1192,7 @@ SECAO 5a Das Penalidades
 
 **Art. 208** - A não inscricao do contribuinte no Cadastro de Prestadores de Serviços de Qualquer Natureza, ou a não comunicaçãoo de alTerácoes na inscricao, nos prazos previstos neste código, sujeitam o infrator as seguintes multas:
 
-I - de 1 (uma) vez o valor do Salário mínimo local, quando a inscricao ou a comunicaçãoo for
-
-efetuada ate 60 (sessenta) dias apos o prazo legal.
+I - de 1 (uma) vez o valor do Salário mínimo local, quando a inscricao ou a comunicaçãoo for efetuada ate 60 (sessenta) dias apos o prazo legal.
 
 II - de 2 (duas) vezes o valor do Salário mínimo local, quando a inscricao ou a comunicaçãoo exceder o prazo estipulado no inciso anterior.
 
@@ -1286,9 +1252,7 @@ III - divisiveis, quando susceptiveis de utilização separadamente, por parte d
 
 **Art. 215** - A Taxa de Afericao de pesos e medidas recai sobre as pessoas fisicas ou juridicas que, no exercício de atividade lucrativa, medirem ou pesarem qualquer artigo destinado a venda ou utilizado pelo Público, e Será arrecadada na conformidade da tabela anexa a este código.
 
-parágrafo Único - As pessoas referidas no artigo anterior sao obrigadas a utilizar medidas, pesos
-
-balanças e outros aparelhos ou instrumentos de pesar ou medir, devidamente aferidos pela Prefeitura.
+parágrafo Único - As pessoas referidas no artigo anterior sao obrigadas a utilizar medidas, pesos balanças e outros aparelhos ou instrumentos de pesar ou medir, devidamente aferidos pela Prefeitura.
 
 **Art. 216** - A afericao de que trata o artigo anterior se processara nos termos e condicoes previstas na legislaçãoo municipal com observancia da Lei Federal que disciplinar a materia.
 
@@ -1318,9 +1282,7 @@ Secao 1a Da Taxa de Expediente
 
 **Art. 222** - A cobrança da taxa Será feita por meio de guiam, estampilhas, conhecimento ou processo mecanico, na ocasiao em que o ato for praticado assinado ou visado ou em que o instrumento formal for protocolado, anexado, desentranhado, devolvido ou expedido.
 
-**Art. 223** - Ficam isentos da taxa de expediente os requerimentos e certidoes para fins eleitorais
-
-ou de defesa de direitos por parte de servidores Públicos municipais.
+**Art. 223** - Ficam isentos da taxa de expediente os requerimentos e certidoes para fins eleitorais ou de defesa de direitos por parte de servidores Públicos municipais.
 
 SECAO 2a Da Taxa de Serviços Diversos
 
@@ -1350,9 +1312,7 @@ Secao 1a Da Taxa de Coleta de Lixo
 
 SECAO 2o Da Taxa de Iluminação Pública
 
-**Art. 230** - A taxa de iluminação Pública e devida pelos proprietarios de terrenos, edificados ou não, inquilinos ocupantes ou moradores de Prédios conforme o caso, situados em logradouros
-
-quando servidos por iluminação Pública.
+**Art. 230** - A taxa de iluminação Pública e devida pelos proprietarios de terrenos, edificados ou não, inquilinos ocupantes ou moradores de Prédios conforme o caso, situados em logradouros quando servidos por iluminação Pública.
 
 **Art. 231** - A taxa de que trata o artigo anterior incidira, igualmente, sobre cada uma das economias autonomas beneficiadas pelo referido Serviço.
 
@@ -1460,9 +1420,7 @@ III - durante o primeiro mes do semestre em que for devida, quando por ano.
 
 **Art. 254** - Ao comerciante eventual ou ambulante que satisfizer as exigencias regulamentares Será concedido um cartao de habilitação contendo as caracteristicas essenciais de sua inscricao e as condicoes de incidencia de taxa, destinado a basear a cobrança desta.
 
-**Art. 255** - Respondem pela Taxa de licenca de comércio eventual ou ambulante as mercadorias encontradas em poder dos vendedores, mesmo que pertencam a contribuintes que hajam pago a
-
-respectiva taxa.
+**Art. 255** - Respondem pela Taxa de licenca de comércio eventual ou ambulante as mercadorias encontradas em poder dos vendedores, mesmo que pertencam a contribuintes que hajam pago a respectiva taxa.
 
 **Art. 256** - Sao isentos da taxa de licenca para o exercício do comércio eventual ou ambulante:
 
@@ -1636,9 +1594,7 @@ Da Taxa de Licenca para Abate de Gado Fora do Matadouro Municipal.
 
 **Art. 281** - Concedida a licenca de que trata o artigo anterior o abate do gado fica sujeito ao pagamento da taxa respectiva, cobrado de acordo com aliquotas variaveis, na forma da Tabela anexa a este código.
 
-**Art. 282** - A exigencia da taxa não atinge o abate de gado em charqueadas, frigorificos ou outros
-
-estabelecimentos semelhantes, fiscalizados pelo Serviço federal competente, salvo quanto ao gado cuja carne fresca se destinar ao consumo local, ficando o abate, nesse caso, sujeito ao tributo.
+**Art. 282** - A exigencia da taxa não atinge o abate de gado em charqueadas, frigorificos ou outros estabelecimentos semelhantes, fiscalizados pelo Serviço federal competente, salvo quanto ao gado cuja carne fresca se destinar ao consumo local, ficando o abate, nesse caso, sujeito ao tributo.
 
 parágrafo Único - No caso deste artigo, o pagamento da taxa Será quinzenal, com base no movimento da quinzena anterior.
 
@@ -1746,9 +1702,7 @@ II - extraordinario, quando referente a obra de menor interesse geral, solicitad
 
 **Art. 300** - Para o cálculo necessario a verificado da responsabilidade dos contribuintes, prevista neste código, Seráo tambem computadas quaisquer áreas marginais, correndo por conta da Prefeitura as quotas relativas aos terrenos isentos da contribuicao de melhoria.
 
-parágrafo Único - A deducao de Superfícies ocupadas por bens de uso comum e situadas dentro
-
-da propriedade tributada somente se autorizara quando o dominio dessa área haja sido legalmente transferido a Uniao, ao Estado e ao município.
+parágrafo Único - A deducao de Superfícies ocupadas por bens de uso comum e situadas dentro da propriedade tributada somente se autorizara quando o dominio dessa área haja sido legalmente transferido a Uniao, ao Estado e ao município.
 
 **Art. 301** - No cálculo da contribuicao de melhoria deverao ser individualmente considerados os imóveis constantes do loteamento aprovado ou fisicamente divididos em carater definitivo.
 
@@ -1772,9 +1726,7 @@ da propriedade tributada somente se autorizara quando o dominio dessa área haja
 
 § 1o - Os interessados, dentro do prazo previsto neste artigo, deverao manifestar-se sobre se concordam ou não com o orçamento e as contribuicoes arbitradas.
 
-§ 2o - As caucoes não vencerao juros e deverao ser a contar da data do vencimento do prazo
-
-fixado no edital de que trata este artigo.
+§ 2o - As caucoes não vencerao juros e deverao ser a contar da data do vencimento do prazo fixado no edital de que trata este artigo.
 
 § 3o - não sendo prestadas, totalmente as caucoes no prazo de que trata o parágrafo anterior, a obra solicitada não Terá inicio, devolvendo-se as caucoes depositadas.
 
@@ -1878,9 +1830,7 @@ capítulo Único Das disposições Finais e Transitorias.
 
 **Art. 332** - As infrações cometidas a legislaçãoo anterior respeitadosos prazos prescricionais, Seráo apurados e processados na forma prevista, neste código.
 
-parágrafo Único - Na hipotese deste artigo Seráo aplicadas as penalidades cominadas na
-
-legislaçãoo precedente, salvo se este código fixar, para igual infração, penalidade mais benigna.
+parágrafo Único - Na hipotese deste artigo Seráo aplicadas as penalidades cominadas na legislaçãoo precedente, salvo se este código fixar, para igual infração, penalidade mais benigna.
 
 **Art. 333** - Enquanto não for instalada a Junta de Recursos Fiscais, a competencia Será exercida pelo Prefeito Municipal.
 
@@ -2064,9 +2014,7 @@ III - mediante ação executiva.
 
 **Art. 27** - não se procedera contra o contribuinte que tenha agido ou pago o tributo de acordo com a decisao administrativa ou em cumprimento a setenca judicial transitada em julgado.
 
-parágrafo Único - Modificada a jurisprudencia administrativa ou judicial ficara o contribuinte
-
-sujeito ao cumprimento de suas obrigações tributarias de conformidade com a nova interpretação que vier a ser atribuida a qualquer dos dispositivos deste código.
+parágrafo Único - Modificada a jurisprudencia administrativa ou judicial ficara o contribuinte sujeito ao cumprimento de suas obrigações tributarias de conformidade com a nova interpretação que vier a ser atribuida a qualquer dos dispositivos deste código.
 
 **Art. 28** - O Executivo podera celebrar convenios com o Governo Federal, com Governo Estadual, com entidades autarquicas ou para estatais, bem assim contratar com estabelecimentos de crédito com sede, agencia ou escritorio no município, tendo por finalidade o recebimento de tributos municipais, segundo normas baixada mediante decreto.
 
@@ -2118,9 +2066,7 @@ V - pela apresentação do documento comprobatorio da dívida em juizo de invent
 
 #### capítulo V Da dívida Ativa
 
-**Art. 39** - Constitui dívida ativa do município a proveniente de impostos, taxas, contribuicao de
-
-melhoria e multas de qualquer natureza regularmente inscrita na reparticao administrativa competente, depois de esgotado o prazo fixado para pagamento pela Lei ou por decisao final proferida em processo regular.
+**Art. 39** - Constitui dívida ativa do município a proveniente de impostos, taxas, contribuicao de melhoria e multas de qualquer natureza regularmente inscrita na reparticao administrativa competente, depois de esgotado o prazo fixado para pagamento pela Lei ou por decisao final proferida em processo regular.
 
 parágrafo Único - A fluencia de juros de mora não exclui para os efeitos deste artigo a liquidez do crédito.
 
@@ -2204,9 +2150,7 @@ V - associações civis, profissionais, beneficentes, recreativas e culturais, c
 
 parágrafo Único - Entende-se como favor pessoal não permitindo a concessão de isenção de tributo a determinada pessoa fisica ou juridica.
 
-**Art. 52** - Verificada, a qualquer tempo, a inobservancia de formalidades exigidas para a
-
-concessão ou o desaparecimento das condicoes que a motivaram, Será a isenção obrigatoriamente revogada, cobrando-se o crédito acrescido de multa, juros de mora e correcao monetaria.
+**Art. 52** - Verificada, a qualquer tempo, a inobservancia de formalidades exigidas para a concessão ou o desaparecimento das condicoes que a motivaram, Será a isenção obrigatoriamente revogada, cobrando-se o crédito acrescido de multa, juros de mora e correcao monetaria.
 
 **Art. 53** - A isenção, ainda quando prevista em contrato, e sempre decorrente de lei que especifique as condicoes e requisitos exigidos para a sua concessão, os tributos a que se aplica, e sendo o caso o prazo de sua duração.
 
@@ -2430,9 +2374,7 @@ parágrafo Único - O disposto neste artigo não importa em exoneração de trib
 
 **Art. 99** - Os prazos previstos neste código, salvo disposicao expressa em contrário, contar-se-ao por dias corridos, com exclusao do primeiro e inclusao do ultimo.
 
-parágrafo Único - Nenhum prazo para exercício da direito ou cumprimento de encargo, pelo contribuinte, Terá inicio ou fim em domingo, sabado, dia feriado ou que o expediente não for
-
-normal na reparticao onde o processo se desenvolve, ficando o dia de inicio ou fim prorrogado ate o primeiro dia util subsequente.
+parágrafo Único - Nenhum prazo para exercício da direito ou cumprimento de encargo, pelo contribuinte, Terá inicio ou fim em domingo, sabado, dia feriado ou que o expediente não for normal na reparticao onde o processo se desenvolve, ficando o dia de inicio ou fim prorrogado ate o primeiro dia util subsequente.
 
 TITULO II Das medidas Preliminares e Incidentes
 
@@ -2476,9 +2418,7 @@ parágrafo Único - O auto de apreensao, conTerá a descricao das coisas ou de d
 
 § 2o - Esgotado o prazo de que trata este artigo, sem que o contribuinte haja recolhido o debito, lavrar-se-a auto de infração.
 
-§ 3o - Lavrar-se a, igualmente, auto da infração quando o contribuinte se recusar a tomar
-
-conhecimento da notificação preliminar ou quando, cientificado de solucao referente a consulta formulada, na forma prevista no titulo IV, deste livro, não regularizar sua situação, no prazo de 8 (oito) dias a contar da intimação.
+§ 3o - Lavrar-se a, igualmente, auto da infração quando o contribuinte se recusar a tomar conhecimento da notificação preliminar ou quando, cientificado de solucao referente a consulta formulada, na forma prevista no titulo IV, deste livro, não regularizar sua situação, no prazo de 8 (oito) dias a contar da intimação.
 
 **Art. 107** - A notificação Será feita em formula destacada de talonario proprio ou simplismente datilografada, ficando copia a carbono, com o "ciente" do notificante, e conTerá os elementos seguintes:
 
@@ -2760,9 +2700,7 @@ parágrafo Único - A atividade administrativa de lancamento e vinculada e obrig
 
 § 1o - Aplica-se ao lancamento a legislaçãoo que posteriormente ao nascimento da obrigaçãoo, haja instituído novos critérios de apuração da base de cálculo, estabelecido novos metodos de fiscalização, ampliando os poderes de investigação das autoridades administrativas, ou concedido maiores garantias e privilegios a Fazenda Municipal, exceto, no ultimo caso, para atribuir responsabilidade tributaria a terceiros.
 
-§ 2o - O disposto neste artigo não se aplica aos impostos lancados por períodos certos de tempo,
-
-desde que a Lei Tributaria respectiva fixa expressamente a data em que o fato gerador se considera ocorrido para efeito de lancamento.
+§ 2o - O disposto neste artigo não se aplica aos impostos lancados por períodos certos de tempo, desde que a Lei Tributaria respectiva fixa expressamente a data em que o fato gerador se considera ocorrido para efeito de lancamento.
 
 **Art. 13** - Os fatos formais relativos ao lancamento dos tributos ficarao a cargo do órgão fazendario competente.
 
@@ -2920,9 +2858,7 @@ I - o nome do devedor e seu endereço;
 
 II - o número da certidao da dívida;
 
-III - a importância total do debito e o exercício, período ou processo administrativo a que se
-
-refere;
+III - a importância total do debito e o exercício, período ou processo administrativo a que se refere;
 
 IV - a multa, os juros de mora e a correcao monetaria a que estiver sujeito o debito.
 
@@ -2974,9 +2910,7 @@ parágrafo Único - Entende-se como favor pessoal não permitindo a concessão d
 
 **Art. 53** - A isenção, ainda quando prevista em contrato, e sempre decorrente de lei que especifique as condicoes e requisitos exigidos para a sua concessão, os tributos a que se aplica, e sendo o caso o prazo de sua duração.
 
-**Art. 54** - Salvo disposicao da lei em contrário, a isercao não extensiva as taxas, a contribuicao de
-
-melhoria e bem assim aos tributos instituídos posteriormente a sua concessão.
+**Art. 54** - Salvo disposicao da lei em contrário, a isercao não extensiva as taxas, a contribuicao de melhoria e bem assim aos tributos instituídos posteriormente a sua concessão.
 
 **Art. 55** - A sancao salvo se concedida por prazo ou em função de determinadas condicoes, pode ser revogada e modificada por Lei a qualquer tempo, observado o disposto no item III do artigo 3o deste código.
 
@@ -2998,9 +2932,7 @@ parágrafo Único - Para efeito deste artigo, consideram-se instâncias administ
 
 parágrafo Único - Em qualquer caso, considerar-se-a como fraude reincidencia na omissao de que trata este artigo.
 
-**Art. 60** - Conceitua-se tambem como fraude o não pagamento do tributo, nos termos deste código, quando o contribuinte o deve recolher a seu proprio requerimento, formulado este antes de qualquer diligencia fiscal e desde que a negligencia perdure apos 30 (trinta) dias, contados da
-
-data deo despacho que autorizar o recolhimento.
+**Art. 60** - Conceitua-se tambem como fraude o não pagamento do tributo, nos termos deste código, quando o contribuinte o deve recolher a seu proprio requerimento, formulado este antes de qualquer diligencia fiscal e desde que a negligencia perdure apos 30 (trinta) dias, contados da data deo despacho que autorizar o recolhimento.
 
 parágrafo Único - Considera-se consumada a fraude fiscal nos casos de falsificação nos casos de falsificação em documentos ou na escrituração de livros fiscais e comerciais, para iludir a fiscalização ou fugir ao pagamento do tributo, mesmo antes de vencidos os prazos de cumprimento das obrigações tributarias.
 
@@ -3046,9 +2978,7 @@ TITULO VI Da Fiscalização
 
 capítulo Único
 
-**Art. 76** - A fiscalização Será exercida sobre todas as pessoas naturais ou juridicas, contribuintes ou não, que forem sujeitos passivos de obrigações tributarias previstas neste código e em leis
-
-complementares, inclusive sobre os que gozarem de imunidade ou isenção tributaria.
+**Art. 76** - A fiscalização Será exercida sobre todas as pessoas naturais ou juridicas, contribuintes ou não, que forem sujeitos passivos de obrigações tributarias previstas neste código e em leis complementares, inclusive sobre os que gozarem de imunidade ou isenção tributaria.
 
 § 1o - As pessoas a que se refere deste artigo exibirao aos agentes fiscalizadores, sempre que exibidos, os produtos, mercadorias, livros fiscais e comerciais e todos os documentos ou papeis, em uso ou ja arquivados, que forem julgados necessarios a fiscalização, e lhes franquearao os seus estabelecimentos, depositos, dependencias e móveis, a qualquer hora do dia e da noite se a noite estiverem funcionando.
 
@@ -3066,9 +2996,7 @@ complementares, inclusive sobre os que gozarem de imunidade ou isenção tributa
 
 § 4o - Ocorrendo embaraco a fiscalização, o procedimento Terá por base a Auto de Embaraco, observando-se que, nos casos de recusa da apresentação dos livros fiscais e comerciais, o contribuinte Será intimado a exibi-los no prazo de 48 (quarenta e oito horas), lavrando-se o competente auto, caso não seja atendida a intimação.
 
-**Art. 78** - O contribuinte autuado por embaraco a fiscalização ficara sujeito a qualquer medida administrativa que a autoridade fiscal competente venha a julgar necessaria, ate que hajam
-
-cassado os motivos que derem lugar a autuação.
+**Art. 78** - O contribuinte autuado por embaraco a fiscalização ficara sujeito a qualquer medida administrativa que a autoridade fiscal competente venha a julgar necessaria, ate que hajam cassado os motivos que derem lugar a autuação.
 
 **Art. 79** - Mediante intimação escrita sao obrigados a prestar as autoridades fiscalizadoras todas as informações de que diaponham com relação aos produtos, mercadorias, negócios ou atividades de terceiros:
 
@@ -3136,9 +3064,7 @@ V - de oficio, em se tratando de proprio federal, estadual, municipal ou de enti
 
 § 1o - A inscricao Será efetuada no prazo de 60 (sessenta) dias, contados da data da escritura definitiva ou de promessa de compra e venda do imóvel.
 
-§ 2o - Por ocasiao da entrega da ficha de inscricao devidamente preenchida, devera ser exibido o
-
-titulo de propriedade, ou escritura de compromisso da compra e venda, para as necessarias verificações.
+§ 2o - Por ocasiao da entrega da ficha de inscricao devidamente preenchida, devera ser exibido o titulo de propriedade, ou escritura de compromisso da compra e venda, para as necessarias verificações.
 
 § 3o - não sendo feita a inscricao no prazo estabelecido no § 1o deste artigo, o órgão competente, valendo - se dos elementos do que dispuser, preenchera a ficha de inscricao e expedira edital convocando o proprietario para, no prazo de 30 (trinta) dias, cumprir as exigencias deste artigo, sob pena de multa prevista neste código.
 
@@ -3158,9 +3084,7 @@ titulo de propriedade, ou escritura de compromisso da compra e venda, para as ne
 
 **Art. 92** - A ficha de inscricao no Cadastro de Prestadores de Serviços de Qualquer Natureza devera conter.
 
-I - o nome a razao social ou a denominação sob cuja responsabilidade deva funcionar o
-
-estabelecimento ou ser exercida a atividade de prestação de Serviço;
+I - o nome a razao social ou a denominação sob cuja responsabilidade deva funcionar o estabelecimento ou ser exercida a atividade de prestação de Serviço;
 
 II - a localizaçãoo do estabelecimento, seja na zona urbana ou rural compreendendo a numeração do Prédio, do pavimento e da sala ou outro tipo de dependencia ou sede, conforme o caso;
 
@@ -3232,9 +3156,7 @@ parágrafo Único - Havendo prova, ou fundada suspeita, de que as coisas se enco
 
 parágrafo Único - O auto de apreensao, conTerá a descricao das coisas ou de documentos apreendidos, a indicação do lugar onde ficarem depositadas e a assinatura do depositario, o qual Será designado pelo autuante, podendo a designação recair no proprio detentor, se idoneo, a juizo do autuante.
 
-**Art. 103** - Os documentos apreendidos poderao, a requerimento do autuado, ser-lhe devolvidos, ficando no processo copia de interior, ou da parte que deva fazer prova, caso o original não seja
-
-indispensavel a esse fim.
+**Art. 103** - Os documentos apreendidos poderao, a requerimento do autuado, ser-lhe devolvidos, ficando no processo copia de interior, ou da parte que deva fazer prova, caso o original não seja indispensavel a esse fim.
 
 **Art. 104** - As coisas apreendidas Seráo restituidas a requerimento do interessado, mediante deposito das quantias exigiveis, cuja importância Será arbitrada pela autoridade competente, ficando retidas ate decisao final. os especimes necessarios a prova.
 
@@ -3528,9 +3450,7 @@ Da Incidencia, das Isencoes e das Relações
 
 **Art. 159** - O imposto territorial urbano tem como fato gerador a propriedade, o dominio util ou a posse de terrenos não construidos e localizados nas zonas urbanas do município
 
-§ 1a - Para os efeitos deste imposto, entende-se como zonas urbanas as definidas em ato do Poder Executivo, observado o requisito mínimo de existencia de pelo menos dois dos seguintes
-
-melhoramentos:
+§ 1a - Para os efeitos deste imposto, entende-se como zonas urbanas as definidas em ato do Poder Executivo, observado o requisito mínimo de existencia de pelo menos dois dos seguintes melhoramentos:
 
 a) - maio-fio ou calçamento, com canalização de águass pluviais;
 
@@ -3596,9 +3516,7 @@ De Lancamento e da Arrecadação
 
 § 3o - Quando o imóvel estiver sujeito a inventario far-se-a o lancamento em nome do espolio e, feita a partilha, Será transferida para o nome dos sucessores; para esse fim os herdeiros sao obrigados a promover a transferencia perante o órgão fazendario competente, dentro do prazo de 30 (trinta) dias a contar da data do julgamento da partilha ou da adjudicação.
 
-§ 4o - Os terrenos pertencentes a espolio, cujo inventario esteja sobrestado, Seráo lancados em
-
-nome do mesmo, que respondera pelo tributo ate que, julgado o inventario, se facam as necessarias modificações.
+§ 4o - Os terrenos pertencentes a espolio, cujo inventario esteja sobrestado, Seráo lancados em nome do mesmo, que respondera pelo tributo ate que, julgado o inventario, se facam as necessarias modificações.
 
 § 5o - O lancamento do terreno pertencente a massa falida ou sociedades em liquidação Será feita em nome das mesmas, sendo os avisos ou notificações enviados aos seus representantes legais, anotando-se os nomes e os endereços nos registros.
 
@@ -3622,9 +3540,7 @@ SECAO 1a Da Incidencia e das Isencoes
 
 **Art. 173** - Sao isentos de impostos de Prédios cedidos gratuitamente, em sua totalidade, para uso da Uniao, do Estado ou do município.
 
-parágrafo Único - Sao isentos do pagamento do imposto predial todos aqueles que percebem pelos cofres Públicos estaduais e respectivas viuvas e bem assim os ex-combatentes que possuam
-
-um Único imóvel, desde que o Prédio sirva exclusivamente e na sua totalidade de residencia ao mesmo e sua familia, assegurada pela Lei n. 1.699/67, de 29 de novembro de 1967.
+parágrafo Único - Sao isentos do pagamento do imposto predial todos aqueles que percebem pelos cofres Públicos estaduais e respectivas viuvas e bem assim os ex-combatentes que possuam um Único imóvel, desde que o Prédio sirva exclusivamente e na sua totalidade de residencia ao mesmo e sua familia, assegurada pela Lei n. 1.699/67, de 29 de novembro de 1967.
 
 SECAO 2o Da Aliquota e da Base do cálculo
 
@@ -3824,9 +3740,7 @@ I - incorporam-se ao valor dos ingressos as importâncias cobradas ao frequentad
 
 II - o ingresso e a utilização de qualquer diversao Seráo computados pelo seu valor, ainda que não tenham sido pagos pelo frequentador, a titulo de cortezia;
 
-III - os precos que servem de base a tributação sao os estabelecimentos para a venda na bilheteria
-
-e não os de assinatura;
+III - os precos que servem de base a tributação sao os estabelecimentos para a venda na bilheteria e não os de assinatura;
 
 IV - Seráo elevados para NCr$ (cinco centavos) as quantias inferiores a esta importância.
 
@@ -4008,9 +3922,7 @@ Secao 1a Da Taxa de Coleta de Lixo
 
 **Art. 228** - A aliquota da taxa de coleta de lixo Será variavel e cobrada de acordo com a tabela anexa a este código.
 
-**Art. 229** - O lancamento da taxa de lixo efetuar-se-a anualmente e a sua arrecadação podera ser
-
-em conjunto com o imposto predial ou separadamente, a critério da Secretaria de Financas.
+**Art. 229** - O lancamento da taxa de lixo efetuar-se-a anualmente e a sua arrecadação podera ser em conjunto com o imposto predial ou separadamente, a critério da Secretaria de Financas.
 
 SECAO 2o Da Taxa de Iluminação Pública
 
@@ -4066,9 +3978,7 @@ parágrafo 2o - As atividades cujo exercício dependem de autorização de compe
 
 § 1o - A taxa calculada de acordo com as Tabelas anexas, que fazem parte integrante desta Lei.
 
-**Art. 239** - O pedido de licenca para abertura ou instalaçãoo de estabelecimentos de producao, comércio, industria ou de prestação de Serviços Seráo acompanhados da competente ficha de
-
-inscricao no Cadastro Fiscal da Prefeitura.
+**Art. 239** - O pedido de licenca para abertura ou instalaçãoo de estabelecimentos de producao, comércio, industria ou de prestação de Serviços Seráo acompanhados da competente ficha de inscricao no Cadastro Fiscal da Prefeitura.
 
 **Art. 240** - A licenca para localizaçãoo e instalaçãoo e concedida mediante despacho do Secretário de Financas, expedindo-se o alvara respectivo.
 
@@ -4118,9 +4028,7 @@ III - durante o primeiro mes do semestre em que for devida, quando por ano.
 
 § 1o - não se inclui na exigencia deste artigo os comerciantes com estabelecimento fixo que, por ocasiao de festejos ou comemorações, explorem o comércio eventual ou ambulante.
 
-§ 2o - A inscricao Será permanentemente atualizada por iniciativa do comerciante eventual ou ambulante, sempre que houver qualquer modificação nas caracteristicas iniciais da atividade por
-
-ele exercida.
+§ 2o - A inscricao Será permanentemente atualizada por iniciativa do comerciante eventual ou ambulante, sempre que houver qualquer modificação nas caracteristicas iniciais da atividade por ele exercida.
 
 **Art. 254** - Ao comerciante eventual ou ambulante que satisfizer as exigencias regulamentares Será concedido um cartao de habilitação contendo as caracteristicas essenciais de sua inscricao e as condicoes de incidencia de taxa, destinado a basear a cobrança desta.
 
@@ -4156,9 +4064,7 @@ Secao 7a.
 
 Da Taxa de Licenca para execução de Arruamentos e Loteamentos de Terrenos Particulares.
 
-**Art. 261** - A Taxa de licenca para execução de arruamentos de terrenos particulares e exigivel pela permissao outorgada pela Prefeitura , na forma da Lei, e mediante previa aprovaçãoo dos
-
-respectivos planos ou projetos, para arruamento ou parcelamento de terrenos particulares, segundo o zoneamento em vigor do município.
+**Art. 261** - A Taxa de licenca para execução de arruamentos de terrenos particulares e exigivel pela permissao outorgada pela Prefeitura , na forma da Lei, e mediante previa aprovaçãoo dos respectivos planos ou projetos, para arruamento ou parcelamento de terrenos particulares, segundo o zoneamento em vigor do município.
 
 **Art. 262** - Nenhum plano ou projeto de arruamentos ou loreamento podera ser executado sem o previo pagamento da taxa de que trata esta secao.
 
@@ -4404,9 +4310,7 @@ II - extraordinario, quando referente a obra de menor interesse geral, solicitad
 
 **Art. 298** - No custo das obras Seráo cumputadas as despesas de estudo e administraçãoo, desaPrópriaação e operações de financiamento, inclusive juros não excedentes a 12% (doze por cento) ao ano, sobre o capital empregado.
 
-**Art. 299** - A distribuicao gradual da contribuicao de melhoria entre os contribuintes Será feita proporcionalmente aos valores venais dos terrenos presumivelmente beneficiados, contantes ao
-
-cadastro imobiliario ou com base na área ou na testada ficticia dos terrenos, calculada na forma.
+**Art. 299** - A distribuicao gradual da contribuicao de melhoria entre os contribuintes Será feita proporcionalmente aos valores venais dos terrenos presumivelmente beneficiados, contantes ao cadastro imobiliario ou com base na área ou na testada ficticia dos terrenos, calculada na forma.
 
 **Art. 300** - Para o cálculo necessario a verificado da responsabilidade dos contribuintes, prevista neste código, Seráo tambem computadas quaisquer áreas marginais, correndo por conta da Prefeitura as quotas relativas aos terrenos isentos da contribuicao de melhoria.
 
@@ -4480,9 +4384,7 @@ II - em vias, cujo tipo de pavimentação, por motivo de interesse Público, a j
 
 § 3o - Nos casos de substituicao por motivo de alargamento das ruas ou logradouros e contribuicao Será calculada tomando-se por base toda a diferenca do custo entre os dois calçamentos.
 
-**Art. 318** - O custo das obras de pavimentação, que vierem a ser executadas nos termos dos artigos anteriores, Será dividido entre a Prefeitura e os proprietarios dos terrenos marginais as
-
-vias e logradouros beneficiados, tocando 2/3 (dois tercos) aos proprietarios e um terco (1/3) a Prefeitura e fazendo-se a distribuicao da parte que o toca aos proprietarios, segundo o disposto no artigo 299 deste código.
+**Art. 318** - O custo das obras de pavimentação, que vierem a ser executadas nos termos dos artigos anteriores, Será dividido entre a Prefeitura e os proprietarios dos terrenos marginais as vias e logradouros beneficiados, tocando 2/3 (dois tercos) aos proprietarios e um terco (1/3) a Prefeitura e fazendo-se a distribuicao da parte que o toca aos proprietarios, segundo o disposto no artigo 299 deste código.
 
 **Art. 319** - Para cálculo da contribuicao a ser cobrada de cada proprietario marginal, não se tornara distancia superior a 5 (cinco) metros entre, o meio fio e o eixo da via do logradouro, em se tratando de via carrocavel de largura superior a 15 (quinze) metros, correndo o excesso por conta da Prefeitura.
 
@@ -4506,9 +4408,7 @@ disposições Especiais Sobre as Obras de construção de Estradas.
 
 I - um sexto (1/6) cabera aos proprietarios dos terrenos marginais;
 
-II - um duodecimo (1/12) cabera aos proprietarios dos terrenos adjacentes ou não a estrada construida, mas cujas propriedades passarem mediata ou imediatamente a ser servida pela
-
-estrada e por ela beneficiada;
+II - um duodecimo (1/12) cabera aos proprietarios dos terrenos adjacentes ou não a estrada construida, mas cujas propriedades passarem mediata ou imediatamente a ser servida pela estrada e por ela beneficiada;
 
 III - o restante cabera a Prefeitura, a conta das quotas do Fundo Rodoviario, ou de outras verbas destinadas a construção de estradas.
 

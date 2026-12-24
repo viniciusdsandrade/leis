@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/5121"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1984/5121/lei03207-84.pdf"
 sha256_fonte: "ee810f9981d55719353cf81bf8caab271b2f9d1d1b632ce914414d515986d75f"
-sha256_texto: "d88712dff65f2de483052bb7415adc8860dbcd0aa0c56b446c45f7781f1167c6"
+sha256_texto: "168d78a0bc1ca0b5ef30304fa280210b9f488e86bd4aaf828b7e2333753ec463"
 baixado_em: "2026-12-22"
 ---
 
@@ -38,9 +38,7 @@ III- JOSE RODRIGUES MENEZES, o terreno situado no bairro de Dix-Sept Rosado, com
 
 IV- MARIA CANDIDA DO NASCIMENTO, o terreno situado no bairro de Dix-Sept Rosado, com os seguintes limites e dimensoes: Area 59,90m2 NORTE- Travessa dos Caicos c/ 5,75m SUL- Terreno Foreiro Municipal c/ 5,00m + 1,00m LESTE- Antonio Pinheiro da Silva c/ 10,40m OESTE- Milton Soares da Silva c/ 9,20m e Terreno Foreiro Municipal c/ 1,20m
 
-V- RAQUEL ALVES BERNARDO, o terreno situado no bairro de Dix-Sept Rosado, com os
-
-seguintes limites e dimensoes: Area 52,78m2 NORTE- Rua Severino de Paula c/ 10,15m SUL- Terreno Foreiro Municipal c/ 10,15m LESTE- Terreno Foreiro Municipal c/ 5,30m OESTE- Travessa dos Caicos c/ 5,10m
+V- RAQUEL ALVES BERNARDO, o terreno situado no bairro de Dix-Sept Rosado, com os seguintes limites e dimensoes: Area 52,78m2 NORTE- Rua Severino de Paula c/ 10,15m SUL- Terreno Foreiro Municipal c/ 10,15m LESTE- Terreno Foreiro Municipal c/ 5,30m OESTE- Travessa dos Caicos c/ 5,10m
 
 VI- JULIO JERONIMO DANTAS, o terreno situado no bairro de Dix-Sept Rosado, com os seguintes limites e dimensoes: Area 45,63m2 NORTE- Terreno Foreiro Municipal c/ 11,70m SUL- Terreno Foreiro Municipal c/ 11,70m LESTE- Terreno Foreiro Municipal c/ 3,90m OESTE- Av. Nascimento Castro c/ 3,90m
 
@@ -56,9 +54,7 @@ XI- JOSE DA PENHA SOARES, o terreno situado no bairro de Dix-Sept Rosado, com os
 
 XII- MARIA DAS DORES RODRIGUES FERNANDES, o terreno situado no bairro de Dix-Sept Rosado, com os seguintes limites e dimensoes: Area: 39,60m2 NORTE- Terreno Foreiro Municipal c/ 7,20m SUL- Travessa 13 de maio c/ 7,20m LESTE- Travessa Sao Pedro c/ 5,50m OESTE- Terreno Foreiro Municipal c/ 5,50m
 
-XIII- WALDEMAR CANDIDO DE SOUZA, o terreno situado no bairro de Dix-Sept Rosado, com
-
-os seguintes limites e dimensoes: Area: 49,35m2. NORTE- Terreno Foreiro Municipal c/ 10,50m SUL- Terreno Foreiro Municipal c/ 10,50m LESTE- Trav. dos Caicos c/ 4,70m OESTE- Terreno Foreiro Municipal c/ 4,70m
+XIII- WALDEMAR CANDIDO DE SOUZA, o terreno situado no bairro de Dix-Sept Rosado, com os seguintes limites e dimensoes: Area: 49,35m2. NORTE- Terreno Foreiro Municipal c/ 10,50m SUL- Terreno Foreiro Municipal c/ 10,50m LESTE- Trav. dos Caicos c/ 4,70m OESTE- Terreno Foreiro Municipal c/ 4,70m
 
 Art. 2º- A presente Lei entra em vigor na data de sua publicação, revogadas as disposições em contrario.
 

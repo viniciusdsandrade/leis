@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.ivaipora.pr.leg.br/norma/2978"
 fonte_texto: "https://sapl.ivaipora.pr.leg.br/media/sapl/public/normajuridica/2012/2978/emenda_a_lei_organica_municipal_no_01-2012-a.pdf"
 sha256_fonte: "c5cf3d8df5d3b57d90d6243d8a1871b8f437a563cf3d7e172a6b5548f7d6fa6f"
-sha256_texto: "971e955e55ed4f708fd09a0daa9155f4315635513222d71a528110f2d78f6485"
+sha256_texto: "f009f94918289f29940a33ab0fb8ae1c8e514188da1be9c67c2e4c65b28f0db8"
 baixado_em: "2026-10-15"
 ---
 
@@ -27,7 +27,7 @@ A Câmara Municipal de Ivaiporã, Estado do Paraná aprovou, e a Mesa Diretora p
 
 EMENDA:
 
-**Artigo 1°** - O artigo 144, "caput", da Lei Orgânica Municipal passa a ter a
+**Artigo 1°** - O artigo 144, "caput", da Lei Orgânica Municipal passa a ter a seguinte redação:
 
 "Artigo 144. O plano Diretor, aprovado por lei, é um conjunto de instrumentos jurídicos que orientam, de modo vinculado, a política de desenvolvimento e expansão urbana do Município."
 
@@ -41,13 +41,13 @@ I — Os servidores públicos responsáveis pela emissão dos pareceres técnico
 
 II — O Prefeito Municipal deverá nomear, por ato administrativo competente, os responsáveis por deferir ou indefèrir os protocolos de solicitação de desmembramento, remembramento, loteamento e alvará de construção."
 
-Artigo 3' - Fica acrescido ao artigo 144 da Lei Orgânica Municipal o seguinte
+Artigo 3' - Fica acrescido ao artigo 144 da Lei Orgânica Municipal o seguinte dispositivo:
 
 Praça dos Três Poderes - Fax: (43) 3472-3149/ Fone: (43) 3472-1644 - CEP 86.870-000. Ivaiporã - Paraná
 
 'MARA DE VEREADORES DE IVAIPORÃ ESTADO DO PARANÁ
 
-"§ 50 - É assegurada a participação das entidades comunitárias, legalmente constituídas, e dos conselhos municipais pertinentes, na definição e alteração do plano diretor, das diretrizes gerais de ocupação do solo, bem como na elaboração e implementação dos planos, programas e projetos que lhes sejam concernentes." Artigo 4° - Fica acrescido ao artigo 144 da Lei Orgânica Municipal o seguinte
+"§ 50 - É assegurada a participação das entidades comunitárias, legalmente constituídas, e dos conselhos municipais pertinentes, na definição e alteração do plano diretor, das diretrizes gerais de ocupação do solo, bem como na elaboração e implementação dos planos, programas e projetos que lhes sejam concernentes." Artigo 4° - Fica acrescido ao artigo 144 da Lei Orgânica Municipal o seguinte dispositivo:
 
 "§ 6° - O Conselho Municipal do Plano Diretor é um órgão especial autônomo, responsável pelo acompanhamento permanente da implementação das normas estabelecidas pelo Plano Diretor, criado por lei, vinculado administrativamente ao Poder Executivo, com funções consultivas e deliberativas em matérias de natureza urbanística e de política urbana."
 
@@ -57,13 +57,13 @@ II - Caberá ao regimento interno do Conselho Municipal do Plano Diretor discipl
 
 III — O Poder executivo proverá as condições estruturais para o exercício das atividades do Conselho, inclusive com o fornecimento de material, publicações, servidores e recursos financeiros, de acordo com o requisitado, e nos limites reservados nas Leis Orçamentárias.
 
-**Artigo 5°** - Fica acrescido ao artigo 144 da Lei Orgânica Municipal o seguinte
+**Artigo 5°** - Fica acrescido ao artigo 144 da Lei Orgânica Municipal o seguinte dispositivo:
 
-"§ 7°- As deliberações do Conselho do Plano Diretor deverão ser lavradas em ata e publicadas no diário oficial do município, em forma de resolução. Artigo 6° - O inciso VII do artigo 38, da Lei Orgânica Municipal passa a ter a
+"§ 7°- As deliberações do Conselho do Plano Diretor deverão ser lavradas em ata e publicadas no diário oficial do município, em forma de resolução. Artigo 6° - O inciso VII do artigo 38, da Lei Orgânica Municipal passa a ter a seguinte redação:
 
-"VII- elaborar o seu Plano Diretor;" Artigo 7° - O inciso X do artigo 61 da Lei Orgânica Municipal passa a ter a
+"VII- elaborar o seu Plano Diretor;" Artigo 7° - O inciso X do artigo 61 da Lei Orgânica Municipal passa a ter a seguinte redação:
 
-"X- aprovar o Plano Diretor;" Artigo 8° - O inciso III do artigo 70 da Lei Orgânica Municipal passa a ter a
+"X- aprovar o Plano Diretor;" Artigo 8° - O inciso III do artigo 70 da Lei Orgânica Municipal passa a ter a seguinte redação:
 
 Praça dos Três Poderes - Fax: (43) 3472-3149/ Fone: (43) 3472-1644 - CEP 86.870-000 - Ivaiporã - Paraná
 
@@ -75,11 +75,11 @@ CÂMARA DE VEREADORES DE IVAIPORÃ ESTADO DO PARANÁ
 
 "g) medidas executórias do Plano Diretor;"
 
-**Artigo 10** - O "capuz" do artigo 147 da Lei Orgânica Municipal passa a ter a
+**Artigo 10** - O "capuz" do artigo 147 da Lei Orgânica Municipal passa a ter a seguinte redação:
 
 "Art. 147 — O Poder Público Municipal poderá realizar desapropriação, por interesse social, de área ou imóvel urbano que se destine à moradia popular ou outro fim constante no Plano Diretor."
 
-**Artigo 11** - O inciso IV do artigo 153, da Lei Orgânica Municipal passa a ter a
+**Artigo 11** - O inciso IV do artigo 153, da Lei Orgânica Municipal passa a ter a seguinte redação:
 
 "IV— oitiva do Conselho do Plano Diretor;"
 
@@ -90,4 +90,3 @@ Gabinete da Presidência da Câmara Municipal de Ivaiporã, Estado do Paraná, a
 Edivaldo parecido Montanheri Mario Hort Presidente 1° Secretário
 
 .1111111MMUNION.1~9.Megs Praça dos Três Poderes - Fax: (43) 3472-3149/ Fone: (43) 3472-1644 - CEP 86.870-000 - Ivaiporã - Paraná -----
-

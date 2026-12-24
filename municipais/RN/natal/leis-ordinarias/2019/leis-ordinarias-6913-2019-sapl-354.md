@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/354"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2019/354/lei_n_6913_de_2019.pdf"
 sha256_fonte: "672200577c9c742eceffb704f09cb6d52016c349431974bb4e9a1ba0cb2ff939"
-sha256_texto: "c02b3fb8d6e036a9ead34dca8ffbd590effd512453cbc8d52b37985eab2f17e7"
+sha256_texto: "3c08e1b45b545dbaa29bcef2121a9216338b66e1c1fff361fc125b7d7e7c357d"
 baixado_em: "2026-12-22"
 ---
 
@@ -52,9 +52,7 @@ VII - CERTIFICADO ANUAL DE CREDENCIAMENTO DAS EMPRESAS - CAC: resultado final da
 
 VIII - SECRETARIA MUNICIPAL DE MOBILIDADE URBANA - STTU: órgão gestor do município responsável pelo gerenciamento, normatização, controle e fiscalização.
 
-IX - TRANSPORTE REMUNERADO PRIVADO INDIVIDUAL DE PASSAGEIROS: trata-se de um serviço remunerado de transporte de passageiros, de natureza privada, não aberto ao público, para a realização de viagens individualizadas ou compartilhadas,
-
-solicitadas, exclusivamente, por usuários previamente cadastrados em aplicativos ou outras plataformas de comunicação em rede.
+IX - TRANSPORTE REMUNERADO PRIVADO INDIVIDUAL DE PASSAGEIROS: trata-se de um serviço remunerado de transporte de passageiros, de natureza privada, não aberto ao público, para a realização de viagens individualizadas ou compartilhadas, solicitadas, exclusivamente, por usuários previamente cadastrados em aplicativos ou outras plataformas de comunicação em rede.
 
 X – CERTIFICADO DE CONDUTOR – CC: A título personalíssimo e precário concedido ao condutor, após preenchidos os requisitos previstos nesta Lei para a execução do serviço com validade de 12 (doze) meses, após esse período, este deverá ser renovado na STTU. É facultado aos taxistas suas inscrições nos aplicativos cadastrados em Natal/RN.
 

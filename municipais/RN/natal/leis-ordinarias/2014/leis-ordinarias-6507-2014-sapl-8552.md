@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/8552"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2014/8552/lei06507-14.pdf"
 sha256_fonte: "201782839b2156a057e8ca756b7834ca1f97f132dac3aac657455e7b6193cd8f"
-sha256_texto: "1fc146303aecf649da3707a234a2ce71dfb8d0e03a3992ca8eacd0c4da9e6b06"
+sha256_texto: "079ef6057f697850e1bc42b883b9634e49c11bcf8424a38d7e7bcdb84f5f9063"
 baixado_em: "2026-12-22"
 ---
 
@@ -42,9 +42,7 @@ O PREFEITO MUNICIPAL DE NATAL; Faço saber que a Câmara Municipal aprovou e eu 
 
 **Art. 7º** - A Prefeitura do Natal fica autorizada a firmar parcerias com entidades desportivas e iniciativa privada para a realização da Paraolimpíada Municipal.
 
-**Art. 8º** - Após a publicação desta Lei, o Executivo terá o prazo de 90 dias para regulamentar,
-
-implementar e disponibilizar os benefícios constantes desta Lei.
+**Art. 8º** - Após a publicação desta Lei, o Executivo terá o prazo de 90 dias para regulamentar, implementar e disponibilizar os benefícios constantes desta Lei.
 
 **Art. 9º** - As despesas decorrentes da execução desta Lei correrão por conta de dotações orçamentárias próprias, suplementadas se necessário.
 

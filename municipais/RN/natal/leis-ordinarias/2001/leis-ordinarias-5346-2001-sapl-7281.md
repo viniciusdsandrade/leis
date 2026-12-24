@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/7281"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2001/7281/lei05346-01.pdf"
 sha256_fonte: "4c3f6c31a0af90b6dd14f4cd7f94541f8f1c0bec8ae3d3c9e4bfc96177a680f4"
-sha256_texto: "f6717c49f4a146e2ada7472ebec34c18d521a9f2fad82e99325bfff8358eebcf"
+sha256_texto: "6d02ddf95ba3863c967c7aaa5b1c0dacc745e8efcaeb39a1a9dbd53960f508e5"
 baixado_em: "2026-12-22"
 ---
 
@@ -104,9 +104,7 @@ IX- Orientar e assessorar, se para tanto for autorizada, o processo de contrata�
 
 X - assessorar e fiscalizar cisões, fusões e incorporações de entidades reguladas, bem como transferências de concessões e subconcessões de serviços;
 
-XI - estimular a melhoria da qualidade, produtividade, preservação e conservação dos recursos naturais e
-
-do meio ambiente, e cooperar com os órgãos de vigilância sanitária;
+XI - estimular a melhoria da qualidade, produtividade, preservação e conservação dos recursos naturais e do meio ambiente, e cooperar com os órgãos de vigilância sanitária;
 
 XII - atuar como órgão consultivo na interpretação e esclarecimento de leis, regulamentos e cláusulas contratuais e conveniais inerentes ao serviço;
 
@@ -132,9 +130,7 @@ XVIII - estimular a formação de associações de usuários, bem como apoiá-la
 
 **§ 5º** - Os critérios a serem observados para a partilha de ganhos de produtividade na execução dos serviços serão fixados quando da definição das tarifas ou da avaliação do equilíbrio econômico-financeiro dos contratos de concessão, ou dos convênios.
 
-**Art. 8º.** Das decisões finais da ARSBAN caberá recurso ao Conselho Municipal de Saneamento Básico, o qual, para reformá-las, decidirá por maioria absoluta de seus membros, e, para mantê-las, por maioria
-
-simples dos presentes, observado o regulamento desta lei.
+**Art. 8º.** Das decisões finais da ARSBAN caberá recurso ao Conselho Municipal de Saneamento Básico, o qual, para reformá-las, decidirá por maioria absoluta de seus membros, e, para mantê-las, por maioria simples dos presentes, observado o regulamento desta lei.
 
 **Art. 9o.** Para o exercício do poder regulador, a ARSBAN deverá ter acesso aos dados relativos à administração, contabilidade, recursos técnicos, econômicos e financeiros da prestadora do serviço regulado.
 

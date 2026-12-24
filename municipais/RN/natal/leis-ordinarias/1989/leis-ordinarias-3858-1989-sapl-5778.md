@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/5778"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1989/5778/lei03858-89.pdf"
 sha256_fonte: "b1e5d07e2c6eea49255a05b394b45ddfd9d4f769623c4100c6cfa31ad01b4420"
-sha256_texto: "286269cf76567d8c422a89996e83e3a29c36c376831e332a968f57690634bc4d"
+sha256_texto: "0d7bcd30a0c4f150639b8be26607b9da88053e4d15e6eccaee29cde04b33b589"
 baixado_em: "2026-12-22"
 ---
 
@@ -42,9 +42,7 @@ Art. 5º- No prazo de 30 (trinta) dias da promulgação desta Lei, a Superintend
 
 Parágrafo Único- A retirada será feita as custas da STU.
 
-Art. 6º- A implantação de obstáculos em desacordo com as disposições desta Lei, sujeitara o infrator a multa de valor mínimo de 50 (cinquenta) e máximo de 300 (trezentos) Bônus do Tesouro Nacional Fiscal, que será
-
-dobrada em cada caso de reincidência sem prejuízo da retirada, a suas custas, dos obstáculos.
+Art. 6º- A implantação de obstáculos em desacordo com as disposições desta Lei, sujeitara o infrator a multa de valor mínimo de 50 (cinquenta) e máximo de 300 (trezentos) Bônus do Tesouro Nacional Fiscal, que será dobrada em cada caso de reincidência sem prejuízo da retirada, a suas custas, dos obstáculos.
 
 Art. 7º- Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 

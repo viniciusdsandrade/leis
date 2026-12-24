@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/3627"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1969/3627/lei01853-69.pdf"
 sha256_fonte: "fc71b7cc8efd4fca88437d0fd567f3b4ed07e3f5a2aef2deb95f68b625141274"
-sha256_texto: "714ed9cc4c9e7627e8a607cd4df5b1e5c3e21961e48e5410fa3ad82e80d71afa"
+sha256_texto: "0804f53489565d37b1c6dc0054c37fa3eb70b90c1d74861d37e2c892a49f0d47"
 baixado_em: "2026-12-22"
 ---
 
@@ -40,9 +40,7 @@ Art. 5o- As nomeações para cargos em comissao, ora criados, sao feitas pelo Sr
 
 Art. 6o- O cargo de Datilografo Será preenchido pelo aproveitamento do funcionário de igual categoria e nível, do Quadro de Pessoal efetivo do município.
 
-Art. 7o- A despesa decorrente da presente Lei correrá por conta das verbas
-
-transferidas a Secretaria de Turismo e Certames, em face da extincao do Departamento de Turismo e Certames, na forma do disposto nos arts. 5o. e 6o. da lei no. 1.789, de31 de dezembro de 1968.
+Art. 7o- A despesa decorrente da presente Lei correrá por conta das verbas transferidas a Secretaria de Turismo e Certames, em face da extincao do Departamento de Turismo e Certames, na forma do disposto nos arts. 5o. e 6o. da lei no. 1.789, de31 de dezembro de 1968.
 
 Art. 9o- Esta lei entra em vigor na data de sua Públicaação, revogadas as disposições em contrário.
 

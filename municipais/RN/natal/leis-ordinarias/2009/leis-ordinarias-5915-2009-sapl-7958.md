@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/7958"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2009/7958/lei05915-09.pdf"
 sha256_fonte: "5e8b6e70405705f1ec356782921f2ff97bfa59d771e951410380e38dacfcc534"
-sha256_texto: "ceaa8c3b409002959b04faf4ae7afd885edc14870247749c22cd443c8421f013"
+sha256_texto: "87e96376da50315177f9b26ddd07682b932a5c8cb461b983ceb484152229b1b3"
 baixado_em: "2026-12-22"
 ---
 
@@ -60,9 +60,7 @@ Parágrafo Único - Ficam excluídas da participação no Programa "NATAL MAIS V
 
 **Art. 4º** - Para a participação no Programa será necessária a assinatura do Termo de Parceria entre a entidade que vai assumir a adoção e o Poder Público Municipal, entendendo-se por Termo de Parceria o documento do qual constam às competências das partes, estabelecidas nos artigos 7º e 8º desta Lei.
 
-**Art. 5º** - Para dar início ao processo de adoção com vistas à assinatura do Termo de Parceria, referido e definido no
-
-artigo anterior, as entidades, pessoas jurídicas ou cidadãos interessados em adotar determinada área verde, objeto desta Lei, devem dar entrada com a proposta de adoção, apresentando a carta de intenção e, ainda, anexando o necessário projeto a ser desenvolvido.
+**Art. 5º** - Para dar início ao processo de adoção com vistas à assinatura do Termo de Parceria, referido e definido no artigo anterior, as entidades, pessoas jurídicas ou cidadãos interessados em adotar determinada área verde, objeto desta Lei, devem dar entrada com a proposta de adoção, apresentando a carta de intenção e, ainda, anexando o necessário projeto a ser desenvolvido.
 
 **Art. 6º** - A adoção de uma área verde, pode se destinar a:
 

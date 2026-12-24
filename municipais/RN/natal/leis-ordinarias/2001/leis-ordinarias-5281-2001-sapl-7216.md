@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/7216"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2001/7216/lei05281-01.pdf"
 sha256_fonte: "46b45e0187331c13aad08af825a981b8be3241b5f7f1b6fa2d63461e5f43b696"
-sha256_texto: "efb49494b6cac8b4b59ab6fbccffb563ef07bb659705bbf56a4f7bf7dca493d4"
+sha256_texto: "1c959f915af67ec8e9659fa67b99ef12f4b2741f323a9cbea29d9566f263edc7"
 baixado_em: "2026-12-22"
 ---
 
@@ -52,9 +52,7 @@ Parágrafo Único - Poderá zelar pelo efetivo exercício dos direitos de que tr
 
 **§ 3º** - O término da internação involuntária dar-se-á por solicitação escrita do familiar ou responsável legal, ou quando estabelecido pelo especialista responsável pelo tratamento.
 
-**Art. 4º** - A assistência ao usuário dos serviços de saúde mental será orientada no sentido de
-
-uma redução progressiva da utilização de leitos psiquiátricos em clínicas e hospitais especializados, mediante o redirecionamento de recursos, para concomitante desenvolvimento de outras modalidades médico-assistenciais, garantindo-se os princípios de integralidade, descentralização e participação comunitária.
+**Art. 4º** - A assistência ao usuário dos serviços de saúde mental será orientada no sentido de uma redução progressiva da utilização de leitos psiquiátricos em clínicas e hospitais especializados, mediante o redirecionamento de recursos, para concomitante desenvolvimento de outras modalidades médico-assistenciais, garantindo-se os princípios de integralidade, descentralização e participação comunitária.
 
 **§ 1º** - Para efeito do disposto neste artigo, são consideradas modalidades médico-assistenciais, entre outras:
 

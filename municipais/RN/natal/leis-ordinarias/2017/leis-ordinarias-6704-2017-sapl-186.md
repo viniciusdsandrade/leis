@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/186"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2017/186/lei_no_6704.17.pdf"
 sha256_fonte: "82e4f41979c9d019e32eec7450748ff7bcffa91aeab754504f7d867ed2e4f7c0"
-sha256_texto: "28eb4edd69cd1ab141dbaf3a3a883bff8ff0bd044e4979c74a8067b2885fc041"
+sha256_texto: "37a087b13848b4f5cf566a169c5edf8f2c165a6cedab28e11e538119d11d3464"
 baixado_em: "2026-12-22"
 numero_no_cadastro: "6758"
 observacao_numero: "Número da epígrafe e do nome do arquivo no SAPL; a ficha traz 6758. A Lei 6.758 é de 2018, e a 6.704 cabe na sequência (6.703, também de 01/08/2017, e 6.705, de 16/08/2017)."
@@ -56,9 +56,7 @@ a) Projeto: quando concorre para a expansão ou o aperfeiçoamento da ação do 
 
 b) Atividade: quando se realiza de modo contínuo e permanente.
 
-V - Indicador: instrumento que permite aferir o desempenho do Plano Plurianual no âmbito de cada programa, o que gera subsídios para o seu monitoramento e a sua
-
-avaliação a partir da observação do comportamento de uma determinada realidade ao longo do período do Plano.
+V - Indicador: instrumento que permite aferir o desempenho do Plano Plurianual no âmbito de cada programa, o que gera subsídios para o seu monitoramento e a sua avaliação a partir da observação do comportamento de uma determinada realidade ao longo do período do Plano.
 
 **Art. 5º** - Os valores financeiros estabelecidos para as Ações constantes do Plano Plurianual são estimativos, não se constituindo em limites à programação das despesas expressas nas leis orçamentárias e seus respectivos créditos adicionais.
 
@@ -100,9 +98,7 @@ III - alteração do título, do produto e da unidade de medida das ações;
 
 I - alterar o órgão responsável pelas ações;
 
-II - adequar a meta da ação para compatibilizá-la com alteração no seu valor, produto, ou
-
-unidade de medida, efetivadas pelas leis orçamentárias anuais e seus créditos adicionais ou por leis que alterem o Plano Plurianual.
+II - adequar a meta da ação para compatibilizá-la com alteração no seu valor, produto, ou unidade de medida, efetivadas pelas leis orçamentárias anuais e seus créditos adicionais ou por leis que alterem o Plano Plurianual.
 
 #### CAPÍTULO III DO MONITORAMENTO E DA AVALIAÇÃO
 

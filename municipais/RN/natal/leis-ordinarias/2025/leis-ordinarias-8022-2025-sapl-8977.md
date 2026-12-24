@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/8977"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2025/8977/lei_no_8.022_2025.pdf"
 sha256_fonte: "e2a519dc83cb0c5920c6faf65aeca78c9d2a67784f00ee9a689deb885ed1e700"
-sha256_texto: "c4d020e5f4f578a194bc890e9d29dc5a93316bf2e34d219083cd6f4f45a78e34"
+sha256_texto: "aef9b837bd52346d16f401888962e0e93eec45c77160a5e56dd2c403bf480b33"
 baixado_em: "2026-12-22"
 ---
 
@@ -64,9 +64,7 @@ II – à comprovação das adequações do RPPS-NATAL à Emenda Constitucional 
 
 **Parágrafo único.** A suspensão de que trata o caput implica a impossibilidade de renegociação das respectivas dívidas até ulterior cumprimento das condições a que ele se refere.
 
-**Art. 10.** Os acordos de parcelamento ou reparcelamento de que trata esta Lei ficarão suspensos no caso de inadimplência no pagamento das prestações devidas
-
-por 3 (três) meses consecutivos ou por seis meses alternados ou, ainda, na hipótese de ocorrer o descumprimento do Programa de Regularidade Previdenciária.
+**Art. 10.** Os acordos de parcelamento ou reparcelamento de que trata esta Lei ficarão suspensos no caso de inadimplência no pagamento das prestações devidas por 3 (três) meses consecutivos ou por seis meses alternados ou, ainda, na hipótese de ocorrer o descumprimento do Programa de Regularidade Previdenciária.
 
 **Parágrafo único.** Na hipótese de inadimplência de que trata o caput, ficam mantidos a obrigatoriedade de adimplemento das prestações em atraso e o vencimento das parcelas vincendas, sem prejuízo de sanções e penalidades a que estejam sujeitos os responsáveis.
 

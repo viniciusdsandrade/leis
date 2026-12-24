@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/8360"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2011/8360/lei06325-11.pdf"
 sha256_fonte: "5f3ac479723491129c4d07903575d53bc30794e5d2d980a16d581713ea387892"
-sha256_texto: "609b0e3e1981cf31d50d86e6406e0d711a0bf7e0464957f4fa8336ef777e930a"
+sha256_texto: "9596e2fa68a40e9a25118324791f6ecfb70f6c1b2b08dba7156be12a6ceb30e4"
 baixado_em: "2026-12-22"
 ---
 
@@ -50,9 +50,7 @@ III - fixar critérios e procedimentos que visam a disciplinar, administrar e de
 
 **Art. 3º** - Para efeito deste Plano, adotam-se as seguintes definições:
 
-I - Cargo Público: é o conjunto de atribuições, deveres e responsabilidades cometidas ou cometíveis a um servidor público, criado por Lei, de natureza permanente, denominação própria e número certo, bem
-
-como de provimento efetivo ou em comissão e pago pelo erário.
+I - Cargo Público: é o conjunto de atribuições, deveres e responsabilidades cometidas ou cometíveis a um servidor público, criado por Lei, de natureza permanente, denominação própria e número certo, bem como de provimento efetivo ou em comissão e pago pelo erário.
 
 II - Referência: é a indicação do padrão financeiro integrante da faixa de vencimentos atribuído ao servidor;
 
@@ -92,9 +90,7 @@ CAPITULO V DO INGRESSO NA CARREIRA
 
 Parágrafo Único - O ingresso dar-se-á na primeira Referência Remuneratória, do grupo ocupacional previsto para o respectivo cargo, conforme determinado na Tabela de Enquadramento por Referência Salarial, definida no Anexo III desta Lei.
 
-**Art. 8º** - Nos termos da legislação em vigor, para o servidor adquirir estabilidade no serviço público
-
-deverá cumprir estágio probatório de três (03) anos.
+**Art. 8º** - Nos termos da legislação em vigor, para o servidor adquirir estabilidade no serviço público deverá cumprir estágio probatório de três (03) anos.
 
 CAPITULO VI DO ENQUADRAMENTO
 
@@ -272,9 +268,7 @@ Parágrafo Único - A menor remuneração atribuída aos cargos de carreira não
 
 ##### SEÇÃO I DAS GRATIFICAÇÕES E DOS ADICIONAIS
 
-**Art. 35** - Além do vencimento e das vantagens previstas nesta lei, os servidores poderão fazer jus às
-
-seguintes gratificações e adicionais:
+**Art. 35** - Além do vencimento e das vantagens previstas nesta lei, os servidores poderão fazer jus às seguintes gratificações e adicionais:
 
 I - gratificação pelo exercício de função;
 

@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/3022"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1963/3022/lei01376-63.pdf"
 sha256_fonte: "88c8fe64f091a73edcd1c21868d49154bed16e4bd83036d3317a0bab52bb6e6e"
-sha256_texto: "ef4c680aac8d2ac8e99421aae7318784fbbe3bc3c06528a39069c512688ebcf9"
+sha256_texto: "770756ea9bc0d1fb748b91d4bdc7c9d7670cc698c9201c8ab729de74aa489209"
 baixado_em: "2026-12-22"
 data_no_cadastro: "1963-12-15"
 observacao_data: "Data do fecho do Prefeito no texto integral; a ficha do SAPL traz a da publicação."
@@ -35,9 +35,7 @@ O PREFEITO MUNICIPAL DO NATAL, faço saber que a câmara Municipal aprovou e eu 
 
 I - Aos funcionários ativos fica concedido um aumento de acordo com a tabela abaixo discriminada: letra C passara a Cr$.................. 20.000,00 " D " " " .................. 20.500,00 " E " " " .................. 21.000,00 " H " " " .................. 21.500,00 " I " " " .................. 22.000,00 " J " " " .................. 22.500,00 " K " " " .................. 23.000,00 " L " " " .................. 23.500,00 " M " " " .................. 24.000,00 " P " " " .................. 24.500,00 " Q " " " .................. 25.000,00 " R " " " .................. 25.500,00 " S " " " .................. 26.000,00 " T " " " .................. 26.500,00 " X " " " .................. 28.500,00 " Z " " " .................. 34.200,00 Vencimentos de Cr$ 21.000,00 passarao a Cr$....... 37.200,00 " de Cr$ 25.500,00 " a Cr$....... 50.000,00 " de Cr$ 42.000,00 " a Cr$....... 75.100,00
 
-II - Aos funcionários inativos, extranumerarios, mensalistas e aos em
-
-disponibilidade, Será concedido um aumento na tabela constante do inciso I do presente artigo.
+II - Aos funcionários inativos, extranumerarios, mensalistas e aos em disponibilidade, Será concedido um aumento na tabela constante do inciso I do presente artigo.
 
 III - Aos pensionistas de Monte Pio e beneficiarios de pensões Especiais, fica concedido um aumento obedecido o seguinte critério:
 

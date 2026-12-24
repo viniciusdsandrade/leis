@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/882"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2021/882/pl_382.21-convertido.pdf"
 sha256_fonte: "02ae7ee7633ea7078d51caac4bc1344baf0acd158f457ec2a70475d00670acf2"
-sha256_texto: "8fb85071a2a3f94c40272c466aaa0d4a1560f5b6da2b622d09da31b88b0db745"
+sha256_texto: "30d25ba4cf9bffe032b5140c2892b128828433a92c23e474bc917f97e8232cf4"
 baixado_em: "2026-12-22"
 ---
 
@@ -746,9 +746,7 @@ VII –Prazo para apresentação de defesa não inferior a 30 (trinta) dias.
 
 **Parágrafo único.** Considerando o caso concreto, o auto de infração pode conter mais de uma infração.
 
-**Art. 71** No caso de aplicação das medidas de apreensão, remoção e destruição ou inutilização de produto, o auto de infração deverá constar, ainda, a
-
-natureza, quantidade, nome e/ou marca, procedência, local onde o produto ficará depositado e o seu fiel depositário.
+**Art. 71** No caso de aplicação das medidas de apreensão, remoção e destruição ou inutilização de produto, o auto de infração deverá constar, ainda, a natureza, quantidade, nome e/ou marca, procedência, local onde o produto ficará depositado e o seu fiel depositário.
 
 **Art. 72** As omissões ou incorreções na lavratura do auto de infração não acarretarão nulidade do mesmo quando do processo constarem os elementos necessários à determinação da infração e do infrator.
 
@@ -770,9 +768,7 @@ II – Por edital, se estiver em lugar incerto ou não sabido.
 
 §2ºCabe à autoridade de que trata o parágrafo anterior fazer, sendo o caso, a designação de especialistas, pessoas físicas ou jurídicas, para a realização de provas técnicas, sendo facultado ao autuado indicar assistentes.
 
-**Art. 76** Apresentada ou não a defesa ou impugnação, o auto de infração será julgado por comissão a ser formada, essencialmente, pelo chefe ou diretor ao qual a fiscalização for vinculada, devendo este nomear servidores efetivos e/ou
-
-comissionados para compor a mesma, e formalizá-la por meio de publicação no Diário Oficial do Município.
+**Art. 76** Apresentada ou não a defesa ou impugnação, o auto de infração será julgado por comissão a ser formada, essencialmente, pelo chefe ou diretor ao qual a fiscalização for vinculada, devendo este nomear servidores efetivos e/ou comissionados para compor a mesma, e formalizá-la por meio de publicação no Diário Oficial do Município.
 
 **Parágrafo único.** Nenhuma penalidade de remoção, desinstalação, demolição, revogação de outorga será aplicado ao infrator sem a devida emissão de parecer jurídico do órgão e ciência do gestor responsável pela pasta, podendo a comissão julgadora responder Processo Administrativo pelo descumprimento desses requisitos.
 

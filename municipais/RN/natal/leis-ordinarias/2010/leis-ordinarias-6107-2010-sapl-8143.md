@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/8143"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2010/8143/lei06107-10.pdf"
 sha256_fonte: "8ba2d2fda60ba093c9f91b65f48bbab1264a8f79a9eedcdfb086cfde5bafbd30"
-sha256_texto: "c537213e5201ffb81eb71ac5e0ff382a48b58a7d02bc049d08f3fb2055255898"
+sha256_texto: "1fafb3945a617638a7209f1ec8aa092c94215746ca7bb4cb4871970b61db42d0"
 baixado_em: "2026-12-22"
 ---
 
@@ -48,9 +48,7 @@ b) no caso das licenças, na forma prevista no artigo 94 e dos afastamentos prev
 
 **§ 2º** Havendo a necessidade de contratação, na forma prevista no inciso III deste artigo, a Administração Municipal, providenciará o procedimento de Concurso Público, no prazo máximo de 01 (um) ano.
 
-**Art. 3º** - O recrutamento do pessoal a ser contratado, será feito por meio de processo seletivo simplificado, mediante edital de chamamento público, sujeito à ampla divulgação, a ser regulamentado
-
-por decreto do Chefe do Executivo Municipal, que declarará a necessidade e o interesse público, para a execução dos referidos programas, com a caracterização da temporariedade do serviço, o emprego ou a função a ser exercida, os salários, o local de trabalho, a carga horária semanal e a estimativa de custos da contratação, a origem e a disponibilidade dos recursos financeiros e orçamentários necessários às contratações, com a descrição dos cargos, remuneração, carga horária e titulação mínima.
+**Art. 3º** - O recrutamento do pessoal a ser contratado, será feito por meio de processo seletivo simplificado, mediante edital de chamamento público, sujeito à ampla divulgação, a ser regulamentado por decreto do Chefe do Executivo Municipal, que declarará a necessidade e o interesse público, para a execução dos referidos programas, com a caracterização da temporariedade do serviço, o emprego ou a função a ser exercida, os salários, o local de trabalho, a carga horária semanal e a estimativa de custos da contratação, a origem e a disponibilidade dos recursos financeiros e orçamentários necessários às contratações, com a descrição dos cargos, remuneração, carga horária e titulação mínima.
 
 **§ 1º** - A contratação para atender às necessidades decorrentes de assistência a situações de calamidade pública prescindirá de processo seletivo.
 
@@ -86,9 +84,7 @@ II - ser nomeado ou designado, ainda que a título precário ou em substituiçã
 
 III - receber, em sua remuneração, valores relativos às progressões, vantagens ou adicionais previstos nas Leis Municipais que instituíram o Plano de Carreiras, Cargos e Vencimentos dos Servidores Públicos Municipais.
 
-**Art. 9º** - As infrações disciplinares atribuídas ao pessoal contratado nos termos desta Lei, serão conforme
-
-dispuser o Estatuto dos Servidores Públicos Municipais.
+**Art. 9º** - As infrações disciplinares atribuídas ao pessoal contratado nos termos desta Lei, serão conforme dispuser o Estatuto dos Servidores Públicos Municipais.
 
 **Parágrafo único** - É motivo de rescisão da contratação, nos termos desta Lei, a ausência ao serviço por mais de 03(três) dias úteis, consecutivos, sem motivo justificado.
 

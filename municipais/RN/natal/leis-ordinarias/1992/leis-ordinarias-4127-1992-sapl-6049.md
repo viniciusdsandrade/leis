@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/6049"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1992/6049/lei04127-92.pdf"
 sha256_fonte: "cd2696a17959053018e305dc25df6c1781d65c40ab841840a4050e0ff94bb0dc"
-sha256_texto: "4a799331cf19f277ffe3398cca5326d09f243b1057fc1332812e4bdfd50ac4c7"
+sha256_texto: "cd29538ff78b7c6aaff51c119a07ac51fad7f3150c6fddfa60d40d500903e7bc"
 baixado_em: "2026-12-22"
 ---
 
@@ -52,9 +52,7 @@ b) Cargos de Carreira.
 
 **§ 1º** - Os cargos de direção, de provimento em comissão, correspondentes ao exercício das funções de assessoramento direto ao Secretário Municipal de Saúde, serão de recrutamento amplo e de livre provimento, com observação aos requisitos e formação profissional exigidos para o cargo.
 
-**§ 2º** - Os cargos comissionados correspondente atualmente ao exercício das funções técnicas e administrativas, serão de recrutamento restrito, devendo o acesso ser exclusivamente de serviços
-
-pertencentes às respectivas carreiras do Sistema Único de Saúde e, com observância as requsitos e formação profissional exigidos para o cargo a ser regulamento.
+**§ 2º** - Os cargos comissionados correspondente atualmente ao exercício das funções técnicas e administrativas, serão de recrutamento restrito, devendo o acesso ser exclusivamente de serviços pertencentes às respectivas carreiras do Sistema Único de Saúde e, com observância as requsitos e formação profissional exigidos para o cargo a ser regulamento.
 
 **§3º** - Os cargos de carreira de que trata este artigo, representam a força de trabalho em exercício nos diversos níveis da Secretaria Municipal de Saúde.
 

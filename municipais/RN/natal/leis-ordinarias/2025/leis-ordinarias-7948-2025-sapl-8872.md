@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/8872"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2025/8872/lei_no_7.948_2025.pdf"
 sha256_fonte: "9002914041cc62ef8b273885e05d14f8071f1c5d340ddb97bbc12ec86a858efd"
-sha256_texto: "c6134498041265049bbd7548fc3221f0040659571c2de7dea53901429b61321f"
+sha256_texto: "843a93e3ec7847d5249ced99509679d905e6411b35bfefb4b86631bf7083fea9"
 baixado_em: "2026-12-22"
 ---
 
@@ -176,9 +176,7 @@ VII – capacitação de servidores públicos e prestadores de serviços de cuid
 
 VIII – aprimoramento da coleta de dados sobre o trabalho de cuidado.
 
-**§ 3º** O Plano Municipal de Cuidados deverá garantir ações específicas para mulheres em comunidades rurais e quilombolas, promovendo o acesso a serviços de apoio e descentralização do trabalho de cuidado, priorizando estratégias que incorporem práticas sustentáveis, o uso de tecnologias sociais e soluções
-
-comunitárias que ampliem a autonomia das mulheres e fortaleçam a organização coletiva do cuidado, respeitando a diversidade dos territórios e modos de vida.
+**§ 3º** O Plano Municipal de Cuidados deverá garantir ações específicas para mulheres em comunidades rurais e quilombolas, promovendo o acesso a serviços de apoio e descentralização do trabalho de cuidado, priorizando estratégias que incorporem práticas sustentáveis, o uso de tecnologias sociais e soluções comunitárias que ampliem a autonomia das mulheres e fortaleçam a organização coletiva do cuidado, respeitando a diversidade dos territórios e modos de vida.
 
 #### CAPÍTULO VIII DAS DISPOSIÇÕES FINAIS
 

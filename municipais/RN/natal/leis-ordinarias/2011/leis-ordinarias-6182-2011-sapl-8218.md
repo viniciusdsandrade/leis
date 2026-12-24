@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/8218"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2011/8218/lei_6.182.pdf"
 sha256_fonte: "771c20f4a617c9ba1a7dee4ef6405ee64ed665200f7844149db53093abb58b86"
-sha256_texto: "c740169a4f4e66e9873f6a86585df30f5592b3dd9d953329df52c6008d6cac39"
+sha256_texto: "f51a7e7c21be4bfe521294fa2a9b0947b8987785908d7ed89fe97b2afec80494"
 baixado_em: "2026-12-22"
 data_no_cadastro: "2011-11-13"
 observacao_data: "Data do fecho no texto integral, que cabe na sequência das leis vizinhas; a ficha do SAPL traz 13/11/2011."
@@ -81,9 +81,7 @@ I – o prazo de vigência compatível com a amortização dos investimentos rea
 
 II – as penalidades aplicáveis à Administração Pública e ao parceiro privado em caso de inadimplemento contratual, fixadas sempre de forma proporcional à gravidade da falta cometida, e às obrigações assumidas;
 
-III – a repartição de riscos entre as partes, inclusive os referentes a caso fortuito,
-
-força maior, fato do príncipe e área econômica extraordinária;
+III – a repartição de riscos entre as partes, inclusive os referentes a caso fortuito, força maior, fato do príncipe e área econômica extraordinária;
 
 IV – as formas de remuneração e de atualização dos valores contratuais;
 
@@ -113,9 +111,7 @@ III – a legitimidade dos financiadores do projeto para receber indenizações 
 
 **Art. 6º** A concorrência para contratação de parcerias público-privadas obedecerá ao procedimento previsto na legislação vigente sobre licitações e contratos administrativos e também ao seguinte:
 
-I – o julgamento poderá ser precedido de etapa de qualificação de propostas técnicas, desclassificando-se os licitantes que não alcançarem a pontuação mínima,
-
-os quais não participarão das etapas seguintes;
+I – o julgamento poderá ser precedido de etapa de qualificação de propostas técnicas, desclassificando-se os licitantes que não alcançarem a pontuação mínima, os quais não participarão das etapas seguintes;
 
 II – o julgamento poderá adotar como critérios, além dos previstos nos incisos I e V do art. 15 da Lei Federal nº 8.987, de 13 de fevereiro de 1995, os seguintes:
 
@@ -175,9 +171,7 @@ III – a autorização para o contratado cobrar tarifa dos usuários como contr
 
 **Art. 11.** No contrato de parceria público-privada, o Município do Natal, ou terceiro em seu nome, poderá estabelecer garantias que assegurem ao parceiro privado a continuidade dos desembolsos pelo Município dos valores contratados, na forma prevista na Lei Complementar Federal nº 101, de 04 de maio de 2000, e em Resoluções do Senado Federal.
 
-**Art. 12.** As obrigações pecuniárias decorrentes dos contratos de parceria público-privada firmados pela Administração Pública Municipal, poderão ser garantidas
-
-mediante:
+**Art. 12.** As obrigações pecuniárias decorrentes dos contratos de parceria público-privada firmados pela Administração Pública Municipal, poderão ser garantidas mediante:
 
 I – vinculação de receitas, observado o disposto no inciso IV do art. 167 da Constituição Federal;
 

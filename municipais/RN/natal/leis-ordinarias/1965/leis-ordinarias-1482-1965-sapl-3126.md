@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/3126"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1965/3126/lei01482-65.pdf"
 sha256_fonte: "751cbdb979b47b1faf15e415e90bc0f566a1d91eb5e9368aa30b40081e23c344"
-sha256_texto: "3c3a1e9de59a2032d766cb702bf77ad513ced32240ec1ee4bc13de482bae3334"
+sha256_texto: "0db2099bf447d63f275de1d568639684dba17241756b215a27075713b059adf9"
 baixado_em: "2026-12-22"
 data_no_cadastro: "1965-09-10"
 observacao_data: "Data do fecho do Prefeito no texto integral; a ficha do SAPL traz a da publicação."
@@ -47,9 +47,7 @@ II - deixar permanecer nos currais do Matadouro, por mais de cinco (5) horas, an
 
 **Art. 3º** - Por infração de qualquer dispositivo de Regulamento dos Matadouros que não esteja prevista pena especial, Será imposta multa de 205 (vinte por cento) do Salário mínimo vigente no município, elevados ao dobro nas reincidencias.
 
-**Art. 4º** - Esta Lei entrará em vigor na data de sua Públicaação, revogadas as
-
-disposições em contrário.
+**Art. 4º** - Esta Lei entrará em vigor na data de sua Públicaação, revogadas as disposições em contrário.
 
 Prefeitura Municipal do Natal, 6 de Setembro 1965.
 

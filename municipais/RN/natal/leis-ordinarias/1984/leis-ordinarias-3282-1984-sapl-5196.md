@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/5196"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1984/5196/lei03282-84.pdf"
 sha256_fonte: "c7a190b74428f739711f0a548d550449c4813160ede270c7d87f5ae01210e46c"
-sha256_texto: "b63ec40ed4648f644333ef28f34d42a4312f4f979361a8697624864256389d39"
+sha256_texto: "56a558a893aff9ea3327094ca3cca14b4fc109b11b908bc35717f8cd1a4b1f42"
 baixado_em: "2026-12-22"
 ---
 
@@ -44,9 +44,7 @@ Art. 1º- Na execução de obras em que forem necessários serviços de moviment
 
 § 2º- Quem abater espécie vegetal, ainda que de acordo com o "Alvará de Licença", esta obrigado ao replantio de espécie igual ou semelhante à abatida, cujo prazo para o replantio será fixado pela Prefeitura e constará do " Alvará de Licença ".
 
-§ 3º- Quem abater espécie vegetal sem a concessão pela Prefeitura de "Alvará de Licença" estará sujeito a multa administrativa de (5) vezes o "Valor Fiscal de Referência", e será intimado para
-
-proceder ao replantio segundo critérios definidos no parágrafo anterior.
+§ 3º- Quem abater espécie vegetal sem a concessão pela Prefeitura de "Alvará de Licença" estará sujeito a multa administrativa de (5) vezes o "Valor Fiscal de Referência", e será intimado para proceder ao replantio segundo critérios definidos no parágrafo anterior.
 
 **§ 4º** - Quem não proceder ao replantio na forma e prazo previstos no "Alvará de Licença", ou na intimação, estará sujeito a multa administrativa de 5 (cinco) vezes o "Valor Fiscal de Referência", renovada a cada 30 (trinta) dias enquanto perdurar a irregularidade.
 

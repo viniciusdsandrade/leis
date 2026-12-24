@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/7342"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2002/7342/lei05371-02.pdf"
 sha256_fonte: "dd36bda98f397a91642c3da9f2592b0510bec57913afbdbc14712dfaf083b440"
-sha256_texto: "a108654967772655117745cc1500db836f751ba176875c543266f9f59b402dbd"
+sha256_texto: "3448edd664ed16a8eee8e9d965dd93a20883cd72dc5d49e02f16d9af151d086e"
 baixado_em: "2026-12-22"
 ---
 
@@ -46,9 +46,7 @@ I - lançamento "in natura" à céu aberto, tanto em áreas urbanas como rurais;
 
 II - queima à céu aberto ou em recipientes, instalações ou equipamentos não adequados, conforme legislação vigente;
 
-III - lançamento em corpos d'água, praias, manguezais, terrenos baldios, poços ou cacimbas, cavidades subterrâneas, em redes de drenagem de águas pluviais, esgotos, eletricidade ou telefone, mesmo que abandonadas, ou em áreas
-
-sujeitas à inundações.
+III - lançamento em corpos d'água, praias, manguezais, terrenos baldios, poços ou cacimbas, cavidades subterrâneas, em redes de drenagem de águas pluviais, esgotos, eletricidade ou telefone, mesmo que abandonadas, ou em áreas sujeitas à inundações.
 
 **Art. 6º** A desobediência ou a inobservância de qualquer dispositivo desta Lei sujeitará o infrator às seguintes penalidades:
 

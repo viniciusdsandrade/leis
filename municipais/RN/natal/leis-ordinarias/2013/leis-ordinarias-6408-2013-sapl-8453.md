@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/8453"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2013/8453/lei06408-13.pdf"
 sha256_fonte: "433afd93bbba9af915f3800d03826e6f23191577baa8c435a4842373a513be13"
-sha256_texto: "d073a7cfdfce301591f3875fbd55744a66096f0da87842b56a9cfdaa41b5bd60"
+sha256_texto: "d7c98931d8c305f4606b6d79729be4a3a65fc6f2d5d0225d3e846339f9f6dd2e"
 baixado_em: "2026-12-22"
 ---
 
@@ -36,9 +36,7 @@ Parágrafo Único - Os recursos resultantes do financiamento autorizado neste ar
 
 **§ 1º** - O disposto no caput deste artigo obedece aos ditames contidos na Constituição Federal e no Código Tributário do Município, e na hipótese da extinção dos impostos ali mencionados, os fundos ou impostos que venham a substituí-los, bem como, na sua insuficiência, parte dos depósitos serão conferidos à Caixa Econômica Federal os poderes bastantes para que as garantias possam ser prontamente exequíveis no caso de inadimplemento.
 
-**§ 2º** - Para a efetivação da cessão e/ou da vinculação em garantia dos recursos previstos no caput deste artigo, fica o Banco autorizado a transferir os recursos cedidos e/ou vinculados à conta da Caixa Econômica Federal, nos montantes necessários à amortização da dívida, nos prazos
-
-contratualmente estipulados, em caso de cessão, ou ao pagamento dos débitos vencidos e não pagos, em caso de vinculação.
+**§ 2º** - Para a efetivação da cessão e/ou da vinculação em garantia dos recursos previstos no caput deste artigo, fica o Banco autorizado a transferir os recursos cedidos e/ou vinculados à conta da Caixa Econômica Federal, nos montantes necessários à amortização da dívida, nos prazos contratualmente estipulados, em caso de cessão, ou ao pagamento dos débitos vencidos e não pagos, em caso de vinculação.
 
 **§ 3º** - Os poderes previstos neste artigo e nos parágrafos 1º e 2º só poderão ser exercidos pela Caixa Econômica Federal, na hipótese de o Município do Natal não ter efetuado, no vencimento, o pagamento das obrigações assumidas nos contratos de empréstimos, financiamentos ou operações de créditos celebrados com a Caixa Econômica Federal.
 

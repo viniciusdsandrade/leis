@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/8464"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2013/8464/lei06419-13.pdf"
 sha256_fonte: "7d92f5ce5074c4192a6a9f555e0972e40d5eb965bf6de8b1a40454f670c3730b"
-sha256_texto: "561d41d0879f9163ea8150a8a6ccffbd03ac28af4dae70f46e08ec5c6c3e5dd9"
+sha256_texto: "16ace6f06bc43e136029a2a6a256b08e01060d918f838573e89b1d7ff583d6b0"
 baixado_em: "2026-12-22"
 ---
 
@@ -226,9 +226,7 @@ IV - Exerçam efetivamente a atividade de condutor, por no mínimo 05 (cinco) di
 
 **Art. 21.** - A Vantagem Individual de que trata o Art. 21 da Lei Complementar nº. 119, de 03 de dezembro de 2010 será absorvida ao vencimento básico, parcial ou totalmente, de acordo com o enquadramento a que cada servidor fizer jus.
 
-**Art. 22** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em
-
-contrário, em especial a Lei nº 5.027/1998, Lei 5.186/2000 e Lei nº 5.712/2006.
+**Art. 22** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário, em especial a Lei nº 5.027/1998, Lei 5.186/2000 e Lei nº 5.712/2006.
 
 Sala das Sessões, em Natal, 04 de dezembro de 2013.
 

@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/6381"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1993/6381/lei04459-93.pdf"
 sha256_fonte: "480108198dcbf5364cfa62b07d23e8174dfc92c486a15d39b9929ca4fd008ee6"
-sha256_texto: "915a53b158426c024aa216f3d24d156f998c26c47c7e6045519aa5f0ac483421"
+sha256_texto: "9d9f87744f9580e8de79758a2c0638f52b74e9d95ceaed195080d0f3230f86db"
 baixado_em: "2026-12-22"
 data_no_cadastro: "1993-06-19"
 observacao_data: "Data provável: a ficha e o anexo trazem 19/06/1993, antes do fecho na Câmara (12/07/1993); a Lei 4.461, publicada no mesmo dia (20/07/1993), é de 19/07/1993."
@@ -59,9 +59,7 @@ IV - preservar a diversidade e a integridade do patrimônio genético do meio am
 
 V - exercer o poder de polícia no âmbito de sua competência, podendo, para tanto:
 
-a) exigir do responsável por instalação de obra ou atividades potencialmente causadoras de
-
-significativa degradação do meio-ambiente, estudo prévio de imposto ambiental - EIA, e respectivo relatório de impacto ambiental - RIMA, em conjunto com o órgão de Planejamento da Prefeitura Municipal, ao qual se dará publicidade, garantindo o acesso as informações a comunidade em todas as suas fases;
+a) exigir do responsável por instalação de obra ou atividades potencialmente causadoras de significativa degradação do meio-ambiente, estudo prévio de imposto ambiental - EIA, e respectivo relatório de impacto ambiental - RIMA, em conjunto com o órgão de Planejamento da Prefeitura Municipal, ao qual se dará publicidade, garantindo o acesso as informações a comunidade em todas as suas fases;
 
 b) fazer cumprir as ações compensatórias indicadas no estudo de impacto ambiental a que se refere a letra anterior;
 

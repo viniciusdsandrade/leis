@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/9351"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2026/9351/lei_no_8.174_2026.pdf"
 sha256_fonte: "6a489cbf98983b40151930d342c0f36d76160700b634626b03add097a9519da6"
-sha256_texto: "f96e85a678e66a2cae398df49a31b001277a6ba83a48e0bf965b827f25dd19ab"
+sha256_texto: "a0489abc8810029868bc52734acf4039f59468e49613c448671f0add8570bce6"
 baixado_em: "2026-12-22"
 ---
 
@@ -86,9 +86,7 @@ VII – entidades da sociedade civil com atuação na proteção da infância e 
 
 VIII – universidades, instituições de ensino superior e organizações especializadas na temática.
 
-**Art. 6º** O Poder Executivo Municipal poderá promover campanhas anuais de conscientização no âmbito da rede municipal de ensino, especialmente durante o
-
-mês de maio, em alusão ao Dia Nacional de Combate ao Abuso e à Exploração Sexual de Crianças e Adolescentes.
+**Art. 6º** O Poder Executivo Municipal poderá promover campanhas anuais de conscientização no âmbito da rede municipal de ensino, especialmente durante o mês de maio, em alusão ao Dia Nacional de Combate ao Abuso e à Exploração Sexual de Crianças e Adolescentes.
 
 **Parágrafo único.** As campanhas deverão utilizar linguagem acessível, educativa e compatível com a faixa etária dos estudantes.
 

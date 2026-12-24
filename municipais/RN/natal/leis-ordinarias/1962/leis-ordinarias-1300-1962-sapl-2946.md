@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/2946"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1962/2946/lei01300-62.pdf"
 sha256_fonte: "57b0b8965aeb6e7a8ff7394f70bd6a7ccbfba477b7bac1f1f1ad785b530e0e32"
-sha256_texto: "f9002d6f169c85a3d5a75593c35604fc39957a66963f40812dcbbd260b0362f5"
+sha256_texto: "85c7e122ed03f7eab49036e92b0498d0d5f16036ccfb94179c14245d172a54a1"
 baixado_em: "2026-12-22"
 ---
 
@@ -44,9 +44,7 @@ $ 2º - Os Prédios residenciais que tiverem dependencias alugadas ou sub-locada
 
 **Art. 5º** - Fica o Poder Executivo autorizado a regular, se necessario, a presente Lei.
 
-**Art. 6º** - Esta lei entrará em vigor no dia 1º de janeiro de 1963, Revogadas as
-
-disposições em contrário.
+**Art. 6º** - Esta lei entrará em vigor no dia 1º de janeiro de 1963, Revogadas as disposições em contrário.
 
 Prefeitura Municipal de Natal, 27 de dezembro de 1962.
 

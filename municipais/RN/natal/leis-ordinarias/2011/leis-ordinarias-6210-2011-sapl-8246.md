@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/8246"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2011/8246/lei06210-11.pdf"
 sha256_fonte: "21f8a0d48696acd30ec982ca242d8265fbe387d8a7541335827798a0dc3b976c"
-sha256_texto: "37d6a1bdd2a5cc9857e76ff69ca25cfe1628b5916d79a777928094c228bd3776"
+sha256_texto: "f4bb99600f4856652f6e543fef163912d6e07cc4e52f023c475b9d8c56b945a5"
 baixado_em: "2026-12-22"
 ---
 
@@ -50,9 +50,7 @@ IV - nome, tipo e grau de deficiência, data de nascimento, escolaridade, bairro
 
 **Art. 4º** - O Censo das Pessoas com Deficiência ou Mobilidade Reduzida será publicado pelo Executivo Municipal, após sua realização, no Diário Oficial do Natal, e na sede do órgão responsável pela sua realização.
 
-**Parágrafo único** - O Executivo Municipal disponibilizará, por meio de seu órgão responsável,
-
-acesso que possibilite à pessoa com deficiência ou mobilidade reduzida se cadastrar ou atualizar seus dados no Censo das Pessoas com Deficiência ou Mobilidade Reduzida.
+**Parágrafo único** - O Executivo Municipal disponibilizará, por meio de seu órgão responsável, acesso que possibilite à pessoa com deficiência ou mobilidade reduzida se cadastrar ou atualizar seus dados no Censo das Pessoas com Deficiência ou Mobilidade Reduzida.
 
 **Art. 5º** - As despesas decorrentes da execução desta Lei correrão à conta de dotação orçamentária própria, suplementada, se necessário.
 

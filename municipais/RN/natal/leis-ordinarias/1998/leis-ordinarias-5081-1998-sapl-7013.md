@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/7013"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1998/7013/lei05081-98.pdf"
 sha256_fonte: "9428664b9cffc909038580a949f74ec1c240392f6eca6a7486678cf534ec13ca"
-sha256_texto: "4fa44884c3353d4334912cbd76ebb75cdda28c68a9832b68dfaaeb8a68a35b3d"
+sha256_texto: "2810bcf2756e5d5c9f1a68f161c3cc4ba6212232d06e5abc266cbe43bbeae98a"
 baixado_em: "2026-12-22"
 ---
 
@@ -98,9 +98,7 @@ TOTAL DESPESA 289.540.300 13.869.900 303.410.200
 
 CAPÍTULO ÚNICO
 
-**Art. 8º** - Os valores das dotações alocadas à Câmara Municipal serão repassados com obediência ao disposto no art. 96 da Lei orgânica do município do Natal, sob pena de responsabilidade
-
-do Chefe do Executivo.
+**Art. 8º** - Os valores das dotações alocadas à Câmara Municipal serão repassados com obediência ao disposto no art. 96 da Lei orgânica do município do Natal, sob pena de responsabilidade do Chefe do Executivo.
 
 **Art. 9º** - É vedado o início de projetos que não constem da Lei Orçamentária.
 

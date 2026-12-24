@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/3114"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1965/3114/lei01470-65.pdf"
 sha256_fonte: "142078bb92b58f76a3253d2f73cf4ff3320441463c0410f1ca0cb000066ff40a"
-sha256_texto: "364cb71c071b7fe15ee1d4cd5c1a162979a6816caf6fa6d009c1e18703b13114"
+sha256_texto: "2043a7f51671d3dbf9ab86bc79df0a057605aaa914fedcb6d1c29bbb046893db"
 baixado_em: "2026-12-22"
 data_no_cadastro: "1965-06-22"
 observacao_data: "Data do fecho do Prefeito no texto integral; a ficha do SAPL traz a da publicação."
@@ -75,9 +75,7 @@ II - Quando provar que o Capital social realizado a data do pedido seja no míni
 
 III - Quando, apos as diligencias do que trata o artigo 9º desta Lei, acrescido de exame de escrita, ficar constatado que, para sobrevivencia da empresa e necessario a concessão de novo período de isenção;
 
-IV - Quando, mediante exame de escrita, provar a empresa que, durante o período
-
-da isenção anterior, a media dos lucros distribuidos em cada exercício não ultrapassou a 10% (dez por cento) do capital integralizado;
+IV - Quando, mediante exame de escrita, provar a empresa que, durante o período da isenção anterior, a media dos lucros distribuidos em cada exercício não ultrapassou a 10% (dez por cento) do capital integralizado;
 
 V - Quando a materia prima consumida seja algodao e seus derivados, fibra de agave, cera de carnauba, cloreto de sodio (sal de cozinha), gesso, fios finos de origens diversas, pescado, metais pesados e produtos farmaceuticos e alimenticios.
 

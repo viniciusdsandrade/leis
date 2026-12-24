@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/4704"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1981/4704/lei02799-81.pdf"
 sha256_fonte: "20229a0d823dfa7ee902e522aa3b69278780bb24b55f2578cc4f3feba4b6e752"
-sha256_texto: "93ace06b738dce76d2a39be96865e2f4908f718b4b5f1f60fe5f67fd2344966e"
+sha256_texto: "5f8d55ffcbbf320d88a5588025294e6696a6b26890a022aef7305e133709778b"
 baixado_em: "2026-12-22"
 ---
 
@@ -48,9 +48,7 @@ O Prefeito Municipal do Natal Faço saber que a Câmara Municipal aprovou e eu s
 
 **Art. 10** - O Presidente da Câmara Municipal fica autorizado a baixar os respectivos atos, inclusive quanto às atribuições próprias aos novos cargos e, bem assim adotar as medidas necessárias à fiel execução desta lei.
 
-Art. 11- Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em
-
-contrário.
+Art. 11- Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Sala das Sessões, em Natal, 26 de maio de 1981.
 

@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/7064"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1999/7064/lei05132-99.pdf"
 sha256_fonte: "4c5ed45d348f12e2021b66cf2d00355f9bd0052e6971a70caefac2a2e0fa58a6"
-sha256_texto: "f2317118f4aab2cb88492b231b5e2e88fe783da735606b14d5c91d83e2af8b59"
+sha256_texto: "83e7f57a856ab0acd59bcd0ef7ae895a2bf5a72ba33e9ec74ce367a63956e388"
 baixado_em: "2026-12-22"
 ---
 
@@ -46,9 +46,7 @@ III - aos indivíduos, em particular, cooperar com as instituições através da
 
 **§ 3º** - A Secretaria Municipal de Saúde, abrangendo todo o conjunto de ações propugnadas tanto na legislação do Setor de Saúde quanto nas Normas Operacionais Básicas, editadas pelo Ministério da Saúde, promoverá e executará suas ações fundamentadas em três eixos:
 
-I - O da assistência, em que as atividades são dirigidas às pessoas de modo individual ou
-
-coletiva, e que é prestada no âmbito ambulatorial e hospitalar, bem como em outros espaços, inclusive o domiciliar;
+I - O da assistência, em que as atividades são dirigidas às pessoas de modo individual ou coletiva, e que é prestada no âmbito ambulatorial e hospitalar, bem como em outros espaços, inclusive o domiciliar;
 
 II - o das intervenções ambientais, no seu sentido mais amplo, incluindo as relações e as condições sanitárias nos ambientes de vida e de trabalho, o controle de vetores e hospedeiros e a participação na operação do Sistema e Saneamento Ambiental;
 
@@ -256,9 +254,7 @@ Parágrafo Único. Os planos municipais de saúde constituirão as bases das ati
 
 #### CAPÍTULO I Da Atenção em Alimentação e Nutrição
 
-**Art. 24** - A Secretaria Municipal de Saúde, em articulação com os órgãos estaduais e federais
-
-competentes, coordenará e executará as ações que visem a promoção, proteção e recuperação da saúde no que se refere a alimentação e nutrição, utilizando para isso, o Sistema de Vigilância Alimentar e Nutricional (SISVAN).
+**Art. 24** - A Secretaria Municipal de Saúde, em articulação com os órgãos estaduais e federais competentes, coordenará e executará as ações que visem a promoção, proteção e recuperação da saúde no que se refere a alimentação e nutrição, utilizando para isso, o Sistema de Vigilância Alimentar e Nutricional (SISVAN).
 
 Parágrafo Único. Para a execução das ações previstas no caput deste artigo, os profissionais e as instituições de saúde pública ou privadas, ficam obrigadas a enviar Secretaria Municipal de Saúde os dados e informações que lhes forem solicitados sobre as atividades relacionadas à alimentação e nutrição.
 
@@ -300,9 +296,7 @@ II - prevenção, diagnóstico e tratamento precoce das intercorrências na gest
 
 III - diagnóstico e tratamento das patologias ginecológicas, incluindo o câncer ginecológico, especialmente o cérvico-uterino e da mama, as doenças sexualmente transmissíveis, os distúrbios da sexualidade e os distúrbios do climatério.
 
-**Art. 29** - As instituições de assistência à gestação, parto e puerpério, públicas ou privadas
-
-propiciarão as condições adequadas ao aleitamento materno, inclusive aos filhos de mães submetidas à medida privativa de liberdade, devendo estas instituições possuírem norma escrita sobre aleitamento materno.
+**Art. 29** - As instituições de assistência à gestação, parto e puerpério, públicas ou privadas propiciarão as condições adequadas ao aleitamento materno, inclusive aos filhos de mães submetidas à medida privativa de liberdade, devendo estas instituições possuírem norma escrita sobre aleitamento materno.
 
 **Art. 30** - Os hospitais e demais estabelecimentos de atenção à saúde da gestante, públicos, privados ou filantrópico, são obrigados a fornecer à parturiente ou a seu responsável, por ocasião da alta médica, a declaração de nascido vivo(DNV).
 
@@ -380,9 +374,7 @@ Parágrafo Único. O credenciamento de hospitais-dia ficará condicionado à red
 
 **Art. 44** - Cabe à Secretaria Municipal de Saúde, coordenar, executar, orientar e supervisionar as atividades em que se integram as funções de promoção, proteção e recuperação da Saúde Bucal da coletividade, especialmente na idade escolar, através de atividades preventivas, educativas e curativas.
 
-Parágrafo Único. No cumprimento do disposto neste artigo, será dada prioridade às ações relativas ao grupo etário a ser determinado aos pacientes especiais, tais como: portadores SIDA/AIDS e excepcionais, bem como as atividades de urgências odontológicas e as ações
-
-simplificadas.
+Parágrafo Único. No cumprimento do disposto neste artigo, será dada prioridade às ações relativas ao grupo etário a ser determinado aos pacientes especiais, tais como: portadores SIDA/AIDS e excepcionais, bem como as atividades de urgências odontológicas e as ações simplificadas.
 
 ### TÍTULO V DAS DOENÇAS TRANSMISSÍVEIS.
 
@@ -460,9 +452,7 @@ Parágrafo Único. Incluem-se na exigência referida neste artigo, as contamina�
 
 Parágrafo Único. A autoridade sanitária poderá exigir e executar investigações, inquéritos e levantamento epidemiológicos, junto a indivíduos e a grupos populacionais determinados, sempre que julgar necessário visando a proteção da saúde pública.
 
-**Art. 71** - A autoridade sanitária facilitará o processo de notificação compulsória e nos
-
-óbitos por doenças constantes nas normas técnicas especiais, o cartório que registrar o óbito deverá comunicar o fato à autoridade sanitária dentro de 24 (vinte e quatro) horas, a qual verificará se o caso notificado nos termos desta Lei, tomando as devidas providências em caso negativo.
+**Art. 71** - A autoridade sanitária facilitará o processo de notificação compulsória e nos óbitos por doenças constantes nas normas técnicas especiais, o cartório que registrar o óbito deverá comunicar o fato à autoridade sanitária dentro de 24 (vinte e quatro) horas, a qual verificará se o caso notificado nos termos desta Lei, tomando as devidas providências em caso negativo.
 
 **Art. 72** - As notificações recebidas pela autoridade sanitária serão comunicadas ao setor de vigilância epidemiológica da Secretaria Municipal de Saúde, de acordo com o estabelecido nas normas técnicas especiais.
 
@@ -562,9 +552,7 @@ I - educação em prevenção de acidentes de trânsito devido a desvios de comp
 
 II - cooperação com os órgãos competentes de trânsito no desenvolvimento das ações relativas à saúde.
 
-**Art. 98** - A Secretaria Municipal de Saúde emitirá normas legais pertinentes, no que se refere à
-
-prevenção e controle dos acidentes causados por efeitos agudos das radiações.
+**Art. 98** - A Secretaria Municipal de Saúde emitirá normas legais pertinentes, no que se refere à prevenção e controle dos acidentes causados por efeitos agudos das radiações.
 
 § 1o - Os casos a que se refere o caput deste artigo são aqueles onde se associam altas doses de radiação recebidas em grandes áreas do corpo humano, em curto período de tempo, podendo levar a síndrome aguda da radiação ou à morte imediata.
 
@@ -812,9 +800,7 @@ Política Nacional do Meio Ambiente e saneamento básico.
 
 § 1o - Caberá aos proprietários e/ou responsáveis fornecer laudos laboratoriais relativos ao controle sanitário dos respectivos locais, quando solicitados pela autoridade sanitária, visando facilitar a ação fiscal.
 
-§ 2o - Caberá à Vigilância Sanitária do Município monitorar a qualidade de água utilizada nos
-
-locais de recreação públicos e privados, exceto a orla marítima.
+§ 2o - Caberá à Vigilância Sanitária do Município monitorar a qualidade de água utilizada nos locais de recreação públicos e privados, exceto a orla marítima.
 
 **Art. 151** - É obrigatório a ligação ao sistema público de abastecimento de água, quando existente, de toda edificação destinada à moradia ou à instalação de estabelecimentos de interesse da saúde pública.
 
@@ -932,9 +918,7 @@ V - lançar nas vias públicas, no terrenos sem edificação, várzeas, valas, b
 
 **Art. 187** - Desde que não seja estabelecido de forma diferente neste Lei, o contido na Consolidação das Leis do Trabalho sobre Saúde do Trabalhador, será aqui adotado subsidiariamente no que couber.
 
-**Art. 188** - Compete a Secretaria Municipal de Saúde as ações referentes à Saúde do Trabalhador, correspondendo, também, à assistência aos acidentes no trabalho ou portadores de doenças profissional, a eliminação e/ou controle dos riscos nos locais e processos de
-
-trabalho.
+**Art. 188** - Compete a Secretaria Municipal de Saúde as ações referentes à Saúde do Trabalhador, correspondendo, também, à assistência aos acidentes no trabalho ou portadores de doenças profissional, a eliminação e/ou controle dos riscos nos locais e processos de trabalho.
 
 **Art. 189** - As atividades de saúde do trabalhador abrangerão, dentre outras, medidas que controlem os seguintes riscos:
 
@@ -1018,9 +1002,7 @@ IV - a colaboração com a empresa e seus setores especializados nas ações que
 
 **Art. 201** - O Centro de Controle de Zoonoses da Secretaria Municipal de Saúde é responsável pelo controle das zoonoses no município de Natal.
 
-Parágrafo Único. O Centro de Controle de Zoonoses também executará atividades
-
-relacionadas à assistência a animais de pequeno porte, de acordo com sua capacidade instalada.
+Parágrafo Único. O Centro de Controle de Zoonoses também executará atividades relacionadas à assistência a animais de pequeno porte, de acordo com sua capacidade instalada.
 
 **Art. 202** - Fica instituído o desenvolvimento de ações objetivando o controle das populações animais, conforme o disposto em regulamento.
 

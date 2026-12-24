@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/4826"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1982/4826/lei02919-82.pdf"
 sha256_fonte: "5dea6123dddadddb92ba879a49fb0752601c8296f4a8da131dcff6c3c51777b7"
-sha256_texto: "176ddc8e9fc98b5b8f5ecb8d49cb95ad678495a9095bdbca9db6773c5ddb2dc2"
+sha256_texto: "0ea617257691d7285f348f44dd29c090a5c1c30aca05ffa541461859435d0883"
 baixado_em: "2026-12-22"
 ---
 
@@ -42,9 +42,7 @@ III- JOSE ROCHA DO NASCIMENTO FILHO, o terreno situado no bairro das Rocas, com 
 
 NORTE- Terreno Foreiro Municipal...............c/ 3,30m SUL- Travessa Areia Branca.....................c/ 2,80m LESTE- Terreno Foreiro Municipal...............c/ 10,60m OESTE- Terreno Foreiro Municipal...............c/ 10,60m
 
-IV- HELENA DIONISIO DUARTE, o terreno situado no bairro das Rocas, com os seguintes limites e
-
-dimensões: Área 148,31m2.
+IV- HELENA DIONISIO DUARTE, o terreno situado no bairro das Rocas, com os seguintes limites e dimensões: Área 148,31m2.
 
 NORTE- Terreno Foreiro Municipal.............c/ 26,25m SUL- Terreno Foreiro Municipal...............c/ 26,25m LESTE- Terreno Foreiro Municipal.............c/ 2,70m OESTE- Rua Belo Horizonte....................c/ 2,95m
 

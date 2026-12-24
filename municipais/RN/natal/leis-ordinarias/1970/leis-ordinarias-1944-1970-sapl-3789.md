@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/3789"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1970/3789/lei01944-70.pdf"
 sha256_fonte: "509bf8a35443d6490b95da11d58c7a1f0e69339e43ef5125e4d6c1a0a2e16133"
-sha256_texto: "1fcdee9c2dcfdd9a4d83d5992f846651a816778fef5c9181df1364612e170baf"
+sha256_texto: "ec85bf5da929f250c12541e76edfe1f1dfb014a1e1754b971bf7ab2810b54296"
 baixado_em: "2026-12-22"
 data_no_cadastro: "1970-12-14"
 observacao_data: "Data do cabeçalho no texto integral; a ficha do SAPL traz 14/12/1970."
@@ -77,9 +77,7 @@ O PREFEITO MUNICIPAL DE NATAL, Faço saber que a Câmara Municipal aprovou e eu 
 
 **Art. 1º** - O orçamento Geral do Município de natal, para o Exercício Financeiro de 1971, discriminado pelos Anexos nºs I a IX integrantes desta lei, estima a receita em Cr$ 12.822.473,54 (doze milhões, oitocentos e vinte e dois mil, quatrocentos e setenta e três cruzeiros e cinqüenta e quatro centavos), e limita a Despesa em Cr$ 12.822.473,54 (doze milhões, oitocentos e vinte e dois mil, quatrocentos e setenta e três cruzeiros e niquenta e quatro centavos).
 
-**Art. 2º** - A receita será realizada mediante a arrecadação de tributos, suprimentos, fundos e
-
-outras fontes de renda, na forma da legislação em vigor e das especificações constantes do Anexo, de acordo com o seguinte desdobramento:
+**Art. 2º** - A receita será realizada mediante a arrecadação de tributos, suprimentos, fundos e outras fontes de renda, na forma da legislação em vigor e das especificações constantes do Anexo, de acordo com o seguinte desdobramento:
 
 RECEITAS CORRENTES
 

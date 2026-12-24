@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/3156"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1965/3156/lei01512-65.pdf"
 sha256_fonte: "5dd0e0d41239f8cdd24c7ce68bb6d9633a2e20ac7021109607e5a569482eb0c4"
-sha256_texto: "16ce71869a87918b521b88d0512b042e6b26074225534d62ea8e3fc009c3b2d1"
+sha256_texto: "50739765ad02dfcdf06bb9127f2925f9682d763b1fe8fef0dd5cff7e55d9499d"
 baixado_em: "2026-12-22"
 ---
 
@@ -50,9 +50,7 @@ h) para manutenção da casa da criança Desamparada do Rio Grande do Norte.....
 
 **Art. 2º** - A liberação das importâncias Será feita apos aprovaçãoo, pela Prefeitura, do projeto da obras.
 
-parágrafo Único - As entidades beneficiadas obrigam-se a, no prazo de noventa dias
-
-apos o recebimento da contribuicao de que trata o Art. 1º desta Lei, a apresentar a prestação de contas de sua aplicação.
+parágrafo Único - As entidades beneficiadas obrigam-se a, no prazo de noventa dias apos o recebimento da contribuicao de que trata o Art. 1º desta Lei, a apresentar a prestação de contas de sua aplicação.
 
 **Art. 3º** - Constitui recursos para ocorrer ao crédito especial de que trata esta lei o excesso de arrecadação verificado no corrente exercício.
 

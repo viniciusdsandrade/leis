@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/7673"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2005/7673/lei05662-05.pdf"
 sha256_fonte: "46f1979acb5b9706a4bd75208e3891e5a032d23a58a44e51975482985d5ce824"
-sha256_texto: "c5baa93a75b1185365103454a8d55dd4769975dd884c2af29e1fe98d40274b6a"
+sha256_texto: "a14fa92d185dd1a0335b43d7ad4f8df1dd7abeb91227c59f9062c0786cf6f7a2"
 baixado_em: "2026-12-22"
 ---
 
@@ -190,9 +190,7 @@ VII - repasse financeiro correspondente ao valor do Duodécimo no termo da Emend
 
 **Art. 11** - O Poder Legislativo e os órgãos que compõem o Poder Executivo remeterão a Secretaria Municipal de Planejamento, Orçamento e Finanças suas respectivas propostas orçamentárias em data a ser fixada, para fins de ajustamento e consolidação dentro do prazo legalmente estabelecido para o envio à Câmara Municipal.
 
-**§ 1º** - O Poder Executivo disponibilizará, à Câmara Municipal, até trinta dias antes do prazo final para encaminhamento de suas propostas orçamentárias, os estudos e as estimativas das Receitas para o exercício
-
-subseqüente, inclusive, da corrente líquida, e as respectivas memórias de cálculo na forma do que dispõe o § 3º do art. 12 da Lei Complementar nº 101, de 04 de maio de 2000.
+**§ 1º** - O Poder Executivo disponibilizará, à Câmara Municipal, até trinta dias antes do prazo final para encaminhamento de suas propostas orçamentárias, os estudos e as estimativas das Receitas para o exercício subseqüente, inclusive, da corrente líquida, e as respectivas memórias de cálculo na forma do que dispõe o § 3º do art. 12 da Lei Complementar nº 101, de 04 de maio de 2000.
 
 **§ 2º** - A elaboração do Projeto de Lei e a execução da Lei Orçamentária Anual, previstos neste artigo, serão efetuados de modo descentralizado, no entanto sujeito no cumprimento das técnicas e normas legais pertencentes às áreas de orçamento, contabilidade, programação e administração financeira.
 
@@ -292,9 +290,7 @@ III - Na manutenção do Poder Legislativo as receitas previstas na Emenda Const
 
 #### CAPÍTULO IV DAS DIRETRIZES ESPECÍFICAS DOS ORÇAMENTOS FISCAL E DA SEGURIDADE SOCIAL
 
-**Art. 27** - Os orçamentos fiscal e da seguridade social, compreenderão todos os fundos, órgãos, autarquias e fundações instituídas e mantidas pelo Poder Público, bem como das empresas públicas, sociedade de economia
-
-mista em que o Município direta ou indiretamente detenha a maioria do capital social com direito a voto.
+**Art. 27** - Os orçamentos fiscal e da seguridade social, compreenderão todos os fundos, órgãos, autarquias e fundações instituídas e mantidas pelo Poder Público, bem como das empresas públicas, sociedade de economia mista em que o Município direta ou indiretamente detenha a maioria do capital social com direito a voto.
 
 **Art. 28** - As metas e prioridades serão enquadradas em projetos e atividades a serem estabelecidas de acordo com a classificação funcional-programática nos termos da Portaria nº 42, de 14 de abril de 1999, do Ministério de Planejamento, Orçamento e Gestão.
 
@@ -342,9 +338,7 @@ Parágrafo Único - O Poder Executivo Municipal, na forma do Art. 37, X, da Cons
 
 **Art. 36** - Todas as despesas relativas à Dívida Pública Municipal constarão da Lei Orçamentária Anual.
 
-**Parágrafo único** - Para fixação das despesas com serviços da dívida, devem ser consideradas as operações de
-
-crédito contratadas e as autorizações concedidas até 31 de agosto de 2005.
+**Parágrafo único** - Para fixação das despesas com serviços da dívida, devem ser consideradas as operações de crédito contratadas e as autorizações concedidas até 31 de agosto de 2005.
 
 #### CAPÍTULO VIII DAS DISPOSIÇÕES RELATIVAS AOS PRECATÓRIOS JUDICIÁRIOS
 

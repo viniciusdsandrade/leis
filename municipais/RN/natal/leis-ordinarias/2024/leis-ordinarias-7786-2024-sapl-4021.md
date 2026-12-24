@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/4021"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2024/4021/lei_no_7.786_2024.pdf"
 sha256_fonte: "639a8c22e8b5c387e98904c91866b9b11620b85e4662d64aebd4c7bc92105b8c"
-sha256_texto: "2627b88baa42907b7ba6f0ed1dd50a04c94b809e109eae0b4a86760d7698666b"
+sha256_texto: "0e060147c1a2e5a653fc836964e24b1359828267a48bd0b03a0113231bf89c36"
 baixado_em: "2026-12-22"
 ---
 
@@ -86,9 +86,7 @@ VIII – ocupante: aquele que mantém poder de fato sobre lote ou fração ideal
 
 **Art. 5º** A aprovação municipal da REURB corresponde à aprovação urbanística e ambiental do projeto de regularização fundiária.
 
-**§ 1º** Os estudos referidos no art. 4° deverão ser elaborados por profissional legalmente habilitado, compatibilizar-se com o projeto de regularização fundiária e
-
-conter, conforme o caso, os elementos constantes dos arts. 64 ou 65 da Lei nº 12.651, de 25 de maio de 2012.
+**§ 1º** Os estudos referidos no art. 4° deverão ser elaborados por profissional legalmente habilitado, compatibilizar-se com o projeto de regularização fundiária e conter, conforme o caso, os elementos constantes dos arts. 64 ou 65 da Lei nº 12.651, de 25 de maio de 2012.
 
 **§ 2º** Os estudos técnicos referidos no art. 4° aplicam-se somente as parcelas dos núcleos urbanos informais situados nas Zonas de Proteção Ambiental (ZPA) definidas na legislação municipal, nas Arcas de Preservação Permanente (APP), nas unidades de conservação de uso sustentável ou nas áreas de proteção de mananciais, e nas áreas identificadas como de risco, e poderão ser feitos em fases ou etapas, sendo que a parte do núcleo urbano informal não afetada por esses estudos poderá ter seu projeto aprovado e levado a registro separadamente, respeitando-se as relações de zoneamento indicadas nos estudos ambientais.
 
@@ -222,9 +220,7 @@ IV – realização de consulta pública com fins a verificar junto à comunidad
 
 **§ 2º** Verificada a ausência ou incongruência de quaisquer documentos listados no artigo anterior, a Secretaria Municipal de Habitação e Regularização Fundiária poderá notificar, por meio eletrônico, a entidade requerente para sanar os eventuais vícios, no prazo de 15 (quinze) dias, sob pena de arquivamento do feito.
 
-**Art. 20.** Emitido parecer positivo sobre as situações indicadas no § 1° do art. 20, a Secretaria Municipal de Habitação e Regularização Fundiária prosseguirá com
-
-a análise e processamento da regularização, verificando a existência de algum ônus ou concessão de direito real de uso averbados na matricula do imóvel e de débitos ou ações judiciais da entidade requerente em face do Município de Natal/RN.
+**Art. 20.** Emitido parecer positivo sobre as situações indicadas no § 1° do art. 20, a Secretaria Municipal de Habitação e Regularização Fundiária prosseguirá com a análise e processamento da regularização, verificando a existência de algum ônus ou concessão de direito real de uso averbados na matricula do imóvel e de débitos ou ações judiciais da entidade requerente em face do Município de Natal/RN.
 
 **§ 1º** Quando necessário, a Secretaria Municipal de Habitação e Regularização Fundiária notificará a entidade requerente para que solucione eventuais pendências no prazo de 30 (trinta) dias, prorrogáveis uma única vez por igual período, sob pena de arquivamento.
 

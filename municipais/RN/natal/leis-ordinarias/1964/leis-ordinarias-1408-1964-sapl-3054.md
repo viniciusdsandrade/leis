@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/3054"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1964/3054/lei01408-64.pdf"
 sha256_fonte: "94c5dcc3bbbda892dea6371e983a41db02b55c6b802b31d1aa0a3cb25d39d23c"
-sha256_texto: "3cd50f01b1a4d9d8ea30f0d2ac550b529d49190cbdab9bfd2e0a9d25aab1b403"
+sha256_texto: "74afe6cd70ff84acaacfeb0a0d840d7f4f0a94d3700b364c1e9f11534ec4ebb8"
 baixado_em: "2026-12-22"
 data_no_cadastro: "1964-01-24"
 observacao_data: "Data do fecho do Prefeito no texto integral; a ficha do SAPL traz a da publicação."
@@ -55,9 +55,7 @@ II - Em dois anos a falta sujeita
 
 a) A pena de demissão nos casos do Art. 205
 
-b) A cassação de aposentadoria ou disponibilidade. §) parágrafo Único - A falta prevista na Lei penal como crime, prescrevera
-
-justamente com este.
+b) A cassação de aposentadoria ou disponibilidade. §) parágrafo Único - A falta prevista na Lei penal como crime, prescrevera justamente com este.
 
 Art 3º - A presente Lei entrará em vigor a partir do dia 10 de janeiro de 1964, revogadas as disposições em contrário.
 

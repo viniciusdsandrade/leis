@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/6862"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1997/6862/lei04930-97.pdf"
 sha256_fonte: "d29a09c6c6d2c49b9a1c1b79e9193de61583ccf3f82acf87f0a668663b3704db"
-sha256_texto: "80e352fd95a5984a2a95b7eae61e772e73653b338a189302ce28e3092e3598d7"
+sha256_texto: "6b32758c3143e5b7b6b4749b9038b9d8277775bc20bdc6f16f4ac2e738fce10a"
 baixado_em: "2026-12-22"
 ---
 
@@ -110,9 +110,7 @@ b) voltar a desrespeitar as prescrições urbanísticas, mesmo que em relação 
 
 **Art. 12** - Os imóveis beneficiados por esta lei ficarão sujeitos a permanente ação fiscalizadora, no que concerne às irregularidades validadas pelas suas disposições, e pagarão uma taxa anual equivalente a 20% do IPTU, sem prejuízo das multas previstas na legislação edilícia municipal, das quais não poderão ser anistiados.
 
-**§ 1º** - As taxas e multas referidas no "caput", constituem-se receitas do órgão municipal de
-
-planejamento urbano.
+**§ 1º** - As taxas e multas referidas no "caput", constituem-se receitas do órgão municipal de planejamento urbano.
 
 **§ 2º** - As multas previstas nestes artigos serão pagas juntamente com as taxas de licenciamento e regularização da obra ou serviço, antes da entrega do correspondente alvará.
 

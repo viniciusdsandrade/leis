@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Promulgada em 05-04-199
 fonte: "https://sapl.ivaipora.pr.leg.br/norma/3010"
 fonte_texto: "https://sapl.ivaipora.pr.leg.br/media/sapl/public/normajuridica/1990/3010/lom_-_sapl_-_camara_municipal_de_ivaipora.pdf"
 sha256_fonte: "d0e00266af80c92d9b30ce895b430e4fc198be6727e1762ee86ef9a1b1739a5b"
-sha256_texto: "0585435e4db2c28e45ea4c6129bd28b0a7daaf09a86dcdca2f416c77eaed7a7c"
+sha256_texto: "7f4ec8dcc4f112f33aa98ebe27b12c246acb1862c987ce0ef21718c7e1ee1c4c"
 baixado_em: "2026-10-15"
 ---
 
@@ -31,11 +31,11 @@ Nós, Vereadores da Câmara Municipal de Ivaiporã, Estado do Paraná, represent
 
 ### TÍTULO I .
 
-### TÍTULO I
+### TÍTULO I (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 #### CAPÍTULO I DAS DISPOSIÇÕES PRELIMINARES
 
-#### CAPÍTULO I
+#### CAPÍTULO I (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **Art. 1º.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
@@ -63,13 +63,15 @@ Lei Orgânica.
 
 **Parágrafo único** O Município, dada a sua personalidade jurídica de direito público interno, tem direito à participação no resultado da exploração de petróleo ou gás natural, de recursos hídrico para fins de geração de energia elétrica e de outros recursos minerais de seu território.
 
+**Parágrafo único** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 **Art. 5º.** Sao símbolos do Município, o Brasão, a Bandeira e Hino, representativos de sua cultura e história.
 
 **Art. 5º.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 ### TÍTULO II DOS DIREITOS INDIVIDUAIS E COLETIVOS
 
-### TÍTULO II
+### TÍTULO II (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **Art. 6º.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
@@ -97,7 +99,7 @@ Lei Orgânica.
 
 ### TÍTULO III DA COMPETÊNCIA MUNICIPAL
 
-### TÍTULO III
+### TÍTULO III (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **Art. 10.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
@@ -107,9 +109,15 @@ Lei Orgânica.
 
 I – legislar sobre assuntos de interesse local;
 
+I – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 II – suplementar a legislação federal e a estadual no que couber;
 
+II – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 III – instituir e arrecadar os tributos de sua competência, bem como aplicar as suas rendas, sem prejuízo da obrigatoriedade de prestaçao de contas e publicaçao de balancetes nos prazos legais;
+
+III – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 IV – criar, organizar e suprimir distritos, observados os dispositivos desta Lei e da Legislação estadual concernentes à matéria;
 
@@ -271,11 +279,11 @@ e) (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de d
 
 ### TÍTULO IV DO GOVERNO MUNICIPAL
 
-### TÍTULO IV
+### TÍTULO IV (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 #### CAPÍTULO I DOS PODERES MUNICIPAIS
 
-#### CAPÍTULO I
+#### CAPÍTULO I (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **Art. 12.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
@@ -287,13 +295,17 @@ e) (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de d
 
 Lei Orgânica.
 
+**Parágrafo único** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 #### CAPÍTULO II DO PODER LEGISLATIVO
 
-#### CAPÍTULO II
+#### CAPÍTULO II (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 ##### Seção I DA CÂMARA MUNICIPAL
 
-##### Seção I
+##### Seção I (Revogado)
+
+Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **Art. 13.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
@@ -302,6 +314,8 @@ Lei Orgânica.
 **Art. 13.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **Parágrafo único** Cada legislatura terá a duração de 4 (quatro) anos.
+
+**Parágrafo único** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **Art. 14.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
@@ -347,9 +361,11 @@ De 200.001 a 400.000 habitantes.................................................
 
 Alteração feita pelo Art. 1º. - Emenda a Lei Orgânica nº 2, de 24 de fevereiro de 1999.
 
+**Parágrafo único** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 ##### Seção II DA POSSE
 
-##### Seção II
+##### Seção II (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **Art. 16.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
@@ -375,7 +391,7 @@ Alteração feita pelo Art. 1º. - Emenda a Lei Orgânica nº 2, de 24 de fevere
 
 ##### Seção III DA ELEIÇÃO DA MESA
 
-##### Seção III
+##### Seção III (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **Art. 17.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
@@ -409,7 +425,7 @@ Alteração feita pelo Art. 1º. - Emenda a Lei Orgânica nº 2, de 24 de fevere
 
 ##### Seção IV DAS ATRIBUIÇÕES DA CÂMARA MUNICIPAL
 
-##### Seção IV
+##### Seção IV (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **Art. 18.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
@@ -418,6 +434,8 @@ Alteração feita pelo Art. 1º. - Emenda a Lei Orgânica nº 2, de 24 de fevere
 **Art. 18.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 I – assuntos de interesse local, inclusive suplementando a legislação federal e a estadual, principalmente no que diz respeito:
+
+I – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 a) à saúde, a assistência pública e a proteção e garantia das pessoas portadoras de deficiências;
 
@@ -509,7 +527,11 @@ x) (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de d
 
 II – tributos municipais, bem como autorizar isenções e anistias fiscal e a remissão da dívida.
 
+II – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 III – orçamento anual, plano plurianual e diretrizes orçamentárias, bem como autorizar a abertura de créditos suplementares e especiais;
+
+III – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 IV – obtenção e concessão de empréstimos e operações de crédito, bem como a forma e os meios de pagamento;
 
@@ -571,9 +593,15 @@ XVI – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12
 
 I – eleger sua Mesa Diretora, bem como destituí-la na forma desta Lei Orgânica e do Regimento Interno;
 
+I – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 II – elaborar o seu Regimento Interno;
 
+II – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 III – fixar a remuneração do Prefeito, do Vice-Prefeito e dos Vereadores, observando-se o disposto no inciso V do artigo da Constituição Federal e o estabelecido nesta Lei Orgânica;
+
+III – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 IV – exercer com o auxílio do Tribunal de Contas ou órgão estadual competente, a fiscalização financeira, orçamentária, operacional e patrimonial do Município;
 
@@ -699,7 +727,7 @@ XXV – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12
 
 ##### Seção V DO EXAME DAS CONTAS MUNICIPAIS
 
-##### Seção V
+##### Seção V (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **Art. 20.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
@@ -721,9 +749,15 @@ XXV – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12
 
 I – conter a identificação, qualificação e endereço completo do reclamante;
 
+I – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 II – ser apresentada em 4 (quatro) vias no Protocolo da Câmara;
 
+II – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 III – conter elementos e provas nas quais se fundamenta o reclamante;
+
+III – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **§ 4º** As vias da reclamação apresentada no protocolo da Câmara terão a seguinte destinação:
 
@@ -731,9 +765,15 @@ III – conter elementos e provas nas quais se fundamenta o reclamante;
 
 I – a primeira via deverá ser encaminhada pela Câmara ao Tribunal de Contas ou órgão equivalente, mediante ofício;
 
+I – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 II – a segunda via deverá ser anexada as cotas à disposição do público pelo prazo que restar ao exame e apreciação;
 
+II – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 III – a terceira via se constituirá em recibo do reclamante e deverá ser autenticada pelo servidor que a receber no protocolo;
+
+III – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 IV – a quarta via será arquivada na Câmara Municipal.
 
@@ -751,7 +791,7 @@ IV – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 
 
 ##### Seção VI DA REMUNERAÇÃO DOS AGENTES POLÍTICOS
 
-##### Seção VI
+##### Seção VI (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **Art. 22.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
@@ -819,7 +859,7 @@ g) (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de d
 
 ##### Seção VII DAS ATRIBUIÇÕES DA MESA
 
-##### Seção VII
+##### Seção VII (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **Art. 23.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
@@ -829,7 +869,11 @@ g) (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de d
 
 I – enviar ao Prefeito Municipal, ate o primeiro dia de março, às contas do exercício anterior;
 
+I – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 II – propor ao Plenário projetos de resolução:
+
+II – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 a) de qualquer natureza de interesse da Câmara Municipal;
 
@@ -840,6 +884,8 @@ b) que criem, transformem e extingam cargos, empregos ou funções da Câmara Mu
 b) (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 III – propor projetos de leis dispondo sobre a abertura de créditos suplementares ou especiais, através da anulação parcial ou total de outras dotações orçamentarias da Câmara;
+
+III – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 IV – Suplementar por resolução, as dotações orçamentárias da Câmara Municipal, observando o limite da autorização da
 
@@ -861,9 +907,11 @@ VII – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12
 
 **Parágrafo único** A Mesa decidirá por maioria de seus membros.
 
+**Parágrafo único** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 ##### Seção VIII DO PRESIIDENTE DA CÂMARA MUNICIPAL
 
-##### Seção VIII
+##### Seção VIII (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **Art. 24.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
@@ -873,9 +921,15 @@ VII – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12
 
 I – representar a Câmara Municipal;
 
+I – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 II – dirigir, executar e disciplinar os trabalhos legislativos e administrativos da Câmara;
 
+II – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 III – interpretar e fazer cumprir o Regimento Interno;
+
+III – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 IV – promulgar as resoluções e os decretos legislativos, bem como as leis que receberem sanção tácita e aquelas, cujo veto tenha sido rejeitado pelo Plenário e não tenham sido promulgadas pelo Prefeito Municipal;
 
@@ -925,13 +979,21 @@ XIII – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 1
 
 I – na eleição da Mesa Diretora;
 
+I – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 II – quando a matéria exigir, para a sua aprovação, o voto favorável de dois terços ou de maioria absoluta dos membros da Câmara;
+
+II – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 III – quando ocorrer empate em qualquer votação do Plenário.
 
+III – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 ##### Seção IX DO VICE-PRESIDENTE DA CÂMARA MUNICIPAL
 
-##### Seção IX
+##### Seção IX (Revogado)
+
+Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **Art. 26.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
@@ -941,13 +1003,19 @@ III – quando ocorrer empate em qualquer votação do Plenário.
 
 I – substituir o Presidente da Câmara em suas faltas, ausências, impedimentos ou licenças;
 
+I – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 II – promulgar e fazer publicar, obrigatoriamente, as resoluções e os decretos legislativos sempre que o Presidente, ainda que se ache em exercício, deixar de fazê-lo no prazo estabelecido;
+
+II – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 III – promulgar e fazer publicar, obrigatoriamente, as leis quando o Prefeito e o Presidente da Câmara, sucessivamente, tenham deixado de fazê-lo, sob pena de perda do mandato de membro da Mesa.
 
+III – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 ##### Seção X DO SECRETÁRIO DA CÂMARA MUNICIPAL
 
-##### Seção X
+##### Seção X (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **Art. 27.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
@@ -957,9 +1025,15 @@ III – promulgar e fazer publicar, obrigatoriamente, as leis quando o Prefeito 
 
 I – redigir a ata das sessões secretas e das reuniões da Mesa;
 
+I – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 II – acompanhar e supervisionar a redação das atas das demais sessões e proceder a sua leitura;
 
+II – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 III – fazer a chamada dos Vereadores;
+
+III – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 IV – registrar, em livro próprio, os precedentes firmados na aplicação do Regimento Interno;
 
@@ -975,7 +1049,7 @@ VI – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 
 
 ##### Seção XI DAS COMISSÕES
 
-##### Seção XI
+##### Seção XI (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **Art. 28.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
@@ -993,9 +1067,15 @@ VI – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 
 
 I – discutir, dar parecer e votar projeto de lei, na forma do Regimento Interno;
 
+I – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 II – realizar audiências públicas com entidades da sociedade;
 
+II – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 III – convocar Secretários Municipais ou ocupantes de cargos da mesma natureza ou outro servidor municipal para prestar informações sobre assuntos inerentes às suas atribuições;
+
+III – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 IV – receber petições, reclamações, representações ou queixas de qualquer pessoa contra atos ou omissões das autoridades ou entidades públicas;
 
@@ -1027,9 +1107,11 @@ VII – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12
 
 **Parágrafo único** O Presidente da Câmara enviara o pedido ao Presidente da e comisso respectiva, a quem caber a deferir ou indeferir o requerimento, indicando, se for o caso, dia e hora para pronunciamento e seu tempo de duração.
 
+**Parágrafo único** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 ##### Seção XII DAS SESSÕES
 
-##### Seção XII
+##### Seção XII (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **Art. 31.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
@@ -1073,6 +1155,8 @@ VII – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12
 
 **Parágrafo único** Considerar-se-á presente à sessão o Vereador que assinar o livro de presente, ou algo que o corresponda, até o início da ordem do dia e participar das votações.
 
+**Parágrafo único** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 **Art. 35.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **Art. 35.** A convocação extraordinária da Câmara Municipal dar-se-á:
@@ -1081,19 +1165,27 @@ VII – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12
 
 I – pelo Prefeito Municipal, quando este a entender necessária;
 
+I – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 II – pelo Presidente da Câmara;
+
+II – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 III – a requerimento da maioria absoluta dos membros da Câmara.
 
+III – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 **Parágrafo único** Na sessão legislativa extraordinária, a Câmara Municipal deliberará somente sobre a matéria para a qual foi convocada.
+
+**Parágrafo único** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 ##### Seção XIII DOS VEREADORES
 
-##### Seção XIII
+##### Seção XIII (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 ###### Subseção I DISPOSIÇÕES GERAIS
 
-###### Subseção I
+###### Subseção I (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **Art. 36.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
@@ -1115,7 +1207,9 @@ III – a requerimento da maioria absoluta dos membros da Câmara.
 
 ###### Subseção II DAS IMCOMPATIBILIDADES
 
-###### Subseção II
+###### Subseção II (Revogado)
+
+Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **Art. 39.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
@@ -1124,6 +1218,8 @@ III – a requerimento da maioria absoluta dos membros da Câmara.
 **Art. 39.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 I – desde a expedição do diploma:
+
+I – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 a) firmar ou manter contrato com o Município, suas autarquias,-empresas públicas, sociedades de economia mista, fundações ou empresas concessionárias de serviços públicos municipais, salvo casos previstos em lei;
 
@@ -1134,6 +1230,8 @@ b) aceitar ou exercer cargo, função ou emprego remunerado, inclusive os de que
 b) (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 II – desde a posse:
+
+II – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 a) ser próprietários, controladores ou diretores de empresa que goze de favor decorrente de contrato celebrado com o Mulicl-pio ou nela exercer função remunerada;
 
@@ -1155,9 +1253,15 @@ c) (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de d
 
 I – que infringir qualquer das proibições estabelecidas no a artigo anterior;
 
+I – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 II – cujo procedimento for declarado incompatível com o decoro parlamentar;
 
+II – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 III – que deixar de comparecer, em cada ano legislativo, à terça parte das sessões ordinárias da Câmara, salvo em caso de licença ou de missão oficial autorizada;
+
+III – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 IV – que perder ou tiver suspensos os direitos políticos;
 
@@ -1193,7 +1297,7 @@ VIII – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 1
 
 ###### Subseção III DO VEREADOR SERVIDOR PÚBLICO
 
-###### Subseção III
+###### Subseção III (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **Art. 41.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
@@ -1203,9 +1307,11 @@ VIII – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 1
 
 **Parágrafo único** O Vereador ocupante de cargo, emprego ou função pública municipal inamovível de ofício pelo tempo de duração de seu mandato.
 
+**Parágrafo único** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 ###### Subseção IV DAS LICENÇAS
 
-###### Subseção IV
+###### Subseção IV (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **Art. 42.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
@@ -1215,9 +1321,15 @@ VIII – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 1
 
 I – por motivo de saúde, devidamente comprovados;
 
+I – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 II – para tratar de interesse particular, desde que o período de licença não ultrapasse a 120 (cento e vinte)dias por ano;
 
+II – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 III – a licença de que trata o inciso anterior poderá ser exercitada em duas etapas de 60 (sessenta) dias consecutivos cada uma.
+
+III – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **§ 1º** Nos casos previstos nos incisos II e III , não poderá o Vereador reassumir antes que se tenha escoado o prazo de sua licença.
 
@@ -1237,7 +1349,7 @@ III – a licença de que trata o inciso anterior poderá ser exercitada em duas
 
 ###### Subseção V DA CONVOCAÇÃO DOS SUPLENTES
 
-###### Subseção V
+###### Subseção V (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **Art. 43.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
@@ -1263,11 +1375,11 @@ III – a licença de que trata o inciso anterior poderá ser exercitada em duas
 
 ##### Seção XIV DO PROCESSO LEGISLATIVO
 
-##### Seção XIV
+##### Seção XIV (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 ###### Subseção I DISPOSIÇÕES GERAIS
 
-###### Subseção I
+###### Subseção I (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **Art. 44.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
@@ -1277,9 +1389,15 @@ III – a licença de que trata o inciso anterior poderá ser exercitada em duas
 
 I – emendas à Lei Orgânica Municipal;
 
+I – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 II – leis complementares;
 
+II – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 III – leis ordinárias;
+
+III – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 IV – decretos legislativos;
 
@@ -1307,7 +1425,7 @@ IX – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 
 
 ###### Subseção II DAS EMENDAS Á LEI ORGÂNICA MUNICIPAL
 
-###### Subseção II
+###### Subseção II (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **Art. 45.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
@@ -1317,9 +1435,15 @@ IX – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 
 
 I – da maioria dos membros da Câmara Municipal;
 
+I – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 II – do Prefeito Municipal;
 
+II – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 III – de iniciativa popular, encabeçada por entidades organizadas, contendo pelo menos a metade de sua diretoria e um mínimo - de 50 (cinquenta) assinaturas de pessoas inscritas como eleitoras do Município.
+
+III – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **§ 1º** A proposta de emenda a Lei Orgânica Municipal sara discutida e votada em dois turnos de discussão e votação considerando-se aprova da quando obtiver, em ambos, dois terços dos votos dos membros da Câmara.
 
@@ -1331,7 +1455,7 @@ III – de iniciativa popular, encabeçada por entidades organizadas, contendo p
 
 ###### Subseção III DAS LEIS
 
-###### Subseção III
+###### Subseção III (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **Art. 46.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
@@ -1347,9 +1471,15 @@ III – de iniciativa popular, encabeçada por entidades organizadas, contendo p
 
 I – rejime jurídico dos servidores;
 
+I – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 II – criação de cargos, empregos e funções na Administração direta e autarquica do Município, ou aumento de sua remuneração;
 
+II – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 III – orçamento anual, diretrizes orçamentárias e plano plurianual;
+
+III – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 IV – criação, estruturação e atribuições dos órgão da Administração direta do Município;
 
@@ -1381,9 +1511,15 @@ IV – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 
 
 I – Código Tributário Municipal;
 
+I – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 II – Código de Obras ou de Edificações;
 
+II – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 III – Código de Posturas;
+
+III – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 IV – Código de Zoneamento;
 
@@ -1402,6 +1538,8 @@ VII – Regime jurídico dos servidores.
 VII – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **Parágrafo único** As leis complementares exigem para a sua aprovação o voto favorável da maioria absoluta dos membros da Câmara.
+
+**Parágrafo único** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **Art. 50.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
@@ -1445,7 +1583,11 @@ emenda não descaracterize os seus objetivos.
 
 I – nos projetos de iniciativa popular e nos de iniciativa exclusiva do Prefeito Municipal, ressalvados, neste caso, os projetos de leis orçamentárias;
 
+I – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 II – nos projetos sobre organização dos seviços administrativos da Câmara Municipal.
+
+II – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **Art. 53.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
@@ -1511,7 +1653,7 @@ II – nos projetos sobre organização dos seviços administrativos da Câmara 
 
 ###### Subseção IV DAS RESOLUÇÕES E DECRETOS LEGISLATIVOS
 
-###### Subseção IV
+###### Subseção IV (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **Art. 56.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
@@ -1520,6 +1662,8 @@ II – nos projetos sobre organização dos seviços administrativos da Câmara 
 **Art. 56.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **Parágrafo único** A resolução quando elaborada pela Mesa da Câmara independerá de parecer das Comissoes Permanentes.
+
+**Parágrafo único** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **Art. 57.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
@@ -1535,11 +1679,11 @@ II – nos projetos sobre organização dos seviços administrativos da Câmara 
 
 #### CAPÍTULO III DO PODER EXECUTIVO
 
-#### CAPÍTULO III
+#### CAPÍTULO III (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 ##### Seção I DO PREFEITO MUNICIPAL
 
-##### Seção I
+##### Seção I (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **Art. 59.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
@@ -1593,9 +1737,11 @@ a Mesa não se compuser, perante o Presidente, provisório referido no parágraf
 
 **Parágrafo único** A recusa do Presidente em assumir a Prefeitura implicará em perda do mandato que ocupa na Mesa Dietora.
 
+**Parágrafo único** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 ##### Seção II DAS PROIBIÇÕES
 
-##### Seção II
+##### Seção II (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **Art. 63.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
@@ -1605,9 +1751,15 @@ a Mesa não se compuser, perante o Presidente, provisório referido no parágraf
 
 I – firmar ou manter contrato com o município ou com suas autarquias, empresas públicas, sociedades de economia mista, fundações ou empresas concessionárias de serviço público municipal, salvo casos previstos em lei;
 
+I – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 II – aceitar ou exercer cargo, função ou emprego remunerado, inclusive os de que seja demissível "ad nutum", na administração Pública, direta ou indireta, ressalvala a posse em virtude de concurso publico, aplicando-se, nesta hipotese, o disposto no artigo 38 da Constituição Federal;
 
+II – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 III – ser titular de mais de um mandato eletivo;
+
+III – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 IV – patrocinar causas em que seja interessada qualquer das entidades mencionadas no inciso I deste artigo;
 
@@ -1629,9 +1781,11 @@ VI – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 
 
 **Parágrafo único** No caso de vacância do cargo de Prefeito e assunção do Vice--Prefeito, este ficará sujeito a todas as restrições expendidas no artigo 63.
 
+**Parágrafo único** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 ##### Seção III DAS LICENÇAS
 
-##### Seção III
+##### Seção III (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **Art. 65.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
@@ -1653,6 +1807,8 @@ VI – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 
 
 **Parágrafo único** No caso deste artigo e de ausência em missão oficial, o Prefeito licenciado fará jus a sua remureração integral.
 
+**Parágrafo único** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 **Art. 68.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **Art. 68.** Prefeito, como servidor público, terá direito a 30 (trinta) dias de férias por ano, vedada, porém, a conversão em dinheiro.
@@ -1661,9 +1817,11 @@ VI – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 
 
 **Parágrafo único** Para a consumação das férias o Prefeito deverá requerê-las à Câmara, em período legislativo ativo com pelo menos 30 (trinta) dias de antecedência.
 
+**Parágrafo único** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 ##### Seção IV DAS ATRIBUIÇÕES DO PREFEITO
 
-##### Seção IV
+##### Seção IV (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **Art. 69.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
@@ -1673,9 +1831,15 @@ VI – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 
 
 I – representar o Município em Juízo ou fora dele;
 
+I – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 II – exercer a direção superior da Admiristração Pública Municipal;
 
+II – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 III – iniciar o processo legislativo, na forma e nos casos previstos nesta Lei Orgãnica;
+
+III – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 IV – sancionar, pronulgar e fazer publicar as leis aprovadas pela Câmara e expedir decretos e regulamentos para sua fiel execução;
 
@@ -1779,9 +1943,15 @@ XXIV – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 1
 
 I – dívidas do Município, por credor, com as datas dos respectivos vencimentos, inclusive das dívidas a longo prazo e encargos decorrentes de operações de crédito, informando sobre a capacidade da Administração municipal realizar operaçõees de crédito de qualquer natureza;
 
+I – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 II – medidas necessárias a regularização da contas municipais, perante o Tribunal de Contas ou orgão equivalente, se for caso;
 
+II – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 III – prestações de contas de convênios celebrados com organismos da União e do Estado, bem como do recebimento de subvenções ou auxílios;
+
+III – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 IV – situação dos contratos com concessionárias e permissionárias de serviços públicos;
 
@@ -1823,7 +1993,7 @@ VIII – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 1
 
 ##### Seção VI DOS AUXILIARES DIRETOS DO PREFEITO MUNICIPAL
 
-##### Seção VI
+##### Seção VI (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **Art. 72.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
@@ -1845,7 +2015,7 @@ VIII – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 1
 
 ##### Seção VII DA CONSULTA POPULAR
 
-##### Seção VII
+##### Seção VII (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **Art. 75.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
@@ -1887,11 +2057,11 @@ de distrito e 5% dos eleitores retro mencionados se o assunto for de ambito muni
 
 ### TÍTULO V DA ADMINISTRAÇÃO MUNICIPAL
 
-### TÍTULO V
+### TÍTULO V (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 #### CAPÍTULO I DISPOSIÇÕES GERAIS
 
-#### CAPÍTULO I
+#### CAPÍTULO I (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **Art. 79.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
@@ -1900,6 +2070,8 @@ de distrito e 5% dos eleitores retro mencionados se o assunto for de ambito muni
 **Art. 79.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **Parágrafo único** O regime único e o plano de carreira do servidor público municipal decorrerá dos seguinte princípios:
+
+**Parágrafo único** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 a) valorização e dignificação da função do servidor;
 
@@ -2019,6 +2191,8 @@ c) (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de d
 
 **Parágrafo único** Os serviços referidos neste artigo são extensivos aos aposentados e pensionistas
 
+**Parágrafo único** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 **Art. 89.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **Art. 89.** O Município poderá associar-se a sistema previdenciário existente, do Estado ou da União, ou implantar o seu próprio sistema de previdência e assistencia social, individualmerte ou consorciado com outros Municípios.
@@ -2081,7 +2255,7 @@ terceiros, assegurado o direito de regresso contra o responsável nos casos de d
 
 #### CAPÍTULO II DOS SECRETÁRIOS MUNICIPAIS
 
-#### CAPÍTULO II
+#### CAPÍTULO II (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **Art. 98.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
@@ -2095,9 +2269,15 @@ terceiros, assegurado o direito de regresso contra o responsável nos casos de d
 
 I – na área de suas atribuições, exercer orientação, coordenação e supervisão dos orgãos e entidades adminitrativas do município, e referendar atos e decretos assinados pelo Prefeito Municipal, que tratem de assuntos ligados à sua pasta;
 
+I – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 II – expedir instruções para a execução de leis, decretos e regulamentos;
 
+II – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 III – apresentar ao Prefeito Municipal e a Câmara Municipal, relatório anual de sua gestão na Secretaria, pUblicando-o obrigatóriamente no Orgão oficial do Município;
+
+III – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 IV – praticar atos da sua pasta inseridos em lei ou delegados pelo Prefeito Municipal;
 
@@ -2113,7 +2293,7 @@ V – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 d
 
 #### CAPÍTULO III DOS ATOS MUNICIPAIS
 
-#### CAPÍTULO III
+#### CAPÍTULO III (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **Art. 99.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
@@ -2140,6 +2320,8 @@ V – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 d
 **Art. 100.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 I – mediante decreto, numerado, em ordem cronológica, quando se tratar de:
+
+I – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 a) regulamentação de lei;
 
@@ -2199,6 +2381,8 @@ o) (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de d
 
 II – mediante portaria, quando se tratar de:
 
+II – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 a) provimento e vacância de cargos públicos e demais atos de efeito individual relativos aos servidores municipais;
 
 a) (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
@@ -2229,9 +2413,11 @@ g) (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de d
 
 **Parágrafo único** Poderão ser delegados os atos constantes do item II deste artigo.
 
+**Parágrafo único** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 #### CAPÍTULO IV DOS TRIBUTOS MUNICIPAIS
 
-#### CAPÍTULO IV
+#### CAPÍTULO IV (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **Art. 101.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
@@ -2240,6 +2426,8 @@ g) (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de d
 **Art. 101.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 I – impostos sobre:
+
+I – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 a) propriedade predial e territorial urbana;
 
@@ -2259,7 +2447,11 @@ d) (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de d
 
 II – taxas, em razão do exercício do poder de polícia ou pela utilização, efetiva ou potencial, de serviços públicos específicos ou divisíveis, prestados ao contribuinte ou postos à sua disposição;
 
+II – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 III – contribuição de melhoria, decorrente de obras públicas.
+
+III – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **Art. 102.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
@@ -2269,9 +2461,15 @@ III – contribuição de melhoria, decorrente de obras públicas.
 
 I – cadastramento dos contribuintes e das atividades econômicas;
 
+I – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 II – lançamento dos tributos;
 
+II – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 III – fiscalização do cumprimento das obrigações tributárias;
+
+III – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 IV – inscrição dos inadimplentes em dívida ativa e respectiva cobrança amigável ou encaminhamento para cobrança judicial.
 
@@ -2286,6 +2484,8 @@ atribuição de decidir, em grau de recurso, as reclamações sobre lançamentos
 **Art. 103.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **Parágrafo único** Enquanto não for criado o Orgão previsto neste artigo, os recursos serão decididos pelo Prefeito Municipal.
+
+**Parágrafo único** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **Art. 104.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
@@ -2311,7 +2511,11 @@ atribuição de decidir, em grau de recurso, as reclamações sobre lançamentos
 
 I – quando a variação de custos for inferior ou igual aos índices oficiais de atualização monetária, poderá ser realizada mensalmente;
 
+I – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 II – quando a variação de custos for superior àqueles índices, a atualização poderá ser feita mensalmente ate esse limite, ficando o percentual restante para ser atualizado por meio de lei que deverá estar em vigor antes do início do exercício subseqüente.
+
+II – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **Art. 105.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
@@ -2347,9 +2551,11 @@ II – quando a variação de custos for superior àqueles índices, a atualiza�
 
 ocorrida sob sua rerponsabilidade, cumprindo-lhe indenizar o Município do valor dos créditos prescritos ou não lançados.
 
+**Parágrafo único** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 #### CAPÍTULO V DOS PREÇOS PÚBLICOS
 
-#### CAPÍTULO V
+#### CAPÍTULO V (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **Art. 110.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
@@ -2359,6 +2565,8 @@ ocorrida sob sua rerponsabilidade, cumprindo-lhe indenizar o Município do valor
 
 **Parágrafo único** Os preços devidos pela utilização de bens e serviços municipais deverão ser fixados de modo a cobrir rs custos dos respectivos serviços e reajustados sempre que se tonarem deficitários.
 
+**Parágrafo único** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 **Art. 111.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **Art. 111.** Lei municipal estabelecerá outros critérios para a fixação de preços públicos.
@@ -2367,11 +2575,11 @@ ocorrida sob sua rerponsabilidade, cumprindo-lhe indenizar o Município do valor
 
 #### CAPÍTULO VI DOS ORÇAMENTOS
 
-#### CAPÍTULO VI
+#### CAPÍTULO VI (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 ##### Seção I DISPOSIÇÕES GERAIS
 
-##### Seção I
+##### Seção I (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **Art. 112.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
@@ -2381,9 +2589,15 @@ ocorrida sob sua rerponsabilidade, cumprindo-lhe indenizar o Município do valor
 
 I – o plano plurianual;
 
+I – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 II – as diretrizes orçamentárias;
 
+II – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 III – os orçamentos anuais.
+
+III – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **§ 1º** plano plurianual compreenderá:
 
@@ -2391,9 +2605,15 @@ III – os orçamentos anuais.
 
 I – diretrizes, objetivos e metas para as ações municipais de execução plurianual;
 
+I – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 II – investimentos de execução plurianual;
 
+II – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 III – gastos com a execução de programas de duração continuada.
+
+III – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **§ 2º** As diretrizes orçamentárias compreenderão:
 
@@ -2401,9 +2621,15 @@ III – gastos com a execução de programas de duração continuada.
 
 I – as prioridades da Administração Pública Municipal, quer de Orgãos da Administração direta, que da Administraçao indireta, com as respectivas metas, incluindo a despesa de capital para o exercício financeiro subsequente;
 
+I – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 II – orientações para a elaboração da lei orçamentária anual;
 
+II – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 III – alterações na legislação tributária;
+
+III – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 IV – autorização para a concessão de qualquer vantagem ou aumento de remuneração; criaçao de cargos ou alterações de estrutura de carreiras, bem como a demissão de pessoal a qualquer título, pelas unidades governamentais da Administração direta ou indireta, inclusive as fUndacões instituídas e mantidas pelo Poder Público Municipal, ressalvadas as empresas públicas e as sociedades de economia mista.
 
@@ -2415,9 +2641,15 @@ IV – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 
 
 I – o orçamento fiscal da Administração direta municipal, incluindo os seus fundos especiais;
 
+I – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 II – os orçamentos das entidades de Administração indireta, inclusive eas fundações intituídas pelo Poder Público Municipal;
 
+II – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 III – o orçamento de investimentos das empresas em que o Município, direta ou indiretamente, detenha a maioria do capital social com direito a voto;
+
+III – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 IV – o orçamento da seguridade social, abrangendo todas as entidades e Orgãos a ela vinpulados, da Administração direta ou indireta, inclusive fundações e matidas pelo Poder Público Municipal.
 
@@ -2437,7 +2669,7 @@ IV – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 
 
 ##### Seção II DAS VEDAÇÕES ORÇAMENTÁRIAS
 
-##### Seção II
+##### Seção II (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **Art. 115.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
@@ -2447,9 +2679,15 @@ IV – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 
 
 I – a inclusão de dispositivo estranhos à revisão da receita e fixação da despesa, excluindo-se as autorizações para abertura de créditos adicionais suplementares e contratações de operações de crédito de qualquer natureza e objetivo.
 
+I – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 II – o início de programas ou projetos não incluídos no orçamento anual;
 
+II – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 III – a realização de despesas ou a assunção e obrigações diretas que excedam os créditos orçamentários originais ou adicionais.
+
+III – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 IV – a realização de operações de crédito que excedam o montante das despesas de capital, ressalvadas as autorizadas mediante créditos suplementares ou especiais, aprovados pela Câmara Municipal, por maioria absoluta;
 
@@ -2485,7 +2723,7 @@ IX – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 
 
 ##### Seção III DAS EMENDAS AOS PROJETOS ORÇAMENTÁRIOS
 
-##### Seção III
+##### Seção III (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **Art. 116.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
@@ -2499,7 +2737,11 @@ IX – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 
 
 I – examinar e emitir parecer sovre os projetos de plano plurianual, diretrizes orçamentárias e orçamento anual e sobre as contas do Município apresentadas anualmente pelo Prefeito.
 
+I – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 II – examinar e emitir parecer sobre os danos e programas municipais, acompanhar e fiscalizar as operações resultantes ou não da execução do orçamento, sem prejuízo das demais comissões criadas pela Câmara Municipal;
+
+II – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **§ 2º** As emendas serão apresentadas na comissão de orçamento e finanças, que sobre elas emitirá parecer, e apreciadas, na forma do Regimento Interno, pelo Plenário da Câmara Municipal.
 
@@ -2511,7 +2753,11 @@ II – examinar e emitir parecer sobre os danos e programas municipais, acompanh
 
 I – sejam compatíveis com o plano plurimual e com a lei de diretrizes orçamentárias;
 
+I – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 II – indiquem os recursos necessários, admitidos apenas os provenientes de anulação de despesas, excluídas as que incidem sobre:
+
+II – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 a) dotações para pessoal e seus encargos;
 
@@ -2526,6 +2772,8 @@ c) transferências tributárias para autarquias e fundações instituídas e man
 c) (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 III – sejam relacionadas:
+
+III – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 a) com correção de erros ou omissões;
 
@@ -2557,7 +2805,7 @@ b) (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de d
 
 ##### Seção IV DA EXECUÇÃO ORÇAMENTÁRIA
 
-##### Seção IV
+##### Seção IV (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **Art. 117.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
@@ -2579,9 +2827,15 @@ b) (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de d
 
 I – pelos créditos adicionais, suplementares, especiais e extraordinários;
 
+I – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 II – pelos remanejamentos, transferências; e transposições de recursos de uma categoria de programação para outra.
 
+II – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 **Parágrafo único** O remanejamento, a transferência e transposição somente se realizarão quando autorizado em lei específica que contenha a justificativa.
+
+**Parágrafo único** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **Art. 120.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
@@ -2595,9 +2849,15 @@ II – pelos remanejamentos, transferências; e transposições de recursos de u
 
 I – despesas relativas a pessoal e seus encargos;
 
+I – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 II – contribuições para o PASEP;
 
+II – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 III – amortização, juros e serviços de empréstimos e financiamentos obtidos;
+
+III – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 IV – despesas relativas a consumo de água, energia elétrica, utilização dos serviços de telefone, postais e telegráficos e outros que vierem a ser definidos per atos normativos próprios.
 
@@ -2609,7 +2869,7 @@ IV – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 
 
 ##### Seção V DA GESTÃO DE TESOURARIA
 
-##### Seção V
+##### Seção V (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **Art. 121.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
@@ -2619,6 +2879,8 @@ IV – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 
 
 **Parágrafo único** A Câmara Municipal terá a sua própria tesouraria, por onde movimentará os recursos que lhe forem liberados.
 
+**Parágrafo único** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 **Art. 122.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **Art. 122.** As disponibilidades de caixa do Município e de suas entidades de Administração indireta, inclusive dos fundos especiais e fundações instituídas e mantidas pelo Poder Público Municipal, serão depositadas em instituições financeiras oficiais.
@@ -2626,6 +2888,8 @@ IV – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 
 **Art. 122.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **Parágrafo único** As arrecadações das receitas próprias do Município e de suas entidades de Administração indireta poderão ser feitas através da rede bancária privada, mediante convênio.
+
+**Parágrafo único** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **Art. 123.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
@@ -2635,7 +2899,7 @@ IV – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 
 
 ##### Seção VI DA ORGANIZAÇÃO CONTÁBIL
 
-##### Seção VI
+##### Seção VI (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **Art. 124.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
@@ -2651,9 +2915,11 @@ IV – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 
 
 **Parágrafo único** A contabilidade da Câmara Municipal encaminhará as suas demonstrações até o dia 15 (quinze) de cada mês subseqüente ao vencido, para fins de incorporação à contabiliiade central na Prefeitura.
 
+**Parágrafo único** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 ##### Seção VII DAS CONTAS MUNICIPAIS
 
-##### Seção VII
+##### Seção VII (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **Art. 126.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
@@ -2663,9 +2929,15 @@ IV – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 
 
 I – demonstrações contábeis, orçamentárias e financeiras da Administração direta e indireta, inclusive dos fundos especiais e das fundações instituídas e mantidos pelo Poder PUblico;
 
+I – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 II – demonstrações contábeis, orçamentárias e financeiras consolidadas dos Orgãos da Administração direta com as dos fundos especiais, das fundações e das autarquias, insti - tuídas e mantidos pelo Poder Público Municipal;
 
+II – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 III – demonstrações contábeis, orçamentárias e financeiras consolidadas das empresas municipais;
+
+III – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 IV – notas explicativas às demonstrações de que trata este artigo;
 
@@ -2677,7 +2949,7 @@ V – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 d
 
 ##### Seção VIII DA PRESTAÇÃO E TOMADA DE CONTAS
 
-##### Seção VIII
+##### Seção VIII (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **Art. 127.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
@@ -2695,7 +2967,7 @@ V – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 d
 
 ##### Seção IX DO CONTROLE INTERNO INTEGRADO
 
-##### Seção IX
+##### Seção IX (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **Art. 128.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
@@ -2705,13 +2977,19 @@ V – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 d
 
 I – avaliar o cumprimento das metas previstas no plano plurianual e a execução dos programas do Governo Municipal;
 
+I – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 II – comprovar a legalidade e avaliar os resultados, quanto à eficácia e à eficiencia, da gestão orçamentária, financeira e patrimonial nas entidades da Administração municipal, bem como da aplicação de recursos públicos municipais por entidades de direito privado;
+
+II – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 III – exercer controle dos empréstimos e dos financiamentos, avais e garantias, bem como dos direitos e deveres do Município.
 
+III – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 #### CAPÍTULO VII DA ADMINISTRAÇÃO DOS BENS PATRIMONIAIS
 
-#### CAPÍTULO VII
+#### CAPÍTULO VII (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **Art. 129.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
@@ -2733,6 +3011,8 @@ III – exercer controle dos empréstimos e dos financiamentos, avais e garantia
 
 **Parágrafo único** As áreas transferidas ao Município em decorrência da aprovação de loteamentos serão consideradas bens dominiais enquanto não se efetivarem benfeitorias que lhes dâm outra destinação.
 
+**Parágrafo único** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 **Art. 132.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **Art. 132.** O uso de bens municipais por terceiros poderá ser feito mediante concessão, permissão ou autorização, conforme interesse público o exigir.
@@ -2740,6 +3020,8 @@ III – exercer controle dos empréstimos e dos financiamentos, avais e garantia
 **Art. 132.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **Parágrafo único** O Município poderá ceder seus bens a outos entes públicos, inclusive os da Administração indireta, desde que atendido o interesse público.
+
+**Parágrafo único** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **Art. 133.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
@@ -2787,9 +3069,11 @@ decreto.
 
 **Parágrafo único** A concorrência poderá ser dispensada quando o uso se destinar a concessionário de serviço público, a entidades assistenciais, ou verificar-se relevante interesse público na concessão, devidamente justificado.
 
+**Parágrafo único** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 #### CAPÍTULO VIII DAS OBRAS E SERVIÇOS PÚBLICOS
 
-#### CAPÍTULO VIII
+#### CAPÍTULO VIII (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **Art. 138.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
@@ -2805,9 +3089,15 @@ decreto.
 
 I – o respectivo projeto;
 
+I – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 II – o orçamento do seu custo;
 
+II – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 III – a indicação dos recursos financeiros para o atendimento das respectivas despesas;
+
+III – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 IV – a viabilidade do empreendimento, sua conveniência e oportunidade para o interesse público.
 
@@ -2887,9 +3177,15 @@ b) (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de d
 
 I – planos e programas de expansão dos serviços;
 
+I – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 II – revisão da base de cálculo dos custos operacionais;
 
+II – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 III – política tarifária;
+
+III – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 IV – nível de atendidmento da população em termos de quantidade e qualidade;
 
@@ -2900,6 +3196,8 @@ V – mecanismos para atenção de pedidos e reclamações dos usuários, inclus
 V – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **Parágrafo único** Em se tratando de empresa concessionária ou permissionária de serviços públicos, a obrigatoriedade mencionada neste artigo deverá constar do contrato de concessão ou permissão.
+
+**Parágrafo único** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **Art. 144.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
@@ -2915,9 +3213,15 @@ V – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 d
 
 I – os direitos dos usuários, inclusive as hipóteses de gratuidade;
 
+I – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 II – as regras para a remuneração do capital e para garantir o equilíbrio econômico e financeiro do contrato;
 
+II – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 III – as normas que possam comprovar eficiência no atendimento do interesse público, bem como permitir a fiscalização do Município, de modo a manter o serviço contínuo, adequado e acessível;
+
+III – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 IV – as regras para orientar a revisão periódica das bases de cálculo dos custos operacionais e da remuneração do capital, ainda que estipulada em contrato anterior.
 
@@ -2933,6 +3237,8 @@ VI – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 
 
 **Parágrafo único** Na concessão ou na permissão de serviços públicos, o Município reprimirá qualquer forma de abuso do poder econômico, principalmente as que visem à dominação do mercado, á exploração monopolística e ao aumento abusivo de lucros.
 
+**Parágrafo único** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 **Art. 146.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **Art. 146.** As tarifas do serviços públicos prestados diretamente pelo Município ou por órgãos de sua Administração descentralizada serão fixadas pelo Prefeito Municipal, cabendo à Câmara Municipal definir os serviços que serão remunerados pelo custo, acima do custo e abaixo do custo, tendo em vista seu interesse econômico e social.
@@ -2940,6 +3246,8 @@ VI – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 
 **Art. 146.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **Parágrafo único** Na formação do custo dos serviços de natureza industrial computar-se-ão, além das despesas operacionais e administrativas, as reservas para depreciação e reposição dos equipamentos e instalações, bem como previsão para expansão dos serviços.
+
+**Parágrafo único** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **Art. 147.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
@@ -2949,6 +3257,8 @@ VI – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 
 
 **Parágrafo único** O Município deverá propiciar meios para criação, nos consórcios, de órgão consultivo constituído por cidadãos não pertencentes ao serviço público municipal.
 
+**Parágrafo único** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 **Art. 148.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **Art. 148.** Ao Município e facultado conveniar com a União ou com o Estado a prestação de serviços públicos de sua competência privativa, quan do lhe faltarem recursos técnicos ou financeiros para a execução do serviço em padrões adequados, ou quando houver interesse mútuo para a celebração do convênio.
@@ -2957,11 +3267,19 @@ VI – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 
 
 **Parágrafo único** Na celebração de convênios de que trata este artigo deverá o Município:
 
+**Parágrafo único** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 I – propor os planos de expansão dos serviços públicos;
+
+I – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 II – propor critérios para fixação de tarifas;
 
+II – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 III – realizar avaliação periódica da prestação dos serviços.
+
+III – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **Art. 149.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
@@ -2971,11 +3289,11 @@ III – realizar avaliação periódica da prestação dos serviços.
 
 #### CAPÍTULO IX DOS DISTRITOS
 
-#### CAPÍTULO IX
+#### CAPÍTULO IX (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 ##### Seção I DISPOSIÇÕES GERAIS
 
-##### Seção I
+##### Seção I (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **Art. 150.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
@@ -2990,6 +3308,8 @@ III – realizar avaliação periódica da prestação dos serviços.
 **Art. 151.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **Parágrafo único** Prefeito Municipal comunicará ao Secretário do Interior e Justiça do Estado, ou a quem lhe fizer a vez, e à Fundação Instituto Brasileiro de Geografia e Estatística -IBGE, para os devidos fins, a instalação do Distrito.
+
+**Parágrafo único** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **Art. 152.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
@@ -3045,7 +3365,7 @@ c) (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de d
 
 ##### Seção II DOS CONSELHEIROS DISTRITAIS
 
-##### Seção II
+##### Seção II (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **Art. 153.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
@@ -3095,9 +3415,15 @@ c) (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de d
 
 I – elaborar o seu Regimento Interno;
 
+I – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 II – elaborar, com a colaboração do Administrador Distrital e da população, a proposta orçamentária anual do Distrito e encaminhá-la ao Prefeito Nos prazos fixados para que a Câmara assim o proceda;
 
+II – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 III – opinar, obrigatoriamente, no prazo de 10 (dez) dias, sobre a proposta de plano plurianual no que cerne ao Distrito,antes de seu envio pelo Prefeito à Câmara Municipal;
+
+III – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 IV – fiscalizar as repartiçêes municipais no Distrito e a qualidade dos serviços prestados pela Administração distrital;
 
@@ -3121,7 +3447,7 @@ VIII – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 1
 
 ##### Seção III DO ADMINISTRADOR DISTRITAL
 
-##### Seção III
+##### Seção III (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **Art. 158.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
@@ -3131,6 +3457,8 @@ VIII – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 1
 
 **Parágrafo único** Criado o Distrito, fica o Prefeito Municipal autorizado a criar o respectivo cargo de Administrador Distrital e implantar a nova ordem administrativa nos distritos ja existentes.
 
+**Parágrafo único** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 **Art. 159.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **Art. 159.** Compete ao Administrador Distrital:
@@ -3139,9 +3467,15 @@ VIII – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 1
 
 I – executar e fazer executar, na parte que lhe couber, as leis e os demais atos emanados dos Poderes competentes.
 
+I – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 II – coordenar e supervisionar os serviços públicos de acordo com o que for estabelecido nas leis e nos regulamentos;
 
+II – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 III – propor ao Prefeito Municipal a admissão e a dispensa dos servidores lotados na Administração distrital;
+
+III – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 IV – promover a manutenção dos bens públicos municipais localizados no Distrito;
 
@@ -3169,11 +3503,13 @@ IX – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 
 
 #### CAPÍTULO X DO PLANEJAMENTO MUNICIPAL
 
-#### CAPÍTULO X
+#### CAPÍTULO X (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 ##### Seção I DISPOSIÇÕES GERAIS
 
-##### Seção I
+##### Seção I (Revogado)
+
+Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **Art. 160.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
@@ -3182,6 +3518,8 @@ IX – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 
 **Art. 160.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **Parágrafo único** O desenvolvimento do Município terá por objetivo a realização plena de seu potencial econômico e a redução das desigualdades sociais no acesso aos bens e serviços, respeita das as vocações, as peculiaridades e a cultura locais e preservado o seu patrimônio ambiental, natural e construído.
+
+**Parágrafo único** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **Art. 161.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
@@ -3197,9 +3535,15 @@ IX – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 
 
 I – democracia e transparência no acesso as informações disponíveis;
 
+I – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 II – eficiência e eficácia na utilização dos recursos financeiros, técnicos e humanos disponíveis;
 
+II – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 III – complementariedade e integração de políticas, planos e programas setoriais;
+
+III – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 IV – viabilidade técnica e econômica das proposições, avaliada a partir do interesse social da solução e dos benefícios públicos;
 
@@ -3223,9 +3567,15 @@ V – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 d
 
 I – plano diretor;
 
+I – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 II – plano de governo;
 
+II – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 III – lei de diretrizers orçamentárias;
+
+III – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 IV – orçamento anual;
 
@@ -3243,7 +3593,7 @@ V – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 d
 
 ##### Seção II DA COOPERAÇÃO DAS ASSOCIAÇÕES NO PLANEJAMENTO MUNICIPAL
 
-##### Seção II
+##### Seção II (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **Art. 166.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
@@ -3253,6 +3603,8 @@ V – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 d
 
 **Parágrafo único** Para fins deste artigo, entende-se como associação representativa qualquer grupo organizado, de fins lícitos, que tenha legitimidade para representar seus filiados independentemente de seus objetivos ou natureza jurídica.
 
+**Parágrafo único** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 **Art. 167.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **Art. 167.** Município submeterá á apreciação das associações, antes de encaminha-los a Câmara Municipal, os projeto de lei do plano plurianual e do plano diretor, a fim de receber sugestões quanto à oportunidade e o estabelecimento de prioridades das medidas propostas.
@@ -3260,6 +3612,8 @@ V – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 d
 **Art. 167.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **Parágrafo único** Os projetos de que trata este artigo ficarão à disposição das associações durante 30 (trinta) dins antes das datas fixadas para a sua remessa à Câmara Municipal.
+
+**Parágrafo único** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **Art. 168.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
@@ -3269,11 +3623,11 @@ V – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 d
 
 #### CAPÍTULO XI DAS POLÍTICAS MUNICIPAIS
 
-#### CAPÍTULO XI
+#### CAPÍTULO XI (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 ##### Seção I DA POLÍTICA EDUCACIONAL E CULTURAL
 
-##### Seção I
+##### Seção I (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **Art. 169.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
@@ -3288,6 +3642,8 @@ V – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 d
 **Art. 170.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **Parágrafo único** A punição de que trata este artigo será de ordem financeira e corresponde a um terço do menor salário pago ao professor municipal durante um mes de trabalho, por aluno desatendido.
+
+**Parágrafo único** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **Art. 171.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
@@ -3321,6 +3677,8 @@ V – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 d
 
 **Parágrafo único** O Município não subvencionará escolas particulares com fins lucrativos, bem como não sustentará professores ou funcionários em escolas particulares.
 
+**Parágrafo único** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 **Art. 176.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **Art. 176.** No prazo máximo de cinco anos a partir da promulgação desta Lei Orgânica, o Município extinguirá ensino multiseriado nas escolas de seu território e sob sua orientação.
@@ -3353,6 +3711,8 @@ V – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 d
 
 I – implantar como disciplina; em articulação com o Estado:
 
+I – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 a) ensino sobre o trânsito, suas leis e a segurança;
 
 a) (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
@@ -3367,7 +3727,11 @@ c) (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de d
 
 II – fomentar práticas desportivas especialmente nas escolas por ele mantidas;
 
+II – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 III – incentivar o lazer como forma de promoção social.
+
+III – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **Art. 181.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
@@ -3377,9 +3741,15 @@ III – incentivar o lazer como forma de promoção social.
 
 I – cumprimento das normas de educação, nacional, estadual e municipal, sendo portanto, fiscalizada por órgãos da União, do Estado e do Município, atendendo a ordem hierárquica;
 
+I – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 II – tenha a devida autorização e a avaliação de qualidade de ensino, expedida pelo Poder Público, dentro da ordem establecida no inciso anterior;
 
+II – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 III – invista os lucros obtidos através do estabelecimento de ensino, no Município de Ivaiporã.
+
+III – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **Art. 182.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
@@ -3395,7 +3765,7 @@ III – invista os lucros obtidos através do estabelecimento de ensino, no Muni
 
 ##### Seção II DA POLÍTICA DESPORTIVA
 
-##### Seção II
+##### Seção II (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **Art. 184.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
@@ -3405,9 +3775,15 @@ III – invista os lucros obtidos através do estabelecimento de ensino, no Muni
 
 I – construção de quadras, canchas, campos, ginásios de esportes, centros esportivos, piscinas públicas, pistas de corridas e atletismo;
 
+I – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 II – conservação com a ajuda da comunidade e das empresas de todos os locais de práticas esportivas;
 
+II – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 III – especial tratamento e adequação dos locais de esportes para o acesso de pessoas portadores de deficiencias;
+
+III – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 IV – aquisição de material para a prática esportiva e transferência para o uso dos desportistas, mediante o preenchimento de normas a serem estabelecidas pelo Poder Executivo;
 
@@ -3431,7 +3807,7 @@ VIII – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 1
 
 ##### Seção III DA POLÍTICA DE ASSISTÊNCIA SOCIAL
 
-##### Seção III
+##### Seção III (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **Art. 185.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
@@ -3441,9 +3817,15 @@ VIII – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 1
 
 I – a integraçào do indíviduo ao mercado de trabalho e ao meio social;
 
+I – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 II – O amparo à velhice e a criança abandonada;
 
+II – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 III – a integraçào das comunidades carente, especialmente dos menores.
+
+III – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **Art. 186.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
@@ -3459,7 +3841,7 @@ III – a integraçào das comunidades carente, especialmente dos menores.
 
 ##### Seção IV DA POLÍTICA ECONÔMICA
 
-##### Seção IV
+##### Seção IV (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **Art. 188.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
@@ -3475,9 +3857,15 @@ III – a integraçào das comunidades carente, especialmente dos menores.
 
 I – fomentar a livre iniciativa;
 
+I – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 II – privilegiar a geração de emprego;
 
+II – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 III – utilizar tecnologias de uso intensivo de mão de obra;
+
+III – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 IV – proteger o meio ambiente;
 
@@ -3531,6 +3919,8 @@ d) (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de d
 
 **Parágrafo único** A atuação do Município dar-seá, inclusive, no meio rural, para a fixação de contingentes populacionais, possibilitando-lhes acesso aos meios de produção e geração de renda e estabelecendo a necessária infra-estrutura destinada a viabilizar esse propósito.
 
+**Parágrafo único** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 **Art. 191.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **Art. 191.** A atuação do Município na zona rural terá como principais objetivos:
@@ -3539,9 +3929,15 @@ d) (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de d
 
 I – Oferecer meios para assegurar ao pequeno produtor e trabalhador rural condições de trabalho e de mercado para os produtos, a rentabilidade dos empreendimentos e a melhoria do padrao de vida da família rural;
 
+I – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 II – garantir o escoamento da produção, obretudo o abastecimento alimentar, mantendo para isso em boas condições de tráfego as estradas principais, dos espigões e sempre que possível as vicinais e carreadores;
 
+II – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 III – garantir a utilização total dos recursos naturais;
+
+III – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **Art. 192.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
@@ -3557,6 +3953,8 @@ III – garantir a utilização total dos recursos naturais;
 
 **Parágrafo único** A localização da primeira escola constante do "caput" deste artigo, a sua estrutura, forma de funcionamento, a sua organização interna visando atingir os objetivos externos e internos com a fixação do homem no meio rural, será regulamentada por Decreto do Poder Executivo, sujetio ao re ferendo desta Câmara, numa única votação por maioria simples.
 
+**Parágrafo único** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 **Art. 194.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **Art. 194.** O Município poderá consorciar-se com outra municipalidades com vistas ao desenvolvimento de atividades de interesse comum, bem como integrar-se em programas de desenvoIvimento regional a cargo de outras esferas de Governo.
@@ -3571,9 +3969,15 @@ III – garantir a utilização total dos recursos naturais;
 
 I – orientação e gratuidade de assistencia jurídica, independentemente da situação social e econômica, do reclamante;
 
+I – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 II – criação de orgãos no âmbito da Prefeitura ou da Câmara Municipal para defesa do consumidor;
 
+II – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 III – atuação coordenada com a União e Estado.
+
+III – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **Art. 196.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
@@ -3589,6 +3993,8 @@ III – atuação coordenada com a União e Estado.
 
 **Parágrafo único** Às microempresas, desde que trabalhadas exclusivamente pela família, não terão seus bens ou de seus proprietários sujeitos à penhora pelo Município para pagamento de debito decorrente de sua atividade produtiva.
 
+**Parágrafo único** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 **Art. 198.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **Art. 198.** Fica assegurada às microempresas ou às empresas de pequeno porte a simplificação ou a eliminação, através de ato do Prefeito, de procedimentos administrativos em seu relacionamento com a Administração municipal, direta ou indireta, especialmente em exigêsncias relativas às licitações.
@@ -3603,7 +4009,7 @@ III – atuação coordenada com a União e Estado.
 
 ##### Seção V DA POLÍTICA DE SAÚDE
 
-##### Seção V
+##### Seção V (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **Art. 200.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
@@ -3613,11 +4019,19 @@ III – atuação coordenada com a União e Estado.
 
 **Parágrafo único** Ao Município, como integrante do SISTEMA ÚNICO DE SAÚDE compete implementar ações destinadas a cumprir as atribuições referidas no artigo 200 da Constituição Federal, a seguir transcrito: "Artigo 200 - ( Constituição Federal) - Ao Sistema único de Saúde compete, além de outras atribuições, nos termos da lei:
 
+**Parágrafo único** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 I – controlar e fiscalizar procedimentos, produtos e substâncias de interesse para a saúde e participar da produção de medicamentos, equipamentos, imunobiológicos, hemoderivados e outros insumos;
+
+I – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 II – executar as ações de vigilância sanitária e epidemiológica, bem como as de saúde do trabalhador;
 
+II – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 III – ordenar a formação de recursos !unanos na área de saúde;
+
+III – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 IV – participar da formulação da política e da execução das ações de saneamento básico;
 
@@ -3647,6 +4061,8 @@ VIII – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 1
 
 **Parágrafo único** É vedado ao Município cobrar do usúario pela prestação de serviços de assistência a saúde mantidos pelo Poder Público ou contratado com terceiros.
 
+**Parágrafo único** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 **Art. 202.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **Art. 202.** As ações e serviços de sáude a serem desenvolvidos no Município de Ivaiporã, deverão integrar a rede regionalizada e hierarquizada do Sistema Estadual de Saúde, organido de acordo com as seguintes diretrizes:
@@ -3655,9 +4071,15 @@ VIII – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 1
 
 I – Municipalização dos recursos, serviços e ações;
 
+I – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 II – Integralidade na prestação das ações preventivas e curativas, adequadas às realidades epidemiológicas;
 
+II – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 III – Integração da comunidade através da constituição do Conselho Municipal de Saúde, com caráter deliberativo, garantida a participação de gestores, usuários, prestadores de serviços, na forma da lei. Nas deliberações do Conselho Municipal de Saúde, quer seja na fiscalização, apreciação das contas e qualidade dos serviços prestados, cada um desses segmentos, gestores, usuários e prestadores de serviços terão igualdade de direito na sua apreciação.
+
+III – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **Art. 203.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
@@ -3666,6 +4088,8 @@ III – Integração da comunidade através da constituição do Conselho Munici
 **Art. 203.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **Parágrafo único** As intituições privadas poderão participar, de forma complementar, do SISTEMA ÚNICO DE SAÚDE, segundo diretrizes deste, mediante contrato de direito público ou convênio, tendo preferência as entidades filantrópicas e as que não tem fins lucrativos.
+
+**Parágrafo único** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **Art. 204.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
@@ -3689,9 +4113,15 @@ III – Integração da comunidade através da constituição do Conselho Munici
 
 I – formação de consciência sanitária irdividual nas primeiras idades, atraves do ensino primário;
 
+I – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 II – combate à molestias especificas, cortagiosas e infecto-Contagiosas;
 
+II – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 III – combate ao uso de tóxicos;
+
+III – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 IV – serviços de assistência à maternidade, e a infância e terceira idade.
 
@@ -3705,9 +4135,15 @@ IV – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 
 
 I – acesso a terra e aos meios de produção;
 
+I – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 II – condições dignas de trabalho, saneamento, moradia, alimentação, educação, transporte e lazer;
 
+II – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 III – respeito ao meio ambiente e controle da poluição ambiental;
+
+III – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 IV – opção quanto ao tamanho da prole, de conformidade com a etica médica.
 
@@ -3733,7 +4169,7 @@ IV – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 
 
 ##### Seção VI DA POLÍTICA URBANA
 
-##### Seção VI
+##### Seção VI (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **Art. 210.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
@@ -3742,6 +4178,8 @@ IV – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 
 **Art. 210.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **Parágrafo único** As funções sociais da cidade dependem do acesso de todos os cidadãos aos bens e aos serviços urbanos, assegurando-se-lhes condições de vida e moradia compatível com o estágio de desenvolvimento do Município.
+
+**Parágrafo único** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **Art. 211.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
@@ -3789,9 +4227,15 @@ IV – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 
 
 I – Ampliar o acesso a lote mínimos dotados de infra-estrutura básica e servidos por transporte coletivo;
 
+I – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 II – estimular e assisti tecnicamente, projetos comunitários e associativos de construção de hábitação e serviços;
 
+II – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 III – urbanizar, regularizar e titular as área ocupadas por população de baixa renda, passíveis de urbanização.
+
+III – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **§ 2º** Na promoção de seus programas de habitação popular, o Município deverá articular-se com os órgãos estaduais regionais e federais competentes e, quando couber, estimular a iniciativa privada a contribuir para aumentar a oferta de moradias adequadas e compatíveis com a capacidade econômica da população.
 
@@ -3813,9 +4257,15 @@ III – urbanizar, regularizar e titular as área ocupadas por população de ba
 
 I – ampliar progressivamente a responsabibilidade local pela prestação de serviços de saneamento básico;
 
+I – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 II – executar programas de saneamento em áreas pobres, atendendo à população de baixa renda, com soluções adequadas e de baixo custo para o abastecimento de água e saneamento de esgotos santiários;
 
+II – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 III – executar programas de educação sanitária e melhorar o nível de participação das comunidades na solução de seus problemas de saneamento;
+
+III – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 IV – levar à prática, pelas autoridades competentes, tarifas sociais para o serviço de água.
 
@@ -3834,6 +4284,8 @@ IV – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 
 **Art. 217.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **Parágrafo único** O lixo considerado hospitalar, oriundo de casas de saúde, maternidades, laboratórios clínicos, postos de saúde, consultórios dentários e demais prestadores de serviços da área da saúde, tera um tratamento especial, devendo ser incinerado para depois ser coletado em vasilha apropriada, ou acondicionado de forma adequada para ser incinerado no local do depósito de lixo, cujas cinzas devem ser enterradas profundamente em local diverso dequele do lixo urbano.
+
+**Parágrafo único** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **Art. 218.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
@@ -3867,6 +4319,8 @@ IV – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 
 
 **Parágrafo único** Dentre as fontes poluidoras as que afetam a ecologia, transformando o meio ambiente e as que pertubam o sentido auditivo, chamada de poluição sonora serão alcançadas com maior vigor pela punição e terão tratamento e especial.
 
+**Parágrafo único** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 **Art. 221.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **Art. 221.** O Município, na prestação de serviços de transporte público, fará obedecer os seguintes princípios básicos:
@@ -3875,9 +4329,15 @@ IV – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 
 
 I – Segurança e conforto dos passageiros, garantindo, em especial, acesso às pessoas portadoras deficiências físicas;
 
+I – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 II – prioridade a pedestres e usuários dos serviços;
 
+II – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 III – tarifa social, assegurada a gratuidade aos maiores de 65 (sessenta e cinco)anos;
+
+III – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 IV – proteção ambiental contra a poluição atmosférica e sonora;
 
@@ -3899,7 +4359,7 @@ VI – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 
 
 ##### Seção VII DA POLÍTICA DO MEIO AMBIENTE
 
-##### Seção VII
+##### Seção VII (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **Art. 223.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
@@ -3908,6 +4368,8 @@ VI – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 
 **Art. 223.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **Parágrafo único** Para assegurar efetividade a esse direito, o Município deverá articular-se com os orgãos estatais, regionais e federais competentes e ainda, quando for, o caso, com outros municípios, objetivando a solução de problemas comuns relativos à proteção ambiental.
+
+**Parágrafo único** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **Art. 224.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
@@ -3953,6 +4415,8 @@ VI – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 
 
 **Parágrafo único** O proprietário de imóvel rural no MurrIcípio, que reflorestar o equivalente a um hectare em cada 5 (cinco) alqueires, terá o seu imposto territorial rural saldado pelo município enquanto permanecer a área com a floresta.
 
+**Parágrafo único** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 **Art. 231.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **Art. 231.** O Poder Executivo providenciará um viveiro de mudas de plantas nativas, para o fornecimento aos interessados, devendo para isso articular-se junto ao ITCF e outros Orgãos do Poder Público, bem como para reconstituir a fauna .
@@ -3960,6 +4424,8 @@ VI – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 
 **Art. 231.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **Parágrafo único** Quanto a implantação, forma de desenvol,imento e cuidados, constará de plano a ser elaborado pelo Poder Executivo num prazo máximo 240 (duzentos e quarenta) dias e referendado pela Câmara Municipal.
+
+**Parágrafo único** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **Art. 232.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
@@ -3969,9 +4435,11 @@ VI – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 
 
 **Parágrafo único** As matas ciliares por constituirem obriEação legal imposta pelo Estado, não serão contadas para os efeitos do parágrafo único do artigo 230 desta Lei.
 
+**Parágrafo único** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 ### TÍTULO VI DISPOSIÇÕES FINAIS E TRANSITÓRIAS
 
-### TÍTULO VI
+### TÍTULO VI (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **Art. 233.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
@@ -3987,9 +4455,15 @@ VI – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 
 
 **Parágrafo único** Até que seja editada a lei complementar referida neste artigo, os recursos da Câmara Municipal ser-Ihe- ão entregues:
 
+**Parágrafo único** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 I – ate o dia 20 (vinte) de cada mês, os destinados ao custeio da Câmara;
 
+I – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+
 II – os destinados às despesas de capital, dependerão do comportamento da receita.
+
+II – (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 **Art. 235.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
@@ -4042,4 +4516,3 @@ Laudelino Belarmino Leão vereador
 Hélio Mathias vereador
 
 Nilton Coelho vereador
-

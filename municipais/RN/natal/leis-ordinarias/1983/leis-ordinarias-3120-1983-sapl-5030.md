@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/5030"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1983/5030/lei03120-83.pdf"
 sha256_fonte: "a660e75f54a4299552c4a19fe8be2ebe60912bd6fbffb600090d23c80c7464ff"
-sha256_texto: "dbe8a4e274b9e98fe6642346d752256b411cdb5af33062879941f1b66cc41b21"
+sha256_texto: "c7965657de5f6ebea428541e8de14187046ed426265c98960fd85faf8ab0d1fc"
 baixado_em: "2026-12-22"
 ---
 
@@ -56,9 +56,7 @@ XI - FRANCISCO DE ASSIS LOPES DE LIMA, FRANCINEIDE LOPES DE LIMA E FÁBIO LOPES 
 
 XII - AGAOZIO FERREIRA DO NASCIMENTO, o terreno situado no bairro de Mãe Luiza, com os seguintes limites e dimensões: Área 89.10m2 NORTE - Rua Alto da Bacia c/4.05m SUL - Terreno Foreiro Municipal c/4.05m LESTE - Terreno Foreiro Municipal c/22.00m OESTE - Terreno Foreiro Municipal c/22.00m
 
-XIII - EIDER FRANCISCO DA SILVA, o terreno situado no bairro de Mãe Luiza, com os
-
-seguintes limites e dimensões: Área 130.35m2 NORTE - Rua Patrício Alves c/5.50m SUL - Terreno Foreiro Municipal c/5.50m LESTE - Terreno Foreiro Municipal c/23.70m OESTE - Terreno Foreiro Municipal c/23.70m
+XIII - EIDER FRANCISCO DA SILVA, o terreno situado no bairro de Mãe Luiza, com os seguintes limites e dimensões: Área 130.35m2 NORTE - Rua Patrício Alves c/5.50m SUL - Terreno Foreiro Municipal c/5.50m LESTE - Terreno Foreiro Municipal c/23.70m OESTE - Terreno Foreiro Municipal c/23.70m
 
 XIV - REUZUYTA MARIA DE ARAUJO, o terreno situado no bairro de Mãe Luiza, com os seguintes limites e dimensões: Área 122.13m2 NORTE - Terreno Foreiro Municipal c/5.90m SUL - Rua Aluizio Alves c/5.90m LESTE - Terreno Foreiro Municipal c/20.70m OESTE - Terreno Foreiro Municipal c/20.70m
 
@@ -74,9 +72,7 @@ XIX - MARIA TEIXEIRA XAVIER DE LIMA, o terreno situado no bairro de Mãe Luiza, 
 
 XX - GENIVAL MORENO DE OLIVEIRA, o terreno situado no bairro de Mãe Luiza, com os seguintes limites e dimensões: Área 100.07m2 NORTE - Terreno Foreiro Municipal c/5.30m SUL - Rua Nova c/5.30m LESTE - Terreno Foreiro Municipal c/19.00m OESTE - Terreno Foreiro Municipal c/19.00m
 
-XXI - JOÃO BATISTA DE LIMA, o terreno situado no bairro de Mãe Luiza, com os seguintes
-
-limites e dimensões: Área 312.00m2 NORTE - Terreno Foreiro Municipal c/26.00m SUL - Terreno Foreiro Municipal c/26.00m LESTE - Terreno Foreiro Municipal c/12.00m OESTE - Rua João XXIII c/12.00m
+XXI - JOÃO BATISTA DE LIMA, o terreno situado no bairro de Mãe Luiza, com os seguintes limites e dimensões: Área 312.00m2 NORTE - Terreno Foreiro Municipal c/26.00m SUL - Terreno Foreiro Municipal c/26.00m LESTE - Terreno Foreiro Municipal c/12.00m OESTE - Rua João XXIII c/12.00m
 
 XXII - ALBINA BERNARDO DOS SANTOS e MARCOS ANTÔNIO BERNARDO DOS SANTOS, o terreno situado no bairro de Mãe Luiza, com os seguintes limites e dimensões: Área 52.70m2 NORTE - Terreno Foreiro Municipal c/3.10m SUL - 6a Travessa João XXIII c/3.10m LESTE - Terreno Foreiro Municipal c/17.00m OESTE - Terreno Foreiro Municipal c/17.00m
 

@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/7750"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2006/7750/lei05727-06.pdf"
 sha256_fonte: "5ee038e76aad1b036ba2dab5e555a4c9ef4db386ca4abe80f6c1c0163a24f554"
-sha256_texto: "32e16e4c8a5c17caf3974da10f0bca5b2c30c7208d7bd09a5e4ec0f1f82f72f4"
+sha256_texto: "3e254107c5d577ca35b1f6618e823f2dd34a3774c0b8e48bd47b434a6eb0c91f"
 baixado_em: "2026-12-22"
 ---
 
@@ -26,7 +26,7 @@ Estabelece o piso remuneratório dos servidores ativos e inativos e pensionistas
 
 Texto:
 
-O PREFEITO MUNICIPAL DE NATAL; Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Le i:
+O PREFEITO MUNICIPAL DE NATAL; Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:
 
 **Art. 1º** - O Poder Executivo Municipal adota como piso remuneratório o valor de R$ 400,00 (quatrocentos reais), para os servidores ativos e inativos e pensionistas da Administração Direta e Indireta da Prefeitura Municipal do Natal.
 

@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/8042"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2009/8042/lei05999-09.pdf"
 sha256_fonte: "ed135597b2b25c132b821a5e23e375268267e482bceaa7906eee88ac9aabcf19"
-sha256_texto: "9c2c2d3e74e2c2d0977152e958794c16fef8e77f687622146d6a8ca0bbc34417"
+sha256_texto: "2dea3cdbe62a4af402d335ed35299dad0c60cd4176943f9ef1132c5b888ae63b"
 baixado_em: "2026-12-22"
 ---
 
@@ -52,9 +52,7 @@ VI - conscientização de pacientes e de pessoas que desenvolvam atividades junt
 
 VII - abordagem do tema, quando da realização de reuniões, como forma de disseminar as informações a respeito da doença.
 
-**Art. 4º** - Para a realização das ações de que trata esta lei, o Poder Executivo deverá regulamentá-la podendo ser realizados convênios com a iniciativa privada, conforme as necessidades apresentadas para
-
-sua implantação.
+**Art. 4º** - Para a realização das ações de que trata esta lei, o Poder Executivo deverá regulamentá-la podendo ser realizados convênios com a iniciativa privada, conforme as necessidades apresentadas para sua implantação.
 
 **Art. 5º** - Fica instituída, no calendário oficial de eventos do Município, a "Semana de Prevenção e Combate à Depressão Pós-Parto".
 

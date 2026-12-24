@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/8351"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2011/8351/lei06316-11.pdf"
 sha256_fonte: "78b065d683b27e4f4320aa9fe67a6d60b906ecdf83b1680b11c01e51a81bb0ef"
-sha256_texto: "d5ac9bbb18756390627061b4c599fb30cdbbb1cca905e47373f074ddef8e6edf"
+sha256_texto: "65df842637815f7f5e6ee31b30816fcfab87e9ce2a6b0b36f718979efad3f521"
 baixado_em: "2026-12-22"
 ---
 
@@ -44,9 +44,7 @@ A PREFEITA MUNICIPAL DE NATAL; Faço saber que a Câmara Municipal aprovou e eu 
 
 **Art. 3º** - Para participar do programa de que trata esta Lei, a pessoa física ou jurídica firmará termo de cooperação com a direção da escola a ser adotada, com anuência do Conselho Escolar.
 
-Parágrafo Único - O termo de cooperação deverá ter um modelo padrão para todas as parcerias, devendo
-
-este modelo ser publicado no Diário Oficial do Município.
+Parágrafo Único - O termo de cooperação deverá ter um modelo padrão para todas as parcerias, devendo este modelo ser publicado no Diário Oficial do Município.
 
 **Art. 4º** - A pessoa jurídica cooperante poderá divulgar, para fins promocionais e publicitários, as ações praticadas em benefício da escola adotada.
 

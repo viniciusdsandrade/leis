@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/357"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2019/357/lei_n_6918_de_2019.pdf"
 sha256_fonte: "57c99fd670868a143a970517622277c05da084b123f0904d9fb7fddf6167b6dc"
-sha256_texto: "cdb88cfe5813f9a08c80adcd56776f8d4e9317c454d0bcb46f47b11986463fd9"
+sha256_texto: "0941e85d6ffd93da7af784b87f0e53620f09fe050a93614cac0aa71cd83551b0"
 baixado_em: "2026-12-22"
 data_no_cadastro: "2019-06-15"
 observacao_data: "Data da epígrafe no texto integral; a ficha do SAPL traz 15/06/2019."
@@ -43,9 +43,7 @@ DAS DISPOSIÇÕES PRELIMINARES
 
 exercício de 2020 deverá assegurar os princípios de justiça social, da economicidade, do controle social, da transparência e da eficiência orçamentária, na elaboração e execução do Orçamento Geral do Município.
 
-**§ 1º.** O princípio de justiça social implica assegurar, na elaboração e execução do orçamento,
-
-projetos e atividades que venham reduzir as desigualdades entre indivíduos e regiões da cidade, bem como combater a exclusão social.
+**§ 1º.** O princípio de justiça social implica assegurar, na elaboração e execução do orçamento, projetos e atividades que venham reduzir as desigualdades entre indivíduos e regiões da cidade, bem como combater a exclusão social.
 
 **§ 2º.** O princípio do controle social implica assegurar a todo cidadão a participação na elaboração e no acompanhamento do orçamento através dos Conselhos Setoriais, dos Fóruns do Orçamento Participativo e o do Conselho da Cidade do Natal – CONCIDADE.
 
@@ -109,9 +107,7 @@ Parágrafo Único. Nas alocações de recursos mencionados no caput deste artigo
 
 **§ 1º.** O Poder Executivo disponibilizará à Câmara Municipal do Natal por meio eletrônico e fará publicar no Diário Oficial do Município, até trinta dias antes do prazo final para encaminhamento de suas propostas orçamentárias, os estudos e as estimativas das Receitas para o exercício subsequente, inclusive da receita corrente líquida e as respectivas memórias de cálculo na forma do que dispõe o § 3º do art. 12 da Lei Complementar nº 101, de 04 de maio de 2000 (Lei de Responsabilidade Fiscal – LRF).
 
-**§ 2º.** A elaboração do Projeto de Lei e a execução da Lei Orçamentária Anual, previstos neste
-
-artigo, serão efetuadas de modo descentralizado, sujeito ao cumprimento das técnicas e normas legais pertencentes às áreas de orçamento, contabilidade, programação e administração financeira.
+**§ 2º.** A elaboração do Projeto de Lei e a execução da Lei Orçamentária Anual, previstos neste artigo, serão efetuadas de modo descentralizado, sujeito ao cumprimento das técnicas e normas legais pertencentes às áreas de orçamento, contabilidade, programação e administração financeira.
 
 **Art. 15** A Lei Orçamentária conterá dotação para Reserva de Contingência, constituída exclusivamente com recursos do orçamento fiscal, no valor de até dois por cento (2%) da Receita Corrente Líquida prevista para o orçamento de 2020, destinada ao atendimento de Passivos Contingentes e outros riscos, eventos fiscais imprevistos e à cobertura de despesas com pessoal e encargos da dívida pública e casos de calamidade pública legalmente reconhecida, na forma do art. 167, § 3º, da Constituição Federal.
 
@@ -191,9 +187,7 @@ Parágrafo Único. Além do disposto no caput deste artigo, a inclusão ou alter
 
 #### CAPÍTULO VI DAS DIRETRIZES ESPECÍFICAS DO ORÇAMENTO FISCAL E DA SEGURIDADE SOCIAL
 
-**Art. 30** Os orçamentos fiscal e da seguridade social compreenderão todos os fundos, órgãos, autarquias e fundações instituídas e mantidas pelo Poder Público, bem como das empresas públicas, sociedade de economia mista em que o Município, direta ou indiretamente, detenha a maioria do
-
-capital social com direito a voto.
+**Art. 30** Os orçamentos fiscal e da seguridade social compreenderão todos os fundos, órgãos, autarquias e fundações instituídas e mantidas pelo Poder Público, bem como das empresas públicas, sociedade de economia mista em que o Município, direta ou indiretamente, detenha a maioria do capital social com direito a voto.
 
 **Art. 31** As metas e prioridades serão enquadradas em projetos e atividades a serem estabelecidas de acordo com a classificação funcional-programática, nos termos da Portaria nº. 42, de 14 de abril de 1999, da Secretaria do Tesouro Nacional-STN, vinculada ao Ministério da Fazenda ou nos atos normativos que vierem a lhe suceder ou alterar-lhe.
 
@@ -215,9 +209,7 @@ Parágrafo Único É vedada a transferência de recursos públicos a entidades p
 
 **Art. 37** Os orçamentos das empresas públicas e sociedade de economia mista são integrados pelos seguintes demonstrativos: I. investimento por empresas; II. investimento por subfunção; III. detalhamento dos investimentos por empresa e fonte de financiamento; IV. detalhamento dos investimentos por empresa e projeto.
 
-**Art. 38** O detalhamento das fontes de financiamento do orçamento de investimento será feito
-
-por empresa de modo a identificar as receitas oriundas da própria empresa, dos recursos do tesouro municipal, de operações de crédito e outras fontes.
+**Art. 38** O detalhamento das fontes de financiamento do orçamento de investimento será feito por empresa de modo a identificar as receitas oriundas da própria empresa, dos recursos do tesouro municipal, de operações de crédito e outras fontes.
 
 **Art. 39** No processo de elaboração e execução do orçamento de investimento, serão observadas, no que couber, as diretrizes específicas do orçamento fiscal e da seguridade social.
 
@@ -305,9 +297,7 @@ Parágrafo Único. O desembolso mensal estabelecido na Programação Financeira 
 
 **Art. 54** Se o Projeto de Lei Orçamentária de 2020 não for sancionado pelo Prefeito até 31 de dezembro de 2019, a programação dele constante poderá ser executada para atendimento de caráter inadiável, até o limite de um doze avos do valor previsto para cada órgão no Projeto de Lei de 2020, multiplicado pelo número de meses decorridos até data de publicação da respectiva Lei.
 
-**Art. 55** Na hipótese da necessidade de limitação de empenho das dotações orçamentárias e
-
-da movimentação financeira, será feita estabelecendo-se percentuais específicos para o conjunto de Projetos e Atividades, buscando-se preservar os gastos com Pessoal, Encargos Sociais e Dívida Pública.
+**Art. 55** Na hipótese da necessidade de limitação de empenho das dotações orçamentárias e da movimentação financeira, será feita estabelecendo-se percentuais específicos para o conjunto de Projetos e Atividades, buscando-se preservar os gastos com Pessoal, Encargos Sociais e Dívida Pública.
 
 **§ 1º.** O Chefe de cada Poder, com base na comunicação que trata o § 1º deste artigo, publicará ato estabelecendo os montantes que cada órgão dos respectivos Poderes terá como limite.
 

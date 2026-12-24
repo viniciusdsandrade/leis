@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/3513"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1968/3513/lei01738-68.pdf"
 sha256_fonte: "004382cf68f81c611bf95fcc473ede9a9304c22775445fa5f565ea03e747e3cc"
-sha256_texto: "a23fa43fd5efa3da4d5482227a31c206689aead2403f1386db495753f56f223b"
+sha256_texto: "998479a0c65ec3e37c75e6ba87d8267f147d36d7206656281e05f4540f68c73a"
 baixado_em: "2026-12-22"
 data_no_cadastro: "1968-02-03"
 observacao_data: "Data do fecho do Prefeito no texto integral; a ficha do SAPL traz a da publicação."
@@ -43,9 +43,7 @@ TITULO II Dos segurados, dos dependentes, das inscricoes e do vencimento
 
 **Art. 2o** - Sao beneficiarios do IPREVINAT, na qualidade de segurados obrigatorios, os servidores do município de Natal, e de suas Autarquias. - ... VETADO...
 
-§ 1o - Inclui-se indistintamente como segurados, os ocupantes de cargos em comissao e os
-
-inativos.
+§ 1o - Inclui-se indistintamente como segurados, os ocupantes de cargos em comissao e os inativos.
 
 § 2o - E facultada, todavia, a opcao para contribuir dos que, exercendo cargos em comissao, estejam vinculados a outro sistema previdencial, estadual ou federal.
 
@@ -95,9 +93,7 @@ IV - os irmaos invalidos ou interditos e os menores de dezoito (18) anos, e as i
 
 **Art. 14** - Para os efeitos desta Lei, consideram-se vencimento-base a soma paga ou devida a titulo remunerario como: subsidios, vencimentos Própriamente ditos; gratificações de função, de presenca, de risco de vida ou de insalubridade; adicionais ou acréscimos por tempo de Serviço; percentagens ou cotas, abonos provisorios e proventos de aposentadoria.
 
-§ 1o - não se incluem no vencimento-base, as gratificações eventuais por Serviços
-
-extraordinarios, nem os pagamentos de natureza indenizatoria, como diarias de viagem, ajuda de custo e representações.
+§ 1o - não se incluem no vencimento-base, as gratificações eventuais por Serviços extraordinarios, nem os pagamentos de natureza indenizatoria, como diarias de viagem, ajuda de custo e representações.
 
 § 2o. - O vencimento-base Será a importância correspondente ao mes normal de trabalho, não se levando em conta as deducoes ou parte não paga por falta de frequencia integral.
 

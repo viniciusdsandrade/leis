@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/5863"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1990/5863/lei03942-90.pdf"
 sha256_fonte: "7d9f9cba872e5044f3fb2f3fc44417912d8d511a0d56af06cfbb1258a6d48b3a"
-sha256_texto: "d8faf95bd853ee4b4d76b2a9c9c9ed66b547f9a5e57602a8bec5c6bd7b0644bf"
+sha256_texto: "06e5ddf2342f8f73a99581dbd4cfce30086aebbaa35d5d01ae244e3989274720"
 baixado_em: "2026-12-22"
 ---
 
@@ -50,9 +50,7 @@ IV- Sub-zona do Comércio e Prestação de Serviços - SZ-4.
 
 Parágrafo Único - Sempre que os lotes de ZEPH forem lindeiros às linhas limítrofes de SZ-2 da ZEP serão adotados exclusivamente os usos e prescrições urbanísticas da Zona Especial da Preservação Historica.
 
-**Art. 5º** - Na Zona Especial da Preservação Historica - ZEPH não será permitida demolição ou parcelamento do solo por qualquer das formas definidas no parágrafo único do art. 118 da Lei
-
-nº 3.175/84, sem prévia autorização do Órgão de Preservação Histórica do Município.
+**Art. 5º** - Na Zona Especial da Preservação Historica - ZEPH não será permitida demolição ou parcelamento do solo por qualquer das formas definidas no parágrafo único do art. 118 da Lei nº 3.175/84, sem prévia autorização do Órgão de Preservação Histórica do Município.
 
 **Art. 6º** - Integram a presente Lei, os seguintes Anexos:
 

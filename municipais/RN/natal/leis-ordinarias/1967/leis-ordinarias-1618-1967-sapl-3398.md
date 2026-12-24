@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/3398"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1967/3398/lei01618-67.pdf"
 sha256_fonte: "8a63bc6eab27f9b3a5c3ac415c10891081e06af24d9061a0904d77ae65d9c7ae"
-sha256_texto: "9cdf215b7b97b2215c4c375e153640159a825358e58ed1f0491d785706aa034d"
+sha256_texto: "e9540e073056d9b5721ab0090fbf232649b37d446a83b197891276d697d7dee4"
 baixado_em: "2026-12-22"
 data_no_cadastro: "1967-01-19"
 observacao_data: "Data do fecho do Prefeito no texto integral; a ficha do SAPL traz a da publicação."
@@ -57,9 +57,7 @@ CC-2;
 
 b) - 1 (hum) cargo de Diretor do Colegio Municipal Desembargador Silvino Bezerra, simbolo CC-3;
 
-c) - 1 (hum) cargo de Diretor da Escola Normal Municipal Professor José Ivo,
-
-simbolo CC-3;
+c) - 1 (hum) cargo de Diretor da Escola Normal Municipal Professor José Ivo, simbolo CC-3;
 
 d) - 1 (hum) cargo de Diretor da Divisao de Esportes e educaçãoo Fisica, simbolo
 

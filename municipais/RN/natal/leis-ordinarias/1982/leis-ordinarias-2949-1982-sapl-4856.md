@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/4856"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1982/4856/lei02949-82.pdf"
 sha256_fonte: "b8224797ee7e97bbb75f8a4d9b97d061c0c7220ed8d4b62c1cf349cd8253f3e7"
-sha256_texto: "3da8827f4998a48e3787ce9915193fe008b02b6cb8c5912729a59628e3411b1c"
+sha256_texto: "7fe0c69af24db6ae83ce2adef7cffa3a1b21d4507083ed37e952efe8f28f4e77"
 baixado_em: "2026-12-22"
 ---
 
@@ -146,9 +146,7 @@ XXVIII - MARIA DE LOURDES DA SILVA, o terreno situado no bairro da Mãe Luiza, c
 
 NORTE - Terreno Foreiro Municipal..........c/ 26,00m SUL - Terreno Foreiro Municipal..........c/ 26,00m LESTE - Terreno Foreiro Municipal..........c/ 5,25m OESTE - Rua Largo do Farol.................c/ 5,00m
 
-XXIX - JOSEFA CÂNDIDO DIAS BORGES, o terreno situado no bairro de Mãe Luiza, com os seguintes
-
-limites e dimensões: Àrea 81,90m2.
+XXIX - JOSEFA CÂNDIDO DIAS BORGES, o terreno situado no bairro de Mãe Luiza, com os seguintes limites e dimensões: Àrea 81,90m2.
 
 NORTE - Rua Largo do Farol.................c/ 15,60m SUL - Terreno Foreiro Municipal..........c/ 15,60m LESTE - Terreno Foreiro Municipal..........c/ 5,10m OESTE - Rua Largo do Farol.................c/ 5,40m
 

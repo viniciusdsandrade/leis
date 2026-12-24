@@ -10,7 +10,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Publicação: JORNAL OF
 fonte: "https://sapl.jardinopolis.sp.leg.br/norma/342"
 fonte_texto: "https://sapl.jardinopolis.sp.leg.br/media/sapl/public/normajuridica/2026/342/emenda_constitucional_44_de_06-04-26_-_pec_001-26-leg_-_publicacao.pdf"
 sha256_fonte: "d6937c8a7ed4034d4b08937121e9e3bba82527a9ed60293bcf33c56ce42b2a44"
-sha256_texto: "b26703e9810b2706be4048afb269a435fe77d6b62c9232e0a2ef91cb4bad2f2b"
+sha256_texto: "b2842bcac422e64c918b18f803f0eb9344733583dd6039ffff1acb93b609008f"
 baixado_em: "2026-10-15"
 ---
 
@@ -28,7 +28,7 @@ A Mesa da Câmara Municipal de Jardinópolis, no uso das atribuições que lhe s
 
 CONSIDERANDO a aprovação do Projeto de Emenda Constitucional Nº 001/2026 do Legislativo, de autoria dos Vereadores Jose Eduardo Gomes Junior, José Euripedes Ferreira, Juliano Cesar Coelho, Luiz Fernando Riul, Luiz Gustavo de Sousa, Murilo Ronaldo Menegueti, Ricardo Frojoni e Rogerio Bello Lima Conga, em segunda e última votação, nos termos do Artigo 194 do Regimento Interno e de acordo com o § 2º do artigo 38º da Constituição Municipal, para os fins previstos no § 3º do referido artigo, PROMULGA a seguinte Emenda Constitucional:
 
-**Art. 1º** O caput do art. 24 da Lei Orgânica do Município de Jardinópolis, passa a
+**Art. 1º** O caput do art. 24 da Lei Orgânica do Município de Jardinópolis, passa a vigorar com a seguinte redação:
 
 “Artigo 24º - Salvo as exceções em contrário, as deliberações da Câmara Municipal e de suas Comissões serão tomadas por maioria de votos, presente a maioria absoluta de seus membros.”
 
@@ -38,7 +38,7 @@ CONSIDERANDO a aprovação do Projeto de Emenda Constitucional Nº 001/2026 do L
 
 Parágrafo único: Os subsídios serão fixados mediante Resolução, de iniciativa do Legislativo, no final de cada Legislatura para vigorar na seguinte, devendo a Sessão que os fixar ser realizada no máximo 60 (sessenta) dias antes das eleições municipais.”
 
-**Art. 3º** O inciso XIII do art. 36 da Lei Orgânica do Município de Jardinópolis, passa a
+**Art. 3º** O inciso XIII do art. 36 da Lei Orgânica do Município de Jardinópolis, passa a vigorar com a seguinte redação:
 
 “XIII - conceder título de cidadão honorário ou qualquer outra honraria ou homenagem a pessoas que reconhecidamente tenham prestado serviços ao Município, mediante Decreto Legislativo;”
 
@@ -46,11 +46,11 @@ JORNAL OFICIAL - MUNICÍPIO DE JARDINÓPOLIS Segunda-feira, 13 de abril de 2026 
 
 Pág 2 de 2 | Validação & Hash: https://app.assinadoc.com/validate/b2cGhE6PLeoHT2wyAyzOqNThZpsLTpHO | Assinado digitalmente por Assinadoc®
 
-**Art. 4º** O § 2º do art. 38 da Lei Orgânica do Município de Jardinópolis, passa a
+**Art. 4º** O § 2º do art. 38 da Lei Orgânica do Município de Jardinópolis, passa a vigorar com a seguinte redação:
 
 **§ 2º** - A proposta será votada em 02 (dois) turnos, com interstício mínimo de 10 (dez) dias, considerando-se aprovada quando obtiver, em ambas as votações, o voto favorável de 3/5 (três quintos) dos Membros da Câmara Municipal.
 
-**Art. 5º** O § 6º do art. 46 da Lei Orgânica do Município de Jardinópolis, passa a
+**Art. 5º** O § 6º do art. 46 da Lei Orgânica do Município de Jardinópolis, passa a vigorar com a seguinte redação:
 
 **§ 6º** - Se o veto for rejeitado, será o projeto enviado para promulgação, ao Prefeito.
 
@@ -67,4 +67,3 @@ REGISTRADA E PUBLICADA na Secretaria da Câmara Municipal de Jardinópolis-SP, a
 DALVA CRISTINA SIQUEIRA DOS SANTOS 1ª Secretária Câmara Municipal de Jardinópolis-SP
 
 Powered by TCPDF (www.tcpdf.org)
-

@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/7270"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2001/7270/lei05335-01.pdf"
 sha256_fonte: "efebbe889ea42f52601978817c0a2e9dc0145d70ffe64f642c659adc7accae09"
-sha256_texto: "e7fd7c898d2c071ae0aecd891470781f8b9d2a2a54910d9b4aa32f2aac421c37"
+sha256_texto: "8397977f9fe7fe74ab1bd60bfd1b1fe8b55f6b7a4be6b85f5598d9d287a84da3"
 baixado_em: "2026-12-22"
 ---
 
@@ -72,9 +72,7 @@ II - realizar Operações de Crédito por Antecipação de Receita até o limite
 
 III - contratar operações de crédito até o valor de R$ 4.896.000,00 (quatro milhões oitocentos e noventa e seis mil reais) podendo oferecer como garantia receitas previstas nesta lei observadas as disposições do Banco Central do Brasil e do Senado Federal;
 
-IV - incorporar ao Orçamento do Município, podendo ser utilizados como fontes de recursos para abertura de créditos adicionais, os recursos transferidos ao Município pela União, Estados e outras entidades públicas ou privadas, nacionais ou estrangeiras, decorrentes de acordos, convênios, contratos sem cláusula de desembolso e outras modalidades de transferências voluntárias, sem dedução no limite
-
-estabelecido no inciso I, deste artigo;
+IV - incorporar ao Orçamento do Município, podendo ser utilizados como fontes de recursos para abertura de créditos adicionais, os recursos transferidos ao Município pela União, Estados e outras entidades públicas ou privadas, nacionais ou estrangeiras, decorrentes de acordos, convênios, contratos sem cláusula de desembolso e outras modalidades de transferências voluntárias, sem dedução no limite estabelecido no inciso I, deste artigo;
 
 V - abrir créditos suplementares destinados a cobrir despesas com Pessoal e Encargos Socais das unidades orçamentárias através de Decreto do Poder Executivo sem dedução nos limites estabelecidos no inciso I, deste artigo.
 

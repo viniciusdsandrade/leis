@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/6589"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1995/6589/lei04657-95.pdf"
 sha256_fonte: "07f246a197a781be82bcf4b868026f6b0220223400f34a7bc652449f1c805689"
-sha256_texto: "e7cc45752c3c8ff09b7fdd2c597d3790cfa4fff92b764235ec6f89c1e37256e2"
+sha256_texto: "c8d9db7061abc4adf53a06eee048c5e5c9ef8ada62daed63c67032d49a695226"
 baixado_em: "2026-12-22"
 ---
 
@@ -110,9 +110,7 @@ I- Consideram-se colaboradores do CMAS, as instituições formadoras de recursos
 
 II - Poderão ser convidados pessoas ou instituições de notória especialização para assessorar o CMAS em assuntos específicos;
 
-III - Poderão ser criadas comissões internas, constituídas por entidades-membros do CMAS e outras
-
-instituições, para promover estudos e emitir pareceres a respeito de temas específicos.
+III - Poderão ser criadas comissões internas, constituídas por entidades-membros do CMAS e outras instituições, para promover estudos e emitir pareceres a respeito de temas específicos.
 
 **Art. 9°** - Todas as sessões do CMAS serão públicas e procedidas de ampla divulgação.
 

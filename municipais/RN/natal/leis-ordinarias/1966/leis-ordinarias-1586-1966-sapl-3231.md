@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/3231"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1966/3231/lei01586-66.pdf"
 sha256_fonte: "3ad1d82e8d05d2c2152b9b7fb0a9a3ecc41b8ab3f5eec439b90df1683eb8a3d8"
-sha256_texto: "a8dd6b7b979d82850400c62b659c86e8f2788252899d7b2bb8c5f90a30baefed"
+sha256_texto: "ee90c512b5c997fd030653f793458a994de24624613dbbb27de3c0366654f365"
 baixado_em: "2026-12-22"
 data_no_cadastro: "1966-12-22"
 observacao_data: "Data do fecho do Prefeito no texto integral; a ficha do SAPL traz a da publicação."
@@ -41,9 +41,7 @@ faço saber que a câmara Municipal aprovou e eu sanciono a seguinte Lei:
 
 2.5 - SECRETARIA MUNICIPAL DE educaçãoo E CULTURA 2.5.3 - Departamento de Ensino Primario 4.0.0.0 - Despesas de Capital 4.1.0.0 - Investimentos 4.1.2.0 - Equipamentos e Instalações 4.1.2.7 - Diversos Equipamentos e Instalações Cr$ 2.500.000
 
-2.5.2 - Departamento de Ensino médio 4.0.0.0 - Despesas de Capital 4.1.0.0 - Investimentos 4.1.2.0 - Equipamentos e instalações 4.1.2.4 - Automóveis autocaminhoes e outros
-
-veiculos de tração mecanica Cr$ 600.000
+2.5.2 - Departamento de Ensino médio 4.0.0.0 - Despesas de Capital 4.1.0.0 - Investimentos 4.1.2.0 - Equipamentos e instalações 4.1.2.4 - Automóveis autocaminhoes e outros veiculos de tração mecanica Cr$ 600.000
 
 TOTAL Cr$ 3.100.000
 

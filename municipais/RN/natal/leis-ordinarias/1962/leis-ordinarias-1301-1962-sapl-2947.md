@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/2947"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1962/2947/lei01301-62.pdf"
 sha256_fonte: "985384871aa75e4984f96219359ce7151c87ffc706993ea3e474e2035884387d"
-sha256_texto: "6c0076dfa8b1d39d99e2506db077d2c24377d62f05eb6656e28c02770dc77857"
+sha256_texto: "74a82750601d65990df8c132a948863460cf342b79dbedb299524ec5b48b9e1a"
 baixado_em: "2026-12-22"
 ---
 
@@ -42,9 +42,7 @@ II - Curso Ginasial Normal, com treinamento de Instrutores de Ensino, preparando
 
 III - Curso Colegial Normal, para formação de Professores.
 
-**Art. 3º** - Para regencia das cadeiras do referido Centro de Formação de Professores, o Prefeito Municipal constatara Professores, dentro das normas estabelecidas, ate que seja
-
-criados os cargos a serem preenchidos na forma da Lei.
+**Art. 3º** - Para regencia das cadeiras do referido Centro de Formação de Professores, o Prefeito Municipal constatara Professores, dentro das normas estabelecidas, ate que seja criados os cargos a serem preenchidos na forma da Lei.
 
 **Art. 3º** - Para regencia das cadeiras do referido Centro de Formação de professores, o Prefeito Municipal constatara Professores, dentro das normas estabelecidas, ate que seja criados os cargos a serem preenchidos na forma da Lei.
 

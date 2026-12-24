@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/8088"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2010/8088/lei06045-10.pdf"
 sha256_fonte: "891ad363ee21a66257e33e0db40040c0bacb1375e1d36ed1e7870bd62719a3ab"
-sha256_texto: "6cd77e73417a4cfece05f685564e4b27177d520038d17cad946afac50f218829"
+sha256_texto: "a17064bf1265512753fd6e312c54ba1a7260fb11d82629736429ae05586b06f8"
 baixado_em: "2026-12-22"
 ---
 
@@ -104,9 +104,7 @@ Passo 4: determinação da área de coletores solares necessária para atendimen
 
 AC = Fcd x CS x E/Pme(nt)(3)
 
-Onde: AC - área de coletores solares em m² Fcd - fator de correção para desvio do Norte Geográfico indicado na tabela 1 CS - contribuição solar (fração solar) E - demanda de energia mensal de KWh/mês Pme(nt) - produção média mensal de energia específica do coletor solar no Município de Natal
-
-em KWh/mês.m²
+Onde: AC - área de coletores solares em m² Fcd - fator de correção para desvio do Norte Geográfico indicado na tabela 1 CS - contribuição solar (fração solar) E - demanda de energia mensal de KWh/mês Pme(nt) - produção média mensal de energia específica do coletor solar no Município de Natal em KWh/mês.m²
 
 Os coletores solares devem ser orientados para o Norte Geográfico. Quando não for possível a orientação ideal, deve-se aplicar um fator de correção para desvios do Norte Geográfico de acordo com a tabela 1 abaixo.
 

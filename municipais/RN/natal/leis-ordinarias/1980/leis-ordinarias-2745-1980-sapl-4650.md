@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/4650"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1980/4650/lei02745-80.pdf"
 sha256_fonte: "a9789d4c2c7dd2a654d984928879ec800240f5ba2751b1ed33a2066613619c71"
-sha256_texto: "b570295e02b9894b22076fe52b2d40305e895a1453382c3894d1b2aa66bc5f45"
+sha256_texto: "e086d195e94e7863b4f837699388c85d54427ccd4271086936d98a7dea880357"
 baixado_em: "2026-12-22"
 ---
 
@@ -40,9 +40,7 @@ Parágrafo Único - A correção monetária será a mesma utilizada para as obri
 
 **Art. 5º** - fica o Chefe do Executivo autoriza a abrir no corrente exercício, crédito especial até a importância de CR4 10.009.719,92 ( dez milhões, ove mil, setecentos e dezenove cruzeiros e setenta e dois centavos) , destinado a operação de crédito a que se refere esta lei e que se vençam no presente ano, bem como para assegurar a participação de recursos próprios no financiamento das inversões previstas no Art. 2º desta lei .
 
-**Art. 6º** - Fica o Banco do Nordeste do Brasil S/A, na condição de mandatário, autorizado a receber nas fontes pagadoras competentes, os recursos vinculados na forma do Art. 3º desta lei podendo utilizar esses recursos para pagamento do que lhe for devido por forçado contrato de
-
-empréstimo do que trata o Art. 1º.
+**Art. 6º** - Fica o Banco do Nordeste do Brasil S/A, na condição de mandatário, autorizado a receber nas fontes pagadoras competentes, os recursos vinculados na forma do Art. 3º desta lei podendo utilizar esses recursos para pagamento do que lhe for devido por forçado contrato de empréstimo do que trata o Art. 1º.
 
 **Art. 7** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 

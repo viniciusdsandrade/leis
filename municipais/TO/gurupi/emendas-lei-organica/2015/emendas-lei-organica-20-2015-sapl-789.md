@@ -11,15 +11,13 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.gurupi.to.leg.br/norma/789"
 fonte_texto: "https://sapl.gurupi.to.leg.br/media/sapl/public/normajuridica/2015/789/789_texto_integral.pdf"
 sha256_fonte: "eea084e1aaef4099fb58afbd92e76daccdb226824e49af11cef5d0134797bb4a"
-sha256_texto: "9e48919b314494845ac0e637cbabe9ff17ae550d93772c5950e73fedcd8530a5"
+sha256_texto: "e62238047077038ce5584bf1d97ddf8d18bd9d3442ca1bc9036467763a9cff7c"
 baixado_em: "2026-10-15"
 ---
 
 # Emenda à Lei Orgânica nº 20, de 18 de dezembro de 2015
 
-GAMARA MUNICIPAL DE GURUPI-TO \_
-
-HORAS j DATA 1 80EL Z01
+GAMARA MUNICIPAL DE GURUPI-TO \_ GABINETE DO PRESIDENTE HORAS j DATA 1 80EL Z01
 
 EMENDA À LEI ORGÂNICA DO MUNICÍPIO DE GURUPI N.° 20, DE 18 DE DEÍEMBRO DE
 
@@ -35,9 +33,9 @@ Ari. 1.° Os artigos abaixo especificados passam a vigorar com as seguintes alte
 
 **Parágrafo único.** Ao Município de Gurupi cabe legislar sobre todos os assuntos de interesse local e administrar o seu património".
 
-"Art. 7.° (...)
+"Art. 7.° (...) (...)
 
-IX - alienar, a qualquer título, bens móveis ou imóveis de seu património ou constituir sobre eles ónus real, sem expressa autorização da Câmara Municipal;
+IX - alienar, a qualquer título, bens móveis ou imóveis de seu património ou constituir sobre eles ónus real, sem expressa autorização da Câmara Municipal; (...)
 
 XI - contrair empréstimos que não estabeleçam expressamente, o prazo de liquidação, o valor da dívida a ser contraída e o respectivo objetivo e sem observar as disposições legais pertinentes".
 
@@ -47,9 +45,9 @@ XI - contrair empréstimos que não estabeleçam expressamente, o prazo de liqui
 
 I - os cargos e funções públicas são acessíveis aos brasileiros que preencham os requisitos da lei;
 
-II - lei específica reservará percentual de cargos públicos para as pessoas portadoras de deficiência física e definirá os critérios de sua admissão;
+II - lei específica reservará percentual de cargos públicos para as pessoas portadoras de deficiência física e definirá os critérios de sua admissão; (...)
 
-IV - a lei fixará a relação de valores entre a maior e a menor remuneração dos servidores públicos, observando como teto o valor do subsidio percebido pelo Prefeito Municipal;
+IV - a lei fixará a relação de valores entre a maior e a menor remuneração dos servidores públicos, observando como teto o valor do subsidio percebido pelo Prefeito Municipal; (...)
 
 VIII - depende de autorização da Câmara Municipal, em cada caso, a criação de subsidiárias das entidades mencionadas no inciso anterior, assim como a participação de qualquer delas ern empresas privadas;
 
@@ -57,21 +55,21 @@ VIII - depende de autorização da Câmara Municipal, em cada caso, a criação 
 
 **§ 4.°** Os assessores de imprensa dos órgãos que compõem a Administração Pública Municipal mencionada no capai deste artigo exercerão suas atividades típicas, nos termos da lei".
 
-"Art. 12. A publicação das leis e atos municipais serão feitos no Diário Oficial do Município, quando criado, nos murais da Prefeitura e da Câmara Municipal, nos respectivos sites e, sempre que possível, em jornal local ou regional, no prazo máximo de setenta e duas horas após a sanção ou edição do ato.
+"Art. 12. A publicação das leis e atos municipais serão feitos no Diário Oficial do Município, quando criado, nos murais da Prefeitura e da Câmara Municipal, nos respectivos sites e, sempre que possível, em jornal local ou regional, no prazo máximo de setenta e duas horas após a sanção ou edição do ato. (...)
 
 **§ 2.°** Os aios de efeito interno e externo, exceto aqueles de natureza sigilosa, só terãof após a respectiva publicação". (NR) CÂMARA 5P1JCJPAL - Centro - Cep - 77410-010 - Telefax - (063) 3315-1818- Gurupi-TO
 
-CAMARÁ MUNICIPAL DE GURUPi-TO
+CAMARÁ MUNICIPAL DE GURUPi-TO GABINETE DO PRESIDENTE
 
-"Art. 13. O Município adotará, obrigatoriamente, os livros que forem necessários ao registro de seus atos e atividades, até que seja disponibilizado meio eletrônico capaz de substituí-los, notadamente- (NR).
+"Art. 13. O Município adotará, obrigatoriamente, os livros que forem necessários ao registro de seus atos e atividades, até que seja disponibilizado meio eletrônico capaz de substituí-los, notadamente- (NR). (...)"
 
-"Art. 14. A Prefeitura e a Câmara Municipal são obrigadas a fornecer a qualquer interessado, no prazo máximo fixado em lei, certidões de atos, contratos e decisões, sob pena de responsabilidade da autoridade ou servidor que negar ou retardar a sua expedição.
+"Art. 14. A Prefeitura e a Câmara Municipal são obrigadas a fornecer a qualquer interessado, no prazo máximo fixado em lei, certidões de atos, contratos e decisões, sob pena de responsabilidade da autoridade ou servidor que negar ou retardar a sua expedição. (...)"
 
 "Art. 15. (...)
 
-II - decreto, numerado em ordem cronológica, nos seguintes casos:
+II - decreto, numerado em ordem cronológica, nos seguintes casos: (...)"
 
-"Ari. 16. Integram o património do Município todos os bens móveis e imóveis, direitos e ações que, a qualquer título, lhe pertençam.
+"Ari. 16. Integram o património do Município todos os bens móveis e imóveis, direitos e ações que, a qualquer título, lhe pertençam. (...)"
 
 "Art. 17. Cabe ao Prefeito a administração do património municipal, respeitada a competência da Câmara com relação aos bens utilizados nos seus serviços".
 
@@ -79,13 +77,13 @@ II - decreto, numerado em ordem cronológica, nos seguintes casos:
 
 "Art. 19. (...)
 
-l - quando imóveis, dependerá de avaliação prévia, autorização legislativa e licitação sob a modalidade concorrência, dispensada esta nos seguintes casos: (NR)
+l - quando imóveis, dependerá de avaliação prévia, autorização legislativa e licitação sob a modalidade concorrência, dispensada esta nos seguintes casos: (NR) (...)"
 
-"Art. 20. (...)
+"Art. 20. (...) (...)
 
 **§ 2.°** A permissão, que poderá incidir sobre qualquer bem público, será feita sempre por ato unilateral, precário e discricionário do Prefeito Municipal, e, sempre que possível por meio de licitação ou, no mínimo, com obediência a procedimento que assegure tratamento isonômico aos administrados".(NR) O-)"-
 
-"Art. 22.
+"Art. 22. (...)
 
 **§ 3.°** A permissão de serviço público, sempre a título precário e sem qualquer direito indenizaíório, será sempre feita mediante licitação, na forma da lei. (NR)
 
@@ -103,15 +101,13 @@ l - quando imóveis, dependerá de avaliação prévia, autorização legislativ
 
 Av. Goiás n° 2880 - Centro - Cep - 77410-010 - Telefax - (063) 3315-1818- Gurupi-TO
 
-CÂMARA MUNICIPAL DE GURUP1-TO
+CÂMARA MUNICIPAL DE GURUP1-TO GABINETE DO PRESIDENTE "Ari. 26. (...) (...)
 
-"Ari. 26. (...)
-
-**§ 1.°** Aplicam-se aos servidores públicos municipais todos os direitos assegurados constitucionalmente, além de outros que vierem a melhor a sua condição social, especialmente o que se segue: (NR)
+**§ 1.°** Aplicam-se aos servidores públicos municipais todos os direitos assegurados constitucionalmente, além de outros que vierem a melhor a sua condição social, especialmente o que se segue: (NR) (...)
 
 VI - salário-família pago em razão do dependente do servidor de baixa renda, nos termos da lei;1
 
-VII - duração do trabalho normal não superior a oito horas diárias, quarenta horas semanais, facultada a compensação de horários, assim como a redução da jornada de trabalho, em conformidade com a legislação local pertinente e com as necessidades e conveniências administrativas; (NR)
+VII - duração do trabalho normal não superior a oito horas diárias, quarenta horas semanais, facultada a compensação de horários, assim como a redução da jornada de trabalho, em conformidade com a legislação local pertinente e com as necessidades e conveniências administrativas; (NR) (...)
 
 XII - proíeção ao mercado de trabalho das mulheres, mediante incentivos específicos, nos termos da lei;2
 
@@ -147,11 +143,11 @@ III - mediante procedimento de avaliação periódica de desempenho, na forma da
 
 1 Conforme inciso XIIdo artigo 7.° da CF/88. 2 Conforme inciso XX do artigo 7.° da CF/88. J Conforme redação dada pelo artigo 41, caput, da CRFB/88. 4 Conforme inciso V do artieo 37 da CF/88. Av. Goiás n° 2880 - Centro - Cep - 77410-010 - Telefax - (063) 3315-1818- Gurupi-TO
 
-CAMARÁ MUNICIPAL DÊ GURUPI-TO
+CAMARÁ MUNICIPAL DÊ GURUPI-TO GABINETE DO PRESIDENTE
 
 **§ 4.°** O número de Vereadores da Câmara Municipal é determinado obedecendo à proporcionalidade com a população do Município, respeitando as determinações constitucionais vigentes (NR)
 
-"Art. 44. Os Vereadores prestarão compromisso, tomarão posse e farão declaração de seus bens que deverá constar da ata de posse e ser atualizada no dia 1.° de janeiro de cada ano da Legislatura". (NR)
+"Art. 44. Os Vereadores prestarão compromisso, tomarão posse e farão declaração de seus bens que deverá constar da ata de posse e ser atualizada no dia 1.° de janeiro de cada ano da Legislatura". (NR) (...)
 
 "Art. 45. As deliberações da Câmara e de suas comissões serão tomadas por maioria de votos presentes a maioria de seus membros, salvo disposição em contrário prevista nas constituições Federal e Estadual e nesta Lei Orgânica, que exijam quorum qualificado".
 
@@ -163,17 +159,17 @@ CAMARÁ MUNICIPAL DÊ GURUPI-TO
 
 **§ 2.°** Ocorrendo vaga e não havendo suplente, se faltarem mais de quinze meses para o término do mandato, a Câmara representará à Justiça Eleitoral para promover a realização das eleições com a finalidade de preenchê-los". (NR).
 
-"Art. 51. (...)
+"Art. 51. (...) (...)
 
-IX - criação, transformação e extinção de cargos e funções públicas, fixação da remuneração dos servidores do Município, inclusive da Administração Indireta, observados os parâmetros de lei das diretrizes orçamentarias, ressalvado o especificado no inciso VII do artigo 52;
+IX - criação, transformação e extinção de cargos e funções públicas, fixação da remuneração dos servidores do Município, inclusive da Administração Indireta, observados os parâmetros de lei das diretrizes orçamentarias, ressalvado o especificado no inciso VII do artigo 52; (...)
 
 "Art. 52. (...)
 
-l - dar posse ao Prefeito, ao Více-Prefeito e aos Vereadores, conhecer das respectivas renúncias e sustar os atos normativos do Poder Executivo que exorbitem os limites da delegação legislativa; (NR)
+l - dar posse ao Prefeito, ao Více-Prefeito e aos Vereadores, conhecer das respectivas renúncias e sustar os atos normativos do Poder Executivo que exorbitem os limites da delegação legislativa; (NR) (...)
 
-VI - dispor sobre sua organização, funcionamento, polícia, criação e transformação e extinção de cargos, empregos e funções de seus serviços e fixação e aumento da remuneração dos Vereadores e servidores na forma definida pelas Constituições Federal e Estadual, ainda, os observando os parâmetros legais pertinentes, especialmente a lei de diretrizes orçamentarias;
+VI - dispor sobre sua organização, funcionamento, polícia, criação e transformação e extinção de cargos, empregos e funções de seus serviços e fixação e aumento da remuneração dos Vereadores e servidores na forma definida pelas Constituições Federal e Estadual, ainda, os observando os parâmetros legais pertinentes, especialmente a lei de diretrizes orçamentarias; (...)
 
-IX - julgar anualmente as contas municipais consolidadas; (NR)
+IX - julgar anualmente as contas municipais consolidadas; (NR) (...)
 
 XIV - convidar o Prefeito e convocar os secretários, funcionários e servidores responsáveis pela Administração Direta e Indireta, incluídas as autarquias, empresas públicas de economia mista e fundações, para prestarem informações sobre matéria de sua competência, sob pena de responsabilidade;
 
@@ -187,19 +183,19 @@ XIX - apresentar, por sua Mesa Diretora ou um terço de seus Vereadores projeto 
 
 "Art. 53. A Câmara Municipal, por seu Presidente ou quaisquer de suas comissões, pode c secretário municipal para, no prazo de quinze dias, contados da data do recebimento da con prestar informações sobre assuntos previamente determinados. Av. Goiás n° 2880 - Centro - Cep - 77410-010 - Telefax - (063) 3315-1818- Gurupi-TO
 
-CÂMARA MUNICIPAL DE GURUPi-TO
+CÂMARA MUNICIPAL DE GURUPi-TO GABINETE DO PRESIDENTE
 
-"Art. 54. (...)
+"Art. 54. (...) (...)
 
-V - outorga de títulos e honrarias;
+V - outorga de títulos e honrarias; (...)"
 
-"Art. 57. (...)
+"Art. 57. (...) (...)
 
 **§ 2°** A sessão legislativa não será interrompida enquanto não for deliberado o projeío de lei de diretrizes orçamentarias".
 
-"Art. 58. A Câmara Municipal reunir-se-á em sessão solene de instalação no dia 1.° de janeiro, sob a presidência do Vereador mais votado, para a posse de seus membros e eleição da Mesa Diretora, assegurada tanto quanto possível à representação proporcional de bancadas ou blocos partidários5.
+"Art. 58. A Câmara Municipal reunir-se-á em sessão solene de instalação no dia 1.° de janeiro, sob a presidência do Vereador mais votado, para a posse de seus membros e eleição da Mesa Diretora, assegurada tanto quanto possível à representação proporcional de bancadas ou blocos partidários5. (...)"
 
-"Art. 59. A convocação extraordinária da Câmara Municipal far-se-á por seu Presidente, pelo Prefeito ou a requerimento da maioria dos Vereadores, somente no caso de urgência ou de interesse público relevante.
+"Art. 59. A convocação extraordinária da Câmara Municipal far-se-á por seu Presidente, pelo Prefeito ou a requerimento da maioria dos Vereadores, somente no caso de urgência ou de interesse público relevante. (...)"
 
 "Art. 63. As comissões parlamentares de inquérito, que terão poderes de investigação próprios das autoridades judiciais, além de outros previstos no Regimento Interno da Casa, serão criadas mediante requerimento de um terço de seus membros, para apuração de fato determinado e prazo certo, sendo suas conclusões, se for o caso, encaminhadas ao Ministério Público, para que promova a responsabilidade civil ou criminal dos infratores. (NR)
 
@@ -207,17 +203,17 @@ V - outorga de títulos e honrarias;
 
 Parágrafo Único - A elaboração, redação, alteração e consolidação de leis dar-se-ão na conformidade da Lei Complementar Federal, desta Lei Orgânica e do Regimento Interno da Câmara Municipal de Gurupi.(NR)
 
-"Art. 65. (...)
+"Art. 65. (...) (...)
 
-**§ 1.°** A proposta de emenda será discutida e votada em dois turnos, com votação única em cada turno, com interstício mínimo de dez dias, considerando-se aprovada se obtiver, em cada um, dois terços dos votos dos membros da Câmara.
+**§ 1.°** A proposta de emenda será discutida e votada em dois turnos, com votação única em cada turno, com interstício mínimo de dez dias, considerando-se aprovada se obtiver, em cada um, dois terços dos votos dos membros da Câmara. (...)
 
 **§ 3.°** A matéria constante da proposta de emenda rejeitada ou prejudicada não poderá ser objeto de nova proposta na mesma Sessão Legislativa".
 
 "Art. 66. (...)
 
-II - criem cargos e funções públicas na Administração Direta e Indireía ou lhes aumentem a remuneração, ressalvadas as hipóteses previstas nesta Lei Orgânica como reservados à iniciativa privativa da Câmara Municipal;
+II - criem cargos e funções públicas na Administração Direta e Indireía ou lhes aumentem a remuneração, ressalvadas as hipóteses previstas nesta Lei Orgânica como reservados à iniciativa privativa da Câmara Municipal; (...)
 
-**§ 2.°** A iniciativa popular dos projetos de lei será exercida mediante a subscrição por, no mínimo, cinco por cento do eleitorado do Município, compreendida a zona urbana e rural, conforme o interesse e (ou) abrangência da proposta, conforme dispõem os incisos abaixo:
+**§ 2.°** A iniciativa popular dos projetos de lei será exercida mediante a subscrição por, no mínimo, cinco por cento do eleitorado do Município, compreendida a zona urbana e rural, conforme o interesse e (ou) abrangência da proposta, conforme dispõem os incisos abaixo: (...)"
 
 **Art. 70.** (...)
 
@@ -227,13 +223,11 @@ II - criem cargos e funções públicas na Administração Direta e Indireía ou
 
 5 Conforme artigo 58, § 3.° da CF/88. Av. Goiás n° 2880 - Centro - Cep - 77410-010 - Telefax - (063) 3315-1818- Gurupi-TO
 
-CAMARÁ MUNICIPAL DE GURUPI-TO
-
-"Ari. 71. O projeto de lei aprovado será enviado ao Prefeito, pelo Presidente da Câmara, como autógrafo, no prazo de dez dias úteis, que, aquiescendo, sancioná-lo-á.
+CAMARÁ MUNICIPAL DE GURUPI-TO GABINETE DO PRESIDENTE "Ari. 71. O projeto de lei aprovado será enviado ao Prefeito, pelo Presidente da Câmara, como autógrafo, no prazo de dez dias úteis, que, aquiescendo, sancioná-lo-á. (...)
 
 § 5-° Rejeitado o veto, a matéria que lhe constituir objeto será promulgada pelo Presidente da Câmara, no prazo máximo de cinco dias, sob pena de incorrer em crime de responsabilidade".
 
-"Ari. 73. (...)
+"Ari. 73. (...) (...)
 
 **§ 3.°** Se a resolução determinar a apreciação do projeto pela Câmara, esta será feita em votação única, vedada qualquer emenda".
 
@@ -241,13 +235,13 @@ CAMARÁ MUNICIPAL DE GURUPI-TO
 
 **Parágrafo único.** Prestará contas qualquer pessoa física ou jurídica, pública ou privada, que utilize, arrecade, guarde, gerencie ou administrar dinheiros, bens e valores públicos ou pelos quais o Município responda, ou que, em nome deste assuma obrigações de natureza pecuniária".
 
-"Art. 77. O controle externo da Câmara Municipal será exercido com o auxílio do Tribunal de Contas do Estado do Tocantins, através de parecer prévio sobre as contas municipais consolidadas que deverão ser prestadas anualmente pelo Prefeito".
+"Art. 77. O controle externo da Câmara Municipal será exercido com o auxílio do Tribunal de Contas do Estado do Tocantins, através de parecer prévio sobre as contas municipais consolidadas que deverão ser prestadas anualmente pelo Prefeito". (...)
 
 **§ 6.°** O Parecer Prévio emitido pelo Tribunal de Contas do Estado do Tocantins só deixará de prevalecer peia decisão de dois terços dos membros da Câmara Municipai".
 
-"Art. 89. (...)
+"Art. 89. (...) (...)
 
-X - enviar à Câmara Municipal, no prazo e forma definidos nesta Lei Orgânica, o Plano Plurianual, o projeto de lei de diretrizes orçamentarias e as propostas de orçamento anual. (NR)
+X - enviar à Câmara Municipal, no prazo e forma definidos nesta Lei Orgânica, o Plano Plurianual, o projeto de lei de diretrizes orçamentarias e as propostas de orçamento anual. (NR) (...)"
 
 **Art. 90.** (...)
 
@@ -267,7 +261,7 @@ IV - a vinculação de receitas de impostos a órgãos, fundos ou despesas, ress
 
 6 C f r . EC42/03 Av. Goiás n° 2880 - Centro - Cep - 77410-010 - Telefax - (063) 3315-1818- Gurupi-T
 
-CAMARÁ MUNICIPAL DE GURUPI-TO
+CAMARÁ MUNICIPAL DE GURUPI-TO GABINETE DO PRESIDENTE
 
 II - cinquenta por cento do produto da arrecadação do imposto da União sobre a propriedade territorial rural, relativamente aos imóveis situados no território do Município, cabendo-lhe a totalidade na hipótese de opção a que se refere o artigo 153 da Constituição Federal; (-.)".
 
@@ -283,19 +277,19 @@ IV-vinte e cinquenta porcento dos recursos a que se refere o § 4.°do inciso II
 
 Art. 113- O Município, na sua circunscrição territorial e dentro de sua competência constitucional, assegurará a iodos existência digna, de acordo com os ditames da justiça social, cuja ordem económica será fundada na valorização do trabalho humano e na livre iniciativa, observados os seguintes princípios:
 
-VI - defesa do meio ambiente, inclusive mediante tratamento diferenciado conforme o impacto ambiental dos produtos e serviços e de seus processos de elaboração;7
+VI - defesa do meio ambiente, inclusive mediante tratamento diferenciado conforme o impacto ambiental dos produtos e serviços e de seus processos de elaboração;7 (...)
 
 **§ 2.°** Na aquisição de bens e serviços, o Poder Público Municipal dará tratamento favorecido, na forma da lei, às empresas de pequeno porte constituídas sob as leis brasileiras e que tenham sua sede e administração no País".
 
-"Art. 123- O Município manterá o seu sistema de ensino em colaboração com a União e o Estado, atuando, prioritariamente, na educação infantil e no ensino fundamental, na erradicação do analfabetismo por qualquer forma e em consonância com os princípios constitucionais consagrados no artigo 205, bem como com princípios e normas preceituados na Lei federal n° 9.394, de 20 de dezembro de 1996 e posteriores alterações, sem prejuízo das normas legais e regulamentares incidentes.
+"Art. 123- O Município manterá o seu sistema de ensino em colaboração com a União e o Estado, atuando, prioritariamente, na educação infantil e no ensino fundamental, na erradicação do analfabetismo por qualquer forma e em consonância com os princípios constitucionais consagrados no artigo 205, bem como com princípios e normas preceituados na Lei federal n° 9.394, de 20 de dezembro de 1996 e posteriores alterações, sem prejuízo das normas legais e regulamentares incidentes. (...)
 
 §2.°(...)
 
-l - educação básica obrigatória e gratuita dos quatro aos dezessete anos de idade, assegurada inclusive sua oferta gratuita para iodos os que a eia não tiveram acesso na idade própria;8
+l - educação básica obrigatória e gratuita dos quatro aos dezessete anos de idade, assegurada inclusive sua oferta gratuita para iodos os que a eia não tiveram acesso na idade própria;8 (...)
 
-Ill - educação infantil, em creches e pré-escolas, às crianças de até 5 anos de idade. (NR).
+Ill - educação infantil, em creches e pré-escolas, às crianças de até 5 anos de idade. (NR). (...)
 
-V - atendimento do educando, em todas as etapas da educação básica, por meio de programas suplementares de material didático escolar, transporte, alimentação e assistência à saúde;10
+V - atendimento do educando, em todas as etapas da educação básica, por meio de programas suplementares de material didático escolar, transporte, alimentação e assistência à saúde;10 (...)
 
 IX - atendimento educacional especializado aos portadores de deficiência, preferencialmente na rede regular de ensino, podendo, entretanto, ser prestado por meio de convénios e programas especializados que permitam o desenvolvimento de suas potencialidades."
 
@@ -303,17 +297,15 @@ IX - atendimento educacional especializado aos portadores de deficiência, prefe
 
 **§ 3.°** A eleição de que trata este artigo ocorrerá na segunda quinzena de dezembro do exercício vigente, para um mandato de dois anos, permitida a recondução por um único período".
 
-"Art. 135. ( . . . )
+"Art. 135. ( . . . ) (...)
 
-VII - promoção e execução de programas de construção de moradias populares em condições compatíveis com a dignidade da pessoa humana, dotadas de condições habitacionais adequadas, de saneamento básico, equipamentos comunitários e institucionais e acesso ao transporte;
+VII - promoção e execução de programas de construção de moradias populares em condições compatíveis com a dignidade da pessoa humana, dotadas de condições habitacionais adequadas, de saneamento básico, equipamentos comunitários e institucionais e acesso ao transporte; (...)"
 
 **Art. 2.°** Os textos legais abaixo passarão a vigorar com os seguintes acréscimos:
 
 7 Conforme o inciso VI do artigo I71 da Constituição Federral 8 Conforme inciso l do artigo 208, da CF/88. 9 Cf. inciso IV do art. 208 da CF/88. 10 Cf. inciso VII do artigo 208, da CF/88. Av. Goiás n° 2880 - Centro - Cep - 77410-010 - Telefax - (063) 3315-1818- G u r u p i
 
-CÂMARA MUNICIPAL DE GURUPI-TO
-
-"Art. 26. (...)
+CÂMARA MUNICIPAL DE GURUPI-TO GABINETE DO PRESIDENTE "Art. 26. (...)
 
 **§ 4.°-A.** A servidora deve observar as exigências constantes nos §§ 3.° e 4.° deste artigo".
 
@@ -321,7 +313,7 @@ CÂMARA MUNICIPAL DE GURUPI-TO
 
 **§ 4.°** Como condição para a aquisição da estabilidade, é obrigatória a avaliação especial de desempenho por comissão instituída para essa finalidade".11
 
-"Art. 48. (...)
+"Art. 48. (...) (...)
 
 **§ 3°-A.** O Prefeito ficará suspenso de suas funções:
 
@@ -329,11 +321,11 @@ I - nas infrações penais comuns, se recebida a denúncia ou queixa-crime pelo 
 
 II - nos crimes de responsabilidade, após a instauração do processo na Câmara Municipal12.
 
-"Art. 52. (...)
+"Art. 52. (...) (...)
 
 XIX - autorizar o Prefeito Municipal a contrair empréstimos".
 
-"Art. 98. (...)
+"Art. 98. (...) (...)
 
 III-A. contribuição para o custeio do serviço de iluminação pública".
 
@@ -345,7 +337,7 @@ II - o projeto de diretrizes orçamentarias será encaminhado para a apreciaçã
 
 III -- o projeto de lei orçamentaria anual será encaminhado para a apreciação da Câmara Municipal até 22 de agosto e devolvido para a sanção até o dia 22 de dezembro de cada ano".
 
-"Art. 123. (...)
+"Art. 123. (...) (...)
 
 X - piso salarial nacional para os profissionais da educação escolar pública, nos termos da lei federal".
 
@@ -369,25 +361,23 @@ X - piso salarial nacional para os profissionais da educação escolar pública,
 
 " Conforme § 4.° do artigo 41 da CF/88. 12 Conforme § 1.° do art 86, CF/88. 13 Conforme EC n°53,de 19/12/2006 Av. Goiás n° 2880 - Centro - Cep - 77410-010 - Telefax - (063) 3315-1818- Gurupi-T
 
-CÂMARA MUNICIPAL DE GURUPI-TO
+CÂMARA MUNICIPAL DE GURUPI-TO GABINETE DO PRESIDENTE Estado e à União integrando consórcios e celebrando convénios com associações que visem a corrigir ou reduzir as desigualdades sociais da região ou promover a defesa dos interesses Municipalistas".
 
-Estado e à União integrando consórcios e celebrando convénios com associações que visem a corrigir ou reduzir as desigualdades sociais da região ou promover a defesa dos interesses Municipalistas".
+"Art 6.° Compete ao Município tudo quanto lhe confere o artigo 30 da Constituição Federal, o artigo 58 da Constituição do Estado do Tocantins e, subsidiariamente, o que não lhe for vedado pelo ordenamento jurídico em vigor. (...)
 
-"Art 6.° Compete ao Município tudo quanto lhe confere o artigo 30 da Constituição Federal, o artigo 58 da Constituição do Estado do Tocantins e, subsidiariamente, o que não lhe for vedado pelo ordenamento jurídico em vigor.
+"Art. 7.° (...) (...)
 
-"Art. 7.° (...)
+Ill - lançar impostos sobre o património, a renda ou os serviços da União e do Estado, assim como dos partidos políticos, inclusive suas fundações, templos de qualquer culto, das entidades sindicais, das instituições de Educação e de Assistência Social sem fins lucrativos, atendidos os requisitos da lei; (...)
 
-Ill - lançar impostos sobre o património, a renda ou os serviços da União e do Estado, assim como dos partidos políticos, inclusive suas fundações, templos de qualquer culto, das entidades sindicais, das instituições de Educação e de Assistência Social sem fins lucrativos, atendidos os requisitos da lei;
-
-VI - recusar fé aos documentos púbiicos;
+VI - recusar fé aos documentos púbiicos; (...)
 
 VIII - usar, ou consentir que se use, quaisquer dos bens ou serviços municipais ou pertencentes à administração Indireta ou funcional sob seu controle, para propaganda político-partidária ou para fins estranhos à Administração; O-)"-
 
-"Art. 11. O Município deverá organizar a sua administração e exercer suas atividades dentro de um processo de planejamento permanente, atendendo às peculiaridades locais e aos princípios técnicos convenientes ao desenvolvimento integrado da comunidade.
+"Art. 11. O Município deverá organizar a sua administração e exercer suas atividades dentro de um processo de planejamento permanente, atendendo às peculiaridades locais e aos princípios técnicos convenientes ao desenvolvimento integrado da comunidade. (...)"
 
 "Art. 15. (...)
 
-I - leis numeradas em ordem cronológica, de conformidade com esta Lei Orgânica e com as Constituições Estadual e Federal;
+I - leis numeradas em ordem cronológica, de conformidade com esta Lei Orgânica e com as Constituições Estadual e Federal; (...)
 
 a) nomear e exonerar os secretários municipais:
 
@@ -425,17 +415,15 @@ a) doação, que será permitida exclusivamente para fins de interesse social;
 
 b) permuta;
 
-c) ações, que serão vendidas em bolsa de valores.
+c) ações, que serão vendidas em bolsa de valores. (...)
 
 **§ 3.°** As áreas resultantes de modificação de alinhamento ou arruamento, quer sejam aproveitáveis ou não, serão alienadas na mesma forma e condições previstas no parágrafo anterior ou, se melhor consultar o interesse e conveniência públicos, poderão ter cedidos ou concedidos os respectivo; usos, mediante remuneração, nos termos da legislação específica competente, se e enquanto permanecer na posse do bem e der fiel cumprimento à destinacão específica para a qual o recebeu".
 
 Av. Goiás n° 2880 - Centro - Cep - 77410-010 - Telefax - (063) 3315-1818- Gurupi-TO
 
-CAMARÁ MUNICIPAL DE GURUPI-TO
+CAMARÁ MUNICIPAL DE GURUPI-TO GABINETE DO PRESIDENTE "Art. 28. (...)
 
-"Art. 28. (...)
-
-**§ 2.°** Durante o prazo improrrogável previsto no edital de convocação, aquele aprovado no concurso público de provas ou de provas e títulos, será convocado com prioridade sobre os novos concursados para assumir o cargo na carreira e condições previstas em lei.
+**§ 2.°** Durante o prazo improrrogável previsto no edital de convocação, aquele aprovado no concurso público de provas ou de provas e títulos, será convocado com prioridade sobre os novos concursados para assumir o cargo na carreira e condições previstas em lei. (...)"
 
 "Art. 47. Os Vereadores não poderão:
 
@@ -461,7 +449,7 @@ l - que infringir quaisquer das proibições estabelecidas no artigo anterior; (
 
 "Art. 58. (...)
 
-**§ 1.°** No ato da posse, todos de pé, um dos vereadores, a convite do Presidente, proferirá o seguinte compromisso: Prometo cumprir dignamente o mandato que me foi confiado, respeitar a Constituição Federal, a Constituição do Estado e a Lei Orgânica Municipal e observar as leis, trabalhando pelo engrandecimento de Gurupi, do Tocantins e do Brasil e o bem-estar de sua população", ao que os demais Vereadores confirmarão, declarando: "Assim o prometo".
+**§ 1.°** No ato da posse, todos de pé, um dos vereadores, a convite do Presidente, proferirá o seguinte compromisso: Prometo cumprir dignamente o mandato que me foi confiado, respeitar a Constituição Federal, a Constituição do Estado e a Lei Orgânica Municipal e observar as leis, trabalhando pelo engrandecimento de Gurupi, do Tocantins e do Brasil e o bem-estar de sua população", ao que os demais Vereadores confirmarão, declarando: "Assim o prometo". (...)"
 
 "Art. 60. A Mesa da Câmara Municipal de Gurupi é composta de Presidente, Vice-Presideníe, Primeiro e Segundo Secretários e dois Suplentes, eleitos para o mandato de dois anos, permitida a recondução para o mesmo cargo na eleição imediatamente subsequente ocorrida na mesma Legislatura.
 
@@ -471,11 +459,11 @@ I - o que tiver maior número de mandato de Vereador;
 
 II -o de maior idade.14
 
-**§ 2.°** O Presidente representa o Poder Legislativo Municipal, judicial e extrajudicialmente.
+**§ 2.°** O Presidente representa o Poder Legislativo Municipal, judicial e extrajudicialmente. (...)"
 
 "Art. 61. A Câmara Municipal de Gurupi terá comissões permanentes, temporárias e especiais, constituídas na forrna da lei e com as atribuições previstas no seu regimento interno ou no ato de sua criação, assegurada, tanto quanto possível, a representação proporcional das bancadas ou blocos partidários".
 
-"Art. 62. Às Comissões, em razão da matéria de sua competência, cabe:
+"Art. 62. Às Comissões, em razão da matéria de sua competência, cabe: (...)
 
 V - apreciar programas de obras, planos municipais, regionais e setoriais de desenvolvimento locai e sobre eles emitir parecer.
 
@@ -495,13 +483,13 @@ V - revogado 5
 
 VI - decretos legislativos;
 
-VII - resoluções.
+VII - resoluções. (...)"
 
 "Art. 66. A iniciativa das leis complementares e ordinárias cabe ao Prefeito, a qualquer Vereador ou comissão e aos eleitores do Município na forma e nos casos previstos nesta Lei Orgânica.
 
 §1.°(..-)
 
-l - fixem ou modifiquem o efetivo da guarda municipal;
+l - fixem ou modifiquem o efetivo da guarda municipal; (...)
 
 Ill-(...)
 
@@ -519,9 +507,9 @@ b) criação, estruturação e atribuições das secretarias municipais e órgã
 
 **§ 1.°** Se o Prefeito considerar o projeto, no todo ou em parte, inconstitucional ou contrário ao interesse público, vetá-lo-á total ou parcialmente, no prazo de 15 (quinze) dias úteis, contados da data do recebimento, e comunicará, dentro de 48 (quarenta e oito) horas, ao Presidente da Câmara, os motivos do veto.
 
-**Art. 74.** As leis complementares à presente Lei Orgânica serão aprovadas por maioria absoluta.
+**Art. 74.** As leis complementares à presente Lei Orgânica serão aprovadas por maioria absoluta. (...)
 
-**Art. 77.** (...)
+**Art. 77.** (...) (...)
 
 **§ 4.°** A Câmara apreciará as objeções ou impugnações do contribuinte em sessão ordinária dentro de, no máximo, vinte dias, contados do seu recebimento. (...)".
 
@@ -533,13 +521,13 @@ b) criação, estruturação e atribuições das secretarias municipais e órgã
 
 "Art. 83. (...)
 
-**§ 1.°** O Prefeito e o Vice-Prefeito prestarão, na sua posse, o seguinte compromisso: "Prometo com lealdade, dignidade e probidade desempenhar a função para qual fui eleito, defender as instituições democráticas, respeitar a Constituição Federal, a Constituição do Estado do Tocantins e a lei Orgânica Municipal de Gurupi, bem como promover o bem-esíar da comunidade local".
+**§ 1.°** O Prefeito e o Vice-Prefeito prestarão, na sua posse, o seguinte compromisso: "Prometo com lealdade, dignidade e probidade desempenhar a função para qual fui eleito, defender as instituições democráticas, respeitar a Constituição Federal, a Constituição do Estado do Tocantins e a lei Orgânica Municipal de Gurupi, bem como promover o bem-esíar da comunidade local". (...)
 
 **§ 3.°** Se a Câmara não se reunir na data prevista neste artigo, a posse do Prefeito e do Vice- Prefeito poderá efetivar-se perante o juiz de direito mais antigo presente na comarca e, na falta deste, o comarca mais próxima.
 
 15 ELO 03/98, de 26/06/1998 Av. Goiás n° 2880 - Centro - Cep - 77410-010 - Telefax - (063) 3315-1818- Gurupi-TO
 
-CÂMARA MUNICIPAL DE GURUPI-TO
+CÂMARA MUNICIPAL DE GURUPI-TO GABINETE DO PRESIDENTE
 
 **§ 4.°** Se decorridos dez dias da data fixada para posse, o Prefeito ou o Vice-Prefeito, salvo motivo de força maior aceito pela Câmara, não tiver assumido o cargo, este será declarado vago."
 
@@ -547,7 +535,7 @@ CÂMARA MUNICIPAL DE GURUPI-TO
 
 "Art. 86. O Prefeito e o Vice-Prefeito não poderão, sem licença da Câmara, ausentar se do Município ou afastar-se do cargo por período superior a quinze dias, sob pena de perda do mandato".
 
-"Art. 89. (...)
+"Art. 89. (...) (...)
 
 XI - prestar, anualmente, à Câmara Municipal e ao Tribuna! de Contas, dentro de sessenta dias após a abertura da Sessão Legislativa, as contas municipais consolidadas referentes ao exercício anterior.
 
@@ -555,7 +543,7 @@ XII - prover e extinguir cargos públicos municipais, na forma da lei, ressalvad
 
 "Art. 91. O Prefeito perderá o mandato:
 
-a) infringir quaisquer das proibições estabelecidas no artigo 48;
+a) infringir quaisquer das proibições estabelecidas no artigo 48; (...)
 
 c) atentar contra:
 
@@ -573,9 +561,9 @@ e) não se desincompatibilizar:
 
 f) em caso de morte".
 
-"Art. 92. (...)
+"Art. 92. (...) (...)
 
-II - expedir instruções para a execução das leis decretos e regulamentos;
+II - expedir instruções para a execução das leis decretos e regulamentos; (...)
 
 V - prestar as informações solicitadas pela Câmara Municipal, ou, por qualquer das comissões sobre a fiscalização contábil, financeira, orçamentaria, operacional e patrimonial e sobre os resultados de concessões, permissões ou licitações, bem como comparecer, pessoalmente, à Câmara, para prestar esclarecimentos no prazo máximo de quinze dias, importando a ausência sem justificativas adequadas crime de responsabilidade".
 
@@ -589,11 +577,11 @@ V - prestar as informações solicitadas pela Câmara Municipal, ou, por qualque
 
 iâ Inserido pela ELO n.° 018, de 19 de abril de 2012. Av. Goiás n° 2880 - Centro - Cep - 77410-010 - Telefax - (063) 3315-1818- Gurupi-VO
 
-CAMARÁ MUNICIPAL DÉGURUPI-TO
+CAMARÁ MUNICIPAL DÉGURUPI-TO GABINETE DO PRESIDENTE
 
 § 1-° Sempre que possível, os impostos terão caráter pessoal e serão graduados segundo a capacidade económica do contribuinte, facultado à administração tributária, especialmente para conferir efetividade a esses objetivos identificar, respeitados os direitos individuais e nos termos da lei, o património, os rendimentos e as atividades económicas do contribuinte.
 
-**§ 2.°** As taxas não poderão ter base de cálculo própria de impostos.
+**§ 2.°** As taxas não poderão ter base de cálculo própria de impostos. (...)
 
 §4.°(.-) \""' /
 
@@ -603,9 +591,9 @@ b) obrigação lançamento crédito prescrição e decadências tributárias;
 
 c) adequação do tratamento tributário ao ato cooperativo peias sociedades cooperativistas.
 
-**§ 1.°** O Município poderá instituir contribuição cobrada de seus servidores para o custeio de prestações em benefício destes, de natureza assistencial, nos termos da legislação regente,
+**§ 1.°** O Município poderá instituir contribuição cobrada de seus servidores para o custeio de prestações em benefício destes, de natureza assistencial, nos termos da legislação regente, (...)"
 
-"Art. 99. (...)
+"Art. 99. (...) (...)
 
 VI - instituir impostos referidos no artigo 150, inciso VI, alínea "a" da Constituição Federal, cabendo ao Código Tributário Municipal dispor sobre a instituição de contribuições de melhorias e taxas sobre templos e cultos religiosos, entidades filantrópicas, assistenciais e sindicais, observados os requisitos legais pertinentes;11
 
@@ -613,17 +601,17 @@ VI - instituir impostos referidos no artigo 150, inciso VI, alínea "a" da Const
 
 I - a propriedade predial e territorial urbana;
 
-II - a transmissão inter vivos, a qualquer título, por ato oneroso, de bens imóveis, por natureza ou acessão física, e de direitos reais sobre imóveis, exceto de garantia, bem como cessão de direito à sua aquisição;
+II - a transmissão inter vivos, a qualquer título, por ato oneroso, de bens imóveis, por natureza ou acessão física, e de direitos reais sobre imóveis, exceto de garantia, bem como cessão de direito à sua aquisição; (...)
 
 **§ 3.°** Lei municipal estabelecerá critérios objetivos para a edição da planta de valores de imóveis tendo em vista a incidência do imposto previsto no inciso l.
 
 §4.°(.-)
 
-a) não incide sobre a transmissão de bens ou direitos incorporados ao património de pessoa jurídica em realização do capital, nem sobre a transmissão de bens ou direitos decorrentes de fusão, incorporação, cisão ou extinção de pessoa jurídica, salvo se, nesses casos, a atividade preponderante do adquirente for a compra e venda desses bens ou direitos, locação de bens imóveis ou arrendamento mercantil;
+a) não incide sobre a transmissão de bens ou direitos incorporados ao património de pessoa jurídica em realização do capital, nem sobre a transmissão de bens ou direitos decorrentes de fusão, incorporação, cisão ou extinção de pessoa jurídica, salvo se, nesses casos, a atividade preponderante do adquirente for a compra e venda desses bens ou direitos, locação de bens imóveis ou arrendamento mercantil; (...)
 
 **§ 6.°** As alíquotas do imposto previsto no inciso IV não poderão ultrapassar o limite fixado em lei complementar federal".
 
-"Art. 102. (...)
+"Art. 102. (...) (...)
 
 **§ 3.°** A lei orçamentaria anual não conterá dispositivos estranhos à previsão da receita e à fixação de despesa, não se incluindo na proibição a autorização para abertura de créditos suplementares e contratação de operações de crédito, ainda que por antecipação de receita, nos termos da lei federal aplicável.
 
@@ -641,7 +629,7 @@ III - às normas de gestão financeira e patrimonial da Administração Direta e
 
 Av. Goiás n" 2880 - Centro - Cep - 77410-010 - Telefax - (063) 3315-1818- Gurupi-T
 
-CAMARÁ MUNICIPAL DE GURUP1-TO
+CAMARÁ MUNICIPAL DE GURUP1-TO GABINETE DO PRESIDENTE
 
 **§ 1.°** Caberá à Comissão de Finanças, Orçamento e Fiscalização da Câmara Municipal ou à sua substituta legal: !-(...)
 
@@ -657,19 +645,19 @@ b) os dispositivos do texto do projeío de lei correspondente; (...).
 
 **§ 7°** Será criado no Município um Conselho Orçamentário constituído por representantes dos diversos segmentos da população por ela escolhidos díreta e livremente que, juntamente com a Administração, apreciará as sugestões e propostas para as diretrizes orçamentarias, podendo acolhê-las ou rejeitá-las ou melhorá-las."
 
-"Art. 106. (...)
+"Art. 106. (...) (...)
 
 II - a realização de despesas ou a assunção de obrigações diretas que excedam os créditos orçamentários ou adicionais;
 
-III - a realização de operações de créditos que excedam o montante das despesas de capital, ressalvadas as autorizadas mediante créditos suplementares ou especiais com finalidade precisa, aprovados pela Câmara Municipal por maioria absoluta;
+III - a realização de operações de créditos que excedam o montante das despesas de capital, ressalvadas as autorizadas mediante créditos suplementares ou especiais com finalidade precisa, aprovados pela Câmara Municipal por maioria absoluta; (...)
 
-**§ 2°** Os créditos especiais e extraordinários terão vigência no exercício financeiro em que forem autorizados, salvo se o ato de autorização for promulgado nos últimos quatro meses daquele exercício, caso em que, reabertos nos limites dos seus saldos, serão incorporados ao orçamento do exercício financeiro subsequente.
+**§ 2°** Os créditos especiais e extraordinários terão vigência no exercício financeiro em que forem autorizados, salvo se o ato de autorização for promulgado nos últimos quatro meses daquele exercício, caso em que, reabertos nos limites dos seus saldos, serão incorporados ao orçamento do exercício financeiro subsequente. (...)"
 
-"Art. 109. (...)
+"Art. 109. (...) (...)
 
 III - cinquenta por cento do produto da arrecadação do Estado sobre a propriedade de veículos automotores licenciados no território do Município;
 
-IV - vinte e cinco por cento do produto da arrecadação do imposto do Estado sobre operações relativas à circulação de mercadorias e sobre prestação de serviços de transportes interestadual e intermunicipal e de comunicação;
+IV - vinte e cinco por cento do produto da arrecadação do imposto do Estado sobre operações relativas à circulação de mercadorias e sobre prestação de serviços de transportes interestadual e intermunicipal e de comunicação; (...)
 
 a) três quartos, no mínimo, na proporção do valor adicionado nas operações relativas à circulação de mercadorias e nas prestações de serviços realizadas em seu território;
 
@@ -685,27 +673,25 @@ C-)"
 
 Av. Goiás n° 2880 - Centro - Cep - 77410-010 - Telefax - (063) 3315-1818- Gurupi-T
 
-CÂMARA MUNICIPAL DE GURUPI-TO
+CÂMARA MUNICIPAL DE GURUPI-TO GABINETE DO PRESIDENTE "Art 115. São direitos sociais, a educação, a saúde, o trabalho, o lazer, a segurança, a previdência social, a proteção à maternidade e à infância e a assistência aos idosos e desamparados na forma desta Lei Orgânica e das constituições Estadual e Federal".
 
-"Art 115. São direitos sociais, a educação, a saúde, o trabalho, o lazer, a segurança, a previdência social, a proteção à maternidade e à infância e a assistência aos idosos e desamparados na forma desta Lei Orgânica e das constituições Estadual e Federal".
-
-"Art.. 116.
+"Art.. 116. (...)
 
 §3.°(...)
 
-l - descentralizada e com direção única no Município, competindo à Secretaria Municipal de Saúde a gestão do Sistema de Saúde do Município;
+l - descentralizada e com direção única no Município, competindo à Secretaria Municipal de Saúde a gestão do Sistema de Saúde do Município; (...)
 
-Ill - universalização da assistência qualitativa e igualitária, com instalação e acesso a todos os níveis dos serviços de saúde à população;
+Ill - universalização da assistência qualitativa e igualitária, com instalação e acesso a todos os níveis dos serviços de saúde à população; (...)"
 
-"Art. 118. (...)
+"Art. 118. (...) (...)
 
-**§ 2.°** O Conselho Municipal de Saúde, convocado pelo secretário municipal competente, será composto por profissionais da saúde do governo estadual, municipal, representantes de prestadores de serviços, representantes da classe médica e odontológica, usuários e funcionários do SUS, cabendo-lhe formular e controlar a execução da política Municipal de Saúde;
+**§ 2.°** O Conselho Municipal de Saúde, convocado pelo secretário municipal competente, será composto por profissionais da saúde do governo estadual, municipal, representantes de prestadores de serviços, representantes da classe médica e odontológica, usuários e funcionários do SUS, cabendo-lhe formular e controlar a execução da política Municipal de Saúde; (...)"
 
 "Art. 120. (...)
 
-l - a proteção à maternidade, à infância, à adolescência e à velhice, com programas especiais de prevenção do câncer e da AIDS, do pré-natai e do aleitamento, sendo que o programa de amparo aos idosos será executado preferencialmente em seus lares;
+l - a proteção à maternidade, à infância, à adolescência e à velhice, com programas especiais de prevenção do câncer e da AIDS, do pré-natai e do aleitamento, sendo que o programa de amparo aos idosos será executado preferencialmente em seus lares; (...)
 
-Ill -a proteção e o encaminhamento de menores abandonados do Município aos serviços e entidades competentes;
+Ill -a proteção e o encaminhamento de menores abandonados do Município aos serviços e entidades competentes; (...)
 
 VI - o agenciamento e a colocação de mão-de-obra locai, adequadamente capacitada;
 
@@ -713,7 +699,7 @@ C-)"
 
 Ari. 129. (...)
 
-l - oferta de estímulos concretos ao cultivo das ciências, artes e letras;
+l - oferta de estímulos concretos ao cultivo das ciências, artes e letras; (...)"
 
 **Art. 131.** (...)
 
@@ -727,19 +713,19 @@ Ari. 132. Fica criado, no âmbito do Município, como órgãos normativos e cons
 
 "Art. 134. A política de desenvolvimento urbano-rural, executada pelo Poder Público Municipal conforme diretrizes gerais fixadas em lei, tem por objetivo ordenar o pleno desenvolvimento das funções sociais da cidade, do meio rural e garantir o bem-estar de seus habitantes".
 
-**Art. 135.** (...)
+**Art. 135.** (...) (...)
 
-VI -(...)
+VI -(...) (...)
 
 b) a ociosidade, pela subutilizaçào do solo urbano edificável;
 
-c) usos incompatíveis ou inconvenientes.
+c) usos incompatíveis ou inconvenientes. (...)
 
 X - participação da comunidade na definição de prioridades, conteúdo e impianíaç projetos e programas que lhe sejam concernentes mediante as modalidades que a lei fixar".
 
 Av. Goiás n° 2880 - Centro - Cep - 77410-010 - Telefax - (063) 3315-1818- Gurupi-TO
 
-CAMARÁ MUNICIPAL DÊ GURUPI-TO
+CAMARÁ MUNICIPAL DÊ GURUPI-TO GABINETE DO PRESIDENTE
 
 **Art. 135-B.** A autorização de loteamentos urbanos só ocorrerá mediante a verificação da adequação dos respectivos projetos aos requisitos inerentes ao
 
@@ -747,17 +733,17 @@ Macrozoneamento específico dentre outros legalmente exigidos, bem como da exist
 
 "Art- 139. Fica instituído o Conselho Municipal de Agricultura e Abastecimento - COMAB, regulamentado na forma da lei, como órgão consultivo e orientador da política agropecuária, de produção e abastecimento, a ser composto por representantes do governo municipal, da Assistência Técnica e Extensão Rural, das organizações de produtores, trabalhadores rurais e de profissionais da área de ciências agrárias".
 
-**Art. 140.** (...)
+**Art. 140.** (...) (...)
 
-VI - apoio a comercialização, infraestrutura e armazenamento;
+VI - apoio a comercialização, infraestrutura e armazenamento; (...)
 
-X - patrulha mecanizada com vistas à realização de programas de irrigação, drenagem, conservação do solo, microbacias hidrográficas e outros serviços pertinentes;
+X - patrulha mecanizada com vistas à realização de programas de irrigação, drenagem, conservação do solo, microbacias hidrográficas e outros serviços pertinentes; (...)
 
 **§ 1.°** O Município, nos termos do convénio, apoiará material e financeiramente a assistência técnica e a extensão rural proporcionada pelo Estado, alocando, anualmente, no orçamento do Município, recursos financeiros específicos. O-.)"
 
 "Art. 141. O Município apoiará a política de reforma agrária e adotará providências para promover o uso adequado das terras agricultáveis de sua propriedade, inclusive as previstas nos artigos 183 e 184 da Constituição Federal vigente, sem prejuízo de outras disposições legais aplicáveis à espécie".
 
-"Art. 142. (...)
+"Art. 142. (...) (...)
 
 **§ 3.°** Aquele que explorar recursos minerais, inclusive extração de areia, cascalho ou pedreiras, fica obrigado a recuperar o meio ambiente degradado de acordo com a solução técnica exigida pelo órgão competente, na forma da lei. í-)" "Art. 143. (...)
 
@@ -781,13 +767,13 @@ V - elaborar e propor à Câmara Municipal projeíos de lei referentes ao meio a
 
 "Art. 147. São considerados estáveis os servidores públicos municipais da Administração Diret e índireta, inclusive das autarquias e fundações, cujo ingresso não decorra de concurso público data da promulgação da Constituição Federal, completarem, pelo menos cinco anos continu exercício de função pública municipal. Av. Goiás n° 2880 - Centro - Cep - 77410-010 - Telefax - (063) 3315-1818- Curupi-TO
 
-CAMARÁ MUNiCiPÂL DÊ GUftUPI-TO
+CAMARÁ MUNiCiPÂL DÊ GUftUPI-TO GABINETE DO PRESIDENTE
 
 **§ 1.°** O tempo de serviço dos servidores referidos neste artigo será contado como título quando se submeterem a concurso para fins de efetivação, na forma da lei.
 
 **§ 2.°** Excetuados os servidores admitidos a outro título, não se aplica o disposto neste artigo aos nomeados para cargos em comissão ou função de confiança, que a lei declare de livre nomeação e exoneração. (...)".
 
-**Art. 148.** (...)
+**Art. 148.** (...) (...)
 
 **§ 3.°** O Poder Público Municipal fiscalizará a observância da lei complementar a este artigo, impondo, ao infrator, multa a ser estabelecida anualmente.
 
@@ -808,4 +794,3 @@ III - todos os incisos deverão ser iniciados com letra minúscula e terminar co
 Gabinete do Presidente da Canora MunxíipaJ/de Gurupi, Estado do Tocantins, aos 18 dias do mês de dezembro de 2015.
 
 Av. Goiás n° 2880 - Centro - Cep - 77410-010 - Telefax - (063) 3315-1818- Gurupi-TO
-

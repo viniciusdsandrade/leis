@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/8377"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2012/8377/lei06336-12.pdf"
 sha256_fonte: "41cc56956b4b912abebbfb64325594634c1c68b00c7edc52cd3c7872eebfbf1d"
-sha256_texto: "eccfd0e571c64eb1627f8692da87a53a83c42b6535681c99cdd6a6077fed3631"
+sha256_texto: "1e80ad5c10e773fd87fbc0b561a11813e828778541e15e99894c4482bfa29994"
 baixado_em: "2026-12-22"
 ---
 
@@ -38,9 +38,7 @@ A PREFEITA MUNICIPAL DE NATAL; Faço saber que a Câmara Municipal aprovou e eu 
 
 **§ 4º** - A comprovação do serviço prestado será efetuada através da apresentação de declaração ou diploma, expedido pela Justiça Eleitoral, contendo o nome completo do eleitor, a função desempenhada, o turno e a data da eleição, cuja cópia autenticada deverá ser juntada no ato da inscrição.
 
-**Art. 2º** - Após a comprovação de participação em duas eleições, o eleitor nomeado terá o benefício concedido a contar da data em que fez jus ao benefício e por um período de validade
-
-de 04 (quatro) anos.
+**Art. 2º** - Após a comprovação de participação em duas eleições, o eleitor nomeado terá o benefício concedido a contar da data em que fez jus ao benefício e por um período de validade de 04 (quatro) anos.
 
 **Art. 3º** - O Poder Executivo Municipal e a Justiça Eleitoral do Rio Grande do Norte podem realizar campanhas educativas e de conscientização nos eleitores cidadãos e instituições a respeito do que trata a presente Lei.
 

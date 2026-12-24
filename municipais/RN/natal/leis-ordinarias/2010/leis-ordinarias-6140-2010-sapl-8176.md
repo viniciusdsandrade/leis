@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/8176"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2010/8176/lei06140-10.pdf"
 sha256_fonte: "bddb6bc5de09073b9c03c3521cd65b619e1cba041458ef44e08c373bf1d24d36"
-sha256_texto: "92dcf89c03c18994389e8730f8a071762d5c614c48364590f93c90e5ae676bd2"
+sha256_texto: "d2d90ba94fc2d393d95b12159fdf270f6e804e74dae483f4c12d1950b4bc0626"
 baixado_em: "2026-12-22"
 ---
 
@@ -66,9 +66,7 @@ Art. 1°- A atividade de produção de concreto e argamassa deverá realizar-se 
 
 **Art. 6º** - Os veículos que necessitarem de adequação para atender ao disposto no § 3º do artigo 4º e no artigo 5º e seus parágrafos, terão, a partir da publicação desta Lei, o prazo de seis meses para se enquadrarem.
 
-**Parágrafo único** - Vencido o prazo estabelecido no "caput" e não enquadrados, serão proibidos de circular e de executar as operações pertinentes, e a empresa proprietária multada
-
-nos termos da Lei.
+**Parágrafo único** - Vencido o prazo estabelecido no "caput" e não enquadrados, serão proibidos de circular e de executar as operações pertinentes, e a empresa proprietária multada nos termos da Lei.
 
 **Art. 7º** - Em hipótese alguma será permitida a lavagem de equipamentos e veículos de transporte de concreto e de argamassa e/ou bombeamento, mesmo que algumas de suas partes, sobre passeios, pistas de rolamento, terrenos ermos, baldios ou em áreas rurais, e nem as águas resultantes lançadas em quaisquer drenagens, urbanas ou rurais, fundos de vales, bocas-de-lobo e bueiros ou quaisquer outros locais inadequados.
 
@@ -90,9 +88,7 @@ nos termos da Lei.
 
 **Art. 11** - A reincidência no descumprimento de quaisquer dos dispositivos desta Lei incorrerá, além da multa prevista no artigo anterior e seu parágrafo único, em apreensão dos veículos e interdição.
 
-**Art. 12** - Os equipamentos/veículos de transporte e bombeamento de concreto e argamassa
-
-deverão ser cadastrados junto à Secretaria Especial de Meio Ambiente e Urbanismo - SEMURB no prazo máximo de três meses, a contar da vigência desta Lei.
+**Art. 12** - Os equipamentos/veículos de transporte e bombeamento de concreto e argamassa deverão ser cadastrados junto à Secretaria Especial de Meio Ambiente e Urbanismo - SEMURB no prazo máximo de três meses, a contar da vigência desta Lei.
 
 **Art. 13** - O Executivo Municipal regulamentará esta Lei no prazo de 60 (sessenta) dias, a contar da data da sua publicação.
 

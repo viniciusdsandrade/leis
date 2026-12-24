@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/5453"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1987/5453/lei03548-87.pdf"
 sha256_fonte: "7ef12313d2c2df9dd9490fad057d3cc7d9d99506d67e78f68290dd18e3ad32e9"
-sha256_texto: "06cf0f43745266e6478187658c9a52f64879eba918f796162cfe61f2f321255d"
+sha256_texto: "9beca1879517633c4ac625995cda246ea704b6b3991ce489ecb9ce74666e2106"
 baixado_em: "2026-12-22"
 ---
 
@@ -54,9 +54,7 @@ I - Chefe de Gabinete, símbolo CC-2
 
 II - Chefe de Unidade Setorial, símbolo CC-3
 
-**Art. 10** - O Chefe do Executivo Municipal definirá através de Regulamento a competência e
-
-funcionamento dos novos órgãos criados por esta lei, bem assim poderá, por solicitação da Procuradoria Geral, remanejar pessoal disponível em outras Secretarias.
+**Art. 10** - O Chefe do Executivo Municipal definirá através de Regulamento a competência e funcionamento dos novos órgãos criados por esta lei, bem assim poderá, por solicitação da Procuradoria Geral, remanejar pessoal disponível em outras Secretarias.
 
 **Art. 11** - Fica o Executivo Municipal autorizado a abrir no corrente exercício. um crédito suplementar de até Cz$ 200.000,00 ( duzentos mil cruzados), servindo de fonte de recursos, o excesso de arrecadação previsto no art. 43, 1º, inciso I a IV, da Lei nº 4.320/64.
 

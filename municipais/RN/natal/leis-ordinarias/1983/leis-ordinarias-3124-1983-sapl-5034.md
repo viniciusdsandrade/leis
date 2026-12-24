@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/5034"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1983/5034/lei03124-83.pdf"
 sha256_fonte: "981eb489e935fa119cb392672a5b946745c51499467da771c3f1627000fe6577"
-sha256_texto: "bb6b7fa714965e3e1f3fcf3df1db11cc24cacc1dd8c5bc8b7552898ff217cb1f"
+sha256_texto: "45f9f224d04aec00f9423977103231222c1343782e490346e0af50d4a5fa3592"
 baixado_em: "2026-12-22"
 ---
 
@@ -66,9 +66,7 @@ XVII - DULCINEA DO NASCIMENTO COSTA, o terreno situado no bairro das Rocas, com 
 
 XVIII - MANOEL ANSELMO DE LIMA, o terreno situado no bairro das Rocas, com os seguintes limites e dimensões: Área 91.80m2 NORTE - Terreno Foreiro Municipal c/5.40m SUL - Rua São Sebastião c/5.40m LESTE - Terreno Foreiro Municipal c/17.00m OESTE - Terreno Foreiro Municipal c/17.00m
 
-XIX - RITA DE CARVALHO, o terreno situado no bairro das Rocas, com os seguintes limites e
-
-dimensões: Área 102.85m2 NORTE - Rua do Areal c/3.70m SUL - Terreno Foreiro Municipal c/3.70m LESTE - Terreno Foreiro Municipal c/27.80m OESTE - Terreno Foreiro Municipal c/27.80m
+XIX - RITA DE CARVALHO, o terreno situado no bairro das Rocas, com os seguintes limites e dimensões: Área 102.85m2 NORTE - Rua do Areal c/3.70m SUL - Terreno Foreiro Municipal c/3.70m LESTE - Terreno Foreiro Municipal c/27.80m OESTE - Terreno Foreiro Municipal c/27.80m
 
 XX - JOÃO FLORENCIO FILHO, o terreno situado no bairro das Rocas, com os seguintes limites e dimensões: Área 78.00m2 NORTE - Travessa 25 de Dezembro c/7.00m SUL - Terreno Foreiro Municipal c/5.00m LESTE - Terreno Foreiro Municipal c/13.00m OESTE - Terreno Foreiro Municipal c/13.00m
 

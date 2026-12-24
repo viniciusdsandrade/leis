@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/8849"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2025/8849/lei_no_7.937_2025.pdf"
 sha256_fonte: "35c25197fcb4e5d1d316c75377cd8e068d6e397f04ada767231bb82f26146373"
-sha256_texto: "82574aed12d11e5cade54d9594d61e66513c301e28418f0abd3f04992bf426c1"
+sha256_texto: "615bd8adc10dc9503c334d782bbdd961d2a20d1947547ab1281187924dc84b09"
 baixado_em: "2026-12-22"
 ---
 
@@ -268,9 +268,7 @@ IV – depósito caução;
 
 V – Imposto sobre a Propriedade Predial e Territorial Urbana – IPTU.
 
-**§ 4º** Quando a situação de vulnerabilidade habitacional decorrer de evento reconhecido pelo Poder Público Municipal como situação de emergência ou de calamidade pública, a concessão de transferência pecuniária para fins de moradia
-
-observará as disposições específicas desta Lei aplicáveis ao benefício eventual por situação de emergência ou calamidade pública.
+**§ 4º** Quando a situação de vulnerabilidade habitacional decorrer de evento reconhecido pelo Poder Público Municipal como situação de emergência ou de calamidade pública, a concessão de transferência pecuniária para fins de moradia observará as disposições específicas desta Lei aplicáveis ao benefício eventual por situação de emergência ou calamidade pública.
 
 **Art. 21.** O benefício de amparo à mulher consiste na concessão de apoio psicológico e/ou financeiro, por tempo determinado, à mulher em situação de violência doméstica e/ou sexual que tenha sido afastada do domicílio para preservação de sua integridade física e psicológica.
 

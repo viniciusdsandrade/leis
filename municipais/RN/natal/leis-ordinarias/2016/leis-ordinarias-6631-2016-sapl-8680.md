@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/8680"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2016/8680/lei06631-16.pdf"
 sha256_fonte: "5fe15b1553a48120a2fd97608f462a2f70e45d3f71fc73dfc49b4e050ca0792b"
-sha256_texto: "28253851b3c42723c33e671e17cc4363e72c7c1a25666e4965c2d0fcb248de95"
+sha256_texto: "fe20d3715747a8abc39bf4ec72305c25708503635dec4d79dc1f696f9104af69"
 baixado_em: "2026-12-22"
 ---
 
@@ -58,9 +58,7 @@ XII - as disposições finais.
 
 #### CAPÍTULO I DAS PRIORIDADES E METAS DA ADMINISTRAÇÃO MUNICIPAL
 
-**Art. 2º** - As metas e prioridades para Lei Orçamentária de 2017 são especificadas no Anexo de Ações integrantes do Plano Plurianual - PPA para o quadriênio 2014-2017, instituído pela Lei nº 6.433, de 15 de janeiro de 2014, as quais terão prioridades na alocação de recursos, não se constituindo, todavia, em limite à programação das despesas, cujas diretrizes estarão definidas
-
-em programas integrados em eixos estruturais, especificados a seguir:
+**Art. 2º** - As metas e prioridades para Lei Orçamentária de 2017 são especificadas no Anexo de Ações integrantes do Plano Plurianual - PPA para o quadriênio 2014-2017, instituído pela Lei nº 6.433, de 15 de janeiro de 2014, as quais terão prioridades na alocação de recursos, não se constituindo, todavia, em limite à programação das despesas, cujas diretrizes estarão definidas em programas integrados em eixos estruturais, especificados a seguir:
 
 I - Desenvolvimento Humano e da Cidadania:
 
@@ -208,9 +206,7 @@ Parágrafo Único - Não fica adstrito ao percentual de 1,5% (um e meio por cent
 
 **Art. 9º** - Será assegurada aos cidadãos a sua contribuição no processo do Orçamento Participativo de 2017 da Administração Municipal, por meio de plenárias regionais e temáticas, a serem convocadas, especialmente para esse fim, pelo Poder Executivo Municipal.
 
-Parágrafo Único - As plenárias regionais a serem realizadas, envolvendo temas prioritários, deverão ter a coordenação da Secretaria Adjunta de Orçamento e Finanças, com a participação
-
-direta das Secretarias afins aos temas objetos de cada plenária.
+Parágrafo Único - As plenárias regionais a serem realizadas, envolvendo temas prioritários, deverão ter a coordenação da Secretaria Adjunta de Orçamento e Finanças, com a participação direta das Secretarias afins aos temas objetos de cada plenária.
 
 **Art. 10** - O acompanhamento da execução das ações programáticas previstas no orçamento 2017 será realizado com a sociedade civil, através de comissões eleitas nas plenárias regionais e temáticas previstas no Parágrafo Único do art. 2º desta Lei, sem prejuízo do acompanhamento previsto pela Lei Federal nº 4.320 e pela Lei Complementar Federal nº 101, de 04 de maio de 2000 (Lei de Responsabilidade Fiscal - LRF).
 
@@ -394,9 +390,7 @@ IV - na política da Assistência Social, conforme determina o Sistema Único de
 
 **Art. 32** - As metas e prioridades serão enquadradas em projetos e atividades a serem estabelecidas de acordo com a classificação funcional-programática, nos termos da Portaria nº. 42, de 14 de abril de 1999, do Ministério de Planejamento, Orçamento e Gestão, ou nos atos normativos que vierem a lhe suceder.
 
-**Art. 33** - O orçamento da seguridade social compreenderá as dotações voltadas para as ações nas
-
-áreas de saúde, previdência e assistência social e contará, dentre outros, com recursos provenientes:
+**Art. 33** - O orçamento da seguridade social compreenderá as dotações voltadas para as ações nas áreas de saúde, previdência e assistência social e contará, dentre outros, com recursos provenientes:
 
 I - das contribuições e compensações previdenciárias;
 
@@ -458,9 +452,7 @@ Art. 41- Na elaboração do Projeto de Lei Orçamentária para o exercício de 2
 
 **§ 7º** - Fica autorizado do inserir, nas despesas citadas no caput do artigo, a implementação do Plano de Cargos, Carreiras e Salários dos Auditores Fiscais.
 
-**§ 8º** - Fica autorizado a inserir, nas despesas com a Função Educação, a previsão da despesa com
-
-criação da carreira e realização de concurso público para provimento do cargo de bibliotecário, em obediência à Lei Federal nº 12.244/2010, que dispõe sobre a universalização das bibliotecas nas instituições de ensino do País.
+**§ 8º** - Fica autorizado a inserir, nas despesas com a Função Educação, a previsão da despesa com criação da carreira e realização de concurso público para provimento do cargo de bibliotecário, em obediência à Lei Federal nº 12.244/2010, que dispõe sobre a universalização das bibliotecas nas instituições de ensino do País.
 
 **§ 9º** - Fica inserida nas despesas citadas no caput do artigo para o custeio do Plano de Cargos, Carreiras e Salários dos médicos e servidores da saúde do Município de Natal/RN.
 

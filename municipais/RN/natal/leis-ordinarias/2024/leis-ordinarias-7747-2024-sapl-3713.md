@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/3713"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2024/3713/lei_no_7.747_2024.pdf"
 sha256_fonte: "c611e9e269369f413587e4073f207b2f1a75470fedc9fcf4007819c4eb8728af"
-sha256_texto: "1bb5025adb02903f84631ccd95bed4ee6d91edf87af76da946b87dff62dedb86"
+sha256_texto: "14d3762ab9599b210d0b27fbdc3432dc331f87aabb47c9db03e84e35dab7587f"
 baixado_em: "2026-12-22"
 ---
 
@@ -116,9 +116,7 @@ VII - divulgar exemplos de boas práticas em negócios de impacto.
 
 **§ 3º** Para efeito do previsto no caput deste artigo, o Poder Executivo poderá oferecer capacitação aos servidores públicos municipais sobre o tema de investimentos e negócios de impacto.
 
-**Art. 7º** O Poder Executivo poderá criar, por ato próprio, programa destinado a apoiar organizações intermediárias que oferecem capital ou atividades de formação e capacitação direcionadas ao desenvolvimento e fortalecimento de negócios de impacto a mulheres, pessoas negras, indígenas ou quilombolas, pessoas LGBT, pessoas com deficiência, imigrantes e refugiados, moradores de assentamentos
-
-precários e regiões de baixo Índice de Desenvolvimento Humano (IDH) e pessoas inscritas no Cadastro Único do Governo Federal.
+**Art. 7º** O Poder Executivo poderá criar, por ato próprio, programa destinado a apoiar organizações intermediárias que oferecem capital ou atividades de formação e capacitação direcionadas ao desenvolvimento e fortalecimento de negócios de impacto a mulheres, pessoas negras, indígenas ou quilombolas, pessoas LGBT, pessoas com deficiência, imigrantes e refugiados, moradores de assentamentos precários e regiões de baixo Índice de Desenvolvimento Humano (IDH) e pessoas inscritas no Cadastro Único do Governo Federal.
 
 **Art. 8º** A Administração Pública Municipal poderá organizar feiras livres destinadas exclusivamente ao comércio de bens produzidos por negócios de impacto.
 

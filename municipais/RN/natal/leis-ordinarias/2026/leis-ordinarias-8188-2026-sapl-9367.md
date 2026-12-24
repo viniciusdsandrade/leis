@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/9367"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2026/9367/lei_no_8.188_2026.pdf"
 sha256_fonte: "5a04333398eb7e4021f1410a299f5cbad848864cc496f80622380831fe700f97"
-sha256_texto: "7f04baa2f05c5bf2ec21f17c636a5b39277a6c4ec762634b31e49073676565c1"
+sha256_texto: "39a4a95705936909494eb40379fc58039a328dfc23e708c658ee426bc81f0c15"
 baixado_em: "2026-12-22"
 ---
 
@@ -146,9 +146,7 @@ IV – recursos condicionados à aprovação legislativa ou à realização de i
 
 I – atingir as metas fiscais relativas a receitas, despesas, resultados primário e nominal e montante da dívida pública estabelecidas nos Anexos desta Lei, conforme previsto nos §§ 1º e 2º do art. 4º da Lei de Responsabilidade Fiscal e na Emenda Constitucional nº 109, de 15 de março de 2021;
 
-II – evidenciar a responsabilidade da gestão fiscal, compreendendo uma ação planejada e transparente, mediante o acesso público às informações relativas ao orçamento anual, inclusive por meios eletrônicos, reforçando a ferramenta do
-
-orçamento participativo, com a finalidade de coleta de sugestões e demandas da sociedade, através da realização de audiências internas e externas em todas as regiões administrativas do Município de Natal e por meio de consultas públicas;
+II – evidenciar a responsabilidade da gestão fiscal, compreendendo uma ação planejada e transparente, mediante o acesso público às informações relativas ao orçamento anual, inclusive por meios eletrônicos, reforçando a ferramenta do orçamento participativo, com a finalidade de coleta de sugestões e demandas da sociedade, através da realização de audiências internas e externas em todas as regiões administrativas do Município de Natal e por meio de consultas públicas;
 
 III – garantir o atendimento de passivos contingentes e de outros riscos e eventos fiscais imprevistos capazes de afetar as contas públicas;
 
@@ -240,9 +238,7 @@ VIII – nome do parlamentar proponente.
 
 I – as solicitações de que trata o §4º deverão ser registradas e processadas exclusivamente por meio do sistema mencionado, que constituirá instrumento oficial de tramitação, controle, acompanhamento e transparência das alterações orçamentárias decorrentes de emendas parlamentares.
 
-**§ 6º** O prazo máximo para o remanejamento das emendas impositivas será o dia 30 de julho do respectivo exercício, garantindo que as alterações necessárias no orçamento sejam realizadas dentro do prazo previsto, de modo a assegurar a
-
-execução efetiva dos recursos destinados pelas emendas parlamentares no ano fiscal correspondente.
+**§ 6º** O prazo máximo para o remanejamento das emendas impositivas será o dia 30 de julho do respectivo exercício, garantindo que as alterações necessárias no orçamento sejam realizadas dentro do prazo previsto, de modo a assegurar a execução efetiva dos recursos destinados pelas emendas parlamentares no ano fiscal correspondente.
 
 #### CAPÍTULO VI DAS DIRETRIZES GERAIS PARA ELABORAÇÃO DOS ORÇAMENTOS DO MUNICÍPIO E SUAS ALTERAÇÕES
 
@@ -342,9 +338,7 @@ V – de receitas próprias dos órgãos, fundos e entidades que integram exclus
 
 VI – das transferências recebidas da União relativas ao Sistema Único de Assistência Social – SUAS.
 
-**Art. 28.** Observado o disposto no art. 25 da Lei Complementar Nacional nº 101/2000, é vedada, na lei orçamentária e em seus créditos adicionais, dotações a título de subvenções sociais e auxílios, ressalvadas aquelas destinadas a entidades
-
-privadas sem fins lucrativos, de atividade de natureza continuada, nas áreas de assistência social, saúde, educação, cultura, esporte, lazer, proteção e bem–estar animal, direitos humanos e meio ambiente.
+**Art. 28.** Observado o disposto no art. 25 da Lei Complementar Nacional nº 101/2000, é vedada, na lei orçamentária e em seus créditos adicionais, dotações a título de subvenções sociais e auxílios, ressalvadas aquelas destinadas a entidades privadas sem fins lucrativos, de atividade de natureza continuada, nas áreas de assistência social, saúde, educação, cultura, esporte, lazer, proteção e bem–estar animal, direitos humanos e meio ambiente.
 
 **Parágrafo único.** Sem prejuízo da observância das condições estabelecidas neste artigo, o repasse de dotações orçamentárias seguirá, ainda, as normas fixadas pelo Poder Executivo para concessão dos benefícios previstos no caput.
 
@@ -444,9 +438,7 @@ VI – fomentar o progresso sustentável do município.
 
 **§ 2º** A organização do Quadro de Detalhamento de Despesas constará em sistema informatizado no âmbito da Prefeitura.
 
-**Art. 43.** Fica o Poder Executivo autorizado, mediante Decreto, a transpor, remanejar, transferir ou utilizar, total ou parcialmente, as dotações orçamentárias, programas, projetos e atividades aprovados na Lei Orçamentária do Exercício de 2027 através de créditos adicionais, em decorrência da extinção, transformação, transferência, incorporação, desmembramento de órgãos e entidades, bem como, alterações de suas competências ou atribuições, mantida a estrutura programática, expressa por categoria de programação, metas e objetivos, assim como os
-
-respectivos detalhamentos por esfera orçamentária, grupos de natureza de despesa, fontes de recursos e modalidades de aplicação em até 35% (trinta e cinco por cento) do valor total da despesa fixada no orçamento.
+**Art. 43.** Fica o Poder Executivo autorizado, mediante Decreto, a transpor, remanejar, transferir ou utilizar, total ou parcialmente, as dotações orçamentárias, programas, projetos e atividades aprovados na Lei Orçamentária do Exercício de 2027 através de créditos adicionais, em decorrência da extinção, transformação, transferência, incorporação, desmembramento de órgãos e entidades, bem como, alterações de suas competências ou atribuições, mantida a estrutura programática, expressa por categoria de programação, metas e objetivos, assim como os respectivos detalhamentos por esfera orçamentária, grupos de natureza de despesa, fontes de recursos e modalidades de aplicação em até 35% (trinta e cinco por cento) do valor total da despesa fixada no orçamento.
 
 **Art. 44.** O Poder Executivo deverá elaborar e publicar no Diário Oficial, no prazo de 30 (trinta) dias a contar da data da publicação da Lei Orçamentária Anual para 2027, o Decreto da Programação Financeira, estabelecendo os limites mensais de despesas e desembolso financeiro por órgão e por categoria de despesa, os quais serão discriminados em anexos e as Metas Bimestrais de Arrecadação, nos termos dos arts. 8º e 13º da Lei Complementar Nacional nº 101/2000 e em consonância com as disposições dos arts. 47 e 50 da Lei Nacional nº 4.320/1964.
 
@@ -482,9 +474,7 @@ XIII – despesas com serviços de bufett.
 
 **§ 2º** Com o objetivo de dar suporte às medidas preconizadas no caput, o alcance das metas fiscais ali referidas deverá ser monitorado bimestralmente pelos Poderes Executivo e Legislativo.
 
-**Art. 46.** Se o Projeto de Lei Orçamentária de 2027 não for sancionado pelo Prefeito até 31 de dezembro de 2026, a programação dele constante poderá ser
-
-executada para atendimento de caráter inadiável, até o limite de um doze avos do valor previsto para cada órgão no Projeto de Lei Orçamentária de 2027, multiplicado pelo número de meses decorridos até data de publicação da respectiva Lei.
+**Art. 46.** Se o Projeto de Lei Orçamentária de 2027 não for sancionado pelo Prefeito até 31 de dezembro de 2026, a programação dele constante poderá ser executada para atendimento de caráter inadiável, até o limite de um doze avos do valor previsto para cada órgão no Projeto de Lei Orçamentária de 2027, multiplicado pelo número de meses decorridos até data de publicação da respectiva Lei.
 
 **Art. 47.** Na hipótese da necessidade de limitação de empenho das dotações orçamentárias e da movimentação financeira, será feita estabelecendo–se percentuais específicos para o conjunto de Projetos e Atividades, buscando–se preservar os gastos com Pessoal, Encargos Sociais e Dívida Pública.
 

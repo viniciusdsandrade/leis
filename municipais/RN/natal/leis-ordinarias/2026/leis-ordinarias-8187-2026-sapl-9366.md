@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/9366"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2026/9366/lei_no_8.187_2026.pdf"
 sha256_fonte: "fdeebb2baa9d770137387836965f226c279ec979ece07c2a76c52774bd3b9257"
-sha256_texto: "6323a19cdebbec3e3aa68f86855d66bf38c5e744d56bb6a806f7cf1e736cb2f2"
+sha256_texto: "010f19e6ea6d3c1327d01adefc7f9a27cfe77b11e2acbb8b847e2bfed765238c"
 baixado_em: "2026-12-22"
 ---
 
@@ -146,9 +146,7 @@ VII - gozo de licença-prêmio.
 
 **§ 2º** A percepção da Indenização de Transporte (IT) será suspensa durante os afastamentos que impeçam o servidor de exercer atividades externas.” (NR)
 
-“Art. 15-A. A Vantagem Remuneratória de Atividade de Segurança Pública Viária (VRASPV) será devida aos Agentes de Trânsito e Transportes, em razão da exposição habitual e permanente a risco à integridade física
-
-inerente às atribuições do cargo, bem como da sujeição ao regime de escala aos sábados, domingos, feriados e dias de ponto facultativo, correspondendo a 50% (cinquenta por cento) do vencimento básico do Nível I da matriz remuneratória aplicável ao respectivo regime de jornada.
+“Art. 15-A. A Vantagem Remuneratória de Atividade de Segurança Pública Viária (VRASPV) será devida aos Agentes de Trânsito e Transportes, em razão da exposição habitual e permanente a risco à integridade física inerente às atribuições do cargo, bem como da sujeição ao regime de escala aos sábados, domingos, feriados e dias de ponto facultativo, correspondendo a 50% (cinquenta por cento) do vencimento básico do Nível I da matriz remuneratória aplicável ao respectivo regime de jornada.
 
 **Parágrafo único.** A Vantagem Remuneratória de Atividade de Segurança Pública Viária (VRASPV) possui natureza remuneratória e caráter permanente, observada, quanto à sua inclusão na base de contribuição previdenciária, a legislação específica do Regime Próprio de Previdência Social do Município.”
 

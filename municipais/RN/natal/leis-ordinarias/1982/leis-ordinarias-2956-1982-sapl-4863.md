@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/4863"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1982/4863/lei02956-82.pdf"
 sha256_fonte: "48e623bab419688ccdcf5d474b0bcc1854a48b55fc9324d3658f0ffc429a5d7d"
-sha256_texto: "17eccdfc03d7e0483baf208b8c2ddd0face5fd4c6f9033163d6a7069cea0c24a"
+sha256_texto: "3945b3bc9d60b99f04ebd8c17e91d5f0246aaf0b64f5445debd53d46a46e4416"
 baixado_em: "2026-12-22"
 ---
 
@@ -120,9 +120,7 @@ XXII- GABRIEL SALES DE SOUZA, o terreno situado no bairro de Mãe Luiza, com os 
 
 NORTE- Terreno Foreiro Municipal c/ 35,00m SUL- Terreno Foreiro Municipal c/ 35,00m LESTE- Rua João XXIII c/ 5,90m OESTE- Terreno Foreiro Municipal c/ 5,90m
 
-XXIII- JOAO AMARO GOMES NETO, o terreno situado no bairro de Mãe Luiza, com os seguintes
-
-limites e dimensões: Área 159,60m2
+XXIII- JOAO AMARO GOMES NETO, o terreno situado no bairro de Mãe Luiza, com os seguintes limites e dimensões: Área 159,60m2
 
 NORTE- Terreno Foreiro Municipal c/ 26,60m SUL- Terreno Foreiro Municipal c/ 26,60m LESTE- Rua João XXIII c/ 6,00m OESTE- Rua João XXIII c/ 6,00m
 

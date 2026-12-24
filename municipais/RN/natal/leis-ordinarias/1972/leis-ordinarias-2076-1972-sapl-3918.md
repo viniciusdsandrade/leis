@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/3918"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1972/3918/lei02076-72.pdf"
 sha256_fonte: "7815078b2270bac72936d209e6bf1f451b1ea95a2d1f6ba18f58c13fec9369cf"
-sha256_texto: "1b6682d21f3a7c9b22d81576f7b84c20ede0f41cc06496bb8b54c84943c14f96"
+sha256_texto: "ae631d165cdc156576a9169ddaefe7f94879c1c59b54a860de758f616d817ca9"
 baixado_em: "2026-12-22"
 ---
 
@@ -56,9 +56,7 @@ IV - Procuradoria Judicial
 
 V - Divisão de Documento Jurídica.
 
-**Art. 3°.** - O Procurador Geral do município, de livre nomeação do Prefeito, Será escolhido
-
-dentre brasileiros, maiores de 30 (trinta) anos, de reconhecido saber jurídico e reputação ilibada.
+**Art. 3°.** - O Procurador Geral do município, de livre nomeação do Prefeito, Será escolhido dentre brasileiros, maiores de 30 (trinta) anos, de reconhecido saber jurídico e reputação ilibada.
 
 Art. 4º° - As Procuradorias serão dirigidas por Procuradores Chefes, designados pelo Procurador Geral, dentre os Procuradores efetivos do município.
 

@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/8773"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2025/8773/lei_no_7.885_2025.pdf"
 sha256_fonte: "c990a4287ec8b248f09fc9788f321a0ed8bd32c12d8cca29cc62ad74211c7696"
-sha256_texto: "5a95a05b25e610ac0e70f409aee7e6cddeefb01922b9e9fa173a0a7864dd3485"
+sha256_texto: "d1e6b25f1f913c56204d8a5e0776c73b800d0933a5bb826f559939061614ae01"
 baixado_em: "2026-12-22"
 ---
 
@@ -64,9 +64,7 @@ IX – propor e implementar ferramentas de monitoramento nas ações de marketin
 
 X – fomentar o intercâmbio e divulgação de informações, dados estatísticos e econômicos, promovendo a integração entre as instituições de ensino e as entidades da sociedade civil na análise desses dados e construção de ações positivas.
 
-**Parágrafo único.** Fica garantida, em todos os objetivos do Observatório
-
-do Turismo, a inclusão das pessoas com deficiência e da acessibilidade a todos. ”
+**Parágrafo único.** Fica garantida, em todos os objetivos do Observatório do Turismo, a inclusão das pessoas com deficiência e da acessibilidade a todos. ”
 
 **Art. 2º** As despesas que acaso venham decorrer da execução desta Lei correrão por conta das dotações orçamentárias próprias.
 

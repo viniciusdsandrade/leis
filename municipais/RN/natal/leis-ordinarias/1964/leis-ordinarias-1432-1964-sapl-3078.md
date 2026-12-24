@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/3078"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1964/3078/lei01432-64.pdf"
 sha256_fonte: "db1f1258458c389b6fc7cbbc6f70e226d39d56ae8d84a7b425d207a43d02e285"
-sha256_texto: "f660590b8dc474ca89277a2699b2bc2c5c79c7ee88f087b721c257e93883b8d7"
+sha256_texto: "09a455eaeee9c2b57fbb075d85aa8a125cbd1a6b501612995c544d7e2618de35"
 baixado_em: "2026-12-22"
 data_no_cadastro: "1964-09-04"
 observacao_data: "Data do fecho do Prefeito no texto integral; a ficha do SAPL traz a da publicação."
@@ -45,9 +45,7 @@ faço saber que a câmara Municipal aprovou e eu sanciono a seguinte Lei:
 
 **Art. 6º** - No corrente exercício fara cobertura das despesas decorrentes desta lei, a supressao de igual importância em destaque orcamentario do ano em curso.
 
-**Art. 7º** - Esta Lei entrará em vigor na data de sua Públicaação, revogadas as
-
-disposições em contrário.
+**Art. 7º** - Esta Lei entrará em vigor na data de sua Públicaação, revogadas as disposições em contrário.
 
 Prefeitura Municipal de Natal, 02 de setembro de 1964.
 
