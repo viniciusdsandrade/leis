@@ -127,7 +127,9 @@ def refeito(corpo):
             margem = min(recuo(x) for x in trecho if x.strip())
             partes.append("```text\n" + "\n".join(x[margem:].rstrip() for x in trecho) + "\n```")
         elif any(x.strip() for x in trecho):
-            partes.append(texto_pdf_para_md("\n".join(paragrafos(trecho)), manter_numeros=True).strip())
+            # o número solto na ponta do trecho é célula da tabela vizinha, e a conversão o tiraria como número de página
+            antes, meio, depois = re.fullmatch(r"(?s)(\s*\d{1,3}[ \t]*\n)?(.*?)(\n[ \t]*\d{1,3}\s*)?", "\n".join(paragrafos(trecho))).groups("")
+            partes += antes.strip(), texto_pdf_para_md(meio, manter_numeros=True).strip(), depois.strip()
         i = j
     novo = "\n\n".join(p for p in partes if p) + "\n"
     return novo if so_texto(re.sub(r"(?m)^```text$", "", novo)) == so_texto("".join(linhas)) else None
